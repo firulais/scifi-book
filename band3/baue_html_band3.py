@@ -36,17 +36,30 @@ def figuren72():
                     "bilder":bilder,"abschnitte":abschnitte})
     return out
 
-def chips(text, figuren):
-    treffer = []
+def treffer(text, figuren):
+    out = []
     for f in figuren:
         namen = [f["name"]] + ([f["name"].split()[-1]] if len(f["name"].split()) > 1 else [])
         for name in namen:
             pos = text.find(name)
-            if pos >= 0: treffer.append((pos, f)); break
-    if not treffer: return ""
-    c = "".join(f'<button class="chip" type="button" onclick="zeigeFigurRoman({f["nr"]},this)"><img loading="lazy" src="{f["bilder"][0]}" alt="{H.esc(f["name"])}">{H.esc(f["name"])}</button>' for _, f in sorted(treffer, key=lambda x: x[0]))
-    return ('<details class="klapp"><summary>Figuren in diesem Abschnitt</summary><div class="klapp-inhalt"><div class="chips">'
+            if pos >= 0: out.append((pos, f)); break
+    return [f for _, f in sorted(out, key=lambda x: x[0])]
+
+def chips_feld(liste, titel):
+    if not liste: return ""
+    c = "".join(f'<button class="chip" type="button" onclick="zeigeFigurRoman({f["nr"]},this)"><img loading="lazy" src="{f["bilder"][0]}" alt="{H.esc(f["name"])}">{H.esc(f["name"])}</button>' for f in liste)
+    return ('<details class="klapp"><summary>' + titel + '</summary><div class="klapp-inhalt"><div class="chips">'
             + c + '</div><div class="figurkarte"></div></div></details>')
+
+def chips(text, figuren):
+    return chips_feld(treffer(text, figuren), "Figuren in diesem Abschnitt")
+
+def figuren_akt(abschnitt_figuren):
+    gesehen = set(); liste = []
+    for teil in abschnitt_figuren:
+        for f in teil:
+            if f["nr"] not in gesehen: gesehen.add(f["nr"]); liste.append(f)
+    return chips_feld(liste, f"Figuren zu diesem Akt ({len(liste)})")
 
 def spotify(akt):
     pid = SPOTIFY3[akt]
@@ -65,7 +78,7 @@ def roman3(figuren):
     for nr in range(1, 6):
         text = (ROOT/f"band3/manuskript/akt{nr}.md").read_text(encoding="utf-8")
         titel = text.splitlines()[0].lstrip("# ").strip()
-        teile = re.split(r"^## (\d+)\s*$", text, flags=re.M); abschnitte = []
+        teile = re.split(r"^## (\d+)\s*$", text, flags=re.M); abschnitte = []; akt_figuren = []
         for i in range(1, len(teile), 2):
             n, body = int(teile[i]), teile[i+1]; entscheidungen = []; rest = []
             for zeile in body.splitlines():
@@ -79,9 +92,10 @@ def roman3(figuren):
                 wirkung = ('<details class="klapp"><summary>Auswirkungen für die Mission</summary><div class="klapp-inhalt"><p>Was deine Entscheidung hier für die Mission des Akts verändert.</p><ul>' + zeilen + '</ul></div></details>')
             else: wirkung = ""
             bild = H.figure(f"assets/img/band3-abschnitt-{n:03d}.webp", caps[n])
-            inhalt = chips(body, figuren) + bild + H.md_html("\n".join(rest)) + wahl + wirkung
+            tr = treffer(body, figuren); akt_figuren.append(tr)
+            inhalt = chips_feld(tr, "Figuren in diesem Abschnitt") + bild + H.md_html("\n".join(rest)) + wahl + wirkung
             abschnitte.append(H.details(f"Abschnitt {n}", inhalt, id_=f"abschnitt-{n}"))
-        akte.append(H.details(H.esc(titel), spotify(nr) + "".join(abschnitte), offen=(nr == 1)))
+        akte.append(H.details(H.esc(titel), spotify(nr) + figuren_akt(akt_figuren) + "".join(abschnitte), offen=(nr == 1)))
     erst = H.md_html((ROOT/"band3/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
     zustand = H.md_html((ROOT/"band3/ZUSTANDSBLATT.md").read_text(encoding="utf-8"))
     inhalt = (H.figure("assets/img/titel-two-lieutenants.webp", "Titelbild Two Lieutenants · Mara zwischen Lucia und Tobias, die Liste auf dem Tisch.")

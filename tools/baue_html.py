@@ -281,10 +281,10 @@ def figuren_daten():
     global FIGUR_JEN
     if FIGUR_JEN is None:
         pfad = ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json"
-        FIGUR_JEN = json.loads(pfad.read_text(encoding="utf-8")) if pfad.exists() else []
+        FIGUR_JEN = [f for f in json.loads(pfad.read_text(encoding="utf-8")) if f["nr"] <= 46] if pfad.exists() else []  # Band 1 kennt 46 Figuren, figuren.json hat inzwischen 72
     return FIGUR_JEN
 
-def figuren_chips(text):
+def figuren_treffer(text):
     treffer = []
     for figur in figuren_daten():
         namen = [figur["name"]]
@@ -296,15 +296,29 @@ def figuren_chips(text):
             if pos >= 0:
                 treffer.append((pos, figur))
                 break
-    if not treffer:
+    return [f for _pos, f in sorted(treffer, key=lambda x: x[0])]
+
+def chips_feld(figuren, titel):
+    if not figuren:
         return ""
     chips = "".join(
         f'<button class="chip" type="button" onclick="zeigeFigurRoman({f["nr"]},this)">'
         f'<img loading="lazy" src="{f["bilder"][0]}" alt="{esc(f["name"])}">{esc(f["name"])}</button>'
-        for _pos, f in sorted(treffer, key=lambda x: x[0]))
-    return ('<details class="klapp"><summary>Figuren in diesem Abschnitt</summary>'
+        for f in figuren)
+    return (f'<details class="klapp"><summary>{titel}</summary>'
             f'<div class="klapp-inhalt"><div class="chips">{chips}</div>'
             '<div class="figurkarte"></div></div></details>')
+
+def figuren_chips(text):
+    return chips_feld(figuren_treffer(text), "Figuren in diesem Abschnitt")
+
+def figuren_akt(abschnitt_figuren):
+    gesehen, figuren = set(), []
+    for liste in abschnitt_figuren:
+        for f in liste:
+            if f["nr"] not in gesehen:
+                gesehen.add(f["nr"]); figuren.append(f)
+    return chips_feld(figuren, f"Figuren zu diesem Akt ({len(figuren)})")
 
 FIGUR_SCRIPT = """
 <style>
@@ -356,6 +370,7 @@ def baue_roman(caps):
         titel = text.splitlines()[0].lstrip("# ").strip()
         teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
         abschnitte = []
+        akt_figuren = []
         for i in range(1, len(teile), 2):
             n, body = int(teile[i]), teile[i + 1]
             entscheidungen, rest = [], []
@@ -384,9 +399,10 @@ def baue_roman(caps):
                            '<div class="klapp-inhalt"><p>Was deine Entscheidung hier für die '
                            'Mission des Akts verändert. Würfel verändern nur die Missionslage, '
                            'nie direkt den Textweg.</p><ul>' + zeilen + '</ul></div></details>')
-            inhalt = figure(img, caps.get(n, f"Abschnitt {n}")) + figuren_chips(body) + md_html("\n".join(rest)) + wahl + wirkung
+            treffer = figuren_treffer(body); akt_figuren.append(treffer)
+            inhalt = figure(img, caps.get(n, f"Abschnitt {n}")) + chips_feld(treffer, "Figuren in diesem Abschnitt") + md_html("\n".join(rest)) + wahl + wirkung
             abschnitte.append(details(f"Abschnitt {n}", inhalt, id_=f"abschnitt-{n}"))
-        akte.append(details(esc(titel), spotify_embed(nr) + "".join(abschnitte), offen=(nr == 1)))
+        akte.append(details(esc(titel), spotify_embed(nr) + figuren_akt(akt_figuren) + "".join(abschnitte), offen=(nr == 1)))
     zustand_felder = ["Alarmstufe (0–3)", "Zeit / Frist", "Zielpunkte", "Ruf PanOceania",
                       "Ruf Shasvastii", "Schulden (wer, bei wem)", "Informationen",
                       "Ausrüstung", "Verletzungen und psychische Belastung", "Gedenkliste"]
