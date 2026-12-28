@@ -79,3 +79,106 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   },{passive:true});
 })();
 
+
+// Gelesen-Marker je Abschnitt (KONZEPT-GELESEN-MARKER.md, Rinaldo 2026-12-28):
+// automatisch plus manuell, Hörbuch zählt mit, Fortschritt anzeigen.
+(function(){
+  const datei=location.pathname.split('/').pop()||'';
+  const m=datei.match(/^roman([0-9])?\.html$/);
+  const abschnitte=[...document.querySelectorAll('details[id^="abschnitt-"]')];
+  if(!m||!abschnitte.length)return;
+  const band=m[1]?parseInt(m[1],10):1;
+  const schluessel='open-or-burn-gelesen-band'+band;
+  const missionSchluessel='open-or-burn-gespielt-band'+band;
+  function laden(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch(e){return new Set();}}
+  let gelesen=laden(schluessel), gespielt=laden(missionSchluessel);
+  const speichern=()=>{localStorage.setItem(schluessel,JSON.stringify([...gelesen].sort((a,b)=>a-b)));
+    localStorage.setItem(missionSchluessel,JSON.stringify([...gespielt].sort((a,b)=>a-b)));};
+  const nrVon=el=>parseInt(el.id.replace('abschnitt-',''),10);
+  const haupt=abschnitte.filter(el=>el.querySelector(':scope > summary')?.textContent.includes('Haupttrack'));
+  const hauptNrn=haupt.map(nrVon);
+  // Fortschrittsanzeige
+  const box=document.createElement('div');box.className='gelesen-fortschritt';box.id='gelesen-fortschritt';
+  box.innerHTML='<p class="gelesen-stand"></p><p class="gelesen-akte"></p>'
+    +'<p><button type="button" id="gelesen-weiter">Weiterlesen: erster ungelesener Haupttrack-Abschnitt</button> '
+    +'<button type="button" id="gelesen-reset">Gelesen-Marker zurücksetzen</button></p>';
+  const weiterAlt=document.getElementById('weiterlesen');
+  if(weiterAlt)weiterAlt.after(box);else document.querySelector('main')?.prepend(box);
+  function fortschritt(){
+    const hauptGelesen=hauptNrn.filter(n=>gelesen.has(n)).length;
+    box.querySelector('.gelesen-stand').textContent=
+      'Gelesen: '+gelesen.size+' von '+abschnitte.length+' Abschnitten · Haupttrack: '+hauptGelesen+' von '+hauptNrn.length
+      +' · Missionen gespielt: '+gespielt.size+' von 5';
+    const akte=[];
+    for(let akt=1;akt<=5;akt++){
+      const imAkt=abschnitte.map(nrVon).filter(n=>Math.ceil(n/56)===akt);
+      akte.push('Akt '+akt+': '+imAkt.filter(n=>gelesen.has(n)).length+' von '+imAkt.length+' gelesen');
+    }
+    box.querySelector('.gelesen-akte').textContent=akte.join(' · ');
+  }
+  function markieren(el,an){
+    const n=nrVon(el);
+    if(an)gelesen.add(n);else gelesen.delete(n);
+    el.classList.toggle('gelesen',an);
+    const knopf=el.querySelector(':scope > summary .gelesen-knopf');
+    if(knopf){knopf.textContent=an?'✓ Gelesen':'○ Gelesen';knopf.setAttribute('aria-pressed',an?'true':'false');}
+    speichern();fortschritt();
+  }
+  abschnitte.forEach(el=>{
+    const n=nrVon(el), summary=el.querySelector(':scope > summary');
+    if(!summary)return;
+    const knopf=document.createElement('button');
+    knopf.type='button';knopf.className='gelesen-knopf';
+    knopf.title='Als gelesen markieren oder Markierung entfernen';
+    knopf.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();markieren(el,!gelesen.has(n));});
+    summary.appendChild(knopf);
+    el.classList.toggle('gelesen',gelesen.has(n));
+    knopf.textContent=gelesen.has(n)?'✓ Gelesen':'○ Gelesen';
+    knopf.setAttribute('aria-pressed',gelesen.has(n)?'true':'false');
+  });
+  // Automatisch: Abschnitt geöffnet und Entscheidung sichtbar
+  if('IntersectionObserver' in window){
+    const beobachter=new IntersectionObserver(eintraege=>{
+      eintraege.forEach(e=>{
+        if(!e.isIntersecting)return;
+        const el=e.target.closest('details[id^="abschnitt-"]');
+        if(el&&el.open&&!gelesen.has(nrVon(el)))markieren(el,true);
+      });
+    },{threshold:0.1});
+    abschnitte.forEach(el=>{
+      const ziel=el.querySelector('.entscheidungen')||el.querySelector(':scope > .klapp-inhalt')?.lastElementChild;
+      if(ziel)beobachter.observe(ziel);
+    });
+  }
+  // Missionen: Gespielt-Marker
+  document.querySelectorAll('details[id^="mission-"][id$="-spielen"]').forEach(el=>{
+    const n=parseInt(el.id.replace(/[^0-9]/g,''),10), summary=el.querySelector(':scope > summary');
+    if(!summary)return;
+    const knopf=document.createElement('button');
+    knopf.type='button';knopf.className='gelesen-knopf';
+    const zeigen=()=>{knopf.textContent=gespielt.has(n)?'✓ Gespielt':'○ Gespielt';
+      knopf.setAttribute('aria-pressed',gespielt.has(n)?'true':'false');
+      el.classList.toggle('gelesen',gespielt.has(n));};
+    knopf.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();
+      gespielt.has(n)?gespielt.delete(n):gespielt.add(n);speichern();zeigen();fortschritt();});
+    summary.appendChild(knopf);zeigen();
+  });
+  box.querySelector('#gelesen-weiter').addEventListener('click',()=>{
+    const ziel=hauptNrn.find(n=>!gelesen.has(n));
+    if(ziel===undefined){alert('Haupttrack komplett gelesen.');return;}
+    oeffne('abschnitt-'+ziel);
+  });
+  box.querySelector('#gelesen-reset').addEventListener('click',()=>{
+    if(!confirm('Alle Gelesen- und Gespielt-Marker für Band '+band+' löschen?'))return;
+    gelesen.clear();gespielt.clear();speichern();
+    abschnitte.forEach(el=>{el.classList.remove('gelesen');
+      const k=el.querySelector(':scope > summary .gelesen-knopf');
+      if(k){k.textContent='○ Gelesen';k.setAttribute('aria-pressed','false');}});
+    document.querySelectorAll('details[id^="mission-"][id$="-spielen"]').forEach(el=>{
+      el.classList.remove('gelesen');
+      const k=el.querySelector(':scope > summary .gelesen-knopf');
+      if(k){k.textContent='○ Gespielt';k.setAttribute('aria-pressed','false');}});
+    fortschritt();
+  });
+  fortschritt();
+})();

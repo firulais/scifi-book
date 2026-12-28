@@ -242,6 +242,9 @@ function geheZu(n, spielen){
 window.waehle = function(ziel){ geheZu(ziel, true); };
 
 audio.addEventListener('ended', () => {
+  // Gelesen-Marker: fertig gehört zählt als gelesen (Band 1, gleicher Speicher wie Roman)
+  try{const k='open-or-burn-gelesen-band1';const liste=new Set(JSON.parse(localStorage.getItem(k)||'[]'));
+  liste.add(aktuell);localStorage.setItem(k,JSON.stringify([...liste].sort((a,b)=>a-b)));}catch(e){}
   if(missionOffen) return;
   const a = abschnitt(aktuell);
   if(!auto) return;               // Stopp, Hörer entscheidet
