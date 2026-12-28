@@ -57,3 +57,22 @@ details.klapp.gelesen>summary .gelesen-knopf{opacity:1;color:var(--akzent);borde
 .gelesen-fortschritt p{margin:.3rem 0}
 .gelesen-akte{color:var(--muted);font-size:.9rem}
 .hierarchie-link{color:var(--akzent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--akzent)}
+
+/* Mobile Navigation kompakt (KONZEPT-MOBILE-NAVIGATION.md, Rinaldo 2026-12-28):
+   eine Zeile Titel + ☰ + ◐, Menü klappt auf, Scroll runter Leiste weg,
+   rauf zurück. Desktop unverändert. Regeln greifen nur mit .hat-menue
+   (setzt app.js/nav.js), damit Seiten ohne Skript nichts verlieren. */
+#menue-knopf{display:none}
+header{transition:transform .25s ease}
+details[id],section[id],h2[id],h3[id]{scroll-margin-top:70px}
+@media(max-width:760px){
+header.hat-menue.versteckt{transform:translateY(-110%)}
+header.hat-menue .kopf{flex-wrap:nowrap;gap:.5rem;padding:.45rem .7rem;min-height:52px;position:relative}
+header.hat-menue .marke{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.95rem}
+header.hat-menue #menue-knopf{display:block;flex:none;width:44px;height:44px;padding:0;font-size:1.35rem;line-height:1}
+header.hat-menue #thema{flex:none;width:44px;height:44px;padding:0;font-size:1.2rem}
+header.hat-menue nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;padding:.4rem 1rem .8rem;background:var(--bg);border-bottom:2px solid var(--akzent);flex-direction:column;gap:0;max-height:calc(100dvh - 54px);overflow-y:auto;box-shadow:0 12px 24px rgba(0,0,0,.35)}
+header.hat-menue.menue-offen nav{display:flex}
+header.hat-menue nav a{display:block;padding:.7rem .2rem;min-height:44px;border-top:1px solid var(--linie)}
+header.hat-menue nav a:first-child{border-top:none}
+}

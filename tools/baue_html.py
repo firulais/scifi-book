@@ -182,7 +182,7 @@ def seite(titel, untertitel, inhalt, aktiv):
                      ("missionen.html", "1 Missionen"), ("roman2.html", "2 Roman"),
                      ("missionen2.html", "2 Missionen"), ("roman3.html", "3 Roman"),
                      ("missionen3.html", "3 Missionen"), ("charaktere.html", "Charaktere"),
-                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "Hörbuch")])
+                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch")])
     return f"""<!DOCTYPE html>
 <html lang="de" data-theme="dark">
 <head>
@@ -241,6 +241,7 @@ figure{margin:1rem 0}img{max-width:100%;height:auto;border-radius:.5rem;display:
 figcaption{color:var(--muted);font-size:.9rem;margin-top:.35rem}
 .drei-bilder{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
 .drei-bilder figure{margin:0}
+.drei-bilder img{width:100%;aspect-ratio:3/4;object-fit:cover}
 .entscheidungen{list-style:none;padding:0}
 .entscheidungen a{display:block;border:1px solid var(--linie);border-left:3px solid var(--akzent);border-radius:.4rem;padding:.6rem .8rem;margin:.5rem 0;color:var(--text);text-decoration:none}
 .entscheidungen a:hover{border-color:var(--akzent)}
@@ -270,6 +271,25 @@ details.klapp.gelesen>summary .gelesen-knopf{opacity:1;color:var(--akzent);borde
 .gelesen-fortschritt p{margin:.3rem 0}
 .gelesen-akte{color:var(--muted);font-size:.9rem}
 .hierarchie-link{color:var(--akzent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--akzent)}
+
+/* Mobile Navigation kompakt (KONZEPT-MOBILE-NAVIGATION.md, Rinaldo 2026-12-28):
+   eine Zeile Titel + ☰ + ◐, Menü klappt auf, Scroll runter Leiste weg,
+   rauf zurück. Desktop unverändert. Regeln greifen nur mit .hat-menue
+   (setzt app.js/nav.js), damit Seiten ohne Skript nichts verlieren. */
+#menue-knopf{display:none}
+header{transition:transform .25s ease}
+details[id],section[id],h2[id],h3[id]{scroll-margin-top:70px}
+@media(max-width:760px){
+header.hat-menue.versteckt{transform:translateY(-110%)}
+header.hat-menue .kopf{flex-wrap:nowrap;gap:.5rem;padding:.45rem .7rem;min-height:52px;position:relative}
+header.hat-menue .marke{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.95rem}
+header.hat-menue #menue-knopf{display:block;flex:none;width:44px;height:44px;padding:0;font-size:1.35rem;line-height:1}
+header.hat-menue #thema{flex:none;width:44px;height:44px;padding:0;font-size:1.2rem}
+header.hat-menue nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;padding:.4rem 1rem .8rem;background:var(--bg);border-bottom:2px solid var(--akzent);flex-direction:column;gap:0;max-height:calc(100dvh - 54px);overflow-y:auto;box-shadow:0 12px 24px rgba(0,0,0,.35)}
+header.hat-menue.menue-offen nav{display:flex}
+header.hat-menue nav a{display:block;padding:.7rem .2rem;min-height:44px;border-top:1px solid var(--linie)}
+header.hat-menue nav a:first-child{border-top:none}
+}
 """
 
 JS = r"""
@@ -460,6 +480,49 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   });
   fortschritt();
 })();
+
+// Mobile Navigation kompakt (KONZEPT-MOBILE-NAVIGATION.md, Rinaldo 2026-12-28):
+// ☰-Knopf erzeugen, Menü auf-/zuklappen, Kopfleiste beim Runterscrollen
+// ausblenden und beim Raufscrollen zurückholen. Nur mobil (max. 760 px),
+// Desktop unverändert. Gleicher Block in assets/nav.js für die Hörbuch-Seiten.
+(function(){
+  const kopf=document.querySelector('header .kopf');
+  if(!kopf||document.getElementById('menue-knopf'))return;
+  const header=kopf.closest('header'), nav=kopf.querySelector('nav'),
+        thema=document.getElementById('thema');
+  if(!header||!nav)return;
+  const knopf=document.createElement('button');
+  knopf.id='menue-knopf';knopf.type='button';knopf.textContent='☰';
+  knopf.setAttribute('aria-label','Menü öffnen');knopf.setAttribute('aria-expanded','false');
+  kopf.insertBefore(knopf,thema||null);
+  header.classList.add('hat-menue');
+  const mobil=window.matchMedia('(max-width:760px)');
+  function themaText(){if(thema)thema.textContent=mobil.matches?'◐':'Hell/Dunkel';}
+  function schliessen(){header.classList.remove('menue-offen');
+    knopf.setAttribute('aria-expanded','false');knopf.setAttribute('aria-label','Menü öffnen');}
+  knopf.addEventListener('click',()=>{
+    const offen=header.classList.toggle('menue-offen');
+    if(offen)header.classList.remove('versteckt');
+    knopf.setAttribute('aria-expanded',offen?'true':'false');
+    knopf.setAttribute('aria-label',offen?'Menü schließen':'Menü öffnen');});
+  nav.addEventListener('click',e=>{if(e.target.closest('a'))schliessen();});
+  document.addEventListener('click',e=>{
+    if(header.classList.contains('menue-offen')&&!header.contains(e.target))schliessen();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')schliessen();});
+  function wechsel(){themaText();if(!mobil.matches){schliessen();header.classList.remove('versteckt');}}
+  if(mobil.addEventListener)mobil.addEventListener('change',wechsel);else mobil.addListener(wechsel);
+  themaText();
+  let letzteY=window.scrollY, wartet=false;
+  window.addEventListener('scroll',()=>{
+    if(wartet)return;wartet=true;
+    requestAnimationFrame(()=>{wartet=false;const y=window.scrollY;
+      if(mobil.matches&&!header.classList.contains('menue-offen')){
+        if(y>140&&y>letzteY+6)header.classList.add('versteckt');
+        else if(y<letzteY-6||y<=140)header.classList.remove('versteckt');
+      }else header.classList.remove('versteckt');
+      letzteY=y;});
+  },{passive:true});
+})();
 """
 
 def unterschriften():
@@ -527,7 +590,7 @@ FIGUR_SCRIPT = """
 .chip{display:flex;flex-direction:column;align-items:center;gap:4px;width:76px;background:none;border:none;color:inherit;cursor:pointer;font-size:12px}
 .chip img{width:66px;height:66px;object-fit:cover;border-radius:50%;border:2px solid var(--akzent)}
 .drei-bilder-roman{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:10px 0}
-.drei-bilder-roman img{width:100%;height:130px;object-fit:cover;border-radius:8px}
+.drei-bilder-roman img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
 .drei-bilder-roman figcaption{font-size:11px;opacity:.75;text-align:center}
 </style>
 <script>
@@ -899,18 +962,18 @@ def main():
         f'<a class="pdf" href="{d}">{online}</a> '
         + (f'<a class="pdf" href="pdf/{pdf}" download>PDF herunterladen · {info}</a>' if pdf else '')
         + '</div>' for d, t, b, pdf, info, online in [
-            ("roman.html", "Roman", "280 Abschnitte in fünf Akten, Entscheidungen als Links, "
-             "Stimmungsbild je Abschnitt, Zustandsblatt lokal gespeichert.",
+            ("roman.html", "Roman", "Mara Voss öffnet in Porto Azul einen warmen Container — und findet Menschen, "
+             "die es offiziell nicht geben darf. Du entscheidest, wen sie rettet, wem sie glaubt "
+             "und welchen Preis sie dafür zahlt.",
              "Open-or-Burn-Band1.pdf", "185 Seiten · 18 MB", "Online lesen"),
-            ("missionen.html", "Missionsbuch", "Fünf spielbare Missionen mit zweiter Sicht, "
-             "Auto-Player, SVG-Karten und Ausgangsstufen.",
+            ("missionen.html", "Missionsbuch", "Spiele die Einsätze selbst am Tisch: den Container öffnen, eine Mutter und ihr Kind "
+             "retten, die Klinik halten — PanOceania gegen Shasvastii, und nicht jeder kommt nach Hause.",
              "Open-or-Burn-Missionsbuch.pdf", "21 Seiten · 0,2 MB", "Online spielen"),
-            ("charaktere.html", "Charakterbuch", "46 Charaktere, drei Bilder je Figur, "
-             "Werdegang, Hierarchie, Container-Kontakt und Freizeit.",
+            ("charaktere.html", "Charakterbuch", "Wer sind diese Menschen? Soldaten, Ärzte, Händler, Aliens und ihre Familien, "
+             "mit Bildern, Leben, Liebe, Fehlern und dem Preis, den sie zahlen.",
              "Open-or-Burn-Charakterbuch.pdf", "51 Seiten · 14 MB", "Online ansehen"),
-            ("hoerbuch.html", "Hörbuch", "Spieler mit Auto weiter auf dem Haupttrack, "
-             "Text mitlesen, Auswirkungen für die Mission und Figuren mit Bildern. "
-             "Audio entsteht lokal mit build.bat.", "", "", "Online hören")])
+            ("hoerbuch.html", "Hörbuch", "Höre Maras Geschichte in Porto Azul. Lass sie einfach laufen oder entscheide selbst, "
+             "wie es weitergeht.", "", "", "Online hören")])
     karten = ('<style>.karte a{text-decoration:none}.pdf{display:inline-block;margin-top:.6rem;'
               'padding:.55rem .9rem;border:1px solid var(--akzent);border-radius:.5rem;'
               'color:var(--akzent);font-weight:700}</style>') + karten
