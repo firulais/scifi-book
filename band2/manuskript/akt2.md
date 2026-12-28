@@ -1,4 +1,4 @@
-# Band 2: Paper Flag — Akt 2: Gäste des Kaisers
+# Akt 2: Gäste des Kaisers
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -67,6 +67,8 @@ Tanabe schwieg einen Moment zu lang. „Ich weiß“, sagte sie dann. „Ich hab
 Mara glaubte ihr. Das war das Problem mit Tanabe: Man glaubte ihr, und dann stand man auf ihrer Seite der Linie, ohne sich bewegt zu haben. „Meine Leute beobachten Reihe drei“, sagte sie. „Diskret.“
 
 „Diskret“, wiederholte Tanabe, und fast lächelte sie. „Sie lernen, Leutnantin.“
+
+Als Gäste des Kaisers lächelten alle, und Akari dachte an den Uprising, an ihre jungen Jahre, in denen eine Uniform plötzlich eine Aussage gewesen war. Daichi Mori trug dieselbe Erinnerung im Dienst, Rin Hoshino nur aus der Schule. Dieselbe Wunde, drei Generationen, ein Tisch.
 
 **[Weiter → 63]**
 

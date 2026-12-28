@@ -1,4 +1,4 @@
-# Band 2: Paper Flag — Akt 4: Sandtrap
+# Akt 4: Sandtrap
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -71,6 +71,8 @@ Mara setzte sich neben ihn in den Sand. „Und jetzt?“
 „Jetzt sage ich es dir. Vor dem Konvoi. Nicht danach, wenn es nur noch ein Geständnis für die Akte ist.“ Er lachte kurz, ohne Humor. „Wahrheit ist auch eine Währung, Mara. Ich habe nur lange gebraucht, um zu merken, dass ich sie nicht sparen kann.“
 
 Sie nahm das Buch, las die Zahl und gab es zurück. „Dann benutzen wir sie. Wer dich gefragt hat, weiß, dass die Zeit stimmt. Wir fahren früher.“
+
+Im Sandtrap-Gelände dachte Vivian Cross an Kestrel als neue Hierarchie mit alten Schulden. Sektor-Armeen wurden gegründet, um Gegenwart zu behaupten, nicht um Vergangenheit zu heilen. Mara war ihr Werkzeug dafür, und Cross wusste, was Werkzeuge kosteten, wenn man sie ablegte.
 
 **[Weiter → 175]**
 

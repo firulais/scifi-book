@@ -1,4 +1,4 @@
-# Band 2: Paper Flag — Akt 1: Die Flagge aus Papier
+# Akt 1: Die Flagge aus Papier
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -85,6 +85,8 @@ Mara weinte nicht. Sie kochte Tee, diesmal wirklich, und sie tranken ihn, und er
 „Schreib mir“, sagte er. „Keine Dienstberichte. Schreib, was du gegessen hast. Ob die Leute dort lachen. Ob du lachst. Das will ich wissen. Der Rest ist Zeitung.“
 
 „Ich schreibe“, versprach sie, und wusste, dass Briefe über Lichtjahre immer zu spät kamen, wie das Geld ihrer Mutter, wie alles, was Liebe versuchte.
+
+Akari Tanabe stand unter der Papierflagge und erinnerte sich, dass Shinju für den Rest der Sphere nur ein Rahmen war: Operation Sandtrap, neue Sektor-Armeen, Berichte nach oben. Für ihre Leute war es Zuhause. Mara, die befohlen gekommen war, sah die Flagge an wie eine Rechnung, die jemand anderes geschrieben hatte.
 
 **[Weiter → 7]**
 

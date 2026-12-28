@@ -1,4 +1,4 @@
-# Band 2: Paper Flag — Akt 3: Die alten Narben
+# Akt 3: Die alten Narben
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -87,6 +87,8 @@ Yuna schwang sich auf das Motorrad, startete es aber nicht. „Reiko war im Upri
 Mara verstand. Sie dachte an ihren Vater, an Türen, die er nicht geöffnet hatte, an Tomas' linke Hand. „Was soll ich tun?“
 
 „Geh zu Shoheis Feld. Sieh dir das Wasser an. Und wenn Reiko ihn holt, steh daneben, damit er ein Gesicht sieht, das nicht aus Papier ist.“ Yuna startete den Motor, nur kurz, ein Aufheulen wie ein Tier, das sich erinnerte. „Und Mara: Wenn du mich fragst, ob ich trinke — frag nicht. Lüg mich nicht an, indem du mir die Chance gibst, dich anzulügen.“
+
+Shohei Iwata erzählte von alten Narben, ohne Namen zu nennen, und Yuna Kisaragi hörte zu wie jemand, der die Third Offensive als Druck von außen kannte: Morat-Offensive, Raveneye, widersprüchliche Berichte. Niemand am Tisch kannte die ganze Lage. Das war die ehrlichste Gemeinsamkeit, die sie hatten.
 
 **[Weiter → 119]**
 
