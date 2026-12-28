@@ -3,6 +3,8 @@ import json,re,shutil,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"tools"))
 import baue_html as H
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"tools/army"))
+from listen_design import listen_html
 ROOT=H.ROOT
 DOCS=ROOT/"pages-upload/docs"
 SPOTIFY2={1:'6l7Rf3ljyktx7TnUV7V9BW',2:'5iGM9LzaJItk7dJYQy7Dip',3:'3Qmo4XbMiDM6MOa3LNxj75',4:'40XQdaj6vUKz3qcOXacwPW',5:'5a5sOIu0fULVQbSVa5G0N8'}
@@ -53,7 +55,14 @@ def spotify(akt):
       f'<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/{pid}?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>'
       '<p>Ohne Spotify-Login etwa 30 Sekunden Vorschau je Song, eingeloggt ganz. Playlist muss öffentlich sein.</p></div></details>')
 
+def bildunterschriften():
+    text=(ROOT/"band2/BILDUNTERSCHRIFTEN.md").read_text(encoding="utf-8")
+    caps={int(n):c.strip() for n,c in re.findall(r"^- Abschnitt (\d+) — (.+)$",text,re.M)}
+    assert sorted(caps)==list(range(1,281)), len(caps)
+    return caps
+
 def roman2(figuren):
+    caps=bildunterschriften()
     akte=[]
     for nr in range(1,6):
         text=(ROOT/f"band2/manuskript/akt{nr}.md").read_text(encoding="utf-8")
@@ -71,7 +80,8 @@ def roman2(figuren):
                 zeilen="".join(f'<li>{H.inline(l)}'+(' <strong>Default · Auto weiter</strong>' if j==0 else '')+f' → Abschnitt {z}</li>' for j,(z,l) in enumerate(entscheidungen))
                 wirkung=('<details class="klapp"><summary>Auswirkungen für die Mission</summary><div class="klapp-inhalt"><p>Was deine Entscheidung hier für die Mission des Akts verändert.</p><ul>'+zeilen+'</ul></div></details>')
             else: wirkung=""
-            inhalt=chips(body,figuren)+H.md_html("\n".join(rest))+wahl+wirkung
+            bild=H.figure(f"assets/img/band2-abschnitt-{n:03d}.webp",caps[n])
+            inhalt=chips(body,figuren)+bild+H.md_html("\n".join(rest))+wahl+wirkung
             abschnitte.append(H.details(f"Abschnitt {n}",inhalt,id_=f"abschnitt-{n}"))
         akte.append(H.details(H.esc(titel),spotify(nr)+"".join(abschnitte),offen=(nr==1)))
     erst=H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
@@ -96,6 +106,7 @@ def missionen2():
         if mm:
             svg=svgs[int(mm.group(1))]
             body+=H.figure(f"assets/{svg}",f"Karte Mission {mm.group(1)} auf Shinju.")
+            body+=H.details("Listen (Infinity Army)",listen_html(2,int(mm.group(1))))
         inhalt+=H.details(H.esc(titel),body)
     html=H.seite("Paper Flag — Missionsbuch Band 2","Fünf spielbare Missionen, PanOceania/Kestrel gegen Shindenbutai, Auto-Player, Classified zählt mit.",inhalt,"missionen2.html")
     return html.replace("Band 1 ·","Band 2 ·").replace("Open or Burn</a>","Paper Flag</a>")
@@ -110,6 +121,13 @@ def main():
             shutil.copy(src,base/"assets/img"/name)
         for svg in (ROOT/"missionsbuch-band2/svg").glob("*.svg"):
             shutil.copy(svg,base/"assets"/svg.name)
+        from PIL import Image
+        for n in range(1,281):
+            src=ROOT/f"bilder/abschnitte-band2/abschnitt-{n:03d}.webp"
+            dst=base/f"assets/img/band2-abschnitt-{n:03d}.webp"
+            im=Image.open(src).convert("RGB")
+            im.thumbnail((800,800))
+            im.save(dst,quality=80)
         (base/"roman2.html").write_text(roman2(figuren),encoding="utf-8")
         (base/"missionen2.html").write_text(missionen2(),encoding="utf-8")
         # PDFs + Ambient
@@ -134,6 +152,16 @@ def main():
               '<a class="pdf" href="pdf/Paper-Flag-Missionsbuch.pdf" download>PDF herunterladen · 21 Seiten · 0,2 MB</a></div>')
             t=t.replace("</main>",karten+"</main>")
             t=t.replace("46 Charaktere","56 Charaktere")
+        pdf=ROOT/"band2/Paper-Flag-Band2.pdf"
+        try:
+            from pypdf import PdfReader
+            seiten=len(PdfReader(str(pdf)).pages)
+        except Exception:
+            seiten=0
+        mb=f"{pdf.stat().st_size/1e6:.1f}".replace(".",",")
+        if seiten:
+            t=re.sub(r"(pdf/Paper-Flag-Band2\.pdf\" download>PDF herunterladen · )\d+ Seiten · [\d,]+ MB",
+                     rf"\g<1>{seiten} Seiten · {mb} MB",t)
             idx.write_text(t,encoding="utf-8")
     print("HTML Band2 gebaut, Figuren",len(figuren))
 

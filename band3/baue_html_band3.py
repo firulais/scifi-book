@@ -4,6 +4,8 @@ import html as htmlmod, json, re, shutil, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import baue_html as H
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools/army"))
+from listen_design import listen_html
 ROOT = H.ROOT
 DOCS = ROOT / "pages-upload/docs"
 SPOTIFY3 = {1:'1o15JkFViKtcQ6Jtf4UaMn',2:'52uysfFvJrnRlg9y1z9ryv',3:'4bpr3zQbYrTXhOem8S0rgl',4:'7L0ZMiZnqouEF2VwRriywK',5:'64b3yaJOLfUBoKPrZLcSQa'}
@@ -100,7 +102,9 @@ def missionen3():
         m = re.match(r"# (Mission \d[^\n]*|Anhang[^\n]*)", part)
         titel = m.group(1) if m else "Mission"; body = H.md_html(part)
         mm = re.match(r"# Mission (\d)", part)
-        if mm: body += H.figure(f"assets/{svgs[int(mm.group(1))]}", f"Karte Mission {mm.group(1)} auf der La Vuelta.")
+        if mm:
+            body += H.figure(f"assets/{svgs[int(mm.group(1))]}", f"Karte Mission {mm.group(1)} auf der La Vuelta.")
+            body += H.details("Listen (Infinity Army)", listen_html(3, int(mm.group(1))))
         inhalt += H.details(H.esc(titel), body)
     html = H.seite("Two Lieutenants — Missionsbuch Band 3", "Fünf spielbare Missionen, Mara gegen die Nomads-Liste, Auto-Player Tunguska, Classified zählt mit.", inhalt, "missionen3.html")
     html = html.replace("Band 1 ·", "Band 3 ·").replace("Open or Burn</a>", "Two Lieutenants</a>")

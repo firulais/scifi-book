@@ -4,6 +4,8 @@ import re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import baue_drei_buecher as B
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"tools/army"))
+from listen_design import listen_pdf_flow
 from reportlab.platypus import NextPageTemplate, PageBreak, Paragraph
 
 ROOT = B.ROOT
@@ -51,6 +53,7 @@ def build_missions3():
         m=re.match(r"# Mission (\d)",part)
         fl.append(NextPageTemplate("two"));fl.append(PageBreak());fl+=B.md_flow(part,JSA)
         if m:
+            fl+=listen_pdf_flow(3,int(m.group(1)),B,JSA)
             svg=svgs[int(m.group(1))]
             fl.append(NextPageTemplate("full"));fl.append(PageBreak())
             fl.append(B.heading(f"KARTE — MISSION {m.group(1)}: {AKTE[int(m.group(1))].upper()}",JSA,16,before=0))

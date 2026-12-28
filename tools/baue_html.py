@@ -1,0 +1,573 @@
+#!/usr/bin/env python3
+"""Baut die lesbare HTML-Seite aus denselben .md-Dateien wie die PDFs.
+SF-K13, Konzept KONZEPT-HTML.md. Keine Veröffentlichung, nur statische Dateien.
+"""
+import html, json, re, shutil, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent / "army"))
+from listen_design import listen_html
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "html"
+IMG = OUT / "assets" / "img"
+
+FARBEN = {
+    "PanOceania": "#4da3ff", "Shasvastii": "#57d977", "Nomads": "#ff9f43",
+    "O-12": "#ffd166", "Haqqislam": "#2ed3b7", "Yu Jing": "#ff6b6b",
+    "JSA": "#ff8fab", "Ariadna": "#c0a062", "Tohaa": "#b388ff",
+    "Combined Army": "#e5484d", "ALEPH": "#9ad1ff", "Zivil": "#b8c4ce",
+    "Hafen": "#7fb3d5", "Porto Azul": "#7fb3d5",
+}
+
+def esc(s): return html.escape(s, quote=True)
+
+def inline(s):
+    s = esc(s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<!\*)\*([^*\n]+?)\*(?!\*)", r"<em>\1</em>", s)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
+    return s
+
+def md_html(text, skip_prompt=True):
+    """Kleiner Markdown-Renderer: Überschriften, Absätze, Listen, Tabellen, Bilder."""
+    out, lines, i = [], text.splitlines(), 0
+    while i < len(lines):
+        line = lines[i].rstrip()
+        if skip_prompt and line.startswith("**Prompt-Profil:**"):
+            i += 1; continue
+        if not line.strip() or line.strip() == "---":
+            i += 1; continue
+        m = re.match(r"^(#{1,4})\s+(.*)", line)
+        if m:
+            lvl = min(len(m.group(1)) + 1, 5)
+            out.append(f"<h{lvl}>{inline(m.group(2))}</h{lvl}>"); i += 1; continue
+        if line.startswith("|") and i + 1 < len(lines) and re.match(r"^\|[\s:|-]+\|$", lines[i+1].strip()):
+            head = [c.strip() for c in line.strip("|").split("|")]
+            i += 2; rows = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")]); i += 1
+            th = "".join(f"<th>{inline(c)}</th>" for c in head)
+            tr = "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in rows)
+            out.append(f'<div class="tabelle"><table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>')
+            continue
+        if re.match(r"^\s*[-*]\s+", line) or re.match(r"^\s*\d+\.\s+", line):
+            ordered = bool(re.match(r"^\s*\d+\.\s+", line)); items = []
+            while i < len(lines) and (re.match(r"^\s*[-*]\s+", lines[i]) or re.match(r"^\s*\d+\.\s+", lines[i])):
+                items.append(re.sub(r"^\s*(?:[-*]|\d+\.)\s+", "", lines[i])); i += 1
+            tag = "ol" if ordered else "ul"
+            out.append(f"<{tag}>" + "".join(f"<li>{inline(x)}</li>" for x in items) + f"</{tag}>")
+            continue
+        if re.match(r"^!\[", line):
+            i += 1; continue  # Bilder werden gesondert mit Unterschrift gesetzt
+        if line.startswith("*") and line.endswith("*") and len(line) > 2 and "Bild" in line:
+            i += 1; continue  # alte Bildunterschrift aus .md, neue kommt aus BILDUNTERSCHRIFTEN.md
+        para = [line]; i += 1
+        while i < len(lines) and lines[i].strip() and not re.match(r"^(#{1,4}\s|\||\s*[-*]\s|\s*\d+\.\s|!\[|---$)", lines[i]):
+            para.append(lines[i].strip()); i += 1
+        out.append(f"<p>{inline(' '.join(para))}</p>")
+    return "\n".join(out)
+
+def bild(src: Path, zielname: str, max_breite=800):
+    """Verkleinertes WebP nach html/assets/img, gibt relativen Pfad zurück."""
+    ziel = IMG / zielname
+    ziel.parent.mkdir(parents=True, exist_ok=True)
+    if not ziel.exists() or ziel.stat().st_mtime < src.stat().st_mtime:
+        with Image.open(src) as im:
+            im = im.convert("RGB")
+            if im.width > max_breite:
+                im = im.resize((max_breite, round(im.height * max_breite / im.width)), Image.LANCZOS)
+            im.save(ziel, "WEBP", quality=75)
+    return f"assets/img/{zielname}"
+
+def figure(pfad, unterschrift):
+    return (f'<figure><img loading="lazy" src="{pfad}" alt="{esc(unterschrift)}">'
+            f"<figcaption>{esc(unterschrift)}</figcaption></figure>")
+
+def details(titel, inhalt, klasse="", offen=False, id_="", farbe=""):
+    style = f' style="--akzent:{farbe}"' if farbe else ""
+    idattr = f' id="{id_}"' if id_ else ""
+    return (f'<details class="klapp {klasse}"{idattr}{style}{" open" if offen else ""}>'
+            f"<summary>{titel}</summary><div class=\"klapp-inhalt\">{inhalt}</div></details>")
+
+def seite(titel, untertitel, inhalt, aktiv):
+    nav = "".join(
+        f'<a href="{d}"{" class=aktiv" if d == aktiv else ""}>{n}</a>'
+        for d, n in [("index.html", "Start"), ("roman.html", "Roman"),
+                     ("missionen.html", "Missionen"), ("charaktere.html", "Charaktere"),
+                     ("hoerbuch.html", "Hörbuch")])
+    return f"""<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+<div class="kopf"><a class="marke" href="index.html">Open or Burn</a>
+<nav>{nav}</nav>
+<button id="thema" type="button" aria-label="Hell oder dunkel umschalten">Hell/Dunkel</button></div>
+</header>
+<main>
+<p class="reihe">Band 1 · Infinity-Fan-Reihe · Autor: unclesrouge</p>
+<h1>{esc(titel)}</h1>
+<p class="untertitel">{esc(untertitel)}</p>
+{inhalt}
+</main>
+<footer>
+<p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
+Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
+"""
+
+CSS = """
+:root{--bg:#101418;--text:#e8edf2;--muted:#a7b4c0;--linie:#2c3944;--karte:#171e25;--akzent:#4da3ff}
+html[data-theme=light]{--bg:#fbfbf8;--text:#1c242c;--muted:#5a6a76;--linie:#d8dee3;--karte:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif}
+header{border-bottom:2px solid var(--akzent);position:sticky;top:0;background:var(--bg);z-index:5}
+.kopf{max-width:1080px;margin:auto;padding:.6rem 1rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.marke{font-weight:800;color:var(--akzent);text-decoration:none;text-transform:uppercase;letter-spacing:.04em}
+nav{display:flex;gap:.9rem;flex-wrap:wrap;margin-left:auto}
+nav a{color:var(--text);text-decoration:none}nav a.aktiv{color:var(--akzent);font-weight:700}
+button,input,select{font:inherit;color:var(--text);background:var(--karte);border:1px solid var(--linie);border-radius:.4rem;padding:.35rem .6rem}
+main{max-width:1080px;margin:auto;padding:1rem}
+.reihe{color:var(--akzent);text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;font-weight:700}
+h1{font-size:2.4rem;line-height:1.1;margin:.2rem 0;text-transform:uppercase}
+.untertitel{color:var(--muted);font-size:1.1rem}
+.karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1.5rem 0}
+.karte{border:1px solid var(--linie);border-top:3px solid var(--akzent);border-radius:.6rem;padding:1rem;background:var(--karte);color:var(--text);text-decoration:none}
+.karte h2{color:var(--akzent);margin:.2rem 0}
+details.klapp{border:1px solid var(--linie);border-radius:.6rem;margin:.7rem 0;background:var(--karte)}
+details.klapp>summary{cursor:pointer;padding:.8rem 1rem;font-weight:800;color:var(--akzent);text-transform:uppercase;letter-spacing:.03em;list-style:none}
+details.klapp>summary::-webkit-details-marker{display:none}
+details.klapp>summary::after{content:'▾';float:right}
+details.klapp[open]>summary::after{content:'▴'}
+.klapp-inhalt{padding:0 1rem 1rem;border-top:1px solid var(--akzent)}
+.klapp .klapp{background:transparent}
+figure{margin:1rem 0}img{max-width:100%;height:auto;border-radius:.5rem;display:block}
+figcaption{color:var(--muted);font-size:.9rem;margin-top:.35rem}
+.drei-bilder{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+.drei-bilder figure{margin:0}
+.entscheidungen{list-style:none;padding:0}
+.entscheidungen a{display:block;border:1px solid var(--linie);border-left:3px solid var(--akzent);border-radius:.4rem;padding:.6rem .8rem;margin:.5rem 0;color:var(--text);text-decoration:none}
+.entscheidungen a:hover{border-color:var(--akzent)}
+.tabelle{overflow-x:auto}table{border-collapse:collapse;width:100%}
+th,td{border-bottom:1px solid var(--linie);padding:.4rem .6rem;text-align:left;vertical-align:top}
+th{color:var(--akzent)}
+.filter{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}
+.filter input[type=search]{flex:1;min-width:180px}
+.zustand label{display:block;margin:.5rem 0}.zustand input{width:100%}
+footer{max-width:1080px;margin:2rem auto;padding:1rem;border-top:2px solid var(--akzent);color:var(--muted);font-size:.9rem}
+.lesespalte{max-width:760px}
+@media(max-width:640px){h1{font-size:1.8rem}.drei-bilder{grid-template-columns:1fr 1fr 1fr;gap:.4rem}figcaption{font-size:.75rem}}
+
+img{cursor:zoom-in}
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:9999;display:none;flex-direction:column;align-items:center;justify-content:center;padding:12px}
+#lightbox.offen{display:flex}
+#lightbox img{max-width:100%;max-height:82vh;width:auto;height:auto;object-fit:contain;cursor:zoom-out;border-radius:8px}
+#lightbox figcaption{color:#eee;max-width:90vw;text-align:center;margin-top:10px;font-size:14px}
+#lightbox .lb-knopf{position:absolute;top:14px;background:rgba(255,255,255,.12);color:#fff;border:none;border-radius:50%;width:46px;height:46px;font-size:24px;cursor:pointer}
+#lb-zu{right:14px}#lb-zurueck{left:14px;top:50%}#lb-weiter{right:14px;top:50%}
+"""
+
+JS = """
+const wurzel=document.documentElement;
+const gespeichert=localStorage.getItem('dwc-thema');
+if(gespeichert)wurzel.dataset.theme=gespeichert;
+document.getElementById('thema').addEventListener('click',()=>{
+  wurzel.dataset.theme=wurzel.dataset.theme==='dark'?'light':'dark';
+  localStorage.setItem('dwc-thema',wurzel.dataset.theme);});
+function oeffne(id){
+  const ziel=document.getElementById(id); if(!ziel)return;
+  let el=ziel; while(el){ if(el.tagName==='DETAILS')el.open=true; el=el.parentElement; }
+  ziel.scrollIntoView({behavior:'smooth',block:'start'});
+  localStorage.setItem('dwc-abschnitt',id);
+}
+document.querySelectorAll('a[data-abschnitt]').forEach(a=>{
+  a.addEventListener('click',e=>{e.preventDefault();oeffne(a.dataset.abschnitt);
+    history.replaceState(null,'','#'+a.dataset.abschnitt);});});
+if(location.hash)oeffne(location.hash.slice(1));
+else{const letzte=localStorage.getItem('dwc-abschnitt');
+  const knopf=document.getElementById('weiterlesen');
+  if(letzte&&knopf){knopf.hidden=false;knopf.addEventListener('click',()=>oeffne(letzte));}}
+document.querySelectorAll('[data-zustand]').forEach(feld=>{
+  const schluessel='dwc-zustand-'+feld.dataset.zustand;
+  feld.value=localStorage.getItem(schluessel)||'';
+  feld.addEventListener('input',()=>localStorage.setItem(schluessel,feld.value));});
+const suche=document.getElementById('suche'), fraktion=document.getElementById('fraktion');
+function filtern(){
+  const q=(suche?.value||'').toLowerCase(), f=fraktion?.value||'';
+  document.querySelectorAll('[data-figur]').forEach(el=>{
+    el.style.display=(!q||el.dataset.figur.includes(q))&&(!f||el.dataset.fraktion===f)?'':'none';});
+  const z=document.getElementById('treffer');
+  if(z)z.textContent=[...document.querySelectorAll('[data-figur]')].filter(e=>e.style.display!=='none').length+' Charaktere';
+}
+suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',filtern); filtern();
+// Lightbox: Bild antippen zeigt es bildschirmfüllend, wie heute üblich.
+(function(){
+  const box=document.createElement('div');box.id='lightbox';
+  box.innerHTML='<button class="lb-knopf" id="lb-zu" aria-label="Schließen">\u00d7</button>'
+    +'<button class="lb-knopf" id="lb-zurueck" aria-label="Vorheriges Bild">\u2039</button>'
+    +'<figure><img alt=""><figcaption></figcaption></figure>'
+    +'<button class="lb-knopf" id="lb-weiter" aria-label="Nächstes Bild">\u203a</button>';
+  document.body.appendChild(box);
+  const gross=box.querySelector('img'), text=box.querySelector('figcaption');
+  let bilder=[], index=0;
+  function zeigen(){
+    gross.src=bilder[index].src; gross.alt=bilder[index].alt||'';
+    const cap=bilder[index].closest('figure')?.querySelector('figcaption');
+    text.textContent=cap?cap.textContent:(bilder[index].alt||'');
+    box.querySelector('#lb-zurueck').style.visibility=bilder.length>1?'visible':'hidden';
+    box.querySelector('#lb-weiter').style.visibility=bilder.length>1?'visible':'hidden';
+  }
+  function oeffnen(bild){
+    const gruppe=bild.closest('.drei-bilder,.drei-bilder-roman,details,main,body');
+    bilder=[...(gruppe||document).querySelectorAll('img')].filter(b=>b.src&&!b.closest('#lightbox'));
+    index=Math.max(0,bilder.indexOf(bild));
+    zeigen(); box.classList.add('offen'); document.body.style.overflow='hidden';
+  }
+  function schliessen(){box.classList.remove('offen');document.body.style.overflow='';}
+  document.addEventListener('click',e=>{
+    const bild=e.target.closest('img');
+    if(bild&&!bild.closest('#lightbox')&&!bild.closest('.chip')){oeffnen(bild);return;}
+    if(e.target===box||e.target===gross)schliessen();
+  });
+  box.querySelector('#lb-zu').addEventListener('click',schliessen);
+  box.querySelector('#lb-zurueck').addEventListener('click',()=>{index=(index-1+bilder.length)%bilder.length;zeigen();});
+  box.querySelector('#lb-weiter').addEventListener('click',()=>{index=(index+1)%bilder.length;zeigen();});
+  document.addEventListener('keydown',e=>{
+    if(!box.classList.contains('offen'))return;
+    if(e.key==='Escape')schliessen();
+    if(e.key==='ArrowLeft')box.querySelector('#lb-zurueck').click();
+    if(e.key==='ArrowRight')box.querySelector('#lb-weiter').click();
+  });
+  let startX=null;
+  box.addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true});
+  box.addEventListener('touchend',e=>{
+    if(startX===null||bilder.length<2)return;
+    const dx=e.changedTouches[0].clientX-startX;
+    if(Math.abs(dx)>50)(dx<0?box.querySelector('#lb-weiter'):box.querySelector('#lb-zurueck')).click();
+    startX=null;
+  },{passive:true});
+})();
+
+"""
+
+def unterschriften():
+    text = (ROOT / "BILDUNTERSCHRIFTEN.md").read_text(encoding="utf-8")
+    roman = {}
+    for m in re.finditer(r"^- Abschnitt (\d+) · (.+)$", text, re.M):
+        roman[int(m.group(1))] = f"Abschnitt {m.group(1)} · {m.group(2)}"
+    missionen = re.findall(r"^- ((?:Karte zu Mission|Marker|Zustandsblatt|Befehlsketten|Das politische).+)$", text, re.M)
+    figuren, aktuell = {}, None
+    teil = text.split("## Charakterbuch", 1)[1]
+    for zeile in teil.splitlines():
+        if zeile.startswith("### "):
+            aktuell = zeile[4:].strip(); figuren[aktuell] = []
+        elif aktuell and zeile.startswith("- "):
+            figuren[aktuell].append(zeile[2:].strip())
+    return roman, missionen, figuren
+
+FIGUR_JEN = None
+def figuren_daten():
+    global FIGUR_JEN
+    if FIGUR_JEN is None:
+        pfad = ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json"
+        FIGUR_JEN = json.loads(pfad.read_text(encoding="utf-8")) if pfad.exists() else []
+    return FIGUR_JEN
+
+def figuren_chips(text):
+    treffer = []
+    for figur in figuren_daten():
+        namen = [figur["name"]]
+        teile = figur["name"].split()
+        if len(teile) > 1:
+            namen.append(teile[-1])
+        for name in namen:
+            pos = text.find(name)
+            if pos >= 0:
+                treffer.append((pos, figur))
+                break
+    if not treffer:
+        return ""
+    chips = "".join(
+        f'<button class="chip" type="button" onclick="zeigeFigurRoman({f["nr"]},this)">'
+        f'<img loading="lazy" src="{f["bilder"][0]}" alt="{esc(f["name"])}">{esc(f["name"])}</button>'
+        for _pos, f in sorted(treffer, key=lambda x: x[0]))
+    return ('<details class="klapp"><summary>Figuren in diesem Abschnitt</summary>'
+            f'<div class="klapp-inhalt"><div class="chips">{chips}</div>'
+            '<div class="figurkarte"></div></div></details>')
+
+FIGUR_SCRIPT = """
+<style>
+.chips{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+.chip{display:flex;flex-direction:column;align-items:center;gap:4px;width:76px;background:none;border:none;color:inherit;cursor:pointer;font-size:12px}
+.chip img{width:66px;height:66px;object-fit:cover;border-radius:50%;border:2px solid var(--akzent)}
+.drei-bilder-roman{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:10px 0}
+.drei-bilder-roman img{width:100%;height:130px;object-fit:cover;border-radius:8px}
+.drei-bilder-roman figcaption{font-size:11px;opacity:.75;text-align:center}
+</style>
+<script>
+const FIGUREN = __FIGUREN__;
+function zeigeFigurRoman(nr, knopf){
+  const f = FIGUREN.find(x => x.nr === nr);
+  if(!f) return;
+  const ziel = knopf.closest('.klapp-inhalt').querySelector('.figurkarte');
+  const bilder = f.bilder.map((b,i) =>
+    '<figure><img loading="lazy" src="' + b + '" alt="' + f.name + '"><figcaption>'
+    + ['Referenz','Stimmung','Freizeit'][i] + '</figcaption></figure>').join('');
+  const teile = Object.entries(f.abschnitte).map(([k,v]) =>
+    '<details class="klapp"><summary>' + k + '</summary><div class="klapp-inhalt"><p>'
+    + v + '</p></div></details>').join('');
+  ziel.innerHTML = '<h3>' + f.name + '</h3><p><strong>' + f.rolle + '</strong></p>'
+    + '<div class="drei-bilder-roman">' + bilder + '</div>' + teile
+    + '<p><a href="charaktere.html">Ganze Figur auf der Charaktere-Seite</a></p>';
+}
+</script>
+"""
+
+
+SPOTIFY_AKTE = {1: '408STC21xpDS91DBPj534W', 2: '6uCndvqO1FeqAr1bZQVDzF', 3: '2wTq4ojObGp0cpd4V1q0M8', 4: '4dg42arBMh9YbONXzWLAcw', 5: '3WnlX633u4g69IETGrWF3G'}
+def spotify_embed(akt):
+    pid = SPOTIFY_AKTE.get(akt)
+    if not pid:
+        return ""
+    return ('<details class="klapp"><summary>Musik zu Akt ' + str(akt) + ' (Spotify)</summary>'
+            '<div class="klapp-inhalt"><iframe style="border-radius:12px" '
+            f'src="https://open.spotify.com/embed/playlist/{pid}?utm_source=generator&theme=0" '
+            'width="100%" height="352" frameborder="0" loading="lazy" '
+            'allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>'
+            '<p>Ohne Spotify-Login etwa 30 Sekunden Vorschau je Song, eingeloggt ganz.</p>'
+            '</div></details>')
+
+
+def baue_roman(caps):
+    akte = []
+    for nr in range(1, 6):
+        text = (ROOT / f"band1/manuskript/akt{nr}.md").read_text(encoding="utf-8")
+        titel = text.splitlines()[0].lstrip("# ").strip()
+        teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
+        abschnitte = []
+        for i in range(1, len(teile), 2):
+            n, body = int(teile[i]), teile[i + 1]
+            entscheidungen, rest = [], []
+            for zeile in body.splitlines():
+                m = re.match(r"^\*\*(?:\[(\d+)\]|\[Weiter → (\d+)\])\*\*\s*(.*?)(?:\s*→\s*(\d+))?$", zeile.strip())
+                if m:
+                    ziel = m.group(4) or m.group(2)
+                    label = m.group(3) or "Weiter"
+                    entscheidungen.append((int(ziel), label))
+                else:
+                    rest.append(zeile)
+            img = bild(ROOT / f"bilder/abschnitte/abschnitt-{n:03d}.webp", f"abschnitt-{n:03d}.webp")
+            wahl = ""
+            if entscheidungen:
+                wahl = '<ul class="entscheidungen">' + "".join(
+                    f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">{inline(l)} → Abschnitt {z}</a></li>'
+                    for z, l in entscheidungen) + "</ul>"
+            wirkung = ""
+            if entscheidungen:
+                zeilen = "".join(
+                    f'<li>{inline(l)}'
+                    + (' <strong>Default · Auto weiter</strong>' if i == 0 else '')
+                    + f' → Abschnitt {z}</li>'
+                    for i, (z, l) in enumerate(entscheidungen))
+                wirkung = ('<details class="klapp"><summary>Auswirkungen für die Mission</summary>'
+                           '<div class="klapp-inhalt"><p>Was deine Entscheidung hier für die '
+                           'Mission des Akts verändert. Würfel verändern nur die Missionslage, '
+                           'nie direkt den Textweg.</p><ul>' + zeilen + '</ul></div></details>')
+            inhalt = figure(img, caps.get(n, f"Abschnitt {n}")) + figuren_chips(body) + md_html("\n".join(rest)) + wahl + wirkung
+            abschnitte.append(details(f"Abschnitt {n}", inhalt, id_=f"abschnitt-{n}"))
+        akte.append(details(esc(titel), spotify_embed(nr) + "".join(abschnitte), offen=(nr == 1)))
+    zustand_felder = ["Alarmstufe (0–3)", "Zeit / Frist", "Zielpunkte", "Ruf PanOceania",
+                      "Ruf Shasvastii", "Schulden (wer, bei wem)", "Informationen",
+                      "Ausrüstung", "Verletzungen und psychische Belastung", "Gedenkliste"]
+    zustand = ('<div class="zustand"><p>Wird lokal in deinem Browser gespeichert.</p>' + "".join(
+        f'<label>{esc(f)}<input data-zustand="{esc(f)}"></label>' for f in zustand_felder) +
+        md_html((ROOT / "band1/ZUSTANDSBLATT.md").read_text(encoding="utf-8")) + "</div>")
+    erst = md_html((ROOT / "band1/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
+    inhalt = (figure(bild(ROOT/"bilder/titel/titel-roman.webp","titel-roman.webp",1000),"Titelbild Roman · Mara Voss und Sshae im Regen von Porto Azul.")+'<p><button id="weiterlesen" type="button" hidden>Weiterlesen, wo du warst</button></p>'
+              '<div class="lesespalte">' + "".join(akte) +
+              details("Zustandsblatt", zustand) +
+              details("Erstvorkommen-Register", erst) + "</div>" + FIGUR_SCRIPT.replace("__FIGUREN__", json.dumps(figuren_daten(), ensure_ascii=False)))
+    return seite("Roman", "280 Abschnitte in fünf Akten. Entscheidungen sind Links, "
+                 "Würfel verändern nur die Missionslage, nie direkt den Textweg.", inhalt, "roman.html")
+
+def baue_missionen(caps):
+    text = (ROOT / "missionsbuch/MISSIONSBUCH.md").read_text(encoding="utf-8")
+    kopf, rest = text.split("# Mission 1", 1)
+    rest = "# Mission 1" + rest
+    teile = re.split(r"^# Mission (\d+) — (.+)$", rest, flags=re.M)
+    zuordnung = [("Mission Objectives", ["Ziele und Zielpunkte"]),
+                 ("Forces and Deployment", ["Schauplatz und Aufstellung", "Teams und Figuren"]),
+                 ("Scenario Special Rules", ["Ablauf", "Spezialisten und Zivilisten"]),
+                 ("End of the Mission", ["Ausgangsstufen"])]
+    bloecke = []
+    einfuehrung = re.split(r"^## ", kopf, flags=re.M)[1:]
+    for teil in einfuehrung:
+        t, _, b = teil.partition("\n")
+        bloecke.append(details(esc(t.strip()), md_html(b)))
+    for i in range(1, len(teile), 3):
+        nr, titel, body = int(teile[i]), teile[i + 1].strip(), teile[i + 2]
+        schluss = ""
+        if nr == 5 and "## Wertung" in body:
+            body, schluss = body.split("## Wertung", 1)
+            schluss = "## Wertung" + schluss
+        abschnitte = {}
+        for teil in re.split(r"^## ", body, flags=re.M)[1:]:
+            t, _, b = teil.partition("\n")
+            abschnitte[t.strip()] = b
+        innen = ""
+        briefing = ""
+        for name in ["Zweite Sicht", "Briefing"]:
+            if name in abschnitte:
+                briefing += f"<h3>{name}</h3>" + md_html(abschnitte.pop(name))
+        innen += details("Briefing — zweite Sicht", briefing)
+        for ziel, quellen in zuordnung:
+            inhalt = ""
+            for q in quellen:
+                for name in list(abschnitte):
+                    if name == q or name.startswith("Auto-Player"):
+                        if ziel == "Scenario Special Rules" or name == q:
+                            inhalt += f"<h3>{esc(name)}</h3>" + md_html(abschnitte.pop(name))
+            if ziel == "Forces and Deployment":
+                svg = sorted((ROOT / "missionsbuch/svg").glob(f"mission{nr}-*.svg"))[0]
+                shutil.copy(svg, OUT / "assets" / svg.name)
+                cap = caps[nr - 1] if nr - 1 < len(caps) else f"Karte zu Mission {nr}"
+                inhalt += (f'<figure><img loading="lazy" src="assets/{svg.name}" alt="{esc(cap)}">'
+                           f"<figcaption>{esc(cap)}</figcaption></figure>")
+            if inhalt:
+                innen += details(ziel, inhalt)
+        for name, b in abschnitte.items():  # nichts verlieren
+            innen += details(esc(name), md_html(b))
+        innen += details("Listen (Infinity Army)", listen_html(1, nr))
+        bloecke.append(details(f"Mission {nr} — {esc(titel)}", innen, offen=(nr == 1),
+                               farbe="#57d977" if nr % 2 == 0 else "#4da3ff"))
+        if schluss:
+            for teil in re.split(r"^## ", schluss, flags=re.M)[1:]:
+                t, _, b = teil.partition("\n")
+                bloecke.append(details(esc(t.strip()), md_html(b)))
+    for name, cap_i in [("marker.svg", 5), ("zustandsblatt.svg", 6)]:
+        shutil.copy(ROOT / "missionsbuch/svg" / name, OUT / "assets" / name)
+        cap = caps[cap_i] if cap_i < len(caps) else name
+        bloecke.append(details(esc(cap.split(":")[0]),
+                       f'<figure><img loading="lazy" src="assets/{name}" alt="{esc(cap)}">'
+                       f"<figcaption>{esc(cap)}</figcaption></figure>"))
+    bloecke.insert(0, figure(bild(ROOT/"bilder/titel/titel-missionsbuch.webp","titel-missionsbuch.webp",1000),"Titelbild Missionsbuch · Mara, Denis und Lina am warmen Container."))
+    return seite("Missionsbuch", "Fünf Missionen, PanOceania gegen Shasvastii, immer mit "
+                 "zweiter Sicht und Auto-Player. Classified-Punkte zählen mit, Maximum 55.",
+                 "".join(bloecke), "missionen.html")
+
+def baue_charaktere(caps):
+    text = (ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
+    teile = re.split(r"^## (\d+)\. (.+)$", text, flags=re.M)
+    figuren, fraktionen = [], set()
+    for i in range(1, len(teile), 3):
+        nr, name, body = int(teile[i]), teile[i + 1].strip(), teile[i + 2]
+        bilder = re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", body)
+        rolle_m = re.search(r"^\*\*(.+?)\*\*$", body, re.M)
+        rolle = rolle_m.group(1) if rolle_m else ""
+        fraktion = rolle.split("·")[0].strip()
+        fraktionen.add(fraktion)
+        farbe = next((v for k, v in FARBEN.items() if fraktion.startswith(k)), "#b8c4ce")
+        unterschriften = caps.get(name, [])
+        figuren_html = '<div class="drei-bilder">'
+        for j, (alt, pfad) in enumerate(bilder[:3]):
+            src = (ROOT / "charakterbuch" / pfad).resolve()
+            cap = unterschriften[j] if j < len(unterschriften) else alt
+            figuren_html += figure(bild(src, f"figur-{nr:02d}-{j+1}.webp", 600), cap)
+        figuren_html += "</div>"
+        # Felder nach **Label:** trennen
+        felder, aktuell, puffer = {}, "Beschreibung", []
+        for zeile in body.splitlines():
+            m = re.match(r"^\*\*([^*]+):\*\*\s*(.*)$", zeile)
+            if m and not zeile.startswith("**Prompt-Profil"):
+                felder.setdefault(aktuell, []).extend(puffer); puffer = []
+                aktuell = m.group(1).strip()
+                if m.group(2): puffer.append(m.group(2))
+            elif zeile.startswith("**Prompt-Profil"):
+                continue
+            else:
+                puffer.append(zeile)
+        felder.setdefault(aktuell, []).extend(puffer)
+        gruppen = [("Beschreibung", ["Beschreibung", "Leben und Familie", "Preis", "Andenken", "Beziehungen"]),
+                   ("Werdegang", [k for k in felder if k.startswith("Werdegang")]),
+                   ("Hierarchie", ["Hierarchie"]),
+                   ("Roman: Open or Burn", ["Roman: Open or Burn", "Der warme Container"]),
+                   ("Freizeit", ["Freizeit"])]
+        innen = f"<p><strong>{esc(rolle)}</strong></p>" + figuren_html
+        verwendet = set()
+        for titel, keys in gruppen:
+            inhalt = ""
+            for k in keys:
+                if k in felder:
+                    verwendet.add(k)
+                    inhalt += md_html("\n".join(felder[k]))
+            if inhalt:
+                innen += details(titel, inhalt)
+        for k, v in felder.items():
+            if k not in verwendet and md_html("\n".join(v)).strip():
+                innen += details(esc(k), md_html("\n".join(v)))
+        suchtext = esc((name + " " + rolle).lower())
+        figuren.append(
+            f'<div data-figur="{suchtext}" data-fraktion="{esc(fraktion)}">'
+            + details(f"{nr}. {esc(name)}", innen, farbe=farbe) + "</div>")
+    optionen = "".join(f'<option>{esc(f)}</option>' for f in sorted(fraktionen))
+    kopf = (f'<div class="filter"><input type="search" id="suche" placeholder="Name oder Rolle suchen">'
+            f'<select id="fraktion"><option value="">Alle Fraktionen</option>{optionen}</select>'
+            f'<span id="treffer"></span></div>')
+    grafiken = ""
+    for datei, titel in [("befehlskette.svg", "Befehlsketten"), ("politik.svg", "Politisches System")]:
+        shutil.copy(ROOT / "charakterbuch/svg" / datei, OUT / "assets" / datei)
+        grafiken += details(titel, f'<figure><img loading="lazy" src="assets/{datei}" '
+                            f'alt="{titel}"><figcaption>{titel} — Grafik aus dem Charakterbuch.</figcaption></figure>')
+    return seite("Charakterbuch", "46 Charaktere mit Beschreibung, Werdegang, Hierarchie, "
+                 "Container-Kontakt und Freizeit. Drei Bilder je Figur.",
+                 figure(bild(ROOT/"bilder/titel/titel-charakterbuch.webp","titel-charakterbuch.webp",1000),"Titelbild Charakterbuch · Mara, Sshae, Ithil und Vorn.") + kopf + "".join(figuren) + grafiken, "charaktere.html")
+
+def main():
+    (OUT / "assets").mkdir(parents=True, exist_ok=True)
+    IMG.mkdir(parents=True, exist_ok=True)
+    roman_caps, mission_caps, figur_caps = unterschriften()
+    (OUT / "assets/style.css").write_text(CSS, encoding="utf-8")
+    (OUT / "assets/app.js").write_text(JS, encoding="utf-8")
+    karten = "".join(
+        f'<div class="karte"><a href="{d}"><h2>{t}</h2></a><p>{b}</p>'
+        f'<a class="pdf" href="{d}">{online}</a> '
+        + (f'<a class="pdf" href="pdf/{pdf}" download>PDF herunterladen · {info}</a>' if pdf else '')
+        + '</div>' for d, t, b, pdf, info, online in [
+            ("roman.html", "Roman", "280 Abschnitte in fünf Akten, Entscheidungen als Links, "
+             "Stimmungsbild je Abschnitt, Zustandsblatt lokal gespeichert.",
+             "Open-or-Burn-Band1.pdf", "185 Seiten · 18 MB", "Online lesen"),
+            ("missionen.html", "Missionsbuch", "Fünf spielbare Missionen mit zweiter Sicht, "
+             "Auto-Player, SVG-Karten und Ausgangsstufen.",
+             "Open-or-Burn-Missionsbuch.pdf", "21 Seiten · 0,2 MB", "Online spielen"),
+            ("charaktere.html", "Charakterbuch", "46 Charaktere, drei Bilder je Figur, "
+             "Werdegang, Hierarchie, Container-Kontakt und Freizeit.",
+             "Open-or-Burn-Charakterbuch.pdf", "51 Seiten · 14 MB", "Online ansehen"),
+            ("hoerbuch.html", "Hörbuch", "Spieler mit Auto weiter auf dem Haupttrack, "
+             "Text mitlesen, Auswirkungen für die Mission und Figuren mit Bildern. "
+             "Audio entsteht lokal mit build.bat.", "", "", "Online hören")])
+    karten = ('<style>.karte a{text-decoration:none}.pdf{display:inline-block;margin-top:.6rem;'
+              'padding:.55rem .9rem;border:1px solid var(--akzent);border-radius:.5rem;'
+              'color:var(--akzent);font-weight:700}</style>') + karten
+    cover = bild(ROOT / "bilder/titel/titel-roman.webp", "titel-roman.webp", 1000)
+    titel_m = bild(ROOT / "bilder/titel/titel-missionsbuch.webp", "titel-missionsbuch.webp", 1000)
+    titel_c = bild(ROOT / "bilder/titel/titel-charakterbuch.webp", "titel-charakterbuch.webp", 1000)
+    start = figure(cover, "Titelbild Roman · Mara Voss und Sshae im Regen von Porto Azul.") + figure(titel_m, "Titelbild Missionsbuch · Mara, Denis und Lina am warmen Container.") + figure(titel_c, "Titelbild Charakterbuch · Mara, Sshae, Ithil und Vorn.") + f'<div class="karten">{karten}</div>'
+    (OUT / "index.html").write_text(seite(
+        "Open or Burn", "Band 1: PanOceania gegen Shasvastii in Porto Azul. "
+        "Schön, aber mit Preis. Ein playable book für Erwachsene.", start, "index.html"), encoding="utf-8")
+    (OUT / "roman.html").write_text(baue_roman(roman_caps), encoding="utf-8")
+    (OUT / "missionen.html").write_text(baue_missionen(mission_caps), encoding="utf-8")
+    (OUT / "charaktere.html").write_text(baue_charaktere(figur_caps), encoding="utf-8")
+    print("HTML gebaut:", OUT)
+
+if __name__ == "__main__":
+    main()
