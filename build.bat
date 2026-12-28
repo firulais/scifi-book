@@ -2,7 +2,7 @@
 chcp 65001 >nul
 setlocal
 cd /d "%~dp0"
-title Build - Der warme Container
+title Build - Open or Burn
 
 rem Aufruf ohne Argument: Menue. Mit Argument direkt, z. B. build.bat phase1
 rem Argumente: check probe phase1 phase2 alles assemble player
@@ -50,7 +50,7 @@ if not "%~1"=="" (
 :menu
 echo.
 echo ============================================
-echo  Build - Der warme Container, Band 1
+echo  Build - Open or Burn, Band 1
 echo ============================================
 echo  1  Pruefen (Manuskript, Haupttrack, Zahlen)
 echo  2  Stimmproben erzeugen (Abschnitt 1, 6 Stimmen)

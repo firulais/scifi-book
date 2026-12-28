@@ -251,3 +251,10 @@ Ehrliche Grenzen: Synthese-Stimme ist kein Schauspieler; Betonung in Dialogen, I
 - `release.bat` im Wurzelverzeichnis erstellt lokal ein Release-Paket unter `release/` als ZIP mit Spieler-Seite, HTML-Seiten, Audiodateien falls vorhanden, linearen Akt-Dateien/M4B falls vorhanden, Anleitung und SHA-256-Prüfsummen. Kein Upload, keine Veröffentlichung durch die Datei; ein GitHub-Release macht Rinaldo selbst, wenn er will.
 - Nicht ins Git: Audiodateien, Cache, Piper-Modelle, `.venv-hoerbuch`, Release-ZIPs (`.gitignore`).
 - Quellen aus dem Netz und Infinity-Regelwerke bleiben lokal ausserhalb des Repositorys und werden nicht mitcommittet.
+
+
+## Titel Band 1: OPEN OR BURN (Rinaldo 2026-12-28)
+
+- Rinaldo fand „Der warme Container“ als Romantitel zu schwach und wählte nach Dire-Foes-Vorbildern (Flee or Die, Blindspot, Datacash) den Codenamen-Titel **Open or Burn**.
+- Gilt für Roman, Missionsbuch, Charakterbuch, Hörbuch, HTML-Seite und PDFs (Dateinamen `Open-or-Burn-*.pdf`).
+- Akt 1 und Mission 1 behalten den Titel „Der warme Container“, ebenso der Figuren-Abschnitt „Der warme Container:“ im Charakterbuch, weil dort der Container selbst das Thema ist.

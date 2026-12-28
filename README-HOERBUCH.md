@@ -1,4 +1,4 @@
-# Hörbuch lokal bauen — Der warme Container, Band 1
+# Hörbuch lokal bauen — Open or Burn, Band 1
 
 Alles läuft auf deinem Rechner. Muse produziert kein Audio.
 
@@ -35,7 +35,7 @@ betroffenen Stücke neu.
 - `hoerbuch/spielbar/akt1..5/abschnitt-XXX.mp3` — 280 Tracks,
   Haupttext plus Entscheidungs-Outro.
 - `hoerbuch/linear/akt1..5-*.mp3` — lineare Fassung aus dem Default-Pfad,
-  dazu `der-warme-container.m4b` mit Kapitelmarken und
+  dazu `open-or-burn.m4b` mit Kapitelmarken und
   `haupttrack-auto-weiter.m3u`.
 - `docs/hoerbuch.html` — Spieler mit Auto-weiter-Schalter,
   Textfeld „Text mitlesen“, Feld „Auswirkungen für die Mission“,

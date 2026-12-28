@@ -1,4 +1,4 @@
-# Der warme Container — Band 1
+# Open or Burn — Band 1
 
 Sci-Fi-/Infinity-Fan-Reihe, gratis, nicht-kommerziell, klar inoffiziell.
 Autor: **unclesrouge**. Eigener Text, eigene Figuren, eigene Bilder.

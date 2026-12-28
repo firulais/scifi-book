@@ -2,7 +2,7 @@
 chcp 65001 >nul
 setlocal
 cd /d "%~dp0"
-title Release - Der warme Container
+title Release - Open or Burn
 
 rem Erstellt lokal ein Release-Paket unter release\ als ZIP.
 rem Kein Upload, keine Veroeffentlichung.
@@ -13,7 +13,7 @@ if "%VERSION%"=="" (
   for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyy-MM-dd"') do set VERSION=%%i
 )
 
-set ZIEL=release\der-warme-container-%VERSION%
+set ZIEL=release\open-or-burn-%VERSION%
 if exist "%ZIEL%" (
   echo Ordner %ZIEL% existiert schon. Abbruch, nichts ueberschrieben.
   pause
@@ -47,7 +47,7 @@ if exist README.md copy /Y README.md "%ZIEL%\" >nul
 rem Release-Notizen
 powershell -NoProfile -Command ^
   "$d='%ZIEL%'; $dateien=Get-ChildItem $d -Recurse -File;" ^
-  "$zeilen=@('Der warme Container, Band 1','Version: %VERSION%'," ^
+  "$zeilen=@('Open or Burn, Band 1','Version: %VERSION%'," ^
   "'Autor: unclesrouge','Gratis Fan-Artikel, inoffiziell, nicht-kommerziell',''," ^
   "'Dateien: ' + $dateien.Count);" ^
   "$zeilen | Set-Content -Encoding UTF8 (Join-Path $d 'RELEASE-NOTIZEN.txt')"
@@ -60,7 +60,7 @@ powershell -NoProfile -Command ^
   "  \"$h  $rel\" } | Set-Content -Encoding UTF8 (Join-Path $d 'SHA256SUMS.txt')"
 
 rem ZIP packen
-set ZIP=release\der-warme-container-%VERSION%.zip
+set ZIP=release\open-or-burn-%VERSION%.zip
 powershell -NoProfile -Command ^
   "Compress-Archive -Path '%ZIEL%\*' -DestinationPath '%ZIP%' -Force"
 
