@@ -65,6 +65,14 @@ table.wirk td:last-child{text-align:right;font-weight:700}
     <div><strong>Auto weiter</strong><div id="autoText"></div></div>
     <button class="schalter an" id="auto" aria-label="Auto weiter umschalten"><i></i></button>
   </div>
+  <div class="zeile">
+    <div><strong>Hintergrundmusik</strong><div>Ambient-Fläche je Akt, wird unter der Stimme leiser</div></div>
+    <button class="schalter" id="musik" aria-label="Hintergrundmusik umschalten"><i></i></button>
+  </div>
+  <div class="zeile"><span>Musik-Lautstärke</span>
+    <input type="range" id="musikLaut" min="0" max="100" value="45">
+  </div>
+  <audio id="ambient" loop preload="none"></audio>
   <div class="zeile"><span>Tempo</span>
     <select id="tempo"><option value="0.9">0,9×</option><option value="1" selected>1,0×</option>
     <option value="1.1">1,1×</option><option value="1.25">1,25×</option></select>
@@ -92,10 +100,21 @@ let aktuell = zustand.abschnitt || 1;
 let auto = zustand.auto !== false;
 let verlauf = zustand.verlauf || [aktuell];
 let missionOffen = null;
+let musikAn = zustand.musik === true;
+const ambient = $('ambient');
+function musikAktualisieren(){
+  const a = abschnitt(aktuell);
+  const ziel = 'assets/audio/ambient-akt' + a.akt + '.mp3';
+  if(!ambient.src.endsWith(ziel)) ambient.src = ziel;
+  $('musik').classList.toggle('an', musikAn);
+  const basis = $('musikLaut').value / 100 * 0.6;
+  ambient.volume = audio.paused ? basis : basis * 0.35;  // Ducking
+  if(musikAn) ambient.play().catch(()=>{}); else ambient.pause();
+}
 
 function speichern(){ localStorage.setItem('hoerbuch-band1', JSON.stringify(
   {abschnitt: aktuell, auto, verlauf, zeit: audio.currentTime,
-   tempo: $('tempo').value,
+   tempo: $('tempo').value, musik: musikAn,
    offen: ['figurenFeld','textFeld','wirkFeld'].filter(id => $(id).open)})); }
 function fmt(s){ if(!isFinite(s)) return '0:00';
   return Math.floor(s/60) + ':' + String(Math.floor(s%60)).padStart(2,'0'); }
@@ -200,6 +219,7 @@ function zeige(n){
        </button>`).join('')
     : '<p>Ende von Band 1.</p>';
   audio.src = audioPfad(n);
+  if(typeof musikAktualisieren === 'function') musikAktualisieren();
   audio.playbackRate = parseFloat($('tempo').value);
   speichern();
 }
@@ -236,11 +256,13 @@ $('balken').addEventListener('input', e => {
   if(audio.duration) audio.currentTime = e.target.value / 1000 * audio.duration;
 });
 $('play').onclick = () => audio.paused ? audio.play() : audio.pause();
-audio.addEventListener('play', () => $('play').textContent = '❚❚');
-audio.addEventListener('pause', () => { $('play').textContent = '▶'; speichern(); });
+audio.addEventListener('play', () => { $('play').textContent = '❚❚'; musikAktualisieren(); });
+audio.addEventListener('pause', () => { $('play').textContent = '▶'; speichern(); musikAktualisieren(); });
 $('zurueck').onclick = () => audio.currentTime = Math.max(0, audio.currentTime - 15);
 $('vor').onclick = () => audio.currentTime += 15;
 $('auto').onclick = () => { auto = !auto; zeige(aktuell); };
+$('musik').onclick = () => { musikAn = !musikAn; speichern(); musikAktualisieren(); };
+$('musikLaut').oninput = () => musikAktualisieren();
 $('tempo').onchange = () => { audio.playbackRate = parseFloat($('tempo').value); speichern(); };
 $('thema').onclick = () => {
   const h = document.documentElement;
