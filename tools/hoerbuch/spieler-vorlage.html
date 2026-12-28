@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hörbuch — Open or Burn</title>
+<title>Hörbuch — __TITEL__</title>
 <link rel="stylesheet" href="assets/style.css">
 <style>
 .spieler{border:1px solid var(--linie,#444);border-radius:14px;padding:16px;margin:16px 0}
@@ -27,7 +27,7 @@ details.klapp summary{cursor:pointer;font-weight:700;color:#4da3ff}
 .chip{display:flex;flex-direction:column;align-items:center;gap:4px;width:76px;background:none;border:none;color:inherit;cursor:pointer;font-size:12px}
 .chip img{width:66px;height:66px;object-fit:cover;border-radius:50%;border:2px solid #4da3ff}
 .drei{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:10px 0}
-.drei img{width:100%;height:130px;object-fit:cover;border-radius:8px}
+.drei img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
 .drei figcaption{font-size:11px;opacity:.75;text-align:center}
 figure{margin:0}
 table.wirk{width:100%;border-collapse:collapse}
@@ -49,17 +49,17 @@ img{cursor:zoom-in}
 </style>
 </head>
 <body>
-<header><div class="kopf"><a class="marke" href="index.html">Open or Burn</a>
-<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html">Charaktere</a><a href="zeitlinie.html">Zeitlinie</a><a href="hoerbuch.html" class="aktiv">Hörbuch</a></nav>
+<header><div class="kopf"><a class="marke" href="index.html">Playable Books Human Sphere</a>
+<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html">Charaktere</a><a href="zeitlinie.html">Zeitlinie</a><a href="hoerbuch.html">1 Hörbuch</a><a href="hoerbuch2.html">2 Hörbuch</a><a href="hoerbuch3.html">3 Hörbuch</a><a href="hoerbuch-shasvastii.html">Shas Hörbuch</a></nav>
 <button id="thema" type="button">Hell/Dunkel</button></div></header>
 <main>
-<p class="reihe">Band 1 · Infinity-Fan-Reihe · Autor: unclesrouge · gratis, inoffizieller Fan-Artikel</p>
+<p class="reihe">__LABEL__ · Infinity-Fan-Reihe · Autor: unclesrouge · gratis, inoffizieller Fan-Artikel</p>
 <h1>Hörbuch</h1>
 <p class="untertitel">280 Abschnitte wie im Buch. Auto weiter liest den Haupttrack per Default bis zu Ende.</p>
 
 <section class="spieler" id="spieler">
   <div class="meta" id="meta">Akt 1 · Abschnitt 1</div>
-  <h2 id="titel">Open or Burn</h2>
+  <h2 id="titel">__TITEL__</h2>
   <div id="stand"></div>
   <img class="abschnittbild" id="bild" alt="Stimmungsbild des Abschnitts">
   <audio id="audio" preload="metadata"></audio>
@@ -104,8 +104,9 @@ img{cursor:zoom-in}
 <script>
 const DATEN = /*__DATEN__*/null;
 const $ = id => document.getElementById(id);
+document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')===DATEN.config.spieler)a.classList.add('aktiv')});
 const audio = $('audio');
-let zustand = JSON.parse(localStorage.getItem('hoerbuch-band1') || '{}');
+let zustand = JSON.parse(localStorage.getItem('hoerbuch-__SPIELER__') || '{}');
 let aktuell = zustand.abschnitt || 1;
 let auto = zustand.auto !== false;
 let verlauf = zustand.verlauf || [aktuell];
@@ -114,7 +115,7 @@ let musikAn = zustand.musik === true;
 const ambient = $('ambient');
 function musikAktualisieren(){
   const a = abschnitt(aktuell);
-  const ziel = 'assets/audio/ambient-akt' + a.akt + '.mp3';
+  const ziel = 'assets/audio/' + DATEN.config.ambient + a.akt + '.mp3';
   if(!ambient.src.endsWith(ziel)) ambient.src = ziel;
   $('musik').classList.toggle('an', musikAn);
   const basis = $('musikLaut').value / 100 * 0.6;
@@ -122,7 +123,7 @@ function musikAktualisieren(){
   if(musikAn) ambient.play().catch(()=>{}); else ambient.pause();
 }
 
-function speichern(){ localStorage.setItem('hoerbuch-band1', JSON.stringify(
+function speichern(){ localStorage.setItem('hoerbuch-__SPIELER__', JSON.stringify(
   {abschnitt: aktuell, auto, verlauf, zeit: audio.currentTime,
    tempo: $('tempo').value, musik: musikAn,
    offen: ['figurenFeld','textFeld','wirkFeld'].filter(id => $(id).open)})); }
@@ -130,7 +131,7 @@ function fmt(s){ if(!isFinite(s)) return '0:00';
   return Math.floor(s/60) + ':' + String(Math.floor(s%60)).padStart(2,'0'); }
 function abschnitt(n){ return DATEN.abschnitte[String(n)]; }
 function aktTitel(n){ return DATEN.akte[n-1].titel; }
-function audioPfad(n){ return (auto ? 'assets/audio/haupt/' : 'assets/audio/')
+function audioPfad(n){ return DATEN.audio_basis + (auto ? 'haupt/' : '')
   + 'abschnitt-' + String(n).padStart(3,'0') + '.mp3'; }
 function vertont(n){ return true; } // fehlende Dateien meldet der Spieler unten
 
@@ -226,11 +227,11 @@ function zeigeMission(akt){
     <details class="klapp" open><summary>Mission ansehen</summary>
       <img src="assets/${m.svg}" alt="Karte ${m.titel}">
       ${wirkungenHTML()}
-      <p><a href="missionen.html">Mission auf der Missionen-Seite öffnen</a></p>
+      <p><a href="${DATEN.config.missionen}">Mission auf der Missionen-Seite öffnen</a></p>
     </details>
     <button class="wahl" onclick="missionWeiter()">Weiter mit Akt ${akt+1}</button>
     </div>`;
-  audio.src = `assets/audio/mission${akt}-briefing.mp3`;
+  audio.src = DATEN.audio_basis + `mission${akt}-briefing.mp3`;
   audio.play().catch(()=>{});
 }
 window.missionWeiter = function(){
@@ -246,7 +247,7 @@ function zeige(n){
   $('stand').textContent = hauptPos >= 0
     ? `Haupttrack ${hauptPos+1} von ${DATEN.haupttrack.length}`
     : 'Nebenweg, danach wieder Default';
-  $('bild').src = 'assets/img/abschnitt-' + String(n).padStart(3,'0') + '.webp';
+  $('bild').src = 'assets/img/' + DATEN.config.bild + String(n).padStart(3,'0') + '.webp';
   $('auto').classList.toggle('an', auto);
   $('autoText').textContent = auto
     ? 'An: Haupttrack läuft per Default bis zu Ende, Outros übersprungen'
@@ -278,7 +279,7 @@ function zeige(n){
          ? '<span class="default">Default · Auto weiter</span> · ' : ''}${
          e.wirkung ? e.wirkung + ' · ' : ''}→ Abschnitt ${e.ziel}</small>
        </button>`).join('')
-    : '<p>Ende von Band 1.</p>';
+    : '<p>Ende.</p>';
   audio.src = audioPfad(n);
   if(typeof musikAktualisieren === 'function') musikAktualisieren();
   audio.playbackRate = parseFloat($('tempo').value);
@@ -294,12 +295,12 @@ window.waehle = function(ziel){ geheZu(ziel, true); };
 
 audio.addEventListener('ended', () => {
   // Gelesen-Marker: fertig gehört zählt als gelesen (Band 1, gleicher Speicher wie Roman)
-  try{const k='open-or-burn-gelesen-band1';const liste=new Set(JSON.parse(localStorage.getItem(k)||'[]'));
+  try{const k='open-or-burn-gelesen-' + DATEN.config.gelesen;const liste=new Set(JSON.parse(localStorage.getItem(k)||'[]'));
   liste.add(aktuell);localStorage.setItem(k,JSON.stringify([...liste].sort((a,b)=>a-b)));}catch(e){}
   if(missionOffen) return;
   const a = abschnitt(aktuell);
   if(!auto) return;               // Stopp, Hörer entscheidet
-  if(!a.default){ return; }       // Ende Band 1
+  if(!a.default){ return; }       // Ende
   const naechster = abschnitt(a.default);
   if(naechster.akt !== a.akt){    // Aktwechsel: Zwischenkapitel Mission
     verlauf.push(a.default); aktuell = a.default;

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Hörbuch-Build Band 1 "Open or Burn" - läuft lokal auf Rinaldos Rechner.
+Hörbuch-Build Playable Books Human Sphere (Band 1/2/3/Shasvastii) - läuft lokal auf Rinaldos Rechner.
 
 Erzeugt aus denselben Manuskript-Dateien wie Buch und HTML-Seite:
   - Phase 1: die 100 Default-Abschnitte des Haupttracks (je Akt 20)
@@ -37,13 +37,45 @@ CACHE = OUT / "cache"
 DOCS = ROOT / "docs"
 AUDIO_DOCS = DOCS / "assets" / "audio"
 
-AKTE = [
-    (1, "Der warme Container", 1, 56),
-    (2, "Die Klinik ohne Namen", 57, 112),
-    (3, "Wegwerfagenten", 113, 168),
-    (4, "Samen", 169, 224),
-    (5, "Was rettet und tötet", 225, 280),
-]
+# Band-Konfiguration: --band band1|band2|band3|shasvastii
+# Audio getrennt: Band 1 wie bisher docs/assets/audio/, andere darunter.
+BAENDER = {
+ "band1": dict(titel="Open or Burn", label="Band 1 · PanO Track", band_wort="eins",
+   manuskript="band1/manuskript", audio="", spieler="hoerbuch.html",
+   ambient="ambient-akt", bild="abschnitt-", missionen="missionen.html",
+   gelesen="band1", svg=["mission1-hafen.svg","mission2-klinik.svg","mission3-wegwerfagenten.svg","mission4-samen.svg","mission5-silk-anlage.svg"]),
+ "band2": dict(titel="Paper Flag", label="Band 2", band_wort="zwei",
+   manuskript="band2/manuskript", audio="band2", spieler="hoerbuch2.html",
+   ambient="ambient-band2-akt", bild="band2-abschnitt-", missionen="missionen2.html",
+   gelesen="band2", svg=["mission1-konvoi.svg","mission2-zeremonie.svg","mission3-veteranenlager.svg","mission4-sandtrap.svg","mission5-namensliste.svg"]),
+ "band3": dict(titel="Two Lieutenants", label="Band 3", band_wort="drei",
+   manuskript="band3/manuskript", audio="band3", spieler="hoerbuch3.html",
+   ambient="ambient-band3-akt", bild="band3-abschnitt-", missionen="missionen3.html",
+   gelesen="band3", svg=["mission1-liste.svg","mission2-mario.svg","mission3-zwei-befehle.svg","mission4-sin-eater.svg","mission5-293-punkte.svg"]),
+ "shasvastii": dict(titel="Open or Burn — Shasvastii-Track", label="Band 1 · Shasvastii-Track", band_wort="eins",
+   manuskript="band1-shasvastii/manuskript", audio="shasvastii", spieler="hoerbuch-shasvastii.html",
+   ambient="ambient-akt", bild="shasvastii-abschnitt-", missionen="missionen.html",
+   gelesen="band1-shasvastii", svg=["mission1-hafen.svg","mission2-klinik.svg","mission3-wegwerfagenten.svg","mission4-samen.svg","mission5-silk-anlage.svg"]),
+}
+BAND = "band1"
+CFG = BAENDER[BAND]
+AKTE = [(1,"",1,56),(2,"",57,112),(3,"",113,168),(4,"",169,224),(5,"",225,280)]
+def setze_band(band):
+    global BAND, CFG, MANUSKRIPT, OUT, CACHE, AUDIO_DOCS, AKTE
+    BAND = band; CFG = BAENDER[band]
+    MANUSKRIPT = ROOT / CFG["manuskript"]
+    OUT = ROOT / "hoerbuch" / band
+    CACHE = OUT / "cache"
+    AUDIO_DOCS = DOCS / "assets" / "audio" / CFG["audio"] if CFG["audio"] else DOCS / "assets" / "audio"
+    akte=[]
+    for n,von,bis in [(1,1,56),(2,57,112),(3,113,168),(4,169,224),(5,225,280)]:
+        pfad = MANUSKRIPT / f"akt{n}.md"; titel=f"Akt {n}"
+        if pfad.exists():
+            m=re.search(r"^# Akt \d+:\s*(.+)$", pfad.read_text(encoding="utf-8"), re.M)
+            if m: titel=m.group(1).strip()
+        akte.append((n,titel,von,bis))
+    AKTE = akte
+
 
 ZAHLWORTE = {
     0: "null", 1: "eins", 2: "zwei", 3: "drei", 4: "vier", 5: "fünf",
@@ -180,7 +212,7 @@ def haupttext(a: Abschnitt, ansage: bool) -> str:
 
 def outro_text(a: Abschnitt) -> str:
     if not a.entscheidungen:
-        return ("Ende von Band eins. Open or Burn, von unclesrouge. "
+        return (f"Ende von Band {CFG['band_wort']}. {CFG['titel']}, von unclesrouge. "
                "Ein gratis Fan-Artikel, inoffiziell.")
     if len(a.entscheidungen) == 1 and a.entscheidungen[0][0] == "Weiter":
         return f"Weiter mit Abschnitt {zahlwort(a.entscheidungen[0][2])}."
@@ -197,7 +229,7 @@ def outro_text(a: Abschnitt) -> str:
 def akt_ansage(akt_nr: int) -> str:
     titel = AKTE[akt_nr - 1][1]
     if akt_nr == 1:
-        return ("Open or Burn. Band eins. Von unclesrouge. "
+        return (f"{CFG['titel']}. Band {CFG['band_wort']}. Von unclesrouge. "
                 "Ein gratis Fan-Artikel, inoffiziell, eigener Text, eigene Figuren. "
                 f"Akt eins: {titel}.")
     return f"Akt {zahlwort(akt_nr)}: {titel}."
@@ -419,28 +451,12 @@ def produziere(abschnitte, nummern, engine, stimme, tempo, ansage=True):
     return ergebnis
 
 
-MISSIONEN = [
-    (1, "Der warme Container", "mission1-hafen.svg",
-     "Zwischenkapitel. Mission eins: Der warme Container. "
-     "Container am Hafen von Porto Azul sichern und den Inhalt identifizieren, "
-     "bevor andere ihn holen. Zweite Sicht: Die Shasvastii schützen, was darin lebt."),
-    (2, "Die Klinik ohne Namen", "mission2-klinik.svg",
-     "Zwischenkapitel. Mission zwei: Die Klinik ohne Namen. "
-     "Patienten und Daten sichern, ohne die Klinik zum Schlachtfeld zu machen. "
-     "Zweite Sicht: Die Shasvastii beobachten, wer hier wirklich behandelt wird."),
-    (3, "Wegwerfagenten", "mission3-wegwerfagenten.svg",
-     "Zwischenkapitel. Mission drei: Wegwerfagenten. "
-     "Die eigenen Leute herausholen, bevor sie geopfert werden. "
-     "Zweite Sicht: Die Zelle entscheidet, wen sie verrät und wen sie rettet."),
-    (4, "Samen", "mission4-samen.svg",
-     "Zwischenkapitel. Mission vier: Samen. "
-     "Den Samen sichern oder vernichten, jede Seite zahlt einen Preis. "
-     "Zweite Sicht: Für die Shasvastii ist der Samen kein Ziel, sondern ein Zeuge."),
-    (5, "Was rettet und tötet", "mission5-silk-anlage.svg",
-     "Zwischenkapitel. Mission fünf: Was rettet und tötet. "
-     "Die Silk-Anlage entscheidet, wer lebt und wer zahlt. "
-     "Zweite Sicht: Auch die Shasvastii müssen wählen, was sie retten."),
-]
+def missionen():
+    return [(n, titel, CFG["svg"][n-1],
+             f"Zwischenkapitel. Mission {zahlwort(n)}: {titel}. "
+             f"Die Mission zu Akt {zahlwort(n)} von {CFG['titel']} wird am Tisch gespielt; "
+             "beide Seiten haben ihre Sicht, ihren Preis und ihre Geheimnisse.")
+            for n, titel, _v, _b in AKTE]
 
 
 def assemble(abschnitte, engine, stimme, tempo):
@@ -454,6 +470,9 @@ def assemble(abschnitte, engine, stimme, tempo):
                            f"abschnitt-{nr:03d}-outro", outro_text(a))
         if haupt.exists() and outro.exists():
             vorhanden[nr] = (haupt, outro)
+        elif (AUDIO_DOCS / f"abschnitt-{nr:03d}.mp3").exists() and \
+                (AUDIO_DOCS / "haupt" / f"abschnitt-{nr:03d}.mp3").exists():
+            vorhanden[nr] = (AUDIO_DOCS / "haupt" / f"abschnitt-{nr:03d}.mp3", None)
     print(f"Vertont: {len(vorhanden)} von 280 Abschnitten "
           f"(Haupttrack {sum(1 for n in pfad if n in vorhanden)} von {len(pfad)})")
     if not vorhanden:
@@ -461,11 +480,13 @@ def assemble(abschnitte, engine, stimme, tempo):
 
     # Spielbare Tracks + Haupttext-Dateien für den Spieler
     for nr, (haupt, outro) in sorted(vorhanden.items()):
+        if outro is None:
+            continue  # schon in docs/assets/audio, nichts kopieren
         akt = abschnitte[nr].akt
         track = OUT / "spielbar" / f"akt{akt}" / f"abschnitt-{nr:03d}.mp3"
         zusammenfuegen([haupt, outro], track, pause_ms=600, metadaten={
             "title": f"Abschnitt {nr}", "artist": "unclesrouge",
-            "album": "Open or Burn", "track": str(nr)})
+            "album": CFG["titel"], "track": str(nr)})
         ziel_docs = AUDIO_DOCS / f"abschnitt-{nr:03d}.mp3"
         ziel_docs.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(track, ziel_docs)
@@ -474,12 +495,13 @@ def assemble(abschnitte, engine, stimme, tempo):
         shutil.copyfile(haupt, haupt_docs)
 
     # Missions-Briefings als eigene Snippets
-    for akt_nr, titel, _svg, text in MISSIONEN:
-        briefing, _ = synthetisiere(f"mission{akt_nr}-briefing", text,
-                                    engine, stimme, tempo)
+    for akt_nr, titel, _svg, text in missionen():
         ziel = AUDIO_DOCS / f"mission{akt_nr}-briefing.mp3"
-        ziel.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(briefing, ziel)
+        if not (ziel.exists() and ziel.stat().st_size > 1000):
+            briefing, _ = synthetisiere(f"mission{akt_nr}-briefing", text,
+                                        engine, stimme, tempo)
+            ziel.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(briefing, ziel)
 
     # Keine linearen Duplikate (Platz sparen, Rinaldo 2026-12-28):
     # Auto-weiter nutzt dieselben Haupttext-Dateien ueber die Playlist.
@@ -547,6 +569,8 @@ def baue_player(abschnitte):
                     if abschnitte[nr].akt == n)
         lesezeit[n] = (worte, round(worte / 190))
     daten = {
+        "config": {k: CFG[k] for k in ("titel","label","spieler","ambient","bild","missionen","gelesen")},
+        "audio_basis": "assets/audio/" + (CFG["audio"] + "/" if CFG["audio"] else ""),
         "akte": [{"nr": n, "titel": t, "von": v, "bis": b,
                   "lesezeit_worte": lesezeit[n][0],
                   "lesezeit_minuten": lesezeit[n][1]}
@@ -555,13 +579,15 @@ def baue_player(abschnitte):
         "abschnitte": daten_abschnitte,
         "figuren": figuren,
         "missionen": [{"akt": a, "titel": t, "svg": s}
-                      for a, t, s, _x in MISSIONEN],
+                      for a, t, s, _x in missionen()],
     }
     vorlage = (TOOL_DIR / "spieler-vorlage.html").read_text(encoding="utf-8")
     html = vorlage.replace("/*__DATEN__*/null",
                            json.dumps(daten, ensure_ascii=False))
+    html = html.replace("__TITEL__", CFG["titel"]).replace("__LABEL__", CFG["label"])
+    html = html.replace("__SPIELER__", CFG["spieler"])
     DOCS.mkdir(parents=True, exist_ok=True)
-    ziel = DOCS / "hoerbuch.html"
+    ziel = DOCS / CFG["spieler"]
     ziel.write_text(html, encoding="utf-8")
     print(f"Spieler geschrieben: {ziel} "
           f"({len(pfad)} Haupttrack-Abschnitte, {len(figuren)} Figuren)")
@@ -587,8 +613,13 @@ def main():
     parser.add_argument("--engine", default=einstellung("engine", "edge"))
     parser.add_argument("--stimme", default=einstellung("stimme", "de-DE-KatjaNeural"))
     parser.add_argument("--tempo", type=int, default=einstellung("tempo", 0))
+    parser.add_argument("--band", choices=sorted(BAENDER), default="band1")
+    parser.add_argument("--force", action="store_true",
+                        help="auch schon vorhandene Audios neu erzeugen")
     args = parser.parse_args()
-
+    setze_band(args.band)
+    print(f"Band: {args.band} ({CFG['titel']}), Manuskript {MANUSKRIPT}, "
+          f"Audio {AUDIO_DOCS}, Spieler docs/{CFG['spieler']}")
     abschnitte = lade_manuskript()
     pfad = default_pfad(abschnitte)
 
@@ -651,7 +682,16 @@ def main():
             nummern = sorted(abschnitte)
             print(f"Alle {len(nummern)} Abschnitte, "
                   f"{args.engine}/{args.stimme}")
-        produziere(abschnitte, nummern, args.engine, args.stimme, args.tempo)
+        if not args.force:
+            offen = [n for n in nummern if not (
+                (AUDIO_DOCS / f"abschnitt-{n:03d}.mp3").exists() and
+                (AUDIO_DOCS / "haupt" / f"abschnitt-{n:03d}.mp3").exists())]
+            if len(offen) < len(nummern):
+                print(f"  {len(nummern)-len(offen)} Abschnitte schon vertont, "
+                      "uebersprungen (--force erzeugt neu).")
+            nummern = offen
+        if nummern:
+            produziere(abschnitte, nummern, args.engine, args.stimme, args.tempo)
         assemble(abschnitte, args.engine, args.stimme, args.tempo)
         baue_player(abschnitte)
         print("\nFertig. Spieler lokal öffnen mit start-player.bat, "
