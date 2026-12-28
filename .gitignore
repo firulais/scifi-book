@@ -1,6 +1,5 @@
 .venv-hoerbuch/
 hoerbuch/
-docs/assets/audio/
 __pycache__/
 *.pyc
 
