@@ -376,3 +376,13 @@ Konzept ist ausgearbeitet. Gesamtfreigabe einholen: Danach
 selbständig abarbeiten bis fertiger Roman mit Missionsbuch,
 Charakterbuch-Erweiterung, Bildern, HTML und Hörbuch-Phase 1,
 wie bei Band 1.
+
+## Umsetzung 2026-12-28 (Gesamtfreigabe)
+
+- Roman 280 Abschnitte, Missionsbuch 5 Missionen, Charakterbuch
+  56 Figuren mit Hierarchie-Fortschreibung und Befehlskette Band 2.
+- Spotify-Playlists (privat erstellt, Rinaldo macht öffentlich):
+  Akt 1 6l7Rf3ljyktx7TnUV7V9BW, Akt 2 5iGM9LzaJItk7dJYQy7Dip,
+  Akt 3 3Qmo4XbMiDM6MOa3LNxj75, Akt 4 40XQdaj6vUKz3qcOXacwPW,
+  Akt 5 5a5sOIu0fULVQbSVa5G0N8.
+- Ambient-Loops Shinju: ambient-band2-akt1..5.mp3.
