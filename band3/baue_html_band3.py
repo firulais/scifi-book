@@ -89,8 +89,7 @@ def roman3(figuren):
       + H.FIGUR_SCRIPT.replace("__FIGUREN__", json.dumps(figuren, ensure_ascii=False)))
     html = H.seite("Two Lieutenants — Roman Band 3", "280 Abschnitte in fünf Akten auf der La Vuelta. Mara Voss und die Liste mit zwei Lieutenants. Entscheidungen sind Links, Würfel verändern nur die Missionslage.", inhalt, "roman3.html")
     html = html.replace("Band 1 ·", "Band 3 ·").replace("Open or Burn</a>", "Two Lieutenants</a>")
-    return html.replace('<a href="roman.html">Roman</a><a href="missionen.html">Missionen</a>',
-                        '<a href="roman.html">Band 1</a><a href="roman2.html">Band 2</a><a href="roman3.html">Band 3</a>')
+    return html
 
 def missionen3():
     text = (ROOT/"missionsbuch-band3/MISSIONSBUCH-BAND3.md").read_text(encoding="utf-8")
@@ -108,8 +107,7 @@ def missionen3():
         inhalt += H.details(H.esc(titel), body)
     html = H.seite("Two Lieutenants — Missionsbuch Band 3", "Fünf spielbare Missionen, Mara gegen die Nomads-Liste, Auto-Player Tunguska, Classified zählt mit.", inhalt, "missionen3.html")
     html = html.replace("Band 1 ·", "Band 3 ·").replace("Open or Burn</a>", "Two Lieutenants</a>")
-    return html.replace('<a href="roman.html">Roman</a><a href="missionen.html">Missionen</a>',
-                        '<a href="roman.html">Band 1</a><a href="roman2.html">Band 2</a><a href="roman3.html">Band 3</a>')
+    return html
 
 def charaktere(figuren):
     esc = lambda s: htmlmod.escape(str(s))
@@ -138,7 +136,7 @@ def charaktere(figuren):
 .drei-bilder img{{width:100%;height:180px;object-fit:cover;border-radius:8px}}
 </style></head><body>
 <header><div class="kopf"><a class="marke" href="index.html">Open or Burn</a>
-<nav><a href="index.html">Start</a><a href="roman.html">Band 1</a><a href="roman2.html">Band 2</a><a href="roman3.html">Band 3</a><a href="charaktere.html" class=aktiv>Charaktere</a><a href="hoerbuch.html">Hörbuch</a></nav>
+<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html" class=aktiv>Charaktere</a><a href="hoerbuch.html">Hörbuch</a></nav>
 <button id="thema" type="button">Hell/Dunkel</button></div></header>
 <main>
 <p class="reihe">Charakterbuch · Band 1, 2 und 3</p>
@@ -223,7 +221,6 @@ def main():
     # Startseite: Band-3-Block vor reihenweitem Charakterbuch, Nav + Zahlen
     idx = DOCS/"index.html"; t = idx.read_text(encoding="utf-8")
     if "roman3.html" not in t:
-        t = t.replace('<a href="roman2.html">Band 2</a>', '<a href="roman2.html">Band 2</a><a href="roman3.html">Band 3</a>')
         rs, rm = pdf_info(ROOT/"band3/Two-Lieutenants-Band3.pdf")
         ms, mm = pdf_info(ROOT/"missionsbuch-band3/Two-Lieutenants-Missionsbuch.pdf")
         block = f'''<section class="band">

@@ -93,8 +93,10 @@ def details(titel, inhalt, klasse="", offen=False, id_="", farbe=""):
 def seite(titel, untertitel, inhalt, aktiv):
     nav = "".join(
         f'<a href="{d}"{" class=aktiv" if d == aktiv else ""}>{n}</a>'
-        for d, n in [("index.html", "Start"), ("roman.html", "Roman"),
-                     ("missionen.html", "Missionen"), ("charaktere.html", "Charaktere"),
+        for d, n in [("index.html", "Start"), ("roman.html", "1 Roman"),
+                     ("missionen.html", "1 Missionen"), ("roman2.html", "2 Roman"),
+                     ("missionen2.html", "2 Missionen"), ("roman3.html", "3 Roman"),
+                     ("missionen3.html", "3 Missionen"), ("charaktere.html", "Charaktere"),
                      ("hoerbuch.html", "Hörbuch")])
     return f"""<!DOCTYPE html>
 <html lang="de" data-theme="dark">
