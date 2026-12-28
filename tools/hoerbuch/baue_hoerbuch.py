@@ -309,35 +309,56 @@ def piper_stueck(text, stimme, tempo, ziel_wav: Path):
 
 def zusammenfuegen(dateien, ziel: Path, pause_ms=450, bitrate="32k",
                    metadaten=None):
-    """Audiodateien mit Pause dazwischen zu einer MP3 zusammenfügen."""
+    """Audiodateien mit Pause dazwischen zu einer MP3 zusammenfügen.
+
+    WAV-Zwischenstufe statt MP3-Concat direkt in libmp3lame: ffmpeg 8.1
+    bricht sonst mit "inadequate AVFrame plane padding" ab (MP3-Priming/
+    negative Startzeit der Teilstücke). Jeder Teil wird erst als WAV
+    (24 kHz mono, aresample async) dekodiert, dann zusammengefügt und
+    erst am Ende einmal als MP3 kodiert.
+    """
     ziel.parent.mkdir(parents=True, exist_ok=True)
     if len(dateien) == 1 and not metadaten and pause_ms == 0:
         shutil.copyfile(dateien[0], ziel)
         return ziel
     liste = ziel.with_suffix(".liste.txt")
-    zeilen = []
-    stille = None
-    if pause_ms:
-        stille = CACHE / f"stille-{pause_ms}ms.mp3"
-        if not stille.exists():
-            CACHE.mkdir(parents=True, exist_ok=True)
-            lauf([ffmpeg(), "-y", "-f", "lavfi",
-                  "-i", "anullsrc=r=24000:cl=mono",
-                  "-t", str(pause_ms / 1000), "-b:a", bitrate, str(stille)])
-    for i, d in enumerate(dateien):
-        if i and stille:
-            zeilen.append(f"file '{stille.resolve()}'")
-        zeilen.append(f"file '{Path(d).resolve()}'")
-    liste.write_text("\n".join(zeilen), encoding="utf-8")
-    cmd = [ffmpeg(), "-y", "-f", "concat", "-safe", "0", "-i", str(liste),
-           "-ac", "1", "-ar", "24000", "-b:a", bitrate]
-    for schluessel, wert in (metadaten or {}).items():
-        cmd += ["-metadata", f"{schluessel}={wert}"]
-    cmd.append(str(ziel))
+    temps = []
     try:
+        stille = None
+        if pause_ms:
+            CACHE.mkdir(parents=True, exist_ok=True)
+            stille = CACHE / f"stille-{pause_ms}ms.wav"
+            if not stille.exists():
+                lauf([ffmpeg(), "-y", "-f", "lavfi",
+                      "-i", "anullsrc=r=24000:cl=mono",
+                      "-t", str(pause_ms / 1000),
+                      "-c:a", "pcm_s16le", str(stille)])
+        zeilen = []
+        for i, d in enumerate(dateien):
+            if i and stille:
+                zeilen.append(f"file '{stille.resolve()}'")
+            wav = ziel.with_name(f"{ziel.stem}-zwischen{i}.wav")
+            temps.append(wav)
+            lauf([ffmpeg(), "-y", "-i", str(d), "-vn",
+                  "-af", "aresample=24000:async=1:first_pts=0",
+                  "-ac", "1", "-ar", "24000",
+                  "-c:a", "pcm_s16le", str(wav)])
+            zeilen.append(f"file '{wav.resolve()}'")
+        liste.write_text("\n".join(zeilen), encoding="utf-8")
+        cmd = [ffmpeg(), "-y", "-f", "concat", "-safe", "0",
+               "-i", str(liste), "-vn",
+               "-af", "aresample=24000:async=1:first_pts=0,"
+                      "asetnsamples=n=1152:p=1",
+               "-ac", "1", "-ar", "24000",
+               "-c:a", "libmp3lame", "-b:a", bitrate]
+        for schluessel, wert in (metadaten or {}).items():
+            cmd += ["-metadata", f"{schluessel}={wert}"]
+        cmd.append(str(ziel))
         lauf(cmd)
     finally:
         liste.unlink(missing_ok=True)
+        for t in temps:
+            t.unlink(missing_ok=True)
     return ziel
 
 
@@ -357,12 +378,10 @@ def synthetisiere(name, text, engine, stimme, tempo):
                 if engine == "edge":
                     asyncio.run(edge_stueck(teil, stimme, tempo, teil_pfad))
                 elif engine == "piper":
-                    wav = teil_pfad.with_suffix(".wav")
-                    piper_stueck(teil, stimme, tempo, wav)
-                    lauf([ffmpeg(), "-y", "-i", str(wav),
-                          "-ac", "1", "-ar", "24000", "-b:a", "32k",
-                          str(teil_pfad)])
-                    wav.unlink(missing_ok=True)
+                    # WAV direkt weitergeben, zusammenfuegen kodiert
+                    # erst am Ende einmal MP3 (kein MP3-Concat).
+                    teil_pfad = teil_pfad.with_suffix(".wav")
+                    piper_stueck(teil, stimme, tempo, teil_pfad)
                 else:
                     sys.exit(f"FEHLER: Unbekannte Engine '{engine}' "
                              "(edge oder piper in einstellungen.json)")
