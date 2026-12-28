@@ -86,3 +86,10 @@ header.hat-menue nav a:first-child{border-top:none}
 .zustand-auto-feld{display:block;margin:.5rem 0}
 .zustand-auto-feld span{display:block;font-weight:700;color:var(--akzent);margin-bottom:.2rem}
 .zustand-auto-feld textarea{width:100%;box-sizing:border-box;font:inherit;padding:.4rem .6rem;border:1px solid var(--linie);border-radius:.4rem;background:var(--bg);color:var(--text)}
+.zustand-erklaerung{display:block;color:var(--muted);font-size:.88em;line-height:1.35;margin:.15rem 0 .35rem;font-weight:400}
+.zustand-werte{margin:.4rem 0}
+.zustand-werte summary{cursor:pointer;font-weight:700;color:var(--akzent)}
+.zustand-werte li{margin:.25rem 0}
+.zustand-erklaerung-klapp{margin:.15rem 0 .4rem;font-weight:400}
+.zustand-erklaerung-klapp summary{cursor:pointer;color:var(--akzent);font-size:.9em}
+.zustand-erklaerung-klapp p{color:var(--muted);margin:.3rem 0;line-height:1.45}

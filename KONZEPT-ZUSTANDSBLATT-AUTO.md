@@ -48,3 +48,12 @@ Jede Entscheidung mit Wirkung in eckigen Klammern muss so formuliert
 sein, dass sie automatisch ins Zustandsblatt übernommen werden kann:
 Kategorie vor dem Doppelpunkt (Information/Beziehung/Schuld/Ruf/Zeit/
 Alarmstufe/…), Zahlen als +1/−1. Gilt ab sofort für alle Bände.
+
+## Erklärung je Wert zum Aufklappen (Rinaldo 2026-12-28)
+Jeder Wert im Zustandsblatt (alle Bände/Tracks) hat eine aufklappbare
+Erklärung „Was bedeutet das?" direkt am Feld, mit mehr Text: was der
+Wert ist, wodurch er sich ändert und was er bewirkt. Dazu Übersicht
+„Was bedeuten die Werte?" oben im Zustandsblatt, jeder Wert einzeln
+aufklappbar. Lesertext, keine Regelsprache. Umgesetzt in
+`docs/assets/app.js`/`style.css`, synchron in `tools/baue_html.py`,
+gilt für Automatik-Felder und händische Felder.

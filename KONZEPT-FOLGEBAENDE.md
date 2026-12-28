@@ -220,3 +220,10 @@ Jedes Feld händisch überschreibbar, händische Änderung bleibt stehen.
 Details KONZEPT-ZUSTANDSBLATT-AUTO.md. Für Folgebände: Wirkungen so
 formulieren, dass sie automatisch übernommen werden können
 (Kategorie vor Doppelpunkt, Zahlen als +1/−1).
+
+## Erklärung je Zustandsblatt-Wert (Rinaldo 2026-12-28)
+Jeder neue Wert im Zustandsblatt bekommt von Anfang an eine
+aufklappbare Erklärung „Was bedeutet das?" am Feld: was er ist,
+wodurch er sich ändert, was er bewirkt — Lesertext, mehr als ein
+Satz. Übersicht „Was bedeuten die Werte?" oben im Zustandsblatt.
+Kein Wert ohne Erklärung einführen.

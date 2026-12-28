@@ -355,6 +355,13 @@ header.hat-menue nav a:first-child{border-top:none}
 .zustand-auto-feld{display:block;margin:.5rem 0}
 .zustand-auto-feld span{display:block;font-weight:700;color:var(--akzent);margin-bottom:.2rem}
 .zustand-auto-feld textarea{width:100%;box-sizing:border-box;font:inherit;padding:.4rem .6rem;border:1px solid var(--linie);border-radius:.4rem;background:var(--bg);color:var(--text)}
+.zustand-erklaerung{display:block;color:var(--muted);font-size:.88em;line-height:1.35;margin:.15rem 0 .35rem;font-weight:400}
+.zustand-werte{margin:.4rem 0}
+.zustand-werte summary{cursor:pointer;font-weight:700;color:var(--akzent)}
+.zustand-werte li{margin:.25rem 0}
+.zustand-erklaerung-klapp{margin:.15rem 0 .4rem;font-weight:400}
+.zustand-erklaerung-klapp summary{cursor:pointer;color:var(--akzent);font-size:.9em}
+.zustand-erklaerung-klapp p{color:var(--muted);margin:.3rem 0;line-height:1.45}
 """
 
 JS = r"""
@@ -616,6 +623,64 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   const KATEGORIEN=['Informationen','Beziehungen','Schulden','Ruf','Zeit','Alarmstufe',
     'Tarnung','EI-Druck','Samen','Risiko','Verletzungen','Belastung','Erinnerungen',
     'Gedenkliste','Zweite Sicht','Mission','Zustand','Sonstiges','Getroffene Entscheidungen'];
+  // Erklärung je Wert (Rinaldo 2026-12-28): zum Aufklappen an jedem
+  // Feld, mehr Text darin, plus Übersicht „Was bedeuten die Werte?".
+  const ERKLAERUNG={
+    'Alarmstufe':'Wie sehr die Gegenseite schon auf dich aufmerksam geworden ist. 0 heißt: Niemand weiß, dass du da bist. 3 heißt: Sie jagen dich offen. Steigt durch laute Aktionen, Fehler und Verrat — und entscheidet, wie schwer die nächste Mission wird.',
+    'Zeit':'Wie viel Zeit dir noch bleibt, bis eine Frist abläuft. Zeit verliert man durch Umwege, Gespräche und Warten. Ist sie weg, entscheidet die Geschichte ohne dich weiter.',
+    'Zielpunkte':'Punkte aus den Missionen für erreichte Ziele. Sie zeigen am Ende, wie gut deine Seite war — und ob der Sieg einer war oder nur Überleben.',
+    'Ruf':'Was diese Seite von dir hält. Guter Ruf öffnet Türen, Gespräche und Hilfe. Schlechter Ruf schließt sie — Menschen erinnern sich, was du getan hast.',
+    'Schulden':'Wer wem etwas schuldet: Geld, einen Gefallen, ein Leben. Schulden kann man einfordern, wenn man sie braucht — und sie holen einen ein, wenn man es am wenigsten will.',
+    'Informationen':'Was du weißt und andere nicht: Namen, Codes, Pläne. Wissen hilft in Gesprächen und Missionen und senkt Zielzahlen, weil du vorbereitet bist.',
+    'Ausrüstung':'Was du dabeihast. Das Richtige zur Hand zu haben entscheidet manche Szene — was du nicht hast, kannst du nicht benutzen.',
+    'Beziehungen':'Wie nah dir ein Mensch steht. Vertrauen bringt Hilfe, Warnungen und zweite Chancen. Gebrochenes Vertrauen kostet all das — oft für immer.',
+    'Verletzungen':'Wer verwundet ist und wie schwer. Verletzte kämpfen schlechter, brauchen Hilfe und können an einer Wunde sterben, wenn niemand sich kümmert.',
+    'Belastung':'Wie viel ein Mensch innerlich schon trägt: Angst, Schuld, Trauer. Zu viel Belastung macht Fehler wahrscheinlicher — irgendwann bricht jeder.',
+    'Gedenkliste':'Die Namen der Toten und wer sie waren. Kein Tod ohne Namen: Hier bleibt, was von ihnen bleibt, und andere Figuren reagieren darauf.',
+    'Tarnung':'Wie gut die Zelle verborgen bleibt. 3 heißt unsichtbar, 0 heißt aufgeflogen. Fällt die Tarnung, wird aus Jägern Gejagte.',
+    'EI-Druck':'Wie stark die Evolved Intelligence auf die Zelle drückt. Mehr Druck heißt weniger eigene Entscheidungen — irgendwann gehorcht man nur noch.',
+    'Samen':'Der Zustand der Samen: lebend, sterbend oder lernend. Was aus ihnen wird, entscheidet, ob die Zelle eine Zukunft hat.',
+    'Risiko':'Wie gefährlich deine Lage gerade ist. Mehr Risiko heißt: Mehr kann schiefgehen, und der Preis für Fehler steigt.',
+    'Erinnerungen':'Was dich geprägt hat — Kindheit, Verlust, Liebe. Erinnerungen verändern, wie Figuren auf dich reagieren und was du selbst erträgst.',
+    'Zweite Sicht':'Was die andere Seite gerade tut, während du handelst. Sie wartet nicht auf dich — ihre Pläne laufen weiter.',
+    'Mission':'Stand und Ergebnis der Missionen zwischen den Akten. Ihr Ausgang verändert den Roman: Wer lebt, wer weiß was, wer schuldet wem.',
+    'Zustand':'Die allgemeine Lage deiner Seite. Der schnelle Überblick: Steht es gerade gut — oder kippt alles?',
+    'Sonstiges':'Alles, was in keine andere Schublade passt. Trotzdem wichtig: Kleine Dinge entscheiden später oft große Szenen.',
+    'Getroffene Entscheidungen':'Dein Weg durch die Geschichte, Abschnitt für Abschnitt. Hier kannst du nachsehen, was du gewählt hast — und was es gekostet hat.',
+    'Namen gelernt':'Namen, die du kennst und richtig aussprechen kannst. Wer einen Namen kennt, kann einen Menschen erreichen statt nur eine Figur.',
+    'Missionsergebnisse':'Wie die fünf Missionen ausgegangen sind. Siege und Niederlagen wirken in den Roman zurück und in den nächsten Band.',
+    'Ausgangsstufe':'Wie deine Geschichte endet. Die Stufe entscheidet, was in den nächsten Band mitgeht: Ruf, Schulden, Überlebende, offene Fäden.',
+    'Datenkern':'Der Kern mit den Daten aller an Bord. Geschlossen, offen, gelöscht oder verkauft — jede Wahl verändert, wer Macht über wen hat.',
+    'Liste':'Die Namensliste der Einheit. Wer draufsteht, zählt und wird bezahlt. Wer fehlt, wurde vergessen, gestrichen — oder ist die fehlende Person.'};
+  function erklaerungKlapp(satz){
+    const d=document.createElement('details');d.className='zustand-erklaerung-klapp';
+    const s=document.createElement('summary');s.textContent='Was bedeutet das?';
+    const p=document.createElement('p');p.textContent=satz;
+    d.append(s,p);return d;
+  }
+  function erklaerungFuer(name){
+    const n=name.toLowerCase();
+    for(const k in ERKLAERUNG)if(n.includes(k.toLowerCase()))return ERKLAERUNG[k];
+    return '';
+  }
+  // Übersicht aller Werte oben im Zustandsblatt (auch Band 2/3 ohne Eingabefelder)
+  const werte=document.createElement('details');werte.className='zustand-werte';
+  const wsum=document.createElement('summary');wsum.textContent='Was bedeuten die Werte?';
+  const wliste=document.createElement('ul');
+  ['Alarmstufe','Zeit','Zielpunkte','Ruf','Schulden','Informationen','Ausrüstung',
+   'Beziehungen','Verletzungen','Belastung','Gedenkliste','Tarnung','EI-Druck',
+   'Samen','Risiko','Ausgangsstufe'].forEach(k=>{
+    const li=document.createElement('li');
+    const d=erklaerungKlapp(ERKLAERUNG[k]);
+    d.querySelector('summary').textContent=k;
+    li.appendChild(d);wliste.appendChild(li);});
+  werte.append(wsum,wliste);panel.appendChild(werte);
+  // Erklärung unter jedes händische Feld (Band 1 / Shasvastii)
+  blatt.querySelectorAll('[data-zustand]').forEach(feld=>{
+    const satz=erklaerungFuer(feld.dataset.zustand);
+    if(!satz)return;
+    feld.before(erklaerungKlapp(satz));
+  });
   function kategorie(name){
     const n=name.trim().toLowerCase();
     if(n.startsWith('information'))return 'Informationen';
@@ -684,7 +749,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       +anzahl+' Entscheidung'+(anzahl===1?'':'en')+' getroffen. '
       +'Die Wirkungen in den eckigen Klammern stehen unten im Zustandsblatt. '
       +'Händisch ändern geht immer — deine Änderung bleibt stehen.';
-    panel.appendChild(kopf);
+    panel.appendChild(kopf);panel.appendChild(werte);
     if(!anzahl&&!Object.keys(manuell).length){
       const leer=document.createElement('p');leer.className='zustand-auto-leer';
       leer.textContent='Noch keine Entscheidung angetippt. Sobald du eine Auswahl triffst, trägt sie sich hier ein.';
@@ -702,7 +767,10 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       feld.addEventListener('input',()=>{
         manuell[kat]=feld.value;speichern();
         titel.textContent=kat+' · händisch geändert';});
-      label.append(titel,feld);panel.appendChild(label);
+      label.appendChild(titel);
+      const satz=erklaerungFuer(kat);
+      if(satz)label.appendChild(erklaerungKlapp(satz));
+      label.appendChild(feld);panel.appendChild(label);
     });
     const knoepfe=document.createElement('p');
     const neu=document.createElement('button');neu.type='button';
