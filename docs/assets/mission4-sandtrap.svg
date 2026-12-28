@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960">
+<rect x="0" y="0" width="960" height="960" fill="#f7f3ea"/>
+<line x1="0" y1="0" x2="0" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="0" x2="960" y2="0" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="80" y1="0" x2="80" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="80" x2="960" y2="80" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="160" y1="0" x2="160" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="160" x2="960" y2="160" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="240" y1="0" x2="240" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="240" x2="960" y2="240" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="320" y1="0" x2="320" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="320" x2="960" y2="320" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="400" y1="0" x2="400" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="400" x2="960" y2="400" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="480" y1="0" x2="480" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="480" x2="960" y2="480" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="560" y1="0" x2="560" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="560" x2="960" y2="560" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="640" y1="0" x2="640" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="640" x2="960" y2="640" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="720" y1="0" x2="720" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="720" x2="960" y2="720" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="800" y1="0" x2="800" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="800" x2="960" y2="800" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="880" y1="0" x2="880" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="880" x2="960" y2="880" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="960" y1="0" x2="960" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="0" y1="960" x2="960" y2="960" stroke="#ddd3bd" stroke-width="1"/>
+<text x="480" y="42" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#1a2332">Mission 4 — Sandtrap</text>
+<text x="480" y="70" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5a4a2a">Schlucht und Salzpfanne · Akt 4: Drei Pläne, eine Falle</text>
+<text x="480" y="935" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5a4a2a">Schematische Karte, nicht maßstabsgetreu · Spielfeld 48 × 48 Zoll · Paper Flag, Missionsbuch Band 2</text>
+<line x1="480" y1="90" x2="480" y2="900" stroke="#b8a888" stroke-width="70" stroke-linecap="round"/>
+<line x1="480" y1="90" x2="480" y2="900" stroke="#ffffff" stroke-width="3" stroke-dasharray="18 14"/>
+<text x="480.0" y="452.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#5a4a2a">Schlucht Nord → Süd</text>
+<rect x="300" y="90" width="360" height="150" fill="#b03030" fill-opacity="0.28" stroke="#b03030" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="480.0" y="114" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Aufstellung Shindenbutai (Nord)</text>
+<rect x="300" y="730" width="360" height="170" fill="#2456a6" fill-opacity="0.28" stroke="#2456a6" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="480.0" y="754" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Aufstellung PanO/Kestrel (Süd)</text>
+<polygon points="80,180 300,180 260,720 80,720" fill="#c9a86a" fill-opacity="0.55" stroke="#1a2332" stroke-width="2"/>
+<text x="170" y="460" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a2332">Felsen West</text>
+<polygon points="660,180 880,180 880,720 700,720" fill="#c9a86a" fill-opacity="0.55" stroke="#1a2332" stroke-width="2"/>
+<text x="790" y="460" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a2332">Felsen Ost</text>
+<rect x="660" y="330" width="200" height="80" fill="#8a5a2b" stroke="#1a2332" stroke-width="2"/>
+<text x="760.0" y="376.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Felsbrücke</text>
+<rect x="100" y="330" width="190" height="110" fill="#6b7280" stroke="#1a2332" stroke-width="2"/>
+<text x="195.0" y="381.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Zerstörter</text>
+<text x="195.0" y="401.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Außenposten</text>
+<circle cx="480" cy="430" r="58" fill="#e5d8b0" stroke="#1a2332" stroke-width="2"/>
+<text x="480" y="436.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Salzpfanne</text>
+<circle cx="430" cy="500" r="32" fill="#2456a6" stroke="#1a2332" stroke-width="2"/>
+<text x="430" y="506.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Konvoi</text>
+<circle cx="530" cy="500" r="32" fill="#7a4fa3" stroke="#1a2332" stroke-width="2"/>
+<text x="530" y="506.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Delegation</text>
+<rect x="660" y="540" width="200" height="110" fill="#1f7a7a" stroke="#1a2332" stroke-width="2"/>
+<text x="760.0" y="591.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Siedlerweg</text>
+<text x="760.0" y="611.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Zivilisten</text>
+<rect x="100" y="540" width="200" height="110" fill="#1f7a7a" stroke="#1a2332" stroke-width="2"/>
+<text x="200.0" y="601.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Wasserstation</text>
+<rect x="380" y="250" width="200" height="80" fill="#8a5a2b" stroke="#1a2332" stroke-width="2"/>
+<text x="480.0" y="286.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Funkrelais</text>
+<text x="480.0" y="306.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Nordfelsen</text>
+<circle cx="480" cy="380" r="26" fill="#e8b400" stroke="#1a2332" stroke-width="2"/>
+<text x="480" y="388" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1a2332">★</text>
+<text x="480" y="428" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a2332">Ziel: Konvoi / Delegation / Siedler</text>
+<text x="480" y="925" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a2332">Falle klappt Runde 2 · Sturm ab Runde 2, Funk ab Runde 3</text>
+</svg>
