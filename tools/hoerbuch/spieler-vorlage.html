@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hörbuch — Der warme Container</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.spieler{border:1px solid var(--linie,#444);border-radius:14px;padding:16px;margin:16px 0}
+.spieler .meta{color:#4da3ff;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:13px}
+.steuer{display:flex;align-items:center;justify-content:center;gap:18px;margin:14px 0}
+.steuer button{border-radius:99px;width:52px;height:52px;font-size:15px;cursor:pointer}
+#play{width:76px;height:76px;font-size:28px;background:#2f7fd0;color:#fff;border:none}
+#balken{width:100%}
+.zeiten{display:flex;justify-content:space-between;font-size:13px;opacity:.75}
+.zeile{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--linie,#444)}
+.schalter{width:60px;height:34px;border-radius:99px;border:1px solid #888;background:#555;position:relative;cursor:pointer;flex:none}
+.schalter i{position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:.2s}
+.schalter.an{background:#2f7fd0}.schalter.an i{left:29px}
+details.klapp{border:1px solid var(--linie,#444);border-radius:10px;padding:11px 13px;margin:10px 0}
+details.klapp summary{cursor:pointer;font-weight:700;color:#4da3ff}
+.wahl{display:block;width:100%;text-align:left;margin:9px 0;padding:11px 12px;border-radius:10px;cursor:pointer;font-size:15px}
+.wahl small{display:block;opacity:.75;margin-top:3px}
+.wahl:disabled{opacity:.45;cursor:default}
+.default{color:#4da3ff;font-weight:700}
+.chips{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+.chip{display:flex;flex-direction:column;align-items:center;gap:4px;width:76px;background:none;border:none;color:inherit;cursor:pointer;font-size:12px}
+.chip img{width:66px;height:66px;object-fit:cover;border-radius:50%;border:2px solid #4da3ff}
+.drei{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:10px 0}
+.drei img{width:100%;height:130px;object-fit:cover;border-radius:8px}
+.drei figcaption{font-size:11px;opacity:.75;text-align:center}
+figure{margin:0}
+table.wirk{width:100%;border-collapse:collapse}
+table.wirk td{padding:6px 2px;border-top:1px solid var(--linie,#444)}
+table.wirk td:last-child{text-align:right;font-weight:700}
+.mission{border-left:4px solid #4da3ff;padding-left:12px}
+.mission img{max-width:100%;background:#fff;border-radius:8px}
+.figurname{color:#4da3ff;font-weight:700;cursor:pointer}
+.abschnittbild{width:100%;border-radius:10px;margin:10px 0}
+</style>
+</head>
+<body>
+<header><div class="kopf"><a class="marke" href="index.html">Der warme Container</a>
+<nav><a href="index.html">Start</a><a href="roman.html">Roman</a><a href="missionen.html">Missionen</a><a href="charaktere.html">Charaktere</a><a href="hoerbuch.html" class="aktiv">Hörbuch</a></nav>
+<button id="thema" type="button">Hell/Dunkel</button></div></header>
+<main>
+<p class="reihe">Band 1 · Infinity-Fan-Reihe · Autor: unclesrouge · gratis, inoffizieller Fan-Artikel</p>
+<h1>Hörbuch</h1>
+<p class="untertitel">280 Abschnitte wie im Buch. Auto weiter liest den Haupttrack per Default bis zu Ende.</p>
+
+<section class="spieler" id="spieler">
+  <div class="meta" id="meta">Akt 1 · Abschnitt 1</div>
+  <h2 id="titel">Der warme Container</h2>
+  <div id="stand"></div>
+  <img class="abschnittbild" id="bild" alt="Stimmungsbild des Abschnitts">
+  <audio id="audio" preload="metadata"></audio>
+  <input type="range" id="balken" min="0" max="1000" value="0">
+  <div class="zeiten"><span id="zeit">0:00</span><span id="dauer">0:00</span></div>
+  <div class="steuer">
+    <button id="zurueck" title="15 Sekunden zurück">−15</button>
+    <button id="play" title="Abspielen oder Pause">▶</button>
+    <button id="vor" title="15 Sekunden vor">+15</button>
+  </div>
+  <div class="zeile">
+    <div><strong>Auto weiter</strong><div id="autoText"></div></div>
+    <button class="schalter an" id="auto" aria-label="Auto weiter umschalten"><i></i></button>
+  </div>
+  <div class="zeile"><span>Tempo</span>
+    <select id="tempo"><option value="0.9">0,9×</option><option value="1" selected>1,0×</option>
+    <option value="1.1">1,1×</option><option value="1.25">1,25×</option></select>
+  </div>
+  <div id="missionBox"></div>
+  <details class="klapp" id="figurenFeld"><summary>Figuren in diesem Abschnitt</summary>
+    <div class="chips" id="chips"></div><div id="figurKarte"></div></details>
+  <details class="klapp" id="textFeld"><summary>Text mitlesen</summary><div id="text"></div></details>
+  <details class="klapp" id="wirkFeld"><summary>Auswirkungen für die Mission</summary>
+    <div id="wirkungen"></div></details>
+  <div id="wahlen"></div>
+</section>
+
+<details class="klapp"><summary>Alle Akte und Abschnitte</summary><div id="aktListe"></div></details>
+<details class="klapp"><summary>Alle Figuren (46)</summary>
+  <input type="search" id="figSuche" placeholder="Name oder Rolle suchen">
+  <div class="chips" id="alleFiguren"></div><div id="figurKarte2"></div></details>
+</main>
+<script>
+const DATEN = /*__DATEN__*/null;
+const $ = id => document.getElementById(id);
+const audio = $('audio');
+let zustand = JSON.parse(localStorage.getItem('hoerbuch-band1') || '{}');
+let aktuell = zustand.abschnitt || 1;
+let auto = zustand.auto !== false;
+let verlauf = zustand.verlauf || [aktuell];
+let missionOffen = null;
+
+function speichern(){ localStorage.setItem('hoerbuch-band1', JSON.stringify(
+  {abschnitt: aktuell, auto, verlauf, zeit: audio.currentTime,
+   tempo: $('tempo').value,
+   offen: ['figurenFeld','textFeld','wirkFeld'].filter(id => $(id).open)})); }
+function fmt(s){ if(!isFinite(s)) return '0:00';
+  return Math.floor(s/60) + ':' + String(Math.floor(s%60)).padStart(2,'0'); }
+function abschnitt(n){ return DATEN.abschnitte[String(n)]; }
+function aktTitel(n){ return DATEN.akte[n-1].titel; }
+function audioPfad(n){ return (auto ? 'assets/audio/haupt/' : 'assets/audio/')
+  + 'abschnitt-' + String(n).padStart(3,'0') + '.mp3'; }
+function vertont(n){ return true; } // fehlende Dateien meldet der Spieler unten
+
+function figurKarteHTML(f){
+  const bilder = f.bilder.map((b,i) =>
+    `<figure><img loading="lazy" src="${b}" alt="${f.name}"><figcaption>${
+      ['Referenz','Stimmung','Freizeit'][i]}</figcaption></figure>`).join('');
+  const teile = Object.entries(f.abschnitte).map(([k,v]) =>
+    `<details class="klapp"><summary>${k}</summary><p>${v}</p></details>`).join('');
+  return `<h3>${f.name}</h3><p><strong>${f.rolle}</strong></p>
+    <div class="drei">${bilder}</div>${teile}
+    <p><a href="charaktere.html">Ganze Figur auf der Charaktere-Seite</a></p>`;
+}
+function zeigeFigur(nr, ziel){
+  const f = DATEN.figuren.find(x => x.nr === nr);
+  if(f) $(ziel).innerHTML = figurKarteHTML(f);
+}
+window.zeigeFigur = zeigeFigur;
+
+function wirkungenHTML(){
+  const zeilen = [];
+  for(const nr of verlauf){
+    const a = abschnitt(nr);
+    const naechster = verlauf[verlauf.indexOf(nr)+1];
+    const wahl = a.entscheidungen.find(e => e.ziel === naechster)
+      || a.entscheidungen[0];
+    if(wahl && wahl.wirkung)
+      zeilen.push(`<tr><td>Abschnitt ${nr}</td><td>${wahl.wirkung}</td></tr>`);
+  }
+  if(!zeilen.length) return '<p>Noch keine Auswirkungen gesammelt.</p>';
+  return `<table class="wirk">${zeilen.join('')}</table>
+    <p>Gesammelter Stand für die nächste Mission, aus deinen Entscheidungen.
+    Zielzahlen und Startlage stehen im Zwischenkapitel Mission.</p>`;
+}
+
+function zeigeMission(akt){
+  const m = DATEN.missionen[akt-1];
+  missionOffen = akt;
+  $('missionBox').innerHTML = `<div class="mission">
+    <div class="meta">Zwischenkapitel · nach Akt ${akt}</div>
+    <h3>Mission: ${m.titel}</h3>
+    <details class="klapp" open><summary>Mission ansehen</summary>
+      <img src="assets/${m.svg}" alt="Karte ${m.titel}">
+      ${wirkungenHTML()}
+      <p><a href="missionen.html">Mission auf der Missionen-Seite öffnen</a></p>
+    </details>
+    <button class="wahl" onclick="missionWeiter()">Weiter mit Akt ${akt+1}</button>
+    </div>`;
+  audio.src = `assets/audio/mission${akt}-briefing.mp3`;
+  audio.play().catch(()=>{});
+}
+window.missionWeiter = function(){
+  const akt = missionOffen; missionOffen = null; $('missionBox').innerHTML='';
+  const start = DATEN.akte[akt].von; geheZu(start, true);
+};
+
+function zeige(n){
+  aktuell = n;
+  const a = abschnitt(n);
+  const hauptPos = DATEN.haupttrack.indexOf(n);
+  $('meta').textContent = `Akt ${a.akt} · ${aktTitel(a.akt)} · Abschnitt ${n}`;
+  $('stand').textContent = hauptPos >= 0
+    ? `Haupttrack ${hauptPos+1} von ${DATEN.haupttrack.length}`
+    : 'Nebenweg, danach wieder Default';
+  $('bild').src = 'assets/img/abschnitt-' + String(n).padStart(3,'0') + '.webp';
+  $('auto').classList.toggle('an', auto);
+  $('autoText').textContent = auto
+    ? 'An: Haupttrack läuft per Default bis zu Ende, Outros übersprungen'
+    : 'Aus: Stopp nach jedem Abschnitt, du entscheidest';
+  // Figuren-Chips
+  $('chips').innerHTML = a.figuren.map(nr => {
+    const f = DATEN.figuren.find(x => x.nr === nr);
+    return f ? `<button class="chip" onclick="zeigeFigur(${nr},'figurKarte')">
+      <img src="${f.bilder[0]}" alt="${f.name}">${f.name}</button>` : '';
+  }).join('') || '<p>Keine benannte Figur in diesem Abschnitt.</p>';
+  // Text mit antippbaren Namen
+  let text = a.text.split(/\n\n+/).map(p => `<p>${p}</p>`).join('');
+  for(const nr of a.figuren){
+    const f = DATEN.figuren.find(x => x.nr === nr);
+    if(!f) continue;
+    const kurz = f.name.split(' ').slice(-1)[0];
+    text = text.replaceAll(f.name,
+      `<span class="figurname" onclick="zeigeFigur(${nr},'figurKarte')">${f.name}</span>`);
+    if(kurz !== f.name) text = text.replaceAll(' ' + kurz + ' ',
+      ` <span class="figurname" onclick="zeigeFigur(${nr},'figurKarte')">${kurz}</span> `);
+  }
+  $('text').innerHTML = text;
+  $('wirkungen').innerHTML = wirkungenHTML();
+  // Entscheidungen
+  $('wahlen').innerHTML = a.entscheidungen.length
+    ? '<h3>Entscheidung</h3>' + a.entscheidungen.map((e,i) =>
+      `<button class="wahl" onclick="waehle(${e.ziel})">${i+1} · ${e.text}
+       <small>${e.ziel === a.default
+         ? '<span class="default">Default · Auto weiter</span> · ' : ''}${
+         e.wirkung ? e.wirkung + ' · ' : ''}→ Abschnitt ${e.ziel}</small>
+       </button>`).join('')
+    : '<p>Ende von Band 1.</p>';
+  audio.src = audioPfad(n);
+  audio.playbackRate = parseFloat($('tempo').value);
+  speichern();
+}
+function geheZu(n, spielen){
+  if(!abschnitt(n)) return;
+  if(verlauf[verlauf.length-1] !== n) verlauf.push(n);
+  zeige(n);
+  if(spielen) audio.play().catch(()=>{});
+}
+window.waehle = function(ziel){ geheZu(ziel, true); };
+
+audio.addEventListener('ended', () => {
+  if(missionOffen) return;
+  const a = abschnitt(aktuell);
+  if(!auto) return;               // Stopp, Hörer entscheidet
+  if(!a.default){ return; }       // Ende Band 1
+  const naechster = abschnitt(a.default);
+  if(naechster.akt !== a.akt){    // Aktwechsel: Zwischenkapitel Mission
+    verlauf.push(a.default); aktuell = a.default;
+    zeigeMission(a.akt); speichern(); return;
+  }
+  geheZu(a.default, true);
+});
+audio.addEventListener('error', () => {
+  $('stand').textContent = 'Audio zu Abschnitt ' + aktuell +
+    ' noch nicht vertont oder Datei fehlt (Phase 1: nur Haupttrack).';
+});
+audio.addEventListener('timeupdate', () => {
+  $('zeit').textContent = fmt(audio.currentTime);
+  $('dauer').textContent = fmt(audio.duration);
+  if(audio.duration) $('balken').value = audio.currentTime / audio.duration * 1000;
+});
+$('balken').addEventListener('input', e => {
+  if(audio.duration) audio.currentTime = e.target.value / 1000 * audio.duration;
+});
+$('play').onclick = () => audio.paused ? audio.play() : audio.pause();
+audio.addEventListener('play', () => $('play').textContent = '❚❚');
+audio.addEventListener('pause', () => { $('play').textContent = '▶'; speichern(); });
+$('zurueck').onclick = () => audio.currentTime = Math.max(0, audio.currentTime - 15);
+$('vor').onclick = () => audio.currentTime += 15;
+$('auto').onclick = () => { auto = !auto; zeige(aktuell); };
+$('tempo').onchange = () => { audio.playbackRate = parseFloat($('tempo').value); speichern(); };
+$('thema').onclick = () => {
+  const h = document.documentElement;
+  h.dataset.theme = h.dataset.theme === 'dark' ? 'light' : 'dark';
+};
+
+// Aktliste und Figurenliste
+$('aktListe').innerHTML = DATEN.akte.map(akt =>
+  `<details class="klapp"><summary>Akt ${akt.nr}: ${akt.titel}</summary>` +
+  Array.from({length: akt.bis - akt.von + 1}, (_, i) => akt.von + i)
+    .map(n => `<button class="wahl" onclick="geheZu(${n},true)">Abschnitt ${n}${
+      DATEN.haupttrack.includes(n) ? ' <span class="default">Haupttrack</span>' : ''
+      }</button>`).join('') + '</details>').join('');
+function figurenListe(filter){
+  $('alleFiguren').innerHTML = DATEN.figuren
+    .filter(f => !filter || (f.name + ' ' + f.rolle).toLowerCase()
+      .includes(filter.toLowerCase()))
+    .map(f => `<button class="chip" onclick="zeigeFigur(${f.nr},'figurKarte2')">
+      <img loading="lazy" src="${f.bilder[0]}" alt="${f.name}">${f.name}</button>`)
+    .join('');
+}
+$('figSuche').addEventListener('input', e => figurenListe(e.target.value));
+figurenListe('');
+window.geheZu = geheZu;
+
+// Start: gespeicherte Position wiederherstellen
+if(zustand.tempo) $('tempo').value = zustand.tempo;
+for(const id of (zustand.offen || [])) if($(id)) $(id).open = true;
+zeige(aktuell);
+if(zustand.zeit) audio.currentTime = zustand.zeit;
+</script>
+</body>
+</html>

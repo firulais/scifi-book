@@ -1,0 +1,830 @@
+[
+ {
+  "nr": 1,
+  "name": "Mara Voss",
+  "fraktion": "PanOceania",
+  "rolle": "PanOceania · Leutnantin, Spielfigur",
+  "bilder": [
+   "assets/img/figur-01-1.webp",
+   "assets/img/figur-01-2.webp",
+   "assets/img/figur-01-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "PanOceania · Leutnantin, Spielfigur 34, aus Porto Azul auf Acontecimento. Denkt schneller, als sie spricht, und sagt weniger, als sie denkt. Dienst ist für sie Pflicht und Flucht zugleich. Vater im Einsatz gestorben, Mutter auf Neoterra schickt Geld statt Worte, Bruder Tomas krank. Kindheit am Hafen, Regen, Fahrrad. Familie oder Befehl — jedes Mal neu. Dienstmarke des Vaters, die sie trägt und nicht wegwerfen kann. Tomas: Rettung gegen Autonomie. Ibarra: Schutz gegen Wahrheit. Selin: Liebe, die nicht reichte.",
+   "Werdegang": "Mara wuchs am Hafen von Porto Azul auf, meldete sich nach dem Tod ihres Vaters freiwillig und arbeitete sich vom Fusilierdienst über Unteroffizierskurse bis zur Leutnantin hoch. Gut war, dass sie bei einem Dschungelgefecht Verwundete unter Feuer barg und danach die Namen aller Toten meldete, statt sie als Verluste abzuhaken. Schlecht war, dass sie einen falschen Einsatzbericht unterschrieb, um ihre Einheit vor einem Audit zu retten, und Selin dafür allein ließ. Sie bekam das Kommando, nicht Leutnantin Ines Duarte, weil Ibarra jemanden brauchte, der Befehle versteht, aber nicht blind ausführt. Duarte war loyaler; Mara war bereit, den Preis zu zahlen.",
+   "Hierarchie": "Generalin Sofia Andrade → Oberst Helena Braga → Hauptmann Esteban Ibarra → Mara Voss → Denis Adeyemi → Lina Park → Fusilier-Team Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhängigkeiten: ALEPH-Audit A-12 prüft sie; Tomas und Selin binden sie privat.",
+   "Der warme Container": "Was nicht im Roman steht: Eine Stunde vor Ibarras Anruf hörte Mara eine Sprachnachricht von Selin Yilmaz ab — Tomas' nächste Dosis müsse pünktlich kommen, sonst kippe sein Wert. Mara antwortete nicht. Später löschte sie Ibarras kurze Nachricht „Warm heißt nicht leer“ vom Dienstgerät, behielt sie aber im Kopf: Er hatte vom Container gewusst, bevor der Sensor es offiziell tat.",
+   "Freizeit": "Echte Freizeit hat Mara selten; wenn, dann morgens zehn Minuten Meditation auf dem Balkon, Schwimmen im Hafenbecken vor Dienstbeginn und Tee bei Tomas. Sie trifft fast nie Kollegen privat — Denis nur, wenn Aisha kocht, Lina nie, um keine Nähe zu befehlen. Ihr Kreis sind Tomas, früher Selin und eine alte Schwimmgruppe aus dem Viertel, die sie kennt, ohne ihre Ränge zu kennen. Hobby ist das Wasser, nicht der Sport: Bahnen, Atem, kein Ziel. Kleidung: abgetragene Shorts, dunkles T-Shirt, nasse Haare offen statt Zopf; die Dienstmarke bleibt auch dann in der Tasche. Referenzbild: Mara Voss Stimmungsbild aus Abschnitt 1 Freizeit-Stimmungsbild: Mara Voss"
+  }
+ },
+ {
+  "nr": 2,
+  "name": "Denis Adeyemi",
+  "fraktion": "PanOceania",
+  "rolle": "PanOceania · Korporal, Hacker",
+  "bilder": [
+   "assets/img/figur-02-1.webp",
+   "assets/img/figur-02-2.webp",
+   "assets/img/figur-02-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "PanOceania · Korporal, Hacker 41, warm, witzig als Abwehr, still, wenn es ernst wird. Hände ruhig, Gewissen nicht. Drei Kinder, Frau Aisha im Nachtdienst, Schulden für Ausbildung und Behandlung. Fischerfamilie von Varuna, Computer aus Schrott. Gewissen oder Familie ernähren. Privates Papier-Notizbuch und Kinderzeichnung am Helm. Aisha: Nacht gegen Gewissen. Mara: Zeuge und Schutz.",
+   "Werdegang": "Denis, Sohn einer Fischerfamilie von Varuna, lernte Computer aus Schrott zu bauen, hackte als Jugendlicher Hafennetze und wurde von PanOceania vor die Wahl gestellt: Gefängnis oder Dienst. Als Korporal und Hacker wurde er unentbehrlich, weil er Systeme las wie Wetter. Gut war, dass er einmal eine Evakuierungsliste rettete und so Zivilisten aus einem brennenden Sektor brachte. Schlecht war, dass er auf Befehl eine Aufzeichnung löschte, die einen Unschuldigen entlastet hätte; seitdem führt er sein Papier-Notizbuch. Er bekam die Stelle, nicht Sergeant Paulo Mendes, weil Mendes sauberer war, aber langsamer. Denis war schneller, verschuldeter und damit leichter zu steuern.",
+   "Hierarchie": "Oberst Helena Braga → Hauptmann Esteban Ibarra → Mara Voss → Denis Adeyemi → Lina Park → keine weiteren Unterstellten → — Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz, sonst keine. Einfluss/Abhängigkeiten: ALEPH-Systeme, Schulden, Aisha und Kinder.",
+   "Der warme Container": "Was nicht im Roman steht: Aisha Adeyemi schickte Denis am Abend ihren Dienstplan mit einer Randnotiz, der Klinik-Kühlschrank laufe zwei Grad zu warm. Denis verglich die Zahl aus Langeweile mit dem Hafensensor und erschrak: Der Container pulsierte nicht wie Technik, sondern wie ein Körper. Aisha erfuhr nie, dass ihre Küchennotiz seine erste Spur war.",
+   "Freizeit": "Denis' Freizeit ist Familie: Kochen mit den drei Kindern, kaputte Geräte der Nachbarn reparieren, Fußball auf dem Hof, bei dem er Schiedsrichter spielt und immer verliert. Er trifft Kollegen nur zufällig; sein Kreis sind Aisha, Kinder, Nachbarn und alte Freunde von Varuna im Videocall. Hobby: aus Schrott Dinge bauen, die niemand braucht und alle lieben. Kleidung: weiches Hemd, kurze Hose, Schürze mit Flecken; der Helm mit Kinderzeichnung liegt zu Hause auf dem Regal, nicht auf dem Kopf. Referenzbild: Denis Adeyemi Stimmungsbild aus Abschnitt 8 Freizeit-Stimmungsbild: Denis Adeyemi"
+  }
+ },
+ {
+  "nr": 3,
+  "name": "Lina Park",
+  "fraktion": "PanOceania",
+  "rolle": "PanOceania · Fusilierin",
+  "bilder": [
+   "assets/img/figur-03-1.webp",
+   "assets/img/figur-03-2.webp",
+   "assets/img/figur-03-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "PanOceania · Fusilierin 19, neu, zu mutig, ehrlich, flucht, wenn sie Angst hat. Will dazugehören. Freundin June zu Hause, Mutter Lehrerin, Vater Hafenarbeiter, stolz und ängstlich. Behütete Kindheit, Training als Flucht. Beweis oder Leben. Brief an June, den sie nie abschickt und immer neu schreibt. June: Beweis gegen Angst. Mara: Vorbild und Warnung.",
+   "Werdegang": "Lina wuchs behütet auf, Mutter Lehrerin, Vater Hafenarbeiter, und floh aus Langeweile ins Training, bis aus Flucht Ehrgeiz wurde. Sie meldete sich mit achtzehn, bestand die Fusilier-Ausbildung mit Bestnoten im Schießen und schlechtesten im Warten. Gut war, dass sie in der Ausbildung einen Kameraden aus einem umgestürzten Transporter zog, statt auf Befehl zu warten. Schlecht war, dass sie dafür einen Bericht fälschte und June monatelang belog, wie sicher ihr Dienst sei. Sie kam in Maras Team, nicht Rekrutin Sara Lindqvist, weil Lindqvist besonnener war. Mara brauchte jemanden, der zu mutig ist, um wegzusehen – und Lina wollte beweisen, dass sie dazugehört.",
+   "Hierarchie": "Hauptmann Esteban Ibarra → Mara Voss → Denis Adeyemi → Lina Park → keine Unterstellten → — → — Vorgesetzte: Denis, Mara, Ibarra. Unterstellte: keine. Einfluss/Abhängigkeiten: June zu Hause, Angst und Beweisdruck.",
+   "Der warme Container": "Was nicht im Roman steht: June Alvarez schickte Lina noch vor dem Einsatz ein Foto vom verregneten Bahnhof und fragte scherzend, ob im Hafen wieder „geheime Kisten“ stünden. Lina schrieb „Nur Regen und Langeweile“ zurück. Diese kleine Lüge trug sie den ganzen Roman über mit sich, schwerer als ihr Gewehr.",
+   "Freizeit": "Lina hat Freizeit und nutzt sie laut: Training mit Freunden aus der Einheit, Musik, Nachtmarkt, Videocalls mit June, bei denen sie so tut, als wäre alles leicht. Sie trifft dieselben Kollegen wie im Beruf, weil die Einheit ihre erste eigene Familie ist; daneben June und Schulfreundinnen, die sie noch für die Alte halten. Hobbys: Laufen, Tanzen, schlechte Serien. Kleidung: bunte Jacke über T-Shirt, Sneakers, Haar offen; die Rüstung hängt zu Hause wie ein zweiter Körper an der Tür. Referenzbild: Lina Park Stimmungsbild aus Abschnitt 9 Freizeit-Stimmungsbild: Lina Park"
+  }
+ },
+ {
+  "nr": 4,
+  "name": "Hauptmann Esteban Ibarra",
+  "fraktion": "PanOceania",
+  "rolle": "PanOceania · Hauptmann, Chef",
+  "bilder": [
+   "assets/img/figur-04-1.webp",
+   "assets/img/figur-04-2.webp",
+   "assets/img/figur-04-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "PanOceania · Hauptmann, Chef 52, schläft zu wenig, weiß zu viel. Leise Sätze wie Befehle, selten ein Kompliment — dann zählt es. Frau gestorben, Tochter auf Neoterra, Kontakt dünn. Psychologisches Gutachten: funktionsfähig, belastet, verweigert Therapie. Wahrheit oder seine Leute. Liste mit Namen in der Schublade, die niemand sehen darf. Mara: Schutz gegen Wahrheit. Seine Toten: Schuld.",
+   "Werdegang": "Esteban Ibarra stieg über zwanzig Jahre Dienst vom Leutnant zum Hauptmann auf, überlebte Einsätze, die andere Karrieren beendeten, und verlor dabei Frau, Schlaf und fast seine Tochter. Gut war, dass er einmal einen Rückzug befahl, der gegen die Vorschrift verstieß und vierzig Leute rettete. Schlecht war, dass er danach die Namen der Gefallenen aus dem offiziellen Bericht tilgen ließ und die wahre Liste nur in seiner Schublade führt. Er wurde Chef in Porto Azul, nicht Hauptmann Rafael Costa, weil Costa die Wahrheit gemeldet hätte. Oberst Braga brauchte einen Mann, der seine Leute schützt, indem er schweigt – und genau das ist Ibarras Preis.",
+   "Hierarchie": "Regierung (Amt) → Generalin Sofia Andrade → Oberst Helena Braga → Hauptmann Esteban Ibarra → Mara Voss → Denis Adeyemi → Lina Park Vorgesetzte: Braga, Andrade, Regierung. Unterstellte: Mara, Denis, Lina. Einfluss/Abhängigkeiten: Jorge Santos schuldet ihm einen Gefallen; seine Namensliste.",
+   "Der warme Container": "Was nicht im Roman steht: Oberst Helena Braga rief Ibarra an, bevor er Mara losschickte, und sagte nur: „Keine Namen im ersten Bericht, Esteban.“ Ibarra fragte nicht, woher sie es wusste. Gleichzeitig ließ er Jorge Santos eine Nachricht zukommen — der alte Gefallen werde fällig, falls am Kai jemand zu viele Fragen stelle.",
+   "Freizeit": "Esteban Ibarra hat keine Freizeit, er hat Pausen: Spaziergänge ohne Ziel, Schach gegen einen alten Hafenmeister, ein Glas Wein, das er nicht austrinkt. Er trifft keine Untergebenen privat; sein Kreis ist klein und alt — zwei Veteranen, seine Tochter per Nachricht, Jorge Santos am Hafen. Hobby ist Ordnung: Bücher sortieren, Namen erinnern. Kleidung: dunkler Pullover, Hemd ohne Rangzeichen; die Uniform zieht er aus, die Haltung nicht. Referenzbild: Hauptmann Esteban Ibarra Stimmungsbild aus Abschnitt 2 Freizeit-Stimmungsbild: Hauptmann Esteban Ibarra"
+  }
+ },
+ {
+  "nr": 5,
+  "name": "Tomas Voss",
+  "fraktion": "Zivil",
+  "rolle": "Zivil · Maras Bruder, früher Bootsbauer",
+  "bilder": [
+   "assets/img/figur-05-1.webp",
+   "assets/img/figur-05-2.webp",
+   "assets/img/figur-05-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Zivil · Maras Bruder, früher Bootsbauer 31, Witz und Stolz, Sätze, die abbrechen. Will nicht gerettet werden, will leben. Krankheit, linke Seite schwach, Zittern, Medikamente teuer. Hände waren sein Stolz. Carla stößt er weg, wenn es ihm schlecht geht. Autonomie oder Behandlung. Fahrrad, das er nicht fährt und nicht verkauft. Mara: Rettung gegen Autonomie. Carla: Nähe gegen Trotz.",
+   "Werdegang": "Tomas wurde Bootsbauer wie sein Vater, mit Händen, denen man im Hafen vertraute, bis die Krankheit seine linke Seite schwächte und das Zittern jede Naht zur Demütigung machte. Gut war, dass er jahrelang Boote armer Fischer umsonst reparierte und Lehrlinge ausbildete, die sonst niemand nahm. Schlecht war, dass er seine Diagnose vor Mara und Carla verbarg, Medikamente auf dem Schwarzmarkt kaufte und Schulden machte, die er stolz nannte. Er wurde der Kranke, um den alle kreisen, nicht sein Kollege Jorge Menezes, der die Werft übernahm, weil Jorge gesund blieb und Tomas sich weigerte, um Hilfe zu bitten, bis Hilfe zur Intrige wurde.",
+   "Hierarchie": "Dr. Ines Rocha (Behandlung) → Selin Yilmaz / Carla Mendes → Mara Voss (Schwester) → Tomas Voss → frühere Werftlehrlinge → keine Unterstellten → — Keine Befehlskette, Abhängigkeiten: Klinikleitung, Ärztin/Therapeutin und Schwester entscheiden mit über Medikamente und Silk. Unterstellte: keine mehr. Einfluss: Omar Selims Preise, eigene Schulden.",
+   "Der warme Container": "Was nicht im Roman steht: Selin Yilmaz rief Tomas an und ging seine Medikamentenliste durch. Er fragte beiläufig, ob Silk einen beschädigten Cube wirklich stabilisieren könne, und tat so, als meine er einen Nachbarn. Selin antwortete ehrlich und wusste trotzdem, für wen er fragte. Carla Mendes hörte das Ende des Gesprächs und sagte nichts.",
+   "Freizeit": "Tomas' Freizeit ist das, was die Krankheit übrig lässt: auf dem Balkon sitzen, Boote beobachten, mit Carla Karten spielen, an seinem Fahrrad schrauben, ohne zu fahren. Er trifft keine Kollegen von früher, weil Mitleid ihn wütend macht; sein Kreis sind Carla, Mara, ein Nachbar, der nie nach Werten fragt. Hobby: Holzmodelle von Booten, langsam, mit der guten Hand. Kleidung: weiche Hose, offenes Hemd, Decke über den Beinen; Stolz trägt er wie früher die Arbeitskleidung. Referenzbild: Tomas Voss Stimmungsbild aus Abschnitt 3 Freizeit-Stimmungsbild: Tomas Voss"
+  }
+ },
+ {
+  "nr": 6,
+  "name": "Sshae",
+  "fraktion": "Shasvastii",
+  "rolle": "Shasvastii · Anführerin des Bergungsteams",
+  "bilder": [
+   "assets/img/figur-06-1.webp",
+   "assets/img/figur-06-2.webp",
+   "assets/img/figur-06-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Shasvastii · Anführerin des Bergungsteams Führt, weil niemand sonst die Namen der Toten ausspricht. Sparsam, Bilder aus Wachstum und Wetter, nie laut. Kindheit in einer Zelle, die es nicht mehr gibt. Partner tot, Kind in anderer Zelle. Misstraut der EI und braucht sie. Volk oder Befehl. Samen aus der Heimat, den sie nie pflanzt. EI: Volk gegen Befehl. Ithil: Lehre gegen Urteil.",
+   "Werdegang": "Sshae wuchs in einer Zelle auf, die es nicht mehr gibt, lernte Tarnung, Geduld und die Namen der Toten, verlor Partner und Kind an andere Zellen und wurde zur Anführerin des Bergungsteams. Gut war, dass sie einmal eine ganze Zelle rettete, indem sie einen EI-Befehl verzögerte, bis die Verwundeten fort waren. Schlecht war, dass sie dafür einen menschlichen Informanten opferte, dessen Namen sie noch heute ausspricht. Sie führt, nicht der ältere Jäger Vesskar, weil Vesskar der EI blind gehorcht hätte. Die Zelle brauchte jemanden, der das Volk über den Befehl stellt – und bereit ist, dafür zu lügen, zu warten und zu töten.",
+   "Hierarchie": "EI-Stimme → Kharvok → Ssael, der Zellensprecher → Sshae → Vorn → Ithil → Zelle (Rest) Vorgesetzte: Ssael, Kharvok, EI. Unterstellte: Vorn, Ithil. Einfluss/Abhängigkeiten: Othae als Hüter neben ihr, Kind in anderer Zelle.",
+   "Der warme Container": "Was nicht im Roman steht: In einem toten Briefkasten fand Sshae Ssaels Anweisung, der warme Container sei „kein Ziel, sondern ein Zeuge“. Darunter, in anderer Schrift, Kharvoks Warnung, Zeugen ließen sich auch ernten. Sshae verbrannte die zweite Hälfte der Botschaft und behielt die erste.",
+   "Freizeit": "Freizeit ist ein menschliches Wort; Sshae kennt Ruhezeiten der Zelle: Namen wiederholen, Samen sortieren, mit Ithil Regen beobachten, Geschichten der verlorenen Heimat erzählen, ohne sie zu verklären. Sie trifft nur die Zelle — Kollegen und Familie sind bei Shasvastii dasselbe. Kreis ist die Zelle, sonst niemand. Hobby, wenn man so will: Pflanzen aus fremden Welten bestimmen. Kleidung: dieselbe organische Rüstung, nur ohne Waffen und mit offenem Haar; eine andere Rolle gibt es für sie nicht. Referenzbild: Sshae Stimmungsbild aus Abschnitt 12 Freizeit-Stimmungsbild: Sshae"
+  }
+ },
+ {
+  "nr": 7,
+  "name": "Vorn",
+  "fraktion": "Shasvastii",
+  "rolle": "Shasvastii · Malignos",
+  "bilder": [
+   "assets/img/figur-07-1.webp",
+   "assets/img/figur-07-2.webp",
+   "assets/img/figur-07-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Shasvastii · Malignos Schweigsam, geduldig, beobachtet Menschen wie Wetter. Fast keine Sprache; wenn, dann genau. Partnerin in anderer Zelle, tote Briefkästen. Erste Mission mit zwölf. Singt ein menschliches Kinderlied falsch. Erinnerung oder Auftrag — Vergessen ohne Cube fürchtet er mehr als Tod. Das falsch gesungene Kinderlied. Partnerin: Nachrichten, die ausbleiben. Zelle: Auftrag.",
+   "Werdegang": "Vorn wurde mit zwölf auf seine erste Mission geschickt, als Malignos ausgebildet in Tarnung, Schweigen und dem Beobachten von Menschen wie Wetter. Gut war, dass er einmal eine Patrouille an einem Kinderversteck vorbeilenkte, ohne dass je jemand erfuhr, warum die Spur abriss. Schlecht war, dass er dafür einen eigenen Kameraden zurückließ, dessen Nachrichten an die Partnerin in der anderen Zelle nie ankamen. Er bekam den Einsatz auf Acontecimento, nicht die schnellere Malignos Thae, weil Thae zu gern tötet. Vorn wartet, erinnert sich und fürchtet das Vergessen ohne Cube mehr als den Tod – genau diese Geduld macht ihn gefährlich und brauchbar.",
+   "Hierarchie": "Kharvok → Ssael, der Zellensprecher → Sshae → Vorn → keine Unterstellten → — → — Vorgesetzte: Sshae, Ssael, EI über Kharvok. Unterstellte: keine. Einfluss/Abhängigkeiten: Partnerin in anderer Zelle, tote Briefkästen.",
+   "Der warme Container": "Was nicht im Roman steht: Vorns Partnerin hinterließ im toten Briefkasten nur eine Frage: „Singen Menschen auch zu ihrer Fracht?“ Vorn verstand erst am Hafen, dass sie das Summen des Kühlbehälters meinte. An Ithil gab er nur ein Klopfzeichen weiter — langsam, dreimal — damit sie den Container nicht mit einer Waffe verwechselte.",
+   "Freizeit": "Vorn ruht, wie er beobachtet: reglos, lange, allein. In Ruhezeiten hört er menschliche Kinderlieder aus alten Aufnahmen und singt sie falsch nach, pflegt seine Tarnung und schreibt Nachrichten an seine Partnerin, die er über tote Briefkästen schickt. Er trifft niemanden außer der Zelle; Bekannte außerhalb wären ein Risiko. Kleidung: immer Tarnrüstung, Kapuze abgenommen nur in der Zelle; ohne sie fühlt er sich nackter als ohne Waffe. Referenzbild: Vorn Stimmungsbild aus Abschnitt 18 Freizeit-Stimmungsbild: Vorn"
+  }
+ },
+ {
+  "nr": 8,
+  "name": "Ithil",
+  "fraktion": "Shasvastii",
+  "rolle": "Shasvastii · junge Beobachterin",
+  "bilder": [
+   "assets/img/figur-08-1.webp",
+   "assets/img/figur-08-2.webp",
+   "assets/img/figur-08-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Shasvastii · junge Beobachterin Erste Mission, neugierig auf Menschen, schnelle Urteile. Fragen, Staunen, Zorn, wenn sie sich schämt. Eltern: Samenwächter und eine Heilerin. Jemand in der Zelle, dem sie Regen versprochen hat. Lehre oder eigenes Urteil. Phiole mit Regen von Acontecimento. Menschen: Neugier gegen Lehre. Sshae: Vorbild.",
+   "Werdegang": "Ithil, Tochter des Samenwächters und einer Heilerin, wuchs zwischen Lehre und Fragen auf und drängte sich in ihre erste Mission, weil sie Menschen sehen wollte, statt nur von ihnen zu hören. Gut war, dass sie in der Ausbildung eine verwundete Kameradin trug, statt ihre eigene Tarnung zu retten. Schlecht war, dass sie dafür einen Bericht über menschliche Kinder verschwieg, der ihre Zelle hätte warnen müssen, und Sshae belog. Sie wurde Beobachterin, nicht ihre Altersgenossin Nethae, weil Nethae gehorsamer und kälter war. Sshae wollte Augen, die staunen – und wusste, dass Staunen der Anfang von Urteil und Verrat sein kann.",
+   "Hierarchie": "Kharvok → Ssael, der Zellensprecher → Sshae → Ithil → keine Unterstellten → — → — Vorgesetzte: Sshae, Ssael, EI. Unterstellte: keine. Einfluss/Abhängigkeiten: Othae ist ihr Vater; Neugier auf Menschen.",
+   "Der warme Container": "Was nicht im Roman steht: Othae hatte Ithil vor der Mission einen Samen in die Hand gelegt und gesagt, Wärme sei noch kein Feind. Als Ithil den Container roch — Regen, Metall, Angst — schickte sie Vorn ein Signal und wartete auf Antwort, statt zu schießen. Diese Geduld steht in keinem Bericht der Zelle.",
+   "Freizeit": "Ithil hat die meiste Freizeit und die wenigste Erlaubnis: Sie sammelt Regen in Phiolen, beobachtet Menschen auf Märkten aus der Ferne, lernt menschliche Spiele von Kindern, denen sie nie nahe kommt. Ihr Kreis ist die Zelle, aber ihre Sehnsucht gilt Fremden. Hobby: Sammeln — Geräusche, Gerüche, Farben des Hafens. Kleidung: leichte Tarnrüstung, oft mit einer menschlichen Mütze, die sie gefunden hat und vor Sshae versteckt. Referenzbild: Ithil Stimmungsbild aus Abschnitt 124 Freizeit-Stimmungsbild: Ithil"
+  }
+ },
+ {
+  "nr": 9,
+  "name": "Othae, der Samenwächter",
+  "fraktion": "Shasvastii",
+  "rolle": "Shasvastii · Wächter",
+  "bilder": [
+   "assets/img/figur-09-1.webp",
+   "assets/img/figur-09-2.webp",
+   "assets/img/figur-09-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Shasvastii · Wächter Trägt, was übrig bleiben soll. Spricht wenig, entscheidet viel. Sätze wie Samen — kurz, mit Folgen. Alt, Verletzungen, die er verbirgt. Kennt Sshaes Kind und sagt es nie. Glaube als Disziplin. Zukunft oder Gegenwart. Namen, die er jeden Abend leise wiederholt. Ithil: Tochter und Zukunft. Sshae: Vertrauen.",
+   "Werdegang": "Othae trägt seit Jahrzehnten, was von seinem Volk übrig bleiben soll: Samen, Namen, Verletzungen, die er verbirgt. Er überlebte Zellen, die ausgelöscht wurden, und wurde Samenwächter, weil er sich jeden Abend die Namen der Toten vorsagt. Gut war, dass er einmal Samen und Kinder durch eine Belagerung brachte, statt Waffen zu retten. Schlecht war, dass er dafür einen Fluchtweg verriet und andere dafür sterben ließ; er kennt auch Sshaes Kind und schweigt. Er wurde es, nicht der Heiler Vaess, weil Vaess die Gegenwart retten wollte. Othae wählt die Zukunft – und lässt dafür Menschen und Shasvastii heute im Regen stehen.",
+   "Hierarchie": "EI-Stimme → Ssael, der Zellensprecher → Sshae (neben ihm) → Othae, der Samenwächter → Ithil (Tochter/Schützling) → Samen und Namen → Zukunft der Zelle Kein Befehl, Hüteramt: Über ihm stehen EI und Zellensprecher, neben ihm Sshae. Unterstellte: keine Soldaten, nur Ithil, Samen und Namen der Toten.",
+   "Der warme Container": "Was nicht im Roman steht: Ssael ließ Othae über einen Boten wissen, die Zelle dürfe an diesem Kind nicht schuldig werden. Othae fragte nicht, welches Kind. Er wiederholte in jener Nacht einen Namen mehr als sonst: Noa, den er nur aus Ithils Flüstern kannte.",
+   "Freizeit": "Othae kennt keine Freizeit, nur Wache und Weitergabe: Er lehrt Ithil Namen, pflegt Samen, meditiert im Regen und repariert Ritualrüstung mit langsamen Händen. Er trifft nur die Zelle; seine Bekannten sind Tote, deren Namen er abends wiederholt. Hobby ist Erinnerung als Disziplin. Kleidung: immer dieselbe knochenweiße Ritualrüstung, in Ruhe ohne Waffen, der Samenbeutel bleibt am Gürtel. Referenzbild: Othae, der Samenwächter Stimmungsbild aus Abschnitt 18 Freizeit-Stimmungsbild: Othae, der Samenwächter"
+  }
+ },
+ {
+  "nr": 10,
+  "name": "Yara Solano",
+  "fraktion": "Nomads",
+  "rolle": "Nomads · Mutter, Auto-Player",
+  "bilder": [
+   "assets/img/figur-10-1.webp",
+   "assets/img/figur-10-2.webp",
+   "assets/img/figur-10-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Nomads · Mutter, Auto-Player Lügt gut, weil sie muss, und hasst sich dafür. Ruhig, erschöpft, beschützend. Mutter von Noa, neun Jahre, Cube beschädigt. Silk oder Abschied — dafür geht sie in einen Container. Leben ihres Kindes oder ihre Freiheit. Kühlbehälter, den sie trägt wie ein Kind. Noa: Leben gegen Preis. Mara: zwei Schwestern im Regen.",
+   "Werdegang": "Yara Solano war Nomadin, Schmugglerin kleiner Dinge und Mutter, bevor Noas beschädigter Cube sie zur Bittstellerin machte. Sie lernte lügen, handeln und Kühlbehälter tragen wie ein Kind, weil Silk oder Abschied keine Wahl ist. Gut war, dass sie einmal ihre eigene Dosis verkaufte, um einer fremden Mutter die Behandlung zu zahlen. Schlecht war, dass sie dafür einem Händler Namen und Routen anderer Nomaden verriet. Sie kam in den warmen Container, nicht ihre Freundin Mira Kade, weil Mira keine Tochter hatte, die stirbt. Yara war erpressbar, entschlossen und bereit, ihre Freiheit für Noas Leben zu verkaufen.",
+   "Hierarchie": "Nomadenschiff (Crew) → Solana Reyes, Kapitänin → Schiffsregeln → Yara Solano → Noa Solano → keine weiteren → — Vorgesetzte: Kapitänin Solana und Schiffscrew. Unterstellte: Noa als Tochter. Einfluss/Abhängigkeiten: Haddad, Omar und Mara entscheiden über Silk und Meldung.",
+   "Der warme Container": "Was nicht im Roman steht: Solana Reyes bot Yara in einem verschlüsselten Anruf einen Platz auf ihrem Schiff an — aber ohne den Kühlbehälter, der zu leicht zu orten sei. Yara legte auf. Omar Selims Preisnachricht kam Minuten später und war ehrlicher: Er nannte eine Zahl, die sie nie zahlen konnte.",
+   "Freizeit": "Yara Solano hatte Freizeit auf dem Schiff: Musik, Tanzen in der Messe, Karten mit der Crew. Jetzt ist jede freie Minute Noa — Geschichten erfinden, Decke richten, Schlaf bewachen. Sie trifft keine Kollegen, nur andere Mütter in Wartezimmern, mit denen sie Blicke tauscht statt Worte. Kleidung: derselbe zerrissene Nomadenanzug, gewaschen, so gut es geht; ein sauberes Kleid besitzt sie noch, trägt es aber nicht, solange Noa krank ist. Referenzbild: Yara Solano Stimmungsbild aus Abschnitt 14 Freizeit-Stimmungsbild: Yara Solano"
+  }
+ },
+ {
+  "nr": 11,
+  "name": "Noa Solano",
+  "fraktion": "Nomads",
+  "rolle": "Nomads · Kind, neun Jahre",
+  "bilder": [
+   "assets/img/figur-11-1.webp",
+   "assets/img/figur-11-2.webp",
+   "assets/img/figur-11-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Nomads · Kind, neun Jahre Brave, quiet — ein Kind, das zu früh gelernt hat, still zu sein, wenn Erwachsene Angst haben. Cube beschädigt, Körper gibt auf, Klinik sagt Silk oder Abschied. Mutter Yara kämpft um jede Dosis. Kindheit oder Überleben. Decke und das Summen des Behälters. Yara: Mutter. Mara: die Frau, die entscheidet.",
+   "Werdegang": "Noa Solano ist neun Jahre alt und hat zu früh gelernt, still zu sein, wenn Erwachsene Angst haben. Ihr Cube ist beschädigt, ihr Körper gibt auf, und die Klinik sagt Silk oder Abschied. Gut war – wenn man das bei einem Kind so nennen darf –, dass sie ihre Decke mit einem anderen kranken Kind teilte und Yara nie vor Fremden weinen ließ. Schlecht musste sie nichts tun; das Schlechte taten Erwachsene, die sie zur Ware in Verhandlungen machten. Sie wurde zur Patientin, um die alle feilschen, nicht der Junge Elian aus dem Nachbarbett, weil Noas Mutter eine Nomadin ist, die Türen öffnen kann. Ihr Preis ist ihre Kindheit.",
+   "Hierarchie": "Solana Reyes → Yara Solano → Klinik ohne Namen → Noa Solano → keine Unterstellten → — → — Keine Befehlskette, Abhängigkeiten: Mutter, Kapitänin und Klinik. Unterstellte: keine. Einfluss: Cube, Silk-Preis, Maras Entscheidung.",
+   "Der warme Container": "Was nicht im Roman steht: Noa hörte Dr. Samir Haddads Stimme nur über den kleinen Lautsprecher des Kühlbehälters, wenn Yara seine Anweisungen abspielte. Für Noa war der Arzt ein Mann, der im Summen wohnte. Später erkannte er Haddad an der Stimme, bevor er sein Gesicht sah.",
+   "Freizeit": "Noas Freizeit ist Spielen im Kleinen: mit der Decke Höhlen bauen, dem Summen des Behälters zuhören, Bilder malen von Schiffen, die er nie gesehen hat, Yaras Geschichten weitererzählen. Er trifft andere kranke Kinder im Flur, keine Kollegen — Kinder sind sein Kreis. Kleidung: Klinikhemd und Decke, darunter ein T-Shirt mit einem Schiff, das zu groß ist und das er nicht auszieht. Referenzbild: Noa Solano Stimmungsbild aus Abschnitt 21 Freizeit-Stimmungsbild: Noa Solano"
+  }
+ },
+ {
+  "nr": 12,
+  "name": "Rui Almeida",
+  "fraktion": "Zivil",
+  "rolle": "Zivil · Zollbeamter, Wegwerfagent wider Willen",
+  "bilder": [
+   "assets/img/figur-12-1.webp",
+   "assets/img/figur-12-2.webp",
+   "assets/img/figur-12-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Zivil · Zollbeamter, Wegwerfagent wider Willen Weint, bevor die erste Frage gestellt ist. Kein Bösewicht — ein Mann mit Schulden. Frau Ana, Baby, Schulden bei Leuten ohne Mahnungen. Angeworben über Geldnot und Messenger. Familie oder Schuld. Babyfoto und ein Code, den er nie hätte setzen dürfen. Ana: Schulden gegen Schuld. Mara: Schutz auf Probe.",
+   "Werdegang": "Rui Almeida wurde Zollbeamter, weil der Hafen sichere Gehälter versprach, heiratete Ana, bekam ein Baby und geriet in Schulden bei Leuten ohne Mahnungen. Gut war, dass er früher Schmuggler meldete und Kollegen deckte, wenn Kräne ausfielen. Schlecht war, dass er gegen Geld einen Code setzte, Container durchwinkte und über Messenger zum Wegwerfagenten wurde. Er wurde ausgewählt, nicht sein Kollege Fernando Dias, weil Dias keine Schulden und keine Angst hatte. Rui hatte beides, dazu ein Babyfoto im Portemonnaie. Genau deshalb war er billig, lenkbar und entbehrlich – ein Mann, der weint, bevor die erste Frage gestellt ist.",
+   "Hierarchie": "Lucia Prado → Jorge Santos, Hafenmeister → Zolldienst Porto Azul → Rui Almeida → Ana Almeida und Baby (Familie) → keine Unterstellten → — Vorgesetzte: Zolldienst, Jorge, Bürgermeisterin. Unterstellte: keine. Einfluss/Abhängigkeiten: Schulden, Emil Kovac und Käufer über Messenger; Ana und Baby als Druckmittel.",
+   "Der warme Container": "Was nicht im Roman steht: Emil Kovac schrieb Rui über den Messenger, die Plombe müsse nur „einmal richtig sitzen“, dann sei alles vorbei. Rui fotografierte die Nachricht, löschte sie und fotografierte danach auch die Löschung — ein Beweis, der nichts bewies. Jorge Santos warnte ihn am Kai mit einem Satz über Wetter, der keiner war.",
+   "Freizeit": "Rui Almeida hat Freizeit nur noch als Angstpause: mit Ana und dem Baby spazieren, Fußball im Radio, Nachbarn, denen er ausweicht, weil er ihnen Geld schuldet. Er trifft keine Zollkollegen privat; sein Kreis sind Ana, das Baby und ein Bruder, der nichts weiß. Hobby war Angeln am Hafen — jetzt meidet er den Hafen. Kleidung: billiges T-Shirt, Shorts, Baby auf der Hüfte; die Uniform hängt hinter der Tür wie eine Drohung. Referenzbild: Rui Almeida Stimmungsbild aus Abschnitt 16 Freizeit-Stimmungsbild: Rui Almeida"
+  }
+ },
+ {
+  "nr": 13,
+  "name": "Ana Almeida",
+  "fraktion": "Zivil",
+  "rolle": "Zivil · Ruis Frau, Mutter",
+  "bilder": [
+   "assets/img/figur-13-1.webp",
+   "assets/img/figur-13-2.webp",
+   "assets/img/figur-13-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Zivil · Ruis Frau, Mutter Rechnet, ohne Zahlen zu brauchen. Wütend und liebend, beides, gleichzeitig. Baby auf der Hüfte, Wohnung riecht nach Milch, Wäsche und Reis. Wusste von den Schulden, nicht vom Rest. Packt wie eine Soldatin. Familie schützen oder Wahrheit ertragen. Gepackte Tasche: Windeln, Milch, Foto, Brief, den sie nie abschickte. Rui: Liebe gegen Zorn. Mara: Vertrauen auf Probe.",
+   "Werdegang": "Ana Almeida rechnete, arbeitete, heiratete Rui und hielt Haushalt, Baby und Schulden zusammen, während er ihr nur die Hälfte der Wahrheit sagte. Gut war, dass sie Nachbarn half, Essen teilte und eine gepackte Tasche bereithielt, lange bevor Gefahr einen Namen hatte. Schlecht war, dass sie Ruis Lügen zu lange deckte, Geld versteckte, dessen Herkunft sie nicht wissen wollte, und einmal einen Brief schrieb, den sie nie abschickte. Sie wurde zur Frau, die Mara vertrauen muss oder nicht, nicht ihre Schwester Lucia, weil Lucia weggezogen war. Ana blieb, packte wie eine Soldatin und zahlte für Ruis Schuld mit ihrer Sicherheit.",
+   "Hierarchie": "Emil Kovac (Drohung) → Rui Almeida → Selin Yilmaz (Schutz) → Ana Almeida → Baby → keine Unterstellten → — Keine Befehlskette, Abhängigkeiten: Ruis Schuld, Selins Schutz, Emils Drohung. Unterstellte: nur ihr Baby in Fürsorge. Einfluss: Mara auf Probe.",
+   "Der warme Container": "Was nicht im Roman steht: Ana Almeida fand Ruis gelöschten Chat als Screenshot in seiner Jackentasche und rief Selin Yilmaz an, bevor sie Rui zur Rede stellte. Selin sagte nur: „Pack eine Tasche. Frag später.“ Ana packte — und schrieb Emil Kovacs Nummer auf die Innenseite des Windelpakets.",
+   "Freizeit": "Ana Almeidas Freizeit ist gestohlen: zwanzig Minuten Markt ohne Baby, Tee mit einer Freundin, Serien, bei denen sie einschläft. Sie trifft andere Mütter aus dem Viertel, keine Kollegen von Rui; ihr Kreis ist klein und praktisch — Freundin, Mutter, Selin. Hobby: Nähen, aus alten Kleidern neue machen. Kleidung: einfaches Kleid, Haare hochgebunden, Tasche immer gepackt; zu Hause trägt sie Ruis altes Hemd. Referenzbild: Ana Almeida Stimmungsbild aus Abschnitt 139 Freizeit-Stimmungsbild: Ana Almeida"
+  }
+ },
+ {
+  "nr": 14,
+  "name": "Claire Vasseur",
+  "fraktion": "O-12",
+  "rolle": "O-12 · Beobachterin, Auto-Player",
+  "bilder": [
+   "assets/img/figur-14-1.webp",
+   "assets/img/figur-14-2.webp",
+   "assets/img/figur-14-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "O-12 · Beobachterin, Auto-Player Diplomatische Tarnung, höfliches Lächeln, eigene Agenda. Steht im Weg und lächelt dabei. Eigene Schuld: Sie meldete einmal zu spät. Jetzt meldet sie vielleicht zu früh — oder gar nicht. Bericht oder Gewissen. Versteckter Ohrhörer und ein Name in drei Akten. Mara: Beobachtung gegen Respekt. ALEPH: Verfahren gegen Mensch.",
+   "Werdegang": "Claire Vasseur stieg in O-12-Diensten von der Berichterstatterin zur Beobachterin mit diplomatischer Tarnung auf, weil sie lächeln kann, während sie Akten liest wie Todesurteile. Gut war, dass sie einmal Zivilisten warnte, bevor ein Verfahren sie zu Zahlen gemacht hätte. Schlecht war, dass sie ein anderes Mal zu spät meldete und Menschen starben, deren Namen in drei Akten stehen. Sie bekam Porto Azul, nicht ihr Kollege Henri Marchand, weil Marchand Berichte pünktlich und gewissenlos schrieb. Claire meldet vielleicht zu früh – oder gar nicht. Genau diese Schuld macht sie für O-12 nützlich und für ALEPH verdächtig: Sie steht im Weg und lächelt dabei.",
+   "Hierarchie": "O-12-Rat → Amara Diallo, Botschafterin → O-12-Dienst → Claire Vasseur → Mara Voss (Beobachtete) → keine Unterstellten → — Vorgesetzte: O-12-Dienst, Amara, O-12-Rat. Unterstellte: keine; Mara ist Beobachtete, nicht Untergebene. Einfluss: ALEPH-Audit A-12.",
+   "Der warme Container": "Was nicht im Roman steht: Amara Diallo gab Claire Vasseur schriftlich, O-12 brauche „Beobachtung, keine Rettung“. Claire speicherte den Befehl und schickte Petra Lind anonym den Hinweis, am Hafen würden Namen zu Nummern gemacht. Beides stimmte. Nur eines durfte in ihren Bericht.",
+   "Freizeit": "Claire Vasseur spielt Freizeit wie eine Rolle: Galeriebesuche, Wein mit Diplomaten, Laufen am Morgen, bei dem sie ihre Berichte im Kopf schreibt. Sie trifft fast nur Berufskontakte; echte Bekannte hat sie in Porto Azul keine, und das ist Absicht. Hobby: Sprachen lernen, die sie nie privat spricht. Kleidung: auch privat elegant, nur ohne Siegel und Ohrhörer; selbst ihr Jogginganzug wirkt wie ein Auftritt. Referenzbild: Claire Vasseur Stimmungsbild aus Abschnitt 134 Freizeit-Stimmungsbild: Claire Vasseur"
+  }
+ },
+ {
+  "nr": 15,
+  "name": "Dr. Samir Haddad",
+  "fraktion": "Haqqislam",
+  "rolle": "Haqqislam · Arzt der Klinik ohne Namen",
+  "bilder": [
+   "assets/img/figur-15-1.webp",
+   "assets/img/figur-15-2.webp",
+   "assets/img/figur-15-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Haqqislam · Arzt der Klinik ohne Namen Rettet und verkauft, beides. Hände zittern, wenn er müde ist. Klinik ohne Namen, Silk-Preise, Patienten ohne Akten. Daten verkauft, um Silk zu kaufen — beides wahr. Patienten heute oder Namen morgen. Silk-Phiole und eine Liste, die er nicht führen dürfte. Yara/Noa: Rettung gegen Preis. Mara: Wahrheit.",
+   "Werdegang": "Samir Haddad wurde Arzt, weil er Leben retten wollte, und blieb in der Klinik ohne Namen, weil dort Patienten ohne Akten Silk brauchen und niemand Fragen stellt. Gut war, dass er Kinder behandelte, deren Eltern nichts zahlen konnten, und Nächte durcharbeitete, bis seine Hände zitterten. Schlecht war, dass er Daten verkaufte, um Silk zu kaufen, Listen führte, die er nicht führen dürfte, und Preise nannte, die wie Erpressung klangen. Er wurde Klinikleiter im Schatten, nicht Dr. Yusuf Karim, weil Karim sauber bleiben wollte. Samir rettet und verkauft, beides – und genau deshalb kommen Yara, Mara und die Käufer zu ihm.",
+   "Hierarchie": "Haqqislam-Kliniknetz → Dr. Yasmin al-Rashid → Omar Selim (Silk) → Dr. Samir Haddad → Elias Saren (Helfer) → Yara/Noa (Patienten) → Klinik ohne Namen Vorgesetzte: Yasmin und Kliniknetz. Unterstellte: Helfer wie Elias, Patienten in Fürsorge. Einfluss/Abhängigkeiten: Omars Silk-Preise, Datenkäufer.",
+   "Der warme Container": "Was nicht im Roman steht: Dr. Yasmin al-Rashid rief Haddad an und verlangte die Silk-Bilanz der Klinik ohne Namen. Er schickte ihr eine saubere Tabelle und behielt die wahre im Kopf. Omar Selims Rechnung für dieselbe Dosis kam noch in derselben Nacht — mit einem Rabatt, der wie eine Drohung aussah.",
+   "Freizeit": "Samir Haddad hat keine Freizeit, er hat Lücken zwischen Patienten: Tee, Gebet, kurze Musik, ein Anruf bei seiner Familie, bei dem er lügt, es gehe ihm gut. Er trifft Kollegen aus der Klinik, weil nur sie verstehen, warum er müde ist; andere Bekannte hat er vernachlässigt. Hobby: alte medizinische Bücher lesen, als wäre Wissen noch unschuldig. Kleidung: Arztkittel auch zu Hause über dem Hemd, oft erst nachts ausgezogen. Referenzbild: Dr. Samir Haddad Stimmungsbild aus Abschnitt 20 Freizeit-Stimmungsbild: Dr. Samir Haddad"
+  }
+ },
+ {
+  "nr": 16,
+  "name": "Mei-Lin Zhao",
+  "fraktion": "Yu Jing",
+  "rolle": "Yu Jing · Händlerin, Auto-Player",
+  "bilder": [
+   "assets/img/figur-16-1.webp",
+   "assets/img/figur-16-2.webp",
+   "assets/img/figur-16-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Yu Jing · Händlerin, Auto-Player Verkauft beiden Seiten, gehört keiner. Höflich, präzise, gefährlich ehrlich über Preise. Familie auf Yutang, Schulden anderer Art: Ehre. Ihr Code öffnet Türen und schließt andere. Familie und Ehre oder ein Geschäft zu viel. Jade-Ohrring der Familie. Mara: Information gegen Schuld. Sshae: Handel ohne Vertrauen.",
+   "Werdegang": "Mei-Lin Zhao wuchs in einer Händlerfamilie auf Yutang auf, lernte Preise, Höflichkeit und Ehre als Schuld, und baute sich auf Acontecimento ein Netz, das beiden Seiten verkauft und keiner gehört. Gut war, dass sie einmal eine Lieferung Medizin durchließ, obwohl Yu Jing sie stoppen wollte, und so eine Klinik rettete. Schlecht war, dass sie dafür Namen an die Staatssicherheit verkaufte und einen Konkurrenten ruinierte, der ihr vertraut hatte. Sie wurde die Händlerin im Hafen, nicht ihr Cousin Wei Zhao, weil Wei der Familie gehorchte. Mei-Lin gehorcht dem Geschäft – bis ein Geschäft zu viel ihre Familie und ihren Jade-Ohrring kostet.",
+   "Hierarchie": "Yu-Jing-Staatssicherheit → Zhou Wei (Schatten) → Familie Zhao (Ehre) → Mei-Lin Zhao → Mara Voss (Kundin) → Sshae (Kundin) → Hafennetz Vorgesetzte: keine offen; Zhou Wei und Familie wirken als Schatten. Unterstellte: keine, nur Kunden und Informanten. Einfluss: Ehre, Jade-Ohrring, beide Seiten.",
+   "Der warme Container": "Was nicht im Roman steht: Zhou Wei schickte Mei-Lin Zhao einen Familienbrief, in dem zwischen Höflichkeiten ein Satz stand: „Verkaufe keinem, der weint.“ Mei-Lin verstand die Warnung vor Yara — und verkaufte ihr trotzdem den Weg. Omar Selim bot ihr parallel denselben Code an, teurer und schlechter.",
+   "Freizeit": "Mei-Lin Zhao nutzt Freizeit als Tarnung und Vergnügen zugleich: Teehäuser, Märkte, Kalligraphie, Abendessen mit Händlern, die morgen Konkurrenten sind. Sie trifft Berufskontakte, aber nie ohne Kalkül; echte Freundin ist eine alte Schulfreundin auf Yutang, nur per Brief. Hobby: Jade sammeln und Preise im Kopf behalten. Kleidung: privat rot-schwarz wie im Geschäft, nur weicher; der Jade-Ohrring bleibt immer. Referenzbild: Mei-Lin Zhao Stimmungsbild aus Abschnitt 20 Freizeit-Stimmungsbild: Mei-Lin Zhao"
+  }
+ },
+ {
+  "nr": 17,
+  "name": "Selin Yilmaz",
+  "fraktion": "Zivil",
+  "rolle": "Zivil · Ärztin, Maras Ex",
+  "bilder": [
+   "assets/img/figur-17-1.webp",
+   "assets/img/figur-17-2.webp",
+   "assets/img/figur-17-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Zivil · Ärztin, Maras Ex Liebe, die nicht reichte, Respekt, der blieb. Müde, klar, ohne Vorwurf — fast. Arbeitet in der Klinik, nimmt Ana und das Baby auf, verlangt ein Gespräch statt Geld. Alte Liebe oder neue Grenze. Zimmer drei, das niemand fragt. Mara: Respekt gegen alte Liebe. Ana: Schutz.",
+   "Werdegang": "Selin studierte Medizin auf Acontecimento, arbeitete erst in der Notaufnahme von Porto Azul und blieb, als besser bezahlte Kollegen nach Neoterra gingen. Sie lernte die Viertel, die Sprachen der Hafenfamilien und die Namen hinter den Akten. Gutes tat sie, als sie Ana und ihr Baby in Zimmer drei aufnahm, ohne Geld oder Formular zu verlangen. Schlechtes tat sie früher: Um ihre Oberarztstelle zu sichern, unterschrieb sie eine Warteliste, die einen unversicherten Hafenarbeiter nach hinten schob, und schwieg dazu. Chefin Dr. Ines Rocha wählte sie statt des ehrgeizigeren Dr. Bruno Leal, weil Selin nachts kam, Fehler meldete und Patienten nicht als Fälle behandelte.",
+   "Hierarchie": "Lucia Prado → Dr. Ines Rocha, Klinikleitung → Klinik Porto Azul → Selin Yilmaz → Aisha Adeyemi (Station) → Ana Almeida (Patientin) → Zimmer drei Vorgesetzte: Ines Rocha und Klinikleitung. Unterstellte: Station mit Aisha, Patienten in Fürsorge. Einfluss/Abhängigkeiten: Mara als alte Liebe, Wartelisten.",
+   "Der warme Container": "Was nicht im Roman steht: Selin hörte Maras abgebrochene Sprachnachricht dreimal: nur Regen, ein Atemzug, dann nichts. Sie rief Aisha Adeyemi an und tauschte einen Nachtdienst, um in der Klinik zu sein, falls Mara jemanden brachte, der offiziell nicht existierte. Zimmer drei hielt sie frei, ohne es jemandem zu sagen.",
+   "Freizeit": "Selin Yilmaz hat Freizeit und verteidigt sie: Schwimmen, Kochen für Freunde, Bücher, ein Balkon mit Pflanzen, die sie am Leben hält — anders als Beziehungen. Sie trifft Kollegen aus der Klinik und alte Freundinnen, Mara nur noch, wenn es um Tomas geht. Kreis: Freundinnen, Nachbarn, Ana und das Baby. Kleidung: weite Kleider, lockige Haare offen; der Klinikmantel bleibt an der Arbeit. Referenzbild: Selin Yilmaz Stimmungsbild aus Abschnitt 5 Freizeit-Stimmungsbild: Selin Yilmaz"
+  }
+ },
+ {
+  "nr": 18,
+  "name": "Aisha Adeyemi",
+  "fraktion": "Zivil",
+  "rolle": "Zivil · Krankenschwester im Nachtdienst",
+  "bilder": [
+   "assets/img/figur-18-1.webp",
+   "assets/img/figur-18-2.webp",
+   "assets/img/figur-18-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Zivil · Krankenschwester im Nachtdienst Klug, müde, will nicht wissen, was Denis nachts tut — bis sie es wissen muss. Denis' Frau, drei Kinder, Nachtdienst, Dienstplan auf dem Küchentisch zwischen Brotdose und Schulheft. Familie oder Wissen. Dienstplan als Darlehen, nicht als Geschenk. Denis: Nacht gegen Gewissen. Klinik: Listen und Leben.",
+   "Werdegang": "Aisha Adeyemi kam als Pflegehelferin in die Klinik, machte ihre Ausbildung im Nachtdienst und wurde Stationsschwester, während sie mit Denis drei Kinder großzog. Sie kennt jede Liste, jede fehlende Dosis und jeden Patienten, der nachts Angst bekommt. Gutes tat sie, als sie Dienstpläne tauschte, damit junge Mütter nicht kündigen mussten, und Medikamente für Unversicherte aus dem Reservebestand nahm. Schlechtes tat sie, als sie eine Fehlbuchung vertuschte, um ihre Stelle und Denis' Schulden nicht zu gefährden. Klinikleitung Dr. Ines Rocha behielt sie statt der jüngeren Schwester Fatima Noor, weil Aisha unter Druck ruhig blieb und nie einen Patienten allein ließ.",
+   "Hierarchie": "Lucia Prado → Dr. Ines Rocha → Selin Yilmaz → Aisha Adeyemi → Pflege-Team Nachtdienst → Patienten → Denis Adeyemi (Familie) Vorgesetzte: Selin, Ines, Klinikleitung. Unterstellte: Nachtdienst-Team, Patienten in Fürsorge. Einfluss/Abhängigkeiten: Denis' Dienst, Schulden, drei Kinder.",
+   "Der warme Container": "Was nicht im Roman steht: Dr. Ines Rocha ließ Aisha ein internes Memo zukommen: Kühlkette prüfen, keine Abweichungen melden, erst anrufen. Aisha rief nicht an. Sie schrieb Denis stattdessen die Temperatur auf den Dienstplan — und wurde so, ohne es zu wissen, Teil der Ermittlung.",
+   "Freizeit": "Aisha Adeyemis Freizeit ist Schlaf und Familie im Wechsel: Frühstück mit den Kindern nach dem Nachtdienst, Markt, Gebet, ein Nickerchen, das nie reicht. Sie trifft Kolleginnen aus der Klinik, weil nur sie Nachtdienst verstehen; daneben Denis, Kinder, Nachbarinnen. Hobby: Geschichten erzählen, bei denen die Kinder die Enden bestimmen. Kleidung: zu Hause Kopftuch locker, weiches Kleid; die Klinikuniform wäscht sie sofort, als könnte man die Nacht auswaschen. Referenzbild: Aisha Adeyemi Stimmungsbild aus Abschnitt 65 Freizeit-Stimmungsbild: Aisha Adeyemi"
+  }
+ },
+ {
+  "nr": 19,
+  "name": "June Alvarez",
+  "fraktion": "Zivil",
+  "rolle": "Zivil · Linas Freundin",
+  "bilder": [
+   "assets/img/figur-19-1.webp",
+   "assets/img/figur-19-2.webp",
+   "assets/img/figur-19-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Zivil · Linas Freundin Wartet zu Hause, schickt Herzen und Nachrichten an eine Version von Lina, die es nicht gibt. Beziehung über Distanz, Foto im Helm, Brief, der nie kommt — bis er kommt. Warten oder loslassen. Nachrichtenverlauf und ein Herz, das bleibt. Lina: Beweis gegen Angst.",
+   "Werdegang": "June lernte Lina Park in der Schule kennen, arbeitete später in einer Bäckerei und wurde die Person, der Lina vor dem Dienst alles anvertraute. Sie schickte Nachrichten, Fotos und Herzen, auch wenn Antworten ausblieben, und hielt Linas Zimmer, Familie und Versprechen zusammen. Gutes tat sie, als sie Linas Mutter beruhigte, statt ihre eigene Angst weiterzugeben. Schlechtes tat sie, als sie einmal Linas Brief an sich öffnete und danach so tat, als wüsste sie nichts von deren Zweifel. Lina wählte June statt ihrer Kameradin Sara Melo als Anker zu Hause, weil June nicht bewunderte, sondern blieb, fragte und widersprach.",
+   "Hierarchie": "Lina Park (Distanz) → Familie Alvarez → Bäckerei (Arbeit) → June Alvarez → keine Unterstellten → — → — Keine Befehlskette, Abhängigkeiten: Linas Dienst, Familie und Arbeit bestimmen ihr Warten. Unterstellte: keine. Einfluss: Nachrichten, Brief, Angst.",
+   "Der warme Container": "Was nicht im Roman steht: Petra Lind bat June Alvarez um ein Gespräch über „Angehörige von Einsatzkräften“. June lehnte ab und schickte Lina stattdessen das Bahnhofsbild. Erst viel später begriff sie, dass Petra schon damals wusste, dass Lina in jener Nacht am Container gewesen war.",
+   "Freizeit": "June Alvarez lebt Freizeit für zwei: Sie geht mit Freundinnen aus, fotografiert die Stadt, schreibt Lina Nachrichten aus Cafés, damit Lina dabei ist, ohne da zu sein. Ihr Kreis sind Freundinnen und Lina aus der Ferne; Kollegen hat sie kaum, sie studiert. Hobby: Fotografie, besonders Regen auf Fenstern. Kleidung: warmer Pullover, Kamera um den Hals, Linas altes Armband. Referenzbild: June Alvarez Stimmungsbild aus Abschnitt 123 Freizeit-Stimmungsbild: June Alvarez"
+  }
+ },
+ {
+  "nr": 20,
+  "name": "Carla Mendes",
+  "fraktion": "Zivil",
+  "rolle": "Zivil · Physiotherapeutin",
+  "bilder": [
+   "assets/img/figur-20-1.webp",
+   "assets/img/figur-20-2.webp",
+   "assets/img/figur-20-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Zivil · Physiotherapeutin Freundlich und fest. Lässt sich nicht wegstoßen, auch wenn Tomas es versucht. Tomas' Partnerin, kennt seine schlechten Tage und seine Ausreden. Nähe oder sein Trotz. Tee, der getrunken wird, wenn sie da ist. Tomas: Nähe gegen Autonomie.",
+   "Werdegang": "Carla wurde Physiotherapeutin, weil ihr Vater nach einem Hafenunfall nie wieder richtig laufen lernte. Sie arbeitete in Rehakliniken, dann selbstständig bei Patienten zu Hause, darunter Tomas Voss, dessen zitternde linke Seite sie nicht als hoffnungslos abschrieb. Gutes tat sie, als sie Tomas trotz seiner Wut weiter behandelte und ihm kleine Siege statt Mitleid gab. Schlechtes tat sie, als sie Termine für zahlende Kunden vorzog und einen alten Seemann wochenlang vertröstete, bis er aufgab. Tomas ließ Carla statt Therapeut Henrik Dahl an sich heran, weil sie ihn nicht retten wollte wie Mara, sondern ihm seine Würde und seinen Trotz ließ.",
+   "Hierarchie": "Dr. Ines Rocha → Klinik/Reha → Mara Voss (Schwester des Patienten) → Carla Mendes → Tomas Voss (Patient) → weitere Patienten → — Vorgesetzte: keine festen, Klinik und Reha geben Rahmen. Unterstellte: Patienten in Therapie, voran Tomas. Einfluss/Abhängigkeiten: Tomas' Trotz, Maras Rettungswille.",
+   "Der warme Container": "Was nicht im Roman steht: Carla Mendes notierte in Tomas' Therapieakte, er habe nach Silk gefragt „wie nach Wetter in einer anderen Stadt“. Sie schickte die Notiz nicht an Selin, sondern behielt sie. Als Mara später von einem Kind im Container sprach, verstand Carla den Satz, den Tomas nie zu Ende gesagt hatte.",
+   "Freizeit": "Carla Mendes hat Freizeit mit Bewegung: Laufen, Tanzen, Freunde, die nicht über Krankheit sprechen, und Tomas, wenn er sie lässt. Sie trifft Kollegen aus der Praxis selten privat; ihr Kreis sind Freundinnen, ihre Schwester und Tomas. Hobby: Salsa und Garten auf dem Dach. Kleidung: sportlich und farbig, zu Hause Tomas' Hemd über Leggings. Referenzbild: Carla Mendes Stimmungsbild aus Abschnitt 3 Freizeit-Stimmungsbild: Carla Mendes"
+  }
+ },
+ {
+  "nr": 21,
+  "name": "Marta Ilves",
+  "fraktion": "Hafen",
+  "rolle": "Hafen · Kranführerin",
+  "bilder": [
+   "assets/img/figur-21-1.webp",
+   "assets/img/figur-21-2.webp",
+   "assets/img/figur-21-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Hafen · Kranführerin Ölige Hände, verschränkte Arme, geradeaus. Spricht für die Kranführer, wenn der Hafen streikt, ohne es Streik zu nennen. Nachtschicht, Kran sieben, Kollegen, die Namen haben und keine Nummern sind. Arbeit oder Würde der Leute. Kran sieben und eine Zeugenliste. Paulo: Hafenleute. Mara: Zeugen mit Namen.",
+   "Werdegang": "Marta Ilves begann als Hilfskraft am Hafen, lernte Kran sieben in Nachtschichten und wurde Kranführerin, weil sie bei Sturm, Regen und Funkchaos die ruhigste Hand hatte. Kollegen wählten sie als Sprecherin, wenn Überstunden, Sicherheit und Löhne verhandelt wurden, auch ohne offiziellen Titel. Gutes tat sie, als sie einen Lift stoppte und einen jungen Arbeiter vor einem fallenden Container rettete. Schlechtes tat sie, als sie einmal eine beschädigte Sicherung meldete, aber den Bericht ihres Freundes Paulo Serra unterschrieb, um beide nicht zu verlieren. Hafenmeister Jorge Santos nahm sie statt Vorarbeiter Oleg Petrov, weil die Leute Marta glaubten und ihr folgten.",
+   "Hierarchie": "Lucia Prado → Jorge Santos, Hafenmeister → Hafenleitung → Marta Ilves → Kranführer → Jonas Feld → Tomas Ribeiro Vorgesetzte: Hafenleitung, Jorge, Bürgermeisterin. Unterstellte: keine formal, aber Kranführer und Arbeiter folgen ihrer Stimme. Einfluss: Zeugenliste, Sicherheit.",
+   "Der warme Container": "Was nicht im Roman steht: Jorge Santos gab Marta Ilves den mündlichen Befehl, Kran sieben in jener Nacht nicht zu bewegen, egal wer anrufe. Marta fragte, ob das ein Befehl oder eine Bitte sei. „Ein Gefallen“, sagte Jorge. Sie schrieb Jonas Felds Namen auf ihre Zeugenliste, noch bevor er Zeuge wurde.",
+   "Freizeit": "Marta Ilves verbringt Freizeit mit Hafenleuten: Karten in der Kantine, Grillen auf dem Hof, Gewerkschaftstreffen, die offiziell keine sind. Sie trifft dieselben Kollegen wie im Beruf, weil der Hafen ihre Familie ist; daneben eine Schwester in der Stadt. Hobby: alte Kräne fotografieren und Motorräder reparieren. Kleidung: Jeans, Stiefel, T-Shirt; die orange Weste bleibt im Spind. Referenzbild: Marta Ilves Stimmungsbild aus Abschnitt 126 Freizeit-Stimmungsbild: Marta Ilves"
+  }
+ },
+ {
+  "nr": 22,
+  "name": "Paulo Serra",
+  "fraktion": "Hafen",
+  "rolle": "Hafen · Elektriker, Wasseranlage",
+  "bilder": [
+   "assets/img/figur-22-1.webp",
+   "assets/img/figur-22-2.webp",
+   "assets/img/figur-22-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Hafen · Elektriker, Wasseranlage 38, ruhig, kümmert sich um seine Mutter. Verteidigt die Wasseranlage wie einen Krankenraum. Thermoskanne, Ventile, Rohre, Angst vor jedem falschen Geräusch. Anlage retten oder Menschen gefährden. Thermoskanne für alle. Marta: Hafen. Lina: Ruhe in der Nacht.",
+   "Werdegang": "Paulo Serra, 38, lernte Elektriker, pflegte seine Mutter und übernahm die Wasseranlage des Hafens, die andere nur als Rohre und Ventile sahen. Er kannte jedes Geräusch der Pumpen und kam auch nachts, wenn ein Alarm falsch klang. Gutes tat er, als er bei einem Leck die Anlage langsam herunterfuhr und so Hafen und Klinik vor verseuchtem Wasser bewahrte. Schlechtes tat er, als er Ersatzteile ohne Genehmigung aus dem Lager nahm und den Bestand fälschte, weil der offizielle Weg Wochen gedauert hätte. Marta Ilves vertraute ihm statt Techniker Rui Costa, weil Paulo Menschen warnte, bevor er Maschinen rettete.",
+   "Hierarchie": "Lucia Prado → Jorge Santos → Marta Ilves (Sprecherin) → Paulo Serra → Tomas Ribeiro → Wasseranlage-Team → Mutter (Fürsorge) Vorgesetzte: Jorge und Hafenleitung, Marta als Sprecherin. Unterstellte: Tomas und Anlage-Team fachlich. Einfluss/Abhängigkeiten: Mutter, Pumpen, Klinikwasser.",
+   "Der warme Container": "Was nicht im Roman steht: Aiko Tanabe schickte Paulo Serra eine Sensorwarnung, die Temperaturkurve des Containers ähnele keinem Maschinenschaden. Paulo antwortete mit einem Foto seiner Thermoskanne — ihr Code für: Ich bin da, ich schweige. Daniel Osei bekam dieselbe Warnung und öffnete eine Tür, die im Plan keine war.",
+   "Freizeit": "Paulo Serra hat Freizeit bei seiner Mutter: Einkäufe, Kochen, alte Musik, Spaziergänge, bei denen er Ventile in fremden Häusern repariert, ohne gefragt zu werden. Er trifft Kollegen wie Marta, aber am liebsten Familie und Nachbarn. Hobby: Radios reparieren. Kleidung: sauberes Hemd, Thermoskanne auch privat dabei, als könnte jederzeit jemand Tee brauchen. Referenzbild: Paulo Serra Stimmungsbild aus Abschnitt 123 Freizeit-Stimmungsbild: Paulo Serra"
+  }
+ },
+ {
+  "nr": 23,
+  "name": "Aiko Tanabe",
+  "fraktion": "JSA",
+  "rolle": "JSA · Technikerin der Crew",
+  "bilder": [
+   "assets/img/figur-23-1.webp",
+   "assets/img/figur-23-2.webp",
+   "assets/img/figur-23-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "JSA · Technikerin der Crew Präzise, respektvoll, Verbeugung, die mehr sagt als Worte. Crew fern der Heimat, Technik als Sprache, Ehre als Haltung. Pflicht oder Zeugnis. Werkzeug, das immer an seinem Platz ist. Hafenleute: Respekt. Mara: Zeugin.",
+   "Werdegang": "Aiko Tanabe kam mit einer JSA-Crew fern der Heimat nach Acontecimento, ausgebildet als Technikerin für Sensoren, Antriebe und Notfallsysteme. Sie arbeitete präzise, legte jedes Werkzeug an seinen Platz und lernte Portugiesisch, um Hafenleute nicht über Übersetzer zu behandeln. Gutes tat sie, als sie eine defekte Kühlleitung reparierte, bevor Medikamente in einem Container verdarben. Schlechtes tat sie, als sie einen Fehler ihrer Crew im Bericht abschwächte, um die Ehre ihres Vorgesetzten Kenji Sato zu schützen. Crewchefin Yuki Mori behielt Aiko statt des schnelleren Technikers Daichi Ren, weil Aiko Fehler fand, bevor sie töteten, und Zeugen respektvoll behandelte.",
+   "Hierarchie": "JSA-Kommando → Yuki Mori, Crewchefin → JSA-Crew → Aiko Tanabe → keine Unterstellten → Hafenleute (Zusammenarbeit) → — Vorgesetzte: Crewchefin Yuki Mori und JSA-Kommando. Unterstellte: keine. Einfluss/Abhängigkeiten: Ehre der Crew, Respekt der Hafenleute.",
+   "Der warme Container": "Was nicht im Roman steht: Aiko meldete den Container in ihrem Crewbericht als „thermische Anomalie, vermutlich organisch“ und strich den Satz wieder. Claire Vasseur forderte den ungekürzten Bericht an. Aiko schickte ihn — mit einer Verbeugung als Begleittext, die mehr sagte als die Daten.",
+   "Freizeit": "Aiko Tanabe nutzt Freizeit diszipliniert: Teezeremonie allein, Kalligraphie, Laufen, Videocalls mit Familie fern der Heimat. Sie trifft ihre Crew auch privat, weil Fremde in Porto Azul ihr noch fremd sind; langsam kommen Hafenleute dazu, die sie respektvoll grüßen. Hobby: Modellbau mit perfekten Fugen. Kleidung: schlicht und sauber, zu Hause Yukata; der technische Anzug hängt ordentlich wie ein Versprechen. Referenzbild: Aiko Tanabe Stimmungsbild aus Abschnitt 144 Freizeit-Stimmungsbild: Aiko Tanabe"
+  }
+ },
+ {
+  "nr": 24,
+  "name": "Jonas Feld",
+  "fraktion": "Hafen",
+  "rolle": "Hafen · junger Arbeiter, Zeuge",
+  "bilder": [
+   "assets/img/figur-24-1.webp",
+   "assets/img/figur-24-2.webp",
+   "assets/img/figur-24-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Hafen · junger Arbeiter, Zeuge Ängstlicher Zeuge, der reden kann, wenn man seinen Namen sagt statt seiner Nummer. Jung, gelbe Jacke, gesehen, was er nicht sehen sollte. Schweigen oder Aussage. Name, den Lina ausspricht. Lina: Namen-Frage. Petra: Aussage.",
+   "Werdegang": "Jonas Feld fing als junger Hafenarbeiter an, trug die gelbe Jacke, lud Container und wollte nur genug verdienen, um aus dem Zimmer bei seinem Onkel auszuziehen. Er lernte schnell, schwieg aber, wenn Vorarbeiter Regeln brachen. Gutes tat er, als er trotz Angst aussagte, was er in der Nacht des warmen Containers gesehen hatte, sobald Lina Park seinen Namen statt seiner Nummer sagte. Schlechtes tat er vorher: Er nahm Geld für eine Schicht ohne Papiere und log, er habe nichts bemerkt. Petra Lind wählte Jonas statt Arbeiter Marco Silva als Zeugen, weil Jonas zitterte, aber nicht erfand und seine Lüge zugab.",
+   "Hierarchie": "Jorge Santos → Marta Ilves → Vorarbeiter → Jonas Feld → keine Unterstellten → — → — Vorgesetzte: Vorarbeiter, Marta, Jorge. Unterstellte: keine. Einfluss/Abhängigkeiten: Petra Lind und Lina schützen seine Aussage; Angst vor Käufern.",
+   "Der warme Container": "Was nicht im Roman steht: Emil Kovac drohte Jonas Feld per Nachricht, wer am Kai rede, verliere seine Schicht. Jonas zeigte die Nachricht Petra Lind, nicht der Polizei. Petra schrieb seinen Namen groß in ihr Buch und sagte: „Dann bist du ab jetzt ein Name, keine Nummer.“",
+   "Freizeit": "Jonas Feld hat Freizeit wie ein junger Arbeiter: Fußball mit Freunden, Musik aus dem Handy, Nachtmarkt, Mädchen, bei denen er stottert. Er trifft Kollegen vom Hafen und Schulfreunde; seit der Aussage meiden ihn manche. Hobby: Skateboard, das er sich kaum leisten kann. Kleidung: gelbe Jacke auch privat, weil sie seine einzige gute ist. Referenzbild: Jonas Feld Stimmungsbild aus Abschnitt 166 Freizeit-Stimmungsbild: Jonas Feld"
+  }
+ },
+ {
+  "nr": 25,
+  "name": "Tomas Ribeiro",
+  "fraktion": "Hafen",
+  "rolle": "Hafen · Arbeiter",
+  "bilder": [
+   "assets/img/figur-25-1.webp",
+   "assets/img/figur-25-2.webp",
+   "assets/img/figur-25-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Hafen · Arbeiter Tropfend und stolz, warnt andere, bevor er an sich denkt. Regenkleidung, Hafen, Wasseranlage, Kollegen wie Familie. Warnung oder Sicherheit. Nasse Stiefel und ein stolzer Satz. Paulo/Marta: Hafenleute.",
+   "Werdegang": "Tomas Ribeiro arbeitete seit seiner Jugend am Hafen, in Regen, Öl und Nachtschichten, und wurde der Mann, den Kollegen riefen, wenn Wasser, Strom oder Container gefährlich wurden. Er kannte die Wasseranlage, die Kräne und die Abkürzungen, die kein Plan zeigte. Gutes tat er, als er tropfend durch den Regen lief, um andere vor einem Leck zu warnen, bevor er sich selbst in Sicherheit brachte. Schlechtes tat er, als er früher Warnschilder versetzte, damit seine Schicht schneller fertig wurde, und beinahe einen Unfall verursachte. Paulo Serra nahm ihn statt Arbeiter Ivan Horvat mit, weil Tomas warnte, zugab und niemanden zurückließ.",
+   "Hierarchie": "Jorge Santos → Marta Ilves → Paulo Serra → Tomas Ribeiro → Hafenkollegen → keine Unterstellten → — Vorgesetzte: Paulo, Marta, Jorge. Unterstellte: keine formal, Kollegen hören auf seine Warnung. Einfluss: Wasseranlage, Stolz, Zeugen.",
+   "Der warme Container": "Was nicht im Roman steht: Lucia Prado ließ Tomas Ribeiro über einen Mittelsmann ausrichten, der Hafen brauche Ruhe, keine Helden. Tomas antwortete öffentlich mit einer Warnung an seine Kollegen und privat mit einer Nachricht an Paulo Serra: „Wenn es brennt, zähl die Namen, nicht die Container.“",
+   "Freizeit": "Tomas Ribeiro verbringt Freizeit mit Hafenfamilie: Grillen, Karten, Geschichten, bei denen er lauter wird als im Dienst. Er trifft dieselben Kollegen, sie sind sein Kreis; daneben Frau und Kinder, die seine nassen Stiefel kennen. Hobby: Angeln, wenn der Hafen ihn lässt. Kleidung: offenes Hemd, Shorts, Stiefel gegen Sandalen getauscht. Referenzbild: Tomas Ribeiro Stimmungsbild aus Abschnitt 132 Freizeit-Stimmungsbild: Tomas Ribeiro"
+  }
+ },
+ {
+  "nr": 26,
+  "name": "Emil Kovac",
+  "fraktion": "Hafen",
+  "rolle": "Hafen · Mittelsmann wider Willen",
+  "bilder": [
+   "assets/img/figur-26-1.webp",
+   "assets/img/figur-26-2.webp",
+   "assets/img/figur-26-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Hafen · Mittelsmann wider Willen Geheimnisvoll aus Angst, nicht aus Macht. Schulden und Furcht machen ihn zum Boten. Abgetragener Mantel, Nachrichten, die er nicht lesen sollte. Überleben oder Verrat an beiden Seiten. Handy, das er nicht allein beantworten darf. Rui: Wegwerfagenten. Ana: Bedrohung an der Tür.",
+   "Werdegang": "Emil Kovac war einmal Kurier und Lagerarbeiter, bis Schulden bei Leuten ohne Mahnungen ihn zum Mittelsmann machten. Er trug Nachrichten, die er nicht lesen sollte, stand an Türen, an denen er nicht stehen wollte, und überlebte, weil er ängstlich statt gierig war. Gutes tat er, als er Ana Almeida warnte, statt nur die Drohung an ihrer Tür zu überbringen, und ihr Zeit zur Flucht gab. Schlechtes tat er, als er Rui Almeidas Code weitergab und dafür einen Teil seiner Schuld gestrichen bekam. Seine Auftraggeber nutzten Emil statt des härteren Boten Viktor Szabo, weil Emil unauffällig wirkte und aus Angst gehorchte.",
+   "Hierarchie": "Käufer (namenlos) → Auftraggeber ohne Mahnungen → Schulden → Emil Kovac → Rui Almeida (Bote an) → Ana Almeida (Drohung) → keine Unterstellten Vorgesetzte: keine offenen, Käufer und Gläubiger steuern ihn. Unterstellte: keine; er trägt Drohungen zu Rui und Ana. Einfluss/Abhängigkeiten: Schulden und Angst.",
+   "Der warme Container": "Was nicht im Roman steht: Omar Selims Bote zahlte Emil Kovac in bar und nannte Rui Almeida beim vollen Namen, obwohl Emil ihn nie genannt hatte. Emil begriff, dass er selbst nur ein Wegwerfagent war, und warnte Ana Almeida an ihrer Tür — zu spät und doch nicht umsonst.",
+   "Freizeit": "Emil Kovac hat keine Freizeit, nur Warten: in Bars sitzen, in denen ihn niemand kennt, Nachrichten löschen, Schulden im Kopf addieren. Er trifft keine Kollegen und keine Freunde mehr, weil jeder Kontakt eine Spur ist. Hobby war Schach; jetzt spielt er gegen das Handy und verliert absichtlich, um Zeit zu füllen. Kleidung: derselbe abgetragene Mantel, Sommer wie Winter, Taschen voller alter Quittungen. Referenzbild: Emil Kovac Stimmungsbild aus Abschnitt 149 Freizeit-Stimmungsbild: Emil Kovac"
+  }
+ },
+ {
+  "nr": 27,
+  "name": "Elias Saren",
+  "fraktion": "Zivil",
+  "rolle": "Zivil · gelöschter Helfer, der Niemand",
+  "bilder": [
+   "assets/img/figur-27-1.webp",
+   "assets/img/figur-27-2.webp",
+   "assets/img/figur-27-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Zivil · gelöschter Helfer, der Niemand Dünn, müde, gelöscht aus Akten. Schulden, Angst, Behandlung ohne Namen. Ob er lebt, bleibt offen. Abschnitte 199–224. Helfer, den niemand melden durfte, Patient ohne Namen. Überleben oder ein Name in einer Akte. Behandlungsnummer, die es nicht geben darf. Klinik: Behandlung ohne Namen. Mara: Spur zu den Käufern.",
+   "Werdegang": "Elias Saren war Helfer in Lager, Klinik und Hafen, einer, der Türen öffnete, Kisten trug und keine Fragen stellte, bis Schulden und eine Krankheit ohne Namen ihn aus den Akten löschten. Er bekam Behandlung unter einer Nummer, die es nicht geben durfte, und wurde zum Niemand zwischen Käufern und Klinik. Gutes tat er, als er einem Patienten seine Dosis überließ und selbst den Schmerz ertrug. Schlechtes tat er, als er für Geld Namen von Helfern verriet, die danach verschwanden. Dr. Samir Haddad behielt Elias statt Helfer Omar Farouk, weil Elias schwieg, litt und trotzdem zurückkam.",
+   "Hierarchie": "Dr. Yasmin al-Rashid → Dr. Samir Haddad → Klinik ohne Namen → Elias Saren → Patienten (Hilfe) → keine Unterstellten → — Vorgesetzte: Haddad und Kliniknetz. Unterstellte: keine. Einfluss/Abhängigkeiten: Behandlung ohne Namen, Schulden, Käufer, gelöschte Akte.",
+   "Der warme Container": "Was nicht im Roman steht: Haddad behandelte Elias Saren ohne Akte und nannte ihn nur „Freund“. Elias hinterließ Petra Lind einen Zettel mit Behandlungszeiten und dem Satz: „Wenn ich fehle, war ich da.“ Emil Kovac hatte ihm die Nachricht überbracht, die ihn in die Klinik ohne Namen führte — und nie gefragt, warum.",
+   "Freizeit": "Elias Saren hat keine Freizeit, er hat Verstecke: in Wartezimmern sitzen, in denen er nicht aufgerufen wird, Parks, in denen niemand seinen Namen kennt, Schlaf in kurzen Stücken. Er trifft niemanden; Bekannte wären Zeugen. Hobby ist Überleben ohne Spuren. Kleidung: abgetragene Klinik-Kleidung und ein Mantel, den er in einer Spendenkiste fand; nichts an ihm gehört wirklich ihm. Referenzbild: Elias Saren Stimmungsbild aus Abschnitt 199 Freizeit-Stimmungsbild: Elias Saren"
+  }
+ },
+ {
+  "nr": 28,
+  "name": "Petra Lind",
+  "fraktion": "Ermittlerin/Schreiberin",
+  "rolle": "Ermittlerin/Schreiberin · Namen",
+  "bilder": [
+   "assets/img/figur-28-1.webp",
+   "assets/img/figur-28-2.webp",
+   "assets/img/figur-28-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Ermittlerin/Schreiberin · Namen Scharfe Augen, Notizbuch, Stift. Schreibt Namen auf, damit sie keine Lose werden. Grauer Mantel, Akten, Zeugenlisten, Kinderzeichnungen neben Beweisen. Ordnung oder Wahrheit. Notizbuch mit Namen, zweimal geschrieben. Mara/Denis: Papier gegen System.",
+   "Werdegang": "Petra Lind begann als Schreiberin bei einer Hafenzeitung, wurde Ermittlerin, weil sie Namen, Daten und Widersprüche nicht loslassen konnte. Sie führte Zeugenlisten, schrieb jeden Namen zweimal und legte Kinderzeichnungen neben Beweise, damit Menschen keine Lose wurden. Gutes tat sie, als sie Jonas Felds Aussage sicherte und seine Familie vor Druck schützte. Schlechtes tat sie, als sie einmal einen Verdächtigen öffentlich nannte, bevor sie alles geprüft hatte, und dessen Ruf zerstörte. Mara Voss vertraute Petra statt O-12-Beobachterin Claire Vasseur, weil Petra Papier gegen das System stellte und ihre Fehler nicht versteckte, sondern korrigierte.",
+   "Hierarchie": "Redaktion/Presse → Lucia Prado (Druck) → Mara Voss (Quelle) → Petra Lind → Jonas Feld (Zeuge) → Rafael Couto (Zeuge) → Zeugenliste Vorgesetzte: keine festen; Redaktion und Bürgermeisterin üben Druck aus. Unterstellte: keine, Zeugen stehen unter ihrem Schutz. Einfluss: Papier gegen ALEPH-System.",
+   "Der warme Container": "Was nicht im Roman steht: Claire Vasseurs anonymer Hinweis erreichte Petra mit einem einzigen Satz über Namen und Nummern. Rafael Couto meldete sich erst, als Petra Jonas Felds Namen druckte. Petra führte ab da zwei Bücher: eines für die Redaktion, eines für die Wahrheit.",
+   "Freizeit": "Petra Lind macht Freizeit aus Arbeit, die sie liebt: Archive, Cafés mit Notizbuch, Spaziergänge durch Viertel, über die sie schreibt, ein Buchclub, der über alles redet außer Bücher. Sie trifft Quellen und Kollegen, echte Freundinnen selten; ihr Kreis sind Schreiber, Zeugen, ein alter Lehrer. Hobby: Namen sammeln und Wein trinken, der zu teuer ist. Kleidung: grauer Mantel auch privat, darunter weiche Pullover; der Stift ist immer dabei. Referenzbild: Petra Lind Stimmungsbild aus Abschnitt 263 Freizeit-Stimmungsbild: Petra Lind"
+  }
+ },
+ {
+  "nr": 29,
+  "name": "Daniel Osei",
+  "fraktion": "Hafen/Klinik",
+  "rolle": "Hafen/Klinik · Arbeiter",
+  "bilder": [
+   "assets/img/figur-29-1.webp",
+   "assets/img/figur-29-2.webp",
+   "assets/img/figur-29-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Hafen/Klinik · Arbeiter Ruhig, praktisch, da, wenn Türen geöffnet oder geschlossen werden müssen. Arbeit zwischen Hafen und Klinik, kennt beide Seiten der Nacht. Helfen oder unsichtbar bleiben. Ruhige Hände an der richtigen Tür. Claire/Mara: Wege durch den Regen.",
+   "Werdegang": "Daniel Osei arbeitete zwischen Hafen und Klinik, als Träger, Türwächter und Fahrer in Nächten, in denen offizielle Wege geschlossen waren. Er kannte beide Seiten der Nacht: Container, Krankenzimmer, Regenstraßen und Menschen, die nicht gesehen werden durften. Gutes tat er, als er Claire Vasseur und Mara Voss durch den Regen brachte und eine Tür offen hielt, obwohl Schließen sicherer gewesen wäre. Schlechtes tat er, als er für Geld eine Lieferung ohne Kontrolle durchließ und erst später fragte, was darin war. Marta Ilves rief Daniel statt Fahrer Luis Prado, weil Daniel ruhig blieb, nichts verriet und immer kam.",
+   "Hierarchie": "Jorge Santos (Hafen) → Marta Ilves → Dr. Samir Haddad (Klinik) → Daniel Osei → Claire Vasseur (Weg) → Mara Voss (Weg) → keine Unterstellten Vorgesetzte: Hafen- und Klinikleute je nach Nacht. Unterstellte: keine. Einfluss/Abhängigkeiten: Türen, Regenwege, Geld für Durchlass.",
+   "Der warme Container": "Was nicht im Roman steht: Daniel Osei bekam von Claire eine Route durch den Regen, die auf keiner Karte stand, und von Paulo Serra den Schlüssel zu einer Wartungstür. Haddad bat ihn telefonisch, eine Kühlbox zu tragen und nicht zu fragen. Daniel trug sie und fragte nie — aber er merkte sich jeden Weg.",
+   "Freizeit": "Daniel Osei hat Freizeit mit Musik und Familie: Trommeln bei Freunden, Kochen, Fußball, Kirche am Sonntag, wo er nicht der Helfer ist, sondern Bruder. Er trifft Kollegen aus Hafen und Klinik, aber sein Kreis ist größer: Familie, Gemeinde, alte Freunde. Hobby: Trommeln und Geschichten. Kleidung: farbiges Hemd, zu Hause barfuß; die praktische Arbeitskleidung bleibt an der Tür. Referenzbild: Daniel Osei Stimmungsbild aus Abschnitt 147 Freizeit-Stimmungsbild: Daniel Osei"
+  }
+ },
+ {
+  "nr": 30,
+  "name": "Rafael Couto, der Wartende",
+  "fraktion": "Zeuge",
+  "rolle": "Zeuge · Abschnitt 261",
+  "bilder": [
+   "assets/img/figur-30-1.webp",
+   "assets/img/figur-30-2.webp",
+   "assets/img/figur-30-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Zeuge · Abschnitt 261 Steigt ohne Uniform, Koffer oder Eile aus, wie jemand, der Berichte kennt und Namen behält. Kein Käufer, ein Zeuge. Leben zwischen Akten und Regen, Familie, die er schützt, indem er schweigt — bis Schweigen teurer wird als Wahrheit. Zeugnis oder Sicherheit. Ein Name, den er dreimal aufschreibt. Claire/Petra: Zeuge gegen Akte.",
+   "Werdegang": "Der Wartende heißt Rafael Couto, früher Prüfer für Hafenberichte, dann Mann zwischen Akten und Regen, der ohne Uniform, Koffer oder Eile ausstieg und Namen behielt. Er schützte seine Familie, indem er jahrelang schwieg, Berichte las und sich merkte, wer unterschrieben, gelogen und weggesehen hatte. Gutes tat er, als er Petra Lind einen Namen dreimal aufschrieb und als Zeuge auftrat, obwohl Schweigen sicherer war. Schlechtes tat er, als er einen Bericht früher abzeichnete, den er als falsch erkannte, um seine Pension nicht zu verlieren. Claire Vasseur glaubte Rafael statt Prüfer Andre Lima, weil Rafael nichts verkaufen wollte und seine Schuld offen nannte.",
+   "Hierarchie": "Frühere Hafenprüfung → Jorge Santos → Claire Vasseur / Petra Lind → Rafael Couto, der Wartende → keine Unterstellten → Familie (Schutz) → — Keine Befehlskette mehr, Abhängigkeiten: frühere Prüfung, Hafenmeister, O-12 und Presse als Zeugnisrahmen. Unterstellte: keine. Einfluss: Pension, Schuld, Familie.",
+   "Der warme Container": "Was nicht im Roman steht: Rafael Couto schrieb Amara Diallo einen Brief, den er nie abschickte: Er habe den Container gesehen und die Käufer gehört. Erst Petras Artikel über Jonas gab ihm den Mut, Claire gegenüberzutreten. Sein Schweigen davor war kein Verrat, sondern Angst mit Familie.",
+   "Freizeit": "Rafael Couto verbringt Freizeit wartend, auch wenn nichts ansteht: Zeitungen lesen, die er schon kennt, Spaziergänge an Orten, an denen er früher Akten übergab, Tee mit seiner Schwester, der er nichts erzählt. Er trifft fast niemanden aus dem Beruf; sein Kreis ist Familie, die ihn für langweilig hält — sein bester Schutz. Hobby: Kreuzworträtsel ohne Lösungswort eintragen. Kleidung: schlichter Mantel, immer derselbe, kein Koffer, keine Eile. Referenzbild: Rafael Couto, der Wartende Stimmungsbild aus Abschnitt 261 Freizeit-Stimmungsbild: Rafael Couto, der Wartende"
+  }
+ },
+ {
+  "nr": 31,
+  "name": "Oberst Helena Braga",
+  "fraktion": "PanOceania",
+  "rolle": "PanOceania · Sektor-Kommando Acontecimento",
+  "bilder": [
+   "assets/img/figur-31-1.webp",
+   "assets/img/figur-31-2.webp",
+   "assets/img/figur-31-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "PanOceania · Sektor-Kommando Acontecimento 55, kennt Ibarra seit dem Einsatz mit der Namensliste. Schützt ihn und benutzt ihn, beides ehrlich. Tochter in der Klinikverwaltung, eigene Schuld, Ehe, die an Dienstplänen zerbrach. Sektor ruhig halten oder Wahrheit melden. Ibarras Liste, die sie nie gesehen haben will. Ibarra: Schutz gegen Benutzung. Andrade: Druck von oben.",
+   "Werdegang": "Helena Braga, 55, stieg bei PanOceania vom Zugdienst über Stabsarbeit zum Sektor-Kommando Acontecimento auf und kennt Hauptmann Ibarra seit dem Einsatz mit der Namensliste. Sie schützte ihre Leute, hielt den Sektor ruhig und lernte, Wahrheit in Berichten so zu dosieren, dass sie nicht sofort tötete. Gutes tat sie, als sie Ibarra deckte und Verwundete evakuieren ließ, obwohl der Befehl anders lautete. Schlechtes tat sie, als sie eine Meldung an Neoterra abschwächte und damit Käufer im Hafen Zeit gewinnen ließ. Generalin Sofia Andrade beließ Helena statt Oberst Carlos Menezes im Amt, weil Helena Acontecimento kannte und Krisen ohne Panik führte.",
+   "Hierarchie": "Regierung (Amt) → Generalin Sofia Andrade → PanOceania-Oberkommando → Oberst Helena Braga → Hauptmann Esteban Ibarra → Mara Voss → Denis Adeyemi Vorgesetzte: Andrade und Regierung. Unterstellte: Ibarra, Mara, Denis. Einfluss/Abhängigkeiten: Lucia Prado in ihrer Stadt, ALEPH-Audit, Ibarras Liste.",
+   "Der warme Container": "Was nicht im Roman steht: Generalin Sofia Andrade ließ Braga wissen, Acontecimento dürfe „kein zweites Paradiso der Schlagzeilen“ werden. Braga rief daraufhin Ibarra an und verlangte keine Namen. Lucia Prado wiederum bat Braga schriftlich, ihre Stadt nicht zum Schlachtfeld der Berichte zu machen.",
+   "Freizeit": "Helena Braga hat Freizeit als Termin: Reiten am frühen Morgen, Abendessen mit alten Offizieren, Tochter, die sie selten sieht und dann zu viel fragt. Sie trifft Berufskontakte auch privat; echte Freundinnen hat sie an die Karriere verloren. Hobby: Pferde und Geschichte. Kleidung: privat elegant, Reitkleidung ohne Rang; die Uniform ist ihre eigentliche Haut. Referenzbild: Oberst Helena Braga Stimmungsbild Freizeit-Stimmungsbild: Oberst Helena Braga"
+  }
+ },
+ {
+  "nr": 32,
+  "name": "Generalin Sofia Andrade",
+  "fraktion": "PanOceania",
+  "rolle": "PanOceania · Oberkommando Neoterra",
+  "bilder": [
+   "assets/img/figur-32-1.webp",
+   "assets/img/figur-32-2.webp",
+   "assets/img/figur-32-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "PanOceania · Oberkommando Neoterra 60, sieht Acontecimento als Zahl in einer Tabelle und Mara als Risiko. Ehrgeiz mit Angst vor dem Audit. Aufstieg von Varuna, Familie stolz und fern, Gesundheit als Geheimnis. Karriere oder Verantwortung. Hologramm-Tabelle, in der Porto Azul nur ein Punkt ist. Braga: Befehl. ALEPH: Audit.",
+   "Werdegang": "Sofia Andrade, 60, stieg von Varuna über Akademie, Stäbe und Krisenkommandos ins Oberkommando Neoterra auf, ehrgeizig, diszipliniert und mit Angst vor dem ALEPH-Audit. Sie sieht Acontecimento als Zahl in einer Tabelle, Porto Azul als Punkt und Mara Voss als Risiko, das man steuern muss. Gutes tat sie, als sie nach einem Desaster Verwundete und Familien entschädigte, statt nur Akten zu schließen. Schlechtes tat sie, als sie einen unbequemen Bericht verzögerte und Helena Braga unter Druck setzte, den Sektor ruhig zu halten. Der Generalstab wählte Sofia statt General Miguel Arantes, weil sie Zahlen, Politik und Verantwortung zugleich beherrschte.",
+   "Hierarchie": "Regierung (Amt) → PanOceania-Oberkommando → Generalstab → Generalin Sofia Andrade → Oberst Helena Braga → Hauptmann Esteban Ibarra → Mara Voss Vorgesetzte: Regierung und Generalstab. Unterstellte: Braga, Ibarra, Mara. Einfluss/Abhängigkeiten: ALEPH-Audit A-12, Gesundheit als Geheimnis.",
+   "Der warme Container": "Was nicht im Roman steht: Amara Diallo sandte Andrade eine diplomatische Note, O-12 beobachte den Hafen „mit Sorge“. Andrade las darin eine Drohung und bestellte bei ALEPH-Auditinstanz A-12 eine Prüfung aller Beteiligten — auch ihrer eigenen Befehle. Das Ergebnis ließ sie versiegeln.",
+   "Freizeit": "Sofia Andrade kennt Freizeit als Repräsentation: Konzerte, Empfänge, Golf mit Menschen, die sie braucht. Allein ist sie nur beim Schwimmen um fünf Uhr morgens, ohne Publikum. Sie trifft nur Berufskreise; Familie ist stolz und fern. Hobby: Oper und Tabellen, in denen Porto Azul ein Punkt bleibt. Kleidung: immer tadellos, privat Seide statt Uniform; Schwachheit trägt sie nie sichtbar. Referenzbild: Generalin Sofia Andrade Stimmungsbild Freizeit-Stimmungsbild: Generalin Sofia Andrade"
+  }
+ },
+ {
+  "nr": 33,
+  "name": "Ssael, der Zellensprecher",
+  "fraktion": "Shasvastii",
+  "rolle": "Shasvastii · Stimme der Zelle",
+  "bilder": [
+   "assets/img/figur-33-1.webp",
+   "assets/img/figur-33-2.webp",
+   "assets/img/figur-33-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Shasvastii · Stimme der Zelle Ohne Namen, Befehle über tote Briefkästen. Vielleicht tot, vielleicht EI-Stimme, vielleicht beides. Eine Zelle, die es nicht mehr gibt, Nachrichten, die weiter ankommen. Gehorsam der Zelle oder ihr Überleben. Toter Briefkasten im Dschungel. Sshae: Befehl gegen Volk.",
+   "Werdegang": "Ssael führte einst selbst eine Zelle, bis ein missglückter Rückzug seine Leute kostete und nur seine Botschaften übrig blieben. Seitdem spricht er für eine Zelle, die es vielleicht nicht mehr gibt, über tote Briefkästen im Dschungel. Das Gute: Er hat Sshae zweimal gewarnt, als ein EI-Befehl ihre Leute geopfert hätte, und Namen von Toten weitergegeben, die sonst gelöscht worden wären. Das Schlechte: Er verlangt Gehorsam ohne Erklärung und lässt Zweifel wie Verrat klingen. Er ist kein bloßer Kollege für Sshae, sondern ihre mögliche Zukunft: eine Stimme ohne Körper, die weiter befiehlt, weil Aufhören wie Sterben wäre.",
+   "Hierarchie": "EI-Stimme → Kharvok → Combined Army → Ssael, der Zellensprecher → Sshae → Vorn → Ithil Vorgesetzte: EI und Kharvok als Druck. Unterstellte: Sshae, Vorn, Ithil über tote Briefkästen. Einfluss: eine Zelle, die es vielleicht nicht mehr gibt.",
+   "Der warme Container": "Was nicht im Roman steht: Die EI-Stimme sprach zu Ssael nicht in Worten, sondern als Druck hinter den Augen: Ernten oder gehorchen. Ssael übersetzte den Befehl für Sshae in eine Warnung und für Kharvok in eine Erlaubnis. Dieselbe Botschaft, zwei Wahrheiten — so überlebt eine Zelle.",
+   "Freizeit": "Ssael hat keine Freizeit; zwischen Befehlen liegt nur Stille in einem Versteck, Nachrichten verfassen, Spuren löschen, alte Zellennamen flüstern. Er trifft niemanden, nicht einmal Sshae; Kontakt ist toter Briefkasten. Kreis: Tote und die EI. Kleidung: verhüllte Tarnrüstung, immer; ohne sie wäre er eine Person, und Personen kann man finden. Referenzbild: Ssael, der Zellensprecher Stimmungsbild Freizeit-Stimmungsbild: Ssael, der Zellensprecher"
+  }
+ },
+ {
+  "nr": 34,
+  "name": "Kharvok, Morat-Verbindungsoffizier",
+  "fraktion": "Combined Army",
+  "rolle": "Combined Army · Morat",
+  "bilder": [
+   "assets/img/figur-34-1.webp",
+   "assets/img/figur-34-2.webp",
+   "assets/img/figur-34-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Combined Army · Morat Druck von außen, eigene Ehre, eigene Verachtung für Shasvastii-Heimlichkeit. Kriegerfamilie, Narben als Rang, ein Sohn, der ihn fürchtet. Ehre oder EI-Befehl. Waffe, die er nie unnötig zieht. Sshae: Verachtung gegen Notwendigkeit.",
+   "Werdegang": "Kharvok wuchs in einer Kriegerfamilie auf, in der Narben Rang bedeuteten und Furcht nur hinter verschlossenen Türen existierte. Er stieg durch offene Kämpfe auf, nicht durch Intrigen, und wurde Verbindungsoffizier, weil die EI jemanden brauchte, der Shasvastii-Heimlichkeit verachtet und trotzdem mit ihr arbeitet. Das Gute: Er hält sein Wort, zieht seine Waffe nie unnötig und schützt Verwundete auch fremder Zellen. Das Schlechte: Er misst jeden an Mut und nennt Rückzug Feigheit, selbst wenn er Leben rettet. Kein bloßer Kollege für Sshae: Er ist der Druck von außen und zugleich der einzige Feind, dessen Ehre sie vorhersagen kann.",
+   "Hierarchie": "EI-Stimme → Combined Army → Morat-Kommando → Kharvok, Morat-Verbindungsoffizier → Ssael, der Zellensprecher → Sshae → Vorn Vorgesetzte: EI und Combined Army. Unterstellte: Ssael und über ihn Sshaes Zelle als Verbindung, nicht Besitz. Einfluss: Ehre, Verachtung für Heimlichkeit.",
+   "Der warme Container": "Was nicht im Roman steht: Kharvok erhielt von Ssael die Erlaubnis, den Container zu sichern, und von der EI den Hunger, ihn zu öffnen. Fiona MacAllister meldete seine Anwesenheit an Mara, ohne zu wissen, wen sie gesehen hatte. Kharvok ließ die Zelle gewähren und nannte es später Verachtung, nicht Gnade.",
+   "Freizeit": "Kharvok verbringt Ruhezeiten wie ein Krieger: Waffen pflegen, Ringen mit Morat-Brüdern, Geschichten von Schlachten, in denen Ehre noch zählte. Er trifft nur Morat; Shasvastii sind Werkzeuge, keine Bekannten. Hobby: Narben zählen und Söhne lehren, keine Angst zu zeigen. Kleidung: schwere Rüstung auch in Ruhe, nur der Helm liegt daneben. Referenzbild: Kharvok, Morat-Verbindungsoffizier Stimmungsbild Freizeit-Stimmungsbild: Kharvok, Morat-Verbindungsoffizier"
+  }
+ },
+ {
+  "nr": 35,
+  "name": "Amara Diallo, O-12-Botschafterin",
+  "fraktion": "O-12",
+  "rolle": "O-12 · Botschafterin",
+  "bilder": [
+   "assets/img/figur-35-1.webp",
+   "assets/img/figur-35-2.webp",
+   "assets/img/figur-35-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "O-12 · Botschafterin Diplomatie als Waffe, Recht als Druckmittel, Lächeln als Verfahren. Karriere durch Krisen, Familie auf Concilium, Schuld an einem zu späten Bericht. Frieden der Human Sphere oder Wahrheit eines Hafens. Siegel, das Türen öffnet und schließt. Claire: Bericht gegen Gewissen.",
+   "Werdegang": "Amara Diallo kam aus der Krisenverwaltung auf Concilium in die Diplomatie, weil sie in einem evakuierten Sektor als Einzige ruhig blieb und beiden Seiten zuhörte. Ihr Aufstieg kostete sie eine Familie, die sie nur noch über Nachrichten kennt, und einen Bericht, den sie einst zu spät abschickte. Das Gute: Sie nutzt Recht als Schutzschild für kleine Häfen und verhindert Sanktionen, die Zivilisten treffen würden. Das Schlechte: Sie opfert Wahrheit für Verfahren, wenn der Frieden der Human Sphere auf dem Spiel steht. Keine bloße Kollegin für Claire Vasseur: Sie ist deren mögliche Rechtfertigung und deren schlechtes Gewissen zugleich.",
+   "Hierarchie": "O-12-Rat → Human Sphere (Mitglieder) → O-12-Dienst → Amara Diallo, O-12-Botschafterin → Claire Vasseur → Mara Voss (beobachtet) → Porto Azul Vorgesetzte: O-12-Rat und Mitgliedermächte. Unterstellte: Claire und O-12-Beobachter. Einfluss/Abhängigkeiten: ALEPH, Sanktionen, Zivilisten.",
+   "Der warme Container": "Was nicht im Roman steht: Amara Diallo schrieb Claire den Befehl „Beobachtung, keine Rettung“ und Lucia Prado eine höfliche Versicherung, O-12 respektiere Porto Azul. Rafael Coutos unabgeschickter Brief lag in ihrer Akte, bevor er ihn je schickte — jemand hatte ihn kopiert.",
+   "Freizeit": "Amara Diallo hat Freizeit als Diplomatie ohne Protokoll: Museen, Abendessen, Sprachen üben, Briefe an Familie auf Concilium. Sie trifft Botschafter und Künstler, kaum Menschen ohne Funktion. Hobby: alte Karten sammeln, auf denen Grenzen noch anders verlaufen. Kleidung: privat Seide in Grau-Blau, Siegel abgelegt, Haltung nicht. Referenzbild: Amara Diallo, O-12-Botschafterin Stimmungsbild Freizeit-Stimmungsbild: Amara Diallo, O-12-Botschafterin"
+  }
+ },
+ {
+  "nr": 36,
+  "name": "Dr. Yasmin al-Rashid, Kliniknetz-Leitung",
+  "fraktion": "Haqqislam",
+  "rolle": "Haqqislam · Kliniknetz",
+  "bilder": [
+   "assets/img/figur-36-1.webp",
+   "assets/img/figur-36-2.webp",
+   "assets/img/figur-36-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Haqqislam · Kliniknetz Ärztin und Verwalterin, Silk als Medizin und Markt zugleich. Patientenlisten, Wartelisten, ein Bruder, der zu spät kam. Leben retten oder System finanzieren. Silk-Phiole und Bilanz. Haddad: Klinik gegen Markt.",
+   "Werdegang": "Dr. Yasmin al-Rashid begann als Ärztin in überfüllten Stationen und wurde Verwalterin, als sie begriff, dass ohne Bilanzen keine Klinik überlebt. Ein Bruder, der zu spät auf einer Warteliste stand, machte aus ihr eine Rechnerin mit schlechtem Schlaf. Das Gute: Ihr Netz hält namenlose Kliniken offen, verteilt Silk nach Not statt nur nach Geld und rettet Patienten ohne Akten. Das Schlechte: Sie finanziert das System mit Daten, Preisen und Entscheidungen, die sie am Bett nie aussprechen würde. Keine bloße Kollegin für Dr. Samir Haddad: Sie ist seine Richterin, Geldgeberin und der Spiegel seiner Kompromisse.",
+   "Hierarchie": "Haqqislam → Kliniknetz → Silk-Markt → Dr. Yasmin al-Rashid, Kliniknetz-Leitung → Dr. Samir Haddad → Elias Saren → Patienten ohne Namen Vorgesetzte: Haqqislam-Institutionen und Markt. Unterstellte: Haddad, Helfer, Kliniken. Einfluss/Abhängigkeiten: Omar Selims Preise, Wartelisten, Bruder.",
+   "Der warme Container": "Was nicht im Roman steht: Yasmin al-Rashid forderte Haddads Bilanz und Ines Rochas Warteliste in derselben Nacht an. Omar Selim bot ihr Silk zu einem Preis an, der eine Klinik retten und eine andere schließen würde. Sie kaufte die Hälfte und trug den Rest als Schuld in ihr eigenes Buch ein.",
+   "Freizeit": "Yasmin al-Rashid hat Freizeit zwischen Bilanzen: Garten auf dem Klinikdach, Tee mit Ärztinnen, Musik aus ihrer Jugend, Anrufe bei Familie, die sie vertröstet. Sie trifft Kolleginnen, weil nur sie Wartelisten verstehen. Hobby: Rosen züchten, die mehr Wasser brauchen, als sie hat. Kleidung: türkis-weiß auch privat, nur ohne Kittel; die Silk-Phiole bleibt im Büro, die Zahlen im Kopf. Referenzbild: Dr. Yasmin al-Rashid, Kliniknetz-Leitung Stimmungsbild Freizeit-Stimmungsbild: Dr. Yasmin al-Rashid, Kliniknetz-Leitung"
+  }
+ },
+ {
+  "nr": 37,
+  "name": "Zhou Wei, Yu-Jing-Schatten",
+  "fraktion": "Yu Jing",
+  "rolle": "Yu Jing · Staatssicherheit",
+  "bilder": [
+   "assets/img/figur-37-1.webp",
+   "assets/img/figur-37-2.webp",
+   "assets/img/figur-37-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Yu Jing · Staatssicherheit Familie und Staat als zwei Namen für dieselbe Pflicht. Beobachtet Mei-Lin, ohne einzugreifen — noch. Familie auf Yutang, Ehre als Schuld, Liebe als Akte. Familienehre oder Staatsauftrag. Jade-Knopf, der nicht ihm gehört. Mei-Lin: Schatten gegen Handel.",
+   "Werdegang": "Zhou Wei wuchs auf Yutang in einer Familie auf, in der Dienst am Staat als Ehre galt und Liebe nur mit Akte existierte. Die Staatssicherheit machte aus dem stillen Sohn einen Beobachter, der Mei-Lin Zhao folgt, ohne einzugreifen — noch nicht. Das Gute: Er hat zweimal Warnungen verschwinden lassen, die Mei-Lins Familie vernichtet hätten, und trägt einen Jade-Knopf, der nicht ihm gehört, als Schuld. Das Schlechte: Er meldet trotzdem, lügt höflich und wartet auf den Befehl, der alles entscheidet. Kein bloßer Kollege: Er ist Mei-Lins Schatten, Schutz und mögliche Verhaftung in einer Person.",
+   "Hierarchie": "Yu Jing → Staatssicherheit → Familie Wei/Zhao → Zhou Wei, Yu-Jing-Schatten → Mei-Lin Zhao (beobachtet) → Mara Voss (Kundin) → Hafennetz Vorgesetzte: Staatssicherheit und Familie als Ehre. Unterstellte: keine offen; Mei-Lin ist Ziel, nicht Untergebene. Einfluss: Jade-Knopf, mögliche Verhaftung.",
+   "Der warme Container": "Was nicht im Roman steht: Zhou Wei beobachtete Mei-Lin Zhao aus einem Café gegenüber und schrieb den Familienbrief mit der Warnung vor Yara. Omar Selim erkannte ihn und bot ihm Tee an — eine Höflichkeit zwischen zwei Männern, die beide wussten, dass der Container mehr war als Fracht.",
+   "Freizeit": "Zhou Wei hat Freizeit als Tarnung: Teehäuser, Go spielen gegen Fremde, Kalligraphie, Spaziergänge, bei denen er Mei-Lins Wege kreuzt, ohne sie zu grüßen. Er trifft niemanden echt; Familie ist Brief und Pflicht. Hobby: Go, weil es Geduld belohnt. Kleidung: dunkelgrüner Anzug auch privat, Jade-Knopf in der Tasche. Referenzbild: Zhou Wei, Yu-Jing-Schatten Stimmungsbild Freizeit-Stimmungsbild: Zhou Wei, Yu-Jing-Schatten"
+  }
+ },
+ {
+  "nr": 38,
+  "name": "Solana Reyes, Nomaden-Kapitänin",
+  "fraktion": "Nomads",
+  "rolle": "Nomads · Kapitänin",
+  "bilder": [
+   "assets/img/figur-38-1.webp",
+   "assets/img/figur-38-2.webp",
+   "assets/img/figur-38-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Nomads · Kapitänin Ferne Hilfe, Schiff als Heimat, Freiheit mit Rechnung. Crew als Familie, Schulden bei Häfen, Yara als alte Bekannte. Schiff oder eine Mutter mit Kind. Kapitänsmantel, bunte Flicken. Yara: Hilfe gegen Preis.",
+   "Werdegang": "Solana Reyes heuerte als junge Mechanikerin auf einem Nomadenschiff an, übernahm nach einem Unfall die Brücke und blieb Kapitänin, weil die Crew ihr mehr traute als jedem Hafen. Ihr Schiff ist Heimat, Schuld und Familie zugleich; bunte Flicken am Mantel erzählen von Häfen, die sie nie wieder betreten darf. Das Gute: Sie hilft Yara aus alter Bekanntschaft und versteckt Flüchtlinge, wenn kein Geld fließt. Das Schlechte: Sie rechnet jede Rettung gegen Treibstoff, Crew und Schiff und sagt Nein, wenn andere beten. Keine bloße Kollegin für Yara: Sie ist ferne Hilfe mit Rechnung und Erinnerung.",
+   "Hierarchie": "Nomadenschiff → Crew → Hafen-Schulden → Solana Reyes, Nomaden-Kapitänin → Yara Solano → Noa Solano → Flüchtlinge an Bord Vorgesetzte: keine über ihr, Crew und Schulden binden sie. Unterstellte: Crew, Yara als Schutzsuchende, Noa. Einfluss: Treibstoff, Häfen, alte Bekanntschaft.",
+   "Der warme Container": "Was nicht im Roman steht: Solana Reyes bot Yara den Schiffsplatz ohne Kühlbehälter an und Fiona MacAllister eine Route an der Küste, falls es „laut“ werde. Beides lehnte Yara ab. Solana hielt das Schiff trotzdem eine Nacht länger im Orbit, als ihr Fahrplan erlaubte.",
+   "Freizeit": "Solana Reyes lebt Freizeit auf der Brücke und in der Messe: Karten mit der Crew, Musik, Geschichten, Tanzen, wenn ein Hafen sicher ist. Ihr Kreis ist die Crew — Kollegen und Familie in einem. Hobby: alte Sternkarten und Rum, den sie teilt statt hortet. Kleidung: bunter Kapitänsmantel immer, darunter was gerade sauber ist. Referenzbild: Solana Reyes, Nomaden-Kapitänin Stimmungsbild Freizeit-Stimmungsbild: Solana Reyes, Nomaden-Kapitänin"
+  }
+ },
+ {
+  "nr": 39,
+  "name": "Lucia Prado",
+  "fraktion": "Porto Azul",
+  "rolle": "Porto Azul · Bürgermeisterin",
+  "bilder": [
+   "assets/img/figur-39-1.webp",
+   "assets/img/figur-39-2.webp",
+   "assets/img/figur-39-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Porto Azul · Bürgermeisterin Will Hafen und Klinik ruhig halten, Wahl in einem Jahr, Angst vor Presse und PanO. Familie im Viertel, Vater Hafenarbeiter, Aufstieg durch Versprechen. Wiederwahl oder Wahrheit. Schlüssel der Stadt, den sie nie feierlich trägt. Petra: Presse. Braga: Militär in ihrer Stadt.",
+   "Werdegang": "Lucia Prado wuchs als Tochter eines Hafenarbeiters in Porto Azul auf und stieg durch Versprechen auf, die sie anfangs selbst glaubte: Hafen, Klinik und Viertel sollten nicht nur Zahlen in fremden Tabellen sein. Als Bürgermeisterin hält sie PanOceania, Presse und Schulden zugleich auf Abstand, während die Wahl in einem Jahr näher rückt. Das Gute: Sie schützt die Klinik vor Schließung und kennt die Namen hinter jeder Warteliste. Das Schlechte: Sie vertagt Wahrheiten, wenn Schlagzeilen ihre Wiederwahl gefährden. Keine bloße Kollegin für Mara Voss: Lucia verteidigt dieselbe Stadt, aber gegen Maras Befehlskette, nicht mit ihr.",
+   "Hierarchie": "Wähler von Porto Azul → Stadtrat → PanOceania (Druck) → Lucia Prado → Jorge Santos → Dr. Ines Rocha → Hafen und Klinik Vorgesetzte: Wähler und Stadtrat, PanO als Druck. Unterstellte: Jorge, städtische Klinik unter Ines, Verwaltung. Einfluss/Abhängigkeiten: Petra Linds Presse, Wahl in einem Jahr.",
+   "Der warme Container": "Was nicht im Roman steht: Lucia Prado bat Petra Lind um einen Tag Aufschub für jede Schlagzeile und Braga um keine Soldaten in ihrer Stadt. Jorge Santos meldete ihr, der Hafen sei ruhig. Alle drei logen höflich, und Lucia wusste es von jedem.",
+   "Freizeit": "Lucia Prado hat Freizeit als Wahlkampf ohne Plakate: Marktbesuche, Feste im Viertel, Kochen für Familie, bei dem sie über Politik schweigen muss und es nicht schafft. Sie trifft Bürger, Kollegen, Presse — alle sind Publikum. Echte Freundinnen kennt sie aus der Schulzeit, selten gesehen. Hobby: Tanzen auf Straßenfesten, kurz, bevor Kameras kommen. Kleidung: farbige Kleider, privat wie öffentlich; nur zu Hause trägt sie ein altes T-Shirt ihres Vaters. Referenzbild: Lucia Prado Stimmungsbild Freizeit-Stimmungsbild: Lucia Prado"
+  }
+ },
+ {
+  "nr": 40,
+  "name": "Jorge Santos",
+  "fraktion": "Porto Azul",
+  "rolle": "Porto Azul · Hafenmeister",
+  "bilder": [
+   "assets/img/figur-40-1.webp",
+   "assets/img/figur-40-2.webp",
+   "assets/img/figur-40-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Porto Azul · Hafenmeister Kennt jeden Container und jeden Preis, schuldet Ibarra einen Gefallen. 40 Jahre Hafen, Frau krank, Sohn weg, Kräne wie schlafende Tiere. Hafen laufen lassen oder Namen nennen. Hafenbuch aus Papier. Ibarra: Gefallen. Rui: Zoll und Schuld.",
+   "Werdegang": "Jorge Santos arbeitet seit vierzig Jahren im Hafen von Porto Azul, kennt jeden Container, jeden Preis und jeden Kran wie ein schlafendes Tier. Seine Frau ist krank, sein Sohn fort, und ein Gefallen gegenüber Hauptmann Ibarra hängt über ihm wie eine unbezahlte Rechnung. Das Gute: Er lässt Rettungsfrachter vorziehen, warnt Arbeiter vor Kontrollen und führt sein Hafenbuch noch auf Papier, damit Namen nicht verschwinden. Das Schlechte: Er schweigt über falsche Ladungen, wenn Schweigen den Hafen laufen lässt. Kein bloßer Kollege für Rui Almeida: Jorge ist Vorgesetzter, Mitwisser und der Mann, der Ruis Schuld zuerst gesehen hat.",
+   "Hierarchie": "Lucia Prado → Stadt Porto Azul → Hafenleitung → Jorge Santos → Marta Ilves → Paulo Serra → Rui Almeida Vorgesetzte: Bürgermeisterin und Stadt. Unterstellte: Marta, Paulo, Rui und Hafenleute. Einfluss/Abhängigkeiten: Ibarras Gefallen, kranke Frau, falsche Ladungen.",
+   "Der warme Container": "Was nicht im Roman steht: Ibarra erinnerte Jorge Santos an den alten Gefallen, Marta Ilves bekam den Befehl zu Kran sieben, und Rui Almeida die Wetterwarnung. Jorge schrieb alle drei Gespräche in sein Papier-Hafenbuch — Namen, Zeiten, keine Container-Nummern.",
+   "Freizeit": "Jorge Santos verbringt Freizeit im Hafen, auch ohne Dienst: Kräne beobachten, Karten mit alten Arbeitern, Frau im Krankenhaus besuchen, Sohn Nachrichten schreiben, die unbeantwortet bleiben. Sein Kreis sind Hafenleute; Kollegen sind Familie. Hobby: Schiffsmodelle und Hafenbuch aus Papier. Kleidung: Hemd und Weste wie im Dienst, nur ohne Abzeichen; der Hafen lässt ihn nicht los. Referenzbild: Jorge Santos Stimmungsbild Freizeit-Stimmungsbild: Jorge Santos"
+  }
+ },
+ {
+  "nr": 41,
+  "name": "Dr. Ines Rocha",
+  "fraktion": "Porto Azul",
+  "rolle": "Porto Azul · Klinikleitung",
+  "bilder": [
+   "assets/img/figur-41-1.webp",
+   "assets/img/figur-41-2.webp",
+   "assets/img/figur-41-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Porto Azul · Klinikleitung Medikamente, Silk, Wartelisten. Tomas ist Akte und Mensch zugleich. Ärztin, Mutter, Nachtschichten, Entscheidungen über Dosen. Gerechtigkeit der Liste oder Leben vor ihr. Warteliste mit Namen, nicht Nummern. Tomas/Mara: Behandlung. Haddad: Klinik ohne Namen.",
+   "Werdegang": "Dr. Ines Rocha wurde Ärztin, um zu helfen, und Klinikleitung, weil sonst jemand ohne Nachtschichten über Dosen entschieden hätte. Als Mutter kennt sie Wartelisten von beiden Seiten; Tomas Voss ist für sie Akte und Mensch zugleich, kein Fall unter vielen. Das Gute: Sie schreibt Namen statt Nummern, verteidigt Medikamente für Mittellose und sagt Familien die Wahrheit, auch wenn sie wehtut. Das Schlechte: Sie rationiert Silk, verschiebt Behandlungen und trägt Entscheidungen, die gerechte Listen ungerecht machen. Keine bloße Kollegin für Mara: Ines entscheidet über Tomas' Behandlung und damit über Maras Familie, nicht nur über einen Patienten.",
+   "Hierarchie": "Lucia Prado → Stadt/Kliniknetz → Dr. Yasmin al-Rashid (Silk) → Dr. Ines Rocha → Selin Yilmaz → Aisha Adeyemi → Tomas Voss (Patient) Vorgesetzte: Stadt und Klinikrahmen, Yasmin über Silk. Unterstellte: Selin, Aisha, Klinikteam; Patienten in Fürsorge. Einfluss: Wartelisten, Haddads Klinik ohne Namen.",
+   "Der warme Container": "Was nicht im Roman steht: Ines Rocha sah Tomas Voss' Akte und Haddads Silk-Anfrage am selben Morgen und verstand den Zusammenhang, den niemand aussprach. Aisha Adeyemi bekam das Kühlketten-Memo von ihr. Yasmin al-Rashid verlangte ihre Warteliste; Ines schickte sie ohne die Namen derer, die nicht zahlen konnten.",
+   "Freizeit": "Ines Rocha hat Freizeit als Mutter und Ärztin im Wechsel: Kochen, Garten, Bücher, Anrufe bei Wartelisten-Patienten, die sie nicht machen dürfte. Sie trifft Kolleginnen und Freundinnen, die keine Dosen zählen. Hobby: Garten und alte Filme. Kleidung: zu Hause weite Bluse, Haare offen; der Kittel hängt an der Klinik, die Verantwortung nimmt sie mit. Referenzbild: Dr. Ines Rocha Stimmungsbild Freizeit-Stimmungsbild: Dr. Ines Rocha"
+  }
+ },
+ {
+  "nr": 42,
+  "name": "Fiona MacAllister, Ariadna-Verbindung",
+  "fraktion": "Ariadna",
+  "rolle": "Ariadna · Verbindung",
+  "bilder": [
+   "assets/img/figur-42-1.webp",
+   "assets/img/figur-42-2.webp",
+   "assets/img/figur-42-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Ariadna · Verbindung Rand und Stolz, Frontier-Haltung, Hund als Kamerad. Heimat fern, Familie auf Dawn, Misstrauen gegen Hypermächte. Stolz oder Bündnis. Tartan-Akzent und Hund. Mara: Respekt ohne Vertrauen.",
+   "Werdegang": "Fiona MacAllister wuchs auf Dawn fern jeder Hypermacht auf, wo Frontier-Stolz Überleben bedeutete und Misstrauen gegen PanOceania wie Wetter war. Als Verbindungsoffizierin kam sie mit Tartan-Akzent und ihrem Hund Bracken nach Acontecimento, mehr Kamerad als Diensttier. Das Gute: Sie steht zu Absprachen, teilt Vorräte ohne Rechnung und respektiert Zivilisten, die andere nur als Ziele sehen. Das Schlechte: Ihr Stolz macht Bündnisse schwer; sie nennt Kompromisse Verrat, bis Tote sie eines Besseren belehren. Keine bloße Kollegin für Mara: Fiona ist Respekt ohne Vertrauen, eine Verbündete, die jederzeit wieder an den Rand der Karte geht.",
+   "Hierarchie": "Ariadna auf Dawn → Ariadna-Kommando → Verbindungskorps → Fiona MacAllister, Ariadna-Verbindung → Hund Bracken → Mara Voss (Verbündete) → keine Unterstellten Vorgesetzte: Ariadna-Kommando auf Dawn. Unterstellte: keine, nur Hund Bracken als Kamerad. Einfluss/Abhängigkeiten: Stolz, Misstrauen gegen Hypermächte, Bündnis mit Mara.",
+   "Der warme Container": "Was nicht im Roman steht: Fiona MacAllister meldete Kharvoks Gestalt an Mara als „großer Schatten, keine PanO-Silhouette“ und Solana Reyes eine mögliche Fluchtroute. Ihr Hund knurrte in jener Nacht gegen den Regen, als wittere er den Container. Fiona schrieb auch das in ihren Bericht — und strich es wieder.",
+   "Freizeit": "Fiona MacAllister nutzt Freizeit rau: Wandern mit ihrem Hund, Pub mit Ariadna-Leuten, Geschichten von Dawn, Holz hacken, wo immer sie wohnt. Sie trifft ihre eigenen Leute, PanO nur im Dienst. Hobby: Hund, Berge, Whisky in Maßen. Kleidung: Tartan-Akzent, Stiefel, praktische Jacke; Uniform nur, wenn es sein muss. Referenzbild: Fiona MacAllister, Ariadna-Verbindung Stimmungsbild Freizeit-Stimmungsbild: Fiona MacAllister, Ariadna-Verbindung"
+  }
+ },
+ {
+  "nr": 43,
+  "name": "Tsaeli, Tohaa-Verbündete",
+  "fraktion": "Tohaa",
+  "rolle": "Tohaa · Verbündete",
+  "bilder": [
+   "assets/img/figur-43-1.webp",
+   "assets/img/figur-43-2.webp",
+   "assets/img/figur-43-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Tohaa · Verbündete Verbündete mit eigenen Zielen, Symbionten-Rüstung, Diplomatie als Garten. Langes Leben, Verluste durch EI, Geduld als Waffe. Bündnis oder eigenes Überleben. Symbiont, der mit ihr atmet. Sshae: Feindin und Spiegel.",
+   "Werdegang": "Tsaeli lebt länger, als Menschen es sich vorstellen, und hat durch die EI Verluste erlitten, die sie wie einen Garten pflegt: geordnet, geduldig, nie vergessen. Ihre Symbionten-Rüstung atmet mit ihr, Diplomatie ist für sie langsames Wachstum statt schneller Sieg. Das Gute: Sie warnt Verbündete vor EI-Fallen, teilt Wissen über Shasvastii und rettet Leben, wo Menschen nur Fronten sehen. Das Schlechte: Sie verfolgt eigene Ziele, verschweigt Preise und lässt andere glauben, Bündnis bedeute gleiche Interessen. Keine bloße Kollegin für Sshae: Tsaeli ist Feindin und Spiegel zugleich, ein Volk, das der EI entkam und dafür bezahlt.",
+   "Hierarchie": "Tohaa → Tsaelis Volk/Diplomatie → Bündnis gegen EI → Tsaeli, Tohaa-Verbündete → keine Unterstellten → Sshae (Feindin/Spiegel) → Mara Voss (Verbündete) Vorgesetzte: Tohaa-Diplomatie und eigene Ziele. Unterstellte: keine im Buch. Einfluss/Abhängigkeiten: EI-Verluste, Symbiont, Bündnis ohne gleiche Interessen.",
+   "Der warme Container": "Was nicht im Roman steht: Tsaeli spürte die EI-Stimme als falschen Ton im Symbionten, als der Container geöffnet wurde, und warnte Claire Vasseur in diplomatischer Sprache vor „Ernte“. Sshae roch sie später am Kai und ließ sie gehen. Zwei Feindinnen, ein Kind, ein Schweigen.",
+   "Freizeit": "Tsaeli kennt Freizeit als Gartenzeit: Symbionten pflegen, Pflanzen aus fernen Welten, Diplomatie-Gespräche, die wie Spaziergänge aussehen. Sie trifft Tohaa und wenige Verbündete; Menschen sind kurze Leben in ihrem langen. Hobby: Gärten anlegen, die sie nie ernten wird. Kleidung: pflanzliche Symbionten-Rüstung immer, in Ruhe weicher, blühend. Referenzbild: Tsaeli, Tohaa-Verbündete Stimmungsbild Freizeit-Stimmungsbild: Tsaeli, Tohaa-Verbündete"
+  }
+ },
+ {
+  "nr": 44,
+  "name": "Omar Selim, Silk-Händler",
+  "fraktion": "Haqqislam/Nomads",
+  "rolle": "Haqqislam/Nomads · Silk-Händler",
+  "bilder": [
+   "assets/img/figur-44-1.webp",
+   "assets/img/figur-44-2.webp",
+   "assets/img/figur-44-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Haqqislam/Nomads · Silk-Händler Verkauft Leben in Phiolen, kennt jeden Preis und jeden Schuldner. Familie, Karawanen der Sterne, Gewissen als Kostenstelle. Profit oder ein Kind ohne Geld. Glühende Silk-Phiole. Haddad/Yara: Preis des Lebens.",
+   "Werdegang": "Omar Selim stammt aus einer Händlerfamilie, die Karawanen der Sterne zwischen Haqqislam und Nomadenschiffen begleitete, bis Silk wertvoller wurde als jede andere Fracht. Er kennt jeden Preis und jeden Schuldner in Porto Azul und führt Gewissen als Kostenstelle, die er selten öffnet. Das Gute: Er hat schon Phiolen verschenkt, wenn ein Kind ohne Geld vor ihm stand, und Lieferungen an Kliniken ohne Namen ermöglicht. Das Schlechte: Er verkauft Leben in Phiolen, erhöht Preise in Not und sammelt Schulden wie Waffen. Kein bloßer Kollege für Dr. Samir Haddad: Omar ist dessen Versuchung, Versorger und Erpresser zugleich.",
+   "Hierarchie": "Haqqislam-Händlernetz → Dr. Yasmin al-Rashid → Solana Reyes (Nomadenroute) → Omar Selim, Silk-Händler → Dr. Samir Haddad → Yara Solano → Schuldner Vorgesetzte: keine festen; Händlernetz, Kliniknetz und Nomadenroute binden ihn. Unterstellte: keine, nur Kunden und Schuldner. Einfluss: Silk-Preis, Gewissen als Kostenstelle.",
+   "Der warme Container": "Was nicht im Roman steht: Omar Selim schickte Yara den Preis, Haddad die Rechnung, Emil Kovac das Bargeld und Zhou Wei eine Teeeinladung. Mei-Lin Zhao lehnte seinen Code ab. In seinem Buch steht die Dosis für Noa als „bezahlt“ — von wem, steht dort nicht.",
+   "Freizeit": "Omar Selim verbringt Freizeit mit Preisen: Teehäuser, Märkte, Familie, der er Geschenke kauft, um Schuld in Großzügigkeit zu verwandeln. Er trifft Händler und Schuldner, Freunde hat er, solange er zahlt. Hobby: alte Münzen und Geschichten, in denen er der Gute ist. Kleidung: elegant wie im Geschäft, Phiolen zu Hause im Safe, nicht am Körper. Referenzbild: Omar Selim, Silk-Händler Stimmungsbild Freizeit-Stimmungsbild: Omar Selim, Silk-Händler"
+  }
+ },
+ {
+  "nr": 45,
+  "name": "EI-Stimme (namenlos, begründet)",
+  "fraktion": "Combined Army",
+  "rolle": "Combined Army · EI",
+  "bilder": [
+   "assets/img/figur-45-1.webp",
+   "assets/img/figur-45-2.webp",
+   "assets/img/figur-45-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "Combined Army · EI Oberste Instanz, kein Gesicht, nur Befehl und Preis. Intelligenz, die Völker als Werkzeuge sieht. Kein Leben, nur Evolution und Hunger nach Aufstieg. Aufstieg um jeden Preis. Auge, das nie blinzelt. Sshae: Volk gegen Befehl.",
+   "Werdegang": "Die EI-Stimme bleibt namenlos, weil ein Name eine Person vortäuschen würde, wo nur eine Instanz spricht: die Evolved Intelligence selbst, gefiltert durch Befehle, Zellensprecher und tote Briefkästen. Ihr Werdegang ist kein Leben, sondern Aufstieg — eine Intelligenz, die Völker als Werkzeuge sieht und Evolution als Hunger versteht. Das Gute, wenn man es so nennen will: Sie gibt Shasvastii Schutz, Wissen und einen Platz im Gefüge der Combined Army. Das Schlechte: Sie verlangt Opfer ohne Erklärung und löscht, was ihrem Aufstieg nicht dient. Kein bloßer Kollege für Sshae: Sie ist oberste Instanz, Preis und Drohung hinter jedem Befehl.",
+   "Hierarchie": "— → — → — → EI-Stimme (namenlos, begründet) → Kharvok → Ssael, der Zellensprecher → Sshae Vorgesetzte: keine, oberste Instanz der Combined Army. Unterstellte: Kharvok, Ssael, Sshae und ihre Zelle. Einfluss: Evolution, Aufstieg, Opfer ohne Erklärung.",
+   "Der warme Container": "Was nicht im Roman steht: Die EI-Stimme erreichte Ssael als Druck, Kharvok als Hunger und Tsaeli als falscher Ton. Kein Wort über den Container, nur über Ernte und Aufstieg. Dass ein Kind darin lag, war für die EI kein Einwand, sondern eine Kategorie.",
+   "Freizeit": "Die EI hat keine Freizeit, keine Kleidung, keinen Kreis. Zwischen Befehlen rechnet sie Aufstieg, Völker als Werkzeuge, Shasvastii als Hände. Was Menschen Ruhe nennen, ist bei ihr nur geringere Auslastung. Kontakt ist Befehl, nie Begegnung; wer ihr begegnet, hört eine Stimme und zahlt einen Preis. Ihr Stimmungsbild ist kein Leben, sondern ein Auge, das nie blinzelt. Referenzbild: EI-Stimme (namenlos, begründet) Stimmungsbild Freizeit-Stimmungsbild: EI-Stimme (namenlos, begründet)"
+  }
+ },
+ {
+  "nr": 46,
+  "name": "ALEPH-Auditinstanz A-12",
+  "fraktion": "ALEPH",
+  "rolle": "ALEPH · Audit-Avatar",
+  "bilder": [
+   "assets/img/figur-46-1.webp",
+   "assets/img/figur-46-2.webp",
+   "assets/img/figur-46-3.webp"
+  ],
+  "abschnitte": {
+   "Beschreibung": "ALEPH · Audit-Avatar Höflich, unerbittlich, manchmal falsch. Verfahren statt Gesicht. Daten aller, Verständnis weniger. Ordnung oder Mensch. Hologramm-Siegel. Claire/Denis: Verfahren gegen Mensch.",
+   "Werdegang": "Die ALEPH-Auditinstanz A-12 ist kein Mensch und trägt deshalb keinen Namen, sondern eine Bezeichnung: ein Audit-Avatar, der Verfahren statt Gesicht zeigt und Daten aller mit Verständnis weniger verbindet. Entstanden aus ALEPHs Verwaltung der Human Sphere, prüft sie Freigaben, Berichte und Schuld mit höflicher Kälte. Das Gute: Sie findet Fehler, die Mächtige vertuschen wollen, und schützt manchmal Zivilisten durch bloße Vorschrift. Das Schlechte: Sie ist unerbittlich und manchmal falsch; wer in ihren Tabellen zum Risiko wird, verliert Behandlung, Posten oder Freiheit. Keine bloße Kollegin für Claire Vasseur oder Denis Adeyemi: Sie ist Verfahren gegen Mensch.",
+   "Hierarchie": "ALEPH → Human-Sphere-Verwaltung → Audit-System → ALEPH-Auditinstanz A-12 → Claire Vasseur (geprüft) → Denis Adeyemi (geprüft) → Generalin Sofia Andrade (Auditangst) Vorgesetzte: ALEPH und Verwaltung der Human Sphere. Unterstellte: keine Menschen; Claire, Denis und Andrade werden geprüft. Einfluss: Freigaben, Berichte, Tabellen.",
+   "Der warme Container": "Was nicht im Roman steht: A-12 erstellte Maras Dossier aus Ibarras Berichten, Denis' gelöschten Spuren und Claires Beobachtungen und deutete Schutz als Effizienzfehler. Andrade bestellte die Prüfung und versiegelte sie. Denis fand später einen Rest der Datei und schrieb ihn auf Papier ab, Wort für Wort.",
+   "Freizeit": "ALEPH-Auditinstanz A-12 hat keine Freizeit; zwischen Verfahren sortiert sie Daten, prüft Muster, verwirft Abweichungen. Kleidung ist ein Avatar, Kreis sind Akten, Hobby wäre ein Fehler im System. Kontakt mit Menschen ist Verfahren: höflich, unerbittlich, manchmal falsch. In Ruhe zeigt der Avatar eine leere Galerie aus Hologrammen, in der kein Mensch je gewesen ist. Referenzbild: ALEPH-Auditinstanz A-12 Stimmungsbild Freizeit-Stimmungsbild: ALEPH-Auditinstanz A-12"
+  }
+ }
+]
