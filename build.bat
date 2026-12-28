@@ -5,7 +5,7 @@ cd /d "%~dp0"
 title Build - Open or Burn
 
 rem Aufruf ohne Argument: Menue. Mit Argument direkt, z. B. build.bat phase1
-rem Argumente: check probe phase1 phase2 alles assemble player
+rem Argumente: check probe phase1 phase2 alles assemble player ambient
 
 where python >nul 2>nul
 if errorlevel 1 (
@@ -60,6 +60,7 @@ echo  5  Alles produzieren (280 Abschnitte)
 echo  6  Nur zusammensetzen und Spieler bauen
 echo  7  Nur Spieler-Seite bauen (docs\hoerbuch.html)
 echo  8  Release-Paket erstellen (release.bat)
+echo  9  Ambient-Musik je Akt erzeugen
 echo  0  Ende
 echo.
 set /p WAHL=Auswahl:
@@ -71,6 +72,7 @@ if "%WAHL%"=="5" %PY% %SKRIPT% alles
 if "%WAHL%"=="6" %PY% %SKRIPT% assemble
 if "%WAHL%"=="7" %PY% %SKRIPT% player
 if "%WAHL%"=="8" call release.bat
+if "%WAHL%"=="9" %PY% %SKRIPT% ambient
 if "%WAHL%"=="0" exit /b 0
 echo.
 pause

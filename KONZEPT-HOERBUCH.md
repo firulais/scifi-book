@@ -258,3 +258,43 @@ Ehrliche Grenzen: Synthese-Stimme ist kein Schauspieler; Betonung in Dialogen, I
 - Rinaldo fand „Der warme Container“ als Romantitel zu schwach und wählte nach Dire-Foes-Vorbildern (Flee or Die, Blindspot, Datacash) den Codenamen-Titel **Open or Burn**.
 - Gilt für Roman, Missionsbuch, Charakterbuch, Hörbuch, HTML-Seite und PDFs (Dateinamen `Open-or-Burn-*.pdf`).
 - Akt 1 und Mission 1 behalten den Titel „Der warme Container“, ebenso der Figuren-Abschnitt „Der warme Container:“ im Charakterbuch, weil dort der Container selbst das Thema ist.
+
+## Hintergrundmusik je Akt über Spotify (Konzept, Rinaldo 2026-12-28)
+
+Idee: Je Akt eine passende Hintergrundmusik aus Spotify einbinden, im Hörbuch-Spieler und/oder auf der Roman-Seite am Aktanfang.
+
+### Wie es technisch geht
+
+- Offizieller Spotify-Embed: ein `iframe` auf `open.spotify.com/embed/playlist/<id>` oder `.../track/<id>`, kein API-Schlüssel, kein Download, Musik bleibt bei Spotify (Rechte bleiben dort, für unsere gratis Fan-Seite der saubere Weg).
+- Besucher ohne Spotify-Login hören nur etwa 30 Sekunden Vorschau je Song; eingeloggt/Premium läuft der Song ganz. Das entscheidet Spotify, nicht unsere Seite.
+- Kein Autoplay: Der Besucher muss selbst auf Play drücken (Browser-Regel). Musik startet also nie von allein und nie synchron zum Hörbuch.
+- Keine Lautstärke-Steuerung oder Ducking aus unserer Seite: Spotify-Player und Hörbuch laufen nebeneinander, der Hörer stellt die Lautstärke in Spotify selbst leise. Zwei Player gleichzeitig sind ehrlich nur „Musik dazu anmachen“, kein gemischter Soundtrack.
+- Playlist muss öffentlich sein, sonst kein Embed. Änderungen an der Playlist erscheinen automatisch auf der Seite.
+
+### Platzierung
+
+- Hörbuch-Spieler: aufklappbares Feld „Musik zu Akt X“ unter dem Spieler, Inhalt wechselt mit dem Akt wie Text und Figuren. Kompakter Player (152 px Höhe).
+- Roman-Seite: am Anfang jedes aufgeklappten Akts derselbe Embed, damit man beim Lesen Musik anmachen kann.
+- Startseite: keine Musik, nur Verweis.
+
+### Stimmung je Akt (Auswahlkriterien)
+
+Instrumental oder fast ohne Gesang, keine plötzlichen Lautstärke-Sprünge, eher Ambient/Electronic/Score als Pop, loopbar über die Aktdauer (Hörbuch je Akt etwa 30 Minuten, Playlist also mindestens 30–45 Minuten).
+
+- Akt 1 Der warme Container: warmer Regen, Hafen, Ankunft. Ruhige elektronische Ambient-Flächen, tropisch, Melancholie.
+- Akt 2 Die Klinik ohne Namen: steril, Herzmonitor, kaltes Licht. Minimal, Puls, helle Töne, Unruhe unter der Oberfläche.
+- Akt 3 Wegwerfagenten: Verfolgung, Verrat, Tempo. Treibender Rhythmus, dunkler Synth, Spannung.
+- Akt 4 Samen: fremd, organisch, Shasvastii-Sicht. Dunkle Drones, fremde Klangfarben, langsam.
+- Akt 5 Was rettet und tötet: Entscheidung, Preis, Feuer. Score mit Steigerung, dann stiller Ausklang.
+
+### Wege zur Auswahl
+
+- A: Rinaldo stellt fünf öffentliche Playlists in seinem Spotify zusammen und gibt die Links; Muse baut die Embeds ein. Seine Musik, sein Geschmack.
+- B: Muse schlägt je Akt eine Titelliste vor (Künstler/Titel, auf Spotify verfügbar), Rinaldo legt die Playlists an oder korrigiert die Auswahl.
+- C: Statt Spotify eigene generierte Ambient-Loops je Akt als Audiodateien im Spieler, mit Auto-Start-Knopf, Lautstärke und Ducking unter der Stimme. Rechtefrei, funktioniert für jeden Besucher gleich, aber keine echten Songs.
+
+### Offene Fragen
+
+- M-01 entschieden 2026-12-28: Hörbuch Weg C (eigene Ambient-Loops), Roman Weg A (Rinaldos Spotify-Playlists). Recherche und Playlists-Bauplan in MUSIK-KONZEPT.md.
+- M-02 entschieden: Ambient im Hörbuch-Spieler, Spotify-Embeds auf der Roman-Seite je Akt.
+- M-03: 30-Sekunden-Vorschau für Besucher ohne Spotify akzeptabel, oder ist das ein K.-o. für Spotify?
