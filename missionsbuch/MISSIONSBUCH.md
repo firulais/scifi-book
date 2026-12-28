@@ -1,0 +1,387 @@
+# Der warme Container — Missionsbuch
+
+## Das Buch spielen
+
+**Band 1 der Infinity-Fan-Reihe · Autor: unclesrouge**
+
+*Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Grafiken. Keine offiziellen Logos, Artworks, Miniaturenfotos, Profile oder Regeltexte. Infinity und alle Fraktionsnamen sind Marken beziehungsweise geistiges Eigentum von Corvus Belli. Dieses Buch ist nicht von Corvus Belli herausgegeben oder geprüft.*
+
+Dieses Missionsbuch gehört zum Roman *Der warme Container*. Der Roman erzählt die Menschen. Dieses Buch macht aus jedem Akt eine Mission, die zwei Spieler mit ihren Figuren spielen können — PanOceania gegen Shasvastii, immer mit zweiter Sicht und immer mit einer dritten Kraft, dem Auto-Player, der seine eigenen Ziele verfolgt.
+
+Du brauchst den Roman nicht gelesen zu haben, um zu spielen. Aber wenn du ihn gelesen hast, weißt du, warum Rui weint, warum Denis ein Papierbuch führt, warum Ithil Regen in einer Phiole trägt und warum ein Sieg ohne Rechnung bei uns kein Sieg ist.
+
+## So benutzt du dieses Buch
+
+1. Lest vor jeder Mission die kurze Szene der zweiten Sicht. Sie ist kein Schmuck. Sie sagt euch, was die andere Seite fürchtet.
+2. Stellt eure Teams nach den aktuellen Regeln eurer Wahl auf. Dieses Buch kopiert keine Profile und keine Regeltexte. Nehmt eure eigenen Listen, zum Beispiel aus dem Infinity Army Builder, und gebt den benannten Figuren des Romans Rollen in euren Listen: Anführerin, Hacker, Sanitäterin, Beobachter, Zivilist.
+3. Spielt drei Runden, wenn nichts anderes steht. Am Ende zählen Zielpunkte, nicht Vernichtung.
+4. Tragt nach jeder Mission den Zustand ein: Alarmstufe, Ruf, Schulden, Beziehungen, psychische Belastung, Andenken und Gedenkliste. Der Zustand geht in die nächste Mission und in den Folgeband.
+5. Lest nach der Mission die Ausgangsstufen. Sie sagen, wie der Roman weitergeht — und welche Figuren, Profile und Wege danach noch existieren.
+
+## Der Rahmen: aktuelle ITS-Ideen, eigene Worte
+
+Die Missionen folgen dem Rahmen, den aktuelle ITS-Saisons setzen, hier in eigenen Worten und ohne Regeltext-Kopie:
+
+- **Objective Points statt Vernichtung.** Wer mehr Ziele erreicht, gewinnt die Mission. Ein Team kann den Kampf verlieren und die Mission gewinnen. Ein Team kann alle Gegner ausschalten und trotzdem verlieren, weil das Kind, der Ledger oder der Name weg ist.
+- **Classified Objectives.** Jede Seite zieht vor der Mission geheim ein Zusatziel aus der Liste der Mission oder würfelt es aus. Es zählt einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in die Kampagnenwertung mit. Intrige beginnt damit, dass niemand alles weiß.
+- **Specialist Troops.** Nur Spezialisten können Konsolen, Tresore, Datenkerne und medizinische Behälter sicher bedienen: Hacker, Ingenieure, Ärzte, Beobachter und vergleichbare Rollen eurer Listen. Fehlt der Spezialist, steigt die Zielzahl oder der Weg schließt sich. Das ist keine Strafe. Das ist der Grund, warum Denis nachts wach ist.
+- **CivEvac.** Zivilisten werden nicht erschossen, sie werden herausgebracht. Eine Figur in Kontakt mit einem Zivilisten kann ihn begleiten; der Zivilist bleibt bei ihr, bis sie ihn absetzt oder selbst ausfällt. Maximal zwei Zivilisten je Begleiter. Wer einen Zivilisten als Schild benutzt, verliert Ruf — und trägt es ins Zustandsblatt ein.
+- **CASEVAC.** Verletzte und medizinische Behälter — Noas Silk-Charge, ein verwundeter Kamerad — müssen zu einem Abholpunkt gebracht werden. Der Behälter ist kein Gepäck. In ihm ist ein Leben mit Namen.
+- **Designated Target.** Manchmal ist eine benannte Person das Ziel: nicht zum Töten, sondern zum Erreichen, Markieren, Befragen oder Schützen. In diesem Buch ist das Designated Target fast nie ein Abschuss. Es ist ein Mensch, der etwas weiß.
+- **Resilience Operations.** Infrastrukturziele — Kran, Energie, Wasser, Kühlung — werden nicht einmal berührt und vergessen. Sie müssen über Runden gehalten, repariert oder sabotiert werden. Am Ende jeder Runde zählt, wer sie kontrolliert und ob sie noch funktionieren. Eine Stadt ist ein Organismus. Wer ihre Adern schneidet, hört es im nächsten Akt.
+
+## Freie Zusätze nach unserem Buch
+
+Das sind unsere Hausregeln. Sie stehen über keiner offiziellen Regel und ersetzen keine. Sie verbinden Roman und Tisch.
+
+### Romanentscheidungen als Setting
+
+Vor jeder Mission notiert jeder Spieler bis zu drei Dinge aus dem Roman oder aus früheren Missionen:
+
+- **Gespräch angenommen.** Eine Information: Code, Dienstplan, Name, Warnung. Sie senkt eine passende Zielzahl um 2.
+- **Treffen wahrgenommen.** Eine Figur mehr in der Mission: ein zusätzlicher Spezialist, ein Zivilist, der hilft, oder ein Auto-Player, der euch etwas schuldet.
+- **Schuld offen.** Jemand kann sie einfordern. Der Auto-Player darf einmal eine eurer Aktionen verzögern, verteuern oder verraten — aber er muss es im Spiel zeigen, nicht heimlich.
+
+Im Roman gilt die Würfel-Regel: Gewürfelt wird schon im Text, aber der Wurf beeinflusst den Text nicht direkt, nur die Missionslage. Am Tisch gilt dasselbe umgekehrt: Der Ausgang der Mission verändert den Romanverlauf, aber kein einzelner Wurf löscht eine Figur aus der Geschichte. Menschen sterben in diesem Buch mit Namen oder gar nicht.
+
+### Die eine Probe
+
+An Kipppunkten — Tresor, Konsole, Datenkern, medizinischer Behälter — würfelt der Spezialist W20 gegen die Zielzahl der Mission. Gespräche, Informationen und zusätzliche Figuren senken sie je um 2, bis mindestens 6. Gelungen: Ziel gesichert. Misslungen: Alarmstufe +1, Zeit geht verloren oder eine Schuld entsteht. Der Weg durch den Roman bleibt derselbe. Der Preis ändert sich.
+
+Ohne Würfel geht es auch: Die Spieler einigen sich, ob es gelingt, und tragen den Preis ein. Der Preis steht bei jeder Mission.
+
+### Zustandstransfer
+
+Nach jeder Mission übertragt ihr:
+
+- **Alarmstufe 0–3.** Hoher Alarm macht die nächste Mission härter: Zielzahlen +1 je Stufe über 1, Auto-Player misstrauischer.
+- **Ruf je Fraktion.** Wer Zivilisten rettet, steigt. Wer sie benutzt, fällt. Ruf öffnet Gespräche und schließt Türen.
+- **Schulden und Verrat.** Wer wem was schuldet, mit Namen. Schulden sind Figuren, die später wiederkommen.
+- **Beziehungen.** Mara–Tomas, Denis–Aisha, Lina–June, Sshae–EI, Ithil–Menschen. Jede Mission bewegt mindestens eine.
+- **Psychische Belastung.** Kein Wert zum Wegwerfen. Wer sie ignoriert, spielt die nächste Mission mit einer Figur, die schlechter schläft.
+- **Andenken und Gedenkliste.** Kein Tod ohne Namen. Wer fällt, kommt auf die Liste, mit dem, was bleibt.
+
+### Zweite Sicht und Intrigen
+
+Jede Mission hat zwei Teams und einen Auto-Player. Der Auto-Player ist eine Nebenfraktion mit eigenem Ziel, eigener Information und eigenem Preis: Rui am Zoll, Mei-Lin Zhao mit ihren Waren, Claire Vasseur mit ihrem O-12-Papier, Dr. Haddad mit seinem Gewissen. Er handelt an festen Punkten — am Ende der ersten und zweiten Runde — nach der Tabelle der Mission. Niemand steuert ihn. Alle müssen mit ihm rechnen.
+
+Intrigen sind menschlich: Geldnot, Schulden, Familie, Krankheit, Liebe, Ehrgeiz, Angst, Glaube, Trotz. Wer nur Fraktionspolitik spielt, hat das Buch nicht verstanden.
+
+## Teams und Figuren
+
+Nehmt eure eigenen Listen. Die folgenden Rollen sind Vorschläge, keine Profile.
+
+**PanOceania — Maras Team.** Mara Voss als Anführerin, Denis Adeyemi als Hacker-Spezialist, Lina Park als Fusilierin, dazu eure Figuren als Verstärkung. Hauptmann Ibarra bleibt meist Stimme über Funk; wenn er auf dem Tisch steht, ist etwas schiefgegangen. Tomas ist Zivilist, nie Zielscheibe.
+
+**Shasvastii — Sshaes Zelle.** Sshae als Anführerin, Vorn als getarnter Beobachter, Ithil als junge Spezialistin, der Samenwächter als Träger dessen, was übrig bleiben soll. Sie sind keine Monster. Sie haben Namen, Tote und einen Befehl, der sich falsch anfühlt.
+
+**Auto-Player und Zivilisten.** Yara und Noa, Rui Almeida, Dr. Samir Haddad, Mei-Lin Zhao, Claire Vasseur, Selin, Aisha, June als Stimme in Nachrichten. Stellt sie als Zivilisten, HVT oder Marker auf. Ihre Figuren dürfen aus jeder Fraktion eurer Sammlung kommen; wichtig ist, dass sie Namen haben.
+
+## Übersicht der fünf Missionen
+
+| Mission | Akt | Challenge | Auto-Player | Kernziel |
+|---|---|---|---|---|
+| 1 Der warme Container | 1 | observieren / öffnen / besorgen | Rui Almeida | Container, Yara und Noa |
+| 2 Die Klinik ohne Namen | 2 | holen | Mei-Lin Zhao | Ledger und Behandlungsdaten |
+| 3 Wegwerfagenten | 3 | schützen / zerstören | Claire Vasseur / ALEPH | Infrastruktur und Ruis Familie |
+| 4 Samen | 4 | observieren / besorgen | Mei-Lin / ALEPH | Toter Briefkasten und der Name |
+| 5 Was rettet und tötet | 5 | zerstören / retten | Claire und Haddad | Silk-Charge und Datenkern |
+
+---
+
+# Mission 1 — Der warme Container
+
+*Akt 1 des Romans. Hafen von Porto Azul, 23:40 Uhr, Regen.*
+
+## Zweite Sicht
+
+Ithil roch die Menschen, bevor sie sie sah: Regen, Metall, Angst. Die große Frau mit der ruhigen Stimme roch nach Tee und Trauer. Der Mann mit dem Gerät roch nach Kindern und Müdigkeit. Die Jüngste roch nach Mut, der noch nicht wusste, was er kostete. Sshae sagte nichts. Sie zählte Namen. So führte sie.
+
+## Briefing
+
+Ein Container, der laut System leer ist und laut Sensor 37 Grad warm. Holt heraus, was darin ist, oder stellt fest, wer darin ist. Beobachtet, öffnet oder besorgt euch Antworten. Ibarra will eine Antwort, keine Leiche und keinen Skandal.
+
+Die Shasvastii beobachten denselben Container. In ihm ist etwas, das ihren Namen trägt. Oder ein Kind. Beides wäre schlimm. Beides ist wahr.
+
+## Schauplatz und Aufstellung
+
+Spielfeld 48 × 48 Zoll, Hafen: Containerreihen, Zollbüro, Kran, Lagerhalle, Kameras, Kaimauer. PanOceania stellt in der südlichen Zone auf, Shasvastii in der nördlichen. Der warme Container steht in der Mitte. Yara und Noa sind zunächst verdeckt im Container; Rui steht am Zollbüro.
+
+![Karte Mission 1](svg/mission1-hafen.svg)
+
+## Ziele und Zielpunkte
+
+**Primärziel, je 3 Punkte:** Den Container mit einem Spezialisten öffnen und die Konsole sichern. Die Silk-Behälter unbeschädigt in die eigene Aufstellungszone bringen oder am Container sichern.
+
+**Sekundärziele, je 2 Punkte:** Yara und Noa per CivEvac in Sicherheit bringen. Die Zollplombe oder Kameraaufzeichnung besorgen, bevor sie gelöscht wird.
+
+**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Ruis Namen aus der Sache heraushalten. Shasvastii: Maras Gesicht und Stimme aufzeichnen, ohne gesehen zu werden. Alternativ: Niemand stirbt in dieser Mission.
+
+**Gesamt:** maximal 10 Zielpunkte je Seite.
+
+## Ablauf
+
+Drei Runden. In Runde 1 ist der Container geschlossen; Spezialisten können die Konsole erreichen, Zielzahl 12, gesenkt durch Gespräche und Informationen. Ab Runde 2 kann der Container geöffnet sein; dann erscheinen Yara und Noa als Zivilisten. Ab Runde 3 steigt die Alarmstufe jede Runde um 1, wenn Kameras nicht gesichert sind.
+
+## Auto-Player: Rui Almeida
+
+Rui hat die Plombe gesetzt. Er hat eine Frau, ein Baby und Schulden bei Leuten, die keine Mahnungen schicken.
+
+- **Ende Runde 1:** Rui versucht, die Kameraaufzeichnung zu löschen. Wer vorher mit ihm gesprochen hat, kann ihn mit einer Information oder einer Schuld davon abhalten.
+- **Ende Runde 2:** Rui bietet den Code an, wenn seine Familie geschützt wird. Sonst flieht er zur Kaimauer und wird Zivilist in Gefahr.
+- **Verrat:** Wird Rui bedroht, alarmiert er den Hafen. Alarmstufe +1, Ruf PanOceania sinkt, wenn PanO ihn bedroht hat.
+
+## Spezialisten und Zivilisten
+
+Denis oder ein Hacker-Spezialist an der Konsole, ein Arzt oder Sanitäter bei Noa senkt die CASEVAC-Zielzahl. Yara begleitet Noa; wer Noa trägt, trägt auch Yaras Entscheidung. Noa ist neun Jahre alt und kein Ziel.
+
+## Ausgangsstufen
+
+- **Vorschrift:** Container gemeldet, Behälter beschlagnahmt, Yara verschwindet in einem System. Ruf PanO steigt, Gewissen sinkt, eine Schuld bleibt offen.
+- **Preis:** Yara und Noa gerettet, Aufzeichnung gelöscht, Denis trägt es in sein Papierbuch ein. Folgeband: Die Klinik ohne Namen kennt euren Namen.
+- **Samen:** Shasvastii sichern den Namen, ohne ein Kind zu opfern. Ithil stellt eine Frage, die sie nicht mehr loslässt.
+- **Asche:** Container brennt, Behälter verloren, jemand mit Namen stirbt. Gedenkliste ausfüllen. Der Roman geht weiter, aber anders.
+
+**Wirkung auf Roman und Folgeband:** Wer den Ledger-Hinweis aus dem Container hat, senkt in Mission 2 die Tresor-Zielzahl. Wer Rui gerettet hat, bekommt in Mission 3 eine Figur mehr. Wer Rui verraten hat, trifft ihn wieder — als Wegwerfagenten.
+
+---
+
+# Mission 2 — Die Klinik ohne Namen
+
+*Akt 2 des Romans. Eine Klinik, die es offiziell nicht gibt.*
+
+## Zweite Sicht
+
+Sshae las den Namen im Ledger nur einmal. Dann nie wieder laut. Ein Name, der nicht menschlich war, in einer Liste menschlicher Krankheiten, menschlicher Preise, menschlicher Kinder. Die EI sagte: löschen. Sshaes Hand blieb über der Zeile stehen, länger, als ein Befehl erlaubt.
+
+## Briefing
+
+Holt das Ledger der Klinik ohne Namen: Behandlungsdaten, Silk-Käufe, wer für wen zahlt. Bevor es jemand anderes holt. Dr. Haddad rettet und verkauft, beides. Selin arbeitet dort. Aisha hat Nachtdienst. Jede Tür, die ihr öffnet, hat ein Gesicht dahinter.
+
+Die Shasvastii suchen denselben Ledger, weil darin ein Name steht, der ihre Toten verkauft.
+
+## Schauplatz und Aufstellung
+
+Klinikinneres: Empfang, Wartezimmer, Behandlungsräume, Büro mit Tresor, Kühlraum, Hinterausgang. Enges Gelände, viele Türen, Zivilisten in Warte- und Behandlungsräumen. PanOceania beginnt am Empfang oder Hinterausgang, Shasvastii getarnt im Inneren oder am Kühlraum.
+
+![Karte Mission 2](svg/mission2-klinik.svg)
+
+## Ziele und Zielpunkte
+
+**Primärziel, je 3 Punkte:** Tresor mit Spezialist öffnen und Ledger sichern, Zielzahl 14, gesenkt durch Selins Vertrauen, Aishas Dienstplan, Mei-Lins Code, Denis am Server, Lina draußen — jeder Vorteil minus 2. Behandlungsdaten aus dem Behandlungsraum kopieren, ohne Patienten zu gefährden.
+
+**Sekundärziele, je 2 Punkte:** Eine Silk-Charge unbeschädigt aus dem Kühlraum bringen. Haddad lebend und sprechend herausbringen, CivEvac oder freiwillig.
+
+**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Tomas' Behandlungsnummer aus dem Ledger entfernen oder sichern, bevor Ibarra sie sieht. Shasvastii: Den nicht-menschlichen Namen löschen, ohne den Rest des Ledgers zu zerstören.
+
+## Ablauf
+
+Drei Runden. Runde 1: Klinikbetrieb, Zivilisten bewegen sich, Alarm niedrig. Runde 2: Schichtwechsel, Türen öffnen und schließen sich, Mei-Lin erscheint. Runde 3: Wer noch im Büro ist, wird gesehen; Alarmstufe steigt, wenn keine Ablenkung vorbereitet wurde.
+
+## Auto-Player: Mei-Lin Zhao
+
+Mei-Lin verkauft beiden Seiten und gehört keiner. Ihre Familie auf Yutang, ihre Schulden sind Ehre.
+
+- **Ende Runde 1:** Mei-Lin bietet einen Code an. Preis: eine Schuld, ein Name oder Ruf bei Yu Jing.
+- **Ende Runde 2:** Wer nicht gezahlt hat, verliert den Code an die andere Seite. Wer gezahlt hat, bekommt eine Figur mehr: Mei-Lin zeigt den Hinterausgang.
+- **Verrat:** Wird Mei-Lin betrogen, verkauft sie eure Anwesenheit an Claire. Mission 3 beginnt mit Alarmstufe +1.
+
+## Spezialisten und Zivilisten
+
+Hacker am Tresor und Server, Arzt bei Patienten und Silk-Charge, Beobachter am Dienstplan. Patienten sind Zivilisten mit Namen, auch wenn ihr sie nicht kennt. Lest einen Namen laut vor, bevor ihr einen Raum stürmt. Das ist eine Hausregel.
+
+## Ausgangsstufen
+
+- **Vorschrift:** Ledger bei Ibarra, Klinik geschlossen, Patienten ohne Behandlung. Tomas fragt, warum seine Nummer darin stand.
+- **Preis:** Ledger kopiert, Original bleibt, Haddad schuldet euch sein Gewissen. Denis' Schulden werden kleiner und größer zugleich.
+- **Samen:** Name gelöscht, Ledger gerettet, Sshae hat einen Befehl nicht ganz befolgt. Die EI wird es merken.
+- **Asche:** Tresor gesprengt, Daten verloren, Kühlraum warm. Noa und Tomas zahlen für eure Eile.
+
+**Wirkung auf Roman und Folgeband:** Ledger-Besitz senkt Zielzahlen in Mission 4 und 5. Haddads Schuld öffnet in Mission 5 die Tür von innen. Mei-Lins Ruf entscheidet, ob sie in Mission 4 hilft oder verkauft.
+
+---
+
+# Mission 3 — Wegwerfagenten
+
+*Akt 3 des Romans. Hafen, Sabotage, Menschen als Wegwerfware.*
+
+## Zweite Sicht
+
+Vorn wartete auf eine Nachricht, die nicht kam. Tote Briefkästen sind ehrlich: Sie schweigen, wenn niemand mehr lebt, der schreiben könnte. Am Kai unten weinte ein Zollbeamter in sein Handy. Vorn kannte diesen Blick. Auch seine Leute wurden benutzt. Nur nannte man es bei ihnen anders.
+
+## Briefing
+
+Jemand sabotiert den Hafen: Kran, Energie, Wasser. Angeheuert über Geldnot und Messenger, bezahlt in Krypto, ersetzbar wie Werkzeug. Observiert, wer spielt. Besorgt, was es beweist. Schützt, wen sie benutzen. Zerstört, was sie gebaut haben. Wählt, was ihr tragen könnt. Der Rest läuft trotzdem weiter.
+
+Die Shasvastii wollen wissen, ob ihre Zelle auf der Liste der Wegwerfbaren steht. Sie steht darauf.
+
+## Schauplatz und Aufstellung
+
+Hafen mit drei Infrastrukturknoten: Kransteuerung, Energie, Wasser. Zollhof, Arbeiterbereich, Tor 3. Zivilisten: Arbeiter mit Namen, Rui und seine Familie. PanOceania am Tor, Shasvastii an Kran und Lagerhallen.
+
+![Karte Mission 3](svg/mission3-wegwerfagenten.svg)
+
+## Ziele und Zielpunkte
+
+**Primärziel, Resilience Operations, je Knoten 2 Punkte:** Am Ende jeder Runde zählt, wer Kran, Energie und Wasser kontrolliert und ob sie funktionieren. Maximal 6 Punkte über drei Runden, verteilt nach Kontrolle und Reparatur durch Spezialisten.
+
+**Sekundärziele, je 2 Punkte:** Beweise im Zollbüro besorgen. Rui und seine Familie per CivEvac in Sicherheit bringen.
+
+**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Lina tötet niemanden in dieser Mission. Shasvastii: Vorns Partnerin finden — oder beweisen, dass sie nicht mehr schreibt. Alternativ: Das Sabotagegerät zerstören, ohne den Kran zu zerstören.
+
+## Ablauf
+
+Drei Runden, jede Runde ein Sabotageversuch an einem Knoten, angekündigt durch ein Zeichen: Kran schwingt ohne Wind, Licht flackert, Wasser schmeckt nach Metall. Spezialisten reparieren, andere schützen. Wer nur schießt, verliert die Stadt.
+
+## Auto-Player: Claire Vasseur und das ALEPH-Audit
+
+Claire hat diplomatische Tarnung und eine eigene Schuld: Sie meldete einmal zu spät. Das Audit ist höflich, unerbittlich und manchmal falsch.
+
+- **Ende Runde 1:** Claire bietet O-12-Schutz an. Preis: Sie sieht eure Beweise zuerst.
+- **Ende Runde 2:** Das Audit deutet eine eurer Entscheidungen falsch. Ruf sinkt, wenn ihr keine Zeugen mit Namen habt.
+- **Verrat:** Wer Claire belügt, wird in Mission 5 an einem Fenster stehen, das sich von der falschen Seite öffnet.
+
+## Spezialisten und Zivilisten
+
+Ingenieur an Kran, Energie und Wasser. Hacker an der Steuerung. Arzt bei Verletzten. Arbeiter sind Zivilisten; Marta Ilves, Kranführerin, und Paulo Serra, Elektriker, können als zusätzliche Figuren helfen, wenn ihr sie mit Namen ansprecht und schützt.
+
+## Ausgangsstufen
+
+- **Vorschrift:** Hafen gesichert, Rui verhaftet, Claire zufrieden, Audit falsch und glücklich.
+- **Preis:** Familie gerettet, Beweise kopiert, Linas erster Toter bleibt ein Name und kein Triumph.
+- **Samen:** Shasvastii beweisen, dass auch sie weggeworfen werden sollten. Sshae und Mara sehen sich zum ersten Mal als Spiegel.
+- **Asche:** Kran fällt, Knoten brennen, Arbeiter sterben mit Namen auf eurer Gedenkliste.
+
+**Wirkung auf Roman und Folgeband:** Zeugen mit Namen senken in Mission 5 die Wirkung des Audits. Ruis Schicksal entscheidet, ob er in Band 2 als Zeuge, Schuld oder Warnung wiederkommt.
+
+---
+
+# Mission 4 — Samen
+
+*Akt 4 des Romans. Dschungelrand, toter Briefkasten, ein Name.*
+
+## Zweite Sicht
+
+Der Befehl kam ohne Stimme. *Lösche den Namen aus dem Ledger. Zeugen sind gleichgültig.* Ithil lachte über einen Käfer, der sein Haus trug. Der Samenwächter prüfte die Versiegelung, zweimal, wie ein Gebet. Sshae kaufte Zeit mit einer Antwort, die keine war.
+
+## Briefing
+
+Am Dschungelrand wird ein Name bewegt: über einen toten Briefkasten, einen Träger, eine Schuld. Observiert und besorgt, was wahr ist. PanOceania will den Namen als Beweis. Die Shasvastii wollen ihn löschen oder retten, je nachdem, welcher Befehl in Sshae gewinnt. Mei-Lin und ALEPH hören zu.
+
+## Schauplatz und Aufstellung
+
+Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung, wenig Sichtlinien, Regen. Shasvastii beginnen im Dschungel, PanOceania am Weg. Der tote Briefkasten steht in der Lichtung. Der Träger des Namens erscheint in Runde 2.
+
+![Karte Mission 4](svg/mission4-samen.svg)
+
+## Ziele und Zielpunkte
+
+**Primärziel, je 3 Punkte:** Toten Briefkasten mit Spezialist öffnen oder sichern, Zielzahl 11, gesenkt durch Informationen aus Mission 2. Den Träger des Namens als Designated Target erreichen und befragen oder schützen, nicht töten.
+
+**Sekundärziele, je 2 Punkte:** Spur sichern, bevor sie gelöscht wird. Samenbehälter der Shasvastii unbeschädigt lassen oder in Sicherheit bringen — auch PanOceania kann diesen Punkt bekommen, wenn sie ihn schützt statt stiehlt.
+
+**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Mara sendet kein Zeichen an die Shasvastii — oder sendet es und trägt den Rufverlust. Shasvastii: Ithils Frage zu Ende stellen lassen. Alternativ: Niemand schießt zuerst.
+
+## Ablauf
+
+Drei Runden. Runde 1: Beobachten, Spuren, Regen. Runde 2: Träger erscheint, Auto-Player handelt. Runde 3: Wer den Namen hat, muss gehen oder bleiben und zahlen.
+
+## Auto-Player: Mei-Lin Zhao und ALEPH
+
+- **Ende Runde 1:** Mei-Lin bietet an, den Träger zu warnen. Preis hängt von eurem Ruf aus Mission 2 ab.
+- **Ende Runde 2:** ALEPH löscht eine Spur. Wer Zeugen oder Papier hat — Denis' Notizbuch — behält die Information.
+- **Verrat:** Wer den Träger benutzt wie Wegwerfware, verliert Ruf bei allen Fraktionen. Auch bei der eigenen.
+
+## Spezialisten und Zivilisten
+
+Beobachter an Spur und Briefkasten, Hacker gegen die Löschung, Arzt, wenn der Träger verletzt ist. Der Träger ist Zivilist mit Familie, Angst und einem Preis, den er nicht gewählt hat.
+
+## Ausgangsstufen
+
+- **Vorschrift:** Name bei Ibarra oder bei der EI, Zeugen gleichgültig, Sshae gehorcht und zählt nachts Namen.
+- **Preis:** Name kopiert, Träger lebt, beide Teams wissen, dass sie verkauft werden.
+- **Samen:** Sshae löscht den Namen aus den Listen und rettet ihn im Gedächtnis. Ithil hat ihre Antwort.
+- **Asche:** Briefkasten brennt, Träger stirbt, Samenbehälter verloren. Zukunft wird kleiner.
+
+**Wirkung auf Roman und Folgeband:** Wer den Namen kennt, kann in Mission 5 die Auktion stoppen. Wer den Samenbehälter geschützt hat, bekommt in Band 2 einen Weg, der sonst geschlossen ist. Wer ihn gestohlen hat, bekommt einen Feind mit Gedächtnis.
+
+---
+
+# Mission 5 — Was rettet und tötet
+
+*Akt 5 des Romans. Die Silk-Anlage. Kein sauberer Weg.*
+
+## Zweite Sicht
+
+Sshae hatte den Namen ihrer Zelle in einer Verkaufsliste gesehen. Wer ihn kaufte, kaufte ihre Toten gleich mit. Im Regen vor der Anlage stand sie und wusste: Die Menschen drinnen raffinierten Heilung und verkauften Verrat aus demselben Tank. Ihr Volk tat dasselbe mit anderen Worten.
+
+## Briefing
+
+Die Anlage raffiniert Silk für die Klinik ohne Namen — für Noa, für Tomas — und verkauft Behandlungsdaten, Cube-Fragmente und Namen an jeden, der zahlt. Heute Nacht läuft eine Auktion. Rettet die Charge. Stoppt den Datenkern. Zerstört, was tötet, ohne zu zerstören, was rettet. Haddad kann von innen öffnen. Claire kann ein Fenster öffnen. Fenster haben zwei Seiten.
+
+Beide Teams, ein Auto-Player-Paar, keine Vorschrift, die euch rettet.
+
+## Schauplatz und Aufstellung
+
+Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dschungel. PanOceania am Tor oder Nebeneingang, Shasvastii am Dschungelausgang. Silk-Charge in der Kühlung, Datenkern im Auktionsraum.
+
+![Karte Mission 5](svg/mission5-silk-anlage.svg)
+
+## Ziele und Zielpunkte
+
+**Primärziel, je 3 Punkte:** Silk-Charge per CASEVAC in Sicherheit bringen, Zielzahl 12, gesenkt durch Haddads Hilfe, Informationen und zusätzliche Figuren. Datenkern mit Spezialist stoppen oder Auktion löschen, Zielzahl 13, gesenkt durch Ledger, Namen und Zeugen.
+
+**Sekundärziele, je 2 Punkte:** Auktionsliste besorgen. Kühlung stabil halten, Resilience: Am Ende jeder Runde zählt, ob die Kühlung funktioniert; bricht sie, verliert die Charge Wert und Zeit.
+
+**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Tomas entscheidet selbst, ob er die Charge annimmt. Shasvastii: Namen der Zelle aus der Verkaufsliste löschen und im Gedächtnis behalten. Alternativ: Haddad überlebt und sagt die Wahrheit.
+
+## Ablauf
+
+Drei Runden bis Mitternacht. Runde 1: Hineinkommen — Hacken, Kundin, Zeichen an die Shasvastii, Haddad von innen, Claires Papier. Jede Wahl verändert Alarm, Ruf und Schuld. Runde 2: Auktion läuft, Auto-Player handeln, Kühlung zählt. Runde 3: Charge raus, Datenkern aus, oder Anlage brennt nach Vorschrift.
+
+## Auto-Player: Claire Vasseur und Dr. Haddad
+
+- **Ende Runde 1:** Haddad öffnet, was er mitgebaut hat, wenn seine Schuld aus Mission 2 offen ist. Sonst verlangt er einen Namen als Preis.
+- **Ende Runde 2:** Claire öffnet ein Fenster. Wer ihr in Mission 3 die Wahrheit gesagt hat, bekommt den Ausgang. Wer gelogen hat, bekommt die falsche Seite.
+- **Verrat:** Wer Haddad opfert, rettet vielleicht die Charge und verliert den Arzt für Band 2. Wer Claire opfert, gewinnt O-12 als Feind.
+
+## Spezialisten und Zivilisten
+
+Hacker am Datenkern, Ingenieur an Kühlung und Energie, Arzt an der Charge. Klinikpersonal sind Zivilisten. Noa und Tomas sind nicht auf dem Tisch; ihre Charge ist es. Behandelt sie so.
+
+## Ausgangsstufen
+
+- **Vorschrift:** Anlage beschlagnahmt, Auktion vertagt, Charge in einem System, das Preise kennt. Ibarra sagt: nach Vorschrift. Mara hört: zu spät.
+- **Preis:** Charge gerettet, Daten gelöscht, Haddad oder Claire trägt den Preis. Tomas entscheidet selbst. Noa bekommt Zeit.
+- **Samen:** Beide Teams stoppen die Auktion zusammen, Namen bleiben im Gedächtnis statt in Listen. Band 2 beginnt mit einer Schuld zwischen Feinden, die keine mehr ganz sind.
+- **Asche:** Anlage brennt, Charge verloren, Daten verkauft. Wer überlebt, schreibt die Gedenkliste und weiß, warum.
+
+**Wirkung auf Roman und Folgeband:** Diese Mission entscheidet, welche Profile, Figuren und Wege in Band 2 existieren: Haddad als Arzt oder Grab, Claire als Tür oder Mauer, Mei-Lin als Händlerin oder Warnung, Sshaes Zelle als Feind, Spiegel oder Samen. Kampagnenausgang verändert die Welt. Das war immer der Punkt.
+
+---
+
+# Anhang: Marker und Zustandsblatt
+
+Druckt die Marker aus oder ersetzt sie durch eure Token. Das Zustandsblatt führt ihr über alle fünf Missionen.
+
+![Marker](svg/marker.svg)
+
+![Zustandsblatt](svg/zustandsblatt.svg)
+
+## Wertung über die Kampagne
+
+Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Punkte** (je Mission 1 Classified-Punkt pro Seite, Kampagnen-Maximum **55 Punkte** statt 50). Aber lest auch das Zustandsblatt laut vor: Alarm, Ruf, Schulden, Beziehungen, Belastung, Gedenkliste. Wer die meisten Punkte und die längste Gedenkliste hat, hat nicht gewonnen. Er hat nur gezählt.
+
+- **44–55 Punkte und Gedenkliste kurz:** Preis oder Samen. Die Welt ist verändert, die Menschen noch da.
+- **28–43 Punkte:** Vorschrift oder Preis. Etwas wurde gerettet, etwas verkauft.
+- **Unter 28 Punkte oder Gedenkliste lang:** Asche droht. Spielt Band 2 mit den Folgen, nicht mit neuen Figuren ohne Namen.
+
+## Schlusswort
+
+Schön ist Porto Azul im Regen, die Kräne wie schlafende Tiere, Tee in kalten Händen, ein Kind, das schläft, eine junge Shasvastii, die Regen sammelt. Aber jede Schönheit hier hat einen Preis, und jemand führt Buch darüber.
+
+Führt euer Buch ehrlicher.
+
+*— unclesrouge*
+
+*Gratis Fan-Artikel. Nicht von Corvus Belli. Keine offiziellen Logos, Artworks, Profile oder Regeltexte. Eigener Text, eigene Figuren, eigene Grafiken.*
