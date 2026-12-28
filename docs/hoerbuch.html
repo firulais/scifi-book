@@ -43,8 +43,8 @@ img{cursor:zoom-in}
 #lightbox.offen{display:flex}
 #lightbox img{max-width:100%;max-height:82vh;width:auto;height:auto;object-fit:contain;cursor:zoom-out;border-radius:8px}
 #lightbox figcaption{color:#eee;max-width:90vw;text-align:center;margin-top:10px;font-size:14px}
-#lightbox .lb-knopf{position:absolute;top:14px;background:rgba(255,255,255,.12);color:#fff;border:none;border-radius:50%;width:46px;height:46px;font-size:24px;cursor:pointer}
-#lb-zu{right:14px}#lb-zurueck{left:14px;top:50%}#lb-weiter{right:14px;top:50%}
+#lightbox .lb-knopf{position:absolute;top:14px;z-index:2;background:rgba(255,255,255,.12);color:#fff;border:none;border-radius:50%;width:46px;height:46px;font-size:24px;cursor:pointer}
+#lightbox #lb-zu{right:14px;top:14px;z-index:3}#lightbox #lb-zurueck{left:14px;top:50%;transform:translateY(-50%)}#lightbox #lb-weiter{right:14px;top:50%;transform:translateY(-50%)}
 .ansicht-wechsel{display:flex;gap:.5rem;margin:.6rem 0}.ansicht-wechsel button{padding:.4rem .8rem;border:1px solid var(--akzent);border-radius:.5rem;background:none;color:var(--akzent);font-weight:700;cursor:pointer}.ansicht-wechsel button.aktiv{background:var(--akzent);color:#fff}.figur-zeile{display:block;width:100%;text-align:left;padding:.7rem .9rem;margin:.4rem 0;border:1px solid var(--linie,#444);border-radius:.5rem;background:none;color:inherit;cursor:pointer;font-size:1rem}
 </style>
 </head>
@@ -316,10 +316,10 @@ if(zustand.zeit) audio.currentTime = zustand.zeit;
 // Lightbox: Bild antippen zeigt es bildschirmfüllend, wie heute üblich.
 (function(){
   const box=document.createElement('div');box.id='lightbox';
-  box.innerHTML='<button class="lb-knopf" id="lb-zu" aria-label="Schließen">\u00d7</button>'
-    +'<button class="lb-knopf" id="lb-zurueck" aria-label="Vorheriges Bild">\u2039</button>'
+  box.innerHTML='<button type="button" class="lb-knopf" id="lb-zu" aria-label="Schließen">\u00d7</button>'
+    +'<button type="button" class="lb-knopf" id="lb-zurueck" aria-label="Vorheriges Bild">\u2039</button>'
     +'<figure><img alt=""><figcaption></figcaption></figure>'
-    +'<button class="lb-knopf" id="lb-weiter" aria-label="Nächstes Bild">\u203a</button>';
+    +'<button type="button" class="lb-knopf" id="lb-weiter" aria-label="Nächstes Bild">\u203a</button>';
   document.body.appendChild(box);
   const gross=box.querySelector('img'), text=box.querySelector('figcaption');
   let bilder=[], index=0;
@@ -338,13 +338,14 @@ if(zustand.zeit) audio.currentTime = zustand.zeit;
   }
   function schliessen(){box.classList.remove('offen');document.body.style.overflow='';}
   document.addEventListener('click',e=>{
+    if(e.target.closest('#lightbox .lb-knopf'))return;
     const bild=e.target.closest('img');
     if(bild&&!bild.closest('#lightbox')&&!bild.closest('.chip')){oeffnen(bild);return;}
     if(e.target===box||e.target===gross)schliessen();
   });
-  box.querySelector('#lb-zu').addEventListener('click',schliessen);
-  box.querySelector('#lb-zurueck').addEventListener('click',()=>{index=(index-1+bilder.length)%bilder.length;zeigen();});
-  box.querySelector('#lb-weiter').addEventListener('click',()=>{index=(index+1)%bilder.length;zeigen();});
+  box.querySelector('#lb-zu').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();schliessen();});
+  box.querySelector('#lb-zurueck').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();index=(index-1+bilder.length)%bilder.length;zeigen();});
+  box.querySelector('#lb-weiter').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();index=(index+1)%bilder.length;zeigen();});
   document.addEventListener('keydown',e=>{
     if(!box.classList.contains('offen'))return;
     if(e.key==='Escape')schliessen();
@@ -354,6 +355,7 @@ if(zustand.zeit) audio.currentTime = zustand.zeit;
   let startX=null;
   box.addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true});
   box.addEventListener('touchend',e=>{
+    if(e.target.closest('.lb-knopf')){startX=null;return;}
     if(startX===null||bilder.length<2)return;
     const dx=e.changedTouches[0].clientX-startX;
     if(Math.abs(dx)>50)(dx<0?box.querySelector('#lb-weiter'):box.querySelector('#lb-zurueck')).click();

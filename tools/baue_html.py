@@ -174,8 +174,8 @@ img{cursor:zoom-in}
 #lightbox.offen{display:flex}
 #lightbox img{max-width:100%;max-height:82vh;width:auto;height:auto;object-fit:contain;cursor:zoom-out;border-radius:8px}
 #lightbox figcaption{color:#eee;max-width:90vw;text-align:center;margin-top:10px;font-size:14px}
-#lightbox .lb-knopf{position:absolute;top:14px;background:rgba(255,255,255,.12);color:#fff;border:none;border-radius:50%;width:46px;height:46px;font-size:24px;cursor:pointer}
-#lb-zu{right:14px}#lb-zurueck{left:14px;top:50%}#lb-weiter{right:14px;top:50%}
+#lightbox .lb-knopf{position:absolute;top:14px;z-index:2;background:rgba(255,255,255,.12);color:#fff;border:none;border-radius:50%;width:46px;height:46px;font-size:24px;cursor:pointer}
+#lightbox #lb-zu{right:14px;top:14px;z-index:3}#lightbox #lb-zurueck{left:14px;top:50%;transform:translateY(-50%)}#lightbox #lb-weiter{right:14px;top:50%;transform:translateY(-50%)}
 
 /* Gelesen-Marker */
 .gelesen-knopf{float:right;margin-left:.6rem;font-size:.8rem;padding:.15rem .5rem;text-transform:none;letter-spacing:0}
@@ -222,10 +222,10 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
 // Lightbox: Bild antippen zeigt es bildschirmfüllend, wie heute üblich.
 (function(){
   const box=document.createElement('div');box.id='lightbox';
-  box.innerHTML='<button class="lb-knopf" id="lb-zu" aria-label="Schließen">×</button>'
-    +'<button class="lb-knopf" id="lb-zurueck" aria-label="Vorheriges Bild">‹</button>'
+  box.innerHTML='<button type="button" class="lb-knopf" id="lb-zu" aria-label="Schließen">×</button>'
+    +'<button type="button" class="lb-knopf" id="lb-zurueck" aria-label="Vorheriges Bild">‹</button>'
     +'<figure><img alt=""><figcaption></figcaption></figure>'
-    +'<button class="lb-knopf" id="lb-weiter" aria-label="Nächstes Bild">›</button>';
+    +'<button type="button" class="lb-knopf" id="lb-weiter" aria-label="Nächstes Bild">›</button>';
   document.body.appendChild(box);
   const gross=box.querySelector('img'), text=box.querySelector('figcaption');
   let bilder=[], index=0;
@@ -244,13 +244,14 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   }
   function schliessen(){box.classList.remove('offen');document.body.style.overflow='';}
   document.addEventListener('click',e=>{
+    if(e.target.closest('#lightbox .lb-knopf'))return;
     const bild=e.target.closest('img');
     if(bild&&!bild.closest('#lightbox')&&!bild.closest('.chip')){oeffnen(bild);return;}
     if(e.target===box||e.target===gross)schliessen();
   });
-  box.querySelector('#lb-zu').addEventListener('click',schliessen);
-  box.querySelector('#lb-zurueck').addEventListener('click',()=>{index=(index-1+bilder.length)%bilder.length;zeigen();});
-  box.querySelector('#lb-weiter').addEventListener('click',()=>{index=(index+1)%bilder.length;zeigen();});
+  box.querySelector('#lb-zu').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();schliessen();});
+  box.querySelector('#lb-zurueck').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();index=(index-1+bilder.length)%bilder.length;zeigen();});
+  box.querySelector('#lb-weiter').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();index=(index+1)%bilder.length;zeigen();});
   document.addEventListener('keydown',e=>{
     if(!box.classList.contains('offen'))return;
     if(e.key==='Escape')schliessen();
@@ -260,6 +261,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   let startX=null;
   box.addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true});
   box.addEventListener('touchend',e=>{
+    if(e.target.closest('.lb-knopf')){startX=null;return;}
     if(startX===null||bilder.length<2)return;
     const dx=e.changedTouches[0].clientX-startX;
     if(Math.abs(dx)>50)(dx<0?box.querySelector('#lb-weiter'):box.querySelector('#lb-zurueck')).click();
@@ -515,6 +517,17 @@ def haupttrack(band):
         n = entscheidungen[n][0]
     return set(pfad)
 
+def akt_titel(nr, roh):
+    """Einheitlich 'Akt N: Titel', ohne Band-Angabe, Doppelpunkt statt Gedankenstrich."""
+    roh = roh.lstrip("# ").strip()
+    m = re.search(rf"Akt {nr}\s*[:\u2014-]\s*(.+)$", roh)
+    if m:
+        titel = m.group(1).strip()
+    else:
+        m = re.match(r"Band \d+:\s*(.+?)\s*\u2014\s*Akt \d+$", roh)
+        titel = m.group(1).strip() if m else roh
+    return f"Akt {nr}: {titel}"
+
 def abschnitt_titel(n, haupt):
     marke = ' <span style="color:var(--text);text-transform:none">Haupttrack</span>' if n in haupt else ""
     return f"Abschnitt {n}{marke}"
@@ -538,7 +551,7 @@ def baue_roman(caps):
     akte = []
     for nr in range(1, 6):
         text = (ROOT / f"band1/manuskript/akt{nr}.md").read_text(encoding="utf-8")
-        titel = text.splitlines()[0].lstrip("# ").strip()
+        titel = akt_titel(nr, text.splitlines()[0])
         teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
         abschnitte = []
         akt_figuren = []
@@ -594,7 +607,7 @@ def baue_missionen(caps):
     rest = "# Mission 1" + rest
     teile = re.split(r"^# Mission (\d+) — (.+)$", rest, flags=re.M)
     zuordnung = [("Mission Objectives", ["Ziele und Zielpunkte"]),
-                 ("Forces and Deployment", ["Schauplatz und Aufstellung", "Teams und Figuren"]),
+                 ("Forces and Deployment", ["Schauplatz und Aufstellung", "Karte beschreiben und nachbauen", "Teams und Figuren"]),
                  ("Scenario Special Rules", ["Ablauf", "Spezialisten und Zivilisten"]),
                  ("End of the Mission", ["Ausgangsstufen"])]
     bloecke = []
@@ -612,7 +625,7 @@ def baue_missionen(caps):
         for teil in re.split(r"^## ", body, flags=re.M)[1:]:
             t, _, b = teil.partition("\n")
             abschnitte[t.strip()] = b
-        innen = ""
+        innen = figure(f"assets/img/mission-band1-{nr}.webp", f"Stimmungsbild Mission {nr} — {titel}: beide Teams am Schauplatz.")
         briefing = ""
         for name in ["Zweite Sicht", "Briefing"]:
             if name in abschnitte:
