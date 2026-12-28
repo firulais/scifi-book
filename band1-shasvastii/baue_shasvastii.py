@@ -38,6 +38,10 @@ from pathlib import Path
 
 from PIL import Image
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
+from lesezeit import lesezeiten, lesezeit_text
+
 ROOT = Path(__file__).resolve().parent.parent
 HIER = ROOT / "band1-shasvastii"
 DOCS = ROOT / "pages-upload" / "docs"
@@ -114,14 +118,23 @@ def md_html(text):
 
 
 # ---------------------------------------------------------------- Manuskript
+def akt_titel(nr, roh):
+    """Einheitlich 'Akt N: Titel', ohne Band-Angabe, Doppelpunkt statt Gedankenstrich."""
+    roh = roh.lstrip("# ").strip()
+    m = re.search(rf"Akt {nr}\s*[:\u2014-]\s*(.+)$", roh)
+    if m:
+        titel = m.group(1).strip()
+    else:
+        m = re.match(r"Band \d+:\s*(.+?)\s*\u2014\s*Akt \d+$", roh)
+        titel = m.group(1).strip() if m else roh
+    return f"Akt {nr}: {titel}"
+
 def lese_manuskript():
     """{akt: (akt_titel, {abschnitt: body})} plus Entscheidungen je Abschnitt."""
     akte, entscheidungen = {}, {}
     for akt in range(1, 6):
         text = (HIER / "manuskript" / f"akt{akt}.md").read_text(encoding="utf-8")
-        titel = text.splitlines()[0].lstrip("# ").strip()
-        m = re.search(rf"Akt {akt}[:—]\s*(.+)$", titel)
-        akt_titel = f"Akt {akt}: {m.group(1).strip()}" if m else titel
+        titel_akt = akt_titel(akt, text.splitlines()[0])
         teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
         abschnitte = {}
         for i in range(1, len(teile), 2):
@@ -133,7 +146,7 @@ def lese_manuskript():
                 if mm:
                     ziele.append((int(mm.group(4) or mm.group(2)), mm.group(3) or "Weiter"))
             entscheidungen[n] = ziele
-        akte[akt] = (akt_titel, abschnitte)
+        akte[akt] = (titel_akt, abschnitte)
     return akte, entscheidungen
 
 
@@ -354,7 +367,8 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
                 + md_html("\n".join(rest)) + wahl + wirkung
             teile.append(details(f"Abschnitt {n}{marke}", inhalt, id_=f"abschnitt-{n}"))
         akt_html.append(details(
-            esc(akt_titel),
+            esc(akt_titel) + ' <span style="color:var(--text);text-transform:none;font-weight:400">· '
+            + esc(lesezeit_text(lesezeiten(HIER / 'manuskript')[akt])) + '</span>',
             spotify_embed(akt, ids[akt - 1])
             + chips_feld(figuren, f"Figuren zu diesem Akt ({len(figuren)})")
             + "".join(teile) + pseudo_mission(akt),
@@ -395,7 +409,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
                      ("missionen.html", "1 Missionen"), ("roman2.html", "2 Roman"),
                      ("missionen2.html", "2 Missionen"), ("roman3.html", "3 Roman"),
                      ("missionen3.html", "3 Missionen"), ("charaktere.html", "Charaktere"),
-                     ("hoerbuch.html", "Hörbuch")])
+                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "Hörbuch")])
     seite = f"""<!DOCTYPE html>
 <html lang="de" data-theme="dark">
 <head>
@@ -582,6 +596,7 @@ def baue_pdf(akte, haupt, caps, fehlend):
     for akt in range(1, 6):
         akt_titel, abschnitte = akte[akt]
         fl.append(heading(akt_titel.upper(), 19, before=16))
+        fl.append(Paragraph(lesezeit_text(lesezeiten(HIER / 'manuskript')[akt]) + '.', body))
         for n in sorted(abschnitte):
             marke = " · HAUPTTRACK" if n in haupt else ""
             fl.append(heading(f"{n}{marke}", 20 if not marke else 16, before=12, after=4))

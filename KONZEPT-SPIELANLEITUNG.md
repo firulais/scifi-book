@@ -27,3 +27,8 @@ Allgemeine Spielanleitung für alle Bände, verbindlich für Folgebände. Sie st
 
 ## Haupttrack im Roman markieren (Rinaldo 2026-12-28)
 Die 100 Default-Abschnitte je Band (Default-Pfad, erste Entscheidung, wie im Hörbuch) werden in der Roman-HTML an der Abschnitts-Überschrift farbig mit „Haupttrack" markiert, wie im Hörbuch-Spieler. Ableitung aus den Manuskripten im Bau-Programm (`haupttrack()` in `tools/baue_html.py`), nicht von Hand gepflegt.
+
+## Missions-Stimmungsbilder und Karten (Rinaldo 2026-12-28)
+- Je Mission ein Stimmungsbild Hochformat wie im Roman, Figuren beider Teams, Schauplatz der Mission, kein Text/Logo.
+- Je Mission Karte beschreiben und wie gewohnt als SVG erstellen: Spielfeld, Aufstellungszonen, Ziele, Auto-Player, Zivilisten, Gelände. Beschreibung im Missionsbuch/HTML neben der Karte, damit Spieler sie mit eigenem Gelände nachbauen können.
+- Gilt für Band 1-3 und Folgebände, beide Tracks teilen dieselbe Mission/Karte.

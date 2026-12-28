@@ -1,4 +1,4 @@
-# Band 1: Der warme Container — Shasvastii-Track, Akt 1: Die, die schon da waren
+# Akt 1: Die, die schon da waren
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -89,6 +89,8 @@ Ithil fuhr zusammen. „Da ist jemand wach.“
 „Da ist jemand, der hofft“, sagte Sshae. „Das ist gefährlicher. Hoffnung macht Geräusche.“
 
 Sie meldete nichts. Noch nicht. Der Bericht konnte warten, bis sie wusste, ob sie eine Fracht sicherte oder ein Leben verriet.
+
+Sshae kannte keinen Frieden, an den sie sich hätte erinnern können. Der Krieg des EI war kein Ereignis, er war die Luft: Paradiso als Einsatzraum, menschliche Fronten als Wetter, Tarnung als Alltag. Ithil fragte nie, wie es vorher gewesen sei. Es gab kein Vorher, nur Samen, die überleben mussten.
 
 **[Weiter → 7]**
 

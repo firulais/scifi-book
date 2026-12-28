@@ -192,3 +192,12 @@ Je Akt/Mission mindestens ein Satz, in dem die Verstärkung als namenlose Gruppe
 
 ## Spielanleitung
 Allgemeine Spielanleitung „So wird eine Mission gespielt“ (7 Schritte) in `KONZEPT-SPIELANLEITUNG.md`, am Anfang jedes Missionsbuchs und als Feld „So wird gespielt“ auf jeder Missionsseite (Rinaldo 2026-12-28).
+
+## Hierarchie-Namen verlinken (Rinaldo 2026-12-28)
+Namen in Hierarchie-Abschnitten sind Links zum jeweiligen Charakter-Profil, in Charaktere-HTML und überall wo Figurenkarte gezeigt wird. Eigener Name fett ohne Link, unbekannte Namen ohne Profil bleiben Text.
+
+## Zeitlinie-Integration (Rinaldo 2026-12-28)
+Keine eigene Zeitlinie. Kanonische Human-Sphere-Zeitlinie ist Rückgrat, unsere Figuren/Bände kreuzen sie. Öffentliche Zeitlinie-Seite nur Reihenfolge ohne Jahre, keine Kanon-Figuren. Zeitlinie-Abschnitt in jedem Charakter-Sheet. In Romanen Erinnerungs-Absätze an passenden Stellen, wo Charaktere sich an Kanon-Ereignisse erinnern. Gilt für alle Folgebände von Anfang an.
+
+## Geschätzte Lesezeit Haupttrack je Akt (Rinaldo 2026-12-28)
+Je Akt geschätzte Lesezeit des Haupttracks anzeigen, aus Wortzahl der 20 Haupttrack-Abschnitte, ca. 180-200 Worte/Minute, als Schätzung gekennzeichnet. In Roman-HTML am Akt, im Hörbuch, im PDF am Aktanfang. Gilt Folgebände.
