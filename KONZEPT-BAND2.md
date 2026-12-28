@@ -251,3 +251,128 @@ Für den Roman heißt das:
   Figuren und Auswirkungen je Abschnitt.
 - SF-B2-07 Hörbuch Phase 1 Haupttrack lokal bei Rinaldo,
   Ambient-Loops Shinju, Spotify-Playlists je Akt.
+
+## Figuren mit Namen, Werdegang, Hierarchie, Freizeit (SF-B2-01)
+
+### JSA / Shindenbutai
+- **Kommandantin Akari Tanabe**, 47, Shindenbutai. Werdegang: Im
+  Uprising junge Offizierin, hielt eine Stellung, die sie hätte
+  aufgeben müssen, und wurde dafür befördert statt bestraft; ihr
+  Kollege, der den Rückzug befahl, lebt und grüßt sie nicht mehr.
+  Gutes: Sie ließ Verwundete beider Seiten bergen. Schlechtes: Sie
+  unterschrieb eine Liste, auf der ein Name fehlte. Hierarchie:
+  über ihr Kaiserhof und JSA-Generalstab, unter ihr Senku, Raiden,
+  Nokizaru. Freizeit: Kalligrafie mit echtem Pinsel, allein,
+  fehlerhafte Zeichen verbrennt sie.
+- **Senku-Sergeant Daichi Mori**, 38, Familienvater. Werdegang:
+  Keisotsu im Uprising, wurde Sergeant, weil er blieb, als sein
+  Zugführer fiel; der Kollege mit besseren Noten ging in die
+  Verwaltung. Gutes: Er teilt Rationen. Schlechtes: Er meldete
+  einen Freund als Deserteur. Hierarchie: über ihm Tanabe, unter
+  ihm sein Senku-Trupp. Freizeit: Gemüsebeet hinter der Kaserne,
+  mit seinen Kindern per Video.
+- **Raiden-Veteranin Yuna Kisaragi**, 41. Werdegang: Raiden
+  Seibutai, überlebte, weil sie einmal nicht in den Banzai lief;
+  ihre Kameradin lief und ist ein Name auf einer Tafel. Gutes:
+  Sie trägt Verwundete. Schlechtes: Sie trinkt und lügt darüber.
+  Hierarchie: über ihr Tanabe, unter ihr junge Raiden, die sie
+  fürchtet und bewundert. Freizeit: Motorrad in der Wüste, allein,
+  ohne Helm, gegen jede Vorschrift.
+- **Jizamurai-Reservist Shohei Iwata**, 52, Bauer auf Shinju.
+  Werdegang: Reservist, weil sein Land auf Shinju liegt und er es
+  nicht verkaufen wollte; sein Bruder verkaufte und lebt gut.
+  Gutes: Er versorgt Siedler mit Wasser. Schlechtes: Er schoss
+  einmal auf einen Dieb, der nur durstig war. Hierarchie: über ihm
+  Mori, unter ihm seine Familie und sein Feld. Freizeit: Go gegen
+  den Nachbarn, immer dieselbe Eröffnung, immer derselbe Streit.
+- **Nokizaru-Aufklärerin Rin Hoshino**, 21. Werdegang: Beste ihres
+  Jahrgangs, wurde genommen, weil sie Karten auswendig kann; ihre
+  Freundin mit gleichem Ergebnis blieb zurück und schreibt nicht
+  mehr. Gutes: Sie meldet ehrlich. Schlechtes: Sie will Helden
+  sehen und übersieht Menschen. Hierarchie: über ihr Tanabe und
+  Yuna, unter ihr niemand, noch. Freizeit: Maya-Idolmusik,
+  heimlich, tanzt im Zelt, wenn keiner sieht.
+- **Hatamoto-Gardist Kenjiro Sato**, 35, Kaiserwache. Werdegang:
+  Ausgewählt, weil er schweigen kann; sein Bruder redete einmal
+  zu viel und dient jetzt weit weg. Gutes: Er vergisst kein
+  Gesicht. Schlechtes: Er meldete einen Scherz als Verrat.
+  Hierarchie: über ihm Kaiserhof, unter ihm die Wache. Freizeit:
+  Teezeremonie, exakt, für Gäste, die er sich aussucht.
+- **Kempeitai-Beobachterin Reiko Amamiya**, 39. Werdegang: Wurde
+  Beobachterin, weil sie Verrat riecht, auch wo keiner ist; ihre
+  Kollegin mit Skrupeln wurde versetzt. Gutes: Sie fand einen
+  echten Spion. Schlechtes: Sie erfand einen zweiten. Hierarchie:
+  über ihr Kempeitai-Zentrale, neben ihr Tanabe, unter ihr
+  Informanten ohne Namen. Freizeit: Opernaufnahmen, allein,
+  Partituren mit Bleistift.
+- **Tokusetsu-Ärztin Dr. Hana Fujiwara**, 44. Werdegang: Ärztin
+  ohne Silk-Überfluss, wurde Leiterin, weil sie Triage ehrlich
+  ausspricht; ihr Kollege versprach Wunder und wurde versetzt.
+  Gutes: Sie behandelt Siedler. Schlechtes: Sie entschied einmal
+  nach Dienstgrad statt nach Wunde. Hierarchie: über ihr Tanabe,
+  unter ihr Sanitäter. Freizeit: Garten auf dem Lazarettdach,
+  Kräuter statt Blumen.
+
+### PanOceania / Kestrel
+- **Oberstin Vivian Cross**, 50, Kestrel Colonial Force, Maras
+  neue Vorgesetzte. Werdegang: Kolonialoffizierin, wurde Oberstin,
+  weil sie Krisen ohne Schlagzeilen beendet; ihr Kollege mit
+  Schlagzeilen wurde General und Problem. Gutes: Sie hält Wort.
+  Schlechtes: Sie benutzt Menschen als Werkzeug und nennt es
+  Vertrauen. Hierarchie: über ihr Kestrel-Kommando, unter ihr
+  Mara, Denis, Lina. Freizeit: Segeln, allein, Wetter egal.
+- **Scarecrow-Aufklärer Noah Bennett**, 29, Kestrel. Werdegang:
+  Aufklärer, weil er unsichtbar sein kann; sein Partner konnte es
+  nicht und ist ein Name. Gutes: Er bringt alle zurück.
+  Schlechtes: Er liest fremde Nachrichten. Hierarchie: über ihm
+  Cross, neben ihm Lina. Freizeit: Kochen für den Trupp, immer
+  zu scharf, immer Absicht.
+
+### Bestehende Figuren, Fortschreibung
+- Mara, Denis, Lina, Ibarra, Claire, Mei-Lin, A-12 bekommen einen
+  Abschnitt „Roman: Paper Flag:“, Hierarchie und Freizeit werden
+  fortgeschrieben. Tomas, June, Aisha, Yara/Noa, Selin, Petra
+  bleiben Fern-Faden mit Briefen, Anrufen und Rechnungen.
+
+## Akte im Detail (SF-B2-01)
+
+1. **Die Flagge aus Papier**: Befehl in Porto Azul, Abschied,
+   Flug, Ankunft Shinju, Cross, Tanabe, gemeinsamer Konvoi,
+   Hinterhalt, zwei Tote mit Namen, Mara spricht beide aus,
+   Reiko notiert es als Schwäche, Rin als Stärke.
+2. **Gäste des Kaisers**: Zeremonie, Gästeliste als Waffe,
+   Yu-Jing-Angebot über Mei-Lin, Denis findet die Rechnung,
+   Lina und Rin, Kenjiro sieht alles, Claire warnt zu spät.
+3. **Die alten Narben**: Veteranenlager, Yunas Geschichte,
+   Reikos erfundener Verräter, Shoheis Feld und Wasser,
+   Tomas' Dosis, Hana gegen Haddads Schatten, Mara muss wählen,
+   wem sie glaubt.
+4. **Sandtrap**: Drei Pläne, eine Falle, zweite Sicht trägt,
+   Konvoi und Zeremonie und Menschen, nicht alles, Daichi und
+   sein Beet, Noah bringt nicht alle zurück.
+5. **Was ein Name kostet**: Namensliste der Anerkennung, wer drauf
+   steht und wer nicht, Ausgangsstufen, Gedenkliste mit
+   japanischen und pan-ozeanischen Namen, Tee in der Wüste,
+   Brücke Band 3: Reikos Akte über Mara geht nach oben.
+
+## Missionen im Detail (SF-B2-01)
+
+1. **Konvoi**: Gemeinsame Aufstellung PanO/JSA, Siedler als
+   Zivilisten, Yu Jing als Auto-Player, Zielpunkte für gerettete
+   Namen und Wagen.
+2. **Die Zeremonie**: Gästeliste als Classified, Kenjiro als
+   Spezialist, Störung oder Sicherung, Ruf zählt doppelt.
+3. **Veteranenlager**: Reiko als Auto-Player im eigenen Team,
+   Verrat-Mechanik, Beweise sammeln oder Namen schützen.
+4. **Sandtrap**: Drei Auto-Player-Pläne, Falle klappt in Runde 2,
+   Ausgang entscheidet Akt 5.
+5. **Die Namensliste**: Zielpunkte für Namen auf der Liste,
+   Classified über den fehlenden Namen, Gedenkliste als
+   Kampagnenwertung.
+
+## Nächster Schritt
+
+Konzept ist ausgearbeitet. Gesamtfreigabe einholen: Danach
+selbständig abarbeiten bis fertiger Roman mit Missionsbuch,
+Charakterbuch-Erweiterung, Bildern, HTML und Hörbuch-Phase 1,
+wie bei Band 1.
