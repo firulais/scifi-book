@@ -26,6 +26,7 @@ import shutil
 import subprocess
 import sys
 import wave
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -584,7 +585,7 @@ PROBEN = [
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("befehl", choices=[
-        "check", "probe", "phase1", "phase2", "alles", "assemble", "player"])
+        "check", "probe", "phase1", "phase2", "alles", "assemble", "player", "ambient"])
     parser.add_argument("--engine", default=einstellung("engine", "edge"))
     parser.add_argument("--stimme", default=einstellung("stimme", "de-DE-KatjaNeural"))
     parser.add_argument("--tempo", type=int, default=einstellung("tempo", 0))
@@ -608,6 +609,11 @@ def main():
         print(f"Engine/Stimme aus einstellungen.json: "
               f"{args.engine} / {args.stimme}, Tempo {args.tempo:+d}%")
         print("ffmpeg:", shutil.which("ffmpeg") or "FEHLT")
+        return
+
+    if args.befehl == "ambient":
+        import erzeuge_ambient
+        erzeuge_ambient.main()
         return
 
     if args.befehl == "player":
