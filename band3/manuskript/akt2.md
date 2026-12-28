@@ -1,4 +1,4 @@
-# Band 3: Two Lieutenants — Akt 2: Mario
+# Akt 2: Mario
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -69,6 +69,7 @@ Mara las. Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz. Ra
 
 „Tobias sagt viel, wenn der Tag lang ist und die Kapelle nah.“ Lucia nahm Mara den leeren Becher weg und füllte ihn neu, ohne zu fragen. „Zwei Lieutenants, Mara. Mario hat uns beide genommen, weil er keinem von uns allein traute. Klug von ihm. Gemein von ihm. Beides ist Mario.“
 
+Elena Quintana sagte, B4ckd00r habe den Nomads gelehrt, dass Wahrheit gegen Befehl immer zuerst die Kleinen traf. Tobias Rehn schwieg dazu, wie er zu allem schwieg, was ihn festlegte. Auf der La Vuelta war Schweigen auch eine Fraktion.
 
 **[Weiter → 63]**
 

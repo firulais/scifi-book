@@ -1,4 +1,4 @@
-# Band 3: Two Lieutenants — Akt 1: Die Liste
+# Akt 1: Die Liste
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -87,6 +87,8 @@ Denis klappte das Buch zu. „293 Punkte, Mara. Sieben fehlen. Weißt du, was si
 „Du weißt schon wieder mehr, als in der Datei steht.“
 
 „Ich weiß, wie Menschen Listen machen. Sie streichen sich zuletzt.“
+
+Lucia Ferrer erinnerte sich an die Schiffsakten von Wotan, an ein Sprungtor, Daten und Verrat als Währung der Nomads. Eine Liste mit vierzehn Namen und zwei Lieutenants passte in diese Tradition wie ein falscher Schlüssel in ein bekanntes Schloss. Mario hatte das gewusst. Darum war er verschwunden.
 
 **[Weiter → 7]**
 

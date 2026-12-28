@@ -4,8 +4,9 @@ import re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import baue_drei_buecher as B
+from lesezeit import lesezeiten, lesezeit_text
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"tools/army"))
-from listen_design import listen_pdf_flow
+from listen_design import listen_pdf_flow, sheets_pdf_anhang
 from reportlab.platypus import NextPageTemplate, PageBreak, Paragraph
 
 ROOT = B.ROOT
@@ -31,6 +32,7 @@ def build_roman3():
         fl.append(PageBreak())
         kopf, *teile = re.split(r"^## (\d+)\s*$",text,flags=re.M)
         fl+=B.md_flow(kopf,JSA)
+        fl.append(Paragraph(lesezeit_text(lesezeiten(ROOT/"band3/manuskript")[a])+".",B.body))
         for i in range(0,len(teile),2):
             num=int(teile[i])
             fl+=B.md_flow(f"## {num}\n{teile[i+1]}",JSA)
@@ -51,7 +53,9 @@ def build_missions3():
     fl+=B.md_flow(parts[0],JSA)
     for part in parts[1:]:
         m=re.match(r"# Mission (\d)",part)
-        fl.append(NextPageTemplate("two"));fl.append(PageBreak());fl+=B.md_flow(part,JSA)
+        fl.append(NextPageTemplate("two"));fl.append(PageBreak())
+        if m: fl.append(B.img_flow(ROOT/f"pages-upload/docs/assets/img/mission-band3-{m.group(1)}.webp",82,f"Stimmungsbild Mission {m.group(1)}: beide Teams am Schauplatz.",max_h_mm=105))
+        fl+=B.md_flow(part,JSA)
         if m:
             fl+=listen_pdf_flow(3,int(m.group(1)),B,JSA)
             svg=svgs[int(m.group(1))]
@@ -66,6 +70,7 @@ def build_missions3():
                 fl.append(B.heading("MARKER" if svg=="marker.svg" else "ZUSTANDSBLATT",JSA,16,before=0))
                 fl.append(B.svg_drawing(ROOT/"missionsbuch-band3/svg"/svg,B.CONTENT_W))
                 fl.append(NextPageTemplate("two"))
+    fl+=sheets_pdf_anhang(3,B,JSA)
     doc.build(fl);return out
 
 if __name__=="__main__":

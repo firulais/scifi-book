@@ -20,14 +20,26 @@ def figuren72():
     for sec in secs:
         m = re.match(r"## (\d+)\. (.+)", sec); nr = int(m.group(1)); name = m.group(2).strip()
         role = ""; abschnitte = {}
-        for key in ["Beschreibung","Werdegang","Hierarchie","Roman: Open or Burn","Roman: Paper Flag","Roman: Two Lieutenants","Freizeit"]:
+        for key in ["Beschreibung","Leben und Familie","Werdegang","Preis","Andenken","Beziehungen","Hierarchie","Roman: Open or Burn","Roman: Paper Flag","Roman: Two Lieutenants","Roman: Shasvastii-Track","Roman: Listen-Verstärkung","Zeitlinie","Freizeit","Prompt-Profil"]:
             mm = re.search(rf"\*\*{re.escape(key)}[^*]*:\*\*\s*(.+?)(?:\n\n|\Z)", sec, re.S)
             if mm: abschnitte[key] = re.sub(r"\s+", " ", mm.group(1)).strip()
         for line in sec.splitlines()[1:4]:
             if line.strip().startswith("**") and ":" not in line:
                 role = line.strip().strip("*")
+        # Beschreibung: erster Fliesstext-Absatz nach der Rollenzeile
+        paras = [x.strip() for x in sec.split("\n\n")]
+        for para in paras[1:]:
+            if para and not para.startswith("**") and not para.startswith("![") and not para.startswith("*"):
+                abschnitte.setdefault("Beschreibung", re.sub(r"\s+", " ", para).strip())
+                break
         bilder = [f"assets/img/figur-{nr:02d}-{i}.webp" for i in (1,2,3)]
-        if nr >= 57:
+        if nr >= 73:
+            srcs = [ROOT/f"bilder/referenz/sheet-{nr}.webp", ROOT/f"bilder/stimmung/sheet-{nr}.webp", ROOT/f"bilder/freizeit/sheet-{nr}-freizeit.webp"]
+            for src, dst in zip(srcs, bilder):
+                d = DOCS/dst; d.parent.mkdir(parents=True, exist_ok=True)
+                from PIL import Image as _Im
+                im = _Im.open(src).convert("RGB"); im.thumbnail((600, 750)); im.save(d, quality=80)
+        elif nr >= 57:
             slug = SLUGS[nr]
             srcs = [ROOT/f"bilder/referenz/{slug}.webp", ROOT/f"bilder/stimmung/{slug}.webp", ROOT/f"bilder/freizeit/{slug}-freizeit.webp"]
             for src, dst in zip(srcs, bilder):
@@ -78,7 +90,7 @@ def roman3(figuren):
     caps = bildunterschriften(); akte = []
     for nr in range(1, 6):
         text = (ROOT/f"band3/manuskript/akt{nr}.md").read_text(encoding="utf-8")
-        titel = text.splitlines()[0].lstrip("# ").strip()
+        titel = H.akt_titel(nr, text.splitlines()[0])
         teile = re.split(r"^## (\d+)\s*$", text, flags=re.M); abschnitte = []; akt_figuren = []
         for i in range(1, len(teile), 2):
             n, body = int(teile[i]), teile[i+1]; entscheidungen = []; rest = []
@@ -96,7 +108,7 @@ def roman3(figuren):
             tr = treffer(body, figuren); akt_figuren.append(tr)
             inhalt = chips_feld(tr, "Figuren in diesem Abschnitt") + bild + H.md_html("\n".join(rest)) + wahl + wirkung
             abschnitte.append(H.details(H.abschnitt_titel(n, haupt), inhalt, id_=f"abschnitt-{n}"))
-        akte.append(H.details(H.esc(titel), spotify(nr) + figuren_akt(akt_figuren) + "".join(abschnitte) + H.pseudo_mission(3, nr), offen=(nr == 1)))
+        akte.append(H.details(H.esc(titel) + H.lesezeit_span('band3/manuskript', nr), spotify(nr) + figuren_akt(akt_figuren) + "".join(abschnitte) + H.pseudo_mission(3, nr), offen=(nr == 1)))
     erst = H.md_html((ROOT/"band3/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
     zustand = H.md_html((ROOT/"band3/ZUSTANDSBLATT.md").read_text(encoding="utf-8"))
     inhalt = (H.figure("assets/img/titel-two-lieutenants.webp", "Titelbild Two Lieutenants · Mara zwischen Lucia und Tobias, die Liste auf dem Tisch.")
@@ -114,7 +126,7 @@ def missionen3():
     inhalt += H.details("Einführung", H.md_html(parts[0]), offen=True)
     for part in parts[1:]:
         m = re.match(r"# (Mission \d[^\n]*|Anhang[^\n]*)", part)
-        titel = m.group(1) if m else "Mission"; body = H.md_html(part)
+        titel = m.group(1) if m else "Mission"; body = (H.figure(f"assets/img/mission-band3-{mm.group(1)}.webp", f"Stimmungsbild Mission {mm.group(1)}: beide Teams am Schauplatz.") if (mm := re.match(r"# Mission (\d)", part)) else "") + H.md_html(part)
         mm = re.match(r"# Mission (\d)", part)
         if mm:
             body += H.figure(f"assets/{svgs[int(mm.group(1))]}", f"Karte Mission {mm.group(1)} auf der La Vuelta.")
@@ -129,8 +141,8 @@ def charaktere(figuren):
     karten = []
     for f in figuren:
         bilder = ''.join(f'<figure><img loading="lazy" src="{b}" alt="{esc(f["name"])}"><figcaption>{esc(f["name"])} — {esc(f["rolle"])} · {lab}</figcaption></figure>' for b, lab in zip(f['bilder'], ['Referenz','Stimmung','Freizeit']))
-        teile = ''.join(f'<details class="klapp"><summary>{esc(k)}</summary><div class="klapp-inhalt"><p>{esc(v)}</p></div></details>' for k, v in f['abschnitte'].items())
-        karten.append(f'<details class="klapp figur" data-figur="{esc((f["name"]+" "+f["rolle"]).lower())}" data-fraktion="{esc(f.get("fraktion",""))}"><summary>{f["nr"]}. {esc(f["name"])}, {esc(f["rolle"])}</summary><div class="klapp-inhalt"><p>{esc(f.get("fraktion",""))} · {esc(f["rolle"])}</p><div class="drei-bilder">{bilder}</div>{teile}</div></details>')
+        teile = ''.join(f'<details class="klapp"><summary>{esc(k)}</summary><div class="klapp-inhalt"><p>{H.hierarchie_html(v, f["nr"], figuren) if k == "Hierarchie" else esc(v.replace("**", ""))}</p></div></details>' for k, v in f['abschnitte'].items())
+        karten.append(f'<details class="klapp figur" id="figur-{f["nr"]}" data-figur="{esc((f["name"]+" "+f["rolle"]).lower())}" data-fraktion="{esc(f.get("fraktion",""))}"><summary>{f["nr"]}. {esc(f["name"])}, {esc(f["rolle"])}</summary><div class="klapp-inhalt"><p>{esc(f.get("fraktion",""))} · {esc(f["rolle"])}</p><div class="drei-bilder">{bilder}</div>{teile}</div></details>')
     kacheln = ''.join(f'<button class="kachel" type="button" data-kachel="1" data-nr="{f["nr"]}" data-suchtext="{esc((f["name"]+" "+f["rolle"]).lower())}" data-fraktion="{esc(f.get("fraktion",""))}"><img loading="lazy" src="{f["bilder"][0]}" alt="{esc(f["name"])}"><span>{esc(f["name"])}</span></button>' for f in figuren)
     fraktionen = sorted(set(f.get('fraktion','') for f in figuren if f.get('fraktion')))
     optionen = ''.join(f'<option>{esc(x)}</option>' for x in fraktionen)
@@ -151,7 +163,7 @@ def charaktere(figuren):
 .drei-bilder img{{width:100%;height:180px;object-fit:cover;border-radius:8px}}
 </style></head><body>
 <header><div class="kopf"><a class="marke" href="index.html">Open or Burn</a>
-<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html" class=aktiv>Charaktere</a><a href="hoerbuch.html">Hörbuch</a></nav>
+<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html" class=aktiv>Charaktere</a><a href="zeitlinie.html">Zeitlinie</a><a href="hoerbuch.html">Hörbuch</a></nav>
 <button id="thema" type="button">Hell/Dunkel</button></div></header>
 <main>
 <p class="reihe">Charakterbuch · Band 1, 2 und 3</p>
@@ -184,7 +196,7 @@ ansicht(localStorage.getItem('figuren-ansicht')==='kacheln');
 kacheln.addEventListener('click',e=>{{
   const k=e.target.closest('.kachel'); if(!k)return;
   ansicht(false);
-  const ziel=liste.children[Number(k.dataset.nr)-1];
+  const ziel=document.getElementById('figur-'+k.dataset.nr);
   if(ziel){{ziel.open=true; ziel.scrollIntoView({{behavior:'smooth'}});}}
 }});
 const sucheFeld=document.getElementById('suche'), fraktionFeld=document.getElementById('fraktion');
@@ -199,6 +211,26 @@ function filtern2(){{
   document.getElementById('treffer').textContent=n+' Charaktere';
 }}
 sucheFeld.addEventListener('input',filtern2); fraktionFeld.addEventListener('change',filtern2); filtern2();
+// Hierarchie-Links und Anker #figur-<nr>: Figur aufklappen und hinscrollen,
+// auch aus Kachel-Ansicht oder mit aktivem Filter.
+function figurZeigen(nr){{
+  ansicht(false);
+  sucheFeld.value=''; fraktionFeld.value=''; filtern2();
+  const ziel=document.getElementById('figur-'+nr);
+  if(ziel){{ziel.open=true; ziel.scrollIntoView({{behavior:'smooth'}});}}
+}}
+function figurAusHash(){{
+  const m=location.hash.match(/^#figur-(\\d+)$/);
+  if(m)figurZeigen(m[1]);
+}}
+document.addEventListener('click',e=>{{
+  const a=e.target.closest('a.hierarchie-link');
+  if(!a)return;
+  const m=(a.getAttribute('href')||'').match(/^#figur-(\\d+)$/);
+  if(m){{e.preventDefault(); history.pushState(null,'','#figur-'+m[1]); figurZeigen(m[1]);}}
+}});
+window.addEventListener('hashchange',figurAusHash);
+figurAusHash();
 </script>
 </body></html>'''
 

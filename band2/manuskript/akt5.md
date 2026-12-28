@@ -1,4 +1,4 @@
-# Band 2: Paper Flag — Akt 5: Was ein Name kostet
+# Akt 5: Was ein Name kostet
 
 *Abschnitte 225–280. Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -69,6 +69,8 @@ Sie setzten sich auf zwei Kisten, mit Blick auf den Zeremonienplatz, wo Kenjiro 
 Mara nickte. Der Tee war kalt geworden, wie immer. „Dann brauchen wir eine zweite Liste. Und einen Weg, sie zu verlesen, ohne dass Cross oder Ihr Hof das Gesicht verlieren.“
 
 „Gesichter“, sagte Tanabe, „sind billiger als Namen. Aber nur, wenn man es laut sagt.“
+
+Rin Hoshino las die Namensliste und dachte an die Schulgeschichte vom Uprising, an Flaggen aus Papier und Namen aus Stein. Was ein Name kostete, hatte sie gelernt, bevor sie je einen Befehl bekommen hatte. Jetzt stand sie selbst in einer Akte und wusste nicht, auf welcher Liste.
 
 **[Weiter → 231]**
 
