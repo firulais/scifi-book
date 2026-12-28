@@ -55,3 +55,4 @@ details.klapp.gelesen>summary .gelesen-knopf{opacity:1;color:var(--akzent);borde
 .gelesen-fortschritt{border:1px solid var(--linie);border-left:3px solid var(--akzent);border-radius:.6rem;padding:.6rem 1rem;margin:1rem 0;background:var(--karte)}
 .gelesen-fortschritt p{margin:.3rem 0}
 .gelesen-akte{color:var(--muted);font-size:.9rem}
+.hierarchie-link{color:var(--akzent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--akzent)}
