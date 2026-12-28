@@ -12,15 +12,17 @@ Ohne Roman spielbar; mit Roman weißt du, warum Mara beide Namen ausspricht, Den
 
 **Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: Zielzahlen, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt Zielzahlen um ±2 an, notiert es auf dem Zustandsblatt und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Flagge aus Papier.
 
-## So benutzt du dieses Buch
+## So wird eine Mission gespielt
 
-1. Lest die Szene der zweiten Sicht. Sie sagt, was die andere Seite fürchtet.
-2. Eigene Listen nach Regeln eurer Wahl; keine Profile/Regeltexte hier. Romanfiguren bekommen Rollen: Anführerin, Hacker, Ärztin, Aufklärer, Zivilist.
-3. Drei Runden, Zielpunkte statt Vernichtung.
-4. Zustand eintragen: Alarm, Ruf, Schulden, Beziehungen, Belastung, Andenken, Gedenkliste — für nächste Mission und Folgeband.
-5. Ausgangsstufen lesen: Sie sagen, welche Figuren, Wege und Namen danach existieren.
+1. **Lesen.** Lest den Roman-Akt oder nur Briefing und zweite Sicht der Mission. Die zweite Sicht ist kein Schmuck: Sie sagt euch, was die andere Seite fürchtet und was sie zu verlieren hat.
+2. **Listen wählen.** 150 Punkte für die Geschichte, 300 für das volle Spiel. Die benannten Figuren sind die Menschen aus dem Roman und bekommen ihre Rollen in euren Listen; alles andere ist Verstärkung und Statisten für den Tisch, austauschbar durch eigene Modelle. Dieses Buch kopiert keine Profile und keine Regeltexte.
+3. **Aufstellen.** Stellt nach der Karte der Mission auf und platziert Zivilisten und Auto-Player dort, wo die Mission sie vorsieht. Sie sind Menschen mit Namen, keine Dekoration.
+4. **Spielen.** Drei Runden, wenn nichts anderes steht. Ziele statt Vernichtung: Zielpunkte entscheiden, nicht Abschüsse. Spezialisten bedienen Konsolen, Tresore und Datenkerne; Zivilisten werden per CivEvac herausgebracht, Verletzte und medizinische Behälter per CASEVAC in Sicherheit gebracht.
+5. **Classified.** Jede Seite zieht vor der Mission geheim ein Classified Objective. Es zählt einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in der Kampagnenwertung mit.
+6. **Auto-Player.** Die dritte Kraft handelt am Ende der ersten und zweiten Runde nach der Tabelle der Mission. Niemand steuert sie, alle müssen mit ihr rechnen.
+7. **Ausgang eintragen.** Lest die Ausgangsstufen und tragt den Zustand ein: Alarmstufe, Ruf, Schulden, Beziehungen, psychische Belastung, Andenken und Gedenkliste. Ausgang und Zustand gehen in die nächste Mission, den nächsten Akt und den Folgeband. Kein Tod ohne Namen, kein Sieg ohne Rechnung.
 
-Band 2 baut auf dem Default-Haupttrack von Band 1 auf; Gespieltes aus Band 1 (Schulden, Verletzungen, Gedenkliste, verlorene Wege) wird mitgetragen, Leser starten mit Default. Tote bleiben mit Namen in der Gedenkliste — auf Shinju auch die japanischen.
+Band 2 baut auf dem Default-Haupttrack von Band 1 auf; Gespieltes aus Band 1 wird mitgetragen, Leser starten mit Default.
 
 ## Der Rahmen: aktuelle ITS-Ideen, eigene Worte
 

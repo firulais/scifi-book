@@ -95,7 +95,7 @@ def roman3(figuren):
             tr = treffer(body, figuren); akt_figuren.append(tr)
             inhalt = chips_feld(tr, "Figuren in diesem Abschnitt") + bild + H.md_html("\n".join(rest)) + wahl + wirkung
             abschnitte.append(H.details(f"Abschnitt {n}", inhalt, id_=f"abschnitt-{n}"))
-        akte.append(H.details(H.esc(titel), spotify(nr) + figuren_akt(akt_figuren) + "".join(abschnitte), offen=(nr == 1)))
+        akte.append(H.details(H.esc(titel), spotify(nr) + figuren_akt(akt_figuren) + "".join(abschnitte) + H.pseudo_mission(3, nr), offen=(nr == 1)))
     erst = H.md_html((ROOT/"band3/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
     zustand = H.md_html((ROOT/"band3/ZUSTANDSBLATT.md").read_text(encoding="utf-8"))
     inhalt = (H.figure("assets/img/titel-two-lieutenants.webp", "Titelbild Two Lieutenants · Mara zwischen Lucia und Tobias, die Liste auf dem Tisch.")
@@ -118,7 +118,7 @@ def missionen3():
         if mm:
             body += H.figure(f"assets/{svgs[int(mm.group(1))]}", f"Karte Mission {mm.group(1)} auf der La Vuelta.")
             body += H.details("Listen (Infinity Army)", listen_html(3, int(mm.group(1))))
-        inhalt += H.details(H.esc(titel), body)
+        inhalt += H.details(H.esc(titel), body, id_=(f"mission-{mm.group(1)}" if mm else ""))
     html = H.seite("Two Lieutenants — Missionsbuch Band 3", "Fünf spielbare Missionen, Mara gegen die Nomads-Liste, Auto-Player Tunguska, Classified zählt mit.", inhalt, "missionen3.html")
     html = html.replace("Band 1 ·", "Band 3 ·").replace("Open or Burn</a>", "Two Lieutenants</a>")
     return html

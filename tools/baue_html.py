@@ -363,6 +363,37 @@ def spotify_embed(akt):
             '</div></details>')
 
 
+MISSIONEN_ROMAN = {
+ 1: [("Der warme Container", "Container öffnen, Silk sichern und Yara und Noa herausholen."),
+     ("Die Klinik ohne Namen", "Das Ledger der Klinik holen, bevor es jemand anderes tut."),
+     ("Wegwerfagenten", "Den Hafen schützen und beweisen, wer die Sabotage bezahlt."),
+     ("Samen", "Den Namen über den toten Briefkasten sichern oder löschen."),
+     ("Was rettet und tötet", "Die Silk-Charge retten und den Datenkern stoppen.")],
+ 2: [("Der Konvoi", "Wasser, Medizin und Ersatzteile gemeinsam nach Shinju-Stadt bringen."),
+     ("Die Zeremonie", "Die Zeremonie sichern, ohne Shinju zur Bühne zu machen."),
+     ("Das Veteranenlager", "Im Veteranenlager den Verräter finden, ohne Unschuldige zu opfern."),
+     ("Sandtrap", "Konvoi, Delegation und Siedler auf derselben Straße durchbringen."),
+     ("Die Namensliste", "Entscheiden, wer auf der Namensliste steht und wer nicht existiert.")],
+ 3: [("Die Liste sichern", "Die Liste sichern, bevor Tunguska sie zum Beweisstück macht."),
+     ("Mario finden", "Mario finden, tot oder lebend, und die Wahrheit über die Liste."),
+     ("Zwei Befehle", "Den Zugriff auf den Datenkern vorbereiten, gegen zwei Befehle."),
+     ("Der Sin-Eater wartet", "Durch Anselms Korridor zum Depot, Kinder an Bord."),
+     ("293 Punkte", "Über Datenkern, Schulden und Cube-Akten entscheiden.")],
+}
+def pseudo_mission(band, akt):
+    titel, ziel = MISSIONEN_ROMAN[band][akt - 1]
+    seite = "missionen.html" if band == 1 else f"missionen{band}.html"
+    weiter = (f"Danach hier mit Akt {akt + 1} weiterlesen." if akt < 5
+              else "Danach den Ausgang eintragen, er geht in den Folgeband.")
+    inhalt = (f"<p>Jetzt wird gespielt, was Akt {akt} erzählt hat. Ziel: {esc(ziel)}</p>"
+              f'<p><a href="{seite}#mission-{akt}" style="display:inline-block;padding:.6rem 1rem;'
+              f'border:1px solid var(--akzent);border-radius:.5rem;color:var(--akzent);'
+              f'font-weight:800;text-decoration:none">Mission {akt} — {esc(titel)} spielen →</a></p>'
+              "<p>150 Punkte für die Geschichte, 300 Punkte für das volle Spiel. "
+              f"Ausgang und Zustand eintragen. {weiter}</p>")
+    return details(f"Mission {akt} — {titel} spielen", inhalt, id_=f"mission-{akt}-spielen")
+
+
 def baue_roman(caps):
     akte = []
     for nr in range(1, 6):
@@ -402,7 +433,7 @@ def baue_roman(caps):
             treffer = figuren_treffer(body); akt_figuren.append(treffer)
             inhalt = figure(img, caps.get(n, f"Abschnitt {n}")) + chips_feld(treffer, "Figuren in diesem Abschnitt") + md_html("\n".join(rest)) + wahl + wirkung
             abschnitte.append(details(f"Abschnitt {n}", inhalt, id_=f"abschnitt-{n}"))
-        akte.append(details(esc(titel), spotify_embed(nr) + figuren_akt(akt_figuren) + "".join(abschnitte), offen=(nr == 1)))
+        akte.append(details(esc(titel), spotify_embed(nr) + figuren_akt(akt_figuren) + "".join(abschnitte) + pseudo_mission(1, nr), offen=(nr == 1)))
     zustand_felder = ["Alarmstufe (0–3)", "Zeit / Frist", "Zielpunkte", "Ruf PanOceania",
                       "Ruf Shasvastii", "Schulden (wer, bei wem)", "Informationen",
                       "Ausrüstung", "Verletzungen und psychische Belastung", "Gedenkliste"]
@@ -465,7 +496,7 @@ def baue_missionen(caps):
         for name, b in abschnitte.items():  # nichts verlieren
             innen += details(esc(name), md_html(b))
         innen += details("Listen (Infinity Army)", listen_html(1, nr))
-        bloecke.append(details(f"Mission {nr} — {esc(titel)}", innen, offen=(nr == 1),
+        bloecke.append(details(f"Mission {nr} — {esc(titel)}", innen, offen=(nr == 1), id_=f"mission-{nr}",
                                farbe="#57d977" if nr % 2 == 0 else "#4da3ff"))
         if schluss:
             for teil in re.split(r"^## ", schluss, flags=re.M)[1:]:

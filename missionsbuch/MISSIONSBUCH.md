@@ -10,13 +10,15 @@ Dieses Missionsbuch gehört zum Roman *Der warme Container*. Der Roman erzählt 
 
 Du brauchst den Roman nicht gelesen zu haben, um zu spielen. Aber wenn du ihn gelesen hast, weißt du, warum Rui weint, warum Denis ein Papierbuch führt, warum Ithil Regen in einer Phiole trägt und warum ein Sieg ohne Rechnung bei uns kein Sieg ist.
 
-## So benutzt du dieses Buch
+## So wird eine Mission gespielt
 
-1. Lest vor jeder Mission die kurze Szene der zweiten Sicht. Sie ist kein Schmuck. Sie sagt euch, was die andere Seite fürchtet.
-2. Stellt eure Teams nach den aktuellen Regeln eurer Wahl auf. Dieses Buch kopiert keine Profile und keine Regeltexte. Nehmt eure eigenen Listen, zum Beispiel aus dem Infinity Army Builder, und gebt den benannten Figuren des Romans Rollen in euren Listen: Anführerin, Hacker, Sanitäterin, Beobachter, Zivilist.
-3. Spielt drei Runden, wenn nichts anderes steht. Am Ende zählen Zielpunkte, nicht Vernichtung.
-4. Tragt nach jeder Mission den Zustand ein: Alarmstufe, Ruf, Schulden, Beziehungen, psychische Belastung, Andenken und Gedenkliste. Der Zustand geht in die nächste Mission und in den Folgeband.
-5. Lest nach der Mission die Ausgangsstufen. Sie sagen, wie der Roman weitergeht — und welche Figuren, Profile und Wege danach noch existieren.
+1. **Lesen.** Lest den Roman-Akt oder nur Briefing und zweite Sicht der Mission. Die zweite Sicht ist kein Schmuck: Sie sagt euch, was die andere Seite fürchtet und was sie zu verlieren hat.
+2. **Listen wählen.** 150 Punkte für die Geschichte, 300 für das volle Spiel. Die benannten Figuren sind die Menschen aus dem Roman und bekommen ihre Rollen in euren Listen; alles andere ist Verstärkung und Statisten für den Tisch, austauschbar durch eigene Modelle. Dieses Buch kopiert keine Profile und keine Regeltexte.
+3. **Aufstellen.** Stellt nach der Karte der Mission auf und platziert Zivilisten und Auto-Player dort, wo die Mission sie vorsieht. Sie sind Menschen mit Namen, keine Dekoration.
+4. **Spielen.** Drei Runden, wenn nichts anderes steht. Ziele statt Vernichtung: Zielpunkte entscheiden, nicht Abschüsse. Spezialisten bedienen Konsolen, Tresore und Datenkerne; Zivilisten werden per CivEvac herausgebracht, Verletzte und medizinische Behälter per CASEVAC in Sicherheit gebracht.
+5. **Classified.** Jede Seite zieht vor der Mission geheim ein Classified Objective. Es zählt einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in der Kampagnenwertung mit.
+6. **Auto-Player.** Die dritte Kraft handelt am Ende der ersten und zweiten Runde nach der Tabelle der Mission. Niemand steuert sie, alle müssen mit ihr rechnen.
+7. **Ausgang eintragen.** Lest die Ausgangsstufen und tragt den Zustand ein: Alarmstufe, Ruf, Schulden, Beziehungen, psychische Belastung, Andenken und Gedenkliste. Ausgang und Zustand gehen in die nächste Mission, den nächsten Akt und den Folgeband. Kein Tod ohne Namen, kein Sieg ohne Rechnung.
 
 ## Der Rahmen: aktuelle ITS-Ideen, eigene Worte
 

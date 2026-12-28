@@ -189,3 +189,6 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 ## Statisten für Listen-Verstärkung (Rinaldo 2026-12-28)
 Je Akt/Mission mindestens ein Satz, in dem die Verstärkung als namenlose Gruppe vorkommt ("sie"), nicht aufgezählt, keine Einheit festgelegt, damit Listen flexibel austauschbar bleiben. Beispiele: "Die anderen standen dort, ich kannte sie nicht persönlich." "Sie wurden als Verstärkung hinzugezogen." Zweite Sicht ebenso. Details in KONZEPT-ARMY-LISTEN.md.
 - Spätere Detailfiguren waren schon unbenannt anwesend, wo sie in der Missionsliste vorkommen; Statisten-Sätze zeigen Anwesenheit ohne Namen.
+
+## Spielanleitung
+Allgemeine Spielanleitung „So wird eine Mission gespielt“ (7 Schritte) in `KONZEPT-SPIELANLEITUNG.md`, am Anfang jedes Missionsbuchs und als Feld „So wird gespielt“ auf jeder Missionsseite (Rinaldo 2026-12-28).
