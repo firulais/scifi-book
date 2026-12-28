@@ -307,7 +307,7 @@ def piper_stueck(text, stimme, tempo, ziel_wav: Path):
             voice.synthesize_wav(text, wav)
 
 
-def zusammenfuegen(dateien, ziel: Path, pause_ms=450, bitrate="64k",
+def zusammenfuegen(dateien, ziel: Path, pause_ms=450, bitrate="32k",
                    metadaten=None):
     """Audiodateien mit Pause dazwischen zu einer MP3 zusammenfügen."""
     ziel.parent.mkdir(parents=True, exist_ok=True)
@@ -360,7 +360,7 @@ def synthetisiere(name, text, engine, stimme, tempo):
                     wav = teil_pfad.with_suffix(".wav")
                     piper_stueck(teil, stimme, tempo, wav)
                     lauf([ffmpeg(), "-y", "-i", str(wav),
-                          "-ac", "1", "-ar", "24000", "-b:a", "64k",
+                          "-ac", "1", "-ar", "24000", "-b:a", "32k",
                           str(teil_pfad)])
                     wav.unlink(missing_ok=True)
                 else:
@@ -462,26 +462,8 @@ def assemble(abschnitte, engine, stimme, tempo):
         ziel.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(briefing, ziel)
 
-    # Lineare Akt-Dateien aus dem Default-Pfad
-    linear_dateien = []
-    for akt_nr, titel, von, bis in AKTE:
-        nummern = [n for n in pfad if von <= n <= bis and n in vorhanden]
-        if not nummern:
-            continue
-        ansage, _ = synthetisiere(f"akt{akt_nr}-ansage", akt_ansage(akt_nr),
-                                  engine, stimme, tempo)
-        dateien = [ansage] + [vorhanden[n][0] for n in nummern]
-        if akt_nr < 5:
-            briefing = AUDIO_DOCS / f"mission{akt_nr}-briefing.mp3"
-            if briefing.exists():
-                dateien.append(briefing)
-        ziel = OUT / "linear" / f"akt{akt_nr}-{titel.lower().replace(' ', '-')}.mp3"
-        zusammenfuegen(dateien, ziel, pause_ms=700, bitrate="96k", metadaten={
-            "title": f"Akt {akt_nr}: {titel}", "artist": "unclesrouge",
-            "album": "Open or Burn", "track": str(akt_nr)})
-        linear_dateien.append((akt_nr, titel, ziel))
-        print(f"  Linear Akt {akt_nr}: {len(nummern)} Abschnitte -> {ziel.name}")
-
+    # Keine linearen Duplikate (Platz sparen, Rinaldo 2026-12-28):
+    # Auto-weiter nutzt dieselben Haupttext-Dateien ueber die Playlist.
     # Default-Playlist (.m3u) auf die Haupttext-Dateien
     playlist = OUT / "linear" / "haupttrack-auto-weiter.m3u"
     playlist.parent.mkdir(parents=True, exist_ok=True)
@@ -493,28 +475,10 @@ def assemble(abschnitte, engine, stimme, tempo):
                                f"abschnitt-{nr:03d}.mp3").resolve()))
     playlist.write_text("\n".join(zeilen), encoding="utf-8")
 
-    # M4B mit Kapitelmarken aus den linearen Akten
-    if linear_dateien:
-        meta = OUT / "linear" / "kapitel.txt"
-        start = 0
-        meta_zeilen = [";FFMETADATA1", "title=Open or Burn",
-                       "artist=unclesrouge"]
-        for akt_nr, titel, datei in linear_dateien:
-            dauer = int(dauer_sekunden(datei) * 1000)
-            meta_zeilen += ["[CHAPTER]", "TIMEBASE=1/1000",
-                            f"START={start}", f"END={start + dauer}",
-                            f"title=Akt {akt_nr}: {titel}"]
-            start += dauer
-        meta.write_text("\n".join(meta_zeilen), encoding="utf-8")
-        liste = OUT / "linear" / "m4b-liste.txt"
-        liste.write_text("\n".join(
-            f"file '{d.resolve()}'" for _a, _t, d in linear_dateien),
-            encoding="utf-8")
-        m4b = OUT / "linear" / "open-or-burn.m4b"
-        lauf([ffmpeg(), "-y", "-f", "concat", "-safe", "0", "-i", str(liste),
-              "-i", str(meta), "-map_metadata", "1", "-c:a", "aac",
-              "-b:a", "80k", str(m4b)])
-        print(f"  M4B: {m4b}")
+    # Cache loeschen (Platz sparen): geaenderte Abschnitte werden neu erzeugt.
+    if CACHE.exists():
+        shutil.rmtree(CACHE)
+        print('  Cache geloescht.')
     print("Assemble fertig.")
     return vorhanden
 
