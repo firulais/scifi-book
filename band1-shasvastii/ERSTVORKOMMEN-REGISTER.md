@@ -1,6 +1,6 @@
 # Erstvorkommen-Register — Shasvastii-Track
 
-Stand: Revision 2026-12-28. Regel: Erstvorkommen von Begriff, Gewohnheit, Einheit,
+Stand: Revision 2026-12-28, Haupttrack-Prüfung 2026-12-28. Regel: Erstvorkommen von Begriff, Gewohnheit, Einheit,
 Ort oder Waffe als eigener lockerer Absatz oder erklärende Wendung im Roman,
 überspringbar für Kenner, keine trockene Beschreibung. Die Abschnittsnummer ist
 die erste Nennung im numerischen Text (`manuskript/akt1.md` bis `akt5.md`,
@@ -54,6 +54,27 @@ erklärt Kipppunkt/W20/Zielzahl bereits vor Abschnitt 7.
 | Los | 231 | Begriff, eigener Absatz (Ding und Schicksal) |
 | PanOceania | 250 | Fraktion, erst nach der Kreuzung namentlich |
 | samenstill | 255 | Zellenwort, schlafender Ort statt Asche; Vertiefung Abschnitt 259 |
+
+## Haupttrack (Default, 100 Abschnitte)
+
+Geprüft 2026-12-28: Wer nur die erste Entscheidung je Abschnitt liest,
+muss jeden Begriff an seiner ersten Haupttrack-Nennung erklärt bekommen,
+auch wenn die numerisch erste Erklärung abseits des Haupttracks liegt.
+Details und Wortlaut der eingefügten Absätze: `ERSTVORKOMMEN-HAUPTTRACK.md`.
+
+| Begriff | erste Haupttrack-Nennung | Haupttrack-Erklärung | Erklärung abseits / Vertiefung |
+|---|---|---|---|
+| Cube | 13 | eigener Absatz §13 (Antwort auf das Vergessen, Umzug nur mit Geld) | 10, Vertiefung 57 |
+| Nomaden | 19 | eigener Absatz §19 (Heimat auf Schiffen statt Boden) | 17 (Nomadin) |
+| toter Briefkasten | 63 (Option 3, flektiert) | eigener Absatz §63 vor den Optionen (Zeichen ablegen ohne Begegnung) | 10, 65; §138 ist auf dem Haupttrack bereits erklärt |
+| Zellensprecher | 63 (Option 3) | eigener Absatz §63 vor den Optionen (Stimme ohne Gesicht über der Zelle) | 61 |
+| Chatbot / Messenger / Krypto / Wallet | 119 (Option 3: Messenger/Krypto; Chatbot/Wallet kamen auf dem Haupttrack nicht vor) | eigener Absatz §119 (Hilfe als Falle: Chatbot, Messenger, Krypto in Wallet ohne Bank und Namen) | 115 |
+| Fusilierin | 132 | eigener Absatz §132 (einfache Infanterie am Tor, Angst ohne Weggehen) | 123 |
+| Speculo | 143 (Option 5) | eigener Absatz §143 (fremde Haut und fremde Leben, Schwester/Warnung/Köder) | 135, Vertiefung 148 |
+| Comlog | 226 | eigener Absatz §226 (Gerät an Handgelenk und Ohr, erreichen und ausliefern) | 21 |
+| Charge | 231 | eigener Absatz §231 (reifende Silk-Menge, Heilung für wenige, Schuld für alle) | 227 |
+| Ernte | 111 (Verb), Glosse 137, formal 225 | schon erklärt (§137 Sshaes Glosse, §225 EI-Wort), nichts eingefügt; „Ernte“ in §2 ist Teilwort-Fehlalarm („lernten“) | — |
+| Los | 231 | schon erklärt (eigener Absatz §231), nichts eingefügt; „Los“ in §2 ist Teilwort-Fehlalarm („Schloss“, „lautlos“) | — |
 
 ## Personen: Epitheta vor der Kreuzung (Spoiler-Regel)
 

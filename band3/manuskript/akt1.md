@@ -18,6 +18,8 @@ Mara las es zweimal, dann ein drittes Mal, langsamer, wie man eine Rechnung lies
 
 **Nomads** — locker erklärt waren das die Leute, die in drei riesigen Mutterschiffen durch die Menschliche Sphäre zogen, statt sich von PanOceania, Yu Jing oder sonst wem regieren zu lassen: Händler, Flüchtlinge, Künstler, Söldner, Gläubige, Diebe, Familien, oft alles in einer Person und manchmal alles an einem Küchentisch.
 
+**Alguacil** und **Moderator** standen in der Liste wie zwei verschiedene Antworten auf dieselbe Frage, wer an Bord für Ordnung sorgte, wenn alle durcheinanderredeten: Die Alguaciles kamen vom Schiff der Arbeiter und Soldaten, Militärpolizei mit Werkzeugkasten-Mentalität, die einen Streit lieber schlichtete, als ihn zu gewinnen. Die Moderatoren gehörten zum Schiff der Künstler und Gläubigen, wo Ordnung zwischen Exzentrikern und Betenden selten mit einem Befehl anfing und fast nie mit einem endete. Dass beide einen Lieutenant stellten, war keine Höflichkeit. Es war ein Eingeständnis, dass keiner dem anderen traute.
+
 „Vierzehn“, sagte Tomas von der Tür her. Er stand da im Unterhemd, die linke Hand am Türrahmen, das Zittern klein und ehrlich. „Du hast laut gezählt. Das tust du nur bei Toten oder bei Geld.“
 
 „Weder noch. Vielleicht beides.“
@@ -57,6 +59,8 @@ Yara nahm beim zweiten Klingeln ab, mit Noa auf dem Arm und einem Fleck auf dem 
 „Und wenn ich nein sage?“
 
 „Dann liest jemand anderes die Liste. Tunguska, sagt Elena. Die lesen keine Namen. Die lesen Preise.“ Noa gähnte. Yara wurde leise. „Bitte. Nicht für PanO. Für die vierzehn.“
+
+**Cube** hieß das kleine Ding in jedem Menschen, das speicherte, wer er war — Erinnerungen, Muster, das, was von einer Person übrig blieb, wenn der Körper es nicht tat. Ein totes Cube-Signal hieß deshalb nicht einfach tot; es hieß, dass selbst die Hoffnung auf Rückkehr keinen Anschluss mehr fand. Und **Tunguska**, das dritte Nomaden-Mutterschiff, war der Ort, an dem solche Hoffnungen als Akten lagen: Daten, Schulden, Preise, kühl verwaltet von Leuten, die nie vergaßen und selten vergaben.
 
 Mara sah auf die Zeilen. Lucia. Tobias. Ruth, allein in Gruppe drei. „Ich komme“, sagte sie. „Aber ich lüge Elena nicht an, wer ich bin.“
 
@@ -171,6 +175,8 @@ Ibarra rief an, bevor Mara ihn anrufen konnte, was bedeutete, dass jemand in sei
 **Corregidor** war das andere Ende der Skala: Arbeiter, Soldaten, Alguaciles, Leute, die Schiffe reparierten und Familien ernährten und für die Ehre kein Gedicht war, sondern Lohn, Essen und der Name auf der Dienstliste.
 
 **Tunguska** war das dritte Schiff und das leiseste: Daten, Banken, Geheimnisse, Leute, die Preise kannten, bevor man wusste, dass man etwas verkaufte.
+
+**Silk** war der Stoff, aus dem neue Körper wuchsen und mit dem man alte reparierte, knapp genug, dass Krankenhäuser, Versicherungen und Familien darüber stritten, wer zuerst drankam. Wer Silk brauchte, brauchte fast immer auch Geld, Geduld oder jemanden, der für ihn zahlte und danach ein Stück von ihm besaß. Mara kannte den Preis nicht in Zahlen. Sie kannte ihn in Gesichtern.
 
 „Offiziell“, sagte Mara, „fahre ich als Gast. Denis und Lina auch. Waffen in den Schrank.“
 
@@ -440,6 +446,8 @@ Das Abendessen in der Messe der *La Vuelta* war laut, eng und ehrlich wie ein Fa
 
 Lucia saß am Kopf des Tisches, Tobias am anderen Ende, zwei Lieutenants, zwei Pole, und dazwischen vierzehn Menschen und drei Gäste, die versuchten, nicht wie Gäste auszusehen. Elena trug auf, Inés half, Pablo Reyes, jung und idealistisch, Solanas Neffe, sprang auf, um Stühle zu holen, als wäre Hilfsbereitschaft ein Beweis. Nadia lachte zu laut über einen Witz, den niemand gemacht hatte. Ilya Sorokin, Grenzer und Scharfschütze, schwieg und aß langsam, als wäre Essen ein Psalm, den man nicht falsch zitieren durfte. Carmen hatte ihre Tochter auf dem Schoß, die Mara ansah und fragte: „Bist du die PanO, die uns verhaftet?“
 
+**Grenzer** waren Bakunins Leute für die kalten Ränder: Scharfschützen und Grenzjäger, die man dorthin stellte, wo ein Schiff aufhörte und die Leere anfing. Sie warteten lange, schossen selten und trugen ihre Einsamkeit wie eine zweite Uniform. Ilya aß, als gehörte er noch immer an einen solchen Rand und nicht an einen Tisch voller Menschen, die ihn kannten.
+
 „Nein“, sagte Mara. „Ich bin die PanO, die Suppe isst und beim Abwasch hilft.“
 
 „Das sagen alle“, sagte das Kind, Elenas Satz, und die Messe lachte, und für einen Moment war es fast normal.
@@ -582,6 +590,8 @@ Elena stellte Tassen hin, zu viele, wie immer. „Heute“, sagte sie, „redet 
 
 „Ruth ist Gruppe drei“, sagte Ruth. „Ich führe mich selbst. Das war der Sinn.“
 
+In Tobias' Gruppe standen Namen, die Mara nur aus Akten kannte: ein **Sin-Eater**, Bakunins schwerer Schütze, der eine Stellung hielt, betete, zielte und die Schuld für den Schuss auf sich nahm, damit andere sie nicht tragen mussten. Und eine **Zero**, getarnte Aufklärerin und Saboteurin, die durch Korridore ging wie ein Gerücht und dort, wo Systeme stolz waren, ihre kleinen, bösen Überraschungen hinterließ. Beides waren Berufe für Menschen, die man rief, wenn Reden nicht mehr reichte — und die man danach am liebsten nicht fragte, wie es gewesen war.
+
 Mara musste entscheiden, welche Gruppe sie zuerst als Menschen kennenlernte, nicht als Zeilen.
 
 **[1]** Mit Lucia Gruppe eins durchgehen: Alguaciles, Brigada, Hacker, Scharfschütze. [Information: Gruppe 1; Beziehung: Lucia] → 26
@@ -607,6 +617,8 @@ Nadia winkte, zu laut, zu fröhlich. Ilya Sorokin stand am Fenster, Grenzer, MUL
 „Absicht. Gott kennt den Unterschied.“ Ilya sah Mara an. „Ich zittere nur nach dem Schuss, Leutnantin. Vorher bin ich ruhig. Das macht mich nützlich und krank zugleich.“
 
 Carmen Ruiz kam mit ihrer Rüstung auf einem Wagen, das Knie steif, die Tochter an der Hand. „Mobile Brigada“, sagte sie. „Schwere Rüstung, weiches Herz, kaputtes Knie. Mario hat mich bezahlt, damit ich meine Tochter nicht allein lasse, wenn es ernst wird. Das ist der Preis, Voss. Schreiben Sie das auf, wenn Sie schreiben.“
+
+**Mobile Brigada** war Corregidors schwere Infanterie, gepanzerte Frauen und Männer, die sich zwischen Feuer und die eigenen Leute stellten und Türen notfalls mit der Schulter öffneten. Die Rüstung machte sie nicht unverwundbar; sie machte sie nur zur ersten Adresse für alles, was andere töten sollte. Carmen trug ihre wie eine alte Ehe: schwer, vertraut und mit einem Knie, das bei jedem Wetterwechsel widersprach.
 
 Rafael Ibáñez, Nulo, saß in einer Ecke mit drei Bildschirmen und sah alles. „Tunguska schulde ich Geld“, sagte er, ohne aufzusehen. „Mario wusste es. Er hat mich trotzdem gesetzt. Entweder vertraut er mir oder er wollte mich in der Nähe haben, wo er mich sehen kann. Beides ist Liebe, auf Nomaden-Art.“
 

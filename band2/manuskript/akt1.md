@@ -14,11 +14,15 @@ Sie öffnete sie mit dem Daumen, langsam, wie man eine Tür öffnet, hinter der 
 
 Versetzung. Nicht Beförderung, nicht Degradierung. Leutnantin Mara Voss, mit Korporal Denis Adeyemi und Fusilierin Lina Park, zur Kestrel Colonial Force abkommandiert, Einsatzraum Shinju, Abflug in sechsunddreißig Stunden. Begründung in der Sprache, in der Armeen lügen, ohne zu lügen: *Erfahrung im Umgang mit schwierigen Partnern*. Mara lachte einmal, kurz und ohne Freude. Schwierige Partner. So nannte man das jetzt.
 
+**Kestrel Colonial Force** war PanOceanias Sektor-Armee für die Kolonien, jedenfalls auf dem Papier: Fusiliere, Aufklärer und Offiziere, die Krisen beenden sollten, bevor sie Schlagzeilen wurden. Mara kannte Kestrel nur vom Ruf her, und der Ruf sagte: Man schickte sie dorthin, wo ein Bild wichtiger war als ein Sieg, und hoffte, dass beides dasselbe blieb.
+
 **Greater Independent Japan** — das war, wenn man es locker erklärte, ein Staat, den es nach Ansicht der halben Menschlichen Sphäre gar nicht geben durfte und nach Ansicht seiner Bürger längst gab: die Japaner, die sich im Uprising von Yu Jing losgerissen hatten, mit einem Kaiser, einer Armee, die sich Japanese Secessionist Army nannte, und einem Anspruch, der auf Papier kleiner aussah als in den Gesichtern derer, die dafür gestorben waren.
 
 **Uprising** — so hieß der Aufstand selbst, und er war war für die einen Befreiung und für die anderen Meuterei; in den Geschichtsbüchern stand er je nach Verlag auf einer anderen Seite, aber in den Familien stand er immer am selben Tisch, als leerer Stuhl.
 
 Mara las den Befehl ein zweites Mal. Shinju. Sie hatte den Namen in Lageberichten gesehen, nie laut ausgesprochen. Jetzt sollte er ihr Zuhause werden, ob sie wollte oder nicht. Sie hatte nicht freiwillig gemeldet. Niemand hatte sie gefragt. Strafe und Ehre sahen von außen gleich aus; nur von innen wusste man, welche von beiden man gerade trug, und manchmal wusste man es nicht einmal dann.
+
+**Shinju** kannte sie nur aus Lageberichten: eine Wüstenwelt, auf der Siedler um Brunnen stritten, während PanOceania Verträge, Yu Jing alte Ansprüche und die JSA eine Flagge verteidigten, die sie nicht wieder einrollen lassen wollten. In den Berichten klang das nach Rohstoffen und Routen. Mara ahnte, dass es vor Ort nach Staub, Durst und Menschen klingen würde, die schon da gewesen waren, bevor jemand Karten gezeichnet hatte.
 
 Tomas bewegte sich im Schlaf. „Schlechte Nachrichten haben einen eigenen Geruch“, murmelte er, ohne die Augen zu öffnen. „Du riechst nach Dienst.“
 
@@ -55,6 +59,8 @@ Ibarra schwieg einen Moment zu lang. „Beides“, sagte er dann. „Das ist der
 „Was soll ich dort tun?“
 
 „Einen gemeinsamen Konvoi mit der Shindenbutai sichern. PanOceania und die JSA, Seite an Seite, Kameras an. Wenn es klappt, sieht es aus wie Anerkennung. Wenn es schiefgeht, sieht es aus wie der Beweis, dass man mit denen nicht arbeiten kann. Du bist der Beweis, Mara. In die eine oder die andere Richtung.“
+
+**Shindenbutai** hieß die neue Sektor-Armee der JSA auf Shinju, der „Magnificent Lightning“ aus den Rekrutierungsfilmen, in echt Veteranen, junge Rekruten und Reservisten, die einen Staat beweisen mussten, den andere noch für Papier hielten. Mara hatte den Namen nur in Berichten gelesen. Jetzt sollte sie neben ihnen fahren, als wäre Vertrauen eine Formation, die man einüben konnte.
 
 Sie sah zu Tomas, der so tat, als schliefe er. „Und mein Bruder?“
 
@@ -165,6 +171,8 @@ Der Flug dauerte lange genug, dass Porto Azul zu einer Erinnerung wurde und Shin
 **Shinju** war, locker gesagt, eine Wüstenwelt, auf der zu viele Leute zu viel versprochen hatten: PanOceania hatte Siedler und Verträge gebracht, Yu Jing hatte Ansprüche und alte Rechnungen, die JSA hatte eine Flagge und den festen Willen, sie nicht wieder einrollen zu lassen, und die Siedler selbst hatten Brunnen, Felder am Rand der Trockenheit und die vernünftige Forderung, bei all dem nicht erschossen zu werden. Wer Shinju nur aus Lageberichten kannte, sah Rohstoffe und Routen. Wer landete, sah Staub in den Zähnen und Menschen, die schon da gewesen waren, bevor die Karten gezeichnet wurden.
 
 **Kestrel Colonial Force** hieß die PanOceania-Sektor-Armee, die hier das Sagen haben sollte: Kolonialtruppen, Aufklärer, Leute wie die Scarecrows, die unsichtbar sein konnten, und Offizierinnen wie Vivian Cross, die Krisen ohne Schlagzeilen beendeten. Kestrel war kein Name für eine Armee, dachte Mara, als die Rampe herunterfuhr und heiße Luft ihr ins Gesicht schlug. Kestrel war ein Falke. Falken sahen gut und griffen schnell. Niemand fragte den Falken, was er von der Wüste hielt.
+
+Ein **Scarecrow** war bei Kestrel kein Held mit Zielfernrohr, sondern ein Aufklärer, den man allein ins Gelände stellte, damit andere Augen woanders sein konnten: melden, locken, verschwinden. Vogelscheuche hieß das, und Mara fand den Namen ehrlicher als die meisten Dienstbezeichnungen. Wer so arbeitete, wurde am besten darin gemessen, dass niemand seinen Namen kannte.
 
 Oberstin Vivian Cross wartete am Rand des Landefelds, fünfzig, aufrecht, ohne Sonnenbrille, als wollte sie der Sonne zeigen, dass sie sich nicht blinzeln lassen würde. Neben ihr stand ein junger Aufklärer, Noah Bennett, der Mara ansah, als hätte er ihre Akte schon gelesen und ihre Nachrichten gleich mit. Die anderen standen dort; sie kannte keinen von ihnen persönlich.
 
@@ -282,6 +290,8 @@ Das Abendessen fand in einem Zelt statt, das man mit Tüchern und gutem Willen i
 
 **Senku** waren darin die Frontlinientruppen, die, die zuerst gingen und zuletzt kamen, angeführt von Sergeants wie Daichi Mori, achtunddreißig, Familienvater, der Rationen teilte und einmal einen Freund als Deserteur gemeldet hatte und seitdem wusste, was Pflicht kostete, wenn man sie ernst nahm. Senku war kein glamouröser Name. Senku war der Name derer, die da waren, wenn es ernst wurde.
 
+Die **Raiden Seibutai** waren dagegen die Sturmtruppen der JSA, schwer gerüstete Freiwillige, die im Banzai-Angriff voranstürmten, als ließe sich Angst durch Geschwindigkeit überholen. Yuna Kisaragi, Raiden-Veteranin, saß irgendwo an diesem Tisch und trank nicht, jedenfalls nicht offen. Mara wusste noch nicht, was es kostete, einmal stehen geblieben zu sein, während andere liefen.
+
 Kommandantin Akari Tanabe hob ihre Tasse. „Leutnantin Voss. Man sagt, Sie sprechen Namen aus, die andere als Zahlen führen.“
 
 „Man sagt viel, Kommandantin.“
@@ -291,6 +301,8 @@ Kommandantin Akari Tanabe hob ihre Tasse. „Leutnantin Voss. Man sagt, Sie spre
 „Ich werde es versuchen. Und wenn ich es falsch mache, korrigieren Sie mich. Vor allen. Das ist mir lieber als Schweigen.“
 
 Etwas veränderte sich in Tanabes Gesicht, kein Lächeln, eher ein Respekt, der noch prüfte, ob er sich lohnte. Reiko Amamiya am Nebentisch schrieb etwas in ein kleines Buch. Rin Hoshino sah Mara an, als hätte sie gerade einen Helden gesehen und wüsste nicht, ob sie enttäuscht sein sollte, dass er eine Frau mit Staub auf den Stiefeln war, die zu scharfes Essen aß und nicht weinte.
+
+**Kempeitai** — dazu gehörte Reiko Amamiya, und das Wort trug mehr Geschichte, als der JSA lieb sein konnte: Militärpolizei, interne Sicherheit, Schutz vor Spionage, sagten die neuen Dienstvorschriften. Die Älteren hörten darin noch den alten Staat im Staat, gefürchtet und allgegenwärtig. Reiko schrieb weiter, und Mara fragte sich, ob sie gerade als Gast, als Zeugin oder als Akte an diesem Tisch saß.
 
 Cross sah alles und sagte nichts. Das war ihre Art zu befehlen.
 
@@ -415,6 +427,10 @@ Reiko schrieb. Mara wusste nicht, ob es eine Drohung war oder ein Anfang. Bei Re
 Am Morgen war Shinju kalt, wie Wüsten es sind, wenn sie ehrlich sind, und der Konvoi stellte sich auf wie ein Satz, den zwei Sprachen gemeinsam sprechen mussten, ohne sich auf die Grammatik zu einigen.
 
 Vier Wagen: Tanabes Führungswagen mit Senku, Maras Wagen mit Denis und Lina, ein Transporter mit Brunnenfiltern und Medikamenten, gefahren von einem Kestrel-Fusilier namens Elias Brandt, sechsundzwanzig, der seiner Schwester in Porto Azul versprochen hatte, ein Foto von der Wüste zu schicken, das nicht nach Krieg aussah, und ein JSA-Transporter mit Wasser und einem jungen Senku namens Haru Ishida, dreiundzwanzig, dessen Mutter ihm ein Amulett genäht hatte, das er versteckte, weil Kameraden sonst lachten, und das er trotzdem jeden Morgen berührte, bevor er den Motor startete. Shohei Iwata, der Jizamurai-Reservist und Bauer, fuhr als Lotse mit, weil er jeden Brunnen und jeden Streit auf der Route kannte. Dr. Hana Fujiwara, Tokusetsu-Ärztin, saß im Transporter bei den Medikamenten, weil sie Siedlern traute und Stäben nicht. Noah Bennett war irgendwo unsichtbar und brachte hoffentlich alle zurück. Yuna Kisaragi fuhr nicht als Erste. Rin Hoshino war die Augen vorne.
+
+Die **Jizamurai** waren keine Berufssoldaten, sondern bewaffnete Bauern und Reservisten wie Shohei, die ihr Land verteidigten, weil es ihres war und weil Wasser hier keine Metapher war. Zwischen Feld und Front standen sie, und beides verlangte, dass man zur richtigen Zeit da war. Mara traute solchen Leuten mehr als Stäben, was kein Kompliment an die Stäbe war.
+
+Die **Tokusetsu** waren die medizinischen Spezialisten der JSA, Ärztinnen, Sanitäter und Feldchirurgen wie Hana, die Verwundete versorgten, wo Silk knapp und Evakuierung fern war. Ihr Dienst klang nach Technik, war aber vor allem eine Reihenfolge: Wer zuerst behandelt wurde, wer warten musste, wer nur noch begleitet werden konnte.
 
 Cross stand am Tor und sah zu, wie PanOceania und Shindenbutai sich in eine Reihe stellten, und sagte zu Mara, nur für sie: „Ein Bild, Voss. Machen Sie es wahr, oder bringen Sie die Menschen zurück. In dieser Reihenfolge, falls jemand fragt. In umgekehrter, falls es ernst wird.“
 

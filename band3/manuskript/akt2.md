@@ -284,6 +284,8 @@ Am Nachmittag kam Kholods Stimme an Bord, ohne Körper: Audit in achtundvierzig 
 
 Yara stand in der Tür, Noa auf der Hüfte, und ihr Gesicht wurde zu einer geschlossenen Tür. Miriam Kade, die Reverend Healer, legte ihr eine Hand auf den Arm, ohne zu trösten, nur um zu halten. Céleste Arnaud sah Kholods Stimme an, als könnte sie sie durch das Comlog hindurch herausfordern.
 
+Miriam war eine **Reverend Healer**, eine von Bakunins Heilerinnen und Seelsorgerinnen, die Wunden nähten und dabei Fragen stellten, vor denen man sich nicht mit Verbänden schützen konnte. Céleste gehörte zu den **Reverend Moira**, den Krieger-Priesterinnen desselben Schiffs, getarnt, schnell und gefürchtet, Frauen, bei denen ein Gebet und ein Schuss keine Gegensätze waren. Zwischen beiden lag kein Streit um Glauben. Es lag die ältere, härtere Frage, wer einen Menschen rettete: die Hand, die hielt, oder die, die traf.
+
 „Achtundvierzig Stunden“, sagte Kholod. „Dann zähle ich. Bringen Sie mir Mario, oder bringen Sie mir die Liste mit fünfzehn Namen. Eines von beiden fehlt mir. Eines von beiden werde ich finden.“
 
 Die Verbindung endete. Man hörte Noas Atem. Elena stellte Suppe auf den Tisch, als wäre Essen eine Antwort auf Bilanz.

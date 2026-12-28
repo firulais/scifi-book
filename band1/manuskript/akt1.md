@@ -28,6 +28,8 @@ Mara wollte lachen und konnte nicht. Sie nahm ihm die Tasche ab. Er ließ es zu,
 
 Ihr Comlog vibrierte. Dienst. Natürlich Dienst. Es vibrierte immer, wenn sie gerade ein Mensch war. Auf dem Display: Hauptmann Ibarra. Tomas sah es auch. Er sah immer alles und tat dann so, als hätte er nichts gehört.
 
+Acontecimento war eine grüne, nasse Welt, und Porto Azul, ihre Hafenstadt, roch an solchen Abenden nach Regen, Diesel und Blüten, die niemand benennen konnte. Neoterra, die glänzende Hauptstadt, in die ihre Mutter gegangen war, lag gefühlt weiter weg als jeder andere Ort, obwohl man von hier aus fast alles erreichen konnte, wenn man Geld hatte. Ihr Comlog dagegen war immer nah: Telefon, Ausweis, Brieftasche und Dienstausweis in einem, das wusste, wo sie war, wem sie schrieb und ob sie ihre Rechnungen bezahlte. Soldaten hassten es, weil Vorgesetzte es liebten, und Mara hasste es an Abenden wie diesem, weil es nie fragte, ob sie gerade Schwester oder Leutnantin sein wollte.
+
 „Geh ran“, sagte er leise. „Oder drück weg. Aber steh nicht da wie Papa vor einer Tür, die er nicht öffnen will.“
 
 Mara spürte die Dienstmarke ihres Vaters in der Tasche, kalt durch den Stoff. Sie musste sich entscheiden, und zwar jetzt, hier, im Regen, vor ihrem Bruder.
@@ -43,6 +45,8 @@ Mara spürte die Dienstmarke ihres Vaters in der Tasche, kalt durch den Stoff. S
 „Voss.“
 
 „Leutnant.“ Ibarra klang, als hätte er seit zwei Tagen nicht geschlafen. Vielleicht hatte er das auch nicht. „Problem am Hafen von Porto Azul. Container, Zollplombe, ALEPH sagt leer und sauber. Unsere Sensoren sagen warm. Siebenunddreißig Grad. Du schaust dir das an. Jetzt.“
+
+ALEPH sagte das, also stimmte es in den Akten, und was in den Akten stimmte, war für viele schon die Wahrheit. Die künstliche Intelligenz wachte über Verkehr, Häfen, Krankenhäuser und Kriege, freundlich wie eine Mutter, die alle Briefe las, und wenn sie etwas prüfte, hieß das Audit: höflich im Ton, unerbittlich in der Sache, eine Rechnung, die man nicht wegdiskutieren konnte. Mara vertraute ALEPH ungefähr so weit, wie man Wetter vertraute — es war da, es war mächtig, und es fragte nie, wen es nass machte.
 
 Mara sah zu Tomas. Er untersuchte den Regen, als wäre er ein Gutachten.
 
@@ -177,6 +181,8 @@ Denis Adeyemi wartete unter einer Plane, das Deck unter dem Arm, müde wie ein a
 „Fusilierin Park?“
 
 „Hier.“ Lina Park, neunzehn, neu, zu mutig, trat aus dem Schatten eines Stapels. Im Helm steckte, unsichtbar für alle außer ihr, das Foto ihrer Freundin June. „Container steht Reihe neun. Plombe intakt. ALEPH sagt leer. Sensor sagt siebenunddreißig Grad und —“ Sie schluckte. „Er pulsiert, Leutnant. Langsam. Wie ein Herz, das sich Mühe gibt, leise zu sein.“
+
+Fusilierin — so hieß bei ihnen die einfache Infanteristin, das Rückgrat jeder Truppe, ausgebildet für alles und bezahlt für wenig. Die Alten sagten, ein Fusilier sei der Mensch, der noch da sei, wenn die Spezialisten schon Pläne machten, und Lina, neunzehn und zu mutig, wollte genau dieser Mensch sein. Mara hätte sie am liebsten nach Hause geschickt und brauchte sie zugleich hier, was vermutlich die ehrlichste Beschreibung von Führung war, die sie kannte.
 
 Mara sah die Reihe entlang. Der Container war nichts Besonderes: Rost, ein verblasstes Kliniklogo, eine Zollplombe, die glänzte wie ein neues Schloss an einer alten Tür. Genau das machte ihn verdächtig. In Porto Azul war nichts sauber ohne Grund. Die anderen waren auch da, irgendwo zwischen den Reihen, und Mara kannte sie kaum besser als die Namen auf einer Dienstliste.
 
@@ -320,6 +326,8 @@ Das Klopfen kam wieder. Dreimal. Pause. Dreimal. Dann nichts, als hätte drinnen
 
 Mara legte die Hand an den Container. Der Stahl war warm wie eine Stirn mit Fieber. Sie dachte an Tomas, an seine linke Hand, an Selins Klinik ohne Namen, an Ibarras Pause am Telefon, die zu lang gewesen war.
 
+Selins Klinik ohne Namen war der Ort, an den Leute gingen, wenn ein offizielles Krankenhaus zu viele Fragen stellte oder zu viel Geld verlangte: kein Schild, keine Zulassung an der Wand, nur Suppe, Desinfektion und Hände, die halfen, bevor sie rechneten. Und irgendwo in dieser Stadt lag Silk bereit oder wurde gehandelt, der Stoff, aus dem neue Körper für alte Erinnerungen und Heilung für Reiche gemacht wurden, zu Preisen, die Familien ruinierten. Wer Silk hatte, entschied, wer weiterlebte; wer keins hatte, betete oder zahlte, und Mara kannte beide Sorten Beten aus der eigenen Küche.
+
 „Wir antworten“, sagte sie. „Aber vorsichtig. Denis, wie lange, bis die Hafenwache ihre Runde dreht?“
 
 „Zwölf Minuten. Wenn niemand Alarm schlägt. Wenn ALEPH weiter wegsieht. Wenn der Regen uns deckt.“ Denis sah auf sein Deck. „Viele Wenns, Mara. Das ist kein Plan, das ist ein Gebet mit Zahlen.“
@@ -357,6 +365,8 @@ Ein Lachen von drinnen, kurz und hässlich. „Gott sei Dank. Oder auch nicht.�
 „Da ist mein Sohn bei mir. Neun Jahre. Und ein Behälter, der ihn am Leben hält. Wenn ihr meldet, nehmen sie mir beides. Wenn ihr öffnet wie Soldaten, erschreckt ihr ihn, und sein Herz —“ Sie brach ab. „Sein Cube ist beschädigt. Sein Körper gibt auf. Verstehst du das, Leutnant mit den Regeln? Er kann nicht einfach sterben und wiederkommen wie eure Leute. Wenn er geht, geht er.“
 
 Mara schloss die Augen. Cube, Tod, Wiederkehr: Für die meisten war das Technik. Für diese Frau war es eine Tür, die sich nur einmal schloss.
+
+PanOceania, das war die Ordnung, in deren Blau sie stand: der größte Machtblock weit und breit, geboren aus Ozeanen, Kirchen und Banken, mit glänzenden Städten, guten Ärzten und einer Bürokratie, die ein Leben in Formularen ersticken konnte. Und der Cube, klein wie ein Daumennagel im Nacken, speicherte, wer man war, falls der Körper aufgab, damit man in einem neuen aufwachen und es Wiederkehr nennen konnte. Für Leute mit Geld und Rang war das Technik; für Yara war es eine Tür, die sich bei ihrem Sohn nur einmal schloss.
 
 „Hast du Kinder?“, fragte Yara.
 
@@ -740,7 +750,7 @@ Vorn summte das falsche Kinderlied, zwei Töne, und verstummte. Unten öffnete s
 
 Zwanzig Minuten. Mara sah auf die Uhr, ohne die Zahlen wirklich zu lesen. Hinter der Containertür atmete ein Kind zu schnell, vor ihr standen drei Menschen, die alle auf ihren Befehl warteten, und irgendwo über den Stapeln lag eine Stille, die sich wie Beobachtung anfühlte. Öffnen war keine Frage mehr. Nur noch: wie, und wer dafür zahlte.
 
-Lina stand links von ihr, Waffe gesenkt, Kinn oben. Fusilierin — so hieß in PanOceania die einfache Infanteristin, das Rückgrat jeder Truppe, ausgebildet für alles und bezahlt für wenig. Die Alten sagten, ein Fusilier sei der Mensch, der noch da sei, wenn die Spezialisten schon Pläne machten. Lina war neunzehn und wollte genau dieser Mensch sein. Mara hätte sie am liebsten nach Hause geschickt und brauchte sie zugleich hier.
+Lina stand links von ihr, Waffe gesenkt, Kinn oben: Fusilierin, neunzehn, und immer noch entschlossen, der Mensch zu sein, der da war, wenn andere Pläne machten. Mara hätte sie am liebsten nach Hause geschickt und brauchte sie zugleich hier.
 
 „Wir öffnen“, sagte Mara. „Langsam. Kein Licht in Noas Augen, keine Hand an einer Waffe, kein Wort über Festnahme, solange er atmet. Denis, Strom und Kühlung bleiben stabil, egal was passiert. Rui, Sie kennen das Schloss. Lina, du hältst Abstand und das Boot bereit.“
 
@@ -768,7 +778,7 @@ Rui kniete vor dem Schloss wie vor einem Altar, an dem er nicht mehr beten durft
 
 Mara stellte ihr Comlog auf stumm, bevor es wieder vibrieren konnte.
 
-Jeder in der Human Sphere trug so ein Ding: Telefon, Ausweis, Brieftasche, Dienstausweis und Verräter in einem. Das Comlog wusste, wo man war, wem man schrieb und ob man seine Rechnungen bezahlte. Soldaten hassten es, weil Chefs es liebten. Mara hasste es heute, weil Ibarra in zwanzig Minuten darin auftauchen und eine Antwort verlangen würde, die sie noch nicht hatte.
+Jeder trug so ein Ding, und Mara hasste ihres heute besonders, weil Ibarra in zwanzig Minuten darin auftauchen und eine Antwort verlangen würde, die sie noch nicht hatte.
 
 Das Schloss klickte. Kein Alarm. Nur ein Seufzen aus der Hydraulik, als die Tür sich einen Spalt weiter öffnete und warme Luft herauskam, die nach Desinfektionsmittel, Schweiß und Angst roch.
 
@@ -883,6 +893,8 @@ Yara saß auf der Decke, Noa halb in ihrem Schoß, der Behälter summend daneben
 *Kipppunkt: W20 gegen 11, ob Noa stabil bleibt, bis sie sich bewegen. Ruis Weg, Denis' Daten oder Yaras Vertrauen senken die Zielzahl auf 9. Gelungen: Zeit +1. Misslungen: Noa wird schwächer, Alarmstufe +1. Der Weg bleibt derselbe.*
 
 Mara spürte die Uhr wie eine Hand im Nacken. Ibarra kam. Die Wache drehte ihre Runde. ALEPH schwieg oder sah weg.
+
+Die Nomads, von denen Yara gesprochen hatte, lebten auf drei riesigen Schiffen und gehörten keiner Nation, was die Nationen ihnen nie verziehen. Händler, Techniker, Flüchtlinge und Schmuggler waren sie, laut, stolz und allergisch gegen Befehle, und wer bei ihnen Zuflucht fand, fand Familie, die teilte, was sie hatte, und stritt, als wäre es ein Sport. Aber auch Familie hatte Grenzen, wenn ein Kind starb und alle zusehen mussten — und Silk, das hatten selbst sie nicht genug.
 
 „Wir brauchen einen Weg“, sagte Mara. „Und Informationen, bevor wir laufen. Denis, was steht im Ledger? Rui, wohin führt dein Notausgang? Yara, wer wartet in der Klinik? Lina, du sicherst die Reihe. Niemand meldet irgendetwas, bis ich es sage.“
 

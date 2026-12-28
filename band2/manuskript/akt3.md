@@ -941,6 +941,8 @@ Mara sprach die Namen aus, die dieser Akt gekostet hatte: Jiro Takamine, Aiko Se
 
 „Morgen wird es schlimmer“, sagte Yuna. „Sandtrap, sagen die Aufklärer. Alle Seiten haben einen Plan.“
 
+**Sandtrap** nannten die Aufklärer eine Lage, in der das Gelände selbst zur Falle wurde: Sand, der Räder fraß, Stein, der Feuer in eine Richtung zwang, Hitze, die Zeit zu einer Waffe machte. Eine Sandtrap klappte nicht zu wie eine Tür. Sie wartete, bis alle Seiten ihre Pläne so fest gefahren hatten, dass niemand mehr zurück konnte, ohne Gesicht oder Menschen zu verlieren.
+
 „Dann schlafen wir heute“, sagte Mara. „Und morgen tragen wir, was kommt.“
 
 **[Weiter → 168]**

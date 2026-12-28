@@ -358,6 +358,8 @@ Mara legte die Hand an die Tür. Schön war das Licht der Klinik in der Nacht, w
 
 Denis saß im Serverraum zwischen Kabeln, die älter waren als seine Kinder, und hackte, wie er als Junge auf Varuna Computer aus Schrott gebaut hatte: geduldig, mit Witz als Abwehr, bis es ernst wurde und er still wurde.
 
+Varuna war die Wasserwelt, von der er kam: Fischerfamilie, Netze, die man zusammen flickt, weil einer allein sie nicht halten kann, und Boote, die mehr Flickwerk als Holz waren. Wer so aufwuchs, hörte in jedem System zuerst die Stelle, an der es leckte. Denis hörte sie auch hier, zwischen Kabeln, die älter waren als seine Kinder.
+
 „Behandlungsdaten kopieren“, murmelte er. „Ledger-Index, Zahler-Codes, keine Namen im Klartext. Haddad ist klug. Oder paranoid. Bei Ärzten ist das dieselbe Tugend.“
 
 Ein Fenster sprang auf: eine alte Aufzeichnung, ein Befehl, ein Name, den er einmal gelöscht hatte und dessen Entlastung er zu spät erfahren hatte. Seine Hände hielten inne. Das Papiernotizbuch in seiner Tasche fühlte sich schwer an wie ein zweites Herz.
@@ -714,6 +716,8 @@ Denis nickte, still, wie er wurde, wenn es ernst war. „Dann arbeiten wir wie M
 
 Draußen schrie eine Möwe über dem Hafen. Schön war das Licht auf dem Wasser. Der Preis lag in den Daten und wartete, gelesen zu werden.
 
+Ein Cube-Backup war die Sicherung dessen, was ein Cube trug: Erinnerungen, Persönlichkeit, das Muster eines Lebens, abgelegt gegen den Tod des Körpers. Wer Geld, Rang oder die richtige Kirche hatte, durfte hoffen, in einem neuen Körper aufzuwachen; wer keins hatte, für den war Sterben noch immer Sterben. Darum waren Listen darüber, wer ein Backup besaß und wer nicht, keine Buchhaltung, sondern eine Landkarte der Verwundbarkeit.
+
 **[1]** Denis sucht Cube-Backups und Behandlungsdaten der Patienten. [Information: Cube, Schuld] → 94
 **[2]** Mara kehrt zu Haddad und Selin in die Klinik zurück. [Beziehung: Haddad–Selin–Mara] → 95
 **[3]** Tomas entscheidet über seine Behandlung, Carla an seiner Seite. [Beziehung: Tomas–Carla, Autonomie] → 96
@@ -726,7 +730,7 @@ Denis fand keine Namen zuerst. Er fand Zeitstempel.
 
 „Cube-Backups“, murmelte er. „Nicht von allen. Von denen, die es sich leisten konnten oder für die jemand zahlte.“
 
-Ein Cube-Backup war für viele Menschen in der Human Sphere so selbstverständlich wie ein Ausweis und so intim wie ein Tagebuch: Erinnerungen, Persönlichkeit, das Muster eines Lebens, gesichert gegen den Tod des Körpers. Wer Geld, Rang oder die richtige Kirche hatte, durfte hoffen, in einem neuen Körper aufzuwachen. Wer Atek war, arm, namenlos oder ein Kind mit beschädigtem Cube wie Noa, für den war Sterben noch immer Sterben.
+Für viele war so ein Backup selbstverständlich wie ein Ausweis und intim wie ein Tagebuch. Wer Atek war, arm, namenlos oder ein Kind mit beschädigtem Cube wie Noa, für den war Sterben noch immer Sterben.
 
 „Sie verkaufen keine Backups“, sagte Denis. „Noch nicht. Aber sie markieren, welche Patienten welche haben. Tomas: keins, zu teuer, zu krank, zu ehrlich. Noa: beschädigt. Beatriz: keins. Der nicht-menschliche Name: kein Cube, aber eine Silk-Dosis für Erinnerung. Als hätte jemand versucht, ein Gedächtnis ohne Maschine zu retten.“
 
@@ -851,6 +855,8 @@ Mara rief ihre Mutter an, weil Ibarras Schweigen sie an ein älteres Schweigen e
 „Mutter.“
 
 Neoterra lag hinter ihr wie eine Postkarte: Türme aus Glas und Verträgen, Firmen, die den Himmel mieteten, und unten, unsichtbar für die Kamera, Ateks und andere, die in PanOceania lebten, ohne ganz dazuzugehören. Schön war diese Welt, wenn man sie von oben sah. Von unten hatte sie Preise, die niemand auf die Postkarte schrieb.
+
+Ateks nannte man die Menschen, die in PanOceania lebten, ohne verlässlichen Zugang zu der Technik, die andere unsterblich, gesund oder wenigstens sichtbar machte. Keine gesicherte Erinnerung gegen den Tod, keine teure Behandlung, oft nicht einmal ein Ausweis, den ein System anerkennen wollte. Sie pflegten, strickten, zahlten bar und verschwanden aus Statistiken, die nie für sie gemacht worden waren, während über ihnen die Türme Glas und Verträge in den Himmel hielten.
 
 „Tomas’ Behandlung“, sagte Mara. „Zahlst du über eine Stiftung?“
 

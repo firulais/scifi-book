@@ -1180,6 +1180,8 @@ Mei-Lin wartete in ihrem Laden, Tee und Öl, und hielt Wort, wenn sie bezahlt wu
 
 „Dann sehen wir es“, sagte Mara. „Sehen nur vorher. Löschen, zerstören, verhandeln — später. In dieser Reihenfolge.“
 
+Sepsoris — das Wort allein ließ den Raum kälter werden, obwohl niemand es laut ausgesprochen hatte. Man flüsterte von einer Waffe, die nicht Körper tötete, sondern Willen, die Menschen zu Marionetten machte, die lächelten und gehorchten, ohne noch urteilen zu können. Davor fürchteten sich alle, Soldaten wie Mütter, weil es das Gegenteil von Gewissen war: Gehorsam ohne einen Menschen darin.
+
 Sie dachte an Tomas, der Ja gesagt hatte, an Selin, die Information erhalten hatte, an Aisha, die keine Auslassungen mehr duldete, an June, die ein Herz geschickt hatte, an eine Fremde im Grün, die nicht geschossen hatte. Alle trugen Namen. Alle zahlten Preise. Die Anlage rettete Noa und Tomas und tötete andere durch Verrat, und es gab keinen sauberen Weg, nur Entscheidungen, deren Folgen man trug.
 
 Draußen regnete es. Die Anlage leuchtete. Morgen Nacht würde der Name den Besitzer wechseln, wenn niemand ihn hielt — oder er würde gehalten werden, von Händen, die gelernt hatten zu tragen statt zu löschen.

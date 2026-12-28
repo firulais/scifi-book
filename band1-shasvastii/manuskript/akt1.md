@@ -382,6 +382,8 @@ Ithil wiederholte ihn sofort, lautlos, die Lippen formten ihn nach. „Yara.“
 
 Die Leutnantin fragte nach dem Kind. Yara antwortete mit einer Wahrheit, die selbst oben auf den Containern wehtat: ein Sohn, neun Jahre, ein beschädigter Cube, ein Behälter, der ihn am Leben hielt. Wenn die Menschen meldeten, nähmen sie ihr beides. Wenn sie öffneten wie Soldaten, erschreckten sie ihn, und sein Herz — sie brach ab. Manche Sätze musste man nicht beenden. Der Regen beendete sie.
 
+Ein Cube war die menschliche Antwort auf das Vergessen: ein kleines Ding im Körper, das Erinnerung und Persönlichkeit festhielt, damit Sterben nur ein Umzug in einen neuen Körper war — wenn man sich den Umzug leisten konnte. War er beschädigt, krankte nicht nur ein Kind, sondern alles, was von ihm übrig bleiben sollte. Ithil verstand das zu gut; Shasvastii hatten keinen Cube, nur Namen in den Mündern der Lebenden, und sie hielt Yaras Namen fest, als könnte Festhalten allein schon retten.
+
 Sshaes Gerät vibrierte in der Tasche, einmal, zweimal. EI. Sie nahm es nicht heraus. Noch nicht. Unten verhandelte eine Frau mit Regeln, drinnen eine Mutter mit Angst, und oben lag eine Zelle, die einen Befehl hatte, der zu beiden nicht passte.
 
 „Was tun wir?“, flüsterte Ithil.
@@ -535,6 +537,8 @@ Unten sprach Yara wieder, und ihre Stimme klang, als hätte sie etwas gehört, d
 ## 19
 
 Yara sprach, und die Zelle hörte zu, ob sie wollte oder nicht. Ihr Sohn hieß Noa, neun Jahre, baute Boote, die nicht schwammen, und war stolz darauf. Sein Cube war beschädigt seit einem Unfall auf einem Schiff. Die Nomaden hatten geholfen, so weit sie konnten. Die Klinik ohne Namen sagte: Silk oder Abschied. Also hatte Yara Silk besorgt. Oder Silk hatte sie besorgt. Sie wusste nicht mehr, wer wen gekauft hatte.
+
+Die Nomaden waren Menschen, deren Heimat nicht auf Boden lag, sondern auf Schiffen: Familien, Werkstätten und ganze Leben, die weiterzogen, statt sich festketten zu lassen. Sshae beneidete sie manchmal um diese Freiheit und misstraute ihr im selben Atemzug, denn wer immer gehen konnte, musste nie lernen, was Bleiben kostete. Dass sie Yara geholfen hatten, sagte ihr mehr als jede Flagge: Hilfe ohne festen Ort war vielleicht die ehrlichste Art, die Menschen kannten.
 
 „Silk“, flüsterte Ithil. „Das ist die Medizin? Das, was Menschen aus —“ Sie brach ab. Jeder kannte die Geschichten. Niemand sprach sie gern zu Ende.
 

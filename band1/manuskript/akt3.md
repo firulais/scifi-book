@@ -534,6 +534,8 @@ Die Unterschriften lagen nebeneinander wie Zwillinge, einer lebendig, einer tot.
 
 Wer JSA nur als Kürzel kennt, darf diesen Absatz überspringen: Die Japanische Separatistenarmee steht für einen stolzen, verwundeten Neuanfang, Soldaten mit scharfer Ehre und langer Erinnerung, die sich von Yu Jing losgerissen haben und seitdem beweisen müssen, dass Freiheit auch Rechnungen bezahlt. Im Hafen lag ein JSA-Frachter, dessen Kapitänin gerade lautstark erklärte, ihre Crew werde nicht als Sündenbock für PanO-Probleme herhalten — ein Satz, den Mara in diesem Moment tief verstand.
 
+Yu Jing dagegen war das große Reich, von dem sie sich losgerissen hatten: Familie und Ehre auf der einen Seite, ein Staat auf der anderen, der Ordnung versprach und Gehorsam dafür nahm. In Porto Azul kannte man Yu Jing weniger von Karten als von Händlern, die zwischen PanO-Geld und fremden Wünschen lächelten, bis niemand mehr wusste, wem ihr Lächeln gehörte. Mara verstand das besser, als ihr lieb war; auch ihre Ordnung nahm Gehorsam und nannte es Fürsorge, wenn sie gut gelaunt war.
+
 „Alle wollen einen Schuldigen mit fremdem Gesicht“, sagte Claire. „Rui, die JSA-Crew, ein Helot, ein Zollbeamter mit Schulden. Wegwerfware hat viele Uniformen.“
 
 Mara schickte Ibarra die Bilder. „Sag der Hafenleitung: Wenn sie Rui nennen, nennen sie eine Lüge. Ich unterschreibe das. Mit meinem Namen, nicht mit seinem.“
@@ -645,6 +647,8 @@ Lina stand neben Paulo und sah auf ihre Hände. „Ich habe noch nie auf einen M
 „Gut“, sagte Paulo. „Wenn es sich je leicht anfühlt, komm zu mir. Dann trinken wir Tee und du suchst dir einen anderen Beruf.“
 
 Draußen fuhr ein Zug in den Hafen ein, langsam, mit Containern voller Medikamente für die Klinik. Irgendwo an den Gleisen glänzte etwas Frisches im Regen, das nicht glänzen sollte.
+
+Manche Namen sprach man in Porto Azul nur leise, und Speculo war einer davon: Infiltratoren, die fremde Haut und fremde Leben tragen konnten, deren Waffe nicht die Klinge war, sondern das Vertrauen derer, die sie für einen der Ihren hielten. Selbst die, von denen sie kamen, sprachen leise über sie, weil eine Speculo immer auch eine Frage war: Wer bist du, wenn niemand dein wahres Gesicht kennt? Mara hatte keine Antwort darauf, nur eine Stadt voller Gesichter, denen sie jeden Tag vertraute.
 
 *Zustand: Hafenarbeiter fordern Wahrheit, ALEPH-Audit eskaliert Deutung, Zug mit Medikamenten kommt, Gleise verdächtig.*
 

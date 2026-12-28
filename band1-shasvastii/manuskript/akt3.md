@@ -120,6 +120,8 @@ Wer O-12 nur als Kürzel auf Ausweisen kennt, darf diesen Absatz überspringen: 
 
 *Zustand: Tarnung gut, EI-Druck steigt, Information: O-12-Frau im Spiel, Muster bekannt, Zeit läuft, Ruis Handy vibriert.*
 
+Menschen fingen einander selten mit Ketten; sie fingen einander mit Hilfe. Erst schrieb ein Chatbot, freundlich und diskret, wie ein Freund ohne Gesicht, dann meldete sich im Messenger ein Mensch, der Verständnis versprach, und bezahlt wurde in Krypto, kleinen Beträgen in eine Wallet, eine Geldbörse ohne Bank und ohne Namen, die man leichter leugnen konnte als Scham. Jeder Schritt war nur ein kleiner, nur ein Tor, nur eine Stunde, bis aus Schulden ein Auftrag wurde und aus einem Mann eine Unterschrift, die andere vorzeigen konnten.
+
 **[1]** Die O-12-Frau beobachten — was weiß sie, und was verschweigt sie (Zustand: Information oder Misstrauen steigt). → 120
 **[2]** Rui vor der nächsten Nachricht schützen, ohne gesehen zu werden (Zustand: Beziehung Ithil–Rui, Gefahr für die Tarnung). → 121
 **[3]** Der Messenger- und Krypto-Spur folgen, soweit eine Zelle ohne Hände im Netz folgen kann (Zustand: Information, EI-Druck). → 122
@@ -340,6 +342,8 @@ Vorn war schon am Kai, die Hand auf der losen Platte, wartend auf ein Schweigen,
 
 Sie verteidigten die Wasseranlage wie einen Krankenraum: keine lauten Befehle, keine unnötigen Lichter, jeder Handgriff zweimal geprüft. Nur waren sie nicht die, die verteidigten. Sie lagen im Rohrschatten und sahen zu, wie Paulo Serra die Hand auf ein Ventil legte, als wäre es ein Puls, wie die junge Fusilierin am Tor stand und ihre Angst wie ein Gewehr hielt — gesichert, bereit, zu schwer für ihre Hände.
 
+Eine Fusilierin war keine Heldin aus den Geschichten, sondern einfache menschliche Infanterie: Gewehr, Posten, ein Tor, das jemand halten musste, weil Befehle selten selbst im Regen standen. Ithil sah weniger die Uniform als die junge Frau darin, die ihre Angst nicht versteckte und trotzdem nicht wegging. Das machte sie gefährlicher und schützenswerter zugleich, und Ithil hasste, wie leicht beides in einem Menschen Platz hatte.
+
 „Wenn er kommt“, flüsterte Ithil, „der Mann mit dem Modul, der Hinkende oder ein neuer, was tun wir? Zusehen, wie Paulo stirbt, weil die EI es Lernen nennt? Ich habe Paulos Namen gelernt. Ich habe seine Tochter gelernt, die ihn für unsterblich hält. Ich kann nicht mehr so tun, als wäre er Wetter.“
 
 „Dann bist du keine Beobachterin mehr“, sagte Sshae. „Dann bist du eine Zeugin. Zeugen sind gefährlicher als Soldaten, weil sie sich erinnern. Die EI fürchtet Zeugen mehr als Waffen. Darum nennt sie uns verzichtbar: Zeugen, die man wegwerfen kann, sind nur noch Daten.“
@@ -527,6 +531,8 @@ Am Morgen streikte der Hafen, ohne es Streik zu nennen. Marta Ilves stand vor Kr
 Die Zelle lag über der Halle, wo Kaffee, Regenjacken und Zorn rochen, und hörte zu, wie die Frau mit dem Zopf und der ruhigen Stimme keine Befehle gab, sondern Wahrheit teilte, soweit Wahrheit teilbar war: Rui Almeida ist nicht der Schuldige, den man euch verkaufen will. Wasseranlage und Energie waren Ziele, nicht Unfälle. Ein Raunen ging durch die Halle. Die O-12-Frau am Rand schrieb nichts auf, was bei ihr fast ein Kompliment war.
 
 Draußen fuhr ein Zug in den Hafen ein, langsam, mit Containern voller Medikamente für die Klinik. Irgendwo an den Gleisen glänzte etwas Frisches im Regen, das nicht glänzen sollte. Vorn roch es, bevor er es sah: heißes Metall, ehrliche Arbeit und darunter Geduld. Othae sortierte Samen. Sshae zählte Namen. Die Zelle hatte eine Botschaftshälfte verbrannt, ein Botenhandy erbeutet und einen Befehl teilweise verweigert, und der Morgen verlangte schon die nächste Entscheidung, wie ein Hafen, der nie genug Hände hatte und trotzdem alle wegwerfen wollte.
+
+Eine Speculo war eine von ihnen und doch nie ganz sie selbst: Sie trug fremde Haut und fremde Leben, Stimme, Gang und Gewohnheiten, bis selbst Freunde sie für die Ihren hielten. Sshae fürchtete Speculo nicht, weil sie logen — Lügen war Handwerk —, sondern weil irgendwann niemand mehr sicher wusste, wer unter der Haut noch wartete und ob er noch nach Hause wollte. Ein fremder Duft in der Stadt konnte also eine Schwester sein, eine Warnung oder ein Köder mit ihrem Gesicht.
 
 *Zustand: Hafenarbeiter fordern Wahrheit, ALEPH-Audit eskaliert Deutung, Zug mit Medikamenten kommt, Gleise verdächtig, EI-Druck hoch.*
 

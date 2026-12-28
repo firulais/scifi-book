@@ -40,6 +40,8 @@ Sshae folgte als Letzte und zählte Ausgänge, wie andere Leute Gebete zählten.
 
 Vorn hob eine Hand. Über ihnen Schritte, ein Wachmann, ein Husten, das Klicken eines Comlogs. Alle hielten den Atem an, auch Othae, auch Ithil, die sonst nie still war. Der Regen tat seine Arbeit. Die Schritte gingen weiter.
 
+Ein Comlog war das kleine Gerät an Handgelenk und Ohr, mit dem Menschen einander erreichten, riefen, orteten und notfalls auslieferten, ohne sich je in die Augen zu sehen. Ithil fand es tröstlich und obszön zugleich: Niemand musste mehr allein sein, und niemand durfte es. Die Zelle dagegen schwieg und blieb beieinander, was langsamer war und ehrlicher und manchmal das Einzige, das sie noch von Verfahren unterschied.
+
 „Kameras blind an dieser Seite“, flüsterte Vorn. „Nicht lange. Menschen reparieren, was sie fürchten.“
 
 Sie stiegen in einen Wartungsraum, der nach Desinfektionsmittel und Geld roch. Drinnen summte der Kern. Sshae legte die Hand an die warme Wand und dachte an den Container in der ersten Nacht, an Wärme, die kein Feind war, und an einen Befehl, der Wärme nur als Ernte kannte.
@@ -137,6 +139,8 @@ Sie gingen hinein, durch eine Lücke in den Zuständigkeiten der Nacht, und niem
 ## 231
 
 Drinnen war die Anlage kleiner, als Sshae sie sich vorgestellt hatte, und dadurch schlimmer. Eine Raffinationshalle, Rohre wie Adern, ein warmer Behälter in der Mitte — der Kern, in dem die Charge reifte —, darüber ein Bildschirm, auf dem Zahlen liefen wie Wetter.
+
+Die Charge war die Silk-Menge, die in diesem Kern reifte — für die Menschen eine Ladung, fast wie Munition, etwas, das man zählte, bevor man es verteilte. Um Mitternacht sollte sie bereit sein: genug Heilung für wenige Wartende, genug Schuld für alle anderen, und eine Reinheit, die auf Bildschirmen stieg, als wäre Hoffnung eine Kurve. Sshae dachte an Noa und an all die Namen im Wartezimmer und hasste das Wort dafür, dass es trotzdem stimmte.
 
 Es war die Auktion. Lose: Behandlungsdaten, Cube-Fragmente, Bewegungsprofile. Namen darunter, halb anonymisiert, halb nicht. Vorn las mit, die Lippen bewegten sich nicht, aber seine Augen taten es. „Da“, sagte er plötzlich. „Unser Name. Falsch geschrieben. Und da — ein Männername, halb gelöscht, Behandlungsliste. Und Noa. Und Rui Almeida, Zoll, mit seiner Schuld und seinem Baby. Und Schichtpläne einer Klinik. Menschen verkaufen ihre eigenen Samen und nennen es Finanzierung.“
 

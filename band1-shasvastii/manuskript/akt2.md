@@ -144,6 +144,10 @@ Sshae stand auf. „Morgen Nacht. Zwei Uhr, Schichtwechsel. Ithil innen, Vorn Sc
 
 „Ich bleibe nirgends“, sagte Othae. „Ich warne. Das ist mein Posten.“
 
+Tot nannten sie einen Briefkasten, an dem nie jemand wartete: ein Ort, an dem man Zeichen ablegte und wieder ging, ohne sich zu begegnen, eine lose Platte, eine Kapellenmauer, ein Kratzer, der nur für einen Menschen ein Satz war. So blieben Namen ungesprochen und Wege unverbunden, und wer wartete, wusste nie, ob Schweigen Vorsicht bedeutete oder schon Trauer. Ithil hasste diese Orte und suchte sie trotzdem mit den Augen ab, jedes Mal, als könnte ein Zeichen auch für sie daliegen.
+
+Über der Zelle stand der Zellensprecher, eine Stimme ohne Gesicht, die den Druck der EI in Befehle übersetzte und Zweifel gern wie Verrat klingen ließ. Sshae kannte diese Stimme besser als manches Gesicht und vertraute ihr weniger, denn ein Gesicht konnte zögern, eine Stimme aus Pausen und Anweisungen musste es nicht. Trotzdem hörte sie hin, jedes Mal; irgendwo zwischen Befehl und Drohung musste doch ein Rest von ihnen selbst übrig sein.
+
 **[1]** Ithil geht noch einmal als Patientin hinein und lernt die Klinik von innen. [Information: innen, Beziehung: Ithil–Menschen] → 64
 **[2]** Vorn kartiert Dächer, Patrouillen und den Wachmann Paulo. [Tarnung: Vorn, Information: außen] → 65
 **[3]** Sshae sucht über den toten Briefkasten, was der Zellensprecher wirklich will. [EI-Druck: Zellensprecher, Information] → 66
