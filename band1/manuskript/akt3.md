@@ -1,4 +1,4 @@
-# Akt 3 — Wegwerfagenten
+# Akt 3: Wegwerfagenten
 
 *Deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffiziell, eigener Text, eigene Figuren. Keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -61,6 +61,8 @@ Er schob ihr einen Ausdruck zu, zerknittert. Zeitfenster, Tor drei, Kran sieben.
 Mara faltete das Papier. Beweise waren ein Anfang. Sie waren auch eine Drohung, die jetzt bei ihr lag statt bei ihm.
 
 *Zustand: Beweise +1 (geändertes Zeitfenster, Wallet), Beziehung Rui: Angst und Dankbarkeit, Alarmstufe steigt leicht.*
+
+Denis sagte einmal, Flamestrike habe ihn gelehrt, dass Menschen auch im Alien-Krieg zuerst gegeneinander kämpften. Mara hatte gelacht, damals. Jetzt, als Wegwerfagenten mit fremden Befehlen, verstand sie den Satz anders: Die Politik war immer der eigentliche Gegner gewesen, die Aliens nur das Wetter, in dem sie stattfand.
 
 **[Weiter → 119]**
 

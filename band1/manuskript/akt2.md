@@ -62,6 +62,8 @@ Aisha sah ihn lange an. Sie war klug und müde, und beides machte sie gefährlic
 
 Denis schrieb in sein Papiernotizbuch: *Aisha weiß es. Jetzt muss ich es auch wissen.*
 
+In der Klinik dachte Mara an die alten Nachrichten vom Paradiso-Krieg, an Verwundete, die zurückkamen, weil Silk und Cube es bezahlten, und an die anderen, deren Namen nur in Akten weiterlebten. Resurrection war nie Gnade gewesen. Es war eine Rechnung mit Wartezeit. Hier, ohne Namen an der Tür, galt dieselbe Rechnung, nur kleiner und schmutziger.
+
 **[Weiter → 63]**
 
 ## 60

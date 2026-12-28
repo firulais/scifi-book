@@ -84,6 +84,8 @@ Ithil wurde still, und ihre Wangen färbten sich dunkler. „Wenn ich zurückkom
 
 Aber sie wusste: Ithil hatte die Frage nicht vergessen. Sie trug sie jetzt mit sich wie einen zweiten Behälter. Und am Dschungelrand, wo Menschen einen toten Briefkasten fütterten, würde die Frage eine Antwort verlangen — von Ithil selbst, nicht von der Lehre.
 
+Lina erinnerte sich an die Nachrichten vom Uprising, an japanische Uniformen, die plötzlich eine Aussage waren, und an ihren Vater, der am Tisch geschwiegen hatte. Sie war zu jung gewesen, um Partei zu ergreifen, und alt genug, um das Schweigen zu behalten. Samen, dachte sie, waren auch so: Man sah ihnen nicht an, wem sie gehörten.
+
 **[Weiter → 175]**
 
 ## 172

@@ -58,6 +58,8 @@ Petra sah auf. Etwas in Linas Gesicht — neunzehn, nass, zu mutig — machte si
 
 Im Wartezimmer saßen vier Menschen und schwiegen wie in einem Bus, der nirgendwo hielt. Eine alte Frau hielt eine Kinderjacke. Ein Mann übte, seine Hand still zu halten, und verlor. Lina setzte sich und begriff: Das hier war keine Verbrecherhöhle. Das war ein Wartezimmer. Das machte es schlimmer. Über den Lautsprecher, ganz leise, eine Stimme: „Charge sieben, Mitternacht. Auktion läuft.“
 
+Ibarra hatte Wotan nie erzählt, nur einmal gesagt, ein Tor und eine Akte hätten gereicht, um kleine Leute groß zu machen und große klein. Mara verstand jetzt, warum er Warnungen wie Rechnungen schrieb. Wer die Wahrheit gegen den Befehl stellte, zahlte zuerst selbst.
+
 **[Weiter → 231]**
 
 ## 228

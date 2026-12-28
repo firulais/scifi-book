@@ -81,7 +81,7 @@ def roman2(figuren):
     akte=[]
     for nr in range(1,6):
         text=(ROOT/f"band2/manuskript/akt{nr}.md").read_text(encoding="utf-8")
-        titel=text.splitlines()[0].lstrip("# ").strip()
+        titel=H.akt_titel(nr,text.splitlines()[0])
         teile=re.split(r"^## (\d+)\s*$",text,flags=re.M); abschnitte=[]; akt_figuren=[]
         for i in range(1,len(teile),2):
             n,body=int(teile[i]),teile[i+1]; entscheidungen=[];rest=[]
@@ -99,7 +99,7 @@ def roman2(figuren):
             tr=treffer(body,figuren); akt_figuren.append(tr)
             inhalt=chips_feld(tr,"Figuren in diesem Abschnitt")+bild+H.md_html("\n".join(rest))+wahl+wirkung
             abschnitte.append(H.details(H.abschnitt_titel(n,haupt),inhalt,id_=f"abschnitt-{n}"))
-        akte.append(H.details(H.esc(titel),spotify(nr)+figuren_akt(akt_figuren)+"".join(abschnitte)+H.pseudo_mission(2,nr),offen=(nr==1)))
+        akte.append(H.details(H.esc(titel)+H.lesezeit_span('band2/manuskript',nr),spotify(nr)+figuren_akt(akt_figuren)+"".join(abschnitte)+H.pseudo_mission(2,nr),offen=(nr==1)))
     erst=H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
     zustand=H.md_html((ROOT/"band2/ZUSTANDSBLATT.md").read_text(encoding="utf-8"))
     inhalt=(H.figure("assets/img/titel-paper-flag.webp","Titelbild Paper Flag · Mara Voss und Akari Tanabe auf Shinju.")
@@ -117,7 +117,7 @@ def missionen2():
     for part in parts[1:]:
         m=re.match(r"# (Mission \d[^\n]*|Anhang[^\n]*)",part)
         titel=m.group(1) if m else "Mission"
-        body=H.md_html(part)
+        body=(H.figure(f"assets/img/mission-band2-{mm.group(1)}.webp", f"Stimmungsbild Mission {mm.group(1)}: beide Teams am Schauplatz.") if (mm:=re.match(r"# Mission (\d)",part)) else "")+H.md_html(part)
         mm=re.match(r"# Mission (\d)",part)
         if mm:
             svg=svgs[int(mm.group(1))]
