@@ -1,4 +1,4 @@
-# Band 3: Two Lieutenants — Akt 3: Zwei Befehle
+# Akt 3: Zwei Befehle
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -73,6 +73,8 @@ Die Bakunin-Kapelle war kein Raum, der tröstete. Sie war ein Raum, der zuhörte
 Die Kerzen flackerten in der Lüftung. Mara dachte an Tomas, an Dosen, die gestreckt wurden, an Entscheidungen, die rein aussahen und trotzdem jemanden kosteten. „Was, wenn Abbruch die Familien verrät, die du schützen willst?“
 
 Tobias sah auf seine Hände. „Dann trage ich das. Aber ich trage es lebend, und sie auch. Lucia trägt ihre Toten wie Orden. Ich habe genug Orden gesehen. Sie rosten in Schubladen, während Witwen die Miete zahlen.“
+
+Zwei Befehle, dachte Mara, und erinnerte sich an Treason als Warnung aus Dire-Foes-Akten: Friendly Fire als Auslöser, Wahrheit als Munition. Sie hatte Porto Azul als Akte mitgebracht, nicht als Ruhm. Hier, zwischen Bakunin, Corregidor und Tunguska in einem Rumpf, war eine Akte ein Zuhause.
 
 **[Weiter → 119]**
 

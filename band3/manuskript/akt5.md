@@ -1,4 +1,4 @@
-# Band 3: Two Lieutenants — Akt 5: 293 Punkte
+# Akt 5: 293 Punkte
 
 *Abschnitte 225–280. Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -67,6 +67,8 @@ Lucia hörte auf zu kauen. Das war bei ihr ein Alarmzeichen. „Nadia braucht, d
 „Und du? Führst du sie in den Zugriff oder raus?“
 
 Lucia lächelte ohne Freude. „Ich führe sie zum Essen. Danach sehen wir, wer noch steht.“
+
+293 Punkte, dachte Lucia, und an Sandtrap und Shinju als Gegenwart, in der neue Armeen neue Namen bekamen, während alte Schiffe ihre Toten selbst zählten. Die fehlende Person auf der Liste war keine Zahl. Sie war der Preis dafür, dass jemand die Rechnung nicht zu Ende geschrieben hatte.
 
 **[Weiter → 231]**
 

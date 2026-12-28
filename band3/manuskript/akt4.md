@@ -1,4 +1,4 @@
-# Band 3: Two Lieutenants — Akt 4: Der Sin-Eater wartet
+# Akt 4: Der Sin-Eater wartet
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -71,6 +71,8 @@ Stille. Miriam lachte kurz, verletzt und ehrlich. „Tobias hat mich verlassen, 
 „Ich bleibe“, sagte Miriam. „Aber wenn du stirbst, lasse ich auf deinen Stein schreiben: Sie hatte recht und war unerträglich.“
 
 „Darauf trinke ich, wenn wir leben.“
+
+Anselm Vogt wartete, wie er immer wartete, und Ruth Kaminski dachte an den Paradiso-Krieg als ferne Front, die trotzdem jeden Cube und jede Angst auf dem Schiff bestimmt hatte. Sepsoris brauchte keinen Beweis. Verdacht reichte, um eine Liste zu schreiben.
 
 **[Weiter → 175]**
 
