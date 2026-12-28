@@ -41,6 +41,7 @@ from PIL import Image
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 from lesezeit import lesezeiten, lesezeit_text
+from baue_html import erst_register_links
 
 ROOT = Path(__file__).resolve().parent.parent
 HIER = ROOT / "band1-shasvastii"
@@ -273,7 +274,7 @@ FIGUR_SCRIPT = """
 .chip{display:flex;flex-direction:column;align-items:center;gap:4px;width:76px;background:none;border:none;color:inherit;cursor:pointer;font-size:12px}
 .chip img{width:66px;height:66px;object-fit:cover;border-radius:50%;border:2px solid var(--akzent)}
 .drei-bilder-roman{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:10px 0}
-.drei-bilder-roman img{width:100%;height:130px;object-fit:cover;border-radius:8px}
+.drei-bilder-roman img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
 .drei-bilder-roman figcaption{font-size:11px;opacity:.75;text-align:center}
 </style>
 <script>
@@ -383,7 +384,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
     zustand = ('<div class="zustand"><p>Wird lokal in deinem Browser gespeichert.</p>' + "".join(
         f'<label>{esc(f)}<input data-zustand="{esc(f)}"></label>' for f in zustand_felder) +
         md_html((HIER / "ZUSTANDSBLATT.md").read_text(encoding="utf-8")) + "</div>")
-    erst = md_html((HIER / "ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
+    erst = erst_register_links(md_html((HIER / "ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
 
     auswahl = ('<div class="gelesen-fortschritt"><p><strong>Track-Auswahl:</strong> '
                'Du liest den <strong>Shasvastii-Track</strong> — dieselbe Nacht in Porto Azul, '
@@ -409,14 +410,14 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
                      ("missionen.html", "1 Missionen"), ("roman2.html", "2 Roman"),
                      ("missionen2.html", "2 Missionen"), ("roman3.html", "3 Roman"),
                      ("missionen3.html", "3 Missionen"), ("charaktere.html", "Charaktere"),
-                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "Hörbuch")])
+                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch")])
     seite = f"""<!DOCTYPE html>
 <html lang="de" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roman Shasvastii-Track — Open or Burn</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261228b">
 </head>
 <body>
 <header>
@@ -434,7 +435,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=20261228b"></script>
 </body>
 </html>
 """
@@ -646,9 +647,9 @@ def patch_index(seiten, groesse):
     text = pfad.read_text(encoding="utf-8")
     karte = ("<!-- SHASVASTII-KARTE-START -->"
              '<div class="karte"><h2>Roman: Shasvastii-Track</h2>'
-             "<p>Dieselbe Nacht aus Sicht der Zelle: Sshae, Vorn, Ithil und Othae. "
-             "280 Abschnitte in fünf Akten, Entscheidungen als Links, Stimmungsbild je Abschnitt. "
-             "Spoiler-Warnung: erst einen Track zu Ende lesen, Missionen dazwischen spielen.</p>"
+             "<p>Dieselbe Nacht, die andere Seite: Sshae, Vorn, Ithil und Othae kämpfen um ihre Samen "
+             "und ihre Familie, während die Menschen näher kommen. Lies erst eine Seite zu Ende — "
+             "die andere verrät ihre Geheimnisse.</p>"
              '<a class="pdf" href="roman-shasvastii.html">Online lesen</a> '
              f'<a class="pdf" href="pdf/Open-or-Burn-Shasvastii.pdf" download>PDF herunterladen · {seiten} Seiten · {groesse}</a></div>'
              "<!-- SHASVASTII-KARTE-ENDE -->")

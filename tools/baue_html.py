@@ -153,6 +153,62 @@ def md_html(text, skip_prompt=True):
         out.append(f"<p>{inline(' '.join(para))}</p>")
     return "\n".join(out)
 
+def erst_register_links(html_text):
+    """Erstvorkommen-Register: Begriff und Abschnittsnummern als Sprunglinks
+    (#abschnitt-N, oeffne() in app.js klappt Akt/Abschnitt auf). Begriff
+    springt zur Haupttrack-Erklaerung, sonst zur ersten Erklaerung.
+    Regel Rinaldo 2026-12-28, gilt alle Baende/Folgebaende."""
+    muster = re.compile(r"(?<![\w/.-])(§\s*)?(\d{1,3})(?!\d)(?![\w])")
+    def nummer(text):
+        for m in muster.finditer(re.sub(r"<[^>]+>", " ", text)):
+            if text[:m.start()].rstrip().endswith(("Option", "Akt")):
+                continue
+            if 1 <= int(m.group(2)) <= 280:
+                return int(m.group(2))
+        return None
+    def zelle_links(zelle):
+        if '<a href="#abschnitt-' in zelle:
+            return zelle
+        def ersetze(m):
+            n = int(m.group(2))
+            if not 1 <= n <= 280:
+                return m.group(0)
+            return (f'<a href="#abschnitt-{n}" data-abschnitt="abschnitt-{n}">'
+                    f"{m.group(0)}</a>")
+        teile = re.split(r"(<[^>]+>)", zelle)
+        for i, teil in enumerate(teile):
+            if teil.startswith("<"):
+                continue
+            # "Option 3" / "Akt 3" sind keine Abschnittsnummern
+            teil = re.sub(r"\b(Option|Akt)(\s+)(\d{1,3})\b",
+                          lambda m: m.group(1) + m.group(2) + "\x00" + m.group(3), teil)
+            teil = muster.sub(ersetze, teil).replace("\x00", "")
+            teile[i] = teil
+        return "".join(teile)
+    def tabelle(m):
+        kopf, koerper = m.group(1), m.group(2)
+        ths = [re.sub(r"<[^>]+>", "", t) for t in re.findall(r"<th>(.*?)</th>", kopf, re.S)]
+        ziel_spalte = next((i for i, t in enumerate(ths)
+                            if "Erklärung" in t and "Haupttrack" in t), None)
+        if ziel_spalte is None:
+            ziel_spalte = next((i for i, t in enumerate(ths) if "eingeführt" in t), 1)
+        def zeile(zm):
+            zellen = re.findall(r"<td>(.*?)</td>", zm.group(1), re.S)
+            if not zellen:
+                return zm.group(0)
+            ziel = nummer(zellen[ziel_spalte]) if ziel_spalte < len(zellen) else None
+            if ziel is None:
+                ziel = next((nummer(z) for z in zellen[1:] if nummer(z)), None)
+            if ziel and '<a href="#abschnitt-' not in zellen[0]:
+                zellen[0] = (f'<a href="#abschnitt-{ziel}" '
+                             f'data-abschnitt="abschnitt-{ziel}">{zellen[0]}</a>')
+            zellen[1:] = [zelle_links(z) for z in zellen[1:]]
+            return "<tr>" + "".join(f"<td>{z}</td>" for z in zellen) + "</tr>"
+        koerper = re.sub(r"<tr>(.*?)</tr>", zeile, koerper, flags=re.S)
+        return f"<table><thead>{kopf}</thead><tbody>{koerper}</tbody></table>"
+    return re.sub(r"<table><thead>(.*?)</thead><tbody>(.*?)</tbody></table>",
+                  tabelle, html_text, flags=re.S)
+
 def bild(src: Path, zielname: str, max_breite=800):
     """Verkleinertes WebP nach html/assets/img, gibt relativen Pfad zurück."""
     ziel = IMG / zielname
@@ -189,7 +245,7 @@ def seite(titel, untertitel, inhalt, aktiv):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261228b">
 </head>
 <body>
 <header>
@@ -207,7 +263,7 @@ def seite(titel, untertitel, inhalt, aktiv):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=20261228b"></script>
 </body>
 </html>
 """
@@ -965,7 +1021,7 @@ def baue_roman(caps):
     zustand = ('<div class="zustand"><p>Wird lokal in deinem Browser gespeichert.</p>' + "".join(
         f'<label>{esc(f)}<input data-zustand="{esc(f)}"></label>' for f in zustand_felder) +
         md_html((ROOT / "band1/ZUSTANDSBLATT.md").read_text(encoding="utf-8")) + "</div>")
-    erst = md_html((ROOT / "band1/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
+    erst = erst_register_links(md_html((ROOT / "band1/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
     inhalt = (figure(bild(ROOT/"bilder/titel/titel-roman.webp","titel-roman.webp",1000),"Titelbild Roman · Mara Voss und Sshae im Regen von Porto Azul.")+'<p><button id="weiterlesen" type="button" hidden>Weiterlesen, wo du warst</button></p>'
               '<div class="lesespalte">' + "".join(akte) +
               details("Zustandsblatt", zustand) +

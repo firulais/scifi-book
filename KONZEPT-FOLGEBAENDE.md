@@ -52,7 +52,14 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
   (Vorschrift/Preis/Samen/Asche) sind die Brücke.
 - Erstvorkommen von Begriff, Gewohnheit, Einheit, Ort und Waffe als
   eigener lockerer Absatz im Roman, überspringbar für Kenner,
-  Register führen.
+  Register führen. Erklärung muss an der ersten Nennung auf dem
+  Haupttrack stehen (Rinaldo 2026-12-28), nicht nur abseits davon.
+- Erstvorkommen-Register in der Roman-HTML: Begriff und jede
+  Abschnittsnummer sind Sprunglinks zum Abschnitt (`#abschnitt-N`),
+  Begriff springt zur Haupttrack-Erklärung (sonst erste Erklärung);
+  Anklicken öffnet Akt und Abschnitt. Registerzahlen nach jeder
+  Textänderung gegen den Haupttrack prüfen, keine alten Zahlen
+  stehen lassen (Rinaldo 2026-12-28).
 
 ## Figuren und Charakterbuch
 

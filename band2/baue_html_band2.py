@@ -100,7 +100,7 @@ def roman2(figuren):
             inhalt=chips_feld(tr,"Figuren in diesem Abschnitt")+bild+H.md_html("\n".join(rest))+wahl+wirkung
             abschnitte.append(H.details(H.abschnitt_titel(n,haupt),inhalt,id_=f"abschnitt-{n}"))
         akte.append(H.details(H.esc(titel)+H.lesezeit_span('band2/manuskript',nr),spotify(nr)+figuren_akt(akt_figuren)+"".join(abschnitte)+H.pseudo_mission(2,nr),offen=(nr==1)))
-    erst=H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
+    erst=H.erst_register_links(H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
     zustand=H.md_html((ROOT/"band2/ZUSTANDSBLATT.md").read_text(encoding="utf-8"))
     inhalt=(H.figure("assets/img/titel-paper-flag.webp","Titelbild Paper Flag · Mara Voss und Akari Tanabe auf Shinju.")
       +'<div class="lesespalte">'+"".join(akte)+H.details("Zustandsblatt",zustand)+H.details("Erstvorkommen-Register",erst)+"</div>"
@@ -159,11 +159,11 @@ def main():
         idx=base/"index.html"; t=idx.read_text(encoding="utf-8")
         if "roman2.html" not in t:
             karten=('<div class="karte"><a href="roman2.html"><h2>Paper Flag — Roman Band 2</h2></a>'
-              '<p>280 Abschnitte auf Shinju, Mara Voss und die Shindenbutai.</p>'
+              '<p>Mara wird nach Shinju befohlen, wo Akari Tanabe und die Shindenbutai um Anerkennung kämpfen. Ehre, alte Narben und eine Flagge aus Papier — du entscheidest, was ein Name wert ist.</p>'
               '<a class="pdf" href="roman2.html">Online lesen</a> '
               '<a class="pdf" href="pdf/Paper-Flag-Band2.pdf" download>PDF herunterladen · 139 Seiten · 0,7 MB</a></div>'
               '<div class="karte"><a href="missionen2.html"><h2>Paper Flag — Missionsbuch</h2></a>'
-              '<p>Fünf Missionen, Kestrel gegen Shindenbutai, Classified zählt mit.</p>'
+              '<p>Spiele Kestrel gegen Shindenbutai selbst: Konvoi, Zeremonie und Sandtrap in der Wüste von Shinju. Verrat ist möglich, ein Sieg nie umsonst.</p>'
               '<a class="pdf" href="missionen2.html">Online spielen</a> '
               '<a class="pdf" href="pdf/Paper-Flag-Missionsbuch.pdf" download>PDF herunterladen · 21 Seiten · 0,2 MB</a></div>')
             t=t.replace("</main>",karten+"</main>")

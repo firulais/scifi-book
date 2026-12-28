@@ -109,7 +109,7 @@ def roman3(figuren):
             inhalt = chips_feld(tr, "Figuren in diesem Abschnitt") + bild + H.md_html("\n".join(rest)) + wahl + wirkung
             abschnitte.append(H.details(H.abschnitt_titel(n, haupt), inhalt, id_=f"abschnitt-{n}"))
         akte.append(H.details(H.esc(titel) + H.lesezeit_span('band3/manuskript', nr), spotify(nr) + figuren_akt(akt_figuren) + "".join(abschnitte) + H.pseudo_mission(3, nr), offen=(nr == 1)))
-    erst = H.md_html((ROOT/"band3/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
+    erst = H.erst_register_links(H.md_html((ROOT/"band3/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
     zustand = H.md_html((ROOT/"band3/ZUSTANDSBLATT.md").read_text(encoding="utf-8"))
     inhalt = (H.figure("assets/img/titel-two-lieutenants.webp", "Titelbild Two Lieutenants · Mara zwischen Lucia und Tobias, die Liste auf dem Tisch.")
       + '<div class="lesespalte">' + "".join(akte) + H.details("Zustandsblatt", zustand) + H.details("Erstvorkommen-Register", erst) + "</div>"
@@ -160,10 +160,10 @@ def charaktere(figuren):
 .kachel{{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:none;color:inherit;cursor:pointer;font-size:13px}}
 .kachel img{{width:82px;height:82px;object-fit:cover;border-radius:50%;border:2px solid var(--akzent)}}
 .drei-bilder{{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}}
-.drei-bilder img{{width:100%;height:180px;object-fit:cover;border-radius:8px}}
+.drei-bilder img{{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}}
 </style></head><body>
 <header><div class="kopf"><a class="marke" href="index.html">Open or Burn</a>
-<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html" class=aktiv>Charaktere</a><a href="zeitlinie.html">Zeitlinie</a><a href="hoerbuch.html">Hörbuch</a></nav>
+<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html" class=aktiv>Charaktere</a><a href="zeitlinie.html">Zeitlinie</a><a href="hoerbuch.html">1 Hörbuch</a><a href="hoerbuch2.html">2 Hörbuch</a><a href="hoerbuch3.html">3 Hörbuch</a><a href="hoerbuch-shasvastii.html">Shas Hörbuch</a></nav>
 <button id="thema" type="button">Hell/Dunkel</button></div></header>
 <main>
 <p class="reihe">Charakterbuch · Band 1, 2 und 3</p>
@@ -276,9 +276,9 @@ def main():
 <p>Mara Voss bekommt eine Nomads-Liste: 14 Namen, zwei Lieutenants, 6,5 SWC und eine fehlende 15. Person. An Bord der La Vuelta entscheidet sich, ob die Liste Akte, Ware, Befehl oder Namen wird.</p>
 <figure><img loading="lazy" src="assets/img/titel-two-lieutenants.webp" alt="Titelbild Band 3 Two Lieutenants · Mara zwischen Lucia und Tobias."><figcaption>Titelbild Band 3 · Two Lieutenants, La Vuelta.</figcaption></figure>
 <div class="karten">
-<div class="karte"><h2>Roman</h2><p>280 Abschnitte in fünf Akten, Nomads als zweite Sicht, Stimmungsbild je Abschnitt, Figuren und Auswirkungen je Abschnitt, Spotify-Playlists je Akt.</p><a class="pdf" href="roman3.html">Online lesen</a> <a class="pdf" href="pdf/Two-Lieutenants-Band3.pdf" download>PDF herunterladen · {rs} Seiten · {rm} MB</a></div>
-<div class="karte"><h2>Missionsbuch</h2><p>Fünf Missionen auf der La Vuelta, zwei Lieutenants, Auto-Player Tunguska mit Verrat, Classified zählt mit.</p><a class="pdf" href="missionen3.html">Online spielen</a> <a class="pdf" href="pdf/Two-Lieutenants-Missionsbuch.pdf" download>PDF herunterladen · {ms} Seiten · {mm} MB</a></div>
-<div class="karte"><h2>Hörbuch</h2><p>In Vorbereitung. Ambient-Loops La Vuelta und Daten liegen bereit, Spieler folgt.</p></div>
+<div class="karte"><h2>Roman</h2><p>Eine Liste mit vierzehn Namen, zwei Lieutenants — und Mario fehlt. An Bord der La Vuelta muss Mara entscheiden, wem sie glaubt und ob diese Menschen Akte, Ware oder Namen sind.</p><a class="pdf" href="roman3.html">Online lesen</a> <a class="pdf" href="pdf/Two-Lieutenants-Band3.pdf" download>PDF herunterladen · {rs} Seiten · {rm} MB</a></div>
+<div class="karte"><h2>Missionsbuch</h2><p>Spiele die Jagd an Bord der La Vuelta selbst: die Liste sichern, Mario finden, zwei Befehlen gehorchen — oder keinem. Tunguska spielt mit, und jemand verrät dich.</p><a class="pdf" href="missionen3.html">Online spielen</a> <a class="pdf" href="pdf/Two-Lieutenants-Missionsbuch.pdf" download>PDF herunterladen · {ms} Seiten · {mm} MB</a></div>
+<div class="karte"><h2>Hörbuch</h2><p>Höre die Geschichte der La Vuelta. Lass sie einfach laufen oder entscheide selbst, wie es weitergeht.</p><a class="pdf" href="hoerbuch3.html">Online hören</a></div>
 </div>
 </section>
 
