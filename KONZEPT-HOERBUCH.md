@@ -298,3 +298,23 @@ Instrumental oder fast ohne Gesang, keine plötzlichen Lautstärke-Sprünge, ehe
 - M-01 entschieden 2026-12-28: Hörbuch Weg C (eigene Ambient-Loops), Roman Weg A (Rinaldos Spotify-Playlists). Recherche und Playlists-Bauplan in MUSIK-KONZEPT.md.
 - M-02 entschieden: Ambient im Hörbuch-Spieler, Spotify-Embeds auf der Roman-Seite je Akt.
 - M-03: 30-Sekunden-Vorschau für Besucher ohne Spotify akzeptabel, oder ist das ein K.-o. für Spotify?
+
+## Token- und Größenrechnung Haupttrack (2026-12-28)
+
+- Haupttrack Band 1: 100 Default-Abschnitte, 25.299 Wörter
+  Haupttext, etwa 152.000 Zeichen, grob 35.000 Token Text,
+  etwa 2,7 Stunden Audio bei normalem Tempo.
+- **Lokaler Build bei Rinaldo mit `build.bat` (edge-tts/piper):
+  0 Token/Credits bei Muse.** Das ist der vereinbarte Weg.
+- Erzeugung bei Muse: Text-Eingabe grob 35.000 Token, Audio-
+  Ausgabe ist der größere Teil; wie Muse Audio gegen das
+  Kontingent rechnet, wird nicht als exakte Token-Zahl angezeigt.
+  Schätzung: deutlich mehr als der Text, weit unter dem
+  Restkontingent. Keine Zusage ohne Messung an einem Abschnitt.
+- Auflösung/Bitrate ändert die Token fast nicht, sie hängt an
+  Text und Spieldauer. Bitrate entscheidet die Dateigröße:
+  32 kbit/s mono etwa 39 MB, 48 kbit/s etwa 59 MB, 64 kbit/s
+  etwa 78 MB für den ganzen Haupttrack. Für Sprache reichen
+  32 bis 48 kbit/s mono.
+- Gilt sinngemäß auch für Band 2 Paper Flag und Folgebände:
+  Haupttrack zuerst, lokal bauen, Bitrate klein halten.
