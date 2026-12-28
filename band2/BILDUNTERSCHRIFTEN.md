@@ -1,0 +1,298 @@
+# Bildunterschriften — Paper Flag, Band 2
+
+Stand: 2026-12-28. 280 Stimmungsbilder, eines je Abschnitt.
+
+## Akt 1
+
+- Abschnitt 1 — Der Befehl kam als Anhang zu einer Rechnung, und Mara las ihn zwischen Medikamenten und Miete.
+- Abschnitt 2 — Am Fenster fragte Mara, ob Shinju Strafe oder Auszeichnung sei, und Ibarra antwortete: beides.
+- Abschnitt 3 — Tomas verlangte alles, nicht die Dienstversion, und Mara sagte ihm die ganze Rechnung.
+- Abschnitt 4 — Denis nahm den Anruf im Flur an, damit die Kinder nicht aufwachten, und hörte nur: Shinju, Wüste.
+- Abschnitt 5 — Lina öffnete die Tür, June flocht sich die Haare, und beide hörten den Namen Shinju wie einen Wetterbericht.
+- Abschnitt 6 — Mara las die Namen der Gedenkliste laut, und Tomas saß dazu, weil er das Ritual kannte.
+- Abschnitt 7 — Auf dem Flug wurde Porto Azul Erinnerung und Shinju noch keine, während Lina Junes Foto im Helm festhielt.
+- Abschnitt 8 — Cross sagte es offen: Das Bild zweier Flaggen Seite an Seite war die eigentliche Fracht.
+- Abschnitt 9 — Noah kochte, um nicht an einen Namen zu denken, und Mara überlebte seine Sauce: zu scharf, immer Absicht.
+- Abschnitt 10 — Sauberes Netz, fremde Ohren, heiß und ehrlich: Mara schrieb es in Denis' Papierbuch, das man nicht aus der Ferne löschen konnte.
+- Abschnitt 11 — Mara ließ Shinju einen Ort sein, bevor es ein Problem wurde: schön, aber mit Preis.
+- Abschnitt 12 — Auf der anderen Seite hörte Tanabe, was ihre Leute nicht sagten, und Kenjiro sah alles und würde fast nichts sagen.
+- Abschnitt 13 — Mara sitzt zwischen Cross und Tanabe, Brücke oder Zielscheibe, und isst zu scharf, ohne zu weinen.
+- Abschnitt 14 — Die Engstelle im Wadi liegt als Papierkarte zwischen ihnen, das Kreuz ausradiert, die Stäbchen parallel.
+- Abschnitt 15 — Mori zeigt das Beet und die Kinder und teilt seine Ration mit Lina – Senku funktioniert durch Teilen.
+- Abschnitt 16 — Yuna steht, wo das Licht des Zelts endet, und Mara füllt die Stille nicht mit Worten.
+- Abschnitt 17 — Rin sagte die Route auf wie ein Gedicht — und Mara fragte, wo sie Angst habe, nicht was im Lehrbuch stehe.
+- Abschnitt 18 — Reiko beobachtete Mara, Mara beobachtete zurück, und bei der Frage nach der Flagge aus Papier hielt Reikos Stift inne.
+- Abschnitt 19 — Am Morgen stellte sich der Konvoi auf wie ein Satz, den zwei Sprachen gemeinsam sprechen mussten.
+- Abschnitt 20 — Die Kinder waren weg, die alte Frau winkte nicht — die leere Straße war die lauteste Warnung.
+- Abschnitt 21 — Denis verband, was die Stäbe trennten, und für einen Moment hörte der Konvoi sich selbst statt nur die Kameras.
+- Abschnitt 22 — Lina und Rin sahen einander — und dann sahen sie, dass die Kinder und die Vögel weg waren.
+- Abschnitt 23 — Shoheis Nachbar warnte, indem er nicht grüßte, und Mara lernte die Buchhaltung der Seele.
+- Abschnitt 24 — „Zusammen Ankunft“, sagten Elias und Haru in keiner Sprache — und hörten im selben Moment auf zu lachen.
+- Abschnitt 25 — Am Mund des Wadis warten alle auf Maras Satz: durchfahren, erkunden, sprechen – oder ohne Bild fahren.
+- Abschnitt 26 — Im Wadi hebt Mara die Hand: Das ist ein Kind mit einem Fehler, kein Feind mit einer Waffe.
+- Abschnitt 27 — Rin findet den versteckten Empfänger, Noah den Jungen – und jemand von oben sieht zu.
+- Abschnitt 28 — Am Brunnen legt Shohei dem Nachbarn die Hand auf die Schulter: zwanzig Jahre Go und Streit in einer Geste.
+- Abschnitt 29 — „Kameras aus“ — der Konvoi fährt als Menschen weiter, nicht als Bild, und der Junge mit dem Empfänger kommt ihnen entgegen.
+- Abschnitt 30 — Oben im Wadi zögert die Frau, als der Anführer beschließt, aus Menschen wieder eine Schlagzeile zu machen.
+- Abschnitt 31 — Der erste Schuss macht aus dem Morgen einen Einsatz — Shohei liegt über dem Jungen, Lina schießt zurück.
+- Abschnitt 32 — „Ihr seid die Wand, hinter der alle rauskommen“ — und Denis zählt Namen statt Zahlen, bis er stockt.
+- Abschnitt 33 — Mara ist eine Brücke und steht im Weg: Sie birgt den Jungen und Shohei hinter dem Felsen, während Hana schon da ist.
+- Abschnitt 34 — Denis findet die Schützen über das, was sie hören — aber Finden ist nicht Retten.
+- Abschnitt 35 — Zwei Frauen, zwei Flaggen, ein Wadi: Mara und Tanabe gehen gemeinsam vor, ohne Kameras.
+- Abschnitt 36 — Yuna läuft nicht. Sie trägt — und Mori trägt von der anderen Seite, bis das Wadi still wird.
+- Abschnitt 37 — Hana spricht die Triage aus, während der Konvoi im Wadi steht und die Siedler mit Wasser näher kommen.
+- Abschnitt 38 — Mara spricht die Namen von Elias Brandt und Haru Ishida laut aus, vor beiden Einheiten, richtig ausgesprochen.
+- Abschnitt 39 — Zuerst die Lebenden: Hana und Mara versorgen die Verwundeten, während Shohei Ren Wasser gibt.
+- Abschnitt 40 — Mara befragt den gefangenen Schützen auf Augenhöhe, bis er die Namen der Getöteten ausspricht.
+- Abschnitt 41 — Mara und Tanabe sprechen den gemeinsamen Bericht, während Denis und Reiko ihn in Papier festhalten.
+- Abschnitt 42 — Reiko notiert, Rin weint und sieht Menschen statt Helden, Kenjiro fragt: „Tee?“
+- Abschnitt 43 — Kein Triumph, sondern Ankunft zusammen: Der Konvoi erreicht Shinju-Stadt, Cross wartet schon.
+- Abschnitt 44 — Drei Namen auf Papier, richtig ausgesprochen: Cross, Tanabe und Mara legen die nächsten Schritte fest.
+- Abschnitt 45 — In der Küche von Harus Mutter gibt Mara das Amulett zurück, und niemand spricht von Ehre.
+- Abschnitt 46 — Denis schreibt die Spur ins Papierbuch, damit niemand den Preis als Erfolg verkauft, ohne die Namen zu lesen.
+- Abschnitt 47 — Lina sieht die Wüste an, damit Rin heimlich tanzen kann, und die Flaggen reißen noch nicht.
+- Abschnitt 48 — Reiko verbrennt die Zeile nicht, Rin versteckt ihren Bericht nicht, und Kenjiro sieht alles.
+- Abschnitt 49 — Am Morgen nach dem Konvoi beraten Mara, Tanabe und Cross über den Plan, während die Stoffflagge noch still über Shinju hängt.
+- Abschnitt 50 — Der gemeinsame Plan hängt öffentlich an einer Wand in Shinju-Stadt, und der Wind beginnt schon, an seinem Papier zu zerren.
+- Abschnitt 51 — Mara lacht mit dem Brief an Tomas in der Hand, als Denis sie zum Essen ruft, bevor sie die Welt rettet.
+- Abschnitt 52 — Am zweiten Brunnen der Siedler trinkt Mara Wasser, das nicht nach Salz und Streit schmeckt.
+- Abschnitt 53 — Im Lazarett von Hana Fujiwara atmen Verwundete beider Seiten im selben Raum, während Mara von Bett zu Bett geht.
+- Abschnitt 54 — Akari Tanabe behält das fehlerhafte Zeichen, statt es zu verbrennen, und Kenjiro Sato sieht alles und sagt nichts.
+- Abschnitt 55 — Am Abend holen Siedler Wasser aus dem zweiten Brunnen, und Mara, Denis und Lina fragen, was ein Name wert ist.
+- Abschnitt 56 — In der Nacht vor der Zeremonie liest Mara die Namen laut und entscheidet: Kein Name fehlt.
+
+## Akt 2
+
+- Abschnitt 57 — Am Morgen der Zeremonie las Mara die Namen auf den Stühlen wie früher Verluste: langsam, vollständig, ohne einen auszulassen.
+- Abschnitt 58 — „Eine Gästeliste ist keine Liste, Mara. Sie ist eine Waffe mit Sitzordnung.“
+- Abschnitt 59 — Tanabe faltete ihre Rede einmal, zweimal, exakt auf Kante, und versprach, sich zu merken, wer die neuen Gäste begrüßte.
+- Abschnitt 60 — „Seien Sie ein guter Gast, Voss. Gute Gäste sehen alles und sagen wenig.“
+- Abschnitt 61 — „Papier wäre ehrlicher gewesen, Leutnantin. Papier kann man zerreißen.“
+- Abschnitt 62 — Die Siedler waren gekommen, um zuzusehen, wie über ihren Planeten entschieden wurde.
+- Abschnitt 63 — „Wir sind keine Gäste auf unserem eigenen Land.“
+- Abschnitt 64 — In einem Saal, in dem jede Bewegung ein Satz war, war ihr Aufstehen ein Absatz.
+- Abschnitt 65 — „Tanabe gewinnt Momente, Voss. Wir müssen dafür sorgen, dass sie nicht auch die Verträge gewinnt.“
+- Abschnitt 66 — Ostrov ließ einen Satz weg, wie man einen Stein aus einem Schuh schüttelt.
+- Abschnitt 67 — Die Anerkennung fand in den Berichten statt, die heute Abend geschrieben würden.
+- Abschnitt 68 — Der Satz des Siedlers gehörte jemandem Dritten, und selbst Mei-Lin Zhao kannte ihn nicht.
+- Abschnitt 69 — „Ehre ist eine Währung, Leutnantin. Ich biete Ihnen einen Wechselkurs.“
+- Abschnitt 70 — Ablehnung war auch nur eine Art von Unterschrift.
+- Abschnitt 71 — Ein Angebot, das wie Ehre aussah und wie Kauf roch.
+- Abschnitt 72 — Jemand arbeitete für alle und wurde von niemandem bezahlt.
+- Abschnitt 73 — „Ein vernünftiges Angebot ist Gift, Voss. Genau deshalb ist es Gift.“
+- Abschnitt 74 — Zwei Frauen, zwei Staaten, ein Hangar voller Stühle.
+- Abschnitt 75 — Denis sah aus wie ein Mann, der eine Leiche im Keller gefunden hatte.
+- Abschnitt 76 — Er verdiente nicht am Sieg. Er verdiente an der Dauer.
+- Abschnitt 77 — „Keine Waffe. Eine Liste. Die einzige, die ich je geführt habe.“
+- Abschnitt 78 — Schauspieler können improvisieren, und Improvisation steht in keinem Vertrag.
+- Abschnitt 79 — „Eine Stange mit Namen ist keine Waffe. Es sei denn, man fürchtet Namen.“
+- Abschnitt 80 — Langweile war die einzige Waffe gegen Leute, die Geschichten verkauften.
+- Abschnitt 81 — Eine Menge ist eine Karte, die sich bewegt.
+- Abschnitt 82 — „Das war nicht geplant.“ — „Nein. Das war der Punkt.“
+- Abschnitt 83 — Nicht jeder, der etwas versteckt, ist ein Feind.
+- Abschnitt 84 — Die Kaiserwache hatte entschieden, dass der Lehrer ein Gast war.
+- Abschnitt 85 — „Heute bin ich selbst nur Gast. Aber Gäste dürfen Gäste mitbringen.“
+- Abschnitt 86 — Zweihundert Zeugen, die es selbst erlebt hatten, waren die schlechtesten Kunden für gekaufte Geschichten.
+- Abschnitt 87 — „Was heute unterschrieben wird, ist eine Flagge aus Papier, und der Satz darin ist das Messer.“
+- Abschnitt 88 — Tanabe legte die Feder hin, nicht laut, nur hin, und die Stille hatte das Gewicht von zweihundertneunzehn Menschen.
+- Abschnitt 89 — Bürokratie war die beste Tarnung für Anstand.
+- Abschnitt 90 — „Wir haben Zeit. Wir wohnen hier.“
+- Abschnitt 91 — „Wer ihn liest, nickt. Wer ihn versteht, steht auf.“
+- Abschnitt 92 — Eine zu späte Warnung war immer noch eine Warnung, man musste sie nur laut genug weitergeben.
+- Abschnitt 93 — Die Zeremonie wurde unterbrochen, eine kleine Bewegung und ein Erdbeben.
+- Abschnitt 94 — „Ihre Leutnantin ist entweder die ehrlichste Offizierin auf Shinju oder die gefährlichste.“
+- Abschnitt 95 — Manchmal zahlte man mit Schweigen und bekam Vertrauen auf Kredit.
+- Abschnitt 96 — Jemand benutzte ihre Abteilung als Besen, um Spuren wegzufegen.
+- Abschnitt 97 — Geschichte sah meistens aus wie Warten im Schatten, mit Wasser in der Hand.
+- Abschnitt 98 — „Streichen Sie ihn. Nicht ändern. Streichen.“
+- Abschnitt 99 — Die kleine Fahne war nicht kleiner, nur jünger, und sie hing gleich hoch.
+- Abschnitt 100 — „Heute haben wir eine Flagge aus Papier in Stoff verwandelt.“
+- Abschnitt 101 — „Papier lügt langsamer, und es brennt ehrlicher. Man sieht die Asche.“
+- Abschnitt 102 — Ehrlichkeit von Feinden war die teuerste Art, man konnte sie nicht ablehnen, ohne kleiner zu werden.
+- Abschnitt 103 — Briefe mussten nicht alles sagen, sie mussten nur ankommen.
+- Abschnitt 104 — „Ich will nicht gerettet werden, Mara. Ich will leben.“
+- Abschnitt 105 — Ohne Kameras war eine Fahne nur Stoff, der Schatten warf, oder ein Versprechen im Dunkeln.
+- Abschnitt 106 — Anerkennung war kein Moment, sondern eine Arbeit: jeden Tag neu, Satz für Satz, Name für Name.
+- Abschnitt 107 — „Wir müssen schneller ehrlich sein, als er lügen kann.“
+- Abschnitt 108 — „Ehre ist kein Besitz, sondern eine Schuld, die man begleicht.“
+- Abschnitt 109 — „Protokolle sind für Staaten. Namen sind für uns.“
+- Abschnitt 110 — Es war vielleicht die ehrlichste Zeremonie des Tages.
+- Abschnitt 111 — Schön, dachte Mara. Aber mit Preis, wie alles, das hielt.
+- Abschnitt 112 — „Die Fahne ist kleiner. Aber sie hängt gleich hoch. Das muss jemand erklären.“
+
+## Akt 3
+
+- Abschnitt 113 — Das Veteranenlager lag dort, wo die Straße aufhörte, eine Straße zu sein, und der Tee schon vor Sonnenaufgang kochte.
+- Abschnitt 114 — Reikos Büro war ein Container mit Vorhängen, einem echten Schreibtisch und einer Oper, die nur ihr gehörte.
+- Abschnitt 115 — Yuna zog die Plane weg wie ein Tuch von einem Altar und sagte, Shohei sei kein Verräter.
+- Abschnitt 116 — Shohei kniete zwischen den Reihen und prüfte die Erde, wie ein Arzt einen Puls prüft.
+- Abschnitt 117 — Tanabe verbrannte ihre Fehler; das war ihre Art, mit ihnen zu leben.
+- Abschnitt 118 — Denis bewohnte zwei Jahrhunderte gleichzeitig, weil keines allein sicher war.
+- Abschnitt 119 — Jede Geschichte hatte zwei Enden: was geschehen war, und was man den Rekruten erzählte.
+- Abschnitt 120 — Die Pumpstation war ein Betonkasten in der Wüste, und die Rohre tickten wie Uhren, die niemand gestellt hatte.
+- Abschnitt 121 — Hana behandelte die Knappheit wie Wetter: Man klagte nicht darüber, man zog sich entsprechend an.
+- Abschnitt 122 — Bleiben und Gehen waren für Daichi zwei Arten, Leute am Leben zu halten.
+- Abschnitt 123 — Höflichkeit war manchmal die letzte Währung, die einer Familie blieb.
+- Abschnitt 124 — „Gestreckt“, sagte Tomas, „wie ein Seil, das man länger macht, indem man es dünner macht.“
+- Abschnitt 125 — Mara sprach die Namen leise aus, wie sie alle Namen aussprach.
+- Abschnitt 126 — „Jeder lügt“, sagte Reiko. „Die Frage ist nur, wofür.“
+- Abschnitt 127 — Die Angst war da, noch vor den Soldaten, wie ihr Schatten.
+- Abschnitt 128 — Kenjiro redete fast nie; wenn er es tat, fiel kein Tropfen daneben.
+- Abschnitt 129 — Die Ruine war ein Skelett aus Stahl, in dem der Wind durch offene Schaltschränke pfiff.
+- Abschnitt 130 — „Ich glaube an Aiko“, sagte Yuna. „Mein Glaube ist klein, und er gehört mir.“
+- Abschnitt 131 — Der Sturm kam nicht als Wetter, sondern als Entscheidung der Wüste.
+- Abschnitt 132 — „Schreiben Sie ihn auf“, sagte Hana. „Nicht in einen Bericht. In Ihre Liste.“
+- Abschnitt 133 — Yuna trug Verwundete, wie sie alles tat: zu schnell, zu schwer, ohne Helm gegen den Sturm.
+- Abschnitt 134 — Die Nachrichten vom Sturm waren schneller bei ihr als jede offizielle Meldung.
+- Abschnitt 135 — Denis rationierte, was es nicht gab, und Mara hörte Selins Zahlen wie ein Echo.
+- Abschnitt 136 — „Danke“ war hier ein Befehl, den Leute gern befolgten.
+- Abschnitt 137 — Die Sonne machte alles golden, was sie berührte, auch die Ungerechtigkeit.
+- Abschnitt 138 — „Sicherheit ohne Zeugen ist nur Gewalt mit Akte.“
+- Abschnitt 139 — Mara hatte Shohei gerettet und sich selbst als Geisel gegeben.
+- Abschnitt 140 — Tanabes Stimme war ruhig wie Kalligrafie: „Prüfung. Anhörung morgen.“
+- Abschnitt 141 — Wer Shohei heute verhaftet, verhaftet einen Verdacht und lässt den echten Verräter zuhören.
+- Abschnitt 142 — „Geben Sie Shohei frei, und ich helfe Ihnen, den Echten zu finden.“
+- Abschnitt 143 — Die Nacht vor der Anhörung schlief das Lager schlecht.
+- Abschnitt 144 — Tee war nachts hier eine Entscheidung.
+- Abschnitt 145 — „Glauben Sie mir nicht, weil ich Wasser gebe. Prüfen Sie mich, weil ich einmal geschossen habe.“
+- Abschnitt 146 — Teilweise glauben ist die ehrlichste Form.
+- Abschnitt 147 — Führung heißt, Hass wie Schulden zu sammeln und zu hoffen, dass ein Staat übrig bleibt.
+- Abschnitt 148 — Keine Beweise, nur Menschen in Reihen, wie Pflanzen, die Wasser brauchten.
+- Abschnitt 149 — Glauben und Prüfen sind Geschwister.
+- Abschnitt 150 — Korrekt ist nicht immer richtig.
+- Abschnitt 151 — „Wer Verrat sucht, soll bei denen suchen, die nie etwas tragen.“
+- Abschnitt 152 — Reikos Akte wurde dünner, ohne dass ein Blatt fehlte.
+- Abschnitt 153 — „Daten beweisen, dass jemand lügt. Sie beweisen nicht, dass Shohei es ist.“
+- Abschnitt 154 — „Ich bürge dafür, dass wir prüfen, bevor wir opfern.“
+- Abschnitt 155 — Shohei Iwata wird nicht festgenommen.
+- Abschnitt 156 — Kein Yu-Jing-Spion, nur ein Händler mit Knappheit.
+- Abschnitt 157 — Aufschreiben macht aus Stehlen eine Erlaubnis.
+- Abschnitt 158 — Familie ist der Grund, warum Akten existieren sollten, nicht umgekehrt.
+- Abschnitt 159 — Schweigen konnte auch Treue sein.
+- Abschnitt 160 — „Ich mache aus einer Akte Menschen, Oberstin. Das Theater war schon da.“
+- Abschnitt 161 — Kein großer Spion, nur ein Mann, der Knappheit in Geld verwandelt hatte.
+- Abschnitt 162 — Wahrheit war auch eine Flagge aus Papier.
+- Abschnitt 163 — Ehre ist manchmal nur ein Name für Schulden, die man nicht einzeln ansehen will.
+- Abschnitt 164 — „Namen sind hier alles. Sie haben seinen behalten.“
+- Abschnitt 165 — „Für mich“, sagte Reiko. „Nicht für oben.“
+- Abschnitt 166 — Glauben und Prüfen, Schwester. Kaffee mit einer Hand gelingt jetzt.
+- Abschnitt 167 — Manche Dinge waren ohne Kommandantin ehrlicher.
+- Abschnitt 168 — Eine Flagge aus Papier hielt im Wind, weil Menschen sie hielten, nicht weil Papier stark war.
+
+## Akt 4
+
+- Abschnitt 169 — Am Morgen des vierten Tages hing die Flagge über dem Hauptquartier schlaff an ihrer Stange, als schäme sie sich für das, was unter ihr geplant wurde.
+- Abschnitt 170 — „Dann teilen wir“, sagte Tanabe und reichte Mara die Hand — nicht militärisch, menschlich.
+- Abschnitt 171 — Denis rechnete mit Papier, wie immer, wenn er Angst hatte, dass ein System seine Spuren fraß.
+- Abschnitt 172 — Lina malte einen kleinen Kreis um die Engstelle: „Da. Das ist unsere Angst. Jetzt gehört sie uns, nicht denen.“
+- Abschnitt 173 — Mara und Noah Bennett am Tisch mit drei Drohnenbildern: Wadi-Spuren, getarnte Anhöhen-Kamera, leerer Beobachtungsposten; Wüste durch Fenster.
+- Abschnitt 174 — Daichi Mori gießt vor Abfahrt sein kleines Tomatenbeet hinter der Kaserne aus der Feldflasche, leeres Holzschild; Shohei Iwata lehnt am Zaun.
+- Abschnitt 175 — Sandtrap: Konvoi im engen Wadi, erster Wassertransporter im Sand festgefahren, Mara blickt zur Kamera mit rotem Licht auf der Anhöhe, Daichi am Sicherungsfahrzeug.
+- Abschnitt 176 — Gemeinsames Freigraben des Wasserwagens mit Händen/Schaufel: Daichi und Denis am Rad, Mara winkt klar in die Kamera, Shohei hält Wasserflasche hoch.
+- Abschnitt 177 — Noah staubig aus dem Stein, Schnitt am Unterarm, übergibt Mara die Speicherkarte; Wasserkonvoi im Wadi, blinde Kamera auf der Anhöhe.
+- Abschnitt 178 — Mara funkt am sandfesten Konvoiwagen; fern am Salzrand die Zeremonienplattform mit blanken Flaggen, Taiko-Trommel und Tanabe.
+- Abschnitt 179 — Denis schreibt den Händlersnamen in sein Papierbuch, abstrakte Signalspur zum Relaismast, Mara daneben; im Hintergrund Wasser an Siedler.
+- Abschnitt 180 — Reiko allein auf der Anhöhe, Gewehr in Deckungsstellung statt Schuss, Blick auf den Konvoi tief im Wadi.
+- Abschnitt 181 — Konvoi hält am Wadi-Ausgang: Siedlerwagen mit gebrochener Achse quer zur Straße, Marta Brenner würdevoll, Yusuf winkt mit beiden Händen, Hana reicht Wasser, Mara vor der Wahl Tal/Plattform.
+- Abschnitt 182 — Brenners werden langsam geladen, Marta geht selbst die Rampe hinauf, Hana als Feldärztin bei Emres Mutter, Mara hält deren Hand, Sanitätswagen fährt mit Staubfahne ab.
+- Abschnitt 183 — Konvoi teilt sich an der Abzweigung: Wasser/Sanität ins Tal, Filter zur Plattform, zwei Staubfahnen, Mara allein als Scharnier dazwischen, Lina und Rin beim Filterwagen.
+- Abschnitt 184 — Shohei fährt mit Marta Brenner im Wasserwagen zurück ins Tal, Konvoi fährt schneller/leichter zur Plattform weiter, Mara blickt schuldbewusst zurück, Lina schweigt.
+- Abschnitt 185 — Mara spricht im Wadi beim Wasserkonvoi über Headset das Protokoll, Denis daneben mit geschlossenen Augen, Claire in Vignette am Schreibtisch protokollierend.
+- Abschnitt 186 — Yuna wartet mit Gewehr quer auf Anhöhe über dem Wadi, Raiden mit leichten Fahrzeugen hinter ihr, unten Konvoi mit Wasserwagen, Winkender und Wasserkanistern.
+- Abschnitt 187 — Zeremonienplattform am Salzrand: weiße Stühle/Flaggen, Tanabe und staubige Mara im selben Kamerabild, Mei-Lin lächelnd, Kenjiro serviert Tee, Konvoi dahinter.
+- Abschnitt 188 — Mara und Tanabe treten gemeinsam vor Kameras und schweigende Delegation, Claire schreibt Protokoll, Mei-Lin mit dünner werdendem Lächeln.
+- Abschnitt 189 — Mara verlässt die Zeremonie-Plattform Richtung Tal/Siedler, Tanabe folgt ihr, Kenjiro stellt die Teekanne ab und nimmt das Gewehr, Hatamoto-Garde folgt.
+- Abschnitt 190 — Mara konfrontiert Mei-Lin Zhao offen zwischen Stühlen und windgerissenen Flaggen, Tanabe daneben; im Hintergrund der falsche Konvoi auf der Talstraße, ein Wagen fährt weiter.
+- Abschnitt 191 — Lina greift Rins Arm vor dem Aufbruch, Rin mit handgezeichneter Karte und auf Scout-Bike auf der Parallelspur, Noah versteckt im Fels über dem falschen Konvoi, Siedlerhäuser im Tal.
+- Abschnitt 192 — Kenjiro meldet leise an Tanabe und bricht sein Schweigen, Mara staubig daneben, Reiko auf der Anhöhe mit Gewehr auf den falschen Konvoi, ein Wagen fährt weiter, saubere Rettungseinheit fern.
+- Abschnitt 193 — Falscher Wasserkonvoi mittags im Amami-Tal: Shohei Iwata tritt vor die erwachsenen Siedler mit Wasserkanistern und zeigt auf die fremden Helme, hoher Wagen mit Störsender-Mast unter Plane.
+- Abschnitt 194 — Mara und Tanabe fahren offen und ohne erhobene Waffen ins Tal, zwei leere Flaggen, Einschläge im Sand, Shohei winkt mit beiden Armen in der Straßenmitte, erwachsene Siedler hinter der Mauer.
+- Abschnitt 195 — Yuna Kisaragi mit Raiden liegend auf der Anhöhe, kontrolliert zielend, junger Raiden neben ihr, einsamer Schütze auf der Gegenanhöhe, Dorf und Wasserwagen unten im Tal.
+- Abschnitt 196 — Denis hackt still den Störsender, Mara neben ihm drängt, die Wahrheit aufzuschreiben, Störsender-Mast und Wasserwagen im Tal dahinter.
+- Abschnitt 197 — Lina und Rin laufen ins Tal, warnen Siedler in die Häuser/hinter Mauern, falsche Wasserwagen im Hintergrund, Einschlag an Hauswand.
+- Abschnitt 198 — Shohei Iwata allein und unbewaffnet zwischen falschen Wagen/Helmen und Siedlern, Arme erhoben, Tomatenfelder und Bewässerung.
+- Abschnitt 199 — Daichi Mori hält den sterbenden Shohei im Staub, Mara und Tanabe trauernd daneben, Lina und Rin Hand in Hand, Siedler gesenkten Kopfes, Wasserwagen.
+- Abschnitt 200 — Mara diktiert Namen über den Kanal ins Protokoll, Tanabe hört gesenkten Kopfes zu, Konvoi/Tal und Delegationsplattform in der Ferne.
+- Abschnitt 201 — Falscher Konvoi gesichert: Daichi mit staubigen Händen und gebrochenem Lächeln im Vordergrund, Mara spricht mit ihm, Lina kippt einen Kanister aus, aus dem nur Sand rinnt.
+- Abschnitt 202 — Noah verhört Pavel Orlov im Schatten eines Wasserwagens, ruhig auf Augenhöhe mit Notizbuch, Orlov mit verbundener gestreifter Hand, Kopf gesenkt; Konvoi in der hellen Wüste dahinter.
+- Abschnitt 203 — Reiko gesteht Tanabe ihren Köder, Gewehr über der Schulter, Staub auf der Uniform, Kopf gesenkt; Tanabe streng gegenüber, Mara als Zeugin daneben, Shohei unter einer Decke im Hintergrund.
+- Abschnitt 204 — Marta Brenner wäscht Shoheis Gesicht mit Tuch und Wasser, Yusuf hält die Schüssel, Daichi kniet gesenkten Kopfes daneben, Lina und Rin am Rand Hand in Hand.
+- Abschnitt 205 — Abend am Salzrand: Mara und Tanabe staubig vor leerer Zeremonienplattform mit weißen Stühlen und schlaffen leeren Flaggen, Denis mit Papierbuch, Lina/Rin mit Wasserflaschen.
+- Abschnitt 206 — Zeremonie: Tanabe am Pult nennt Shoheis Namen als erstes Wort, Mara staubig neben ihr, Delegation in weißen Stühlen, Claire schreibt, Mei-Lin und Cross stehend am Rand, leere Flaggen.
+- Abschnitt 207 — Keine Zeremonie: Nachtmahl im Siedlertal, Noahs dampfender Topf, Brot/Datteln, Tanabe im Gespräch mit Siedler, alte Siedlerin lacht durch Tränen.
+- Abschnitt 208 — Konfrontation: Mara und Denis mit Papierbuch gegenüber Cross, saubere unmarkierte Wagen in Reihe und dunkle leere Flaggen am Salzrand im Abendlicht.
+- Abschnitt 209 — Bündnis im Tal: Mara und Tanabe Seite an Seite am niedrigen Tisch, Kenjiro gießt exakt Tee ein, Siedlerhütten, Laternen, erste Sterne über Shinju.
+- Abschnitt 210 — Daichi gießt nachts sparsam sein Beet, leuchtendes Comlog ohne erkennbare Inhalte auf Kiste, Siedlerlichter und Dünen, Sternenhimmel.
+- Abschnitt 211 — Nachtlager: Mara und Tanabe mit Tee vor Hauptquartier-Zelt, still hängende leere Papierflagge, Lina und Rin auf Wasserwagen unter fremden Sternen.
+- Abschnitt 212 — Gedenkliste: Tanabe schreibt mit Pinselstift auf langem Papierbogen, Mara als Zeugin daneben, kalter Tee, Laterne, Sterne.
+- Abschnitt 213 — Denis schreibt nachts bei Laterne den ehrlichen Brief an Aisha ins Papierbuch, leuchtendes Comlog ohne Inhalte, Mara als Zeugin daneben, Lager und Salzebene unter Sternen.
+- Abschnitt 214 — Lina und Rin sitzen eng beieinander auf dem Wasserwagen und senden gleichzeitig ihre echten Nachrichten ab, leere leuchtende Comlog-Bildschirme, Kochtopf-Dampf, Lager, Monde und Sterne.
+- Abschnitt 215 — Noah teilt mit Mara das dampfende, zu scharfe Essen am Kochtopf, Mara lacht/hustet mit Tränen, Nachtlager und Sterne über Shinju.
+- Abschnitt 216 — Reiko allein im Zelt bei Lampe, schreibt die ehrliche Akte, Opernpartitur mit abstrakten Notenformen daneben, unabgesandter Brief, Nachtlager durch Zeltöffnung.
+- Abschnitt 217 — Morgens im Hauptquartier: Namensliste als weißes Papier auf dem Tisch, Mara, Tanabe, Claire mit Protokoll, Daichi mit Erde an den Händen, Cross gegenüber; Wüstenlicht durch Jalousien.
+- Abschnitt 218 — Mara liest die Liste laut vor, Claire protokolliert, Tanabe und Daichi gesenkten Kopfes, erwachsene Siedler wiederholen den Namen.
+- Abschnitt 219 — Tanabe prüft/ergänzt die Liste mit Pinselstift in Kalligrafie-Ruhe, Mara als stille Zeugin daneben, Denis schreibt, Lina und Rin Hand in Hand, Daichi mit Erde und Tränen.
+- Abschnitt 220 — Einwände mit Namen: Cross und Mei-Lin treten vor, Reiko aus dem Schatten mit Geständnis, Mara gegenüber, Denis schreibt mit; Liste schwer auf dem Tisch.
+- Abschnitt 221 — „Sagen Sie Ihre Namen“, sagte Tanabe. „Selbst. Damit keine Liste Sie vergisst.“
+- Abschnitt 222 — „Emre ist aufgewacht“, sagte Hana. „Sein erster Satz war: Hat das Wasser gewonnen?“
+- Abschnitt 223 — Mara und Tanabe saßen nebeneinander und sahen zu, wie die Sterne über Shinju aufgingen.
+- Abschnitt 224 — „Morgen“, sagte Tanabe. „Morgen“, sagte Mara. „Name für Name.“
+
+## Akt 5
+
+- Abschnitt 225 — Die Liste kam bei Sonnenaufgang, und die fehlenden Namen waren lauter als die genannten.
+- Abschnitt 226 — Schuld sollte eine Adresse haben, also unterschrieb Cross mit einem Stift statt mit einem System.
+- Abschnitt 227 — Erst trinken, dann streiten — sonst streitet man durstig und sagt Dinge, die man meint.
+- Abschnitt 228 — Metadaten sind Klatschbasen mit Zeitstempel, und die Streichungen hatten Schichten wie Sediment.
+- Abschnitt 229 — Lina sitzt bei Rin hinter den Wasserfässern, Rin zeichnet/schreibt auf Karton/Karte im Sand.
+- Abschnitt 230 — Reiko am ordentlichen Schreibtisch, Hand auf geschlossener Akte, Opernpartituren, Mara steht angespannt davor.
+- Abschnitt 231 — Mittagshitze Lazarettzelt: Hana verbindet Siedlerjungen, Kräutertöpfe auf dem Dach, Daichi mit Tomaten bei Verwundeten, schlaffe Papierflagge und Ehrenwache hinten.
+- Abschnitt 232 — Lesung am Vorabend bei den Wasserfässern: Mara liest vom Karton, Yuna Arme verschränkt, Shohei Hut ab, Rin kerzengerade, Denis schreibt ins Buch, Tanabe hinten als Zeugin.
+- Abschnitt 233 — Mara hält das zweimal gefaltete O-12-Dokument mit schimmerndem abstraktem Wasserzeichen im Wüstenlicht, Denis schreibt ins Buch, Claire nur als Hologramm-Stimme aus dem Komgerät.
+- Abschnitt 234 — Kenjiro serviert exakt Tee im kleinen Zelt, Schale auf der Matte, Mara trinkt zuhörend, Reiko wartet draußen im Schatten und tut so, als warte sie nicht.
+- Abschnitt 235 — Shoheis bewässertes Feld am Rand von Shinju, er reicht Mara eine Melone, Denis schreibt Siedlernamen ins Buch, Lina trägt Wasser, Rin zeichnet Brunnen auf die Karte.
+- Abschnitt 236 — Mara liest Mei-Lin Zhaos Nachricht auf dem Gerät, Denis über ihre Schulter mit Buch, Mei-Lin nur als Hologramm, Papierlisten mit Steinen beschwert, Wind trägt Blätter.
+- Abschnitt 237 — Morgen im Lager: Yuna trinkt und hört dem Streit der Senku zu, Mara und Daichi am Lazarett, Hana hält Verwundetem die Hand und wimmelt Stabsoffizier ab, Papierflagge.
+- Abschnitt 238 — Mara und Tanabe verlesen Schulter an Schulter vor Stoff- und Papierflagge, Yuna/Rin/Shohei in den Reihen, Kameras gesenkt.
+- Abschnitt 239 — Mara liest allein ohne Mikrofon die fehlenden Namen, Tanabe verneigt sich vor der Liste, Cross beobachtet angespannt, Wasserfässer und beide Flaggen.
+- Abschnitt 240 — Denis mit zitternden Händen, Buch und Kom-Gerät nach Aishas Nachricht, Lina daneben, abstrakte Metadaten-Ströme zu Sendemasten, Reiko notiert im Schatten.
+- Abschnitt 241 — Yuna spricht unerlaubt ins Mikrofon, Rin applaudiert allein, Tanabe klatscht gemessen, Papier-/Stofffahne.
+- Abschnitt 242 — Mara unterschreibt nachts in Reikos Zelt, Reiko gegenüber, leere Partitur/Ordner, Laterne.
+- Abschnitt 243 — Zeremonie: Tanabe/Cross am Unterschriftstisch, Mara zweite Reihe, Kenjiro Wache, Shohei mit Hut, Papierflagge.
+- Abschnitt 244 — Tanabe unterschreibt zuerst mit Pinselhaltung, Cross danach, Yuna nickt, Papierflagge ungerissen.
+- Abschnitt 245 — Cross unterschreibt zuerst — und verliest dann die Namen, die nicht im Protokoll stehen.
+- Abschnitt 246 — Eine Minute Stille für die, die nicht unterschreiben können.
+- Abschnitt 247 — Shohei Iwata unterschreibt — nicht als Reservist, als Bauer.
+- Abschnitt 248 — Am nächsten Morgen, im Schatten, ohne Zeremonie: eine Liste, die stimmt.
+- Abschnitt 249 — Nacht nach der Zeremonie: Mara vor dem Zelt mit Tablet, Papierflagge hält, Tanabe schreibt mit Pinsel im Hintergrund.
+- Abschnitt 250 — Mara nach der Berichtsnacht am Zelttisch, kalter Tee, leere Listen, Telefonat mit Tomas, Denis liest Korrektur, Morgengrauen und Papierflagge.
+- Abschnitt 251 — Mara hört Ibarra als Hologramm zu, Rin zeichnet Brunnen in die Karte, Lager und Beete darunter.
+- Abschnitt 252 — Denis schreibt sein Papierbuch nachts von Hand ab, zweites Buch daneben, Lina bringt schweigend Tee.
+- Abschnitt 253 — Nacht im Wüstenlager: Yuna steht im Eingang von Tanabes Zelt, Tanabe am Tisch mit leerem Blatt und Stift, Teekanne und Tassen, Sternenhimmel.
+- Abschnitt 254 — Cross steht schützend wie eine Mauer neben Mara, die mit Tinte abstrakte Punkte für Siedlungen auf die offizielle Karte zeichnet, leere Flagge, Wüste vor dem Fenster.
+- Abschnitt 255 — Gemeinsamer Konvoi in der Wüste: Daichi im Führungsfahrzeug, Mara am mittleren Wagen, Yuna beim Verwundeten-/Sanitätswagen, Shohei beim Wasserwagen, Rin klärt hinten auf, leere Flaggen.
+- Abschnitt 256 — Shoheis grünes Melonenfeld mit Brunnen: Shohei mit Tee zwischen Mara und Rin, Rin schreibt auf leerem Blatt, Melonen, haltender Konvoi und zwei leere Flaggen im Hintergrund.
+- Abschnitt 257 — Tanabe und Mara gemeinsam im Spitzenwagen des Konvois, Kenjiro im zweiten Wagen, Wind löscht Spuren in der Wüste.
+- Abschnitt 258 — Denis und Rin zeichnen abends im Zelt die Karte mit Brunnen, Schule und Friedhof, Cross steht dahinter und sieht sie lange an.
+- Abschnitt 259 — Yuna und Lina im Schatten des Wagens an der heißen Flanke, teilen Wasser, Rin zeichnet im Hintergrund Karten.
+- Abschnitt 260 — Reiko mit geschlossener Partitur und Bleistift im letzten Wagen, Mara daneben, Wüste löscht draußen die Spuren.
+- Abschnitt 261 — Konvoi staubig angekommen, Abendfeuer beim Lazarett: Hana schenkt Tee ein, Daichi mit Tomaten, Yuna trinkt Tee, Rin summt, Shohei spielt Go gegen Nomad-Händler, Mara liest Nachricht.
+- Abschnitt 262 — Mara steht am Feuer und liest die Gedenkliste aus dem Buch, Yuna spricht einen Namen, Tanabe und Cross hören zu, Reiko am Rand mit Partitur.
+- Abschnitt 263 — Tanabe liest exakt und ruhig die Liste am Feuer, Kenjiro als Wache daneben, Cross mit verschränkten Armen, Mara und Yuna sitzend, Kaiserhof-Vertreter verneigt sich am Rand.
+- Abschnitt 264 — Steintafel „Die Genannten“ am Wüstenfriedhof, nur abstrakte Linien statt Schrift, Rin mit Meißel, Denis schreibt ins Buch, Yuna steht vor der Tafel, Hana mit Kräutern, Shohei mit Wasser.
+- Abschnitt 265 — Cross versiegelt Liste, Kenjiro mit vier Teeschalen auf Matte in der Wüste, Mara und Tanabe bei versiegelten Listenbündeln, Dämmerung.
+- Abschnitt 266 — Mara überreicht Reiko mit Verbeugung die Gedenkliste vor Zeugen, Gedenkstein und Siedlung dahinter.
+- Abschnitt 267 — Hana kocht Tee am Wüstenfeuer, Mara, Denis mit Buch, Rin mit Kartenrolle, Yuna mit Teeschale, Daichi mit Tomatenkorb, Brunnen und Zelte.
+- Abschnitt 268 — Mara nachts im Zelt mit Wüstentee im Holo-Anruf mit Tomas, Papierflagge daneben, Sterne über der Wüste.
+- Abschnitt 269 — Denis hält leeres Papierbuch zur Kamera, Aisha liest schweigend auf dem Bildschirm, Nachtzelt Shinju.
+- Abschnitt 270 — Lina schreibt nachts Briefe, Rin schläft im Nachbarzelt, Mond über Wüstenlager.
+- Abschnitt 271 — Hana gießt Kräutertee vor Lazarettzelt, Yuna lächelt ohne Bitterkeit, Tanabe trinkt mit, Kräutertöpfe und Papierflagge.
+- Abschnitt 272 — Reiko allein nachts am ordentlichen Schreibtisch, schreibt Akte mit Tinte, Siegel/Tintenfass, Opernpartitur ohne Text, Rauch zur Zeltöffnung.
+- Abschnitt 273 — Mara mit kaltem Tee vor gerissener Papierflagge, Morgen über Shinju-Siedlung.
+- Abschnitt 274 — Mara trägt Wassereimer, Shohei am Brunnen, Rin schreibt Namen an Tafel.
+- Abschnitt 275 — Denis packt Buch/Liste, Lina Foto/Liste, Quartier mit Wüstenfenster.
+- Abschnitt 276 — Tanabe hängt Papierflagge neben Stoffflagge, Kenjiro hilft, Yuna/Rin daneben.
+- Abschnitt 277 — „Dann fahren wir in ein Land, nicht in einen Sektor. Bringen Sie alle zurück. Mit Namen.“
+- Abschnitt 278 — Sie schickte die Akte ab, vollständig und versiegelt — dann hörte sie die Oper zu Ende.
+- Abschnitt 279 — Eine Liste ist ein Wartezimmer aus Papier: Alle warten darin, ob sie als Menschen oder Lose gelesen werden.
+- Abschnitt 280 — Die Papierflagge war gerissen — und trotzdem hing jemand eine neue auf. Kein Name war umsonst.
