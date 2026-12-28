@@ -1,0 +1,282 @@
+# Bildunterschriften Band 3 Two Lieutenants
+
+- Abschnitt 1 — Die Liste kommt um 03:17
+- Abschnitt 2 — Yara ruft zurück
+- Abschnitt 3 — Denis hört die Namen
+- Abschnitt 4 — Regelbrüche am Küchentisch
+- Abschnitt 5 — Frühstück mit der Liste
+- Abschnitt 6 — Elena schickt die Liste
+- Abschnitt 7 — Ibarra ruft an
+- Abschnitt 8 — Solana auf dem Schirm
+- Abschnitt 9 — Bring Appetit
+- Abschnitt 10 — Bedingungen auf Papier
+- Abschnitt 11 — Bauklötze und Schulden
+- Abschnitt 12 — PanO an Bord
+- Abschnitt 13 — Ankunft auf der La Vuelta
+- Abschnitt 14 — Elenas Küche ist ein Staat
+- Abschnitt 15 — Lucia findet Mara
+- Abschnitt 16 — Kapelle mit echten Kerzen
+- Abschnitt 17 — Ruth allein in Gruppe drei
+- Abschnitt 18 — Sie hat ihre Waffe abgegeben
+- Abschnitt 19 — Abendessen, zwei Pole
+- Abschnitt 20 — Essen, bevor Sie mich hassen
+- Abschnitt 21 — Zwischen zwei Fahnen
+- Abschnitt 22 — Flucht in die Küche
+- Abschnitt 23 — Denis erzählt von seinen Kindern
+- Abschnitt 24 — Nadia lacht zu laut
+- Abschnitt 25 — 293 Punkte auf Papier
+- Abschnitt 26 — Gruppe eins: Corregidor
+- Abschnitt 27 — Gruppe zwei: Bakunin
+- Abschnitt 28 — Tee gegen das Alleinsein
+- Abschnitt 29 — Nulos Werkstatt-Gehirn
+- Abschnitt 30 — Krankenstation, Desinfektion und Wachs
+- Abschnitt 31 — Auf der Brücke der La Vuelta
+- Abschnitt 32 — Das Quartierbuch
+- Abschnitt 33 — Routen verkauft
+- Abschnitt 34 — Ilya zitiert falsch
+- Abschnitt 35 — Pablo will Held sein
+- Abschnitt 36 — Die Nacht, bevor Mario sich strich
+- Abschnitt 37 — Nacht an Bord
+- Abschnitt 38 — Namen mit Familien
+- Abschnitt 39 — Angst zugeben
+- Abschnitt 40 — Anruf bei Tomas
+- Abschnitt 41 — Ex-Partner in der Kapelle
+- Abschnitt 42 — Halb drinnen, halb draußen
+- Abschnitt 43 — PanO raus. Mario wo?
+- Abschnitt 44 — Lucia ruft den Tisch zur Ordnung
+- Abschnitt 45 — Tobias, dessen Waffe das Nein ist
+- Abschnitt 46 — Alle füttern
+- Abschnitt 47 — Ich bin PanO
+- Abschnitt 48 — Anselm wartet
+- Abschnitt 49 — Nachricht von Tunguska
+- Abschnitt 50 — Routen wie Entscheidungen
+- Abschnitt 51 — Zeit genug zu essen und zu streiten
+- Abschnitt 52 — Daten sind seine Küche
+- Abschnitt 53 — Sichern, was zu sichern ist
+- Abschnitt 54 — Noas Akte steht darin
+- Abschnitt 55 — Audit angekündigt
+- Abschnitt 56 — Der fünfzehnte Teller
+- Abschnitt 57 — „In meiner Küche lügt man schlecht. In der Messe lügt man laut. In der Kapelle lügt man leise und nennt es Gebet.“
+- Abschnitt 58 — „Die Pfanne war zu heiß. Nach neunundzwanzig Jahren.“
+- Abschnitt 59 — „So führt man Menschen. Mit Essen und Namen.“
+- Abschnitt 60 — „Ein Nein mit Rang.“
+- Abschnitt 61 — „Durch ein Zielfernrohr sieht man Menschen, wenn man alt genug ist.“
+- Abschnitt 62 — „Papier lügt langsamer.“
+- Abschnitt 63 — „Mario schrieb jeden auf, der ein Bett brauchte.“
+- Abschnitt 64 — „Iss erst. Gott und der Feind können beide warten.“
+- Abschnitt 65 — „Nicht Paste. Einen Apfel.“
+- Abschnitt 66 — „Er glaubt, er sei die Währung.“
+- Abschnitt 67 — „Überlebe erst Kholod. Dann reden wir über Feste.“
+- Abschnitt 68 — „Liebe ist kein Vertrag, den man kündigen kann, wenn man arm ist.“
+- Abschnitt 69 — „Ich lese Bilanzen. Vielleicht ergänzen wir uns.“
+- Abschnitt 70 — „Ein Kind ist keine Schuld.“
+- Abschnitt 71 — „Es ist meine Signatur. Aber ich war es nicht.“
+- Abschnitt 72 — „Es fehlt immer einer. Manchmal der, der den Tisch deckt und sich nicht setzt.“
+- Abschnitt 73 — „Such nicht den Gierigen. Such den Liebenden mit einer Rechnung.“
+- Abschnitt 74 — „Hast du gegessen?“
+- Abschnitt 75 — „Wer nicht isst, wird als fünfzehnte Person eingetragen und muss abwaschen.“
+- Abschnitt 76 — „Warten ist meine Gabe und meine Sünde.“
+- Abschnitt 77 — „Seiten, die man herausreißt, versteckt man, wo man selbst nicht mehr hinsieht.“
+- Abschnitt 78 — „Liebe ist manchmal, nicht da zu sein, wenn man es will.“
+- Abschnitt 79 — „Wenn ich fehle, fehlt der, der die Betten macht.“
+- Abschnitt 80 — „Ich bin der Ort, an dem June wartet.“
+- Abschnitt 81 — „Mission: Mario finden. Nicht den Kern. Den Menschen.“
+- Abschnitt 82 — „Er machte Orte, nicht Listen.“
+- Abschnitt 83 — „Füttert die Kinder. Zählt nicht die Toten, bevor sie tot sind.“
+- Abschnitt 84 — „Jemand war hier.“
+- Abschnitt 85 — „Die Pfanne war nicht zu heiß. Er war zu feige, zu sagen, dass er geht.“
+- Abschnitt 86 — „Familie ist manchmal Suppe von Fremden.“
+- Abschnitt 87 — „Nicht. Ich würde sie für meine Schuld opfern.“
+- Abschnitt 88 — „Papa verkauft sich selbst. Andere verkauft er nicht mehr.“
+- Abschnitt 89 — „Verrat am Tisch.“
+- Abschnitt 90 — „Später ist Kholods Wort.“
+- Abschnitt 91 — „Beides ist Tragen.“
+- Abschnitt 92 — „Essen, entscheiden, schießen. In dieser Reihenfolge.“
+- Abschnitt 93 — „Was laut gelesen wird, kann nicht heimlich verkauft werden.“
+- Abschnitt 94 — „Ich schrieb Ja und löschte es.“
+- Abschnitt 95 — „Schweigen ist meine Schuld. Nicht Geld.“
+- Abschnitt 96 — „Das ist kein Heldentum. Das ist ein Preis mit Uniform.“
+- Abschnitt 97 — „Weihnachten ohne dich ist nur ein Datum.“
+- Abschnitt 98 — „Vergebung ist nicht Löschung.“
+- Abschnitt 99 — „Füttert die Kinder. Zählt die Namen. Morgen zähle ich mit.“
+- Abschnitt 100 — „Deck ihn für mich, aber iss auch selbst.“
+- Abschnitt 101 — „Jeder kannte seinen Kaffee. Jeder saß am Tisch.“
+- Abschnitt 102 — „Ein Name, den man falsch ausspricht, ist eine Waffe.“
+- Abschnitt 103 — „Verkäufer = Angst + Schuld + Liebe? Nicht Gier.“
+- Abschnitt 104 — „Abbruch des Verrats, nicht der Mission.“
+- Abschnitt 105 — „Mario Quintana. Gestrichen. Nicht vergessen.“
+- Abschnitt 106 — „Ich streiche mich nicht. Ich bleibe und koche.“
+- Abschnitt 107 — „Wir füttern ihn nicht. Wir essen.“
+- Abschnitt 108 — „Nicht den Preis. Den Namen.“
+- Abschnitt 109 — „Menschen, die wissen, was sie kosten und trotzdem nicht zu verkaufen sind.“
+- Abschnitt 110 — „Zwei Befehle, eine Familie.“
+- Abschnitt 111 — „Schön. Aber mit Preis.“
+- Abschnitt 112 — „Zwei Lieutenants. Ich bin gespannt, wer zuerst befiehlt.“
+- Abschnitt 113 — Der Befehl kam mit dem Frühstück.
+- Abschnitt 114 — Heißes Metall, Orangenschalen und Trotz.
+- Abschnitt 115 — Ein Raum, der zuhört und nichts verspricht.
+- Abschnitt 116 — Geschieden, und trotzdem Kaffee wie früher.
+- Abschnitt 117 — Ruhige Hände, scharfe Zunge.
+- Abschnitt 118 — Blicke statt Worte.
+- Abschnitt 119 — Eine Liste mit Wänden.
+- Abschnitt 120 — Das Knie gab den Takt.
+- Abschnitt 121 — Kinder sind keine Munition.
+- Abschnitt 122 — Gruppe drei, allein und nicht verlassen.
+- Abschnitt 123 — Schulden in Suppe übersetzt.
+- Abschnitt 124 — Sie streiten, wer den Topf hält.
+- Abschnitt 125 — Engpass aller Wahrheiten.
+- Abschnitt 126 — Eine Wand, die beruhigt.
+- Abschnitt 127 — Warten als Beruf.
+- Abschnitt 128 — Streit wie vertraute Musik.
+- Abschnitt 129 — Jung, laut, ängstlich, da.
+- Abschnitt 130 — Marios Code in den Wänden.
+- Abschnitt 131 — Der Anschlag war nicht groß.
+- Abschnitt 132 — Möbelpacker mit Vergangenheit.
+- Abschnitt 133 — Ruhe, die andere wütend macht.
+- Abschnitt 134 — Suppe und Verbände.
+- Abschnitt 135 — Verbranntes Kabel, kaltes Metall.
+- Abschnitt 136 — Oben zählten sie, wer lebte.
+- Abschnitt 137 — Verdacht braucht keine Maske.
+- Abschnitt 138 — Fast ist ein Wort, das Tunguska liebt.
+- Abschnitt 139 — Mut heißt, sich nicht zu verstecken.
+- Abschnitt 140 — Beweis, dass jemand da war.
+- Abschnitt 141 — Manche Gebete brauchen Zeugen.
+- Abschnitt 142 — Ja, sagte Lucia. Nein, sagte Bruno.
+- Abschnitt 143 — Geheime Befehle wären nur Gerüchte.
+- Abschnitt 144 — Alles bereit, nichts verschwendet.
+- Abschnitt 145 — Ein Gebet, mit Händen gesprochen.
+- Abschnitt 146 — Schützen sind Menschen mit Durst.
+- Abschnitt 147 — Körper sind keine Metaphern.
+- Abschnitt 148 — Marios Hand lag noch darauf.
+- Abschnitt 149 — Kalt, höflich, Tunguska.
+- Abschnitt 150 — Langsam, freundlich, nicht weich.
+- Abschnitt 151 — Kommen Sie in die Messe.
+- Abschnitt 152 — Abbruch statt Kauf.
+- Abschnitt 153 — Zwei Jahrhunderte, dieselbe Rechnung.
+- Abschnitt 154 — Sie liest, damit die Hüte nicht streiten.
+- Abschnitt 155 — Schiffe haben keine Nacht.
+- Abschnitt 156 — Klein die Befehle, groß die Menschen.
+- Abschnitt 157 — Zusammen, scharf, ohne Fallenlassen.
+- Abschnitt 158 — Nähe ist kein Schloss.
+- Abschnitt 159 — Nicht streiten war neu und gefährlich.
+- Abschnitt 160 — Abstand wie ein Gebet.
+- Abschnitt 161 — Selbst Alleinsein brauchte Gesellschaft.
+- Abschnitt 162 — Erst essen, dann lügen.
+- Abschnitt 163 — Damit Namen keine Nummern werden.
+- Abschnitt 164 — Herz offen, Sarkasmus bereit.
+- Abschnitt 165 — Allein heißt nicht verlassen.
+- Abschnitt 166 — Gruppe drei und Küche.
+- Abschnitt 167 — Sauber, kalt, teuer.
+- Abschnitt 168 — Noch nicht.
+- Abschnitt 169 — Der Sin-Eater wartet, und das Schiff hält den Atem an.
+- Abschnitt 170 — Wer winkt, ist kein Ziel.
+- Abschnitt 171 — Zwei Reverendinnen, eine Seele, kein leichtes Gebet.
+- Abschnitt 172 — Der Datenkern ist ein Tresor mit Gedächtnis.
+- Abschnitt 173 — Kinder in die Kapelle, Suppe hat Vorrang vor Panik.
+- Abschnitt 174 — Zwei Gewehre, ein Korridor, keiner dumm genug.
+- Abschnitt 175 — Niemand versiegelt eine Kapelle mit Kindern darin.
+- Abschnitt 176 — Die Rüstung hält sie, sie hält die anderen.
+- Abschnitt 177 — Wer die Suppe hat, hat das Schiff.
+- Abschnitt 178 — Ich führe über Namen und über Suppe.
+- Abschnitt 179 — Ein Ja und ein Nein, beide für die Menschen.
+- Abschnitt 180 — Ungern und gut — das ist die ganze Kunst.
+- Abschnitt 181 — Der Schuss fällt nicht.
+- Abschnitt 182 — Kein Ziel. Ein Jonas.
+- Abschnitt 183 — Schießen Sie auf ein Flimmern — und auf eine Priesterin.
+- Abschnitt 184 — Manchmal reicht Platz, damit ein Schuss nicht fällt.
+- Abschnitt 185 — Waffen stoppen statt Körper öffnen.
+- Abschnitt 186 — Familien sind die teuersten Akten.
+- Abschnitt 187 — Vorrat — Elena fragen.
+- Abschnitt 188 — Herz, Gewissen und Suppe.
+- Abschnitt 189 — Endlich gesagt, nicht auf Papier.
+- Abschnitt 190 — Papier lügt langsamer.
+- Abschnitt 191 — Eine Akte ist nicht das Kind.
+- Abschnitt 192 — Nicht rein — nur noch nicht verkauft.
+- Abschnitt 193 — Links die Kleinen, rechts die Alten, Mitte frei für Suppe.
+- Abschnitt 194 — Türen werden benutzt, bis sie kaputt sind.
+- Abschnitt 195 — Tunguska ist ein Wort. Hände sind echt.
+- Abschnitt 196 — Stille ist für sie der Anfang vom Verschwinden.
+- Abschnitt 197 — Geh nicht sterben für eine Akte, Kind.
+- Abschnitt 198 — Ein Duell ohne Schuss.
+- Abschnitt 199 — Heiligkeit oder Feigheit — beides ist wahr.
+- Abschnitt 200 — Der Priester verlässt den Altar, weil es richtig ist.
+- Abschnitt 201 — Medizin wie auf einem Schiff.
+- Abschnitt 202 — Sie müssen mich ansehen, während Sie es tun.
+- Abschnitt 203 — Keine weiteren Schüsse.
+- Abschnitt 204 — Menschen statt Ziele.
+- Abschnitt 205 — Wie eine Beichte, wie ein Schiff.
+- Abschnitt 206 — Eins für die Kinder, zwei für die Verwundeten, drei für Mario.
+- Abschnitt 207 — Öffne dich selbst.
+- Abschnitt 208 — Menschen gehen, Knöpfe bleiben.
+- Abschnitt 209 — Freunde sagen die Wahrheit zuerst.
+- Abschnitt 210 — Mir wird nichts mangeln, außer Schlaf.
+- Abschnitt 211 — Lesen laut, aber ehrlich.
+- Abschnitt 212 — Wir verkaufen nicht.
+- Abschnitt 213 — Heilen ist nicht dasselbe wie lieben.
+- Abschnitt 214 — Weniger über Liebe, mehr tragen.
+- Abschnitt 215 — Mein Knie sagt Ja, meine Seele nicht.
+- Abschnitt 216 — Preise, die Mütter zahlen.
+- Abschnitt 217 — Diesmal kein Ziel. Nur Namen.
+- Abschnitt 218 — Ein Werkzeug macht Pause.
+- Abschnitt 219 — Alle noch nicht verkauft.
+- Abschnitt 220 — Öffnen ist die stärkste Versiegelung.
+- Abschnitt 221 — Entscheide dich für Suppe.
+- Abschnitt 222 — Jetzt tragt ihr mit.
+- Abschnitt 223 — Jeder Teller mit einem Namen.
+- Abschnitt 224 — 293 Punkte — und Elena, und Mario, und Kinder, die Suppe stehlen.
+- Abschnitt 225 — „Drei Leute wollen denselben Topf. Keiner hat gekocht.“
+- Abschnitt 226 — „Zeit ist das Einzige, was ich nicht verkaufe.“
+- Abschnitt 227 — „Ich führe sie zum Essen. Danach sehen wir, wer noch steht.“
+- Abschnitt 228 — „Papier. Dann kann ich mich später nicht rauslügen.“
+- Abschnitt 229 — „Entscheide mit uns, nicht über uns.“
+- Abschnitt 230 — „Nicht erfassbar. Die Köchin.“
+- Abschnitt 231 — „Entscheidungen auf leerem Magen sind nur Angst mit Unterschrift.“
+- Abschnitt 232 — „Er verkauft uns unsere Schulden zurück und behält die Namen als Wechsel.“
+- Abschnitt 233 — „Meine Mutter heißt Funmi Okafor.“
+- Abschnitt 234 — „Dann verrat uns nicht. Das ist eine Entscheidung, keine Eigenschaft.“
+- Abschnitt 235 — „Nenn mich Schwester, wenn du es meinst.“
+- Abschnitt 236 — „293 Punkte und kein Preis, den sie selbst annehmen.“
+- Abschnitt 237 — „Iss. Vorschrift auf leerem Magen ist nur Angst mit Unterschrift.“
+- Abschnitt 238 — „Die Adresse der Schuld lautet: Mara Voss, vor Ort.“
+- Abschnitt 239 — „Halbe Namen schützen die Falschen.“
+- Abschnitt 240 — „Alle wollen den Topf. Keiner hat gekocht.“
+- Abschnitt 241 — „Menschen zuerst, die Vorschrift danach.“
+- Abschnitt 242 — „Noa. Nicht Wert. Nicht Rest. Noa.“
+- Abschnitt 243 — „Zwei Lieutenants. Zwei Wahrheiten.“
+- Abschnitt 244 — „Mario hat mich unterbezahlt.“
+- Abschnitt 245 — „Abbruch heißt: Die Kinder sind raus, bevor jemand schießt.“
+- Abschnitt 246 — „Deck Carmen. Verlier leise. Leb laut.“
+- Abschnitt 247 — „Bleib in der Nähe, damit ich weiß, für wen ich nicht abbreche.“
+- Abschnitt 248 — „Noch keine Ziele. Nur Menschen, die zu früh kommen.“
+- Abschnitt 249 — „Sechzehn Menschen. Nicht 293 Punkte.“
+- Abschnitt 250 — „Deine, Yara. Nicht Tunguskas, nicht O-12s.“
+- Abschnitt 251 — „Mama hält die Tür, damit du Suppe essen kannst.“
+- Abschnitt 252 — „Papier gegen Verkauf.“
+- Abschnitt 253 — „Bet mit mir, oder schweig mit mir. Beides ist Dienst.“
+- Abschnitt 254 — „Zu süß. Er lernt es nie.“
+- Abschnitt 255 — „Was kostet ein Team in Menschen? Alles, was es hat.“
+- Abschnitt 256 — „Ich zeige Ihnen die Menschen zuerst.“
+- Abschnitt 257 — „Das ist eine Familie mit Waffen und Schulden.“
+- Abschnitt 258 — „Held ist, wer ein Kind trägt.“
+- Abschnitt 259 — „Papier ist langsam und es lügt selten.“
+- Abschnitt 260 — „Wer isst, schießt nicht sofort.“
+- Abschnitt 261 — „Ich sehe Menschen. Keine Ziele.“
+- Abschnitt 262 — „Sechzehn Namen und ein Kind.“
+- Abschnitt 263 — „Ich verrate uns nicht.“
+- Abschnitt 264 — „Wähl, welche Vorschrift dich heute Nacht schlafen lässt.“
+- Abschnitt 265 — „Tür gehalten. Tochter isst Suppe. Das ist der Dienst.“
+- Abschnitt 266 — „Helden schreien nicht, sie tragen Kinder.“
+- Abschnitt 267 — „Jetzt entscheidet sich, was aus den Menschen wird.“
+- Abschnitt 268 — „Kein Sieg ohne Rechnung.“
+- Abschnitt 269 — „Mama und Papa essen zusammen. Das ist heute wahr.“
+- Abschnitt 270 — „Er liest Namen. Sonst wäre er Tunguska.“
+- Abschnitt 271 — „Allein war lange genug.“
+- Abschnitt 272 — „293 sind genug. Fragt Elena.“
+- Abschnitt 273 — „Was du jetzt tust, ist die letzte menschliche Entscheidung.“
+- Abschnitt 274 — „Du bist eine schlechte Offizierin. Du arbeitest.“
+- Abschnitt 275 — „Wir gehen als Zeugen, nicht als Käufer.“
+- Abschnitt 276 — „Namen aussprechen. Alle.“
+- Abschnitt 277 — „Entscheidet ehrlich, nicht billig.“
+- Abschnitt 278 — „Menschen zuerst, Vorschrift danach.“
+- Abschnitt 279 — „Keine Stufe ist ein Sieg ohne Rechnung.“
+- Abschnitt 280 — „Schön war es, und es hatte seinen Preis.“
