@@ -151,3 +151,103 @@ Für den Roman heißt das:
 - B2-07 Erst Konzept weiter ausarbeiten (Figuren, Akte, Missionen
   im Detail) oder nach den Antworten direkt Gesamtfreigabe wie
   bei Band 1?
+
+## Entscheidungen Rinaldo 2026-12-28
+
+- B2-01 Titel: **Paper Flag**.
+- B2-02 Schauplatz Shinju, Shindenbutai und Kestrel wie recherchiert.
+- B2-03 Zweite Sicht komplett JSA, Shasvastii nur Hintergrund.
+- B2-04 Mara wird befohlen, nicht freiwillig.
+- B2-05 Denis und Lina kommen mit nach Shinju.
+- B2-06 Umfang wie Band 1: 280 Abschnitte, fünf Akte, fünf Missionen.
+- B2-07 Konzept weiter ausarbeiten, noch keine Gesamtfreigabe.
+
+## Figuren Band 2 im Detail (Entwurf)
+
+### Team Mara (PanOceania, Kestrel angegliedert)
+- **Mara Voss**, Leutnantin, Spielfigur. Befehl statt Beförderung:
+  Shinju ist Strafe und Ehre zugleich. Tomas bleibt in Porto Azul,
+  Silk knapp, Briefe über Lichtjahre.
+- **Denis Adeyemi**, Korporal/Hacker, kommt mit. Sein Papierbuch
+  reist mit, Aisha und die Kinder bleiben zurück.
+- **Lina Park**, Fusilierin, kommt mit. June bleibt, Linas Brief an
+  Ithil hat eine Antwort bekommen, die sie nicht öffnen will.
+- **Hauptmann Esteban Ibarra**, Chef aus der Ferne, unterschreibt
+  wieder Dinge, die es offiziell nicht gibt.
+- **Oberstin der Kestrel Colonial Force** (neu, Name offen): Maras
+  neue Vorgesetzte vor Ort, will Shinju sichern und Mara benutzen,
+  weil Mara „mit schwierigen Leuten kann“.
+
+### Zweite Sicht: Shindenbutai (JSA)
+- **Kommandantin der Shindenbutai** (neu): Hat im Uprising als junge
+  Offizierin gedient, glaubt an den Kaiser und zweifelt an den
+  Leuten, die in seinem Namen sprechen.
+- **Senku-Sergeant** (neu): Frontlinie, Familienvater, will, dass
+  seine Kinder auf Shinju als Japaner aufwachsen, nicht als
+  Flüchtlinge mit Flagge.
+- **Raiden-Veteranin** (neu): Banzai als Taktik und als Trauma,
+  überlebt, weil sie einmal nicht gelaufen ist.
+- **Jizamurai-Reservist** (neu): Bauer und Reservist, verteidigt
+  sein Feld und seine Ehre, in dieser Reihenfolge an guten Tagen.
+- **Nokizaru-Aufklärerin** (neu): Jung, Mythos im Kopf, erste
+  echte Tote mit Namen.
+- **Hatamoto-Gardist** (neu): Kaiserwache, Schweigen als Dienst,
+  sieht alles und sagt fast nichts.
+- **Kempeitai-Beobachterin** (neu): Interne Sicherheit, jagt
+  Verräter und erfindet sie notfalls, Auto-Player im eigenen Team.
+- **Tokusetsu-Ärztin** (neu): Medizin ohne Silk-Überfluss,
+  Triage als Ethik, Gegenstück zu Haddad aus Band 1.
+
+### Auto-Player und Zivilisten
+- Yu Jing über Mei-Lin Zhao als Faden, O-12 über Claire Vasseur,
+  ALEPH-Audit A-12, Nomads als Händler, Shinju-Siedler als
+  Zivilisten mit eigenen Rechten, Preisen und Abhängigkeiten.
+- Sshae, Vorn, Ithil, Othae nur als Hintergrund: ein toter
+  Briefkasten, ein Name in Maras Gedenkliste, eine unbeantwortete
+  Frage.
+
+## Kapitelplan (Entwurf, je Akt 56 Abschnitte)
+
+1. **Die Flagge aus Papier** (1–56): Befehl, Abschied Porto Azul,
+   Ankunft Shinju, erster gemeinsamer Konvoi mit der Shindenbutai,
+   Hinterhalt, ein Toter mit Namen auf beiden Seiten, Mara spricht
+   beide Namen aus.
+2. **Gäste des Kaisers** (57–112): Zeremonie zur Anerkennung,
+   Yu-Jing-Druck, ein Angebot, das wie Ehre aussieht, Denis findet
+   die Rechnung dahinter, Lina und die Nokizaru-Aufklärerin.
+3. **Die alten Narben** (113–168): Uprising-Veteranen, Kempeitai-
+   Schatten, ein Verrat als Pflicht verkauft, Raiden-Veteranin und
+   Mara, Tomas' Dosis wird knapper.
+4. **Sandtrap** (169–224): Die Falle aller Seiten, zweite Sicht
+   trägt den Akt, Konvoi oder Zeremonie oder Menschen, nicht alles.
+5. **Was ein Name kostet** (225–280): Anerkennung auf Papier oder
+   in echt, Ausgangsstufen Vorschrift/Preis/Samen/Asche in
+   JSA-Fassung, Gedenkliste mit japanischen Namen, Brücke Band 3.
+
+## Missionen Band 2 (Entwurf)
+
+1. Konvoi nach Shinju-Stadt: PanO/Kestrel und Shindenbutai
+   gemeinsam, Auto-Player Siedler und Yu Jing.
+2. Die Zeremonie: Anerkennung sichern oder stören, Classified
+   über die Gästeliste.
+3. Veteranenlager: Kempeitai-Beobachterin als Auto-Player im
+   eigenen Team, Verrat-Mechanik.
+4. Sandtrap: Falle mit drei Plänen, beide Teams in der Mitte.
+5. Die Namensliste: Wer auf der Anerkennungsliste steht und wer
+   nicht, Zielpunkte für Namen statt nur für Boden.
+
+## Aufgabenliste Band 2
+
+- SF-B2-01 Konzept weiter ausarbeiten: Figuren mit Namen,
+  Werdegang, Hierarchie, Freizeit; Akte im Detail; Missionen im
+  Detail. Erst dann Gesamtfreigabe einholen.
+- SF-B2-02 Roman 280 Abschnitte, Graphprüfung, Default-Haupttrack,
+  Erstvorkommen-Register, Review.
+- SF-B2-03 Bilder: Referenzbilder neue Figuren, ein Stimmungsbild
+  je Abschnitt, Titelbilder, Bildunterschriften.
+- SF-B2-04 Charakterbuch erweitern, PDF und HTML neu bauen.
+- SF-B2-05 Missionsbuch Band 2 mit SVG-Karten.
+- SF-B2-06 HTML-Seite Band 2 mit Online-/PDF-Knöpfen, Lightbox,
+  Figuren und Auswirkungen je Abschnitt.
+- SF-B2-07 Hörbuch Phase 1 Haupttrack lokal bei Rinaldo,
+  Ambient-Loops Shinju, Spotify-Playlists je Akt.
