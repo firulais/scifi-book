@@ -93,3 +93,44 @@ header.hat-menue nav a:first-child{border-top:none}
 .zustand-erklaerung-klapp{margin:.15rem 0 .4rem;font-weight:400}
 .zustand-erklaerung-klapp summary{cursor:pointer;color:var(--akzent);font-size:.9em}
 .zustand-erklaerung-klapp p{color:var(--muted);margin:.3rem 0;line-height:1.45}
+
+/* Zustandsblatt verbessert (KONZEPT-ZUSTANDSBLATT-VERBESSERUNG.md, ZB-01 bis ZB-10).
+   Nur additive Regeln; Hörbuch-Seiten nutzen keine zb-Klassen. */
+.zb-kern{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.6rem;margin:.6rem 0}
+.zb-kernkarte{border:1px solid var(--linie);border-top:3px solid var(--akzent);border-radius:.6rem;padding:.6rem;background:var(--bg)}
+.zb-kernkarte.zb-gut{border-top-color:#57d977}
+.zb-kernkarte.zb-warn{border-top-color:#ffd166}
+.zb-kernkarte.zb-gefahr{border-top-color:#e5484d}
+.zb-kern-titel{display:block;color:var(--muted);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+.zb-kern-wert{display:block;font-size:1.35rem;line-height:1.2}
+.zb-kern-wort{display:block;color:var(--muted);font-size:.9rem}
+.zb-warnung{border:1px solid #e5484d;border-left:4px solid #e5484d;border-radius:.5rem;padding:.5rem .8rem}
+.zb-warnung a{color:var(--akzent);font-weight:700}
+.zb-gruppe{border:1px solid var(--linie);border-radius:.6rem;margin:.6rem 0;padding:.4rem .8rem}
+.zb-gruppe>summary{cursor:pointer;font-weight:800;color:var(--akzent);text-transform:uppercase;letter-spacing:.03em;padding:.3rem 0}
+.zb-akt{margin:.4rem 0}
+.zb-akt>summary{cursor:pointer;font-weight:700}
+.zb-entscheidungen{margin:.3rem 0;padding-left:1.2rem}
+.zb-entscheidungen a{color:var(--akzent);font-weight:700}
+.zb-feldkopf{display:flex;align-items:flex-start;gap:.5rem}
+.zb-feldkopf>span:first-child{flex:1}
+.zb-hilfe{display:inline-block}
+.zb-hilfe summary{cursor:pointer;list-style:none;border:1px solid var(--linie);border-radius:50%;width:1.5rem;height:1.5rem;text-align:center;line-height:1.5rem;color:var(--akzent);font-weight:800}
+.zb-hilfe summary::-webkit-details-marker{display:none}
+.zb-hilfe p{color:var(--muted);margin:.3rem 0;line-height:1.45;font-weight:400}
+.zb-figuren{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.5rem;margin:.5rem 0}
+.zb-figur{border:1px solid var(--linie);border-radius:.5rem;padding:.5rem .7rem;background:var(--bg)}
+.zb-figur a{color:var(--akzent);font-weight:700}
+.zb-uebertrag,.zb-ausgang{border:1px solid var(--akzent);border-radius:.6rem;padding:.6rem .8rem;margin:.6rem 0}
+.zb-knoepfe{display:flex;flex-wrap:wrap;gap:.4rem}
+.zb-hinweis{color:var(--muted);font-size:.9rem}
+.zb-mission{margin:1rem 0}
+@media print{
+  html.zb-druck body *{visibility:hidden}
+  html.zb-druck #zustand-auto,html.zb-druck #zustand-auto *{visibility:visible}
+  html.zb-druck #zustand-auto{position:absolute;inset:0;border:none;background:#fff;color:#000;font-size:11pt}
+  html.zb-druck #zustand-auto .zb-knoepfe,html.zb-druck #zustand-auto .zb-hilfe,
+  html.zb-druck #zustand-auto .zustand-werte{display:none}
+  html.zb-druck #zustand-auto details{display:block}
+  html.zb-druck #zustand-auto textarea{border:none;background:#fff;color:#000}
+}

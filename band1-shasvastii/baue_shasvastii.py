@@ -41,7 +41,7 @@ from PIL import Image
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 from lesezeit import lesezeiten, lesezeit_text
-from baue_html import erst_register_links
+from baue_html import erst_register_links, ZUSTAND_PLATZHALTER
 
 ROOT = Path(__file__).resolve().parent.parent
 HIER = ROOT / "band1-shasvastii"
@@ -375,15 +375,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
             + "".join(teile) + pseudo_mission(akt),
             offen=(akt == 1)))
 
-    zustand_felder = ["Shasvastii Tarnung (0–3)", "Shasvastii EI-Druck (0–3)",
-                      "Shasvastii Samen (lebend/sterbend/lernend)", "Shasvastii Namen gelernt",
-                      "Shasvastii Beziehungen (Sshae–Ithil, Vorn–Partnerin, Othae–Ithil)",
-                      "Shasvastii Schulden (wer, bei wem)", "Shasvastii Gedenkliste",
-                      "Shasvastii Missionsergebnisse 1–5",
-                      "Shasvastii Ausgangsstufe (Vorschrift/Preis/Samen/Asche)"]
-    zustand = ('<div class="zustand"><p>Wird lokal in deinem Browser gespeichert.</p>' + "".join(
-        f'<label>{esc(f)}<input data-zustand="{esc(f)}"></label>' for f in zustand_felder) +
-        md_html((HIER / "ZUSTANDSBLATT.md").read_text(encoding="utf-8")) + "</div>")
+    zustand = ZUSTAND_PLATZHALTER  # ZB-01, app.js baut das Blatt
     erst = erst_register_links(md_html((HIER / "ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
 
     auswahl = ('<div class="gelesen-fortschritt"><p><strong>Track-Auswahl:</strong> '
@@ -399,7 +391,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
               + auswahl
               + '<p><button id="weiterlesen" type="button" hidden>Weiterlesen, wo du warst</button></p>'
               + '<div class="lesespalte">' + "".join(akt_html)
-              + details("Zustandsblatt", zustand)
+              + details("Zustandsblatt", zustand, id_="zustandsblatt")
               + details("Erstvorkommen-Register", erst) + "</div>"
               + FIGUR_SCRIPT.replace("__FIGUREN__", json.dumps(figuren, ensure_ascii=False)))
 
@@ -417,7 +409,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roman Shasvastii-Track — Open or Burn</title>
-<link rel="stylesheet" href="assets/style.css?v=20261228b">
+<link rel="stylesheet" href="assets/style.css?v=20261228c">
 </head>
 <body>
 <header>
@@ -435,7 +427,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261228b"></script>
+<script src="assets/app.js?v=20261228c"></script>
 </body>
 </html>
 """
