@@ -27,6 +27,7 @@ figure{margin:1rem 0}img{max-width:100%;height:auto;border-radius:.5rem;display:
 figcaption{color:var(--muted);font-size:.9rem;margin-top:.35rem}
 .drei-bilder{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
 .drei-bilder figure{margin:0}
+.drei-bilder img{width:100%;aspect-ratio:3/4;object-fit:cover}
 .entscheidungen{list-style:none;padding:0}
 .entscheidungen a{display:block;border:1px solid var(--linie);border-left:3px solid var(--akzent);border-radius:.4rem;padding:.6rem .8rem;margin:.5rem 0;color:var(--text);text-decoration:none}
 .entscheidungen a:hover{border-color:var(--akzent)}
