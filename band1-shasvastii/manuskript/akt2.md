@@ -60,6 +60,8 @@ Im Wartezimmer saßen Menschen wie Wetter: eine alte Frau, die strickte, als kö
 
 Ithil nahm es und schämte sich für ihre Lehre, die Menschen als Hindernisse beschrieb. Als die Ärztin mit den müden Augen sie aufrief, notierte Ithil Gänge, Türen, den Tresorraum hinter dem Büro des Arztes, die angelehnte Tür, den Geruch von Suppe. Information, dachte sie. Aber auch ein Bonbon. Beides würde sie Sshae berichten, und beides würde zählen, auch wenn nur eines davon in einen Bericht passte.
 
+Vorn erinnerte sich an die Offensiven, in denen Menschen ihre Toten zurückholten, wenn Silk es erlaubte, und ihre Lebenden vergaßen, wenn es sich nicht rechnete. Er hatte das nie grausam gefunden. Nur ehrlich. Die Shasvastii machten es umgekehrt: Sie versteckten, was leben sollte, und ließen die Namen fallen.
+
 **[Weiter → 63]**
 
 ## 60
