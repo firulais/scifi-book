@@ -26,8 +26,8 @@ import shutil
 import subprocess
 import sys
 import wave
-sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 ROOT = Path(__file__).resolve().parents[2]
 TOOL_DIR = Path(__file__).resolve().parent
