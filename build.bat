@@ -5,7 +5,7 @@ cd /d "%~dp0"
 title Build - Open or Burn
 
 rem Aufruf ohne Argument: Menue. Mit Argument direkt, z. B. build.bat phase1
-rem Argumente: check probe phase1 phase2 alles assemble player ambient
+rem Argumente: check probe phase1 phase2 alles assemble player ambient [--band band1|band2|band3|shasvastii] [--force]
 
 where python >nul 2>nul
 if errorlevel 1 (
@@ -43,7 +43,7 @@ set PY=.venv-hoerbuch\Scripts\python.exe
 set SKRIPT=tools\hoerbuch\baue_hoerbuch.py
 
 if not "%~1"=="" (
-  %PY% %SKRIPT% %~1
+  %PY% %SKRIPT% %*
   exit /b %errorlevel%
 )
 
