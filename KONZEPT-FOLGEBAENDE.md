@@ -1,0 +1,183 @@
+# Konzept Folgebände — verbindliche Regeln aus Band 1 „Open or Burn“
+
+Stand 2026-12-28, von Rinaldo bestätigt. Gilt für jeden weiteren Band
+der Infinity-Fan-Reihe. Details in KONZEPT-HAUPT.md, KONZEPT-BAND1.md,
+KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
+
+## Reihe und Schutz
+
+- Mehrere Bände, gratis, nicht-kommerziell, klar inoffizieller
+  Fan-Artikel, Deutsch zuerst, Autor **unclesrouge** (Rin Wu bleibt den
+  anderen Reihen).
+- Eigener Text, eigene Figuren, eigene Bilder. Keine offiziellen Logos,
+  Artworks, Miniaturenfotos oder Regeltexte. Quellen nur Recherche,
+  lokal ausserhalb des Repositorys, keine Texte kopieren.
+- Kein Verkauf, kein Lulu/BoD ohne neue Entscheidung. Druck nur privat
+  für Rinaldo. Bei Einspruch zurücknehmen.
+
+## Titel
+
+- Bandtitel als Codename nach Dire-Foes-Vorbild: ein bis drei englische
+  Wörter, kein Artikel, kein Satz (Band 1: **Open or Burn** wie
+  Flee or Die). Kapitel-/Akt-/Missionstitel dürfen deutsch und
+  beschreibend sein (Band 1 Akt 1: Der warme Container).
+- Titel vor dem Bau klären, nicht danach umbenennen müssen.
+
+## Form und Ton
+
+- Form D Hybrid, playable book: Roman zuerst, Challenges als Missionen
+  wie Paradiso, Dire Foes und Online-Kampagnen. Direkter Einstieg,
+  echte Dialoge, Gedanken, Hintergründe.
+- Ton „schön, aber mit Preis“: Farbe, Humor, Sex, Freundschaft, Stolz
+  an der Oberfläche; darunter Cube, Silk, Ateks, Sepsoris, Krieg als
+  Geschäft. Kein Tod ohne Namen, kein Sieg ohne Rechnung, kein Alien
+  ohne Innenleben, kein Held ohne Alltag.
+- Erwachsenenbuch: Liebe, Tod, Krankheit, Familie, Kinder, Freunde, KI,
+  Chefs, Zorn, Glauben, Verletzungen, Hinterlist, psychologische
+  Gutachten, echte Menschen, Aliens mit Gefühlen. Tiefe wie
+  Warhammer-Romane als Maßstab, nichts kopieren.
+- Nummerierte Abschnitte, fünf Akte, Entscheidungen als Verzweigung.
+  Graphprüfung: alle Abschnitte erreichbar, keine Sprünge ins Leere.
+- Würfel nur an Kipppunkten, Wirkung nur auf die Missionslage
+  (Information, Figur, Ausrüstung, Zielzahl), nie direkt auf die
+  Textverzweigung. Ohne Würfel lesbar.
+- Zwei Teams, immer zweite Sicht. Beide mit Menschen, Zielen, Preisen;
+  kein Team nur Zielscheibe. Nebenfraktionen als Auto-Player mit
+  eigenem Ziel, Information, Preis und Zügen.
+- Intrigen und Verrat als Spiegel der Gegenwart, echte Beispiele nur
+  als Muster, keine Tagespolitik kopieren, keine echten Personen.
+- Ausgang verändert die Welt: Zustand, Ausrüstung, Ruf, Beziehungen,
+  Schulden, offene Fäden, Überlebende und psychische Belastung werden
+  in den Folgeband übernommen. Ausgangsstufen des Missionsbuchs
+  (Vorschrift/Preis/Samen/Asche) sind die Brücke.
+- Erstvorkommen von Begriff, Gewohnheit, Einheit, Ort und Waffe als
+  eigener lockerer Absatz im Roman, überspringbar für Kenner,
+  Register führen.
+
+## Figuren und Charakterbuch
+
+- Jede Figur mit Name (keine namenlosen Figuren ausser begründet),
+  Beschreibung, Prompt-Profil und Referenzbild.
+- Werdegang bei allen: Was Gutes und Schlechtes sie tun mussten, um in
+  ihre Position zu kommen, warum sie es wurden und nicht ihr Kollege.
+- Hierarchie bei allen: drei Stufen über und unter der Figur,
+  Vorgesetzte, Unterstellte, Einflusslinien; bei Zivilisten
+  Abhängigkeiten statt Befehlskette.
+- Befehlskette beider Teams bis ganz oben, leitende Personen,
+  Nebenfraktionen, Zivilisten-Ebene, politisches System und lokale
+  Personen des Schauplatzes.
+- Abschnitt „Der warme Container:“ beziehungsweise je Band der
+  Bandtitel-Abschnitt: Was nicht im Roman steht, mit wem aus dem
+  Charakterbuch sie sonst Kontakt hatten zum Thema und worüber, auch
+  indirekt als Befehl, Brief, Nachricht, Anruf, Akte, Gerücht oder
+  toter Briefkasten.
+- Freizeit bei allen: Was sie tut, mit wem, Kollegen oder andere
+  Bekannte, Kreise, Hobbys, Rolle, Kleidung, dazu Stimmungsbild.
+- Drei Bilder je Figur: Referenz, Stimmung, Freizeit. Ein
+  Stimmungsbild je Romanabschnitt, Referenzbilder der Figuren bei der
+  Erzeugung mitgeben, Bildunterschriften für alle Bilder.
+- Ehrliche Grenzen benennen: einzelne generierte Bilder können kleine
+  Abweichungen haben, nicht jedes Bild ist endgeprüft.
+
+## Missionsbuch
+
+- Eigenes Missionsbuch, eine spielbare Mission je Akt, Grafiken als SVG.
+- Je Mission: zweite Sicht, Briefing, Schauplatz, Aufstellung, beide
+  Teams, Auto-Player mit Zügen und Verrat, Primär-, Sekundär- und
+  geheime Classified Objectives, Zielpunkte, drei Runden,
+  Spezialisten, Zivilisten, Ausgangsstufen, Wirkung auf Roman und
+  Folgeband.
+- Classified-Punkte zählen in der Kampagnenwertung mit.
+- Kein Playtest heißt nicht balanciert; das ehrlich dazuschreiben.
+
+## Layout und PDFs
+
+- US Letter, zweispaltig, Fließtext 11 pt, keine bunten Blöcke oder
+  Balken, nur bunte Schrift in Fraktionsfarbe auf Weiß und bunte Linie
+  oben und unten.
+- Drei Figurenbilder am Anfang jeder Figur nebeneinander über beide
+  Spalten, Missionskarten und Grafiken über beide Spalten.
+- Bildunterschriften für alle Bilder, Autor unclesrouge und
+  Fan-Hinweis in jedem Buch, keine Produktionsreste im PDF.
+- PDFs als Download auf der Startseite, Roman-PDF für GitHub auf unter
+  25 MB komprimiert (Bilder kleiner, Text unverändert).
+
+## HTML-Seite
+
+- Aus denselben `.md`-Dateien wie die PDFs erzeugt, alles aufklappbar:
+  Roman mit Akten und Abschnitten, Missionen, Charaktere mit Suche und
+  Fraktionsfilter, Hörbuch-Spieler.
+- Startseite: Karten mit **Online-Knopf** (Online lesen/spielen/
+  ansehen/hören) und **PDF-Download-Knopf** mit Seitenzahl und Größe.
+  Niemand klickt auf eine Überschrift, also immer Knöpfe.
+- **Figuren in diesem Abschnitt** auch im Roman: Porträt-Chips in der
+  Reihenfolge des Auftretens, Antippen öffnet die Figurenkarte mit
+  drei Bildern und allen Textabschnitten. Gleiche Daten und Bilder wie
+  Charaktere-Seite und Hörbuch-Spieler, kein zweiter Datenbestand.
+- Dunkel/hell umschaltbar, Standard dunkel, Handy lesbar,
+  Fraktionsfarben nur Schrift und Linien.
+- Spotify-Playlists je Akt als Embed am Aktanfang der Roman-Seite
+  (Weg A: Rinaldo stellt die Playlists zusammen, Bauplan und
+  Fraktionsklang in MUSIK-KONZEPT.md). 30-Sekunden-Vorschau ohne
+  Spotify-Login ist bekannte Grenze.
+
+## Hörbuch
+
+- Form C Hybrid: spielbar und linear aus einer Produktion. Jeder
+  Abschnitt ein Snippet, Haupttext und Entscheidungs-Outro getrennt.
+- **Default-Regel:** erste Entscheidung je Abschnitt ist Default,
+  Haupttrack folgt immer dem Default bis zum Ende. Lineare Fassung
+  automatisch aus den Default-Haupttexten, keine Handpflege.
+- **Auto weiter:** Schalter im Spieler, an heißt Haupttrack per Default
+  ohne Unterbrechung bis zu Ende, Outros übersprungen; aus heißt Stopp
+  nach jedem Abschnitt. Abbiegen immer möglich, danach wieder Default.
+- Produktionsreihenfolge: zuerst Phase 1 Haupttrack, Prüfung durch
+  Rinaldo, dann Phase 2 Rest.
+- **Build lokal bei Rinaldo, nicht bei Muse.** Muse liefert Konzept,
+  Bau-Programm, Aussprache-Liste und Spieler; Rinaldo startet
+  `build.bat` auf seinem Rechner. Engines edge-tts und piper-tts,
+  Stimme Richtung Frau Deutschland warm, endgültig nach lokalen Proben.
+- Spieler-Oberfläche: Titelbild, Akt/Abschnitt, Stimmungsbild,
+  Fortschritt, Play/Pause, ±15 Sekunden, Tempo, Auto-weiter-Schalter,
+  aufklappbares **Textfeld „Text mitlesen“** (hören oder lesen, Text
+  wechselt mit dem Abschnitt, Namen antippbar), aufklappbares Feld
+  **„Auswirkungen für die Mission“**, **Zwischenkapitel Missionen**
+  zwischen den Akten mit Briefing, Karte und Startlage,
+  **Figuren in diesem Abschnitt** mit Chips und Figurenkarten,
+  Figurenliste aller Figuren mit Suche und Filter, Weiterhören mit
+  lokal gespeicherter Position.
+- **Hintergrundmusik Weg C:** eigene rechtefreie Ambient-Loops je Akt
+  im Spieler, Schalter, Lautstärke, Ducking unter der Stimme, Wechsel
+  beim Aktwechsel, erzeugt mit `build.bat ambient`.
+- Aussprache-Liste vor Produktion festlegen, Romantext bleibt
+  unverändert, Synthese bekommt die Klang-Schreibweise.
+- Ehrlich: Synthese ist kein Schauspieler, nicht Satz für Satz
+  gegengehört, nur Stichproben und Dauerprüfung.
+
+## Git, Build und Release
+
+- Alles einzeln ins Repository `firulais/scifi-book`, keine ZIP im
+  Repository: Manuskript, Missionsbuch, Tools, Konzepte, Anleitungen,
+  HTML-Seite unter `docs/` für GitHub Pages.
+- Rinaldo klont lokal und baut dort: `build.bat` ist der Einstieg
+  (Menü oder Argument), `start-player.bat` startet den Spieler,
+  `release.bat` erstellt lokal ein Release-Paket als ZIP mit
+  Prüfsummen, ohne Upload. Ein GitHub-Release macht Rinaldo selbst.
+- Nicht ins Git: Audiodateien aus der Synthese, Cache, Piper-Modelle,
+  Python-Umgebung, Release-ZIPs, Recherche-Quellen.
+  Ambient-Loops dürfen ins Git, sie sind eigene Dateien.
+- Begriffe genau nehmen: Commit, GitHub-Release, Bau, Proof und
+  Publikation sind Verschiedenes. Veröffentlichung nur auf Rinaldos
+  ausdrückliches Wort.
+
+## Arbeitsweise
+
+- Immer zuerst Konzept als `.md`, offene Fragen darin mit Rinaldo
+  klären, Entscheidungskarten im Chat, dann ohne weitere Fragen
+  abarbeiten. Keine eigenständigen Entscheidungen an Konzepten vorbei.
+- „Nicht so schnell“ heißt sammeln und abwägen. „Pause“ ist endgültig.
+  Korrekturen sammeln und erst auf „umsetzen“ ausführen.
+- Rinaldo ist nicht die Weiterleitungsstelle zwischen Muse, Git und
+  anderen KIs. Muse holt Originale selbst, legt Berichte ins Git.
+- Status mit Zahlen aus Dateien, nicht aus dem Gedächtnis. Fertig ist
+  nicht geprüft und nicht druckreif; Grenzen offen benennen.
