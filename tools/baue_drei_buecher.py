@@ -28,7 +28,9 @@ from reportlab.platypus import (BaseDocTemplate, Frame, FrameBreak, Image as RLI
                                 Paragraph, Spacer, Table, TableStyle)
 
 ROOT = Path(__file__).resolve().parent.parent
-from listen_design import listen_pdf_flow
+from listen_design import listen_pdf_flow, sheets_pdf_anhang
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lesezeit import lesezeiten, lesezeit_text
 CACHE = ROOT / "tools" / "img-cache"
 CACHE.mkdir(exist_ok=True)
 W, H = LETTER  # 612 x 792 pt
@@ -112,7 +114,7 @@ def make_doc(path, title, subtitle, color, extra_templates=()):
 
 def cached_jpg(path, max_px=620):
     p = Path(path)
-    tmp = CACHE / (p.parent.name + "-" + p.stem + ".jpg")
+    tmp = CACHE / (p.parent.name + "-" + p.stem + f"-{max_px}.jpg")
     if not tmp.exists() or tmp.stat().st_mtime < p.stat().st_mtime:
         im = PILImage.open(p).convert("RGB")
         im.thumbnail((max_px, max_px))
@@ -136,7 +138,7 @@ def img_flow(path, width_mm, caption, max_h_mm=70):
 
 
 def thumb(path, max_w_mm=52, max_h_mm=33):
-    tmp = cached_jpg(path)
+    tmp = cached_jpg(path, max_px=420)
     im = PILImage.open(tmp)
     scale = min(max_w_mm * mm / im.width, max_h_mm * mm / im.height)
     return RLImage(str(tmp), width=im.width * scale, height=im.height * scale)
@@ -356,6 +358,7 @@ def build_roman(captions):
                     "Akten stehen im eigenen Missionsbuch, die Menschen im Charakterbuch.", body)]
     for akt in range(1, 6):
         fl.append(heading(f"AKT {akt} — {ACTS[akt].upper()}", PANO, 19, before=16))
+        fl.append(Paragraph(lesezeit_text(lesezeiten(ROOT / "band1/manuskript")[akt]) + ".", body))
         for num in range((akt - 1) * 56 + 1, akt * 56 + 1):
             _, part = secs[num]
             color = SHAS if num % 7 == 0 else PANO  # zweite Sicht grün markiert
@@ -387,6 +390,8 @@ def build_missions():
     for part in parts[1:]:
         m = re.match(r"# Mission (\d)", part)
         fl.append(NextPageTemplate("two")); fl.append(PageBreak())
+        if m:
+            fl.append(img_flow(ROOT/f"pages-upload/docs/assets/img/mission-band1-{m.group(1)}.webp", 82, f"Stimmungsbild Mission {m.group(1)}: beide Teams am Schauplatz.", max_h_mm=105))
         fl += md_flow(part, SHAS)
         if m:
             fl += listen_pdf_flow(1, int(m.group(1)), sys.modules[__name__], SHAS)
@@ -405,6 +410,7 @@ def build_missions():
                 fl.append(svg_drawing(ROOT / "missionsbuch/svg" / svg, CONTENT_W))
                 fl.append(Paragraph(inline(MISSION_CAPTIONS.get(svg, "Befehlskette Band 2: Oberstin Vivian Cross über Mara Voss, Kommandantin Akari Tanabe über Senku, Raiden und Nokizaru.")), cap))
                 fl.append(NextPageTemplate("two"))
+    fl += sheets_pdf_anhang(1, sys.modules[__name__], SHAS)
     doc.build(fl)
     return out
 
@@ -447,7 +453,7 @@ def char_captions(name, role, sec, imgs):
 def build_characters(all_caps):
     text = (ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
     front, *sections = re.split(r"\n(?=## \d+\. )", text)
-    assert len(sections) == 72, len(sections)
+    assert len(sections) >= 72, len(sections)
     out = ROOT / "charakterbuch/Open-or-Burn-Charakterbuch.pdf"
     top_h = 80 * mm
 

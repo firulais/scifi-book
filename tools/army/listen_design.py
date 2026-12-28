@@ -367,6 +367,55 @@ def schreiben(alle):
 LESER_ERKLAERUNG = (
     "Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstärkung für den Tisch: Einheiten, die deine Armee auf 150 oder 300 Punkte bringen, aber keine Romanfiguren sind. Du darfst sie durch eigene Modelle ersetzen, die Geschichte bleibt dieselbe. Die 150er-Liste ist die kleine Fassung: Ihr Kern sind die Figuren aus dem Akt, der Rest füllt auch dort auf 150 Punkte auf. Wer nur die Geschichte spielen will, nimmt die 150er-Liste.")
 
+# ---------- Charakter-Sheets je Listenmitglied ----------
+# Daten: charakter-sheets/slot-zuordnung.json (jeder Slot -> Figur Nr.),
+# hoerbuch-build/tools/hoerbuch/figuren.json (Texte/Bilder aller Figuren).
+# Keine offiziellen Profilwerte, nur Army-Link/Code der Liste.
+_sheet_cache = {}
+
+def _sheet_daten():
+    if "figuren" not in _sheet_cache:
+        fig = json.loads((ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json").read_text(encoding="utf-8"))
+        _sheet_cache["figuren"] = {f["nr"]: f for f in fig}
+        slots = json.loads((ROOT / "charakter-sheets/slot-zuordnung.json").read_text(encoding="utf-8"))
+        _sheet_cache["slots"] = {(s["band"], s["mission"], s["team"], s["punkte"]): s for s in slots}
+        _sheet_cache["alle_slots"] = slots
+    return _sheet_cache["figuren"], _sheet_cache["slots"]
+
+def sheet_html_mitglied(eintrag, liste_name):
+    figuren, _ = _sheet_daten()
+    f = figuren.get(eintrag["nr"])
+    if not f:
+        return ""
+    esc = html.escape
+    bilder = "".join(
+        f'<figure><img loading="lazy" src="{esc(b)}" alt="{esc(f["name"])} — {lab}">'
+        f'<figcaption>{esc(f["name"])} · {lab}</figcaption></figure>'
+        for b, lab in zip(f["bilder"], ["Referenz", "Stimmung", "Freizeit"]))
+    abschnitte = "".join(
+        f'<details class="klapp"><summary>{esc(k)}</summary>'
+        f'<div class="klapp-inhalt"><p>{esc(v)}</p></div></details>'
+        for k, v in f.get("abschnitte", {}).items())
+    return (
+        f'<details class="klapp sheet"><summary>{f["nr"]}. {esc(f["name"])} — '
+        f'{esc(eintrag["rolle"])}</summary><div class="klapp-inhalt">'
+        f'<p>{esc(f.get("rolle", ""))} · Liste: {esc(liste_name)}</p>'
+        f'<div class="drei-bilder">{bilder}</div>{abschnitte}'
+        f'<p><a href="charaktere.html">Im Charakterbuch ansehen</a></p>'
+        f'</div></details>')
+
+def sheets_html_liste(liste):
+    """Aufklappbare Charakter-Sheets aller Mitglieder einer Liste."""
+    _, slots = _sheet_daten()
+    s = slots.get((liste["band"], liste["mission"], liste["team"], liste["punkte_limit"]))
+    if not s:
+        return ""
+    karten = "".join(sheet_html_mitglied(e, liste["name"]) for e in s["mitglieder"])
+    return ('<style>.drei-bilder{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}'
+            '.drei-bilder img{width:100%;height:180px;object-fit:cover;border-radius:8px}</style>'
+            f'<details class="klapp"><summary>Charakter-Sheets dieser Liste '
+            f'({len(s["mitglieder"])})</summary><div class="klapp-inhalt">{karten}</div></details>')
+
 def listen_html(band, mission):
     """Aufklappbares Feld je Mission, aus bandX/LISTEN.json."""
     daten = json.loads((ROOT / f"band{band}/LISTEN.json").read_text(encoding="utf-8"))
@@ -391,7 +440,8 @@ def listen_html(band, mission):
             f'<p><code class="army-code">{esc(l["code"])}</code></p>'
             f'<figure><img loading="lazy" src="{esc(l["qr"])}" width="180" height="180" '
             f'alt="QR-Code {esc(l["name"])}">'
-            f'<figcaption>QR-Code: {esc(l["name"])} in Infinity Army öffnen.</figcaption></figure></div>')
+            f'<figcaption>QR-Code: {esc(l["name"])} in Infinity Army öffnen.</figcaption></figure>'
+            + sheets_html_liste(l) + '</div>')
     teile.append('<script>document.querySelectorAll("[data-copy]").forEach(function(b){'
                  'b.addEventListener("click",function(){navigator.clipboard&&'
                  'navigator.clipboard.writeText(b.getAttribute("data-copy"));'
@@ -421,6 +471,56 @@ def listen_pdf_flow(band, mission, B, farbe):
         fl.append(Paragraph(B.inline("Link: infinitytheuniverse.com/army/list/… "
                                      "(vollständig im QR-Code und in der HTML-Fassung)"), B.cap))
         fl.append(Spacer(1, 4))
+    return fl
+
+def sheets_pdf_anhang(band, B, farbe):
+    """Anhang Charakter-Sheets: alle Mitglieder der Listen dieses Bands,
+    jede Figur einmal, drei Bilder Hochformat, volle Texte aus figuren.json."""
+    from reportlab.lib.units import mm
+    from reportlab.platypus import Image as RLImage, PageBreak, Paragraph, Spacer, Table, TableStyle
+    figuren, _ = _sheet_daten()
+    slots = [s for s in _sheet_cache["alle_slots"] if s["band"] == band]
+    reihenfolge = []
+    for s in slots:
+        for e in s["mitglieder"]:
+            if e["nr"] not in reihenfolge:
+                reihenfolge.append(e["nr"])
+    fl = [PageBreak(),
+          B.heading(f"ANHANG — CHARAKTER-SHEETS BAND {band}", farbe, 18, before=0),
+          Paragraph(B.inline(
+              f"Jedes Mitglied der Army-Listen dieses Bands bekommt ein eigenes "
+              f"Charakter-Sheet: {len(reihenfolge)} Figuren, benannte Romanfiguren "
+              f"und Verstärkung voll beschrieben mit Werdegang, Hierarchie und "
+              f"Freizeit. Keine offiziellen Profilwerte — Profile stehen in der "
+              f"offiziellen Infinity Army, Link und QR-Code stehen bei den Listen."), B.body)]
+    for nr in reihenfolge:
+        f = figuren.get(nr)
+        if not f:
+            continue
+        listen = sorted({s["liste"] for s in slots
+                         for e in s["mitglieder"] if e["nr"] == nr})
+        rollen = sorted({e["rolle"] for s in slots
+                         for e in s["mitglieder"] if e["nr"] == nr})
+        fl.append(PageBreak())
+        fl.append(B.heading(f"{nr}. {f['name'].upper()}", farbe, 16, before=0))
+        fl.append(Paragraph(B.inline(f.get("rolle", "")), B.body))
+        fl.append(Paragraph(B.inline("Listen: " + "; ".join(listen) +
+                                     ". Rollen: " + "; ".join(rollen) + "."), B.cap))
+        cells = []
+        for b, lab in zip(f["bilder"], ["Referenz", "Stimmung", "Freizeit"]):
+            path = ROOT / "pages-upload/docs" / b
+            if path.exists():
+                cells.append([B.thumb(path, max_w_mm=52, max_h_mm=66), Spacer(1, 2),
+                              Paragraph(B.inline(f"{f['name']} · {lab}"), B.cap_c)])
+        if cells:
+            t = Table([cells], colWidths=[B.CONTENT_W / 3.0] * len(cells))
+            t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"),
+                                   ("ALIGN", (0, 0), (-1, -1), "CENTER"),
+                                   ("LEFTPADDING", (0, 0), (-1, -1), 2),
+                                   ("RIGHTPADDING", (0, 0), (-1, -1), 2)]))
+            fl.append(t)
+        for k, v in f.get("abschnitte", {}).items():
+            fl.append(Paragraph(B.inline(f"**{k}:** {v}"), B.body))
     return fl
 
 if __name__ == "__main__":

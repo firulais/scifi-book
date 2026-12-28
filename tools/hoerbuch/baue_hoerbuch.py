@@ -514,8 +514,23 @@ def baue_player(abschnitte):
                 {"text": t, "wirkung": w, "ziel": z}
                 for t, w, z in a.entscheidungen],
         }
+    # Geschätzte Lesezeit Haupttrack je Akt: Wortzahl der 20 Default-
+    # Abschnitte (Fließtext + Entscheidungstexte), 190 Worte/Minute.
+    def _worte(a):
+        text = a.koerper_roh + " " + " ".join(
+            (t + " " + w) for t, w, _z in a.entscheidungen if t != "Weiter")
+        text = text.replace("*", " ").replace("#", " ")
+        return len([w for w in text.split()
+                    if re.search(r"[A-Za-zÄÖÜäöüß0-9]", w)])
+    lesezeit = {}
+    for n, _t, _v, _b in AKTE:
+        worte = sum(_worte(abschnitte[nr]) for nr in pfad
+                    if abschnitte[nr].akt == n)
+        lesezeit[n] = (worte, round(worte / 190))
     daten = {
-        "akte": [{"nr": n, "titel": t, "von": v, "bis": b}
+        "akte": [{"nr": n, "titel": t, "von": v, "bis": b,
+                  "lesezeit_worte": lesezeit[n][0],
+                  "lesezeit_minuten": lesezeit[n][1]}
                  for n, t, v, b in AKTE],
         "haupttrack": pfad,
         "abschnitte": daten_abschnitte,

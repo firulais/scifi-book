@@ -108,6 +108,14 @@ Mara, Denis und Lina sind Gäste an Bord, Waffen im Schrank, Yara hat sie gebrac
 
 Schematisches Schiffsdeck, 48 × 48 Zoll: Messe Mitte (lange Tische, Küche Ost mit Elenas Reich), Quartiere Nord (Familienkabinen, Kinder), Werkstatt West, Kapelle Südwest, Waffen-Schrank und Luftschleusen-Vorraum Süd, Verbindungskorridore als Sichtlinien mit Türen. Gäste-Team startet in der Messe als Gäste — nicht aufgestellt wie Soldaten, sondern gesetzt wie Leute, denen man noch nicht traut. Nomads-Liste verteilt: Lucia und Gruppe 1 an Messe und Werkstatt, Tobias und Gruppe 2 an Kapelle und Quartieren, Ruth allein auf der erhöhten Galerie über der Messe, Gruppe 3, eine Frau, ein Gewehr, ein Überblick. Zivilisten: Schiffsfamilien in Messe und Quartieren, Kinder bei den Tischen.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Gäste in der Messe, Nomads verteilt an Quartieren/Küche/Werkstatt.
+- **Ziele auf der Karte:** Liste Original in Messe oder Quartier sichern und lesen, vierzehn Namen aussprechen.
+- **Auto-Player und Zivilisten:** Kholod und A-12 über Funk/Daten (Auto-Player), Familien in Quartieren. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Schiffsdeck 48×48: Messe Mitte lange Tische, Küche Ost, Quartiere Nord, Werkstatt West, Kapelle Südwest, Waffen-Schrank/Luftschleuse Süd; Nachbau: Räume mit Korridoren und Türen. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 1](svg/mission1-liste.svg)
 
 ## Teams
@@ -164,6 +172,14 @@ Mario Quintana, Ex-Alguacil und Quartiermeister, stellte die vierzehn zusammen, 
 ## Schauplatz und Aufstellung
 
 Drei Schiffsebenen als Zonen eines Spielfelds, 48 × 48 Zoll, durch Treppen und Aufzüge verbunden: Oberdeck mit Galerie und Ruths Platz, Hauptdeck mit Messe, Kapelle und Quartieren, Unterdeck mit Werkstatt, Lager und Audit-Depot (versiegelt, nur von außen zu sehen). Gäste-Team startet an der Messe, Nomads-Liste verteilt über alle Ebenen — sie wohnen hier, sie müssen nirgends aufgestellt werden, sie sind schon da. Zivilisten in den Quartieren, Nachtschicht in der Werkstatt, Kinder schlafen; wer sie weckt, erklärt es Elena.
+
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Gäste Messe Hauptdeck, Nomads auf allen Ebenen zu Hause.
+- **Ziele auf der Karte:** Marios Spur an drei Orten: Quartierbuch, Schuldenliste, Nachricht ohne Absender, Informant.
+- **Auto-Player und Zivilisten:** Kholod, A-12, Claire (Auto-Player), Zivilisten schlafen/pflegen/Nachtschicht. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** drei Ebenen als Zonen: Oberdeck Galerie/Ruth, Hauptdeck Messe/Kapelle/Quartiere, Unterdeck Werkstatt/Lager/Audit-Depot versiegelt; Nachbau: drei Tischzonen mit Treppen/Aufzug-Markern. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
 ![Karte Mission 2](svg/mission2-mario.svg)
 
@@ -222,6 +238,14 @@ Das Team zerfällt in seine Gruppen wie die Liste, aus der es besteht. Lucia wil
 
 Hauptdeck, 48 × 48 Zoll: Messe West (Lucias Herz, Elenas Küche), Kapelle Ost (Tobias' Gewissen, Miriams und Célestes Streit), Werkstatt Nord (Carmen, Sabotage-Spuren), Quartiere Süd (Familien, Kinder), Audit-Depot Mitte hinter versiegelter Tür, Korridore als Linien zwischen den Wahrheiten. Nomads-Liste in ihren Gruppen: Gruppe 1 an der Messe, Gruppe 2 an der Kapelle, Ruth allein auf der Galerie über dem Depot. Gäste-Team am Korridor zwischen Messe und Kapelle — genau da, wo man sich entscheiden muss, in welche Richtung man geht. Zivilisten in Quartieren und Messe; Kinder werden in dieser Mission nicht geweckt, nicht benutzt, nicht vergessen.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Nomads Gruppe Lucia Zugriff und Tobias Abbruch, Gäste am Korridor.
+- **Ziele auf der Karte:** Audit-Depot Mitte vorbereiten oder Abbruch sichern, Liste und Türen.
+- **Auto-Player und Zivilisten:** Kholod, A-12, Claire (Auto-Player), Familien in Quartieren Süd. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Hauptdeck: Messe/Küche West, Kapelle Ost, Werkstatt Nord, Quartiere Süd, Depot Mitte versiegelt; Nachbau: Kreuzkorridor mit vier Räumen, Depot als geschlossener Block Mitte. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 3](svg/mission3-zwei-befehle.svg)
 
 ## Teams
@@ -279,6 +303,14 @@ Das Audit-Team dockt an. Der Datenkern im Depot wird geöffnet oder versiegelt, 
 
 Hauptdeck Ost, 48 × 48 Zoll: Andockschleuse Ost (Audit-Team, Kholods Stimme über Funk), langer Korridor West–Ost mit Anselms Stellung Mitte, Kapelle Süd (Miriam, Céleste, Evakuierte), Messe Nordwest (Elena, Kinder, Familien), Audit-Depot West hinter der Kapellenlinie, Quartiere Südwest, Galerie über dem Korridor für Ruth und Ilya an beiden Enden. Nomads-Liste: Anselm im Korridor, Gruppe 2 an Kapelle und Depot, Gruppe 1 an Messe und Quartieren, Ruth allein auf der Galerie. Gäste-Team zwischen Messe und Korridor, als die Leute, die evakuieren, verhandeln oder dazwischenstehen. Zivilisten: Familien und Kinder in Messe und Kapelle — sie sind der Grund, warum der Korridor nicht einfach ein Schussfeld ist.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Audit/Andockschleuse Ost, Nomads Kapelle/Depot und Messe, Anselm Korridor Mitte.
+- **Ziele auf der Karte:** Korridor drei Runden halten ohne Schuss auf Namen, Datenkern im Depot.
+- **Auto-Player und Zivilisten:** Audit-Team und Kholod (Auto-Player), Familien in Messe/Kapelle. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** langer Korridor West–Ost als Sichtlinie, Galerie darüber für Ruth, Kapelle Süd, Messe Nordwest, Quartiere Südwest; Nachbau: gerader Korridor, Galerie als erhöhte Zone. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 4](svg/mission4-sin-eater.svg)
 
 ## Teams
@@ -335,6 +367,14 @@ Der Datenkern ist offen oder kopiert, das Audit ist an Bord, Kholod bietet Kauf,
 ## Schauplatz und Aufstellung
 
 Hauptdeck und Andockschleuse, 48 × 48 Zoll: Audit-Depot West mit Datenkern, Kapelle Südwest, Messe Nordwest (Elena, Familien, Kinder), Korridor Mitte mit Anselms alter Stellung, Andockschleuse Ost (Audit-Schiff, O-12-Beobachter, Kholods Stimme), Galerie über Korridor und Schleuse für Ruth, Quartiere Süd. Nomads-Liste in ihren Gruppen um Depot, Messe und Kapelle; Gäste-Team am Korridor und an der Schleuse, zwischen Kern und Ausgang, wo jede Entscheidung eine Richtung hat. Zivilisten: Familien in Messe und Quartieren, Kinder bei ihren Leuten — sie verlassen das Schiff nur mit ihren Eltern oder gar nicht.
+
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Nomads Depot/Messe, Gäste Entscheidung am Korridor, O-12 Andockschleuse Ost.
+- **Ziele auf der Karte:** Datenkern endgültig sichern: löschen, versiegeln oder Familien übergeben, Namen aussprechen.
+- **Auto-Player und Zivilisten:** Kholod, Claire, Ibarra/Cross, A-12 (Auto-Player), Familien deren Akten im Kern liegen. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Hauptdeck und Schleuse: Depot West, Kapelle Südwest, Messe Nordwest, Korridor Mitte, Galerie, Quartiere; Nachbau: Depot und Schleuse als gegenüberliegende Enden, Korridor dazwischen. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
 ![Karte Mission 5](svg/mission5-293-punkte.svg)
 

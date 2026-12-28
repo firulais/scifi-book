@@ -96,6 +96,14 @@ Erster gemeinsamer Konvoi: Wasser, Medizin, Ersatzteile nach Shinju-Stadt — ge
 
 48 × 48 Zoll, Wüstenstraße West–Ost: Felsen, trockenes Flussbett, Rastplatz mit Wasserstation, Siedlerzelte Süd, Funkmast Nordhügel. PanO/Kestrel West, Shindenbutai Ost, drei Wagen Mitte, Siedler am Rastplatz. Einzige Mission mit gemeinsamer Aufstellung; Punkte entscheiden, wessen Name am Wagen steht.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Kestrel West, Shindenbutai Ost, gemeinsame Aufstellung an der Straße.
+- **Ziele auf der Karte:** drei Konvoiwagen Mitte, Medizinwagen, Wasserstation am Rastplatz, Zielzone Ost.
+- **Auto-Player und Zivilisten:** Siedler am Rastplatz (Auto-Player/Zivilisten), Yu-Jing-Rechnung im Hintergrund. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Wüstenstraße West–Ost, Felsen, trockenes Flussbett als Hinterhalt, Funkmast Nordhügel, Siedlerzelte Süd; Nachbau: Straße quer, Felsen, Zelte, Mast. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 1](svg/mission1-konvoi.svg)
 
 ## Teams
@@ -152,6 +160,14 @@ Anerkennung ist eine Gästeliste: Wer eingeladen ist, existiert politisch; wer f
 ## Schauplatz und Aufstellung
 
 Festplatz: Bühne/Flaggenmast Mitte, Tribüne Nord, Empfangszelt mit Gästelisten-Konsole West, Teehaus/Garten Ost, Presse Süd, Dienstweg/Küche Rand. Shindenbutai an Bühne/Tribüne, PanO/Kestrel an Empfang/Presse. Gäste sind Zivilisten, keine Dekoration.
+
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Shindenbutai Bühne/Tribüne, Kestrel Empfang/Presse.
+- **Ziele auf der Karte:** Gästelisten-Konsole im Empfangszelt, Bühne/Flaggenmast Mitte, Zeremonie ohne Zwischenfall.
+- **Auto-Player und Zivilisten:** Mei-Lin und Claire (Auto-Player), Gäste auf Tribüne und Festplatz. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Festplatz mit Bühne Mitte, Tribüne Nord, Teehaus/Garten Ost, Presse Süd, Dienstweg Rand; Nachbau: Podest, Zelt, Gartenmauern, Pressepunkt. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
 ![Karte Mission 2](svg/mission2-zeremonie.svg)
 
@@ -210,6 +226,14 @@ Uprising-Veteranen als Kapital für Zeremonien und Reden anderer. Reiko Amamiya 
 
 Lager am Felsfuß: Unterkünfte Nord, Lazarett Ost, Wasserstation/Iwatas Feld Süd, Feuerplatz Mitte, Kempeitai-Zelt/Aktencontainer West, Tor zur Stadt. Shindenbutai im Lager, PanO/Kestrel am Tor/Feuer als Gäste. Veteranen sind Zivilisten.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Shindenbutai im Lager, Kestrel Tor/Feuerplatz als Gäste.
+- **Ziele auf der Karte:** Aktencontainer West, benannte Person schützen, Wasserstation/Feld Süd.
+- **Auto-Player und Zivilisten:** Reiko als dritte Kraft (Auto-Player), Veteranen als Zivilisten. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Lager am Felsfuß: Unterkünfte Nord, Lazarett Ost, Feuerplatz Mitte, Tor zur Stadt; Nachbau: Zelte/Hütten im Halbkreis, Feuerstelle Mitte. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 3](svg/mission3-veteranenlager.svg)
 
 ## Teams
@@ -267,6 +291,14 @@ Alle haben einen Plan, keiner den ganzen: Konvoi, Zeremonien-Delegation und flie
 
 Schlucht Nord–Süd, Salzpfanne Mitte, Felsbrücke Ost, Außenposten West, Wasserstation Südausgang, Siedlerweg Ost, Funkrelais Nordfelsen. PanO/Kestrel Süd, Shindenbutai Nord, Wagen/Delegation Mitte, Siedler Ostweg. Ab Runde 2 Sturm/Sichtverlust, ab Runde 3 nur Funkrelais nach draußen.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Kestrel Süd, Shindenbutai Nord, Schlucht Nord–Süd.
+- **Ziele auf der Karte:** Konvoi, Delegation oder Siedler retten, Funkrelais Nordfelsen, Wasserstation Südausgang.
+- **Auto-Player und Zivilisten:** Mei-Lin, Claire, Nomad-Händler (Auto-Player), Delegation und Siedler. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Salzpfanne Mitte offen, Felsbrücke Ost, Außenposten West, Siedlerweg Ost, Sturm ab Runde 2; Nachbau: Felsen als Schluchtwände, offene Mitte, Brücke. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 4](svg/mission4-sandtrap.svg)
 
 ## Teams
@@ -323,6 +355,14 @@ Die Namensliste entscheidet, wer als Bürger des Greater Independent Japan zähl
 ## Schauplatz und Aufstellung
 
 Rathausplatz: Listentafel/Konsole Mitte, Rathaus Nord, Teehaus Ost, Lazarett/Wasserstation West, Presse/Funkmast Süd, Siedler/Veteranen am Rand. Shindenbutai an Rathaus/Tafel, PanO/Kestrel an Presse/Teehaus als Zeugen. Zivilisten auf dem Platz sind das Ziel, kein Hintergrund.
+
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Shindenbutai Rathaus/Listentafel, Kestrel Presse/Teehaus als Zeugen.
+- **Ziele auf der Karte:** Namensliste an Tafel und Konsole Mitte, gerettete Namen aussprechen.
+- **Auto-Player und Zivilisten:** Claire, A-12, Kaiserhof, Reiko (Auto-Player), Siedler/Veteranen am Platzrand. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Rathausplatz: Rathaus Nord, Teehaus Ost, Lazarett/Wasser West, Presse/Funkmast Süd; Nachbau: Platz mit Tafel Mitte, Gebäude an drei Seiten. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
 ![Karte Mission 5](svg/mission5-namensliste.svg)
 

@@ -6,6 +6,8 @@ import html, json, re, shutil, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent / "army"))
 from listen_design import listen_html
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lesezeit import lesezeiten, lesezeit_text
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,6 +23,89 @@ FARBEN = {
 }
 
 def esc(s): return html.escape(s, quote=True)
+
+# Hierarchie-Namen als Links zum Charakter-Profil (Rinaldo 2026-12-28).
+# Generisch aus der Figurenliste (figuren.json): neue Figuren werden automatisch
+# verlinkt. Erkannt werden voller Name, Kernname ohne Beiname/Titel, Spitzname
+# und eindeutiger Vor-/Nachname allein, längste Form zuerst. Einzelname wird
+# nicht verlinkt, wenn er erkennbar eine andere Person meint (fremder Vorname
+# vor Nachname, fremder Nachname nach Vorname) oder ein Hauptwort ist
+# (Artikel/Possessiv davor, z. B. "im Feld"). Eigener Name fett ohne Link.
+HIERARCHIE_TITEL = ("Hauptmann ", "Oberstin ", "Oberst ", "Generalin ",
+                    "General ", "Dr. ", "Kommandantin ", "Kommandant ")
+HIERARCHIE_STOPVOR = {"im", "in", "sein", "seine", "seinem", "seinen", "ihr",
+                      "ihre", "ihrem", "ihren", "der", "die", "das", "dem",
+                      "den", "des", "zur", "zum", "von", "mit", "für", "Familie"}
+
+def _figur_kern(name):
+    kern = name.split(",")[0].split(" (")[0].strip()
+    for titel in HIERARCHIE_TITEL:
+        if kern.startswith(titel):
+            kern = kern[len(titel):]
+    return kern
+
+def hierarchie_html(text, eigene_nr, figuren, ziel=""):
+    """Hierarchie-Text als HTML: Namen -> Link auf #figur-<nr> (ziel = Prefix
+    wie "charaktere.html"), eigener Name fett, **-Reste entfernt."""
+    kandidaten = {}
+    for f in figuren:
+        name = f["name"]
+        kern0 = name.split(",")[0].split(" (")[0].strip()
+        kern = _figur_kern(name)
+        formen = {name, kern0, kern}
+        teile = kern.split()
+        formen |= {t.strip("„“\"") for t in teile if t.startswith("„")}
+        if len(teile) >= 2:
+            formen |= {teile[0].strip("„“\""), teile[-1].strip("„“\"")}
+        for form in formen:
+            if len(form) >= 3:
+                kandidaten.setdefault(form, set()).add(f["nr"])
+    alias = {a: next(iter(n)) for a, n in kandidaten.items() if len(n) == 1}
+    if not alias:
+        return esc(text.replace("**", ""))
+    muster = re.compile(r"(?<![\wÀ-ÿ-])(" + "|".join(
+        re.escape(a) for a in sorted(alias, key=len, reverse=True)) + r")(?![\wÀ-ÿ-])")
+    nach_nr = {f["nr"]: f for f in figuren}
+    roh = text.replace("**", "")
+
+    def verlinkbar(m):
+        form = m.group(1)
+        kern = _figur_kern(nach_nr[alias[form]]["name"])
+        teile = kern.split()
+        if " " in form or form == kern or len(teile) < 2:
+            return True
+        vor = roh[:m.start()].rstrip().split()
+        vor = vor[-1].strip("→/(:;,„") if vor else ""
+        nach = roh[m.end():].lstrip().split()
+        nach = nach[0].strip("→/):;,.“") if nach else ""
+        if form == teile[-1] and form != teile[0]:  # Nachname allein
+            if vor in HIERARCHIE_STOPVOR:
+                return False
+            if vor[:1].isupper() and vor not in (
+                    "Familie", "Hauptmann", "Oberst", "Oberstin",
+                    "Generalin", "General", "Dr", "Sergeant", "Leutnantin",
+                    "Leutnant", "Kapitänin", "Kapitän") and not re.search(
+                    r"(führerin|führer|leitung|kommandantin|kommandant)$", vor):
+                return False
+        if form == teile[0]:  # Vorname allein
+            if nach[:1].isupper() and nach != teile[-1]:
+                return False
+        return True
+
+    aus, pos = [], 0
+    for m in muster.finditer(roh):
+        if not verlinkbar(m):
+            continue
+        aus.append(esc(roh[pos:m.start()]))
+        nr = alias[m.group(1)]
+        if nr == eigene_nr:
+            aus.append(f"<strong>{esc(m.group(1))}</strong>")
+        else:
+            aus.append(f'<a class="hierarchie-link" href="{ziel}#figur-{nr}">'
+                       f"{esc(m.group(1))}</a>")
+        pos = m.end()
+    aus.append(esc(roh[pos:]))
+    return "".join(aus)
 
 def inline(s):
     s = esc(s)
@@ -97,7 +182,7 @@ def seite(titel, untertitel, inhalt, aktiv):
                      ("missionen.html", "1 Missionen"), ("roman2.html", "2 Roman"),
                      ("missionen2.html", "2 Missionen"), ("roman3.html", "3 Roman"),
                      ("missionen3.html", "3 Missionen"), ("charaktere.html", "Charaktere"),
-                     ("hoerbuch.html", "Hörbuch")])
+                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "Hörbuch")])
     return f"""<!DOCTYPE html>
 <html lang="de" data-theme="dark">
 <head>
@@ -184,6 +269,7 @@ details.klapp.gelesen>summary .gelesen-knopf{opacity:1;color:var(--akzent);borde
 .gelesen-fortschritt{border:1px solid var(--linie);border-left:3px solid var(--akzent);border-radius:.6rem;padding:.6rem 1rem;margin:1rem 0;background:var(--karte)}
 .gelesen-fortschritt p{margin:.3rem 0}
 .gelesen-akte{color:var(--muted);font-size:.9rem}
+.hierarchie-link{color:var(--akzent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--akzent)}
 """
 
 JS = r"""
@@ -446,6 +532,57 @@ FIGUR_SCRIPT = """
 </style>
 <script>
 const FIGUREN = __FIGUREN__;
+// Hierarchie-Namen als Links zum Charakter-Profil, generisch aus FIGUREN
+// (gleiche Regeln wie hierarchie_html in tools/baue_html.py).
+function figurKern(name){
+  let kern = name.split(',')[0].split(' (')[0].trim();
+  for(const t of ['Hauptmann ','Oberstin ','Oberst ','Generalin ','General ','Dr. ','Kommandantin ','Kommandant '])
+    if(kern.startsWith(t)) kern = kern.slice(t.length);
+  return kern;
+}
+function hierarchieHTML(text, eigeneNr){
+  const kandidaten = {};
+  for(const f of FIGUREN){
+    const kern0 = f.name.split(',')[0].split(' (')[0].trim(), kern = figurKern(f.name);
+    const formen = new Set([f.name, kern0, kern]);
+    const teile = kern.split(' ');
+    for(const t of teile) if(t.startsWith('„')) formen.add(t.replace(/[„“"]/g,''));
+    if(teile.length >= 2){ formen.add(teile[0].replace(/[„“"]/g,'')); formen.add(teile[teile.length-1].replace(/[„“"]/g,'')); }
+    for(const form of formen) if(form.length >= 3) (kandidaten[form] = kandidaten[form] || new Set()).add(f.nr);
+  }
+  const alias = {};
+  for(const [form, nrs] of Object.entries(kandidaten)) if(nrs.size === 1) alias[form] = [...nrs][0];
+  const roh = text.replace(/\\*\\*/g, '');
+  const escH = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const formen = Object.keys(alias).sort((a,b) => b.length - a.length)
+    .map(a => a.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&'));
+  if(!formen.length) return escH(roh);
+  const muster = new RegExp('(?<![\\\\wÀ-ÿ-])(' + formen.join('|') + ')(?![\\\\wÀ-ÿ-])', 'g');
+  const stopvor = new Set(['im','in','sein','seine','seinem','seinen','ihr','ihre','ihrem','ihren','der','die','das','dem','den','des','zur','zum','von','mit','für','Familie']);
+  let aus = '', pos = 0, m;
+  while((m = muster.exec(roh)) !== null){
+    const form = m[1], nr = alias[form];
+    const kern = figurKern(FIGUREN.find(x => x.nr === nr).name), teile = kern.split(' ');
+    let ok = true;
+    if(!form.includes(' ') && form !== kern && teile.length >= 2){
+      const vorW = roh.slice(0, m.index).trimEnd().split(/\\s+/);
+      const vor = (vorW[vorW.length-1] || '').replace(/[→/(:;,„]/g,'');
+      const nachW = roh.slice(m.index + form.length).trimStart().split(/\\s+/);
+      const nach = (nachW[0] || '').replace(/[→/):;,.“]/g,'');
+      if(form === teile[teile.length-1] && form !== teile[0]){
+        if(stopvor.has(vor)) ok = false;
+        if(/^[A-ZÀ-Þ]/.test(vor) && !['Familie','Hauptmann','Oberst','Oberstin','Generalin','General','Dr','Sergeant','Leutnantin','Leutnant','Kapitänin','Kapitän'].includes(vor) && !/(führerin|führer|leitung|kommandantin|kommandant)$/.test(vor)) ok = false;
+      }
+      if(form === teile[0] && /^[A-ZÀ-Þ]/.test(nach) && nach !== teile[teile.length-1]) ok = false;
+    }
+    if(!ok) continue;
+    aus += escH(roh.slice(pos, m.index));
+    aus += nr === eigeneNr ? '<strong>' + escH(form) + '</strong>'
+      : '<a class="hierarchie-link" href="charaktere.html#figur-' + nr + '">' + escH(form) + '</a>';
+    pos = m.index + form.length;
+  }
+  return aus + escH(roh.slice(pos));
+}
 function zeigeFigurRoman(nr, knopf){
   const f = FIGUREN.find(x => x.nr === nr);
   if(!f) return;
@@ -455,10 +592,11 @@ function zeigeFigurRoman(nr, knopf){
     + ['Referenz','Stimmung','Freizeit'][i] + '</figcaption></figure>').join('');
   const teile = Object.entries(f.abschnitte).map(([k,v]) =>
     '<details class="klapp"><summary>' + k + '</summary><div class="klapp-inhalt"><p>'
-    + v + '</p></div></details>').join('');
+    + (k === 'Hierarchie' ? hierarchieHTML(v, f.nr) : v.replace(/\\*\\*/g, ''))
+    + '</p></div></details>').join('');
   ziel.innerHTML = '<h3>' + f.name + '</h3><p><strong>' + f.rolle + '</strong></p>'
     + '<div class="drei-bilder-roman">' + bilder + '</div>' + teile
-    + '<p><a href="charaktere.html">Ganze Figur auf der Charaktere-Seite</a></p>';
+    + '<p><a href="charaktere.html#figur-' + f.nr + '">Ganze Figur auf der Charaktere-Seite</a></p>';
 }
 </script>
 """
@@ -528,6 +666,15 @@ def akt_titel(nr, roh):
         titel = m.group(1).strip() if m else roh
     return f"Akt {nr}: {titel}"
 
+_LESEZEIT_CACHE = {}
+def lesezeit_span(manuskript_rel, akt):
+    """Geschätzte Haupttrack-Lesezeit je Akt, generisch aus dem Manuskript."""
+    if manuskript_rel not in _LESEZEIT_CACHE:
+        _LESEZEIT_CACHE[manuskript_rel] = lesezeiten(ROOT / manuskript_rel)
+    eintrag = _LESEZEIT_CACHE[manuskript_rel][akt]
+    return (' <span style="color:var(--text);text-transform:none;font-weight:400">· '
+            + esc(lesezeit_text(eintrag)) + '</span>')
+
 def abschnitt_titel(n, haupt):
     marke = ' <span style="color:var(--text);text-transform:none">Haupttrack</span>' if n in haupt else ""
     return f"Abschnitt {n}{marke}"
@@ -586,7 +733,7 @@ def baue_roman(caps):
             treffer = figuren_treffer(body); akt_figuren.append(treffer)
             inhalt = figure(img, caps.get(n, f"Abschnitt {n}")) + chips_feld(treffer, "Figuren in diesem Abschnitt") + md_html("\n".join(rest)) + wahl + wirkung
             abschnitte.append(details(abschnitt_titel(n, haupt), inhalt, id_=f"abschnitt-{n}"))
-        akte.append(details(esc(titel), spotify_embed(nr) + figuren_akt(akt_figuren) + "".join(abschnitte) + pseudo_mission(1, nr), offen=(nr == 1)))
+        akte.append(details(esc(titel) + lesezeit_span('band1/manuskript', nr), spotify_embed(nr) + figuren_akt(akt_figuren) + "".join(abschnitte) + pseudo_mission(1, nr), offen=(nr == 1)))
     zustand_felder = ["Alarmstufe (0–3)", "Zeit / Frist", "Zielpunkte", "Ruf PanOceania",
                       "Ruf Shasvastii", "Schulden (wer, bei wem)", "Informationen",
                       "Ausrüstung", "Verletzungen und psychische Belastung", "Gedenkliste"]
@@ -669,6 +816,8 @@ def baue_missionen(caps):
 def baue_charaktere(caps):
     text = (ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
     teile = re.split(r"^## (\d+)\. (.+)$", text, flags=re.M)
+    namen = [{"nr": int(teile[i]), "name": teile[i + 1].strip()}
+             for i in range(1, len(teile), 3)]
     figuren, fraktionen = [], set()
     for i in range(1, len(teile), 3):
         nr, name, body = int(teile[i]), teile[i + 1].strip(), teile[i + 2]
@@ -710,7 +859,12 @@ def baue_charaktere(caps):
             for k in keys:
                 if k in felder:
                     verwendet.add(k)
-                    inhalt += md_html("\n".join(felder[k]))
+                    if k == "Hierarchie":
+                        inhalt += ("<p>" + hierarchie_html(
+                            " ".join(x.strip() for x in felder[k] if x.strip()),
+                            nr, namen) + "</p>")
+                    else:
+                        inhalt += md_html("\n".join(felder[k]))
             if inhalt:
                 innen += details(titel, inhalt)
         for k, v in felder.items():
@@ -719,7 +873,8 @@ def baue_charaktere(caps):
         suchtext = esc((name + " " + rolle).lower())
         figuren.append(
             f'<div data-figur="{suchtext}" data-fraktion="{esc(fraktion)}">'
-            + details(f"{nr}. {esc(name)}", innen, farbe=farbe) + "</div>")
+            + details(f"{nr}. {esc(name)}", innen, farbe=farbe,
+                      id_=f"figur-{nr}") + "</div>")
     optionen = "".join(f'<option>{esc(f)}</option>' for f in sorted(fraktionen))
     kopf = (f'<div class="filter"><input type="search" id="suche" placeholder="Name oder Rolle suchen">'
             f'<select id="fraktion"><option value="">Alle Fraktionen</option>{optionen}</select>'

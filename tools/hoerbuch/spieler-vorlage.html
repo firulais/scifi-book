@@ -50,7 +50,7 @@ img{cursor:zoom-in}
 </head>
 <body>
 <header><div class="kopf"><a class="marke" href="index.html">Open or Burn</a>
-<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html">Charaktere</a><a href="hoerbuch.html" class="aktiv">Hörbuch</a></nav>
+<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html">Charaktere</a><a href="zeitlinie.html">Zeitlinie</a><a href="hoerbuch.html" class="aktiv">Hörbuch</a></nav>
 <button id="thema" type="button">Hell/Dunkel</button></div></header>
 <main>
 <p class="reihe">Band 1 · Infinity-Fan-Reihe · Autor: unclesrouge · gratis, inoffizieller Fan-Artikel</p>
@@ -134,15 +134,66 @@ function audioPfad(n){ return (auto ? 'assets/audio/haupt/' : 'assets/audio/')
   + 'abschnitt-' + String(n).padStart(3,'0') + '.mp3'; }
 function vertont(n){ return true; } // fehlende Dateien meldet der Spieler unten
 
+// Hierarchie-Namen als Links zum Charakter-Profil, generisch aus DATEN.figuren
+// (gleiche Regeln wie hierarchie_html in tools/baue_html.py).
+function figurKern(name){
+  let kern = name.split(',')[0].split(' (')[0].trim();
+  for(const t of ['Hauptmann ','Oberstin ','Oberst ','Generalin ','General ','Dr. ','Kommandantin ','Kommandant '])
+    if(kern.startsWith(t)) kern = kern.slice(t.length);
+  return kern;
+}
+function hierarchieHTML(text, eigeneNr){
+  const kandidaten = {};
+  for(const f of DATEN.figuren){
+    const kern0 = f.name.split(',')[0].split(' (')[0].trim(), kern = figurKern(f.name);
+    const formen = new Set([f.name, kern0, kern]);
+    const teile = kern.split(' ');
+    for(const t of teile) if(t.startsWith('„')) formen.add(t.replace(/[„“"]/g,''));
+    if(teile.length >= 2){ formen.add(teile[0].replace(/[„“"]/g,'')); formen.add(teile[teile.length-1].replace(/[„“"]/g,'')); }
+    for(const form of formen) if(form.length >= 3) (kandidaten[form] = kandidaten[form] || new Set()).add(f.nr);
+  }
+  const alias = {};
+  for(const [form, nrs] of Object.entries(kandidaten)) if(nrs.size === 1) alias[form] = [...nrs][0];
+  const roh = text.replace(/\*\*/g, '');
+  const escH = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const formen = Object.keys(alias).sort((a,b) => b.length - a.length)
+    .map(a => a.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  if(!formen.length) return escH(roh);
+  const muster = new RegExp('(?<![\\wÀ-ÿ-])(' + formen.join('|') + ')(?![\\wÀ-ÿ-])', 'g');
+  const stopvor = new Set(['im','in','sein','seine','seinem','seinen','ihr','ihre','ihrem','ihren','der','die','das','dem','den','des','zur','zum','von','mit','für','Familie']);
+  let aus = '', pos = 0, m;
+  while((m = muster.exec(roh)) !== null){
+    const form = m[1], nr = alias[form];
+    const kern = figurKern(DATEN.figuren.find(x => x.nr === nr).name), teile = kern.split(' ');
+    let ok = true;
+    if(!form.includes(' ') && form !== kern && teile.length >= 2){
+      const vorW = roh.slice(0, m.index).trimEnd().split(/\s+/);
+      const vor = (vorW[vorW.length-1] || '').replace(/[→/(:;,„]/g,'');
+      const nachW = roh.slice(m.index + form.length).trimStart().split(/\s+/);
+      const nach = (nachW[0] || '').replace(/[→/):;,.“]/g,'');
+      if(form === teile[teile.length-1] && form !== teile[0]){
+        if(stopvor.has(vor)) ok = false;
+        if(/^[A-ZÀ-Þ]/.test(vor) && !['Familie','Hauptmann','Oberst','Oberstin','Generalin','General','Dr','Sergeant','Leutnantin','Leutnant','Kapitänin','Kapitän'].includes(vor) && !/(führerin|führer|leitung|kommandantin|kommandant)$/.test(vor)) ok = false;
+      }
+      if(form === teile[0] && /^[A-ZÀ-Þ]/.test(nach) && nach !== teile[teile.length-1]) ok = false;
+    }
+    if(!ok) continue;
+    aus += escH(roh.slice(pos, m.index));
+    aus += nr === eigeneNr ? '<strong>' + escH(form) + '</strong>'
+      : '<a class="hierarchie-link" href="charaktere.html#figur-' + nr + '">' + escH(form) + '</a>';
+    pos = m.index + form.length;
+  }
+  return aus + escH(roh.slice(pos));
+}
 function figurKarteHTML(f){
   const bilder = f.bilder.map((b,i) =>
     `<figure><img loading="lazy" src="${b}" alt="${f.name}"><figcaption>${
       ['Referenz','Stimmung','Freizeit'][i]}</figcaption></figure>`).join('');
   const teile = Object.entries(f.abschnitte).map(([k,v]) =>
-    `<details class="klapp"><summary>${k}</summary><p>${v}</p></details>`).join('');
+    `<details class="klapp"><summary>${k}</summary><p>${k === 'Hierarchie' ? hierarchieHTML(v, f.nr) : v.replace(/\*\*/g, '')}</p></details>`).join('');
   return `<h3>${f.name}</h3><p><strong>${f.rolle}</strong></p>
     <div class="drei">${bilder}</div>${teile}
-    <p><a href="charaktere.html">Ganze Figur auf der Charaktere-Seite</a></p>`;
+    <p><a href="charaktere.html#figur-${f.nr}">Ganze Figur auf der Charaktere-Seite</a></p>`;
 }
 function zeigeFigur(nr, ziel){
   const f = DATEN.figuren.find(x => x.nr === nr);
@@ -284,7 +335,9 @@ $('thema').onclick = () => {
 
 // Aktliste und Figurenliste
 $('aktListe').innerHTML = DATEN.akte.map(akt =>
-  `<details class="klapp"><summary>Akt ${akt.nr}: ${akt.titel}</summary>` +
+  `<details class="klapp"><summary>Akt ${akt.nr}: ${akt.titel}` +
+  (akt.lesezeit_minuten ? ` · Haupttrack ca. ${akt.lesezeit_minuten} Min. Lesezeit (Schätzung, 20 Abschnitte)` : '') +
+  `</summary>` +
   Array.from({length: akt.bis - akt.von + 1}, (_, i) => akt.von + i)
     .map(n => `<button class="wahl" onclick="geheZu(${n},true)">Abschnitt ${n}${
       DATEN.haupttrack.includes(n) ? ' <span class="default">Haupttrack</span>' : ''

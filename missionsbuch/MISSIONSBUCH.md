@@ -111,6 +111,14 @@ Die Shasvastii beobachten denselben Container. In ihm ist etwas, das ihren Namen
 
 Spielfeld 48 × 48 Zoll, Hafen: Containerreihen, Zollbüro, Kran, Lagerhalle, Kameras, Kaimauer. PanOceania stellt in der südlichen Zone auf, Shasvastii in der nördlichen. Der warme Container steht in der Mitte. Yara und Noa sind zunächst verdeckt im Container; Rui steht am Zollbüro.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** PanO Süd, Shasvastii Nord, je 12 Zoll.
+- **Ziele auf der Karte:** warmer Container Mitte mit Konsole und Silk-Behältern, Zollplombe/Kamera am Zollbüro.
+- **Auto-Player und Zivilisten:** Rui am Zollbüro (Auto-Player), Yara und Noa verdeckt im Container. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Containerreihen als Sichtblocker, Kran und Lagerhalle als hohe Deckung, Kaimauer als Spielfeldrand; Nachbau: Kisten/Container, ein Bürohaus, ein Kran oder Turm. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 1](svg/mission1-hafen.svg)
 
 ## Ziele und Zielpunkte
@@ -168,6 +176,14 @@ Die Shasvastii suchen denselben Ledger, weil darin ein Name steht, der ihre Tote
 
 Klinikinneres: Empfang, Wartezimmer, Behandlungsräume, Büro mit Tresor, Kühlraum, Hinterausgang. Enges Gelände, viele Türen, Zivilisten in Warte- und Behandlungsräumen. PanOceania beginnt am Empfang oder Hinterausgang, Shasvastii getarnt im Inneren oder am Kühlraum.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** PanO Empfang oder Hinterausgang, Shasvastii getarnt innen/Kühlraum.
+- **Ziele auf der Karte:** Tresor im Büro, Ledger, Behandlungsdaten, Silk-Charge im Kühlraum.
+- **Auto-Player und Zivilisten:** Mei-Lin (Auto-Player), Patienten in Warte-/Behandlungsräumen. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** enge Räume, viele Türen, Empfang/Wartezimmer/Behandlungsräume/Kühlraum als Zimmer; Nachbau: Gebäudegrundriss mit Wänden und Türen, Kühlraum als abgetrennter Raum. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 2](svg/mission2-klinik.svg)
 
 ## Ziele und Zielpunkte
@@ -223,6 +239,14 @@ Die Shasvastii wollen wissen, ob ihre Zelle auf der Liste der Wegwerfbaren steht
 
 Hafen mit drei Infrastrukturknoten: Kransteuerung, Energie, Wasser. Zollhof, Arbeiterbereich, Tor 3. Zivilisten: Arbeiter mit Namen, Rui und seine Familie. PanOceania am Tor, Shasvastii an Kran und Lagerhallen.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** PanO Tor 3, Shasvastii Kran und Lagerhallen.
+- **Ziele auf der Karte:** drei Infrastrukturknoten Kransteuerung, Energie, Wasser, Beweise im Zollbüro.
+- **Auto-Player und Zivilisten:** Claire/Audit (Auto-Player), Arbeiter, Rui und Familie. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Hafen mit Zollhof, Arbeiterbereich, drei markierten Knoten; Nachbau: drei Konsolen/Marker verteilt, Container und Hallen dazwischen. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 3](svg/mission3-wegwerfagenten.svg)
 
 ## Ziele und Zielpunkte
@@ -276,6 +300,14 @@ Am Dschungelrand wird ein Name bewegt: über einen toten Briefkasten, einen Trä
 
 Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung, wenig Sichtlinien, Regen. Shasvastii beginnen im Dschungel, PanOceania am Weg. Der tote Briefkasten steht in der Lichtung. Der Träger des Namens erscheint in Runde 2.
 
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** Shasvastii Dschungel, PanO Weg nach Porto Azul.
+- **Ziele auf der Karte:** toter Briefkasten auf der Lichtung, Träger des Namens ab Runde 2, Samenbehälter.
+- **Auto-Player und Zivilisten:** Mei-Lin und ALEPH-Spur (Auto-Player), Träger als Zivilist. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Lichtung Mitte, Ruine, dichter Dschungel als Deckung, wenig Sichtlinien, Regen; Nachbau: Bäume/Pflanzen dicht, Ruinenwände, freie Lichtung Mitte. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+
 ![Karte Mission 4](svg/mission4-samen.svg)
 
 ## Ziele und Zielpunkte
@@ -328,6 +360,14 @@ Beide Teams, ein Auto-Player-Paar, keine Vorschrift, die euch rettet.
 ## Schauplatz und Aufstellung
 
 Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dschungel. PanOceania am Tor oder Nebeneingang, Shasvastii am Dschungelausgang. Silk-Charge in der Kühlung, Datenkern im Auktionsraum.
+
+### Karte beschreiben und nachbauen
+
+- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** PanO Tor oder Nebeneingang, Shasvastii Dschungelausgang.
+- **Ziele auf der Karte:** Silk-Charge in der Kühlung, Datenkern/Auktion, Kühlung und Energie halten.
+- **Auto-Player und Zivilisten:** Haddad und Claire (Auto-Player), Klinikpersonal als Zivilisten. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Raffinerie mit Kühlung, Datenkernraum, Klinikleitung, Ausgang zum Dschungel; Nachbau: Industriegebäude, Tanks/Rohre, ein versiegelter Kernraum. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
 ![Karte Mission 5](svg/mission5-silk-anlage.svg)
 
