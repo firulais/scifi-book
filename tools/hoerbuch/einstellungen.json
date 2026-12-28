@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Engine piper = offline, Audios duerfen ins Git (Rinaldo 2026-12-28). Stimme Thorsten medium, maennlich wie Conrad-Probe. Edge-Stimmen nur privat, nicht veroeffentlichen.",
+  "_hinweis": "Engine piper offline. Stimmen je Band in baue_hoerbuch.py BAENDER: Band1 Thorsten, Band2 Ramona, Band3 Karlsson, Shasvastii Kerstin. stimme hier nur Fallback.",
   "engine": "piper",
   "stimme": "de_DE-thorsten-medium",
   "tempo": 0

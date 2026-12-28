@@ -39,20 +39,22 @@ AUDIO_DOCS = DOCS / "assets" / "audio"
 
 # Band-Konfiguration: --band band1|band2|band3|shasvastii
 # Audio getrennt: Band 1 wie bisher docs/assets/audio/, andere darunter.
+# Stimme je Band (Rinaldo 2026-12-28): Band 1 Thorsten, Shasvastii Kerstin,
+# Band 2 Ramona, Band 3 Karlsson. --stimme ueberschreibt ausdruecklich.
 BAENDER = {
- "band1": dict(titel="Open or Burn", label="Band 1 · PanO Track", band_wort="eins",
+ "band1": dict(titel="Open or Burn", label="Band 1 · PanO Track", band_wort="eins", stimme="de_DE-thorsten-medium",
    manuskript="band1/manuskript", audio="", spieler="hoerbuch.html",
    ambient="ambient-akt", bild="abschnitt-", missionen="missionen.html",
    gelesen="band1", svg=["mission1-hafen.svg","mission2-klinik.svg","mission3-wegwerfagenten.svg","mission4-samen.svg","mission5-silk-anlage.svg"]),
- "band2": dict(titel="Paper Flag", label="Band 2", band_wort="zwei",
+ "band2": dict(titel="Paper Flag", label="Band 2", band_wort="zwei", stimme="de_DE-ramona-low",
    manuskript="band2/manuskript", audio="band2", spieler="hoerbuch2.html",
    ambient="ambient-band2-akt", bild="band2-abschnitt-", missionen="missionen2.html",
    gelesen="band2", svg=["mission1-konvoi.svg","mission2-zeremonie.svg","mission3-veteranenlager.svg","mission4-sandtrap.svg","mission5-namensliste.svg"]),
- "band3": dict(titel="Two Lieutenants", label="Band 3", band_wort="drei",
+ "band3": dict(titel="Two Lieutenants", label="Band 3", band_wort="drei", stimme="de_DE-karlsson-low",
    manuskript="band3/manuskript", audio="band3", spieler="hoerbuch3.html",
    ambient="ambient-band3-akt", bild="band3-abschnitt-", missionen="missionen3.html",
    gelesen="band3", svg=["mission1-liste.svg","mission2-mario.svg","mission3-zwei-befehle.svg","mission4-sin-eater.svg","mission5-293-punkte.svg"]),
- "shasvastii": dict(titel="Open or Burn — Shasvastii-Track", label="Band 1 · Shasvastii-Track", band_wort="eins",
+ "shasvastii": dict(titel="Open or Burn — Shasvastii-Track", label="Band 1 · Shasvastii-Track", band_wort="eins", stimme="de_DE-kerstin-low",
    manuskript="band1-shasvastii/manuskript", audio="shasvastii", spieler="hoerbuch-shasvastii.html",
    ambient="ambient-akt", bild="shasvastii-abschnitt-", missionen="missionen.html",
    gelesen="band1-shasvastii", svg=["mission1-hafen.svg","mission2-klinik.svg","mission3-wegwerfagenten.svg","mission4-samen.svg","mission5-silk-anlage.svg"]),
@@ -603,6 +605,7 @@ PROBEN = [
     ("piper", "de_DE-kerstin-low"),
     ("piper", "de_DE-ramona-low"),
     ("piper", "de_DE-thorsten-medium"),
+    ("piper", "de_DE-karlsson-low"),
 ]
 
 
@@ -611,13 +614,16 @@ def main():
     parser.add_argument("befehl", choices=[
         "check", "probe", "phase1", "phase2", "alles", "assemble", "player", "ambient"])
     parser.add_argument("--engine", default=einstellung("engine", "edge"))
-    parser.add_argument("--stimme", default=einstellung("stimme", "de-DE-KatjaNeural"))
+    parser.add_argument("--stimme", default=None,
+                        help="Standard: Stimme des Bands (BAENDER), sonst einstellungen.json")
     parser.add_argument("--tempo", type=int, default=einstellung("tempo", 0))
     parser.add_argument("--band", choices=sorted(BAENDER), default="band1")
     parser.add_argument("--force", action="store_true",
                         help="auch schon vorhandene Audios neu erzeugen")
     args = parser.parse_args()
     setze_band(args.band)
+    if args.stimme is None:
+        args.stimme = CFG.get("stimme") or einstellung("stimme", "de-DE-KatjaNeural")
     print(f"Band: {args.band} ({CFG['titel']}), Manuskript {MANUSKRIPT}, "
           f"Audio {AUDIO_DOCS}, Spieler docs/{CFG['spieler']}")
     abschnitte = lade_manuskript()
@@ -635,7 +641,7 @@ def main():
             n = [x for x in pfad if von <= x <= bis]
             print(f"  Akt {akt_nr} {titel}: {len(n)} Haupttrack-Abschnitte")
         print(f"Alle Abschnitte: {worte_alle} Worte Haupttext")
-        print(f"Engine/Stimme aus einstellungen.json: "
+        print(f"Engine/Stimme (Band-Standard, --stimme ueberschreibt): "
               f"{args.engine} / {args.stimme}, Tempo {args.tempo:+d}%")
         print("ffmpeg:", shutil.which("ffmpeg") or "FEHLT")
         return

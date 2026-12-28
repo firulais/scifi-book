@@ -6,6 +6,7 @@ title Build - Open or Burn
 
 rem Aufruf ohne Argument: Menue. Mit Argument direkt, z. B. build.bat phase1
 rem Argumente: check probe phase1 phase2 alles assemble player ambient [--band band1|band2|band3|shasvastii] [--force]
+rem Stimmen je Band: Band 1 Thorsten, Band 2 Ramona, Band 3 Karlsson, Shasvastii Kerstin (--stimme ueberschreibt).
 
 where python >nul 2>nul
 if errorlevel 1 (
