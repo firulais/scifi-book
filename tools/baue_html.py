@@ -274,8 +274,10 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   const datei=location.pathname.split('/').pop()||'';
   const m=datei.match(/^roman([0-9])?\.html$/);
   const abschnitte=[...document.querySelectorAll('details[id^="abschnitt-"]')];
-  if(!m||!abschnitte.length)return;
-  const band=m[1]?parseInt(m[1],10):1;
+  if((!m&&datei!=='roman-shasvastii.html')||!abschnitte.length)return;
+  // Shasvastii-Track: eigener Gelesen-Speicher (roman-shasvastii -> band1-shasvastii),
+  // getrennt vom PanO-Track (band1).
+  const band=datei==='roman-shasvastii.html'?'1-shasvastii':(m[1]?parseInt(m[1],10):1);
   const schluessel='open-or-burn-gelesen-band'+band;
   const missionSchluessel='open-or-burn-gespielt-band'+band;
   function laden(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch(e){return new Set();}}

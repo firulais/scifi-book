@@ -1,0 +1,322 @@
+# Upload-Liste Shasvastii-Track Band 1
+
+Nichts hochgeladen. Erzeugt von `band1-shasvastii/baue_shasvastii.py`; nach Fertigstellung fehlender Bilder Bau erneut laufen lassen und Liste neu erzeugen.
+
+Stand: 280 Abschnitte, Haupttrack 100, Bilder 280/280, vollständig, PDF 185 Seiten · 17,9 MB.
+
+## HTML/PDF ersetzen bzw. neu (pages-upload/docs/ -> docs/)
+
+- `docs/roman-shasvastii.html` (neu)
+- `docs/index.html` (Band-1-Block: Shasvastii-Karte Online/PDF)
+- `docs/assets/app.js` (Gelesen-Marker eigener Speicher: roman-shasvastii -> band1-shasvastii)
+- `docs/assets/img/titel-shasvastii.webp` (neu, max. 800 px breit)
+- `docs/pdf/Open-or-Burn-Shasvastii.pdf` (neu, US Letter, zweispaltig, 11 pt)
+
+## Abschnittsbilder neu (docs/assets/img/shasvastii-abschnitt-NNN.webp, max. 800 px breit, 280 Dateien in 7 Bündeln à höchstens 40)
+
+### Bündel 1 (40 Dateien)
+- `docs/assets/img/shasvastii-abschnitt-001.webp`
+- `docs/assets/img/shasvastii-abschnitt-002.webp`
+- `docs/assets/img/shasvastii-abschnitt-003.webp`
+- `docs/assets/img/shasvastii-abschnitt-004.webp`
+- `docs/assets/img/shasvastii-abschnitt-005.webp`
+- `docs/assets/img/shasvastii-abschnitt-006.webp`
+- `docs/assets/img/shasvastii-abschnitt-007.webp`
+- `docs/assets/img/shasvastii-abschnitt-008.webp`
+- `docs/assets/img/shasvastii-abschnitt-009.webp`
+- `docs/assets/img/shasvastii-abschnitt-010.webp`
+- `docs/assets/img/shasvastii-abschnitt-011.webp`
+- `docs/assets/img/shasvastii-abschnitt-012.webp`
+- `docs/assets/img/shasvastii-abschnitt-013.webp`
+- `docs/assets/img/shasvastii-abschnitt-014.webp`
+- `docs/assets/img/shasvastii-abschnitt-015.webp`
+- `docs/assets/img/shasvastii-abschnitt-016.webp`
+- `docs/assets/img/shasvastii-abschnitt-017.webp`
+- `docs/assets/img/shasvastii-abschnitt-018.webp`
+- `docs/assets/img/shasvastii-abschnitt-019.webp`
+- `docs/assets/img/shasvastii-abschnitt-020.webp`
+- `docs/assets/img/shasvastii-abschnitt-021.webp`
+- `docs/assets/img/shasvastii-abschnitt-022.webp`
+- `docs/assets/img/shasvastii-abschnitt-023.webp`
+- `docs/assets/img/shasvastii-abschnitt-024.webp`
+- `docs/assets/img/shasvastii-abschnitt-025.webp`
+- `docs/assets/img/shasvastii-abschnitt-026.webp`
+- `docs/assets/img/shasvastii-abschnitt-027.webp`
+- `docs/assets/img/shasvastii-abschnitt-028.webp`
+- `docs/assets/img/shasvastii-abschnitt-029.webp`
+- `docs/assets/img/shasvastii-abschnitt-030.webp`
+- `docs/assets/img/shasvastii-abschnitt-031.webp`
+- `docs/assets/img/shasvastii-abschnitt-032.webp`
+- `docs/assets/img/shasvastii-abschnitt-033.webp`
+- `docs/assets/img/shasvastii-abschnitt-034.webp`
+- `docs/assets/img/shasvastii-abschnitt-035.webp`
+- `docs/assets/img/shasvastii-abschnitt-036.webp`
+- `docs/assets/img/shasvastii-abschnitt-037.webp`
+- `docs/assets/img/shasvastii-abschnitt-038.webp`
+- `docs/assets/img/shasvastii-abschnitt-039.webp`
+- `docs/assets/img/shasvastii-abschnitt-040.webp`
+
+### Bündel 2 (40 Dateien)
+- `docs/assets/img/shasvastii-abschnitt-041.webp`
+- `docs/assets/img/shasvastii-abschnitt-042.webp`
+- `docs/assets/img/shasvastii-abschnitt-043.webp`
+- `docs/assets/img/shasvastii-abschnitt-044.webp`
+- `docs/assets/img/shasvastii-abschnitt-045.webp`
+- `docs/assets/img/shasvastii-abschnitt-046.webp`
+- `docs/assets/img/shasvastii-abschnitt-047.webp`
+- `docs/assets/img/shasvastii-abschnitt-048.webp`
+- `docs/assets/img/shasvastii-abschnitt-049.webp`
+- `docs/assets/img/shasvastii-abschnitt-050.webp`
+- `docs/assets/img/shasvastii-abschnitt-051.webp`
+- `docs/assets/img/shasvastii-abschnitt-052.webp`
+- `docs/assets/img/shasvastii-abschnitt-053.webp`
+- `docs/assets/img/shasvastii-abschnitt-054.webp`
+- `docs/assets/img/shasvastii-abschnitt-055.webp`
+- `docs/assets/img/shasvastii-abschnitt-056.webp`
+- `docs/assets/img/shasvastii-abschnitt-057.webp`
+- `docs/assets/img/shasvastii-abschnitt-058.webp`
+- `docs/assets/img/shasvastii-abschnitt-059.webp`
+- `docs/assets/img/shasvastii-abschnitt-060.webp`
+- `docs/assets/img/shasvastii-abschnitt-061.webp`
+- `docs/assets/img/shasvastii-abschnitt-062.webp`
+- `docs/assets/img/shasvastii-abschnitt-063.webp`
+- `docs/assets/img/shasvastii-abschnitt-064.webp`
+- `docs/assets/img/shasvastii-abschnitt-065.webp`
+- `docs/assets/img/shasvastii-abschnitt-066.webp`
+- `docs/assets/img/shasvastii-abschnitt-067.webp`
+- `docs/assets/img/shasvastii-abschnitt-068.webp`
+- `docs/assets/img/shasvastii-abschnitt-069.webp`
+- `docs/assets/img/shasvastii-abschnitt-070.webp`
+- `docs/assets/img/shasvastii-abschnitt-071.webp`
+- `docs/assets/img/shasvastii-abschnitt-072.webp`
+- `docs/assets/img/shasvastii-abschnitt-073.webp`
+- `docs/assets/img/shasvastii-abschnitt-074.webp`
+- `docs/assets/img/shasvastii-abschnitt-075.webp`
+- `docs/assets/img/shasvastii-abschnitt-076.webp`
+- `docs/assets/img/shasvastii-abschnitt-077.webp`
+- `docs/assets/img/shasvastii-abschnitt-078.webp`
+- `docs/assets/img/shasvastii-abschnitt-079.webp`
+- `docs/assets/img/shasvastii-abschnitt-080.webp`
+
+### Bündel 3 (40 Dateien)
+- `docs/assets/img/shasvastii-abschnitt-081.webp`
+- `docs/assets/img/shasvastii-abschnitt-082.webp`
+- `docs/assets/img/shasvastii-abschnitt-083.webp`
+- `docs/assets/img/shasvastii-abschnitt-084.webp`
+- `docs/assets/img/shasvastii-abschnitt-085.webp`
+- `docs/assets/img/shasvastii-abschnitt-086.webp`
+- `docs/assets/img/shasvastii-abschnitt-087.webp`
+- `docs/assets/img/shasvastii-abschnitt-088.webp`
+- `docs/assets/img/shasvastii-abschnitt-089.webp`
+- `docs/assets/img/shasvastii-abschnitt-090.webp`
+- `docs/assets/img/shasvastii-abschnitt-091.webp`
+- `docs/assets/img/shasvastii-abschnitt-092.webp`
+- `docs/assets/img/shasvastii-abschnitt-093.webp`
+- `docs/assets/img/shasvastii-abschnitt-094.webp`
+- `docs/assets/img/shasvastii-abschnitt-095.webp`
+- `docs/assets/img/shasvastii-abschnitt-096.webp`
+- `docs/assets/img/shasvastii-abschnitt-097.webp`
+- `docs/assets/img/shasvastii-abschnitt-098.webp`
+- `docs/assets/img/shasvastii-abschnitt-099.webp`
+- `docs/assets/img/shasvastii-abschnitt-100.webp`
+- `docs/assets/img/shasvastii-abschnitt-101.webp`
+- `docs/assets/img/shasvastii-abschnitt-102.webp`
+- `docs/assets/img/shasvastii-abschnitt-103.webp`
+- `docs/assets/img/shasvastii-abschnitt-104.webp`
+- `docs/assets/img/shasvastii-abschnitt-105.webp`
+- `docs/assets/img/shasvastii-abschnitt-106.webp`
+- `docs/assets/img/shasvastii-abschnitt-107.webp`
+- `docs/assets/img/shasvastii-abschnitt-108.webp`
+- `docs/assets/img/shasvastii-abschnitt-109.webp`
+- `docs/assets/img/shasvastii-abschnitt-110.webp`
+- `docs/assets/img/shasvastii-abschnitt-111.webp`
+- `docs/assets/img/shasvastii-abschnitt-112.webp`
+- `docs/assets/img/shasvastii-abschnitt-113.webp`
+- `docs/assets/img/shasvastii-abschnitt-114.webp`
+- `docs/assets/img/shasvastii-abschnitt-115.webp`
+- `docs/assets/img/shasvastii-abschnitt-116.webp`
+- `docs/assets/img/shasvastii-abschnitt-117.webp`
+- `docs/assets/img/shasvastii-abschnitt-118.webp`
+- `docs/assets/img/shasvastii-abschnitt-119.webp`
+- `docs/assets/img/shasvastii-abschnitt-120.webp`
+
+### Bündel 4 (40 Dateien)
+- `docs/assets/img/shasvastii-abschnitt-121.webp`
+- `docs/assets/img/shasvastii-abschnitt-122.webp`
+- `docs/assets/img/shasvastii-abschnitt-123.webp`
+- `docs/assets/img/shasvastii-abschnitt-124.webp`
+- `docs/assets/img/shasvastii-abschnitt-125.webp`
+- `docs/assets/img/shasvastii-abschnitt-126.webp`
+- `docs/assets/img/shasvastii-abschnitt-127.webp`
+- `docs/assets/img/shasvastii-abschnitt-128.webp`
+- `docs/assets/img/shasvastii-abschnitt-129.webp`
+- `docs/assets/img/shasvastii-abschnitt-130.webp`
+- `docs/assets/img/shasvastii-abschnitt-131.webp`
+- `docs/assets/img/shasvastii-abschnitt-132.webp`
+- `docs/assets/img/shasvastii-abschnitt-133.webp`
+- `docs/assets/img/shasvastii-abschnitt-134.webp`
+- `docs/assets/img/shasvastii-abschnitt-135.webp`
+- `docs/assets/img/shasvastii-abschnitt-136.webp`
+- `docs/assets/img/shasvastii-abschnitt-137.webp`
+- `docs/assets/img/shasvastii-abschnitt-138.webp`
+- `docs/assets/img/shasvastii-abschnitt-139.webp`
+- `docs/assets/img/shasvastii-abschnitt-140.webp`
+- `docs/assets/img/shasvastii-abschnitt-141.webp`
+- `docs/assets/img/shasvastii-abschnitt-142.webp`
+- `docs/assets/img/shasvastii-abschnitt-143.webp`
+- `docs/assets/img/shasvastii-abschnitt-144.webp`
+- `docs/assets/img/shasvastii-abschnitt-145.webp`
+- `docs/assets/img/shasvastii-abschnitt-146.webp`
+- `docs/assets/img/shasvastii-abschnitt-147.webp`
+- `docs/assets/img/shasvastii-abschnitt-148.webp`
+- `docs/assets/img/shasvastii-abschnitt-149.webp`
+- `docs/assets/img/shasvastii-abschnitt-150.webp`
+- `docs/assets/img/shasvastii-abschnitt-151.webp`
+- `docs/assets/img/shasvastii-abschnitt-152.webp`
+- `docs/assets/img/shasvastii-abschnitt-153.webp`
+- `docs/assets/img/shasvastii-abschnitt-154.webp`
+- `docs/assets/img/shasvastii-abschnitt-155.webp`
+- `docs/assets/img/shasvastii-abschnitt-156.webp`
+- `docs/assets/img/shasvastii-abschnitt-157.webp`
+- `docs/assets/img/shasvastii-abschnitt-158.webp`
+- `docs/assets/img/shasvastii-abschnitt-159.webp`
+- `docs/assets/img/shasvastii-abschnitt-160.webp`
+
+### Bündel 5 (40 Dateien)
+- `docs/assets/img/shasvastii-abschnitt-161.webp`
+- `docs/assets/img/shasvastii-abschnitt-162.webp`
+- `docs/assets/img/shasvastii-abschnitt-163.webp`
+- `docs/assets/img/shasvastii-abschnitt-164.webp`
+- `docs/assets/img/shasvastii-abschnitt-165.webp`
+- `docs/assets/img/shasvastii-abschnitt-166.webp`
+- `docs/assets/img/shasvastii-abschnitt-167.webp`
+- `docs/assets/img/shasvastii-abschnitt-168.webp`
+- `docs/assets/img/shasvastii-abschnitt-169.webp`
+- `docs/assets/img/shasvastii-abschnitt-170.webp`
+- `docs/assets/img/shasvastii-abschnitt-171.webp`
+- `docs/assets/img/shasvastii-abschnitt-172.webp`
+- `docs/assets/img/shasvastii-abschnitt-173.webp`
+- `docs/assets/img/shasvastii-abschnitt-174.webp`
+- `docs/assets/img/shasvastii-abschnitt-175.webp`
+- `docs/assets/img/shasvastii-abschnitt-176.webp`
+- `docs/assets/img/shasvastii-abschnitt-177.webp`
+- `docs/assets/img/shasvastii-abschnitt-178.webp`
+- `docs/assets/img/shasvastii-abschnitt-179.webp`
+- `docs/assets/img/shasvastii-abschnitt-180.webp`
+- `docs/assets/img/shasvastii-abschnitt-181.webp`
+- `docs/assets/img/shasvastii-abschnitt-182.webp`
+- `docs/assets/img/shasvastii-abschnitt-183.webp`
+- `docs/assets/img/shasvastii-abschnitt-184.webp`
+- `docs/assets/img/shasvastii-abschnitt-185.webp`
+- `docs/assets/img/shasvastii-abschnitt-186.webp`
+- `docs/assets/img/shasvastii-abschnitt-187.webp`
+- `docs/assets/img/shasvastii-abschnitt-188.webp`
+- `docs/assets/img/shasvastii-abschnitt-189.webp`
+- `docs/assets/img/shasvastii-abschnitt-190.webp`
+- `docs/assets/img/shasvastii-abschnitt-191.webp`
+- `docs/assets/img/shasvastii-abschnitt-192.webp`
+- `docs/assets/img/shasvastii-abschnitt-193.webp`
+- `docs/assets/img/shasvastii-abschnitt-194.webp`
+- `docs/assets/img/shasvastii-abschnitt-195.webp`
+- `docs/assets/img/shasvastii-abschnitt-196.webp`
+- `docs/assets/img/shasvastii-abschnitt-197.webp`
+- `docs/assets/img/shasvastii-abschnitt-198.webp`
+- `docs/assets/img/shasvastii-abschnitt-199.webp`
+- `docs/assets/img/shasvastii-abschnitt-200.webp`
+
+### Bündel 6 (40 Dateien)
+- `docs/assets/img/shasvastii-abschnitt-201.webp`
+- `docs/assets/img/shasvastii-abschnitt-202.webp`
+- `docs/assets/img/shasvastii-abschnitt-203.webp`
+- `docs/assets/img/shasvastii-abschnitt-204.webp`
+- `docs/assets/img/shasvastii-abschnitt-205.webp`
+- `docs/assets/img/shasvastii-abschnitt-206.webp`
+- `docs/assets/img/shasvastii-abschnitt-207.webp`
+- `docs/assets/img/shasvastii-abschnitt-208.webp`
+- `docs/assets/img/shasvastii-abschnitt-209.webp`
+- `docs/assets/img/shasvastii-abschnitt-210.webp`
+- `docs/assets/img/shasvastii-abschnitt-211.webp`
+- `docs/assets/img/shasvastii-abschnitt-212.webp`
+- `docs/assets/img/shasvastii-abschnitt-213.webp`
+- `docs/assets/img/shasvastii-abschnitt-214.webp`
+- `docs/assets/img/shasvastii-abschnitt-215.webp`
+- `docs/assets/img/shasvastii-abschnitt-216.webp`
+- `docs/assets/img/shasvastii-abschnitt-217.webp`
+- `docs/assets/img/shasvastii-abschnitt-218.webp`
+- `docs/assets/img/shasvastii-abschnitt-219.webp`
+- `docs/assets/img/shasvastii-abschnitt-220.webp`
+- `docs/assets/img/shasvastii-abschnitt-221.webp`
+- `docs/assets/img/shasvastii-abschnitt-222.webp`
+- `docs/assets/img/shasvastii-abschnitt-223.webp`
+- `docs/assets/img/shasvastii-abschnitt-224.webp`
+- `docs/assets/img/shasvastii-abschnitt-225.webp`
+- `docs/assets/img/shasvastii-abschnitt-226.webp`
+- `docs/assets/img/shasvastii-abschnitt-227.webp`
+- `docs/assets/img/shasvastii-abschnitt-228.webp`
+- `docs/assets/img/shasvastii-abschnitt-229.webp`
+- `docs/assets/img/shasvastii-abschnitt-230.webp`
+- `docs/assets/img/shasvastii-abschnitt-231.webp`
+- `docs/assets/img/shasvastii-abschnitt-232.webp`
+- `docs/assets/img/shasvastii-abschnitt-233.webp`
+- `docs/assets/img/shasvastii-abschnitt-234.webp`
+- `docs/assets/img/shasvastii-abschnitt-235.webp`
+- `docs/assets/img/shasvastii-abschnitt-236.webp`
+- `docs/assets/img/shasvastii-abschnitt-237.webp`
+- `docs/assets/img/shasvastii-abschnitt-238.webp`
+- `docs/assets/img/shasvastii-abschnitt-239.webp`
+- `docs/assets/img/shasvastii-abschnitt-240.webp`
+
+### Bündel 7 (40 Dateien)
+- `docs/assets/img/shasvastii-abschnitt-241.webp`
+- `docs/assets/img/shasvastii-abschnitt-242.webp`
+- `docs/assets/img/shasvastii-abschnitt-243.webp`
+- `docs/assets/img/shasvastii-abschnitt-244.webp`
+- `docs/assets/img/shasvastii-abschnitt-245.webp`
+- `docs/assets/img/shasvastii-abschnitt-246.webp`
+- `docs/assets/img/shasvastii-abschnitt-247.webp`
+- `docs/assets/img/shasvastii-abschnitt-248.webp`
+- `docs/assets/img/shasvastii-abschnitt-249.webp`
+- `docs/assets/img/shasvastii-abschnitt-250.webp`
+- `docs/assets/img/shasvastii-abschnitt-251.webp`
+- `docs/assets/img/shasvastii-abschnitt-252.webp`
+- `docs/assets/img/shasvastii-abschnitt-253.webp`
+- `docs/assets/img/shasvastii-abschnitt-254.webp`
+- `docs/assets/img/shasvastii-abschnitt-255.webp`
+- `docs/assets/img/shasvastii-abschnitt-256.webp`
+- `docs/assets/img/shasvastii-abschnitt-257.webp`
+- `docs/assets/img/shasvastii-abschnitt-258.webp`
+- `docs/assets/img/shasvastii-abschnitt-259.webp`
+- `docs/assets/img/shasvastii-abschnitt-260.webp`
+- `docs/assets/img/shasvastii-abschnitt-261.webp`
+- `docs/assets/img/shasvastii-abschnitt-262.webp`
+- `docs/assets/img/shasvastii-abschnitt-263.webp`
+- `docs/assets/img/shasvastii-abschnitt-264.webp`
+- `docs/assets/img/shasvastii-abschnitt-265.webp`
+- `docs/assets/img/shasvastii-abschnitt-266.webp`
+- `docs/assets/img/shasvastii-abschnitt-267.webp`
+- `docs/assets/img/shasvastii-abschnitt-268.webp`
+- `docs/assets/img/shasvastii-abschnitt-269.webp`
+- `docs/assets/img/shasvastii-abschnitt-270.webp`
+- `docs/assets/img/shasvastii-abschnitt-271.webp`
+- `docs/assets/img/shasvastii-abschnitt-272.webp`
+- `docs/assets/img/shasvastii-abschnitt-273.webp`
+- `docs/assets/img/shasvastii-abschnitt-274.webp`
+- `docs/assets/img/shasvastii-abschnitt-275.webp`
+- `docs/assets/img/shasvastii-abschnitt-276.webp`
+- `docs/assets/img/shasvastii-abschnitt-277.webp`
+- `docs/assets/img/shasvastii-abschnitt-278.webp`
+- `docs/assets/img/shasvastii-abschnitt-279.webp`
+- `docs/assets/img/shasvastii-abschnitt-280.webp`
+
+## Bau-Programm und Daten (Repository, nicht Pages)
+
+- `band1-shasvastii/baue_shasvastii.py` (Bau HTML+PDF+Bilder+Listen)
+- `band1-shasvastii/hoerbuch/README.md` und `band1-shasvastii/hoerbuch/manuskript/akt1..5.md` (Manuskript-Kopie, zwei Haupttracks, lokaler Build Piper Thorsten 32 kbit/s)
+- `charakterbuch/CHARAKTERBUCH.md` (Eintrag Roman: Shasvastii-Track bei Sshae/Vorn/Ithil/Othae)
+- `tools/baue_html.py` (JS-Konstante synchron zu app.js: Gelesen-Speicher roman-shasvastii -> band1-shasvastii)
+- `band1-shasvastii/UPLOAD-LISTE.md` (diese Liste)
+
+## Nicht hochladen
+
+- Keine Audiodateien (Hörbuch entsteht lokal), keine Rohbilder aus `bilder/abschnitte-band1-shasvastii/` (nur die verkleinerten WebP oben), kein PDF-Bild-Cache `band1-shasvastii/.pdf-bild-cache/`.
+

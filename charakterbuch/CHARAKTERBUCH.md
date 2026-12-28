@@ -116,7 +116,7 @@ Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhäng
 
 *Referenzbild: Mara Voss*
 
-![Stimmungsbild Mara Voss](../bilder/abschnitte/abschnitt-001.webp)
+![Stimmungsbild Mara Voss](../bilder/stimmung/mara-voss.webp)
 
 *Stimmungsbild aus Abschnitt 1*
 
@@ -248,7 +248,7 @@ Vorgesetzte: Braga, Andrade, Regierung. Unterstellte: Mara, Denis, Lina. Einflus
 
 *Referenzbild: Hauptmann Esteban Ibarra*
 
-![Stimmungsbild Hauptmann Esteban Ibarra](../bilder/abschnitte/abschnitt-002.webp)
+![Stimmungsbild Hauptmann Esteban Ibarra](../bilder/stimmung/ibarra.webp)
 
 *Stimmungsbild aus Abschnitt 2*
 
@@ -286,7 +286,7 @@ Keine Befehlskette, Abhängigkeiten: Klinikleitung, Ärztin/Therapeutin und Schw
 
 *Referenzbild: Tomas Voss*
 
-![Stimmungsbild Tomas Voss](../bilder/abschnitte/abschnitt-003.webp)
+![Stimmungsbild Tomas Voss](../bilder/stimmung/tomas-voss.webp)
 
 *Stimmungsbild aus Abschnitt 3*
 
@@ -316,6 +316,8 @@ Vorgesetzte: Ssael, Kharvok, EI. Unterstellte: Vorn, Ithil. Einfluss/Abhängigke
 
 **Roman: Open or Burn:** Was nicht im Roman steht: In einem toten Briefkasten fand Sshae Ssaels Anweisung, der warme Container sei „kein Ziel, sondern ein Zeuge“. Darunter, in anderer Schrift, Kharvoks Warnung, Zeugen ließen sich auch ernten. Sshae verbrannte die zweite Hälfte der Botschaft und behielt die erste.
 
+**Roman: Shasvastii-Track:** Sshae führt die Zelle durch dieselbe Nacht, die Mara von der anderen Seite erlebt: Sie verzögert den EI-Befehl zum warmen Container, lernt über Ithil die Namen der Menschen und entscheidet Akt für Akt, was sie meldet, was sie verschweigt und welchen Preis die Zelle trägt. Ihr Haupttrack (100 Abschnitte) ist der Default-Pfad des Shasvastii-Tracks; Spoiler-Warnung: erst einen Track zu Ende lesen.
+
 **Freizeit:** Freizeit ist ein menschliches Wort; Sshae kennt Ruhezeiten der Zelle: Namen wiederholen, Samen sortieren, mit Ithil Regen beobachten, Geschichten der verlorenen Heimat erzählen, ohne sie zu verklären. Sie trifft nur die Zelle — Kollegen und Familie sind bei Shasvastii dasselbe. Kreis ist die Zelle, sonst niemand. Hobby, wenn man so will: Pflanzen aus fremden Welten bestimmen. Kleidung: dieselbe organische Rüstung, nur ohne Waffen und mit offenem Haar; eine andere Rolle gibt es für sie nicht.
 
 **Prompt-Profil:** Dunkelgrün-graue Haut, große dunkle Augen, organische Grün-Knochenweiß-Rüstung, Samenphiole.
@@ -324,7 +326,7 @@ Vorgesetzte: Ssael, Kharvok, EI. Unterstellte: Vorn, Ithil. Einfluss/Abhängigke
 
 *Referenzbild: Sshae*
 
-![Stimmungsbild Sshae](../bilder/abschnitte/abschnitt-012.webp)
+![Stimmungsbild Sshae](../bilder/stimmung/sshae.webp)
 
 *Stimmungsbild aus Abschnitt 12*
 
@@ -354,6 +356,8 @@ Vorgesetzte: Sshae, Ssael, EI über Kharvok. Unterstellte: keine. Einfluss/Abhä
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Vorns Partnerin hinterließ im toten Briefkasten nur eine Frage: „Singen Menschen auch zu ihrer Fracht?“ Vorn verstand erst am Hafen, dass sie das Summen des Kühlbehälters meinte. An Ithil gab er nur ein Klopfzeichen weiter — langsam, dreimal — damit sie den Container nicht mit einer Waffe verwechselte.
 
+**Roman: Shasvastii-Track:** Vorn ist die Geduld der Zelle: Kameras blind machen, Spuren verwischen, Menschen wie Wetter beobachten — und sich erinnern, weil Vergessen ohne Cube sein Preis ist. Im Shasvastii-Track bekommt sein falsch gesungenes Kinderlied einen Namen und eine Hörerin; was er der EI nicht meldet, steht nur hier.
+
 **Freizeit:** Vorn ruht, wie er beobachtet: reglos, lange, allein. In Ruhezeiten hört er menschliche Kinderlieder aus alten Aufnahmen und singt sie falsch nach, pflegt seine Tarnung und schreibt Nachrichten an seine Partnerin, die er über tote Briefkästen schickt. Er trifft niemanden außer der Zelle; Bekannte außerhalb wären ein Risiko. Kleidung: immer Tarnrüstung, Kapuze abgenommen nur in der Zelle; ohne sie fühlt er sich nackter als ohne Waffe.
 
 **Prompt-Profil:** Dunkle Kapuzen-Tarnrüstung, Schatten, Geduld.
@@ -362,7 +366,7 @@ Vorgesetzte: Sshae, Ssael, EI über Kharvok. Unterstellte: keine. Einfluss/Abhä
 
 *Referenzbild: Vorn*
 
-![Stimmungsbild Vorn](../bilder/abschnitte/abschnitt-018.webp)
+![Stimmungsbild Vorn](../bilder/stimmung/vorn.webp)
 
 *Stimmungsbild aus Abschnitt 18*
 
@@ -392,6 +396,8 @@ Vorgesetzte: Sshae, Ssael, EI. Unterstellte: keine. Einfluss/Abhängigkeiten: Ot
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Othae hatte Ithil vor der Mission einen Samen in die Hand gelegt und gesagt, Wärme sei noch kein Feind. Als Ithil den Container roch — Regen, Metall, Angst — schickte sie Vorn ein Signal und wartete auf Antwort, statt zu schießen. Diese Geduld steht in keinem Bericht der Zelle.
 
+**Roman: Shasvastii-Track:** Ithil lernt die Namen der Menschen am Hafen und macht aus Zielen Leute — genau das Problem, vor dem Sshae sie warnt. Ihre Neugier trägt den Track: Sie riecht den warmen Container zuerst, schreibt Gedächtnis auf menschliches Papier und muss am Ende ein eigenes Urteil tragen statt nur eine Lehre.
+
 **Freizeit:** Ithil hat die meiste Freizeit und die wenigste Erlaubnis: Sie sammelt Regen in Phiolen, beobachtet Menschen auf Märkten aus der Ferne, lernt menschliche Spiele von Kindern, denen sie nie nahe kommt. Ihr Kreis ist die Zelle, aber ihre Sehnsucht gilt Fremden. Hobby: Sammeln — Geräusche, Gerüche, Farben des Hafens. Kleidung: leichte Tarnrüstung, oft mit einer menschlichen Mütze, die sie gefunden hat und vor Sshae versteckt.
 
 **Prompt-Profil:** Hellere grüne Haut, neugierige große Augen, leichte Tarnrüstung, Regenphiole.
@@ -400,7 +406,7 @@ Vorgesetzte: Sshae, Ssael, EI. Unterstellte: keine. Einfluss/Abhängigkeiten: Ot
 
 *Referenzbild: Ithil*
 
-![Stimmungsbild Ithil](../bilder/abschnitte/abschnitt-124.webp)
+![Stimmungsbild Ithil](../bilder/stimmung/ithil.webp)
 
 *Stimmungsbild aus Abschnitt 124*
 
@@ -430,6 +436,8 @@ Kein Befehl, Hüteramt: Über ihm stehen EI und Zellensprecher, neben ihm Sshae.
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Ssael ließ Othae über einen Boten wissen, die Zelle dürfe an diesem Kind nicht schuldig werden. Othae fragte nicht, welches Kind. Er wiederholte in jener Nacht einen Namen mehr als sonst: Noa, den er nur aus Ithils Flüstern kannte.
 
+**Roman: Shasvastii-Track:** Othae, der Samenwächter, entscheidet im Track, was gerettet werden darf und was nicht: Samen gegen Kind, Zukunft gegen Gegenwart, ein Name mehr in der Gedenkliste. Er spricht die Namen der Toten — und im Shasvastii-Track auch die der Lebenden, die seine Zelle verschont hat.
+
 **Freizeit:** Othae kennt keine Freizeit, nur Wache und Weitergabe: Er lehrt Ithil Namen, pflegt Samen, meditiert im Regen und repariert Ritualrüstung mit langsamen Händen. Er trifft nur die Zelle; seine Bekannten sind Tote, deren Namen er abends wiederholt. Hobby ist Erinnerung als Disziplin. Kleidung: immer dieselbe knochenweiße Ritualrüstung, in Ruhe ohne Waffen, der Samenbeutel bleibt am Gürtel.
 
 **Prompt-Profil:** Alte vernarbte grün-graue Haut, knochenweiße Ritualrüstung, Samenbeutel.
@@ -438,7 +446,7 @@ Kein Befehl, Hüteramt: Über ihm stehen EI und Zellensprecher, neben ihm Sshae.
 
 *Referenzbild: Othae, der Samenwächter*
 
-![Stimmungsbild Othae, der Samenwächter](../bilder/abschnitte/abschnitt-018.webp)
+![Stimmungsbild Othae, der Samenwächter](../bilder/stimmung/samenwaechter.webp)
 
 *Stimmungsbild aus Abschnitt 18*
 
@@ -524,7 +532,7 @@ Keine Befehlskette, Abhängigkeiten: Mutter, Kapitänin und Klinik. Unterstellte
 
 *Referenzbild: Noa Solano*
 
-![Stimmungsbild Noa Solano](../bilder/abschnitte/abschnitt-021.webp)
+![Stimmungsbild Noa Solano](../bilder/stimmung/noa-solano.webp)
 
 *Stimmungsbild aus Abschnitt 21*
 
@@ -645,7 +653,7 @@ Vorgesetzte: O-12-Dienst, Amara, O-12-Rat. Unterstellte: keine; Mara ist Beobach
 
 *Referenzbild: Claire Vasseur*
 
-![Stimmungsbild Claire Vasseur](../bilder/abschnitte/abschnitt-134.webp)
+![Stimmungsbild Claire Vasseur](../bilder/stimmung/claire-vasseur.webp)
 
 *Stimmungsbild aus Abschnitt 134*
 
@@ -875,7 +883,7 @@ Vorgesetzte: keine festen, Klinik und Reha geben Rahmen. Unterstellte: Patienten
 
 *Referenzbild: Carla Mendes*
 
-![Stimmungsbild Carla Mendes](../bilder/abschnitte/abschnitt-003.webp)
+![Stimmungsbild Carla Mendes](../bilder/stimmung/carla-mendes.webp)
 
 *Stimmungsbild aus Abschnitt 3*
 
@@ -1027,7 +1035,7 @@ Vorgesetzte: Vorarbeiter, Marta, Jorge. Unterstellte: keine. Einfluss/Abhängigk
 
 *Referenzbild: Jonas Feld*
 
-![Stimmungsbild Jonas Feld](../bilder/abschnitte/abschnitt-166.webp)
+![Stimmungsbild Jonas Feld](../bilder/stimmung/jonas-feld.webp)
 
 *Stimmungsbild aus Abschnitt 166*
 
@@ -1179,7 +1187,7 @@ Vorgesetzte: keine festen; Redaktion und Bürgermeisterin üben Druck aus. Unter
 
 *Referenzbild: Petra Lind*
 
-![Stimmungsbild Petra Lind](../bilder/abschnitte/abschnitt-263.webp)
+![Stimmungsbild Petra Lind](../bilder/stimmung/petra-lind.webp)
 
 *Stimmungsbild aus Abschnitt 263*
 
@@ -1217,7 +1225,7 @@ Vorgesetzte: Hafen- und Klinikleute je nach Nacht. Unterstellte: keine. Einfluss
 
 *Referenzbild: Daniel Osei*
 
-![Stimmungsbild Daniel Osei](../bilder/abschnitte/abschnitt-147.webp)
+![Stimmungsbild Daniel Osei](../bilder/stimmung/daniel-osei.webp)
 
 *Stimmungsbild aus Abschnitt 147*
 
@@ -1255,7 +1263,7 @@ Keine Befehlskette mehr, Abhängigkeiten: frühere Prüfung, Hafenmeister, O-12 
 
 *Referenzbild: Rafael Couto, der Wartende*
 
-![Stimmungsbild Rafael Couto, der Wartende](../bilder/abschnitte/abschnitt-261.webp)
+![Stimmungsbild Rafael Couto, der Wartende](../bilder/stimmung/rafael-couto.webp)
 
 *Stimmungsbild aus Abschnitt 261*
 
