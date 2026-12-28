@@ -31,3 +31,51 @@ function filtern(){
   if(z)z.textContent=[...document.querySelectorAll('[data-figur]')].filter(e=>e.style.display!=='none').length+' Charaktere';
 }
 suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',filtern); filtern();
+// Lightbox: Bild antippen zeigt es bildschirmfüllend, wie heute üblich.
+(function(){
+  const box=document.createElement('div');box.id='lightbox';
+  box.innerHTML='<button class="lb-knopf" id="lb-zu" aria-label="Schließen">×</button>'
+    +'<button class="lb-knopf" id="lb-zurueck" aria-label="Vorheriges Bild">‹</button>'
+    +'<figure><img alt=""><figcaption></figcaption></figure>'
+    +'<button class="lb-knopf" id="lb-weiter" aria-label="Nächstes Bild">›</button>';
+  document.body.appendChild(box);
+  const gross=box.querySelector('img'), text=box.querySelector('figcaption');
+  let bilder=[], index=0;
+  function zeigen(){
+    gross.src=bilder[index].src; gross.alt=bilder[index].alt||'';
+    const cap=bilder[index].closest('figure')?.querySelector('figcaption');
+    text.textContent=cap?cap.textContent:(bilder[index].alt||'');
+    box.querySelector('#lb-zurueck').style.visibility=bilder.length>1?'visible':'hidden';
+    box.querySelector('#lb-weiter').style.visibility=bilder.length>1?'visible':'hidden';
+  }
+  function oeffnen(bild){
+    const gruppe=bild.closest('.drei-bilder,.drei-bilder-roman,details,main,body');
+    bilder=[...(gruppe||document).querySelectorAll('img')].filter(b=>b.src&&!b.closest('#lightbox'));
+    index=Math.max(0,bilder.indexOf(bild));
+    zeigen(); box.classList.add('offen'); document.body.style.overflow='hidden';
+  }
+  function schliessen(){box.classList.remove('offen');document.body.style.overflow='';}
+  document.addEventListener('click',e=>{
+    const bild=e.target.closest('img');
+    if(bild&&!bild.closest('#lightbox')&&!bild.closest('.chip')){oeffnen(bild);return;}
+    if(e.target===box||e.target===gross)schliessen();
+  });
+  box.querySelector('#lb-zu').addEventListener('click',schliessen);
+  box.querySelector('#lb-zurueck').addEventListener('click',()=>{index=(index-1+bilder.length)%bilder.length;zeigen();});
+  box.querySelector('#lb-weiter').addEventListener('click',()=>{index=(index+1)%bilder.length;zeigen();});
+  document.addEventListener('keydown',e=>{
+    if(!box.classList.contains('offen'))return;
+    if(e.key==='Escape')schliessen();
+    if(e.key==='ArrowLeft')box.querySelector('#lb-zurueck').click();
+    if(e.key==='ArrowRight')box.querySelector('#lb-weiter').click();
+  });
+  let startX=null;
+  box.addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true});
+  box.addEventListener('touchend',e=>{
+    if(startX===null||bilder.length<2)return;
+    const dx=e.changedTouches[0].clientX-startX;
+    if(Math.abs(dx)>50)(dx<0?box.querySelector('#lb-weiter'):box.querySelector('#lb-zurueck')).click();
+    startX=null;
+  },{passive:true});
+})();
+
