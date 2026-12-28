@@ -66,8 +66,7 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 - Befehlskette beider Teams bis ganz oben, leitende Personen,
   Nebenfraktionen, Zivilisten-Ebene, politisches System und lokale
   Personen des Schauplatzes.
-- Abschnitt „Der warme Container:“ beziehungsweise je Band der
-  Bandtitel-Abschnitt: Was nicht im Roman steht, mit wem aus dem
+- Abschnitt „Roman: <Bandtitel>:“ je Band: Was nicht im Roman steht, mit wem aus dem
   Charakterbuch sie sonst Kontakt hatten zum Thema und worüber, auch
   indirekt als Befehl, Brief, Nachricht, Anruf, Akte, Gerücht oder
   toter Briefkasten.
@@ -114,6 +113,11 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
   Reihenfolge des Auftretens, Antippen öffnet die Figurenkarte mit
   drei Bildern und allen Textabschnitten. Gleiche Daten und Bilder wie
   Charaktere-Seite und Hörbuch-Spieler, kein zweiter Datenbestand.
+- **Lightbox überall:** Bild antippen zeigt es bildschirmfüllend
+  mit Bildunterschrift, Schließen per ×, Antippen oder Escape,
+  Vor/Zurück und Wischen innerhalb der Bildgruppe, Pfeiltasten am
+  Rechner. Gilt für Start, Roman, Missionen, Charaktere und
+  Hörbuch-Spieler.
 - Dunkel/hell umschaltbar, Standard dunkel, Handy lesbar,
   Fraktionsfarben nur Schrift und Linien.
 - Spotify-Playlists je Akt als Embed am Aktanfang der Roman-Seite
