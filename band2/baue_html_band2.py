@@ -76,6 +76,7 @@ def bildunterschriften():
     return caps
 
 def roman2(figuren):
+    haupt=H.haupttrack(2)
     caps=bildunterschriften()
     akte=[]
     for nr in range(1,6):
@@ -97,7 +98,7 @@ def roman2(figuren):
             bild=H.figure(f"assets/img/band2-abschnitt-{n:03d}.webp",caps[n])
             tr=treffer(body,figuren); akt_figuren.append(tr)
             inhalt=chips_feld(tr,"Figuren in diesem Abschnitt")+bild+H.md_html("\n".join(rest))+wahl+wirkung
-            abschnitte.append(H.details(f"Abschnitt {n}",inhalt,id_=f"abschnitt-{n}"))
+            abschnitte.append(H.details(H.abschnitt_titel(n,haupt),inhalt,id_=f"abschnitt-{n}"))
         akte.append(H.details(H.esc(titel),spotify(nr)+figuren_akt(akt_figuren)+"".join(abschnitte)+H.pseudo_mission(2,nr),offen=(nr==1)))
     erst=H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
     zustand=H.md_html((ROOT/"band2/ZUSTANDSBLATT.md").read_text(encoding="utf-8"))

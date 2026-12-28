@@ -24,3 +24,6 @@ Allgemeine Spielanleitung für alle Bände, verbindlich für Folgebände. Sie st
 - Im Roman-HTML steht an jeder dieser Stellen ein Pseudo-Abschnitt: aufklappbares Feld "Mission X — <Titel> spielen" im Stil der Abschnitte, mit Ziel in einem Satz, Link-Knopf zur Mission auf der Missionsseite (Anker #mission-X), Hinweis 150 Punkte Geschichte / 300 Punkte volles Spiel, Ausgang und Zustand eintragen, danach mit nächstem Akt weiterlesen.
 - Kein echter Abschnitt: keine Nummer im Graphen, keine Entscheidung, Abschnitte bleiben 280. Im Hörbuch entspricht dem das Missions-Zwischenkapitel nach jedem Akt.
 - Für Folgebände von Anfang an einplanen, Bau-Programme erzeugen das Feld (pseudo_mission in tools/baue_html.py).
+
+## Haupttrack im Roman markieren (Rinaldo 2026-12-28)
+Die 100 Default-Abschnitte je Band (Default-Pfad, erste Entscheidung, wie im Hörbuch) werden in der Roman-HTML an der Abschnitts-Überschrift farbig mit „Haupttrack" markiert, wie im Hörbuch-Spieler. Ableitung aus den Manuskripten im Bau-Programm (`haupttrack()` in `tools/baue_html.py`), nicht von Hand gepflegt.

@@ -380,6 +380,32 @@ MISSIONEN_ROMAN = {
      ("Der Sin-Eater wartet", "Durch Anselms Korridor zum Depot, Kinder an Bord."),
      ("293 Punkte", "Über Datenkern, Schulden und Cube-Akten entscheiden.")],
 }
+
+def haupttrack(band):
+    """Default-Pfad (erste Entscheidung) aus den Manuskripten, wie Hoerbuch."""
+    entscheidungen = {}
+    for nr in range(1, 6):
+        text = (ROOT / f"band{band}/manuskript/akt{nr}.md").read_text(encoding="utf-8")
+        teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
+        for i in range(1, len(teile), 2):
+            ziele = []
+            for zeile in teile[i + 1].splitlines():
+                m = re.match(r"^\*\*(?:\[(\d+)\]|\[Weiter → (\d+)\])\*\*\s*(.*?)(?:\s*→\s*(\d+))?$", zeile.strip())
+                if m:
+                    ziele.append(int(m.group(4) or m.group(2)))
+            entscheidungen[int(teile[i])] = ziele
+    pfad, n = [], 1
+    while n in entscheidungen and n not in pfad:
+        pfad.append(n)
+        if not entscheidungen[n]:
+            break
+        n = entscheidungen[n][0]
+    return set(pfad)
+
+def abschnitt_titel(n, haupt):
+    marke = ' <span style="color:var(--text);text-transform:none">Haupttrack</span>' if n in haupt else ""
+    return f"Abschnitt {n}{marke}"
+
 def pseudo_mission(band, akt):
     titel, ziel = MISSIONEN_ROMAN[band][akt - 1]
     seite = "missionen.html" if band == 1 else f"missionen{band}.html"
@@ -395,6 +421,7 @@ def pseudo_mission(band, akt):
 
 
 def baue_roman(caps):
+    haupt = haupttrack(1)
     akte = []
     for nr in range(1, 6):
         text = (ROOT / f"band1/manuskript/akt{nr}.md").read_text(encoding="utf-8")
@@ -432,7 +459,7 @@ def baue_roman(caps):
                            'nie direkt den Textweg.</p><ul>' + zeilen + '</ul></div></details>')
             treffer = figuren_treffer(body); akt_figuren.append(treffer)
             inhalt = figure(img, caps.get(n, f"Abschnitt {n}")) + chips_feld(treffer, "Figuren in diesem Abschnitt") + md_html("\n".join(rest)) + wahl + wirkung
-            abschnitte.append(details(f"Abschnitt {n}", inhalt, id_=f"abschnitt-{n}"))
+            abschnitte.append(details(abschnitt_titel(n, haupt), inhalt, id_=f"abschnitt-{n}"))
         akte.append(details(esc(titel), spotify_embed(nr) + figuren_akt(akt_figuren) + "".join(abschnitte) + pseudo_mission(1, nr), offen=(nr == 1)))
     zustand_felder = ["Alarmstufe (0–3)", "Zeit / Frist", "Zielpunkte", "Ruf PanOceania",
                       "Ruf Shasvastii", "Schulden (wer, bei wem)", "Informationen",
