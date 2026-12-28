@@ -201,3 +201,15 @@ Keine eigene Zeitlinie. Kanonische Human-Sphere-Zeitlinie ist Rückgrat, unsere 
 
 ## Geschätzte Lesezeit Haupttrack je Akt (Rinaldo 2026-12-28)
 Je Akt geschätzte Lesezeit des Haupttracks anzeigen, aus Wortzahl der 20 Haupttrack-Abschnitte, ca. 180-200 Worte/Minute, als Schätzung gekennzeichnet. In Roman-HTML am Akt, im Hörbuch, im PDF am Aktanfang. Gilt Folgebände.
+
+## Serientitel (Rinaldo 2026-12-28)
+Serie heißt "Playable Books Human Sphere". Open or Burn ist nur Band 1. Kopf/Startseite Serientitel, Bandtitel darunter.
+
+## Auswahl automatisch ins Zustandsblatt (Rinaldo 2026-12-28)
+Entscheidung antippen speichert sie im Browser (je Band/Track getrennt,
+wie Gelesen-Marker) und trägt die Wirkungen aus den eckigen Klammern
+automatisch ins Zustandsblatt ein, gruppiert und Zahlen summiert.
+Jedes Feld händisch überschreibbar, händische Änderung bleibt stehen.
+Details KONZEPT-ZUSTANDSBLATT-AUTO.md. Für Folgebände: Wirkungen so
+formulieren, dass sie automatisch übernommen werden können
+(Kategorie vor Doppelpunkt, Zahlen als +1/−1).

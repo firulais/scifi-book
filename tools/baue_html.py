@@ -290,6 +290,15 @@ header.hat-menue.menue-offen nav{display:flex}
 header.hat-menue nav a{display:block;padding:.7rem .2rem;min-height:44px;border-top:1px solid var(--linie)}
 header.hat-menue nav a:first-child{border-top:none}
 }
+/* Auswahl automatisch ins Zustandsblatt (KONZEPT-ZUSTANDSBLATT-AUTO.md) */
+.entscheidungen a.gewaehlt{border-color:var(--akzent);border-left-width:6px;font-weight:700}
+.entscheidungen a.gewaehlt::before{content:'✓ ';color:var(--akzent);font-weight:800}
+.zustand-auto{border:1px solid var(--linie);border-left:3px solid var(--akzent);border-radius:.6rem;padding:.6rem 1rem;margin:0 0 1rem;background:var(--karte)}
+.zustand-auto p{margin:.3rem 0}
+.zustand-auto-leer{color:var(--muted)}
+.zustand-auto-feld{display:block;margin:.5rem 0}
+.zustand-auto-feld span{display:block;font-weight:700;color:var(--akzent);margin-bottom:.2rem}
+.zustand-auto-feld textarea{width:100%;box-sizing:border-box;font:inherit;padding:.4rem .6rem;border:1px solid var(--linie);border-radius:.4rem;background:var(--bg);color:var(--text)}
 """
 
 JS = r"""
@@ -522,6 +531,159 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       }else header.classList.remove('versteckt');
       letzteY=y;});
   },{passive:true});
+})();
+
+// Auswahl automatisch ins Zustandsblatt (KONZEPT-ZUSTANDSBLATT-AUTO.md,
+// Rinaldo 2026-12-28): Entscheidung antippen speichert sie im Browser
+// (je Band/Track getrennt, wie Gelesen-Marker) und trägt die Wirkungen
+// aus den eckigen Klammern ins Zustandsblatt ein. Jedes Feld händisch
+// überschreibbar; händische Änderungen fasst die Automatik nicht an.
+(function(){
+  const datei=location.pathname.split('/').pop()||'';
+  const m=datei.match(/^roman([0-9])?\.html$/);
+  const abschnitte=[...document.querySelectorAll('details[id^="abschnitt-"]')];
+  if((!m&&datei!=='roman-shasvastii.html')||!abschnitte.length)return;
+  const band=datei==='roman-shasvastii.html'?'1-shasvastii':(m[1]?parseInt(m[1],10):1);
+  const auswahlSchluessel='open-or-burn-auswahl-band'+band;
+  const manuellSchluessel='open-or-burn-zustand-manuell-band'+band;
+  function laden(k){try{return JSON.parse(localStorage.getItem(k)||'{}');}catch(e){return {};}}
+  let auswahl=laden(auswahlSchluessel), manuell=laden(manuellSchluessel);
+  const speichern=()=>{localStorage.setItem(auswahlSchluessel,JSON.stringify(auswahl));
+    localStorage.setItem(manuellSchluessel,JSON.stringify(manuell));};
+  // Zustandsblatt finden und Automatik-Feld oben einsetzen
+  const blatt=[...document.querySelectorAll('details.klapp')].find(d=>
+    (d.querySelector(':scope > summary')?.textContent||'').trim().startsWith('Zustandsblatt'));
+  if(!blatt)return;
+  const inhalt=blatt.querySelector(':scope > .klapp-inhalt')||blatt;
+  const panel=document.createElement('div');panel.className='zustand-auto';panel.id='zustand-auto';
+  inhalt.prepend(panel);
+  const KATEGORIEN=['Informationen','Beziehungen','Schulden','Ruf','Zeit','Alarmstufe',
+    'Tarnung','EI-Druck','Samen','Risiko','Verletzungen','Belastung','Erinnerungen',
+    'Gedenkliste','Zweite Sicht','Mission','Zustand','Sonstiges','Getroffene Entscheidungen'];
+  function kategorie(name){
+    const n=name.trim().toLowerCase();
+    if(n.startsWith('information'))return 'Informationen';
+    if(n.startsWith('beziehung'))return 'Beziehungen';
+    if(n.startsWith('schuld'))return 'Schulden';
+    if(n.startsWith('ruf'))return 'Ruf';
+    if(n==='zeit'||n.startsWith('zeit '))return 'Zeit';
+    if(n.startsWith('alarm'))return 'Alarmstufe';
+    if(n.startsWith('tarnung'))return 'Tarnung';
+    if(n.startsWith('ei-druck'))return 'EI-Druck';
+    if(n.startsWith('samen'))return 'Samen';
+    if(n.startsWith('risiko'))return 'Risiko';
+    if(n.startsWith('verletzung'))return 'Verletzungen';
+    if(n.includes('belastung'))return 'Belastung';
+    if(n.startsWith('erinnerung'))return 'Erinnerungen';
+    if(n.startsWith('gedenkliste'))return 'Gedenkliste';
+    if(n.startsWith('zweite sicht'))return 'Zweite Sicht';
+    if(n.startsWith('mission')||n.startsWith('challenge'))return 'Mission';
+    if(n.startsWith('zustand'))return 'Zustand';
+    return 'Sonstiges';
+  }
+  function berechnen(){
+    const summen={}, texte={};
+    const eintraege=Object.entries(auswahl).sort((a,b)=>a[0]-b[0]);
+    eintraege.forEach(([von,e])=>{
+      (e.wirkungen||[]).forEach(w=>{
+        w.split(/,\s*(?=[A-ZÄÖÜ][^:]{0,30}:)/).forEach(teil=>{
+          teil=teil.trim();if(!teil)return;
+          const zahl=teil.match(/^(.*?)\s*([+−-])\s*(\d+)$/);
+          const kopf=teil.split(':')[0];
+          const kat=kategorie(kopf);
+          if(zahl){
+            let label=zahl[1].trim();
+            if(label.includes(':'))label=label.split(':').slice(1).join(':').trim()||kopf.trim();
+            if(label.toLowerCase()===kopf.trim().toLowerCase()||label.toLowerCase()===kat.toLowerCase())label='Summe';
+            const wert=(zahl[2]==='+'?1:-1)*parseInt(zahl[3],10);
+            summen[kat]=summen[kat]||{};summen[kat][label]=(summen[kat][label]||0)+wert;
+          }else{
+            let label=teil.includes(':')?teil.split(':').slice(1).join(':').trim():teil;
+            if(!label)label=teil;
+            texte[kat]=texte[kat]||[];
+            const zeile=label+' (§'+von+')';
+            if(!texte[kat].includes(zeile))texte[kat].push(zeile);
+          }
+        });
+      });
+    });
+    const felder={};
+    KATEGORIEN.forEach(kat=>{
+      const zeilen=[];
+      Object.entries(summen[kat]||{}).forEach(([label,wert])=>
+        zeilen.push(label+' '+(wert>0?'+'+wert:wert)));
+      (texte[kat]||[]).forEach(z=>zeilen.push(z));
+      if(zeilen.length)felder[kat]=zeilen.join('\n');
+    });
+    if(eintraege.length)felder['Getroffene Entscheidungen']=eintraege.map(([von,e])=>
+      '§'+von+' → §'+e.ziel+': '+e.text).join('\n');
+    return felder;
+  }
+  function zeigen(){
+    const auto=berechnen();
+    const anzahl=Object.keys(auswahl).length;
+    panel.innerHTML='';
+    const kopf=document.createElement('p');
+    kopf.innerHTML='<strong>Automatisch aus deinen Entscheidungen:</strong> '
+      +anzahl+' Entscheidung'+(anzahl===1?'':'en')+' getroffen. '
+      +'Die Wirkungen in den eckigen Klammern stehen unten im Zustandsblatt. '
+      +'Händisch ändern geht immer — deine Änderung bleibt stehen.';
+    panel.appendChild(kopf);
+    if(!anzahl&&!Object.keys(manuell).length){
+      const leer=document.createElement('p');leer.className='zustand-auto-leer';
+      leer.textContent='Noch keine Entscheidung angetippt. Sobald du eine Auswahl triffst, trägt sie sich hier ein.';
+      panel.appendChild(leer);
+    }
+    KATEGORIEN.forEach(kat=>{
+      if(!(kat in auto)&&!(kat in manuell))return;
+      const label=document.createElement('label');label.className='zustand-auto-feld';
+      const titel=document.createElement('span');
+      titel.textContent=kat+(kat in manuell?' · händisch geändert':'');
+      const feld=document.createElement('textarea');
+      feld.value=(kat in manuell)?manuell[kat]:auto[kat];
+      feld.rows=Math.min(12,Math.max(1,feld.value.split('\n').length));
+      feld.setAttribute('aria-label',kat);
+      feld.addEventListener('input',()=>{
+        manuell[kat]=feld.value;speichern();
+        titel.textContent=kat+' · händisch geändert';});
+      label.append(titel,feld);panel.appendChild(label);
+    });
+    const knoepfe=document.createElement('p');
+    const neu=document.createElement('button');neu.type='button';
+    neu.textContent='Automatisch neu berechnen';
+    neu.title='Händische Änderungen verwerfen und Werte aus der Auswahl neu eintragen';
+    neu.addEventListener('click',()=>{manuell={};speichern();zeigen();});
+    const reset=document.createElement('button');reset.type='button';
+    reset.textContent='Auswahl zurücksetzen';
+    reset.addEventListener('click',()=>{
+      if(!confirm('Alle getroffenen Entscheidungen und Einträge für Band '+band+' löschen?'))return;
+      auswahl={};manuell={};speichern();markieren();zeigen();});
+    knoepfe.append(neu,document.createTextNode(' '),reset);
+    panel.appendChild(knoepfe);
+  }
+  function markieren(){
+    document.querySelectorAll('.entscheidungen a[data-abschnitt]').forEach(a=>{
+      const von=a.closest('details[id^="abschnitt-"]')?.id.replace('abschnitt-','');
+      const ziel=a.dataset.abschnitt.replace('abschnitt-','');
+      const gewaehlt=von&&auswahl[von]&&String(auswahl[von].ziel)===ziel;
+      a.classList.toggle('gewaehlt',!!gewaehlt);
+      if(gewaehlt)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+    });
+  }
+  document.querySelectorAll('.entscheidungen a[data-abschnitt]').forEach(a=>{
+    a.addEventListener('click',()=>{
+      const von=a.closest('details[id^="abschnitt-"]')?.id.replace('abschnitt-','');
+      if(!von)return;
+      const ziel=parseInt(a.dataset.abschnitt.replace('abschnitt-',''),10);
+      const roh=a.textContent.replace(/\s+/g,' ').trim();
+      const klammer=roh.match(/\[(.*?)\]\s*→/);
+      const text=roh.replace(/\s*\[.*?\]\s*→.*$/,'').replace(/\s*→\s*Abschnitt\s*\d+\s*$/,'').trim();
+      auswahl[von]={ziel:ziel,text:text,
+        wirkungen:klammer?klammer[1].split(';').map(s=>s.trim()).filter(Boolean):[]};
+      speichern();markieren();zeigen();
+    });
+  });
+  markieren();zeigen();
 })();
 """
 

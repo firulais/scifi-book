@@ -76,3 +76,13 @@ header.hat-menue.menue-offen nav{display:flex}
 header.hat-menue nav a{display:block;padding:.7rem .2rem;min-height:44px;border-top:1px solid var(--linie)}
 header.hat-menue nav a:first-child{border-top:none}
 }
+
+/* Auswahl automatisch ins Zustandsblatt (KONZEPT-ZUSTANDSBLATT-AUTO.md) */
+.entscheidungen a.gewaehlt{border-color:var(--akzent);border-left-width:6px;font-weight:700}
+.entscheidungen a.gewaehlt::before{content:'✓ ';color:var(--akzent);font-weight:800}
+.zustand-auto{border:1px solid var(--linie);border-left:3px solid var(--akzent);border-radius:.6rem;padding:.6rem 1rem;margin:0 0 1rem;background:var(--karte)}
+.zustand-auto p{margin:.3rem 0}
+.zustand-auto-leer{color:var(--muted)}
+.zustand-auto-feld{display:block;margin:.5rem 0}
+.zustand-auto-feld span{display:block;font-weight:700;color:var(--akzent);margin-bottom:.2rem}
+.zustand-auto-feld textarea{width:100%;box-sizing:border-box;font:inherit;padding:.4rem .6rem;border:1px solid var(--linie);border-radius:.4rem;background:var(--bg);color:var(--text)}
