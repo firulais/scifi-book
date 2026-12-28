@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+import json,re,shutil,sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"tools"))
+import baue_html as H
+ROOT=H.ROOT
+DOCS=ROOT/"pages-upload/docs"
+SPOTIFY2={1:'6l7Rf3ljyktx7TnUV7V9BW',2:'5iGM9LzaJItk7dJYQy7Dip',3:'3Qmo4XbMiDM6MOa3LNxj75',4:'40XQdaj6vUKz3qcOXacwPW',5:'5a5sOIu0fULVQbSVa5G0N8'}
+
+def figuren56():
+    text=(ROOT/"charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
+    secs=re.split(r"\n(?=## \d+\. )",text)[1:]
+    out=[]
+    slugs47=["akari-tanabe","daichi-mori","yuna-kisaragi","shohei-iwata","rin-hoshino","kenjiro-sato","reiko-amamiya","hana-fujiwara","vivian-cross","noah-bennett"]
+    for sec in secs:
+        m=re.match(r"## (\d+)\. (.+)",sec); nr=int(m.group(1)); name=m.group(2).strip()
+        role=""
+        abschnitte={}
+        for key in ["Beschreibung","Werdegang","Hierarchie","Roman: Open or Burn","Roman: Paper Flag","Freizeit"]:
+            mm=re.search(rf"\*\*{re.escape(key)}[^*]*:\*\*\s*(.+?)(?:\n\n|\Z)",sec,re.S)
+            if mm: abschnitte[key]=re.sub(r"\s+"," ",mm.group(1)).strip()
+        for line in sec.splitlines()[1:4]:
+            if line.strip().startswith("**") and ":" not in line:
+                role=line.strip().strip("*")
+        if nr<=46:
+            bilder=[f"assets/img/figur-{nr:02d}-{i}.webp" for i in (1,2,3)]
+        else:
+            slug=slugs47[nr-47]
+            bilder=[f"assets/img/figur-{nr:02d}-{i}.webp" for i in (1,2,3)]
+            srcs=[ROOT/f"bilder/referenz/{slug}.webp",ROOT/f"bilder/stimmung/{slug}.webp",ROOT/f"bilder/freizeit/{slug}-freizeit.webp"]
+            for src,dst in zip(srcs,bilder):
+                for base in (DOCS,ROOT/"html"):
+                    d=base/dst; d.parent.mkdir(parents=True,exist_ok=True); shutil.copy(src,d)
+        out.append({"nr":nr,"name":name,"rolle":role,"fraktion":role.split("·")[0].strip(),
+                    "bilder":bilder,"abschnitte":abschnitte})
+    return out
+
+def chips(text,figuren):
+    treffer=[]
+    for f in figuren:
+        namen=[f["name"]]+([f["name"].split()[-1]] if len(f["name"].split())>1 else [])
+        for name in namen:
+            pos=text.find(name)
+            if pos>=0: treffer.append((pos,f));break
+    if not treffer:return ""
+    c="".join(f'<button class="chip" type="button" onclick="zeigeFigurRoman({f["nr"]},this)"><img loading="lazy" src="{f["bilder"][0]}" alt="{H.esc(f["name"])}">{H.esc(f["name"])}</button>' for _,f in sorted(treffer,key=lambda x:x[0]))
+    return ('<details class="klapp"><summary>Figuren in diesem Abschnitt</summary><div class="klapp-inhalt"><div class="chips">'
+            +c+'</div><div class="figurkarte"></div></div></details>')
+
+def spotify(akt):
+    pid=SPOTIFY2[akt]
+    return ('<details class="klapp"><summary>Musik zu Akt '+str(akt)+' (Spotify)</summary><div class="klapp-inhalt">'
+      f'<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/{pid}?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>'
+      '<p>Ohne Spotify-Login etwa 30 Sekunden Vorschau je Song, eingeloggt ganz. Playlist muss öffentlich sein.</p></div></details>')
+
+def roman2(figuren):
+    akte=[]
+    for nr in range(1,6):
+        text=(ROOT/f"band2/manuskript/akt{nr}.md").read_text(encoding="utf-8")
+        titel=text.splitlines()[0].lstrip("# ").strip()
+        teile=re.split(r"^## (\d+)\s*$",text,flags=re.M); abschnitte=[]
+        for i in range(1,len(teile),2):
+            n,body=int(teile[i]),teile[i+1]; entscheidungen=[];rest=[]
+            for zeile in body.splitlines():
+                m=re.match(r"^\*\*(?:\[(\d+)\]|\[Weiter → (\d+)\])\*\*\s*(.*?)(?:\s*→\s*(\d+))?$",zeile.strip())
+                if m: entscheidungen.append((int(m.group(4) or m.group(2)),m.group(3) or "Weiter"))
+                else: rest.append(zeile)
+            wahl=""
+            if entscheidungen:
+                wahl='<ul class="entscheidungen">'+"".join(f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">{H.inline(l)} → Abschnitt {z}</a></li>' for z,l in entscheidungen)+"</ul>"
+                zeilen="".join(f'<li>{H.inline(l)}'+(' <strong>Default · Auto weiter</strong>' if j==0 else '')+f' → Abschnitt {z}</li>' for j,(z,l) in enumerate(entscheidungen))
+                wirkung=('<details class="klapp"><summary>Auswirkungen für die Mission</summary><div class="klapp-inhalt"><p>Was deine Entscheidung hier für die Mission des Akts verändert.</p><ul>'+zeilen+'</ul></div></details>')
+            else: wirkung=""
+            inhalt=chips(body,figuren)+H.md_html("\n".join(rest))+wahl+wirkung
+            abschnitte.append(H.details(f"Abschnitt {n}",inhalt,id_=f"abschnitt-{n}"))
+        akte.append(H.details(H.esc(titel),spotify(nr)+"".join(abschnitte),offen=(nr==1)))
+    erst=H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8"))
+    zustand=H.md_html((ROOT/"band2/ZUSTANDSBLATT.md").read_text(encoding="utf-8"))
+    inhalt=(H.figure("assets/img/titel-paper-flag.webp","Titelbild Paper Flag · Mara Voss und Akari Tanabe auf Shinju.")
+      +'<div class="lesespalte">'+"".join(akte)+H.details("Zustandsblatt",zustand)+H.details("Erstvorkommen-Register",erst)+"</div>"
+      +H.FIGUR_SCRIPT.replace("__FIGUREN__",json.dumps(figuren,ensure_ascii=False)))
+    html=H.seite("Paper Flag — Roman Band 2","280 Abschnitte in fünf Akten auf Shinju. Mara Voss und die Shindenbutai. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",inhalt,"roman2.html")
+    return html.replace("Band 1 ·","Band 2 ·").replace("Open or Burn</a>","Paper Flag</a>")
+
+def missionen2():
+    text=(ROOT/"missionsbuch-band2/MISSIONSBUCH-BAND2.md").read_text(encoding="utf-8")
+    parts=re.split(r"\n(?=# Mission \d|# Anhang)",text)
+    svgs={1:"mission1-konvoi.svg",2:"mission2-zeremonie.svg",3:"mission3-veteranenlager.svg",4:"mission4-sandtrap.svg",5:"mission5-namensliste.svg"}
+    inhalt=H.figure("assets/img/titel-paper-flag-missionen.webp","Titelbild Missionsbuch Paper Flag · Konvoi auf Shinju.")
+    inhalt+=H.details("Einführung",H.md_html(parts[0]),offen=True)
+    for part in parts[1:]:
+        m=re.match(r"# (Mission \d[^\n]*|Anhang[^\n]*)",part)
+        titel=m.group(1) if m else "Mission"
+        body=H.md_html(part)
+        mm=re.match(r"# Mission (\d)",part)
+        if mm:
+            svg=svgs[int(mm.group(1))]
+            body+=H.figure(f"assets/{svg}",f"Karte Mission {mm.group(1)} auf Shinju.")
+        inhalt+=H.details(H.esc(titel),body)
+    html=H.seite("Paper Flag — Missionsbuch Band 2","Fünf spielbare Missionen, PanOceania/Kestrel gegen Shindenbutai, Auto-Player, Classified zählt mit.",inhalt,"missionen2.html")
+    return html.replace("Band 1 ·","Band 2 ·").replace("Open or Burn</a>","Paper Flag</a>")
+
+def main():
+    figuren=figuren56()
+    (ROOT/"hoerbuch-build/tools/hoerbuch/figuren.json").write_text(json.dumps(figuren,ensure_ascii=False,indent=1),encoding="utf-8")
+    for base in (DOCS,ROOT/"html"):
+        (base/"assets/img").mkdir(parents=True,exist_ok=True)
+        for src,name in [(ROOT/"bilder/titel/titel-paper-flag.webp","titel-paper-flag.webp"),
+                         (ROOT/"bilder/titel/titel-paper-flag-missionen.webp","titel-paper-flag-missionen.webp")]:
+            shutil.copy(src,base/"assets/img"/name)
+        for svg in (ROOT/"missionsbuch-band2/svg").glob("*.svg"):
+            shutil.copy(svg,base/"assets"/svg.name)
+        (base/"roman2.html").write_text(roman2(figuren),encoding="utf-8")
+        (base/"missionen2.html").write_text(missionen2(),encoding="utf-8")
+        # PDFs + Ambient
+        (base/"pdf").mkdir(exist_ok=True)
+        shutil.copy(ROOT/"band2/Paper-Flag-Band2.pdf",base/"pdf/Paper-Flag-Band2.pdf")
+        shutil.copy(ROOT/"missionsbuch-band2/Paper-Flag-Missionsbuch.pdf",base/"pdf/Paper-Flag-Missionsbuch.pdf")
+        shutil.copy(ROOT/"charakterbuch/Open-or-Burn-Charakterbuch.pdf",base/"pdf/Open-or-Burn-Charakterbuch.pdf")
+        (base/"assets/audio").mkdir(parents=True,exist_ok=True)
+        for mp3 in (ROOT/"band2/docs/assets/audio").glob("*.mp3"):
+            shutil.copy(mp3,base/"assets/audio"/mp3.name)
+    # Startseite Karten Band 2 ergänzen
+    for base in (DOCS,ROOT/"html"):
+        idx=base/"index.html"; t=idx.read_text(encoding="utf-8")
+        if "roman2.html" not in t:
+            karten=('<div class="karte"><a href="roman2.html"><h2>Paper Flag — Roman Band 2</h2></a>'
+              '<p>280 Abschnitte auf Shinju, Mara Voss und die Shindenbutai.</p>'
+              '<a class="pdf" href="roman2.html">Online lesen</a> '
+              '<a class="pdf" href="pdf/Paper-Flag-Band2.pdf" download>PDF herunterladen · 139 Seiten · 0,7 MB</a></div>'
+              '<div class="karte"><a href="missionen2.html"><h2>Paper Flag — Missionsbuch</h2></a>'
+              '<p>Fünf Missionen, Kestrel gegen Shindenbutai, Classified zählt mit.</p>'
+              '<a class="pdf" href="missionen2.html">Online spielen</a> '
+              '<a class="pdf" href="pdf/Paper-Flag-Missionsbuch.pdf" download>PDF herunterladen · 21 Seiten · 0,2 MB</a></div>')
+            t=t.replace("</main>",karten+"</main>")
+            t=t.replace("46 Charaktere","56 Charaktere")
+            idx.write_text(t,encoding="utf-8")
+    print("HTML Band2 gebaut, Figuren",len(figuren))
+
+if __name__=="__main__":
+    main()
