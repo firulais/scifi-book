@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Hörbuch-Build Band 1 "Der warme Container" - läuft lokal auf Rinaldos Rechner.
+Hörbuch-Build Band 1 "Open or Burn" - läuft lokal auf Rinaldos Rechner.
 
 Erzeugt aus denselben Manuskript-Dateien wie Buch und HTML-Seite:
   - Phase 1: die 100 Default-Abschnitte des Haupttracks (je Akt 20)
@@ -179,8 +179,8 @@ def haupttext(a: Abschnitt, ansage: bool) -> str:
 
 def outro_text(a: Abschnitt) -> str:
     if not a.entscheidungen:
-        return "Ende von Band eins. Der warme Container, von unclesrouge. " \
-               "Ein gratis Fan-Artikel, inoffiziell."
+        return ("Ende von Band eins. Open or Burn, von unclesrouge. "
+               "Ein gratis Fan-Artikel, inoffiziell.")
     if len(a.entscheidungen) == 1 and a.entscheidungen[0][0] == "Weiter":
         return f"Weiter mit Abschnitt {zahlwort(a.entscheidungen[0][2])}."
     saetze = ["Entscheidung."]
@@ -196,7 +196,7 @@ def outro_text(a: Abschnitt) -> str:
 def akt_ansage(akt_nr: int) -> str:
     titel = AKTE[akt_nr - 1][1]
     if akt_nr == 1:
-        return ("Der warme Container. Band eins. Von unclesrouge. "
+        return ("Open or Burn. Band eins. Von unclesrouge. "
                 "Ein gratis Fan-Artikel, inoffiziell, eigener Text, eigene Figuren. "
                 f"Akt eins: {titel}.")
     return f"Akt {zahlwort(akt_nr)}: {titel}."
@@ -445,7 +445,7 @@ def assemble(abschnitte, engine, stimme, tempo):
         track = OUT / "spielbar" / f"akt{akt}" / f"abschnitt-{nr:03d}.mp3"
         zusammenfuegen([haupt, outro], track, pause_ms=600, metadaten={
             "title": f"Abschnitt {nr}", "artist": "unclesrouge",
-            "album": "Der warme Container", "track": str(nr)})
+            "album": "Open or Burn", "track": str(nr)})
         ziel_docs = AUDIO_DOCS / f"abschnitt-{nr:03d}.mp3"
         ziel_docs.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(track, ziel_docs)
@@ -477,7 +477,7 @@ def assemble(abschnitte, engine, stimme, tempo):
         ziel = OUT / "linear" / f"akt{akt_nr}-{titel.lower().replace(' ', '-')}.mp3"
         zusammenfuegen(dateien, ziel, pause_ms=700, bitrate="96k", metadaten={
             "title": f"Akt {akt_nr}: {titel}", "artist": "unclesrouge",
-            "album": "Der warme Container", "track": str(akt_nr)})
+            "album": "Open or Burn", "track": str(akt_nr)})
         linear_dateien.append((akt_nr, titel, ziel))
         print(f"  Linear Akt {akt_nr}: {len(nummern)} Abschnitte -> {ziel.name}")
 
@@ -496,7 +496,7 @@ def assemble(abschnitte, engine, stimme, tempo):
     if linear_dateien:
         meta = OUT / "linear" / "kapitel.txt"
         start = 0
-        meta_zeilen = [";FFMETADATA1", "title=Der warme Container",
+        meta_zeilen = [";FFMETADATA1", "title=Open or Burn",
                        "artist=unclesrouge"]
         for akt_nr, titel, datei in linear_dateien:
             dauer = int(dauer_sekunden(datei) * 1000)
@@ -509,7 +509,7 @@ def assemble(abschnitte, engine, stimme, tempo):
         liste.write_text("\n".join(
             f"file '{d.resolve()}'" for _a, _t, d in linear_dateien),
             encoding="utf-8")
-        m4b = OUT / "linear" / "der-warme-container.m4b"
+        m4b = OUT / "linear" / "open-or-burn.m4b"
         lauf([ffmpeg(), "-y", "-f", "concat", "-safe", "0", "-i", str(liste),
               "-i", str(meta), "-map_metadata", "1", "-c:a", "aac",
               "-b:a", "80k", str(m4b)])
