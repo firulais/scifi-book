@@ -61,3 +61,12 @@ Jede Mission bekommt fertige, spielbare Listen als Army-Code und Link, damit Les
 - Alle Bände, je Mission 300 und 150 Punkte, QR-Code im PDF.
 - Damit 3 Bände × 5 Missionen × 2 Teams × 2 Punktgrößen = 60 Listen.
 - Nächster Schritt: Besetzungslisten je Mission (Figur = Einheit/Rolle), Rinaldo baut in Infinity Army, Codes zurück, Muse verlinkt und baut QR ein.
+
+## Statisten in der Geschichte (Rinaldo 2026-12-28)
+- Listen-Verstärkung soll in der Geschichte wenigstens als Statisten vorkommen, damit Liste und Roman glaubwürdig zusammenpassen.
+- Nicht aufzählen, keine Namen, kein Profil: nur "sie" als Gruppe. Damit bleibt die Liste flexibel austauschbar, der Leser darf eigene Modelle/Einheiten einsetzen, ohne dass der Text widerspricht.
+- Beispiele: "Die anderen standen dort, ich kannte sie nicht persönlich." / "Sie wurden als Verstärkung hinzugezogen." / "Hinter ihr wartete der Rest des Teams, Gesichter, die sie erst morgen kennen würde."
+- Regel je Akt/Mission: mindestens ein solcher Satz an der Stelle, wo das Team auftritt, zweite Sicht ebenso. Keine Statisten-Tode mit Namen, keine Eigenschaften, die eine bestimmte Einheit festlegen.
+- Für Folgebände von Anfang an einplanen. Für Band 1-3 nachträglich nur auf Rinaldos Wort einfügen (Manuskript-Änderung, Bilder/Audio betroffen).
+- Später im Detail beschriebene Figuren müssen im Roman an der Stelle, wo sie in der Missionsliste vorkommen, schon da gewesen sein, auch wenn sie dort noch unbekannt sind und nicht namentlich erwähnt werden. Die Statisten-Gruppe deckt sie rückwirkend ab, ohne Namen zu verraten (Rinaldo 2026-12-28).
+- Ergänzung Rinaldo 2026-12-28: Figuren, die später im Detail beschrieben werden, waren schon an der Stelle da, wo sie in der Liste für die Mission vorkommen, auch wenn sie im Roman noch unbekannt sind und nicht namentlich erwähnt werden. Statisten-Sätze so formulieren, dass spätere Figuren rückwirkend unter "sie/die anderen" gewesen sein können, ohne Namen zu verraten. Anwesenheit zeigen, nicht Abwesenheit (nicht "zurückgelassen/nicht mitgenommen").

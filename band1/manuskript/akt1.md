@@ -170,7 +170,7 @@ Denis Adeyemi wartete unter einer Plane, das Deck unter dem Arm, müde wie ein a
 
 „Hier.“ Lina Park, neunzehn, neu, zu mutig, trat aus dem Schatten eines Stapels. Im Helm steckte, unsichtbar für alle außer ihr, das Foto ihrer Freundin June. „Container steht Reihe neun. Plombe intakt. ALEPH sagt leer. Sensor sagt siebenunddreißig Grad und —“ Sie schluckte. „Er pulsiert, Leutnant. Langsam. Wie ein Herz, das sich Mühe gibt, leise zu sein.“
 
-Mara sah die Reihe entlang. Der Container war nichts Besonderes: Rost, ein verblasstes Kliniklogo, eine Zollplombe, die glänzte wie ein neues Schloss an einer alten Tür. Genau das machte ihn verdächtig. In Porto Azul war nichts sauber ohne Grund.
+Mara sah die Reihe entlang. Der Container war nichts Besonderes: Rost, ein verblasstes Kliniklogo, eine Zollplombe, die glänzte wie ein neues Schloss an einer alten Tür. Genau das machte ihn verdächtig. In Porto Azul war nichts sauber ohne Grund. Die anderen waren auch da, irgendwo zwischen den Reihen, und Mara kannte sie kaum besser als die Namen auf einer Dienstliste.
 
 „Mission“, sagte Mara. „Observieren, öffnen oder besorgen, was uns Antworten gibt. Ibarra will eine Antwort, keine Leiche und keinen Skandal. Verstanden?“
 
@@ -294,7 +294,7 @@ Sie war jung, erste Mission, und alles an dieser Welt war zu laut, zu hell, zu n
 
 Sshae war alt genug, Verluste zu zählen. Sie führte, weil niemand sonst die Namen der Toten aussprach. Sie misstraute der EI und brauchte sie. Ihr Partner war tot, ihr Kind in einer anderen Zelle, Nachrichten selten wie Regen in einer Wüste, die Ithil nur aus Erzählungen kannte.
 
-„Wir beobachten nur“, sagte Sshae. „Der Container ist nicht unser Auftrag. Er ist unser Zeuge.“
+„Wir beobachten nur“, sagte Sshae. „Der Container ist nicht unser Auftrag. Er ist unser Zeuge.“ Der Rest war auch da, weit genug im Schatten, dass niemand sie mitzählte, und Sshae nannte keinen von ihnen beim Namen.
 
 „Und wenn das Kind darin stirbt?“
 

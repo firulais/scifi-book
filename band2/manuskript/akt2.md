@@ -6,7 +6,7 @@
 
 ## 57
 
-Am Morgen der Zeremonie war der Himmel über Shinju so klar, dass er wie eine Lüge wirkte. Kein Staub, kein Wind, nur dieses harte, weiße Licht, das jede Falte in einer Uniform zeigte und jeden Fehler in einem Gesicht. Vor der provisorischen Halle — ein Hangar, den man mit Stoffbahnen, Lack und gutem Willen in einen Festsaal verwandelt hatte — standen die Stühle in Reihen, die ein Lineal nicht gerader hätte ziehen können. Auf jedem Stuhl lag eine Karte. Auf jeder Karte ein Name. Mara Voss ging die Reihen ab und las sie, wie sie früher Verluste gelesen hatte: langsam, vollständig, ohne einen auszulassen.
+Am Morgen der Zeremonie war der Himmel über Shinju so klar, dass er wie eine Lüge wirkte. Kein Staub, kein Wind, nur dieses harte, weiße Licht, das jede Falte in einer Uniform zeigte und jeden Fehler in einem Gesicht. Vor der provisorischen Halle — ein Hangar, den man mit Stoffbahnen, Lack und gutem Willen in einen Festsaal verwandelt hatte — standen die Stühle in Reihen, die ein Lineal nicht gerader hätte ziehen können. Auf jedem Stuhl lag eine Karte. Auf jeder Karte ein Name. Mara Voss ging die Reihen ab und las sie, wie sie früher Verluste gelesen hatte: langsam, vollständig, ohne einen auszulassen. Sie waren schon vor ihr da gewesen und taten so, als gehörten sie zum Saal.
 
 **Bushido im Alltag** war auf Shinju kein Wort aus Büchern und keine Pose für Kameras. Es war der Senku-Soldat, der um vier Uhr morgens die Stiefel seines toten Kameraden putzte und sie neben die eigenen stellte, weil die Familie noch nicht geantwortet hatte. Es war Kommandantin Akari Tanabe, die eine falsche Kalligrafie verbrannte, statt sie zu verstecken. Es war die Köchin, die dem Siedlerkind, das gestern Steine geworfen hatte, heute dieselbe Portion gab wie allen anderen — nicht aus Güte, sondern weil eine Regel, die man nur für Freunde gilt, keine Regel ist. Ehre, verstand Mara allmählich, war hier kein Schmuck. Sie war eine Buchhaltung, die jeder führte und keiner zugab.
 
@@ -48,7 +48,7 @@ Denis nickte und schrieb die fünf Namen in sein Papierbuch, unter die Namen der
 
 ## 59
 
-Tanabe stand im Schatten der Stoffbahnen und übte ihre Rede, ohne die Lippen zu bewegen. Sie trug die Ausgehuniform der Shindenbutai, und der Sand hatte bereits den Saum gefunden. Als Mara näher kam, sah sie auf, als hätte sie den Schritt gezählt.
+Tanabe stand im Schatten der Stoffbahnen und übte ihre Rede, ohne die Lippen zu bewegen. Sie trug die Ausgehuniform der Shindenbutai, und der Sand hatte bereits den Saum gefunden. Als Mara näher kam, sah sie auf, als hätte sie den Schritt gezählt. Die anderen hielten Abstand, wie sie es von ihnen erwartete, ohne es je ausgesprochen zu haben.
 
 „Leutnantin Voss. Sie haben eine Frage, die Sie nicht vor meinen Leuten stellen wollen.“
 

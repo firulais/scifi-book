@@ -364,6 +364,9 @@ def schreiben(alle):
     (ROOT / "LISTEN-PRUEFUNG.md").write_text("\n".join(zeilen), encoding="utf-8")
 
 # ---------- HTML- und PDF-Bausteine für die Bau-Programme ----------
+LESER_ERKLAERUNG = (
+    "Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstärkung für den Tisch: Einheiten, die deine Armee auf 150 oder 300 Punkte bringen, aber keine Romanfiguren sind. Du darfst sie durch eigene Modelle ersetzen, die Geschichte bleibt dieselbe. Die 150er-Liste ist die kleine Fassung: Ihr Kern sind die Figuren aus dem Akt, der Rest füllt auch dort auf 150 Punkte auf. Wer nur die Geschichte spielen will, nimmt die 150er-Liste.")
+
 def listen_html(band, mission):
     """Aufklappbares Feld je Mission, aus bandX/LISTEN.json."""
     daten = json.loads((ROOT / f"band{band}/LISTEN.json").read_text(encoding="utf-8"))
@@ -374,7 +377,8 @@ def listen_html(band, mission):
     teile = ['<style>.army-code{word-break:break-all;font-size:.8em}'
              '.liste{margin:1rem 0}.liste img{background:#fff}</style>'
              '<p>Fan-Vorschläge, keine Pflicht: eigene Listen bleiben erlaubt. '
-             'Profile und Punkte stehen in der offiziellen Infinity Army.</p>']
+             'Profile und Punkte stehen in der offiziellen Infinity Army.</p>'
+             f'<p>{LESER_ERKLAERUNG}</p>']
     for l in listen:
         rollen = "; ".join(esc(r) for r in l["figuren_rollen"])
         teile.append(
@@ -404,7 +408,8 @@ def listen_pdf_flow(band, mission, B, farbe):
           Paragraph(B.inline("Fan-Vorschläge, keine Pflicht: eigene Listen bleiben "
                              "erlaubt. Profile und Punkte stehen in der offiziellen "
                              "Infinity Army. QR-Code scannen oder Code in der App "
-                             "über „Load Army Code“ laden."), B.body)]
+                             "über „Load Army Code“ laden."), B.body),
+          Paragraph(B.inline(LESER_ERKLAERUNG), B.body)]
     for l in listen:
         fl.append(B.heading(f"{l['name'].upper()} — {l['punkte']} PUNKTE, "
                             f"SWC {l['swc']:g}, {l['trooper']} TROOPER", farbe, 11, before=8))

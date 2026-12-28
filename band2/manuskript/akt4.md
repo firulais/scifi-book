@@ -48,7 +48,7 @@ Zum ersten Mal lächelte Tanabe, müde und ohne Freundlichkeit. „Dann teilen w
 
 „Ein Bündnis“, sagte Mara.
 
-„Eine Abmachung unter Leuten, die ihre Befehle kennen.“ Tanabe reichte ihr die Hand, nicht militärisch, menschlich. „In meiner Sprache ist das mehr.“
+„Eine Abmachung unter Leuten, die ihre Befehle kennen.“ Tanabe reichte ihr die Hand, nicht militärisch, menschlich. „In meiner Sprache ist das mehr.“ Der Rest wartete draußen, und sie wusste, dass keiner von ihnen ohne ihr Zeichen gehen würde.
 
 Mara nahm sie. Draußen knallte die Flagge im Wind, einmal, wie ein Schuss, der sich entschuldigte.
 
@@ -56,7 +56,7 @@ Mara nahm sie. Draußen knallte die Flagge im Wind, einmal, wie ein Schuss, der 
 
 ## 171
 
-Denis saß im Schatten eines Wasserwagens und rechnete. Nicht mit dem Deck. Mit Papier. Das tat er, wenn er Angst hatte, dass ein System seine Spuren fraß und ihn mit einer sauberen Lüge zurückließ.
+Denis saß im Schatten eines Wasserwagens und rechnete. Nicht mit dem Deck. Mit Papier. Das tat er, wenn er Angst hatte, dass ein System seine Spuren fraß und ihn mit einer sauberen Lüge zurückließ. Sie blieben in der Nähe, ohne sich einzumischen, und sie war ihnen dafür dankbar.
 
 „Die Route wurde dreimal verkauft“, sagte er, ohne aufzusehen. „Einmal an einen Nomad-Händler, der Treibstoff schuldet. Einmal an eine Yu-Jing-Tarnfirma. Und einmal —“ Er brach ab.
 

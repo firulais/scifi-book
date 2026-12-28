@@ -6,7 +6,7 @@
 
 ## 57
 
-Am Morgen nach der Audit-Ankündigung roch die *La Vuelta* nach Kaffee, heißem Metall und dem Öl, mit dem Elena Quintana die Pfannen einrieb, als wären sie Waffen, die man pflegen musste, damit sie einen nicht im Stich ließen. Mara Voss stand in der Tür der Messe und wurde nicht begrüßt. Das war ehrlicher als jede Begrüßung. Vierzehn Menschen hatten geschlafen oder so getan, als ob. Jetzt saßen sie an Tischen, die nicht zusammenpassten, mit Bechern, die nicht zusammenpassten, und sahen eine PanOceania-Offizierin an, der man eine Liste geschickt hatte, weil sie Namen las statt Punkte.
+Am Morgen nach der Audit-Ankündigung roch die *La Vuelta* nach Kaffee, heißem Metall und dem Öl, mit dem Elena Quintana die Pfannen einrieb, als wären sie Waffen, die man pflegen musste, damit sie einen nicht im Stich ließen. Mara Voss stand in der Tür der Messe und wurde nicht begrüßt. Das war ehrlicher als jede Begrüßung. Vierzehn Menschen hatten geschlafen oder so getan, als ob. Jetzt saßen sie an Tischen, die nicht zusammenpassten, mit Bechern, die nicht zusammenpassten, und sahen eine PanOceania-Offizierin an, der man eine Liste geschickt hatte, weil sie Namen las statt Punkte. Hinter ihr wartete der Rest und ließ sie den Raum zuerst betreten.
 
 Auf dem Tisch lag die Liste: vierzehn Zeilen, zwei Lieutenants, 6,5 SWC, 293 von 300 Punkten. Sieben Punkte fehlten. Eine fünfzehnte Person fehlte. Mario Quintana fehlte am meisten; sein Stuhl stand leer an Elenas Herd, die Jacke über der Lehne.
 
@@ -74,7 +74,7 @@ Mara las. Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz. Ra
 
 ## 60
 
-Die Kapelle der Bakunin-Leute war ein ehemaliger Lagerraum, den jemand mit schwarzem Stoff, weißer Farbe und einem roten Faden in einen Ort verwandelt hatte, an dem man leiser log. Es roch nach Wachs, kaltem Stein und dem Tee, den Tobias Rehn immer zu lange ziehen ließ.
+Die Kapelle der Bakunin-Leute war ein ehemaliger Lagerraum, den jemand mit schwarzem Stoff, weißer Farbe und einem roten Faden in einen Ort verwandelt hatte, an dem man leiser log. Es roch nach Wachs, kaltem Stein und dem Tee, den Tobias Rehn immer zu lange ziehen ließ. Die anderen waren ebenfalls da und warteten, ohne dass er sie eigens hatte rufen müssen.
 
 **Bakunin** war eines der drei großen Nomaden-Mutterschiffe und zugleich eine Idee, die sich weigerte, still zu sitzen: Künstler, Exzentriker, Moderatoren, Reverendinnen, Leute, die Freiheit nicht als Erlaubnis verstanden, sondern als Pflicht, unbequem zu sein. Wer von Bakunin kam, brachte keine Ordnung mit. Er brachte Fragen mit, und manchmal eine Waffe, um die Fragen zu verteidigen.
 

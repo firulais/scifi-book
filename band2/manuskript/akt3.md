@@ -140,7 +140,7 @@ Als Mara auflegte, wusste sie, dass Tanabe ihr Zeit gegeben hatte und zugleich e
 
 ## 118
 
-Denis Adeyemi saß im Schatten eines Transporters, Papierbuch auf den Knien, Comlog in der Hand, und sah aus wie ein Mann, der zwei Jahrhunderte gleichzeitig bewohnte, weil keines allein sicher war. Aisha und die Kinder waren Lichtjahre weg; sein Buch reiste mit, weil Papier nicht gehackt werden konnte und weil er darin schrieb, was er nicht zu sagen wagte.
+Denis Adeyemi saß im Schatten eines Transporters, Papierbuch auf den Knien, Comlog in der Hand, und sah aus wie ein Mann, der zwei Jahrhunderte gleichzeitig bewohnte, weil keines allein sicher war. Aisha und die Kinder waren Lichtjahre weg; sein Buch reiste mit, weil Papier nicht gehackt werden konnte und weil er darin schrieb, was er nicht zu sagen wagte. Der Rest blieb außer Hörweite, und das war ihr ganz recht.
 
 „Zeitstempel sind echt“, sagte er, ohne Begrüßung. „Oder gut gefälscht. Die Kurznachricht um 02:19 kam von einem Gerät, das sich als Wartungsdrohne ausgab. Seriennummer gehört zu einer Drohne, die vor drei Monaten abgeschrieben wurde. Jemand benutzt tote Geräte. Das ist entweder Yu Jing, Nomads oder jemand von uns, der weiß, wie man Spuren legt.“
 
@@ -224,7 +224,7 @@ Mara hielt die Schüssel fest. „Das steht in Reikos Akte nicht.“
 
 ## 122
 
-Daichi Mori übte mit seinem Senku-Trupp den Rückzug unter Feuer, eine Übung, die er ernst nahm, weil er im Uprising geblieben war, als sein Zugführer fiel, und weil Bleiben und Gehen für ihn keine Gegensätze waren, sondern zwei Arten, Leute am Leben zu halten. In der Pause saß er im Schatten, Comlog auf den Knien, und seine Kinder gärtnerten per Video mit ihm: ein Gemüsebeet hinter der Kaserne hier, ein Beet auf einem Balkon weit weg, dieselben Reihen, dieselbe Geduld.
+Daichi Mori übte mit seinem Senku-Trupp den Rückzug unter Feuer, eine Übung, die er ernst nahm, weil er im Uprising geblieben war, als sein Zugführer fiel, und weil Bleiben und Gehen für ihn keine Gegensätze waren, sondern zwei Arten, Leute am Leben zu halten. In der Pause saß er im Schatten, Comlog auf den Knien, und seine Kinder gärtnerten per Video mit ihm: ein Gemüsebeet hinter der Kaserne hier, ein Beet auf einem Balkon weit weg, dieselben Reihen, dieselbe Geduld. Die anderen warteten im Schatten, bis er wieder ganz bei ihnen war.
 
 „Papa, die Tomaten sind rot!“, rief ein Mädchen.
 

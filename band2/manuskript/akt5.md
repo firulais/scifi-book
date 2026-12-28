@@ -6,7 +6,7 @@
 
 ## 225
 
-Die Liste kam bei Sonnenaufgang, als der Sand noch kalt war und Shinju für einen Atemzug so aussah, als könne ein Mensch hier einfach leben. Kein Konvoi, keine Trommel, keine Fahne. Nur ein Kurier der Kestrel Colonial Force mit staubigen Stiefeln, ein versiegeltes Datenpaket und die Höflichkeit eines Mannes, der wusste, dass er eine Bombe in einem Umschlag trug.
+Die Liste kam bei Sonnenaufgang, als der Sand noch kalt war und Shinju für einen Atemzug so aussah, als könne ein Mensch hier einfach leben. Kein Konvoi, keine Trommel, keine Fahne. Nur ein Kurier der Kestrel Colonial Force mit staubigen Stiefeln, ein versiegeltes Datenpaket und die Höflichkeit eines Mannes, der wusste, dass er eine Bombe in einem Umschlag trug. Die anderen waren schon wach und taten, als wäre es ein Morgen wie jeder andere.
 
 Mara Voss las sie im Zelt, während Denis Adeyemi Tee machte, der nach Metall schmeckte, und Lina Park ihre Waffe reinigte, obwohl sie sauber war. „Anerkennungsprotokoll“, stand oben. Darunter, in zwei Spalten, die Namen, die PanOceania bereit war, bei der Zeremonie zu nennen: Kommandantin Akari Tanabe. Oberstin Vivian Cross. Ein Hatamoto-Gardist namens Kenjiro Sato, weil ein Kaiserhof ohne Wache auf einem Foto unvollständig wirkte. Ein Senku-Sergeant, Daichi Mori, als Vertreter der Front. Dr. Hana Fujiwara, weil Ärzte sich gut machten. Auf pan-ozeanischer Seite Offiziere, ein Scarecrow-Aufklärer, Noah Bennett, und Mara selbst — nicht als Unterzeichnerin, nur als „anwesende Beraterin“. Denis fehlte. Lina fehlte.
 
@@ -56,7 +56,7 @@ Tanabe ließ sie warten. Nicht lange — genau so lange, dass es eine Entscheidu
 
 „Bei uns heißt es: erst trinken, dann streiten. Sonst streitet man durstig und sagt Dinge, die man meint.“
 
-Sie setzten sich auf zwei Kisten, mit Blick auf den Zeremonienplatz, wo Kenjiro Sato reglos stand und alles sah. Tanabe trank. Mara wartete. Die Kommandantin der Shindenbutai war siebenundvierzig und hatte einen Krieg überlebt, der ihr Land einen Staat genannt und sie dafür befördert hatte; ihr Kollege, der damals den Rückzug befahl, lebte und grüßte sie nicht mehr. Mara kannte diese Art von Rechnung. Sie hatte ihre eigene.
+Sie setzten sich auf zwei Kisten, mit Blick auf den Zeremonienplatz, wo Kenjiro Sato reglos stand und alles sah. Tanabe trank. Mara wartete. Die Kommandantin der Shindenbutai war siebenundvierzig und hatte einen Krieg überlebt, der ihr Land einen Staat genannt und sie dafür befördert hatte; ihr Kollege, der damals den Rückzug befahl, lebte und grüßte sie nicht mehr. Mara kannte diese Art von Rechnung. Sie hatte ihre eigene. Sie standen bereit, ohne sich aufzudrängen, und sie nahm ihre Anwesenheit zur Kenntnis, ohne hinzusehen.
 
 „Yuna fehlt“, sagte Mara. „Rin fehlt. Shohei fehlt. Die Toten fehlen.“
 

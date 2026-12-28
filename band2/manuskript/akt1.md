@@ -164,7 +164,7 @@ Der Flug dauerte lange genug, dass Porto Azul zu einer Erinnerung wurde und Shin
 
 **Kestrel Colonial Force** hieß die PanOceania-Sektor-Armee, die hier das Sagen haben sollte: Kolonialtruppen, Aufklärer, Leute wie die Scarecrows, die unsichtbar sein konnten, und Offizierinnen wie Vivian Cross, die Krisen ohne Schlagzeilen beendeten. Kestrel war kein Name für eine Armee, dachte Mara, als die Rampe herunterfuhr und heiße Luft ihr ins Gesicht schlug. Kestrel war ein Falke. Falken sahen gut und griffen schnell. Niemand fragte den Falken, was er von der Wüste hielt.
 
-Oberstin Vivian Cross wartete am Rand des Landefelds, fünfzig, aufrecht, ohne Sonnenbrille, als wollte sie der Sonne zeigen, dass sie sich nicht blinzeln lassen würde. Neben ihr stand ein junger Aufklärer, Noah Bennett, der Mara ansah, als hätte er ihre Akte schon gelesen und ihre Nachrichten gleich mit.
+Oberstin Vivian Cross wartete am Rand des Landefelds, fünfzig, aufrecht, ohne Sonnenbrille, als wollte sie der Sonne zeigen, dass sie sich nicht blinzeln lassen würde. Neben ihr stand ein junger Aufklärer, Noah Bennett, der Mara ansah, als hätte er ihre Akte schon gelesen und ihre Nachrichten gleich mit. Die anderen standen dort; sie kannte keinen von ihnen persönlich.
 
 „Leutnantin Voss“, sagte Cross. „Willkommen auf Shinju. Sie sind hier, weil Sie mit schwierigen Leuten können. Beweisen Sie es, bevor jemand beweist, dass ich mich geirrt habe.“
 
@@ -264,7 +264,7 @@ Kommandantin Akari Tanabe, siebenundvierzig, stand vor einer Karte aus Papier un
 
 „Die Leutnantin Voss“, sagte Reiko Amamiya, Kempeitai, neununddreißig, und legte eine Akte auf den Tisch, dünn und deshalb gefährlich. „Sie schreibt Berichte, in denen Namen stehen. Auch unsere, wenn es dazu kommt. Das ist entweder Respekt oder eine Waffe. Ich werde es herausfinden.“
 
-„Sie werden sie beobachten, nicht jagen“, sagte Tanabe. „Morgen fahren wir gemeinsam. Wer den Konvoi verrät, verrät den Kaiser, Shinju und mich. In dieser Reihenfolge, falls jemand eine braucht.“
+„Sie werden sie beobachten, nicht jagen“, sagte Tanabe. „Morgen fahren wir gemeinsam. Wer den Konvoi verrät, verrät den Kaiser, Shinju und mich. In dieser Reihenfolge, falls jemand eine braucht.“ Der Rest wartete schweigend, bis sie weitersprach.
 
 Kenjiro Sato, Hatamoto-Gardist, stand an der Tür und schwieg, wie es sein Dienst war, und sah alles: Yunas Zittern, Rins Angst, Reikos Akte, Tanabes Hand, die einen Moment auf der Karte lag, genau auf der Engstelle, wo jemand ein Kreuz gemacht und wieder ausradiert hatte.
 

@@ -6,7 +6,7 @@
 
 ## 169
 
-Das Audit-Team war an Bord, und die *La Vuelta* tat, was Schiffe tun, wenn Fremde mit Stiefeln und Berechtigungen durch ihre Gänge gehen: Sie wurde leiser. Nicht still. Leiser. Lüftungen, die sonst schnurrten, klangen plötzlich wie Atem, den jemand anhielt. In der Messe roch es nach Elenas Suppe und nach Angstschweiß, und beides, dachte Mara Voss, gehörte zu einem Zuhause.
+Das Audit-Team war an Bord, und die *La Vuelta* tat, was Schiffe tun, wenn Fremde mit Stiefeln und Berechtigungen durch ihre Gänge gehen: Sie wurde leiser. Nicht still. Leiser. Lüftungen, die sonst schnurrten, klangen plötzlich wie Atem, den jemand anhielt. In der Messe roch es nach Elenas Suppe und nach Angstschweiß, und beides, dachte Mara Voss, gehörte zu einem Zuhause. Der Rest hielt sich in ihrer Nähe und wartete auf ein Zeichen von ihr.
 
 Anselm Vogt saß in der Nische vor der Kapelle, wo der Korridor sich verengte, bevor er zum Datenkern abbog. Er saß nicht wie ein Soldat in Stellung. Er saß wie ein Mann in einer Kirche, der zu früh gekommen war und zu spät gehen würde.
 
@@ -208,7 +208,7 @@ Rafael fluchte leise auf Spanisch, dann auf Russisch, dann in einer Sprache, die
 
 ## 178
 
-Lucia Ferrer trat vor die Juristin, ohne Waffe in der Hand und mit allem anderen in der Stimme.
+Lucia Ferrer trat vor die Juristin, ohne Waffe in der Hand und mit allem anderen in der Stimme. Sie waren da, hinter ihr, und warteten, bis sie fertig war.
 
 „Ich bin Lucia Ferrer, Alguacil, Lieutenant dieser Leute, Mutter einer Tochter, die gerade in der Werkstatt sitzt und so tut, als hätte sie keine Angst, weil ich ihr beigebracht habe, dass Angst kein Befehl ist. Sie wollen meine Kapelle versiegeln. In meiner Kapelle sind Kinder. Schreiben Sie das auf. Schreiben Sie auch auf, dass ich Sie nicht bedrohe. Ich informiere Sie. Das ist ein Unterschied, den Corregidor kennt und Tunguska vergessen hat.“
 

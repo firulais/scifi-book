@@ -14,7 +14,7 @@ Lina Park, neunzehn, Helm unter dem Arm, Foto von June innen eingeklebt, flüste
 
 Hauptmann Ibarra sprach nur über Funk, leise wie immer. „Vier Aufgaben, keine Reihenfolge von mir. Observieren, wer am Hafen spielt. Besorgen, was es beweist. Schützen, wen sie als Wegwerfware benutzen. Zerstören, was sie gebaut haben. Wählt, was ihr tragen könnt. Der Rest läuft trotzdem weiter.“
 
-Auf dem Zollhof stand Rui Almeida, Zollbeamter, Vater seit vier Monaten, und starrte auf sein Handy, als hätte es ihn gebissen. Mara kannte den Blick: Geldnot, die eine Nachricht bekommen hatte. In einem Wartungsschacht über ihnen, unsichtbar, hielt Sshae den Atem an und zählte die Namen der Toten, die sie kannte, damit sie die Lebenden nicht vergaß. Vorn neben ihr sah auf den toten Briefkasten am Kai, in dem seit drei Nächten nichts lag.
+Auf dem Zollhof stand Rui Almeida, Zollbeamter, Vater seit vier Monaten, und starrte auf sein Handy, als hätte es ihn gebissen. Mara kannte den Blick: Geldnot, die eine Nachricht bekommen hatte. In einem Wartungsschacht über ihnen, unsichtbar, hielt Sshae den Atem an und zählte die Namen der Toten, die sie kannte, damit sie die Lebenden nicht vergaß. Vorn neben ihr sah auf den toten Briefkasten am Kai, in dem seit drei Nächten nichts lag. Der Rest war auch auf dem Zollhof, abseits und unauffällig, und Mara hoffte, dass sie ihn heute nicht brauchen würde.
 
 *Zustand: Alarmstufe niedrig, Zeit bis Schichtwechsel knapp, Information: Kran sieben manipuliert.*
 
@@ -114,7 +114,7 @@ Ithil, jung, neugierig, zu schnell im Urteil, flüsterte: „Der Zollbeamte wein
 
 „Weil Wegwerfen billiger ist als Bewahren“, sagte der Samenwächter aus dem Schatten. Er trug, was übrig bleiben sollte, und sprach Sätze wie Samen. „Merk dir das, Kleine. Auch wir müssen es uns merken.“
 
-Vorn sang leise ein menschliches Kinderlied, falsch, wie immer. Niemand korrigierte ihn.
+Vorn sang leise ein menschliches Kinderlied, falsch, wie immer. Niemand korrigierte ihn. Die anderen waren auch da, im Schatten, ohne die Fragen, die Ithil nicht zurückhalten konnte.
 
 *Zustand: Shasvastii-Information +1, Vorns Belastung steigt, kein Eingriff — der Hafen gehört noch den Menschen und ihren Fehlern.*
 

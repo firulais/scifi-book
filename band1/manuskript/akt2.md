@@ -14,7 +14,7 @@ Hauptmann Ibarra trat neben sie, zu leise für einen Mann seiner Größe. „Off
 
 „Inoffiziell brauche ich das Ledger der Klinik ohne Namen. Wer für wen zahlt. Behandlungsdaten, Silk-Käufe, alles. Bevor es jemand anderes holt.“ Er sah Yara nicht an. Das war seine Art, Menschen zu schützen: Er blickte an ihnen vorbei, damit sie nicht merkten, dass er sie längst in seine Liste aufgenommen hatte. „Sie haben bis morgen Nacht, Leutnantin. Keine Spur zu uns.“
 
-Mara dachte an Tee, den sie mit siebzehn für Trauergäste gekocht hatte, und an ihren Vater, dessen Dienstmarke schwer in ihrer Tasche lag. Schön war Porto Azul im Morgengrau, die Kräne wie schlafende Tiere über dem Hafen. Aber jede Schönheit hier hatte einen Preis, und jemand führte Buch darüber. Genau dieses Buch sollte sie stehlen.
+Mara dachte an Tee, den sie mit siebzehn für Trauergäste gekocht hatte, und an ihren Vater, dessen Dienstmarke schwer in ihrer Tasche lag. Schön war Porto Azul im Morgengrau, die Kräne wie schlafende Tiere über dem Hafen. Aber jede Schönheit hier hatte einen Preis, und jemand führte Buch darüber. Genau dieses Buch sollte sie stehlen. Sie waren als Verstärkung hinzugezogen worden und schon da, doch Mara ließ sie vorerst dort, wo sie in keinem Bericht auftauchen mussten.
 
 „Wer führt die Klinik?“, fragte sie.
 
@@ -112,7 +112,7 @@ Der Samenwächter trug, was übrig bleiben sollte, in einer Hülle an seiner Bru
 
 Ithil sah hinunter auf Mara. „Und wenn sie ihn zuerst findet?“
 
-„Dann lernen wir, wer sie ist.“
+„Dann lernen wir, wer sie ist.“ Die anderen waren ebenfalls da, unten in der Stadt, und Sshae hatte ihnen nicht mehr gesagt, als sie zum Warten brauchten.
 
 **[Weiter → 63]**
 

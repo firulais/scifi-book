@@ -22,7 +22,7 @@ Sshae las den Befehl noch einmal. Zeugen sind gleichgültig. Nicht: Zeugen sind 
 
 Sshae sah sie an. Die Jüngste der Zelle, neugierig auf alles, was atmete, noch nicht gelehrt, wegzusehen. „Dann sehen wir sie“, sagte Sshae. Es war keine Antwort. Es war Zeit, die sie sich kaufte, und alle drei wussten es.
 
-Der Regen wurde stärker. Irgendwo unter ihnen, in der Stadt, verkaufte jemand Daten über Kranke an jeden, der zahlte. Aber das wusste Sshae noch nicht. Sie wusste nur den Befehl, und dass er sich anfühlte wie ein Samen, der nicht keimen durfte.
+Der Regen wurde stärker. Irgendwo unter ihnen, in der Stadt, verkaufte jemand Daten über Kranke an jeden, der zahlte. Aber das wusste Sshae noch nicht. Sie wusste nur den Befehl, und dass er sich anfühlte wie ein Samen, der nicht keimen durfte. Der Rest war auch da, schweigend bei ihnen; was die EI gleichgültig nannte, wollte Sshae nicht noch mehr Leben kosten lassen.
 
 **[1]** Sshae bleibt zurück und spricht die Namen der Toten, bevor sie gehorcht. Zustand: *Gedenken / Befehl*. → 170
 
@@ -180,7 +180,7 @@ Denis, der mit einem Handtuch über der Schulter hereinkam, lachte kurz. „Mei-
 
 Mara spürte den Einwand in sich aufsteigen — Lina, neunzehn, nach ihrem ersten Toten, mit dem Foto von June im Helm — und schluckte ihn herunter, weil Ibarra ihn schon gesehen hatte und trotzdem entschieden hatte. Oder weil sie selbst nicht wusste, ob Schonung oder Vertrauen das Richtige war. Führung war manchmal nur die Wahl, welchen Fehler man verantworten wollte.
 
-„Ausrüstung um sechs“, sagte sie. „Training vorher. Wer zu spät kommt, trägt das Wasser.“
+„Ausrüstung um sechs“, sagte sie. „Training vorher. Wer zu spät kommt, trägt das Wasser.“ Die anderen waren schon da, irgendwo am Rand, und Mara kannte sie nur so gut, wie man Menschen kennt, denen man im Dunkeln vertrauen muss.
 
 **[1]** Lina trainiert, als könnte sie den Toten wegtrainieren. Zustand: *Belastung / Beweis*. → 176
 

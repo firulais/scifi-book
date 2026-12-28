@@ -38,7 +38,7 @@ Stille. Dann schob Elena Mara eine Schale hin. „Gut. Jetzt iss. Danach entsche
 
 ## 114
 
-Die Werkstatt roch nach heißem Metall, Orangenschalen und dem Öl, das Carmen Ruiz auf ihre Knieprothese schmierte, als wäre Pflege eine Form von Trotz. Lucia stand vor einer holografischen Skizze des Audit-Depots, Ärmel hochgekrempelt, eine Narbe am Unterarm, die sie niemandem erklärte. Bruno lehnte an der Tür. Nadia hielt einen Schraubenschlüssel wie ein Mikrofon.
+Die Werkstatt roch nach heißem Metall, Orangenschalen und dem Öl, das Carmen Ruiz auf ihre Knieprothese schmierte, als wäre Pflege eine Form von Trotz. Lucia stand vor einer holografischen Skizze des Audit-Depots, Ärmel hochgekrempelt, eine Narbe am Unterarm, die sie niemandem erklärte. Die anderen standen um sie herum und hörten zu, als gehörten sie schon immer dazu. Bruno lehnte an der Tür. Nadia hielt einen Schraubenschlüssel wie ein Mikrofon.
 
 „Korridor B“, sagte Lucia. „Carmen vorne, weil eine Mobile Brigada in einer Tür mehr sagt als drei Reden. Ilya auf der Wartungsbrücke. Nulo öffnet, Vera löscht unsere Schatten, ich rede mit dem Depot, falls es eine Stimme hat. Zugriff in vierzig Minuten, raus in zehn. Niemand stirbt für Papier.“
 
@@ -142,7 +142,7 @@ Vera legte ihre Hand kurz auf sein Knie. Nur kurz. Es reichte, um zu sehen, wie 
 
 Bis Mittag war die *La Vuelta* kein Schiff mehr, sondern eine Liste mit Wänden. Gruppe eins sammelte sich in der Werkstatt um Lucia: Bruno, Nadia, Carmen, Ilya, Rafael, Vera, Miriam als Ärztin, die sich weigerte, einer Gruppe zu gehören, und deshalb von beiden beansprucht wurde. Gruppe zwei stand in der Kapelle um Tobias: Pablo, Inés, Anselm, Céleste, Miriam wieder, weil Menschen sich nicht an Tabellen hielten. Gruppe drei war Ruth Kaminski allein auf der Wartungsbrücke, mit ihrem MULTI Sniper, einer Thermoskanne und der Geduld einer Witwe, die gelernt hatte, dass Alleinsein nicht dasselbe war wie Verlassenwerden.
 
-Mara ging von Tür zu Tür und hörte denselben Satz in zwei Tonarten: *Wir tun das für die Familien.* Lucia meinte: Zugriff, Akten löschen, Schulden weg. Tobias meinte: Abbruch, Kinder raus, niemand stirbt für Akten. Beide hatten recht. Das war das Schlimmste. Ein Feind wäre einfacher gewesen; ein Feind hätte eine Uniform gehabt und man hätte ihn nicht zum Frühstück einladen müssen.
+Mara ging von Tür zu Tür und hörte denselben Satz in zwei Tonarten: *Wir tun das für die Familien.* Die anderen blieben in ihrer Nähe, ohne dass sie ihnen hätte sagen müssen, warum. Lucia meinte: Zugriff, Akten löschen, Schulden weg. Tobias meinte: Abbruch, Kinder raus, niemand stirbt für Akten. Beide hatten recht. Das war das Schlimmste. Ein Feind wäre einfacher gewesen; ein Feind hätte eine Uniform gehabt und man hätte ihn nicht zum Frühstück einladen müssen.
 
 Solana Reyes, Kapitänin, stand auf der Brücke und sagte über Bordfunk nur einen Satz: „Wer auf meinem Schiff schießt, putzt danach. Wer mein Schiff sprengt, schwimmt.“ Dann schaltete sie ab. Kapitäninnen mussten nicht mehr sagen. Das Schiff selbst war ihre Stimme: Rohre, Kinderlachen aus Sektion D, Elenas Küche, Marios leerer Stuhl.
 

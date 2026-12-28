@@ -56,6 +56,8 @@ Jede Mission: zwei Teams plus Auto-Player mit eigenem Ziel, Information und Prei
 
 Eigene Listen nehmen; Rollen sind Vorschläge, keine Profile. Beide Teams sind in jeder Mission spielbar.
 
+Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstärkung für den Tisch: Einheiten, die deine Armee auf 150 oder 300 Punkte bringen, aber keine Romanfiguren sind. Du darfst sie durch eigene Modelle ersetzen, die Geschichte bleibt dieselbe. Die 150er-Liste ist die kleine Fassung: Ihr Kern sind die Figuren aus dem Akt, der Rest füllt auch dort auf 150 Punkte auf. Wer nur die Geschichte spielen will, nimmt die 150er-Liste.
+
 **PanOceania / Kestrel:** Mara Voss (Anführerin), Denis Adeyemi (Hacker, Papierbuch), Lina Park (Fusilierin), Oberstin Vivian Cross (Vorgesetzte vor Ort), Noah Bennett (Scarecrow-Aufklärer). Ibarra bleibt ferne Unterschrift; Tomas, June, Aisha sind Briefe und Rechnungen, nie Zielscheiben.
 
 **Shindenbutai:** Kommandantin Akari Tanabe, Senku-Sergeant Daichi Mori, Raiden-Veteranin Yuna Kisaragi, Jizamurai-Reservist Shohei Iwata, Nokizaru-Aufklärerin Rin Hoshino, Hatamoto-Gardist Kenjiro Sato, Kempeitai-Beobachterin Reiko Amamiya, Tokusetsu-Ärztin Dr. Hana Fujiwara. Keine Zielscheibe mit Flagge: Familien, Felder, Tote, ein Kaiser, an den manche glauben und an dessen Sprecher andere zweifeln.

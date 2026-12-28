@@ -16,7 +16,7 @@ Auf der anderen Seite der Anlage, das wusste Mara noch nicht, aber sie ahnte es 
 
 Zwei Nachrichten kamen fast gleichzeitig. Dr. Haddad: *Die Charge ist um Mitternacht fertig. Danach lösche ich nichts mehr, ich kann nicht.* Claire Vasseur, O-12, diplomatische Tarnung, eigene Agenda: *Ich kann euch ein Fenster öffnen. Aber Fenster haben zwei Seiten, Leutnantin.*
 
-Mara trank kalten Tee aus der Thermosflasche und dachte an Tomas' Hände, die früher Boote gebaut hatten. Dann gab sie den ersten Befehl dieser Nacht. Wie ihr hineinkommt, entscheidet, was ihr drinnen noch retten könnt.
+Mara trank kalten Tee aus der Thermosflasche und dachte an Tomas' Hände, die früher Boote gebaut hatten. Dann gab sie den ersten Befehl dieser Nacht. Wie ihr hineinkommt, entscheidet, was ihr drinnen noch retten könnt. Sie waren da, außer Sicht, als Verstärkung für einen Plan, der schon jetzt zu viele Namen kannte, und Mara ließ sie dort.
 
 **[1]** Denis hackt das Tor und die Kameras — leise, aber jede Spur bleibt in einem System, das ALEPH vielleicht liest. [Zustand: Information +1, Schuld möglich] → 226
 
@@ -74,7 +74,7 @@ Sshae stand im Regen, als gehörte ihr das Wetter. Alt genug, Verluste zu zähle
 
 Das war keine Drohung. Das war eine Feststellung, und sie traf genauer. Mara dachte an Selin, die gegangen war, weil Mara nie da war, und an eine Frau im Regen, deren Kind in einer anderen Zelle lebte und deren Nachrichten selten kamen. Zwei Mütter von Abwesenheit, dachte sie, und schämte sich für den Gedanken und behielt ihn trotzdem.
 
-„Kein Feuer, bis wir drinnen sind“, sagte Sshae. „Danach entscheidet, was ihr tut.“
+„Kein Feuer, bis wir drinnen sind“, sagte Sshae. „Danach entscheidet, was ihr tut.“ Der Rest war auch da, im Regen, an einem Ort, den Mara nicht kannte und nicht kennen musste, und Sshae nannte keinen von ihnen.
 
 **[Weiter → 231]**
 

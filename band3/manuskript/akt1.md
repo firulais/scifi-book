@@ -282,7 +282,7 @@ Noa hielt einen Klotz hoch. „Mara! Schiff!“
 
 ## 12
 
-„PanO an Bord.“ Lucia Ferrer sagte es in der Messe der *La Vuelta*, laut genug, dass die Töpfe es hörten. „Mario ist weg, und wir holen uns eine PanO-Offizierin ins Haus, damit sie unsere Namen liest. Was kommt als Nächstes? Ein Formular fürs Atmen?“
+„PanO an Bord.“ Lucia Ferrer sagte es in der Messe der *La Vuelta*, laut genug, dass die Töpfe es hörten. „Mario ist weg, und wir holen uns eine PanO-Offizierin ins Haus, damit sie unsere Namen liest. Was kommt als Nächstes? Ein Formular fürs Atmen?“ Sie standen hinter ihr und sagten nichts, was auf diesem Schiff schon eine Entscheidung war.
 
 „Elena hat sie gerufen“, sagte Tobias Rehn, ruhig, die Hände um eine Tasse, die längst leer war. „Nicht du. Nicht ich. Elena. Das sollte uns zu denken geben.“
 
@@ -302,7 +302,7 @@ Lucia nahm den Löffel. Tobias auch. Der Streit war nicht vorbei. Er war nur ver
 
 ## 13
 
-Die *La Vuelta* roch nach Öl, Kaffee, Gewürzen und Menschen, die auf engem Raum lebten und sich trotzdem nicht aufgegeben hatten. Mara roch es, sobald die Schleuse sich öffnete: Werkstatt, Küche, Wäsche, ein Kind, das irgendwo weinte und sofort getröstet wurde, Musik aus einer Kabine, ein Gebet aus einer anderen.
+Die *La Vuelta* roch nach Öl, Kaffee, Gewürzen und Menschen, die auf engem Raum lebten und sich trotzdem nicht aufgegeben hatten. Mara roch es, sobald die Schleuse sich öffnete: Werkstatt, Küche, Wäsche, ein Kind, das irgendwo weinte und sofort getröstet wurde, Musik aus einer Kabine, ein Gebet aus einer anderen. Die anderen kamen hinter ihr durch die Schleuse, Gesichter, die sie noch nicht persönlich kannte.
 
 Solana Reyes wartete an der Schleuse, flankiert von einer Frau mit grauen Strähnen und einem Blick, der Mara von den Stiefeln bis zum Scheitel maß und offenbar beschloss, dass sie noch nicht verloren war: Elena Quintana.
 

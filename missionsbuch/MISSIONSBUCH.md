@@ -71,6 +71,8 @@ Intrigen sind menschlich: Geldnot, Schulden, Familie, Krankheit, Liebe, Ehrgeiz,
 
 Nehmt eure eigenen Listen. Die folgenden Rollen sind Vorschläge, keine Profile.
 
+Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstärkung für den Tisch: Einheiten, die deine Armee auf 150 oder 300 Punkte bringen, aber keine Romanfiguren sind. Du darfst sie durch eigene Modelle ersetzen, die Geschichte bleibt dieselbe. Die 150er-Liste ist die kleine Fassung: Ihr Kern sind die Figuren aus dem Akt, der Rest füllt auch dort auf 150 Punkte auf. Wer nur die Geschichte spielen will, nimmt die 150er-Liste.
+
 **PanOceania — Maras Team.** Mara Voss als Anführerin, Denis Adeyemi als Hacker-Spezialist, Lina Park als Fusilierin, dazu eure Figuren als Verstärkung. Hauptmann Ibarra bleibt meist Stimme über Funk; wenn er auf dem Tisch steht, ist etwas schiefgegangen. Tomas ist Zivilist, nie Zielscheibe.
 
 **Shasvastii — Sshaes Zelle.** Sshae als Anführerin, Vorn als getarnter Beobachter, Ithil als junge Spezialistin, der Samenwächter als Träger dessen, was übrig bleiben soll. Sie sind keine Monster. Sie haben Namen, Tote und einen Befehl, der sich falsch anfühlt.
