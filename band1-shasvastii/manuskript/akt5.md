@@ -64,6 +64,8 @@ Ithil sah auf ihre Hände. Menschen verkauften ihre eigenen Samen, dachte sie, u
 
 Als Petra kurz wegsah, glitt Ithil in den Gang, den Sshae ihr beschrieben hatte, und ließ die Tür einen Spalt offen. Für die anderen. Für den Regen.
 
+Ithil hörte von Shinju und Sandtrap wie von fernem Wetter: neue Sektor-Armeen, neue Uniformen, dieselbe Angst. Sshae sagte nichts dazu. Was tötete und was rettete, entschied sich nicht an Großereignissen. Es entschied sich hier, an einem Samen, an einer Hand, die zögerte.
+
 **[Weiter → 231]**
 
 ## 228

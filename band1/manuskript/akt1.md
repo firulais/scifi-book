@@ -1,4 +1,4 @@
-# Band 1: Der warme Container — Akt 1
+# Akt 1: Der warme Container
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -85,6 +85,8 @@ Sie fuhr ihn nach Hause, in die kleine Wohnung über der geschlossenen Werkstatt
 Mara setzte sich zu ihm, bis er auf dem Sofa einschlief. Erst dann las sie Ibarras Nachricht: Container am Hafen. Zollplombe. Warm. Darunter nur ein Satz: *Wenn du das nächste Mal wegdrückst, such dir einen anderen Bruder. Deiner braucht dich.*
 
 Sie hasste Ibarra dafür, dass er recht hatte. Sie hasste sich dafür, dass sie es wusste. Aber Tomas schlief ruhig, die Hand offen, und sie hatte eine Stunde Menschsein gestohlen, die ihr niemand zurückgeben würde. Jetzt musste sie dafür zahlen: mit Verspätung.
+
+Mara erinnerte sich an die Ausbildung, in der Paradiso kein Ort gewesen war, sondern ein Wort auf Folien: Front, Verlustlisten, Sepsoris-Angst in jeder Akte. Niemand in ihrem Kurs war dort gewesen. Alle hatten so getan, als wüssten sie, wie es sich anfühlte. Jetzt stand sie im Regen von Porto Azul und wusste nur: Wer einen Cube hatte, starb anders als die Menschen ohne.
 
 **[Weiter → 7]**
 

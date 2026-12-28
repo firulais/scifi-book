@@ -78,6 +78,8 @@ Ithil wurde still, und ihre Wangen färbten sich dunkler. „Wenn ich zurückkom
 
 „Dann komm zurück“, sagte Othae. „Das ist auch Lehre. Die einzige, die ich dir befehle.“
 
+Der Uprising der Japaner war für Othae nur ein Riss im menschlichen Lager gewesen, nützlich, nicht betrauert. Menschen spalteten sich um Namen und Flaggen. Samen spalteten sich, um zu wachsen. Othae hielt den Unterschied für den ganzen Krieg.
+
 **[Weiter → 175]**
 
 ## 172

@@ -1,4 +1,4 @@
-# Akt 3 — Wegwerfvolk
+# Akt 3: Wegwerfvolk
 
 *Deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffiziell, eigener Text, eigene Figuren. Keine offiziellen Logos, Artworks oder Regeltexte.*
 
@@ -49,6 +49,8 @@ Sshae hörte durch die Wand, was Wände in menschlichen Gebäuden nie verhindern
 Unten faltete die große Frau das Papier, als wäre es ein Beweis und eine Wunde zugleich. Rui sah ihr nach wie ein Mann, der nicht wusste, ob er gerettet oder nur anders weggeworfen wurde. Ithil kannte den Blick. Sie hatte ihn in Spiegeln gesehen, die keine waren: in stillen Wasserflächen, in Othaes Augen, einmal in Sshaes Gesicht, als ein Befehl kam und Sshae ihn zu lange las.
 
 *Zustand: Information +1 (geändertes Zeitfenster, Wallet, Drohung gegen die Familie), EI-Druck steigt, Ithil lernt das Wort „ersetzbar“.*
+
+Als die Menschen auf Flamia Island nebeneinander gegen das EI und gegeneinander um Boden gekämpft hatten, war Sshae noch jung gewesen und hatte gelernt, was Wegwerfvolk bedeutete. Jede Seite hatte ihre eigenen. Der Unterschied war nur, wer die Liste schrieb.
 
 **[Weiter → 119]**
 
