@@ -84,7 +84,7 @@ Ithil wurde still, und ihre Wangen färbten sich dunkler. „Wenn ich zurückkom
 
 Aber sie wusste: Ithil hatte die Frage nicht vergessen. Sie trug sie jetzt mit sich wie einen zweiten Behälter. Und am Dschungelrand, wo Menschen einen toten Briefkasten fütterten, würde die Frage eine Antwort verlangen — von Ithil selbst, nicht von der Lehre.
 
-Lina erinnerte sich an die Nachrichten vom Uprising, an japanische Uniformen, die plötzlich eine Aussage waren, und an ihren Vater, der am Tisch geschwiegen hatte. Sie war zu jung gewesen, um Partei zu ergreifen, und alt genug, um das Schweigen zu behalten. Samen, dachte sie, waren auch so: Man sah ihnen nicht an, wem sie gehörten.
+Kilometerweit entfernt, in einer Unterkunft, die nach nassen Stiefeln roch, erinnerte sich Lina an die Nachrichten vom Uprising, an japanische Uniformen, die plötzlich eine Aussage waren, und an ihren Vater, der am Tisch geschwiegen hatte. Sie war zu jung gewesen, um Partei zu ergreifen, und alt genug, um das Schweigen zu behalten.
 
 **[Weiter → 175]**
 
@@ -166,7 +166,7 @@ Es war ein kleiner Trotz. Aber er war ihrer.
 
 Um fünf Uhr morgens meditierte Mara Voss zehn Minuten. Mehr schaffte sie nicht, und sie hatte aufgehört, sich dafür zu entschuldigen.
 
-Sie saß auf dem Boden der Unterkunft, die Dienstmarke ihres Vaters in der Hand, eine Tasse Tee, die kalt wurde, und versuchte, an nichts zu denken. Es gelang ihr nie. Sie dachte an Tomas, an die Rechnung für seine Medikamente, an Linas Gesicht nach ihrem ersten Toten, an Ibarras Schweigen bei der Lagebesprechung. Meditation, hatte Selin einmal gesagt, ist nicht leer werden. Es ist nur: sitzen bleiben, während es voll ist.
+Sie saß auf dem Boden der Unterkunft, die Dienstmarke ihres Vaters in der Hand, eine Tasse Tee, die kalt wurde, und versuchte, an nichts zu denken. Es gelang ihr nie. Sie dachte an Tomas und die unbezahlten Medikamente, an Linas Gesicht nach ihrem ersten Toten, an Ibarras Schweigen bei der Lagebesprechung. Meditation, hatte Selin einmal gesagt, ist nicht leer werden. Es ist nur: sitzen bleiben, während es voll ist.
 
 Um fünf Uhr zehn stand sie auf, trank den kalten Tee in einem Zug und ging zum Training.
 
@@ -758,7 +758,7 @@ Denis las es zweimal. Lina stand in der Tür, noch im Schlamm, und sah zu Mara, 
 
 „Er hat für uns gearbeitet“, sagte Ibarra schließlich. „Vor Jahren. Er hat Wege gezeigt, Namen gebracht, Leute herausgeholt, die sonst —“ Er brach ab. „Dann musste er verschwinden. Auf dem Papier. Ich habe unterschrieben, dass es ihn nie gegeben hat. Für die Einheit. Für den Bericht. Er hat eine Familie gehabt. Ich weiß nicht einmal, ob er lebt.“
 
-„Und die Shasvastii?“, fragte Mara. „Warum löscht die EI einen menschlichen Kontakt?“
+Mara sah auf die Zeichen vor dem Namen. „IL-SAREN“, sagte sie. „Das ist keine Abkürzung von uns. Wer löscht einen menschlichen Kontakt — und warum steht er so in einem Buch, das sonst nur Patienten kennt?“
 
 „Vielleicht war er nicht nur unser Kontakt.“ Ibarra rieb sich die Augen. Er schlief zu wenig, und heute sah man jedes Jahr davon. „Vielleicht hat er beiden Seiten Wege gezeigt. Vielleicht hat er jemandem das Leben gerettet, der nicht menschlich war, und jemand anderes hat es nie verziehen. Oder er hat einen Namen getragen, der nicht seiner war. IL-SAREN. Das klingt nicht wie ein Mensch. Das klingt wie eine Markierung.“
 
@@ -890,7 +890,7 @@ Lina trank den Tee. Er war heiß und gut. Sie dachte an ihre Mutter, die halb gl
 
 Am nächsten Morgen verkaufte Mei-Lin Zhao das Wetter an beide Seiten und behielt, wie immer, den Regen.
 
-Mara fand sie im Laden, zwischen Tee und Öl, und das ALEPH-Audit fand Denis auf seinem Terminal, höflich wie ein Butler, unerbittlich wie ein Schloss. Zwei Auto-Player, dachte Mara, obwohl sie das Wort nicht benutzte. Zwei Kräfte, die nicht zu ihrem Team gehörten und nicht zum anderen, und die trotzdem jeden Zug veränderten.
+Mara fand sie im Laden, zwischen Tee und Öl, und das ALEPH-Audit fand Denis auf seinem Terminal, höflich wie ein Butler, unerbittlich wie ein Schloss. Zwei Kräfte, dachte Mara, die zu keinem Team gehörten und trotzdem jeden Zug veränderten: eine Händlerin mit Ehre und eine Intelligenz mit Akten.
 
 „Der Kurier“, sagte Mei-Lin, ohne aufzusehen. „Sie wollen wissen, wer ihn geschickt hat. Das kostet mehr als Zeit, Leutnantin. Das kostet Erinnerung. Sie erinnern sich, dass ich Ihnen gesagt habe, der Name sei alt. Jetzt sage ich Ihnen: Der Mann, der ihn bewegt, hat Schulden bei Leuten ohne Mahnungen. Er bewegt ihn, weil er muss, nicht weil er will. Wie fast alle in dieser Stadt.“
 
@@ -1172,7 +1172,7 @@ In der Nacht vor der Raffination lag die Entscheidung auf dem Tisch wie eine Kar
 
 Was tun mit der Kopie? Was tun mit dem Namen? Ibarra wollte ihn wieder existieren lassen, auch wenn es ihn kostete. Denis hatte ihn auf Papier und im System gemeldet. Mara wollte den Käufer sehen, bevor sie handelte. Lina wollte nicht beweisen, sondern aufpassen. Im Dschungel wollte Sshae beobachten statt löschen, Ithil urteilen statt gehorchen, der Samenwächter tragen statt verrotten lassen, Vorn eine Spur lesen, ohne zu jagen.
 
-Mei-Lin wartete in ihrem Laden, Tee und Öl, und hielt Wort, wenn sie bezahlt wurde. Das ALEPH-Audit wartete im System, höflich, unerbittlich, und löschte nicht. Zwei Auto-Player, zwei Kräfte ohne Team, die jeden Zug veränderten, indem sie sich erinnerten und fragten.
+Mei-Lin wartete in ihrem Laden, Tee und Öl, und hielt Wort, wenn sie bezahlt wurde. Das ALEPH-Audit wartete im System, höflich, unerbittlich, und löschte nicht. Zwei Kräfte ohne Team, die jeden Zug veränderten, indem sie sich erinnerten und fragten.
 
 „Morgen Nacht“, sagte Ibarra. „Anlage. Observieren und besorgen: Wer kauft den Namen, wer verkauft die Daten, wo ist Elias Saren, wenn er lebt. Keine Zerstörung ohne Befehl. Kein Schuss zuerst.“
 

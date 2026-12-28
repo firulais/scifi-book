@@ -8,13 +8,13 @@
 
 Die Anlage lag hinter dem Hafen, wo die Stadt aufhörte, so zu tun, als wäre sie sauber. Sshae stand auf der Seite, auf der es kein Tor gab, nur eine Mauer, einen Abfluss und Regen, der nach heißem Öl und süßem Tee roch. In drei Fenstern brannte Licht. In einem bewegte sich ein Schatten zu langsam für einen Menschen, der nichts zu verbergen hatte. Sie kannte diese Langsamkeit. Sie hatte sie selbst gelehrt.
 
-Der Befehl war zweimal gekommen und zweimal anders. Ssael, der Zellensprecher, hatte über den toten Briefkasten geschrieben: *Anlage nehmen oder verbrennen. Keine Zeugen mit Namen.* Darunter, in Kharvoks härterer Hand: *Ernte duldet kein Zögern.* Die EI selbst sprach nicht in Sätzen. Sie war Druck hinter den Augen, ein Hunger, der fremde Körper als Kategorien las: brauchbar, reif, weg.
+Der Befehl war zweimal gekommen und zweimal anders. Ssael, der Zellensprecher, hatte über den toten Briefkasten geschrieben: *Anlage nehmen oder verbrennen. Keine Zeugen mit Namen.* Darunter, in Kharvoks härterer Hand: *Ernte duldet kein Zögern.* Ernte war das Wort der EI für alles, was sie aus einem Leben herausschneiden wollte — Daten, Körper, Namen —, als wäre ein Volk ein Feld und kein Volk. Die EI selbst sprach nicht in Sätzen. Sie war Druck hinter den Augen, ein Hunger, der fremde Körper als Kategorien las: brauchbar, reif, weg.
 
 Auf einem Bildschirm hinter Glas lief die Auktion, die Vorn aus dem Schatten gelesen hatte: Behandlungsdaten, Cube-Fragmente, Bewegungsprofile. Und ein Name, der nicht menschlich war. Ihr Zellenname, falsch geschrieben und trotzdem unverkennbar. Wer ihn kaufte, kaufte ihre Toten gleich mit, die Wege der Lebenden und vielleicht den Ort, an dem ihr Kind schlief, in einer anderen Zelle, von dem Nachrichten selten kamen.
 
 Ithil stand zu nah an der Mauer, jung und wütend auf ihre eigene Angst. Vorn war kaum mehr als eine Stelle, an der der Regen anders fiel. Othae, der Samenwächter, trug den Beutel am Gürtel und schwieg, und sein Schweigen hatte Gewicht wie ein Urteil. Der Rest war auch da, im Regen, außer Sicht, und Sshae nannte keinen von ihnen beim Namen; was die EI gleichgültig nannte, sollte nicht noch mehr Leben kosten.
 
-Auf der anderen Seite der Anlage kam die große Frau mit der ruhigen Stimme an, Mara Voss, mit ihrem Team und ihrem Bruder auf einer Behandlungsliste und ihrer Vorschrift wie einer zweiten Haut. Sshae wusste: Dieselbe Anlage rettete und tötete. Das Silk darin konnte Noa und Tomas Zeit kaufen. Die Daten darin konnten Sshaes Volk auslöschen. Befehl und Volk zeigten in entgegengesetzte Richtungen, und beide verlangten, dass sie nicht zögerte.
+Auf der anderen Seite der Anlage kam die Frau mit dem Zopf an, die große mit der ruhigen Stimme, mit ihren Leuten — den Sichtbaren und denen, die eine Nacht wie diese nie vollständig zeigte. Sshae kannte ihren Namen nicht. Sie kannte ihren Schritt, ihre Geduld, die Art, wie andere sich an ihr ausrichteten. Das war mehr, als ein Bericht je über einen Menschen wusste, und weniger, als eine Begegnung schuldete. Dieselbe Anlage rettete und tötete. Das Silk darin konnte Noa und den anderen Wartenden Zeit kaufen. Die Daten darin konnten Sshaes Volk auslöschen. Befehl und Volk zeigten in entgegengesetzte Richtungen, und beide verlangten, dass sie nicht zögerte.
 
 „Wie hinein?“, fragte Ithil.
 
@@ -24,7 +24,7 @@ Sshae sah zur Mauer, zum Tor, zum warmen Kern der Anlage, der hinter Beton summt
 
 **[2]** Ithil geht als Botin durch den Nebeneingang, jung, glaubwürdig, allein. [Zustand: Beziehung Ithil, Gefahr für Ithil] → 227
 
-**[3]** Sshae antwortet auf das Zeichen der großen Frau — drei kurz, ein lang, ein Ruf, den kein Mensch kennen sollte. [Zustand: Beziehung Mara, EI-Druck +1] → 228
+**[3]** Sshae antwortet auf das Zeichen der großen Frau — drei kurz, ein lang, ein Ruf, den kein Mensch kennen sollte. [Zustand: Beziehung: Frau mit dem Zopf, EI-Druck +1] → 228
 
 **[4]** Othae führt sie den Samenweg: durch Räume, in denen Menschen Zukunft lagern und nicht bewachen. [Zustand: Samen geschützt, Othaes Schuld wächst] → 229
 
@@ -42,7 +42,7 @@ Vorn hob eine Hand. Über ihnen Schritte, ein Wachmann, ein Husten, das Klicken 
 
 „Kameras blind an dieser Seite“, flüsterte Vorn. „Nicht lange. Menschen reparieren, was sie fürchten.“
 
-Sie stiegen in einen Wartungsraum, der nach Desinfektionsmittel und Geld roch. Drinnen summte der Kern. Sshae legte die Hand an die warme Wand und dachte an den Container in Akt 1, an Wärme, die kein Feind war, und an einen Befehl, der Wärme nur als Ernte kannte.
+Sie stiegen in einen Wartungsraum, der nach Desinfektionsmittel und Geld roch. Drinnen summte der Kern. Sshae legte die Hand an die warme Wand und dachte an den Container in der ersten Nacht, an Wärme, die kein Feind war, und an einen Befehl, der Wärme nur als Ernte kannte.
 
 **[Weiter → 231]**
 
@@ -52,13 +52,13 @@ Ithil ging durch den Nebeneingang wie jemand, der eine Nachricht brachte und kei
 
 „Name?“, fragte die Frau am Empfang, ohne aufzusehen. Petra Lind stand auf ihrem Schild, Nachtschicht, Augen wie jemand, der zu viele Listen gesehen hatte.
 
-„Ithil“, sagte Ithil, und Sshae, draußen im Regen, schloss kurz die Augen. Den eigenen Namen. Einfach so. Als wäre er kein Los, keine Ware, kein Ziel. Als wäre er nur ein Name.
+„Ithil“, sagte Ithil, und Sshae, draußen im Regen, schloss kurz die Augen. Den eigenen Namen. Einfach so. Als wäre er keine Ware, kein Ziel, kein Eintrag. Als wäre er nur ein Name.
 
 Petra sah auf. Etwas in Ithils Gesicht — jung, nass, zu ehrlich für diese Anlage — machte sie müde statt misstrauisch. „Wartezimmer drei. Kein Handy. Wenn der Doktor kommt, fragst du nicht nach Namen. Verstanden?“
 
 „Verstanden.“ Ithil setzte sich zwischen vier Menschen, die schwiegen wie in einem Bus, der nirgendwo hielt. Eine alte Frau hielt eine Kinderjacke. Ein Mann übte, seine Hand still zu halten, und verlor. Eine Mutter hielt ein Mädchen, dem ein Stofftier mit einem Ohr fehlte. Noa. Ithil kannte den Namen aus Flüstern und hasste, dass sie ihn kannte, weil Wissen hier immer ein Preis war.
 
-Über den Lautsprecher, ganz leise: „Charge sieben, Mitternacht. Auktion läuft.“
+Über den Lautsprecher, ganz leise: „Charge sieben, Mitternacht. Auktion läuft.“ Charge nannten die Menschen die Silk-Menge, die in dieser Anlage reifte wie eine Ernte in einem Körper: genug Heilung für wenige, genug Schuld für alle.
 
 Ithil sah auf ihre Hände. Menschen verkauften ihre eigenen Samen, dachte sie, und zeichneten Hände zu groß auf Kinderbilder an der Wand. Beides war wahr. Sie musste beides behalten, sonst wurde sie zu dem, was Kharvok aus ihr machen wollte: ein Urteil ohne Fragen.
 
@@ -70,15 +70,17 @@ Ithil hörte von Shinju und Sandtrap wie von fernem Wetter: neue Sektor-Armeen, 
 
 ## 228
 
-Das Zeichen kam gegen die nasse Wand des Nebengebäudes: drei kurze, ein langes. Sshae hatte es nie gelehrt. Sie hatte es gesehen — am Container, im Rand eines Ledgers, am toten Briefkasten — und die große Frau mit der ruhigen Stimme hatte es behalten wie einen Namen, den man nicht aussprechen darf.
+Das Zeichen kam gegen die nasse Wand des Nebengebäudes: drei kurze, ein langes. Sshae hatte es nie gelehrt. Sie hatte es gesehen — am Container, im Rand eines Ledgers, am toten Briefkasten — und die Frau mit dem Zopf und der ruhigen Stimme hatte es behalten wie einen Namen, den man nicht aussprechen darf.
 
 „Du rufst wie jemand, der unsere Toten kennt, Mensch“, sagte Sshae und trat aus dem Regen, als gehörte ihr das Wetter. Es gehörte ihr nicht. Nichts gehörte ihr, außer den Namen, die sie aussprach, damit niemand sonst es tun musste.
 
-Mara Voss stand da, nass, ruhig, mit kaltem Tee in einer Thermosflasche und einem Bruder auf einer Behandlungsliste. „Euer Name steht auf einer Verkaufsliste“, sagte sie. „Heute Nacht. Mit Cube-Fragmenten. Ich dachte, ihr wollt das wissen, bevor ihr uns erschießt.“
+Die Frau mit dem Zopf stand da, nass, ruhig, mit kaltem Tee in einer Thermosflasche. „Mara Voss“, sagte sie, als wäre ein Name ein Angebot, das man ablehnen konnte. „Leutnantin, falls Ränge dir lieber sind. Euer Name steht auf einer Verkaufsliste. Heute Nacht. Mit Cube-Fragmenten. Ich dachte, ihr wollt das wissen, bevor ihr uns erschießt.“
 
-„Und dein Bruder steht auf einer Behandlungsliste“, sagte Sshae. „Tomas Voss. Linke Seite. Wir wissen, was tötet und rettet, Leutnantin. Es ist dieselbe Anlage.“
+„Und jemand von deinen Leuten steht auf einer Behandlungsliste“, sagte Sshae. „Linke Seite, hinter Glas. Wir wissen, was tötet und rettet, Leutnantin. Es ist dieselbe Anlage.“
 
-Das war keine Drohung. Das war eine Feststellung, und sie traf genauer. Mara dachte an Selin, die gegangen war, weil Mara nie da war — das wusste Sshae nicht, aber sie sah Abwesenheit in einem Gesicht, wie man Wetter in Knochen spürt. Zwei Frauen, deren Kinder beziehungsweise Geliebte anderswo lebten und deren Nachrichten selten kamen. Sshae schämte sich für den Gedanken und behielt ihn trotzdem.
+Mara schwieg einen Atemzug zu lang. „Mein Bruder“, sagte sie dann, und es klang nicht wie eine Information, sondern wie etwas, das sie nur hergab, weil Verbergen hier teurer gewesen wäre. „Tomas. Jetzt hast du den Namen. Trag ihn richtig.“
+
+Das war keine Drohung. Das war eine Feststellung, und sie traf genauer. Sshae sah Abwesenheit in Maras Gesicht, wie man Wetter in Knochen spürt: jemanden, der anderswo lebte und dessen Nachrichten selten kamen. Sie fragte nicht nach dem Namen. Zwei Frauen, die ihre Liebsten aus der Ferne trugen, schuldeten einander keine Beichte, nur Genauigkeit. Sshae schämte sich für den Gedanken und behielt ihn trotzdem.
 
 „Kein Feuer, bis wir drinnen sind“, sagte Sshae. „Danach entscheidet, was ihr tut.“
 
@@ -136,13 +138,13 @@ Sie gingen hinein, durch eine Lücke in den Zuständigkeiten der Nacht, und niem
 
 Drinnen war die Anlage kleiner, als Sshae sie sich vorgestellt hatte, und dadurch schlimmer. Eine Raffinationshalle, Rohre wie Adern, ein warmer Behälter in der Mitte — der Kern, in dem die Charge reifte —, darüber ein Bildschirm, auf dem Zahlen liefen wie Wetter.
 
-Es war die Auktion. Lose: Behandlungsdaten, Cube-Fragmente, Bewegungsprofile. Namen darunter, halb anonymisiert, halb nicht. Vorn las mit, die Lippen bewegten sich nicht, aber seine Augen taten es. „Da“, sagte er plötzlich. „Unser Name. Falsch geschrieben. Und da — Tomas. Und Noa. Und Rui Almeida, Zoll, mit seiner Schuld und seinem Baby. Und Schichtpläne einer Klinik. Menschen verkaufen ihre eigenen Samen und nennen es Finanzierung.“
+Es war die Auktion. Lose: Behandlungsdaten, Cube-Fragmente, Bewegungsprofile. Namen darunter, halb anonymisiert, halb nicht. Vorn las mit, die Lippen bewegten sich nicht, aber seine Augen taten es. „Da“, sagte er plötzlich. „Unser Name. Falsch geschrieben. Und da — ein Männername, halb gelöscht, Behandlungsliste. Und Noa. Und Rui Almeida, Zoll, mit seiner Schuld und seinem Baby. Und Schichtpläne einer Klinik. Menschen verkaufen ihre eigenen Samen und nennen es Finanzierung.“
 
 Ein Los war bei Menschen ein Ding, auf das man bot, bis es einem gehörte. Sshae hatte das Wort erst spät gelernt und nie gemocht: Ein Los konnte auch Schicksal heißen, und vielleicht war das die ehrlichste Bedeutung. Wer bot, kaufte ein Schicksal und nannte es Ware, damit es nicht wehtat.
 
 Jede Zahl, die stieg, war ein Mensch — oder ein Shasvastii —, der teurer wurde und weniger sicher. Auf einem zweiten Bildschirm: die Charge, Silk, Mitternacht, Reinheit steigend. Rettung als Kurve. Verrat als Kurve. Dieselbe Linie.
 
-Ithil stand in der Tür des Wartezimmers, Petra Lind hinter ihr, und begriff, dass die Menschen dort nicht wussten, dass sie gerade verkauft wurden, während sie auf Heilung warteten. Othae hielt den Samenbeutel fester. Mara und ihr Team waren irgendwo in dieser Halle, nah genug für ein Zeichen, fern genug für einen Fehler.
+Ithil stand in der Tür des Wartezimmers, die Frau vom Empfang hinter ihr, und begriff, dass die Menschen dort nicht wussten, dass sie gerade verkauft wurden, während sie auf Heilung warteten. Othae hielt den Samenbeutel fester. Die Frau mit dem Zopf und ihre Leute waren irgendwo in dieser Halle, nah genug für ein Zeichen, fern genug für einen Fehler.
 
 Sshae hatte Minuten, keine Stunde. Was sie jetzt zuerst tat, würde bestimmen, was später noch möglich war. Alles zugleich ging nicht. Das war die ganze Anlage in einem Satz, und es war auch ihr ganzes Leben in einem Satz: Volk oder Befehl, Namen oder Asche, Samen oder Ernte.
 
@@ -182,11 +184,11 @@ Als er fertig war, war die Zeit knapper und die Wahrheit größer. Beides würde
 
 Bildschirme wurden schwarz. Dann rot. Dann kam der Alarm, nicht laut, sondern höflich — eine Stimme aus dem System, ALEPH oder jemand, der so tat: „Unregelmäßigkeit festgestellt. Bitte bleiben Sie ruhig. Ihr Verhalten wird protokolliert.“
 
-Petra Lind kam aus dem Wartezimmer, eine Hand an der Wand. „Was haben Sie getan? Die Käufer zahlen die nächste Charge. Die nächste! Verstehen Sie das? Ohne sie gibt es im nächsten Monat kein Silk für niemanden, auch nicht für das Kind da drin!“
+Die Frau vom Empfang kam aus dem Wartezimmer, eine Hand an der Wand. „Was haben Sie getan? Die Käufer zahlen die nächste Charge. Die nächste! Verstehen Sie das? Ohne sie gibt es im nächsten Monat kein Silk für niemanden, auch nicht für das Kind da drin!“
 
-„Es ist nicht unser Kind“, sagte Sshae und hörte selbst, wie falsch das klang. Noa war Yaras Kind. Tomas war Maras Bruder. Die alte Frau mit der Kinderjacke war irgendjemandes Mutter. Besitz war hier keine Kategorie, die half, und Zugehörigkeit war eine, die wehtat.
+„Es ist nicht unser Kind“, sagte Sshae und hörte selbst, wie falsch das klang. Noa war Yaras Kind. Der halb gelöschte Name auf der Behandlungsliste war irgendjemandes Bruder, Sohn oder Geliebter. Die alte Frau mit der Kinderjacke war irgendjemandes Mutter. Besitz war hier keine Kategorie, die half, und Zugehörigkeit war eine, die wehtat.
 
-Ithil stellte sich zwischen Petra und die Tür, nicht als Soldatin, als Mensch — nein, als Shasvastii, die gelernt hatte, dass das kein Gegensatz sein musste. „Wir finden einen anderen Weg. Ich weiß noch nicht welchen. Aber nicht den, bei dem ihr verkauft werdet, während ihr wartet.“
+Ithil stellte sich zwischen die Frau und die Tür, nicht als Soldatin, als Mensch — nein, als Shasvastii, die gelernt hatte, dass das kein Gegensatz sein musste. „Wir finden einen anderen Weg. Ich weiß noch nicht welchen. Aber nicht den, bei dem ihr verkauft werdet, während ihr wartet.“
 
 Der Alarm zählte die Minuten. Draußen, im Regen, bewegte sich etwas, das zu langsam war für einen Menschen. Die Käufer hatten die Unterbrechung auch gesehen. Und Käufer, die verlieren, schicken keine Anwälte zuerst. Sshaes Tarnung war dünner geworden, ihre Schuld ein wenig leichter, und beides würde sie später bezahlen.
 
@@ -218,7 +220,7 @@ Sshae sicherte die Tür, die Charge, die Namen im Raum — und verlor Minuten, d
 
 „Nicht die Ware“, sagte Sshae. „Die Käufer. Wer zahlt für Namen?“
 
-Vorn folgte dem Geld, wie Menschen Fischernetzen folgten: Knoten für Knoten. „Drei Hauptbieter. Einer mit O-12-naher Tarnung — Claire Vasseur wird das nicht gefallen. Einer, der über Mei-Lin läuft, aber nicht Mei-Lin ist. Und einer …“ Er hielt inne. „Einer kauft gezielt nicht-menschliche Namen. Nur die. Als wüsste er, was er sucht. Als wäre er selbst —“
+Vorn folgte dem Geld, wie Menschen Fischernetzen folgten: Knoten für Knoten. „Drei Hauptbieter. Einer mit O-12-naher Tarnung — der O-12-Frau wird das nicht gefallen, wenn sie es je liest. Einer, der über Mei-Lin läuft, aber nicht Mei-Lin ist. Und einer …“ Er hielt inne. „Einer kauft gezielt nicht-menschliche Namen. Nur die. Als wüsste er, was er sucht. Als wäre er selbst —“
 
 „Oder als wollte er eine Zelle auslöschen, ohne einen Schuss“, sagte Sshae. „Oder als wäre er die EI mit menschlichen Händen. Ernte braucht nicht immer Krallen. Manchmal braucht sie ein Konto.“
 
@@ -254,15 +256,15 @@ Vorn sagte nichts. Dann, leise, sang er zwei Takte eines Kinderlieds, falsch, wi
 
 ## 237
 
-Sie trafen sich in der Raffinationshalle, zwischen Rohren wie Adern und dem warmen Behälter, der leise summte wie ein Herz, das sich nicht entscheiden konnte. Sshaes Zelle auf der einen Seite, Maras Team auf der anderen, und dazwischen Haddad mit einem Tablett, auf dem nichts lag außer einer leeren Spritze, und Claire Vasseur, die aussah, als hätte sie diesen Moment schon einmal zu spät gemeldet.
+Sie trafen sich in der Raffinationshalle, zwischen Rohren wie Adern und dem warmen Behälter, der leise summte wie ein Herz, das sich nicht entscheiden konnte. Sshaes Zelle auf der einen Seite, die Leute der Frau mit dem Zopf auf der anderen, und dazwischen der Arzt mit einem Tablett, auf dem nichts lag außer einer leeren Spritze, und die O-12-Frau, die aussah, als hätte sie diesen Moment schon einmal zu spät gemeldet.
 
 Niemand schoss. Das war nicht Frieden. Das war Wiedererkennen.
 
+Namen fielen jetzt, weil Wegsehen keine Tarnung mehr war: Die Frau mit dem Zopf war Mara Voss. Der Mann mit Bart, Gerät und Papierbuch hieß Denis Adeyemi. Die Jüngste, die das Holzboot behalten hatte, war Lina Park. Der Arzt war Samir Haddad, die O-12-Frau Claire Vasseur. Und der Hauptmann, dessen Stimme die Zelle nur über Funk und aus Berichten kannte, hieß Ibarra — nicht hier, aber in jedem Satz, den Mara nicht aussprach.
+
 „Du hast unseren Namen gesehen“, sagte Sshae zu Mara.
 
-„Und du hast Tomas' Namen gesehen“, sagte Mara. „Wir sind quitt mit dem Wissen und schuldig mit allem anderen.“
-
-Vorn stand so still, dass Lina Park zweimal hinsehen musste. Ithil sah Lina an wie eine Frage, die endlich eine Antwort bekam, die sie nicht mochte. Othae trug, was übrig bleiben sollte, und sagte nichts, und sein Schweigen hatte Gewicht wie ein Urteil.
+„Und du hast die Behandlungsliste gesehen“, sagte Mara. „Mein Bruder steht darauf. Tomas. Jetzt hast du auch seinen Namen. Wir sind quitt mit dem Wissen und schuldig mit allem anderen.“ Vorn stand so still, dass Lina zweimal hinsehen musste. Ithil sah Lina an wie eine Frage, die endlich eine Antwort bekam, die sie nicht mochte. Othae trug, was übrig bleiben sollte, und sagte nichts, und sein Schweigen hatte Gewicht wie ein Urteil.
 
 „Die EI befiehlt, die Anlage zu nehmen oder zu verbrennen“, sagte Sshae. „Mein Volk befiehlt mir, die Namen zu schützen. Beides geht nicht. Ich habe gelernt, dass Menschen das einen Konflikt nennen. Wir nennen es Wetter: Man überlebt es oder nicht.“
 
@@ -392,7 +394,7 @@ Der EI-Druck hinter Sshaes Augen wurde stärker, ein Hunger, der Ernte flüstert
 
 Die Charge reifte. Die Patienten warteten. Die Käufer kamen näher. Sshae musste ihre Leute stellen, wie man Samen setzt: nicht alle an einen Ort, nicht alle in dieselbe Erde, und mit dem Wissen, dass manche nicht aufgehen würden.
 
-**Kipppunkt — W20:** Wirf einen W20, Zielzahl 12, −2, wenn Vorn das Ledger behalten oder die Käufer markiert hat, −1, wenn Ithil die Patienten kennt, −1, wenn Othae bei Haddad blieb. Erreicht: Die Zelle hält ihre Positionen, Tarnung bleibt. Verfehlt: EI-Druck oder Alarm steigt, jemand wird gesehen — notiere, wer, mit Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage für Mission 5.
+**Kipppunkt — W20:** Wirf einen W20, Zielzahl 12, −2, wenn Vorn das Ledger behalten oder die Käufer markiert hat, −1, wenn Ithil die Patienten kennt, −1, wenn Othae bei Haddad blieb. Erreicht: Die Zelle hält ihre Positionen, Tarnung bleibt. Verfehlt: EI-Druck oder Alarm steigt, jemand wird gesehen — notiere, wer, mit Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage in dieser Halle.
 
 **[1]** Ithil hält die Klinikseite, wo sie schon als Botin gesessen hat. [Zustand: Beziehung Ithil/Lina, Gefahr für Ithil] → 244
 
@@ -448,7 +450,7 @@ Als die Patienten draußen waren, im Regen, mit Namen, zählte Petra laut und sc
 
 Die Charge reifte, und Sshae blieb bei ihr, wie man bei einem Kranken bleibt: ohne Nutzen, ohne wegzugehen. Der warme Behälter summte. Auf dem Bildschirm stieg die Reinheit, eine Kurve wie ein Versprechen, das niemand unterschrieben hatte.
 
-Sie dachte an den Container in Akt 1, an Wärme, die kein Feind war, an Ithil, die einen Samen in der Hand gehalten und gewartet hatte, statt zu schießen. Othae hatte ihr gesagt, Wärme sei noch kein Feind. Die EI sagte, Wärme sei Ernte. Kharvok sagte, Wärme sei ein Ziel. Mara sagte, Wärme sei eine Charge, die ihren Bruder rettete und ihre Vorschrift brach.
+Sie dachte an den Container in der ersten Nacht, an Wärme, die kein Feind war, an Ithil, die einen Samen in der Hand gehalten und gewartet hatte, statt zu schießen. Othae hatte ihr gesagt, Wärme sei noch kein Feind. Die EI sagte, Wärme sei Ernte. Kharvok sagte, Wärme sei ein Ziel. Mara sagte, Wärme sei eine Charge, die ihren Bruder rettete und ihre Vorschrift brach.
 
 Sshae legte die Stirn an das warme Metall und hörte den Kern arbeiten. Darin wurde Silk raffiniert, ein Stoff, der Menschen heilte und Shasvastii verriet, je nachdem, wer die Liste las. Was tötete und rettete, war nie der Stoff. Es war immer die Liste.
 
@@ -526,7 +528,7 @@ Vorn sang zwei Takte, falsch. Othae berührte den Samenbeutel. Ithil atmete aus,
 
 Mara ging den Käufern entgegen wie einer Inspektion, die sie selbst erfunden hatte. Rücken gerade, Hände sichtbar, Stimme ruhig. „PanOceania. Diese Anlage steht unter Beobachtung. Ihre Gebote sind protokolliert, Ihre Tarnungen auch. Sie können gehen oder Zeugen werden. Beides ist unangenehm. Eines ist überlebbar.“
 
-Sshae ließ sie und deckte den Schatten. Das war ihre Entscheidung: nicht selbst zu sprechen, wo ein menschlicher Dienstgrad mehr wog als ein Shasvastii-Name, und trotzdem da zu sein, falls Worte versagten. Volk hieß manchmal, den eigenen Stolz in den Regen zu stellen und zuzusehen, wie eine andere Frau mit ruhiger Stimme die Front hielt.
+PanOceania: So hieß die Macht, der Mara diente, eine der großen menschlichen Fraktionen, stolz auf Ordnung wie andere auf Wetter. Sshae ließ sie und deckte den Schatten. Das war ihre Entscheidung: nicht selbst zu sprechen, wo ein menschlicher Dienstgrad mehr wog als ein Shasvastii-Name, und trotzdem da zu sein, falls Worte versagten. Volk hieß manchmal, den eigenen Stolz in den Regen zu stellen und zuzusehen, wie eine andere Frau mit ruhiger Stimme die Front hielt.
 
 „Du vertraust ihr“, flüsterte Ithil.
 
@@ -608,9 +610,11 @@ Um Mitternacht wurde die Charge fertig, und die Anlage hielt für einen Atemzug 
 
 Der Kern gab einen Ton von sich. Kein Alarm, kein Signal, nur ein leises, warmes Summen, das sich veränderte, als die Charge ihren Stand erreichte — wie ein Herz, das einen Schlag findet, den es lange gesucht hat. Sshae hörte ihn in der Halle. Mara hörte ihn auf der anderen Seite des Behälters. Ithil hörte ihn auf dem Dach oder im Wartezimmer, Lina neben ihr, beide still. Othae hörte ihn und berührte den Samenbeutel. Vorn hörte ihn und sang nicht. Haddad hörte ihn und schloss kurz die Augen.
 
-Sshae dachte an den Container in Akt 1, warm im Regen, an Wärme, die kein Feind war. Jetzt war der Kern warm, und die Entscheidung lag nicht mehr in der Zukunft, sondern in ihren Händen: Dosen, Ledger, Namen, Anlage, Käufer. Alles zugleich ging nicht. Das war die ganze Anlage in einem Satz, und es war auch ihr ganzes Leben: Volk oder Befehl, Samen oder Ernte, Namen oder Asche.
+Sshae dachte an den Container in der ersten Nacht, warm im Regen, an Wärme, die kein Feind war. Jetzt war der Kern warm, und die Entscheidung lag nicht mehr in der Zukunft, sondern in ihren Händen: Dosen, Ledger, Namen, Anlage, Käufer. Alles zugleich ging nicht. Das war die ganze Anlage in einem Satz, und es war auch ihr ganzes Leben: Volk oder Befehl, Samen oder Ernte, Namen oder Asche.
 
 Der EI-Druck hinter ihren Augen wurde zu einem Hunger, der ein Wort formte, ohne Sprache zu sein: *Ernte.* Ssaels Botschaft brannte in ihrer Tasche. Kharvoks auch. Mara sah sie über den warmen Behälter hinweg an, ruhig, mit kaltem Tee und einer Vorschrift, die sie gerade brach, und nickte einmal, als sagte sie: Entscheide, ich decke dich.
+
+Samenstill, dachte Sshae. Das Wort der Zelle für einen Ort, der schlief, ohne tot zu sein: kein Feuer, keine Ernte, nur Stille, in der Zukunft liegen konnte wie ein Samen in Erde. Menschen sagten versiegelt und meinten ein Verfahren. Sie meinte einen Anfang, der wehtat.
 
 „Was zuerst?“, fragte Ithil.
 

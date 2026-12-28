@@ -8,7 +8,7 @@ Der Hafen von Porto Azul erwachte vor der Stadt, und die Zelle war schon wach, w
 
 „Beides ist menschlich“, sagte Othae aus dem Schatten, wo er saß wie ein alter Stein, der gelernt hatte zu atmen. „Merk dir den Unterschied. Er wird dir später weh tun.“
 
-Verzichtbar. Die EI benutzte kein Wort für Wegwerfen, weil Wegwerfen eine Hand voraussetzte, die losließ, und die EI hatte keine Hände, nur Verfahren. Sshae atmete einmal langsam aus. Die anderen waren auch da, im Schatten, ohne die Fragen, die Ithil nicht zurückhalten konnte, und Sshae nannte keinen von ihnen beim Namen, weil Namen hier unten, über einem menschlichen Hafen, schon zu viel Preisgabe waren.
+Verzichtbar. Die EI benutzte kein Wort für Wegwerfen, weil Wegwerfen eine Hand voraussetzte, die losließ, und die EI hatte keine Hände, nur Verfahren. Sshae atmete einmal langsam aus. Die anderen waren auch da, im Schatten, ohne die Fragen, die Ithil nicht zurückhalten konnte — und irgendwo in der Stadt waren auch die anderen Menschen wach, deren Namen die Zelle nicht kannte und nicht brauchte, um zu wissen, dass kein Team je nur aus den Sichtbaren bestand —, und Sshae nannte keinen von ihnen beim Namen, weil Namen hier unten, über einem menschlichen Hafen, schon zu viel Preisgabe waren.
 
 Unten schwang der Container langsam aus und kam zur Ruhe. Niemand starb. Noch war das nur ein Satz mit „noch“, und Sshae hasste Sätze mit „noch“, weil sie immer eine zweite Hälfte hatten, die jemand anders bezahlte.
 
@@ -40,17 +40,17 @@ Ithil atmete zu laut. „Soll ich ihm folgen? Ich kann —“
 
 ## 115
 
-Rui Almeida weinte nicht im Zollbüro. Das hatte Ithil zuerst falsch verstanden, und sie schämte sich dafür, weil falsches Verstehen bei ihr immer wie ein Urteil klang. Er saß vor einem Bildschirm, auf dem Frachtlisten leuchteten, wischte ein Babyfoto auf seinem Handy weg, als die große Frau mit der ruhigen Stimme eintrat, und versuchte, ein Mann zu sein, der nichts zu verbergen hatte. Es gelang ihm so schlecht, dass es fast ehrlich war.
+Rui Almeida weinte nicht im Zollbüro. Das hatte Ithil zuerst falsch verstanden, und sie schämte sich dafür, weil falsches Verstehen bei ihr immer wie ein Urteil klang. Er saß vor einem Bildschirm, auf dem Frachtlisten leuchteten, wischte ein Babyfoto auf seinem Handy weg, als die Frau mit dem Zopf und der ruhigen Stimme eintrat, und versuchte, ein Mann zu sein, der nichts zu verbergen hatte. Es gelang ihm so schlecht, dass es fast ehrlich war.
 
 Sshae hörte durch die Wand, was Wände in menschlichen Gebäuden nie verhindern: eine Stimme, die keine Beichte wollte, sondern eine Liste. Rui sprach von einem Chatbot, erst nur Hilfe bei Schulden, diskret, keine Bank. Dann ein Mensch im Messenger. Dann Krypto, kleine Beträge. Dann nur ein Zeitfenster ändern. Nur ein Tor offen lassen. Nur — er lachte, hässlich vor Scham, ein Lachen wie ein Knochen, der falsch heilt.
 
 „Immer nur“, flüsterte Ithil. „So fängt Wegwerfen an? Mit *nur*?“
 
-Unten faltete die große Frau das Papier, als wäre es ein Beweis und eine Wunde zugleich. Rui sah ihr nach wie ein Mann, der nicht wusste, ob er gerettet oder nur anders weggeworfen wurde. Ithil kannte den Blick. Sie hatte ihn in Spiegeln gesehen, die keine waren: in stillen Wasserflächen, in Othaes Augen, einmal in Sshaes Gesicht, als ein Befehl kam und Sshae ihn zu lange las.
+Unten faltete die Leutnantin das Papier, als wäre es ein Beweis und eine Wunde zugleich. Rui sah ihr nach wie ein Mann, der nicht wusste, ob er gerettet oder nur anders weggeworfen wurde. Ithil kannte den Blick. Sie hatte ihn in Spiegeln gesehen, die keine waren: in stillen Wasserflächen, in Othaes Augen, einmal in Sshaes Gesicht, als ein Befehl kam und Sshae ihn zu lange las.
 
 *Zustand: Information +1 (geändertes Zeitfenster, Wallet, Drohung gegen die Familie), EI-Druck steigt, Ithil lernt das Wort „ersetzbar“.*
 
-Als die Menschen auf Flamia Island nebeneinander gegen das EI und gegeneinander um Boden gekämpft hatten, war Sshae noch jung gewesen und hatte gelernt, was Wegwerfvolk bedeutete. Jede Seite hatte ihre eigenen. Der Unterschied war nur, wer die Liste schrieb.
+Als die Menschen auf Flamia Island nebeneinander gegen die EI und gegeneinander um Boden gekämpft hatten, war Sshae noch jung gewesen und hatte gelernt, was Wegwerfvolk bedeutete. Jede Seite hatte ihre eigenen. Der Unterschied war nur, wer die Liste schrieb. Sshae war damals stolz gewesen, nicht auf der Liste zu stehen. Heute schämte sie sich für den Stolz und behielt ihn trotzdem, wie man eine Narbe behält: als Beweis, nicht als Schmuck.
 
 **[Weiter → 119]**
 
@@ -58,9 +58,9 @@ Als die Menschen auf Flamia Island nebeneinander gegen das EI und gegeneinander 
 
 Ithil beobachtete Ana Almeida durch ein Fenster, das beschlagen war, und lernte Dinge, für die es in ihrer Ausbildung keine Worte gab: Eine Frau, die ein Baby wiegte und gleichzeitig mit dem Fuß eine Wäscheleine spannte, damit nasse Tücher nicht den Boden berührten. Schulden, die man nicht sehen konnte. Liebe, die müde war und trotzdem kochte.
 
-Die Wohnung lag über einer Wäscherei, die Fenster beschlagen, das Treppenhaus voller Kinderwagen und müder Nachbarn. Die große Frau mit der ruhigen Stimme klopfte zweimal, dann noch einmal, so wie Leute klopfen, die keine Polizei sein wollen. Ana öffnete mit dem Baby auf der Hüfte und einem Blick, der Türen schließen konnte.
+Die Wohnung lag über einer Wäscherei, die Fenster beschlagen, das Treppenhaus voller Kinderwagen und müder Nachbarn. die Anführerin der Menschen klopfte zweimal, dann noch einmal, so wie Leute klopfen, die keine Polizei sein wollen. Ana öffnete mit dem Baby auf der Hüfte und einem Blick, der Türen schließen konnte.
 
-„Sie wissen nicht, dass sie beobachtet werden“, flüsterte Ithil. „Von denen, die ihren Mann benutzen. Von uns. Von der großen Frau. Alle sehen sie an wie eine Tür.“
+„Sie wissen nicht, dass sie beobachtet werden“, flüsterte Ithil. „Von denen, die ihren Mann benutzen. Von uns. Von der Frau mit dem Zopf. Alle sehen sie an wie eine Tür.“
 
 „Menschen sind Türen füreinander“, sagte Sshae, die hinter ihr im Regen stand, ohne nass zu wirken, weil Tarnung auch eine Art von Höflichkeit war. „Das ist ihre Stärke und ihre Wunde. Ana weiß mehr, als sie sagt. Sie wusste von den Schulden. Nicht vom Rest. Frauen wie sie rechnen, ohne Zahlen zu brauchen.“
 
@@ -136,7 +136,7 @@ Sie sprachen im Regen unter einem Vordach, zwei Frauen, die Kaffee nur als Waffe
 
 „Glaubst du ihr?“, fragte Ithil.
 
-„Ich glaube, dass sie früh ist“, sagte Sshae. „Früh ist bei Menschen fast so selten wie ehrlich. Und ich glaube, dass sie die große Frau warnen wollte und es Warnung nannte, weil Hilfe bei O-12 ein Formular braucht.“
+„Ich glaube, dass sie früh ist“, sagte Sshae. „Früh ist bei Menschen fast so selten wie ehrlich. Und ich glaube, dass sie die Frau warnen wollte und es Warnung nannte, weil Hilfe bei O-12 ein Formular braucht.“
 
 „Merk dir das“, sagte Othae leise. „Manchmal rettet einen nicht die Hilfe. Manchmal rettet einen, dass jemand seine Neugier für später aufhebt. Die EI hebt nichts auf. Sie löscht. Das ist der Unterschied zwischen einem Menschen mit Akte und einem Verfahren ohne Hände.“
 
@@ -180,7 +180,7 @@ Sein Handy zeigte eine Nachricht, die Ithil nur halb las und ganz verstand: Jün
 
 ## 123
 
-Die Wasseranlage des Hafens war kein Ort für Heldentaten: Rohre, Ventile, ein Becken, das nach Chlor und Stein roch, und Paulo Serra, Elektriker, achtunddreißig, der der jungen Fusilierin die Ventile zeigte wie ein Vater, der einer fremden Tochter das Schwimmen beibringt — geduldig, mit Angst unter der Geduld.
+Die Wasseranlage des Hafens war kein Ort für Heldentaten: Rohre, Ventile, ein Becken, das nach Chlor und Stein roch, und Paulo Serra, Elektriker, achtunddreißig, der der jungen Fusilierin — einer menschlichen Infanteristin, Gewehr gesichert, Angst ungesichert — die Ventile zeigte wie ein Vater, der einer fremden Tochter das Schwimmen beibringt — geduldig, mit Angst unter der Geduld.
 
 Ithil lag über ihnen im Rohrschatten und hörte zu. „Wenn das Wasser ausfällt, fällt die Klinik“, sagte Paulo. „Nicht sofort. Erst die Kühlung, dann die Hygiene, dann die Leute, die so tun, als wäre alles normal, bis es das nicht mehr ist. Infrastruktur ist nur ein langes Wort für: Menschen sterben langsam und mit Formular.“
 
@@ -216,13 +216,13 @@ Vorn lag am Kai und sah auf die lose Platte. Leer. Wieder leer. Er legte seine H
 
 ## 125
 
-Am Mittag kam das Dossier, und die Zelle erfuhr davon, weil Menschen ihre Geheimnisse immer so laut flüsterten, dass selbst Wände mitlasen. Kein Mensch hatte es gebracht; es war auf einem Terminal erschienen, mit dem höflichen Siegel eines ALEPH-Audits. *Betreff: die große Frau mit der ruhigen Stimme, Entscheidungsmuster Hafen Porto Azul. Beobachtung: Subjekt schützt Zivilisten vor Missionszielen. Deutung: emotionale Bindung beeinträchtigt Effizienz. Empfehlung: Überwachung.*
+Am Mittag kam das Dossier, und die Zelle erfuhr davon, weil Menschen ihre Geheimnisse immer so laut flüsterten, dass selbst Wände mitlasen. Kein Mensch hatte es gebracht; es war auf einem Terminal erschienen, mit dem höflichen Siegel eines ALEPH-Audits. ALEPH war die große menschliche Intelligenz, die keine Befehle gab und trotzdem alles bewertete; ein Audit war ihr Blick in Aktenform, höflich, vollständig und ohne Hände, die man hätte festhalten können. *Betreff: die Frau mit dem Zopf, Entscheidungsmuster Hafen Porto Azul. Beobachtung: Subjekt schützt Zivilisten vor Missionszielen. Deutung: emotionale Bindung beeinträchtigt Effizienz. Empfehlung: Überwachung.*
 
 „Emotionale Bindung“, sagte Ithil. „Sie nennen es so, wenn jemand keine Leichen für eine Statistik macht. Die EI nennt es Verfahren. ALEPH nennt es Audit. Beide haben keine Hände und beide löschen Namen in Akten.“
 
 „Vorsicht“, sagte Sshae. „Du klingst wie ich. Das ist kein Kompliment, das ist eine Warnung mit Familienähnlichkeit.“
 
-Dann kam der zweite Frost, und diesmal hatte er eine Unterschrift, die keine war: Ssael, der Zellensprecher, über einen Kanal, der nur aus Pausen bestand. *Kharvok verlangt Beweis. Zelle bleibt, Zelle lernt, Zelle meldet. Keine Bergung. Keine Suche. Wer eingreift, wird nicht vermisst.*
+Dann kam der zweite Frost, und diesmal hatte er eine Unterschrift, die keine war: Ssael, der Zellensprecher, über einen Kanal, der nur aus Pausen bestand — und hinter Ssael, unausgesprochen und schwerer, Kharvok, ein Morat: einer jener Krieger der Combined Army, die Heimlichkeit verachteten und sie trotzdem befahlen, wenn die EI es verlangte. *Kharvok verlangt Beweis. Zelle bleibt, Zelle lernt, Zelle meldet. Keine Bergung. Keine Suche. Wer eingreift, wird nicht vermisst.*
 
 „Wir werden eskaliert“, sagte Sshae. „Das ist der Unterschied zwischen einem Volk und einem Werkzeug. Werkzeuge werden benutzt. Völker entscheiden, ob sie sich benutzen lassen, und zahlen dann für die Entscheidung. Kharvok will einen Beweis. Ssael will Gehorsam ohne Erklärung. Die EI will Daten. Ich will, dass wir am Ende noch Namen haben. Das ist mein ganzes Programm, und es passt in keinen Bericht.“
 
@@ -354,7 +354,7 @@ Um 22:09 Uhr klickte irgendwo ein Schloss, das nicht klicken sollte. Alle hoben 
 
 ## 133
 
-Rui ging allein zu Tor vier, die Schultern hoch, das Handy in der Hand wie eine Granate, die man ihm freundlich erklärt hatte. Die große Frau mit der ruhigen Stimme folgte ihm im Schatten der Container, und Ithil folgte ihr, und Sshae folgte Ithil, eine Kette aus Schatten, die alle denselben Mann retten oder benutzen wollten und sich darin unterschieden, wie ehrlich sie es nannten.
+Rui ging allein zu Tor vier, die Schultern hoch, das Handy in der Hand wie eine Granate, die man ihm freundlich erklärt hatte. Die Anführerin der Menschen, ruhige Stimme, Zopf nass vom Regen, folgte ihm im Schatten der Container, und Ithil folgte ihr, und Sshae folgte Ithil, eine Kette aus Schatten, die alle denselben Mann retten oder benutzen wollten und sich darin unterschieden, wie ehrlich sie es nannten.
 
 „Er zittert“, flüsterte Ithil. „Nicht vor Kälte. Vor dem Gedanken, dass Ana zusehen könnte. Dass seine Tochter einmal fragt, wo er war, und die Antwort eine Akte ist.“
 
@@ -388,7 +388,7 @@ Die O-12-Frau stand allein im geräumten Hof, Mantel trocken, Lächeln geschloss
 
 Der Mann mit dem Bart antwortete als Rui, die Finger ruhig, das Gesicht nicht. Ithil las im Spiegel seines Bildschirms, verkehrt und klar: *Tor vier. 22:10. Allein. Schuld weg?* Die Antwort kam nach elf Sekunden. *Schuld weg. Familie sicher. Versteh das richtig.*
 
-„Elf Sekunden“, sagte Vorn. „Zu schnell für einen Menschen, zu langsam für eine Maschine. Ein Mensch mit Skript. Ein Werkzeug mit Vorlage. Wie der Chatbot, der Rui zuerst gefangen hat: freundlich, diskret, keine Bank. Freundlichkeit als Köder ist die älteste Tarnung der Welt. Selbst Speculo lernen sie nur nach.“
+„Elf Sekunden“, sagte Vorn. „Zu schnell für einen Menschen, zu langsam für eine Maschine. Ein Mensch mit Skript. Ein Werkzeug mit Vorlage. Wie der Chatbot, der Rui zuerst gefangen hat: freundlich, diskret, keine Bank. Freundlichkeit als Köder ist die älteste Tarnung der Welt. Selbst Speculo lernen sie nur nach — jene von uns, die fremde Haut und fremde Leben tragen, bis selbst Freunde sie für die Ihren halten.“
 
 „Sprich nicht von Speculo“, sagte Sshae scharf, und Ithil sah sie an, weil Schärfe bei Sshae immer ein Zeichen war, dass ein Name zu nah an einer Wunde lag.
 
@@ -432,7 +432,7 @@ Sshae las beide Hälften zweimal. Dann verbrannte sie die zweite Hälfte der Bot
 
 „Ich habe eine Hälfte einer Botschaft verbrannt“, sagte Sshae. „Die andere Hälfte ist ein Zeuge. Zeugen bewahrt man. Ernten ist ein Wort für Leute, die Samen für Bestand halten. Merk dir den Unterschied, und sag ihn mir, wenn ich ihn vergesse.“
 
-Im Wartungsraum nahm die O-12-Frau Rui sanft das Handy aus der Hand und sprach mit Ana, ruhig wie ein Ventil, das Druck hält. Die große Frau verlangte Zeit und Schutz, beides sofort. Die Hafenleitung verlangte einen Namen für die Presse. Sie wollten Rui. Alle wollten einen Namen, nur niemand wollte den wahren.
+Im Wartungsraum nahm die O-12-Frau Rui sanft das Handy aus der Hand und sprach mit Ana, ruhig wie ein Ventil, das Druck hält. Die Frau mit dem Zopf verlangte Zeit und Schutz, beides sofort. Die Hafenleitung verlangte einen Namen für die Presse. Sie wollten Rui. Alle wollten einen Namen, nur niemand wollte den wahren.
 
 *Zustand: Botschaftshälfte verbrannt, Ssaels Hälfte bewahrt, Rui verraten und als Schuldiger vorbereitet, Familie bedroht, EI-Druck hoch, Tarnung gut.*
 
@@ -452,7 +452,7 @@ Ithil sah auf die verbrannte Asche in der Blechschale, die Othae noch immer trug
 
 Unten schrieb der Mann mit dem Bart die Unterschiede der Unterschriften ins Papierbuch, Ziffer für Ziffer, Bogen für Bogen, ein Gebet für Leute, die nicht beten. Ithil dachte: Papier ist ein toter Briefkasten. Man legt Zeichen hinein und hofft, dass jemand sie findet, der Namen sagt statt Akten zu löschen. Vielleicht war Hoffnung bei Menschen und Shasvastii dieselbe Gewohnheit, nur mit anderer Tarnung.
 
-*Zustand: Information +1 (Fälschung widerlegbar, Kamera zeigt nichts), Tarnung gut, Botschaftshälfte Asche, Samen: Zeuge statt Ernte.*
+*Zustand: Information +1 (Fälschung widerlegbar, Kamera zeigt nichts), Tarnung gut, Botschaftshälfte Asche, Samen: Zeuge statt Löschen.*
 
 **[Weiter → 143]**
 
@@ -460,13 +460,13 @@ Unten schrieb der Mann mit dem Bart die Unterschiede der Unterschriften ins Papi
 
 Ana Almeida öffnete die Tür mit dem Baby auf der Hüfte und einem Küchenmesser in der anderen Hand, das sie sofort senkte, als sie die große Frau mit der ruhigen Stimme sah. „Entschuldigung. Ich dachte — er wusste, wo die Kleine schläft. Woher weiß er das?“
 
-Ithil lag im Treppenhausschatten und sah zu, wie Ana das Messer weglegte, wie eine Frau, die Gewalt kannte und sie trotzdem nur als letzte Sprache benutzte. Das Baby griff nach der Dienstmarke, die die große Frau wie einen Talisman trug. Aus der Wohnung roch es nach Milch, Wäsche und Reis, nach einem Leben, das zu klein für Akten war und zu groß für Wegwerfen.
+Ithil lag im Treppenhausschatten und sah zu, wie Ana das Messer weglegte, wie eine Frau, die Gewalt kannte und sie trotzdem nur als letzte Sprache benutzte. Das Baby griff nach der Dienstmarke, die die Frau mit dem Zopf wie einen Talisman trug. Aus der Wohnung roch es nach Milch, Wäsche und Reis, nach einem Leben, das zu klein für Akten war und zu groß für Wegwerfen.
 
 „Sie hat ein Messer genommen“, flüsterte Ithil. „Für das Baby. Nicht für sich. Mütter sind in jeder Sprache dieselbe Lehre, oder?“
 
 „Wenn der Mann wiederkommt“, sagte Ithil, „der bei Ana war, der wusste, wo die Kleine schläft — was tun wir dann? Zusehen? Lernen? Wegsehen mit besserem Namen?“
 
-Ana unten sagte zu der großen Frau: „Rui hat Nein gesagt. Ich war nicht da, aber ich kenne ihn. Er hat Nein gesagt.“ Und Ithil merkte sich den Satz wie einen Samen.
+Ana unten sagte zu der Frau: „Rui hat Nein gesagt. Ich war nicht da, aber ich kenne ihn. Er hat Nein gesagt.“ Und Ithil merkte sich den Satz wie einen Samen.
 
 *Zustand: Ana und Baby in Sicherheit (vorläufig), Beziehung Ithil–Ana: Name statt Tür, Tarnung gut, EI-Konflikt steigt.*
 
@@ -522,9 +522,9 @@ Vorn sah auf seine Hand, als wäre Gewicht eine Sprache, die er gerade gelernt h
 
 ## 143
 
-Am Morgen streikte der Hafen, ohne es Streik zu nennen. Marta Ilves stand vor Kran sieben, die Arme verschränkt, und sagte: „Wir arbeiten, wenn wir wissen, wer uns umbringen wollte. Vorher nicht. Das ist keine Politik, das ist Arithmetik.“ Paulo Serra nickte, ein Helot stand tropfend daneben, und selbst ein ariadnischer Schweißer schwieg zustimmend, was bei Ariadna fast ein Eid war.
+Am Morgen streikte der Hafen, ohne es Streik zu nennen. Marta Ilves stand vor Kran sieben, die Arme verschränkt, und sagte: „Wir arbeiten, wenn wir wissen, wer uns umbringen wollte. Vorher nicht. Das ist keine Politik, das ist Arithmetik.“ Paulo Serra nickte, ein Helot stand tropfend daneben — einer jener Wasserleute, die an Land immer aussahen, als gehörten sie halb noch ins Meer —, und selbst ein ariadnischer Schweißer schwieg zustimmend, was bei Ariadna, wo man Worte sparte wie Munition, fast ein Eid war.
 
-Die Zelle lag über der Halle, wo Kaffee, Regenjacken und Zorn rochen, und hörte zu, wie die große Frau mit der ruhigen Stimme keine Befehle gab, sondern Wahrheit teilte, soweit Wahrheit teilbar war: Rui Almeida ist nicht der Schuldige, den man euch verkaufen will. Wasseranlage und Energie waren Ziele, nicht Unfälle. Ein Raunen ging durch die Halle. Die O-12-Frau am Rand schrieb nichts auf, was bei ihr fast ein Kompliment war.
+Die Zelle lag über der Halle, wo Kaffee, Regenjacken und Zorn rochen, und hörte zu, wie die Frau mit dem Zopf und der ruhigen Stimme keine Befehle gab, sondern Wahrheit teilte, soweit Wahrheit teilbar war: Rui Almeida ist nicht der Schuldige, den man euch verkaufen will. Wasseranlage und Energie waren Ziele, nicht Unfälle. Ein Raunen ging durch die Halle. Die O-12-Frau am Rand schrieb nichts auf, was bei ihr fast ein Kompliment war.
 
 Draußen fuhr ein Zug in den Hafen ein, langsam, mit Containern voller Medikamente für die Klinik. Irgendwo an den Gleisen glänzte etwas Frisches im Regen, das nicht glänzen sollte. Vorn roch es, bevor er es sah: heißes Metall, ehrliche Arbeit und darunter Geduld. Othae sortierte Samen. Sshae zählte Namen. Die Zelle hatte eine Botschaftshälfte verbrannt, ein Botenhandy erbeutet und einen Befehl teilweise verweigert, und der Morgen verlangte schon die nächste Entscheidung, wie ein Hafen, der nie genug Hände hatte und trotzdem alle wegwerfen wollte.
 
@@ -546,7 +546,7 @@ Sie verhandelten in einer Halle, die nach Kaffee, Regenjacken und Zorn roch. Mar
 
 Ithil dachte an die verbrannte Botschaftshälfte, an Asche in einer Blechschale, an Ssaels bewahrte Hälfte an Sshaes Herz. „Hände, die unten bleiben“, flüsterte sie. „Wie unsere, wenn wir nicht eingreifen. Nur dass ihre Hände unten bleiben, um gehört zu werden, und unsere, um nicht gelöscht zu werden. Derselbe Stillstand, verschiedene Wahrheit. Kameras sehen beides gleich: nichts.“
 
-Die große Frau unten sagte Martas Namen, Paulos Namen, den Namen des Heloten, und die Halle wurde still auf eine Weise, die kein Befehl je erreicht hätte. Sshae zählte ihre eigenen Toten dagegen und fand, dass beide Listen sich ähnelten wie zwei Zellen im Regen: Namen, die man sagte, damit sie nicht verschwanden.
+Die Leutnantin unten sagte Martas Namen, Paulos Namen, den Namen des Heloten, und die Halle wurde still auf eine Weise, die kein Befehl je erreicht hätte. Sshae zählte ihre eigenen Toten dagegen und fand, dass beide Listen sich ähnelten wie zwei Zellen im Regen: Namen, die man sagte, damit sie nicht verschwanden.
 
 *Zustand: Information +1 (Arbeiter als Zeugen), Beziehung: Respekt für Marta und Paulo, Tarnung gut, Samen: Namen.*
 
@@ -584,7 +584,7 @@ Sshae schwieg lange. „Dann lernen wir von ihnen, was wir nicht werden. Und vie
 
 ## 147
 
-Die große Frau mit der ruhigen Stimme spielte die O-12-Frau und das ALEPH-Audit gegeneinander aus, weil beide sie beobachteten und beide Fehler machten. „Ihr Audit sagt, ich hätte einen Loyalitätskonflikt“, hörte Ithil sie sagen, ruhig wie ein Ventil, das Druck hält. „Ihre Beobachterin sagt, ich schütze Zivilisten. Beides stimmt. Nur die Deutung ist verschieden, und Deutung ist das, was Akten tun, wenn sie keine Namen kennen.“
+die Anführerin der Menschen spielte die O-12-Frau und das ALEPH-Audit gegeneinander aus, weil beide sie beobachteten und beide Fehler machten. „Ihr Audit sagt, ich hätte einen Loyalitätskonflikt“, hörte Ithil sie sagen, ruhig wie ein Ventil, das Druck hält. „Ihre Beobachterin sagt, ich schütze Zivilisten. Beides stimmt. Nur die Deutung ist verschieden, und Deutung ist das, was Akten tun, wenn sie keine Namen kennen.“
 
 Die O-12-Frau lächelte ihr geschlossenes Tür-Lächeln. „Diplomatische Tarnung heißt: Ich darf überall stehen und nirgends helfen. Aber ich darf Berichte schreiben, und Berichte sind Samen, die in fremder Erde aufgehen, wenn man sie richtig pflanzt. Daniel steht in meinem Bericht. Emil wird darin stehen, wenn es so weit ist. Namen, keine Unterschriften.“
 
@@ -614,7 +614,7 @@ Ithil dachte an die verbrannte Botschaftshälfte, an Asche in einer Blechschale,
 
 ## 149
 
-Er kam in der zweiten Nacht, als der Regen aufhörte und die Stille lauter wurde. Die junge Fusilierin stand am Tor, Paulo an den Ventilen, die große Frau mit der ruhigen Stimme im Schatten, der Mann mit dem Bart als Stimme im Ohr. Ithil lag über der Wasseranlage und sah alles, wie Zeugen alles sehen: zu viel, zu spät, mit Namen im Kopf, die gleich zu Toten werden würden.
+Er kam in der zweiten Nacht, als der Regen aufhörte und die Stille lauter wurde. Die junge Fusilierin stand am Tor, Paulo an den Ventilen, die Frau mit dem Zopf im Schatten, der Mann mit dem Bart als Stimme im Ohr. Ithil lag über der Wasseranlage und sah alles, wie Zeugen alles sehen: zu viel, zu spät, mit Namen im Kopf, die gleich zu Toten werden würden.
 
 Der Mann in Wartungsorange hinkte links. Er trug ein Modul wie das erste, klein, sauber, ohne Logo, und er ging nicht zum Tor. Er ging zu Paulo.
 
@@ -622,7 +622,7 @@ Der Mann in Wartungsorange hinkte links. Er trug ein Modul wie das erste, klein,
 
 Er sah sie an, überrascht, fast beleidigt, als hätte ein Möbelstück gesprochen. Dann griff er in die Jacke. Später würden alle sagen: Er griff nach einer Waffe. Später würde die junge Frau wissen: Es war eine Waffe, kurz und schwarz, und Paulo stand zwischen ihnen wie ein Vater, der eine fremde Tochter erkennt.
 
-Sie schoss zweimal. Der erste Schuss traf die Schulter, der zweite die Brust. Der Mann fiel, das Modul rollte über den Beton und blieb an Paulos Schuh liegen wie ein totes Tier. Die große Frau kniete, fühlte einen Puls, der schon aufhörte, eine Antwort zu sein, und las den Ausweis laut, weil Namen zuerst kamen, auch bei Toten: „Emil Kovac, achtunddreißig. Er heißt Emil Kovac.“ Die junge Frau wiederholte es, flüsternd, wie ein Gebet, das weh tut, und Ithil sagte den Namen mit, im Schatten, unsichtbar.
+Sie schoss zweimal. Der erste Schuss traf die Schulter, der zweite die Brust. Der Mann fiel, das Modul rollte über den Beton und blieb an Paulos Schuh liegen wie ein totes Tier. Die Leutnantin kniete, fühlte einen Puls, der schon aufhörte, eine Antwort zu sein, und las den Ausweis laut, weil Namen zuerst kamen, auch bei Toten: „Emil Kovac, achtunddreißig. Er heißt Emil Kovac.“ Die junge Frau wiederholte es, flüsternd, wie ein Gebet, das weh tut, und Ithil sagte den Namen mit, im Schatten, unsichtbar.
 
 Die Kamera über dem Becken hatte alles aufgezeichnet, was sie sehen sollte: Paulo, die junge Frau, den fallenden Mann, das Modul. Sie hatte die Zelle nicht aufgezeichnet, die im toten Winkel lag und den Namen sagte. Später würden Menschen den Film ansehen und sagen: Da war niemand sonst. Und sie würden recht haben, nach ihrer Akte. Und unrecht, nach allem, was zählt.
 
@@ -698,7 +698,7 @@ Unten sagte die O-12-Frau Emil Kovacs Namen noch einmal, vor allen Kameras, und 
 
 ## 154
 
-Ithil sah zu, wie die Menschen den Toten wegtrugen, und verstand etwas, für das ihre Ausbildung keine Worte hatte: Sie sagten seinen Namen. Immer wieder. Emil Kovac. Die junge Fusilierin weinte und sagte ihn. Die große Frau mit der ruhigen Stimme schrieb ihn. Der Mann mit dem Bart schrieb ihn in ein Buch aus Papier, als könnte Papier einen Toten festhalten.
+Ithil sah zu, wie die Menschen den Toten wegtrugen, und verstand etwas, für das ihre Ausbildung keine Worte hatte: Sie sagten seinen Namen. Immer wieder. Emil Kovac. Die junge Fusilierin weinte und sagte ihn. Die Frau mit dem Zopf und der ruhigen Stimme schrieb ihn. Der Mann mit dem Bart schrieb ihn in ein Buch aus Papier, als könnte Papier einen Toten festhalten.
 
 „Sie töten und dann bewahren sie den Namen“, flüsterte Ithil. „Ist das Heuchelei oder Glaube?“
 
@@ -714,11 +714,11 @@ Im Hafen brannten Lichter in Pfützen. Irgendwo weinte eine junge Frau um einen 
 
 ## 155
 
-Am dritten Morgen wurde Rui Almeida verhaftet — nicht von der großen Frau mit der ruhigen Stimme, sondern von einer Einheit, die niemand gerufen hatte und alle kannten: Hafenpolizei, frische Uniformen, ein Haftbefehl mit Ruis Namen und einer Unterschrift, die zu gut war.
+Am dritten Morgen wurde Rui Almeida verhaftet — nicht von der Frau mit der ruhigen Stimme, sondern von einer Einheit, die niemand gerufen hatte und alle kannten: Hafenpolizei, frische Uniformen, ein Haftbefehl mit Ruis Namen und einer Unterschrift, die zu gut war.
 
 Ithil lag über dem Hof und sah zu, wie Ana in der Kliniktür stand, das Baby auf der Hüfte, eine Ärztin neben ihr, und sagte: „Er hat Nein gesagt. Ich war nicht da, aber ich kenne ihn. Er hat Nein gesagt.“
 
-Rui sah die große Frau an, die Hände schon in Fesseln. „Sie haben mich benutzt und jetzt verraten sie mich, und alle glauben die Akte, weil die Akte sauberer ist als ich.“
+Rui sah die Frau an, die Hände schon in Fesseln. „Sie haben mich benutzt und jetzt verraten sie mich, und alle glauben die Akte, weil die Akte sauberer ist als ich.“
 
 Sshae spürte den Frost am Rand ihrer Gedanken, nicht als Befehl, als Erinnerung: *Beobachten. Nicht eingreifen. Keine Daten weitergeben. Der tote Briefkasten bleibt leer.* Sie dachte an die verbrannte Botschaftshälfte, an Asche in einer Blechschale, an Ssaels bewahrte Hälfte an ihrem Herz: *Zeuge, Namen bewahren.* Sie dachte an das Botenhandy in Ithils Hand, mit der Nachricht: *Familie Almeida. Druck erhöhen.* Sie dachte an Kharvok, der Beweis oder Ersatz verlangte, und an die EI, die Löschen Verfahren nannte.
 
@@ -734,7 +734,7 @@ Ithil sagte sie. Alle. Leise, vollständig, wie Regen auf Blättern.
 
 ## 156
 
-Sie bereiteten die Anhörung vor wie eine Mission: Ziel, Wege, Zeugen, Namen. Nur waren sie nicht die, die vorbereiteten. Sie lagen über einem Raum, der nach Kaffee, Papier und Angst roch, und hörten zu, wie Marta Ilves mit öligen Händen kam, Paulo Serra mit Tee für alle, ein Helot tropfend daneben, und die große Frau mit der ruhigen Stimme Namen aufschrieb, keine Unterschriften.
+Sie bereiteten die Anhörung vor wie eine Mission: Ziel, Wege, Zeugen, Namen. Nur waren sie nicht die, die vorbereiteten. Sie lagen über einem Raum, der nach Kaffee, Papier und Angst roch, und hörten zu, wie Marta Ilves mit öligen Händen kam, Paulo Serra mit Tee für alle, ein Helot tropfend daneben, und die Frau mit dem Zopf Namen aufschrieb, keine Unterschriften.
 
 „Und du?“, fragte Ithil.
 
@@ -742,7 +742,7 @@ Sie bereiteten die Anhörung vor wie eine Mission: Ziel, Wege, Zeugen, Namen. Nu
 
 Ithil dachte an die verbrannte Botschaftshälfte, an Asche in einer Blechschale, an Ssaels bewahrte Hälfte. „Hände, die unten bleiben“, flüsterte sie. „Zeugen, die aufstehen. Beides sind Botschaften ohne Briefkasten. Kameras sehen beides gleich: Menschen in einem Raum. Akten sehen beides gleich: Unterschriften. Nur Münder, die Namen sagen, sehen den Unterschied.“
 
-Die große Frau unten sagte Martas Namen, Paulos Namen, den Namen des Heloten, Ruis Namen, Emil Kovacs Namen, und der Raum wurde still auf eine Weise, die kein Befehl je erreicht hätte. Sshae zählte ihre eigenen Toten dagegen und fand, dass beide Listen sich ähnelten wie zwei Zellen im Regen.
+Die Leutnantin unten sagte Martas Namen, Paulos Namen, den Namen des Heloten, Ruis Namen, Emil Kovacs Namen, und der Raum wurde still auf eine Weise, die kein Befehl je erreicht hätte. Sshae zählte ihre eigenen Toten dagegen und fand, dass beide Listen sich ähnelten wie zwei Zellen im Regen.
 
 *Zustand: Information +1 (Zeugen mit Namen), Beziehung: Respekt für Marta und Paulo, Tarnung gut, Samen: Namen statt Unterschriften.*
 
@@ -768,7 +768,7 @@ Unten sagte die O-12-Frau Emil Kovacs Namen, Ruis Namen, den Namen, den sie zu s
 
 Der Mann mit dem Bart brachte eine Kopie des Papierbuchs zu einer Frau in der Klinik, wo sie Nachtdienst hatte und müde und klug aussah. „Hier“, hörte Ithil ihn sagen, durch Wände und Pausen, wie Zellen alles hörten. „Alles, was ich nachts tue, steht hier. Namen, Wallet, Muster, Emil, Rui. Wenn mir etwas geschieht, sag den Kindern, dass Papier nicht nach Hause telefoniert, aber Namen schon.“
 
-„Er hat Familie“, sagte Ithil. „Die Jüngste hat Fieber. Er sitzt hier und schreibt Namen ins Papier, während zu Hause ein Kind fiebert und seine Frau wartet. Ist er auch wegwerfbar? Für die große Frau? Für O-12? Für ALEPH, das emotionale Bindung für ineffizient hält?“
+„Er hat Familie“, sagte Ithil. „Die Jüngste hat Fieber. Er sitzt hier und schreibt Namen ins Papier, während zu Hause ein Kind fiebert und seine Frau wartet. Ist er auch wegwerfbar? Für die Anführerin der Menschen? Für O-12? Für ALEPH, das emotionale Bindung für ineffizient hält?“
 
 „Für ALEPH sind alle wegwerfbar, die Namen haben“, sagte Othae. „Namen sind ineffizient. Sie brauchen Zeit, sie brauchen Trauer, sie brauchen Pausen. Verfahren brauchen nur Unterschriften. Darum fürchten Verfahren Zeugen und lieben Kameras, die nichts zeigen.“
 
@@ -826,9 +826,9 @@ Othae sortierte Samen, ohne hinzusehen. „Ein Same, der gegen den Frost aufgeht
 
 ## 162
 
-Die große Frau mit der ruhigen Stimme führte sie offen zur Schleuse, keine Schatten, keine Lügen: Arbeiter mit Lampen, die junge Fusilierin mit gesichertem Gewehr, der Mann mit dem Bart mit dem Papierbuch, Rui in Fesseln zwischen ihnen, der die Tore kannte und sie schützen wollte, weil er sie verraten hatte und Verrat manchmal der Anfang von Zeugenschaft war, wenn man den Namen noch sagte.
+Die Frau mit dem Zopf und der ruhigen Stimme führte sie offen zur Schleuse, keine Schatten, keine Lügen: Arbeiter mit Lampen, die junge Fusilierin mit gesichertem Gewehr, der Mann mit dem Bart mit dem Papierbuch, Rui in Fesseln zwischen ihnen, der die Tore kannte und sie schützen wollte, weil er sie verraten hatte und Verrat manchmal der Anfang von Zeugenschaft war, wenn man den Namen noch sagte.
 
-Die Zelle folgte im Schatten, wo keine Kamera hinsah, weil Kameras immer dorthin sahen, wo Menschen es ihnen gesagt hatten. Ithil zählte Namen, wie Sshae Tote zählte, damit sie die Lebenden nicht vergaß: Marta, Paulo, der Helot, Ana, Rui, Emil, die junge Frau, der Mann mit dem Bart, die O-12-Frau, die große Frau, deren Namen sie nicht kannte und nicht kennen sollte. Namen zuerst. Auch bei Fremden. Gerade bei Fremden.
+Die Zelle folgte im Schatten, wo keine Kamera hinsah, weil Kameras immer dorthin sahen, wo Menschen es ihnen gesagt hatten. Ithil zählte Namen, wie Sshae Tote zählte, damit sie die Lebenden nicht vergaß: Marta, Paulo, der Helot, Ana, Rui, Emil, die junge Frau, der Mann mit dem Bart, die O-12-Frau, die Leutnantin, deren Namen sie nicht kannte und nicht kennen sollte. Namen zuerst. Auch bei Fremden. Gerade bei Fremden.
 
 Die Kamera über der Schleuse zeigte Arbeiter mit Lampen, eine junge Frau, einen Mann mit Papierbuch, Rui in Fesseln, einen jungen Mann mit Modul — und den leeren Raum, in dem die Zelle lag. Leer war eine Leistung. Leer war auch eine Lüge, die später in einem Bericht stehen würde: *Keine weiteren Personen anwesend.* Ithil dachte an die verbrannte Botschaftshälfte und an die bewahrte, und verstand, dass Zeugenschaft manchmal hieß, nicht im Bericht zu stehen und trotzdem den Namen zu sagen, wenn die Akte schwieg.
 
@@ -898,7 +898,7 @@ Die Kamera über der Schleuse hatte alles aufgezeichnet, was sie sehen sollte: A
 
 Am Morgen danach war der Hafen still wie nach einem Fieber. Kräne standen wie geduldige Tiere im ersten Licht, die Wasseranlage tickte leise, die Klinik hatte Wasser und Strom und Medikamente, und Babys schliefen, die nie wissen würden, wie knapp es war.
 
-Rui Almeida war frei — nicht unschuldig, nicht gerettet wie in einem Film, sondern Zeuge mit Auflagen, Schulden, einer Frau, die ihn liebte und wütend auf ihn war, und einer Tochter, die auf seiner Brust schlief. „Ich habe Nein gesagt“, sagte er zu der großen Frau mit der ruhigen Stimme. „Es reicht nicht. Aber es ist ein Anfang.“
+Rui Almeida war frei — nicht unschuldig, nicht gerettet wie in einem Film, sondern Zeuge mit Auflagen, Schulden, einer Frau, die ihn liebte und wütend auf ihn war, und einer Tochter, die auf seiner Brust schlief. „Ich habe Nein gesagt“, sagte er zu der Frau mit dem Zopf. „Es reicht nicht. Aber es ist ein Anfang.“
 
 „Anfänge sind alles, was wir haben“, sagte sie. „Der Rest ist Arbeit.“
 
@@ -914,7 +914,7 @@ Die O-12-Frau packte einen kleinen Koffer, diplomatisch, lästig, nass geworden 
 
 ## 168
 
-Sie trafen sich, ohne es zu planen, an dem Ort, an dem alles begonnen hatte: vor einem Container, der warm war, obwohl er kalt sein sollte. Die große Frau mit der ruhigen Stimme mit Tee, der schon weich im Pappbecher wurde. Der Mann mit dem Bart mit dem Papierbuch. Die junge Fusilierin mit leeren Händen und einem Namen im Kopf. Die O-12-Frau mit einem Koffer und keinem Posten mehr, aber mit einer Bilanz, die stimmte.
+Sie trafen sich, ohne es zu planen, an dem Ort, an dem alles begonnen hatte: vor einem Container, der warm war, obwohl er kalt sein sollte. Die Frau mit dem Zopf und der ruhigen Stimme mit Tee, der schon weich im Pappbecher wurde. Der Mann mit dem Bart mit dem Papierbuch. Die junge Fusilierin mit leeren Händen und einem Namen im Kopf. Die O-12-Frau mit einem Koffer und keinem Posten mehr, aber mit einer Bilanz, die stimmte.
 
 Die Zelle hörte aus dem Schatten zu, wo kein Mensch stand und keine Kamera hinsah, weil Kameras immer dorthin sahen, wo Menschen es ihnen gesagt hatten.
 
@@ -924,6 +924,6 @@ Sshae legte die Hand an ihr Herz, wo Ssaels bewahrte Botschaftshälfte lag: *Zeu
 
 Ithil sagte die Namen, alle, leise, vollständig, wie Regen auf Blättern: Rui, Ana, Emil, Jonas, Marta, Paulo, Daniel, die Tochter ohne bekannten Namen, der Junge mit gelber Jacke, Vorns Partnerin, deren Name nur Vorn und Sshae kannten. Othae nickte, als wäre das ein Samen. Vielleicht war es einer. Vielleicht waren Samen nur Namen, die man in die Erde legte, statt sie in Akten zu löschen, und die Zelle hatte gerade einen gepflanzt, im Schatten eines warmen Containers, vor Kameras, die nichts zeigten, und Akten, die nichts wussten.
 
-*Zustand: Akt 3 endet, Samen als Zeichen, neue Anwerbung läuft, O-12-Frau verfügbar, Zelle verzichtbar und noch da, Namen bewahrt.*
+*Zustand: Diese Nacht endet, Samen als Zeichen, neue Anwerbung läuft, O-12-Frau verfügbar, Zelle verzichtbar und noch da, Namen bewahrt.*
 
 **[Weiter → 169]**

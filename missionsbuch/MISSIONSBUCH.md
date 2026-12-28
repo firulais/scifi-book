@@ -1,22 +1,22 @@
-# Der warme Container — Missionsbuch
+# Open or Burn — Missionsbuch
 
 ## Das Buch spielen
 
-**Band 1 der Infinity-Fan-Reihe · Autor: unclesrouge**
+**Playable Books Human Sphere · Band 1: Open or Burn · Autor: unclesrouge**
 
 *Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Grafiken. Keine offiziellen Logos, Artworks, Miniaturenfotos, Profile oder Regeltexte. Infinity und alle Fraktionsnamen sind Marken beziehungsweise geistiges Eigentum von Corvus Belli. Dieses Buch ist nicht von Corvus Belli herausgegeben oder geprüft.*
 
-Dieses Missionsbuch gehört zum Roman *Der warme Container*. Der Roman erzählt die Menschen. Dieses Buch macht aus jedem Akt eine Mission, die zwei Spieler mit ihren Figuren spielen können — PanOceania gegen Shasvastii, immer mit zweiter Sicht und immer mit einer dritten Kraft, dem Auto-Player, der seine eigenen Ziele verfolgt.
+Dieses Missionsbuch gehört zu Band 1, *Open or Burn*. Der Roman erzählt dieselbe Nacht zweimal: aus Maras Sicht bei PanOceania und aus Sshaes Sicht bei den Shasvastii. Dieses Buch macht aus jedem der fünf Akte eine Mission für zwei Spieler — PanOceania gegen Shasvastii, immer mit zweiter Sicht und immer mit einer dritten Kraft, dem Auto-Player, der seine eigenen Ziele verfolgt. Akt 1 und Mission 1 heißen *Der warme Container*; das ist der Anfang der Nacht, nicht der Titel des Bandes.
 
-Du brauchst den Roman nicht gelesen zu haben, um zu spielen. Aber wenn du ihn gelesen hast, weißt du, warum Rui weint, warum Denis ein Papierbuch führt, warum Ithil Regen in einer Phiole trägt und warum ein Sieg ohne Rechnung bei uns kein Sieg ist.
+Du brauchst den Roman nicht gelesen zu haben, um zu spielen. Briefing und zweite Sicht verraten aber, worum es im jeweiligen Akt geht. Wer zuerst lesen will, spielt die Mission danach; wer zuerst spielt, liest den Akt mit dem Zustand, den der Tisch hinterlassen hat. Wenn du den Roman kennst, weißt du, warum Rui weint, warum Denis ein Papierbuch führt, warum Ithil Regen in einer Phiole trägt und warum ein Sieg ohne Rechnung bei uns kein Sieg ist.
 
 ## So wird eine Mission gespielt
 
 1. **Lesen.** Lest den Roman-Akt oder nur Briefing und zweite Sicht der Mission. Die zweite Sicht ist kein Schmuck: Sie sagt euch, was die andere Seite fürchtet und was sie zu verlieren hat.
-2. **Listen wählen.** 150 Punkte für die Geschichte, 300 für das volle Spiel. Die benannten Figuren sind die Menschen aus dem Roman und bekommen ihre Rollen in euren Listen; alles andere ist Verstärkung und Statisten für den Tisch, austauschbar durch eigene Modelle. Dieses Buch kopiert keine Profile und keine Regeltexte.
+2. **Listen wählen.** Für jede Mission und jedes Team gibt es eine 150er- und eine 300er-Liste: 150 Punkte für die Geschichte, 300 für das volle Spiel. Die benannten Kernfiguren sind die Menschen aus dem Roman; die Verstärkung füllt die Liste auf das Punktelimit auf. Auch sie besteht aus Figuren mit Namen und Sheets, nicht aus namenlosem Füllmaterial — am Tisch darfst du sie durch eigene Modelle ersetzen. Dieses Buch kopiert keine Profile und keine Regeltexte; Punkte und Profile stehen in der offiziellen Army beziehungsweise in der jeweiligen Liste.
 3. **Aufstellen.** Stellt nach der Karte der Mission auf und platziert Zivilisten und Auto-Player dort, wo die Mission sie vorsieht. Sie sind Menschen mit Namen, keine Dekoration.
 4. **Spielen.** Drei Runden, wenn nichts anderes steht. Ziele statt Vernichtung: Zielpunkte entscheiden, nicht Abschüsse. Spezialisten bedienen Konsolen, Tresore und Datenkerne; Zivilisten werden per CivEvac herausgebracht, Verletzte und medizinische Behälter per CASEVAC in Sicherheit gebracht.
-5. **Classified.** Jede Seite zieht vor der Mission geheim ein Classified Objective. Es zählt einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in der Kampagnenwertung mit.
+5. **Classified.** Jede Seite wählt oder zieht vor der Mission geheim genau ein Classified Objective. Die bei der Mission genannte Alternative ersetzt das fraktionseigene Ziel, sie kommt nicht dazu. Erfüllt zählt es genau einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in der Kampagnenwertung mit.
 6. **Auto-Player.** Die dritte Kraft handelt am Ende der ersten und zweiten Runde nach der Tabelle der Mission. Niemand steuert sie, alle müssen mit ihr rechnen.
 7. **Ausgang eintragen.** Lest die Ausgangsstufen und tragt den Zustand ein: Alarmstufe, Ruf, Schulden, Beziehungen, psychische Belastung, Andenken und Gedenkliste. Ausgang und Zustand gehen in die nächste Mission, den nächsten Akt und den Folgeband. Kein Tod ohne Namen, kein Sieg ohne Rechnung.
 
@@ -25,7 +25,7 @@ Du brauchst den Roman nicht gelesen zu haben, um zu spielen. Aber wenn du ihn ge
 Die Missionen folgen dem Rahmen, den aktuelle ITS-Saisons setzen, hier in eigenen Worten und ohne Regeltext-Kopie:
 
 - **Objective Points statt Vernichtung.** Wer mehr Ziele erreicht, gewinnt die Mission. Ein Team kann den Kampf verlieren und die Mission gewinnen. Ein Team kann alle Gegner ausschalten und trotzdem verlieren, weil das Kind, der Ledger oder der Name weg ist.
-- **Classified Objectives.** Jede Seite zieht vor der Mission geheim ein Zusatziel aus der Liste der Mission oder würfelt es aus. Es zählt einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in die Kampagnenwertung mit. Intrige beginnt damit, dass niemand alles weiß.
+- **Classified Objectives.** Jede Seite wählt oder zieht vor der Mission geheim genau ein Zusatzziel aus den Angaben der Mission. Es zählt höchstens einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in die Kampagnenwertung mit. Intrige beginnt damit, dass niemand alles weiß.
 - **Specialist Troops.** Nur Spezialisten können Konsolen, Tresore, Datenkerne und medizinische Behälter sicher bedienen: Hacker, Ingenieure, Ärzte, Beobachter und vergleichbare Rollen eurer Listen. Fehlt der Spezialist, steigt die Zielzahl oder der Weg schließt sich. Das ist keine Strafe. Das ist der Grund, warum Denis nachts wach ist.
 - **CivEvac.** Zivilisten werden nicht erschossen, sie werden herausgebracht. Eine Figur in Kontakt mit einem Zivilisten kann ihn begleiten; der Zivilist bleibt bei ihr, bis sie ihn absetzt oder selbst ausfällt. Maximal zwei Zivilisten je Begleiter. Wer einen Zivilisten als Schild benutzt, verliert Ruf — und trägt es ins Zustandsblatt ein.
 - **CASEVAC.** Verletzte und medizinische Behälter — Noas Silk-Charge, ein verwundeter Kamerad — müssen zu einem Abholpunkt gebracht werden. Der Behälter ist kein Gepäck. In ihm ist ein Leben mit Namen.
@@ -71,31 +71,39 @@ Intrigen sind menschlich: Geldnot, Schulden, Familie, Krankheit, Liebe, Ehrgeiz,
 
 ## Teams und Figuren
 
-Nehmt eure eigenen Listen. Die folgenden Rollen sind Vorschläge, keine Profile.
+Nehmt die vorbereiteten Listen oder baut eigene. Die folgenden Rollen sind Vorschläge, keine Profile.
 
-Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstärkung für den Tisch: Einheiten, die deine Armee auf 150 oder 300 Punkte bringen, aber keine Romanfiguren sind. Du darfst sie durch eigene Modelle ersetzen, die Geschichte bleibt dieselbe. Die 150er-Liste ist die kleine Fassung: Ihr Kern sind die Figuren aus dem Akt, der Rest füllt auch dort auf 150 Punkte auf. Wer nur die Geschichte spielen will, nimmt die 150er-Liste.
+Jede Mission hat je Team eine 150er- und eine 300er-Liste. Die 150er-Liste ist die kleine Fassung für die Geschichte: Mara, Denis und Lina beziehungsweise Sshae, Vorn, Ithil und Othae bilden den Kern, benannte Verstärkung füllt sie exakt auf 150 Punkte auf. Die 300er-Liste behält denselben Kern und bringt mehr Verstärkung auf den Tisch. Wer nur die Geschichte spielen will, nimmt 150 Punkte; wer das volle Spiel will, nimmt 300. In beiden Fällen gilt: Verstärkung sind Statisten mit Namen, Werdegang und Sheet — im Roman stehen sie als die anderen, der Rest, die Verstärkung im Hintergrund des Akts, ohne dass der Roman ihre Einheit festlegt. Am Tisch bekommen sie die Rolle ihrer Liste. Ihr dürft sie durch eigene Modelle ersetzen; ihre Namen und ihr Preis bleiben.
 
-**PanOceania — Maras Team.** Mara Voss als Anführerin, Denis Adeyemi als Hacker-Spezialist, Lina Park als Fusilierin, dazu eure Figuren als Verstärkung. Hauptmann Ibarra bleibt meist Stimme über Funk; wenn er auf dem Tisch steht, ist etwas schiefgegangen. Tomas ist Zivilist, nie Zielscheibe.
+Die Charakter-Sheets im Anhang gehören zu diesen Figuren: Kernfiguren, Auto-Player, Zivilisten und Verstärkung. Was auf einem Sheet steht — Rolle, Beziehungen, Zeitlinie — gilt auch hier. Wenn eine Figur am Tisch fällt, wird sie nicht durch eine namenlose Kopie ersetzt: Sie kommt mit Namen auf die Gedenkliste, und die nächste Mission wird mit dem gespielt, was übrig ist.
 
-**Shasvastii — Sshaes Zelle.** Sshae als Anführerin, Vorn als getarnter Beobachter, Ithil als junge Spezialistin, der Samenwächter als Träger dessen, was übrig bleiben soll. Sie sind keine Monster. Sie haben Namen, Tote und einen Befehl, der sich falsch anfühlt.
+**PanOceania — Maras Team.** Mara Voss als Anführerin und Lieutenant, Denis Adeyemi als Hacker-Spezialist, Lina Park als Fusilierin, dazu benannte Verstärkung. Hauptmann Esteban Ibarra ist in Mission 1 nur Stimme über Funk und steht erst in den 300er-Listen der Missionen 2 bis 5 selbst auf dem Tisch; in den 150er-Listen bleibt er der Chef, der Befehle gibt und Rechnungen unterschreibt. Tomas Voss ist Zivilist, nie Zielscheibe.
 
-**Auto-Player und Zivilisten.** Yara und Noa, Rui Almeida, Dr. Samir Haddad, Mei-Lin Zhao, Claire Vasseur, Selin, Aisha, June als Stimme in Nachrichten. Stellt sie als Zivilisten, HVT oder Marker auf. Ihre Figuren dürfen aus jeder Fraktion eurer Sammlung kommen; wichtig ist, dass sie Namen haben.
+**Shasvastii — Sshaes Zelle.** Sshae als Anführerin und Lieutenant, Vorn als getarnter Beobachter, Ithil als junge Spezialistin und Othae, der Samenwächter, als Träger dessen, was übrig bleiben soll. Maras Team kennt Othaes Namen im Roman nicht; am Tisch darf er auf dem Marker stehen, in der Geschichte bleibt er für PanOceania der Samenwächter. Sie sind keine Monster. Sie haben Namen, Tote und einen Befehl, der sich falsch anfühlt.
+
+**Auto-Player und Zivilisten.** Yara und Noa Solano, Rui Almeida, Dr. Samir Haddad, Mei-Lin Zhao, Claire Vasseur, Selin Yilmaz, Aisha Adeyemi und June Alvarez als Stimme in Nachrichten. Stellt sie als Zivilisten, HVT oder Marker auf; sie gehören zu keiner der beiden Listen und kosten keine Listenpunkte. Ihre Figuren dürfen aus jeder Fraktion eurer Sammlung kommen; wichtig ist, dass sie Namen haben. Kinder sind nie Spielfiguren und nie Ziele: Noa wird begleitet und geschützt, nicht eingesetzt.
+
+### Was die Figuren erinnern
+
+Die Nacht in Porto Azul spielt in der Gegenwart der Human Sphere, nach Paradiso, Flamestrike, Uprising und Wotan — aber nicht jede Figur war überall dabei. Mara kennt Paradiso aus Ausbildung und Akten, Lina den Uprising aus Nachrichten und dem Schweigen ihres Vaters, Ibarra Wotan aus Erzählungen, die er nie ganz erzählt. Sshaes Zelle kennt den Krieg gegen die EI als Luft, die man atmet. Nehmt diese Erinnerungen als Ton, nicht als Dienstgrade: Wer im Roman nur davon gehört hat, wird am Tisch nicht zum Veteranen eines Ereignisses, das er nicht erlebt hat.
 
 ## Übersicht der fünf Missionen
 
-| Mission | Akt | Challenge | Auto-Player | Kernziel |
-|---|---|---|---|---|
-| 1 Der warme Container | 1 | observieren / öffnen / besorgen | Rui Almeida | Container, Yara und Noa |
-| 2 Die Klinik ohne Namen | 2 | holen | Mei-Lin Zhao | Ledger und Behandlungsdaten |
-| 3 Wegwerfagenten | 3 | schützen / zerstören | Claire Vasseur / ALEPH | Infrastruktur und Ruis Familie |
-| 4 Samen | 4 | observieren / besorgen | Mei-Lin / ALEPH | Toter Briefkasten und der Name |
-| 5 Was rettet und tötet | 5 | zerstören / retten | Claire und Haddad | Silk-Charge und Datenkern |
+| Mission | Akt (PanO / Shasvastii) | Challenge | Auto-Player | Kernziel | Maximum je Seite |
+|---|---|---|---|---|---|
+| 1 Der warme Container | 1 Der warme Container / Die, die schon da waren | observieren / öffnen / besorgen | Rui Almeida | Container, Yara und Noa | 11 |
+| 2 Die Klinik ohne Namen | 2 Die Klinik ohne Namen / Was Menschen heilen | holen | Mei-Lin Zhao | Ledger und Behandlungsdaten | 11 |
+| 3 Wegwerfagenten | 3 Wegwerfagenten / Wegwerfvolk | schützen / zerstören | Claire Vasseur / ALEPH-Audit | Infrastruktur und Ruis Familie | 11 |
+| 4 Samen | 4 Samen / Samen | observieren / besorgen | Mei-Lin Zhao / ALEPH-Spur | Toter Briefkasten und der Name | 11 |
+| 5 Was rettet und tötet | 5 Was rettet und tötet / Was tötet und rettet | zerstören / retten | Claire Vasseur und Dr. Haddad | Silk-Charge und Datenkern | 11 |
+
+Jede Mission ist gleich viel wert: Primärziele 6 Punkte, Sekundärziele 4 Punkte, Classified 1 Punkt — zusammen 11 je Seite und Mission, über fünf Missionen also höchstens 55. Ein Ziel zählt nur einmal: Wer es erfüllt beziehungsweise am Ende kontrolliert, bekommt die Punkte; beide Seiten können dasselbe Ziel nicht doppelt kassieren. Nur wo eine Mission es ausdrücklich sagt — etwa beim Schutz des Samenbehälters — kann auch die Seite punkten, die etwas bewahrt statt es zu stehlen.
 
 ---
 
 # Mission 1 — Der warme Container
 
-*Akt 1 des Romans. Hafen von Porto Azul, 23:40 Uhr, Regen.*
+*Akt 1 des Romans — PanOceania: Der warme Container, Shasvastii: Die, die schon da waren. Hafen von Porto Azul, 23:40 Uhr, Regen.*
 
 ## Zweite Sicht
 
@@ -115,7 +123,7 @@ Spielfeld 48 × 48 Zoll, Hafen: Containerreihen, Zollbüro, Kran, Lagerhalle, Ka
 
 - **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
 - **Aufstellungszonen:** PanO Süd, Shasvastii Nord, je 12 Zoll.
-- **Ziele auf der Karte:** warmer Container Mitte mit Konsole und Silk-Behältern, Zollplombe/Kamera am Zollbüro.
+- **Ziele auf der Karte:** warmer Container in der Mitte mit P1 Konsole und P2 Silk-Behältern; S1 Zollplombe und S2 Kamera sind die beiden Marker des zweiten Sekundärziels, Yara und Noa das erste.
 - **Auto-Player und Zivilisten:** Rui am Zollbüro (Auto-Player), Yara und Noa verdeckt im Container. Marker mit Namen stellen, nicht als Dekoration.
 - **Gelände und Nachbau:** Containerreihen als Sichtblocker, Kran und Lagerhalle als hohe Deckung, Kaimauer als Spielfeldrand; Nachbau: Kisten/Container, ein Bürohaus, ein Kran oder Turm. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
@@ -123,17 +131,17 @@ Spielfeld 48 × 48 Zoll, Hafen: Containerreihen, Zollbüro, Kran, Lagerhalle, Ka
 
 ## Ziele und Zielpunkte
 
-**Primärziel, je 3 Punkte:** Den Container mit einem Spezialisten öffnen und die Konsole sichern. Die Silk-Behälter unbeschädigt in die eigene Aufstellungszone bringen oder am Container sichern.
+**Primärziele, zwei Ziele zu je 3 Punkten:** Den Container mit einem Spezialisten öffnen und die Konsole sichern. Die Silk-Behälter unbeschädigt in die eigene Aufstellungszone bringen oder am Container sichern.
 
-**Sekundärziele, je 2 Punkte:** Yara und Noa per CivEvac in Sicherheit bringen. Die Zollplombe oder Kameraaufzeichnung besorgen, bevor sie gelöscht wird.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:** Yara und Noa per CivEvac in Sicherheit bringen. Die Zollplombe oder die Kameraaufzeichnung besorgen, bevor sie gelöscht wird — auf der Karte sind das die beiden Marker S1 und S2 für dasselbe Ziel, nicht zwei Ziele.
 
-**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Ruis Namen aus der Sache heraushalten. Shasvastii: Maras Gesicht und Stimme aufzeichnen, ohne gesehen zu werden. Alternativ: Niemand stirbt in dieser Mission.
+**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Ruis Namen aus der Sache heraushalten. Shasvastii: Gesicht und Stimme der PanO-Anführerin aufzeichnen, ohne gesehen zu werden. Alternativ: Niemand stirbt in dieser Mission.
 
-**Gesamt:** maximal 10 Zielpunkte je Seite.
+**Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
 ## Ablauf
 
-Drei Runden. In Runde 1 ist der Container geschlossen; Spezialisten können die Konsole erreichen, Zielzahl 12, gesenkt durch Gespräche und Informationen. Ab Runde 2 kann der Container geöffnet sein; dann erscheinen Yara und Noa als Zivilisten. Ab Runde 3 steigt die Alarmstufe jede Runde um 1, wenn Kameras nicht gesichert sind.
+Drei Runden. In Runde 1 ist der Container geschlossen; Spezialisten können die Konsole erreichen, Zielzahl 12, gesenkt durch Gespräche und Informationen. Ab Runde 2 kann der Container geöffnet sein; dann erscheinen Yara und Noa als Zivilisten. In Runde 3 steigt die Alarmstufe um 1, wenn die Kameras bis dahin nicht gesichert sind.
 
 ## Auto-Player: Rui Almeida
 
@@ -150,7 +158,7 @@ Denis oder ein Hacker-Spezialist an der Konsole, ein Arzt oder Sanitäter bei No
 ## Ausgangsstufen
 
 - **Vorschrift:** Container gemeldet, Behälter beschlagnahmt, Yara verschwindet in einem System. Ruf PanO steigt, Gewissen sinkt, eine Schuld bleibt offen.
-- **Preis:** Yara und Noa gerettet, Aufzeichnung gelöscht, Denis trägt es in sein Papierbuch ein. Folgeband: Die Klinik ohne Namen kennt euren Namen.
+- **Preis:** Yara und Noa gerettet, Aufzeichnung gelöscht, Denis trägt es in sein Papierbuch ein. Mission 2 beginnt damit, dass die Klinik ohne Namen euren Namen kennt.
 - **Samen:** Shasvastii sichern den Namen, ohne ein Kind zu opfern. Ithil stellt eine Frage, die sie nicht mehr loslässt.
 - **Asche:** Container brennt, Behälter verloren, jemand mit Namen stirbt. Gedenkliste ausfüllen. Der Roman geht weiter, aber anders.
 
@@ -160,7 +168,7 @@ Denis oder ein Hacker-Spezialist an der Konsole, ein Arzt oder Sanitäter bei No
 
 # Mission 2 — Die Klinik ohne Namen
 
-*Akt 2 des Romans. Eine Klinik, die es offiziell nicht gibt.*
+*Akt 2 des Romans — PanOceania: Die Klinik ohne Namen, Shasvastii: Was Menschen heilen. Eine Klinik, die es offiziell nicht gibt.*
 
 ## Zweite Sicht
 
@@ -168,19 +176,19 @@ Sshae las den Namen im Ledger nur einmal. Dann nie wieder laut. Ein Name, der ni
 
 ## Briefing
 
-Holt das Ledger der Klinik ohne Namen: Behandlungsdaten, Silk-Käufe, wer für wen zahlt. Bevor es jemand anderes holt. Dr. Haddad rettet und verkauft, beides. Selin arbeitet dort. Aisha hat Nachtdienst. Jede Tür, die ihr öffnet, hat ein Gesicht dahinter.
+Holt das Ledger der Klinik ohne Namen: Behandlungsdaten, Silk-Käufe, wer für wen zahlt. Bevor es jemand anderes holt. Dr. Haddad rettet und verkauft, beides. Selin Yilmaz arbeitet dort. Aisha Adeyemi hat Nachtdienst. Jede Tür, die ihr öffnet, hat ein Gesicht dahinter.
 
 Die Shasvastii suchen denselben Ledger, weil darin ein Name steht, der ihre Toten verkauft.
 
 ## Schauplatz und Aufstellung
 
-Klinikinneres: Empfang, Wartezimmer, Behandlungsräume, Büro mit Tresor, Kühlraum, Hinterausgang. Enges Gelände, viele Türen, Zivilisten in Warte- und Behandlungsräumen. PanOceania beginnt am Empfang oder Hinterausgang, Shasvastii getarnt im Inneren oder am Kühlraum.
+Klinikinneres: Empfang, Wartezimmer, Behandlungsräume, Büro mit Tresor, Kühlraum, Hinterausgang. Enges Gelände, viele Türen, Zivilisten in Warte- und Behandlungsräumen. PanOceania stellt in der südlichen Zone am Empfang auf, die Shasvastii in der nördlichen Zone an Hinterausgang und Kühlraum; getarnte Modelle folgen den Regeln eurer Listen, sie stehen nicht schon im Inneren.
 
 ### Karte beschreiben und nachbauen
 
 - **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
-- **Aufstellungszonen:** PanO Empfang oder Hinterausgang, Shasvastii getarnt innen/Kühlraum.
-- **Ziele auf der Karte:** Tresor im Büro, Ledger, Behandlungsdaten, Silk-Charge im Kühlraum.
+- **Aufstellungszonen:** PanOceania Süden/Empfang, Shasvastii Norden/Hinterausgang und Kühlraum, je 12 Zoll wie auf der Karte.
+- **Ziele auf der Karte:** P1 Tresor/Ledger im Büro, P2 Behandlungsdaten, S2 Silk-Charge im Kühlraum; S1 Dienstplan ist kein eigenes Ziel, sondern einer der Vorteile, die die Tresor-Zielzahl senken. Haddad ist das zweite Sekundärziel.
 - **Auto-Player und Zivilisten:** Mei-Lin (Auto-Player), Patienten in Warte-/Behandlungsräumen. Marker mit Namen stellen, nicht als Dekoration.
 - **Gelände und Nachbau:** enge Räume, viele Türen, Empfang/Wartezimmer/Behandlungsräume/Kühlraum als Zimmer; Nachbau: Gebäudegrundriss mit Wänden und Türen, Kühlraum als abgetrennter Raum. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
@@ -188,11 +196,13 @@ Klinikinneres: Empfang, Wartezimmer, Behandlungsräume, Büro mit Tresor, Kühlr
 
 ## Ziele und Zielpunkte
 
-**Primärziel, je 3 Punkte:** Tresor mit Spezialist öffnen und Ledger sichern, Zielzahl 14, gesenkt durch Selins Vertrauen, Aishas Dienstplan, Mei-Lins Code, Denis am Server, Lina draußen — jeder Vorteil minus 2. Behandlungsdaten aus dem Behandlungsraum kopieren, ohne Patienten zu gefährden.
+**Primärziele, zwei Ziele zu je 3 Punkten:** Tresor mit Spezialist öffnen und Ledger sichern, Zielzahl 14, gesenkt durch Selins Vertrauen, Aishas Dienstplan, Mei-Lins Code, Denis am Server, Lina draußen — jeder Vorteil minus 2. Behandlungsdaten aus dem Behandlungsraum kopieren, ohne Patienten zu gefährden.
 
-**Sekundärziele, je 2 Punkte:** Eine Silk-Charge unbeschädigt aus dem Kühlraum bringen. Haddad lebend und sprechend herausbringen, CivEvac oder freiwillig.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:** Eine Silk-Charge unbeschädigt aus dem Kühlraum bringen. Haddad lebend und sprechend herausbringen, CivEvac oder freiwillig.
 
 **Classified Objectives, geheim, je 1 Punkt:** PanOceania: Tomas' Behandlungsnummer aus dem Ledger entfernen oder sichern, bevor Ibarra sie sieht. Shasvastii: Den nicht-menschlichen Namen löschen, ohne den Rest des Ledgers zu zerstören.
+
+**Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
 ## Ablauf
 
@@ -223,7 +233,7 @@ Hacker am Tresor und Server, Arzt bei Patienten und Silk-Charge, Beobachter am D
 
 # Mission 3 — Wegwerfagenten
 
-*Akt 3 des Romans. Hafen, Sabotage, Menschen als Wegwerfware.*
+*Akt 3 des Romans — PanOceania: Wegwerfagenten, Shasvastii: Wegwerfvolk. Hafen, Sabotage, Menschen als Wegwerfware.*
 
 ## Zweite Sicht
 
@@ -237,13 +247,13 @@ Die Shasvastii wollen wissen, ob ihre Zelle auf der Liste der Wegwerfbaren steht
 
 ## Schauplatz und Aufstellung
 
-Hafen mit drei Infrastrukturknoten: Kransteuerung, Energie, Wasser. Zollhof, Arbeiterbereich, Tor 3. Zivilisten: Arbeiter mit Namen, Rui und seine Familie. PanOceania am Tor, Shasvastii an Kran und Lagerhallen.
+Hafen mit drei Infrastrukturknoten: Kransteuerung, Energie, Wasser. Zollhof, Arbeiterbereich, Tor 3. Zivilisten: Arbeiter mit Namen, Rui und seine Familie. PanOceania stellt in der südlichen Zone an Tor 3 auf, die Shasvastii in der nördlichen an Kran und Lagerhallen.
 
 ### Karte beschreiben und nachbauen
 
 - **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
-- **Aufstellungszonen:** PanO Tor 3, Shasvastii Kran und Lagerhallen.
-- **Ziele auf der Karte:** drei Infrastrukturknoten Kransteuerung, Energie, Wasser, Beweise im Zollbüro.
+- **Aufstellungszonen:** PanOceania Süden/Tor 3, Shasvastii Norden/Kran und Lagerhallen, je 12 Zoll wie auf der Karte.
+- **Ziele auf der Karte:** R1 Kransteuerung, R2 Energie und R3 Wasser als Resilience-Knoten; S1 Beweise im Zollbüro und Rui mit Familie als Sekundärziele.
 - **Auto-Player und Zivilisten:** Claire/Audit (Auto-Player), Arbeiter, Rui und Familie. Marker mit Namen stellen, nicht als Dekoration.
 - **Gelände und Nachbau:** Hafen mit Zollhof, Arbeiterbereich, drei markierten Knoten; Nachbau: drei Konsolen/Marker verteilt, Container und Hallen dazwischen. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
@@ -251,11 +261,13 @@ Hafen mit drei Infrastrukturknoten: Kransteuerung, Energie, Wasser. Zollhof, Arb
 
 ## Ziele und Zielpunkte
 
-**Primärziel, Resilience Operations, je Knoten 2 Punkte:** Am Ende jeder Runde zählt, wer Kran, Energie und Wasser kontrolliert und ob sie funktionieren. Maximal 6 Punkte über drei Runden, verteilt nach Kontrolle und Reparatur durch Spezialisten.
+**Primärziele, Resilience Operations, drei Knoten zu je 2 Punkten:** Kransteuerung, Energie und Wasser. Am Ende jeder Runde prüft ihr, wer jeden Knoten kontrolliert und ob er noch funktioniert; Sabotage und Reparatur durch Spezialisten verändern diesen Zustand. Die Punkte gibt es einmal am Missionsende: 2 Punkte je Knoten an die Seite, die ihn dann kontrolliert und funktionsfähig hält — höchstens 6 Punkte, nicht 6 je Runde.
 
-**Sekundärziele, je 2 Punkte:** Beweise im Zollbüro besorgen. Rui und seine Familie per CivEvac in Sicherheit bringen.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:** Beweise im Zollbüro besorgen. Rui und seine Familie per CivEvac in Sicherheit bringen.
 
 **Classified Objectives, geheim, je 1 Punkt:** PanOceania: Lina tötet niemanden in dieser Mission. Shasvastii: Vorns Partnerin finden — oder beweisen, dass sie nicht mehr schreibt. Alternativ: Das Sabotagegerät zerstören, ohne den Kran zu zerstören.
+
+**Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
 ## Ablauf
 
@@ -276,7 +288,7 @@ Ingenieur an Kran, Energie und Wasser. Hacker an der Steuerung. Arzt bei Verletz
 ## Ausgangsstufen
 
 - **Vorschrift:** Hafen gesichert, Rui verhaftet, Claire zufrieden, Audit falsch und glücklich.
-- **Preis:** Familie gerettet, Beweise kopiert, Linas erster Toter bleibt ein Name und kein Triumph.
+- **Preis:** Familie gerettet, Beweise kopiert — und falls in dieser Nacht jemand durch Linas Hand stirbt, bleibt er ein Name und kein Triumph.
 - **Samen:** Shasvastii beweisen, dass auch sie weggeworfen werden sollten. Sshae und Mara sehen sich zum ersten Mal als Spiegel.
 - **Asche:** Kran fällt, Knoten brennen, Arbeiter sterben mit Namen auf eurer Gedenkliste.
 
@@ -286,24 +298,24 @@ Ingenieur an Kran, Energie und Wasser. Hacker an der Steuerung. Arzt bei Verletz
 
 # Mission 4 — Samen
 
-*Akt 4 des Romans. Dschungelrand, toter Briefkasten, ein Name.*
+*Akt 4 des Romans — beide Sichten: Samen. Dschungelrand, toter Briefkasten, ein Name.*
 
 ## Zweite Sicht
 
-Der Befehl kam ohne Stimme. *Lösche den Namen aus dem Ledger. Zeugen sind gleichgültig.* Ithil lachte über einen Käfer, der sein Haus trug. Der Samenwächter prüfte die Versiegelung, zweimal, wie ein Gebet. Sshae kaufte Zeit mit einer Antwort, die keine war.
+Der Befehl kam ohne Stimme. *Lösche den Namen aus dem Ledger. Zeugen sind gleichgültig.* Ithil lachte über einen Käfer, der sein Haus trug. Othae, der Samenwächter, prüfte die Versiegelung, zweimal, wie ein Gebet. Sshae kaufte Zeit mit einer Antwort, die keine war.
 
 ## Briefing
 
-Am Dschungelrand wird ein Name bewegt: über einen toten Briefkasten, einen Träger, eine Schuld. Observiert und besorgt, was wahr ist. PanOceania will den Namen als Beweis. Die Shasvastii wollen ihn löschen oder retten, je nachdem, welcher Befehl in Sshae gewinnt. Mei-Lin und ALEPH hören zu.
+Am Dschungelrand, Kilometer neun an der alten Versorgungsstraße, wird ein Name bewegt: über einen toten Briefkasten in einem hohlen Pfosten, einen Kurier, eine Schuld. Observiert und besorgt, was wahr ist. PanOceania will den Namen als Beweis. Die Shasvastii wollen ihn löschen oder retten, je nachdem, welcher Befehl in Sshae gewinnt. Mei-Lin und ALEPH hören zu.
 
 ## Schauplatz und Aufstellung
 
-Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung, wenig Sichtlinien, Regen. Shasvastii beginnen im Dschungel, PanOceania am Weg. Der tote Briefkasten steht in der Lichtung. Der Träger des Namens erscheint in Runde 2.
+Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung, wenig Sichtlinien, Regen. Die Shasvastii stellen in der nördlichen Zone am Dschungelrand auf, PanOceania in der südlichen am Weg nach Porto Azul. Der tote Briefkasten steht in der Lichtung. Der Träger des Namens erscheint in Runde 2.
 
 ### Karte beschreiben und nachbauen
 
 - **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
-- **Aufstellungszonen:** Shasvastii Dschungel, PanO Weg nach Porto Azul.
+- **Aufstellungszonen:** Shasvastii Norden/Dschungelrand, PanOceania Süden/Weg nach Porto Azul, je 12 Zoll wie auf der Karte.
 - **Ziele auf der Karte:** toter Briefkasten auf der Lichtung, Träger des Namens ab Runde 2, Samenbehälter.
 - **Auto-Player und Zivilisten:** Mei-Lin und ALEPH-Spur (Auto-Player), Träger als Zivilist. Marker mit Namen stellen, nicht als Dekoration.
 - **Gelände und Nachbau:** Lichtung Mitte, Ruine, dichter Dschungel als Deckung, wenig Sichtlinien, Regen; Nachbau: Bäume/Pflanzen dicht, Ruinenwände, freie Lichtung Mitte. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
@@ -312,11 +324,13 @@ Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung
 
 ## Ziele und Zielpunkte
 
-**Primärziel, je 3 Punkte:** Toten Briefkasten mit Spezialist öffnen oder sichern, Zielzahl 11, gesenkt durch Informationen aus Mission 2. Den Träger des Namens als Designated Target erreichen und befragen oder schützen, nicht töten.
+**Primärziele, zwei Ziele zu je 3 Punkten:** Toten Briefkasten mit Spezialist öffnen oder sichern, Zielzahl 11, gesenkt durch Informationen aus Mission 2. Den Träger des Namens als Designated Target erreichen und befragen oder schützen, nicht töten.
 
-**Sekundärziele, je 2 Punkte:** Spur sichern, bevor sie gelöscht wird. Samenbehälter der Shasvastii unbeschädigt lassen oder in Sicherheit bringen — auch PanOceania kann diesen Punkt bekommen, wenn sie ihn schützt statt stiehlt.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:** Spur sichern, bevor sie gelöscht wird. Samenbehälter der Shasvastii unbeschädigt lassen oder in Sicherheit bringen — auch PanOceania kann diesen Punkt bekommen, wenn sie ihn schützt statt stiehlt.
 
-**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Mara sendet kein Zeichen an die Shasvastii — oder sendet es und trägt den Rufverlust. Shasvastii: Ithils Frage zu Ende stellen lassen. Alternativ: Niemand schießt zuerst.
+**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Mara sendet kein Zeichen an die Shasvastii — oder sie sendet es offen und trägt den Rufverlust im Zustandsblatt; beides erfüllt das Ziel, nur der Preis ist ein anderer. Shasvastii: Ithils Frage zu Ende stellen lassen. Alternativ: Niemand schießt zuerst.
+
+**Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
 ## Ablauf
 
@@ -345,7 +359,7 @@ Beobachter an Spur und Briefkasten, Hacker gegen die Löschung, Arzt, wenn der T
 
 # Mission 5 — Was rettet und tötet
 
-*Akt 5 des Romans. Die Silk-Anlage. Kein sauberer Weg.*
+*Akt 5 des Romans — PanOceania: Was rettet und tötet, Shasvastii: Was tötet und rettet. Die Silk-Anlage. Kein sauberer Weg.*
 
 ## Zweite Sicht
 
@@ -359,13 +373,13 @@ Beide Teams, ein Auto-Player-Paar, keine Vorschrift, die euch rettet.
 
 ## Schauplatz und Aufstellung
 
-Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dschungel. PanOceania am Tor oder Nebeneingang, Shasvastii am Dschungelausgang. Silk-Charge in der Kühlung, Datenkern im Auktionsraum.
+Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dschungel. PanOceania stellt in der südlichen Zone an Klinikleitung und Energie auf — Tor und Nebeneingang der Geschichte —, die Shasvastii in der nördlichen Zone am Ausgang zum Dschungel. Silk-Charge in der Kühlung, Datenkern im Auktionsraum.
 
 ### Karte beschreiben und nachbauen
 
 - **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
-- **Aufstellungszonen:** PanO Tor oder Nebeneingang, Shasvastii Dschungelausgang.
-- **Ziele auf der Karte:** Silk-Charge in der Kühlung, Datenkern/Auktion, Kühlung und Energie halten.
+- **Aufstellungszonen:** PanOceania Süden/Klinikleitung und Energie, Shasvastii Norden/Ausgang Dschungel, je 12 Zoll wie auf der Karte.
+- **Ziele auf der Karte:** P1 Silk-Charge in der Kühlung, P2 Datenkern/Auktion, S1 Auktionsliste, S2 Kühlung stabil.
 - **Auto-Player und Zivilisten:** Haddad und Claire (Auto-Player), Klinikpersonal als Zivilisten. Marker mit Namen stellen, nicht als Dekoration.
 - **Gelände und Nachbau:** Raffinerie mit Kühlung, Datenkernraum, Klinikleitung, Ausgang zum Dschungel; Nachbau: Industriegebäude, Tanks/Rohre, ein versiegelter Kernraum. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
@@ -373,11 +387,13 @@ Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dsc
 
 ## Ziele und Zielpunkte
 
-**Primärziel, je 3 Punkte:** Silk-Charge per CASEVAC in Sicherheit bringen, Zielzahl 12, gesenkt durch Haddads Hilfe, Informationen und zusätzliche Figuren. Datenkern mit Spezialist stoppen oder Auktion löschen, Zielzahl 13, gesenkt durch Ledger, Namen und Zeugen.
+**Primärziele, zwei Ziele zu je 3 Punkten:** Silk-Charge per CASEVAC in Sicherheit bringen, Zielzahl 12, gesenkt durch Haddads Hilfe, Informationen und zusätzliche Figuren. Datenkern mit Spezialist stoppen oder Auktion löschen, Zielzahl 13, gesenkt durch Ledger, Namen und Zeugen.
 
-**Sekundärziele, je 2 Punkte:** Auktionsliste besorgen. Kühlung stabil halten, Resilience: Am Ende jeder Runde zählt, ob die Kühlung funktioniert; bricht sie, verliert die Charge Wert und Zeit.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:** Auktionsliste besorgen. Kühlung stabil halten (Resilience): Am Ende jeder Runde prüft ihr, ob die Kühlung noch funktioniert; die 2 Punkte gibt es einmal am Missionsende, wenn sie dann noch stabil ist. Bricht sie vorher, verliert die Charge Wert und Zeit.
 
-**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Tomas entscheidet selbst, ob er die Charge annimmt. Shasvastii: Namen der Zelle aus der Verkaufsliste löschen und im Gedächtnis behalten. Alternativ: Haddad überlebt und sagt die Wahrheit.
+**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Tomas Voss entscheidet selbst, ob er die Charge annimmt — nicht der Würfel und nicht Mara; tragt seine Entscheidung ins Zustandsblatt ein, dann zählt das Ziel. Shasvastii: Namen der Zelle aus der Verkaufsliste löschen und im Gedächtnis behalten. Alternativ: Haddad überlebt und sagt die Wahrheit.
+
+**Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
 ## Ablauf
 
@@ -395,10 +411,10 @@ Hacker am Datenkern, Ingenieur an Kühlung und Energie, Arzt an der Charge. Klin
 
 ## Ausgangsstufen
 
-- **Vorschrift:** Anlage beschlagnahmt, Auktion vertagt, Charge in einem System, das Preise kennt. Ibarra sagt: nach Vorschrift. Mara hört: zu spät.
-- **Preis:** Charge gerettet, Daten gelöscht, Haddad oder Claire trägt den Preis. Tomas entscheidet selbst. Noa bekommt Zeit.
-- **Samen:** Beide Teams stoppen die Auktion zusammen, Namen bleiben im Gedächtnis statt in Listen. Band 2 beginnt mit einer Schuld zwischen Feinden, die keine mehr ganz sind.
-- **Asche:** Anlage brennt, Charge verloren, Daten verkauft. Wer überlebt, schreibt die Gedenkliste und weiß, warum.
+- **Vorschrift:** Anlage zerstört oder versiegelt, Käufer benannt, Dosen angekommen, Ibarra hat unterschrieben. Aber Silk wird knapp, das Verfahren frisst Zeit, und Mara bleibt Leutnantin in einem System, das Befehle aufbewahrt, die es nie gab.
+- **Preis:** Dosen und Patienten gerettet, aber Schuld, Verletzung, Schulden oder verlorene Beweise wiegen schwer. Noa und Tomas leben mit ehrlich wenig, Haddad und Claire zahlen mit Namen und Karriere. Tomas entscheidet selbst. Gerettet ist nicht dasselbe wie unversehrt.
+- **Samen:** Beide Teams stoppen die Auktion, Namen bleiben im Gedächtnis statt in Listen und werden nicht verkauft. Sshaes Zelle überlebt als Erinnerung in Menschen und Shasvastii zugleich — und die EI weiß, dass es einen Anfang gab, der wehtut.
+- **Asche:** Anlage tot und mit ihr zu viel anderes, Charge verloren, Daten verkauft, die Gedenkliste trägt Namen. Was bleibt, ist das Aussprechen der Toten — und Band 2 mit weniger Figuren, weniger Wegen und mehr Schuld.
 
 **Wirkung auf Roman und Folgeband:** Diese Mission entscheidet, welche Profile, Figuren und Wege in Band 2 existieren: Haddad als Arzt oder Grab, Claire als Tür oder Mauer, Mei-Lin als Händlerin oder Warnung, Sshaes Zelle als Feind, Spiegel oder Samen. Kampagnenausgang verändert die Welt. Das war immer der Punkt.
 
@@ -406,7 +422,7 @@ Hacker am Datenkern, Ingenieur an Kühlung und Energie, Arzt an der Charge. Klin
 
 # Anhang: Marker und Zustandsblatt
 
-Druckt die Marker aus oder ersetzt sie durch eure Token. Das Zustandsblatt führt ihr über alle fünf Missionen.
+Druckt die Marker aus oder ersetzt sie durch eure Token. Das Zustandsblatt führt ihr über alle fünf Missionen: Alarmstufe, Ruf, Schulden, Beziehungen, psychische Belastung, Andenken und Gedenkliste. Die Ausgangsstufen der einzelnen Missionen — Vorschrift, Preis, Samen, Asche — beschreiben, wie diese eine Nacht für euch ausging; welche Stufe die ganze Kampagne am Ende hat, entscheidet erst der Zustand nach Mission 5, wie im Roman: ehrlich gezählt, bei Gleichstand gilt die Stufe mit dem höheren Preis.
 
 ![Marker](svg/marker.svg)
 
@@ -414,7 +430,7 @@ Druckt die Marker aus oder ersetzt sie durch eure Token. Das Zustandsblatt führ
 
 ## Wertung über die Kampagne
 
-Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Punkte** (je Mission 1 Classified-Punkt pro Seite, Kampagnen-Maximum **55 Punkte** statt 50). Aber lest auch das Zustandsblatt laut vor: Alarm, Ruf, Schulden, Beziehungen, Belastung, Gedenkliste. Wer die meisten Punkte und die längste Gedenkliste hat, hat nicht gewonnen. Er hat nur gezählt.
+Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Punkte**: je Mission höchstens 11 Punkte pro Seite (Primär 6 + Sekundär 4 + Classified 1), über die Kampagne also höchstens **55 Punkte** pro Seite. Punkte allein entscheiden aber keine Ausgangsstufe — sie sagen nur, wie viel ihr erreicht habt, nicht, was es gekostet hat. Aber lest auch das Zustandsblatt laut vor: Alarm, Ruf, Schulden, Beziehungen, Belastung, Gedenkliste. Wer die meisten Punkte und die längste Gedenkliste hat, hat nicht gewonnen. Er hat nur gezählt.
 
 - **44–55 Punkte und Gedenkliste kurz:** Preis oder Samen. Die Welt ist verändert, die Menschen noch da.
 - **28–43 Punkte:** Vorschrift oder Preis. Etwas wurde gerettet, etwas verkauft.

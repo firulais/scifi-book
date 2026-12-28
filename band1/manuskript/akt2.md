@@ -24,7 +24,7 @@ Mara dachte an Tee, den sie mit siebzehn für Trauergäste gekocht hatte, und an
 **[2]** Mara geht über Denis und Aishas Nachtdienst in die Klinik. [Schuld: Denis wird tiefer hineingezogen] → 59
 **[3]** Lina soll die Klinik von außen beobachten und June endlich antworten. [Beziehung: Lina–June] → 60
 **[4]** Mara stellt Ibarra zur Rede, was er vertuscht. [Ruf: Ibarra–Mara angespannt] → 61
-**[5]** Zuerst die zweite Sicht: Sshae beobachtet den offenen Container. [Information: Shasvastii wissen von Mara] → 62
+**[5]** Zuerst die zweite Sicht: Jemand beobachtet den offenen Container. [Information: Unbekannte wissen von Mara] → 62
 
 ## 58
 
@@ -62,7 +62,7 @@ Aisha sah ihn lange an. Sie war klug und müde, und beides machte sie gefährlic
 
 Denis schrieb in sein Papiernotizbuch: *Aisha weiß es. Jetzt muss ich es auch wissen.*
 
-In der Klinik dachte Mara an die alten Nachrichten vom Paradiso-Krieg, an Verwundete, die zurückkamen, weil Silk und Cube es bezahlten, und an die anderen, deren Namen nur in Akten weiterlebten. Resurrection war nie Gnade gewesen. Es war eine Rechnung mit Wartezeit. Hier, ohne Namen an der Tür, galt dieselbe Rechnung, nur kleiner und schmutziger.
+Denis dachte an die alten Nachrichten vom Paradiso-Krieg, die er als junger Mann vor Bildschirmen gesehen hatte, nicht an einer Front: Verwundete, die zurückkamen, weil Silk und Cube es bezahlten, und andere, deren Namen nur in Akten weiterlebten. Aisha stellte die Tasse ab. „Und jetzt gehst du schlafen. Eine Stunde. Ich wecke dich, bevor du wieder so tust, als hättest du.“
 
 **[Weiter → 63]**
 
@@ -108,9 +108,9 @@ Sshae sah den offenen Container von einem Dach aus, auf dem der Regen in Pfütze
 
 „Weil Menschen manchmal erst fragen“, sagte Sshae. „Und manchmal erst schießen. Merke dir beides.“
 
-Der Samenwächter trug, was übrig bleiben sollte, in einer Hülle an seiner Brust, und sein Schweigen hatte Gewicht. In dem Ledger der Klinik ohne Namen stand ein Name, der nicht menschlich war. Eine Zelle hatte Silk gekauft, vor Jahren, für einen der Ihren, dessen Cube — nein, dessen Erinnerung — ohne menschliche Medizin verloren gewesen wäre. Wer das aufgeschrieben hatte, besaß einen Faden zu ihnen. Fäden zieht man, oder man schneidet sie durch.
+Der Samenwächter trug, was übrig bleiben sollte, in einer Hülle an seiner Brust, und sein Schweigen hatte Gewicht. Was in dem Buch der Klinik stand, ging die Menschen nichts an. Das war der Punkt. Und der Grund, warum es gefährlich war, dass es aufgeschrieben stand.
 
-„Die EI will den Ledger“, sagte Sshae. „Wir brauchen ihn. Das ist nicht dasselbe, auch wenn es sich gleich anfühlt.“ Ihr Partner war tot, ihr Kind in einer anderen Zelle, Nachrichten selten wie Regen in der Trockenzeit. Sie führte, weil niemand sonst die Namen der Toten aussprach. „Wir holen den Namen heraus, bevor die Menschen lernen, ihn zu lesen. Und wir töten niemanden, dessen Namen wir nicht kennen.“
+„Man will das Buch“, sagte Sshae. „Wir brauchen, was darin steht. Das ist nicht dasselbe, auch wenn es sich gleich anfühlt.“ Sie führte, weil niemand sonst die Namen der Toten aussprach. „Wir holen es heraus, bevor die Menschen lernen, es zu lesen. Und wir töten niemanden, dessen Namen wir nicht kennen.“
 
 Ithil sah hinunter auf Mara. „Und wenn sie ihn zuerst findet?“
 
@@ -140,7 +140,7 @@ Mara sah ihre Leute an: einen Hacker mit Schulden, eine Neunzehnjährige mit Ang
 **[2]** Über Aishas Nachtdienst und den Personaleingang hinein. [Information: Dienstplan] → 65
 **[3]** Mei-Lin Zhao kaufen — aber nur einen Teil der Wahrheit. [Schuld: Mei-Lin] → 66
 **[4]** Denis nutzt seine Schulden als Tür zu Haddad. [Schuld: Denis–Haddad] → 67
-**[5]** Zweite Sicht: Ithil geht als Patientin in die Klinik. [Information: Shasvastii innen] → 68
+**[5]** Zweite Sicht: Eine junge Patientin geht in die Klinik. [Information: Unbekannte innen] → 68
 
 ## 64
 
@@ -172,7 +172,7 @@ Denis hörte zu und schrieb alles in sein Papierbuch, weil er einmal eine Aufzei
 
 „Ich bin im Nachtdienst. Ich sehe nichts. Und wenn ich doch etwas sehe, entscheide ich selbst, was ich gesehen habe.“ Sie küsste ihn auf die Stirn, müde und zärtlich und wütend zugleich. „Bring mir keinen Helden nach Hause, Denis. Bring mir meinen Mann.“
 
-Mara notierte: vier Minuten, Paulo, Serverraum. Informationen senken keine Zielzahlen in einem Spiel, dachte sie; sie senken die Angst, und das ist fast dasselbe.
+Mara notierte: vier Minuten, Paulo, Serverraum. Vier Minuten. Paulo. Serverraum. Genug, um weniger Angst zu haben. Nicht genug, um keine zu haben.
 
 **[Weiter → 69]**
 
@@ -234,7 +234,7 @@ Mara ging als Selins Assistentin durch die Gänge, den Ausweis ohne Foto an der 
 
 „Nicht starren“, murmelte Selin. „Patienten sind keine Beweise.“
 
-In einem Zimmer lag ein Mann, dessen Frau seine Hand hielt und ihm von ihrem Garten erzählte, als wäre Zukunft eine Geschichte, die man laut erzählen muss, damit sie wahr wird. Im nächsten weinte ein Kind, und eine Mutter sang ein Lied, das Vorn, irgendwo da draußen, falsch nachsingen würde.
+In einem Zimmer lag ein Mann, dessen Frau seine Hand hielt und ihm von ihrem Garten erzählte, als wäre Zukunft eine Geschichte, die man laut erzählen muss, damit sie wahr wird. Im nächsten weinte ein Kind, und eine Mutter sang ein Lied, falsch und tapfer, als könnte Singen ein Fieber senken.
 
 Haddad trat aus dem OP, die Maske am Hals, die Hände ruhig, weil er noch nicht müde genug war zu zittern. Er sah Mara an, einen Herzschlag zu lang. „Neue Assistentin“, sagte er zu Selin. „Sie hat Augen wie jemand, der Namen sucht.“
 
@@ -245,7 +245,7 @@ Haddad lächelte ohne Freude. „Dann hören Sie gut zu, Assistentin. In dieser 
 **[1]** Mara bleibt bei den Patienten und hört, wer für wen zahlt. [Information: Zahler-Muster] → 70
 **[2]** Selin zeigt Mara Tomas' Behandlungsakte. [Information: Tomas, Beziehung] → 71
 **[3]** Haddad operiert; Mara sieht, wie er rettet und verkauft. [Beziehung: Haddad–Mara] → 72
-**[4]** Zweite Sicht: Vorn beobachtet die Klinik und singt falsch. [Information: Vorn innen/außen] → 73
+**[4]** Zweite Sicht: Einer beobachtet die Klinik und singt falsch. [Information: Beobachter innen/außen] → 73
 **[5]** Lina hält draußen Wache und bekommt Junes Antwort. [Beziehung: Lina–June, Alarmgefahr] → 74
 
 ## 70
@@ -340,7 +340,7 @@ Später würde sie lernen, dass der Mann für Leute arbeitete, die Schulden ohne
 
 Um zwei Uhr wechselte die Schicht, und die Klinik hielt den Atem an, wie sie es jede Nacht tat. Aisha ging mit einer Liste durch den Flur, Paulo schlief halb im Wachraum, Haddad ließ Papier holen und traute dem Schloss nicht. Vier Minuten, hatte Aisha gesagt. Die Tür zum Tresorraum stand angelehnt.
 
-Mara stand davor und spürte, wie ihr Herz gegen die Dienstmarke ihres Vaters schlug. Hier war der Kipppunkt, und Kipppunkte sind keine Türen; sie sind Würfe. *Würfle W20 gegen die Zielzahl 14: Der Tresor, das Schloss, die Zeit. Gespräche, Informationen und zusätzliche Figuren senken die Zielzahl — Selins Vertrauen, Aishas Dienstplan, Mei-Lins Code, Denis am Server, Lina draußen. Jeder erreichte Vorteil senkt sie um 2. Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf — nie direkt deinen Weg.*
+Mara stand davor und spürte, wie ihr Herz gegen die Dienstmarke ihres Vaters schlug. Hier war die Stelle, an der es kippte. *Würfle W20 gegen die Zielzahl 14: Der Tresor, das Schloss, die Zeit. Gespräche, Informationen und zusätzliche Figuren senken die Zielzahl — Selins Vertrauen, Aishas Dienstplan, Mei-Lins Code, Denis am Server, Lina draußen. Jeder erreichte Vorteil senkt sie um 2. Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf — nie direkt deinen Weg.*
 
 Denis' Stimme im Ohr: „Server ist offen, aber das Papier-Ledger ist das echte. Dreißig Sekunden, Mara, dann muss ich Spuren verwischen.“
 
@@ -352,7 +352,7 @@ Mara legte die Hand an die Tür. Schön war das Licht der Klinik in der Nacht, w
 **[2]** Mara fragt Selin nach dem Tresor-Code aus Vertrauen. [Beziehung: Selin, Zielzahl sinkt] → 77
 **[3]** Aisha kommt als zusätzliche Figur hinzu und hält den Flur. [Zielzahl sinkt, Schuld: Aisha] → 78
 **[4]** Mei-Lins Code benutzen — schnell, aber mit Gefallen. [Schuld: Mei-Lin, Zeit gewonnen] → 79
-**[5]** Zweite Sicht: Ithil hilft drinnen einem Patienten und sieht den Tresor. [Information: Ithil, Alarmgefahr] → 80
+**[5]** Zweite Sicht: Die junge Patientin hilft drinnen und sieht den Tresor. [Information: Patientin, Alarmgefahr] → 80
 
 ## 76
 
@@ -386,7 +386,7 @@ Selin sah sie an, die Akte in der Hand wie ein Schutzschild. „Weißt du, was d
 
 Etwas in Selins Gesicht wurde weich und zornig zugleich, wie Liebe, die Respekt geworden ist. „Du hast dich verändert. Oder die Nacht macht dich ehrlich.“ Sie nannte den Code, leise, Ziffer für Ziffer, wie ein Geständnis. „Aber merk dir: Ich gebe ihn nicht Ibarra. Ich gebe ihn Tomas' Schwester. Und wenn ein Name aus diesem Ledger zur Waffe wird, komme ich und hole ihn mir zurück.“
 
-„Versprochen“, sagte Mara, und der Tresor öffnete sich ohne Alarm, ohne Gewalt, nur mit dem Preis eines Vertrauens, das sie jetzt nicht brechen durfte. Zielzahlen sinken durch Gespräche, dachte sie. Und Schulden wachsen durch sie.
+„Versprochen“, sagte Mara, und der Tresor öffnete sich ohne Alarm, ohne Gewalt. Gespräche öffneten Türen, die kein Schloss hatte. Sie hinterließen nur Schulden anderer Art.
 
 **[Weiter → 81]**
 
@@ -458,14 +458,14 @@ Selin stand in der Tür. „Geh“, sagte sie. „Ich erkläre Haddad, dass ich 
 
 „Dann lauf, Mara, und schulde mir etwas Besseres als eine Erklärung.“
 
-Lina meldete den Wagen bereit, den Mann in der Gasse, einen zweiten Schatten auf dem Dach — Vorn, oder die Nacht selbst. Mara schloss das Ledger, ließ das Original liegen oder nahm es, je nach Entscheidung, die jetzt kam, und spürte den Preis jeder Option wie Gewicht in beiden Händen.
+Lina meldete den Wagen bereit, den Mann in der Gasse, einen zweiten Schatten auf dem Dach — oder nur die Nacht, die sich bewegte, wie sie es in dieser Stadt tat. Mara schloss das Ledger, ließ das Original liegen oder nahm es, je nach Entscheidung, die jetzt kam, und spürte den Preis jeder Option wie Gewicht in beiden Händen.
 
 Schön war die Klinik im Alarmlicht, rot und warm. Aber Schönheit ohne Rechnung ist nur Werbung, und Mara hatte die Rechnung halb in der Tasche.
 
 **[1]** Mara nimmt das Original-Ledger mit. [Alarmstufe +1, Information: vollständig, Schuld: Haddad] → 82
 **[2]** Denis stellt sich dem Schuldenmann in der Klinik. [Schuld: Denis, Beziehung: Aisha] → 83
 **[3]** Lina schützt einen Patienten statt zu fliehen. [Verletzung möglich, Ruf: Lina] → 84
-**[4]** Zweite Sicht: Sshae entscheidet, Mara nicht zu töten. [Beziehung: Sshae–Mara, Information] → 85
+**[4]** Zweite Sicht: Die Anführerin entscheidet, Mara nicht zu töten. [Beziehung: Anführerin–Mara, Information] → 85
 **[5]** Mara verhandelt direkt mit Haddad im Flur. [Schuld: Haddad–Mara offen] → 86
 
 ## 82
@@ -522,7 +522,7 @@ In Porto Azul gab es Familien, die PanOceania nur von unten sahen: Ateks, Mensch
 
 ## 85
 
-Sshae hatte Mara im Visier, als die Leutnantin aus der Klinik kam, das Ledger oder seine Bilder an der Brust, den Blick schon auf der Gasse, auf Lina, auf dem Wagen. Ein Schuss hätte die Nacht vereinfacht. Die EI liebte vereinfachte Nächte.
+Sshae hatte Mara im Visier, als die Leutnantin aus der Klinik kam, das Ledger oder seine Bilder an der Brust, den Blick schon auf der Gasse, auf Lina, auf dem Wagen. Ein Schuss hätte die Nacht vereinfacht. Einfache Nächte waren selten ehrliche.
 
 „Warum nicht?“, flüsterte Ithil neben ihr. Ihre verbundene Hand roch nach Desinfektionsmittel und Bonbon.
 
@@ -568,7 +568,7 @@ Im Morgengrauen saßen sie wieder in der Werkstatt zwischen Bootsmotoren, Kaffee
 
 „Und die fehlende Seite?“, fragte Lina.
 
-„Herausgerissen, bevor wir da waren. Sauber. Mit Messer.“ Mara dachte an Haddads Gesicht, an Selins Vertrauen, an Sshaes Blick vom Dach, den sie gespürt hatte wie Regen vor dem Regen. „Jemand wusste, dass wir kommen. Oder jemand wusste, dass irgendwann jemand kommt.“
+„Herausgerissen, bevor wir da waren. Sauber. Mit Messer.“ Mara dachte an Haddads Gesicht, an Selins Vertrauen, an den Blick vom Dach, den sie gespürt hatte, ohne ihn beweisen zu können. „Jemand wusste, dass wir kommen. Oder jemand wusste, dass irgendwann jemand kommt.“
 
 Ibarra rief an, nur Stimme, kein Bild. „Bericht, Leutnantin. Kurz.“
 
@@ -583,7 +583,7 @@ Mara sah ihre Leute an. „Wir teilen uns. Familie, Bruder, Händlerin, Klinik, 
 **[1]** Denis geht nach Hause und sagt Aisha die Wahrheit über seine Schulden. [Beziehung: Denis–Aisha, Schuld] → 88
 **[2]** Mara bringt Tomas die Wahrheit statt einer Rettung. [Beziehung: Mara–Tomas] → 89
 **[3]** Mei-Lin Zhao als Auto-Player: Der zweite Käufer hat einen Preis. [Schuld: Mei-Lin, Information] → 90
-**[4]** Zweite Sicht: Sshae und Ithil deuten den nicht-menschlichen Namen. [Information: Shasvastii] → 91
+**[4]** Zweite Sicht: Zwei deuten den nicht-menschlichen Namen. [Information: Unbekannte] → 91
 **[5]** Mara geht zu Selin zurück und hält ihr Versprechen auf die Probe. [Beziehung: Mara–Selin] → 92
 
 ## 88
@@ -638,13 +638,17 @@ Yu Jing war für Mei-Lin kein fernes Reich auf einer Karte, sondern Familie auf 
 
 „Wer ist der Käufer?“, fragte Mara.
 
-„Jemand, der Schulden kauft, wie andere Leute Boote. Und jemand, der keine Mahnungen schickt.“ Mei-Lin sah sie an. „Ihr Korporal kennt den Typ. Ihr Bruder kennt den Preis. Und die Shasvastii kennen den Namen.“
+„Jemand, der Schulden kauft, wie andere Leute Boote. Und jemand, der keine Mahnungen schickt.“ Mei-Lin sah sie an. „Ihr Korporal kennt den Typ. Ihr Bruder kennt den Preis. Und jemand, der nicht von hier ist, kennt den Namen.“
+
+„Nicht von hier heißt was?“
+
+Mei-Lin schenkte nach, obwohl Maras Tasse noch voll war. „Es heißt, dass ich ihn nicht ausspreche. Manche Kunden kauft man nicht mit Tee, Leutnantin.“
 
 „Was willst du dafür?“
 
 „Meinen Gefallen. Später. Ohne Fragen.“ Sie stand auf. „Aber ein Rat gratis, weil ich Sie mag, Leutnantin: Wenn alle dieselbe Seite wollen, ist die Seite nicht das Ziel. Die Menschen darauf sind es.“
 
-Mara blieb sitzen, der Tee kalt vor ihr. Auto-Player, dachte sie, spielen nicht mit. Sie verändern das Spielfeld, während man noch würfelt.
+Mara blieb sitzen, der Tee kalt vor ihr. Mei-Lin spielte nicht mit, sie verkaufte die Wege, auf denen andere liefen — und warnte manchmal die, die ihr gefielen. Das war keine Loyalität. Es war etwas Eigenes.
 
 **[Weiter → 93]**
 
@@ -656,11 +660,15 @@ In ihrem Versteck über den Dächern von Porto Azul legte Ithil das Bonbonpapier
 
 „Weil Lehre vereinfacht“, sagte der Samenwächter. „Leben nicht.“
 
-Sshae zeichnete die Zeichen aus dem Ledger in Staub: Wurzeln, Wachstum, ein Name, der kein menschlicher war. „Er gehörte einem Heiler unserer Zelle. Er kaufte Silk, als einer der Unseren starb und seine Erinnerung ohne menschliche Medizin verloren gewesen wäre. Nicht sein Körper. Sein Name. Wer er war.“
+Sshae zeichnete die Zeichen in Staub und wischte sie gleich wieder weg, als hätte schon das Zeichnen zu viel verraten.
 
-„Und die EI will ihn löschen“, sagte Vorn. Es war kein Fragezeichen in seiner Stimme.
+„Wer war er?“, fragte Ithil.
 
-„Die EI will den Faden. Wir wollen den Namen.“ Sshae dachte an ihren toten Partner, an ihr Kind in einer anderen Zelle, an Nachrichten, die selten kamen wie Regen in der Trockenzeit. „Wenn die Menschen die Seite finden, lernen sie, dass wir für einander zahlen wie sie. Wenn die Schuldenkäufer sie finden, lernen sie, wie man uns erpresst.“
+„Einer von uns“, sagte Sshae. „Mehr musst du heute nicht tragen.“
+
+Vorn sah auf den Staub, in dem nichts mehr stand. „Und wenn die Menschen die Seite finden?“
+
+„Dann lernen sie etwas über uns, das sie nichts angeht. Wenn die Schuldenkäufer sie finden, lernen sie, wie man uns erpresst.“
 
 Ithil berührte das Bonbonpapier. „Dann holen wir sie, bevor beide es tun. Aber wir töten niemanden ohne Namen.“
 
@@ -694,7 +702,7 @@ Denis arbeitete am Server, als hinge sein Gewissen an jedem Fortschrittsbalken. 
 
 „Die Stiftung“, sagte Denis. „Drei Konten, ein Hafenlogistiker, ein Zollstempel, der zu oft auftaucht, und ein Code, der älter ist als Tomas’ Behandlung.“ Er drehte den Bildschirm. „Und die fehlende Seite: Die Fasern am Rand sagen Messer, die Tinte sagt Haddad, aber der Druck sagt jemand anderes hat das Buch vorher geöffnet. Jemand mit ruhiger Hand und schlechter Absicht.“
 
-Hier war wieder ein Kipppunkt, kein Wegweiser. *Würfle W20 gegen die Zielzahl 13: Spur sichern, bevor sie gelöscht wird. Aishas Dienstplan, Mei-Lins Warnung, Selins Vertrauen und Linas Beobachtung senken die Zielzahl je um 2, wenn du sie hast. Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Ruf, Schuld — nie direkt deinen Weg.*
+Hier kippte es wieder. *Würfle W20 gegen die Zielzahl 13: Spur sichern, bevor sie gelöscht wird. Aishas Dienstplan, Mei-Lins Warnung, Selins Vertrauen und Linas Beobachtung senken die Zielzahl je um 2, wenn du sie hast. Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Ruf, Schuld — nie direkt deinen Weg.*
 
 „Wenn wir die Spur verlieren?“, fragte Lina.
 
@@ -710,7 +718,7 @@ Draußen schrie eine Möwe über dem Hafen. Schön war das Licht auf dem Wasser.
 **[2]** Mara kehrt zu Haddad und Selin in die Klinik zurück. [Beziehung: Haddad–Selin–Mara] → 95
 **[3]** Tomas entscheidet über seine Behandlung, Carla an seiner Seite. [Beziehung: Tomas–Carla, Autonomie] → 96
 **[4]** Mei-Lin zeigt, wohin der Zollstempel führt. [Information: Hafen, Schuld: Mei-Lin] → 97
-**[5]** Zweite Sicht: Vorn und Ithil suchen den toten Briefkasten. [Information: Shasvastii, Vorns Partnerin] → 98
+**[5]** Zweite Sicht: Zwei suchen den toten Briefkasten. [Information: Unbekannte, eine Partnerin] → 98
 
 ## 94
 
@@ -722,7 +730,7 @@ Ein Cube-Backup war für viele Menschen in der Human Sphere so selbstverständli
 
 „Sie verkaufen keine Backups“, sagte Denis. „Noch nicht. Aber sie markieren, welche Patienten welche haben. Tomas: keins, zu teuer, zu krank, zu ehrlich. Noa: beschädigt. Beatriz: keins. Der nicht-menschliche Name: kein Cube, aber eine Silk-Dosis für Erinnerung. Als hätte jemand versucht, ein Gedächtnis ohne Maschine zu retten.“
 
-Mara dachte an Vorn, der Vergessen mehr fürchtete als Tod, und an Sshae, die Namen aussprach, damit Tote nicht zweimal verschwanden.
+Mara dachte an den Schatten auf dem Dach und daran, dass jemand für einen Toten bezahlt hatte, den kein System kannte. Wer so zahlt, will nicht vergessen. Oder nicht vergessen werden.
 
 „Wenn diese Liste verkauft wird“, sagte sie, „weiß jeder Käufer, wen man töten kann, ohne dass er wiederkommt.“
 
@@ -824,7 +832,7 @@ Ibarra schwieg zu lange. Draußen Regen, drinnen Papier, ein Mann, der zu wenig 
 
 „Ja.“ Er stand auf. „Aber wenn Sie Rui Almeida wie einen Agenten behandeln, wird er sterben wie einer. Wenn Sie ihn wie einen Vater behandeln, redet er vielleicht wie einer. Finden Sie die Seite, Leutnantin. Und lesen Sie sie nicht allein.“
 
-Mara dachte an Selins Versprechen, Denis’ Schulden, Linas Schulter, Tomas’ Unterschrift, Sshaes gesenkte Waffe. „Wir lesen sie zusammen. Alle, die dafür zahlen.“
+Mara dachte an Selins Versprechen, Denis’ Schulden, Linas Schulter, Tomas’ Unterschrift — und an die Waffe, die auf dem Dach nicht gefallen war. „Wir lesen sie zusammen. Alle, die dafür zahlen.“
 
 Ibarra nickte, fast ein Kompliment. Bei ihm zählte das.
 
@@ -832,7 +840,7 @@ Ibarra nickte, fast ein Kompliment. Bei ihm zählte das.
 **[2]** Denis stellt sich dem Schuldenmann mit Aisha an seiner Seite. [Schuld: Denis–Aisha] → 101
 **[3]** Lina trainiert mit verletzter Schulter und antwortet June ehrlich. [Beziehung: Lina–June, Ruf] → 102
 **[4]** Selin und Haddad entscheiden, ob die Klinik offen bleibt. [Beziehung: Klinik, Schuld: Haddad] → 103
-**[5]** Zweite Sicht: Sshae erhält einen Befehl der EI und widerspricht leise. [Beziehung: Sshae–EI] → 104
+**[5]** Zweite Sicht: Die Anführerin erhält einen Befehl und widerspricht leise. [Beziehung: Anführerin–Befehl] → 104
 
 ## 100
 
@@ -924,15 +932,15 @@ Mara, die an der Tür stand, dachte an ihr Versprechen und an Tomas’ Unterschr
 
 ## 104
 
-Der Befehl der EI kam ohne Stimme, nur als Druck hinter Sshaes Augen, als würde eine ferne Intelligenz ihre Gedanken sortieren und die unbequemen an den Rand schieben. *Ledger sichern. Zeugen löschen. Namen tilgen.*
+Der Befehl kam ohne Stimme, nur als Druck hinter Sshaes Augen. Sie las ihn zweimal. Beim zweiten Mal wurde er nicht besser.
 
 Sshae stand auf dem Dach, Porto Azul unter ihr, Regen in den Pfützen, Himmel doppelt. Ithil schlief im Versteck, das Bonbonpapier neben ihrer Hand. Vorn wachte, wie immer, und sang so leise falsch, dass nur die Nacht es hörte.
 
 „Nein“, sagte Sshae, nicht laut. Widerspruch musste nicht laut sein, um teuer zu werden.
 
-Der Samenwächter trat neben sie, alt, Verletzungen verborgen wie Wurzeln. „Die EI braucht uns. Wir brauchen sie. Das ist nicht dasselbe, auch wenn es sich gleich anfühlt.“
+Der Samenwächter trat neben sie, alt, Verletzungen verborgen wie Wurzeln. „Sie brauchen uns. Wir brauchen sie. Das ist nicht dasselbe, auch wenn es sich gleich anfühlt.“
 
-„Sie will, dass wir Mara töten, Denis, Lina, Selin, Haddad. Zeugen. Namen.“ Sshae sprach sie aus, einen nach dem anderen, wie sie die Toten aussprach. „Wenn wir sie tilgen, werden wir zu dem, was die Lehre über Menschen sagt.“
+„Man will Tote, die wie ein Unfall aussehen“, sagte Sshae. „Ich kenne ihre Namen. Das macht es nicht einfacher. Es macht es unmöglich, so zu tun, als wären es keine Menschen.“
 
 „Und wenn wir es nicht tun?“
 
@@ -944,26 +952,26 @@ Der Druck hinter ihren Augen blieb. Aber er entschied nicht. Noch nicht.
 
 ## 105
 
-Am Abend lagen alle Spuren auf der Werkbank und sahen aus wie ein Leben, das man in Einzelteile zerlegt hatte: Mutterüberweisungen von Neoterra, Ibarras alter Code, Denis’ Frist, Linas Schulter, Haddads Kurier, Mei-Lins Warnung, Sshaes gesenkte Waffe.
+Am Abend lagen alle Spuren auf der Werkbank und sahen aus wie ein Leben, das man in Einzelteile zerlegt hatte: Mutterüberweisungen von Neoterra, Ibarras alter Code, Denis’ Frist, Linas Schulter, Haddads Kurier, Mei-Lins Warnung und ein Dach, auf dem jemand nicht geschossen hatte.
 
 „Das Schließfach bei den Zollbüros“, sagte Denis. „Rui Almeidas Stempel, ein Kurier ohne Namen, eine Seite mit Tomas’ Zahler und dem Wurzel-Namen. Wenn wir sie holen, wissen wir, wer die Stiftung benutzt.“
 
 „Wenn wir sie holen“, sagte Lina, „wissen die Käufer, dass wir sie haben.“
 
-Mara sah auf die Uhr. Hier war der nächste Kipppunkt, und Kipppunkte waren keine Türen, sondern Würfe. *Würfle W20 gegen die Zielzahl 12: Schließfach, Kamera, Zeitfenster. Gespräche mit Rui, Mei-Lins Weg, Denis am System, Lina als Augen und Selins Klinik als Ablenkung senken die Zielzahl je um 2, wenn du sie vorbereitet hast. Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Schuld — nie direkt deinen Weg.*
+Mara sah auf die Uhr. Hier kippte es zum nächsten Mal. *Würfle W20 gegen die Zielzahl 12: Schließfach, Kamera, Zeitfenster. Gespräche mit Rui, Mei-Lins Weg, Denis am System, Lina als Augen und Selins Klinik als Ablenkung senken die Zielzahl je um 2, wenn du sie vorbereitet hast. Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Schuld — nie direkt deinen Weg.*
 
 Mei-Lin schickte eine Nachricht: *Gefallen offen. Hafen wird unruhig. Zweiter Käufer bewegt sich.*
 
 Ibarra rief an. „Leutnantin, was immer Sie tun: Behandeln Sie Rui Almeida wie einen Vater, nicht wie einen Agenten.“
 
-Mara dachte an Tomas, der seine Unterschrift selbst geben wollte, an Noa ohne sicheren Cube, an Beatriz mit Bonbon. „Wir holen die Seite“, sagte sie. „Aber wir lassen niemanden als Preis zurück. Nicht Rui. Nicht Patienten. Nicht einmal Shasvastii, wenn sie uns lassen.“
+Mara dachte an Tomas, der seine Unterschrift selbst geben wollte, an Noa ohne sicheren Cube, an Beatriz mit Bonbon. „Wir holen die Seite“, sagte sie. „Aber wir lassen niemanden als Preis zurück. Nicht Rui. Nicht Patienten. Nicht einmal die auf dem Dach, wenn sie uns lassen.“
 
 Denis lächelte müde. „Das wird die teuerste Art, billig davonzukommen.“
 
 **[1]** Rui Almeida bekommt eine Nachricht und muss sich entscheiden. [Schuld: Rui, Familie] → 106
 **[2]** Tomas bereitet seine Entscheidung mit Carla vor. [Beziehung: Tomas–Carla] → 107
 **[3]** Denis und Aisha essen mit den Kindern und tragen die Frist gemeinsam. [Beziehung: Familie, Schuld] → 108
-**[4]** Zweite Sicht: Ithil geht noch einmal zur Klinik und sieht Noa. [Information: Ithil, Beziehung] → 109
+**[4]** Zweite Sicht: Die junge Patientin geht noch einmal zur Klinik und sieht Noa. [Information: Patientin, Beziehung] → 109
 **[5]** Mara stellt Ibarra wegen seiner Liste und seiner Zahlung. [Ruf: Ibarra–Mara, Wahrheit] → 110
 
 ## 106
@@ -1034,7 +1042,7 @@ Yara saß an Noas Bett, eine Hand auf seiner Brust, als könnte sie den Herzschl
 
 „Mein Sohn heißt Noa. Er baut Boote, die nicht schwimmen.“ Yara lächelte traurig. „Die Klinik sagt Silk oder Abschied. Eure Leute suchen einen Namen in einem Buch. Meine Leute suchen einen Körper, der nicht aufgibt. Vielleicht sind wir alle nur Eltern, Kinder, Kranke und Schuldner mit besseren Waffen.“
 
-Ithil dachte an Sshae, an den Heiler mit dem Wurzel-Namen, an die EI, die Zeugen löschen wollte. „Wir wollen den Namen, damit er nicht verkauft wird.“
+Ithil dachte an Sshae und an alles, was sie Yara nicht sagen durfte. „Wir wollen nur verhindern, dass etwas verkauft wird, das nicht verkauft werden darf.“
 
 „Dann schützt ihn“, sagte Yara. „Und schützt Noa gleich mit, wenn ihr schon da seid.“
 
@@ -1054,7 +1062,7 @@ Mara fand Ibarra allein im Büro, die Schublade offen, die Liste obenauf. Er fü
 
 „Die Stiftung war einmal Hilfe. Dann wurde sie ein Werkzeug. Leute ohne Mahnungen, Käufer ohne Gesicht, Kuriere mit sauberen Schuhen. Ich ließ den Container öffnen, weil ich wissen wollte, ob mein Name noch darin steht. Feigheit mit Dienstgrad.“
 
-Mara dachte an ihre Mutter, an Tomas, an Selin, an Haddad. Alle hatten gezahlt, geliebt, gelogen, gehofft. „Dann helfen Sie mir jetzt mit Wahrheit. Rui Almeida ist kein Agent. Denis ist kein Verkäufer. Tomas unterschreibt selbst. Und die Shasvastii wollen einen Namen, nicht unsere Toten.“
+Mara dachte an ihre Mutter, an Tomas, an Selin, an Haddad. Alle hatten gezahlt, geliebt, gelogen, gehofft. „Dann helfen Sie mir jetzt mit Wahrheit. Rui Almeida ist kein Agent. Denis ist kein Verkäufer. Tomas unterschreibt selbst. Und wer da draußen wartet, will einen Namen, nicht unsere Toten. Das ist alles, was ich weiß — und es reicht, um nicht zuerst zu schießen.“
 
 Ibarra sah sie an, müde und wach. „Sie klingen wie eine Leutnantin, die Menschen führt, statt sie zu benutzen. Das wird Sie kosten.“
 
@@ -1070,15 +1078,15 @@ Um Mitternacht roch der Hafen nach Regen, Diesel und kaltem Metall. Schließfach
 
 „Kurier kommt gleich“, flüsterte er. „Oder Käufer. Oder beide.“
 
-Denis war im System, Lina draußen mit verbundener Schulter und wachen Augen, Selin in der Klinik bei Noa und Beatriz, Haddad bereit, Patienten zu verlegen, wenn die Nacht laut wurde. Mei-Lin hatte einen Weg verkauft und einen anderen gewarnt; Auto-Player spielen nicht mit, sie verändern, wer ankommt.
+Denis war im System, Lina draußen mit verbundener Schulter und wachen Augen, Selin in der Klinik bei Noa und Beatriz, Haddad bereit, Patienten zu verlegen, wenn die Nacht laut wurde. Mei-Lin hatte einen Weg verkauft und einen anderen gewarnt; wer ankam, war auch ihre Entscheidung gewesen.
 
-Auf dem Dach bewegte sich ein Schatten. Vorn. Daneben Ithil, die Hand verbunden. Sshae, die Mara nicht getötet hatte und jetzt die Seite wollte, bevor die EI sie tilgte.
+Auf dem Dach bewegte sich ein Schatten. Daneben ein zweiter, kleiner, eine Hand verbunden. Und eine dritte Gestalt, reglos wie eine Entscheidung, die schon gefallen war: Nicht schießen. Noch nicht.
 
 Der Kurier kam mit sauberen Schuhen und einem Umschlag. Der Mann mit der Narbe kam aus der anderen Richtung. Vier Minuten Kamera-Blindheit hingen in der Luft wie ein Angebot.
 
 Mara trat vor, Dienstmarke des Vaters in der Tasche, Tomas’ Wahrheit im Kopf. „Niemand stirbt für Papier“, sagte sie laut genug für alle. „Wer die Seite will, sagt seinen Namen. Wer Namen verkaufen will, geht.“
 
-Stille. Dann legte der Kurier den Umschlag auf den Boden, als wäre er plötzlich schwer geworden. Rui atmete aus. Sshae senkte die Waffe. Der Schuldenmann lächelte nicht.
+Stille. Dann legte der Kurier den Umschlag auf den Boden, als wäre er plötzlich schwer geworden. Rui atmete aus. Auf dem Dach senkte sich eine Waffe, langsam, damit es alle sehen konnten. Der Schuldenmann lächelte nicht.
 
 „Mara“, sagte Denis im Ohr, „Alarmstufe steigt. Aber wir haben Zeit. Wenig. Echte.“
 
@@ -1086,9 +1094,9 @@ Stille. Dann legte der Kurier den Umschlag auf den Boden, als wäre er plötzlic
 
 ## 112
 
-Die Seite lag im Umschlag, herausgerissen und doch ganz: Tomas’ Zahler, die Stiftung, Mutterüberweisungen, Ibarras alter Code, Rui Almeidas Stempel — und der Name, der nicht menschlich war, Zeichen wie Wurzeln, daneben eine Silk-Dosis für Erinnerung, damit ein Heiler der Shasvastii nicht vergessen wurde.
+Die Seite lag im Umschlag, herausgerissen und doch ganz: Tomas’ Zahler, die Stiftung, Mutterüberweisungen, Ibarras alter Code, Rui Almeidas Stempel — und der Name, der nicht menschlich war, Zeichen wie Wurzeln, daneben eine Silk-Dosis für Erinnerung, damit jemand nicht vergessen wurde, dessen Zeichen Mara nicht lesen konnte.
 
-Mara las sie nicht allein. Sie las sie mit Denis, Lina, Selin am Telefon, Haddad in der Klinik, Tomas zu Hause mit Carla, Sshae auf dem Dach und Ithil, die das Bonbonpapier wie einen Eid trug. Niemand wurde zur Waffe. Noch nicht. Das war kein Sieg. Das war ein Aufschub mit Menschen darin.
+Mara las sie nicht allein. Sie las sie mit Denis, Lina, Selin am Telefon, Haddad in der Klinik, Tomas zu Hause mit Carla — und über ihnen, auf dem Dach, warteten Fremde, deren Namen sie nicht kannte und die trotzdem nicht geschossen hatten. Niemand wurde zur Waffe. Noch nicht. Das war kein Sieg. Das war ein Aufschub mit Menschen darin.
 
 Tomas unterschrieb am Morgen, zittrig und selbst. „Meine Entscheidung“, sagte er. „Meine Hand.“ Denis ging mit Aisha nach Hause und machte Frühstück, die Frist noch offen, das Nein noch gültig. Lina schrieb June: *Ich bleibe. Ich komme zurück. Beides.* Selin blieb in der Klinik, Haddad schloss das neue Ledger weg, das keines mehr war, nur noch Erinnerung ohne Verkauf.
 
@@ -1096,6 +1104,6 @@ Mei-Lin schickte die letzte Nachricht: *Gefallen offen. Hafen wird sabotiert. Ru
 
 Rui Almeida stand mit seinem Babyfoto im Zollflur und verstand, dass die Nacht nicht vorbei war. Sie hatte nur den Ort gewechselt: vom Ledger zum Hafen, von Schulden zu Sabotage, von einer Klinik ohne Namen zu Menschen, die man wegwerfen wollte.
 
-Mara sah Porto Azul im ersten Licht, schön wie ein Versprechen und teuer wie eine Rechnung. „Dann sagen wir ihre Namen“, sagte sie. „Alle. Bevor jemand sie löscht.“
+Mara sah Porto Azul im ersten Licht. „Dann sagen wir ihre Namen“, sagte sie. „Alle. Bevor jemand sie löscht.“
 
 **[Weiter → 113]**

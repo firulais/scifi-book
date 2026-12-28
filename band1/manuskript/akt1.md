@@ -16,7 +16,9 @@ Mara Voss stand unter dem Vordach und sah zu, wie ihr Bruder durch die Drehtür 
 
 „Die Ärztin sagt, es wird besser.“
 
-„Die Ärztin sagt das seit März.“
+„Seit März.“
+
+„Dann hat sie Übung.“
 
 Er zuckte mit den Schultern, nur rechts. Links ging nicht mehr gut. Früher hatte Tomas Boote gebaut; seine Hände waren sein Stolz gewesen, breit, sicher, voller kleiner Narben. Jetzt trug er seine Tasche mit der Rechten und tat so, als sei das eine Entscheidung.
 
@@ -50,9 +52,13 @@ Mara sah zu Tomas. Er untersuchte den Regen, als wäre er ein Gutachten.
 
 Das war Ibarra: Er traf immer die Stelle, die stimmte, und deshalb schmerzte. Mara wusste, was Tomas' Behandlung kostete. Sie wusste auch, was ihr Sold davon deckte und was nicht. Schulden hatten in ihrer Familie keine Stimme; sie standen nur in der Küche und warteten.
 
-„Was ist drin?“, fragte sie.
+„Was ist drin?“
 
-„Wenn ich das wüsste, bräuchte ich keine Leutnantin, sondern einen Bericht.“ Eine Pause. Zu lang für Ibarra. „Und Mara: Wenn da jemand drin ist, meldest du dich, bevor du öffnest. Verstanden?“
+„Wenn ich das wüsste, bräuchte ich keine Leutnantin, sondern einen Bericht.“
+
+„Und wenn jemand drin ist, der nicht raus kann?“
+
+„Dann, Mara, wird es kein Bericht. Dann wird es ein Problem mit Zeugen.“ Eine Pause. Zu lang für Ibarra. „Und Mara: Wenn da jemand drin ist, meldest du dich, bevor du öffnest. Verstanden?“
 
 „Verstanden.“
 
@@ -188,7 +194,7 @@ Mara musste wählen, wie sie anfingen. Jede Art hatte ihren Preis.
 **[2]** Lina schickt Erkundung um den Container, leise und nah. [Information: Spuren; Risiko: Lina] → 9
 **[3]** Denis hackt die Plombe nur lesend, ohne sie zu öffnen. [Information: Plombenprotokoll; Alarmstufe +1 bei Fehler] → 10
 **[4]** Den Zollbeamten anrufen, der die Plombe gesetzt hat. [Information: Rui Almeida; Schuld: Rui] → 11
-**[5]** Zweite Sicht: Die beobachten, die schon da sind und nicht gesehen werden wollen. [Information: Shasvastii-Anwesenheit, unbewusst] → 12
+**[5]** Zweite Sicht: Die beobachten, die schon da sind und nicht gesehen werden wollen. [Information: unbekannte Beobachter, unbewusst] → 12
 
 ## 8
 
@@ -294,7 +300,7 @@ Sie war jung, erste Mission, und alles an dieser Welt war zu laut, zu hell, zu n
 
 „Weil Menschen Regeln haben wie Zäune“, sagte Sshae neben ihr, so leise, dass der Regen sie fast nahm. „Sie stehen davor und nennen es Ordnung. Manchmal rettet der Zaun. Manchmal verhungert dahinter jemand.“
 
-Sshae war alt genug, Verluste zu zählen. Sie führte, weil niemand sonst die Namen der Toten aussprach. Sie misstraute der EI und brauchte sie. Ihr Partner war tot, ihr Kind in einer anderen Zelle, Nachrichten selten wie Regen in einer Wüste, die Ithil nur aus Erzählungen kannte.
+Sshae war alt genug, Verluste zu zählen. Sie führte, weil niemand sonst die Namen der Toten aussprach. Was sie von den Befehlen hielt, sagte sie nicht. Ihr Partner war tot, ihr Kind weit weg, Nachrichten selten.
 
 „Wir beobachten nur“, sagte Sshae. „Der Container ist nicht unser Auftrag. Er ist unser Zeuge.“ Der Rest war auch da, weit genug im Schatten, dass niemand sie mitzählte, und Sshae nannte keinen von ihnen beim Namen.
 
@@ -334,7 +340,7 @@ Mara atmete aus. Jetzt begann die eigentliche Mission, und sie hatte keine Waffe
 **[2]** Vorsichtig öffnen, nur einen Spalt, Licht und Deckung. [Alarmstufe +1; Information: Innenraum] → 15
 **[3]** Rui Almeida herholen oder herkommen lassen, er kennt den Code. [Information: Code; Schuld: Rui] → 16
 **[4]** Denis lässt die Kühlung sprechen: Daten statt Worte. [Information: Silk-Behälter; Zeit −1] → 17
-**[5]** Zweite Sicht: Vorn beobachtet, wie Menschen mit einer Tür ringen. [Information: Vorn; Beziehung: Ithil] → 18
+**[5]** Zweite Sicht: Einer beobachtet, wie Menschen mit einer Tür ringen. [Information: Beobachter; Beziehung: die Jüngste] → 18
 
 ## 14
 
@@ -440,7 +446,7 @@ Sshae lag auf der anderen Seite, die Augen auf dem Container. „Die Frau darin 
 
 „Und wir?“, fragte Ithil.
 
-„Wir lernen. Und wir warten, ob der Name im Ledger sich bewegt.“ Sshae sprach den Namen nicht aus. Namen waren Samen; man warf sie nicht in den Regen.
+„Wir lernen. Und wir warten.“ Mehr sagte Sshae nicht, und Ithil fragte nicht weiter. Noch nicht.
 
 Vorn hörte das Klopfen aus dem Container und, ohne es zu wollen, summte er zwei Töne des falschen Kinderlieds. Ithil sah ihn an. Er verstummte. Aber der Samenwächter hinter ihnen, alt, verletzt, schweigend, hatte es gehört und sagte nichts. Er kannte Sshaes Kind und sagte es nie. Manche Schweigen waren Schutz. Manche waren Schuld.
 
@@ -470,7 +476,7 @@ Mara musste wählen, was sie zuerst tat. Jede Wahl war eine Antwort auf Yaras Fr
 **[2]** Noa selbst hören und sehen, soweit Yara es erlaubt. [Beziehung: Noa; psychische Belastung +1] → 21
 **[3]** Rui verhören: Wer hat ihn bezahlt, wer kennt den Container? [Information: Auftraggeber; Schuld: Rui] → 22
 **[4]** Denis entscheidet über die Kameras: löschen oder bewahren. [Schuld: Denis; Alarmstufe −1 oder Ruf −1] → 23
-**[5]** Zweite Sicht: Sshae hört eine Mutter und denkt an ihr Kind. [Beziehung: Sshae–Yara, einseitig] → 24
+**[5]** Zweite Sicht: Eine Anführerin hört eine Mutter und denkt an ihr Kind. [Beziehung: Anführerin–Yara, einseitig] → 24
 
 ## 20
 
@@ -544,7 +550,7 @@ Mara dachte an Ibarra, an die Liste mit Namen in seiner Schublade, von der man f
 
 „Ja. Aber eine mit Gesicht.“
 
-Rui nickte, als hätte sie ihn verurteilt und begnadigt zugleich. Vielleicht hatte sie das. Auto-Player, dachte Mara, ohne das Wort zu kennen: Menschen, die andere spielten, bis sie selbst zu spielen begannen.
+Rui nickte, als hätte sie ihn verurteilt und begnadigt zugleich. Vielleicht hatte sie das. Mara sah ihn an und verstand: Manche Menschen wurden benutzt, bis sie anfingen, selbst zu entscheiden. Das war gefährlicher. Und besser.
 
 **[Weiter → 25]**
 
@@ -572,7 +578,7 @@ Denis nickte und löschte. Seine Hände zitterten nicht. „Meine Frau fragt nie
 
 Sshae hörte die Mutter durch Stahl und Regen und dachte an ihr eigenes Kind.
 
-Es war in einer anderen Zelle, weit weg, und Nachrichten kamen selten, verschlüsselt, kurz wie Atemzüge. *Es wächst. Es fragt nach dir. Es hat deine Augen.* Mehr nicht. Mehr durfte nicht sein. Die EI verlangte Opfer und nannte es Notwendigkeit; Sshae gehorchte und hasste es und gehorchte wieder, weil ihr Volk überleben musste und Überleben keine sauberen Hände kannte.
+Es war in einer anderen Zelle, weit weg, und Nachrichten kamen selten, verschlüsselt, kurz wie Atemzüge. *Es wächst. Es fragt nach dir. Es hat deine Augen.* Mehr nicht. Mehr durfte nicht sein. Befehle verlangten Opfer und nannten es Notwendigkeit. Sshae gehorchte und hasste es und gehorchte wieder.
 
 „Sie liebt ihn“, flüsterte Ithil. „Die Nomadin. Man hört es.“
 
@@ -582,11 +588,11 @@ Der Samenwächter regte sich hinter ihnen, alt, die Verletzungen verborgen wie W
 
 „Dann nehmen wir den Behälter?“, fragte Ithil.
 
-„Dann stirbt das Kind“, sagte Sshae. „Und wir werden, was die EI aus uns machen will, ohne Widerstand. Nein. Wir beobachten. Wir lernen, ob die Leutnantin eine Mutter sieht oder eine Fracht.“
+„Dann stirbt das Kind“, sagte Sshae. „Und wir werden, was man aus uns machen will. Nein. Wir beobachten. Wir lernen, ob die Leutnantin eine Mutter sieht oder eine Fracht.“
 
 Vorn summte wieder, zwei Töne, falsch und zärtlich. Diesmal sagte niemand etwas. Selbst Sshae nicht. Sie dachte an ein Kinderlied, das sie nie gesungen hatte, weil Singen in ihrer Zelle als Schwäche galt. Vielleicht war Schwäche nur ein anderes Wort für das, was man schützte.
 
-Unten entschied eine menschliche Frau über ein Kind. Oben entschied eine Shasvastii, nicht einzugreifen. Beide nannten es Führung. Beide wussten, was es kostete.
+Unten entschied eine menschliche Frau über ein Kind. Oben entschied eine andere, nicht einzugreifen. Beide nannten es Führung. Beide wussten, was es kostete.
 
 **[Weiter → 25]**
 
@@ -622,7 +628,7 @@ Die Verbindung brach ab. Die Uhr lief.
 **[2]** Lina fragen, was sie tun würde — und was sie fürchtet. [Beziehung: Lina +1] → 27
 **[3]** Denis ruft Aisha an, kurz, ehrlich, mitten in der Nacht. [Beziehung: Denis–Aisha; Schuld] → 28
 **[4]** Rui entscheidet selbst: fliehen, bleiben oder helfen. [Auto-Player: Rui; Schuld: Rui] → 29
-**[5]** Zweite Sicht: Der Samenwächter entscheidet, was zurückbleiben darf. [Information: Samen; Beziehung: Sshae] → 30
+**[5]** Zweite Sicht: Der Alte entscheidet, was zurückbleiben darf. [Information: Zeichen; Beziehung: Anführerin] → 30
 
 ## 26
 
@@ -704,7 +710,7 @@ Rui sah zum Container, wo eine Mutter ein Kind hielt, das er mit einer Plombe ei
 
 Denis legte ihm kurz die Hand auf die Schulter. „Guter Vater“, sagte er. „Schlechter Zöllner. Das ist heute Nacht die richtige Reihenfolge.“
 
-Rui weinte wieder, aber er arbeitete schon, die Hände am Schloss, sicherer als seine Stimme. Auto-Player, dachte Mara. Nein. Mensch, der sich entschieden hatte.
+Rui weinte wieder, aber er arbeitete schon, die Hände am Schloss, sicherer als seine Stimme. Kein Werkzeug mehr. Ein Mensch, der sich entschieden hatte.
 
 **[Weiter → 31]**
 
@@ -722,7 +728,7 @@ Ithil sah zwischen ihnen hin und her. „Was lassen wir zurück? Eine Waffe? Ein
 
 „Ein Zeichen, dass wir hier waren und nicht eingegriffen haben. Dass wir das Kind gesehen haben.“ Der Samenwächter öffnete die Hand. Darin lag ein kleiner, schwarzer Same, warm wie der Container. „Nicht für die Menschen. Für den Namen. Für später.“
 
-Sshae schwieg lange. Sie misstraute der EI und brauchte sie; sie führte, weil niemand sonst die Namen der Toten aussprach. „Wenn die EI fragt —“
+Sshae schwieg lange. „Wenn man mich fragt —“
 
 „Dann sagen wir, wir haben beobachtet. Das ist wahr. Wahrheit ist auch eine Tarnung, wenn man sie richtig trägt.“
 
@@ -752,7 +758,7 @@ Sie hatte recht. Jede Art zu öffnen sagte etwas anderes: über Vertrauen, über
 **[2]** Yara öffnet selbst von innen, das Team tritt zurück. [Beziehung: Yara +1; Alarmstufe +1] → 33
 **[3]** Denis sichert zuerst Kühlung und Strom, dann die Tür. [Information: Silk-Behälter; Zeit −1] → 34
 **[4]** Lina spricht mit Noa und gibt ihm das Boot zurück, bevor geöffnet wird. [Beziehung: Noa +1; Lina] → 35
-**[5]** Zweite Sicht: Die Shasvastii lassen ein Zeichen zurück und sehen zu. [Information: Samen; Ithil] → 36
+**[5]** Zweite Sicht: Die Unbekannten lassen ein Zeichen zurück und sehen zu. [Information: Zeichen; die Jüngste] → 36
 
 ## 32
 
@@ -852,7 +858,7 @@ Ithil lag auf dem Containerstapel und vergaß fast zu atmen, als die Menschen zu
 
 Ihre Tarnung machte sie zu Regen auf Stahl.
 
-Shasvastii-Tarnung war keine Unsichtbarkeit wie in menschlichen Filmen, kein Flimmern und kein Trick. Es war Geduld, Haut, die Licht und Wärme anders brach, Körper, die stiller wurden als der Ort um sie. Vorn konnte eine Stunde reglos liegen und danach aufstehen, als wäre er Teil des Stapels gewesen. Menschen sahen, was sie erwarteten. Die Shasvastii lebten davon, nicht erwartet zu werden.
+Tarnung war kein Flimmern und kein Trick. Es war Geduld: stiller werden als der Ort um einen. Vorn konnte eine Stunde reglos liegen und danach aufstehen, als wäre er Teil des Stapels gewesen. Menschen sahen, was sie erwarteten.
 
 Der Samenwächter legte den schwarzen Samen in eine Ritze des Stahls, dort, wo nur jemand ihn finden würde, der nach Zeichen suchte. „Für den Namen“, sagte er. „Nicht für sie.“
 
@@ -862,7 +868,7 @@ Der Samenwächter legte den schwarzen Samen in eine Ritze des Stahls, dort, wo n
 
 Unten hob die Mutter ihr Kind ein wenig an, damit es trinken konnte. Vorn summte zwei Töne des falschen Kinderlieds und verstummte erschrocken über sich selbst. Sshae sagte nichts. Sie dachte an ihr eigenes Kind, weit weg, und an Nachrichten, die selten kamen.
 
-„Wir bleiben“, entschied sie. „Bis wir wissen, ob die Menschen das Kind retten oder die Ware. Das ist ein Unterschied, den die EI nicht kennt. Wir schon.“
+„Wir bleiben“, entschied sie. „Bis wir wissen, ob die Menschen das Kind retten oder die Ware.“
 
 **[Weiter → 37]**
 
@@ -892,7 +898,7 @@ Noa öffnete die Augen. „Mama, das Boot ist trocken.“
 **[2]** Denis liest das Ledger-Fragment, ALEPH meldet sich. [Information: Ledger; Alarmstufe +1] → 39
 **[3]** Yara erzählt, wie die Nomads sie hierherbrachten. [Beziehung: Yara +1; Information: Mei-Lin] → 40
 **[4]** Lina sichert die Reihe und denkt über PanOceania nach. [Ruf: Lina; Information: Wache] → 41
-**[5]** Zweite Sicht: Sshae entscheidet, ob die Zelle eingreift. [Beziehung: Sshae; Information: EI] → 42
+**[5]** Zweite Sicht: Die Anführerin entscheidet, ob die Ihren eingreifen. [Beziehung: Anführerin; Information: Befehl] → 42
 
 ## 38
 
@@ -986,9 +992,9 @@ Das war mehr, als Lina erwartet hatte. Es reichte, um weiter im Regen zu stehen.
 
 ## 42
 
-„Die EI wird fragen, warum wir nicht eingegriffen haben“, sagte Ithil.
+„Man wird fragen, warum wir nicht eingegriffen haben“, sagte Ithil.
 
-Sshae lag reglos und sah zu, wie die Menschen um das Kind arbeiteten: der Hacker an der Kühlung, die Jüngste an der Reihe, die Leutnantin in der Tür. „Die EI fragt immer. Sie ist eine Intelligenz, die unsere Flucht in einen Krieg verwandelt hat und uns Befehle gibt, als wären wir Werkzeuge. Wir gehorchen, weil unser Volk überleben muss. Aber Werkzeuge fragen nicht. Wir schon.“
+Sshae lag reglos und sah zu, wie die Menschen um das Kind arbeiteten: der Hacker an der Kühlung, die Jüngste an der Reihe, die Leutnantin in der Tür. „Man fragt immer.“ Sshae sah nicht zu ihr hinüber. „Werkzeuge fragen nicht zurück. Wir schon. Das ist der ganze Unterschied, und er ist teuer.“
 
 „Ist das Verrat?“, flüsterte Ithil.
 
@@ -1032,7 +1038,7 @@ Yara stand auf, Noa im Arm, das Boot zwischen ihnen. „Er ist keine Fracht“, 
 **[2]** Mara trägt Noa, Yara den Behälter, Lina sichert. [Beziehung: Yara/Noa +1; Belastung +1] → 45
 **[3]** Auf Ibarra warten und ihn als Zeugen mitnehmen. [Beziehung: Ibarra; Alarmstufe +1] → 46
 **[4]** Denis löscht die Kameras auf dem Weg und schreibt alles auf. [Schuld: Denis; Alarmstufe −1] → 47
-**[5]** Zweite Sicht: Vorn räumt den Weg, ohne gesehen zu werden. [Information: Shasvastii-Hilfe; Ithil] → 48
+**[5]** Zweite Sicht: Einer räumt den Weg, ohne gesehen zu werden. [Information: fremde Hilfe; die Jüngste] → 48
 
 ## 44
 
@@ -1142,9 +1148,9 @@ Ithil folgte ihm mit den Augen. „Warum helfen wir ihnen?“
 
 „Weil Sshae es befohlen hat“, sagte der Samenwächter. „Und weil das Kind keine Fracht ist. Das haben die Menschen gesagt. Vielleicht haben sie recht.“
 
-„Die EI wird fragen.“
+„Man wird fragen.“
 
-„Die EI fragt immer. Wir antworten mit Beobachtung. Das ist wahr. Wahrheit ist auch eine Tarnung, wenn man sie richtig trägt.“
+„Man fragt immer. Wir antworten mit Beobachtung. Das ist wahr. Wahrheit ist auch eine Tarnung, wenn man sie richtig trägt.“
 
 Unten trug die Leutnantin oder die Mutter das Kind, der Hacker den Behälter, die Jüngste sicherte den Rücken, der Zöllner führte. Eine seltsame Familie für eine Nacht, zusammengesetzt aus Schuld, Angst und Trotz. Ithil dachte an ihre eigene Zelle, an den Regen in der Phiole, den sie jemandem versprochen hatte, und fragte sich, ob Menschen auch Andenken trugen, um nicht zu vergessen, wer sie waren.
 
@@ -1178,7 +1184,7 @@ Mara musste wählen, wer sie in den nächsten Minuten war: Leutnantin, Schwester
 **[2]** Yara entscheiden lassen, ob sie dem Team vertraut. [Beziehung: Yara +1] → 51
 **[3]** Rui seine Schuld aussprechen und bleiben lassen. [Auto-Player: Rui; Schuld] → 52
 **[4]** Denis liest aus seinem Notizbuch vor, was diese Nacht war. [Schuld: Denis; Beziehung: Team] → 53
-**[5]** Zweite Sicht: Sshae lässt die Menschen gehen und behält den Namen. [Information: Samen; Sshae] → 54
+**[5]** Zweite Sicht: Die Anführerin lässt die Menschen gehen und behält, was sie weiß. [Information: Zeichen; Anführerin] → 54
 
 ## 50
 
@@ -1266,9 +1272,9 @@ Mara spürte, wie das Team enger zusammenrückte, ohne sich zu berühren. Schuld
 
 Von den Stapeln aus sah Sshae zu, wie die Menschen den Hafen verließen: Mutter, Kind, Behälter, Hacker, Jüngste, Zöllner, Leutnantin, Hauptmann im Schatten. Eine Prozession ohne Glauben, nur mit einer Richtung.
 
-„Sie gehen zur Klinik ohne Namen“, sagte Ithil. „Dort steht der Ledger. Dort steht unser Name.“
+„Sie gehen zur Klinik ohne Namen“, sagte Ithil.
 
-„Dann folgen wir dem Namen, nicht den Menschen“, sagte Sshae. „Das Kind ist kein Ziel. Die Mutter ist kein Ziel. Wer das vergisst, wird, was die EI aus uns machen will.“
+„Dann folgen wir dem, was sie tragen, nicht den Menschen“, sagte Sshae. „Das Kind ist kein Ziel. Die Mutter ist kein Ziel.“
 
 Der Samenwächter berührte die Ritze, in der der schwarze Same lag. „Er bleibt hier. Für später. Für den, der fragt, wer zugesehen hat.“
 

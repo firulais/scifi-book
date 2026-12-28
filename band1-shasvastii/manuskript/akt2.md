@@ -6,13 +6,13 @@
 
 Der Regen hatte aufgehört, aber die Klinik tropfte weiter. Von der Feuerleiter gegenüber sah Vorn, wie Wasser aus einer gebrochenen Rinne fiel, Tropfen für Tropfen, in einen Eimer, den jemand daruntergestellt hatte und dann vergessen. Menschen stellten Eimer unter Lecks und nannten das eine Lösung. Vorn mochte sie dafür. Es war ehrlicher als die meisten Befehle, die er kannte.
 
-Die Klinik ohne Namen hatte kein Schild. Das war ihr Name. Durch die beschlagenen Fenster sah er Betten, einen Flur, eine Pflegerin mit einer Liste, einen Arzt mit grauen Schläfen, der sich die Hände wusch, als wollte er etwas abwaschen, das kein Wasser erreichte. Und er sah die große Frau mit der ruhigen Stimme hineingehen, ohne Uniform, ohne Waffe, die Hände leer und trotzdem so, als trüge sie etwas Schweres. Dieselbe Frau, die am Container gewartet hatte, bis die Mutter nickte. Vorn hatte sich ihr Gesicht gemerkt. Er merkte sich Gesichter, weil er kein anderes Gedächtnis besaß, das man sichern konnte.
+Die Klinik ohne Namen hatte kein Schild. Das war ihr Name. Durch die beschlagenen Fenster sah er Betten, einen Flur, eine Pflegerin mit einer Liste, einen Arzt mit grauen Schläfen, der sich die Hände wusch, als wollte er etwas abwaschen, das kein Wasser erreichte. Und er sah die Frau mit dem Zopf und der ruhigen Stimme hineingehen, ohne Uniform, ohne Waffe, die Hände leer und trotzdem so, als trüge sie etwas Schweres. Dieselbe Frau, die am Container gewartet hatte, bis die Mutter nickte. Vorn hatte sich ihr Gesicht gemerkt. Er merkte sich Gesichter, weil er kein anderes Gedächtnis besaß, das man sichern konnte.
 
 Ein Cube, das hatten die Menschen erfunden: ein kleines Ding im Körper, das Erinnerung und Persönlichkeit speicherte, damit der Tod nur ein Umzug war. Wer Geld hatte, wachte in einem neuen Körper auf. Wer keins hatte, starb wie früher. Die Shasvastii hatten keinen Cube. Sie hatten Namen, die andere aussprachen, und Samen, die andere trugen. Vorn fürchtete nicht den Tod. Er fürchtete die Stille danach, in der niemand seinen Namen sagte.
 
-Die anderen waren ebenfalls da, unten in der Stadt, und Sshae hatte ihnen nicht mehr gesagt, als sie zum Warten brauchten. Das war ihre Art von Schutz und ihre Art von Lüge, und Vorn wusste nie, welche von beiden sie gerade meinte.
+Die anderen waren ebenfalls da, unten in der Stadt, und Sshae hatte ihnen nicht mehr gesagt, als sie zum Warten brauchten. Auch auf der menschlichen Seite gab es mehr als die drei, die man sah; eine Stadt voller Nachtschichten zählte niemanden vollständig, und das schützte beide Seiten und verriet beide. Das war ihre Art von Schutz und ihre Art von Lüge, und Vorn wusste nie, welche von beiden sie gerade meinte.
 
-Im Versteck über den Dächern hustete Othae, der Samenwächter, und tat so, als wäre es der Staub. Ithil sah es. Sshae sah es. Niemand sagte etwas, weil Othae seit Jahrzehnten Verletzungen verbarg wie Wurzeln unter Erde und weil eine Zelle, die anfängt, über Krankheit zu sprechen, bald nur noch darüber spricht. Aber die Samen an seiner Brust waren unruhig in ihrer Hülle, warm, zu warm, und der Geruch der Klinik — Desinfektion, Suppe, und darunter etwas Süßes, Falsches — hing noch in Ithils Kleidung von ihrem ersten Gang an der Tür vorbei.
+Im Versteck über den Dächern hustete Othae, der Samenwächter — der, dessen Amt es war zu tragen, was übrig bleiben sollte, wenn alles andere verbrannte —, und tat so, als wäre es der Staub. Ithil sah es. Sshae sah es. Niemand sagte etwas, weil Othae seit Jahrzehnten Verletzungen verbarg wie Wurzeln unter Erde und weil eine Zelle, die anfängt, über Krankheit zu sprechen, bald nur noch darüber spricht. Aber die Samen an seiner Brust waren unruhig in ihrer Hülle, warm, zu warm, und der Geruch der Klinik — Desinfektion, Suppe, und darunter etwas Süßes, Falsches — hing noch in Ithils Kleidung von ihrem ersten Gang an der Tür vorbei.
 
 Silk roch so. Silk war die Substanz, mit der Menschen Körper reparierten und Leben verlängerten, gewonnen weit weg und teuer wie ein Versprechen. Für die Zelle war Silk kein Medikament. Es war eine Spur. Vor Jahren hatte ein Heiler der Ihren Silk gekauft, in genau dieser Klinik, für einen Sterbenden, dessen Erinnerung ohne menschliche Medizin verloren gewesen wäre. Der Arzt hatte es aufgeschrieben. Menschen schrieben alles auf. Das war ihre Stärke und die Art, wie sie einander verrieten.
 
@@ -32,11 +32,11 @@ Vorn blieb. Das war seine ganze Kunst: bleiben, während die Welt sich bewegte, 
 
 Um Mitternacht wechselte die Schicht halb, um zwei ganz. Der Wachmann hieß Paulo, das rief eine Pflegerin durch den Flur, und er schlief im Wachraum mit offenem Mund, die Thermoskanne wie ein Kind im Arm. Die Pflegerin mit der Liste ging zweimal durch den Flur und sortierte Papiere falsch, absichtlich oder müde; Vorn konnte den Unterschied nicht sehen und respektierte beide Möglichkeiten. Der Arzt operierte lange und kam mit ruhigen Händen heraus, die erst zitterten, als er glaubte, niemand sähe es. Vorn sah es. Er sah auch, wie der Arzt einem Mann im Flur einen Preis nannte, bei dem der Mann sich an die Wand lehnte, und wie derselbe Arzt danach einem Mädchen ohne Rechnung den Verband wechselte und ihr etwas sagte, das sie lachen ließ, obwohl sie Fieber hatte.
 
-Rettet und verkauft, dachte Vorn. Die Lehre sagte, Menschen seien Hindernisse mit Waffen. Die Lehre hatte nie eine Nachtschicht gesehen.
+Rettet und verkauft, dachte Vorn. Die Lehre, mit der man ihn großgezogen hatte, sagte, Menschen seien Hindernisse mit Waffen. Die Lehre hatte nie eine Nachtschicht gesehen.
 
 „Bericht“, sagte Sshae.
 
-„Die große Frau sucht Namen. Die Ärztin mit den müden Augen schützt sie. Der Arzt weiß es.“ Vorn sah, wie der Arzt am Fenster stand und in die Nacht blickte, genau dorthin, wo Vorn lag, als könnte Müdigkeit durch Tarnung sehen. „Er weiß auch, dass wir da sind. Oder er weiß, dass immer jemand da ist.“
+„Die Anführerin der Menschen sucht Namen. Die Ärztin mit den müden Augen schützt sie. Der Arzt weiß es.“ Vorn sah, wie der Arzt am Fenster stand und in die Nacht blickte, genau dorthin, wo Vorn lag, als könnte Müdigkeit durch Tarnung sehen. „Er weiß auch, dass wir da sind. Oder er weiß, dass immer jemand da ist.“
 
 „Dann beeilen wir uns“, sagte Sshae. „Aber wir töten niemanden ohne Namen. Auch nicht aus Eile.“
 
@@ -60,7 +60,7 @@ Im Wartezimmer saßen Menschen wie Wetter: eine alte Frau, die strickte, als kö
 
 Ithil nahm es und schämte sich für ihre Lehre, die Menschen als Hindernisse beschrieb. Als die Ärztin mit den müden Augen sie aufrief, notierte Ithil Gänge, Türen, den Tresorraum hinter dem Büro des Arztes, die angelehnte Tür, den Geruch von Suppe. Information, dachte sie. Aber auch ein Bonbon. Beides würde sie Sshae berichten, und beides würde zählen, auch wenn nur eines davon in einen Bericht passte.
 
-Vorn erinnerte sich an die Offensiven, in denen Menschen ihre Toten zurückholten, wenn Silk es erlaubte, und ihre Lebenden vergaßen, wenn es sich nicht rechnete. Er hatte das nie grausam gefunden. Nur ehrlich. Die Shasvastii machten es umgekehrt: Sie versteckten, was leben sollte, und ließen die Namen fallen.
+Vorn erinnerte sich an die Offensiven, in denen Menschen ihre Toten zurückholten, wenn Silk es erlaubte, und ihre Lebenden vergaßen, wenn es sich nicht rechnete. Er hatte das nie grausam gefunden. Nur ehrlich. Die Shasvastii machten es umgekehrt: Sie versteckten, was leben sollte, und ließen die Namen fallen. Vorn dachte an einen Namen, den er seit Jahren nur noch falsch gesungen behielt, und schämte sich, dass selbst Trauer bei ihm Tarnung trug.
 
 **[Weiter → 63]**
 
@@ -74,7 +74,7 @@ Die EI — die Evolved Intelligence, die Stimme über den Zellen, der Verstand, 
 
 Sshae stand auf dem Dach, Porto Azul unter ihr, Regen in den Pfützen, der Himmel doppelt. „Nein“, sagte sie, nicht laut. Widerspruch musste nicht laut sein, um teuer zu werden. Aber sie sagte es auch nicht in den Kanal, wo es ein Bericht geworden wäre. Sie verzögerte. Verzögern war ihre älteste Waffe: Einmal hatte sie einen Befehl so lange verzögert, bis Verwundete fort waren, und dafür einen menschlichen Informanten geopfert, dessen Namen sie noch heute jeden Abend aussprach. Die EI hatte die Abweichung notiert. Die EI notierte alles. Darin glich sie dem Arzt in der Klinik.
 
-„Sie will, dass wir die große Frau töten, die Ärztin, den Arzt, die Pflegerin mit der Liste“, sagte sie zu Othae, der neben ihr aus dem Schatten trat, alt und gerade, die Samen an der Brust. „Zeugen. Namen.“
+„Sie will, dass wir die Frau mit dem Zopf töten, die Ärztin, den Arzt, die Pflegerin mit der Liste“, sagte sie zu Othae, der neben ihr aus dem Schatten trat, alt und gerade, die Samen an der Brust. „Zeugen. Namen.“
 
 „Und wenn wir es nicht tun?“
 
@@ -88,7 +88,7 @@ Der Druck hinter ihren Augen blieb. Aber er entschied nicht. Noch nicht.
 
 Othae legte die Hülle auf den Tisch des Verstecks, zwischen Ithils Regenphiole und eine Waffe, die niemand anfassen wollte, und öffnete sie mit langsamen Händen.
 
-Samen. Nicht viele. Jeder einzelne ein Versprechen an eine Welt, die es nicht mehr gab, und an eine Zukunft, die es vielleicht nie geben würde. Ein Samenwächter trug, was übrig bleiben sollte, wenn alles andere verbrannte: Erntegut, Erbgut, Namen. Othae sprach jeden Abend die Namen der Toten, damit sie nicht zweimal verschwanden, und er pflegte die Samen wie Kinder, die man nicht wecken durfte, bevor die Welt bereit war. Das war sein Amt. Kein Befehl, ein Hüteramt. Über ihm standen die EI und der Zellensprecher, neben ihm Sshae, unter ihm nur Ithil, die Samen und die Zukunft.
+Samen. Nicht viele. Jeder einzelne ein Versprechen an eine Welt, die es nicht mehr gab, und an eine Zukunft, die es vielleicht nie geben würde. Ein Samenwächter trug, was übrig bleiben sollte, wenn alles andere verbrannte: Erntegut, Erbgut, Namen. Othae sprach jeden Abend die Namen der Toten, damit sie nicht zweimal verschwanden, und er pflegte die Samen wie Kinder, die man nicht wecken durfte, bevor die Welt bereit war. Das war sein Amt. Kein Befehl, ein Hüteramt. Über ihm standen die EI und der Zellensprecher, jene Stimme ohne Gesicht, die Befehle weitergab und Zweifel wie Verrat klingen ließ, neben ihm Sshae, unter ihm nur Ithil, die Samen und die Zukunft.
 
 „Sieh“, sagte er.
 
@@ -112,9 +112,9 @@ Ithil nahm die Regenphiole in die Hand, kühl und ehrlich. „Dann schreiben wir
 
 Sie folgten der großen Frau, statt der Klinik, und das war Ithils Idee, also war es auch Ithils Schuld, als es fast schiefging.
 
-Die große Frau ging nicht nach Hause. Sie ging in eine Werkstatt zwischen Bootsmotoren, wo ein Mann mit müden Augen und ein junges Mädchen mit Verband an der Schulter warteten, und sie legte einen Plan auf eine Werkbank und sprach leise und ruhig, wie jemand, der Menschen führt, statt sie zu benutzen. Ithil hörte keine Worte, nur Ton: kein Befehlston. Fragend. Wartend, bis die anderen nickten. Die Lehre sagte, menschliche Anführer verbrauchten ihre Leute. Diese hier schien sie zu zählen wie Othae Samen zählte: einzeln, mit Namen.
+Die Leutnantin ging nicht nach Hause. Sie ging in eine Werkstatt zwischen Bootsmotoren, wo ein Mann mit müden Augen und ein junges Mädchen mit Verband an der Schulter warteten, und sie legte einen Plan auf eine Werkbank und sprach leise und ruhig, wie jemand, der Menschen führt, statt sie zu benutzen. Ithil hörte keine Worte, nur Ton: kein Befehlston. Fragend. Wartend, bis die anderen nickten. Die Lehre sagte, menschliche Anführer verbrauchten ihre Leute. Diese hier schien sie zu zählen wie Othae Samen zählte: einzeln, mit Namen.
 
-Dann kam eine Händlerin in eleganter Kleidung, lächelnd wie eine Rechnung ohne Fehler, und die Luft veränderte sich. Ithil kannte diesen Typ von den Märkten: Leute, die Wege verkauften und in beide Richtungen gingen. Die große Frau zahlte nicht mit Geld. Sie zahlte mit Vorsicht, das sah man an ihren Schultern.
+Dann kam eine Händlerin in eleganter Kleidung, lächelnd wie eine Rechnung ohne Fehler, und die Luft veränderte sich. Ithil kannte diesen Typ von den Märkten: Leute, die Wege verkauften und in beide Richtungen gingen. Die Anführerin der Menschen zahlte nicht mit Geld. Sie zahlte mit Vorsicht, das sah man an ihren Schultern.
 
 „Sie wird morgen Nacht in die Klinik gehen“, flüsterte Ithil. „Als Assistentin. Die Ärztin hilft ihr.“
 
@@ -146,7 +146,7 @@ Sshae stand auf. „Morgen Nacht. Zwei Uhr, Schichtwechsel. Ithil innen, Vorn Sc
 
 **[1]** Ithil geht noch einmal als Patientin hinein und lernt die Klinik von innen. [Information: innen, Beziehung: Ithil–Menschen] → 64
 **[2]** Vorn kartiert Dächer, Patrouillen und den Wachmann Paulo. [Tarnung: Vorn, Information: außen] → 65
-**[3]** Sshae sucht über den toten Briefkasten, was der Zellensprecher wirklich will. [EI-Druck: Ssael, Information] → 66
+**[3]** Sshae sucht über den toten Briefkasten, was der Zellensprecher wirklich will. [EI-Druck: Zellensprecher, Information] → 66
 **[4]** Othae behandelt die kranken Samen mit dem, was die Zelle hat — und es reicht nicht. [Samen: Krankheit, Beziehung: Othae–Sshae] → 67
 **[5]** Die Zelle beobachtet den Arzt: wen er rettet, wen er verkauft. [Information: Arzt, Beziehung: Urteil] → 68
 
@@ -242,7 +242,7 @@ Er rettete ein Mädchen, elf Jahre alt, Fieber, eine Infektion, die in einem off
 
 „Und wir? Wir stehlen einen Namen aus seinem Buch. Sind wir besser?“
 
-Unten ging die große Frau durch den Flur, als Assistentin, Wasser, Decken, Schalen. Der Arzt sah sie an, einen Herzschlag zu lang. Sie sah zurück. Zwei Menschen, die einander erkannten und es nicht sagten, wie Zellen, die einander über tote Briefkästen kannten.
+Unten ging die Frau durch den Flur, als Assistentin, Wasser, Decken, Schalen. Der Arzt sah sie an, einen Herzschlag zu lang. Sie sah zurück. Zwei Menschen, die einander erkannten und es nicht sagten, wie Zellen, die einander über tote Briefkästen kannten.
 
 „Morgen Nacht“, sagte Sshae. „Alle in derselben Klinik. Alle mit demselben Buch. Die EI nennt das eine Gelegenheit. Ich nenne es Wetter. Man geht nicht dagegen an. Man zieht sich richtig an und hofft, dass niemand ertrinkt.“
 
@@ -252,7 +252,7 @@ Unten ging die große Frau durch den Flur, als Assistentin, Wasser, Decken, Scha
 
 Ithil war drinnen, Verband an der Hand, Bonbon in der Tasche, und zählte Türen. Vorn war der Schatten gegenüber, ein Malignos in Tarnung — so nannte die Lehre die, die warten konnten, bis Warten eine Waffe wurde; Vorn war mit zwölf auf seine erste Mission geschickt worden und hatte seitdem mehr Nächte in fremden Schatten verbracht als in seinem eigenen Leben. Sshae war an der Seite des Gebäudes, wo die Rinne tropfte und der Eimer stand. Othae war, gegen ihren Befehl und nach seiner Warnung, auf dem Dach hinter Vorn, die Samen an der Brust, weil er sagte, ein Hüter bleibe nicht zurück, wenn das Gehütete fiebere.
 
-Die große Frau ging als Assistentin der Ärztin durch die Gänge, Ausweis ohne Foto, ruhige Stimme, und zählte Ausgänge, Kameras, Gesichter. „Nicht starren“, murmelte die Ärztin. „Patienten sind keine Beweise.“ Ithil hörte es und hätte es gern in die Lehre geschrieben.
+Die Leutnantin ging als Assistentin der Ärztin durch die Gänge, Ausweis ohne Foto, ruhige Stimme, und zählte Ausgänge, Kameras, Gesichter. „Nicht starren“, murmelte die Ärztin. „Patienten sind keine Beweise.“ Ithil hörte es und hätte es gern in die Lehre geschrieben.
 
 Der Arzt trat aus dem OP, Maske am Hals, Hände ruhig, weil er noch nicht müde genug war zu zittern. Er sah die große Frau an, einen Herzschlag zu lang. „Neue Assistentin“, sagte er zur Ärztin. „Sie hat Augen wie jemand, der Namen sucht.“
 
@@ -296,7 +296,7 @@ Dann kamen Schritte: die Stadtpatrouille, müde, zu früh, ein junger Mann und e
 
 Vorn tat, was er mit zwölf gelernt hatte und was keine Lehre je aufgeschrieben hatte: Er lenkte um, ohne zu berühren. Ein Eimer fiel um, am Ende der Gasse, Wasser und Lärm. Eine Katze schoss über die Mauer. Die Patrouille drehte sich um, fluchte, lachte, ging dem Geräusch nach, weg von der Tür, weg von den Patienten. Der junge Mann sagte etwas über Nachtschichten und Kaffee, und die Frau mit der Liste sagte, in dieser Klinik sei sowieso nie etwas, nur Kranke.
 
-Die große Frau stand noch immer im Flur. Sie sah zur Gasse, dann zur Wand, wo Vorn war, und sagte leise, zu niemandem: „Danke.“
+Die Frau mit dem Zopf stand noch immer im Flur. Sie sah zur Gasse, dann zur Wand, wo Vorn war, und sagte leise, zu niemandem: „Danke.“
 
 Vorn sang nicht. Er atmete nicht lauter. Aber etwas in seiner Brust, das seit Tagen auf eine Nachricht wartete, antwortete mit einem Schmerz, der fast wie Freude war. Sie hatte ihn nicht gesehen. Sie hatte ihn erkannt. Das war gefährlicher und schöner, und er meldete Sshae nur: „Patrouille vorbei. Flur frei. Sie weiß, dass jemand da ist.“
 
@@ -310,7 +310,7 @@ Vorn sang nicht. Er atmete nicht lauter. Aber etwas in seiner Brust, das seit Ta
 
 Sshae sah durch das beschlagene Fenster, wie der Arzt das Mädchen rettete, und sie sah, wie er danach verkaufte, und sie urteilte nicht, weil Urteilen eine Lehre war und sie heute Nacht keine Lehre brauchte, sondern Augen.
 
-Das Mädchen hieß Beatriz, das rief die Mutter durch den Flur, elf Jahre alt, Fieber, eine Infektion. Sshae merkte sich den Namen, wie sie alle Namen behielt: ohne Erlaubnis, aus Gewohnheit, aus Trauer. Der Arzt operierte, die Ärztin assistierte, die große Frau hielt eine Schale und sah zu, wie man einer Wahrheit zusieht, die man nicht bestellt hat.
+Das Mädchen hieß Beatriz, das rief die Mutter durch den Flur, elf Jahre alt, Fieber, eine Infektion. Sshae merkte sich den Namen, wie sie alle Namen behielt: ohne Erlaubnis, aus Gewohnheit, aus Trauer. Der Arzt operierte, die Ärztin assistierte, die Frau mit dem Zopf hielt eine Schale und sah zu, wie man einer Wahrheit zusieht, die man nicht bestellt hat.
 
 „Und das Ledger?“, fragte die große Frau.
 
@@ -350,7 +350,7 @@ Ithil sah ihre verbundene Hand an, die in dieser Klinik geheilt worden war, ohne
 
 ## 74
 
-Die Ärztin schützte die große Frau, wie Zellen einander schützen: ohne große Worte, mit Anwesenheit.
+Die Ärztin schützte die Anführerin der Menschen, wie Zellen einander schützen: ohne große Worte, mit Anwesenheit.
 
 Dann sah die Ärztin Ithil.
 
@@ -372,7 +372,7 @@ Ithil nickte und log, wie man lügt, wenn man bleiben will, und die Ärztin wuss
 
 Hier war der Kipppunkt, und Kipppunkte sind keine Türen; sie sind Würfe. *Würfle W20 gegen die Zielzahl 14: Tresor, Schloss, Zeit, Tarnung. Gespräche, Informationen und zusätzliche Figuren senken die Zielzahl — Ithils Wissen von innen, Vorns Klinikrhythmus, Othaes Warnung, Sshaes Verzögerung des EI-Befehls. Jeder erreichte Vorteil senkt sie um 2. Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
 
-Die große Frau stand vor derselben Tür, auf der anderen Seite des Flurs, und Sshae sah sie durch den Spalt der angelehnten Tür, ruhig, die Hand erhoben, nicht zögernd, nur wartend, bis die Pflegerin um die Ecke war. Zwei Frauen, ein Buch, eine Nacht. Die EI drückte hinter Sshaes Augen: *Jetzt. Zeugen löschen.* Sshae atmete, wie Othae es sie gelehrt hatte, als sie noch ein Kind einer Zelle gewesen war, die es nicht mehr gab: ein, Namen, aus, Namen.
+Die Frau mit dem Zopf stand vor derselben Tür, auf der anderen Seite des Flurs, und Sshae sah sie durch den Spalt der angelehnten Tür, ruhig, die Hand erhoben, nicht zögernd, nur wartend, bis die Pflegerin um die Ecke war. Zwei Frauen, ein Buch, eine Nacht. Die EI drückte hinter Sshaes Augen: *Jetzt. Zeugen löschen.* Sshae atmete, wie Othae es sie gelehrt hatte, als sie noch ein Kind einer Zelle gewesen war, die es nicht mehr gab: ein, Namen, aus, Namen.
 
 „Wir holen eine Seite“, sagte sie in den Kanal. „Nicht das Buch. Nicht ihr Leben. Eine Seite, und wir lassen den Rest den Menschen, denen er gehört. Ithil, du bleibst bei den Patienten. Vorn, du bist der Flur. Othae, du warnst, wenn die Samen sich ändern. Ich gehe an die Seite.“
 
@@ -422,7 +422,7 @@ Eine Pflegerin kam um die Ecke, sah eine Gestalt im Schatten, und Vorn wurde zu 
 
 ## 78
 
-Sshae stand im Tresorraum, als die große Frau schon wieder draußen war, und das Ledger lag obenauf, als hätte es gewartet. Drei Bücher: Steuer, Arzt, Zahler. Das dritte war schwerer, als Papier sein sollte, weil Namen darin wogen.
+Sshae stand im Tresorraum, als die Frau schon wieder draußen war, und das Ledger lag obenauf, als hätte es gewartet. Drei Bücher: Steuer, Arzt, Zahler. Das dritte war schwerer, als Papier sein sollte, weil Namen darin wogen.
 
 Sie fand die Seite. Zeichen wie Wurzeln, Wachstum, ein Name, der kein menschlicher war: Vaess, Heiler der Zelle, Silk-Dosis, Datum, ein Zahler-Code, der zu einer Zelle gehörte, die es nicht mehr geben sollte. Daneben, in der Handschrift des Arztes, ein Vermerk, den kein Bericht vorgesehen hatte: *Er wollte nicht vergessen werden. Niemand will das.*
 
@@ -454,7 +454,7 @@ Die EI drückte. Die Samen fieberten. Die Klinik heilte, ohne zu fragen, wen. Un
 
 ## 80
 
-Sie ließen die große Frau das Ledger nehmen, und das war Sshaes Entscheidung und Ithils Erleichterung und Vorns Schweigen, das Zustimmung oder Warnung bedeuten konnte.
+Sie ließen die Frau das Ledger nehmen, und das war Sshaes Entscheidung und Ithils Erleichterung und Vorns Schweigen, das Zustimmung oder Warnung bedeuten konnte.
 
 Von Dach und Flur und Wartezimmer aus sahen sie zu, wie sie Seite um Seite fotografierte, wie sie bei einem Namen innehielt, der ihr Bruder sein musste, wie sie bei Vaess' Zeichen länger innehielt, die Stirn gerunzelt, die ruhige Stimme flüsternd: „Das ist kein Name. Das ist ein Wachstum.“ Wie sie das Buch schloss, als wäre es ein Kind oder eine Waffe, und wie die Ärztin am Flurende stand, eine Akte in der Hand, ein Schild aus Fleisch und Mut, und nickte: Geh. Ich erkläre es, wenn ich muss.
 
@@ -480,13 +480,13 @@ Der Alarm kam nicht als Sirene, sondern als Stille, die falsch wurde. Paulo wach
 
 „Dann gibt es einen zweiten Leser“, sagte Sshae. „Und einen dritten, der kauft.“
 
-Im Flur stand der Mann mit der Narbe am Kinn, die Hände offen, als wollte er zeigen, dass er keine Waffe brauchte. Er sah nicht die Zelle an. Er sah die große Frau an, und den Mann mit den müden Augen, der aus dem Serverraum kam, und er sprach leise von Schulden und Namen, wie man Preise nennt. Die Ärztin stand in der Tür. „Geh“, sagte sie zur großen Frau. „Ich erkläre es, wenn ich muss.“
+Im Flur stand der Mann mit der Narbe am Kinn, die Hände offen, als wollte er zeigen, dass er keine Waffe brauchte. Er sah nicht die Zelle an. Er sah die Frau an, und den Mann mit den müden Augen, der aus dem Serverraum kam, und er sprach leise von Schulden und Namen, wie man Preise nennt. Die Ärztin stand in der Tür. „Geh“, sagte sie zur großen Frau. „Ich erkläre es, wenn ich muss.“
 
 „Das wirst du nicht.“
 
 „Dann lauf, und schulde mir etwas Besseres als eine Erklärung.“
 
-Vorn war der Flur. Ithil war das Wartezimmer. Sshae war das Dach, die Waffe in der Hand, die große Frau im Visier, als sie aus der Klinik kam, das Ledger oder seine Bilder an der Brust, den Blick schon auf der Gasse, auf dem jungen Mädchen mit der Schulter, auf dem Wagen. Ein Schuss hätte die Nacht vereinfacht. Die EI liebte vereinfachte Nächte.
+Vorn war der Flur. Ithil war das Wartezimmer. Sshae war das Dach, die Waffe in der Hand, die Leutnantin im Visier, als sie aus der Klinik kam, das Ledger oder seine Bilder an der Brust, den Blick schon auf der Gasse, auf dem jungen Mädchen mit der Schulter, auf dem Wagen. Ein Schuss hätte die Nacht vereinfacht. Die EI liebte vereinfachte Nächte.
 
 „Sshae“, sagte Ithil neben ihr, die verbundene Hand roch nach Desinfektionsmittel und Bonbon. „Warum nicht?“
 
@@ -504,7 +504,7 @@ Sie sah die große Frau unten stehen bleiben, nur einen Herzschlag, und zum Dach
 
 „Sie hat einen Bruder, für den jemand zahlt. Eine Ärztin, die sie schützt. Eine Neunzehnjährige, die Patienten deckt statt zu fliehen. Einen Mann mit Schulden, der keine Namen verkauft hat, das habe ich im Flur gehört. Wenn ich sie töte, weiß ich, wen ich getötet habe. Das ist keine Erlaubnis. Das ist eine Last.“
 
-Vorn sagte nichts. Er beobachtete die große Frau wie Wetter, das sich noch entscheiden musste, ob es Regen wurde.
+Vorn sagte nichts. Er beobachtete die Frau mit dem Zopf wie Wetter, das sich noch entscheiden musste, ob es Regen wurde.
 
 „Sie schützt ihre Leute“, sagte Ithil, überrascht von ihrem eigenen Zorn auf die Lehre, die Menschen nur als Hindernisse kannte.
 
@@ -522,7 +522,7 @@ Die Patrouille kam von der Gasse, müde, Liste, Kaffee in den Gedanken. Der Schu
 
 „Du bist gut“, sagte er leise zur Wand. „Wer immer du bist. Meine Auftraggeber zahlen für Gute.“
 
-Vorn sagte nichts. Er sang nicht. Er hielt den Flur, bis die Trage vorbei war, bis Beatriz' Mutter sich setzte, bis die große Frau draußen war und das junge Mädchen die alte Frau stützte und die Ärztin die Tür schloss, als wäre Schließen eine Behandlung.
+Vorn sagte nichts. Er sang nicht. Er hielt den Flur, bis die Trage vorbei war, bis Beatriz' Mutter sich setzte, bis die Frau draußen war und das junge Mädchen die alte Frau stützte und die Ärztin die Tür schloss, als wäre Schließen eine Behandlung.
 
 „Er hat mich fast gesehen“, meldete Vorn.
 
@@ -576,7 +576,7 @@ Vorn fing ihn, bevor er die Pfützen erreichte, und die Hülle mit den Samen dr�
 
 Sie folgten dem Schuldenmann, statt der großen Frau, und das war Vorns Vorschlag, also war es Vorns Schuld, als sie lernten, was sie lernten.
 
-Er ging nicht nach Hause. Er ging in ein Lokal, das Fisch verkaufte und Informationen servierte, und setzte sich zu einer Händlerin in eleganter Kleidung, die Tee einschenkte, ohne zu kleckern, und lächelte wie eine Rechnung ohne Fehler. Dieselbe Händlerin, die der großen Frau Wege verkauft hatte. Sie verkaufte beiden Seiten, das war ihr Beruf, kein Verrat, und sie verkaufte nie denselben Weg zweimal zur selben Stunde, das war ihre Ehre.
+Er ging nicht nach Hause. Er ging in ein Lokal, das Fisch verkaufte und Informationen servierte, und setzte sich zu einer Händlerin in eleganter Kleidung, die Tee einschenkte, ohne zu kleckern, und lächelte wie eine Rechnung ohne Fehler. Dieselbe Händlerin, die der Anführerin der Menschen Wege verkauft hatte. Sie verkaufte beiden Seiten, das war ihr Beruf, kein Verrat, und sie verkaufte nie denselben Weg zweimal zur selben Stunde, das war ihre Ehre.
 
 „Die fehlende Seite“, sagte der Schuldenmann. „Nicht das ganze Ledger. Nur der Name, der nicht menschlich ist.“
 
@@ -600,7 +600,7 @@ Vorn meldete alles, Wort für Wort, und Sshae schwieg lange. „Sie weiß von un
 
 „Und die fehlende Seite?“, fragte Ithil.
 
-„Herausgerissen, bevor wir da waren. Sauber. Mit Messer. Jemand wusste, dass wir kommen. Oder jemand wusste, dass irgendwann jemand kommt.“ Sshae dachte an den Schuldenmann, die Händlerin, den Kurier mit sauberen Schuhen, von dem die Ärztin gesprochen hatte, als sie glaubte, nur die große Frau höre zu. „Die Seite ist bei einem Kurier gewesen. Hafen. Zoll. Ein Stempel, der zu oft auftaucht.“
+„Herausgerissen, bevor wir da waren. Sauber. Mit Messer. Jemand wusste, dass wir kommen. Oder jemand wusste, dass irgendwann jemand kommt.“ Sshae dachte an den Schuldenmann, die Händlerin, den Kurier mit sauberen Schuhen, von dem die Ärztin gesprochen hatte, als sie glaubte, nur die Frau mit dem Zopf höre zu. „Die Seite ist bei einem Kurier gewesen. Hafen. Zoll. Ein Stempel, der zu oft auftaucht.“
 
 Der Druck der EI kam, ohne Stimme, ein Sortieren hinter den Augen. *Bericht. Abweichung erklären. Zeugen.* Sshae atmete, ein, Namen, aus, Namen, und antwortete mit der Lüge mit Samen darin: Ledger gesichert, Seite kopiert, keine Zeugen, weil keine Zeugen da waren. Die EI wog. Die EI wartete. Warten war auch eine Art von Druck, nur leiser.
 
@@ -676,7 +676,7 @@ Sshae legte die kopierten Zeichen auf den Tisch und deutete sie, Wurzel für Wur
 
 Ithil berührte das Bonbonpapier. „Und die EI will ihn löschen, weil er gezahlt hat wie ein Mensch.“
 
-„Die EI will den Faden. Wir wollen den Namen. Wenn die große Frau die Seite findet, lernt sie, dass wir für einander zahlen wie sie. Wenn die Schuldenkäufer sie finden, lernen sie, wie man uns erpresst. Wenn wir sie finden, bleibt Vaess ein Name und wird kein Preis.“
+„Die EI will den Faden. Wir wollen den Namen. Wenn die Leutnantin die Seite findet, lernt sie, dass wir für einander zahlen wie sie. Wenn die Schuldenkäufer sie finden, lernen sie, wie man uns erpresst. Wenn wir sie finden, bleibt Vaess ein Name und wird kein Preis.“
 
 Der Druck kam, ohne Stimme, ein Sortieren hinter den Augen. *Bericht vervollständigen. Zeugen benennen. Abweichung.* Sshae atmete, ein, Namen, aus, Namen, und lüget die EI an, mit Samen in der Lüge: Keine Zeugen, weil keine Zeugen da waren. Seite kopiert, Original gesichert. Zelle bereit für Hafen. Jede Lüge war ein Samen: klein, warm, gefährlich, vielleicht fruchtbar. Vielleicht wuchs daraus eine Wahrheit, in der Zeugen leben durften und Namen keine Preise waren. Vielleicht wuchs daraus nur ihr Tod, gut gedüngt.
 
@@ -814,7 +814,7 @@ Sshae saß bei ihm, ohne Waffe, Haar offen. „Und was sind wir, alter Mann?“
 
 „Und wenn ich beides wähle? Samen und Menschen?“
 
-Sshae sprach die Namen aus, leise, Vaess, Beatriz, Paulo, den Vater mit dem Baby, die große Frau ohne Namen. „Ich wähle beides“, sagte sie. „Und ich trage doppelt. Das ist mein Bericht. An dich. Nicht an die EI.“
+Sshae sprach die Namen aus, leise, Vaess, Beatriz, Paulo, den Vater mit dem Baby, die Frau ohne Namen. „Ich wähle beides“, sagte sie. „Und ich trage doppelt. Das ist mein Bericht. An dich. Nicht an die EI.“
 
 Othae schloss die Augen. „Dann fiebern wir zusammen, Hüterin. Kühles Tuch. Ruhe. Nicht allein lassen.“
 
@@ -912,7 +912,7 @@ Der lernende Samen war der warme, der mit den dunklen Rändern, der nach Silk ro
 
 ## 104
 
-Sie sahen die große Frau Namen lesen, als wären es Menschen, und das war in einer Werkstatt zwischen Bootsmotoren, durch ein Fenster, das beschlagen war wie in der Klinik.
+Sie sahen die Frau Namen lesen, als wären es Menschen, und das war in einer Werkstatt zwischen Bootsmotoren, durch ein Fenster, das beschlagen war wie in der Klinik.
 
 Sie saß mit dem Mann mit den müden Augen und dem jungen Mädchen mit der verbundenen Schulter an einer Werkbank, Fotos vor sich, Daten, Zahler-Codes, und sie las laut, leise, jeden Namen, als prüfte sie, ob er noch atmete. Bei einem Namen hielt sie inne, der ihr Bruder sein musste, und das Mädchen legte ihr eine Hand auf den Arm, und der Mann machte Kaffee, und niemand sagte Rettung, alle sagten Wahrheit, das hörte Ithil am Ton, auch ohne Worte.
 
@@ -936,7 +936,7 @@ Hier war der nächste Kipppunkt, und Kipppunkte waren keine Türen, sondern Wür
 
 Die Händlerin schickte eine Nachricht an niemanden und alle: *Gefallen offen. Hafen wird unruhig. Zweiter Käufer bewegt sich.* Vorn las sie an einer Wand, wo sie nicht hätte stehen dürfen, und meldete sie Wort für Wort.
 
-„Wir holen die Seite“, sagte Sshae. „Aber wir lassen niemanden als Preis zurück. Nicht den Vater. Nicht Patienten. Nicht die große Frau. Nicht einmal die EI, wenn sie uns lässt. Wer zuerst einen Namen ausspricht, statt einen Preis zu nennen, gewinnt die Nacht.“
+„Wir holen die Seite“, sagte Sshae. „Aber wir lassen niemanden als Preis zurück. Nicht den Vater. Nicht Patienten. Nicht die Frau. Nicht einmal die EI, wenn sie uns lässt. Wer zuerst einen Namen ausspricht, statt einen Preis zu nennen, gewinnt die Nacht.“
 
 Ithil nahm ein Bonbon aus der Tasche und legte es auf den Tisch, für Othae, für die Samen, für wen auch immer blieb. „Dann gehen wir“, sagte sie. „Bevor die Stunde danach kommt.“
 
@@ -960,7 +960,7 @@ Er löschte die Nachricht an die fremde Nummer nicht. Löschen war auch eine Ent
 
 „Er hat sich entschieden“, meldete Vorn Sshae. „Er ist ein Vater, der als er selbst nach Hause gehen will. Das ist unsere ganze Operation. Der Rest ist Papier.“
 
-„Dann schützen wir seine Entscheidung“, sagte Sshae. „Wie die große Frau ihre Leute schützt. Wie die Ärztin ihre Patienten. Wie wir unsere Samen. Anwesenheit, Vorn. Kein Besitz.“
+„Dann schützen wir seine Entscheidung“, sagte Sshae. „Wie die Frau mit dem Zopf ihre Leute schützt. Wie die Ärztin ihre Patienten. Wie wir unsere Samen. Anwesenheit, Vorn. Kein Besitz.“
 
 **[Weiter → 111]**
 
@@ -1022,7 +1022,7 @@ Vorn sang die letzte Strophe falsch zu Ende, leise, über den Zollbüros, und di
 
 Othae blieb bei den Samen und wählte die Gegenwart, und das war für einen Hüter, der sein Leben lang die Zukunft gewählt hatte, die schwerste Entscheidung von allen.
 
-Er saß im Versteck, die Hülle an der Brust, ein Bonbon auf dem Tisch, ein kühles Tuch auf der Stirn, das Ithil ihm gelegt hatte, bevor sie ging. Er sprach Namen aus, leise, für alle, die zum Hafen gingen: Vaess, Beatriz, Paulo, den Vater ohne Namen, die große Frau ohne Namen, die Ärztin mit den müden Augen, den Jungen ohne Fieber, die alte Frau mit dem Strickzeug, Sshae, Vorn, Ithil. Und einen Namen mehr als sonst, den er nur aus Ithils Flüstern kannte: das Kind aus dem Container, das Boote baute, die nicht schwimmen, und dessen Mutter gut log, weil sie musste.
+Er saß im Versteck, die Hülle an der Brust, ein Bonbon auf dem Tisch, ein kühles Tuch auf der Stirn, das Ithil ihm gelegt hatte, bevor sie ging. Er sprach Namen aus, leise, für alle, die zum Hafen gingen: Vaess, Beatriz, Paulo, den Vater ohne Namen, die Frau ohne Namen, die Ärztin mit den müden Augen, den Jungen ohne Fieber, die alte Frau mit dem Strickzeug, Sshae, Vorn, Ithil. Und einen Namen mehr als sonst, den er nur aus Ithils Flüstern kannte: das Kind aus dem Container, das Boote baute, die nicht schwimmen, und dessen Mutter gut log, weil sie musste.
 
 Er aß das Bonbon, langsam, Zucker ist auch Medizin, wenn man arm ist, und lächelte, müde und zärtlich und unerbittlich. Draußen regnete es auf Porto Azul, schön und gleichgültig. Drinnen fieberte ein alter Hüter und blieb nicht allein, weil Namen im Raum waren wie Anwesenheit, und weil eine Zelle, die Namen ausspricht, nie ganz allein ist, auch wenn sie getrennt wartet.
 
@@ -1036,11 +1036,11 @@ Um Mitternacht roch der Hafen nach Regen, Diesel und kaltem Metall. Schließfach
 
 „Kurier kommt gleich“, flüsterte er. „Oder Käufer. Oder beide.“
 
-Auf dem Dach bewegte sich ein Schatten. Vorn. Daneben Ithil, die Hand verbunden, das Bonbonpapier wie ein Eid in der Tasche, keine Phiole, nur Regen im Gesicht. Sshae, die die große Frau nicht getötet hatte und jetzt die Seite wollte, bevor die EI sie tilgte oder Käufer sie ernteten.
+Auf dem Dach bewegte sich ein Schatten. Vorn. Daneben Ithil, die Hand verbunden, das Bonbonpapier wie ein Eid in der Tasche, keine Phiole, nur Regen im Gesicht. Sshae, die die Anführerin der Menschen nicht getötet hatte und jetzt die Seite wollte, bevor die EI sie tilgte oder Käufer sie ernteten.
 
 Der Kurier kam mit sauberen Schuhen und einem Umschlag. Der Schuldenmann kam aus der anderen Richtung. Vier Minuten Kamera-Blindheit hingen in der Luft wie ein Angebot.
 
-Die große Frau trat vor, Dienstmarke in der Tasche, Wahrheit im Kopf. „Niemand stirbt für Papier“, sagte sie laut genug für alle. „Wer die Seite will, sagt seinen Namen. Wer Namen verkaufen will, geht.“
+Die Frau mit dem Zopf trat vor, Dienstmarke in der Tasche, Wahrheit im Kopf. „Niemand stirbt für Papier“, sagte sie laut genug für alle. „Wer die Seite will, sagt seinen Namen. Wer Namen verkaufen will, geht.“
 
 Stille. Dann legte der Kurier den Umschlag auf den Boden, als wäre er plötzlich schwer geworden. Der Vater atmete aus. Sshae senkte die Waffe. Der Schuldenmann lächelte nicht.
 
@@ -1052,7 +1052,7 @@ Stille. Dann legte der Kurier den Umschlag auf den Boden, als wäre er plötzlic
 
 Die Seite lag im Umschlag, herausgerissen und doch ganz: Zahler, Stiftung ohne Gesicht, Überweisungen, ein alter Code, der Stempel des Vaters — und der Name, der nicht menschlich war, Zeichen wie Wurzeln, daneben eine Silk-Dosis für Erinnerung, damit ein Heiler der Shasvastii nicht vergessen wurde.
 
-Die große Frau las sie nicht allein. Sie las sie mit dem Mann mit den müden Augen, dem Mädchen mit der Schulter, der Ärztin am Telefon, dem Arzt in der Klinik, ihrem Bruder zu Hause, von dem die Zelle nur wusste, dass jemand für ihn zahlte und er selbst entscheiden wollte. Sshae las sie vom Dach aus, an den Händen der großen Frau, an ihrem Nicken, an Vaess' Namen, der ausgesprochen worden war und kein Preis geworden war. Niemand wurde zur Waffe. Noch nicht. Das war kein Sieg. Das war ein Aufschub mit Menschen darin.
+Die Leutnantin las sie nicht allein. Sie las sie mit dem Mann mit den müden Augen, dem Mädchen mit der Schulter, der Ärztin am Telefon, dem Arzt in der Klinik, ihrem Bruder zu Hause, von dem die Zelle nur wusste, dass jemand für ihn zahlte und er selbst entscheiden wollte. Sshae las sie vom Dach aus, an den Händen der Frau, an ihrem Nicken, an Vaess' Namen, der ausgesprochen worden war und kein Preis geworden war. Niemand wurde zur Waffe. Noch nicht. Das war kein Sieg. Das war ein Aufschub mit Menschen darin.
 
 „Was Menschen heilen“, sagte Othae leise, „heilen sie mit Buchführung und Anwesenheit. Wir haben die Buchführung überlebt und die Anwesenheit gelernt. Das ist kein Frieden. Das ist ein Anfang mit Preis.“
 

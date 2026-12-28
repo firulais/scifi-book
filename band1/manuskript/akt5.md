@@ -58,7 +58,7 @@ Petra sah auf. Etwas in Linas Gesicht — neunzehn, nass, zu mutig — machte si
 
 Im Wartezimmer saßen vier Menschen und schwiegen wie in einem Bus, der nirgendwo hielt. Eine alte Frau hielt eine Kinderjacke. Ein Mann übte, seine Hand still zu halten, und verlor. Lina setzte sich und begriff: Das hier war keine Verbrecherhöhle. Das war ein Wartezimmer. Das machte es schlimmer. Über den Lautsprecher, ganz leise, eine Stimme: „Charge sieben, Mitternacht. Auktion läuft.“
 
-Ibarra hatte Wotan nie erzählt, nur einmal gesagt, ein Tor und eine Akte hätten gereicht, um kleine Leute groß zu machen und große klein. Mara verstand jetzt, warum er Warnungen wie Rechnungen schrieb. Wer die Wahrheit gegen den Befehl stellte, zahlte zuerst selbst.
+Ibarra hatte Wotan nie erzählt, nur einmal gesagt, ein Tor und eine Akte hätten gereicht, um kleine Leute groß zu machen und große klein. Lina hatte den Satz nicht verstanden, als sie ihn hörte. Jetzt, im Wartezimmer, verstand sie ihn.
 
 **[Weiter → 231]**
 
@@ -966,11 +966,11 @@ Sie stand vor dem Briefkasten — einem echten, aus Metall, kein toter Briefkast
 
 „Ich schicke sie zu June. Sie soll sie haben, damit ich sie nicht allein tragen muss. Das ist — teilen. Wie Haddad Dosen teilt. Wenig für jeden, ehrlich wenig, aber niemand bekommt nichts.“
 
-Ithil dachte an Regen, den sie jemandem versprochen hatte, und daran, dass Regen niemanden braucht und trotzdem kommt. „Wenn ich zurückkomme, bringe ich Regen mit. Wenn ich nicht zurückkomme, regnet es trotzdem. Aber jetzt weiß jemand, dass ich es versprochen habe. Du weißt es. Lina Park, neunzehn, zu mutig, ehrlich. Das ist mein Brief. Merke ihn dir.“
+Ithil dachte an das Versprechen, das sie jemandem gegeben hatte. „Wenn ich zurückkomme, bringe ich es mit. Wenn nicht — dann weiß jetzt jemand davon. Du. Lina Park, neunzehn, zu mutig, ehrlich. Das ist mein Brief. Merke ihn dir.“
 
-„Ich merke ihn mir“, sagte Lina. „Papier, wenn nötig. Mit Namen.“
+„Ich merke ihn mir“, sagte Lina. „Papier, wenn nötig.“
 
-Der Brief fiel in den Kasten wie ein Samen in Erde. Lina hörte ihn nicht landen. Sie hörte nur Regen und ihr eigenes Herz, laut und lebendig, und das war Beweis genug für heute Nacht.
+Der Brief fiel in den Kasten. Lina hörte ihn nicht landen. Sie hörte nur ihr eigenes Herz, laut und lebendig, und das war Beweis genug für heute Nacht.
 
 **[Weiter → 279]**
 
@@ -1030,6 +1030,6 @@ Notiere deine Stufe mit Begründung aus dem Zustand. Lies dann den Epilog und ni
 
 Was aus den Menschen wurde, hing an deiner Ausgangsstufe — und an Namen, die du aufgeschrieben hast. In **Vorschrift** bleibt Mara Leutnantin, Ibarra unterschreibt und schläft schlecht, Claire meldet rechtzeitig und wird versetzt, Denis' Buch wird Beweismittel und bleibt trotzdem seins; die Klinik bekommt Verfahren statt Silk und Petra Lind, Nachtschicht, wird Zeugin mit richtig geschriebenem Namen. In **Preis** leben Noa und Tomas mit ehrlich wenig Medizin, Yara lügt weniger, Carla bleibt oder geht je nach Beziehung, Haddad bleibt und bekennt, Aisha liest das Buch und entscheidet mit, Lina und June warten nicht mehr allein; Schulden, Verletzungen und Belastung gehen mit nach Band 2. In **Samen** überlebt Sshaes Zelle im Schatten oder zieht weiter, Vorns falsches Lied wird von Denis' Jüngster richtig gehört, Ithil trägt ein eigenes Urteil, der Samenwächter trägt, was übrig bleiben soll; Wege zu Shasvastii, toten Briefkästen und geteilten Namen existieren in Band 2, aber EI und Zeuge kennen den Anfang. In **Asche** fallen Figuren, Profile und Wege heraus: Wer schwer verletzt ist, kämpft nicht; wer tot ist, steht mit Namen in der Gedenkliste und wird ausgesprochen — kein Tod ohne Namen, kein Name ohne Preis; die Anlage ist Ruine, Silk ist knapp, Käufer ohne Beweis kaufen anderswo weiter.
 
-Für Band 2 existieren nur, was deine Nacht übrig ließ: Mara, Denis, Lina und Ibarra als Team, wenn sie leben und dienstfähig sind; Sshae, Vorn, Ithil und der Samenwächter als zweite Sicht, wenn ihre Namen geschützt wurden; Claire und Haddad als Auto-Player, wenn Ruf und Klinik sie tragen; Yara, Noa, Tomas, Petra, Rui, Mei-Lin, Selin, Aisha und June als Menschen mit Schulden, Beziehungen und Andenken. Was verloren ging — Dosis, Ledger, Name, Figur, Weg, Profil — kommt nicht durch einen Würfel zurück.
+Für Band 2 existieren nur, was deine Nacht übrig ließ: Mara, Denis, Lina und Ibarra als Team, wenn sie leben und dienstfähig sind; Sshae, Vorn, Ithil und der Samenwächter als zweite Sicht, wenn ihre Namen geschützt wurden; Claire und Haddad als Kräfte ohne Team, wenn Ruf und Klinik sie tragen; Yara, Noa, Tomas, Petra, Rui, Mei-Lin, Selin, Aisha und June als Menschen mit Schulden, Beziehungen und Andenken. Was verloren ging — Dosis, Ledger, Name, Figur, Weg, Profil — kommt nicht durch einen Würfel zurück.
 
 Am Ende kochte jemand Tee für alle, die kamen. Mara sprach die Gedenkliste aus, alle Namen, auch die nicht-menschlichen, auch die, die nur in einem Papierbuch standen. Dann begann der nächste Tag, schön und mit Preis, und niemand tat so, als wäre die Stadt sauber.

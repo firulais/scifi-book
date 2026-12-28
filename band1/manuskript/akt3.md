@@ -50,7 +50,11 @@ Das Zollbüro roch nach Papier, Kaffee und Angstschweiß. Rui Almeida saß vor e
 
 „Leutnantin“, sagte er. „Ich habe nichts —“
 
-„Das sagen Leute, die etwas haben.“ Mara setzte sich, ohne gefragt zu werden. „Ich brauche keine Beichte, Rui. Ich brauche die Liste, die du letzte Nacht geändert hast, und die Nachricht, die dich dazu gebracht hat.“
+„Das sagen Leute, die etwas haben.“
+
+„Ich habe ein Baby, Schulden und einen Chef, der mich austauscht wie eine Sicherung.“
+
+„Dann sitzen wir beide.“ Mara setzte sich, ohne gefragt zu werden. „Ich brauche keine Beichte, Rui. Ich brauche die Liste, die du letzte Nacht geändert hast, und die Nachricht, die dich dazu gebracht hat.“
 
 Seine Hände zitterten. „Es war ein Chatbot. Erst nur: Hilfe bei Schulden, diskret, keine Bank. Dann ein Mensch im Messenger. Dann Krypto, kleine Beträge. Dann: nur ein Zeitfenster ändern. Nur ein Tor offen lassen. Nur —“ Er lachte, hässlich vor Scham. „Immer nur. Meine Frau weiß nichts. Das Baby schläft nur auf meiner Brust, wissen Sie das? Wenn ich ins Gefängnis gehe —“
 
@@ -62,7 +66,7 @@ Mara faltete das Papier. Beweise waren ein Anfang. Sie waren auch eine Drohung, 
 
 *Zustand: Beweise +1 (geändertes Zeitfenster, Wallet), Beziehung Rui: Angst und Dankbarkeit, Alarmstufe steigt leicht.*
 
-Denis sagte einmal, Flamestrike habe ihn gelehrt, dass Menschen auch im Alien-Krieg zuerst gegeneinander kämpften. Mara hatte gelacht, damals. Jetzt, als Wegwerfagenten mit fremden Befehlen, verstand sie den Satz anders: Die Politik war immer der eigentliche Gegner gewesen, die Aliens nur das Wetter, in dem sie stattfand.
+Denis sagte einmal, die Nachrichten aus Flamestrike hätten ihn als Rekruten gelehrt, dass Menschen auch im Alien-Krieg zuerst gegeneinander kämpften — er hatte es auf einem Bildschirm gesehen, nicht erlebt, und genau das machte ihn wütend. Mara hatte gelacht, damals. Jetzt, als Wegwerfagenten mit fremden Befehlen, verstand sie den Satz anders: Die Politik war immer der eigentliche Gegner gewesen, die Aliens nur das Wetter, in dem sie stattfand.
 
 **[Weiter → 119]**
 

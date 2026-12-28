@@ -6,7 +6,7 @@
 
 ## 1
 
-Der Regen über Porto Azul fiel warm und roch nach Salz, heißem Stahl und Blüten, für die Sshaes Volk kein Wort hatte, das nicht auch Verlust bedeutete. Er lief über das Dach des leeren Lagerhauses, in dem die Zelle seit elf Tagen lebte, und trommelte so gleichmäßig, dass Ithil daneben einschlafen konnte. Sie tat es nicht. Sie saß mit dem Rücken an einer Kiste, die menschliche Mütze tief ins Gesicht gezogen, und übte flüsternd die Namen der Straßen.
+Der Regen über Porto Azul, der Hafenstadt aus Zollhöfen, Kliniken und Schulden, fiel warm und roch nach Salz, heißem Stahl und Blüten, für die Sshaes Volk kein Wort hatte, das nicht auch Verlust bedeutete. Er lief über das Dach des leeren Lagerhauses, in dem die Zelle seit elf Tagen lebte, und trommelte so gleichmäßig, dass Ithil daneben einschlafen konnte. Sie tat es nicht. Sie saß mit dem Rücken an einer Kiste, die menschliche Mütze tief ins Gesicht gezogen, und übte flüsternd die Namen der Straßen.
 
 „Hafenstraße. Zollhof. Reihe neun.“
 
@@ -14,15 +14,21 @@ Der Regen über Porto Azul fiel warm und roch nach Salz, heißem Stahl und Blüt
 
 „Und du klingst wie ein Grab“, sagte Ithil. „Gräber auch. Nur später.“
 
-Othae lachte leise, ein trockenes Geräusch wie Papier. Er saß im Schneidersitz, den Samenbeutel am Gürtel, und reparierte mit langsamen Händen eine Naht an seiner knochenweißen Rüstung. Die anderen waren auch da, weiter hinten zwischen Kisten und Schatten, und niemand zählte sie mit; so war es richtig, so blieb eine Zelle größer, als ein Feind je sicher wusste.
+Othae lachte leise, ein trockenes Geräusch wie Papier. Er saß im Schneidersitz, den Samenbeutel am Gürtel — darin, in Wachs und Tuch, was von ihrem Volk übrig bleiben sollte, wenn Körper fielen —, und reparierte mit langsamen Händen eine Naht an seiner knochenweißen Rüstung. Die anderen waren auch da, weiter hinten zwischen Kisten und Schatten, und niemand zählte sie mit; so war es richtig, so blieb eine Zelle größer, als ein Feind je sicher wusste.
 
-Eine Zelle, das war keine Einheit auf einem Plan. Es war eine Handvoll Shasvastii, die einander kannten, einander deckten und notfalls füreinander logen, wenn die Wahrheit einen von ihnen getötet hätte. Offiziell gab es sie nicht. Inoffiziell teilten sie Essen, Wachen, Angst und die Namen ihrer Toten, damit wenigstens einer sich erinnerte, wenn die anderen fielen.
+Eine Zelle, das war keine Einheit auf einem Plan. Es war eine Handvoll Shasvastii — eines Volkes, das gelernt hatte, im Schatten anderer Mächte zu überleben —, die einander kannten, einander deckten und notfalls füreinander logen, wenn die Wahrheit einen von ihnen getötet hätte. Offiziell gab es sie nicht. Inoffiziell teilten sie Essen, Wachen, Angst und die Namen ihrer Toten, damit wenigstens einer sich erinnerte, wenn die anderen fielen.
 
 Dann vibrierte das kleine, menschlich aussehende Gerät auf der Kiste. Kein Ton. Nur ein Muster, das Sshae im Magen spürte, bevor sie es verstand. EI.
 
 Die EI war keine Stimme und kein Gott, auch wenn manche so über sie sprachen, wenn sie müde oder fromm oder beides waren. Sie war das Netz, das die Combined Army zusammenhielt, Befehl und Gedächtnis und kalte Hand zugleich. Wer ihr diente, wurde gesehen. Wer sich ihr entzog, wurde gesucht. Sshae brauchte sie, weil ihr Volk ohne sie unterging. Sie misstraute ihr aus demselben Grund.
 
 Auf dem Display standen nur wenige Worte, in der knappen Sprache, die keine Widerrede vorsah: *Container Reihe neun. Warm. Ledger-Fragment mit Samenname. Sichern, bevor Menschen verstehen. Keine Zeugen. Bericht bei Vollzug.*
+
+„Ledger“, sagte Ithil. „Samenname. Zwei Wörter, die nicht zusammen gehören.“
+
+„Ein Ledger ist menschliche Buchhaltung: Wer schuldet, wer zahlt, wer verschwindet“, sagte Othae. „Ein Samenname ist unsere Art, Herkunft zu markieren, damit ein Anfang nicht verloren geht. Steht der zweite im ersten, hat jemand unsere Zukunft in eine Rechnung geschrieben. Aus Unwissen, als Köder oder als Hilferuf.“
+
+„Und Tarnung heißt heute: Wir sind nicht da, wo ihre Kameras hinsehen“, sagte Sshae. „Nicht unsichtbar. Nur falsch eingeordnet, bis es zu spät ist, uns richtig zu zählen.“
 
 Ithil las über ihre Schulter. „Sichern heißt nehmen?“
 
@@ -90,7 +96,7 @@ Ithil fuhr zusammen. „Da ist jemand wach.“
 
 Sie meldete nichts. Noch nicht. Der Bericht konnte warten, bis sie wusste, ob sie eine Fracht sicherte oder ein Leben verriet.
 
-Sshae kannte keinen Frieden, an den sie sich hätte erinnern können. Der Krieg des EI war kein Ereignis, er war die Luft: Paradiso als Einsatzraum, menschliche Fronten als Wetter, Tarnung als Alltag. Ithil fragte nie, wie es vorher gewesen sei. Es gab kein Vorher, nur Samen, die überleben mussten.
+Sshae kannte keinen Frieden, an den sie sich hätte erinnern können. Der Krieg der EI war kein Ereignis, er war die Luft: Paradiso als Einsatzraum, menschliche Fronten als Wetter, Tarnung als Alltag. Ithil fragte nie, wie es vorher gewesen sei. Es gab kein Vorher, nur Samen, die überleben mussten. Ithil schwieg dazu, und Sshae beneidete sie um eine Jugend, die noch Fragen stellte, statt nur noch Antworten zu fürchten.
 
 **[Weiter → 7]**
 
@@ -178,11 +184,11 @@ Othae nickte langsam. „Dein Partner hätte das gesagt.“
 
 Reihe neun, kurz vor Mitternacht. Der Container stand im Regen und atmete Wärme in die Nacht. Die Zelle lag darüber und daneben, unsichtbar, nass, wach. Die anderen waren auch da, verteilt auf Dächern und in Lücken zwischen Stahl, und Sshae nannte keinen von ihnen beim Namen, weil Namen über Funk eine Spur waren.
 
-Ithil roch sie zuerst: Menschen, die sich näherten, nicht wie Arbeiter, nicht wie Wachen. „Drei“, flüsterte sie. „Eine große Frau. Ein Mann mit einem Gerät. Eine Jüngere, nervös. Sie riechen nach Regen, Metall und Angst. Die große Frau riecht nach Tee und Trauer.“
+Ithil roch sie zuerst: Menschen, die sich näherten, nicht wie Arbeiter, nicht wie Wachen. „Drei vorn“, flüsterte sie. „Eine große Frau mit einem Zopf, nass und schwer. Ein Mann mit einem Gerät, Bart, Witzen in der Stimme. Eine Jüngere, nervös, die Waffe zu fest in der Hand. Dahinter noch andere, weiter weg, die sie nicht mitzählen und wir auch nicht. Sie riechen nach Regen, Metall und Angst. Die Frau mit dem Zopf riecht nach Tee und Trauer.“
 
 „Tee und Trauer“, sagte Vorn. „Du lernst schnell.“
 
-„Sie führt“, sagte Sshae. Sie sah, wie die große Frau mit der ruhigen Stimme stehen blieb, wie die anderen sich an ihr ausrichteten, ohne es zu merken. Führung erkannte Führung, auch über Arten hinweg. „Die Jüngste hat Angst, feige zu sein. Der Mann hat Kinder und Schulden. Die Anführerin hat einen Verlust, den sie wie eine Dienstmarke trägt.“
+„Sie führt“, sagte Sshae. Sie sah, wie die Frau mit dem Zopf und der ruhigen Stimme stehen blieb, wie die anderen sich an ihr ausrichteten, ohne es zu merken. Führung erkannte Führung, auch über Arten hinweg. „Die Jüngste hat Angst, feige zu sein. Der Mann hat Kinder und Schulden. Die Anführerin hat einen Verlust, den sie wie eine Dienstmarke trägt.“
 
 „Woher weißt du das?“, fragte Ithil.
 
@@ -210,7 +216,7 @@ Sshae musste wählen, was die Zelle in den nächsten Minuten war: Waffe, Zeuge o
 
 „Namen“, sagte Sshae. „Hör zu, Ithil. Nicht auf die Waffen. Auf die Münder.“
 
-Unten sprach der Mann mit dem Gerät schnell und müde, ein Witz nach dem anderen, wie Menschen, die Angst mit Sprache polsterten. Die Jüngste flüsterte zu laut. Die große Frau mit der ruhigen Stimme sprach am wenigsten und wurde am besten gehört.
+Unten sprach der Mann mit dem Gerät schnell und müde, ein Witz nach dem anderen, wie Menschen, die Angst mit Sprache polsterten. Die Jüngste flüsterte zu laut. Die Frau mit dem Zopf sprach am wenigsten und wurde am besten gehört.
 
 „Sie nennen einander nicht beim Namen“, sagte Ithil enttäuscht. „Nur Ränge. Leutnant. Korporal. Wie bei uns, wenn die EI zuhört.“
 
@@ -222,7 +228,7 @@ Die Jüngste trat vor, allein, zwischen die Container, mutig auf eine Weise, die
 
 „Ein Kind war hier“, sagte Othae. „Oder ein Kind ist dort drinnen und hat es verloren, als man es trug.“
 
-Die Jüngste hielt das Boot wie etwas Zerbrechliches und ihre Waffe wie etwas Fremdes. Die große Frau sagte etwas, leise, und die Jüngste nickte, Tränen oder Regen im Gesicht.
+Die Jüngste hielt das Boot wie etwas Zerbrechliches und ihre Waffe wie etwas Fremdes. Die Leutnantin sagte etwas, leise, und die Jüngste nickte, Tränen oder Regen im Gesicht.
 
 „Sie behält es“, sagte Ithil. „Sie wird es zurückgeben. Das hat die Anführerin befohlen. Wie einen Auftrag.“
 
@@ -256,7 +262,7 @@ Vorn kam zurück, nass, lautlos, mit einem Detail, das er wie eine Beute trug: �
 
 „Dann ist Rui der Schlüssel“, sagte Sshae. „Und Schlüssel sind Menschen, die andere in Schlösser stecken. Die EI würde ihn benutzen und wegwerfen. Wir beobachten erst, was die Menschen mit ihm tun.“
 
-Das Klopfen kam wieder. Dreimal. Pause. Dreimal. Die große Frau hob die Hand und klopfte zurück, zweimal, Pause, einmal. *Wir hören dich.*
+Das Klopfen kam wieder. Dreimal. Pause. Dreimal. Die Frau mit dem Zopf hob die Hand und klopfte zurück, zweimal, Pause, einmal. *Wir hören dich.*
 
 Ithil atmete aus. „Sie antwortet.“
 
@@ -268,7 +274,7 @@ Ithil atmete aus. „Sie antwortet.“
 
 „Kameras“, sagte Sshae. „Vorn. Mach die Nacht blind, aber nicht auffällig blind. Ein Hafen darf Fehler haben. Er darf nur kein Muster haben.“
 
-Vorn nickte einmal und war weg. Er liebte solche Arbeit: nicht töten, nicht drohen, nur der Welt eine kleine Vergesslichkeit schenken. Manchmal, wenn er dachte, niemand höre es, summte er ein menschliches Kinderlied, falsch und zärtlich, und wusste nicht, woher er es hatte. Seine Partnerin war in einer anderen Zelle; tote Briefkästen trugen ihre Nachrichten, wenn sie kamen. Er fürchtete das Vergessen ohne Cube mehr als den Tod. Vielleicht war das Lied ein Stück Erinnerung, das sich weigerte zu sterben.
+Vorn nickte einmal und war weg. Er liebte solche Arbeit: nicht töten, nicht drohen, nur der Welt eine kleine Vergesslichkeit schenken. Manchmal, wenn er dachte, niemand höre es, summte er ein menschliches Kinderlied, falsch und zärtlich, und wusste nicht, woher er es hatte. Seine Partnerin war in einer anderen Zelle; tote Briefkästen trugen ihre Nachrichten, wenn sie kamen — Orte, an denen man Zeichen ablegte, ohne sich zu begegnen, weil Begegnung Namen brauchte. Er fürchtete das Vergessen ohne Cube mehr als den Tod: jenes kleine menschliche Ding im Körper, das Erinnerung speicherte, damit Sterben nur ein Umzug war. Shasvastii hatten so etwas nicht. Sie hatten einander, oder sie hatten Stille. Vielleicht war das Lied ein Stück Erinnerung, das sich weigerte zu sterben.
 
 „Kamera vier bleibt tot“, meldete er. „Fünf lügt weiter. Sechs zeigt Regen von gestern. Wenn die Menschen etwas Dummes oder Gutes tun, sieht es kein System. Nur wir.“
 
@@ -276,7 +282,7 @@ Vorn nickte einmal und war weg. Er liebte solche Arbeit: nicht töten, nicht dro
 
 „Die EI sieht, was wir berichten“, sagte Sshae. „Das ist ihre Stärke und ihre Blindheit. Sie glaubt, Berichte seien Augen.“
 
-Unten klopfte es aus dem Container. Die Menschen hörten zu. Die Jüngste senkte die Waffe ein wenig. Der Mann mit dem Gerät sagte etwas, das wie ein Gebet mit Zahlen klang, und die große Frau stand da wie eine Tür, die sich entscheiden musste, ob sie sich öffnete.
+Unten klopfte es aus dem Container. Die Menschen hörten zu. Die Jüngste senkte die Waffe ein wenig. Der Mann mit dem Gerät sagte etwas, das wie ein Gebet mit Zahlen klang, und die Frau mit dem Zopf stand da wie eine Tür, die sich entscheiden musste, ob sie sich öffnete.
 
 Othae regte sich hinter ihnen, alt, die Verletzungen verborgen wie Wurzeln unter Erde. „Wir schützen sie“, sagte er. „Die Menschen. Vor ihren eigenen Kameras.“
 
@@ -346,7 +352,7 @@ Ithil kam zurück, nass, mit großen Augen. „Da ist eine Mutter drin“, sagte
 
 „Das Ledger ist auch da“, sagte Othae. „Dinge schließen einander nicht aus. Das ist die Tragödie der Buchhaltung.“
 
-Unten klopfte die große Frau zurück, zweimal, Pause, einmal. Drinnen bewegte sich etwas. Eine Stimme kam durch den Stahl, gedämpft und klar zugleich, und Ithil griff nach Sshaes Ärmel wie ein Kind, das sie nicht mehr war.
+Unten klopfte die Anführerin der Menschen zurück, zweimal, Pause, einmal. Drinnen bewegte sich etwas. Eine Stimme kam durch den Stahl, gedämpft und klar zugleich, und Ithil griff nach Sshaes Ärmel wie ein Kind, das sie nicht mehr war.
 
 „Sie spricht“, flüsterte sie. „Die Mutter spricht mit ihnen.“
 
@@ -374,7 +380,7 @@ Ithil wiederholte ihn sofort, lautlos, die Lippen formten ihn nach. „Yara.“
 
 „Ich sammle ihn wie Wasser“, sagte Ithil. „Du hast gesagt, man verschüttet Namen nicht.“
 
-Die große Frau fragte nach dem Kind. Yara antwortete mit einer Wahrheit, die selbst oben auf den Containern wehtat: ein Sohn, neun Jahre, ein beschädigter Cube, ein Behälter, der ihn am Leben hielt. Wenn die Menschen meldeten, nähmen sie ihr beides. Wenn sie öffneten wie Soldaten, erschreckten sie ihn, und sein Herz — sie brach ab. Manche Sätze musste man nicht beenden. Der Regen beendete sie.
+Die Leutnantin fragte nach dem Kind. Yara antwortete mit einer Wahrheit, die selbst oben auf den Containern wehtat: ein Sohn, neun Jahre, ein beschädigter Cube, ein Behälter, der ihn am Leben hielt. Wenn die Menschen meldeten, nähmen sie ihr beides. Wenn sie öffneten wie Soldaten, erschreckten sie ihn, und sein Herz — sie brach ab. Manche Sätze musste man nicht beenden. Der Regen beendete sie.
 
 Sshaes Gerät vibrierte in der Tasche, einmal, zweimal. EI. Sie nahm es nicht heraus. Noch nicht. Unten verhandelte eine Frau mit Regeln, drinnen eine Mutter mit Angst, und oben lag eine Zelle, die einen Befehl hatte, der zu beiden nicht passte.
 
@@ -392,7 +398,7 @@ Sshae sah auf die Zollplombe, die im fernen Licht glänzte. „Wir entscheiden, 
 
 „Yara“, sagte Ithil noch einmal, leiser, als prüfe sie, ob der Name in ihrem Mund wohnen durfte.
 
-Unten sprach die große Frau weiter, ruhig, ohne die Stimme zu heben. Sie fragte, ob Yara Kinder — nein, Yara fragte sie. „Hast du Kinder?“ Und die große Frau sagte: „Nein. Aber ich habe einen Bruder.“
+Unten sprach die Frau weiter, ruhig, ohne die Stimme zu heben. Sie fragte, ob Yara Kinder — nein, Yara fragte sie. „Hast du Kinder?“ Und die große Frau sagte: „Nein. Aber ich habe einen Bruder.“
 
 Sshae schloss kurz die Augen. Ein Bruder. Ein Kind in einer anderen Zelle. Ein Partner, der tot war. Alle trugen jemanden, den sie nicht retten konnten, und nannten es Dienst, Familie oder Notwendigkeit, je nachdem, welche Lüge gerade trug.
 
@@ -476,7 +482,7 @@ Sshae spürte das Gerät vibrieren und dachte an ihr eigenes Kind, dessen Namen 
 
 ## 17
 
-Sshae nahm das Gerät heraus und schrieb den halben Bericht, den sie sich selbst verachtete und den sie trotzdem abschickte: *Container besetzt. Weiblich, Nomadin, Kind krank. Medizinischer Behälter. Menschen vor Ort, verhandeln. Beobachten. Kein Zugriff ohne Kollateralschaden.*
+Sshae nahm das Gerät heraus und schrieb den halben Bericht, den sie sich selbst verachtete und den sie trotzdem abschickte: *Container besetzt. Weiblich, Nomadin — eine von denen, deren Heimat Schiffe waren statt Boden —, Kind krank. Medizinischer Behälter. Menschen vor Ort, verhandeln. Beobachten. Kein Zugriff ohne Kollateralschaden.*
 
 Kein Ledger. Kein Samenname. Keine Zollplombe mit Ruis Code. Die Wahrheit, beschnitten wie ein Baum, der in eine Tür passen musste.
 
@@ -498,7 +504,7 @@ Sshae steckte das Gerät weg. „Sie weiß vom Ledger. Oder sie vermutet es. Ent
 
 „Dann bestehe ich die Prüfung auf meine Art. Langsam.“
 
-Unten klopfte Yara von innen, schwächer. Die große Frau antwortete mit ruhiger Stimme. Zwei Frauen, ein Stahl, ein Kind dazwischen. Sshae dachte: Wenn die EI das sähe, würde sie es eine Ineffizienz nennen. Wenn ihr Volk es sähe, würde es vielleicht überleben lernen.
+Unten klopfte Yara von innen, schwächer. Die Frau mit dem Zopf antwortete mit ruhiger Stimme. Zwei Frauen, ein Stahl, ein Kind dazwischen. Sshae dachte: Wenn die EI das sähe, würde sie es eine Ineffizienz nennen. Wenn ihr Volk es sähe, würde es vielleicht überleben lernen.
 
 **[Weiter → 19]**
 
@@ -534,7 +540,7 @@ Yara sprach, und die Zelle hörte zu, ob sie wollte oder nicht. Ihr Sohn hieß N
 
 „Silk ist ein Wunder mit Rechnung“, sagte Othae. „Menschen zahlen mit Geld, Schulden, Körpern, Namen. Irgendwer zahlt immer.“
 
-Unten fragte die große Frau, was Yara brauche. Zeit. Strom. Einen Arzt ohne Fragen. Und eine Entscheidung, bevor die Wache kam. Noa fragte nach seinem Boot.
+Unten fragte die Leutnantin, was Yara brauche. Zeit. Strom. Einen Arzt ohne Fragen. Und eine Entscheidung, bevor die Wache kam. Noa fragte nach seinem Boot.
 
 „Versprechen ohne Worte sind die bindendsten“, sagte Vorn. „Man kann sie nicht widerrufen, ohne sich selbst zu verraten.“
 
@@ -556,7 +562,7 @@ Sshae musste wählen, wie die Zelle die nächsten Minuten verbrachte, während u
 
 „Üb sie“, sagte Sshae. „Lautlos. Yara. Noa. Rui. Bis deine Zunge sie kennt wie Wege im Dunkeln.“
 
-Ithil bewegte die Lippen. Yara. Noa. Rui. Dann, zögernd: „Und die große Frau? Die Jüngste? Der Mann mit dem Gerät?“
+Ithil bewegte die Lippen. Yara. Noa. Rui. Dann, zögernd: „Und die Frau? Die Jüngste? Der Mann mit dem Gerät?“
 
 „Die haben wir noch nicht. Vielleicht bekommen wir sie nie. Das ist auch eine Art Schutz. Für sie und für uns.“
 
@@ -580,9 +586,9 @@ Unten hörte man Noas Stimme, schwach durch den Stahl, eine Frage nach dem Boot,
 
 „Rui“, sagte Sshae. „Finde ihn. Nicht anfassen. Nicht erschrecken. Nur sehen, ob er kommt, ob er flieht, ob er ein Schlüssel ist oder ein Mann.“
 
-Vorn war schon weg. Er fand Rui Almeida zwei Straßen weiter, im Regen, ohne Schirm, die Jacke offen, einen Schlüsselchip in der Faust, als hielte er ein Herz. Rui sprach mit jemandem über sein Comlog, weinte, nickte, sagte immer wieder, er habe nur die Plombe gesetzt, die Papiere seien in Ordnung gewesen, Medizin für ein Kind.
+Vorn war schon weg. Er fand Rui Almeida zwei Straßen weiter, im Regen, ohne Schirm, die Jacke offen, einen Schlüsselchip in der Faust, als hielte er ein Herz. Rui sprach mit jemandem über sein Comlog, das kleine Gerät an Handgelenk und Ohr, mit dem Menschen einander erreichten und einander auslieferten, weinte, nickte, sagte immer wieder, er habe nur die Plombe gesetzt, die Papiere seien in Ordnung gewesen, Medizin für ein Kind.
 
-„Er kommt“, meldete Vorn. „Freiwillig, wenn man Angst freiwillig nennen kann. Die große Frau hat ihn gerufen. Oder sein Gewissen. Bei Menschen klingt beides ähnlich.“
+„Er kommt“, meldete Vorn. „Freiwillig, wenn man Angst freiwillig nennen kann. Die Frau mit dem Zopf hat ihn gerufen. Oder sein Gewissen. Bei Menschen klingt beides ähnlich.“
 
 „Seine Frau?“, fragte Ithil.
 
@@ -668,7 +674,7 @@ Ihr Partner war tot, nicht dramatisch, einfach tot, wie Leute starben, wenn ein 
 
 Der Regen antwortete nicht. Tote taten das selten, außer in Träumen, und Sshae träumte selten, weil Träume unverschlüsselt waren.
 
-Unten hörte sie Yaras Stimme, die große Frau, die Jüngste, ein Kind, das nach einem Boot fragte. Mütter, Brüder, Partner, Kinder: Die Nacht war voller Leute, die jemanden trugen, den sie nicht retten konnten, und trotzdem weitergingen. Vielleicht war das kein menschliches Muster. Vielleicht war es einfach das Muster aller, die noch nicht aufgegeben hatten.
+Unten hörte sie Yaras Stimme, die Anführerin der Menschen, die Jüngste, ein Kind, das nach einem Boot fragte. Mütter, Brüder, Partner, Kinder: Die Nacht war voller Leute, die jemanden trugen, den sie nicht retten konnten, und trotzdem weitergingen. Vielleicht war das kein menschliches Muster. Vielleicht war es einfach das Muster aller, die noch nicht aufgegeben hatten.
 
 Ithil trat neben sie, vorsichtig. „Störe ich?“
 
@@ -682,7 +688,7 @@ Sie standen nebeneinander im Regen, Anführerin und Jüngste, und Sshae spürte,
 
 ## 25
 
-Unten kam eine Stimme über Funk, die Sshae nicht kannte und sofort einordnete: ein Vorgesetzter der großen Frau, kalt, müde, gefährlich in der Art von Leuten, die ihre Leute auch vor der Wahrheit schützten und es Führung nannten. Die große Frau antwortete knapp. Zwanzig Minuten, hörte Ithil heraus. Zwanzig Minuten, dann käme er selbst. Nicht als Rettung. Als Zeuge.
+Unten kam eine Stimme über Funk, die Sshae nicht kannte und sofort einordnete: ein Vorgesetzter der Frau mit dem Zopf, kalt, müde, gefährlich in der Art von Leuten, die ihre Leute auch vor der Wahrheit schützten und es Führung nannten. Die große Frau antwortete knapp. Zwanzig Minuten, hörte Ithil heraus. Zwanzig Minuten, dann käme er selbst. Nicht als Rettung. Als Zeuge.
 
 „Zeugen“, sagte Vorn. „Alle wollen Zeugen, bis sie welche haben.“
 
@@ -692,7 +698,7 @@ Sshaes Gerät vibrierte im selben Rhythmus, als hätten sich zwei Befehlsnetze �
 
 „Zwanzig Minuten haben sie“, sagte Ithil. „Wie viel haben wir?“
 
-„So viel, wie ich stehlen kann, ohne dass es wie Diebstahl aussieht.“ Sshae sah hinunter: Yara hinter Stahl, Noa auf einer Decke, Rui mit dem Code, die Jüngste mit dem Boot, der Mann mit den Kameras, die große Frau in der Mitte wie eine Tür, die sich entscheiden musste. „Die Menschen öffnen gleich. Dann sehen wir das Ledger oder den Behälter oder beides. Dann will die EI, dass wir nehmen, was wir sehen.“
+„So viel, wie ich stehlen kann, ohne dass es wie Diebstahl aussieht.“ Sshae sah hinunter: Yara hinter Stahl, Noa auf einer Decke, Rui mit dem Code, die Jüngste mit dem Boot, der Mann mit den Kameras, die Leutnantin in der Mitte wie eine Tür, die sich entscheiden musste. „Die Menschen öffnen gleich. Dann sehen wir das Ledger oder den Behälter oder beides. Dann will die EI, dass wir nehmen, was wir sehen.“
 
 „Und wir?“, fragte Othae.
 
@@ -740,7 +746,7 @@ Sshae atmete aus. Zwanzig Minuten. Dieselbe Zahl wie unten. Als hätten zwei Mä
 
 Ithil sah sie an, jung und ernst. „Aber die EI sagt, ohne sie sterben wir.“
 
-„Ohne sie sterben wir vielleicht. Mit ihr, ohne Widerstand, sterben wir sicher — nur langsamer und mit besserer Ausrüstung.“ Sshae nickte zum Container. „Yara hat Silk besorgt, weil ihr Kind stirbt. Rui hat eine Plombe gesetzt, weil seine Familie Miete braucht. Die große Frau verzögert einen Befehl, weil sie eine Mutter sieht statt einer Fracht. Alle verzögern, Ithil. Alle stehlen Zeit für jemanden. Das ist vielleicht das Einzige, was Arten verbindet, die sich sonst umbringen würden.“
+„Ohne sie sterben wir vielleicht. Mit ihr, ohne Widerstand, sterben wir sicher — nur langsamer und mit besserer Ausrüstung.“ Sshae nickte zum Container. „Yara hat Silk besorgt, weil ihr Kind stirbt. Rui hat eine Plombe gesetzt, weil seine Familie Miete braucht. Die Anführerin der Menschen verzögert einen Befehl, weil sie eine Mutter sieht statt einer Fracht. Alle verzögern, Ithil. Alle stehlen Zeit für jemanden. Das ist vielleicht das Einzige, was Arten verbindet, die sich sonst umbringen würden.“
 
 „Und wenn wir dafür bestraft werden?“
 
@@ -820,7 +826,7 @@ Vorn sagte nichts, aber er stellte sich so, dass Ithil im Windschatten stand. Ot
 
 „Dann erzählen wir sie uns selbst, nachts, wenn wir uns erinnern müssen, wer wir waren, als es darauf ankam.“
 
-Unten ging die Tür auf. Yara stand im Lichtspalt, der Schraubenschlüssel sank. Die große Frau trat nicht ein. Sie wartete, bis sie eingeladen wurde, oder bis Yara nickte. Sshae spürte einen Respekt, der sie ärgerte, weil Respekt für Feinde die Arbeit schwerer machte und die Seele leichter.
+Unten ging die Tür auf. Yara stand im Lichtspalt, der Schraubenschlüssel sank. Die Frau mit dem Zopf trat nicht ein. Sie wartete, bis sie eingeladen wurde, oder bis Yara nickte. Sshae spürte einen Respekt, der sie ärgerte, weil Respekt für Feinde die Arbeit schwerer machte und die Seele leichter.
 
 „Seht hin“, sagte sie. „Das ist der Moment, in dem Menschen entweder Soldaten sind oder Leute. Merkt euch, was sie wählen.“
 
@@ -836,7 +842,7 @@ Ithil lachte, ein Geräusch, das sie sofort unterdrückte. „Er ist stolz auf e
 
 Der Mann mit dem Gerät sprach über Kühlung, Strom, eine Dosis, maßgeschneidert für einen Körper, einen Cube. Silk. Eine einzige Dosis. Kein Vorrat. Eine Rechnung in Form einer Medizin.
 
-Sshaes Gerät vibrierte. Zwanzig Minuten liefen, unten wie oben. Die EI würde einen Bericht verlangen. Der Vorgesetzte der großen Frau würde kommen. Die Wache würde ihre Runde drehen. Alle Uhren dieser Nacht zeigten auf denselben Moment, und in der Mitte lag ein Kind, das langsam sinkende Boote baute.
+Sshaes Gerät vibrierte. Zwanzig Minuten liefen, unten wie oben. Die EI würde einen Bericht verlangen. Der Vorgesetzte der Frau würde kommen. Die Wache würde ihre Runde drehen. Alle Uhren dieser Nacht zeigten auf denselben Moment, und in der Mitte lag ein Kind, das langsam sinkende Boote baute.
 
 „Was jetzt?“, flüsterte Ithil.
 
@@ -890,7 +896,7 @@ Unten klopfte Noa schwach gegen den Behälter, dreimal, als antworte er der Nach
 
 ## 34
 
-Ithil schrieb auf, was sie hörte, auf ein Stück menschliches Papier, das sie irgendwo gefunden hatte und vor Sshae versteckte wie die Mütze. *Noa. Boot sinkt langsam. Das ist auch was. Yara singt falsch. Das hilft. Rui kniete. Die große Frau zeigt Hände.*
+Ithil schrieb auf, was sie hörte, auf ein Stück menschliches Papier, das sie irgendwo gefunden hatte und vor Sshae versteckte wie die Mütze. *Noa. Boot sinkt langsam. Das ist auch was. Yara singt falsch. Das hilft. Rui kniete. Die Frau mit dem Zopf zeigt Hände.*
 
 „Das ist kein Bericht“, sagte Sshae.
 
@@ -926,7 +932,7 @@ Die Antwort kam: *Ledger priorisieren. Behälter sekundär. Zeugen vermeiden. Be
 
 Othae legte die Hand auf den Samenbeutel. „Du hast ihr das Kind als Schaden verkauft, damit sie es nicht als Ziel kauft. Das ist ein Handel, den Mütter verstehen.“
 
-Unten entschied die große Frau, dass sie gingen, bald, durch den Wartungsgang, mit Behälter und Kind und Yara und Rui als Führer. Die Jüngste sicherte die Reihe. Der Mann trug Kühlwerte wie ein Gebet.
+Unten entschied die Frau, dass sie gingen, bald, durch den Wartungsgang, mit Behälter und Kind und Yara und Rui als Führer. Die Jüngste sicherte die Reihe. Der Mann trug Kühlwerte wie ein Gebet.
 
 Sshae steckte das Gerät weg. „Sie bewegen sich. Wir auch. Abstand halten. Niemand wird gesehen. Niemand wird Held. Helden hinterlassen Berichte.“
 
@@ -940,7 +946,7 @@ Vorn hinterließ das zweite Zeichen am Rückweg, drei Linien, Pause, drei Linien
 
 „Dann denkt sie an Rost. Oder sie denkt nach. Nachdenken ist bei ihr eine Waffe, die sie selten zieht und gut pflegt.“
 
-Sshae sah hinunter. Die große Frau stand in der Tür, Hände sichtbar, Stimme ruhig, und wartete, bis Yara nickte, bevor sie eintrat. Eine Soldatin, die um Erlaubnis bat in einem Container, den sie hätte stürmen können. Das war entweder Schwäche oder eine Stärke, die Befehle nicht vorsahen.
+Sshae sah hinunter. Die Anführerin der Menschen stand in der Tür, Hände sichtbar, Stimme ruhig, und wartete, bis Yara nickte, bevor sie eintrat. Eine Soldatin, die um Erlaubnis bat in einem Container, den sie hätte stürmen können. Das war entweder Schwäche oder eine Stärke, die Befehle nicht vorsahen.
 
 „Sie ist wie du“, sagte Ithil plötzlich.
 
@@ -976,11 +982,11 @@ Die Zelle folgte auf Dächern und in Schatten. Die anderen waren auch da, vertei
 
 Das Gerät vibrierte. EI. *Bericht. Abtransport? Ledger?*
 
-Unten blieb die Prozession stehen, weil Noa hustete, ein kleines, erschreckendes Geräusch, und Yara ihn fester hielt und falsch sang, bis er ruhiger wurde. Die große Frau wartete. Niemand drängte. Selbst Rui, der Angst hatte wie ein zweites Hemd, wartete und sah sich um, ob jemand sie sah.
+Unten blieb die Prozession stehen, weil Noa hustete, ein kleines, erschreckendes Geräusch, und Yara ihn fester hielt und falsch sang, bis er ruhiger wurde. Die Leutnantin wartete. Niemand drängte. Selbst Rui, der Angst hatte wie ein zweites Hemd, wartete und sah sich um, ob jemand sie sah.
 
 „Sie sehen uns nicht“, flüsterte Ithil.
 
-„Sie spüren uns“, sagte Sshae. „Die große Frau spürt Beobachtung wie Wetter. Sie weiß nicht, was wir sind. Sie weiß, dass die Nacht Augen hat.“
+„Sie spüren uns“, sagte Sshae. „Die Anführerin der Menschen spürt Beobachtung wie Wetter. Sie weiß nicht, was wir sind. Sie weiß, dass die Nacht Augen hat.“
 
 Sshae musste wählen, wie nah die Zelle an dieser Prozession blieb, die sie nicht retten durfte und nicht verraten wollte.
 
@@ -1004,7 +1010,7 @@ Dann sah die große Frau weg, zu Yara, zu Noa, zur Aufgabe. Sie hatte entschiede
 
 „Sie ahnt es“, sagte Sshae. „Ahnen ist Wissen ohne Beweis. Menschen leben davon. Wir sterben daran, wenn wir es ignorieren.“
 
-Unten erreichte die Prozession den Wartungsgang. Rui öffnete eine Tür, die keine sein sollte. Der Mann trug den Behälter hindurch, Yara folgte mit Noa, die Jüngste sicherte, die große Frau ging als Letzte und sah noch einmal zurück in den Regen.
+Unten erreichte die Prozession den Wartungsgang. Rui öffnete eine Tür, die keine sein sollte. Der Mann trug den Behälter hindurch, Yara folgte mit Noa, die Jüngste sicherte, die Frau mit dem Zopf ging als Letzte und sah noch einmal zurück in den Regen.
 
 Sshae nickte ihr zu, unsichtbar, eine Geste, die niemand sah und die trotzdem zählte. „Geh“, flüsterte sie. „Bring ihn zu deinem Arzt ohne Namen. Wir bleiben die, die schon da waren.“
 
@@ -1022,7 +1028,7 @@ Vorn ging voraus, ein Schatten vor Schatten, und räumte der Prozession die Nach
 
 „Gott bewahre.“ Aber man hörte das Lächeln, das er nicht zugab.
 
-Unten ging Rui sicherer, weil der Weg frei war, und schrieb es seinem Glück zu. Der Mann mit dem Behälter rechnete Kühlwerte und merkte nichts. Die Jüngste sah sich um und runzelte die Stirn, als fehlte ein Geräusch, das hätte da sein müssen. Die große Frau legte ihr kurz die Hand auf die Schulter. Weiter.
+Unten ging Rui sicherer, weil der Weg frei war, und schrieb es seinem Glück zu. Der Mann mit dem Behälter rechnete Kühlwerte und merkte nichts. Die Jüngste sah sich um und runzelte die Stirn, als fehlte ein Geräusch, das hätte da sein müssen. Die Leutnantin legte ihr kurz die Hand auf die Schulter. Weiter.
 
 „Wenn die EI das erfährt“, sagte Othae, „nennt sie es Kollaboration.“
 
@@ -1044,7 +1050,7 @@ Ithil kam zurück mit nassen Augen, die nicht nur Regen waren. „Sie sagt fast 
 
 „Und die große Frau?“, fragte Sshae.
 
-„Sie hat Yara gefragt, ob sie Noa tragen soll. Yara hat Nein gesagt. Die große Frau hat genickt, als wäre Nein eine Antwort, die man respektiert. Dann hat sie den Behälter genommen, damit der Mann die Hände frei hat. Sie trägt die Medizin, Yara trägt das Kind. Jede trägt, was sie darf.“
+„Sie hat Yara gefragt, ob sie Noa tragen soll. Yara hat Nein gesagt. Die Frau mit dem Zopf hat genickt, als wäre Nein eine Antwort, die man respektiert. Dann hat sie den Behälter genommen, damit der Mann die Hände frei hat. Sie trägt die Medizin, Yara trägt das Kind. Jede trägt, was sie darf.“
 
 Sshae sah hinunter in die Gasse, wo die Prozession um eine Ecke bog und für einen Moment verschwunden war, bis auf das falsche Singen, das durch den Regen kam wie ein Faden.
 
@@ -1088,7 +1094,7 @@ Er nannte Noas Namen einmal, richtig, wie Ithil ihn geübt hatte. Er nannte Yara
 
 „Erlaubt ist ein Wort für Türen“, sagte Othae. „Samen fragen nicht um Erlaubnis zu wachsen. Sie fragen nach Erde, Wasser, Zeit. Heute Nacht ist der Regen Wasser, die Gasse Erde, und Sshae stiehlt Zeit. Mehr braucht ein Anfang nicht.“
 
-Unten hustete Noa wieder, schwächer, und Yara sang falsch, und die große Frau wartete, und die Jüngste hielt das Boot bereit, falls er aufwachte und es suchte.
+Unten hustete Noa wieder, schwächer, und Yara sang falsch, und die Frau wartete, und die Jüngste hielt das Boot bereit, falls er aufwachte und es suchte.
 
 „Wenn er stirbt“, sagte Ithil, „war das Ritual umsonst?“
 
@@ -1100,7 +1106,7 @@ Sshae spürte das Gerät vibrieren und legte die Hand darauf, fest, wie man ein 
 
 ## 43
 
-Die Gasse endete vor einer unscheinbaren Tür. Kein Schild. Kein Licht darüber. Rui zeigte darauf wie auf eine Wunde, die man nur Eingeweihten zeigte. Der Mann stellte den Behälter vorsichtig ab. Yara hielt Noa, der schlief, das Holzboot an der Brust. Die Jüngste sah sich um, Waffe gesenkt, Herz oben. Die große Frau mit der ruhigen Stimme stand vor der Tür und hob die Hand.
+Die Gasse endete vor einer unscheinbaren Tür. Kein Schild. Kein Licht darüber. Rui zeigte darauf wie auf eine Wunde, die man nur Eingeweihten zeigte. Der Mann stellte den Behälter vorsichtig ab. Yara hielt Noa, der schlief, das Holzboot an der Brust. Die Jüngste sah sich um, Waffe gesenkt, Herz oben. Die Anführerin der Menschen, ruhige Stimme, Zopf nass vom Regen, stand vor der Tür und hob die Hand.
 
 Die Zelle lag gegenüber auf einem Dach, nass, unsichtbar, zu nah und zu fern zugleich. Die anderen waren auch da, in Schatten, die die Stadt ihnen lieh, und Sshae spürte jeden von ihnen wie einen eigenen Herzschlag.
 
@@ -1110,7 +1116,7 @@ Die Zelle lag gegenüber auf einem Dach, nass, unsichtbar, zu nah und zu fern zu
 
 Das Gerät in Sshaes Tasche vibrierte, lang, beharrlich. EI. Ziel melden. Ledger sichern. Bericht. Jetzt.
 
-Unten klopfte die große Frau. Dreimal. Pause. Dreimal.
+Unten klopfte die Frau mit dem Zopf. Dreimal. Pause. Dreimal.
 
 Stille. Dann ein Schloss, das sich öffnete, und warmes Licht, das in den Regen fiel wie eine Antwort, die noch keine war. Eine Stimme von innen: „Wer seid ihr? Und lügt nicht. Ich höre Lügen durch Wände.“
 
@@ -1132,7 +1138,7 @@ Sshae musste wählen, was sie der EI meldete, während unten eine Tür aufging, 
 
 Sshae nahm das Gerät nicht heraus. Sie ließ es vibrieren, bis es aufhörte, wie man einen Schmerz aushält, bis er eine andere Form annimmt.
 
-Unten gingen sie hinein: Yara mit Noa, der Mann mit dem Behälter, Rui zögernd, die Jüngste mit einem letzten Blick in den Regen, die große Frau als Letzte. Sie sah noch einmal nach oben, in die Richtung der Zelle, ohne sie zu sehen, und nickte kaum merklich. Vielleicht dem Regen. Vielleicht den Augen der Nacht. Vielleicht sich selbst, als Versprechen.
+Unten gingen sie hinein: Yara mit Noa, der Mann mit dem Behälter, Rui zögernd, die Jüngste mit einem letzten Blick in den Regen, die Leutnantin als Letzte. Sie sah noch einmal nach oben, in die Richtung der Zelle, ohne sie zu sehen, und nickte kaum merklich. Vielleicht dem Regen. Vielleicht den Augen der Nacht. Vielleicht sich selbst, als Versprechen.
 
 Die Tür schloss sich. Warmes Licht verschwand. Die Gasse war wieder nur Gasse, nass und leer, als wäre nie ein Kind hindurchgetragen worden, das Boote baute, die langsam sanken.
 
@@ -1178,7 +1184,7 @@ Vorn nickte. „Ich vergesse die Karte, wenn du es befiehlst.“
 
 „Noch einmal“, sagte Sshae. „Bevor die Tür sich schließt. Lautlos, aber richtig.“
 
-Ithil bewegte die Lippen. Yara. Noa. Rui. Dann, nach einer Pause: „Die große Frau mit der ruhigen Stimme. Die Jüngste mit dem Boot. Der Mann mit dem Gerät und den Kindern.“
+Ithil bewegte die Lippen. Yara. Noa. Rui. Dann, nach einer Pause: „die Frau. Die Jüngste mit dem Boot. Der Mann mit dem Gerät und den Kindern.“
 
 „Das sind keine Namen“, sagte Vorn.
 
@@ -1230,7 +1236,7 @@ Der Alte dachte nach, wie er über alles nachdachte: langsam, mit den Händen am
 
 Ithil sah zur geschlossenen Tür. „Noa bekommt Silk. Vielleicht lebt er. Vielleicht baut er Boote, die schwimmen.“
 
-„Vielleicht“, sagte Othae. „Fast ist auch was. Das hast du gelernt. Jetzt lerne: Gerettet ist kein Ende. Gerettet ist ein Anfang mit Schulden. Noa wird zahlen, Yara wird zahlen, die große Frau wird zahlen. Wir zahlen auch, fürs Zusehen und Verzögern. Niemand verlässt diese Nacht schuldenfrei. Das ist ehrlich. Ehrlichkeit ist selten und teuer.“
+„Vielleicht“, sagte Othae. „Fast ist auch was. Das hast du gelernt. Jetzt lerne: Gerettet ist kein Ende. Gerettet ist ein Anfang mit Schulden. Noa wird zahlen, Yara wird zahlen, die Frau wird zahlen. Wir zahlen auch, fürs Zusehen und Verzögern. Niemand verlässt diese Nacht schuldenfrei. Das ist ehrlich. Ehrlichkeit ist selten und teuer.“
 
 **[Weiter → 49]**
 
@@ -1246,7 +1252,7 @@ Das Gerät lag auf der Kiste und vibrierte nicht mehr. Das Schweigen der EI war 
 
 Niemand sagte etwas. Das war Zustimmung und Schuld und Familie, alles in einem Schweigen, das eine Zelle ausmachte.
 
-Ithil faltete ihr Papier zusammen, klein, wie einen Samen. „Und wenn wir ihnen wieder begegnen? Yara, Noa, der großen Frau? Nicht beobachten. Gegenüberstehen.“
+Ithil faltete ihr Papier zusammen, klein, wie einen Samen. „Und wenn wir ihnen wieder begegnen? Yara, Noa, der Leutnantin? Nicht beobachten. Gegenüberstehen.“
 
 Sshae sah zum Fenster, wo der Hafen im ersten grauen Licht lag, Container, Kräne, Reihe neun, eine Zollplombe, die glänzte wie ein Schloss an einer Tür, die schon geöffnet worden war.
 
@@ -1380,7 +1386,7 @@ Die Zelle hatte beobachtet, verzögert, gelogen, Namen gelernt und nicht geschos
 
 ## 56
 
-Am Abend, als der Regen wieder einsetzte, leicht und warm, saß Ithil am Fenster und übte Namen, lautlos, wie Samen auf der Zunge. Yara. Noa. Rui. Große Frau mit der ruhigen Stimme. Jüngste mit dem Boot. Mann mit dem Gerät und den Kindern.
+Am Abend, als der Regen wieder einsetzte, leicht und warm, saß Ithil am Fenster und übte Namen, lautlos, wie Samen auf der Zunge. Yara. Noa. Rui. Frau mit dem Zopf. Jüngste mit dem Boot. Mann mit dem Gerät und den Kindern.
 
 „Du wirst sie erkennen“, sagte Vorn aus dem Dunkel, „wenn wir ihnen gegenüberstehen. Das ist gut und gefährlich.“
 
