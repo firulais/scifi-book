@@ -1,0 +1,67 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mara Voss — Spielkarten 1/2 und 2/2 Probe</title>
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#111827;color:#f9fafb}.wrap{max-width:560px;margin:auto;padding:12px}.nav{display:flex;gap:10px;margin:0 0 14px}.nav a{flex:1;text-align:center;background:#082f49;color:white;border:2px solid #38bdf8;border-radius:12px;padding:12px;font-weight:800;text-decoration:none}.card{background:#1f2937;border:3px solid #38bdf8;border-left:14px solid #38bdf8;border-radius:18px;overflow:hidden;margin-bottom:22px}.pad{padding:16px}.nummer{display:flex;justify-content:space-between;gap:10px;background:#082f49;border-bottom:2px solid #38bdf8;padding:10px 14px;font-weight:900}.nummer span{color:#bae6fd}.kopf{display:flex;gap:14px;align-items:center}.ausweis{width:132px;height:132px;object-fit:cover;border-radius:12px;border:3px solid #bae6fd;flex:none}.mini{width:54px;height:54px;object-fit:cover;border-radius:9px;border:2px solid #bae6fd}.waffen{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.waffe{background:#111827;border:1px solid #38bdf8;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:8px}.waffe img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.waffe b{display:block;margin-top:6px}.waffe span{color:#bae6fd;font-size:14px}.waffe p{font-size:13px;color:#d1d5db;margin:6px}.ausr{display:grid;gap:10px}.ausr div{background:#111827;border:1px solid #38bdf8;border-radius:12px;padding:12px}.ausr b{display:block;font-size:18px}.ausr span{color:#dbeafe}h1{margin:0;font-size:34px}.sub{color:#bae6fd;font-weight:700}.flow{background:#0f172a;border:1px solid #38bdf8;border-radius:12px;padding:12px;font-weight:800;text-align:center;line-height:1.5}h2{margin:22px 0 6px}.seite{margin:20px -16px 12px;background:#0f172a;border-top:1px solid #38bdf8;border-bottom:1px solid #38bdf8;padding:9px 16px;color:#bae6fd;font-weight:900;letter-spacing:.04em}.hint{color:#d1d5db;margin:0 0 10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}button{border:2px solid #38bdf8;background:#082f49;color:white;border-radius:14px;padding:14px;text-align:left;font-size:17px;cursor:pointer}button b{display:block;font-size:19px}button span{display:block;font-size:14px;color:#dbeafe;margin-top:4px;line-height:1.35}button.sel{background:#0369a1;outline:3px solid #facc15}button:disabled{opacity:.45}.aro button{border-color:#f87171;background:#450a0a}.aro button.sel{background:#991b1b}.warn{background:#7f1d1d;border-radius:12px;padding:12px;font-weight:700;margin-top:14px}.status{background:#fef9c3;color:#111827;border-radius:12px;padding:14px;font-weight:800;margin:14px 0;min-height:54px}.reset{width:100%;text-align:center;background:#374151;border-color:#9ca3af}.values{display:grid;grid-template-columns:1fr 1fr;gap:8px}.values div{background:#111827;border-radius:10px;padding:10px}small{color:#cbd5e1}.checks{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}.weiter{display:block;text-align:center;background:#0369a1;color:white;border-radius:12px;padding:13px;font-weight:900;text-decoration:none;margin-top:16px}@media(max-width:430px){.waffen{grid-template-columns:1fr}.kopf{align-items:flex-start}.ausweis{width:104px;height:104px}}</style></head>
+<body><main class="wrap">
+<nav class="nav"><a href="#karte1">Karte 1/2<br><small>Wer + Aktivierung</small></a><a href="#karte2">Karte 2/2<br><small>Waffen + Ausrüstung</small></a></nav>
+
+<section class="card" id="karte1"><div class="nummer"><span>Mara Voss</span><span>KARTE 1/2</span></div><div class="pad">
+<div class="seite">VORDERSEITE — WER SIE IST</div>
+<div class="kopf"><img class="ausweis" src="bilder/mara-ausweis.webp" alt="Ausweisbild Mara Voss"><div><div class="sub">PanOceania · Lieutenant · Fusilier</div><h1>Mara Voss</h1><small>Ausweisbild Spielkarte</small></div></div>
+<p><b>In einem Satz:</b> Bleib in Deckung, führe von vorn, schütz Denis und Lina.</p>
+<p><b>Stärke:</b> Führt und hält stand<br><b>Schwäche:</b> Kann niemanden zurücklassen<br><b>Preis:</b> Familie oder Befehl</p>
+<h2>Werte für Anfänger</h2><div class="values"><div>Bewegung<br><b>mittel</b></div><div>Schießen<br><b>stark</b></div><div>Nahkampf<br><b>mittel</b></div><div>Rüstung<br><b>stark</b></div></div>
+<div class="seite">RÜCKSEITE — WAS KANN ICH JETZT TUN?</div>
+<div class="flow">AKTIVIEREN → Befehl ausgeben → 1. Aktion → Feind sieht dich? Er reagiert (ARO) → 2. Aktion</div>
+<div class="status" id="status">Dein Zug: Gib 1 Befehl aus. Wähle dann deine 1. Aktion.</div>
+<h2>DEIN ZUG</h2><p class="hint">Zwei kurze Aktionen — oder eine lange Aktion.</p>
+<div class="grid" id="actions">
+<button data-a="Bewegen"><b>BEWEGEN</b><span>In Deckung oder Schussposition. Ziel sehen, selbst nicht offen stehen.</span></button>
+<button data-a="Schießen"><b>SCHIESSEN</b><span>Combi Rifle, mittel bis weit. Gut aus Deckung auf sichtbaren Feind. Waffenbild Karte 2/2.</span></button>
+<button data-a="Entdecken"><b>ENTDECKEN</b><span>Getarnten Feind aufspüren, wenn ein Marker sich bewegt.</span></button>
+<button data-a="Klettern / Springen"><b>KLETTERN / SPRINGEN</b><span>Dach, Mauer oder Abkürzung. Position wechseln.</span></button>
+<button data-a="In Deckung gehen"><b>IN DECKUNG</b><span>Niederwerfen und Deckung verbessern, wenn Feind dich sieht.</span></button>
+<button data-a="Feuerunterstützung" data-long="1"><b>FEUERUNTERSTÜTZUNG</b><span>Lange Aktion statt zwei kurzer: Bereich mit Feuer sperren.</span></button>
+</div>
+<p><button id="lt" style="width:100%"><b>LIEUTENANT-BEFEHL</b><span>Extra Befehl nur für Mara. Achtung: Danach weiß der Gegner, sie ist Lieutenant.</span></button></p>
+<p><b>Empfohlen:</b> Bewegen + Schießen · Bewegen + Bewegen · Entdecken + Schießen</p>
+<div class="warn">Warnung: Fällt Mara, „Loss of Lieutenant“ — Team eine Runde fast nur Reaktionen. Mara schützen.</div>
+<a class="weiter" href="#karte2">Weiter: Waffen und Ausrüstung auf Karte 2/2 ↓</a>
+</div></section>
+
+<section class="card" id="karte2"><div class="nummer"><span>Mara Voss</span><span>KARTE 2/2</span></div><div class="pad">
+<div class="kopf"><img class="mini" src="bilder/mara-ausweis.webp" alt="Ausweisbild Mara Voss klein"><div><div class="sub">PanOceania · Lieutenant · Fusilier</div><h1 style="font-size:28px">Waffen + Ausrüstung</h1></div></div>
+<div class="seite">VORDERSEITE — WAFFEN AUS DER LISTE</div>
+<div class="waffen">
+<div class="waffe"><img src="bilder/waffe-combi-rifle.webp" alt="Combi Rifle"><b>Combi Rifle</b><span>mittel / weit</span><p>Hauptwaffe. Gut aus Deckung.</p></div>
+<div class="waffe"><img src="bilder/waffe-pistole.webp" alt="Pistole"><b>Pistole</b><span>nah</span><p>Wenn der Feind schon dicht dran ist.</p></div>
+<div class="waffe"><img src="bilder/waffe-nahkampf.webp" alt="Nahkampfwaffe"><b>Nahkampfwaffe</b><span>nah</span><p>Nur im direkten Kontakt.</p></div>
+</div>
+<div class="seite">RÜCKSEITE — AUSRÜSTUNG, REAKTION, ZUSTAND</div>
+<h2>AUSRÜSTUNG</h2><div class="ausr">
+<div><b>Rüstung — stark</b><span>Sie hält Treffer aus, die andere umwerfen. Trotzdem Deckung nutzen.</span></div>
+<div><b>Lieutenant-Befehl</b><span>Ein eigener Befehl nur für Mara. Nutzen verrät sie als Lieutenant. Knopf auf Karte 1/2.</span></div>
+<div><b>Spezialist: nein</b><span>Kein „Ziel öffnen“. Denis decken, während er hackt.</span></div>
+</div>
+<section class="aro"><h2>GEGNERZUG — REAKTION (ARO)</h2><p class="hint">Feind handelt in Sichtlinie oder Kontrollzone? Genau eine Reaktion, kein Befehl nötig.</p>
+<div class="grid">
+<button class="r"><b>ZURÜCKSCHIESSEN</b><span>Wenn du in Deckung bist und Entfernung passt.</span></button>
+<button class="r"><b>AUSWEICHEN</b><span>Wenn du offen stehst oder Feind besser steht.</span></button>
+<button class="r"><b>NICHTS TUN</b><span>Wenn Reagieren dich verraten oder schlechter stellen würde.</span></button>
+</div></section>
+<p><b>Am Tisch:</b> Stellung halten, Spezialisten decken, Rückweg freihalten.</p>
+<p><i>„Kein Tod ohne Namen.“</i></p>
+<div class="checks"><label><input type="checkbox"> verletzt</label><label><input type="checkbox"> bewusstlos</label><label><input type="checkbox"> tot</label><label><input type="checkbox"> in Deckung</label><label><input type="checkbox"> Lieutenant verraten</label></div>
+<p><button class="reset" onclick="location.reload()">Aktivierung zurücksetzen</button></p>
+<a class="weiter" href="#karte1">Aktivierung auf Karte 1/2 ↑</a>
+<p><small>Probe nur HTML, zwei A5-Karten. Quelle: Spielkarte (A5) in CHARAKTERBUCH.md.</small></p>
+</div></section>
+</main>
+<script>
+let chosen=[];const st=document.getElementById('status'),btns=[...document.querySelectorAll('#actions button')];
+btns.forEach(b=>b.onclick=()=>{if(chosen.length>=2||b.classList.contains('sel'))return;b.classList.add('sel');
+if(b.dataset.long){chosen=[b.dataset.a];btns.forEach(x=>x.disabled=true);st.textContent='Fertig: Lange Aktion '+chosen[0]+'. Feinde in Sicht reagieren jetzt (ARO, Karte 2/2).';return;}
+chosen.push(b.dataset.a);
+if(chosen.length===1)st.textContent='1. Aktion: '+chosen[0]+'. Sieht dich ein Feind? Er reagiert jetzt (ARO, Karte 2/2). Danach 2. Aktion wählen.';
+else{st.textContent='Fertig: '+chosen.join(' + ')+'. Befehl verbraucht.';btns.forEach(x=>{if(!x.classList.contains('sel'))x.disabled=true});}});
+document.querySelectorAll('.r').forEach(b=>b.onclick=()=>{document.querySelectorAll('.r').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');st.textContent='Reaktion gewählt: '+b.querySelector('b').textContent+'.';document.getElementById('karte1').scrollIntoView({behavior:'smooth'});});
+document.getElementById('lt').onclick=e=>{e.currentTarget.classList.add('sel');st.textContent='Lieutenant-Befehl genutzt: Mara ist jetzt als Lieutenant verraten.'};
+</script></body></html>
