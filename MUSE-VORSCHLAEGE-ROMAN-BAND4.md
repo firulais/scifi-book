@@ -42,7 +42,7 @@ Ob Lina die Nachricht abschickt und June „Ja“ sagt, hängt in PanO an der Wa
 **Tun:** § 249 ohne SSS-Befehl beginnen. § 255 auf Stille und Totenliste kürzen. § 243 als Fortsetzung schreiben, nicht als Neustart.
 
 ### A8. Dienstmarke
-Maras Motiv ist die Marke **ihres Vaters**. In Akt 4 gibt sie „die Dienstmarke“ ab (PanO § 181/182), später fehlt damit auch das Erbstück. PanO trägt sie mal in der Tasche, mal in der Hand. ALEPH zeigt sie sichtbar auf der Brust (§ 61, § 89, § 112), und in § 267/268 wird June die Diensterkennung als Andenken gegeben.
+Maras Motiv ist die Marke **ihres Vaters**. In Akt 4 gibt sie „die Dienstmarke“ ab (PanO § 181/182), später fehlt damit auch das Erbstück. PanO trägt sie mal in der Tasche, mal in der Hand. ALEPH zeigt sie sichtbar auf der Brust (z. B. § 13, § 18, § 35), und in § 267/268 wird June die Diensterkennung als Andenken gegeben.
 **Tun:** Zwei Dinge klar trennen: **Vaters Marke** (bleibt immer bei ihr, in der Tasche) und **Dienstausweis** (wird abgegeben). Was June bekommt, bewusst entscheiden.
 
 ---
@@ -54,7 +54,7 @@ Betroffen: PanO in 37 Abschnitten, ALEPH in 24 (Zwischentitel nicht mitbereinigt
 **Tun:** Aus Fließtext und Dialog alle „Akt n“ und „Band 5“ ersetzen: „am Hafen“, „in der Klinik“, „an dem Tag, an dem Lina starb“, „was jetzt kommt“. In Kapitelüberschriften und im Schlussausblick darf es stehen.
 
 ### B2. „Die anderen waren auch da“
-§ 57 und § 113 (beide Fassungen), ALEPH auch § 19: Sätze über drei Namen, die nichts bedeuten.
+§ 1, § 57 und § 113 (beide Fassungen): Sätze über drei Namen, die nichts bedeuten.
 **Tun:** Löschen.
 
 ### B3. Endzusammenfassungen behaupten Wege
@@ -62,7 +62,7 @@ Betroffen: PanO in 37 Abschnitten, ALEPH in 24 (Zwischentitel nicht mitbereinigt
 **Tun:** Nur sagen, was auf jedem Weg passiert. Alles andere mit „Wenn du … notiert hast“.
 
 ### B4. Folgen zwischen den Fassungen
-„Marta“ ist in PanO ein siebenjähriges Mädchen mit dem Hund Bento, in ALEPH eine alte Frau und Bento ein Mensch.
+„Marta“ ist in PanO ein siebenjähriges Mädchen mit dem Hund Bento, in ALEPH heißt eine alte Frau Dona Marta, und Bento ist jemand anderes.
 **Tun:** In ALEPH zwei neue Namen.
 
 ### B5. Offene Fäden
@@ -71,8 +71,8 @@ Betroffen: PanO in 37 Abschnitten, ALEPH in 24 (Zwischentitel nicht mitbereinigt
 - PanO § 72/74: Elias Rocha mit Bauchwunde, gleich darauf bewaffnet und unverletzt.
 - PanO § 47: Mara zieht die Orange aus der Tasche, die sie nur nach Wahl § 40 hat.
 - PanO § 93: „wie Lina gesagt hatte“. Den Satz sagt Lina nur in ALEPH § 15.
-- ALEPH § 19/31: Mara steigt in die Rüstung, bevor sie unterschrieben hat.
-- ALEPH § 264–266: „annimm“ → „annehme“.
+- ALEPH § 19/31: Mara nutzt die Rüstung vor der Unterschrift, in PanO unterschreibt sie vorher. Falls nicht gewollt, angleichen.
+- ALEPH § 265/266: „annimm“ → „annehme“.
 
 ---
 
