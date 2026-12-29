@@ -115,7 +115,7 @@ und Detail, heller Hintergrund, kein Text, keine Logos.
 
 Status: **Alle vier Blätter freigegeben** (Rinaldo, 2026-12-29). Jetzt je Figur Stimmungs- und Freizeitbild mit dem neuen Blatt als Vorlage. Noch nichts auf `main`.
 
-### Stimmungsbilder 2026-12-29 (neue Blätter als Vorlage, nicht freigegeben)
+### Stimmungsbilder 2026-12-29 (neue Blätter als Vorlage, **freigegeben**)
 
 - 37 Zhou Wei: Blatt neu, Buch-Ort Operation Red Veil S. 6; Regen,
   Fenster, Brief und Jade-Knopf. `...-c3b743bf-e487-4cda-a644-7598a723bbf3.webp`
@@ -127,7 +127,7 @@ Status: **Alle vier Blätter freigegeben** (Rinaldo, 2026-12-29). Jetzt je Figur
 - 8 Ithil: Blatt neu, Buch-Ort RPG Corebook S. 309; Nachtregen,
   Dschungel, Phiole. `...-b2a5e4e3-ea1c-4c52-b419-d5f5461e6e52.webp`
 
-### Freizeitbilder 2026-12-29 (neue Blätter als Vorlage, nicht freigegeben)
+### Freizeitbilder 2026-12-29 (neue Blätter als Vorlage, **freigegeben**)
 
 - 37 Zhou Wei: Buch-Ort Operation Red Veil S. 6; Teehaus, Brief, Jade-Knopf.
   `...-26a62270-dfb0-423f-8126-63e01571469d.webp`
@@ -137,3 +137,10 @@ Status: **Alle vier Blätter freigegeben** (Rinaldo, 2026-12-29). Jetzt je Figur
   Segelboot, Anruf, Kompass. `...-9d37bae7-cfbd-4e5b-827a-645aea1ffdd1.webp`
 - 8 Ithil: Buch-Ort RPG Corebook S. 309; Regen, Phiole, Menschen in der Ferne.
   `...-cfbefcc4-5e0d-4079-be1b-b576d4e09e60.webp`
+
+## 2026-12-29 — Band 4 PanO, Akt 1, Stimmungsbilder §7–§56
+
+Querformat 1600×760, Referenzblätter der Figuren plus Buchabbildung
+zum Ort. Vor §19 Mara in leichter Rüstung, nicht ORC; §37/§49 Mara in
+ORC. Sela §7 ohne PanO-Uniform, ohne Waffe im Anschlag. Erst nach
+Rinaldos Freigabe hochladen, Kontaktbogen mit §-Nummern zeigen.
