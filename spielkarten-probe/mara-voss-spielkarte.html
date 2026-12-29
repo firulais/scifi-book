@@ -1,29 +1,81 @@
 <!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mara Voss — Spielkarten 1/2 und 2/2 Probe</title>
-<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#111827;color:#f9fafb}.wrap{max-width:560px;margin:auto;padding:12px}.nav{display:flex;gap:10px;margin:0 0 14px}.nav a{flex:1;text-align:center;background:#082f49;color:white;border:2px solid #38bdf8;border-radius:12px;padding:12px;font-weight:800;text-decoration:none}.card{background:#1f2937;border:3px solid #38bdf8;border-left:14px solid #38bdf8;border-radius:18px;overflow:hidden;margin-bottom:22px}.pad{padding:16px}.nummer{display:flex;justify-content:space-between;gap:10px;background:#082f49;border-bottom:2px solid #38bdf8;padding:10px 14px;font-weight:900}.nummer span{color:#bae6fd}.kopf{display:flex;gap:14px;align-items:center}.ausweis{width:132px;height:132px;object-fit:cover;border-radius:12px;border:3px solid #bae6fd;flex:none}.mini{width:54px;height:54px;object-fit:cover;border-radius:9px;border:2px solid #bae6fd}.waffen{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.waffe{background:#111827;border:1px solid #38bdf8;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:8px}.waffe img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.waffe b{display:block;margin-top:6px}.waffe span{color:#bae6fd;font-size:14px}.waffe p{font-size:13px;color:#d1d5db;margin:6px}.ausr{display:grid;gap:10px}.ausr div{background:#111827;border:1px solid #38bdf8;border-radius:12px;padding:12px}.ausr b{display:block;font-size:18px}.ausr span{color:#dbeafe}h1{margin:0;font-size:34px}.sub{color:#bae6fd;font-weight:700}.flow{background:#0f172a;border:1px solid #38bdf8;border-radius:12px;padding:12px;font-weight:800;text-align:center;line-height:1.5}h2{margin:22px 0 6px}.seite{margin:20px -16px 12px;background:#0f172a;border-top:1px solid #38bdf8;border-bottom:1px solid #38bdf8;padding:9px 16px;color:#bae6fd;font-weight:900;letter-spacing:.04em}.hint{color:#d1d5db;margin:0 0 10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}button{border:2px solid #38bdf8;background:#082f49;color:white;border-radius:14px;padding:14px;text-align:left;font-size:17px;cursor:pointer}button b{display:block;font-size:19px}button span{display:block;font-size:14px;color:#dbeafe;margin-top:4px;line-height:1.35}button.sel{background:#0369a1;outline:3px solid #facc15}button:disabled{opacity:.45}.aro button{border-color:#f87171;background:#450a0a}.aro button.sel{background:#991b1b}.warn{background:#7f1d1d;border-radius:12px;padding:12px;font-weight:700;margin-top:14px}.status{background:#fef9c3;color:#111827;border-radius:12px;padding:14px;font-weight:800;margin:14px 0;min-height:54px}.reset{width:100%;text-align:center;background:#374151;border-color:#9ca3af}.values{display:grid;grid-template-columns:1fr 1fr;gap:8px}.values div{background:#111827;border-radius:10px;padding:10px}small{color:#cbd5e1}.checks{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}.weiter{display:block;text-align:center;background:#0369a1;color:white;border-radius:12px;padding:13px;font-weight:900;text-decoration:none;margin-top:16px}@media(max-width:430px){.waffen{grid-template-columns:1fr}.kopf{align-items:flex-start}.ausweis{width:104px;height:104px}}</style></head>
+<style>:root{--akzent:#527a94}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#f3f1ec;color:#24303a;line-height:1.45}
+.wrap{max-width:560px;margin:auto;padding:16px 12px 28px}
+.nav{display:flex;gap:10px;margin:0 0 16px}.nav a{flex:1;text-align:center;background:#fff;color:#24303a;border:1px solid #ddd6c9;border-radius:14px;padding:12px;font-weight:700;text-decoration:none}.nav small{color:#7a828a;font-weight:500}
+.card{background:#fff;border:1px solid #e2ddd2;border-top:4px solid var(--akzent);border-radius:18px;overflow:hidden;margin-bottom:24px;box-shadow:0 8px 24px rgba(60,55,40,.07)}
+.pad{padding:18px}.nummer{display:flex;justify-content:space-between;gap:10px;padding:11px 18px 0;font-weight:700;letter-spacing:.02em}.nummer span:last-child{color:var(--akzent);font-size:13px;letter-spacing:.12em}
+.kopf{display:flex;gap:16px;align-items:center}.ausweis{width:124px;height:124px;object-fit:cover;border-radius:14px;flex:none}.mini{width:52px;height:52px;object-fit:cover;border-radius:10px}
+h1{margin:2px 0 4px;font-size:32px;letter-spacing:-.02em}.sub{color:var(--akzent);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}small{color:#7a828a}
+.seite{margin:24px 0 12px;padding-top:14px;border-top:1px solid #e8e3d8;color:#8a929a;font-weight:700;font-size:12px;letter-spacing:.14em}
+h2{margin:20px 0 6px;font-size:19px;letter-spacing:-.01em}.hint{color:#5d6872;margin:0 0 10px}
+.flow{background:#f7f5f0;border:1px solid #e8e3d8;border-radius:12px;padding:12px 14px;font-weight:600;text-align:center;line-height:1.6;color:#3d4a55}
+.status{background:#fbf6e9;border:1px solid #eadfc4;color:#5c4d26;border-radius:12px;padding:13px 14px;font-weight:600;margin:14px 0;min-height:52px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{border:1px solid #e0dbcf;background:#fdfcf9;color:#24303a;border-radius:14px;padding:14px;text-align:left;font-size:16px;cursor:pointer;font-family:inherit}
+button:hover{border-color:var(--akzent)}button b{display:flex;align-items:center;gap:9px;font-size:16px;letter-spacing:.02em;flex-wrap:wrap}
+button b img{width:26px;height:26px;flex:none;opacity:.92}
+.en{font-size:11px;font-weight:600;letter-spacing:.06em;color:#98a0a7;text-transform:uppercase}
+button>span{display:block;font-size:14px;color:#5d6872;margin-top:6px;line-height:1.4}
+button.sel{background:#eef3f1;border-color:var(--akzent);outline:2px solid var(--akzent);outline-offset:-2px}button:disabled{opacity:.4}
+.aro button{border-color:#e3d2cb;background:#fdfaf8}.aro button.sel{background:#f6ebe7;border-color:#b0715f;outline-color:#b0715f}
+.warn{background:#f9efec;border:1px solid #ecd3ca;color:#7c4436;border-radius:12px;padding:13px 14px;font-weight:600;margin-top:16px}
+.reset{width:100%;text-align:center;background:#fff;color:#5d6872}
+.kosten{display:flex;gap:10px;margin:10px 0}.kosten div{flex:1;background:#f7f5f0;border:1px solid #e8e3d8;border-radius:12px;padding:10px;text-align:center;color:#5d6872;font-size:13px}.kosten b{font-size:24px;display:block;color:#24303a}
+.profil{width:100%;border-collapse:collapse}.profil td{border-bottom:1px solid #eee9dd;padding:7px 8px;vertical-align:middle}.profil td:first-child{width:42px;text-align:center}.profil td:first-child img{width:24px;height:24px;display:block;margin:auto;opacity:.92}
+.profil td:nth-child(2){font-weight:700;color:#5d6872;width:58px}.profil td:nth-child(3){font-weight:800;font-size:18px;width:62px;text-align:center}
+.waffen{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.waffe{background:#fdfcf9;border:1px solid #e8e3d8;border-radius:14px;overflow:hidden;text-align:center;padding-bottom:10px}
+.waffe img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.waffe b{display:block;margin-top:8px;padding:0 6px}.waffe span{color:#7a828a;font-size:13px}.waffe p{font-size:13px;color:#5d6872;margin:6px}
+.stats{font-size:13px}.band{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:8px}.band div{border-radius:7px;padding:6px 2px;font-size:12px;font-weight:700;color:#3d4a55;text-align:center}.band small{display:block;color:#7a828a;font-size:10px}
+.plus{background:#dfeadb}.null{background:#dde8ec}.minus{background:#f2e7c8}.schwer{background:#f0d9d2}.aus{background:#eceae5;color:#a3a8ad}.aus small{color:#a3a8ad}
+.ausr{display:grid;gap:10px}.ausr div{background:#f7f5f0;border:1px solid #e8e3d8;border-radius:12px;padding:13px 14px}.ausr b{display:block;margin-bottom:3px}.ausr span{color:#5d6872}
+.checks{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;color:#5d6872}
+.weiter{display:block;text-align:center;background:#24303a;color:#fff;border-radius:12px;padding:13px;font-weight:700;text-decoration:none;margin-top:18px}
+@media(max-width:430px){.waffen{grid-template-columns:1fr}.kopf{align-items:flex-start}.ausweis{width:100px;height:100px}.grid{grid-template-columns:1fr}}
+</style></head>
 <body><main class="wrap">
 <nav class="nav"><a href="#karte1">Karte 1/2<br><small>Wer + Aktivierung</small></a><a href="#karte2">Karte 2/2<br><small>Waffen + Ausrüstung</small></a></nav>
 
 <section class="card" id="karte1"><div class="nummer"><span>Mara Voss</span><span>KARTE 1/2</span></div><div class="pad">
 <div class="seite">VORDERSEITE — WER SIE IST</div>
 <div class="kopf"><img class="ausweis" src="bilder/mara-ausweis.webp" alt="Ausweisbild Mara Voss"><div><div class="sub">PanOceania · Lieutenant · Fusilier</div><h1>Mara Voss</h1><small>Ausweisbild Spielkarte</small></div></div>
-<p><b>In einem Satz:</b> Bleib in Deckung, führe von vorn, schütz Denis und Lina.</p>
+<p><b>In einem Satz:</b> Bleib an Cover-Gelände, führe von vorn, schütz Denis und Lina.</p>
 <p><b>Stärke:</b> Führt und hält stand<br><b>Schwäche:</b> Kann niemanden zurücklassen<br><b>Preis:</b> Familie oder Befehl</p>
-<h2>Werte für Anfänger</h2><div class="values"><div>Bewegung<br><b>mittel</b></div><div>Schießen<br><b>stark</b></div><div>Nahkampf<br><b>mittel</b></div><div>Rüstung<br><b>stark</b></div></div>
+<h2>Echte Werte — Fusilier Lieutenant</h2>
+<div class="kosten"><div><b>10</b>Punkte</div><div><b>0</b>SWC</div><div><b>LI</b>leichte Infanterie</div></div>
+<p class="hint"><b>Fast immer: W20 ≤ Wert.</b> Modifikatoren verändern den Wert. Beispiel: BS 12, Ziel an Cover-Gelände −3, Reichweite +3 → trifft bei ≤ 12.</p>
+<table class="profil">
+<tr><td><img src="bilder/icons/icon-mov.svg" alt="MOV Bewegen" title="MOV Bewegen"></td><td>MOV</td><td>10-10</td><td>Bewegen: 1. Aktion bis 10 cm, 2. Aktion noch einmal 10 cm</td></tr>
+<tr><td><img src="bilder/icons/icon-cc.svg" alt="CC Nahkampf" title="CC Nahkampf"></td><td>CC</td><td>13</td><td>Nahkampf: W20 ≤ 13 trifft im direkten Kontakt</td></tr>
+<tr><td><img src="bilder/icons/icon-bs.svg" alt="BS Schießen" title="BS Schießen"></td><td>BS</td><td>12</td><td>Schießen: W20 ≤ 12 trifft, Modifikatoren dazu</td></tr>
+<tr><td><img src="bilder/icons/icon-ph.svg" alt="PH Ausweichen Klettern Springen" title="PH Ausweichen Klettern Springen"></td><td>PH</td><td>10</td><td>Ausweichen, Klettern, Springen: W20 ≤ 10</td></tr>
+<tr><td><img src="bilder/icons/icon-wip.svg" alt="WIP Entdecken und Spezialisten" title="WIP Entdecken und Spezialisten"></td><td>WIP</td><td>12</td><td>Entdecken und Spezialisten-Würfe: W20 ≤ 12</td></tr>
+<tr><td><img src="bilder/icons/icon-arm.svg" alt="ARM Rüstung" title="ARM Rüstung"></td><td>ARM</td><td>1</td><td>Rüstung: +1 auf Rettungswurf gegen normale Treffer</td></tr>
+<tr><td><img src="bilder/icons/icon-bts.svg" alt="BTS Schutz Spezialmunition Hacken" title="BTS Schutz Spezialmunition Hacken"></td><td>BTS</td><td>0</td><td>Schutz gegen Spezialmunition/Hacken: kein Bonus</td></tr>
+<tr><td><img src="bilder/icons/icon-vita.svg" alt="VITA Wunden" title="VITA Wunden"></td><td>VITA</td><td>1</td><td>Eine Wunde, dann bewusstlos</td></tr>
+<tr><td><img src="bilder/icons/icon-s.svg" alt="S Größe Silhouette" title="S Größe Silhouette"></td><td>S</td><td>2</td><td>Größe/Silhouette für Sicht und Deckung</td></tr>
+</table>
+<p><small>Line Troops · Befehl regulär + Lieutenant-Befehl · Spezialist nein · Werte-Stand Army-Daten, QR zur Liste zum Nachprüfen</small></p>
 <div class="seite">RÜCKSEITE — WAS KANN ICH JETZT TUN?</div>
-<div class="flow">AKTIVIEREN → Befehl ausgeben → 1. Aktion → Feind sieht dich? Er reagiert (ARO) → 2. Aktion</div>
+<div class="flow">AKTIVIEREN → Befehl ausgeben <span class="en">Order</span> → 1. Aktion → Feind sieht dich? Er reagiert (ARO) → 2. Aktion</div>
 <div class="status" id="status">Dein Zug: Gib 1 Befehl aus. Wähle dann deine 1. Aktion.</div>
 <h2>DEIN ZUG</h2><p class="hint">Zwei kurze Aktionen — oder eine lange Aktion.</p>
 <div class="grid" id="actions">
-<button data-a="Bewegen"><b>BEWEGEN</b><span>In Deckung oder Schussposition. Ziel sehen, selbst nicht offen stehen.</span></button>
-<button data-a="Schießen"><b>SCHIESSEN</b><span>Combi Rifle, mittel bis weit. Gut aus Deckung auf sichtbaren Feind. Waffenbild Karte 2/2.</span></button>
-<button data-a="Entdecken"><b>ENTDECKEN</b><span>Getarnten Feind aufspüren, wenn ein Marker sich bewegt.</span></button>
-<button data-a="Klettern / Springen"><b>KLETTERN / SPRINGEN</b><span>Dach, Mauer oder Abkürzung. Position wechseln.</span></button>
-<button data-a="In Deckung gehen"><b>IN DECKUNG</b><span>Niederwerfen und Deckung verbessern, wenn Feind dich sieht.</span></button>
-<button data-a="Feuerunterstützung" data-long="1"><b>FEUERUNTERSTÜTZUNG</b><span>Lange Aktion statt zwei kurzer: Bereich mit Feuer sperren.</span></button>
+<button data-a="Bewegen"><b><img src="bilder/icons/aktion-bewegen.svg" alt="Bewegen">BEWEGEN <span class="en">Move</span></b><span>An Cover-Gelände (teilweise verdeckt) oder Schussposition. Prone nur mit Bewegen, halbe Weite.</span></button>
+<button data-a="Schießen"><b><img src="bilder/icons/aktion-schiessen.svg" alt="Schießen">SCHIESSEN <span class="en">BS Attack</span></b><span>Combi Rifle. Nur einmal pro Befehl — kein Schießen + Schießen.</span></button>
+<button data-a="Entdecken"><b><img src="bilder/icons/aktion-entdecken.svg" alt="Entdecken">ENTDECKEN <span class="en">Discover</span></b><span>Getarnten Feind aufspüren. WIP 12.</span></button>
+<button data-a="Nahkampf"><b><img src="bilder/icons/aktion-nahkampf.svg" alt="Nahkampf">NAHKAMPF <span class="en">CC Attack</span></b><span>CC 13, nur im direkten Kontakt.</span></button>
+<button data-a="Ausweichen"><b><img src="bilder/icons/aktion-ausweichen.svg" alt="Ausweichen">AUSWEICHEN <span class="en">Dodge</span></b><span>PH 10. Prone nur mit der Ausweichbewegung, halbe Weite.</span></button>
+<button data-a="Nichts tun"><b><img src="bilder/icons/aktion-nichts.svg" alt="Nichts tun">NICHTS TUN <span class="en">Idle</span></b><span>Warten, Stellung halten.</span></button>
 </div>
-<p><button id="lt" style="width:100%"><b>LIEUTENANT-BEFEHL</b><span>Extra Befehl nur für Mara. Achtung: Danach weiß der Gegner, sie ist Lieutenant.</span></button></p>
-<p><b>Empfohlen:</b> Bewegen + Schießen · Bewegen + Bewegen · Entdecken + Schießen</p>
-<div class="warn">Warnung: Fällt Mara, „Loss of Lieutenant“ — Team eine Runde fast nur Reaktionen. Mara schützen.</div>
+<h2>LANGE AKTION — ganzer Befehl</h2>
+<div class="grid" id="actions-long">
+<button data-a="Klettern / Springen (lang)" data-long="1"><b><img src="bilder/icons/aktion-klettern.svg" alt="Klettern / Springen (lang)">KLETTERN / SPRINGEN (LANG) <span class="en">Climb / Jump</span></b><span>Beides lange Aktion, ganzer Befehl, PH 10.</span></button>
+<button data-a="Unterdrückungsfeuer (lang)" data-long="1"><b><img src="bilder/icons/aktion-feuerunterstuetzung.svg" alt="Unterdrückungsfeuer (lang)">UNTERDRÜCKUNGSFEUER (LANG) <span class="en">Suppressive Fire</span></b><span>Bis 40 cm 0, bis 60 cm −3. ARO dann B 3, Gegner bis 60 cm −3.</span></button>
+</div>
+<p><button id="lt" style="width:100%"><b><img src="bilder/icons/aktion-lieutenant.svg" alt="Lieutenant-Befehl">LIEUTENANT-BEFEHL <span class="en">Lieutenant Order</span></b><span>Extra Befehl nur für Mara. Achtung: Danach weiß der Gegner, sie ist Lieutenant.</span></button></p>
+<p><img src="bilder/icons/aktion-empfohlen.svg" alt="Empfohlen" style="width:28px;height:28px;vertical-align:middle"> <b>Empfohlen</b> <span class="en">Recommended</span>: Bewegen + Schießen · Bewegen + Bewegen · Entdecken + Schießen</p>
+<div class="warn">Warnung: Fällt Mara, „Loss of Lieutenant“ — alle irregulär, kein gemeinsamer Pool, neuer Lieutenant am Zugende. Mara schützen.</div>
 <a class="weiter" href="#karte2">Weiter: Waffen und Ausrüstung auf Karte 2/2 ↓</a>
 </div></section>
 
@@ -31,32 +83,39 @@
 <div class="kopf"><img class="mini" src="bilder/mara-ausweis.webp" alt="Ausweisbild Mara Voss klein"><div><div class="sub">PanOceania · Lieutenant · Fusilier</div><h1 style="font-size:28px">Waffen + Ausrüstung</h1></div></div>
 <div class="seite">VORDERSEITE — WAFFEN AUS DER LISTE</div>
 <div class="waffen">
-<div class="waffe"><img src="bilder/waffe-combi-rifle.webp" alt="Combi Rifle"><b>Combi Rifle</b><span>mittel / weit</span><p>Hauptwaffe. Gut aus Deckung.</p></div>
-<div class="waffe"><img src="bilder/waffe-pistole.webp" alt="Pistole"><b>Pistole</b><span>nah</span><p>Wenn der Feind schon dicht dran ist.</p></div>
-<div class="waffe"><img src="bilder/waffe-nahkampf.webp" alt="Nahkampfwaffe"><b>Nahkampfwaffe</b><span>nah</span><p>Nur im direkten Kontakt.</p></div>
+<div class="waffe"><img src="bilder/waffe-combi-rifle.webp" alt="Combi Rifle"><b>Combi Rifle</b><span>Hauptwaffe, gut an Cover-Gelände</span><p class="stats"><b>PS 7</b> · <b>B 3 Würfel</b> (ARO 1)<br>Munition N (normal) · Rettung ARM×1<br>Unterdrückungsfeuer (Suppressive Fire): ARO B 3, Gegner bis 60 cm −3</p><div class="band"><div class="plus"><small>bis 20 cm</small>+3</div><div class="plus"><small>bis 40 cm</small>+3</div><div class="minus"><small>bis 60 cm</small>−3</div><div class="minus"><small>bis 80 cm</small>−3</div><div class="schwer"><small>bis 100 cm</small>−6</div><div class="schwer"><small>bis 120 cm</small>−6</div><div class="aus"><small>bis 240 cm</small>—</div></div></div>
+<div class="waffe"><img src="bilder/waffe-pistole.webp" alt="Pistole"><b>Pistole</b><span>Wenn Feind dicht dran ist</span><p class="stats"><b>PS 9</b> · <b>B 2 Würfel</b> (ARO 1)<br>Munition N (normal) · Rettung ARM×1</p><div class="band"><div class="plus"><small>bis 20 cm</small>+3</div><div class="null"><small>bis 40 cm</small>0</div><div class="schwer"><small>bis 60 cm</small>−6</div><div class="aus"><small>bis 80 cm</small>—</div><div class="aus"><small>bis 100 cm</small>—</div><div class="aus"><small>bis 120 cm</small>—</div><div class="aus"><small>bis 240 cm</small>—</div></div></div>
+<div class="waffe"><img src="bilder/waffe-nahkampf.webp" alt="Nahkampfwaffe"><b>Nahkampfwaffe (CC)</b><span>Nur direkter Kontakt, CC 13</span><p class="stats"><b>PS 8</b> · <b>B 1 Würfel</b><br>Munition N (normal) · Rettung ARM×1</p><p>Keine Reichweite: nur wenn Bases sich berühren.</p></div>
 </div>
+<p class="hint"><b>PS kleiner = gefährlicher.</b> Rettungswurf Ziel: W20 ≤ PS + ARM/BTS, an Cover-Gelände +3. Beispiel PS 7 gegen ARM 1: rettet ≤ 8, mit Cover ≤ 11. <b>B</b> = Würfel im eigenen Zug, ARO meist 1.</p>
+<h2>Entdecken (WIP 12)</h2><p class="hint">Getarnten Feind aufspüren, Modifikator nach Entfernung:</p><div class="band"><div class="plus"><small>bis 20 cm</small>+3</div><div class="null"><small>bis 40 cm</small>0</div><div class="null"><small>bis 60 cm</small>0</div><div class="null"><small>bis 80 cm</small>0</div><div class="minus"><small>bis 100 cm</small>−3</div><div class="minus"><small>bis 120 cm</small>−3</div><div class="schwer"><small>bis 240 cm</small>−6</div></div>
+<h2>Unterdrückungsfeuer (Suppressive Fire, lange Aktion) — ARO B 3, Gegner bis 60 cm −3</h2><div class="band"><div class="null"><small>bis 20 cm</small>0</div><div class="null"><small>bis 40 cm</small>0</div><div class="minus"><small>bis 60 cm</small>−3</div><div class="aus"><small>bis 80 cm</small>—</div><div class="aus"><small>bis 100 cm</small>—</div><div class="aus"><small>bis 120 cm</small>—</div><div class="aus"><small>bis 240 cm</small>—</div></div>
 <div class="seite">RÜCKSEITE — AUSRÜSTUNG, REAKTION, ZUSTAND</div>
 <h2>AUSRÜSTUNG</h2><div class="ausr">
-<div><b>Rüstung — stark</b><span>Sie hält Treffer aus, die andere umwerfen. Trotzdem Deckung nutzen.</span></div>
+<div><b>Rüstung ARM 1, BTS 0, VITA 1</b><span>Leichte Rüstung. Cover nur an teilweise verdeckendem Gelände: +3 Rettung, −3 für den Schützen. Prone nur mit Bewegung, halbe Weite.</span></div>
 <div><b>Lieutenant-Befehl</b><span>Ein eigener Befehl nur für Mara. Nutzen verrät sie als Lieutenant. Knopf auf Karte 1/2.</span></div>
 <div><b>Spezialist: nein</b><span>Kein „Ziel öffnen“. Denis decken, während er hackt.</span></div>
 </div>
 <section class="aro"><h2>GEGNERZUG — REAKTION (ARO)</h2><p class="hint">Feind handelt in Sichtlinie oder Kontrollzone? Genau eine Reaktion, kein Befehl nötig.</p>
 <div class="grid">
-<button class="r"><b>ZURÜCKSCHIESSEN</b><span>Wenn du in Deckung bist und Entfernung passt.</span></button>
-<button class="r"><b>AUSWEICHEN</b><span>Wenn du offen stehst oder Feind besser steht.</span></button>
-<button class="r"><b>NICHTS TUN</b><span>Wenn Reagieren dich verraten oder schlechter stellen würde.</span></button>
+<button class="r" data-a="Zurückschießen"><b><img src="bilder/icons/aktion-zurueckschiessen.svg" alt="Zurückschießen">ZURÜCKSCHIESSEN <span class="en">BS Attack</span></b><span>An Cover-Gelände, Entfernung passt. Im Unterdrückungsfeuer B 3.</span></button>
+<button class="r" data-a="Nahkampf"><b><img src="bilder/icons/aktion-nahkampf.svg" alt="Nahkampf">NAHKAMPF <span class="en">CC Attack</span></b><span>CC 13, nur Kontakt.</span></button>
+<button class="r" data-a="Ausweichen"><b><img src="bilder/icons/aktion-ausweichen.svg" alt="Ausweichen">AUSWEICHEN <span class="en">Dodge</span></b><span>PH 10, offen oder Feind besser.</span></button>
+<button class="r" data-a="Entdecken"><b><img src="bilder/icons/aktion-entdecken.svg" alt="Entdecken">ENTDECKEN <span class="en">Discover</span></b><span>WIP 12, getarnten Feind aufspüren.</span></button>
+<button class="r" data-a="Reset"><b><img src="bilder/icons/aktion-reset.svg" alt="Reset">RESET <span class="en">Reset</span></b><span>WIP 12, gegen Hacking-/Comms-Angriffe.</span></button>
+<button class="r" data-a="Nichts tun"><b><img src="bilder/icons/aktion-nichts.svg" alt="Nichts tun">NICHTS TUN <span class="en">Idle</span></b><span>Reagieren würde verraten oder schlechter stellen.</span></button>
 </div></section>
+<p><b>Würfel:</b> Vergleichswurf (Face to Face) — gelungene Würfe vergleichen, höherer Erfolg gewinnt. Kritischer Treffer = genau Zielzahl, schlägt normale Erfolge. Guts Roll nach überlebtem Angriff (WIP), sonst in Cover/Prone zurück.</p>
 <p><b>Am Tisch:</b> Stellung halten, Spezialisten decken, Rückweg freihalten.</p>
 <p><i>„Kein Tod ohne Namen.“</i></p>
-<div class="checks"><label><input type="checkbox"> verletzt</label><label><input type="checkbox"> bewusstlos</label><label><input type="checkbox"> tot</label><label><input type="checkbox"> in Deckung</label><label><input type="checkbox"> Lieutenant verraten</label></div>
+<div class="checks"><label><input type="checkbox"> verletzt</label><label><input type="checkbox"> bewusstlos</label><label><input type="checkbox"> tot</label><label><input type="checkbox"> an Cover / Prone</label><label><input type="checkbox"> Lieutenant verraten</label></div>
 <p><button class="reset" onclick="location.reload()">Aktivierung zurücksetzen</button></p>
 <a class="weiter" href="#karte1">Aktivierung auf Karte 1/2 ↑</a>
 <p><small>Probe nur HTML, zwei A5-Karten. Quelle: Spielkarte (A5) in CHARAKTERBUCH.md.</small></p>
 </div></section>
 </main>
 <script>
-let chosen=[];const st=document.getElementById('status'),btns=[...document.querySelectorAll('#actions button')];
+let chosen=[];const st=document.getElementById('status'),btns=[...document.querySelectorAll('#actions button,#actions-long button')];
 btns.forEach(b=>b.onclick=()=>{if(chosen.length>=2||b.classList.contains('sel'))return;b.classList.add('sel');
 if(b.dataset.long){chosen=[b.dataset.a];btns.forEach(x=>x.disabled=true);st.textContent='Fertig: Lange Aktion '+chosen[0]+'. Feinde in Sicht reagieren jetzt (ARO, Karte 2/2).';return;}
 chosen.push(b.dataset.a);

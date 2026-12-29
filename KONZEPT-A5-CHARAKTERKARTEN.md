@@ -51,22 +51,21 @@ Die Karten dienen dem Spiel. Ein neuer Spieler muss beim Aktivieren einer Figur 
 - **Oben immer sichtbar (Vorderseite unten als Streifen, Rückseite oben groß):**
   `AKTIVIEREN → Befehl ausgeben → 1. Aktion wählen → sieht dich ein Feind? Er reagiert (ARO) → 2. Aktion wählen`
 - **Zwei klar getrennte Bereiche, Farbe + Wort (nie Farbe allein):**
-  - **DEIN ZUG** (Fraktionsfarbe): Du gibst einen Befehl aus dem Befehlspool aus und wählst **zwei kurze Aktionen** — oder **eine lange Aktion** für den ganzen Befehl.
-  - **GEGNERZUG — REAKTION (ARO)** (rot markiert): Handelt ein Feind in Sichtlinie oder Kontrollzone, wählst du **genau eine** Reaktion: Zurückschießen / Ausweichen / Nichts tun. Kein Befehl nötig.
-- **Knöpfe statt Liste:** Jede mögliche Aktion ist ein großes Feld mit Verb + einem Satz „wann gut“ + Risiko. Nur Aktionen, die **diese** Figur kann — was sie nicht kann, steht nicht auf der Karte (kein ausgegrauter Regelkatalog). Universal-Aktionen (Bewegen, Schießen, Ausweichen, Entdecken, Klettern/Springen, in Deckung) kommen aus der Vorlage; figurenspezifische Aktionen (Hacken, Heilen, Tarnen, Lieutenant-Befehl …) stehen als eigene Knöpfe aus der Charakter-.md.
-- **Empfohlene erste Aktivierungen** je Figur, 2–3 fertige Kombinationen („Bewegen + Schießen“, „Bewegen + Bewegen“, „Schießen + Schießen“), damit Anfänger nicht vor leerer Auswahl steht.
+  - **DEIN ZUG** (Fraktionsfarbe): Du gibst einen Befehl aus dem Befehlspool aus und wählst **zwei kurze Aktionen** — oder **eine lange Aktion** für den ganzen Befehl. **Klettern [Climb] und Springen [Jump] sind lange Aktionen.** **Prone (Liegen) ist keine eigene Aktion:** nur zusammen mit einer Bewegung, Bewegungsweite halbiert. **Cover** gibt es nur an Gelände, das die Figur teilweise verdeckt (Schütze −3, Rettung +3). **Schießen nur einmal pro Befehl — kein Schießen + Schießen.**
+  - **GEGNERZUG — REAKTION (ARO)** (rot markiert): Handelt ein Feind in Sichtlinie oder Kontrollzone, wählst du **genau eine** Reaktion: Zurückschießen [BS Attack] / Nahkampf [CC Attack] / Ausweichen [Dodge] / Entdecken [Discover] / Reset [Reset] / Nichts tun [Idle]. Kein Befehl nötig.
+- **Knöpfe statt Liste:** Jede mögliche Aktion ist ein großes Feld mit Verb + einem Satz „wann gut“ + Risiko. Nur Aktionen, die **diese** Figur kann — was sie nicht kann, steht nicht auf der Karte (kein ausgegrauter Regelkatalog). Universal-Aktionen kurz (Bewegen, Schießen, Nahkampf, Ausweichen, Entdecken, Nichts tun) und lang (Klettern, Springen, ggf. Unterdrückungsfeuer) kommen aus der Vorlage; figurenspezifische Aktionen (Hacken, Heilen, Tarnen, Lieutenant-Befehl …) stehen als eigene Knöpfe aus der Charakter-.md.
+- **Empfohlene erste Aktivierungen** je Figur, 2–3 fertige Kombinationen („Bewegen + Schießen“, „Bewegen + Bewegen“, „Entdecken + Schießen“ (nie Schießen + Schießen)), damit Anfänger nicht vor leerer Auswahl steht.
 - **Warnzeile:** der eine Fehler, der diese Figur tötet („Mara offen stehen lassen = Loss of Lieutenant“).
 - **Zustand am Tisch:** Abhak-/Markierfelder Befehl ausgegeben, in Deckung, niedergeworfen, Feuerunterstützung, verletzt/bewusstlos — direkt bei den Knöpfen, nicht versteckt unten.
 - HTML-Fassung: Knöpfe antippen führt durch den Baum (1. Aktion → ARO-Hinweis → 2. Aktion), Druckfassung zeigt denselben Baum statisch. Inhalt identisch, Quelle bleibt die Charakter-.md.
 
-### Beispiel Mara Voss (Lieutenant, ORC)
+### Beispiel Mara Voss (Lieutenant, Fusilier)
 **DEIN ZUG — Befehl ausgeben, dann zwei kurze Aktionen wählen:**
-- [ BEWEGEN ] In Deckung oder Schussposition. Gut: Ziel sehen, selbst nicht offen stehen.
-- [ SCHIESSEN ] Gewehr, mittel bis weit. Gut: Feind in Sicht, du in Deckung.
+- [ BEWEGEN / MOVE ] An Cover-Gelände oder Schussposition; Prone nur mit dieser Bewegung, halbe Weite.
+- [ SCHIESSEN / BS ATTACK ] Gewehr, nur einmal pro Befehl. Gut: Feind in Sicht, du an Cover-Gelände.
 - [ ENTDECKEN ] Getarnten Feind aufspüren. Gut: Marker bewegt sich, du vermutest Shasvastii.
-- [ KLETTERN / SPRINGEN ] Position wechseln. Gut: Dach, Mauer, Abkürzung.
-- [ IN DECKUNG GEHEN ] Niederwerfen/Deckung verbessern. Gut: Feind hat Sichtlinie auf dich.
-- Lange Aktion statt zweier kurzer: [ FEUERUNTERSTÜTZUNG ] Bereich sperren, Feinde müssen durch dein Feuer.
+- [ NAHKAMPF / CC ATTACK ] CC 13, nur Kontakt. · [ AUSWEICHEN / DODGE ] PH 10. · [ NICHTS TUN / IDLE ]
+- Lange Aktionen statt zweier kurzer: [ KLETTERN / CLIMB ] und [ SPRINGEN / JUMP ] (PH 10, ganzer Befehl); [ UNTERDRÜCKUNGSFEUER / SUPPRESSIVE FIRE ] bis 40 cm 0, bis 60 cm −3; in ARO B 3 statt B 1, Gegner bis 60 cm −3.
 - **Extra, nur Mara:** [ LIEUTENANT-BEFEHL ] Ein eigener Befehl nur für sie, zusätzlich zum Pool — aber ab dann weiß der Gegner: Das ist der Lieutenant.
 - Empfohlen: Bewegen + Schießen · Bewegen + Bewegen (Position) · Entdecken + Schießen.
 - Spezialist: **nein** — kein Knopf „Ziel öffnen“; dafür Denis decken, während er hackt.
@@ -75,7 +74,9 @@ Die Karten dienen dem Spiel. Ein neuer Spieler muss beim Aktivieren einer Figur 
 - [ ZURÜCKSCHIESSEN ] wenn du in Deckung bist und die Entfernung passt.
 - [ AUSWEICHEN ] wenn du offen stehst oder der Feind besser steht.
 - [ NICHTS TUN ] wenn Reagieren dich verraten oder schlechter stellen würde.
-- Warnung: Fällt Mara, „Loss of Lieutenant“ — Team eine Runde fast nur Reaktionen. Mara schützen.
+- ARO zusätzlich: Nahkampf [CC Attack], Entdecken [Discover], Reset [Reset].
+- Würfel für Anfänger auf jeder Karte: Vergleichswurf [Face to Face Roll], Kritischer Treffer [Critical] = genau Zielzahl, Guts Roll nach überlebtem Angriff.
+- Warnung: Fällt Mara, „Loss of Lieutenant“ — alle Trupps irregulär, jeder nur eigener Befehl, kein gemeinsamer Pool; neuer Lieutenant am Zugende. Mara schützen.
 
 ### Datenfelder dafür in der Charakter-.md
 Zusätzlich zu den Feldern unten, je Figur nur ihre eigenen Knöpfe:
@@ -130,7 +131,7 @@ Jede Eigenschaft bekommt ein eigenes, einfaches, einfarbiges Icon. Es steht in d
 
 
 ### Icon je Aktion (Entscheidung Rinaldo 2026-12-29)
-Jede Aktion bekommt wie jede Eigenschaft ein eigenes, einfaches, einfarbiges Icon. Es steht **vor dem Verb auf jedem Knopf** (HTML und PDF), groß genug zum Erkennen (HTML ca. 34 px, PDF ca. 8 mm), mit Alternativtext. Anfänger erkennt die Auswahl an **Farbe und Form zugleich**, nie Farbe allein; Wort und Satz „wann gut“ bleiben immer daneben. Zentrales Set für alle 132 Figuren, eigenes Design, keine offiziellen Symbole, Ablage `bilder/icons/aktion-<aktion>.svg`. Universal-Aktionen kommen aus der Vorlage, figurenspezifische Aktionen (Hacken, Heilen, Tarnen …) bekommen beim ersten Auftreten ein eigenes Icon ins zentrale Set, nicht je Figur neu.
+Jede Aktion bekommt wie jede Eigenschaft ein eigenes, einfaches, einfarbiges Icon. Es steht **vor dem Verb auf jedem Knopf** (HTML und PDF), groß genug zum Erkennen (HTML ca. 26 px, PDF ca. 7 mm), mit Alternativtext. Anfänger erkennt die Auswahl an **Farbe und Form zugleich**, nie Farbe allein; Wort und Satz „wann gut“ bleiben immer daneben. Zentrales Set für alle 132 Figuren, eigenes Design, keine offiziellen Symbole, Ablage `bilder/icons/aktion-<aktion>.svg`. Universal-Aktionen kommen aus der Vorlage, figurenspezifische Aktionen (Hacken, Heilen, Tarnen …) bekommen beim ersten Auftreten ein eigenes Icon ins zentrale Set, nicht je Figur neu.
 
 | Icon | Aktion | Farbe | Form |
 |---|---|---|---|
@@ -138,8 +139,10 @@ Jede Aktion bekommt wie jede Eigenschaft ein eigenes, einfaches, einfarbiges Ico
 | Fadenkreuz | Schießen | Orange | Kreis mit Kreuz und Punkt (wie BS) |
 | Auge | Entdecken | Cyan | Auge mit Pupille (wie WIP) |
 | Leiter | Klettern / Springen | Violett | Leiter mit drei Sprossen |
-| Mauer | In Deckung | Blau | Zinnenmauer |
-| Feuerfächer | Feuerunterstützung (lang) | Rot | drei Strahlen aus einem Punkt |
+| Mauer | Cover (Gelände) | Blau | Zinnenmauer |
+| Gekreuzte Klingen | Nahkampf | Dunkelrot | wie CC |
+| Kreispfeil | Reset | Schieferblau | Pfeil im Kreis |
+| Feuerfächer | Unterdrückungsfeuer (lang) | Rot | drei Strahlen aus einem Punkt |
 | Stern | Lieutenant-Befehl | Gelb | gefüllter Stern |
 | Haken im Kreis | Empfohlen | Gelb | Kreis mit Haken |
 | Rückpfeil | Zurückschießen (ARO) | Hellrot | gebogener Pfeil zurück |
@@ -148,8 +151,47 @@ Jede Aktion bekommt wie jede Eigenschaft ein eigenes, einfaches, einfarbiges Ico
 | Befehlskreis | Befehl ausgeben | Hellblau | Kreis mit Dreieck |
 
 - Dein-Zug-Knöpfe, Lieutenant-/Sonderbefehl, Empfohlen und alle ARO-Reaktionen tragen ihr Icon; dieselbe Aktion hat auf jeder Karte, in HTML, PDF und im Profil-Abschnitt „Spielkarte“ dasselbe Icon.
-- ARO-Icons stehen auf rotem Grund, Dein-Zug-Icons auf Fraktionsfarbe; Iconfarben so wählen, dass sie auf beiden Gründen und in Graustufen unterscheidbar bleiben (Form trägt die Unterscheidung, Farbe hilft).
+- ARO-Knöpfe nur mit feiner terracottafarbener Linie abgesetzt, kein roter Block; Dein-Zug-Knöpfe hell. Form trägt die Unterscheidung, Farbe hilft.
 - Prüfung: jede Aktion/Reaktion mit Icon, keine zwei Aktionen mit gleicher Form, bei 8 mm Druckgröße erkennbar, Alternativtext je Icon in HTML.
+
+### Optik: ruhig und stylisch (Entscheidung Rinaldo 2026-12-29)
+Die Karten sehen aus wie ein ruhiger Dienstausweis, nicht wie ein Spielautomaten-Display. Viel Weißraum, eine Akzentfarbe je Fraktion, Farbe nur als Orientierung — nie als Fläche, die schreit.
+
+- **Grund:** Weiß/warmes Off-White (`#ffffff` / `#f7f5f0`), Text fast Schwarz (`#24303a`), Nebentext Grau (`#5d6872`). Kein dunkler Kartenkörper, keine Neonränder, keine dicke Farbkante links.
+- **Akzent je Fraktion, gedeckt:** PanOceania Stahlblau `#527a94`, Shasvastii Salbei `#5f7d68`, Drohne/Neutral Ocker `#a67c3d`. Akzent nur als feine Oberlinie, kleine Versalien-Zeile (Fraktion/Rolle), Kartennummer und Auswahl-Rahmen.
+- **Knöpfe:** hell (`#fdfcf9`), feine Linie (`#e8e3d8`), runde Ecken, dunkler Text. Ausgewählt = zarte Tönung + Akzentrahmen, kein Farbwechsel ins Dunkle. ARO-Knöpfe gleich hell, nur Linie/Grund einen Hauch Terracotta (`#f9efec` / `#ecd3ca`); Warnung ebenso hell mit dunkelrotem Text, kein roter Block.
+- **Icons:** einfarbig, aber **gedeckte Palette** statt Signal-Farben (Salbei `#6d9a7a`, Terracotta `#c07a45`, Schieferblau `#5d8fa3`, Mauve `#8a7aa8`, Altrosa `#b05a6b`, Ocker `#a67c3d` …). Form bleibt das Erkennungsmerkmal, Farbe ist nur die zweite Spur; in Graustufen muss jedes Icon weiter funktionieren. Klein und ruhig: HTML ca. 26 px, PDF ca. 7 mm, nie größer als die Überschrift daneben.
+- **Reichweitenbänder:** Pastell statt Ampel satt — +3 Salbei hell, 0 Schiefer hell, −3 Sand, −6 Altrosa hell, — warmes Grau. Zahl immer drin, Farbe nie allein.
+- **Typografie:** eine ruhige Sans, Name groß und eng, Abschnitte als kleine graue Versalien mit weiter Laufweite, Werte fett und groß, Erklärungen normal. Keine Versalien-Blöcke in Farbe.
+- **Bilder:** Ausweis- und Waffenbilder ohne farbigen Rahmen, nur runde Ecken; das Bild trägt die Farbe, die Karte bleibt ruhig.
+- Prüfung: Karte auf Armlänge lesbar, kein Element schreit lauter als der Name, Schwarz-Weiß-Ausdruck vollständig verständlich, Handy und A5-Druck zeigen dieselbe Ruhe (HTML hell wie PDF).
+
+### Englischer Begriff klein bei jeder Aktion (Entscheidung Rinaldo 2026-12-29)
+Bei jeder Aktion steht der **englische Regelbegriff klein daneben**, damit der Anfänger ihn kennt und im Regelbuch/Army Builder suchen kann. Deutsch groß (verstehen), Englisch klein und grau in Versalien (suchen) — nie umgekehrt, nie nur Englisch.
+
+| Deutsch (groß) | Englisch (klein) |
+|---|---|
+| Bewegen | MOVE |
+| Schießen / Zurückschießen | BS ATTACK / BS ATTACK (ARO) |
+| Entdecken | DISCOVER |
+| Klettern / Springen | CLIMB / JUMP |
+| Liegen nur mit Bewegen | PRONE (with MOVE) / COVER (terrain) |
+| Nahkampf | CC ATTACK |
+| Reset | RESET |
+| Unterdrückungsfeuer | SUPPRESSIVE FIRE |
+| Lieutenant-Befehl | LIEUTENANT ORDER |
+| Befehl ausgeben | ORDER |
+| Empfohlen | RECOMMENDED |
+| Ausweichen | DODGE |
+| Nichts tun / Warten / Stellung halten | IDLE |
+| Bewegen (getarnt) | MOVE (CAMOUFLAGED) |
+| Schießen aus Tarnung | SURPRISE ATTACK |
+| Position wechseln | MOVE |
+
+- Gilt für Dein-Zug-Knöpfe, Sonderbefehle, Empfohlen und alle ARO-Reaktionen, in HTML, PDF und Profil-Abschnitt „Spielkarte“ gleich.
+- Figurenspezifische Aktionen (Hacken, Heilen, Tarnen …) bekommen beim ersten Auftreten ihren englischen Regelbegriff aus den N5-Regeln/Army-Daten dazu, in der Charakter-.md mitgeführt (`Aktion: Hacken [HACKING]`), damit Vorlage und Karte denselben Begriff zeigen.
+- Prüfung: keine Aktion ohne englischen Begriff, Begriff ist der suchbare Regelname (nicht wörtlich übersetzt), klein genug, dass Deutsch die erste Lesespur bleibt.
+
 
 ### Waffenwerte Karte 2/2
 Je Waffe ein Block mit Bild und eigener Mini-Tabelle, kein Fließtext:
@@ -227,10 +269,18 @@ Entscheidung Rinaldo 2026-12-29: **Die Spielkarten-Infos sind auch beim Charakte
 - Abhak-Felder bleiben reine Karten-Vorlage (auf jeder Karte gleich, kein Figuren-Inhalt), sie stehen nicht im Profil.
 - Änderung an Werten/Fähigkeiten/Spielsatz immer nur in der Charakter-.md; danach Charakter-HTML, Charakterbuch-PDF und Karten-PDF neu erzeugen, damit alle drei denselben Stand zeigen. Vor dem Bau Prüfung 132/132 wie oben; weicht ein erzeugtes PDF/HTML von der .md ab, gilt die .md und wird neu gebaut, nie umgekehrt korrigiert.
 
+## Muster vor Rollout — AK-03 (Entscheidung Rinaldo 2026-12-29)
+Mara ist der einfachste Fall (Mensch, Fusilier Lieutenant). Von den 132 Listenfiguren sind u. a. 27 Shasvastii und rund 20 Drohnen/Remotes; die Mara-Vorlage setzt still Kopf/Schultern-Ausweisbild, VITA = Wunden und menschliches Schießen/Entdecken voraus. Bevor die übrigen Karten gebaut werden, nur **zwei** Härtefälle als Muster, Rest später:
+
+1. **Osshae (Shasvastii, Noctifer, Nr. 117)** — Tarnung: Was steht auf der Karte, solange er ein Marker ist? ARO „Nichts tun“ ist hier oft richtig, nicht Schwäche. Ausweisbild, Aktionen und Warnung für getarnte Shasvastii klären.
+2. **Orbit ('Clipper' Dronbot, Nr. 78)** — Drohne/Remote: kein Mensch, Ausweisbild = Maschine frontal wie ein Ausweis, VITA-Feld prüfen (STR?), Befehl/Hacker-Abhängigkeit, Reparatur statt Heilung, Waffen/Aktionen einer Drohne.
+
+Erst wenn beide auf der Mara-Vorlage funktionieren (oder die Vorlage dafür erweitert ist), die übrigen 129 in Paketen je Band/Mission. Aino (TAG), Widget (Kreatur), Motorisierte und andere Sonderfälle sind ausdrücklich **später**, eigene Muster-Entscheidung. Alle Werte/Aktionen gegen lokale Army-Daten/Regeln prüfen, nicht raten. Nur Konzept, keine Umsetzung ohne Freigabe.
+
 ## Aufgabenliste
 - AK-01 Umfang: erledigt — nur 132 Listenfiguren, Pakete je Mission (Rinaldo 2026-12-29)
 - AK-02 Echte Werte: Profilzeile MOV/CC/BS/PH/WIP/ARM/BTS/VITA/S + Punkte/SWC auf Karte 1, Waffen PS/B/Munition/Rettung/Reichweitenbänder auf Karte 2, jeder Wert erklärt, Mara-Probe als Muster
-- AK-03 Musterkarten Mara + eine Shasvastii + eine Verstärkungsfigur bauen, Sichtprüfung
+- AK-03 Musterkarten: Mara (erledigt, Pilot live) + **nur zwei Härtefälle: Osshae (Shasvastii, Noctifer) und Orbit (Drohne, 'Clipper' Dronbot)**, Sichtprüfung, Vorlage daran erweitern. Entscheidung Rinaldo 2026-12-29: nur Shasvastii und eine Drohne als Muster, Rest später — Aino (TAG), Widget (Kreatur), Motorisierte u. a. erst nach diesen beiden, kein Rollout auf die übrigen 129 vor AK-03
 - AK-04 Zusatzinfos je der 132 Figuren als `### Spielkarte (A5)` in `charakterbuch/CHARAKTERBUCH.md` anhängen (Spielsatz, Stärke/Schwäche/Preis, Werte, Spezialist, max. 3 Fähigkeiten, Waffe, Am Tisch, Merksatz) + Zähl-/Vollständigkeitsprüfung 132/132
 - AK-05 QR Sheet/Liste je Karte erzeugen und scan-prüfen
 - AK-06 Abschnitt „Spielkarte“ sichtbar im Charakterprofil: Charakter-HTML + Charakterbuch-PDF, nur 132 Spielbare, direkt aus `### Spielkarte (A5)` erzeugt
@@ -247,7 +297,11 @@ Entscheidung Rinaldo 2026-12-29: **Die Spielkarten-Infos sind auch beim Charakte
 - AK-17 Icon-Set je Aktion (Bewegen, Schießen, Entdecken, Klettern/Springen, Deckung, Feuerunterstützung, Lieutenant-Befehl, Empfohlen, ARO Zurückschießen/Ausweichen/Nichts tun, Befehl): einfarbig, eigene Farbe + eigene Form, vor jedem Knopf in HTML/PDF/Profil, zentral als SVG für alle 132, Alternativtext, Graustufen-Prüfung; Mara-Probe als Muster
 - AK-16 Icon-Set je Eigenschaft (MOV/CC/BS/PH/WIP/ARM/BTS/VITA/S): einfarbig, eigene Farbe + eigene Form, erste Spalte der Profil-Tabelle (Icon | Abkürzung | Zahl | Erklärung), zentral als SVG für alle 132, HTML mit Alternativtext, PDF ca. 7 mm, Graustufen-Prüfung; Mara-Probe als Muster
 
+- AK-20 N5-Regelprüfung vor Rollout (2026-12-29): Klettern/Springen lang, Prone nur mit Bewegung, Cover nur Gelände, Loss of Lieutenant irregulär, kein Schießen + Schießen, Nahkampf/Ausweichen eigener Zug, ARO Nahkampf/Entdecken/Reset, Suppressive Fire ARO B 3 und Gegner −3 bis 60 cm, Vergleichswurf/Krit/Guts Roll, Reichweiten Entdecken und Suppressive Fire aus CHARAKTERBUCH.md als einziger Quelle; Profil/Punkte gegen aktuelle Army-Version prüfen (nicht geprüft).
+
 ## Offene Fragen
+- AK-18 Optik ruhig/stylisch: helles Kartenlayout, gedeckte Akzent-/Icon-Palette, Pastell-Bänder, feine Linien statt Farblöcke, in Vorlage HTML/PDF/Profil gleich; Mara/Osshae/Orbit als Muster, Graustufen- und Handy-Prüfung
+- AK-19 Englischer Begriff klein bei jeder Aktion (MOVE, BS ATTACK, DISCOVER, DODGE, IDLE …), aus Charakter-.md, HTML/PDF/Profil gleich, Prüfung keine Aktion ohne Begriff
 - AK-F01 Echte Werte plus Erklärung statt nur Stufen? Entschieden Rinaldo 2026-12-29: Ja, echte Werte unterbringen
 - AK-F02 Rückseite mit Abhak-Feldern? Empf. Ja
 - AK-F03 Aktivierungs-Knöpfe auch als Streifen auf der Vorderseite? Empf. Ja, Kurzform; voller Baum Rückseite oben
