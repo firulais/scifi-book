@@ -119,13 +119,13 @@ Ihr Auftrag ließ keinen Raum für Fragen, und Sshae stellte sie trotzdem nur im
 
 ## Schauplatz und Aufstellung
 
-Spielfeld 48 × 48 Zoll, Hafen: Containerreihen, Zollbüro, Kran, Lagerhalle, Kameras, Kaimauer. PanOceania stellt in der südlichen Zone auf, Shasvastii in der nördlichen. Der warme Container steht in der Mitte. Yara und Noa sind zunächst verdeckt im Container; Rui steht am Zollbüro.
+Spielfeld 48 × 48 Zoll, Hafen: Containerreihen, Zollbüro, Kran, Lagerhalle, Kameras, Kaimauer. PanOceania stellt in der südlichen Zone auf, Shasvastii in der nördlichen. Der warme Container steht in der Mitte; Konsole, Zollplombe (S1) und Kamera (S2) liegen auf der Mittellinie, je 12″ (30 cm) von jeder Aufstellungszone — kein Ziel in oder knapp vor einer Zone. Yara und Noa sind zunächst verdeckt im Container; Rui steht am Zollbüro.
 
 ### Karte beschreiben und nachbauen
 
 - **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
 - **Aufstellungszonen:** PanO Süd, Shasvastii Nord, je 12 Zoll.
-- **Ziele auf der Karte:** warmer Container in der Mitte mit P1 Konsole und P2 Silk-Behältern; S1 Zollplombe und S2 Kamera sind die beiden Marker des zweiten Sekundärziels, Yara und Noa das erste.
+- **Ziele auf der Karte:** warmer Container auf der Mittellinie mit P1 Konsole und P2 Silk-Behältern; S1 Zollplombe und S2 Kamera liegen ebenfalls auf der Mittellinie (gestrichelt), je 12″ (30 cm) von jeder Aufstellungszone — das sind die beiden Marker des zweiten Sekundärziels, Yara und Noa das erste.
 - **Auto-Player und Zivilisten:** Rui am Zollbüro (Auto-Player), Yara und Noa verdeckt im Container. Marker mit Namen stellen, nicht als Dekoration.
 - **Gelände und Nachbau:** Containerreihen als Sichtblocker, Kran und Lagerhalle als hohe Deckung, Kaimauer als Spielfeldrand; Nachbau: Kisten/Container, ein Bürohaus, ein Kran oder Turm. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
@@ -558,14 +558,14 @@ Der Auftrag der Zelle war, die Auktion zu stoppen, bevor ihre Namen verkauft wur
 
 ## Schauplatz und Aufstellung
 
-Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dschungel. PanOceania stellt in der südlichen Zone an Klinikleitung und Energie auf — Tor und Nebeneingang der Geschichte —, die Shasvastii in der nördlichen Zone am Ausgang zum Dschungel. Silk-Charge in der Kühlung, Datenkern im Auktionsraum.
+Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dschungel. PanOceania stellt in der südlichen Zone an Klinikleitung und Energie auf — Tor und Nebeneingang der Geschichte —, die Shasvastii in der nördlichen Zone am Ausgang zum Dschungel. Alle Ziele liegen auf der Mittellinie, je 12″ (30 cm) von jeder Aufstellungszone: Silk-Charge (P1, ein Marker für Noa und Tomas), Kühlung (S2), Auktionsliste (S1) und Datenkern (P2); Haddad steht als Marker daneben.
 
 ### Karte beschreiben und nachbauen
 
 - **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
 - **Aufstellungszonen:** PanOceania Süden/Klinikleitung und Energie, Shasvastii Norden/Ausgang Dschungel, je 12 Zoll wie auf der Karte.
-- **Ziele auf der Karte:** P1 Silk-Charge in der Kühlung, P2 Datenkern/Auktion, S1 Auktionsliste, S2 Kühlung stabil.
-- **Auto-Player und Zivilisten:** Haddad und Claire (Auto-Player), Klinikpersonal als Zivilisten. Marker mit Namen stellen, nicht als Dekoration.
+- **Ziele auf der Karte:** alle auf der Mittellinie (gestrichelt), je 12″ (30 cm) von jeder Aufstellungszone — P1 Silk-Charge (ein Marker, die Charge für Noa und Tomas), S2 Kühlung, S1 Auktionsliste, P2 Datenkern/Auktion. Kein Ziel wenige Zoll vor nur einer Zone.
+- **Auto-Player und Zivilisten:** Haddad als Marker auf der Mittellinie, Claire (Auto-Player) an der Klinikleitung, Klinikpersonal als Zivilisten. Marker mit Namen stellen, nicht als Dekoration.
 - **Gelände und Nachbau:** Raffinerie mit Kühlung, Datenkernraum, Klinikleitung, Ausgang zum Dschungel; Nachbau: Industriegebäude, Tanks/Rohre, ein versiegelter Kernraum. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
 ![Karte Mission 5](svg/mission5-silk-anlage.svg)
@@ -578,23 +578,53 @@ Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dsc
 
 **Sekundärziele, zwei Ziele zu je 2 Punkten:**
 - ☐ Auktionsliste besorgen. — 2 Punkte
-- ☐ Kühlung stabil halten (Resilience): Am Ende jeder Runde prüft ihr, ob die Kühlung noch funktioniert; die 2 Punkte gibt es einmal am Missionsende, wenn sie dann noch stabil ist. Bricht sie vorher, verliert die Charge Wert und Zeit. — 2 Punkte
+- ☐ Kühlung stabil halten (Resilience): Sie fällt zu Beginn von Runde 2 und 3 aus; die 2 Punkte bekommt, wer sie zuletzt repariert hat und am Ende als einziges Team innerhalb von 4″ (10 cm) steht (siehe „Mission 5 am Tisch“). — 2 Punkte
 
 **Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
-- ☐ PanOceania: Tomas Voss entscheidet selbst, ob er die Charge annimmt — nicht der Würfel und nicht Mara; tragt seine Entscheidung ins Zustandsblatt ein, dann zählt das Ziel. — 1 Punkt
+- ☐ PanOceania: Tomas Voss entscheidet selbst, ob er die Charge annimmt — nicht der Würfel und nicht Mara. Erfüllt nur, wenn PanOceania die Charge in Sicherheit gebracht hat (P1) und seine Entscheidung im Zustandsblatt steht — der Eintrag allein zählt nicht. — 1 Punkt
 - ☐ Shasvastii: Namen der Zelle aus der Verkaufsliste löschen und im Gedächtnis behalten. — 1 Punkt
-- ☐ Alternativ: Haddad überlebt und sagt die Wahrheit. — 1 Punkt
+- ☐ Alternativ: Haddad überlebt und sagt die Wahrheit (kurze Aktion „Aussage“ bei seinem Marker, siehe „Mission 5 am Tisch“). — 1 Punkt
 
 **Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
+### Mission 5 am Tisch
+
+Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht. Würfel immer W20 ≤ WIP; Vorteile je +3, höchstens +6; je Alarmstufe über 1: −3.
+
+| Was | Wer | Wurf | Ergebnis |
+|---|---|---|---|
+| Charge aufnehmen (P1) | jede Figur | WIP | Figur trägt sie; fällt sie, bleibt die Charge liegen |
+| Datenkern stoppen (P2) | Spezialist | WIP−3 | Auktion gestoppt; Ziel für das erste Team, dem es gelingt |
+| Auktionsliste nehmen (S1) | jede Figur | keiner | Ziel für dein Team |
+| Kühlung reparieren (S2) | Spezialist | WIP | Kühlung funktioniert wieder; dein Team hat sie zuletzt repariert |
+| Name löschen (Classified Shasvastii) | Spezialist mit der Liste oder am Datenkern | WIP | Name der Zelle gelöscht und im Gedächtnis behalten |
+| Aussage (Alternativ-Classified) | jede Figur bei Haddads Marker | keiner | Haddad sagt die Wahrheit — nur, wenn er lebt und nicht bewusstlos ist |
+
+Misslingt ein Wurf, kann er mit einem neuen Befehl wiederholt werden.
+
+**Wann ist ein Ziel erfüllt? (am Ende von Runde 3)**
+
+- **P1:** Deine Figur trägt die Charge in deiner Aufstellungszone (12″ / 30 cm).
+- **P2:** Dein Team hat den Datenkern als erstes gestoppt.
+- **S1:** Deine Figur trägt die Auktionsliste oder dein Team hat sie als erstes genommen und nicht verloren.
+- **S2 Kühlung:** Sie fällt zu Beginn von Runde 2 und 3 aus. Die 2 Punkte bekommt, wer sie zuletzt repariert hat und am Ende als einziges Team eine nicht bewusstlose Figur innerhalb von 4″ (10 cm) um die Kühlung hat. Niemand bekommt Punkte fürs bloße Nichtstun; steht kein Team allein dort oder wurde sie nie repariert, punktet niemand.
+- **Classified PanOceania:** nur erfüllt, wenn PanOceania P1 geschafft hat und Tomas' Entscheidung im Zustandsblatt steht.
+- **Alternativ:** Haddad lebt am Ende, ist nicht bewusstlos, und eine Figur deines Teams hat die Aktion „Aussage“ bei ihm ausgeführt.
+
+**Auktion löschen — was verloren geht:** Wer statt des Datenkern-Stopps die Auktion löscht (Spezialist am Datenkern, WIP−3, statt P2), löscht auch die Auktionsliste und den Namen der Zelle: S1 ist dann für beide Teams verloren, und das Shasvastii-Classified „Name löschen“ gilt als nicht erfüllt, weil der Name nicht im Gedächtnis behalten, sondern vernichtet wurde. P2 zählt für das löschende Team wie gestoppt.
+
+**Kampagnenfolgen und Einzelspiel:** Haddads Schuld aus Mission 2 (offen = er öffnet von innen, +3 auf passende WIP-Würfe), Claire aus Mission 3 (Wahrheit gesagt = Ausgang, gelogen = falsche Seite) und Zeugen mit Namen aus Mission 3 (+3 gegen das Audit) kommen aus dem Zustandsblatt. Ohne Kampagne gilt der Standard: Haddads Schuld ist offen, Claire wurde die Wahrheit gesagt, es gibt keine Zeugen — oder ihr einigt euch vor dem Spiel auf das Gegenteil, dann aber für beide Seiten gleich hart.
+
+**Runde 1 — Stimmung oder Regel:** Kundin, Zeichen an die Shasvastii und Claires Papier sind Stimmungstext ohne eigene Aktion: Sie erklären, warum Alarm, Ruf und Schuld sich ändern können, ändern aber nichts, solange ihr nicht eine der Aktionen oben ausführt. Regelwirkung haben nur Haddad von innen (Schuld/Standard oben) und Claires Fenster am Ende von Runde 2.
+
 ## Ablauf
 
-Drei Runden bis Mitternacht. Runde 1: Hineinkommen — Hacken, Kundin, Zeichen an die Shasvastii, Haddad von innen, Claires Papier. Jede Wahl verändert Alarm, Ruf und Schuld. Runde 2: Auktion läuft, Auto-Player handeln, Kühlung zählt. Runde 3: Charge raus, Datenkern aus, oder Anlage brennt nach Vorschrift.
+Drei Runden bis Mitternacht. Runde 1: Hineinkommen — Kundin, Zeichen an die Shasvastii und Claires Papier sind Stimmung (siehe „Mission 5 am Tisch“); Regelwirkung haben Haddad von innen und eure Aktionen. Zu Beginn von Runde 2 und 3 fällt die Kühlung aus. Runde 2: Auktion läuft, Auto-Player handeln. Runde 3: Charge raus, Datenkern aus, oder Anlage brennt nach Vorschrift.
 
 ## Auto-Player: Claire Vasseur und Dr. Haddad
 
-- **Ende Runde 1:** Haddad öffnet, was er mitgebaut hat, wenn seine Schuld aus Mission 2 offen ist. Sonst verlangt er einen Namen als Preis.
-- **Ende Runde 2:** Claire öffnet ein Fenster. Wer ihr in Mission 3 die Wahrheit gesagt hat, bekommt den Ausgang. Wer gelogen hat, bekommt die falsche Seite.
+- **Ende Runde 1:** Haddad öffnet, was er mitgebaut hat, wenn seine Schuld aus Mission 2 offen ist (ohne Kampagne: offen, Standard oben). Sonst verlangt er einen Namen als Preis. Sein Marker bleibt auf der Mittellinie; „Aussage“ geht jederzeit, solange er lebt.
+- **Ende Runde 2:** Claire öffnet ein Fenster. Wer ihr in Mission 3 die Wahrheit gesagt hat, bekommt den Ausgang. Wer gelogen hat, bekommt die falsche Seite. Ohne Kampagne gilt: Wahrheit gesagt.
 - **Verrat:** Wer Haddad opfert, rettet vielleicht die Charge und verliert den Arzt für Band 2. Wer Claire opfert, gewinnt O-12 als Feind.
 
 ## Spezialisten und Zivilisten

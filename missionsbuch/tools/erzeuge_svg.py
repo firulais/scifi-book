@@ -11,8 +11,8 @@ INK="#1a2332"; PAN="#2456a6"; SHA="#2e6b4f"; AUTO="#b5761b"; OBJ="#b03030"; CIV=
 
 MISSIONS=[
  ("mission1-hafen.svg","Mission 1 — Der warme Container","Hafen Porto Azul",
-  [("Container (warm)",430,420,140,90,OBJ),("Zollbüro · Rui",120,300,150,90,TER),("Kran 7",700,250,90,180,TER),("Lagerhalle",650,560,180,110,TER),("Kamera 4/5",360,250,90,50,TER),("Kaimauer / Wasser",0,760,960,55,"#bcd6e8")],
-  [("P1 Konsole",500,405,OBJ),("P2 Silk-Behälter",500,525,OBJ),("S1 Zollplombe",195,275,AUTO),("S2 Kamera",405,235,PAN),("Yara + Noa (CivEvac)",650,445,CIV),("Rui (Auto-Player)",195,405,AUTO),("Shas-Beobachter",790,180,SHA)]),
+  [("Container (warm)",430,420,140,90,OBJ),("Zollbüro · Rui",120,300,150,90,TER),("Kran 7",700,250,90,180,TER),("Lagerhalle",650,560,180,110,TER),("Kamera 4/5",275,425,90,50,TER),("Kaimauer / Wasser",0,760,960,55,"#bcd6e8")],
+  [("P1 Konsole",465,480,OBJ),("P2 Silk-Behälter",535,480,OBJ),("S1 Zollplombe",195,480,AUTO),("S2 Kamera",320,480,PAN)  # Ziele Mittellinie y=480,("Yara + Noa (CivEvac)",650,445,CIV),("Rui (Auto-Player)",195,405,AUTO),("Shas-Beobachter",790,180,SHA)]),
  ("mission2-klinik.svg","Mission 2 — Die Klinik ohne Namen","Klinik ohne Namen",
   [("Empfang",380,650,200,90,TER),("Wartezimmer",120,480,200,130,TER),("Behandlungsräume",640,480,200,130,TER),("Büro Haddad · Tresor",380,300,200,110,OBJ),("Kühlraum Silk",650,250,170,100,"#bcd6e8"),("Hinterausgang",430,120,100,60,TER)],
   [("P1 Ledger/Tresor",480,285,OBJ),("P2 Behandlungsdaten",740,465,OBJ),("S1 Dienstplan",220,465,PAN),("S2 Silk-Charge",735,235,AUTO),("Haddad (Zivilist)",480,425,CIV),("Mei-Lin (Auto-Player)",850,650,AUTO),("Name im Ledger",565,355,SHA)]),
@@ -23,8 +23,8 @@ MISSIONS=[
   [("Dschungel",0,80,960,240,"#cfe3d2"),("Lichtung",330,380,300,220,"#eef3e6"),("Ruine / Regenrinne",120,560,190,120,TER),("Weg nach Porto Azul",430,760,100,200,"#e8ddc8"),("Beobachtungspunkt",720,540,150,100,TER)],
   [("P1 Toter Briefkasten",480,480,OBJ),("P2 Träger des Namens (ab Runde 2)",640,480,CIV),("S1 Spur sichern",240,480,PAN),("S2 Samenbehälter",800,480,SHA),("Mei-Lin/ALEPH (Auto)",110,480,AUTO)]  # alle Ziele Mittellinie y=480),
  ("mission5-silk-anlage.svg","Mission 5 — Was rettet und tötet","Silk-Anlage",
-  [("Raffinerie",90,300,230,220,OBJ),("Kühlung",380,300,200,220,"#bcd6e8"),("Datenkern / Auktion",650,300,220,220,OBJ),("Energie",380,600,200,110,TER),("Klinikleitung",90,600,230,110,TER),("Ausgang Dschungel",700,90,170,70,"#cfe3d2")],
-  [("P1 Silk-Charge retten",480,285,OBJ),("P2 Datenkern stoppen",760,285,OBJ),("S1 Auktionsliste",760,535,PAN),("S2 Kühlung stabil",480,535,AUTO),("Noa/Tomas-Charge (CASEVAC)",480,390,CIV),("Claire + Haddad (Auto)",205,585,AUTO),("Name der Zelle",840,390,SHA)]),
+  [("Raffinerie",90,370,230,220,OBJ),("Kühlung",380,370,200,220,"#bcd6e8"),("Datenkern / Auktion",650,370,220,220,OBJ),("Energie",380,600,200,110,TER),("Klinikleitung",90,600,230,110,TER),("Ausgang Dschungel",700,90,170,70,"#cfe3d2")],
+  [("P1 Silk-Charge (Noa/Tomas)",240,480,OBJ),("S2 Kühlung stabil",360,480,AUTO),("S1 Auktionsliste",600,480,PAN),("P2 Datenkern stoppen",720,480,OBJ),("Haddad (Marker)",120,480,CIV)]  # alle Ziele Mittellinie y=480, ein Charge-Marker),
 ]
 
 def esc(s): return html.escape(str(s))

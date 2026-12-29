@@ -32,31 +32,29 @@
 <text x="480" y="72" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1a2332">Silk-Anlage · Spielfeld 48 × 48 Zoll · Raster 4 Zoll</text>
 <text x="480" y="112" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2e6b4f">Aufstellungszone Shasvastii (12 Zoll)</text>
 <text x="480" y="925" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2456a6">Aufstellungszone PanOceania (12 Zoll)</text>
-<rect x="90" y="300" width="230" height="220" rx="8" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
-<text x="205.0" y="416.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Raffinerie</text>
-<rect x="380" y="300" width="200" height="220" rx="8" fill="#bcd6e8" stroke="#1a2332" stroke-width="2"/>
-<text x="480.0" y="416.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kühlung</text>
-<rect x="650" y="300" width="220" height="220" rx="8" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
-<text x="760.0" y="416.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Datenkern / Auktion</text>
+<rect x="90" y="370" width="230" height="220" rx="8" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
+<text x="205.0" y="486.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Raffinerie</text>
+<rect x="380" y="370" width="200" height="220" rx="8" fill="#bcd6e8" stroke="#1a2332" stroke-width="2"/>
+<text x="480.0" y="486.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kühlung</text>
+<rect x="650" y="370" width="220" height="220" rx="8" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
+<text x="760.0" y="486.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Datenkern / Auktion</text>
 <rect x="380" y="600" width="200" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
 <text x="480.0" y="661.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Energie</text>
 <rect x="90" y="600" width="230" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
 <text x="205.0" y="661.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Klinikleitung</text>
 <rect x="700" y="90" width="170" height="70" rx="8" fill="#cfe3d2" stroke="#1a2332" stroke-width="2"/>
 <text x="785.0" y="131.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Ausgang Dschungel</text>
-<circle cx="480" cy="285" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="480" y="259" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P1 Silk-Charge retten</text>
-<circle cx="760" cy="285" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="760" y="259" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P2 Datenkern stoppen</text>
-<circle cx="760" cy="535" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
-<text x="760" y="509" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S1 Auktionsliste</text>
-<circle cx="480" cy="535" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
-<text x="480" y="509" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S2 Kühlung stabil</text>
-<circle cx="480" cy="390" r="17" fill="#7a4fa3" stroke="#ffffff" stroke-width="4"/>
-<text x="480" y="364" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Noa/Tomas-Charge (CASEVAC)</text>
-<circle cx="205" cy="585" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
-<text x="205" y="559" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Claire + Haddad (Auto)</text>
-<circle cx="840" cy="390" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
-<text x="840" y="364" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Name der Zelle</text>
+<circle cx="240" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="240" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P1 Silk-Charge (Noa/Tomas)</text>
+<circle cx="720" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="720" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P2 Datenkern stoppen</text>
+<circle cx="600" cy="480" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
+<text x="600" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S1 Auktionsliste</text>
+<circle cx="360" cy="480" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
+<text x="360" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S2 Kühlung stabil</text>
+<circle cx="120" cy="480" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
+<text x="120" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Haddad (Marker)</text>
 <text x="480" y="955" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1a2332">Eigene Skizze · unclesrouge · inoffizieller Fan-Artikel</text>
+<line x1="0" y1="480" x2="960" y2="480" stroke="#1a2332" stroke-width="2" stroke-dasharray="14 10"/>
+<text x="70" y="468" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a2332">Mittellinie</text>
 </svg>

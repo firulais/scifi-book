@@ -40,18 +40,18 @@
 <text x="745.0" y="346.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kran 7</text>
 <rect x="650" y="560" width="180" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
 <text x="740.0" y="621.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Lagerhalle</text>
-<rect x="360" y="250" width="90" height="50" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
-<text x="405.0" y="281.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kamera 4/5</text>
+<rect x="275" y="425" width="90" height="50" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="320.0" y="456.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kamera 4/5</text>
 <rect x="0" y="760" width="960" height="55" rx="8" fill="#bcd6e8" stroke="#1a2332" stroke-width="2"/>
 <text x="480.0" y="793.5" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kaimauer / Wasser</text>
-<circle cx="500" cy="405" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="500" y="379" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P1 Konsole</text>
-<circle cx="500" cy="525" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="500" y="499" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P2 Silk-Behälter</text>
-<circle cx="195" cy="275" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
-<text x="195" y="249" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S1 Zollplombe</text>
-<circle cx="405" cy="235" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
-<text x="405" y="209" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S2 Kamera</text>
+<circle cx="465" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="465" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P1 Konsole</text>
+<circle cx="535" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="535" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P2 Silk-Behälter</text>
+<circle cx="195" cy="480" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
+<text x="195" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S1 Zollplombe</text>
+<circle cx="320" cy="480" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
+<text x="320" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S2 Kamera</text>
 <circle cx="650" cy="445" r="17" fill="#7a4fa3" stroke="#ffffff" stroke-width="4"/>
 <text x="650" y="419" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Yara + Noa (CivEvac)</text>
 <circle cx="195" cy="405" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
@@ -59,4 +59,6 @@
 <circle cx="790" cy="180" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
 <text x="790" y="154" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Shas-Beobachter</text>
 <text x="480" y="955" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1a2332">Eigene Skizze · unclesrouge · inoffizieller Fan-Artikel</text>
+<line x1="0" y1="480" x2="960" y2="480" stroke="#1a2332" stroke-width="2" stroke-dasharray="14 10"/>
+<text x="70" y="468" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a2332">Mittellinie</text>
 </svg>
