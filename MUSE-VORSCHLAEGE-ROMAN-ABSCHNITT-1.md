@@ -4,13 +4,11 @@ Datei: `band1/manuskript/akt1.md`, `## 1`. Die Würfelregel steht darüber.
 
 **Status:** Vorschläge. Rinaldos Text, erst nach seiner Freigabe ändern. Die Formulierungen sind Muster, Ton und Stimme beibehalten. Nichts an Tomas' Dialog ändern, außer unten angeführt.
 
-## 1. Erklärblock kürzen
+## 1. Erklärblöcke bleiben (entschieden)
 
-Der Absatz „Acontecimento war eine grüne, nasse Welt …“ hält die Szene an, während das Telefon läutet. Ersetzen durch:
+Rinaldo, 2026-12-29: Die Erklärblöcke gehören in den Roman, auch ein Anfänger soll ihn lesen können. **Nicht kürzen oder streichen**, auch nicht in anderen Abschnitten. Neue Begriffe weiterhin beim ersten Auftreten erklären.
 
-> Ihr Comlog hatte ein Talent für solche Abende. Es wusste, wo sie war und wem sie schrieb, und es fragte nie, ob sie gerade Schwester oder Leutnantin sein wollte.
-
-Porto Azul dafür in den ersten Satz holen: „Der Regen in Porto Azul roch nach heißem Asphalt und nach Blüten, die es auf der Erde nicht gab.“ Prüfen, ob Acontecimento und Neoterra später genug erklärt werden.
+Nur ein Vorschlag zur Stelle: Den Absatz „Acontecimento war eine grüne, nasse Welt …“ vor „Ihr Comlog vibrierte.“ setzen und seine Sätze über das Comlog mit dem Vibrieren verbinden. So wird alles erklärt, bevor das Telefon die Szene antreibt.
 
 ## 2. Dienstmarke vorbereiten
 
