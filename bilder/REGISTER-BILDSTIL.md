@@ -153,3 +153,18 @@ Ergebnisse lokal (1600×760), Kontaktbogen gezeigt, Freigabe offen:
 Buch-Ort: Operation Icestorm S. 3; ORC-Rüstung HSN3 S. 114.
 Anmerkungen: §19 kleine Pseudo-Schrift auf Papieren, §49 Mara mit
 großer Waffe, §56 Rüstung geschlossen stehend, Marke kaum sichtbar.
+
+## Auftrag alle Bilder (MUSE-AUFTRAG-ALLE-BILDER.md) — Stand
+
+- Stimmung+Freizeit 8 Ithil, 32 Andrade, 37 Zhou Wei, 55 Vivian:
+  erzeugt und freigegeben, erledigt, nicht neu erzeugt.
+- Band 4 PanO Akt 1 Knoten §1,7,13,19,25,31,37,43,49,56:
+  §7,13,19,37,43,49 freigegeben; §1/§25 vorhandene Bilder zeigen die
+  Szene, übernommen (Anmerkung: §25-Rüstung dunkel, §37/§49 blau-weiß).
+  §31 korrigiert neu (Mara ohne Rüstung, kein Glas, Hand in der Tasche
+  um die Marke; Vorlagen figur-01/02/03-1, Buch Operation Icestorm S.3),
+  §56 korrigiert neu (offene leere blau-weiße ORC wie §37, Marke in der
+  Hand; Vorlagen figur-01-1, §37-Bild nur Rüstung, Buch HSN3 S.114 +
+  Icestorm S.3). Lokal `bilder/knoten-band4-pano/abschnitt-NNN.webp`,
+  Kontaktbogen `bilder/knoten-band4-pano/KONTAKTBOGEN-AKT1.webp`.
+  Nichts auf main, Freigabe des Bogens offen.
