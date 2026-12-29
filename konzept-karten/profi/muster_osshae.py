@@ -13,7 +13,7 @@ css+='''.head{border-color:#35c98a}.head small{color:#8ff0c4}.no{color:#35c98a}.
 .mh{position:absolute;right:1.5mm;top:1mm;width:12mm;height:13.5mm;background:#0c2233;color:#fff;text-align:center;padding-top:2.2mm;clip-path:polygon(50% 0,100% 22%,100% 78%,50% 100%,0 78%,0 22%);font-size:12pt;font-weight:900;line-height:1}.mh i{display:block;font-style:normal;font-size:6.5pt;color:#8ff0c4;font-weight:600}
 .badge{position:absolute;left:2.5mm;bottom:1mm;font-size:7.5pt;font-weight:800;border:.3mm solid #0c2233;padding:0 1.2mm;border-radius:1mm}.badge.l{background:#0c2233;color:#fff}
 .tile .wp{position:absolute;right:1.5mm;bottom:.8mm;width:15mm;height:11mm;object-fit:contain}
-.long .tile{height:28.5mm}.long .t{font-size:10pt}.long .n{font-size:21pt}.flow{margin:2mm 0}.grid,.long{gap:2mm}'''
+.long .tile{height:28.5mm}.long .t{font-size:10pt}.long .n{font-size:21pt}.long .d{padding-left:9mm}.long .d{padding-left:9mm}.flow{margin:2mm 0}.grid,.long{gap:2mm}'''
 def head(t,s,n): return f'<div class="head"><div><h1>{t}</h1><small>{s}</small></div><div class="no">{n}</div></div>'
 def tile(i,name,en,c,num,d,stat=None,long=False,wp=None):
     h=f'<div class="mh"><i>{stat[0]}</i>{stat[1]}</div>' if stat else ''
@@ -41,12 +41,12 @@ tile('dodge','Ausweichen','Dodge',V,'≤10','dann 2″ weg',('PH','10'))+\
 tile('reset','Reset','Reset',T,'≤13','gegen Hacker',('WIP','13'))+\
 tile('idle','Nichts','Idle',Gr,'—','getarnt warten')+\
 '</div><div class="band">Lange Aktion = ganzer Befehl</div><div class="long">'+\
-tile('move','Vorsichtig','Cautious Move','#1b8f55','4″','keine ARO, ungesehen',long=True)+\
+tile('move','Vorsichtig','Cautious Move','#1b8f55','4″','keine ARO',long=True)+\
 tile('jump','Springen','Jump','#1b8f55','6″','über Lücken',long=True)+\
 tile('climb','Klettern','Climb','#1b8f55','6″','Wände hoch',long=True)+\
 '</div><div class="minor"><span>Move, Discover, Idle: frei. Sonst nur <b>eine</b> pro Befehl.<br>Marker weg bei: jedem Würfelwurf, Springen, Klettern, Base an Base.</span></div></section>'
 c3='<section class="card red">'+head('Reaktion!','ARO · Feind handelt · du wählst 1','3/3')+'<div class="flow"><span class="f">Sieht Osshae ihn?</span><span class="f">Wähle 1</span><span class="f">Würfeln</span></div><div class="grid">'+\
-tile('idle','Nichts','Idle',Gr,'—','getarnt bleiben, oft am besten')+\
+tile('idle','Nichts','Idle',Gr,'—','getarnt bleiben')+\
 tile('dodge','Ausweichen','Dodge',V,'≤10','dann 2″ weg',('PH','10'))+\
 tile('shoot','Missile Launcher','BS Attack',R,'≤15','24–40″ · 1 Würfel',('BS','12'),wp=ML)+\
 tile('shoot','Assault Pistol','BS Attack',R,'≤15','bis 8″ · 1 Würfel',('BS','12'),wp=AP)+\
