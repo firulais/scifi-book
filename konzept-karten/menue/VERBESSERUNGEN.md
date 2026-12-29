@@ -51,6 +51,24 @@ Nur Inch, keine cm. Gilt auch für die Profi- und Anfängerkarten.
 
 MOV wie im Profil: **4-4** (statt 10-10).
 
+### R4. Farbiger Block: links Symbol, rechts Sechseck-Kasten
+Gilt für das Menü und auch für die anderen Karten. Die Symbole bleiben überall.
+
+Aufbau: **[Symbol] · große Zahl + Text · [Sechseck mit Profilwert]**
+
+Das Sechseck sieht aus wie auf Profikarte 1 (Werte in Inch).
+
+| Seite | Sechseck rechts |
+|---|---|
+| Laufen, Vorsichtig bewegen | MOV 4-4 |
+| Schießen, Unterdrückungsfeuer | BS 12 |
+| Nahkampf | CC 13 |
+| Ausweichen | PH 10 |
+| Entdecken, Reset, Nervenprobe | WIP 12 |
+| Getroffen | ARM 1 |
+
+Offen: Springen und Klettern haben keinen Profilwert. Vorschlag: Sechseck mit 6″.
+
 ## Vorschläge von Claude (noch nicht bestätigt)
 
 ### C1. Zwei Sorten „kurz“ unterscheiden
