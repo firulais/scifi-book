@@ -9,7 +9,7 @@ bevor Rinaldo es freigegeben hat. Grundlage: `MUSE-KONZEPT-BILDSTIL.md`.
    Vorher Geschlecht und Alter im `charakterbuch/CHARAKTERBUCH.md` prüfen.
 2. Prompt kurz: wer, wo, was gerade passiert, was auf dem Spiel steht.
 3. Stil immer: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte
-   Farben, leuchtend und lebendig."
+   Fraktionsfarben, leuchtend und lebendig."
 4. Wetter und Licht passen zur Szene. Nicht alles sonnig, nicht alles düster.
 5. Bewegung und Blickfang: Wind, Regen, etwas, das leuchtet oder das jemand
    verbirgt.
@@ -48,3 +48,19 @@ Varianten (lokal bei Muse, nicht im Git):
 Prüfung: alle drei Frau, sichtbar um 60, graues Haar, blau-weiße Uniform.
 Kleine Pseudo-Schrift/Unterschriften in den Holo-Flächen (Variante 1 und 3),
 Dokumentlinien in Variante 2 — bei Freigabe ggf. ein Punkt nachbessern.
+
+## Korrektur 2026-12-29 — Stilzeile wörtlich
+
+Rinaldo: „Erinne dich an deine Stil Zeile". Maßstab ist der Titelbild-Prompt:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte
+> Fraktionsfarben, leuchtend und lebendig. Hafen auf
+> Acontecimento im Regen, der Abendhimmel bricht rosa durch.
+> Mara und Sshae Rücken an Rücken, Ithil lugt hinter Mara
+> hervor, Vorn wartet hinten. Vorne eine leuchtende Phiole.
+> Mach daraus ein Titelbild, das man sofort lesen will.
+> Kein Text, keine Logos.
+
+Also **satte Fraktionsfarben**, nicht nur „satte Farben" (so stand es im
+Andrade-Prompt oben, der bleibt als Verlauf wörtlich stehen). Ab jetzt
+immer die Stilzeile mit Fraktionsfarben.
