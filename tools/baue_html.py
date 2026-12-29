@@ -1949,6 +1949,10 @@ def baue_charaktere(caps):
                    ("Roman: Open or Burn", ["Roman: Open or Burn", "Der warme Container"]),
                    ("Freizeit", ["Freizeit"])]
         innen = f"<p><strong>{esc(rolle)}</strong></p>" + figuren_html
+        # Spielkarte oben sichtbar, nicht unten versteckt
+        if "### Spielkarte (A5)" in body:
+            from spielkarte import felder as sk_felder, spielen_html
+            innen += details("Spielen — Spielkarte", spielen_html(sk_felder(body), name))
         verwendet = set()
         for titel, keys in gruppen:
             inhalt = ""
@@ -1966,10 +1970,6 @@ def baue_charaktere(caps):
         for k, v in felder.items():
             if k not in verwendet and md_html("\n".join(v)).strip():
                 innen += details(esc(k), md_html("\n".join(v)))
-        # Spielkarte (Pilot Mara): Abschnitt "Spielen" aus CHARAKTERBUCH.md
-        if "### Spielkarte (A5)" in body:
-            from spielkarte import felder as sk_felder, spielen_html
-            innen += details("Spielen — Spielkarte", spielen_html(sk_felder(body), name))
         suchtext = esc((name + " " + rolle).lower())
         figuren.append(
             f'<div data-figur="{suchtext}" data-fraktion="{esc(fraktion)}">'
