@@ -1,7 +1,7 @@
 # Konzept Bildstil: eine Geschichte in einem Bild
 
-Stand 29.12.2026. Grundlage ist das Zhou-Wei-Bild, das Rinaldo als richtig
-abgenommen hat ("Das ist es").
+Stand 29.12.2026. Grundlage sind zwei von Rinaldo abgenommene Bilder:
+Zhou Wei ("Das ist es") und das nachgestellte Titelbild.
 
 | Maßstab (nur Stimmung) | Ergebnis |
 |---|---|
@@ -56,6 +56,45 @@ Generator laut Muse: `media.image_gen`.
 >
 > Rendering like the first image: richly detailed hand-drawn anime-realistic sci-fi illustration, cinematic dusk light, rain streaks, wet reflections, deep blue-grey shadows against warm amber and jade-green accents, weather and light fitting the figure's inner conflict, NOT warm and sunny, no postcard brightness. Full figure, head fully in frame, adult man clearly male. No text, no logo, no brand marks, no readable signs.
 
+## Zweiter Beweis: das Titelbild (kurzer Prompt)
+
+![Titelbild nachgestellt](konzept-bilder/stil-beispiel-titel.webp)
+
+Von Rinaldo als "viel besser" abgenommen. Vorlagen in dieser Reihenfolge, nur
+für die Identität: figur-01-1 (Mara), figur-06-1 (Sshae), figur-08-1 (Ithil),
+figur-07-1 (Vorn). Ob beim erfolgreichen Lauf zusätzlich das Original als
+fünftes Bild (nur Licht und Farben) dabei war, ist nicht festgehalten.
+
+```
+Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben,
+leuchtend und lebendig. Hafen auf Acontecimento im Regen, der Abendhimmel
+bricht rosa durch. Mara und Sshae Rücken an Rücken, Ithil lugt hinter Mara
+hervor, Vorn wartet hinten. Vorne eine leuchtende Phiole. Mach daraus ein
+Titelbild, das man sofort lesen will. Kein Text, keine Logos.
+```
+
+Mögliche Ergänzung, wenn Mara den Betrachter ansehen soll: "Mara blickt über
+die Schulter direkt den Betrachter an. Alles andere bleibt genau so."
+
+**Lehre:** Kurz schreiben, Stimmung und Geschichte nennen, die Gestaltung dem
+Generator lassen. Mehrere Varianten erzeugen lassen.
+
+## Unsere Fehlversuche
+
+| Was wir gemacht haben | Was herauskam | Künftig |
+|---|---|---|
+| Ausrüstungsliste vorgegeben: Nähte, Leuchtakzente, Geräte | ![technisch](konzept-bilder/fehlversuch-technisch.webp) Korrekt, aber leblos | Keine Detaillisten |
+| Enge Vorgaben nur zu Alter, Stil "wie figur-02" | ![halbrealistisch](konzept-bilder/fehlversuch-halbrealistisch.webp) Halbrealistisch, nur Porträts | Vorlage anhängen statt Stil beschreiben |
+| "warm, farbig, lebendig" verlangt | ![nur warm](konzept-bilder/fehlversuch-nur-warm.webp) Schön, aber fast überall Sonnenuntergang und posierende Figuren | Licht folgt der Szene und dem Konflikt |
+| Titelbild genau beschrieben: "tiefes Blau, kalter Nebel" | ![zu dunkel](konzept-bilder/fehlversuch-titel-zu-dunkel.webp) Technisch sauber, dunkel und schwer | Nicht jede Farbe vorschreiben |
+
+Weitere Fehler aus dem Abend:
+
+- **Falsche Referenzblätter** (Selin als Mann, Zhou Wei als Frau) vererben sich
+  in jedes Bild. Blätter gegen das CHARAKTERBUCH.md prüfen.
+- **Nur das Falsche genannt:** Beim Nachbessern ging Richtiges verloren. Immer
+  "alles andere bleibt genau so" dazuschreiben.
+
 ## Arbeitsweise
 
 - Vor dem Prompt den Eintrag der Figur in `charakterbuch/CHARAKTERBUCH.md`
@@ -68,5 +107,5 @@ Generator laut Muse: `media.image_gen`.
 
 ## Noch offen
 
-Das Rezept ist an **einem Szenenbild** erprobt. Für Referenzblatt und
-Freizeitbild gibt es noch keinen abgenommenen Prompt in diesem Stil.
+Erprobt sind **ein Szenenbild** (Zhou Wei) und **ein Titelbild**. Für
+Referenzblatt und Freizeitbild gibt es noch keinen abgenommenen Prompt.
