@@ -51,10 +51,16 @@ Nur Inch, keine cm. Gilt auch für die Profi- und Anfängerkarten.
 
 MOV wie im Profil: **4-4** (statt 10-10).
 
-### R4. Farbiger Block: links Symbol, rechts Sechseck-Kasten
+### R4. Kopfblock: links Symbol, rechts Sechseck-Kasten
 Gilt für das Menü und auch für die anderen Karten. Die Symbole bleiben überall.
 
-Aufbau: **[Symbol] · große Zahl + Text · [Sechseck mit Profilwert]**
+Symbol und Sechseck stehen **oben im blauen Kopfblock**, nicht im farbigen Block darunter.
+
+Aufbau: **[Symbol] · Titel · [Sechseck mit Profilwert]**
+
+Im farbigen Block bleiben große Zahl und Text.
+
+Die Seitennummer fürs Menü rückt klein neben „Ich bin dran“, weil rechts das Sechseck steht.
 
 Das Sechseck sieht aus wie auf Profikarte 1 (Werte in Inch).
 
