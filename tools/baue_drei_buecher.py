@@ -538,16 +538,17 @@ def build_characters(all_caps):
         # Spielkarte (Pilot Mara): Abschnitt "Spielen", Bildpfade nicht drucken,
         # Ausweis-/Waffenbilder klein dazu (Quelle CHARAKTERBUCH.md)
         sk_body = "\n".join(body_lines)
+        sk_body_orig = sk_body
         if "### Spielkarte (A5)" in sk_body:
             sk_body = sk_body.replace("### Spielkarte (A5)", "### Spielen — Spielkarte")
             sk_body = "\n".join(z for z in sk_body.splitlines()
                              if not z.startswith("- Ausweisbild:"))
             sk_body = __import__("re").sub(r"Bild \S+, ", "", sk_body)
             fl += md_flow(sk_body, color)
-            for rel, sk_cap in [("../bilder/spielkarten/mara-voss-ausweis.webp", "Ausweisbild Mara Voss"),
-                             ("../bilder/spielkarten/waffe-combi-rifle.webp", "Combi Rifle"),
-                             ("../bilder/spielkarten/waffe-pistole.webp", "Pistole"),
-                             ("../bilder/spielkarten/waffe-nahkampf.webp", "Nahkampfwaffe")]:
+            # Bilder generisch aus den Feldern (Ausweisbild + Waffe ... Bild ...)
+            import re as _re
+            for rel in _re.findall(r"(\.\./bilder/spielkarten/[\w.-]+\.webp)", sk_body_orig):
+                sk_cap = Path(rel).stem.replace("-", " ").title()
                 fl.append(img_flow((ROOT / "charakterbuch" / rel).resolve(), 42, sk_cap))
         else:
             fl += md_flow(sk_body, color)

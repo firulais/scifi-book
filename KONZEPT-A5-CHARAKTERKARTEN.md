@@ -42,7 +42,7 @@ Anfänger druckt nur das Paket seiner Mission (beide Teams, 150er- und 300er-Lis
 - **Waffe:** Name, Bild, PS, B (Würfel), Munition, Rettungswurf und Reichweitenbänder mit Modifikatoren (siehe „Echte Werte“), dazu „wann gut“ in einem Satz
 - **Am Tisch:** Was er in der Mission tut (Ziel öffnen, Zivilisten retten, decken)
 - **Merksatz:** eine Zeile Figur („Kein Tod ohne Namen.“)
-- Kleine Felder zum Abhaken: verletzt / bewusstlos / tot, Munition/Extra
+- Zustand mit Markern statt Ankreuzfeldern: verletzt / bewusstlos / Prone u. a. (siehe Feedback E, AK-25) — Karte bleibt wiederverwendbar
 
 ## Aktivierung — „Was kann ich jetzt tun?“ (Entscheidung Rinaldo 2026-12-29)
 Die Karten dienen dem Spiel. Ein neuer Spieler muss beim Aktivieren einer Figur sofort sehen: **Bin ich dran? Habe ich einen Befehl? Aus welchen Möglichkeiten wähle ich jetzt?** Nicht Werte zuerst, sondern die Entscheidung. Darstellung als große Knöpfe/Entscheidungsbaum auf der Karte, nicht als Regeltext.
@@ -54,7 +54,7 @@ Die Karten dienen dem Spiel. Ein neuer Spieler muss beim Aktivieren einer Figur 
   - **DEIN ZUG** (Fraktionsfarbe): Du gibst einen Befehl aus dem Befehlspool aus und wählst **zwei kurze Aktionen** — oder **eine lange Aktion** für den ganzen Befehl. **Klettern [Climb] und Springen [Jump] sind lange Aktionen.** **Prone (Liegen) ist keine eigene Aktion:** nur zusammen mit einer Bewegung, Bewegungsweite halbiert. **Cover** gibt es nur an Gelände, das die Figur teilweise verdeckt (Schütze −3, Rettung +3). **Schießen nur einmal pro Befehl — kein Schießen + Schießen.**
   - **GEGNERZUG — REAKTION (ARO)** (rot markiert): Handelt ein Feind in Sichtlinie oder Kontrollzone, wählst du **genau eine** Reaktion: Zurückschießen [BS Attack] / Nahkampf [CC Attack] / Ausweichen [Dodge] / Entdecken [Discover] / Reset [Reset] / Nichts tun [Idle]. Kein Befehl nötig.
 - **Knöpfe statt Liste:** Jede mögliche Aktion ist ein großes Feld mit Verb + einem Satz „wann gut“ + Risiko. Nur Aktionen, die **diese** Figur kann — was sie nicht kann, steht nicht auf der Karte (kein ausgegrauter Regelkatalog). Universal-Aktionen kurz (Bewegen, Schießen, Nahkampf, Ausweichen, Entdecken, Nichts tun) und lang (Klettern, Springen, ggf. Unterdrückungsfeuer) kommen aus der Vorlage; figurenspezifische Aktionen (Hacken, Heilen, Tarnen, Lieutenant-Befehl …) stehen als eigene Knöpfe aus der Charakter-.md.
-- **Empfohlene erste Aktivierungen** je Figur, 2–3 fertige Kombinationen („Bewegen + Schießen“, „Bewegen + Bewegen“, „Entdecken + Schießen“ (nie Schießen + Schießen)), damit Anfänger nicht vor leerer Auswahl steht.
+- **Empfohlene erste Aktivierungen** je Figur, 2–3 fertige Kombinationen („Bewegen + Schießen“, „Bewegen + Bewegen“, „Entdecken + Schießen“ (nie zweimal Schießen)), damit Anfänger nicht vor leerer Auswahl steht.
 - **Warnzeile:** der eine Fehler, der diese Figur tötet („Mara offen stehen lassen = Loss of Lieutenant“).
 - **Zustand am Tisch:** Abhak-/Markierfelder Befehl ausgegeben, in Deckung, niedergeworfen, Feuerunterstützung, verletzt/bewusstlos — direkt bei den Knöpfen, nicht versteckt unten.
 - HTML-Fassung: Knöpfe antippen führt durch den Baum (1. Aktion → ARO-Hinweis → 2. Aktion), Druckfassung zeigt denselben Baum statisch. Inhalt identisch, Quelle bleibt die Charakter-.md.
@@ -90,7 +90,7 @@ Zusätzlich zu den Feldern unten, je Figur nur ihre eigenen Knöpfe:
 ## Echte Werte auf der Karte (Entscheidung Rinaldo 2026-12-29)
 Anfänger soll nicht zwischen Karte und Army-App wechseln müssen: Die echten Werte stehen auf der Karte, aber jeder Wert wird sofort erklärt. Eigenes Layout, keine Kopie der App-Ansicht; Zahlen aus den lokalen Army-Daten (`quellen/army/`, nicht ins Git), Stand/Version auf der Karte vermerkt, QR zur Army-Liste zum Nachprüfen, weil sich Werte mit Updates ändern können.
 
-### Profilzeile Karte 1/2 Vorderseite
+### Profilzeile Karte 1/3 Vorderseite (früher 1/2, seit Feedback E überholt — siehe „Gestaltung für Anfänger“)
 Eine große Tabelle, Abkürzung + Zahl + Erklärung in einem Satz, zum Beispiel Mara (Fusilier Lieutenant, 10 Punkte, 0 SWC):
 
 | Wert | Mara | Heißt für dich |
@@ -193,7 +193,7 @@ Bei jeder Aktion steht der **englische Regelbegriff klein daneben**, damit der A
 - Prüfung: keine Aktion ohne englischen Begriff, Begriff ist der suchbare Regelname (nicht wörtlich übersetzt), klein genug, dass Deutsch die erste Lesespur bleibt.
 
 
-### Waffenwerte Karte 2/2
+### Waffenwerte Karte 1/3 (früher 2/2, seit Feedback E überholt — Waffen-Zielzahlen jetzt auf Karte 1/3)
 Je Waffe ein Block mit Bild und eigener Mini-Tabelle, kein Fließtext:
 - **PS** (Überlebenschance): kleiner = gefährlicher. Rettungswurf des Ziels: W20 ≤ PS + ARM/BTS (+3 in Deckung). Beispiel Combi Rifle PS 7 gegen ARM 1: Ziel rettet bei ≤ 8, in Deckung ≤ 11.
 - **B** (Burst): so viele Würfel im eigenen Zug; in der ARO meist nur 1.
@@ -219,19 +219,19 @@ Je Waffe ein Block mit Bild und eigener Mini-Tabelle, kein Fließtext:
 ## Mehrere A5-Karten je Figur (Entscheidung Rinaldo 2026-12-29)
 Es dürfen **mehrere A5-Karten je Figur** werden, damit alle Informationen für einen Anfänger groß und lesbar draufpassen. Lieber zwei klare Karten als eine überfüllte: Schrift und Knöpfe werden nicht verkleinert, um alles auf eine Karte zu pressen.
 
-### Standard-Aufteilung
-- **Karte 1/2 — Wer sie ist + Aktivierung:** Vorderseite Ausweisbild, Name, Rolle, Fraktion, Spielsatz, Stärke/Schwäche/Preis, echte Profilwerte mit Erklärung und QR. Rückseite „Was kann ich jetzt tun?“ mit Dein Zug, Befehl, zwei kurze oder eine lange Aktion, empfohlene Kombinationen und Warnung.
-- **Karte 2/2 — Waffen + Ausrüstung + Reaktion:** Vorderseite jede Waffe aus der Liste mit quadratischem Bild, Name, Reichweite und „wann gut“. Rückseite Ausrüstung/Fähigkeiten in einfachen Sätzen, Gegnerzug/ARO, Spezialist ja/nein und Abhak-Felder für Zustand.
-- **Einfache Figuren:** eine Karte genügt, dann ohne Nummerierung beziehungsweise `1/1`.
-- **Komplexe Figuren:** dritte Karte erlaubt, zum Beispiel `3/3` für viele Waffen, Hacken/Heilen, Tarnung, Drohnen oder Sonderregeln. Keine Figur bekommt eine Zusatzkarte nur für Hintergrundtext.
-- Aktivierung wird nicht mitten im Entscheidungsbaum auf zwei Karten zerrissen: Dein Zug bleibt zusammen auf Karte 1; ARO steht vollständig auf der letzten Karte.
+### Standard-Aufteilung (seit Feedback E, 2026-12-29 — alte 1/2–2/2-Aufteilung überholt)
+- **Karte 1/3 — Identität, Werte groß/klein, Waffen-Zielzahlen:** Ausweisbild, Name, Rolle, Fraktion, Spielsatz, QR, echte Profilwerte (MOV/BS/PH/WIP/ARM groß, CC/BTS/VITA/S klein) und je Waffe die fertigen Zielzahlen offen/in Deckung.
+- **Karte 2/3 — „Ich bin dran“:** Aktivierung und Dein Zug — Befehl, zwei kurze oder eine lange Aktion als Knöpfe mit Verb + großer Zahl + einem kurzen Satz, empfohlene Kombinationen, Warnung.
+- **Karte 3/3 — „Ich reagiere“ (ARO):** eigene Seite mit deutlich anderem Rahmen, eine Reaktion als Knöpfe, dazu Marker, Spielbeispiel und unten Stärke/Schwäche/Preis/Merksatz.
+- **3 Karten / 6 Seiten je Figur sind erlaubt** (Standard, nicht Ausnahme); Schrift und Knöpfe werden nicht verkleinert, um auf zwei Karten zu pressen. Einfache Figuren dürfen weniger Karten haben, dann Nummerierung entsprechend (`1/1`, `1/2` …) — aber „Ich bin dran“ und „Ich reagiere“ bleiben getrennte Seiten.
+- Aktivierung wird nicht mitten im Entscheidungsbaum zerrissen und bleibt auf **jeder** Figurenkarte (Kopfzeile Befehl → 1. Aktion → ARO → 2. Aktion); es gibt **keine gemeinsame Regelkarte** für alle Figuren.
 
 ### Nummerierung und Zusammengehörigkeit
-- Jede Karte trägt groß **Name + Kartennummer**, zum Beispiel `Mara Voss · Karte 1/2` und `Mara Voss · Karte 2/2`, dazu kleines Ausweisbild und gleiche Fraktionsfarbe/Farbkante auf allen Karten der Figur.
-- Auf Karte 1 steht `Weiter: Waffen und Ausrüstung auf Karte 2/2`; auf Karte 2 steht `Aktivierung auf Karte 1/2`. So findet ein Anfänger die andere Karte, ohne zu suchen.
+- Jede Karte trägt groß **Name + Kartennummer**, zum Beispiel `Mara Voss · Karte 1/3`, `Mara Voss · Karte 2/3` und `Mara Voss · Karte 3/3` (früher 1/2 und 2/2, überholt), dazu kleines Ausweisbild und gleiche Fraktionsfarbe/Farbkante auf allen Karten der Figur.
+- Auf Karte 1/3 steht `Weiter: „Ich bin dran“ auf Karte 2/3`; auf Karte 2/3 steht `„Ich reagiere“ (ARO) auf Karte 3/3`; auf Karte 3/3 steht `Identität und Zielzahlen auf Karte 1/3`. So findet ein Anfänger die andere Karte, ohne zu suchen.
 - QR zum Charakterprofil auf Karte 1; weitere Karten tragen denselben kurzen Profil-Code/Link als Text, damit ein einzelner gefundener Teil zuordenbar bleibt.
 - Pakete zählen künftig **Figuren und physische Karten getrennt** (zum Beispiel 37 Figuren, 74 Karten). Druck-PDF sortiert alle Karten einer Figur direkt hintereinander, Vorder-/Rückseiten paarweise; A4-2er legt nicht zwei Figuren so zusammen, dass ihre Kartensätze auseinandergerissen werden.
-- HTML zeigt denselben Satz als nummerierte Karten untereinander mit Sprunglinks `Karte 1/2` / `Karte 2/2`; Inhalt und Reihenfolge wie Druck.
+- HTML zeigt denselben Satz als nummerierte Karten untereinander mit Sprunglinks `Karte 1/3` / `Karte 2/3` / `Karte 3/3`; Inhalt und Reihenfolge wie Druck.
 - In der Charakter-.md bleibt ein einziger Abschnitt `### Spielkarte (A5)` die Quelle; daraus wird die Kartenanzahl erzeugt. Prüfung: Nummerierung lückenlos `1/n` bis `n/n`, jede Waffe/Ausrüstung genau einmal, keine Aktivierungs-Aktion doppelt oder fehlend.
 
 ## Druckbares PDF
@@ -254,7 +254,7 @@ Entscheidung Rinaldo 2026-12-29: **Alle zusätzlichen Informationen für die Spi
   - `- Am Tisch: …` (was die Figur in der Mission tut)
   - `- Merksatz: …`
   - Aktivierungs-Felder: `- Aktionen eigener Zug: …`, `- Lange Aktion: …`, `- Reaktion (ARO): …`, `- Befehl: …`, `- Empfohlen: …`, `- Warnung: …` (siehe Abschnitt „Aktivierung“)
-- Abhak-Felder (verletzt/bewusstlos/tot, Munition/Extra) stehen nicht in der .md, sie sind auf jeder Karte gleich und kommen aus der Karten-Vorlage.
+- Marker statt Ankreuzfelder (Feedback E, AK-25): Befehl- und Zustands-Marker kommen aus der Karten-Vorlage; welche Zustände eine Figur haben kann, steht als Feld `- Marker: …` in der .md.
 - Bild, Name, Rolle, Fraktion, QR-Ziel kommen wie bisher aus Sheet/Liste (`charakter-sheets/slot-zuordnung.json` sagt, welche Figur in welcher Liste steht, daraus auch die Missionspakete).
 - Prüfung vor dem Bau: Zählskript — genau 132 Figuren mit `### Spielkarte (A5)`, alle Pflichtfelder gefüllt, max. 3 Fähigkeiten; fehlende/leere Felder als Liste melden statt Karten mit Lücken zu bauen.
 - Korrektur an einer Karte heißt immer Korrektur in der Charakter-.md, dann neu erzeugen — nie nur in der PDF/HTML ändern.
@@ -266,7 +266,7 @@ Entscheidung Rinaldo 2026-12-29: **Die Spielkarten-Infos sind auch beim Charakte
 - Der Unterabschnitt `### Spielkarte (A5)` ist kein versteckter Bau-Datensatz: Er erscheint als eigener, aufklappbarer Abschnitt **„Spielkarte“** direkt im Charakterprofil — in der Charakter-HTML (`charaktere.html#figur-N`) und im Charakterbuch-PDF, bei genau den 132 spielbaren Figuren. Die übrigen 38 haben keinen solchen Abschnitt.
 - Sichtbar heißt derselbe Inhalt wie auf der Karte: Spielsatz, Stärke/Schwäche/Preis, Werte, Spezialist, Fähigkeiten, Waffe, Am Tisch, Merksatz. Leser sieht am Profil, wie die Figur gespielt wird, ohne erst die Karte zu drucken; QR auf der Karte führt genau zu diesem Abschnitt.
 - **Einzige Quelle:** `charakterbuch/CHARAKTERBUCH.md` mit dem `### Spielkarte (A5)`-Unterabschnitt. Daraus werden erzeugt: (1) Abschnitt „Spielkarte“ in Charakter-HTML und Charakterbuch-PDF, (2) A5-Karten-PDF (einzeln, A4-2er, Pakete je Mission/Band/alle 132), (3) Karten-Ansicht/Download in der HTML je Mission. Keine zweite Fassung der Werte/Texte in Karten-Vorlage, HTML oder PDF pflegen.
-- Abhak-Felder bleiben reine Karten-Vorlage (auf jeder Karte gleich, kein Figuren-Inhalt), sie stehen nicht im Profil.
+- Marker bleiben Karten-Vorlage (auf jeder Karte gleich); nur die figurenspezifische Marker-Liste steht als Feld in der .md und im Profil.
 - Änderung an Werten/Fähigkeiten/Spielsatz immer nur in der Charakter-.md; danach Charakter-HTML, Charakterbuch-PDF und Karten-PDF neu erzeugen, damit alle drei denselben Stand zeigen. Vor dem Bau Prüfung 132/132 wie oben; weicht ein erzeugtes PDF/HTML von der .md ab, gilt die .md und wird neu gebaut, nie umgekehrt korrigiert.
 
 ## Muster vor Rollout — AK-03 (Entscheidung Rinaldo 2026-12-29)
@@ -277,9 +277,46 @@ Mara ist der einfachste Fall (Mensch, Fusilier Lieutenant). Von den 132 Listenfi
 
 Erst wenn beide auf der Mara-Vorlage funktionieren (oder die Vorlage dafür erweitert ist), die übrigen 129 in Paketen je Band/Mission. Aino (TAG), Widget (Kreatur), Motorisierte und andere Sonderfälle sind ausdrücklich **später**, eigene Muster-Entscheidung. Alle Werte/Aktionen gegen lokale Army-Daten/Regeln prüfen, nicht raten. Nur Konzept, keine Umsetzung ohne Freigabe.
 
+## Gestaltung für Anfänger (Feedback E, 2026-12-29)
+Entscheidung nach Feedback E: Die Karte muss ohne Regelbuch und ohne Suchen funktionieren. Niemand sucht eine Zahl — jede Zahl steht da, wo die Entscheidung fällt, fertig ausgerechnet. Quelle bleibt je Figur der Abschnitt `### Spielkarte (A5)` in `charakterbuch/CHARAKTERBUCH.md`; Mara Voss ist das Muster, Osshae (Nr. 117) und Orbit (Nr. 78) sind die beiden weiteren Muster (AK-03).
+
+### Regeln
+- **(a) Jeder Aktionsknopf: Verb + große Zahl + ein kurzer Satz.** Auf jedem Knopf steht zuerst das Verb (deutsch groß, englischer Regelbegriff klein daneben), dann groß die entscheidende Zahl — Weite in cm/Zoll oder Zielzahl (≤ …) — und darunter ein einziger kurzer Satz, was passiert bzw. wann die Aktion gut ist. Niemand sucht eine Zahl im Profil, in einer Tabelle oder im Regelbuch; wer den Knopf liest, kann sofort würfeln oder laufen. Gilt für eigener Zug, lange Aktion und Reaktion (ARO) gleichermaßen. Datenfelder in der Charakter-.md: `- Knöpfe eigener Zug: Verb [Englisch] | große Zahl | ein kurzer Satz; …`, ebenso `- Knöpfe lange Aktion: …` und `- Knöpfe Reaktion (ARO): …` (oder `keine`, wenn die Figur keine lange Aktion hat).
+- **(b) Fertige Zielzahlen je Waffe, offen / in Deckung.** Statt Modifikator-Bändern zum Selberrechnen stehen je Waffe und Entfernungsband die fertigen Zielzahlen: offen ≤ … / Ziel in Deckung ≤ … (Ziel in Deckung = an Cover-Gelände, −3). Sie werden **aus den Army-Daten berechnet, nicht von Hand** eingetragen (BS bzw. WIP plus Reichweiten-Modifikator, Deckung −3); von Hand steht nur die erzeugte Zeile als Feld `- Zielzahlen: …` in der Charakter-.md, bei Army-Update neu erzeugen. Entdecken und Unterdrückungsfeuer bekommen dieselbe fertige Zeile. Tabelle Mara als Muster (BS 12, WIP 12):
+
+  | Waffe / Aktion | Entfernung | offen | in Deckung |
+  |---|---|---|---|
+  | Combi Rifle | bis 40 cm (16″) | ≤15 | ≤12 |
+  | Combi Rifle | bis 80 cm (32″) | ≤9 | ≤6 |
+  | Combi Rifle | bis 120 cm (48″) | ≤6 | ≤3 |
+  | Pistole | bis 20 cm (8″) | ≤15 | ≤12 |
+  | Pistole | bis 40 cm (16″) | ≤12 | ≤9 |
+  | Pistole | bis 60 cm (24″) | ≤6 | ≤3 |
+  | Unterdrückungsfeuer | bis 40 cm (16″) | ≤12 | ≤9 |
+  | Unterdrückungsfeuer | bis 60 cm (24″) | ≤9 | ≤6 |
+  | Entdecken | bis 20 cm (8″) | ≤15 | ≤12 |
+  | Entdecken | bis 80 cm (32″) | ≤12 | ≤9 |
+  | Entdecken | bis 120 cm (48″) | ≤9 | ≤6 |
+  | Entdecken | bis 240 cm (96″) | ≤6 | ≤3 |
+
+  (Ohne weitere Modifikatoren; Ziel in Deckung = an Cover-Gelände.)
+- **(c) Entfernungen immer cm und Zoll.** Jede Entfernung auf Knöpfen, Zielzahlen und im Spielbeispiel steht doppelt: `40 cm (16″)`. Kein Wert nur in cm, keiner nur in Zoll — Maßband am Tisch kann beides sein.
+- **(d) Werte groß/klein.** Die Werte, die im Spiel ständig gebraucht werden, stehen groß: **MOV, BS, PH, WIP, ARM**. Die selteneren stehen klein darunter: CC, BTS, VITA (bei Drohnen STR), S. Punkte/SWC klein im Kopf (Listenbau, nicht Spielzug). Reihenfolge und Icons wie bisher, nur die Schriftgröße trennt „brauche ich jede Runde“ von „brauche ich selten“.
+- **(e) Eigene Seite „Ich bin dran“, eigene Seite „Ich reagiere“ (ARO).** Dein Zug und die Reaktion bekommen je eine eigene Seite mit **deutlich anderem Rahmen** (Form/Rahmen trägt die Unterscheidung, Farbe hilft nur — auch schwarz-weiß erkennbar), damit niemand im Gegnerzug auf der Dein-Zug-Seite sucht. Die **Aktivierung** (Befehl → 1. Aktion → Feind reagiert (ARO) → 2. Aktion) bleibt als Kopfzeile auf **jeder** Figurenkarte; es gibt **keine gemeinsame Regelkarte** für alle Figuren — jede Figur trägt alles Eigene selbst.
+- **(f) Stärke/Schwäche/Preis/Merksatz nach unten bzw. ins Charakterbuch.** Diese vier Zeilen sind Figur, nicht Spielzug: Sie stehen unten auf Karte 3/3 (und vollständig im Charakterbuch-Profil), nicht mehr oben bei Identität und Werten, wo sie den Blick von Zahl und Knopf abziehen.
+- **(g) Marker statt Ankreuzfelder.** Kein Ankreuzen auf der Karte: Befehl-Marker auf die Karte legen statt abhaken, Zustands-Marker daneben (verletzt / bewusstlos / Prone / Unterdrückungsfeuer / Lieutenant verraten u. ä., je Figur als Feld `- Marker: …`). So bleibt jede Karte **wiederverwendbar**, auch laminiert und im nächsten Spiel.
+- **(h) Ein Spielbeispiel je Kartensatz.** Jeder Satz enthält ein komplettes Beispiel: ein ganzer Befehl mit 1. und 2. Aktion, der ARO dazwischen und konkreten Würfelergebnissen bis zum Rettungswurf (Feld `- Spielbeispiel: …`). Anfänger liest einmal, wie ein Befehl abläuft, statt ihn aus Regeln zusammenzusetzen. Vergleichswurf und Kritisch (genau Zielzahl) werden im Beispiel gezeigt, nicht nur erklärt.
+- **(i) Test-Gate vor den 132.** Bevor die übrigen Figuren gebaut werden: Eine Person **ohne Infinity-Kenntnisse** spielt mit **zwei Figuren** (Muster Mara/Osshae/Orbit) **ohne Hilfe** — kein Erklären, kein Regelbuch. Wo sie stockt, wird die Karte geändert, nicht die Person belehrt. **Rollout auf die 132 erst nach bestandenem Test** (AK-27); vorher kein Serienbau.
+
+### Kartenaufteilung (Feedback E, ersetzt 1/2–2/2)
+- **Karte 1/3 — Identität, Werte groß/klein, Waffen-Zielzahlen:** Ausweisbild, Name, Rolle, Fraktion, Spielsatz, QR; MOV/BS/PH/WIP/ARM groß, CC/BTS/VITA (STR)/S klein; je Waffe Bild, PS/B/Munition und die fertigen Zielzahlen offen/in Deckung (b).
+- **Karte 2/3 — „Ich bin dran“:** Aktivierung als Kopfzeile, Knöpfe eigener Zug und lange Aktion (Verb + große Zahl + Satz), empfohlene Kombinationen, Warnung.
+- **Karte 3/3 — „Ich reagiere“ (ARO):** deutlich anderer Rahmen, Knöpfe Reaktion (ARO), Marker (g), Spielbeispiel (h) und unten Stärke/Schwäche/Preis/Merksatz (f).
+- **3 Karten / 6 Seiten je Figur sind erlaubt** und der Standard; einfache Figuren dürfen weniger haben, aber „Ich bin dran“ und „Ich reagiere“ bleiben getrennte Seiten. Alte Angaben `1/2` und `2/2` in diesem Konzept sind überholt und oben entsprechend markiert/angeglichen.
+
 ## Aufgabenliste
 - AK-01 Umfang: erledigt — nur 132 Listenfiguren, Pakete je Mission (Rinaldo 2026-12-29)
-- AK-02 Echte Werte: Profilzeile MOV/CC/BS/PH/WIP/ARM/BTS/VITA/S + Punkte/SWC auf Karte 1, Waffen PS/B/Munition/Rettung/Reichweitenbänder auf Karte 2, jeder Wert erklärt, Mara-Probe als Muster
+- AK-02 Echte Werte: Profilzeile MOV/CC/BS/PH/WIP/ARM/BTS/VITA/S + Punkte/SWC auf Karte 1, Waffen PS/B/Munition/Rettung/Reichweitenbänder und fertige Zielzahlen auf Karte 1/3 (früher Karte 2, überholt), jeder Wert erklärt, Mara-Probe als Muster
 - AK-03 Musterkarten: Mara (erledigt, Pilot live) + **nur zwei Härtefälle: Osshae (Shasvastii, Noctifer) und Orbit (Drohne, 'Clipper' Dronbot)**, Sichtprüfung, Vorlage daran erweitern. Entscheidung Rinaldo 2026-12-29: nur Shasvastii und eine Drohne als Muster, Rest später — Aino (TAG), Widget (Kreatur), Motorisierte u. a. erst nach diesen beiden, kein Rollout auf die übrigen 129 vor AK-03
 - AK-04 Zusatzinfos je der 132 Figuren als `### Spielkarte (A5)` in `charakterbuch/CHARAKTERBUCH.md` anhängen (Spielsatz, Stärke/Schwäche/Preis, Werte, Spezialist, max. 3 Fähigkeiten, Waffe, Am Tisch, Merksatz) + Zähl-/Vollständigkeitsprüfung 132/132
 - AK-05 QR Sheet/Liste je Karte erzeugen und scan-prüfen
@@ -290,7 +327,7 @@ Erst wenn beide auf der Mara-Vorlage funktionieren (oder die Vorlage dafür erwe
 - AK-10 Aktivierungs-Felder (Aktionen, Lange Aktion, ARO, Befehl, Empfohlen, Warnung) je der 132 Figuren in die Charakter-.md, Prüfung 132/132
 - AK-11 Quadratisches Ausweisbild je der 132 Figuren erzeugen (aus Prompt-Profil/Referenzbild), in Abschnitt „Spielen“ der Charakterkarte und auf A5-Karte, Pfad in Charakter-.md, Prüfung 132/132
 - AK-12 Waffen je Figur aus Missionsliste in Charakter-.md (`- Waffen: …`), quadratisches Bild je Waffentyp einmal zentral erzeugen und wiederverwenden, auf Karte neben Name/Reichweite, Prüfung jede Listenwaffe hat ein Bild
-- AK-13 Mehrkarten-Satz je Figur: Standard 1/2 Identität/Aktivierung + 2/2 Waffen/Ausrüstung/ARO, einfache Figuren 1/1, komplexe 3/3; Name/Nummer/Ausweisbild/Farbkante auf jeder Karte, Pakete zählen Figuren und Karten getrennt, Prüfung Nummerierung lückenlos
+- AK-13 Mehrkarten-Satz je Figur: Standard seit Feedback E 1/3 Identität/Werte/Waffen-Zielzahlen + 2/3 „Ich bin dran“ + 3/3 „Ich reagiere“ (ARO) (alte 1/2–2/2-Angabe überholt), einfache Figuren weniger Karten möglich; Name/Nummer/Ausweisbild/Farbkante auf jeder Karte, Pakete zählen Figuren und Karten getrennt, Prüfung Nummerierung lückenlos
 
 - AK-14 Werte aus Army-Daten je der 132 Figuren in Charakter-.md (`- Profil:`, `- Kosten:`, `- Waffe …:`), Abgleich gegen Missionslisten, Werte-Stand/Version vermerken, Prüfung 132/132
 - AK-15 Farbzeile Reichweitenbänder + Rechenbeispiel Rettungswurf in Vorlage, schwarz-weiß-tauglich, Mara-Probe Sichtprüfung
@@ -298,6 +335,14 @@ Erst wenn beide auf der Mara-Vorlage funktionieren (oder die Vorlage dafür erwe
 - AK-16 Icon-Set je Eigenschaft (MOV/CC/BS/PH/WIP/ARM/BTS/VITA/S): einfarbig, eigene Farbe + eigene Form, erste Spalte der Profil-Tabelle (Icon | Abkürzung | Zahl | Erklärung), zentral als SVG für alle 132, HTML mit Alternativtext, PDF ca. 7 mm, Graustufen-Prüfung; Mara-Probe als Muster
 
 - AK-20 N5-Regelprüfung vor Rollout (2026-12-29): Klettern/Springen lang, Prone nur mit Bewegung, Cover nur Gelände, Loss of Lieutenant irregulär, kein Schießen + Schießen, Nahkampf/Ausweichen eigener Zug, ARO Nahkampf/Entdecken/Reset, Suppressive Fire ARO B 3 und Gegner −3 bis 60 cm, Vergleichswurf/Krit/Guts Roll, Reichweiten Entdecken und Suppressive Fire aus CHARAKTERBUCH.md als einziger Quelle; Profil/Punkte gegen aktuelle Army-Version prüfen (nicht geprüft).
+
+- AK-21 Knöpfe für Anfänger (Feedback E a): jeder Aktionsknopf Verb + große Zahl (Weite cm/Zoll oder Zielzahl) + ein kurzer Satz, niemand sucht eine Zahl; Felder `- Knöpfe eigener Zug:` / `- Knöpfe lange Aktion:` / `- Knöpfe Reaktion (ARO):` in der Charakter-.md, Mara/Osshae/Orbit als Muster, Renderer liest genau dieses Format
+- AK-22 Fertige Zielzahlen je Waffe offen/in Deckung (Feedback E b): aus Army-Daten berechnet, nicht von Hand; Feld `- Zielzahlen: …` je Figur inkl. Entdecken/Unterdrückungsfeuer, Tabelle Mara als Muster, bei Army-Update neu erzeugen und gegen Daten prüfen
+- AK-23 Entfernungen cm und Zoll + Werte groß/klein (Feedback E c/d): jede Entfernung doppelt `cm (″)`, MOV/BS/PH/WIP/ARM groß, CC/BTS/VITA (STR)/S klein, in HTML/PDF/Profil gleich, Graustufen-Prüfung
+- AK-24 Seiten „Ich bin dran“ / „Ich reagiere“ (Feedback E e): eigene Seite je Zugart mit deutlich anderem Rahmen, Aktivierung als Kopfzeile auf jeder Figurenkarte, keine gemeinsame Regelkarte; Kartenaufteilung 1/3 Identität/Werte/Waffen-Zielzahlen, 2/3 „Ich bin dran“, 3/3 „Ich reagiere“ (3 Karten/6 Seiten erlaubt), alte 1/2–2/2-Angaben überholt
+- AK-25 Stärke/Schwäche/Preis/Merksatz unten + Marker statt Ankreuzfelder (Feedback E f/g): Figurenzeilen unten auf Karte 3/3 bzw. im Charakterbuch, Befehl-/Zustands-Marker statt Abhaken, Feld `- Marker: …`, Karten wiederverwendbar
+- AK-26 Spielbeispiel je Kartensatz (Feedback E h): ein kompletter Befehl mit ARO und Würfelergebnissen bis zum Rettungswurf, Feld `- Spielbeispiel: …`, Mara/Osshae/Orbit als Muster
+- AK-27 Test-Gate vor Rollout auf 132 (Feedback E i): Person ohne Infinity-Kenntnisse spielt mit zwei Figuren ohne Hilfe; wo sie stockt, Karte ändern und erneut testen — Serienbau/Rollout auf die übrigen Figuren erst nach bestandenem Test
 
 ## Offene Fragen
 - AK-18 Optik ruhig/stylisch: helles Kartenlayout, gedeckte Akzent-/Icon-Palette, Pastell-Bänder, feine Linien statt Farblöcke, in Vorlage HTML/PDF/Profil gleich; Mara/Osshae/Orbit als Muster, Graustufen- und Handy-Prüfung
