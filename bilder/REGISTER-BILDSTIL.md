@@ -88,3 +88,29 @@ Gilt für Muse und Claude (`CLAUDE-BILDREFERENZEN.md` im Zweig
   oder Schrift. Buchseiten nie ins Git, nur Buch und Seite notieren.
 - Fehlt ein Buch: Rinaldo fragen. Nichts erfinden.
 - Prompt weiterhin kurz, drei Varianten.
+
+## 2026-12-29 — Vier Charakterblätter neu (nicht freigegeben)
+
+Nur Blätter, Stimmungs-/Freizeitbilder erst nach Rinaldos Freigabe mit
+dem neuen Blatt als Vorlage. Nichts auf `main`. Je Figur: beste Version
+von heute nur für die Person, Buchabbildung nur für Fraktion, Rüstung
+und Kleidung, nichts nachgemalt. Prompt je Figur kurz nach dem Muster:
+Stilzeile mit Fraktionsfarben, „lebendig und gezeichnet wie figur-02
+und figur-19", ganze Figur mit Ansichten vorne/Seite/hinten, Gesicht
+und Detail, heller Hintergrund, kein Text, keine Logos.
+
+- **37 Zhou Wei** (Mann): Person `bilder/korrektur-37-warm/zhou-wei-referenz-warm.webp`;
+  Buch: Operation Red Veil, S. 5 (Yu Jing). Ergebnis lokal:
+  `media-generation-...-59a4c005-765b-46bf-8351-2d120e7bd2c4.webp`
+- **32 Sofia Andrade** (Frau, 60): Person `figur-32-1.webp`;
+  Buch: Operation Icestorm, S. 4 (PanOceania). Ergebnis lokal:
+  `media-generation-...-de0e4c71-bd8b-4d64-83d5-a7bcc2a4d6df.webp`
+- **55 Vivian Cross** (Frau, 50): Person `bilder/korrektur-55-warm/vivian-cross-profil-warm.webp`;
+  Buch: HSN3 Regeln DE, S. 114 (PanO ORC). Ergebnis lokal:
+  `media-generation-...-b0186564-2b48-46aa-a377-c79d35228b8a.webp`
+- **8 Ithil** (erwachsen, kurze helle Haare, Kapuze): Person
+  `bilder/korrektur-08-warm/ithil-08-1-referenz-warm.webp`;
+  Buch: Infinity RPG Corebook, S. 316 (Shasvastii). Ergebnis lokal:
+  `media-generation-...-8c104134-5bff-4521-a2a0-354ef249ef31.webp`
+
+Status: Rinaldo gezeigt, Freigabe offen.
