@@ -86,6 +86,10 @@ Nahkampfwaffen zählen nicht dazu. Kopfblock wie in R4 (Symbol, Sechseck BS 12).
 
 Auf jeder Karte stehen nur die Werte dieser Waffe. Im Menü gibt es je Waffe einen Eintrag.
 
+### R6. Profikarten ganz vorne
+Aufbau v3: **zuerst die 3 Profikarten**, danach Menü, danach die Detailseiten.
+Die Profikarten bekommen dieselben Änderungen (R1–R5: Inch, kurz/lang, englische Begriffe, Symbole).
+
 ## Vorschläge von Claude (noch nicht bestätigt)
 
 ### C1. Zwei Sorten „kurz“ unterscheiden
