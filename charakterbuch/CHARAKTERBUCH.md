@@ -249,7 +249,13 @@ Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhäng
 - Warnung: Fällt Mara, „Loss of Lieutenant“ — alle irregulär, kein gemeinsamer Befehlspool, neuer Lieutenant am Zugende. Mara schützen.
 - Würfel: Vergleichswurf [Face to Face Roll] — beide würfeln, gelungene Würfe vergleichen, höherer Erfolg gewinnt; Kritischer Treffer [Critical] — genau die Zielzahl, schlägt normale Erfolge; Guts Roll — nach überlebtem Angriff WIP-Wurf, sonst weicht sie in Cover/Prone zurück.
 - Merksatz: Kein Tod ohne Namen.
-- Karten: Karte 1/2 Identität, Werte und Aktivierung; Karte 2/2 Waffen, Ausrüstung, ARO und Zustand. Download spielkarte-mara-voss.html und pdf/Mara-Voss-Spielkarten-A5.pdf
+- Knöpfe eigener Zug: Bewegen [Move] | 10 cm (4″) | Lauf bis 10 cm (4″), zweimal Bewegen 10 + 10 cm (4″ + 4″), liegend halbiert.; Schießen [BS Attack] | bis 40 cm (16″): ≤15 | 3 Würfel Combi Rifle, am besten an Cover-Gelände, nur einmal pro Befehl.; Entdecken [Discover] | bis 20 cm (8″): ≤15 | Decke einen getarnten Marker auf.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff und rücke weg.; Nahkampf [CC Attack] | ≤13 | Nur wenn sich die Bases berühren.; Nichts tun [Idle] | — | Warten, Stellung halten.
+- Knöpfe lange Aktion: Springen [Jump] | 15 cm (6″) | Über Lücken und Hindernisse, ganzer Befehl, kein Wurf.; Klettern [Climb] | 15 cm (6″) | Senkrechte Flächen hinauf, ganzer Befehl, kein Wurf.; Unterdrückungsfeuer [Suppressive Fire] | bis 40 cm (16″): ≤12 | Bereich sperren, in der ARO 3 Würfel, Gegner bis 60 cm (24″) −3.
+- Knöpfe Reaktion (ARO): Zurückschießen [BS Attack] | bis 40 cm (16″): ≤15, 1 Würfel | An Cover-Gelände; im Unterdrückungsfeuer 3 Würfel.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff (Sonderfälle −3).; Nahkampf [CC Attack] | ≤13 | Nur bei Basenkontakt.; Entdecken [Discover] | bis 20 cm (8″): ≤15 | Getarnten Marker aufdecken.; Reset [Reset] | ≤12 | Gegen Hacker-Angriffe.; Nichts tun [Idle] | — | Reagieren würde verraten oder schlechter stellen.
+- Zielzahlen: Combi Rifle bis 40 cm (16″) offen ≤15 / in Deckung ≤12; bis 80 cm (32″) ≤9/≤6; bis 120 cm (48″) ≤6/≤3 · Pistole bis 20 cm (8″) ≤15/≤12; bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤6/≤3 · Unterdrückungsfeuer bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤9/≤6 · Entdecken bis 20 cm (8″) ≤15/≤12; bis 80 cm (32″) ≤12/≤9; bis 120 cm (48″) ≤9/≤6; bis 240 cm (96″) ≤6/≤3 (ohne weitere Modifikatoren, Ziel in Deckung = an Cover-Gelände)
+- Marker: Befehl-Marker auf die Karte legen statt ankreuzen; Zustands-Marker: verletzt / bewusstlos / Prone / Unterdrückungsfeuer / Lieutenant verraten. Karte bleibt wiederverwendbar.
+- Spielbeispiel: Ein Befehl mit Mara: 1. Aktion Bewegen 10 cm (4″) an eine Mauer (Cover). Feind reagiert (ARO Schießen ≤9) und würfelt 14 — daneben. 2. Aktion Schießen Combi Rifle auf 30 cm (12″), Ziel offen: Zielzahl ≤15, Mara würfelt 4, 11, 17 — zwei Treffer. Ziel rettet gegen PS 7 + ARM 1: ≤8, würfelt 9 und 3 — eine Wunde kommt durch. (Vergleichswurf: Erfolge vergleichen, Kritisch = genau Zielzahl.)
+- Karten: Karte 1/3 Identität, Werte groß/klein, Waffen-Zielzahlen; Karte 2/3 'Ich bin dran'; Karte 3/3 'Ich reagiere' (ARO), Marker, Spielbeispiel, Stärke/Schwäche/Preis/Merksatz unten. Download spielkarte-mara-voss.html und pdf/Mara-Voss-Spielkarten-A5.pdf
 - Werte-Stand: Army-Daten, Fusilier Lieutenant 10 Punkte / 0 SWC, Stand 2026-12-29.
 
 ## 2. Denis Adeyemi
@@ -3984,6 +3990,39 @@ Orbit ist ein sechs Jahre alter 'Clipper'-Dronbot, eine schwere, auf breiten Rä
 
 *Freizeitbild: Orbit ('Clipper' Dronbots)*
 
+### Spielkarte (A5)
+
+- Ausweisbild: ../bilder/spielkarten/orbit-ausweis.webp
+- Spielsatz: Schwere Plattform in Stellung bringen, weit schießen, Crew decken.
+- Stärke: Missile Launcher auf große Entfernung / Schwäche: ARM 0 und groß (S 3), leicht zu treffen / Preis: Alte Maschine, teure Ersatzteile
+- Einheit: 'Clipper' Dronbot FTO, REM (Remote/Drohne)
+- Kosten: 19 Punkte, 1,5 SWC
+- Profil: MOV 15-10, CC 13, BS 12, PH 10, WIP 13, ARM 0, BTS 3, STR 1, S 3
+- Werte-Erklärung: Fast immer W20 ≤ Wert, Modifikatoren dazu (Cover durch teilweise verdeckendes Gelände: Schütze −3, Rettung +3; Reichweite z. B. +3). MOV Bewegung, CC Nahkampf, BS Schießen, PH Ausweichen, WIP Entdecken und Spezialisten, ARM Rüstung (0 = kein Bonus auf die Rettung, Deckung ist Pflicht), BTS Schutz gegen Spezialmunition/Hacken, STR Struktur statt Wunden (1 = ein Treffer, dann abgeschaltet — reparierbar), S Größe/Silhouette (3 = groß, braucht großes Cover-Gelände).
+- Spezialist: nein — kein „Ziel öffnen“; dafür Feuerunterstützung für Denis und Lina.
+- Fähigkeit 1: Remote Presence — Maschine statt Mensch; wird nicht geheilt, sondern repariert (Ingenieur), bewusstlos heißt abgeschaltet, nicht tot.
+- Fähigkeit 2: Crew und Hacker — Operatorin Sofia, Mechaniker Dario und Fernmelderin Aiko führen und warten Orbit; Hacker können Drohnen unterstützen (z. B. Assisted Fire).
+- Waffe Missile Launcher: Bild ../bilder/spielkarten/waffe-missile-launcher.webp, PS 6, B 1, Munition AP+Exp, Rettung ARM/2 ×3, Reichweite 20 cm −3, 40/60 cm 0, 80/100 cm +3, 120/240 cm −3; Anti-materiel: kann auch Ziele/Objekte zerstören. Gut weit weg vom Ziel, nah ist er schlecht.
+- Waffe PARA CC Weapon: Bild ../bilder/spielkarten/waffe-nahkampf.webp, PS —, B 1, Munition PARA, Rettung PH−6, sonst bewegungsunfähig (IMM-A), nur im Kontakt. Nicht tödlich: Feind wird festgehalten, nicht getötet.
+- Entdecken: WIP 13, Reichweite bis 20 cm +3, über 20 bis 80 cm 0, über 80 bis 120 cm −3, über 120 bis 240 cm −6.
+- Aktionen eigener Zug (kurz): Bewegen [Move] (schnell in Stellung, großes Cover-Gelände suchen, S 3); Schießen [BS Attack] (Missile Launcher, nur einmal pro Befehl — kein Schießen + Schießen, am besten weit weg vom Ziel); Entdecken [Discover] (WIP 13, Sensoren); Nahkampf [CC Attack] (CC 13, PARA-Waffe, nur Kontakt); Ausweichen [Dodge] (PH 10); Nichts tun [Idle] (Stellung halten, ARO bereithalten)
+- Lange Aktion: keine (als Drohne kein Klettern/Springen; Missile Launcher hat kein Unterdrückungsfeuer)
+- Befehl: regulär
+- Empfohlen: Bewegen + Schießen; Entdecken + Schießen; Bewegen + Bewegen (Stellung)
+- Reaktion (ARO): Zurückschießen [BS Attack] (Missile Launcher B 1: ein Würfel, aber PS 6 tut weh); Nahkampf [CC Attack] (CC 13, PARA, Kontakt); Ausweichen [Dodge] (PH 10, wenn offen oder Feind zu nah); Entdecken [Discover] (WIP 13, Sensoren); Reset [Reset] (WIP 13, gegen Hacking-/Comms-Angriffe — für Drohne wichtig); Nichts tun [Idle]
+- Am Tisch: Stellung beziehen, Fernkampf sperren, Crew decken, rechtzeitig wegrollen.
+- Warnung: ARM 0, S 3, STR 1 — ein guter Treffer schaltet Orbit ab. Niemals offen stehen lassen.
+- Würfel: Vergleichswurf [Face to Face Roll] — beide würfeln, gelungene Würfe vergleichen, höherer Erfolg gewinnt; Kritischer Treffer [Critical] — genau die Zielzahl, schlägt normale Erfolge; Guts Roll — nach überlebtem Angriff WIP-Wurf, sonst weicht er in Cover zurück.
+- Merksatz: Ein alter Wachhund aus Stahl.
+- Knöpfe eigener Zug: Bewegen [Move] | 15 cm (6″) | Schnell in Stellung rollen bis 15 cm (6″), zweimal Bewegen 15 + 10 cm (6″ + 4″), großes Cover-Gelände suchen.; Schießen [BS Attack] | bis 100 cm (40″): ≤15 | 1 Würfel Missile Launcher, am besten weit weg vom Ziel, nur einmal pro Befehl — nah nur ≤9.; Entdecken [Discover] | bis 20 cm (8″): ≤16 | Sensoren: decke einen getarnten Marker auf.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff und rolle weg.; Nahkampf [CC Attack] | ≤13 | PARA-Waffe, nur wenn sich die Bases berühren: Feind rettet PH−6 oder ist bewegungsunfähig (IMM-A).; Nichts tun [Idle] | — | Stellung halten, ARO bereithalten: Feind muss in dein Feuer.
+- Knöpfe lange Aktion: keine | — | Kein Klettern/Springen als Drohne, Missile Launcher hat kein Unterdrückungsfeuer — immer zwei kurze Aktionen wählen.
+- Knöpfe Reaktion (ARO): Zurückschießen [BS Attack] | bis 100 cm (40″): ≤15, 1 Würfel | Missile Launcher: ein Würfel, aber PS 6 tut weh.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff, wenn offen oder Feind zu nah (Sonderfälle −3).; Nahkampf [CC Attack] | ≤13 | PARA-Waffe, nur bei Basenkontakt.; Entdecken [Discover] | bis 20 cm (8″): ≤16 | Sensoren: getarnten Marker aufdecken.; Reset [Reset] | ≤13 | Gegen Hacker-Angriffe — für eine Drohne wichtig.; Nichts tun [Idle] | — | Reagieren würde die Stellung verraten oder schlechter stellen.
+- Zielzahlen: Missile Launcher bis 20 cm (8″) offen ≤9 / in Deckung ≤6; bis 60 cm (24″) ≤12/≤9; bis 100 cm (40″) ≤15/≤12; bis 240 cm (96″) ≤9/≤6 · Entdecken bis 20 cm (8″) ≤16/≤13; bis 80 cm (32″) ≤13/≤10; bis 120 cm (48″) ≤10/≤7; bis 240 cm (96″) ≤7/≤4 (ohne weitere Modifikatoren, Ziel in Deckung = an Cover-Gelände)
+- Marker: Befehl-Marker auf die Karte legen statt ankreuzen; Zustands-Marker: beschädigt / abgeschaltet / zerstört / repariert. Karte bleibt wiederverwendbar.
+- Spielbeispiel: Ein Befehl mit Orbit: 1. Aktion Bewegen 15 cm (6″) an eine große Mauer (Cover). Feind reagiert (ARO Schießen ≤9) und würfelt 14 — daneben. 2. Aktion Schießen Missile Launcher auf 90 cm (36″), Ziel offen: Zielzahl ≤15, Orbit würfelt 8 — ein Treffer. Ziel rettet gegen PS 6 + ARM 1 (AP halbiert ARM 2 auf 1): ≤7, dreimal (Exp), würfelt 10, 5 und 13 — zwei Wunden kommen durch. (Vergleichswurf: Erfolge vergleichen, Kritisch = genau Zielzahl.)
+- Karten: Karte 1/3 Identität, Werte groß/klein, Waffen-Zielzahlen; Karte 2/3 'Ich bin dran'; Karte 3/3 'Ich reagiere' (ARO), Marker, Spielbeispiel, Stärke/Schwäche/Preis/Merksatz unten.
+- Werte-Stand: Army-Daten, 'Clipper' Dronbot FTO Missile Launcher 19 Punkte / 1,5 SWC, Stand 2026-12-29.
+
 ## 79. Sshaelith
 
 **Shasvastii · 'The Shrouded' Shasvastii Pioneer Corps, Listen-Verstärkung**
@@ -5465,6 +5504,41 @@ Osshae ist ein erwachsener Shasvastii der Noctifers, schlank und sehnig, mit dun
 ![Freizeitbild Osshae](../bilder/freizeit/sheet-117-freizeit.webp)
 
 *Freizeitbild: Osshae*
+
+### Spielkarte (A5)
+
+- Ausweisbild: ../bilder/spielkarten/osshae-ausweis.webp
+- Spielsatz: Unsichtbar warten, einmal sicher schießen, wieder verschwinden.
+- Stärke: Tarnung + ein verheerender Schuss / Schwäche: Nur 1 Würfel mit Missile Launcher / Preis: Licht schmerzt, Schlaf fehlt
+- Einheit: Noctifer, Shasvastii Tactical Dominance Special Wing, LI
+- Kosten: 30 Punkte, 1,5 SWC
+- Profil: MOV 10-10, CC 15, BS 12, PH 10, WIP 13, ARM 1, BTS 3, VITA 1, S 2
+- Werte-Erklärung: Fast immer W20 ≤ Wert, Modifikatoren dazu (Cover durch teilweise verdeckendes Gelände: Schütze −3, Rettung +3; Reichweite z. B. +3). Prone (Liegen) ist keine eigene Aktion: nur zusammen mit einer Bewegung, Bewegungsweite halbiert. MOV Bewegung, CC Nahkampf, BS Schießen, PH Ausweichen/Klettern/Springen, WIP Entdecken und Spezialisten, ARM Rüstung, BTS Schutz gegen Spezialmunition/Hacken, VITA Wunden (1 = eine Wunde, dann bewusstlos, Dogged darf noch handeln), S Größe/Silhouette für Sicht und Deckung.
+- Spezialist: nein — er nimmt wichtige Ziele heraus und meldet Bewegungen, Ziele öffnen andere.
+- Fähigkeit 1: Camouflage + Hidden Deployment + Mimetism — startet versteckt oder als Marker auf dem Tisch; der Feind muss ihn erst entdecken (WIP), Schüsse auf ihn sind erschwert.
+- Fähigkeit 2: X Visor + Stealth — X Visor hilft bei Schüssen auf Entfernung, Stealth: Feinde reagieren schlechter auf seine Bewegung.
+- Fähigkeit 3: Dogged + Courage — fällt er, darf er noch handeln statt sofort auszufallen; bleibt auch unter Feuer stehen.
+- Waffe Missile Launcher: Bild ../bilder/spielkarten/waffe-missile-launcher.webp, PS 6, B 1, Munition AP+Exp, Rettung ARM/2 ×3, Reichweite 20 cm −3, 40/60 cm 0, 80/100 cm +3, 120/240 cm −3; Anti-materiel: kann auch Ziele/Objekte zerstören. Gut weit weg, der eine sichere Schuss.
+- Waffe Assault Pistol: Bild ../bilder/spielkarten/waffe-assault-pistol.webp, PS 7, B 4, Munition N, Rettung ARM, Reichweite 20 cm +3, 40 cm 0, 60 cm −6, darüber geht nicht. Gut, wenn der Feind dicht dran ist.
+- Waffe Nahkampfwaffe: Bild ../bilder/spielkarten/waffe-nahkampf.webp, PS 8, B 1, Munition N, Rettung ARM, nur im Kontakt (CC 15, stark, verrät aber die Tarnung).
+- Entdecken: WIP 13, Reichweite bis 20 cm +3, über 20 bis 80 cm 0, über 80 bis 120 cm −3, über 120 bis 240 cm −6.
+- Aktionen eigener Zug (kurz): Bewegen [Move] (getarnt als Marker; Prone nur mit dieser Bewegung, halbe Weite); Schießen [BS Attack] (Missile Launcher oder Assault Pistol, nur einmal pro Befehl — kein Schießen + Schießen, Schuss aus Tarnung verrät ihn); Entdecken [Discover] (WIP 13); Nahkampf [CC Attack] (CC 15, nur Kontakt); Ausweichen [Dodge] (PH 10); Nichts tun [Idle] (oft die beste Aktion: Marker bleibt, Feind weiß nichts)
+- Lange Aktion: Klettern [Climb] (PH 10, ganzer Befehl); Springen [Jump] (PH 10, ganzer Befehl)
+- Befehl: regulär
+- Empfohlen: Bewegen (getarnt) + Schießen aus Tarnung; Warten/Nichts tun; Entdecken + Schießen
+- Reaktion (ARO): Nichts tun [Idle] (als Marker oft richtig: Tarnung bleibt, Feind erfährt nichts); Zurückschießen [BS Attack] (verrät die Position, nur wenn der Schuss sich lohnt); Nahkampf [CC Attack] (CC 15, Kontakt); Ausweichen [Dodge] (PH 10, wenn entdeckt und offen); Entdecken [Discover] (WIP 13); Reset [Reset] (WIP 13, gegen Hacking-/Comms-Angriffe)
+- Am Tisch: Versteckt warten, wichtiges Ziel mit einem Schuss nehmen, verschwinden.
+- Warnung: Erster Schuss verrät Osshae. Missile Launcher hat nur B 1 — ein Fehlschuss, und er steht offen.
+- Würfel: Vergleichswurf [Face to Face Roll] — beide würfeln, gelungene Würfe vergleichen, höherer Erfolg gewinnt; Kritischer Treffer [Critical] — genau die Zielzahl, schlägt normale Erfolge; Guts Roll — nach überlebtem Angriff WIP-Wurf, sonst weicht er in Cover/Prone zurück.
+- Merksatz: Geduld ist auch eine Waffe.
+- Knöpfe eigener Zug: Bewegen [Move] | 10 cm (4″) | Getarnt als Marker laufen bis 10 cm (4″), zweimal Bewegen 10 + 10 cm (4″ + 4″), liegend halbiert.; Schießen [BS Attack] | bis 100 cm (40″): ≤15 | 1 Würfel Missile Launcher, am besten weit weg, nur einmal pro Befehl — der Schuss verrät die Tarnung.; Schießen Assault Pistol [BS Attack] | bis 20 cm (8″): ≤15 | 4 Würfel, wenn der Feind dicht dran ist, nur einmal pro Befehl.; Entdecken [Discover] | bis 20 cm (8″): ≤16 | Decke einen getarnten Marker auf.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff und rücke weg.; Nahkampf [CC Attack] | ≤15 | Stark, nur wenn sich die Bases berühren — verrät die Tarnung.; Nichts tun [Idle] | — | Oft die beste Aktion: Marker bleibt, Feind weiß nichts.
+- Knöpfe lange Aktion: Springen [Jump] | 15 cm (6″) | Über Lücken und Hindernisse, ganzer Befehl, kein Wurf.; Klettern [Climb] | 15 cm (6″) | Senkrechte Flächen hinauf, ganzer Befehl, kein Wurf.
+- Knöpfe Reaktion (ARO): Nichts tun [Idle] | — | Empfohlen als Marker: Tarnung bleibt, Feind erfährt nichts.; Zurückschießen [BS Attack] | bis 100 cm (40″): ≤15, 1 Würfel | Missile Launcher — verrät die Position, nur wenn der Schuss sich lohnt.; Zurückschießen Assault Pistol [BS Attack] | bis 20 cm (8″): ≤15, 1 Würfel | Wenn der Feind dicht dran ist.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff, wenn entdeckt und offen (Sonderfälle −3).; Nahkampf [CC Attack] | ≤15 | Nur bei Basenkontakt.; Entdecken [Discover] | bis 20 cm (8″): ≤16 | Getarnten Marker aufdecken.; Reset [Reset] | ≤13 | Gegen Hacker-Angriffe.
+- Zielzahlen: Missile Launcher bis 20 cm (8″) offen ≤9 / in Deckung ≤6; bis 60 cm (24″) ≤12/≤9; bis 100 cm (40″) ≤15/≤12; bis 240 cm (96″) ≤9/≤6 · Assault Pistol bis 20 cm (8″) ≤15/≤12; bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤6/≤3 · Entdecken bis 20 cm (8″) ≤16/≤13; bis 80 cm (32″) ≤13/≤10; bis 120 cm (48″) ≤10/≤7; bis 240 cm (96″) ≤7/≤4 (ohne weitere Modifikatoren, Ziel in Deckung = an Cover-Gelände)
+- Marker: Befehl-Marker auf die Karte legen statt ankreuzen; Zustands-Marker: getarnt/Marker / enttarnt / verletzt / bewusstlos / Prone. Karte bleibt wiederverwendbar.
+- Spielbeispiel: Ein Befehl mit Osshae: 1. Aktion Bewegen (getarnt) 10 cm (4″) an eine Mauer (Cover). Feind reagiert (ARO Entdecken ≤12) und würfelt 17 — der Marker bleibt getarnt. 2. Aktion Schießen Missile Launcher aus Tarnung auf 80 cm (32″), Ziel offen: Zielzahl ≤15, Osshae würfelt 11 — ein Treffer. Feind reagiert (ARO Schießen, durch Überraschung und Cover erschwert: ≤6) und würfelt 14 — daneben. Ziel rettet gegen PS 6 + ARM 1 (AP halbiert ARM 2 auf 1): ≤7, dreimal (Exp), würfelt 9, 12 und 4 — zwei Wunden kommen durch. (Vergleichswurf: Erfolge vergleichen, Kritisch = genau Zielzahl.)
+- Karten: Karte 1/3 Identität, Werte groß/klein, Waffen-Zielzahlen; Karte 2/3 'Ich bin dran'; Karte 3/3 'Ich reagiere' (ARO), Marker, Spielbeispiel, Stärke/Schwäche/Preis/Merksatz unten.
+- Werte-Stand: Army-Daten, Noctifer Missile Launcher 30 Punkte / 1,5 SWC, Stand 2026-12-29.
 
 ## 118. Vornith
 
