@@ -226,27 +226,28 @@ Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhäng
 ### Spielkarte (A5)
 
 - Ausweisbild: ../bilder/spielkarten/mara-voss-ausweis.webp
-- Spielsatz: Bleib in Deckung, schieß nur mit Vorteil, schütz Denis — du bist der Anker, nicht die Kundschafterin.
+- Spielsatz: Bleib an Gelände, das dich teilweise verdeckt (Cover), schieß nur mit Vorteil, schütz Denis — du bist der Anker, nicht die Kundschafterin.
 - Stärke: Führt und hält stand / Schwäche: Kann niemanden zurücklassen / Preis: Familie oder Befehl
 - Einheit: Fusilier (Lieutenant), Line Troops, LI
 - Kosten: 10 Punkte, 0 SWC
 - Profil: MOV 10-10, CC 13, BS 12, PH 10, WIP 12, ARM 1, BTS 0, VITA 1, S 2
-- Werte-Erklärung: Fast immer W20 ≤ Wert, Modifikatoren dazu (Deckung −3, Reichweite +3). MOV Bewegung, CC Nahkampf, BS Schießen, PH Ausweichen/Klettern/Springen, WIP Entdecken und Spezialisten, ARM Rüstung, BTS Schutz gegen Spezialmunition/Hacken, VITA Wunden (1 = eine Wunde, dann bewusstlos), S Größe/Silhouette für Sicht und Deckung.
+- Werte-Erklärung: Fast immer W20 ≤ Wert, Modifikatoren dazu (Cover durch teilweise verdeckendes Gelände: Schütze −3, Rettung +3; Reichweite z. B. +3). Prone (Liegen) ist keine eigene Aktion: nur zusammen mit einer Bewegung, Bewegungsweite halbiert. MOV Bewegung, CC Nahkampf, BS Schießen, PH Ausweichen/Klettern/Springen, WIP Entdecken und Spezialisten, ARM Rüstung, BTS Schutz gegen Spezialmunition/Hacken, VITA Wunden (1 = eine Wunde, dann bewusstlos), S Größe/Silhouette für Sicht und Deckung.
 - Spezialist: nein — Ziele öffnen andere (Denis hackt); Mara deckt sie dabei.
-- Fähigkeit 1: Lieutenant — eigener Lieutenant-Befehl nur für sie, zusätzlich zum Pool; nutzt sie ihn, weiß der Gegner, wer Lieutenant ist. Fällt sie, „Loss of Lieutenant“: eine Runde fast nur Reaktionen.
+- Fähigkeit 1: Lieutenant — eigener Lieutenant-Befehl nur für sie, zusätzlich zum Pool; nutzt sie ihn, weiß der Gegner, wer Lieutenant ist. Fällt sie, „Loss of Lieutenant“: Alle Trupps werden irregulär — jeder nutzt nur seinen eigenen Befehl, kein gemeinsamer Pool; am Zugende wird ein neuer Lieutenant bestimmt.
 - Fähigkeit 2: Befehl regulär — sie gibt einen regulären Befehl in den Pool und bestimmt mit ihrem WIP-Wurf zu Spielbeginn mit, wer aufstellt und anfängt.
-- Waffe Combi Rifle: Bild ../bilder/spielkarten/waffe-combi-rifle.webp, PS 7, B 3, Munition N, Rettung ARM, Reichweite 20/40 cm +3, 60/80 cm −3, 100/120 cm −6, darüber geht nicht; Merkmal Feuerunterstützung. Gut aus Deckung auf mittlere Entfernung.
+- Waffe Combi Rifle: Bild ../bilder/spielkarten/waffe-combi-rifle.webp, PS 7, B 3, Munition N, Rettung ARM, Reichweite 20/40 cm +3, 60/80 cm −3, 100/120 cm −6, darüber geht nicht; Merkmal Unterdrückungsfeuer (Suppressive Fire). Gut an Cover-Gelände auf mittlere Entfernung.
 - Waffe Pistole: Bild ../bilder/spielkarten/waffe-pistole.webp, PS 9, B 2, Munition N, Rettung ARM, Reichweite 20 cm +3, 40 cm 0, 60 cm −6, darüber geht nicht. Gut nah, wenn das Gewehr zu lang ist.
 - Waffe Nahkampfwaffe: Bild ../bilder/spielkarten/waffe-nahkampf.webp, PS 8, B 1, Munition N, Rettung ARM, nur im Kontakt. Letzte Wahl, nicht ihr Plan.
-- Entdecken: WIP 12, Reichweite 20 cm +3, 40–100 cm 0, 120 cm −3, 240 cm −6.
-- Feuerunterstützung (lange Aktion): B 3, Reichweite 20–60 cm 0, 80 cm −3, darüber geht nicht; Bereich sperren, Feinde müssen durch ihr Feuer.
-- Aktionen eigener Zug: Bewegen (in Deckung oder Schussposition); Schießen (Combi Rifle, aus Deckung); Entdecken (getarnten Feind aufspüren, WIP 12); Klettern/Springen (Dach, Mauer, Abkürzung, PH 10); In Deckung gehen (niederwerfen, wenn ein Feind sie sieht)
-- Lange Aktion: Feuerunterstützung — Bereich sperren statt zwei kurzer Aktionen.
+- Entdecken: WIP 12, Reichweite bis 20 cm +3, über 20 bis 80 cm 0, über 80 bis 120 cm −3, über 120 bis 240 cm −6.
+- Unterdrückungsfeuer (Suppressive Fire, lange Aktion): Reichweite bis 40 cm 0, über 40 bis 60 cm −3, darüber geht nicht. In der ARO schießt Mara dann mit B 3 statt B 1, Gegner bis 60 cm haben −3.
+- Aktionen eigener Zug (kurz): Bewegen [Move] (an Cover-Gelände oder Schussposition; Prone nur mit dieser Bewegung, halbe Weite); Schießen [BS Attack] (Combi Rifle, nur einmal pro Befehl — kein Schießen + Schießen); Entdecken [Discover] (WIP 12); Nahkampf [CC Attack] (CC 13, nur Kontakt); Ausweichen [Dodge] (PH 10); Nichts tun [Idle]
+- Lange Aktion: Klettern [Climb] (PH 10, ganzer Befehl); Springen [Jump] (PH 10, ganzer Befehl); Unterdrückungsfeuer [Suppressive Fire] (ganzer Befehl, ARO B 3, Gegner bis 60 cm −3)
 - Befehl: regulär + Lieutenant-Befehl extra (verrät sie als Lieutenant)
 - Empfohlen: Bewegen + Schießen; Bewegen + Bewegen (Position); Entdecken + Schießen
-- Reaktion (ARO): Zurückschießen (in Deckung, Entfernung passt); Ausweichen (offen stehend oder Feind besser); Nichts tun (Reagieren würde sie verraten oder schlechter stellen)
+- Reaktion (ARO): Zurückschießen [BS Attack] (an Cover-Gelände, Entfernung passt; im Unterdrückungsfeuer B 3); Nahkampf [CC Attack] (CC 13, Kontakt); Ausweichen [Dodge] (PH 10); Entdecken [Discover] (WIP 12); Reset [Reset] (WIP 12, gegen Hacking-/Comms-Angriffe); Nichts tun [Idle]
 - Am Tisch: Stellung halten, Spezialisten beim Ziel decken, Zivilisten den Rückweg freihalten.
-- Warnung: Fällt Mara, „Loss of Lieutenant“ — Team eine Runde fast nur Reaktionen. Mara schützen.
+- Warnung: Fällt Mara, „Loss of Lieutenant“ — alle irregulär, kein gemeinsamer Befehlspool, neuer Lieutenant am Zugende. Mara schützen.
+- Würfel: Vergleichswurf [Face to Face Roll] — beide würfeln, gelungene Würfe vergleichen, höherer Erfolg gewinnt; Kritischer Treffer [Critical] — genau die Zielzahl, schlägt normale Erfolge; Guts Roll — nach überlebtem Angriff WIP-Wurf, sonst weicht sie in Cover/Prone zurück.
 - Merksatz: Kein Tod ohne Namen.
 - Karten: Karte 1/2 Identität, Werte und Aktivierung; Karte 2/2 Waffen, Ausrüstung, ARO und Zustand. Download spielkarte-mara-voss.html und pdf/Mara-Voss-Spielkarten-A5.pdf
 - Werte-Stand: Army-Daten, Fusilier Lieutenant 10 Punkte / 0 SWC, Stand 2026-12-29.
