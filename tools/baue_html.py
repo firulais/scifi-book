@@ -310,9 +310,6 @@ def ziele_html(band, nr, text):
     notiz_html = "".join(md_html(n) for n in notizen)
     return (f'<div class="mz" data-band="{band}" data-mission="{nr}">'
             '<p class="mz-kampagne"></p>'
-            '<p>Hake erreichte Ziele ab, je Seite getrennt. Punkte zählen sofort; '
-            'erst „Mission abgeschlossen“ trägt das Ergebnis in Kampagne und Zustandsblatt ein. '
-            'Solo bleibt die Gegenseite leer: nicht gespielt. Nur in diesem Browser gespeichert.</p>'
             + seiten_html + notiz_html
             + '<button type="button" class="mz-band-reset">Alle Ziele Band zurücksetzen</button></div>')
 
@@ -325,7 +322,7 @@ def mission_html(band, nr, text):
     rest = text[:m.start()] + platzhalter + text[m.end():]
     return briefing_details(rest).replace(
         "<p>@@MISSIONSZIELE@@</p>",
-        details("Mission Objectives", "<h3>Ziele und Zielpunkte</h3>" + ziele_html(band, nr, m.group(1))))
+        details("Mission Objectives", ziele_html(band, nr, m.group(1))))
 
 def seite(titel, untertitel, inhalt, aktiv):
     nav = "".join(
@@ -341,7 +338,7 @@ def seite(titel, untertitel, inhalt, aktiv):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css?v=20261229a">
+<link rel="stylesheet" href="assets/style.css?v=20261229b">
 </head>
 <body>
 <header>
@@ -359,7 +356,7 @@ def seite(titel, untertitel, inhalt, aktiv):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261229a"></script>
+<script src="assets/app.js?v=20261229b"></script>
 </body>
 </html>
 """
@@ -506,7 +503,7 @@ header.hat-menue nav a:first-child{border-top:none}
 .mz-seite{border:1px solid var(--linie);border-radius:.6rem;padding:.6rem .9rem;margin:.7rem 0}
 .mz-seite h4{margin:.2rem 0;color:var(--akzent)}
 .mz-ziel{display:flex;gap:.6rem;align-items:flex-start;border:1px solid var(--linie);border-radius:.4rem;padding:.55rem .7rem;margin:.45rem 0;cursor:pointer}
-.mz-ziel input{width:1.3rem;height:1.3rem;flex:none;margin-top:.15rem}
+.mz-ziel input{width:1.6rem;height:1.6rem;flex:none;margin-top:.1rem;accent-color:var(--akzent)}
 .mz-ziel span{flex:1}
 .mz-classified{border:1px dashed var(--linie);border-radius:.5rem;padding:.5rem .7rem;margin:.6rem 0}
 .mz-classified button{margin:.2rem .2rem .2rem 0}
@@ -1860,7 +1857,7 @@ def baue_missionen(caps):
                     if name == q or name.startswith("Auto-Player"):
                         if ziel == "Scenario Special Rules" or name == q:
                             if name == "Ziele und Zielpunkte":
-                                inhalt += f"<h3>{esc(name)}</h3>" + ziele_html(1, nr, abschnitte.pop(name))
+                                inhalt += ziele_html(1, nr, abschnitte.pop(name))
                             else:
                                 inhalt += f"<h3>{esc(name)}</h3>" + md_html(abschnitte.pop(name))
             if ziel == "Forces and Deployment":
