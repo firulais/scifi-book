@@ -1,3 +1,5 @@
+
+
 const wurzel=document.documentElement;
 const gespeichert=localStorage.getItem('dwc-thema');
 if(gespeichert)wurzel.dataset.theme=gespeichert;
@@ -238,7 +240,9 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
 // Spoiler-Schutz (Band 1 PanO: keine Shasvastii-Namen vor Abschnitt 113),
 // Export/Import/Kopieren, Übertrag in den nächsten Band mit Bestätigung,
 // Figuren als Karten. Gilt für Band 1 PanO, Band 1 Shasvastii, Band 2,
-// Band 3 und als Zielzahl-Vorschlag auf den Missionsseiten.
+// Band 3 und als WIP-Vorteil auf den Missionsseiten.
+// Würfelregel (Rinaldo 2026-12-29): W20 ≤ WIP, keine festen Erschwernisse
+// und keine festen Zielzahlen; Vorteil +3, höchstens +6, Alarm −3 je Stufe über 1.
 // Hörbuch-Seiten laden app.js nicht und bleiben unangetastet.
 (function(){
   const datei=location.pathname.split('/').pop()||'';
@@ -278,12 +282,12 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
         [57,'Mario Quintana',2,''],[11,'Noa Solano',1,''],[10,'Yara Solano',1,''],[5,'Tomas Voss',1,'']]}
   };
   const ERKLAERUNG={
-    'Alarmstufe':['bewirkt: wie schwer die nächste Mission wird (Zielzahlen +1 je Stufe über 1).','0 heißt: Niemand weiß, dass du da bist. 1: Sie ahnen etwas. 2: Sie suchen dich. 3: Sie jagen dich offen. Steigt durch laute Aktionen, Fehler und Verrat.'],
+    'Alarmstufe':['bewirkt: je Stufe über 1 −3 auf WIP bei der Probe (W20 ≤ WIP).','0 heißt: Niemand weiß, dass du da bist. 1: Sie ahnen etwas. 2: Sie suchen dich. 3: Sie jagen dich offen. Steigt durch laute Aktionen, Fehler und Verrat.'],
     'Zeit':['bewirkt: ob du noch selbst entscheidest.','Jeder Akt startet mit Zeit 3. Umwege, Gespräche und Warten kosten Zeit. Bei 0 entscheidet die Geschichte ohne dich weiter.'],
     'Zielpunkte':['bewirkt: die Wertung am Ende.','Punkte aus den Missionen für erreichte Ziele. Sie zeigen, ob der Sieg einer war oder nur Überleben.'],
     'Ruf':['bewirkt: ob Türen und Gespräche offen stehen.','Getrennt je Seite, von −3 bis +3: −3 Feind, −1 misstrauisch, 0 fremd, +1 geachtet, +3 vertraut. Menschen erinnern sich, was du getan hast.'],
     'Schulden':['bewirkt: Hilfe, die du einfordern kannst — und Forderungen an dich.','Wer wem etwas schuldet: Geld, einen Gefallen, ein Leben. Schulden holen einen ein, wenn man es am wenigsten will.'],
-    'Informationen':['bewirkt: Zielzahl-Vorschlag −2 je Information (höchstens drei, Zielzahl mindestens 6).','Was du weißt und andere nicht: Namen, Codes, Pläne. Wissen hilft in Gesprächen und Missionen, weil du vorbereitet bist.'],
+    'Informationen':['bewirkt: +3 auf WIP je passender Information, alle Vorteile zusammen höchstens +6 (Probe: W20 ≤ WIP).','Was du weißt und andere nicht: Namen, Codes, Pläne. Wissen hilft in Gesprächen und Missionen, weil du vorbereitet bist.'],
     'Ausrüstung':['bewirkt: welche Szenen du lösen kannst.','Was du dabeihast. Was du nicht hast, kannst du nicht benutzen.'],
     'Beziehungen':['bewirkt: Hilfe, Warnungen und zweite Chancen.','Von −3 bis +3: gebrochen, angespannt, fremd, vertraut, nah, Familie. Gebrochenes Vertrauen kostet all das — oft für immer.'],
     'Verletzungen':['bewirkt: wer kämpfen, helfen oder überleben kann.','Wer verwundet ist und wie schwer. Verletzte brauchen Hilfe und können an einer Wunde sterben, wenn niemand sich kümmert.'],
@@ -411,17 +415,22 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     return v<=-3?'Feind':v===-2?'abgelehnt':v===-1?'misstrauisch':v===0?'fremd':
       v===1?'geachtet':v===2?'geschätzt':'vertraut';
   }
-  function zielzahlVorschlag(auto){
-    const info=Math.min(3,auto.infos.length);
-    return {info:info,infoBonus:-2*info,alarmMalus:Math.max(0,auto.alarm-1),
-      netto:-2*info+Math.max(0,auto.alarm-1)};
+  // Keine festen Erschwernisse/Zielzahlen: nur Vorteile (+3, höchstens +6)
+  // und Alarm-Abzug (−3 je Stufe über 1) verändern den WIP-Wert.
+  // Automatisch gezählt werden Informationen; passende Gespräche und
+  // zusätzliche Figuren zählen am Tisch genauso je +3, zusammen höchstens +6.
+  function wipVorteil(auto){
+    const vorteile=Math.min(2,auto.infos.length);
+    const vorteil=3*vorteile,alarmAbzug=-3*Math.max(0,auto.alarm-1);
+    return {vorteile:vorteile,vorteil:vorteil,alarmAbzug:alarmAbzug,
+      netto:vorteil+alarmAbzug};
   }
-  // Missionsseiten: Werte wirken sichtbar (ZB-04), Vorschlag statt Zwang.
+  // Missionsseiten: Werte wirken sichtbar (ZB-04), Vorteil statt fester Zahl.
   const missionTreffer=datei.match(/^missionen([23])?\.html$/);
   if(missionTreffer){
     const band=missionTreffer[1]||'1',cfg=ZB[band];
     const auswahl=laden('open-or-burn-auswahl-band'+band,{});
-    const auto=berechnen(auswahl,band),vorschlag=zielzahlVorschlag(auto);
+    const auto=berechnen(auswahl,band),probe=wipVorteil(auto);
     const box=document.createElement('div');box.className='zustand-auto zb-mission';
     const kopf=document.createElement('p');
     kopf.innerHTML='<strong>Dein Stand aus dem Roman ('+cfg.titel+'):</strong> ';
@@ -433,18 +442,27 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     box.appendChild(lage);
     if(auto.infos.length){
       const liste=document.createElement('ul');
-      auto.infos.slice(0,3).forEach(info=>{
+      auto.infos.slice(0,2).forEach(info=>{
         const li=document.createElement('li');
-        li.textContent='Wegen '+info.text+' (§'+info.von+'): Zielzahl-Vorschlag −2.';
+        li.textContent='Wegen '+info.text+' (§'+info.von+'): Vorteil +3 auf WIP.';
         liste.appendChild(li);});
+      if(auto.infos.length>2){
+        const li=document.createElement('li');
+        li.textContent='Weitere Informationen geben keinen weiteren Vorteil: '
+          +'alle Vorteile zusammen höchstens +6.';
+        liste.appendChild(li);}
       box.appendChild(liste);
     }
     const satz=document.createElement('p');
     satz.textContent=auto.eintraege.length
-      ?('Zielzahl-Vorschlag: '+vorzeichen(vorschlag.netto)+' (Informationen '+vorschlag.infoBonus
-        +', Alarmstufe '+(vorschlag.alarmMalus?'+'+vorschlag.alarmMalus:'±0')
-        +'), Zielzahl mindestens 6. Vorschlag, kein Zwang — tragt ihn am Tisch ein oder lasst ihn.')
-      :'Noch keine Entscheidung im Roman angetippt. Sobald du liest und wählst, steht hier, was deine Informationen und die Alarmstufe für die Zielzahlen bedeuten.';
+      ?('Probe: W20 ≤ WIP '+(probe.netto?vorzeichen(probe.netto):'±0')
+        +' (Vorteile '+(probe.vorteil?vorzeichen(probe.vorteil):'±0')
+        +' aus Informationen, höchstens +6; Alarmstufe '
+        +(probe.alarmAbzug?vorzeichen(probe.alarmAbzug):'±0')
+        +'). Passende Gespräche und zusätzliche Figuren zählen ebenfalls je +3 '
+        +'als Vorteil, alle Vorteile zusammen höchstens +6. '
+        +'Keine festen Erschwernisse und keine feste Zielzahl.')
+      :'Noch keine Entscheidung im Roman angetippt. Sobald du liest und wählst, steht hier, was deine Informationen und die Alarmstufe für die Probe (W20 ≤ WIP) bedeuten.';
     box.appendChild(satz);
     if(auto.alarm>=2){
       const warn=document.createElement('p');warn.className='zb-warnung';
@@ -569,7 +587,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       zeitAnzeige<=0?'Frist weg — die Geschichte entscheidet ohne dich':zeitAnzeige===1?'es wird eng':'noch Luft',
       zeitAnzeige<=0?'gefahr':zeitAnzeige===1?'warn':'gut');
     kernKarte('Informationen',String(infoAnzeige),
-      infoAnzeige?'Zielzahl-Vorschlag '+zielzahlVorschlag(auto).infoBonus+' in der Mission':'noch kein Wissen gesammelt',
+      infoAnzeige?'Vorteil '+vorzeichen(wipVorteil(auto).vorteil)+' auf WIP in der Mission (höchstens +6)':'noch kein Wissen gesammelt',
       infoAnzeige?'gut':'warn');
     if(bezEintraege.length){
       const [name,wert]=bezEintraege[0];
@@ -588,8 +606,8 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     // ZB-03: Schwellen und Warnungen mit Folge und Link.
     const warnungen=[];
     if(band!=='1-shasvastii'&&alarmAnzeige>=2)warnungen.push(['Alarmstufe '+alarmAnzeige+': '
-      +(alarmAnzeige>=3?'Sie jagen dich offen — die nächste Mission wird schwerer (Zielzahlen +2).'
-        :'Sie suchen dich — nächste Mission Zielzahlen +1.'),cfg.mission,'Zur Mission']);
+      +(alarmAnzeige>=3?'Sie jagen dich offen — nächste Mission −6 auf WIP (Alarmstufe 3, −3 je Stufe über 1).'
+        :'Sie suchen dich — nächste Mission −3 auf WIP (Alarmstufe 2, −3 je Stufe über 1).'),cfg.mission,'Zur Mission']);
     if(band==='1-shasvastii'&&auto.tarnung<=1)warnungen.push(['Tarnung '+auto.tarnung
       +': Die Zelle ist fast aufgeflogen.',cfg.mission,'Zur Mission']);
     if(band==='1-shasvastii'&&auto.eiDruck>=2)warnungen.push(['EI-Druck '+auto.eiDruck
@@ -644,7 +662,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       if(kat==='Zeit')massstab=' · Start 3 je Akt: '+[1,2,3,4,5].map(a=>'Akt '+a+' '+(3+auto.zeitAkt[a])+'/3').join(' · ');
       if(kat==='Beziehungen')massstab=' · Skala −3…+3 (fremd/vertraut/Familie)';
       if(kat.startsWith('Ruf'))massstab=' · Skala −3…+3, Stand '+vorzeichen(auto.summeKat(kat))+' ('+rufWort(auto.summeKat(kat))+')';
-      if(kat==='Informationen')massstab=' · Zielzahl-Vorschlag '+zielzahlVorschlag(auto).infoBonus+' (höchstens drei)';
+      if(kat==='Informationen')massstab=' · Vorteil '+vorzeichen(wipVorteil(auto).vorteil)+' auf WIP (höchstens +6)';
       titel.textContent=kat+massstab+(kat in manuell?' · händisch geändert':'');
       kopfZeile.appendChild(titel);
       const h=hilfe(kat);if(h)kopfZeile.appendChild(h);
@@ -833,7 +851,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     panel.appendChild(knoepfe);
     const hinweis=document.createElement('p');hinweis.className='zb-hinweis';
     hinweis.textContent='Nur in diesem Browser gespeichert. Browser-Daten gelöscht = Stand weg, '
-      +'wenn du ihn nicht exportiert hast. Zielzahl-Vorschläge stehen auch auf der Missionsseite.';
+      +'wenn du ihn nicht exportiert hast. Die Probe (W20 ≤ WIP, Vorteile und Alarm-Abzug) steht auch auf der Missionsseite.';
     panel.appendChild(hinweis);
   }
   function markieren(){

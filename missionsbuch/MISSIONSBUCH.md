@@ -26,7 +26,7 @@ Die Missionen folgen dem Rahmen, den aktuelle ITS-Saisons setzen, hier in eigene
 
 - **Objective Points statt Vernichtung.** Wer mehr Ziele erreicht, gewinnt die Mission. Ein Team kann den Kampf verlieren und die Mission gewinnen. Ein Team kann alle Gegner ausschalten und trotzdem verlieren, weil das Kind, der Ledger oder der Name weg ist.
 - **Classified Objectives.** Jede Seite wählt oder zieht vor der Mission geheim genau ein Zusatzziel aus den Angaben der Mission. Es zählt höchstens einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in die Kampagnenwertung mit. Intrige beginnt damit, dass niemand alles weiß.
-- **Specialist Troops.** Nur Spezialisten können Konsolen, Tresore, Datenkerne und medizinische Behälter sicher bedienen: Hacker, Ingenieure, Ärzte, Beobachter und vergleichbare Rollen eurer Listen. Fehlt der Spezialist, gibt es −3 auf den WIP-Wurf oder der Weg schließt sich. Das ist keine Strafe. Das ist der Grund, warum Denis nachts wach ist.
+- **Specialist Troops.** Nur Spezialisten können Konsolen, Tresore, Datenkerne und medizinische Behälter sicher bedienen: Hacker, Ingenieure, Ärzte, Beobachter und vergleichbare Rollen eurer Listen. Fehlt der Spezialist, schließt sich der Weg. Das ist keine Strafe. Das ist der Grund, warum Denis nachts wach ist.
 - **CivEvac.** Zivilisten werden nicht erschossen, sie werden herausgebracht. Eine Figur in Kontakt mit einem Zivilisten kann ihn begleiten; der Zivilist bleibt bei ihr, bis sie ihn absetzt oder selbst ausfällt. Maximal zwei Zivilisten je Begleiter. Wer einen Zivilisten als Schild benutzt, verliert Ruf — und trägt es ins Zustandsblatt ein.
 - **CASEVAC.** Verletzte und medizinische Behälter — Noas Silk-Charge, ein verwundeter Kamerad — müssen zu einem Abholpunkt gebracht werden. Der Behälter ist kein Gepäck. In ihm ist ein Leben mit Namen.
 - **Designated Target.** Manchmal ist eine benannte Person das Ziel: nicht zum Töten, sondern zum Erreichen, Markieren, Befragen oder Schützen. In diesem Buch ist das Designated Target fast nie ein Abschuss. Es ist ein Mensch, der etwas weiß.
@@ -40,7 +40,7 @@ Das sind unsere Hausregeln. Sie stehen über keiner offiziellen Regel und ersetz
 
 Vor jeder Mission notiert jeder Spieler bis zu drei Dinge aus dem Roman oder aus früheren Missionen:
 
-- **Gespräch angenommen.** Eine Information: Code, Dienstplan, Name, Warnung. Sie gibt +3 auf einen passenden WIP-Wurf (höchstens +6 aus Vorteilen).
+- **Gespräch angenommen.** Eine Information: Code, Dienstplan, Name, Warnung. Sie zählt als Vorteil für einen passenden WIP-Wurf (siehe „Die eine Probe“).
 - **Treffen wahrgenommen.** Eine Figur mehr in der Mission: ein zusätzlicher Spezialist, ein Zivilist, der hilft, oder ein Auto-Player, der euch etwas schuldet.
 - **Schuld offen.** Jemand kann sie einfordern. Der Auto-Player darf einmal eine eurer Aktionen verzögern, verteuern oder verraten — aber er muss es im Spiel zeigen, nicht heimlich.
 
@@ -48,7 +48,7 @@ Im Roman gilt die Würfel-Regel: Gewürfelt wird schon im Text, aber der Wurf be
 
 ### Die eine Probe
 
-An Kipppunkten — Tresor, Konsole, Datenkern, medizinischer Behälter — würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Jedes passende Gespräch, jede Information und jede zusätzliche Figur gibt **+3 auf den WIP-Wert, höchstens +6**. Je Alarmstufe über 1 gilt **−3**. Steht bei einer Mission WIP−3 oder WIP−6, ist das die Schwierigkeit dieser Probe; WIP+3 ist eine leichtere Probe. Gelungen: Ziel gesichert. Misslungen: Alarmstufe +1, Zeit geht verloren oder eine Schuld entsteht. Der Weg durch den Roman bleibt derselbe. Der Preis ändert sich.
+An Kipppunkten — Tresor, Konsole, Datenkern, medizinischer Behälter — würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Es gibt keine festen Erschwernisse oder Erleichterungen an einzelnen Zielen. Jedes passende Gespräch, jede Information und jede zusätzliche Figur zählt als Vorteil: **+3 auf den WIP-Wert, höchstens +6**. Je Alarmstufe über 1 gilt **−3**. Gelungen: Ziel gesichert. Misslungen: Alarmstufe +1, Zeit geht verloren oder eine Schuld entsteht. Der Weg durch den Roman bleibt derselbe. Der Preis ändert sich.
 
 Ohne Würfel geht es auch: Die Spieler einigen sich, ob es gelingt, und tragen den Preis ein. Der Preis steht bei jeder Mission.
 
@@ -56,7 +56,7 @@ Ohne Würfel geht es auch: Die Spieler einigen sich, ob es gelingt, und tragen d
 
 Nach jeder Mission übertragt ihr:
 
-- **Alarmstufe 0–3.** Hoher Alarm macht die nächste Mission härter: WIP-Würfe −3 je Stufe über 1, Auto-Player misstrauischer.
+- **Alarmstufe 0–3.** Hoher Alarm macht die nächste Mission härter (siehe „Die eine Probe“), Auto-Player misstrauischer.
 - **Ruf je Fraktion.** Wer Zivilisten rettet, steigt. Wer sie benutzt, fällt. Ruf öffnet Gespräche und schließt Türen.
 - **Schulden und Verrat.** Wer wem was schuldet, mit Namen. Schulden sind Figuren, die später wiederkommen.
 - **Beziehungen.** Mara–Tomas, Denis–Aisha, Lina–June, Sshae–EI, Ithil–Menschen. Jede Mission bewegt mindestens eine.
@@ -154,7 +154,7 @@ Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Akt
 
 | Was | Wer | Wurf | Ergebnis |
 |---|---|---|---|
-| Konsole sichern (ab Runde 1) | Spezialist | WIP (W20 ≤ WIP; Vorteile je +3, höchstens +6; Alarm über 1: −3 je Stufe) | Konsole gehört deinem Team |
+| Konsole sichern (ab Runde 1) | Spezialist | WIP | Konsole gehört deinem Team |
 | Container öffnen (ab Runde 2) | der Spezialist, dessen Team die Konsole hält | keiner | Yara, Noa und die Silk-Behälter kommen ins Spiel; P1 erfüllt |
 | Silk-Behälter aufnehmen | jede Figur | keiner | Figur trägt sie; fällt sie, bleiben sie liegen |
 | Zollplombe (S1) oder Kamera (S2) nehmen | jede Figur | keiner | Sekundärziel für dein Team |
@@ -180,7 +180,7 @@ Misslingt der Konsolenwurf, kann er mit einem neuen Befehl wiederholt werden. De
 
 ## Ablauf
 
-Drei Runden. In Runde 1 ist der Container geschlossen; ein Spezialist kann die Konsole sichern (WIP-Wurf, W20 ≤ WIP; Vorteile je +3, höchstens +6; Alarm über 1: −3 je Stufe). Ab Runde 2 kann der Container von dem Team geöffnet werden, das die Konsole hält; dann erscheinen Yara und Noa als Zivilisten. In Runde 3 steigt die Alarmstufe um 1, wenn die Kameras bis dahin nicht gesichert sind (S2 nicht genommen).
+Drei Runden. In Runde 1 ist der Container geschlossen; ein Spezialist kann die Konsole sichern (WIP-Wurf). Ab Runde 2 kann der Container von dem Team geöffnet werden, das die Konsole hält; dann erscheinen Yara und Noa als Zivilisten. In Runde 3 steigt die Alarmstufe um 1, wenn die Kameras bis dahin nicht gesichert sind (S2 nicht genommen).
 
 ## Auto-Player: Rui Almeida
 
@@ -201,7 +201,7 @@ Denis oder ein anderer Spezialist sichert die Konsole. Yara und Noa werden per C
 - **Samen:** Shasvastii sichern den Namen, ohne ein Kind zu opfern. Ithil stellt eine Frage, die sie nicht mehr loslässt.
 - **Asche:** Container brennt, Behälter verloren, jemand mit Namen stirbt. Gedenkliste ausfüllen. Der Roman geht weiter, aber anders.
 
-**Wirkung auf Roman und Folgeband:** Wer den Ledger-Hinweis aus dem Container hat, gibt in Mission 2 +3 auf den Tresor-WIP-Wurf. Wer Rui gerettet hat, bekommt in Mission 3 eine Figur mehr. Wer Rui verraten hat, trifft ihn wieder — als Wegwerfagenten.
+**Wirkung auf Roman und Folgeband:** Wer den Ledger-Hinweis aus dem Container hat, hat in Mission 2 einen Vorteil beim Tresor-WIP-Wurf. Wer Rui gerettet hat, bekommt in Mission 3 eine Figur mehr. Wer Rui verraten hat, trifft ihn wieder — als Wegwerfagenten.
 
 ---
 
@@ -229,7 +229,7 @@ Klinikinneres: Empfang im Süden, Hinterausgang im Norden, dazwischen auf der Mi
 
 - **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
 - **Aufstellungszonen:** PanOceania Süden/Empfang, Shasvastii Norden/Hinterausgang, je 12 Zoll (30 cm) wie auf der Karte.
-- **Ziele auf der Karte:** Alle auf der Mittellinie (24 Zoll / 60 cm von jeder Spielfeldkante, 12 Zoll / 30 cm von jeder Aufstellungszone): S2 Silk-Charge im Kühlraum westlich, P1 Tresor/Ledger im Büro in der Mitte, P2 Behandlungsdaten in den Behandlungsräumen östlich. Haddad startet als Zivilist an der Mittellinie neben dem Büro. S1 Dienstplan ist kein eigenes Ziel, sondern einer der Vorteile, die +3 auf den Tresor-WIP-Wurf geben (siehe „Mission 2 am Tisch“).
+- **Ziele auf der Karte:** Alle auf der Mittellinie (24 Zoll / 60 cm von jeder Spielfeldkante, 12 Zoll / 30 cm von jeder Aufstellungszone): S2 Silk-Charge im Kühlraum westlich, P1 Tresor/Ledger im Büro in der Mitte, P2 Behandlungsdaten in den Behandlungsräumen östlich. Haddad startet als Zivilist an der Mittellinie neben dem Büro. S1 Dienstplan ist kein eigenes Ziel, sondern einer der Vorteile beim Tresor-WIP-Wurf (siehe „Mission 2 am Tisch“).
 - **Auto-Player und Zivilisten:** Mei-Lin (Auto-Player, Ostseite Mittellinie), Dr. Haddad (Zivilist, zweites Sekundärziel), Selin und Patienten im Wartezimmer, Patienten in den Behandlungsräumen. Marker mit Namen stellen, nicht als Dekoration.
 - **Gelände und Nachbau:** enge Räume, viele Türen, Empfang/Wartezimmer/Behandlungsräume/Kühlraum als Zimmer; Nachbau: Gebäudegrundriss mit Wänden und Türen, Kühlraum als abgetrennter Raum auf der Mittellinie. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben — aber kein Ziel in einer Aufstellungszone.
 
@@ -238,7 +238,7 @@ Klinikinneres: Empfang im Süden, Hinterausgang im Norden, dazwischen auf der Mi
 ## Ziele und Zielpunkte
 
 **Primärziele, zwei Ziele zu je 3 Punkten:**
-- ☐ Tresor mit Spezialist öffnen und Ledger sichern, WIP-Wurf (W20 ≤ WIP−6; Vorteile je +3, höchstens +6, siehe „Mission 2 am Tisch“; Alarm über 1: −3 je Stufe). — 3 Punkte
+- ☐ Tresor mit Spezialist öffnen und Ledger sichern, WIP-Wurf (Vorteile: siehe „Mission 2 am Tisch“). — 3 Punkte
 - ☐ Behandlungsdaten aus dem Behandlungsraum kopieren, ohne Patienten zu gefährden. — 3 Punkte
 
 **Sekundärziele, zwei Ziele zu je 2 Punkten:**
@@ -253,13 +253,13 @@ Klinikinneres: Empfang im Süden, Hinterausgang im Norden, dazwischen auf der Mi
 
 ### Mission 2 am Tisch
 
-Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht. Würfel wie in Infinity: **W20 ≤ WIP der Figur**; jeder Vorteil gibt +3 auf den WIP-Wert, höchstens +6; je Alarmstufe über 1 gilt −3.
+Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht.
 
 | Was | Wer | Wurf | Ergebnis |
 |---|---|---|---|
-| Tresor öffnen, Ledger nehmen | Spezialist | WIP−6 (W20 ≤ WIP−6, Vorteile je +3 bis +6, Alarm über 1: −3 je Stufe) | Figur trägt das Ledger |
+| Tresor öffnen, Ledger nehmen | Spezialist | WIP | Figur trägt das Ledger |
 | Behandlungsdaten kopieren | Spezialist | WIP | Dein Team hat die Kopie; nur das erste Team, das kopiert, kann P2 punkten |
-| Dienstplan (S1) lesen | jede PanO-Figur | keiner | Vorteil +3 beim Tresor |
+| Dienstplan (S1) lesen | jede PanO-Figur | keiner | Vorteil beim Tresor |
 | Silk-Charge nehmen | jede Figur | keiner | Figur trägt sie; fällt sie, bleibt die Charge liegen und kann wieder aufgenommen werden |
 | Haddad mitnehmen (CivEvac) | jede Figur | keiner | Er folgt ihr |
 | Mit Haddad reden | jede Figur | keiner | Er geht freiwillig mit (siehe unten) |
@@ -273,7 +273,7 @@ Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Der er
 - **S2 Silk-Charge:** Deine Figur trägt die Charge in deiner Aufstellungszone.
 - **Haddad:** Er ist mit deiner Figur in deiner Aufstellungszone (12″ / 30 cm).
 
-**Vorteile — beide Teams können gleich viele sammeln (je fünf, jeder +3 beim Tresor, höchstens +6):**
+**Vorteile — beide Teams können gleich viele sammeln (je fünf, alle für den Tresor-WIP-Wurf):**
 
 PanOceania:
 
@@ -291,11 +291,11 @@ Shasvastii:
 - **Othae draußen:** Eine Shasvastii-Figur bleibt die ganze Runde 1 in der eigenen Aufstellungszone als Beobachter und gibt in dieser Runde keinen Befehl für eine Aktion außerhalb der Zone aus. Am Ende von Runde 1 ist der Vorteil gesammelt.
 - **Mei-Lins Code:** Siehe Auto-Player unten. Nur das Team, das zahlt, bekommt ihn.
 
-Jeder Vorteil zählt einmal je Team. Wer mehr als zwei hat, nutzt höchstens +6; die übrigen zählen als vorbereitete Ablenkung (siehe Ablauf Runde 3).
+Jeder Vorteil zählt einmal je Team. Vorteile über die Obergrenze der Grundregel hinaus zählen als vorbereitete Ablenkung (siehe Ablauf Runde 3).
 
 **Haddad, freiwillig oder CivEvac:** Haddad startet als Zivilist an der Mittellinie neben dem Büro. Hat eine Figur deines Teams mit ihm geredet (kurze Aktion, Basenkontakt, kein Wurf) und hat dein Team keinen Patienten und nicht Haddad angegriffen, geht er freiwillig mit: Er folgt dieser Figur wie bei CivEvac, braucht aber keinen Spezialisten. Sonst gilt normales CivEvac: kurze Aktion einer beliebigen Figur im Basenkontakt, er folgt ihr. Wird er angegriffen, bleibt er stehen und folgt niemandem mehr; dann ist das Ziel für beide Teams verloren.
 
-**Classified prüfbar:** Beide Classifieds brauchen das Ledger. Die Figur, die das Ledger trägt, oder ein Spezialist im Basenkontakt mit ihr macht eine kurze Aktion und einen WIP-Wurf (W20 ≤ WIP; Alarm über 1: −3 je Stufe; Vorteile zählen hier nicht). Gelingt er, ist die Zeile entfernt beziehungsweise gelöscht, ohne den Rest des Ledgers zu zerstören; der Punkt zählt am Ende, wenn das Classified aufgedeckt wird. Misslingt er, kann er mit einem neuen Befehl wiederholt werden; der erste Fehlschlag je Team erhöht die Alarmstufe um 1.
+**Classified prüfbar:** Beide Classifieds brauchen das Ledger. Die Figur, die das Ledger trägt, oder ein Spezialist im Basenkontakt mit ihr macht eine kurze Aktion und einen WIP-Wurf (Vorteile zählen hier nicht). Gelingt er, ist die Zeile entfernt beziehungsweise gelöscht, ohne den Rest des Ledgers zu zerstören; der Punkt zählt am Ende, wenn das Classified aufgedeckt wird. Misslingt er, kann er mit einem neuen Befehl wiederholt werden; der erste Fehlschlag je Team erhöht die Alarmstufe um 1.
 
 ## Ablauf
 
@@ -306,7 +306,7 @@ Drei Runden. Runde 1: Klinikbetrieb, Zivilisten bewegen sich, Alarm niedrig; Mei
 Mei-Lin verkauft beiden Seiten und gehört keiner. Ihre Familie auf Yutang, ihre Schulden sind Ehre.
 
 - **Ende Runde 1:** Mei-Lin bietet beiden Teams einen Code an. Preis: eine Schuld, ein Name oder Ruf bei Yu Jing — im Zustandsblatt eintragen.
-- **Runde 2:** Das erste Team, das mit einer kurzen Aktion im Basenkontakt mit Mei-Lin den Preis zahlt, bekommt den Code: +3 beim Tresor (ist der Tresor schon offen, +3 auf den nächsten WIP-Wurf dieser Mission). Zahlt bis Ende von Runde 2 niemand, geht Mei-Lin und der Code ist für beide verloren.
+- **Runde 2:** Das erste Team, das mit einer kurzen Aktion im Basenkontakt mit Mei-Lin den Preis zahlt, bekommt den Code: ein Vorteil beim Tresor (ist der Tresor schon offen, ein Vorteil auf den nächsten WIP-Wurf dieser Mission). Zahlt bis Ende von Runde 2 niemand, geht Mei-Lin und der Code ist für beide verloren.
 - **Eine Figur mehr:** Hat ein Team gezahlt, kommt Mei-Lin zu Beginn von Runde 3 als zusätzliche Figur dieses Teams ins Spiel, an ihrem Marker an der Ostseite. Sie erzeugt keinen Befehl, kämpft nicht und trägt weder Ledger noch Silk-Charge; sie kann Türen öffnen und Haddad führen (er folgt ihr wie bei CivEvac). Wird sie angegriffen, verschwindet sie sofort.
 - **Verrat:** Wird Mei-Lin betrogen, verkauft sie eure Anwesenheit an Claire. Mission 3 beginnt mit Alarmstufe +1.
 
@@ -321,7 +321,7 @@ Hacker am Tresor und an den Terminals, Arzt bei Patienten und Silk-Charge, Beoba
 - **Samen:** Name gelöscht, Ledger gerettet, Sshae hat einen Befehl nicht ganz befolgt. Die EI wird es merken.
 - **Asche:** Tresor gesprengt, Daten verloren, Kühlraum warm. Noa und Tomas zahlen für eure Eile.
 
-**Wirkung auf Roman und Folgeband:** Ledger-Besitz gibt +3 auf passende WIP-Würfe in Mission 4 und 5. Haddads Schuld öffnet in Mission 5 die Tür von innen. Mei-Lins Ruf entscheidet, ob sie in Mission 4 hilft oder verkauft.
+**Wirkung auf Roman und Folgeband:** Ledger-Besitz zählt als Vorteil bei passenden WIP-Würfen in Mission 4 und 5. Haddads Schuld öffnet in Mission 5 die Tür von innen. Mei-Lins Ruf entscheidet, ob sie in Mission 4 hilft oder verkauft.
 
 ---
 
@@ -377,7 +377,7 @@ Am Ende jeder Runde prüft ihr, wer jeden Knoten kontrolliert und ob er noch fun
 
 ### Mission 3 am Tisch
 
-Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht. Würfel wie in Infinity: **W20 ≤ WIP der Figur**; jeder Vorteil gibt +3 auf den WIP-Wert, höchstens +6; je Alarmstufe über 1 gilt −3.
+Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht.
 
 | Was | Wer | Wurf | Ergebnis |
 |---|---|---|---|
@@ -471,7 +471,7 @@ Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung
 ## Ziele und Zielpunkte
 
 **Primärziele, zwei Ziele zu je 3 Punkten:**
-- ☐ Toten Briefkasten mit Spezialist öffnen oder sichern, WIP-Wurf (W20 ≤ WIP; Vorteile aus Mission 2 je +3, höchstens +6, siehe „Mission 4 am Tisch“; Alarm über 1: −3 je Stufe). — 3 Punkte
+- ☐ Toten Briefkasten mit Spezialist öffnen oder sichern, WIP-Wurf (Vorteile aus Mission 2: siehe „Mission 4 am Tisch“). — 3 Punkte
 - ☐ Den Träger des Namens als Designated Target erreichen und befragen oder schützen, nicht töten. — 3 Punkte
 
 **Sekundärziele, zwei Ziele zu je 2 Punkten:**
@@ -487,7 +487,7 @@ Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung
 
 ### Mission 4 am Tisch
 
-Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht. Würfel wie in Infinity: **W20 ≤ WIP der Figur**; jeder Vorteil gibt +3, höchstens +6; je Alarmstufe über 1 gilt −3.
+Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht.
 
 | Was | Wer | Wurf | Ergebnis |
 |---|---|---|---|
@@ -507,7 +507,7 @@ Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Der er
 
 **Träger:** Er erscheint zu Beginn von Runde 2 auf der Mittellinie und bleibt stehen, wo er erscheint; er bewegt sich nicht und folgt niemandem. Befragen geht nur im Basenkontakt.
 
-**Vorteile aus Mission 2 (je +3 beim Briefkasten, höchstens +6):** Es zählen nur diese, je einmal je Team: Ledger oder Behandlungsdaten-Kopie aus Mission 2 besitzt dein Team; Mei-Lins Code wurde bezahlt oder ihr Ruf ist für dein Team gut; Haddads Schuld ist bei deinem Team offen. **Einzelspiel ohne Kampagne:** Jedes Team wählt vor dem Spiel genau einen dieser Vorteile als Vorbereitung (+3) und trägt ihn ein, oder beide spielen ohne Vorteil. So hat keine Seite einen Vorsprung aus einer Kampagne, die es nicht gab.
+**Vorteile aus Mission 2 (alle für den Briefkasten-WIP-Wurf):** Es zählen nur diese, je einmal je Team: Ledger oder Behandlungsdaten-Kopie aus Mission 2 besitzt dein Team; Mei-Lins Code wurde bezahlt oder ihr Ruf ist für dein Team gut; Haddads Schuld ist bei deinem Team offen. **Einzelspiel ohne Kampagne:** Jedes Team wählt vor dem Spiel genau einen dieser Vorteile als Vorbereitung und trägt ihn ein, oder beide spielen ohne Vorteil. So hat keine Seite einen Vorsprung aus einer Kampagne, die es nicht gab.
 
 **Classified prüfbar:**
 
@@ -573,8 +573,8 @@ Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dsc
 ## Ziele und Zielpunkte
 
 **Primärziele, zwei Ziele zu je 3 Punkten:**
-- ☐ Silk-Charge per CASEVAC in Sicherheit bringen, WIP-Wurf (W20 ≤ WIP; Vorteile: Haddads Hilfe, Informationen und zusätzliche Figuren — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
-- ☐ Datenkern mit Spezialist stoppen oder Auktion löschen, WIP-Wurf (W20 ≤ WIP−3; Vorteile: Ledger, Namen und Zeugen — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
+- ☐ Silk-Charge per CASEVAC in Sicherheit bringen, WIP-Wurf (Vorteile: Haddads Hilfe, Informationen und zusätzliche Figuren). — 3 Punkte
+- ☐ Datenkern mit Spezialist stoppen oder Auktion löschen, WIP-Wurf (Vorteile: Ledger, Namen und Zeugen). — 3 Punkte
 
 **Sekundärziele, zwei Ziele zu je 2 Punkten:**
 - ☐ Auktionsliste besorgen. — 2 Punkte
@@ -589,12 +589,12 @@ Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dsc
 
 ### Mission 5 am Tisch
 
-Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht. Würfel immer W20 ≤ WIP; Vorteile je +3, höchstens +6; je Alarmstufe über 1: −3.
+Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht.
 
 | Was | Wer | Wurf | Ergebnis |
 |---|---|---|---|
 | Charge aufnehmen (P1) | jede Figur | WIP | Figur trägt sie; fällt sie, bleibt die Charge liegen |
-| Datenkern stoppen (P2) | Spezialist | WIP−3 | Auktion gestoppt; Ziel für das erste Team, dem es gelingt |
+| Datenkern stoppen (P2) | Spezialist | WIP | Auktion gestoppt; Ziel für das erste Team, dem es gelingt |
 | Auktionsliste nehmen (S1) | jede Figur | keiner | Ziel für dein Team |
 | Kühlung reparieren (S2) | Spezialist | WIP | Kühlung funktioniert wieder; dein Team hat sie zuletzt repariert |
 | Name löschen (Classified Shasvastii) | Spezialist mit der Liste oder am Datenkern | WIP | Name der Zelle gelöscht und im Gedächtnis behalten |
@@ -611,9 +611,9 @@ Misslingt ein Wurf, kann er mit einem neuen Befehl wiederholt werden.
 - **Classified PanOceania:** nur erfüllt, wenn PanOceania P1 geschafft hat und Tomas' Entscheidung im Zustandsblatt steht.
 - **Alternativ:** Haddad lebt am Ende, ist nicht bewusstlos, und eine Figur deines Teams hat die Aktion „Aussage“ bei ihm ausgeführt.
 
-**Auktion löschen — was verloren geht:** Wer statt des Datenkern-Stopps die Auktion löscht (Spezialist am Datenkern, WIP−3, statt P2), löscht auch die Auktionsliste und den Namen der Zelle: S1 ist dann für beide Teams verloren, und das Shasvastii-Classified „Name löschen“ gilt als nicht erfüllt, weil der Name nicht im Gedächtnis behalten, sondern vernichtet wurde. P2 zählt für das löschende Team wie gestoppt.
+**Auktion löschen — was verloren geht:** Wer statt des Datenkern-Stopps die Auktion löscht (Spezialist am Datenkern, WIP-Wurf, statt P2), löscht auch die Auktionsliste und den Namen der Zelle: S1 ist dann für beide Teams verloren, und das Shasvastii-Classified „Name löschen“ gilt als nicht erfüllt, weil der Name nicht im Gedächtnis behalten, sondern vernichtet wurde. P2 zählt für das löschende Team wie gestoppt.
 
-**Kampagnenfolgen und Einzelspiel:** Haddads Schuld aus Mission 2 (offen = er öffnet von innen, +3 auf passende WIP-Würfe), Claire aus Mission 3 (Wahrheit gesagt = Ausgang, gelogen = falsche Seite) und Zeugen mit Namen aus Mission 3 (+3 gegen das Audit) kommen aus dem Zustandsblatt. Ohne Kampagne gilt der Standard: Haddads Schuld ist offen, Claire wurde die Wahrheit gesagt, es gibt keine Zeugen — oder ihr einigt euch vor dem Spiel auf das Gegenteil, dann aber für beide Seiten gleich hart.
+**Kampagnenfolgen und Einzelspiel:** Haddads Schuld aus Mission 2 (offen = er öffnet von innen und zählt als Vorteil bei passenden WIP-Würfen), Claire aus Mission 3 (Wahrheit gesagt = Ausgang, gelogen = falsche Seite) und Zeugen mit Namen aus Mission 3 (Vorteil gegen das Audit) kommen aus dem Zustandsblatt. Ohne Kampagne gilt der Standard: Haddads Schuld ist offen, Claire wurde die Wahrheit gesagt, es gibt keine Zeugen — oder ihr einigt euch vor dem Spiel auf das Gegenteil, dann aber für beide Seiten gleich hart.
 
 **Runde 1 — Stimmung oder Regel:** Kundin, Zeichen an die Shasvastii und Claires Papier sind Stimmungstext ohne eigene Aktion: Sie erklären, warum Alarm, Ruf und Schuld sich ändern können, ändern aber nichts, solange ihr nicht eine der Aktionen oben ausführt. Regelwirkung haben nur Haddad von innen (Schuld/Standard oben) und Claires Fenster am Ende von Runde 2.
 

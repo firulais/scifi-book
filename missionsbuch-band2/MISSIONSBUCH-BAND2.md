@@ -10,7 +10,7 @@ Dieses Missionsbuch gehört zum Roman *Paper Flag*. Mara Voss wurde nicht gefrag
 
 Ohne Roman spielbar; mit Roman weißt du, warum Mara beide Namen ausspricht, Denis Papier führt, Lina einen Brief nicht öffnet und Tanabe fehlerhafte Kalligrafie verbrennt.
 
-**Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: WIP-Modifikatoren, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt WIP-Modifikatoren um ±3 an, notiert es auf dem Zustandsblatt und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Flagge aus Papier.
+**Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: Vorteile, Alarmstufen, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt sie an euren Tisch an, notiert es auf dem Zustandsblatt und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Flagge aus Papier.
 
 ## So wird eine Mission gespielt
 
@@ -30,7 +30,7 @@ Eigene Worte, keine Regeltext-Kopie:
 
 - **Objective Points statt Vernichtung.** Wer mehr Ziele erreicht, gewinnt. Alle Gegner ausschalten und trotzdem verlieren ist möglich — wenn Wagen, Liste oder Name weg ist.
 - **Classified Objectives.** Jede Seite zieht geheim ein Zusatzziel, 1 Punkt, Aufdeckung am Ende, zählt in der Kampagnenwertung mit. Je Mission und Seite genau ein Classified.
-- **Specialist Troops.** Nur Spezialisten bedienen Konsolen, Listen, Datenkerne und medizinische Behälter sicher: Hacker, Ingenieure, Ärzte, Beobachter. Fehlt er, gibt es −3 auf den WIP-Wurf oder der Weg schließt sich.
+- **Specialist Troops.** Nur Spezialisten bedienen Konsolen, Listen, Datenkerne und medizinische Behälter sicher: Hacker, Ingenieure, Ärzte, Beobachter. Fehlt er, schließt sich der Weg.
 - **CivEvac.** Zivilisten herausbringen statt beschießen; Kontaktfigur begleitet maximal zwei. Zivilist als Schild = Rufverlust, ins Zustandsblatt eintragen. Siedler haben Rechte, Preise und Gedächtnis.
 - **CASEVAC.** Verletzte und medizinische Behälter zum Abholpunkt bringen. Kein Gepäck: ein Leben mit Namen, auf Shinju oft ohne Silk-Überfluss.
 - **Designated Target.** Benannte Person erreichen, markieren, befragen oder schützen — fast nie ein Abschuss. Ein Mensch, der etwas weiß.
@@ -41,15 +41,15 @@ Eigene Worte, keine Regeltext-Kopie:
 Hausregeln, die Roman und Tisch verbinden; sie ersetzen keine offiziellen Regeln.
 
 ### Romanentscheidungen als Setting
-Vor jeder Mission bis zu drei Notizen je Spieler: **Gespräch angenommen** (Information gibt +3 auf einen passenden WIP-Wurf, höchstens +6 aus Vorteilen), **Treffen wahrgenommen** (eine Figur mehr: Spezialist, helfender Zivilist oder schuldiger Auto-Player), **Schuld offen** (Auto-Player darf einmal verzögern/verteuern/verraten, aber sichtbar).
+Vor jeder Mission bis zu drei Notizen je Spieler: **Gespräch angenommen** (Information zählt als Vorteil für einen passenden WIP-Wurf), **Treffen wahrgenommen** (eine Figur mehr: Spezialist, helfender Zivilist oder schuldiger Auto-Player), **Schuld offen** (Auto-Player darf einmal verzögern/verteuern/verraten, aber sichtbar).
 
 Im Roman beeinflusst der Würfel nur die Missionslage, nie direkt die Textverzweigung. Am Tisch umgekehrt: Der Ausgang verändert den Roman, kein Wurf löscht eine Figur. Menschen sterben mit Namen oder gar nicht.
 
 ### Die eine Probe
-An Kipppunkten würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Jeder passende Vorteil gibt **+3, höchstens +6**; je Alarmstufe über 1 gilt **−3**. WIP−3/WIP−6 bei einer Mission ist ihre Schwierigkeit, WIP+3 eine leichtere Probe. Misslungen: Alarm +1, Zeitverlust oder neue Schuld. Ohne Würfel: einigen und Preis eintragen; er steht bei jeder Mission.
+An Kipppunkten würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Es gibt keine festen Erschwernisse oder Erleichterungen an einzelnen Zielen. Jeder passende Vorteil gibt **+3 auf den WIP-Wert, höchstens +6**; je Alarmstufe über 1 gilt **−3**. Misslungen: Alarm +1, Zeitverlust oder neue Schuld. Ohne Würfel: einigen und Preis eintragen; er steht bei jeder Mission.
 
 ### Zustandstransfer
-Nach jeder Mission eintragen: **Alarmstufe 0–3** (über 1: WIP-Würfe −3 je Stufe), **Ruf je Fraktion**, **Schulden/Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Tanabe–Kaiserhof, Yuna–tote Kameradin, Reiko–Akte über Mara), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
+Nach jeder Mission eintragen: **Alarmstufe 0–3**, **Ruf je Fraktion**, **Schulden/Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Tanabe–Kaiserhof, Yuna–tote Kameradin, Reiko–Akte über Mara), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
 
 ### Briefing beider Seiten und Intrigen
 Jede Mission beginnt mit zwei Briefings: PanOceania / Kestrel und die Shindenbutai (JSA) sagen jeweils aus eigener Sicht, was ihr Auftrag ist, was sie gewinnen können und welchen Preis sie fürchten. Lest beide, bevor ihr aufstellt — wer nur das eigene liest, kennt den Befehl, aber nicht den Krieg. Dazu kommen zwei Teams plus Auto-Player mit eigenem Ziel, Information und Preis — Yu Jing über Mei-Lin Zhao, O-12 über Claire Vasseur, ALEPH-Audit A-12, Nomads, Siedler, einmal Reiko Amamiya im eigenen Team. Er handelt am Ende von Runde 1 und 2 nach Missionstabelle. Niemand steuert ihn. Konflikt ist Anspruch gegen Anspruch: Anerkennung als Waffe, Flaggen als Verträge, Veteranen als Kapital, Ehre als Währung, die andere ausgeben.
@@ -118,7 +118,7 @@ Tanabes Auftrag ist enger, als er aussieht: gemeinsam fahren, ohne sich unterzuo
 
 **Primärziele, je 3 Punkte:**
 - ☐ Mindestens zwei der drei Konvoiwagen bis Spielende in die östliche Zielzone bringen oder unbeschädigt auf der Straße halten. — 3 Punkte
-- ☐ Den Medizinwagen mit einem Spezialisten sichern und seine Ladung per CASEVAC an die Wasserstation übergeben, WIP-Wurf (W20 ≤ WIP; Vorteile: Iwatas Namen bei den Siedlern, Denis am Funk, Hana am Wagen — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
+- ☐ Den Medizinwagen mit einem Spezialisten sichern und seine Ladung per CASEVAC an die Wasserstation übergeben, WIP-Wurf (Vorteile: Iwatas Namen bei den Siedlern, Denis am Funk, Hana am Wagen). — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
 - ☐ Alle Siedler am Rastplatz per CivEvac in Sicherheit bringen oder mit Wasser versorgen, ohne dass einer als Schild benutzt wurde. — 2 Punkte
@@ -145,7 +145,7 @@ Siedler sind Durst mit Namen. Yu Jing handelt über bezahlten Trupp und Mei-Lins
 
 ## Spezialisten und Zivilisten
 
-Denis/Hacker an Funk und Wagen, Hana/Arzt am Medizinwagen, Iwata gibt +3 auf passende WIP-Würfe bei den Siedlern, weil er Namen kennt. Siedler sind Zivilisten: einen Namen laut vorlesen, bevor ihr vorbeifahrt. Hausregel.
+Denis/Hacker an Funk und Wagen, Hana/Arzt am Medizinwagen, Iwata zählt als Vorteil bei passenden WIP-Würfen bei den Siedlern, weil er Namen kennt. Siedler sind Zivilisten: einen Namen laut vorlesen, bevor ihr vorbeifahrt. Hausregel.
 
 ## Ausgangsstufen
 
@@ -193,7 +193,7 @@ Festplatz: Bühne/Flaggenmast Mitte, Tribüne Nord, Empfangszelt mit Gästeliste
 ## Ziele und Zielpunkte
 
 **Primärziele, je 3 Punkte:**
-- ☐ Die Gästeliste an der Konsole mit einem Spezialisten sichern, kopieren oder korrigieren, WIP-Wurf (W20 ≤ WIP−3; Vorteile: Kenjiros Gesichtsgedächtnis, Denis am System, ein angenommenes Gespräch mit Claire — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
+- ☐ Die Gästeliste an der Konsole mit einem Spezialisten sichern, kopieren oder korrigieren, WIP-Wurf (Vorteile: Kenjiros Gesichtsgedächtnis, Denis am System, ein angenommenes Gespräch mit Claire). — 3 Punkte
 - ☐ Die Zeremonie bis Ende Runde 3 ohne Zwischenfall durchbringen oder einen Zwischenfall so beenden, dass kein Gast verletzt wird und die Flagge stehen bleibt. — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
@@ -269,7 +269,7 @@ Lager am Felsfuß: Unterkünfte Nord, Lazarett Ost, Wasserstation/Iwatas Feld S�
 ## Ziele und Zielpunkte
 
 **Primärziele, je 3 Punkte:**
-- ☐ Beweise im Aktencontainer mit einem Spezialisten sichern oder kopieren, WIP-Wurf (W20 ≤ WIP−6; Vorteile: Yunas Vertrauen, Denis' Papierbuch, ein Gespräch am Feuer — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
+- ☐ Beweise im Aktencontainer mit einem Spezialisten sichern oder kopieren, WIP-Wurf (Vorteile: Yunas Vertrauen, Denis' Papierbuch, ein Gespräch am Feuer). — 3 Punkte
 - ☐ Den Namen schützen, den Reiko sucht: Die benannte Person als Designated Target erreichen, warnen oder per CivEvac aus dem Lager bringen, ohne dass sie als Verräter markiert wird. — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
@@ -285,7 +285,7 @@ Lager am Felsfuß: Unterkünfte Nord, Lazarett Ost, Wasserstation/Iwatas Feld S�
 
 ## Ablauf
 
-Drei Runden. 1: Feuer, Zuhören gibt +3 auf passende WIP-Würfe. 2: Reiko nennt einen Namen, Lager entscheidet. 3: Akte oder Mensch, Tor offen oder zu. Wer nur schießt, begeht den Verrat, den er verhindern wollte.
+Drei Runden. 1: Feuer, Zuhören zählt als Vorteil bei passenden WIP-Würfen. 2: Reiko nennt einen Namen, Lager entscheidet. 3: Akte oder Mensch, Tor offen oder zu. Wer nur schießt, begeht den Verrat, den er verhindern wollte.
 
 ## Auto-Player: Reiko Amamiya im eigenen Team
 
@@ -347,7 +347,7 @@ Schlucht Nord–Süd, Salzpfanne Mitte, Felsbrücke Ost, Außenposten West, Wass
 **Primärziele, je 3 Punkte:**
 - ☐ Eines der drei Dinge vollständig retten — Konvoi durch die Schlucht bringen, Delegation unbeschadet zur Wasserstation bringen oder alle Siedler per CivEvac aus der Salzpfanne bringen. — 3 Punkte
 - ☐ Für ein zweites vollständig gerettetes Ding gibt es die zweiten 3 Punkte; das dritte geht verloren oder wird zum Preis. — 3 Punkte
-- ☐ Das Funkrelais mit einem Spezialisten sichern und einen Hilferuf absetzen oder einen der drei Pläne als Beweis aufzeichnen, WIP-Wurf (W20 ≤ WIP−3; Vorteile: geteilte Information, Beweise aus Mission 3, Mei-Lins Warnung — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
+- ☐ Das Funkrelais mit einem Spezialisten sichern und einen Hilferuf absetzen oder einen der drei Pläne als Beweis aufzeichnen, WIP-Wurf (Vorteile: geteilte Information, Beweise aus Mission 3, Mei-Lins Warnung). — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
 - ☐ Wasserstation bis Ende Runde 3 funktionsfähig halten (Resilience). — 2 Punkte
@@ -422,7 +422,7 @@ Rathausplatz: Listentafel/Konsole Mitte, Rathaus Nord, Teehaus Ost, Lazarett/Was
 ## Ziele und Zielpunkte
 
 **Primärziele, je 3 Punkte:**
-- ☐ Die Namensliste an Konsole und Tafel mit einem Spezialisten sichern und veröffentlichen, WIP-Wurf (W20 ≤ WIP; Vorteile: die Gästeliste aus Mission 2, Zeugen aus Mission 4, Denis' Papierbuch, Tanabes Pinsel — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
+- ☐ Die Namensliste an Konsole und Tafel mit einem Spezialisten sichern und veröffentlichen, WIP-Wurf (Vorteile: die Gästeliste aus Mission 2, Zeugen aus Mission 4, Denis' Papierbuch, Tanabes Pinsel). — 3 Punkte
 - ☐ Mindestens drei Namen, die in früheren Missionen gerettet, geschützt oder ausgesprochen wurden, stehen am Ende auf der Liste und werden laut vorgelesen; für jeden fehlenden dieser Namen gibt es einen Punkt weniger, bis null. — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
@@ -479,7 +479,7 @@ Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Pu
 - **28–43 Punkte:** Vorschrift oder Preis. Etwas wurde gerettet, etwas verkauft, ein Name fehlt.
 - **Unter 28 Punkte oder Gedenkliste lang:** Asche droht. Spielt Band 3 mit den Folgen, nicht mit neuen Figuren ohne Namen.
 
-Und noch einmal ehrlich: **Kein Playtest, nicht balanciert.** Wenn eure Kampagne bei 20 oder bei 55 Punkten endet, sagt das etwas über eure Entscheidungen und vielleicht über unsere WIP-Modifikatoren. Notiert beides. Das Zustandsblatt ist ehrlicher als jede Balance-Behauptung.
+Und noch einmal ehrlich: **Kein Playtest, nicht balanciert.** Wenn eure Kampagne bei 20 oder bei 55 Punkten endet, sagt das etwas über eure Entscheidungen und vielleicht über unsere Vorteile und Alarmstufen. Notiert beides. Das Zustandsblatt ist ehrlicher als jede Balance-Behauptung.
 
 ## Schlusswort
 

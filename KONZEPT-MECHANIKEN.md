@@ -1,7 +1,7 @@
 # Konzept — Mechaniken
 
-Stand: 2026-12-28. Nur Konzept im .md-Format, Aufgabe SF-00.06.
-Würfel-Regel Rinaldo: Gewürfelt wird schon im Text, aber der Wurf beeinflusst den Text nicht direkt, nur die Missionslage. Romanentscheidungen geben Information, Figuren, Ausrüstung oder bessere Würfelzahlen.
+Stand: 2026-12-29. Nur Konzept im .md-Format, Aufgabe SF-00.06.
+Würfel-Regel Rinaldo: Gewürfelt wird schon im Text, aber der Wurf beeinflusst den Text nicht direkt, nur die Missionslage. Romanentscheidungen geben Information, Figuren, Ausrüstung oder einen Vorteil auf die Probe.
 
 ## Grundsatz
 
@@ -11,7 +11,7 @@ Würfel-Regel Rinaldo: Gewürfelt wird schon im Text, aber der Wurf beeinflusst 
 
 ## Die eine Probe
 
-- Würfelrichtung überall wie in Infinity (Rinaldo 2026-12-29): W20 ≤ WIP der Figur. Jedes passende Gespräch/jede Information/jede zusätzliche Figur +3 auf WIP, höchstens +6; je Alarmstufe über 1 −3. Schwierige Proben stehen als WIP−3/WIP−6 bei der Mission, leichte als WIP+3. Beispiel Tresor: WIP−6, mit Information WIP−3, mit Figur mehr WIP.
+- Würfelrichtung überall wie in Infinity (Rinaldo 2026-12-29): **W20 ≤ WIP der Figur**. **Keine festen Erschwernisse und keine festen Zielzahlen** — die Mission schreibt keine Probe als WIP−3, WIP−6 oder WIP+3 vor, und es gibt kein „mindestens Zielzahl“. Nur Vorteile und Alarm zählen: Jedes passende Gespräch/jede Information/jede zusätzliche Figur **+3 auf WIP, alle Vorteile zusammen höchstens +6**; je Alarmstufe über 1 **−3 auf WIP**. Beispiel Tresor: W20 ≤ WIP; mit Information WIP+3, mit zusätzlicher Figur WIP+6; bei Alarmstufe 2 wieder WIP+3, bei Alarmstufe 3 WIP.
 - Gelungen oder misslungen verändert die Missionslage: Alarmstufe, Zeit, Verletzung, Ausrüstung, Ruf, Information, Beziehung, Schuld.
 - Der Text verzweigt über Entscheidungen und Missionsausgang, nicht über den einzelnen Wurf.
 - Ohne Würfel lesbar: Leser wählt selbst, ob es gelingt, Preis steht im nächsten Abschnitt.
@@ -34,7 +34,7 @@ Zustandsblatt, eine Seite, im Buch und ausdruckbar:
 
 - Befehle als Ressource: Wer vorher Gespräche führt, Treffen wahrnimmt und Informationen sammelt, hat in der Mission mehr Möglichkeiten.
 - Reagierende Welt: Zweites Team und Auto-Player handeln an festen Punkten, nicht nur wenn der Leser hinschaut.
-- Spezialisten öffnen Wege: Hacker, Arzt, Ingenieur, Beobachter. Fehlt die Figur, steigt die Würfelzahl oder der Weg schließt sich.
+- Spezialisten öffnen Wege: Hacker, Arzt, Ingenieur, Beobachter. Fehlt die Figur, fehlt ihr +3-Vorteil oder der Weg schließt sich — keine feste Erschwernis als Ersatz.
 - Zielpunkte statt Sieg/Tod: Primärziel, Sekundärziele, geheime Ziele. Ausgang in Stufen, kein reines Gewinnen/Verlieren.
 - Cube und Scheitern mit Konsequenzen: Tod ist nicht immer Ende, aber immer Preis. Endgültiger Tod bleibt möglich und wird benannt.
 
@@ -47,7 +47,7 @@ Zustandsblatt, eine Seite, im Buch und ausdruckbar:
 ## Produktion
 
 - Abschnitts-Register, Graphprüfung auf tote und unerreichbare Abschnitte.
-- Alle Wege testspielen, Würfelzahlen gegen Missionslage prüfen.
+- Alle Wege testspielen, Vorteile (+3, höchstens +6) und Alarm-Abzug (−3 je Stufe über 1) gegen die Missionslage prüfen; keine festen Erschwernisse oder Zielzahlen eintragen.
 - Jede Mission: Briefing, Primärziel, Sekundärziele, geheime Ziele, Auto-Player, Ausgangsstufen, Folgeband-Wirkung.
 
 ## Offene Fragen an Rinaldo

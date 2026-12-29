@@ -373,8 +373,8 @@ def build_roman(captions):
                     "aufeinandertreffen.", body),
           Paragraph("Nur an Kipppunkten wird ein W20 geworfen. Der Wurf verändert die "
                     "Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — "
-                    "nie direkt den Weg durch den Text. Gespräche, Informationen und zusätzliche "
-                    "Figuren senken die Zielzahl. Ohne Würfel ist das Buch genauso lesbar.", body),
+                    "nie direkt den Weg durch den Text. Probe: W20 ≤ WIP der Figur. Jedes passende Gespräch, jede Information und jede zusätzliche Figur gibt +3 auf WIP, alle Vorteile zusammen höchstens +6; je Alarmstufe über 1 −3. Keine festen Erschwernisse und keine festen Zielzahlen. "
+                    "Ohne Würfel ist das Buch genauso lesbar.", body),
           Paragraph("Zu jedem Abschnitt gehört ein Stimmungsbild. Die Missionen zu den fünf "
                     "Akten stehen im eigenen Missionsbuch, die Menschen im Charakterbuch.", body)]
     for akt in range(1, 6):
