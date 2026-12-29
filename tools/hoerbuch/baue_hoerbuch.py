@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Hörbuch-Build Playable Books Human Sphere (Band 1/2/3/Shasvastii) - läuft lokal auf Rinaldos Rechner.
+Hörbuch-Build Playable Books Human Sphere (Band 1/2/3/Shasvastii, Band 4/5 je PanO+ALEPH) - läuft lokal auf Rinaldos Rechner.
 
 Erzeugt aus denselben Manuskript-Dateien wie Buch und HTML-Seite:
   - Phase 1: die 100 Default-Abschnitte des Haupttracks (je Akt 20)
@@ -29,15 +29,15 @@ import wave
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(os.environ.get("HOERBUCH_ROOT") or Path(__file__).resolve().parents[2])
 TOOL_DIR = Path(__file__).resolve().parent
 MANUSKRIPT = ROOT / "band1" / "manuskript"
 OUT = ROOT / "hoerbuch"
 CACHE = OUT / "cache"
-DOCS = ROOT / "docs"
+DOCS = Path(os.environ.get("HOERBUCH_DOCS") or ROOT / "docs")
 AUDIO_DOCS = DOCS / "assets" / "audio"
 
-# Band-Konfiguration: --band band1|band2|band3|shasvastii
+# Band-Konfiguration: --band band1|band2|band3|shasvastii|band4|band4-aleph|band5|band5-aleph
 # Audio getrennt: Band 1 wie bisher docs/assets/audio/, andere darunter.
 # Stimme je Band (Rinaldo 2026-12-28): Band 1 Thorsten, Shasvastii Kerstin,
 # Band 2 Ramona, Band 3 Karlsson. --stimme ueberschreibt ausdruecklich.
@@ -58,6 +58,26 @@ BAENDER = {
    manuskript="band1-shasvastii/manuskript", audio="shasvastii", spieler="hoerbuch-shasvastii.html",
    ambient="ambient-akt", bild="shasvastii-abschnitt-", missionen="missionen.html",
    gelesen="band1-shasvastii", svg=["mission1-hafen.svg","mission2-klinik.svg","mission3-wegwerfagenten.svg","mission4-samen.svg","mission5-silk-anlage.svg"]),
+ # Band 4/5 (Vorbereitung 2026-12-29, kein Audio): Stimmen sind VORSCHLAG
+ # aus KONZEPT-HOERBUCH-BAND4-5.md (HB45-01/HB45-02), erst nach Hoerproben
+ # Abschnitt 1 je Track festlegen. PanO eva_k, ALEPH pavoque, Band 5 gleiche
+ # Track-Stimmen wie Band 4 (Mara/Sela-Kontinuitaet) statt neuer Stimmen.
+ "band4": dict(titel="No Orders", label="Band 4 · PanO-Track", band_wort="vier", stimme="de_DE-eva_k-x_low",
+   manuskript="band4/manuskript-pano", audio="band4", spieler="hoerbuch4.html",
+   ambient="ambient-band4-akt", bild="band4-abschnitt-", missionen="missionen4.html",
+   gelesen="band4", svg=["mission1-band4-stellung.svg","mission2-band4-enge-tuer.svg","mission3-band4-cube.svg","mission4-band4-unterschrift.svg","mission5-band4-zivilistin.svg"]),
+ "band4-aleph": dict(titel="No Orders — ALEPH-Track", label="Band 4 · ALEPH-Track", band_wort="vier", stimme="de_DE-pavoque-low",
+   manuskript="band4/manuskript-aleph", audio="band4-aleph", spieler="hoerbuch4-aleph.html",
+   ambient="ambient-band4-akt", bild="band4-aleph-abschnitt-", missionen="missionen4.html",
+   gelesen="band4-aleph", svg=["mission1-band4-stellung.svg","mission2-band4-enge-tuer.svg","mission3-band4-cube.svg","mission4-band4-unterschrift.svg","mission5-band4-zivilistin.svg"]),
+ "band5": dict(titel="The Licence", label="Band 5 · PanO-Track", band_wort="fünf", stimme="de_DE-eva_k-x_low",
+   manuskript="band5/manuskript-pano", audio="band5", spieler="hoerbuch5.html",
+   ambient="ambient-band5-akt", bild="band5-abschnitt-", missionen="missionen5.html",
+   gelesen="band5", svg=["mission1-band5-lizenz.svg","mission2-band5-garde.svg","mission3-band5-name.svg","mission4-band5-preis.svg","mission5-band5-porto-azul.svg"]),
+ "band5-aleph": dict(titel="The Licence — ALEPH-Track", label="Band 5 · ALEPH-Track", band_wort="fünf", stimme="de_DE-pavoque-low",
+   manuskript="band5/manuskript-aleph", audio="band5-aleph", spieler="hoerbuch5-aleph.html",
+   ambient="ambient-band5-akt", bild="band5-aleph-abschnitt-", missionen="missionen5.html",
+   gelesen="band5-aleph", svg=["mission1-band5-lizenz.svg","mission2-band5-garde.svg","mission3-band5-name.svg","mission4-band5-preis.svg","mission5-band5-porto-azul.svg"]),
 }
 BAND = "band1"
 CFG = BAENDER[BAND]
@@ -73,7 +93,7 @@ def setze_band(band):
     for n,von,bis in [(1,1,56),(2,57,112),(3,113,168),(4,169,224),(5,225,280)]:
         pfad = MANUSKRIPT / f"akt{n}.md"; titel=f"Akt {n}"
         if pfad.exists():
-            m=re.search(r"^# Akt \d+:\s*(.+)$", pfad.read_text(encoding="utf-8"), re.M)
+            m=re.search(r"^# (?:.*?[—-]\s*)?Akt \d+:\s*(.+)$", pfad.read_text(encoding="utf-8"), re.M)
             if m: titel=m.group(1).strip()
         akte.append((n,titel,von,bis))
     AKTE = akte
@@ -190,15 +210,16 @@ def sprechform(text: str) -> str:
     t = t.replace("→", " ").replace("—", ", ").replace("–", " bis ")
     t = t.replace("„", "").replace("“", "").replace("‚", "").replace("‘", "")
     t = t.replace("«", "").replace("»", "")
+    # Aussprache-Liste zuerst (längste zuerst), sonst macht die
+    # Minus-Regel unten aus DAK-7 / O-12 ein "minus sieben/zwölf".
+    for wort in sorted((w for w in AUSSPRACHE if not w.startswith("_")), key=len, reverse=True):
+        t = re.sub(rf"(?<![A-Za-zÄÖÜäöüß0-9]){re.escape(wort)}(?![A-Za-zÄÖÜäöüß0-9])", AUSSPRACHE[wort], t)
     # Wirkungen und Zahlen sprechbar machen
     t = re.sub(r"\+\s*(\d+)", lambda m: f"plus {zahlwort(int(m.group(1)))}", t)
     t = re.sub(r"[−-]\s*(\d+)", lambda m: f"minus {zahlwort(int(m.group(1)))}", t)
     t = re.sub(r"\bW20\b", "W zwanzig", t)
     t = re.sub(r"\b(\d+)\s*%", lambda m: f"{zahlwort(int(m.group(1)))} Prozent", t)
     t = re.sub(r"\b(\d+)\s*Grad\b", lambda m: f"{zahlwort(int(m.group(1)))} Grad", t)
-    # Aussprache-Liste (längste zuerst, damit Teiltreffer nicht gewinnen)
-    for wort in sorted((w for w in AUSSPRACHE if not w.startswith("_")), key=len, reverse=True):
-        t = re.sub(rf"\b{re.escape(wort)}\b", AUSSPRACHE[wort], t)
     t = re.sub(r"[ \t]+", " ", t)
     t = re.sub(r"\n{3,}", "\n\n", t)
     return t.strip()
@@ -531,7 +552,7 @@ def assemble(abschnitte, engine, stimme, tempo):
 def figuren_im_text(text, figuren):
     treffer = []
     for figur in figuren:
-        namen = [figur["name"]]
+        namen = [figur["name"]] + list(figur.get("alias", []))
         teile = figur["name"].split()
         if len(teile) > 1:
             namen.append(teile[-1])
@@ -606,18 +627,25 @@ PROBEN = [
     ("piper", "de_DE-ramona-low"),
     ("piper", "de_DE-thorsten-medium"),
     ("piper", "de_DE-karlsson-low"),
+    # Band 4/5 Kandidaten (KONZEPT-HOERBUCH-BAND4-5.md HB45-01)
+    ("piper", "de_DE-eva_k-x_low"),
+    ("piper", "de_DE-pavoque-low"),
+    ("piper", "de_DE-mls-medium"),
+    ("piper", "de_DE-thorsten_emotional-medium"),
 ]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("befehl", choices=[
-        "check", "probe", "phase1", "phase2", "alles", "assemble", "player", "ambient"])
+        "check", "probe", "phase1", "phase2", "alles", "assemble", "player", "ambient", "geaendert"])
     parser.add_argument("--engine", default=einstellung("engine", "edge"))
     parser.add_argument("--stimme", default=None,
                         help="Standard: Stimme des Bands (BAENDER), sonst einstellungen.json")
     parser.add_argument("--tempo", type=int, default=einstellung("tempo", 0))
     parser.add_argument("--band", choices=sorted(BAENDER), default="band1")
+    parser.add_argument("--abschnitte", default="",
+                        help="nur geaendert: Kommaliste, z. B. 1,2,7 (build_changed.json)")
     parser.add_argument("--force", action="store_true",
                         help="auch schon vorhandene Audios neu erzeugen")
     args = parser.parse_args()
@@ -673,6 +701,24 @@ def main():
                 print(f"Probe {engine}/{stimme} fehlgeschlagen: {fehler}")
         print(f"\nProben liegen in {ordner}. Anhören, dann Engine und Stimme "
               "in tools/hoerbuch/einstellungen.json eintragen.")
+        return
+
+    if args.befehl == "geaendert":
+        # Neuvertonung nur geaenderter Abschnitte (KONZEPT-NEUVERTOUNG-
+        # GEAENDERTE.md, Liste tools/hoerbuch/build_changed.json).
+        # Haupttext neu, Outro wird mit erzeugt (Cache-Schluessel enthaelt
+        # den Text, Unveraendertes kommt aus dem Cache bzw. bleibt liegen).
+        nummern = sorted({int(x) for x in args.abschnitte.split(",") if x.strip()})
+        if not nummern:
+            sys.exit("FEHLER: geaendert braucht --abschnitte 1,2,7,...")
+        fehlend = [n for n in nummern if n not in abschnitte]
+        if fehlend:
+            sys.exit(f"FEHLER: Abschnitte nicht im Manuskript: {fehlend}")
+        print(f"Neuvertonung {len(nummern)} Abschnitte, {args.engine}/{args.stimme}: {nummern}")
+        produziere(abschnitte, nummern, args.engine, args.stimme, args.tempo)
+        assemble(abschnitte, args.engine, args.stimme, args.tempo)
+        baue_player(abschnitte)
+        print("\nFertig. Geaenderte Abschnitte neu vertont, Spieler frisch.")
         return
 
     if args.befehl in ("phase1", "phase2", "alles"):

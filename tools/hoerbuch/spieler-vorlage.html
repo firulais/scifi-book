@@ -50,7 +50,7 @@ img{cursor:zoom-in}
 </head>
 <body>
 <header><div class="kopf"><a class="marke" href="index.html">Playable Books Human Sphere</a>
-<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html">Charaktere</a><a href="zeitlinie.html">Zeitlinie</a><a href="hoerbuch.html">1 Hörbuch</a><a href="hoerbuch2.html">2 Hörbuch</a><a href="hoerbuch3.html">3 Hörbuch</a><a href="hoerbuch-shasvastii.html">Shas Hörbuch</a></nav>
+<nav><a href="index.html">Start</a><a href="roman.html">1 Roman</a><a href="missionen.html">1 Missionen</a><a href="roman2.html">2 Roman</a><a href="missionen2.html">2 Missionen</a><a href="roman3.html">3 Roman</a><a href="missionen3.html">3 Missionen</a><a href="charaktere.html">Charaktere</a><a href="zeitlinie.html">Zeitlinie</a><a href="hoerbuch.html">1 Hörbuch</a><a href="hoerbuch2.html">2 Hörbuch</a><a href="hoerbuch3.html">3 Hörbuch</a><a href="hoerbuch-shasvastii.html">Shas Hörbuch</a> <a href="hoerbuch4.html">4 Hörbuch</a> <a href="hoerbuch4-aleph.html">4 ALEPH Hörbuch</a> <a href="hoerbuch5.html">5 Hörbuch</a> <a href="hoerbuch5-aleph.html">5 ALEPH Hörbuch</a></nav>
 <button id="thema" type="button">Hell/Dunkel</button></div></header>
 <main>
 <p class="reihe">__LABEL__ · Infinity-Fan-Reihe · Autor: unclesrouge · gratis, inoffizieller Fan-Artikel</p>
@@ -187,7 +187,7 @@ function hierarchieHTML(text, eigeneNr){
   return aus + escH(roh.slice(pos));
 }
 function figurKarteHTML(f){
-  const bilder = f.bilder.map((b,i) =>
+  const bilder = (f.bilder || []).map((b,i) =>
     `<figure><img loading="lazy" src="${b}" alt="${f.name}"><figcaption>${
       ['Referenz','Stimmung','Freizeit'][i]}</figcaption></figure>`).join('');
   const teile = Object.entries(f.abschnitte).map(([k,v]) =>
@@ -247,7 +247,9 @@ function zeige(n){
   $('stand').textContent = hauptPos >= 0
     ? `Haupttrack ${hauptPos+1} von ${DATEN.haupttrack.length}`
     : 'Nebenweg, danach wieder Default';
-  $('bild').src = 'assets/img/' + DATEN.config.bild + String(n).padStart(3,'0') + '.webp';
+  const bildEl = $('bild'); bildEl.style.display = '';
+  bildEl.onerror = () => { bildEl.style.display = 'none'; };
+  bildEl.src = 'assets/img/' + DATEN.config.bild + String(n).padStart(3,'0') + '.webp';
   $('auto').classList.toggle('an', auto);
   $('autoText').textContent = auto
     ? 'An: Haupttrack läuft per Default bis zu Ende, Outros übersprungen'
@@ -256,7 +258,7 @@ function zeige(n){
   $('chips').innerHTML = a.figuren.map(nr => {
     const f = DATEN.figuren.find(x => x.nr === nr);
     return f ? `<button class="chip" onclick="zeigeFigur(${nr},'figurKarte')">
-      <img src="${f.bilder[0]}" alt="${f.name}">${f.name}</button>` : '';
+      ${f.bilder && f.bilder[0] ? `<img src="${f.bilder[0]}" alt="${f.name}">` : ''}${f.name}</button>` : '';
   }).join('') || '<p>Keine benannte Figur in diesem Abschnitt.</p>';
   // Text mit antippbaren Namen
   let text = a.text.split(/\n\n+/).map(p => `<p>${p}</p>`).join('');
@@ -264,8 +266,9 @@ function zeige(n){
     const f = DATEN.figuren.find(x => x.nr === nr);
     if(!f) continue;
     const kurz = f.name.split(' ').slice(-1)[0];
-    text = text.replaceAll(f.name,
-      `<span class="figurname" onclick="zeigeFigur(${nr},'figurKarte')">${f.name}</span>`);
+    for(const form of [f.name, ...(f.alias || [])])
+      text = text.replaceAll(form,
+        `<span class="figurname" onclick="zeigeFigur(${nr},'figurKarte')">${form}</span>`);
     if(kurz !== f.name) text = text.replaceAll(' ' + kurz + ' ',
       ` <span class="figurname" onclick="zeigeFigur(${nr},'figurKarte')">${kurz}</span> `);
   }
@@ -346,10 +349,10 @@ $('aktListe').innerHTML = DATEN.akte.map(akt =>
 let figAnsicht = localStorage.getItem('figuren-ansicht') || 'kacheln';
 function figurenListe(filter){
   const treffer = DATEN.figuren.filter(f => !filter ||
-    (f.name + ' ' + f.rolle).toLowerCase().includes(filter.toLowerCase()));
+    (f.name + ' ' + f.rolle + ' ' + (f.alias || []).join(' ')).toLowerCase().includes(filter.toLowerCase()));
   $('alleFiguren').className = figAnsicht === 'kacheln' ? 'chips' : '';
   $('alleFiguren').innerHTML = treffer.map(f => figAnsicht === 'kacheln'
-    ? `<button class="chip" onclick="zeigeFigur(${f.nr},'figurKarte2')"><img loading="lazy" src="${f.bilder[0]}" alt="${f.name}">${f.name}</button>`
+    ? `<button class="chip" onclick="zeigeFigur(${f.nr},'figurKarte2')">${f.bilder && f.bilder[0] ? `<img loading="lazy" src="${f.bilder[0]}" alt="${f.name}">` : ''}${f.name}</button>`
     : `<button class="figur-zeile" onclick="zeigeFigur(${f.nr},'figurKarte2')">${f.nr}. ${f.name}, ${f.rolle}</button>`).join('');
   $('figListe').classList.toggle('aktiv', figAnsicht === 'liste');
   $('figKacheln').classList.toggle('aktiv', figAnsicht === 'kacheln');
