@@ -1,4 +1,3 @@
-
 :root{--bg:#101418;--text:#e8edf2;--muted:#a7b4c0;--linie:#2c3944;--karte:#171e25;--akzent:#4da3ff}
 html[data-theme=light]{--bg:#fbfbf8;--text:#1c242c;--muted:#5a6a76;--linie:#d8dee3;--karte:#fff}
 *{box-sizing:border-box}
@@ -134,3 +133,14 @@ header.hat-menue nav a:first-child{border-top:none}
   html.zb-druck #zustand-auto details{display:block}
   html.zb-druck #zustand-auto textarea{border:none;background:#fff;color:#000}
 }
+/* Missionsziele abhaken (KONZEPT-MISSIONSZIELE-ABHAKEN.md) */
+.mz-kampagne{font-weight:700;color:var(--akzent)}
+.mz-seite{border:1px solid var(--linie);border-radius:.6rem;padding:.6rem .9rem;margin:.7rem 0}
+.mz-seite h4{margin:.2rem 0;color:var(--akzent)}
+.mz-ziel{display:flex;gap:.6rem;align-items:flex-start;border:1px solid var(--linie);border-radius:.4rem;padding:.55rem .7rem;margin:.45rem 0;cursor:pointer}
+.mz-ziel input{width:1.3rem;height:1.3rem;flex:none;margin-top:.15rem}
+.mz-ziel span{flex:1}
+.mz-classified{border:1px dashed var(--linie);border-radius:.5rem;padding:.5rem .7rem;margin:.6rem 0}
+.mz-classified button{margin:.2rem .2rem .2rem 0}
+.mz-waehlen.aktiv{border-color:var(--akzent);color:var(--akzent);font-weight:800}
+.mz-stand{font-weight:700}

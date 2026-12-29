@@ -116,11 +116,18 @@ Tanabes Auftrag ist enger, als er aussieht: gemeinsam fahren, ohne sich unterzuo
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Mindestens zwei der drei Konvoiwagen bis Spielende in die östliche Zielzone bringen oder unbeschädigt auf der Straße halten. Den Medizinwagen mit einem Spezialisten sichern und seine Ladung per CASEVAC an die Wasserstation übergeben, Zielzahl 12, gesenkt durch Iwatas Namen bei den Siedlern, Denis am Funk, Hana am Wagen — jeder Vorteil minus 2.
+**Primärziele, je 3 Punkte:**
+- ☐ Mindestens zwei der drei Konvoiwagen bis Spielende in die östliche Zielzone bringen oder unbeschädigt auf der Straße halten. — 3 Punkte
+- ☐ Den Medizinwagen mit einem Spezialisten sichern und seine Ladung per CASEVAC an die Wasserstation übergeben, Zielzahl 12, gesenkt durch Iwatas Namen bei den Siedlern, Denis am Funk, Hana am Wagen — jeder Vorteil minus 2. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Alle Siedler am Rastplatz per CivEvac in Sicherheit bringen oder mit Wasser versorgen, ohne dass einer als Schild benutzt wurde. Den Funkmast mit einem Spezialisten halten oder reparieren (Resilience: Er muss am Ende von Runde 3 funktionieren).
+**Sekundärziele, je 2 Punkte:**
+- ☐ Alle Siedler am Rastplatz per CivEvac in Sicherheit bringen oder mit Wasser versorgen, ohne dass einer als Schild benutzt wurde. — 2 Punkte
+- ☐ Den Funkmast mit einem Spezialisten halten oder reparieren (Resilience: Er muss am Ende von Runde 3 funktionieren). — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** PanO/Kestrel: Mara spricht am Ende beide Namen der Gefallenen aus — oder, wenn niemand fiel, den Namen des ersten Siedlers, der Wasser bekam. Shindenbutai: Tanabe lässt keinen Wagen zurück, auf dem ein japanischer Name steht. Alternativ für beide: Niemand stirbt in dieser Mission.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanO/Kestrel: Mara spricht am Ende beide Namen der Gefallenen aus — oder, wenn niemand fiel, den Namen des ersten Siedlers, der Wasser bekam. — 1 Punkt
+- ☐ Shindenbutai: Tanabe lässt keinen Wagen zurück, auf dem ein japanischer Name steht. — 1 Punkt
+- ☐ Alternativ für beide: Niemand stirbt in dieser Mission. — 1 Punkt
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 
@@ -185,11 +192,18 @@ Festplatz: Bühne/Flaggenmast Mitte, Tribüne Nord, Empfangszelt mit Gästeliste
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Die Gästeliste an der Konsole mit einem Spezialisten sichern, kopieren oder korrigieren, Zielzahl 13, gesenkt durch Kenjiros Gesichtsgedächtnis, Denis am System, ein angenommenes Gespräch mit Claire — jeder Vorteil minus 2. Die Zeremonie bis Ende Runde 3 ohne Zwischenfall durchbringen oder einen Zwischenfall so beenden, dass kein Gast verletzt wird und die Flagge stehen bleibt.
+**Primärziele, je 3 Punkte:**
+- ☐ Die Gästeliste an der Konsole mit einem Spezialisten sichern, kopieren oder korrigieren, Zielzahl 13, gesenkt durch Kenjiros Gesichtsgedächtnis, Denis am System, ein angenommenes Gespräch mit Claire — jeder Vorteil minus 2. — 3 Punkte
+- ☐ Die Zeremonie bis Ende Runde 3 ohne Zwischenfall durchbringen oder einen Zwischenfall so beenden, dass kein Gast verletzt wird und die Flagge stehen bleibt. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Das Yu-Jing-Angebot als Dokument besorgen — die Rechnung hinter der Ehre —, bevor es vernichtet wird. Alle Gäste der Tribüne bei Alarm per CivEvac in Empfangszelt oder Teehaus bringen, ohne Panik: Kein Gast darf als Schild oder als Druckmittel benutzt worden sein.
+**Sekundärziele, je 2 Punkte:**
+- ☐ Das Yu-Jing-Angebot als Dokument besorgen — die Rechnung hinter der Ehre —, bevor es vernichtet wird. — 2 Punkte
+- ☐ Alle Gäste der Tribüne bei Alarm per CivEvac in Empfangszelt oder Teehaus bringen, ohne Panik: Kein Gast darf als Schild oder als Druckmittel benutzt worden sein. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** PanO/Kestrel: Denis findet die Rechnung und entscheidet selbst, ob Mara sie sieht. Shindenbutai: Kenjiro meldet einen Scherz nicht als Verrat — einmal, und er trägt es ein. Alternativ für beide: Ein fehlender Name wird laut ausgesprochen, vor Zeugen.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanO/Kestrel: Denis findet die Rechnung und entscheidet selbst, ob Mara sie sieht. — 1 Punkt
+- ☐ Shindenbutai: Kenjiro meldet einen Scherz nicht als Verrat — einmal, und er trägt es ein. — 1 Punkt
+- ☐ Alternativ für beide: Ein fehlender Name wird laut ausgesprochen, vor Zeugen. — 1 Punkt
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 
@@ -254,11 +268,18 @@ Lager am Felsfuß: Unterkünfte Nord, Lazarett Ost, Wasserstation/Iwatas Feld S�
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Beweise im Aktencontainer mit einem Spezialisten sichern oder kopieren, Zielzahl 14, gesenkt durch Yunas Vertrauen, Denis' Papierbuch, ein Gespräch am Feuer — jeder Vorteil minus 2. Den Namen schützen, den Reiko sucht: Die benannte Person als Designated Target erreichen, warnen oder per CivEvac aus dem Lager bringen, ohne dass sie als Verräter markiert wird.
+**Primärziele, je 3 Punkte:**
+- ☐ Beweise im Aktencontainer mit einem Spezialisten sichern oder kopieren, Zielzahl 14, gesenkt durch Yunas Vertrauen, Denis' Papierbuch, ein Gespräch am Feuer — jeder Vorteil minus 2. — 3 Punkte
+- ☐ Den Namen schützen, den Reiko sucht: Die benannte Person als Designated Target erreichen, warnen oder per CivEvac aus dem Lager bringen, ohne dass sie als Verräter markiert wird. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Wasserstation und Lazarettzelt über drei Runden funktionsfähig halten (Resilience: Am Ende jeder Runde zählt Kontrolle und Funktion; maximal diese 2 Punkte). Alle Veteranen am Feuerplatz in Sicherheit bringen, falls Alarm ausgelöst wird, ohne dass einer als Schild benutzt wurde.
+**Sekundärziele, je 2 Punkte:**
+- ☐ Wasserstation und Lazarettzelt über drei Runden funktionsfähig halten (Resilience: Am Ende jeder Runde zählt Kontrolle und Funktion; maximal diese 2 Punkte). — 2 Punkte
+- ☐ Alle Veteranen am Feuerplatz in Sicherheit bringen, falls Alarm ausgelöst wird, ohne dass einer als Schild benutzt wurde. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** PanO/Kestrel: Mara glaubt einer Person im Lager und sagt es laut, vor Zeugen. Shindenbutai: Yuna spricht den Namen ihrer Kameradin aus und trinkt danach nicht. Alternativ für beide: Reikos erfundener Verräter bekommt einen echten Namen — seinen eigenen, als Mensch, nicht als Akte.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanO/Kestrel: Mara glaubt einer Person im Lager und sagt es laut, vor Zeugen. — 1 Punkt
+- ☐ Shindenbutai: Yuna spricht den Namen ihrer Kameradin aus und trinkt danach nicht. — 1 Punkt
+- ☐ Alternativ für beide: Reikos erfundener Verräter bekommt einen echten Namen — seinen eigenen, als Mensch, nicht als Akte. — 1 Punkt
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 
@@ -323,11 +344,19 @@ Schlucht Nord–Süd, Salzpfanne Mitte, Felsbrücke Ost, Außenposten West, Wass
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Eines der drei Dinge vollständig retten — Konvoi durch die Schlucht bringen, Delegation unbeschadet zur Wasserstation bringen oder alle Siedler per CivEvac aus der Salzpfanne bringen. Für ein zweites vollständig gerettetes Ding gibt es die zweiten 3 Punkte; das dritte geht verloren oder wird zum Preis. Das Funkrelais mit einem Spezialisten sichern und einen Hilferuf absetzen oder einen der drei Pläne als Beweis aufzeichnen, Zielzahl 13, gesenkt durch geteilte Information, Beweise aus Mission 3, Mei-Lins Warnung — jeder Vorteil minus 2.
+**Primärziele, je 3 Punkte:**
+- ☐ Eines der drei Dinge vollständig retten — Konvoi durch die Schlucht bringen, Delegation unbeschadet zur Wasserstation bringen oder alle Siedler per CivEvac aus der Salzpfanne bringen. — 3 Punkte
+- ☐ Für ein zweites vollständig gerettetes Ding gibt es die zweiten 3 Punkte; das dritte geht verloren oder wird zum Preis. — 3 Punkte
+- ☐ Das Funkrelais mit einem Spezialisten sichern und einen Hilferuf absetzen oder einen der drei Pläne als Beweis aufzeichnen, Zielzahl 13, gesenkt durch geteilte Information, Beweise aus Mission 3, Mei-Lins Warnung — jeder Vorteil minus 2. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Wasserstation bis Ende Runde 3 funktionsfähig halten (Resilience). Verletzte per CASEVAC zur Wasserstation bringen, mindestens einen mit Namen, den ihr laut vorlest, bevor ihr ihn tragt.
+**Sekundärziele, je 2 Punkte:**
+- ☐ Wasserstation bis Ende Runde 3 funktionsfähig halten (Resilience). — 2 Punkte
+- ☐ Verletzte per CASEVAC zur Wasserstation bringen, mindestens einen mit Namen, den ihr laut vorlest, bevor ihr ihn tragt. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** PanO/Kestrel: Noah bringt alle zurück — oder Mara trägt ein, wen er nicht zurückbrachte, mit Namen. Shindenbutai: Daichi meldet sich bei seinen Kindern, bevor der Sturm das Funkrelais nimmt, oder er lässt den Ruf einem Verwundeten. Alternativ für beide: Ihr teilt eure Information über den dritten Plan laut und zahlt den Preis dafür.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanO/Kestrel: Noah bringt alle zurück — oder Mara trägt ein, wen er nicht zurückbrachte, mit Namen. — 1 Punkt
+- ☐ Shindenbutai: Daichi meldet sich bei seinen Kindern, bevor der Sturm das Funkrelais nimmt, oder er lässt den Ruf einem Verwundeten. — 1 Punkt
+- ☐ Alternativ für beide: Ihr teilt eure Information über den dritten Plan laut und zahlt den Preis dafür. — 1 Punkt
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified). Wer alles retten will, wird die Rechnung hier lernen: 11 Punkte sind erreichbar, alles ist es nicht.
 
@@ -392,11 +421,20 @@ Rathausplatz: Listentafel/Konsole Mitte, Rathaus Nord, Teehaus Ost, Lazarett/Was
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Die Namensliste an Konsole und Tafel mit einem Spezialisten sichern und veröffentlichen, Zielzahl 12, gesenkt durch die Gästeliste aus Mission 2, Zeugen aus Mission 4, Denis' Papierbuch, Tanabes Pinsel — jeder Vorteil minus 2. Mindestens drei Namen, die in früheren Missionen gerettet, geschützt oder ausgesprochen wurden, stehen am Ende auf der Liste und werden laut vorgelesen; für jeden fehlenden dieser Namen gibt es einen Punkt weniger, bis null.
+**Primärziele, je 3 Punkte:**
+- ☐ Die Namensliste an Konsole und Tafel mit einem Spezialisten sichern und veröffentlichen, Zielzahl 12, gesenkt durch die Gästeliste aus Mission 2, Zeugen aus Mission 4, Denis' Papierbuch, Tanabes Pinsel — jeder Vorteil minus 2. — 3 Punkte
+- ☐ Mindestens drei Namen, die in früheren Missionen gerettet, geschützt oder ausgesprochen wurden, stehen am Ende auf der Liste und werden laut vorgelesen; für jeden fehlenden dieser Namen gibt es einen Punkt weniger, bis null. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Alle Siedler und Veteranen auf dem Platz bleiben bis Ende Runde 3 anwesend und unverletzt — CivEvac nur, wenn sie selbst gehen wollen; wer sie wegschickt, um den Platz sauber zu haben, verliert diesen Punkt. Wasserstation und Lazarett funktionsfähig halten (Resilience), damit die Liste nicht nur Papier ist, sondern Versorgung dahinter hat.
+**Sekundärziele, je 2 Punkte:**
+- ☐ Alle Siedler und Veteranen auf dem Platz bleiben bis Ende Runde 3 anwesend und unverletzt — CivEvac nur, wenn sie selbst gehen wollen; wer sie wegschickt, um den Platz sauber zu haben, verliert diesen Punkt. — 2 Punkte
+- ☐ Wasserstation und Lazarett funktionsfähig halten (Resilience), damit die Liste nicht nur Papier ist, sondern Versorgung dahinter hat. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** PanO/Kestrel: Mara trägt einen Namen ein, den Cross nicht genehmigt hat — oder sie lässt es und trägt den Grund in Denis' Buch ein. Shindenbutai: Tanabe lässt das fehlerhafte Zeichen stehen und schreibt *wird nachgetragen* daneben, vor Zeugen. Alternativ für beide: Der fehlende Name wird gefunden und ausgesprochen, auch wenn er nicht eingetragen werden kann. Die Gedenkliste zählt hier als Kampagnenwertung mit: Lest sie laut vor, bevor ihr Punkte zählt.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanO/Kestrel: Mara trägt einen Namen ein, den Cross nicht genehmigt hat — oder sie lässt es und trägt den Grund in Denis' Buch ein. — 1 Punkt
+- ☐ Shindenbutai: Tanabe lässt das fehlerhafte Zeichen stehen und schreibt *wird nachgetragen* daneben, vor Zeugen. — 1 Punkt
+- ☐ Alternativ für beide: Der fehlende Name wird gefunden und ausgesprochen, auch wenn er nicht eingetragen werden kann. — 1 Punkt
+
+Die Gedenkliste zählt hier als Kampagnenwertung mit: Lest sie laut vor, bevor ihr Punkte zählt.
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 

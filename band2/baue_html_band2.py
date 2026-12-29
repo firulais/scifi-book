@@ -117,7 +117,8 @@ def missionen2():
     for part in parts[1:]:
         m=re.match(r"# (Mission \d[^\n]*|Anhang[^\n]*)",part)
         titel=m.group(1) if m else "Mission"
-        body=(H.figure(f"assets/img/mission-band2-{mm.group(1)}.webp", f"Stimmungsbild Mission {mm.group(1)}: beide Teams am Schauplatz.") if (mm:=re.match(r"# Mission (\d)",part)) else "")+H.briefing_details(part)
+        mm=re.match(r"# Mission (\d)",part)
+        body=((H.figure(f"assets/img/mission-band2-{mm.group(1)}.webp", f"Stimmungsbild Mission {mm.group(1)}: beide Teams am Schauplatz.") if (mm:=re.match(r"# Mission (\d)",part)) else ""))+(H.mission_html(2,int(mm.group(1)),part) if mm else H.briefing_details(part))
         mm=re.match(r"# Mission (\d)",part)
         if mm:
             svg=svgs[int(mm.group(1))]

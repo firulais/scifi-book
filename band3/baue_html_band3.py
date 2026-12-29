@@ -126,7 +126,9 @@ def missionen3():
     inhalt += H.details("Einführung", H.md_html(parts[0]), offen=True)
     for part in parts[1:]:
         m = re.match(r"# (Mission \d[^\n]*|Anhang[^\n]*)", part)
-        titel = m.group(1) if m else "Mission"; body = (H.figure(f"assets/img/mission-band3-{mm.group(1)}.webp", f"Stimmungsbild Mission {mm.group(1)}: beide Teams am Schauplatz.") if (mm := re.match(r"# Mission (\d)", part)) else "") + H.briefing_details(part)
+        titel = m.group(1) if m else "Mission"
+        mm=re.match(r"# Mission (\d)",part)
+        body=(H.figure(f"assets/img/mission-band3-{mm.group(1)}.webp", f"Stimmungsbild Mission {mm.group(1)}: beide Teams am Schauplatz.") if mm else "")+(H.mission_html(3,int(mm.group(1)),part) if mm else H.briefing_details(part))
         mm = re.match(r"# Mission (\d)", part)
         if mm:
             body += H.figure(f"assets/{svgs[int(mm.group(1))]}", f"Karte Mission {mm.group(1)} auf der La Vuelta.")

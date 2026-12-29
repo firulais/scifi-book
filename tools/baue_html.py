@@ -246,6 +246,87 @@ def briefing_details(text):
             out += briefing_details(danach)
     return out
 
+
+MZ_SEITEN = {
+    1: [("pano", "PanOceania", "PanOceania"), ("shasvastii", "Shasvastii", "Shasvastii")],
+    2: [("pano", "PanOceania/Kestrel", "PanO/Kestrel"), ("shindenbutai", "Shindenbutai (JSA)", "Shindenbutai")],
+    3: [("gaeste", "Mara und die Gäste", "Gäste"), ("nomads", "Nomads — die Liste", "Liste")],
+}
+
+def ziele_html(band, nr, text):
+    """Ziele und Zielpunkte als abhakbare Liste je Seite (KONZEPT-MISSIONSZIELE-
+    ABHAKEN.md, Rinaldo 2026-12-29). Quelle ist die strukturierte Liste in der
+    Missionsbuch-.md (- ☐ Text — N Punkte); PDF zeigt dieselben Kästchen leer.
+    Classified-Text steht verdeckt im HTML und wird erst per Aufdecken sichtbar."""
+    gruppen, aktuell, notizen = {}, None, []
+    for zeile in text.splitlines():
+        zeile = zeile.strip()
+        m = re.match(r"^\*\*(Primärziele|Sekundärziele|Classified Objectives|Gesamt)[^*]*:\*\*\s*(.*)$", zeile)
+        if m:
+            aktuell = m.group(1)
+            gruppen.setdefault(aktuell, {"kopf": zeile.split(":**")[0] + ":**", "items": []})
+            if aktuell == "Gesamt" and m.group(2):
+                notizen.append(zeile)
+            continue
+        m = re.match(r"^- ☐ (.+?) — (\d+) Punkte?$", zeile)
+        if m and aktuell:
+            gruppen[aktuell]["items"].append((m.group(1), int(m.group(2))))
+        elif zeile and aktuell and not zeile.startswith("**"):
+            notizen.append(zeile)
+    def kopf(name):
+        return "<p>" + inline(gruppen[name]["kopf"]) + "</p>" if name in gruppen else ""
+    def haken(gruppe, praefix):
+        return "".join(
+            f'<label class="mz-ziel"><input type="checkbox" class="mz-haken" '
+            f'data-id="{praefix}{i+1}" data-gruppe="{gruppe}" data-punkte="{punkte}"> '
+            f'<span>{inline(txt)}</span> <strong>— {punkte} Punkte</strong></label>'
+            for i, (txt, punkte) in enumerate(gruppen.get(
+                "Primärziele" if gruppe == "primaer" else "Sekundärziele", {}).get("items", [])))
+    classified = gruppen.get("Classified Objectives", {}).get("items", [])
+    alt = next((txt for txt, _ in classified if txt.startswith("Alternativ")), "")
+    alt_text = re.sub(r"^Alternativ(?: für beide)?:\s*", "", alt)
+    seiten_html = ""
+    for seite_id, seite_name, label in MZ_SEITEN[band]:
+        eigen = next((re.sub(r"^" + re.escape(label) + r":\s*", "", txt)
+                      for txt, _ in classified if txt.startswith(label + ":")), "")
+        cl = ""
+        if eigen or alt_text:
+            cl = (f'<div class="mz-classified" data-eigen-text="{esc(eigen)}" '
+                  f'data-alt-text="{esc(alt_text)}">'
+                  '<p><strong>Classified, geheim — 1 Punkt.</strong> Wähle verdeckt, '
+                  'decke erst am Ende auf, dann abhaken.</p>'
+                  '<button type="button" class="mz-waehlen" data-wahl="eigen">Eigenes Classified wählen</button> '
+                  + ('<button type="button" class="mz-waehlen" data-wahl="alternativ">Alternativ wählen</button> ' if alt_text else '')
+                  + '<button type="button" class="mz-aufdecken">Aufdecken</button>'
+                  '<p class="mz-classified-status"></p><p class="mz-geheim" hidden></p>'
+                  '<label class="mz-ziel"><input type="checkbox" class="mz-classified-haken" disabled> '
+                  '<span>Classified erfüllt</span> <strong>— 1 Punkt</strong></label></div>')
+        seiten_html += (f'<div class="mz-seite" data-seite="{seite_id}" data-name="{esc(seite_name)}">'
+                        f'<h4>{esc(seite_name)}</h4>' + kopf("Primärziele") + haken("primaer", "p")
+                        + kopf("Sekundärziele") + haken("sekundaer", "s") + cl
+                        + '<p class="mz-stand"></p>'
+                        '<button type="button" class="mz-abschluss">Mission abgeschlossen</button> '
+                        '<button type="button" class="mz-reset">Mission zurücksetzen</button></div>')
+    notiz_html = "".join(md_html(n) for n in notizen)
+    return (f'<div class="mz" data-band="{band}" data-mission="{nr}">'
+            '<p class="mz-kampagne"></p>'
+            '<p>Hake erreichte Ziele ab, je Seite getrennt. Punkte zählen sofort; '
+            'erst „Mission abgeschlossen“ trägt das Ergebnis in Kampagne und Zustandsblatt ein. '
+            'Solo bleibt die Gegenseite leer: nicht gespielt. Nur in diesem Browser gespeichert.</p>'
+            + seiten_html + notiz_html
+            + '<button type="button" class="mz-band-reset">Alle Ziele Band zurücksetzen</button></div>')
+
+def mission_html(band, nr, text):
+    """Missions-Text mit Briefing je Seite und abhakbaren Zielen."""
+    m = re.search(r"^## Ziele und Zielpunkte\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    if not m:
+        return briefing_details(text)
+    platzhalter = "\n\n@@MISSIONSZIELE@@\n\n"
+    rest = text[:m.start()] + platzhalter + text[m.end():]
+    return briefing_details(rest).replace(
+        "<p>@@MISSIONSZIELE@@</p>",
+        details("Mission Objectives", "<h3>Ziele und Zielpunkte</h3>" + ziele_html(band, nr, m.group(1))))
+
 def seite(titel, untertitel, inhalt, aktiv):
     nav = "".join(
         f'<a href="{d}"{" class=aktiv" if d == aktiv else ""}>{n}</a>'
@@ -260,7 +341,7 @@ def seite(titel, untertitel, inhalt, aktiv):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css?v=20261228c">
+<link rel="stylesheet" href="assets/style.css?v=20261229a">
 </head>
 <body>
 <header>
@@ -278,7 +359,7 @@ def seite(titel, untertitel, inhalt, aktiv):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261228c"></script>
+<script src="assets/app.js?v=20261229a"></script>
 </body>
 </html>
 """
@@ -420,6 +501,17 @@ header.hat-menue nav a:first-child{border-top:none}
   html.zb-druck #zustand-auto details{display:block}
   html.zb-druck #zustand-auto textarea{border:none;background:#fff;color:#000}
 }
+/* Missionsziele abhaken (KONZEPT-MISSIONSZIELE-ABHAKEN.md) */
+.mz-kampagne{font-weight:700;color:var(--akzent)}
+.mz-seite{border:1px solid var(--linie);border-radius:.6rem;padding:.6rem .9rem;margin:.7rem 0}
+.mz-seite h4{margin:.2rem 0;color:var(--akzent)}
+.mz-ziel{display:flex;gap:.6rem;align-items:flex-start;border:1px solid var(--linie);border-radius:.4rem;padding:.55rem .7rem;margin:.45rem 0;cursor:pointer}
+.mz-ziel input{width:1.3rem;height:1.3rem;flex:none;margin-top:.15rem}
+.mz-ziel span{flex:1}
+.mz-classified{border:1px dashed var(--linie);border-radius:.5rem;padding:.5rem .7rem;margin:.6rem 0}
+.mz-classified button{margin:.2rem .2rem .2rem 0}
+.mz-waehlen.aktiv{border-color:var(--akzent);color:var(--akzent);font-weight:800}
+.mz-stand{font-weight:700}
 """
 
 JS = r"""
@@ -930,7 +1022,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   }
   function exportieren(){
     const daten={typ:'open-or-burn-zustand',version:2,band:band,titel:cfg.titel,
-      datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell};
+      datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell,ziele:laden('open-or-burn-ziele-band'+band.replace('-shasvastii',''),{})};
     const blob=new Blob([JSON.stringify(daten,null,2)],{type:'application/json'});
     const a=document.createElement('a');a.href=URL.createObjectURL(blob);
     a.download='zustandsblatt-band'+band+'.json';a.click();
@@ -1212,7 +1304,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     knopf('Stand exportieren','JSON-Datei für anderes Gerät oder Sicherung',exportieren);
     knopf('Stand kopieren','JSON in die Zwischenablage',async()=>{
       const daten={typ:'open-or-burn-zustand',version:2,band:band,titel:cfg.titel,
-        datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell};
+        datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell,ziele:laden('open-or-burn-ziele-band'+band.replace('-shasvastii',''),{})};
       try{await navigator.clipboard.writeText(JSON.stringify(daten,null,2));
         alert('Stand kopiert. Auf dem anderen Gerät im Zustandsblatt importieren.');}
       catch(e){prompt('Stand kopieren:',JSON.stringify(daten));}});
@@ -1225,7 +1317,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
         if(daten.typ!=='open-or-burn-zustand')throw new Error('falsche Datei');
         if(String(daten.band)!==String(band)&&!confirm('Stand ist von Band '+daten.band
           +', dieses Blatt ist Band '+band+'. Trotzdem importieren?'))return;
-        auswahl=daten.auswahl||{};manuell=daten.manuell||{};
+        auswahl=daten.auswahl||{};manuell=daten.manuell||{};if(daten.ziele)localStorage.setItem('open-or-burn-ziele-band'+band.replace('-shasvastii',''),JSON.stringify(daten.ziele));
         speichern();markieren();zeigen();alert('Stand importiert.');
       }).catch(()=>alert('Import fehlgeschlagen: keine gültige Zustandsblatt-Datei.'));
     });
@@ -1286,6 +1378,162 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   });
   markieren();zeigen();
   if(location.hash==='#zustandsblatt'){blatt.open=true;}
+})();
+
+// Missionsziele abhaken (KONZEPT-MISSIONSZIELE-ABHAKEN.md, Rinaldo 2026-12-29):
+// Jedes Ziel Kästchen+Punkte, je Seite getrennt, Classified verdeckt wählen
+// und erst am Ende aufdecken, Abschluss-Knopf zählt für Kampagne (max. 11 je
+// Mission, 55 je Band) und trägt ins Zustandsblatt ein. Solo: Gegenseite
+// leer = nicht gespielt. Speicher wie Gelesen, Export/Import mit Zustandsblatt.
+(function(){
+  const bloecke=[...document.querySelectorAll('.mz')];
+  if(!bloecke.length)return;
+  const band=bloecke[0].dataset.band;
+  const schluessel='open-or-burn-ziele-band'+band;
+  function laden(){try{return JSON.parse(localStorage.getItem(schluessel)||'{}')||{};}catch(e){return {};}}
+  let stand=laden();
+  const speichern=()=>localStorage.setItem(schluessel,JSON.stringify(stand));
+  const seiten=[...bloecke[0].querySelectorAll('.mz-seite')].map(el=>
+    ({id:el.dataset.seite,name:el.dataset.name}));
+  function zustand(mission,seite){
+    stand[mission]=stand[mission]||{};
+    stand[mission][seite]=stand[mission][seite]||
+      {haken:[],classifiedWahl:'',classifiedAufgedeckt:false,classifiedErfuellt:false,abgeschlossen:false,punkte:0};
+    return stand[mission][seite];
+  }
+  function punkteVon(block,seiteEl,st){
+    let primaer=0,sekundaer=0;
+    seiteEl.querySelectorAll('.mz-haken').forEach(k=>{
+      if(!st.haken.includes(k.dataset.id))return;
+      if(k.dataset.gruppe==='primaer')primaer+=parseInt(k.dataset.punkte,10);
+      else sekundaer+=parseInt(k.dataset.punkte,10);
+    });
+    return Math.min(6,primaer)+Math.min(4,sekundaer)+(st.classifiedErfuellt?1:0);
+  }
+  function gespielt(st){return st.haken.length||st.classifiedWahl||st.abgeschlossen;}
+  function kampagne(){
+    return seiten.map(s=>{
+      let punkte=0,fertig=0;
+      for(let m=1;m<=5;m++){
+        const st=stand[m]&&stand[m][s.id];
+        if(st&&st.abgeschlossen){punkte+=st.punkte||0;fertig++;}
+      }
+      let text='Band '+band+' · '+s.name+': '+punkte+' von 55 Punkten · '
+        +fertig+' von 5 Missionen abgeschlossen';
+      if(fertig===5)text+=' · Wertung: '+(punkte>=44?'44–55 — stark, aber lies die Gedenkliste laut vor'
+        :punkte>=28?'28–43 — erreicht, mit Preis':'unter 28 — überlebt ist auch ein Ausgang')
+        +' · Ausgangsvorschlag steht im Zustandsblatt, überschreibbar';
+      else if(!fertig)text+=' · noch nicht gespielt';
+      return text;
+    }).join('  |  ');
+  }
+  function blattEintrag(mission,seiteEl,st,entfernen){
+    const romanBand=band==='1'?(seiteEl.dataset.seite==='shasvastii'?'1-shasvastii':'1'):band;
+    const mk='open-or-burn-zustand-manuell-band'+romanBand;
+    let manuell={};try{manuell=JSON.parse(localStorage.getItem(mk)||'{}')||{};}catch(e){}
+    const praefix='Mission '+mission+' · '+seiteEl.dataset.name+' (automatisch):';
+    const zeile=praefix+' '+st.punkte+' von 11 Punkten, Classified '
+      +(st.classifiedErfuellt?'erfüllt':st.classifiedWahl?'nicht erfüllt':'nicht gewählt')
+      +', Mission abgeschlossen.';
+    ['Zielpunkte','Missionsergebnisse'].forEach(kat=>{
+      let zeilen=String(manuell[kat]||'').split('\n').filter(z=>z.trim()&&!z.startsWith(praefix));
+      if(!entfernen)zeilen.push(zeile);
+      if(zeilen.length)manuell[kat]=zeilen.join('\n');else delete manuell[kat];
+    });
+    localStorage.setItem(mk,JSON.stringify(manuell));
+  }
+  function zeigen(){
+    bloecke.forEach(block=>{
+      const mission=block.dataset.mission;
+      block.querySelectorAll('.mz-seite').forEach(seiteEl=>{
+        const st=zustand(mission,seiteEl.dataset.seite);
+        seiteEl.querySelectorAll('.mz-haken').forEach(k=>{k.checked=st.haken.includes(k.dataset.id);});
+        const punkte=punkteVon(block,seiteEl,st);
+        if(st.abgeschlossen&&st.punkte!==punkte){st.punkte=punkte;speichern();blattEintrag(mission,seiteEl,st,false);}
+        const cl=seiteEl.querySelector('.mz-classified');
+        if(cl){
+          cl.querySelectorAll('.mz-waehlen').forEach(b=>{
+            const aktiv=st.classifiedWahl===b.dataset.wahl;
+            b.classList.toggle('aktiv',aktiv);
+            b.textContent=(aktiv?'✓ ':'')+(b.dataset.wahl==='eigen'?'Eigenes Classified wählen':'Alternativ wählen');
+          });
+          const status=cl.querySelector('.mz-classified-status');
+          status.textContent=!st.classifiedWahl?'Noch kein Classified gewählt.'
+            :st.classifiedAufgedeckt?'Classified aufgedeckt:':'Classified gewählt ✓ — verdeckt bis zum Aufdecken.';
+          const geheim=cl.querySelector('.mz-geheim');
+          geheim.hidden=!st.classifiedAufgedeckt;
+          geheim.textContent=st.classifiedAufgedeckt
+            ?(st.classifiedWahl==='alternativ'?cl.dataset.altText:cl.dataset.eigenText):'';
+          const haken=cl.querySelector('.mz-classified-haken');
+          haken.disabled=!st.classifiedAufgedeckt;
+          haken.checked=!!st.classifiedErfuellt;
+          cl.querySelector('.mz-aufdecken').disabled=!st.classifiedWahl||st.classifiedAufgedeckt;
+        }
+        seiteEl.querySelector('.mz-stand').textContent=gespielt(st)
+          ?seiteEl.dataset.name+': '+punkte+' von 11 Punkten'
+            +(st.abgeschlossen?' · Mission abgeschlossen ✓':' · Zwischenstand, noch nicht abgeschlossen')
+          :seiteEl.dataset.name+': nicht gespielt';
+        seiteEl.querySelector('.mz-abschluss').textContent=
+          st.abgeschlossen?'Abschluss zurücknehmen':'Mission abgeschlossen';
+      });
+      const k=block.querySelector('.mz-kampagne');
+      if(k)k.textContent=kampagne();
+    });
+  }
+  bloecke.forEach(block=>{
+    const mission=block.dataset.mission;
+    block.querySelectorAll('.mz-seite').forEach(seiteEl=>{
+      const st=()=>zustand(mission,seiteEl.dataset.seite);
+      seiteEl.querySelectorAll('.mz-haken').forEach(k=>{
+        k.addEventListener('change',()=>{
+          const s=st();
+          s.haken=k.checked?[...new Set([...s.haken,k.dataset.id])]
+            :s.haken.filter(id=>id!==k.dataset.id);
+          s.punkte=punkteVon(block,seiteEl,s);speichern();
+          if(s.abgeschlossen)blattEintrag(mission,seiteEl,s,false);
+          zeigen();
+        });
+      });
+      const cl=seiteEl.querySelector('.mz-classified');
+      if(cl){
+        cl.querySelectorAll('.mz-waehlen').forEach(b=>b.addEventListener('click',()=>{
+          const s=st();s.classifiedWahl=b.dataset.wahl;
+          s.classifiedAufgedeckt=false;s.classifiedErfuellt=false;
+          s.punkte=punkteVon(block,seiteEl,s);speichern();zeigen();
+        }));
+        cl.querySelector('.mz-aufdecken').addEventListener('click',()=>{
+          st().classifiedAufgedeckt=true;speichern();zeigen();
+        });
+        cl.querySelector('.mz-classified-haken').addEventListener('change',e=>{
+          const s=st();s.classifiedErfuellt=e.target.checked;
+          s.punkte=punkteVon(block,seiteEl,s);speichern();
+          if(s.abgeschlossen)blattEintrag(mission,seiteEl,s,false);
+          zeigen();
+        });
+      }
+      seiteEl.querySelector('.mz-abschluss').addEventListener('click',()=>{
+        const s=st();
+        s.abgeschlossen=!s.abgeschlossen;s.zeit=Date.now();
+        s.punkte=punkteVon(block,seiteEl,s);speichern();
+        blattEintrag(mission,seiteEl,s,!s.abgeschlossen);zeigen();
+      });
+      seiteEl.querySelector('.mz-reset').addEventListener('click',()=>{
+        if(!confirm('Mission '+mission+' für '+seiteEl.dataset.name+' zurücksetzen?'))return;
+        const s=st();blattEintrag(mission,seiteEl,s,true);
+        delete stand[mission][seiteEl.dataset.seite];speichern();zeigen();
+      });
+    });
+    const bandReset=block.querySelector('.mz-band-reset');
+    if(bandReset)bandReset.addEventListener('click',()=>{
+      if(!confirm('Alle Missionsziele für Band '+band+' zurücksetzen?'))return;
+      bloecke.forEach(b=>b.querySelectorAll('.mz-seite').forEach(seiteEl=>{
+        const st=stand[b.dataset.mission]&&stand[b.dataset.mission][seiteEl.dataset.seite];
+        if(st&&st.abgeschlossen)blattEintrag(b.dataset.mission,seiteEl,st,true);
+      }));
+      stand={};speichern();zeigen();
+    });
+  });
+  zeigen();
 })();
 """
 
@@ -1611,7 +1859,10 @@ def baue_missionen(caps):
                 for name in list(abschnitte):
                     if name == q or name.startswith("Auto-Player"):
                         if ziel == "Scenario Special Rules" or name == q:
-                            inhalt += f"<h3>{esc(name)}</h3>" + md_html(abschnitte.pop(name))
+                            if name == "Ziele und Zielpunkte":
+                                inhalt += f"<h3>{esc(name)}</h3>" + ziele_html(1, nr, abschnitte.pop(name))
+                            else:
+                                inhalt += f"<h3>{esc(name)}</h3>" + md_html(abschnitte.pop(name))
             if ziel == "Forces and Deployment":
                 svg = sorted((ROOT / "missionsbuch/svg").glob(f"mission{nr}-*.svg"))[0]
                 shutil.copy(svg, OUT / "assets" / svg.name)

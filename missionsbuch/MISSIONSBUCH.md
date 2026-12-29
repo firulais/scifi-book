@@ -133,11 +133,18 @@ Spielfeld 48 × 48 Zoll, Hafen: Containerreihen, Zollbüro, Kran, Lagerhalle, Ka
 
 ## Ziele und Zielpunkte
 
-**Primärziele, zwei Ziele zu je 3 Punkten:** Den Container mit einem Spezialisten öffnen und die Konsole sichern. Die Silk-Behälter unbeschädigt in die eigene Aufstellungszone bringen oder am Container sichern.
+**Primärziele, zwei Ziele zu je 3 Punkten:**
+- ☐ Den Container mit einem Spezialisten öffnen und die Konsole sichern. — 3 Punkte
+- ☐ Die Silk-Behälter unbeschädigt in die eigene Aufstellungszone bringen oder am Container sichern. — 3 Punkte
 
-**Sekundärziele, zwei Ziele zu je 2 Punkten:** Yara und Noa per CivEvac in Sicherheit bringen. Die Zollplombe oder die Kameraaufzeichnung besorgen, bevor sie gelöscht wird — auf der Karte sind das die beiden Marker S1 und S2 für dasselbe Ziel, nicht zwei Ziele.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:**
+- ☐ Yara und Noa per CivEvac in Sicherheit bringen. — 2 Punkte
+- ☐ Die Zollplombe oder die Kameraaufzeichnung besorgen, bevor sie gelöscht wird — auf der Karte sind das die beiden Marker S1 und S2 für dasselbe Ziel, nicht zwei Ziele. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Ruis Namen aus der Sache heraushalten. Shasvastii: Gesicht und Stimme der PanO-Anführerin aufzeichnen, ohne gesehen zu werden. Alternativ: Niemand stirbt in dieser Mission.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanOceania: Ruis Namen aus der Sache heraushalten. — 1 Punkt
+- ☐ Shasvastii: Gesicht und Stimme der PanO-Anführerin aufzeichnen, ohne gesehen zu werden. — 1 Punkt
+- ☐ Alternativ: Niemand stirbt in dieser Mission. — 1 Punkt
 
 **Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
@@ -200,11 +207,17 @@ Klinikinneres: Empfang, Wartezimmer, Behandlungsräume, Büro mit Tresor, Kühlr
 
 ## Ziele und Zielpunkte
 
-**Primärziele, zwei Ziele zu je 3 Punkten:** Tresor mit Spezialist öffnen und Ledger sichern, Zielzahl 14, gesenkt durch Selins Vertrauen, Aishas Dienstplan, Mei-Lins Code, Denis am Server, Lina draußen — jeder Vorteil minus 2. Behandlungsdaten aus dem Behandlungsraum kopieren, ohne Patienten zu gefährden.
+**Primärziele, zwei Ziele zu je 3 Punkten:**
+- ☐ Tresor mit Spezialist öffnen und Ledger sichern, Zielzahl 14, gesenkt durch Selins Vertrauen, Aishas Dienstplan, Mei-Lins Code, Denis am Server, Lina draußen — jeder Vorteil minus 2. — 3 Punkte
+- ☐ Behandlungsdaten aus dem Behandlungsraum kopieren, ohne Patienten zu gefährden. — 3 Punkte
 
-**Sekundärziele, zwei Ziele zu je 2 Punkten:** Eine Silk-Charge unbeschädigt aus dem Kühlraum bringen. Haddad lebend und sprechend herausbringen, CivEvac oder freiwillig.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:**
+- ☐ Eine Silk-Charge unbeschädigt aus dem Kühlraum bringen. — 2 Punkte
+- ☐ Haddad lebend und sprechend herausbringen, CivEvac oder freiwillig. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Tomas' Behandlungsnummer aus dem Ledger entfernen oder sichern, bevor Ibarra sie sieht. Shasvastii: Den nicht-menschlichen Namen löschen, ohne den Rest des Ledgers zu zerstören.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanOceania: Tomas' Behandlungsnummer aus dem Ledger entfernen oder sichern, bevor Ibarra sie sieht. — 1 Punkt
+- ☐ Shasvastii: Den nicht-menschlichen Namen löschen, ohne den Rest des Ledgers zu zerstören. — 1 Punkt
 
 **Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
@@ -267,11 +280,21 @@ Hafen mit drei Infrastrukturknoten: Kransteuerung, Energie, Wasser. Zollhof, Arb
 
 ## Ziele und Zielpunkte
 
-**Primärziele, Resilience Operations, drei Knoten zu je 2 Punkten:** Kransteuerung, Energie und Wasser. Am Ende jeder Runde prüft ihr, wer jeden Knoten kontrolliert und ob er noch funktioniert; Sabotage und Reparatur durch Spezialisten verändern diesen Zustand. Die Punkte gibt es einmal am Missionsende: 2 Punkte je Knoten an die Seite, die ihn dann kontrolliert und funktionsfähig hält — höchstens 6 Punkte, nicht 6 je Runde.
+**Primärziele, Resilience Operations, drei Knoten zu je 2 Punkten:**
+- ☐ Kransteuerung am Missionsende kontrollieren und funktionsfähig halten — 2 Punkte
+- ☐ Energie am Missionsende kontrollieren und funktionsfähig halten — 2 Punkte
+- ☐ Wasser am Missionsende kontrollieren und funktionsfähig halten — 2 Punkte
 
-**Sekundärziele, zwei Ziele zu je 2 Punkten:** Beweise im Zollbüro besorgen. Rui und seine Familie per CivEvac in Sicherheit bringen.
+Am Ende jeder Runde prüft ihr, wer jeden Knoten kontrolliert und ob er noch funktioniert; Sabotage und Reparatur durch Spezialisten verändern diesen Zustand. Die Punkte gibt es einmal am Missionsende: 2 Punkte je Knoten an die Seite, die ihn dann kontrolliert und funktionsfähig hält — höchstens 6 Punkte, nicht 6 je Runde.
 
-**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Lina tötet niemanden in dieser Mission. Shasvastii: Vorns Partnerin finden — oder beweisen, dass sie nicht mehr schreibt. Alternativ: Das Sabotagegerät zerstören, ohne den Kran zu zerstören.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:**
+- ☐ Beweise im Zollbüro besorgen. — 2 Punkte
+- ☐ Rui und seine Familie per CivEvac in Sicherheit bringen. — 2 Punkte
+
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanOceania: Lina tötet niemanden in dieser Mission. — 1 Punkt
+- ☐ Shasvastii: Vorns Partnerin finden — oder beweisen, dass sie nicht mehr schreibt. — 1 Punkt
+- ☐ Alternativ: Das Sabotagegerät zerstören, ohne den Kran zu zerstören. — 1 Punkt
 
 **Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
@@ -334,11 +357,18 @@ Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung
 
 ## Ziele und Zielpunkte
 
-**Primärziele, zwei Ziele zu je 3 Punkten:** Toten Briefkasten mit Spezialist öffnen oder sichern, Zielzahl 11, gesenkt durch Informationen aus Mission 2. Den Träger des Namens als Designated Target erreichen und befragen oder schützen, nicht töten.
+**Primärziele, zwei Ziele zu je 3 Punkten:**
+- ☐ Toten Briefkasten mit Spezialist öffnen oder sichern, Zielzahl 11, gesenkt durch Informationen aus Mission 2. — 3 Punkte
+- ☐ Den Träger des Namens als Designated Target erreichen und befragen oder schützen, nicht töten. — 3 Punkte
 
-**Sekundärziele, zwei Ziele zu je 2 Punkten:** Spur sichern, bevor sie gelöscht wird. Samenbehälter der Shasvastii unbeschädigt lassen oder in Sicherheit bringen — auch PanOceania kann diesen Punkt bekommen, wenn sie ihn schützt statt stiehlt.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:**
+- ☐ Spur sichern, bevor sie gelöscht wird. — 2 Punkte
+- ☐ Samenbehälter der Shasvastii unbeschädigt lassen oder in Sicherheit bringen — auch PanOceania kann diesen Punkt bekommen, wenn sie ihn schützt statt stiehlt. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Mara sendet kein Zeichen an die Shasvastii — oder sie sendet es offen und trägt den Rufverlust im Zustandsblatt; beides erfüllt das Ziel, nur der Preis ist ein anderer. Shasvastii: Ithils Frage zu Ende stellen lassen. Alternativ: Niemand schießt zuerst.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanOceania: Mara sendet kein Zeichen an die Shasvastii — oder sie sendet es offen und trägt den Rufverlust im Zustandsblatt; beides erfüllt das Ziel, nur der Preis ist ein anderer. — 1 Punkt
+- ☐ Shasvastii: Ithils Frage zu Ende stellen lassen. — 1 Punkt
+- ☐ Alternativ: Niemand schießt zuerst. — 1 Punkt
 
 **Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
@@ -399,11 +429,18 @@ Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dsc
 
 ## Ziele und Zielpunkte
 
-**Primärziele, zwei Ziele zu je 3 Punkten:** Silk-Charge per CASEVAC in Sicherheit bringen, Zielzahl 12, gesenkt durch Haddads Hilfe, Informationen und zusätzliche Figuren. Datenkern mit Spezialist stoppen oder Auktion löschen, Zielzahl 13, gesenkt durch Ledger, Namen und Zeugen.
+**Primärziele, zwei Ziele zu je 3 Punkten:**
+- ☐ Silk-Charge per CASEVAC in Sicherheit bringen, Zielzahl 12, gesenkt durch Haddads Hilfe, Informationen und zusätzliche Figuren. — 3 Punkte
+- ☐ Datenkern mit Spezialist stoppen oder Auktion löschen, Zielzahl 13, gesenkt durch Ledger, Namen und Zeugen. — 3 Punkte
 
-**Sekundärziele, zwei Ziele zu je 2 Punkten:** Auktionsliste besorgen. Kühlung stabil halten (Resilience): Am Ende jeder Runde prüft ihr, ob die Kühlung noch funktioniert; die 2 Punkte gibt es einmal am Missionsende, wenn sie dann noch stabil ist. Bricht sie vorher, verliert die Charge Wert und Zeit.
+**Sekundärziele, zwei Ziele zu je 2 Punkten:**
+- ☐ Auktionsliste besorgen. — 2 Punkte
+- ☐ Kühlung stabil halten (Resilience): Am Ende jeder Runde prüft ihr, ob die Kühlung noch funktioniert; die 2 Punkte gibt es einmal am Missionsende, wenn sie dann noch stabil ist. Bricht sie vorher, verliert die Charge Wert und Zeit. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** PanOceania: Tomas Voss entscheidet selbst, ob er die Charge annimmt — nicht der Würfel und nicht Mara; tragt seine Entscheidung ins Zustandsblatt ein, dann zählt das Ziel. Shasvastii: Namen der Zelle aus der Verkaufsliste löschen und im Gedächtnis behalten. Alternativ: Haddad überlebt und sagt die Wahrheit.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ PanOceania: Tomas Voss entscheidet selbst, ob er die Charge annimmt — nicht der Würfel und nicht Mara; tragt seine Entscheidung ins Zustandsblatt ein, dann zählt das Ziel. — 1 Punkt
+- ☐ Shasvastii: Namen der Zelle aus der Verkaufsliste löschen und im Gedächtnis behalten. — 1 Punkt
+- ☐ Alternativ: Haddad überlebt und sagt die Wahrheit. — 1 Punkt
 
 **Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 

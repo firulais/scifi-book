@@ -128,11 +128,18 @@ Schematisches Schiffsdeck, 48 × 48 Zoll: Messe Mitte (lange Tische, Küche Ost 
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Die Liste — das Original, Papier und Datei — in Messe oder Quartier mit einem Spezialisten sichern und vollständig lesen, Zielzahl 12, gesenkt durch Elenas Vertrauen, Denis' Papierbuch, ein angenommenes Gespräch mit Lucia oder Tobias — jeder Vorteil minus 2. Alle vierzehn Namen laut aussprechen oder eintragen, bevor das Audit sie als Nummern liest: Mindestens zehn der vierzehn müssen am Ende von Runde 3 als Menschen benannt sein — anwesend, unverletzt oder mit Namen versorgt —, nicht als Punkte.
+**Primärziele, je 3 Punkte:**
+- ☐ Die Liste — das Original, Papier und Datei — in Messe oder Quartier mit einem Spezialisten sichern und vollständig lesen, Zielzahl 12, gesenkt durch Elenas Vertrauen, Denis' Papierbuch, ein angenommenes Gespräch mit Lucia oder Tobias — jeder Vorteil minus 2. — 3 Punkte
+- ☐ Alle vierzehn Namen laut aussprechen oder eintragen, bevor das Audit sie als Nummern liest: Mindestens zehn der vierzehn müssen am Ende von Runde 3 als Menschen benannt sein — anwesend, unverletzt oder mit Namen versorgt —, nicht als Punkte. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Messe und Küche bis Ende Runde 3 funktionsfähig und neutral halten (Resilience: Am Ende jeder Runde zählt Kontrolle und Funktion; solange Elena kocht, gilt die Küchenregel). Alle Zivilisten und Kinder in der Messe per CivEvac in die Quartiere bringen oder bei ihren Familien lassen, ohne dass einer als Schild oder Druckmittel benutzt wurde.
+**Sekundärziele, je 2 Punkte:**
+- ☐ Messe und Küche bis Ende Runde 3 funktionsfähig und neutral halten (Resilience: Am Ende jeder Runde zählt Kontrolle und Funktion; solange Elena kocht, gilt die Küchenregel). — 2 Punkte
+- ☐ Alle Zivilisten und Kinder in der Messe per CivEvac in die Quartiere bringen oder bei ihren Familien lassen, ohne dass einer als Schild oder Druckmittel benutzt wurde. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** Gäste: Mara isst, was Elena ihr hinstellt, und fragt nach dem fünfzehnten Namen, statt ihn zu fordern. Liste: Lucia oder Tobias — nur einer von beiden — sagt laut, wem der Abbruch-Befehl gehört. Alternativ für beide: Niemand öffnet den Waffen-Schrank in dieser Mission.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ Gäste: Mara isst, was Elena ihr hinstellt, und fragt nach dem fünfzehnten Namen, statt ihn zu fordern. — 1 Punkt
+- ☐ Liste: Lucia oder Tobias — nur einer von beiden — sagt laut, wem der Abbruch-Befehl gehört. — 1 Punkt
+- ☐ Alternativ für beide: Niemand öffnet den Waffen-Schrank in dieser Mission. — 1 Punkt
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 
@@ -197,11 +204,18 @@ Drei Schiffsebenen als Zonen eines Spielfelds, 48 × 48 Zoll, durch Treppen und 
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Marios Spur sichern: Quartierbuch, Schuldenliste und eine Nachricht ohne Absender an drei Orten der Ebenen finden und mit einem Spezialisten lesen, Zielzahl 13, gesenkt durch Elenas Führung, Denis' Papierbuch, Ruths Vertrauen, ein Gespräch mit Bruno — jeder Vorteil minus 2. Den Informanten an Bord als Designated Target erreichen, markieren oder befragen, ohne ihn zu erschießen und ohne eine Familie zu beschuldigen, die es nicht war: Ein falscher Name kostet diese 3 Punkte und Ruf bei allen Nomads.
+**Primärziele, je 3 Punkte:**
+- ☐ Marios Spur sichern: Quartierbuch, Schuldenliste und eine Nachricht ohne Absender an drei Orten der Ebenen finden und mit einem Spezialisten lesen, Zielzahl 13, gesenkt durch Elenas Führung, Denis' Papierbuch, Ruths Vertrauen, ein Gespräch mit Bruno — jeder Vorteil minus 2. — 3 Punkte
+- ☐ Den Informanten an Bord als Designated Target erreichen, markieren oder befragen, ohne ihn zu erschießen und ohne eine Familie zu beschuldigen, die es nicht war: Ein falscher Name kostet diese 3 Punkte und Ruf bei allen Nomads. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Alle drei Ebenen bis Ende Runde 3 begehbar und versorgt halten — Lebenserhaltung, Licht, Aufzüge (Resilience: Am Ende jeder Runde zählt Kontrolle und Funktion). Alle Zivilisten und schlafenden Kinder in den Quartieren ungestört lassen oder bei Alarm per CivEvac in die Messe bringen, ohne Panik und ohne dass ein Kind als Druckmittel benutzt wurde.
+**Sekundärziele, je 2 Punkte:**
+- ☐ Alle drei Ebenen bis Ende Runde 3 begehbar und versorgt halten — Lebenserhaltung, Licht, Aufzüge (Resilience: Am Ende jeder Runde zählt Kontrolle und Funktion). — 2 Punkte
+- ☐ Alle Zivilisten und schlafenden Kinder in den Quartieren ungestört lassen oder bei Alarm per CivEvac in die Messe bringen, ohne Panik und ohne dass ein Kind als Druckmittel benutzt wurde. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** Gäste: Denis findet eine Zahl in Marios Buch, die er Mara nicht zeigt — oder er zeigt sie und trägt ein, warum. Liste: Vera sagt Rafael die Wahrheit über ihre Angst vor Nähe, oder Rafael sagt Vera die Wahrheit über seine Tunguska-Schulden. Alternativ für beide: Marios Becher wird gefunden, gespült und zurückgestellt. Niemand trinkt daraus.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ Gäste: Denis findet eine Zahl in Marios Buch, die er Mara nicht zeigt — oder er zeigt sie und trägt ein, warum. — 1 Punkt
+- ☐ Liste: Vera sagt Rafael die Wahrheit über ihre Angst vor Nähe, oder Rafael sagt Vera die Wahrheit über seine Tunguska-Schulden. — 1 Punkt
+- ☐ Alternativ für beide: Marios Becher wird gefunden, gespült und zurückgestellt. Niemand trinkt daraus. — 1 Punkt
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 
@@ -266,11 +280,18 @@ Hauptdeck, 48 × 48 Zoll: Messe West (Lucias Herz, Elenas Küche), Kapelle Ost (
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Einen der beiden Befehle vollständig ausführen oder beide ehrlich versöhnen: Entweder Zugriff auf das Audit-Depot mit einem Spezialisten vorbereiten, ohne es zu öffnen, Zielzahl 14, gesenkt durch Nulos Daten, Denis' Papier, Lucias Namen bei der Besatzung — jeder Vorteil minus 2; oder Abbruch sichern: Depot, Liste und Team so zurückfahren, dass kein Zugriff mehr möglich ist und niemand dafür bestraft wird, Zielzahl 14, gesenkt durch Tobias' Gewissen, Miriams Stimme, Elenas Küche als neutralem Boden. Wer beides halb tut, bekommt keine der beiden 3 Punkte — das ist die Lektion der Mission. Die Sabotage finden und stoppen, bevor sie Verletzte macht: Sabotagepunkt mit Spezialisten sichern und den Saboteur als Designated Target markieren, ohne eine der beiden Gruppen pauschal zu beschuldigen.
+**Primärziele, je 3 Punkte:**
+- ☐ Einen der beiden Befehle vollständig ausführen oder beide ehrlich versöhnen: Entweder Zugriff auf das Audit-Depot mit einem Spezialisten vorbereiten, ohne es zu öffnen, Zielzahl 14, gesenkt durch Nulos Daten, Denis' Papier, Lucias Namen bei der Besatzung — jeder Vorteil minus 2; oder Abbruch sichern: Depot, Liste und Team so zurückfahren, dass kein Zugriff mehr möglich ist und niemand dafür bestraft wird, Zielzahl 14, gesenkt durch Tobias' Gewissen, Miriams Stimme, Elenas Küche als neutralem Boden. Wer beides halb tut, bekommt keine der beiden 3 Punkte — das ist die Lektion der Mission. — 3 Punkte
+- ☐ Die Sabotage finden und stoppen, bevor sie Verletzte macht: Sabotagepunkt mit Spezialisten sichern und den Saboteur als Designated Target markieren, ohne eine der beiden Gruppen pauschal zu beschuldigen. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Messe und Kapelle bis Ende Runde 3 beide funktionsfähig und offen halten — Essen und Gebet sind Resilience, auch wenn kein Regelbuch es so nennt (am Ende jeder Runde zählt Kontrolle und Funktion). Alle Zivilisten und Kinder in Quartieren und Messe per CivEvac aus der Korridorlinie bringen oder bei ihren Familien lassen, ohne dass einer als Schild, Geisel oder Beweis benutzt wurde.
+**Sekundärziele, je 2 Punkte:**
+- ☐ Messe und Kapelle bis Ende Runde 3 beide funktionsfähig und offen halten — Essen und Gebet sind Resilience, auch wenn kein Regelbuch es so nennt (am Ende jeder Runde zählt Kontrolle und Funktion). — 2 Punkte
+- ☐ Alle Zivilisten und Kinder in Quartieren und Messe per CivEvac aus der Korridorlinie bringen oder bei ihren Familien lassen, ohne dass einer als Schild, Geisel oder Beweis benutzt wurde. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** Gäste: Mara sagt laut, welchem Befehl sie folgen würde — und trägt ein, was es sie kostet, es gesagt zu haben. Liste: Bruno und Lucia oder Miriam und Tobias versöhnen sich für einen Satz lang, vor Zeugen, ohne dass der Streit dadurch erledigt wäre. Alternativ für beide: Ruth spricht von der Galerie einen Satz, und beide Gruppen hören zu, statt zu antworten.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ Gäste: Mara sagt laut, welchem Befehl sie folgen würde — und trägt ein, was es sie kostet, es gesagt zu haben. — 1 Punkt
+- ☐ Liste: Bruno und Lucia oder Miriam und Tobias versöhnen sich für einen Satz lang, vor Zeugen, ohne dass der Streit dadurch erledigt wäre. — 1 Punkt
+- ☐ Alternativ für beide: Ruth spricht von der Galerie einen Satz, und beide Gruppen hören zu, statt zu antworten. — 1 Punkt
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 
@@ -335,11 +356,18 @@ Hauptdeck Ost, 48 × 48 Zoll: Andockschleuse Ost (Audit-Team, Kholods Stimme üb
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Den Korridor drei Runden halten, ohne dass der Schuss fällt — oder, wenn er fällt, dass er niemanden trifft, der einen Namen hat, den ihr kennt: Anselms Stellung, Kapelle und Depotzugang bleiben unter Kontrolle eurer Seite, und kein Zivilist und kein Kind wird verletzt. Den Datenkern im Depot mit einem Spezialisten erreichen und öffnen oder versiegeln, Zielzahl 14, gesenkt durch Zugriffsvorbereitung aus Mission 3, Nulos Daten, Denis' Papierbuch, Miriams oder Elenas Stimme über Funk — jeder Vorteil minus 2. Geöffnet heißt: Schulden- und Cube-Akten sichtbar, auch Noas, auch Marios Schuld, auch Maras Akte. Versiegelt heißt: Niemand sieht sie, auch ihr nicht.
+**Primärziele, je 3 Punkte:**
+- ☐ Den Korridor drei Runden halten, ohne dass der Schuss fällt — oder, wenn er fällt, dass er niemanden trifft, der einen Namen hat, den ihr kennt: Anselms Stellung, Kapelle und Depotzugang bleiben unter Kontrolle eurer Seite, und kein Zivilist und kein Kind wird verletzt. — 3 Punkte
+- ☐ Den Datenkern im Depot mit einem Spezialisten erreichen und öffnen oder versiegeln, Zielzahl 14, gesenkt durch Zugriffsvorbereitung aus Mission 3, Nulos Daten, Denis' Papierbuch, Miriams oder Elenas Stimme über Funk — jeder Vorteil minus 2. Geöffnet heißt: Schulden- und Cube-Akten sichtbar, auch Noas, auch Marios Schuld, auch Maras Akte. Versiegelt heißt: Niemand sieht sie, auch ihr nicht. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Messe vollständig evakuieren: Alle Familien und Kinder per CivEvac in Kapelle oder Quartiere bringen, mit ihren Eltern, ohne Panik und ohne dass ein Kind als Druckmittel benutzt wurde. Verletzte per CASEVAC zu Miriam oder Elena bringen, mindestens einen mit Namen, den ihr laut vorlest, bevor ihr ihn tragt — Carmens Knie zählt als Verletzung, auch wenn sie flucht, dass es das nicht tut.
+**Sekundärziele, je 2 Punkte:**
+- ☐ Messe vollständig evakuieren: Alle Familien und Kinder per CivEvac in Kapelle oder Quartiere bringen, mit ihren Eltern, ohne Panik und ohne dass ein Kind als Druckmittel benutzt wurde. — 2 Punkte
+- ☐ Verletzte per CASEVAC zu Miriam oder Elena bringen, mindestens einen mit Namen, den ihr laut vorlest, bevor ihr ihn tragt — Carmens Knie zählt als Verletzung, auch wenn sie flucht, dass es das nicht tut. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** Gäste: Lina bringt ein Kind in Sicherheit und sagt danach den Namen des Kindes laut, statt eine Zahl zu melden. Liste: Anselm betet für die Person im Korridor, statt zu zielen — oder er zielt, schießt nicht und trägt ein, warum. Alternativ für beide: Ilya und Ruth senken ihre Gewehre gleichzeitig, ohne dass einer es befohlen hätte.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ Gäste: Lina bringt ein Kind in Sicherheit und sagt danach den Namen des Kindes laut, statt eine Zahl zu melden. — 1 Punkt
+- ☐ Liste: Anselm betet für die Person im Korridor, statt zu zielen — oder er zielt, schießt nicht und trägt ein, warum. — 1 Punkt
+- ☐ Alternativ für beide: Ilya und Ruth senken ihre Gewehre gleichzeitig, ohne dass einer es befohlen hätte. — 1 Punkt
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 
@@ -404,11 +432,20 @@ Hauptdeck und Andockschleuse, 48 × 48 Zoll: Audit-Depot West mit Datenkern, Kap
 
 ## Ziele und Zielpunkte
 
-**Primärziele, je 3 Punkte:** Den Datenkern mit einem Spezialisten endgültig sichern — löschen, versiegeln oder den Familien übergeben —, Zielzahl 13, gesenkt durch Quartierbuch aus Mission 2, geöffneten Kern aus Mission 4, Denis' Papierbuch, Nulos Wahrheit über seine Schulden, Elenas Entscheidung — jeder Vorteil minus 2. Verkaufen an Tunguska gibt diese 3 Punkte auch, aber tragt es als Verrat ein, nicht als Sieg; die Punkte zählen, die Rechnung auch. Alle vierzehn Menschen der Liste — plus Mario als Name und Elena als fünfzehnte Person im Geist der Liste — am Ende von Runde 3 benannt, anwesend, frei oder mit Namen versorgt an Bord oder an der Schleuse: Für jeden fehlenden Namen gibt es einen Punkt weniger, bis null.
+**Primärziele, je 3 Punkte:**
+- ☐ Den Datenkern mit einem Spezialisten endgültig sichern — löschen, versiegeln oder den Familien übergeben —, Zielzahl 13, gesenkt durch Quartierbuch aus Mission 2, geöffneten Kern aus Mission 4, Denis' Papierbuch, Nulos Wahrheit über seine Schulden, Elenas Entscheidung — jeder Vorteil minus 2. Verkaufen an Tunguska gibt diese 3 Punkte auch, aber tragt es als Verrat ein, nicht als Sieg; die Punkte zählen, die Rechnung auch. — 3 Punkte
+- ☐ Alle vierzehn Menschen der Liste — plus Mario als Name und Elena als fünfzehnte Person im Geist der Liste — am Ende von Runde 3 benannt, anwesend, frei oder mit Namen versorgt an Bord oder an der Schleuse: Für jeden fehlenden Namen gibt es einen Punkt weniger, bis null. — 3 Punkte
 
-**Sekundärziele, je 2 Punkte:** Andockschleuse kontrollieren, ohne dass ein Zivilist oder ein Kind als Druckmittel benutzt wurde: Wer geht, geht mit seinen Leuten; wer bleibt, bleibt aus Entscheidung, nicht aus Aktenlage. Messe, Kapelle und Lebenserhaltung bis Ende Runde 3 funktionsfähig halten (Resilience: Am Ende jeder Runde zählt Kontrolle und Funktion), damit die *La Vuelta* nach eurer Entscheidung noch ein Schiff ist und kein Beweisstück mit Antrieb.
+**Sekundärziele, je 2 Punkte:**
+- ☐ Andockschleuse kontrollieren, ohne dass ein Zivilist oder ein Kind als Druckmittel benutzt wurde: Wer geht, geht mit seinen Leuten; wer bleibt, bleibt aus Entscheidung, nicht aus Aktenlage. — 2 Punkte
+- ☐ Messe, Kapelle und Lebenserhaltung bis Ende Runde 3 funktionsfähig halten (Resilience: Am Ende jeder Runde zählt Kontrolle und Funktion), damit die *La Vuelta* nach eurer Entscheidung noch ein Schiff ist und kein Beweisstück mit Antrieb. — 2 Punkte
 
-**Classified Objectives, geheim, je 1 Punkt:** Gäste: Mara liest ihre eigene Akte im Kern — oder sie lässt sie ungelesen löschen und trägt ein, warum. Liste: Lucia und Tobias geben denselben letzten Befehl, in denselben Worten, vor Zeugen. Alternativ für beide: Elena sagt Marios Namen laut, und niemand widerspricht, korrigiert oder protokolliert ihn. Die Gedenkliste zählt hier als Kampagnenwertung mit: Lest sie laut vor, bevor ihr Punkte zählt.
+**Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
+- ☐ Gäste: Mara liest ihre eigene Akte im Kern — oder sie lässt sie ungelesen löschen und trägt ein, warum. — 1 Punkt
+- ☐ Liste: Lucia und Tobias geben denselben letzten Befehl, in denselben Worten, vor Zeugen. — 1 Punkt
+- ☐ Alternativ für beide: Elena sagt Marios Namen laut, und niemand widerspricht, korrigiert oder protokolliert ihn. — 1 Punkt
+
+Die Gedenkliste zählt hier als Kampagnenwertung mit: Lest sie laut vor, bevor ihr Punkte zählt.
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 

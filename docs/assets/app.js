@@ -1,4 +1,3 @@
-
 const wurzel=document.documentElement;
 const gespeichert=localStorage.getItem('dwc-thema');
 if(gespeichert)wurzel.dataset.theme=gespeichert;
@@ -505,7 +504,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   }
   function exportieren(){
     const daten={typ:'open-or-burn-zustand',version:2,band:band,titel:cfg.titel,
-      datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell};
+      datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell,ziele:laden('open-or-burn-ziele-band'+band.replace('-shasvastii',''),{})};
     const blob=new Blob([JSON.stringify(daten,null,2)],{type:'application/json'});
     const a=document.createElement('a');a.href=URL.createObjectURL(blob);
     a.download='zustandsblatt-band'+band+'.json';a.click();
@@ -787,7 +786,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     knopf('Stand exportieren','JSON-Datei für anderes Gerät oder Sicherung',exportieren);
     knopf('Stand kopieren','JSON in die Zwischenablage',async()=>{
       const daten={typ:'open-or-burn-zustand',version:2,band:band,titel:cfg.titel,
-        datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell};
+        datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell,ziele:laden('open-or-burn-ziele-band'+band.replace('-shasvastii',''),{})};
       try{await navigator.clipboard.writeText(JSON.stringify(daten,null,2));
         alert('Stand kopiert. Auf dem anderen Gerät im Zustandsblatt importieren.');}
       catch(e){prompt('Stand kopieren:',JSON.stringify(daten));}});
@@ -800,7 +799,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
         if(daten.typ!=='open-or-burn-zustand')throw new Error('falsche Datei');
         if(String(daten.band)!==String(band)&&!confirm('Stand ist von Band '+daten.band
           +', dieses Blatt ist Band '+band+'. Trotzdem importieren?'))return;
-        auswahl=daten.auswahl||{};manuell=daten.manuell||{};
+        auswahl=daten.auswahl||{};manuell=daten.manuell||{};if(daten.ziele)localStorage.setItem('open-or-burn-ziele-band'+band.replace('-shasvastii',''),JSON.stringify(daten.ziele));
         speichern();markieren();zeigen();alert('Stand importiert.');
       }).catch(()=>alert('Import fehlgeschlagen: keine gültige Zustandsblatt-Datei.'));
     });
@@ -861,4 +860,160 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   });
   markieren();zeigen();
   if(location.hash==='#zustandsblatt'){blatt.open=true;}
+})();
+
+// Missionsziele abhaken (KONZEPT-MISSIONSZIELE-ABHAKEN.md, Rinaldo 2026-12-29):
+// Jedes Ziel Kästchen+Punkte, je Seite getrennt, Classified verdeckt wählen
+// und erst am Ende aufdecken, Abschluss-Knopf zählt für Kampagne (max. 11 je
+// Mission, 55 je Band) und trägt ins Zustandsblatt ein. Solo: Gegenseite
+// leer = nicht gespielt. Speicher wie Gelesen, Export/Import mit Zustandsblatt.
+(function(){
+  const bloecke=[...document.querySelectorAll('.mz')];
+  if(!bloecke.length)return;
+  const band=bloecke[0].dataset.band;
+  const schluessel='open-or-burn-ziele-band'+band;
+  function laden(){try{return JSON.parse(localStorage.getItem(schluessel)||'{}')||{};}catch(e){return {};}}
+  let stand=laden();
+  const speichern=()=>localStorage.setItem(schluessel,JSON.stringify(stand));
+  const seiten=[...bloecke[0].querySelectorAll('.mz-seite')].map(el=>
+    ({id:el.dataset.seite,name:el.dataset.name}));
+  function zustand(mission,seite){
+    stand[mission]=stand[mission]||{};
+    stand[mission][seite]=stand[mission][seite]||
+      {haken:[],classifiedWahl:'',classifiedAufgedeckt:false,classifiedErfuellt:false,abgeschlossen:false,punkte:0};
+    return stand[mission][seite];
+  }
+  function punkteVon(block,seiteEl,st){
+    let primaer=0,sekundaer=0;
+    seiteEl.querySelectorAll('.mz-haken').forEach(k=>{
+      if(!st.haken.includes(k.dataset.id))return;
+      if(k.dataset.gruppe==='primaer')primaer+=parseInt(k.dataset.punkte,10);
+      else sekundaer+=parseInt(k.dataset.punkte,10);
+    });
+    return Math.min(6,primaer)+Math.min(4,sekundaer)+(st.classifiedErfuellt?1:0);
+  }
+  function gespielt(st){return st.haken.length||st.classifiedWahl||st.abgeschlossen;}
+  function kampagne(){
+    return seiten.map(s=>{
+      let punkte=0,fertig=0;
+      for(let m=1;m<=5;m++){
+        const st=stand[m]&&stand[m][s.id];
+        if(st&&st.abgeschlossen){punkte+=st.punkte||0;fertig++;}
+      }
+      let text='Band '+band+' · '+s.name+': '+punkte+' von 55 Punkten · '
+        +fertig+' von 5 Missionen abgeschlossen';
+      if(fertig===5)text+=' · Wertung: '+(punkte>=44?'44–55 — stark, aber lies die Gedenkliste laut vor'
+        :punkte>=28?'28–43 — erreicht, mit Preis':'unter 28 — überlebt ist auch ein Ausgang')
+        +' · Ausgangsvorschlag steht im Zustandsblatt, überschreibbar';
+      else if(!fertig)text+=' · noch nicht gespielt';
+      return text;
+    }).join('  |  ');
+  }
+  function blattEintrag(mission,seiteEl,st,entfernen){
+    const romanBand=band==='1'?(seiteEl.dataset.seite==='shasvastii'?'1-shasvastii':'1'):band;
+    const mk='open-or-burn-zustand-manuell-band'+romanBand;
+    let manuell={};try{manuell=JSON.parse(localStorage.getItem(mk)||'{}')||{};}catch(e){}
+    const praefix='Mission '+mission+' · '+seiteEl.dataset.name+' (automatisch):';
+    const zeile=praefix+' '+st.punkte+' von 11 Punkten, Classified '
+      +(st.classifiedErfuellt?'erfüllt':st.classifiedWahl?'nicht erfüllt':'nicht gewählt')
+      +', Mission abgeschlossen.';
+    ['Zielpunkte','Missionsergebnisse'].forEach(kat=>{
+      let zeilen=String(manuell[kat]||'').split('\n').filter(z=>z.trim()&&!z.startsWith(praefix));
+      if(!entfernen)zeilen.push(zeile);
+      if(zeilen.length)manuell[kat]=zeilen.join('\n');else delete manuell[kat];
+    });
+    localStorage.setItem(mk,JSON.stringify(manuell));
+  }
+  function zeigen(){
+    bloecke.forEach(block=>{
+      const mission=block.dataset.mission;
+      block.querySelectorAll('.mz-seite').forEach(seiteEl=>{
+        const st=zustand(mission,seiteEl.dataset.seite);
+        seiteEl.querySelectorAll('.mz-haken').forEach(k=>{k.checked=st.haken.includes(k.dataset.id);});
+        const punkte=punkteVon(block,seiteEl,st);
+        if(st.abgeschlossen&&st.punkte!==punkte){st.punkte=punkte;speichern();blattEintrag(mission,seiteEl,st,false);}
+        const cl=seiteEl.querySelector('.mz-classified');
+        if(cl){
+          cl.querySelectorAll('.mz-waehlen').forEach(b=>{
+            const aktiv=st.classifiedWahl===b.dataset.wahl;
+            b.classList.toggle('aktiv',aktiv);
+            b.textContent=(aktiv?'✓ ':'')+(b.dataset.wahl==='eigen'?'Eigenes Classified wählen':'Alternativ wählen');
+          });
+          const status=cl.querySelector('.mz-classified-status');
+          status.textContent=!st.classifiedWahl?'Noch kein Classified gewählt.'
+            :st.classifiedAufgedeckt?'Classified aufgedeckt:':'Classified gewählt ✓ — verdeckt bis zum Aufdecken.';
+          const geheim=cl.querySelector('.mz-geheim');
+          geheim.hidden=!st.classifiedAufgedeckt;
+          geheim.textContent=st.classifiedAufgedeckt
+            ?(st.classifiedWahl==='alternativ'?cl.dataset.altText:cl.dataset.eigenText):'';
+          const haken=cl.querySelector('.mz-classified-haken');
+          haken.disabled=!st.classifiedAufgedeckt;
+          haken.checked=!!st.classifiedErfuellt;
+          cl.querySelector('.mz-aufdecken').disabled=!st.classifiedWahl||st.classifiedAufgedeckt;
+        }
+        seiteEl.querySelector('.mz-stand').textContent=gespielt(st)
+          ?seiteEl.dataset.name+': '+punkte+' von 11 Punkten'
+            +(st.abgeschlossen?' · Mission abgeschlossen ✓':' · Zwischenstand, noch nicht abgeschlossen')
+          :seiteEl.dataset.name+': nicht gespielt';
+        seiteEl.querySelector('.mz-abschluss').textContent=
+          st.abgeschlossen?'Abschluss zurücknehmen':'Mission abgeschlossen';
+      });
+      const k=block.querySelector('.mz-kampagne');
+      if(k)k.textContent=kampagne();
+    });
+  }
+  bloecke.forEach(block=>{
+    const mission=block.dataset.mission;
+    block.querySelectorAll('.mz-seite').forEach(seiteEl=>{
+      const st=()=>zustand(mission,seiteEl.dataset.seite);
+      seiteEl.querySelectorAll('.mz-haken').forEach(k=>{
+        k.addEventListener('change',()=>{
+          const s=st();
+          s.haken=k.checked?[...new Set([...s.haken,k.dataset.id])]
+            :s.haken.filter(id=>id!==k.dataset.id);
+          s.punkte=punkteVon(block,seiteEl,s);speichern();
+          if(s.abgeschlossen)blattEintrag(mission,seiteEl,s,false);
+          zeigen();
+        });
+      });
+      const cl=seiteEl.querySelector('.mz-classified');
+      if(cl){
+        cl.querySelectorAll('.mz-waehlen').forEach(b=>b.addEventListener('click',()=>{
+          const s=st();s.classifiedWahl=b.dataset.wahl;
+          s.classifiedAufgedeckt=false;s.classifiedErfuellt=false;
+          s.punkte=punkteVon(block,seiteEl,s);speichern();zeigen();
+        }));
+        cl.querySelector('.mz-aufdecken').addEventListener('click',()=>{
+          st().classifiedAufgedeckt=true;speichern();zeigen();
+        });
+        cl.querySelector('.mz-classified-haken').addEventListener('change',e=>{
+          const s=st();s.classifiedErfuellt=e.target.checked;
+          s.punkte=punkteVon(block,seiteEl,s);speichern();
+          if(s.abgeschlossen)blattEintrag(mission,seiteEl,s,false);
+          zeigen();
+        });
+      }
+      seiteEl.querySelector('.mz-abschluss').addEventListener('click',()=>{
+        const s=st();
+        s.abgeschlossen=!s.abgeschlossen;s.zeit=Date.now();
+        s.punkte=punkteVon(block,seiteEl,s);speichern();
+        blattEintrag(mission,seiteEl,s,!s.abgeschlossen);zeigen();
+      });
+      seiteEl.querySelector('.mz-reset').addEventListener('click',()=>{
+        if(!confirm('Mission '+mission+' für '+seiteEl.dataset.name+' zurücksetzen?'))return;
+        const s=st();blattEintrag(mission,seiteEl,s,true);
+        delete stand[mission][seiteEl.dataset.seite];speichern();zeigen();
+      });
+    });
+    const bandReset=block.querySelector('.mz-band-reset');
+    if(bandReset)bandReset.addEventListener('click',()=>{
+      if(!confirm('Alle Missionsziele für Band '+band+' zurücksetzen?'))return;
+      bloecke.forEach(b=>b.querySelectorAll('.mz-seite').forEach(seiteEl=>{
+        const st=stand[b.dataset.mission]&&stand[b.dataset.mission][seiteEl.dataset.seite];
+        if(st&&st.abgeschlossen)blattEintrag(b.dataset.mission,seiteEl,st,true);
+      }));
+      stand={};speichern();zeigen();
+    });
+  });
+  zeigen();
 })();

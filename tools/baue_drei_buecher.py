@@ -188,9 +188,30 @@ def md_flow(text, color, img_captions=None, skip_prompt=True):
                     ("LEFTPADDING", (0, 0), (-1, -1), 4), ("RIGHTPADDING", (0, 0), (-1, -1), 4),
                 ]))
                 out += [t, Spacer(1, 6)]
+        elif any(re.match(r"^(-|\*)\s", l.strip()) for l in block.splitlines()):
+            puffer = []
+            def flush():
+                if puffer:
+                    out.append(Paragraph(inline(" ".join(puffer)), body)); puffer.clear()
+            for line in block.splitlines():
+                line = line.strip()
+                if re.match(r"^(-|\*|\d+\.)\s", line):
+                    flush()
+                    if "☐" in line:  # Missionsziel: leeres Kästchen zum Ankreuzen
+                        line = re.sub(r"^(-|\*|\d+\.)\s*", "", line).replace("☐", "[ ]")
+                    else:
+                        line = re.sub(r"^(-|\*|\d+\.)\s*", "• ", line)
+                    out.append(Paragraph(inline(line), choice))
+                elif line:
+                    puffer.append(line)
+            flush()
         elif block.startswith(("- ", "* ")) or re.match(r"^\d+\. ", block):
             for line in block.splitlines():
-                line = re.sub(r"^(-|\*|\d+\.)\s*", "• ", line.strip())
+                line = line.strip()
+                if "☐" in line:  # Missionsziel: leeres Kästchen zum Ankreuzen (Liberation ohne ☐)
+                    line = re.sub(r"^(-|\*|\d+\.)\s*", "", line).replace("☐", "[ ]")
+                else:
+                    line = re.sub(r"^(-|\*|\d+\.)\s*", "• ", line)
                 out.append(Paragraph(inline(line), choice))
         elif block.startswith("**["):
             for line in block.splitlines():
