@@ -69,3 +69,21 @@ immer die Stilzeile mit Fraktionsfarben.
 Rinaldo hat Variante 1 freigegeben:
 `media-generation-farbige-anime-sci-fi-illustrat-0-6b00a257-38db-4fdd-a5e7-53f24f995113.webp`
 (lokal bei Muse). Einbau/Upload auf `main` auf seine Anweisung erfolgt (siehe oben).
+
+## Vorlagen aus den Infinity-Büchern (Rinaldo, 2026-12-29)
+
+Gilt für Muse und Claude (`CLAUDE-BILDREFERENZEN.md` im Zweig
+`konzept-missionen-spielbar`):
+
+- Charakterbild: passende Abbildung aus den Büchern mitgeben, für
+  Einheit, Rüstung und Kleidung der Fraktion.
+- Stimmungsbild: Buchabbildung für Ort oder Situation UND für jede
+  Figur im Bild ihr Charakter-Referenzblatt.
+- Freizeitbild: Referenzblatt der Figur, wenn es zum Ort etwas im
+  Buch gibt, auch das.
+- Bei jeder Vorlage sagen, wofür sie ist: Blatt = nur Aussehen der
+  Person, Buch = nur Welt, Architektur, Ausrüstung.
+- Nichts aus dem Buch nachmalen, keine offiziellen Figuren, Logos
+  oder Schrift. Buchseiten nie ins Git, nur Buch und Seite notieren.
+- Fehlt ein Buch: Rinaldo fragen. Nichts erfinden.
+- Prompt weiterhin kurz, drei Varianten.
