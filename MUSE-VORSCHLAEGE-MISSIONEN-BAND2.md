@@ -50,10 +50,29 @@ Außerdem: Seite „Das Buch spielen“ sagt „zieht“, die Missionen sagen �
 ## D. Regeln für alle fünf Missionen (fehlen)
 
 - **Alarm:** Start 1, höchstens 3. Steigt beim ersten Fehlschlag je Team und wenn ein Zivilist durch einen Angriff getroffen wird. „Alarm ausgelöst“ (M2, M3) heißt: Alarm 2 oder höher.
-- **Auto-Player:** Niemand hat Profile oder Angriffe. Entweder ein kleiner Trupp aus Army mit fester Verhaltensregel (bewegt sich zum nächsten Ziel, schießt auf die nächste Figur), oder er bleibt reiner Ereigniseffekt ohne Modelle. **Rinaldo entscheidet.**
+- **Auto-Player (entschieden, Rinaldo 29.12.2026):** echte Figuren auf dem Tisch, aber **nicht in den Listen** der Spieler. Siehe „Auto-Player-Figuren“.
 - **„Ohne Würfel: einigen und Preis eintragen“** unter „Die eine Probe“ ist unverständlich: erklären oder streichen.
 - **„Konsole −2“** (Mission 2, Claire) ist ein Rest der alten Zielzahlen. Ersetzen durch „Vorteil: +3“.
 - **150 Punkte** ist laut Buch die Einstiegsfassung: je Mission dazuschreiben, welche Ziele ein Anfänger zuerst weglassen darf.
+
+### Auto-Player-Figuren
+
+Entschieden ist nur: echte Figuren, nicht in den Listen. Der Rest ist Vorschlag.
+
+- Sie kosten keine Punkte, geben keine Befehle und gehören keinem Spieler.
+- Sie handeln am Ende von Runde 1 und 2: bis zur vollen Bewegung auf das genannte Ziel, dann ein Schuss oder Nahkampfangriff auf die nächste Spielerfigur in Sicht. Sie wehren sich normal. Bei gleicher Entfernung entscheidet der W20.
+- Sie zählen nicht für „Niemand stirbt“ und geben keine Punkte, wenn sie ausgeschaltet werden.
+
+| Mission | Figuren | Ziel |
+|---|---|---|
+| 1 | 3 Bewaffnete (Yu-Jing-Trupp), ab Runde 2 im Flussbett | der markierte Wagen |
+| 2 | Mei-Lin Zhao mit 1 Leibwächter, Claire Vasseur (beide unbewaffnet) | Konsole bzw. Flagge; kein Angriff |
+| 3 | Reiko Amamiya mit 2 Militärpolizisten | Shohei; kein Schuss auf Zivilisten |
+| 4 | je 1 bis 2 Figuren für Yu Jing, O-12 und den Händler | Konvoi, Delegation, Siedler |
+| 5 | Claire, Vertreter des Kaiserhofs (unbewaffnet) | Listentafel; kein Angriff |
+
+- **Reiko** steht heute in den Shindenbutai-Listen (`slot-zuordnung.json`). Für Mission 3 dort herausnehmen und die freien Punkte neu füllen.
+- **Profile:** Muse wählt sie aus Army und schreibt sie ins Missionsbuch, mit Werten und Waffen. Nichts aus dem Gedächtnis eintragen.
 
 ---
 
