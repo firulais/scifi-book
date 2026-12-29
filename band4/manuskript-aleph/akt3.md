@@ -12,9 +12,7 @@ Dann meldete Kian Osei aus dem Hafen: „Bewaffnete am Osttor. Keine Uniformen. 
 
 Milo Ferreira stand neben ihr, Deva, Verbindungsoffizier, gebaut für Gespräche, nicht für Schlamm und Blut. „SSS-Anweisung lautet beobachten, dokumentieren, keine Partei ergreifen“, sagte er leise. „Wenn wir warnen, stehen wir in ihrem Bericht.“
 
-Sela sah zu, wie Lina das Kind hochhob und zur Tür trug, wie Mara die Linie drehte, wie Denis die Route las. Die anderen waren auch da, im Schatten, ohne die Fragen, die Sela nicht zurückhalten konnte, und sie nannte keinen von ihnen beim Namen.
-
-„ALEPH beobachtet eine Stadt“, sagte sie. „Ich stehe in ihr. Team: Wir helfen. Wie, entscheide ich jetzt.“
+Sela sah zu, wie Lina das Kind hochhob und zur Tür trug, wie Mara die Linie drehte, wie Denis die Route las. „ALEPH beobachtet eine Stadt“, sagte sie. „Ich stehe in ihr. Team: Wir helfen. Wie, entscheide ich jetzt.“
 
 *Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob die Warnung die Linie rechtzeitig dreht. Vorteile: Kians Meldung (+3), Denis' Route (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Zivilisten hinter den Wagen. Misslungen: Alarmstufe +1, die Angreifer sehen die Linie. Der Weg bleibt derselbe — die Lage nicht.*
 
@@ -32,7 +30,7 @@ Mara fragte nicht, woher sie es wusste. Sie drehte die Linie, schob Zivilisten h
 
 Milo sagte leise: „Damit steht die SSS in ihrem Bericht.“
 
-„Dann schreib meinen Namen richtig“, antwortete Sela. „Sela Armitage. Kein Tod ohne Namen, keine Entscheidung ohne einen. Auch nicht diese.“
+„Dann schreib meinen Namen richtig“, antwortete Sela. „Sela Armitage. Und die Toten mit Namen, jede Entscheidung mit Unterschrift. Auch nicht diese ohne.“
 
 Unten hob Lina das Kind hoch und trug es zur Tür. Sie hätte hinter Mara bleiben können. Stattdessen sah sie das Kind, das sich von seiner Mutter losgerissen hatte, und lief.
 
@@ -62,7 +60,7 @@ Sela sah zu, wie die ersten Angreifer aus dem Dunst kamen. „ALEPH beobachtet e
 
 DAK-7 feuerte einen Warnschuss in eine leere Tonne. Die Angreifer antworteten sofort und gezielt.
 
-„Bitte bleiben Sie unten“, sagte DAK-7 zu den Wartenden, in der Stimme, die Prisha ihr gegeben hatte. „Bitte atmen Sie weiter. Kinder zählen: eins, zwei, drei — Bento ist nicht hier, das ist gut. Lina Park trägt ein Kind. Das ist vermerkt. Mit Namen.“
+„Bitte bleiben Sie unten“, sagte DAK-7 zu den Wartenden, in der Stimme, die Prisha ihr gegeben hatte. „Bitte atmen Sie weiter. Kinder zählen: eins, zwei, drei — Caio ist nicht hier, das ist gut. Lina Park trägt ein Kind. Das ist vermerkt. Mit Namen.“
 
 Sela hörte die Maschine zählen und dachte, dass Namen wichtig waren, auch wenn sie von einer Remote gesagt wurden, die Sieben hieß.
 
@@ -74,9 +72,9 @@ Milo sprach auf offenem Kanal, warm, klar und vollkommen unschuldig. „An alle 
 
 Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer für drei Sekunden rechneten, wie viele ALEPH-Einheiten hinter dieser Stimme standen. Drei Sekunden waren in einer Gasse ein Vermögen. Mara nutzte sie, um die Linie zu drehen. Kian nutzte sie, um das Osttor zu erreichen. Lina nutzte sie, um das Kind zur Schwelle zu bringen.
 
-„Sie haben gerade wieder die Zukunft in der Vergangenheitsform beschrieben“, sagte Sela leise.
+Sela hörte, wie am Osttor das Feuer abriss. „Sie haben ihnen Zeugen in den Weg gestellt, Milo.“
 
-„Ich habe Zeugen geschaffen, Sela. Das ist besser als Wahrheit.“ Milo lächelte nicht. „Aber merken Sie sich den Satz. Irgendjemand wird ihn Ihnen vorhalten. Wahrscheinlich ich, wenn es schiefgeht.“
+„Und Lina eine Schwelle“, sagte er. Er sah nicht zur Linie, sondern zu dem Kind in Linas Armen.
 
 **[Weiter → 119]**
 
@@ -138,7 +136,7 @@ Denis hörte mit. Lina hörte es auch. Sela schrieb es in ihr Protokoll, Wort f�
 
 Milo sah sie an. „Das wird politisch, Sela. Die SSS als Zeugin eines Befehls, der eine Sterbende nachrangig nennt.“
 
-„Dann stehen wir mit Namen darin. Kein Tod ohne Namen, Milo. Keine Entscheidung ohne einen. Auch nicht Ibarras.“
+„Dann stehen wir mit Namen darin, Milo, und Ibarra mit seinem Befehl daneben. Keine Entscheidung ohne Unterschrift.“
 
 Unten griff Lina nach Maras bloßen Hand und flüsterte: „Nicht denen. Und June soll …“ Der Satz blieb offen, wie so vieles zwischen ihr und June Park offen geblieben war, bis sie es geschrieben und ein Ja bekommen hatte.
 
@@ -222,7 +220,7 @@ Mara nickte langsam. „Das sind deine Entscheidungen, Lina. Meine ist, ob ich s
 
 Sela trat aus dem Schatten der Ambulanz. „Ich habe es dir am Hafen gesagt, Mara. PanO wird dich als Sicherung für wertvolle Fracht behandeln. Und wenn Lina fällt, werden sie fragen, ob ihr Cube lesbar ist.“
 
-Mara sah sie an, Wut und Scham in einem Blick. „Willst du jetzt recht haben oder helfen?“
+Mara drehte den Helm zu ihr, das Visier offen. „Dann bleib und sieh zu, Sela. Das ist deine Hilfe, oder?“
 
 „Beides. Aber helfen kann ich hier nicht. Kein Schiff, kein Stasisbett, keine Zeit. Recht haben ist billig, wenn andere den Preis zahlen, und ich zahle ihn mit, indem ich Zeugin bleibe.“
 
@@ -240,7 +238,7 @@ Lina flüsterte: „Bleib, Sela. Schreib auf, dass ich vorrangig war.“
 
 Denis baute die Verbindung auf, während um sie herum weiter geschossen wurde. June Parks Gesicht erschien klein und verpixelt auf Maras Visier. Lina lächelte, und für einen Atemzug war sie wieder die Frau, die heiraten wollte und ein Ja bekommen hatte.
 
-„June“, sagte sie. „Ich wollte doch …“ Blut lief aus ihrem Mundwinkel. June schrie ihren Namen.
+Lina hob die Hand zum Visier, als könnte sie June durch das Bild berühren. „Da bist du ja“, flüsterte sie. June sagte ihren Namen, wieder und wieder, bis die Verbindung knisterte.
 
 Selin schüttelte den Kopf: Sedierung würde das Bewusstsein löschen, aber den Cube vielleicht retten; Warten würde beides verlieren. Mara musste entscheiden, was Linas letzte Minuten sein sollten.
 
@@ -272,11 +270,11 @@ Milo sicherte den Befehl als Zeuge, mit Namen darunter, widerwillig und vollstä
 
 „Das wird politisch, Sela“, sagte Milo. „Die SSS als Zeugin eines Befehlsverstoßes, bevor er geschehen ist.“
 
-„Dann stehen wir mit Namen darin. Kein Tod ohne Namen, Milo. Keine Entscheidung ohne einen. Auch nicht Ibarras.“
+Milo speicherte den Befehl ein zweites Mal, mit Zeitstempel. Sela sah ihm über die Schulter und nickte erst, als Ibarras Name vollständig dastand.
 
 Denis schrieb es in Papier. Selin arbeitete, ohne zu sprechen. Lina griff nach Maras bloßen Hand und flüsterte: „Nicht denen. June soll meinen Cube bekommen. Gespeichert. Ohne Lizenz.“
 
-Mara nickte langsam. „Das sind deine Entscheidungen, Lina. Meine ist, ob ich sie trage.“
+Mara hielt Linas Hand fest und sah zu Selin hinüber, statt zu antworten.
 
 **[Weiter → 131]**
 
@@ -297,7 +295,7 @@ Sela stand drei Schritte entfernt und griff nicht ein. Sie hatte recht gehabt mi
 *Kein Würfel entscheidet hier. Kein W20, kein Vorteil, keine Alarmstufe verändert diese Entscheidung. Der Würfel verändert nur die Missionslage — nie eine moralische Entscheidung und nie den Weg durch den Text.*
 
 **[1]** Sela bleibt Zeugin, drei Schritte entfernt, und greift nicht ein. [Schuld: Sela; Gedenkliste: Lina Park] → 132
-**[2]** Sela lässt Linas vollständige Nachricht an June aufnehmen, bevor Mara entscheidet. [Beziehung: June; Information: Nachricht] → 133
+**[2]** Sela lässt Linas vollständige Nachricht an June aufnehmen, bevor Mara entscheidet. [Beziehung: June; Zählmarke: vollständige Nachricht an June] → 133
 **[3]** Sela hält die Gasse, damit Mara und Lina nicht allein sind mit dem Befehl. [Ruf: Klinik; Gefahr: Sela] → 134
 **[4]** Sela lässt Denis Wache und Zeuge sein, Namen und Zeiten auf Papier. [Beziehung: Denis; Information: Zeuge] → 135
 **[5]** Sela lässt June am Comlog bleiben, Stimme statt Akte, bis zum Ende. [Beziehung: June +1] → 136
@@ -308,7 +306,7 @@ Mara kniete sich hin. Die ORC-Rüstung ächzte. Sie nahm den Helm ab, damit Lina
 
 Dann tat sie es, schnell und ohne Wegsehen. Es gab keinen Schuss, der die Szene erträglicher gemacht hätte, und keine Musik, die den Regen übertönt hätte. Lina Park starb mit Maras Hand an ihrer Wange und Junes Stimme im Comlog.
 
-Sela stand drei Schritte entfernt und griff nicht ein. Sie hatte recht gehabt mit allem, was sie über PanO gesagt hatte. Es fühlte sich nicht wie ein Sieg an. Es fühlte sich an wie Mitschuld.
+Sela blieb an der Wand stehen, das Protokoll geschlossen. Sie schrieb nichts, solange Mara noch kniete.
 
 Selin legte zwei Finger an Linas Hals, obwohl sie es schon wusste. Denis sagte im Funk, sehr leise: „Linie hält. Niemand geht zurück.“
 
@@ -327,6 +325,8 @@ Selin hielt ihren Kopf. Denis drehte sich zur Tür, Wache und Zeuge zugleich. Se
 Lina atmete, sammelte sich und sprach mit einer Klarheit, die Sela später immer wieder hören würde: „June Park. Ich wollte dich heiraten, nicht irgendwann, sondern richtig, mit schlechtem Kuchen und deiner furchtbaren Musik. Wenn das hier ankommt und ich nicht: Leb weiter. Aber vergiss nicht, dass ich dich geliebt habe, bevor es vernünftig war.“
 
 Sie hustete Blut. „Aus. Mara. Jetzt.“
+
+*Notiere einen Punkt: vollständige Nachricht an June.*
 
 Mara schaltete die Aufnahme aus. Dann tat sie, was Lina verlangt hatte, schnell und ohne wegzusehen. Kein Befehl. Keine Erleichterung. Nur das Ende des Reißens in Linas Atem.
 
@@ -370,7 +370,7 @@ June blieb am Comlog, klein und klar, und sprach weiter, weil Auflegen keine Opt
 
 Mara hielt Linas bloße Hand fest und tat, was Lina verlangt hatte, schnell und ohne wegzusehen, während Junes Stimme im Raum blieb wie ein dritter Mensch, der nicht wegging. Lina Park starb mit Maras Hand an ihrer Wange und Junes Stimme im Comlog.
 
-Selin legte zwei Finger an Linas Hals, obwohl sie es schon wusste. Denis sagte im Funk, sehr leise: „Linie hält. Niemand geht zurück.“
+June sprach noch in die Stille hinein, bis Denis die Verbindung behutsam schloss. Selin deckte Lina zu und ließ das Halstuch sichtbar.
 
 Sela schrieb in ihr Protokoll nur einen Satz, den sie nicht streichen würde: *Lina Park war keine Fracht.*
 
@@ -390,11 +390,11 @@ Mara schloss die Finger. „Nein.“ Oder sie sagte es nicht und gehorchte, und 
 
 Die erste Entscheidung war gewesen, Lina zu töten, bevor Schmerz und Feind sie nahmen. Die zweite gehörte nur Mara.
 
-**[1]** Sela wird Zeugin, dass June als Verwahrerin eingetragen wird, Familie statt Kompanie. [Schuld: Sela; Information: Verwahrerin] → 138
+**[1]** Sela wird Zeugin, dass June als Verwahrerin eingetragen wird, Familie statt Kompanie. [Schuld: Sela; Zählmarke: Cube für Linas Familie] → 138
 **[2]** Sela sieht zu, wie Mara den Cube an PanO übergibt, und schreibt die Feigheit auf. [Schuld: Mara; Information: Übergabe] → 139
 **[3]** Sela sieht zu, wie Mara Bergung verweigert und Lina als Person markieren lässt. [Beziehung: Selin; Gedenkliste] → 140
-**[4]** Sela lässt Denis Kopien sichern: Selin, Sela, Papierbuch. [Information: Kopien; Beziehung: Denis] → 141
-**[5]** Sela warnt Milo, dass die SSS jetzt Zeugin ist und nicht mehr nur Beobachterin. [Schuld: Milo; Beziehung: Milo] → 142
+**[4]** Sela lässt Denis Kopien sichern: Selin, Sela, Papierbuch. [Information: Kopien; Zählmarke: Cube für Linas Familie] → 141
+**[5]** Sela warnt Milo, dass die SSS jetzt Zeugin ist und nicht mehr nur Beobachterin. [Schuld: Milo; Zählmarke: Cube für Linas Familie] → 142
 
 ## 138
 
@@ -407,6 +407,8 @@ Denis zögerte. „Ohne Lizenz darf der Cube nur gespeichert werden. Keine Aufer
 Sela nahm die Kopie an, obwohl Milo warnte. Damit war die SSS Zeugin eines Befehlsverstoßes. Damit war auch sie nicht mehr nur Beobachterin.
 
 Selin barg den Cube würdig, Denis schrieb in Papier, Sela unterschrieb die Kopie langsam, wie Braga unterschrieb. Milo warnte leise, und Sela hörte zu und unterschrieb trotzdem.
+
+*Notiere einen Punkt: Cube für Linas Familie.*
 
 Mara hielt die versiegelte Kapsel in der bloßen Hand. Sie war leichter, als ein Leben sein durfte, und schwerer als jede Rüstung.
 
@@ -424,6 +426,8 @@ Sela schrieb es auf, ohne zu verurteilen, weil Verurteilen auch eine Akte war: *
 
 Ibarra bestätigte den Eingang der Meldung, schnell und zufrieden. Mara fühlte keine Erleichterung. Nur die genaue Form ihrer Feigheit.
 
+Am Kontrollpunkt hielt Denis den Transportbehälter an. Er legte Bragas Begleitpapier daneben, Linas Namen, Junes Ja und seine eigene Eintragung als Zeuge, und sagte: „Familie, nicht Kompanie. Lesen Sie es langsam.“ Braga las. Dann ließ Braga den Behälter öffnen, Selin nahm die versiegelte Kapsel heraus und trug sie zu June, die sie als Verwahrerin annahm, gespeichert ohne Lizenz. Mara sah zu und bekam dafür keinen Punkt zurück: Gerettet hatte den Cube nicht ihre Entscheidung, sondern Denis.
+
 **[Weiter → 143]**
 
 ## 140
@@ -438,19 +442,23 @@ Aber ein Cube bei einem Körper in einer Evakuierungszone blieb nicht lange unbe
 
 Sela schrieb es in ihr Protokoll: *Lina Park, persönlich zu übergeben. Keine Fracht. Keine Nummer.*
 
+Als Mara hinausgegangen war, blieb Denis an der Trage stehen. „Lina hat June gewählt“, sagte er zu Selin. „Nicht uns. Nicht PanO. June.“ Selin nickte, barg den Cube würdig und versiegelte die Kapsel; Denis trug June als Verwahrerin ein, Familie statt Kompanie, gespeichert ohne Lizenz, und brachte die Kapsel selbst zu June. Mara erfuhr es an der Tür und sagte nichts. Auch dafür gab es keinen Punkt: Ihre Weigerung hatte die Würde der Minuten gerettet, Denis und Selin den Cube.
+
 **[Weiter → 143]**
 
 ## 141
 
 Denis sicherte Kopien, wie er Namen sicherte: Papierbuch, Selins Liste, Selas Protokoll, Milos Bericht mit Namen im Anhang. „Drei Listen“, sagte er. „Mal sehen, welche länger lebt.“
 
-„Die vorgelesene“, sagte Sela. „Also lesen wir sie vor, Denis. Immer wieder, bis sie in keiner Akte mehr verschwinden können.“
+Sela las die drei Listen gegeneinander, Zeile für Zeile, und markierte die Stelle, an der Junes Name als Verwahrerin stand.
 
-Selin barg den Cube würdig oder ließ die Hände sinken, je nachdem, was Mara entschieden hatte, und Denis schrieb June als Verwahrerin ein, Familie statt Kompanie, gespeichert ohne Lizenz.
+Selin barg den Cube würdig, Denis schrieb June als Verwahrerin ein, Familie statt Kompanie, gespeichert ohne Lizenz.
+
+*Notiere einen Punkt: Cube für Linas Familie.*
 
 Milo warnte: „Das wird politisch. Die SSS als Zeugin, PanO als Täter, ALEPH als Beobachterin, die eingegriffen hat.“
 
-„Dann stehen wir mit Namen darin“, sagte Sela. „Kein Tod ohne Namen, Milo. Keine Entscheidung ohne einen.“
+„Dann stehen wir mit Namen darin“, sagte Sela und schrieb Linas Namen groß über den Befehl. „Keine Entscheidung ohne Unterschrift, Milo.“
 
 **[Weiter → 143]**
 
@@ -462,7 +470,11 @@ Milo sah sie an, ohne Lächeln. „Das wird in drei Hauptstädten drei verschied
 
 „Dann schreiben wir beide Listen und lesen die Namen vor, wenn die Anhörung kommt. Lina Park war keine Fracht. Das ist der Satz, den ich nicht streiche, auch wenn ALEPH mir eine bessere Formulierung vorschlägt.“
 
-Milo nickte langsam, wie Braga unterschrieb. „Mit beiden Namen darunter. Und den Toten im Anhang, vollständig.“
+Selin barg den Cube, Denis trug June als Verwahrerin ein, und Sela unterschrieb die Kopie als Zeugin.
+
+*Notiere einen Punkt: Cube für Linas Familie.*
+
+Milo nickte. „Mit beiden Namen darunter. Und den Toten im Anhang, vollständig.“
 
 **[Weiter → 143]**
 
@@ -482,7 +494,7 @@ Ibarra lächelte dünn. „Ihre Behandlung für Tomas, Ihre ORC-Stelle, Denis' A
 
 Mara gab das Tablet zurück. Leer.
 
-Sela stand drei Schritte entfernt und griff nicht ein, weil diese Entscheidung Mara gehörte und weil Eingreifen auch eine Form von Besitz war. Denis stand in der Tür, Zeuge statt Anhang. Selin deckte Lina zu, langsam, bis nur noch das Halstuch sichtbar war.
+Sela stand drei Schritte entfernt und griff nicht ein, weil diese Entscheidung Mara gehört hatte und weil Eingreifen auch eine Form von Besitz war. Denis stand in der Tür, Zeuge statt Anhang. Selin deckte Lina zu, langsam, bis nur noch das Halstuch sichtbar war. Die Kapsel war bei June als Verwahrerin, gespeichert ohne Lizenz — auf Maras Weg oder, wenn sie anders entschieden hatte, durch Denis' Rückholung.
 
 **[1]** Sela spricht mit Mara: recht haben ist billig, wenn andere zahlen. [Beziehung: Mara +1; Schuld: Sela] → 144
 **[2]** Sela lässt Denis mit Mara sprechen: was er nicht sagt und trotzdem trägt. [Beziehung: Denis] → 145
@@ -552,7 +564,7 @@ Selin deckte Lina zu, langsam, bis nur noch das Halstuch sichtbar war, und schri
 
 Sela half, soweit eine SSS-Anführerin helfen konnte: Sie hielt die Linie, sagte den Namen laut, trat zur Seite, wenn Tragen kamen. Prisha übergab einen Verwundeten an Selin. Kian sah von einem Dach zu. DAK-7 zählte leise und hörte auf, als Prisha es sagte.
 
-„Kein Tod ohne Namen“, sagte Lina nicht mehr, also sagten es die Lebenden für sie, immer wieder, bis es in keiner Akte mehr verschwinden konnte.
+Lina sagte nichts mehr, also lasen die Lebenden ihren Namen laut, immer wieder, bis er in keiner Akte mehr verschwinden konnte.
 
 Mara nickte. „Dann gehen wir. Als Zeugen, nicht als Unterschrift.“
 
@@ -578,7 +590,7 @@ Mara hielt die Linie vorne, sichtbar, wie es der Handel verlangte. Denis hackte 
 
 Sela kämpfte links von Mara, wie am Kai, wie an der Klinik, als Stimme und Augen. „Links ein Mann mit Lampe. Rechts Zivilisten am Fenster, nicht schießen. Vor Ihnen Wasser, tief, die Rüstung kann durch, aber nicht leise. Gehen Sie langsam, Mara. Langsam ist heute unsere Waffe.“
 
-„Ich bin eine Mauer“, sagte Mara durch den Lautsprecher. „Mauern sind langsam. Das habe ich gelernt.“
+Mara blieb stehen, wo die Wartenden sie sehen konnten, und drehte den Helm langsam zur Gasse. „Links frei, Sela. Ich rühre mich nicht.“
 
 Die Cube-Jäger drehten ab, weil die Linie hielt und Zeugen wach waren und Namen vorgelesen wurden, statt Zahlen zu fahren. DAK-7 verlor einen Arm und blieb stehen, bis Prisha sie abschaltete.
 
@@ -602,13 +614,13 @@ Kian nickte. „Dann lesen wir sie vor. Alle. Wenn es Zeit ist.“
 
 ## 152
 
-Prisha reparierte DAK-7s Arm mit Händen, die nicht zitterten, während die Remote rauchend am Wagen stand und noch immer leise zählte, bis Prisha ihr sagte, sie dürfe aufhören. „Fast wie neu“, sagte Prisha. „Fast ist ehrlich.“
+Prisha reparierte DAK-7s Arm mit Händen, die nicht zitterten, während die Remote rauchend am Wagen stand und noch immer leise zählte, bis Prisha ihr sagte, sie dürfe aufhören. „Fast wie neu“, sagte Prisha und ließ die Delle, wo sie war.
 
 „Sieben“, sagte Sela. „Was haben Sie heute gezählt?“
 
 „Kinder, die leben. Lina Park, die starb. June, die hört. Mara, die entscheidet. Denis, der sieht. Rui Costa, neunzehn, falsche Seite, Name vermerkt. Dank vermerkt. Bitte vermerkt.“
 
-Sela schrieb es in ihr Protokoll, Wort für Wort, weil es die ehrlichste Bilanz des Tages war: Panzerung von ALEPH, Manieren von Menschen, Namen von allen, die sie aussprachen.
+Sela schrieb Siebens Zählung in ihr Protokoll und ließ die Delle am Arm unerwähnt, weil Prisha sie sichtbar gelassen hatte.
 
 **[Weiter → 155]**
 
@@ -626,15 +638,15 @@ Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer r
 
 ## 154
 
-Sela las Rui Costas Namen von seiner Marke: neunzehn, aus Porto Azul selbst, Cube-Jäger, Fahrer mit Schulden vielleicht, Sohn von jemandem sicher. Kein Tod ohne Namen — auch nicht auf der falschen Seite.
+Sela las Rui Costas Namen von seiner Marke: neunzehn, aus Porto Azul selbst, Cube-Jäger, Fahrer mit Schulden vielleicht, Sohn von jemandem sicher. Sie schrieb ihn in ihr Protokoll, auch auf der falschen Seite.
 
 Denis schrieb ihn in Papier. Kian fotografierte die Marke, bevor er sie zurücklegte. Prisha deckte ihn zu, langsam, wie Selin Lina zugedeckt hatte, weil Würde keine Seite kannte.
 
-„Er wollte das hier vielleicht auch nicht“, sagte Kian leise. „Wie Tiago. Wie Rui Tavares. Fahrer mit Schulden, Listen mit Unterschriften.“
+„Er wollte das hier vielleicht auch nicht“, sagte Kian leise. „Wie Tiago. Wie Nuno Carvalho. Fahrer mit Schulden, Listen mit Unterschriften.“
 
 „Dann schreiben wir das auf“, sagte Sela. „Rui Costa, neunzehn, Porto Azul. Nicht nur Angreifer. Mensch. Mit Namen, mit Zeugen, mit Preis.“
 
-Mara stand daneben, bloße Hand leer, Marke warm, und nickte. Manche Listen lebten, weil sie vorgelesen wurden, auch für die falsche Seite.
+Mara stand daneben, bloße Hand leer, die Hand in der Tasche, und nickte. Manche Listen lebten, weil sie vorgelesen wurden, auch für die falsche Seite.
 
 **[Weiter → 155]**
 
@@ -650,7 +662,7 @@ Sela sah zur Klinik, wo June gerade eintraf oder schon da war und Selin ihr die 
 
 Milo seufzte wie ein Mann, der einen Bericht schon vor sich sah. „Ich formuliere es als politische Notwendigkeit.“
 
-Die Linie zog weiter zum Hafen, Lina Park wurde mitgetragen, nicht als Gepäck, sondern als Tote mit Namen. Tomas wartete auf Behandlung, Denis auf den Preis seiner Zeugenschaft, Mara auf Akt 4, Ibarra auf Unterschrift, Braga auf den Moment zu warnen.
+Die Linie zog weiter zum Hafen, Lina Park wurde mitgetragen, nicht als Gepäck, sondern als Tote mit Namen. Tomas wartete auf Behandlung, Denis auf den Preis seiner Zeugenschaft, Mara auf die Anhörung am Morgen, Ibarra auf Unterschrift, Braga auf den Moment zu warnen.
 
 **[1]** Sela verweigert den Rückzug und bleibt Zeugin, mit Namen darunter. [Schuld: Sela; Ruf: ALEPH] → 156
 **[2]** Sela lässt Milo die politische Notwendigkeit formulieren, ehrlich und vollständig. [Beziehung: Milo +1] → 157
@@ -664,7 +676,7 @@ Die Linie zog weiter zum Hafen, Lina Park wurde mitgetragen, nicht als Gepäck, 
 
 Milo las es und seufzte. „Das wird in drei Hauptstädten drei verschiedene Skandale geben.“
 
-„Dann stehen wir mit Namen darin. Kein Tod ohne Namen, Milo. Keine Entscheidung ohne einen. Auch nicht diese.“
+„Dann stehen wir mit Namen darin, Milo.“ Sela schrieb Linas Namen über den Befehl. „Keine Entscheidung ohne Unterschrift. Auch nicht diese.“
 
 Prisha nickte. Kian putzte seine Stiefel. DAK-7 stand an der Tür und hörte Funk, wie andere Leute Musik hörten.
 
@@ -680,7 +692,7 @@ Milo formulierte die politische Notwendigkeit, ehrlich und vollständig, wie er 
 
 „Dann ist es ehrlich“, sagte Sela. „Schicken Sie ihn ab, Milo. Mit beiden Namen darunter und den Toten im Anhang, vollständig.“
 
-Er tat es, langsam, wie Braga unterschrieb. „Das wird Folgen haben.“
+Er tat es und las den Anhang noch einmal von vorn. „Das wird Folgen haben.“
 
 „Alles hier hat Folgen. Das ist Porto Azul.“
 
@@ -712,13 +724,13 @@ Prisha und Kian sicherten die Linie, während Sela entschied, wie sie es immer t
 
 DAK-7 sagte: „Team vollständig. Namen vermerkt. Dank vermerkt. Bitte vermerkt.“
 
-Sela sah sie alle an. „Dann bleiben wir Zeugen. Alle. Mit Namen. Und morgen fahren wir in Akt 4, wo Unterschriften Menschen töten, nur langsamer als Kugeln.“
+Sela sah sie alle an. „Dann bleiben wir Zeugen. Alle. Mit Namen. Und morgen sitzen wir in der Anhörung, wo Unterschriften Menschen töten, nur langsamer als Kugeln.“
 
 **[Weiter → 161]**
 
 ## 160
 
-Sela schrieb ihren eigenen Bericht und ließ die Hälfte weg, die in ihr Protokoll gehörte. In den Bericht kam: Evakuierungslinie gesichert, Klinik gerettet, Zivilisten geschützt. In ihr Protokoll kam: *Ibarra unterschreibt schnell. Braga warnt langsam. Jemand verkauft Namen — erst Boote, dann Listen, dann Cubes. Mara tötete Lina, um sie zu retten, und rettete ihren Cube für June, gespeichert ohne Lizenz. Denis sah es und blieb Zeuge. Ich hatte recht und griff nicht ein. Lina Park war keine Fracht.*
+Sela schrieb ihren eigenen Bericht und ließ die Hälfte weg, die in ihr Protokoll gehörte. In den Bericht kam: Evakuierungslinie gesichert, Klinik gerettet, Zivilisten geschützt. In ihr Protokoll kam: *Ibarra unterschreibt schnell. Braga warnt langsam. Jemand verkauft Namen — erst Boote, dann Listen, dann Cubes. Mara tötete Lina, um sie zu retten; die Kapsel kam zu June, gespeichert ohne Lizenz — durch Maras Entscheidung oder durch Denis' Rückholung. Denis sah es und blieb Zeuge. Ich hatte recht und griff nicht ein. Lina Park war keine Fracht.*
 
 Sie schloss das Tablet, bevor ALEPH ihr eine bessere Formulierung vorschlagen konnte.
 
@@ -742,12 +754,12 @@ Sela blieb noch einen Moment in der Tür stehen und sah, wie June die Kapsel an 
 
 Sela schrieb in ihren eigenen Bericht nur einen Satz, den sie nicht streichen würde: *Lina Park war keine Fracht.* Dann schloss sie das Tablet, bevor ALEPH ihr eine bessere Formulierung vorschlagen konnte.
 
-Draußen begann Porto Azul, seine Toten zu zählen. Lina Park stand auf der Liste. Nicht als Person. Mit Namen.
+Draußen rief jemand die Namen der Toten an der Linie auf, und bei Lina Park blieb es einen Atemzug still.
 
 *Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Sela die Wahrheit sichert, bevor Ibarra die Akte schließt. Vorteile: Denis' Buch (+3), Milos Bericht (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert. Misslungen: Alarmstufe +1, jemand bemerkt den Zugriff. Der Weg bleibt derselbe — die Lage nicht.*
 
 **[1]** Sela bleibt bei June, bis die Kapsel warm ist von Händen, nicht von Akten. [Beziehung: June +1] → 162
-**[2]** Sela spricht mit Mara: Soldatin oder Zeugin, bevor Akt 4 fragt. [Beziehung: Mara +1] → 163
+**[2]** Sela spricht mit Mara: Soldatin oder Zeugin, bevor die Anhörung fragt. [Beziehung: Mara +1] → 163
 **[3]** Sela lässt Denis das Buch schließen und Wache halten. [Beziehung: Denis] → 164
 **[4]** Sela bereitet das faire Angebot vor, fair und schriftlich, ohne Kleingedrucktes. [Information: Angebot; Beziehung: Mara] → 165
 **[5]** Sela sammelt das Team und schreibt die Bilanz, mit Namen. [Beziehung: Team +1] → 166
@@ -780,11 +792,11 @@ Sela nickte langsam. „Dann mache ich dir später ein faires Angebot. Fair und 
 
 ## 164
 
-Denis schloss das Buch und hielt Wache neben Linas Trage, Zeuge statt Anhang. „Akt 3“, sagte er leise. „Cube. Zwei Entscheidungen. Preis offen. Ich habe es gesehen, Sela. Den Befehl, Linas Bitte, Maras Entscheidung. Und ich bleibe Zeuge, auch wenn es teuer wird.“
+Denis schloss das Buch und hielt Wache neben Linas Trage, Zeuge statt Anhang. „Diese Nacht“, sagte er leise. „Cube. Zwei Entscheidungen. Preis offen. Ich habe es gesehen, Sela. Den Befehl, Linas Bitte, Maras Entscheidung. Und ich bleibe Zeuge, auch wenn es teuer wird.“
 
 „Aisha und die Kinder“, sagte Sela. „Ihre Akte.“
 
-„Meine Familie weiß, welche Namen man laut liest. Seitdem schreibe ich alles auf.“ Er steckte das Buch in die Brusttasche, über dem Herzen. „So. Jetzt kann Akt 4 kommen. Er wird schöner sein als wir. Aber er wird nicht wahrer sein.“
+„Meine Familie weiß, welche Namen man laut liest. Seitdem schreibe ich alles auf.“ Er steckte das Buch in die Brusttasche, über dem Herzen. „So. Jetzt kann der Morgen kommen. Er wird schöner sein als wir. Aber er wird nicht wahrer sein.“
 
 Sela stand neben ihm, nicht vor ihm, und verstand: Manche Preise teilte man, indem man Zeuge blieb.
 
@@ -796,7 +808,7 @@ Sela bereitete das faire Angebot vor, noch nicht als Papier, nur als Versprechen
 
 „Warum fair, Sela?“, fragte Mara, als sie es hörte. „Warum du?“
 
-„Weil ein faires Angebot nur fair ist, wenn du vorher weißt, was die andere Seite kostet. Und weil recht haben billig ist, wenn andere den Preis zahlen. Ich habe in Akt 1 geholfen, in Akt 2 gewarnt, in Akt 3 recht gehabt. In Akt 5 werde ich dir etwas anbieten, das du ablehnen kannst, ohne dass Tomas dafür zahlt.“
+„Weil ein faires Angebot nur fair ist, wenn du vorher weißt, was die andere Seite kostet. Und weil recht haben billig ist, wenn andere den Preis zahlen. Ich habe am Kai geholfen, in der Klinik gewarnt, an der Linie recht gehabt. Wenn der Kampf vorbei ist, werde ich dir etwas anbieten, das du ablehnen kannst, ohne dass Tomas dafür zahlt.“
 
 Mara nickte langsam. „Dann prüfe ich es. Als Zeugin. Mit Bedingungen, schriftlich, langsam gelesen, wie Braga es tun würde.“
 
@@ -806,7 +818,7 @@ Mara nickte langsam. „Dann prüfe ich es. Als Zeugin. Mit Bedingungen, schrift
 
 Das Team sammelte sich im Morgengrauen: Kian putzte seine Stiefel, Prisha zählte Instrumente, Milo schrieb Berichte, DAK-7 stand an der Tür und hörte Funk, wie andere Leute Musik hörten.
 
-„Bilanz“, sagte Sela. „Was hat Akt 3 gekostet?“
+„Bilanz“, sagte Sela. „Was hat diese Nacht gekostet?“
 
 „Lina Park“, sagte Prisha. „Und Jorge Almeida vorher, Rui Costa auf der falschen Seite, Namen, die wir gelesen haben, statt sie wegzuschreiben.“
 
@@ -816,15 +828,15 @@ Das Team sammelte sich im Morgengrauen: Kian putzte seine Stiefel, Prisha zählt
 
 DAK-7 sagte: „Team vollständig. Namen vermerkt. Dank vermerkt. Bitte vermerkt.“
 
-Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „Dann schreiben wir es auf. Alle. Mit Namen. Und morgen gehen wir in Akt 4, wo Unterschriften Menschen töten, nur langsamer als Kugeln und mit besserer Ablage.“
+Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „Dann schreiben wir es auf. Alle. Mit Namen. Und morgen gehen wir in die Anhörung, wo Unterschriften Menschen töten, nur langsamer als Kugeln und mit besserer Ablage.“
 
 **[Weiter → 167]**
 
 ## 167
 
-Am Ende von Akt 3 wurde Lina Park mit der Linie zum Hafen getragen, nicht als Gepäck, sondern als Tote mit Namen. June hielt eine Kapsel und wusste, dass Lina sie geliebt hatte, bevor es vernünftig war. Tomas wartete auf eine Behandlung, die an Maras Gehorsam hing. Denis trug das Buch. Selin trug die Namen der Patienten. Sela trug eine Kopie und eine Mitschuld. Ibarra trug einen Bericht ohne Unterschrift. Braga trug eine Warnung, langsam wie immer.
+Im Morgengrauen wurde Lina Park mit der Linie zum Hafen getragen, nicht als Gepäck, sondern als Tote mit Namen. June hielt eine Kapsel und wusste, dass Lina sie geliebt hatte, bevor es vernünftig war. Tomas wartete auf eine Behandlung, die an Maras Gehorsam hing. Denis trug das Buch. Selin trug die Namen der Patienten. Sela trug eine Kopie und eine Mitschuld. Ibarra trug einen Bericht ohne Unterschrift. Braga trug eine Warnung, langsam wie immer.
 
-Mara hatte zwei Entscheidungen getroffen, getrennt, wie sie getrennt gehörten: erst Lina erlösen, wie sie es verlangt hatte, dann ihren Cube für June und Familie retten, gespeichert ohne Lizenz, keine Auferstehung, nur ein Nicht-Vergessen mit Namen. Sela hatte recht gehabt und trotzdem geholfen und trotzdem zugesehen.
+Mara hatte Lina erlöst, wie sie es verlangt hatte. Wenn du den Punkt *Cube für Linas Familie* notiert hast, hatte Mara selbst die Kapsel für June und die Familie gerettet; wenn nicht, hatten Denis und Selin sie nach Maras anderer Entscheidung zu June geholt. Gespeichert blieb sie ohne Lizenz, keine Auferstehung, nur ein Nicht-Vergessen mit Namen. Sela hatte recht gehabt und trotzdem geholfen und trotzdem zugesehen.
 
 Der nächste Befehl kam noch am Morgen: Unterschrift, Preis, Tomas, Denis, Rüstung. Denis las die Namen. June hielt die Kapsel warm. Sela schickte keine Nachricht, was bei Sela eine Nachricht war.
 
@@ -834,10 +846,10 @@ Der nächste Befehl kam noch am Morgen: Unterschrift, Preis, Tomas, Denis, Rüst
 
 Der Morgen kam über Porto Azul wie eine Postkarte, die jemand mit nassen Fingern angefasst hatte. Die Klinik stand noch. Die enge Tür stand offen. Die Linie zog zum Hafen, und Lina Park stand auf der Liste, nicht als Person, mit Namen.
 
-Mara stand vor der Rüstung, die im Morgenlicht schön war, wie ein Sarg, der gut sitzt, wie Lina gesagt hatte. Sie berührte die Brustplatte, dann ihre Dienstmarke, klein und hell über dem Herzen. „Akt 4“, sagte sie leise, als wäre es ein Befehl an sich selbst. „Unterschrift.“
+Mara stand vor der Rüstung, die im Morgenlicht schön war, wie ein Sarg, der gut sitzt, wie Lina gesagt hatte. Sie berührte die Brustplatte, dann die Tasche, in der die Dienstmarke ihres Vaters lag. „Morgen“, sagte sie leise, als wäre es ein Befehl an sich selbst. „Unterschrift.“
 
 Sela stand links von ihr, wie am Kai, wie an der Klinik, wie an der Linie. „Dann gehen wir als Zeugen“, sagte sie. „SSS als Beobachterin, du als Mensch, Denis mit dem Buch, June mit der Kapsel. Und wenn ein Bericht Lina nachrangig nennt, sagen wir ihren Namen laut, bevor jemand ihn löscht.“
 
-Hinter ihnen lag die Linie mit Lina Parks Namen. Vor ihnen lag ein Raum ohne Fenster, ein Tablet mit leerem Feld, Ibarras schnelle Unterschrift und Bragas langsame daneben. Schön, aber mit Preis. Der Preis wurde jetzt fällig, Unterschrift für Unterschrift.
+Hinter ihnen lag die Linie mit Lina Parks Namen. Vor ihnen lag ein Raum ohne Fenster, ein Tablet mit leerem Feld, Ibarras schnelle Unterschrift und Bragas langsame daneben. Der Preis wurde jetzt fällig, Unterschrift für Unterschrift.
 
 **[Weiter → 169]**

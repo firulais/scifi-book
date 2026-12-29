@@ -18,9 +18,7 @@ Das klang selbstverständlich, bis Mara Voss in ihrer ORC-Rüstung davorstand un
 
 Sela Armitage stand im Wasser vor der Klinik und sah zu, wie die Heldin vom Kai an einer Tür scheiterte. Es war kein demütigender Anblick. Es war ein ehrlicher. Die Rüstung hatte Mara größer gemacht und die Welt enger, genau wie versprochen, nur hatte niemand ausgesprochen, dass „enger“ auch Türen meinte, und Klinikflure, und die Arme, in denen man ein Kind trug.
 
-Ihr Team wartete auf ihre Entscheidung. Kian im Schatten der Mauer, Prisha am Klinikwagen, DAK-7 mit einer Kiste Verbandsmaterial, Milo mit dem Gesicht eines Mannes, der schon den Bericht schrieb und ihn nicht mochte. Die anderen waren ebenfalls da, unten in der Stadt, und Sela hatte ihnen nicht mehr gesagt, als sie zum Warten brauchten.
-
-In der Klinik lagen, wie Selin später sagen würde, auch die **Cubes** der Toten in einem versiegelten Schrank, jeder mit einem Namen beschriftet. Ein Cube war das kleine Ding in jedem Menschen, das speicherte, wer er war: Erinnerungen, Muster, das, was von einer Person übrig blieb, wenn der Körper es nicht tat. Mit Cube und Lizenz konnte man zurückkommen, in einen neuen Körper, mit Namen und Geschichte. Ohne Lizenz blieb der Cube nur gespeichert: ein Mensch als versiegelte Möglichkeit, nicht als Versprechen. Sela dachte an den Schrank und an eine Klinik, die als geräumt galt, während sie voll war.
+Ihr Team wartete auf ihre Entscheidung. Kian im Schatten der Mauer, Prisha am Klinikwagen, DAK-7 mit einer Kiste Verbandsmaterial, Milo mit dem Gesicht eines Mannes, der schon den Bericht schrieb und ihn nicht mochte. In der Klinik lagen, wie Selin später sagen würde, auch die **Cubes** der Toten in einem versiegelten Schrank, jeder mit einem Namen beschriftet. Ein Cube war das kleine Ding in jedem Menschen, das speicherte, wer er war: Erinnerungen, Muster, das, was von einer Person übrig blieb, wenn der Körper es nicht tat. Mit Cube und Lizenz konnte man zurückkommen, in einen neuen Körper, mit Namen und Geschichte. Ohne Lizenz blieb der Cube nur gespeichert: ein Mensch als versiegelte Möglichkeit, nicht als Versprechen. Sela dachte an den Schrank und an eine Klinik, die als geräumt galt, während sie voll war.
 
 „Wir helfen“, sagte Sela. „Wie, entscheide ich jetzt. Und Mara —“ Sie sah zur Rüstung hinauf. „Das ist kein Befehl. Ich habe Ihnen nichts zu befehlen. Es ist eine Frage: Wollen Sie eine Mauer sein oder ein Mensch, der durch eine Tür geht?“
 
@@ -56,15 +54,15 @@ Prisha und Selin sortierten die Verwundeten, wie zwei Generäle eine Schlacht so
 
 „Der da zuerst. Nein, der kann warten, der schreit noch, Schreien ist ein gutes Zeichen. Die alte Frau — wie heißt sie?“
 
-„Dona Marta“, sagte Selin. „Sie geht nur, wenn jemand ihre Hand hält. Sie hat ihren Mann hier verloren, vor zwei Jahren, und sie sagt, die Klinik schulde ihr einen Abschied. Also bekommt sie einen. Langsam, mit Hand.“
+„Dona Odete“, sagte Selin. „Sie geht nur, wenn jemand ihre Hand hält. Sie hat ihren Mann hier verloren, vor zwei Jahren, und sie sagt, die Klinik schulde ihr einen Abschied. Also bekommt sie einen. Langsam, mit Hand.“
 
-„Dann bekommt sie meine“, sagte Prisha. „DAK-7 trägt die Kisten. Sela, wir brauchen eine Reihenfolge, keine Liste von Ibarra. Kinder zuerst, dann die, die nicht laufen können, dann alle anderen. Und jemand muss Bento finden.“
+„Dann bekommt sie meine“, sagte Prisha. „DAK-7 trägt die Kisten. Sela, wir brauchen eine Reihenfolge, keine Liste von Ibarra. Kinder zuerst, dann die, die nicht laufen können, dann alle anderen. Und jemand muss Caio finden.“
 
-„Bento?“
+„Caio?“
 
 „Sieben Jahre. Mutter heißt Carla. Er hat sich versteckt, als die Rüstung vor der Tür stand. Kinder verstecken sich vor Maschinen, Lieutenant Voss, das ist keine Beleidigung, das ist Biologie.“ Selin sah zur Tür, wo Mara in der Rüstung stand und das Wasser um ihre gepanzerten Füße stieg. „Er ist irgendwo drinnen. Er antwortet nicht. Seine Mutter antwortet für zwei, sie schreit seit einer Stunde seinen Namen.“
 
-Sela hörte Carla rufen, aus dem Flur, immer denselben Namen, wie eine Glocke, die nicht aufhören durfte. Bento. Bento. In einer Klinik, die als geräumt galt, in Wasser, das stieg, vor einer Tür, durch die keine Rüstung passte.
+Sela hörte Carla rufen, aus dem Flur, immer denselben Namen, wie eine Glocke, die nicht aufhören durfte. Caio. Caio. In einer Klinik, die als geräumt galt, in Wasser, das stieg, vor einer Tür, durch die keine Rüstung passte.
 
 „Wir finden ihn“, sagte Sela. „Und wir bringen alle raus. In dieser Reihenfolge, wenn es sein muss, und gleichzeitig, wenn wir können.“
 
@@ -80,9 +78,9 @@ Milo prüfte die Evakuierungsliste mit dem Gesicht eines Mannes, der einen Fehle
 
 „Ibarra unterschreibt schnell, vollständig und ohne hinzusehen. Das ist seine Art. Aber hier hat er etwas unterschrieben, das nicht stimmte, und das ist entweder Schlamperei oder —“ Milo hielt inne. Devas hielten inne, wenn ein Wort zu schwer war für den Satz, der es tragen sollte. „Oder es ist der Anfang von etwas, das wir noch nicht sehen. Eine Klinik, die als geräumt gilt, wird nicht vermisst. Menschen, die als geräumt gelten, werden nicht gesucht. Das ist die billigste Art, jemanden verschwinden zu lassen: Man schreibt ihn weg.“
 
-Sela dachte an Braga, der langsam unterschrieb und vorher warnte. An Ibarra, der schnell unterschrieb und Randnotizen entfernte. An eine Liste, auf der vierzehn Kinder und neun Verwundete und Dona Marta und Bento schon gerettet waren, während sie im Wasser standen.
+Sela dachte an Braga, der langsam unterschrieb und vorher warnte. An Ibarra, der schnell unterschrieb und Randnotizen entfernte. An eine Liste, auf der vierzehn Kinder und neun Verwundete und Dona Odete und Caio schon gerettet waren, während sie im Wasser standen.
 
-„Schreiben Sie es auf, Milo. Mit Ihrem Namen. Kein Tod ohne Namen — und keine Liste ohne einen.“
+„Schreiben Sie es auf, Milo. Mit Ihrem Namen darunter und den Toten beim Namen — keine Liste ohne sie.“
 
 „Das wird Ibarra nicht gefallen.“
 
@@ -102,7 +100,7 @@ Die Rüstung drehte den Kopf — ein Servo-Geräusch, leise und trotzdem zu viel
 
 „Für Tomas.“
 
-„Für Tomas. Und jetzt steht Bento irgendwo da drinnen und versteckt sich vor mir, und ich kann nicht durch die Tür, um ihn zu holen. Sagen Sie mir, Sela, was für ein Handel das ist: Ich bin stärker als je zuvor und kann weniger tun als heute Morgen.“
+„Für Tomas. Und jetzt steht Caio irgendwo da drinnen und versteckt sich vor mir, und ich kann nicht durch die Tür, um ihn zu holen. Sagen Sie mir, Sela, was für ein Handel das ist: Ich bin stärker als je zuvor und kann weniger tun als heute Morgen.“
 
 „Der Handel, den Ibarra Ihnen verkauft hat“, sagte Sela. „Stärke, die man zeigen kann, gegen Hände, die man braucht. Ein Plakat braucht keine Hände. Ein Plakat braucht nur eine Rüstung und einen Kai und gutes Licht.“
 
@@ -112,15 +110,15 @@ Lange sagte die Rüstung nichts. Dann, flach durch den Lautsprecher und trotzdem
 
 ## 62
 
-DAK-7 trug Kisten bis zur Tür und wartete dort, weil sie keine Kinderstation betrat, Prishas Regel, und zählte leise die Kinder, die an ihr vorbei in den Wagen getragen wurden, in einer Stimme, die Prisha ihr gegeben hatte, damit Verwundete sich nicht vor ihr fürchteten. „Sieben. Acht. Neun. Bento fehlt noch. Carla ruft. Dona Marta geht langsam, das ist erlaubt.“
+DAK-7 trug Kisten bis zur Tür und wartete dort, weil sie keine Kinderstation betrat, Prishas Regel, und zählte leise die Kinder, die an ihr vorbei in den Wagen getragen wurden, in einer Stimme, die Prisha ihr gegeben hatte, damit Verwundete sich nicht vor ihr fürchteten. „Sieben. Acht. Neun. Caio fehlt noch. Carla ruft. Dona Odete geht langsam, das ist erlaubt.“
 
-„Sieben“, sagte Sela leise in den Kanal, den nur ihr Team hörte. „Halten Sie die Position. Und wenn Bento gefunden wird, sagen Sie Bitte, wie Sie es gelernt haben. Kinder verstecken sich vor Maschinen, nicht vor Stimmen, die Bitte sagen.“
+„Sieben“, sagte Sela leise in den Kanal, den nur ihr Team hörte. „Halten Sie die Position. Und wenn Caio gefunden wird, sagen Sie Bitte, wie Sie es gelernt haben. Kinder verstecken sich vor Maschinen, nicht vor Stimmen, die Bitte sagen.“
 
-„Verstanden, Sela Armitage“, sagte DAK-7. „Bitte vermerkt. Befehl auch. In dieser Reihenfolge.“
+DAK-7 senkte den Kopf zur Tür hin. „Position gehalten. Caio fehlt. Ich sage Bitte, wenn er kommt.“
 
 Carla, die Mutter, hörte die Maschine zählen und hörte für einen Moment auf zu schreien. „Sie zählt meinen Sohn als fehlend“, sagte sie. „Nicht als Zahl. Als fehlend. Das ist mehr, als die Liste tut, auf der wir schon gerettet sind.“
 
-Sela schrieb es in ihr Protokoll: *DAK-7 zählt Bento als fehlend. Liste zählt Klinik als geräumt. Beides ist eine Rechnung. Nur eine davon ist menschlich.*
+Sela schrieb es in ihr Protokoll: *DAK-7 zählt Caio als fehlend. Liste zählt Klinik als geräumt. Beides ist eine Rechnung. Nur eine davon ist menschlich.*
 
 **[Weiter → 63]**
 
@@ -128,7 +126,7 @@ Sela schrieb es in ihr Protokoll: *DAK-7 zählt Bento als fehlend. Liste zählt 
 
 Mara stieg aus der Rüstung im Wasser vor der Klinik, und es sah aus wie ein Mensch, der aus einem Haus trat, das er gerade erst gekauft hatte und schon nicht mehr mochte.
 
-Die Brustplatte öffnete sich. Sie kletterte heraus, nass bis zu den Knien, die Dienstmarke klein und hell an der Brust, und ging durch die enge Tür wie alle anderen: seitlich, mit eingezogenem Kopf, eine Hand am Rahmen. Drinnen wurde es still, als die Kinder sie sahen — nicht die Maschine, sondern die Frau. Carla hörte auf zu schreien und sagte nur: „Bento. Bitte. Er ist sieben. Er hat Angst vor dem Wasser und vor dem Lärm. Er antwortet mir nicht mehr.“
+Die Brustplatte öffnete sich. Sie kletterte heraus, nass bis zu den Knien, die Hand in der Tasche, um die Dienstmarke ihres Vaters geschlossen, und ging durch die enge Tür wie alle anderen: seitlich, mit eingezogenem Kopf, eine Hand am Rahmen. Drinnen wurde es still, als die Kinder sie sahen — nicht die Maschine, sondern die Frau. Carla hörte auf zu schreien und sagte nur: „Caio. Bitte. Er ist sieben. Er hat Angst vor dem Wasser und vor dem Lärm. Er antwortet mir nicht mehr.“
 
 „Wir finden ihn“, sagte Mara. „Ich finde ihn. Lina —“
 
@@ -136,10 +134,10 @@ Lina Park stand schon im Flur, Wasser an den Schuhen, Junes Kapuzenpullover unte
 
 Denis stand am Stromkasten und hielt die Pumpen am Leben. „Ich brauche zwanzig Minuten“, sagte er. „Dann gibt das Kabel auf oder ich. Aisha wird fragen, ob ich gegessen habe. Ich werde lügen. Sie wird es wissen.“
 
-Sela teilte ihr Team ein, wie sie es immer tat: Kian nach oben, wo Bento sich versteckt haben konnte. Prisha zu Selin und den Verwundeten. DAK-7 an die Tür, Kisten tragen, Kinder zählen. Milo an die Liste, die nicht stimmte. Und sie selbst — dorthin, wo das Wasser am tiefsten war und eine Mutter den Namen ihres Sohnes rief.
+Sela teilte ihr Team ein, wie sie es immer tat: Kian nach oben, wo Caio sich versteckt haben konnte. Prisha zu Selin und den Verwundeten. DAK-7 an die Tür, Kisten tragen, Kinder zählen. Milo an die Liste, die nicht stimmte. Und sie selbst — dorthin, wo das Wasser am tiefsten war und eine Mutter den Namen ihres Sohnes rief.
 
-**[1]** Mit Mara durch die überfluteten Räume gehen und Bento suchen, Raum für Raum. [Beziehung: Mara +1; Zeit: knapp] → 64
-**[2]** Lina mit den Kindern durch die enge Tür bringen, Hand für Hand, Dona Marta zuletzt mit gehaltener Hand. [Beziehung: Lina +1; Ruf: Klinik] → 65
+**[1]** Mit Mara durch die überfluteten Räume gehen und Caio suchen, Raum für Raum. [Beziehung: Mara +1; Zeit: knapp] → 64
+**[2]** Lina mit den Kindern durch die enge Tür bringen, Hand für Hand, Dona Odete zuletzt mit gehaltener Hand. [Beziehung: Lina +1; Ruf: Klinik] → 65
 **[3]** Den versperrten zweiten Ausgang von außen öffnen und sehen, wer die neue Kette angebracht hat. [Information: Verrat; Alarmstufe möglich] → 66
 **[4]** Denis an den Pumpen helfen und die Namen der Klinik sichern. [Beziehung: Denis; Information: Pumpen] → 67
 **[5]** Prisha und Selin bei der Triage helfen: Reihenfolge statt Liste. [Beziehung: Prisha +1; Beziehung: Selin] → 68
@@ -148,9 +146,9 @@ Sela teilte ihr Team ein, wie sie es immer tat: Kian nach oben, wo Bento sich ve
 
 Das Wasser stand in den Behandlungsräumen wie ein Gast, der nicht eingeladen war und sich trotzdem setzte.
 
-Mara ging voran, ohne Rüstung, das Gewehr auf dem Rücken, die Hände frei — frei, um Türen zu öffnen, um Schränke zu rücken, um unter Betten zu greifen, wo ein siebenjähriger Junge sich vor einer Maschine und dem Wasser verstecken konnte. Sela ging hinter ihr und rief Bentos Namen in der Tonlage, die Prisha ihr beigebracht hatte: nicht laut, nicht leise, wie eine Nachbarin, die weiß, dass man zu Hause ist.
+Mara ging voran, ohne Rüstung, das Gewehr auf dem Rücken, die Hände frei — frei, um Türen zu öffnen, um Schränke zu rücken, um unter Betten zu greifen, wo ein siebenjähriger Junge sich vor einer Maschine und dem Wasser verstecken konnte. Sela ging hinter ihr und rief Caios Namen in der Tonlage, die Prisha ihr beigebracht hatte: nicht laut, nicht leise, wie eine Nachbarin, die weiß, dass man zu Hause ist.
 
-„Bento. Ich bin Sela. Deine Mutter ist Carla, sie wartet an der Tür. Die große Maschine ist draußen, sie kommt nicht rein. Du musst nicht rauskommen, wenn du Angst hast. Sag nur, wo du bist, dann kommen wir zu dir.“
+„Caio. Ich bin Sela. Deine Mutter ist Carla, sie wartet an der Tür. Die große Maschine ist draußen, sie kommt nicht rein. Du musst nicht rauskommen, wenn du Angst hast. Sag nur, wo du bist, dann kommen wir zu dir.“
 
 Stille. Wasser, das gegen Schrankfüße schlug. Irgendwo oben Linas Stimme, die Kinder wie einen Zug durch den Flur führte und dabei ein Lied summte, das Sela nicht kannte und das trotzdem funktionierte.
 
@@ -158,11 +156,11 @@ Dann, aus dem Schrank für Verbandsmaterial, sehr klein: „Ist die Maschine weg
 
 „Die Maschine ist draußen“, sagte Mara und kniete sich ins Wasser, ohne zu zögern, ohne zu rechnen. „Ich bin Mara. Ich war in der Maschine, aber ich bin keine. Siehst du? Hände. Zehn Finger. Ich kann dich tragen, wenn du willst. Oder du gehst selbst und hältst meine Hand. Du entscheidest.“
 
-Die Schranktür ging auf. Bento, sieben Jahre, nass, mit einem Verband um den Arm, den er sich selbst gewickelt hatte wie eine Rüstung. Er sah Mara an, dann Sela, dann Maras Hände. „Hand“, sagte er. „Aber nicht loslassen. Auch nicht, wenn es laut wird.“
+Die Schranktür ging auf. Caio, sieben Jahre, nass, mit einem Verband um den Arm, den er sich selbst gewickelt hatte wie eine Rüstung. Er sah Mara an, dann Sela, dann Maras Hände. „Hand“, sagte er. „Aber nicht loslassen. Auch nicht, wenn es laut wird.“
 
 „Nicht loslassen“, versprach Mara. „Auch nicht, wenn es laut wird.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Bento ruhig mitgeht und Carla aufhört zu schreien. Vorteil +3, weil Mara ohne Rüstung gekommen ist und Bento Hände sieht, keine Maschine (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, die Klinik beruhigt sich. Misslungen: Alarmstufe +1, draußen fällt ein Schuss, Bento reißt sich los und rennt ins tiefe Wasser — Mara fängt ihn, aber die Angst ist zurück. Der Weg bleibt derselbe — die Angst nicht.*
+*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Caio ruhig mitgeht und Carla aufhört zu schreien. Vorteil +3, weil Mara ohne Rüstung gekommen ist und Caio Hände sieht, keine Maschine (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, die Klinik beruhigt sich. Misslungen: Alarmstufe +1, draußen fällt ein Schuss, Caio reißt sich los und rennt ins tiefe Wasser — Mara fängt ihn, aber die Angst ist zurück. Der Weg bleibt derselbe — die Angst nicht.*
 
 **[Weiter → 69]**
 
@@ -170,15 +168,15 @@ Die Schranktür ging auf. Bento, sieben Jahre, nass, mit einem Verband um den Ar
 
 Die enge Tür wurde zum wichtigsten Ort von Porto Azul, und Lina Park wurde ihre Herrscherin.
 
-„Einzeln. Hände an meine Weste oder an die Hand vor euch. Nicht drängeln, drängeln ist für Leute mit trockenen Schuhen. Du da, mit dem Rucksack — der Rucksack geht zuerst, du danach, so passt ihr beide durch. Dona Marta, Sie kommen mit mir, Hand in Hand, langsam, wie ein Abschied, der sich Zeit nimmt.“
+„Einzeln. Hände an meine Weste oder an die Hand vor euch. Nicht drängeln, drängeln ist für Leute mit trockenen Schuhen. Du da, mit dem Rucksack — der Rucksack geht zuerst, du danach, so passt ihr beide durch. Dona Odete, Sie kommen mit mir, Hand in Hand, langsam, wie ein Abschied, der sich Zeit nimmt.“
 
-Dona Marta, achtzig Jahre, Wasser an den Knöcheln und Würde bis zum Kinn, nahm Linas Hand. „Mein Mann ist hier gestorben“, sagte sie. „In Zimmer drei. Ich wollte mich verabschieden. Jetzt verabschiede ich mich von der Klinik. Das ist fast dasselbe. Fast.“
+Dona Odete, achtzig Jahre, Wasser an den Knöcheln und Würde bis zum Kinn, nahm Linas Hand. „Mein Mann ist hier gestorben“, sagte sie. „In Zimmer drei. Ich wollte mich verabschieden. Jetzt verabschiede ich mich von der Klinik. Das ist fast dasselbe. Fast.“
 
 „Dann gehen wir langsam“, sagte Lina. „Abschiede probt man nicht. Man macht sie richtig oder gar nicht. June sagt das. June ist meine —“ Sie hielt inne, und Sela sah, wie ein Satz in Lina arbeitete, der größer war als die Tür. „June ist die Frau, die ich heiraten will. Ich habe es ihr noch nicht geschrieben. Ich schreibe Nachrichten, die wie Grabsteine klingen, sagt sie. Also schreibe ich diese hier nicht. Ich sage sie laut, in einer überfluteten Klinik, zu einer fremden alten Frau. Das zählt doch, oder?“
 
-„Es zählt“, sagte Dona Marta. „Aber schreiben musst du es trotzdem. Frauen wollen es lesen. Auch June.“
+„Es zählt“, sagte Dona Odete. „Aber schreiben musst du es trotzdem. Frauen wollen es lesen. Auch June.“
 
-Sela trug Kinder durch die Tür, eines nach dem anderen, und zählte mit DAK-7: vierzehn Kinder, neun Verwundete, Dona Marta. Alle, die auf Ibarras Liste schon gerettet waren, wurden es jetzt wirklich, Hand für Hand, durch eine Tür, die für Menschen gebaut war.
+Sela trug Kinder durch die Tür, eines nach dem anderen, und zählte mit DAK-7: vierzehn Kinder, neun Verwundete, Dona Odete. Alle, die auf Ibarras Liste schon gerettet waren, wurden es jetzt wirklich, Hand für Hand, durch eine Tür, die für Menschen gebaut war.
 
 **[Weiter → 69]**
 
@@ -218,7 +216,7 @@ Sela half ihm, das Kabel zu sichern, und schrieb in ihr Protokoll: *Denis Adeyem
 
 Prisha und Selin sortierten die Verwundeten, wie zwei Generäle eine Schlacht sortierten: ohne Mitleid in der Stimme und mit allem Mitleid in den Händen. Sela trug, zählte, hielt Hände, wo Hände gebraucht wurden, und lernte wieder, dass Triage eine Form von Führung war, die keine Rüstung brauchte.
 
-„Kinder zuerst“, sagte Selin. „Dann die, die nicht laufen können. Dann alle anderen. Dona Marta mit Hand, langsam. Bento, wenn wir ihn finden, mit Mara, ohne Maschine.“
+„Kinder zuerst“, sagte Selin. „Dann die, die nicht laufen können. Dann alle anderen. Dona Odete mit Hand, langsam. Caio, wenn wir ihn finden, mit Mara, ohne Maschine.“
 
 „Und die Liste?“, fragte Sela.
 
@@ -234,7 +232,7 @@ Sela sah die beiden Ärztinnen an, eine von PanO, eine von ALEPH, und dachte, da
 
 Um 22:00 Uhr waren alle draußen, die drinnen gewesen waren.
 
-Vierzehn Kinder, neun Verwundete, Dona Marta mit Linas Hand, Bento mit Maras Hand, Carla, die ihren Sohn hielt und nicht mehr schrie, sondern weinte, was ein Fortschritt war. Selin zählte zum dritten Mal und nickte Sela zu, einmal, wie die Frau mit dem Maniok-Korb am Kai. Denis' Kabel gab auf, als der letzte Verwundete draußen war, als hätte es gewusst, wann es aufhören durfte. Die Pumpen starben. Das Wasser blieb.
+Vierzehn Kinder, neun Verwundete, Dona Odete mit Linas Hand, Caio mit Maras Hand, Carla, die ihren Sohn hielt und nicht mehr schrie, sondern weinte, was ein Fortschritt war. Selin zählte zum dritten Mal und nickte Sela zu, einmal, wie die Frau mit dem Maniok-Korb am Kai. Denis' Kabel gab auf, als der letzte Verwundete draußen war, als hätte es gewusst, wann es aufhören durfte. Die Pumpen starben. Das Wasser blieb.
 
 Aber die Nacht war nicht fertig mit Porto Azul.
 
@@ -244,7 +242,7 @@ Milo kam mit der Liste in der Hand und dem Gesicht eines Mannes, der einen Satz 
 
 „Das weiß ich nicht. Sie ist entfernt. Aber dass sie entfernt wurde, weiß ich. Und dass der Transport morgen früh geht, und dass niemand ihn begleiten soll außer einer Einheit, die Ibarra selbst ausgesucht hat.“
 
-Mara stand daneben, nass, ohne Rüstung, Bentos Hand noch in ihrer, obwohl Carla ihn schon hielt — der Junge hatte zwei Hände genommen, als Versicherung. „Ein Cube-Transport“, sagte Mara langsam. „Ohne Begleitung, ohne Ziel, mit falscher Liste. Sela, das ist der Moment, in dem ich Braga anrufen sollte. Oder Ibarra. Oder niemanden, weil beide Antworten falsch sein könnten.“
+Mara stand daneben, nass, ohne Rüstung, Caios Hand noch in ihrer, obwohl Carla ihn schon hielt — der Junge hatte zwei Hände genommen, als Versicherung. „Ein Cube-Transport“, sagte Mara langsam. „Ohne Begleitung, ohne Ziel, mit falscher Liste. Sela, das ist der Moment, in dem ich Braga anrufen sollte. Oder Ibarra. Oder niemanden, weil beide Antworten falsch sein könnten.“
 
 Lina sagte: „June würde sagen: Schreib die Nachricht, die nicht wie ein Grabstein klingt. Also: Wir haben heute eine Klinik gerettet, die als geräumt galt. Morgen fährt ein Transport, der als sicher gilt. Ich glaube keiner Liste mehr, die Ibarra unterschrieben hat. Das ist meine Nachricht. An alle.“
 
@@ -276,7 +274,7 @@ Sela schrieb in ihr Protokoll: *Transport morgen früh. Liste drei Tage alt. Bra
 
 Lina schrieb die Nachricht an June auf Selas Comlog, weil ihr eigenes im Wasser der Klinik gestorben war, und sie schrieb sie dreimal, bevor sie sie abschickte.
 
-Die erste Fassung klang wie ein Grabstein. Die zweite wie ein Bericht. Die dritte begann mit: *June. Ich bin nass, ich lebe, Bento lebt auch, er ist sieben und hat meine Hand nicht losgelassen. Dona Marta sagt, ich muss es schreiben, also schreibe ich es: Ich will dich heiraten. Nicht irgendwann, wenn der Dienst es erlaubt. Dich. Mit deinem Kapuzenpullover und deiner Geduld und deinen Nachrichten, die nicht wie Grabsteine klingen. Antworte nicht mit einem Witz. Antworte mit Ja oder mit einem besseren Plan.*
+Die erste Fassung klang wie ein Grabstein. Die zweite wie ein Bericht. Die dritte begann mit: *June. Ich bin nass, ich lebe, Caio lebt auch, er ist sieben und hat meine Hand nicht losgelassen. Dona Odete sagt, ich muss es schreiben, also schreibe ich es: Ich will dich heiraten. Nicht irgendwann, wenn der Dienst es erlaubt. Dich. Mit deinem Kapuzenpullover und deiner Geduld und deinen Nachrichten, die nicht wie Grabsteine klingen. Antworte nicht mit einem Witz. Antworte mit Ja oder mit einem besseren Plan.*
 
 „Das ist keine Nachricht“, sagte Lina und starrte auf den Bildschirm. „Das ist ein Antrag in einer überfluteten Klinik, über das Comlog einer ALEPH-Frau, während mein Lieutenant ohne Rüstung im Wasser steht. June wird lachen. June wird weinen. June wird beides tun und dann Ja sagen, oder sie sagt Nein und ich muss es wissen, statt es zu proben.“
 
@@ -286,7 +284,7 @@ Die erste Fassung klang wie ein Grabstein. Die zweite wie ein Bericht. Die dritt
 
 „Dann wissen Sie es. Wissen ist besser als Proben. Das hat June Ihnen beigebracht, oder?“
 
-Lina schickte es ab. Das Comlog machte ein kleines, helles Geräusch, wie Maras Dienstmarke an der Weste. Dann stand Lina im Wasser vor der Klinik und lachte und weinte gleichzeitig, und Dona Marta, die alles gehört hatte, sagte: „Gut. Jetzt ist es geschrieben. Frauen wollen es lesen. Auch June.“
+Lina schickte es ab. Das Comlog machte ein kleines, helles Geräusch, wie ein Schlüssel in einer Tasche. Dann stand Lina im Wasser vor der Klinik und lachte und weinte gleichzeitig, und Dona Odete, die alles gehört hatte, sagte: „Gut. Jetzt ist es geschrieben. Frauen wollen es lesen. Auch June.“
 
 Die Antwort kam nicht in dieser Nacht. Manche Antworten brauchten Zeit, und Zeit war in Porto Azul die einzige Währung, die niemand fälschen konnte.
 
@@ -298,7 +296,7 @@ Der Cube-Schrank stand im hinteren Raum der Klinik, über dem Wasser, versiegelt
 
 Prisha prüfte die Siegel mit der Sorgfalt einer Frau, die Maschinen und Menschen gleichermaßen misstraute, wenn sie zu sauber aussahen. „Alle Siegel intakt. Alle Namen da. Manuel Ribeiro. Ana Beatriz Lima. Duarte. F. Almeida.“ Sie hielt inne. „Der Mann ohne Namen vom Silo ist auch hier. Selin hat ihn beschriftet: ‚Unbekannt, Silo, Porto Azul, wartet auf seinen Namen.‘ Das ist das Traurigste und das Ehrlichste, was ich in einer Klinik gelesen habe.“
 
-„Morgen früh sollen sie transportiert werden“, sagte Selin. „Cubes und Akten. An einen Ort ohne Namen, von einer Einheit ohne Begleitung, auf einer Liste ohne Wahrheit. Ich habe nichts unterschrieben. Ich unterschreibe langsam, wie Braga. Vielleicht ist das der ganze Unterschied zwischen guten und schlechten Vorgesetzten: die Geschwindigkeit der Unterschrift.“
+„Morgen früh sollen sie transportiert werden“, sagte Selin. „Cubes und Akten. An einen Ort ohne Namen, von einer Einheit ohne Begleitung, auf einer Liste ohne Wahrheit. Ich habe nichts unterschrieben. Ich unterschreibe erst, wenn ich jede Zeile gelesen habe. Vielleicht ist das der ganze Unterschied zwischen guten und schlechten Vorgesetzten: die Geschwindigkeit der Unterschrift.“
 
 Sela sah auf die beschrifteten Cubes und dachte an das, was ein Cube war: ein Mensch, gespeichert. Erinnerungen, Muster, eine Stimme, die man zurückholen konnte, wenn der Körper es nicht schaffte. Wer Cubes transportierte, transportierte Menschen. Wer Cubes verkaufte, verkaufte Menschen, die sich nicht wehren konnten. Es war, dachte sie, die sauberste Form von Verrat: kein Blut, kein Lärm, nur eine Liste und eine Unterschrift und ein Transport am Morgen.
 
@@ -314,7 +312,7 @@ Kian sicherte die Beweise, wie er Namen sicherte: fotografieren, bevor man anfas
 
 „Wessen Handschrift?“, fragte Sela.
 
-„Das weiß ich noch nicht. Aber ich weiß, wer Listen schreibt, die nicht stimmen, und wer Randnotizen entfernt, und wer Boote bezahlt, deren Fahrer Schulden haben. Es ist immer dieselbe Art von Mensch, Sela. Einer, der unterschreibt, statt zu schießen. Schießen macht Lärm. Unterschreiben macht Akten, und Akten machen alles sauber.“
+„Noch nicht“, sagte Kian und fotografierte die neue Kette ein zweites Mal, aus einem anderen Winkel. „Aber die Kette kam aus dem Laden an der Hafenstraße. Der Besitzer erinnert sich an Gesichter, wenn man ihn fragt, bevor Ibarra es tut.“
 
 Denis schrieb es in sein Buch, mit Datum und Uhrzeit. „Beweis: Kette neu, Rohr geschnitten, Liste falsch. Name offen.“
 
@@ -330,9 +328,9 @@ Milo schrieb den Bericht, während die Klinik noch tropfte, weil Berichte, die z
 
 „Das gehört in Ihr Protokoll, wie vereinbart. Der Bericht verweist darauf.“ Milo sah sie an, ohne Lächeln. „Sela, wenn ich alles in den Bericht schreibe, wird er in drei Hauptstädten als Eingeständnis gelesen: ALEPH war da, ALEPH hat geschossen, ALEPH kennt die Toten beim Namen und die Listen, die lügen. Das ist politisch teurer als Schweigen.“
 
-„Und menschlich billiger.“ Sela tippte die Namen in den Anhang, einen nach dem anderen: Rui Almeida. Duarte. Unbekannt, Silo. F. Almeida. Manuel Ribeiro. Ana Beatriz Lima. Jorge Almeida, falls er starb. Bento, sieben, lebt. Dona Marta, Hand gehalten. „Schicken Sie ihn so ab, Milo. Mit meinem Namen darunter. Kein Tod ohne Namen, keine Entscheidung ohne einen.“
+„Und menschlich billiger.“ Sela tippte die Namen in den Anhang, einen nach dem anderen: Rui Almeida. Duarte. Unbekannt, Silo. F. Almeida. Manuel Ribeiro. Ana Beatriz Lima. Jorge Almeida, falls er starb. Caio, sieben, lebt. Dona Odete, Hand gehalten. „Schicken Sie ihn so ab, Milo. Mit meinem Namen darunter und jedem Toten beim Namen.“
 
-Milo las, schwieg lange und nickte dann, langsam, wie Braga unterschrieb. „Das wird Folgen haben.“
+Milo las, schwieg lange und nickte dann. Er strich keine Zeile. „Das wird Folgen haben.“
 
 „Alles hier hat Folgen. Das ist Porto Azul.“
 
@@ -350,7 +348,7 @@ Zwei Fahrzeuge ohne Kennzeichen, Scheinwerfer aus, aus der Gasse hinter dem zwei
 
 „Schon oben“, sagte Kian aus dem Dunkel über der Gasse.
 
-Mara lief durch das Wasser zur Rüstung, stieg ein, und die Brustplatte schloss sich wie eine Tür, die diesmal von innen verriegelt wurde. Die ORC stellte sich vor die Klinik, breit und laut und unübersehbar, ein Plakat im Scheinwerferlicht, das es nicht gab — und genau dafür war sie gebaut: gesehen zu werden, damit andere nicht gesehen wurden. Hinter ihr, durch die enge Tür, trug Lina Kinder in den Wagen. Hinter ihr hielt Dona Marta eine fremde Hand. Hinter ihr schlief Bento in Carlas Armen und ließ nicht los.
+Mara lief durch das Wasser zur Rüstung, stieg ein, und die Brustplatte schloss sich wie eine Tür, die diesmal von innen verriegelt wurde. Die ORC stellte sich vor die Klinik, breit und laut und unübersehbar, ein Plakat im Scheinwerferlicht, das es nicht gab — und genau dafür war sie gebaut: gesehen zu werden, damit andere nicht gesehen wurden. Hinter ihr, durch die enge Tür, trug Lina Kinder in den Wagen. Hinter ihr hielt Dona Odete eine fremde Hand. Hinter ihr schlief Caio in Carlas Armen und ließ nicht los.
 
 Das Feuer begann. Porto Azul, das an diesem Tag schon einen Kai verloren und eine Klinik gerettet hatte, bekam seine zweite Schlacht — kleiner, dunkler und ehrlicher als die erste, weil alle wussten, worum es ging: Namen in einem Schrank, eine Liste, die log, und eine Tür, die für Menschen gebaut war.
 
@@ -366,7 +364,7 @@ Das Feuer begann. Porto Azul, das an diesem Tag schon einen Kai verloren und ein
 
 DAK-7 hielt die Tür.
 
-Die Remote stand im Rahmen, wo keine Rüstung passte, und nahm das Feuer auf sich, das für den Flur dahinter bestimmt war. Ihre helle Panzerung bekam Dellen wie ein Topf in einer schlechten Küche. Sie wich nicht. Sie zählte laut die Kinder, die an ihr vorbei in den Wagen getragen wurden, in einer Stimme, die Prisha ihr gegeben hatte, damit Verwundete sich nicht vor ihr fürchteten: „Sieben. Acht. Neun. Bento schläft. Carla weint nicht mehr. Dona Marta geht langsam, das ist erlaubt.“
+Die Remote stand im Rahmen, wo keine Rüstung passte, und nahm das Feuer auf sich, das für den Flur dahinter bestimmt war. Ihre helle Panzerung bekam Dellen wie ein Topf in einer schlechten Küche. Sie wich nicht. Sie zählte laut die Kinder, die an ihr vorbei in den Wagen getragen wurden, in einer Stimme, die Prisha ihr gegeben hatte, damit Verwundete sich nicht vor ihr fürchteten: „Sieben. Acht. Neun. Caio schläft. Carla weint nicht mehr. Dona Odete geht langsam, das ist erlaubt.“
 
 „DAK-7“, sagte Sela über Funk, „Rückzug, wenn es zu viel wird. Das ist ein Befehl.“
 
@@ -394,9 +392,9 @@ Das erste Fahrzeug drehte ab und nahm die Gasse rückwärts, Scheinwerfer aus, e
 
 „Name“, sagte Sela.
 
-„Rui. Rui Tavares. Und der, der mir die Liste gab, heißt —“ Er sah zu Milo, der näher kam, und verstummte, als hätte jemand einen Schalter umgelegt. Sela sah es. Milo sah, dass sie es sah. Zwischen ihnen stand ein Name, den niemand aussprach, und er war schwerer als die Rüstung.
+„Nuno. Nuno Carvalho. Und der, der mir die Liste gab, heißt —“ Er sah zu Milo, der näher kam, und verstummte, als hätte jemand einen Schalter umgelegt. Sela sah es. Milo sah, dass sie es sah. Zwischen ihnen stand ein Name, den niemand aussprach, und er war schwerer als die Rüstung.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Rui Tavares den Namen ausspricht, bevor die Angst ihn schließt. Vorteile: Kians Ruhe (+3), Tiago Mendes' Schulden als Spur (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information: Mittelsmann. Misslungen: Alarmstufe +1, der Name bleibt unausgesprochen. Der Weg bleibt derselbe — die Wahrheit nicht.*
+*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Nuno Carvalho den Namen ausspricht, bevor die Angst ihn schließt. Vorteile: Kians Ruhe (+3), Tiago Mendes' Schulden als Spur (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information: Mittelsmann. Misslungen: Alarmstufe +1, der Name bleibt unausgesprochen. Der Weg bleibt derselbe — die Wahrheit nicht.*
 
 **[Weiter → 81]**
 
@@ -412,7 +410,7 @@ Er kam durch den zweiten Ausgang, den sie geöffnet hatte, mit einer Waffe und e
 
 „Paulo. Paulo Ferreira.“ Er lachte bitter, nass und gefesselt. „Nicht verwandt mit Ihrem Deva, falls Sie fragen. In Porto Azul heißt jeder zweite Ferreira und jeder dritte schuldet jemandem etwas.“
 
-Milo stand in der Tür und sagte nichts, was bei einem Deva eine Aussage war. Sela sah ihn an. „Schreiben Sie es auf, Milo. Paulo Ferreira, Rui Tavares, Tiago Mendes. Fahrer mit Schulden, Listen mit Unterschriften, eine Klinik, die als geräumt galt. Das ist kein Angriff. Das ist ein System. Und Systeme haben keine Namen, bis man sie ihnen gibt.“
+Milo stand in der Tür und sagte nichts, was bei einem Deva eine Aussage war. Sela sah ihn an. „Schreiben Sie es auf, Milo. Paulo Ferreira, Nuno Carvalho, Tiago Mendes. Fahrer mit Schulden, Listen mit Unterschriften, eine Klinik, die als geräumt galt. Das ist kein Angriff. Das ist ein System. Und Systeme haben keine Namen, bis man sie ihnen gibt.“
 
 „Und wenn das System Ibarra heißt?“, fragte Milo leise.
 
@@ -424,7 +422,7 @@ Milo stand in der Tür und sagte nichts, was bei einem Deva eine Aussage war. Se
 
 Prisha und Selin sicherten den Cube-Schrank, während draußen geschossen wurde, mit der Sorgfalt von Frauen, die Maschinen und Menschen gleichermaßen misstrauten, wenn sie zu sauber aussahen. „Alle Siegel intakt“, sagte Prisha. „Alle Namen da. Manuel Ribeiro. Ana Beatriz Lima. Duarte. F. Almeida. Unbekannt, Silo, wartet auf seinen Namen.“
 
-Selin stand daneben, Wasser an den Schuhen, und sagte: „Ich habe nichts unterschrieben. Ich unterschreibe langsam, wie Braga. Wer diese Namen morgen abholen will, sagt mir zuerst, wohin. Mit seinem Namen. Laut.“
+Selin stand daneben, Wasser an den Schuhen, und sagte: „Ich habe nichts unterschrieben. Ich lese erst jede Zeile. Wer diese Namen morgen abholen will, sagt mir zuerst, wohin. Mit seinem Namen. Laut.“
 
 Sela hörte es über Funk und dachte an das, was ein Cube war: ein Mensch, gespeichert, eine Stimme, die man zurückholen konnte, wenn der Körper es nicht schaffte. Wer Cubes verkaufte, verkaufte Menschen, die sich nicht wehren konnten. Die sauberste Form von Verrat: kein Blut, kein Lärm, nur eine Liste und eine Unterschrift und ein Transport am Morgen.
 
@@ -438,9 +436,9 @@ Milo sprach auf offenem Kanal, warm, klar und vollkommen unschuldig, während di
 
 Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer für drei Sekunden rechneten, wie viele ALEPH-Einheiten hinter dieser Stimme standen und ob sich ein Schrank voller Cubes gegen eine Akte mit ihren Namen lohnte. Drei Sekunden waren in einer Gasse ein Vermögen. Mara nutzte sie, um ihre Position zu wechseln, ohne jemanden zu zertreten. Kian nutzte sie, um das zweite Fahrzeug zu erreichen. Lina nutzte sie, um das letzte Kind herauszutragen.
 
-„Sie haben gerade wieder die Zukunft in der Vergangenheitsform beschrieben“, sagte Sela leise.
+Sela sah zu den Fahrzeugen, die nicht mehr vorrückten. „Das hat gesessen, Milo.“
 
-„Ich habe Zeugen geschaffen, Sela. Das ist besser als Wahrheit. Wahrheit kann man bestreiten. Zeugen muss man erst finden und zum Schweigen bringen, und das ist Arbeit, die sich selten lohnt.“ Milo lächelte nicht. „Aber merken Sie sich den Satz. Irgendjemand wird ihn Ihnen vorhalten. Wahrscheinlich ich, wenn es schiefgeht.“
+„Jetzt müssen sie rechnen, bevor sie schießen“, sagte Milo. Er sah zur Klinik, wo Lina das letzte Kind durch die Tür trug. „Drei Sekunden, Sela. Mehr habe ich nicht gekauft.“ „Aber merken Sie sich den Satz. Irgendjemand wird ihn Ihnen vorhalten. Wahrscheinlich ich, wenn es schiefgeht.“
 
 **[Weiter → 81]**
 
@@ -448,9 +446,9 @@ Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer f
 
 Um 01:30 Uhr war die Klinik wieder ein Ort, an dem man gehen konnte, wenn man wusste, wohin man nicht treten durfte.
 
-Kein Kind war gestorben. Das war der Satz, den Sela zuerst in ihr Protokoll schrieb, bevor alle anderen Sätze kamen. DAK-7 stand rauchend am Klinikwagen, ein Arm falsch, und zählte noch immer leise, bis Prisha ihr sagte, sie dürfe aufhören. Mara stieg aus der Rüstung und stand im Wasser, nass und müde, die Dienstmarke klein und hell. Lina saß auf der Stufe der engen Tür und wartete auf eine Antwort von June, die nicht kam, und lächelte trotzdem, weil die Nachricht geschrieben war und Frauen es lesen wollten.
+Kein Kind war gestorben. Das war der Satz, den Sela zuerst in ihr Protokoll schrieb, bevor alle anderen Sätze kamen. DAK-7 stand rauchend am Klinikwagen, ein Arm falsch, und zählte noch immer leise, bis Prisha ihr sagte, sie dürfe aufhören. Mara stieg aus der Rüstung und stand im Wasser, nass und müde, die Hand in der Tasche, um die Dienstmarke ihres Vaters geschlossen. Lina saß auf der Stufe der engen Tür und wartete auf eine Antwort von June, die noch nicht kam, und lächelte trotzdem. Abgeschickt hatte sie die Nachricht in der Nacht, mit Hilfe oder ohne; jetzt musste June sie nur noch lesen.
 
-Aber der Preis lag auch da, wie er immer dalag, schön und mit Namen: Ein Hafenarbeiter, der geholfen hatte, die Kinder zu tragen, war von einem Querschläger getroffen worden. Er hieß Jorge Almeida — nicht verwandt mit F. Almeida vom Boot, und doch derselbe Name in derselben Nacht, als wollte Porto Azul zeigen, wie klein die Welt war, in der Menschen starben. Selin hatte alles getan. Prisha hatte alles getan. Jorge Almeida starb um 01:12 Uhr, mit Carlas Hand in seiner, weil Carla nicht loslassen konnte, seit Bento ihre Hand genommen hatte, und weil Sterbende in Porto Azul nicht allein starben, wenn es jemand verhindern konnte.
+Aber der Preis lag auch da, wie er immer dalag, schön und mit Namen: Ein Hafenarbeiter, der geholfen hatte, die Kinder zu tragen, war von einem Querschläger getroffen worden. Er hieß Jorge Almeida — nicht verwandt mit F. Almeida vom Boot, und doch derselbe Name in derselben Nacht, als wollte Porto Azul zeigen, wie klein die Welt war, in der Menschen starben. Selin hatte alles getan. Prisha hatte alles getan. Jorge Almeida starb um 01:12 Uhr, mit Carlas Hand in seiner, weil Carla nicht loslassen konnte, seit Caio ihre Hand genommen hatte, und weil Sterbende in Porto Azul nicht allein starben, wenn es jemand verhindern konnte.
 
 „Kein Tod ohne Namen“, sagte Denis und schrieb: *Jorge Almeida. Trug Kinder. Starb an der engen Tür.*
 
@@ -462,7 +460,7 @@ Mara stand daneben und sah auf ihre Hände, die wieder Hände waren. „Ich konn
 **[2]** Mara und ihre Hände: zuhören, statt zu trösten. [Beziehung: Mara +1] → 83
 **[3]** DAK-7 reparieren lassen und fragen, was sie heute gezählt hat. [Beziehung: DAK-7 +1] → 84
 **[4]** Lina und Junes ausbleibende Antwort: warten wie ein Mensch. [Beziehung: Lina] → 85
-**[5]** Carla und Bento: eine Hand, die nicht loslässt. [Beziehung: Zivilisten +1] → 86
+**[5]** Carla und Caio: eine Hand, die nicht loslässt. [Beziehung: Zivilisten +1] → 86
 
 ## 82
 
@@ -470,9 +468,9 @@ Denis schrieb Jorge Almeidas Namen in sein Buch, langsam und genau, und las ihn 
 
 Selin schrieb ihn auf ihre Liste. Sela schrieb ihn in ihr Protokoll. Dreimal geschrieben, damit er nicht verloren ging — in Papier, in einer Klinikliste und in einer Akte, die niemand lesen durfte.
 
-„Kein Tod ohne Namen“, sagte Lina leise.
+Lina las die Namen auf Denis' Seite noch einmal, leise, einen nach dem anderen.
 
-„Gute Regeln erkennt man daran, dass Verbündete sie teilen“, sagte Denis. „Feinde sind ehrlicher, Freunde sind näher, aber Verbündete — die schreiben Berichte über einen.“ Er sah Sela an, ohne Feindschaft. „Nichts für ungut.“
+Denis klappte das Buch nicht zu. „Schreiben Sie Jorge auch in Ihren Bericht, Sela. Nicht nur ins Protokoll.“ Er sah sie an, ohne Feindschaft. „Dann steht er zweimal da, wo man ihn löschen müsste.“
 
 „Alles für ungut, Denis. Es stimmt ja.“ Sela blätterte in ihrem Protokoll. „Zwei Listen. Ihre auf Papier, meine im Protokoll. Mal sehen, welche länger lebt.“
 
@@ -484,15 +482,15 @@ Selin schrieb ihn auf ihre Liste. Sela schrieb ihn in ihr Protokoll. Dreimal ges
 
 Mara stand ohne Rüstung im Wasser, nass und müde, und sah auf ihre Hände, als gehörten sie jemand anderem. „Ich habe Jorge nicht tragen können“, sagte sie. „In der Rüstung war ich zu schwer, ohne Rüstung zu spät. Was mache ich mit Händen, die an Türen scheitern, Sela?“
 
-„Sie lernen, wann Sie die Rüstung ablegen und wann Sie sie tragen“, sagte Sela. „Stärke ohne Maß ist nur Gewalt mit Erlaubnis. Das hat Prisha gesagt, und es stimmt. Sie haben Bento mit der Hand geführt, weil Sie ohne Metall kamen. Sie haben die Gasse blockiert, weil Sie mit Metall standen. Beides war richtig. Der Fehler wäre gewesen, nur eines davon zu können.“
+„Sie lernen, wann Sie die Rüstung ablegen und wann Sie sie tragen“, sagte Sela. „Stärke ohne Maß ist nur Gewalt mit Erlaubnis. Das hat Prisha gesagt, und es stimmt. Sie haben Caio mit der Hand geführt, weil Sie ohne Metall kamen. Sie haben die Gasse blockiert, weil Sie mit Metall standen. Beides war richtig. Der Fehler wäre gewesen, nur eines davon zu können.“
 
 „Und wenn ich eines Tages entscheiden muss und beides falsch ist?“
 
 „Dann steht der Name in Denis' Buch und in meinem Protokoll und in Ihrem Bericht, und Sie tragen es, ohne es auf die Rüstung zu schieben. Das ist der Unterschied zwischen Ihnen und Ibarra, Mara: Sie fragen vorher. Er unterschreibt vorher und fragt nie.“
 
-Mara berührte die Dienstmarke. „Sie warnen mich schon wieder.“
+Mara berührte die Dienstmarke ihres Vaters in der Tasche. „Sie warnen mich schon wieder.“
 
-„Ich helfe Ihnen schon wieder. Das ist bei der SSS dasselbe, nur mit besserer Ablage.“
+Sela schüttelte den Kopf. „Ich warne Sie, weil Sie im Wasser stehen und Ihre Hände zittern. Setzen Sie sich, Mara. Die Gasse ist gehalten.“
 
 **[Weiter → 87]**
 
@@ -502,11 +500,11 @@ Prisha reparierte DAK-7s Arm mit Händen, die nicht zitterten, während die Remo
 
 „Sieben“, sagte Sela. „Was haben Sie heute gezählt?“
 
-DAK-7 schwieg einen Moment, was bei einer Remote entweder Verarbeitung oder Nachdenken war, und Sela hatte aufgehört, den Unterschied zu pflegen. „Vierzehn Kinder. Neun Verwundete. Dona Marta, Hand gehalten. Bento schläft. Carla weint nicht mehr. Jorge Almeida trug Kinder und starb an der engen Tür. Mara Voss ist ein Haus und ein Mensch. Lina Park geht durch Türen, durch die Festungen nicht passen. Namen vermerkt. Dank vermerkt. Bitte vermerkt.“
+DAK-7 schwieg einen Moment, was bei einer Remote entweder Verarbeitung oder Nachdenken war, und Sela hatte aufgehört, den Unterschied zu pflegen. „Vierzehn Kinder. Neun Verwundete. Dona Odete, Hand gehalten. Caio schläft. Carla weint nicht mehr. Jorge Almeida trug Kinder und starb an der engen Tür. Mara Voss ist ein Haus und ein Mensch. Lina Park geht durch Türen, durch die Festungen nicht passen. Namen vermerkt. Dank vermerkt. Bitte vermerkt.“
 
 „Und was bedeutet das?“
 
-„Dass Namen wichtig sind“, sagte Sieben. „Sela Armitage sagt: Kein Tod ohne Namen. Denis Adeyemi schreibt Namen auf Papier. Milo Ferreira unterschreibt Versprechen mit seinem Namen. DAK-7 wird Sieben genannt, wenn das Team zuhört. Das ist vermerkt. Mit Namen.“
+Sieben drehte den reparierten Arm einmal langsam. „Caio schläft. Jorge Almeida ist tot. Beides vermerkt, Sela Armitage. Ich zähle weiter, bis Prisha sagt, ich darf aufhören.“
 
 Sela schrieb es in ihr Protokoll, Wort für Wort, weil es die ehrlichste Bilanz der Nacht war.
 
@@ -518,7 +516,7 @@ Lina saß auf der Stufe der engen Tür, Junes Pullover um die Schultern, das gel
 
 „Das ist schwerer als Proben“, sagte Sela.
 
-„Alles ist schwerer als Proben. Deshalb habe ich so lange geprobt.“ Lina lachte, kurz und nass. „Dona Marta sagt, Frauen wollen es lesen. Jetzt hat June es gelesen, oder sie liest es morgen, und dann antwortet sie mit Ja oder mit einem besseren Plan. Beides ist besser als ein Grabstein-Satz in einer Tasche.“
+„Alles ist schwerer als Proben. Deshalb habe ich so lange geprobt.“ Lina lachte, kurz und nass. „Dona Odete sagt, Frauen wollen es lesen. Jetzt hat June es gelesen, oder sie liest es morgen, und dann antwortet sie mit Ja oder mit einem besseren Plan. Beides ist besser als ein Grabstein-Satz in einer Tasche.“
 
 Sela dachte an Mara, die wissend unterschrieben hatte, an Tomas, der kein Pfand sein wollte, an Jorge Almeida, der Kinder getragen hatte. „Warten ist auch eine Entscheidung, Lina. Mit Namen darunter.“
 
@@ -528,13 +526,13 @@ Sela dachte an Mara, die wissend unterschrieben hatte, an Tomas, der kein Pfand 
 
 ## 86
 
-Carla hielt Bento, der in ihren Armen schlief und nicht losließ, und ihre andere Hand lag noch immer dort, wo Jorge Almeidas Hand gewesen war, als wäre Loslassen eine Entscheidung, die sie erst morgen treffen konnte. „Er hat Kinder getragen“, sagte sie zu Sela. „Jorge. Er kannte Bento nicht. Er hat einfach getragen, weil Kinder da waren und Hände gebraucht wurden. Und jetzt steht sein Name in drei Listen und mein Sohn schläft und ich weiß nicht, wohin mit der Dankbarkeit.“
+Carla hielt Caio, der in ihren Armen schlief und nicht losließ, und ihre andere Hand lag noch immer dort, wo Jorge Almeidas Hand gewesen war, als wäre Loslassen eine Entscheidung, die sie erst morgen treffen konnte. „Er hat Kinder getragen“, sagte sie zu Sela. „Jorge. Er kannte Caio nicht. Er hat einfach getragen, weil Kinder da waren und Hände gebraucht wurden. Und jetzt steht sein Name in drei Listen und mein Sohn schläft und ich weiß nicht, wohin mit der Dankbarkeit.“
 
-„Sagen Sie seinen Namen“, sagte Sela. „Laut, wenn Bento alt genug ist zu fragen. Jorge Almeida trug Kinder und starb an der engen Tür. Das ist eine Geschichte, die ein Kind verstehen kann, wenn es groß ist.“
+„Sagen Sie seinen Namen“, sagte Sela. „Laut, wenn Caio alt genug ist zu fragen. Jorge Almeida trug Kinder und starb an der engen Tür. Das ist eine Geschichte, die ein Kind verstehen kann, wenn es groß ist.“
 
-Carla nickte und wiederholte den Namen, leise, wie eine Glocke, die nicht aufhören durfte, aber jetzt eine andere war. „Jorge Almeida. Danke. Bento lebt.“
+Carla nickte und wiederholte den Namen, leise, wie eine Glocke, die nicht aufhören durfte, aber jetzt eine andere war. „Jorge Almeida. Danke. Caio lebt.“
 
-Sela schrieb es in ihr Protokoll, weil manche Sätze zuerst in eine Hand gehörten, bevor sie in eine Akte gehörten, und dieser gehörte in Carlas Hand und in Bentos Zukunft.
+Sela schrieb es in ihr Protokoll, weil manche Sätze zuerst in eine Hand gehörten, bevor sie in eine Akte gehörten, und dieser gehörte in Carlas Hand und in Caios Zukunft.
 
 **[Weiter → 87]**
 
@@ -550,7 +548,7 @@ Auf dem Tisch: die falsche Liste, die zweite Liste, Kians Fotos von der neuen Ke
 
 Lina sah auf Selas Comlog. Keine Antwort von June. Noch nicht. „Sie schläft“, sagte Lina. „Oder sie denkt nach. June denkt nach, bevor sie antwortet. Das ist ihre Art. Ich probe keine Abschiede mehr. Ich warte wie ein Mensch.“
 
-Sela schrieb ihren Bericht an ALEPH und ließ die Hälfte weg, die in ihr Protokoll gehörte. In den Bericht kam: Evakuierungslinie gesichert, Klinik gerettet, Zivilisten geschützt. In ihr Protokoll kam: *Ibarra unterschreibt schnell. Braga warnt langsam. Jemand verkauft Namen — erst Boote, dann Listen, dann Cubes. Mara trägt die Rüstung für Tomas und legt sie ab für Bento. Lina will June heiraten und hat es geschrieben. Jorge Almeida trug Kinder und starb an der engen Tür.*
+Sela schrieb ihren Bericht an ALEPH und ließ die Hälfte weg, die in ihr Protokoll gehörte. In den Bericht kam: Evakuierungslinie gesichert, Klinik gerettet, Zivilisten geschützt. In ihr Protokoll kam: *Ibarra unterschreibt schnell. Braga warnt langsam. Jemand verkauft Namen — erst Boote, dann Listen, dann Cubes. Mara trägt die Rüstung für Tomas und legt sie ab für Caio. Lina will June heiraten und hat es geschrieben. Jorge Almeida trug Kinder und starb an der engen Tür.*
 
 „Was kommt morgen?“, fragte Prisha und reparierte DAK-7s Arm mit Händen, die nicht zitterten.
 
@@ -580,11 +578,11 @@ Sela schrieb es in ihr Protokoll, mit Bragas Namen daneben, damit wenigstens die
 
 ## 89
 
-Zwei Listen lagen auf Selas Comlog, nebeneinander wie zwei Wahrheiten, die sich nicht widersprachen und sich trotzdem nicht vertrugen. Milos Bericht: sauber, politisch, mit Namen im Anhang, die er widerwillig und vollständig eingetragen hatte. Selas Protokoll: Jorge Almeida und die enge Tür, Bento und die Hand, Dona Marta und der Abschied, Lina und die Nachricht, Mara und die Rüstung, die sie ablegte, um ein Mensch zu sein.
+Zwei Listen lagen auf Selas Comlog, nebeneinander wie zwei Wahrheiten, die sich nicht widersprachen und sich trotzdem nicht vertrugen. Milos Bericht: sauber, politisch, mit Namen im Anhang, die er widerwillig und vollständig eingetragen hatte. Selas Protokoll: Jorge Almeida und die enge Tür, Caio und die Hand, Dona Odete und der Abschied, Lina und die Nachricht, Mara und die Rüstung, die sie ablegte, um ein Mensch zu sein.
 
 „Welche Liste lebt länger?“, fragte Milo.
 
-„Ihre wird archiviert und gegen uns verwendet, wenn es politisch wird. Meine wird gelesen, wenn ich sterbe oder wenn jemand sie braucht.“ Sela schloss beide. „Denis' Papierbuch wird vorgelesen. Das ist der Unterschied, Milo. Listen, die vorgelesen werden, leben. Listen, die archiviert werden, warten.“
+„Ihre geht in drei Hauptstädte“, sagte Sela und schloss beide Listen. „Meine bleibt hier, bis jemand sie braucht. Denis liest seine laut vor, wenn der Transport fährt. Darauf kommt es an, Milo: wer die Namen ausspricht, wenn es unbequem wird.“
 
 „Dann sorgen wir dafür, dass unsere vorgelesen wird“, sagte Milo überraschend. „Nicht heute. Nicht laut. Aber wenn die Anhörung kommt — und sie kommt, Sela, in drei Hauptstädten — dann lesen wir die Namen vor, statt uns zu verteidigen.“
 
@@ -596,7 +594,7 @@ Sela nickte langsam. „Das wird in Ihrer Akte stehen. Als Problem.“
 
 ## 90
 
-Denis sicherte sein Buch, bevor der Transport fuhr, mit Datum und Uhrzeit, Namen und Zeiten, Spur und Handschrift. „Zeuge“, sagte er. „Das ist das Wort, das Braga benutzt hat. Ein Transport mit Zeugen ist ein Transport. Ein Transport ohne Zeugen ist ein Verschwinden. Also fahren wir als Zeugen, Sela. Sie mit Ihrem Protokoll, ich mit meinem Buch, Mara mit ihrer Marke, Lina mit ihren Augen.“
+Denis sicherte sein Buch, bevor der Transport fuhr, mit Datum und Uhrzeit, Namen und Zeiten, Spur und Handschrift. „Zeuge“, sagte er. „Das ist das Wort, das Braga benutzt hat. Ein Transport mit Zeugen ist ein Transport. Ein Transport ohne Zeugen ist ein Verschwinden. Also fahren wir als Zeugen, Sela. Sie mit Ihrem Protokoll, ich mit meinem Buch, Mara mit der Dienstmarke ihres Vaters in der Tasche, Lina mit ihren Augen.“
 
 „Und wenn der Name, den wir suchen, Ibarra heißt?“, fragte Sela leise.
 
@@ -610,11 +608,11 @@ Er schrieb eine neue Zeile: *Zeuge: Denis Adeyemi, Papierbuch, Aisha weiß, welc
 
 ## 91
 
-Lina wartete auf Junes Antwort, wie ein Mensch wartete: ohne Abschiede zu proben, ohne Nachrichten zu löschen, mit Dona Martas Satz im Ohr, dass Frauen es lesen wollten. „Sie schläft“, sagte sie zu Sela. „Oder sie denkt nach. June denkt nach, bevor sie antwortet. Das ist ihre Art.“
+Lina wartete auf Junes Antwort, wie ein Mensch wartete: ohne Abschiede zu proben, ohne Nachrichten zu löschen, mit Dona Odetes Satz im Ohr, dass Frauen es lesen wollten. „Sie schläft“, sagte sie zu Sela. „Oder sie denkt nach. June denkt nach, bevor sie antwortet. Das ist ihre Art.“
 
 „Und wenn sie Nein sagt?“, fragte Sela.
 
-„Dann weiß ich es. Wissen ist besser als Proben. Das haben Sie mir gesagt, und Dona Marta, und Mara auf ihre Art. Ich habe es geschrieben, Sela. In einer überfluteten Klinik, über Ihr Comlog, während Bento meine Hand nicht losließ. Das zählt, auch wenn die Antwort erst morgen kommt.“
+„Dann weiß ich es. Wissen ist besser als Proben. Das haben Sie mir gesagt, und Dona Odete, und Mara auf ihre Art. Ich habe es geschrieben, Sela. In einer überfluteten Klinik, über Ihr Comlog, während Caio meine Hand nicht losließ. Das zählt, auch wenn die Antwort erst morgen kommt.“
 
 Sela dachte an Mara, die wissend unterschrieben hatte, an Tomas, der kein Pfand sein wollte, an Jorge Almeida, der Kinder getragen hatte. Warten war auch eine Entscheidung, mit Namen darunter.
 
@@ -628,7 +626,7 @@ Das Team sammelte sich vor dem Morgengrauen in Selins Büro: Kian putzte seine S
 
 „Bilanz“, sagte Sela. „Was hat die Nacht gekostet?“
 
-„Politisch: eine Klinik, die als geräumt galt und gerettet wurde, ein Transport, der als sicher gilt und es nicht ist“, sagte Milo. „Menschlich: vierzehn Kinder, neun Verwundete, Dona Marta, Bento, Jorge Almeida, der Kinder trug und starb.“
+„Politisch: eine Klinik, die als geräumt galt und gerettet wurde, ein Transport, der als sicher gilt und es nicht ist“, sagte Milo. „Menschlich: vierzehn Kinder, neun Verwundete, Dona Odete, Caio, Jorge Almeida, der Kinder trug und starb.“
 
 „Medizinisch: Alle Kinder leben, die Verwundeten leben, DAK-7s Arm ist fast wie neu“, sagte Prisha. „Und ich habe eine Warteliste kopiert, vollständig, auch die Namen, die PanO nicht sehen will.“
 
@@ -636,7 +634,7 @@ Das Team sammelte sich vor dem Morgengrauen in Selins Büro: Kian putzte seine S
 
 „Kette neu, Rohr geschnitten, Liste falsch, Transport drei Tage alt. Jemand wusste, wann es losgeht.“ Kian sah auf. „Die Handschrift bleibt, Sela. Die Währung wechselt: erst Boote, dann Listen, dann Cubes.“
 
-DAK-7 sagte von der Tür: „Einheit DAK-7 registriert: Team vollständig. Namen vermerkt. Dank vermerkt. Bitte vermerkt.“
+DAK-7 stand an der Tür und zählte die Instrumente in Prishas Kasten mit, leise, bis Prisha ihr die Hand auf den Arm legte.
 
 Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „Dann schreiben wir es auf. Alle. Mit Namen. Und morgen fahren wir als Zeugen.“
 
@@ -646,15 +644,15 @@ Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „
 
 Der Morgen kam über Porto Azul wie eine Postkarte, die jemand mit nassen Fingern angefasst hatte.
 
-Die Klinik stand noch. Die enge Tür stand offen. Das Wasser zog sich zurück und hinterließ Linien an den Wänden, an denen man ablesen konnte, wie hoch die Nacht gewesen war. Dona Marta schlief im Klinikwagen, eine Hand noch immer ausgestreckt, als hielte sie Linas. Bento schlief in Carlas Armen. Jorge Almeidas Name stand in Denis' Buch und auf Selins Liste und in Selas Protokoll — dreimal geschrieben, damit er nicht verloren ging.
+Die Klinik stand noch. Die enge Tür stand offen. Das Wasser zog sich zurück und hinterließ Linien an den Wänden, an denen man ablesen konnte, wie hoch die Nacht gewesen war. Dona Odete schlief im Klinikwagen, eine Hand noch immer ausgestreckt, als hielte sie Linas. Caio schlief in Carlas Armen. Jorge Almeidas Name stand in Denis' Buch und auf Selins Liste und in Selas Protokoll — dreimal geschrieben, damit er nicht verloren ging.
 
-Mara stand vor der Rüstung, die im Morgenlicht schön war, wie ein Sarg, der gut sitzt, wie Lina gesagt hatte. Sie berührte die Brustplatte, dann ihre Dienstmarke, klein und hell über dem Herzen. „Heute fährt der Transport“, sagte sie. „Cubes und Akten. Ibarras Einheit. Keine Zeugen, wenn es nach der Liste geht.“
+Mara stand vor der Rüstung, die im Morgenlicht schön war, wie ein Sarg, der gut sitzt, wie Lina gesagt hatte. Sie berührte die Brustplatte, dann die Tasche, in der die Dienstmarke ihres Vaters lag. „Heute fährt der Transport“, sagte sie. „Cubes und Akten. Ibarras Einheit. Keine Zeugen, wenn es nach der Liste geht.“
 
-„Dann geht es nicht nach der Liste“, sagte Sela. „Wir fahren mit. SSS als Beobachter der Evakuierungslinie — Milo hat den Satz gestern auf offenem Kanal gesagt, er gilt noch. Und Sie fahren als Zeugin, Mara. Mit Denis' Buch. Mit Linas Augen. Mit Ihrer Marke.“
+„Dann geht es nicht nach der Liste“, sagte Sela. „Wir fahren mit. SSS als Beobachter der Evakuierungslinie — Milo hat den Satz gestern auf offenem Kanal gesagt, er gilt noch. Und Sie fahren als Zeugin, Mara. Mit Denis' Buch. Mit Linas Augen. Mit der Dienstmarke Ihres Vaters in der Tasche.“
 
 Milo seufzte, wie Devas seufzen, wenn ein Satz, den sie als Waffe gebaut haben, gegen sie verwendet wird. „Das wird politisch. Es wird in Berichten stehen, die länger leben als wir.“
 
-„Dann stehen wir mit Namen darin“, sagte Sela. „Kein Tod ohne Namen, Milo. Und keine Entscheidung ohne einen. Das ist die Regel. Sie gilt auch für uns.“
+„Dann stehen wir mit Namen darin“, sagte Sela und tippte die Toten in den Anhang, einen nach dem anderen. „Das gilt auch für uns.“
 
 *Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob die Liste des Transports vollständig ist und die Namen stimmen, bevor die Räder sich drehen. Vorteile: Denis' Buch (+3), Selins Siegel (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert, Zeit +1. Misslungen: Alarmstufe +1, eine Zeile fehlt oder lügt, und Sela muss fahren, ohne es beweisen zu können. Der Weg bleibt derselbe — die Lage nicht.*
 
@@ -676,7 +674,7 @@ Sela fuhr links von Mara, wie am Kai, wie an der Klinik, und sah die Straße an,
 
 Mara nickte langsam, Servos leise. „Dann fahren wir als Zeugen und lesen Namen, bis die Handschrift einen Namen bekommt.“
 
-„Kein Tod ohne Namen“, sagte Sela. „Und keine Entscheidung ohne einen. Auch nicht diese.“
+Sela schrieb die Namen in ihr Protokoll, bevor sie antwortete. „Und keine Entscheidung ohne Unterschrift. Auch nicht diese.“
 
 **[Weiter → 99]**
 
@@ -700,7 +698,7 @@ Denis sicherte alles auf Papier, bevor sich Räder drehten: Liste, Zeiten, Befeh
 
 „Braga hat das gesagt“, sagte Sela.
 
-„Braga sagt viele wahre Dinge langsam. Ich schreibe sie schnell auf, damit sie nicht verloren gehen.“ Er klappte das Buch zu und steckte es in die Brusttasche, über dem Herzen, wie Maras Marke unter Metall. „Wenn mir etwas passiert, gib Aisha das Buch, Sela. Nicht die Kopie. Das Buch. Sie weiß, welche Namen man laut liest.“
+„Braga sagt viele wahre Dinge langsam. Ich schreibe sie schnell auf, damit sie nicht verloren gehen.“ Er klappte das Buch zu und steckte es in die Brusttasche, über dem Herzen, wie die Dienstmarke ihres Vaters in Maras Tasche unter der Rüstung. „Wenn mir etwas passiert, gib Aisha das Buch, Sela. Nicht die Kopie. Das Buch. Sie weiß, welche Namen man laut liest.“
 
 „Ihnen passiert nichts, Denis.“
 
@@ -724,7 +722,7 @@ Sela fuhr mit dem Transport und dachte, dass das vielleicht der Unterschied war 
 
 Prisha und Selin übergaben den Cube-Schrank, Namen statt Zahlen, Siegel intakt, Liste vollständig, auch die Namen, die PanO nicht sehen wollte. „Manuel Ribeiro. Ana Beatriz Lima. Duarte. F. Almeida. Unbekannt, Silo, wartet auf seinen Namen. Jorge Almeida, trug Kinder, starb an der engen Tür — sein Cube ist hier, wenn er einen hatte, und sein Name steht daneben, damit er nicht als Transport fährt, sondern als Mensch.“
 
-Selin sah Sela an. „Ich habe nichts unterschrieben. Ich unterschreibe langsam, wie Braga. Wer diese Namen abholt, sagt mir zuerst, wohin. Mit seinem Namen. Laut.“
+Selin sah Sela an. „Ich habe nichts unterschrieben. Ich lese erst jede Zeile. Wer diese Namen abholt, sagt mir zuerst, wohin. Mit seinem Namen. Laut.“
 
 „Wir fahren als Zeugen“, sagte Sela. „SSS als Beobachter der Evakuierungslinie, Mara als Zeugin, Denis mit dem Buch, Lina mit den Augen. Und wenn jemand Namen verschwinden lassen will, muss er an uns vorbei. Mit seinem Namen.“
 
@@ -756,11 +754,11 @@ Sela stand links von Mara an der Brücke und lieh ihr ihre Augen. „Links Paulo
 
 „Warnen Sie mich schon wieder, Sela?“, fragte Mara durch den Helm, flach und ehrlich.
 
-„Ich helfe Ihnen schon wieder. Das ist bei der SSS dasselbe, nur mit besserer Ablage.“ Sela hielt inne. „Der Preis dieser Fahrt wird nicht hier gezahlt, Mara. Er wird später gezahlt, wenn jemand entscheidet, ob Sie Zeugin waren oder Unterschrift. Ibarra schnell, Braga langsam, und Sie dazwischen, sichtbar, mit einem Buch wie Denis und einer Marke unter Metall.“
+„Ich helfe Ihnen schon wieder. Das ist bei der SSS dasselbe, nur mit besserer Ablage.“ Sela hielt inne. „Der Preis dieser Fahrt wird nicht hier gezahlt, Mara. Er wird später gezahlt, wenn jemand entscheidet, ob Sie Zeugin waren oder Unterschrift. Ibarra schnell, Braga langsam, und Sie dazwischen, sichtbar, mit einem Buch wie Denis und der Dienstmarke ihres Vaters in der Tasche unter der Rüstung.“
 
 Mara nickte langsam, Servos leise. „Dann bin ich Zeugin. Mit Namen. Laut.“
 
-„Kein Tod ohne Namen“, sagte Sela. „Und keine Entscheidung ohne einen. Auch nicht diese.“
+Sela blieb links von Mara stehen und sah die Zivilisten an der Brücke an, einen nach dem anderen, bis der alte Mann seine Hand wieder senkte.
 
 **[Weiter → 105]**
 
@@ -786,7 +784,7 @@ Die Straße war still geworden, soweit eine Straße mit einem Transport still we
 
 Sela übernahm die Namen in ihr Protokoll, einen nach dem anderen, erst Hand, dann Akte. „Zwei Listen“, sagte Denis. „Meine auf Papier, Ihre im Protokoll. Mal sehen, welche länger lebt.“
 
-„Die vorgelesene“, sagte Sela. „Also lesen wir sie vor, Denis. Immer wieder, bis sie in keiner Akte mehr verschwinden können.“
+Am Straßenrand wiederholte Paulo noch immer Manuel Ribeiros Namen. Sela ließ Denis weiterlesen und schrieb jeden Namen mit, den die Leute zurückriefen.
 
 **[Weiter → 105]**
 
@@ -794,11 +792,11 @@ Sela übernahm die Namen in ihr Protokoll, einen nach dem anderen, erst Hand, da
 
 Milo verhandelte mit der Hafenbehörde, die ALEPH angeblich ersucht hatte, und machte aus dem Satz eine Verpflichtung, Zeuge für Zeuge. „Die Evakuierungslinie von Porto Azul steht unter unserem Schutz“, sagte er, warm und klar. „Der Transport ist Teil der Linie. Die Namen sind Teil der Linie. Wer das bestreitet, bestreitet es vor Zeugen, und Zeugen haben Namen.“
 
-Der Beamte am anderen Ende schwieg lange. Dann sagte er, was Beamte sagen, wenn ein Satz wahr geworden ist: „Verstanden. Die Behörde ersucht ALEPH um Sicherung der Linie. Schriftlich folgt.“
+Am anderen Ende raschelte Papier. „Die Behörde ersucht ALEPH um Sicherung der Linie“, sagte der Beamte schließlich, Wort für Wort, als läse er es von einem Zettel ab, den Milo ihm diktiert hatte.
 
 Milo lächelte nicht. Devas lächelten, wenn es half. „Schriftlich folgt“, wiederholte er. „Mit meinem Namen darunter und Ihrem daneben. So fangen wir an: mit Namen. Dann Transport. Dann Politik.“
 
-Sela hörte zu und dachte, dass Milo der politische Preis des Verbündeten-Kampfs war und zugleich sein bester Beweis: ein Mensch in ALEPH-Diensten, der Versprechen machte und sie unterschrieb, während andere Verfahren unterschrieben und weggingen.
+Sela sah Milo zu, wie er den Namen des Beamten in seinen Bericht tippte, bevor der Mann auflegen konnte.
 
 **[Weiter → 105]**
 
@@ -818,7 +816,7 @@ Paulo nickte und ließ Linas Hand nicht los, bis der letzte Behälter vorbei war
 
 ## 105
 
-Nach der Brücke wurde die Straße breiter und die Nacht, die kam, enger. Der Transport fuhr weiter, die Behälter versiegelt, die Namen vorgelesen, die Zeugen wach. Sela wusste drei Dinge, die sie am Morgen noch nicht gewusst hatte. Erstens: Eine enge Tür war kein Hindernis, sondern eine Entscheidung darüber, wer hindurchging und wer davorstand und vertraute. Zweitens: Listen konnten Menschen retten oder verschwinden lassen, je nachdem, wer sie schrieb, wer sie las und wer sie laut vorlas. Drittens: Mara Voss trug die Rüstung für Tomas und legte sie ab für Bento, und der Preis wurde nicht nur in Feuer gezahlt, sondern in Händen, die sie nicht halten konnte, und in Namen, die sie trotzdem sagte.
+Nach der Brücke wurde die Straße breiter und die Nacht, die kam, enger. Der Transport fuhr weiter, die Behälter versiegelt, die Namen vorgelesen, die Zeugen wach. An der Brücke war Mara aus der Rüstung gestiegen, um dem alten Mann die Hand zu halten, und danach wieder hineingeklettert, ohne ein Wort darüber zu verlieren. Denis las die Namen der Behälter laut, während der Transport rollte. Sela schrieb beides in ihr Protokoll: die Hand und die Namen.
 
 Lina wartete auf Junes Antwort. Denis trug das Buch. Selin trug die Namen der Patienten. Tomas wartete auf eine Behandlung, die an Maras Sichtbarkeit hing. Ibarra wartete mit schnellen Unterschriften. Braga wartete langsam.
 
@@ -840,27 +838,27 @@ Sela fuhr links von Mara in die Nacht, wie am Kai, wie an der Klinik, und sah di
 
 Ibarra würde die Bilder lieben. ALEPH würde sie speichern. Sela würde sie verstehen. Und Mara fuhr vorne und hielt, weil Halten das war, was sie konnte, und weil hinter ihr Menschen gespeichert warteten, die keine Stimme hatten außer den Namen.
 
-„Kein Tod ohne Namen“, sagte Sela leise in den Kanal, den nur ihr Team und Mara hörten. „Und keine Entscheidung ohne einen.“
+Sela las die Namen leise in den Kanal, den nur ihr Team und Mara hörten. „Und keine Entscheidung ohne Unterschrift.“
 
 **[Weiter → 111]**
 
 ## 107
 
-Lina wartete auf Junes Antwort, wie ein Mensch wartete: ohne Abschiede zu proben, ohne Nachrichten zu löschen, mit Dona Martas Satz im Ohr, dass Frauen es lesen wollten. „Sie schläft“, sagte sie zu Sela. „Oder sie denkt nach. June denkt nach, bevor sie antwortet. Das ist ihre Art.“
+Lina saß mit dem geliehenen Comlog auf den Knien und löschte nichts. „Sie denkt nach“, sagte sie. „June antwortet nie im ersten Atemzug. Das weiß ich, seit ich sie kenne.“
 
 „Und wenn sie Nein sagt?“, fragte Sela.
 
-„Dann weiß ich es. Wissen ist besser als Proben. Ich habe es geschrieben, Sela. In einer überfluteten Klinik, über Ihr Comlog, während Bento meine Hand nicht losließ. Das zählt, auch wenn die Antwort erst morgen kommt.“
+„Dann weiß ich es. Wissen ist besser als Proben. Ich habe es geschrieben, Sela. In einer überfluteten Klinik, über Ihr Comlog, während Caio meine Hand nicht losließ. Das zählt, auch wenn die Antwort erst morgen kommt.“
 
-Sela dachte an Mara, die wissend unterschrieben hatte, an Tomas, der kein Pfand sein wollte, an Jorge Almeida, der Kinder getragen hatte. Warten war auch eine Entscheidung, mit Namen darunter.
+Sela sah auf die Straße, wo der Transport mit versiegelten Behältern wartete, und ließ Lina sitzen, statt sie zu trösten.
 
-„Dann steht Ihrer darunter“, sagte Sela. „Lina Park wartet wie ein Mensch. Ich schreibe es ins Protokoll, wo die Menschen stehen.“
+„Dann warten wir, bis sie antwortet“, sagte Sela und setzte sich neben sie auf die Stufe.
 
 **[Weiter → 111]**
 
 ## 108
 
-Denis schrieb, bis die Hand krampfte. Zeiten, Befehle, fehlende Minuten, falsche Liste, zweite Liste drei Tage alt, Kette neu, Rohr geschnitten, Ibarras Schnelligkeit, Bragas Langsamkeit, Selas Hilfe, Selas Löschungen, Linas Nachricht, Tomas' Termin, Maras Marke, Namen in Behältern, Paulo an der Brücke, Manuel Ribeiro, der die Fähren vertäut hatte, seit er vierzehn war.
+Denis schrieb, bis die Hand krampfte. Zeiten, Befehle, fehlende Minuten, falsche Liste, zweite Liste drei Tage alt, Kette neu, Rohr geschnitten, Ibarras Schnelligkeit, Bragas Langsamkeit, Selas Hilfe, Selas Löschungen, Linas Nachricht, Tomas' Termin, die Dienstmarke ihres Vaters in Maras Tasche, Namen in Behältern, Paulo an der Brücke, Manuel Ribeiro, der die Fähren vertäut hatte, seit er vierzehn war.
 
 „Wenn mir etwas passiert“, sagte er, ohne aufzusehen, „gib Aisha das Buch, Sela. Nicht die Kopie. Das Buch. Sie weiß, welche Namen man laut liest.“
 
@@ -868,9 +866,9 @@ Denis schrieb, bis die Hand krampfte. Zeiten, Befehle, fehlende Minuten, falsche
 
 Er lächelte müde. „Das ist ein Befehl, den Sie nicht geben können, Sela Armitage. Aber danke für den Versuch.“
 
-Er schrieb eine neue Seite: *Akt 2. Enge Tür. Alle durch, die durch mussten. Preis offen.* Darunter: *Mara hält und legt ab. Lina wartet wie ein Mensch. Tomas behandelt. Sela warnt. Ibarra schnell. Braga langsam. Zeugen fahren mit.*
+Er schrieb eine neue Seite: *Klinik, Nacht. Enge Tür. Alle durch, die durch mussten. Preis offen.* Darunter: *Mara hält und legt ab. Lina wartet wie ein Mensch. Tomas behandelt. Sela warnt. Ibarra schnell. Braga langsam. Zeugen fahren mit.*
 
-Dann klappte er das Buch zu und steckte es in die Brusttasche, über dem Herzen, wie Maras Marke unter Metall.
+Dann klappte er das Buch zu und steckte es in die Brusttasche, über dem Herzen, wie die Dienstmarke ihres Vaters in Maras Tasche unter der Rüstung.
 
 **[Weiter → 111]**
 
@@ -878,13 +876,13 @@ Dann klappte er das Buch zu und steckte es in die Brusttasche, über dem Herzen,
 
 Sela warnte Mara, wie sie immer warnte: ehrlich, ohne Trost, mit Namen darunter. „Was kommt, Mara, wird kein Halten sein. Es wird ein Befehl sein, einen Cube zu sichern und eine Person nachrangig zu nennen. Ich sage es Ihnen vorher, weil Vorwarnung mein faires Angebot ist. Nicht Rettung. Vorwarnung.“
 
-Mara schwieg lange, Servos leise, die Marke unter Metall unerreichbar. „Woher wissen Sie das?“
+Mara schwieg lange, Servos leise, die Dienstmarke ihres Vaters in der Tasche unter der Rüstung unerreichbar. „Woher wissen Sie das?“
 
 „ALEPH weiß Dinge. Ich entscheide, welche davon ich weitergebe. Heute gebe ich Ihnen dieses: Wenn der Befehl kommt, werden Sie entscheiden müssen, ob Sie eine Unterschrift sind oder ein Mensch. Und Denis wird es sehen. Und Lina wird es tragen. Und ich werde recht haben, was ich hasse, wenn es um Menschen geht, die ich mag.“
 
 „Sie mögen mich, Sela Armitage?“
 
-„Ich respektiere Sie. Das ist bei der SSS gefährlicher.“ Sela sah zur Straße, wo der Transport wartete. „Kein Tod ohne Namen, Mara. Auch nicht, wenn ein Befehl ihn anders nennt.“
+„Ich respektiere Sie. Das ist bei der SSS gefährlicher.“ Sela sah zur Straße, wo der Transport wartete. „Ich schreibe jeden Namen auf, Mara. Auch wenn ein Befehl ihn anders nennt.“
 
 **[Weiter → 111]**
 
@@ -894,7 +892,7 @@ Das Team sammelte sich in der Nacht, während der Transport wartete: Kian putzte
 
 „Bilanz“, sagte Sela. „Was hat die Nacht gekostet?“
 
-„Politisch: eine Klinik, die als geräumt galt und gerettet wurde, ein Transport, der als sicher gilt und es nicht ist“, sagte Milo. „Menschlich: vierzehn Kinder, neun Verwundete, Dona Marta, Bento, Jorge Almeida, der Kinder trug und starb.“
+Milo klappte seinen Bericht zu. „Die Hauptstädte werden fragen, warum wir noch hier sind. Ich habe keine Antwort, die in einen Satz passt.“
 
 „Medizinisch: Alle Kinder leben, die Verwundeten leben, DAK-7s Arm ist fast wie neu“, sagte Prisha.
 
@@ -902,7 +900,7 @@ Das Team sammelte sich in der Nacht, während der Transport wartete: Kian putzte
 
 „Kette neu, Rohr geschnitten, Liste falsch, Transport drei Tage alt. Die Handschrift bleibt, Sela. Die Währung wechselt: erst Boote, dann Listen, dann Cubes.“
 
-DAK-7 sagte: „Einheit DAK-7 registriert: Team vollständig. Namen vermerkt. Dank vermerkt. Bitte vermerkt.“
+DAK-7 hörte auf den Funk und hob den Kopf, als draußen ein Motor ansprang. „Transport bereit“, sagte sie. „Ich zähle die Behälter, wenn sie rollen.“
 
 Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „Dann schreiben wir es auf. Alle. Mit Namen. Und morgen fahren wir als Zeugen in die nächste Stellung.“
 
@@ -910,9 +908,9 @@ Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „
 
 ## 111
 
-Am Ende von Akt 2 war die Klinik leer, die Straße gefahren, die Namen vorgelesen und der Preis noch offen. Lina wartete auf Junes Antwort. Denis trug das Buch. Selin trug die Namen der Patienten. Tomas wartete auf eine Behandlung, die an Maras Sichtbarkeit hing. Ibarra wartete mit schnellen Unterschriften. Braga wartete langsam, was vielleicht Schutz war und vielleicht nur spätere Schuld.
+Vor dem Morgengrauen war die Klinik leer, die Straße gefahren, die Namen vorgelesen und der Preis noch offen. Lina wartete auf Junes Antwort. Denis trug das Buch. Selin trug die Namen der Patienten. Tomas wartete auf eine Behandlung, die an Maras Sichtbarkeit hing. Ibarra wartete mit schnellen Unterschriften. Braga wartete langsam, was vielleicht Schutz war und vielleicht nur spätere Schuld.
 
-Sela hatte gelernt, dass eine enge Tür kein Hindernis war, sondern eine Entscheidung: Wer ging hindurch, wer stand davor und vertraute, wer las die Namen laut, damit Papier nicht gewann. Mara hatte die Rüstung abgelegt, um Bento mit der Hand zu führen, und sie wieder angelegt, um die Gasse zu blockieren. Beides war richtig. Der Fehler wäre gewesen, nur eines davon zu können.
+Sela hatte gelernt, dass eine enge Tür kein Hindernis war, sondern eine Entscheidung: Wer ging hindurch, wer stand davor und vertraute, wer las die Namen laut, damit Papier nicht gewann. Mara hatte die Rüstung abgelegt, um Caio mit der Hand zu führen, und sie wieder angelegt, um die Gasse zu blockieren. Beides war richtig. Der Fehler wäre gewesen, nur eines davon zu können.
 
 Der nächste Befehl kam noch in der Nacht: Evakuierungslinie, Verwundete, ein Cube, der gesichert werden sollte, und eine Person, die ein Befehl nachrangig nennen würde. Denis las die Namen. Lina wartete wie ein Mensch. Sela schickte keine Nachricht, was bei Sela eine Nachricht war.
 
@@ -922,11 +920,11 @@ Der nächste Befehl kam noch in der Nacht: Evakuierungslinie, Verwundete, ein Cu
 
 Der Morgen kam über Porto Azul wie eine Postkarte, die jemand mit nassen Fingern angefasst hatte. Die Klinik stand noch. Die enge Tür stand offen. Das Wasser zog sich zurück und hinterließ Linien an den Wänden, an denen man ablesen konnte, wie hoch die Nacht gewesen war.
 
-Mara stand vor der Rüstung, die im Morgenlicht schön war, wie ein Sarg, der gut sitzt, wie Lina gesagt hatte. Sie berührte die Brustplatte, dann ihre Dienstmarke, klein und hell über dem Herzen. „Heute kommt der nächste Befehl“, sagte sie. „Evakuierungslinie. Verwundete. Ein Cube.“
+Mara stand vor der Rüstung, die im Morgenlicht schön war, wie ein Sarg, der gut sitzt, wie Lina gesagt hatte. Sie berührte die Brustplatte, dann die Tasche, in der die Dienstmarke ihres Vaters lag. „Heute kommt der nächste Befehl“, sagte sie. „Evakuierungslinie. Verwundete. Ein Cube.“
 
 „Dann fahren wir als Zeugen“, sagte Sela. „SSS als Beobachter der Linie, Sie als Mensch, Denis mit dem Buch, Lina mit den Augen. Und wenn ein Befehl eine Person nachrangig nennt, Mara, dann sagen wir ihren Namen laut, bevor jemand ihn löscht.“
 
-Kian putzte seine Stiefel. Prisha schloss DAK-7s Arm und sagte: „Fast wie neu. Fast ist ehrlich.“ Lina sah ein letztes Mal auf das Comlog — keine Antwort, noch nicht — und steckte es weg wie eine Frau, die warten konnte. Und Sela Armitage ging mit Mara Voss durch den Morgen von Porto Azul, an der engen Tür vorbei, die für Menschen gebaut war, auf eine Linie zu, auf der ein Cube und eine Person warten würden.
+Kian putzte seine Stiefel. Prisha schloss DAK-7s Arm und sagte: „Fast wie neu.“ Sie ließ die Delle sichtbar. Auf Linas Comlog blinkte Junes Antwort, kurz wie ein Atemzug: *Ja. Mit schlechtem Kuchen. Komm lebend zurück, dann streiten wir über die Musik.* Lina las sie zweimal, lachte einmal laut und steckte das Comlog weg. Und Sela Armitage ging mit Mara Voss durch den Morgen von Porto Azul, an der engen Tür vorbei, die für Menschen gebaut war, auf eine Linie zu, auf der ein Cube und eine Person warten würden.
 
 Hinter ihnen lag die Klinik mit ihren vierzehn Kindern. Vor ihnen lag die Entscheidung.
 

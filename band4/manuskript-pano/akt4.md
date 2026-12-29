@@ -16,9 +16,7 @@ Mara sah auf ihren Namen unter dem leeren Feld. „Und ich?“
 
 „Sie sind ORC Troop Lieutenant. Was Sie wollten.“
 
-Nein. Sie hatte Tomas' Behandlung gewollt und dafür die Rüstung genommen. Das war der Unterschied, und er fraß sie von innen. Sie hatte Lina erlöst, wie sie es verlangt hatte, und ihren Cube für June und Familie gerettet, gespeichert ohne Lizenz. Jetzt sollte sie unterschreiben, dass Lina akzeptabler Verlust und nachrangig gewesen war.
-
-Die anderen warteten draußen, irgendwo zwischen den Reihen, und Mara kannte sie kaum besser als die Namen auf einer Dienstliste. Sie ließ sie dort, wo sie in keinem Bericht auftauchen mussten, und entschied, welche Frage zuerst gestellt wurde.
+Nein. Sie hatte Tomas' Behandlung gewollt und dafür die Rüstung genommen. Das war der Unterschied, und er fraß sie von innen. Sie hatte Lina erlöst, wie sie es verlangt hatte. Linas Kapsel war bei June, gespeichert ohne Lizenz; wenn du den Punkt „Cube für Linas Familie“ notiert hast, hatte Mara sie selbst dorthin gerettet, wenn nicht, war sie über Denis, Selin und June zu ihr gekommen. Jetzt sollte sie unterschreiben, dass Lina akzeptabler Verlust und nachrangig gewesen war.
 
 **[1]** Mara fragt Ibarra direkt, ob das ein Test war. [Information: Test; Ruf −1] → 170
 **[2]** Mara fragt Braga, warum Braga nicht unterschreibt. [Information: Warnung; Beziehung: Braga] → 171
@@ -72,7 +70,7 @@ Denis stand im Flur, das Buch in der Brusttasche, Aisha und die Kinder in seinem
 
 „Sie schützen ihn, indem Sie unterschreiben“, sagte Ibarra. „Tomas bleibt im Plan. Denis bleibt sauber. Sie bleiben ORC.“
 
-Mara sah Denis an. Er schüttelte den Kopf, kaum merklich. Nicht: Tu es nicht. Sondern: Entscheide nicht für mich.
+Im Flur hob Denis nur die Augenbrauen. Mara verstand: Er würde ihre Entscheidung nicht für sie treffen.
 
 „Das ist der Preis“, sagte Mara leise. „Offen auf dem Tisch, mit Namen als Posten.“
 
@@ -88,7 +86,7 @@ Ibarra sah auf sein Tablet. „Verwahrerin, falls die Übergabe bestätigt wird.
 
 Braga sagte langsam: „June Park steht nicht im Bericht, Voss. Nur *Person zweitrangig*. Darum unterschreiben Sie nicht, oder?“
 
-Mara dachte an Linas Hand, an Junes Stimme im Comlog, an die Nachricht, die vollständig gewesen war oder nicht, an den Cube für Familie statt Kompanie.
+Mara dachte an Linas Hand, an Junes Stimme im Comlog, an Junes Ja aus der Kliniknacht, an die Kapsel in Junes Händen und — wenn du sie notiert hast — an Linas vollständige Nachricht.
 
 „Darum“, sagte sie. „Und wegen Tomas. Und Denis. Und weil Lina vorrangig war.“
 
@@ -130,13 +128,15 @@ Braga schüttelte den Kopf. „Sie hat so lange, wie sie braucht, um nicht zu l�
 
 Mara dachte an Linas Hand. An June, die eine Kapsel hielt. An Tomas, der nicht gefragt hatte, welchen Preis seine Behandlung haben würde, weil er ihr vertraute. An Denis, der Zeuge bleiben wollte, auch wenn es teuer wurde. An Sela, die recht gehabt und ein faires Angebot versprochen hatte, fair und schriftlich, ohne Kleingedrucktes.
 
+Die Frage war nicht mehr, ob sie kündigte. Die Frage war: Wie kündigt sie?
+
 *Kein Würfel entscheidet hier. Kein W20, kein Vorteil, keine Alarmstufe verändert diese Entscheidung. Der Würfel verändert nur die Missionslage — nie eine moralische Entscheidung und nie den Weg durch den Text.*
 
-**[1]** Mara unterschreibt, um Tomas und Denis zu schützen — und widerruft dann. [Schuld: Mara; Beziehung: Denis] → 176
-**[2]** Mara kündigt offen und ohne großen Satz. [Zählmarke: offene Kündigung] → 177
-**[3]** Mara kauft Zeit und ruft zuerst Tomas an, ehrlich und ohne Lüge. [Beziehung: Tomas +1; Zeit: knapp] → 178
-**[4]** Mara lässt Braga langsam lesen und die Kündigung kennzeichnen, ohne versteckte Sätze. [Beziehung: Braga; Information: Kündigung] → 179
-**[5]** Mara hört Selas Vorwarnung: Preis, Angebot, Zeugin statt Rekrutin. [Beziehung: Sela; Information: Warnung] → 180
+**[1]** Wie kündigt sie? Sie unterschreibt zuerst, um Tomas und Denis zu schützen — und widerruft dann und kündigt. [Schuld: Mara; Beziehung: Denis] → 176
+**[2]** Wie kündigt sie? Offen, sofort und ohne großen Satz. [Zählmarke: offene Kündigung] → 177
+**[3]** Wie kündigt sie? Sie kauft eine Stunde, ruft Tomas an und kündigt danach. [Beziehung: Tomas +1; Zeit: knapp] → 178
+**[4]** Wie kündigt sie? Sie lässt Braga die Kündigung langsam lesen und kennzeichnen, ohne versteckte Sätze. [Beziehung: Braga; Information: Kündigung] → 179
+**[5]** Wie kündigt sie? Sie hört Selas Vorwarnung und kündigt danach als Zeugin statt Rekrutin. [Beziehung: Sela; Information: Warnung] → 180
 
 ## 176
 
@@ -186,11 +186,11 @@ Ab jetzt. Die Worte fielen wie eine Tür ins Schloss.
 
 „Ich brauche eine Stunde“, sagte Mara. „Ich rufe Tomas an.“
 
-Ibarra nickte zu schnell. Zeit war seine Waffe, nicht ihre. Braga warnte leise: „Wenn Sie gehen, wird der Bericht ohne Sie fertig. Mit Denis als Zeugen, der nicht gemeldet hat.“
+Ibarra sah zur Uhr. Braga blieb an der Tür stehen. „Eine Stunde, Voss. Dann schreibt er ohne Sie weiter.“
 
 Tomas meldete sich nach dem zweiten Klingeln. „Mara? Ist die Behandlung durch? Selin sagt, ich soll nichts essen, falls es heute losgeht.“
 
-Mara schloss die Augen. Sie hatte die ORC-Rüstung genommen, weil man ihr diese Behandlung zugesagt hatte. Ihr eigener Fehler, aus Liebe gebaut. Jetzt sollte Liebe auch noch die Lüge bezahlen.
+Mara hörte Tomas atmen und sah die Rüstung an der Wand. Für seine Behandlung hatte sie sie genommen. Für eine Lüge würde sie sie nicht behalten.
 
 „Iss etwas“, sagte sie. „Bitte. Ich erkläre es dir, wenn ich bei dir bin. Ich entscheide wie ein Mensch, Tomas, nicht wie eine Akte mit deinem Namen darin.“
 
@@ -224,7 +224,7 @@ Mara nahm den Stift nicht für Ibarras Bericht. Sie nahm ihn für ihre Kündigun
 
 ## 180
 
-Sela stand im Schatten des Raums ohne Fenster, als hätte sie dort schon immer gestanden und nur darauf gewartet, dass Mara die richtige Frage stellte. „Der Preis liegt offen, Mara. Tomas, Denis, Rüstung. Ibarra schnell, Braga langsam, und du dazwischen, sichtbar, mit einer Marke unter Metall und einem Namen, der nicht unter einer Lüge stehen will.“
+Sela stand im Schatten des Raums ohne Fenster, als hätte sie dort schon immer gestanden und nur darauf gewartet, dass Mara die richtige Frage stellte. „Der Preis liegt offen, Mara. Tomas, Denis, Rüstung. Ibarra hat schon unterschrieben, Braga liest noch, und du dazwischen, sichtbar, mit der Marke ihres Vaters in der Tasche unter Metall und einem Namen, der nicht unter einer Lüge stehen will.“
 
 „Und dein faires Angebot, Sela?“
 
@@ -244,7 +244,7 @@ Braga kennzeichnete es langsam. Ibarra starrte. Sela schrieb es in ihr Protokoll
 
 Die Kündigung war wirksam, und der Preis kam sofort. Nicht in Wochen, nicht nach einem Verfahren, nicht als Drohung in einem Brief. Sofort.
 
-Mara gab die Dienstmarke ab. Die ORC-Rüstung wurde verriegelt, während sie noch darin stand; die Servos wurden schwer, die Anzeige erlosch, ein Techniker half ihr heraus, als wäre sie plötzlich ein Gast im eigenen Körper. Waffe, Helm, Zugangscodes, Quartierschlüssel: alles auf den Tisch, alles gezählt, alles quittiert.
+Mara gab ihren Dienstausweis ab. Die Marke ihres Vaters blieb in ihrer Tasche; sie hatte nie PanO gehört. Die ORC-Rüstung wurde verriegelt, während sie noch darin stand; die Servos wurden schwer, die Anzeige erlosch, ein Techniker half ihr heraus, als wäre sie plötzlich ein Gast im eigenen Körper. Waffe, Helm, Zugangscodes, Quartierschlüssel: alles auf den Tisch, alles gezählt, alles quittiert.
 
 Ihr Handgelenk vibrierte. Selin: *Tomas' Behandlung wurde aus dem Plan genommen. Begründung: fehlende dienstliche Grundlage. Es tut mir leid.*
 
@@ -256,7 +256,7 @@ Ibarra sah zu, wie Mara in Zivilkleidung dastand, zu dünn für den kalten Raum.
 
 Draußen wartete June Park. Jemand hatte ihr gesagt, dass es eine Nachricht gab. Niemand hatte ihr gesagt, welche. Und über Porto Azul begannen Sirenen, weil der Preis nie allein kam, sondern mit Alarm.
 
-**[1]** Mara gibt die Dienstmarke ab und hält Linas Halstuch fest. [Schuld: offen; Beziehung: June] → 182
+**[1]** Mara gibt den Dienstausweis ab und hält Linas Halstuch fest; die Marke ihres Vaters bleibt in der Tasche. [Schuld: offen; Beziehung: June] → 182
 **[2]** Mara steigt aus der verriegelten Rüstung und lernt, kleiner zu sein. [Verletzung: Stolz; Ruf −1] → 183
 **[3]** Mara geht zu June draußen und erzählt die Wahrheit, ohne Aktenversion. [Beziehung: June +1] → 184
 **[4]** Mara liest Selins Nachricht über Tomas und entscheidet, nicht zu lügen. [Beziehung: Tomas; Schuld: Mara] → 185
@@ -264,15 +264,15 @@ Draußen wartete June Park. Jemand hatte ihr gesagt, dass es eine Nachricht gab.
 
 ## 182
 
-Mara gab die Dienstmarke ab, klein und hell, warm von ihrer Haut, und Braga nahm sie entgegen, langsam, wie alles, was Braga tat, und trug die Kündigung ein. „Damit sind Sie Zivilistin“, sagte Braga. „Keine Befehlsgewalt. Kein Schutz der Einheit.“
+Mara gab ihren Dienstausweis ab, und Braga nahm ihn entgegen, langsam, wie alles, was Braga tat, und trug die Kündigung ein. Die Marke ihres Vaters blieb in ihrer Tasche. „Damit sind Sie Zivilistin“, sagte Braga. „Keine Befehlsgewalt. Kein Schutz der Einheit.“
 
 Mara nickte. „Verstanden.“
 
-In ihrer Tasche lag Linas Halstuch, und wenn sie den Cube für June gerettet hatte, trug sie ihn bei sich wie ein zweites Herz. Wenn nicht, trug sie nur die Wahrheit, und die war schwerer.
+In ihrer Tasche lag Linas Halstuch. Die Kapsel war bei June; Mara trug nur die Wahrheit über ihren eigenen Anteil daran, und die war schwer genug.
 
-Früher hatte die Marke bedeutet: Ich gehöre dazu. Jetzt fragte sie: Wozu? Soldatin oder Zeugin? Sicherung für Fracht oder Mensch, der Namen liest?
+Braga legte den Dienstausweis in eine Schale. In Maras Tasche blieb die Marke ihres Vaters, unberührt.
 
-Sie hielt das Halstuch fest, statt die Marke, und ging hinaus, wo June wartete und Sirenen begannen.
+Sie hielt das Halstuch fest und ging hinaus, wo June wartete und Sirenen begannen.
 
 **[Weiter → 187]**
 
@@ -296,7 +296,7 @@ Ibarra sah zu. „Sie hätten es leicht haben können.“
 
 Draußen vor dem Gebäude wartete June Park. Jemand hatte ihr gesagt, dass es eine Nachricht gab. Niemand hatte ihr gesagt, welche.
 
-Mara blieb stehen. Die Dienstmarke war weg, aber Linas Halstuch lag noch in ihrer Tasche. Wenn sie den Cube für June gerettet hatte, trug sie ihn bei sich wie ein zweites Herz. Wenn nicht, trug sie nur die Wahrheit, und die war schwerer.
+Mara blieb stehen. Der Dienstausweis war weg. Linas Halstuch lag in ihrer Tasche, daneben die Marke ihres Vaters. Die Kapsel war bei June. Mara trug nur die Wahrheit über ihren eigenen Anteil daran, und die war schwer genug.
 
 „Sag es“, sagte June. Sie war kleiner als Lina gewesen war und stand gerader. „Nicht die Version für Akten. Die für mich.“
 
@@ -306,7 +306,7 @@ June hörte zu, ohne zu unterbrechen. Am Ende fragte sie: „Hat sie an mich ged
 
 „Bis zuletzt“, sagte Mara. „Sie wollte dich heiraten. Richtig. Mit schlechtem Kuchen.“
 
-June lachte und weinte gleichzeitig, ein Geräusch, das kein Bericht aufnehmen konnte.
+June nahm Linas Halstuch aus Maras Tasche, faltete es zweimal und legte es sich um den Hals. Der Knoten saß schief. Sie ließ ihn so.
 
 **[Weiter → 187]**
 
@@ -334,7 +334,7 @@ Denis' Dienstausweis blinkte rot, als er durch die Tür wollte. Vermerk. Untersu
 
 „Zeuge“, sagte Denis. „Auch wenn es teuer wird. Aisha weiß, welche Namen man laut liest. Ich bleibe Zeuge, kein Anhang.“
 
-Er steckte das Buch in die Brusttasche, über dem Herzen, wie Maras Marke unter Metall gelegen hatte, und ging hinaus, wo Alarm war und ein Team auf Befehle wartete, die nicht mehr von Mara kommen durften.
+Er steckte das Buch in die Brusttasche, über dem Herzen, wie die Marke von Maras Vater in ihrer Tasche unter Metall gelegen hatte, und ging hinaus, wo Alarm war und ein Team auf Befehle wartete, die nicht mehr von Mara kommen durften.
 
 **[Weiter → 187]**
 
@@ -366,7 +366,7 @@ Er nickte, bleich und wütend und bereit. „Dann bleib aus meiner Befehlskette,
 
 „Denis“, sagte Mara nur. „Dein Team.“
 
-Er nickte, bleich und wütend und bereit. „Dann bleib aus meiner Befehlskette, Mara. Und bleib am Leben.“
+Denis zog den roten Ausweis aus der Tasche und steckte ihn wieder weg. „Aus meiner Kette, Mara. Und am Leben bleiben.“
 
 Denis Adeyemi war Hacker, kein Frontoffizier. Aber er kannte jede Kamera, jede Tür und jeden Menschen an der Linie mit Namen. Er stellte die Zivilisten hinter die Klinikmauer, ließ Prisha DAK-7 an der engen Tür positionieren und schickte Kian auf die Dächer. Seine Stimme zitterte nur beim ersten Befehl. Beim zweiten nicht mehr.
 
@@ -434,7 +434,7 @@ Er gab den nächsten Befehl. Sein Team folgte ihm, nicht ihr.
 
 ## 192
 
-Mara blieb bei June, die Linas Halstuch und, wenn der Cube gerettet worden war, die Kapsel hielt wie ein zweites Herz. Sirenen, Rauch, Denis' Stimme, die Befehle gab, die früher Maras gewesen waren.
+Mara blieb bei June, die Linas Halstuch um den Hals und die Kapsel in beiden Händen hielt. Sirenen, Rauch, Denis' Stimme, die Befehle gab, die früher Maras gewesen waren.
 
 „Du darfst nicht befehlen“, sagte June leise, nicht anklagend, nur feststellend. „Das ist der Preis, oder? Du hast gekündigt und jetzt musst du zusehen, wie Denis führt und Selin trägt und Sela kämpft.“
 
@@ -450,11 +450,11 @@ Mara stand neben ihr im Rauch und lernte, was eine Stimme ohne Rang wert war.
 
 Das Zollhaus brannte an einer Ecke. Die enge Tür, durch die Mara in Rüstung kaum gepasst hatte, wurde jetzt zum Flaschenhals für Zivilisten, Verwundete und Panik. Selin zog eine Frau mit Kind aus dem Rauch. Prisha Nair von der SSS stabilisierte einen Mann, dessen Bein falsch abstand. Kian Osei bewegte sich über die Dächer, DAK-7 deckte die Straße, und Sela Armitage gab kurze, kalte Anweisungen an ihr eigenes Team, nicht an Denis' Leute. Verbündete. Keine Retter mit Heiligenschein.
 
-Mara stand in Zivilkleidung im Rauch und hatte keine Waffe, keine Rüstung, keinen Rang. Nur Hände, eine Stimme und das Wissen, wo die Tür klemmte.
+Am Zollhaus roch Maras Jacke schon nach Rauch. Sie stellte sich so, dass die Trage an ihr vorbeikam, und zeigte auf die rechte Türseite.
 
 Ein junger Soldat rief: „Lieutenant, wohin?“
 
-„Ich bin keine Lieutenant mehr“, sagte Mara. Es tat weh. Es stimmte. „Frag Denis.“
+Der junge Soldat sah an ihr vorbei zu Denis. Mara trat einen Schritt zurück und ließ ihn gehen.
 
 Denis hörte es und gab den Befehl, den sie gegeben hätte, nur mit seiner eigenen Stimme. Das Team bewegte sich. Die Linie hielt oder wich bis zur Klinikwand zurück, Schritt für Schritt, und Denis gab harte, richtige Entscheidungen, die er sich nie verzeihen und nie bereuen würde.
 
@@ -468,13 +468,13 @@ Denis hörte es und gab den Befehl, den sie gegeben hätte, nur mit seiner eigen
 
 ## 194
 
-„Die Tür klemmt links!“, rief Mara. Kein Befehl. Eine Tatsache, laut genug für alle. „Wer trägt, nimmt die rechte Seite!“
+Mara schlug mit der flachen Hand gegen den rechten Türrahmen. „Hier durch! Links klemmt sie!“
 
 Denis nahm die Warnung auf und machte daraus einen Befehl, seiner, nicht ihrer. Die Trage kam durch, dann die Frau mit dem Kind, dann ein alter Mann, der sich an Maras Ärmel festhielt.
 
 Ein Schuss schlug in den Türrahmen. Mara duckte sich ohne Rüstung und spürte, wie dünn Haut war.
 
-Sela sah sie über die Straße hinweg an. Kein Lob. Nur ein Nicken: Zivilistin, ja. Nutzlos, nein.
+Sela hob zwei Finger, zeigte auf ein Fenster über der Straße und senkte die Hand wieder. Mara duckte sich mit dem alten Mann.
 
 Mara half dem alten Mann weiter, Schritt für Schritt, während hinter ihr Denis' Team die Linie hielt und Namen aufschrieb, keine Toten ohne Namen.
 
@@ -482,7 +482,7 @@ Mara half dem alten Mann weiter, Schritt für Schritt, während hinter ihr Denis
 
 ## 195
 
-Mara kniete neben Selin in den Rauch und presste beide Hände auf eine Wunde, die nicht ihre war. Sie trugen den Mann zu zweit durch die enge Tür, Mara an den Schultern, Selin an den Beinen. Kein Servo half. Ihre Arme brannten, ihr Rücken schrie, und trotzdem war es ehrlicher als jede Rüstung.
+Der Mann war schwerer, als er aussah. Mara nahm die Schultern, Selin die Beine; an der Tür mussten sie ihn seitlich drehen, und er schrie einmal kurz auf.
 
 *Notiere einen Punkt: gerettete Zivilisten.*
 
@@ -504,7 +504,7 @@ Mara senkte die Waffe, legte sie auf den Boden und trat zurück, als wäre sie h
 
 „Ja“, sagte Denis. „Und ich muss jetzt ohne dich weiterführen. Auch damit.“
 
-Er gab den nächsten Befehl. Sein Team folgte ihm, nicht ihr. Das war der Moment, in dem Mara wirklich Zivilistin wurde: nicht beim Abgeben der Marke, sondern beim Weglegen der Waffe.
+Er gab den nächsten Befehl. Sein Team folgte ihm, nicht ihr. Das war der Moment, in dem Mara wirklich Zivilistin wurde: nicht beim Abgeben des Dienstausweises, sondern beim Weglegen der Waffe.
 
 **[Weiter → 199]**
 
@@ -586,7 +586,7 @@ Mara trug Wasser und hielt Türen und lernte, kleiner zu sein, ohne nutzlos zu w
 
 „Es ist Druck. Manchmal ist das dieselbe Tür, nur von der anderen Seite. Und mein faires Angebot steht noch, Mara. Nicht heute. Nicht als Köder. Fair und schriftlich, ohne Kleingedrucktes, wenn der Endkampf kommt und Denis ohne Lieutenant führt und meine Section danebensteht.“
 
-Mara sah auf ihre leeren Hände. Keine Marke. Keine Waffe. Nur Linas Blut, längst abgewaschen und trotzdem da.
+Mara sah auf ihre leeren Hände. Kein Dienstausweis. Keine Waffe. Nur Linas Blut, längst abgewaschen und trotzdem da.
 
 „Ist dein Angebot fair, Sela?“
 
@@ -626,9 +626,9 @@ Sie weinte dann, endlich, ohne Helm, der es versteckte. Tomas hielt sie fest und
 
 ## 204
 
-June hielt das Halstuch, als wäre es ein Brief, den man nicht öffnen durfte. „Wenn der Cube bei mir ist, ist er nur gespeichert. Wenn er bei PanO ist, ist er ein Vorgang. Wenn er bei Lina geblieben ist, ist er verloren. Sag mir, was ich hoffen darf.“
+June hielt das Halstuch, als wäre es ein Brief, den man nicht öffnen durfte. „Er ist bei mir und nur gespeichert. Sag mir, was ich hoffen darf.“
 
-Mara antwortete ehrlich, so gut sie konnte, ohne Hoffnung zu verkaufen. Ohne Lizenz gab es keine Rückkehr, nur Verwahrung und Verfahren. Mit PanO gab es Akten und vielleicht irgendwann eine Herausgabe. Mit Verlust gab es nur die Nachricht, die Erinnerung, den Namen.
+Mara antwortete ehrlich, so gut sie konnte, ohne Hoffnung zu verkaufen. Ohne Lizenz gab es keine Rückkehr, nur Verwahrung und Verfahren. Wenn du Linas vollständige Nachricht notiert hast, hatte June auch ihre Stimme; wenn nicht, blieben Junes Ja, die Erinnerung und der Name.
 
 „Sie wollte mich heiraten“, sagte June. „Jetzt muss ich mit einer Behörde um ihre Möglichkeit streiten.“
 
@@ -646,9 +646,9 @@ Das war keine Vergebung. Es war ein Anfang, der weh tat.
 
 ## 205
 
-Tomas saß auf der Bettkante, June hielt Linas Halstuch, Braga brachte zwei Becher Tee, von denen einer schon kalt war, Selin suchte andere Wege, Denis schrieb Namen, Sela wartete am Hafen. Der Preis war jetzt kein Satz mehr. Er war ein leerer Platz in einem Behandlungsplan, ein roter Ausweis, eine fehlende Marke, eine Rüstung, die verriegelt in einer Halle stand wie ein leerer Mensch.
+Tomas saß auf der Bettkante, June hielt Linas Halstuch, Braga brachte zwei Becher Tee, von denen einer schon kalt war, Selin suchte andere Wege, Denis schrieb Namen, Sela wartete am Hafen. Der Preis war jetzt kein Satz mehr. Er war ein leerer Platz in einem Behandlungsplan, ein roter Ausweis, ein abgegebener Dienstausweis, eine Rüstung, die verriegelt in einer Halle stand wie ein leerer Mensch.
 
-Mara stand in Zivilkleidung, zu dünn für kalte Räume, und wusste drei Dinge, die sie am Morgen noch nicht gewusst hatte. Erstens: Kündigung war kein großer Satz, sondern zwei Worte und ein Name, der nicht unter einer Lüge stehen würde. Zweitens: Denis konnte führen, ohne sie als Schatten, und das Team folgte ihm, nicht ihr. Drittens: Eine Zivilistin durfte warnen, tragen, Namen sagen und jemanden herausreden, wo Feuer versagte — aber nicht befehlen und so tun, als wäre Kündigung nur ein Kostüm.
+Mara stand in Zivilkleidung, zu dünn für kalte Räume, und trug den Morgen in drei Sätzen mit sich, die sie nicht mehr loswurde: Kündigung war kein großer Satz, sondern zwei Worte und ein Name, der nicht unter einer Lüge stehen würde. Denis konnte führen, ohne sie als Schatten, und das Team folgte ihm, nicht ihr. Eine Zivilistin durfte warnen, tragen, Namen sagen und jemanden herausreden, wo Feuer versagte — aber nicht befehlen und so tun, als wäre Kündigung nur ein Kostüm.
 
 Draußen wartete der Endkampf, oder die Evakuierung würde eskalieren, oder beides. ALEPH würde helfen und politische Folgen ernten. Sela würde ein faires Angebot machen. Mara würde Nein sagen können, weil es fair war.
 
@@ -674,7 +674,7 @@ Draußen zählte Denis seine Leute. June schlief mit Linas Halstuch. Mara hielt 
 
 ## 207
 
-June hielt das Halstuch und, wenn der Cube bei ihr war, die Kapsel, als wäre Wärme allein genug, eine Aufzeichnung am Leben zu halten. „Sie wollte mich heiraten“, sagte sie. „Jetzt muss ich mit einer Behörde um ihre Möglichkeit streiten, gespeichert ohne Lizenz, bis ich eine habe oder alt bin.“
+June hielt das Halstuch und die Kapsel, als wäre Wärme allein genug, eine Aufzeichnung am Leben zu halten. „Sie wollte mich heiraten“, sagte sie. „Jetzt muss ich mit einer Behörde um ihre Möglichkeit streiten, gespeichert ohne Lizenz, bis ich eine habe oder alt bin.“
 
 „Nicht allein“, sagte Mara.
 
@@ -720,7 +720,7 @@ Es war keine Behandlung. Es war ein Anfang von Verantwortung, ohne Leine, ohne U
 
 ## 210
 
-Sela wartete am Hafen, wo in Akt 1 alles begonnen hatte. Das Wasser schlug gegen die Kaimauer, und Porto Azul lag im Abendlicht, schön und beschädigt, wie fast alles, was Mara liebte.
+Sela wartete am Hafen, wo alles begonnen hatte. Das Wasser schlug gegen die Kaimauer, und Porto Azul lag im Abendlicht, schön und beschädigt, wie fast alles, was Mara liebte.
 
 „Mein Angebot steht noch“, sagte Sela. „Nicht heute. Nicht als Köder. Wenn der Endkampf kommt — und er kommt —, wird Denis ohne Lieutenant führen und meine Section wird danebenstehen. Politisch, militärisch, menschlich unerquicklich.“
 
@@ -728,7 +728,7 @@ Sela wartete am Hafen, wo in Akt 1 alles begonnen hatte. Das Wasser schlug gegen
 
 „Du bist Zivilistin. Du darfst gehen. Du darfst bleiben. Du darfst jemanden herausreden, wo Feuer versagt. Aber du darfst nicht mehr befehlen und so tun, als wäre Kündigung nur ein Kostüm.“
 
-Mara sah auf ihre leeren Hände. Keine Marke. Keine Waffe. Nur Linas Blut, längst abgewaschen und trotzdem da.
+Mara rieb die Hände an der Hose ab. Unter den Nägeln war nichts mehr zu sehen.
 
 „Ist dein Angebot fair, Sela?“
 
@@ -740,7 +740,7 @@ Mara sah auf ihre leeren Hände. Keine Marke. Keine Waffe. Nur Linas Blut, läng
 
 In der Nacht schlief Mara in einem Zimmer, das nicht mehr ihr Quartier war, auf einer Pritsche, die Selin ihr in der Klinik überlassen hatte. Draußen zählte Denis seine Leute. June schlief mit Linas Halstuch unter dem Kopf. Tomas atmete nebenan, ohne Behandlungstermin, aber nicht ohne Schwester.
 
-Mara dachte an die Dienstmarke, die sie abgegeben hatte. An den Cube, wo immer er jetzt war. An Lina, die kein Drama gewollt und trotzdem alles verändert hatte.
+Mara dachte an den Dienstausweis, den sie abgegeben hatte, und an die Marke ihres Vaters in ihrer Tasche. An die Kapsel bei June. An Lina, die kein Drama gewollt und trotzdem alles verändert hatte.
 
 Morgen würde Porto Azul wieder angegriffen werden, oder die Evakuierung würde eskalieren, oder beides. Denis würde ohne Lieutenant führen. ALEPH würde helfen und dafür politische Folgen ernten. Mara würde als Zivilistin dabeistehen und lernen müssen, was eine Stimme ohne Rang wert war.
 
@@ -752,7 +752,7 @@ Sie stand auf, wusch sich das Gesicht und zog Zivilkleidung an, die nach Rauch r
 **[2]** Mara hört Denis zählen und bleibt aus seiner Befehlskette. [Beziehung: Denis +1] → 213
 **[3]** Mara wacht bei June und Linas Halstuch, ohne Vergebung zu verlangen. [Beziehung: June] → 214
 **[4]** Mara wacht bei Tomas, ohne Behandlungstermin, aber als Schwester. [Beziehung: Tomas +1] → 215
-**[5]** Mara zieht Zivilkleidung an, die nach Rauch riecht, und bereitet Akt 5 vor. [Schuld: offen; Ruf: Zivilistin] → 216
+**[5]** Mara zieht Zivilkleidung an, die nach Rauch riecht, und bereitet den Morgen als Zivilistin vor. [Schuld: offen; Ruf: Zivilistin] → 216
 
 ## 212
 
@@ -784,13 +784,13 @@ Denis nickte und ging weiter. Es reichte.
 
 Er hatte ohne Lieutenant geführt, mit Kameras, Türen und Namen, und das Team war ihm gefolgt, nicht ihr. Das war ein Preis und ein Beweis zugleich.
 
-Mara trug Wasser und hielt Türen und lernte, kleiner zu sein, ohne nutzlos zu werden.
+Mara füllte Denis' Feldflasche, stellte sie neben seine Karten und ging wieder zur Tür.
 
 **[Weiter → 217]**
 
 ## 214
 
-June schlief mit Linas Halstuch unter dem Kopf, die Kapsel, wenn sie bei ihr war, in einer gepolsterten Tasche neben dem Bett. Mara wachte daneben und verlangte keine Vergebung, weil Vergebung kein Verfahren war und June keine Behörde.
+June schlief mit Linas Halstuch unter dem Kopf, die Kapsel in einer gepolsterten Tasche neben dem Bett. Mara wachte daneben und verlangte keine Vergebung, weil Vergebung kein Verfahren war und June keine Behörde.
 
 „Sie wollte mich heiraten“, murmelte June im Schlaf. „Richtig, mit schlechtem Kuchen.“
 
@@ -818,23 +818,23 @@ Mara nickte und blieb, ohne Rüstung zwischen ihnen, nur zwei Geschwister im Ger
 
 ## 216
 
-Mara stand auf, wusch sich das Gesicht und zog Zivilkleidung an, die nach Rauch roch. Jeans, Hafenjacke, keine Marke in der Tasche, Linas Halstuch daneben. Sie sah in den Spiegel und erkannte eine Frau, die kleiner war als eine ORC und ehrlicher als eine Lieutenantin, die unterschrieben hätte.
+Mara stand auf, wusch sich das Gesicht und zog Zivilkleidung an, die nach Rauch roch. Jeans, Hafenjacke, kein Dienstausweis mehr, Linas Halstuch und die Marke ihres Vaters in der Tasche. Sie sah in den Spiegel und erkannte eine Frau, die kleiner war als eine ORC und ehrlicher als eine Lieutenantin, die unterschrieben hätte.
 
-„Akt 5“, sagte sie leise. „Zivilistin.“
+„Morgen“, sagte sie leise. „Als Zivilistin.“
 
-Draußen zählte Denis seine Leute. June schlief mit Linas Halstuch. Tomas atmete nebenan. Sela wartete irgendwo mit einem fairen Angebot. Ibarra schrieb schnell, Braga las langsam.
+Draußen zählte Denis seine Leute. June schlief mit Linas Halstuch. Tomas atmete nebenan. Sela wartete irgendwo mit einem fairen Angebot. Auf dem Tisch lag Ibarras unterschriebener Bericht; Bragas Stift war noch geschlossen.
 
 Mara bereitete sich vor, wie Zivilisten sich vorbereiteten: Hände frei, Stimme klein, Namen im Kopf, keine Befehle, nur Warnungen, Tragen, Herausreden, wo Feuer versagte.
 
-Schön, aber mit Preis. Der Preis war jetzt ihr Leben ohne Rang, und sie trug ihn wissend.
+Der Preis war jetzt ihr Leben ohne Rang, und sie trug ihn wissend.
 
 **[Weiter → 217]**
 
 ## 217
 
-Am Morgen stand Mara Voss in Zivilkleidung vor der Klinik von Porto Azul, ohne Marke, ohne Rüstung, ohne Rang, und wusste drei Dinge, die sie am Morgen zuvor noch nicht gewusst hatte. Erstens: Kündigung war kein großer Satz, sondern zwei Worte und ein Name, der nicht unter einer Lüge stehen würde — und der Preis kam sofort, in Behandlung, Akte, Quartier und Befehlskette. Zweitens: Denis konnte führen, ohne sie als Schatten, und das Team folgte ihm, nicht ihr, wenn sie aus seiner Kette trat und warnte statt zu befehlen. Drittens: Eine Zivilistin durfte gehen, bleiben, tragen, Namen sagen und jemanden herausreden, wo Feuer versagte — aber nicht befehlen und so tun, als wäre Kündigung nur ein Kostüm.
+Am Morgen stand Mara Voss in Zivilkleidung vor der Klinik von Porto Azul, ohne Dienstausweis, ohne Rüstung, ohne Rang, und trug den Vortag in drei Sätzen mit sich: Kündigung war kein großer Satz, sondern zwei Worte und ein Name, der nicht unter einer Lüge stehen würde — und der Preis kam sofort, in Behandlung, Akte, Quartier und Befehlskette. Denis konnte führen, ohne sie als Schatten, und das Team folgte ihm, nicht ihr, wenn sie aus seiner Kette trat und warnte statt zu befehlen. Eine Zivilistin durfte gehen, bleiben, tragen, Namen sagen und jemanden herausreden, wo Feuer versagte — aber nicht befehlen und so tun, als wäre Kündigung nur ein Kostüm.
 
-Denis zählte seine Leute. June hielt Linas Halstuch und eine Kapsel. Tomas wartete ohne Termin, aber mit Schwester. Selin machte Triage. Sela wartete mit einem fairen Angebot. Ibarra schrieb schnell, Braga las langsam.
+Denis zählte seine Leute. June hielt Linas Halstuch und eine Kapsel. Tomas wartete ohne Termin, aber mit Schwester. Selin machte Triage. Sela wartete mit einem fairen Angebot. Ibarras Bericht lag unterschrieben bereit; Braga las noch.
 
 Der Endkampf kam, oder die Evakuierung eskalierte, oder beides. ALEPH würde helfen und politische Folgen ernten. Mara würde als Zivilistin dabeistehen und lernen, was eine Stimme ohne Rang wert war.
 
@@ -848,7 +848,7 @@ Der Endkampf kam, oder die Evakuierung eskalierte, oder beides. ALEPH würde hel
 
 ## 218
 
-„Dein Team, Denis“, sagte Mara am Morgen, in Zivilkleidung, ohne Marke, ohne Rang. „Ich bleibe aus deiner Befehlskette. Ich warne, trage, sage Namen. Du führst.“
+„Dein Team, Denis“, sagte Mara am Morgen, in Zivilkleidung, ohne Dienstausweis, ohne Rang. „Ich bleibe aus deiner Befehlskette. Ich warne, trage, sage Namen. Du führst.“
 
 Denis sah sie an, bleich und wütend und bereit, wie am Tag des Alarms. „Und du bleibst am Leben, Mara. Das ist jetzt mein Befehl an dich, als Freund, nicht als Untergebener.“
 
@@ -856,19 +856,19 @@ Denis sah sie an, bleich und wütend und bereit, wie am Tag des Alarms. „Und d
 
 Er zählte seine Leute, Namen statt Zahlen, und das Team folgte ihm, nicht ihr. Das war ein Preis und ein Beweis zugleich.
 
-Mara trug Wasser und hielt Türen und lernte, kleiner zu sein, ohne nutzlos zu werden.
+An der Klinikstufe band Mara einem Kind den Schuh, während Denis hinter ihr Befehle gab.
 
 **[Weiter → 223]**
 
 ## 219
 
-June hielt Linas Halstuch und die Kapsel, wenn sie bei ihr war, und sah Mara an wie eine Frau, die mit einer Behörde um eine Möglichkeit streiten musste, gespeichert ohne Lizenz. „Du hast alles verloren, was dir Macht gab“, sagte sie.
+June hielt Linas Halstuch und die Kapsel und sah Mara an wie eine Frau, die mit einer Behörde um eine Möglichkeit streiten musste, gespeichert ohne Lizenz. „Du hast alles verloren, was dir Macht gab“, sagte sie.
 
 „Dann streite ich ohne Macht“, sagte Mara. „Mit Namen, mit Denis' Buch, mit Selas Kopie, mit Bragas langsamer Unterschrift. Lina Park, verlobt mit June, brachte ein Kind zur Schwelle, liebte dich, bevor es vernünftig war.“
 
 June nickte und wiederholte den Namen, leise, wie eine Glocke. „Lina Park. Keine Fracht. Keine Person zweitrangig. Meine Frau, fast.“
 
-„Fast ist ehrlich“, sagte Mara. „Und ehrlich ist ein Anfang.“
+„Fast“, sagte Mara. „Mehr war euch nicht gegeben.“
 
 **[Weiter → 223]**
 
@@ -890,9 +890,9 @@ Draußen zählte Denis seine Leute. June hielt Linas Halstuch. Mara blieb Schwes
 
 ## 221
 
-Sela wartete am Hafen, wo in Akt 1 alles begonnen hatte, dunkler Mantel, keine Abzeichen, ein Angebot in der Tasche, fair und schriftlich, ohne Kleingedrucktes. „Du prüfst es als Zeugin, nicht als Rekrutin“, sagte sie. „Kein Eid, kein Rang, keine Leine an Tomas, kein Druckmittel Denis. Du kannst Nein sagen, weil es fair ist.“
+Sela wartete am Hafen, wo alles begonnen hatte, dunkler Mantel, keine Abzeichen, ein Angebot in der Tasche, fair und schriftlich, ohne Kleingedrucktes. „Du prüfst es als Zeugin, nicht als Rekrutin“, sagte sie. „Kein Eid, kein Rang, keine Leine an Tomas, kein Druckmittel Denis. Du kannst Nein sagen, weil es fair ist.“
 
-Mara las langsam, wie Braga es tun würde, Zeile für Zeile, auch das, was nicht da stand. „Und wenn ich Nein sage?“
+Mara las Zeile für Zeile, den Finger unter jeder Klausel, auch das, was nicht da stand. „Und wenn ich Nein sage?“
 
 „Dann gehst du als Zivilistin in den Endkampf und redest jemanden heraus, wo Feuer versagt. Und ich bleibe Zeugin, mit Namen.“
 
@@ -906,19 +906,19 @@ Mara steckte das Angebot ein, ohne zu unterschreiben. „Ich prüfe es. Langsam.
 
 ## 222
 
-Mara stand allein in Zivilkleidung vor der Klinik, Jeans, Hafenjacke, keine Marke in der Tasche, Linas Halstuch daneben, Hände frei, Stimme klein, Namen im Kopf. Keine Festung mehr, keine Mauer, kein Plakat. Nur eine Frau, die warnen, tragen, Namen sagen und jemanden herausreden konnte, wo Feuer versagte.
+Mara stand allein in Zivilkleidung vor der Klinik, Jeans, Hafenjacke, Linas Halstuch und die Marke ihres Vaters in der Tasche, Hände frei, Stimme klein, Namen im Kopf. Keine Festung mehr, keine Mauer, kein Plakat. Nur eine Frau, die warnen, tragen, Namen sagen und jemanden herausreden konnte, wo Feuer versagte.
 
 Sie dachte an den Vater, der ihr Schwimmen beigebracht hatte, an Tomas, der ohne Termin atmete, an Lina, die June heiraten wollte, an Denis, der führte, an Selin, die Triage machte, an Sela, die recht gehabt und ein faires Angebot versprochen hatte.
 
-„Akt 5“, sagte sie leise. „Zivilistin.“
+„Morgen“, sagte sie leise. „Als Zivilistin.“
 
-Schön, aber mit Preis. Der Preis war jetzt ihr Leben ohne Rang, und sie trug ihn wissend, Tür für Tür, Name für Name.
+Der Preis war jetzt ihr Leben ohne Rang, und sie trug ihn wissend, Tür für Tür, Name für Name.
 
 **[Weiter → 223]**
 
 ## 223
 
-Am Ende von Akt 4 war Mara Voss Zivilistin. Keine ORC-Rüstung, kein Rang, keine Dienstmarke, kein Quartier, keine Waffe, keine Befehlsgewalt. Tomas' Behandlung war aus dem Plan genommen, Denis' Akte trug einen Vermerk, June hielt eine Kapsel oder ein Halstuch, Selin suchte andere Wege, Braga las langsam, Ibarra schrieb schnell, Sela wartete mit einem fairen Angebot.
+Nach der Kündigung war Mara Voss Zivilistin. Keine ORC-Rüstung, kein Rang, kein Dienstausweis, kein Quartier, keine Waffe, keine Befehlsgewalt. Tomas' Behandlung war aus dem Plan genommen, Denis' Akte trug einen Vermerk, June hielt die Kapsel und Linas Halstuch, Selin suchte andere Wege, Braga las noch, Ibarras Unterschrift lag schon auf dem Bericht, Sela wartete mit einem fairen Angebot.
 
 Sie hatte gekündigt, offen und ohne großen Satz, statt Lina Park akzeptablen Verlust zu nennen. Sie hatte Denis führen lassen, ohne Schatten über seiner Schulter, und als Zivilistin gewarnt, getragen, Namen gesagt, statt zu befehlen. Der Preis war sofort gekommen und blieb.
 
@@ -930,7 +930,7 @@ Der Endkampf kam noch am Morgen: Evakuierungslinie, Klinik, Hafen, Cube-Jäger o
 
 Mara zog Zivilkleidung an, die nach Rauch roch, wusch sich das Gesicht und ging hinaus, wo Denis seine Leute zählte und June Linas Halstuch hielt und Tomas atmete und Selin Triage machte und Sela an der linken Seite wartete, wo sie hingehörte, solange Verbündete Gegner waren und Gegner einander halfen.
 
-„Akt 5“, sagte sie leise, als wäre es ein Befehl an sich selbst, den sie als Zivilistin geben durfte. „Zivilistin.“
+„Morgen“, sagte sie leise, als wäre es ein Befehl an sich selbst, den sie als Zivilistin geben durfte. „Als Zivilistin.“
 
 Hinter ihnen lag ein Raum ohne Fenster, ein Tablet mit leerem Feld, eine Kündigung ohne großen Satz. Vor ihnen lag der Endkampf, die Linie, die Tür, die für Menschen gebaut war, und eine Stimme ohne Rang, die jemanden herausreden konnte, wo Feuer versagte. Schön, aber mit Preis. Der Preis wurde jetzt fällig, Name für Name.
 

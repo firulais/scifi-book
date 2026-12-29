@@ -18,9 +18,7 @@ Ein Mädchen, vielleicht sieben, blieb vor Mara stehen und sah zu dem Helm hinau
 
 „Dann geh zur Seite“, sagte das Mädchen, mit der Logik von Kindern und Generälen.
 
-Mara versuchte es. Die Rüstung kratzte, ein Bilderrahmen fiel, jemand schrie, und Mara verstand Akt 2 in einem einzigen Geräusch: Was sie schützte, konnte sie auch zerbrechen.
-
-Die anderen waren schon da gewesen und taten so, als gehörten sie zum Saal; Mara ließ sie dort, wo sie in keinem Bericht auftauchen mussten, und entschied, wo ihre drei Namen zuerst gebraucht wurden.
+Mara versuchte es. Die Rüstung kratzte, ein Bilderrahmen fiel, jemand schrie, und Mara verstand die Klinik in einem einzigen Geräusch: Was sie schützte, konnte sie auch zerbrechen.
 
 **[1]** Denis übernimmt Kliniksystem, Aufzüge und Türen, bevor Panik die Evakuierung frisst. [Information: Kliniksystem; Alarmstufe möglich] → 58
 **[2]** Lina führt Zivilisten und Kinder durch die engen Räume, Mara deckt von der Tür aus. [Beziehung: Lina +1; Zeit +1] → 59
@@ -136,7 +134,7 @@ Sela stand neben einem Fenster, Regen dahinter, Porto Azul grau und schön wie e
 
 „Welche Gerichte? Ihre?“
 
-„Manchmal. Manchmal Ihre. Manchmal keine, und dann ist Bewahren nur ein anderes Wort für Besitz.“ Sela sah Mara an. „Ich habe in Akt 1 geholfen, Lieutenant. Ich werde Ihnen nicht in Akt 2 die Wahrheit schenken, nur weil Sie sie verdienen. Verdienen ist kein Zugang.“
+„Manchmal. Manchmal Ihre. Manchmal keine, und dann ist Bewahren nur ein anderes Wort für Besitz.“ Sela sah Mara an. „Ich habe am Kai geholfen, Lieutenant. Ich werde Ihnen hier in der Klinik nicht die Wahrheit schenken, nur weil Sie sie verdienen. Verdienen ist kein Zugang.“
 
 Mara wollte wütend sein und war es, aber unter der Wut lag Respekt, den sie nicht bestellt hatte. Sela log nicht über ihre Motive. Ibarra tat es mit Lächeln, Braga mit Schweigen, PanO mit Verfahren. ALEPH wenigstens sagte: Wir benutzen dich, aber wir sagen es.
 
@@ -278,15 +276,15 @@ Mara sah die Maschine an, die keine Kinderstation betreten durfte und trotzdem K
 
 ## 74
 
-Milo Ferreira stand beim Wachmann, der seine Waffe auf Schatten gerichtet hatte, und redete ihn herunter, wie man ein Tier herunterredet, das Angst hat und deshalb gefährlich ist. „Ihr Name?“, fragte Milo.
+Milo Ferreira kniete beim Wachmann Elias Rocha, der mit provisorisch verbundenem Bauch an der Wand saß und seine Waffe noch auf Schatten gerichtet hielt. Milo redete ihn herunter, wie man ein Tier herunterredet, das Angst hat und deshalb gefährlich ist. „Ihr Name?“, fragte Milo.
 
 „Elias. Elias Rocha. Ich bin der Wachmann, ich — meine Frau wartet, ich habe geschossen, ich weiß nicht, worauf.“
 
-„Sie haben auf Angst geschossen, Elias. Das tun viele. Jetzt legen Sie die Waffe weg und gehen zu Ihrer Frau, und ich schreibe Ihren Namen auf die Liste der Lebenden, damit niemand sagt, Sie wären nie hier gewesen.“
+„Sie haben auf Angst geschossen, Elias. Das tun viele. Jetzt legen Sie die Waffe weg. Lina stützt Sie, Prisha sieht sich den Verband an, und Ihre Frau wartet draußen. Ich schreibe Ihren Namen auf die Liste der Lebenden, damit niemand sagt, Sie wären nie hier gewesen.“
 
 Mara hörte zu und verstand wieder, warum Milo gefährlich war: Er machte Versprechen und unterschrieb sie mit seinem Namen, während PanO seine Befehle mit Verfahren unterschrieb. Sätze wie Waffen, entsichert und mit Namen versehen.
 
-„Sie sind gut darin“, sagte sie zu Milo, als Elias ging, gestützt von Lina, der Name laut gesagt.
+„Sie sind gut darin“, sagte sie zu Milo, als Elias, gestützt von Lina und mit einer Hand auf dem Bauchverband, zur Trage gebracht wurde, der Name laut gesagt.
 
 „Ich bin ein Deva, Lieutenant. Räume, in denen ein falsches Wort mehr Tote macht als ein falscher Schuss, sind mein Dienst. Heute war die Klinik so ein Raum. Morgen wird es eine Straße sein, ein Konvoi, eine Liste. Ich werde da sein und Sätze tragen. Passen Sie auf, dass Ihre Leute Namen tragen. Dann kommen wir vielleicht alle durch die Tür.“
 
@@ -302,7 +300,7 @@ Am Abend war die Klinik leer, die Evakuierungslinie verschoben, Porto Azul nass 
 
 Mara sah Lina an, Denis, Selin, Sela. Keiner widersprach dem Kind. „Manchmal“, sagte Mara. „Deshalb lesen wir Namen. Damit Papier nicht gewinnt.“
 
-Draußen wusste ALEPH Dinge, die nur PanO wissen durfte. Drinnen wusste PanO Dinge zu spät. Und Mara begann zu zählen, wer log, und fand den ersten Namen auf der eigenen Seite, auch wenn sie ihn noch nicht aussprach.
+Lina hatte ihre Nachricht an June nach der Klinik abgeschickt — wenn du dabei warst, hast du es gesehen; wenn Mara anderswo gebraucht wurde, war es geschehen, während sie Berichte las. Draußen wusste ALEPH Dinge, die nur PanO wissen durfte. Drinnen wusste PanO Dinge zu spät. Und Mara begann zu zählen, wer log, und fand den ersten Namen auf der eigenen Seite, auch wenn sie ihn noch nicht aussprach.
 
 **[1]** Braga kommt persönlich und warnt Mara, ohne es Warnung zu nennen. [Information: Warnung; Beziehung: Braga] → 76
 **[2]** Sela bietet ein Gespräch an, kein Vertrag, nur Wahrheit in kleinen Dosen. [Beziehung: Sela +1] → 77
@@ -322,7 +320,7 @@ Braga kam ohne Begleitung, nasser Mantel, langsame Schritte, ein Vorgesetzter, d
 
 „Es ist ein Wetterbericht. Sturm kommt. Sie stehen vorne, weil wir Sie dorthin gestellt haben. Tomas' Behandlung, Denis' Akte, Linas Dienst — alles Fäden. Wer an einem zieht, will sehen, ob Sie springen.“
 
-Mara dachte an die Marke unter Metall, an Tomas' Hand, an Linas Nachricht, an Denis' Buch. „Ich springe nicht“, sagte sie. „Ich halte.“
+Mara dachte an die Marke ihres Vaters in der Tasche unter Metall, an Tomas' Hand, an Linas Nachricht, an Denis' Buch. „Ich springe nicht“, sagte sie. „Ich halte.“
 
 Braga nickte traurig. „Das wissen sie. Deshalb ist Halten der Test.“
 
@@ -338,13 +336,13 @@ Sela traf Mara auf dem Klinikdach, wo der Regen aufhörte und die Stadt nach Sal
 
 „Dann werde ich Ihnen vorher sagen, dass es nicht passt. Das ist mein faires Angebot, Mara. Nicht Rettung. Vorwarnung.“
 
-Es war mehr, als Ibarra gab. Weniger, als Selin gab. Genau die Art von Angebot, die später, in Akt 5, schwer wiegen würde, weil Sela in Akt 1 geholfen, in Akt 2 gewarnt und nie so getan hatte, als wäre sie eine Freundin.
+Es war mehr, als Ibarra gab. Weniger, als Selin gab. Genau die Art von Angebot, die später, als Mara Zivilistin war, schwer wiegen würde, weil Sela am Kai geholfen, in der Klinik gewarnt und nie so getan hatte, als wäre sie eine Freundin.
 
 „Warum ich?“, fragte Mara.
 
 „Weil Sie Namen lesen“, sagte Sela. „Systeme lesen Risiken. Menschen wie Sie stören die Rechnung auf eine Weise, die die Menschheit braucht und ihre Institutionen fürchten.“
 
-Unten rief Lina nach Mara. Junes Antwort war da oder nicht da; beides war eine Lage. Mara ging, und Sela blieb auf dem Dach, verbündeter Gegner, politische Folge, Mensch mit Namen.
+Unten rief Lina nach Mara; ihre Nachricht an June war abgeschickt, die Antwort stand noch aus. Mara ging, und Sela blieb auf dem Dach, verbündeter Gegner, politische Folge, Mensch mit Namen.
 
 **[Weiter → 81]**
 
@@ -358,7 +356,7 @@ Lina lachte, schluchzte, hielt das Comlog wie einen Verwundeten, den man nicht f
 
 „Dann musst du überleben“, sagte Denis ernst. „Kakao ist ein Befehl.“
 
-Mara legte die Hand auf Linas Schulter, ohne Rüstung, endlich wieder Hände statt Platten. Für einen Moment war der Krieg nicht weg, aber er war nicht alles. Es gab Hochzeiten, die man plante, Kuchen, der schief wurde, Tomas, der weinen würde, Selin, die so tun würde, als wäre es Rauch. Schön, aber mit Preis — und manchmal war der Preis nur, dass man weiterleben musste, um das Schöne zu erreichen.
+Mara legte die Hand auf Linas Schulter, ohne Rüstung, endlich wieder Hände statt Platten. Für einen Moment war der Krieg nicht weg, aber er war nicht alles. Es gab Hochzeiten, die man plante, Kuchen, der schief wurde, Tomas, der weinen würde, Selin, die so tun würde, als wäre es Rauch. Manchmal war der Preis nur, dass man weiterleben musste, um das Schöne zu erreichen.
 
 Lina schrieb zurück: *Ich komme. Warte auf mich.* Diesmal ohne Löschen.
 
@@ -374,7 +372,7 @@ Denis schrieb, bis die Hand krampfte. Zeiten, Befehle, fehlende Minuten, Ibarras
 
 Denis lächelte müde. „Das ist ein Befehl, den du nicht geben kannst, Lieutenant. Aber danke für den Versuch.“
 
-Er schrieb eine neue Seite: *Akt 2. Enge Tür. Alle durch, die durch mussten. Preis offen.* Darunter: *Mara hält. Lina heiratet. Tomas behandelt. Sela warnt. Ibarra schnell. Braga langsam.* Dann klappte er das Buch zu und schlief im Sitzen ein, wie Soldaten es lernten und Väter es bereuten.
+Er schrieb eine neue Seite: *Klinik. Enge Tür. Alle durch, die durch mussten. Preis offen.* Darunter: *Mara hält. Lina heiratet. Tomas behandelt. Sela warnt. Ibarra unterschreibt schon. Braga liest noch.* Dann klappte er das Buch zu und schlief im Sitzen ein, wie Soldaten es lernten und Väter es bereuten.
 
 Mara deckte ihn mit ihrer Jacke zu, ohne Rüstung, mit Händen. Das war auch eine Stellung.
 
@@ -406,9 +404,9 @@ Tomas rief an, Stimme dünn, Witz intakt. „Termin steht, Schwester. Sie behand
 
 „Du sollst leben“, sagte Mara. „Salutieren ist optional und lächerlich.“
 
-Selin nahm das Comlog, sprach mit Tomas wie Ärztin und wie Frau, die eine Familie zusammenhielt, indem sie keine Lügen duldete. Lina schlief auf einem Stuhl ein, Junes Antwort auf dem Schoß. Denis schrieb weiter. Sela war gegangen, aber ihre Vorwarnung blieb im Raum wie Regen auf dem Dach.
+Selin nahm das Comlog, sprach mit Tomas wie Ärztin und wie Frau, die eine Familie zusammenhielt, indem sie keine Lügen duldete. Lina schlief auf einem Stuhl ein, Junes Antwort auf dem Schoß: *Ja. Richtig, mit Papier und Kuchen.* Wenn Mara nicht dabei gewesen war, als sie kam, hatte Lina sie ihr beim Tee gezeigt, zweimal, als könnte Vorlesen sie haltbarer machen. Denis schrieb weiter. Sela war gegangen, aber ihre Vorwarnung blieb im Raum wie Regen auf dem Dach.
 
-Mara griff in die Tasche und fand die Dienstmarke. Kalt, vertraut, erreichbar, solange sie keine Rüstung trug. Sie hielt sie fest und dachte an Türen: Klinik, Hafen, Akte, Cube, Lizenz, Hochzeit, Behandlung. Jede Tür hatte einen Preis. Manche öffneten sich nur, wenn man zu schwer war. Manche nur, wenn man die Rüstung ablegte.
+Mara griff in die Tasche und fand die Marke ihres Vaters. Kalt, vertraut, erreichbar, solange sie keine Rüstung trug. Sie hielt sie in der Tasche fest und dachte an Türen: Klinik, Hafen, Akte, Cube, Lizenz, Hochzeit, Behandlung. Jede Tür hatte einen Preis. Manche öffneten sich nur, wenn man zu schwer war. Manche nur, wenn man die Rüstung ablegte.
 
 Der nächste Befehl würde kommen. Er kam immer. Diesmal roch er nach Konvoi, Straße, Cube-Sicherung und einer Entscheidung, die man nicht mit Halten allein lösen konnte.
 
@@ -454,7 +452,7 @@ Lina schlief auf dem Stuhl, Junes Antwort auf dem Schoß, den Pullover um die Sc
 
 „Ja“, sagte Mara leise. „Und du kommst nach Hause, Lina Park. Das ist kein Versprechen an den Krieg. Es ist eins an dich und June. Ich trage es mit, auch wenn ich zu schwer bin für Türen.“
 
-Sie dachte an Hochzeiten, die man plante, an Tomas, der weinen würde, an Selin, die so tun würde, als wäre es Rauch, an Denis, der Namen vorlesen würde, an Sela, die warnen würde, statt zu gratulieren. Schön, aber mit Preis — und der Preis war, dass man weiterleben musste, um das Schöne zu erreichen.
+Sie dachte an Hochzeiten, die man plante, an Tomas, der weinen würde, an Selin, die so tun würde, als wäre es Rauch, an Denis, der Namen vorlesen würde, an Sela, die warnen würde, statt zu gratulieren. Der Preis war, dass man weiterleben musste, um das Schöne zu erreichen.
 
 Mara legte ihre Jacke über Lina und blieb sitzen, ohne Rüstung, mit Händen. Das war auch eine Stellung.
 
@@ -472,13 +470,13 @@ Tomas lachte, dünn und echt. „Ich übe schon. Und mein Termin steht, Mara. Do
 
 Stille. Dann: „Gut. Entscheide wie ein Mensch, Mara. Nicht wie eine Akte mit meinem Namen darin. Und komm nach Hause, wenn es ein Zuhause gibt. Bring Lina mit. June backt schiefen Kuchen, das muss man feiern.“
 
-Mara hielt die Marke fest und lächelte in die Nacht. „Ich komme. Warte auf mich.“
+Mara hielt die Marke ihres Vaters in der Tasche fest und lächelte in die Nacht. „Ich komme. Warte auf mich.“
 
 **[Weiter → 87]**
 
 ## 86
 
-Mara stand allein im Flur, die Marke in der Hand, und zählte Türen, wie Denis Namen zählte. Kliniktür, zu eng für die Rüstung, richtig für Lina. Hafentor, alt und ehrlich, Denis hatte es gebeten. Aktentür, Ibarra schnell, Braga langsam. Cube-Tür, Lizenz oder Speicher, Kirche oder Verfahren. Hochzeitstür, June und Lina, Papier und Kuchen. Behandlungstür, Tomas, Dosis, Leine.
+Mara stand allein im Flur, die Hand in der Tasche um die Marke ihres Vaters, und zählte Türen, wie Denis Namen zählte. Kliniktür, zu eng für die Rüstung, richtig für Lina. Hafentor, alt und ehrlich, Denis hatte es gebeten. Aktentür, Ibarra mit fertiger Unterschrift, Braga mit geschlossenem Stift. Cube-Tür, Lizenz oder Speicher, Kirche oder Verfahren. Hochzeitstür, June und Lina, Papier und Kuchen. Behandlungstür, Tomas, Dosis, Leine.
 
 Jede Tür hatte einen Preis. Manche öffneten sich nur, wenn man zu schwer war und sie größer machte. Manche nur, wenn man die Rüstung ablegte und seitlich hindurchging, mit eingezogenem Kopf, eine Hand am Rahmen.
 
@@ -486,7 +484,7 @@ Ihr Vater hatte ihr Schwimmen beigebracht: *Angst ist Wetter. Du gehst trotzdem 
 
 „Bereit?“, fragte Lina von der Tür her, verschlafen, verlobt, lebendig.
 
-Mara steckte die Marke in die Tasche, wo sie sie erreichen konnte, solange sie keine Festung war. „Bereit“, sagte sie. „Halten wir die nächste Stellung. Und lesen wir die Namen, bevor jemand sie löscht.“
+Die Marke ihres Vaters blieb in der Tasche, wo Mara sie erreichen konnte, solange sie keine Festung war. „Bereit“, sagte sie. „Halten wir die nächste Stellung. Und lesen wir die Namen, bevor jemand sie löscht.“
 
 **[Weiter → 87]**
 
@@ -496,7 +494,7 @@ Am Morgen war die Klinik leer, die Straße nass, der Hafen fern und doch in alle
 
 Der neue Befehl kam schriftlich, sauber, ohne fehlende Minuten, was Mara mehr misstraute als Lärm: Konvoi sichern, Straße nach Norden, Cube-Transport, Zeugen, ALEPH-Beobachtung, PanO-Führung. Mara als ORC Lieutenant vorne. Denis hacken. Lina bewegen. Keine Zivilisten, hieß es. Es hieß immer keine Zivilisten, bis Zivilisten da waren.
 
-Mara las den Befehl zweimal. Cube-Transport hieß Menschen transportieren, gespeichert, versiegelt, mit Namen beschriftet, wenn Selin darauf bestand und wenn niemand die Liste glättete. Zeugen hieß Denis' Buch. ALEPH-Beobachtung hieß Sela an ihrer linken Seite. PanO-Führung hieß Ibarra schnell und Braga langsam und dazwischen eine Straße, auf der man sichtbar sein musste.
+Mara las den Befehl zweimal. Cube-Transport hieß Menschen transportieren, gespeichert, versiegelt, mit Namen beschriftet, wenn Selin darauf bestand und wenn niemand die Liste glättete. Zeugen hieß Denis' Buch. ALEPH-Beobachtung hieß Sela an ihrer linken Seite. PanO-Führung hieß Ibarras fertige Unterschrift, Bragas noch geschlossener Stift und dazwischen eine Straße, auf der man sichtbar sein musste.
 
 „Das ist der Einsatz, für den die Rüstung falsch und richtig zugleich ist“, sagte Denis.
 
@@ -514,13 +512,13 @@ Mara las den Befehl zweimal. Cube-Transport hieß Menschen transportieren, gespe
 
 „Und Sela?“, fragte Denis.
 
-„Sela beobachtet mit der SSS. Prisha hilft, wenn Verwundete kommen. Kian sieht, was wir nicht sehen. Milo redet mit Behörden. DAK-7 trägt, was Menschen nicht tragen können, und betritt keine Kinderstation. Das ist Prishas Regel, und sie gilt auch auf der Straße.“
+„Sela fährt links. Prisha bleibt beim Klinikwagen. Kian sieht sich die Dächer an, Milo hält Behörden von der Liste fern, DAK-7 trägt nur, was wir ihr geben.“
 
 Lina nickte langsam. „Und wenn es schiefgeht? Wenn der Transport eine Liste ist, die lügt?“
 
 „Dann sind wir Zeugen, keine Unterschrift. Wir lesen Namen, wir speichern Zeiten, wir lassen keinen Menschen als Zahl fahren.“ Mara sah sie beide an. „Wir sind ein Team, kein Anhang. Keiner stirbt für ein Foto. Verstanden?“
 
-„Verstanden“, sagten sie, und es klang nicht wie ein Befehl. Es klang wie ein Versprechen.
+Denis klappte das Buch zu. Lina zog den Reißverschluss ihrer Weste bis zum Kinn. „Verstanden.“
 
 **[Weiter → 93]**
 
@@ -548,7 +546,7 @@ Selin bestätigte Tomas' Termin noch einmal, schriftlich, mit Namen darunter, we
 
 Tomas, am Comlog, lachte dünn. „Salutieren ist optional, Schwester. Leben ist es nicht. Fahr deinen Konvoi, lies deine Namen, komm nach Hause. June backt schiefen Kuchen, Lina heiratet, ich weine und tue so, als wäre es der Rauch. Das ist der Plan. Der Krieg darf ihn nicht umschreiben.“
 
-Mara hielt die Marke fest, solange sie sie erreichen konnte. „Plan verstanden“, sagte sie. „Ich komme. Warte auf mich.“
+Mara hielt die Marke ihres Vaters in der Tasche fest, solange sie sie erreichen konnte. „Plan verstanden“, sagte sie. „Ich komme. Warte auf mich.“
 
 **[Weiter → 93]**
 
@@ -588,7 +586,7 @@ Zwei Befehle, wieder. Einer zu schnell, einer zu langsam, und dazwischen ein Tra
 
 ## 93
 
-Vor der Abfahrt stand die Rüstung im Morgenlicht, schön wie ein Sarg, der gut sitzt, wie Lina gesagt hatte, und Mara berührte die Brustplatte, dann ihre Dienstmarke, klein und hell über dem Herzen. Die Straße nach Norden lag nass und grau vor Porto Azul, die Evakuierungslinie war verschoben, die Klinik leer, der Kai fern und doch in allem.
+Vor der Abfahrt stand die Rüstung im Morgenlicht, schön wie ein Sarg, der gut sitzt. Lina hatte die Rüstung am Kai so genannt, als Mara zum ersten Mal darin vor ihr gestanden hatte. Mara berührte die Brustplatte; in der Tasche darunter lag die Marke ihres Vaters, unerreichbar, solange das Metall geschlossen war. Die Straße nach Norden lag nass und grau vor Porto Azul, die Evakuierungslinie war verschoben, die Klinik leer, der Kai fern und doch in allem.
 
 Denis las die Liste des Transports laut vor, Name für Name, damit kein Mensch als Zahl fuhr. Manuel Ribeiro. Ana Beatriz Lima. Duarte. F. Almeida. Unbekannt, Silo, Porto Azul, wartet auf seinen Namen. Und Lebende, die begleiteten: Mara Voss, ORC, Linie. Lina Park, Fusilierin, enge Stellen, verlobt. Denis Adeyemi, Hacker, Papierbuch. Sela Armitage, SSS, linke Seite.
 
@@ -608,7 +606,7 @@ Mara musste entscheiden, wie diese Fahrt begann: mit einem Befehl, einem Zuhöre
 
 ## 94
 
-Mara stieg in die Rüstung, und die Welt wurde enger, lauter, ferner. Ihre Hand suchte automatisch die Tasche, die Dienstmarke, den kalten Stein ihrer Kindheit — und griff ins Leere. Unter der Rüstung kam sie nicht mehr heran. Der kleine, sofortige Preis, wieder, vor jeder Fahrt, vor jedem Halten.
+Mara stieg in die Rüstung, und die Welt wurde enger, lauter, ferner. Ihre Hand suchte automatisch die Tasche, die Marke ihres Vaters, den kalten Stein ihrer Kindheit — und griff ins Leere. Unter der Rüstung kam sie nicht mehr heran. Der kleine, sofortige Preis, wieder, vor jeder Fahrt, vor jedem Halten.
 
 „Vorne“, sagte sie, und ihre Stimme kam verstärkt aus dem Helm, fremd und klar. „Denis hinter mir. Lina links, Schatten. Sela an meiner linken Seite. Niemand stirbt für Fracht. Niemand fährt als Zahl.“
 
@@ -640,7 +638,7 @@ Denis sicherte alles auf Papier, bevor sich Räder drehten: Liste, Zeiten, Befeh
 
 „Braga hat das gesagt“, sagte Mara.
 
-„Braga sagt viele wahre Dinge langsam. Ich schreibe sie schnell auf, damit sie nicht verloren gehen. Das ist unsere Arbeitsteilung.“ Er klappte das Buch zu und steckte es in die Brusttasche, wo es hingehörte, über dem Herzen, wie Maras Marke unter Metall. „Wenn mir etwas passiert, gib Aisha das Buch. Nicht die Kopie. Das Buch. Sie weiß, welche Namen man laut liest.“
+„Braga sagt viele wahre Dinge langsam. Ich schreibe sie schnell auf, damit sie nicht verloren gehen. Das ist unsere Arbeitsteilung.“ Er klappte das Buch zu und steckte es in die Brusttasche, wo es hingehörte, über dem Herzen, wie die Marke von Maras Vater in ihrer Tasche unter Metall. „Wenn mir etwas passiert, gib Aisha das Buch. Nicht die Kopie. Das Buch. Sie weiß, welche Namen man laut liest.“
 
 „Dir passiert nichts“, sagte Mara automatisch.
 
@@ -654,11 +652,11 @@ Sela stand links von Mara, wie am Kai, wie an der Klinik, dunkler Mantel, keine 
 
 „Und Ibarra? Braga?“
 
-„Ibarra schnell, Braga langsam, beide in Akten, die länger leben als wir. Und jemand, der Listen schreibt, die nicht stimmen, und Randnotizen entfernt und Boote bezahlt, deren Fahrer Schulden haben. Die Handschrift bleibt, Mara. Die Währung wechselt: erst Boote, dann Listen, dann Cubes.“
+„Ibarra hat unterschrieben, bevor er gelesen hat. Braga liest noch. Beide in Akten, die länger leben als wir. Und jemand, der Listen schreibt, die nicht stimmen, und Randnotizen entfernt und Boote bezahlt, deren Fahrer Schulden haben. Die Handschrift bleibt, Mara. Die Währung wechselt: erst Boote, dann Listen, dann Cubes.“
 
 Mara nickte langsam, Servos leise. „Dann fahren wir als Zeugen und lesen Namen, bis die Handschrift einen Namen bekommt.“
 
-„Kein Tod ohne Namen“, sagte Sela. „Und keine Entscheidung ohne einen. Auch nicht unsere.“
+„Jeder Name bleibt stehen“, sagte Sela. „Und jede Entscheidung bekommt einen. Auch unsere.“
 
 **[Weiter → 99]**
 
@@ -672,7 +670,7 @@ Selin stand in der Kliniktür, wo Mara in der Rüstung nicht durchpasste, und le
 
 Mara sah auf ihre gepanzerten Hände hinunter. „Und wenn ich auf der Straße gebraucht werde und zu schwer bin?“
 
-„Dann schickst du Lina und vertraust ihr. Und Denis. Und Sela an deiner linken Seite. Vertrauen, Mara. Das Wort, das in keiner Akte steht und trotzdem alles entscheidet.“ Selin berührte kurz die Brustplatte, dort, wo unter Metall die Dienstmarke lag, die Mara nicht erreichen konnte. „Sie ist noch da. Auch wenn du nicht drankommst. Das gilt für mehr als die Marke.“
+Selin legte die Hand auf die Brustplatte und nahm sie gleich wieder weg. „Lina geht, wo du nicht kannst. Lass sie.“
 
 Dann ging Selin hinein, und Mara blieb draußen und hielt die Tür, indem sie nicht hindurchging — und fuhr dann los, als Zeugin, nicht als Unterschrift.
 
@@ -702,7 +700,7 @@ Mara stellte sich an der Brücke mitten in die Straße, sichtbar für jeden, der
 
 „Da steht sie“, hörte sie einen Mann am Rand sagen. „Die von der Klinik. Die hält.“
 
-„Die hält“, wiederholte eine Frau, und es klang wie ein Gebet und wie eine Drohung zugleich, je nachdem, wer es hörte.
+Ein Kind am Brückengeländer wiederholte: „Die hält.“ Seine Mutter zog es an der Kapuze zurück, ohne Mara aus den Augen zu lassen.
 
 Mara hasste es und brauchte es. Sichtbarkeit war der Preis der Rüstung, aber sie war auch ihr Nutzen: Solange alle auf sie sahen, sah niemand auf Lina an der engen Stelle, auf Denis an den Listen, auf die versiegelten Behälter mit Namen darin.
 
@@ -740,11 +738,11 @@ Sela stand links von Mara an der Brücke und lieh ihr ihre Augen. „Links Paulo
 
 „Warnen Sie mich schon wieder, Sela?“
 
-„Ich helfe Ihnen schon wieder. Das ist bei der SSS dasselbe, nur mit besserer Ablage.“ Sela hielt inne. „Der Preis dieser Fahrt wird nicht hier gezahlt, Mara. Er wird später gezahlt, wenn jemand entscheidet, ob Sie Zeugin waren oder Unterschrift. Ibarra schnell, Braga langsam, und Sie dazwischen, sichtbar, mit einem Buch wie Denis und einer Marke unter Metall.“
+„Ich helfe Ihnen schon wieder. Das ist bei der SSS dasselbe, nur mit besserer Ablage.“ Sela hielt inne. „Der Preis dieser Fahrt wird nicht hier gezahlt, Mara. Er wird später gezahlt, wenn jemand entscheidet, ob Sie Zeugin waren oder Unterschrift. Ibarra mit fertiger Unterschrift, Braga noch beim Lesen, und Sie dazwischen, sichtbar, mit einem Buch wie Denis und der Marke ihres Vaters in der Tasche.“
 
 Mara nickte langsam, Servos leise. „Dann bin ich Zeugin. Mit Namen. Laut.“
 
-„Kein Tod ohne Namen“, sagte Sela. „Und keine Entscheidung ohne einen. Auch nicht diese.“
+„Manuel Ribeiro fährt nicht als Zahl“, sagte Sela. „Und diese Entscheidung bekommt einen Namen. Auch diese.“
 
 **[Weiter → 105]**
 
@@ -764,7 +762,7 @@ Paulo nickte und ließ Linas Hand nicht los, bis der letzte Behälter vorbei war
 
 ## 105
 
-Nach der Brücke wurde die Straße breiter und die Nacht, die kam, enger. Der Konvoi fuhr weiter, die Behälter versiegelt, die Namen vorgelesen, die Zeugen wach. Mara stand vorne in der Rüstung und wusste drei Dinge, die sie am Morgen noch nicht gewusst hatte. Erstens: Eine enge Tür war kein Hindernis, sondern eine Entscheidung darüber, wer hindurchging und wer davorstand und vertraute. Zweitens: Listen konnten Menschen retten oder verschwinden lassen, je nachdem, wer sie schrieb, wer sie las und wer sie laut vorlas. Drittens: Die Rüstung machte sie größer und die Welt enger, und der Preis wurde nicht nur in Feuer gezahlt, sondern in Händen, die sie nicht halten konnte, und in Namen, die sie trotzdem sagen musste.
+Nach der Brücke wurde die Straße breiter und die Nacht, die kam, enger. Der Konvoi fuhr weiter, die Behälter versiegelt, die Namen vorgelesen, die Zeugen wach. Mara stand vorne in der Rüstung. Die Brücke hatte ihr gezeigt, was die Klinik nur angedeutet hatte: Eine enge Tür war kein Hindernis, sondern eine Entscheidung darüber, wer hindurchging und wer davorstand und vertraute. Listen konnten Menschen retten oder verschwinden lassen, je nachdem, wer sie schrieb, wer sie las und wer sie laut vorlas. Die Rüstung machte sie größer und die Welt enger, und der Preis wurde nicht nur in Feuer gezahlt, sondern in Händen, die sie nicht halten konnte, und in Namen, die sie trotzdem sagen musste.
 
 Lina trug Junes Ja wie eine zweite Weste. Denis trug das Buch. Selin trug die Namen der Patienten. Tomas wartete auf eine Behandlung, die an Maras Sichtbarkeit hing. Sela wartete an ihrer linken Seite mit einer Vorwarnung. Ibarra wartete mit schnellen Unterschriften. Braga wartete langsam.
 
@@ -782,11 +780,11 @@ Der nächste Befehl würde kommen. Er kam immer. Diesmal roch er nach Evakuierun
 
 Mara führte den Konvoi in die Nacht, sichtbar für jeden, der einen Grund suchte zu schießen, zu filmen oder zu zweifeln. Die Rüstung fing das Licht der Fahrzeuge und warf es zurück wie eine Antwort.
 
-„Vorne“, sagte sie, und ihre Stimme kam verstärkt aus dem Helm, fremd und klar. „Denis hinter mir. Lina links, Schatten. Sela an meiner linken Seite. Niemand stirbt für Fracht. Niemand fährt als Zahl.“
+Mara hob einen gepanzerten Arm. Die Fahrzeuge rollten an; Lina blieb im Schatten der Container, Denis zählte die Behälter beim Vorbeifahren noch einmal.
 
 Die Behälter fuhren hinter ihr, versiegelt und wartend, mit Namen beschriftet, die Denis vorgelesen hatte. Manuel Ribeiro. Ana Beatriz Lima. Duarte. Unbekannt, Silo. Rui Almeida, drei Kinder.
 
-Ibarra würde die Bilder lieben. ALEPH würde sie speichern. Sela würde sie verstehen. Und Mara fuhr vorne und hielt, weil Halten das war, was sie konnte, und weil hinter ihr Menschen gespeichert warteten, die keine Stimme hatten außer den Namen.
+Im Rückspiegel des ersten Fahrzeugs sah Mara nur die versiegelten Behälter. Sie fuhr weiter, bis Denis den letzten Namen über Funk bestätigt hatte.
 
 **[Weiter → 111]**
 
@@ -806,15 +804,15 @@ Mara legte die gepanzerte Hand vorsichtig an Linas Schulter, so behutsam, wie Me
 
 Denis schrieb, bis die Hand krampfte. Zeiten, Befehle, fehlende Minuten, Ibarras Schnelligkeit, Bragas Langsamkeit, Selas Hilfe, Selas Löschungen, Linas Nachricht, Junes Ja, Tomas' Termin, Maras Marke, Namen in Behältern, Paulo an der Brücke, Manuel Ribeiro, der die Fähren vertäut hatte, seit er vierzehn war.
 
-„Wenn mir etwas passiert“, sagte er, ohne aufzusehen, „gib Aisha das Buch. Nicht die Kopie. Das Buch. Sie weiß, welche Namen man laut liest.“
+Denis schob das Buch über den Tisch, bis es Maras gepanzerte Hand berührte. „Für Aisha, falls ich nicht zurückkomme. Nicht die Kopie.“
 
 „Dir passiert nichts“, sagte Mara automatisch.
 
-Denis lächelte müde. „Das ist ein Befehl, den du nicht geben kannst, Lieutenant. Aber danke für den Versuch.“
+„Dir passiert nichts“, sagte Mara. Denis sah auf die Behälter hinter ihr und schrieb weiter.
 
-Er schrieb eine neue Seite: *Akt 2. Enge Tür. Alle durch, die durch mussten. Preis offen.* Darunter: *Mara hält. Lina heiratet. Tomas behandelt. Sela warnt. Ibarra schnell. Braga langsam. Zeugen fahren mit.*
+Er schrieb eine neue Seite: *Straße nach Norden. Enge Tür. Alle durch, die durch mussten. Preis offen.* Darunter: *Mara hält. Lina heiratet. Tomas behandelt. Sela warnt. Zeugen fahren mit.*
 
-Dann klappte er das Buch zu und steckte es in die Brusttasche, über dem Herzen, wie Maras Marke unter Metall.
+Dann klappte er das Buch zu und steckte es in die Brusttasche, über dem Herzen, wie die Marke von Maras Vater in ihrer Tasche unter Metall.
 
 **[Weiter → 111]**
 
@@ -822,23 +820,23 @@ Dann klappte er das Buch zu und steckte es in die Brusttasche, über dem Herzen,
 
 Sela stand links von Mara in der Nacht und warnte, wie sie immer warnte: ehrlich, ohne Trost, mit Namen darunter. „Was kommt, Mara, wird kein Halten sein. Es wird ein Befehl sein, einen Cube zu sichern und eine Person nachrangig zu nennen. Ich sage es Ihnen vorher, weil Vorwarnung mein faires Angebot ist. Nicht Rettung. Vorwarnung.“
 
-Mara schwieg lange, Servos leise, die Marke unter Metall unerreichbar. „Woher wissen Sie das?“
+Mara schwieg lange, Servos leise, die Marke ihres Vaters in der Tasche unter Metall unerreichbar. „Woher wissen Sie das?“
 
 „ALEPH weiß Dinge. Ich entscheide, welche davon ich weitergebe. Heute gebe ich Ihnen dieses: Wenn der Befehl kommt, werden Sie entscheiden müssen, ob Sie eine Unterschrift sind oder ein Mensch. Und Denis wird es sehen. Und Lina wird es tragen. Und ich werde recht haben, was ich hasse, wenn es um Menschen geht, die ich mag.“
 
 „Sie mögen mich, Sela Armitage?“
 
-„Ich respektiere Sie. Das ist bei der SSS gefährlicher.“ Sela sah zur Straße, wo der Konvoi wartete. „Kein Tod ohne Namen, Mara. Auch nicht, wenn ein Befehl ihn anders nennt.“
+„Ich respektiere Sie. Das ist bei der SSS gefährlicher.“ Sela sah zur Straße, wo der Konvoi wartete. „Sagen Sie seinen Namen, Mara. Auch dann, wenn ein Befehl ihn anders nennt.“
 
 **[Weiter → 111]**
 
 ## 110
 
-Mara stieg kurz aus der Rüstung, an der Straße, in der Nacht, und griff in die Tasche, fand die Dienstmarke und hielt sie fest, nur für einen Atemzug. Kalt, vertraut, erreichbar, solange sie keine Festung war.
+Mara stieg kurz aus der Rüstung, an der Straße, in der Nacht, und griff in die Tasche, fand die Marke ihres Vaters und hielt sie in der Tasche fest, nur für einen Atemzug. Kalt, vertraut, erreichbar, solange sie keine Festung war.
 
-Sie dachte an den Vater, der ihr Schwimmen beigebracht hatte, an Tomas, der behandelt wurde, weil sie sichtbar war, an Lina, die June heiraten würde, an Denis, der Namen schrieb, an Selin, die Triage machte, an Sela, die warnte. Schön, aber mit Preis — und der Preis wurde jetzt fällig, Tür für Tür, Straße für Straße, Name für Name.
+Sie dachte an den Vater, der ihr Schwimmen beigebracht hatte, an Tomas, der behandelt wurde, weil sie sichtbar war, an Lina, die June heiraten würde, an Denis, der Namen schrieb, an Selin, die Triage machte, an Sela, die warnte. Der Preis wurde jetzt fällig, Tür für Tür, Straße für Straße, Name für Name.
 
-„Bereit, Haus?“, fragte Lina von unten, klein, lebendig, verlobt, furchtbar jung und älter als alle.
+Lina klopfte von unten zweimal gegen die Beinplatte. „Haus? Wir fahren.“
 
 Mara legte die Jacke ab und ging zurück ans Metall. „Bereit“, sagte sie. „Halten wir die nächste Stellung. Und lesen wir die Namen, bevor jemand sie löscht.“
 
@@ -846,7 +844,7 @@ Mara legte die Jacke ab und ging zurück ans Metall. „Bereit“, sagte sie. �
 
 ## 111
 
-Am Ende von Akt 2 war die Klinik leer, die Straße gefahren, die Namen vorgelesen und der Preis noch offen. Lina trug Junes Ja wie eine zweite Weste. Denis trug das Buch. Selin trug die Namen der Patienten. Tomas wartete auf eine Behandlung, die an Maras Sichtbarkeit hing. Sela wartete an ihrer linken Seite mit einer Vorwarnung. Ibarra wartete mit schnellen Unterschriften. Braga wartete langsam, was vielleicht Schutz war und vielleicht nur spätere Schuld.
+Die Container standen im Zollhaushof, die Motoren kühlten aus. Lina las Junes Ja noch einmal auf dem Comlog, Denis schloss sein Buch, und Selins Patientenliste lag gefaltet in Maras Tasche neben der Marke ihres Vaters.
 
 Mara hatte gelernt, dass eine enge Tür kein Hindernis war, sondern eine Entscheidung: Wer ging hindurch, wer stand davor und vertraute, wer las die Namen laut, damit Papier nicht gewann. Sie hatte Wasser im Keller gehabt, Kinder durch Flure getragen bekommen, einen Verwundeten schräg durch eine Tür gehoben, eine Liste geprüft, die log, und einen Konvoi als Zeugin begleitet statt als Unterschrift.
 
@@ -862,6 +860,6 @@ Mara stieg in die Rüstung, und die Welt wurde enger, lauter, ferner. Ihre Hand 
 
 Mara bewegte die schweren Arme, hörte das eigene Atmen wie durch eine Tür. „Bereit“, sagte sie. „Halten wir die nächste Stellung. Und lesen wir die Namen, bevor jemand sie löscht — auch dann, wenn ein Befehl sie anders nennt.“
 
-Hinter ihnen lag die Klinik mit ihrer engen Tür. Vor ihnen lag die Evakuierungslinie, die Verwundeten, der Cube. Schön, aber mit Preis. Der Preis wurde jetzt fällig, Name für Name.
+Hinter ihnen lag die Klinik mit ihrer engen Tür. Vor ihnen lag die Evakuierungslinie, die Verwundeten, der Cube. Der Preis wurde jetzt fällig, Name für Name.
 
 **[Weiter → 113]**
