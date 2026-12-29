@@ -18,13 +18,13 @@ Alles nicht Genannte bleibt genau so.
 
 | § | Ändern |
 |---|---|
-| 31 | Mara ohne Rüstung, kein Glas, eine Hand in der Tasche um die Marke |
-| 56 | Offene Rüstung wie in §37 und §49 |
 | 113 | Lina verwundet auf der Trage, Selin kniet daneben, Mara in ORC an der engen Tür |
 | 137 | Auf der Trage liegt die tote Lina, nicht Selin. Mara in ORC |
 | 143 | Sela und Mara, Denis mit offenem Buch neben Mara. Ohne Ibarra (nur Funk). ORC wie in §131 |
 | 149 | Kein Gefecht: Mara liest den Bericht auf dem Display und verweigert die Unterschrift, Denis sieht sie an |
 | 155 | Mara im Morgengrauen mit der Marke, Denis geht neben Linas Trage |
+
+§31 und §56 sind laut Register korrigiert: beim nächsten Kontaktbogen mitzeigen.
 
 Freigegeben: §7, §13, §19, §37, §43, §49 und §119, §125, §131, §161, §168.
 
