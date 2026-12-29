@@ -114,3 +114,15 @@ und Detail, heller Hintergrund, kein Text, keine Logos.
   `media-generation-...-8c104134-5bff-4521-a2a0-354ef249ef31.webp`
 
 Status: **Alle vier Blätter freigegeben** (Rinaldo, 2026-12-29). Jetzt je Figur Stimmungs- und Freizeitbild mit dem neuen Blatt als Vorlage. Noch nichts auf `main`.
+
+### Stimmungsbilder 2026-12-29 (neue Blätter als Vorlage, nicht freigegeben)
+
+- 37 Zhou Wei: Blatt neu, Buch-Ort Operation Red Veil S. 6; Regen,
+  Fenster, Brief und Jade-Knopf. `...-c3b743bf-e487-4cda-a644-7598a723bbf3.webp`
+- 32 Andrade: Blatt neu, Buch-Ort Operation Icestorm S. 3; Terrasse,
+  Holo-Tabelle, Befehl. `...-d1d4d879-a280-4af7-bbad-1f544f17c90d.webp`
+- 55 Vivian Cross (Kestrel, keine ORC-Vorlage): Blatt neu, Buch-Ort
+  Operation Crimson Stone, Titel/Ort; Shinju-Konvoi, Kompass.
+  `...-2220a864-642c-4d44-9b04-ae0858a2f31f.webp` (Flagge mit Pseudo-Emblem)
+- 8 Ithil: Blatt neu, Buch-Ort RPG Corebook S. 309; Nachtregen,
+  Dschungel, Phiole. `...-b2a5e4e3-ea1c-4c52-b419-d5f5461e6e52.webp`
