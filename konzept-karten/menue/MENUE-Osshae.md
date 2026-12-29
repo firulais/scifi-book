@@ -25,7 +25,8 @@ Kopfzeile je Block: `## Gruppe | Titel | English | Icon | Farbe | Zahl | Unterze
 ### Was der Feind darf
 - Auf den Marker **nicht schießen**. Er muss erst entdecken.
 - Gegen den Marker reagiert er nur mit Discover, Dodge, Look Out! oder Reset.
-- Mimetism: Abzug beim Entdecken und Zielen (−3 oder −6, in den Army-Daten nachsehen).
+- **Mimetism −6:** so viel Abzug hat der Feind beim Entdecken und Zielen.
+- Greifst du aus dem Marker an (**Surprise Attack**), würfelt das Ziel seine Reaktion mit **−3**.
 
 ### Der Marker bleibt bei
 **Move**, **Idle**, **Cautious Movement**.
@@ -97,6 +98,8 @@ Nur weiterklettern. Keine Reaktion, keine Deckung.
 | **24–40″** | **15** | **12** |
 | 40–96″ | 12 | 9 |
 
+Aus Marker oder versteckt, in deinem Zug: Das Ziel würfelt **−3**.
+
 ### Zwei Arten zu schießen
 | | Hit Mode | Blast Mode |
 |---|---|---|
@@ -122,6 +125,8 @@ Berührt die Schablone einen Kameraden oder Neutralen, entfällt der Schuss.
 Ziel rettet je Treffer: ≤ **7 + ARM**, in Deckung +3.
 
 Die 4 Würfel darfst du auf mehrere Ziele verteilen, alle vom selben Punkt.
+
+Aus Marker oder versteckt, in deinem Zug: Das Ziel würfelt **−3**.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤16 | WIP-Wurf, Marker weg | Da ist ein getarnter Feind | WIP:13 | KURZ | -
 | Entfernung | offen | in Deckung |
@@ -217,3 +222,14 @@ Bis zum Ende dieses Spielerzuges handelt er normal weiter.
 - Eine weitere Wunde: sofort tot.
 - Kein Arzt kann ihn mehr heilen.
 - Shock-Munition: Dogged wirkt nicht.
+
+## Mir passiert etwas | Als Embryo überleben | Shasvastii | idle | violett | 1 | bewusstlos, aber zählt noch | Ich bin bewusstlos | - | - | -
+### Darf ich?
+In dem Moment, in dem er bewusstlos wird, ansagen.
+
+### Wirkung
+- Statt „bewusstlos“ liegt ein Embryo-Marker.
+- Für Rückzug und Missionsziele zählt er während des Spiels weiter mit.
+- Am Spielende gilt das nicht mehr.
+
+Werte dieser Karten: Infinity Army 7.3.0, geprüft 29.12.2026.
