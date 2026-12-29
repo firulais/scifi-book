@@ -95,6 +95,21 @@ Weitere Fehler aus dem Abend:
 - **Nur das Falsche genannt:** Beim Nachbessern ging Richtiges verloren. Immer
   "alles andere bleibt genau so" dazuschreiben.
 
+## Vorlagen aus den Infinity-Büchern
+
+| Bildart | Vorlage mitgeben | Aufgabe der Vorlage |
+|---|---|---|
+| Charakterblatt | passende Abbildung aus den Büchern | Einheit, Rüstung, Ausrüstung, Kleidung der Fraktion |
+| Stimmungsbild | Referenzblatt jeder Figur im Bild, dazu Buchabbildung zu Ort oder Situation | Blatt: nur Identität. Buch: nur Welt, Architektur, Technik |
+| Freizeitbild | Referenzblatt der Figur, bei Bedarf Buchabbildung zum Ort | wie oben |
+
+- Jede Vorlage bekommt im Prompt ihre Aufgabe genannt ("nur für ...").
+- Die Buchbilder geben die Welt vor. Sie werden nicht nachgemalt: keine
+  übernommene Komposition, keine offiziellen Figuren, Logos oder Schriftzüge.
+- Buchseiten und Ausschnitte daraus kommen nicht ins Git. Notiert werden nur
+  Buch und Seite.
+- Fehlt ein Buch oder eine passende Abbildung, sagen statt erfinden.
+
 ## Arbeitsweise
 
 - Vor dem Prompt den Eintrag der Figur in `charakterbuch/CHARAKTERBUCH.md`
