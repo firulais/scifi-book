@@ -126,3 +126,14 @@ Status: **Alle vier Blätter freigegeben** (Rinaldo, 2026-12-29). Jetzt je Figur
   `...-2220a864-642c-4d44-9b04-ae0858a2f31f.webp` (Flagge mit Pseudo-Emblem)
 - 8 Ithil: Blatt neu, Buch-Ort RPG Corebook S. 309; Nachtregen,
   Dschungel, Phiole. `...-b2a5e4e3-ea1c-4c52-b419-d5f5461e6e52.webp`
+
+### Freizeitbilder 2026-12-29 (neue Blätter als Vorlage, nicht freigegeben)
+
+- 37 Zhou Wei: Buch-Ort Operation Red Veil S. 6; Teehaus, Brief, Jade-Knopf.
+  `...-26a62270-dfb0-423f-8126-63e01571469d.webp`
+- 32 Andrade: Buch-Ort Operation Icestorm S. 3; Schwimmen 5 Uhr, Uniform am Rand.
+  `...-2f0ac871-bca0-4801-99fd-7d32acdb2ac5.webp`
+- 55 Vivian Cross (Kestrel, keine ORC-Vorlage): Buch-Ort Operation Icestorm S. 3;
+  Segelboot, Anruf, Kompass. `...-9d37bae7-cfbd-4e5b-827a-645aea1ffdd1.webp`
+- 8 Ithil: Buch-Ort RPG Corebook S. 309; Regen, Phiole, Menschen in der Ferne.
+  `...-cfbefcc4-5e0d-4079-be1b-b576d4e09e60.webp`
