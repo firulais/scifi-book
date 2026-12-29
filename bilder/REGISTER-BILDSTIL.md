@@ -144,3 +144,12 @@ Querformat 1600×760, Referenzblätter der Figuren plus Buchabbildung
 zum Ort. Vor §19 Mara in leichter Rüstung, nicht ORC; §37/§49 Mara in
 ORC. Sela §7 ohne PanO-Uniform, ohne Waffe im Anschlag. Erst nach
 Rinaldos Freigabe hochladen, Kontaktbogen mit §-Nummern zeigen.
+
+Ergebnisse lokal (1600×760), Kontaktbogen gezeigt, Freigabe offen:
+§7 `...-cf94e2ed-...webp`, §13 `...-4d7424c5-...webp`,
+§19 `...-f0d85823-...webp`, §31 `...-2b2ab8fe-...webp`,
+§37 `...-a4ad51e9-...webp`, §43 `...-495fc28a-...webp`,
+§49 `...-991c0349-...webp`, §56 `...-920ec42d-...webp`.
+Buch-Ort: Operation Icestorm S. 3; ORC-Rüstung HSN3 S. 114.
+Anmerkungen: §19 kleine Pseudo-Schrift auf Papieren, §49 Mara mit
+großer Waffe, §56 Rüstung geschlossen stehend, Marke kaum sichtbar.
