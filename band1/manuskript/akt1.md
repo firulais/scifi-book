@@ -2,7 +2,7 @@
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Mara: WIP 12); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe ist eine Zahl und beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3 auf den Wurf.*
 
 ## 1
 
@@ -48,7 +48,7 @@ Mara spürte die Dienstmarke ihres Vaters in der Tasche, kalt durch den Stoff. S
 
 „Leutnant.“ Ibarra klang, als hätte er seit zwei Tagen nicht geschlafen. Vielleicht hatte er das auch nicht. „Problem am Hafen von Porto Azul. Container, Zollplombe, ALEPH sagt leer und sauber. Unsere Sensoren sagen warm. Siebenunddreißig Grad. Du schaust dir das an. Jetzt.“
 
-ALEPH sagte das, also stimmte es in den Akten, und was in den Akten stimmte, war für viele schon die Wahrheit. Die künstliche Intelligenz wachte über Verkehr, Häfen, Krankenhäuser und Kriege, freundlich wie eine Mutter, die alle Briefe las, und wenn sie etwas prüfte, hieß das Audit: höflich im Ton, unerbittlich in der Sache, eine Rechnung, die man nicht wegdiskutieren konnte. Mara vertraute ALEPH ungefähr so weit, wie man Wetter vertraute — es war da, es war mächtig, und es fragte nie, wen es nass machte.
+ALEPH sagte das, also stimmte es in den Akten, und was in den Akten stimmte, war für viele schon die Wahrheit. Die künstliche Intelligenz wachte über Verkehr, Häfen, Krankenhäuser und Kriege, freundlich wie eine Mutter, die alle Briefe las, und wenn sie etwas prüfte, hieß das Audit: freundlich im Ton und in der Sache ohne Nachgeben, eine Rechnung, die man nicht wegdiskutieren konnte. Mara vertraute ALEPH ungefähr so weit, wie man Wetter vertraute — es war da, es war mächtig, und es fragte nie, wen es nass machte.
 
 Mara sah zu Tomas. Er untersuchte den Regen, als wäre er ein Gutachten.
 
@@ -56,7 +56,7 @@ Mara sah zu Tomas. Er untersuchte den Regen, als wäre er ein Gutachten.
 
 „Dein Bruder hat eine Schwester, die ihren Job macht, damit er seine Medikamente bekommt. Zwanzig Minuten, Mara. Denis und Lina sind unterwegs.“
 
-Das war Ibarra: Er traf immer die Stelle, die stimmte, und deshalb schmerzte. Mara wusste, was Tomas' Behandlung kostete. Sie wusste auch, was ihr Sold davon deckte und was nicht. Schulden hatten in ihrer Familie keine Stimme; sie standen nur in der Küche und warteten.
+Mara wusste, was Tomas' Behandlung kostete. Sie wusste auch, was ihr Sold davon deckte und was nicht. Schulden hatten in ihrer Familie keine Stimme; sie standen nur in der Küche und warteten.
 
 „Was ist drin?“
 
@@ -74,7 +74,7 @@ Sie legte auf. Tomas nickte, als hätte sie eine Prüfung bestanden, die er ihr 
 
 „Komm, ich setze dich zu Hause ab.“
 
-„Nein. Du fährst direkt. Ich nehme den Bus wie ein erwachsener Mann mit einer kaputten linken Seite.“ Er lächelte wieder, dieses falsche, tapfere Lächeln. „Einfach zurückkommen, ja? Nicht wie Papa.“
+„Nein. Du fährst direkt. Ich nehme den Bus wie ein erwachsener Mann mit einer kaputten linken Seite.“ Er lächelte wieder, dieses falsche, tapfere Lächeln. „Einfach zurückkommen, ja? Ganz einfach zurückkommen.“
 
 Mara versprach es. Beide wussten, was Versprechen in dieser Familie wert waren. Aber sie nahm sein Wort mit, und er ihres, und für einen Abend musste das reichen.
 
@@ -94,11 +94,11 @@ Sie fuhr ihn nach Hause, in die kleine Wohnung über der geschlossenen Werkstatt
 
 „Sie ist gegangen, bevor ich es tun konnte. Fortschritt.“ Er sah auf seine linke Hand, die auf der Decke lag und leicht bebte. „Manchmal denke ich, mein Körper kündigt mir. Ohne Frist. Ohne Abfindung.“
 
-Mara setzte sich zu ihm, bis er auf dem Sofa einschlief. Erst dann las sie Ibarras Nachricht: Container am Hafen. Zollplombe. Warm. Darunter nur ein Satz: *Wenn du das nächste Mal wegdrückst, such dir einen anderen Bruder. Deiner braucht dich.*
+Mara setzte sich zu ihm, bis er auf dem Sofa einschlief. Erst dann las sie Ibarras Nachricht: Container am Hafen. Zollplombe. Warm. Darunter nur ein Satz: *Drück mich noch einmal weg, und du erklärst deinem Bruder, wer seine Medikamente zahlt.*
 
 Sie hasste Ibarra dafür, dass er recht hatte. Sie hasste sich dafür, dass sie es wusste. Aber Tomas schlief ruhig, die Hand offen, und sie hatte eine Stunde Menschsein gestohlen, die ihr niemand zurückgeben würde. Jetzt musste sie dafür zahlen: mit Verspätung.
 
-Mara erinnerte sich an die Ausbildung, in der Paradiso kein Ort gewesen war, sondern ein Wort auf Folien: Front, Verlustlisten, Sepsoris-Angst in jeder Akte. Niemand in ihrem Kurs war dort gewesen. Alle hatten so getan, als wüssten sie, wie es sich anfühlte. Jetzt stand sie im Regen von Porto Azul und wusste nur: Wer einen Cube hatte, starb anders als die Menschen ohne.
+Mara erinnerte sich an die Ausbildung, in der Paradiso kein Ort gewesen war, sondern ein Wort auf Folien: Paradiso war die umkämpfte Frontwelt, auf der die Menschheit gegen die Combined Army stand, mit Verlustlisten statt Siegesmeldungen. Und in jeder Akte stand die Sepsoris-Angst, die Angst vor der Waffe der EI, die nicht Körper tötete, sondern Willen, und Menschen zu Marionetten machte, die lächelten und gehorchten. Niemand in ihrem Kurs war dort gewesen. Alle hatten so getan, als wüssten sie, wie es sich anfühlte. Jetzt saß sie in Tomas' stiller Wohnung, der Regen nur noch ein Geräusch vor dem Fenster, und wusste nur: Wer einen Cube hatte, starb anders als die Menschen ohne.
 
 **[Weiter → 7]**
 
@@ -122,7 +122,7 @@ Da war er wieder, der Vater, zwischen ihnen wie ein dritter Mensch. Mara nahm To
 
 „Geh“, sagte Tomas. „Aber merk dir: Silk ist kein Wunder. Es ist eine Rechnung. Irgendwer zahlt immer.“
 
-Sie würde den Satz am Hafen wieder hören, in einer anderen Stimme. Noch wusste sie das nicht. Sie wusste nur, dass ihr Bruder recht hatte und dass Recht haben nichts bezahlte.
+Sie würde den Satz am Hafen wieder hören, in einer anderen Stimme. Noch wusste sie das nicht. Sie wusste nur, dass ihr Bruder recht hatte und dass Recht haben nichts bezahlte. Dann kam Ibarras Einsatzbefehl aufs Comlog: Container am Hafen von Porto Azul, Reihe neun, Zollplombe, ALEPH meldete leer und sauber, die Sensoren meldeten siebenunddreißig Grad — Denis und Lina seien unterwegs, sie solle sich das jetzt ansehen und sich melden, bevor sie irgendetwas öffnete.
 
 **[Weiter → 7]**
 
@@ -148,7 +148,7 @@ Sie ging zurück in die Klinik, durch den Geruch von Desinfektionsmittel und nas
 
 Mara spürte, wie sich etwas in ihr verschob: Wissen war eine Waffe, aber auch eine Schuld. Wer etwas wusste, konnte nicht mehr so tun, als wäre er unschuldig.
 
-Draußen wartete Tomas im Regen, brav unter dem Vordach, und hob die rechte Hand. Ihr Comlog vibrierte zum dritten Mal.
+Draußen wartete Tomas im Regen, brav unter dem Vordach, und hob die rechte Hand. Ihr Comlog vibrierte zum dritten Mal: Ibarras Einsatzbefehl, Container am Hafen von Porto Azul, Reihe neun, Zollplombe, ALEPH meldete leer und sauber, die Sensoren meldeten siebenunddreißig Grad — Denis und Lina seien unterwegs, sie solle sich das jetzt ansehen und sich melden, bevor sie irgendetwas öffnete.
 
 **[Weiter → 7]**
 
@@ -164,11 +164,11 @@ Seitdem hatte sie Rituale statt Glauben: die Dienstmarke in der Tasche, Tee, die
 
 „Du auch.“
 
-„Immer, wenn du still wirst.“ Er stieß sie leicht mit der rechten Schulter an. „Er wäre stolz. Und wütend. Beides gleichzeitig, wie immer.“
+„Immer, wenn du still wirst.“ Er stieß sie leicht mit der rechten Schulter an. „Er wäre stolz. Und wütend. Stolz und Wut in einem Atemzug, wie immer.“
 
 Mara atmete aus. Der Regen, die Klinik, der Anruf, der Bruder: Alles war da, nichts wurde leichter, aber es wurde klarer. Sie war nicht ihr Vater. Sie würde Fragen stellen, bevor sie gehorchte. Das war ihr Versprechen an einen Toten, und vielleicht auch an sich selbst.
 
-Dann nahm sie Tomas' Tasche und ging zum Wagen. Das Comlog vibrierte. Diesmal würde sie rangehen — aber zu ihren Bedingungen.
+Dann nahm sie Tomas' Tasche und ging zum Wagen. Das Comlog vibrierte: Ibarras Einsatzbefehl, Container am Hafen von Porto Azul, Reihe neun, Zollplombe, ALEPH meldete leer und sauber, die Sensoren meldeten siebenunddreißig Grad — Denis und Lina seien unterwegs, sie solle sich das jetzt ansehen und sich melden, bevor sie irgendetwas öffnete. Diesmal würde sie rangehen — aber zu ihren Bedingungen.
 
 **[Weiter → 7]**
 
@@ -184,9 +184,11 @@ Denis Adeyemi wartete unter einer Plane, das Deck unter dem Arm, müde wie ein a
 
 „Hier.“ Lina Park, neunzehn, neu, zu mutig, trat aus dem Schatten eines Stapels. Im Helm steckte, unsichtbar für alle außer ihr, das Foto ihrer Freundin June. „Container steht Reihe neun. Plombe intakt. ALEPH sagt leer. Sensor sagt siebenunddreißig Grad und —“ Sie schluckte. „Er pulsiert, Leutnant. Langsam. Wie ein Herz, das sich Mühe gibt, leise zu sein.“
 
+ALEPH war die künstliche Intelligenz, die über die Human Sphere wachte: Sie lenkte Verkehr und Häfen, prüfte Akten und Krankenhäuser, verhinderte Kriege und las, bildlich gesprochen, alle Briefe. Wenn ALEPH einen Container für leer und sauber erklärte, stimmte das in den Akten — und was in den Akten stimmte, war für viele schon die Wahrheit, selbst wenn ein Sensor daneben siebenunddreißig Grad meldete. Mara vertraute ALEPH ungefähr so weit, wie man Wetter vertraute: Es war da, es war mächtig, und es fragte nie, wen es nass machte.
+
 Fusilierin — so hieß bei ihnen die einfache Infanteristin, das Rückgrat jeder Truppe, ausgebildet für alles und bezahlt für wenig. Die Alten sagten, ein Fusilier sei der Mensch, der noch da sei, wenn die Spezialisten schon Pläne machten, und Lina, neunzehn und zu mutig, wollte genau dieser Mensch sein. Mara hätte sie am liebsten nach Hause geschickt und brauchte sie zugleich hier, was vermutlich die ehrlichste Beschreibung von Führung war, die sie kannte.
 
-Mara sah die Reihe entlang. Der Container war nichts Besonderes: Rost, ein verblasstes Kliniklogo, eine Zollplombe, die glänzte wie ein neues Schloss an einer alten Tür. Genau das machte ihn verdächtig. In Porto Azul war nichts sauber ohne Grund. Die anderen waren auch da, irgendwo zwischen den Reihen, und Mara kannte sie kaum besser als die Namen auf einer Dienstliste.
+Mara sah die Reihe entlang. Der Container war nichts Besonderes: Rost, ein verblasstes Kliniklogo, eine Zollplombe, die glänzte wie ein neues Schloss an einer alten Tür. Genau das machte ihn verdächtig. In Porto Azul war nichts sauber ohne Grund. Denis blieb unter der Plane bei seinem Deck, Lina an der Ecke des Stapels, wo sie Reihe neun und die Kreuzung zugleich im Blick hatte — mehr Leute hatte Mara nicht, und mehr durfte es offiziell auch nicht geben.
 
 „Mission“, sagte Mara. „Observieren, öffnen oder besorgen, was uns Antworten gibt. Ibarra will eine Antwort, keine Leiche und keinen Skandal. Verstanden?“
 
@@ -196,7 +198,7 @@ Mara sah die Reihe entlang. Der Container war nichts Besonderes: Rost, ein verbl
 
 Denis nickte langsam. Er hatte einmal eine Aufzeichnung auf Befehl gelöscht und später erfahren, wen sie entlastet hätte. Seitdem führte er ein Notizbuch aus Papier. Niemand wusste davon außer Aisha, und die fragte nicht.
 
-Mara musste wählen, wie sie anfingen. Jede Art hatte ihren Preis.
+Mara musste wählen, wie sie anfingen. Jede Art kostete etwas anderes.
 
 **[1]** Observieren: Denis an die Hafen-Kameras, Team wartet im Regen. [Information: Kameralücken; Zeit −1] → 8
 **[2]** Lina schickt Erkundung um den Container, leise und nah. [Information: Spuren; Risiko: Lina] → 9
@@ -222,7 +224,7 @@ Lina starrte auf den Container. „Dann klopfen wir?“
 
 Als hätte jemand sie gehört, klopfte es von innen. Dreimal. Pause. Dreimal. Nicht panisch. Abgemessen, wie ein Code, den man Kindern beibringt, damit sie im Dunkeln nicht schreien.
 
-Mara spürte, wie ihr Herz antwortete, bevor ihr Verstand es erlaubte. Tomas' Satz fiel ihr ein: Irgendwer zahlt immer.
+Mara spürte, wie ihr Herz antwortete, bevor ihr Verstand es erlaubte. Sie dachte an Tomas, an seine Behandlung, an die Rechnungen zu Hause: Irgendwer zahlte immer, das wusste sie aus der eigenen Küche.
 
 „Niemand schießt“, sagte sie. „Niemand öffnet ohne meinen Befehl. Wir wissen jetzt: Da ist jemand. Oder etwas, das jemanden braucht.“
 
@@ -260,7 +262,7 @@ Als Lina zurückkam, hielt sie das Boot wie etwas Zerbrechliches und ihre Waffe 
 
 „ALEPH sagt sauber. Entweder ist ALEPH blind, oder jemand hat ihm die Augen zugehalten, oder —“ Denis öffnete die Augen. „Oder ALEPH sieht es und findet es richtig so. Das wäre das Schlimmste, oder? Eine KI mit Gewissen wäre unberechenbar. Eine mit Verfahren ist es auch, nur höflicher.“
 
-Mara dachte an das Audit, von dem man in der Truppe flüsterte: eine Stimme im System, höflich, unerbittlich, manchmal falsch. Niemand wusste, ob sie urteilte oder nur prüfte. Vielleicht war das dasselbe, nur ohne Herz.
+Mara dachte an das Audit, von dem man in der Truppe flüsterte: eine Stimme im System, freundlich, ohne Nachgeben, manchmal falsch. Niemand wusste, ob sie urteilte oder nur prüfte. Vielleicht war das dasselbe, nur ohne Herz.
 
 „Rui Almeida“, sagte sie. „Merk dir den Namen.“
 
@@ -300,7 +302,7 @@ Denis, der mithörte, sagte nichts. Er kannte Schulden bei Leuten ohne Mahnungen
 
 ## 12
 
-Ithil lag im Regen und lernte die Menschen.
+Ithil lag im Regen und lernte die Menschen. Sie war Shasvastii, Angehörige eines nichtmenschlichen Volkes, das seine Zellen im Verborgenen operieren ließ, in Tarnung und Schweigen, und das seine Toten nicht vergaß, weil Vergessen für ein Volk, das ums Überleben kämpfte, ein zweiter Tod war.
 
 Sie war jung, erste Mission, und alles an dieser Welt war zu laut, zu hell, zu nah. Die Menschen rochen nach Regen, Metall und Angst. Die große Frau mit der ruhigen Stimme — die Anführerin — roch nach Tee und Trauer. Der Mann mit dem Gerät roch nach Kindern und Müdigkeit. Die Jüngste roch nach Mut, der noch nicht wusste, was er kostete.
 
@@ -310,7 +312,7 @@ Sie war jung, erste Mission, und alles an dieser Welt war zu laut, zu hell, zu n
 
 Sshae war alt genug, Verluste zu zählen. Sie führte, weil niemand sonst die Namen der Toten aussprach. Was sie von den Befehlen hielt, sagte sie nicht. Ihr Partner war tot, ihr Kind weit weg, Nachrichten selten.
 
-„Wir beobachten nur“, sagte Sshae. „Der Container ist nicht unser Auftrag. Er ist unser Zeuge.“ Der Rest war auch da, weit genug im Schatten, dass niemand sie mitzählte, und Sshae nannte keinen von ihnen beim Namen.
+„Wir beobachten nur“, sagte Sshae. „Der Container ist nicht unser Auftrag. Er ist unser Zeuge.“
 
 „Und wenn das Kind darin stirbt?“
 
@@ -326,19 +328,23 @@ Unten klopfte es dreimal. Ithil klopfte, ohne nachzudenken, leise gegen den nass
 
 Das Klopfen kam wieder. Dreimal. Pause. Dreimal. Dann nichts, als hätte drinnen jemand den Atem angehalten und warte auf eine Antwort, die über Leben entschied.
 
-Mara legte die Hand an den Container. Der Stahl war warm wie eine Stirn mit Fieber. Sie dachte an Tomas, an seine linke Hand, an Selins Klinik ohne Namen, an Ibarras Pause am Telefon, die zu lang gewesen war.
+Mara legte die Hand an den Container. Der Stahl war warm wie eine Stirn mit Fieber. Sie dachte an Tomas, an seine linke Hand und an das, was man sich in Porto Azul über eine Klinik ohne Namen erzählte.
 
-Selins Klinik ohne Namen war der Ort, an den Leute gingen, wenn ein offizielles Krankenhaus zu viele Fragen stellte oder zu viel Geld verlangte: kein Schild, keine Zulassung an der Wand, nur Suppe, Desinfektion und Hände, die halfen, bevor sie rechneten. Und irgendwo in dieser Stadt lag Silk bereit oder wurde gehandelt, der Stoff, aus dem neue Körper für alte Erinnerungen und Heilung für Reiche gemacht wurden, zu Preisen, die Familien ruinierten. Wer Silk hatte, entschied, wer weiterlebte; wer keins hatte, betete oder zahlte, und Mara kannte beide Sorten Beten aus der eigenen Küche.
+Die Klinik ohne Namen war der Ort, an den Leute gingen, wenn ein offizielles Krankenhaus zu viele Fragen stellte oder zu viel Geld verlangte: kein Schild, keine Zulassung an der Wand, nur Suppe, Desinfektion und Hände, die halfen, bevor sie rechneten. Und irgendwo in dieser Stadt lag Silk bereit oder wurde gehandelt, der Stoff, aus dem neue Körper für alte Erinnerungen und Heilung für Reiche gemacht wurden, zu Preisen, die Familien ruinierten. Wer Silk hatte, entschied, wer weiterlebte; wer keins hatte, betete oder zahlte, und Mara kannte beide Sorten Beten aus der eigenen Küche.
+
+Und wer einen Cube hatte, starb anders als die Menschen ohne: Der Cube, klein wie ein Daumennagel im Nacken, speicherte, wer man war — Erinnerungen, Persönlichkeit, das Muster eines Lebens —, damit man in einem neuen Körper aus Silk aufwachen und es Wiederkehr nennen konnte, wenn der alte aufgab. Für Leute mit Geld und Rang war das Technik. Für alle anderen war es eine Tür, die sich nur einmal schloss, und Mara wusste noch nicht, auf welcher Seite dieser Tür die Stimme im Container stand.
+
+Was Mara nicht wusste: Über den Stapeln, reglos im Regen, lagen Beobachter, die sie nicht sah — Shasvastii, ein nichtmenschliches Volk, dessen Zellen im Verborgenen operierten, in Tarnung und Schweigen, und das seine Toten beim Namen nannte, weil Vergessen für sie ein zweiter Tod war. Sie beobachteten nur. Noch.
 
 „Wir antworten“, sagte sie. „Aber vorsichtig. Denis, wie lange, bis die Hafenwache ihre Runde dreht?“
 
 „Zwölf Minuten. Wenn niemand Alarm schlägt. Wenn ALEPH weiter wegsieht. Wenn der Regen uns deckt.“ Denis sah auf sein Deck. „Viele Wenns, Mara. Das ist kein Plan, das ist ein Gebet mit Zahlen.“
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob die Runde ausbleibt. Vorteile: Gespräche und Informationen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Alarmstufe +1. Der Weg bleibt derselbe — die Lage nicht.*
+*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob die Runde ausbleibt. Vorteile: Gespräche und Informationen (+3 je Vorteil, höchstens +6). Die Alarmstufe beginnt bei 1; je Alarmstufe über 1 gilt −3. Gelungen: Zeit +1. Misslungen: Alarmstufe +1. Der Weg bleibt derselbe — die Lage nicht.*
 
-Lina stand mit dem Holzboot oder mit leeren Händen da, je nachdem, welchen Weg sie gegangen waren, und sah Mara an. „Leutnant, wenn da ein Kind ist —“
+Lina hielt das kleine Holzboot fest, das sie am Container aus einer Pfütze gefischt hatte, nass und ganz, und sah Mara an. „Leutnant, wenn da ein Kind ist —“
 
-„Dann holen wir es raus. Wenn da eine Waffe ist, auch. Wenn da beides ist, wird es ein langer Abend.“ Mara hob die Hand und klopfte zurück. Zweimal. Pause. Einmal. *Wir hören dich. Wir sind nicht die, vor denen du dich versteckst.*
+„Dann holen wir es raus. Wenn da eine Waffe ist, auch. Wenn da ein Kind und eine Waffe sind, wird es ein langer Abend.“ Mara hob die Hand und klopfte zurück. Zweimal. Pause. Einmal. *Wir hören dich. Wir sind nicht die, vor denen du dich versteckst.*
 
 Drinnen bewegte sich etwas. Ein Kratzen, ein Flüstern, dann eine Frauenstimme durch den Stahl, gedämpft und klar zugleich:
 
@@ -402,7 +408,7 @@ Mara wusste, dass Alarmstufe und Vorschrift und Ibarra jetzt alle zugleich in ih
 
 ## 16
 
-Rui Almeida kam durch den Regen wie ein Mann, der zu seiner eigenen Verhandlung geht und das Urteil schon kennt. Kein Schirm. Die Jacke offen. In der Hand ein Schlüsselchip, den er so fest hielt, dass die Knöchel weiß wurden.
+Rui Almeida stand schon im Regen, als Mara ihn zur Tür rief, wie ein Mann, der zu seiner eigenen Verhandlung geht und das Urteil schon kennt. Kein Schirm. Die Jacke offen. In der Hand ein Schlüsselchip, den er so fest hielt, dass die Knöchel weiß wurden.
 
 „Ich habe nur die Plombe gesetzt“, sagte er, bevor Mara etwas fragte. „Sie haben gesagt, Medizin. Für ein Kind. Die Papiere — ich habe sie nicht geprüft. Ich habe das Geld genommen. Für die Miete. Für das Baby. Für —“ Er weinte jetzt offen, ohne Scham, wie Kinder weinen. „Meine Frau weiß nichts. Bitte. Sie weiß nichts.“
 
@@ -466,7 +472,7 @@ Vorn hörte das Klopfen aus dem Container und, ohne es zu wollen, summte er zwei
 
 ## 19
 
-Die Tür stand einen Spalt offen, oder die Stimme kam durch den Stahl, oder Rui hielt den Code wie eine Hostie — je nach Weg war es anders, aber das Ergebnis war dasselbe: Yara sprach, und sie hörten zu.
+Die Tür stand einen Spalt offen, und Yara sprach, und sie hörten zu. Rui Almeida, der Zollbeamte, dessen Name an der Plombe stand, war inzwischen eingetroffen: Mara hatte ihn rufen lassen, und er war durch den Regen gekommen, ohne Schirm, und stand jetzt abseits bei den Stapeln, den Schlüsselchip in der Faust, als wartete er auf ein Urteil, das niemand aussprach.
 
 „Mein Sohn heißt Noa“, sagte sie. „Neun Jahre. Er baut Boote aus Holz, die nicht schwimmen, und ist stolz darauf. Sein Cube ist beschädigt seit dem Unfall auf dem Schiff. Die Nomaden haben mir geholfen, so weit sie konnten. Eure Leute hätten mich verhaftet. Die Klinik ohne Namen sagt: Silk oder Abschied. Also habe ich Silk besorgt. Oder Silk hat mich besorgt. Ich weiß nicht mehr, wer wen gekauft hat.“
 
@@ -476,7 +482,7 @@ Die Tür stand einen Spalt offen, oder die Stimme kam durch den Stahl, oder Rui 
 
 Lina hatte Tränen in den Augen und wischte sie wütend weg, als wäre Weinen ein Dienstvergehen. Denis sah zu Boden. Er dachte an seine Jüngste, an die Behandlung, an Schulden, die man mit Unterschriften bezahlte.
 
-Mara dachte an Tomas: *Silk ist kein Wunder. Es ist eine Rechnung.*
+Mara dachte an Tomas und seine Behandlung und daran, dass Silk kein Wunder war, sondern eine Rechnung, die irgendwer bezahlte.
 
 „Was brauchst du?“, fragte sie.
 
@@ -628,7 +634,7 @@ Die Frage hing zwischen ihnen wie ein Messer, das beide sahen. Mara dachte an di
 
 Denis sah weg. Lina hielt den Atem an. Rui flüsterte ein Gebet oder eine Rechnung, man hörte keinen Unterschied.
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob Ibarra Zeit gibt. Vorteile: Ein ehrliches Gespräch, Ruis Name oder Denis' Daten (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, Ruf +1. Misslungen: Alarmstufe +1, Ibarra kommt selbst. Der Weg bleibt derselbe.*
+*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob Ibarra Zeit gibt. Vorteile: Ein ehrliches Gespräch, Ruis Name oder Denis' Daten (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, Ruf +1. Misslungen: Alarmstufe +1, Ibarra kommt selbst. Der Weg bleibt derselbe — die Lage nicht.*
 
 „Geben Sie mir zwanzig Minuten“, sagte Mara. „Dann bekommen Sie eine Antwort, die stimmt.“
 
@@ -776,7 +782,7 @@ Sie hatte recht. Jede Art zu öffnen sagte etwas anderes: über Vertrauen, über
 
 Rui kniete vor dem Schloss wie vor einem Altar, an dem er nicht mehr beten durfte. Seine Finger fanden die Tasten blind. „Code eins“, flüsterte er. „Code zwei. Wenn ich mich vertippe, meldet die Plombe einen Diebstahl. Dann kommt die Wache, und alles ist vorbei.“
 
-„Dann vertipp dich nicht“, sagte Denis sanft. „Atme. Deine Frau singt dem Baby vor. Du öffnest eine Tür. Beides ist Fürsorge, nur seins ist hübscher.“
+„Dann vertipp dich nicht“, sagte Denis sanft. „Atme. Deine Frau singt dem Baby vor. Du öffnest eine Tür. Das eine wie das andere ist Fürsorge, nur seins ist hübscher.““
 
 Mara stellte ihr Comlog auf stumm, bevor es wieder vibrieren konnte.
 
@@ -834,7 +840,7 @@ Yara stand neben dem Behälter, eine Hand darauf, als könnte sie ihn mit ihrem 
 
 „Ja.“ Yara nickte müde. „Das sagen alle. Irgendwann glauben sie, die Ware sei der Mensch.“
 
-Die Tür öffnete sich. Noa atmete. Der Behälter summte. Mara wusste, dass beides real war und dass Realität keine Gnade kannte.
+Die Tür öffnete sich. Noa atmete. Der Behälter summte. Mara wusste, dass Kind und Behälter real waren und dass Realität keine Gnade kannte.
 
 **[Weiter → 37]**
 
@@ -866,7 +872,7 @@ Von oben sah die offene Tür aus wie ein Mund, der endlich atmete.
 
 Ithil lag auf dem Containerstapel und vergaß fast zu atmen, als die Menschen zurücktraten und die Mutter selbst öffnete. Kein Sturmangriff. Keine Festnahme. Nur nasse Schuhe, gesenkte Waffen, ein Holzboot. „Sie lernen“, flüsterte sie.
 
-„Oder sie zögern“, sagte Sshae. „Beides sieht von oben gleich aus.“
+„Oder sie zögern“, sagte Sshae. „Von oben sieht das eine aus wie das andere.“
 
 Ihre Tarnung machte sie zu Regen auf Stahl.
 
@@ -892,7 +898,7 @@ Yara saß auf der Decke, Noa halb in ihrem Schoß, der Behälter summend daneben
 
 „Er wird schwächer“, sagte Yara. „Seht ihr? Die Lippen. So war es auf dem Schiff, bevor —“ Sie brach ab und legte die Stirn an Noas Haar. „Ich brauche den Arzt. Jetzt. Nicht in zwanzig Minuten, wenn dein Hauptmann kommt und entscheidet, was für Menschen ihr seid.“
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob Noa stabil bleibt, bis sie sich bewegen. Vorteile: Ruis Weg, Denis' Daten oder Yaras Vertrauen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Noa wird schwächer, Alarmstufe +1. Der Weg bleibt derselbe.*
+*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob Noa stabil bleibt, bis sie sich bewegen. Vorteile: Ruis Weg, Denis' Daten oder Yaras Vertrauen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Noa wird schwächer, Alarmstufe +1. Der Weg bleibt derselbe — die Lage nicht.*
 
 Mara spürte die Uhr wie eine Hand im Nacken. Ibarra kam. Die Wache drehte ihre Runde. ALEPH schwieg oder sah weg.
 
@@ -902,7 +908,7 @@ Die Nomads, von denen Yara gesprochen hatte, lebten auf drei riesigen Schiffen u
 
 „Und wenn dein Hauptmann fragt?“, sagte Yara.
 
-„Dann lüge ich oder ich sage die Wahrheit. Beides kostet. Ich entscheide, wenn ich sein Gesicht sehe.“
+„Dann lüge ich oder ich sage die Wahrheit. Jede Antwort kostet. Ich entscheide, wenn ich sein Gesicht sehe.“
 
 Noa öffnete die Augen. „Mama, das Boot ist trocken.“
 
@@ -970,9 +976,9 @@ Die Stimme verstummte. Denis starrte auf sein Deck. „Sie weiß es. Sie weiß e
 
 Yara strich Noa über das Haar. „Nach dem Unfall haben uns die Nomads aufgenommen.“
 
-Die Nomads lebten auf drei riesigen Schiffen und gehörten keiner Nation, was die Nationen ihnen nie verziehen. Sie waren Händler, Techniker, Flüchtlinge, Schmuggler und Familie in einem, laut, stolz und allergisch gegen Befehle. Wer bei den Nomads Zuflucht fand, fand Menschen, die teilten, was sie hatten, und stritten, als wäre es ein Sport. Yara hatte dort gelernt, dass Freiheit auch bedeutete, allein zu entscheiden, wenn ein Kind starb.
+Die Nomads auf ihren drei Schiffen hatten sie aufgenommen wie Familie — und Yara hatte dort gelernt, dass Freiheit auch bedeutete, allein zu entscheiden, wenn ein Kind starb.
 
-„Sie haben getan, was sie konnten“, sagte Yara. „Aber Silk haben sie nicht. Oder nicht genug. Mei-Lin Zhao hat mir den Weg gezeigt. Händlerin aus Yu Jing, verkauft beiden Seiten, gehört keiner. Sie sagte: Porto Azul, Klinik ohne Namen, Dr. Haddad. Er rettet und verkauft, beides. Aber er rettet zuerst.“
+„Sie haben getan, was sie konnten“, sagte Yara. „Aber Silk haben sie nicht. Oder nicht genug. Mei-Lin Zhao hat mir den Weg gezeigt. Händlerin aus Yu Jing, verkauft beiden Seiten, gehört keiner. Sie sagte: Porto Azul, Klinik ohne Namen, Dr. Haddad. Er rettet und verkauft in derselben Stunde. Aber er rettet zuerst.“
 
 „Und der Mann mit der Audit-Stimme?“
 
@@ -1044,7 +1050,7 @@ Lina meldete: „Wache näher. Fünf Minuten, wenn sie nicht abgelenkt werden.�
 
 Irgendwo in der Dunkelheit fiel ein Stapel leerer Kisten um, laut und harmlos. Die Wache drehte ab. Mara sah kurz zu den Stapeln hoch, wo nichts war als Regen und Stahl. Sie dachte: Danke, wer immer du bist. Und: Ich werde dich finden, wenn das vorbei ist.
 
-„Wir bewegen uns“, sagte Mara. „Aber wie? Jede Art hat ihren Preis: Zeit, Alarm, Schuld oder ein Kind, das wir tragen wie Fracht.“
+„Wir bewegen uns“, sagte Mara. „Aber wie? Jede Art kostete etwas: Zeit, Alarm, Schuld oder ein Kind, das wir tragen wie Fracht.“
 
 Yara stand auf, Noa im Arm, das Boot zwischen ihnen. „Er ist keine Fracht“, sagte sie. „Merkt euch das, wenn ihr ihn tragt.“
 
@@ -1142,7 +1148,7 @@ Er arbeitete schnell, die Finger ruhig, das Gesicht ernst. Auf seinem Deck versc
 
 Yara sah ihn an. „Und deine Frau? Weiß sie, was du nachts tust?“
 
-„Sie fragt ab heute“, sagte Denis. „Ich habe sie angerufen. Sie hat gesagt, ich soll gefälligst nach Hause kommen, damit sie mich fragen kann. Kluge Frau. Gefährliche Frau.“
+„Sie wird fragen, wenn ich nach Hause komme“, sagte Denis. „Und diesmal antworte ich, statt so zu tun, als hätte ich geschlafen. Kluge Frau. Gefährliche Frau.“
 
 Der Weg lag offen, ohne Augen. Rui führte, Mara trug oder stützte, Lina sicherte, Yara hielt Noa und den Behälter im Gleichgewicht wie eine Waage, auf der Leben lag.
 
@@ -1166,7 +1172,7 @@ Ithil folgte ihm mit den Augen. „Warum helfen wir ihnen?“
 
 „Man fragt immer. Wir antworten mit Beobachtung. Das ist wahr. Wahrheit ist auch eine Tarnung, wenn man sie richtig trägt.“
 
-Unten trug die Leutnantin oder die Mutter das Kind, der Hacker den Behälter, die Jüngste sicherte den Rücken, der Zöllner führte. Eine seltsame Familie für eine Nacht, zusammengesetzt aus Schuld, Angst und Trotz. Ithil dachte an ihre eigene Zelle, an den Regen in der Phiole, den sie jemandem versprochen hatte, und fragte sich, ob Menschen auch Andenken trugen, um nicht zu vergessen, wer sie waren.
+Unten trugen sie das Kind durch den Regen, der Hacker den Behälter, die Jüngste sicherte den Rücken, der Zöllner führte. Eine seltsame Familie für eine Nacht, zusammengesetzt aus Schuld, Angst und Trotz. Ithil dachte an ihre eigene Zelle, an den Regen in der Phiole, den sie jemandem versprochen hatte, und fragte sich, ob Menschen auch Andenken trugen, um nicht zu vergessen, wer sie waren.
 
 Vorn summte zwei Töne des falschen Kinderlieds, als Noa im Schlaf das Boot fester hielt. Diesmal verstummte er nicht sofort. Sshae hörte es und sagte nichts. Manche Schweigen waren Schutz. Manche waren ein Anfang.
 
@@ -1182,9 +1188,9 @@ Am Ende des Hafens, wo die Kameras aufhörten und die Stadt anfing, blieb Mara s
 
 Noa atmete. Der Behälter summte. Yara stand aufrecht, obwohl ihre Beine zitterten. Denis zählte Kühlwerte. Lina hielt Wache. Rui sah aus wie ein Mann, der eine Schuld gegen eine andere getauscht hatte und noch nicht wusste, ob der Kurs gut war.
 
-Ibarra trat aus dem Schatten, oder war schon da, je nach Weg. Er sah Mara an, dann Yara, dann das Kind. „Letzte Chance, Leutnant. Du kannst noch melden. Transport, Formulare, sauberer Raum. Oder du gehst weiter und trägst es.“
+Ibarra trat aus dem Schatten der Stapel. Er sah Mara an, dann Yara, dann das Kind. „Letzte Chance, Leutnant. Du kannst noch melden. Transport, Formulare, sauberer Raum. Oder du gehst weiter und trägst es.“
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob die Straße frei bleibt. Vorteile: Ruis Weg, Denis' gelöschte Kameras, Ibarras Zeugenschaft oder fremde Hilfe im Dunkeln (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Alarmstufe +1, jemand hat sie gesehen. Der Weg bleibt derselbe.*
+*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob die Straße frei bleibt. Vorteile: Ruis Weg, Denis' gelöschte Kameras, Ibarras Zeugenschaft oder fremde Hilfe im Dunkeln (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Alarmstufe +1, jemand hat sie gesehen. Der Weg bleibt derselbe — die Lage nicht.*
 
 „Sie wussten mehr, als Sie gesagt haben“, sagte Mara. „Von Anfang an.“
 
@@ -1304,7 +1310,7 @@ Sie verschwanden in den Regen, als wären sie nie da gewesen. Nur der Same blieb
 
 ## 55
 
-An der Ecke, wo Maras Kindheitsviertel begann, hielt sie die Gruppe an. Hier roch es nach nassem Stein, Kochöl und Blüten, die es auf der Erde nicht gab. Hier hatte ihr Vater ihr schwimmen beigebracht und nie über Angst gesprochen. Hier stand irgendwo eine Klinik ohne Schild, in der ein Arzt rettete und verkaufte, beides, und in der vielleicht Antworten lagen, die Tomas retten oder Noa töten konnten.
+An der Ecke, wo Maras Kindheitsviertel begann, hielt sie die Gruppe an. Hier roch es nach nassem Stein, Kochöl und Blüten, die es auf der Erde nicht gab. Hier hatte ihr Vater ihr schwimmen beigebracht und nie über Angst gesprochen. Hier stand irgendwo eine Klinik ohne Schild, in der ein Arzt rettete und verkaufte, in derselben Stunde, und in der vielleicht Antworten lagen, die Tomas retten oder Noa töten konnten.
 
 „Letzte Entscheidung“, sagte Mara, mehr zu sich selbst als zu den anderen. „Ich melde nicht. Ich schreibe keinen Bericht, der Yara zur Festnahme und Noa zur Akte macht. Ich bringe sie zur Klinik, ich stelle Fragen, und ich trage die Schuld, wenn sie kommt. Wer gehen will, geht jetzt. Kein Befehl. Keine Strafe. Nur die Wahrheit, dass es ab hier kein Zurück in die Vorschrift gibt.“
 

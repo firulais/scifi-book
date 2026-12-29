@@ -14,14 +14,14 @@ Lina Park, neunzehn, Helm unter dem Arm, Foto von June innen eingeklebt, flüste
 
 Hauptmann Ibarra sprach nur über Funk, leise wie immer. „Vier Aufgaben, keine Reihenfolge von mir. Observieren, wer am Hafen spielt. Besorgen, was es beweist. Schützen, wen sie als Wegwerfware benutzen. Zerstören, was sie gebaut haben. Wählt, was ihr tragen könnt. Der Rest läuft trotzdem weiter.“
 
-Auf dem Zollhof stand Rui Almeida, Zollbeamter, Vater seit vier Monaten, und starrte auf sein Handy, als hätte es ihn gebissen. Mara kannte den Blick: Geldnot, die eine Nachricht bekommen hatte. In einem Wartungsschacht über ihnen, unsichtbar, hielt Sshae den Atem an und zählte die Namen der Toten, die sie kannte, damit sie die Lebenden nicht vergaß. Vorn neben ihr sah auf den toten Briefkasten am Kai, in dem seit drei Nächten nichts lag. Der Rest war auch auf dem Zollhof, abseits und unauffällig, und Mara hoffte, dass sie ihn heute nicht brauchen würde.
+Auf dem Zollhof stand Rui Almeida, Zollbeamter, Vater seit vier Monaten, und starrte auf sein Handy, als hätte es ihn gebissen. Mara kannte den Blick: Geldnot, die eine Nachricht bekommen hatte. In einem Wartungsschacht über ihnen, unsichtbar, hielt Sshae den Atem an und zählte die Namen der Toten, die sie kannte, damit sie die Lebenden nicht vergaß. Vorn neben ihr sah auf den toten Briefkasten am Kai, in dem seit drei Nächten nichts lag. Sshae und Vorn waren Shasvastii, ein nichtmenschliches Volk, das im Verborgenen lebte, seine Toten beim Namen bewahrte und die Menschen aus dem Schatten beobachtete. Lina hielt sich am Rand des Zollhofs im Schatten der Container, das Gewehr gesichert, Denis blieb an Maras Seite — mehr Leute hatte sie hier nicht, und Mara hoffte, dass diese Aufstellung heute reichen würde.
 
-*Zustand: Alarmstufe niedrig, Zeit bis Schichtwechsel knapp, Information: Kran sieben manipuliert.*
+*Zustand: Alarmstufe 1, Zeit bis Schichtwechsel knapp, Information: Kran sieben manipuliert.*
 
-**[1]** Den Kran observieren, bevor jemand merkt, dass ihr da seid (Zustand: Information steigt, Alarm bleibt niedrig). → 114
+**[1]** Den Kran observieren, bevor jemand merkt, dass ihr da seid (Zustand: Information steigt, Alarmstufe bleibt 1). → 114
 **[2]** Im Zollbüro Beweise besorgen, solange Ruis Schicht läuft (Zustand: Beweise möglich, Rui gerät unter Druck). → 115
 **[3]** Ruis Familie schützen, bevor seine Auftraggeber es tun (Zustand: Beziehung Rui steigt, Zeit sinkt). → 116
-**[4]** Das Sabotagegerät suchen und zerstören (Zustand: Gefahr sinkt, Alarm kann steigen). → 117
+**[4]** Das Sabotagegerät suchen und zerstören (Zustand: Gefahr sinkt, Alarmstufe kann um 1 steigen). → 117
 **[5]** Die zweite Sicht wählen: die Shasvastii am Kai (Zustand: Information über die Fremden, kein Eingriff). → 118
 
 ## 114
@@ -40,7 +40,7 @@ Lina atmete zu laut. „Soll ich —“
 
 Der Container schwang aus, langsam, und kam zur Ruhe. Unten lachte jemand erleichtert. Paulo Serra klopfte Marta auf die Schulter. Niemand war gestorben. Noch war das nur ein Satz mit „noch“.
 
-*Zustand: Information +1 (hinkender Wartungsmann, Schaltschrank), Alarmstufe unverändert, Schuld: ihr habt ihn gehen lassen.*
+*Zustand: Information +1 (hinkender Wartungsmann, Schaltschrank), Alarmstufe bleibt 1, Schuld: ihr habt ihn gehen lassen.*
 
 **[Weiter → 119]**
 
@@ -64,9 +64,9 @@ Er schob ihr einen Ausdruck zu, zerknittert. Zeitfenster, Tor drei, Kran sieben.
 
 Mara faltete das Papier. Beweise waren ein Anfang. Sie waren auch eine Drohung, die jetzt bei ihr lag statt bei ihm.
 
-*Zustand: Beweise +1 (geändertes Zeitfenster, Wallet), Beziehung Rui: Angst und Dankbarkeit, Alarmstufe steigt leicht.*
+*Zustand: Beweise +1 (geändertes Zeitfenster, Wallet), Beziehung Rui: Angst und Dankbarkeit, Alarmstufe steigt auf 2.*
 
-Denis sagte einmal, die Nachrichten aus Flamestrike hätten ihn als Rekruten gelehrt, dass Menschen auch im Alien-Krieg zuerst gegeneinander kämpften — er hatte es auf einem Bildschirm gesehen, nicht erlebt, und genau das machte ihn wütend. Mara hatte gelacht, damals. Jetzt, als Wegwerfagenten mit fremden Befehlen, verstand sie den Satz anders: Die Politik war immer der eigentliche Gegner gewesen, die Aliens nur das Wetter, in dem sie stattfand.
+Denis sagte einmal, die Nachrichten aus Flamestrike hätten ihn als Rekruten gelehrt, dass Menschen auch im Alien-Krieg zuerst gegeneinander kämpften — er hatte es auf einem Bildschirm gesehen, nicht erlebt, und genau das machte ihn wütend. Flamestrike war ein Kriegsschauplatz gewesen, an dem die menschlichen Mächte um Gebiete und Deutungshoheit gestritten hatten, während die Combined Army näher rückte. Mara hatte gelacht, damals. Jetzt sah sie Rui vor sich, einen Wegwerfagenten, den Fremde über Schulden und fremde Befehle gesteuert hatten — und sich selbst, die Befehle ausführte, deren Herkunft sie nicht immer prüfen konnte. So verstand sie den Satz anders: Die Politik war immer der eigentliche Gegner gewesen, die Aliens nur das Wetter, in dem sie stattfand.
 
 **[Weiter → 119]**
 
@@ -100,11 +100,11 @@ Lina hielt die Taschenlampe und den Atem. Mara deckte den Hof. Im Schrank, zwisc
 
 „Zerstören ist leicht“, sagte Denis. „Zerstören, ohne dass es vorher noch einmal lügt, ist Arbeit.“
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Denis' Erfahrung und Linas ruhige Hand an der Lampe (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage, nicht den Weg.*
+*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Denis' Erfahrung und Linas ruhige Hand an der Lampe. Der Wurf verändert nur die Missionslage, nicht den Weg.*
 
 Ob der Wurf gelingt oder nicht: Das Modul kommt heraus, aber der Hafen merkt es. Gelingt er, bleibt der Kran stumm und nur eine Warnlampe stirbt. Misslingt er, heult für neunzig Sekunden der Alarm, Arbeiter rennen, und irgendwo lächelt ein Auftraggeber, weil er jetzt weiß, dass jemand hinsieht. Denis steckt das Modul in eine abgeschirmte Box wie ein totes Tier. „Beweis“, sagt er. „Und Rechnung. Jemand hat das gebaut. Jemand hat dafür bezahlt.“
 
-*Zustand: Sabotagegerät Kran sieben entfernt, Beweise +1, Alarmstufe je nach Wurf niedrig oder erhöht, Verletzung: keine — diesmal.*
+*Zustand: Sabotagegerät Kran sieben entfernt, Beweise +1, Alarmstufe je nach Wurf 1 oder 2, Verletzung: keine — diesmal.*
 
 **[Weiter → 119]**
 
@@ -114,13 +114,13 @@ Sshae sah die Menschen wie Wetter: Sie kamen in Fronten, sie brachen sich an Din
 
 „Sie meldet sich nicht“, sagte Vorn. Es war der erste Satz seit Stunden und er kostete ihn sichtbar.
 
-„Dann warten wir, bis Warten eine Entscheidung wird“, sagte Sshae. Sie misstraute der EI und brauchte sie; sie führte, weil niemand sonst die Namen der Toten aussprach. „Die Menschen sabotieren ihren eigenen Hafen. Oder sie werden sabotiert und nennen es Unfall. Beides ist eine Lehre.“
+„Dann warten wir, bis Warten eine Entscheidung wird“, sagte Sshae. Sie misstraute der EI und brauchte sie; sie führte, weil niemand sonst die Namen der Toten aussprach. Die EI, die Evolved Intelligence, war die fremde Maschinenintelligenz, die die Combined Army führte — jenes Bündnis nichtmenschlicher Völker, das gegen die Menschheit Krieg führte — und auch den Shasvastii ihre Befehle gab. „Die Menschen sabotieren ihren eigenen Hafen. Oder sie werden sabotiert und nennen es Unfall. Jede der beiden Möglichkeiten ist eine Lehre.“
 
 Ithil, jung, neugierig, zu schnell im Urteil, flüsterte: „Der Zollbeamte weint, wenn er allein ist. Ich habe es gesehen. Warum benutzen sie einen Vater als Werkzeug und werfen ihn weg?“
 
 „Weil Wegwerfen billiger ist als Bewahren“, sagte der Samenwächter aus dem Schatten. Er trug, was übrig bleiben sollte, und sprach Sätze wie Samen. „Merk dir das, Kleine. Auch wir müssen es uns merken.“
 
-Vorn sang leise ein menschliches Kinderlied, falsch, wie immer. Niemand korrigierte ihn. Die anderen waren auch da, im Schatten, ohne die Fragen, die Ithil nicht zurückhalten konnte.
+Vorn sang leise ein menschliches Kinderlied, falsch, wie immer. Niemand korrigierte ihn. Ithil kauerte am Rand des Kais, der Samenwächter stand reglos hinter den Stützpfeilern, und keiner von ihnen stellte die Fragen, die Ithil nicht zurückhalten konnte.
 
 *Zustand: Shasvastii-Information +1, Vorns Belastung steigt, kein Eingriff — der Hafen gehört noch den Menschen und ihren Fehlern.*
 
@@ -130,7 +130,7 @@ Vorn sang leise ein menschliches Kinderlied, falsch, wie immer. Niemand korrigie
 
 Um 06:40 Uhr fiel im Hafen für elf Sekunden der Strom aus. Notlichter sprangen an, ein Kühlcontainer seufzte, irgendwo schrie ein Alarm und verstummte beschämt. Als das Licht zurückkam, stand eine Frau im Zollhof, die nicht nass zu werden schien: dunkler Mantel, diplomatischer Ausweis an einer Kette, Lächeln wie eine geschlossene Tür.
 
-„Claire Vasseur“, sagte sie. „O-12, Beobachterin. Diplomatische Tarnung, falls Sie fragen wollten, Leutnantin Voss. Ich frage nie zuerst.“
+„Claire Vasseur“, sagte sie. „O-12, Beobachterin. Diplomatische Tarnung, falls Sie fragen wollten, Leutnantin Voss. Ich frage nie zuerst.“ O-12 war die Organisation, in der sich die menschlichen Mächte der Sphäre stritten, einigten und gegenseitig beobachteten — so etwas wie eine Regierung über Regierungen, mit Diplomaten statt Divisionen.
 
 Mara mochte sie sofort nicht, was kein Beweis war, aber ein Anfang. „Sie kennen meinen Namen.“
 
@@ -146,7 +146,7 @@ Mara mochte sie sofort nicht, was kein Beweis war, aber ein Anfang. „Sie kenne
 
 **[1]** Claire ausfragen — was weiß sie, und was verschweigt sie (Zustand: Information oder Misstrauen steigt). → 120
 **[2]** Rui vor der nächsten Nachricht schützen und mit ihm reden (Zustand: Beziehung Rui, Gefahr für Familie). → 121
-**[3]** Denis folgt der Messenger- und Krypto-Spur (Zustand: Beweise, Alarm im Netz). → 122
+**[3]** Denis folgt der Messenger- und Krypto-Spur (Zustand: Beweise, Alarmstufe kann um 1 steigen). → 122
 **[4]** Lina sichert Wasser- und Energieanlage mit den Arbeitern (Zustand: Infrastruktur, Linas Belastung). → 123
 **[5]** Zweite Sicht: Ithil und Vorn beobachten Familie und Briefkasten (Zustand: Shasvastii-Urteil verändert sich). → 124
 
@@ -176,11 +176,11 @@ Rui las die Nachricht dreimal, als würde sie beim dritten Mal freundlicher. *He
 
 „Sie wissen, dass ich rede“, flüsterte er. „Oder sie wissen es nicht und das ist schlimmer, weil dann ist das hier normal.“
 
-Mara nahm ihm das Handy nicht weg. Wegnehmen war leicht; Vertrauen war Arbeit. „Du antwortest nicht allein. Denis liest mit, Ana weiß Bescheid —“
+Mara nahm ihm das Handy nicht weg. Wegnehmen war leicht; Vertrauen war Arbeit. „Du antwortest nicht allein. Denis liest mit.“ Wenn du in 116 bei Ana warst, wusste sie schon Bescheid und hatte Mara mit dem Baby auf der Hüfte die Tür geöffnet und trotzdem zugehört; wenn nicht, musste Rui es ihr heute selbst sagen, bevor ein Messenger es tat.
 
-„Ana weiß?“ Er wurde bleich. „Sie wird mich verlassen.“
+„Ana — weiß sie es? Wird sie es wissen?“ Er wurde bleich. „Sie wird mich verlassen.“
 
-„Sie hat ein Baby auf der Hüfte und mir die Tür geöffnet. Unterschätz sie nicht, nur weil du dich selbst klein machst.“ Mara senkte die Stimme. „Rui. Du wurdest angeworben, als du Geldnot hattest, von einem Chatbot, der freundlich tat. Das ist deren Schande. Was du jetzt tust, ist deine. Beides kann wahr sein.“
+„Unterschätz sie nicht, nur weil du dich selbst klein machst.“ Mara senkte die Stimme. „Rui. Du wurdest angeworben, als du Geldnot hattest, von einem Chatbot, der freundlich tat. Das ist deren Schande. Was du jetzt tust, ist deine. Beides kann wahr sein.“
 
 Er weinte, kurz und wütend, und tippte dann mit zitternden Fingern: *Verstanden. Welches Tor?* Denis, über Funk: „Gut. Jetzt lügen wir zurück. Fühlt sich besser an, oder? Nein. Aber nützlicher.“
 
@@ -202,7 +202,7 @@ Lina, an der Tür: „Dann sind wir zu spät für jemanden, den wir nicht kennen
 
 „Oder früh genug“, sagte Denis. „Das entscheidet sich nicht in meinem Laptop. Leider. Ich mag Orte, wo es sich entscheidet.“
 
-*Zustand: Beweise +1 (Wallet-Kette, Muster), Alarm im Netz steigt leicht, Denis' Belastung: Aisha, Schulden, Gewissen.*
+*Zustand: Beweise +1 (Wallet-Kette, Muster), Alarmstufe steigt um 1, Denis' Belastung: Aisha, Schulden, Gewissen.*
 
 **[Weiter → 125]**
 
@@ -210,7 +210,7 @@ Lina, an der Tür: „Dann sind wir zu spät für jemanden, den wir nicht kennen
 
 Die Wasseranlage des Hafens war kein Ort für Heldentaten: Rohre, Ventile, ein Becken, das nach Chlor und Stein roch, und Paulo Serra, Elektriker, achtunddreißig, der Lina einen Helm reichte, als wäre sie eine Kollegin und nicht bewaffnet.
 
-„Meine Tochter will Fusilierin werden“, sagte er. „Ich sage: Lern erst schwimmen und lügen erkennen. Beides rettet Leben.“
+„Meine Tochter will Fusilierin werden“, sagte er. „Ich sage: Lern erst schwimmen und lügen erkennen. Schwimmen rettet Leben. Lügen erkennen auch.“
 
 Lina lachte zu laut. „Und wenn sie trotzdem —“
 
@@ -310,11 +310,11 @@ Denis las das ALEPH-Dossier zweimal und lachte einmal, kurz und ohne Humor. „�
 
 „Soll ich widersprechen?“
 
-„Schriftlich, sachlich, mit Namen der Geretteten. Verfahren lieben Namen, wenn man sie zwingt.“ Er klappte sein Papiernotizbuch auf: Zeiten, Schuhe, Schnitte, Ruis Wallet, Claires Daniel Osei. Alles von Hand, alles ohne Cloud. „Einmal habe ich eine Aufzeichnung gelöscht, auf Befehl. Später erfuhr ich, wen sie entlastet hätte. Seitdem: Papier. Papier hat kein Gewissen, aber es vergisst auch nicht auf Befehl.“
+„Schriftlich, sachlich, mit Namen der Geretteten. Verfahren lieben Namen, wenn man sie zwingt.“ Er klappte sein Papiernotizbuch auf: Zeiten, Schuhe, Schnitte, Ruis Wallet. Wenn Claire in 120 von Daniel Osei erzählt hatte, stand auch sein Name darin, von Denis unterstrichen. Alles von Hand, alles ohne Cloud. „Einmal habe ich eine Aufzeichnung gelöscht, auf Befehl. Später erfuhr ich, wen sie entlastet hätte. Seitdem: Papier. Papier hat kein Gewissen, aber es vergisst auch nicht auf Befehl.“
 
 Mara schrieb die Antwort selbst, kurz wie ihre Sprache: *Ich schütze Zivilisten, weil das der Auftrag ist. Effizienz ohne Namen ist nur schnellere Schuld. — Voss.* Sie schickte sie ab, bevor sie klüger werden konnte.
 
-Die Antwort des Audits kam nach vier Minuten, höflich, unerbittlich: *Notiert. Deutung bleibt vorläufig. Weitere Daten werden gesammelt.*
+Die Antwort des Audits kam nach vier Minuten, sachlich und ohne Nachgeben: *Notiert. Deutung bleibt vorläufig. Weitere Daten werden gesammelt.*
 
 „Weitere Daten“, sagte Denis. „Wir sind alle weitere Daten, bis wir es nicht mehr sind.“ Er rief Aisha an, nur um ihre Stimme zu hören, und sagte nichts Wichtiges, was das Wichtigste war.
 
@@ -378,7 +378,7 @@ Rui las es über Denis' Schulter und lachte einmal, hoch und falsch. „Tor vier
 
 Mara sah auf die Uhr, auf Lina am Funk, auf Paulo Serras Silhouette an den Ventilen, auf Marta Ilves, die ihre Kräne wie schlafende Tiere bewachte. Ibarra meldete sich, leise: „Keine Heldentaten ohne Zeugen, Mara. Und keine Zeugen ohne Schutz.“
 
-„Verstanden.“ Sie dachte an Tomas, an Tee, an Daniel Osei, dessen Name Claire zu selten laut sagte. „Wir haben dreiundzwanzig Minuten. Wir entscheiden, wo die Nacht uns findet.“
+„Verstanden.“ Sie dachte an Tomas und an Tee — und, wenn Claire ihr in 120 den Namen anvertraut hatte, an Daniel Osei, den Claire zu selten laut nannte. „Wir haben dreiundzwanzig Minuten. Wir entscheiden, wo die Nacht uns findet.“
 
 Denis steckte das Handy in eine Abschirmtasche. „Ich kann antworten, als wäre ich er. Ich kann die Wallet füttern, bis sie beißt. Aber jede Lüge, die wir zurückschicken, macht Rui für sie wertvoller — oder verdächtiger.“
 
@@ -386,31 +386,31 @@ Lina prüfte ihr Gewehr, zu schnell, dann noch einmal, langsamer. „Ich bleibe 
 
 *Zustand: Angriff 22:10 Uhr erwartet, Rui als Köder und Unterschrift, Claire warnt, Zeit knapp.*
 
-**[1]** Die Wasseranlage offen verteidigen und die Saboteure kommen lassen (Zustand: Schutz Klinik, Alarm steigt). → 132
+**[1]** Die Wasseranlage offen verteidigen und die Saboteure kommen lassen (Zustand: Schutz Klinik, Alarmstufe steigt um 1). → 132
 **[2]** Rui scheinbar allein zu Tor vier schicken, ihr folgt ihm verdeckt (Zustand: Information, Rui in Gefahr). → 133
 **[3]** Claires diplomatische Deckung nutzen und den Hof räumen lassen (Zustand: Ruf O-12, Zeitgewinn, Schuld). → 134
-**[4]** Denis antwortet im Messenger und folgt der Krypto-Spur in Echtzeit (Zustand: Beweise, Netz-Alarm). → 135
+**[4]** Denis antwortet im Messenger und folgt der Krypto-Spur in Echtzeit (Zustand: Beweise, Alarmstufe kann um 1 steigen). → 135
 **[5]** Zweite Sicht: Vorn wartet am toten Briefkasten, während der Hafen den Atem anhält (Zustand: Shasvastii-Belastung). → 136
 
 ## 132
 
 Sie verteidigten die Wasseranlage wie einen Krankenraum: keine lauten Befehle, keine unnötigen Lichter, jeder Handgriff zweimal geprüft. Paulo Serra legte die Hand auf ein Ventil, als fühlte er einen Puls. „Druck normal. Klinik hängt dran, Babys, Dialyse, alles. Wer hier spielt, spielt mit Leuten, die sich nicht wehren können.“
 
-Wer Helots nur als Wort auf einem Dienstplan kennt, darf diesen Absatz überspringen: In PanOceania sind sie die, die unter Wasser und unter Zeitdruck arbeiten, Taucher und Techniker in schweren Anzügen, halb Mensch, halb Werkzeug in den Augen derer, die ihre Rechnungen unterschreiben. Im Hafen von Porto Azul hießen sie schlicht „die Nassen“, und wenn einer von ihnen hustete, klang es nach Meer im Brustkorb.
+Wer Helots nur als Wort auf einem Dienstplan kennt, darf diesen Absatz überspringen: Sie waren das einheimische amphibische Volk von Varuna, keine Taucher mit Berufsbezeichnung und keine Hilfskräfte mit Kiemen, sondern Leute mit eigener Sprache, eigenen Familien und einem Zuhause, das halb unter Wasser lag. In Porto Azul arbeiteten manche von ihnen am Hafen, weil sie Wasser verstanden wie andere Wetter — und weil PanOceania gern so tat, als sei Verstehen dasselbe wie Dienen.
 
-Einer dieser Nassen, ein breiter Mann mit grauem Bart, tauchte am Beckenrand auf und hob zwei Finger. „Jemand hat unten ein Gitter gelockert. Frisch. Werkzeugspuren wie Zähne.“
+Einer von ihnen, ein breiter Mann mit grauem Bart, tauchte am Beckenrand auf und hob zwei Finger. „Jemand hat unten ein Gitter gelockert. Frisch. Werkzeugspuren wie Zähne.“
 
 Mara kniete sich hin. „Kannst du es sichern?“
 
-„Ich kann es sichern, Leutnantin. Aber ich will, dass mein Name im Bericht steht. Nicht ‚Hilfskraft‘. Tomas Ribeiro, Helot, Schicht C. Wir sind keine Ersatzteile.“
+„Ich kann es sichern, Leutnantin. Aber ich will, dass mein Name im Bericht steht. Nicht ‚Hilfskraft‘. Tomas Ribeiro, Helot von Varuna, Schicht C. Wir sind keine Ersatzteile.“
 
 „Tomas Ribeiro“, wiederholte Mara und schrieb es auf, obwohl ein anderer Tomas in ihrem Kopf lächelte und sagte: *Namen zuerst, Schwester.* „Steht drin.“
 
 Um 22:09 Uhr wurde es still. Zu still. Lina flüsterte: „Da kommt was.“ Dann fiel irgendwo ein Metallstück auf Beton, klein wie ein Versprechen, und alle hielten den Atem an.
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Tomas Ribeiros Warnung und Paulos Vorbereitung (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: Alarm, Zeit und Verletzungsgefahr, nicht den Weg.*
+*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Tomas Ribeiros Warnung und Paulos Vorbereitung. Der Wurf verändert nur die Missionslage: Alarmstufe, Zeit und Verletzungsgefahr, nicht den Weg.*
 
-*Zustand: Wasseranlage gewarnt, Gitter sabotiert, Beziehung Helots steigt, Angriff beginnt.*
+*Zustand: Wasseranlage gewarnt, Gitter sabotiert, Beziehung zu den Helots steigt, Angriff beginnt.*
 
 **[Weiter → 137]**
 
@@ -422,7 +422,7 @@ Rui ging allein zu Tor vier, die Schultern hoch, das Handy in der Hand wie eine 
 
 „Gut“, sagte Mara. „Zittern ist ehrlich. Die anderen werden sich daran orientieren.“
 
-Rui blieb vor dem Tor stehen. Regen lief ihm über das Gesicht. Er dachte an Ana, an das Baby, das nur auf seiner Brust schlief, an Schulden bei Leuten ohne Mahnungen. Er dachte: *Wenn ich jetzt renne, bin ich feige und lebendig. Wenn ich bleibe, bin ich vielleicht beides nicht.*
+Rui blieb vor dem Tor stehen. Regen lief ihm über das Gesicht. Er dachte an Ana, an das Baby, das nur auf seiner Brust schlief, an Schulden bei Leuten ohne Mahnungen. Er dachte: *Wenn ich jetzt renne, bin ich feige und lebendig. Wenn ich bleibe, bin ich vielleicht weder feige noch lebendig.*
 
 Eine Nachricht kam. *Tor öffnen. Jetzt.*
 
@@ -464,13 +464,13 @@ Denis antwortete als Rui, die Finger ruhig, das Gesicht nicht. *Tor vier. 22:10.
 
 Mara beugte sich vor. „An wen?“
 
-„An einen Wartungsaccount, der seit heute existiert. Unser Hinkender bekommt seinen Lohn, während Rui noch glaubt, er könnte seine Schulden loswerden.“ Denis schrieb alles ins Papierbuch, Datum, Uhrzeit, Beträge. „Sie benutzen ihn und verraten ihn gleichzeitig. Effizient. Wie ein Verfahren.“
+„An einen Wartungsaccount, der seit heute existiert. Der Empfänger ist der Mann aus dem Wartungsdienst, und er bekommt seinen Lohn, während Rui noch glaubt, er könnte seine Schulden loswerden.“ Wenn ihr ihn in 114 oder 133 gesehen habt, wusstet ihr mehr über ihn: Er hinkte links. Denis schrieb alles ins Papierbuch, Datum, Uhrzeit, Beträge. „Sie benutzen ihn und verraten ihn gleichzeitig. Effizient. Wie ein Verfahren.“
 
 Das ALEPH-Audit meldete sich auf Maras Terminal, höflich wie immer: *Beobachtung: Subjekt Voss nutzt Zivilisten als Sensoren. Deutung: Fürsorge als Tarnung?* Mara löschte die Nachricht nicht. Löschen war Denis' alte Sünde, nicht ihre.
 
 „Notiert“, sagte sie. „Weitere Daten werden gesammelt.“
 
-*Zustand: Beweise +1 (Zahlung an Hinkenden, Rui betrogen), Netz-Alarm steigt, ALEPH-Audit deutet weiter falsch.*
+*Zustand: Beweise +1 (Zahlung an den Wartungsmann, Rui betrogen), Alarmstufe steigt um 1, ALEPH-Audit deutet weiter falsch.*
 
 **[Weiter → 137]**
 
@@ -508,20 +508,20 @@ Rui stand in der Tür, nass bis auf die Haut. „Das ist eine Lüge.“
 
 Sein eigenes Handy meldete sich. Ana. Ihre Stimme war klein vor Angst: „Rui? Hier war ein Mann. Er hat gesagt, du hättest uns verkauft. Er wusste, wo die Kleine schläft. Woher weiß er das?“
 
-Rui wurde so still, dass Lina einen Schritt auf ihn zu machte, als müsste sie ihn auffangen. Claire nahm ihm sanft das Handy aus der Hand. „Ana, hier ist Claire Vasseur. Bleiben Sie bei den beiden Fusilieren an der Ecke. Öffnen Sie niemandem. Ihr Mann hat heute Nein gesagt. Das ist der Anfang, nicht das Ende.“
+Rui wurde so still, dass Lina einen Schritt auf ihn zu machte, als müsste sie ihn auffangen. Claire nahm ihm sanft das Handy aus der Hand. „Ana, hier ist Claire Vasseur. Bleiben Sie in der Wohnung, weg von Tür und Fenstern, bis wir da sind. Öffnen Sie niemandem. Ihr Mann hat heute Nein gesagt. Das ist der Anfang, nicht das Ende.“
 
 Denis sah auf die gefälschten Aufträge. „Unterschrift gut kopiert. Zu gut. Jemand hatte Zugang zu seinen echten Formularen.“
 
 Ibarra über Funk: „Mara, die Hafenleitung verlangt einen Namen für die Presse. Sie wollen Rui. Gib mir einen besseren, oder gib mir Zeit.“
 
-Mara sah Rui an, Ana hörte zu, das Baby weinte im Hintergrund. „Zeit“, sagte sie. „Und Schutz. Beides sofort.“
+Mara sah Rui an, Ana hörte zu, das Baby weinte im Hintergrund. „Zeit und Schutz“, sagte sie. „Sofort.“
 
 *Zustand: Rui verraten und als Schuldiger vorbereitet, Familie bedroht, Beweise gefälscht, Presse verlangt Namen.*
 
 **[1]** Die gefälschten Aufträge untersuchen und die Unterschrift widerlegen (Zustand: Beweise, Zeit sinkt). → 138
 **[2]** Ana und das Baby sofort in Sicherheit bringen (Zustand: Beziehung Rui/Ana, Gefahr auf der Straße). → 139
 **[3]** Claire nutzt ihre Tarnung und bringt Rui aus dem Hafen (Zustand: O-12-Ruf, diplomatischer Preis). → 140
-**[4]** Denis stellt dem Messenger eine Falle mit Ruis Handy (Zustand: Information, Netz-Alarm). → 141
+**[4]** Denis stellt dem Messenger eine Falle mit Ruis Handy (Zustand: Information, Alarmstufe kann um 1 steigen). → 141
 **[5]** Zweite Sicht: Ithil folgt dem Mann, der bei Ana war (Zustand: Shasvastii-Urteil, EI-Konflikt). → 142
 
 ## 138
@@ -554,7 +554,7 @@ Ana Almeida öffnete die Tür mit dem Baby auf der Hüfte und einem Küchenmesse
 
 „Nicht entschuldigen. Gut so.“ Mara nahm die Tasche, die Ana schon gepackt hatte: Windeln, Milch, ein Foto, Ruis Ersatzschlüssel, ein Brief, den sie nie abgeschickt hatte. Frauen, die mit Schulden leben, packen wie Soldaten.
 
-Im Treppenhaus roch es nach Wäsche und Reis. Die beiden Fusiliere in Zivil warteten an der Ecke, unauffällig wie Regen. Ana blieb stehen. „Rui hat Nein gesagt, hat die Frau am Telefon gesagt. Stimmt das?“
+Im Treppenhaus roch es nach Wäsche und Reis. Wenn Mara in 116 zwei Fusiliere in Zivil an der Ecke zurückgelassen hatte, warteten sie dort noch, unauffällig wie Regen; wenn nicht, war die Ecke leer, und Mara hielt Ana und das Baby eng an der Hauswand, bis das Treppenhaus hinter ihnen lag. Ana blieb stehen. „Rui hat Nein gesagt, hat die Frau am Telefon gesagt. Stimmt das?“
 
 „Ja. Er stand vor dem Tor und hat Nein gesagt, obwohl er Angst hatte. Das zählt mehr als Mut ohne Angst.“
 
@@ -598,7 +598,7 @@ Die Antwort kam schnell. *Du hast versagt. Preis sinkt. Wasseranlage morgen, son
 
 „Da“, sagte Denis. „Drohung schriftlich. Sie werden schlampig, weil sie glauben, er sei allein.“ Er folgte der Spur, während Lina ihm Kaffee brachte, den er nicht trank, und Mara die Tür bewachte, als könnte die Nacht hereinkommen und sich setzen.
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Claires Musterdaten und Denis' Papierbuch (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: ob die Spur heiß bleibt oder der Netz-Alarm steigt, nicht den Weg.*
+*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Denis' Papierbuch und — wenn Claire sie in 120 übergeben hat — ihre Musterdaten. Der Wurf verändert nur die Missionslage: ob die Spur heiß bleibt oder die Alarmstufe um 1 steigt, nicht den Weg.*
 
 „Noch eine Wallet“, sagte Denis. „Noch ein Wegwerfagent, irgendwo, der gerade eine freundliche Nachricht über Schuldenberatung bekommt. Ich kann die Zahlung markieren, aber ich kann nicht jeden retten, der heute Nacht sein Handy ansieht und Hoffnung hat.“
 
@@ -660,7 +660,7 @@ Manche Namen sprach man in Porto Azul nur leise, und Speculo war einer davon: In
 
 ## 144
 
-Sie verhandelten in einer Halle, die nach Kaffee, Regenjacken und Zorn roch. Marta Ilves sprach für die Kranführer, Paulo für die Wasserleute, Tomas Ribeiro für die Nassen, und eine junge Frau von der JSA-Crew übersetzte für ihren Kapitän, obwohl alle dieselbe Sprache sprachen und nur die Ehre Übersetzung brauchte.
+Sie verhandelten in einer Halle, die nach Kaffee, Regenjacken und Zorn roch. Marta Ilves sprach für die Kranführer, Paulo für die Wasserleute, Tomas Ribeiro für die Helots, und eine junge Frau von der JSA-Crew übersetzte für ihren Kapitän, obwohl alle dieselbe Sprache sprachen und nur die Ehre Übersetzung brauchte.
 
 „Wir sind keine Wegwerfware“, sagte Marta. „Nicht Rui, nicht wir, nicht die da.“ Sie nickte zur JSA-Frau. „Wenn jemand unseren Hafen sabotiert, dann sagen wir, was wir gesehen haben. Aber wir sagen es Leuten, die unsere Namen kennen.“
 
@@ -694,7 +694,7 @@ Der Zug bremste, Metall auf Metall, ein Geräusch wie ein Tier, das sich wehrt. 
 
 Mara legte ihm kurz die Hand auf die Schulter. „Sie kommen an. Wir tragen sie notfalls selbst.“
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Linas Warnung und die Zeugenliste der Arbeiter (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: Zeit, Alarm und ob jemand verletzt wird, nicht den Weg.*
+*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Linas Warnung und Denis' genauer Blick auf die Schnittstelle. Der Wurf verändert nur die Missionslage: Zeit, Alarmstufe und ob jemand verletzt wird, nicht den Weg.*
 
 *Zustand: Entgleisung verhindert, Medikamente sicher, Beweise +1, Lina hat gehandelt und zittert erst danach.*
 
@@ -732,7 +732,7 @@ Claire trank nichts, wie immer. „Mein Bericht sagt: Leutnantin Voss schützt Z
 
 „ALEPH liebt Sätze ohne ‚oder‘. Verfahren statt Gewissen.“ Claire sah zum Hafen. „Wissen Sie, was mich an dem Audit stört? Es irrt sich nie zufällig. Es irrt sich immer in Richtung Kontrolle. Als hätte jemand ihm beigebracht, dass Menschen ein Problem sind, das man verwalten muss.“
 
-Auf Maras Terminal erschien eine neue Nachricht, höflich, unerbittlich: *Beobachtung: Subjekt Voss sucht Bestätigung bei externer Beobachterin. Deutung: Abhängigkeit. Weitere Daten werden gesammelt.*
+Auf Maras Terminal erschien eine neue Nachricht, glatt und unnachgiebig: *Beobachtung: Subjekt Voss sucht Bestätigung bei externer Beobachterin. Deutung: Abhängigkeit. Weitere Daten werden gesammelt.*
 
 Mara zeigte sie Claire. Claire lachte, einmal, echt überrascht. „Es beobachtet uns beim Beobachten. Irgendwo sitzt eine KI und schreibt ein Dossier über zwei Frauen im Regen, die über sie reden. Das ist fast menschlich. Fast.“
 
@@ -824,7 +824,7 @@ Ibarra las den Bericht zweimal, stehend, das Gesicht grau vor Schlafmangel. „Z
 
 „Dann soll es deuten. Wir liefern Daten, keine Ausreden.“
 
-Das ALEPH-Audit meldete sich nach neun Minuten, höflich, unerbittlich: *Beobachtung: Fusilierin Park, erster tödlicher Schuss. Deutung: Belastung wahrscheinlich. Empfehlung: psychologische Begutachtung, Dienstpause, Überwachung der Einheit Voss.*
+Das ALEPH-Audit meldete sich nach neun Minuten, höflich und kalt: *Beobachtung: Fusilierin Park, erster tödlicher Schuss. Deutung: Belastung wahrscheinlich. Empfehlung: psychologische Begutachtung, Dienstpause, Überwachung der Einheit Voss.*
 
 Denis las es und sagte: „Zum ersten Mal hat es recht und klingt trotzdem wie eine Drohung. ‚Überwachung der Einheit Voss‘ — wir sind jetzt ein Muster in einer Tabelle.“
 
@@ -832,7 +832,7 @@ Denis las es und sagte: „Zum ersten Mal hat es recht und klingt trotzdem wie e
 
 Ibarra unterschrieb. Seine Hand zitterte nicht, aber er sah alt aus. „Früher Einsatz, Liste in der Schublade“, sagte er leise, nur für Mara. „Ich schütze meine Leute auch vor der Wahrheit und nenne es Führung. Du schützt deine mit der Wahrheit. Vielleicht ist das besser. Vielleicht kostet es mehr.“
 
-„Beides“, sagte Mara.
+„Dann kostet es mehr“, sagte Mara.
 
 *Zustand: Bericht wahrhaftig, ALEPH-Audit empfiehlt Begutachtung, Ibarra offen, Ruf auf dem Spiel.*
 
@@ -918,7 +918,7 @@ Rui sah Mara an, die Hände schon in Fesseln. „Sie haben mich benutzt und jetz
 
 Claire stand am Rand, Mantel trocken, Gesicht nicht. „Das ist der Moment, in dem diplomatische Tarnung feige wird, wenn man sie lange genug macht.“ Sie zog ihren Ausweis hervor. „Ich werde aussagen. Als Beobachterin. Mit meinem Namen.“
 
-Das ALEPH-Audit meldete sich auf allen Terminals zugleich, höflich, unerbittlich: *Anhörung Almeida, 14:00 Uhr. Einheit Voss unter Beobachtung. Weitere Daten werden gesammelt.*
+Das ALEPH-Audit meldete sich auf allen Terminals zugleich, sachlich wie ein Formular: *Anhörung Almeida, 14:00 Uhr. Einheit Voss unter Beobachtung. Weitere Daten werden gesammelt.*
 
 Ibarra über Funk, leise: „Mara. Vier Stunden. Bring mir die Wahrheit in einer Form, die ein Verfahren nicht wegdeuten kann.“
 
@@ -948,7 +948,7 @@ Claire sah auf die Zeugenliste. „Eine Zeugenliste statt einer Verdächtigenlis
 
 „Dann steht der Preis an der richtigen Stelle“, sagte Mara, und beide lächelten kurz, wie Frauen, die Rechnungen kennen.
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Zeugen mit Namen und Linas Aussage (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: Ruf, Zeit und wie hart das Verfahren wird, nicht den Weg.*
+*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Zeugen mit Namen und Linas Aussage. Der Wurf verändert nur die Missionslage: Ruf, Zeit und wie hart das Verfahren wird, nicht den Weg.*
 
 *Zustand: Anhörung vorbereitet, Zeugen bereit, Lina steht zu ihrem Schuss, Ruf auf dem Spiel.*
 
@@ -968,7 +968,7 @@ Später sagte Claire zu Mara: „Man wird mich ausweisen oder abziehen. Ausweisu
 
 „Bereuen Sie es?“
 
-„Nein. Das ist neu und unbequem und schön.“ Sie lächelte, diesmal mit Freude, klein und echt. „Schön, aber mit Preis, Leutnantin. Sie kennen das.“
+„Nein. Das ist neu und unbequem und schön.“ Sie lächelte, diesmal mit Freude, klein und echt. „Es kostet, Leutnantin. Aber diesmal zahle ich selbst.“
 
 *Zustand: Claires Daten öffentlich, Rui entlastet in der Presse, Claire vor Ausweisung, Ruf O-12 erschüttert.*
 
@@ -1050,9 +1050,9 @@ Im Schatten des Kais bewegte sich etwas, das kein Mensch war und trotzdem zuhör
 
 *Zustand: Letzter Sabotageversuch Schleuse/Klinik, Rui will helfen, Claire exponiert, Shasvastii nah.*
 
-**[1]** Mara führt alle offen zur Schleuse (Zustand: Schutz Klinik, Alarm hoch). → 162
+**[1]** Mara führt alle offen zur Schleuse (Zustand: Schutz Klinik, Alarmstufe steigt um 1). → 162
 **[2]** Lina geht zurück an ihren Posten am Tor (Zustand: Linas Belastung, Beweis oder Leben). → 163
-**[3]** Denis hackt die Schleusensteuerung und die Messenger-Spur zugleich (Zustand: Beweise, Netz-Alarm). → 164
+**[3]** Denis hackt die Schleusensteuerung und die Messenger-Spur zugleich (Zustand: Beweise, Alarmstufe kann um 1 steigen). → 164
 **[4]** Claire spielt ihre letzte diplomatische Karte (Zustand: O-12-Ruf, Ausweisung sicher). → 165
 **[5]** Zweite Sicht: Vorn entscheidet sich für einen Namen statt für einen Befehl (Zustand: Shasvastii greifen ein). → 166
 
@@ -1072,7 +1072,7 @@ An der Schleuse stand ein Mann mit einem Modul, jung, ängstlich, ein neuer Wegw
 
 „Wirst du nicht“, sagte Lina, und ihre Stimme brach nicht. „Das ist der Unterschied. Merk ihn dir.“
 
-*Zustand: Schleuse gesichert, Jonas Feld gerettet statt erschossen, Zeugenliste wirkt, Alarm sinkt.*
+*Zustand: Schleuse gesichert, Jonas Feld gerettet statt erschossen, Zeugenliste wirkt, Alarmstufe sinkt um 1.*
 
 **[Weiter → 167]**
 
@@ -1092,7 +1092,7 @@ Lina senkte das Gewehr einen Fingerbreit, dann ganz. „Jonas Feld“, wiederhol
 
 Er legte es hin und weinte, und Paulo brachte Tee, zu heiß, genau richtig, für einen Saboteur, der keiner geworden war.
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Linas Namen-Frage und Paulos Ruhe (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: ob Jonas Feld redet oder schweigt, nicht den Weg.*
+*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Linas Namen-Frage und Paulos Ruhe. Der Wurf verändert nur die Missionslage: ob Jonas Feld redet oder schweigt, nicht den Weg.*
 
 *Zustand: Lina hat nicht geschossen, Jonas Feld lebt, Belastung bleibt und wird tragbar.*
 
@@ -1108,11 +1108,11 @@ Denis hackte die Schleusensteuerung mit einer Hand und die Messenger-Spur mit de
 
 „Steht im Papierbuch. Groß. Mit Datum.“ Er lachte, müde und echt. „Papier telefoniert nicht nach Hause, aber es kann vor Gericht sprechen.“
 
-Das ALEPH-Audit meldete sich, höflich, unerbittlich — und zum ersten Mal fast unsicher: *Beobachtung: Einheit Voss verhindert Sabotage durch Zeugen und Namen. Deutung wird überprüft. Weitere Daten werden gesammelt.*
+Das ALEPH-Audit meldete sich, höflich wie immer — und zum ersten Mal fast unsicher: *Beobachtung: Einheit Voss verhindert Sabotage durch Zeugen und Namen. Deutung wird überprüft. Weitere Daten werden gesammelt.*
 
 „Deutung wird überprüft“, las Denis laut. „Mara, wir haben ein Verfahren zum Nachdenken gebracht. Das ist fast ein Wunder. Oder ein Fehler im System.“
 
-„Beides“, sagte Mara. „Schreib es auf.“
+„Schreib es auf, Denis“, sagte Mara. „Wunder oder Fehler.“
 
 Er schrieb es auf, während draußen die Schleuse stumm blieb und die Klinik Wasser behielt und Babys schliefen, die nie wissen würden, wie knapp es war.
 
@@ -1126,7 +1126,7 @@ Claire spielte ihre letzte diplomatische Karte, als wäre es ein Leben: Sie stel
 
 „Diplomatische Tarnung“, flüsterte Mara. „Sie darf überall stehen und nirgends eingreifen.“
 
-„Heute stehe ich hier“, sagte Claire laut, für die Kameras, für die Auftraggeber, für ihre Vorgesetzten. „Ich greife ein, indem ich stehe. Wer die Schleuse öffnet, öffnet sie vor der Welt. Rui Almeida ist Zeuge. Emil Kovac war Opfer. Daniel Osei war es auch. Jonas Feld, wer immer du bist, leg das Modul hin. Du wirst nicht weggeworfen.“
+„Heute stehe ich hier“, sagte Claire laut, für die Kameras, für die Auftraggeber, für ihre Vorgesetzten. „Ich greife ein, indem ich stehe. Wer die Schleuse öffnet, öffnet sie vor der Welt. Rui Almeida ist Zeuge. Emil Kovac war Opfer. Daniel Osei war es auch. Junger Mann, wer immer du bist, leg das Modul hin. Du wirst nicht weggeworfen.“
 
 Im Regen, zwischen Containern, ließ ein junger Mann ein Modul fallen und hob die Hände. „Jonas Feld“, rief er, weinend. „Ich heiße Jonas Feld!“
 
@@ -1170,7 +1170,7 @@ Rui Almeida war frei — nicht unschuldig, nicht gerettet wie in einem Film, son
 
 Lina stand am Tor, das Gewehr gesichert, June am Telefon, die Stimme klein und echt. „Samstag vielleicht nicht“, sagte Lina. „Aber ich komme. Ich erkläre es dir. Emil Kovac hieß er. Ich sage den Namen, bis er kein Ziel mehr ist.“
 
-Claire packte einen kleinen Koffer, diplomatisch, lästig, nass geworden und stolz darauf. „Abzug oder Ausweisung, man entscheidet noch. Mein Bericht ist öffentlich. Daniel Osei steht darin. Emil Kovac auch. Jonas Feld lebt. Das ist meine Bilanz.“
+Claire packte einen kleinen Koffer, diplomatisch, lästig, nass geworden und stolz darauf. „Abzug oder Ausweisung, man entscheidet noch. Daniel Osei steht in meinem Bericht. Emil Kovac auch. Das ist meine Bilanz.“ Wenn du in 157 erlebt hast, wie Claire ihre Daten an die Presse gab, war dieser Bericht jetzt öffentlich; wenn nicht, lag er versiegelt bei O-12 und wartete auf einen Moment, in dem er Rui mehr nützte als schadete. Und wenn ihr den jungen Mann an der Schleuse erreicht habt, lebte Jonas Feld; wenn Denis die Schleuse in 164 aus der Ferne verriegelt hat, war der Junge mit dem Modul im Regen verschwunden — lebend, soweit sie wussten, aber ohne Namen in ihrer Akte.
 
 Das ALEPH-Audit meldete sich ein letztes Mal, höflich, unerbittlich, fast menschlich: *Deutung überprüft. Einheit Voss: Fürsorge ist keine Tarnung. Weitere Daten werden gesammelt.*
 
@@ -1194,7 +1194,7 @@ Tomas rief an, Carla im Hintergrund. „Schwester, du klingst nach Hafen und Üb
 
 Mara lächelte. „Ich komme. Bring Carla mit. Und sag ihr, sie soll die Übungen kontrollieren.“
 
-Denis sah auf eine neue Nachricht, freundlich, diskret, von einem Chatbot, der Schuldenberatung anbot — an eine Nummer, die es nicht geben sollte. Er zeigte sie Mara, ohne zu antworten. „Der nächste Rui. Der nächste Emil. Der nächste Jonas. Sie hören nicht auf.“
+Denis sah auf eine neue Nachricht, freundlich, diskret, von einem Chatbot, der Schuldenberatung anbot — an eine Nummer, die es nicht geben sollte. Er zeigte sie Mara, ohne zu antworten. „Der nächste Rui. Der nächste Emil. Sie hören nicht auf.“
 
 „Wir auch nicht“, sagte Claire. „Ich habe jetzt Zeit. Unfreiwillig. Diplomatisch untragbar, menschlich verfügbar.“
 

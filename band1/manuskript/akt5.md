@@ -2,7 +2,7 @@
 
 *Abschnitte 225–280. Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*So liest du diesen Akt: An jedem Wirbelabschnitt wählst du einen von fünf Wegen. Alle fünf führen zum nächsten Wirbel, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. Vorteile aus früheren Akten geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Am Ende wertest du aus, welche Ausgangsstufe du erreicht hast: Vorschrift, Preis, Samen oder Asche.*
+*So liest du diesen Akt: An jedem Wirbelabschnitt wählst du einen von fünf Wegen. Alle fünf führen zum nächsten Wirbel, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. An jedem Kipppunkt steht, welche Figur würfelt; in diesem Akt ist es Mara Voss mit WIP 12. Ihr Zielwert ist 12, plus 3 je zutreffendem Vorteil, höchstens +6, minus 3 je Alarmstufe über 1: Wirf einen W20 und bleibe bei oder unter diesem Zielwert. Vorteile aus früheren Akten zählen nur, wenn sie am Kipppunkt genannt sind und auf deinem Weg wirklich zutreffen. Am Ende wertest du aus, welche Ausgangsstufe du erreicht hast: Vorschrift, Preis, Samen oder Asche.*
 
 ## 225
 
@@ -16,7 +16,7 @@ Auf der anderen Seite der Anlage, das wusste Mara noch nicht, aber sie ahnte es 
 
 Zwei Nachrichten kamen fast gleichzeitig. Dr. Haddad: *Die Charge ist um Mitternacht fertig. Danach lösche ich nichts mehr, ich kann nicht.* Claire Vasseur, O-12, diplomatische Tarnung, eigene Agenda: *Ich kann euch ein Fenster öffnen. Aber Fenster haben zwei Seiten, Leutnantin.*
 
-Mara trank kalten Tee aus der Thermosflasche und dachte an Tomas' Hände, die früher Boote gebaut hatten. Dann gab sie den ersten Befehl dieser Nacht. Wie ihr hineinkommt, entscheidet, was ihr drinnen noch retten könnt. Sie waren da, außer Sicht, als Verstärkung für einen Plan, der schon jetzt zu viele Namen kannte, und Mara ließ sie dort.
+Mara trank kalten Tee aus der Thermosflasche und dachte an Tomas' Hände, die früher Boote gebaut hatten. Dann gab sie den ersten Befehl dieser Nacht. Wie ihr hineinkommt, entscheidet, was ihr drinnen noch retten könnt. Die Aufstellung war schmal und ehrlich: Mara, Denis und Lina vor dem Tor im Regen, Ibarra nur als Stimme im Funk, Haddad und Claire nur als Nachrichten auf Maras Gerät — und auf der anderen Seite der Anlage, von Mara nur geahnt, Sshaes Zelle. Keine weitere Hilfe wartete im Dunkeln; wer in dieser Nacht half, musste einen Namen haben.
 
 **[1]** Denis hackt das Tor und die Kameras — leise, aber jede Spur bleibt in einem System, das ALEPH vielleicht liest. [Zustand: Information +1, Schuld möglich] → 226
 
@@ -76,13 +76,13 @@ Sshae stand im Regen, als gehörte ihr das Wetter. Alt genug, Verluste zu zähle
 
 Das war keine Drohung. Das war eine Feststellung, und sie traf genauer. Mara dachte an Selin, die gegangen war, weil Mara nie da war, und an eine Frau im Regen, deren Kind in einer anderen Zelle lebte und deren Nachrichten selten kamen. Zwei Mütter von Abwesenheit, dachte sie, und schämte sich für den Gedanken und behielt ihn trotzdem.
 
-„Kein Feuer, bis wir drinnen sind“, sagte Sshae. „Danach entscheidet, was ihr tut.“ Der Rest war auch da, im Regen, an einem Ort, den Mara nicht kannte und nicht kennen musste, und Sshae nannte keinen von ihnen.
+„Kein Feuer, bis wir drinnen sind“, sagte Sshae. „Danach entscheidet, was ihr tut.“ Mehr von ihrer Zelle stand nicht im Regen: Sshae, Vorn und Ithil vor Mara, der Samenwächter ein paar Schritte zurück an der nassen Wand, die Hände leer und sichtbar. Kein weiterer Schatten, kein namenloser Helfer — nur diese vier, und Mara merkte sich jeden.
 
 **[Weiter → 231]**
 
 ## 229
 
-Dr. Samir Haddad öffnete die Seitentür selbst. Er trug einen Kittel über Straßenkleidung, seine Hände zitterten, weil er müde war, nicht weil er Angst hatte — oder beides, und er hatte aufgehört, das zu trennen.
+Dr. Samir Haddad öffnete die Seitentür selbst. Er trug einen Kittel über Straßenkleidung, seine Hände zitterten, weil er müde war, nicht weil er Angst hatte — oder aus Müdigkeit und Angst zugleich; er hatte aufgehört, das zu trennen.
 
 „Sie kommen für das Silk oder für die Daten?“, fragte er Mara. „Antworten Sie ehrlich. Ich habe heute schon genug Lügen in Akten geschrieben.“
 
@@ -116,13 +116,13 @@ Das Tor öffnete sich. Vorschrift, dachte Mara, ist auch nur ein Name für eine 
 
 ## 231
 
-Drinnen war die Anlage kleiner, als Mara sie sich vorgestellt hatte, und dadurch schlimmer. Eine Raffinationshalle, Rohre wie Adern, ein warmer Behälter in der Mitte — sie dachte an den Container in Akt 1 und an Yaras Gesicht —, darüber ein Bildschirm, auf dem Zahlen liefen wie Wetter.
+Drinnen war die Anlage kleiner, als Mara sie sich vorgestellt hatte, und dadurch schlimmer. Dein Weg hatte euch hineingebracht und wieder zusammengeführt — durch Denis' Tor, Linas Nebeneingang, Sshaes Zeichen, Haddads Seitentür oder Claires Papier; wer draußen geblieben war, war nachgerückt, sobald eine Tür, ein Zeichen oder ein Papier es erlaubt hatte. Eine Raffinationshalle, Rohre wie Adern, ein warmer Behälter in der Mitte — sie dachte an den Container in Akt 1 und an Yaras Gesicht —, darüber ein Bildschirm, auf dem Zahlen liefen wie Wetter.
 
 Es war die Auktion. Lose: Behandlungsdaten, Cube-Fragmente, Bewegungsprofile. Namen darunter, halb anonymisiert, halb nicht. Denis las mit, die Lippen bewegten sich. „Da“, sagte er plötzlich. „Da ist ein Name, der nicht menschlich ist. Und da — Tomas. Und Noa. Und Rui Almeida, Zoll, mit seiner Schuld und seinem Baby. Und — oh. Oh nein. Aishas Klinik. Schichtpläne.“
 
 Jede Zahl, die stieg, war ein Mensch, der teurer wurde und weniger sicher. Auf einem zweiten Bildschirm: die Charge, Silk, Mitternacht, Reinheit steigend. Rettung als Kurve. Verrat als Kurve. Dieselbe Linie.
 
-Lina stand in der Tür des Wartezimmers, Petra Lind hinter ihr, und begriff, dass die Menschen dort nicht wussten, dass sie gerade verkauft wurden, während sie auf Heilung warteten. Ithil — wenn ihr Weg sie hierher gebracht hatte, sonst nur als Ahnung im Regen — würde fragen, ob Menschen ihre eigenen Samen verkauften. Die Antwort stand auf dem Bildschirm.
+Wenn du über 227 hineinkamst, stand Lina noch in der Tür des Wartezimmers, Petra Lind hinter ihr, und begriff, dass die Menschen dort nicht wussten, dass sie gerade verkauft wurden, während sie auf Heilung warteten. Kamst du anders hinein, war Lina an Maras Seite in die Halle gekommen und Petra Lind war nur ein Name auf einem Schild hinter der geschlossenen Wartezimmertür; dass die Wartenden verkauft wurden, während sie auf Heilung warteten, stand trotzdem auf dem Bildschirm. Ithil war hier noch nicht bei euch — ob du ihr in 228 im Regen gegenübergestanden hattest oder sie nur als Ahnung kanntest: Ihre Frage, ob Menschen ihre eigenen Samen verkauften, hing schon im Raum. Die Antwort stand auf dem Bildschirm.
 
 Mara hatte Minuten, keine Stunde. Was sie jetzt zuerst tat, würde bestimmen, was später noch möglich war. Alles zugleich ging nicht. Das war die ganze Anlage in einem Satz.
 
@@ -150,7 +150,7 @@ Er kopierte, wie andere beteten: vollständig, mit Angst vor Auslassungen. Behan
 
 Sie schrieb es in sein Notizbuch, mit nassen Fingern, lesbar genug: *Für die Namen darauf. Nicht für den Bericht.* Denis las es, nickte und kopierte weiter, während die Auktionszahlen stiegen und die Charge ihrem Mitternachtsstand entgegenlief.
 
-Als er fertig war, war die Zeit knapper und die Wahrheit größer. Beides würde später zählen. Beweise retten niemanden, dachte Mara, aber sie verhindern, dass die Toten zweimal sterben: einmal durch Verrat, einmal durch Vergessen.
+Als er fertig war, war die Zeit knapper und die Wahrheit größer. Zeit und Wahrheit würden später zählen. Beweise retten niemanden, dachte Mara, aber sie verhindern, dass die Toten zweimal sterben: einmal durch Verrat, einmal durch Vergessen.
 
 **[Weiter → 237]**
 
@@ -158,7 +158,7 @@ Als er fertig war, war die Zeit knapper und die Wahrheit größer. Beides würde
 
 „Stopp die Auktion“, sagte Mara, und Denis zog den Stecker aus einer Welt, die das nicht vorgesehen hatte.
 
-Bildschirme wurden schwarz. Dann rot. Dann kam der Alarm, nicht laut, sondern höflich — eine Stimme aus dem System, ALEPH oder jemand, der so tat: „Unregelmäßigkeit festgestellt. Bitte bleiben Sie ruhig. Ihr Verhalten wird protokolliert.“
+Bildschirme wurden schwarz. Dann rot. Dann kam der Alarm, nicht laut, sondern sachlich bis zur Drohung — eine Stimme aus dem System, ALEPH oder jemand, der so tat: „Unregelmäßigkeit festgestellt. Bitte bleiben Sie ruhig. Ihr Verhalten wird protokolliert.“
 
 Petra Lind kam aus dem Wartezimmer, eine Hand an der Wand. „Was haben Sie getan? Die Käufer zahlen die nächste Charge. Die nächste! Verstehen Sie das? Ohne sie gibt es im nächsten Monat kein Silk für niemanden, auch nicht für Ihr Kind da drin!“
 
@@ -186,7 +186,7 @@ Noa sah Mara an. „Tut Silk weh?“
 
 „Dann warte ich schnell.“
 
-Mara dachte an Tomas, der nicht gerettet werden wollte, sondern leben: arbeiten, lieben, Fehler machen. Und an ein neunjähriges Mädchen, das schnell warten wollte. Zeit war hier keine Ressource. Zeit war ein Körper, der aufgab, und ein anderer, der zitterte. Sie sicherte die Tür, die Charge, die Namen im Raum — und verlor Minuten, die anderswo fehlten. Sie würde sie wieder verlieren. Das war der Preis, und er war nicht verhandelbar.
+Mara dachte an Tomas, der nicht gerettet werden wollte, sondern leben: arbeiten, lieben, Fehler machen. Und an einen neunjährigen Jungen, der schnell warten wollte. Zeit war hier keine Ressource. Zeit war ein Körper, der aufgab, und ein anderer, der zitterte. Sie sicherte die Tür, die Charge, die Namen im Raum — und verlor Minuten, die anderswo fehlten. Sie würde sie wieder verlieren. Das war der Preis, und er war nicht verhandelbar.
 
 **[Weiter → 237]**
 
@@ -198,11 +198,11 @@ Denis folgte dem Geld, wie er früher Fischernetzen gefolgt war: Knoten für Kno
 
 „Oder als wollte er eine Zelle auslöschen, ohne einen Schuss“, sagte Mara.
 
-Sie dachte an Sshae, die die Namen ihrer Toten aussprach, weil niemand sonst es tat. An Vorn, der Vergessen ohne Cube mehr fürchtete als den Tod. An Ithil, die Regen versprochen hatte, jemandem in der Zelle. Wer ihre Namen kaufte, kaufte ihre Zukunft gleich mit, Samen und alles.
+Sie dachte an Sshae, die die Namen ihrer Toten aussprach, weil niemand sonst es tat — ob Mara ihr in 228 im Regen gegenübergestanden hatte oder sie bisher nur aus Listen und Zeichen kannte. An Vorn, der Vergessen ohne Cube mehr fürchtete als den Tod. An Ithil, die Regen versprochen hatte, jemandem in der Zelle. Wer ihre Namen kaufte, kaufte ihre Zukunft gleich mit, Samen und alles.
 
 „Markier sie“, sagte Mara. „Alle drei. Wenn heute Nacht jemand stirbt, will ich wissen, wer bezahlt hat.“
 
-Denis markierte. Das System markierte zurück: eine höfliche Notiz, ein Audit, ein Blick aus einer Richtung, die keine Augen hatte. Gefahr, dachte Mara, ist auch nur Information, die zurückschaut.
+Denis markierte. Das System markierte zurück: eine sachliche Notiz, ein Audit, ein Blick aus einer Richtung, die keine Augen hatte. Gefahr, dachte Mara, ist auch nur Information, die zurückschaut.
 
 **[Weiter → 237]**
 
@@ -230,13 +230,15 @@ Stille. Dann, leise: „Ich habe eine Liste in der Schublade, Voss. Namen. Sorge
 
 ## 237
 
-Sie trafen sich in der Raffinationshalle, zwischen Rohren wie Adern und dem warmen Behälter, der leise summte wie ein Herz, das sich nicht entscheiden konnte. Mara-Team auf der einen Seite, Sshae-Team auf der anderen, und dazwischen Haddad mit einem Tablett, auf dem nichts lag außer einer leeren Spritze, und Claire Vasseur, die aussah, als hätte sie diesen Moment schon einmal zu spät gemeldet.
+Sie trafen sich in der Raffinationshalle, zwischen Rohren wie Adern und dem warmen Behälter, der leise summte wie ein Herz, das sich nicht entscheiden konnte. Mara, Denis und Lina auf der einen Seite. Auf der anderen Sshae mit Vorn, Ithil und dem Samenwächter: Wenn du in 228 Maras Zeichen gesendet hattest, waren sie mit euch hineingekommen; wenn nicht, waren sie jetzt durch eine Tür getreten, die keine war, weil der Name ihrer Zelle auf einer Verkaufsliste stand und sie ihn nicht den Käufern überlassen würden. Dazwischen Haddad, der aus dem Gang der Klinikseite kam, ein Tablett in der Hand, auf dem nichts lag außer einer leeren Spritze — ob er euch in 229 selbst hereingelassen hatte oder euch hier zum ersten Mal gegenüberstand. Und Claire Vasseur, die durch eine Lücke in den Zuständigkeiten in die Halle gekommen war, ob ihr Papier euch in 230 die Tür geöffnet hatte oder nicht; sie sah aus, als hätte sie diesen Moment schon einmal zu spät gemeldet.
 
-Niemand schoss. Das war nicht Frieden. Das war Wiedererkennen.
+Niemand schoss. Das war nicht Frieden. Das war Wiedererkennen — oder, wenn ihr euch hier zum ersten Mal saht, das Erkennen, dass ihr denselben Feind hattet.
 
-„Du hast unseren Namen gesehen“, sagte Sshae zu Mara.
+Wenn du über 228 kamst, sagte Sshae zu Mara: „Du hast unseren Namen gesehen.“ Und Mara antwortete: „Und du hast Tomas' Namen gesehen. Wir sind quitt mit dem Wissen und schuldig mit allem anderen.“
 
-„Und du hast Tomas' Namen gesehen“, sagte Mara. „Wir sind quitt mit dem Wissen und schuldig mit allem anderen.“
+Kamst du anders hierher, sagte Sshae den Namen zuerst, den Mara nicht aus ihrem Mund erwartet hatte: „Tomas Voss. Linke Seite. Dein Bruder steht auf einer Behandlungsliste, Leutnantin, und der Name meiner Zelle auf einer Verkaufsliste. Dieselbe Anlage.“ Mara musste erst begreifen, dass die Zelle ihren Bruder kannte, bevor sie antworten konnte: „Dann wissen wir jetzt voneinander. Schuldig mit allem anderen sind wir trotzdem.“
+
+Und wenn du in 236 den nicht-menschlichen Namen schon hattest löschen lassen, sah Sshae auf den Bildschirm, auf dem eine Lücke war, wo ein Los gewesen war, und sagte leiser: „Jemand hat eine Lücke gemacht. Lücken sind auch eine Sprache.“ Mara sagte nicht, wer die Lücke befohlen hatte. Noch nicht. Stand der Name dagegen noch auf der Liste, blieb er zwischen ihnen auf dem Bildschirm stehen, halb anonymisiert, halb nicht, und wartete auf einen Käufer.
 
 Vorn stand so still, dass Lina zweimal hinsehen musste. Ithil sah Lina an wie eine Frage, die endlich eine Antwort bekam, die sie nicht mochte. Der Samenwächter trug, was übrig bleiben sollte, und sagte nichts, und sein Schweigen hatte Gewicht wie ein Urteil.
 
@@ -312,7 +314,7 @@ Vorn nickte und sang, ganz leise, falsch, ein menschliches Kinderlied. Denis kan
 
 „Wenn mein Name gelöscht wird“, sagte Vorn, „sing es weiter. Falsch ist in Ordnung. Vergessen ist es nicht.“
 
-Denis schrieb es auf. Mit Namen. Papier lügt nicht so leicht.
+Denis schrieb es auf. Mit Namen, Datum und dem falsch gesungenen Lied daneben, als wäre es ein Dienstgrad.
 
 **[Weiter → 243]**
 
@@ -344,7 +346,7 @@ Claire Vasseur stellte einen Klapptisch in die Halle, als wäre Diplomatie eine 
 
 Mara setzte sich nicht. Sshae setzte sich nicht. Lina setzte sich, stand wieder auf. Ithil sah den Tisch an wie eine Falle mit guten Manieren.
 
-„Die Käufer sind schon unterwegs“, sagte Claire. „Einer mit Tarnung, die mir zu nahe ist. Einer über Mei-Lin. Einer, der gezielt nicht-menschliche Namen kauft. Wenn ihr euch hier gegenseitig erschießt, kauft er die Überlebenden billiger.“
+„Die Käufer sind schon unterwegs“, sagte Claire — ob Denis sie in 235 schon zurückverfolgt hatte oder Claire ihre Spur aus eigenen Kanälen kannte, sie nannte sie jetzt beim Namen. „Einer mit Tarnung, die mir zu nahe ist. Einer über Mei-Lin. Einer, der gezielt nicht-menschliche Namen kauft. Wenn ihr euch hier gegenseitig erschießt, kauft er die Überlebenden billiger.“
 
 „Was bietet O-12?“, fragte Sshae.
 
@@ -352,29 +354,29 @@ Mara setzte sich nicht. Sshae setzte sich nicht. Lina setzte sich, stand wieder 
 
 „Das ist das Ehrlichste, was O-12 je gesagt hat“, sagte Denis.
 
-„Schreiben Sie es auf“, sagte Claire. „Papier, habe ich gehört, lügt nicht so leicht.“
+„Schreiben Sie es auf“, sagte Claire. „In Ihr Buch, Denis. Mit meinem Namen darunter, damit ich es nicht wieder nur im Kopf melde.“
 
-Draußen wurde der Regen lauter. Oder es waren Fahrzeuge. In dieser Nacht klang beides gleich.
+Draußen wurde der Regen lauter. Oder es waren Fahrzeuge. In dieser Nacht klang Regen wie Fahrzeuge und Fahrzeuge wie Regen.
 
 **[Weiter → 243]**
 
 ## 243
 
-Die Fahrzeuge kamen um elf Uhr vierzig. Nicht laut, nicht mit Sirenen — Käufer schicken keine Anwälte zuerst, aber sie schicken auch keine Armee. Sie schicken Leute, die wie Techniker aussehen und wie Soldaten gehen, und einen Mann mit einem Koffer, in dem kein Geld war, sondern Verträge.
+Die Fahrzeuge kamen um zwanzig vor zwölf. Nicht laut, nicht mit Sirenen — Käufer schicken keine Anwälte zuerst, aber sie schicken auch keine Armee. Sie schicken Leute, die wie Techniker aussehen und wie Soldaten gehen, und einen Mann mit einem Koffer, in dem kein Geld war, sondern Verträge.
 
-Gleichzeitig, wie ein zweites Wetter, meldete sich das System: „Audit läuft. Unregelmäßigkeiten werden protokolliert. Bitte bewahren Sie Ruhe.“ ALEPH oder jemand, der so tat. Höflich. Unerbittlich. Manchmal falsch.
+Gleichzeitig, wie ein zweites Wetter, meldete sich das System: „Audit läuft. Unregelmäßigkeiten werden protokolliert. Bitte bewahren Sie Ruhe.“ ALEPH oder jemand, der so tat. Sachlich, ohne Drohung, und gerade darum eine Drohung. Manchmal falsch.
 
 Ibarra über Funk: „Voss, Lage.“
 
-„Zwei Teams, eine Charge, Käufer vor der Tür, Patienten im Wartezimmer, O-12 am Tisch.“
+„Zwei Teams, eine Charge, Käufer vor der Tür, Patienten im Wartezimmer“ — und, wenn Claire in 242 am Klapptisch gesessen hatte, fügte Mara hinzu: „O-12 am Tisch.“ War Claire nicht am Tisch gewesen, sagte Mara nur: „Claire Vasseur ist in der Halle.“
 
 Stille. Dann: „Ich habe zu wenig Schlaf und zu viel Wissen, Voss. Bringen Sie mir meine Leute zurück. Alle. Den Rest — den Rest unterschreibe ich, wenn ich muss.“
 
 Das war ein Kompliment, fast. Von Ibarra zählte das.
 
-**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn du das Ledger aus der Klinik ohne Namen kennst (Akt 2); wenn Rui Almeidas Schuld und Messenger-Spur bekannt sind (Akt 3); wenn Mei-Lin Zhao dir einen Namen schuldet; wenn Claire Vasseur am Tisch sitzt. Gelungen: Du gewinnst Zeit: Die Käufer zögern, Alarmstufe bleibt. Misslungen: Die Alarmstufe steigt um 1 und jemand wird verletzt — notiere wen, aber dein Weg ändert sich nicht. Der Würfel entscheidet die Lage, nie deine Entscheidung.
+**Kipppunkt — Mara würfelt:** Wirf einen W20 ≤ 12 (Maras WIP) + Vorteile. Vorteile geben +3 je zutreffendem Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3 auf den Zielwert: wenn du das Ledger aus der Klinik ohne Namen kennst (Akt 2); wenn Rui Almeidas Schuld und Messenger-Spur bekannt sind (Akt 3); wenn Mei-Lin Zhao dir einen Namen schuldet; wenn Claire Vasseur in 242 am Tisch saß. Gelungen: Du gewinnst Zeit: Die Käufer zögern, Alarmstufe bleibt. Misslungen: Die Alarmstufe steigt um 1 und jemand wird verletzt — notiere wen, aber dein Weg ändert sich nicht. Der Würfel entscheidet die Lage, nie deine Entscheidung.
 
-Mara sah in die Runde: Denis, Lina, Sshae, Vorn, Ithil, Samenwächter, Haddad, Claire, Petra im Wartezimmer, Yara bei Noa. „Wir haben zwanzig Minuten bis Mitternacht. Jeder nimmt eine Aufgabe. Keine Helden. Namen merken.“
+Mara sah in die Runde: Denis, Lina, Sshae, Vorn, Ithil, Samenwächter, Haddad und Claire in der Halle, Petra, Yara und Noa noch auf der Klinikseite, wo die Patienten warteten. „Wir haben zwanzig Minuten bis Mitternacht. Jeder nimmt eine Aufgabe. Keine Helden. Namen merken.“
 
 **[1]** Die Klinikseite verteidigen: Wartezimmer, Noa, Yara, Petra. [Zustand: Beziehung Patienten, Verletzung möglich] → 244
 
@@ -382,17 +384,17 @@ Mara sah in die Runde: Denis, Lina, Sshae, Vorn, Ithil, Samenwächter, Haddad, C
 
 **[3]** Die Charge sichern, bis sie um Mitternacht fertig ist. [Zustand: Silk gesichert, Alarmstufe +1] → 246
 
-**[4]** Die Käuferliste purgieren, während Denis sie noch lesen kann. [Zustand: Information Käufer, Beweis in Gefahr] → 247
+**[4]** Die Käuferliste lesen und dann aus dem System der Anlage löschen, bevor die Käufer sie selbst bereinigen. [Zustand: Information Käufer, Beweis in Gefahr] → 247
 
 **[5]** Das Dach halten: sehen, wer kommt, und wer geht, und wer nie ankommt. [Zustand: Information Lage, Lina/Ithil Gefahr] → 248
 
 ## 244
 
-Lina nahm die Klinikseite, weil sie dort schon gesessen hatte, als Kundin mit einer Lüge über einen kranken Bruder. Jetzt saß sie dort als Soldatin mit einer Wahrheit über ein krankes Mädchen, und der Unterschied war kleiner, als sie gehofft hatte.
+Wenn du über 227 hineinkamst, nahm Lina die Klinikseite, weil sie dort schon gesessen hatte, als Kundin mit einer Lüge über einen kranken Bruder; jetzt saß sie dort als Soldatin mit einer Wahrheit über einen kranken Jungen, und der Unterschied war kleiner, als sie gehofft hatte. Kamst du anders hinein, betrat Lina das Wartezimmer jetzt zum ersten Mal — nicht als Kundin, sondern als Soldatin, die sich zwischen die Wartenden und die Tür stellte, und sie begriff in einem Blick, warum dieser Raum schlimmer war als jede Verbrecherhöhle: Hier warteten Menschen auf Heilung, während sie verkauft wurden.
 
-„Wenn sie kommen“, sagte Yara, Noas Hand in ihrer, „was sage ich ihr?“
+„Wenn sie kommen“, sagte Yara, Noas Hand in ihrer, „was sage ich ihm?“
 
-„Dass Mara einen Bruder hat, der auch wartet. Dass Warten schnell geht, wenn man zusammen wartet. Dass ihre Zeichnung hängt, wo alle sie sehen.“
+„Dass Mara einen Bruder hat, der auch wartet. Dass Warten schnell geht, wenn man zusammen wartet. Dass seine Zeichnung hängt, wo alle sie sehen.“
 
 Noa sah Lina an. „Du hast Angst.“
 
@@ -400,7 +402,7 @@ Noa sah Lina an. „Du hast Angst.“
 
 „Gut“, sagte Noa mit der Grausamkeit und Gnade von Neunjährigen. „Dann bist du ehrlich. Mama sagt, ehrliche Leute lügen nur, wenn sie müssen.“
 
-Draußen Schritte, Technikerschritte, Soldatengang. Lina stellte sich in die Tür, June Foto im Helm, Brief unabgeschickt, Herz laut. Sie dachte: Beweis oder Leben, das war ihr Preis, und sie hatte ihn sich selbst ausgesucht, aus Langeweile, aus Behütetheit, aus dem Wunsch dazuzugehören. Jetzt gehörte sie dazu. Es fühlte sich nicht wie Sieg an. Es fühlte sich wie ein Wartezimmer an, in dem man bleibt.
+Draußen Schritte, Technikerschritte, Soldatengang. Lina stellte sich in die Tür, Junes Foto im Helm, Brief unabgeschickt, Herz laut. Sie dachte: Beweis oder Leben, das war ihr Preis, und sie hatte ihn sich selbst ausgesucht, aus Langeweile, aus Behütetheit, aus dem Wunsch dazuzugehören. Jetzt gehörte sie dazu. Es fühlte sich nicht wie Sieg an. Es fühlte sich wie ein Wartezimmer an, in dem man bleibt.
 
 Petra Lind stellte sich neben sie, mit einem Feuerlöscher und einem Gesicht wie eine Liste, die endlich gelesen wird. „Meine Nachtschicht“, sagte sie. „Meine Tür.“
 
@@ -408,7 +410,7 @@ Petra Lind stellte sich neben sie, mit einem Feuerlöscher und einem Gesicht wie
 
 ## 245
 
-Evakuieren hieß: alte Frau mit Kinderjacke, Mann, der seine Hand still zu halten übte, Yara mit Noa auf dem Arm, Petra mit Akten, die sie nicht losließ, weil Namen darin standen. Denis führte sie durch den Gang mit den Kinderzeichnungen, und Noa zeigte auf ihre: „Die nehm ich mit, wenn wir gehen. Hände zu groß, das bin ich.“
+Evakuieren hieß: alte Frau mit Kinderjacke, Mann, der seine Hand still zu halten übte, Yara mit Noa auf dem Arm, Petra mit Akten, die sie nicht losließ, weil Namen darin standen. Denis führte sie durch den Gang mit den Kinderzeichnungen, und Noa zeigte auf seine: „Die nehm ich mit, wenn wir gehen. Hände zu groß, das bin ich.“
 
 „Wir kommen zurück“, sagte Denis, und wusste nicht, ob es stimmte, und sagte es trotzdem, weil Aisha ihm beigebracht hatte, dass manche Sätze keine Versprechen sind, sondern Geländer.
 
@@ -418,7 +420,7 @@ Yara blieb an der Tür stehen. „Wenn die Charge fertig ist und wir weg sind �
 
 „Ich“, sagte Haddad hinter ihr. „Oder Mara. Oder der alte Mann, der nie läuft. Einer von uns bleibt immer. Das ist unser Fehler seit Jahren.“
 
-Der Bus fuhr. Die Anlage wurde kleiner und gefährlicher, wie alles, was man zurücklässt, um Menschen zu retten.
+Petra stieg als Letzte ein und blieb bei den Patienten und ihren Akten; sie würde nicht in der Anlage sein, wenn die Käufer kamen. Der Bus fuhr. Die Anlage wurde kleiner und gefährlicher, wie alles, was man zurücklässt, um Menschen zu retten.
 
 **[Weiter → 249]**
 
@@ -440,7 +442,7 @@ Sie lud ihre Waffe und dachte an Tee, an Meditation, zehn Minuten morgens, mehr 
 
 ## 247
 
-Denis purgierte die Käuferliste, während sie noch lebte. Das war sein Wort: purgieren, als wäre es Medizin. Namen verschwanden, Tarnungen fielen, und darunter kam zum Vorschein, was immer darunter liegt: Gier mit Aktenzeichen.
+Denis las die Käuferliste, während sie noch lebte, schrieb jeden Namen in sein Papierbuch und löschte die Einträge dann aus dem System der Anlage — nicht, um Beweise zu vernichten, sondern damit die Käufer ihre eigenen Spuren nicht mehr umschreiben konnten, sobald sie durch die Tür kamen. Was gelöscht war, stand jetzt nur noch auf Papier; das war der Schutz und die Gefahr zugleich. Tarnungen fielen, und darunter kam zum Vorschein, was immer darunter liegt: Gier mit Aktenzeichen.
 
 „Der O-12-nahe Käufer“, sagte er zu Claire, ohne aufzusehen. „Er kauft über eine Stiftung. Deine Stiftung, Claire. Nicht du. Aber dein Name steht im Stiftungsrat, drei Zeilen unter dem Geld.“
 
@@ -448,9 +450,9 @@ Claire wurde still, wie Menschen still werden, wenn ein Bericht sie einholt. „
 
 „Und der dritte Käufer“, sagte Denis. „Der gezielt nicht-menschliche Namen kauft. Er ist kein Mensch, Mara. Oder er war es. Die Signatur — sie ist wie ein Echo. Wie Vorns Lied, falsch gesungen, aber absichtlich.“
 
-Sshae, die zugehört hatte, sagte: „Die EI kauft ihre eigenen Kinder zurück, um sie zu zählen. Oder jemand kauft sie, um sie auszulöschen. Beides ist ein Käufer, den man nicht anrufen kann.“
+Sshae, die zugehört hatte, sagte: „Die EI kauft ihre eigenen Kinder zurück, um sie zu zählen. Oder jemand kauft sie, um sie auszulöschen. So oder so ist es ein Käufer, den man nicht anrufen kann.“
 
-Denis kopierte, löschte, schrieb auf. Beweis und Waffe und Liste. Als er fertig war, wusste er mehr und war sicherer und gefährdeter, alles zugleich, wie alle in dieser Nacht.
+Denis kopierte, löschte, schrieb auf. Beweis und Waffe und Liste. Als er fertig war, wusste er mehr und war sicherer und gefährdeter, alles zugleich, wie alle in dieser Nacht. Claires Name stand jetzt in seinem Buch, drei Zeilen unter dem Geld, von ihr selbst in Auftrag gegeben — das würde zählen, wenn ein Zeuge kam.
 
 **[Weiter → 249]**
 
@@ -478,11 +480,11 @@ Lina notierte es, mit nassen Fingern, in Denis' Art: Papier, Namen, Zeit. Ithil 
 
 ## 249
 
-Um elf Uhr achtundvierzig sagte Haddad den Satz, auf den alle gewartet und vor dem alle Angst gehabt hatten: „Die Charge ist stabil. Zwölf Minuten, dann kann ich sie entnehmen. Vorher ist sie Medizin und Gift in einem Behälter.“
+Um zwölf vor zwölf sagte Haddad den Satz, auf den alle gewartet und vor dem alle Angst gehabt hatten: „Die Charge ist stabil. Zwölf Minuten, dann kann ich sie entnehmen. Vorher ist sie Medizin und Gift in einem Behälter.“
 
-Draußen öffnete sich das Tor für die Käufer. Drinnen wurde es still wie in Krankenhäusern, wenn niemand weiß, ob hinter einer Tür eine gute Nachricht steht. Mara sah Denis an, Lina, Sshae. Zwei Teams, eine Anlage, kein sauberer Weg: Zerstörte sie die Raffinerie, zerstörte sie Noas und Tomas' nächste Monate. Ließ sie sie stehen, verkaufte sie weiter Namen — Ruis Schuld, Aishas Schichtpläne, den nicht-menschlichen Namen einer Zelle.
+Draußen öffnete sich das Tor für die Käufer. Drinnen wurde es still wie in Krankenhäusern, wenn niemand weiß, ob hinter einer Tür eine gute Nachricht steht. Mara sah Denis an, Sshae und — wenn Lina nicht auf dem Dach, auf der Klinikseite oder bei den evakuierten Patienten war — auch Lina. Zwei Teams, eine Anlage, kein sauberer Weg: Zerstörte sie die Raffinerie, zerstörte sie Noas und Tomas' nächste Monate. Ließ sie sie stehen, verkaufte sie weiter Namen — Ruis Schuld, Aishas Schichtpläne und, wenn du ihn in 236 nicht hattest löschen lassen, den nicht-menschlichen Namen einer Zelle. Hattest du ihn in 236 schon löschen lassen, stand an seiner Stelle eine Lücke in der Auktion, und die Käufer würden fragen, wer sie gemacht hatte; gelöscht war der Name, vergessen war er nicht. Waren die Patienten in 245 schon evakuiert, war das Wartezimmer leer und die Charge das Einzige, was noch auf der Klinikseite wartete; waren sie es nicht, warteten Yara, Noa und die anderen noch hinter der Tür, während draußen die Käufer ausstiegen.
 
-Claire Vasseur legte ihr Papier auf den Klapptisch. „Ich kann sie aufhalten. Nicht für immer. Für Minuten. Minuten sind heute Nacht eine Währung, Leutnantin, und ich bin fast pleite.“
+Claire Vasseur legte ihr Papier auf den Tisch — auf den Klapptisch aus 242, wenn sie ihn aufgestellt hatte, sonst auf eine Kiste, als wäre Diplomatie eine Möbelform. „Ich kann sie aufhalten. Nicht für immer. Für Minuten. Minuten sind heute Nacht eine Währung, Leutnantin, und ich bin fast pleite.“
 
 „Und ich kann die Charge teilen“, sagte Haddad. „Wenig für Noa, wenig für Tomas, nichts für den Markt. Aber Teilen heißt: Niemand bekommt genug. Ich habe mein Leben lang zu wenig verteilt und es Barmherzigkeit genannt.“
 
@@ -508,7 +510,7 @@ Der Mann mit dem Koffer lächelte, wie Männer lächeln, die Verträge für Waff
 
 „Sie könnten seinen Namen aus Ihrem Mund lassen“, sagte Mara, und ihre Kälte war präzise und gefährlich, wie immer, wenn sie nicht schrie. „Das ist mein erstes Angebot. Es wird nicht besser.“
 
-Hinter ihr stand Lina, zu jung und zu mutig, und stellte sich so, dass man sie sehen musste. Das war ihr Beweis, und er kostete sie sichtbar Kraft. Die Techniker, die wie Soldaten gingen, rechneten. Nicht mit Mara. Mit der Kamera über der Tür, mit Denis' blindem Fleck, der vielleicht keiner war, mit der Frage, ob Schießen hier teurer war als Warten.
+Wenn Lina in der Halle war — nicht auf dem Dach aus 248, nicht auf der Klinikseite aus 244 und nicht bei den Evakuierten aus 245 —, stand sie hinter Mara, zu jung und zu mutig, und stellte sich so, dass man sie sehen musste; das war ihr Beweis, und er kostete sie sichtbar Kraft. War Lina anderswo, stand Mara allein vor den Käufern, und Denis' Kamera über der Tür war der einzige Zeuge, den sie ihnen zeigen konnte. Die Techniker, die wie Soldaten gingen, rechneten. Nicht mit Mara. Mit der Kamera über der Tür, mit Denis' blindem Fleck, der vielleicht keiner war, mit der Frage, ob Schießen hier teurer war als Warten.
 
 „Zwölf Minuten“, sagte der Kofferträger schließlich. „Dann gehört die Charge dem Markt.“
 
@@ -524,15 +526,13 @@ Denis drehte das System, wie man einen Spiegel dreht: Plötzlich sahen die Käuf
 
 „Oh“, sagte Denis leise. „Das war nicht geplant. Das war Gerechtigkeit mit schlechtem Timing.“
 
-Die höfliche Stimme meldete sich: „Unregelmäßigkeit festgestellt. Audit läuft. Bitte bewahren Sie Ruhe.“
+Die sachliche Stimme meldete sich: „Unregelmäßigkeit festgestellt. Audit läuft. Bitte bewahren Sie Ruhe.“
 
-„Ruhe“, murmelte Denis. „Aisha sagt das auch, wenn die Jüngste Fieber hat und ich Witze mache. Es hilft nie. Aber man sagt es, damit die Hände etwas zu tun haben.“ Seine Hände taten etwas: Sie kopierten, sie markierten, sie schrieben auf Papier, was das System vielleicht löschen würde. Namen, Zeiten, Käufer. Papier lügt nicht so leicht.
+„Ruhe“, murmelte Denis. „Aisha sagt das auch, wenn die Jüngste Fieber hat und ich Witze mache. Es hilft nie. Aber man sagt es, damit die Hände etwas zu tun haben.“ Seine Hände taten etwas: Sie kopierten, sie markierten, sie schrieben auf Papier, was das System vielleicht löschen würde. Namen, Zeiten, Käufer. Was das System löschte, blieb in seiner Handschrift stehen.
 
-Draußen fluchte jemand. Drinnen las Petra Lind auf einem Bildschirm ihren eigenen Namen, ihre Schicht, ihren Preis, und wurde sehr still. „Ich bin ein Los“, sagte sie. „Nachtschicht, Petra Lind, ein Los.“
+Draußen fluchte jemand. Drinnen erschien auf einem Bildschirm Petra Linds Name, ihre Schicht, ihr Preis. Wenn Petra noch in der Anlage war — wenn du die Patienten in 245 nicht evakuiert hattest —, las sie ihn selbst und wurde sehr still. „Ich bin ein Los“, sagte sie. „Nachtschicht, Petra Lind, ein Los.“ War Petra mit den Evakuierten weg, las Denis ihren Namen laut, damit er nicht nur als Los auf einem Bildschirm stand, und schrieb ihn in sein Buch: Petra Lind, Nachtschicht, Zeugin, nicht Ware.
 
-„Sie sind eine Zeugin“, sagte Denis. „Das ist gefährlicher und besser. Schreiben Sie auf, was Sie sehen. Ich gebe Ihnen einen Stift. Meinen besten. Meine Älteste hat ihn mir geschenkt, also bringen Sie ihn zurück, hören Sie? Bringen Sie sich zurück.“
-
-Petra nahm den Stift wie eine Waffe und wie ein Geländer. Auf den Bildschirmen stiegen keine Zahlen mehr. Sie fielen, und fallende Zahlen machen Menschen ehrlich oder gewalttätig. Beides war unterwegs.
+Wenn Petra da war, sagte Denis zu ihr: „Sie sind eine Zeugin. Das ist gefährlicher und besser. Schreiben Sie auf, was Sie sehen. Ich gebe Ihnen einen Stift. Meinen besten. Meine Älteste hat ihn mir geschenkt, also bringen Sie ihn zurück, hören Sie? Bringen Sie sich zurück.“ Petra nahm den Stift wie eine Waffe und wie ein Geländer. War sie weg, steckte Denis den Stift wieder ein und schrieb selbst weiter, für sie mit, bis sie es selbst lesen konnte. Auf den Bildschirmen stiegen keine Zahlen mehr. Sie fielen, und fallende Zahlen machen Menschen ehrlich oder gewalttätig. Ehrlichkeit und Gewalt waren unterwegs, und niemand wusste, welche zuerst durch die Tür kam.
 
 **[Weiter → 255]**
 
@@ -540,7 +540,7 @@ Petra nahm den Stift wie eine Waffe und wie ein Geländer. Auf den Bildschirmen 
 
 Sshae und Vorn gingen nicht durch Türen. Sie gingen durch die Stellen, an denen die Anlage vergessen hatte, eine Wand zu sein: Wartungsschächte, Kabeltrassen, den blinden Winkel hinter dem warmen Behälter, wo es nach heißem Öl und süßem Tee roch.
 
-Ithil blieb bei Lina, weil Sshae es so entschieden hatte und weil Ithil zum ersten Mal nicht widersprach. „Bring ihr bei, einen Brief abzuschicken“, sagte Sshae. „Wenn wir leben.“
+Ithil blieb bei Lina, wo immer Lina in dieser Nacht stand — auf dem Dach aus 248, auf der Klinikseite aus 244, bei den Evakuierten aus 245 oder in der Halle —, weil Sshae es so entschieden hatte und weil Ithil zum ersten Mal nicht widersprach. „Bring ihr bei, einen Brief abzuschicken“, sagte Sshae. „Wenn wir leben.“
 
 Am Kern der Anlage blieb Vorn stehen. Rohre wie Adern, Pumpen wie Herzen, die Charge in ihrer Mitte, reifend, summend. „Hier stirbt es“, sagte er, genau wie immer. „Oder hier lebt es. Derselbe Ort.“
 
@@ -556,7 +556,7 @@ Vorn nickte und sang, ganz leise, falsch, zwei Takte eines menschlichen Kinderli
 
 Claire Vasseur hielt die Käufer mit Papier auf. Es war erstaunlich, wie lange Papier Menschen aufhalten konnte, die Verträge für Waffen hielten — wenn das Papier von O-12 kam und die Frau dahinter lächelte wie jemand, der schon einmal zu spät gemeldet hatte und es nie wieder tun würde.
 
-„Beobachterstatus“, sagte sie. „Diplomatische Immunität des Verfahrens. Sie kennen das. Sie haben es selbst benutzt, meine Herren, über eine Stiftung, deren Rat ich zufällig kenne.“ Sie sah den Kofferträger an. „Drei Zeilen unter dem Geld steht mein Name. Ich habe ihn gefunden. Danke für die Buchführung.“
+„Beobachterstatus“, sagte sie. „Diplomatische Immunität des Verfahrens. Sie kennen das. Sie haben es selbst benutzt, meine Herren, über eine Stiftung, deren Rat ich zufällig kenne.“ Wenn Denis die Käuferliste in 247 gelesen und gelöscht hatte, wusste Claire schon, was sie jetzt sagte; wenn nicht, erkannte sie den Namen der Stiftung auf dem Koffer des Mannes und begriff es in diesem Augenblick, vor allen. Sie sah den Kofferträger an. „Drei Zeilen unter dem Geld steht mein Name. Ich habe ihn gefunden. Danke für die Buchführung.“
 
 Der Mann verlor sein Lächeln wie eine Maske, die zu schwer wurde. „Sie zerstören Ihre Karriere, Madame Vasseur.“
 
@@ -572,19 +572,15 @@ Hinter ihr öffnete sich keine Tür. Aber die Käufer blieben stehen, und Stehen
 
 ## 254
 
-Haddad und Petra arbeiteten, wie Menschen in Kliniken arbeiten, wenn die Welt draußen laut wird: schnell, leise, mit Händen, die wussten, was sie taten, auch wenn sie zitterten.
+Wenn du die Patienten in 245 schon evakuiert hattest, waren Petra, Yara und Noa schon weg, und Haddad brachte jetzt allein in Sicherheit, was noch da war: die Charge, die Akten, die alte Frau oder den Mann mit der zitternden Hand, falls sie geblieben waren, und jeden Namen, der noch auf Klebeband passte. Waren die Patienten noch hier, arbeiteten Haddad und Petra, wie Menschen in Kliniken arbeiten, wenn die Welt draußen laut wird: schnell, leise, mit Händen, die wussten, was sie taten, auch wenn sie zitterten.
 
-„Noa zuerst“, sagte Haddad. „Dann die alte Frau mit der Kinderjacke. Dann der Mann, der seine Hand still hält — er übt, lassen Sie ihn, Üben ist auch Behandlung.“ Petra schrieb Namen auf Klebeband und klebte sie an Akten, an Taschen, an eine Kinderjacke. Namen, damit nichts verloren ging, was ein Mensch war.
+Waren die Patienten noch hier, sagte Haddad: „Noa zuerst. Dann die alte Frau mit der Kinderjacke. Dann der Mann, der seine Hand still hält — er übt, lassen Sie ihn, Üben ist auch Behandlung.“ Petra schrieb Namen auf Klebeband und klebte sie an Akten, an Taschen, an eine Kinderjacke. Namen, damit nichts verloren ging, was ein Mensch war. Yara trug Noa und das Stofftier mit einem Ohr. „Wenn die Charge fertig ist“, sagte sie zu Mara, „und wir weg sind, und ihr die Anlage verbrennt — wer entscheidet dann, dass mein Kind genug bekommen hat? Du? Der Doktor? Gott?“ „Wir“, sagte Mara. „Und wir werden uns irren, und wir werden es aufschreiben, und wir werden dafür geradestehen. Mehr habe ich nicht. Es ist mehr, als der Markt dir gegeben hat.“ Yara sah sie lange an. „Du lügst schlecht, Leutnantin. Das gefällt mir. Bleib dabei, auch wenn es wehtut.“
 
-Yara trug Noa und das Stofftier mit einem Ohr. „Wenn die Charge fertig ist“, sagte sie zu Mara, „und wir weg sind, und ihr die Anlage verbrennt — wer entscheidet dann, dass mein Kind genug bekommen hat? Du? Der Doktor? Gott?“
+Waren Yara, Noa und Petra nach 245 schon weg, schrieb Haddad die Namen selbst auf Klebeband und klebte sie an Akten und Taschen, langsamer als Petra, mit zitternden Händen, und Mara hielt ihm die Liste, damit kein Name fehlte. „Wer entscheidet, dass Noa genug bekommt, wenn die Charge fertig ist und sie schon weg ist?“, fragte Haddad, als spräche er Yaras Frage für sie aus. „Wir“, sagte Mara. „Und wir werden uns irren, und wir werden es aufschreiben, und wir werden dafür geradestehen. Mehr habe ich nicht.“ Haddad nickte. „Du lügst schlecht, Leutnantin. Das gefällt mir. Bleib dabei, auch wenn es wehtut.“
 
-„Wir“, sagte Mara. „Und wir werden uns irren, und wir werden es aufschreiben, und wir werden dafür geradestehen. Mehr habe ich nicht. Es ist mehr, als der Markt dir gegeben hat.“
+Der Kleinbus, den Claire aus einer Zuständigkeitslücke gezaubert hatte, wartete im Regen — oder, wenn er in 245 schon mit den Patienten gefahren war, ein zweiter Wagen aus derselben Lücke, mit laufendem Motor und ohne Fragen. Haddad blieb an der Tür der Anlage stehen, Kittel über Straßenkleidung, und sah dem Wagen nach wie ein Mann, der seine eigene Evakuierung verpasst hatte und es genau wusste.
 
-Yara sah sie lange an. „Du lügst schlecht, Leutnantin. Das gefällt mir. Bleib dabei, auch wenn es wehtut.“
-
-Der Kleinbus, den Claire aus einer Zuständigkeitslücke gezaubert hatte, wartete im Regen. Haddad blieb an der Tür der Anlage stehen, Kittel über Straßenkleidung, und sah den Patienten nach wie ein Mann, der seine eigene Evakuierung verpasst hatte und es genau wusste.
-
-„Ich bleibe“, sagte er. „Einer bleibt immer. Heute bin ich es, und ich habe es mir ausgesucht. Das ist neu. Das ist fast schön.“
+„Ich bleibe“, sagte er. „Einer bleibt immer. Heute bin ich es, und ich habe es mir ausgesucht. Das ist neu. Das ist fast ein Anfang.“
 
 **[Weiter → 255]**
 
@@ -592,9 +588,9 @@ Der Kleinbus, den Claire aus einer Zuständigkeitslücke gezaubert hatte, wartet
 
 Um Mitternacht wurde die Charge fertig, und die Anlage hielt für einen Atemzug inne, wie ein Körper, der nicht weiß, ob er heilen oder sterben soll. Auf dem Bildschirm: Reinheit erreicht. Darunter, kleiner, die Auktion, eingefroren, die Käufer, die Namen, die Preise. Rettung als Kurve. Verrat als Kurve. Dieselbe Linie, jetzt am höchsten Punkt.
 
-Haddad entnahm die Dosen mit Händen, die nicht mehr zitterten. „Für Noa. Für Tomas. Für die alte Frau, wenn ihr Herz es erlaubt. Der Rest —“ Er sah Mara an, Sshae, Claire. „Der Rest ist der Grund, warum diese Anlage existiert. Und der Grund, warum sie sterben muss. Beides in denselben Rohren.“
+Haddad entnahm die Dosen mit Händen, die nicht mehr zitterten. „Für Noa. Für Tomas. Für die alte Frau, wenn ihr Herz es erlaubt. Der Rest —“ Er sah Mara an, Sshae, Claire. „Der Rest ist der Grund, warum diese Anlage existiert. Und der Grund, warum sie sterben muss. Rettung und Verrat in denselben Rohren.“
 
-Draußen die Käufer, drinnen zwei Teams, dazwischen ein Klapptisch, ein Koffer mit Verträgen und ein Mann im Fahrzeug, der wartete und kein Käufer war, sondern ein Zeuge. Zeugen sind gefährlicher.
+Draußen die Käufer, drinnen zwei Teams, dazwischen ein Tisch, ein Koffer mit Verträgen und Papiere, die es offiziell nicht gab. Und ein Fahrzeug ohne Licht, das noch immer wartete: Wenn Lina und Ithil in 248 auf dem Dach gelegen hatten, wussten sie von Vorn, dass der Wartende darin kein Käufer war, sondern ein Zeuge; wenn nicht, war es nur ein dunkles Fahrzeug, das nicht wegfuhr, und das war schon genug. Zeugen sind gefährlicher.
 
 Ibarra über Funk: „Voss, Mitternacht. Bericht in einem Satz.“
 
@@ -620,11 +616,11 @@ Mara sah die Dosen, das Ledger, die Türen, die Gesichter. Alles zugleich ging n
 
 Es war keine Taktik. Es war Tomas' Hand, die still zu halten übte, und Noas Hand in Yaras, und eine alte Frau, die eine Kinderjacke hielt, als wäre sie ein Versprechen. Haddad verpackte die Dosen wie Kinderzeichnungen: vorsichtig, mit Namen darauf. Noa. Tomas. Nicht Los sieben, nicht Charge sieben. Namen.
 
-„Wer bringt sie?“, fragte Lina.
+„Wer bringt sie?“, fragte Lina, wenn sie in der Halle war; wenn nicht, fragte es Denis, und Mara antwortete beiden gleich.
 
-„Petra fährt, Claire deckt das Papier, Denis löscht die Route aus jedem System, das er erreichen kann, und schreibt sie auf Papier, das er verbrennt, wenn sie angekommen sind.“ Mara sah Petra an. „Nachtschicht, Petra Lind. Ihre Tür, Ihr Bus, Ihre Namen. Bringen Sie sie zurück. Alle.“
+Wenn Petra noch in der Anlage war — wenn sie nicht in 245 mit den evakuierten Patienten gefahren war und nicht in 254 mit dem Bus die Klinikseite verlassen hatte —, sagte Mara: „Petra fährt, Claire deckt das Papier, Denis löscht die Route aus jedem System, das er erreichen kann, und schreibt sie auf Papier, das er verbrennt, wenn sie angekommen sind.“ Mara sah Petra an. „Nachtschicht, Petra Lind. Ihre Tür, Ihr Bus, Ihre Namen. Bringen Sie sie zurück. Alle.“ Petra nickte — wenn Denis ihr in 251 seinen Stift gegeben hatte, trug sie ihn in der Tasche wie einen Talisman; wenn nicht, trug sie nur die Liste der Namen, die sie selbst auf Klebeband geschrieben hatte. „Ich war ein Los“, sagte sie. „Jetzt bin ich ein Kurier. Das ist ein Aufstieg, glaube ich. Schreiben Sie das in Ihren Bericht, Leutnantin. Mit meinem Namen, richtig geschrieben.“
 
-Petra nickte, den Stift von Denis' Ältester in der Tasche wie einen Talisman. „Ich war ein Los“, sagte sie. „Jetzt bin ich ein Kurier. Das ist ein Aufstieg, glaube ich. Schreiben Sie das in Ihren Bericht, Leutnantin. Mit meinem Namen, richtig geschrieben.“
+War Petra dagegen schon bei den Patienten — nach 245 oder 254 —, fuhr der Fahrer, den Claire aus ihrer Zuständigkeitslücke geholt hatte, und Petra empfing die Dosen dort, wo Noa und die anderen warteten, und meldete die Ankunft über Funk, mit jedem Namen einzeln. Claire deckte das Papier, Denis löschte die Route aus jedem System, das er erreichen konnte, und schrieb sie auf Papier, das er verbrennen würde, wenn die Dosen angekommen waren. Kurier war dann kein einzelner Mensch, sondern eine Kette aus Namen, und Mara merkte sich jedes Glied.
 
 Der Bus fuhr in den Regen. Mara blieb zurück und fühlte die Zeit, die sie verloren hatte, wie eine Wunde, die man sich selbst ausgesucht hat: Sie schmerzte ehrlich. Irgendwo würde Tomas eine Spritze bekommen und fluchen und Carla anrufen oder wegstoßen. Irgendwo würde Noa schnell warten und vielleicht, vielleicht, langsamer sterben als ihr Körper geplant hatte. Das war nicht genug. Es war alles, was diese Nacht hergab, und Mara nahm es, ohne es schön zu nennen.
 
@@ -636,7 +632,7 @@ Hinter ihr stiegen die Käufer aus ihren Fahrzeugen. Die Minuten waren um.
 
 „Das Ledger“, sagte Mara. „Endgültig. Wenn die Medizin geht und die Beweise sterben, kaufen sie morgen die nächste Klinik.“
 
-Denis kopierte, wie andere beteten: vollständig, mit Angst vor Auslassungen. Käufer, Stiftungen, Tarnungen, Rui Almeidas Schulden, Mei-Lin Zhaos Zeichen, Aishas Schichtpläne, Claires Name drei Zeilen unter dem Geld. Und die Namen der Patienten, halb anonymisiert, halb nicht, Tomas und Noa und Petra Lind, Nachtschicht, ein Los.
+Denis kopierte, wie andere beteten: vollständig, mit Angst vor Auslassungen — und mit den Lücken, die dein Weg schon gemacht hatte. Wenn du in 236 den nicht-menschlichen Namen hattest löschen lassen, fehlte er in der Kopie, und Denis schrieb an seine Stelle in sein Buch: *Hier war ein Name. Mara hat die Löschung befohlen.* Wenn Denis die Käuferliste in 247 schon gelesen und aus dem System gelöscht hatte, stand sie jetzt nur noch in seinem Papierbuch, und er kopierte aus dem Buch zurück, Zeile für Zeile, Claires Name drei Zeilen unter dem Geld eingeschlossen; hatte er sie nicht gelesen, kopierte er Käufer, Stiftungen und Tarnungen aus dem System, ohne zu wissen, welcher Name drei Zeilen unter welchem Geld stand. Rui Almeidas Schulden, Mei-Lin Zhaos Zeichen, Aishas Schichtpläne. Und die Namen der Patienten, halb anonymisiert, halb nicht, Tomas und Noa und Petra Lind, Nachtschicht, ein Los.
 
 „Das ist eine Waffe“, sagte Denis. „Und ein Beweis. Und eine Liste von Leuten, die sterben, wenn wir sie falsch benutzen. Ich schreibe auf, für wen sie ist. Papier. Jetzt. Für die Namen darauf, nicht für den Bericht. Das hast du schon geschrieben, Mara. Jetzt unterschreibe ich darunter. Denis Adeyemi, drei Kinder, eine Frau im Nachtdienst, Schulden, Gewissen. Alles wahr. Alles teuer.“
 
@@ -654,13 +650,15 @@ Draußen schloss sich eine Fahrzeugtür. Die Käufer hatten genug gewartet.
 
 „Tilgen“, sagte Mara. „Die Namen der Zelle. Aus jedem System. Endgültig.“
 
-Denis zögerte, und diese Sekunde war seine ganze Geschichte. „Wenn ich tilge, ist der Beweis weg, dass sie verkauft werden sollten. Dann kann Claire nichts melden, Ibarra nichts unterschreiben, niemand —“
+Wenn du in 236 schon den einen nicht-menschlichen Namen aus der Auktion hattest löschen lassen, sah Denis auf die Lücke, die schon da war, und sagte: „Einer fehlt schon, Mara. Der aus der Auktion. Jetzt tilge ich den Rest: die anderen Namen der Zelle, die Fragmente, die Bewegungsprofile, alles, womit man sie finden könnte. Zweimal löschen ist nicht dasselbe wie einmal; beim zweiten Mal weiß man, was es kostet.“ Mara nickte. „Dann tilg den Rest. Und schreib in dein Buch, dass ich es befohlen habe, beide Male. Mit meinem Namen. Wie immer.“
 
-„Dann lebt eine Zelle, die morgen tot wäre. Tilg sie. Und schreib in dein Buch, dass ich es befohlen habe. Mit meinem Namen. Wie immer.“
+Hattest du in 236 nichts löschen lassen, zögerte Denis, und diese Sekunde war seine ganze Geschichte. „Wenn ich tilge, ist der Beweis weg, dass sie verkauft werden sollten. Dann kann Claire nichts melden, Ibarra nichts unterschreiben, niemand —“ „Dann lebt eine Zelle, die morgen tot wäre. Tilg sie. Und schreib in dein Buch, dass ich es befohlen habe. Mit meinem Namen. Wie immer.“
+
+Und wenn Denis das Ledger in 232 schon vollständig kopiert hatte, tilgte er die Namen der Zelle auch aus seiner Kopie, vor Sshaes Augen, Seite für Seite; was blieb, war nur sein Vermerk, dass Mara es befohlen hatte. Eine Kopie, die man nicht tilgt, ist nur ein zweites Verkaufsregal.
 
 Er tilgte. Namen verschwanden aus Listen wie Atemzüge aus kalter Luft. Sshae stand daneben und sagte jeden Namen einmal leise, bevor er fiel, wie man Samen in Erde legt: nicht um sie zu behalten, sondern um sie weiterzugeben. Ihr Partner. Vorns Partnerin, die sich nicht gemeldet hatte. Ithils Regenversprechen. Das Kind in der anderen Zelle, dessen Nachrichten selten kamen.
 
-„Du hast unsere Toten aus euren Listen genommen“, sagte Sshae zu Mara. „Jetzt stehen sie nur noch in uns. Das ist, wo sie hingehören. Das ist, wo sie sicher sind und wo sie sterben können, wenn wir sterben. Beides. So ist es bei uns immer.“
+„Du hast unsere Toten aus euren Listen genommen“, sagte Sshae zu Mara. „Jetzt stehen sie nur noch in uns. Das ist, wo sie hingehören. Das ist, wo sie sicher sind und wo sie sterben können, wenn wir sterben. Sicher und sterblich zugleich. So ist es bei uns immer.“
 
 „Bei uns auch“, sagte Mara und dachte an eine Dienstmarke in ihrer Tasche und eine Liste in Ibarras Schublade. „Wir nennen es nur anders. Wir nennen es Bericht.“
 
@@ -688,7 +686,7 @@ Draußen bewegten sich die Käufer. Übernahme hieß: Jede Tür verteidigen, jed
 
 „Festsetzen“, sagte Mara. „Die Käufer. Bevor sie Zeugen werden oder verschwinden.“
 
-Lina und Ithil kamen vom Dach herunter wie zwei Sätze in verschiedenen Sprachen, die dasselbe bedeuteten: Wir haben gesehen, wer kommt. „Drei Fahrzeuge, ein Koffer, ein Wartender“, meldete Lina. „Vier Fahrzeuge“, korrigierte Ithil. „Eines ohne Licht. Ihr seht, was ihr erwartet.“
+Wenn Lina und Ithil in 248 auf dem Dach gelegen hatten, kamen sie jetzt vom Dach herunter wie zwei Sätze in verschiedenen Sprachen, die dasselbe bedeuteten: Wir haben gesehen, wer kommt. „Drei Fahrzeuge, ein Koffer, ein Wartender“, meldete Lina. „Vier Fahrzeuge“, korrigierte Ithil. „Eines ohne Licht. Ihr seht, was ihr erwartet.“ Waren sie nicht auf dem Dach gewesen, kamen sie aus der Halle und von der Klinikseite, wo immer dein Weg sie hingestellt hatte, und Denis meldete von seinen Kameras, was er sehen konnte: „Drei Fahrzeuge, ein Koffer.“ Ithil sah durch die Tür in den Regen und sagte: „Vier. Eines ohne Licht, hinter der Mauer. Ihr seht, was ihr erwartet.“
 
 „Festsetzen heißt Hände sehen“, sagte Mara. „Keine Schüsse, wenn es geht. Wenn es nicht geht, Namen merken. Jeder Schuss bekommt einen Namen, habt ihr gehört? Auch unsere.“
 
@@ -702,7 +700,7 @@ Nur der Wartende im Fahrzeug ohne Licht stieg nicht aus. Er wartete weiter. Zeug
 
 ## 261
 
-Der Wartende stieg aus, als die Käufer festgesetzt, vertrieben oder verhandelt waren: ohne Uniform, Koffer oder Eile, wie jemand, der Berichte liest, bevor sie geschrieben werden.
+Der Wartende stieg aus dem Fahrzeug ohne Licht, als die Käufer — je nach deinem Weg — festgesetzt, aufgehalten, vertrieben oder noch immer vor der Tür standen und rechneten: ohne Uniform, Koffer oder Eile, wie jemand, der Berichte liest, bevor sie geschrieben werden.
 
 „Leutnantin Voss“, sagte er. „Hauptmann Ibarra weiß von dieser Anlage. Länger, als er Ihnen gesagt hat. Er hat Sie geschützt, sagt er. Vor der Wahrheit nennt er das Führung.“
 
@@ -712,9 +710,9 @@ Mara spürte den Zorn, kalt und präzise. „Und Sie sind?“
 
 Sshae trat aus dem Schatten. „Du hast unsere Namen gesucht.“
 
-„Ich habe sie gefunden, bevor ihr sie getilgt habt. Oder nachdem. Das hängt von eurem Weg ab.“ Er lächelte nicht. „Die Anlage wird sterben oder den Besitzer wechseln. Beides verrät jemanden. Ich bin hier, damit der Verrat einen Namen hat.“
+Wenn du die Namen der Zelle in 236 oder 258 getilgt hattest, sagte er: „Ich habe sie gefunden, bevor ihr sie getilgt habt. Die Lücke, die ihr gemacht habt, hat eine Form, und Formen kann man lesen.“ Hattest du sie nicht getilgt, sagte er: „Ich habe sie gefunden, weil sie noch auf euren Listen stehen, halb anonymisiert, halb nicht. Wer sie lesen kann, braucht keinen Käufer.“ Er lächelte nicht. „Die Anlage wird sterben oder den Besitzer wechseln. So oder so wird jemand verraten. Ich bin hier, damit der Verrat einen Namen hat.“
 
-**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): bei vollständig kopiertem Ledger, wenn Claires Name in Denis' Buch steht, wenn Sshae dir ihre Toten anvertraut hat, wenn Haddad geblieben ist. Gelungen: Der Zeuge wartet, Alarmstufe bleibt. Misslungen: Alarmstufe +1, jemand wird verletzt oder verraten — notiere wen und wie. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+**Kipppunkt — Mara würfelt:** Wirf einen W20 ≤ 12 (Maras WIP) + Vorteile. Vorteile geben +3 je zutreffendem Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3 auf den Zielwert: wenn das Ledger in 232 oder 257 vollständig kopiert wurde, wenn Claires Name aus 247 in Denis' Buch steht, wenn Sshae Mara in 238 ihre Toten anvertraut hat, wenn Haddad in 245 oder 254 in der Anlage geblieben ist, statt mit den Patienten zu fahren. Gelungen: Der Zeuge wartet, Alarmstufe bleibt. Misslungen: Alarmstufe +1, jemand wird verletzt oder verraten — notiere wen und wie. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
 
 „Dann merken Sie sich gut“, sagte Mara. „Wir fangen jetzt an, ehrlich zu sein. Das wird laut.“
 
@@ -726,11 +724,11 @@ Sshae trat aus dem Schatten. „Du hast unsere Namen gesucht.“
 
 **[4]** Mara stellt Ibarra über Funk zur Rede — vor allen, ohne Schutz. [Zustand: Beziehung Ibarra, Ruf sinkt oder steigt] → 265
 
-**[5]** Haddad bekennt, was er verkauft und wen er gerettet hat — beides, mit Namen. [Zustand: Haddads Schuld benannt, Beziehung Klinik +1] → 266
+**[5]** Haddad bekennt, was er verkauft und wen er gerettet hat — Verkauf und Rettung, mit Namen. [Zustand: Haddads Schuld benannt, Beziehung Klinik +1] → 266
 
 ## 262
 
-Claire Vasseur trat vor den Zeugen, wie man vor einen Spiegel tritt, den man jahrelang gemieden hat. „Sie kennen meinen Namen. Er steht drei Zeilen unter dem Geld einer Stiftung, die Behandlungsdaten kauft. Ich habe ihn heute Nacht selbst in ein Papierbuch schreiben lassen. Also melden wir jetzt rechtzeitig, Sie und ich.“
+Claire Vasseur trat vor den Zeugen, wie man vor einen Spiegel tritt, den man jahrelang gemieden hat. „Sie kennen meinen Namen. Er steht drei Zeilen unter dem Geld einer Stiftung, die Behandlungsdaten kauft.“ Wenn Denis die Käuferliste in 247 gelesen hatte, fügte sie hinzu: „Ich habe ihn heute Nacht selbst in ein Papierbuch schreiben lassen.“ Hatte er sie nicht gelesen, sagte sie es jetzt zum ersten Mal laut und ließ Denis es vor dem Zeugen aufschreiben, Zeile für Zeile. „Also melden wir jetzt rechtzeitig, Sie und ich.“
 
 Der Zeuge sah sie an, ohne Eile. „Sie zerstören sich, Madame.“
 
@@ -740,7 +738,7 @@ Mara verstand plötzlich Claires Agenda, und sie war keine Intrige: Sie war eine
 
 „O-12 wird Sie fallen lassen“, sagte der Zeuge.
 
-„O-12 lässt jeden fallen. Das ist Verfahren. Ich falle heute Nacht mit Namen im Mund, nicht mit Ausreden. Schreiben Sie das auf. Papier lügt nicht so leicht, habe ich gehört.“
+„O-12 lässt jeden fallen. Das ist Verfahren. Ich falle heute Nacht mit Namen im Mund, nicht mit Ausreden. Schreiben Sie das auf, Denis. In Ihr Buch, nicht nur in seins.“
 
 Der Zeuge schrieb. Oder er tat so. Bei Zeugen weiß man nie, ob das Gedächtnis oder die Drohung arbeitet. Claire blieb stehen, bis er fertig war, und ihre Hände zitterten erst danach.
 
@@ -748,7 +746,7 @@ Der Zeuge schrieb. Oder er tat so. Bei Zeugen weiß man nie, ob das Gedächtnis 
 
 ## 263
 
-Denis las vor. Nicht aus dem System, aus seinem Buch. Papier, nasse Ränder, seine Handschrift, Maras Handschrift, Claires Name. Käufer, Zeiten, Stiftungen, Ruis Schuld, Mei-Lins Zeichen, Aishas Schichtpläne, Tomas, Noa, Petra Lind, Nachtschicht, ein Los.
+Denis las vor. Nicht aus dem System, aus seinem Buch. Papier, nasse Ränder, seine Handschrift und Maras. Was darin stand, hing an deinem Weg: Wenn er das Ledger in 232 oder 257 kopiert hatte, las er Käufer, Zeiten, Stiftungen, Ruis Schuld, Mei-Lins Zeichen, Aishas Schichtpläne, Tomas, Noa, Petra Lind, Nachtschicht, ein Los. Wenn er die Käuferliste in 247 gelesen und gelöscht hatte, stand auch Claires Name darin, drei Zeilen unter dem Geld, von ihr selbst in Auftrag gegeben. Hatte er weder kopiert noch gelesen, las er, was er seit 231 von den Bildschirmen und aus dieser Nacht aufgeschrieben hatte: Namen, Zeiten, die Auktion, die Lücke oder den Namen, der noch zu verkaufen gewesen wäre — weniger, als ein Beweis sein sollte, und mehr, als ein Zeuge ignorieren konnte.
 
 „Hören Sie auf“, sagte der Kofferträger, falls er noch da war, oder der Zeuge, falls er es war, der sprach. „Das ist —“
 
@@ -770,7 +768,7 @@ Sshae sprach die Namen aus. Nicht laut. Genau. Ihren Partner, dessen Nachrichten
 
 Ithil weinte, ohne es zu verstecken, und schämte sich nicht dafür, und das war ihr eigenes Urteil, nicht die Lehre. Lina nahm ihre Hand, kurz, wie man ein Geländer nimmt. Der Samenwächter stand still und trug, was übrig bleiben sollte, und sein Schweigen hatte Gewicht wie ein Segen und wie ein Urteil zugleich.
 
-Mara dachte an Tee für alle, die kamen, und an drei Wochen später in einem Dienstfahrzeug. Manche Trauer braucht Zeit. Manche braucht Zeugen. Heute Nacht bekam Sshaes Trauer beides, und es tat weh und es war schön, auf die Art, wie Regen schön ist, wenn man schon nass ist.
+Mara dachte an Tee für alle, die kamen, und an drei Wochen später in einem Dienstfahrzeug. Manche Trauer braucht Zeit. Manche braucht Zeugen. Heute Nacht bekam Sshaes Trauer Zeit und Zeugen zugleich, und es tat weh und es war wahr, auf die Art, wie Regen wahr ist, wenn man schon nass ist.
 
 Der Zeuge schrieb. Diesmal schrieb er wirklich.
 
@@ -792,21 +790,21 @@ Mara schloss die Augen. Schutz und Verrat, dieselbe Hand. „Dann unterschreiben
 
 ## 266
 
-Haddad bekannte. Nicht wie in einer Kirche, wie in einer Klinik: mit Namen, Zeiten, Dosen. „Ich habe Daten verkauft, um Silk zu kaufen. Behandlungsdaten, Cube-Fragmente, Schichtpläne. Ich habe Rui Almeidas Schuld weitergegeben und Aishas Klinik verraten und Petra Lind zu einem Los gemacht, Nachtschicht. Und ich habe Noa behandelt und Tomas' Dosis berechnet und der alten Frau das Herz abgehört, als niemand sonst Zeit hatte. Beides. Ich rette und ich verkaufe. Beides.“
+Haddad bekannte. Nicht wie in einer Kirche, wie in einer Klinik: mit Namen, Zeiten, Dosen. „Ich habe Daten verkauft, um Silk zu kaufen. Behandlungsdaten, Cube-Fragmente, Schichtpläne. Ich habe Rui Almeidas Schuld weitergegeben und Aishas Klinik verraten und Petra Lind zu einem Los gemacht, Nachtschicht. Und ich habe Noa behandelt und Tomas' Dosis berechnet und der alten Frau das Herz abgehört, als niemand sonst Zeit hatte. Ich rette und ich verkaufe. Beides.“
 
-Yara war nicht da, oder sie war da, je nach Weg — aber ihre Zeichnung hing an der Wand, Noas Boot, der Regenbogen, die Frau mit zu großen Händen. Haddad sah sie an. „In meiner Religion gibt es ein Wort für Barmherzigkeit und ein Wort für Schuld. Heute Nacht bin ich beides, und ich weiß nicht, ob das Vergebung ist oder nur Buchführung. Aber die Namen stehen jetzt in einem Buch aus Papier, und ein Zeuge hat sie gehört, und ich kann sie nicht mehr löschen. Das ist gut. Das tut weh. Beides.“
+Yara war nicht da, oder sie war da, je nach Weg — aber Noas Zeichnung hing an der Wand, sein Boot, der Regenbogen, die Frau mit zu großen Händen. Haddad sah sie an. „In meiner Religion gibt es ein Wort für Barmherzigkeit und ein Wort für Schuld. Heute Nacht bin ich Barmherzigkeit und Schuld zugleich, und ich weiß nicht, ob das Vergebung ist oder nur Buchführung. Aber die Namen stehen jetzt in einem Buch aus Papier, und ein Zeuge hat sie gehört, und ich kann sie nicht mehr löschen. Das ist gut. Das tut weh. Gut und weh zugleich.“
 
 Der Samenwächter trat neben ihn, alt, verletzt, wie er es verbarg. „Du bist der, der bleibt, wenn die Spritze leer ist“, sagte er. „Das ist genug. Mehr ist Lüge.“
 
-Haddad nickte und weinte nicht und lachte nicht. Er blieb. Einer bleibt immer, und heute Nacht hatte er es sich ausgesucht, und das war neu, und das war fast schön, und es kostete ihn alles, was er sich über sich selbst erzählt hatte.
+Haddad nickte und weinte nicht und lachte nicht. Er blieb. Einer bleibt immer, und heute Nacht hatte er es sich ausgesucht, und das war neu, und das war fast ein Anfang, und es kostete ihn alles, was er sich über sich selbst erzählt hatte.
 
 **[Weiter → 267]**
 
 ## 267
 
-Dann begann die Anlage zu sterben, ob sie wollten oder nicht. Eine Pumpe setzte aus, ein Rohr sang zu hoch, der warme Behälter summte nicht mehr wie ein Herz, sondern wie ein Alarm, der höflich bleiben wollte und es nicht schaffte. Die höfliche Stimme sagte: „Unregelmäßigkeit festgestellt. Evakuierung empfohlen. Ihr Verhalten wird protokolliert.“
+Dann begann die Anlage zu sterben, ob sie wollten oder nicht. Eine Pumpe setzte aus, ein Rohr sang zu hoch, der warme Behälter summte nicht mehr wie ein Herz, sondern wie ein Alarm, der sachlich bleiben wollte und es nicht schaffte. Die sachliche Stimme sagte: „Unregelmäßigkeit festgestellt. Evakuierung empfohlen. Ihr Verhalten wird protokolliert.“
 
-„Protokollieren Sie das hier“, sagte Denis zu den Wänden. „Wir haben die Medizin entnommen, die Namen gelesen, die Käufer gesehen, den Zeugen gehört. Jetzt entscheidet sich, ob diese Anlage als Waffe weiterlebt oder als Ruine endet. Und Ruinen, das habe ich gelernt, erzählen auch Geschichten. Nur langsamer.“
+„Protokollieren Sie das hier“, sagte Denis zu den Wänden. „Die Medizin ist entnommen. Die Käufer haben wir gesehen, den Zeugen gehört“ — und wenn Denis in 263 aus seinem Buch vorgelesen oder Sshae in 264 ihre Toten ausgesprochen hatte, fügte er hinzu: „Die Namen sind laut gesagt worden, vor allen.“ Hatte niemand sie laut gesagt, standen sie noch in Listen und Büchern, und Denis sagte nur: „Die Namen stehen noch auf Papier, wo Käufer sie nicht umschreiben können.“ Dann, zu Mara und Sshae: „Jetzt entscheidet sich, ob diese Anlage als Waffe weiterlebt oder als Ruine endet. Und Ruinen, das habe ich gelernt, erzählen auch Geschichten. Nur langsamer.“
 
 Haddad legte eine Hand an ein Rohr und zog sie zurück. „Heiß. Die Raffination kippt. Wenn wir nichts tun, brennt sie von selbst, und dann brennt alles: Dosen, Ledger, Wartezimmer, Kinderzeichnungen. Feuer ist kein sauberer Weg. Feuer ist nur der schnellste Verrat.“
 
@@ -844,21 +842,19 @@ Der Knall war kleiner, als Mara erwartet hatte. Zerstörung ist oft leiser als V
 
 Nur die Daten verbrennen hieß: Server, Ledger-Kopien der Anlage, Auktionsarchive, Käuferlisten der Besitzer — alles, was Namen zu Losen machte. Die Rohre blieben stehen. Die Pumpen blieben. Die Möglichkeit blieb, dass hier wieder Silk raffiniert wurde, für eine Klinik ohne Namen, für Noa, für Tomas, für die nächste alte Frau mit einer Kinderjacke.
 
-„Eine Anlage ohne Gedächtnis“, sagte Denis und sah zu, wie Bildschirme schwarz wurden, diesmal endgültig, diesmal von ihm gewollt. „Ich lösche, und ich weiß, wen es entlastet: die Namen darauf. Und ich weiß, wen es gefährdet: uns, weil der Beweis nur noch in meinem Buch steht und in Claires Meldung und im Kopf eines Zeugen. Papier und Gedächtnis gegen Stiftungen. Das ist ein unfairer Kampf. Das ist der einzige, den wir haben.“
+„Eine Anlage ohne Gedächtnis“, sagte Denis und sah zu, wie Bildschirme schwarz wurden, diesmal endgültig, diesmal von ihm gewollt. „Ich lösche, und ich weiß, wen es entlastet: die Namen darauf. Und ich weiß, wen es gefährdet: uns, weil der Beweis jetzt nur noch steht, wo dein Weg ihn hingebracht hat — in meinem Buch, in einer Ledger-Kopie aus 232 oder 257, falls du eine gemacht hast, in Claires Meldung, falls sie eine geschrieben hat, und im Kopf eines Zeugen. Papier und Gedächtnis gegen Stiftungen. Das ist ein unfairer Kampf. Das ist der einzige, den wir haben.“
 
 Haddad ging durch die Halle und berührte Rohre wie Patienten. „Sie kann wieder arbeiten. Ohne Verkauf. Mit Etat, den es nicht gibt, mit Personal, das Petra heißt und Nachtschicht hat, mit einem Arzt, der bekennt und bleibt. Es wird nicht reichen. Es wird nie reichen. Aber es wird ehrlich nicht reichen, und das ist neu.“
 
 Sshae sah die stehenden Rohre an wie Wetter. „Was stehen bleibt, kann wieder benutzt werden. Von euch. Von uns. Von Käufern.“
 
-„Ja“, sagte Mara. „Darum bleiben wir wach. Darum schreiben wir Namen auf. Darum ist das kein Ende, sondern eine Schicht, die jemand übernehmen muss. Petra, hören Sie? Ihre Tür. Ihre Anlage jetzt. Gott helfe Ihnen. Und uns.“
-
-Petra lachte, erschrocken und stolz. „Nachtschicht“, sagte sie. „Immer Nachtschicht.“
+„Ja“, sagte Mara. „Darum bleiben wir wach. Darum schreiben wir Namen auf. Darum ist das kein Ende, sondern eine Schicht, die jemand übernehmen muss.“ Wenn Petra noch in der Anlage war, sagte Mara zu ihr: „Petra, hören Sie? Ihre Tür. Ihre Anlage jetzt. Gott helfe Ihnen. Und uns.“ Petra lachte, erschrocken und stolz. „Nachtschicht“, sagte sie. „Immer Nachtschicht.“ War Petra bei den Patienten oder mit den Dosen unterwegs, sagte Mara es über Funk, und Petra antwortete aus dem Regen, mit den Namen derer, bei denen sie gerade war: „Nachtschicht, Leutnantin. Immer Nachtschicht. Ich übernehme, wenn ich zurück bin — und ich komme zurück.“
 
 **[Weiter → 273]**
 
 ## 270
 
-Fluten und versiegeln hieß: Wasser statt Feuer, Langsamkeit statt Knall, keine Bilder für Zeugen, keine Asche für Käufer. Denis öffnete Ventile, Haddad schloss andere, Lina und Ithil trugen Akten und Kinderzeichnungen nach oben, Vorn stand an einer Tür und sang falsch, damit niemand in Panik geriet, und es half, weil falsche Lieder ehrlicher sind als höfliche Stimmen.
+Fluten und versiegeln hieß: Wasser statt Feuer, Langsamkeit statt Knall, keine Bilder für Zeugen, keine Asche für Käufer. Denis öffnete Ventile, Haddad schloss andere, Lina und Ithil trugen Akten und Kinderzeichnungen nach oben, Vorn stand an einer Tür und sang falsch, damit niemand in Panik geriet, und es half, weil falsche Lieder ehrlicher sind als sachliche Stimmen aus einem System.
 
 Das Wasser stieg in der Raffinationshalle, warm erst, dann kalt, und nahm die Rohre wie Adern, die man abbindet. Bildschirme erloschen einer nach dem anderen. Die Auktion, die Charge, die Kurven — Rettung und Verrat sanken gemeinsam unter eine Oberfläche, die keine Namen mehr zeigte.
 
@@ -866,7 +862,7 @@ Das Wasser stieg in der Raffinationshalle, warm erst, dann kalt, und nahm die Ro
 
 Mara stand bis zu den Knien im Wasser und dachte an ihren Vater, der ihr Schwimmen beigebracht und nie über Angst gesprochen hatte. „Ich habe Angst“, sagte sie zum steigenden Wasser. Es antwortete nicht. Sshae neben ihr sagte: „Gut. Angst ist ein Name, den man aussprechen kann. Ausgesprochene Namen verkaufen sich schlecht.“
 
-Als sie die Türen versiegelten, klang es nicht wie ein Urteil. Es klang wie ein Wartezimmer, das endlich schließt, weil alle, die gewartet haben, einen Namen und einen Weg nach draußen bekommen haben. Fast alle. Fast war heute Nacht ein Wort mit Preis.
+Als sie die Türen versiegelten, klang es nicht wie ein Urteil. Es klang wie ein Wartezimmer, das endlich schließt, weil alle, die gewartet haben, einen Namen und einen Weg nach draußen bekommen haben. Fast alle. Fast war heute Nacht ein Wort, das wehtat.
 
 **[Weiter → 273]**
 
@@ -888,7 +884,7 @@ Hinter ihnen starb die Anlage leise, ohne Knall, ohne Feuerwerk für Zeugen: Pum
 
 ## 272
 
-Verzögern hieß: Jede Dosis hinaus, jeder Name hinaus, jede Kinderzeichnung, jede Akte, Petra mit ihrem Stift, die alte Frau mit der Kinderjacke, der Mann, der seine Hand still hielt und jetzt, im Regen, zum ersten Mal seit Monaten lachte, weil sie still blieb, drei Sekunden, vier, genug.
+Verzögern hieß: Jede Dosis hinaus, jeder Name hinaus, jede Kinderzeichnung, jede Akte — und, wer von den Patienten noch hier war, hinaus mit Namen: die alte Frau mit der Kinderjacke, der Mann, der seine Hand still hielt und jetzt, im Regen, zum ersten Mal seit Monaten lachte, weil sie still blieb, drei Sekunden, vier, genug. Waren die Patienten in 245 oder 254 schon evakuiert und Petra mit ihnen oder mit den Dosen aus 256 unterwegs, trugen Mara, Lina, Ithil und Haddad hinaus, was noch da war, und Petra meldete über Funk jeden Namen, der bei ihr schon angekommen war, damit keiner zweimal gezählt und keiner vergessen wurde.
 
 Es kostete Zeit. Es kostete Sicherheit. Die Pumpe sang zu hoch, ein Rohr platzte und spritzte heißes Wasser, Lina zog Ithil weg und Ithil zog Lina weg und beide fielen in nassen Schutt und standen wieder auf, jung und erschrocken und lebendig, und Lina dachte: Beweis oder Leben — vielleicht war die Antwort: Leben, und der Beweis ist, dass man aufsteht.
 
@@ -904,11 +900,17 @@ Als sie draußen waren, alle, mit Namen, zählte Denis laut und schrieb jeden au
 
 Danach war es still wie nach Regen: nicht trocken, nur ehrlicher. Die Anlage war zerstört, geflutet, versiegelt, gedächtnislos oder samenstill — je nach deinem Weg, aber sie verkauft heute Nacht keine Namen mehr. Das war der Sieg, und er fühlte sich an wie ein Wartezimmer nach Mitternacht: leer, nass, voller Stühle, auf denen Menschen mit Namen gesessen hatten.
 
-**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): bei evakuierten Patienten, wenn Petra die Dosen gebracht hat, für Lina und Ithil auf dem Dach, wenn der Samenwächter bei Haddad blieb. Gelungen: Verletzungen, die heilen — mit Namen notieren. Misslungen: Jemand wird schwer verletzt oder ein Name geht verloren — wen und was es kostet, mit Namen notieren. Kein Tod ohne Namen: Stirbt jemand, gehört der Name in die Gedenkliste und wird ausgesprochen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+**Kipppunkt — Mara würfelt:** Wirf einen W20 ≤ 12 (Maras WIP) + Vorteile. Vorteile geben +3 je zutreffendem Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3 auf den Zielwert: wenn die Patienten in 245 oder 254 evakuiert wurden, wenn die Dosen in 256 zu Noa und Tomas gebracht wurden, wenn Lina und Ithil in 248 auf dem Dach lagen, wenn der Samenwächter in 241 bei Haddad blieb. Gelungen: Verletzungen, die heilen — mit Namen notieren. Misslungen: Jemand wird schwer verletzt oder ein Name geht verloren — wen und was es kostet, mit Namen notieren. Kein Tod ohne Namen: Stirbt jemand, gehört der Name in die Gedenkliste und wird ausgesprochen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
 
 Ibarra meldete sich, leise: „Voss. Bericht. In einem Satz, wenn Sie können. In vielen, wenn Sie müssen.“
 
-Mara sah in die Runde: Denis mit seinem Buch, Lina mit einer nassen Kinderzeichnung, Sshae mit ihren Toten, Vorn mit einem falschen Lied, Ithil mit einem eigenen Urteil, der Samenwächter mit dem, was übrig bleiben soll, Haddad mit leeren Händen, Claire mit einer rechtzeitigen Meldung. „Hauptmann“, sagte sie, „wir haben zerstört, was rettet und tötet. Jetzt müssen wir leben mit dem, was übrig bleibt.“
+Mara sah in die Runde, wer von ihnen noch hier stand: Denis mit seinem Buch, Lina mit einer nassen Kinderzeichnung, Sshae mit ihren Toten, Vorn mit einem falschen Lied, Ithil mit einem eigenen Urteil, der Samenwächter mit dem, was übrig bleiben soll, Haddad mit leeren Händen, Claire mit einer Meldung, die sie geschrieben hatte oder noch schreiben würde. Wer bei Patienten, Dosen oder Akten anderswo war, fehlte in der Runde und gehörte trotzdem dazu; Mara nannte auch diese Namen, bevor sie antwortete. „Hauptmann“, sagte sie, „wir haben zerstört, was rettet und tötet. Jetzt müssen wir leben mit dem, was übrig bleibt.“
+
+„Und Elias Saren?“, fragte Ibarra, und zum ersten Mal in dieser Nacht klang seine Stimme nicht wie Führung, sondern wie Schuld. „Lebt er?“
+
+„Er lebt“, sagte Mara. „In der Klinik ohne Namen. Die Nachtschicht der Klinik hält ihn stabil, und Haddad selbst übernimmt seine Behandlung, sobald er hier weg kann — nicht der Markt, nicht eine Liste, ein Arzt mit Namen. Sein Name stand auf keiner Auktion heute Nacht, Hauptmann. Aber er stand auf Ihrer Liste in der Schublade, und Sie wussten von dieser Anlage, länger, als Sie mir gesagt haben. Das ist Ihre Schuld, und Ihre Unterschrift unter dieser Nacht löscht sie nicht. Sie macht sie nur lesbar.“
+
+Lange Stille im Funk. Dann Ibarra, leise: „Schreiben Sie das in den Bericht, Voss. Elias Saren lebt. Haddad behandelt ihn. Und ich habe zu lange geschwiegen. Mit meinem Namen darunter.“
 
 Was du jetzt tust, ist die letzte menschliche Entscheidung vor dem Bericht.
 
@@ -936,13 +938,13 @@ Tomas sah sie an, Witz und Stolz und Sätze, die abbrachen. „Die Dosis —“
 
 Lange Stille. Carla stellte Tee auf den Tisch, für alle, die kamen. Tomas legte seine zitternde Hand um die Tasse und hielt sie, drei Sekunden, vier, genug. „Du hast mich leben lassen“, sagte er. „Arbeiten, lieben, Fehler machen. Mit weniger Medizin und mehr Schwester. Komm öfter nach Hause, Mara. Lebend, wenn's geht. Der Rest ist verhandelbar.“
 
-Mara weinte nicht drei Wochen später in einem Dienstfahrzeug. Sie weinte am Küchentisch, sofort, und Tomas und Carla ließen sie, und das war schön und es hatte einen Preis und der Preis war: Sie würde wieder gehen müssen, morgen, in Uniform. Aber heute Nacht blieb sie.
+Mara weinte nicht drei Wochen später in einem Dienstfahrzeug. Sie weinte am Küchentisch, sofort, und Tomas und Carla ließen sie, und es war gut und es tat weh, denn sie würde wieder gehen müssen, morgen, in Uniform. Aber heute Nacht blieb sie.
 
 **[Weiter → 279]**
 
 ## 275
 
-Denis ging nach Hause, als Aisha vom Nachtdienst kam, und sie trafen sich an der Tür wie zwei Schichten derselben Klinik: sie müde vom Retten, er müde vom Verraten und Retten, beides.
+Denis ging nach Hause, als Aisha vom Nachtdienst kam, und sie trafen sich an der Tür wie zwei Schichten derselben Klinik: sie müde vom Retten, er müde vom Verraten und vom Retten zugleich.
 
 „Ich muss dir alles erzählen“, sagte er. „Was ich nachts tue. Was ich gelöscht habe, früher. Was ich heute Nacht kopiert und gelesen und unterschrieben habe. Mit Namen. Auch deinen. Deine Schichtpläne waren ein Los, Aisha. Ich habe sie aus der Auktion geholt, so gut ich konnte. Nicht gut genug. Ehrlich nicht gut genug.“
 
@@ -960,7 +962,7 @@ Es war keine Vergebung. Es war ein Anfang, der wehtat. Anfänge tun das, wenn si
 
 Lina schickte den Brief ab. Nicht den alten, den sie nie abgeschickt hatte, weil darin stand, dass sie Angst hatte — oder doch den alten, mit einem neuen Satz darunter, nass vom Regen, lesbar genug: *June, ich habe Angst gehabt und bin geblieben. Ich weiß nicht, ob das Mut ist. Ich weiß, dass ich nach Hause will und dass Warten schnell geht, wenn man zusammen wartet. Warte nicht allein. Ich komme. Lina.*
 
-Sie stand vor dem Briefkasten — einem echten, aus Metall, kein toter Briefkasten für Zellen und Verrat — und Ithil stand neben ihr, weil Sshae es erlaubt hatte oder weil Ithil es entschieden hatte, und beides war heute Nacht möglich.
+Sie stand vor dem Briefkasten — einem echten, aus Metall, kein toter Briefkasten für Zellen und Verrat — und Ithil stand neben ihr, weil Sshae es erlaubt hatte oder weil Ithil es selbst entschieden hatte; in dieser Nacht war Erlaubnis und eigener Entschluss manchmal dieselbe Tür.
 
 „Du schickst deine Angst weg“, sagte Ithil. „Wie einen Samen.“
 
@@ -976,15 +978,15 @@ Der Brief fiel in den Kasten. Lina hörte ihn nicht landen. Sie hörte nur ihr e
 
 ## 277
 
-Sshae ließ die Zelle gehen, oder sie ließ sie bleiben — je nach deiner Nacht, je nach Alarmstufe, Namen, Gefahr und dem, was die EI jetzt wusste oder nur ahnte. Beides war ein Befehl, den sie sich selbst gab, und beides kostete.
+Sshae ließ die Zelle gehen, oder sie ließ sie bleiben — je nach deiner Nacht, je nach Alarmstufe, Namen, Gefahr und dem, was die EI jetzt wusste oder nur ahnte. Gehen und Bleiben waren Befehle, die sie sich selbst gab, und jeder von ihnen kostete.
 
 Vorn stand still wie Wetter. „Ohne Cube vergessen wir“, sagte er. „Aber heute Nacht haben Menschen unsere Namen gehört und nicht verkauft. Ein Mann mit einem Papierbuch. Eine Leutnantin mit kaltem Tee. Ein Mädchen, das einen Brief abschickt. Das ist eine Erinnerung, die nicht in uns allein liegt. Das ist gefährlich. Das ist —“ Er suchte ein Wort und fand ein Lied, falsch gesungen, zwei Takte.
 
-Ithil sah Sshae an, Fragen im Gesicht, eigenes Urteil im Herzen. „Lehre oder Urteil, hast du gesagt. Mein Urteil ist: Menschen verkaufen ihre Samen und zeichnen Hände zu groß. Beides wahr. Ich will beides merken.“
+Ithil sah Sshae an, Fragen im Gesicht, eigenes Urteil im Herzen. „Lehre oder Urteil, hast du gesagt. Mein Urteil ist: Menschen verkaufen ihre Samen und zeichnen Hände zu groß. Verkauf und Zeichnung, Schuld und Hoffnung — ich will mir alles merken, nicht nur die Hälfte.“
 
 „Dann merke es“, sagte Sshae. „Und merke dir Noa und Tomas und Petra und Denis und Lina. Namen, Ithil. Keine Lose.“
 
-Der Samenwächter trug, was übrig bleiben sollte, und sagte: „Zukunft oder Gegenwart. Heute Nacht: beides wenig, ehrlich wenig. Das reicht für einen Anfang.“
+Der Samenwächter trug, was übrig bleiben sollte, und sagte: „Zukunft oder Gegenwart. Heute Nacht: von Zukunft und Gegenwart nur wenig, ehrlich wenig. Das reicht für einen Anfang.“
 
 Sshae sprach die Namen der Toten aus, alle, auch die menschlichen, wie versprochen. Dann ging die Zelle in den Regen, oder sie blieb im Schatten der Stadt, die so tat, als wäre sie sauber. Was aus ihnen wurde, steht im Epilog — aber nur, was deine Nacht hergibt. Samen wachsen nicht auf Befehl. Auch nicht auf den der EI.
 
@@ -996,13 +998,15 @@ Claire Vasseur und Dr. Samir Haddad blieben, als die anderen gingen: sie bei ihr
 
 „O-12 wird mich fallen lassen“, sagte Claire und schrieb, rechtzeitig, alles: Stiftung, Käufer, Zeuge, Zerstörung, Dosen, Namen, ihre eigene Unterschrift drei Zeilen unter dem Geld. „Verfahren tötet langsamer und mit Aktenzeichen. Aber Aktenzeichen kann man lesen. Das ist mein ganzer Trost und meine ganze Strafe.“
 
-Haddad ging durch leere Wartezimmer und sammelte Kinderzeichnungen ein, die nass geworden waren, und legte sie zum Trocknen aus wie Patienten. „Die Klinik hat keinen Etat. Sie hat mich und Petra und einen Mann, der Daten kaufte, und jetzt hat sie einen Bericht, der alles verrät, und Dosen, die nicht reichen, und einen Arzt, der bekennt und bleibt. Es wird nicht reichen. Es wird ehrlich nicht reichen.“
+Haddad ging durch die Wartezimmer — leer, wenn die Patienten evakuiert worden waren, still, wenn sie noch warteten — und sammelte Kinderzeichnungen ein, die nass geworden waren, und legte sie zum Trocknen aus wie Patienten. Danach ging er zu Elias Saren, der in der Klinik ohne Namen lag und lebte, und übernahm seine Behandlung selbst: Dosis, Zeiten, Name auf Klebeband am Bett, kein Los, keine Auktion. „Du bleibst“, sagte Haddad zu ihm, „und ich bleibe auch. Das ist unsere Schicht.“
+
+„Die Klinik hat keinen Etat. Sie hat mich und Petra und einen Mann, der Daten kaufte, und jetzt hat sie einen Bericht, der alles verrät, und Dosen, die nicht reichen, und einen Arzt, der bekennt und bleibt. Es wird nicht reichen. Es wird ehrlich nicht reichen.“
 
 „Das ist mehr, als die meisten haben“, sagte Claire.
 
 „Das ist weniger, als Noa braucht. Und Tomas. Und die alte Frau.“ Haddad sah sie an, Hände zitternd, Müdigkeit oder Angst, er trennte das nicht mehr. „Bleiben Sie in meiner Nähe, Madame Vasseur. Wenn es wieder brennt, brauche ich jemanden, der rechtzeitig meldet.“
 
-„Ich bleibe“, sagte Claire. „Das ist mein Fehler seit Jahren. Und meine einzige Tugend. Beides.“
+„Ich bleibe“, sagte Claire. „Das ist mein Fehler seit Jahren. Und meine einzige Tugend. Fehler und Tugend in derselben Unterschrift.“
 
 Draußen wurde es hell über dem Hafen. Die Stadt tat wieder so, als wäre sie sauber. In der Klinik trockneten Zeichnungen mit zu großen Händen, und ein Bericht trocknete daneben, und beide waren Beweise, dass jemand dagewesen war und Namen gekannt hatte.
 
@@ -1010,26 +1014,35 @@ Draußen wurde es hell über dem Hafen. Die Stadt tat wieder so, als wäre sie s
 
 ## 279
 
-Am Morgen schrieb Mara den Bericht. Daneben lagen Denis' Papierbuch, Claires Meldung, Ibarras Unterschrift, Petras Namen, eine nasse Kinderzeichnung, Tomas' Nachricht, Junes Antwort oder Schweigen, Sshaes Namen. Ein Bericht ist ein Wartezimmer aus Papier: Alle warten darin, ob sie als Menschen oder Lose gelesen werden.
+Am Morgen schrieb Mara den Bericht. Daneben lag, was dein Weg hergegeben hatte: Denis' Papierbuch, Claires Meldung, falls sie eine geschrieben hatte, Ibarras Unterschrift, falls er sie gegeben hatte, Petras Namen, eine nasse Kinderzeichnung, falls jemand sie gerettet hatte, Tomas' Nachricht aus 246, falls Mara sie bekommen hatte, Junes Antwort oder Schweigen, falls Lina in 276 den Brief abgeschickt hatte, Sshaes Namen, falls sie ausgesprochen worden waren. Und ein Satz, der in jedem Bericht dieser Nacht stehen musste, gleich welchen Weg du genommen hattest: Elias Saren lebt, Haddad behandelt ihn in der Klinik ohne Namen, und Ibarras Schuld — dass er von der Anlage wusste und schwieg — steht mit Ibarras Namen darunter, nicht getilgt, nicht verkauft. Ein Bericht ist ein Wartezimmer aus Papier: Alle warten darin, ob sie als Menschen oder Lose gelesen werden.
 
-Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt: Alarmstufe, Zeit, Verletzungen, Ruf, Informationen, Schuld, Beziehungen, Schulden, Belastung, Andenken, Gedenkliste. Bestimme deine Ausgangsstufe; bei Gleichstand gilt die mit dem höheren Preis.
+Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt: Alarmstufe, Zeit, Verletzungen, Ruf, Informationen, Schuld, Beziehungen, Schulden, Belastung, Andenken, Gedenkliste. Zähle so, damit die Schwellen unten prüfbar sind — in dieser Datei steht kein Zustandsblatt mit anderen Zahlen; hast du aus früheren Akten einen Ruf- oder Alarmwert mitgebracht, nimm ihn als Ausgangswert und addiere nur, was dieser Akt verändert hat:
 
-**Vorschrift** erreichst du, wenn Ruf und Information hoch sind, die Alarmstufe niedrig blieb, das Ledger oder Claires Meldung vollständig vorliegt und Ibarra unterschrieben hat: Die Anlage ist zerstört oder versiegelt, die Käufer sind benannt, die Dosen sind angekommen — aber Silk wird knapp, Verfahren frisst Zeit, und Mara bleibt Leutnantin in einem System, das Befehle, die es nie gab, weiter in Schubladen aufbewahrt.
+- **Alarmstufe:** Beginne bei 1, wenn du keinen Wert mitbringst. Addiere jede notierte Erhöhung (Alarmstufe +1 zählt 1, +2 zählt 2) und jeden misslungenen Kipppunkt (+1). Senke sie nur, wenn ein Abschnitt es ausdrücklich sagt.
+- **Ruf:** Beginne bei 0, wenn du keinen Wert mitbringst. Zähle +1 für jeden notierten Rufgewinn (»Ruf steigt«, »Ruf O-12«, »Ruf O-12/Klinik«), −1 für jeden notierten Rufverlust (»Ruf bei Ibarra sinkt«). In 265 entscheidest du ehrlich: Hat Ibarra vor allen geantwortet und unterschrieben, zählt sein Ruf als +1; hat er geschwiegen oder Mara fallen lassen, als −1.
+- **Information:** Addiere die gedruckten Zahlen (Information +1, +2); ein Eintrag ohne Zahl (»Information Käufer«, »Information Lage«, »Information Erinnerung«, »Information Samen«) zählt +1.
+- **Beziehung Shasvastii:** Addiere die gedruckten Zahlen bei Sshae, Vorn, Ithil, Samenwächter und Shasvastii; ein Eintrag ohne Zahl zählt +1.
+- **Schuld:** Zähle +1 für »Schuld möglich«, »Haddads Schuld wächst« und jeden verlorenen Beweis, den du notiert hast; −1 für jeden Eintrag »Schuld −1«. Unter 0 fällt die Schuld nicht.
+- **Verletzung und Gedenkliste:** Zähle jede notierte leichte Verletzung als 1, jede schwere als 2; jeder Name auf der Gedenkliste zählt für sich und wird ausgesprochen, gleich welche Stufe du erreichst.
 
-**Preis** erreichst du, wenn Dosen und Patienten gerettet wurden, aber Schuld, Verletzung, Schulden oder verlorene Beweise schwer wiegen: Noa und Tomas leben mit ehrlich wenig, Haddad und Claire zahlen mit Namen und Karriere, Denis mit Schulden und Wahrheit, Lina mit Angst, die sie abgeschickt hat. Gerettet ist nicht dasselbe wie unversehrt.
+Prüfe die Stufen in der Reihenfolge Asche, Samen, Vorschrift, Preis und nimm die erste, deren Schwellen du erreichst; so gilt bei Gleichstand die Stufe mit dem höheren Preis, und kein Weg endet ohne Stufe.
 
-**Samen** erreichst du, wenn Beziehungen zu Sshae, Vorn, Ithil und dem Samenwächter stark sind und ihre Namen nicht verkauft wurden: Die Zelle überlebt als Erinnerung in Menschen und Shasvastii zugleich, Ithils Urteil und Linas Brief wachsen weiter, aber die EI und der Zeuge wissen, dass es einen Anfang gab, der wehtut.
+**Vorschrift** erreichst du, wenn deine Alarmstufe höchstens 2 beträgt, dein Ruf mindestens +2 und deine Information mindestens 3 erreicht, das Ledger (232 oder 257) oder Claires Meldung vollständig vorliegt und Ibarra unterschrieben hat (265, 268 oder seine Zusage in 273): Die Anlage ist zerstört oder versiegelt, die Käufer sind benannt, die Dosen sind gesichert oder angekommen — aber Silk wird knapp, Verfahren frisst Zeit, und Mara bleibt Leutnantin in einem System, das Befehle, die es nie gab, weiter in Schubladen aufbewahrt.
 
-**Asche** erreichst du, wenn Alarmstufe hoch, Namen verloren, Beweise verbrannt oder Menschen schwer verletzt sind und die Gedenkliste Namen trägt: Die Anlage ist tot und mit ihr zu viel anderes; was bleibt, ist Aussprechen der Toten, Tee für alle, die kommen, und die Pflicht, in Band 2 mit weniger Figuren, weniger Wegen und mehr Schuld weiterzuleben.
+**Preis** erreichst du, wenn keine der anderen Stufen ihre Schwellen erreicht — oder wenn Dosen und Patienten gerettet wurden, deine Schuld aber mindestens 1 beträgt, du mindestens eine Verletzung (leicht oder schwer) notiert hast, Schulden oder verlorene Beweise schwer wiegen: Noa und Tomas leben mit ehrlich wenig, Haddad und Claire zahlen mit Namen und Karriere, Denis mit Schulden und Wahrheit, Lina mit Angst, die sie abgeschickt hat. Gerettet ist nicht dasselbe wie unversehrt.
 
-Notiere deine Stufe mit Begründung aus dem Zustand. Lies dann den Epilog und nimm nur, was sie hergibt — den Rest merke dir als das, was nicht war. Auch das ist ein Preis.
+**Samen** erreichst du, wenn deine Beziehung Shasvastii mindestens 4 beträgt und kein Käufer ihre Namen erhalten hat — ob du sie in 236 oder 258 getilgt, in 264 ausgesprochen statt verkauft, in 271 den Samenwächter hast entscheiden lassen oder die Anlage zerstört hast, bevor ein Verkauf abgeschlossen wurde: Die Zelle überlebt als Erinnerung in Menschen und Shasvastii zugleich, Ithils Urteil und Linas Brief wachsen weiter, aber die EI und der Zeuge wissen, dass es einen Anfang gab, der wehtut.
+
+**Asche** erreichst du, wenn deine Alarmstufe 5 oder höher ist, wenn mindestens ein Name auf deiner Gedenkliste steht, wenn du eine schwere Verletzung (Wert 2) notiert hast oder wenn ein Käufer Namen der Zelle tatsächlich erhalten hat und du das notiert hast: Die Anlage ist tot und mit ihr zu viel anderes; was bleibt, ist Aussprechen der Toten, Tee für alle, die kommen, und die Pflicht, in Band 2 mit weniger Figuren, weniger Wegen und mehr Schuld weiterzuleben.
+
+Notiere deine Stufe mit Begründung aus dem Zustand: Alarmstufe, Ruf, Information, Beziehung Shasvastii, Schuld, Verletzungen und Gedenkliste, jede Zahl mit dem Abschnitt, aus dem sie kommt. Lies dann den Epilog und nimm nur, was sie hergibt — den Rest merke dir als das, was nicht war. Auch das ist ein Preis.
 
 **[Weiter → 280]**
 
 ## 280
 
-Was aus den Menschen wurde, hing an deiner Ausgangsstufe — und an Namen, die du aufgeschrieben hast. In **Vorschrift** bleibt Mara Leutnantin, Ibarra unterschreibt und schläft schlecht, Claire meldet rechtzeitig und wird versetzt, Denis' Buch wird Beweismittel und bleibt trotzdem seins; die Klinik bekommt Verfahren statt Silk und Petra Lind, Nachtschicht, wird Zeugin mit richtig geschriebenem Namen. In **Preis** leben Noa und Tomas mit ehrlich wenig Medizin, Yara lügt weniger, Carla bleibt oder geht je nach Beziehung, Haddad bleibt und bekennt, Aisha liest das Buch und entscheidet mit, Lina und June warten nicht mehr allein; Schulden, Verletzungen und Belastung gehen mit nach Band 2. In **Samen** überlebt Sshaes Zelle im Schatten oder zieht weiter, Vorns falsches Lied wird von Denis' Jüngster richtig gehört, Ithil trägt ein eigenes Urteil, der Samenwächter trägt, was übrig bleiben soll; Wege zu Shasvastii, toten Briefkästen und geteilten Namen existieren in Band 2, aber EI und Zeuge kennen den Anfang. In **Asche** fallen Figuren, Profile und Wege heraus: Wer schwer verletzt ist, kämpft nicht; wer tot ist, steht mit Namen in der Gedenkliste und wird ausgesprochen — kein Tod ohne Namen, kein Name ohne Preis; die Anlage ist Ruine, Silk ist knapp, Käufer ohne Beweis kaufen anderswo weiter.
+Was aus den Menschen wurde, hing an deiner Ausgangsstufe — und an Namen, die du aufgeschrieben hast. In **Vorschrift** bleibt Mara Leutnantin, Ibarra unterschreibt und schläft schlecht, Claire meldet rechtzeitig und wird versetzt, Denis' Buch wird Beweismittel und bleibt trotzdem seins; die Klinik bekommt Verfahren statt Silk und Petra Lind, Nachtschicht, wird Zeugin mit richtig geschriebenem Namen, wo immer dein Weg sie hingestellt hat — in der Anlage, bei den Patienten oder mit den Dosen unterwegs. In **Preis** leben Noa und Tomas mit ehrlich wenig Medizin, Yara lügt weniger, Carla bleibt oder geht je nach Beziehung, Haddad bleibt und bekennt, Aisha liest das Buch und entscheidet mit, Lina und June warten nicht mehr allein, wenn Lina in 276 den Brief abgeschickt hat — sonst wartet der Brief noch, und das Warten auch; Schulden, Verletzungen und Belastung gehen mit nach Band 2. In **Samen** überlebt Sshaes Zelle im Schatten oder zieht weiter, Vorns falsches Lied wird von Denis' Jüngster richtig gehört, Ithil trägt ein eigenes Urteil, der Samenwächter trägt, was übrig bleiben soll; Wege zu Shasvastii, toten Briefkästen und geteilten Namen existieren in Band 2, aber EI und Zeuge kennen den Anfang. In **Asche** fallen Figuren, Profile und Wege heraus: Wer schwer verletzt ist, kämpft nicht; wer tot ist, steht mit Namen in der Gedenkliste und wird ausgesprochen — kein Tod ohne Namen, kein Name ohne Preis; die Anlage ist Ruine, Silk ist knapp, Käufer ohne Beweis kaufen anderswo weiter.
 
-Für Band 2 existieren nur, was deine Nacht übrig ließ: Mara, Denis, Lina und Ibarra als Team, wenn sie leben und dienstfähig sind; Sshae, Vorn, Ithil und der Samenwächter als zweite Sicht, wenn ihre Namen geschützt wurden; Claire und Haddad als Kräfte ohne Team, wenn Ruf und Klinik sie tragen; Yara, Noa, Tomas, Petra, Rui, Mei-Lin, Selin, Aisha und June als Menschen mit Schulden, Beziehungen und Andenken. Was verloren ging — Dosis, Ledger, Name, Figur, Weg, Profil — kommt nicht durch einen Würfel zurück.
+Elias Saren existiert für Band 2 in jeder Stufe, weil diese Nacht ihn nicht verkauft hat: Er lebt, Haddad behandelt ihn in der Klinik ohne Namen, und Ibarra trägt die Schuld dafür, dass er von der Anlage wusste und schwieg, mit seinem Namen im Bericht — ob er dafür geradesteht oder wieder schweigt, entscheidet Band 2, nicht ein Würfel. Für Band 2 existieren sonst nur, was deine Nacht übrig ließ: Mara, Denis, Lina und Ibarra als Team, wenn sie leben und dienstfähig sind; Sshae, Vorn, Ithil und der Samenwächter als zweite Sicht, wenn ihre Namen geschützt wurden; Claire und Haddad als Kräfte ohne Team, wenn Ruf und Klinik sie tragen; Yara, Noa, Tomas, Petra, Elias Saren, Rui, Mei-Lin, Selin, Aisha und June als Menschen mit Schulden, Beziehungen und Andenken. Was verloren ging — Dosis, Ledger, Name, Figur, Weg, Profil — kommt nicht durch einen Würfel zurück.
 
 Am Ende kochte jemand Tee für alle, die kamen. Mara sprach die Gedenkliste aus, alle Namen, auch die nicht-menschlichen, auch die, die nur in einem Papierbuch standen. Dann begann der nächste Tag, schön und mit Preis, und niemand tat so, als wäre die Stadt sauber.

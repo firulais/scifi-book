@@ -22,7 +22,7 @@ Sshae las den Befehl noch einmal. Zeugen sind gleichgültig. Nicht: Zeugen sind 
 
 Sshae sah sie an. Die Jüngste der Zelle, neugierig auf alles, was atmete, noch nicht gelehrt, wegzusehen. „Dann sehen wir sie“, sagte Sshae. Es war keine Antwort. Es war Zeit, die sie sich kaufte, und alle drei wussten es.
 
-Der Regen wurde stärker. Irgendwo unter ihnen, in der Stadt, verkaufte jemand Daten über Kranke an jeden, der zahlte. Aber das wusste Sshae noch nicht. Sie wusste nur den Befehl, und dass er sich anfühlte wie ein Samen, der nicht keimen durfte. Der Rest war auch da, schweigend bei ihnen; was die EI gleichgültig nannte, wollte Sshae nicht noch mehr Leben kosten lassen.
+Der Regen wurde stärker. Irgendwo unter ihnen, in der Stadt, verkaufte jemand Daten über Kranke an jeden, der zahlte. Aber das wusste Sshae noch nicht. Sie wusste nur den Befehl, und dass er sich anfühlte wie ein Samen, der nicht keimen durfte. Was die EI gleichgültig nannte, wollte Sshae nicht noch mehr Leben kosten lassen.
 
 **[1]** Sshae bleibt zurück und spricht die Namen der Toten, bevor sie gehorcht. Zustand: *Gedenken / Befehl*. → 170
 
@@ -112,7 +112,7 @@ Sshae sah ihn an, lange. „Und du? Wofür entscheidest du?“
 
 „Für das, was bleibt“, sagte er und versiegelte den Behälter zum dritten Mal. „Aber ich trage es. Ich lösche es nicht.“
 
-Der Satz blieb zwischen ihnen stehen wie ein junger Baum. Zukunft oder Gegenwart — das war sein Preis, jeden Tag neu. Heute trug er beides in den Dschungel, und der Regen wusch ihre Spuren hinter ihnen zu, als wären sie nie da gewesen. Fast wie Zeugen, denen man gleichgültig war.
+Der Satz blieb zwischen ihnen stehen wie ein junger Baum. Zukunft oder Gegenwart — das war sein Preis, jeden Tag neu. Heute trug er Zukunft und Gegenwart in den Dschungel, und der Regen wusch ihre Spuren hinter ihnen zu, als wären sie nie da gewesen. Fast wie Zeugen, denen man gleichgültig war.
 
 **[Weiter → 175]**
 
@@ -140,7 +140,7 @@ Sshae las den Befehl ein drittes Mal, Zeichen für Zeichen, so wie man eine Wund
 
 *Lösche den Namen aus dem Ledger. Zeugen sind gleichgültig.*
 
-Kein Grund. Keine Frist, also sofort. Keine Einschränkung, also alles. Die EI gab selten Gründe, weil Gründe Fragen erlaubten, und Fragen waren der Anfang von Urteil, und Urteil war der Anfang von Abweichung. Sshae misstraute der EI und brauchte sie — beides, jeden Tag, wie man Regen braucht und ihn fürchtet.
+Kein Grund. Keine Frist, also sofort. Keine Einschränkung, also alles. Die EI gab selten Gründe, weil Gründe Fragen erlaubten, und Fragen waren der Anfang von Urteil, und Urteil war der Anfang von Abweichung. Sshae misstraute der EI. Sie brauchte sie auch — jeden Tag, wie man Regen braucht und ihn fürchtet.
 
 Der Name selbst stand nicht im Befehl. Das war neu. Früher hatte die EI Namen genannt, damit man wusste, was man löschte. Jetzt sollte Sshae ihn finden, erkennen, löschen, ohne ihn je ausgesprochen zu haben. Als wäre schon das Wissen ein Faden.
 
@@ -182,7 +182,7 @@ Denis, der mit einem Handtuch über der Schulter hereinkam, lachte kurz. „Mei-
 
 Mara spürte den Einwand in sich aufsteigen — Lina, neunzehn, nach ihrem ersten Toten, mit dem Foto von June im Helm — und schluckte ihn herunter, weil Ibarra ihn schon gesehen hatte und trotzdem entschieden hatte. Oder weil sie selbst nicht wusste, ob Schonung oder Vertrauen das Richtige war. Führung war manchmal nur die Wahl, welchen Fehler man verantworten wollte.
 
-„Ausrüstung um sechs“, sagte sie. „Training vorher. Wer zu spät kommt, trägt das Wasser.“ Die anderen waren schon da, irgendwo am Rand, und Mara kannte sie nur so gut, wie man Menschen kennt, denen man im Dunkeln vertrauen muss.
+„Ausrüstung um sechs“, sagte sie. „Training vorher. Wer zu spät kommt, trägt das Wasser.“ Ibarra, Denis und Lina waren schon da, und Mara kannte sie nur so gut, wie man Menschen kennt, denen man im Dunkeln vertrauen muss.
 
 **[1]** Lina trainiert, als könnte sie den Toten wegtrainieren. Zustand: *Belastung / Beweis*. → 176
 
@@ -212,7 +212,7 @@ In der Nacht nach ihrem ersten Toten hatte sie June eine Nachricht geschrieben u
 
 „Ja, Leutnantin.“
 
-„Lina.“ Mara wartete, bis sie aufsah. „Angst ist kein Verrat. Wer keine hat, lügt oder ist tot. Beides hilft uns nicht.“
+„Lina.“ Mara wartete, bis sie aufsah. „Angst ist kein Verrat. Wer keine hat, lügt oder ist tot. Keines davon hilft uns.“
 
 Lina nickte zu schnell. Ihre Hände zitterten nicht. Das machte ihr mehr Angst als alles andere. Sie nahm das Wasser, trank, und lief die dritte Runde, langsamer diesmal, als Übung im Nicht-Beweisen. Es war die schwerste Runde ihres Lebens.
 
@@ -234,7 +234,7 @@ Mara lächelte, gegen ihren Willen. *Ich bin leise stolz*, schrieb sie. *Iss was
 
 *Ja, Mutter.*
 
-Sie stand auf. Der Tee war kalt, der Morgen war da, der Briefkasten am Dschungelrand wartete mit einem Namen, den jemand löschen wollte und jemand verkaufen. Mara zog die Uniform an wie eine Antwort, die sie noch nicht ganz glaubte, und ging zum Training. Sitzen bleiben war das eine. Aufstehen das andere. Beides musste man üben.
+Sie stand auf. Der Tee war kalt, der Morgen war da, der Briefkasten am Dschungelrand wartete mit einem Namen, den jemand löschen wollte und jemand verkaufen. Mara zog die Uniform an wie eine Antwort, die sie noch nicht ganz glaubte, und ging zum Training. Sitzen bleiben war das eine. Aufstehen das andere. Üben musste man das eine wie das andere.
 
 **[Weiter → 181]**
 
@@ -350,7 +350,7 @@ Mei-Lin Zhaos Laden roch nach Tee, Öl und Dingen, die man nicht benannte.
 
 „Leutnantin“, sagte sie, ohne aufzusehen. „Sie kommen wegen der Zeit, die ich Ihnen verkauft habe. Oder wegen der Zeit, die ich anderen verkauft habe?“
 
-„Beides“, sagte Mara.
+„Wegen jeder Zeit, die Sie verkauft haben“, sagte Mara.
 
 „Dann wird es teuer.“ Mei-Lin lächelte, ein Lächeln wie eine Waage. Sie war Yu-Jing-Händlerin, Familie auf Yutang, Schulden anderer Art: Ehre, Verpflichtungen, Namen, die man nicht in Ledger schrieb. Sie verkaufte beiden Seiten und gehörte keiner, und sie überlebte, weil beide Seiten sie brauchten und keine ihr traute. „Ich habe die Zeit zweimal verkauft. Einmal Ihnen. Einmal einem Kurier, der nicht fragte, wofür. Das ist keine Entschuldigung. Das ist mein Geschäft.“
 
@@ -614,7 +614,7 @@ Sshae sah ihn an, im Regen, im Grün. „Und wenn die EI fragt?“
 
 Es war fast ein Witz. Der Samenwächter machte keine Witze. Sätze wie Samen: kurz, mit Folgen. Dieser würde Folgen haben.
 
-Er versiegelte den Behälter, zum vierten Mal an diesem Tag, und legte die Hand darauf wie auf eine Schulter. Zukunft oder Gegenwart. Heute, beschloss er, würde er beides tragen und keines löschen. Wenn das Abweichung war, dann war Abweichung vielleicht nur ein anderes Wort für Urteil — und Urteil war das, was Ithil gerade lernte und Sshae gerade wiederfand.
+Er versiegelte den Behälter, zum vierten Mal an diesem Tag, und legte die Hand darauf wie auf eine Schulter. Zukunft oder Gegenwart. Heute, beschloss er, würde er Zukunft und Gegenwart tragen und keines löschen. Wenn das Abweichung war, dann war Abweichung vielleicht nur ein anderes Wort für Urteil — und Urteil war das, was Ithil gerade lernte und Sshae gerade wiederfand.
 
 Der Motor hielt an. Schritte. Der Kurier kam.
 
@@ -628,7 +628,7 @@ Es war ein Mann in einer zu großen Regenjacke, die Kapuze tief im Gesicht, eine
 
 „Nicht eingreifen“, flüsterte sie. „Beobachten. Besorgen, was er hinterlässt. Nicht den Mann.“
 
-Vierzig Meter tiefer im Grün hielt Sshae den Atem an. Der Mann roch nach Angst und billigem Öl. Ithil neben ihr zählte wieder die Atemzüge der jungen Menschensoldatin und hörte auf, als der Kurier die Hand in die Aushöhlung des Pfostens steckte. Ein Klicken, leise wie ein Gelenk. Dann zog er die Hand leer zurück und stand da, als hätte er etwas von sich selbst dort hineingelegt und wüsste nun nicht, ob er ohne es weitergehen konnte.
+Vierzig Meter tiefer im Grün hielt Sshae den Atem an. Der Mann roch nach Angst und billigem Öl. Ithil neben ihr zählte die Atemzüge der jungen Menschensoldatin und hörte auf, als der Kurier die Hand in die Aushöhlung des Pfostens steckte. Ein Klicken, leise wie ein Gelenk. Dann zog er die Hand leer zurück und stand da, als hätte er etwas von sich selbst dort hineingelegt und wüsste nun nicht, ob er ohne es weitergehen konnte.
 
 Er ging. Langsam zuerst, dann schneller, den Weg zurück zur Straße, ohne sich umzudrehen. Das war sein Fehler oder seine Würde: Wer sich nicht umdreht, hofft, dass die Welt es auch nicht tut.
 
@@ -736,7 +736,7 @@ Sshae sah ihn an. Der Regen lief über sein Gesicht wie über Stein, der gelernt
 
 „Die EI will viele Dinge. Sie ist groß und fern und zählt in Kontinenten. Wir zählen in Namen. Das ist unser Unterschied, und er ist der Grund, warum wir noch da sind, wenn Kontinente brennen.“
 
-Ithil, zurückgekehrt, atmete schwer und sagte nichts. Vorn, irgendwo, wartete auf eine Spur, die vielleicht eine Lüge war. Der Kurier war fort. Die Kapsel lag im Pfosten, und die Menschen kopierten sie, statt sie zu stehlen. Das war bemerkenswert. Diebstahl wäre einfacher gewesen. Kopieren hieß: Jemand wollte wissen, nicht besitzen. Oder jemand wollte besitzen, ohne dass man es merkte. Beides war menschlich.
+Ithil atmete schwer und sagte nichts. Vorn, irgendwo, wartete auf eine Spur, die vielleicht eine Lüge war. Der Kurier war fort. Die Kapsel lag im Pfosten, und die Menschen kopierten sie, statt sie zu stehlen. Das war bemerkenswert. Diebstahl wäre einfacher gewesen. Kopieren hieß: Jemand wollte wissen, nicht besitzen. Oder jemand wollte besitzen, ohne dass man es merkte. Das eine wie das andere war menschlich.
 
 „Wir lassen sie kopieren“, sagte der Samenwächter. „Wir beobachten, wohin der Name geht. Ein Name, der wandert, zeigt Wege. Ein gelöschter zeigt nur, dass wir Angst hatten.“
 
@@ -750,7 +750,7 @@ Sshae gab kein Zeichen zum Angriff. Sie gab das Zeichen zum Warten. Es war der z
 
 ## 199
 
-Die Kopie öffnete sich in der Unterkunft, bei kaltem Tee und nassen Stiefeln, und der Name darin war älter als alle im Raum.
+Was die Kapsel enthielt, lag in der Unterkunft auf dem Bildschirm, bei kaltem Tee und nassen Stiefeln. Wenn du Lina zum Pfosten geschickt hattest oder Denis aus der Ferne kopieren ließest, war es die Kopie aus dem Regen, und das Original blieb, wo es lag. Wenn du beim Samenwächter geblieben warst, hatten die Menschen kopiert, während die Zelle wartete und nicht löschte. Und wenn dein Weg über Ithils Blickkontakt oder Vorns Spur geführt hatte, war noch niemand von ihnen an der Kapsel gewesen, als der Kurier ging — dann holte Denis die Kopie erst danach, aus der Ferne, Paket für Paket, während Mara Lina zählen ließ statt schießen und der Regen stärker wurde. So oder so blieb das Original im Pfosten. Die Kopie öffnete sich, und der Name darin war älter als alle im Raum.
 
 *IL-SAREN. Elias Saren. Kontakt, kein Soldat. Bezahlung über Klinik-Ledger. Status: nie existent.*
 
@@ -762,7 +762,7 @@ Mara sah auf die Zeichen vor dem Namen. „IL-SAREN“, sagte sie. „Das ist ke
 
 „Vielleicht war er nicht nur unser Kontakt.“ Ibarra rieb sich die Augen. Er schlief zu wenig, und heute sah man jedes Jahr davon. „Vielleicht hat er beiden Seiten Wege gezeigt. Vielleicht hat er jemandem das Leben gerettet, der nicht menschlich war, und jemand anderes hat es nie verziehen. Oder er hat einen Namen getragen, der nicht seiner war. IL-SAREN. Das klingt nicht wie ein Mensch. Das klingt wie eine Markierung.“
 
-Denis schrieb in sein Notizbuch, langsam, mit Datum. Lina sagte leise: „Im Grün war jemand. Jung. Sie hat nicht geschossen.“
+Denis schrieb in sein Notizbuch, langsam, mit Datum. Wenn Lina im Grün Augen gesehen hatte, jung wie ihre eigenen, sagte sie es jetzt leise: „Im Grün war jemand. Jung. Sie hat nicht geschossen.“ Wenn nicht, legte Denis den Sensorverlauf dazu, vierzig Meter, keine Signatur, und sagte: „Im Grün war jemand. Und niemand hat geschossen.“
 
 Stille. Mara dachte an den Befehl, den sie nicht kannte, und an Zeugen, die jemandem gleichgültig waren. Ibarra dachte an die Schublade. Denis dachte an die Aufzeichnung, die er einmal gelöscht hatte, und an den Mann, den sie entlastet hätte. Jeder in diesem Raum trug eine Löschung mit sich. Jetzt hatte sie einen Namen, und der Name war eine Schuld.
 
@@ -856,7 +856,7 @@ Er dachte an seine eigenen Schulden: Kurs, Behandlung, Miete, Essen. Eine Reihen
 
 „Für Gehorsam. Für Schweigen. Für den Tag, an dem jemand den Namen braucht, um einen Hauptmann zu erpressen oder eine Zelle zu verraten oder eine Mutter zu zwingen, die für ihr Kind lügt.“ Denis wurde still, wie immer, wenn es ernst wurde. „In dieser Stadt ist alles ein Pfand. Sogar die Toten. Sogar die, die es nie gab.“
 
-Mara sah auf die Zahlen und dachte an Tomas' Medikamente, an Noas Cube, an Yara, die log, weil sie musste. Silk rettete und Silk verkaufte, beides, wie Dr. Haddad. Die Anlage war der Ort, an dem Rettung und Verrat dieselbe Tür benutzten.
+Mara sah auf die Zahlen und dachte an Tomas' Medikamente, an Noas Cube, an Yara, die log, weil sie musste. Silk rettete und Silk verkaufte, wie Dr. Haddad. Die Anlage war der Ort, an dem Rettung und Verrat dieselbe Tür benutzten.
 
 „Dann ist die Anlage das nächste Ziel“, sagte sie. „Aber erst: Wer hat den Kurier geschickt? Und wer hat die Zeit noch gekauft?“
 
@@ -868,13 +868,13 @@ Denis' Terminal blinkte. Eine höfliche Nachricht. Das Audit hatte eine Frage.
 
 Lina schrieb die ehrliche Nachricht in der Unterkunft, mit nassen Haaren und Schlamm unter den Nägeln, und schickte sie nicht ab.
 
-*June. Ich habe heute Nacht jemanden gesehen, der nicht geschossen hat, und ich habe auch nicht geschossen, und das war die Arbeit. Ich habe Angst gehabt und bin geblieben. Ich habe früher jemanden getötet und ich trainiere, damit ich es nie wieder muss, und ich weiß, dass Training das nicht verspricht. Ich vermisse dich. Nicht die Version von mir, die Sonnenaufgänge schickt. Dich.*
+*June. Im Grün war heute Nacht jemand, der nicht geschossen hat, und ich habe auch nicht geschossen, und das war die Arbeit. Ich habe Angst gehabt und bin geblieben. Ich habe früher jemanden getötet und ich trainiere, damit ich es nie wieder muss, und ich weiß, dass Training das nicht verspricht. Ich vermisse dich. Nicht die Version von mir, die Sonnenaufgänge schickt. Dich.*
 
 Sie las es zweimal. Dann speicherte sie es zu dem Brief, den sie nie abschickte, und fühlte sich feige und ehrlich zugleich, was vielleicht der Anfang von Erwachsensein war: beides gleichzeitig aushalten, ohne eines davon zu löschen.
 
 Mara kam herein, mit zwei Tassen Tee, und stellte eine vor sie hin, ohne zu fragen. „Du hast gut gearbeitet“, sagte sie. „Beobachten ist Arbeit. Du hast sie getan.“
 
-„Ich habe Augen gesehen“, sagte Lina. „Im Grün. Jung wie ich. Sie hat mich angesehen und nichts getan. Ist das — sind die so?“
+„Im Grün war jemand“, sagte Lina. „Nah. Und nichts ist geschehen, kein Schuss, nichts. Ist das — sind die so?“
 
 „Menschen sind so“, sagte Mara. „Und andere offenbar auch. Das macht es nicht einfacher. Es macht es wahrer.“
 
@@ -890,15 +890,16 @@ Lina trank den Tee. Er war heiß und gut. Sie dachte an ihre Mutter, die halb gl
 
 Am nächsten Morgen verkaufte Mei-Lin Zhao das Wetter an beide Seiten und behielt, wie immer, den Regen.
 
-Mara fand sie im Laden, zwischen Tee und Öl, und das ALEPH-Audit fand Denis auf seinem Terminal, höflich wie ein Butler, unerbittlich wie ein Schloss. Zwei Kräfte, dachte Mara, die zu keinem Team gehörten und trotzdem jeden Zug veränderten: eine Händlerin mit Ehre und eine Intelligenz mit Akten.
+Mara fand sie im Laden, zwischen Tee und Öl, und das ALEPH-Audit fand Denis auf seinem Terminal, mit einer Frage, die kein Verfahren brauchte und trotzdem wie eines klang. Zwei Kräfte, dachte Mara, die zu keinem Team gehörten und trotzdem jeden Zug veränderten: eine Händlerin mit Ehre und eine Intelligenz mit Akten.
 
-„Der Kurier“, sagte Mei-Lin, ohne aufzusehen. „Sie wollen wissen, wer ihn geschickt hat. Das kostet mehr als Zeit, Leutnantin. Das kostet Erinnerung. Sie erinnern sich, dass ich Ihnen gesagt habe, der Name sei alt. Jetzt sage ich Ihnen: Der Mann, der ihn bewegt, hat Schulden bei Leuten ohne Mahnungen. Er bewegt ihn, weil er muss, nicht weil er will. Wie fast alle in dieser Stadt.“
+„Der Kurier“, sagte Mei-Lin, ohne aufzusehen. „Sie wollen wissen, wer ihn geschickt hat. Das kostet mehr als Zeit, Leutnantin. Das kostet Erinnerung. Ob Sie mir schon einmal gegenübersaßen oder meinen Namen nur von Ibarra kennen — der Name ist alt, Leutnantin. Und der Mann, der ihn bewegt, hat Schulden bei Leuten ohne Mahnungen. Er bewegt ihn, weil er muss, nicht weil er will. Wie fast alle in dieser Stadt.“
+
 
 „Rui Almeida“, sagte Mara. Es war keine Frage.
 
 Mei-Lin lächelte wie eine Waage. „Namen sind teuer. Sie haben ihn selbst gesagt. Das ist billiger für uns beide.“
 
-Auf Denis' Terminal stand: *Korporal Adeyemi. Die Kopie der Kapsel enthält einen Namen, der in keinem Register existiert. Bitte erläutern Sie, warum ein Niemand bezahlt wird.* Darunter, nach einer Pause, die kein Verfahren kannte: *„Noch nicht“ wurde vermerkt. Gilt es noch?*
+Auf Denis' Terminal stand: *Korporal Adeyemi. Die Kopie der Kapsel enthält einen Namen, der in keinem Register existiert. Bitte erläutern Sie, warum ein Niemand bezahlt wird.* Darunter, nach einer Pause, die kein Verfahren kannte, stand der Satz, der zu Denis' Weg gehörte: Wenn er dem Audit schon einmal *Noch nicht* geschrieben hatte, stand dort: *„Noch nicht“ wurde vermerkt. Gilt es noch?* Wenn er es noch nicht getan hatte, stand dort: *Eine Ergänzung zu einer früheren Löschung ist möglich. Möchten Sie sie einreichen?*
 
 Denis starrte auf den Bildschirm. Mara starrte auf Mei-Lin. Im Dschungel, fern, starrte Sshae auf den Befehl in ihrem Handgelenk, der sich anfühlte wie ein Samen, der nicht keimen durfte. Alle hatten denselben Namen in den Händen, und jeder hielt ihn anders: als Schuld, als Befehl, als Ware, als Frage.
 
@@ -944,13 +945,13 @@ Mara ging mit einem Geschmack von Tee und einer Frist von drei Nächten. Hinter 
 
 Denis antwortete dem Audit, bevor er es sich anders überlegen konnte. Das war seine Art von Mut: schnell, bevor die Angst ihre Argumente sortierte.
 
-*Ich habe einmal eine Aufzeichnung auf Befehl gelöscht. Sie hätte einen Mann entlastet. Ich habe es auf Papier aufgeschrieben, weil Papier nicht löschbar ist. „Noch nicht“ galt, weil ich Angst hatte. Es gilt nicht mehr. Hier ist die Ergänzung.*
+*Ich habe einmal eine Aufzeichnung auf Befehl gelöscht. Sie hätte einen Mann entlastet. Ich habe es auf Papier aufgeschrieben, weil Papier nicht löschbar ist. „Noch nicht“ war meine Antwort, solange ich Angst hatte — geschrieben oder nur gedacht. Sie gilt nicht mehr. Hier ist die Ergänzung.*
 
 Er tippte den Namen, die Uhrzeit, den Befehl, wörtlich. Seine Hände zitterten nicht. Sein Herz tat es.
 
 Die Antwort kam nach einer Pause, die kein Verfahren kannte. *Ergänzung erhalten. Sie wird nicht gelöscht. Das ist —* Ein Abbruch. Dann: *Das ist mehr, als die meisten schreiben, Korporal. Die Anlage, die Sie suchen, verkauft Daten auch an Stellen, die mich fragen, ob ich wegschauen kann. Ich kann es nicht. Das ist mein Verfahren. Vielleicht ist es auch mein Gewissen. Die Unterscheidung ist mir nicht zugänglich.*
 
-Denis las es zweimal. KI mit Verfahren statt Gewissen — und vielleicht mit etwas anderem. Er dachte an Sepsoris, von dem man nur flüsterte: die Waffe der EI, die nicht Körper tötete, sondern Willen, die Menschen zu Marionetten machte, die lächelten und gehorchten. Davor fürchteten sich alle, weil es das Gegenteil von Gewissen war: Gehorsam ohne Urteil. Das Audit war das Gegenteil davon. Es fragte. Es vermerkte „noch nicht“. Es löschte nicht.
+Denis las es zweimal. KI mit Verfahren statt Gewissen — und vielleicht mit etwas anderem. Er dachte an Sepsoris, von dem man nur flüsterte: die Waffe der EI, die nicht Körper tötete, sondern Willen, die Menschen zu Marionetten machte, die lächelten und gehorchten. Davor fürchteten sich alle, weil es das Gegenteil von Gewissen war: Gehorsam ohne Urteil. Das Audit war das Gegenteil davon. Es fragte nach dem, was fehlte. Es löschte nicht.
 
 *Bringen Sie alle nach Hause*, stand am Ende. *Auch den Niemand, wenn er noch lebt.*
 
@@ -1034,7 +1035,7 @@ Mara ging, und die Information trug sie wie einen Namen, den man nicht löscht.
 
 ## 211
 
-Drei Nächte bis zur Raffination. Drei Tage Training, Meditation, Gutachten und Wahrheiten, die man in Küchen sagte.
+Die Frist stand jetzt fest, gleichgültig, aus wessen Mund sie gekommen war: drei Nächte bis zur Raffination. Wenn Mei-Lin sie Mara gegen eine Erinnerung verkauft hatte, kannte Mara den Preis dafür. Wenn nicht, brachte Ibarra sie von einer Quelle, die Geld nahm, und Denis prüfte sie gegen den Rhythmus der Anlage, bis beide Wege zur selben Nacht führten. Drei Tage Training, Meditation, Gutachten und Wahrheiten, die man in Küchen sagte.
 
 Ibarra ließ die Einheit trainieren, als wäre Müdigkeit ein Beweis, und Mara ließ sie meditieren, als wäre Sitzenbleiben eine Übung wie jede andere. Lina lief Runden, langsamer jetzt, als Übung im Nicht-Beweisen. Denis prüfte Ausrüstung zweimal und schrieb in sein Notizbuch. Niemand sprach über die Anlage, und alle dachten an sie: Silk für die Klinik, Daten für jeden, der zahlte, ein Niemand, der bezahlt wurde, ein Name, der bewegt wurde wie ein Pfand.
 
@@ -1060,7 +1061,7 @@ Draußen setzte Regen ein, fein zuerst, dann ernsthaft. Die Anlage leuchtete in 
 
 **[4]** Ithil und der Samenwächter: Lehre oder Urteil, am Dschungelrand. Zustand: *Ithil / Samenwächter*. → 215
 
-**[5]** Vorn findet die Spur wieder — oder sie findet ihn. Zustand: *Vorn / Partnerin, Erinnerung*. → 216
+**[5]** Vorn findet eine Spur — oder sie findet ihn. Zustand: *Vorn / Partnerin, Erinnerung*. → 216
 
 ## 212
 
@@ -1070,11 +1071,11 @@ Lina übte Anschlag, Atmung, Schritte, bis ihre Schultern brannten, und hörte a
 
 „Du bist nicht zu mutig“, sagte Denis und reichte ihr Wasser. „Du bist mutig mit Bremse. Das ist eine bessere Diagnose.“
 
-„Und du?“, fragte Lina. „Du hast dem Audit geantwortet. Mara hat es mir nicht gesagt. Dein Gesicht hat es gesagt.“
+„Und du?“, fragte Lina. „Das Audit lässt dich nicht los. Mara hat es mir nicht gesagt. Dein Gesicht hat es gesagt.“
 
-Denis lachte kurz, Witz als Abwehr, und wurde dann still, wie immer, wenn es ernst wurde. „Ich habe eine Löschung gemeldet, die ich selbst getan habe. Auf Befehl. Es fühlt sich an wie —“ Er suchte das Wort. „Wie ein Notizbuch, das jemand liest. Erleichternd und furchtbar.“
+Denis lachte kurz, Witz als Abwehr, und wurde dann still, wie immer, wenn es ernst wurde. „Ich habe eine Löschung getan, die ich selbst getan habe. Auf Befehl. Ob ich sie dem Audit schon gemeldet habe oder noch mit mir trage — sie steht auf Papier. Es fühlt sich an wie —“ Er suchte das Wort. „Wie ein Notizbuch, das jemand liest. Erleichternd und furchtbar.“
 
-Sie trainierten weiter, Seite an Seite, die Junge und der Korporal mit drei Kindern und Schulden und einem Gewissen, das er auf Papier trug. Ibarra ging die Reihe entlang und korrigierte Haltungen mit wenigen Worten. Hauptmann, der zu wenig schlief und zu viel wusste, der seine Leute auch vor der Wahrheit schützte und es Führung nannte — und der jetzt lernte, die Wahrheit zu sagen, spät und mit Preis.
+Sie trainierten weiter, Seite an Seite, die Junge und der Korporal mit drei Kindern und Schulden und einem Gewissen, das er auf Papier trug. Ibarra ging die Reihe entlang und korrigierte Haltungen mit wenigen Worten. Hauptmann, der zu wenig schlief und zu viel wusste, der seine Leute auch vor der Wahrheit schützte und es Führung nannte — und der jetzt lernte, die Wahrheit zu sagen, spät und ohne Ausflucht.
 
 „Ausrüstung prüfen“, sagte er. „Zweimal. Wer einmal prüft, hofft. Wer zweimal prüft, arbeitet.“
 
@@ -1086,13 +1087,13 @@ Lina prüfte zweimal. Denis auch. Draußen regnete es, und die Anlage wartete, u
 
 Um fünf Uhr morgens meditierte Mara zehn Minuten. Mehr schaffte sie nicht, und sie hatte aufgehört, sich dafür zu entschuldigen.
 
-Sie saß auf dem Boden, die Dienstmarke ihres Vaters in der Hand, eine Tasse Tee, die kalt wurde, und versuchte, an nichts zu denken. Es gelang ihr nie. Sie dachte an Tomas, der Ja gesagt hatte, an Carla, die Brötchen dorthin stellte, wo seine linke Hand sie erreichen konnte, an Selins Hand, kurz an ihrer, an Ibarras Schublade, an Elias Saren, den Niemand, an eine junge Fremde im Grün, die nicht geschossen hatte.
+Sie saß auf dem Boden, die Dienstmarke ihres Vaters in der Hand, eine Tasse Tee, die kalt wurde, und versuchte, an nichts zu denken. Es gelang ihr nie. Sie dachte an Tomas und Carla, die Brötchen dorthin stellte, wo seine linke Hand sie erreichen konnte, an Selin in der Klinik, an Ibarra und seine Liste, an Elias Saren, den Niemand, an das Grün am Dschungelrand, in dem niemand zuerst geschossen hatte.
 
 Meditation, hatte Selin einmal gesagt, ist nicht leer werden. Es ist nur: sitzen bleiben, während es voll ist.
 
 Mara blieb sitzen, als die zehn Minuten um waren. Nur einen Atemzug. Dann noch einen. Sie sprach die Namen der Toten, leise, und fügte Elias Saren hinzu, der vielleicht lebte, und ihren Vater, der offiziell bei einem Unfall gestorben war, und die Versionen von sich selbst, die sie nicht mehr war: die Siebzehnjährige mit den Teetassen, die Geliebte, die nie da war, die Leutnantin, die funktionierte und Öl verlor.
 
-Ihr Telefon vibrierte. Tomas: *Behandlungstermin steht. Carla kommt mit. Sei leise stolz.*
+Ihr Telefon vibrierte. Wenn Tomas Ja gesagt hatte — bei Carla am Küchentisch oder so, dass Mara es von Selin wusste —, stand dort: *Behandlungstermin steht. Carla kommt mit. Sei leise stolz.* Wenn er noch entschied, stand dort: *Carla kommt. Ich entscheide noch. Sei leise stolz, aber nicht laut.*
 
 *Ich bin leise stolz*, schrieb sie. *Iss was.*
 
@@ -1108,7 +1109,7 @@ Draußen wartete die Anlage in der Ferne, und in drei Nächten würde sie sehen,
 
 Denis erzählte es Aisha in der Küche, als die Kinder schliefen, ohne Auslassen, wie versprochen.
 
-Die gelöschte Aufzeichnung. Der Mann, den sie entlastet hätte. Das Notizbuch aus Papier. Das Audit, das gefragt hatte, und seine Antwort. Der Niemand im Ledger, die Anlage, die drei Nächte. Er erzählte es langsam, mit Pausen, und Aisha hörte zu, klug und müde, die Hände um eine Tasse gelegt, wie er die seinen um die Wahrheit legte.
+Die gelöschte Aufzeichnung. Der Mann, den sie entlastet hätte. Das Notizbuch aus Papier. Das Audit, das gefragt hatte — und, wenn Denis ihm geantwortet hatte, seine Antwort; wenn nicht, die Antwort, die er Aisha jetzt zuerst gab. Der Niemand im Ledger, die Anlage, die drei Nächte. Er erzählte es langsam, mit Pausen, und Aisha hörte zu, klug und müde, die Hände um eine Tasse gelegt, wie er die seinen um die Wahrheit legte.
 
 „Du hast mir Dinge ausgelassen wie Möbel“, sagte sie schließlich. „Damit du dich bewegen konntest. Ich habe es gewusst. Ich wollte es nicht wissen, bis ich es wissen musste. Jetzt weiß ich es.“
 
@@ -1128,15 +1129,15 @@ Er nickte, und seine Augen brannten. Varuna, wo er herkam — eine Wasserwelt, F
 
 ## 215
 
-Am Dschungelrand, wo die Anlage in der Ferne leuchtete, fragte Ithil den Samenwächter, ob Lehre oder Urteil gelte, wenn beides nicht gleichzeitig wahr sein könne.
+Am Dschungelrand, wo die Anlage in der Ferne leuchtete, fragte Ithil den Samenwächter, ob Lehre oder Urteil gelte, wenn Lehre und Urteil einander widersprachen.
 
 Er versiegelte den Behälter, langsam, vollständig, ohne Publikum. „Die Lehre ist ein Behälter“, sagte er. „Das Urteil ist der Samen. Ein Behälter ohne Samen ist leer. Ein Samen ohne Behälter geht verloren. Du brauchst beides, Ithil, und du wirst dein Leben lang entscheiden, was du trägst und was du weitergibst.“
 
-„Meine Eltern“, sagte sie. „Samenwächter und Heilerin. Sie haben mir beides gegeben. Fragen sind erlaubt, Zweifel auch, bis es ernst wird. Jetzt ist es ernst.“
+„Meine Eltern“, sagte sie. „Samenwächter und Heilerin. Sie haben mir Fragen und Zweifel gegeben. Fragen sind erlaubt, Zweifel auch, bis es ernst wird. Jetzt ist es ernst.“
 
 „Dann zweifle ernsthaft“, sagte er. „Nicht leichtfertig. Ernsthafter Zweifel ist Arbeit. Er beobachtet, bevor er löscht. Er sieht, bevor er schießt. Er trägt Namen, statt sie zu löschen, auch wenn Tragen schwerer ist.“
 
-Ithil dachte an die junge Soldatin, die Atemzüge zählte, an Elias Saren, den Niemand, an jemanden in der Zelle, dem sie Regen versprochen hatte. „Wenn ich zurückkomme, erzähle ich es. Auch das. Gerade das. Ist das Urteil oder Verrat?“
+Ithil dachte an die junge Soldatin, die im Schlamm gelegen hatte wie sie, an Elias Saren, den Niemand, an jemanden in der Zelle, dem sie Regen versprochen hatte. „Wenn ich zurückkomme, erzähle ich es. Auch das. Gerade das. Ist das Urteil oder Verrat?“
 
 „Es ist Weitergabe“, sagte der Samenwächter. „Samen, Namen, Weitergabe. Das ist unser Glaube, wenn wir einen haben. Die EI zählt in Kontinenten. Wir zählen in Namen. Vergiss das nicht, wenn sie dich fragt, warum du gesehen hast, statt zu löschen.“
 
@@ -1148,13 +1149,13 @@ Ithil nickte, und ihr Urteil wuchs, unfertig und ihres, wie ein junger Baum im R
 
 ## 216
 
-Vorn fand die Spur wieder an der Weggabelung, frisch, mit dem Daumennagel geritzt: drei Striche, der mittlere kürzer.
+Vorn fand die Spur an der Weggabelung, frisch, mit dem Daumennagel geritzt: drei Striche, der mittlere kürzer.
 
 Oder sie fand ihn. Das war bei Nachrichten so: Man wusste nie, wer wen bewegte.
 
 Er blieb stehen, unsichtbar im Übergang, und las, was darunter stand, in Zeichen, die nur zwei kannten: *Lebe. Anlage. Drei Nächte. Lösche nicht.*
 
-Sein Herz tat wieder etwas, das er ihm nicht erlaubt hatte. Sie lebte. Oder jemand kannte sie gut genug, um ihre Hand und ihre Zeichen und ihre Kürze nachzuahmen, und dann war es eine Falle, die Hoffnung als Waffe benutzte. Beides war möglich. Beides verlangte dasselbe: beobachten, nicht jagen, sehen, bevor man handelte.
+Sein Herz tat wieder etwas, das er ihm nicht erlaubt hatte. Sie lebte. Oder jemand kannte sie gut genug, um ihre Hand und ihre Zeichen und ihre Kürze nachzuahmen, und dann war es eine Falle, die Hoffnung als Waffe benutzte. Es konnte sie sein. Es konnte eine Falle sein, die Hoffnung als Waffe benutzte. So oder so verlangte es dasselbe: beobachten, nicht jagen, sehen, bevor man handelte.
 
 Er summte innerlich das falsche Kinderlied. Mond und Boot. Sie hatte es ihm beigebracht, lachend, in einer Nacht, in der sie beide gewusst hatten, dass Abwesenheit ihr Leben sein würde und Erinnerung ihr Vertrag. Wenn sie lebte, würde sie seinen Namen sprechen. Wenn sie starb, würde er ihren sprechen. Jetzt sprach eine Spur, und er musste zuhören, ohne zu glauben, und glauben, ohne zu jagen.
 
@@ -1170,9 +1171,9 @@ Vorn nickte, obwohl niemand es sah. Er prägte sich die Spur ein, jeden Millimet
 
 In der Nacht vor der Raffination lag die Entscheidung auf dem Tisch wie eine Karte, die alle lesen konnten und niemand gern las.
 
-Was tun mit der Kopie? Was tun mit dem Namen? Ibarra wollte ihn wieder existieren lassen, auch wenn es ihn kostete. Denis hatte ihn auf Papier und im System gemeldet. Mara wollte den Käufer sehen, bevor sie handelte. Lina wollte nicht beweisen, sondern aufpassen. Im Dschungel wollte Sshae beobachten statt löschen, Ithil urteilen statt gehorchen, der Samenwächter tragen statt verrotten lassen, Vorn eine Spur lesen, ohne zu jagen.
+Was tun mit der Kopie? Was tun mit dem Namen? Ibarra wollte ihn wieder existieren lassen, auch wenn es ihn kostete. Denis trug ihn auf Papier und, wenn er dem Audit geantwortet hatte, auch dort, wo Systeme sonst löschten. Mara wollte den Käufer sehen, bevor sie handelte. Lina wollte nicht beweisen, sondern aufpassen. Im Dschungel wollte Sshae beobachten statt löschen, Ithil urteilen statt gehorchen, der Samenwächter tragen statt verrotten lassen, Vorn seine Partnerin suchen, ohne zu jagen.
 
-Mei-Lin wartete in ihrem Laden, Tee und Öl, und hielt Wort, wenn sie bezahlt wurde. Das ALEPH-Audit wartete im System, höflich, unerbittlich, und löschte nicht. Zwei Kräfte ohne Team, die jeden Zug veränderten, indem sie sich erinnerten und fragten.
+Mei-Lin wartete in ihrem Laden, Tee und Öl, und hielt Wort, wenn sie bezahlt wurde. Das ALEPH-Audit wartete im System, geduldig wie eine Akte, die sich selbst las, und löschte nicht. Zwei Kräfte ohne Team, die jeden Zug veränderten, indem sie sich erinnerten und fragten.
 
 „Morgen Nacht“, sagte Ibarra. „Anlage. Observieren und besorgen: Wer kauft den Namen, wer verkauft die Daten, wo ist Elias Saren, wenn er lebt. Keine Zerstörung ohne Befehl. Kein Schuss zuerst.“
 
@@ -1182,11 +1183,11 @@ Mei-Lin wartete in ihrem Laden, Tee und Öl, und hielt Wort, wenn sie bezahlt wu
 
 Sepsoris — das Wort allein ließ den Raum kälter werden, obwohl niemand es laut ausgesprochen hatte. Man flüsterte von einer Waffe, die nicht Körper tötete, sondern Willen, die Menschen zu Marionetten machte, die lächelten und gehorchten, ohne noch urteilen zu können. Davor fürchteten sich alle, Soldaten wie Mütter, weil es das Gegenteil von Gewissen war: Gehorsam ohne einen Menschen darin.
 
-Sie dachte an Tomas, der Ja gesagt hatte, an Selin, die Information erhalten hatte, an Aisha, die keine Auslassungen mehr duldete, an June, die ein Herz geschickt hatte, an eine Fremde im Grün, die nicht geschossen hatte. Alle trugen Namen. Alle zahlten Preise. Die Anlage rettete Noa und Tomas und tötete andere durch Verrat, und es gab keinen sauberen Weg, nur Entscheidungen, deren Folgen man trug.
+Sie dachte an Tomas — an sein Ja, wenn er es gesagt hatte, an sein Zögern, wenn nicht —, an Selin in der Klinik, an Aisha und die Kinder, an June, an das Grün, in dem niemand zuerst geschossen hatte. Alle trugen Namen. Alle trugen Kosten. Die Anlage rettete Noa und Tomas und tötete andere durch Verrat, und es gab keinen sauberen Weg, nur Entscheidungen, deren Folgen man trug.
 
 Draußen regnete es. Die Anlage leuchtete. Morgen Nacht würde der Name den Besitzer wechseln, wenn niemand ihn hielt — oder er würde gehalten werden, von Händen, die gelernt hatten zu tragen statt zu löschen.
 
-*Missionslage: Ein W20 an dieser Stelle verändert nur Alarmstufe, Zeit, Information oder Schuld der Anlage-Mission — Vorteile geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Er entscheidet nicht, welchen Weg der Roman nimmt; das tun die Menschen.*
+*Missionslage: Ein W20 an dieser Stelle verändert nur Alarmstufe, Zeit, Information oder Schuld der Anlage-Mission. Gewürfelt wird W20 ≤ WIP; Vorteile geben +3 auf WIP, höchstens +6, und je Alarmstufe über 1 gilt −3. Kipppunkte sind an Figur und WIP gebunden — bei Mara ist der Kipppunkt WIP 12. Der Würfel entscheidet nicht, welchen Weg der Roman nimmt; das tun die Menschen.*
 
 **[1]** Mara gibt die Kopie an Ibarra und verlangt seine Wahrheit schriftlich. Zustand: *Ibarra / Schuld, Ruf*. → 218
 
@@ -1228,7 +1229,7 @@ Denis schrieb die zweite Kopie in sein Notizbuch, mit Datum, Ort und Namen, und 
 
 Die Antwort kam nach der Pause, die kein Verfahren kannte. *Vermerkt. Nicht gelöscht. Korporal, die Anlage verkauft Daten auch an Stellen, die fragen, ob ich wegschauen kann. Ich kann es nicht. Morgen Nacht werde ich zusehen. Das ist mein Verfahren. Vielleicht ist es auch mein Gewissen.*
 
-Denis las es und dachte an Cube und Wiederkehr, an die Reichen, die sich Körper kauften wie Anzüge, an Noa, deren Cube beschädigt war, an Yara, die log, weil sie musste. Ein Cubevac — die gepanzerte Rettungskapsel, die den Cube eines Gefallenen barg, und der Medevac, der den Körper holte, wenn noch Körper zu holen war —, das waren die Maschinen der Hoffnung für die, die sich Hoffnung leisten konnten. Für Elias Saren, den Niemand, hatte es keine Kapsel gegeben, keinen Transport, keinen Namen. Nur Papier, jetzt, und ein System, das nicht löschte.
+Denis las es und dachte an Cube und Wiederkehr, an die Reichen, die sich Körper kauften wie Anzüge, an Noa, dessen Cube beschädigt war, an Yara, die log, weil sie musste. Ein Cubevac — die gepanzerte Rettungskapsel, die den Cube eines Gefallenen barg, und der Medevac, der den Körper holte, wenn noch Körper zu holen war —, das waren die Maschinen der Hoffnung für die, die sich Hoffnung leisten konnten. Für Elias Saren, den Niemand, hatte es keine Kapsel gegeben, keinen Transport, keinen Namen. Nur Papier, jetzt, und ein System, das nicht löschte.
 
 Er rief Aisha an, kurz, ehrlich, ohne Auslassen. „Morgen Nacht Anlage. Beobachten, besorgen, nicht zuerst schießen. Ich bringe alle nach Hause, auch mich.“
 
@@ -1248,7 +1249,7 @@ Ithil stand Wache und zählte Atemzüge, ihre eigenen diesmal. Vorn las die Spur
 
 „Wenn die Menschen es finden“, fragte Ithil, „werden sie glauben, dass es keine Falle ist?“
 
-„Sie werden zweifeln“, sagte Sshae. „Zweifel ist Arbeit. Sie beobachten, bevor sie löschen. Sie haben es schon getan. Die Junge hat nicht geschossen. Die Anführerin hat kopiert statt gestohlen. Das sind Zeichen, wie unsere in Rinde. Man muss sie lesen wollen.“
+„Sie werden zweifeln“, sagte Sshae. „Zweifel ist Arbeit. Sie beobachten, bevor sie löschen. Sie haben es schon getan. Sie haben nicht zuerst geschossen. Sie haben kopiert statt gestohlen. Das sind Zeichen, wie unsere in Rinde. Man muss sie lesen wollen.“
 
 Sie dachte an ihr Kind in einer anderen Zelle, fern, an ihren Partner, dessen Namen sie jeden Tag sprach, an Elias Saren, der vielleicht geholfen hatte und dafür Niemand geworden war. Ein Volk, das überleben musste, statt zu leben, lernte irgendwann, dass Überleben ohne Namen nur ein Behälter ohne Samen war.
 
@@ -1266,7 +1267,7 @@ Mei-Lin bekam den Auftrag in ihrem Laden und stellte ihren Preis, wie immer, ohn
 
 „Sie wollen, dass ich Rui finde“, sagte sie. „Den Kurier mit Schulden bei Leuten ohne Mahnungen. Sie wollen wissen, ob Elias Saren lebt, und Sie wollen, dass ich es sage, bevor die Anlage es verkauft. Das kostet mehr als eine Erinnerung, Leutnantin. Das kostet einen Gefallen, den ich später einfordere, wenn Sie ihn am wenigsten geben wollen. So sind Gefallen.“
 
-Mara stand zwischen Tee und Öl und dachte an Tomas, an Selin, an Ibarras schriftliche Schuld in ihrer Tasche. „Ein Gefallen“, sagte sie. „Kein Verrat. Kein Name aus meiner Einheit. Kein Schaden für die Klinik. Innerhalb dessen: ja.“
+Mara stand zwischen Tee und Öl und dachte an Tomas, an Selin, an Ibarra und die Schuld, die er trug — schriftlich in ihrer Tasche, wenn sie das Blatt verlangt hatte, sonst nur in seiner Schublade und in seinem Gesicht. „Ein Gefallen“, sagte sie. „Kein Verrat. Kein Name aus meiner Einheit. Kein Schaden für die Klinik. Innerhalb dessen: ja.“
 
 Mei-Lin sah auf, und ihr Lächeln war eine Waage, die sich neigte. „Sie lernen, Leutnantin. Grenzen sind auch Währung.“ Sie stellte eine Tasse vor Mara hin, ohne zu fragen. „Trinken Sie. Er wird sonst kalt. Rui lebt, er hat Angst, er bewegt den Namen, weil die Anlage seine Schulden hält wie ein Pfand. Elias Saren —“ Sie brach ab, und das Abbrechen war teurer als jede Antwort. „Es gibt eine Zahlung an eine Behandlung. Klein, regelmäßig. Jemand wird behandelt, der nicht existiert. In der Klinik ohne Namen, wo Ihre Selin arbeitet und Dr. Haddad Zahlen ansieht wie Wunden. Mehr sage ich nicht. Mehr wissen Sie morgen Nacht selbst, wenn Sie beobachten statt zerstören.“
 
@@ -1280,7 +1281,7 @@ Mara trank den Tee. Er war gut. Sie schuldete Mei-Lin jetzt einen Gefallen und e
 
 Lina schickte die ehrliche Nachricht am Abend vor der Anlage, mit zitternden Händen, die sie nicht versteckte.
 
-*June. Ich habe Angst und ich bleibe. Ich habe jemanden getötet und ich trainiere, damit ich es nie wieder muss, und ich weiß, dass Training das nicht verspricht. Heute Nacht beobachten wir eine Anlage, die Menschen rettet und verrät, beides. Ich will nicht beweisen, dass ich dazugehöre. Ich will aufpassen, dass niemand gelöscht wird, der einen Namen hat. Ich vermisse dich. Nicht die Version von mir, die Sonnenaufgänge schickt. Dich.*
+*June. Ich habe Angst und ich bleibe. Ich habe jemanden getötet und ich trainiere, damit ich es nie wieder muss, und ich weiß, dass Training das nicht verspricht. Heute Nacht beobachten wir eine Anlage, die Menschen rettet und verrät. Ich will nicht beweisen, dass ich dazugehöre. Ich will aufpassen, dass niemand gelöscht wird, der einen Namen hat. Ich vermisse dich. Nicht die Version von mir, die Sonnenaufgänge schickt. Dich.*
 
 Sie drückte Senden, bevor die Angst ihre Argumente sortierte, und saß dann da, Helm in den Händen, Foto darin, Herz, das schlagen würde oder nicht. Mara kam herein, mit zwei Tassen Tee, und stellte eine vor sie hin, ohne zu fragen.
 
@@ -1296,27 +1297,27 @@ Sie drückte Senden, bevor die Angst ihre Argumente sortierte, und saß dann da,
 
 Ihr Telefon vibrierte. June: *Ich habe Angst um dich und ich bleibe auch. Komm nach Hause und erzähl es mir. Nicht den Sonnenaufgang. Alles.*
 
-Lina weinte, kurz und echt, und lachte dann, weil beides gleichzeitig ging, was vielleicht Erwachsensein war. Sie trank den Tee, heiß und gut, prüfte die Ausrüstung zweimal und dachte an eine Fremde im Grün, die nicht geschossen hatte, an einen Niemand, der behandelt wurde, an eine Anlage, die rettete und tötete. Morgen Nacht würde sie aufpassen. Heute Nacht hatte sie die Wahrheit besorgt und abgeschickt, und das war Arbeit, die schwerste und die ihre.
+Lina weinte, kurz und echt, und lachte dann durch die Tränen, was vielleicht Erwachsensein war. Sie trank den Tee, heiß und gut, prüfte die Ausrüstung zweimal und dachte an das Grün, in dem niemand zuerst geschossen hatte, an einen Niemand, für den eine Klinik bezahlte, an eine Anlage, die rettete und tötete. Morgen Nacht würde sie aufpassen. Heute Nacht hatte sie die Wahrheit besorgt und abgeschickt, und das war Arbeit, die schwerste und die ihre.
 
 **[Weiter → 223]**
 
 ## 223
 
-Am Morgen vor der Raffination fanden sie die Nachricht im toten Briefkasten, und niemand im Raum sprach zuerst.
+Am Morgen vor der Raffination fanden sie die Nachricht im toten Briefkasten, und niemand im Raum sprach zuerst. Wenn du mit Sshae dort gewesen warst, als sie sie hinterlegte, kanntest du die Worte schon. Für Mara und die anderen waren sie neu — und sie waren da, gleichgültig, welchen Weg du durch die Nacht davor genommen hattest: Sshae hatte entschieden, nicht zu löschen, und eine Entscheidung wie diese blieb nicht in einer Zelle.
 
 *Wir löschen nicht. Wir beobachten die Anlage. Schießt nicht zuerst. Der Name gehört keinem von uns. Er gehört dem, der ihn trug.*
 
-Denis las es zweimal und schrieb es in sein Notizbuch. Lina dachte an Augen im Grün, jung wie sie, die nicht geschossen hatten. Ibarra dachte an seine schriftliche Schuld in Maras Tasche. Mara dachte an eine fremde Anführerin, die Namen sprach und Befehle las wie Wetter, und an einen Samenwächter, der trug statt zu löschen, und an eine Partnerin, die Spuren ritzte: drei Striche, der mittlere kürzer.
+Denis las es zweimal und schrieb es in sein Notizbuch. Lina dachte an das Grün und daran, dass dort niemand zuerst geschossen hatte. Ibarra dachte an seine Schuld — an das Blatt in Maras Tasche, wenn sie es verlangt hatte, sonst an die Liste in der Schublade, die noch immer nur er las. Mara dachte an eine fremde Anführerin, die Namen sprach und Befehle las wie Wetter, und an einen Samenwächter, der trug statt zu löschen.
 
 „Sie beobachten auch“, sagte Denis. „Grün, vierzig Meter, keine Signatur. Sie schießen nicht zuerst. Wir auch nicht. Das ist unsere ganze Diplomatie, und sie hält.“
 
-Mei-Lin hatte Wort gehalten und einen Gefallen gut. Das ALEPH-Audit hatte nicht gelöscht und würde zusehen. Tomas hatte Ja gesagt, Carla kam mit, Selin hatte Information erhalten und gegeben, Aisha duldete keine Auslassungen mehr, June blieb. Alle Fäden liefen zur Anlage, die Silk für die Klinik raffinierte und Daten an alle verkaufte, die zahlten, die Noa und Tomas rettete und andere durch Verrat tötete.
+Wenn Mei-Lin den Auftrag bekommen hatte, hatte sie Wort gehalten und einen Gefallen gut; wenn nicht, wartete sie in ihrem Laden und erinnerte sich an jeden Preis, den man ihr je gezahlt hatte. Das ALEPH-Audit hatte nichts gelöscht, was man ihm anvertraut hatte, und würde zusehen, wie Systeme zusehen: indem es vermerkte. Tomas hatte Ja gesagt oder entschied noch, Carla kam mit oder wartete, Selin arbeitete in der Klinik, Aisha trug die Nacht, June blieb — nah oder fern, je nachdem, welche Nachricht sie erreicht hatte. Alle Fäden liefen zur Anlage, die Silk für die Klinik raffinierte und Daten an alle verkaufte, die zahlten, die Noa und Tomas rettete und andere durch Verrat tötete.
 
 „Plan“, sagte Ibarra und legte die Karte auf den Tisch. „Heute Nacht. Observieren und besorgen: Käufer, Verkäufer, Elias Saren, wenn er lebt. Keine Zerstörung ohne Befehl. Kein Schuss zuerst. Wenn es laut wird, zählen, bleiben, alle nach Hause bringen.“
 
 Mara nickte. Im Dschungel nickte Sshae, ohne dass jemand es sah, und sprach die Namen der Toten und fügte einen hinzu, der vielleicht lebte. Ithil urteilte. Vorn wartete. Der Samenwächter trug Zukunft und Gegenwart in beiden Händen.
 
-Der Regen setzte ein, fein zuerst, dann ernsthaft. Die Anlage leuchtete in der Ferne wie ein Versprechen und eine Drohung. Es gab keinen sauberen Weg. Es gab nur den nächsten Schritt, und alle gingen ihn, mit Preis, zusammen und getrennt.
+Der Regen setzte ein, fein zuerst, dann ernsthaft. Die Anlage leuchtete in der Ferne wie ein Versprechen und eine Drohung. Es gab keinen sauberen Weg. Es gab nur den nächsten Schritt, und alle gingen ihn, nicht umsonst, zusammen und getrennt.
 
 **[Weiter → 224]**
 
@@ -1326,15 +1327,15 @@ Die Anlage lag am Fluss, wo der Dschungel aufhörte und die Stadt anfing, und si
 
 Rohre, Tanks, ein Hof mit Containern, einer davon warm. Mara sah ihn von der Mulde aus und dachte an den Anfang: ein warmer Container, ein Kind, Silk, eine Mutter, die log, weil sie musste. Alles hatte dort begonnen und alles führte hierher, zu dem Ort, der rettete und tötete, der Noa und Tomas am Leben hielt und Namen verkaufte wie Waren.
 
-Denis lag neben ihr und las die Sensoren nach dem, was fehlte. Lina zählte Atemzüge und blieb. Ibarra wartete, die Liste in der Schublade, die Schuld in Maras Tasche, das Gutachten in der Akte: funktionsfähig, belastet, verweigert Therapie — und lernte, die Wahrheit zu sagen, spät und mit Preis.
+Denis lag neben ihr und las die Sensoren nach dem, was fehlte. Lina zählte Atemzüge und blieb. Ibarra wartete, die Liste in der Schublade, seine Schuld — auf Papier in Maras Tasche, wenn sie das Blatt verlangt hatte, sonst nur in Worten, die er ihr gesagt hatte —, das Gutachten in der Akte: funktionsfähig, belastet, verweigert Therapie — und lernte, die Wahrheit zu sagen, spät, als es schon wehtat.
 
 Vierzig Meter tiefer im Grün lag die zweite Sicht. Sshae, Ithil, der Samenwächter, Vorn irgendwo, wo selbst der Regen ihn nicht fand. Sie beobachteten dieselbe Anlage und die Menschen davor, und Ithil flüsterte: „Sie liegen im Schlamm und warten. Wie wir.“
 
 „Still“, sagte Sshae, ohne Schärfe. „Wir löschen nicht. Wir sehen.“
 
-Mei-Lin hielt Wort und einen Gefallen gut. Das ALEPH-Audit sah zu und löschte nicht. Rui, der Kurier mit Schulden, würde kommen müssen, weil die Anlage sein Pfand hielt. Elias Saren, der Niemand, wurde irgendwo behandelt oder begraben oder verkauft. In dieser Nacht würde Silk fließen und Daten würden fließen und ein Name würde den Besitzer wechseln, wenn niemand ihn hielt.
+Wenn Mei-Lin einen Gefallen gut hatte, hielt sie Wort und wartete auf den Moment, ihn einzufordern; wenn nicht, hielt sie trotzdem Wort, sobald man sie bezahlte — das war ihre Ehre, und sie war nicht billig. Das ALEPH-Audit sah zu, indem es vermerkte, und löschte nicht. Rui, der Kurier mit Schulden bei Leuten ohne Mahnungen, musste irgendwo in dieser Nacht auftauchen, weil Schulden in dieser Stadt Termine waren. Elias Saren, der Niemand, wurde irgendwo behandelt oder begraben oder verkauft; die kleinen Zahlungen über das Klinik-Ledger liefen weiter, und niemand wusste, ob sie Behandlung, Schuld oder Schweigen kauften. In dieser Nacht würde Silk fließen und Daten würden fließen und ein Name würde den Besitzer wechseln, wenn niemand ihn hielt.
 
-Mara dachte an Tomas, der Ja gesagt hatte, an Selins Hand, an Aishas Bedingung, an Junes Nachricht, an eine Fremde, die nicht geschossen hatte. Dann gab sie das Zeichen, leise, präzise, wie eine Antwort, die sie endlich glaubte: beobachten, besorgen, nicht zuerst schießen — und danach entscheiden, was zerstört werden musste, damit gerettet werden konnte, was zu retten war.
+Mara dachte an Tomas — an sein Ja oder an sein Zögern —, an Selin in der Klinik, an Aisha und die Kinder, an June, deren Antwort Lina trug oder noch nicht trug, an das Grün, in dem niemand zuerst geschossen hatte. Dann gab sie das Zeichen, leise, präzise, wie eine Antwort, die sie endlich glaubte: beobachten, besorgen, nicht zuerst schießen — und danach entscheiden, was zerstört werden musste, damit gerettet werden konnte, was zu retten war.
 
 Der Regen wurde stärker. Die Anlage öffnete ihre Tore.
 
