@@ -1,6 +1,6 @@
-# Konzept für Muse: Spielkarten A5 im taktischen Look
+# Konzept für Muse: Profi-Spielkarten A5
 
-Vorlage zum Nachbauen: `Mara-Voss-Muster.pdf`, Quelltext `muster.py` (erzeugt `muster-mara.html` und das PDF).
+Vorlage zum Nachbauen: `Mara-Voss-Muster.pdf`, Quelltext `muster.py` (im selben Ordner, erzeugt `muster-mara.html` und das PDF).
 Eigenes Design im Stil eines Sci-Fi-Taktikspiels. Keine offiziellen Infinity-Logos, Symbole oder Grafiken.
 
 Ersetzt die Vorgabe „ruhig wie ein Dienstausweis“ erst nach Rinaldos Freigabe.

@@ -1,7 +1,11 @@
 import base64,io,os
 from PIL import Image
 from playwright.sync_api import sync_playwright
-A='/tmp/kd/a/'
+import subprocess,tempfile
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+A=tempfile.mkdtemp()+'/'
+for n in ['mara-voss-ausweis','waffe-combi-rifle','waffe-pistole']:
+    open(A+n+'.webp','wb').write(subprocess.check_output(['git','show',f'origin/main:bilder/spielkarten/{n}.webp']))
 def img(n,w=700):
     im=Image.open(A+n).convert('RGBA'); im.thumbnail((w,w)); b=io.BytesIO(); im.save(b,'PNG')
     return 'data:image/png;base64,'+base64.b64encode(b.getvalue()).decode()
