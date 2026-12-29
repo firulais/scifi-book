@@ -43,27 +43,27 @@ CONFIGS = {
         "akt_bilder": {"pano": {3: "cube", 5: "team"}, "aleph": {5: "cube"}},
         "pdf": {"pano": "No-Orders-Band4-PanO.pdf", "aleph": "No-Orders-Band4-ALEPH.pdf",
                 "missionen": "No-Orders-Missionsbuch-Band4.pdf"},
-        "untertitel_pano": "280 Abschnitte in fünf Akten. Mara Voss wird ORC, erlebt den härtesten Befehl und kündigt — letzter Akt nur noch Zivilistin. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
+        "untertitel_pano": "280 Abschnitte in fünf Akten. Mara Voss erhält einen Auftrag, bei dem Befehl und Gewissen nicht dasselbe verlangen. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
         "untertitel_aleph": "280 Abschnitte in fünf Akten. Sela Armitage, ALEPH Special Situations Section: verbündeter Gegner, politische Folgen. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
         "untertitel_missionen": "Fünf spielbare Missionen, PanO gegen ALEPH SSS — Verbündete, die gegeneinander spielen. Briefings getrennt je Seite, Ziele abhakbar, Classified verdeckt.",
-        "index_text": "Mara Voss wird ORC, erlebt den härtesten Befehl und kündigt. Letzter Akt nur noch Zivilistin. Gegenüber: Sela Armitage, ALEPH Special Situations Section. Zwei Tracks, fünf Missionen, 18+.",
+        "index_text": "Mara Voss erhält einen Auftrag, bei dem Befehl und Gewissen nicht dasselbe verlangen. Gegenüber: Sela Armitage, ALEPH Special Situations Section. Zwei Tracks, fünf Missionen, 18+.",
     },
     5: {
         "titel": "The Licence",
         "farbe": "#6B4A1B", "farbe_aleph": "#2F6F8F",
         "bilder": {
-            "titel": ("titel-mara-swiss-guard.webp", "Titelbild The Licence · Mara Voss als Swiss Guard."),
+            "titel": ("titel-mara-swiss-guard.webp", "Titelbild The Licence · Mara Voss."),
             "aleph": ("sela-aleph.webp", "Sela Armitage, ALEPH Special Situations Section (SSS)."),
-            "team": ("pano-team.webp", "Das PanO-/Swiss-Guard-Team."),
+            "team": ("pano-team.webp", "Das PanO-Team."),
             "cube": ("june-lina-cube.webp", "June und Linas Cube — die Lizenz entscheidet über die Rückkehr."),
         },
         "akt_bilder": {"pano": {3: "cube", 5: "team"}, "aleph": {5: "cube"}},
         "pdf": {"pano": "The-Licence-Band5-PanO.pdf", "aleph": "The-Licence-Band5-ALEPH.pdf",
                 "missionen": "The-Licence-Missionsbuch-Band5.pdf"},
-        "untertitel_pano": "280 Abschnitte in fünf Akten. Mara Voss kehrt als Swiss Guard zurück: eine Wiederbelebungslizenz für Linas Cube gegen Dienst. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
-        "untertitel_aleph": "280 Abschnitte in fünf Akten. Sela Armitage, ALEPH Special Situations Section, und der Handel um Linas Lizenz. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
-        "untertitel_missionen": "Fünf spielbare Missionen, PanO Swiss Guard gegen ALEPH SSS — Verbündete, die gegeneinander spielen. Briefings getrennt je Seite, Ziele abhakbar, Classified verdeckt.",
-        "index_text": "Mara Voss kehrt als Swiss Guard zurück: eine Wiederbelebungslizenz für Linas Cube gegen Dienst für den Heiligen Stuhl. Gegenüber: Sela Armitage, ALEPH Special Situations Section. Zwei Tracks, fünf Missionen.",
+        "untertitel_pano": "280 Abschnitte in fünf Akten. Mara Voss steht vor einer Entscheidung, deren Preis andere mitbezahlen könnten. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
+        "untertitel_aleph": "280 Abschnitte in fünf Akten. Sela Armitage, ALEPH Special Situations Section, verfolgt einen Auftrag mit politischen Folgen. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
+        "untertitel_missionen": "Fünf spielbare Missionen, PanO gegen ALEPH SSS — Verbündete, die gegeneinander spielen. Briefings getrennt je Seite, Ziele abhakbar, Classified verdeckt.",
+        "index_text": "Mara Voss steht vor einer Entscheidung, deren Preis andere mitbezahlen könnten. Gegenüber: Sela Armitage, ALEPH Special Situations Section. Zwei Tracks, fünf Missionen.",
     },
 }
 
@@ -400,7 +400,7 @@ NAV = [("index.html", "Start"), ("roman.html", "1 Roman"), ("missionen.html", "1
        ("charaktere.html", "Charaktere"), ("charaktere4.html", "4 Charaktere"),
        ("charaktere5.html", "5 Charaktere"), ("zeitlinie.html", "Zeitlinie"),
        ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"),
-       ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch")]
+       ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch"), ("hoerbuch4.html", "4 Hörbuch"), ("hoerbuch4-aleph.html", "4 ALEPH Hörbuch"), ("hoerbuch5.html", "5 Hörbuch"), ("hoerbuch5-aleph.html", "5 ALEPH Hörbuch")]
 
 
 def index_aktualisieren():
