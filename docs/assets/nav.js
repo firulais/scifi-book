@@ -42,3 +42,12 @@
       letzteY=y;});
   },{passive:true});
 })();
+
+// Menüeintrag Galerie (zur Laufzeit, übersteht das Neubauen der Seiten)
+(function(){
+  const nav=document.querySelector('header .kopf nav');
+  if(!nav||nav.querySelector('a[href="galerie.html"]'))return;
+  const a=document.createElement('a');a.href='galerie.html';a.textContent='Galerie';
+  if(location.pathname.endsWith('/galerie.html'))a.className='aktiv';
+  nav.insertBefore(a,nav.children[1]||null);
+})();
