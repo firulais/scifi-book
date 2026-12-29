@@ -34,6 +34,23 @@ Neben dem deutschen Namen, im Menü und in der Seitenüberschrift, z. B. „Lauf
 | Nervenprobe | Guts Roll | – |
 | Lieutenant | Lieutenant / Loss of Lieutenant | – |
 
+### R3. Maße in Inch, wie in Infinity üblich
+Nur Inch, keine cm. Gilt auch für die Profi- und Anfängerkarten.
+
+| bisher | neu |
+|---|---|
+| 5 cm | 2″ |
+| 10 cm | 4″ |
+| 15 cm | 6″ |
+| 20 cm | 8″ |
+| 40 cm | 16″ |
+| 60 cm | 24″ |
+| 80 cm | 32″ |
+| 120 cm | 48″ |
+| 240 cm | 96″ |
+
+MOV wie im Profil: **4-4** (statt 10-10).
+
 ## Vorschläge von Claude (noch nicht bestätigt)
 
 ### C1. Zwei Sorten „kurz“ unterscheiden
