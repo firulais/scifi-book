@@ -10,7 +10,7 @@ Dieses Missionsbuch gehört zum Roman *Two Lieutenants*. Mara Voss bekommt eine 
 
 Ohne Roman spielbar; mit Roman weißt du, warum Elena Quintana in der Küche mehr Macht hat als mancher Lieutenant, warum Ruth Kaminski allein in Gruppe 3 steht, warum Anselm Vogt wartet, statt zu schießen — und wer die fünfzehnte Person ist.
 
-**Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: Zielzahlen, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Das gilt doppelt auf engem Schiff, wo Korridore, Kinder und eine Kapelle jede Balance kippen können. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt Zielzahlen um ±2 an, notiert es auf dem Zustandsblatt und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Liste mit zwei Lieutenants als legal.
+**Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: WIP-Modifikatoren, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Das gilt doppelt auf engem Schiff, wo Korridore, Kinder und eine Kapelle jede Balance kippen können. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt WIP-Modifikatoren um ±3 an, notiert es auf dem Zustandsblatt und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Liste mit zwei Lieutenants als legal.
 
 ## So wird eine Mission gespielt
 
@@ -30,7 +30,7 @@ Eigene Worte, keine Regeltext-Kopie:
 
 - **Objective Points statt Vernichtung.** Wer mehr Ziele erreicht, gewinnt. Alle Gegner ausschalten und trotzdem verlieren ist möglich — wenn die Liste, der Datenkern oder ein Name weg ist. Auf einem Schiff mit Kindern an Bord ist Vernichtung ohnehin kein Sieg, sondern ein Bericht, den jemand schreiben muss.
 - **Classified Objectives.** Jede Seite zieht geheim ein Zusatzziel, 1 Punkt, Aufdeckung am Ende, zählt in der Kampagnenwertung mit. Je Mission und Seite genau ein Classified.
-- **Specialist Troops.** Nur Spezialisten bedienen Konsolen, Listen, Datenkerne, Audit-Depots und medizinische Behälter sicher: Hacker, Ingenieure, Ärzte, Beobachter. Fehlt er, steigt die Zielzahl oder der Weg schließt sich. Elena ist Spezialistin ohne Rang: Küche und Sanitätsdienst zählen hier mehr als Dienstgrade.
+- **Specialist Troops.** Nur Spezialisten bedienen Konsolen, Listen, Datenkerne, Audit-Depots und medizinische Behälter sicher: Hacker, Ingenieure, Ärzte, Beobachter. Fehlt er, gibt es −3 auf den WIP-Wurf oder der Weg schließt sich. Elena ist Spezialistin ohne Rang: Küche und Sanitätsdienst zählen hier mehr als Dienstgrade.
 - **CivEvac.** Zivilisten herausbringen statt beschießen; eine Kontaktfigur begleitet maximal zwei. Zivilist als Schild = Rufverlust, ins Zustandsblatt eintragen. An Bord leben Familien, Kinder, eine alte Mutter, eine Köchin ohne Rang. Sie haben Rechte, Preise und Gedächtnis — und sie kennen jeden Korridor besser als ihr.
 - **CASEVAC.** Verletzte und medizinische Behälter zum Abholpunkt bringen. Kein Gepäck: ein Leben mit Namen, oft ohne Silk-Überfluss, manchmal mit einem Knie, das nicht mehr trägt.
 - **Designated Target.** Benannte Person erreichen, markieren, befragen oder schützen — fast nie ein Abschuss. Ein Mensch, der etwas weiß: ein verschwundener Quartiermeister, eine Köchin, ein Auditor, der nur als Stimme existiert.
@@ -42,17 +42,17 @@ Hausregeln, die Roman und Tisch verbinden; sie ersetzen keine offiziellen Regeln
 
 ### Romanentscheidungen als Setting
 
-Vor jeder Mission bis zu drei Notizen je Spieler: **Gespräch angenommen** (Information senkt passende Zielzahl um 2), **Treffen wahrgenommen** (eine Figur mehr: Spezialist, helfender Zivilist oder schuldiger Auto-Player), **Schuld offen** (Auto-Player darf einmal verzögern, verteuern oder verraten, aber sichtbar).
+Vor jeder Mission bis zu drei Notizen je Spieler: **Gespräch angenommen** (Information gibt +3 auf einen passenden WIP-Wurf, höchstens +6 aus Vorteilen), **Treffen wahrgenommen** (eine Figur mehr: Spezialist, helfender Zivilist oder schuldiger Auto-Player), **Schuld offen** (Auto-Player darf einmal verzögern, verteuern oder verraten, aber sichtbar).
 
 Im Roman beeinflusst der Würfel nur die Missionslage, nie direkt die Textverzweigung. Am Tisch umgekehrt: Der Ausgang verändert den Roman, kein Wurf löscht eine Figur. Menschen sterben mit Namen oder gar nicht.
 
 ### Die eine Probe
 
-An Kipppunkten würfelt der Spezialist W20 gegen die Zielzahl; Vorteile senken sie je um 2, mindestens 6. Misslungen: Alarm +1, Zeitverlust oder neue Schuld. Ohne Würfel: einigen und Preis eintragen; er steht bei jeder Mission.
+An Kipppunkten würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Jeder passende Vorteil gibt **+3, höchstens +6**; je Alarmstufe über 1 gilt **−3**. WIP−3/WIP−6 bei einer Mission ist ihre Schwierigkeit, WIP+3 eine leichtere Probe. Misslungen: Alarm +1, Zeitverlust oder neue Schuld. Ohne Würfel: einigen und Preis eintragen; er steht bei jeder Mission.
 
 ### Zustandstransfer
 
-Nach jeder Mission eintragen: **Alarmstufe 0–3** (über 1: Zielzahlen +1 je Stufe), **Ruf je Fraktion** (PanOceania, Nomads — Bakunin, Corregidor und Tunguska getrennt, wenn ihr wollt —, O-12), **Schulden und Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Yara–Noa, Lucia–Bruno, Miriam–Tobias, Rafael–Vera, Elena–Mario), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
+Nach jeder Mission eintragen: **Alarmstufe 0–3** (über 1: WIP-Würfe −3 je Stufe), **Ruf je Fraktion** (PanOceania, Nomads — Bakunin, Corregidor und Tunguska getrennt, wenn ihr wollt —, O-12), **Schulden und Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Yara–Noa, Lucia–Bruno, Miriam–Tobias, Rafael–Vera, Elena–Mario), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
 
 ### Briefing beider Seiten und Intrigen
 
@@ -129,7 +129,7 @@ Schematisches Schiffsdeck, 48 × 48 Zoll: Messe Mitte (lange Tische, Küche Ost 
 ## Ziele und Zielpunkte
 
 **Primärziele, je 3 Punkte:**
-- ☐ Die Liste — das Original, Papier und Datei — in Messe oder Quartier mit einem Spezialisten sichern und vollständig lesen, Zielzahl 12, gesenkt durch Elenas Vertrauen, Denis' Papierbuch, ein angenommenes Gespräch mit Lucia oder Tobias — jeder Vorteil minus 2. — 3 Punkte
+- ☐ Die Liste — das Original, Papier und Datei — in Messe oder Quartier mit einem Spezialisten sichern und vollständig lesen, WIP-Wurf (W20 ≤ WIP; Vorteile: Elenas Vertrauen, Denis' Papierbuch, ein angenommenes Gespräch mit Lucia oder Tobias — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
 - ☐ Alle vierzehn Namen laut aussprechen oder eintragen, bevor das Audit sie als Nummern liest: Mindestens zehn der vierzehn müssen am Ende von Runde 3 als Menschen benannt sein — anwesend, unverletzt oder mit Namen versorgt —, nicht als Punkte. — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
@@ -166,7 +166,7 @@ Denis an Liste und Datei, Elena in Küche und Quartieren, Miriam als Ärztin, Nu
 - **Befehl:** Ein Lieutenant — Lucia oder Tobias — befiehlt laut, was mit der Liste geschieht, und der andere widerspricht nicht. Zum ersten Mal ein Befehl statt zwei.
 - **Namen:** Alle vierzehn ausgesprochen, der fünfzehnte erfragt, Kinder essen weiter. Die Liste ist ein Hilferuf, kein Beweisstück. Noch.
 
-**Wirkung Roman/Folgeband:** Gelesene Liste senkt Zielzahlen in Mission 2 und 3. Beweisstück-Liste gibt Kholod in Mission 3 einen Kaufpreis für jeden Namen. Gebrochene Küchenregel: Elena hilft in Mission 4 nur noch den Kindern, nicht euch.
+**Wirkung Roman/Folgeband:** Gelesene Liste gibt +3 auf passende WIP-Würfe in Mission 2 und 3. Beweisstück-Liste gibt Kholod in Mission 3 einen Kaufpreis für jeden Namen. Gebrochene Küchenregel: Elena hilft in Mission 4 nur noch den Kindern, nicht euch.
 
 # Mission 2 — Mario finden
 
@@ -205,7 +205,7 @@ Drei Schiffsebenen als Zonen eines Spielfelds, 48 × 48 Zoll, durch Treppen und 
 ## Ziele und Zielpunkte
 
 **Primärziele, je 3 Punkte:**
-- ☐ Marios Spur sichern: Quartierbuch, Schuldenliste und eine Nachricht ohne Absender an drei Orten der Ebenen finden und mit einem Spezialisten lesen, Zielzahl 13, gesenkt durch Elenas Führung, Denis' Papierbuch, Ruths Vertrauen, ein Gespräch mit Bruno — jeder Vorteil minus 2. — 3 Punkte
+- ☐ Marios Spur sichern: Quartierbuch, Schuldenliste und eine Nachricht ohne Absender an drei Orten der Ebenen finden und mit einem Spezialisten lesen, WIP-Wurf (W20 ≤ WIP−3; Vorteile: Elenas Führung, Denis' Papierbuch, Ruths Vertrauen, ein Gespräch mit Bruno — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
 - ☐ Den Informanten an Bord als Designated Target erreichen, markieren oder befragen, ohne ihn zu erschießen und ohne eine Familie zu beschuldigen, die es nicht war: Ein falscher Name kostet diese 3 Punkte und Ruf bei allen Nomads. — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
@@ -228,7 +228,7 @@ Drei Runden. 1: Fragen statt Durchsuchen; Ebenen kennenlernen, Namen lernen. 2: 
 Kholod kauft keine Menschen, sagt er. Er kauft nur Informationen über Menschen, das sei etwas anderes. A-12 gleicht Konten ab, Claire Vasseur warnt von außen — zu spät, wenn Papier schneller ist als Menschen.
 
 - **Ende Runde 1:** Ein Tunguska-Konto bewegt sich: Eine Schuld einer Familie an Bord wird kleiner. Wer es bemerkt (Nulo oder Denis als Spezialist), darf eine Ebene als sicher markieren; wer es ignoriert, verliert dort in Runde 2 eine Spur.
-- **Ende Runde 2:** Der Informant verkauft eine Route, eine Kabinennummer oder einen Namen an Kholod — den, über den ihr am wenigsten gesprochen habt. Claire warnt per Nachricht; rechtzeitig (Zielzahl −2) nur bei früherer Wahrheit gegenüber ihr.
+- **Ende Runde 2:** Der Informant verkauft eine Route, eine Kabinennummer oder einen Namen an Kholod — den, über den ihr am wenigsten gesprochen habt. Claire warnt per Nachricht; rechtzeitig (+3 auf den passenden WIP-Wurf) nur bei früherer Wahrheit gegenüber ihr.
 - **Verrat:** Falsche Familie beschuldigt oder Informant gegen Punkte getauscht: Kholod kennt in Mission 3 die Quartiere, die Kinder und den Weg zum Datenkern. Der verkaufte Name steht in Mission 5 auf der Rechnung. Eintragen, wer verkaufte und wer kaufte.
 
 ## Spezialisten und Zivilisten
@@ -242,7 +242,7 @@ Denis Papier und Konten, Nulo Daten und Schweigen, Elena Quartiere, Inés Korrid
 - **Befehl:** Lucia und Tobias befehlen gemeinsam, dass niemand an Bord mehr verkauft wird — oder einer von beiden befiehlt es allein und der andere gehorcht zähneknirschend.
 - **Namen:** Marios Name wird ausgesprochen wie der eines Menschen, nicht eines Aktenzeichens; sein Becher steht bereit. Die fünfzehnte Person fehlt, aber sie wird vermisst statt gestrichen.
 
-**Wirkung Roman/Folgeband:** Quartierbuch senkt Zielzahlen in Mission 5. Informant unentdeckt: Kholod startet Mission 3 mit einem Kaufangebot an genau die richtige Person. Falscher Name: In Mission 4 steht eine Familie nicht mehr auf eurer Seite, egal, was ihr zahlt.
+**Wirkung Roman/Folgeband:** Quartierbuch gibt +3 auf passende WIP-Würfe in Mission 5. Informant unentdeckt: Kholod startet Mission 3 mit einem Kaufangebot an genau die richtige Person. Falscher Name: In Mission 4 steht eine Familie nicht mehr auf eurer Seite, egal, was ihr zahlt.
 
 # Mission 3 — Zwei Befehle
 
@@ -281,7 +281,7 @@ Hauptdeck, 48 × 48 Zoll: Messe West (Lucias Herz, Elenas Küche), Kapelle Ost (
 ## Ziele und Zielpunkte
 
 **Primärziele, je 3 Punkte:**
-- ☐ Einen der beiden Befehle vollständig ausführen oder beide ehrlich versöhnen: Entweder Zugriff auf das Audit-Depot mit einem Spezialisten vorbereiten, ohne es zu öffnen, Zielzahl 14, gesenkt durch Nulos Daten, Denis' Papier, Lucias Namen bei der Besatzung — jeder Vorteil minus 2; oder Abbruch sichern: Depot, Liste und Team so zurückfahren, dass kein Zugriff mehr möglich ist und niemand dafür bestraft wird, Zielzahl 14, gesenkt durch Tobias' Gewissen, Miriams Stimme, Elenas Küche als neutralem Boden. Wer beides halb tut, bekommt keine der beiden 3 Punkte — das ist die Lektion der Mission. — 3 Punkte
+- ☐ Einen der beiden Befehle vollständig ausführen oder beide ehrlich versöhnen: Entweder Zugriff auf das Audit-Depot mit einem Spezialisten vorbereiten, ohne es zu öffnen, WIP-Wurf (W20 ≤ WIP−6; Vorteile: Nulos Daten, Denis' Papier, Lucias Namen bei der Besatzung — je +3, höchstens +6; Alarm über 1: −3 je Stufe); oder Abbruch sichern: Depot, Liste und Team so zurückfahren, dass kein Zugriff mehr möglich ist und niemand dafür bestraft wird, WIP-Wurf (W20 ≤ WIP−6; Vorteile: Tobias' Gewissen, Miriams Stimme, Elenas Küche als neutralem Boden. Wer beides halb tut, bekommt keine der beiden 3 Punkte — das ist die Lektion der Mission — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
 - ☐ Die Sabotage finden und stoppen, bevor sie Verletzte macht: Sabotagepunkt mit Spezialisten sichern und den Saboteur als Designated Target markieren, ohne eine der beiden Gruppen pauschal zu beschuldigen. — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
@@ -318,7 +318,7 @@ Nulo und Denis am Depot, Elena und Miriam bei Verletzten, Carmen in der Werkstat
 - **Befehl:** Lucia und Tobias geben einen gemeinsamen Befehl — Zugriff oder Abbruch — und stehen beide dafür gerade. Mario hätte genickt. Vielleicht.
 - **Namen:** Streit, Versöhnung oder ehrliches Schweigen; alle vierzehn noch Menschen, Kinder schlafen, Messe und Kapelle offen. Die Liste hält, weil die Leute es tun.
 
-**Wirkung Roman/Folgeband:** Ausgeführter Zugriff senkt Zielzahlen in Mission 5, ehrlicher Abbruch erhöht sie, aber senkt den Alarm. Angenommenes Kaufangebot: Kholod besitzt in Mission 4 eine Tür, die ihr nicht seht. Sabotage ungestoppt: Mission 4 beginnt mit einem Verletzten mit Namen und einer dunklen Ebene.
+**Wirkung Roman/Folgeband:** Ausgeführter Zugriff gibt +3 auf WIP-Würfe in Mission 5, ehrlicher Abbruch gibt −3, aber senkt den Alarm. Angenommenes Kaufangebot: Kholod besitzt in Mission 4 eine Tür, die ihr nicht seht. Sabotage ungestoppt: Mission 4 beginnt mit einem Verletzten mit Namen und einer dunklen Ebene.
 
 # Mission 4 — Der Sin-Eater wartet
 
@@ -358,7 +358,7 @@ Hauptdeck Ost, 48 × 48 Zoll: Andockschleuse Ost (Audit-Team, Kholods Stimme üb
 
 **Primärziele, je 3 Punkte:**
 - ☐ Den Korridor drei Runden halten, ohne dass der Schuss fällt — oder, wenn er fällt, dass er niemanden trifft, der einen Namen hat, den ihr kennt: Anselms Stellung, Kapelle und Depotzugang bleiben unter Kontrolle eurer Seite, und kein Zivilist und kein Kind wird verletzt. — 3 Punkte
-- ☐ Den Datenkern im Depot mit einem Spezialisten erreichen und öffnen oder versiegeln, Zielzahl 14, gesenkt durch Zugriffsvorbereitung aus Mission 3, Nulos Daten, Denis' Papierbuch, Miriams oder Elenas Stimme über Funk — jeder Vorteil minus 2. Geöffnet heißt: Schulden- und Cube-Akten sichtbar, auch Noas, auch Marios Schuld, auch Maras Akte. Versiegelt heißt: Niemand sieht sie, auch ihr nicht. — 3 Punkte
+- ☐ Den Datenkern im Depot mit einem Spezialisten erreichen und öffnen oder versiegeln, WIP-Wurf (W20 ≤ WIP−6; Vorteile: Zugriffsvorbereitung aus Mission 3, Nulos Daten, Denis' Papierbuch, Miriams oder Elenas Stimme über Funk — je +3, höchstens +6; Alarm über 1: −3 je Stufe). Geöffnet heißt: Schulden- und Cube-Akten sichtbar, auch Noas, auch Marios Schuld, auch Maras Akte. Versiegelt heißt: Niemand sieht sie, auch ihr nicht. — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
 - ☐ Messe vollständig evakuieren: Alle Familien und Kinder per CivEvac in Kapelle oder Quartiere bringen, mit ihren Eltern, ohne Panik und ohne dass ein Kind als Druckmittel benutzt wurde. — 2 Punkte
@@ -379,7 +379,7 @@ Drei Runden. 1: Andocken, Evakuierung, Anselm wartet. 2: Audit-Team im Korridor,
 
 Das Audit-Team ist kein Spielfiguren-Trupp, es ist Druck mit Stiefeln: Es rückt vor, wenn ihr euch streitet, und wartet, wenn ihr euch einigt. Kholod spricht über Funk, A-12 spricht aus dem Kern.
 
-- **Ende Runde 1:** Kholod bietet Mara und Lucia getrennt denselben Preis: Kern versiegelt übergeben, Schulden gestrichen, Team frei — nur die Akten bleiben bei Tunguska. Wer das Angebot dem anderen verschweigt, trägt eine Schuld offen ein; wer es laut ausspricht, senkt die Zielzahl am Depot um 2.
+- **Ende Runde 1:** Kholod bietet Mara und Lucia getrennt denselben Preis: Kern versiegelt übergeben, Schulden gestrichen, Team frei — nur die Akten bleiben bei Tunguska. Wer das Angebot dem anderen verschweigt, trägt eine Schuld offen ein; wer es laut ausspricht, gibt +3 auf den WIP-Wurf am Depot.
 - **Ende Runde 2:** A-12 beginnt, den Kern zu kopieren. Jede Runde ohne Spezialisten am Depot kopiert eine Familie mehr: erst Schulden, dann Cube-Akten, dann Noas Akte, wenn ihr sie nicht vorher gesichert habt. Claire Vasseur verlangt über Funk einen Korridor für O-12-Beobachter — sicher für Kinder, teuer für Geheimnisse.
 - **Verrat:** Korridor für Audit oder O-12 geöffnet, während Kinder noch in der Messe sind, oder Anselms Stellung verraten, damit jemand anders schießen kann: Mission vielleicht gewonnen, Schiff verloren. In Mission 5 steht Kholod an der Andockschleuse wie ein Gläubiger an der Tür. Eintragen, wer die Tür öffnete.
 
@@ -394,7 +394,7 @@ Denis und Nulo am Depot, Miriam und Elena bei Verletzten und Kindern, Vera an de
 - **Befehl:** Lucia und Tobias befehlen gemeinsam: halten, öffnen, evakuieren, nicht schießen. Anselm gehorcht einem Befehl statt zwei Wahrheiten.
 - **Namen:** Kapelle und Messe offen, Familien zusammen, Akten gesehen und nicht verkauft. Die vierzehn stehen noch, und die Kinder schlafen wieder.
 
-**Wirkung Roman/Folgeband:** Geöffneter Kern: Mission 5 weiß, was verkauft würde, und Zielzahlen sinken. Kopierter Kern: Kholod kennt in Mission 5 jede Schuld und jeden Cube, auch Noas. Gefallener Schuss mit Namen: Er steht in Akt 5 auf der Gedenkliste, egal, wer Punkte bekam.
+**Wirkung Roman/Folgeband:** Geöffneter Kern: Mission 5 weiß, was verkauft würde, und WIP-Würfe bekommen +3. Kopierter Kern: Kholod kennt in Mission 5 jede Schuld und jeden Cube, auch Noas. Gefallener Schuss mit Namen: Er steht in Akt 5 auf der Gedenkliste, egal, wer Punkte bekam.
 
 # Mission 5 — 293 Punkte
 
@@ -433,7 +433,7 @@ Hauptdeck und Andockschleuse, 48 × 48 Zoll: Audit-Depot West mit Datenkern, Kap
 ## Ziele und Zielpunkte
 
 **Primärziele, je 3 Punkte:**
-- ☐ Den Datenkern mit einem Spezialisten endgültig sichern — löschen, versiegeln oder den Familien übergeben —, Zielzahl 13, gesenkt durch Quartierbuch aus Mission 2, geöffneten Kern aus Mission 4, Denis' Papierbuch, Nulos Wahrheit über seine Schulden, Elenas Entscheidung — jeder Vorteil minus 2. Verkaufen an Tunguska gibt diese 3 Punkte auch, aber tragt es als Verrat ein, nicht als Sieg; die Punkte zählen, die Rechnung auch. — 3 Punkte
+- ☐ Den Datenkern mit einem Spezialisten endgültig sichern — löschen, versiegeln oder den Familien übergeben —, WIP-Wurf (W20 ≤ WIP−3; Vorteile: Quartierbuch aus Mission 2, geöffneten Kern aus Mission 4, Denis' Papierbuch, Nulos Wahrheit über seine Schulden, Elenas Entscheidung — je +3, höchstens +6; Alarm über 1: −3 je Stufe). Verkaufen an Tunguska gibt diese 3 Punkte auch, aber tragt es als Verrat ein, nicht als Sieg; die Punkte zählen, die Rechnung auch. — 3 Punkte
 - ☐ Alle vierzehn Menschen der Liste — plus Mario als Name und Elena als fünfzehnte Person im Geist der Liste — am Ende von Runde 3 benannt, anwesend, frei oder mit Namen versorgt an Bord oder an der Schleuse: Für jeden fehlenden Namen gibt es einen Punkt weniger, bis null. — 3 Punkte
 
 **Sekundärziele, je 2 Punkte:**
@@ -457,7 +457,7 @@ Drei Runden. 1: Angebote: Kholod kauft, O-12 ordnet, PanO befiehlt. 2: Kern und 
 
 Drei Käufer für dieselbe Ware, und die Ware sind Akten über Menschen. Kholod will kaufen, Claire Vasseur will Ruhe und eine Liste, Ibarra und Cross wollen eine Vorschrift mit Maras Unterschrift. A-12 will nur, dass die Daten stimmen, egal, wem sie gehören.
 
-- **Ende Runde 1:** Kholod nennt seinen Endpreis: alle Schulden gestrichen, Cubes gesichert, Team frei — Akten an Tunguska. Claire nennt ihren: O-12-Schutz für Schiff und Familien, Liste und Kern an O-12, Team verhört. PanO nennt über Mara den dritten: Befehl ausführen, Bericht schreiben, Namen schwärzen. Alle drei Preise laut aussprechen senkt die Zielzahl am Kern um 2; einen verschweigen trägt eine Schuld offen ein.
+- **Ende Runde 1:** Kholod nennt seinen Endpreis: alle Schulden gestrichen, Cubes gesichert, Team frei — Akten an Tunguska. Claire nennt ihren: O-12-Schutz für Schiff und Familien, Liste und Kern an O-12, Team verhört. PanO nennt über Mara den dritten: Befehl ausführen, Bericht schreiben, Namen schwärzen. Alle drei Preise laut aussprechen gibt +3 auf den WIP-Wurf am Kern; einen verschweigen trägt eine Schuld offen ein.
 - **Ende Runde 2:** A-12 stellt fest, welche Akten bereits kopiert sind — Noas, Marios, Maras, die der Familien, je nach Mission 4. Was kopiert ist, kann gelöscht, aber nicht ungeschehen gemacht werden; Zeugen, Papierbuch und ausgesprochene Namen bleiben als Gegenbeweis. Mei-Lin Zhao schickt eine Nachricht von außen: ein Angebot, eine Warnung oder eine Rechnung — entscheidet nach eurem Ruf bei ihr, und tragt ein, was sie war.
 - **Verrat:** Kern verkauft, Liste gefälscht oder ein Name für Punkte gestrichen: Mission vielleicht gewonnen, Band 4 verloren — Kholods Akte über alle vierzehn geht korrekt dokumentiert an den Käufer, den ihr gewählt habt. Eintragen, wer unterschrieb.
 
@@ -492,7 +492,7 @@ Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Pu
 - **28–43 Punkte:** Vorschrift oder Preis. Etwas wurde gerettet, etwas verkauft, ein Name fehlt, eine Schuld bleibt offen und trägt einen Namen.
 - **Unter 28 Punkte oder Gedenkliste lang:** Vorschrift droht, Preis ist gezahlt, Namen sind Aktenzeichen. Spielt Band 4 mit den Folgen, nicht mit neuen Figuren ohne Namen.
 
-Und noch einmal ehrlich: **Kein Playtest, nicht balanciert.** Wenn eure Kampagne bei 20 oder bei 55 Punkten endet, sagt das etwas über eure Entscheidungen und vielleicht über unsere Zielzahlen. Notiert beides. Das Zustandsblatt ist ehrlicher als jede Balance-Behauptung.
+Und noch einmal ehrlich: **Kein Playtest, nicht balanciert.** Wenn eure Kampagne bei 20 oder bei 55 Punkten endet, sagt das etwas über eure Entscheidungen und vielleicht über unsere WIP-Modifikatoren. Notiert beides. Das Zustandsblatt ist ehrlicher als jede Balance-Behauptung.
 
 ## Schlusswort
 

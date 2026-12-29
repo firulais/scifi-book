@@ -39,7 +39,7 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 - Nummerierte Abschnitte, fünf Akte, Entscheidungen als Verzweigung.
   Graphprüfung: alle Abschnitte erreichbar, keine Sprünge ins Leere.
 - Würfel nur an Kipppunkten, Wirkung nur auf die Missionslage
-  (Information, Figur, Ausrüstung, Zielzahl), nie direkt auf die
+  (Information, Figur, Ausrüstung, WIP-Modifikator), nie direkt auf die
   Textverzweigung. Ohne Würfel lesbar.
 - Zwei Teams, immer beide Sichten. Beide mit Menschen, Zielen, Preisen;
   kein Team nur Zielscheibe. Nebenfraktionen als Auto-Player mit
@@ -256,3 +256,10 @@ nicht gespielt. Speicher im Browser wie Gelesen, Export/Import
 zusammen mit dem Zustandsblatt. Details
 KONZEPT-MISSIONSZIELE-ABHAKEN.md. Gilt für alle Folgebände
 von Anfang an, HTML und PDF gleich.
+
+## Würfelrichtung (Rinaldo 2026-12-29)
+
+- Überall wie in Infinity: **W20 ≤ WIP der Figur**, nie „mindestens Zielzahl“.
+- Jedes passende Gespräch/jede Information/jede zusätzliche Figur: **+3 auf WIP, höchstens +6**. Je Alarmstufe über 1: **−3**.
+- Schwierigkeit steht bei der Mission als WIP+3 (leicht), WIP (normal), WIP−3 oder WIP−6 (schwer).
+- Jede Mission bekommt einen Abschnitt „Mission N am Tisch“: je Ziel wer, welche Aktion, welcher Wurf, wann erfüllt; Classified prüfbar formuliert. Hausregeln als solche kennzeichnen.
