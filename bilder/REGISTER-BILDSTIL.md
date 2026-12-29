@@ -106,11 +106,11 @@ und Detail, heller Hintergrund, kein Text, keine Logos.
   Buch: Operation Icestorm, S. 4 (PanOceania). Ergebnis lokal:
   `media-generation-...-de0e4c71-bd8b-4d64-83d5-a7bcc2a4d6df.webp`
 - **55 Vivian Cross** (Frau, 50): Person `bilder/korrektur-55-warm/vivian-cross-profil-warm.webp`;
-  Buch: HSN3 Regeln DE, S. 114 (PanO ORC). Ergebnis lokal:
+  Buch: HSN3 Regeln DE, S. 114 (PanO-Rüstung als Fraktionsvorlage). **Korrektur Rinaldo 2026-12-29: Vivian ist keine ORC, sondern Oberstin der Kestrel Colonial Force. Für ihre nächsten Bilder keine ORC-Vorlage nehmen.** Ergebnis lokal:
   `media-generation-...-b0186564-2b48-46aa-a377-c79d35228b8a.webp`
 - **8 Ithil** (erwachsen, kurze helle Haare, Kapuze): Person
   `bilder/korrektur-08-warm/ithil-08-1-referenz-warm.webp`;
   Buch: Infinity RPG Corebook, S. 316 (Shasvastii). Ergebnis lokal:
   `media-generation-...-8c104134-5bff-4521-a2a0-354ef249ef31.webp`
 
-Status: Rinaldo gezeigt, Freigabe offen.
+Status: **Alle vier Blätter freigegeben** (Rinaldo, 2026-12-29). Jetzt je Figur Stimmungs- und Freizeitbild mit dem neuen Blatt als Vorlage. Noch nichts auf `main`.
