@@ -36,8 +36,8 @@ Zuerst 223 reparieren: In vier von fünf Wegen kommt die Nachricht aus dem Nicht
 
 ## C. Anfängerlesbarkeit (ergänzen, nichts kürzen)
 
-- **Cube:** in Akt 4 ab 173 benutzt, erklärt erst in 219. Beim ersten Auftreten im Band erklären.
-- **EI:** erklärt erst in 194.
+- **Cube:** in Akt 4 ab 173 benutzt, erklärt erst in 219. Prüfen, ob Akt 1–3 es erklären (nicht vollständig gelesen), sonst beim ersten Auftreten erklären.
+- **EI:** in Akt 4 ab 169 benutzt, erklärt erst in 194. Ebenso prüfen.
 - **O-12, Silk, Yu Jing:** in Akt 4 und 5 ohne Erklärung. Prüfen, ob Akt 1–3 sie erklären, sonst je ein Satz.
 - **Paradiso, Sepsoris, Cube** in Abschnitt 3: je ein Satz.
 - **„purgieren“** (Wahl in 243 und 247): „löschen“ oder erklären.
