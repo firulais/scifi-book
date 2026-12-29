@@ -67,6 +67,12 @@ CONFIGS = {
     },
 }
 
+# Nur gepruefte Szenenbilder einbinden (KONZEPT-BILDER-BAND45-ANALYSE.md,
+# Schritte 1-4). Ungepruefte Pool-Ausschnitte werden beim Bau weggelassen,
+# statt sie per CSS zu verstecken; neue Bilder erst nach Sichtpruefung und
+# Kontaktbogen hier eintragen.
+GEPRUEFTE_BILDER = {(4, "pano"): {1, 25, 40, 93, 137, 182, 231, 249}}
+
 ENTSCHEIDUNG = re.compile(
     r"^\*\*(?:\[(\d+)\]|\[Weiter → (\d+)\])\*\*\s*(.*?)(?:\s*→\s*(\d+))?$")
 
@@ -170,10 +176,13 @@ def roman_html(band, track, cfg, bilder):
                     "<p>Was deine Entscheidung hier für die Mission des Akts verändert. "
                     "Würfel verändern nur die Missionslage, nie direkt den Textweg.</p><ul>"
                     + zeilen + "</ul>")
-            web, caption, _ = abschnitt_bild(band, track, n)
+            bild = ""
+            if n in GEPRUEFTE_BILDER.get((band, track), set()):
+                web, caption, _ = abschnitt_bild(band, track, n)
+                bild = H.figure(web, caption)
             abschnitte.append(H.details(
                 H.abschnitt_titel(n, haupt),
-                H.figure(web, caption) + H.md_html("\n".join(rest)) + wahl + wirkung,
+                bild + H.md_html("\n".join(rest)) + wahl + wirkung,
                 id_=f"abschnitt-{n}"))
         akt_bild = ""
         key = cfg["akt_bilder"].get(track, {}).get(nr)
@@ -324,7 +333,7 @@ def roman_pdf(band, track, cfg, bilder):
           Paragraph(B.inline(f"Band {band} der Infinity-Fan-Reihe · {track_name}-Track · "
                              "Autor: unclesrouge · Gratis, inoffizieller Fan-Artikel. "
                              "280 Abschnitte in fünf Akten, Haupttrack 100 Abschnitte. "
-                             "Zu jedem Abschnitt gehört ein Stimmungsbild."), B.body)]
+                             "Geprüfte Stimmungsbilder stehen bei ausgewählten Abschnitten."), B.body)]
     zeiten = lesezeiten(ROOT / f"band{band}/manuskript-{track}")
     for akt in range(1, 6):
         text = (ROOT / f"band{band}/manuskript-{track}/akt{akt}.md").read_text(encoding="utf-8")
@@ -338,8 +347,9 @@ def roman_pdf(band, track, cfg, bilder):
             fl.append(B.img_flow(src2, 82, cap2, max_h_mm=105))
         for i in range(0, len(teile), 2):
             fl += B.md_flow(f"## {teile[i]}\n{teile[i+1]}", farbe)
-            _, caption, src = abschnitt_bild(band, track, int(teile[i]))
-            fl.append(B.img_flow(src, B.COL_W / B.mm, caption, max_h_mm=62))
+            if int(teile[i]) in GEPRUEFTE_BILDER.get((band, track), set()):
+                _, caption, src = abschnitt_bild(band, track, int(teile[i]))
+                fl.append(B.img_flow(src, B.COL_W / B.mm, caption, max_h_mm=62))
     doc.build(fl)
     shutil.copy(out, ROOT / f"band{band}" / out.name)
     return out
