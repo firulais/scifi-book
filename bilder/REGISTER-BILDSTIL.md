@@ -168,3 +168,13 @@ großer Waffe, §56 Rüstung geschlossen stehend, Marke kaum sichtbar.
   Icestorm S.3). Lokal `bilder/knoten-band4-pano/abschnitt-NNN.webp`,
   Kontaktbogen `bilder/knoten-band4-pano/KONTAKTBOGEN-AKT1.webp`.
   Nichts auf main, Freigabe des Bogens offen.
+- Band 4 PanO Akt 2 Knoten §57,63,69,75,81,87,93,99,105,112 erzeugt
+  (1600×760, Figurenblätter figur-NN-1, Buch-Ort Operation Icestorm
+  S.3, Mara-ORC blau-weiß nach §37). Lokal
+  `bilder/knoten-band4-pano/abschnitt-NNN.webp`, Kontaktbogen
+  `KONTAKTBOGEN-AKT2.webp`. Anmerkungen: Marta-Kind §57/69/75 ohne
+  Blatt (nicht Marta Ilves Nr.21), Paulo 80 §99 ohne Blatt, §57 Mara
+  Helm offen, §75 Mara ohne Rüstung interpretiert, §87 Konvoi-Lkw
+  früh im Hintergrund, §99 Sela weiß-türkise Rüstung statt Mantel,
+  §112 neu ohne Namensschilder, Lina wirkt sehr jung/klein.
+  Nichts auf main, Freigabe offen.
