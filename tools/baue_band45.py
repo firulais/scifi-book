@@ -1,0 +1,474 @@
+#!/usr/bin/env python3
+"""Band 4/5 bauen wie Band 1-3: Web (roman/roman-aleph/missionen/charaktere,
+Gelesen-Marker, Zustandsblatt, abhakbare Missionsziele ueber assets/app.js)
++ PDFs (Roman PanO/ALEPH, Missionsbuch) + Index-Navigation.
+
+Aufruf ueber band4/baue_band4.py bzw. band5/baue_band5.py mit
+band1/tools/.venv/bin/python. Manuskripte: band<N>/manuskript-pano|aleph/
+akt1-5.md, je Track 280 Abschnitte (Haupttrack 100). Vorhandene Bilder aus
+band<N>/bilder/ (nur benannte, keine media-generation-Rohdateien) und
+Karten missionsbuch-band<N>/svg/mission1-5.svg werden eingebunden.
+Keine Uploads: Ausgabe nach pages-upload/docs/ (+ PDF-Kopien in den
+Band-Ordnern wie Band 2/3).
+"""
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT / "tools/army"))
+from listen_design import listen_html, listen_pdf_flow
+import baue_html as H
+import baue_drei_buecher as B
+from lesezeit import lesezeiten, lesezeit_text
+from PIL import Image
+from reportlab.platypus import Frame, NextPageTemplate, PageBreak, PageTemplate, Paragraph
+
+DOCS = ROOT / "pages-upload/docs"
+PDFDIR = DOCS / "pdf"
+
+CONFIGS = {
+    4: {
+        "titel": "No Orders",
+        "farbe": "#1B4F9C", "farbe_aleph": "#2F6F8F",
+        "bilder": {
+            "titel": ("titel-mara-orc.webp", "Titelbild No Orders · Mara Voss in ORC-Rüstung in Porto Azul."),
+            "aleph": ("sela-aleph.webp", "Sela Armitage, ALEPH Special Situations Section (SSS)."),
+            "team": ("pano-team.webp", "Das PanO-Team in Porto Azul."),
+            "cube": ("mara-zivilistin-june-cube.webp", "Mara als Zivilistin, June und Linas Cube."),
+        },
+        "akt_bilder": {"pano": {3: "cube", 5: "team"}, "aleph": {5: "cube"}},
+        "pdf": {"pano": "No-Orders-Band4-PanO.pdf", "aleph": "No-Orders-Band4-ALEPH.pdf",
+                "missionen": "No-Orders-Missionsbuch-Band4.pdf"},
+        "untertitel_pano": "280 Abschnitte in fünf Akten. Mara Voss wird ORC, erlebt den härtesten Befehl und kündigt — letzter Akt nur noch Zivilistin. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
+        "untertitel_aleph": "280 Abschnitte in fünf Akten. Sela Armitage, ALEPH Special Situations Section: verbündeter Gegner, politische Folgen. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
+        "untertitel_missionen": "Fünf spielbare Missionen, PanO gegen ALEPH SSS — Verbündete, die gegeneinander spielen. Briefings getrennt je Seite, Ziele abhakbar, Classified verdeckt.",
+        "index_text": "Mara Voss wird ORC, erlebt den härtesten Befehl und kündigt. Letzter Akt nur noch Zivilistin. Gegenüber: Sela Armitage, ALEPH Special Situations Section. Zwei Tracks, fünf Missionen, 18+.",
+    },
+    5: {
+        "titel": "The Licence",
+        "farbe": "#6B4A1B", "farbe_aleph": "#2F6F8F",
+        "bilder": {
+            "titel": ("titel-mara-swiss-guard.webp", "Titelbild The Licence · Mara Voss als Swiss Guard."),
+            "aleph": ("sela-aleph.webp", "Sela Armitage, ALEPH Special Situations Section (SSS)."),
+            "team": ("pano-team.webp", "Das PanO-/Swiss-Guard-Team."),
+            "cube": ("june-lina-cube.webp", "June und Linas Cube — die Lizenz entscheidet über die Rückkehr."),
+        },
+        "akt_bilder": {"pano": {3: "cube", 5: "team"}, "aleph": {5: "cube"}},
+        "pdf": {"pano": "The-Licence-Band5-PanO.pdf", "aleph": "The-Licence-Band5-ALEPH.pdf",
+                "missionen": "The-Licence-Missionsbuch-Band5.pdf"},
+        "untertitel_pano": "280 Abschnitte in fünf Akten. Mara Voss kehrt als Swiss Guard zurück: eine Wiederbelebungslizenz für Linas Cube gegen Dienst. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
+        "untertitel_aleph": "280 Abschnitte in fünf Akten. Sela Armitage, ALEPH Special Situations Section, und der Handel um Linas Lizenz. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
+        "untertitel_missionen": "Fünf spielbare Missionen, PanO Swiss Guard gegen ALEPH SSS — Verbündete, die gegeneinander spielen. Briefings getrennt je Seite, Ziele abhakbar, Classified verdeckt.",
+        "index_text": "Mara Voss kehrt als Swiss Guard zurück: eine Wiederbelebungslizenz für Linas Cube gegen Dienst für den Heiligen Stuhl. Gegenüber: Sela Armitage, ALEPH Special Situations Section. Zwei Tracks, fünf Missionen.",
+    },
+}
+
+ENTSCHEIDUNG = re.compile(
+    r"^\*\*(?:\[(\d+)\]|\[Weiter → (\d+)\])\*\*\s*(.*?)(?:\s*→\s*(\d+))?$")
+
+
+def slug(name):
+    name = name.strip()
+    if name.startswith("DAK-7"):
+        return "dak-7"
+    if name == "June":
+        return "june-park"
+    name = re.sub(r"^(Pater|Hauptmannin|Hauptmann|Oberstin|Oberst)\s+", "", name)
+    s = name.lower()
+    for a, b in [("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")]:
+        s = s.replace(a, b)
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def pruefe_track(band, track):
+    """280 Abschnitte 1-280, alle Entscheidungsziele gueltig, Haupttrack 100."""
+    nummern, ziele = [], {}
+    for akt in range(1, 6):
+        text = (ROOT / f"band{band}/manuskript-{track}/akt{akt}.md").read_text(encoding="utf-8")
+        teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
+        for i in range(1, len(teile), 2):
+            n = int(teile[i])
+            nummern.append(n)
+            ziele[n] = [int(m.group(4) or m.group(2))
+                        for zeile in teile[i + 1].splitlines()
+                        if (m := ENTSCHEIDUNG.match(zeile.strip()))]
+    assert nummern == list(range(1, 281)), (band, track, len(nummern))
+    assert all(z in ziele for v in ziele.values() for z in v), (band, track, "totes Ziel")
+    haupt = H.haupttrack(band, track)
+    assert len(haupt) == 100, (band, track, len(haupt))
+    return haupt
+
+
+def bilder_web(band, cfg):
+    """Benannte Bilder verkleinert nach docs/assets/img/band<N>/ kopieren."""
+    ziel = DOCS / f"assets/img/band{band}"
+    ziel.mkdir(parents=True, exist_ok=True)
+    pfade = {}
+    for key, (datei, caption) in cfg["bilder"].items():
+        src = ROOT / f"band{band}/bilder/{datei}"
+        assert src.exists(), src
+        dst = ziel / datei
+        with Image.open(src) as im:
+            im = im.convert("RGB")
+            if im.width > 900:
+                im = im.resize((900, round(im.height * 900 / im.width)), Image.LANCZOS)
+            im.save(dst, "WEBP", quality=80)
+        pfade[key] = (f"assets/img/band{band}/{datei}", caption, src)
+    return pfade
+
+
+_UNTERSCHRIFTEN = None
+
+
+def abschnitt_bild(band, track, n):
+    """Stimmungsbild je Abschnitt wie Band 1-3 (tools/stimmungsbilder_band45.py)."""
+    global _UNTERSCHRIFTEN
+    if _UNTERSCHRIFTEN is None:
+        _UNTERSCHRIFTEN = json.loads(
+            (ROOT / "tools/bildunterschriften-band45.json").read_text(encoding="utf-8"))
+    caption = _UNTERSCHRIFTEN[f"band{band}-{track}"][str(n)]
+    src = ROOT / f"bilder/abschnitte-band{band}-{track}/abschnitt-{n:03d}.webp"
+    assert src.exists(), src
+    web = f"assets/img/band{band}-{track}-abschnitt-{n:03d}.webp"
+    assert (DOCS / web).exists(), web
+    return web, caption, src
+
+
+def roman_html(band, track, cfg, bilder):
+    haupt = pruefe_track(band, track)
+    akte = []
+    for nr in range(1, 6):
+        text = (ROOT / f"band{band}/manuskript-{track}/akt{nr}.md").read_text(encoding="utf-8")
+        titel = H.akt_titel(nr, text.splitlines()[0])
+        teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
+        kopf = "\n".join(teile[0].splitlines()[1:]).strip()
+        abschnitte = []
+        for i in range(1, len(teile), 2):
+            n, body = int(teile[i]), teile[i + 1]
+            entscheidungen, rest = [], []
+            for zeile in body.splitlines():
+                m = ENTSCHEIDUNG.match(zeile.strip())
+                if m:
+                    entscheidungen.append((int(m.group(4) or m.group(2)), m.group(3) or "Weiter"))
+                else:
+                    rest.append(zeile)
+            wahl = wirkung = ""
+            if entscheidungen:
+                wahl = '<ul class="entscheidungen">' + "".join(
+                    f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">'
+                    f"{H.inline(l)} → Abschnitt {z}</a></li>" for z, l in entscheidungen) + "</ul>"
+                zeilen = "".join(
+                    f"<li>{H.inline(l)}"
+                    + (" <strong>Default · Auto weiter</strong>" if j == 0 else "")
+                    + f" → Abschnitt {z}</li>" for j, (z, l) in enumerate(entscheidungen))
+                wirkung = H.details(
+                    "Auswirkungen für die Mission",
+                    "<p>Was deine Entscheidung hier für die Mission des Akts verändert. "
+                    "Würfel verändern nur die Missionslage, nie direkt den Textweg.</p><ul>"
+                    + zeilen + "</ul>")
+            web, caption, _ = abschnitt_bild(band, track, n)
+            abschnitte.append(H.details(
+                H.abschnitt_titel(n, haupt),
+                H.figure(web, caption) + H.md_html("\n".join(rest)) + wahl + wirkung,
+                id_=f"abschnitt-{n}"))
+        akt_bild = ""
+        key = cfg["akt_bilder"].get(track, {}).get(nr)
+        if key:
+            pfad, caption, _ = bilder[key]
+            akt_bild = H.figure(pfad, caption)
+        akte.append(H.details(
+            H.esc(titel) + H.lesezeit_span(f"band{band}/manuskript-{track}", nr),
+            H.md_html(kopf) + akt_bild + "".join(abschnitte) + H.pseudo_mission(band, nr),
+            offen=(nr == 1)))
+    titel_key = "titel" if track == "pano" else "aleph"
+    pfad, caption, _ = bilder[titel_key]
+    inhalt = (H.figure(pfad, caption)
+              + '<p><button id="weiterlesen" type="button" hidden>Weiterlesen, wo du warst</button></p>'
+              + '<div class="lesespalte">' + "".join(akte)
+              + H.details("Zustandsblatt", H.ZUSTAND_PLATZHALTER, id_="zustandsblatt")
+              + "</div>")
+    seite_name = f"roman{band}.html" if track == "pano" else f"roman{band}-aleph.html"
+    track_name = "PanO" if track == "pano" else "ALEPH"
+    html = H.seite(f"{cfg['titel']} — Roman Band {band} ({track_name})",
+                   cfg[f"untertitel_{track}"], inhalt, seite_name,
+                   reihe=f"Band {band} · {track_name}-Track")
+    (DOCS / seite_name).write_text(html, encoding="utf-8")
+    return seite_name
+
+
+def ziele_strukturiert(part):
+    """Missions-Ziele (Band 4/5-Format) in die strukturierte Liste bringen,
+    die H.ziele_html (abhakbar, Classified verdeckt) und das PDF ([ ])
+    erwarten. Quelle bleibt unveraendert; nur der Bau normalisiert."""
+    m = re.search(r"^## Ziele und Zielpunkte\n(.*?)(?=^## |\Z)", part, re.M | re.S)
+    assert m, "Ziele-Abschnitt fehlt"
+    roh = " ".join(m.group(1).split())
+    primaer, sekundaer = [], []
+    # Band 4: "- ☐ PanO / ☐ ALEPH — **P1 Name** Text. — **3 Punkte**"
+    treffer = re.findall(
+        r"\*\*([PS][12])\s+([^*]+)\*\*\s*(.*?)\s*—\s*\*\*(\d+) Punkte\*\*", roh)
+    if not treffer:
+        # Band 5: "- P1 Name: 3 Punkte. P2 Name: 3 Punkte. ..."
+        treffer = [(c, t.strip(), "", p) for c, t, p in
+                   re.findall(r"\b([PS][12])\s+([^:.]+):\s*(\d+) Punkte", roh)]
+    assert len(treffer) == 4, treffer
+    for code, name, rest, punkte in treffer:
+        eintrag = f"- ☐ {code} {name.strip()}" + (f" {rest.strip()}" if rest.strip() else "") \
+                  + f" — {punkte} Punkte"
+        (primaer if code.startswith("P") else sekundaer).append(eintrag)
+    classified = []
+    for seite in ("PanO", "ALEPH"):
+        # Band 4: "| Classified PanO: Name | Figur | Aktion | ... |"
+        cm = re.search(rf"\|\s*Classified {seite}:\s*([^|]+)\|\s*([^|]+)\|\s*([^|]+)\|", part)
+        if cm:
+            txt = f"{cm.group(1).strip()} ({cm.group(2).strip()}): {cm.group(3).strip()}"
+        else:
+            # Band 5: "| Classified PanO | Figur | Aktion | ... |"
+            cm = re.search(rf"\|\s*Classified {seite}\s*\|\s*([^|]+)\|\s*([^|]+)\|", part)
+            assert cm, (seite, "Classified fehlt")
+            txt = f"{cm.group(1).strip()}: {cm.group(2).strip()}"
+        classified.append(f"- ☐ {seite}: {txt} — 1 Punkt")
+    neu = ("## Ziele und Zielpunkte\n\n**Primärziele:**\n" + "\n".join(primaer)
+           + "\n\n**Sekundärziele:**\n" + "\n".join(sekundaer)
+           + "\n\n**Classified Objectives:**\n" + "\n".join(classified)
+           + "\n\n**Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1), "
+             "Kampagne maximal 55 je Seite.\n")
+    return part[:m.start()] + neu + "\n" + part[m.end():]
+
+
+def missionen_teile(band):
+    text = (ROOT / f"missionsbuch-band{band}/MISSIONSBUCH-BAND{band}.md").read_text(encoding="utf-8")
+    parts = re.split(r"\n(?=# Mission \d|# Anhang)", text)
+    missionen = [p for p in parts[1:] if re.match(r"# Mission \d", p)]
+    assert len(missionen) == 5, len(missionen)
+    return parts[0], [ziele_strukturiert(p) for p in missionen], \
+        [p for p in parts[1:] if p.startswith("# Anhang")]
+
+
+def missionen_html(band, cfg, bilder):
+    kopf, missionen, anhang = missionen_teile(band)
+    pfad, caption, _ = bilder["team"]
+    inhalt = H.figure(pfad, caption)
+    inhalt += H.details("Einführung", H.md_html(kopf), offen=True)
+    for part in missionen:
+        nr = int(re.match(r"# Mission (\d)", part).group(1))
+        titel = re.match(r"# (Mission \d[^\n]*)", part).group(1)
+        svg_src = ROOT / f"missionsbuch-band{band}/svg/mission{nr}.svg"
+        assert svg_src.exists(), svg_src
+        svg_dst = DOCS / f"assets/band{band}-mission{nr}.svg"
+        shutil.copy(svg_src, svg_dst)
+        body = H.mission_html(band, nr, part)
+        body += H.details("Listen (Infinity Army)", listen_html(band, nr))
+        body += H.figure(f"assets/band{band}-mission{nr}.svg",
+                         f"Karte Mission {nr} · {H.MISSIONEN_ROMAN[band][nr-1][0]}: "
+                         "Aufstellungszonen, Ziele auf der Mittellinie.")
+        inhalt += H.details(H.esc(titel), body, id_=f"mission-{nr}")
+    for part in anhang:
+        titel = re.match(r"# ([^\n]*)", part).group(1)
+        inhalt += H.details(H.esc(titel), H.md_html(part))
+    html = H.seite(f"{cfg['titel']} — Missionsbuch Band {band}",
+                   cfg["untertitel_missionen"], inhalt, f"missionen{band}.html",
+                   reihe=f"Band {band} · Missionsbuch")
+    (DOCS / f"missionen{band}.html").write_text(html, encoding="utf-8")
+    return f"missionen{band}.html"
+
+
+def charaktere_html(band, cfg, bilder):
+    text = (ROOT / f"band{band}/FIGUREN.md").read_text(encoding="utf-8")
+    galerie = "".join(H.figure(p, c) for p, c, _ in bilder.values())
+    if "\n### " in text:
+        # Band 4: ### Name je Figur, ## Gruppen
+        teile = re.split(r"\n(?=##+ )", text)
+        inhalt = galerie + H.md_html(teile[0])
+        for teil in teile[1:]:
+            m = re.match(r"(#{2,3}) ([^\n]+)", teil)
+            lvl, name = m.group(1), m.group(2).strip()
+            body = teil[m.end():].strip()
+            if lvl == "##":
+                inhalt += f"<h2>{H.esc(name)}</h2>" + H.md_html(body)
+            else:
+                inhalt += H.details(H.esc(name), H.md_html(body), id_=f"figur-{slug(name)}")
+    else:
+        # Band 5: - **Name** — Text je Figur unter ## Gruppen
+        inhalt = galerie
+        for teil in re.split(r"\n(?=## )", text):
+            m = re.match(r"(?:#|##) ([^\n]+)", teil)
+            if m:
+                inhalt += f"<h2>{H.esc(m.group(1).strip())}</h2>"
+            for name, body in re.findall(r"^- \*\*([^*]+)\*\*\s*[—-]\s*(.+)$", teil, re.M):
+                inhalt += H.details(H.esc(name.strip()), H.md_html(body.strip()),
+                                    id_=f"figur-{slug(name)}")
+            rest = [z for z in teil.splitlines()
+                    if z.strip() and not z.startswith(("#", "- **"))]
+            if rest:
+                inhalt += H.md_html("\n".join(rest))
+    html = H.seite(f"{cfg['titel']} — Charaktere Band {band}",
+                   "Alle Figuren des Bandes mit Sheet. Zivilisten sind nie Ziel, nie Schild.",
+                   inhalt, f"charaktere{band}.html", reihe=f"Band {band} · Charaktere")
+    (DOCS / f"charaktere{band}.html").write_text(html, encoding="utf-8")
+    return f"charaktere{band}.html"
+
+
+def roman_pdf(band, track, cfg, bilder):
+    farbe = cfg["farbe"] if track == "pano" else cfg["farbe_aleph"]
+    track_name = "PanO" if track == "pano" else "ALEPH"
+    out = PDFDIR / cfg["pdf"][track]
+    doc = B.make_doc(out, cfg["titel"], f"Band {band} · {track_name}", farbe)
+    _, caption, src = bilder["titel" if track == "pano" else "aleph"]
+    fl = [B.img_flow(src, 82, caption, max_h_mm=105),
+          B.heading(cfg["titel"].upper(), farbe, 26, before=6),
+          Paragraph(B.inline(f"Band {band} der Infinity-Fan-Reihe · {track_name}-Track · "
+                             "Autor: unclesrouge · Gratis, inoffizieller Fan-Artikel. "
+                             "280 Abschnitte in fünf Akten, Haupttrack 100 Abschnitte. "
+                             "Zu jedem Abschnitt gehört ein Stimmungsbild."), B.body)]
+    zeiten = lesezeiten(ROOT / f"band{band}/manuskript-{track}")
+    for akt in range(1, 6):
+        text = (ROOT / f"band{band}/manuskript-{track}/akt{akt}.md").read_text(encoding="utf-8")
+        fl.append(PageBreak())
+        kopf, *teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
+        fl += B.md_flow(kopf, farbe)
+        fl.append(Paragraph(lesezeit_text(zeiten[akt]) + ".", B.body))
+        key = cfg["akt_bilder"].get(track, {}).get(akt)
+        if key:
+            _, cap2, src2 = bilder[key]
+            fl.append(B.img_flow(src2, 82, cap2, max_h_mm=105))
+        for i in range(0, len(teile), 2):
+            fl += B.md_flow(f"## {teile[i]}\n{teile[i+1]}", farbe)
+            _, caption, src = abschnitt_bild(band, track, int(teile[i]))
+            fl.append(B.img_flow(src, B.COL_W / B.mm, caption, max_h_mm=62))
+    doc.build(fl)
+    shutil.copy(out, ROOT / f"band{band}" / out.name)
+    return out
+
+
+def missionen_pdf(band, cfg, bilder):
+    farbe = cfg["farbe"]
+    out = PDFDIR / cfg["pdf"]["missionen"]
+    def extra(deco):
+        return [PageTemplate(id="full", frames=[Frame(B.MARGIN, B.BOTTOM, B.CONTENT_W,
+                                                       B.FRAME_H, id="full")], onPage=deco)]
+    doc = B.make_doc(out, "Missionsbuch", f"{cfg['titel']} · Band {band}", farbe, extra)
+    kopf, missionen, anhang = missionen_teile(band)
+    _, caption, src = bilder["team"]
+    fl = [B.img_flow(src, 82, caption, max_h_mm=105)]
+    fl += B.md_flow(kopf, farbe)
+    for part in missionen:
+        nr = int(re.match(r"# Mission (\d)", part).group(1))
+        fl.append(NextPageTemplate("two")); fl.append(PageBreak())
+        fl += B.md_flow(part, farbe)
+        fl += listen_pdf_flow(band, nr, B, farbe)
+        fl.append(NextPageTemplate("full")); fl.append(PageBreak())
+        fl.append(B.heading(f"KARTE — MISSION {nr}: "
+                            f"{H.MISSIONEN_ROMAN[band][nr-1][0].upper()}", farbe, 16, before=0))
+        fl.append(B.svg_drawing(ROOT / f"missionsbuch-band{band}/svg/mission{nr}.svg",
+                                B.CONTENT_W))
+        fl.append(Paragraph(B.inline(f"Karte zu Mission {nr}: Aufstellungszonen beider "
+                                     "Seiten, alle Ziele auf der Mittellinie."), B.cap))
+        fl.append(NextPageTemplate("two"))
+    for part in anhang:
+        fl.append(PageBreak())
+        fl += B.md_flow(part, farbe)
+    for svg, titel in [("marker.svg", "MARKER"), ("zustandsblatt.svg", "ZUSTANDSBLATT")]:
+        p = DOCS / "assets" / svg
+        if p.exists():
+            fl.append(NextPageTemplate("full")); fl.append(PageBreak())
+            fl.append(B.heading(titel, farbe, 16, before=0))
+            fl.append(B.svg_drawing(p, B.CONTENT_W))
+            fl.append(NextPageTemplate("two"))
+    doc.build(fl)
+    shutil.copy(out, ROOT / f"missionsbuch-band{band}" / out.name)
+    return out
+
+
+def pdf_info(pfad):
+    from pypdf import PdfReader
+    seiten = len(PdfReader(str(pfad)).pages)
+    mb = pfad.stat().st_size / 1e6
+    return seiten, f"{mb:.1f}".replace(".", ",") + " MB"
+
+
+NAV = [("index.html", "Start"), ("roman.html", "1 Roman"), ("missionen.html", "1 Missionen"),
+       ("roman2.html", "2 Roman"), ("missionen2.html", "2 Missionen"),
+       ("roman3.html", "3 Roman"), ("missionen3.html", "3 Missionen"),
+       ("roman4.html", "4 PanO"), ("roman4-aleph.html", "4 ALEPH"),
+       ("missionen4.html", "4 Missionen"), ("roman5.html", "5 PanO"),
+       ("roman5-aleph.html", "5 ALEPH"), ("missionen5.html", "5 Missionen"),
+       ("charaktere.html", "Charaktere"), ("charaktere4.html", "4 Charaktere"),
+       ("charaktere5.html", "5 Charaktere"), ("zeitlinie.html", "Zeitlinie"),
+       ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"),
+       ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch")]
+
+
+def index_aktualisieren():
+    """Band-4/5-Bloecke + Navigation in docs/index.html (idempotent, Marker)."""
+    p = DOCS / "index.html"
+    s = p.read_text(encoding="utf-8")
+    nav = "".join(f'<a href="{d}"{" class=aktiv" if d == "index.html" else ""}>{n}</a>'
+                  for d, n in NAV)
+    s = re.sub(r"<nav>.*?</nav>", f"<nav>{nav}</nav>", s, count=1, flags=re.S)
+    # alte, markerlose Band-4/5-Bloecke hinter dem Footer entfernen
+    s = re.sub(r"<section><h2>Band [45] ·.*?</section>", "", s, flags=re.S)
+    bloecke = ""
+    for band, cfg in CONFIGS.items():
+        karten = ""
+        for label, seite, pdfkey in [
+                ("Roman: PanO-Track", f"roman{band}.html", "pano"),
+                ("Roman: ALEPH-Track", f"roman{band}-aleph.html", "aleph"),
+                ("Missionsbuch", f"missionen{band}.html", "missionen")]:
+            pdf = PDFDIR / cfg["pdf"][pdfkey]
+            info = ""
+            if pdf.exists():
+                seiten, groesse = pdf_info(pdf)
+                info = f" · {seiten} Seiten · {groesse}"
+            karten += (f'<div class="karte"><h2>{label}</h2>'
+                       f'<a class="pdf" href="{seite}">Online {"lesen" if "Roman" in label else "spielen"}</a> '
+                       f'<a class="pdf" href="pdf/{cfg["pdf"][pdfkey]}" download>'
+                       f'PDF herunterladen{info}</a></div>')
+        karten += (f'<div class="karte"><h2>Charaktere Band {band}</h2>'
+                   f'<a class="pdf" href="charaktere{band}.html">Online ansehen</a></div>')
+        bild = cfg["bilder"]["titel"]
+        bloecke += (f'\n<section class="band">\n<p class="reihe">Band {band}</p>\n'
+                    f'<h2>{cfg["titel"]}</h2>\n<p>{cfg["index_text"]}</p>\n'
+                    f'<figure><img loading="lazy" src="assets/img/band{band}/{bild[0]}" '
+                    f'alt="{H.esc(bild[1])}"><figcaption>{H.esc(bild[1])}</figcaption></figure>\n'
+                    f'<div class="karten">{karten}</div>\n</section>\n')
+    block = f"<!-- BAND45-START -->{bloecke}<!-- BAND45-ENDE -->"
+    if "<!-- BAND45-START -->" in s:
+        s = re.sub(r"<!-- BAND45-START -->.*?<!-- BAND45-ENDE -->", block, s, flags=re.S)
+    else:
+        s = s.replace("</main>", block + "\n</main>", 1)
+    p.write_text(s, encoding="utf-8")
+    return p
+
+
+def baue(band):
+    cfg = CONFIGS[band]
+    PDFDIR.mkdir(parents=True, exist_ok=True)
+    (DOCS / "assets").mkdir(parents=True, exist_ok=True)
+    # app.js/style.css aus der Quelle tools/baue_html.py (Gelesen/Zustand/Ziele)
+    (DOCS / "assets/app.js").write_text(H.JS, encoding="utf-8")
+    (DOCS / "assets/style.css").write_text(H.CSS, encoding="utf-8")
+    bilder = bilder_web(band, cfg)
+    ergebnis = {}
+    for track in ("pano", "aleph"):
+        ergebnis[f"roman{band}" + ("-aleph" if track == "aleph" else "")] = \
+            roman_html(band, track, cfg, bilder)
+    ergebnis[f"missionen{band}"] = missionen_html(band, cfg, bilder)
+    ergebnis[f"charaktere{band}"] = charaktere_html(band, cfg, bilder)
+    pdfs = [roman_pdf(band, "pano", cfg, bilder),
+            roman_pdf(band, "aleph", cfg, bilder),
+            missionen_pdf(band, cfg, bilder)]
+    index_aktualisieren()
+    print(f"Band {band} {cfg['titel']} gebaut:")
+    for name in ergebnis.values():
+        p = DOCS / name
+        print(f"  docs/{name}  {p.stat().st_size} Bytes")
+    for p in pdfs:
+        seiten, groesse = pdf_info(p)
+        print(f"  docs/pdf/{p.name}  {seiten} Seiten  {groesse}")
+    print("  docs/index.html Navigation + Band-4/5-Bloecke aktualisiert")
+    return ergebnis, pdfs
