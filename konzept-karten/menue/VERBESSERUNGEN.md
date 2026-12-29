@@ -75,6 +75,17 @@ Das Sechseck sieht aus wie auf Profikarte 1 (Werte in Inch).
 
 Offen: Springen und Klettern haben keinen Profilwert. Vorschlag: Sechseck mit 6″.
 
+### R5. Eine Schieß-Karte pro Schusswaffe, mit Waffenbild
+Jede Waffe, mit der geschossen werden kann, bekommt eine eigene Karte mit ihrer Grafik.
+Nahkampfwaffen zählen nicht dazu. Kopfblock wie in R4 (Symbol, Sechseck BS 12).
+
+| Karte | Bild (`bilder/spielkarten/`) | Würfel | PS | offen / in Deckung |
+|---|---|---|---|---|
+| Schießen: Combi Rifle · BS Attack | `waffe-combi-rifle.webp` | 3 | 7 | 0–16″: 15/12 · 16–32″: 9/6 · 32–48″: 6/3 |
+| Schießen: Pistole · BS Attack | `waffe-pistole.webp` | 2 | 9 | 0–8″: 15/12 · 8–16″: 12/9 · 16–24″: 6/3 |
+
+Auf jeder Karte stehen nur die Werte dieser Waffe. Im Menü gibt es je Waffe einen Eintrag.
+
 ## Vorschläge von Claude (noch nicht bestätigt)
 
 ### C1. Zwei Sorten „kurz“ unterscheiden
