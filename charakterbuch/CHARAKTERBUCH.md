@@ -255,7 +255,7 @@ Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhäng
 - Zielzahlen: Combi Rifle bis 40 cm (16″) offen ≤15 / in Deckung ≤12; bis 80 cm (32″) ≤9/≤6; bis 120 cm (48″) ≤6/≤3 · Pistole bis 20 cm (8″) ≤15/≤12; bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤6/≤3 · Unterdrückungsfeuer bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤9/≤6 · Entdecken bis 20 cm (8″) ≤15/≤12; bis 80 cm (32″) ≤12/≤9; bis 120 cm (48″) ≤9/≤6; bis 240 cm (96″) ≤6/≤3 (ohne weitere Modifikatoren, Ziel in Deckung = an Cover-Gelände)
 - Marker: Befehl-Marker auf die Karte legen statt ankreuzen; Zustands-Marker: verletzt / bewusstlos / Prone / Unterdrückungsfeuer / Lieutenant verraten. Karte bleibt wiederverwendbar.
 - Spielbeispiel: Ein Befehl mit Mara: 1. Aktion Bewegen 10 cm (4″) an eine Mauer (Cover). Feind reagiert (ARO Schießen ≤9) und würfelt 14 — daneben. 2. Aktion Schießen Combi Rifle auf 30 cm (12″), Ziel offen: Zielzahl ≤15, Mara würfelt 4, 11, 17 — zwei Treffer. Ziel rettet gegen PS 7 + ARM 1: ≤8, würfelt 9 und 3 — eine Wunde kommt durch. (Vergleichswurf: Erfolge vergleichen, Kritisch = genau Zielzahl.)
-- Karten: Karte 1/3 Identität, Werte groß/klein, Waffen-Zielzahlen; Karte 2/3 'Ich bin dran'; Karte 3/3 'Ich reagiere' (ARO), Marker, Spielbeispiel, Stärke/Schwäche/Preis/Merksatz unten. Download spielkarte-mara-voss.html und pdf/Mara-Voss-Spielkarten-A5.pdf
+- Karten: Schema wie Osshae-Karten: Übersicht, Dein Zug, Reaktion (ARO), Was will ich tun? mit nummerierten Detailkarten. Download spielkarte-mara-voss.html und pdf/Mara-Voss-Spielkarten-A5.pdf
 - Werte-Stand: Army-Daten, Fusilier Lieutenant 10 Punkte / 0 SWC, Stand 2026-12-29.
 
 ## 2. Denis Adeyemi
@@ -305,6 +305,42 @@ Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz, sonst 
 
 *Freizeit-Stimmungsbild: Denis Adeyemi*
 
+### Spielkarte (A5)
+
+- Ausweisbild: ../bilder/spielkarten/denis-adeyemi-ausweis.webp
+- Spielsatz: Bleib an Cover-Gelände, hacke Ziele und feindliche Systeme, lass Mara und Lina dich decken — du öffnest die Türen.
+- Stärke: Öffnet Systeme und Ziele / Schwäche: Gewissen und Schulden / Preis: Gewissen oder Familie ernähren
+- Einheit: Fusilier (Hacker), Line Troops, LI
+- Kosten: 15 Punkte, 0,5 SWC
+- Profil: MOV 10-10, CC 13, BS 12, PH 10, WIP 12, ARM 1, BTS 0, VITA 1, S 2
+- Werte-Erklärung: Fast immer W20 ≤ Wert, Modifikatoren dazu (Cover durch teilweise verdeckendes Gelände: Schütze −3, Rettung +3; Reichweite z. B. +3). Prone (Liegen) ist keine eigene Aktion: nur zusammen mit einer Bewegung, Bewegungsweite halbiert. MOV Bewegung, CC Nahkampf, BS Schießen, PH Ausweichen/Klettern/Springen, WIP Entdecken und Spezialisten, ARM Rüstung, BTS Schutz gegen Spezialmunition/Hacken, VITA Wunden (1 = eine Wunde, dann bewusstlos), S Größe/Silhouette für Sicht und Deckung.
+- Spezialist: ja — Hacker. Konsolen, Tresore, Datenkerne und Missionsziele mit WIP-Wurf bedienen.
+- Fähigkeit 1: Hacker mit Hacking Device — Hacking-Angriffe als kurze Aktion oder ARO, WIP 12, 2 Würfel: Carbonite (PS 7, DA, IMM-B, gegen TAG/HI/REM/Hacker), Oblivion (PS 4, AP, ISOLATED), Spotlight (PS 5, TARGETED). Ziel rettet mit BTS. Reichweite: eigene Kontrollzone und Repeater-Netz, Sichtlinie nötig oder Ziel im Netz.
+- Fähigkeit 2: Befehl regulär — er gibt einen regulären Befehl in den gemeinsamen Pool.
+- Waffe Combi Rifle: Bild ../bilder/spielkarten/waffe-combi-rifle.webp, PS 7, B 3, Munition N, Rettung ARM, Reichweite 20/40 cm +3, 60/80 cm −3, 100/120 cm −6, darüber geht nicht; Merkmal Unterdrückungsfeuer (Suppressive Fire). Gut an Cover-Gelände auf mittlere Entfernung.
+- Waffe Pistole: Bild ../bilder/spielkarten/waffe-pistole.webp, PS 9, B 2, Munition N, Rettung ARM, Reichweite 20 cm +3, 40 cm 0, 60 cm −6, darüber geht nicht. Gut nah, wenn das Gewehr zu lang ist.
+- Waffe Nahkampfwaffe: Bild ../bilder/spielkarten/waffe-nahkampf.webp, PS 8, B 1, Munition N, Rettung ARM, nur im Kontakt. Letzte Wahl, nicht der Plan.
+- Entdecken: WIP 12, Reichweite bis 20 cm +3, über 20 bis 80 cm 0, über 80 bis 120 cm −3, über 120 bis 240 cm −6.
+- Unterdrückungsfeuer (Suppressive Fire, lange Aktion): Reichweite bis 40 cm 0, über 40 bis 60 cm −3, darüber geht nicht. In der ARO dann B 3 statt B 1, Gegner bis 60 cm haben −3.
+- Aktionen eigener Zug (kurz): Bewegen [Move] (an Cover-Gelände oder Schussposition; Prone nur mit dieser Bewegung, halbe Weite); Schießen [BS Attack] (Combi Rifle, nur einmal pro Befehl); Entdecken [Discover] (WIP 12); Nahkampf [CC Attack] (CC 13, nur Kontakt); Ausweichen [Dodge] (PH 10); Nichts tun [Idle]
+- Lange Aktion: Klettern [Climb] (ganzer Befehl, kein Wurf); Springen [Jump] (ganzer Befehl, kein Wurf); Unterdrückungsfeuer [Suppressive Fire] (ganzer Befehl, ARO B 3, Gegner bis 60 cm −3); Vorsichtig bewegen [Cautious Movement] (ganzer Befehl, keine ARO, Start und Ziel außer Sicht)
+- Reaktion (ARO): Zurückschießen [BS Attack] (an Cover-Gelände, Entfernung passt; im Unterdrückungsfeuer B 3); Nahkampf [CC Attack] (CC 13, Kontakt); Ausweichen [Dodge] (PH 10); Entdecken [Discover] (WIP 12); Reset [Reset] (WIP 12, gegen Hacking-/Comms-Angriffe); Nichts tun [Idle]
+- Würfel: Vergleichswurf [Face to Face Roll] — beide würfeln, gelungene Würfe vergleichen, höherer Erfolg gewinnt; Kritischer Treffer [Critical] — genau die Zielzahl, schlägt normale Erfolge; Guts Roll — nach überlebtem Angriff WIP-Wurf, sonst Rückzug in Cover/Prone.
+- Zielzahlen: Combi Rifle bis 40 cm (16″) offen ≤15 / in Deckung ≤12; bis 80 cm (32″) ≤9/≤6; bis 120 cm (48″) ≤6/≤3 · Pistole bis 20 cm (8″) ≤15/≤12; bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤6/≤3 · Unterdrückungsfeuer bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤9/≤6 · Entdecken bis 20 cm (8″) ≤15/≤12; bis 80 cm (32″) ≤12/≤9; bis 120 cm (48″) ≤9/≤6; bis 240 cm (96″) ≤6/≤3 (ohne weitere Modifikatoren, Ziel in Deckung = an Cover-Gelände)
+- Marker: Befehl-Marker auf die Karte legen statt ankreuzen; Zustands-Marker: verletzt / bewusstlos / Prone / Unterdrückungsfeuer. Karte bleibt wiederverwendbar.
+- Befehl: regulär
+- Empfohlen: Bewegen + Hacken/Ziel bedienen; Bewegen + Schießen; Entdecken + Hacken
+- Am Tisch: Ziele öffnen, Systeme stören, Zivilisten den Rückweg freihalten — nie allein vor.
+- Warnung: Fällt Denis, fehlt der Spezialist für Konsolen und Datenkerne. Denis schützen.
+- Merksatz: Papier lügt langsamer.
+- Knöpfe eigener Zug: Bewegen [Move] | 10 cm (4″) | Lauf bis 10 cm (4″), zweimal Bewegen 10 + 10 cm, liegend halbiert.; Hacken [Hacking] | WIP ≤12, 2 Würfel | Carbonite, Oblivion oder Spotlight gegen feindliche Systeme.; Ziel bedienen [Specialist] | WIP ≤12 | Konsole, Tresor oder Datenkern im Basenkontakt.; Schießen [BS Attack] | bis 40 cm (16″): ≤15 | 3 Würfel Combi Rifle, nur einmal pro Befehl.; Entdecken [Discover] | bis 20 cm (8″): ≤15 | Decke einen getarnten Marker auf.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff und rücke weg.; Nahkampf [CC Attack] | ≤13 | Nur wenn sich die Bases berühren.; Nichts tun [Idle] | — | Warten, Stellung halten.
+- Knöpfe lange Aktion: Vorsichtig bewegen [Cautious Movement] | 10 cm (4″) | Start und Ziel außer Sicht, keine ARO.; Springen [Jump] | 15 cm (6″) | Über Lücken und Hindernisse, ganzer Befehl, kein Wurf.; Klettern [Climb] | 15 cm (6″) | Senkrechte Flächen hinauf, ganzer Befehl, kein Wurf.; Unterdrückungsfeuer [Suppressive Fire] | bis 40 cm (16″): ≤12 | Bereich sperren, in der ARO 3 Würfel, Gegner bis 60 cm (24″) −3.
+- Knöpfe Reaktion (ARO): Zurückschießen [BS Attack] | bis 40 cm (16″): ≤15, 1 Würfel | An Cover-Gelände; im Unterdrückungsfeuer 3 Würfel.; Hacken [Hacking] | WIP ≤12, 2 Würfel | Feindliches System im Netz stören.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff.; Nahkampf [CC Attack] | ≤13 | Nur bei Basenkontakt.; Entdecken [Discover] | bis 20 cm (8″): ≤15 | Getarnten Marker aufdecken.; Reset [Reset] | ≤12 | Gegen Hacker-Angriffe.; Nichts tun [Idle] | — | Reagieren würde schlechter stellen.
+- Spielbeispiel: Ein Befehl mit Denis: 1. Aktion Bewegen 10 cm (4″) an eine Konsole (Cover). Feind reagiert (ARO Schießen ≤9) und würfelt 14 — daneben. 2. Aktion Ziel bedienen, WIP ≤12, Denis würfelt 8 — die Konsole gehört seinem Team.
+- Karten: Schema wie Osshae-Karten: Übersicht, Dein Zug, Reaktion (ARO), Was will ich tun? mit nummerierten Detailkarten. Download spielkarte-denis-adeyemi.html und pdf/Denis-Adeyemi-Spielkarten-A5.pdf
+- Werte-Stand: Army-Daten, Fusilier Hacker 15 Punkte / 0,5 SWC, Stand 2026-12-29.
+
+
 ## 3. Lina Park
 
 **PanOceania · Fusilierin**
@@ -351,6 +387,42 @@ Vorgesetzte: Denis, Mara, Ibarra. Unterstellte: keine. Einfluss/Abhängigkeiten:
 ![Freizeit-Stimmungsbild Lina Park](../bilder/freizeit/lina-park-freizeit.webp)
 
 *Freizeit-Stimmungsbild: Lina Park*
+
+### Spielkarte (A5)
+
+- Ausweisbild: ../bilder/spielkarten/lina-park-ausweis.webp
+- Spielsatz: Bleib an Cover-Gelände, schieß nur mit Vorteil, decke Mara und Denis — Warten ist auch eine Aktion.
+- Stärke: Mutig und treffsicher / Schwäche: Zu mutig, wartet schlecht / Preis: Beweis oder Leben
+- Einheit: Fusilier, Line Troops, LI
+- Kosten: 10 Punkte, 0 SWC
+- Profil: MOV 10-10, CC 13, BS 12, PH 10, WIP 12, ARM 1, BTS 0, VITA 1, S 2
+- Werte-Erklärung: Fast immer W20 ≤ Wert, Modifikatoren dazu (Cover durch teilweise verdeckendes Gelände: Schütze −3, Rettung +3; Reichweite z. B. +3). Prone (Liegen) ist keine eigene Aktion: nur zusammen mit einer Bewegung, Bewegungsweite halbiert. MOV Bewegung, CC Nahkampf, BS Schießen, PH Ausweichen/Klettern/Springen, WIP Entdecken und Spezialisten, ARM Rüstung, BTS Schutz gegen Spezialmunition/Hacken, VITA Wunden (1 = eine Wunde, dann bewusstlos), S Größe/Silhouette für Sicht und Deckung.
+- Spezialist: nein — Ziele öffnen andere (Denis hackt); Lina deckt sie dabei.
+- Fähigkeit 1: Befehl regulär — sie gibt einen regulären Befehl in den gemeinsamen Pool.
+- Fähigkeit 2: Keine Sonderfähigkeit — ihre Stärke ist Position: Cover-Gelände, gute Entfernung, Unterdrückungsfeuer.
+- Waffe Combi Rifle: Bild ../bilder/spielkarten/waffe-combi-rifle.webp, PS 7, B 3, Munition N, Rettung ARM, Reichweite 20/40 cm +3, 60/80 cm −3, 100/120 cm −6, darüber geht nicht; Merkmal Unterdrückungsfeuer (Suppressive Fire). Gut an Cover-Gelände auf mittlere Entfernung.
+- Waffe Pistole: Bild ../bilder/spielkarten/waffe-pistole.webp, PS 9, B 2, Munition N, Rettung ARM, Reichweite 20 cm +3, 40 cm 0, 60 cm −6, darüber geht nicht. Gut nah, wenn das Gewehr zu lang ist.
+- Waffe Nahkampfwaffe: Bild ../bilder/spielkarten/waffe-nahkampf.webp, PS 8, B 1, Munition N, Rettung ARM, nur im Kontakt. Letzte Wahl, nicht der Plan.
+- Entdecken: WIP 12, Reichweite bis 20 cm +3, über 20 bis 80 cm 0, über 80 bis 120 cm −3, über 120 bis 240 cm −6.
+- Unterdrückungsfeuer (Suppressive Fire, lange Aktion): Reichweite bis 40 cm 0, über 40 bis 60 cm −3, darüber geht nicht. In der ARO dann B 3 statt B 1, Gegner bis 60 cm haben −3.
+- Aktionen eigener Zug (kurz): Bewegen [Move] (an Cover-Gelände oder Schussposition; Prone nur mit dieser Bewegung, halbe Weite); Schießen [BS Attack] (Combi Rifle, nur einmal pro Befehl); Entdecken [Discover] (WIP 12); Nahkampf [CC Attack] (CC 13, nur Kontakt); Ausweichen [Dodge] (PH 10); Nichts tun [Idle]
+- Lange Aktion: Klettern [Climb] (ganzer Befehl, kein Wurf); Springen [Jump] (ganzer Befehl, kein Wurf); Unterdrückungsfeuer [Suppressive Fire] (ganzer Befehl, ARO B 3, Gegner bis 60 cm −3); Vorsichtig bewegen [Cautious Movement] (ganzer Befehl, keine ARO, Start und Ziel außer Sicht)
+- Reaktion (ARO): Zurückschießen [BS Attack] (an Cover-Gelände, Entfernung passt; im Unterdrückungsfeuer B 3); Nahkampf [CC Attack] (CC 13, Kontakt); Ausweichen [Dodge] (PH 10); Entdecken [Discover] (WIP 12); Reset [Reset] (WIP 12, gegen Hacking-/Comms-Angriffe); Nichts tun [Idle]
+- Würfel: Vergleichswurf [Face to Face Roll] — beide würfeln, gelungene Würfe vergleichen, höherer Erfolg gewinnt; Kritischer Treffer [Critical] — genau die Zielzahl, schlägt normale Erfolge; Guts Roll — nach überlebtem Angriff WIP-Wurf, sonst Rückzug in Cover/Prone.
+- Zielzahlen: Combi Rifle bis 40 cm (16″) offen ≤15 / in Deckung ≤12; bis 80 cm (32″) ≤9/≤6; bis 120 cm (48″) ≤6/≤3 · Pistole bis 20 cm (8″) ≤15/≤12; bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤6/≤3 · Unterdrückungsfeuer bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤9/≤6 · Entdecken bis 20 cm (8″) ≤15/≤12; bis 80 cm (32″) ≤12/≤9; bis 120 cm (48″) ≤9/≤6; bis 240 cm (96″) ≤6/≤3 (ohne weitere Modifikatoren, Ziel in Deckung = an Cover-Gelände)
+- Marker: Befehl-Marker auf die Karte legen statt ankreuzen; Zustands-Marker: verletzt / bewusstlos / Prone / Unterdrückungsfeuer. Karte bleibt wiederverwendbar.
+- Befehl: regulär
+- Empfohlen: Bewegen + Schießen; Bewegen + Bewegen (Position); Entdecken + Schießen
+- Am Tisch: Türen und Rückwege decken, Spezialisten beim Ziel schützen, Zivilisten führen.
+- Warnung: Allein vorlaufen kostet sie das Leben — VITA 1, eine Wunde und sie liegt. Bei Mara und Denis bleiben.
+- Merksatz: Dazugehören heißt bleiben.
+- Knöpfe eigener Zug: Bewegen [Move] | 10 cm (4″) | Lauf bis 10 cm (4″), zweimal Bewegen 10 + 10 cm, liegend halbiert.; Schießen [BS Attack] | bis 40 cm (16″): ≤15 | 3 Würfel Combi Rifle, am besten an Cover-Gelände, nur einmal pro Befehl.; Entdecken [Discover] | bis 20 cm (8″): ≤15 | Decke einen getarnten Marker auf.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff und rücke weg.; Nahkampf [CC Attack] | ≤13 | Nur wenn sich die Bases berühren.; Nichts tun [Idle] | — | Warten, Stellung halten.
+- Knöpfe lange Aktion: Vorsichtig bewegen [Cautious Movement] | 10 cm (4″) | Start und Ziel außer Sicht, keine ARO.; Springen [Jump] | 15 cm (6″) | Über Lücken und Hindernisse, ganzer Befehl, kein Wurf.; Klettern [Climb] | 15 cm (6″) | Senkrechte Flächen hinauf, ganzer Befehl, kein Wurf.; Unterdrückungsfeuer [Suppressive Fire] | bis 40 cm (16″): ≤12 | Bereich sperren, in der ARO 3 Würfel, Gegner bis 60 cm (24″) −3.
+- Knöpfe Reaktion (ARO): Zurückschießen [BS Attack] | bis 40 cm (16″): ≤15, 1 Würfel | An Cover-Gelände; im Unterdrückungsfeuer 3 Würfel.; Ausweichen [Dodge] | ≤10, dann 5 cm (2″) | Entgehe dem Angriff.; Nahkampf [CC Attack] | ≤13 | Nur bei Basenkontakt.; Entdecken [Discover] | bis 20 cm (8″): ≤15 | Getarnten Marker aufdecken.; Reset [Reset] | ≤12 | Gegen Hacker-Angriffe.; Nichts tun [Idle] | — | Reagieren würde schlechter stellen.
+- Spielbeispiel: Ein Befehl mit Lina: 1. Aktion Bewegen 10 cm (4″) an eine Mauer (Cover), Prone am Ende. Feind reagiert (ARO Schießen ≤9) und würfelt 14 — daneben. 2. Aktion Schießen Combi Rifle auf 30 cm (12″), Ziel offen: Zielzahl ≤15, Lina würfelt 4, 11, 17 — zwei Treffer.
+- Karten: Schema wie Osshae-Karten: Übersicht, Dein Zug, Reaktion (ARO), Was will ich tun? mit nummerierten Detailkarten. Download spielkarte-lina-park.html und pdf/Lina-Park-Spielkarten-A5.pdf
+- Werte-Stand: Army-Daten, Fusilier 10 Punkte / 0 SWC, Stand 2026-12-29.
+
 
 ## 4. Hauptmann Esteban Ibarra
 
@@ -4020,7 +4092,7 @@ Orbit ist ein sechs Jahre alter 'Clipper'-Dronbot, eine schwere, auf breiten Rä
 - Zielzahlen: Missile Launcher bis 20 cm (8″) offen ≤9 / in Deckung ≤6; bis 60 cm (24″) ≤12/≤9; bis 100 cm (40″) ≤15/≤12; bis 240 cm (96″) ≤9/≤6 · Entdecken bis 20 cm (8″) ≤16/≤13; bis 80 cm (32″) ≤13/≤10; bis 120 cm (48″) ≤10/≤7; bis 240 cm (96″) ≤7/≤4 (ohne weitere Modifikatoren, Ziel in Deckung = an Cover-Gelände)
 - Marker: Befehl-Marker auf die Karte legen statt ankreuzen; Zustands-Marker: beschädigt / abgeschaltet / zerstört / repariert. Karte bleibt wiederverwendbar.
 - Spielbeispiel: Ein Befehl mit Orbit: 1. Aktion Bewegen 15 cm (6″) an eine große Mauer (Cover). Feind reagiert (ARO Schießen ≤9) und würfelt 14 — daneben. 2. Aktion Schießen Missile Launcher auf 90 cm (36″), Ziel offen: Zielzahl ≤15, Orbit würfelt 8 — ein Treffer. Ziel rettet gegen PS 6 + ARM 1 (AP halbiert ARM 2 auf 1): ≤7, dreimal (Exp), würfelt 10, 5 und 13 — zwei Wunden kommen durch. (Vergleichswurf: Erfolge vergleichen, Kritisch = genau Zielzahl.)
-- Karten: Karte 1/3 Identität, Werte groß/klein, Waffen-Zielzahlen; Karte 2/3 'Ich bin dran'; Karte 3/3 'Ich reagiere' (ARO), Marker, Spielbeispiel, Stärke/Schwäche/Preis/Merksatz unten.
+- Karten: Schema wie Osshae-Karten: Übersicht, Dein Zug, Reaktion (ARO), Was will ich tun? mit nummerierten Detailkarten.
 - Werte-Stand: Army-Daten, 'Clipper' Dronbot FTO Missile Launcher 19 Punkte / 1,5 SWC, Stand 2026-12-29.
 
 ## 79. Sshaelith
@@ -5537,7 +5609,7 @@ Osshae ist ein erwachsener Shasvastii der Noctifers, schlank und sehnig, mit dun
 - Zielzahlen: Missile Launcher bis 20 cm (8″) offen ≤9 / in Deckung ≤6; bis 60 cm (24″) ≤12/≤9; bis 100 cm (40″) ≤15/≤12; bis 240 cm (96″) ≤9/≤6 · Assault Pistol bis 20 cm (8″) ≤15/≤12; bis 40 cm (16″) ≤12/≤9; bis 60 cm (24″) ≤6/≤3 · Entdecken bis 20 cm (8″) ≤16/≤13; bis 80 cm (32″) ≤13/≤10; bis 120 cm (48″) ≤10/≤7; bis 240 cm (96″) ≤7/≤4 (ohne weitere Modifikatoren, Ziel in Deckung = an Cover-Gelände)
 - Marker: Befehl-Marker auf die Karte legen statt ankreuzen; Zustands-Marker: getarnt/Marker / enttarnt / verletzt / bewusstlos / Prone. Karte bleibt wiederverwendbar.
 - Spielbeispiel: Ein Befehl mit Osshae: 1. Aktion Bewegen (getarnt) 10 cm (4″) an eine Mauer (Cover). Feind reagiert (ARO Entdecken ≤12) und würfelt 17 — der Marker bleibt getarnt. 2. Aktion Schießen Missile Launcher aus Tarnung auf 80 cm (32″), Ziel offen: Zielzahl ≤15, Osshae würfelt 11 — ein Treffer. Feind reagiert (ARO Schießen, durch Überraschung und Cover erschwert: ≤6) und würfelt 14 — daneben. Ziel rettet gegen PS 6 + ARM 1 (AP halbiert ARM 2 auf 1): ≤7, dreimal (Exp), würfelt 9, 12 und 4 — zwei Wunden kommen durch. (Vergleichswurf: Erfolge vergleichen, Kritisch = genau Zielzahl.)
-- Karten: Karte 1/3 Identität, Werte groß/klein, Waffen-Zielzahlen; Karte 2/3 'Ich bin dran'; Karte 3/3 'Ich reagiere' (ARO), Marker, Spielbeispiel, Stärke/Schwäche/Preis/Merksatz unten.
+- Karten: Schema wie Osshae-Karten: Übersicht, Dein Zug, Reaktion (ARO), Was will ich tun? mit nummerierten Detailkarten.
 - Werte-Stand: Army-Daten, Noctifer Missile Launcher 30 Punkte / 1,5 SWC, Stand 2026-12-29.
 
 ## 118. Vornith

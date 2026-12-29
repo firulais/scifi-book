@@ -30,7 +30,9 @@ AKTION_ICON = [("Zurückschießen", "aktion-zurueckschiessen"), ("Bewegen", "akt
 SLUGS = {"Mara Voss": "mara-voss", "Osshae": "osshae"}
 PDFS = {"mara-voss": "Mara-Voss-Spielkarten-A5.pdf",
         "osshae": "Osshae-Spielkarten-A5.pdf",
-        "orbit": "Orbit-Spielkarten-A5.pdf"}
+        "orbit": "Orbit-Spielkarten-A5.pdf",
+        "denis-adeyemi": "Denis-Adeyemi-Spielkarten-A5.pdf",
+        "lina-park": "Lina-Park-Spielkarten-A5.pdf"}
 
 
 def slug(name):
