@@ -12,9 +12,27 @@ Grundlage: `MUSE-KONZEPT-BILDSTIL.md` (Branch `konzept-missionen-spielbar`). Fig
 - Keine Logos, keine Schrift, keine offiziellen Figuren. Buchseiten nie ins Git, nur Buch und Seite notieren.
 - Format 1600×760 quer.
 
+## Korrekturen (gesammelt, Band 4 PanO)
+
+Alles nicht Genannte bleibt genau so.
+
+| § | Ändern |
+|---|---|
+| 31 | Mara ohne Rüstung, kein Glas, eine Hand in der Tasche um die Marke |
+| 56 | Offene Rüstung wie in §37 und §49 |
+| 113 | Lina verwundet auf der Trage, Selin kniet daneben, Mara in ORC an der engen Tür |
+| 137 | Auf der Trage liegt die tote Lina, nicht Selin. Mara in ORC |
+| 143 | Sela und Mara, Denis mit offenem Buch neben Mara. Ohne Ibarra (nur Funk). ORC wie in §131 |
+| 149 | Kein Gefecht: Mara liest den Bericht auf dem Display und verweigert die Unterschrift, Denis sieht sie an |
+| 155 | Mara im Morgengrauen mit der Marke, Denis geht neben Linas Trage |
+
+Freigegeben: §7, §13, §19, §37, §43, §49 und §119, §125, §131, §161, §168.
+
+Vor jedem Kontaktbogen jedes Bild gegen den Text prüfen: Wer ist da, wer lebt, wer liegt auf der Trage? Wer nur über Funk oder Comlog spricht, steht nicht im Bild.
+
 ## Reihenfolge
 
-1. Korrekturen Band 4 PanO Akt 1: §31 (Mara ohne Rüstung, kein Glas, Hand in der Tasche um die Marke), §56 (offene Rüstung wie in §37 und §49). §7, §13, §19, §37, §43, §49 sind freigegeben.
+1. Korrekturen aus der Tabelle oben
 2. Stimmungs- und Freizeitbild für 8 Ithil, 32 Andrade, 37 Zhou Wei, 55 Vivian Cross.
 3. Band 4 PanO Akt 2–5
 4. Band 4 ALEPH Akt 1–5
