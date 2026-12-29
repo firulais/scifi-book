@@ -13,8 +13,11 @@
 ### A1. Shohei stirbt in Akt 4 und lebt in Akt 5
 - §194–198 führen alle zu **§199, Shohei stirbt**. §200–223 trauern um ihn.
 - Ab **§225** lebt er: „Shohei Iwata fehlte“ (auf der Liste), er nimmt den Hut ab (§232), sein Feld (§235, §256), er unterschreibt (§247), er fährt den Wasserwagen (§255), er spielt Go (§261).
-- **Vorschlag:** Der Tod bleibt, er ist die stärkste Szene des Bandes. In Akt 5 übernimmt **Akiko Iwata** Feld, Wasser und Unterschrift („Bäuerin“). Shohei steht bei den Toten, die nicht auf der Liste stehen. Die Go-Szenen übernimmt der Nachbar.
-- Alternative (weniger Arbeit, schwächer): Shohei wird in §199–224 nur schwer verwundet.
+- **Entschieden (Rinaldo 29.12.2026): Shohei stirbt.** §199–224 bleiben, Akt 5 wird angepasst:
+  - Seine Frau **Akiko Iwata** übernimmt Feld, Wasser und Unterschrift („Bäuerin“).
+  - Shohei steht bei den Toten, um deren Nennung gestritten wird.
+  - Die Go-Szenen übernimmt der Nachbar.
+  - Betroffen: §225, 232, 235, 247, 255, 256, 261, 279, 280, dazu jede weitere Erwähnung per Suchlauf.
 
 ### A2. Yunas tote Kameradin hat zwei Namen
 - Akt 3: **Aiko Serizawa**. Akt 4 (ab §186): **Sachiko Arai**.
@@ -50,7 +53,7 @@ Ebenso verwechselbar: **Haru** Ishida (tot) / **Haru** Endo (Techniker), **Elias
 ### A7. Shoheis Familie verschwindet
 - Akt 3: Frau Akiko und ein Enkel.
 - Akt 4: „Shohei hatte keine Kinder im Tal, er hatte einen Bruder … und einen Nachbarn“ (§199). Akiko kommt nicht mehr vor, Marta Brenner wäscht ihn.
-- **Vorschlag:** Akiko in §199–210 einbauen. Passt zu A1.
+- **Vorschlag:** Akiko in §199–210 einbauen. Gehört zu A1: Ohne das kann sie Akt 5 nicht tragen.
 
 ### A8. Noahs Partner
 §215 nennt den Namen. §243 sagt, Noah spreche ihn nie aus. §262 lässt ihn „zum ersten Mal vor Zeugen“ sprechen. **Vorschlag:** §243 und §262 anpassen.

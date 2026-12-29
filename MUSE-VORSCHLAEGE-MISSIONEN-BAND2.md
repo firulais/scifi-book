@@ -183,7 +183,7 @@ Die Wasserstation ist dann die Bedingung für S2, kein eigenes Ziel.
 
 ## F. Abgleich mit Roman und Listen
 
-- **Shohei** stirbt im Roman in Akt 4, steht aber im Team von Mission 5. Erst klären (siehe `MUSE-VORSCHLAEGE-ROMAN-BAND2.md`, A1), dann anpassen.
+- **Shohei (entschieden, Rinaldo 29.12.2026): stirbt in Akt 4.** In Mission 1 bis 4 bleibt er. In **Mission 5 ersetzt ihn Akiko Iwata** mit demselben Profil, damit die Liste gleich bleibt. Ändern in: Missionsbuch (Teams und Spezialisten von Mission 5) und `slot-zuordnung.json`.
 - In den Listen (`charakter-sheets/slot-zuordnung.json`, Band 2) heißt eine Figur **Sota Nakamura**. Im Roman ist Sota der tote Funker, dessen Namen Reiko ausspricht. Umbenennen.
 - **Ren Takahashi** (Liste, Mission 4) vergrößert die Ren-Verwechslung aus dem Roman. Umbenennen.
 
