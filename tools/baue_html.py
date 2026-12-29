@@ -251,6 +251,8 @@ MZ_SEITEN = {
     1: [("pano", "PanOceania", "PanOceania"), ("shasvastii", "Shasvastii", "Shasvastii")],
     2: [("pano", "PanOceania/Kestrel", "PanO/Kestrel"), ("shindenbutai", "Shindenbutai (JSA)", "Shindenbutai")],
     3: [("gaeste", "Mara und die Gäste", "Gäste"), ("nomads", "Nomads — die Liste", "Liste")],
+    4: [("pano", "PanOceania", "PanO"), ("aleph", "ALEPH SSS", "ALEPH")],
+    5: [("pano", "PanOceania / Swiss Guard", "PanO"), ("aleph", "ALEPH SSS", "ALEPH")],
 }
 
 def ziele_html(band, nr, text):
@@ -329,14 +331,18 @@ def mission_html(band, nr, text):
         "<p>@@MISSIONSZIELE@@</p>",
         details("Mission Objectives", ziele_html(band, nr, m.group(1))))
 
-def seite(titel, untertitel, inhalt, aktiv):
+def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
     nav = "".join(
         f'<a href="{d}"{" class=aktiv" if d == aktiv else ""}>{n}</a>'
         for d, n in [("index.html", "Start"), ("roman.html", "1 Roman"),
                      ("missionen.html", "1 Missionen"), ("roman2.html", "2 Roman"),
                      ("missionen2.html", "2 Missionen"), ("roman3.html", "3 Roman"),
-                     ("missionen3.html", "3 Missionen"), ("charaktere.html", "Charaktere"),
-                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch")])
+                     ("missionen3.html", "3 Missionen"), ("roman4.html", "4 PanO"),
+                     ("roman4-aleph.html", "4 ALEPH"), ("missionen4.html", "4 Missionen"),
+                     ("roman5.html", "5 PanO"), ("roman5-aleph.html", "5 ALEPH"),
+                     ("missionen5.html", "5 Missionen"), ("charaktere.html", "Charaktere"),
+                     ("charaktere4.html", "4 Charaktere"), ("charaktere5.html", "5 Charaktere"),
+                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch"), ("hoerbuch4.html", "4 Hörbuch"), ("hoerbuch4-aleph.html", "4 ALEPH Hörbuch"), ("hoerbuch5.html", "5 Hörbuch"), ("hoerbuch5-aleph.html", "5 ALEPH Hörbuch")])
     return f"""<!DOCTYPE html>
 <html lang="de" data-theme="dark">
 <head>
@@ -352,7 +358,7 @@ def seite(titel, untertitel, inhalt, aktiv):
 <button id="thema" type="button" aria-label="Hell oder dunkel umschalten">Hell/Dunkel</button></div>
 </header>
 <main>
-<p class="reihe">Band 1 · Infinity-Fan-Reihe · Autor: unclesrouge</p>
+<p class="reihe">{esc(reihe)} · Infinity-Fan-Reihe · Autor: unclesrouge</p>
 <h1>{esc(titel)}</h1>
 <p class="untertitel">{esc(untertitel)}</p>
 {inhalt}
@@ -605,12 +611,12 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
 // automatisch plus manuell, Hörbuch zählt mit, Fortschritt anzeigen.
 (function(){
   const datei=location.pathname.split('/').pop()||'';
-  const m=datei.match(/^roman([0-9])?\.html$/);
+  const m=datei.match(/^roman([0-9])?(-aleph)?\.html$/);
   const abschnitte=[...document.querySelectorAll('details[id^="abschnitt-"]')];
   if((!m&&datei!=='roman-shasvastii.html')||!abschnitte.length)return;
-  // Shasvastii-Track: eigener Gelesen-Speicher (roman-shasvastii -> band1-shasvastii),
-  // getrennt vom PanO-Track (band1).
-  const band=datei==='roman-shasvastii.html'?'1-shasvastii':(m[1]?parseInt(m[1],10):1);
+  // Zweit-Track: eigener Gelesen-Speicher (roman-shasvastii -> band1-shasvastii,
+  // roman4-aleph -> band4-aleph, roman5-aleph -> band5-aleph), getrennt vom PanO-Track.
+  const band=datei==='roman-shasvastii.html'?'1-shasvastii':((m[1]||'1')+(m[2]||''));
   const schluessel='open-or-burn-gelesen-band'+band;
   const missionSchluessel='open-or-burn-gespielt-band'+band;
   function laden(k){try{return new Set(JSON.parse(localStorage.getItem(k)||'[]'));}catch(e){return new Set();}}
@@ -791,13 +797,43 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
         [3,'Lina Park',1,''],[2,'Denis Adeyemi',1,''],[18,'Aisha Adeyemi',1,''],
         [5,'Tomas Voss',1,''],[55,'Vivian Cross',2,''],[50,'Shohei Iwata',3,'']]},
     '3':{titel:'Band 3 · Two Lieutenants',roman:'roman3.html',mission:'missionen3.html',
-      naechster:'',naechsterTitel:'Folgeband',
+      naechster:'4',naechsterTitel:'Band 4 · No Orders',
       ruf:['PanOceania','Nomads/Corregidor','Bakunin','Tunguska','O-12','Besatzung'],
       werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Datenkern','Liste','Verletzungen','Belastung','Gedenkliste','Ausgangsstufe'],
       ausgang:['Vorschrift','Preis','Befehl','Namen'],
       figuren:[[1,'Mara Voss',1,''],[59,'Lucia Ferrer',1,''],[66,'Tobias Rehn',1,''],
         [65,'Miriam Kade',1,''],[64,'Rafael „Nulo“ Ibáñez',1,''],[58,'Elena Quintana',1,''],
-        [57,'Mario Quintana',2,''],[11,'Noa Solano',1,''],[10,'Yara Solano',1,''],[5,'Tomas Voss',1,'']]}
+        [57,'Mario Quintana',2,''],[11,'Noa Solano',1,''],[10,'Yara Solano',1,''],[5,'Tomas Voss',1,'']]},
+    '4':{titel:'Band 4 · No Orders (PanO)',roman:'roman4.html',mission:'missionen4.html',charaktere:'charaktere4.html',
+      naechster:'5',naechsterTitel:'Band 5 · The Licence',
+      ruf:['PanOceania','ALEPH SSS','Zivilisten','Hafenbehörde','Klinik'],
+      werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Verletzungen','Belastung','Gedenkliste','Zielpunkte','Ausgangsstufe'],
+      ausgang:['Vorschrift','Preis','Unterschrift','Name'],
+      figuren:[['mara-voss','Mara Voss',1,'Dienstmarke des Vaters'],['denis-adeyemi','Denis Adeyemi',1,'Papierbuch'],
+        ['lina-park','Lina Park',1,'Nachricht an June'],['tomas-voss','Tomas Voss',1,''],['sela-armitage','Sela Armitage',1,'faires Angebot'],
+        ['june-park','June Park',1,'Linas Halstuch']]},
+    '4-aleph':{titel:'Band 4 · No Orders (ALEPH SSS)',roman:'roman4-aleph.html',mission:'missionen4.html',charaktere:'charaktere4.html',
+      naechster:'5-aleph',naechsterTitel:'Band 5 · The Licence (ALEPH)',
+      ruf:['ALEPH SSS','PanOceania','Zivilisten','Hafenbehörde','Klinik'],
+      werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Verletzungen','Belastung','Gedenkliste','Zielpunkte','Ausgangsstufe'],
+      ausgang:['Vorschrift','Preis','Unterschrift','Name'],
+      figuren:[['sela-armitage','Sela Armitage',1,''],['kian-osei','Kian Osei',1,''],['prisha-nair','Prisha Nair',1,''],
+        ['dak-7','DAK-7 „Sieben“',1,''],['milo-ferreira','Milo Ferreira',1,''],['mara-voss','Mara Voss',1,'']]},
+    '5':{titel:'Band 5 · The Licence (PanO / Swiss Guard)',roman:'roman5.html',mission:'missionen5.html',charaktere:'charaktere5.html',
+      naechster:'',naechsterTitel:'Folgeband',
+      ruf:['PanOceania','ALEPH SSS','Kirche','Zivilisten','Lizenzrat'],
+      werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Verletzungen','Belastung','Gedenkliste','Zielpunkte','Ausgangsstufe'],
+      ausgang:['Vorschrift','Preis','Lizenz','Name'],
+      figuren:[['mara-voss','Mara Voss',1,'Dienstmarke des Vaters'],['denis-adeyemi','Denis Adeyemi',1,'Papierbuch'],
+        ['anselm-riva','Pater Anselm Riva',1,''],['vera-lindqvist','Vera Lindqvist',1,''],['june-park','June Park',1,'Linas Cube'],
+        ['sela-armitage','Sela Armitage',1,'']]},
+    '5-aleph':{titel:'Band 5 · The Licence (ALEPH SSS)',roman:'roman5-aleph.html',mission:'missionen5.html',charaktere:'charaktere5.html',
+      naechster:'',naechsterTitel:'Folgeband',
+      ruf:['ALEPH SSS','PanOceania','Kirche','Zivilisten','Lizenzrat'],
+      werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Verletzungen','Belastung','Gedenkliste','Zielpunkte','Ausgangsstufe'],
+      ausgang:['Vorschrift','Preis','Lizenz','Name'],
+      figuren:[['sela-armitage','Sela Armitage',1,''],['kian-osei','Kian Osei',1,''],['prisha-nair','Prisha Nair',1,''],
+        ['dak-7','DAK-7 „Sieben“',1,''],['milo-ferreira','Milo Ferreira',1,''],['mara-voss','Mara Voss',1,'']]}
   };
   const ERKLAERUNG={
     'Alarmstufe':['bewirkt: je Stufe über 1 −3 auf WIP bei der Probe (W20 ≤ WIP).','0 heißt: Niemand weiß, dass du da bist. 1: Sie ahnen etwas. 2: Sie suchen dich. 3: Sie jagen dich offen. Steigt durch laute Aktionen, Fehler und Verrat.'],
@@ -840,6 +876,9 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       [/nomad|corregidor/,'Nomads/Corregidor'],[/haqqislam/,'Haqqislam'],[/yu ?jing/,'Yu Jing'],
       [/o-12/,'O-12'],[/kempeitai/,'Kempeitai'],[/siedler/,'Siedler'],
       [/jsa|shindenbutai|tanabe|kaiserhof/,'JSA/Shindenbutai'],
+      [/aleph|sss|sela/,'ALEPH SSS'],[/kirche|garde|vatikan/,'Kirche'],
+      [/zivil|hafenbewohner|klinikpersonal/,'Zivilisten'],[/lizenzrat|archiv/,'Lizenzrat'],
+      [/hafenbehörde/,'Hafenbehörde'],[/klinik/,'Klinik'],
       [/pan ?o|kestrel|cross|ibarra/,band==='2'?'PanOceania/Kestrel':'PanOceania'],
       [/besatzung|gast|an bord/,'Besatzung'],[/\bei\b/,'EI']];
     for(const [re,seite] of regeln)if(re.test(t)&&cfg.ruf.includes(seite))return seite;
@@ -944,7 +983,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       netto:vorteil+alarmAbzug};
   }
   // Missionsseiten: Werte wirken sichtbar (ZB-04), Vorteil statt fester Zahl.
-  const missionTreffer=datei.match(/^missionen([23])?\.html$/);
+  const missionTreffer=datei.match(/^missionen([2-5])?\.html$/);
   if(missionTreffer){
     const band=missionTreffer[1]||'1',cfg=ZB[band];
     const auswahl=laden('open-or-burn-auswahl-band'+band,{});
@@ -992,10 +1031,10 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     if(main)main.prepend(box);
     return;
   }
-  const romanTreffer=datei.match(/^roman([0-9])?\.html$/);
+  const romanTreffer=datei.match(/^roman([0-9])?(-aleph)?\.html$/);
   const abschnitte=[...document.querySelectorAll('details[id^="abschnitt-"]')];
   if((!romanTreffer&&datei!=='roman-shasvastii.html')||!abschnitte.length)return;
-  const band=datei==='roman-shasvastii.html'?'1-shasvastii':(romanTreffer[1]||'1');
+  const band=datei==='roman-shasvastii.html'?'1-shasvastii':((romanTreffer[1]||'1')+(romanTreffer[2]||''));
   const cfg=ZB[band];
   const auswahlSchluessel='open-or-burn-auswahl-band'+band;
   const manuellSchluessel='open-or-burn-zustand-manuell-band'+band;
@@ -1222,7 +1261,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
             const kurz=name.split(' ')[0].replace(',','');
             const bez=bezEintraege.find(([n])=>n.includes(kurz));
             const karte=document.createElement('div');karte.className='zb-figur';
-            const a=document.createElement('a');a.href='charaktere.html#figur-'+nr;a.textContent=name;
+            const a=document.createElement('a');a.href=(cfg.charaktere||'charaktere.html')+'#figur-'+nr;a.textContent=name;
             const zeile=document.createElement('span');
             const teile=[];
             if(bez)teile.push(beziehungWort(bez[1])+' ('+vorzeichen(bez[1])+')');
@@ -1446,7 +1485,8 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     }).join('  |  ');
   }
   function blattEintrag(mission,seiteEl,st,entfernen){
-    const romanBand=band==='1'?(seiteEl.dataset.seite==='shasvastii'?'1-shasvastii':'1'):band;
+    const romanBand=band==='1'?(seiteEl.dataset.seite==='shasvastii'?'1-shasvastii':'1')
+      :((band==='4'||band==='5')&&seiteEl.dataset.seite==='aleph'?band+'-aleph':band);
     const mk='open-or-burn-zustand-manuell-band'+romanBand;
     let manuell={};try{manuell=JSON.parse(localStorage.getItem(mk)||'{}')||{};}catch(e){}
     const praefix='Mission '+mission+' · '+seiteEl.dataset.name+' (automatisch):';
@@ -1725,13 +1765,25 @@ MISSIONEN_ROMAN = {
      ("Zwei Befehle", "Den Zugriff auf den Datenkern vorbereiten, gegen zwei Befehle."),
      ("Der Sin-Eater wartet", "Durch Anselms Korridor zum Depot, Kinder an Bord."),
      ("293 Punkte", "Über Datenkern, Schulden und Cube-Akten entscheiden.")],
+ 4: [("Die Stellung", "Evakuierungslinie und Liste halten, Sela hilft."),
+     ("Enge Tür", "Klinik, Medikamente und ein Kind hinter der engen Tür."),
+     ("Cube", "Lina und ihr Cube: Person oder Akte."),
+     ("Unterschrift", "Testakte, Denis' Akte und die Zeugin sichern."),
+     ("Zivilistin", "Evakuierungstor, Linas Cube an June, herausreden statt schießen.")],
+ 5: [("Die Lizenz", "Archivschlüssel, Lizenzakte und Zeugin Noemi sichern."),
+     ("Die Garde", "Gardebanner, Ausbildungsdaten und Rekrut Elias schützen."),
+     ("Der Name", "Cube-Tresor, Lizenzantrag und June schützen."),
+     ("Der Preis", "Andockkonsole, Medizin für Denis, Milo retten."),
+     ("Porto Azul", "Klinikkonsole, Linas Cube, June und Noa in Sicherheit.")],
 }
 
-def haupttrack(band):
-    """Default-Pfad (erste Entscheidung) aus den Manuskripten, wie Hoerbuch."""
+def haupttrack(band, track=None):
+    """Default-Pfad (erste Entscheidung) aus den Manuskripten, wie Hoerbuch.
+    track='pano'/'aleph' liest band<N>/manuskript-<track>/ (Band 4/5)."""
     entscheidungen = {}
     for nr in range(1, 6):
-        text = (ROOT / f"band{band}/manuskript/akt{nr}.md").read_text(encoding="utf-8")
+        rel = f"band{band}/manuskript-{track}" if track else f"band{band}/manuskript"
+        text = (ROOT / rel / f"akt{nr}.md").read_text(encoding="utf-8")
         teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
         for i in range(1, len(teile), 2):
             ziele = []

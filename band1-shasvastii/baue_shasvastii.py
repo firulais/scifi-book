@@ -401,8 +401,12 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
                      ("roman-shasvastii.html", "1 Shasvastii"),
                      ("missionen.html", "1 Missionen"), ("roman2.html", "2 Roman"),
                      ("missionen2.html", "2 Missionen"), ("roman3.html", "3 Roman"),
-                     ("missionen3.html", "3 Missionen"), ("charaktere.html", "Charaktere"),
-                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch")])
+                     ("missionen3.html", "3 Missionen"), ("roman4.html", "4 PanO"),
+                     ("roman4-aleph.html", "4 ALEPH"), ("missionen4.html", "4 Missionen"),
+                     ("roman5.html", "5 PanO"), ("roman5-aleph.html", "5 ALEPH"),
+                     ("missionen5.html", "5 Missionen"), ("charaktere.html", "Charaktere"),
+                     ("charaktere4.html", "4 Charaktere"), ("charaktere5.html", "5 Charaktere"),
+                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch"), ("hoerbuch4.html", "4 Hörbuch"), ("hoerbuch4-aleph.html", "4 ALEPH Hörbuch"), ("hoerbuch5.html", "5 Hörbuch"), ("hoerbuch5-aleph.html", "5 ALEPH Hörbuch")])
     seite = f"""<!DOCTYPE html>
 <html lang="de" data-theme="dark">
 <head>
@@ -580,8 +584,8 @@ def baue_pdf(akte, haupt, caps, fehlend):
                     "einen zu Ende und spielt die Missionen dazwischen.", body),
           Paragraph("Nur an Kipppunkten wird ein W20 geworfen. Der Wurf verändert die "
                     "Missionslage — Tarnung, EI-Druck, Samen, Zeit oder Beziehung — nie direkt "
-                    "den Weg durch den Text. Gespräche, Informationen und zusätzliche Figuren "
-                    "senken die Zielzahl. Ohne Würfel ist das Buch genauso lesbar. Die mit "
+                    "den Weg durch den Text. Probe: W20 ≤ WIP der Figur. Jedes passende Gespräch, jede Information und jede zusätzliche Figur gibt +3 auf WIP, alle Vorteile zusammen höchstens +6; je Alarmstufe über 1 −3. Keine festen Erschwernisse und keine festen Zielzahlen. "
+                    "Ohne Würfel ist das Buch genauso lesbar. Die mit "
                     "„Haupttrack“ markierten Abschnitte sind der Default-Pfad (erste Entscheidung).", body),
           Paragraph("Zu jedem Abschnitt gehört ein Stimmungsbild mit Unterschrift. Die "
                     "Missionen zu den fünf Akten stehen im eigenen Missionsbuch, die Figuren "
