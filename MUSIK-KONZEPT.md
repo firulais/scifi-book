@@ -126,3 +126,54 @@ Im Spieler: Schalter „Hintergrundmusik“, Lautstärke-Regler, Ducking
 lauter in Pausen und bei Entscheidungen), Wechsel der Fläche beim
 Aktwechsel. Dateien unter `docs/assets/audio/ambient-akt1..5.mp3`,
 Loop etwa zwei Minuten, nahtlos.
+
+## Playlists je Akt — konkrete Titellisten (Muse erstellt, 2026-12-28)
+
+Rinaldo: „Du erstellst aufgrund deiner Recherche die Listen.“
+Muse erstellt die fünf Playlists in Rinaldos Spotify-Konto
+(Verbindung nötig). Der Connector darf nur private Playlists
+ändern, also entstehen sie privat; Rinaldo stellt sie in der
+Spotify-App je mit einem Tippen auf öffentlich, erst dann spielen
+die Embeds für Besucher. Danach Embeds am Aktanfang der Roman-Seite.
+
+### Akt 1 — Der warme Container (Bossa, Hafen, Regen)
+Bebel Gilberto – August Day Song; Antônio Carlos Jobim – Wave;
+Stan Getz & João Gilberto – The Girl from Ipanema; Bonobo – Kiara;
+Tycho – Awake; Bebel Gilberto – So Nice (Summer Samba);
+Jobim – Águas de Março; Bonobo – Cirrus; Khruangbin – Maria También;
+Tycho – Hours; Astrud Gilberto – Fly Me to the Moon (Bossa);
+Bonobo – Kerala.
+
+### Akt 2 — Die Klinik ohne Namen (steril, minimal)
+Max Richter – On the Nature of Daylight; Nils Frahm – Says;
+Ólafur Arnalds – Near Light; Max Richter – November;
+Nils Frahm – Ambre; Ólafur Arnalds – Saman;
+Jóhann Jóhannsson – Flight from the City;
+Max Richter – Vladimir's Blues; Nils Frahm – Toilet Brushes – More;
+Hildur Guðnadóttir – Bathroom Dance.
+
+### Akt 3 — Wegwerfagenten (treibend, dunkler Synth)
+Perturbator – Venger; Gesaffelstein – Pursuit; HEALTH – Stonefist;
+Perturbator – Future Club; Kavinsky – Nightcall;
+Gesaffelstein – Aleph; Carpenter Brut – Turbo Killer;
+HEALTH – New Coke; Perturbator – Death of the Soul;
+Molchat Doma – Sudno.
+
+### Akt 4 — Samen (fremd, Drones, fast Stille)
+Lustmord – Heresy Part I; Atrium Carceri – Endless Deep;
+Huun-Huur-Tu – Orphan's Lament; Lustmord – Black Star;
+Atrium Carceri – Observatory; Brian Eno – An Ending (Ascent);
+Huun-Huur-Tu – Kongurei; Lustmord – The Word as Power (Auszug);
+Atrium Carceri – A Curved Blade.
+
+### Akt 5 — Was rettet und tötet (Score, stiller Ausklang)
+Jóhann Jóhannsson – The Sun's Gone Dim and the Sky's Turned Black;
+Hildur Guðnadóttir – Chernobyl (Theme); Max Richter – Mercy;
+Jóhann Jóhannsson – Good Night, Day;
+Hildur Guðnadóttir – Bridge of Death;
+Max Richter – This Bitter Earth / On the Nature of Daylight;
+Ólafur Arnalds – re:member; Bebel Gilberto – Tanto Tempo
+(Rückkehr in den Hafen).
+
+Nicht gefundene Titel werden nicht durch Cover ersetzt, sondern
+gemeldet und aus der Liste gestrichen.

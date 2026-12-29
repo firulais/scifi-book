@@ -1,0 +1,126 @@
+# Band 3 „Two Lieutenants“ — Bilder-Register Akt 1 (Abschnitte 1–56)
+
+Methode: je 4 Abschnitte eine 2×2-Tafel (Infinity-Stil, Schiff La Vuelta, Nomads-Farben, kein Text/keine Logos, nur Erwachsene; Noa nur sparsam mit Mutter in Abschnitt 2 und 11), Referenzbilder der Hauptfiguren mitgegeben, dann in Einzelbilder geschnitten. Roh-Tafeln: `band3/bilder-roh-akt1/tafel-*.webp`. Einzelbilder: `bilder/abschnitte-band3/abschnitt-001.webp` bis `abschnitt-056.webp` (WebP, max. 1000 px).
+
+## Bildunterschriften
+
+- Abschnitt 1 — Die Liste kommt um 03:17
+- Abschnitt 2 — Yara ruft zurück
+- Abschnitt 3 — Denis hört die Namen
+- Abschnitt 4 — Regelbrüche am Küchentisch
+- Abschnitt 5 — Frühstück mit der Liste
+- Abschnitt 6 — Elena schickt die Liste
+- Abschnitt 7 — Ibarra ruft an
+- Abschnitt 8 — Solana auf dem Schirm
+- Abschnitt 9 — Bring Appetit
+- Abschnitt 10 — Bedingungen auf Papier
+- Abschnitt 11 — Bauklötze und Schulden
+- Abschnitt 12 — PanO an Bord
+- Abschnitt 13 — Ankunft auf der La Vuelta
+- Abschnitt 14 — Elenas Küche ist ein Staat
+- Abschnitt 15 — Lucia findet Mara
+- Abschnitt 16 — Kapelle mit echten Kerzen
+- Abschnitt 17 — Ruth allein in Gruppe drei
+- Abschnitt 18 — Sie hat ihre Waffe abgegeben
+- Abschnitt 19 — Abendessen, zwei Pole
+- Abschnitt 20 — Essen, bevor Sie mich hassen
+- Abschnitt 21 — Zwischen zwei Fahnen
+- Abschnitt 22 — Flucht in die Küche
+- Abschnitt 23 — Denis erzählt von seinen Kindern
+- Abschnitt 24 — Nadia lacht zu laut
+- Abschnitt 25 — 293 Punkte auf Papier
+- Abschnitt 26 — Gruppe eins: Corregidor
+- Abschnitt 27 — Gruppe zwei: Bakunin
+- Abschnitt 28 — Tee gegen das Alleinsein
+- Abschnitt 29 — Nulos Werkstatt-Gehirn
+- Abschnitt 30 — Krankenstation, Desinfektion und Wachs
+- Abschnitt 31 — Auf der Brücke der La Vuelta
+- Abschnitt 32 — Das Quartierbuch
+- Abschnitt 33 — Routen verkauft
+- Abschnitt 34 — Ilya zitiert falsch
+- Abschnitt 35 — Pablo will Held sein
+- Abschnitt 36 — Die Nacht, bevor Mario sich strich
+- Abschnitt 37 — Nacht an Bord
+- Abschnitt 38 — Namen mit Familien
+- Abschnitt 39 — Angst zugeben
+- Abschnitt 40 — Anruf bei Tomas
+- Abschnitt 41 — Ex-Partner in der Kapelle
+- Abschnitt 42 — Halb drinnen, halb draußen
+- Abschnitt 43 — PanO raus. Mario wo?
+- Abschnitt 44 — Lucia ruft den Tisch zur Ordnung
+- Abschnitt 45 — Tobias, dessen Waffe das Nein ist
+- Abschnitt 46 — Alle füttern
+- Abschnitt 47 — Ich bin PanO
+- Abschnitt 48 — Anselm wartet
+- Abschnitt 49 — Nachricht von Tunguska
+- Abschnitt 50 — Routen wie Entscheidungen
+- Abschnitt 51 — Zeit genug zu essen und zu streiten
+- Abschnitt 52 — Daten sind seine Küche
+- Abschnitt 53 — Sichern, was zu sichern ist
+- Abschnitt 54 — Noas Akte steht darin
+- Abschnitt 55 — Audit angekündigt
+- Abschnitt 56 — Der fünfzehnte Teller
+
+## Motive / Prompt-Kurzform / Figuren
+
+- Abschnitt 1 — Motiv: barefoot adult woman officer alone at a small kitchen table at night, glowing comm device, cold tea, paper list, tired grief, window stars | Figuren: Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-001.webp`
+- Abschnitt 2 — Motiv: adult mother holding her small toddler safely on her arm during a video call, tomato stain on shirt, worried expression, cramped ship cabin | Figuren: Yara Solano, Noa | Datei: `bilder/abschnitte-band3/abschnitt-002.webp`
+- Abschnitt 3 — Motiv: adult man in hallway holding a paper notebook and lunch box, listening gravely to a woman reading names, warm home light | Figuren: Denis Adeyemi, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-003.webp`
+- Abschnitt 4 — Motiv: young adult woman with wet hair in oversized hoodie studying a paper list at kitchen table, sharp curious expression | Figuren: Lina Park, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-004.webp`
+- Abschnitt 5 — Motiv: adult brother and sister breakfast with bread cheese coffee, paper list beside plate, his trembling hand, tender morning | Figuren: Tomas Voss, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-005.webp`
+- Abschnitt 6 — Motiv: older adult ship cook alone at night in a steaming galley, copying a handwritten list, photos on wall, huge soup pot | Figuren: Elena Quintana | Datei: `bilder/abschnitte-band3/abschnitt-006.webp`
+- Abschnitt 7 — Motiv: adult woman officer on a video call with a stern older commander on screen, pre-dawn kitchen, tension | Figuren: Mara Voss, Ibarra | Datei: `bilder/abschnitte-band3/abschnitt-007.webp`
+- Abschnitt 8 — Motiv: adult Nomad captain woman on a large screen measuring a PanO officer with her gaze, bridge shadows, orange grey | Figuren: Solana Reyes, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-008.webp`
+- Abschnitt 9 — Motiv: steaming ship kitchen with too many chairs around a table, cook inviting, officer reading message, warmth and challenge | Figuren: Elena Quintana, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-009.webp`
+- Abschnitt 10 — Motiv: adult man negotiating calmly with paper conditions at a table, two women listening, sealed weapons case nearby | Figuren: Denis Adeyemi, Mara Voss, Lina Park | Datei: `bilder/abschnitte-band3/abschnitt-010.webp`
+- Abschnitt 11 — Motiv: adult mother sitting on cabin floor with her toddler among wooden building blocks like a tiny city, protective mood | Figuren: Yara Solano, Noa | Datei: `bilder/abschnitte-band3/abschnitt-011.webp`
+- Abschnitt 12 — Motiv: adult woman lieutenant arguing loudly in a ship mess hall, calm adult man holding empty cup opposite, pots and crew tables | Figuren: Lucia Ferrer, Tobias Rehn | Datei: `bilder/abschnitte-band3/abschnitt-012.webp`
+- Abschnitt 13 — Motiv: three guests entering a lived-in Nomad mothership airlock, captain and grey-streaked cook waiting, smells of oil coffee laundry, warm chaos | Figuren: Mara Voss, Denis Adeyemi, Lina Park, Elena Quintana, Solana Reyes | Datei: `bilder/abschnitte-band3/abschnitt-013.webp`
+- Abschnitt 14 — Motiv: ship galley kingdom of pots knives photos birthday calendar, cook pointing at an empty chair reserved for absent husband | Figuren: Elena Quintana, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-014.webp`
+- Abschnitt 15 — Motiv: adult Corregidor lieutenant with wrench confronting officer in workshop corridor, warning smile, orange grey | Figuren: Lucia Ferrer, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-015.webp`
+- Abschnitt 16 — Motiv: converted storage chapel with real candles mismatched chairs star window, calm adult man inviting officer to sit, black white red | Figuren: Tobias Rehn, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-016.webp`
+- Abschnitt 17 — Motiv: elderly adult widow sniper by observation window, disassembled long rifle in case at feet, calm hands, stars | Figuren: Ruth Kaminski, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-017.webp`
+- Abschnitt 18 — Motiv: adult man talking in workshop while adult woman tends heavy powered armour on a stand like a beloved horse | Figuren: Bruno Salas, Carmen Ruiz | Datei: `bilder/abschnitte-band3/abschnitt-018.webp`
+- Abschnitt 19 — Motiv: crowded loud ship mess dinner, two lieutenants at opposite ends of long table, cook serving, guests among crew | Figuren: Lucia Ferrer, Tobias Rehn, Elena Quintana, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-019.webp`
+- Abschnitt 20 — Motiv: adult officer speaking honestly across dinner table to sceptical adult man who reluctantly takes a spoon | Figuren: Mara Voss, Bruno Salas, Lucia Ferrer | Datei: `bilder/abschnitte-band3/abschnitt-020.webp`
+- Abschnitt 21 — Motiv: adult officer carrying her plate to far end of mess table, crew watching, calm lieutenant waiting | Figuren: Mara Voss, Tobias Rehn | Datei: `bilder/abschnitte-band3/abschnitt-021.webp`
+- Abschnitt 22 — Motiv: adult officer washing plates beside cook at stove, steam, honest quiet after argument | Figuren: Mara Voss, Elena Quintana | Datei: `bilder/abschnitte-band3/abschnitt-022.webp`
+- Abschnitt 23 — Motiv: adult father talking openly at mess table to adult armoured woman, spoon offered, no children shown, vulnerability | Figuren: Denis Adeyemi, Carmen Ruiz | Datei: `bilder/abschnitte-band3/abschnitt-023.webp`
+- Abschnitt 24 — Motiv: young adult woman laughing too loudly to cover fear at dinner table, young man whispering beside her | Figuren: Nadia Okafor, Pablo Reyes | Datei: `bilder/abschnitte-band3/abschnitt-024.webp`
+- Abschnitt 25 — Motiv: printed paper list on kitchen table in morning, four adults counting points, coffee, seven missing | Figuren: Lina Park, Denis Adeyemi, Elena Quintana, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-025.webp`
+- Abschnitt 26 — Motiv: Corregidor crew in orange grey corridor with tools coffee sarcasm, lieutenant introducing her ex-husband | Figuren: Lucia Ferrer, Bruno Salas, Nadia Okafor, Ilya Sorokin, Carmen Ruiz | Datei: `bilder/abschnitte-band3/abschnitt-026.webp`
+- Abschnitt 27 — Motiv: Bakunin crew in black white red chapel corridor with candles and weapons, young idealist presented | Figuren: Tobias Rehn, Pablo Reyes, Inés Duarte, Vera Antonova, Anselm Vogt | Datei: `bilder/abschnitte-band3/abschnitt-027.webp`
+- Abschnitt 28 — Motiv: elderly adult sniper making tea ritual, two cups though alone, night window, memory of absent quartermaster | Figuren: Ruth Kaminski, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-028.webp`
+- Abschnitt 29 — Motiv: adult hacker workshop like a brain outside, cables screens bed in corner, photo of a woman not hidden | Figuren: Rafael Nulo Ibáñez, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-029.webp`
+- Abschnitt 30 — Motiv: adult doctor-priest examining adult woman's bad knee in medbay smelling of disinfectant and candle wax | Figuren: Miriam Kade, Carmen Ruiz | Datei: `bilder/abschnitte-band3/abschnitt-030.webp`
+- Abschnitt 31 — Motiv: Nomad captain showing officer routes ports repair lists and ship debts on bridge screens | Figuren: Solana Reyes, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-031.webp`
+- Abschnitt 32 — Motiv: cook setting down heavy pot, speaking of a paper quartermaster book, kitchen tension | Figuren: Elena Quintana, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-032.webp`
+- Abschnitt 33 — Motiv: workshop repair scene, adult man fixing pump, woman holding armour, young woman handing tools, confession | Figuren: Bruno Salas, Carmen Ruiz, Lina Park | Datei: `bilder/abschnitte-band3/abschnitt-033.webp`
+- Abschnitt 34 — Motiv: adult ex-monk sniper at upper deck window under stars, misquoting psalms, quiet humour | Figuren: Ilya Sorokin, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-034.webp`
+- Abschnitt 35 — Motiv: young adult man standing on bridge where he should not, captain aunt letting him, star routes | Figuren: Pablo Reyes, Solana Reyes | Datei: `bilder/abschnitte-band3/abschnitt-035.webp`
+- Abschnitt 36 — Motiv: adult quartermaster eating soup at night in wife's kitchen, confessing list of fourteen names, ship asleep | Figuren: Mario Quintana, Elena Quintana | Datei: `bilder/abschnitte-band3/abschnitt-036.webp`
+- Abschnitt 37 — Motiv: guest cabin at night, officer awake, paper writing scratch through wall, ship pumps and distant music | Figuren: Mara Voss, Denis Adeyemi, Lina Park | Datei: `bilder/abschnitte-band3/abschnitt-037.webp`
+- Abschnitt 38 — Motiv: adult man writing names slowly in paper notebook with dates and families, lamplight cabin | Figuren: Denis Adeyemi | Datei: `bilder/abschnitte-band3/abschnitt-038.webp`
+- Abschnitt 39 — Motiv: three young adults with cold tea in mess at night admitting fear honestly | Figuren: Lina Park, Nadia Okafor, Pablo Reyes | Datei: `bilder/abschnitte-band3/abschnitt-039.webp`
+- Abschnitt 40 — Motiv: adult officer night video call to brother in pyjamas with trembling hand on table, tender | Figuren: Mara Voss, Tomas Voss | Datei: `bilder/abschnitte-band3/abschnitt-040.webp`
+- Abschnitt 41 — Motiv: adult ex-partners sitting side by side among real candles in chapel, faith and doubt | Figuren: Miriam Kade, Tobias Rehn | Datei: `bilder/abschnitte-band3/abschnitt-041.webp`
+- Abschnitt 42 — Motiv: adult mother at small cabin doorway with storybook, ex-husband standing half in half out, no child shown, empty small bed | Figuren: Lucia Ferrer, Bruno Salas | Datei: `bilder/abschnitte-band3/abschnitt-042.webp`
+- Abschnitt 43 — Motiv: chalk writing shapes without readable letters on mess wall, crew gathering before coffee, morning argument | Figuren: Inés Duarte, Lucia Ferrer, Tobias Rehn | Datei: `bilder/abschnitte-band3/abschnitt-043.webp`
+- Abschnitt 44 — Motiv: adult lieutenant mother standing to address crowded mess table, order through food and names | Figuren: Lucia Ferrer | Datei: `bilder/abschnitte-band3/abschnitt-044.webp`
+- Abschnitt 45 — Motiv: calm adult lieutenant standing with empty hands addressing mess, conscience and abort order | Figuren: Tobias Rehn | Datei: `bilder/abschnitte-band3/abschnitt-045.webp`
+- Abschnitt 46 — Motiv: adult officer and cook serving bowls to whole crew, wet hands full pot, knowing names and preferences | Figuren: Mara Voss, Elena Quintana | Datei: `bilder/abschnitte-band3/abschnitt-046.webp`
+- Abschnitt 47 — Motiv: adult officer standing at mess table confessing honestly to Nomad crew, no insignia, courage | Figuren: Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-047.webp`
+- Abschnitt 48 — Motiv: adult Sin-Eater sniper sitting still in chapel corridor, large rifle across knees, praying waiting, guilt | Figuren: Anselm Vogt | Datei: `bilder/abschnitte-band3/abschnitt-048.webp`
+- Abschnitt 49 — Motiv: adult hacker rushing into mess with dark screens and fear, adult woman shadow behind holding a button | Figuren: Rafael Nulo Ibáñez, Vera Antonova | Datei: `bilder/abschnitte-band3/abschnitt-049.webp`
+- Abschnitt 50 — Motiv: bridge routes like irreversible decisions, official audit message glow without readable text, captain and officer | Figuren: Solana Reyes, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-050.webp`
+- Abschnitt 51 — Motiv: elderly adult sniper at window with disassembled rifle case, stars without prices, forty-eight hours | Figuren: Ruth Kaminski | Datei: `bilder/abschnitte-band3/abschnitt-051.webp`
+- Abschnitt 52 — Motiv: adult hacker showing warning on three screens, adult woman close behind holding button, fear of auditor | Figuren: Rafael Nulo Ibáñez, Vera Antonova, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-052.webp`
+- Abschnitt 53 — Motiv: workshop securing pumps doors armour tools, adult woman with stiff knee checking heavy armour | Figuren: Bruno Salas, Carmen Ruiz | Datei: `bilder/abschnitte-band3/abschnitt-053.webp`
+- Abschnitt 54 — Motiv: cook calling young mother from kitchen, officer beside, endless soup pot, audit deadline fear | Figuren: Elena Quintana, Yara Solano, Mara Voss | Datei: `bilder/abschnitte-band3/abschnitt-054.webp`
+- Abschnitt 55 — Motiv: official sealed audit message glow over bridge table without readable text, adults reading deadline, dread | Figuren: Mara Voss, Solana Reyes, Elena Quintana | Datei: `bilder/abschnitte-band3/abschnitt-055.webp`
+- Abschnitt 56 — Motiv: night kitchen, fifteenth plate set before officer, cook saying eat, absent man's chair, hope and price | Figuren: Mara Voss, Elena Quintana | Datei: `bilder/abschnitte-band3/abschnitt-056.webp`
+
+## Prüfung
+
+- 56/56 Einzelbilder per PIL geöffnet (siehe Bericht), keine korrupte Datei.
+- Ehrlich: nicht jedes Bild endgeprüft; Abweichungen in Figurenähnlichkeit, Händen, Panelgrenzen und möglichem Pseudo-Text sind möglich und vor Druck zu sichten.

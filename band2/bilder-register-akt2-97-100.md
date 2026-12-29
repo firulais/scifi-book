@@ -1,0 +1,12 @@
+# Bilder-Register — Band 2 „Paper Flag“, Akt 2, Abschnitte 97–100
+
+Stand: 2026-12-28. Stil: farbige Anime-realistische Sci-Fi-Illustration (eigene Figuren), weites 16:9-Format, Shinju/Siedlung/Hangar, kein lesbarer Text, keine Logos. Ablage: `bilder/abschnitte-band2/abschnitt-<Nr>.webp`, max. 1000 px breit, WebP Qualität 80 (PIL). Referenzbilder aus `bilder/referenz/*.webp` je Figur mitgegeben, sequenziell einzeln generiert. Alle Figuren erwachsen. Sichtprüfung aller 4 Bilder erfolgt; PIL-Prüfung (Format/Größe/verify) bestanden. Nicht hochgeladen/committet.
+
+| Abschnitt | Datei | Maße / Größe | Prompt-Kurzform | Bildunterschrift | Figuren im Bild |
+|---|---|---|---|---|---|
+| 097 | `abschnitt-097.webp` | 1000×562, 81.696 B | Mara mit Wasserbecher, Lina und Rin warten im Schatten vor geschlossener Hangartür; Ältester auf Stuhl, Lehrer mit Stange, Frau mit rotem Tuch und leuchtendem Comlog daneben | Geschichte sah meistens so aus: Warten im Schatten, mit Wasser in der Hand. | Mara Voss, Lina Park, Rin Hoshino, Ältester, Lehrer, Frau mit rotem Tuch |
+| 098 | `abschnitt-098.webp` | 1000×562, 99.644 B | Rat am Tisch: Ältester und Lehrer als Teil der Runde, Namensstange an der Wand; Tanabe erklärt, Cross und Reiko schreiben, Mara hört zu; Karten/Papiere nur abstrakt | „Streichen Sie ihn. Nicht ändern. Streichen.“ — Aus einer Besprechung wurde ein Rat. | Mara Voss, Akari Tanabe, Vivian Cross, Reiko Amamiya, Ältester, Lehrer |
+| 099 | `abschnitt-099.webp` | 1000×562, 130.096 B | Zeremonie im Hangar: zwei schlichte Fahnen auf gleicher Höhe, Tanabe am Mikrofon, Claire unterschreibt, Kenjiro steht wie eine Säule, Mara in Reihe zwei, Mei-Lin sieht zu, Frau mit rotem Tuch weint | Zwei Fahnen, eine Höhe. „Die Gäste des Kaisers sind heute zu Gastgebern geworden.“ | Akari Tanabe, Mara Voss, Kenjiro Sato, Claire Vasseur, Mei-Lin Zhao, Siedler |
+| 100 | `abschnitt-100.webp` | 1000×562, 118.332 B | Abendessen in der Kaserne an langen Tischen ohne Kameras: Tanabe in der Mitte im Gespräch mit Mara, Daichi lacht, Yuna lacht frei, Shohei gießt Wasser wie Wein, Hana erzählt | „Heute haben wir eine Flagge aus Papier in Stoff verwandelt.“ | Akari Tanabe, Mara Voss, Daichi Mori, Yuna Kisaragi, Shohei Iwata, Hana Fujiwara |
+
+Anmerkungen: 099 wurde neu generiert, weil die Erstfassung Kinder in der Menge und emblemartige Fahnen zeigte; Endfassung nur Erwachsene, schlichte Fahnen ohne Logos. 097/098/100 enthalten nur abstrakte, nicht lesbare Markierungen auf Karten/Papieren/Bannern.

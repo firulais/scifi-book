@@ -299,22 +299,42 @@ Instrumental oder fast ohne Gesang, keine plötzlichen Lautstärke-Sprünge, ehe
 - M-02 entschieden: Ambient im Hörbuch-Spieler, Spotify-Embeds auf der Roman-Seite je Akt.
 - M-03: 30-Sekunden-Vorschau für Besucher ohne Spotify akzeptabel, oder ist das ein K.-o. für Spotify?
 
-## Token- und Größenrechnung Haupttrack (2026-12-28)
+## Hörbuch-Bereich im Web: Gestaltung (Konzept, Rinaldo 2026-12-28)
 
-- Haupttrack Band 1: 100 Default-Abschnitte, 25.299 Wörter
-  Haupttext, etwa 152.000 Zeichen, grob 35.000 Token Text,
-  etwa 2,7 Stunden Audio bei normalem Tempo.
-- **Lokaler Build bei Rinaldo mit `build.bat` (edge-tts/piper):
-  0 Token/Credits bei Muse.** Das ist der vereinbarte Weg.
-- Erzeugung bei Muse: Text-Eingabe grob 35.000 Token, Audio-
-  Ausgabe ist der größere Teil; wie Muse Audio gegen das
-  Kontingent rechnet, wird nicht als exakte Token-Zahl angezeigt.
-  Schätzung: deutlich mehr als der Text, weit unter dem
-  Restkontingent. Keine Zusage ohne Messung an einem Abschnitt.
-- Auflösung/Bitrate ändert die Token fast nicht, sie hängt an
-  Text und Spieldauer. Bitrate entscheidet die Dateigröße:
-  32 kbit/s mono etwa 39 MB, 48 kbit/s etwa 59 MB, 64 kbit/s
-  etwa 78 MB für den ganzen Haupttrack. Für Sprache reichen
-  32 bis 48 kbit/s mono.
-- Gilt sinngemäß auch für Band 2 Paper Flag und Folgebände:
-  Haupttrack zuerst, lokal bauen, Bitrate klein halten.
+Nur Konzept, noch keine Umsetzung. Anlass: Die Hörbuch-Dateien erscheinen nach dem `build_all.bat`-Push im Repository, aber im Web gibt es noch keinen eigenen Hörbuch-Bereich, der sie als Ganzes zeigt.
+
+### Grundsatz für Leser
+Lesertexte, kein internes Konzept. Der Leser will wissen: Welche Geschichte kann ich hören, wer spricht, wie lange dauert sie, ist sie fertig, wo tippe ich drauf. Keine Begriffe wie Phase 1/2, Haupttrack-Produktion, Piper, Cache oder build_all auf der Seite.
+
+### Eigene Übersichtsseite `hoerbuch-uebersicht.html`
+- Titel: „Hörbücher“. Ein Satz: „Vier Geschichten, vier Stimmen. Lass sie einfach laufen oder entscheide selbst, wie es weitergeht.“
+- Vier Karten, je Band/Track eine, in Reihenfolge Band 1 PanO, Band 1 Shasvastii, Band 2, Band 3:
+  - Band 1 · Open or Burn · PanO Track — Stimme Thorsten — ca. 2,5 Std. Hauptgeschichte, alle Wege hörbar — Stand: fertig / wird gerade vertont — Knopf „Online hören“ → `hoerbuch.html`
+  - Band 1 · Open or Burn · Shasvastii-Track — Stimme Kerstin — ca. 2,5 Std. — Stand wie oben — „Online hören“ → `hoerbuch-shasvastii.html`
+  - Band 2 · Paper Flag — Stimme Ramona — ca. 2,6 Std. — Stand — „Online hören“ → `hoerbuch2.html`
+  - Band 3 · Two Lieutenants — Stimme Karlsson — ca. 2,7 Std. — Stand — „Online hören“ → `hoerbuch3.html`
+- Jede Karte: Titelbild des Bands, ein Satz Geschichte für Leser, Stimme, Dauer, Stand, ein Knopf. Keine weiteren Knöpfe, keine Download-Liste einzelner MP3s.
+- Stand ehrlich und einfach: „Fertig zum Hören“ oder „Wird gerade vertont“. Kein Prozentbalken, keine Abschnittszahlen auf der Karte.
+
+### Startseite
+- Die vier Hörbuch-Karten in den Band-Blöcken bleiben, bekommen aber Stimme, Dauer und Stand dazu, z. B. „Stimme: Thorsten · ca. 2,5 Std. · Fertig zum Hören“.
+- Zusätzlich im Reihenweit-Block eine Karte „Hörbücher“ mit Link auf die Übersicht, wie Charaktere und Zeitlinie. Ein Satz: „Vier Geschichten, vier Stimmen — einfach laufen lassen oder selbst entscheiden.“
+
+### Navigation
+- Statt vier einzelner Punkte „1 Hörbuch / 2 Hörbuch / 3 Hörbuch / Shas Hörbuch“ nur noch ein Punkt „Hörbücher“ auf die Übersicht. Navigation wird kürzer und bleibt am Handy lesbar.
+- In jedem Spieler oben kleine Band-Auswahl: 1 PanO · 1 Shasvastii · 2 · 3, aktiver farbig, damit man ohne Umweg wechseln kann.
+
+### Spieler je Band
+- Bleibt wie gebaut: ein Spieler je Band/Track, Auto weiter, Entscheidungen, Text mitlesen, Figuren, Auswirkungen, Musik.
+- Kopf des Spielers zeigt Band, Track, Stimme und Dauer, z. B. „Band 2 · Paper Flag — Stimme Ramona“.
+- Fehlt Audio noch (vor dem Push), sagt der Spieler ehrlich „Dieses Hörbuch wird gerade vertont“ statt leerer Fehler.
+
+### Dateien erscheinen automatisch
+- Nach `build_all.bat` und Push liegen Audios unter `docs/assets/audio/` (Band 1), `band2/`, `band3/`, `shasvastii/` und die Spieler verweisen darauf. Kein Handgriff an der Seite nötig: Karte und Spieler funktionieren, sobald die Dateien da sind.
+- Stand auf Karten/Übersicht wird beim Bau aus den vorhandenen Audios abgeleitet (alle Abschnitte da = „Fertig zum Hören“, sonst „Wird gerade vertont“), nicht von Hand gepflegt. So stimmt er nach jedem Push von selbst.
+- Folgebände: neue Karte in Übersicht und Band-Block, eigene Stimme, gleiches Muster.
+
+### Offene Fragen
+- HB-W01: Übersicht als eigene Seite wie oben, oder nur Karten auf der Startseite? Empfehlung: eigene Seite, Navigation kürzer.
+- HB-W02: Dauer als „ca. 2,5 Std.“ Hauptgeschichte, oder zusätzlich „alle Wege ca. 8 Std.“? Empfehlung: nur Hauptgeschichte, Rest überfordert.
+- HB-W03: Stand automatisch aus Audios ableiten wie oben? Empfehlung: ja.

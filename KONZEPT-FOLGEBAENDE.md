@@ -39,8 +39,9 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 - Nummerierte Abschnitte, fünf Akte, Entscheidungen als Verzweigung.
   Graphprüfung: alle Abschnitte erreichbar, keine Sprünge ins Leere.
 - Würfel nur an Kipppunkten, Wirkung nur auf die Missionslage
-  (Information, Figur, Ausrüstung, Zielzahl), nie direkt auf die
-  Textverzweigung. Ohne Würfel lesbar.
+  (Information, Figur, Ausrüstung, Vorteil +3 auf WIP, höchstens +6;
+  Alarm −3 je Stufe über 1; keine festen Erschwernisse), nie direkt
+  auf die Textverzweigung. Ohne Würfel lesbar.
 - Zwei Teams, immer beide Sichten. Beide mit Menschen, Zielen, Preisen;
   kein Team nur Zielscheibe. Nebenfraktionen als Auto-Player mit
   eigenem Ziel, Information, Preis und Zügen.
@@ -240,3 +241,76 @@ Auftrag, Ziel, was sie zu verlieren hat, Preis. Kein gemeinsames
 „Briefing — zweite Sicht“, keine Seite nur als Anhang der anderen.
 Spoiler-Regeln der Tracks gelten auch im Briefing. Gilt für alle
 Folgebände von Anfang an, HTML und PDF gleich.
+
+## Missionsziele abhaken (Rinaldo 2026-12-29)
+Jedes Missionsziel einzeln abhakbar, Punkte maschinell zählbar:
+Ziele in der Missionsbuch-.md als strukturierte Liste
+(`- ☐ Text — N Punkte`), HTML baut daraus Kästchen je Seite
+getrennt, PDF zeigt dieselben Kästchen leer zum Ankreuzen.
+Classified verdeckt wählen (eigenes oder Alternativ), erst am
+Ende aufdecken und abhaken, 1 Punkt. Abhaken zählt sofort als
+Zwischenstand; erst „Mission abgeschlossen“ zählt für Kampagne
+(max. 11 je Mission, 55 je Band, Wertung 44–55 / 28–43 /
+unter 28) und trägt ins Zustandsblatt ein, händisch änderbar,
+kein Doppelzählen. Solo bleibt die Gegenseite leer =
+nicht gespielt. Speicher im Browser wie Gelesen, Export/Import
+zusammen mit dem Zustandsblatt. Details
+KONZEPT-MISSIONSZIELE-ABHAKEN.md. Gilt für alle Folgebände
+von Anfang an, HTML und PDF gleich.
+
+## Würfelrichtung (Rinaldo 2026-12-29)
+
+- Überall wie in Infinity: **W20 ≤ WIP der Figur**, nie „mindestens Zielzahl“.
+- Jedes passende Gespräch/jede Information/jede zusätzliche Figur: **+3 auf WIP, höchstens +6**. Je Alarmstufe über 1: **−3**.
+- **Keine festen Erschwernisse und keine festen Zielzahlen:** Die Mission schreibt keine Probe als WIP−3, WIP−6 oder WIP+3 vor. Schwierigkeit entsteht nur aus Lage und Vorbereitung — fehlende Vorteile, Alarmstufe, Preis des Fehlschlags —, nie aus einer festen Zahl an der Probe.
+- Jede Mission bekommt einen Abschnitt „Mission N am Tisch“: je Ziel wer, welche Aktion, welcher Wurf, wann erfüllt; Classified prüfbar formuliert. Hausregeln als solche kennzeichnen.
+
+## Learnings Missionen am Tisch (Rinaldo 2026-12-29, Feedback Mission 1–5 Band 1)
+
+Aus der Prüfung aller fünf Missionen Band 1, gilt für jeden Folgeband
+von Anfang an, nicht erst nachträglich korrigieren:
+
+- **Ziele auf der Mittellinie, Balance zuerst:** Kein Ziel, kein
+  Sekundärziel und kein Vorteil-Marker liegt in oder wenige Zoll vor
+  nur einer Aufstellungszone. Alle Ziele auf bzw. nahe der
+  Mittellinie, von beiden Zonen gleich weit (Band 1: 12″/30 cm je
+  Seite). Abstände auf der SVG-Karte nachmessen (20 px = 1″), nicht
+  schätzen. Ein Ziel nahe einer Zone ist geschenkte Punkte und
+  kippt die Mission.
+- **„Mission N am Tisch“ je Mission:** Tabelle je Ziel mit wer,
+  welche Aktion (kurz/lang, Basenkontakt oder Reichweite), welcher
+  Wurf (oder keiner) und wann genau erfüllt (meist Ende Runde 3).
+  Auch Classified und Alternativ so. Kein Ziel ohne diese vier
+  Angaben; Geschichte und Briefing ersetzen die Tabelle nicht.
+- **Kein geschenkter Punkt:** Kein Ziel und kein Classified ist
+  automatisch, immer oder durch bloßes Nichtstun erfüllt. Prüfen:
+  „oder“-Formulierungen, die beide Fälle abdecken, Eintrag ins
+  Zustandsblatt allein, Nicht-Bewegen eines Markers. Erfüllt nur
+  durch Handlung am Tisch plus definierte Endbedingung; wer nichts
+  tut, punktet nicht (z. B. unbewegter Marker nur, wenn eigenes
+  Team als einziges nahe steht).
+- **Vorteile gleich viele je Seite:** Jede Seite kann gleich viele
+  Vorteile (+3, höchstens +6) sammeln, jeder Vorteil mit genauer
+  Aktion, Ort/Marker und Zeitpunkt erklärt — keine Vorteil-Liste
+  nur für eine Seite, kein Vorteil ohne Weg, ihn zu bekommen.
+  Kampagnen-Vorteile aus Vormissionen aufzählen und Einzelspiel-
+  Standard ohne Kampagne nennen.
+- **Würfel W20 ≤ WIP:** wie oben, in allen Bänden einheitlich,
+  keine festen Zielzahlen, keine festen Erschwernisse, kein
+  „mindestens“. Nur Vorteile (+3, höchstens +6) und Alarm
+  (−3 je Stufe über 1) verändern den WIP-Wert. Fehlschlag-Folgen
+  (Wiederholung mit neuem Befehl, Alarmstufe +1) je Wurf festlegen.
+- **Classified prüfbar:** Bedingung am Tisch beobachtbar formulieren
+  (wer, welche Aktion, wo, Sichtlinie/Kontakt, Zeitpunkt), nicht
+  als Haltung oder Eintrag. Alternativ-Classified ebenso.
+  Auto-Player/Zivilisten: Marker auf der Karte, Aktion und Wirkung
+  im Spiel definiert oder streichen; jede genannte Person steht auf
+  der Karte und in der Zivilistenliste.
+- **Karte und Text gleich:** Jeder Marker auf der Karte hat eine
+  Regel im Text, jede Regel mit Ort hat einen Marker auf der Karte;
+  keine Doppel-Marker für dasselbe Ziel, keine Marker ohne Regel.
+  Aufstellungstext und Kartenbeschreibung nach jeder Kartenänderung
+  mitziehen, alle SVG-Kopien synchron halten. Abnahme je Mission:
+  kein Ziel in einer Zone, jedes Ziel wer/Aktion/Wurf/erfüllt,
+  kein geschenkter Punkt, Vorteile gleich, Karte = Text. Testspiel:
+  Anfänger spielt die Mission ohne Rückfragen.

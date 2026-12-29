@@ -1,0 +1,64 @@
+# Bilder Akt 4 — Band 1 Shasvastii-Track (Abschnitte 169–224)
+
+Stil: Hochformat, farbig Anime-Sci-Fi / Infinity-Stil, eigene Figuren, kein Text/Logo/Schrift im Bild (Bildschirme/Papiere leer/abstrakt, Befehlszeichen nur als abstrakte Lichtlinien). Manuskript: `band1-shasvastii/manuskript/akt4.md`. Ablage: `bilder/abschnitte-band1-shasvastii/abschnitt-169.webp` bis `abschnitt-224.webp`, WebP, je 750×1000 px (Hochformat, lange Seite 1000 px), Qualität 82. Referenzbilder aus `bilder/referenz/` (`sshae.webp`, `vorn.webp`, `ithil.webp`, `samenwaechter.webp` für Othae) bei jeder Generierung mitgegeben. Erzeugt als 14 Hochformat-Tafeln à 2×2 Panels (`bilder/abschnitte-band1-shasvastii/roh-akt4/tafel-169-172.webp` bis `tafel-221-224.webp`, je 1536×2048, Generator-JSON daneben), Panels einzeln ausgeschnitten (4 px Randabzug gegen die Stege) und auf 750×1000 normalisiert. Nichts hochgeladen.
+
+**Stand: 169–224 fertig (56/56).** Sichtprüfung aller 56 auf vier Kontaktbögen: Motive insgesamt getroffen, kein lesbarer Text und keine Logos erkennbar. Abweichungen ehrlich: Ithil wirkt referenzbedingt sehr jung/klein (Referenz `ithil.webp`), trotz Erwachsenen-Vorgabe im Prompt — vor Druck prüfen. Menschen (Soldaten, Kurier, Markt) sind generisch/fern und ohne eigene Referenzen; Vaess (179, 210) und Kharvok-Druck (183) nur als Erinnerung/Schatten. Einzelne Panels weichen im Detail ab (u. a. 197 Kapsel eher schreinartig, 210 Vaess als große goldene Erinnerungsgestalt, 220 Pfosten eher Kasten, 224 Anlage/Tor dominant, Menschen kaum erkennbar). Figurenähnlichkeit zu den Referenzen ist modellbedingt annähernd. PIL-Prüfung (erneutes Öffnen und `verify()`) für alle 56 Dateien bestanden.
+
+| Abschnitt | Datei | Status | Maße | Motiv / Prompt-Kurzform | Figuren |
+|---|---|---|---|---|---|
+| 169 | `bilder/abschnitte-band1-shasvastii/abschnitt-169.webp` | fertig | 750×1000 | Sshae liest den stimmlosen Befehl am Handgelenk, Othae zählt Samen, Ithil fragt, Vorn im Schatten | Sshae, Othae (Samenwächter), Ithil, Vorn |
+| 170 | `bilder/abschnitte-band1-shasvastii/abschnitt-170.webp` | fertig | 750×1000 | Othae spricht die Namen der Toten, Ithil hört scheinbar schlafend zu, Phiole im grauen Licht | Othae, Ithil |
+| 171 | `bilder/abschnitte-band1-shasvastii/abschnitt-171.webp` | fertig | 750×1000 | Weg durch den Dschungel, Ithil fragt ihren Vater nach Name und Samen, Sshae voran, Vorn verborgen | Ithil, Othae, Sshae, Vorn |
+| 172 | `bilder/abschnitte-band1-shasvastii/abschnitt-172.webp` | fertig | 750×1000 | Sshae untersucht die Befehlszeichen am Handgelenk wie eine Wunde, Othae und Ithil dahinter | Sshae, Othae, Ithil |
+| 173 | `bilder/abschnitte-band1-shasvastii/abschnitt-173.webp` | fertig | 750×1000 | Vorn wartet am alten Baum auf die ausbleibende Nachricht, hohler Pfosten fern, Sshae nähert sich, Othae berührt den Stamm | Vorn, Sshae, Othae |
+| 174 | `bilder/abschnitte-band1-shasvastii/abschnitt-174.webp` | fertig | 750×1000 | Othae packt und verbirgt den Schmerz, Ithil fordert Fürsorge, großer Käfer auf einem Ast | Othae, Ithil |
+| 175 | `bilder/abschnitte-band1-shasvastii/abschnitt-175.webp` | fertig | 750×1000 | Essen um fünf Uhr, Sshae zeichnet den Plan in feuchte Erde, Phiole daneben, Vorn erhält den größeren Teil | Sshae, Othae, Vorn, Ithil |
+| 176 | `bilder/abschnitte-band1-shasvastii/abschnitt-176.webp` | fertig | 750×1000 | Othae lehrt Ithil die Namen, ihre Hand auf dem Samenbeutel, seine Hand kurz darüber | Othae, Ithil |
+| 177 | `bilder/abschnitte-band1-shasvastii/abschnitt-177.webp` | fertig | 750×1000 | Sshae am Stamm, Gedanke ans ferne Kind, Othae daneben, drei abstrakte Lichtpunkte | Sshae, Othae |
+| 178 | `bilder/abschnitte-band1-shasvastii/abschnitt-178.webp` | fertig | 750×1000 | Vorn liest die Stadt wie Wetter und zeigt die zu leichte Spur, Zelle hört zu | Vorn, Sshae, Ithil, Othae |
+| 179 | `bilder/abschnitte-band1-shasvastii/abschnitt-179.webp` | fertig | 750×1000 | Erinnerung: Vaess trägt einen Verwundeten, Othae die Samen, brennender Korridor fern | Othae, Vaess (Erinnerung) |
+| 180 | `bilder/abschnitte-band1-shasvastii/abschnitt-180.webp` | fertig | 750×1000 | Ithil übt Menschensprache an einem Baum und lacht, Regenphiole, Othae korrigiert | Ithil, Othae |
+| 181 | `bilder/abschnitte-band1-shasvastii/abschnitt-181.webp` | fertig | 750×1000 | Kreis der Zelle, Phiole auf feuchter Erde neben verwischter Zeichnung, Frage, was gerettet werden darf | Sshae, Vorn, Ithil, Othae |
+| 182 | `bilder/abschnitte-band1-shasvastii/abschnitt-182.webp` | fertig | 750×1000 | Sshae verbrennt die zweite Hälfte der Botschaft über kleiner Flamme, erste Hälfte bleibt | Sshae, Ithil, Othae |
+| 183 | `bilder/abschnitte-band1-shasvastii/abschnitt-183.webp` | fertig | 750×1000 | Tarnung zweimal prüfen im Regen, Kharvok nur als ferner Druck/Schatten | Sshae, Vorn, Ithil, Othae |
+| 184 | `bilder/abschnitte-band1-shasvastii/abschnitt-184.webp` | fertig | 750×1000 | Othae legt die kleinste Phiole in Ithils offene Hand und schließt ihre Finger darum | Othae, Ithil |
+| 185 | `bilder/abschnitte-band1-shasvastii/abschnitt-185.webp` | fertig | 750×1000 | Sshae und Ithil prüfen den Weg zum Dschungelrand Schritt für Schritt, Urteil statt Gehorsam | Sshae, Ithil |
+| 186 | `bilder/abschnitte-band1-shasvastii/abschnitt-186.webp` | fertig | 750×1000 | Vorn bereitet die Tarnung vor und summt falsch, Ithil neckt ihn, Othae und Sshae bereit | Vorn, Ithil, Othae, Sshae |
+| 187 | `bilder/abschnitte-band1-shasvastii/abschnitt-187.webp` | fertig | 750×1000 | Dschungelrand, hohler Pfosten, drei Menschen in der Mulde, Zelle vierzig Meter tiefer im Grün | Zelle, drei Menschen fern |
+| 188 | `bilder/abschnitte-band1-shasvastii/abschnitt-188.webp` | fertig | 750×1000 | Ithil beobachtet die junge Soldatin, die Atemzüge zählt und bleibt, Sshae daneben | Ithil, Sshae, Soldatin fern |
+| 189 | `bilder/abschnitte-band1-shasvastii/abschnitt-189.webp` | fertig | 750×1000 | Vorn unsichtbar in der Regenlücke, dritte Spur, lautloses Zeichen an Sshae | Vorn, Sshae |
+| 190 | `bilder/abschnitte-band1-shasvastii/abschnitt-190.webp` | fertig | 750×1000 | Othae hält die Phiole und übt Loslassen, Ithil flüstert, Menschen fern in der Mulde | Othae, Ithil, Menschen fern |
+| 191 | `bilder/abschnitte-band1-shasvastii/abschnitt-191.webp` | fertig | 750×1000 | Sshae erkennt in der großen Frau mit ruhiger Stimme eine Anführerin, Othae und Ithil daneben | Sshae, Othae, Ithil, Anführerin fern |
+| 192 | `bilder/abschnitte-band1-shasvastii/abschnitt-192.webp` | fertig | 750×1000 | Othae wiegt Samenbeutel gegen Gegenwart, Zelle und Menschen fern, Motorlichter | Othae, Zelle, Menschen fern |
+| 193 | `bilder/abschnitte-band1-shasvastii/abschnitt-193.webp` | fertig | 750×1000 | Kurier in zu großer Regenjacke am hohlen Pfosten, zitternde Hände, beide Teams beobachten | Kurier, Zelle verborgen, Menschen fern |
+| 194 | `bilder/abschnitte-band1-shasvastii/abschnitt-194.webp` | fertig | 750×1000 | Ithil und junge Soldatin sehen einander durch Regen und Grün, keine Waffe erhoben | Ithil, Soldatin, Sshae fern |
+| 195 | `bilder/abschnitte-band1-shasvastii/abschnitt-195.webp` | fertig | 750×1000 | Vorn liest Schlammspur und drei Striche in der Rinde, mittlerer kürzer | Vorn |
+| 196 | `bilder/abschnitte-band1-shasvastii/abschnitt-196.webp` | fertig | 750×1000 | Othae legt die Phiole in die zweite Kammer des Pfostens und versiegelt mit Wachs | Othae, Soldatin fern |
+| 197 | `bilder/abschnitte-band1-shasvastii/abschnitt-197.webp` | fertig | 750×1000 | Menschen kopieren die Kapsel statt zu stehlen, Zelle staunt lautlos | Menschen fern, Zelle |
+| 198 | `bilder/abschnitte-band1-shasvastii/abschnitt-198.webp` | fertig | 750×1000 | Othae hält Sshae mit einem Satz auf, Regen über seinem Gesicht, Menschen kopieren fern | Othae, Sshae, Ithil, Menschen fern |
+| 199 | `bilder/abschnitte-band1-shasvastii/abschnitt-199.webp` | fertig | 750×1000 | Zelle hört den Namen durchs Fenster, Vorn liest von den Lippen, kalter Tee und leerer Bildschirm drinnen | Zelle, Menschen drinnen fern |
+| 200 | `bilder/abschnitte-band1-shasvastii/abschnitt-200.webp` | fertig | 750×1000 | Othae spricht den Samennamen richtig bei den Toten, Ithil wiederholt, Sshae schweigt, Vorn summt | Othae, Ithil, Sshae, Vorn |
+| 201 | `bilder/abschnitte-band1-shasvastii/abschnitt-201.webp` | fertig | 750×1000 | Ithil fragt, ob Elias Saren Kinder hatte, fernes warmes Fenster, Othae und Sshae | Ithil, Othae, Sshae |
+| 202 | `bilder/abschnitte-band1-shasvastii/abschnitt-202.webp` | fertig | 750×1000 | Sshae denkt an den geopferten Informanten, Nachtwache mit Othae über der Stadt | Sshae, Othae |
+| 203 | `bilder/abschnitte-band1-shasvastii/abschnitt-203.webp` | fertig | 750×1000 | Vorn hört den falsch ausgesprochenen Namen am Fenster, Notizbuch blanko drinnen, Mond und Boot in der Pfütze | Vorn, Menschen drinnen fern |
+| 204 | `bilder/abschnitte-band1-shasvastii/abschnitt-204.webp` | fertig | 750×1000 | Othae zählt die Samen und spürt die Lücke, Ithils Kopf kurz an seiner Schulter | Othae, Ithil |
+| 205 | `bilder/abschnitte-band1-shasvastii/abschnitt-205.webp` | fertig | 750×1000 | EI-Druck am Morgen, Plan zur Anlage am Fluss, Vorns Zeichen zur dritten Spur | Sshae, Othae, Ithil, Vorn |
+| 206 | `bilder/abschnitte-band1-shasvastii/abschnitt-206.webp` | fertig | 750×1000 | Othae am Pfosten, Kammer leer, drei Striche in der Rinde, Stirn fast am Holz | Othae |
+| 207 | `bilder/abschnitte-band1-shasvastii/abschnitt-207.webp` | fertig | 750×1000 | Ithil hört den Namen falsch auf dem Markt und trägt ihn innerlich richtig, heiße Hände im Schatten | Ithil, Händler/Käufer fern |
+| 208 | `bilder/abschnitte-band1-shasvastii/abschnitt-208.webp` | fertig | 750×1000 | Sshae verweigert den Befehl durch Weiterbeobachten, Anlagenlichter am Dschungelrand | Sshae, Zelle |
+| 209 | `bilder/abschnitte-band1-shasvastii/abschnitt-209.webp` | fertig | 750×1000 | Vorn findet die frische Spur an der Weggabelung, Zeichen an Sshae, Othae daneben | Vorn, Sshae, Othae |
+| 210 | `bilder/abschnitte-band1-shasvastii/abschnitt-210.webp` | fertig | 750×1000 | Othae erzählt Ithil von Vaess, Wache mit Anlage fern, Schulter an Schulter | Othae, Ithil, Vaess (Erinnerung) |
+| 211 | `bilder/abschnitte-band1-shasvastii/abschnitt-211.webp` | fertig | 750×1000 | Drei Tage Warten und Tarnung, Sshae zeichnet die Anlage in feuchte Erde | Zelle |
+| 212 | `bilder/abschnitte-band1-shasvastii/abschnitt-212.webp` | fertig | 750×1000 | Ithil trägt ihren Samen an der Brust und meldet Menschen als Leben statt Fäden | Ithil, Sshae, Othae, Stadt fern |
+| 213 | `bilder/abschnitte-band1-shasvastii/abschnitt-213.webp` | fertig | 750×1000 | Othae meditiert im Regen wie ein Baum, Ithil daneben, Samen an Stein | Othae, Ithil |
+| 214 | `bilder/abschnitte-band1-shasvastii/abschnitt-214.webp` | fertig | 750×1000 | Vorn wartet an der Weggabelung, alte Striche, nichts Neues, Mond und Boot in der Pfütze | Vorn |
+| 215 | `bilder/abschnitte-band1-shasvastii/abschnitt-215.webp` | fertig | 750×1000 | Ithil und Othae am Dschungelrand: Lehre als Behälter, Urteil als Samen, Sshae nähert sich | Ithil, Othae, Sshae |
+| 216 | `bilder/abschnitte-band1-shasvastii/abschnitt-216.webp` | fertig | 750×1000 | Sshae bereitet die Nachricht an die Menschen vor, Ithil fragt, Othae sieht zu | Sshae, Ithil, Othae |
+| 217 | `bilder/abschnitte-band1-shasvastii/abschnitt-217.webp` | fertig | 750×1000 | Nacht vor der Raffination, Entscheidung in feuchter Erde, Anlage fern, Samen an Ithils Brust | Zelle |
+| 218 | `bilder/abschnitte-band1-shasvastii/abschnitt-218.webp` | fertig | 750×1000 | Othae teilt die Samen ein letztes Mal, Ithil hält ihren mit beiden Händen | Othae, Ithil |
+| 219 | `bilder/abschnitte-band1-shasvastii/abschnitt-219.webp` | fertig | 750×1000 | Ithil spricht den Samennamen richtig für die, die ihn falsch aussprechen | Sshae, Ithil, Vorn, Othae |
+| 220 | `bilder/abschnitte-band1-shasvastii/abschnitt-220.webp` | fertig | 750×1000 | Sshae hinterlegt die Nachricht im hohlen Pfosten, Ithil zählt Atemzüge Wache | Sshae, Ithil, Vorn, Othae |
+| 221 | `bilder/abschnitte-band1-shasvastii/abschnitt-221.webp` | fertig | 750×1000 | Vorn liest die letzte Spur vor der Anlage, drei Striche, Regen verwischt sie | Vorn, Sshae, Othae |
+| 222 | `bilder/abschnitte-band1-shasvastii/abschnitt-222.webp` | fertig | 750×1000 | Othae gibt Ithil den letzten nie laut gesprochenen Namen, sie spricht ihn richtig | Othae, Ithil |
+| 223 | `bilder/abschnitte-band1-shasvastii/abschnitt-223.webp` | fertig | 750×1000 | Morgen am Pfosten, Kammer leer, Menschen finden die Nachricht und bleiben zu lange stehen | Zelle, Menschen fern |
+| 224 | `bilder/abschnitte-band1-shasvastii/abschnitt-224.webp` | fertig | 750×1000 | Anlage am Fluss bei Nacht, warmer Container, Tore öffnen sich, Menschen in der Mulde, Zelle im Grün | Zelle, Menschen fern |

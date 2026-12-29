@@ -2,7 +2,7 @@
 
 Nichts hochgeladen. Erzeugt von `band1-shasvastii/baue_shasvastii.py`; nach Fertigstellung fehlender Bilder Bau erneut laufen lassen und Liste neu erzeugen.
 
-Stand: 280 Abschnitte, Haupttrack 100, Bilder 280/280, vollständig, PDF 185 Seiten · 17,9 MB.
+Stand: 280 Abschnitte, Haupttrack 100, Bilder 280/280, vollständig, PDF 189 Seiten · 17,9 MB.
 
 ## HTML/PDF ersetzen bzw. neu (pages-upload/docs/ -> docs/)
 
