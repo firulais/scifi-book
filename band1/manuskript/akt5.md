@@ -2,7 +2,7 @@
 
 *Abschnitte 225–280. Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*So liest du diesen Akt: An jedem Wirbelabschnitt wählst du einen von fünf Wegen. Alle fünf führen zum nächsten Wirbel, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. Zielzahlen sinken durch Informationen und Figuren aus früheren Akten. Am Ende wertest du aus, welche Ausgangsstufe du erreicht hast: Vorschrift, Preis, Samen oder Asche.*
+*So liest du diesen Akt: An jedem Wirbelabschnitt wählst du einen von fünf Wegen. Alle fünf führen zum nächsten Wirbel, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. Vorteile aus früheren Akten geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Am Ende wertest du aus, welche Ausgangsstufe du erreicht hast: Vorschrift, Preis, Samen oder Asche.*
 
 ## 225
 
@@ -372,7 +372,7 @@ Stille. Dann: „Ich habe zu wenig Schlaf und zu viel Wissen, Voss. Bringen Sie 
 
 Das war ein Kompliment, fast. Von Ibarra zählte das.
 
-**Kipppunkt — W20:** Wirf einen W20. Zielzahl 14. Sie sinkt um 2, wenn du das Ledger aus der Klinik ohne Namen kennst (Akt 2), um 2, wenn Rui Almeidas Schuld und Messenger-Spur bekannt sind (Akt 3), um 1, wenn Mei-Lin Zhao dir einen Namen schuldet, um 1, wenn Claire Vasseur am Tisch sitzt. Erreichst du die Zielzahl, gewinnst du Zeit: Die Käufer zögern, Alarmstufe bleibt. Verfehlst du sie, steigt die Alarmstufe um 1 und jemand wird verletzt — notiere wen, aber dein Weg ändert sich nicht. Der Würfel entscheidet die Lage, nie deine Entscheidung.
+**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn du das Ledger aus der Klinik ohne Namen kennst (Akt 2); wenn Rui Almeidas Schuld und Messenger-Spur bekannt sind (Akt 3); wenn Mei-Lin Zhao dir einen Namen schuldet; wenn Claire Vasseur am Tisch sitzt. Gelungen: Du gewinnst Zeit: Die Käufer zögern, Alarmstufe bleibt. Misslungen: Die Alarmstufe steigt um 1 und jemand wird verletzt — notiere wen, aber dein Weg ändert sich nicht. Der Würfel entscheidet die Lage, nie deine Entscheidung.
 
 Mara sah in die Runde: Denis, Lina, Sshae, Vorn, Ithil, Samenwächter, Haddad, Claire, Petra im Wartezimmer, Yara bei Noa. „Wir haben zwanzig Minuten bis Mitternacht. Jeder nimmt eine Aufgabe. Keine Helden. Namen merken.“
 
@@ -714,7 +714,7 @@ Sshae trat aus dem Schatten. „Du hast unsere Namen gesucht.“
 
 „Ich habe sie gefunden, bevor ihr sie getilgt habt. Oder nachdem. Das hängt von eurem Weg ab.“ Er lächelte nicht. „Die Anlage wird sterben oder den Besitzer wechseln. Beides verrät jemanden. Ich bin hier, damit der Verrat einen Namen hat.“
 
-**Kipppunkt — W20:** Wirf einen W20, Zielzahl 13, −2 bei vollständig kopiertem Ledger, −2, wenn Claires Name in Denis' Buch steht, −1, wenn Sshae dir ihre Toten anvertraut hat, −1, wenn Haddad geblieben ist. Erreicht: Der Zeuge wartet, Alarmstufe bleibt. Verfehlt: Alarmstufe +1, jemand wird verletzt oder verraten — notiere wen und wie. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): bei vollständig kopiertem Ledger, wenn Claires Name in Denis' Buch steht, wenn Sshae dir ihre Toten anvertraut hat, wenn Haddad geblieben ist. Gelungen: Der Zeuge wartet, Alarmstufe bleibt. Misslungen: Alarmstufe +1, jemand wird verletzt oder verraten — notiere wen und wie. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
 
 „Dann merken Sie sich gut“, sagte Mara. „Wir fangen jetzt an, ehrlich zu sein. Das wird laut.“
 
@@ -904,7 +904,7 @@ Als sie draußen waren, alle, mit Namen, zählte Denis laut und schrieb jeden au
 
 Danach war es still wie nach Regen: nicht trocken, nur ehrlicher. Die Anlage war zerstört, geflutet, versiegelt, gedächtnislos oder samenstill — je nach deinem Weg, aber sie verkauft heute Nacht keine Namen mehr. Das war der Sieg, und er fühlte sich an wie ein Wartezimmer nach Mitternacht: leer, nass, voller Stühle, auf denen Menschen mit Namen gesessen hatten.
 
-**Kipppunkt — W20:** Wirf einen W20, Zielzahl 12, −2 bei evakuierten Patienten, −1, wenn Petra die Dosen gebracht hat, −1 für Lina und Ithil auf dem Dach, −1, wenn der Samenwächter bei Haddad blieb. Erreicht: Verletzungen, die heilen — mit Namen notieren. Verfehlt: Jemand wird schwer verletzt oder ein Name geht verloren — wen und was es kostet, mit Namen notieren. Kein Tod ohne Namen: Stirbt jemand, gehört der Name in die Gedenkliste und wird ausgesprochen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): bei evakuierten Patienten, wenn Petra die Dosen gebracht hat, für Lina und Ithil auf dem Dach, wenn der Samenwächter bei Haddad blieb. Gelungen: Verletzungen, die heilen — mit Namen notieren. Misslungen: Jemand wird schwer verletzt oder ein Name geht verloren — wen und was es kostet, mit Namen notieren. Kein Tod ohne Namen: Stirbt jemand, gehört der Name in die Gedenkliste und wird ausgesprochen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
 
 Ibarra meldete sich, leise: „Voss. Bericht. In einem Satz, wenn Sie können. In vielen, wenn Sie müssen.“
 

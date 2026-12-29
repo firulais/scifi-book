@@ -2,7 +2,7 @@
 
 *Abschnitte 225–280. Shasvastii-Track. Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*So liest du diesen Akt: An jedem Wirbelabschnitt wählst du einen von fünf Wegen. Alle fünf führen zum nächsten Wirbel, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Tarnung, EI-Druck, Samen, Namen, Verletzung, Schuld, Beziehung, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. Zielzahlen sinken durch Informationen und Figuren aus früheren Akten. Am Ende wertest du aus, welche Ausgangsstufe du erreicht hast: Vorschrift, Preis, Samen oder Asche.*
+*So liest du diesen Akt: An jedem Wirbelabschnitt wählst du einen von fünf Wegen. Alle fünf führen zum nächsten Wirbel, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Tarnung, EI-Druck, Samen, Namen, Verletzung, Schuld, Beziehung, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. Vorteile aus früheren Akten geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Am Ende wertest du aus, welche Ausgangsstufe du erreicht hast: Vorschrift, Preis, Samen oder Asche.*
 
 ## 225
 
@@ -398,7 +398,7 @@ Der EI-Druck hinter Sshaes Augen wurde stärker, ein Hunger, der Ernte flüstert
 
 Die Charge reifte. Die Patienten warteten. Die Käufer kamen näher. Sshae musste ihre Leute stellen, wie man Samen setzt: nicht alle an einen Ort, nicht alle in dieselbe Erde, und mit dem Wissen, dass manche nicht aufgehen würden.
 
-**Kipppunkt — W20:** Wirf einen W20, Zielzahl 12, −2, wenn Vorn das Ledger behalten oder die Käufer markiert hat, −1, wenn Ithil die Patienten kennt, −1, wenn Othae bei Haddad blieb. Erreicht: Die Zelle hält ihre Positionen, Tarnung bleibt. Verfehlt: EI-Druck oder Alarm steigt, jemand wird gesehen — notiere, wer, mit Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage in dieser Halle.
+**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn Vorn das Ledger behalten oder die Käufer markiert hat, wenn Ithil die Patienten kennt, wenn Othae bei Haddad blieb. Gelungen: Die Zelle hält ihre Positionen, Tarnung bleibt. Misslungen: EI-Druck oder Alarm steigt, jemand wird gesehen — notiere, wer, mit Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage in dieser Halle.
 
 **[1]** Ithil hält die Klinikseite, wo sie schon als Botin gesessen hat. [Zustand: Beziehung Ithil/Lina, Gefahr für Ithil] → 244
 
@@ -934,7 +934,7 @@ Als sie draußen waren, alle, mit Namen, zählte Denis laut und schrieb jeden au
 
 Danach war es still wie nach Regen: nicht trocken, nur ehrlicher. Die Anlage war zerstört, geflutet, versiegelt, gedächtnislos oder samenstill — je nach deinem Weg, aber sie verkaufte heute Nacht keine Namen mehr. Das war der Sieg, und er fühlte sich an wie ein Wartezimmer nach Mitternacht: leer, nass, voller Stühle, auf denen Menschen mit Namen gesessen hatten.
 
-**Kipppunkt — W20:** Wirf einen W20, Zielzahl 12, −2 bei evakuierten Patienten, −1, wenn Petra die Dosen gebracht hat, −1 für Ithil und Lina auf dem Dach, −1, wenn Othae bei Haddad blieb. Erreicht: Verletzungen, die heilen — mit Namen notieren. Verfehlt: Jemand wird schwer verletzt oder ein Name geht verloren — wen und was es kostet, mit Namen notieren. Kein Tod ohne Namen: Stirbt jemand, gehört der Name in die Gedenkliste und wird ausgesprochen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): bei evakuierten Patienten, wenn Petra die Dosen gebracht hat, für Ithil und Lina auf dem Dach, wenn Othae bei Haddad blieb. Gelungen: Verletzungen, die heilen — mit Namen notieren. Misslungen: Jemand wird schwer verletzt oder ein Name geht verloren — wen und was es kostet, mit Namen notieren. Kein Tod ohne Namen: Stirbt jemand, gehört der Name in die Gedenkliste und wird ausgesprochen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
 
 Ssaels Bote wartete im Schatten, ohne Gesicht, mit einer leeren Hand für eine Antwort. Kharvoks Druck war noch da, die EI auch, ein Hunger ohne Sprache. Mara sah Sshae an: „Bericht in einem Satz, wenn du kannst. In vielen, wenn du musst.“
 

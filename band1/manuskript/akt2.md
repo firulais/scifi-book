@@ -340,7 +340,7 @@ Später würde sie lernen, dass der Mann für Leute arbeitete, die Schulden ohne
 
 Um zwei Uhr wechselte die Schicht, und die Klinik hielt den Atem an, wie sie es jede Nacht tat. Aisha ging mit einer Liste durch den Flur, Paulo schlief halb im Wachraum, Haddad ließ Papier holen und traute dem Schloss nicht. Vier Minuten, hatte Aisha gesagt. Die Tür zum Tresorraum stand angelehnt.
 
-Mara stand davor und spürte, wie ihr Herz gegen die Dienstmarke ihres Vaters schlug. Hier war die Stelle, an der es kippte. *Würfle W20 gegen die Zielzahl 14: Der Tresor, das Schloss, die Zeit. Gespräche, Informationen und zusätzliche Figuren senken die Zielzahl — Selins Vertrauen, Aishas Dienstplan, Mei-Lins Code, Denis am Server, Lina draußen. Jeder erreichte Vorteil senkt sie um 2. Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf — nie direkt deinen Weg.*
+Mara stand davor und spürte, wie ihr Herz gegen die Dienstmarke ihres Vaters schlug. Hier war die Stelle, an der es kippte. *WIP-Wurf (W20 ≤ WIP): Der Tresor, das Schloss, die Zeit. Vorteile: Selins Vertrauen, Aishas Dienstplan, Mei-Lins Code, Denis am Server, Lina draußen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf — nie direkt deinen Weg.*
 
 Denis' Stimme im Ohr: „Server ist offen, aber das Papier-Ledger ist das echte. Dreißig Sekunden, Mara, dann muss ich Spuren verwischen.“
 
@@ -349,8 +349,8 @@ Selin stand am Flurende und tat so, als läse sie eine Akte, und ihre Anwesenhei
 Mara legte die Hand an die Tür. Schön war das Licht der Klinik in der Nacht, warm wie ein Versprechen. Der Preis stand dahinter, in einem Tresor, in Handschrift. „Ich gehe rein“, sagte sie. „Egal, was der Würfel sagt: Wir zahlen, was er kostet. Aber wir wählen selbst, wie.“
 
 **[1]** Denis hackt den Server, während Mara das Papier sucht. [Alarmstufe +1 bei Misserfolg, Information: Serverdaten] → 76
-**[2]** Mara fragt Selin nach dem Tresor-Code aus Vertrauen. [Beziehung: Selin, Zielzahl sinkt] → 77
-**[3]** Aisha kommt als zusätzliche Figur hinzu und hält den Flur. [Zielzahl sinkt, Schuld: Aisha] → 78
+**[2]** Mara fragt Selin nach dem Tresor-Code aus Vertrauen. [Beziehung: Selin; Vorteil: WIP +3] → 77
+**[3]** Aisha kommt als zusätzliche Figur hinzu und hält den Flur. [Vorteil: WIP +3; Schuld: Aisha] → 78
 **[4]** Mei-Lins Code benutzen — schnell, aber mit Gefallen. [Schuld: Mei-Lin, Zeit gewonnen] → 79
 **[5]** Zweite Sicht: Die junge Patientin hilft drinnen und sieht den Tresor. [Information: Patientin, Alarmgefahr] → 80
 
@@ -704,7 +704,7 @@ Denis arbeitete am Server, als hinge sein Gewissen an jedem Fortschrittsbalken. 
 
 „Die Stiftung“, sagte Denis. „Drei Konten, ein Hafenlogistiker, ein Zollstempel, der zu oft auftaucht, und ein Code, der älter ist als Tomas’ Behandlung.“ Er drehte den Bildschirm. „Und die fehlende Seite: Die Fasern am Rand sagen Messer, die Tinte sagt Haddad, aber der Druck sagt jemand anderes hat das Buch vorher geöffnet. Jemand mit ruhiger Hand und schlechter Absicht.“
 
-Hier kippte es wieder. *Würfle W20 gegen die Zielzahl 13: Spur sichern, bevor sie gelöscht wird. Aishas Dienstplan, Mei-Lins Warnung, Selins Vertrauen und Linas Beobachtung senken die Zielzahl je um 2, wenn du sie hast. Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Ruf, Schuld — nie direkt deinen Weg.*
+Hier kippte es wieder. *WIP-Wurf (W20 ≤ WIP): Spur sichern, bevor sie gelöscht wird. Vorteile: Aishas Dienstplan, Mei-Lins Warnung, Selins Vertrauen und Linas Beobachtung (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Ruf, Schuld — nie direkt deinen Weg.*
 
 „Wenn wir die Spur verlieren?“, fragte Lina.
 
@@ -964,7 +964,7 @@ Am Abend lagen alle Spuren auf der Werkbank und sahen aus wie ein Leben, das man
 
 „Wenn wir sie holen“, sagte Lina, „wissen die Käufer, dass wir sie haben.“
 
-Mara sah auf die Uhr. Hier kippte es zum nächsten Mal. *Würfle W20 gegen die Zielzahl 12: Schließfach, Kamera, Zeitfenster. Gespräche mit Rui, Mei-Lins Weg, Denis am System, Lina als Augen und Selins Klinik als Ablenkung senken die Zielzahl je um 2, wenn du sie vorbereitet hast. Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Schuld — nie direkt deinen Weg.*
+Mara sah auf die Uhr. Hier kippte es zum nächsten Mal. *WIP-Wurf (W20 ≤ WIP): Schließfach, Kamera, Zeitfenster. Vorteile: Gespräche mit Rui, Mei-Lins Weg, Denis am System, Lina als Augen und Selins Klinik als Ablenkung (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Schuld — nie direkt deinen Weg.*
 
 Mei-Lin schickte eine Nachricht: *Gefallen offen. Hafen wird unruhig. Zweiter Käufer bewegt sich.*
 

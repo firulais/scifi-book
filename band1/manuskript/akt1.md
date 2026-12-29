@@ -2,19 +2,21 @@
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gespräche, Informationen und zusätzliche Figuren senken die Zielzahl.*
+*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
 
 ## 1
 
-Der Regen auf Acontecimento roch nach heißem Asphalt und nach Blüten, die es auf der Erde nicht gab. Er fiel warm, fast freundlich, und machte aus dem Vorplatz der Klinik einen Spiegel, in dem die Lichter zitterten.
+Der Regen in Porto Azul roch nach heißem Asphalt und nach Blüten, die es auf der Erde nicht gab. Er fiel warm, fast freundlich, und machte aus dem Vorplatz der Klinik einen Spiegel, in dem die Lichter zitterten.
 
-Mara Voss stand unter dem Vordach und sah zu, wie ihr Bruder durch die Drehtür kam. Langsamer als früher. Die linke Hand in der Tasche, damit man das Zittern nicht sah. Tomas lächelte, als er sie entdeckte. Er lächelte immer, wenn es ihm schlecht ging; das hatte er von ihrer Mutter, die nach Neoterra gegangen war und seitdem Geld schickte statt Worte.
+Mara Voss stand unter dem Vordach und sah zu, wie ihr Bruder durch die Drehtür kam. Langsamer als früher. Die linke Hand in der Tasche, damit man das Zittern nicht sah. Tomas lächelte, als er sie entdeckte. Er lächelte immer, wenn es ihm schlecht ging; das hatte er von ihrer Mutter, die nach Neoterra gegangen war und seitdem Geld schickte statt Worte. Ihre Finger lagen an der Dienstmarke ihres Vaters in der Jackentasche, wie immer, wenn sie wartete.
 
 „Du bist zu früh“, sagte er.
 
 „Du bist zu spät. Wie immer.“
 
-„Die Ärztin sagt, es wird besser.“
+„Selin sagt, es wird besser.“
+
+Der Name traf sie noch immer. Von allen Ärztinnen der Stadt behandelte ihn ausgerechnet die, die Mara verlassen hatte.
 
 „Seit März.“
 
@@ -26,9 +28,9 @@ Er zuckte mit den Schultern, nur rechts. Links ging nicht mehr gut. Früher hatt
 
 Mara wollte lachen und konnte nicht. Sie nahm ihm die Tasche ab. Er ließ es zu, was schlimmer war, als wenn er protestiert hätte.
 
-Ihr Comlog vibrierte. Dienst. Natürlich Dienst. Es vibrierte immer, wenn sie gerade ein Mensch war. Auf dem Display: Hauptmann Ibarra. Tomas sah es auch. Er sah immer alles und tat dann so, als hätte er nichts gehört.
+Acontecimento war eine grüne, nasse Welt, und Porto Azul, ihre Hafenstadt, roch an solchen Abenden nach Regen, Diesel und Blüten, die niemand benennen konnte. Neoterra, die glänzende Hauptstadt, in die ihre Mutter gegangen war, lag gefühlt weiter weg als jeder andere Ort, obwohl man von hier aus fast alles erreichen konnte, wenn man Geld hatte. Ihr Comlog dagegen war immer nah: Telefon, Ausweis, Brieftasche und Dienstausweis in einem, das wusste, wo sie war, wem sie schrieb und ob sie ihre Rechnungen bezahlte. Soldaten hassten es, weil Vorgesetzte es liebten, und Mara hasste es an Abenden wie diesem, weil es nie fragte, ob sie gerade Schwester oder Leutnantin sein wollte. Es hatte ein Talent für solche Abende.
 
-Acontecimento war eine grüne, nasse Welt, und Porto Azul, ihre Hafenstadt, roch an solchen Abenden nach Regen, Diesel und Blüten, die niemand benennen konnte. Neoterra, die glänzende Hauptstadt, in die ihre Mutter gegangen war, lag gefühlt weiter weg als jeder andere Ort, obwohl man von hier aus fast alles erreichen konnte, wenn man Geld hatte. Ihr Comlog dagegen war immer nah: Telefon, Ausweis, Brieftasche und Dienstausweis in einem, das wusste, wo sie war, wem sie schrieb und ob sie ihre Rechnungen bezahlte. Soldaten hassten es, weil Vorgesetzte es liebten, und Mara hasste es an Abenden wie diesem, weil es nie fragte, ob sie gerade Schwester oder Leutnantin sein wollte.
+Ihr Comlog vibrierte. Dienst. Natürlich Dienst. Es vibrierte immer, wenn sie gerade ein Mensch war. Auf dem Display: Hauptmann Ibarra. Tomas sah es auch. Er sah immer alles und tat dann so, als hätte er nichts gehört.
 
 „Geh ran“, sagte er leise. „Oder drück weg. Aber steh nicht da wie Papa vor einer Tür, die er nicht öffnen will.“
 
@@ -36,8 +38,8 @@ Mara spürte die Dienstmarke ihres Vaters in der Tasche, kalt durch den Stoff. S
 
 **[1]** Anruf sofort annehmen und Ibarra zuhören. [Information: Einsatzbefehl aus erster Hand] → 2
 **[2]** Anruf wegdrücken und Tomas erst nach Hause bringen. [Beziehung: Tomas +1; Zeit −1] → 3
-**[3]** Tomas fragen, was die Ärztin wirklich gesagt hat. [Information: Tomas' Zustand] → 4
-**[4]** In die Klinik zurückgehen und Selin suchen, Maras Ex und Tomas' Ärztin. [Beziehung: Selin; Information: Behandlung] → 5
+**[3]** Tomas fragen, was Selin wirklich gesagt hat. [Information: Tomas' Zustand] → 4
+**[4]** In die Klinik zurückgehen und Selin suchen. [Beziehung: Selin; Information: Behandlung] → 5
 **[5]** Einen Moment nur dastehen und an den Vater denken, bevor sie handelt. [Erinnerung: Vater; psychische Belastung −1] → 6
 
 ## 2
@@ -332,7 +334,7 @@ Selins Klinik ohne Namen war der Ort, an den Leute gingen, wenn ein offizielles 
 
 „Zwölf Minuten. Wenn niemand Alarm schlägt. Wenn ALEPH weiter wegsieht. Wenn der Regen uns deckt.“ Denis sah auf sein Deck. „Viele Wenns, Mara. Das ist kein Plan, das ist ein Gebet mit Zahlen.“
 
-*Kipppunkt: W20 gegen 11, ob die Runde ausbleibt. Gespräche und Informationen senken die Zielzahl auf 9. Gelungen: Zeit +1. Misslungen: Alarmstufe +1. Der Weg bleibt derselbe — die Lage nicht.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob die Runde ausbleibt. Vorteile: Gespräche und Informationen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Alarmstufe +1. Der Weg bleibt derselbe — die Lage nicht.*
 
 Lina stand mit dem Holzboot oder mit leeren Händen da, je nachdem, welchen Weg sie gegangen waren, und sah Mara an. „Leutnant, wenn da ein Kind ist —“
 
@@ -626,7 +628,7 @@ Die Frage hing zwischen ihnen wie ein Messer, das beide sahen. Mara dachte an di
 
 Denis sah weg. Lina hielt den Atem an. Rui flüsterte ein Gebet oder eine Rechnung, man hörte keinen Unterschied.
 
-*Kipppunkt: W20 gegen 12, ob Ibarra Zeit gibt. Ein ehrliches Gespräch, Ruis Name oder Denis' Daten senken die Zielzahl auf 10. Gelungen: Zeit +1, Ruf +1. Misslungen: Alarmstufe +1, Ibarra kommt selbst. Der Weg bleibt derselbe.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob Ibarra Zeit gibt. Vorteile: Ein ehrliches Gespräch, Ruis Name oder Denis' Daten (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, Ruf +1. Misslungen: Alarmstufe +1, Ibarra kommt selbst. Der Weg bleibt derselbe.*
 
 „Geben Sie mir zwanzig Minuten“, sagte Mara. „Dann bekommen Sie eine Antwort, die stimmt.“
 
@@ -890,7 +892,7 @@ Yara saß auf der Decke, Noa halb in ihrem Schoß, der Behälter summend daneben
 
 „Er wird schwächer“, sagte Yara. „Seht ihr? Die Lippen. So war es auf dem Schiff, bevor —“ Sie brach ab und legte die Stirn an Noas Haar. „Ich brauche den Arzt. Jetzt. Nicht in zwanzig Minuten, wenn dein Hauptmann kommt und entscheidet, was für Menschen ihr seid.“
 
-*Kipppunkt: W20 gegen 11, ob Noa stabil bleibt, bis sie sich bewegen. Ruis Weg, Denis' Daten oder Yaras Vertrauen senken die Zielzahl auf 9. Gelungen: Zeit +1. Misslungen: Noa wird schwächer, Alarmstufe +1. Der Weg bleibt derselbe.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob Noa stabil bleibt, bis sie sich bewegen. Vorteile: Ruis Weg, Denis' Daten oder Yaras Vertrauen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Noa wird schwächer, Alarmstufe +1. Der Weg bleibt derselbe.*
 
 Mara spürte die Uhr wie eine Hand im Nacken. Ibarra kam. Die Wache drehte ihre Runde. ALEPH schwieg oder sah weg.
 
@@ -1182,7 +1184,7 @@ Noa atmete. Der Behälter summte. Yara stand aufrecht, obwohl ihre Beine zittert
 
 Ibarra trat aus dem Schatten, oder war schon da, je nach Weg. Er sah Mara an, dann Yara, dann das Kind. „Letzte Chance, Leutnant. Du kannst noch melden. Transport, Formulare, sauberer Raum. Oder du gehst weiter und trägst es.“
 
-*Kipppunkt: W20 gegen 12, ob die Straße frei bleibt. Ruis Weg, Denis' gelöschte Kameras, Ibarras Zeugenschaft oder fremde Hilfe im Dunkeln senken die Zielzahl auf 9. Gelungen: Zeit +1. Misslungen: Alarmstufe +1, jemand hat sie gesehen. Der Weg bleibt derselbe.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob die Straße frei bleibt. Vorteile: Ruis Weg, Denis' gelöschte Kameras, Ibarras Zeugenschaft oder fremde Hilfe im Dunkeln (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Alarmstufe +1, jemand hat sie gesehen. Der Weg bleibt derselbe.*
 
 „Sie wussten mehr, als Sie gesagt haben“, sagte Mara. „Von Anfang an.“
 

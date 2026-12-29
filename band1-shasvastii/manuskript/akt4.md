@@ -1111,7 +1111,7 @@ Ssaels Stimme ohne Körper schwieg. Kharvoks Druck blieb. Die EI zählte in Kont
 
 Er legte die Hand auf den Beutel, in dem eine Phiole fehlte, und Ithil legte ihre Hand kurz daneben, wo ihr kleiner Samen lag. Was gerettet werden durfte, war entschieden. Was es kosten würde, nicht.
 
-*Missionslage: Ein W20 an dieser Stelle verändert nur Tarnung, EI-Druck, Samen oder Beziehungen der Anlage-Mission — Gespräche und Hilfe senken die Zielzahl. Er entscheidet nicht, welchen Weg der Roman nimmt; das tun die, die tragen.*
+*Missionslage: Ein W20 an dieser Stelle verändert nur Tarnung, EI-Druck, Samen oder Beziehungen der Anlage-Mission — Vorteile geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Er entscheidet nicht, welchen Weg der Roman nimmt; das tun die, die tragen.*
 
 **[1]** Othae entscheidet, welcher Samen bei der Zelle bleibt und welcher geht. Zustand: *Samen / Othae*. → 218
 

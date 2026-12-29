@@ -2,7 +2,7 @@
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gespräche, Informationen und zusätzliche Figuren senken die Zielzahl.*
+*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
 
 ## 169
 
@@ -22,7 +22,7 @@ Anselm faltete die Hände über seiner Mk12. „Herr, gib mir ein Ziel, das ich 
 
 **[1]** Bei Anselm bleiben und mit ihm warten, statt zu drängen. [Beziehung: Anselm; Zeit −1] → 170
 **[2]** Miriam und Céleste in der Kapelle zuhören, bevor sie sich zerreißen. [Information: Seele der Liste; Beziehung: Reverendinnen] → 171
-**[3]** Mit Denis und Rafael den Datenkern-Zugriff als Challenge planen. [Missionslage: Zielzahl sinkt bei Vorbereitung] → 172
+**[3]** Mit Denis und Rafael den Datenkern-Zugriff als Challenge planen. [Missionslage: Vorteil bei Vorbereitung, WIP +3] → 172
 **[4]** Elena helfen, Messe und Kinder zu evakuieren. [Menschen zuerst; Ruf: Besatzung] → 173
 **[5]** Zweite Sicht: Ruth Kaminski und Ilya Sorokin beziehen Stellung, ohne ein Ziel zu haben. [Zweite Sicht: Nomads; Scharfschützen] → 174
 
@@ -86,7 +86,7 @@ Rafael „Nulo“ Ibáñez saß vor einem Terminal, das nicht ihm gehörte, in e
 
 „Und die Challenge?“
 
-„Drei Schlösser. Erstens: Zeit. Kholods Audit versiegelt in Schichten, jede Minute eine Schicht mehr. Zweitens: Berechtigung. Mario hat Schlüssel verteilt, die keiner allein hat — Lucia einen, Tobias einen, Ruth einen, Elena vielleicht den wichtigsten, weil sie Köchin ist und Köchinnen alles haben. Drittens: Alarm. Jeder Fehlversuch meldet uns an Kholod, an ALEPH, an O-12. Würfelwurf, Denis. Zielzahl zwölf, wenn wir vorbereitet sind. Achtzehn, wenn wir rennen.“
+„Drei Schlösser. Erstens: Zeit. Kholods Audit versiegelt in Schichten, jede Minute eine Schicht mehr. Zweitens: Berechtigung. Mario hat Schlüssel verteilt, die keiner allein hat — Lucia einen, Tobias einen, Ruth einen, Elena vielleicht den wichtigsten, weil sie Köchin ist und Köchinnen alles haben. Drittens: Alarm. Jeder Fehlversuch meldet uns an Kholod, an ALEPH, an O-12. Würfelwurf, Denis. W20 höchstens dein WIP. Vorbereitung gibt +3, Alarm zieht ab, wenn wir rennen.“
 
 Denis schrieb: *12 vorbereitet, 18 gerannt. Nicht rennen.* „Aisha sagt, Vorbereitung ist die halbe Ehe. Die andere Hälfte ist Entschuldigung.“
 
@@ -163,7 +163,7 @@ Mara spürte, wie das Schiff die Luft anhielt. Anselm in seiner Nische. Ruth und
 Kholods Stimme: „Beginnen wir. Erste Schicht Versiegelung in sechzig Sekunden.“
 
 **[1]** Carmen die Kinder aus der Kapelle in die Werkstatt tragen lassen, trotz Knie. [Menschen zuerst; Verletzung: Carmen möglich] → 176
-**[2]** Rafael den ersten Zugriff versuchen lassen, jetzt, vorbereitet. [Challenge: W20 gegen 12; Alarm bei Fehlschlag] → 177
+**[2]** Rafael den ersten Zugriff versuchen lassen, jetzt, vorbereitet. [Challenge: WIP-Wurf; Alarm bei Fehlschlag] → 177
 **[3]** Lucia vor die Juristin treten lassen, Herz gegen Mappe. [Beziehung: Lucia; Ruf: Besatzung] → 178
 **[4]** Tobias den Abbruch laut aussprechen lassen, vor allen. [Gewissen: Tobias; Konflikt: Lucia] → 179
 **[5]** Zweite Sicht: Pablo Reyes will Held sein und Inés Duarte hält ihn fest. [Zweite Sicht: Nomads] → 180
@@ -196,7 +196,7 @@ Denis zählte laut mit, weil Papier Zählen liebte und Rafael Stille hasste, wen
 
 „Kannst du ihn ersetzen?“
 
-„Ich kann ihn erraten, wie man ein Rezept errät. Mit Hunger und Fehlern.“ Er atmete. „Würfel, Denis. Zielzahl zwölf. Vorbereitung, deine Zahlen, Veras Ablenkung im System — das senkt sie. Aber wenn ich fehle, meldet der Kern uns an Kholod, und die erste Schicht versiegelt sich über unseren Fingern.“
+„Ich kann ihn erraten, wie man ein Rezept errät. Mit Hunger und Fehlern.“ Er atmete. „Würfel, Denis. W20 höchstens dein WIP. Vorbereitung, deine Zahlen, Veras Ablenkung im System — jeder Vorteil gibt +3. Aber wenn ich fehle, meldet der Kern uns an Kholod, und die erste Schicht versiegelt sich über unseren Fingern.“
 
 Der W20 fiel in Maras Kopf, obwohl kein Würfel auf dem Tisch lag. So war das mit Missionslagen: Man warf sie im Körper, bevor man sie warf. Herz, Magen, Hände.
 
@@ -301,7 +301,7 @@ Der Schuss fiel nicht.
 **[1]** Anselm den Namen des Sicherheitsmanns zurufen, den Ruth durchs Glas gelesen hat. [Beziehung: Anselm/Ruth; Schuss verhindert] → 182
 **[2]** Céleste aus der Kapelle treten lassen, ODD flimmernd, als Schild. [Risiko: Céleste; Beziehung: Miriam] → 183
 **[3]** Bruno und Lucia gemeinsam den Korridor deeskalieren lassen. [Beziehung: Bruno/Lucia; Ruf] → 184
-**[4]** Vera einen E/Mauler einsetzen lassen, Waffen statt Menschen stoppen. [Challenge: W20 gegen 13; Alarm] → 185
+**[4]** Vera einen E/Mauler einsetzen lassen, Waffen statt Menschen stoppen. [Challenge: WIP-Wurf; Alarm] → 185
 **[5]** Zweite Sicht: Kholod hört zu und rechnet neu. [Zweite Sicht: Tunguska-Stimme] → 186
 
 ## 182
@@ -368,7 +368,7 @@ Vera Antonova war schon im Korridor, bevor jemand sie sah. Das war ihr Beruf und
 
 Ihr **E/Mauler** war kein Gewehr. Es war ein Gerät, das elektromagnetische Ladungen warf, um Waffen, Rüstungen und Systeme zu stoppen, statt Körper zu öffnen. Vera liebte es, wie manche Leute ein Messer liebten, das nur Brot schnitt: Es bewies, dass man eingreifen konnte, ohne zu töten.
 
-„Rafael“, flüsterte sie in den Kanal, „wenn ich das werfe, fallen ihre Waffen aus. Und meine Tarnung auch. Und vielleicht dein Terminal. Zielzahl dreizehn, sagt Denis. Er hat es auf Papier geschrieben, also ist es wahr.“
+„Rafael“, flüsterte sie in den Kanal, „wenn ich das werfe, fallen ihre Waffen aus. Und meine Tarnung auch. Und vielleicht dein Terminal. W20 höchstens mein WIP, sagt Denis. Er hat es auf Papier geschrieben, also ist es wahr.“
 
 „Vera“, sagte Rafael, „du hast Angst vor Nähe. Das hier ist Nähe. Vier bewaffnete Leute und ein Jonas.“
 
@@ -408,7 +408,7 @@ Sie standen vor der Tür zum Datenkern, und die Tür war unscheinbar, wie alle w
 
 Rafael kniete am Terminal. Denis stand mit Papier daneben. Lucia links, Tobias rechts, Elena in der Mitte, Kelle wie ein Zepter. Mara dahinter, Lina an der Ecke, Anselm im Korridor, Ruth und Ilya oben, Miriam und Céleste bei den Kindern, Carmen in der Werkstatt-Tür wie eine Schwelle aus Eisen und Schmerz.
 
-„Drei Schlüssel gleichzeitig“, sagte Rafael. „Lucia: Herz. Tobias: Gewissen. Elena: Suppe. Ich meine: Berechtigung. Wenn einer fehlt, versiegelt sich alles und Kholod bekommt den Kern als geschlossene Rechnung. Wenn alle da sind — Challenge. W20 gegen zwölf, gesenkt durch Vorbereitung, durch Namen, durch dass wir nicht gerannt sind. Erhöht durch Alarm, durch Veras E/Mauler, durch Kholods zweite Schicht in vier Minuten.“
+„Drei Schlüssel gleichzeitig“, sagte Rafael. „Lucia: Herz. Tobias: Gewissen. Elena: Suppe. Ich meine: Berechtigung. Wenn einer fehlt, versiegelt sich alles und Kholod bekommt den Kern als geschlossene Rechnung. Wenn alle da sind — Challenge. W20 höchstens dein WIP, +3 für Vorbereitung, für Namen, dafür, dass wir nicht gerannt sind. Minus für Alarm, für Veras E/Mauler, für Kholods zweite Schicht in vier Minuten.“
 
 „Was steht in dem Kern, Rafael?“, fragte Mara. „Sag es laut. Alle sollen es hören, bevor wir ihn öffnen.“
 
@@ -422,8 +422,8 @@ Stille im Korridor. Lina griff Maras Arm. Denis schrieb nichts. Das war bei ihm 
 
 „Öffnen“, sagte Elena, „und danach essen wir. Wer Akten liest, braucht Suppe. Das ist ein Gesetz.“
 
-**[1]** Alle drei Schlüssel gleichzeitig einsetzen, Challenge annehmen. [Challenge: W20 gegen 12; Alarm/Zeit] → 188
-**[2]** Rafael und Vera zuerst das System täuschen lassen. [Beziehung: Rafael/Vera; Zielzahl −2] → 189
+**[1]** Alle drei Schlüssel gleichzeitig einsetzen, Challenge annehmen. [Challenge: WIP-Wurf; Alarm/Zeit] → 188
+**[2]** Rafael und Vera zuerst das System täuschen lassen. [Beziehung: Rafael/Vera; Vorteil: WIP +3] → 189
 **[3]** Denis die Papierwahrheit gegen das System stellen lassen. [Information: Denis; Schuld] → 190
 **[4]** Lina und Yara Noa aus der Kapelle holen, damit ihre Akte ein Gesicht hat. [Beziehung: Yara/Noa; Ruf] → 191
 **[5]** Zweite Sicht: Miriam und Céleste streiten ein letztes Mal um die Seele der Liste. [Zweite Sicht: Reverendinnen] → 192
@@ -440,7 +440,7 @@ Lucia legte die Hand auf das Schloss. Tobias legte seine daneben, nicht berühre
 
 „Drei“, sagte Elena. „Für Mario, den Idioten, der Suppe als Sicherheitssystem benutzt hat. Und für mich, weil ich den Schlüssel behalten habe, statt ihn zu verkaufen. Das war auch eine Entscheidung. Vergesst das nicht, wenn ihr Akten lest.“
 
-Der W20 fiel. Nicht auf einem Tisch. In Rafael Fingern, in Denis' Bleistift, in Maras Magen. Zielzahl zwölf. Vorbereitung senkte sie, Alarm erhöhte sie, Namen senkten sie wieder. So rechnete das Leben, wenn es ehrlich war: nie nur eine Zahl, immer ein Streit zwischen Zahlen.
+Der W20 fiel. Nicht auf einem Tisch. In Rafael Fingern, in Denis' Bleistift, in Maras Magen. W20 höchstens sein WIP. Vorbereitung gab +3, Alarm zog ab, Namen gaben wieder +3. So rechnete das Leben, wenn es ehrlich war: nie nur eine Zahl, immer ein Streit zwischen Zahlen.
 
 Das Terminal wurde grün. Dann gelb. Dann grün, tiefer, wie Wasser, in dem man stehen konnte.
 
@@ -458,13 +458,13 @@ Vera Antonova stand hinter Rafael, sichtbar jetzt, was für sie schlimmer war al
 
 „Du musst das System täuschen“, sagte sie. „Ich täusche Menschen. Das ist fast dasselbe, nur mit mehr Schuld.“
 
-„Vera“, sagte Rafael, ohne aufzusehen, „ich bin in dich verliebt. Das sage ich jetzt, weil gleich ein Alarm losgehen könnte und ich nicht will, dass mein letzter Satz eine Zielzahl war.“
+„Vera“, sagte Rafael, ohne aufzusehen, „ich bin in dich verliebt. Das sage ich jetzt, weil gleich ein Alarm losgehen könnte und ich nicht will, dass mein letzter Satz eine Zahl war.“
 
 Stille am Terminal. Denis schrieb: *Rafael hat es gesagt. Endlich.* Und strich es wieder durch, weil manche Wahrheiten nicht auf Papier gehörten, sondern in den Raum zwischen zwei Menschen.
 
 Vera berührte Rafaels Schulter. Kurz. Wie ein Knopf, den man annäht und prüft, ob er hält. „Ich habe Angst vor Nähe, Rafael. Nicht vor dir. Das ist ein Unterschied, den ich lernen muss, wie du lernen musst, laut zu sein. Wenn wir das hier überleben, trinken wir Kaffee. Echten. In der Messe. Vor Leuten. Das ist für mich ein Einsatz ohne Tarnung.“
 
-„Zielzahl sinkt“, murmelte Rafael, und seine Finger wurden ruhiger. „Nicht im System. In mir. Aber das System merkt es. Systeme merken alles, außer Liebe. Die muss man ihnen beibringen.“
+„Plus drei“, murmelte Rafael, und seine Finger wurden ruhiger. „Nicht im System. In mir. Aber das System merkt es. Systeme merken alles, außer Liebe. Die muss man ihnen beibringen.“
 
 Er täuschte das Audit mit Veras Hilfe: ein falscher Techniker hier, eine gelöschte Meldung dort, ein Knopf, den Vera in den Leser steckte, weil sie ihn von einer Uniform gesammelt hatte, die Mario einmal getragen hatte. Der Kern erkannte den Knopf, wie ein Hund einen Geruch erkennt.
 
@@ -794,7 +794,7 @@ Rafael am Terminal, Denis mit Papier, Vera sichtbar neben ihm, Lucia und Tobias 
 
 „Ja“, sagte Mara. „Vor allen. Mit Namen. Das ist der Unterschied zwischen Audit und Wahrheit: Audit liest allein und verkauft. Wahrheit liest zusammen und trägt.“
 
-„Challenge“, flüsterte Rafael. „Letzter Wurf. Zielzahl zehn, weil wir vorbereitet sind, weil wir Namen haben, weil Elena Suppe hat und Tobias bremst und Lucia zieht. Aber Alarm ist hoch, ALEPH schaut zu, O-12 schaut zu, Kholod rechnet. Wenn wir fehlen, versiegelt sich der Kern für immer und wird verkauft als geschlossene Rechnung. Wenn wir treffen, ist er offen und kann nicht mehr geschlossen werden. Das ist auch eine Gefahr. Offene Akten kann man nicht ungelesen machen.“
+„Challenge“, flüsterte Rafael. „Letzter Wurf. W20 höchstens dein WIP, +3, weil wir vorbereitet sind, weil wir Namen haben, weil Elena Suppe hat und Tobias bremst und Lucia zieht. Aber Alarm ist hoch, ALEPH schaut zu, O-12 schaut zu, Kholod rechnet. Wenn wir fehlen, versiegelt sich der Kern für immer und wird verkauft als geschlossene Rechnung. Wenn wir treffen, ist er offen und kann nicht mehr geschlossen werden. Das ist auch eine Gefahr. Offene Akten kann man nicht ungelesen machen.“
 
 Denis schrieb: *Offen = Gefahr. Geschlossen = Verkauf. Wähle Gefahr mit Namen.*
 
@@ -804,7 +804,7 @@ Lina griff Maras Hand. „June fragt immer, warum ich zur See — zum Schiff geh
 
 Elena stellte den Topf ab. „Dann öffnen wir. Und danach essen wir, egal, was drinsteht. Wer Akten liest, braucht Suppe. Das Gesetz gilt auch für PanO-Offizierinnen mit eigenen Akten.“
 
-**[1]** Letzte Schicht öffnen, Challenge annehmen, alle lesen mit. [Challenge: W20 gegen 10; Information] → 206
+**[1]** Letzte Schicht öffnen, Challenge annehmen, alle lesen mit. [Challenge: WIP-Wurf; Information] → 206
 **[2]** Rafael seine Tunguska-Schulden zuerst zeigen lassen. [Schuld: Rafael; Beziehung: Vera] → 207
 **[3]** Vera ihre Knöpfe und ihre Angst vor Nähe offenlegen lassen. [Beziehung: Vera/Rafael] → 208
 **[4]** Denis Maras Akte ankündigen, bevor der Kern sie zeigt. [Information: Mara; Schuld] → 209
@@ -816,7 +816,7 @@ Elena stellte den Topf ab. „Dann öffnen wir. Und danach essen wir, egal, was 
 
 Rafael drückte. Lucia hielt. Tobias bremste. Vera täuschte. Denis schrieb. Mara las die ersten Zeilen, die auf dem Bildschirm erschienen, wie Namen auf einer Gedenkliste, nur umgekehrt: nicht Tote, sondern Lebende, die man zu Zahlen gemacht hatte.
 
-Der W20 fiel. Zielzahl zehn. Vorbereitung, Namen, Suppe, zwei Lieutenants, ein Sin-Eater, der nicht geschossen hatte und dann doch, Scharfschützen ohne Schuss, Reverendinnen vor Kindern, eine Brigada als Tür, ein Hacker, der laut geworden war, ein Vater mit Papierbuch, eine Mutter mit Noa. Das senkte die Zahl, wie Gespräche und Menschen es immer taten, wenn man sie ließ.
+Der W20 fiel. W20 höchstens ihr WIP. Vorbereitung, Namen, Suppe, zwei Lieutenants, ein Sin-Eater, der nicht geschossen hatte und dann doch, Scharfschützen ohne Schuss, Reverendinnen vor Kindern, eine Brigada als Tür, ein Hacker, der laut geworden war, ein Vater mit Papierbuch, eine Mutter mit Noa. Das gab +3, wie Gespräche und Menschen es immer taten, wenn man sie ließ.
 
 Der Kern öffnete sich. Nicht mit einem Knall. Mit einem Seufzen kalter Luft und einem Bildschirm, der nicht mehr gelb war, sondern klar.
 

@@ -16,14 +16,14 @@ werden nicht gezeigt. Jedes Feld ist händisch überschreibbar.
 
 ## Maßstäbe und Folgen (ZB-03/ZB-04, ZB-F02/F04: ja)
 
-- Alarmstufe 0–3, Start 0. Ab 2 Warnung im Blatt, Zielzahl-Vorschlag
-  der nächsten Mission +1 je Stufe über 1.
+- Alarmstufe 0–3, Start 0. Ab 2 Warnung im Blatt, WIP-Vorschlag
+  der nächsten Mission −3 je Stufe über 1.
 - Zeit: Start 3 je Akt statt Summe. Bei 0 entscheidet die Geschichte
   ohne dich.
 - Beziehungen und Ruf: −3…+3 mit Wort (fremd/vertraut/Familie bzw.
   Feind/misstrauisch/fremd/geachtet/vertraut).
-- Informationen: Zielzahl-Vorschlag −2 je Information, höchstens
-  drei, Zielzahl mindestens 6 — im Blatt und auf der Missionsseite,
+- Informationen: WIP-Vorschlag +3 je Vorteil, höchstens
+  +6 — im Blatt und auf der Missionsseite,
   Vorschlag statt Zwang.
 - Ausgangsstufe wird am Ende aus den Werten vorgeschlagen, nicht
   erzwungen. Übertrag in den nächsten Band (Ruf, Schulden,

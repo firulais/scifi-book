@@ -2,7 +2,7 @@
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gespräche, Informationen und zusätzliche Figuren senken die Zielzahl.*
+*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
 
 ## 57
 
@@ -30,7 +30,7 @@ Elena stellte einen Becher vor Mara, ohne zu fragen, ob sie Kaffee wollte. Er wa
 **[2]** Mit Lucia in der Corregidor-Messe die vierzehn Namen laut lesen. [Beziehung: Lucia; Ruf an Bord] → 59
 **[3]** Tobias in die Bakunin-Kapelle folgen und seinen Abbruch-Befehl hören. [Beziehung: Tobias; Information: Glaube] → 60
 **[4]** Ruth Kaminski aufsuchen, die allein in Gruppe 3 steht. [Information: Mario; Beziehung: Ruth] → 61
-**[5]** Denis und Rafael „Nulo“ Ibáñez die Tunguska-Konten nebeneinanderlegen lassen. [Mission: Mario finden, Zielzahl 13; Information: Schulden] → 62
+**[5]** Denis und Rafael „Nulo“ Ibáñez die Tunguska-Konten nebeneinanderlegen lassen. [Mission: Mario finden, WIP-Wurf; Information: Schulden] → 62
 
 ## 58
 
@@ -291,7 +291,7 @@ Miriam war eine **Reverend Healer**, eine von Bakunins Heilerinnen und Seelsorge
 Die Verbindung endete. Man hörte Noas Atem. Elena stellte Suppe auf den Tisch, als wäre Essen eine Antwort auf Bilanz.
 
 **[1]** Yara und Noa in die Küche begleiten und den Silk-Preis laut aussprechen lassen. [Beziehung: Yara; Schuld: Noa] → 70
-**[2]** Nulo die Tunguska-Konten öffnen lassen, Denis mit Papier daneben. [Mission: Mario finden, Zielzahl 12; Information: Konten] → 71
+**[2]** Nulo die Tunguska-Konten öffnen lassen, Denis mit Papier daneben. [Mission: Mario finden, WIP-Wurf; Information: Konten] → 71
 **[3]** Miriam Kade, Reverend Healer, in der Krankenstation nach Marios letzter Behandlung fragen. [Beziehung: Miriam; Information: Mario] → 72
 **[4]** Céleste Arnaud, Reverend Moira, herausfordern, was sie über die Liste weiß. [Beziehung: Céleste; Ruf] → 73
 **[5]** Pablo Reyes und Inés Duarte auf Wache begleiten und ihre Angst hören. [Beziehung: Pablo, Inés] → 74
@@ -540,8 +540,8 @@ Elena stellte einen warmen Becher auf Marios Stuhl. „Für den Fall“, sagte s
 
 Ruth stand an der Tür, allein, wach. Anselm wartete. Vera war ein Schatten. Nulo sah auf Bildschirme, die nichts zeigten. Irgendwo an Bord war ein Mensch, der Kholod Sätze verkaufte, und irgendwo war eine herausgerissene Seite, die sagte, wer fehlte.
 
-**[1]** Mit Denis' Papierkarte die Lagerebene durchsuchen, Bett für Bett. [Mission: Mario finden, Zielzahl 11; Information: Verstecke] → 82
-**[2]** Mit Nulos Datenkarte die Systeme prüfen, wo Mario nicht sein sollte. [Mission: Mario finden, Zielzahl 12; Information: Zugriffe] → 83
+**[1]** Mit Denis' Papierkarte die Lagerebene durchsuchen, Bett für Bett. [Mission: Mario finden, WIP-Wurf; Information: Verstecke] → 82
+**[2]** Mit Nulos Datenkarte die Systeme prüfen, wo Mario nicht sein sollte. [Mission: Mario finden, WIP-Wurf; Information: Zugriffe] → 83
 **[3]** Lucia und Tobias gemeinsam in Marios Kabine schicken, ohne Mara. [Beziehung: Lucia, Tobias; Information: Kabine] → 84
 **[4]** Elena in der Küche lassen und ihr zuhören, statt zu suchen. [Beziehung: Elena; Information: Ehe] → 85
 **[5]** Mara ruft Tomas an und sagt ihm die Wahrheit über den Preis von Nein. [Schuld: Tomas; Beziehung] → 86
@@ -669,7 +669,7 @@ Ruth stand an der Tür. „Er wollte nie Trooper sein. Er wollte Betten machen. 
 Elena nahm die Seite und faltete sie, einmal, exakt, wie Tanabe eine Rede gefaltet hatte in einem anderen Leben. „Er kommt nach Hause, um sich zu erklären. Oder er bleibt weg und ich erkläre ihn. Beides wird wehtun.“
 
 **[1]** Marios Tochter die Seite zeigen und ihre Antwort hören. [Beziehung: Tochter; Information: Mario] → 88
-**[2]** Denis' Papier gegen Nulos Daten stellen: Wer kannte die Seite? [Mission: Mario finden, Zielzahl 10; Information: Leck] → 89
+**[2]** Denis' Papier gegen Nulos Daten stellen: Wer kannte die Seite? [Mission: Mario finden, WIP-Wurf; Information: Leck] → 89
 **[3]** Yara den Silk-Vertrag für Noa vorlegen, den Mario angezahlt hatte. [Schuld: Noa; Beziehung: Yara] → 90
 **[4]** Carmen den getrockneten Apfel für ihre Tochter geben. [Beziehung: Carmen; Herz] → 91
 **[5]** Ilya und Ruth als Scharfschützen nebeneinanderstellen und schweigen lassen. [Beziehung: Ilya, Ruth; Information: Routen] → 92
@@ -890,10 +890,10 @@ Eine Nachricht ohne Absender erschien auf allen Comlogs: *Füttert die Kinder. Z
 
 Solana Reyes stand in der Tür, Kapitänin, Tante, Richterin. „Morgen dockt das Audit an. Heute Nacht entscheidet ihr, ob ihr Familie seid oder Akten. Ich öffne keine Tür für Kholod, bis ihr es sagt. Das ist mein Schiff. Das ist meine Schuld. Das ist mein Befehl.“
 
-**[1]** Marios Kabine Bett für Bett durchsuchen, mit Elena. [Mission: Mario finden, Zielzahl 10; Information: Kabine] → 100
+**[1]** Marios Kabine Bett für Bett durchsuchen, mit Elena. [Mission: Mario finden, WIP-Wurf; Information: Kabine] → 100
 **[2]** Elena fragen, wer Marios Kaffee so machen konnte wie er. [Beziehung: Elena; Information: Verkäufer] → 101
 **[3]** Ruth die Wahrheit über ihre alte Augen und den Verkäufer sagen lassen. [Beziehung: Ruth; Information: Leck] → 102
-**[4]** Nulo die Protokolle öffnen lassen, Denis schreibt jeden Satz auf. [Mission: Mario finden, Zielzahl 11; Information: Protokolle] → 103
+**[4]** Nulo die Protokolle öffnen lassen, Denis schreibt jeden Satz auf. [Mission: Mario finden, WIP-Wurf; Information: Protokolle] → 103
 **[5]** Lucia und Tobias einen gemeinsamen Befehl geben lassen, zum ersten Mal. [Beziehung: Lucia, Tobias; Ruf] → 104
 
 ## 100
@@ -1006,7 +1006,7 @@ Elena stellte zweiundzwanzig Eier hin, gezählt. „Esst. Wer nicht isst, wird f
 Diesmal lachte Nadia echt, Carmen fluchte liebevoll, Pablo stand gerade, und Mara wusste, dass der Tag schwer werden würde und schön, aber mit Preis.
 
 **[1]** Mit Elena die zweiundzwanzig Eier austeilen und Marios Stuhl leer lassen. [Beziehung: Elena; Herz] → 106
-**[2]** Denis' Papierbuch und Nulos Daten zu einer einzigen Liste der Sätze verbinden. [Mission: Mario finden, Zielzahl 9; Information: Verkäufer] → 107
+**[2]** Denis' Papierbuch und Nulos Daten zu einer einzigen Liste der Sätze verbinden. [Mission: Mario finden, WIP-Wurf; Information: Verkäufer] → 107
 **[3]** Yara und Noa fragen, ob der Silk-Preis heute gezahlt, gelöscht oder gestohlen wird. [Schuld: Noa; Beziehung: Yara] → 108
 **[4]** Lucia die vierzehn als Familie führen lassen, nicht als Team. [Beziehung: Lucia; Ruf an Bord] → 109
 **[5]** Tobias den Abbruch-Befehl laut aussprechen lassen, vor allen. [Beziehung: Tobias; Information: Befehl] → 110

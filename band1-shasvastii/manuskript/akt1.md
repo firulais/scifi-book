@@ -2,7 +2,7 @@
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Tarnung, EI-Druck, Samen, Zeit oder Beziehung — nie direkt den Weg durch den Text. Gespräche, Informationen und zusätzliche Figuren senken die Zielzahl.*
+*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Tarnung, EI-Druck, Samen, Zeit oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
 
 ## 1
 
@@ -196,7 +196,7 @@ Ithil roch sie zuerst: Menschen, die sich näherten, nicht wie Arbeiter, nicht w
 
 Unten sprach die große Frau leise mit den ihren. Worte kamen nur in Fetzen herauf: Container. Plombe. Leer. Warm. Dann klopfte es von innen, dreimal, Pause, dreimal, und alle drei Menschen erstarrten auf eine Weise, die Sshae respektierte. Sie hatten gehört. Sie hatten verstanden. Sie liefen nicht weg.
 
-*Kipppunkt: W20 gegen 11, ob die Zelle unbemerkt bleibt, während die Menschen am Container stehen. Ithils Namen, Vorns Kameras oder Othaes Warnung senken die Zielzahl auf 9. Gelungen: Tarnung +1. Misslungen: EI-Druck +1, weil ein Bericht fällig wird. Der Weg bleibt derselbe — die Lage nicht.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob die Zelle unbemerkt bleibt, während die Menschen am Container stehen. Vorteile: Ithils Namen, Vorns Kameras oder Othaes Warnung (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Tarnung +1. Misslungen: EI-Druck +1, weil ein Bericht fällig wird. Der Weg bleibt derselbe — die Lage nicht.*
 
 „Sie öffnen nicht“, flüsterte Ithil. „Warum öffnen sie nicht? Da klopft jemand.“
 
@@ -698,7 +698,7 @@ Unten kam eine Stimme über Funk, die Sshae nicht kannte und sofort einordnete: 
 
 Sshaes Gerät vibrierte im selben Rhythmus, als hätten sich zwei Befehlsnetze über dem Hafen gekreuzt und beide verlangten eine Antwort, die ein Kind kosten konnte. EI. *Zeitfenster. Sichern. Bericht.*
 
-*Kipppunkt: W20 gegen 12, ob Sshaes Verzögerung hält, ohne dass die EI eine andere Zelle schickt. Ithils Namen, Othaes Samen oder ein halber Bericht senken die Zielzahl auf 10. Gelungen: Zeit +1, Tarnung +1. Misslungen: EI-Druck +1, ein Preis wird fällig. Der Weg bleibt derselbe.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob Sshaes Verzögerung hält, ohne dass die EI eine andere Zelle schickt. Vorteile: Ithils Namen, Othaes Samen oder ein halber Bericht (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, Tarnung +1. Misslungen: EI-Druck +1, ein Preis wird fällig. Der Weg bleibt derselbe.*
 
 „Zwanzig Minuten haben sie“, sagte Ithil. „Wie viel haben wir?“
 
@@ -982,7 +982,7 @@ Die Zelle folgte auf Dächern und in Schatten. Die anderen waren auch da, vertei
 
 „Beschwören und Merken sehen von außen gleich aus. Innen entscheidet die Angst.“
 
-*Kipppunkt: W20 gegen 11, ob der Abtransport unbemerkt durch den Wartungsgang kommt. Vorns Kameras, Ruis Führung oder Sshaes Zeichen senken die Zielzahl auf 9. Gelungen: Tarnung +1, Zeit +1. Misslungen: Alarmstufe der Menschen +1, die Zelle muss näher heran. Der Weg bleibt derselbe.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob der Abtransport unbemerkt durch den Wartungsgang kommt. Vorteile: Vorns Kameras, Ruis Führung oder Sshaes Zeichen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Tarnung +1, Zeit +1. Misslungen: Alarmstufe der Menschen +1, die Zelle muss näher heran. Der Weg bleibt derselbe.*
 
 Das Gerät vibrierte. EI. *Bericht. Abtransport? Ledger?*
 

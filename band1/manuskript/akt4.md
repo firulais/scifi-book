@@ -1186,7 +1186,7 @@ Sie dachte an Tomas, der Ja gesagt hatte, an Selin, die Information erhalten hat
 
 Draußen regnete es. Die Anlage leuchtete. Morgen Nacht würde der Name den Besitzer wechseln, wenn niemand ihn hielt — oder er würde gehalten werden, von Händen, die gelernt hatten zu tragen statt zu löschen.
 
-*Missionslage: Ein W20 an dieser Stelle verändert nur Alarmstufe, Zeit, Information oder Schuld der Anlage-Mission — Gespräche und Hilfe senken die Zielzahl. Er entscheidet nicht, welchen Weg der Roman nimmt; das tun die Menschen.*
+*Missionslage: Ein W20 an dieser Stelle verändert nur Alarmstufe, Zeit, Information oder Schuld der Anlage-Mission — Vorteile geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Er entscheidet nicht, welchen Weg der Roman nimmt; das tun die Menschen.*
 
 **[1]** Mara gibt die Kopie an Ibarra und verlangt seine Wahrheit schriftlich. Zustand: *Ibarra / Schuld, Ruf*. → 218
 

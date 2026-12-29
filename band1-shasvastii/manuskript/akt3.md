@@ -86,7 +86,7 @@ Der Schaltschrank am Fuß von Kran sieben war warm. Zu warm für den Regen. Ssha
 
 Ob der Wurf gelingt oder nicht: Das Modul kommt heraus, aber der Hafen merkt es. Gelingt er, bleibt die Tarnung der Zelle unberührt und nur eine Warnlampe stirbt. Misslingt er, heult für neunzig Sekunden der Alarm, Arbeiter rennen, und irgendwo lächelt ein Auftraggeber, weil er jetzt weiß, dass jemand hinsieht — und Sshae muss entscheiden, ob dieses Lächeln auch ihr gilt.
 
-*Kipppunkt: W20 gegen Ziel 11 — gesenkt durch Vorns Geruchssinn und Ithils Namensliste. Der Wurf verändert nur die Missionslage, nicht den Weg.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Vorns Geruchssinn und Ithils Namensliste (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage, nicht den Weg.*
 
 *Zustand: Sabotagegerät Kran sieben von Menschen entfernt, Information +1, Tarnung je nach Wurf gut oder angekratzt, EI-Druck steigt.*
 
@@ -566,7 +566,7 @@ Vorn lag im Schatten eines Containers und roch, was Menschen nicht rochen: heiß
 
 Ob der Wurf gelingt oder nicht: Der Zug hält, aber der Hafen merkt es. Gelingt er, bleibt die Tarnung der Zelle unberührt und nur eine Warnlampe stirbt. Misslingt er, heult ein Alarm, Arbeiter rennen, und irgendwo lächelt ein Auftraggeber, weil er jetzt weiß, dass jemand hinsieht — und Sshae muss entscheiden, ob dieses Lächeln auch ihr gilt, oder nur den Menschen, die sie beobachtet und nicht rettet.
 
-*Kipppunkt: W20 gegen Ziel 11 — gesenkt durch Vorns Geruchssinn und Ithils Namensliste. Der Wurf verändert nur die Missionslage, nicht den Weg.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Vorns Geruchssinn und Ithils Namensliste (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage, nicht den Weg.*
 
 *Zustand: Information +1 (Gleis-Schnitt, dieselbe Handschrift), Tarnung je nach Wurf gut oder angekratzt, EI-Druck hoch.*
 

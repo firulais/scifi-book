@@ -100,7 +100,7 @@ Lina hielt die Taschenlampe und den Atem. Mara deckte den Hof. Im Schrank, zwisc
 
 „Zerstören ist leicht“, sagte Denis. „Zerstören, ohne dass es vorher noch einmal lügt, ist Arbeit.“
 
-*Kipppunkt: W20 gegen Ziel 11 — gesenkt durch Denis' Erfahrung und Linas ruhige Hand an der Lampe. Der Wurf verändert nur die Missionslage, nicht den Weg.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Denis' Erfahrung und Linas ruhige Hand an der Lampe (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage, nicht den Weg.*
 
 Ob der Wurf gelingt oder nicht: Das Modul kommt heraus, aber der Hafen merkt es. Gelingt er, bleibt der Kran stumm und nur eine Warnlampe stirbt. Misslingt er, heult für neunzig Sekunden der Alarm, Arbeiter rennen, und irgendwo lächelt ein Auftraggeber, weil er jetzt weiß, dass jemand hinsieht. Denis steckt das Modul in eine abgeschirmte Box wie ein totes Tier. „Beweis“, sagt er. „Und Rechnung. Jemand hat das gebaut. Jemand hat dafür bezahlt.“
 
@@ -408,7 +408,7 @@ Mara kniete sich hin. „Kannst du es sichern?“
 
 Um 22:09 Uhr wurde es still. Zu still. Lina flüsterte: „Da kommt was.“ Dann fiel irgendwo ein Metallstück auf Beton, klein wie ein Versprechen, und alle hielten den Atem an.
 
-*Kipppunkt: W20 gegen Ziel 10 — gesenkt durch Tomas Ribeiros Warnung und Paulos Vorbereitung. Der Wurf verändert nur die Missionslage: Alarm, Zeit und Verletzungsgefahr, nicht den Weg.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Tomas Ribeiros Warnung und Paulos Vorbereitung (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: Alarm, Zeit und Verletzungsgefahr, nicht den Weg.*
 
 *Zustand: Wasseranlage gewarnt, Gitter sabotiert, Beziehung Helots steigt, Angriff beginnt.*
 
@@ -598,7 +598,7 @@ Die Antwort kam schnell. *Du hast versagt. Preis sinkt. Wasseranlage morgen, son
 
 „Da“, sagte Denis. „Drohung schriftlich. Sie werden schlampig, weil sie glauben, er sei allein.“ Er folgte der Spur, während Lina ihm Kaffee brachte, den er nicht trank, und Mara die Tür bewachte, als könnte die Nacht hereinkommen und sich setzen.
 
-*Kipppunkt: W20 gegen Ziel 12 — gesenkt durch Claires Musterdaten und Denis' Papierbuch. Der Wurf verändert nur die Missionslage: ob die Spur heiß bleibt oder der Netz-Alarm steigt, nicht den Weg.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Claires Musterdaten und Denis' Papierbuch (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: ob die Spur heiß bleibt oder der Netz-Alarm steigt, nicht den Weg.*
 
 „Noch eine Wallet“, sagte Denis. „Noch ein Wegwerfagent, irgendwo, der gerade eine freundliche Nachricht über Schuldenberatung bekommt. Ich kann die Zahlung markieren, aber ich kann nicht jeden retten, der heute Nacht sein Handy ansieht und Hoffnung hat.“
 
@@ -694,7 +694,7 @@ Der Zug bremste, Metall auf Metall, ein Geräusch wie ein Tier, das sich wehrt. 
 
 Mara legte ihm kurz die Hand auf die Schulter. „Sie kommen an. Wir tragen sie notfalls selbst.“
 
-*Kipppunkt: W20 gegen Ziel 9 — gesenkt durch Linas Warnung und die Zeugenliste der Arbeiter. Der Wurf verändert nur die Missionslage: Zeit, Alarm und ob jemand verletzt wird, nicht den Weg.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Linas Warnung und die Zeugenliste der Arbeiter (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: Zeit, Alarm und ob jemand verletzt wird, nicht den Weg.*
 
 *Zustand: Entgleisung verhindert, Medikamente sicher, Beweise +1, Lina hat gehandelt und zittert erst danach.*
 
@@ -948,7 +948,7 @@ Claire sah auf die Zeugenliste. „Eine Zeugenliste statt einer Verdächtigenlis
 
 „Dann steht der Preis an der richtigen Stelle“, sagte Mara, und beide lächelten kurz, wie Frauen, die Rechnungen kennen.
 
-*Kipppunkt: W20 gegen Ziel 10 — gesenkt durch Zeugen mit Namen und Linas Aussage. Der Wurf verändert nur die Missionslage: Ruf, Zeit und wie hart das Verfahren wird, nicht den Weg.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Zeugen mit Namen und Linas Aussage (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: Ruf, Zeit und wie hart das Verfahren wird, nicht den Weg.*
 
 *Zustand: Anhörung vorbereitet, Zeugen bereit, Lina steht zu ihrem Schuss, Ruf auf dem Spiel.*
 
@@ -1092,7 +1092,7 @@ Lina senkte das Gewehr einen Fingerbreit, dann ganz. „Jonas Feld“, wiederhol
 
 Er legte es hin und weinte, und Paulo brachte Tee, zu heiß, genau richtig, für einen Saboteur, der keiner geworden war.
 
-*Kipppunkt: W20 gegen Ziel 8 — gesenkt durch Linas Namen-Frage und Paulos Ruhe. Der Wurf verändert nur die Missionslage: ob Jonas Feld redet oder schweigt, nicht den Weg.*
+*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Linas Namen-Frage und Paulos Ruhe (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage: ob Jonas Feld redet oder schweigt, nicht den Weg.*
 
 *Zustand: Lina hat nicht geschossen, Jonas Feld lebt, Belastung bleibt und wird tragbar.*
 

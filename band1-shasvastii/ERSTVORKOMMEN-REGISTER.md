@@ -7,7 +7,7 @@ die erste Nennung im numerischen Text (`manuskript/akt1.md` bis `akt5.md`,
 Abschnitte 1–280), maschinell gegen den Text verifiziert; kein Begriff der
 Tabelle fällt vor seiner Nummer. Wo es später einen ausführlicheren Absatz
 gibt, steht er als Vertiefung daneben. Die Würfelregel im Vorspann von Akt 1
-erklärt Kipppunkt/W20/Zielzahl bereits vor Abschnitt 7.
+erklärt Kipppunkt/W20/WIP-Wurf bereits vor Abschnitt 7.
 
 | Begriff | Abschnitt | Art / Verankerung im Text |
 |---|---|---|
@@ -21,7 +21,7 @@ erklärt Kipppunkt/W20/Zielzahl bereits vor Abschnitt 7.
 | Samenname | 1 | Begriff, Othaes Herkunfts-Erklärung; Vertiefung Abschnitt 5 und 199 |
 | Tarnung | 1 | Gewohnheit, Sshaes Kamera-Erklärung; Vertiefung Abschnitt 2 |
 | Paradiso | 3 | Zeitlinie/Ort, Sshaes Erinnerung ohne Weltjahr |
-| Kipppunkt / W20 / Zielzahl | 7 | Mechanik, Kipppunkt-Absatz (Würfel nur Missionslage) |
+| Kipppunkt / W20 / WIP-Wurf | 7 | Mechanik, Kipppunkt-Absatz (Würfel nur Missionslage) |
 | Cube | 10 | Begriff, Gedächtnisding der Menschen; Vertiefung Abschnitt 57 |
 | toter Briefkasten | 10 | Gewohnheit, Ort ohne Begegnung; Vertiefung Abschnitt 65 und 118 |
 | Nomaden | 17 | Fraktion, Heimat auf Schiffen statt Boden |

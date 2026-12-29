@@ -374,7 +374,7 @@ Ithil nickte und log, wie man lügt, wenn man bleiben will, und die Ärztin wuss
 
 ## 75
 
-Hier war der Kipppunkt, und Kipppunkte sind keine Türen; sie sind Würfe. *Würfle W20 gegen die Zielzahl 14: Tresor, Schloss, Zeit, Tarnung. Gespräche, Informationen und zusätzliche Figuren senken die Zielzahl — Ithils Wissen von innen, Vorns Klinikrhythmus, Othaes Warnung, Sshaes Verzögerung des EI-Befehls. Jeder erreichte Vorteil senkt sie um 2. Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
+Hier war der Kipppunkt, und Kipppunkte sind keine Türen; sie sind Würfe. *WIP-Wurf (W20 ≤ WIP): Tresor, Schloss, Zeit, Tarnung. Vorteile: Ithils Wissen von innen, Vorns Klinikrhythmus, Othaes Warnung, Sshaes Verzögerung des EI-Befehls (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
 
 Die Frau mit dem Zopf stand vor derselben Tür, auf der anderen Seite des Flurs, und Sshae sah sie durch den Spalt der angelehnten Tür, ruhig, die Hand erhoben, nicht zögernd, nur wartend, bis die Pflegerin um die Ecke war. Zwei Frauen, ein Buch, eine Nacht. Die EI drückte hinter Sshaes Augen: *Jetzt. Zeugen löschen.* Sshae atmete, wie Othae es sie gelehrt hatte, als sie noch ein Kind einer Zelle gewesen war, die es nicht mehr gab: ein, Namen, aus, Namen.
 
@@ -714,7 +714,7 @@ Der Kurier ging zum Hafen, zu den Zollbüros, zu einem Schließfach, und die Zel
 
 „Wenn wir sie holen“, sagte Ithil, „wissen die Käufer, dass wir sie haben.“
 
-Hier war wieder ein Kipppunkt, kein Wegweiser. *Würfle W20 gegen die Zielzahl 13: Spur sichern, bevor sie gelöscht wird. Ithils Wissen aus der Klinik, Vorns Flur, Othaes Warnung und Sshaes Lüge an die EI senken die Zielzahl je um 2, wenn du sie hast. Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
+Hier war wieder ein Kipppunkt, kein Wegweiser. *WIP-Wurf (W20 ≤ WIP): Spur sichern, bevor sie gelöscht wird. Vorteile: Ithils Wissen aus der Klinik, Vorns Flur, Othaes Warnung und Sshaes Lüge an die EI (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
 
 „Und der Rest?“, fragte Vorn.
 
@@ -936,7 +936,7 @@ Ithil nickte, ernst wie ein Eid. Vorn sang einen falschen Ton. Othae, im Verstec
 
 „Mitternacht“, sagte Sshae. „Zollbüros. Kurier, Schuldenmann, große Frau, Vater mit Baby. Alle in derselben Nacht, alle mit demselben Papier. Die EI nennt das eine Gelegenheit. Ich nenne es Wetter.“
 
-Hier war der nächste Kipppunkt, und Kipppunkte waren keine Türen, sondern Würfe. *Würfle W20 gegen die Zielzahl 12: Schließfach, Kamera, Zeitfenster, Tarnung. Gespräche mit dem Vater, Ithils Klinikwissen, Vorns Flur, Othaes Warnung und Sshaes Lüge an die EI senken die Zielzahl je um 2, wenn du sie vorbereitet hast. Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
+Hier war der nächste Kipppunkt, und Kipppunkte waren keine Türen, sondern Würfe. *WIP-Wurf (W20 ≤ WIP): Schließfach, Kamera, Zeitfenster, Tarnung. Vorteile: Gespräche mit dem Vater, Ithils Klinikwissen, Vorns Flur, Othaes Warnung und Sshaes Lüge an die EI (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
 
 Die Händlerin schickte eine Nachricht an niemanden und alle: *Gefallen offen. Hafen wird unruhig. Zweiter Käufer bewegt sich.* Vorn las sie an einer Wand, wo sie nicht hätte stehen dürfen, und meldete sie Wort für Wort.
 

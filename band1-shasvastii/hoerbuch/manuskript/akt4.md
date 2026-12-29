@@ -16,7 +16,7 @@ Er öffnete den Beutel an seiner Hüfte nicht. Er kannte den Inhalt auswendig, w
 
 „Sie fürchtet ihn nicht“, sagte Othae. „Sie zählt ihn. Das ist schlimmer.“
 
-Vorn war schon seit einer Stunde wach und hatte nichts gesagt. Das war bei Vorn kein Zustand, das war eine Sprache. Aber heute wartete er auf eine Nachricht von seiner Partnerin, die seit drei Tagen ausblieb, und sein Schweigen hatte eine Kante. Der Rest war auch da, schweigend bei ihnen; was die EI gleichgültig nannte, wollte Sshae nicht noch mehr Leben kosten lassen.
+Vorn war schon seit einer Stunde wach und hatte nichts gesagt. Das war bei Vorn kein Zustand, das war eine Sprache. Aber heute wartete er auf eine Nachricht von seiner Partnerin, die seit drei Tagen ausblieb, und sein Schweigen hatte eine Kante. Der Rest war auch da, schweigend bei ihnen; was die EI gleichgültig nannte, wollte Sshae nicht noch mehr Leben kosten lassen. Auch drüben, bei den Menschen, warteten mehr, als je in einem Bericht stehen würden — Hände an Ventilen, Augen an Türen, Leben, die niemand zählte, weil Zählen schon eine Art von Zielen war.
 
 „Wir gehen zum Dschungelrand“, sagte Sshae. „Dort liegt ein toter Briefkasten der Menschen. Dort wird der Name bewegt.“
 
@@ -78,7 +78,7 @@ Ithil wurde still, und ihre Wangen färbten sich dunkler. „Wenn ich zurückkom
 
 „Dann komm zurück“, sagte Othae. „Das ist auch Lehre. Die einzige, die ich dir befehle.“
 
-Der Uprising der Japaner war für Othae nur ein Riss im menschlichen Lager gewesen, nützlich, nicht betrauert. Menschen spalteten sich um Namen und Flaggen. Samen spalteten sich, um zu wachsen. Othae hielt den Unterschied für den ganzen Krieg.
+Der Uprising der Japaner war für Othae nur ein Riss im menschlichen Lager gewesen, nützlich, nicht betrauert. Menschen spalteten sich um Namen und Flaggen. Samen spalteten sich, um zu wachsen. Othae hielt den Unterschied für den ganzen Krieg — und fürchtete, Ithil könne eines Tages beweisen, dass auch Menschen sich spalteten, um zu wachsen, und Samen nur, um nicht gesehen zu werden.
 
 **[Weiter → 175]**
 
@@ -242,7 +242,7 @@ Vorn las die Stadt wie Wetter: Druck von der Klinik, Wind von den Schulden, ein 
 
 „Und die Menschen, die beobachten werden?“
 
-„Die große Frau mit der ruhigen Stimme führt. Ein Mann, der Witze macht, auch im Schlamm. Eine Junge, die Atemzüge zählt. Sie schießen nicht zuerst. Das haben sie geübt wie eine Religion.“
+„Die Anführerin der Menschen, ruhige Stimme, Zopf nass vom Regen, führt. Ein Mann, der Witze macht, auch im Schlamm. Eine Junge, die Atemzüge zählt. Sie schießen nicht zuerst. Das haben sie geübt wie eine Religion.“
 
 Othae nickte. Er respektierte Menschen, die Nichtschießen übten. Es war schwerer als Schießen und wurde schlechter bezahlt, in jeder Armee, auf jeder Welt.
 
@@ -274,7 +274,7 @@ Als der Korridor brannte, hatte Vaess die Verwundeten getragen, einen nach dem a
 
 „Weil ich gefragt habe, was gerettet werden darf?“
 
-„Weil du die Frage stellst, die er gestellt hat. Er hätte den Namen im Ledger nicht gelöscht. Er hätte den Menschen gesucht, dem er gehört, und ihn behandelt, wenn er krank war, und ihm Tee gekocht, wenn er nicht krank war. So war er. Unpraktisch wie Regen in der Ernte.“
+„Weil du die Frage stellst, die er gestellt hat. Er hätte den Namen im Ledger nicht gelöscht. Er hätte den Menschen gesucht, dem er gehört, und ihn behandelt, wenn er krank war, und ihm Tee gekocht, wenn er nicht krank war. So war er. Unpraktisch wie Regen zur falschen Jahreszeit.“
 
 Ithil lächelte traurig. „Ich hätte ihn gemocht.“
 
@@ -304,7 +304,7 @@ Ithil versuchte es mit einem Wort ihrer eigenen Sprache, einem alten, das in ihr
 
 „So. Jetzt gehört es dir nicht mehr. Jetzt trägst du es.“
 
-Sie nickte ernst und steckte die Regenphiole ein, die sie immer bei sich trug, Wasser von Acontecimento, gesammelt an einem Tag, an dem niemand geschossen hatte. „Wenn ich zurückkomme“, sagte sie, „erzähle ich es. Auch die falschen Aussprachen. Gerade die.“
+Sie nickte ernst und steckte die Regenphiole ein, die sie immer bei sich trug, Wasser von Acontecimento, der Welt, auf der Porto Azul lag, gesammelt an einem Tag, an dem niemand geschossen hatte. „Wenn ich zurückkomme“, sagte sie, „erzähle ich es. Auch die falschen Aussprachen. Gerade die.“
 
 „Dann komm zurück“, sagte Othae, und es war Befehl und Bitte zugleich.
 
@@ -384,7 +384,7 @@ Seine Warnung kam über Kanäle, die keine Namen hatten: Die Zelle sei zu langsa
 
 „Wir sind nicht da“, sagte Vorn aus dem Schatten. „Das ist unsere Ehre. Sie sieht nur anders aus.“
 
-Ithil lachte, überrascht, und selbst Sshae lächelte fast. Othae legte die Hand auf den Beutel. EI-Druck, Kharvok-Druck, Ssaels Stimme ohne Körper — alle zogen an der Zelle wie Wetter an einem jungen Baum. Der Baum bog sich. Er brach nicht. Das war ihre ganze Strategie seit Generationen, und sie war keine Feigheit. Sie war die Art, wie Samen überlebten: nicht durch Stärke, sondern durch Geduld und Erde.
+Ithil lachte, überrascht, und selbst Sshae lächelte fast. Othaes Finger fanden den Beutel. EI-Druck, Kharvok-Druck, Ssaels Stimme ohne Körper — alle zogen an der Zelle wie Wetter an einem jungen Baum. Der Baum bog sich. Er brach nicht. Das war ihre ganze Strategie seit Generationen, und sie war keine Feigheit. Sie war die Art, wie Samen überlebten: nicht durch Stärke, sondern durch Geduld und Erde.
 
 „Tarnung prüfen“, sagte Sshae. „Zweimal. Wer einmal prüft, hofft. Wer zweimal prüft, arbeitet.“
 
@@ -538,7 +538,7 @@ Aber ein Samen, der nur in seinem Beutel sicher war, war schon verloren. Das hat
 
 „Dann liegt er im Pfosten und wartet, wie wir warten. Samen können warten. Das ist ihre ganze Kunst.“ Er lächelte schief. „Unsere auch. Wir haben es nur vergessen, weil Befehle Eile vortäuschen.“
 
-Die Junge auf der anderen Seite zählte weiter Atemzüge. Die große Frau lag still. Der Mann machte keinen Witz mehr. Der Motor kam näher.
+Die Junge auf der anderen Seite zählte weiter Atemzüge. Die Leutnantin lag still. Der Mann machte keinen Witz mehr. Der Motor kam näher.
 
 Othae öffnete die Hand ein wenig, nur ein wenig, und übte Loslassen, wie andere Nichtschießen übten: langsam, ehrlich, zusammen mit denen, die neben ihm lagen und nichts sagten.
 
@@ -546,7 +546,7 @@ Othae öffnete die Hand ein wenig, nur ein wenig, und übte Loslassen, wie ander
 
 ## 191
 
-Sshae beobachtete die große Frau mit der ruhigen Stimme und erkannte eine Anführerin, wie man Wetter erkennt: am Druck, nicht an der Lautstärke.
+Sshae beobachtete die Anführerin der Menschen und erkannte eine Anführerin, wie man Wetter erkennt: am Druck, nicht an der Lautstärke.
 
 Sie sprach wenig. Sie ließ die Junge zählen und den Mann Witze machen und hielt beide zusammen, ohne sie zu besitzen. Sie hatte kopieren befohlen statt zu stehlen, das wusste Sshae noch nicht, aber sie ahnte es an der Art, wie die drei lagen: nicht wie Jäger, die Beute wollten, sondern wie Wächter, die etwas bewahren wollten, das ihnen nicht gehörte.
 
@@ -660,7 +660,7 @@ Keine Jagd. Er gehorchte. Aber er prägte sich den Abdruck ein, jeden Millimeter
 
 Othae gab den Samen weiter, als alle auf den Namen sahen.
 
-Die Junge kroch zum Pfosten, langsam, mit Schlamm in den Ärmeln, und legte einen Leser an die Kapsel, statt sie zu nehmen. Der Mann in der Mulde hielt die Sensoren, die große Frau hielt die Stellung, Ithil hielt den Atem an. Niemand sah auf die Rückseite des Pfostens, wo die Aushöhlung eine zweite, ältere Kammer hatte, von Händen gemacht, die nicht menschlich waren.
+Die Junge kroch zum Pfosten, langsam, mit Schlamm in den Ärmeln, und legte einen Leser an die Kapsel, statt sie zu nehmen. Der Mann in der Mulde hielt die Sensoren, die Frau hielt die Stellung, Ithil hielt den Atem an. Niemand sah auf die Rückseite des Pfostens, wo die Aushöhlung eine zweite, ältere Kammer hatte, von Händen gemacht, die nicht menschlich waren.
 
 Othae glitt dorthin, lautlos, mit schmerzender linker Seite und einer Phiole in der Hand, die er seit Jahren trug. Er legte sie in die Kammer, versiegelte sie mit Wachs und einem Zeichen, das nur eine andere Zelle lesen konnte, und zog die Hand leer zurück, wie der Kurier vor ihm. Er stand einen Herzschlag lang da, als hätte er etwas von sich selbst dort hineingelegt und wüsste nun nicht, ob er ohne es weitergehen konnte.
 
@@ -678,7 +678,7 @@ Sein Beutel war leichter und schwerer zugleich. Er legte die Hand darauf und zä
 
 Die Menschen kopierten die Kapsel, statt sie zu stehlen, und die Zelle staunte lautlos.
 
-Die Junge lag am Pfosten und hielt still, die Sekunden, die sich anfühlten wie Stunden, während der Regen auf ihren Helm trommelte. Der Mann las Sensoren und flüsterte Zahlen. Die große Frau hielt die Stellung und schoss nicht, auch nicht ins Grün, wo etwas still hielt, das kein Tier war.
+Die Junge lag am Pfosten und hielt still, die Sekunden, die sich anfühlten wie Stunden, während der Regen auf ihren Helm trommelte. Der Mann las Sensoren und flüsterte Zahlen. Die Leutnantin hielt die Stellung und schoss nicht, auch nicht ins Grün, wo etwas still hielt, das kein Tier war.
 
 „Sie stehlen nicht“, flüsterte Ithil. „Sie kopieren. Sie wollen wissen, nicht besitzen.“
 
@@ -803,7 +803,7 @@ Othae nickte. „Vaess hätte gesagt: Gegenwart. Sieh den Menschen, bevor du die
 
 „Vaess ist tot.“
 
-„Ja. Und er hat recht behalten, was unpraktisch ist, wie Regen in der Ernte.“
+„Ja. Und er hat recht behalten, was unpraktisch ist, wie Regen zur falschen Jahreszeit.“
 
 Sshae sah zur Stadt hinunter, wo ein Hauptmann eine Schuld schriftlich machte und eine große Frau Tee kalt werden ließ und eine Junge eine ehrliche Nachricht schrieb, die sie vielleicht abschickte. „Wir beobachten die Anlage“, sagte sie. „Wir besorgen, wer den Namen kauft. Wir löschen nicht. Das ist mein Befehl, und er ist meiner.“
 
@@ -815,7 +815,7 @@ Es war Trotz und Urteil und Buße zugleich. Othae erkannte alle drei und sagte n
 
 Vorn hörte den Namen durch das Fenster, falsch betont, und korrigierte ihn innerlich, wie er sein Lied falsch sang: aus Treue zur Person, die ihn so getragen hatte.
 
-Die Menschen drinnen waren nicht böse. Das war das Schwierige. Der Mann mit den Witzen schrieb in ein Notizbuch aus Papier, langsam, mit Datum. Die Junge stand in der Tür, noch im Schlamm. Die große Frau sah den Hauptmann an, zu genau. Sie besaßen den Namen jetzt als Schuld und wollten ihn wieder existieren lassen, auch wenn es sie kostete. Das respektierte Vorn. Respekt war keine Lehre, es war Beobachtung.
+Die Menschen drinnen waren nicht böse. Das war das Schwierige. Der Mann mit den Witzen schrieb in ein Notizbuch aus Papier, langsam, mit Datum. Die Junge stand in der Tür, noch im Schlamm. Die Frau mit dem Zopf sah den Hauptmann an, zu genau. Sie besaßen den Namen jetzt als Schuld und wollten ihn wieder existieren lassen, auch wenn es sie kostete. Das respektierte Vorn. Respekt war keine Lehre, es war Beobachtung.
 
 Aber sie sprachen ihn falsch aus. „Ill-Saren“, ohne Atemzug, ohne Pause, wie ein Ding. Ein Samenname war kein Ding. Er war eine Übergabe: Jemand hatte einem Menschen vertraut, der nicht menschlich war, und der Mensch hatte ihn getragen, durch Schulden und Angst und ein Ledger, in dem er nie existiert hatte.
 
@@ -865,7 +865,7 @@ Vorn gab ein Zeichen: Dritte Spur wieder, an der Weggabelung, frisch. Vielleicht
 
 Die Menschen in der Stadt bereiteten sich auch vor, das wusste die Zelle aus Spuren und Geräuschen: Training, Meditation, Gutachten, Wahrheiten in Küchen. Zwei Teams, ein Name, eine Anlage, die Silk für eine Klinik raffinierte und Daten an alle verkaufte, die zahlten. Sie rettete Kranke und verriet sie zugleich, und es gab keinen sauberen Weg, nur Entscheidungen, deren Folgen man trug.
 
-Othae legte die Hand auf den Beutel. „Was gerettet werden darf, entscheidet sich dort“, sagte er. „Nicht alles. Aber Name, Samen und Zeugen. Wenn wir das schaffen, haben wir mehr getan als gehorcht.“
+Othae schloss die Hand um den Beutel. „Was gerettet werden darf, entscheidet sich dort“, sagte er. „Nicht alles. Aber Name, Samen und Zeugen. Wenn wir das schaffen, haben wir mehr getan als gehorcht.“
 
 **[1]** Othae geht zum Pfosten und prüft die Kammer, ohne Begegnung. Zustand: *Samenübergabe / Tarnung*. → 206
 
@@ -1089,7 +1089,7 @@ Othae nickte. „Keine Begegnung. Ein Pfosten, eine Nachricht, Hände, die sie f
 
 „Und wenn sie es für eine Falle halten?“
 
-„Sie werden zweifeln. Zweifel ist Arbeit. Sie beobachten, bevor sie löschen. Sie haben es schon getan. Die Junge hat nicht geschossen. Die große Frau hat kopiert statt gestohlen. Das sind Zeichen, wie unsere in Rinde. Man muss sie lesen wollen.“
+„Sie werden zweifeln. Zweifel ist Arbeit. Sie beobachten, bevor sie löschen. Sie haben es schon getan. Die Junge hat nicht geschossen. Die Frau mit dem Zopf hat kopiert statt gestohlen. Das sind Zeichen, wie unsere in Rinde. Man muss sie lesen wollen.“
 
 Sshae faltete die Nachricht und steckte sie ein, neben den Samen, den sie nie pflanzte. Morgen würde sie im Pfosten liegen. Heute trug sie sie noch, wie einen Namen, den man nicht löscht.
 
@@ -1111,7 +1111,7 @@ Ssaels Stimme ohne Körper schwieg. Kharvoks Druck blieb. Die EI zählte in Kont
 
 Er legte die Hand auf den Beutel, in dem eine Phiole fehlte, und Ithil legte ihre Hand kurz daneben, wo ihr kleiner Samen lag. Was gerettet werden durfte, war entschieden. Was es kosten würde, nicht.
 
-*Missionslage: Ein W20 an dieser Stelle verändert nur Tarnung, EI-Druck, Samen oder Beziehungen der Anlage-Mission — Gespräche und Hilfe senken die Zielzahl. Er entscheidet nicht, welchen Weg der Roman nimmt; das tun die, die tragen.*
+*Missionslage: Ein W20 an dieser Stelle verändert nur Tarnung, EI-Druck, Samen oder Beziehungen der Anlage-Mission — Vorteile geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Er entscheidet nicht, welchen Weg der Roman nimmt; das tun die, die tragen.*
 
 **[1]** Othae entscheidet, welcher Samen bei der Zelle bleibt und welcher geht. Zustand: *Samen / Othae*. → 218
 
@@ -1215,13 +1215,13 @@ Am Morgen vor der Raffination war der Pfosten leer bis auf die Nachricht, die Ss
 
 Die Samenübergabe war gelungen, ohne Begegnung, ohne Gesicht, ohne Dank. Die Botschaft an die Menschen lag bereit, ohne Begegnung, ohne Gesicht, ohne Garantie. Othae stand im Grün und sah, wie die Menschen kamen, die Nachricht fanden und zu lange stehen blieben, wie ein Hauptmann auf einen Bildschirm gesehen hatte: als wäre ein Name ein Grab und eine Nachricht eine Hand, die man nicht sah.
 
-Die große Frau mit der ruhigen Stimme las laut, was Sshae geschrieben hatte, und sprach dabei keinen Samennamen aus, falsch oder richtig. Das war gut. Manche Namen musste man erst hören, bevor man sie sagen durfte.
+die Frau las laut, was Sshae geschrieben hatte, und sprach dabei keinen Samennamen aus, falsch oder richtig. Das war gut. Manche Namen musste man erst hören, bevor man sie sagen durfte.
 
 „Sie glauben es“, flüsterte Ithil. „Oder sie zweifeln richtig. Beides ist Arbeit.“
 
 „Sie beobachten auch“, sagte Vorn. „Sie schießen nicht zuerst. Wir auch nicht. Das ist unsere ganze Diplomatie, und sie hält.“
 
-Othae legte die Hand auf den Beutel, in dem eine Phiole fehlte und eine Reserve blieb, und Ithil legte ihre Hand kurz daneben, wo ihr kleiner Samen lag. Was gerettet worden war, war nicht alles: ein Samen fort, ein Name getragen, Zeugen nicht gelöscht, eine Nachricht übergeben. Was nicht gerettet worden war, war ihre Unschuld, und die ließen sie im Regen liegen, wo sie hingehörte.
+Othaes Finger fanden den Beutel, in dem eine Phiole fehlte und eine Reserve blieb, und Ithil legte ihre Hand kurz daneben, wo ihr kleiner Samen lag. Was gerettet worden war, war nicht alles: ein Samen fort, ein Name getragen, Zeugen nicht gelöscht, eine Nachricht übergeben. Was nicht gerettet worden war, war ihre Unschuld, und die ließen sie im Regen liegen, wo sie hingehörte.
 
 „Heute Nacht Anlage“, sagte Sshae. „Observieren, besorgen, nicht zuerst schießen, nicht zuerst löschen.“
 
