@@ -28,35 +28,50 @@
 <line x1="0" y1="960" x2="960" y2="960" stroke="#c9d2dc" stroke-width="1"/>
 <rect x="0" y="720" width="960" height="240" fill="#dbe7f5"/>
 <rect x="0" y="0" width="960" height="240" fill="#d9eadf"/>
+<line x1="0" y1="480" x2="960" y2="480" stroke="#b5761b" stroke-width="3" stroke-dasharray="14 8"/>
 <text x="480" y="42" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#1a2332">Mission 2 — Die Klinik ohne Namen</text>
-<text x="480" y="72" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1a2332">Klinik ohne Namen · Spielfeld 48 × 48 Zoll · Raster 4 Zoll</text>
+<text x="480" y="72" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1a2332">Klinik ohne Namen · Spielfeld 48 × 48 Zoll · Raster 4 Zoll · Ziele auf der Mittellinie</text>
 <text x="480" y="112" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2e6b4f">Aufstellungszone Shasvastii (12 Zoll)</text>
 <text x="480" y="925" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2456a6">Aufstellungszone PanOceania (12 Zoll)</text>
-<rect x="380" y="650" width="200" height="90" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
-<text x="480.0" y="701.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Empfang</text>
-<rect x="120" y="480" width="200" height="130" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
-<text x="220.0" y="551.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Wartezimmer</text>
-<rect x="640" y="480" width="200" height="130" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
-<text x="740.0" y="551.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Behandlungsräume</text>
-<rect x="380" y="300" width="200" height="110" rx="8" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
-<text x="480.0" y="361.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Büro Haddad · Tresor</text>
-<rect x="650" y="250" width="170" height="100" rx="8" fill="#bcd6e8" stroke="#1a2332" stroke-width="2"/>
-<text x="735.0" y="306.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kühlraum Silk</text>
 <rect x="430" y="120" width="100" height="60" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
 <text x="480.0" y="156.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Hinterausgang</text>
-<circle cx="480" cy="285" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="480" y="259" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P1 Ledger/Tresor</text>
-<circle cx="740" cy="465" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="740" y="439" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P2 Behandlungsdaten</text>
-<circle cx="220" cy="465" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
-<text x="220" y="439" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S1 Dienstplan</text>
-<circle cx="735" cy="235" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
-<text x="735" y="209" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S2 Silk-Charge</text>
-<circle cx="480" cy="425" r="17" fill="#7a4fa3" stroke="#ffffff" stroke-width="4"/>
-<text x="480" y="399" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Haddad (Zivilist)</text>
-<circle cx="850" cy="650" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
-<text x="850" y="624" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Mei-Lin (Auto-Player)</text>
-<circle cx="565" cy="355" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
-<text x="565" y="329" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Name im Ledger</text>
+<rect x="380" y="650" width="200" height="90" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="480.0" y="701.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Empfang</text>
+<rect x="120" y="560" width="200" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="220.0" y="621.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Wartezimmer</text>
+<rect x="640" y="560" width="200" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="740.0" y="621.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Station Aisha</text>
+<rect x="120" y="290" width="200" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="220.0" y="351.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Nordwest-Gang</text>
+<rect x="640" y="290" width="200" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="740.0" y="351.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Wartebereich Nord</text>
+<rect x="110" y="425" width="220" height="110" rx="8" fill="#bcd6e8" stroke="#1a2332" stroke-width="2"/>
+<text x="220.0" y="486.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kühlraum</text>
+<rect x="380" y="420" width="200" height="120" rx="8" fill="#e8c9c9" stroke="#1a2332" stroke-width="2"/>
+<text x="480.0" y="486.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Büro Haddad · Tresor</text>
+<rect x="630" y="425" width="220" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="740.0" y="486.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Behandlungsräume</text>
+<circle cx="220" cy="480" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
+<text x="220" y="418" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S2 Silk-Charge</text>
+<circle cx="480" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="480" y="410" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P1 Ledger/Tresor</text>
+<circle cx="740" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="740" y="418" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P2 Behandlungsdaten</text>
+<circle cx="610" cy="480" r="17" fill="#7a4fa3" stroke="#ffffff" stroke-width="4"/>
+<text x="610" y="524" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Haddad (Zivilist)</text>
+<circle cx="880" cy="480" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
+<text x="880" y="524" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Mei-Lin</text>
+<circle cx="220" cy="615" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
+<text x="220" y="659" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Selin</text>
+<circle cx="740" cy="615" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
+<text x="740" y="659" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S1 Dienstplan</text>
+<circle cx="480" cy="620" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
+<text x="480" y="664" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Terminal Süd</text>
+<circle cx="220" cy="345" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
+<text x="220" y="319" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Vorns Skizze</text>
+<circle cx="740" cy="345" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
+<text x="740" y="319" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Patient (Ithil)</text>
+<circle cx="480" cy="340" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
+<text x="480" y="314" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Terminal Nord</text>
 <text x="480" y="955" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1a2332">Eigene Skizze · unclesrouge · inoffizieller Fan-Artikel</text>
 </svg>
