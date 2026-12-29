@@ -258,9 +258,14 @@ def ziele_html(band, nr, text):
     ABHAKEN.md, Rinaldo 2026-12-29). Quelle ist die strukturierte Liste in der
     Missionsbuch-.md (- ☐ Text — N Punkte); PDF zeigt dieselben Kästchen leer.
     Classified-Text steht verdeckt im HTML und wird erst per Aufdecken sichtbar."""
-    gruppen, aktuell, notizen = {}, None, []
+    gruppen, aktuell, notizen, tisch = {}, None, [], []
     for zeile in text.splitlines():
         zeile = zeile.strip()
+        # Unterabschnitt „Mission N am Tisch“ als zusammenhängenden Markdown-
+        # Block erhalten, damit Tabelle, Fettdruck und Listen nicht zerfallen.
+        if zeile.startswith("### ") or tisch:
+            tisch.append(zeile)
+            continue
         m = re.match(r"^\*\*(Primärziele|Sekundärziele|Classified Objectives|Gesamt)[^*]*:\*\*\s*(.*)$", zeile)
         if m:
             aktuell = m.group(1)
@@ -307,7 +312,7 @@ def ziele_html(band, nr, text):
                         + '<p class="mz-stand"></p>'
                         '<button type="button" class="mz-abschluss">Mission abgeschlossen</button> '
                         '<button type="button" class="mz-reset">Mission zurücksetzen</button></div>')
-    notiz_html = "".join(md_html(n) for n in notizen)
+    notiz_html = "".join(md_html(n) for n in notizen) + md_html("\n".join(tisch))
     return (f'<div class="mz" data-band="{band}" data-mission="{nr}">'
             '<p class="mz-kampagne"></p>'
             + seiten_html + notiz_html

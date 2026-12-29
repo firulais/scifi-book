@@ -28,35 +28,40 @@
 <line x1="0" y1="960" x2="960" y2="960" stroke="#c9d2dc" stroke-width="1"/>
 <rect x="0" y="720" width="960" height="240" fill="#dbe7f5"/>
 <rect x="0" y="0" width="960" height="240" fill="#d9eadf"/>
+<line x1="0" y1="480" x2="960" y2="480" stroke="#1a2332" stroke-width="3" stroke-dasharray="14 10"/>
 <text x="480" y="42" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#1a2332">Mission 3 — Wegwerfagenten</text>
-<text x="480" y="72" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1a2332">Hafen / Infrastruktur · Spielfeld 48 × 48 Zoll · Raster 4 Zoll</text>
+<text x="480" y="72" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1a2332">Hafen / Infrastruktur · Spielfeld 48 × 48 Zoll · Raster 4 Zoll · Ziele auf der Mittellinie</text>
 <text x="480" y="112" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2e6b4f">Aufstellungszone Shasvastii (12 Zoll)</text>
 <text x="480" y="925" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2456a6">Aufstellungszone PanOceania (12 Zoll)</text>
-<rect x="400" y="180" width="160" height="220" rx="8" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
-<text x="480.0" y="296.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kran 7</text>
-<rect x="100" y="520" width="190" height="120" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
-<text x="195.0" y="586.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Zollhof</text>
-<rect x="680" y="520" width="170" height="110" rx="8" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
-<text x="765.0" y="581.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Energieknoten</text>
-<rect x="680" y="250" width="170" height="100" rx="8" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
-<text x="765.0" y="306.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Wasserknoten</text>
-<rect x="340" y="620" width="280" height="100" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
-<text x="480.0" y="676.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Arbeiterbereich</text>
-<rect x="430" y="800" width="100" height="50" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
-<text x="480.0" y="831.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Tor 3</text>
-<circle cx="480" cy="165" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="480" y="139" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">R1 Kransteuerung</text>
-<circle cx="765" cy="505" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="765" y="479" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">R2 Energie</text>
-<circle cx="765" cy="235" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="765" y="209" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">R3 Wasser</text>
-<circle cx="195" cy="505" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
-<text x="195" y="479" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S1 Beweise Zoll</text>
-<circle cx="195" cy="655" r="17" fill="#7a4fa3" stroke="#ffffff" stroke-width="4"/>
-<text x="195" y="629" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Rui + Familie (CivEvac)</text>
-<circle cx="850" cy="760" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
-<text x="850" y="734" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Claire (Auto-Player)</text>
-<circle cx="565" cy="300" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
-<text x="565" y="274" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Sabotagegerät</text>
+<rect x="70" y="285" width="210" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="175.0" y="346.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Kran 7</text>
+<rect x="680" y="285" width="210" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="785.0" y="346.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Lagerhallen</text>
+<rect x="70" y="565" width="210" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="175.0" y="626.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Zollhof</text>
+<rect x="680" y="565" width="210" height="110" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="785.0" y="626.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Arbeiterbereich</text>
+<rect x="405" y="790" width="150" height="55" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
+<text x="480.0" y="823.5" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Tor 3</text>
+<circle cx="80" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="80" y="438" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">R1 Kransteuerung</text>
+<circle cx="168" cy="480" r="17" fill="#0e7490" stroke="#ffffff" stroke-width="4"/>
+<text x="168" y="535" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">Marta Ilves</text>
+<circle cx="256" cy="480" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
+<text x="256" y="438" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">S1 Beweise Zoll</text>
+<circle cx="344" cy="480" r="17" fill="#7a4fa3" stroke="#ffffff" stroke-width="4"/>
+<text x="344" y="535" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">Rui + Familie</text>
+<circle cx="432" cy="480" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
+<text x="432" y="438" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">Claire Vasseur</text>
+<circle cx="520" cy="480" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
+<text x="520" y="535" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">Toter Briefkasten</text>
+<circle cx="608" cy="480" r="17" fill="#7f1d1d" stroke="#ffffff" stroke-width="4"/>
+<text x="608" y="438" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">Sabotagegerät</text>
+<circle cx="696" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="696" y="535" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">R2 Energie</text>
+<circle cx="784" cy="480" r="17" fill="#0e7490" stroke="#ffffff" stroke-width="4"/>
+<text x="784" y="438" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">Paulo Serra</text>
+<circle cx="872" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="872" y="535" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a2332">R3 Wasser</text>
 <text x="480" y="955" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1a2332">Eigene Skizze · unclesrouge · inoffizieller Fan-Artikel</text>
 </svg>
