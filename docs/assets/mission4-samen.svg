@@ -26,6 +26,8 @@
 <line x1="0" y1="880" x2="960" y2="880" stroke="#c9d2dc" stroke-width="1"/>
 <line x1="960" y1="0" x2="960" y2="960" stroke="#c9d2dc" stroke-width="1"/>
 <line x1="0" y1="960" x2="960" y2="960" stroke="#c9d2dc" stroke-width="1"/>
+<line x1="0" y1="480" x2="960" y2="480" stroke="#7a4fa3" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="952" y="472" text-anchor="end" font-family="sans-serif" font-size="15" fill="#7a4fa3">Mittellinie</text>
 <rect x="0" y="720" width="960" height="240" fill="#dbe7f5"/>
 <rect x="0" y="0" width="960" height="240" fill="#d9eadf"/>
 <text x="480" y="42" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#1a2332">Mission 4 — Samen</text>
@@ -42,19 +44,15 @@
 <text x="480.0" y="866.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Weg nach Porto Azul</text>
 <rect x="720" y="540" width="150" height="100" rx="8" fill="#d8dde3" stroke="#1a2332" stroke-width="2"/>
 <text x="795.0" y="596.0" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1a2332">Beobachtungspunkt</text>
-<circle cx="480" cy="465" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="480" y="439" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P1 Toter Briefkasten</text>
-<circle cx="610" cy="540" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
-<text x="610" y="514" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P2 Name (Designated)</text>
-<circle cx="350" cy="540" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
-<text x="350" y="514" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S1 Spur sichern</text>
-<circle cx="795" cy="525" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
-<text x="795" y="499" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S2 Samenbehälter</text>
-<circle cx="610" cy="600" r="17" fill="#7a4fa3" stroke="#ffffff" stroke-width="4"/>
-<text x="610" y="574" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Träger des Namens</text>
-<circle cx="150" cy="720" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
-<text x="150" y="694" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Mei-Lin/ALEPH (Auto)</text>
-<circle cx="480" cy="390" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
-<text x="480" y="364" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Ithils Regenphiole</text>
+<circle cx="480" cy="480" r="17" fill="#b03030" stroke="#ffffff" stroke-width="4"/>
+<text x="480" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P1 Toter Briefkasten</text>
+<circle cx="640" cy="480" r="17" fill="#7a4fa3" stroke="#ffffff" stroke-width="4"/>
+<text x="640" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">P2 Träger des Namens (ab Runde 2)</text>
+<circle cx="240" cy="480" r="17" fill="#2456a6" stroke="#ffffff" stroke-width="4"/>
+<text x="240" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S1 Spur sichern</text>
+<circle cx="800" cy="480" r="17" fill="#2e6b4f" stroke="#ffffff" stroke-width="4"/>
+<text x="800" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">S2 Samenbehälter</text>
+<circle cx="110" cy="480" r="17" fill="#b5761b" stroke="#ffffff" stroke-width="4"/>
+<text x="110" y="454" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Mei-Lin/ALEPH (Auto)</text>
 <text x="480" y="955" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1a2332">Eigene Skizze · unclesrouge · inoffizieller Fan-Artikel</text>
 </svg>

@@ -343,29 +343,29 @@ Die Zelle sollte wissen, ob sie auf der Liste der Wegwerfbaren stand — und sie
 
 ## Schauplatz und Aufstellung
 
-Hafen mit drei Infrastrukturknoten: Kransteuerung, Energie, Wasser. Zollhof, Arbeiterbereich, Tor 3. Zivilisten: Arbeiter mit Namen, Rui und seine Familie. PanOceania stellt in der südlichen Zone an Tor 3 auf, die Shasvastii in der nördlichen an Kran und Lagerhallen.
+Hafen mit drei Infrastrukturknoten: Kransteuerung, Energie, Wasser. Zollhof, Arbeiterbereich, Tor 3. Zivilisten: Arbeiter mit Namen, Rui und seine Familie. PanOceania stellt in der südlichen Zone an Tor 3 auf, die Shasvastii in der nördlichen Zone an den Lagerhallen. Kein Ziel liegt in einer Aufstellungszone: R1, R2, R3, das Zollbüro mit den Beweisen und Rui mit seiner Familie liegen alle auf der Mittellinie, von beiden Zonen gleich weit entfernt.
 
 ### Karte beschreiben und nachbauen
 
-- **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
-- **Aufstellungszonen:** PanOceania Süden/Tor 3, Shasvastii Norden/Kran und Lagerhallen, je 12 Zoll wie auf der Karte.
-- **Ziele auf der Karte:** R1 Kransteuerung, R2 Energie und R3 Wasser als Resilience-Knoten; S1 Beweise im Zollbüro und Rui mit Familie als Sekundärziele.
-- **Auto-Player und Zivilisten:** Claire/Audit (Auto-Player), Arbeiter, Rui und Familie. Marker mit Namen stellen, nicht als Dekoration.
-- **Gelände und Nachbau:** Hafen mit Zollhof, Arbeiterbereich, drei markierten Knoten; Nachbau: drei Konsolen/Marker verteilt, Container und Hallen dazwischen. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
+- **Spielfeld:** 48 × 48 Zoll (122 × 122 cm), Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
+- **Aufstellungszonen:** PanOceania Süden/Tor 3, Shasvastii Norden/Lagerhallen, je 12 Zoll (30 cm) wie auf der Karte.
+- **Ziele auf der Karte:** Alle Ziel- und Classified-Marker liegen auf der Mittellinie (24 Zoll / 60 cm von jeder Spielfeldkante, 12 Zoll / 30 cm von jeder Aufstellungszone), von West nach Ost verteilt: R1 Kransteuerung, Marta Ilves, S1 Beweise im Zollbüro, Rui + Familie, Claire Vasseur, Toter Briefkasten, Sabotagegerät, R2 Energie, Paulo Serra und R3 Wasser. R1, R2 und R3 sind die Resilience-Knoten; S1 und Rui + Familie sind die Sekundärziele; Toter Briefkasten und Sabotagegerät gehören zu den Classifieds.
+- **Auto-Player und Zivilisten:** Claire/Audit (Auto-Player), Marta Ilves und Paulo Serra (Zeugen mit Namen), Rui und Familie als ein gemeinsamer Marker. Marker mit Namen stellen, nicht als Dekoration.
+- **Gelände und Nachbau:** Hafen mit Zollhof, Arbeiterbereich, drei markierten Knoten; Nachbau: drei Konsolen/Marker auf der Mittellinie, Container und Hallen nördlich und südlich davon als Deckung. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben — aber kein Ziel in einer Aufstellungszone.
 
 ![Karte Mission 3](svg/mission3-wegwerfagenten.svg)
 
 ## Ziele und Zielpunkte
 
 **Primärziele, Resilience Operations, drei Knoten zu je 2 Punkten:**
-- ☐ Kransteuerung am Missionsende kontrollieren und funktionsfähig halten — 2 Punkte
-- ☐ Energie am Missionsende kontrollieren und funktionsfähig halten — 2 Punkte
-- ☐ Wasser am Missionsende kontrollieren und funktionsfähig halten — 2 Punkte
+- ☐ R1 Kransteuerung am Missionsende kontrollieren und funktionsfähig halten — 2 Punkte
+- ☐ R2 Energie am Missionsende kontrollieren und funktionsfähig halten — 2 Punkte
+- ☐ R3 Wasser am Missionsende kontrollieren und funktionsfähig halten — 2 Punkte
 
 Am Ende jeder Runde prüft ihr, wer jeden Knoten kontrolliert und ob er noch funktioniert; Sabotage und Reparatur durch Spezialisten verändern diesen Zustand. Die Punkte gibt es einmal am Missionsende: 2 Punkte je Knoten an die Seite, die ihn dann kontrolliert und funktionsfähig hält — höchstens 6 Punkte, nicht 6 je Runde.
 
 **Sekundärziele, zwei Ziele zu je 2 Punkten:**
-- ☐ Beweise im Zollbüro besorgen. — 2 Punkte
+- ☐ S1 Beweise im Zollbüro besorgen. — 2 Punkte
 - ☐ Rui und seine Familie per CivEvac in Sicherheit bringen. — 2 Punkte
 
 **Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
@@ -375,21 +375,57 @@ Am Ende jeder Runde prüft ihr, wer jeden Knoten kontrolliert und ob er noch fun
 
 **Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
+### Mission 3 am Tisch
+
+Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht. Würfel wie in Infinity: **W20 ≤ WIP der Figur**; jeder Vorteil gibt +3 auf den WIP-Wert, höchstens +6; je Alarmstufe über 1 gilt −3.
+
+| Was | Wer | Wurf | Ergebnis |
+|---|---|---|---|
+| Knoten R1, R2 oder R3 reparieren | Spezialist | WIP | Der Knoten funktioniert wieder |
+| Beweise nehmen (S1) | jede Figur | keiner | Die Figur trägt die Beweise |
+| Rui und Familie mitnehmen | jede Figur | keiner | Der Familien-Marker folgt ihr |
+| Sabotagegerät zerstören | Spezialist | WIP | Gerät zerstört, Kran bleibt heil |
+| Marta Ilves oder Paulo Serra ansprechen | jede Figur | keiner | Dein Team hat einen Zeugen mit Namen |
+| Claire die Beweise zuerst zeigen | Figur, die S1 trägt | keiner | O-12-Schutz für dein Team (siehe unten) |
+| Toten Briefkasten öffnen | nur Vorn | keiner | Beweis, dass seine Partnerin nicht mehr schreibt |
+
+Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Der erste Fehlschlag je Team erhöht die Alarmstufe um 1.
+
+**Sabotage und Reparatur:** Zu Beginn jeder Runde fällt genau ein Knoten aus, in dieser Reihenfolge: Runde 1 R1 Kransteuerung, Runde 2 R2 Energie, Runde 3 R3 Wasser. Niemand steuert die Sabotage. Ein ausgefallener Knoten bleibt ausgefallen, bis ein Spezialist ihn mit der Aktion oben repariert. Wird das Sabotagegerät zerstört, fallen danach keine weiteren Knoten aus; bereits ausgefallene Knoten bleiben bis zur Reparatur ausgefallen.
+
+**Kontrolliert:** Ein Knoten ist am Ende einer Runde von deinem Team kontrolliert, wenn nur dein Team eine nicht bewusstlose Figur in Basenkontakt mit dem Knoten-Marker oder innerhalb von 4″ (10 cm) um ihn hat und kein Gegner in diesem Bereich steht. Kontrolle und Funktionsfähigkeit sind zwei getrennte Zustände: Ein kontrollierter, aber ausgefallener Knoten gibt keine Punkte; ein funktionsfähiger Knoten ohne Kontrolle auch nicht.
+
+**Wann ist ein Ziel erfüllt? (am Ende von Runde 3)**
+
+- **R1, R2, R3:** Je 2 Punkte für das Team, das den Knoten am Missionsende kontrolliert und funktionsfähig hält.
+- **S1 Beweise:** Eine nicht bewusstlose Figur deines Teams trägt die Beweise. Fällt die tragende Figur, bleiben die Beweise an ihrem Marker liegen und können mit derselben Aktion wieder aufgenommen werden.
+- **Rui und Familie:** Der Familien-Marker ist mit seiner Begleitfigur in deiner Aufstellungszone (12″ / 30 cm). Rui, seine Frau und das Baby sind ein einziger Marker und zählen als ein Zivilist für die Regel „höchstens zwei Zivilisten je Begleiter“; sie werden nie getrennt. Fällt die Begleitfigur, bleibt der Marker stehen, bis eine andere Figur ihn mitnimmt.
+
+**Zeugen mit Namen:** Marta Ilves steht am Kran, Paulo Serra an der Energie, beide als Marker auf der Mittellinie. Eine kurze Aktion „Ansprechen“ im Basenkontakt, kein Wurf, und dein Team hat einen Zeugen mit Namen; ein Zeuge genügt. Wer Marta oder Paulo angreift, bekommt von ihnen kein Zeugnis. Ein Zeugnis vor dem Ende von Runde 2 verhindert den Rufverlust durch das Audit; ein späteres Zeugnis hilft noch in Mission 5, macht den Rufverlust aber nicht rückgängig.
+
+**Claire und die Beweise:** Die Figur, die S1 trägt, kann Claire mit einer kurzen Aktion im Basenkontakt die Beweise zuerst zeigen; sie behält die Beweise. Das erste Team, das das bis zum Ende von Runde 2 tut, bekommt O-12-Schutz: Das Audit kann diesem Team am Ende von Runde 2 keinen Ruf abziehen. Zeigt bis dahin niemand Claire die Beweise, gibt es keinen Schutz.
+
+**Classified prüfbar:**
+
+- **PanOceania, Lina:** Erfüllt, wenn Lina in dieser Mission niemanden tötet. Bewusstlos schlagen oder schießen ist erlaubt; nur ein Tod, den Lina unmittelbar verursacht, bricht das Classified. Fällt Lina selbst, ohne jemanden getötet zu haben, bleibt es erfüllt.
+- **Shasvastii, Vorns Partnerin:** Vorn macht eine kurze Aktion im Basenkontakt mit dem Marker „Toter Briefkasten“ auf der Mittellinie, kein Wurf. Damit ist bewiesen, dass seine Partnerin nicht mehr schreibt; der Punkt zählt am Ende, wenn das Classified aufgedeckt wird. Fällt Vorn vorher, kann niemand sonst diese Aktion machen.
+- **Alternativ, Sabotagegerät:** Ein Spezialist deines Teams zerstört das Gerät mit der Aktion oben; der Kran bleibt heil. Nur das Team, dessen Spezialist das Gerät zerstört hat, kann dafür punkten.
+
 ## Ablauf
 
-Drei Runden, jede Runde ein Sabotageversuch an einem Knoten, angekündigt durch ein Zeichen: Kran schwingt ohne Wind, Licht flackert, Wasser schmeckt nach Metall. Spezialisten reparieren, andere schützen. Wer nur schießt, verliert die Stadt.
+Drei Runden. Zu Beginn jeder Runde fällt ein Knoten aus, angekündigt durch ein Zeichen: Runde 1 schwingt der Kran ohne Wind (R1), Runde 2 flackert das Licht (R2), Runde 3 schmeckt das Wasser nach Metall (R3). Spezialisten reparieren, andere schützen, Zeugen werden angesprochen. Am Ende jeder Runde prüft ihr Kontrolle und Funktionsfähigkeit jedes Knotens. Wer nur schießt, verliert die Stadt.
 
 ## Auto-Player: Claire Vasseur und das ALEPH-Audit
 
 Claire hat diplomatische Tarnung und eine eigene Schuld: Sie meldete einmal zu spät. Das Audit ist höflich, unerbittlich und manchmal falsch.
 
-- **Ende Runde 1:** Claire bietet O-12-Schutz an. Preis: Sie sieht eure Beweise zuerst.
-- **Ende Runde 2:** Das Audit deutet eine eurer Entscheidungen falsch. Ruf sinkt, wenn ihr keine Zeugen mit Namen habt.
+- **Ende Runde 1:** Claire bietet O-12-Schutz an. Preis: Sie sieht eure Beweise zuerst — kurze Aktion der Figur, die S1 trägt, im Basenkontakt mit Claire, bis zum Ende von Runde 2. Das erste Team, das ihr die Beweise zeigt, bekommt den Schutz (siehe „Mission 3 am Tisch“).
+- **Ende Runde 2:** Das Audit deutet eine Entscheidung falsch. Jedes Team ohne Zeugen mit Namen verliert 1 Stufe Ruf im Zustandsblatt, außer es hat Claires O-12-Schutz. Ein Zeuge ist Marta Ilves oder Paulo Serra, angesprochen vor dem Ende von Runde 2.
 - **Verrat:** Wer Claire belügt, wird in Mission 5 an einem Fenster stehen, das sich von der falschen Seite öffnet.
 
 ## Spezialisten und Zivilisten
 
-Ingenieur an Kran, Energie und Wasser. Hacker an der Steuerung. Arzt bei Verletzten. Arbeiter sind Zivilisten; Marta Ilves, Kranführerin, und Paulo Serra, Elektriker, können als zusätzliche Figuren helfen, wenn ihr sie mit Namen ansprecht und schützt.
+Ingenieur an Kran, Energie und Wasser. Hacker an der Steuerung. Arzt bei Verletzten. Arbeiter sind Zivilisten; Marta Ilves, Kranführerin, und Paulo Serra, Elektriker, stehen als Zeugen-Marker auf der Mittellinie und helfen als Zeugen mit Namen, wenn ihr sie ansprecht und schützt. Rui und seine Familie sind ein gemeinsamer Marker und zählen als ein Zivilist je Begleiter.
 
 ## Ausgangsstufen
 
@@ -410,7 +446,7 @@ Ingenieur an Kran, Energie und Wasser. Hacker an der Steuerung. Arzt bei Verletz
 
 Am Dschungelrand, Kilometer neun an der alten Versorgungsstraße, wurde ein Name bewegt: über einen toten Briefkasten in einem hohlen Pfosten, einen Kurier, eine Schuld. Ibarra wollte den Namen als Beweis, und Mara sollte ihn besorgen, ohne den Menschen zu verbrauchen, der ihn trug — den toten Briefkasten mit einem Spezialisten öffnen oder sichern, den Träger des Namens als Designated Target erreichen, befragen oder schützen, nicht töten, die Spur sichern, bevor sie gelöscht wurde, und den Samenbehälter der Shasvastii unbeschädigt lassen oder in Sicherheit bringen, auch wenn Stehlen leichter gewesen wäre. Denis sollte gegen die Löschung arbeiten, Lina die Lichtung decken, Mara observieren, was wahr war, während Mei-Lin und ALEPH zuhörten und jede Information ihren Preis hatte.
 
-Was Mara zu verlieren hatte, war der Unterschied zwischen Beweis und Beute. Ihr Classified stellte sie vor eine Wahl, die Ibarra nie in einen Bericht schreiben würde: kein Zeichen an die Shasvastii senden — oder es offen senden und den Rufverlust im Zustandsblatt tragen; beides erfüllte das Ziel, nur der Preis war ein anderer. Der Träger war ein Zivilist mit Familie, Angst und einem Preis, den er nicht gewählt hatte; benutzte Mara ihn wie Wegwerfware, verlor sie Ruf bei allen Fraktionen, auch bei der eigenen, und vor allem bei sich selbst. Und der Samenbehälter war keine Trophäe, sondern eine Zukunft, die jemand mit beiden Händen trug — schützte Mara ihn, öffnete sich vielleicht ein Weg; stahl sie ihn, bekam sie einen Feind mit Gedächtnis.
+Was Mara zu verlieren hatte, war der Unterschied zwischen Beweis und Beute. Ihr Classified war eine Entscheidung, die Ibarra nie in einen Bericht schreiben würde: kein Zeichen an die Shasvastii senden. Der Träger war ein Zivilist mit Familie, Angst und einem Preis, den er nicht gewählt hatte; benutzte Mara ihn wie Wegwerfware, verlor sie Ruf bei allen Fraktionen, auch bei der eigenen, und vor allem bei sich selbst. Und der Samenbehälter war keine Trophäe, sondern eine Zukunft, die jemand mit beiden Händen trug — schützte Mara ihn, öffnete sich vielleicht ein Weg; stahl sie ihn, bekam sie einen Feind mit Gedächtnis.
 
 ## Briefing Shasvastii
 
@@ -420,13 +456,13 @@ Ihr Auftrag stand im Widerspruch zu sich selbst, und genau darin lag die Nacht: 
 
 ## Schauplatz und Aufstellung
 
-Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung, wenig Sichtlinien, Regen. Die Shasvastii stellen in der nördlichen Zone am Dschungelrand auf, PanOceania in der südlichen am Weg nach Porto Azul. Der tote Briefkasten steht in der Lichtung. Der Träger des Namens erscheint in Runde 2.
+Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung, wenig Sichtlinien, Regen. Die Shasvastii stellen in der nördlichen Zone am Dschungelrand auf, PanOceania in der südlichen am Weg nach Porto Azul. Briefkasten (P1), Träger (P2, ab Runde 2), Spur (S1) und Samenbehälter (S2) liegen alle auf der Mittellinie, 12″ (30 cm) von jeder Aufstellungszone; kein Ziel liegt in einer Zone.
 
 ### Karte beschreiben und nachbauen
 
 - **Spielfeld:** 48 × 48 Zoll, Karte unten als schematische SVG. Norden ist oben, wenn nichts anderes steht.
 - **Aufstellungszonen:** Shasvastii Norden/Dschungelrand, PanOceania Süden/Weg nach Porto Azul, je 12 Zoll wie auf der Karte.
-- **Ziele auf der Karte:** toter Briefkasten auf der Lichtung, Träger des Namens ab Runde 2, Samenbehälter.
+- **Ziele auf der Karte:** alle auf der Mittellinie (24″ / 60 cm von jeder Spielfeldkante): S1 Spur westlich, P1 toter Briefkasten in der Lichtung, P2 Träger des Namens östlich der Mitte (erscheint dort zu Beginn von Runde 2), S2 Samenbehälter östlich.
 - **Auto-Player und Zivilisten:** Mei-Lin und ALEPH-Spur (Auto-Player), Träger als Zivilist. Marker mit Namen stellen, nicht als Dekoration.
 - **Gelände und Nachbau:** Lichtung Mitte, Ruine, dichter Dschungel als Deckung, wenig Sichtlinien, Regen; Nachbau: Bäume/Pflanzen dicht, Ruinenwände, freie Lichtung Mitte. Eigenes Gelände ist ausdrücklich erlaubt: Maße und Sichtlinien ungefähr wie Karte, Namen der Orte bleiben.
 
@@ -435,7 +471,7 @@ Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung
 ## Ziele und Zielpunkte
 
 **Primärziele, zwei Ziele zu je 3 Punkten:**
-- ☐ Toten Briefkasten mit Spezialist öffnen oder sichern, WIP-Wurf (W20 ≤ WIP+3; Vorteile: Informationen aus Mission 2 — je +3, höchstens +6; Alarm über 1: −3 je Stufe). — 3 Punkte
+- ☐ Toten Briefkasten mit Spezialist öffnen oder sichern, WIP-Wurf (W20 ≤ WIP; Vorteile aus Mission 2 je +3, höchstens +6, siehe „Mission 4 am Tisch“; Alarm über 1: −3 je Stufe). — 3 Punkte
 - ☐ Den Träger des Namens als Designated Target erreichen und befragen oder schützen, nicht töten. — 3 Punkte
 
 **Sekundärziele, zwei Ziele zu je 2 Punkten:**
@@ -443,20 +479,50 @@ Lichtung, Dschungel, Ruine, Weg nach Porto Azul, Beobachtungspunkt. Viel Deckung
 - ☐ Samenbehälter der Shasvastii unbeschädigt lassen oder in Sicherheit bringen — auch PanOceania kann diesen Punkt bekommen, wenn sie ihn schützt statt stiehlt. — 2 Punkte
 
 **Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
-- ☐ PanOceania: Mara sendet kein Zeichen an die Shasvastii — oder sie sendet es offen und trägt den Rufverlust im Zustandsblatt; beides erfüllt das Ziel, nur der Preis ist ein anderer. — 1 Punkt
+- ☐ PanOceania: Mara sendet kein Zeichen an die Shasvastii. — 1 Punkt
 - ☐ Shasvastii: Ithils Frage zu Ende stellen lassen. — 1 Punkt
-- ☐ Alternativ: Niemand schießt zuerst. — 1 Punkt
+- ☐ Alternativ: Dein Team gibt nicht den ersten Schuss des Spiels ab. — 1 Punkt
 
 **Gesamt:** höchstens 11 Zielpunkte je Seite (6 + 4 + 1).
 
+### Mission 4 am Tisch
+
+Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Aktionen sind kurze Aktionen im Basenkontakt, sofern nichts anderes steht. Würfel wie in Infinity: **W20 ≤ WIP der Figur**; jeder Vorteil gibt +3, höchstens +6; je Alarmstufe über 1 gilt −3.
+
+| Was | Wer | Wurf | Ergebnis |
+|---|---|---|---|
+| Briefkasten öffnen (P1) | Spezialist | WIP | Ziel für dein Team |
+| Träger befragen (P2, ab Runde 2) | jede Figur | WIP | Ziel für das erste Team, dem der Wurf gelingt |
+| Spur sichern (S1, bis Ende Runde 2) | Spezialist | WIP | Ziel für dein Team, kann nicht mehr gelöscht werden |
+| Samenbehälter tragen (S2) | jede Figur | keiner | Figur trägt ihn; fällt sie, bleibt er liegen |
+
+Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Der erste Fehlschlag je Team erhöht die Alarmstufe um 1. S1 muss bis Ende von Runde 2 gesichert sein; danach löscht ALEPH die Spur (siehe Auto-Player).
+
+**Wann ist ein Ziel erfüllt? (am Ende von Runde 3)**
+
+- **P1:** Dein Team hat den Briefkasten geöffnet oder gesichert. Nur das erste Team punktet.
+- **P2:** Deinem Team ist das Befragen des Trägers als erstem gelungen, und der Träger lebt. Wird er durch einen Angriff deines Teams bewusstlos oder tot, verliert dein Team P2.
+- **S1:** Dein Team hat die Spur bis Ende von Runde 2 gesichert.
+- **S2:** Deine Figur trägt den Samenbehälter in deiner Aufstellungszone. Wurde er nie bewegt und von niemandem beschädigt, punktet stattdessen das Team, das als einziges eine nicht bewusstlose Figur innerhalb von 4″ (10 cm) um ihn hat. Stehen beide Teams dort oder keines, punktet niemand — kein Punkt fürs bloße Nichtstun. Wird der Behälter durch einen Angriff beschädigt, ist S2 für beide Teams verloren.
+
+**Träger:** Er erscheint zu Beginn von Runde 2 auf der Mittellinie und bleibt stehen, wo er erscheint; er bewegt sich nicht und folgt niemandem. Befragen geht nur im Basenkontakt.
+
+**Vorteile aus Mission 2 (je +3 beim Briefkasten, höchstens +6):** Es zählen nur diese, je einmal je Team: Ledger oder Behandlungsdaten-Kopie aus Mission 2 besitzt dein Team; Mei-Lins Code wurde bezahlt oder ihr Ruf ist für dein Team gut; Haddads Schuld ist bei deinem Team offen. **Einzelspiel ohne Kampagne:** Jedes Team wählt vor dem Spiel genau einen dieser Vorteile als Vorbereitung (+3) und trägt ihn ein, oder beide spielen ohne Vorteil. So hat keine Seite einen Vorsprung aus einer Kampagne, die es nicht gab.
+
+**Classified prüfbar:**
+
+- **PanOceania:** Mara sendet kein Zeichen. Erfüllt, wenn PanO in der ganzen Mission kein Zeichen an die Shasvastii sendet; ein offenes Zeichen erfüllt es nicht.
+- **Shasvastii, Ithils Frage:** Ithil macht eine kurze Aktion im Basenkontakt mit dem Träger oder dem Briefkasten und ist danach bis zum Ende dieser Runde nicht bewusstlos. Dann ist die Frage zu Ende gestellt.
+- **Alternativ:** Dein Team gibt nicht den ersten Schuss des Spiels ab. Schießt niemand, ist es für beide Teams erfüllt, die es gewählt haben.
+
 ## Ablauf
 
-Drei Runden. Runde 1: Beobachten, Spuren, Regen. Runde 2: Träger erscheint, Auto-Player handelt. Runde 3: Wer den Namen hat, muss gehen oder bleiben und zahlen.
+Drei Runden. Runde 1: Beobachten, Spuren, Regen. Runde 2: Träger erscheint auf der Mittellinie, Auto-Player handelt; S1 muss bis Ende dieser Runde gesichert sein. Runde 3: Wer den Namen hat (P1 oder P2), wählt zu Beginn von Runde 3 **gehen oder bleiben**: Gehen heißt, die Figur mit dem Namen bewegt sich in die eigene Aufstellungszone und bleibt dort — der Name ist sicher, aber sie tut in Runde 3 nichts anderes mehr für Ziele. Bleiben heißt, sie bleibt innerhalb von 4″ (10 cm) um den Briefkasten, die Alarmstufe steigt für dieses Team um 1, und am Ende trägt es eine Schuld oder Rufverlust im Zustandsblatt ein — dafür kann es in Runde 3 noch S2 holen oder den Träger schützen. Die Wahl ändert keine Punkte, sie entscheidet nur, was die Nacht kostet.
 
 ## Auto-Player: Mei-Lin Zhao und ALEPH
 
 - **Ende Runde 1:** Mei-Lin bietet an, den Träger zu warnen. Preis hängt von eurem Ruf aus Mission 2 ab.
-- **Ende Runde 2:** ALEPH löscht eine Spur. Wer Zeugen oder Papier hat — Denis' Notizbuch — behält die Information.
+- **Ende Runde 2:** ALEPH löscht die Spur, wenn S1 bis dahin nicht gesichert wurde. Wer Zeugen oder Papier hat, behält die Information trotzdem für Mission 5 (S1-Punkte gibt es dafür nicht): PanOceania über Denis' Notizbuch, solange Denis nicht bewusstlos ist; die Shasvastii über Othaes Samenfaden und Ithils Gedächtnis, solange Othae oder Ithil nicht bewusstlos ist.
 - **Verrat:** Wer den Träger benutzt wie Wegwerfware, verliert Ruf bei allen Fraktionen. Auch bei der eigenen.
 
 ## Spezialisten und Zivilisten

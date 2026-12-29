@@ -21,7 +21,7 @@ MISSIONS=[
   [("R1 Kransteuerung",480,165,OBJ),("R2 Energie",765,505,OBJ),("R3 Wasser",765,235,OBJ),("S1 Beweise Zoll",195,505,PAN),("Rui + Familie (CivEvac)",195,655,CIV),("Claire (Auto-Player)",850,760,AUTO),("Sabotagegerät",565,300,SHA)]),
  ("mission4-samen.svg","Mission 4 — Samen","Dschungelrand / toter Briefkasten",
   [("Dschungel",0,80,960,240,"#cfe3d2"),("Lichtung",330,380,300,220,"#eef3e6"),("Ruine / Regenrinne",120,560,190,120,TER),("Weg nach Porto Azul",430,760,100,200,"#e8ddc8"),("Beobachtungspunkt",720,540,150,100,TER)],
-  [("P1 Toter Briefkasten",480,465,OBJ),("P2 Name (Designated)",610,540,OBJ),("S1 Spur sichern",350,540,PAN),("S2 Samenbehälter",795,525,SHA),("Träger des Namens",610,600,CIV),("Mei-Lin/ALEPH (Auto)",150,720,AUTO),("Ithils Regenphiole",480,390,SHA)]),
+  [("P1 Toter Briefkasten",480,480,OBJ),("P2 Träger des Namens (ab Runde 2)",640,480,CIV),("S1 Spur sichern",240,480,PAN),("S2 Samenbehälter",800,480,SHA),("Mei-Lin/ALEPH (Auto)",110,480,AUTO)]  # alle Ziele Mittellinie y=480),
  ("mission5-silk-anlage.svg","Mission 5 — Was rettet und tötet","Silk-Anlage",
   [("Raffinerie",90,300,230,220,OBJ),("Kühlung",380,300,200,220,"#bcd6e8"),("Datenkern / Auktion",650,300,220,220,OBJ),("Energie",380,600,200,110,TER),("Klinikleitung",90,600,230,110,TER),("Ausgang Dschungel",700,90,170,70,"#cfe3d2")],
   [("P1 Silk-Charge retten",480,285,OBJ),("P2 Datenkern stoppen",760,285,OBJ),("S1 Auktionsliste",760,535,PAN),("S2 Kühlung stabil",480,535,AUTO),("Noa/Tomas-Charge (CASEVAC)",480,390,CIV),("Claire + Haddad (Auto)",205,585,AUTO),("Name der Zelle",840,390,SHA)]),
