@@ -57,7 +57,7 @@ Die Missionen von Band 2 und 3, die Army-Listen und die Balance der Figuren.
 ## Offene Fragen
 
 - MS-F01 Welche Hausregeln gelten als freigegeben?
-- MS-F02 Sind feste Erschwernisse wie WIP−3 oder WIP−6 gewollt? Sie stehen im neuen Stand, nicht in den Vorschlägen unten.
+- MS-F02 entschieden (Rinaldo 2026-12-29): keine festen Erschwernisse, siehe `MUSE-ANLEITUNG-WUERFELPROBEN.md`
 
 ## Befunde und Vorschläge Mission 1
 
