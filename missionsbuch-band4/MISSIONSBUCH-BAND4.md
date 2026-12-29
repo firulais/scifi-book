@@ -18,12 +18,12 @@ Herren, mit verschiedenen Rechnungen. Wer auf Verbündete schießt, gewinnt
 vielleicht die Mission und verliert den Krieg um die Unterschrift danach.
 Politische Folgen werden eingetragen, nicht weggewürfelt.
 
-Der Bogen: Mara nimmt die ORC-Rüstung an, weil Tomas eine Behandlung
-zugesagt wird. In der schweren Rüstung hält sie, was sie als Fusilierin
-nie gehalten hätte — und kann nicht mehr durch die enge Tür, nicht mehr
-leise, nicht mehr ein Kind auf dem Arm. Lina Park stirbt in Akt 3. Mara
-kündigt in Akt 4 und darf in Akt 5 niemanden mehr befehlen. Sie geht als
-Zivilistin in den Endkampf und redet jemanden heraus, wo Feuer versagt.
+Der Bogen beginnt mit einem Angebot: schwerere Rüstung, mehr Schutz,
+mehr Sichtbarkeit — und eine Zusage für Tomas. Was Mara damit halten
+kann und was nicht mehr, entscheiden die fünf Missionen. Lest die
+Briefings erst, wenn ihr die jeweilige Mission spielt; sie verraten,
+was die andere Seite in dieser Mission will, nicht den Ausgang des
+Romans.
 
 **Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht
 balanciert.** Vorteile, Alarmstufen und Punktwerte sind gesetzt, nicht
@@ -62,7 +62,7 @@ dem Zustandsblatt und spielt weiter.
    Klinikleitung, Lizenzbüro — handelt am Ende von Runde 1 und 2 nach
    der Missionstabelle. Niemand steuert sie.
 8. **Ausgang eintragen.** Alarmstufe, Ruf, Schulden, Beziehungen,
-   Belastung, Gedenkliste. Kein Tod ohne Namen, kein Sieg ohne Rechnung.
+   Belastung, Gedenkliste. Namen und Rechnung eintragen.
 
 ## Regeln kurz
 
@@ -89,6 +89,10 @@ dem Zustandsblatt und spielt weiter.
   PanO Denis Adeyemi (Hacker); ALEPH Prisha Nair (Ärztin/Ingenieurin)
   und Milo Ferreira (Verbindung). Mara und Sela zählen nur dort als
   Spezialistinnen, wo die Mission es ausdrücklich sagt.
+- **Jeder Zielmarker zählt nur für ein Team**, wenn die Mission nichts
+  anderes sagt: Wer die Bedingung zuerst erfüllt beziehungsweise am
+  Prüfzeitpunkt allein kontrolliert, hakt ab; das andere Team streicht
+  das Ziel. Classified zählt je Seite getrennt.
 - **Punkte je Mission und Seite: Primärziele 3 + 3, Sekundärziele 2 + 2,
   Classified 1 — maximal 11 Zielpunkte.** Fünf Missionen ergeben
   5 × 11 = **55 Punkte Kampagnen-Maximum je Seite**, Classified
@@ -255,7 +259,7 @@ kein Zielpunkt bezahlt.
 | S1 Sauerstoffversorgung | Spezialist | kurze Aktion, Basenkontakt, je Runde | W20 ≤ WIP | Chips in mind. 2 Runden und Kontrolle am Ende von Runde 3 |
 | S2 Mutter und Kind | jede Figur außer Mara in ORC-Rüstung und außer DAK-7 | durch die enge Tür mitnehmen (CivEvac) | keiner | Ende Runde 3: Mutter und Kind mit deiner Figur in deiner Zone |
 | Classified PanO: Nachricht an June | Lina | kurze Aktion am Klinikterminal (bei P1), Nachricht senden, in dieser Runde nicht schießen (Chip neben Lina) | W20 ≤ WIP 12 | Bei Erfolg, verdeckt bis Ende; Chip und Rundenvermerk als Beleg |
-| Classified ALEPH: Warteliste kopieren, nichts löschen | Prisha | zweite kurze Aktion an P1 nach gelungenem P1-Wurf | W20 ≤ WIP | Bei Erfolg, verdeckt bis Ende; zweiter Chip auf P1 als Beleg |
+| Classified ALEPH: Warteliste kopieren, nichts löschen | Prisha | zweite kurze Aktion an P1, unabhängig davon, wem P1 gehört | W20 ≤ WIP | Bei Erfolg, verdeckt bis Ende; zweiter Chip auf P1 als Beleg |
 
 **Sonderregeln — die Rüstung:** Mara in ORC-Rüstung kann die enge Tür
 (Marker S2) nicht passieren, P2 und S2 nicht tragen/begleiten und gilt
@@ -333,7 +337,7 @@ entscheidet sich für die Rechnung, die sie June ins Gesicht sagen kann.
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt wann |
 |---|---|---|---|---|
-| P1 Cube-Behälter | jede Figur außer Mara in ORC-Rüstung | aufnehmen und tragen | keiner | Ende Runde 3: Träger in eigener Zone; Behälter unversehrt (kein Schuss auf Träger in Runde des Aufnehmens vermerkt) |
+| P1 Cube-Behälter | jede Figur außer Mara in ORC-Rüstung | aufnehmen und tragen | keiner | Ende Runde 3: Träger in eigener Zone; Behälter unversehrt: Siegel-Chip liegt noch auf P1 |
 | P2 Lina versorgen + CASEVAC | Prisha oder Denis (Versorgung), danach jede Figur (CASEVAC) | kurze Aktion Basenkontakt bei Lina, dann mitnehmen | W20 ≤ WIP für die Versorgung | Ende Runde 3: Lina versorgt (Chip) und mit deiner Figur in deiner Zone |
 | S1 Befehlsaufzeichnung | Spezialist (Denis / Milo, Prisha) | kurze Aktion, Basenkontakt | W20 ≤ WIP | Sofort bei Erfolg, nur erstes Team; Chip auf S1 |
 | S2 June erreichen | Mara, Denis oder Milo | kurze Aktion am Terminal, in dieser Runde nicht schießen (Chip) | W20 ≤ WIP (Mara/Denis 12) | Bei Erfolg, verdeckt bis Aufdecken nicht nötig — Chip auf S2, sofort abhaken |
@@ -345,8 +349,9 @@ schießt, verliert sein Classified und trägt Rufverlust ein. Mara in
 ORC-Rüstung kann P1 nicht tragen — die Rüstung, die sie schützt, macht
 ihre Hände unbrauchbar für das Einzige, was von Lina bleibt. Denis sah
 alles: Wenn PanO S1 sichert, zählt Denis' Papierbuch als Vorteil (+3)
-für S2; wenn ALEPH S1 sichert, zählt Milos Bericht als Vorteil für
-Mission 4.
+für S2 in dieser Mission; wenn ALEPH S1 sichert, zählt Milos Bericht
+als Vorteil (+3) für P1 in Mission 4. Je Seite höchstens dieser eine
+Vorteil aus Mission 3, zusätzlich zu den allgemeinen Regeln.
 
 **Auto-Player:** Ende Runde 1 kommt der Befehl über Funk noch einmal,
 schriftlich: Cube vor Person. Wer ihn befolgt und P2 liegen lässt,
@@ -432,9 +437,10 @@ niemand muss ihr gehorchen; Befehle an sie sind Bitten.
 **Auto-Player:** Ende Runde 1 meldet Braga sich über Funk und warnt —
 zu spät für die Unterschrift, rechtzeitig für die Zeugin: S2 darf in
 Runde 2 einmal zusätzlich bewegt werden, wenn ein Team sie begleitet.
-Ende Runde 2 beginnt der Angriff aufs Büro: Alarm +1, und wer P2 trägt,
-wird zum Ziel der Angreifer (Auto-Player beschießt den Träger, wenn
-keine Figur ihn deckt). **Verrat:** P1 an Ibarra zurückgeben löscht den
+Ende Runde 2 beginnt der Angriff aufs Büro: Alarm +1. Wer P2 trägt und
+keine eigene handlungsfähige Figur innerhalb von 4″/10 cm hat, muss P2
+am Ort fallen lassen (Marker bleibt dort, kein Trefferwurf des
+Auto-Players). **Verrat:** P1 an Ibarra zurückgeben löscht den
 Test aus der Akte und Tomas aus der Behandlung — Punkte ja, Preis
 eingetragen, Beziehung Mara–Ibarra beendet.
 
@@ -483,7 +489,7 @@ noch das andere — sie will, dass Mara geht und leben kann.
   kontrollieren. — **3 Punkte**
 - ☐ PanO / ☐ ALEPH — **P2 Linas Cube an June Park übergeben.** —
   **3 Punkte**
-- ☐ PanO / ☐ ALEPH — **S1 Zwei Zivilisten** an der Linie in Sicherheit
+- ☐ PanO / ☐ ALEPH — **S1 Rui Correia und seine Schwester** an der Linie in Sicherheit
   bringen (CivEvac). — **2 Punkte**
 - ☐ PanO / ☐ ALEPH — **S2 Waffenstillstandssignal** senden
   (Funkkonsole). — **2 Punkte**
@@ -496,10 +502,10 @@ noch das andere — sie will, dass Mara geht und leben kann.
 | Ziel | Wer | Aktion | Wurf | Erfüllt wann |
 |---|---|---|---|---|
 | P1 Evakuierungstor | jede bewaffnete Figur (nicht Mara) | Stellung halten | keiner | Ende Runde 3: dein Team kontrolliert P1 |
-| P2 Cube an June | jede Figur trägt; Übergabe in Basenkontakt zu June | aufnehmen, tragen, übergeben | keiner | Ende Runde 3: June hat den Cube (Chip bei June) und ist in einer der beiden Zonen — Übergabe zählt für das übergebende Team |
-| S1 Zivilisten | jede Figur (max. 2 je Kontaktfigur) | mitnehmen (CivEvac) | keiner | Ende Runde 3: beide Zivilisten mit deiner Figur in deiner Zone |
+| P2 Cube an June | jede Figur trägt; Übergabe in Basenkontakt zu June | aufnehmen, tragen, übergeben | keiner | Ende Runde 3: June hat den Cube (Chip bei June) und ist mit der übergebenden Figur in deren Zone — nur das übergebende Team zählt P2 |
+| S1 Rui Correia + Schwester | jede Figur (max. 2 je Kontaktfigur); Mara kann Rui per Gespräch lösen | Gespräch mit Rui (Mara) oder mitnehmen (CivEvac) | W20 ≤ WIP 12 nur für Maras Gespräch, sonst keiner | Ende Runde 3: Rui und seine Schwester mit deiner Figur in deiner Zone; Maras gelungenes Gespräch zählt als Kontakt für beide |
 | S2 Waffenstillstandssignal | Spezialist (Denis / Milo, Prisha) oder Mara (Gespräch) | kurze Aktion, Basenkontakt | W20 ≤ WIP (Mara 12) | Sofort bei Erfolg, nur erstes Team; Chip auf S2 |
-| Classified PanO: Herausreden statt schießen | Mara | kurze Aktion „Gespräch“ an S2 oder in Basenkontakt zu Milo/Kian, und PanO schießt in dieser Runde nicht (Chip neben Mara, Runde notieren) | W20 ≤ WIP 12 | Aufdecken: Chip, Rundenvermerk und „kein PanO-Schuss“ vom Gegner bestätigt |
+| Classified PanO: Herausreden statt schießen | Mara | kurze Aktion „Gespräch“ in Basenkontakt zu Rui Correia (S1), und PanO schießt in dieser Runde nicht (Chip neben Mara, Runde notieren) | W20 ≤ WIP 12 | Aufdecken: Chip, Rundenvermerk und „kein PanO-Schuss“ vom Gegner bestätigt |
 | Classified ALEPH: Faires Angebot übergeben | Sela | kurze Aktion in Basenkontakt zu Mara oder June, in dieser Runde nicht schießen (Chip neben Sela) | W20 ≤ WIP 13 | Aufdecken: Chip und Rundenvermerk; Mara/June am Prüfzeitpunkt vermerkt |
 
 **Sonderregeln — Zivilistin:** Mara hat keinen Lieutenant-Befehl, keine
@@ -508,7 +514,8 @@ kann S2 per Gespräch und ihr Classified erfüllen und darf von keiner
 Seite als Ziel gewählt werden. Wer in ihrer Nähe schießt, trägt
 Rufverlust ein. Denis ist PanO-Anführer dieser Mission. June ist
 Zivilistin, nie Ziel; sie bleibt am Tor (P1/P2-Bereich), bis der Cube
-übergeben ist.
+übergeben ist. Nach der Übergabe begleitet sie die übergebende Figur
+wie eine Zivilistin (CivEvac) in deren Zone; erst dort ist P2 erfüllt.
 
 **Auto-Player:** Ende Runde 1 greifen die Angreifer die Linie an: Alarm
 +1, wenn P1 von keinem Team kontrolliert wird. Ende Runde 2 kommt
@@ -518,17 +525,16 @@ zusätzlich bewegen. **Verrat:** Den Cube statt an June ans Archiv oder
 an den Markt geben bringt keine Punkte für P2, sondern eine Schuld, die
 Band 5 einfordert: die Lizenzfrage.
 
-**Ausgang (Roman-Default):** Mara redet jemanden heraus, wo Feuer
-versagt, Sela macht ihr faires Angebot, Mara geht — die Dienstmarke
-vielleicht an June gegeben, der Lizenz-Horizont offen für Band 5. Kein
-Tod ohne Namen: Lina Park steht auf der Gedenkliste, nicht in einer
-Fußnote.
+**Ausgang eintragen:** Ob Rui Correia lebend herauskam, ob June den
+Cube hat, ob Mara Selas Angebot geprüft hat und welche Namen auf der
+Gedenkliste stehen. Die Marke ihres Vaters bleibt bei Mara; was June
+als Andenken bekommt, entscheidet der Roman, nicht ein Zielpunkt.
 
 ---
 
 # Anhang: Marker und Zustandsblatt
 
-**Marker je Mission:** P1, P2, S1, S2 auf der Mittellinie (siehe SVG),
+**Marker je Mission:** P1, P2, S1, S2 auf der Mittellinie (siehe SVG; Mission 5 S1 = Rui Correia und seine Schwester, auch wenn die Karte allgemein „Zwei Zivilisten“ sagt),
 dazu Zivilisten-/Verwundeten-Marker mit Namen, Chips für gelungene
 Würfe, Runden-Chips für Resilience-Ziele, ein verdeckter Zettel je
 Classified. Marker mit Namen stellen, nicht als Dekoration.
@@ -554,4 +560,4 @@ Aber die Kampagne entscheidet nicht nur die Summe:
 
 **Schlusswort:** Mara bekam die Rüstung, weil Tomas eine Behandlung
 brauchte. Sie gab sie zurück, weil Lina einen Namen hatte. Dazwischen
-liegt Band 4 — schön, aber mit Preis.
+liegt Band 4 — mit Preis.
