@@ -6,7 +6,7 @@
 
 *Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Grafiken. Keine offiziellen Logos, Artworks, Miniaturenfotos, Profile oder Regeltexte. Infinity und alle Fraktionsnamen sind Marken beziehungsweise geistiges Eigentum von Corvus Belli. Dieses Buch ist nicht von Corvus Belli herausgegeben oder geprüft.*
 
-Dieses Missionsbuch gehört zum Roman *Paper Flag*. Mara Voss wurde nicht gefragt. Sie wurde befohlen: weg aus Porto Azul, hinauf nach Shinju, einem Wüstenplaneten, auf dem die Shindenbutai — die neue Sektor-Armee der Japanese Secessionist Army — die Autorität des Greater Independent Japan und seines Kaisers behauptet, während die Kestrel Colonial Force von PanOceania denselben Boden als Kolonie sichern will. Eine Flagge aus Papier: Anerkennung, die man zerreißen kann. Der Roman erzählt, was ein Name kostet, wenn ein Staat dafür sterben soll. Dieses Buch macht aus jedem der fünf Akte eine Mission für zwei Spieler: PanOceania/Kestrel gegen die Shindenbutai, immer mit zweiter Sicht und immer mit einer dritten Kraft, dem Auto-Player, der seine eigenen Ziele verfolgt.
+Dieses Missionsbuch gehört zum Roman *Paper Flag*. Mara Voss wurde nicht gefragt. Sie wurde befohlen: weg aus Porto Azul, hinauf nach Shinju, einem Wüstenplaneten, auf dem die Shindenbutai — die neue Sektor-Armee der Japanese Secessionist Army — die Autorität des Greater Independent Japan und seines Kaisers behauptet, während die Kestrel Colonial Force von PanOceania denselben Boden als Kolonie sichern will. Eine Flagge aus Papier: Anerkennung, die man zerreißen kann. Der Roman erzählt, was ein Name kostet, wenn ein Staat dafür sterben soll. Dieses Buch macht aus jedem der fünf Akte eine Mission für zwei Spieler: PanOceania/Kestrel gegen die Shindenbutai, immer mit Briefing beider Seiten und immer mit einer dritten Kraft, dem Auto-Player, der seine eigenen Ziele verfolgt.
 
 Ohne Roman spielbar; mit Roman weißt du, warum Mara beide Namen ausspricht, Denis Papier führt, Lina einen Brief nicht öffnet und Tanabe fehlerhafte Kalligrafie verbrennt.
 
@@ -14,7 +14,7 @@ Ohne Roman spielbar; mit Roman weißt du, warum Mara beide Namen ausspricht, Den
 
 ## So wird eine Mission gespielt
 
-1. **Lesen.** Lest den Roman-Akt oder nur Briefing und zweite Sicht der Mission. Die zweite Sicht ist kein Schmuck: Sie sagt euch, was die andere Seite fürchtet und was sie zu verlieren hat.
+1. **Lesen.** Lest den Roman-Akt oder nur das Briefing beider Seiten der Mission. Die beiden Briefings sind kein Schmuck: Jedes sagt euch, was die eigene Seite will, was sie fürchtet und was sie zu verlieren hat — und keines ist die neutrale Wahrheit.
 2. **Listen wählen.** 150 Punkte für die Geschichte, 300 für das volle Spiel. Die benannten Figuren sind die Menschen aus dem Roman und bekommen ihre Rollen in euren Listen; alles andere ist Verstärkung und Statisten für den Tisch, austauschbar durch eigene Modelle. Dieses Buch kopiert keine Profile und keine Regeltexte.
 3. **Aufstellen.** Stellt nach der Karte der Mission auf und platziert Zivilisten und Auto-Player dort, wo die Mission sie vorsieht. Sie sind Menschen mit Namen, keine Dekoration.
 4. **Spielen.** Drei Runden, wenn nichts anderes steht. Ziele statt Vernichtung: Zielpunkte entscheiden, nicht Abschüsse. Spezialisten bedienen Konsolen, Tresore und Datenkerne; Zivilisten werden per CivEvac herausgebracht, Verletzte und medizinische Behälter per CASEVAC in Sicherheit gebracht.
@@ -51,8 +51,8 @@ An Kipppunkten würfelt der Spezialist W20 gegen die Zielzahl; Vorteile senken s
 ### Zustandstransfer
 Nach jeder Mission eintragen: **Alarmstufe 0–3** (über 1: Zielzahlen +1 je Stufe), **Ruf je Fraktion**, **Schulden/Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Tanabe–Kaiserhof, Yuna–tote Kameradin, Reiko–Akte über Mara), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
 
-### Zweite Sicht und Intrigen
-Jede Mission: zwei Teams plus Auto-Player mit eigenem Ziel, Information und Preis — Yu Jing über Mei-Lin Zhao, O-12 über Claire Vasseur, ALEPH-Audit A-12, Nomads, Siedler, einmal Reiko Amamiya im eigenen Team. Er handelt am Ende von Runde 1 und 2 nach Missionstabelle. Niemand steuert ihn. Konflikt ist Anspruch gegen Anspruch: Anerkennung als Waffe, Flaggen als Verträge, Veteranen als Kapital, Ehre als Währung, die andere ausgeben.
+### Briefing beider Seiten und Intrigen
+Jede Mission beginnt mit zwei Briefings: PanOceania / Kestrel und die Shindenbutai (JSA) sagen jeweils aus eigener Sicht, was ihr Auftrag ist, was sie gewinnen können und welchen Preis sie fürchten. Lest beide, bevor ihr aufstellt — wer nur das eigene liest, kennt den Befehl, aber nicht den Krieg. Dazu kommen zwei Teams plus Auto-Player mit eigenem Ziel, Information und Preis — Yu Jing über Mei-Lin Zhao, O-12 über Claire Vasseur, ALEPH-Audit A-12, Nomads, Siedler, einmal Reiko Amamiya im eigenen Team. Er handelt am Ende von Runde 1 und 2 nach Missionstabelle. Niemand steuert ihn. Konflikt ist Anspruch gegen Anspruch: Anerkennung als Waffe, Flaggen als Verträge, Veteranen als Kapital, Ehre als Währung, die andere ausgeben.
 
 ## Teams und Figuren
 
@@ -84,13 +84,17 @@ Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstär
 
 *Akt 1 des Romans: Die Flagge aus Papier. Straße nach Shinju-Stadt, Mittag, Wind.*
 
-## Zweite Sicht
+## Briefing PanOceania / Kestrel
+
+Oberstin Vivian Cross braucht ein Bild: PanOceania und die Shindenbutai, Seite an Seite auf derselben Straße, Wasser und Medizin für Shinju-Stadt. Mara Voss weiß, was Bilder kosten, wenn man sie mit Menschen stellt. Erster gemeinsamer Konvoi, drei Wagen, eine Straße, Siedler, die seit Tagen auf Wasser warten — und Yu Jing, das will, dass die Fahrt scheitert, bevor sie Präzedenzfall wird. Cross spricht von Stabilität. Die Siedler wollen nur, dass jemand anhält. Mara hat beides gehört und weiß, welcher Satz am Rastplatz zählt.
+
+Ihr Auftrag: mindestens zwei Wagen durchbringen, den Medizinwagen sichern und seine Ladung an die Wasserstation übergeben, die Siedler mit Wasser versorgen oder in Sicherheit bringen und den Funkmast am Ende von Runde 3 funktionsfähig halten. Der Preis steht schon fest, bevor der erste Schuss fällt: Durchfahren gibt Tempo und kostet Ruf; Anhalten kostet Zeit und gibt ihn. Wenn jemand fällt, spricht Mara am Ende beide Namen aus — japanische und pan-ozeanische. Gelingt nur die Vorschrift, bekommt Cross ihr Bild und Tanabe eine Fußnote. Brennen die Wagen, bleibt eine Gedenkliste, auf der beide Seiten nebeneinanderstehen.
+
+## Briefing Shindenbutai (JSA)
 
 Rin Hoshino konnte die Karte auswendig und die Wüste nicht. Die PanO-Frau mit der ruhigen Stimme sprach die Namen der Siedler aus, als wären sie Befehle, die man nicht falsch aussprechen durfte. Daichi Mori prüfte zum dritten Mal das Wasser. Kommandantin Tanabe sagte: „Wir fahren gemeinsam. Wer zuerst schießt, hat schon verloren, was er verteidigt.“ Reiko Amamiya schrieb etwas in ihr Notizbuch. Es war kein Lob.
 
-## Briefing
-
-Erster gemeinsamer Konvoi: Wasser, Medizin, Ersatzteile nach Shinju-Stadt — gemeinsam, weil Cross ein Bild braucht und Tanabe Anerkennung. Drei Wagen, eine Straße, Siedler, die seit Tagen auf Wasser warten. Yu Jing will, dass die Fahrt scheitert, bevor sie Präzedenzfall wird. Die Siedler wollen nur, dass jemand anhält.
+Tanabes Auftrag ist enger, als er aussieht: gemeinsam fahren, ohne sich unterzuordnen. Mindestens zwei Wagen müssen ankommen, Hana Fujiwara bringt die Medizin an die Wasserstation, Shohei Iwata nutzt die Namen, die er bei den Siedlern kennt, und kein Wagen bleibt zurück, auf dem ein japanischer Name steht. Das Ziel ist nicht der Konvoi allein, sondern der Beweis, dass die Shindenbutai diese Straße als Staat sichern kann, nicht als geduldete Eskorte. Der Preis: Wer denselben Wagen rettet und den Punkt dem anderen lässt, gilt bei Rin als stark und bei Reiko als schwach. Tanabe muss entscheiden, wessen Urteil sie fürchtet — und ob Anerkennung, die man sich von PanOceania bescheinigen lassen muss, überhaupt welche ist.
 
 ## Schauplatz und Aufstellung
 
@@ -149,13 +153,17 @@ Denis/Hacker an Funk und Wagen, Hana/Arzt am Medizinwagen, Iwata senkt Siedler-Z
 
 *Akt 2 des Romans: Gäste des Kaisers. Festplatz vor Shinju-Stadt, Abend, Fahnen im Wind.*
 
-## Zweite Sicht
+## Briefing PanOceania / Kestrel
+
+Anerkennung ist eine Gästeliste: Wer eingeladen ist, existiert politisch; wer fehlt, war nie da. Mara Voss sichert als Gast, Vivian Cross sitzt auf der Tribüne und ist selbst das sichtbarste Ziel des Abends — ein Designated Target in Uniform, das lächeln muss. Yu Jing drückt über Mei-Lin Zhao mit einem Angebot wie Ehre und einer Rechnung dahinter, die Denis Adeyemi an der Konsole finden kann. Cross will einen ruhigen Abend und ein Protokoll ohne Flecken. Mara will wissen, wessen Name fehlt und warum alle so tun, als wäre das Höflichkeit.
+
+Ihr Auftrag: die Gästeliste sichern, kopieren oder korrigieren, die Zeremonie ohne verletzten Gast und mit stehender Flagge durchbringen, das Yu-Jing-Dokument besorgen, bevor es vernichtet wird, und bei Alarm alle Gäste in Sicherheit bringen, ohne einen als Druckmittel zu benutzen. Ruf zählt doppelt — im Zustandsblatt, nicht in Punkten — und Schießen kostet ihn bei allen, auch bei der eigenen Seite. Denis entscheidet selbst, ob Mara die Rechnung sieht; ein fehlender Name kann laut ausgesprochen werden, vor Zeugen. Der Preis der Vorschrift ist ein archiviertes Lächeln. Der Preis der Wahrheit ist eine Schuld, die Denis und Reiko beide eintragen werden.
+
+## Briefing Shindenbutai (JSA)
 
 Kenjiro Sato sah alles und sagte fast nichts. Er sah, welcher Gast zu spät kam, welcher zu früh ging, welche Hand beim Kaisergruß zitterte. Er sah die PanO-Frau, die den Gruß nicht falsch machte, sondern langsam, als müsse sie jeden Namen darin erst prüfen. Er sah Reiko, die dieselbe Szene ansah und etwas anderes notierte. Eine Zeremonie ist ein Schlachtfeld, auf dem niemand schießen darf. Deshalb wird dort am genauesten gezielt.
 
-## Briefing
-
-Anerkennung ist eine Gästeliste: Wer eingeladen ist, existiert politisch; wer fehlt, war nie da. PanO/Kestrel sichert als Gast, die Shindenbutai richtet aus, ohne dass ein Zwischenfall Shinju zur Bühne macht. Yu Jing drückt über Mei-Lin Zhao mit einem Angebot wie Ehre und einer Rechnung dahinter, die Denis finden kann. Ruf zählt doppelt — im Zustandsblatt, nicht in Punkten.
+Kommandantin Tanabe richtet aus, und Gastgeberin zu sein heißt: Jeder Zwischenfall gehört ihr. Ihr Auftrag ist die Gästeliste an der Konsole — gesichert oder korrigiert, nicht gefälscht —, eine Zeremonie ohne verletzten Gast, die Flagge am Mast und die Rechnung hinter Mei-Lins Angebot, bevor sie verschwindet. Kenjiros Gesichtsgedächtnis ist dabei eine Waffe, die niemanden demütigen darf; einmal darf er einen Scherz nicht als Verrat melden, und er trägt es ein. Der Preis: Fällt die Flagge vor Kameras, wird Anerkennung zum Yu-Jing-Witz. Steht sie, schuldet jemand Wahrheit — und Reiko hat längst notiert, wer die Liste zuletzt in der Hand hatte.
 
 ## Schauplatz und Aufstellung
 
@@ -214,13 +222,17 @@ Kenjiro identifiziert Gäste sicher ohne Demütigung — Spezialist der Mission.
 
 *Akt 3 des Romans: Die alten Narben. Lager der Uprising-Veteranen, Nacht, Lagerfeuer.*
 
-## Zweite Sicht
+## Briefing PanOceania / Kestrel
+
+PanO/Kestrel ist Gast in einem Lager von Uprising-Veteranen, die andere gern als Kapital für Zeremonien und Reden ausgeben. Vivian Cross ist nur eine Stimme am Funk und will Beweise, die man nach oben weiterreichen kann. Mara Voss sitzt am Feuer und lernt den Unterschied: Hier wird nicht gefragt, was PanOceania anerkennt, sondern wen sie nicht gerettet hat. Reiko Amamiya sucht einen Verräter — sie fand einmal einen echten Spion und erfand einmal einen zweiten. Heute braucht sie einen Namen, und ein Gast, der zu viel fragt, liefert ihn vielleicht selbst.
+
+Ihr Auftrag ist ein Entweder-oder, das Cross nicht hören will: Beweise im Aktencontainer sichern oder kopieren — oder den Namen schützen, den Reiko sucht, die benannte Person warnen oder aus dem Lager bringen, bevor sie als Verräter markiert wird. Beides vollständig geht nicht. Wasserstation und Lazarett müssen laufen, die Veteranen am Feuer bei Alarm in Sicherheit, keiner als Schild. Mara kann einer Person im Lager glauben und es laut sagen, vor Zeugen; das ist ihr Classified und kein Befehl von Cross. Der Preis: Ein falscher Name schützt heute den echten und steht morgen in Mission 5 auf der Liste — und Reikos Akte über Mara geht nach oben, egal, wie der Abend endet.
+
+## Briefing Shindenbutai (JSA)
 
 Yuna Kisaragi trank und log darüber, auch vor sich selbst. Die jungen Raiden sahen sie an wie eine Tafel mit Namen. Sie war keine Tafel. Sie war die, die einmal nicht gelaufen war, als alle liefen, und ihre Kameradin war gelaufen und war jetzt ein Name, den andere aussprachen, wenn sie Mut brauchten. Am Feuer fragte ein Veteran die PanO-Frau: „Und du? Wen hast du nicht gerettet?“ Mara antwortete nicht schnell genug. Das war die ehrlichste Antwort des Abends.
 
-## Briefing
-
-Uprising-Veteranen als Kapital für Zeremonien und Reden anderer. Reiko Amamiya sucht einen Verräter: Sie fand einmal einen echten Spion und erfand einmal einen zweiten. Heute braucht sie einen Namen. PanO/Kestrel ist Gast, die Shindenbutai schützt das Lager auch vor der eigenen Beobachterin. Beweise sammeln oder Namen schützen — beides vollständig geht nicht.
+Die Shindenbutai schützt dieses Lager — auch vor der eigenen Beobachterin. Tanabes Auftrag: die Beweise im Aktencontainer sichern oder den gesuchten Namen schützen, Wasser und Lazarett funktionsfähig halten und die Veteranen bei Alarm in Sicherheit bringen, ohne einen von ihnen preiszugeben. Reiko ist dritte Kraft in eigener Uniform; Tanabe kann sie nicht offen stoppen, ohne selbst verdächtig zu werden. Yuna kann den Namen ihrer Kameradin aussprechen und danach nicht trinken — kleiner, als jeder Befehl, und schwerer. Der Preis: Gibt Tanabe die Akte, fallen die Beweispunkte; gibt sie die Person, verliert das Lager seinen Ruf; verweigert sie beides, wird sie als Behinderung markiert. Wer hier nur schießt, begeht den Verrat, den er verhindern wollte.
 
 ## Schauplatz und Aufstellung
 
@@ -279,13 +291,17 @@ Denis Akten/Papier, Hana Lazarett, Iwata Wasser/Feld, Kenjiro Container. Veteran
 
 *Akt 4 des Romans: Sandtrap. Schlucht und Salzpfanne, Sturm kommt auf.*
 
-## Zweite Sicht
+## Briefing PanOceania / Kestrel
+
+Alle haben einen Plan, keiner den ganzen: Konvoi, Zeremonien-Delegation und fliehende Siedler auf derselben Straße; Yu Jing, O-12 und ein Nomad-Händler mit eigenen Gründen, dass es schiefgeht. Vivian Cross ist am Funk, bis der Sturm ihn nimmt, und ihr Plan hat Vorrang für die Delegation — das ist der Satz, den O-12 hören will. Mara Voss steht in der Mitte und zählt stattdessen Menschen: Wagenbesatzungen, Gäste, Siedler auf dem Ostweg. Noah Bennett soll alle zurückbringen. Mara weiß, was in Denis' Buch steht, wenn er es nicht schafft.
+
+Ihr Auftrag ist eine Wahl, keine Liste: Eines der drei Dinge vollständig retten — Konvoi, Delegation oder alle Siedler —, für ein zweites gibt es die zweiten Punkte, das dritte geht verloren oder wird zum Preis. Dazu das Funkrelais sichern, einen Hilferuf absetzen oder einen der drei Pläne als Beweis aufzeichnen, die Wasserstation halten und Verletzte per CASEVAC dorthin bringen, mindestens einen mit Namen, laut vorgelesen. Jede Seite kennt einen Plan; nur geteilte Information — laut, mit Preis — zeigt den dritten rechtzeitig. Der Preis der Vorschrift: Delegation gerettet, Bericht geschrieben, oben zufrieden, im Lager niemand. Nicht Gerettetes steht in Akt 5 auf der Namens- oder der Gedenkliste.
+
+## Briefing Shindenbutai (JSA)
 
 Daichi Mori dachte an sein Gemüsebeet hinter der Kaserne und an seine Kinder per Video, die fragten, ob der Sand auch bei ihnen so laut sei. Er sagte nein und log wie ein Vater. Rin Hoshino hatte die Karte auswendig und sah zum ersten Mal, dass Karten lügen können, wenn jemand die Straße verlegt hat. Tanabe sagte: „Alle haben einen Plan. Wir sind der Teil, den keiner eingeplant hat.“ Dann kam der Wind und nahm die Hälfte des Satzes mit.
 
-## Briefing
-
-Alle haben einen Plan, keiner den ganzen: Konvoi, Zeremonien-Delegation und fliehende Siedler auf derselben Straße; Yu Jing, O-12 und ein Nomad-Händler mit eigenen Gründen, dass es schiefgeht. Beide Teams in der Mitte. Konvoi oder Zeremonie oder Menschen: nicht alles. Jede Seite kennt einen Plan; nur geteilte Information — laut, mit Preis — zeigt den dritten rechtzeitig.
+Tanabes Auftrag ist derselbe Zwang in anderer Uniform: Konvoi, Delegation oder Siedler — zwei vollständig gerettete Dinge sind erreichbar, alles ist es nicht. Kenjiro Sato bleibt bei der Delegation, Shohei Iwata kennt den Siedlerweg, Hana Fujiwara hält die Wasserstation, und das Funkrelais muss einen Hilferuf oder den Beweis eines Plans hinausbringen, bevor der Sturm ab Runde 3 alles andere abschneidet. Daichi kann sich bei seinen Kindern melden, bevor das Relais fällt — oder den Ruf einem Verwundeten lassen. Der Preis: Wer einen Plan gegen den anderen benutzt, die Delegation als Schild oder die Siedler als Ablenkung, kann Punkte holen und verliert Ruf überall; Reiko, Claire und die Siedler melden es, und alle Berichte sind wahr.
 
 ## Schauplatz und Aufstellung
 
@@ -344,13 +360,17 @@ Denis Funkrelais, Hana Wasserstation, Iwata/Lina Siedlerweg, Rin/Noah Aufklärer
 
 *Akt 5 des Romans: Was ein Name kostet. Rathausplatz von Shinju-Stadt, Morgen, Tee in der Wüste.*
 
-## Zweite Sicht
+## Briefing PanOceania / Kestrel
+
+Die Namensliste entscheidet, wer als Bürger des Greater Independent Japan zählt, wer Gast ist, wer nicht existiert. PanO/Kestrel will einen Vertrag, Vivian Cross soll unterschreiben, und Mara Voss steht als Zeugin auf dem Rathausplatz — die Rolle, die man ihr gibt, wenn man ihre Unterschrift nicht will. O-12 will Ruhe, ALEPH Daten, der Kaiserhof Gehorsam; Siedler und Veteranen wollen nur draufstehen. Ein Name fehlt. Cross nennt das einen offenen Punkt. Mara liest die Liste, wie man eine Gedenkliste liest: langsam, weil jeder Name ein Preis war, den jemand schon bezahlt hatte.
+
+Ihr Auftrag: die Liste an Konsole und Tafel sichern und veröffentlichen, mindestens drei Namen, die in früheren Missionen gerettet, geschützt oder ausgesprochen wurden, am Ende darauf stehen und laut vorgelesen werden lassen, Siedler und Veteranen unverletzt auf dem Platz halten — CivEvac nur, wenn sie selbst gehen wollen — und Wasserstation wie Lazarett funktionsfähig halten, damit hinter dem Papier Versorgung steht. Mara kann einen Namen eintragen, den Cross nicht genehmigt hat, oder den Grund dafür in Denis' Buch schreiben; beides bleibt. Der Preis der Vorschrift ist Anerkennung als Vertrag, eine Flagge aus Papier, ordentlich gefaltet. Diese Liste ist die erste Seite von Band 3, und ob Mara dort Zeugin oder Verdächtige ist, entscheidet sich hier.
+
+## Briefing Shindenbutai (JSA)
 
 Akari Tanabe schrieb den letzten Namen mit echtem Pinsel und sah, dass ein Zeichen fehlte. Früher hätte sie das Blatt verbrannt. Heute ließ sie es liegen und schrieb daneben, kleiner: *fehlt, wird nachgetragen.* Kenjiro servierte Tee, exakt, für Gäste, die er sich ausgesucht hatte. Mara Voss stand am Platz und las die Liste, wie man eine Gedenkliste liest: langsam, weil jeder Name ein Preis war, den jemand schon bezahlt hatte.
 
-## Briefing
-
-Die Namensliste entscheidet, wer als Bürger des Greater Independent Japan zählt, wer Gast ist, wer nicht existiert. PanO/Kestrel will Vertrag, Shindenbutai Staat, O-12 Ruhe, ALEPH Daten, Kaiserhof Gehorsam, Siedler und Veteranen wollen draufstehen. Ein Name fehlt. Punkte für Namen statt nur für Boden. Diese Liste ist die erste Seite von Band 3.
+Die Shindenbutai will keinen Vertrag, sie will einen Staat — und ein Staat ist diese Liste, veröffentlicht an Konsole und Tafel, mit mindestens drei geretteten, geschützten oder ausgesprochenen Namen, die laut vorgelesen werden. Tanabes Auftrag: Siedler und Veteranen bleiben anwesend und unverletzt, Wasser und Lazarett laufen, und das fehlerhafte Zeichen bleibt stehen, mit *wird nachgetragen* daneben, vor Zeugen. Der Kaiserhof verlangt über Kenjiro eine Streichung; er überbringt sie exakt und sagt fast nichts. Der Preis: Wird die Liste verkauft, gefälscht oder ein Name für Punkte gestrichen, ist die Mission vielleicht gewonnen und Band 3 verloren — Reikos Akte über Mara geht dann korrekt dokumentiert nach oben. Punkte gibt es für Namen statt nur für Boden.
 
 ## Schauplatz und Aufstellung
 

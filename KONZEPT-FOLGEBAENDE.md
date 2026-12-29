@@ -41,7 +41,7 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 - Würfel nur an Kipppunkten, Wirkung nur auf die Missionslage
   (Information, Figur, Ausrüstung, Zielzahl), nie direkt auf die
   Textverzweigung. Ohne Würfel lesbar.
-- Zwei Teams, immer zweite Sicht. Beide mit Menschen, Zielen, Preisen;
+- Zwei Teams, immer beide Sichten. Beide mit Menschen, Zielen, Preisen;
   kein Team nur Zielscheibe. Nebenfraktionen als Auto-Player mit
   eigenem Ziel, Information, Preis und Zügen.
 - Intrigen und Verrat als Spiegel der Gegenwart, echte Beispiele nur
@@ -88,7 +88,9 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 ## Missionsbuch
 
 - Eigenes Missionsbuch, eine spielbare Mission je Akt, Grafiken als SVG.
-- Je Mission: zweite Sicht, Briefing, Schauplatz, Aufstellung, beide
+- Je Mission: Briefing je Seite getrennt (z. B. Briefing PanOceania /
+  Briefing Shasvastii, nie ein gemeinsames „Briefing — zweite Sicht“),
+  Schauplatz, Aufstellung, beide
   Teams, Auto-Player mit Zügen und Verrat, Primär-, Sekundär- und
   geheime Classified Objectives, Zielpunkte, drei Runden,
   Spezialisten, Zivilisten, Ausgangsstufen, Wirkung auf Roman und
@@ -227,3 +229,14 @@ aufklappbare Erklärung „Was bedeutet das?" am Feld: was er ist,
 wodurch er sich ändert, was er bewirkt — Lesertext, mehr als ein
 Satz. Übersicht „Was bedeuten die Werte?" oben im Zustandsblatt.
 Kein Wert ohne Erklärung einführen.
+
+## Briefing je Seite (Rinaldo 2026-12-29)
+Jede Mission hat zwei getrennte, aufklappbare Briefings, eines je
+Seite, mit Namen der Seite in der Überschrift („Briefing
+PanOceania“, „Briefing Shasvastii“; Band 2 PanOceania/Kestrel und
+Shindenbutai (JSA), Band 3 Mara und die Gäste und Nomads — die
+Liste). Jedes Briefing erzählt die Sicht dieser Seite: Menschen,
+Auftrag, Ziel, was sie zu verlieren hat, Preis. Kein gemeinsames
+„Briefing — zweite Sicht“, keine Seite nur als Anhang der anderen.
+Spoiler-Regeln der Tracks gelten auch im Briefing. Gilt für alle
+Folgebände von Anfang an, HTML und PDF gleich.

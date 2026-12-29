@@ -231,6 +231,21 @@ def details(titel, inhalt, klasse="", offen=False, id_="", farbe=""):
     return (f'<details class="klapp {klasse}"{idattr}{style}{" open" if offen else ""}>'
             f"<summary>{titel}</summary><div class=\"klapp-inhalt\">{inhalt}</div></details>")
 
+def briefing_details(text):
+    """## Briefing <Seite> je Seite als eigenes aufklappbares Details."""
+    teile = re.split(r"^## (Briefing [^\n]+)\n", text, flags=re.M)
+    if len(teile) == 1:
+        return md_html(text)
+    out = md_html(teile[0])
+    for i in range(1, len(teile), 2):
+        rest = teile[i + 1]
+        m = re.search(r"^## ", rest, flags=re.M)
+        body, danach = (rest[:m.start()], rest[m.start():]) if m else (rest, "")
+        out += details(esc(teile[i].strip()), md_html(body))
+        if danach:
+            out += briefing_details(danach)
+    return out
+
 def seite(titel, untertitel, inhalt, aktiv):
     nav = "".join(
         f'<a href="{d}"{" class=aktiv" if d == aktiv else ""}>{n}</a>'
@@ -1588,11 +1603,8 @@ def baue_missionen(caps):
             t, _, b = teil.partition("\n")
             abschnitte[t.strip()] = b
         innen = figure(f"assets/img/mission-band1-{nr}.webp", f"Stimmungsbild Mission {nr} — {titel}: beide Teams am Schauplatz.")
-        briefing = ""
-        for name in ["Zweite Sicht", "Briefing"]:
-            if name in abschnitte:
-                briefing += f"<h3>{name}</h3>" + md_html(abschnitte.pop(name))
-        innen += details("Briefing — zweite Sicht", briefing)
+        for name in [n for n in list(abschnitte) if n.startswith("Briefing")]:
+            innen += details(esc(name), md_html(abschnitte.pop(name)))
         for ziel, quellen in zuordnung:
             inhalt = ""
             for q in quellen:
@@ -1624,8 +1636,8 @@ def baue_missionen(caps):
                        f'<figure><img loading="lazy" src="assets/{name}" alt="{esc(cap)}">'
                        f"<figcaption>{esc(cap)}</figcaption></figure>"))
     bloecke.insert(0, figure(bild(ROOT/"bilder/titel/titel-missionsbuch.webp","titel-missionsbuch.webp",1000),"Titelbild Missionsbuch · Mara, Denis und Lina am warmen Container."))
-    return seite("Missionsbuch", "Fünf Missionen, PanOceania gegen Shasvastii, immer mit "
-                 "zweiter Sicht und Auto-Player. Classified-Punkte zählen mit, Maximum 55.",
+    return seite("Missionsbuch", "Fünf Missionen, PanOceania gegen Shasvastii, mit "
+                 "Briefing beider Seiten und Auto-Player. Classified-Punkte zählen mit, Maximum 55.",
                  "".join(bloecke), "missionen.html")
 
 def baue_charaktere(caps):

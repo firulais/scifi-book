@@ -6,13 +6,13 @@
 
 *Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Grafiken. Keine offiziellen Logos, Artworks, Miniaturenfotos, Profile oder Regeltexte. Infinity und alle Fraktionsnamen sind Marken beziehungsweise geistiges Eigentum von Corvus Belli. Dieses Buch ist nicht von Corvus Belli herausgegeben oder geprüft.*
 
-Dieses Missionsbuch gehört zu Band 1, *Open or Burn*. Der Roman erzählt dieselbe Nacht zweimal: aus Maras Sicht bei PanOceania und aus Sshaes Sicht bei den Shasvastii. Dieses Buch macht aus jedem der fünf Akte eine Mission für zwei Spieler — PanOceania gegen Shasvastii, immer mit zweiter Sicht und immer mit einer dritten Kraft, dem Auto-Player, der seine eigenen Ziele verfolgt. Akt 1 und Mission 1 heißen *Der warme Container*; das ist der Anfang der Nacht, nicht der Titel des Bandes.
+Dieses Missionsbuch gehört zu Band 1, *Open or Burn*. Der Roman erzählt dieselbe Nacht zweimal: aus Maras Sicht bei PanOceania und aus Sshaes Sicht bei den Shasvastii. Dieses Buch macht aus jedem der fünf Akte eine Mission für zwei Spieler — PanOceania gegen Shasvastii, immer mit den Briefings beider Seiten und immer mit einer dritten Kraft, dem Auto-Player, der seine eigenen Ziele verfolgt. Akt 1 und Mission 1 heißen *Der warme Container*; das ist der Anfang der Nacht, nicht der Titel des Bandes.
 
-Du brauchst den Roman nicht gelesen zu haben, um zu spielen. Briefing und zweite Sicht verraten aber, worum es im jeweiligen Akt geht. Wer zuerst lesen will, spielt die Mission danach; wer zuerst spielt, liest den Akt mit dem Zustand, den der Tisch hinterlassen hat. Wenn du den Roman kennst, weißt du, warum Rui weint, warum Denis ein Papierbuch führt, warum Ithil Regen in einer Phiole trägt und warum ein Sieg ohne Rechnung bei uns kein Sieg ist.
+Du brauchst den Roman nicht gelesen zu haben, um zu spielen. Die Briefings beider Seiten verraten aber, worum es im jeweiligen Akt geht. Wer zuerst lesen will, spielt die Mission danach; wer zuerst spielt, liest den Akt mit dem Zustand, den der Tisch hinterlassen hat. Wenn du den Roman kennst, weißt du, warum Rui weint, warum Denis ein Papierbuch führt, warum Ithil Regen in einer Phiole trägt und warum ein Sieg ohne Rechnung bei uns kein Sieg ist.
 
 ## So wird eine Mission gespielt
 
-1. **Lesen.** Lest den Roman-Akt oder nur Briefing und zweite Sicht der Mission. Die zweite Sicht ist kein Schmuck: Sie sagt euch, was die andere Seite fürchtet und was sie zu verlieren hat.
+1. **Lesen.** Lest den Roman-Akt oder nur die Briefings beider Seiten der Mission. Sie sind kein Schmuck: Sie sagen euch, was jede Seite fürchtet und was sie zu verlieren hat.
 2. **Listen wählen.** Für jede Mission und jedes Team gibt es eine 150er- und eine 300er-Liste: 150 Punkte für die Geschichte, 300 für das volle Spiel. Die benannten Kernfiguren sind die Menschen aus dem Roman; die Verstärkung füllt die Liste auf das Punktelimit auf. Auch sie besteht aus Figuren mit Namen und Sheets, nicht aus namenlosem Füllmaterial — am Tisch darfst du sie durch eigene Modelle ersetzen. Dieses Buch kopiert keine Profile und keine Regeltexte; Punkte und Profile stehen in der offiziellen Army beziehungsweise in der jeweiligen Liste.
 3. **Aufstellen.** Stellt nach der Karte der Mission auf und platziert Zivilisten und Auto-Player dort, wo die Mission sie vorsieht. Sie sind Menschen mit Namen, keine Dekoration.
 4. **Spielen.** Drei Runden, wenn nichts anderes steht. Ziele statt Vernichtung: Zielpunkte entscheiden, nicht Abschüsse. Spezialisten bedienen Konsolen, Tresore und Datenkerne; Zivilisten werden per CivEvac herausgebracht, Verletzte und medizinische Behälter per CASEVAC in Sicherheit gebracht.
@@ -63,9 +63,9 @@ Nach jeder Mission übertragt ihr:
 - **Psychische Belastung.** Kein Wert zum Wegwerfen. Wer sie ignoriert, spielt die nächste Mission mit einer Figur, die schlechter schläft.
 - **Andenken und Gedenkliste.** Kein Tod ohne Namen. Wer fällt, kommt auf die Liste, mit dem, was bleibt.
 
-### Zweite Sicht und Intrigen
+### Briefings beider Seiten und Intrigen
 
-Jede Mission hat zwei Teams und einen Auto-Player. Der Auto-Player ist eine Nebenfraktion mit eigenem Ziel, eigener Information und eigenem Preis: Rui am Zoll, Mei-Lin Zhao mit ihren Waren, Claire Vasseur mit ihrem O-12-Papier, Dr. Haddad mit seinem Gewissen. Er handelt an festen Punkten — am Ende der ersten und zweiten Runde — nach der Tabelle der Mission. Niemand steuert ihn. Alle müssen mit ihm rechnen.
+Jede Mission beginnt mit den Briefings beider Seiten: PanOceania und Shasvastii erhalten denselben Auftrag aus entgegengesetzter Sicht, mit eigenem Ziel und eigenem Preis. Keine Seite kennt die ganze Nacht. Dazu hat jede Mission zwei Teams und einen Auto-Player. Der Auto-Player ist eine Nebenfraktion mit eigenem Ziel, eigener Information und eigenem Preis: Rui am Zoll, Mei-Lin Zhao mit ihren Waren, Claire Vasseur mit ihrem O-12-Papier, Dr. Haddad mit seinem Gewissen. Er handelt an festen Punkten — am Ende der ersten und zweiten Runde — nach der Tabelle der Mission. Niemand steuert ihn. Alle müssen mit ihm rechnen.
 
 Intrigen sind menschlich: Geldnot, Schulden, Familie, Krankheit, Liebe, Ehrgeiz, Angst, Glaube, Trotz. Wer nur Fraktionspolitik spielt, hat das Buch nicht verstanden.
 
@@ -105,15 +105,17 @@ Jede Mission ist gleich viel wert: Primärziele 6 Punkte, Sekundärziele 4 Punkt
 
 *Akt 1 des Romans — PanOceania: Der warme Container, Shasvastii: Die, die schon da waren. Hafen von Porto Azul, 23:40 Uhr, Regen.*
 
-## Zweite Sicht
+## Briefing PanOceania
 
-Ithil roch die Menschen, bevor sie sie sah: Regen, Metall, Angst. Die große Frau mit der ruhigen Stimme roch nach Tee und Trauer. Der Mann mit dem Gerät roch nach Kindern und Müdigkeit. Die Jüngste roch nach Mut, der noch nicht wusste, was er kostete. Sshae sagte nichts. Sie zählte Namen. So führte sie.
+Ibarra meldete sich nur über Funk, und das war schon die erste Warnung: Ein Container, der laut System leer war und laut Sensor 37 Grad warm, durfte nicht existieren, also sollte Mara ihn verschwinden lassen, ohne dass Porto Azul es merkte. Ihr Auftrag war klar und unmöglich zugleich — die Konsole mit einem Spezialisten sichern, den Container öffnen, die Silk-Behälter unbeschädigt herausbringen oder am Container halten, die Zollplombe oder die Kameraaufzeichnung besorgen, bevor sie gelöscht wurde. Denis sollte an die Konsole, Lina die Sichtlinien decken, Mara entscheiden. Ibarra wollte eine Antwort, keine Leiche und keinen Skandal; was er nicht sagte, war, wessen Unterschrift unter der Antwort stehen würde, wenn sie falsch war.
 
-## Briefing
+Mara wusste, was sie zu verlieren hatte, auch wenn der Regen es aus den Gesichtern wusch: Denis, der nachts wach lag und alles in ein Papierbuch schrieb, weil Systeme logen; Lina, deren Mut noch keine Rechnung bekommen hatte; und einen Zollbeamten namens Rui, dessen Name aus dieser Sache herausbleiben musste, wenn er nicht als Sündenbock enden sollte. Falls im Container nicht nur Ware war, sondern Menschen — eine Mutter, ein Kind, jemand mit Namen —, dann ging ihre Rettung per CivEvac vor jede Beschlagnahme, auch wenn die Vorschrift das Gegenteil verlangte. Auf der Nordseite des Hafens bewegte sich etwas, das nicht auf Maras Karten stand. Sie kannte keine Namen dafür. Sie kannte nur das Gefühl, beobachtet zu werden, und den Preis, den ein Schuss in der ersten Nacht kosten würde.
 
-Ein Container, der laut System leer ist und laut Sensor 37 Grad warm. Holt heraus, was darin ist, oder stellt fest, wer darin ist. Beobachtet, öffnet oder besorgt euch Antworten. Ibarra will eine Antwort, keine Leiche und keinen Skandal.
+## Briefing Shasvastii
 
-Die Shasvastii beobachten denselben Container. In ihm ist etwas, das ihren Namen trägt. Oder ein Kind. Beides wäre schlimm. Beides ist wahr.
+Ithil roch die Menschen, bevor sie sie sah: Regen, Metall, Angst. Die große Frau mit dem Zopf und der ruhigen Stimme roch nach Tee und Trauer. Der Mann mit dem Gerät roch nach Kindern und Müdigkeit. Die Jüngste roch nach Mut, der noch nicht wusste, was er kostete. Sshae sagte nichts. Sie zählte Namen. So führte sie.
+
+Ihr Auftrag ließ keinen Raum für Fragen, und Sshae stellte sie trotzdem nur im Kopf: den warmen Container erreichen, bevor die Frau mit dem Zopf ihn öffnete, die Konsole sichern, die Silk-Behälter unbeschädigt an sich bringen oder am Container bewahren, Zollplombe oder Kameraaufzeichnung an sich nehmen, bevor ein verängstigter Mensch sie löschte. In dem Container war etwas, das ihren Namen trug. Oder ein Kind. Beides wäre schlimm. Beides war wahr, und keines durfte geopfert werden, damit das andere gerettet wurde — auch nicht für das Classified, Gesicht und Stimme der PanO-Anführerin aufzuzeichnen, ohne gesehen zu werden. Was die Zelle zu verlieren hatte, war mehr als eine Fracht: Wurden sie gesehen, wurde aus einer verborgenen Zelle eine Liste von Toten; ließ Sshae das Kind im Container zurück, trug Ithil diese Nacht für immer mit sich, und Sshae wusste, dass manche Befehle einen genau dadurch brechen, dass man sie befolgt.
 
 ## Schauplatz und Aufstellung
 
@@ -170,15 +172,17 @@ Denis oder ein Hacker-Spezialist an der Konsole, ein Arzt oder Sanitäter bei No
 
 *Akt 2 des Romans — PanOceania: Die Klinik ohne Namen, Shasvastii: Was Menschen heilen. Eine Klinik, die es offiziell nicht gibt.*
 
-## Zweite Sicht
+## Briefing PanOceania
+
+Ibarra wollte das Ledger der Klinik ohne Namen, und er wollte es, bevor jemand anderes es holte: Behandlungsdaten, Silk-Käufe, wer für wen zahlte, wer wen verkaufte. Mara sollte den Tresor im Büro mit einem Spezialisten öffnen und das Ledger sichern, die Behandlungsdaten aus dem Behandlungsraum kopieren, ohne einen Patienten zu gefährden, eine Silk-Charge unbeschädigt aus dem Kühlraum bringen und Dr. Haddad lebend und sprechend herausbringen — den Mann, der rettete und verkaufte, beides, oft in derselben Nacht. Selin Yilmaz arbeitete dort, Aisha Adeyemi hatte Nachtdienst, und jede Tür, die Mara öffnete, hatte ein Gesicht dahinter; Denis kannte eines davon seit seiner Kindheit, und das machte aus einem Einsatz eine Familienangelegenheit, die Ibarra in keinem Bericht lesen wollte.
+
+Was Mara zu verlieren hatte, stand nicht im Auftrag: die Klinik selbst, deren Patienten ohne Behandlung zurückbleiben würden, wenn sie nach Vorschrift vorging und das Ledger einfach bei Ibarra ablieferte; Haddads Gewissen, das nur half, solange er lebte und sprechen durfte; und eine Behandlungsnummer in diesem Ledger, die zu Tomas gehörte und die Mara entfernen oder sichern musste, bevor Ibarra sie sah — ihr Classified, ihre Schuld, ihr Bruder. Denis trug seine Schulden in einem Papierbuch und seine Schwester durch diese Nacht, Lina deckte Türen, hinter denen Kranke schliefen, und irgendwo in den Gängen suchte die andere Seite denselben Ledger aus einem Grund, den Mara noch nicht kannte. Ein Sieg, der die Klinik schloss und die Kranken dem Regen überließ, war eine Rechnung, die sie nicht unterschreiben wollte.
+
+## Briefing Shasvastii
 
 Sshae las den Namen im Ledger nur einmal. Dann nie wieder laut. Ein Name, der nicht menschlich war, in einer Liste menschlicher Krankheiten, menschlicher Preise, menschlicher Kinder. Die EI sagte: löschen. Sshaes Hand blieb über der Zeile stehen, länger, als ein Befehl erlaubt.
 
-## Briefing
-
-Holt das Ledger der Klinik ohne Namen: Behandlungsdaten, Silk-Käufe, wer für wen zahlt. Bevor es jemand anderes holt. Dr. Haddad rettet und verkauft, beides. Selin Yilmaz arbeitet dort. Aisha Adeyemi hat Nachtdienst. Jede Tür, die ihr öffnet, hat ein Gesicht dahinter.
-
-Die Shasvastii suchen denselben Ledger, weil darin ein Name steht, der ihre Toten verkauft.
+Der Auftrag der Zelle war, den Tresor zu erreichen, das Ledger zu sichern oder wenigstens die Behandlungsdaten zu kopieren, die Silk-Charge aus dem Kühlraum unbeschädigt herauszubringen und Dr. Haddad lebend und sprechend zu bekommen, bevor PanOceania ihn in ein Verhörzimmer oder ein Grab brachte. Ihr Classified aber war das Herz der Nacht: den nicht-menschlichen Namen löschen, ohne den Rest des Ledgers zu zerstören — die Zeile tilgen, die ihre Toten verkaufte, und die menschlichen Namen stehen lassen, die in derselben Liste um Behandlung, Geld und Zeit bettelten. Was Sshae zu verlieren hatte, war nicht nur die Spur zu ihren Toten, wenn PanOceania das Buch zuerst bekam; es war auch der Rest ihres Gehorsams, denn die EI würde merken, wenn ihre Hand wieder zu lange über einer Zeile stehen blieb. Löschte sie zu viel, starben Patienten an fehlenden Daten. Löschte sie zu wenig, blieben ihre Toten Ware. Dazwischen lag ein schmaler Weg, und Ithil sollte ihn nicht allein gehen müssen.
 
 ## Schauplatz und Aufstellung
 
@@ -235,15 +239,17 @@ Hacker am Tresor und Server, Arzt bei Patienten und Silk-Charge, Beobachter am D
 
 *Akt 3 des Romans — PanOceania: Wegwerfagenten, Shasvastii: Wegwerfvolk. Hafen, Sabotage, Menschen als Wegwerfware.*
 
-## Zweite Sicht
+## Briefing PanOceania
+
+Jemand sabotierte den Hafen, und Ibarra gab Mara keinen Feind, sondern eine Stadt: Kransteuerung, Energie und Wasser mussten am Ende jeder Runde kontrolliert und funktionsfähig sein, sonst verlor Porto Azul mehr als eine Mission. Die Saboteure waren über Geldnot und Messenger angeheuert, in Krypto bezahlt, ersetzbar wie Werkzeug; Mara sollte observieren, wer spielte, die Beweise im Zollbüro besorgen, Rui und seine Familie per CivEvac in Sicherheit bringen und zerstören, was die Hintermänner gebaut hatten, ohne den Hafen mit zu zerstören. Denis sollte an die Steuerung, Lina die Arbeiter decken — Marta Ilves am Kran, Paulo Serra an der Energie, Menschen mit Namen, keine Kulisse —, und Mara musste wählen, was ihr Team tragen konnte. Der Rest lief trotzdem weiter.
+
+Was sie zu verlieren hatte, war nicht nur der Hafen, wenn ein Knoten brannte oder der Kran fiel. Es war Rui, der nach Vorschrift verhaftet und als Wegwerfagent fallengelassen werden konnte, obwohl er aus Angst und Schulden gehandelt hatte; es waren Zeugen mit Namen, ohne die Claire Vasseur und das ALEPH-Audit ihre Entscheidungen falsch deuten würden; und es war Lina, deren Classified Mara ihr nicht als Befehl, sondern als Versprechen mitgab: In dieser Mission tötet Lina niemanden, damit aus einer jungen Soldatin kein Mensch wird, der nachts Namen zählen muss. Ibarra wollte einen gesicherten Hafen und einen Bericht, den er unterschreiben konnte. Mara wollte, dass am Morgen noch Wasser floss, das Licht brannte und eine Familie nicht für die Schulden ihres Vaters zahlte.
+
+## Briefing Shasvastii
 
 Vorn wartete auf eine Nachricht, die nicht kam. Tote Briefkästen sind ehrlich: Sie schweigen, wenn niemand mehr lebt, der schreiben könnte. Am Kai unten weinte ein Zollbeamter in sein Handy. Vorn kannte diesen Blick. Auch seine Leute wurden benutzt. Nur nannte man es bei ihnen anders.
 
-## Briefing
-
-Jemand sabotiert den Hafen: Kran, Energie, Wasser. Angeheuert über Geldnot und Messenger, bezahlt in Krypto, ersetzbar wie Werkzeug. Observiert, wer spielt. Besorgt, was es beweist. Schützt, wen sie benutzen. Zerstört, was sie gebaut haben. Wählt, was ihr tragen könnt. Der Rest läuft trotzdem weiter.
-
-Die Shasvastii wollen wissen, ob ihre Zelle auf der Liste der Wegwerfbaren steht. Sie steht darauf.
+Die Zelle sollte wissen, ob sie auf der Liste der Wegwerfbaren stand — und sie stand darauf. Sshaes Auftrag war deshalb kein Angriff auf den Hafen, sondern ein Kampf um Beweise und um das, was noch funktionierte: Kransteuerung, Energie und Wasser kontrolliert und unbeschädigt halten, statt die Stadt denen zu überlassen, die Menschen wie Werkzeug verbrauchten; die Beweise im Zollbüro besorgen; Rui und seine Familie in Sicherheit bringen, weil auch ein weinender Zollbeamter kein Köder war; und als Classified Vorns Partnerin finden oder beweisen, dass sie nicht mehr schrieb, notfalls das Sabotagegerät zerstören, ohne den Kran zu zerstören. Was sie zu verlieren hatten, war Vorns letzte Hoffnung auf eine Antwort, Ithils Glauben, dass ihre Leute anders waren als die Menschen, die Wegwerfagenten kauften, und Sshaes Gewissheit, wem sie noch gehorchte. Wenn PanOceania und Shasvastii in dieser Nacht denselben Hafen retteten, würden sie sich vielleicht zum ersten Mal als Spiegel sehen — und Spiegel sind gefährlicher als Feinde, weil man in ihnen das eigene Gesicht erkennt.
 
 ## Schauplatz und Aufstellung
 
@@ -300,13 +306,17 @@ Ingenieur an Kran, Energie und Wasser. Hacker an der Steuerung. Arzt bei Verletz
 
 *Akt 4 des Romans — beide Sichten: Samen. Dschungelrand, toter Briefkasten, ein Name.*
 
-## Zweite Sicht
+## Briefing PanOceania
+
+Am Dschungelrand, Kilometer neun an der alten Versorgungsstraße, wurde ein Name bewegt: über einen toten Briefkasten in einem hohlen Pfosten, einen Kurier, eine Schuld. Ibarra wollte den Namen als Beweis, und Mara sollte ihn besorgen, ohne den Menschen zu verbrauchen, der ihn trug — den toten Briefkasten mit einem Spezialisten öffnen oder sichern, den Träger des Namens als Designated Target erreichen, befragen oder schützen, nicht töten, die Spur sichern, bevor sie gelöscht wurde, und den Samenbehälter der Shasvastii unbeschädigt lassen oder in Sicherheit bringen, auch wenn Stehlen leichter gewesen wäre. Denis sollte gegen die Löschung arbeiten, Lina die Lichtung decken, Mara observieren, was wahr war, während Mei-Lin und ALEPH zuhörten und jede Information ihren Preis hatte.
+
+Was Mara zu verlieren hatte, war der Unterschied zwischen Beweis und Beute. Ihr Classified stellte sie vor eine Wahl, die Ibarra nie in einen Bericht schreiben würde: kein Zeichen an die Shasvastii senden — oder es offen senden und den Rufverlust im Zustandsblatt tragen; beides erfüllte das Ziel, nur der Preis war ein anderer. Der Träger war ein Zivilist mit Familie, Angst und einem Preis, den er nicht gewählt hatte; benutzte Mara ihn wie Wegwerfware, verlor sie Ruf bei allen Fraktionen, auch bei der eigenen, und vor allem bei sich selbst. Und der Samenbehälter war keine Trophäe, sondern eine Zukunft, die jemand mit beiden Händen trug — schützte Mara ihn, öffnete sich vielleicht ein Weg; stahl sie ihn, bekam sie einen Feind mit Gedächtnis.
+
+## Briefing Shasvastii
 
 Der Befehl kam ohne Stimme. *Lösche den Namen aus dem Ledger. Zeugen sind gleichgültig.* Ithil lachte über einen Käfer, der sein Haus trug. Othae, der Samenwächter, prüfte die Versiegelung, zweimal, wie ein Gebet. Sshae kaufte Zeit mit einer Antwort, die keine war.
 
-## Briefing
-
-Am Dschungelrand, Kilometer neun an der alten Versorgungsstraße, wird ein Name bewegt: über einen toten Briefkasten in einem hohlen Pfosten, einen Kurier, eine Schuld. Observiert und besorgt, was wahr ist. PanOceania will den Namen als Beweis. Die Shasvastii wollen ihn löschen oder retten, je nachdem, welcher Befehl in Sshae gewinnt. Mei-Lin und ALEPH hören zu.
+Ihr Auftrag stand im Widerspruch zu sich selbst, und genau darin lag die Nacht: den toten Briefkasten öffnen oder sichern, bevor PanOceania es tat; den Träger des Namens erreichen, befragen oder schützen, nicht töten; die Spur sichern, bevor ALEPH sie löschte; und den Samenbehälter unbeschädigt bewahren, weil in ihm mehr Zukunft lag als in jedem Befehl der EI. Den Namen wollte die EI gelöscht sehen, Sshae aber musste entscheiden, ob Löschen Rettung oder Verrat war — ihn aus den Listen tilgen und im Gedächtnis behalten konnte beides zugleich sein. Ihr Classified war klein und ungeheuerlich: Ithils Frage zu Ende stellen lassen, statt sie mit Gehorsam zu ersticken. Was die Zelle zu verlieren hatte, waren Zeugen, die der Befehl für gleichgültig erklärte, ein Träger mit Familie, Othaes Samen und Ithils Antwort; gehorchte Sshae ganz, zählte sie nachts Namen, die niemand mehr aussprechen durfte.
 
 ## Schauplatz und Aufstellung
 
@@ -361,15 +371,17 @@ Beobachter an Spur und Briefkasten, Hacker gegen die Löschung, Arzt, wenn der T
 
 *Akt 5 des Romans — PanOceania: Was rettet und tötet, Shasvastii: Was tötet und rettet. Die Silk-Anlage. Kein sauberer Weg.*
 
-## Zweite Sicht
+## Briefing PanOceania
+
+Die Anlage raffinierte Silk für die Klinik ohne Namen — für Noa, für Tomas — und verkaufte Behandlungsdaten, Cube-Fragmente und Namen an jeden, der zahlte; heute Nacht lief eine Auktion, und Ibarra konnte Mara keinen sauberen Weg befehlen, weil es keinen gab. Ihr Auftrag war, die Silk-Charge per CASEVAC in Sicherheit zu bringen, den Datenkern mit einem Spezialisten zu stoppen oder die Auktion zu löschen, die Auktionsliste zu besorgen und die Kühlung stabil zu halten, damit die Rettung nicht in ihren Händen verdarb. Denis gehörte an den Datenkern, Lina an Türen und Kühlung, Mara an die Entscheidungen dazwischen: Haddad konnte von innen öffnen, wenn seine Schuld offen war, Claire konnte ein Fenster öffnen, und Fenster haben zwei Seiten. Zerstört, was tötet, ohne zu zerstören, was rettet — das war kein Befehl, das war eine Zumutung mit Unterschrift.
+
+Was Mara zu verlieren hatte, war alles, was diese Nacht ehrlich machte: Noa und Tomas, die nicht auf dem Tisch standen, deren Charge es aber tat; Haddad und Claire, die mit Namen und Karriere zahlen konnten, wenn sie halfen; Beweise, ohne die Käufer unbenannt blieben; und ihren eigenen Rang in einem System, das Befehle aufbewahrte, die es nie gab. Ihr Classified nahm ihr sogar die letzte Entscheidung ab, und das war richtig so: Tomas Voss entschied selbst, ob er die Charge annahm — nicht der Würfel und nicht Mara —, und seine Entscheidung kam ins Zustandsblatt. Nach Vorschrift konnte die Anlage versiegelt, die Auktion gestoppt und Silk trotzdem knapp werden; gerettet war nicht dasselbe wie unversehrt, und Mara musste einen Ausgang tragen, bei dem ihr Bruder ein Mensch blieb und keine Zielmarke.
+
+## Briefing Shasvastii
 
 Sshae hatte den Namen ihrer Zelle in einer Verkaufsliste gesehen. Wer ihn kaufte, kaufte ihre Toten gleich mit. Im Regen vor der Anlage stand sie und wusste: Die Menschen drinnen raffinierten Heilung und verkauften Verrat aus demselben Tank. Ihr Volk tat dasselbe mit anderen Worten.
 
-## Briefing
-
-Die Anlage raffiniert Silk für die Klinik ohne Namen — für Noa, für Tomas — und verkauft Behandlungsdaten, Cube-Fragmente und Namen an jeden, der zahlt. Heute Nacht läuft eine Auktion. Rettet die Charge. Stoppt den Datenkern. Zerstört, was tötet, ohne zu zerstören, was rettet. Haddad kann von innen öffnen. Claire kann ein Fenster öffnen. Fenster haben zwei Seiten.
-
-Beide Teams, ein Auto-Player-Paar, keine Vorschrift, die euch rettet.
+Der Auftrag der Zelle war, die Auktion zu stoppen, bevor ihre Namen verkauft wurden: den Datenkern mit einem Spezialisten anhalten oder löschen, die Auktionsliste besorgen, die Kühlung stabil halten und die Silk-Charge unbeschädigt in Sicherheit bringen, statt Heilung zu zerstören, nur weil Menschen sie missbrauchten. Ihr Classified war der Kern ihres Überlebens — den Namen der Zelle aus der Verkaufsliste löschen und im Gedächtnis behalten, damit ihre Toten nicht Ware blieben und ihre Lebenden nicht auf einer Käuferliste endeten; alternativ musste Haddad überleben und die Wahrheit sagen, weil ein toter Zeuge nur eine weitere gelöschte Zeile war. Was Sshae zu verlieren hatte, war mehr als eine Anlage im Regen: Ithils Zukunft, Othaes Samen, Vorns unbeantwortete Nachricht und die Möglichkeit, dass ihre Zelle als Erinnerung in Menschen und Shasvastii zugleich überlebte statt als Eintrag in einer Liste. Die EI würde wissen, dass es einen Anfang gab, der wehtat. Sshae musste entscheiden, ob dieser Anfang ein Verrat war — oder der erste ehrliche Befehl, den sie sich selbst gab.
 
 ## Schauplatz und Aufstellung
 
