@@ -535,7 +535,22 @@ def build_characters(all_caps):
                                ("BOTTOMPADDING", (0, 0), (-1, -1), 0)]))
         fl.append(t)
         fl.append(FrameBreak())
-        fl += md_flow("\n".join(body_lines), color)
+        # Spielkarte (Pilot Mara): Abschnitt "Spielen", Bildpfade nicht drucken,
+        # Ausweis-/Waffenbilder klein dazu (Quelle CHARAKTERBUCH.md)
+        sk_body = "\n".join(body_lines)
+        if "### Spielkarte (A5)" in sk_body:
+            sk_body = sk_body.replace("### Spielkarte (A5)", "### Spielen — Spielkarte")
+            sk_body = "\n".join(z for z in sk_body.splitlines()
+                             if not z.startswith("- Ausweisbild:"))
+            sk_body = __import__("re").sub(r"Bild \S+, ", "", sk_body)
+            fl += md_flow(sk_body, color)
+            for rel, sk_cap in [("../bilder/spielkarten/mara-voss-ausweis.webp", "Ausweisbild Mara Voss"),
+                             ("../bilder/spielkarten/waffe-combi-rifle.webp", "Combi Rifle"),
+                             ("../bilder/spielkarten/waffe-pistole.webp", "Pistole"),
+                             ("../bilder/spielkarten/waffe-nahkampf.webp", "Nahkampfwaffe")]:
+                fl.append(img_flow((ROOT / "charakterbuch" / rel).resolve(), 42, sk_cap))
+        else:
+            fl += md_flow(sk_body, color)
     doc.build(fl)
     return out
 

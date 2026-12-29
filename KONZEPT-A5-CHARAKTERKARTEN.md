@@ -37,9 +37,9 @@ Anfänger druckt nur das Paket seiner Mission (beide Teams, 150er- und 300er-Lis
 ### Rückseite — einfach spielen
 - **Oben: Aktivierung als Knöpfe/Entscheidungsbaum** (siehe Abschnitt „Aktivierung“ unten) — das ist die wichtigste Information, Werte erst darunter.
 - **In einem Satz spielen:** „Bleib in Deckung, schieß nur mit Vorteil, schütz Denis.“
-- **Werte für Anfänger, ohne offizielle Profilwerte:** Bewegung, Schießen, Nahkampf, Spezialist ja/nein, Rüstung — als einfache Stufe (schwach/mittel/stark) oder Zielzahl aus unseren Missionsregeln, erklärt in einem Satz. Keine kopierten offiziellen Profile (Schutzregel).
+- **Echte Werte + Anfänger-Erklärung:** Profilwerte aus den Army-Daten (MOV, CC, BS, PH, WIP, ARM, BTS, VITA, S), Punkte/SWC und Waffenwerte stehen auf der Karte, jeder Wert mit einem Satz für Dummies daneben (siehe Abschnitt „Echte Werte“). Stufen schwach/mittel/stark nur noch als Zusatz-Einordnung, nie statt der echten Zahl.
 - **Fähigkeiten:** max. 3, je ein Satz für Dummies („Hacker: kann Konsolen öffnen, Zielzahl senken“)
-- **Waffe:** Name + Reichweite einfach (nah/mittel/weit)
+- **Waffe:** Name, Bild, PS, B (Würfel), Munition, Rettungswurf und Reichweitenbänder mit Modifikatoren (siehe „Echte Werte“), dazu „wann gut“ in einem Satz
 - **Am Tisch:** Was er in der Mission tut (Ziel öffnen, Zivilisten retten, decken)
 - **Merksatz:** eine Zeile Figur („Kein Tod ohne Namen.“)
 - Kleine Felder zum Abhaken: verletzt / bewusstlos / tot, Munition/Extra
@@ -86,6 +86,87 @@ Zusätzlich zu den Feldern unten, je Figur nur ihre eigenen Knöpfe:
 - `- Empfohlen: Bewegen + Schießen; …` (2–3 Kombinationen)
 - `- Warnung: …` (der eine tödliche Fehler)
 
+## Echte Werte auf der Karte (Entscheidung Rinaldo 2026-12-29)
+Anfänger soll nicht zwischen Karte und Army-App wechseln müssen: Die echten Werte stehen auf der Karte, aber jeder Wert wird sofort erklärt. Eigenes Layout, keine Kopie der App-Ansicht; Zahlen aus den lokalen Army-Daten (`quellen/army/`, nicht ins Git), Stand/Version auf der Karte vermerkt, QR zur Army-Liste zum Nachprüfen, weil sich Werte mit Updates ändern können.
+
+### Profilzeile Karte 1/2 Vorderseite
+Eine große Tabelle, Abkürzung + Zahl + Erklärung in einem Satz, zum Beispiel Mara (Fusilier Lieutenant, 10 Punkte, 0 SWC):
+
+| Wert | Mara | Heißt für dich |
+|---|---|---|
+| MOV | 10-10 | Bewegen: 1. Aktion bis 10 cm, 2. Aktion noch einmal bis 10 cm |
+| CC | 13 | Nahkampf: W20 ≤ 13 trifft im direkten Kontakt |
+| BS | 12 | Schießen: W20 ≤ 12 trifft, Modifikatoren kommen dazu |
+| PH | 10 | Ausweichen/Klettern/Springen: W20 ≤ 10 schafft es |
+| WIP | 12 | Entdecken und Spezialisten-Würfe: W20 ≤ 12 |
+| ARM | 1 | Rüstung gegen normale Treffer: +1 auf den Rettungswurf |
+| BTS | 0 | Schutz gegen Spezialmunition/Hacken: hier kein Bonus |
+| VITA | 1 | Eine Wunde, dann bewusstlos |
+| S | 2 | Größe/Silhouette: so groß ist sie für Sicht und Deckung |
+| Punkte / SWC | 10 / 0 | Kosten in der Liste; SWC ist das knappe Sonderwaffen-Budget |
+
+- Dazu Einheitentyp und Rolle in Worten (z. B. „Line Troops, leichte Infanterie LI, Lieutenant“), Befehlstyp (regulär/irregulär, erzeugt Befehl ja/nein) und Spezialist ja/nein.
+- Merksatz über der Tabelle: **„Fast immer W20 ≤ Wert, Modifikatoren verändern den Wert.“** Ein Rechenbeispiel je Karte: „BS 12, Ziel in Deckung −3, Reichweite +3 → trifft bei ≤ 12.“
+- AVA (wie oft in einer Liste erlaubt) nur klein im Kopf, weil Listenbau, nicht Spielzug.
+
+### Icon je Eigenschaft (Entscheidung Rinaldo 2026-12-29)
+Jede Eigenschaft bekommt ein eigenes, einfaches, einfarbiges Icon. Es steht in der Profil-Tabelle immer als **erste Spalte**, danach Abkürzung, Zahl und Erklärung. Anfänger erkennt die Eigenschaft auf einen Blick an **Farbe und Form zugleich** — nie Farbe allein, damit die Karte auch schwarz-weiß und bei Farbsehschwäche funktioniert. Ein zentrales Icon-Set für alle 132 Figuren (nicht je Figur neu zeichnen), eigenes Design, keine offiziellen Symbole. Ablage `bilder/icons/icon-<eigenschaft>.svg`, in HTML mit Alternativtext („MOV Bewegen“), im PDF gleich groß (ca. 7 mm) in der ersten Spalte.
+
+| Icon | Eigenschaft | Farbe | Form | Heißt für dich |
+|---|---|---|---|---|
+| Doppelpfeil » | MOV | Grün | zwei Winkel nach rechts | Bewegen: 1. Aktion bis erster Wert, 2. Aktion bis zweiter Wert (cm) |
+| Gekreuzte Klingen | CC | Dunkelrot | zwei gekreuzte Schwerter | Nahkampf: W20 ≤ CC trifft im direkten Kontakt |
+| Fadenkreuz | BS | Orange | Kreis mit Kreuz und Punkt | Schießen: W20 ≤ BS trifft, Modifikatoren kommen dazu |
+| Sprungpfeil | PH | Violett | Zickzack-Pfeil nach oben | Ausweichen, Klettern, Springen: W20 ≤ PH schafft es |
+| Auge | WIP | Cyan | Auge mit Pupille | Entdecken und Spezialisten-Würfe: W20 ≤ WIP |
+| Schild | ARM | Blau | gefüllter Schild | Rüstung gegen normale Treffer: +ARM auf den Rettungswurf |
+| Sechseck mit Blitz | BTS | Magenta | Hexagon mit Blitz | Schutz gegen Spezialmunition/Hacken: +BTS auf den Rettungswurf |
+| Herz | VITA | Rosarot | Herz | So viele Wunden hält die Figur aus, dann bewusstlos |
+| Figur mit Höhenpfeil | S | Bernstein | Silhouette mit Doppelpfeil | Größe/Silhouette: so groß ist sie für Sicht und Deckung |
+
+- Reihenfolge der Tabelle immer gleich: Icon | Abkürzung | Zahl | Erklärung — so findet der Spieler denselben Wert auf jeder Karte an derselben Stelle.
+- Icon, Abkürzung und Erklärung stehen auch im sichtbaren Profil-Abschnitt „Spielkarte“ (HTML/PDF Charakterbuch), aus derselben Quelle; die Zahlen kommen aus der Charakter-.md, die Icons aus dem zentralen Set.
+- Prüfung: jede der neun Eigenschaften mit Icon, keine zwei Icons mit gleicher Form oder gleicher Farbe, bei 7 mm Druckgröße und in Graustufen noch unterscheidbar.
+
+
+### Icon je Aktion (Entscheidung Rinaldo 2026-12-29)
+Jede Aktion bekommt wie jede Eigenschaft ein eigenes, einfaches, einfarbiges Icon. Es steht **vor dem Verb auf jedem Knopf** (HTML und PDF), groß genug zum Erkennen (HTML ca. 34 px, PDF ca. 8 mm), mit Alternativtext. Anfänger erkennt die Auswahl an **Farbe und Form zugleich**, nie Farbe allein; Wort und Satz „wann gut“ bleiben immer daneben. Zentrales Set für alle 132 Figuren, eigenes Design, keine offiziellen Symbole, Ablage `bilder/icons/aktion-<aktion>.svg`. Universal-Aktionen kommen aus der Vorlage, figurenspezifische Aktionen (Hacken, Heilen, Tarnen …) bekommen beim ersten Auftreten ein eigenes Icon ins zentrale Set, nicht je Figur neu.
+
+| Icon | Aktion | Farbe | Form |
+|---|---|---|---|
+| Fußspuren | Bewegen | Grün | zwei versetzte Fußabdrücke |
+| Fadenkreuz | Schießen | Orange | Kreis mit Kreuz und Punkt (wie BS) |
+| Auge | Entdecken | Cyan | Auge mit Pupille (wie WIP) |
+| Leiter | Klettern / Springen | Violett | Leiter mit drei Sprossen |
+| Mauer | In Deckung | Blau | Zinnenmauer |
+| Feuerfächer | Feuerunterstützung (lang) | Rot | drei Strahlen aus einem Punkt |
+| Stern | Lieutenant-Befehl | Gelb | gefüllter Stern |
+| Haken im Kreis | Empfohlen | Gelb | Kreis mit Haken |
+| Rückpfeil | Zurückschießen (ARO) | Hellrot | gebogener Pfeil zurück |
+| Ausweichpfeil | Ausweichen (ARO) | Magenta | Bogenpfeil nach oben |
+| Verbotskreis | Nichts tun (ARO) | Grau | Kreis mit Schrägstrich |
+| Befehlskreis | Befehl ausgeben | Hellblau | Kreis mit Dreieck |
+
+- Dein-Zug-Knöpfe, Lieutenant-/Sonderbefehl, Empfohlen und alle ARO-Reaktionen tragen ihr Icon; dieselbe Aktion hat auf jeder Karte, in HTML, PDF und im Profil-Abschnitt „Spielkarte“ dasselbe Icon.
+- ARO-Icons stehen auf rotem Grund, Dein-Zug-Icons auf Fraktionsfarbe; Iconfarben so wählen, dass sie auf beiden Gründen und in Graustufen unterscheidbar bleiben (Form trägt die Unterscheidung, Farbe hilft).
+- Prüfung: jede Aktion/Reaktion mit Icon, keine zwei Aktionen mit gleicher Form, bei 8 mm Druckgröße erkennbar, Alternativtext je Icon in HTML.
+
+### Waffenwerte Karte 2/2
+Je Waffe ein Block mit Bild und eigener Mini-Tabelle, kein Fließtext:
+- **PS** (Überlebenschance): kleiner = gefährlicher. Rettungswurf des Ziels: W20 ≤ PS + ARM/BTS (+3 in Deckung). Beispiel Combi Rifle PS 7 gegen ARM 1: Ziel rettet bei ≤ 8, in Deckung ≤ 11.
+- **B** (Burst): so viele Würfel im eigenen Zug; in der ARO meist nur 1.
+- **Munition** in Worten (N = normal; AP, Shock usw. je ein Satz, was sie tut).
+- **Rettung:** wogegen das Ziel würfelt (ARM/BTS/PH) und wie oft.
+- **Reichweitenbänder als Farbzeile** mit cm und Modifikator, Farbe + Zahl (nie Farbe allein): grün +3 gut, blau 0 normal, gelb −3 schwer, rot −6 sehr schwer, grau = geht nicht. Bänder wie in den Daten: bis 20 / 40 / 60 / 80 / 100 / 120 / 240 cm.
+- Beispiel Mara: Combi Rifle PS 7, B 3, N, ARM×1, +3/+3/−3/−3/−6/−6/—; Pistole PS 9, B 2, N, ARM×1, +3/0/−6/—; Nahkampfwaffe PS 8, B 1, N, ARM×1, nur Kontakt; Entdecken als eigene Zeile mit WIP-Bändern +3/0/0/0/−3/−3/−6; Feuerunterstützung als lange Aktion mit eigenen Bändern.
+- Traits/Fähigkeiten je Waffe in einem Satz für Dummies („Suppressive Fire: Bereich sperren, Feind muss durch dein Feuer“), nicht nur der englische Name.
+
+### Datenfelder dafür in der Charakter-.md
+- `- Profil: MOV 10-10, CC 13, BS 12, PH 10, WIP 12, ARM 1, BTS 0, VITA 1, S 2` plus `- Einheit: Fusilier (Lieutenant), Line Troops, LI`, `- Kosten: 10 Punkte, 0 SWC`, `- Befehl: regulär, Lieutenant-Befehl extra`
+- `- Waffe Combi Rifle: PS 7, B 3, Munition N, Rettung ARM×1, Bänder +3/+3/−3/−3/−6/−6/—, Trait Suppressive Fire — …` je Waffe eine Zeile, Reihenfolge wie auf der Karte
+- `- Werte-Stand: Army-Daten <Datum/Version>, Liste <Band/Mission>` damit veraltete Karten erkennbar sind; bei Army-Update Werte neu aus den Daten erzeugen und Karten-PDF neu bauen, nie von Hand in der PDF korrigieren
+- Prüfung: jede Zahl gegen Army-Daten/Liste abgeglichen, jede Waffe der Liste mit Werten und Bild, kein Wert ohne Erklärung, Farbzeile auch schwarz-weiß lesbar (Zahl steht drin)
+
 ## Bilder: Ausweisbild und Waffenbilder (Entscheidung Rinaldo 2026-12-29)
 - **Eigenes quadratisches Ausweisbild je spielbarer Figur**, nur für die Spielkarte: Kopf/Schultern, Blick in die Kamera, ruhiger Hintergrund, wie ein Dienstausweis-Foto. Es kommt in den Abschnitt „Spielen“ der Charakterkarte (Profil-Abschnitt „Spielkarte“ in HTML/PDF) und auf die A5-Karte — zusätzlich zu Referenz-/Stimmungs-/Freizeitbild, ersetzt keines davon. Erzeugt aus dem Prompt-Profil/Referenzbild der Figur, damit dieselbe Person erkennbar bleibt; kein Text, kein Logo im Bild.
 - **Quadratisches Bild je Waffe**, die die Figur in ihrer Missionsliste trägt: Waffe allein, diagonal, ruhiger Hintergrund, kein Text/Logo, eigenes Design (keine offiziellen Artworks). Waffenbilder werden **je Waffentyp einmal** erzeugt und von allen Figuren mit dieser Waffe wiederverwendet (z. B. Combi Rifle), nicht je Figur neu — sonst widersprechen sich dieselben Waffen auf verschiedenen Karten. Auf der Karte steht jedes Waffenbild neben Name und Reichweite (nah/mittel/weit) als eigener Knopf/Block, damit Anfänger sieht, womit er schießt.
@@ -97,7 +178,7 @@ Zusätzlich zu den Feldern unten, je Figur nur ihre eigenen Knöpfe:
 Es dürfen **mehrere A5-Karten je Figur** werden, damit alle Informationen für einen Anfänger groß und lesbar draufpassen. Lieber zwei klare Karten als eine überfüllte: Schrift und Knöpfe werden nicht verkleinert, um alles auf eine Karte zu pressen.
 
 ### Standard-Aufteilung
-- **Karte 1/2 — Wer sie ist + Aktivierung:** Vorderseite Ausweisbild, Name, Rolle, Fraktion, Spielsatz, Stärke/Schwäche/Preis, Anfänger-Werte und QR. Rückseite „Was kann ich jetzt tun?“ mit Dein Zug, Befehl, zwei kurze oder eine lange Aktion, empfohlene Kombinationen und Warnung.
+- **Karte 1/2 — Wer sie ist + Aktivierung:** Vorderseite Ausweisbild, Name, Rolle, Fraktion, Spielsatz, Stärke/Schwäche/Preis, echte Profilwerte mit Erklärung und QR. Rückseite „Was kann ich jetzt tun?“ mit Dein Zug, Befehl, zwei kurze oder eine lange Aktion, empfohlene Kombinationen und Warnung.
 - **Karte 2/2 — Waffen + Ausrüstung + Reaktion:** Vorderseite jede Waffe aus der Liste mit quadratischem Bild, Name, Reichweite und „wann gut“. Rückseite Ausrüstung/Fähigkeiten in einfachen Sätzen, Gegnerzug/ARO, Spezialist ja/nein und Abhak-Felder für Zustand.
 - **Einfache Figuren:** eine Karte genügt, dann ohne Nummerierung beziehungsweise `1/1`.
 - **Komplexe Figuren:** dritte Karte erlaubt, zum Beispiel `3/3` für viele Waffen, Hacken/Heilen, Tarnung, Drohnen oder Sonderregeln. Keine Figur bekommt eine Zusatzkarte nur für Hintergrundtext.
@@ -148,7 +229,7 @@ Entscheidung Rinaldo 2026-12-29: **Die Spielkarten-Infos sind auch beim Charakte
 
 ## Aufgabenliste
 - AK-01 Umfang: erledigt — nur 132 Listenfiguren, Pakete je Mission (Rinaldo 2026-12-29)
-- AK-02 Anfänger-Werte festlegen: Stufen schwach/mittel/stark (Empf.) oder Zielzahlen
+- AK-02 Echte Werte: Profilzeile MOV/CC/BS/PH/WIP/ARM/BTS/VITA/S + Punkte/SWC auf Karte 1, Waffen PS/B/Munition/Rettung/Reichweitenbänder auf Karte 2, jeder Wert erklärt, Mara-Probe als Muster
 - AK-03 Musterkarten Mara + eine Shasvastii + eine Verstärkungsfigur bauen, Sichtprüfung
 - AK-04 Zusatzinfos je der 132 Figuren als `### Spielkarte (A5)` in `charakterbuch/CHARAKTERBUCH.md` anhängen (Spielsatz, Stärke/Schwäche/Preis, Werte, Spezialist, max. 3 Fähigkeiten, Waffe, Am Tisch, Merksatz) + Zähl-/Vollständigkeitsprüfung 132/132
 - AK-05 QR Sheet/Liste je Karte erzeugen und scan-prüfen
@@ -161,7 +242,12 @@ Entscheidung Rinaldo 2026-12-29: **Die Spielkarten-Infos sind auch beim Charakte
 - AK-12 Waffen je Figur aus Missionsliste in Charakter-.md (`- Waffen: …`), quadratisches Bild je Waffentyp einmal zentral erzeugen und wiederverwenden, auf Karte neben Name/Reichweite, Prüfung jede Listenwaffe hat ein Bild
 - AK-13 Mehrkarten-Satz je Figur: Standard 1/2 Identität/Aktivierung + 2/2 Waffen/Ausrüstung/ARO, einfache Figuren 1/1, komplexe 3/3; Name/Nummer/Ausweisbild/Farbkante auf jeder Karte, Pakete zählen Figuren und Karten getrennt, Prüfung Nummerierung lückenlos
 
+- AK-14 Werte aus Army-Daten je der 132 Figuren in Charakter-.md (`- Profil:`, `- Kosten:`, `- Waffe …:`), Abgleich gegen Missionslisten, Werte-Stand/Version vermerken, Prüfung 132/132
+- AK-15 Farbzeile Reichweitenbänder + Rechenbeispiel Rettungswurf in Vorlage, schwarz-weiß-tauglich, Mara-Probe Sichtprüfung
+- AK-17 Icon-Set je Aktion (Bewegen, Schießen, Entdecken, Klettern/Springen, Deckung, Feuerunterstützung, Lieutenant-Befehl, Empfohlen, ARO Zurückschießen/Ausweichen/Nichts tun, Befehl): einfarbig, eigene Farbe + eigene Form, vor jedem Knopf in HTML/PDF/Profil, zentral als SVG für alle 132, Alternativtext, Graustufen-Prüfung; Mara-Probe als Muster
+- AK-16 Icon-Set je Eigenschaft (MOV/CC/BS/PH/WIP/ARM/BTS/VITA/S): einfarbig, eigene Farbe + eigene Form, erste Spalte der Profil-Tabelle (Icon | Abkürzung | Zahl | Erklärung), zentral als SVG für alle 132, HTML mit Alternativtext, PDF ca. 7 mm, Graustufen-Prüfung; Mara-Probe als Muster
+
 ## Offene Fragen
-- AK-F01 Werte als Stufen statt Zahlen? Empf. Ja, Anfänger
+- AK-F01 Echte Werte plus Erklärung statt nur Stufen? Entschieden Rinaldo 2026-12-29: Ja, echte Werte unterbringen
 - AK-F02 Rückseite mit Abhak-Feldern? Empf. Ja
 - AK-F03 Aktivierungs-Knöpfe auch als Streifen auf der Vorderseite? Empf. Ja, Kurzform; voller Baum Rückseite oben
