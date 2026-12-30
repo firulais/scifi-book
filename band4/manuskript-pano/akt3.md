@@ -510,7 +510,7 @@ Denis trat an Maras Seite und klappte sein Buch auf. „Sie gehört nicht deiner
 
 „Nein“, sagte Sela. „Sie ist eine Zeugin. Das ist gefährlicher.“
 
-Die Linie zog weiter zum Hafen, Linas Trage wurde mitgetragen, nicht als Gepäck, sondern als Tote mit Namen. June hatte die versiegelte Kapsel — oder sie war mit Denis auf dem Weg zu ihr, je nachdem, welchen Weg du am Zollhaus gewählt hast. Wenn du den Punkt „Cube für Linas Familie“ notiert hast, hatte Mara selbst dafür gesorgt; wenn nicht, hatten Denis, Selin und June den Weg noch geöffnet. Tomas wartete auf eine Behandlung, die an Maras Gehorsam hing.
+Die Linie zog weiter zum Hafen, Linas Trage wurde mitgetragen, nicht als Gepäck, sondern als Tote mit Namen. June hielt die versiegelte Kapsel mit beiden Händen. Tomas wartete auf eine Behandlung, die an Maras Gehorsam hing.
 
 **[1]** Mara hört Sela zu: Wahrheit in kleinen Dosen, kein Vertrag. [Beziehung: Sela +1; Information: Warnung] → 144
 **[2]** Mara schickt Sela weg und trägt Stolz und Dummheit allein. [Schuld: Mara; Ruf +1] → 145
@@ -570,7 +570,7 @@ Mara stand neben ihm, nicht vor ihm, und verstand: Denis trug jetzt einen Teil d
 
 ## 147
 
-June wurde informiert, ehrlich, bevor ein Formular es tat. Mara selbst sprach, bloße Hand noch warm von Linas Hand, Stimme ohne Rang und ohne Verfahren. „June Park. Lina ist tot. Sie hat ein Kind zur Schwelle gebracht. Sie hat nicht stundenlang gelitten. Sie hat dich gehört. Wenn du ihre vollständige Nachricht aufgenommen hast, bringe ich sie dir; ihr Ja an dich war schon da, bevor sie fiel. Sie wollte dich heiraten, richtig, mit schlechtem Kuchen. Und ihr Cube gehört dir und ihrer Familie, gespeichert ohne Lizenz, bis du eine hast oder alt bist.“
+June wurde informiert, ehrlich, bevor ein Formular es tat. Mara selbst sprach, bloße Hand noch warm von Linas Hand, Stimme ohne Rang und ohne Verfahren. „June Park. Lina ist tot. Sie hat ein Kind zur Schwelle gebracht. Sie hat nicht stundenlang gelitten. Sie hat dich gehört. Ihr Ja an dich war schon da, bevor sie fiel. Sie wollte dich heiraten, richtig, mit schlechtem Kuchen. Und ihr Cube gehört dir und ihrer Familie, gespeichert ohne Lizenz, bis du eine hast oder alt bist.“
 
 Stille. Dann ein Geräusch, das kein Wort war. Dann, sehr klar: „Hat sie gelitten?“
 
@@ -598,13 +598,13 @@ Mara nickte. „Dann gehen wir. Als Zeugen, nicht als Unterschrift.“
 
 ## 149
 
-Wenn du Sela weggeschickt hast, war sie nicht zu Mara zurückgekehrt, sondern zur Linie: Ihr Team hielt die zwanzig Minuten, die sie versprochen hatte, und sie selbst stand wieder am Zollhaus, als Zeugin für June und die Kapsel, nicht als Maras Begleitung. Der Bericht kam auf Maras Display, schon ausgefüllt, nur die Unterschrift fehlte. *Verlust Park, Lina, akzeptabel. Cube gesichert. Keine Verzögerung der Evakuierung. Lieutenant Voss bestätigt ordnungsgemäßen Ablauf.*
+Selas Team hielt die Linie, und sie selbst stand am Zollhaus, als Zeugin für June und die Kapsel. Der Bericht kam auf Maras Display, schon ausgefüllt, nur die Unterschrift fehlte. *Verlust Park, Lina, akzeptabel. Cube gesichert. Keine Verzögerung der Evakuierung. Lieutenant Voss bestätigt ordnungsgemäßen Ablauf.*
 
 Ordnungsgemäß. Mara las das Wort dreimal. Linas Blut war noch unter ihren Fingernägeln.
 
 „Unterschreib“, sagte Ibarra im Funk. „Dann bleibt Tomas’ Behandlung im Plan und Denis’ Akte sauber. Das ist doch, was du willst.“
 
-Da war er, der Preis, offen auf dem Tisch. Nicht einmal versteckt. Tomas, der auf Behandlung wartete. Denis, der gesehen hatte und dafür bestraft werden konnte. June, die die Kapsel hielt oder sie von Denis bekommen würde.
+Da war er, der Preis, offen auf dem Tisch. Nicht einmal versteckt. Tomas, der auf Behandlung wartete. Denis, der gesehen hatte und dafür bestraft werden konnte. June, die die Kapsel hielt.
 
 Mara sah Denis an. Er schüttelte den Kopf, kaum merklich. Nicht: Tu es nicht. Sondern: Entscheide nicht für mich.
 
@@ -694,8 +694,6 @@ Mara nickte. Manche Preise teilte man, indem man sie nicht teilte, und manche Wa
 
 Die Evakuierungslinie zog weiter zum Hafen, und Lina Park wurde mitgetragen, nicht als Gepäck, sondern als Tote mit Namen. June wusste es jetzt, ehrlich, bevor ein Formular es tat, und die Kapsel war bei ihr oder mit Denis auf dem Weg zu ihr. Tomas wartete auf eine Behandlung, die an Maras Gehorsam hing. Denis ging neben der Trage und sagte nichts, was Mara hätte trösten können, also sagte er die Wahrheit: „Ich bleibe dein Zeuge. Auch wenn es teuer wird.“
 
-In Maras Tasche lag die Marke ihres Vaters, klein und schwer. Sie gehörte nicht PanO und war nie ihr Dienstausweis gewesen. Früher hatte Mara sie getragen wie einen Beweis, dass sie dazugehörte. Jetzt fragte sie: Wozu?
-
 Über Porto Azul wurde es hell. Irgendwo bereitete Ibarra den nächsten Bericht vor, Braga las langsam und warnte vielleicht schon, Sela Armitage wartete mit einem Angebot, das fair sein sollte.
 
 Die Angreifer versuchten es noch einmal über die Dächer, Cube-Jäger, die Namen in Behältern wollten, und die Linie hielt, weil Mara vorne stand, Denis hackte, Prisha nähte, Kian verschwand und auftauchte, DAK-7 einen Arm verlor und stehen blieb, bis Prisha sie abschaltete.
@@ -712,7 +710,7 @@ Die Angreifer versuchten es noch einmal über die Dächer, Cube-Jäger, die Name
 
 Mara stellte sich vorne in die Linie, sichtbar für jeden, der einen Grund suchte zu schießen, zu filmen oder zu zweifeln. Die Rüstung fing das Licht und warf es zurück wie eine Antwort. Alle schossen auf die Schwere. Das System funktionierte. Denis hackte hinter ihr, Prisha nähte, Kian verschwand und tauchte auf, DAK-7 verlor einen Arm und blieb stehen.
 
-Ein Angreifer starb an der Ambulanz; Denis las später seinen Namen von seiner Marke und schrieb ihn auf, weil kein Tod ohne Namen auch auf der falschen Seite galt. Die Marke ihres Vaters blieb in Maras Tasche, auch wenn sie aus der Rüstung stieg.
+Ein Angreifer starb an der Ambulanz; Denis las später seinen Namen von seiner Marke und schrieb ihn auf, weil kein Tod ohne Namen auch auf der falschen Seite galt.
 
 „Da steht sie“, hörte sie einen Mann in der Warteschlange sagen. „Die von der Klinik. Die hält.“
 
@@ -724,15 +722,15 @@ Mara hasste es und brauchte es. Sichtbarkeit war der Preis und der Nutzen, und h
 
 ## 157
 
-June Park hielt die Kapsel mit beiden Händen. Wenn du Linas vollständige Nachricht aufgenommen hast, brachte Mara auch diese Aufnahme mit; Junes Ja brauchte sie nicht mehr zu überbringen, das hatte Lina noch selbst bekommen. Sie fragte Selin nach der Lizenz, nach Kosten, nach Wartezeiten, nach allem, was man fragen konnte, um nicht die eine Frage zu stellen. Dann sah sie Mara an. „Hat sie gelitten?“
+June Park hielt die Kapsel mit beiden Händen. Junes Ja brauchte Mara nicht mehr zu überbringen, das hatte Lina noch selbst bekommen. Sie fragte Selin nach der Lizenz, nach Kosten, nach Wartezeiten, nach allem, was man fragen konnte, um nicht die eine Frage zu stellen. Dann sah sie Mara an. „Hat sie gelitten?“
 
 Mara antwortete ehrlich: „Ja. Aber nicht lange. Und sie hat dich gehört. Sie wollte dich heiraten, richtig, mit schlechtem Kuchen und deiner furchtbaren Musik.“
 
 June nickte. „Dann bleibt sie bei mir. Gespeichert. Bis ich eine Lizenz habe oder bis ich alt bin. Was zuerst kommt.“
 
-Denis trug June als Verwahrerin in sein Buch ein; wenn Sela Zeugin gewesen war, stand derselbe Name auch in ihrer Kopie. Es war keine Rettung. Es war ein Anfang von Verantwortung.
+Denis trug June als Verwahrerin in sein Buch ein. Es war keine Rettung. Es war ein Anfang von Verantwortung.
 
-Mara stand daneben, bloße Hand leer, die andere in der Tasche um die Marke ihres Vaters, und wusste nicht, wohin mit den Händen. Manche Übergaben waren keine Befehle. Sie waren Anfänge, die wehtaten.
+Mara stand daneben, bloße Hand leer, und wusste nicht, wohin mit den Händen. Manche Übergaben waren keine Befehle. Sie waren Anfänge, die wehtaten.
 
 **[Weiter → 161]**
 
@@ -740,7 +738,7 @@ Mara stand daneben, bloße Hand leer, die andere in der Tasche um die Marke ihre
 
 Tomas meldete sich aus der Werkstatt, im Hintergrund das Klirren von Werkzeug, das er mit der rechten Hand sortierte. „Mara? Du klingst nach Rauch und Schuld. Ist die Linie noch da?“
 
-„Die Linie ist da. Lina ist tot, Tomas. Sie hat ein Kind zur Schwelle gebracht. Ich habe sie erlöst, wie sie es verlangt hat. Ihre Kapsel ist bei June, gespeichert ohne Lizenz — wenn du den Punkt dafür notiert hast, weil Mara sie für die Familie gerettet hat; wenn nicht, weil Denis, Selin und June sie noch zu ihr gebracht haben. Und ich unterschreibe Ibarras Bericht nicht, der sie akzeptablen Verlust nennt.“
+„Die Linie ist da. Lina ist tot, Tomas. Sie hat ein Kind zur Schwelle gebracht. Ich habe sie erlöst, wie sie es verlangt hat. Ihre Kapsel ist bei June, gespeichert ohne Lizenz. Und ich unterschreibe Ibarras Bericht nicht, der sie akzeptablen Verlust nennt.“
 
 Stille. Dann, sehr ruhig: „Und meine Behandlung?“
 
@@ -760,7 +758,7 @@ Denis legte die Hand flach auf den Buchdeckel. „Aisha bekommt das Original. Si
 
 Mara wollte widersprechen. Denis blätterte schon um und schrieb die Uhrzeit an den Rand.
 
-Er schrieb eine neue Seite: *Zollhaus. Cube. Zwei Entscheidungen. Preis offen.* Darunter: *Mara hält und entscheidet. Lina heiratet nicht mehr. June verwahrt die Kapsel. Tomas behandelt, vielleicht. Sela warnt.*
+Er schrieb eine neue Seite: *Zollhaus. Cube. Zwei Entscheidungen.* Darunter: *Mara hält und entscheidet. Lina heiratet nicht mehr. June verwahrt die Kapsel. Tomas behandelt, vielleicht. Sela warnt.*
 
 Dann klappte er das Buch zu und blieb Wache, Zeuge statt Anhang.
 
@@ -790,7 +788,7 @@ Mara sah auf die Kapsel in Junes Händen und auf Linas Halstuch in ihren eigenen
 
 Draußen begann Porto Azul, seine Toten zu zählen. Lina Park stand auf der Liste. Nicht als Person. Mit Namen.
 
-Die Linie zog weiter zum Hafen. Mara trug zwei getrennte Entscheidungen mit sich: Erst Lina erlösen, dann über ihren Cube entscheiden; die Kapsel lag bei June. Recht haben war billig, wenn andere den Preis zahlten, und Sela hatte recht gehabt und trotzdem geholfen. Eine fehlende Unterschrift konnte ehrlicher sein als eine schnelle, und der Preis dafür würde morgen im fensterlosen Raum auf dem Tisch liegen, offen, mit Tomas' Namen und Denis' Akte daneben.
+Die Linie zog weiter zum Hafen. Mara trug zwei getrennte Entscheidungen mit sich: Erst Lina erlösen, dann über ihren Cube entscheiden; die Kapsel lag bei June. Recht haben war billig, wenn andere den Preis zahlten, und Sela hatte recht gehabt und trotzdem geholfen. Eine fehlende Unterschrift konnte ehrlicher sein als eine schnelle, und morgen würde im fensterlosen Raum Tomas' Name neben Denis' Akte auf dem Tisch liegen.
 
 *Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Wahrheit auf Papier sichert, bevor Ibarra die Akte schließt. Vorteile: sein Buch (+3), Selas Kopie (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert. Misslungen: Alarmstufe +1, jemand bemerkt den Zugriff. Der Weg bleibt derselbe — die Lage nicht.*
 
@@ -826,13 +824,13 @@ Tomas stellte das Glas ab. „Und meine Behandlung hängt an deiner Unterschrift
 
 Er lächelte schief, stolz und wütend und ihr Bruder. „Dann lesen wir Linas Namen laut, Schwester. Und June backt schiefen Kuchen, und ich weine und tue so, als wäre es der Rauch, und wir finden einen anderen Weg für meine Behandlung oder keinen, aber du bleibst meine Schwester und kein Pfand.“
 
-Mara hielt die Marke ihres Vaters in der Tasche fest und nickte. „Plan verstanden.“
+Mara nickte. „Plan verstanden.“
 
 **[Weiter → 167]**
 
 ## 164
 
-Denis schloss das Buch und hielt Wache neben Linas Trage, Zeuge statt Anhang, Hacker statt Akte. „Zollhaus“, sagte er leise. „Cube. Zwei Entscheidungen. Preis offen. Ich habe es gesehen, Mara. Den Befehl, Linas Bitte, deine Entscheidung. Und ich bleibe dein Zeuge, auch wenn es teuer wird.“
+Denis schloss das Buch und hielt Wache neben Linas Trage, Zeuge statt Anhang, Hacker statt Akte. „Zollhaus“, sagte er leise. „Cube. Zwei Entscheidungen. Ich habe es gesehen, Mara. Den Befehl, Linas Bitte, deine Entscheidung. Und ich bleibe dein Zeuge, auch wenn es teuer wird.“
 
 „Aisha und die Kinder“, sagte Mara. „Deine Akte.“
 
@@ -856,23 +854,21 @@ Mara nickte langsam. „Dann prüfe ich es. Als Zeugin. Mit Bedingungen, schrift
 
 ## 166
 
-Mara stand allein im Morgengrauen, die Hand in der Tasche um die Marke ihres Vaters, klein und schwer, und zählte Entscheidungen, wie Denis Namen zählte. Erste: Lina erlösen, wie sie es verlangt hatte, nicht stundenlang, nicht als Fracht. Zweite: über Linas Cube entscheiden; die Kapsel lag jetzt bei June, gespeichert ohne Lizenz. Dritte, die kam: Unterschrift verweigern und den Preis tragen, Tomas' Behandlung, Denis' Akte, Rüstung, Rang.
-
-Die Marke ihres Vaters war kein Dienstausweis. Sie sagte nicht, ob Mara Soldatin oder Zeugin war. Das musste Mara selbst entscheiden.
+Mara stand allein im Morgengrauen und zählte Entscheidungen, wie Denis Namen zählte. Erste: Lina erlösen, wie sie es verlangt hatte, nicht stundenlang, nicht als Fracht. Zweite: über Linas Cube entscheiden; die Kapsel lag jetzt bei June, gespeichert ohne Lizenz. Dritte, die kam: Unterschrift verweigern und den Preis tragen, Tomas' Behandlung, Denis' Akte, Rüstung, Rang.
 
 Ihr Vater hatte ihr Schwimmen beigebracht: *Angst ist Wetter. Du gehst trotzdem ins Wasser.* Jetzt stand sie im Wasser und das Wasser wich ihr aus, wenn sie die Rüstung trug, und trug sie noch, wenn sie sie ablegte.
 
 „Bereit?“, fragte Denis von der Tür her, Zeuge statt Anhang.
 
-Die Marke ihres Vaters blieb in der Tasche, wo Mara sie erreichen konnte, solange sie keine Festung war. „Bereit“, sagte sie. „Morgen. Unterschrift. Und wir lesen die Namen, bevor jemand sie löscht.“
+„Bereit“, sagte sie. „Morgen. Unterschrift. Und wir lesen die Namen, bevor jemand sie löscht.“
 
 **[Weiter → 167]**
 
 ## 167
 
-Am Morgen nach dem Zollhaus wurde Lina Park mit der Linie zum Hafen getragen, nicht als Gepäck, sondern als Tote mit Namen. June hielt die Kapsel und wusste, dass Lina sie geliebt hatte, bevor es vernünftig war. Wenn du die vollständige Nachricht notiert hast, lag auch Linas Stimme bei ihr; wenn nicht, blieb Junes Ja aus der Kliniknacht. Tomas wartete auf eine Behandlung, die an Maras Gehorsam hing. Denis trug das Buch. Selin trug die Namen der Patienten. Sela trug eine Kopie und eine Mitschuld. Ibarra trug einen Bericht ohne Unterschrift. Braga trug eine Warnung, langsam wie immer.
+Am Morgen nach dem Zollhaus wurde Lina Park mit der Linie zum Hafen getragen, nicht als Gepäck, sondern als Tote mit Namen. June hielt die Kapsel und wusste, dass Lina sie geliebt hatte, bevor es vernünftig war. Ihr Ja aus der Kliniknacht war bei Lina angekommen. Tomas wartete auf eine Behandlung, die an Maras Gehorsam hing. Denis trug das Buch. Selin trug die Namen der Patienten. Sela trug eine Kopie und eine Mitschuld. Ibarra trug einen Bericht ohne Unterschrift. Braga trug eine Warnung, langsam wie immer.
 
-Mara hatte zwei Entscheidungen getroffen, getrennt, wie sie getrennt gehörten: erst Lina erlösen, wie sie es verlangt hatte, dann über ihren Cube entscheiden. Die Kapsel war bei June, gespeichert ohne Lizenz, keine Auferstehung, nur ein Nicht-Vergessen mit Namen. Wenn du den Punkt „Cube für Linas Familie“ notiert hast, war das Maras Entscheidung gewesen; wenn nicht, hatten andere den Weg zu June noch geöffnet. Sie hatte Sela recht geben müssen und trotzdem Hilfe angenommen. Sie hatte Denis als Zeugen behalten und würde dafür zahlen, in Akten, in Behandlung, in Rang.
+Mara hatte zwei Entscheidungen getroffen, getrennt, wie sie getrennt gehörten: erst Lina erlösen, wie sie es verlangt hatte, dann über ihren Cube entscheiden. Die Kapsel war bei June, gespeichert ohne Lizenz, keine Auferstehung, nur ein Nicht-Vergessen mit Namen. Sie hatte Sela recht geben müssen und trotzdem Hilfe angenommen. Sie hatte Denis als Zeugen behalten und würde dafür zahlen, in Akten, in Behandlung, in Rang.
 
 Der nächste Befehl kam noch am Morgen: Unterschrift, Preis, Tomas, Denis, Rüstung. Denis las die Namen. June hielt die Kapsel warm. Sela schickte keine Nachricht, was bei Sela eine Nachricht war.
 
@@ -880,7 +876,7 @@ Der nächste Befehl kam noch am Morgen: Unterschrift, Preis, Tomas, Denis, Rüst
 
 ## 168
 
-Mara stieg in die Rüstung oder blieb draußen, je nachdem, was der Tag verlangte, und griff in die Tasche, fand die Marke und hielt sie fest, nur für einen Atemzug, solange sie sie erreichen konnte. Dann legte sie die Jacke ab und ging zurück ans Metall, oder sie blieb Mensch und ging zu June, zu Tomas, zu Denis, zu der Trage mit dem Namen.
+Mara griff in die Tasche und hielt fest, was darin lag, nur für einen Atemzug. Dann legte sie die Jacke ab und ging zurück ans Metall.
 
 „Morgen“, sagte sie leise, als wäre es ein Befehl an sich selbst. „Unterschrift.“
 

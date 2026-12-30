@@ -20,7 +20,7 @@ Mara sah auf ihre leeren Hände: kein Dienstausweis, keine Waffe, kein Rang. Nur
 
 ## 226
 
-Denis breitete den Plan auf der Motorhaube eines Ambulanzwagens aus: Klinik als Kern, enge Tür als Nadelöhr, Hafenstraße als Falle, Dächer für Kian, DAK-7 an der Kreuzung. „Ich brauche keine Heldin“, sagte er zu Mara. „Ich brauche jemanden, der mit den Leuten redet, wenn es laut wird.“
+Denis breitete den Plan auf der Motorhaube eines Ambulanzwagens aus: Klinik als Kern, Tür als Nadelöhr, Hafenstraße als Falle, Dächer für Kian, DAK-7 an der Kreuzung. „Ich brauche keine Heldin“, sagte er zu Mara. „Ich brauche jemanden, der mit den Leuten redet, wenn es laut wird.“
 
 Mara sah auf den Plan. Früher hätte sie ihn korrigiert. Jetzt fragte sie: „Darf ich einen Vorschlag machen?“
 
@@ -62,7 +62,7 @@ Mara sah auf das Halstuch in Junes Händen und sagte nichts dazu.
 
 Prisha Nair hatte die Nacht mit DAK-7 verbracht und ihr einen Ersatzarm aus einem Hafenlader gebaut: zu groß, zu schwer, hässlich und funktionsfähig. „Sie wird nie wieder schön“, sagte Prisha. „Aber sie steht.“
 
-DAK-7, Dakini Remote, „Sieben“, wie Prisha sie nannte, bewegte den hässlichen Arm und stellte sich an die Kreuzung, wo Kinder im Bus saßen und Verwundete durch die enge Tür mussten.
+DAK-7, Dakini Remote, „Sieben“, wie Prisha sie nannte, bewegte den hässlichen Arm und stellte sich an die Kreuzung, wo Kinder im Bus saßen und Verwundete durch die Tür mussten.
 
 Mara trug Wasser und hielt Türen. „Zivilistin, ja. Nutzlos, nein“, sagte Prisha, ohne aufzusehen.
 
@@ -86,14 +86,14 @@ Mara sah zur Klinik, wo seine Schwester lag, und zur Linie, die Denis führte, u
 
 Der Endkampf um Porto Azul war kein sauberes Gefecht: Er war Rauch zwischen Containern, Schreie an der Linie, DAK-7 mit ihrem hässlichen Ersatzarm an der Kreuzung, Kian auf den Dächern, Prisha mit einem Kabel in der Hand und Denis' Stimme über allem, ruhig und klar. Sela kämpfte an der engen Tür, wo die Rüstung nie gepasst hatte und Menschen hindurch mussten, einer nach dem anderen, lebendig.
 
-Denis' Plan hielt oder wich: Klinik als Kern, enge Tür als Nadelöhr, Hafenstraße als Falle, Dächer für Kian, DAK-7 an der Kreuzung, Selin an der Seitenstraße, June mit der Kapsel, Mara als Zivilistin, die mit Leuten redete, wenn es laut wurde.
+Denis' Plan hielt oder wich: Klinik als Kern, Tür als Nadelöhr, Hafenstraße als Falle, Dächer für Kian, DAK-7 an der Kreuzung, Selin an der Seitenstraße, June mit der Kapsel, Mara als Zivilistin, die mit Leuten redete, wenn es laut wurde.
 
 Ein Mann mit weißer Fahne stand am Klinikannex und sah nicht wie ein Bote aus. Capitão Rui Tavares verlangte den Cube von Lina Park als „geborgene Firmeneigentum“.
 
 *Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Linie ohne Lieutenant hält. Vorteile: Plan und Kameras (+3), vorbereitete Tür (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält bis zur Tür. Misslungen: Alarmstufe +1, Linie weicht, Klinik bleibt offen. Der Weg bleibt derselbe — die Lage nicht.*
 
 **[1]** Mara hilft Selin an der Seitenstraße, Verwundete statt Keller. [Beziehung: Selin +1] → 232
-**[2]** Mara führt Zivilisten durch die enge Tür, Tatsachen statt Befehle. [Zählmarke: gerettete Zivilisten] → 233
+**[2]** Mara führt Zivilisten durch die Tür, Tatsachen statt Befehle. [Zählmarke: gerettete Zivilisten] → 233
 **[3]** Mara sieht Kian auf den Dächern und Sela an der Tür. [Information: Lage] → 234
 **[4]** Mara sieht DAK-7 an der Kreuzung, Ersatzarm, Kinder im Bus. [Beziehung: SSS] → 235
 **[5]** Mara erkennt Rui Tavares mit weißer Fahne am Annex. [Information: Tavares] → 236
@@ -116,7 +116,7 @@ Mara ging, mit Blut an den Ärmeln, das nicht ihres war, zum Annex, wo Tavares w
 
 ## 233
 
-Die enge Tür war wieder der Flaschenhals der Welt. Mara stellte sich daneben, nicht davor, und rief keine Befehle, sondern Tatsachen: „Links klemmt sie. Rechts geht es durch. Kinder zuerst, Eltern bleiben bei ihnen. Niemand drängelt.“
+Die Tür war wieder der Flaschenhals der Welt. Mara stellte sich daneben, nicht davor, und rief keine Befehle, sondern Tatsachen: „Links klemmt sie. Rechts geht es durch. Kinder zuerst, Eltern bleiben bei ihnen. Niemand drängelt.“
 
 Eine Frau mit zwei Kindern sah sie an. „Sind Sie von PanO?“
 
@@ -132,7 +132,7 @@ Hinter der Linie hielt Denis' Team die Straße. Vor ihr lebten Menschen, weil ei
 
 ## 234
 
-Kian Osei, Naga-Aufklärer der SSS, hielt die Dächer und markierte Ziele, ohne in die Menge zu schießen. Sela kämpfte an der engen Tür, wo Rüstung nie gepasst hatte und Menschen hindurch mussten, einer nach dem anderen, lebendig.
+Kian Osei, Naga-Aufklärer der SSS, hielt die Dächer und markierte Ziele, ohne in die Menge zu schießen. Sela kämpfte an der Tür, wo Rüstung nie gepasst hatte und Menschen hindurch mussten, einer nach dem anderen, lebendig.
 
 Denis führte die Linie, ohne Lieutenant, mit Plan, Kameras, Türen und Namen. Milo sammelte Verträge, Prisha nähte, DAK-7 stand an der Kreuzung.
 
@@ -172,7 +172,7 @@ Mara nahm ein weißes Tuch. „Ich gehe reden.“
 
 ## 237
 
-Die Hardliner der Firma warteten Maras Gespräch nicht ab. Sie griffen die Hafenstraße an, während Tavares noch im Annex stand. Rauch zwischen Containern, Schreie an der Linie, DAK-7 an der Kreuzung, Kian auf den Dächern, Prisha mit Kabel, Denis' Stimme ruhig und klar, Sela an der engen Tür.
+Die Hardliner der Firma warteten Maras Gespräch nicht ab. Sie griffen die Hafenstraße an, während Tavares noch im Annex stand. Rauch zwischen Containern, Schreie an der Linie, DAK-7 an der Kreuzung, Kian auf den Dächern, Prisha mit Kabel, Denis' Stimme ruhig und klar, Sela an der Tür.
 
 Die Linie hielt oder wich bis zur Klinikwand zurück, aber sie brach nicht. Ein junger Soldat namens Elian Rocha starb an der Kreuzung, und Denis sprach seinen Namen ins Comlog, damit er nicht als Verlustnummer endete. Ein Angreifer starb an der Ambulanz; Milo las später seinen Namen: Paulo Serra, dreiundzwanzig, Schulden bei der Firma. Denis schrieb auch ihn auf.
 
@@ -210,7 +210,7 @@ Tavares wurde still. Hinter ihm sahen seine Leute einander an.
 
 „Da stand nur *Person* im Transfer“, sagte er leise.
 
-„Lina Park“, sagte Mara. „Verlobt mit June, brachte ein Kind zur Schwelle, liebte June, bevor es vernünftig war. Keine Person zweitrangig. Keine Fracht.“
+„Lina Park“, sagte Mara. „Verlobt mit June, brachte ein Kind zur Schwelle, liebte June, bevor es vernünftig war. Sie war nicht zweitrangig. Keine Fracht.“
 
 Feuer hätte diese Männer zu Märtyrern gemacht. Die Wahrheit machte sie zu Zeugen.
 
@@ -236,7 +236,7 @@ Mara ging mit weißem Tuch durch den Rauch, ohne Rüstung, ohne Dienstausweis, H
 
 „Du kommst ohne Rang, Voss“, sagte Tavares. „Mutig oder dumm.“
 
-„Beides“, sagte Mara. „Ich bin keine Lieutenant mehr. Ich komme nicht, um dich zu befehlen. Ich komme, um dir zu sagen, dass dein Vertrag eine Lüge ist und deine Schwester Ana in dieser Klinik liegt und Lina Park keine Person zweitrangig war.“
+„Beides“, sagte Mara. „Ich bin keine Lieutenant mehr. Ich komme nicht, um dich zu befehlen. Ich komme, um dir zu sagen, dass dein Vertrag eine Lüge ist und deine Schwester Ana in dieser Klinik liegt und Lina Park nicht zweitrangig war.“
 
 Hinter ihm sahen seine Leute einander an. Feuer versagte. Eine Stimme ohne Rang musste reden.
 
@@ -422,7 +422,7 @@ DAK-7, einarmig und rauchend, Ersatzarm abgerissen, stellte sich vor Prisha und 
 
 Jetzt stand sie nicht mehr, und Prisha schrie ihren Namen, als wäre sie ein Mensch, und vielleicht war sie in diesem Moment einer: „Sieben.“
 
-Mara trug das Kind durch die enge Tür, Tatsachen statt Befehle, und sagte Namen laut, damit Verwundete wussten, dass sie keine Nummern waren.
+Mara trug das Kind durch die Tür, Tatsachen statt Befehle, und sagte Namen laut, damit Verwundete wussten, dass sie keine Nummern waren.
 
 **[Weiter → 255]**
 
@@ -452,7 +452,7 @@ Mara stand in Zivilkleidung daneben und verstand, dass Verrat manchmal nur ein F
 
 ## 257
 
-Denis las Namen ohne Rang und Seite: Lina Park. Elian Rocha. Rui Costa. Paulo Serra. Jorge Almeida. Mateus Almeida, wenn man ihn kannte. Ana Tavares lebte. Tomas Voss lebte.
+Denis las Namen ohne Rang und Seite: Lina Park. Elian Rocha. Rui Costa. Paulo Serra. Jorge Almeida. Ana Tavares lebte. Tomas Voss lebte.
 
 „Keine Toten ohne Namen“, sagte Denis.
 
@@ -468,7 +468,7 @@ Mara stand ohne Dienstausweis in der Reihe der Trauernden und wurde von niemande
 
 June hielt die Kapsel an sich gedrückt. Denis las weiter, und Sela stand abseits, den Bericht unter dem Arm.
 
-Porto Azul lag im Abendlicht, der Hafen golden, das Meer ruhig. Mara sagte die Namen der Toten leise mit, Tür für Tür, Name für Name.
+Porto Azul lag im Abendlicht, der Hafen golden, das Meer ruhig. Mara sagte die Namen der Toten leise mit.
 
 **[Weiter → 261]**
 
@@ -582,13 +582,9 @@ Sela nickte. „Die Anhörung bleibt. Kein Preis.“
 
 Braga brachte Mara eine Kopie ihres abgegebenen Dienstausweises zurück, in einem Umschlag, ohne Kommentar — als Beleg für die Anhörung, nicht als Rang. Die Dienstmarke ihres Vaters blieb, wo sie immer gewesen war: in Maras Tasche.
 
-Dann ging sie zu June und legte ihr die Dienstausweis-Kopie zusammen mit Linas Halstuch in die Hand. „Nicht als Ersatz“, sagte sie. „Lina ist nicht ersetzbar. Aber bis du die Lizenz hast, bis sie wieder selbst entscheiden kann — behalt du das, was von uns beiden übrig ist: ihren Stoff und meinen Namen darunter. Und wenn sie zurückkommt, gib es ihr und sag ihr, sie soll dich endlich heiraten.“
-
-June lachte und weinte zugleich und schloss die Finger um Halstuch und Kopie.
-
 Auf der Stufe neben June lag Selins Überweisung für Tomas. Denis rief an der Linie die nächsten Namen auf. Sela steckte ihre Vorladung zur SSS-Prüfung in die Tasche, ohne sie noch einmal zu öffnen.
 
-Mara packte eine kleine Tasche: Zivilistin, kein Dienstausweis, kein Rang, ein Name, der in keinem Bericht mehr als *Person zweitrangig* stehen würde.
+Mara nahm die Dienstausweis-Kopie und Linas Halstuch in die Hand und ging zu June hinüber. Sie blieb vor ihr stehen.
 
 **[1]** Mara gibt June Halstuch und Dienstausweis-Kopie, nicht als Ersatz. [Beziehung: June +1] → 268
 **[2]** Mara legt Linas Halstuch dazu und spricht von Heirat. [Beziehung: June] → 269
@@ -598,7 +594,7 @@ Mara packte eine kleine Tasche: Zivilistin, kein Dienstausweis, kein Rang, ein N
 
 ## 268
 
-Mara legte June Linas Halstuch und die Kopie ihres abgegebenen Dienstausweises in die Hand. „Nicht als Ersatz“, sagte sie. „Lina ist nicht ersetzbar. Aber bis du die Lizenz hast, bis sie wieder selbst entscheiden kann — behalt du das, was von uns beiden übrig ist. Und wenn sie zurückkommt, gib es ihr und sag ihr, sie soll dich endlich heiraten.“ Die Dienstmarke ihres Vaters blieb in Maras eigener Tasche.
+Mara legte June Linas Halstuch und die Kopie ihres abgegebenen Dienstausweises in die Hand. „Nicht als Ersatz“, sagte sie. „Lina ist nicht ersetzbar. Aber bis du die Lizenz hast, bis sie wieder selbst entscheiden kann — behalt du das, was von uns beiden übrig ist. Und wenn sie zurückkommt, gib es ihr und sag ihr, sie soll dich endlich heiraten.“
 
 June lachte und weinte zugleich und schloss die Finger um Halstuch und Kopie.
 
@@ -662,31 +658,32 @@ Mara hörte zu und verstand, dass fair auch hieß, Nein zu respektieren, ohne Pr
 
 ## 273
 
+
 **Ausgangsstufen zählen.** Zähle nur, was du wirklich notiert hast: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Rui Tavares lebend herausgeredet, Sela Armitages Angebot geprüft. Höchstens sechs Punkte, jeder nur einmal. Was du nicht notiert hast, zählt nicht — auch dann nicht, wenn June die Kapsel am Ende trotzdem trug, weil Denis sie geholt hatte.
 
-Mara packte eine kleine Tasche. June saß daneben, Halstuch und Kapsel bei sich; Denis rief an der Linie Namen auf, und Sela las ihre Vorladung, ohne sie zu zerreißen.
-
-Welche Stufe du auch gezählt hast: Kein Tod ohne Namen. Kein Ausgang ohne Preis. Am Horizont Band 5: eine Lizenz für einen Cube, ein Verfahren für die Lebenden und die Frage, wer entscheiden darf, was Lina Park dann will.
+June saß daneben, Halstuch und Kapsel bei sich. Denis rief an der Linie Namen auf. Sela las ihre Vorladung, ohne sie zu zerreißen.
 
 **[1]** Stufe I — Aufbruch: fünf bis sechs Punkte, Zeugen und Weg zur Lizenz. [Ausgang: Aufbruch] → 274
 **[2]** Stufe II — Preis: drei bis vier Punkte, richtig getan und bezahlt. [Ausgang: Preis] → 275
 **[3]** Stufe III — Scherben: null bis zwei Punkte, viel verloren, trotzdem weiter. [Ausgang: Scherben] → 276
-**[4]** Mara zählt Personen statt Stufen: wer bleibt, wer geht. [Information: Personen] → 277
-**[5]** Mara sieht Band 5: Lizenz, Verfahren, Linas Entscheidung. [Information: Band 5] → 278
 
 ## 274
 
-**Stufe I — Aufbruch (5 bis 6 Punkte):** Mara geht nicht als Siegerin, aber mit Zeugen an ihrer Seite. June trägt Halstuch und Kapsel und hat ihre Anhörung vor sich; Tomas geht zu seinem Termin, ohne dass Maras Unterschrift daran hängt; Denis führt die Linie und bereitet seine Aussage vor. Wenn du *Rui Tavares lebend herausgeredet* notiert hast, verlässt er den Annex auf eigenen Beinen; wenn du *Selas Angebot geprüft* notiert hast, hat Mara es gelesen und Nein gesagt, und Sela hat das Nein stehen lassen.
 
-Lina Park war hier. Sie wollte June heiraten. Der Preis bleibt, aber er trägt Zukunft.
+**Stufe I — Aufbruch (5 bis 6 Punkte).** June trug Linas Halstuch und stellte die Kapsel so hin, dass sie sie sehen konnte, während sie aß. Tomas ging zu seinem Termin und hielt sich am Geländer fest, nicht an Maras Unterschrift. Denis führte die Linie und schrieb zwischen zwei Aufrufen an seiner Aussage. Sela stand daneben und ließ das Nein stehen, das Mara ihr gegeben hatte.
 
-Mara geht als Zivilistin aus Porto Azul, um herauszufinden, wer sie ohne Befehl ist. Am Horizont Band 5: eine Lizenz, ein Verfahren, eine Entscheidung, die niemand June abnehmen darf.
+Wenn du *Rui Tavares lebend herausgeredet* notiert hast, verließ er den Annex auf eigenen Beinen. Wenn du *Selas Angebot geprüft* notiert hast, hatte Mara es gelesen und Nein gesagt.
+
+Lina Park war hier. Sie wollte June heiraten.
 
 **[Weiter → 279]**
 
 ## 275
 
-**Stufe II — Preis (3 bis 4 Punkte):** Mara hat bezahlt, ohne alles retten zu können. June trägt Halstuch und Kapsel; Tomas geht zu seinem Termin; Denis führt und steht vor seinem Tribunal; Sela antwortet auf ihre Vorladung mit den Namen in ihrem Bericht. Wenn du die Nachricht oder den Cube nicht notiert hast, fehlt June genau das, und Mara weiß es. Wenn du Rui nicht herausgeredet hast, trägt er seinen Preis ohne ihre Stimme.
+
+**Stufe II — Preis (3 bis 4 Punkte).** June hielt die Kapsel mit beiden Händen und ließ niemanden sie ihr abnehmen, auch nicht aus Freundlichkeit. Tomas ging zu seinem Termin, langsam, mit Selins Überweisung in der Tasche. Denis stand vor seinem Tribunal und schrieb trotzdem weiter. Sela steckte ihre Vorladung weg und antwortete auf die nächste Frage mit einem Namen.
+
+Wenn du die Nachricht oder den Cube nicht notiert hast, fehlt June genau das, und Mara weiß es. Wenn du Rui nicht herausgeredet hast, trägt er seinen Preis ohne ihre Stimme.
 
 Die Namen blieben vorgelesen. Kein Ausgang ohne Preis.
 
@@ -694,58 +691,60 @@ Die Namen blieben vorgelesen. Kein Ausgang ohne Preis.
 
 ## 276
 
-**Stufe III — Scherben (0 bis 2 Punkte):** Viel ist verloren, und Mara geht trotzdem weiter. Denis liest Lina Parks Namen laut vor; June hält fest, was sie hat; Tomas atmet neben Selin; Sela trägt ihren Bericht zur Prüfung. Wenn du Nachricht und Cube nicht notiert hast, hat June weder Linas letzte Worte noch Maras Entscheidung für die Familie — nur das, was andere für sie geholt haben.
 
-Mara geht als Zivilistin weiter, ohne Rüstung, ohne Befehl, ohne Orders, und lernt, was eine Stimme ohne Rang wert ist, auch wenn sie fast alles verloren hat.
+**Stufe III — Scherben (0 bis 2 Punkte).** Denis las Lina Parks Namen laut vor, und niemand im Raum sah weg. June hielt fest, was sie hatte, und sagte nichts. Tomas atmete neben Selin. Sela trug ihren Bericht zur Prüfung, die Seiten gerade, die Hände nicht.
+
+Wenn du Nachricht und Cube nicht notiert hast, hat June weder Linas letzte Worte noch Maras Entscheidung für die Familie — nur das, was andere für sie geholt haben.
+
+Mara ging als Zivilistin weiter, ohne Rüstung, ohne Befehl, ohne Orders.
 
 **[Weiter → 279]**
 
 ## 277
 
-**Mara Voss** packt ihre Tasche als Zivilistin, ohne Rüstung und ohne Dienstausweis; die Dienstmarke ihres Vaters liegt in ihrer Tasche. Sie hat Lina erlöst, wie Lina es verlangt hatte, und offen gekündigt.
 
-**Sela Armitage** geht mit ihrem Bericht zur SSS-Prüfung. **June Park** trägt Linas Halstuch und die Kapsel als Verwahrerin, gespeichert ohne Lizenz. **Denis Adeyemi** führt die Linie und bereitet seine Aussage vor. **Tomas Voss** geht zu seinem Termin bei Selin.
+Mara packte ihre kleine Tasche, ohne Rüstung und ohne Dienstausweis. Sela legte ihren Bericht daneben, die Vorladung obendrauf. June trug Linas Halstuch und die Kapsel. Denis schrieb. Tomas zog die Jacke an und ging zu seinem Termin.
 
 Wenn du *vollständige Nachricht an June* notiert hast, trägt June Linas letzte Worte bei sich. Wenn du *Cube für Linas Familie* notiert hast, war es Maras Entscheidung, die die Kapsel zu June brachte; wenn nicht, haben Denis und Selin sie geholt. Wenn du *Selas Angebot geprüft* notiert hast, hat Mara es gelesen und abgelehnt.
 
-**[Weiter → 279]**
+**[Weiter → 280]**
 
 ## 278
 
-Am Horizont lag Band 5: eine Lizenz für einen Cube, ein Verfahren für die Lebenden und die Frage, wer entscheiden darf, was Lina Park dann will.
 
-Ohne Lizenz blieb Lina gespeichert. Mit Verfahren vielleicht eine Tür, die kein Befehl eintrat, nur Geduld, Zeugen, June als Verwahrerin, Mara als Zivilistin, Sela als Zeugin unter Prüfung, Denis mit Buch, Braga mit langsamer Unterschrift.
+Auf dem Tisch lag das Verfahren um eine Lizenz, daneben Selas Vorladung, daneben Denis' Buch. June legte die Hand auf die Kapsel. Mara legte nichts dazu.
 
 „Band 5 wird hässlich“, hatte Sela gesagt.
 
 „Dann nennen wir die Toten beim Namen“, hatte Mara geantwortet.
 
-Sie ging als Zivilistin aus Porto Azul, ohne Rüstung, ohne Befehl, ohne Orders, und trug den Preis wissend.
-
-**[Weiter → 279]**
-
-## 279
-
-Tomas ging mit Selins Überweisung in der Hand zur Klinik. Denis führte die Linie und schrieb zwischen zwei Aufrufen an seiner Aussage. Sela las ihre Vorladung einmal und steckte sie weg.
-
-June trug Linas Halstuch und die Kapsel, die Transfer-Kopie in der Tasche. Braga ließ Ibarra unter Bewachung abführen und las den Begleitbericht, bevor er ihn unterschrieb.
-
-Wenn du die Nachricht an June notiert hast, lag Linas Aufnahme bei June; wenn du den Cube für Linas Familie notiert hast, hatte Mara selbst dafür gesorgt, dass die Kapsel bei ihr ankam.
-
-Mara packte eine kleine Tasche: Zivilistin, kein Dienstausweis, kein Rang, ein Name, der in keinem Bericht mehr als *Person zweitrangig* stehen würde. Sie ging aus Porto Azul, um herauszufinden, wer sie ohne Befehl ist.
+Ohne Lizenz blieb Lina gespeichert. Mit Verfahren vielleicht eine Tür, die kein Befehl eintrat, nur Geduld, Zeugen und June als Verwahrerin.
 
 **[Weiter → 280]**
 
+## 279
+
+
+Tomas ging mit Selins Überweisung in der Hand zur Klinik. Denis führte die Linie und schrieb zwischen zwei Aufrufen an seiner Aussage. Sela las ihre Vorladung einmal und steckte sie weg.
+
+June trug Linas Halstuch und die Kapsel. Braga ließ Ibarra unter Bewachung abführen und las den Begleitbericht, bevor er ihn unterschrieb.
+
+Wenn du die Nachricht an June notiert hast, lag Linas Aufnahme bei June. Wenn du den Cube für Linas Familie notiert hast, hatte Mara selbst dafür gesorgt, dass die Kapsel bei ihr ankam.
+
+**[1]** Mara geht als Zivilistin aus Porto Azul, ohne Rüstung und ohne Befehl. → 280
+**[2]** Mara zählt Personen statt Stufen: wer bleibt, wer geht. [Information: Personen] → 277
+**[3]** Mara sieht Band 5: Lizenz, Verfahren, Linas Entscheidung. [Information: Band 5] → 278
+
 ## 280
 
-Porto Azul war evakuiert, der Endkampf vorbei, der Preis bezahlt. Schön war der Hafen im Abendlicht, golden, das Meer ruhig. Schön, aber mit Preis. Der Preis hatte Namen: Lina Park, Elian Rocha, Rui Costa, Paulo Serra, Jorge Almeida, Mateus Almeida. Ana Tavares lebte. Tomas Voss lebte. June Park hielt einen Cube, der nur gespeichert werden durfte, und ein Halstuch, das sagte: Lina Park war hier, sie wollte dich heiraten.
 
-Mara Voss ging als Zivilistin, ohne Rüstung und ohne Dienstausweis, die Dienstmarke ihres Vaters in der Tasche. Sie hatte Lina erlöst, wie Lina es verlangt hatte, und offen gekündigt, statt sie akzeptablen Verlust zu nennen. Denis führte seine Linie ohne sie. Sela ging mit ihrem Bericht zur Prüfung.
+Porto Azul lag im Abendlicht, der Hafen golden, das Meer ruhig. Denis las die Namen noch einmal, langsam: Lina Park. Elian Rocha. Rui Costa. Paulo Serra. Jorge Almeida. Ana Tavares lebte. Tomas Voss lebte.
 
-Wenn du *vollständige Nachricht an June* notiert hast, hörte June Linas letzte Worte noch einmal, bevor sie die Tasche schloss. Wenn du *Cube für Linas Familie* notiert hast, war die Kapsel durch Maras Entscheidung bei ihr; wenn nicht, durch Denis' Rückholung. Wenn du *Rui Tavares lebend herausgeredet* notiert hast, verließ er den Annex lebend; wenn du *Selas Angebot geprüft* notiert hast, hatte Mara gelesen, Nein gesagt und war gegangen.
+June hielt die Kapsel und Linas Halstuch. Mara Voss ging als Zivilistin, ohne Rüstung und ohne Dienstausweis, die Dienstmarke ihres Vaters in der Tasche. Sie hatte Lina erlöst, wie Lina es verlangt hatte, und offen gekündigt, statt sie akzeptablen Verlust zu nennen. Denis führte seine Linie ohne sie. Sela ging mit ihrem Bericht zur Prüfung.
 
-Band 5 wird fragen, ob eine Lizenz einen Menschen zurückbringt — und wer entscheiden darf, was Lina Park dann will.
+Wenn du *vollständige Nachricht an June* notiert hast, hörte June Linas letzte Worte noch einmal, bevor sie die Tasche schloss. Wenn du *Cube für Linas Familie* notiert hast, war die Kapsel durch Maras Entscheidung bei ihr; wenn nicht, durch Denis' Rückholung. Wenn du *Rui Tavares lebend herausgeredet* notiert hast, verließ er den Annex lebend. Wenn du *Selas Angebot geprüft* notiert hast, hatte Mara gelesen, Nein gesagt und war gegangen.
 
 Mara ging weiter, Tür für Tür, Name für Name, ohne Orders.
 
 **Ende von Band 4, ALEPH-Track.**
+

@@ -18,7 +18,7 @@ Sela Armitage stand mit ihrer Special Situations Section an der Hafenseite: Kian
 
 „Gut. Dann bleib am Leben. Das ist eine Bitte, kein Befehl.“
 
-Mara nickte und sah auf ihre leeren Hände: kein Dienstausweis, keine Waffe, kein Rang. Die Marke ihres Vaters lag in ihrer Tasche. Nur eine Stimme, die warnen, tragen, Namen sagen und jemanden herausreden konnte, wo Feuer versagte.
+Mara nickte und sah auf ihre leeren Hände: kein Dienstausweis, keine Waffe, kein Rang. Nur eine Stimme, die warnen, tragen, Namen sagen und jemanden herausreden konnte, wo Feuer versagte.
 
 **[1]** Mara bleibt Zivilistin und lässt Denis führen, ohne Schatten. [Beziehung: Denis +1] → 226
 **[2]** Mara steht links von Sela und leiht sich ihre Augen, ohne Rang. [Beziehung: Sela] → 227
@@ -105,7 +105,7 @@ Ein Kind verlor seinen Schuh mitten auf der Straße und weinte nach ihm, als wä
 *Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Linie im Endkampf ohne Mara als Lieutenant hält. Vorteile: Kameras (+3), vorbereitete Tür (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält. Misslungen: Alarmstufe +1, Linie weicht zurück. Der Weg bleibt derselbe — die Lage nicht.*
 
 **[1]** Mara hilft Selin in der Klinik, Hände statt Rüstung. [Beziehung: Selin +1] → 232
-**[2]** Mara führt Zivilisten durch die enge Tür, Tatsachen statt Befehle. [Zählmarke: gerettete Zivilisten] → 233
+**[2]** Mara führt Zivilisten durch die Tür, Tatsachen statt Befehle. [Zählmarke: gerettete Zivilisten] → 233
 **[3]** Mara geht zu Denis, ohne zu befehlen, ein Schritt hinter ihm. [Beziehung: Denis +1] → 234
 **[4]** Mara sieht Kian auf dem Dach und Sela an der Hafenseite. [Information: Lage] → 235
 **[5]** Mara sieht DAK-7 vor dem Bus und Prisha bei Verwundeten. [Beziehung: SSS] → 236
@@ -172,7 +172,7 @@ Verbündete Gegner, politische Folgen inklusive — und Denis führte die Linie,
 
 Mara stand in Zivilkleidung im Rauch und lernte, kleiner zu sein, ohne nutzlos zu werden: warnen, tragen, Namen sagen, jemanden herausreden, wo Feuer versagte.
 
-Ein Kind verlor seinen Schuh. Mara gab ihm einen Ersatz, zu groß und rosa, und das Kind marschierte durch die enge Tür wie ein kleiner, wütender General.
+Ein Kind verlor seinen Schuh. Mara gab ihm einen Ersatz, zu groß und rosa, und das Kind marschierte durch die Tür wie ein kleiner, wütender General.
 
 **[Weiter → 237]**
 
@@ -194,7 +194,7 @@ Dann versagte das Feuer.
 
 Im Kontrollraum über den Generatoren hatte sich ein junger Mann verbarrikadiert: Rui Correia, neunzehn, Hafenarbeiter, kein Soldat, mit einer Waffe, einem Sprengsatz am Generator und einem Totmannschalter in der zitternden Hand. Sein Bruder war bei einem früheren Angriff gestorben, als PanO die Linie geschlossen hatte. Rui wollte, dass jemand zuhörte. Er wollte Rache. Er wollte vermutlich sterben, aber nicht allein und nicht ohne Namen.
 
-Schießen war keine Lösung. Ein Treffer konnte seine Hand öffnen und den Generator, die Klinik und die Linie in Feuer verwandeln. Die enge Tür zum Kontrollraum ließ keine Rüstung durch. DAK-7 war zu groß. Kian hatte kein Schussfeld. Denis konnte nicht stürmen, ohne Zivilisten zu töten.
+Schießen war keine Lösung. Ein Treffer konnte seine Hand öffnen und den Generator, die Klinik und die Linie in Feuer verwandeln. Die Tür zum Kontrollraum ließ keine Rüstung durch. DAK-7 war zu groß. Kian hatte kein Schussfeld. Denis konnte nicht stürmen, ohne Zivilisten zu töten.
 
 Sela sah Mara an. „Feuer versagt. Rüstung versagt. Rang versagt.“
 
@@ -203,12 +203,12 @@ Mara zog ihre Jacke aus, damit Rui ihre leeren Hände sehen konnte. „Dann rede
 **[1]** Mara spricht über Ruis Bruder und seinen Namen, Mateus Correia. [Beziehung: Rui] → 238
 **[2]** Mara erzählt die Wahrheit über Lina und ihren Preis. [Schuld: offen; Beziehung: Rui] → 239
 **[3]** Mara lässt Sela einen Kanal zu Ruis Schwester öffnen. [Beziehung: Sela; Information: Schwester] → 240
-**[4]** Mara zeigt leere Hände und geht langsam auf die enge Tür zu. [Ruf +1] → 241
+**[4]** Mara zeigt leere Hände und geht langsam auf die Tür zu. [Ruf +1] → 241
 **[5]** Mara lässt Denis seine Leute zurückhalten und bleibt Zivilistin. [Beziehung: Denis] → 242
 
 ## 238
 
-„Wie hieß dein Bruder?“, fragte Mara durch die enge Tür.
+„Wie hieß dein Bruder?“, fragte Mara durch die Tür.
 
 „Warum? Damit ihr ihn richtig in die Akte schreibt?“
 
@@ -258,7 +258,7 @@ Rui lachte überrascht und weinte dann. Sela sah Mara an und übergab ihr die Le
 
 ## 241
 
-Mara ging langsam auf die enge Tür zu, die Hände sichtbar, das Herz so laut, dass Rui es hören musste. Denis hielt seine Leute zurück. Sela hielt ihre Section zurück. Zwei Armeen und eine Frau ohne Rang.
+Mara ging langsam auf die Tür zu, die Hände sichtbar, das Herz so laut, dass Rui es hören musste. Denis hielt seine Leute zurück. Sela hielt ihre Section zurück. Zwei Armeen und eine Frau ohne Rang.
 
 „Rui Correia“, rief Mara. „Ich heiße Mara Voss. Ich bin keine Lieutenant mehr. Ich habe keine Waffe. Ich komme nicht, um dich zu befehlen.“
 
@@ -274,7 +274,7 @@ Stille hinter der Tür. Nur das Summen der Generatoren und Ruis Atem.
 
 ## 242
 
-Denis hielt seine Leute zurück, ohne dass Mara es befehlen musste. Sela hielt ihre Section zurück. Zwei Armeen und eine Frau ohne Rang, die langsam auf eine enge Tür zuging, Hände sichtbar, Jacke ausgezogen, damit Rui sehen konnte, dass sie keine Waffe trug.
+Denis hielt seine Leute zurück, ohne dass Mara es befehlen musste. Sela hielt ihre Section zurück. Zwei Armeen und eine Frau ohne Rang, die langsam auf eine Tür zuging, Hände sichtbar, Jacke ausgezogen, damit Rui sehen konnte, dass sie keine Waffe trug.
 
 „Du bleibst Zivilistin“, sagte Denis leise. „Kein Befehl. Kein Schatten-Lieutenant.“
 
@@ -282,7 +282,7 @@ Denis hielt seine Leute zurück, ohne dass Mara es befehlen musste. Sela hielt i
 
 Rui lachte hinter der Tür, wie Weinen. „PanO lügt immer.“
 
-„Stimmt oft“, sagte Mara. „Ich lüge dir nicht. Mateus Correia war dein Bruder, kein akzeptabler Verlust. Lina Park war meine Freundin, keine Person zweitrangig. Und du bist Rui Correia, neunzehn, Hafenarbeiter, kein Ziel.“
+„Stimmt oft“, sagte Mara. „Ich lüge dir nicht. Mateus Correia war dein Bruder, kein akzeptabler Verlust. Lina Park war meine Freundin. Sie war nicht zweitrangig. Und du bist Rui Correia, neunzehn, Hafenarbeiter, kein Ziel.“
 
 Stille. Dann ein Atemzug, der nicht mehr nur Hass war.
 
@@ -308,7 +308,7 @@ Mara stand in der engen Tür, halb im Rauch, halb im Licht der Generatoren. Rui 
 
 ## 244
 
-Rui legte den Totmannschalter auf den Boden, als wäre er ein heißes Tier, das endlich schlafen durfte. Dann hob er die Hände. Mara nahm ihn am Arm, nicht wie einen Gefangenen, sondern wie jemanden, der gleich fallen würde, und führte ihn durch die enge Tür hinaus.
+Rui legte den Totmannschalter auf den Boden, als wäre er ein heißes Tier, das endlich schlafen durfte. Dann hob er die Hände. Mara nahm ihn am Arm, nicht wie einen Gefangenen, sondern wie jemanden, der gleich fallen würde, und führte ihn durch die Tür hinaus.
 
 Denis senkte als Erster die Waffe. Seine Leute folgten. Sela gab ihrer Section ein Zeichen, und DAK-7 trat einen Schritt zurück, damit Rui nicht vor einer Maschine kapitulieren musste.
 
@@ -326,7 +326,7 @@ Hinter ihnen liefen die Generatoren weiter. Die Klinik blieb hell. Kein Feuer ha
 
 ## 245
 
-Rui legte den Schalter ab, aber ein Funke aus dem beschädigten Generator sprang in auslaufenden Treibstoff. Feuer lief über den Boden wie eine zweite, hungrige Linie. Mara zog Rui durch die enge Tür, seine Jacke brannte, ihre Hände brannten, Denis schrie nach Löschern und Prisha warf eine Decke über beide.
+Rui legte den Schalter ab, aber ein Funke aus dem beschädigten Generator sprang in auslaufenden Treibstoff. Feuer lief über den Boden wie eine zweite, hungrige Linie. Mara zog Rui durch die Tür, seine Jacke brannte, ihre Hände brannten, Denis schrie nach Löschern und Prisha warf eine Decke über beide.
 
 Ein Schuss fiel irgendwo, zu spät und sinnlos, und traf die Mauer über Selins Klinik. Niemand starb davon. Das war Glück, keine Ordnung.
 
@@ -344,7 +344,7 @@ Rui lebte, aber schwer verbrannt an der Hand, und Mara trug Narben davon, die si
 
 Rui zitterte, schluchzte, lachte kurz und legte den Totmannschalter auf den Boden, langsam, als wäre er ein heißes Tier, das endlich schlafen durfte. Dann hob er die Hände.
 
-Mara führte ihn durch die enge Tür hinaus, am Arm, wie jemanden, der gleich fallen würde. Denis senkte als Erster die Waffe. Sela gab ihrer Section ein Zeichen. DAK-7 trat zurück.
+Mara führte ihn durch die Tür hinaus, am Arm, wie jemanden, der gleich fallen würde. Denis senkte als Erster die Waffe. Sela gab ihrer Section ein Zeichen. DAK-7 trat zurück.
 
 *Notiere einen Punkt: Rui Correia lebend herausgeredet.*
 
@@ -374,7 +374,7 @@ Mara führte ihn hinaus. Denis senkte die Waffe. Sela hielt ihre Section zurück
 
 ## 248
 
-Mara blieb in der engen Tür stehen, Hände sichtbar, halb im Rauch, halb im Licht der Generatoren, bis Rui losließ. Sie befahl nicht. Sie wartete, zählte, sagte Namen, trug die Stille, in der ein junger Mann entscheiden musste, ob er Bruder oder Grabgräber sein wollte.
+Mara blieb in der Tür stehen, Hände sichtbar, halb im Rauch, halb im Licht der Generatoren, bis Rui losließ. Sie befahl nicht. Sie wartete, zählte, sagte Namen, trug die Stille, in der ein junger Mann entscheiden musste, ob er Bruder oder Grabgräber sein wollte.
 
 „Eins. Zwei. Drei.“
 
@@ -696,7 +696,7 @@ June lachte und weinte zugleich. „Meine Frau, fast.“
 
 June nahm einen Papierstreifen vom Nachttisch und schrieb *Lina Park* darauf. Sie legte ihn unter die Kapsel. „Bis dahin tut es der.“
 
-Mara nickte. Die Marke ihres Vaters blieb in ihrer Tasche.
+Mara nickte.
 
 **[Weiter → 273]**
 
@@ -734,19 +734,19 @@ Sela nickte und steckte den Stein in die Tasche.
 
 ## 273
 
+
 **Auswertung.** Das ist keine Wahl der Stufe. Zähle deine Punkte: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Rui Correia lebend herausgeredet, Sela Armitages Angebot geprüft. Höchstens sechs, jeder nur einmal. Lies dann die Stufe, die deine Zahl ergibt.
 
-Mara stand als Zivilistin vor der engen Tür von Porto Azul. Lina war tot, June hielt die Kapsel, Tomas hatte keinen Behandlungstermin, Denis hatte selbst geführt, Rui Correia lebte und Mateus Correia war beim Namen genannt worden.
+June saß mit Linas Halstuch um den Hals da, der Knoten schief. Sie ließ ihn so.
 
 **[1]** Auswertung Stufe I — Aufbruch: nur bei fünf bis sechs Punkten. [Ausgang: Aufbruch] → 274
 **[2]** Auswertung Stufe II — Preis: nur bei drei bis vier Punkten. [Ausgang: Preis] → 275
 **[3]** Auswertung Stufe III — Scherben: nur bei null bis zwei Punkten. [Ausgang: Scherben] → 276
-**[4]** Nach der Auswertung: Mara zählt Namen statt Stufen und geht weiter. [Information: Namen] → 277
-**[5]** Nach der Auswertung: Mara sieht, was vor June, Tomas und Denis liegt. [Information: Verfahren] → 278
 
 ## 274
 
-**Stufe I — Aufbruch (5 bis 6 Punkte).** June hielt die Kapsel und Linas Halstuch. Tomas aß, ohne Behandlungstermin, aber mit seiner Schwester am Bett. Denis führte seine Leute an Mara vorbei, ohne sie um Erlaubnis zu fragen. Rui Correia lebte; Mateus Correia stand in Denis' Buch.
+
+**Stufe I — Aufbruch (5 bis 6 Punkte).** June stellte den schiefen Kuchen neben die Kapsel und schnitt das erste Stück ab, ohne zu fragen, ob man das durfte. Tomas aß langsam, seine Schwester am Bett, kein Termin über ihm wie ein Urteil. Draußen führte Denis seine Leute an Mara vorbei und fragte sie nicht um Erlaubnis. Rui Correia stand daneben und hielt Mateus' Namen in beiden Händen, als wäre Papier schwer.
 
 Wenn du die vollständige Nachricht notiert hast, hatte June auch Linas Stimme. Wenn du den Cube-Punkt notiert hast, hatte Mara die Kapsel selbst für die Familie gerettet. Wenn du Selas Angebot geprüft hast, lag ein Weg zur Lizenz auf dem Tisch — kein Versprechen, nur ein Weg.
 
@@ -756,59 +756,67 @@ Mara ging durch die enge Tür, ohne Rüstung und ohne Befehl.
 
 ## 275
 
-**Stufe II — Preis (3 bis 4 Punkte).** June hielt die Kapsel und Linas Halstuch. Tomas wartete ohne Termin. Denis schrieb Namen und führte. Rui Correia lebte, vielleicht mit Narben; Mateus Correia wurde genannt.
+
+**Stufe II — Preis (3 bis 4 Punkte).** June hielt die Kapsel auf dem Schoß und das Halstuch fest, als könnte beides fallen. Tomas wartete auf einem Stuhl, der zu niedrig für ihn war, und sagte nichts. Denis schrieb, bis seine Hand krampfte. Rui Correia trug eine Narbe, die noch nicht verheilt war, und nannte Mateus' Namen, wenn ihn jemand fragte, und manchmal, wenn ihn niemand fragte.
 
 Wenn du eine Marke nicht notiert hast, fehlt sie hier: vielleicht Linas vollständige Nachricht, vielleicht Maras eigener Anteil an der Kapsel, vielleicht ein sauberer Ausgang für Rui Correia oder Selas geprüftes Angebot. Was auf jedem Weg bleibt: Lina Park ist kein akzeptabler Verlust.
 
-Mara ging weiter, ohne Dienstausweis und ohne Rang, die Marke ihres Vaters in der Tasche. Kein Tod ohne Namen. Kein Ausgang ohne Preis.
+Mara ging weiter, ohne Dienstausweis und ohne Rang. Kein Tod ohne Namen. Kein Ausgang ohne Preis.
 
 **[Weiter → 279]**
 
 ## 276
 
-**Stufe III — Scherben (0 bis 2 Punkte).** June hielt die Kapsel und Linas Halstuch. Tomas atmete ohne Termin. Denis schrieb Namen. Rui Correia lebte und trug den Preis; Mateus Correia wurde genannt.
+
+**Stufe III — Scherben (0 bis 2 Punkte).** June saß lange vor der Kapsel, ohne sie zu berühren. Tomas atmete neben ihr, dünn und eigensinnig. Denis schrieb einen Namen, strich nichts, schrieb den nächsten. Rui Correia stand im Türrahmen und ging nicht hinein und nicht weg.
 
 Wenn du Punkte nicht notiert hast, sind sie verloren: vielleicht Linas vollständige Nachricht, vielleicht Maras Anteil an der Rettung der Kapsel, vielleicht gerettete Zivilisten oder ein geprüftes Angebot. Verloren ist nicht dasselbe wie nie gewesen.
 
-Mara ging durch die enge Tür, ohne Rüstung und ohne Befehl, und blieb stehen, als June ihren Namen rief.
+Mara blieb stehen, als June ihren Namen rief. Dann ging sie weiter, ohne Rüstung und ohne Befehl.
 
 **[Weiter → 279]**
 
 ## 277
 
-Mara zählte Namen statt Stufen: Lina Park, June Park, Tomas Voss, Denis Adeyemi, Selin, Braga, Ibarra, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira, Rui Correia, Mateus Correia. Keine Fracht. Keine Person zweitrangig. Kein akzeptabler Verlust.
 
-Denis schrieb mit. June hielt die Kapsel. Tomas hörte zu, ohne zu salutieren.
+Denis schlug eine neue Seite auf und schrieb, langsam, einen Namen unter den anderen: Lina Park. June Park. Tomas Voss. Denis Adeyemi. Selin. Braga. Ibarra. Sela Armitage. Kian Osei. Prisha Nair. DAK-7. Milo Ferreira. Rui Correia. Mateus Correia.
 
-Mara stand vor der engen Tür, ohne Dienstausweis, ohne Rüstung, ohne Rang, und ging weiter, Tür für Tür, Name für Name.
+June hielt die Kapsel. Tomas hörte zu, ohne zu salutieren.
 
-**[Weiter → 279]**
+„Sie war nicht zweitrangig“, sagte Mara.
 
-## 278
-
-Vor June lag ein Verfahren um eine Cube-Lizenz. Vor Tomas lag eine Warteliste. Vor Denis lag eine Akte mit Vermerk. Sela würde Fragen beantworten müssen, Mara als Zivilistin aussagen, wenn sie es tat.
-
-Am Horizont lag Band 5: eine Lizenz für einen Cube, ein Verfahren für die Lebenden und die Frage, was ein Mensch wert ist, wenn niemand ihn nachrangig nennen darf.
-
-Mara ging durch die enge Tür, ohne Rüstung und ohne Befehl.
-
-**[Weiter → 279]**
-
-## 279
-
-Am Abend faltete June Linas Halstuch unter die Kapsel und stellte den schiefen Kuchen daneben. Tomas schlief in der Klinik. Denis schrieb Namen auf. Sela wartete am Hafen oder war schon gegangen, je nachdem, was Mara ihr gesagt hatte.
-
-Mara blieb sitzen, bis June den ersten Bissen nahm. Dann stand sie auf und ging als Zivilistin durch die enge Tür, ohne Rüstung und ohne Befehl.
+Denis schrieb es darunter, nicht als Vermerk. Als Satz.
 
 **[Weiter → 280]**
 
+## 278
+
+
+Auf dem Tisch lagen drei Stapel Papier. Vor June das Verfahren um eine Cube-Lizenz, die erste Seite schon zweimal gelesen. Vor Tomas eine Warteliste mit einer Nummer, die noch nichts versprach. Vor Denis eine Akte mit Vermerk, geschlossen, aber nicht vergessen.
+
+Sela würde Fragen beantworten müssen. Mara würde aussagen, wenn sie es tat, als Zivilistin, ohne Rang, der ihre Stimme schwerer machte.
+
+June legte die Hand auf ihren Stapel, als könnte sie ihn festhalten, bis er sich bewegte.
+
+**[Weiter → 280]**
+
+## 279
+
+
+Am Abend faltete June Linas Halstuch unter die Kapsel und stellte den schiefen Kuchen daneben. Tomas schlief in der Klinik. Denis schrieb Namen auf. Sela wartete am Hafen.
+
+Mara blieb sitzen, bis June den ersten Bissen nahm. Dann stand sie auf.
+
+**[1]** Mara geht als Zivilistin weiter, ohne Rüstung und ohne Befehl. → 280
+**[2]** Mara zählt Namen statt Stufen und geht weiter. [Information: Namen] → 277
+**[3]** Mara sieht, was vor June, Tomas und Denis liegt. [Information: Verfahren] → 278
+
 ## 280
 
-Was vor ihnen lag, war kein Befehl mehr: Band 5 am Horizont, eine Lizenz für einen Cube, ein Verfahren für die Lebenden und die Frage, was ein Mensch wert ist, wenn niemand ihn nachrangig nennen darf.
 
-Mara Voss war Zivilistin. Keine ORC-Rüstung, kein Rang, kein Dienstausweis, kein Quartier, keine Waffe, keine Befehlsgewalt. Die Marke ihres Vaters lag in ihrer Tasche. Sie hatte Lina erlöst, wie sie es verlangt hatte. June hielt die Kapsel, gespeichert ohne Lizenz. Wenn du den Cube-Punkt notiert hast, hatte Mara sie für die Familie gerettet; wenn nicht, hatten Denis, Selin und June den Weg zu ihr geöffnet. Wenn du die vollständige Nachricht notiert hast, hatte June Linas Stimme; ihr Ja hatte Lina noch selbst bekommen. Mara hatte gekündigt, statt Lina Park akzeptablen Verlust zu nennen, und den Preis bezahlt: Tomas' Behandlung, Denis' Akte, ihren Dienstausweis. Denis hatte ohne Lieutenant geführt. Rui Correia lebte, Mateus Correia wurde genannt.
+Porto Azul lag im Abendlicht. June trug Linas Halstuch, der Knoten schief. Tomas atmete. Denis schrieb Namen. Braga las. Sela wartete.
 
-Porto Azul lag im Abendlicht. June trug Linas Halstuch. Tomas atmete. Denis schrieb Namen. Braga las. Sela wartete.
+Mara Voss war Zivilistin, ohne Rüstung, ohne Rang, ohne Dienstausweis. Die Marke ihres Vaters lag in ihrer Tasche. Sie hatte Lina erlöst, wie sie es verlangt hatte, und gekündigt, statt Lina Park akzeptablen Verlust zu nennen. June hielt die Kapsel, gespeichert ohne Lizenz. Wenn du den Cube-Punkt notiert hast, hatte Mara sie für die Familie gerettet; wenn nicht, hatten Denis, Selin und June den Weg zu ihr geöffnet. Wenn du die vollständige Nachricht notiert hast, hatte June Linas Stimme; ihr Ja hatte Lina noch selbst bekommen.
 
 Mara ging weiter, Tür für Tür, Name für Name, ohne Orders.
 

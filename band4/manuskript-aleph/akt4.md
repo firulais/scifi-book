@@ -22,13 +22,13 @@ Ibarra schob den Bericht näher. „Wir fangen mit dem Vorgang an, Lieutenant.�
 **[2]** Mara liest den Tomas-Anhang und nennt Bruder als Druckmittel. [Information: Tomas; Schuld: Mara] → 171
 **[3]** Braga bittet um Pause und zeigt die Cube-Kopie von vor Linas Fall. [Information: Test/Verrat] → 172
 **[4]** Milo gibt zu: SSS wusste von der Prüfung, nicht vom Verkauf. [Information: SSS; Beziehung: Sela] → 173
-**[5]** Ibarra legt den Preis offen: Denis, Tomas, Tribunal, ORC. [Schuld: offen] → 174
+**[5]** Ibarra nennt die Folgen: Denis, Tomas, Tribunal, ORC. [Schuld: offen] → 174
 
 ## 170
 
 „Fangen wir mit Lina Park an“, sagte Mara, und Sela schrieb den Namen in ihr Protokoll, bevor Ibarra den Vorgang öffnen konnte.
 
-Lina Park, PanO-Fusilier, verlobt mit June, brachte ein Kind zur Kliniktürschwelle und wurde getroffen, wie ein Mensch getroffen wird, der jemand Kleineren zwischen sich und die Welt stellt. Selin hatte keine Rettung, die noch eine gewesen wäre. Ibarra hatte den Befehl gegeben: Cube sichern, Person zweitrangig. Mara hatte Lina erlöst, wie sie es verlangt hatte. Die Kapsel war bei June als Verwahrerin, gespeichert ohne Lizenz — wenn du den Punkt notiert hast, durch Maras Entscheidung, sonst durch Denis' Rückholung.
+Lina Park, PanO-Fusilier, verlobt mit June, brachte ein Kind zur Kliniktürschwelle und wurde getroffen, wie ein Mensch getroffen wird, der jemand Kleineren zwischen sich und die Welt stellt. Selin hatte keine Rettung, die noch eine gewesen wäre. Ibarra hatte den Befehl gegeben: Cube sichern, Person zweitrangig. Mara hatte Lina erlöst, wie sie es verlangt hatte. Die Kapsel war bei June als Verwahrerin, gespeichert ohne Lizenz.
 
 „Das steht so nicht im Bericht“, sagte Ibarra.
 
@@ -88,7 +88,7 @@ Braga las die Kopie langsam. Ibarra unterschrieb schnell. Dazwischen lag die Wah
 
 ## 174
 
-Ibarra legte den Preis offen, schnell und zufrieden: Unterschrieb Mara, blieb Denis' Akte sauber, kein Tribunal wegen der Cube-Kopie, Tomas blieb im Behandlungsplan, sie blieb ORC Troop Lieutenant. Verweigerte sie sich, bekam Denis ein Tribunal für Zeugenschaft und Kopien, Tomas fiel aus dem Plan, Mara verlor Rang, Rüstung, Schutz und Quartier.
+Ibarra nannte die Folgen, schnell und zufrieden: Unterschrieb Mara, blieb Denis' Akte sauber, kein Tribunal wegen der Cube-Kopie, Tomas blieb im Behandlungsplan, sie blieb ORC Troop Lieutenant. Verweigerte sie sich, bekam Denis ein Tribunal für Zeugenschaft und Kopien, Tomas fiel aus dem Plan, Mara verlor Rang, Rüstung, Schutz und Quartier.
 
 „Sie schützen Denis und Tomas, indem Sie unterschreiben“, sagte Ibarra.
 
@@ -346,7 +346,7 @@ Denis gab den Befehl, den sie gegeben hätte, nur mit seiner eigenen Stimme. Das
 
 ## 189
 
-Mara trug Verwundete ohne Rüstung, kniete neben Selin in den Rauch und presste beide Hände auf eine Wunde, die nicht ihre war. Sie trugen den Mann zu zweit durch die enge Tür, Mara an den Schultern, Selin an den Beinen. Kein Servo half. Ihre Arme brannten, ihr Rücken schrie, und trotzdem war es ehrlicher als jede Rüstung.
+Mara trug Verwundete ohne Rüstung, kniete neben Selin in den Rauch und presste beide Hände auf eine Wunde, die nicht ihre war. Sie trugen den Mann zu zweit durch die Tür, Mara an den Schultern, Selin an den Beinen. Kein Servo half. Ihre Arme brannten, ihr Rücken schrie, und trotzdem war es ehrlicher als jede Rüstung.
 
 *Notiere einen Punkt: gerettete Zivilisten.*
 
@@ -404,7 +404,7 @@ Mara stand neben ihr im Rauch und lernte, was eine Stimme ohne Rang wert war.
 
 ## 193
 
-Die Linie hielt oder wich bis zur Klinikwand zurück, Schritt für Schritt, und Denis gab harte, richtige Entscheidungen, die er sich nie verzeihen und nie bereuen würde. Prisha und DAK-7 hielten die enge Tür, Kian die Dächer, Sela die linke Seite, Milo die Sätze, die Politik fror. Mara trug Wasser, hielt Türen, beruhigte Kinder und half Selin, einen Mann festzuhalten, dem ohne Betäubung ein Bein gerichtet werden musste. Er schrie. Mara hielt seine Hand und schrie nicht mit.
+Die Linie hielt oder wich bis zur Klinikwand zurück, Schritt für Schritt, und Denis gab harte, richtige Entscheidungen, die er sich nie verzeihen und nie bereuen würde. Prisha und DAK-7 hielten die Tür, Kian die Dächer, Sela die linke Seite, Milo die Sätze, die Politik fror. Mara trug Wasser, hielt Türen, beruhigte Kinder und half Selin, einen Mann festzuhalten, dem ohne Betäubung ein Bein gerichtet werden musste. Er schrie. Mara hielt seine Hand und schrie nicht mit.
 
 Dann kam Milos Stimme über Selas Comlog: SSS-Rückzugsbefehl. Team abziehen, Cube und Zeugin der PanO-Justiz überlassen, keine weiteren politischen Folgen.
 
@@ -424,9 +424,9 @@ Sela hörte zu, sah auf die Linie, auf Denis, auf June mit der Kapsel, auf Mara 
 
 Milo lächelte nicht mehr. „Das wird Fragen geben, Sela. ALEPH-Fragen, politisch unerquicklich.“
 
-„Dann beantworten wir sie mit Namen: Lina Park, Mara Voss, Denis Adeyemi, June Park, Ibarra, Braga. Keine Fracht. Keine Person zweitrangig.“
+„Dann beantworten wir sie mit Namen: Lina Park, Mara Voss, Denis Adeyemi, June Park, Ibarra, Braga. Keine Fracht. Sie war nicht zweitrangig.“
 
-Kian hielt die Dächer, Prisha und DAK-7 die enge Tür, Denis die Linie, Mara die Hände, June die Kapsel. Verbündete Gegner, politische Folgen inklusive, und eine Zivilistin dazwischen, die lernte, was eine Stimme ohne Rang wert war.
+Kian hielt die Dächer, Prisha und DAK-7 die Tür, Denis die Linie, Mara die Hände, June die Kapsel. Verbündete Gegner, politische Folgen inklusive, und eine Zivilistin dazwischen, die lernte, was eine Stimme ohne Rang wert war.
 
 Sela stand links von Mara, wo sie hingehörte, solange Verbündete Gegner waren und Gegner einander halfen.
 
@@ -466,7 +466,7 @@ Ohne ORC-Rüstung war Mara kleiner, langsamer und verwundbarer. Sie war auch ehr
 
 ## 197
 
-Denis führte mit Kameras, Türen und Namen, ohne Lieutenant, ohne Mara als Schatten. Er kannte jeden Menschen an der Linie, stellte Zivilisten hinter die Klinikmauer, ließ Prisha DAK-7 an der engen Tür positionieren und schickte Kian auf die Dächer.
+Denis führte mit Kameras, Türen und Namen, ohne Lieutenant, ohne Mara als Schatten. Er kannte jeden Menschen an der Linie, stellte Zivilisten hinter die Klinikmauer, ließ Prisha DAK-7 an der Tür positionieren und schickte Kian auf die Dächer.
 
 Seine Stimme zitterte nur beim ersten Befehl. Beim zweiten nicht mehr.
 
@@ -528,7 +528,7 @@ Mara gab June die Transfer-Kopie, datiert vor Linas Fall, mit Zahlung an eine pr
 
 June hielt Kapsel und Kopie und Linas Halstuch, als wäre Wärme allein genug, eine Aufzeichnung am Leben zu halten. „Sie wollte mich heiraten“, sagte sie. „Jetzt habe ich Papier, das beweist, dass jemand sie verkauft hat, bevor sie gefallen ist.“
 
-„Und einen Namen, den man laut liest“, sagte Mara. „Lina Park. Keine Fracht. Keine Person zweitrangig. Deine Frau, fast.“
+„Und einen Namen, den man laut liest“, sagte Mara. „Lina Park. Keine Fracht. Sie war nicht zweitrangig. Deine Frau, fast.“
 
 June nickte und wiederholte den Namen, leise, wie eine Glocke.
 
@@ -566,7 +566,7 @@ Das war der Moment, in dem Mara wirklich Zivilistin wurde: nicht beim Abgeben de
 
 ## 204
 
-Sela las ihren Bericht laut, mit Namen statt Fracht: Lina Park, Mara Voss, Denis Adeyemi, June Park, Ibarra, Braga, Tomas Voss, Selin, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira. Keine *Person zweitrangig*. Kein *akzeptabler Verlust*. Nur Menschen, Entscheidungen, Preise.
+Sela las ihren Bericht laut, mit Namen statt Fracht: Lina Park, Mara Voss, Denis Adeyemi, June Park, Ibarra, Braga, Tomas Voss, Selin, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira. Sie war nicht zweitrangig. Kein *akzeptabler Verlust*. Nur Menschen, Entscheidungen, Preise.
 
 „Das wird Fragen geben“, sagte Milo.
 
@@ -650,7 +650,7 @@ Sela nickte. „Das ist der Unterschied zwischen Falle und Preis.“
 
 In der Nacht lag Porto Azul still, aber nicht friedlich. Die Linie war gehalten, die Klinikgeneratoren liefen, Ibarra saß unter Bewachung, Braga las Befehle langsam, Denis zählte Namen, June hielt die Kapsel warm, Tomas atmete ohne Termin, Selin suchte andere Wege, Sela war SSS ohne Auftrag und bereitete ein faires Angebot vor.
 
-Mara schlief in einem Zimmer, das nicht mehr ihr Quartier war, auf einer Pritsche, die Selin ihr überlassen hatte, in Zivilkleidung, die nach Rauch roch, Linas Halstuch in der Tasche, die Dienstmarke ihres Vaters daneben in der Tasche.
+Mara schlief in einem Zimmer, das nicht mehr ihr Quartier war, auf einer Pritsche, die Selin ihr überlassen hatte, in Zivilkleidung, die nach Rauch roch, Linas Halstuch und daneben die Dienstmarke ihres Vaters in der Tasche.
 
 Morgen würde der Endkampf kommen, oder die Evakuierung eskalieren, oder beides. Denis würde ohne Lieutenant führen. ALEPH würde helfen und politische Folgen ernten. Mara würde als Zivilistin dabeistehen und lernen, was eine Stimme ohne Rang wert war: warnen, tragen, Namen sagen, jemanden herausreden, wo Feuer versagte.
 
@@ -722,7 +722,7 @@ Mara nickte und blieb, ohne Rüstung zwischen ihnen.
 
 ## 216
 
-Mara stand auf, wusch sich das Gesicht und zog Zivilkleidung an, die nach Rauch roch. Jeans, Hafenjacke, die Dienstmarke ihres Vaters in der Tasche, Linas Halstuch daneben. Sie sah in den Spiegel und erkannte eine Frau, die kleiner war als eine ORC und ehrlicher als eine Lieutenantin, die unterschrieben hätte.
+Mara stand auf, wusch sich das Gesicht und zog Zivilkleidung an, die nach Rauch roch. Jeans, Hafenjacke, Linas Halstuch in der Tasche. Sie sah in den Spiegel und erkannte eine Frau, die kleiner war als eine ORC und ehrlicher als eine Lieutenantin, die unterschrieben hätte.
 
 „Morgen“, sagte sie leise. „Zivilistin.“
 
@@ -766,7 +766,7 @@ June hielt Kapsel, Halstuch und Transfer-Kopie und sah Mara an wie eine Frau, di
 
 „Dann streite ich ohne Macht“, sagte Mara. „Mit Namen, mit Denis' Buch, mit Selas Kopie, mit Bragas langsamer Unterschrift. Lina Park, verlobt mit June, brachte ein Kind zur Schwelle, liebte dich, bevor es vernünftig war.“
 
-June wiederholte den Namen, leise, wie eine Glocke. „Lina Park. Keine Fracht. Keine Person zweitrangig. Meine Frau, fast.“
+June wiederholte den Namen, leise, wie eine Glocke. „Lina Park. Keine Fracht. Sie war nicht zweitrangig. Meine Frau, fast.“
 
 **[Weiter → 223]**
 
@@ -798,11 +798,11 @@ Mara steckte das Angebot ein, ohne zu unterschreiben.
 
 ## 222
 
-Mara stand allein in Zivilkleidung vor der Klinik, Jeans, Hafenjacke, die Dienstmarke ihres Vaters in der Tasche, Linas Halstuch daneben, Hände frei, Stimme klein, Namen im Kopf. Keine Festung mehr, keine Mauer, kein Plakat. Nur eine Frau, die warnen, tragen, Namen sagen und jemanden herausreden konnte, wo Feuer versagte.
+Mara stand allein in Zivilkleidung vor der Klinik, Jeans, Hafenjacke, Linas Halstuch in der Tasche, Hände frei, Stimme klein, Namen im Kopf. Keine Festung mehr, keine Mauer, kein Plakat. Nur eine Frau, die warnen, tragen, Namen sagen und jemanden herausreden konnte, wo Feuer versagte.
 
 „Morgen“, sagte sie leise. „Zivilistin.“
 
-Der Preis war jetzt ihr Leben ohne Rang, und sie trug ihn wissend, Tür für Tür, Name für Name.
+Der Preis war jetzt ihr Leben ohne Rang, und sie trug ihn wissend.
 
 **[Weiter → 223]**
 

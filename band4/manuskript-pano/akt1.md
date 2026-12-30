@@ -62,7 +62,7 @@ Mara stellte sich hin. Nicht heldenhaft, nicht schön — nur sichtbar. Als Fusi
 
 Sie schoss, lud nach, schoss wieder, zählte Verwundete statt Treffer. Rui Almeida lag still. Beatriz lebte. Der Junge lebte. Eine alte Frau mit einem Korb voller Orangen saß mitten auf dem Kai und weigerte sich, ohne ihren Korb zu gehen, weil die Orangen für ihre Enkel waren. Mara hätte sie am liebsten geküsst und erschossen, in dieser Reihenfolge, und schickte Denis' Drohnenmarkierung zu ihr, damit Lina sie holte.
 
-Die Marke ihres Vaters schlug in der Tasche gegen ihren Oberschenkel, bei jedem Schritt. Ihr Vater war kein Held gewesen. Er war ein Mann gewesen, der nach Hause kam und die Schuhe auszog, als könnte man den Dienst an der Tür abstellen. Mara hatte das nie gelernt. Sie trug alles mit hinein.
+Ihr Vater war kein Held gewesen. Er war ein Mann gewesen, der nach Hause kam und die Schuhe auszog, als könnte man den Dienst an der Tür abstellen. Mara hatte das nie gelernt. Sie trug alles mit hinein.
 
 Als das Feuer für einen Moment abriss, hörte sie hinter sich eine fremde, ruhige Stimme: „Lieutenant Voss. Wir können helfen. Wenn Sie uns lassen.“
 
@@ -290,7 +290,7 @@ Stille. Dann ein Geräusch, das kein Wort war. Dann, sehr klar: „Drei Kinder. 
 
 „Versprechen Sie nichts, was PanO nicht hält.“ Die Frau atmete hörbar. „Aber danke, dass Sie angerufen haben, bevor das Formular kam. Formulare kommen immer. Menschen seltener.“
 
-Mara stand noch lange hinter dem Container, das Comlog in der einen Hand, die andere in der Tasche um die Marke ihres Vaters geschlossen. Der Preis hatte eine Stimme und drei Kinder.
+Mara stand noch lange hinter dem Container, das Comlog in der einen Hand, die andere Hand leer. Der Preis hatte eine Stimme und drei Kinder.
 
 **[Weiter → 19]**
 
@@ -348,7 +348,7 @@ Tomas saß in der Werkstatt über der Klinikstraße, die linke Hand im Schoß, d
 
 Selin trat näher. „Medizinisch ist die Zusage echt, soweit Papier echt ist. Dosis, Platz, Priorität. Politisch ist sie eine Leine. Und praktisch frage ich dich: Wer schneidet dich aus der Rüstung, wenn es schiefgeht? Ich habe schon zu viele Menschen aus Metall geholt, Mara. Die schreien anders.“
 
-Mara sah ihre Hände an, leer, weil sie die Marke ihres Vaters in der Tasche ließ, wie ein Kind einen Stein. „Ich weiß“, sagte sie. „Ich weiß es und will es trotzdem. Das ist das Schlimme.“
+Mara sah ihre leeren Hände an. „Ich weiß“, sagte sie. „Ich weiß es und will es trotzdem. Das ist das Schlimme.“
 
 **[Weiter → 25]**
 
@@ -404,7 +404,7 @@ Mara spürte, wie ihr die Wut den Rücken hinaufkroch, heiß und nutzlos. „Und
 
 „Ja“, sagte Sela. „Das ist der Unterschied zwischen einer Falle und einem Preis. Eine Falle lügt. Ein Preis sagt die Zahl.“
 
-Mara berührte die Marke ihres Vaters in der Tasche. „Dann merken Sie sich die Zahl. Falls ich sie später vergesse, sagen Sie sie mir. Auch wenn es wehtut.“
+„Dann merken Sie sich die Zahl. Falls ich sie später vergesse, sagen Sie sie mir. Auch wenn es wehtut.“
 
 „Das“, sagte Sela, „kann ich versprechen. Mit meinem Namen darunter.“
 
@@ -528,7 +528,7 @@ Ibarra schickte die Pressefassung mit einem Satz: *Gut gemacht, Voss. Das ist Ih
 
 Denis saß in der Unterkunft am Tisch, das Buch offen, und schrieb die Namen des Tages in drei Spalten, wie immer: Verwundete, Tote, Vermisste. Lina saß daneben und starrte auf ihr Comlog, auf die Nachricht an June, die drei Worte lang war und ein ganzes Leben meinte. Selins Nachricht — *Tomas' Termin steht* — lag auf Maras Comlog wie ein warmer Stein.
 
-Mara stand in der Tür, ohne Rüstung, eine Hand in der Tasche um die Marke ihres Vaters geschlossen, und musste entscheiden, womit diese Nacht endete: mit den Bildern, den Namen, der Leine oder den Menschen.
+Mara stand in der Tür, ohne Rüstung, die Hände leer, und musste entscheiden, womit diese Nacht endete: mit den Bildern, den Namen, der Leine oder den Menschen.
 
 **[1]** Mit Denis die vierzig fehlenden Sekunden suchen, bevor jemand sie endgültig löscht. [Information: Lücke; Alarmstufe möglich] → 32
 **[2]** Sela antworten und fragen, was ALEPH mit den Bildern macht. [Beziehung: Sela; Information: Audit] → 33
@@ -696,7 +696,7 @@ Denis las das Buch vor, leise, in der Unterkunft, während draußen der Hafen re
 
 „Sela hat Rui auch beim Namen genannt“, sagte Lina leise.
 
-„Gute Regeln erkennt man daran, dass Feinde und Freunde sie teilen“, sagte Denis. „Und Verbündete erst recht, die sind am schlimmsten.“ Er blätterte um. „Vierzig Sekunden. Ibarra hat schon unterschrieben. Bragas Stift ist noch geschlossen. Sela hilft. Tomas behandelt. Mara ORC. Preis offen.“
+„Gute Regeln erkennt man daran, dass Feinde und Freunde sie teilen“, sagte Denis. „Und Verbündete erst recht, die sind am schlimmsten.“ Er blätterte um. „Vierzig Sekunden. Ibarra hat schon unterschrieben. Bragas Stift ist noch geschlossen. Sela hilft. Tomas behandelt. Mara ORC.“
 
 „Du schreibst uns alle in dein Buch“, sagte Mara. „Was steht über dich drin, Denis?“
 
@@ -722,7 +722,7 @@ Mara sah auf ihre Hände, noch menschlich, noch ohne Metall. „Dann wirst du ge
 **[2]** Team-Briefing: Schatten, Zeichen, enge Räume, wer was trägt. [Beziehung: Team +1; Zeit +1] → 45
 **[3]** Mit Sela die SSS-Abstimmung klären: Linie, Daten, Grenzen. [Beziehung: Sela; Information: SSS] → 46
 **[4]** Tomas besuchen, bevor der Einsatz beginnt — ehrlich, ohne große Sätze. [Beziehung: Tomas +1] → 47
-**[5]** Die Rüstung an der Kliniktür testen und die Grenze mit eigenen Augen sehen. [Information: enge Tür; Ruf −1] → 48
+**[5]** Die Rüstung an der Kliniktür testen und die Grenze mit eigenen Augen sehen. [Information: Tür; Ruf −1] → 48
 
 ## 44
 
@@ -738,7 +738,7 @@ Mara dachte an den Kai, an die Mitte, an das Sichtbarsein. „Ich lerne es“, s
 
 ## 45
 
-„Briefing“, sagte Mara, und Denis und Lina setzten sich, weil Briefings bei Mara kurz waren und ehrlich. „Klinik. Wasser im Keller, Liste stimmt nicht, enge Türen. Ich stehe vor der Klinik und halte die Linie, sichtbar, beschießbar, nützlich. Lina geht rein, durch jede Tür, die mich nicht will, und trägt, führt, redet. Denis hält die Listen, die Pumpen, die Kameras — und schreibt jeden Namen auf, auch die, die PanO lieber als Zahlen hätte.“
+„Briefing“, sagte Mara, und Denis und Lina setzten sich, weil Briefings bei Mara kurz waren und ehrlich. „Klinik. Wasser im Keller, Liste stimmt nicht, Türen. Ich stehe vor der Klinik und halte die Linie, sichtbar, beschießbar, nützlich. Lina geht rein, durch jede Tür, die mich nicht will, und trägt, führt, redet. Denis hält die Listen, die Pumpen, die Kameras — und schreibt jeden Namen auf, auch die, die PanO lieber als Zahlen hätte.“
 
 „Und Sela?“, fragte Denis.
 
@@ -780,7 +780,7 @@ Tomas saß in der Werkstatt und sortierte Schrauben mit der rechten Hand in ein 
 
 „Es war alles, Schwester. Und jetzt geh und steh vor deiner Tür, und komm zurück, und erzähl mir die Namen. Alle. Ich will sie hören, damit sie nicht nur in Denis' Buch stehen.“
 
-Wenn du bei Dona Inês warst, lag ihre Orange in Maras Tasche; Mara legte sie auf die Werkbank. „Von einer alten Frau vom Kai. Sie sagt: Behandelt werden ist kein Verrat. Essen auch nicht.“ Wenn du nicht bei ihr warst, nahm Mara eine Orange aus der Schale an der Tür und sagte denselben Satz, weil Selin ihn ihr von Dona Inês ausgerichtet hatte.
+Mara legte eine Orange auf die Werkbank. „Von einer alten Frau vom Kai. Sie sagt: Behandelt werden ist kein Verrat. Essen auch nicht.“
 
 Tomas lachte, echt und überrascht. „Kluge Frau. Iss mit mir, bevor du gehst. Häuser essen nicht allein.“
 
@@ -866,7 +866,7 @@ Kians Stimme kam vom Dach, leise und ruhig: „Linie ruhig. Dächer frei. Ich se
 
 „Lies sie vor“, sagte Mara, und Denis stellte sich neben die Rüstung, das Buch in der Hand, und las die Liste der Klinik laut vor, Name für Name, damit kein Mensch als Zahl in diese Nacht hineinging.
 
-„Ana, Zimmer drei, mit Baby. Beatriz Costa, Bein, Zeugin. Miguel Santos, sechzehn, Schulter, Angst gehabt, dagestanden. Tomas Voss, Behandlung, Priorität, Bruder. Lina Park, Fusilierin, enge Tür. Denis Adeyemi, Hacker, Papierbuch. Mara Voss, ORC, Linie.“ Er sah auf. „Und die Toten von heute: Rui Almeida. Duarte. Unbekannt, Silo. Manuel Ribeiro. Ana Beatriz Lima.“
+„Ana, Zimmer drei, mit Baby. Beatriz Costa, Bein, Zeugin. Miguel Santos, sechzehn, Schulter, Angst gehabt, dagestanden. Tomas Voss, Behandlung, Priorität, Bruder. Lina Park, Fusilierin, Tür. Denis Adeyemi, Hacker, Papierbuch. Mara Voss, ORC, Linie.“ Er sah auf. „Und die Toten von heute: Rui Almeida. Duarte. Unbekannt, Silo. Manuel Ribeiro. Ana Beatriz Lima.“
 
 Die Warteschlange war still geworden. Jemand wiederholte einen Namen, leise, dann ein anderer. Es war keine Zeremonie. Es war schlimmer und besser: Es war eine Liste, die Menschen meinte.
 
@@ -884,7 +884,7 @@ Selin kam an die schmale Tür, wo Mara in der Rüstung stand und nicht durchpass
 
 Mara sah auf ihre gepanzerten Hände hinunter. „Und wenn ich drinnen gebraucht werde und nicht kann?“
 
-„Dann schickst du Lina und vertraust ihr. Und mir. Vertrauen, Mara. Das Wort, das in keiner Akte steht und trotzdem alles entscheidet.“ Selin berührte kurz die Brustplatte, dort, wo in der Tasche unter Metall die Marke ihres Vaters lag, die Mara nicht erreichen konnte. „Sie ist noch da. Auch wenn du nicht drankommst. Das gilt für mehr als die Marke.“
+„Dann schickst du Lina und vertraust ihr. Und mir. Vertrauen, Mara. Das Wort, das in keiner Akte steht und trotzdem alles entscheidet.“ Selin berührte kurz die Brustplatte. „Du bist noch da. Auch wenn du nicht drankommst.“
 
 Dann ging Selin hinein, und Mara blieb draußen und hielt die Tür, indem sie nicht hindurchging.
 
@@ -904,10 +904,10 @@ Sela stand abseits und schrieb etwas in ihr Protokoll, nicht in die Akte. Denis 
 
 ## 56
 
-Am Abend vor der Klinik stand Mara Voss in schwerer Rüstung vor der Klinik von Porto Azul und wusste drei Dinge, die sie am Morgen noch nicht gewusst hatte. Erstens: Hilfe von ALEPH hatte einen Preis, und Sela Armitage sagte ihn ehrlich, was sie gefährlicher und vertrauenswürdiger machte als jeden Vorgesetzten. Zweitens: Die Rüstung war Anerkennung, Falle und Test in einem, und sie hatte sie wissend genommen, für Tomas, für das Team, für die Linie — und die Marke ihres Vaters lag unter Metall, unerreichbar, solange sie die Stellung trug, die sie jetzt selbst war. Drittens: Es gab Türen, durch die sie nicht passte, und Menschen, die für sie hindurchgingen, wenn sie ihnen vertraute statt zu befehlen.
+Am Abend vor der Klinik stand Mara Voss in schwerer Rüstung vor der Klinik von Porto Azul und wusste drei Dinge, die sie am Morgen noch nicht gewusst hatte. Erstens: Hilfe von ALEPH hatte einen Preis, und Sela Armitage sagte ihn ehrlich, was sie gefährlicher und vertrauenswürdiger machte als jeden Vorgesetzten. Zweitens: Die Rüstung war Anerkennung, Falle und Test in einem, und sie hatte sie wissend genommen, für Tomas, für das Team, für die Linie. Drittens: Es gab Türen, durch die sie nicht passte, und Menschen, die für sie hindurchgingen, wenn sie ihnen vertraute statt zu befehlen.
 
 Der nächste Befehl war schon da, in der Klinik, im Wasser, in der Liste, die nicht stimmte: Evakuierung, enge Räume, ein Kind, Zivilisten, die Nacht. Denis las die Namen. Lina speicherte Junes Nachricht wieder. Sela schickte keine Nachricht, was bei Sela eine Nachricht war.
 
-Mara stieg aus der Rüstung, griff in die Tasche, fand die Marke ihres Vaters und hielt sie dort fest, nur für einen Atemzug. Dann legte sie die Jacke ab und ging zurück ans Metall. Schön, aber mit Preis. Der Preis wurde jetzt fällig, Tür für Tür.
+Mara stieg aus der Rüstung und stand einen Atemzug lang nur da. Dann legte sie die Jacke ab und ging zurück ans Metall. Schön, aber mit Preis.
 
 **[Weiter → 57]**

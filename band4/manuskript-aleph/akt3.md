@@ -792,7 +792,7 @@ Sela nickte langsam. „Dann mache ich dir später ein faires Angebot. Fair und 
 
 ## 164
 
-Denis schloss das Buch und hielt Wache neben Linas Trage, Zeuge statt Anhang. „Diese Nacht“, sagte er leise. „Cube. Zwei Entscheidungen. Preis offen. Ich habe es gesehen, Sela. Den Befehl, Linas Bitte, Maras Entscheidung. Und ich bleibe Zeuge, auch wenn es teuer wird.“
+Denis schloss das Buch und hielt Wache neben Linas Trage, Zeuge statt Anhang. „Diese Nacht“, sagte er leise. „Cube. Zwei Entscheidungen. Ich habe es gesehen, Sela. Den Befehl, Linas Bitte, Maras Entscheidung. Und ich bleibe Zeuge, auch wenn es teuer wird.“
 
 „Aisha und die Kinder“, sagte Sela. „Ihre Akte.“
 
@@ -836,7 +836,7 @@ Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „
 
 Im Morgengrauen wurde Lina Park mit der Linie zum Hafen getragen, nicht als Gepäck, sondern als Tote mit Namen. June hielt eine Kapsel und wusste, dass Lina sie geliebt hatte, bevor es vernünftig war. Tomas wartete auf eine Behandlung, die an Maras Gehorsam hing. Denis trug das Buch. Selin trug die Namen der Patienten. Sela trug eine Kopie und eine Mitschuld. Ibarra trug einen Bericht ohne Unterschrift. Braga trug eine Warnung, langsam wie immer.
 
-Mara hatte Lina erlöst, wie sie es verlangt hatte. Wenn du den Punkt *Cube für Linas Familie* notiert hast, hatte Mara selbst die Kapsel für June und die Familie gerettet; wenn nicht, hatten Denis und Selin sie nach Maras anderer Entscheidung zu June geholt. Gespeichert blieb sie ohne Lizenz, keine Auferstehung, nur ein Nicht-Vergessen mit Namen. Sela hatte recht gehabt und trotzdem geholfen und trotzdem zugesehen.
+Mara hatte Lina erlöst, wie sie es verlangt hatte. Die Kapsel war bei June. Gespeichert blieb sie ohne Lizenz, keine Auferstehung, nur ein Nicht-Vergessen mit Namen. Sela hatte recht gehabt und trotzdem geholfen und trotzdem zugesehen.
 
 Der nächste Befehl kam noch am Morgen: Unterschrift, Preis, Tomas, Denis, Rüstung. Denis las die Namen. June hielt die Kapsel warm. Sela schickte keine Nachricht, was bei Sela eine Nachricht war.
 
@@ -844,9 +844,9 @@ Der nächste Befehl kam noch am Morgen: Unterschrift, Preis, Tomas, Denis, Rüst
 
 ## 168
 
-Der Morgen kam über Porto Azul wie eine Postkarte, die jemand mit nassen Fingern angefasst hatte. Die Klinik stand noch. Die enge Tür stand offen. Die Linie zog zum Hafen, und Lina Park stand auf der Liste, nicht als Person, mit Namen.
+Der Morgen kam über Porto Azul wie eine Postkarte, die jemand mit nassen Fingern angefasst hatte. Die Klinik stand noch. Die Tür stand offen. Die Linie zog zum Hafen, und Lina Park stand auf der Liste, nicht als Person, mit Namen.
 
-Mara stand vor der Rüstung, die im Morgenlicht schön war, wie ein Sarg, der gut sitzt, wie Lina gesagt hatte. Sie berührte die Brustplatte, dann die Tasche, in der die Dienstmarke ihres Vaters lag. „Morgen“, sagte sie leise, als wäre es ein Befehl an sich selbst. „Unterschrift.“
+Mara stand vor der Rüstung, die im Morgenlicht schön war, wie ein Sarg, der gut sitzt, wie Lina gesagt hatte. Sie berührte die Brustplatte. „Morgen“, sagte sie leise, als wäre es ein Befehl an sich selbst. „Unterschrift.“
 
 Sela stand links von ihr, wie am Kai, wie an der Klinik, wie an der Linie. „Dann gehen wir als Zeugen“, sagte sie. „SSS als Beobachterin, du als Mensch, Denis mit dem Buch, June mit der Kapsel. Und wenn ein Bericht Lina nachrangig nennt, sagen wir ihren Namen laut, bevor jemand ihn löscht.“
 

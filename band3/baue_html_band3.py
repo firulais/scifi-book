@@ -111,8 +111,11 @@ def roman3(figuren):
         akte.append(H.details(H.esc(titel) + H.lesezeit_span('band3/manuskript', nr), spotify(nr) + figuren_akt(akt_figuren) + "".join(abschnitte) + H.pseudo_mission(3, nr), offen=(nr == 1)))
     erst = H.erst_register_links(H.md_html((ROOT/"band3/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
     zustand = H.ZUSTAND_PLATZHALTER  # ZB-01, app.js baut das Blatt
+    kopf1=(ROOT/"band3/manuskript/akt1.md").read_text(encoding="utf-8").split("## 1")[0]
+    was=re.search(r"## Was bisher geschah\n(.*)",kopf1,re.S)
+    was_html=H.details("Was bisher geschah",H.md_html(was.group(1)),offen=True) if was else ""
     inhalt = (H.figure("assets/img/titel-two-lieutenants.webp", "Titelbild Two Lieutenants · Mara zwischen Lucia und Tobias, die Liste auf dem Tisch.")
-      + '<div class="lesespalte">' + "".join(akte) + H.details("Zustandsblatt", zustand, id_="zustandsblatt") + H.details("Erstvorkommen-Register", erst) + "</div>"
+      + '<div class="lesespalte">' + was_html + "".join(akte) + H.details("Zustandsblatt", zustand, id_="zustandsblatt") + H.details("Erstvorkommen-Register", erst) + "</div>"
       + H.FIGUR_SCRIPT.replace("__FIGUREN__", json.dumps(figuren, ensure_ascii=False)))
     html = H.seite("Two Lieutenants — Roman Band 3", "280 Abschnitte in fünf Akten auf der La Vuelta. Mara Voss und die Liste mit zwei Lieutenants. Entscheidungen sind Links, Würfel verändern nur die Missionslage.", inhalt, "roman3.html")
     html = html.replace("Band 1 ·", "Band 3 ·").replace("Open or Burn</a>", "Two Lieutenants</a>")

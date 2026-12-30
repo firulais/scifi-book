@@ -2,7 +2,15 @@
 
 *Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Lage an Bord — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+
+## Was bisher geschah
+
+Mara Voss, Leutnantin bei PanOceania — kurz PanO —, hat in Porto Azul und auf Shinju gelernt, dass ein Einsatzbericht Menschen verschwinden lassen kann, wenn er sie nur als Verluste, Ziele oder Aktenzeichen führt. Darum führt sie eine Gedenkliste und spricht Namen aus, auch wenn ihre Vorgesetzten lieber Zahlen hätten. Denis Adeyemi, Familienvater und ihr zweiter Mann, schreibt Namen in ein Papierbuch, weil Papier nicht per Befehl gelöscht werden kann. Lina Park ist jünger und ehrlicher, als es ihr guttut; June wartet zu Hause auf Nachrichten von ihr, die nicht wie Grabsteine klingen. Zu Hause wartet auch Maras Bruder Tomas, dessen linke Hand zittert und dessen Behandlung weiterläuft, ob Mara da ist oder nicht.
+
+Yara Solano kennt Mara aus früheren Einsätzen und weiß, dass sie Namen liest. Yaras kleiner Sohn Noa ist krank gewesen; um seine Behandlung, seinen Cube — den Speicher seiner Persönlichkeit — und knappes Silk, den Stoff für reparierte oder neue Körper, gibt es Akten, Schulden und Entscheidungen anderer Leute. Yara hat Mara deshalb schon einmal vertraut, als Vertrauen gefährlich war. Jetzt schickt sie ihr eine neue Liste, nicht über einen Dienstkanal und nicht im Auftrag von PanO.
+
+Über allem stehen zwei Mächte: **ALEPH**, die große künstliche Intelligenz, die für große Teile der Menschlichen Sphäre Daten, Sicherheit und Entscheidungen mitverwaltet, und **O-12**, die überstaatliche Ordnung, die zwischen den Mächten vermittelt, Regeln setzt und Verstöße verfolgt. Wer eine Akte besitzt, kann ALEPH oder O-12 damit füttern. Wer einen Namen kennt, muss erst entscheiden, ob er ihn verrät.
 
 ## 1
 
@@ -19,6 +27,12 @@ Mara las es zweimal, dann ein drittes Mal, langsamer, wie man eine Rechnung lies
 **Nomads** — locker erklärt waren das die Leute, die in drei riesigen Mutterschiffen durch die Menschliche Sphäre zogen, statt sich von PanOceania, Yu Jing oder sonst wem regieren zu lassen: Händler, Flüchtlinge, Künstler, Söldner, Gläubige, Diebe, Familien, oft alles in einer Person und manchmal alles an einem Küchentisch.
 
 **Alguacil** und **Moderator** standen in der Liste wie zwei verschiedene Antworten auf dieselbe Frage, wer an Bord für Ordnung sorgte, wenn alle durcheinanderredeten: Die Alguaciles kamen vom Schiff der Arbeiter und Soldaten, Militärpolizei mit Werkzeugkasten-Mentalität, die einen Streit lieber schlichtete, als ihn zu gewinnen. Die Moderatoren gehörten zum Schiff der Künstler und Gläubigen, wo Ordnung zwischen Exzentrikern und Betenden selten mit einem Befehl anfing und fast nie mit einem endete. Dass beide einen Lieutenant stellten, war keine Höflichkeit. Es war ein Eingeständnis, dass keiner dem anderen traute.
+
+**Punkte und SWC** waren die kalte Buchhaltung hinter solchen Listen: Punkte maßen, wie viel Ausbildung, Ausrüstung und Kampfkraft ein Team insgesamt auf die Waage brachte; 300 waren hier die Obergrenze. SWC begrenzte zusätzlich die schweren und besonders gefährlichen Waffen. 6,5 statt der erlaubten 6 hieß also nicht bloß „eine Waffe zu viel“, sondern: Jemand hatte bewusst eine Grenze überschritten, damit dieses Team eine Chance bekam, die ein legales Team nicht gehabt hätte.
+
+**Lieutenant** stand in der Liste als englische Funktionsbezeichnung für die Person, die im Einsatz befahl und dafür geradestand. In der Erzählung heißt Mara deshalb Leutnantin, Lucia ebenfalls Leutnantin und Tobias Leutnant; die Liste aber benutzt *Lieutenant* wie ein Etikett. Zwei solcher Etiketten bedeuteten zwei Befehlswege — und im Zweifel zwei Menschen, die einander widersprechen durften.
+
+Bei Ruth stand **MULTI Sniper**: ein vielseitiges Scharfschützengewehr, mit dem eine erfahrene Schützin auf unterschiedliche Entfernungen und Ziele reagieren konnte. Allein in Gruppe drei war Ruth damit nicht bloß „die Scharfschützin“, sondern die Person, die aus der Distanz sehen, warnen und im schlimmsten Fall entscheiden musste, ohne dass jemand neben ihr stand.
 
 „Vierzehn“, sagte Tomas von der Tür her. Er stand da im Unterhemd, die linke Hand am Türrahmen, das Zittern klein und ehrlich. „Du hast laut gezählt. Das tust du nur bei Toten oder bei Geld.“
 
@@ -60,7 +74,7 @@ Yara nahm beim zweiten Klingeln ab, mit Noa auf dem Arm und einem Fleck auf dem 
 
 „Dann liest jemand anderes die Liste. Tunguska, sagt Elena. Die lesen keine Namen. Die lesen Preise.“ Noa gähnte. Yara wurde leise. „Bitte. Nicht für PanO. Für die vierzehn.“
 
-**Cube** hieß das kleine Ding in jedem Menschen, das speicherte, wer er war — Erinnerungen, Muster, das, was von einer Person übrig blieb, wenn der Körper es nicht tat. Ein totes Cube-Signal hieß deshalb nicht einfach tot; es hieß, dass selbst die Hoffnung auf Rückkehr keinen Anschluss mehr fand. Und **Tunguska**, das dritte Nomaden-Mutterschiff, war der Ort, an dem solche Hoffnungen als Akten lagen: Daten, Schulden, Preise, kühl verwaltet von Leuten, die nie vergaßen und selten vergaben.
+**Cube** hieß das kleine Ding in jedem Menschen, das speicherte, wer er war — Erinnerungen, Muster, das, was von einer Person übrig blieb, wenn der Körper es nicht tat. Ein totes Cube-Signal hieß deshalb nicht einfach tot; es hieß, dass selbst die Hoffnung auf Rückkehr keinen Anschluss mehr fand. Und **Tunguska**, das dritte Nomads-Mutterschiff, war der Ort, an dem solche Hoffnungen als Akten lagen: Daten, Schulden, Preise, kühl verwaltet von Leuten, die nie vergaßen und selten vergaben.
 
 Mara sah auf die Zeilen. Lucia. Tobias. Ruth, allein in Gruppe drei. „Ich komme“, sagte sie. „Aber ich lüge Elena nicht an, wer ich bin.“
 
@@ -78,7 +92,7 @@ Denis Adeyemi hörte sich die Namen im Flur an, das Papierbuch unter dem Arm, di
 
 Aisha lehnte im Türrahmen, Krankenschwester, Nachtdienst in den Augen, und hörte zu, ohne so zu tun, als ginge sie das nichts an. „Ihr fahrt wieder“, sagte sie. Es war keine Frage.
 
-„Vielleicht. Auf ein Nomaden-Schiff. Als Gäste.“
+„Vielleicht. Auf ein Nomads-Schiff. Als Gäste.“
 
 „Gäste mit Waffen im Schrank, nehme ich an.“ Aisha sah Denis an. „Du nimmst das Buch mit. Und du schreibst mir, was du isst. Wenn Elena Köchin ist, will ich wissen, ob sie besser kocht als ich.“
 
@@ -91,8 +105,6 @@ Denis klappte das Buch zu. „293 Punkte, Mara. Sieben fehlen. Weißt du, was si
 „Du weißt schon wieder mehr, als in der Datei steht.“
 
 „Ich weiß, wie Menschen Listen machen. Sie streichen sich zuletzt.“
-
-Lucia Ferrer erinnerte sich an die Schiffsakten von Wotan, an ein Sprungtor, Daten und Verrat als Währung der Nomads. Eine Liste mit vierzehn Namen und zwei Lieutenants passte in diese Tradition wie ein falscher Schlüssel in ein bekanntes Schloss. Mario hatte das gewusst. Darum war er verschwunden.
 
 **[Weiter → 7]**
 
@@ -108,7 +120,7 @@ Lina tippte auf Ruth Kaminski. „Die da. Allein. MULTI Sniper. Wenn ich eine Li
 
 „June?“ fragte Mara.
 
-„June sagt, ich soll aufhören, Abschiede zu proben, und anfangen, Nachrichten zu schreiben, die nicht klingen wie Grabsteine.“ Lina lächelte kurz, dann wurde sie ernst. „Mara. Wenn wir da hingehen, sind wir PanO an Bord eines Nomaden-Schiffs. Die werden uns hassen, bevor wir den Mund aufmachen. Manche mit Grund.“
+„June sagt, ich soll aufhören, Abschiede zu proben, und anfangen, Nachrichten zu schreiben, die nicht klingen wie Grabsteine.“ Lina lächelte kurz, dann wurde sie ernst. „Mara. Wenn wir da hingehen, sind wir PanO an Bord eines Nomads-Schiffs. Die werden uns hassen, bevor wir den Mund aufmachen. Manche mit Grund.“
 
 „Ich weiß.“
 
@@ -148,7 +160,7 @@ Elena Quintana schickte die Liste um 03:11 Uhr ab, aus der Küche der *La Vuelta
 
 Sie hatte Marios Handschrift kopiert, Zeile für Zeile, weil seine Originaldatei in einem Quartierbuch steckte, das sie nicht anrührte, noch nicht, nicht solange sie hoffen konnte, dass er durch die Tür kam und sagte: *Elena, du hast meine Suppe versalzen*, wie früher, wenn sie noch in einer Kabine lebten und nicht in zwei, die nur eine Wand trennte und ein ganzes Leben.
 
-Vierzehn Namen. Sie kannte jeden. Lucia, die zu laut lachte und ihre Tochter durch die Messe jagte. Tobias, der betete, ohne die Lippen zu bewegen. Ruth, die älter war als alle und jünger aussah, wenn sie durchs Zielfernrohr sah. Mario hatte sie bezahlt, aus eigener Tasche und aus der Schiffskasse, und Elena hatte die Quittungen gesehen und nichts gesagt, weil Ehe manchmal hieß, die Lügen des anderen zu kennen und trotzdem Suppe zu kochen.
+Vierzehn Namen. Sie kannte jeden. Lucia, die zu laut lachte und ihre elfjährige Tochter Nina durch die Messe jagte; Carmen, deren zehnjährige Tochter Alba fast immer in Ninas Nähe blieb, weil beide Mädchen an Bord lebten und einander wie Schwestern behandelten. Tobias, der betete, ohne die Lippen zu bewegen. Ruth, die älter war als alle und jünger aussah, wenn sie durchs Zielfernrohr sah. Mario hatte sie bezahlt, aus eigener Tasche und aus der Schiffskasse, und Elena hatte die Quittungen gesehen und nichts gesagt, weil Ehe manchmal hieß, die Lügen des anderen zu kennen und trotzdem für ihn zu kochen.
 
 „Du schickst sie an PanO“, sagte eine Stimme von der Tür. Inés Duarte, Moderatorin, trockener Humor, eine Tasse in der Hand, ihre Mutter schlief zwei Decks tiefer. „Das ist entweder mutig oder das Gegenteil von mutig. Ich entscheide mich später.“
 
@@ -162,13 +174,13 @@ Vierzehn Namen. Sie kannte jeden. Lucia, die zu laut lachte und ihre Tochter dur
 
 ## 7
 
-Ibarra rief an, bevor Mara ihn anrufen konnte, was bedeutete, dass jemand in seinem Stab die Nacht über Listen las, die nicht für ihn bestimmt waren, oder dass Ibarra einfach wusste, wie Mara tickte, was schlimmer war.
+Ibarra rief an, bevor Mara ihn anrufen konnte. Elenas Einladung war also nicht nur an Mara gegangen: Eine Kopie musste über die Hafenbehörde in seinem Stab gelandet sein — oder Ibarra hatte Yaras Nachricht abfangen lassen. Beides sagte mehr über PanO als über Elena.
 
-„Voss. Ich höre, du willst auf ein Nomaden-Schiff.“
+„Voss. Ich höre, du willst auf ein Nomads-Schiff.“
 
 „Guten Morgen, Hauptmann. Ich höre, Sie hören zu viel.“
 
-„Dafür werde ich bezahlt. Fürs Zuhören und fürs Wegsehen, in dieser Reihenfolge.“ Eine Pause, Papier raschelte. „*La Vuelta*. Kapitänin Solana Reyes. Bakunin-, Corregidor- und Tunguska-Leute an Bord, was ungefähr so stabil ist wie ein Tisch mit drei Beinen auf einem Schiff. Elena Quintana hat dich eingeladen. Mario Quintana ist verschwunden. Und irgendwo in dieser Geschichte steht ein Tunguska-Datenkern, von dem ich offiziell nichts weiß.“
+„Dafür werde ich bezahlt. Fürs Zuhören und fürs Wegsehen, in dieser Reihenfolge.“ Eine Pause, Papier raschelte. „*La Vuelta*. Kapitänin Solana Reyes. Bakunin-, Corregidor- und Tunguska-Leute an Bord, was ungefähr so stabil ist wie ein Tisch mit drei Beinen auf einem Schiff. Elena Quintana hat dich eingeladen. Mario Quintana ist verschwunden. Und in einem versiegelten Frachtraum der *La Vuelta* steht ein Tunguska-Datenkern, von dem ich offiziell nichts weiß.“
 
 **Bakunin** war, locker gesagt, das Mutterschiff der Künstler, Gläubigen, Exzentriker und Reverendinnen, wo man seine Seele, seinen Körper und seine Meinung gleichermaßen ernst nahm und wo eine Priesterin mit einer Waffe kein Widerspruch war, sondern ein Berufsbild.
 
@@ -236,7 +248,7 @@ Die Antwort kam sofort: *Gut. Lügner schmecken nach nichts. Wann?*
 
 „Politik tötet Leute“, sagte Denis und schrieb Elenas Satz in sein Buch, Wort für Wort, weil er Sätze sammelte wie andere Leute Münzen. „Aber Suppe rettet sie manchmal. Das ist keine schlechte Bilanz.“
 
-Mara dachte an Yara, die gesagt hatte, Elena traue keinem. Sie dachte an Mario, den Mann, der sich gestrichen hatte. Sie dachte an vierzehn Namen und eine Küche, in der ein fünfzehnter Teller stand, von dem sie nichts wusste und den sie sich trotzdem vorstellen konnte, weil sie selbst einen Bruder hatte, für den sie immer zu viel kochte.
+Mara dachte an Yara, die gesagt hatte, Elena traue keinem, und an Mario, den Mann, der sich gestrichen hatte. Vierzehn Namen, ein leerer Platz — und sie selbst kochte zu Hause immer zu viel für Tomas.
 
 *Heute Abend*, schrieb sie. *Wir helfen beim Abwasch.*
 
@@ -256,7 +268,7 @@ Denis handelte die Bedingungen aus, wie er alles aushandelte: mit Papier, Geduld
 
 „Und was geben wir?“
 
-„Wir geben unsere Namen. Richtig ausgesprochen, mit Familie dahinter. Ich bin Denis, Aishas Mann, Vater von drei Kindern, die mich für einen Helden halten, weil sie mich noch nie beim Abwasch gesehen haben. Du bist Mara, Tomas' Schwester. Lina ist Lina, June wartet auf Nachrichten, die nicht wie Grabsteine klingen.“ Er klappte das Buch zu. „Nomads misstrauen Uniformen, Mara. Zu Recht, oft genug. Aber sie respektieren Leute, die sagen, wer zu Hause auf sie wartet. Das ist eine Währung, die auf jedem Schiff gilt.“
+„Wir geben unsere Namen. Richtig ausgesprochen, mit Familie dahinter. Ich bin Denis, Aishas Mann, Vater von drei Kindern, die mich für einen Helden halten, weil sie mich noch nie beim Abwasch gesehen haben. Du bist Mara, Tomas' Schwester. Lina ist Lina, June wartet auf Nachrichten, die nicht wie Grabsteine klingen.“ Er klappte das Buch zu. „Die Nomads misstrauen Uniformen, Mara. Zu Recht, oft genug. Aber sie respektieren Leute, die sagen, wer zu Hause auf sie wartet. Das ist eine Währung, die auf jedem Schiff gilt.“
 
 „Und wenn sie uns trotzdem hassen?“
 
@@ -290,11 +302,11 @@ Noa hielt einen Klotz hoch. „Mara! Schiff!“
 
 ## 12
 
-„PanO an Bord.“ Lucia Ferrer sagte es in der Messe der *La Vuelta*, laut genug, dass die Töpfe es hörten. „Mario ist weg, und wir holen uns eine PanO-Offizierin ins Haus, damit sie unsere Namen liest. Was kommt als Nächstes? Ein Formular fürs Atmen?“ Sie standen hinter ihr und sagten nichts, was auf diesem Schiff schon eine Entscheidung war.
+„PanO an Bord.“ Lucia Ferrer sagte es in der Messe der *La Vuelta*, laut genug, dass die Töpfe es hörten. „Mario ist weg, und wir holen uns eine PanO-Offizierin ins Haus, damit sie unsere Namen liest. Was kommt als Nächstes? Ein Formular fürs Atmen?“ Bruno starrte in seinen Becher, Nadia hielt ausnahmsweise den Mund, und Carmen zog ihre zehnjährige Alba näher an sich, ohne den Blick von Lucia zu nehmen. Ihr Schweigen war auf diesem Schiff schon eine Entscheidung.
 
 „Elena hat sie gerufen“, sagte Tobias Rehn, ruhig, die Hände um eine Tasse, die längst leer war. „Nicht du. Nicht ich. Elena. Das sollte uns zu denken geben.“
 
-„Mir gibt zu denken, dass wir zwei Lieutenants sind, Tobias. Zwei. Mario hat uns beide auf eine Liste gesetzt, als wüsste er, dass wir uns nicht einigen. Und jetzt kommt eine Fremde und liest uns wie ein Urteil.“ Lucia, achtunddreißig, Alguacil, Sarkasmus als Muttersprache, sah sich um: Bruno, ihr Ex, der so tat, als hörte er nicht zu, und jede Silbe hörte. Nadia, die zu laut lachte, wenn sie Angst hatte. Carmen mit dem kaputten Knie und der Tochter auf dem Schoß. „Meine Leute essen hier. Meine Tochter schläft zwei Decks tiefer. Ich lasse keine PanO entscheiden, wer wir sind.“
+„Mir gibt zu denken, dass wir zwei Lieutenants sind, Tobias. Zwei. Mario hat uns beide auf eine Liste gesetzt, als wüsste er, dass wir uns nicht einigen. Und jetzt kommt eine Fremde und liest uns wie ein Urteil.“ Lucia, achtunddreißig, Alguacil, Sarkasmus als Muttersprache, sah sich um: Bruno, ihr Ex, der so tat, als hörte er nicht zu, und jede Silbe hörte. Nadia, die zu laut lachte, wenn sie Angst hatte. Carmen mit dem kaputten Knie und Alba an ihrer Seite. „Meine Leute essen hier. Nina, meine Elfjährige, schläft zwei Decks tiefer, Alba gleich nebenan. Ich lasse keine PanO entscheiden, wer wir sind.“
 
 „Sie entscheidet nicht“, sagte Tobias. „Sie liest. Das ist der Unterschied, den Mario kannte. Du führst die Menschen, Lucia. Ich darf den Abbruch befehlen. So hat er es gewollt. Zwei Befehle, damit keiner von uns allein in den Tod marschiert, den der andere nicht gesehen hat.“
 
@@ -310,7 +322,7 @@ Lucia nahm den Löffel. Tobias auch. Der Streit war nicht vorbei. Er war nur ver
 
 ## 13
 
-Die *La Vuelta* roch nach Öl, Kaffee, Gewürzen und Menschen, die auf engem Raum lebten und sich trotzdem nicht aufgegeben hatten. Mara roch es, sobald die Schleuse sich öffnete: Werkstatt, Küche, Wäsche, ein Kind, das irgendwo weinte und sofort getröstet wurde, Musik aus einer Kabine, ein Gebet aus einer anderen. Die anderen kamen hinter ihr durch die Schleuse, Gesichter, die sie noch nicht persönlich kannte.
+Die *La Vuelta* roch nach Öl, Kaffee, Gewürzen und Menschen, die auf engem Raum lebten und sich trotzdem nicht aufgegeben hatten. Mara roch es, sobald die Schleuse sich öffnete: Werkstatt, Küche, Wäsche, Nina und Alba, die hinter einer Kiste stritten und sich im nächsten Satz wieder vertrugen, Musik aus einer Kabine, ein Gebet aus einer anderen. Denis kam hinter Mara durch die Schleuse, das Papierbuch fest unter dem Arm; Lina folgte ihm und sah sich so offen um, dass Solana es bemerken musste.
 
 Solana Reyes wartete an der Schleuse, flankiert von einer Frau mit grauen Strähnen und einem Blick, der Mara von den Stiefeln bis zum Scheitel maß und offenbar beschloss, dass sie noch nicht verloren war: Elena Quintana.
 
@@ -318,7 +330,7 @@ Solana Reyes wartete an der Schleuse, flankiert von einer Frau mit grauen Sträh
 
 Mara legte ihre Waffe in den Schrank. Denis auch. Lina zögerte eine Sekunde, dann auch sie, mit einem Gesicht, als gäbe sie einen Teil ihrer Wirbelsäule ab. Ein Alguacil versiegelte den Schrank, beide Seiten sahen zu, ein kleines Ritual des Misstrauens, ehrlich vollzogen.
 
-**Alguacil** hieß, locker erklärt, die Militärpolizei und das Rückgrat von Corregidor: Leute in Orange und Grau, die Schiffe bewachten, Streits schlichteten, Kinder kannten und wussten, dass Ordnung nicht aus Befehlen bestand, sondern daraus, dass alle am Abend noch miteinander essen konnten.
+**Alguacil** hieß, locker erklärt, die Militärpolizei und das Rückgrat von Corregidor: Leute in Orange und Grau, die Schiffe bewachten, Streits schlichteten und wussten, dass Ordnung nicht aus Befehlen bestand, sondern daraus, dass alle am Abend noch miteinander essen konnten.
 
 „Willkommen“, sagte Elena. Nicht freundlich. Nicht unfreundlich. Wie eine Köchin, die einen neuen Topf prüft. „Ihr seid dünn. Alle PanO sind dünn, als würde euch die Vorschrift das Essen verbieten.“
 
@@ -333,8 +345,8 @@ Mara legte ihre Waffe in den Schrank. Denis auch. Lina zögerte eine Sekunde, da
 Mara musste entscheiden, wem sie zuerst folgte, in diesem Schiff, das kein Einsatzgebiet war, sondern ein Zuhause mit zu vielen Schulden.
 
 **[1]** Elena in die Küche folgen und dort anfangen, wo die Macht sitzt. [Beziehung: Elena +1; Information: Küche] → 14
-**[2]** Lucia Ferrer aufsuchen, den ersten Lieutenant, und sich ihrem Sarkasmus stellen. [Beziehung: Lucia; Ruf: ehrlich] → 15
-**[3]** Tobias Rehn in der Kapelle suchen, den zweiten Lieutenant, das Gewissen. [Information: Abbruch-Befehl; Beziehung: Tobias] → 16
+**[2]** Lucia Ferrer aufsuchen, die erste Leutnantin, und sich ihrem Sarkasmus stellen. [Beziehung: Lucia; Ruf: ehrlich] → 15
+**[3]** Tobias Rehn in der Kapelle suchen, den zweiten Leutnant, das Gewissen. [Information: Abbruch-Befehl; Beziehung: Tobias] → 16
 **[4]** Ruth Kaminski finden, die allein in Gruppe drei steht. [Information: Gruppe 3; Beziehung: Ruth] → 17
 **[5]** Zweite Sicht: Bruno und Carmen beobachten die Ankunft und zählen, was PanO kostet. [Information: Besatzung, unbewusst] → 18
 
@@ -366,13 +378,13 @@ Lucia Ferrer fand Mara, nicht umgekehrt, im Korridor zur Werkstatt, mit einem Sc
 
 „Leutnantin Voss. PanO. Unsere Leserin.“
 
-„Lucia Ferrer. Lieutenant. Gruppe eins.“
+„Lucia Ferrer. Leutnantin. Gruppe eins.“
 
-„Oh, sie kann lesen. Mario wäre stolz.“ Lucia lehnte sich an die Wand, achtunddreißig, müde Augen, ein Foto ihrer Tochter an der Werkzeugkiste, das sie nicht versteckte. „Hören Sie zu, Voss. Meine Leute sind keine Zeilen. Bruno ist mein Ex, ein guter Schütze und ein schlechter Verlierer, er will Versöhnung, ich will meine Ruhe, und wir essen trotzdem am selben Tisch, weil unsere Tochter das so will. Nadia schuldet Geld für den Cube ihrer Mutter und lacht zu laut, damit niemand ihre Angst hört. Carmen hat ein kaputtes Knie und ein Herz, das zu groß für ihre Rüstung ist. Wenn Sie das in einen Bericht schreiben, schreiben Sie es richtig oder gar nicht.“
+„Oh, sie kann lesen. Mario wäre stolz.“ Lucia lehnte sich an die Wand, achtunddreißig, müde Augen, ein Foto ihrer elfjährigen Nina an der Werkzeugkiste, das sie nicht versteckte. „Hören Sie zu, Voss. Meine Leute sind keine Zeilen. Bruno ist mein Ex, ein guter Schütze und ein schlechter Verlierer, er will Versöhnung, ich will meine Ruhe, und wir essen trotzdem am selben Tisch, weil unsere Nina das so will. Nadia schuldet Geld für den Cube ihrer Mutter und lacht zu laut, damit niemand ihre Angst hört. Carmen hat ein kaputtes Knie, ihre zehnjährige Alba an Bord und ein Herz, das zu groß für ihre Rüstung ist. Wenn Sie das in einen Bericht schreiben, schreiben Sie es richtig oder gar nicht.“
 
 „Ich schreibe keinen Bericht. Noch nicht.“
 
-„Noch nicht. Das ist der ehrlichste Satz, den eine PanO je zu mir gesagt hat.“ Lucia stieß sich von der Wand ab. „Mario hat mich zur Lieutenant gemacht, weil ich die Menschen führe. Tobias darf abbrechen. Wissen Sie, was das heißt? Es heißt, Mario wusste, dass ich zu weit gehen würde, wenn es um meine Leute geht. Er hat mir ein Gewissen an die Seite gestellt, das nicht meins ist. Kluger Mann. Verschwundener Mann.“
+„Noch nicht. Das ist der ehrlichste Satz, den eine PanO je zu mir gesagt hat.“ Lucia stieß sich von der Wand ab. „Mario hat mich zur Leutnantin gemacht, weil ich die Menschen führe. Tobias darf abbrechen. Wissen Sie, was das heißt? Es heißt, Mario wusste, dass ich zu weit gehen würde, wenn es um meine Leute geht. Er hat mir ein Gewissen an die Seite gestellt, das nicht meins ist. Kluger Mann. Verschwundener Mann.“
 
 „Sie vermissen ihn.“
 
@@ -386,7 +398,7 @@ Die Kapelle der *La Vuelta* war ein umgebauter Lagerraum mit einem Fenster, das 
 
 Tobias Rehn saß in der ersten Reihe, die Hände gefaltet, nicht betend, nur still. Er sah auf, als Mara eintrat, und nickte zu dem Stuhl neben sich, als wäre sie erwartet worden und als wäre das kein Grund zur Aufregung.
 
-„Moderator Lieutenant“, sagte Mara leise. „Gruppe zwei.“
+„Moderator, Leutnant“, sagte Mara leise. „Gruppe zwei.“
 
 **Moderator** war, locker erklärt, die Militärpolizei von Bakunin: Leute, die Ordnung in einer Stadt aus Künstlern, Gläubigen und Exzentrikern hielten, oft mit mehr Geduld als Munition und mit dem Wissen, dass ein Streit um Glauben selten mit einem Befehl endete.
 
@@ -394,7 +406,7 @@ Tobias Rehn saß in der ersten Reihe, die Hände gefaltet, nicht betend, nur sti
 
 „Glauben Sie an Gott, Tobias?“
 
-„Ich glaube an Abbruch-Befehle. Und an Miriam, die mich verlassen hat, weil mein Glaube keine Kirche hatte und ihre zu viele. Und an Elena, die Suppe kocht, wenn Worte nicht reichen. Der Rest ist — unterwegs.“ Er lächelte, traurig und ohne Bitterkeit. „Sie sind PanO, Mara. An Bord sind Leute, die PanO für ihre Schulden, ihre Toten und ihre Papiere hassen. Manche mit Grund. Wenn Sie hier lesen wollen, lesen Sie auch das.“
+„Ich glaube an Abbruch-Befehle. Und an Miriam, die mich verlassen hat, weil mein Glaube keine Kirche hatte und ihre zu viele. Und an Elena, die kocht, wenn Worte nicht reichen. Der Rest ist — unterwegs.“ Er lächelte, traurig und ohne Bitterkeit. „Sie sind PanO, Mara. An Bord sind Leute, die PanO für ihre Schulden, ihre Toten und ihre Papiere hassen. Manche mit Grund. Wenn Sie hier lesen wollen, lesen Sie auch das.“
 
 „Das tue ich.“
 
@@ -424,11 +436,11 @@ Ruth Kaminski stand am Beobachtungsfenster des oberen Decks, das MULTI Sniper-Ge
 
 „Sie hat ihre Waffe abgegeben“, sagte Bruno Salas in der Werkstatt, zu Carmen Ruiz, die ihre Mobile-Brigada-Rüstung auf einem Ständer pflegte wie ein Pferd, das man liebte und das einen trotzdem abwarf.
 
-„Alle drei haben“, sagte Carmen. „Denis hat beim Abwasch geholfen, bevor er gefragt wurde. Lina hat Nadia nach dem Namen ihrer Mutter gefragt. Die Voss hat Elenas Suppe gegessen und nicht so getan, als wäre sie zu gut dafür.“
+„Alle drei haben“, sagte Carmen. „Denis hat beim Abwasch geholfen, bevor er gefragt wurde. Lina hat Nadia nach dem Namen ihrer Mutter gefragt. Die Voss hat Elenas Essen gegessen und nicht so getan, als wäre sie zu gut dafür.“
 
-„PanO bleibt PanO.“ Bruno, Lucias Ex, guter Schütze, schlechter Verlierer, wischte sich Öl von den Händen und sah auf das Foto, das Lucia an ihrer Werkzeugkiste hatte: ihre Tochter, lachend, mit Zahnlücke. „Mario hat uns bezahlt, Carmen. Alle vierzehn. Aus der Schiffskasse und aus seiner Tasche. Weißt du, was das heißt? Es heißt, wir schulden einem verschwundenen Mann unser Leben, und jetzt kommt eine PanO und liest die Rechnung.“
+„PanO bleibt PanO.“ Bruno, Lucias Ex, guter Schütze, schlechter Verlierer, wischte sich Öl von den Händen und sah auf das Foto, das Lucia an ihrer Werkzeugkiste hatte: Nina, elf, lachend, mit Zahnlücke. „Mario hat uns bezahlt, Carmen. Alle vierzehn. Aus der Schiffskasse und aus seiner Tasche. Weißt du, was das heißt? Es heißt, wir schulden einem verschwundenen Mann unser Leben, und jetzt kommt eine PanO und liest die Rechnung.“
 
-„Oder sie liest uns.“ Carmen richtete sich auf, das Knie knackte, sie fluchte liebevoll auf Gott, die Schwerkraft und den Hersteller ihrer Rüstung. „Meine Tochter schläft an Bord, Bruno. Wenn Tunguska die Akten verkauft — Schulden, Cube-Daten — dann steht mein Kind irgendwann auf einer Liste. Ich will, dass vorher jemand unsere Namen sagt. Auch wenn es eine PanO ist. Gerade dann. Damit sie weiß, wen sie verrät, wenn sie es tut.“
+„Oder sie liest uns.“ Carmen richtete sich auf, das Knie knackte, sie fluchte liebevoll auf Gott, die Schwerkraft und den Hersteller ihrer Rüstung. „Alba schläft an Bord, Bruno. Zehn Jahre alt. Wenn Tunguska die Akten verkauft — Schulden, Cube-Daten — dann steht mein Kind irgendwann auf einer Liste. Ich will, dass vorher jemand unsere Namen sagt. Auch wenn es eine PanO ist. Gerade dann. Damit sie weiß, wen sie verrät, wenn sie es tut.“
 
 Bruno schwieg. Dann: „Lucia hat sie zum Essen eingeladen.“
 
@@ -444,13 +456,13 @@ Bruno schwieg. Dann: „Lucia hat sie zum Essen eingeladen.“
 
 Das Abendessen in der Messe der *La Vuelta* war laut, eng und ehrlich wie ein Familienstreit, bei dem niemand gehen konnte, weil alle wussten, wo die Türen waren und dass dahinter nur der Weltraum wartete.
 
-Lucia saß am Kopf des Tisches, Tobias am anderen Ende, zwei Lieutenants, zwei Pole, und dazwischen vierzehn Menschen und drei Gäste, die versuchten, nicht wie Gäste auszusehen. Elena trug auf, Inés half, Pablo Reyes, jung und idealistisch, Solanas Neffe, sprang auf, um Stühle zu holen, als wäre Hilfsbereitschaft ein Beweis. Nadia lachte zu laut über einen Witz, den niemand gemacht hatte. Ilya Sorokin, Grenzer und Scharfschütze, schwieg und aß langsam, als wäre Essen ein Psalm, den man nicht falsch zitieren durfte. Carmen hatte ihre Tochter auf dem Schoß, die Mara ansah und fragte: „Bist du die PanO, die uns verhaftet?“
+Lucia saß am Kopf des Tisches, Tobias am anderen Ende — zwei Befehlswege, ein Tisch. Elena trug auf, Inés half ihr, Pablo holte Stühle, Nadia lachte zu laut über einen Witz, den niemand gemacht hatte, und Ilya aß schweigend. Nina, elf, saß bei Lucia, Alba, zehn, bei Carmen; beide Mädchen gehörten an Bord und beobachteten die Gäste genauer als die Erwachsenen. Alba saß neben ihrer Mutter, sah Mara an und fragte: „Bist du die PanO, die uns verhaftet?“
 
 **Grenzer** waren Bakunins Leute für die kalten Ränder: Scharfschützen und Grenzjäger, die man dorthin stellte, wo ein Schiff aufhörte und die Leere anfing. Sie warteten lange, schossen selten und trugen ihre Einsamkeit wie eine zweite Uniform. Ilya aß, als gehörte er noch immer an einen solchen Rand und nicht an einen Tisch voller Menschen, die ihn kannten.
 
 „Nein“, sagte Mara. „Ich bin die PanO, die Suppe isst und beim Abwasch hilft.“
 
-„Das sagen alle“, sagte das Kind, Elenas Satz, und die Messe lachte, und für einen Moment war es fast normal.
+„Das sagen alle“, sagte Alba, Elenas Satz, und die Messe lachte, und für einen Moment war es fast normal.
 
 Dann sagte Bruno, nicht laut, aber so, dass es jeder hörte: „Mario ist weg, und wir sitzen mit PanO am Tisch. Mein Vater hätte sich im Grab umgedreht, wenn er ein Grab hätte und nicht eine Akte bei Tunguska.“
 
@@ -474,7 +486,7 @@ Bruno starrte sie an. Dann, widerwillig, nahm er den Löffel. „Sie reden wie L
 
 „Bei dir auch nicht.“
 
-„Deshalb sind wir geschieden.“ Lucia grinste, ohne Freude, mit Gewohnheit. „Unsere Tochter sagt, wir streiten wie Leute, die sich noch lieben, aber zu stolz sind. Sie ist neun. Sie hat recht, und das ist das Schlimmste.“
+„Deshalb sind wir geschieden.“ Lucia grinste, ohne Freude, mit Gewohnheit. „Nina sagt, wir streiten wie Leute, die sich noch lieben, aber zu stolz sind. Sie ist elf. Sie hat recht, und das ist das Schlimmste.“
 
 Carmen lachte, Nadia lachte zu laut, Inés schob Brot über den Tisch wie einen Friedensvertrag. Mara aß und hörte zu: über Schulden, über eine Mutter, die zwei Decks tiefer schlief, über Ilya, der früher Mönch gewesen war und Psalmen falsch zitierte, über Rafael, den alle Nulo nannten, der alles sah und nichts sagte und Vera ansah, als wäre sie ein Fenster.
 
@@ -504,7 +516,7 @@ Tobias lächelte. Neben ihm saßen Miriam Kade, Reverend Healer, Ärztin und Pri
 
 „Und du heilst immer noch Leute, die du nicht leiden kannst“, sagte Tobias. „Das nennt man Berufung.“
 
-Céleste hob ihr Glas. „Auf Ex-Partner, die am selben Tisch sitzen und nicht schießen. Das ist die wahre Nomaden-Kultur.“
+Céleste hob ihr Glas. „Auf Ex-Partner, die am selben Tisch sitzen und nicht schießen. Das ist die wahre Nomads-Kultur.“
 
 Die Messe lachte. Mara lachte mit, und merkte, dass sie es ernst meinte.
 
@@ -536,7 +548,7 @@ Mara trocknete den letzten Teller. Das Wasser war kalt geworden. Sie blieb trotz
 
 Denis redete. Nicht wie ein Soldat, wie ein Vater, der an einem fremden Tisch saß und wusste, dass Kinder überall gleich waren: Sie testeten Erwachsene, bis einer ehrlich war.
 
-„Meine Älteste will studieren“, sagte er zu Carmen, deren Tochter ihm einen Löffel reichte wie ein Zepter. „Meine Jüngste braucht eine Behandlung, die mehr kostet, als ich verdiene. Aisha arbeitet Nachtschichten. Ich schreibe Namen in Papier, weil ich einmal eine Aufzeichnung gelöscht habe, weil es ein Befehl war. Seitdem traue ich keinem Speicher mehr, der sich löschen lässt.“
+„Meine Älteste will studieren“, sagte er zu Carmen, deren Alba ihm einen Löffel reichte wie ein Zepter. „Meine Jüngste braucht eine Behandlung, die mehr kostet, als ich verdiene. Aisha arbeitet Nachtschichten. Ich schreibe Namen in Papier, weil ich einmal eine Aufzeichnung gelöscht habe, weil es ein Befehl war. Seitdem traue ich keinem Speicher mehr, der sich löschen lässt.“
 
 Carmen sah ihn lange an. „Papier“, sagte sie. „Mario hatte ein Quartierbuch aus Papier. Er sagte, Papier lügt langsamer.“
 
@@ -576,7 +588,7 @@ Am nächsten Morgen lag die Liste auf dem Küchentisch, ausgedruckt auf Papier, 
 
 „293 Punkte“, sagte Lina. „300 wären erlaubt. Sieben fehlen. 6,5 SWC, eine halbe zu viel. Drei Gruppen. Zwei Lieutenants.“
 
-„Zähl nicht nur“, sagte Lucia, die mit Kaffee kam und ihrer Tochter, die sie in die Schule des Schiffs brachte, eine Klasse in einem umgebauten Lagerraum mit Fenstern zu den Sternen. „Frag, warum.“
+„Zähl nicht nur“, sagte Lucia, die mit Kaffee kam. Sie hatte Nina, elf, und Alba, zehn, gerade in die Schule des Schiffs gebracht, eine Klasse in einem umgebauten Lagerraum mit Fenstern zu den Sternen; beide Mädchen lebten an Bord und kannten jeden Korridor besser als die Erwachsenen. „Frag, warum.“
 
 „Warum eine Waffe zu viel?“, fragte Mara.
 
@@ -590,7 +602,9 @@ Elena stellte Tassen hin, zu viele, wie immer. „Heute“, sagte sie, „redet 
 
 „Ruth ist Gruppe drei“, sagte Ruth. „Ich führe mich selbst. Das war der Sinn.“
 
-In Tobias' Gruppe standen Namen, die Mara nur aus Akten kannte: ein **Sin-Eater**, Bakunins schwerer Schütze, der eine Stellung hielt, betete, zielte und die Schuld für den Schuss auf sich nahm, damit andere sie nicht tragen mussten. Und eine **Zero**, getarnte Aufklärerin und Saboteurin, die durch Korridore ging wie ein Gerücht und dort, wo Systeme stolz waren, ihre kleinen, bösen Überraschungen hinterließ. Beides waren Berufe für Menschen, die man rief, wenn Reden nicht mehr reichte — und die man danach am liebsten nicht fragte, wie es gewesen war.
+Gruppe zwei war, wie in §1 auf Marios Liste, Tobias' Gruppe: Pablo Reyes, Inés Duarte, Vera Antonova, Anselm Vogt, Céleste Arnaud und Miriam Kade. Anselm war der **Sin-Eater**, Bakunins schwerer Schütze, der eine Stellung hielt, betete, zielte und die Schuld für den Schuss auf sich nahm, damit andere sie nicht tragen mussten. Vera war die **Zero**, getarnte Aufklärerin und Saboteurin, die durch Korridore ging wie ein Gerücht und dort, wo Systeme stolz waren, ihre kleinen, bösen Überraschungen hinterließ. Miriam gehörte als Reverend-Healerin ebenfalls zu dieser Gruppe, Inés als Moderatorin, die ihre Mutter an Bord pflegte. Beides — Sin-Eater und Zero — waren Berufe für Menschen, die man rief, wenn Reden nicht mehr reichte.
+
+**O-12** war die überstaatliche Ordnung der Menschlichen Sphäre: kein einzelnes Reich wie PanOceania, sondern die Instanz, die Regeln setzte, zwischen Mächten vermittelte und Verstöße verfolgen konnte. **ALEPH** war die große künstliche Intelligenz, die für viele dieser Mächte Daten, Sicherheit und Entscheidungen mitverwaltete. Eine gestohlene Akte konnte deshalb bei Tunguska einen Preis haben, bei O-12 ein Verfahren auslösen und bei ALEPH in Berechnungen landen, die kein Mensch am Tisch je zu sehen bekam.
 
 Mara musste entscheiden, welche Gruppe sie zuerst als Menschen kennenlernte, nicht als Zeilen.
 
@@ -604,23 +618,23 @@ Mara musste entscheiden, welche Gruppe sie zuerst als Menschen kennenlernte, nic
 
 Gruppe eins war Corregidor in einem Korridor: Orange und Grau, Werkzeug, Kaffee, Sarkasmus als Dienstsprache.
 
-„Bruno Salas“, stellte Lucia vor, als wäre er ein Exponat. „Guter Schütze, schlechter Verlierer, mein Ex, Vater meiner Tochter, will Versöhnung.“
+„Bruno Salas“, stellte Lucia vor. „Guter Schütze, schlechter Verlierer, mein Ex, Ninas Vater, will Versöhnung.“
 
 „Ich will, dass wir reden“, sagte Bruno.
 
 „Wir reden. Das ist das Problem.“
 
-Nadia winkte, zu laut, zu fröhlich. Ilya Sorokin stand am Fenster, Grenzer, MULTI Sniper, Ex-Mönch, und sagte: „Der Herr ist mein Hirte, mir wird nichts mangeln, außer Schlaf und Munition.“
+Nadia winkte. Ilya Sorokin stand am Fenster, Grenzer und Ex-Mönch; sein MULTI Sniper lag zerlegt daneben, bereit für die Distanz, auf der er Menschen statt Ziele sah. Er sagte: „Der Herr ist mein Hirte, mir wird nichts mangeln, außer Schlaf und Munition.“
 
 „Falsch zitiert“, sagte Lucia.
 
 „Absicht. Gott kennt den Unterschied.“ Ilya sah Mara an. „Ich zittere nur nach dem Schuss, Leutnantin. Vorher bin ich ruhig. Das macht mich nützlich und krank zugleich.“
 
-Carmen Ruiz kam mit ihrer Rüstung auf einem Wagen, das Knie steif, die Tochter an der Hand. „Mobile Brigada“, sagte sie. „Schwere Rüstung, weiches Herz, kaputtes Knie. Mario hat mich bezahlt, damit ich meine Tochter nicht allein lasse, wenn es ernst wird. Das ist der Preis, Voss. Schreiben Sie das auf, wenn Sie schreiben.“
+Carmen Ruiz kam mit ihrer Rüstung auf einem Wagen, das Knie steif, Alba, zehn, an der Hand. „Mobile Brigada“, sagte sie. „Schwere Rüstung, weiches Herz, kaputtes Knie. Mario hat mich bezahlt, damit ich Alba nicht allein lasse, wenn es ernst wird. Das ist der Preis, Voss. Schreiben Sie das auf, wenn Sie schreiben.“
 
 **Mobile Brigada** war Corregidors schwere Infanterie, gepanzerte Frauen und Männer, die sich zwischen Feuer und die eigenen Leute stellten und Türen notfalls mit der Schulter öffneten. Die Rüstung machte sie nicht unverwundbar; sie machte sie nur zur ersten Adresse für alles, was andere töten sollte. Carmen trug ihre wie eine alte Ehe: schwer, vertraut und mit einem Knie, das bei jedem Wetterwechsel widersprach.
 
-Rafael Ibáñez, Nulo, saß in einer Ecke mit drei Bildschirmen und sah alles. „Tunguska schulde ich Geld“, sagte er, ohne aufzusehen. „Mario wusste es. Er hat mich trotzdem gesetzt. Entweder vertraut er mir oder er wollte mich in der Nähe haben, wo er mich sehen kann. Beides ist Liebe, auf Nomaden-Art.“
+Rafael Ibáñez, Nulo, saß in einer Ecke mit drei Bildschirmen und sah alles. „Tunguska schulde ich Geld“, sagte er, ohne aufzusehen. „Mario wusste es. Er hat mich trotzdem gesetzt. Entweder vertraut er mir oder er wollte mich in der Nähe haben, wo er mich sehen kann. Beides ist Liebe, auf Nomads-Art.“
 
 Lucia sah Mara an. „Gruppe eins. Menschen, keine Zeilen. Merken Sie sich das, wenn die Preise kommen.“
 
@@ -634,17 +648,17 @@ Gruppe zwei war Bakunin in der Kapelle und im Korridor davor: Schwarz, Weiß, Ro
 
 „Ich lerne Preise“, sagte Pablo stolz, als wäre es ein Fach.
 
-„Inés Duarte. Pflegt ihre Mutter an Bord, schießt ungern und gut.“
+„Inés Duarte, Gruppe zwei wie wir alle hier. Pflegt ihre Mutter an Bord, schießt ungern und gut.“
 
 „Ungern ist wichtig“, sagte Inés. „Wer gern schießt, sollte keine Waffe haben. Das ist meine ganze Theologie.“
 
-Vera Antonova stand im Schatten, Zero, Tarnung als Lebensart, und drehte einen fremden Knopf zwischen den Fingern, den sie irgendwo gefunden und behalten hatte, wie sie alles behielt, was andere verloren. „Rafael liebt mich“, sagte sie zu Mara, ohne Gruß. „Ich habe Angst vor Nähe. Das ist unsere Liste, kürzer als Marios und genauso illegal.“
+Vera Antonova, ebenfalls Gruppe zwei, stand im Schatten, Zero, Tarnung als Lebensart, und drehte einen fremden Knopf zwischen den Fingern, den sie irgendwo gefunden und behalten hatte, wie sie alles behielt, was andere verloren. „Rafael liebt mich“, sagte sie zu Mara, ohne Gruß. „Ich habe Angst vor Nähe. Das ist unsere Liste, kürzer als Marios und genauso illegal.“
 
 Anselm Vogt saß still, Sin-Eater, Mk12 auf den Knien, Neurokinetik wie ein zweites Nervensystem. „Ich warte beruflich“, sagte er. „Ich bete. Ich schieße, wenn der Schuss fällt. Manchmal fällt er nicht. Das ist dann auch eine Entscheidung, nur eine, die Gott und ich uns teilen.“
 
 **Sin-Eater** war, locker erklärt, ein Bakunin-Kämpfer, der Sünden auf sich nahm, indem er wartete, zielte und im richtigen Moment schoss — ein Beruf für Leute, die Schuld kannten und trotzdem, oder deshalb, ruhig blieben.
 
-Miriam und Céleste standen nebeneinander wie Rivalinnen und Freundinnen, was sie waren. „Gruppe zwei“, sagte Tobias. „Das Gewissen, die Gläubigen, die Jungen, die Wartenden. Mario hat uns gesetzt, damit jemand Nein sagen darf. Ich hoffe, ich muss es nicht. Ich fürchte, ich muss es.“
+Miriam Kade und Céleste Arnaud standen nebeneinander, beide Gruppe zwei, Rivalinnen und Freundinnen. „Mario hat uns gesetzt, damit jemand Nein sagen darf“, sagte Tobias. „Ich hoffe, ich muss es nicht. Ich fürchte, ich muss es.“
 
 **[Weiter → 31]**
 
@@ -674,7 +688,7 @@ Rafael „Nulo“ Ibáñez hatte eine Werkstatt, die aussah wie ein Gehirn von a
 
 „Sie sehen alles“, sagte Mara.
 
-„Ich sehe Daten. Menschen sind schwieriger. Vera zum Beispiel.“ Er tippte, ein Bildschirm zeigte Schiffsrouten, Schulden, Namen, die Mara nicht lesen wollte und musste. „Tunguska-Audit-Depot an Bord. Offiziell: Lager für geprüfte Akten. Inoffiziell: Schulden- und Cube-Akten von Nomadenfamilien, auch —“ Er hielt inne. „Auch Noa. Yaras Kind. Mario wusste es. Er wollte den Datenkern stehlen oder löschen, bevor Tunguska die Akten an PanO oder O-12 verkauft.“
+„Ich sehe Daten. Menschen sind schwieriger. Vera zum Beispiel.“ Er tippte, ein Bildschirm zeigte Schiffsrouten, Schulden, Namen, die Mara nicht lesen wollte und musste. „Tunguska-Audit-Depot an Bord. Offiziell: Lager für geprüfte Akten. Inoffiziell: Schulden- und Cube-Akten von Nomads-Familien, auch —“ Er hielt inne. „Auch Noa. Yaras Kind. Mario wusste es. Er wollte den Datenkern stehlen oder löschen, bevor Tunguska die Akten an PanO oder O-12 verkauft.“
 
 „Das ist der Einsatz“, sagte Mara leise. „Die Liste ist ein Team für einen Diebstahl.“
 
@@ -690,7 +704,7 @@ Mara sah auf die Bildschirme. Namen, Preise, Akten. Elena hatte recht: Jemand mu
 
 Die Krankenstation roch nach Desinfektion und Kerzenwachs, eine Mischung, die nur auf Bakunin-Schiffen Sinn ergab: Medizin und Glaube in einem Raum, beide mit scharfen Instrumenten.
 
-Miriam Kade untersuchte Carmens Knie, Hände ruhig, Zunge scharf. „Du läufst zu viel, du trägst zu schwer, du fluchst zu wenig, um den Schmerz ehrlich zu machen.“
+Miriam Kade, Reverend-Healerin aus Tobias' Gruppe zwei, untersuchte Carmens Knie, Hände ruhig, Zunge scharf. „Du läufst zu viel, du trägst zu schwer, du fluchst zu wenig, um den Schmerz ehrlich zu machen.“
 
 „Ich fluche liebevoll“, sagte Carmen.
 
@@ -702,7 +716,7 @@ Céleste Arnaud lehnte an der Wand, Reverend Moira, ODD wie ein Schleier aus Lic
 
 „Mario mochte Zeugen“, sagte Miriam. „Er wusste, dass allein niemand ehrlich bleibt. Tobias war mein Ex. Er betet ohne Kirche. Ich heile ohne Gewissheit. Céleste liebt ohne Entschuldigung. Wir sind alle unfertig, Leutnantin. Das ist der Zustand, in dem Gott uns findet, wenn er uns findet.“
 
-Anselm Vogt saß im Wartebereich, still, die Mk12 wie ein Gebetbuch auf den Knien. „Ich warte“, sagte er zu niemandem. „Das ist mein Dienst.“
+Anselm Vogt wartete im Wartebereich, die Mk12 auf den Knien. „Das ist mein Dienst“, sagte er zu niemandem.
 
 Mara dachte: Vierzehn Menschen. Jeder mit einem Preis, einer Schuld, einer Liebe. Tunguska würde das alles in Akten verwandeln, wenn niemand vorher die Namen sagte.
 
@@ -718,7 +732,7 @@ Solana rief sie auf die Brücke, nicht um zu befehlen, sondern um zu zeigen: Rou
 
 „Und der Datenkern?“
 
-Solana sah sie an. „Offiziell ein Audit-Depot. Inoffiziell eine Waffe. Tunguska lagert Akten an Bord, weil ein Nomaden-Schiff der letzte Ort ist, an dem PanO sucht — bis Elena eine PanO einlädt.“ Sie lächelte dünn. „Mario hat ein Team zusammengestellt, um den Kern zu stehlen oder zu löschen. Vierzehn Leute, zwei Lieutenants, eine Waffe zu viel. Er hat sie bezahlt. Dann hat er sich gestrichen und ist verschwunden. Entweder hat er Angst bekommen oder ein Gewissen. Bei Mario war das schwer zu unterscheiden.“
+Solana sah sie an. „Offiziell ein Audit-Depot. Inoffiziell eine Waffe. Tunguska lagert Akten an Bord, weil ein Nomads-Schiff der letzte Ort ist, an dem PanO sucht — bis Elena eine PanO einlädt.“ Sie lächelte dünn. „Mario hat ein Team zusammengestellt, um den Kern zu stehlen oder zu löschen. Vierzehn Leute, zwei Lieutenants, eine Waffe zu viel. Er hat sie bezahlt. Dann hat er sich gestrichen und ist verschwunden. Entweder hat er Angst bekommen oder ein Gewissen. Bei Mario war das schwer zu unterscheiden.“
 
 „Und Sie? Kapitänin?“
 
@@ -728,7 +742,7 @@ Mara musste entscheiden, wo sie nach Mario suchte: in der Küche, in der Werksta
 
 **[1]** Elena nach Marios Quartierbuch und den letzten Tagen fragen. [Information: Mario; Beziehung: Elena] → 32
 **[2]** Bruno und Carmen in der Werkstatt hören, wo Hände ehrlicher sind als Münder. [Information: Schiff; Beziehung: Bruno/Carmen] → 33
-**[3]** Ilya und Inés auf dem oberen Deck begleiten, Scharfschützen und Mütter. [Information: Besatzung; Ruf: Gast] → 34
+**[3]** Ilya und Inés auf dem oberen Deck begleiten, Scharfschütze und Pflegerin ihrer Mutter. [Information: Besatzung; Ruf: Gast] → 34
 **[4]** Pablo und Solana, Neffe und Tante, über Helden und Preise reden lassen. [Beziehung: Pablo/Solana; Information: Kapitänin] → 35
 **[5]** Zweite Sicht: Elena erinnert sich an Mario, bevor er sich strich. [Information: Mario/Elena, unbewusst] → 36
 
@@ -742,7 +756,7 @@ Mara musste entscheiden, wo sie nach Mario suchte: in der Küche, in der Werksta
 
 „Elena —“
 
-„Er hat alle bezahlt. Weißt du, was das heißt? Lucia für ihre Tochter. Nadia für den Cube ihrer Mutter. Rafael für seine Tunguska-Schulden. Carmen für ihr Knie und ihr Kind. Er hat Menschen gekauft, um sie zu retten. Das ist Mario: Er kann nicht helfen, ohne zu besitzen.“ Sie sah zum leeren Stuhl. „Wenn du das Buch findest, lies es wie Namen, nicht wie Beweise. Versprich mir das.“
+„Er hat alle bezahlt. Weißt du, was das heißt? Lucia für Nina. Nadia für den Cube ihrer Mutter. Rafael für seine Tunguska-Schulden. Carmen für ihr Knie und Alba. Er hat Menschen gekauft, um sie zu retten. Das ist Mario: Er kann nicht helfen, ohne zu besitzen.“ Sie sah zum leeren Stuhl. „Wenn du das Buch findest, lies es wie Namen, nicht wie Beweise. Versprich mir das.“
 
 „Ich verspreche es.“
 
@@ -758,9 +772,9 @@ In der Werkstatt roch es nach Öl und Ehrlichkeit. Bruno reparierte eine Pumpe, 
 
 „Und trotzdem habt ihr sein Geld genommen.“
 
-„Wir haben sein Geld genommen, weil wir Kinder haben, Mütter in Cubes, Knie, die nicht halten, Ex-Frauen, die wir noch lieben.“ Bruno sah zu Lucia hinüber, die an der Tür stand und so tat, als prüfte sie eine Liste. „Ich will Versöhnung. Sie will Ruhe. Unsere Tochter will beides und bekommt Streit zum Abendessen. Das ist Familie, Voss. Nicht schön, aber echt.“
+„Wir haben sein Geld genommen, weil wir Kinder haben, Mütter in Cubes, Knie, die nicht halten, Ex-Frauen, die wir noch lieben.“ Bruno sah zu Lucia hinüber, die an der Tür stand und so tat, als prüfte sie eine Liste. „Ich will Versöhnung. Sie will Ruhe. Nina will beides und bekommt Streit zum Abendessen. Das ist Familie, Voss. Nicht schön, aber echt.“
 
-Carmen lachte. „Mario hat mich bezahlt, damit ich nicht allein in die Rüstung muss, wenn es ernst wird. Er hat gesagt: *Carmen, dein Herz ist zu groß für den Krieg, also nimm Geld für deine Tochter und komm zurück.* Ich habe geweint und das Geld genommen. Beides.“
+Carmen lachte. „Mario hat mich bezahlt, damit ich nicht allein in die Rüstung muss, wenn es ernst wird. Er hat gesagt: *Carmen, dein Herz ist zu groß für den Krieg, also nimm Geld für Alba und komm zurück.* Ich habe geweint und das Geld genommen. Beides.“
 
 Lucia trat ein. „Er hat uns alle gekauft, um uns zu retten. Das ist die Schuld, die wir tragen. Wenn Tunguska kommt, will ich, dass jemand weiß: Wir waren keine Ware. Wir waren Menschen, die Ja gesagt haben, weil sie Nein nicht bezahlen konnten.“
 
@@ -778,7 +792,7 @@ Ilya Sorokin stand am Fenster, Grenzer, Ex-Mönch, und zitierte falsch: „Siehe
 
 „Gott kennt den Unterschied“, sagte Ilya. „Er kennt auch mein Zittern. Nach dem Schuss, Mara. Vorher ruhig, nachher —“ Er hielt die Hand hoch. Sie war ruhig. „Noch. Warten Sie, bis ich geschossen habe. Dann bete ich mit den Händen.“
 
-Inés sah Mara an. „Ich schieße ungern und gut. Mario wusste das. Er hat mich gesetzt, weil ich eine Mutter pflege und deshalb weiß, was ein Leben kostet, wenn man es jeden Tag füttert, wäscht und an Namen erinnert. Tobias führt uns, Lucia führt die anderen, Ruth sieht zu. Und Sie, Leutnantin, lesen. Das ist Ihre Gruppe. Allein, wie Ruth, nur mit Suppe.“
+Inés sah Mara an. „Ich schieße ungern und gut. Mario wusste das. Er hat mich gesetzt, weil ich eine Mutter pflege und deshalb weiß, was ein Leben kostet, wenn man es jeden Tag füttert, wäscht und an Namen erinnert. Tobias führt uns, Lucia führt die anderen, Ruth sieht zu. Und Sie, Leutnantin, lesen. Das ist Ihre Gruppe. Allein, wie Ruth, nur am Tisch.“
 
 Mara lachte, und Ilya lächelte, und Inés strickte weiter. Für einen Moment war das Schiff kein Einsatz, sondern ein Zuhause mit zu vielen Waffen und genug Decken.
 
@@ -822,7 +836,7 @@ In der Nacht, bevor Mario sich strich, saß er in Elenas Küche und aß Suppe, d
 
 „Dann hör auf.“
 
-„Wenn ich aufhöre, verkauft Tunguska die Akten. Noa. Nadia Mutter. Carmens Tochter. Alle. Ich kann nicht aufhören und ich kann nicht weitermachen, ohne sie zu opfern.“ Er stand auf, stellte den Becher ab, warm noch, und sah sie an wie der Mann, den sie geheiratet hatte, bevor Schulden und Routen und getrennte Kabinen dazwischen kamen. „Streich mich, Elena. Wenn ich es nicht tue, tue ich es zu spät.“
+„Wenn ich aufhöre, verkauft Tunguska die Akten. Noa. Nadias Mutter. Alba. Nina. Alle. Ich kann nicht aufhören und ich kann nicht weitermachen, ohne sie zu opfern.“ Er stand auf, stellte den Becher ab, warm noch, und sah sie an wie der Mann, den sie geheiratet hatte, bevor Schulden und Routen und getrennte Kabinen dazwischen kamen. „Streich mich, Elena. Wenn ich es nicht tue, tue ich es zu spät.“
 
 Am Morgen war er weg. Der Becher war warm. Die Liste lag auf dem Tisch, sein Name durchgestrichen, und Elena stellte einen fünfzehnten Teller hin, weil Hoffnung ein schlechter Koch ist und Liebe trotzdem isst.
 
@@ -848,17 +862,17 @@ Mara musste entscheiden, wie sie diese Nacht verbrachte, bevor der Morgen sie zu
 
 **[1]** Mit Denis die vierzehn Namen ins Papierbuch schreiben, mit Familien dahinter. [Information: Namen; Beziehung: Denis] → 38
 **[2]** Lina und Nadia besuchen, wo die Jungen nicht schlafen und ehrlich sind. [Beziehung: Lina/Nadia; Information: Cube] → 39
-**[3]** Tomas anrufen und ihm von Elena, Ruth und der Suppe erzählen. [Beziehung: Tomas +1; Schuld: offen] → 40
+**[3]** Tomas anrufen und ihm von Elena und Ruth erzählen. [Beziehung: Tomas +1; Schuld: offen] → 40
 **[4]** Miriam und Tobias in der Kapelle hören, Ex-Partner und Glauben ohne Kirche. [Information: Glauben; Beziehung: Miriam/Tobias] → 41
-**[5]** Zweite Sicht: Lucia und Bruno bringen ihre Tochter ins Bett und streiten leise. [Information: Lucia/Bruno, unbewusst] → 42
+**[5]** Zweite Sicht: Lucia und Bruno bringen Nina ins Bett und streiten leise. [Information: Lucia/Bruno, unbewusst] → 42
 
 ## 38
 
 Denis schrieb die Namen in sein Papierbuch, langsam, mit Datum, mit Familien dahinter, wie er es bei Aisha gelernt hatte: Ein Name ohne Familie war eine halbe Lüge.
 
-„Lucia Ferrer, Tochter, Ex Bruno“, las er vor. „Bruno Salas, will Versöhnung. Nadia Okafor, Mutter im Cube. Ilya Sorokin, Psalmen falsch, Zittern nach dem Schuss. Carmen Ruiz, Tochter an Bord, Knie kaputt, Herz groß. Rafael Ibáñez, Nulo, liebt Vera, schuldet Tunguska.“
+Er schrieb nicht nur die vierzehn Namen, sondern auch, wer zu ihnen gehörte: Nina bei Lucia und Bruno, Alba bei Carmen, Nadias Mutter im Cube, Inés' Mutter zwei Decks tiefer. Rafael bekam nur einen Satz: *liebt Vera, schuldet Tunguska.*
 
-„Tobias Rehn, Gewissen, Ex Miriam“, fuhr Mara fort. „Pablo Reyes, Solanas Neffe, will Held sein. Inés Duarte, Mutter an Bord, schießt ungern und gut. Vera Antonova, Knöpfe, Angst vor Nähe. Anselm Vogt, wartet, betet. Céleste Arnaud, Stolz, liebt Frauen, hasst Lügen. Miriam Kade, heilt, zweifelt. Ruth Kaminski, Witwe, sieht Menschen.“
+Mara sah ihm über die Schulter, während er Gruppe zwei eintrug — Tobias, Pablo, Inés, Vera, Anselm, Céleste, Miriam — und daneben, allein, Ruth. Keine Rangliste, keine Preise. Nur genug, damit ein späterer Leser wusste, dass diese Menschen Familien, Schulden und Gründe hatten.
 
 „Und Mario Quintana, gestrichen. Elena Quintana, Küche, fünfzehnte Person ohne Rang.“ Denis klappte das Buch nicht zu. „Das ist kein Team, Mara. Das ist eine Familie mit Waffen und Schulden. Tunguska wird das als Ware lesen. O-12 als Beweis. PanO als Problem. Wir lesen es als Menschen. Das ist unser einziger Vorteil und unsere größte Gefahr.“
 
@@ -898,7 +912,7 @@ Tomas nahm den Anruf im Schlafanzug an, die linke Hand am Tisch, das Zittern kle
 
 „Du liest Namen“, sagte Tomas. „Gut. Und du?“
 
-„Ich bin PanO an Bord eines Nomaden-Schiffs und esse Suppe und mache Abwasch und habe Angst, dass Tunguska morgen mit Papieren kommt und alles in Preise verwandelt.“
+„Ich bin PanO an Bord eines Nomads-Schiffs, esse mit und mache Abwasch und habe Angst, dass Tunguska morgen mit Papieren kommt und alles in Preise verwandelt.“
 
 „Angst ist ehrlich. Schreib sie auf. Nicht in einen Bericht. In dein Leben.“ Tomas gähnte. „Die Behandlung läuft. Die Rechnung auch. Mutter schickt Geld zu spät, wie immer, Entfernung als Ausrede. Ich baue keine Boote mehr, aber ich baue Sätze, damit du nicht weinst. Funktioniert es?“
 
@@ -928,15 +942,15 @@ Céleste stand in der Tür, stolz, schön, müde. „Ihr zwei seid ein Beweis, d
 
 Anselm saß still in der letzten Reihe. „Ich warte“, sagte er. „Der Schuss, der nicht fällt, ist auch eine Entscheidung. Gott und ich teilen sie. Manchmal bin ich der Einzige, der sie trägt.“
 
-Mara saß in der Kapelle eines Nomaden-Schiffs und dachte, dass Glauben hier kein Trost war, sondern eine Arbeit wie Kochen, Heilen, Abwasch: täglich, mit nassen Händen, ohne Garantie.
+Mara saß in der Kapelle eines Nomads-Schiffs und dachte, dass Glauben hier kein Trost war, sondern eine Arbeit wie Kochen, Heilen, Abwasch: täglich, mit nassen Händen, ohne Garantie.
 
 **[Weiter → 43]**
 
 ## 42
 
-Lucia brachte ihre Tochter ins Bett, in einer Kabine, die zu klein war für ein Kind und zu groß für die Angst, die darin wohnte. Bruno stand in der Tür, wie Ex-Männer stehen: halb drinnen, halb draußen, ganz unsicher, wo sie hingehören.
+Lucia brachte Nina, elf, ins Bett, in einer Kabine, die zu klein war für ein Kind und zu groß für die Angst, die darin wohnte. Alba schlief gleich nebenan bei Carmen; die Mädchen hatten darauf bestanden, dass ihre Türen offen blieben. Bruno stand in der Tür, wie Ex-Männer stehen: halb drinnen, halb draußen, ganz unsicher, wo sie hingehören.
 
-„Papa bleibt zum Vorlesen?“, fragte das Kind.
+„Papa bleibt zum Vorlesen?“, fragte Nina.
 
 „Papa liest schlecht“, sagte Lucia.
 
@@ -944,13 +958,13 @@ Lucia brachte ihre Tochter ins Bett, in einer Kabine, die zu klein war für ein 
 
 Bruno setzte sich auf den Boden, weil der Stuhl zu klein war und der Boden ehrlich. Er las eine Geschichte über ein Schiff, das nach Hause fuhr, und seine Stimme brach an einer Stelle, die nicht traurig war, nur wahr.
 
-Lucia sah ihn an, Sarkasmus weg, müde, achtunddreißig, Lieutenant, Mutter. „Du willst Versöhnung“, sagte sie leise, als das Kind schlief.
+Lucia sah ihn an, Sarkasmus weg, müde, achtunddreißig, Leutnantin, Mutter. „Du willst Versöhnung“, sagte sie leise, als Nina schlief.
 
-„Ich will, dass wir nicht nur streiten, wenn wir uns lieben. Ich will —“ Er suchte Worte und fand die ehrlichen. „Ich will am selben Tisch sitzen, ohne dass es ein Test ist. Ich will unsere Tochter großziehen, ohne dass Tunguska ihre Akte liest. Ich will Mario erwürgen und ihm danken, beides.“
+„Ich will, dass wir nicht nur streiten, wenn wir uns lieben. Ich will —“ Er suchte Worte und fand die ehrlichen. „Ich will am selben Tisch sitzen, ohne dass es ein Test ist. Ich will Nina großziehen, ohne dass Tunguska ihre Akte liest. Ich will Mario erwürgen und ihm danken, beides.“
 
-„Das ist die Nomaden-Ehe“, sagte Lucia. „Erwürgen und danken.“ Sie legte eine Decke über das Kind. „Morgen kommt Tunguska vielleicht. Dann führen wir, Tobias bremst, Ruth sieht zu. Und du, Bruno, schießt gut und verlierst schlecht. Verlier nicht uns.“
+„Das ist die Nomads-Ehe“, sagte Lucia. „Erwürgen und danken.“ Sie legte eine Decke über Nina. „Morgen kommt Tunguska vielleicht. Dann führen wir, Tobias bremst, Ruth sieht zu. Und du, Bruno, schießt gut und verlierst schlecht. Verlier nicht uns.“
 
-Er nickte. Sie gingen hinaus, leise, wie Eltern, die ein Kind schlafen lassen und eine Welt draußen haben, die nicht schläft.
+Er nickte. Sie gingen hinaus, leise, wie Eltern, die ihre Tochter schlafen lassen und eine Welt draußen haben, die nicht schläft.
 
 **[Weiter → 43]**
 
@@ -960,7 +974,7 @@ Am Morgen war der Streit da, bevor der Kaffee es war. Jemand hatte an die Wand d
 
 „Das ist unsere Verfassung“, sagte Inés trocken. „Kurz und ehrlich.“
 
-Die Messe war voll: Lucia mit ihrer Tochter, die zur Schiffsschule musste und trotzdem zuhören wollte, Tobias mit Miriam und Céleste, Bruno mit Öl an den Händen, Nadia mit Musik im Ohr, die sie ausstellte, als Elena sie ansah, Carmen mit dem Knie, Ilya mit den Psalmen, Rafael mit Bildschirmen, Vera mit einem neuen Knopf, Anselm still, Pablo stolz und ängstlich, Ruth am Fenster, Solana an der Tür, Elena am Herd, Denis mit dem Papierbuch, Lina mit June im Herzen und Angst im Gesicht, Mara in der Mitte, PanO, Gast, Zeugin, Problem.
+Die Messe war voll. Nina musste zur Schiffsschule und wollte trotzdem zuhören; Alba blieb dicht bei Carmen. Tobias, Miriam und Céleste standen zusammen, Rafael hielt seine Bildschirme wie einen Schild, Vera drehte einen neuen Knopf zwischen den Fingern. Elena stand am Herd, Denis mit dem Papierbuch daneben, Lina blass vor Angst — und Mara in der Mitte, PanO, Gast, Zeugin, Problem.
 
 „Tunguska weiß, dass sie hier ist“, sagte Rafael. „Kholod hat eine Nachricht geschickt. Höflich. Mit Frist.“
 
@@ -972,7 +986,7 @@ Elena stellte einen Topf auf den Tisch, laut genug, dass alle zuhörten. „Niem
 
 Mara musste entscheiden, ob sie sprach, schwieg, aß oder ging — und Gehen war an Bord eines Schiffs nur eine andere Art zu bleiben.
 
-**[1]** Lucia das Wort lassen und ihr als Lieutenant folgen, auch als PanO. [Beziehung: Lucia +1; Ruf: Gast] → 44
+**[1]** Lucia das Wort lassen und ihr als Leutnantin folgen, auch als PanO. [Beziehung: Lucia +1; Ruf: Gast] → 44
 **[2]** Tobias bitten, den Abbruch zu erklären, bevor jemand zu weit geht. [Information: Abbruch; Beziehung: Tobias] → 45
 **[3]** Elena helfen, alle zu füttern, weil Essen der erste Frieden ist. [Beziehung: Elena +1; Ruf: Mensch] → 46
 **[4]** Selbst sprechen und PanOs Schuld an Bord nicht leugnen. [Ruf: ehrlich; Schuld: offen] → 47
@@ -982,7 +996,7 @@ Mara musste entscheiden, ob sie sprach, schwieg, aß oder ging — und Gehen war
 
 Lucia stand auf, nicht auf einen Stuhl, nicht wie eine Heldin, wie eine Mutter, die einen Tisch voller Leute zur Ordnung ruft, weil sie weiß, dass Ordnung aus Essen und Namen besteht.
 
-„Hört zu. Mario hat uns auf eine Liste gesetzt. Vierzehn Menschen, zwei Lieutenants, eine Waffe zu viel, einer fehlt. Er hat uns bezahlt, weil wir Kinder, Mütter, Schulden und Knie haben. Elena hat Mara gerufen, weil jemand unsere Namen lesen soll, bevor Tunguska unsere Preise liest. Wenn ihr PanO hasst, hasst PanO. Aber diese Frau hat Suppe gegessen, Abwasch gemacht und Brunos Satz ausgehalten, ohne zu lügen. Das zählt an Bord.“
+„Hört zu. Mario hat uns auf eine Liste gesetzt. Vierzehn Menschen, zwei Lieutenants, eine Waffe zu viel, einer fehlt. Er hat uns bezahlt, weil wir Kinder, Mütter, Schulden und Knie haben. Elena hat Mara gerufen, weil jemand unsere Namen lesen soll, bevor Tunguska unsere Preise liest. Wenn ihr PanO hasst, hasst PanO. Aber diese Frau hat mitgegessen, Abwasch gemacht und Brunos Satz ausgehalten, ohne zu lügen. Das zählt an Bord.“
 
 Bruno sah weg. Nadia lachte nicht. Carmen nickte. Pablo sah Lucia an, wie Junge Ältere ansehen, wenn sie lernen, dass Führen nicht Schreien ist.
 
@@ -990,7 +1004,7 @@ Bruno sah weg. Nadia lachte nicht. Carmen nickte. Pablo sah Lucia an, wie Junge 
 
 „Und wenn Tunguska kommt?“, fragte Bruno.
 
-„Dann essen wir vorher. Dann reden wir. Dann entscheiden wir wie Menschen, nicht wie Ware.“ Lucia setzte sich, nahm ihre Tochter auf den Schoß und aß, als wäre das der schwierigste Befehl des Tages: normal bleiben, während die Welt an die Tür klopfte.
+„Dann essen wir vorher. Dann reden wir. Dann entscheiden wir wie Menschen, nicht wie Ware.“ Lucia setzte sich, nahm Nina auf den Schoß und aß, als wäre das der schwierigste Befehl des Tages: normal bleiben, während die Welt an die Tür klopfte.
 
 Mara aß auch. Es schmeckte nach Salz, Knoblauch und einer Verantwortung, die sie nicht bestellt hatte und trotzdem trug.
 
@@ -1004,7 +1018,7 @@ Tobias stand auf, ruhig, die Hände leer, ein Mann, dessen Waffe das Nein war.
 
 Miriam sah ihn an, Ex und Zeugin. Céleste nickte, stolz und müde. Anselm saß still und wartete, wie immer.
 
-„Wenn Tunguska kommt“, sagte Tobias, „werden sie Papiere haben. Fristen. Preise. Sie werden sagen, die Liste sei ein Beweis, wir seien Diebe, bevor wir gestohlen haben. Sie werden Noa nennen und Nadia Mutter und Carmens Tochter, nicht mit Namen, mit Aktenzeichen. Dann müssen wir entscheiden: Zugriff, Abbruch, Verkauf, Verbrennen. Ich sage euch heute nur: Niemand entscheidet allein. Nicht Lucia, nicht ich, nicht Elena, nicht Mara. Zwei Lieutenants heißt zwei Wahrheiten. Das ist Marios Geschenk und seine Strafe.“
+„Wenn Tunguska kommt“, sagte Tobias, „werden sie Papiere haben. Fristen. Preise. Sie werden sagen, die Liste sei ein Beweis, wir seien Diebe, bevor wir gestohlen haben. Sie werden Noa nennen und Nadias Mutter und Alba, nicht mit Namen, mit Aktenzeichen. Dann müssen wir entscheiden: Zugriff, Abbruch, Verkauf, Verbrennen. Ich sage euch heute nur: Niemand entscheidet allein. Nicht Lucia, nicht ich, nicht Elena, nicht Mara. Zwei Lieutenants heißt zwei Wahrheiten. Das ist Marios Geschenk und seine Strafe.“
 
 „Und wenn wir uns nicht einigen?“, fragte Pablo.
 
@@ -1018,7 +1032,7 @@ Die Messe lachte, leise, echt. Mara dachte: Ein Gewissen mit Humor war vielleich
 
 Mara half Elena, alle zu füttern, und das war keine Flucht, sondern eine Entscheidung mit nassen Händen und vollem Topf.
 
-Sie trug Schüsseln, sie kannte inzwischen Namen und Vorlieben: Ilya ohne Fleisch, weil Mönche und Ex-Mönche ihre Regeln behalten, Inés mit extra Brot für ihre Mutter, Nadia mit viel, weil Angst Hunger machte, Carmen mit einem Stuhl für das Knie, Anselm still, Vera mit einem Knopf neben dem Teller wie ein Talisman, Rafael mit Bildschirmen, die Elena ihm weg nahm, bis er gegessen hatte, Pablo mit Stolz, Bruno mit Trotz, Lucia mit ihrer Tochter, Tobias mit Miriam, Céleste mit Stolz, Ruth am Fenster, Solana an der Tür, Denis mit dem Buch, Lina mit einem Lächeln für June, das sie in eine Nachricht verwandeln würde.
+Sie trug Schüsseln und kannte inzwischen die wichtigsten Vorlieben: Inés bekam extra Brot für ihre Mutter, Carmen einen Stuhl für das Knie, Rafael seine Bildschirme erst zurück, wenn er gegessen hatte. Nina und Alba bekamen zuerst, weil Elena Kinder nie auf Erwachsenenstolz warten ließ.
 
 „Du lernst“, sagte Elena.
 
@@ -1034,15 +1048,15 @@ Mara trug die letzte Schüssel zu Ruth, die allein am Fenster saß und trotzdem 
 
 Mara stand auf. Sie wusste, dass Schweigen an diesem Tisch eine Lüge war, und Lügen schmeckten nach nichts, wie Elena gesagt hatte.
 
-„Ich bin PanO“, sagte sie. „Ich trage diese Uniform, auch ohne Abzeichen. PanO hat Schulden verwaltet, Akten geschrieben, Leute als Zahlen gelesen. Ich habe Berichte geschrieben, die Hauptleute gezwungen haben, Namen zu lesen, und ich habe trotzdem Befehle befolgt, die ich heute anders sehen würde. Ich bin nicht hier, um euch zu retten. Retten ist ein Wort für Leute, die danach gehen. Ich bin hier, weil Elena mich gerufen hat und Yara gesagt hat, ich lese Namen. Also lese ich: Lucia, Bruno, Nadia, Ilya, Carmen, Rafael, Tobias, Pablo, Inés, Vera, Anselm, Céleste, Miriam, Ruth. Vierzehn Menschen. Mario fehlt. Elena kocht. Das ist die Liste, wie ich sie sehe.“
+„Ich bin PanO“, sagte sie. „Ich trage diese Uniform, auch ohne Abzeichen. PanO hat Schulden verwaltet, Akten geschrieben, Leute als Zahlen gelesen. Ich habe Berichte geschrieben, die Hauptleute gezwungen haben, Namen zu lesen, und ich habe trotzdem Befehle befolgt, die ich heute anders sehen würde. Ich bin nicht hier, um euch zu retten. Retten ist ein Wort für Leute, die danach gehen. Ich bin hier, weil Elena mich gerufen hat und Yara gesagt hat, ich lese Namen. Also lese ich vierzehn Menschen, nicht vierzehn Preise. Mario fehlt. Elena kocht. Nina und Alba leben an Bord. Das ist die Liste, wie ich sie sehe.“
 
-Stille. Dann sagte Bruno, widerwillig: „Sie hat unsere Namen richtig ausgesprochen.“
+Stille. Dann sagte Bruno, widerwillig: „Sie hat Nina und Alba nicht vergessen.“
 
 „Das ist der Anfang“, sagte Inés. „Nicht das Ende. Anfänge sind selten gut.“
 
 Lucia sah Mara an, Sarkasmus weg. „Essen Sie, Voss. Sie haben geredet wie ein Mensch. Jetzt essen Sie wie einer.“
 
-Elena stellte ihr eine Schüssel hin, zu voll, wie immer. Mara aß, und die Messe aß mit, und der Streit war nicht vorbei, aber er hatte einen Tisch, an dem er sitzen konnte, statt Korridore, in denen er schießen würde.
+Mara aß, und die Messe aß mit, und der Streit war nicht vorbei, aber er hatte einen Tisch, an dem er sitzen konnte, statt Korridore, in denen er schießen würde.
 
 **[Weiter → 49]**
 
@@ -1068,17 +1082,23 @@ Sie beteten, oder warteten, was an Bord der *La Vuelta* oft dasselbe war, nur mi
 
 Rafael kam in die Messe, Bildschirme dunkel, Gesicht hell vor Angst, Vera hinter ihm wie ein Schatten, der Knöpfe sammelte und trotzdem blieb.
 
-„Nachricht von Tunguska“, sagte er. „Offiziell. Mit Siegel. Dmitri Kholod, Auditor. Er kündigt ein Audit an. Datenkern, Akten, Liste als Beweisstück. Frist: achtundvierzig Stunden bis zum Andocken, wenn Solana zustimmt, länger, wenn sie streitet, kürzer, wenn O-12 sich einmischt.“
+„Nachricht von Tunguska“, sagte er. „Offiziell. Mit Siegel.“ Elena nickte ihm zu: Papiere musste man laut lesen, damit sie nicht im Dunkeln wuchsen. Rafael las:
+
+*Tunguska Audit angekündigt. Datenkern an Bord der La Vuelta zu sichern und zu prüfen. Schulden- und Cube-Akten von Nomads-Familien. Liste mit vierzehn Namen als Beweisstück. Andocken in achtundvierzig Stunden. Kapitänin Solana Reyes wird um Kooperation gebeten. Leutnantin Mara Voss, PanOceania, Anwesenheit vermerkt. Dmitri Kholod, Auditor.*
+
+„Achtundvierzig Stunden bis zum Andocken, wenn Solana zustimmt“, sagte Rafael. „Länger, wenn sie streitet. Kürzer, wenn O-12 sich einmischt.“
 
 Solana stand auf, Kapitänin, Tante, Frau, die ein Schiff fuhr und keine Seelen verkaufte. „Ich streite. Das ist mein Beruf. Aber ich kann nicht ewig streiten, wenn Treibstoff, Wasser und Dockgebühren auf der anderen Seite stehen.“
 
-Elena sah Mara an. Lucia sah Tobias an. Tobias sah Ruth an. Ruth sah zu den Sternen, als stünde dort eine Antwort, die nicht aus Preisen bestand.
+Elena stellte einen Topf auf den Tisch, laut genug, dass alle zuhörten. „Achtundvierzig Stunden“, sagte sie. „Dann kommen Papiere. Bis dahin essen wir, streiten wir und lesen Namen. Mario hat eine Liste gemacht. Tunguska will sie als Beweis. Wir machen sie zu Menschen.“ Lucia nickte. Tobias nickte. Zwei Befehle, zwei Wahrheiten, ein Tisch.
 
-„Achtundvierzig Stunden“, sagte Denis und schrieb es ins Papierbuch, mit Datum, mit Namen dahinter. „Das ist Zeit, um Menschen zu sein, bevor Akten kommen.“
+„Zeit, um Menschen zu sein, bevor Akten kommen“, sagte Denis und schrieb die Frist ins Papierbuch. Lina nahm Nadias Hand. Carmen legte eine Hand auf Albas Schulter, Lucia zog Nina an sich; beide Mädchen waren an Bord und hörten jedes Wort.
 
-Lina nahm Nadias Hand, ohne nachzudenken, und Nadia ließ es zu, ohne zu lachen. Pablo stand gerade, Held und Junge zugleich. Carmen legte eine Hand auf ihre Tochter. Bruno sah Lucia an. Miriam sah Tobias an. Céleste sah niemanden an und alle.
+Bevor Mara entschied, wo sie in diesen achtundvierzig Stunden stand, musste der Raum erst wieder atmen können.
 
-Mara musste entscheiden, wo sie in diesen achtundvierzig Stunden stand: auf der Brücke, am Fenster, an den Bildschirmen, in der Rüstungswerkstatt oder in der Küche, wo die Macht saß und Suppe kochte, während die Frist lief.
+> **Kipppunkt:** Wähle Mara, Denis oder Lina — jede der drei Figuren hat **WIP 12**. Wirf einen W20: Bei **W20 ≤ 12** (Vorteile +3, höchstens +6; je Alarmstufe über 1 −3) bleibt die Messe ruhig genug, dass Solana die volle Frist aushandeln kann; notiere **Beziehung: Besatzung +1**. Bei einem Fehlwurf steigt die **Alarmstufe um 1**, weil Kholod von der Unruhe an Bord erfährt. Der Wurf entscheidet nicht, welchen Weg du jetzt wählst — nur, in welchem Zustand du ihn gehst.
+
+Mara musste entscheiden, wo sie stand: auf der Brücke, am Fenster, an den Bildschirmen, in der Rüstungswerkstatt oder in der Küche, während die Frist lief.
 
 **[1]** Mit Solana auf die Brücke gehen und die Frist als Kurs, nicht als Urteil lesen. [Information: Audit; Beziehung: Solana] → 50
 **[2]** Mit Ruth am Fenster stehen und sehen, was andere übersehen. [Information: Gruppe 3; Beziehung: Ruth] → 51
@@ -1090,7 +1110,7 @@ Mara musste entscheiden, wo sie in diesen achtundvierzig Stunden stand: auf der 
 
 Auf der Brücke der *La Vuelta* sahen Routen aus wie Entscheidungen, die man nicht zurücknehmen konnte, nur langsamer fahren.
 
-Solana zeigte Mara die Nachricht, offiziell, höflich, tödlich: *Tunguska Audit. Datenkern sichern. Akten prüfen. Liste als Beweisstück. Andocken in achtundvierzig Stunden. Kooperation wird vermerkt. Widerstand wird vermerkt. Preise werden —* Das letzte Wort war *angepasst*, was schlimmer war als *erhöht*, weil es klang wie Wetter.
+Solana zeigte Mara Kholods Nachricht noch einmal auf dem Brückenschirm. *Kooperation wird vermerkt. Widerstand wird vermerkt. Preise werden angepasst.* Das letzte Wort war schlimmer als *erhöht*, weil es klang wie Wetter.
 
 „Dmitri Kholod“, sagte Solana. „Auditor. Er lächelt bei Zahlen. Er hat Mario gekannt, früher, als Routen verkauft wurden und Schiffe verschwanden. Er weiß, was Mario schuldet. Er weiß, was wir alle schulden. Das ist seine Waffe: Er kennt Preise, bevor wir Namen sagen.“
 
@@ -1142,7 +1162,7 @@ Mara sah auf die Bildschirme: Namen, Preise, Fristen. Sie dachte an Denis' Papie
 
 In der Werkstatt sicherten Bruno und Carmen, was zu sichern war: Pumpen, Türen, Rüstung, Werkzeug, die kleinen Dinge, die ein Schiff am Leben hielten, während große Papiere es bedrohten.
 
-„Achtundvierzig Stunden“, sagte Carmen und prüfte ihre Brigada-Rüstung, das Knie steif, die Tochter bei Inés, die ihr eine Geschichte vorlas und dabei ihre Mutter pflegte, zwei Generationen in einem Raum. „Mario hat mich bezahlt, damit ich zurückkomme. Jetzt kommt Tunguska und will Akten. Ich will, dass meine Tochter einen Namen hat, keinen Preis.“
+„Achtundvierzig Stunden“, sagte Carmen und prüfte ihre Brigada-Rüstung, das Knie steif, Alba bei Inés, die ihr eine Geschichte vorlas und dabei ihre Mutter pflegte, zwei Generationen in einem Raum. „Mario hat mich bezahlt, damit ich zurückkomme. Jetzt kommt Tunguska und will Akten. Ich will, dass Alba einen Namen hat, keinen Preis.“
 
 Bruno reparierte, was nicht kaputt war, weil Hände ehrlicher waren als Münder und Angst Reparaturen brauchte. „Lucia führt, Tobias bremst, Ruth sieht, Elena kocht, Solana fährt. Und ich? Ich schieße gut und verliere schlecht. Ich will Versöhnung und bekomme ein Audit. Das ist mein Leben in einem Satz.“
 
@@ -1158,13 +1178,13 @@ Er nickte. Carmen nickte. Mara nickte. In der Werkstatt, zwischen Öl und Rüstu
 
 ## 54
 
-Elena rief Yara an, aus der Küche, mit Mara daneben und einem Topf, der nie leer wurde, als wäre Suppe eine Antwort auf Fristen.
+Elena rief Yara an, aus der Küche, mit Mara daneben und einem Topf, der nie leer wurde, als wäre Kochen eine Antwort auf Fristen.
 
 „Achtundvierzig Stunden“, sagte Elena. „Tunguska kommt. Kholod. Audit. Datenkern. Noas Akte steht darin, Yara. Schulden, Cube, Silk, alles, was ein Kind nicht sein sollte: ein Preis.“
 
-Yara hielt Noa, die schlief, endlich, mit einer Gabel in der Hand, die sie nicht loslassen wollte. „Mara?“
+Yara hielt Noa, der schlief, endlich, mit einer Gabel in der Hand, die er nicht loslassen wollte. „Mara?“
 
-„Ich bin hier“, sagte Mara. „Ich lese Namen. Ich esse Suppe. Ich mache Abwasch, wenn das Wasser kalt wird. Ich verspreche nichts, was ich nicht halten kann. Aber ich bin Zeugin, Yara. Vor Tunguska, vor O-12, vor PanO. Noa ist ein Kind, kein Preis. Nadia Mutter ist ein Name, kein Aktenzeichen. Carmens Tochter ist ein Mensch, keine Schuld.“
+„Ich bin hier“, sagte Mara. „Ich lese Namen. Ich esse mit. Ich mache Abwasch, wenn das Wasser kalt wird. Ich verspreche nichts, was ich nicht halten kann. Aber ich bin Zeugin, Yara. Vor Tunguska, vor O-12, vor PanO. Noa ist ein Kind, kein Preis. Nadias Mutter ist ein Name, kein Aktenzeichen. Alba ist ein Mensch, keine Schuld. Nina auch.“
 
 Elena sah Mara an, Köchin, Sanitäterin, Frau ohne Rang und mit aller Macht. „Das ist, warum ich dich gerufen habe. Nicht, weil PanO gut ist. Weil du Namen liest, als wären sie Menschen, und Menschen, als hätten sie Hunger.“
 
@@ -1176,19 +1196,16 @@ Der Topf kochte. Die Frist lief. In der Küche der *La Vuelta* war das kein Wide
 
 **[Weiter → 55]**
 
+
 ## 55
 
-Die Nachricht kam offiziell, wie alles Gefährliche an Bord inzwischen offiziell kam: mit Siegel, Frist und Höflichkeit, die schlimmer war als Drohung.
+Wo immer Mara die Stunden nach Kholods Nachricht verbracht hatte — auf der Brücke, am Fenster, an Rafaels Bildschirmen, in der Werkstatt oder in Elenas Küche —, am Ende standen alle wieder an einem Tisch. Die Nachricht war gelesen, die Frist lief, und niemand an Bord konnte so tun, als wäre die Liste noch nur Papier.
 
-*Tunguska Audit angekündigt. Datenkern an Bord der La Vuelta zu sichern und zu prüfen. Schulden- und Cube-Akten nomadischer Familien. Liste mit vierzehn Namen als Beweisstück. Andocken in achtundvierzig Stunden. Kapitänin Solana Reyes wird um Kooperation gebeten. Leutnantin Mara Voss, PanOceania, Anwesenheit vermerkt. Dmitri Kholod, Auditor.*
-
-Rafael las es in der Messe vor, weil Elena gesagt hatte, Papiere müsse man laut lesen, damit sie nicht im Dunkeln wuchsen. Vera stand hinter ihm. Denis schrieb mit, Papier, Datum, Namen. Lina hielt Nadias Hand. Pablo stand gerade. Inés strickte nicht mehr. Ilya zitierte nichts falsch, was schlimmer war als jeder Psalm. Carmen hielt ihre Tochter. Bruno sah Lucia an. Lucia sah Tobias an. Tobias sah Ruth an. Ruth sah zu den Sternen. Miriam und Céleste standen nebeneinander, Rivalinnen und Freundinnen. Anselm wartete. Solana stand an der Tür, Kapitänin, Tante, Frau, die ein Schiff fuhr und keine Seelen verkaufte. Elena stand am Herd, Köchin, Sanitäterin, fünfzehnte Person ohne Rang, und stellte einen Topf auf den Tisch, laut genug, dass alle zuhörten.
-
-„Achtundvierzig Stunden“, sagte Elena. „Dann kommen Papiere. Bis dahin essen wir, streiten wir, versöhnen wir uns oder nicht, und lesen Namen. Mario hat eine Liste gemacht. Tunguska will sie als Beweis. Wir machen sie zu Menschen. Das ist unser Einsatz, ob er legal ist oder nicht, ob er 293 Punkte hat oder 6,5 SWC oder zwei Lieutenants, die sich nicht einigen.“
+Elena sah die vierzehn an, dann Nina und Alba, dann Mara. „Mario hat euch bezahlt, gestrichen und allein gelassen“, sagte sie. „Tunguska will euch als Beweis. Ich will, dass ihr als Menschen entscheidet, was als Nächstes geschieht.“
 
 Lucia nickte. Tobias nickte. Zwei Befehle, zwei Wahrheiten, ein Tisch.
 
-Mara sah die vierzehn an und wusste: Die Liste war kein Team mehr. Sie war eine Familie mit Waffen, Schulden, Kindern, Müttern, Ex-Partnern, Glauben, Angst und Suppe. Und sie, PanO, Gast, Zeugin, gehörte jetzt dazu, ob sie wollte oder nicht, weil sie gegessen, zugehört und Namen richtig ausgesprochen hatte.
+Mara wusste jetzt: Die Liste war kein Team mehr. Sie war eine Familie mit Waffen, Schulden, Kindern, Müttern, Ex-Partnern, Glauben und Angst. Und sie, PanO, Gast, Zeugin, gehörte dazu, ob sie wollte oder nicht, weil sie gegessen, zugehört und Namen richtig ausgesprochen hatte.
 
 **[Weiter → 56]**
 
@@ -1202,7 +1219,7 @@ In der Nacht vor dem Morgen, an dem die Frist zu laufen begann wie ein Herz, das
 
 „Mario ist weg. Du bist da. Plätze gehören den Lebenden, bis die Toten zurückkommen und sich beschweren.“ Elena setzte sich gegenüber, müde, stark, eine Frau, die einen Mann geliebt, verloren, nicht aufgegeben und eine PanO gerufen hatte, weil Namen wichtiger waren als Stolz. „Morgen suchen wir Mario. Seine Spur, sein Buch, seine Schulden, seine Tochter, seine Routen. Morgen streiten Lucia und Tobias, ob wir den Kern stehlen, löschen, verkaufen oder verbrennen. Morgen kommt Kholod näher, mit Papieren und Preisen. Heute Nacht isst du.“
 
-Mara aß. Denis schrieb nebenan Namen ins Papierbuch. Lina schrieb June eine Nachricht, die nicht wie ein Grabstein klang: *Ich habe Angst und Suppe gegessen und Nadia Mutter heißt —* und dann den Namen, den sie nicht vergessen würde. Tomas schlief zu Hause, die Hand offen auf der Decke, das Zittern klein. Yara hielt Noa. Ruth stand am Fenster. Anselm wartete. Lucia brachte ihre Tochter ins Bett, Bruno las ehrlich vor. Tobias betete ohne Kirche, Miriam heilte ohne Gewissheit, Céleste liebte ohne Entschuldigung. Carmen fluchte liebevoll über ihr Knie. Ilya zitierte falsch und meinte es richtig. Inés pflegte ihre Mutter. Nadia lachte leiser. Pablo lernte Preise. Rafael sah Daten, Vera sammelte Knöpfe, Solana fuhr das Schiff durch Sterne, die keine Preise kannten.
+Mara aß. Denis schrieb nebenan ins Papierbuch. Lina schrieb June eine Nachricht, die nicht wie ein Grabstein klang: *Ich habe Angst, ich habe gegessen, und Nadias Mutter hat einen Namen, den ich nicht vergesse.* Tomas schlief zu Hause, die Hand offen auf der Decke, das Zittern klein. Yara hielt Noa. An Bord brachte Lucia Nina ins Bett, Bruno las ehrlich vor, und Alba schlief nebenan bei Carmen. Ruth stand am Fenster. Solana fuhr das Schiff durch Sterne, die keine Preise kannten.
 
 Vierzehn Namen. Zwei Lieutenants. Eine Waffe zu viel. Sieben Punkte fehlten. Eine fünfzehnte Person saß in der Küche und kochte.
 

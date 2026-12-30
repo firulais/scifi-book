@@ -1,60 +1,109 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960">
-<rect x="0" y="0" width="960" height="960" fill="#f7f3ea"/>
-<line x1="0" y1="0" x2="0" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="0" x2="960" y2="0" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="80" y1="0" x2="80" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="80" x2="960" y2="80" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="160" y1="0" x2="160" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="160" x2="960" y2="160" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="240" y1="0" x2="240" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="240" x2="960" y2="240" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="320" y1="0" x2="320" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="320" x2="960" y2="320" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="400" y1="0" x2="400" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="400" x2="960" y2="400" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="480" y1="0" x2="480" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="480" x2="960" y2="480" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="560" y1="0" x2="560" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="560" x2="960" y2="560" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="640" y1="0" x2="640" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="640" x2="960" y2="640" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="720" y1="0" x2="720" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="720" x2="960" y2="720" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="800" y1="0" x2="800" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="800" x2="960" y2="800" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="880" y1="0" x2="880" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="880" x2="960" y2="880" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="960" y1="0" x2="960" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<line x1="0" y1="960" x2="960" y2="960" stroke="#ddd3bd" stroke-width="1"/>
-<text x="480" y="42" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#1a2332">Mission 5 — Die Namensliste</text>
-<text x="480" y="70" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5a4a2a">Rathausplatz Shinju-Stadt · Akt 5: Was ein Name kostet</text>
-<text x="480" y="935" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5a4a2a">Schematische Karte, nicht maßstabsgetreu · Spielfeld 48 × 48 Zoll · Paper Flag, Missionsbuch Band 2</text>
-<line x1="80" y1="620" x2="880" y2="620" stroke="#b8a888" stroke-width="52" stroke-linecap="round"/>
-<line x1="80" y1="620" x2="880" y2="620" stroke="#ffffff" stroke-width="3" stroke-dasharray="18 14"/>
-<text x="480.0" y="586.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#5a4a2a">Platzstraße</text>
-<rect x="180" y="100" width="600" height="260" fill="#b03030" fill-opacity="0.28" stroke="#b03030" stroke-width="3" stroke-dasharray="10 6"/>
-<text x="480.0" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Aufstellung Shindenbutai</text>
-<rect x="80" y="680" width="800" height="210" fill="#2456a6" fill-opacity="0.28" stroke="#2456a6" stroke-width="3" stroke-dasharray="10 6"/>
-<text x="480.0" y="704" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">Aufstellung PanO/Kestrel (Zeugen)</text>
-<rect x="330" y="130" width="300" height="110" fill="#8a5a2b" stroke="#1a2332" stroke-width="2"/>
-<text x="480.0" y="191.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Rathaus</text>
-<rect x="360" y="300" width="240" height="110" fill="#7a4fa3" stroke="#1a2332" stroke-width="2"/>
-<text x="480.0" y="351.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Listentafel</text>
-<text x="480.0" y="371.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Konsole</text>
-<circle cx="480" cy="280" r="26" fill="#e8b400" stroke="#1a2332" stroke-width="2"/>
-<text x="480" y="288" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1a2332">★</text>
-<text x="480" y="328" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a2332">Ziel: Namensliste</text>
-<rect x="680" y="300" width="200" height="120" fill="#3a7d44" stroke="#1a2332" stroke-width="2"/>
-<text x="780.0" y="366.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Teehaus</text>
-<rect x="80" y="300" width="220" height="120" fill="#1f7a7a" stroke="#1a2332" stroke-width="2"/>
-<text x="190.0" y="356.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Lazarett</text>
-<text x="190.0" y="376.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Wasserstation</text>
-<rect x="330" y="500" width="300" height="80" fill="#6b7280" stroke="#1a2332" stroke-width="2"/>
-<text x="480.0" y="546.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Pressebereich</text>
-<rect x="720" y="500" width="160" height="110" fill="#8a5a2b" stroke="#1a2332" stroke-width="2"/>
-<text x="800.0" y="561.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Funkmast</text>
-<rect x="80" y="500" width="200" height="90" fill="#1f7a7a" stroke="#1a2332" stroke-width="2"/>
-<text x="180.0" y="541.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Siedler +</text>
-<text x="180.0" y="561.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Veteranen</text>
-<text x="480" y="925" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a2332">Namen laut vorlesen · Gedenkliste vor Punktezählung</text>
+<title>Mission 5 — Die Namensliste — Karte 48 × 48 Zoll, Zonen 12 Zoll West/Ost, Ziele auf der Mittellinie</title>
+<rect width="960" height="960" fill="#f4f1ea"/>
+<text x="480" y="40" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#1a2332">Mission 5 — Die Namensliste</text>
+<text x="480" y="68" text-anchor="middle" font-family="sans-serif" font-size="17.5" fill="#444444">Rathausplatz Shinju-Stadt · Spielfeld 48 × 48″ · Zonen 12″ West/Ost (volle Kante)</text>
+<text x="902" y="46" text-anchor="end" font-family="sans-serif" font-size="20" font-weight="bold" fill="#444444">N</text>
+<line x1="918" y1="48" x2="918" y2="24" stroke="#444444" stroke-width="2.5"/>
+<polygon points="918,14 910,28 926,28" fill="#444444"/>
+<rect x="96" y="96" width="768" height="768" fill="#fbf8f0"/>
+<rect x="96" y="96" width="192" height="768" fill="#dbe7f7" fill-opacity="0.85"/>
+<rect x="672" y="96" width="192" height="768" fill="#fbe3cf" fill-opacity="0.85"/>
+<rect x="300" y="108" width="360" height="744" fill="#efe6d0" fill-opacity="0.6" stroke="#cbbd97" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="96" y1="96" x2="96" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="96" x2="864" y2="96" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="160" y1="96" x2="160" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="160" x2="864" y2="160" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="224" y1="96" x2="224" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="224" x2="864" y2="224" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="288" y1="96" x2="288" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="288" x2="864" y2="288" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="352" y1="96" x2="352" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="352" x2="864" y2="352" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="416" y1="96" x2="416" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="416" x2="864" y2="416" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="480" y1="96" x2="480" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="480" x2="864" y2="480" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="544" y1="96" x2="544" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="544" x2="864" y2="544" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="608" y1="96" x2="608" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="608" x2="864" y2="608" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="672" y1="96" x2="672" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="672" x2="864" y2="672" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="736" y1="96" x2="736" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="736" x2="864" y2="736" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="800" y1="96" x2="800" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="800" x2="864" y2="800" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="864" y1="96" x2="864" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="96" y1="864" x2="864" y2="864" stroke="#ddd3bd" stroke-width="1"/>
+<line x1="288" y1="96" x2="288" y2="864" stroke="#2456a6" stroke-width="3" stroke-dasharray="12 7"/>
+<line x1="672" y1="96" x2="672" y2="864" stroke="#c75b12" stroke-width="3" stroke-dasharray="12 7"/>
+<line x1="480" y1="96" x2="480" y2="864" stroke="#b00020" stroke-width="3.5" stroke-dasharray="16 9"/>
+<rect x="96" y="96" width="768" height="768" fill="none" stroke="#1a2332" stroke-width="3"/>
+<rect x="312" y="148.0" width="108" height="56" rx="10" fill="#ffffff" fill-opacity="0.88" stroke="#8a7a5a" stroke-width="2.5"/>
+<line x1="322" y1="164.0" x2="410" y2="164.0" stroke="#8a7a5a" stroke-width="2"/>
+<text x="366" y="190" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5a4d33">Gebäude</text>
+<rect x="540" y="148.0" width="108" height="56" rx="10" fill="#ffffff" fill-opacity="0.88" stroke="#8a7a5a" stroke-width="2.5"/>
+<line x1="550" y1="164.0" x2="638" y2="164.0" stroke="#8a7a5a" stroke-width="2"/>
+<text x="594" y="190" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5a4d33">Gebäude</text>
+<rect x="312" y="756.0" width="108" height="56" rx="10" fill="#ffffff" fill-opacity="0.88" stroke="#8a7a5a" stroke-width="2.5"/>
+<line x1="322" y1="772.0" x2="410" y2="772.0" stroke="#8a7a5a" stroke-width="2"/>
+<text x="366" y="798" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5a4d33">Gebäude</text>
+<rect x="540" y="756.0" width="108" height="56" rx="10" fill="#ffffff" fill-opacity="0.88" stroke="#8a7a5a" stroke-width="2.5"/>
+<line x1="550" y1="772.0" x2="638" y2="772.0" stroke="#8a7a5a" stroke-width="2"/>
+<text x="594" y="798" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5a4d33">Gebäude</text>
+<text x="192" y="480" text-anchor="middle" transform="rotate(-90 192 480)" font-family="sans-serif" font-size="19" font-weight="bold" fill="#2456a6">WEST · PanO/Kestrel — Aufstellungszone 12″ (volle Kante)</text>
+<text x="768" y="480" text-anchor="middle" transform="rotate(90 768 480)" font-family="sans-serif" font-size="19" font-weight="bold" fill="#c75b12">OST · Shindenbutai — Aufstellungszone 12″ (volle Kante)</text>
+<line x1="432" y1="240" x2="445" y2="240" stroke="#b00020" stroke-width="2.5"/>
+<rect x="313" y="222" width="119" height="36" rx="9" fill="#ffffff" stroke="#b00020" stroke-width="2"/>
+<text x="372" y="247" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#1a2332">Lazarett</text>
+<circle cx="480" cy="240" r="35" fill="none" stroke="#b00020" stroke-width="1.6" stroke-dasharray="5 5" stroke-opacity="0.55"/>
+<circle cx="480" cy="240" r="28" fill="#ffffff" stroke="#b00020" stroke-width="4"/>
+<text x="480" y="247" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#b00020">LA</text>
+<line x1="528" y1="720" x2="515" y2="720" stroke="#b00020" stroke-width="2.5"/>
+<rect x="528" y="702" width="117" height="36" rx="9" fill="#ffffff" stroke="#b00020" stroke-width="2"/>
+<text x="586" y="727" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#1a2332">Teehaus</text>
+<circle cx="480" cy="720" r="35" fill="none" stroke="#b00020" stroke-width="1.6" stroke-dasharray="5 5" stroke-opacity="0.55"/>
+<circle cx="480" cy="720" r="28" fill="#ffffff" stroke="#b00020" stroke-width="4"/>
+<text x="480" y="727" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#b00020">TH</text>
+<circle cx="400" cy="368" r="17" fill="#ffffff" stroke="#b00020" stroke-width="3"/>
+<text x="400" y="374" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b00020">N1</text>
+<circle cx="560" cy="368" r="17" fill="#ffffff" stroke="#b00020" stroke-width="3"/>
+<text x="560" y="374" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b00020">N2</text>
+<circle cx="352" cy="480" r="17" fill="#ffffff" stroke="#b00020" stroke-width="3"/>
+<text x="352" y="486" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b00020">N3</text>
+<circle cx="608" cy="480" r="17" fill="#ffffff" stroke="#b00020" stroke-width="3"/>
+<text x="608" y="486" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b00020">N4</text>
+<circle cx="400" cy="592" r="17" fill="#ffffff" stroke="#b00020" stroke-width="3"/>
+<text x="400" y="598" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b00020">N5</text>
+<circle cx="560" cy="592" r="17" fill="#ffffff" stroke="#b00020" stroke-width="3"/>
+<text x="560" y="598" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b00020">N6</text>
+<line x1="480" y1="434" x2="480" y2="445" stroke="#b00020" stroke-width="2.5"/>
+<rect x="368" y="398" width="225" height="36" rx="9" fill="#ffffff" stroke="#b00020" stroke-width="2"/>
+<text x="480" y="423" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#1a2332">Listentafel (Mitte)</text>
+<line x1="480" y1="526" x2="480" y2="515" stroke="#b00020" stroke-width="2.5"/>
+<rect x="346" y="526" width="267" height="36" rx="9" fill="#ffffff" stroke="#b00020" stroke-width="2"/>
+<text x="480" y="551" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#1a2332">Namensmarker N1–N6</text>
+<circle cx="480" cy="480" r="35" fill="none" stroke="#b00020" stroke-width="1.6" stroke-dasharray="5 5" stroke-opacity="0.55"/>
+<circle cx="480" cy="480" r="28" fill="#ffffff" stroke="#b00020" stroke-width="4"/>
+<text x="480" y="487" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#b00020">LT</text>
+<rect x="382" y="104" width="196" height="32" rx="8" fill="#f4f1ea" stroke="#b00020" stroke-width="2"/>
+<text x="480" y="126" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#b00020">MITTELLINIE · 24″</text>
+<rect x="296" y="826" width="369" height="32" rx="8" fill="#f4f1ea" stroke="#b00020" stroke-width="2"/>
+<text x="480" y="848" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#b00020">Namensmarker paarweise gleich weit</text>
+<line x1="96" y1="864" x2="96" y2="873" stroke="#444444" stroke-width="2"/>
+<text x="96" y="894" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#444444">0″</text>
+<line x1="288" y1="864" x2="288" y2="873" stroke="#444444" stroke-width="2"/>
+<text x="288" y="894" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#444444">12″</text>
+<line x1="480" y1="864" x2="480" y2="873" stroke="#444444" stroke-width="2"/>
+<text x="480" y="894" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#444444">24″</text>
+<line x1="672" y1="864" x2="672" y2="873" stroke="#444444" stroke-width="2"/>
+<text x="672" y="894" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#444444">36″</text>
+<line x1="864" y1="864" x2="864" y2="873" stroke="#444444" stroke-width="2"/>
+<text x="864" y="894" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#444444">48″</text>
+<line x1="58" y1="96" x2="58" y2="864" stroke="#444444" stroke-width="2"/>
+<line x1="50" y1="96" x2="66" y2="96" stroke="#444444" stroke-width="2"/>
+<line x1="50" y1="864" x2="66" y2="864" stroke="#444444" stroke-width="2"/>
+<text x="34" y="480" text-anchor="middle" transform="rotate(-90 34 480)" font-family="sans-serif" font-size="16" fill="#444444">48″</text>
+<text x="480" y="928" text-anchor="middle" font-family="sans-serif" font-size="16.5" fill="#555555">Listentafel auf der Mittellinie · Namensmarker paarweise gleich weit · Gelände symmetrisch · schematisch</text>
 </svg>

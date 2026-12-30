@@ -12,7 +12,7 @@ Die Hafenstadt auf **Acontecimento** lag im ersten Licht wie eine Postkarte, die
 
 Sela Armitage stand auf dem Dach der Zollhalle und sah zu, wie die Stellung der **PanOceania**-Truppen am Kai zusammenbrach, ohne zu fallen. PanOceania — **PanO**, die große, reiche, katholisch geprägte Macht der Menschlichen Sphäre — hielt hier eine Evakuierungslinie aus Kreide, Sandsäcken und guten Absichten, und eine Stellung, die hielt, während um sie herum Zivilisten in die Schusslinie liefen, war eine Entscheidung, die jede Sekunde neu getroffen werden musste.
 
-Unten, zwischen einem umgekippten Lastenheber und einer Reihe blauer Kühlcontainer, kniete Mara Voss. **Fusilier Lieutenant** — Fusiliere waren PanOs leichte Infanterie, das Rückgrat jeder Truppe, und als Lieutenantin trug sie den Befehl, den andere hören mussten. die Dienstmarke ihres Vaters in der Tasche, Gewehr im Anschlag, die linke Hand flach auf dem Rücken eines Hafenarbeiters, den sie hinter die Container drückte, während sie mit der rechten feuerte. Neben ihr Denis Adeyemi, der Hacker, das Papierbuch — Papier, in einem Feuergefecht — unter der Weste, beide Hände an einem toten Terminal. Und Lina Park, jung genug, dass Sela unwillkürlich nach ihrem Geburtsdatum in der Akte suchte, und alt genug, dass sie es nicht tat. Lina zog einen verwundeten Mann am Kragen über den Beton und schrie ihn dabei an, wach zu bleiben, als wäre Wachbleiben eine Frage des Willens.
+Unten, zwischen einem umgekippten Lastenheber und einer Reihe blauer Kühlcontainer, kniete Mara Voss. **Fusilier Lieutenant** — Fusiliere waren PanOs leichte Infanterie, das Rückgrat jeder Truppe, und als Lieutenantin trug sie den Befehl, den andere hören mussten, die Dienstmarke ihres Vaters in der Tasche, Gewehr im Anschlag, die linke Hand flach auf dem Rücken eines Hafenarbeiters, den sie hinter die Container drückte, während sie mit der rechten feuerte. Neben ihr Denis Adeyemi, der Hacker, das Papierbuch — Papier, in einem Feuergefecht — unter der Weste, beide Hände an einem toten Terminal. Und Lina Park, jung genug, dass Sela unwillkürlich nach ihrem Geburtsdatum in der Akte suchte, und alt genug, dass sie es nicht tat. Lina zog einen verwundeten Mann am Kragen über den Beton und schrie ihn dabei an, wach zu bleiben, als wäre Wachbleiben eine Frage des Willens.
 
 „Wir sind nicht hier, um PanO zu retten“, sagte Milo Ferreira in Selas Ohr. Milo war ein **Deva**, ALEPHs Verbindungsoffizier zu Menschen, Stimme wie ein gut gebügeltes Hemd, ein Mann, der Sätze trug wie Waffen. „Wir sind hier, um zu beobachten, ob die Evakuierungslinie hält, und um ALEPH eine Lage zu geben, bevor die Politik eine erfindet.“
 
@@ -114,7 +114,7 @@ Mara Voss drehte sich nicht um. „Links von mir ist frei“, sagte sie. „Rech
 
 „Eine. Warum halten Sie eine Stellung, die Sie nicht halten können?“
 
-Mara feuerte, lud nach, feuerte wieder. Ihre Hand fuhr kurz in die Tasche, zur Dienstmarke ihres Vaters, kalt und vertraut. „Weil hinter mir die Fähre ist. Und weil Weglaufen auch ein Befehl ist, nur einer, den ich mir nicht gegeben habe.“
+Mara feuerte, lud nach, feuerte wieder. „Weil hinter mir die Fähre ist. Und weil Weglaufen auch ein Befehl ist, nur einer, den ich mir nicht gegeben habe.“
 
 Sela kniete sich links von ihr in den Kies und schoss in die Gasse. Es war, dachte sie, eine sehr PanO-Antwort: ehrlich, stur und politisch vollkommen unbrauchbar. Sie mochte sie sofort. Das war, beruflich gesprochen, ein Problem.
 
@@ -164,14 +164,14 @@ Ibarra. Der Name fiel wie ein Stein in stilles Wasser. Sela kannte die Akte: Mar
 
 „War es nicht. Das macht es komplizierter.“
 
-In diesem Moment kam über den PanO-Kanal eine Nachricht, die Denis' Terminal mit einem Ton beantwortete, den Sela kannte: Priorität, verschlüsselt, mit dem Siegel einer Einheit, die nicht am Kai hätte sein dürfen. Mara las. Ihr Gesicht veränderte sich nicht. Ihre Hand tat es: Sie fuhr in die Tasche und schloss sich um die Dienstmarke ihres Vaters, als wollte sie sie festhalten.
+In diesem Moment kam über den PanO-Kanal eine Nachricht, die Denis' Terminal mit einem Ton beantwortete, den Sela kannte: Priorität, verschlüsselt, mit dem Siegel einer Einheit, die nicht am Kai hätte sein dürfen. Mara las. Ihr Gesicht veränderte sich nicht. Ihre Hand tat es: Sie schloss sich zur Faust.
 
 „Was ist das?“, fragte Lina.
 
 „Ein Angebot“, sagte Mara. „Und eine Rüstung, die schon unterwegs ist.“
 
 
-Was da kam, verstand Sela auch ohne den Text: **ORC** war PanOceanias schwere Infanterie, ein gepanzerter Anzug mit Servomotoren, der einen Menschen in eine kleine Festung verwandelte — stark genug, Feuer auszuhalten und Türen einzureißen, aber zu breit für enge Türen, zu laut im Wasser und unfähig, eine Hand behutsam zu halten. Gelesen wurde so eine Nachricht auf dem **Comlog**, Telefon, Ausweis, Brieftasche und Dienstausweis in einem Gerät. Mara las auf ihrem Comlog, und ihr Gesicht verriet den Preis, bevor sie ihn aussprach.
+Was da kam, verstand Sela auch ohne den Text: **ORC** war PanOceanias schwere Infanterie, ein gepanzerter Anzug mit Servomotoren, der einen Menschen in eine kleine Festung verwandelte — stark genug, Feuer auszuhalten und Türen einzureißen, aber zu breit für Türen, zu laut im Wasser und unfähig, eine Hand behutsam zu halten. Gelesen wurde so eine Nachricht auf dem **Comlog**, Telefon, Ausweis, Brieftasche und Dienstausweis in einem Gerät. Mara las auf ihrem Comlog, und ihr Gesicht verriet den Preis, bevor sie ihn aussprach.
 
 **[1]** Mara fragen, was in der Nachricht steht — direkt, vor ihren Leuten. [Beziehung: Mara; Information: Angebot] → 8
 **[2]** Milo die Nachricht über den ALEPH-Kanal spiegeln lassen, bevor Mara antwortet. [Information: Ibarra; Schuld: Milo] → 9
@@ -309,7 +309,7 @@ Mara sah sie lange an. „Woher wissen Sie das?“
 
 „Weil Sie heute Morgen einen Hafenarbeiter festgehalten haben, statt ihn zu benutzen. Und weil eine Unterschrift unter falschen Bedingungen kein Vertrag ist, sondern ein Hinterhalt mit Stempel.“ Sela hielt inne. „Ich sage nicht, lehnen Sie ab. Tomas braucht die Behandlung, das ist wahr, und Wahrheit ist kein Argument gegen eine andere Wahrheit. Ich sage nur: Unterschreiben Sie wissend. Dann ist es Ihre Entscheidung. Nicht Ibarras.“
 
-Mara berührte die Dienstmarke ihres Vaters in der Tasche. „Wissen Sie, was das Schlimmste ist? Ich nehme sie wahrscheinlich trotzdem. Für Tomas. Und dann weiß ich, dass ich es wusste, und kann mich nicht einmal selbst belügen.“
+„Wissen Sie, was das Schlimmste ist? Ich nehme sie wahrscheinlich trotzdem. Für Tomas. Und dann weiß ich, dass ich es wusste, und kann mich nicht einmal selbst belügen.“
 
 „Das“, sagte Sela, „ist der Unterschied zwischen einer Falle und einem Preis. Eine Falle lügt. Ein Preis sagt die Zahl.“
 
@@ -387,7 +387,7 @@ Sela schwieg einen Moment. „Weiß Denis es?“
 
 „Und jetzt geben sie ihr eine Rüstung, in der man sie besser sehen kann“, sagte Kian. „Sichtbare Offiziere sind nützlich. Sichtbare Offiziere sind ersetzbar, wenn die Bilder gut genug sind. Das haben Sie ihr gesagt, oder?“
 
-„Noch nicht“, sagte Sela und sah zu Mara, die vor der offenen Rüstung stand, die Hand in der Tasche, um die Dienstmarke ihres Vaters geschlossen. „Aber ich werde es. Warnungen sind billiger als Gräber.“
+„Noch nicht“, sagte Sela und sah zu Mara, die vor der offenen Rüstung stand, die Hände leer. „Aber ich werde es. Warnungen sind billiger als Gräber.“
 
 **[Weiter → 19]**
 
@@ -635,7 +635,7 @@ Später, als die Sonne über den Containern stand und die Stadt anfing, ihre Tot
 
 „Und was steht in Ihrem Protokoll?“
 
-Sela sah zu Mara hinüber, deren Hand in der Tasche die Dienstmarke ihres Vaters fand, klein und kalt, wo sie immer lag und wo die Rüstung sie nicht erreichen ließ. „Dass sie die Rüstung genommen hat, weil sie ihren Bruder liebt. Und dass Ibarra das wusste. Und dass Braga es wusste und warnte. Und dass wir es wussten und halfen. Alle wussten es. Das ist Porto Azul, Milo. Eine Stadt, in der alle alles wissen und trotzdem unterschreiben.“
+Sela sah zu Mara hinüber, die in der Rüstung stand und nicht an ihre Tasche kam. „Dass sie die Rüstung genommen hat, weil sie ihren Bruder liebt. Und dass Ibarra das wusste. Und dass Braga es wusste und warnte. Und dass wir es wussten und halfen. Alle wussten es. Das ist Porto Azul, Milo. Eine Stadt, in der alle alles wissen und trotzdem unterschreiben.“
 
 
 Und über allem hing, noch unausgesprochen, der **Cube**: das kleine Ding in jedem Menschen, das speicherte, wer er war — Erinnerungen, Muster, das, was von einer Person übrig blieb, wenn der Körper es nicht tat. Mit Cube und Lizenz konnte man zurückkommen, in einen neuen Körper, mit Namen und Geschichte. Ohne Lizenz blieb der Cube nur gespeichert: ein Mensch als versiegelte Möglichkeit, nicht als Versprechen. Noch sprach niemand in Porto Azul davon. Das würde sich ändern.
@@ -643,7 +643,7 @@ Und über allem hing, noch unausgesprochen, der **Cube**: das kleine Ding in jed
 **[1]** Milos Bericht und Selas Protokoll: zwei Listen, eine Wahrheit. [Information: Bericht; Schuld: Sela] → 32
 **[2]** Braga danken, langsam und ohne Zeugen, für die Randnotiz. [Beziehung: Braga; Information: Warnung] → 33
 **[3]** Tomas' Kopie prüfen: ob sie ankam, bevor Mara unterschrieb. [Beziehung: Tomas; Schuld: offen] → 34
-**[4]** Mara und die Dienstmarke ihres Vaters in der Tasche: ein Gespräch, bevor die Rüstung sie wieder schluckt. [Beziehung: Mara +1] → 35
+**[4]** Mara allein: ein Gespräch, bevor die Rüstung sie wieder schluckt. [Beziehung: Mara +1] → 35
 **[5]** Das Team sammeln: Kian, Prisha, Milo, DAK-7 — und was der Morgen gekostet hat. [Beziehung: Team +1] → 36
 
 ## 32
@@ -690,7 +690,7 @@ Die Kopie war angekommen, bevor Mara unterschrieb. Denis hatte es bestätigt, mi
 
 „Eine Schwester“, sagte Sela. „Und eine Lieutenantin, die einen Preis gezahlt hat, statt in eine Falle zu laufen. Der Unterschied wird wichtig, wenn Sie eines Tages gehen müssen. Dann wissen Sie, was es kostet, und Sie gehen trotzdem oder Sie bleiben wissend. Beides ist ehrlicher als Ibarras Eile.“
 
-Mara berührte die Dienstmarke ihres Vaters in der Tasche. „Und wenn ich gehe und die Behandlung endet?“
+„Und wenn ich gehe und die Behandlung endet?“
 
 „Dann steht es in meinem Protokoll, mit Namen: wer es versprochen hat, wer es gestrichen hat, wer es wusste. Und Tomas entscheidet dann selbst, wie ein Mensch, nicht wie eine Akte mit seinem Namen darin. Das hat er Ihnen geschrieben. Glauben Sie ihm.“
 
@@ -698,7 +698,7 @@ Mara berührte die Dienstmarke ihres Vaters in der Tasche. „Und wenn ich gehe 
 
 ## 35
 
-Mara stand ohne Rüstung am Kai, eine Hand in der Tasche um die Dienstmarke ihres Vaters, und sah auf das Wasser, wo die Fähre kleiner geworden war. Sela trat neben sie, dunkler Mantel, keine Abzeichen.
+Mara stand ohne Rüstung am Kai und sah auf das Wasser, wo die Fähre kleiner geworden war. Sela trat neben sie, dunkler Mantel, keine Abzeichen.
 
 „Sie haben mir heute geholfen, mich gewarnt und meine Akte gelesen“, sagte Mara. „In welcher Reihenfolge soll ich Ihnen danken und Ihnen misstrauen?“
 
@@ -706,7 +706,7 @@ Mara stand ohne Rüstung am Kai, eine Hand in der Tasche um die Dienstmarke ihre
 
 „Und wenn wir uns eines Tages gegenüberstehen? Nicht als Hilfe. Als Gegner.“
 
-Sela dachte an die SSS, an Aufträge, die noch nicht geschrieben waren, an eine Klinik, eine enge Tür, einen Cube, von dem noch niemand gesprochen hatte. „Dann hoffe ich, dass wir uns an heute erinnern: an die Linie, die Namen, die linke Seite, die mir gehörte. Und dass wir beide wissen, was ein Befehl kostet, bevor wir ihn ausführen.“
+Sela dachte an die SSS, an Aufträge, die noch nicht geschrieben waren, an eine Klinik, eine Tür, einen Cube, von dem noch niemand gesprochen hatte. „Dann hoffe ich, dass wir uns an heute erinnern: an die Linie, die Namen, die linke Seite, die mir gehörte. Und dass wir beide wissen, was ein Befehl kostet, bevor wir ihn ausführen.“
 
 Mara nickte langsam. „Kein Tod ohne Namen, Sela Armitage.“
 
@@ -850,7 +850,7 @@ Prisha sah Sela an. Sela sah Milo an. Milo sah in die Ferne, wo Berichte wuchsen
 
 Milo Ferreira, Deva, Verbindungsoffizier, Mann der Sätze wie Waffen, lächelte zum ersten Mal an diesem Tag ehrlich. „Sie lernen schnell. Das wird in Ihrer Akte stehen. Als Problem.“
 
-Kian putzte seine Stiefel. Prisha packte den Klinikwagen. DAK-7 trug schon die ersten Kisten, ohne gefragt zu werden. Und Sela Armitage ging durch den Abend von Porto Azul zur Klinik am Hafen, wo eine Rüstung vor einer zu engen Tür stand und eine Schwester, die für ihren Bruder unterschrieben hatte, lernen musste, was die Rüstung nicht konnte.
+Kian putzte seine Stiefel. Prisha packte den Klinikwagen. DAK-7 trug schon die ersten Kisten, ohne gefragt zu werden. Und Sela Armitage ging durch den Abend von Porto Azul zur Klinik am Hafen, wo eine Rüstung vor einer zu schmalen Tür stand und eine Schwester, die für ihren Bruder unterschrieben hatte, lernen musste, was die Rüstung nicht konnte.
 
 Hinter ihr lag der Kai mit seinen Namen. Vor ihr lag die Tür.
 
@@ -872,7 +872,7 @@ Vor der Klinik stand die Rüstung. Mara Voss, ORC Troop Lieutenant, sichtbar fü
 
 Mara drehte den Helm zu ihr. „Meine linke Seite gehört Ihnen, Sela. Wie am Kai.“
 
-„Wie am Kai“, sagte Sela. „Nur dass es hier keine Schüsse gibt. Nur Wasser, Listen und eine enge Tür. Das wird schwieriger.“
+„Wie am Kai“, sagte Sela. „Nur dass es hier keine Schüsse gibt. Nur Wasser, Listen und eine Tür. Das wird schwieriger.“
 
 **[Weiter → 49]**
 
@@ -922,7 +922,7 @@ Sela schrieb Mara, bevor die SSS vor der Klinik stand, weil Überraschungen unte
 
 Die Antwort kam schnell, ohne Rang, ohne Verfahren: *Verstanden. Lina geht durch die enge Tür. Denis liest Namen. Ich halte die Linie. Passen Sie auf, dass ich niemanden zertrete, den ich retten will. — Mara*
 
-Sela las es zweimal. Eine Lieutenantin, die in einer Festung stand und um Augen bat, statt Befehle zu geben, die sie nicht sehen konnte. Das war der Mensch, den PanO als Plakat benutzen würde und den ALEPH als Variable führte und den Sela in ihr Protokoll schrieb, mit Namen, mit Bruder, mit der Dienstmarke ihres Vaters in der Tasche.
+Sela las es zweimal. Eine Lieutenantin, die in einer Festung stand und um Augen bat, statt Befehle zu geben, die sie nicht sehen konnte. Das war der Mensch, den PanO als Plakat benutzen würde und den ALEPH als Variable führte und den Sela in ihr Protokoll schrieb, mit Namen, mit Bruder.
 
 „Sie antwortet wie ein Mensch“, sagte Milo über ihre Schulter.
 
@@ -990,7 +990,7 @@ Sela hörte zu und dachte, dass Milo der politische Preis des Verbündeten-Kampf
 
 ## 53
 
-Denis las die Liste laut vor, neben der Rüstung, das Buch in der Hand, damit kein Mensch als Zahl in diese Nacht hineinging. „Ana, Zimmer drei, mit Baby. Beatriz Costa, Bein, Zeugin. Miguel Santos, sechzehn, Schulter, Angst gehabt, dagestanden. Tomas Voss, Behandlung, Priorität, Bruder. Lina Park, Fusilierin, enge Tür. Mara Voss, ORC, Linie. Sela Armitage, SSS, linke Seite.“ Er sah auf. „Und die Toten von heute: Rui Almeida. Duarte. Unbekannt, Silo. F. Almeida. Manuel Ribeiro. Ana Beatriz Lima.“ Er schloss das Buch erst, als jeder Name einmal laut im Raum gestanden hatte.“
+Denis las die Liste laut vor, neben der Rüstung, das Buch in der Hand, damit kein Mensch als Zahl in diese Nacht hineinging. „Ana, Zimmer drei, mit Baby. Beatriz Costa, Bein, Zeugin. Miguel Santos, sechzehn, Schulter, Angst gehabt, dagestanden. Tomas Voss, Behandlung, Priorität, Bruder. Lina Park, Fusilierin, Tür. Mara Voss, ORC, Linie. Sela Armitage, SSS, linke Seite.“ Er sah auf. „Und die Toten von heute: Rui Almeida. Duarte. Unbekannt, Silo. F. Almeida. Manuel Ribeiro. Ana Beatriz Lima.“ Er schloss das Buch erst, als jeder Name einmal laut im Raum gestanden hatte.“
 
 Die Warteschlange war still geworden. Jemand wiederholte einen Namen, leise, dann ein anderer. Sela übernahm sie in ihr Protokoll, einen nach dem anderen, wie sie es am Kai getan hatte, erst Hand, dann Akte.
 
@@ -1028,10 +1028,10 @@ Sela stand links von ihr und schrieb etwas in ihr Protokoll, nicht in die Akte. 
 
 ## 56
 
-Am Abend am Kai wusste Sela Armitage drei Dinge, die sie am Morgen noch nicht gewusst hatte. Erstens: Mara Voss war kein Plakat und keine Variable, sondern eine Schwester, die wissend unterschrieben hatte, für Tomas, für das Team, für die Linie — und die Dienstmarke ihres Vaters lag in ihrer Tasche unter der Rüstung, unerreichbar, solange sie die Stellung trug, die sie jetzt selbst war. Zweitens: Helfen war ein politisches Signal, und sie hatte es trotzdem getan, mit ihrem Namen darunter, und die Folgen würden in drei Hauptstädten drei verschiedene Skandale geben und in Porto Azul vielleicht einen Grund, der SSS zu glauben. Drittens: Es gab Türen, durch die Festungen nicht passten, und Menschen, die hindurchgingen, wenn man ihnen vertraute statt zu befehlen — Lina durch die enge Tür, Prisha in die Klinik, Milo in die Verhandlungen, Kian auf die Dächer, Sieben bis zur Kinderstation und nicht weiter.
+Am Abend am Kai wusste Sela Armitage drei Dinge, die sie am Morgen noch nicht gewusst hatte. Erstens: Mara Voss war kein Plakat und keine Variable, sondern eine Schwester, die wissend unterschrieben hatte, für Tomas, für das Team, für die Linie — und die Dienstmarke ihres Vaters lag in ihrer Tasche unter der Rüstung, unerreichbar, solange sie die Stellung trug, die sie jetzt selbst war. Zweitens: Helfen war ein politisches Signal, und sie hatte es trotzdem getan, mit ihrem Namen darunter, und die Folgen würden in drei Hauptstädten drei verschiedene Skandale geben und in Porto Azul vielleicht einen Grund, der SSS zu glauben. Drittens: Es gab Türen, durch die Festungen nicht passten, und Menschen, die hindurchgingen, wenn man ihnen vertraute statt zu befehlen — Lina durch die Tür, Prisha in die Klinik, Milo in die Verhandlungen, Kian auf die Dächer, Sieben bis zur Kinderstation und nicht weiter.
 
 Hinter ihr lag der Kai mit seinen Namen: Rui Almeida, Duarte, Unbekannt, F. Almeida, Manuel Ribeiro, Ana Beatriz Lima. Vor ihr lag die Klinik, das Wasser, die Liste, die nicht stimmte, die Nacht.
 
-Sela ging zur Linie zurück, links von Mara, wo sie hingehörte, solange Verbündete Gegner waren und Gegner einander halfen. Schön, aber mit Preis. Der Preis wurde jetzt fällig, Tür für Tür.
+Sela ging zur Linie zurück, links von Mara, wo sie hingehörte, solange Verbündete Gegner waren und Gegner einander halfen. Schön, aber mit Preis.
 
 **[Weiter → 57]**
