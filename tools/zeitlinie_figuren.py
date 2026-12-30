@@ -86,7 +86,7 @@ def zeitlinie_text(f):
     return f"{generation(f)}. {erlebt(f)} {kreuzung(f)}"
 
 def main():
-    figuren = json.loads((ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json").read_text(encoding="utf-8"))
+    figuren = json.loads((ROOT / "tools/hoerbuch/figuren.json").read_text(encoding="utf-8"))
     texte = {f["nr"]: zeitlinie_text(f) for f in figuren}
     p = ROOT / "charakterbuch/CHARAKTERBUCH.md"
     text = p.read_text(encoding="utf-8")

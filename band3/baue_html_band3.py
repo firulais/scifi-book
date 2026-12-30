@@ -257,7 +257,8 @@ def main():
         src, dst = ROOT/f"bilder/titel/{name}", DOCS/f"assets/img/{name}"
         if src.exists() and not dst.exists(): shutil.copy(src, dst)
     for svg in (ROOT/"missionsbuch-band3/svg").glob("*.svg"):
-        dst = DOCS/f"assets/{svg.name}"
+        name = svg.stem + "-band3.svg" if svg.name in ("marker.svg","zustandsblatt.svg") else svg.name
+        dst = DOCS/f"assets/{name}"
         if not dst.exists() or dst.read_bytes() != svg.read_bytes(): shutil.copy(svg, dst)
     for n in range(1, 281):
         src = ROOT/f"bilder/abschnitte-band3/abschnitt-{n:03d}.webp"

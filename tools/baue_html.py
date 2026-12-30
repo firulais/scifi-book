@@ -1630,8 +1630,8 @@ FIGUR_JEN = None
 def figuren_daten():
     global FIGUR_JEN
     if FIGUR_JEN is None:
-        pfad = ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json"
-        FIGUR_JEN = [f for f in json.loads(pfad.read_text(encoding="utf-8")) if f["nr"] <= 46] if pfad.exists() else []  # Band 1 kennt 46 Figuren, figuren.json hat inzwischen 72
+        pfad = ROOT / "tools/hoerbuch/figuren.json"
+        FIGUR_JEN = [f for f in json.loads(pfad.read_text(encoding="utf-8")) if f["nr"] <= 46]  # Band 1 kennt 46 Figuren, figuren.json hat inzwischen 72
     return FIGUR_JEN
 
 def figuren_treffer(text):

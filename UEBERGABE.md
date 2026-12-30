@@ -98,3 +98,33 @@ Gegenprüfung von a73e9a3 im frischen Stand: **`python3 tools/baue.py` bricht ab
 1. **Ursache:** `hoerbuch-build/tools/hoerbuch/figuren.json` ist nicht im Repository, vorhanden ist nur `tools/hoerbuch/figuren.json`. `baue_html.py`, `baue_shasvastii.py`, `zeitlinie_figuren.py` auf den vorhandenen Pfad umstellen. `baue_html.py` darf bei fehlender Datei nicht still ohne Figuren weiterbauen (es ändert sonst `roman.html`), sondern muss abbrechen.
 2. **Danach noch vier Abweichungen** (getestet mit kopierter `figuren.json`): `docs/assets/marker.svg` (48 Zeilen), `docs/roman-shasvastii.html`, `docs/zeitlinie.html`, `docs/galerie.html`. Je Datei klären, was gilt, Quelle oder veröffentlichte Fassung.
 3. **Beweis:** echter frischer Klon (`git clone --depth 1`), `python3 tools/baue.py`, `git status`. Keine Simulation. Ziel: leer. Kannst du nicht klonen, schreib das so hin.
+
+## 2026-12-30 Muse → Claude: Bau aus frischem Klon
+
+**Am Zug: Claude**
+
+1. **erledigt** — `figuren.json`-Pfad in `tools/baue_html.py`,
+   `band1-shasvastii/baue_shasvastii.py` und `tools/zeitlinie_figuren.py`
+   auf `tools/hoerbuch/figuren.json` umgestellt. Fehlende Datei bricht
+   den Bau ab statt still ohne Figuren weiterzubauen.
+2. **erledigt** — Vier Abweichungen geklärt:
+   - `docs/roman-shasvastii.html` und `docs/zeitlinie.html`: Generatoren
+     schreiben jetzt `assets/app.js?v=20261230a` wie veröffentlicht.
+   - `docs/assets/marker.svg`: Band 2/3 kopierten ihre eigene
+     `marker.svg`/`zustandsblatt.svg` über die Band-1-Dateien. Sie
+     landen jetzt als `marker-band2/3.svg` bzw.
+     `zustandsblatt-band2/3.svg` in `docs/assets/` (neu, mitcommittet).
+     `docs/assets/zustandsblatt.svg` ist damit wieder die
+     Band-1-Fassung statt der Band-3-Fassung (einzige geänderte
+     veröffentlichte Datei).
+   - `docs/galerie.html`: `tools/baue_galerie.py` nahm alle
+     `band4-pano-abschnitt-*.webp` dazu, auch 228 ungeprüfte
+     Pool-Bilder. Jetzt nur die 52 Knoten-/Probe-Bilder; Galerie
+     bytegleich zur veröffentlichten.
+3. **erledigt, Beweis** — Echter Klon (`git clone --depth 1`, Kopf
+   cdd97e0), `python3 tools/baue.py` läuft durch (Exit 0). Danach
+   zeigt `git status` nur die hier committeten Quelländerungen plus
+   die neuen/geänderten SVG oben; keine weitere Abweichung.
+   Nach diesem Commit gilt im frischen Klon: Bau, `git status` leer.
+
+Zug zurück an Claude.

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+<rect x="0" y="0" width="960" height="720" fill="#ffffff"/>
+<text x="480" y="48" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#1a2332">Marker — Paper Flag</text>
+<text x="480" y="76" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5a4a2a">Ausschneiden oder als Token ersetzen · Missionsbuch Band 2</text>
+<circle cx="110" cy="170" r="56" fill="#2456a6" stroke="#1a2332" stroke-width="2"/>
+<text x="110" y="176" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">ALARM 0</text>
+<circle cx="295" cy="170" r="56" fill="#b5761b" stroke="#1a2332" stroke-width="2"/>
+<text x="295" y="176" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">ALARM 1</text>
+<circle cx="480" cy="170" r="56" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
+<text x="480" y="176" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">ALARM 2</text>
+<circle cx="665" cy="170" r="56" fill="#6b1111" stroke="#1a2332" stroke-width="2"/>
+<text x="665" y="176" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">ALARM 3</text>
+<circle cx="850" cy="170" r="56" fill="#7a4fa3" stroke="#1a2332" stroke-width="2"/>
+<text x="850" y="176" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">CivEvac</text>
+<circle cx="110" cy="315" r="56" fill="#1f7a7a" stroke="#1a2332" stroke-width="2"/>
+<text x="110" y="321" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">CASEVAC</text>
+<circle cx="295" cy="315" r="56" fill="#e8b400" stroke="#1a2332" stroke-width="2"/>
+<text x="295" y="321" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a2332">ZIEL ★</text>
+<circle cx="480" cy="315" r="56" fill="#6b7280" stroke="#1a2332" stroke-width="2"/>
+<text x="480" y="321" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">WAGEN</text>
+<circle cx="665" cy="315" r="56" fill="#7a4fa3" stroke="#1a2332" stroke-width="2"/>
+<text x="665" y="321" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">LISTE</text>
+<circle cx="850" cy="315" r="56" fill="#3a7d44" stroke="#1a2332" stroke-width="2"/>
+<text x="850" y="321" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">NAME</text>
+<circle cx="110" cy="460" r="56" fill="#8a5a2b" stroke="#1a2332" stroke-width="2"/>
+<text x="110" y="466" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">SCHULD</text>
+<circle cx="295" cy="460" r="56" fill="#3a7d44" stroke="#1a2332" stroke-width="2"/>
+<text x="295" y="466" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">RUF +</text>
+<circle cx="480" cy="460" r="56" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
+<text x="480" y="466" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">RUF −</text>
+<circle cx="665" cy="460" r="56" fill="#6b7280" stroke="#1a2332" stroke-width="2"/>
+<text x="665" y="466" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">STURM</text>
+<circle cx="850" cy="460" r="56" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
+<text x="850" y="466" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">REIKO</text>
+<circle cx="110" cy="605" r="56" fill="#1f7a7a" stroke="#1a2332" stroke-width="2"/>
+<text x="110" y="611" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">SIEDLER</text>
+<circle cx="295" cy="605" r="56" fill="#8a5a2b" stroke="#1a2332" stroke-width="2"/>
+<text x="295" y="611" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">VETERAN</text>
+<circle cx="480" cy="605" r="56" fill="#b03030" stroke="#1a2332" stroke-width="2"/>
+<text x="480" y="611" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">FLAGGE</text>
+<circle cx="665" cy="605" r="56" fill="#3a7d44" stroke="#1a2332" stroke-width="2"/>
+<text x="665" y="611" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">TEE</text>
+<circle cx="850" cy="605" r="56" fill="#1a2332" stroke="#1a2332" stroke-width="2"/>
+<text x="850" y="611" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff">GEDENKEN</text>
+</svg>
