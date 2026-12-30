@@ -45,8 +45,8 @@ weil der erste Versuch an Füllsätzen gescheitert ist. Passt der Akt, läuft al
 ## Aufgabenliste (Codes stabil, Status hier nachtragen)
 
 ### Priorität 1: Gegenseite Band 2 „No Return Address“ (`band2/manuskript-shindenbutai`)
-- [ ] G2.01 Umsetzungsbibel (Grundlage: `KONZEPT-GEGENSEITE-BAND23.md`, `band2/FIGUREN-SHINDENBUTAI.md`)
-- [ ] G2.02 Akt 1 neu, pushen mit „Zug an Claude“, Prüfung durch Claude
+- [x] G2.01 Umsetzungsbibel (Grundlage: `KONZEPT-GEGENSEITE-BAND23.md`, `band2/FIGUREN-SHINDENBUTAI.md`)
+- [x] G2.02 Akt 1 neu, pushen mit „Zug an Claude“, Prüfung durch Claude
 - [ ] G2.03 Akt 2
 - [ ] G2.04 Akt 3
 - [ ] G2.05 Akt 4
@@ -70,3 +70,4 @@ Noch nicht freigegeben. Je Band:
 - [ ] N.03 Haupttrack Akt 1 bis 5 nach der Schleife, Gesamtprüfung
 - [ ] N.04 Gegenseite Akt 1 bis 5 nach der Schleife, Gesamtprüfung
 - [ ] N.05 Missionen, Figuren, Listen, Bilder, Web
+
