@@ -37,6 +37,14 @@ Vor jedem Prompt den ganzen Abschnitt und die Nachbarabschnitte lesen: Kleidung 
 
 `docs/*.html`, `tools/`, Manuskripte, PDFs und die vorhandenen Szenenbilder. Claude prüft und blendet ein.
 
+## Gleichzeitiges Arbeiten
+
+Claude arbeitet währenddessen im selben Repository weiter.
+
+- Du lädst nur neue Dateien in `docs/assets/img/`, `bilder/abschnitte-band*/` und die Register `bilder/REGISTER-BAND*.md` hoch. Keine andere Datei.
+- Vor jedem Hochladen den aktuellen Stand holen (`git pull --rebase`). Nie mit Gewalt pushen, nichts zurücksetzen.
+- Bei einem Konflikt anhalten und Rinaldo melden.
+
 ## Fehlende Nummern
 
 ### Band 4 PanO — `band4/manuskript-pano/`, Dateien `band4-pano-abschnitt-NNN.webp`
