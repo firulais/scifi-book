@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Muse arbeitet ohne Kontaktbögen; Claude prüft nach dem Hochladen | `ANWEISUNG-MUSE-BILDER-BAND45.md`, `bilder/METHODE-BILDER.md` | dieser |
 | Korrektur: Band 4 PanO hat 52 echte Szenenbilder (nicht 8), jetzt eingeblendet. Auftrag an Muse ersetzt: 918 fehlende Bilder Band 4 und 5 | `ANWEISUNG-MUSE-BILDER-BAND45.md`, `tools/baue_band45.py`, `docs/` | dieser |
 | Band 4 ALEPH, Band 5 PanO und ALEPH: je 50 gesichtete Stimmungsbilder in den Abschnitten eingeblendet; „Default-Haupttrack“ in den Manuskripten heißt „Haupttrack“ (PDF ab dem nächsten Bau) | `tools/baue_band45.py`, `band*/manuskript*`, `docs/` | dieser |
 | Kopfzeile und Fenstertitel: Serientitel „Playable Books Human Sphere“; neuer Slogan ohne Bandzahl „Jede Rettung hat ihren Preis.“ (PDF-Fußzeile ab dem nächsten Bau) | `STARTSEITE.md`, `tools/baue.py`, `tools/baue_html.py`, `docs/` | dieser |

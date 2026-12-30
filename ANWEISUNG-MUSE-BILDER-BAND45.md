@@ -30,8 +30,8 @@ Vor jedem Prompt den ganzen Abschnitt und die Nachbarabschnitte lesen: Kleidung 
 2. Erzeugen in 1600×760, Web-Kopie 800×380 nach `docs/assets/img/`, Quelle nach `bilder/abschnitte-band<N>-<track>/abschnitt-NNN.webp`.
 3. Jedes Bild selbst ansehen: Ort, Personen, Zustand, Handlung.
 4. Prompt und Prüfung je Bild ins Register `bilder/REGISTER-BAND<N>-<TRACK>.md`.
-5. Kontaktbogen je Paket an Rinaldo. **Erst nach Freigabe hochladen.** Beim ersten Paket (Band 4 PanO, Akt 1) warten.
-6. Nach dem Hochladen „Zug an Claude“ mit den Nummern melden.
+5. **Keine Kontaktbögen** (auch wenn `bilder/METHODE-BILDER.md` sie verlangt). Jedes Paket direkt hochladen und „Zug an Claude“ mit den Nummern melden.
+6. Nur nach dem ersten Paket (Band 4 PanO, Akt 1) anhalten, bis Rinaldo „weiter“ sagt. Danach ohne Halt.
 
 ## Nicht anfassen
 

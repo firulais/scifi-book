@@ -177,3 +177,7 @@ für Postkartenlicht. Jedes Bild aus einer konkreten Szene: Ort,
 Tageszeit, Wetter, innerer Konflikt, ein Gegenstand. Licht/Wetter
 folgen der Figur. Probe: Zhou Wei in
 `bilder/korrektur-37-massstab/` (Prompt wörtlich im Register dort).
+
+## Änderung 30.12.2026
+
+Keine Kontaktbögen mehr an Rinaldo (kosten zu viele Credits). Hochladen direkt nach eigener Sichtprüfung; Claude prüft danach.
