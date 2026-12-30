@@ -1907,3 +1907,1076 @@ Rest Paket 7 (2026-12-30): 107/108 per Edit (nur Bildausschnitt) korrigiert und 
 
 ---
 
+
+
+---
+
+## Akt 3 neu 2026-12-30 (46 Bilder)
+
+# Register Band 4 PanO Akt 3 neu — 46 Bilder
+
+Stand 2026-12-30. Nummern: 114, 115, 116, 117, 118, 120, 121, 122, 123, 124, 126, 127, 128, 129, 130, 132, 133, 134, 135, 136, 138, 139, 140, 141, 142, 144, 145, 146, 147, 148, 150, 151, 152, 153, 154, 156, 157, 158, 159, 160, 162, 163, 164, 165, 166, 167.
+Lina lebt bis §137, ab §138 nie lebend. Korrekturen: Lina deutlich erwachsen, kein buntes Tuch in Maras Hand, keine Pseudo-Schrift, Beine/Köpfe ganz. Fragmente in Erzeugungsreihenfolge; b/c-Fragmente ersetzen Nein-Fassungen der Vorfragmente.
+
+
+---
+
+## Fragment teil1
+
+# Register Akt 3 Teil 1 — Band 4 PanO §114, 115, 116, 117, 118, 120
+
+Quelle: `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md` (§113–123 ganz gelesen, je Bild Abschnitt + Nachbarabschnitte). Maßstab: `abschnitt-006.webp` / `abschnitt-111.webp` (1600×760, warm farbig, ganze Figuren); `abschnitt-007.webp` existiert nicht.
+Ablage je Bild: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` (1600×760) + `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` (800×380). Rohbilder 2048×976 in `bilder/abschnitte-band4-pano-neu/roh-akt3-teil1/`, mit PIL nur oben 3 px beschnitten (Zielratio) und skaliert — keine Köpfe/Beine geschnitten. Nichts hochgeladen, keine Kontaktbögen.
+
+Gemeinsame Lage (§113): Morgengrauen/Halbdunkel, Hof des Zollhauses Porto Azul, Evakuierungslinie zum Hafen. Lina Park (19, erwachsene Frau, lebt, wach) verwundet auf Trage, Bauchverband; Mara Voss (34) in schwarzer ORC-Rüstung; Selin Yilmaz Ärztin (dunkle Locken, Klinikmantel); Denis Adeyemi (41); June nur per Comlog/Hologramm.
+
+## §114
+- Ort/Tageszeit: Hof des Zollhauses am Hafen, warmes Morgenlicht, nasse Betonplatten.
+- Wer/Kleidung: Mara schwarze ORC-Rüstung kniend; Lina 19 blau-weiße Fusilier-Rüstung geöffnet, Bauchverband, auf Trage; Selin Klinikmantel kniend.
+- Handlung: Mara als Wand zwischen Dächern und Trage, Funken an Schulterplatte, Schlange duckt sich, Selin drückt Kompresse auf Verband, Lina wach.
+- Muss sichtbar: kniende gepanzerte Mara, Funken, Trage ganz, Selins Hand am Verband, duckende Wartende.
+- Referenzen: `bilder/referenzen-band45/mara-orc.webp`, `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp` (nur Identität).
+- Prompt wörtlich (Ersterzeugung): „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Morgenlicht, Hof eines alten Zollhauses am Hafen, nasse Betonplatten, Evakuierungsschlange duckt sich im Hintergrund. Ein Handlungsmoment, keine Pose: Die Frau aus dem ersten Referenzbild als Mara, 34, in massiver schwarzer ORC-Panzerrüstung, kniet als schützende Wand zwischen Dächern und einer Trage, Funken springen von ihrer Schulterplatte, ganzer Kopf und ganze Beine/Stiefel sichtbar. Auf der Trage die deutlich erwachsene Frau aus dem zweiten Referenzbild als Lina, 19, kurze schwarze Haare, blau-weiße Fusilier-Rüstung geöffnet, Bauchverband, wach und flüsternd, ganzer Körper Kopf bis Füße sichtbar. Daneben die Frau aus dem dritten Referenzbild als Ärztin Selin, dunkle Locken, Klinikmantel, kniet und drückt eine Kompresse auf Linas Verband, ganzer Kopf und Beine sichtbar. Kein buntes Tuch in Maras Hand, keine Schrift, keine Pseudo-Schriftzeichen, keine Logos, alle Flächen leer.“
+- Prompt wörtlich (Edit, ein Punkt: Linas Füße waren rechts abgeschnitten): „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Editiere das erste Bild mit genau einer Änderung: Zeige dieselbe Szene aus etwas größerer Entfernung, sodass die Trage mit der verwundeten erwachsenen Frau vollständig im Bild liegt, ihre beiden Füße mit deutlichem Abstand zum rechten Bildrand, alle Köpfe ganz und alle Beine vollständig sichtbar. Alles andere unverändert: schwarze ORC-Rüstung mit Funken an der Schulter, Ärztin mit Kompresse, duckende Schlange, warmes Morgenlicht am Hafen. Kein buntes Tuch in der Hand der Gepanzerten, keine Schrift, keine Pseudo-Schriftzeichen, keine Logos.“
+- Prüfung (selbst angesehen, roh + final): Ort ja, Personen/Geschlecht/Alter ja, Kleidung ja, Handlung ja, Köpfe ganz ja, Beine/Füße nach Edit ganz ja, kein Text/Logo/Pseudo-Schrift erkennbar, kein buntes Tuch in Maras Hand ja.
+- Restfehler: Morgenlicht heller als „Halbdunkel“ in §113; Linas Gesicht sehr jung wirkend (erwachsener Körper, 19); Selin mit Haarblume und kleinem Foto-Ausweis (ohne lesbare Schrift), im Text nicht erwähnt; kein Blut am Mundwinkel.
+
+## §115
+- Ort/Tageszeit: Außentreppe altes Hafengebäude/Zollhaus, warmes Morgenlicht, Hafen dahinter.
+- Wer/Kleidung: Mara schwarze ORC-Rüstung auf Treppe; Lina 19 auf Trage unten; Selin Klinikmantel an Trage.
+- Handlung: Mara eilt Treppe hinunter zurück zu Lina; oben verlassenes Gewehr + dampfende Tasse.
+- Muss sichtbar: Treppe, Mara in Bewegung ganz, Gewehr und warme Tasse, Trage mit Lina und Selin.
+- Referenzen: `bilder/referenzen-band45/mara-orc.webp`, `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Morgenlicht, Außentreppe eines alten Hafengebäudes am Zollhaus, nasse Stufen, Hafen im Hintergrund. Ein Handlungsmoment, keine Pose: Die Frau aus dem ersten Referenzbild als Mara, 34, in massiver schwarzer ORC-Panzerrüstung, eilt die Treppe hinunter zurück zur Trage, ganzer Kopf, ganze Beine und Stiefel sichtbar, nichts abgeschnitten. Oben auf dem Treppenabsatz ein verlassenes Gewehr und eine dampfende Tasse. Unten die deutlich erwachsene Frau aus dem zweiten Referenzbild als Lina, 19, kurze schwarze Haare, blau-weiße Rüstung geöffnet, Bauchverband, wach auf einer Trage, ganzer Körper Kopf bis Füße sichtbar. Daneben die Frau aus dem dritten Referenzbild als Ärztin Selin, dunkle Locken, Klinikmantel, kniet an der Trage und hält den Verband. Kein buntes Tuch in Maras Hand, keine Schrift, keine Pseudo-Schriftzeichen, keine Logos, alle Flächen leer.“
+- Prüfung: Ort ja, Personen ja, Kleidung ja, Handlung ja, Köpfe ganz ja, Beine ganz ja, kein Text/Logo/Pseudo ja, kein buntes Tuch ja.
+- Restfehler: Gewehr/Tasse liegen auf Mauer am Treppenfuß statt oben auf dem Dach/Absatz; Selin lächelt leicht (Lage ernster); Licht heller als Halbdunkel; Haarblume/Foto-Ausweis wie §114.
+
+## §116
+- Ort/Tageszeit: Überdachter Hof/Kai am Zollhaus, Morgenlicht, Evakuierungslinie mit Koffern.
+- Wer/Kleidung: Mara schwarze ORC-Rüstung stehend; Selin Klinikmantel an Trage; Lina 19 auf Trage, Bauchverband.
+- Handlung: Mara winkt/spricht die Linie weiter („Stimmen statt Hände“), Selin arbeitet mit Kompresse, Lina lächelt schwach wach.
+- Muss sichtbar: erhobener Arm + sprechende Mara, Wartende mit Koffern, Selins Arbeit, Lina ganz.
+- Referenzen: `bilder/referenzen-band45/mara-orc.webp`, `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Morgenlicht, Hof des Zollhauses am Hafen, Evakuierungslinie mit Koffern zieht langsam vorbei. Ein Handlungsmoment, keine Pose: Die Frau aus dem ersten Referenzbild als Mara, 34, in massiver schwarzer ORC-Panzerrüstung, steht neben einer Trage und winkt die Wartenden mit erhobenem Arm weiter, spricht laut, ganzer Kopf, ganze Beine und Stiefel sichtbar. Die Frau aus dem dritten Referenzbild als Ärztin Selin, dunkle Locken, Klinikmantel, arbeitet konzentriert an der Trage, Kompresse in der Hand. Auf der Trage die deutlich erwachsene Frau aus dem zweiten Referenzbild als Lina, 19, kurze schwarze Haare, blau-weiße Rüstung geöffnet, Bauchverband, schwaches Lächeln, wach, ganzer Körper Kopf bis Füße sichtbar. Kein buntes Tuch in Maras Hand, keine Schrift, keine Pseudo-Schriftzeichen, keine Logos, alle Flächen leer.“
+- Prüfung: Ort ja, Personen ja, Kleidung ja, Handlung ja, Köpfe ganz ja, Beine: Maras sichtbares Bein ganz, zweites hinter Trage verdeckt (nicht vom Bildrand geschnitten), Lina ganz; kein Text/Logo/Pseudo erkennbar; kein buntes Tuch ja.
+- Restfehler: eher helle Kai-Halle als enger Zollhaus-Hof; Lina wirkt sehr jung/gesund lächelnd, kein Blut; Haarblume/Foto-Ausweis; Rollstuhl/Pflanze rechts Zusatzdeko.
+
+## §117
+- Ort/Tageszeit: Ruhige Ecke am Zollhaus/Kai, Morgenlicht, Linie weit im Hintergrund.
+- Wer/Kleidung: Mara schwarze ORC-Rüstung kniend, ein Handschuh abgelegt; Lina 19 auf Trage, Bauchverband. Selin in §117 nicht genannt, nicht gezeigt.
+- Handlung: Mara hält mit bloßer Hand Linas Hand, Haut an Haut; Lina wach, klarer Blick.
+- Muss sichtbar: bloße Hand in Linas Hand, abgelegter Panzerhandschuh, Trage ganz.
+- Referenzen: `bilder/referenzen-band45/mara-orc.webp`, `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`.
+- Prompt wörtlich (Ersterzeugung): „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Morgenlicht, ruhige Ecke im Hof des Zollhauses am Hafen, Evakuierungslinie weit im Hintergrund. Ein intimer Handlungsmoment, keine Pose: Die Frau aus dem ersten Referenzbild als Mara, 34, in massiver schwarzer ORC-Panzerrüstung, kniet neben einer Trage, ein Panzerhandschuh liegt abgelegt auf dem Boden, ihre bloße Hand hält fest die Hand der Verwundeten, ganzer Kopf und ganze Beine/Stiefel sichtbar. Auf der Trage die deutlich erwachsene Frau aus dem zweiten Referenzbild als Lina, 19, kurze schwarze Haare, blau-weiße Rüstung geöffnet, Bauchverband, klare wache Augen, spricht ernst, ganzer Körper Kopf bis Füße sichtbar, ihre Hand umklammert Maras bloße Hand. Kein buntes Tuch in Maras Hand, keine Schrift, keine Pseudo-Schriftzeichen, keine Logos, alle Flächen leer.“
+- Prompt wörtlich (Edit, ein Punkt: Füße rechts abgeschnitten; Tippfehler „bloer“ stand so im Aufruf): „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Editiere das erste Bild mit genau einer Änderung: Zeige dieselbe Szene aus etwas größerer Entfernung, sodass die Trage mit der verwundeten erwachsenen Frau vollständig im Bild liegt, ihre beiden Füße mit deutlichem Abstand zum rechten Bildrand, alle Köpfe ganz und alle Beine vollständig sichtbar. Alles andere unverändert: kniende Frau in schwarzer ORC-Rüstung hält mit bloer Hand die Hand der Verwundeten, abgelegter Panzerhandschuh auf dem Boden, warmes Morgenlicht am Hafen. Kein buntes Tuch in ihrer Hand, keine Schrift, keine Pseudo-Schriftzeichen, keine Logos.“
+- Prüfung: Ort ja, Personen ja, Kleidung ja, Handlung (Handkontakt) ja, Köpfe ganz ja, Beine/Füße nach Edit ganz ja, kein Text/Logo/Pseudo ja, kein buntes Tuch ja.
+- Restfehler: zwei abgelegte Handschuhe statt einem; Hintergrund eher offene Kai-Promenade mit Fahrzeug/Uniformierten statt enger Zollhaus-Tür; Lina jung wirkend, kein Blut.
+
+## §118
+- Ort/Tageszeit: Hof/Kai am Zollhaus, Morgenlicht, Linie zieht im Hintergrund weiter.
+- Wer/Kleidung: Denis blau-weiße Tech-Kleidung kniend mit Gerät; June nur als kleines Hologramm-Gesicht; Mara schwarze ORC-Rüstung kniend; Selin Klinikmantel; Lina 19 auf Trage.
+- Handlung: Denis hält Comlog-Verbindung, Lina lächelt wach zum June-Hologramm, Selin ernst am Verband, Mara schützend daneben.
+- Muss sichtbar: Denis mit Gerät, June-Hologramm (keine echte Person), Lina ganz, Mara, Selin.
+- Referenzen: `bilder/referenzen-band45/mara-orc.webp`, `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/referenzen-band45/denis.webp`, `bilder/referenzen-band45/june.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Morgenlicht, Hof des Zollhauses am Hafen, Evakuierungslinie zieht im Hintergrund weiter. Ein Handlungsmoment, keine Pose, weite Einstellung mit Abstand zu allen Bildrändern: Der Mann aus dem dritten Referenzbild als Denis, 41, dunkle Haut, kurzes graues Haar, blau-weiße Tech-Rüstung, kniet neben einer Trage und hält mit zitternden Händen ein kleines Gerät, aus dem ein kleines leuchtendes Hologramm mit dem Gesicht der Frau aus dem vierten Referenzbild als June schwebt, nur als Projektion, nicht als echte Person. Auf der Trage die deutlich erwachsene Frau aus dem zweiten Referenzbild als Lina, 19, kurze schwarze Haare, blau-weiße Rüstung geöffnet, Bauchverband, wach, lächelt zum Hologramm, ganzer Körper Kopf bis Füße vollständig im Bild. Die Frau aus dem ersten Referenzbild als Mara, 34, in massiver schwarzer ORC-Panzerrüstung, kniet schützend daneben, ganzer Kopf und ganze Beine sichtbar. Die Frau aus dem fünften Referenzbild als Ärztin Selin, dunkle Locken, Klinikmantel, schüttelt ernst den Kopf und hält den Verband. Kein buntes Tuch in Maras Hand, keine Schrift, keine Pseudo-Schriftzeichen, keine Logos, alle Flächen leer.“
+- Prüfung: Ort ja, Personen/Geschlecht/Alter ja (June nur Hologramm), Kleidung ja, Handlung ja, Köpfe ganz ja, Beine/Füße ganz ja (Linas Füße nahe rechtem/unterem Rand, aber vollständig), kein lesbarer Text/Logo, kein buntes Tuch ja.
+- Restfehler: June-Hologramm schwebt neben Denis statt auf Maras Visier (Text: Gesicht auf Maras Visier); Selin schüttelt den Kopf nicht sichtbar, hält Verbandrolle; Lina kein Blut, jung wirkend; Selins Ausweis mit winzigem Symbol, Haarblume.
+
+## §120
+- Ort/Tageszeit: Hof/Kai am Zollhaus, Morgenlicht, Container und Linie im Hintergrund.
+- Wer/Kleidung: Mara schwarze ORC-Rüstung kniend, Handschuh abgelegt; Lina 19 auf Trage, Bauchverband, wach; Selin Klinikmantel mit Schmerzmittel-Ampulle.
+- Handlung: Mara hört kniend zu, Lina spricht bestimmt, Selin bereitet Schmerzmittel vor.
+- Muss sichtbar: zuhörende Mara, sprechende wache Lina ganz, Selin mit Ampulle, abgelegter Handschuh.
+- Referenzen: `bilder/referenzen-band45/mara-orc.webp`, `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+- Prompt wörtlich (verwendete Erzeugung): „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Morgenlicht, Hof des Zollhauses am Hafen, Container und Evakuierungslinie im Hintergrund. Ein Handlungsmoment, keine Pose, weite Einstellung mit Abstand zu allen Bildrändern: Die Frau aus dem ersten Referenzbild als Mara, 34, in massiver schwarzer ORC-Panzerrüstung, kniet neben einer Trage, Kopf gesenkt, hört zu, ihre bloße Hand liegt in der Hand der Verwundeten, abgelegter Panzerhandschuh daneben, ganzer Kopf und ganze Beine/Stiefel sichtbar. Auf der Trage die deutlich erwachsene Frau aus dem zweiten Referenzbild als Lina, 19, kurze schwarze Haare, blau-weiße Rüstung geöffnet, Bauchverband, klarer wacher Blick, spricht bestimmt, ganzer Körper Kopf bis Füße vollständig im Bild. Die Frau aus dem dritten Referenzbild als Ärztin Selin, dunkle Locken, Klinikmantel, kniet auf der anderen Seite und bereitet eine Schmerzmittel-Ampulle vor. Kein buntes Tuch in Maras Hand, keine Schrift, keine Pseudo-Schriftzeichen, keine Logos, alle Flächen leer.“
+- Prüfung: Ort ja, Personen ja, Kleidung ja, Köpfe ganz ja, Beine/Füße ganz ja, kein buntes Tuch ja; Handlung nur teilweise (siehe Restfehler).
+- Restfehler ehrlich: Maras bloße Hand liegt am Kissen/Trage und hält Linas Hand NICHT (Text §119/120: bloße Hand in Linas Hand) — Kernpunkt verfehlt; schwache verblichene Markierungen auf Hintergrund-Containern und kleinen Päckchen am Boden (Pseudo-Schrift-Verdacht, nicht lesbar); Lina jung wirkend; Haarblume/Foto-Ausweis. Eine Neu-Erzeugung zur Korrektur wurde vom Bildtool durch eine Sicherheitsprüfung blockiert und nicht umgangen; diese Fassung bleibt daher mit Restfehler stehen.
+
+## Maße (verifiziert per PIL)
+- §114: `abschnitt-114.webp` 1600×760, `web/band4-pano-abschnitt-114.webp` 800×380
+- §115: `abschnitt-115.webp` 1600×760, `web/band4-pano-abschnitt-115.webp` 800×380
+- §116: `abschnitt-116.webp` 1600×760, `web/band4-pano-abschnitt-116.webp` 800×380
+- §117: `abschnitt-117.webp` 1600×760, `web/band4-pano-abschnitt-117.webp` 800×380
+- §118: `abschnitt-118.webp` 1600×760, `web/band4-pano-abschnitt-118.webp` 800×380
+- §120: `abschnitt-120.webp` 1600×760, `web/band4-pano-abschnitt-120.webp` 800×380
+
+
+---
+
+## Fragment teil2
+
+# Register Akt 3 Teil 2 – Band 4 PanO (§121,122,123,124,126,127)
+
+Stand: §121–124 erzeugt/geprüft/abgelegt (1600×760 + Web 800×380). §126,127 noch offen (max. 4 Bildaufrufe pro Antwort). Keine Kontaktbögen, nichts hochgeladen.
+Manuskript: `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md`, je Abschnitt + Nachbarn (§119–125 bzw. §125–128) ganz gelesen.
+Ablage: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp`, `web/band4-pano-abschnitt-NNN.webp` (unter `~/workspace/scifi-book/`).
+
+## §121
+- Ort: Zollhaus, warmes Sonnenlicht, Evakuierungslinie unscharf draußen.
+- Wer/Kleidung: Mara (schwarze ORC-Rüstung, dunkler Zopf), Lina (erwachsene Frau 19, kurzer schwarzer Bob, blau-weiße PanO-Rüstung, lebend auf Trage), Selin (Ärztin, weißer Kittel/türkis, Hibiskus), Denis (blau-weiße Jacke, Hintergrund).
+- Handlung: Mara kniet, hält Linas Hand, fragt laut; Selin antwortet ernst; Lina Augen kurz geschlossen; Denis atmet aus.
+- Muss sichtbar: Trage, Handhalten, Selin sprechend, Denis im Hintergrund. Sichtbar: ja.
+- Referenzen: `referenzen-band45/mara-orc.webp`, `lina-lebend-vor-akt3.webp`, `korrektur-selin-warm/selin-referenz-warm.webp`, `referenzen-band45/denis.webp` (nur Identität).
+- Prompt wörtlich: „Querformat 1600x768, ganze Köpfe mit Abstand zum Bildrand, stehende Figuren mit ganzen Beinen und Füßen, niemand an Beinen abgeschnitten. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Sonnenlicht im Zollhaus, Evakuierungslinie unscharf draußen vor offener Tür. Handlung, keine Pose: Mara (erste Referenz, erwachsene Frau, dunkler Zopf, massive schwarze ORC-Rüstung) kniet neben einer Trage und hält mit einer bloßen Hand die Hand von Lina, während sie laut zu Selin spricht. Lina (zweite Referenz, deutlich erwachsene Frau, 19 Jahre, kurzer schwarzer Bob, blau-weiße PanO-Rüstung) liegt lebend und wach auf der Trage, Augen kurz geschlossen, erschöpft. Selin (dritte Referenz, erwachsene Frau und Ärztin, langes lockiges braunes Haar mit Hibiskusblüte, weißer Arztkittel über türkisem OP-Anzug) steht an der Trage und antwortet ernst, eine Hand beruhigend erhoben. Denis (vierte Referenz, erwachsener Mann, dunkle Haut, grau meliertes kurzes Haar und Bart, blau-weiße Jacke) steht im Hintergrund und atmet erleichtert aus. Referenzen nur für Identität. Kein buntes Tuch in Maras Hand, Maras Hand hält nur Linas Hand. Absolut kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Pseudo-Schriftzeichen auf Kleidung, Geräten oder Wänden, alle Flächen leer.“
+- Prüfung: Ort/Personen/Alter-Geschlecht/Kleidung/Handlung ja; ganze Köpfe/Beine ja; kein Text/Logo/Pseudo lesbar; kein Tuch in Maras Hand.
+- Restfehler: Lina wirkt im Anime-Gesicht jung (Referenz), Körper/Rüstung erwachsen; winziger Ausweis/Monitor ohne lesbare Zeichen.
+
+## §122
+- Ort: Zollhaus, warmes Licht, Linie draußen.
+- Wer/Kleidung: Denis mit Comlog, June nur als Gesicht auf Bildschirm, Lina lebend auf Trage (blau-weiß), Mara schwarze ORC, Selin Ärztin weiß/türkis.
+- Handlung: Denis hält Kanal zu June offen, Lina lächelt schwach (Blutspur Mundwinkel) zum Gerät, Mara hält ihre Hand, Selin arbeitet schweigend.
+- Muss sichtbar: Comlog mit June-Gesicht, Handhalten, Selin arbeitend. Sichtbar: ja.
+- Referenzen: `referenzen-band45/denis.webp`, `june.webp`, `lina-lebend-vor-akt3.webp`, `mara-orc.webp`, `korrektur-selin-warm/selin-referenz-warm.webp`.
+- Prompt wörtlich: „Querformat 1600x768, ganze Köpfe mit Abstand zum Bildrand, stehende Figuren mit ganzen Beinen und Füßen, niemand an Beinen abgeschnitten. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Licht im Zollhaus, Evakuierungslinie draußen unscharf. Handlung, keine Pose: Denis (erste Referenz, erwachsener Mann, dunkle Haut, grau meliertes kurzes Haar und Bart, blau-weiße Jacke) hält ein kleines Comlog-Gerät hoch; auf dessen leuchtendem Bildschirm ist nur das Gesicht von June (zweite Referenz, erwachsene Frau, langes dunkles Haar mit orangefarbener Blüte) zu sehen, weinend und sprechend, sonst nichts auf dem Bildschirm. Lina (dritte Referenz, deutlich erwachsene Frau, 19 Jahre, kurzer schwarzer Bob, blau-weiße PanO-Rüstung) liegt lebend auf einer Trage, lächelt schwach zum Gerät, winzige Blutspur am Mundwinkel. Mara (vierte Referenz, erwachsene Frau, dunkler Zopf, massive schwarze ORC-Rüstung) kniet an der Trage und hält Linas Hand mit bloßer Hand. Selin (fünfte Referenz, erwachsene Ärztin, langes lockiges braunes Haar mit Hibiskus, weißer Arztkittel über türkisem OP-Anzug) arbeitet schweigend an Linas Seite. Referenzen nur für Identität. Kein buntes Tuch in Maras Hand. Absolut kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Pseudo-Schriftzeichen auf Bildschirm, Kleidung oder Wänden.“
+- Prüfung: wie §121 ja; June nur auf Bildschirm ohne Text; Köpfe/Beine ganz; kein Tuch.
+- Restfehler: Maras haltende Hand wirkt dunkel behandschuht statt bloß; Lina-Gesicht jung wirkend.
+
+## §123
+- Ort: Zollhaus-Tür, warmes Tageslicht, Evakuierungslinie draußen.
+- Wer/Kleidung: Denis ganzfigurig in Tür (Gewehr gesenkt, Papierbuch), Lina lebend auf Trage, Mara schwarze ORC kniend, Selin Ärztin.
+- Handlung: Denis Wache/Zeuge spricht zur Trage, Lina spricht zu ihm, Mara hält ihre Hand, Selin arbeitet.
+- Muss sichtbar: Denis in Tür mit gesenktem Gewehr + Buch, Trage im Vordergrund. Sichtbar: ja (Buch unter Arm statt Brusttasche).
+- Referenzen: `referenzen-band45/denis.webp`, `lina-lebend-vor-akt3.webp`, `mara-orc.webp`, `korrektur-selin-warm/selin-referenz-warm.webp`.
+- Prompt wörtlich: „Querformat 1600x768, ganze Köpfe mit Abstand zum Bildrand, stehende Figuren mit ganzen Beinen und Füßen, niemand an Beinen abgeschnitten. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Zollhaus, warmes Tageslicht durch die offene Tür, Evakuierungslinie draußen unscharf. Handlung, keine Pose: Denis (erste Referenz, erwachsener Mann, dunkle Haut, grau meliertes kurzes Haar und Bart, blau-weiße Jacke) steht als Wache und Zeuge ganzfigurig in der Tür, Gewehr gesenkt in einer Hand, ein schlichtes Papierbuch mit leerem Einband in der Brusttasche, Blick ernst zur Trage, Mund zum Sprechen geöffnet. Im Vordergrund liegt Lina (zweite Referenz, deutlich erwachsene Frau, 19 Jahre, kurzer schwarzer Bob, blau-weiße PanO-Rüstung) lebend auf einer Trage und spricht dünn zu Denis. Mara (dritte Referenz, erwachsene Frau, dunkler Zopf, massive schwarze ORC-Rüstung) kniet an der Trage und hält Linas Hand mit bloßer Hand. Selin (vierte Referenz, erwachsene Ärztin, langes lockiges braunes Haar mit Hibiskus, weißer Arztkittel über türkisem OP-Anzug) arbeitet an Linas Seite. Referenzen nur für Identität. Kein buntes Tuch in Maras Hand. Absolut kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Pseudo-Schriftzeichen auf Buch, Kleidung oder Wänden, Buchseiten und Einband leer.“
+- Prüfung: ja; Köpfe/Beine ganz; kein Text/Logo/Pseudo; kein Tuch.
+- Restfehler: Buch unter Denis' Arm statt in Brusttasche; Lina-Gesicht jung wirkend.
+
+## §124
+- Ort: Schatten im Zollhaus, warme offene Tür.
+- Wer/Kleidung: Sela (silbernes Kurzhaar, weiß-türkise SSS-Rüstung/Umhang, keine Waffe in Hand), Mara schwarze ORC kniend, Lina lebend auf Trage, Selin Ärztin, draußen DAK-7 schlank menschengroß ~1,8 m weiß-türkis + Teammitglied bei Zivilisten.
+- Handlung: Sela steht im Schatten und spricht, Mara sieht fordernd auf, Selin arbeitet, DAK-7 reglos.
+- Muss sichtbar: Sela, Trage, DAK-7 draußen nicht riesig. Sichtbar: ja.
+- Referenzen: `referenzen-band45/sela-sss.webp`, `mara-orc.webp`, `lina-lebend-vor-akt3.webp`, `korrektur-selin-warm/selin-referenz-warm.webp`, `dak-7.webp`.
+- Prompt wörtlich: „Querformat 1600x768, ganze Köpfe mit Abstand zum Bildrand, stehende Figuren mit ganzen Beinen und Füßen, niemand an Beinen abgeschnitten. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Schattenreiches Zollhaus mit warmem Licht von der offenen Tür. Handlung, keine Pose: Sela (erste Referenz, erwachsene Frau, kurzes silbernes Haar, weiß-türkise SSS-Rüstung mit türkisfarbenem Umhang) steht ganzfigurig im Schatten, keine Waffe in der Hand, sieht ernst zu Mara und spricht. Mara (zweite Referenz, erwachsene Frau, dunkler Zopf, massive schwarze ORC-Rüstung) kniet an einer Trage, hält mit bloßer Hand Linas Hand und sieht fordernd zu Sela auf. Lina (dritte Referenz, deutlich erwachsene Frau, 19 Jahre, kurzer schwarzer Bob, blau-weiße PanO-Rüstung) liegt lebend und wach auf der Trage. Selin (vierte Referenz, erwachsene Ärztin, langes lockiges braunes Haar mit Hibiskus, weißer Arztkittel) arbeitet an Linas Seite. Draußen vor der Tür steht DAK-7 (fünfte Referenz, schlanker menschengroßer weiß-türkiser Remote-Roboter, nur etwa 1,8 m groß, nicht riesig) reglos an der Mauer, daneben unscharf ein Teammitglied bei einem verwundeten Zivilisten. Referenzen nur für Identität. Kein buntes Tuch in Maras Hand. Absolut kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Pseudo-Schriftzeichen auf Rüstungen oder Wänden.“
+- Prüfung: ja; Köpfe/Beine ganz (Sela/DAK-7 ganzfigurig); kein Text/Logo/Pseudo; kein Tuch.
+- Restfehler: Maras Hand liegt an Trage/Linas Hand, Kontakt nicht eindeutig; Lina-Gesicht jung wirkend.
+
+## §126, §127
+- Offen: noch zu erzeugen (4er-Limit dieser Antwort erreicht).
+
+
+---
+
+## Fragment teil2b
+
+# Register Akt 3 Teil 2b – Band 4 PanO (§120 neu, §126, §127)
+
+Stand: §120, §126, §127 neu erzeugt, jedes Bild angesehen, abgelegt 1600×760 + Web 800×380. 4 Bildaufrufe (3 neu + 1 Edit §126). Keine Kontaktbögen, nichts hochgeladen.
+Manuskript: `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md`, §118–124 (§120 + Nachbarn) und §125–129 (§126/127 + Nachbarn) ganz gelesen. CHARAKTERBUCH: Mara 34, Lina 19, Selin Ärztin.
+Ablage: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp`, `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` (Basis `~/workspace/scifi-book/`). Rohbilder: `bilder/abschnitte-band4-pano-neu/roh-akt3-teil2b/`.
+
+## §120 (neu)
+- Ort: schlichtes Zollhaus-Inneres, glatte leere Wände, warmes Tageslicht, keine Container.
+- Wer/Kleidung: Mara (schwarze ORC-Rüstung, dunkler Zopf, kniend), Lina (deutlich erwachsene Frau 19, kurzer schwarzer Bob, blau-weiße PanO-Rüstung, lebend/wach auf Trage, Blutspur Mundwinkel), Selin (Ärztin, weißer Kittel/türkis, Hibiskus, ganzfigurig hinter Trage).
+- Handlung/Kern: Mara fragt, was Lina braucht; Maras bloße Haut-Hand hält gut sichtbar Linas bloße Hand, Finger ineinander. Sichtbar: ja.
+- Referenzen (nur Identität): `bilder/referenzen-band45/mara-orc.webp`, `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+- Prompt wörtlich: „Querformat, Figuren eher klein im Raum, Ganzkörper mit viel Abstand zu allen Bildrändern, ganze Köpfe, ganze Beine und Füße mit Bodenabstand, niemand abgeschnitten. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Schlichtes Zollhaus-Inneres, glatte leere Wände ohne Container, ohne Schilder, warmes Tageslicht. Handlung, keine Pose: Mara (erste Referenz, erwachsene Frau 34, dunkler Zopf, massive schwarze ORC-Rüstung, Helm abgenommen) kniet klein neben einer Trage; ihre deutlich bloße, unbedeckte Haut-Hand hält fest und gut sichtbar die bloße Hand von Lina, Finger ineinander, dieser Handkontakt ist der Bildmittelpunkt. Lina (zweite Referenz, deutlich erwachsene Frau, 19 Jahre, erwachsener Körper, kurzer schwarzer Bob, blau-weiße PanO-Rüstung) liegt lebend, wach und klar blickend auf der Trage, spricht müde und wütend zu Mara, winzige Blutspur am Mundwinkel. Selin (dritte Referenz, erwachsene Frau und Ärztin, langes lockiges braunes Haar mit Hibiskus, weißer Arztkittel über türkisem OP-Anzug) steht ganzfigurig klein hinter der Trage und beobachtet still. Referenzen nur für Identität. Kein buntes Tuch in Maras Hand, Maras bloße Hand hält nur Linas Hand, kein Handschuh an dieser Hand. Absolut kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Pseudo-Schrift, keine Markierungen auf Wänden, Rüstungen oder Geräten, alle Flächen leer.“
+- Prüfung: Ort/Personen/Alter-Geschlecht/Kleidung ja; Handkontakt bloße Hand–bloße Hand ja; ganze Köpfe ja, Mara/Selin Beine ganz, Figuren kleiner mit Bodenabstand; kein buntes Tuch; keine Container, kein lesbarer Text/Logo/Pseudo-Schrift.
+- Restfehler: Linas Anime-Gesicht wirkt jung; Decke verdeckt Linas Beine/Füße; Selins Füße teils hinter Trage (Schuhe darunter sichtbar); winziger Ausweis an Selins Kittel ohne lesbare Zeichen; Raum wirkt eher klinikartig leer als Zollhaus.
+
+## §126
+- Ort: Zollhaus, leere Wände, offene Tür, Evakuierungslinie unscharf draußen, keine Container.
+- Wer/Kleidung: Mara (schwarze ORC, kniend), Lina (erwachsene Frau 19, blau-weiß, lebend/wach auf Trage, ganze Beine/Füße), Denis (blau-weiße Jacke, ganzfigurig an Tür, führt Linie).
+- Handlung: Mara schaltet mit gepanzerter Hand den Funk stumm (Hand am Ohrstück), wendet sich nur Lina zu, bloße Hand hält Linas Hand; Lina sieht sie aufmerksam an. Sichtbar: ja (nach Edit; Erstfassung Nein: Maras Hand leer auf Kissen).
+- Referenzen (nur Identität): `bilder/referenzen-band45/mara-orc.webp`, `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/referenzen-band45/denis.webp`.
+- Prompt wörtlich: „Querformat, Figuren eher klein im Raum, Ganzkörper mit viel Abstand zu allen Bildrändern, ganze Köpfe, ganze Beine und Füße mit Bodenabstand, niemand abgeschnitten. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Schlichtes Zollhaus, glatte leere Wände, offene Tür mit warmem Licht und unscharfer Evakuierungslinie draußen, keine Container. Handlung, keine Pose: Mara (erste Referenz, erwachsene Frau 34, dunkler Zopf, massive schwarze ORC-Rüstung) kniet klein neben einer Trage, eine gepanzerte Hand an ihrem Helm-Ohrstück als schalte sie den Funk stumm, ihre andere deutlich bloße Haut-Hand hält fest Linas bloße Hand; sie wendet sich von der Tür weg nur zu Lina. Lina (zweite Referenz, deutlich erwachsene Frau, 19 Jahre, erwachsener Körper, kurzer schwarzer Bob, blau-weiße PanO-Rüstung) liegt lebend und wach auf der Trage und sieht Mara aufmerksam, nicht anklagend an. Denis (dritte Referenz, erwachsener Mann, dunkle Haut, grau meliertes kurzes Haar und Bart, blau-weiße Jacke) steht ganzfigurig klein draußen an der Tür und führt mit ruhiger Handgeste die Evakuierungslinie weiter. Referenzen nur für Identität. Kein buntes Tuch in Maras Hand, kein Handschuh an der haltenden Hand. Absolut kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Pseudo-Schrift, keine Markierungen auf Wänden, Rüstungen oder Geräten.“
+- Edit-Prompt wörtlich: „Editiere das erste Bild, alles andere unverändert lassen: gleiche Figuren, gleicher Raum, gleiche Tür, Denis draußen, gleiche Größen, ganze Köpfe, ganze Beine und Füße mit Bodenabstand. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Nur eine Korrektur: Lina (deutlich erwachsene Frau, 19 Jahre, kurzer schwarzer Bob, blau-weiße Rüstung, lebend und wach auf der Trage) hebt ihre Mara zugewandte bloße Hand vom Trage Rand hoch zum Kissen, und Maras deutlich bloße, unbedeckte Haut-Hand hält diese Hand fest, Finger ineinander, gut sichtbar Haut an Haut. Maras andere gepanzerte Hand bleibt an ihrem Ohrstück. Kein buntes Tuch, kein Handschuh an der haltenden Hand. Absolut kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Pseudo-Schrift, keine neuen Markierungen.“
+- Prüfung: Ort/Personen/Kleidung/Handlung ja; Handkontakt nach Edit ja; ganze Köpfe/Beine/Füße ja (Denis, Lina, Mara kniend); kein Tuch, keine Container, kein lesbarer Text/Logo/Pseudo-Schrift.
+- Restfehler: Handkontakt klein am Kissen; Linas Gesicht wirkt jung; Raum sehr leer/klinikartig; Sela (im Text über Dächern) nicht im Bild.
+
+## §127
+- Ort: Zollhaus, leere Wände, warmes Licht, Schattenecke, keine Container.
+- Wer/Kleidung: Mara (schwarze ORC, kniend), Lina (erwachsene Frau 19, blau-weiß, lebend/wach auf Trage), Selin (Ärztin, weiß/türkis, Hibiskus, ganzfigurig an Trage), Sela (silbernes Kurzhaar, weiß-türkise SSS-Rüstung, ganzfigurig im Schatten).
+- Handlung: Mara fragt laut Selin, was Lina braucht, bloße Hand hält Linas Hand; Selin antwortet ernst; Lina greift mit anderer Hand zu Selin; Sela nickt im Schatten. Sichtbar: weitgehend ja.
+- Referenzen (nur Identität): `bilder/referenzen-band45/mara-orc.webp`, `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp`, `bilder/referenzen-band45/sela-sss.webp`.
+- Prompt wörtlich: „Querformat, Figuren eher klein im Raum, Ganzkörper mit viel Abstand zu allen Bildrändern, ganze Köpfe, ganze Beine und Füße mit Bodenabstand, niemand abgeschnitten. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Schlichtes Zollhaus, glatte leere Wände, warmes Licht, Schattenecke, keine Container. Handlung, keine Pose: Mara (erste Referenz, erwachsene Frau 34, dunkler Zopf, massive schwarze ORC-Rüstung) kniet klein an einer Trage, ihre deutlich bloße Haut-Hand hält Linas eine bloße Hand, sie fragt laut und ernst zu Selin hinüber. Lina (zweite Referenz, deutlich erwachsene Frau, 19 Jahre, erwachsener Körper, kurzer schwarzer Bob, blau-weiße PanO-Rüstung) liegt lebend und wach auf der Trage und greift mit ihrer anderen Hand nach Selins Kittelärmel. Selin (dritte Referenz, erwachsene Frau und Ärztin, langes lockiges braunes Haar mit Hibiskus, weißer Arztkittel über türkisem OP-Anzug) steht ganzfigurig an der Trage und antwortet klar und ernst. Sela (vierte Referenz, erwachsene Frau, kurzes silbernes Haar, weiß-türkise SSS-Rüstung) steht ganzfigurig klein im Schatten und nickt einmal. Referenzen nur für Identität. Kein buntes Tuch in Maras Hand, kein Handschuh an der haltenden Hand. Absolut kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Pseudo-Schrift, keine Markierungen auf Wänden, Rüstungen oder Geräten.“
+- Prüfung: Ort/Personen/Alter-Geschlecht/Kleidung ja; Mara–Lina Handkontakt ja; ganze Köpfe ja, Selin/Sela/Mara Beine-Füße ganz mit Bodenabstand, Figuren kleiner; kein Tuch, keine Container, kein lesbarer Text/Logo/Pseudo-Schrift.
+- Restfehler: Selin hält Linas Handgelenk statt Lina greift Selins Ärmel (Kontakt vorhanden, Richtung umgekehrt); Decke verdeckt Linas Beine/Füße; Linas Gesicht wirkt jung; Selas Nicken nicht eindeutig; kleine farbige Kittel-Aufnäher ohne Zeichen.
+
+
+---
+
+## Fragment teil3
+
+# Register Akt 3 Teil 3 — Band 4 PanO §128,129,130,132,133,134
+
+Stand: 2026-12-30. Keine Kontaktbögen erzeugt, nichts hochgeladen.
+Manuskript `abschnitte-band4-pano-neu/akt3-manuskript-main.md`, je Abschnitt mit Nachbarn gelesen (§127–136).
+Ablage: `abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760 (PIL, Mittelcrop) und `abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` 800×380.
+Rohbilder: `abschnitte-band4-pano-neu/roh-akt3-teil3/`.
+Referenzen nur Identität: `referenzen-band45/mara-orc.webp`, `denis.webp`, `lina-lebend-vor-akt3.webp`, `sela-sss.webp`, `korrektur-selin-warm/selin-einsatz-warm.webp` (Einzelansicht statt Referenzblatt). Alter/Geschlecht aus `charakterbuch/CHARAKTERBUCH.md`: Mara 34, Denis 41, Lina 19.
+Max. 4 Bildaufrufe in dieser Antwort erreicht: §133 und §134 noch NICHT erzeugt; Korrekturen unten brauchen eine Folgeantwort.
+
+## §128 — Denis schreibt den Befehl auf Papier
+Dateien: `abschnitt-128.webp` (1600×760), `web/band4-pano-abschnitt-128.webp` (800×380). Roh: `roh-akt3-teil3/media-generation-farbige-anime-sci-fi-illustrat-0-ebf8ea35-3c08-4de3-a211-02802ea0470a.webp`
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes goldenes Abendlicht, weites Querformat, eine einzige zusammenhängende Szene, kein Kontaktbogen, keine Collage. Genau drei erwachsene Menschen im Schatten eines Zollhauses: links Denis, 41-jähriger Mann mit dunkler Haut, kurzem grauem Haar und grauem Bart (Identität aus dem zweiten Referenzbild), in blau-weißer Jacke, schreibt konzentriert mit einem Stift in ein offenes Papierbuch, dessen Seiten völlig leer und cremeweiß sind; in der Mitte Mara, 34-jährige Frau mit langem dunklem Zopf in schwerer schwarzer ORC-Rüstung (Identität aus dem ersten Referenzbild), kniet und sieht Denis ernst an, eine bloße Hand leer, kein buntes Tuch in ihrer Hand; rechts Lina, deutlich erwachsene 19-jährige Frau mit kurzem schwarzem Bob in blau-weißer Rüstung (Identität aus dem dritten Referenzbild), liegt lebendig und wach auf einer vollständigen Trage, Kopf angehoben, spricht leise, ihr ganzer Körper und beide Beine vollständig im Bild. Ganze Köpfe, keine abgeschnittenen Beine, alle Figuren vollständig sichtbar. Türkis-blaue Hafenarchitektur, warmes Licht auf den Gesichtern, lebendige Handlung und Blickkontakt. KEINE Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Bildschirmanzeigen.
+Prüfung (angesehen): Ja zu Handlung (Denis schreibt ins leere Papierbuch, Mara schwarz ORC kniet daneben, Lina wach auf Trage), warme Farben, ganze Köpfe, keine Schrift/Pseudo-Schrift/Logos, kein buntes Tuch.
+Restfehler / Nein: Linas Füße am rechten Bildrand angeschnitten, Denis' und Maras Beine unten angeschnitten; Lina wirkt eher jugendlich als deutlich 19. Korrektur in Folgeantwort nötig (weitere Einstellung, Lina erwachsener).
+
+## §129 — Mara und Sela, Lina/Selin im Hintergrund
+Dateien: `abschnitt-129.webp` (1600×760), `web/band4-pano-abschnitt-129.webp` (800×380). Roh: `roh-akt3-teil3/media-generation-farbige-anime-sci-fi-illustrat-0-e1223abe-15eb-4445-988b-73da7b99adf1.webp`
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes goldenes Licht, weites Querformat, eine einzige zusammenhängende Szene, kein Kontaktbogen, keine Collage. Genau fünf erwachsene Menschen im Schatten eines Zollhauses: vorne Mara, 34-jährige Frau mit langem dunklem Zopf in schwerer schwarzer ORC-Rüstung (Identität aus dem ersten Referenzbild), steht Sela gegenüber und nickt langsam, leere bloße Hand, kein buntes Tuch; Sela, erwachsene Frau mit kurzem silbernem Haar in weiß-türkiser SSS-Rüstung mit türkiser Cape (Identität aus dem zweiten Referenzbild), hört ernst und respektvoll zu; Denis, 41-jähriger Mann mit dunkler Haut, kurzem grauem Haar und Bart in blau-weißer Jacke (Identität aus dem dritten Referenzbild), steht schützend neben Mara, nicht vor ihr; im Hintergrund Lina, deutlich erwachsene 19-jährige Frau mit kurzem schwarzem Bob in blau-weißer Rüstung (Identität aus dem vierten Referenzbild), liegt lebendig und wach atmend auf einer vollständigen Trage, ganzer Körper und beide Beine sichtbar; neben der Trage Selin, erwachsene Ärztin mit langem lockigem braunem Haar, weißem Arztmantel über türkisem OP-Anzug (Identität aus dem fünften Referenzbild), arbeitet still und konzentriert an Linas Seite. Ganze Köpfe, keine abgeschnittenen Beine, alle vollständig im Bild, lebendige Gesten und Blickkontakte, warme türkise Hafenfarben. KEINE Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Bildschirmanzeigen.
+Prüfung (angesehen): Ja zu Handlung (Mara–Sela-Gespräch, Denis neben Mara, Lina wach auf vollständiger Trage, Selin als Ärztin daneben), warme Farben, ganze Köpfe, keine Schrift/Logos, kein buntes Tuch.
+Restfehler / Nein: Beine von Mara, Denis und Sela unten angeschnitten, Selins Beine hinter Trage verdeckt; Lina klein/jugendlich wirkend. Korrektur in Folgeantwort nötig (weitere Einstellung).
+
+## §130 — Mara kniet, bloße Hand in Linas Hand
+Dateien: `abschnitt-130.webp` (1600×760), `web/band4-pano-abschnitt-130.webp` (800×380). Roh: `roh-akt3-teil3/media-generation-farbige-anime-sci-fi-illustrat-0-ef62a2cd-25ec-4537-8c8d-19df9123b673.webp`
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes goldenes Abendlicht, weites Querformat, eine einzige zusammenhängende Szene, kein Kontaktbogen. Genau zwei erwachsene Frauen: Mara, 34 Jahre, langer dunkler Zopf, schwere schwarze ORC-Rüstung (Identität aus dem ersten Referenzbild), kniet neben einer Trage und hält Linas Hand fest in ihrer bloßen Hand, kein buntes Tuch, ehrlicher schmerzvoller Blick; Lina, deutlich erwachsene 19-jährige Frau mit kurzem schwarzem Bob in blau-weißer Rüstung (Identität aus dem zweiten Referenzbild), liegt lebendig und wach auf der vollständigen Trage, klarer, wütender und müder Ausdruck, spricht entschlossen zu Mara und hält ihre Hand zurück. Linas ganzer Körper und beide Beine vollständig auf der Trage im Bild, Maras kniende Beine vollständig sichtbar, ganze Köpfe, nichts abgeschnitten. Zollhaus und Hafen in sattem Türkis und Blau im Hintergrund, warmes Licht, innige lebendige Handlung. KEINE Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Bildschirmanzeigen.
+Prüfung (angesehen): Ja zu Handlung (Knieen, Hand-in-Hand, Lina wach und entschlossen sprechend), warme Farben, ganze Köpfe, keine Schrift/Logos, kein buntes Tuch.
+Restfehler / Nein: Linas Füße am rechten Bildrand angeschnitten; Gewehr liegt ungefragt neben der Trage; Lina wirkt jugendlich. Korrektur in Folgeantwort nötig.
+
+## §132 — Stirn an Stirn, Selin prüft Puls, Denis am Funk
+Dateien: `abschnitt-132.webp` (1600×760), `web/band4-pano-abschnitt-132.webp` (800×380). Roh: `roh-akt3-teil3/media-generation-farbige-anime-sci-fi-illustrat-0-1aa26626-af85-4e20-906c-3bdf944547fe.webp`
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes goldenes Abendlicht, weites Querformat, eine einzige ruhige, würdevolle Szene ohne Gewalt, kein Kontaktbogen. Genau vier erwachsene Menschen: Mara, 34-jährige Frau mit langem dunklem Zopf in schwerer schwarzer ORC-Rüstung (Identität aus dem ersten Referenzbild), kniet neben einer Trage, ihre Stirn fast an Linas Stirn, hält Linas Hand in ihrer bloßen Hand, kein buntes Tuch, trauernd und gefasst; Lina, deutlich erwachsene 19-jährige Frau mit kurzem schwarzem Bob in blau-weißer Rüstung (Identität aus dem zweiten Referenzbild), liegt friedlich mit geschlossenen Augen auf der vollständigen Trage, ganzer Körper und beide Beine vollständig sichtbar, keine Wunde, kein Blut; Selin, erwachsene Ärztin mit langem lockigem braunem Haar, weißem Arztmantel über türkisem OP-Anzug (Identität aus dem dritten Referenzbild), legt sanft zwei Finger an Linas Hals und weint still; Denis, 41-jähriger Mann mit dunkler Haut, kurzem grauem Haar und Bart in blau-weißer Jacke (Identität aus dem vierten Referenzbild), steht im Hintergrund an der Tür und spricht leise in ein Funkgerät, Hände leer. Ganze Köpfe, keine abgeschnittenen Beine, alle vollständig im Bild, Zollhaus in Türkis und Blau, warmes Licht auf den Gesichtern. Keine Waffe. KEINE Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Bildschirmanzeigen.
+Prüfung (angesehen): Ja zu Handlung (Stirn nahe Stirn, Hand gehalten, Selin Ärztin mit Fingern an Linas Hals und Tränen, Denis an der Tür am Funk), würdevoll ohne Gewalt/Wunde/Blut/Waffe, warme Farben, ganze Köpfe, keine Schrift/Logos, kein buntes Tuch.
+Restfehler / Nein: Linas Beine/Füße links-unten angeschnitten, Maras und Selins Beine unten angeschnitten; Lina wirkt jugendlich. Korrektur in Folgeantwort nötig (weitere Einstellung, Lina erwachsener).
+
+## §133 / §134 — offen
+Noch nicht erzeugt (4-Bild-Limit dieser Antwort). §133: Aufnahme für June, Selin hält Linas Kopf, Denis Wache/Zeuge an Tür, Sela im Schatten. §134: Selin gibt Schmerzmittel, Mara fragt Lina laut, Hand-in-Hand, Selin nickt mit Tränen. Danach Korrekturen §128/129/130/132.
+
+
+---
+
+## Fragment teil3b
+
+# Register Akt 3 Teil 3b — Band 4 PanO §128, 129, 130, 132 NEU (weiterer Ausschnitt)
+
+Stand: 2026-12-30. Nichts hochgeladen, kein Kontaktbogen.
+Manuskript `abschnitte-band4-pano-neu/akt3-manuskript-main.md`, je Abschnitt mit Nachbarn gelesen (§127–133).
+Grund der Neuerzeugung: vorige Fassung (REGISTER-AKT3-teil3.md) mit angeschnittenen Beinen/Füßen, Lina zu jugendlich, §130 Gewehr neben Trage.
+Neu: deutlich weiterer Ausschnitt, kleinere Ganzkörperfiguren in der Bildmitte, Bodenabstand unter allen Füßen, Beine/Füße aller ganz, ganze Köpfe, Lina deutlich erwachsene Frau, 19, wach auf der Trage (§132 nach Manuskript friedlich mit geschlossenen Augen, da sie dort bereits tot ist), §130 kein Gewehr neben der Trage, kein buntes Tuch in Maras Hand, keine Pseudo-Schrift/Text/Logos.
+Ablage ersetzt: `abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760 und `abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` 800×380 (PIL, Mittelcrop aus Roh 2048×976).
+Rohbilder: `abschnitte-band4-pano-neu/roh-akt3-teil3b/`.
+Referenzen nur Identität: `referenzen-band45/mara-orc.webp`, `denis.webp`, `lina-lebend-vor-akt3.webp`, `sela-sss.webp`, `korrektur-selin-warm/selin-einsatz-warm.webp`. Mara ORC schwarz, bloße Hände wo Text; Selin Frau, Ärztin; Denis 41, grauer Bart.
+Media: 4 Aufrufe verbraucht, kein Edit mehr in dieser Antwort möglich; Restfehler unten ehrlich vermerkt.
+
+## §128 — Denis schreibt den Befehl auf Papier, Mara daneben, Lina wach auf Trage
+Dateien: `abschnitt-128.webp` (1600×760), `web/band4-pano-abschnitt-128.webp` (800×380). Roh: `roh-akt3-teil3b/media-generation-farbige-anime-sci-fi-illustrat-0-f1195016-5186-4411-b9d0-e78afe6bb246.webp`
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. SEHR WEITE TOTALE aus großer Entfernung, weites Querformat, eine einzige zusammenhängende Szene, kein Kontaktbogen, keine Collage. Die Figuren sind KLEIN und stehen nur in der Bildmitte, sie nehmen nur die mittlere Hälfte der Bildhöhe ein: über ihren Köpfen viel Zollhaus-Architektur und Abendhimmel, unter ihren Füßen ein breiter Streifen leerer Boden als Vordergrund, das untere Bildviertel ist nur Boden. Großer Abstand zu allen vier Bildrändern, keine Figur berührt einen Bildrand. Jede Figur ist als vollständige Ganzkörperfigur von der Kopfspitze bis zu den Schuhsohlen sichtbar, alle Beine und Füße ganz im Bild, nichts abgeschnitten. Warmes goldenes Abendlicht im Schatten eines türkisen Zollhauses am Hafen. Genau drei erwachsene Menschen: links Denis, 41-jähriger Mann mit dunkler Haut, kurzem grau meliertem Haar und grauem Bart (Identität aus dem zweiten Referenzbild), blau-weiße Jacke, steht und schreibt konzentriert mit einem Stift in ein offenes Papierbuch mit völlig leeren cremeweißen Seiten; in der Mitte Mara, 34-jährige Frau mit langem dunklem Zopf in schwerer schwarzer ORC-Rüstung (Identität aus dem ersten Referenzbild), steht neben der Trage, sieht Denis ernst an, ihre bloßen Hände sind leer, kein buntes Tuch in ihrer Hand; rechts Lina, deutlich erwachsene Frau von 19 Jahren mit erwachsenem Frauengesicht, klaren Wangenknochen, kein Kindergesicht, nicht jugendlich, kurzer schwarzer Bob, blau-weiße Rüstung (Identität aus dem dritten Referenzbild), liegt lebendig und wach auf einer vollständigen Trage mit Beinen, Kopf angehoben, spricht leise, ihr ganzer Körper, beide Beine und beide Füße vollständig auf der Trage. Ganze Köpfe, lebendige Handlung und Blickkontakt, warme türkise Hafenfarben. KEINE Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Bildschirmanzeigen.
+Prüfung (angesehen): Ja — sehr weite Totale, kleine Ganzkörperfiguren, Denis (grauer Bart) schreibt ins leere Papierbuch, Mara schwarz ORC mit Zopf daneben, Lina wach mit angehobenem Kopf auf vollständiger Trage, alle Beine/Füße ganz, breiter Boden unter den Füßen, ganze Köpfe, kein buntes Tuch, keine Schrift/Pseudo-Schrift/Logos.
+Restfehler: Linas Gesicht wirkt im Anime-Stil noch eher jung, trotz erwachsener Körperproportionen; ganz links im fernen Hintergrund winzige Passantenfiguren (nicht „genau drei"); Maras Hände klein/dunkel, Bloßheit nicht eindeutig erkennbar.
+
+## §129 — Mara und Sela, Denis neben Mara, Lina/Selin an der Trage
+Dateien: `abschnitt-129.webp` (1600×760), `web/band4-pano-abschnitt-129.webp` (800×380). Roh: `roh-akt3-teil3b/media-generation-farbige-anime-sci-fi-illustrat-0-83c6442f-ff85-43a8-a709-ed52e3eb3779.webp`
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. SEHR WEITE TOTALE aus großer Entfernung, weites Querformat, eine einzige zusammenhängende Szene, kein Kontaktbogen, keine Collage. Die Figuren sind KLEIN und stehen nur in der Bildmitte, sie nehmen nur die mittlere Hälfte der Bildhöhe ein: über ihren Köpfen viel Zollhaus-Architektur und Abendhimmel, unter ihren Füßen ein breiter Streifen leerer Boden als Vordergrund, das untere Bildviertel ist nur Boden. Großer Abstand zu allen vier Bildrändern, keine Figur berührt einen Bildrand. Jede Figur ist als vollständige Ganzkörperfigur von der Kopfspitze bis zu den Schuhsohlen sichtbar, alle Beine und Füße ganz im Bild, nichts abgeschnitten, niemand hinter der Trage versteckt. Warmes goldenes Abendlicht im Schatten eines türkisen Zollhauses am Hafen. Genau fünf erwachsene Menschen: vorne Mara, 34-jährige Frau mit langem dunklem Zopf in schwerer schwarzer ORC-Rüstung (Identität aus dem ersten Referenzbild), steht Sela gegenüber und nickt langsam, leere bloße Hand, kein buntes Tuch; Sela, erwachsene Frau mit kurzem silbernem Haar in weiß-türkiser SSS-Rüstung mit türkiser Cape (Identität aus dem zweiten Referenzbild), hört ernst und respektvoll zu; Denis, 41-jähriger Mann mit dunkler Haut, kurzem grau meliertem Haar und grauem Bart in blau-weißer Jacke (Identität aus dem dritten Referenzbild), steht schützend neben Mara, nicht vor ihr; dahinter Lina, deutlich erwachsene Frau von 19 Jahren mit erwachsenem Frauengesicht, klaren Wangenknochen, kein Kindergesicht, nicht jugendlich, kurzer schwarzer Bob, blau-weiße Rüstung (Identität aus dem vierten Referenzbild), liegt lebendig und wach atmend auf einer vollständigen Trage mit Beinen, ganzer Körper, beide Beine und beide Füße vollständig sichtbar; neben der Trage Selin, erwachsene Ärztin mit langen dunklen Locken offen, Hibiskusblüte im Haar, weißer Arztmantel mit türkis-orangenem Hibiskusdruck über dunkel-türkiser Kleidung (Identität aus dem fünften Referenzbild), steht aufrecht neben der Trage und arbeitet still und konzentriert an Linas Seite, ihre Beine und Füße vollständig sichtbar. Ganze Köpfe, lebendige Gesten und Blickkontakte, warme türkise Hafenfarben. KEINE Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Bildschirmanzeigen.
+Prüfung (angesehen): Ja — weite Totale, alle fünf als Ganzkörperfiguren mit ganzen Beinen/Füßen und Bodenabstand, Mara schwarz ORC gegenüber Sela (silbernes Haar, weiß-türkis), Denis mit grauem Bart neben Mara, Lina wach auf vollständiger Trage, Selin als Ärztin (Locken, Hibiskus, weißer Mantel) an ihrer Seite, ganze Köpfe, kein buntes Tuch, keine Schrift/Logos.
+Restfehler: Selins Unterschenkel teilweise hinter der Trage, Füße nur unter der Trage sichtbar; Linas Gesicht klein und eher jung wirkend; eine Arzttasche steht ungefragt am Boden neben der Trage.
+
+## §130 — Mara kniet, bloße Hand in Linas Hand, kein Gewehr
+Dateien: `abschnitt-130.webp` (1600×760), `web/band4-pano-abschnitt-130.webp` (800×380). Roh: `roh-akt3-teil3b/media-generation-farbige-anime-sci-fi-illustrat-0-7a1ac502-0514-4fcc-a0c7-4e9e191c7648.webp`
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. SEHR WEITE TOTALE aus großer Entfernung, weites Querformat, eine einzige zusammenhängende Szene, kein Kontaktbogen, keine Collage. Die beiden Figuren sind KLEIN und nur in der Bildmitte, sie nehmen nur die mittlere Hälfte der Bildhöhe ein: über ihren Köpfen viel Zollhaus-Architektur und Abendhimmel, unter Trage und Knien ein breiter Streifen leerer Boden als Vordergrund, das untere Bildviertel ist nur leerer Boden. Großer Abstand zu allen vier Bildrändern, keine Figur berührt einen Bildrand. Beide Figuren vollständig von der Kopfspitze bis zu den Füßen sichtbar, alle Beine und Füße ganz im Bild, nichts abgeschnitten. Warmes goldenes Abendlicht, türkises Zollhaus und Hafen im Hintergrund. Genau zwei erwachsene Frauen: Mara, 34 Jahre, langer dunkler Zopf, schwere schwarze ORC-Rüstung (Identität aus dem ersten Referenzbild), kniet auf dem Boden neben einer Trage, ihre knienden Beine und Füße vollständig sichtbar, hält Linas Hand fest in ihrer bloßen Hand, kein buntes Tuch, ehrlicher schmerzvoller Blick; Lina, deutlich erwachsene Frau von 19 Jahren mit erwachsenem Frauengesicht, klaren Wangenknochen, kein Kindergesicht, nicht jugendlich, kurzer schwarzer Bob, blau-weiße Rüstung (Identität aus dem zweiten Referenzbild), liegt lebendig und wach auf der vollständigen Trage mit Beinen, klarer, wütender und müder Ausdruck, spricht entschlossen zu Mara und hält ihre Hand zurück, ihr ganzer Körper, beide Beine und beide Füße vollständig auf der Trage. Der Boden um die Trage ist völlig leer: KEIN Gewehr, keine Waffe, kein Gegenstand neben oder unter der Trage. Ganze Köpfe, innige lebendige Handlung. KEINE Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Bildschirmanzeigen.
+Prüfung (angesehen): Ja — weite Totale, Mara schwarz ORC kniet mit vollständig sichtbaren Beinen/Füßen, Hand-in-Hand mit Lina, Lina wach auf vollständiger Trage, beide Beine/Füße ganz, breiter leerer Boden, KEIN Gewehr und kein Gegenstand neben der Trage, kein buntes Tuch, ganze Köpfe, keine Schrift/Logos.
+Restfehler: Linas Gesicht wirkt eher jung/animehaft; Maras haltende Hand klein, Bloßheit nur bedingt erkennbar.
+
+## §132 — Stirn an Stirn, Selin prüft Puls, Denis an der Tür am Funk
+Dateien: `abschnitt-132.webp` (1600×760), `web/band4-pano-abschnitt-132.webp` (800×380). Roh: `roh-akt3-teil3b/media-generation-farbige-anime-sci-fi-illustrat-0-920fb954-2dcf-47ec-9c93-f46d3ddc195c.webp`
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. SEHR WEITE TOTALE aus großer Entfernung, weites Querformat, eine einzige ruhige, würdevolle Szene ohne Gewalt, kein Kontaktbogen, keine Collage. Die Figuren sind KLEIN und nur in der Bildmitte, sie nehmen nur die mittlere Hälfte der Bildhöhe ein: über ihren Köpfen viel Zollhaus-Architektur und Abendhimmel, unter Trage, Knien und Füßen ein breiter Streifen leerer Boden als Vordergrund, das untere Bildviertel ist nur leerer Boden. Großer Abstand zu allen vier Bildrändern, keine Figur berührt einen Bildrand. Jede Figur vollständig von der Kopfspitze bis zu den Füßen sichtbar, alle Beine und Füße ganz im Bild, nichts abgeschnitten. Warmes goldenes Abendlicht, türkises Zollhaus am Hafen. Genau vier erwachsene Menschen: Mara, 34-jährige Frau mit langem dunklem Zopf in schwerer schwarzer ORC-Rüstung (Identität aus dem ersten Referenzbild), kniet neben einer Trage, ihre knienden Beine und Füße vollständig sichtbar, ihre Stirn fast an Linas Stirn, hält Linas Hand in ihrer bloßen Hand, kein buntes Tuch, trauernd und gefasst; Lina, deutlich erwachsene Frau von 19 Jahren mit erwachsenem Frauengesicht, klaren Wangenknochen, kein Kindergesicht, nicht jugendlich, kurzer schwarzer Bob, blau-weiße Rüstung (Identität aus dem zweiten Referenzbild), liegt friedlich mit geschlossenen Augen auf der vollständigen Trage mit Beinen, ganzer Körper, beide Beine und beide Füße vollständig sichtbar, keine Wunde, kein Blut; Selin, erwachsene Ärztin mit langen dunklen Locken offen, Hibiskusblüte im Haar, weißer Arztmantel mit türkis-orangenem Hibiskusdruck über dunkel-türkiser Kleidung (Identität aus dem dritten Referenzbild), steht aufrecht neben der Trage, ihre Beine und Füße vollständig sichtbar, legt sanft zwei Finger an Linas Hals und weint still; Denis, 41-jähriger Mann mit dunkler Haut, kurzem grau meliertem Haar und grauem Bart in blau-weißer Jacke (Identität aus dem vierten Referenzbild), steht im Hintergrund an der Tür und spricht leise in ein Funkgerät, Hände leer. Ganze Köpfe, keine Waffe, der Boden um die Trage ist leer. KEINE Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Bildschirmanzeigen.
+Prüfung (angesehen): Ja — weite Totale, Mara schwarz ORC kniet mit ganzen Beinen/Füßen, Stirn nahe an Linas Stirn, Lina friedlich mit geschlossenen Augen auf vollständiger Trage, beide Beine/Füße ganz, Selin als Ärztin gebeugt an Linas Kopf/Hals, Denis mit grauem Bart an der Tür am Funk, breiter Bodenabstand, ganze Köpfe, keine Waffe, kein buntes Tuch, keine Schrift/Logos, keine Wunde/kein Blut.
+Restfehler: Selins Beine/Füße hinter der Trage weitgehend verdeckt; ihre zwei Finger am Hals und Tränen bei der kleinen Figurengröße nicht eindeutig erkennbar; Linas Gesicht klein und eher jung wirkend.
+
+
+---
+
+## Fragment teil4
+
+# Register Akt 3 Teil 4 – Band 4 PanO §135, 136, 138, 139, 140, 141
+
+Manuskript: `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md`
+(§131–142 gelesen). §137 nicht erzeugt.
+KRITISCH LINA: §135/136 lebt noch, deutlich erwachsene Frau 19.
+Ab §138 Lina nie lebend im Bild, nur Halstuch/Kapsel als Gegenstand,
+falls der Text es sagt. Kein buntes Tuch in Maras Hand.
+Keine Pseudo-Schrift/Text/Logos, Beine nicht abschneiden, ganze Köpfe.
+Mara ORC schwarz, Braga 55 grauer Dutt, DAK-7 menschengroß schlank
+(falls im Bild), Selin Frau Ärztin.
+Stilzeile wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien,
+satte Fraktionsfarben, leuchtend und lebendig.“
+Referenzen nur Identität: `bilder/referenzen-band45/`
+(mara-orc, lina-lebend-vor-akt3, denis, braga, sela-sss, halstuch-bunt),
+Selin `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+Alle Pfade unter `~/workspace/scifi-book/`.
+Keine Kontaktbögen, nichts hochgeladen.
+Ablage: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760
+(PIL, Querformat) und
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` 800×380.
+
+Stand dieser Antwort (max. 4 Media-Calls): §135, 136, 138, 139 erzeugt
+und einzeln angesehen. §140 und §141 noch ausstehend (nächste Antwort).
+§138 Prüfung Nein, Edit ausstehend (siehe unten).
+
+## Abschnitt 135
+
+Szene: Denis steht als Zeuge in der Tür und schreibt Namen/Zeiten ins
+Papierbuch, Mara kniet bei der lebenden Lina und hält ihre Hand,
+Selin nickt mit Tränen.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Zollhaus-Innenraum bei Regen, warmes Amber-Licht, blaue Dämmerung durch die Tür. Referenzen nur für Identität: erste Person Mara, erwachsene Frau mit dunklem Zopf in riesiger schwerer mattschwarzer ORC-Rüstung mit wenigen blauen und roten Akzenten, Gesicht frei; zweite Person Lina, deutlich erwachsene 19-jährige Frau mit reifem Gesicht und kurzem schwarzem Bob, lebend und bei Bewusstsein, Augen offen, verwundet auf einer Trage liegend, spricht; dritte Person Denis, erwachsener Mann mit graumeliertem kurzem Haar und Bart in blau-weißer Jacke; vierte Person Selin, erwachsene Ärztin mit langem dunklem Lockenhaar, Hibiskusblüte, weißem Kittel über türkiser Kleidung. Mara kniet neben der Trage und hält Linas bloße Hand fest, beide schauen einander an. Denis steht als Zeuge in der Tür, Gewehr gesenkt am Riemen, schreibt ernst in ein offenes Papierbuch mit vollständig leeren weißen Seiten. Selin steht daneben, Tränen in den Augen, nickt einmal. Genau diese vier Personen, keine weiteren. Weite Einstellung: alle Köpfe vollständig im Bild mit Abstand zum Rand, alle Beine und Füße vollständig sichtbar, nichts abgeschnitten. Keine Gewaltaktion, kein Blut im Vordergrund. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch. Lina lebend, Augen offen, erwachsene Frau
+auf der Trage, Mara schwarz ORC kniend Hand in Hand, Denis schreibt
+in der Tür, Selin Ärztin daneben. Köpfe ganz, Beine/Füße der
+Stehenden/Knienden ganz; Linas Beine unter der Decke auf der
+vollständigen Trage.
+Restfehler: Linas Gesicht wirkt jung-animehaft (trotz „reifem Gesicht“
+im Prompt); Selins Ausdruck ist eher weich lächelnd als tränennickend;
+Denis' Buchseiten zeigen feine leere Linien statt ganz leer;
+Selins Ausweis ist ein winziges textloses Rechteck mit Bildpunkt;
+Selins Schuhe stehen sehr nah am unteren Rand, sind aber ganz.
+
+## Abschnitt 136
+
+Szene: June bleibt als Stimme am Comlog, Lina lebt und flüstert,
+Mara hält ihre Hand und legt die Hand an ihre Wange, Selin/Denis still.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Zollhaus-Innenraum, Regen am Fenster, warmes Amber-Licht gegen blaue Dämmerung. Referenzen nur für Identität: erste Person Mara, erwachsene Frau mit dunklem Zopf in riesiger schwerer mattschwarzer ORC-Rüstung mit wenigen blauen und roten Akzenten, Gesicht frei; zweite Person Lina, deutlich erwachsene 19-jährige Frau mit reifem Gesicht und kurzem schwarzem Bob, lebend und bei Bewusstsein, Augen offen, verwundet auf einer Trage, flüstert; dritte Person Selin, erwachsene Ärztin mit langem dunklem Lockenhaar, Hibiskusblüte, weißem Kittel über türkiser Kleidung; vierte Person Denis, erwachsener Mann mit graumeliertem Haar und Bart in blau-weißer Jacke. Mara kniet bei Lina, eine bloße Hand sanft an Linas Wange, die andere hält Linas Hand. Auf einem kleinen Tisch neben der Trage liegt ein Comlog-Gerät mit weichem goldenem Leuchten und abstrakten Schallwellen als Lichtbögen, nur eine Stimme, keine Person im Gerät und keine zusätzliche Frau im Raum. Selin und Denis stehen still im Hintergrund. Genau diese vier Personen. Weite Einstellung: alle Köpfe vollständig im Bild mit Abstand zum Rand, alle Beine und Füße vollständig sichtbar, nichts abgeschnitten. Keine Gewaltaktion, kein Blut im Vordergrund. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch. Lina lebend, Augen offen, Maras Hand an
+Wange und Hand, Comlog mit goldenen Schallwellen als Junes Stimme,
+keine June als Person. Köpfe ganz, Denis ganz, Mara kniend ganz.
+Restfehler: Linas Gesicht wirkt jung-animehaft; Selins Beine/Füße
+werden teilweise vom Tisch verdeckt (nicht vom Bildrand geschnitten);
+Selin lächelt weich statt trauernd; an der Wand hängt eine kartenartige
+Fläche ohne lesbare Schrift; kleine Papiere an der Wand ohne Text;
+Selins Ausweis winzig und textlos.
+
+## Abschnitt 138
+
+Szene: Selin hat den Cube geborgen, die versiegelte Kapsel liegt auf
+Linas gefaltetem Halstuch auf einem Tablett, Mara mit bloßer Hand
+darüber, Denis bewacht die Tür. Keine Lina, kein Körper.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Zollhaus-Innenraum, Regenlicht an der Tür, warmes Amber-Licht. Referenzen nur für Identität: erste Person Mara, erwachsene Frau mit dunklem Zopf in riesiger schwerer mattschwarzer ORC-Rüstung mit wenigen blauen und roten Akzenten, Gesicht frei, ein Handschuh abgelegt; zweite Person Selin, erwachsene Ärztin mit langem dunklem Lockenhaar, Hibiskusblüte, weißem Kittel über türkiser Kleidung; dritte Person Denis, erwachsener Mann mit graumeliertem Haar und Bart in blau-weißer Jacke; viertes Bild nur als Muster für ein gefaltetes buntes Halstuch in Orange und Türkis. Im Vordergrund auf einem Metalltablett liegt das gefaltete bunte Halstuch als Gegenstand, darauf eine kleine versiegelte silberne Kapsel; niemand hält das Tuch in der Hand, es wedelt nicht. Maras bloße Hand schwebt gerade über der Kapsel, Selin steht ernst daneben nach sorgfältiger Arbeit, Denis bewacht mit dem Rücken zur Evakuierungslinie die Tür. Genau drei Personen, keine weitere Person, kein Körper. Weite Einstellung: alle Köpfe vollständig im Bild mit Abstand zum Rand, alle Beine und Füße vollständig sichtbar, nichts abgeschnitten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Wasserzeichen.
+
+Prüfung: Nein, Edit ausstehend (Media-Limit dieser Antwort erreicht).
+Richtig: keine Lina/kein Körper, Kapsel auf gefaltetem buntem Halstuch
+als Gegenstand auf dem Tablett, Tuch nicht in Maras Hand, Mara schwarz
+ORC mit bloßer Hand, Selin Ärztin, Denis an der Tür, Köpfe ganz.
+Nein-Grund: Maras und Selins Beine/Füße werden von Tisch und unterem
+Bildrand abgeschnitten bzw. verdeckt; draußen sind ferne
+Evakuierungs-Silhouetten sichtbar (Text: niemand soll zusehen);
+Wandtafel mit farbigen Feldern wirkt wie eine schriftlose Tabelle;
+Feuerlöscher mit kleinem Symbol; Selins Ausweis winzig/textlos.
+Datei liegt vorläufig in der Ablage und wird beim Edit ersetzt.
+
+## Abschnitt 139
+
+Szene: Am Kontrollpunkt hält Braga den Transportbehälter an, Denis
+holt ihn zurück, Selin zeigt aufs Siegel, Mara schuldbewusst daneben,
+Linas gefaltetes Halstuch als Gegenstand auf einer Kiste.
+Keine Lina, kein Körper.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, nasser Kontrollpunkt am Zollhaus, Regen, warmes Amber-Licht und blaue Dämmerung, Pfützen mit Reflexen. Referenzen nur für Identität: erste Person Mara, erwachsene Frau mit dunklem Zopf in riesiger schwerer mattschwarzer ORC-Rüstung mit wenigen blauen und roten Akzenten, Gesicht frei, Blick schuldbewusst gesenkt; zweite Person Denis, erwachsener Mann mit graumeliertem Haar und Bart in blau-weißer Jacke; dritte Person Selin, erwachsene Ärztin mit langem dunklem Lockenhaar, Hibiskusblüte, weißem Kittel über türkiser Kleidung; vierte Person Braga, 55-jährige Frau mit grauem Haar im Dutt, blau-weiße Offiziersuniform ohne Abzeichen; fünftes Bild nur als Muster für ein gefaltetes buntes Halstuch in Orange und Türkis. In der Mitte steht ein geschlossener grauer Transportbehälter mit leerem dunklem Display, Braga hält mit erhobener Hand den Weitertransport an, Denis greift entschlossen nach dem Behältergriff, Selin zeigt auf das leere Siegel. Das gefaltete bunte Halstuch liegt als Gegenstand auf einer Kiste neben Mara, niemand hält es in der Hand, es wedelt nicht. Genau vier Personen, keine weitere Person, kein Körper. Weite Einstellung: alle Köpfe vollständig im Bild mit Abstand zum Rand, alle Beine und Füße vollständig sichtbar, nichts abgeschnitten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch. Braga 55 mit grauem Dutt stoppt den
+Behälter, Denis am Griff, Selin zeigt aufs Siegel/Display, Mara
+schwarz ORC mit gesenktem Blick, Halstuch gefaltet auf der Kiste,
+nicht in der Hand, keine Lina. Alle Köpfe, Beine und Füße ganz,
+Display leer/dunkel, kein Text.
+Restfehler: kleines rotes Sternsymbol auf Maras Schulterplatte
+(Symbol trotz Verbot); Braga wirkt eher Anfang 50; Selins Zeigegeste
+zielt auf die Behälterkante statt genau aufs Siegel; Selins Ausweis
+winzig/textlos; Schrankenbalken rot-weiß gestreift im Hintergrund.
+
+## Abschnitt 140
+
+Noch ausstehend (nächste Antwort, Media-Limit).
+
+## Abschnitt 141
+
+Noch ausstehend (nächste Antwort, Media-Limit).
+
+
+---
+
+## Fragment teil4b
+
+# Register Akt 3 Teil 4b – Band 4 PanO §133, 134, 138, 140
+
+Manuskript: `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md`
+(§131–142 gelesen, Abschnitt plus Nachbarn).
+KRITISCH LINA: §133/134 lebt noch, deutlich erwachsene Frau 19.
+§138/140 Lina tot und nie lebend im Bild; §138 keine Person Lina,
+nur Kapsel auf gefaltetem Halstuch als Gegenstand; §140 nur vollständig
+zugedeckte Form ohne Gesicht/Hände, gefaltetes Halstuch als Gegenstand.
+Kein buntes Tuch in Maras Hand. Keine Pseudo-Schrift/Text/Logos.
+Köpfe/Beine ganz, Bodenabstand, kleinere Figuren angestrebt.
+Mara ORC schwarz, Selin Frau Ärztin. Braga (55, grauer Dutt) und
+DAK-7 (schlank, menschengroß) kommen in diesen vier Abschnitten
+im Text nicht vor und sind daher nicht im Bild.
+Stilzeile wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien,
+satte Fraktionsfarben, leuchtend und lebendig.“
+Referenzen nur Identität: `bilder/referenzen-band45/`
+(mara-orc, lina-lebend-vor-akt3, denis, sela-sss, halstuch-bunt),
+Selin `bilder/korrektur-selin-warm/selin-referenz-warm.webp`;
+CHARAKTERBUCH geprüft (Mara 34, Denis 41, Lina 19, Selin Ärztin,
+Sela SSS). Alle Pfade unter `~/workspace/scifi-book/`.
+Keine Kontaktbögen, nichts hochgeladen.
+Ablage: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760
+und `web/band4-pano-abschnitt-NNN.webp` 800×380, zusätzlich identisch
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp`
+800×380 (bisherige Ablage). Rohbilder 1920×912 in
+`bilder/abschnitte-band4-pano-neu/roh-akt3-teil4b/`, per PIL skaliert.
+Media: 4/4 Calls, jedes Bild einzeln angesehen, alle Ja,
+kein weiterer Edit nötig.
+
+## Abschnitt 133
+
+Szene: Lina lebt und spricht ihre Nachricht an June in das
+Aufnahmegerät, das Mara an ihren Mund hält; Selin stützt ihren Kopf,
+Denis Wache/Zeuge an der Tür, Sela still im Hintergrund.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Einstellung im Zollhaus-Innenraum bei Regen, warmes Amber-Licht, blaue Dämmerung an geschlossener Tür, schlichte leere Wände. Die Figuren sind bewusst klein, nur etwa 55 Prozent der Bildhöhe, mit viel Raum über den Köpfen und einem deutlichen freien Bodenstreifen unter allen Füßen. Referenzen nur für Identität, nicht für Bildaufbau: erste Person Mara, erwachsene Frau 34 mit dunklem Zopf in riesiger schwerer mattschwarzer ORC-Rüstung mit wenigen blauen und roten Akzenten, Gesicht frei, ein Handschuh abgelegt; zweite Person Lina, deutlich erwachsene 19-jährige Frau mit reifem erwachsenem Gesicht und kurzem schwarzem Bob, lebend und bei Bewusstsein, Augen offen, verwundet auf einer vollständigen Trage liegend und klar sprechend; dritte Person Selin, erwachsene Ärztin mit langem dunklem Lockenhaar, Hibiskusblüte im Haar, weißem Kittel über türkiser Kleidung; vierte Person Denis, erwachsener Mann 41 mit graumeliertem kurzem Haar und Bart in blau-weißer Jacke; fünfte Person Sela, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser Kleidung. Mara kniet klein neben der Trage und hält mit bloßer Hand ein kleines schlichtes Aufnahmegerät ohne Display nahe an Linas Mund, Lina schaut sie an und spricht ihre Nachricht. Selin steht auf der anderen Seite der Trage und stützt Linas Kopf behutsam mit beiden Händen. Denis steht als Wache und Zeuge an der geschlossenen Tür, Gewehr gesenkt am Riemen, Blick zur Szene. Sela steht still und zurückhaltend im Schatten im Hintergrund und greift nicht ein. Genau diese fünf Personen, keine weitere Person. Alle Köpfe vollständig im Bild mit großem Abstand zum Rand, alle Beine und Füße der Stehenden und der Knienden vollständig sichtbar, die ganze Trage mit Linas Beinen unter einer Decke vollständig im Bild, nichts vom Bildrand abgeschnitten, keine Figur berührt den unteren Rand. Keine Gewaltaktion, kein Blut im Vordergrund, kein buntes Tuch in Maras Hand. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Abzeichen, keine Wandtafel, kein Feuerlöscher, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch, einzeln angesehen. Lina lebend, Augen
+offen, spricht; Mara schwarz ORC kniend mit Aufnahmegerät an Linas
+Mund; Selin stützt den Kopf; Denis an der geschlossenen Tür; Sela
+im Hintergrund. Köpfe ganz mit Abstand, Denis/Mara Beine und Füße
+ganz, große Bodenfläche unter den Figuren, ganze Trage im Bild,
+kein Text, kein Tuch in Maras Hand.
+Restfehler: Linas Gesicht wirkt jung-animehaft statt deutlich
+erwachsen 19; Selins Beine/Füße werden von der Trage verdeckt
+(nicht vom Bildrand geschnitten); Selas Füße teilweise vom
+langen Mantel verdeckt; das Aufnahmegerät wirkt handyartig;
+winzige textlose Wandgeräte ohne Schrift/Symbol.
+
+## Abschnitt 134
+
+Szene: Lina lebt, für einen Atemzug klarer, und spricht ihre
+Entscheidung laut aus; Mara hält ihre bloße Hand, Selin nickt mit
+Tränen, Denis schreibt als Zeuge, Sela hört zu. June nicht als Person.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Einstellung im Zollhaus-Innenraum bei Regen, warmes Amber-Licht, blaue Dämmerung an geschlossener Tür, schlichte leere Wände. Die Figuren sind bewusst klein, nur etwa 55 Prozent der Bildhöhe, mit viel Raum über den Köpfen und einem deutlichen freien Bodenstreifen unter allen Füßen. Referenzen nur für Identität, nicht für Bildaufbau: erste Person Mara, erwachsene Frau 34 mit dunklem Zopf in riesiger schwerer mattschwarzer ORC-Rüstung mit wenigen blauen und roten Akzenten, Gesicht frei, ein Handschuh abgelegt; zweite Person Lina, deutlich erwachsene 19-jährige Frau mit reifem länglichem erwachsenem Gesicht, erwachsenen Körperproportionen, keine kindlichen Züge und keine großen Kinderaugen, kurzer schwarzer Bob, lebend und bei Bewusstsein, Augen offen, verwundet auf einer vollständigen Trage liegend, Kopf leicht angehoben, spricht klar und laut; dritte Person Selin, erwachsene Ärztin mit langem dunklem Lockenhaar, Hibiskusblüte im Haar, weißem Kittel über türkiser Kleidung, Tränen in den Augen; vierte Person Denis, erwachsener Mann 41 mit graumeliertem kurzem Haar und Bart in blau-weißer Jacke; fünfte Person Sela, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser Kleidung ohne bodenlangen Umhang. Mara kniet neben der Trage und hält Linas bloße Hand fest, beide schauen einander ernst an, Lina spricht ihre Entscheidung laut aus. Selin steht frei sichtbar am Kopfende neben der Trage, nicht hinter ihr verdeckt, nickt einmal mit Tränen, die sie nicht wegwischt. Denis steht seitlich frei sichtbar und schreibt als Zeuge in ein offenes Papierbuch mit vollständig leeren weißen Seiten, Gewehr gesenkt am Riemen. Sela steht still im Hintergrund und hört zu, ihre Beine und Füße frei sichtbar. Genau diese fünf Personen, keine weitere Person, kein Aufnahmegerät. Alle Köpfe vollständig im Bild mit großem Abstand zum Rand, alle Beine und Füße aller Stehenden und der Knienden vollständig sichtbar und nicht von Möbeln verdeckt, die ganze Trage mit Linas Beinen unter einer Decke vollständig im Bild, nichts vom Bildrand abgeschnitten, keine Figur berührt den unteren Rand. Keine Gewaltaktion, kein Blut im Vordergrund, kein buntes Tuch in Maras Hand. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Abzeichen, keine Wandtafel, kein Feuerlöscher, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch, einzeln angesehen. Lina lebend, Augen
+offen, Kopf angehoben, spricht; Mara schwarz ORC kniend, Hand in
+Linas Hand; Selin frei sichtbar mit Tränen; Denis schreibt in
+leeres Buch; Sela hört zu. Alle Köpfe, Beine und Füße ganz,
+Bodenstreifen unter den Füßen, kein Text, kein Tuch in Maras Hand.
+Restfehler: Linas Gesicht wirkt trotz Prompt jung-animehaft statt
+deutlich erwachsen 19; Figuren größer als die angestrebten
+55 Prozent Bildhöhe (Köpfe/Füße trotzdem ganz); Selins Ausweis
+winzig mit Bildpunkt, ohne Text; Selin mit Stethoskop aus der
+warmen Referenz; Maras untere Hand/Fuß an der Trage anatomisch
+unscharf.
+
+## Abschnitt 138
+
+Szene: Edit des bisherigen §138 (Prüfung Nein in
+`bilder/REGISTER-AKT3-teil4.md`). Selin hat den Cube geborgen,
+die versiegelte Kapsel liegt auf Linas gefaltetem Halstuch auf
+einem Tablett, Maras bloße Hand darüber, Denis bewacht die Tür.
+Keine Lina, kein Körper.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Editiere das erste Bild zu einer deutlich weiteren Einstellung derselben Szene im Zollhaus-Innenraum: Kamera weit zurückgezogen, die drei Personen bewusst kleiner, nur etwa 55 Prozent der Bildhöhe, viel Raum über den Köpfen und ein deutlicher freier Bodenstreifen unter allen Füßen. Behalte die Identität aus den weiteren Referenzbildern: Mara, erwachsene Frau mit dunklem Zopf in riesiger schwerer mattschwarzer ORC-Rüstung mit wenigen blauen und roten Akzenten, Gesicht frei, ein Handschuh abgelegt; Selin, erwachsene Ärztin mit langem dunklem Lockenhaar, Hibiskusblüte im Haar, weißem Kittel über türkiser Kleidung; Denis, erwachsener Mann mit graumeliertem Haar und Bart in blau-weißer Jacke; das letzte Referenzbild ist nur Muster für ein gefaltetes buntes Halstuch in Korall-Orange, Türkis und Creme. Im Vordergrund steht ein niedriger Metalltisch oder ein Tablett auf einem Ständer, darauf liegt das gefaltete bunte Halstuch als Gegenstand, darauf eine kleine versiegelte silberne Kapsel; niemand hält das Tuch in der Hand, es wedelt nicht, kein buntes Tuch in Maras Hand. Maras bloße Hand schwebt gerade über der Kapsel, ohne sie oder das Tuch zu berühren. Selin steht ernst und frei sichtbar daneben, Denis bewacht von innen die geschlossene Tür, Gewehr gesenkt. Genau drei Personen, keine weitere Person, keine Lina, kein Körper, keine Trage mit Person. Die Tür ist geschlossen und blickdicht, draußen sind absolut keine Silhouetten und keine Menschen zu sehen, keine Fenster mit Personen. Schlichte leere Wände: absolut keine Wandtafel, keine Tabelle, kein Feuerlöscher, keine Schilder. Alle Köpfe vollständig im Bild mit großem Abstand zum Rand, alle Beine und Füße aller drei Personen vollständig sichtbar und nicht von Tisch oder Bildrand verdeckt oder abgeschnitten, keine Figur berührt den unteren Rand. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Ja, Edit, einzeln angesehen. Alle Nein-Gründe behoben:
+keine Lina/kein Körper, Kapsel auf gefaltetem buntem Halstuch als
+Gegenstand auf dem Tablett, Tuch nicht in Maras Hand, Maras bloße
+Hand schwebt darüber; alle Beine und Füße ganz und frei sichtbar,
+Bodenstreifen darunter; Tür geschlossen und blickdicht, keine
+Silhouetten draußen; keine Wandtafel/Tabelle, kein Feuerlöscher,
+kein Text/Symbol. Mara schwarz ORC, Selin Ärztin, Denis an der Tür.
+Restfehler: Selins Ausweis winzig mit quadratischem Bildpunkt,
+ohne Text; kleine leere Wandhalterung hinter Selin; Figuren
+größer als die angestrebten 55 Prozent Bildhöhe (Köpfe/Füße
+trotzdem ganz); Regenfenster links ohne Personen.
+
+## Abschnitt 140
+
+Szene: Mara verweigert Bergung und Übergabe; Lina nie lebend,
+nur vollständig zugedeckte Form auf der Trage, gefaltetes
+Halstuch als Gegenstand auf der Decke, Selin lässt die Hände
+sinken, leeres Anhängeschild an der Trage, Denis an der von
+innen geschlossenen Tür. Keine Kapsel.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Einstellung im Zollhaus-Innenraum bei Regen, warmes Amber-Licht, blaue Dämmerung, schlichte leere Wände. Die Figuren sind bewusst klein, nur etwa 55 Prozent der Bildhöhe, mit viel Raum über den Köpfen und einem deutlichen freien Bodenstreifen unter allen Füßen. Referenzen nur für Identität, nicht für Bildaufbau: erste Person Mara, erwachsene Frau 34 mit dunklem Zopf in riesiger schwerer mattschwarzer ORC-Rüstung mit wenigen blauen und roten Akzenten, Gesicht frei, ein Handschuh abgelegt; zweite Person Selin, erwachsene Ärztin mit langem dunklem Lockenhaar, Hibiskusblüte im Haar, weißem Kittel über türkiser Kleidung; dritte Person Denis, erwachsener Mann 41 mit graumeliertem kurzem Haar und Bart in blau-weißer Jacke; viertes Bild nur als Muster für ein gefaltetes buntes Halstuch in Korall-Orange, Türkis und Creme. In der Mitte steht eine vollständige Trage, darauf eine vollständig mit einer schlichten hellen Decke zugedeckte ruhende Form, kein Gesicht, keine Hände, keine lebende Person, niemand sitzt oder spricht. Das gefaltete bunte Halstuch liegt als Gegenstand oben auf der Decke, niemand hält es in der Hand, es wedelt nicht, kein buntes Tuch in Maras Hand. Mara kniet neben der Trage, ihre bloße Hand ruht auf der Metallschiene der Trage, Kopf ernst gesenkt, sie verweigert jede Bergung. Selin steht frei sichtbar daneben und lässt beide Hände sinken, ein vollständig leeres weißes Anhängeschild ohne jede Markierung hängt an der Trage. Denis schließt von innen die blickdichte Tür und steht danach als Wache davor, Gewehr gesenkt am Riemen, draußen sind absolut keine Silhouetten und keine Menschen zu sehen. Genau diese drei lebenden Personen, keine weitere Person, keine Lina als Person, kein offener Körper, keine Kapsel. Alle Köpfe vollständig im Bild mit großem Abstand zum Rand, alle Beine und Füße aller drei Personen vollständig sichtbar und nicht von der Trage verdeckt, die ganze Trage vollständig im Bild, nichts vom Bildrand abgeschnitten, keine Figur berührt den unteren Rand. Keine Gewaltaktion, kein Blut. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Abzeichen, keine Wandtafel, kein Feuerlöscher, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch, einzeln angesehen. Lina nie lebend:
+vollständig zugedeckte Form, kein Gesicht, keine Hände; gefaltetes
+buntes Halstuch als Gegenstand auf der Decke, nicht in Maras Hand;
+Mara schwarz ORC kniend, Hand an der Tragen­schiene; Selin Hände
+gesenkt, Anhängeschild leer; Denis an geschlossener Glastür,
+draußen Regen, keine Silhouetten. Alle Köpfe, Beine und Füße ganz,
+Bodenstreifen darunter, kein Text, keine Kapsel.
+Restfehler: Selins Ausweis winzig mit Bildpunkt, ohne Text;
+Selins Ausdruck eher weich als trauernd; Tür verglast statt
+blickdicht (trotzdem keine Silhouetten); Namensschild leer statt
+mit Namen (Textverbot).
+
+
+---
+
+## Fragment teil5
+
+# Register Akt 3 Teil 5 — Band 4 PanO §142, 144, 145, 146, 147, 148
+
+Erstellt 2026-12-30. Gelesen: Manuskript
+`bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md`, §141–149
+(Abschnitte plus Nachbarn). Lina ist seit §137 tot und erscheint nie lebend;
+nur Kapsel/Halstuch als Gegenstand, kein buntes Tuch in Maras Hand.
+Referenzen nur für Identität: `bilder/referenzen-band45/mara-orc.webp`,
+`sela-sss.webp`, `denis.webp`, `dak-7.webp`, `june.webp`,
+`bilder/korrektur-selin-warm/selin-referenz-warm.webp`; Charakterbuch
+Mara 34, Denis 41, Selin Ärztin, June erwachsen, Sela 171, DAK-7 174.
+Mara ORC schwarz. Keine Kontaktbögen, nichts hochgeladen.
+Ablage: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760,
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` 800×380.
+
+Status nach erster Antwort (max. 4 Bildaufrufe): §144 und §146 ja und
+abgelegt. §142 und §145 nein, neu zu erzeugen. §147 und §148 noch nicht
+erzeugt. Nächste Antwort: §142, §145, §147, §148 (4 Aufrufe).
+
+## §142 — Versuch 1: Nein
+
+Szene: Sela unterschreibt als Zeugin die Kopie, Denis trägt June als
+Verwahrerin ins Papierbuch ein, Selin hat den Cube geborgen, Kapsel auf
+Linas Halstuch.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Morgengrauen im Schatten eines alten Zollhauses am Hafen von Porto Azul, warmes goldenes Licht von links, blaue Schatten, Evakuierungslinie weit hinten unscharf. Vier erwachsene Personen nur je einmal, alle ganzen Köpfe mit Abstand zum Bildrand, alle ganzen Körper bis zu den Füßen sichtbar, keine Beine abgeschnitten. Links Mara wie im ersten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, in riesiger schwerer, überwiegend mattschwarzer ORC-Panzerrüstung, Helm ab, eine bloße menschliche Hand ruht offen neben einer kleinen versiegelten Metallkapsel auf einer niedrigen Kiste; die Kapsel liegt auf einem ordentlich gefalteten bunten Halstuch in Korall-Orange, Türkis und Creme auf der Kiste, das Tuch ist nicht in Maras Hand und niemand trägt es. Mitte Sela wie im zweiten Referenzbild, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser SSS-Einsatzkleidung ohne Waffe, unterschreibt ernst und langsam ein völlig leeres Blatt auf der Kiste, Stift über leerem Papier. Rechts Denis wie im dritten Referenzbild, 41-jähriger Mann mit graumeliertem Kurzhaar und grauem Bart in blau-weißer Jacke, hält ein offenes Papierbuch mit völlig leeren Seiten und schreibt. Daneben Selin wie im vierten Referenzbild, erwachsene Ärztin mit langen dunklen Locken offen, Hibiskusblüte im Haar, weißer Mantel über türkiser Kleidung, steht müde und würdevoll daneben. Trauer, Zeugenschaft, keine lebende weitere Frau, kein Körper auf einer Trage. Alle Blätter und Buchseiten vollständig leer und blanko. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Nein. Maras bloße Hand liegt auf dem bunten Tuch, ihre Beine sind
+hinter der Kiste verdeckt/abgeschnitten, die Kapsel ist zu groß wie eine
+Thermosflasche, Selin lächelt zu freundlich und trägt einen Ausweis mit
+winzigem Bild. Rohdatei:
+`abschnitte-band4-pano-neu/roh-akt3-teil5/media-generation-farbige-anime-sci-fi-illustrat-0-db7d38b4-d76a-4d3d-b871-f5c7843ab08a.webp`.
+Nicht abgelegt. Neu erzeugen: alle stehend, Kamera weiter weg, Mara-Hand
+weg vom Tuch, kleine Kapsel, Selin ernst ohne Ausweis.
+
+## §144 — Ja
+
+Szene: Mara hört Sela zu; Sela erklärt SSS und warnt vor Ibarras
+Unterschrift und dem Preis (Tomas, Denis, Rüstung).
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, frühes Morgengrauen vor dem Zollhaus am Hafen von Porto Azul, nasser Beton mit farbigen Reflexen, ferne Evakuierungslinie mit Zivilisten und Koffern unscharf im Hintergrund, Hafenkran und warmes Licht am Horizont. Nur zwei erwachsene Frauen im Vordergrund, je einmal, ganze Köpfe mit Abstand zum Bildrand, ganze Körper bis zu den Füßen sichtbar, keine Beine abgeschnitten. Links Mara wie im ersten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, in riesiger schwerer, überwiegend mattschwarzer ORC-Panzerrüstung, Helm ab, eine bloße menschliche Hand sichtbar, hört mit gesenktem Kopf und ernster, trauernder Miene zu. Rechts Sela wie im zweiten Referenzbild, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser SSS-Einsatzkleidung, keine Waffe in der Hand, erklärt ruhig und ohne Triumph etwas Wichtiges, eine Hand offen erhoben. Abstand und Spannung zwischen beiden, keine Umarmung, keine weitere Hauptfigur, kein Halstuch, keine Kapsel, keine Trage. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, keine Wasserzeichen, keine Schilder mit Zeichen.
+
+Prüfung: Ja, erster Versuch, Bild angesehen. Mara ORC schwarz, Sela
+silbernes Kurzhaar weiß-türkis, Köpfe und Beine ganz, keine Schrift/Logos,
+keine Lina.
+Restfehler: Maras bloße Hand nur klein am Oberschenkel sichtbar; Selas
+Absatzschuhe sind Einsatz-untypisch; Hintergrundfiguren klein und unscharf.
+
+## §145 — Versuch 1: Nein
+
+Szene: Mara schickt Sela weg; Sela und DAK-7 gehen, DAK-7 dreht den Kopf
+zur zugedeckten Trage, Denis nennt es stolz und dumm, Mara sieht auf ihre
+bloße Hand.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Morgengrauen vor dem Zollhaus am Hafen von Porto Azul, nasser Beton, warmes Licht, ferne Evakuierungslinie unscharf. Alle Figuren je einmal, ganze Köpfe mit Abstand zum Bildrand, ganze Körper bis zu den Füßen sichtbar, keine Beine abgeschnitten. Links im Vordergrund Mara wie im ersten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, in riesiger schwerer, überwiegend mattschwarzer ORC-Panzerrüstung, Helm ab, schaut stolz und traurig auf ihre bloße menschliche Hand hinunter. Neben ihr Denis wie im vierten Referenzbild, 41-jähriger Mann mit graumeliertem Kurzhaar und grauem Bart in blau-weißer Jacke, ernst. Rechts gehen Sela wie im zweiten Referenzbild, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser SSS-Einsatzkleidung ohne erhobene Waffe, und DAK-7 wie im dritten Referenzbild weg: DAK-7 ist eine schlanke, menschengroße weiß-türkise Kampf-Remote von etwa 1,8 Metern, nicht größer als die Menschen, kein Riesen-Mech, und dreht den Kopf ein letztes Mal zurück. Ganz rechts am Rand steht eine leere, mit einer schlichten Decke vollständig zugedeckte Trage, darauf nur ein ordentlich gefaltetes buntes Halstuch in Korall-Orange, Türkis und Creme als Gegenstand; kein Gesicht, keine lebende Person auf der Trage, das Tuch ist in niemandes Hand. Abschied ohne Drohung und ohne Rettung. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Nein. Maras und Denis' Beine sind unten abgeschnitten, DAK-7 wirkt
+massig und größer als Sela statt schlank menschengroß, der Kopf ist nicht
+zur Trage gedreht, das Halstuch wirkt wie ein Kissen. Rohdatei:
+`abschnitte-band4-pano-neu/roh-akt3-teil5/media-generation-farbige-anime-sci-fi-illustrat-0-669629d2-6eac-4e66-87cb-6762d870634d.webp`.
+Nicht abgelegt. Neu erzeugen: Kamera deutlich weiter weg, alle Füße im
+Bild, DAK-7 schlank und höchstens so groß wie Sela.
+
+## §146 — Ja
+
+Szene: Denis spricht als Zeuge zu Sela, Papierbuch in der Hand; Mara steht
+neben ihm, nicht vor ihm.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Morgengrauen im Schatten des Zollhauses am Hafen von Porto Azul, warmes goldenes Licht, blaue Schatten, ferne Evakuierungslinie unscharf im Hintergrund. Drei erwachsene Personen je einmal, ganze Köpfe mit Abstand zum Bildrand, ganze Körper bis zu den Füßen sichtbar, keine Beine abgeschnitten. In der Mitte Denis wie im ersten Referenzbild, 41-jähriger Mann mit graumeliertem Kurzhaar und grauem Bart in blau-weißer Jacke, hält ein offenes Papierbuch mit völlig leeren, blanken Seiten in beiden Händen und spricht leise, genau und ernst als Zeuge zu Sela. Rechts Sela wie im zweiten Referenzbild, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser SSS-Einsatzkleidung, keine Waffe in der Hand, hört aufmerksam und besorgt zu. Links neben Denis, nicht vor ihm, steht Mara wie im dritten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, in riesiger schwerer, überwiegend mattschwarzer ORC-Panzerrüstung, Helm ab, eine bloße menschliche Hand sichtbar, trauernd und still. Keine Trage, kein Halstuch, keine Kapsel, keine weitere Hauptfigur. Buchseiten vollständig leer und blanko. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch, Bild angesehen. Köpfe und Beine ganz, Buch
+blanko, keine Schrift/Logos, keine Lina, Mara ORC schwarz.
+Restfehler: Denis sitzt auf einer Kiste und blickt ins Buch statt zu Sela zu
+sprechen; Selas Absatzschuhe; winzige türkise Ziermarken an Selas Brust
+ohne Zeichencharakter.
+
+## §147 — offen
+
+Szene (gelesen): Mara informiert June ehrlich, bevor ein Formular es tut;
+June hält die versiegelte Kapsel, fragt, ob Lina gelitten hat, und verlangt,
+dass Mara nichts unterschreibt, was Lina nachrangig nennt.
+
+## §148 — offen
+
+Szene (gelesen): Selin deckt Lina zu, nur das Halstuch sichtbar, und
+schreibt den Namen groß auf die Trage (im Bild ohne Schrift: blankes
+Schild, Stift darüber); Mara hält die Linie und sagt den Namen, Denis liest
+Namen, Sela im Schatten.
+
+
+---
+
+## Fragment teil5b
+
+# Register Akt 3 Teil 5b — Band 4 PanO §141, 142, 145, 147
+
+Erstellt 2026-12-30. Gelesen: Manuskript
+`bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md`, §139–149
+(Abschnitte plus Nachbarn). Lina ist seit §137 tot und erscheint nie lebend;
+nur Halstuch/Kapsel als Gegenstand, kein Tuch in Maras Hand.
+Referenzen nur für Identität: `bilder/referenzen-band45/mara-orc.webp`,
+`denis.webp`, `sela-sss.webp`, `dak-7.webp`, `june.webp`,
+`halstuch-bunt.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+Mara ORC schwarz, Selin Frau/Ärztin, June erwachsen, Sela Silberhaar SSS.
+Keine Kontaktbögen, nichts hochgeladen, kein Commit.
+Ablage: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760,
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` 800×380.
+Rohdateien: `bilder/abschnitte-band4-pano-neu/roh-akt3-teil5b/`.
+
+Status: 4 Media-Aufrufe verbraucht, alle Bilder angesehen.
+§141, §142 und §145 ja und abgelegt. §147 nein, nicht abgelegt,
+Edit in nächster Antwort (max. 4 Aufrufe waren erreicht).
+
+## §141 — Ja
+
+Szene: Mara lässt June als Verwahrerin eintragen, Selin hat den Cube
+geborgen, Denis schreibt ins Papierbuch, Sela nimmt die Kopie als Zeugin,
+Mara hält die versiegelte Kapsel in der bloßen Hand.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Totale, Kamera weit weg, Morgengrauen vor einem alten Zollhaus am Hafen von Porto Azul, warmes goldenes Licht von links, blaue Schatten, ferne Evakuierungslinie unscharf. Genau vier erwachsene Personen, jede nur einmal, als kleinere Figuren in der Bildmitte, sie füllen nur etwa die mittlere Hälfte der Bildhöhe: viel freier Raum über allen Köpfen und viel leerer nasser Boden unter allen Füßen, alle ganzen Köpfe, Beine und Schuhe vollständig sichtbar, nichts abgeschnitten, kein Möbel und keine Kiste vor ihren Beinen. Von links nach rechts in einer Reihe mit Abstand: Mara wie im ersten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, in riesiger schwerer, überwiegend mattschwarzer ORC-Panzerrüstung, Helm ab, hält eine sehr kleine versiegelte Metallkapsel von der Größe eines Eies offen in ihrer bloßen menschlichen Hand und schaut ernst darauf, kein Tuch in ihrer Hand. Denis wie im zweiten Referenzbild, 41-jähriger Mann mit graumeliertem Kurzhaar und grauem Bart in blau-weißer Jacke, hält ein offenes Papierbuch mit völlig leeren blanken Seiten in Brusthöhe und schreibt. Selin wie im dritten Referenzbild, erwachsene Ärztin mit langen dunklen Locken offen, Hibiskusblüte im Haar, weißer Mantel über türkiser Kleidung, steht ernst und müde mit leeren Händen, kein Ausweis, kein Lächeln. Sela wie im vierten Referenzbild, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser SSS-Einsatzkleidung ohne Waffe, hält ein völlig leeres blankes Blatt in Brusthöhe und nimmt es als Zeugin entgegen. Trauer und Verantwortung, keine weitere Person, keine lebende Lina, keine Trage, kein Halstuch. Alle Seiten vollständig leer und blanko. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, keine Wasserzeichen, keine Schilder mit Zeichen.
+
+Prüfung: Ja, Bild angesehen. Köpfe/Beine/Schuhe ganz, Bodenabstand,
+Mara ORC schwarz mit kleiner Kapsel in der Hand, Denis-Buch und Selas Blatt
+blanko, Selin ernst ohne Ausweis, Sela Silberhaar, keine Schrift/Logos,
+keine Lina, kein Tuch in Maras Hand.
+Rohdatei:
+`abschnitte-band4-pano-neu/roh-akt3-teil5b/media-generation-farbige-anime-sci-fi-illustrat-0-a66c0c3d-a930-4ba2-9b77-63168c992620.webp`.
+Abgelegt 1600×760 + Web 800×380.
+Restfehler: Sela mit langem Cape und Absatzschuhen; Selin mit
+stethoskopartigem Gegenstand an der Brust; Wandgemälde am Zollhaus mit
+kleinen Figuren (keine Schrift); Denis' Schreiben nur angedeutet.
+
+## §142 — Ja (Neuversuch nach Teil 5)
+
+Szene: Sela unterschreibt als Zeugin die Kopie, Denis trägt June als
+Verwahrerin ins Papierbuch ein, Selin hat den Cube geborgen, Kapsel und
+Linas Halstuch als Gegenstand.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Totale, Kamera weit weg, Morgengrauen vor einem alten Zollhaus am Hafen von Porto Azul, warmes goldenes Licht von links, blaue Schatten, ferne Evakuierungslinie unscharf. Genau vier erwachsene Personen, jede nur einmal, als kleinere Figuren in der Bildmitte, sie füllen nur etwa die mittlere Hälfte der Bildhöhe: viel freier Raum über allen Köpfen und viel leerer nasser Boden unter allen Füßen, alle ganzen Köpfe, Beine und Schuhe vollständig sichtbar, nichts abgeschnitten, keine Kiste und kein Tisch vor ihren Beinen. Links Mara wie im ersten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, in riesiger schwerer, überwiegend mattschwarzer ORC-Panzerrüstung, Helm ab, beide Arme ruhig an den Seiten, ihre bloße menschliche Hand ist leer und weit weg von jedem Tuch, sie berührt kein Tuch. In der Mitte Sela wie im zweiten Referenzbild, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser SSS-Einsatzkleidung ohne Waffe, hält eine harte Mappe mit einem völlig leeren blanken Blatt in Brusthöhe und unterschreibt ernst und langsam darauf. Daneben Denis wie im dritten Referenzbild, 41-jähriger Mann mit graumeliertem Kurzhaar und grauem Bart in blau-weißer Jacke, hält ein offenes Papierbuch mit völlig leeren blanken Seiten in Brusthöhe und schreibt. Rechts Selin wie im vierten Referenzbild, erwachsene Ärztin mit langen dunklen Locken offen, Hibiskusblüte im Haar, weißer Mantel über türkiser Kleidung, steht ernst und müde mit leeren Händen, kein Ausweis, kein Lächeln. Weit rechts am Bildrand, getrennt von allen Personen und nicht vor ihren Beinen, steht eine niedrige schmale Ablage; darauf liegt als reiner Gegenstand ein ordentlich gefaltetes buntes Halstuch wie im fünften Referenzbild in Korall-Orange, Türkis und Creme, und darauf eine sehr kleine versiegelte Metallkapsel von der Größe eines Eies, niemand trägt oder hält das Tuch. Trauer und Zeugenschaft, keine weitere Person, keine lebende Lina, kein Körper, keine Trage. Alle Seiten vollständig leer und blanko. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, keine Wasserzeichen, keine Schilder mit Zeichen.
+
+Prüfung: Ja, Bild und Ausschnitt angesehen. Die Fehler aus Teil 5 sind
+behoben: Maras Hand liegt nicht auf dem bunten Tuch und ist leer, die
+Kapsel ist klein, alle Beine ganz und nicht hinter einer Kiste verdeckt,
+Selin ernst ohne Ausweis, keine Schrift/Logos, keine lebende Lina.
+Rohdatei:
+`abschnitte-band4-pano-neu/roh-akt3-teil5b/media-generation-farbige-anime-sci-fi-illustrat-0-9831fe3a-644e-4880-bce4-0de670b0ea07.webp`.
+Abgelegt 1600×760 + Web 800×380.
+Restfehler: Figuren sehr klein; Selas Unterschreiben nicht erkennbar
+(sie hält blankes Blatt/Mappe, kein Stift sichtbar); Kapsel liegt neben
+statt auf dem Tuch auf der Ablage am rechten Rand; Tuch wirkt
+kissenartig; Sela mit Cape/Absatzschuhen; an Selins Mantelsaum ein
+orange-türkises Blütenmuster nahe der Hand.
+
+## §145 — Ja (Neuversuch nach Teil 5)
+
+Szene: Mara schickt Sela weg; Sela und DAK-7 gehen, DAK-7 dreht den Kopf
+zur zugedeckten Trage, Denis nennt es stolz und dumm, Mara sieht auf ihre
+bloße Hand.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Totale, Kamera weit weg, Morgengrauen vor einem alten Zollhaus am Hafen von Porto Azul, nasser Beton mit farbigen Reflexen, warmes Licht, ferne Evakuierungslinie unscharf. Alle Figuren je einmal als kleinere Figuren in der Bildmitte, sie füllen nur etwa die mittlere Hälfte der Bildhöhe: viel freier Raum über allen Köpfen und viel leerer Boden unter allen Füßen, alle ganzen Köpfe, Beine und Füße vollständig sichtbar, nichts abgeschnitten, nichts vor ihren Beinen. Links stehen Mara wie im ersten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, in riesiger schwerer, überwiegend mattschwarzer ORC-Panzerrüstung, Helm ab, sie schaut stolz und traurig auf ihre leere bloße menschliche Hand hinunter, kein Tuch in ihrer Hand, und neben ihr Denis wie im zweiten Referenzbild, 41-jähriger Mann mit graumeliertem Kurzhaar und grauem Bart in blau-weißer Jacke, ernst. In der Bildmitte im Hintergrund steht eine flache Trage, vollständig mit einer schlichten Decke zugedeckt, darauf liegt als reiner Gegenstand ein ordentlich gefaltetes buntes Halstuch wie im fünften Referenzbild in Korall-Orange, Türkis und Creme; kein Gesicht, keine sichtbare Person, niemand hält das Tuch. Rechts gehen Sela wie im dritten Referenzbild, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser SSS-Einsatzkleidung ohne erhobene Waffe, und DAK-7 wie im vierten Referenzbild gemeinsam weg: DAK-7 ist eine schlanke, schmale, menschengroße weiß-türkise Kampf-Remote von etwa 1,8 Metern, ausdrücklich nicht größer als Sela, ihr Kopf ist auf gleicher Höhe wie Selas Kopf oder etwas niedriger, kein Riesen-Mech, keine massigen Schultern, und DAK-7 dreht den Kopf deutlich ein letztes Mal zurück zur zugedeckten Trage in der Bildmitte, während der Körper weiter nach rechts geht. Abschied ohne Drohung und ohne Rettung, keine weitere Hauptfigur, keine lebende Lina. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, keine Wasserzeichen, keine Schilder mit Zeichen.
+
+Prüfung: Ja, Bild und Ausschnitt angesehen. Die Fehler aus Teil 5 sind
+behoben: alle Beine/Füße ganz mit Bodenabstand, DAK-7 schlank und nicht
+größer als Sela (Kopf etwas niedriger), Kopf zur zugedeckten Trage mit
+gefaltetem buntem Halstuch gedreht, Mara ORC schwarz, Blick auf leere
+bloße Hand, keine Schrift/Logos, keine lebende Lina.
+Rohdatei:
+`abschnitte-band4-pano-neu/roh-akt3-teil5b/media-generation-farbige-anime-sci-fi-illustrat-0-44643f62-3091-4f7e-9e79-404faa93f5a4.webp`.
+Abgelegt 1600×760 + Web 800×380.
+Restfehler: Sela und DAK-7 wirken im Profil eher zur Trage gewandt als
+eindeutig weggehend; Sela mit Cape/Absatzschuhen; DAK-7-Kopf nur
+leicht gesenkt/gedreht; Trage wirkt wie ein niedriges Bett.
+
+## §147 — Nein, Edit nächste Antwort
+
+Szene: Mara informiert June ehrlich, bevor ein Formular es tut; June hält
+die versiegelte Kapsel, fragt, ob Lina gelitten hat, und verlangt, dass
+Mara nichts unterschreibt, was Lina nachrangig nennt.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Totale, Kamera weit weg, Morgengrauen vor einem alten Zollhaus am Hafen von Porto Azul, warmes goldenes Licht von links, blaue Schatten, ferne Evakuierungslinie mit Zivilisten unscharf im Hintergrund. Genau zwei erwachsene Frauen, jede nur einmal, als kleinere Figuren in der Bildmitte, sie füllen nur etwa die mittlere Hälfte der Bildhöhe: viel freier Raum über beiden Köpfen und viel leerer nasser Boden unter ihren Füßen, alle ganzen Köpfe, Beine und Schuhe vollständig sichtbar, nichts abgeschnitten, nichts vor ihren Beinen. Links Mara wie im ersten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, in riesiger schwerer, überwiegend mattschwarzer ORC-Panzerrüstung, Helm ab, spricht ehrlich und ohne Rang zu June, ihre bloße menschliche Hand ist offen und leer, kein Tuch in ihrer Hand, ernste trauernde Miene. Rechts June wie im zweiten Referenzbild, erwachsene Frau mit langen welligen braunen Haaren und orangefarbener Hibiskusblüte im Haar, helle creme-orange-türkise Jacke, hält mit beiden Händen eine sehr kleine versiegelte Metallkapsel von der Größe eines Eies vor ihrem Bauch, hört mit Schmerz und Entschlossenheit zu, Tränen, aber aufrechter Blick zu Mara. Ehrliche Todesnachricht und Versprechen, keine Umarmung, keine weitere Hauptfigur, keine lebende Lina, keine Trage, kein Halstuch, kein Formular. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, keine Wasserzeichen, keine Schilder mit Zeichen.
+
+Prüfung: Nein, Bild angesehen. June wirkt kindlich/jugendlich statt
+erwachsen, sitzt in kurzem Kleid mit nackten Beinen auf einer Mauer neben
+Mara; Maras bloße offene Hand nicht klar erkennbar. Köpfe/Beine zwar ganz,
+Kapsel klein in Junes Händen, keine Schrift/Logos, keine Lina — aber
+„June erwachsen“ ist verletzt. Nicht abgelegt.
+Rohdatei:
+`abschnitte-band4-pano-neu/roh-akt3-teil5b/media-generation-farbige-anime-sci-fi-illustrat-0-1d4ec907-7ab0-4b4f-a860-54a3deede853.webp`.
+Edit nächste Antwort: June als eindeutig erwachsene, große Frau stehend
+(ca. 30, reifes Gesicht, lange Hose/Jacke statt kurzem Kleid, fast so groß
+wie Mara ohne Rüstung), beide stehend statt sitzend, kleinere Figuren mit
+Kopf- und Bodenabstand, Mara-Hand offen leer, kleine Kapsel in Junes
+beiden Händen, kein Tuch, keine Schrift/Logos.
+
+
+---
+
+## Fragment teil5c
+
+# Register Akt 3 Teil 5c — Band 4 PanO
+
+## §147
+
+- Manuskript: `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md`, §147 mit Nachbarn §143/§149 gelesen. Inhalt: Mara informiert June ehrlich über Linas Tod; June hält die versiegelte Kapsel (Cube), gespeichert ohne Lizenz.
+- Referenzen (nur Identität): `bilder/referenzen-band45/june.webp`, `bilder/referenzen-band45/mara-orc.webp`
+- Dateien: `bilder/abschnitte-band4-pano-neu/abschnitt-147.webp` (1600×760), `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-147.webp` (800×380)
+- Media-Aufrufe: 2 (1 Erzeugung, 1 Edit)
+
+### Prompt wörtlich (Erzeugung)
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitformat 1600x760, ganze Szene mit Bodenabstand: Köpfe, Beine und Füße beider Figuren vollständig im Bild, nichts angeschnitten.
+>
+> Erstes Referenzbild nur für Junes Identität, zweites Referenzbild nur für Maras Identität und ihre schwarze ORC-Rüstung. Neue Szene, keine Pose und keine Kleidung aus den Referenzen übernehmen.
+>
+> Links steht June, eindeutig eine erwachsene, große Frau um die dreißig, aufrecht stehend, lange wellige braune Haare, eine orange Hibiskusblüte im Haar, lange Hose und geschlossene Jacke, traurig und gefasst. Sie hält mit beiden Händen auf Brusthöhe eine kleine versiegelte metallische Kapsel. In ihren Händen ist nur diese kleine Kapsel, kein Tuch, kein buntes Tuch, kein Stoff.
+>
+> Rechts steht Mara in schwerer schwarzer ORC-Rüstung, aufrecht stehend, Gesicht sichtbar, ihr zugewandt, ernst und ehrlich sprechend. Eine Hand ist deutlich eine offene bloße menschliche Hand ohne Handschuh und ohne Metall, klar sichtbar erhoben; die andere Hand bleibt unten. Keine Waffe in den Händen.
+>
+> Ort: Hof eines Zollhauses im Hafen bei Morgengrauen, nasse Betonfläche, ferne Evakuierungslinie unscharf im Hintergrund, leere Flächen ohne Schilder. Nur diese zwei lebenden Personen, keine dritte Person, keine liegende Person. Keine Schrift, keine Pseudo-Schrift, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen mit Text.
+
+### Prompt wörtlich (Edit, 1 Punkt)
+
+> Ändere an diesem Bild nur einen einzigen Punkt und lasse alles andere unverändert: Maras erhobene offene Hand wird vollständig eine bloße menschliche Hand aus Haut, alle Finger und Handrücken hautfarben, kein Handschuh, kein schwarzes Metall an dieser Hand. June, Kapsel, Kleidung, Gesichter, Rüstung, Hintergrund, Licht und Bildausschnitt bleiben gleich. Keine Schrift, keine Pseudo-Schrift, keine Logos.
+
+### Prüfung (angesehen)
+
+- June: Ja — erwachsene, große Frau, stehend, lange Hose und Jacke, lange wellige braune Haare, orange Hibiskusblüte im Haar.
+- Kleine Kapsel in Junes Händen: Ja — kleine versiegelte Metallkapsel mit beiden Händen auf Brusthöhe; kein buntes Tuch / kein Stoff in den Händen.
+- Mara: Ja — schwarze ORC-Rüstung, stehend; nach Edit offene bloße Hand klar und vollständig hautfarben sichtbar (1. Fassung: Hand halb behandschuht = Nein, daher Edit).
+- Lina: nicht im Bild, insbesondere nicht lebend. Keine liegende Person.
+- Keine Pseudo-Schrift, kein Text, keine Logos sichtbar.
+- Köpfe, Beine und Füße beider Figuren vollständig, mit Bodenabstand; nichts angeschnitten.
+
+### Restfehler
+
+- Keine die Vorgaben verletzenden Restfehler. Kleinigkeiten: Junes Gesicht wirkt eher jung, Proportion und Kleidung sind aber eindeutig erwachsen/groß; im fernen Hintergrund sind winzige unscharfe Figuren der Evakuierungslinie erkennbar (keine erkennbare dritte Hauptperson, nicht Lina).
+
+
+---
+
+## Fragment teil6
+
+# Register Akt 3 Teil 6 — Band 4 PanO §150, 151, 152, 153, 154, 156
+
+Stand: 2026-12-30, erste Runde (max. 4 Generierungen/Antwort). Nichts hochgeladen, keine Kontaktbögen.
+Manuskript: `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md` §148–159 gelesen.
+Regeln: Lina tot, nie lebend, nur Halstuch/Kapsel als Gegenstand falls Text; kein buntes Tuch in Maras Hand; keine Pseudo-Schrift/Text/Logos; Beine nicht abschneiden, ganze Köpfe. Mara ORC schwarz, Braga 55 grauer Dutt, DAK-7 menschengroß schlank, Selin Frau Ärztin.
+Referenzen nur Identität: `bilder/referenzen-band45/mara-orc.webp`, `denis.webp`, `braga.webp`, `dak-7.webp`; Selin `bilder/korrektur-selin-warm/selin-referenz-warm.webp`. CHARAKTERBUCH: Mara 34, Denis 41, Braga 55, Selin Ärztin.
+
+## §150 — NEIN (Rohbild verworfen, nicht abgelegt)
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6/media-generation-farbige-anime-sci-fi-illustrat-0-6db397e4-6c42-48ea-8b3f-e2b047291472.webp` (1600×760)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild 1600x760, ganze Köpfe, Beine nicht abgeschnitten, alle Figuren vollständig im Bild. Erstes Bild nur Identität Mara, zweites nur Denis, drittes nur Selin. Morgendämmerung vor Zollhaus in Hafenstadt Porto Azul. Links Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, löscht mit entschlossener Handbewegung ein leeres rotes Hologramm-Panel ohne jede Schrift, nur abstrakte Warnbalken. Daneben Denis Adeyemi, 41-jähriger Mann, graumelierte kurze Haare und Bart, blau-weiße Jacke, sieht zu und hält sie nicht auf. Rechts hinten Selin Yilmaz, erwachsene Ärztin, lange dunkle Locken, weißer Arztkittel, deckt eine Trage vollständig mit grauer Decke zu; nur ein kleines gefaltetes buntes Halstuch liegt als Gegenstand am Kopfende der Trage, keine Person darunter sichtbar, kein Tuch in Maras Hand. Keine lebende Lina, kein Gesicht unter der Decke. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Schilder mit Schrift.“
+Prüfung: Inhalt/Identitäten/Lina-Regel ok (bedeckte Trage, Halstuch nur Gegenstand am Kopfende, kein Text lesbar), ABER Maras Beine am unteren Rand abgeschnitten, Denis' Füße angeschnitten. Nein = neu, Figuren kleiner mit Bodenabstand.
+
+## §151 — NEIN (Rohbild verworfen, nicht abgelegt)
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6/media-generation-farbige-anime-sci-fi-illustrat-0-54c4c063-5ec0-46b0-8f2e-f15d7fe7124e.webp` (1600×760)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild 1600x760, ganze Köpfe, Beine nicht abgeschnitten, alle Figuren vollständig im Bild. Erstes Bild nur Identität Mara, zweites nur Denis, drittes nur Selin. Stiller Schatten eines Zollhauses am Morgen, Evakuierungslinie fern im Hintergrund. Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, steht mit gesenktem Kopf neben einer vollständig mit grauer Decke bedeckten Trage und spricht leise zu ihr; nur ein kleines gefaltetes buntes Halstuch liegt als Gegenstand am Kopfende der Trage, keine Person sichtbar, kein Tuch in Maras Hand, keine lebende Lina. In der Tür Denis Adeyemi, 41-jähriger Mann, graumelierte kurze Haare und Bart, blau-weiße Jacke, schreibt in ein Papier-Notizbuch mit nur leeren Linien. Weiter hinten Selin Yilmaz, erwachsene Ärztin, lange dunkle Locken, weißer Arztkittel, versorgt einen sitzenden Verwundeten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, kein Name auf der Trage lesbar.“
+Prüfung: Szene/Identitäten/Lina-Regel ok, kein lesbarer Text, ABER Maras Stiefel am unteren Rand abgeschnitten; Halstuch wirkt eher wie buntes Kissen. Nein = neu/edit mit Bodenabstand, Tuch kleiner.
+
+## §152 — NEIN (Rohbild verworfen, nicht abgelegt)
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6/media-generation-farbige-anime-sci-fi-illustrat-0-82d56d29-c25c-4d4c-a91c-9274a3fbc235.webp` (1600×760)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild 1600x760, ganze Köpfe, Beine nicht abgeschnitten, Mara vollständig im Bild. Erstes Bild nur Identität Mara, zweites nur Braga. Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, steht im Morgenlicht vor einem Zollhaus und hört ernst einem Funkgespräch zu, eine Hand am Ohrhörer. Über ihrem Handgelenk schwebt ein blaues Hologramm-Porträt von Oberst Helena Braga, 55-jährige Frau, grauer Dutt, blau-weiße Offiziersuniform, traurig und langsam sprechend, ganzer Kopf im Hologramm. Keine Trage, keine Lina, kein Halstuch. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen mit Schrift.“
+Prüfung: Braga 55/grauer Dutt/Hologramm ok, kein Text, ABER Maras Beine ab Oberschenkel abgeschnitten; blaues Banner mit Chevron und Kisten-Emblem wirken als Logos. Nein = neu, Mara kleiner/ganz, keine Banner/Embleme.
+
+## §153 — NEIN (Rohbild verworfen, nicht abgelegt)
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6/media-generation-farbige-anime-sci-fi-illustrat-0-201f7142-c040-423f-a0ac-7dfb6d9850a8.webp` (1600×760)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild 1600x760, ganzer Kopf, Beine nicht abgeschnitten, Figur vollständig im Bild. Referenzbild nur Identität Mara. Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, spricht klar und entschlossen in ein Funkgerät, Blick zum hell werdenden Hafen von Porto Azul, Morgenlicht auf der Rüstung. Neben ihr auf einer Kiste ein leeres, unbeschriftetes medizinisches Dosis-Etui als Gegenstand, geschlossen. Weit hinten unscharf eine vollständig bedeckte graue Trage ohne sichtbare Person und ohne Halstuch. Keine lebende Lina, kein Tomas im Bild. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Schilder mit Schrift.“
+Prüfung: Mara/Funk/Hafen ok, kein Text, keine lebende Lina, ABER kniendes Bein am unteren Rand abgeschnitten, Etui übergroß. Nein = neu, stehend/ganz mit Bodenabstand.
+
+## §154, §156 — noch nicht generiert
+Wegen Limit max. 4/Antwort in dieser Runde nicht erreicht.
+- §154 Szene: Mara (ORC schwarz) spricht in Funk, Verantwortung allein; Denis daneben wütend/dankbar, schreibt in Papier-Notizbuch (leere Linien). Keine Lina/kein Halstuch nötig.
+- §156 Szene: Mara vorne in Evakuierungslinie im Morgenlicht, Rüstung fängt Licht; dahinter Denis hackt, Prisha näht Verwundeten, DAK-7 menschengroß schlank mit nur einem Arm stehend, bedeckte Trage wird hinten getragen (keine Person sichtbar, kein Tuch in Maras Hand).
+
+## Restfehler / nächste Runde
+1. §150–153 neu: Figuren deutlich kleiner, Ganzkörper mit sichtbarem Boden unter den Füßen, Köpfe mit Abstand zum oberen Rand.
+2. §152 zusätzlich: keine Banner, Embleme, Logos.
+3. Danach §154, §156; jedes Bild ansehen, Nein = neu/edit.
+4. Ablage erst nach Ja: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760 + `web/band4-pano-abschnitt-NNN.webp` 800×380 (PIL).
+
+
+---
+
+## Fragment teil6b
+
+# Register Akt 3 Teil 6b — Band 4 PanO §148, 150, 151, 152
+
+Stand: 2026-12-30. Nichts hochgeladen, keine Kontaktbögen, kein Commit.
+Manuskript: `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md` §147–153 gelesen (Abschnitte + Nachbarn).
+Regeln: kleinere Ganzkörperfiguren, Bodenabstand, Beine/Füße ganz, Köpfe ganz; Lina tot, nie lebend, nur zugedeckte Trage + Halstuch als Gegenstand, Halstuch nicht wie Kissen, kein buntes Tuch in Maras Hand; keine Pseudo-Schrift/Text/Logos; §152 Braga-Hologramm 55 grauer Dutt, keine Banner/Chevrons/Embleme/Logos. Mara ORC schwarz, Selin Frau Ärztin, Denis 41.
+Referenzen nur Identität: `bilder/referenzen-band45/mara-orc.webp`, `denis.webp`, `braga.webp`, `halstuch-bunt.webp` (nur §148, nur Stoff); Selin `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+Media: 4 Aufrufe (§148 neu, §150/151/152 Edit der verworfenen Rohbilder aus `roh-teil6/`), alle angesehen inkl. Detailausschnitte. Ablage je Ja: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760 + `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` 800×380 (PIL, Qualität 85).
+
+## §148 — JA, abgelegt
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6b/media-generation-farbige-anime-sci-fi-illustrat-0-294005ee-3339-468e-b3d5-150e2bbb4981.webp`
+Ablage: `abschnitt-148.webp` (1600×760) + `web/band4-pano-abschnitt-148.webp` (800×380)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild 1600x760, weite Totale, Kamera weit entfernt: alle Figuren klein, höchstens 55 Prozent der Bildhöhe, ganze Köpfe deutlich unter dem oberen Rand, Beine und Füße vollständig, Füße deutlich über dem unteren Rand, viel sichtbarer Boden unter den Füßen im Vordergrund. Erstes Bild nur Identität Mara, zweites nur Denis, drittes nur Selin, viertes nur Farben und Muster des bunten Halstuchs, keine Person daraus übernehmen. Morgendämmerung vor einem Zollhaus im Hafen, Evakuierungslinie fern und unscharf im Hintergrund, keine Banner. Mitte: eine Trage, vollständig mit grauer Decke zugedeckt, keine Person, kein Gesicht, keine Körperform sichtbar; auf der Decke am Kopfende liegt ein kleines, flaches, dünnes buntes Halstuch als Gegenstand, flach ausgebreitet mit sichtbaren Stoffkanten und Falten, ausdrücklich kein Kissen, kein Polster, nicht in irgendeiner Hand. Links Selin Yilmaz, erwachsene Frau und Ärztin, lange dunkle Locken, weißer Arztkittel, beugt sich über die Trage und streicht die Decke langsam glatt. Rechts Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, steht aufrecht daneben und hält mit erhobener leerer Hand die Linie frei, kein Tuch in ihrer Hand. Dahinter Denis Adeyemi, 41-jähriger Mann, graumelierte kurze Haare und Bart, blau-weiße Jacke, liest Namen von einem Papierblatt mit nur leeren Linien. Keine lebende Lina. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Embleme, keine Chevrons, keine Schilder mit Schrift.“
+Prüfung: Selin deckt Trage zu, Halstuch flach/dünn als Gegenstand auf der Decke (kein Kissen), Mara ORC schwarz mit leerer erhobener Hand, Denis liest Papier ohne Schrift, keine lebende Lina, kein Text/Logo/Banner, Köpfe ganz, Mara/Selin Beine und Füße ganz mit Bodenabstand.
+Restfehler: Denis' Unterschenkel/Füße hinter der Trage verdeckt (nicht am Bildrand abgeschnitten). Sela/Prisha aus dem Text nicht im Bild. Name auf der Trage wegen Textverbot nicht dargestellt.
+
+## §150 — JA, abgelegt (Edit des Nein-Rohbilds aus Teil 6)
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6b/media-generation-farbige-anime-sci-fi-illustrat-0-f11cd8f1-36ef-4b50-a859-e5b74b05a4f0.webp`
+Ablage: `abschnitt-150.webp` (1600×760) + `web/band4-pano-abschnitt-150.webp` (800×380)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Editiere das erste Bild: dieselbe Szene, aber stark herausgezoomt als weite Totale, Kamera weit entfernt. Alle Figuren deutlich kleiner, höchstens 55 Prozent der Bildhöhe, ganze Köpfe deutlich unter dem oberen Rand, Beine und Füße vollständig im Bild, Füße deutlich über dem unteren Rand, viel sichtbarer Boden und Pflaster unter den Füßen im Vordergrund. Die weiteren Bilder nur für die Identitäten von Mara, Denis und Selin. Links Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, löscht mit entschlossener Handbewegung ein leeres rotes Hologramm-Panel ohne jede Schrift, nur abstrakte Warnbalken, kein Tuch in ihrer Hand. Daneben Denis Adeyemi, 41-jähriger Mann, graumelierte kurze Haare und Bart, blau-weiße Jacke, sieht zu und hält sie nicht auf. Rechts hinten Selin Yilmaz, erwachsene Frau und Ärztin, lange dunkle Locken, weißer Arztkittel, deckt eine Trage vollständig mit grauer Decke zu; nur ein kleines, flaches, dünnes buntes Halstuch liegt als Gegenstand flach auf der Decke am Kopfende, mit Stoffkanten und Falten, kein Kissen, keine Person und kein Gesicht unter der Decke sichtbar, keine lebende Lina. Morgendämmerung vor Zollhaus im Hafen. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Embleme, keine Chevrons, keine Banner.“
+Prüfung: Mara/Denis ganzkörperig mit Füßen und Bodenabstand, Köpfe ganz, Mara löscht rotes Hologramm (nur abstrakte Balken/Linien, keine Buchstaben), kein Tuch in Maras Hand, Selin an vollständig zugedeckter Trage, keine lebende Lina, kein Text/Logo/Banner.
+Restfehler: Selins Beine hinter der Trage weitgehend verdeckt (ein Fuß sichtbar, nichts am Bildrand abgeschnitten). Halstuch geknüllt/zusammengelegt statt flach ausgebreitet, aber klar Stoff und kein Kissen. Gelb-schwarze Warnstreifen an Pollern/Bordstein im Vordergrund.
+
+## §151 — JA, abgelegt (Edit des Nein-Rohbilds aus Teil 6)
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6b/media-generation-farbige-anime-sci-fi-illustrat-0-bc64acfa-adbd-4b71-b3d7-3a603bf80c7d.webp`
+Ablage: `abschnitt-151.webp` (1600×760) + `web/band4-pano-abschnitt-151.webp` (800×380)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Editiere das erste Bild: dieselbe Szene, aber stark herausgezoomt als weite Totale, Kamera weit entfernt. Alle Figuren deutlich kleiner, höchstens 55 Prozent der Bildhöhe, ganze Köpfe deutlich unter dem oberen Rand, Beine, Stiefel und Füße vollständig im Bild, Füße deutlich über dem unteren Rand, viel sichtbarer Boden unter den Füßen im Vordergrund. Die weiteren Bilder nur für die Identitäten von Mara, Denis und Selin. Stiller Schatten eines Zollhauses am Morgen. Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, steht mit gesenktem Kopf neben einer vollständig mit grauer Decke bedeckten Trage und spricht leise zu ihr; nur ein kleines, flaches, dünnes buntes Halstuch liegt als Gegenstand flach auf der Decke am Kopfende, mit sichtbaren Stoffkanten und Falten, ausdrücklich kein Kissen und kein Polster, keine Person sichtbar, kein Tuch in Maras Hand, keine lebende Lina. In der Tür Denis Adeyemi, 41-jähriger Mann, graumelierte kurze Haare und Bart, blau-weiße Jacke, schreibt in ein Papier-Notizbuch mit nur leeren Linien. Weiter hinten Selin Yilmaz, erwachsene Frau und Ärztin, lange dunkle Locken, weißer Arztkittel, versorgt einen sitzenden Verwundeten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Embleme, keine Chevrons, keine Banner, kein Name auf der Trage.“
+Prüfung: Mara ganzkörperig, Stiefel ganz, Bodenabstand, Kopf gesenkt an zugedeckter Trage, Halstuch klein/flach als Gegenstand (kein Kissen, nicht in Maras Hand), Denis in der Tür mit Papier-Notizbuch ohne Schrift, Selin Frau Ärztin bei Triage, keine lebende Lina, kein Text/Logo/Banner.
+Restfehler: Eher helles Tageslicht als Schatten/Morgen. Maras Hand liegt auf der Decke nahe am Halstuch (hält es nicht). Denis' ein Fuß im Türschatten.
+
+## §152 — JA, abgelegt (Edit des Nein-Rohbilds aus Teil 6)
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6b/media-generation-farbige-anime-sci-fi-illustrat-0-819cde50-8ea7-4079-a92f-cae2d0de6e9c.webp`
+Ablage: `abschnitt-152.webp` (1600×760) + `web/band4-pano-abschnitt-152.webp` (800×380)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Editiere das erste Bild: dieselbe Szene, aber stark herausgezoomt als weite Totale, Kamera weit entfernt. Mara deutlich kleiner, höchstens 55 Prozent der Bildhöhe, ganzer Kopf deutlich unter dem oberen Rand, Beine und Füße vollständig im Bild, Füße deutlich über dem unteren Rand, viel sichtbarer Boden unter den Füßen im Vordergrund. Die weiteren Bilder nur für die Identitäten von Mara und Braga. Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, steht im Morgenlicht vor einem Zollhaus und hört ernst einem Funkgespräch zu, eine Hand am Ohrhörer. Über ihrem Handgelenk schwebt ein blaues Hologramm-Porträt von Oberst Helena Braga, 55-jährige Frau, grauer Dutt, blau-weiße Offiziersuniform ohne Abzeichen, traurig und langsam sprechend, ganzer Kopf im Hologramm. Entferne vollständig das blaue Banner, alle Chevrons und alle Embleme an Kisten und Wänden; Kisten und Wände schlicht und leer. Keine Trage, keine Lina, kein Halstuch. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Embleme, keine Chevrons, keine Banner, keine Abzeichen.“
+Prüfung: Mara ganzkörperig mit Beinen/Füßen und Bodenabstand, Kopf ganz, ORC schwarz, Hand am Ohrhörer; Braga als blaues Hologramm-Porträt über der Hand, graues zurückgebundenes Haar, ganzer Kopf, Uniform ohne Abzeichen; kein Banner, keine Chevrons, keine Embleme/Logos, kein Text, keine Trage/Lina/Halstuch.
+Restfehler: Bragas grauer Dutt von vorn kaum sichtbar (Haar zurückgebunden, Dutt hinten), sie wirkt eher jünger als 55. Rot-weiße Schrankenbalken im Hintergrund.
+
+## Restfehler gesamt / nächste Runde
+1. §148: Denis' Füße hinter Trage verdeckt; §150: Selins Beine hinter Trage verdeckt, Halstuch geknüllt statt flach. Falls strenge Ganzkörper-Sichtbarkeit aller Figuren gefordert: je ein Edit (Figur neben statt hinter die Trage).
+2. §152: Braga älter + Dutt sichtbar machen wäre ein Edit.
+3. §151: Licht eher Tag als Morgen/Schatten.
+4. Kein Nein in dieser Runde; Media-Limit 4 erreicht, daher keine weiteren Edits.
+
+
+---
+
+## Fragment teil6c
+
+# Register Akt 3 Teil 6c — Band 4 PanO §153, 154, 156
+
+Stand: 2026-12-30. Fortsetzung zu `REGISTER-AKT3-teil6.md` (§153 dort Nein, §154/156 offen). 4 Media-Generierungen (3 neu + 1 Edit §156), alle angesehen. Nichts hochgeladen, keine Kontaktbögen, kein Commit.
+Manuskript: `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md` §152–157 (Abschnitte + Nachbarn) gelesen.
+Regeln: kleinere Ganzkörperfiguren mit Bodenabstand, Beine/Füße und Köpfe ganz; Lina tot, nie lebend, nur bedeckte Trage; kein buntes Tuch in Maras Hand; keine Pseudo-Schrift/Text/Logos. Mara ORC schwarz. Selin/Braga kommen in §153/154/156 nicht vor.
+Referenzen nur Identität: `bilder/referenzen-band45/mara-orc.webp`, `denis.webp`, `dak-7.webp`.
+Ablage je Ja: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760 + `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` 800×380 (PIL, Maße geprüft).
+
+## §153 — JA, abgelegt
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6c/media-generation-farbige-anime-sci-fi-illustrat-0-0d25bbee-fd15-48dd-ae47-5c40e0dc0883.webp`
+Ablage: `abschnitt-153.webp` (1600×760, 320340 B) + `web/band4-pano-abschnitt-153.webp` (800×380, 102556 B)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild 1600x760, weite Totale: die Figur ist klein und nimmt nur etwa 55 Prozent der Bildhöhe ein, viel freier Boden unter ihr, ganzer Kopf mit Abstand zum oberen Rand, beide Beine und beide Füße vollständig sichtbar, nichts am Bildrand abgeschnitten. Erstes Bild nur Identität Mara. Morgendämmerung am Hafen von Porto Azul vor einem Zollhaus. Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, kniet auf einem Knie auf dem Pflaster und spricht klar und entschlossen in ein kleines Funkgerät; das kniende Bein ist vom Oberschenkel bis zum Stiefel vollständig im Bild, das andere Bein angewinkelt mit ganzem Fuß auf dem Boden. Neben ihr auf dem Boden ein normal kleines, geschlossenes, unbeschriftetes medizinisches Dosis-Etui, nur handgroß wie ein Brillenetui, nicht übergroß. Weit hinten unscharf eine vollständig mit grauer Decke bedeckte Trage ohne sichtbare Person, ohne Gesicht, ohne Halstuch. Keine lebende Lina, kein Tomas, kein buntes Tuch in Maras Hand. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Schilder, keine Banner, keine Embleme.“
+Prüfung: Ja. Mara kniend, kniendes Bein und beide Stiefel ganz, großer Bodenabstand, Kopf ganz; Dosis-Etui normal klein/handgroß, geschlossen, unbeschriftet; bedeckte Trage hinten rechts, keine Person/Gesicht/Halstuch; kein Text/Logo lesbar.
+Restfehler: keiner gegen die Regeln. Trage steht auf dem Boden statt getragen (Text §153 nennt sie nicht, nur Hintergrund).
+
+## §154 — JA, abgelegt
+Roh: `bilder/abschnitte-band4-pano-neu/roh-teil6c/media-generation-farbige-anime-sci-fi-illustrat-0-2f4e8fae-a6ce-4324-8dea-58d039495508.webp`
+Ablage: `abschnitt-154.webp` (1600×760, 274830 B) + `web/band4-pano-abschnitt-154.webp` (800×380, 91820 B)
+Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild 1600x760, weite Totale: beide Figuren sind klein und nehmen nur etwa 55 Prozent der Bildhöhe ein, viel freier Boden unter ihren Füßen, ganze Köpfe mit Abstand zum oberen Rand, alle Beine und Füße vollständig sichtbar, nichts am Bildrand abgeschnitten. Erstes Bild nur Identität Mara, zweites Bild nur Identität Denis. Morgendämmerung vor einem Zollhaus in der Hafenstadt Porto Azul, Evakuierungslinie fern und unscharf im Hintergrund. Links Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, steht aufrecht und spricht ernst in ein Funkgerät, übernimmt sichtbar allein die Verantwortung. Rechts Denis Adeyemi, 41-jähriger Mann, graumelierte kurze Haare und Bart, blau-weiße Jacke, sieht sie wütend und dankbar zugleich an und schreibt mit einem Stift in ein Papier-Notizbuch mit nur leeren Linien. Keine Trage, keine Lina, kein Halstuch, kein buntes Tuch in Maras Hand. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Schilder, keine Banner, keine Embleme.“
+Prüfung: Ja. Mara ORC schwarz am Funk, Denis schreibt in Papier-Notizbuch ohne lesbare Schrift und sieht sie an; Köpfe, Beine und Füße beider ganz, Boden unter den Füßen sichtbar; keine Lina/Trage/Tuch, kein Text/Logo.
+Restfehler: Figuren größer als die angezielten ca. 55 % Bildhöhe (Mara ca. 85 %), aber vollständig mit Bodenabstand — kein Schnittfehler. Denis sitzt auf einer Kiste statt zu stehen (Text verlangt kein Stehen).
+
+## §156 — 1. Fassung NEIN, Edit JA, abgelegt
+Roh 1 (verworfen): `bilder/abschnitte-band4-pano-neu/roh-teil6c/media-generation-farbige-anime-sci-fi-illustrat-0-333410f3-cd40-47ef-9552-2302e69732be.webp`
+Prüfung 1: Nein — Mara zu groß (ca. 95 % Bildhöhe), Stiefel am unteren Rand ohne Bodenabstand; sonst Szene/DAK-7/bedeckte Trage ok. Nein = Edit (4. Generierung).
+Roh Edit (abgelegt): `bilder/abschnitte-band4-pano-neu/roh-teil6c/media-generation-farbige-anime-sci-fi-illustrat-0-41361411-d876-40b6-bfdb-38786b82b6f4.webp`
+Ablage: `abschnitt-156.webp` (1600×760, 365464 B) + `web/band4-pano-abschnitt-156.webp` (800×380, 105020 B)
+Prompt wörtlich (1. Fassung): „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild 1600x760, weite Totale: alle Figuren sind klein und nehmen nur etwa 55 Prozent der Bildhöhe ein, viel freier Boden unter allen Füßen, ganze Köpfe mit Abstand zum oberen Rand, alle Beine und Füße vollständig sichtbar, nichts am Bildrand abgeschnitten. Erstes Bild nur Identität Mara, zweites Bild nur Identität Denis, drittes Bild nur Identität DAK-7. Morgenlicht, Evakuierungslinie zum Hafen von Porto Azul. Vorne steht Mara Voss, 34-jährige Frau, dunkler Zopf, schwarze schwere ORC-Rüstung, sichtbar als Schutzschild der Linie, Morgenlicht glänzt auf der Rüstung. Hinter ihr Denis Adeyemi, 41-jähriger Mann, graumelierte kurze Haare und Bart, blau-weiße Jacke, hackt an einem kleinen tragbaren Gerät ohne Schrift. Daneben DAK-7, ein schlanker menschengroßer humanoider Roboter, nicht größer als die Menschen, mit genau einem Arm, der andere Arm fehlt vollständig an der Schulter, steht ruhig und aufrecht. Weiter hinten tragen zwei anonyme Helfer eine vollständig mit grauer Decke bedeckte Trage, keine Person und kein Gesicht sichtbar, kein Halstuch. Keine lebende Lina, kein buntes Tuch in Maras Hand. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Schilder, keine Banner, keine Embleme.“
+Prompt wörtlich (Edit): „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Editiere dieses Bild: zoome deutlich heraus, alle Figuren werden viel kleiner und nehmen nur etwa 55 Prozent der Bildhöhe ein, mit viel freiem Boden unter allen Füßen und Abstand der Köpfe zum oberen Rand, alle Beine und Füße vollständig sichtbar, nichts am Bildrand abgeschnitten. Szene und Personen bleiben gleich: vorne Mara Voss, Frau mit dunklem Zopf in schwarzer schwerer ORC-Rüstung, steht als Schutzschild der Evakuierungslinie im Morgenlicht am Hafen; hinter ihr Denis, Mann mit graumelierten kurzen Haaren und Bart in blau-weißer Jacke, hackt an einem kleinen Gerät ohne Schrift; daneben DAK-7, schlanker menschengroßer humanoider Roboter, nicht größer als die Menschen, mit genau einem einzigen Arm, der andere Arm fehlt vollständig und die leere Schulter ist klar sichtbar; weiter hinten tragen zwei Helfer eine vollständig mit grauer Decke bedeckte Trage, keine Person, kein Gesicht, kein Halstuch sichtbar. Keine lebende Lina, kein buntes Tuch in Maras Hand. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Schilder, keine Banner, keine Embleme.“
+Prüfung Edit: Ja. Alle Figuren kleiner, Köpfe/Beine/Füße ganz, viel Bodenabstand; Mara ORC schwarz vorne, Denis hackt dahinter, DAK-7 schlank und menschengroß mit nur einem sichtbaren Arm (anderer fehlt), bedeckte Trage hinten von zwei Helfern getragen, keine Person/Gesicht/Halstuch; kein Text/Logo lesbar (Gerätebildschirm nur abstrakt).
+Restfehler: Prisha (nähend) und Kian aus §156 nicht im Bild; Maras Kopf gesenkt statt Blick in die Linie. Kein Regelverstoß.
+
+## Restfehler / offen
+1. §154 Figuren größer als Zielgröße, aber ganz mit Bodenabstand (s. o.) — nur bei Wunsch neu.
+2. §156 ohne Prisha/Kian (s. o.).
+3. §150–152 aus Teil 6 weiterhin Nein/offen, nicht Teil dieser Runde.
+
+
+---
+
+## Fragment teil7
+
+# Register Band 4 PanO Akt 3, Teil 7 — Abschnitte 157, 158, 159, 160, 162, 163
+
+Erstellt 2026-12-30. Gelesen: Manuskript
+`bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md` §151–168
+(Abschnitte + Nachbarn vollständig), CHARAKTERBUCH (Mara 34, Denis 41,
+Tomas Voss 31, Selin Yilmaz Ärztin, June, Sela Armitage).
+Referenzen nur Identität: `bilder/referenzen-band45/` (mara-orc, june,
+denis, sela-sss), `bilder/korrektur-selin-warm/selin-referenz-warm.webp`,
+`html/assets/img/figur-05-1.webp` (Tomas).
+Lina tot seit §137: in keinem Bild lebend, nur Kapsel bzw. zugedeckte
+Trage als Gegenstand. Kein buntes Tuch in Maras Hand, keine
+Pseudo-Schrift/Text/Logos, ganze Köpfe, Beine/Füße nicht abgeschnitten.
+Mara ORC schwarz. Kein Kontaktbogen, nichts hochgeladen.
+Dateien: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` 1600×760,
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` 800×380
+(PIL). Rohbilder: `bilder/abschnitte-band4-pano-neu/roh-akt3-teil7/`.
+
+## Abschnitt 157
+
+Szene: June hält die Kapsel mit beiden Händen, fragt Selin, Mara steht
+mit leerer bloßer Hand daneben, Denis trägt June ins Buch ein.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Morgengrauen am Hafen von Porto Azul, warmes Gold und Türkis. Mitte: June, erwachsene Frau aus dem ersten Bild (lange wellige braune Haare, orange Hibiskusblüte, creme-orange-türkise Jacke), hält eine kleine glatte silberne Metallkapsel fest mit beiden Händen vor der Brust, traurig, schaut zu Mara. Links Mara aus dem zweiten Bild, 34, langer dunkler Zopf, schwere schwarze ORC-Rüstung ohne Helm, eine bloße leere Hand hilflos gesenkt, KEIN Tuch in der Hand. Rechts Selin aus dem dritten Bild, erwachsene Ärztin, lange dunkle Locken offen, Hibiskusblüte, weißer Mantel türkis/orange, hört ernst zu. Hinten Denis aus dem vierten Bild, 41, graumeliertes Kurzhaar und Bart, blau-weiße Jacke, schreibt in ein Papierbuch mit leeren Seiten. Genau vier Personen, keine weitere Person, kein Tuch, kein Stoff in irgendwelchen Händen, nur die Metallkapsel. Ganze Köpfe mit Abstand zum Bildrand, Beine und Füße vollständig sichtbar, nichts abgeschnitten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, alle Flächen leer und glatt.
+
+Prüfung: 1. Versuch Nein (Beine/Füße unten abgeschnitten, Selin-Ausweis,
+winzige 5. Person oben rechts). Edit 1 (Ausschnitt erweitern, Ausweis/5.
+Person entfernen) noch Nein (Maras linker Stiefel am Rand). Edit 2 Ja.
+Edit-Prompts wörtlich:
+
+> Ändere an diesem Bild nur einen Punkt: Ziehe die Kamera deutlich zurück und erweitere den Ausschnitt nach unten, sodass alle vier Personen vollständig mit ganzen Beinen und Füßen und Boden unter den Füßen im Bild sind, nichts abgeschnitten, ganze Köpfe mit Abstand zum Rand. Entferne dabei die winzige fünfte Person oben rechts und den Ausweis an Selins Mantel. Alles andere bleibt: dieselben vier Personen, June hält nur die kleine silberne Metallkapsel mit beiden Händen, kein Tuch in irgendeiner Hand, Mara in schwarzer ORC-Rüstung, warmes Morgengrauen am Hafen. KEINE Pseudo-Schrift, kein Text, keine Logos.
+
+> Ändere an diesem Bild nur einen Punkt: Ziehe die Kamera noch etwas weiter zurück, sodass auch Maras linker Stiefel links vollständig mit Boden darunter im Bild ist und alle vier Personen ganze Beine, Füße und Köpfe mit Abstand zu allen Bildrändern haben; entferne die winzige Person oben rechts am Schiff. Alles andere bleibt unverändert: June hält nur die kleine silberne Metallkapsel mit beiden Händen, kein Tuch in irgendeiner Hand, Mara in schwarzer ORC-Rüstung, Selin Ärztin mit Hibiskusblüte, Denis schreibt ins leere Buch, warmes Morgengrauen am Hafen. KEINE Pseudo-Schrift, kein Text, keine Logos.
+
+Restfehler: winzige blaue Figur oben rechts auf dem Schiff nicht erkennbar
+als Person; Selin mit Stethoskop (warme Referenz freigegeben); alle vier
+sitzen auf der Kaimauer statt zu stehen; Kapsel klein.
+
+## Abschnitt 158
+
+Szene: Mara ruft Tomas an, sagt die Wahrheit; Tomas sortiert in der
+Werkstatt Werkzeuge mit der rechten Hand.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Morgengrauen, nasse Hafenstraße in Porto Azul, warmes Amber gegen blaues Dämmerlicht. Links Mara aus dem ersten Bild, 34, langer dunkler Zopf, schwere schwarze ORC-Rüstung ohne Helm, bloße leere Hände, ernst in ein schwebendes Holo-Fenster sprechend, kein Tuch in der Hand. Im großen türkisfarbenen Holo-Fenster rechts ihr Bruder Tomas aus dem zweiten Bild, 31, dunkles Haar mit kleinem Zopf, türkis-orange Werkstattweste, in seiner Bootsbau-Werkstatt, sortiert mit der rechten Hand Werkzeuge auf einer Werkbank, linke Hand zittert leicht, stolz und wütend zugleich, schaut Mara an. Genau zwei Personen, Tomas nur als Hologramm in der Werkstatt, kein Fahrrad. Ganze Köpfe mit Abstand zum Bildrand, Beine und Füße beider vollständig sichtbar, nichts abgeschnitten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, Holo-Flächen leer und glatt ohne Zeichen.
+
+Prüfung: 1. Versuch Nein (Beine beider unten abgeschnitten). Edit Ja.
+Edit-Prompt wörtlich:
+
+> Ändere an diesem Bild nur einen Punkt: Ziehe die Kamera deutlich zurück und erweitere den Ausschnitt nach unten, sodass Mara links und Tomas im Holo-Fenster rechts beide vollständig mit ganzen Beinen und Füßen im Bild sind, Boden unter Maras Füßen, Werkstattboden unter Tomas' Füßen, nichts abgeschnitten, ganze Köpfe mit Abstand zum Rand. Alles andere bleibt: Mara in schwarzer ORC-Rüstung ohne Helm, leerer bloße Hände, kein Tuch, Tomas sortiert Werkzeuge in der Bootsbau-Werkstatt im türkisen Holo-Fenster, Morgengrauen Hafenstraße. KEINE Pseudo-Schrift, kein Text, keine Logos, Holo-Flächen leer ohne Zeichen.
+
+Restfehler: Anruf als großes Holo-Fenster dargestellt (Text: Funk/Anruf);
+Tomas' Zittern nicht sichtbar.
+
+## Abschnitt 159
+
+Szene: Denis hält Wache neben Linas zugedeckter Trage und schreibt Namen
+ins Papierbuch, Mara steht daneben.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Morgengrauen vor dem Zollhaus am Hafen, warmes Goldlicht, ruhige ernste Stimmung. Mitte Denis aus dem ersten Bild, 41, graumeliertes Kurzhaar und Bart, blau-weiße Jacke, hält Wache und schreibt ernst in ein offenes Papierbuch mit leeren Seiten, eine Hand flach auf dem Buchdeckel. Neben ihm eine schlichte Trage, vollständig mit einer einfarbigen grauen Decke zugedeckt, keine Person sichtbar, kein Gesicht, kein Haar, kein Tuch. Rechts Mara aus dem zweiten Bild, 34, langer dunkler Zopf, schwere schwarze ORC-Rüstung ohne Helm, bloße leere Hände, steht still neben Denis, KEIN Tuch in der Hand. Genau zwei lebende Personen. Ganze Köpfe mit Abstand zum Bildrand, Beine und Füße vollständig sichtbar, nichts abgeschnitten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, Buchseiten leer und glatt.
+
+Prüfung: Ja, erster Versuch. Lina nur als zugedeckte Trage, kein Gesicht.
+Restfehler: Denis sitzt auf Kiste statt stehend Wache; Hand nicht flach
+auf Buchdeckel, sondern schreibt; kein Halstuch sichtbar.
+
+## Abschnitt 160
+
+Szene: Sela warnt Mara im Schatten des Zollhauses vor dem Morgen
+(Unterschrift, Preis, faires Angebot).
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Morgengrauen im Schatten eines großen Zollhauses am Hafen, warmes Goldlicht an der Kante, tiefes Türkis im Schatten. Links Sela aus dem ersten Bild, erwachsene Frau mit silbernem Kurzhaar, weiß-türkise elegante SSS-Rüstung mit langem türkisem Cape, warnt ernst und ehrlich, eine Hand ruhig erhoben. Rechts Mara aus dem zweiten Bild, 34, langer dunkler Zopf, schwere schwarze ORC-Rüstung ohne Helm, bloße leere Hände, hört langsam nickend zu, KEIN Tuch in der Hand. Genau zwei Personen, kein Tuch, keine Kapsel. Ganze Köpfe mit Abstand zum Bildrand, Beine und Füße vollständig sichtbar, nichts abgeschnitten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Abzeichen, alle Flächen leer und glatt.
+
+Prüfung: Ja, erster Versuch.
+Restfehler: Zollhaus eher monumentale Halle; Hintergrundstadt hoch/futuristisch.
+
+## Abschnitt 162
+
+Szene: June hält die Kapsel auf der Decke warm, Selin bringt Wasser,
+Denis einen Stuhl, Mara bleibt daneben.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weite Totale, Morgengrauen in einem ruhigen Hafen-Unterstand in Porto Azul, warmes Goldlicht. Mitte June, erwachsene Frau aus dem ersten Bild (lange wellige braune Haare, orange Hibiskusblüte, creme-orange-türkise Jacke), sitzt auf einem Stuhl, eine einfarbige Decke über dem Schoß, darauf eine kleine glatte silberne Metallkapsel, beide Hände schützend um die Kapsel, traurig und entschlossen. Links Selin aus dem zweiten Bild, erwachsene Ärztin, lange dunkle Locken offen, Hibiskusblüte, weißer Mantel türkis/orange, bringt June einen Becher Wasser. Rechts Mara aus dem dritten Bild, 34, langer dunkler Zopf, schwere schwarze ORC-Rüstung ohne Helm, bloße leere Hände, bleibt still daneben stehen, KEIN Tuch in der Hand. Hinten Denis aus dem vierten Bild, 41, graumeliertes Kurzhaar und Bart, blau-weiße Jacke, stellt einen zweiten Stuhl hin. Genau vier Personen, kein buntes Tuch, nur Decke und Metallkapsel. Ganze Köpfe mit Abstand zum Bildrand, alle Beine und Füße vollständig sichtbar mit Boden darunter, nichts abgeschnitten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Ausweise, alle Flächen leer und glatt.
+
+Prüfung: 1. Versuch Nein (Junes Schuhe unten angeschnitten, Selin-Ausweis).
+Edit 1 noch Nein (Schuhsohlen am Rand). Edit 2 (weite Totale) Ja.
+Edit-Prompts wörtlich:
+
+> Ändere an diesem Bild nur einen Punkt: Ziehe die Kamera etwas zurück und erweitere den Ausschnitt nach unten und oben, sodass Junes Schuhe vollständig mit Boden darunter im Bild sind und alle vier Personen ganze Beine, Füße und Köpfe mit Abstand zu allen Bildrändern haben; entferne den Ausweis an Selins Mantel vollständig. Alles andere bleibt unverändert: June sitzt mit einfarbiger blauer Decke über dem Schoß und hält die kleine silberne Metallkapsel, Selin bringt Wasser, Denis stellt den Stuhl hin, Mara in schwarzer ORC-Rüstung steht daneben, kein Tuch in Maras Hand, warmes Morgengrauen im Hafen-Unterstand. KEINE Pseudo-Schrift, kein Text, keine Logos.
+
+> Ändere an diesem Bild nur einen Punkt: Kamera deutlich weiter zurück, weite Totale mit viel Boden im Vordergrund, sodass alle vier Personen kleiner im Bild stehen/sitzen und sämtliche Schuhe vollständig mit deutlichem Bodenstreifen darunter sichtbar sind, kein Fuß berührt den unteren Bildrand, ganze Köpfe mit Abstand oben. Alles andere bleibt unverändert: June mit blauer Decke und silberner Metallkapsel auf dem Stuhl, Selin mit Wasserbecher, Denis mit Stuhl, Mara in schwarzer ORC-Rüstung, kein Tuch in Maras Hand, kein Ausweis, warmes Morgengrauen im Hafen-Unterstand. KEINE Pseudo-Schrift, kein Text, keine Logos.
+
+Restfehler: Decke blau statt neutral; Wasser als Tasse; Selin mit Stethoskop
+(warme Referenz); Mara brachte laut Text die Decke, steht hier leer daneben.
+
+## Abschnitt 163
+
+Szene: Tomas in der Werkstatt, Schraube zwischen zwei Fingern, Glas kalter
+Tee, Mara sagt die Wahrheit.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weite Totale in Tomas' Bootsbau-Werkstatt am Morgen, warmes Fensterlicht, Bootsrumpf und Werkzeuge im Hintergrund, ein Glas kalter Tee auf der Werkbank. Rechts Tomas aus dem ersten Bild, 31, dunkles Haar mit kleinem Zopf, türkis-orange Werkstattweste, hält eine einzelne Schraube zwischen zwei Fingern hoch, schiefes stolzes Lächeln, schaut seine Schwester an, kein Fahrrad. Links Mara aus dem zweiten Bild, 34, langer dunkler Zopf, schwere schwarze ORC-Rüstung ohne Helm, bloße leere Hände, nickt ernst, KEIN Tuch in der Hand, keine Kapsel. Genau zwei Personen. Ganze Köpfe mit Abstand zum Bildrand, beide Beine und Füße vollständig sichtbar mit Werkstattboden darunter, nichts abgeschnitten. KEINE Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, alle Flächen leer und glatt.
+
+Prüfung: Ja, erster Versuch.
+Restfehler: Tee wirkt wie Eistee mit Strohhalm; bunter Werkstattlappen auf
+der Werkbank rechts (nicht in Maras Hand, kein Halstuch); Dosen im Regal
+mit winzigen unleserlichen Etikettenflecken, kein Text/Logo erkennbar.
+
+
+---
+
+## Fragment teil8
+
+# Register Band 4 PanO Akt 3 — Teil 8 (§164–167)
+
+Stand 2026-12-30. Manuskript `bilder/abschnitte-band4-pano-neu/akt3-manuskript-main.md`, §163–168 als Nachbarn ganz gelesen.
+Ablage je Abschnitt: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` (1600x760, PIL aus 1600x768) und
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` (800x380). Keine Kontaktbögen, nichts hochgeladen.
+Referenzen nur Identität: `bilder/referenzen-band45/` (Mara ORC, Denis, Sela SSS, June), Selin `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+Lina tot: in keinem Bild lebend, nur vollständig zugedeckte Trage (§164, §167) bzw. Kapsel als Gegenstand (§165, §167). Kein buntes Tuch in Maras Hand.
+
+## §164 — Denis hält Wache neben Linas Trage
+Dateien: `abschnitt-164.webp` (1600x760, 320108 B), `web/band4-pano-abschnitt-164.webp` (800x380, 102140 B)
+Referenzen: mara-orc.webp, denis.webp
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Szenenbild 1600x760, ganze Körper von Kopf bis Fuß mit Rand, keine abgeschnittenen Beine, ganze Köpfe. Identität nur aus den Referenzen: erste Referenz Mara Voss, 34, lange dunkle Haare im Zopf, schwarze schwere ORC-Rüstung, Helm ab, bloße Hände; zweite Referenz Denis Adeyemi, 41, dunkle Haut, grau meliertes Kurzhaar, grauer Bart, blau-weiße Jacke. Szene im Morgengrauen vor einem futuristischen Zollhaus am Hafen von Porto Azul, warmes erstes Licht, ruhige ernste Stimmung, Bewegung im Wind. Mara steht neben Denis, nicht vor ihm; Denis hält Wache und steckt gerade ein geschlossenes, völlig blankes Notizbuch ohne Schrift in seine Brusttasche über dem Herzen. Neben ihnen eine schwebende Trage, vollständig mit einer schlichten grauen Decke zugedeckt, keine Person sichtbar, kein Gesicht, keine lebende Lina, kein Halstuch, kein buntes Tuch in irgendeiner Hand. Keine Waffe in Händen. Absolut keine Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Abzeichen.
+Prüfung (Bild angesehen): Ja. Mara schwarze ORC/Zopf neben Denis (grau meliert, grauer Bart, blau-weiß), zugedeckte Schwebetrage ohne Gesicht, geschlossenes blankes Buch an Denis' Brust, Morgengrauen Hafen, ganze Köpfe/Beine, keine Schrift/Logos/Tuch.
+Restfehler: Buch an der Brust gehalten statt sichtbar in Brusttasche gesteckt; sonst keiner.
+
+## §165 — Sela in der Tür, June mit Kapsel, Mara hört zu
+Dateien: `abschnitt-165.webp` (1600x760, 228662 B), `web/band4-pano-abschnitt-165.webp` (800x380, 76340 B)
+Referenzen: sela-sss.webp, june.webp, mara-orc.webp
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Szenenbild 1600x760, ganze Körper von Kopf bis Fuß mit Rand, keine abgeschnittenen Beine, ganze Köpfe. Identität nur aus den Referenzen: erste Referenz Sela, erwachsene Frau, silbernes Kurzhaar, weiß-türkise SSS-Rüstung mit türkisem Mantel; zweite Referenz June, erwachsene Frau, lange wellige braune Haare, orange Hibiskusblüte im Haar, creme-orange-türkise Jacke; dritte Referenz Mara Voss, 34, lange dunkle Haare im Zopf, schwarze schwere ORC-Rüstung, Helm ab, bloße Hände. Szene im Morgengrauen in der offenen Tür eines futuristischen Zollhauses, warmes Licht von draußen, ernste ruhige Stimmung. Sela steht in der Tür und spricht ehrlich zu Mara; Mara hört aufmerksam zu; June steht daneben und drückt eine kleine glatte futuristische Kapsel mit beiden Händen an ihre Brust. Nur diese drei Frauen. Kein Halstuch, kein buntes Tuch in irgendeiner Hand, keine lebende Lina, keine Waffe in Händen. Absolut keine Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Abzeichen, keine Bildschirme mit Zeichen.
+Prüfung (Bild angesehen): Ja. Sela silbernes Kurzhaar/weiß-türkis SSS in Tür, June Hibiskus mit Kapsel an Brust, Mara schwarze ORC/Zopf hört zu, ganze Köpfe/Beine, keine Schrift/Logos/Tuch, keine lebende Lina.
+Restfehler: keiner erkennbar; June wirkt jung, aber erwachsene Frau.
+
+## §166 — Mara allein im Morgengrauen, Denis an der Tür
+Dateien: `abschnitt-166.webp` (1600x760, 301870 B), `web/band4-pano-abschnitt-166.webp` (800x380, 92272 B)
+Referenzen: mara-orc.webp, denis.webp
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Szenenbild 1600x760, ganze Körper von Kopf bis Fuß mit Rand, keine abgeschnittenen Beine, ganze Köpfe. Identität nur aus den Referenzen: erste Referenz Mara Voss, 34, lange dunkle Haare im Zopf, schwarze schwere ORC-Rüstung, Helm ab, bloße Hände; zweite Referenz Denis Adeyemi, 41, dunkle Haut, grau meliertes Kurzhaar, grauer Bart, blau-weiße Jacke. Szene allein im Morgengrauen am Hafen von Porto Azul: Mara steht groß im Vordergrund am Wasser und blickt entschlossen über die ruhige, golden spiegelnde Hafenfläche, Wind bewegt ihren Zopf; weit hinten klein in einer offenen Tür des Zollhauses steht Denis und fragt sie etwas. Nur diese zwei Personen. Kein Halstuch, kein buntes Tuch in Maras Hand, keine Kapsel, keine lebende Lina, keine Waffe in Händen. Absolut keine Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Abzeichen.
+Prüfung (Bild angesehen): Ja. Mara schwarze ORC/Zopf groß am Wasser im Morgengrauen, Denis klein in Tür hinten rechts, ganze Köpfe/Beine, keine Schrift/Logos/Tuch/Kapsel, keine lebende Lina.
+Restfehler: Maras Stiefel berühren fast den unteren Bildrand (nicht abgeschnitten); Zollhaus wirkt schlichter/älter als futuristisch.
+
+## §167 — Trauerzug zum Hafen
+Dateien: `abschnitt-167.webp` (1600x760, 315850 B), `web/band4-pano-abschnitt-167.webp` (800x380, 101814 B)
+Referenzen: mara-orc.webp, june.webp, denis.webp, korrektur-selin-warm/selin-referenz-warm.webp
+Prompt wörtlich:
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Szenenbild 1600x760, ganze Körper von Kopf bis Fuß mit Rand, keine abgeschnittenen Beine, ganze Köpfe. Identität nur aus den Referenzen: erste Referenz Mara Voss, 34, lange dunkle Haare im Zopf, schwarze schwere ORC-Rüstung, Helm ab; zweite Referenz June, erwachsene Frau, lange wellige braune Haare, orange Hibiskusblüte, creme-orange-türkise Jacke; dritte Referenz Denis Adeyemi, 41, dunkle Haut, grau meliertes Kurzhaar, grauer Bart, blau-weiße Jacke; vierte Referenz Selin, erwachsene Frau und Ärztin, lange dunkle Locken offen, Hibiskusblüte im Haar, weißer Arztmantel mit türkis-orangen Details. Szene am Morgen: ruhiger Trauerzug auf einer futuristischen Hafenpromenade Richtung Meer, goldenes Morgenlicht, Wind. Mara geht vorne, June hält eine kleine glatte Kapsel an ihrer Brust, Denis trägt ein geschlossenes blankes Buch, Selin geht ruhig daneben. Zwischen ihnen schwebt eine Trage, vollständig mit schlichter grauer Decke zugedeckt, keine Person sichtbar, kein Gesicht, keine lebende Lina. Nur diese vier Personen. Kein Halstuch, kein buntes Tuch in irgendeiner Hand, keine Waffe in Händen. Absolut keine Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Abzeichen.
+Prüfung (Bild angesehen): Ja. Mara vorne schwarze ORC, June Kapsel an Brust, Denis geschlossenes blankes Buch, Selin Frau/Ärztin weißer Mantel türkis-orange, zugedeckte Schwebetrage ohne Gesicht, Morgen Hafenpromenade, ganze Köpfe/Beine, keine Schrift/Logos/Tuch, keine lebende Lina. Tomas/Ibarra/Braga/Sela nicht gezeigt (im Text nur metaphorisch/fern).
+Restfehler: keiner erkennbar.
