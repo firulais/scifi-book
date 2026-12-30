@@ -565,7 +565,10 @@ def figuren_im_text(text, figuren):
 
 
 def baue_player(abschnitte):
-    figuren = lade_json("figuren.json", [])
+    import sys as _sys
+    _sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from leserfassung import figuren as _leserfassung
+    figuren = _leserfassung(lade_json("figuren.json", []))
     pfad = default_pfad(abschnitte)
     daten_abschnitte = {}
     for nr, a in abschnitte.items():

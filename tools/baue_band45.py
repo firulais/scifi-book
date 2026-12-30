@@ -177,7 +177,7 @@ def roman_html(band, track, cfg, bilder):
                     f"{H.inline(l)} → Abschnitt {z}</a></li>" for z, l in entscheidungen) + "</ul>"
                 zeilen = "".join(
                     f"<li>{H.inline(l)}"
-                    + (" <strong>Default · Auto weiter</strong>" if j == 0 else "")
+                    + (" <strong>Haupttrack · Auto weiter</strong>" if j == 0 else "")
                     + f" → Abschnitt {z}</li>" for j, (z, l) in enumerate(entscheidungen))
                 wirkung = H.details(
                     "Auswirkungen für die Mission",
@@ -304,7 +304,7 @@ def charaktere_html(band, cfg, bilder):
     galerie = "".join(H.figure(p, c) for p, c, _ in bilder.values())
     liste = "".join(f'<li><a href="charaktere.html#figur-{nr}">{nr}. {H.esc(name.strip())}</a></li>'
                     for nr, name in eintraege)
-    inhalt = galerie + f"<p>Alle Sheets stehen im gemeinsamen Charakterbuch. Hier nur die Liste:</p><ul>{liste}</ul>"
+    inhalt = galerie + f"<p>Die ausführlichen Porträts stehen im Charakterbuch:</p><ul>{liste}</ul>"
     html = H.seite(f"{cfg['titel']} — Charaktere Band {band}",
                    "Figurenliste mit Links ins Charakterbuch.",
                    inhalt, f"charaktere{band}.html", reihe=f"Band {band} · Charaktere")

@@ -10,7 +10,7 @@ DOCS=ROOT/"docs"
 SPOTIFY2={1:'6l7Rf3ljyktx7TnUV7V9BW',2:'5iGM9LzaJItk7dJYQy7Dip',3:'3Qmo4XbMiDM6MOa3LNxj75',4:'40XQdaj6vUKz3qcOXacwPW',5:'5a5sOIu0fULVQbSVa5G0N8'}
 
 def figuren56():
-    text=(ROOT/"charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
+    text=H.leserfassung.lese((ROOT/"charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8"))
     secs=re.split(r"\n(?=## \d+\. )",text)[1:]
     out=[]
     slugs47=["akari-tanabe","daichi-mori","yuna-kisaragi","shohei-iwata","rin-hoshino","kenjiro-sato","reiko-amamiya","hana-fujiwara","vivian-cross","noah-bennett"]
@@ -68,7 +68,7 @@ def spotify(akt):
     pid=SPOTIFY2[akt]
     return ('<details class="klapp"><summary>Musik zu Akt '+str(akt)+' (Spotify)</summary><div class="klapp-inhalt">'
       f'<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/{pid}?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>'
-      '<p>Ohne Spotify-Login etwa 30 Sekunden Vorschau je Song, eingeloggt ganz. Playlist muss öffentlich sein.</p></div></details>')
+      '<p>Ohne Spotify-Login etwa 30 Sekunden Vorschau je Song, eingeloggt ganz.</p></div></details>')
 
 def bildunterschriften():
     text=(ROOT/"band2/BILDUNTERSCHRIFTEN.md").read_text(encoding="utf-8")
@@ -93,7 +93,7 @@ def roman2(figuren):
             wahl=""
             if entscheidungen:
                 wahl='<ul class="entscheidungen">'+"".join(f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">{H.inline(l)} → Abschnitt {z}</a></li>' for z,l in entscheidungen)+"</ul>"
-                zeilen="".join(f'<li>{H.inline(l)}'+(' <strong>Default · Auto weiter</strong>' if j==0 else '')+f' → Abschnitt {z}</li>' for j,(z,l) in enumerate(entscheidungen))
+                zeilen="".join(f'<li>{H.inline(l)}'+(' <strong>Haupttrack · Auto weiter</strong>' if j==0 else '')+f' → Abschnitt {z}</li>' for j,(z,l) in enumerate(entscheidungen))
                 wirkung=('<details class="klapp"><summary>Auswirkungen für die Mission</summary><div class="klapp-inhalt"><p>Was deine Entscheidung hier für die Mission des Akts verändert.</p><ul>'+zeilen+'</ul></div></details>')
             else: wirkung=""
             bild=H.figure(f"assets/img/band2-abschnitt-{n:03d}.webp",caps[n])
@@ -104,7 +104,7 @@ def roman2(figuren):
     erst=H.erst_register_links(H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
     zustand=H.ZUSTAND_PLATZHALTER  # ZB-01, app.js baut das Blatt
     inhalt=(H.figure("assets/img/titel-paper-flag.webp","Titelbild Paper Flag · Mara Voss und Akari Tanabe auf Shinju.")
-      +'<div class="lesespalte">'+"".join(akte)+H.details("Zustandsblatt",zustand,id_="zustandsblatt")+H.details("Erstvorkommen-Register",erst)+"</div>"
+      +'<div class="lesespalte">'+"".join(akte)+H.details("Zustandsblatt",zustand,id_="zustandsblatt")+H.details("Begriffe nachschlagen",erst)+"</div>"
       +H.FIGUR_SCRIPT.replace("__FIGUREN__",json.dumps(figuren,ensure_ascii=False)))
     html=H.seite("Paper Flag — Roman Band 2","280 Abschnitte in fünf Akten auf Shinju. Mara Voss und die Shindenbutai. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",inhalt,"roman2.html")
     return html.replace("Band 1 ·","Band 2 ·").replace("Open or Burn</a>","Paper Flag</a>")

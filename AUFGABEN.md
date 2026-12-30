@@ -12,6 +12,8 @@ Stand 2026-12-30.
 - [ ] Zeitlinie: Stimmungsbild je Zeitalter.
 - [ ] Jahre nach NC 67 an einer offiziellen Quelle prüfen.
 - [ ] Hörbücher Band 4 und 5: keine Tondateien im Repository (`docs/assets/audio/band4`, `band5` fehlen); Band 4 meldet auch ein fehlendes Bild (404).
+- [ ] Alle PDFs enthalten noch interne Notizen und alte Texte (Neubau braucht die Quellbilder).
+- [ ] Gesprochene Hörbuchtexte auf interne Sätze prüfen.
 
 ## Offen, Entscheidung Rinaldo
 
@@ -24,3 +26,5 @@ Stand 2026-12-30.
 - [x] Uprising-Texte an NC 72 angepasst.
 - [x] Web baut aus frischem Klon (`python3 tools/baue.py`).
 - [x] Handy-Menü nach Entwurf umgesetzt.
+- [x] Startseite neu nach Entwurf.
+- [x] Interne Notizen aus den Webseiten entfernt.

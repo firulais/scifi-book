@@ -134,7 +134,7 @@ def missions_html():
     (docs / "missionen3.html").write_text(B3.missionen3(), encoding="utf-8")
     for name in ("missionen.html", "missionen2.html", "missionen3.html"):
         t = (docs / name).read_text(encoding="utf-8")
-        print(name, "Listen:", t.count("Charakter-Sheets dieser Liste"),
+        print(name, "Listen:", t.count("Figuren dieser Liste"),
               "Sheets:", t.count('class="klapp sheet"'))
 
 if __name__ == "__main__":

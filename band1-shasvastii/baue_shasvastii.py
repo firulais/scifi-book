@@ -256,7 +256,8 @@ def figure(pfad, unterschrift):
 
 def figuren_daten():
     pfad = ROOT / "tools" / "hoerbuch" / "figuren.json"
-    alle = json.loads(pfad.read_text(encoding="utf-8"))
+    from leserfassung import figuren
+    alle = figuren(json.loads(pfad.read_text(encoding="utf-8")))
     return [f for f in alle if f["nr"] in FIGUREN_NR]
 
 
@@ -352,7 +353,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
                     for z, l in entscheidungen[n]) + "</ul>"
                 zeilen = "".join(
                     f"<li>{inline(l)}"
-                    + (" <strong>Default · Auto weiter</strong>" if i == 0 else "")
+                    + (" <strong>Haupttrack · Auto weiter</strong>" if i == 0 else "")
                     + f" → Abschnitt {z}</li>"
                     for i, (z, l) in enumerate(entscheidungen[n]))
                 wirkung = ('<details class="klapp"><summary>Auswirkungen für die Mission</summary>'
@@ -396,7 +397,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
               + '<p><button id="weiterlesen" type="button" hidden>Weiterlesen, wo du warst</button></p>'
               + '<div class="lesespalte">' + "".join(akt_html)
               + details("Zustandsblatt", zustand, id_="zustandsblatt")
-              + details("Erstvorkommen-Register", erst) + "</div>"
+              + details("Begriffe nachschlagen", erst) + "</div>"
               + FIGUR_SCRIPT.replace("__FIGUREN__", json.dumps(figuren, ensure_ascii=False)))
 
     nav = "".join(

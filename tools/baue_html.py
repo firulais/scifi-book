@@ -4,6 +4,9 @@ SF-K13, Konzept KONZEPT-HTML.md. Keine Veröffentlichung, nur statische Dateien.
 """
 import html, json, re, shutil, sys
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import leserfassung
 sys.path.insert(0, str(Path(__file__).resolve().parent / "army"))
 from listen_design import listen_html
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -206,8 +209,21 @@ def erst_register_links(html_text):
             return "<tr>" + "".join(f"<td>{z}</td>" for z in zellen) + "</tr>"
         koerper = re.sub(r"<tr>(.*?)</tr>", zeile, koerper, flags=re.S)
         return f"<table><thead>{kopf}</thead><tbody>{koerper}</tbody></table>"
-    return re.sub(r"<table><thead>(.*?)</thead><tbody>(.*?)</tbody></table>",
-                  tabelle, html_text, flags=re.S)
+    verlinkt = re.sub(r"<table><thead>(.*?)</thead><tbody>(.*?)</tbody></table>",
+                      tabelle, html_text, flags=re.S)
+    return nachschlagen(verlinkt)
+
+def nachschlagen(html_text):
+    """Leserfassung des Registers: Begriff und erklärender Abschnitt, sonst nichts."""
+    zeilen = []
+    for tr in re.findall(r"<tr>(.*?)</tr>", html_text, re.S):
+        zellen = re.findall(r"<td>(.*?)</td>", tr, re.S)
+        ziel = re.search(r'href="#(abschnitt-(\d+))"', zellen[0]) if zellen else None
+        if ziel:
+            zeilen.append(f'<tr><td>{zellen[0]}</td><td><a href="#{ziel.group(1)}" '
+                          f'data-abschnitt="{ziel.group(1)}">Abschnitt {ziel.group(2)}</a></td></tr>')
+    return ('<div class="tabelle"><table><thead><tr><th>Begriff</th><th>Erklärt in</th></tr></thead>'
+            f'<tbody>{"".join(zeilen)}</tbody></table></div>')
 
 def bild(src: Path, zielname: str, max_breite=800):
     """WebP nach docs/assets/img. Veröffentlichte Fassung in docs/ gilt:
@@ -229,6 +245,7 @@ def bild(src: Path, zielname: str, max_breite=800):
     return f"assets/img/{zielname}"
 
 def figure(pfad, unterschrift):
+    unterschrift = leserfassung.bildtext(unterschrift)
     return (f'<figure><img loading="lazy" src="{pfad}" alt="{esc(unterschrift)}">'
             f"<figcaption>{esc(unterschrift)}</figcaption></figure>")
 
@@ -356,7 +373,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css?v=20261229b">
+<link rel="stylesheet" href="assets/style.css?v=20261230b">
 </head>
 <body>
 <header>
@@ -380,6 +397,7 @@ Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli heraus
 """
 
 CSS = r"""
+main a{color:var(--akzent)}
 
 :root{--bg:#101418;--text:#e8edf2;--muted:#a7b4c0;--linie:#2c3944;--karte:#171e25;--akzent:#4da3ff}
 html[data-theme=light]{--bg:#fbfbf8;--text:#1c242c;--muted:#5a6a76;--linie:#d8dee3;--karte:#fff}
@@ -1633,7 +1651,7 @@ def figuren_daten():
     global FIGUR_JEN
     if FIGUR_JEN is None:
         pfad = ROOT / "tools/hoerbuch/figuren.json"
-        FIGUR_JEN = [f for f in json.loads(pfad.read_text(encoding="utf-8")) if f["nr"] <= 46]  # Band 1 kennt 46 Figuren, figuren.json hat inzwischen 72
+        FIGUR_JEN = leserfassung.figuren([f for f in json.loads(pfad.read_text(encoding="utf-8")) if f["nr"] <= 46])  # Band 1 kennt 46 Figuren, figuren.json hat inzwischen 72
     return FIGUR_JEN
 
 def figuren_treffer(text):
@@ -1892,7 +1910,7 @@ def baue_roman(caps):
             if entscheidungen:
                 zeilen = "".join(
                     f'<li>{inline(l)}'
-                    + (' <strong>Default · Auto weiter</strong>' if i == 0 else '')
+                    + (' <strong>Haupttrack · Auto weiter</strong>' if i == 0 else '')
                     + f' → Abschnitt {z}</li>'
                     for i, (z, l) in enumerate(entscheidungen))
                 wirkung = ('<details class="klapp"><summary>Auswirkungen für die Mission</summary>'
@@ -1910,7 +1928,7 @@ def baue_roman(caps):
     inhalt = (figure(bild(ROOT/"bilder/titel/titel-roman.webp","titel-roman.webp",1000),"Titelbild Roman · Mara Voss und Sshae im Regen von Porto Azul.")+'<p><button id="weiterlesen" type="button" hidden>Weiterlesen, wo du warst</button></p>'
               '<div class="lesespalte">' + "".join(akte) +
               details("Zustandsblatt", zustand, id_="zustandsblatt") +
-              details("Erstvorkommen-Register", erst) + "</div>" + FIGUR_SCRIPT.replace("__FIGUREN__", json.dumps(figuren_daten(), ensure_ascii=False)))
+              details("Begriffe nachschlagen", erst) + "</div>" + FIGUR_SCRIPT.replace("__FIGUREN__", json.dumps(figuren_daten(), ensure_ascii=False)))
     return seite("Roman", "280 Abschnitte in fünf Akten. Entscheidungen sind Links, "
                  "Würfel verändern nur die Missionslage, nie direkt den Textweg.", inhalt, "roman.html")
 
@@ -1980,7 +1998,7 @@ def baue_missionen(caps):
                  "".join(bloecke), "missionen.html")
 
 def baue_charaktere(caps):
-    text = (ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
+    text = leserfassung.lese((ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8"))
     teile = re.split(r"^## (\d+)\. (.+)$", text, flags=re.M)
     namen = [{"nr": int(teile[i]), "name": teile[i + 1].strip()}
              for i in range(1, len(teile), 3)]
@@ -2054,8 +2072,7 @@ def baue_charaktere(caps):
         shutil.copy(ROOT / "charakterbuch/svg" / datei, OUT / "assets" / datei)
         grafiken += details(titel, f'<figure><img loading="lazy" src="assets/{datei}" '
                             f'alt="{titel}"><figcaption>{titel} — Grafik aus dem Charakterbuch.</figcaption></figure>')
-    return seite("Charakterbuch", "46 Charaktere mit Beschreibung, Werdegang, Hierarchie, "
-                 "Container-Kontakt und Freizeit. Drei Bilder je Figur.",
+    return seite("Charakterbuch", f"{len(figuren)} Charaktere mit Werdegang, Hierarchie und Freizeit. Drei Bilder je Figur.",
                  figure(bild(ROOT/"bilder/titel/titel-charakterbuch.webp","titel-charakterbuch.webp",1000),"Titelbild Charakterbuch · Mara, Sshae, Ithil und Vorn.") + kopf + "".join(figuren) + grafiken, "charaktere.html")
 
 def baue_startseite():
@@ -2082,7 +2099,7 @@ def baue_startseite():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{block("TITEL")}</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261230b">
 <style>
 {block("STIL")}
 </style>

@@ -15,14 +15,14 @@ Ohne Roman spielbar; mit Roman weißt du, warum Mara beide Namen ausspricht, Den
 ## So wird eine Mission gespielt
 
 1. **Lesen.** Lest den Roman-Akt oder nur das Briefing beider Seiten der Mission. Die beiden Briefings sind kein Schmuck: Jedes sagt euch, was die eigene Seite will, was sie fürchtet und was sie zu verlieren hat — und keines ist die neutrale Wahrheit.
-2. **Listen wählen.** 150 Punkte für die Geschichte, 300 für das volle Spiel. **Beide Punktgrößen spielen dieselben Ziele:** Es gibt keine verkürzten Anfängerziele für 150 Punkte; P1/P2, S1/S2 und Classified bleiben gleich. Die benannten Teamfiguren sind die Menschen aus dem Roman und bekommen ihre Rollen in euren Listen; alles andere ist Verstärkung und Statisten für den Tisch, austauschbar durch eigene Modelle. **Auto-Player stehen in keiner Army-Liste** (siehe unten). Dieses Buch kopiert keine Regeltexte; nur die kurzen Profilwerte der Auto-Player stehen nach der Army.
+2. **Listen wählen.** 150 Punkte für die Geschichte, 300 für das volle Spiel. **Beide Punktgrößen spielen dieselben Ziele:** Es gibt keine verkürzten Anfängerziele für 150 Punkte; P1/P2, S1/S2 und Classified bleiben gleich. Die benannten Teamfiguren sind die Menschen aus dem Roman und bekommen ihre Rollen in euren Listen; alles andere ist Verstärkung für den Tisch, austauschbar durch eigene Modelle. **Auto-Player stehen in keiner Army-Liste** (siehe unten). Dieses Buch kopiert keine Regeltexte; nur die kurzen Profilwerte der Auto-Player stehen nach der Army.
 3. **Aufstellen.** Stellt nach der Karte der Mission auf und platziert Zivilisten und Auto-Player **als echte Figuren (Modelle auf dem Tisch)** dort, wo die Tabelle unten sie vorsieht — nicht als Marker. Sie sind Menschen mit Namen, keine Dekoration; ein Namensschild an der Base hilft.
 4. **Spielen.** Drei Runden, wenn nichts anderes steht. Ziele statt Vernichtung: Zielpunkte entscheiden, nicht Abschüsse. Spezialisten bedienen Konsolen, Tresore und Datenkerne; Zivilisten werden per CivEvac herausgebracht, Verletzte und medizinische Behälter per CASEVAC in Sicherheit gebracht.
 5. **Classified.** Jede Seite **wählt** vor der Mission geheim genau ein Classified Objective — ihr eigenes oder das Alternativ. Es zählt einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in der Kampagnenwertung mit.
 6. **Auto-Player.** Die dritte Kraft ist **eine echte Figur auf dem Tisch, aber keine Listenfigur**: eigenes Profil (Tabelle unten), bewegt sich am Ende von Runde 1 und 2 nach der Tabelle, kann ARO geben, ist angreifbar — und zählt **nicht** zu Punkten, SWC oder Befehlen eurer Listen. Niemand steuert sie, alle müssen mit ihr rechnen.
 7. **Ausgang eintragen.** Lest die Ausgangsstufen und tragt den Zustand ein: Alarmstufe, Ruf, Schulden, Beziehungen, psychische Belastung, Andenken und Gedenkliste. Ausgang und Zustand gehen in die nächste Mission, den nächsten Akt und den Folgeband. Kein Tod ohne Namen, kein Sieg ohne Rechnung.
 
-Band 2 baut auf dem Default-Haupttrack von Band 1 auf; Gespieltes aus Band 1 wird mitgetragen, Leser starten mit Default.
+Band 2 baut auf dem Hauptweg von Band 1 auf; Gespieltes aus Band 1 wird mitgetragen, wer die Vorgänger nicht gelesen hat, beginnt mit dem Standardstand.
 
 ## Der Rahmen: aktuelle ITS-Ideen, eigene Worte
 
@@ -87,7 +87,7 @@ Der **Kaiserhof** ist keine Figur und kein Auto-Player: Er ist ferne Autorität;
 
 Eigene Listen nehmen; Rollen sind Vorschläge, keine Profile. Beide Teams sind in jeder Mission spielbar. Auto-Player (oben) kommen zusätzlich auf den Tisch und stehen in keiner Liste.
 
-Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstärkung für den Tisch: Einheiten, die deine Armee auf 150 oder 300 Punkte bringen, aber keine Romanfiguren sind. Du darfst sie durch eigene Modelle ersetzen, die Geschichte bleibt dieselbe. Die 150er-Liste ist die kleine Fassung: Ihr Kern sind die Figuren aus dem Akt, der Rest füllt auch dort auf 150 Punkte auf. Wer nur die Geschichte spielen will, nimmt die 150er-Liste — **aber mit denselben Zielen wie bei 300 Punkten, ohne Anfängerziele und ohne Punktabzug**.
+Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstärkung für den Tisch: Einheiten, die deine Armee auf 150 oder 300 Punkte bringen, aber keine Romanfiguren sind. Du darfst sie durch eigene Modelle ersetzen, die Geschichte bleibt dieselbe. Die 150er-Liste ist die kleine Fassung mit den Figuren aus dem Akt und etwas Verstärkung. Wer nur die Geschichte spielen will, nimmt die 150er-Liste — **aber mit denselben Zielen wie bei 300 Punkten, ohne Anfängerziele und ohne Punktabzug**.
 
 **PanOceania / Kestrel:** Mara Voss (Anführerin), Denis Adeyemi (Hacker, Papierbuch), Lina Park (Fusilierin), Oberstin Vivian Cross (Vorgesetzte vor Ort), Noah Bennett (Scarecrow-Aufklärer). Ibarra bleibt ferne Unterschrift; Tomas, June, Aisha sind Briefe und Rechnungen, nie Zielscheiben.
 
@@ -328,7 +328,7 @@ Lager am Felsfuß: Unterkünfte Nord, Lazarett Ost, Wasserstation/Iwatas Feld S�
 
 ## Teams
 
-**PanO/Kestrel:** Mara Voss, Denis Adeyemi (Papierbuch), Lina Park, Noah Bennett, Vivian Cross (Funk). **Shindenbutai:** Akari Tanabe, Yuna Kisaragi, Daichi Mori, Rin Hoshino, Hana Fujiwara, Kenjiro Sato (Listen-Verstärkung: Sota Nakamura, Ren Takahashi); **Shohei Iwata steht in dieser Mission als benannte Person (Designated Target) am Lagerfeuer, nicht als steuerbare Spielfigur**; **Reiko Amamiya steht als Auto-Player-Figur am Kempeitai-Zelt auf dem Tisch — nicht im Shindenbutai-Team, in keiner Liste, nicht steuerbar**, aber beweglich, mit ARO und angreifbar (Profil und Verhalten in der Auto-Player-Tabelle).
+**PanO/Kestrel:** Mara Voss, Denis Adeyemi (Papierbuch), Lina Park, Noah Bennett, Vivian Cross (Funk). **Shindenbutai:** Akari Tanabe, Yuna Kisaragi, Daichi Mori, Rin Hoshino, Hana Fujiwara, Kenjiro Sato (Verstärkung: Sota Nakamura, Ren Takahashi); **Shohei Iwata steht in dieser Mission als benannte Person (Designated Target) am Lagerfeuer, nicht als steuerbare Spielfigur**; **Reiko Amamiya steht als Auto-Player-Figur am Kempeitai-Zelt auf dem Tisch — nicht im Shindenbutai-Team, in keiner Liste, nicht steuerbar**, aber beweglich, mit ARO und angreifbar (Profil und Verhalten in der Auto-Player-Tabelle).
 
 ## Ziele und Zielpunkte
 
@@ -418,7 +418,7 @@ Schlucht Nord–Süd, Salzpfanne Mitte, Felsbrücke Ost, Außenposten West, Wass
 
 ## Teams
 
-**PanO/Kestrel:** Mara Voss, Denis Adeyemi (Funkrelais), Lina Park, Noah Bennett, Vivian Cross (Funk, bis Sturm). **Shindenbutai:** Akari Tanabe, Daichi Mori, Yuna Kisaragi, Shohei Iwata (letzter Einsatz: **Shohei stirbt in Akt 4 und ist ab Mission 5 tot**), Rin Hoshino, Kenjiro Sato (Delegation), Hana Fujiwara (Listen-Verstärkung: Sota Nakamura, Ren Takahashi). Reiko Amamiya ist hier keine Figur — sie meldet aus den Berichten. **Auto-Player-Figuren:** Mei-Lin, Claire, Nomad-Händler und A-12 nach der Tabelle.
+**PanO/Kestrel:** Mara Voss, Denis Adeyemi (Funkrelais), Lina Park, Noah Bennett, Vivian Cross (Funk, bis Sturm). **Shindenbutai:** Akari Tanabe, Daichi Mori, Yuna Kisaragi, Shohei Iwata (letzter Einsatz: **Shohei stirbt in Akt 4 und ist ab Mission 5 tot**), Rin Hoshino, Kenjiro Sato (Delegation), Hana Fujiwara (Verstärkung: Sota Nakamura, Ren Takahashi). Reiko Amamiya ist hier keine Figur — sie meldet aus den Berichten. **Auto-Player-Figuren:** Mei-Lin, Claire, Nomad-Händler und A-12 nach der Tabelle.
 
 ## Ziele und Zielpunkte
 
@@ -508,7 +508,7 @@ Rathausplatz: Listentafel/Konsole Mitte, Rathaus Nord, Teehaus Ost, Lazarett/Was
 
 ## Teams
 
-**PanO/Kestrel:** Mara Voss (Zeugin), Denis Adeyemi (Konsole), Lina Park, Noah Bennett, Vivian Cross (Unterschrift, Designated Target). **Shindenbutai:** Akari Tanabe, Daichi Mori, Yuna Kisaragi, **Akiko Iwata (statt Shohei: Shohei ist seit Akt 4 tot; Akiko steht als Siedlerin/Zeugin und Namensträgerin im Team, keine Soldatin)**, Rin Hoshino, Kenjiro Sato, Hana Fujiwara (Listen-Verstärkung: Sota Nakamura, Ren Takahashi). **Reiko Amamiya steht nicht im Shindenbutai-Team und in keiner Liste, sondern als Auto-Player-Figur am Rathaus**; dazu Claire Vasseur an der Presse und A-12 an der Konsole.
+**PanO/Kestrel:** Mara Voss (Zeugin), Denis Adeyemi (Konsole), Lina Park, Noah Bennett, Vivian Cross (Unterschrift, Designated Target). **Shindenbutai:** Akari Tanabe, Daichi Mori, Yuna Kisaragi, **Akiko Iwata (statt Shohei: Shohei ist seit Akt 4 tot; Akiko steht als Siedlerin/Zeugin und Namensträgerin im Team, keine Soldatin)**, Rin Hoshino, Kenjiro Sato, Hana Fujiwara (Verstärkung: Sota Nakamura, Ren Takahashi). **Reiko Amamiya steht nicht im Shindenbutai-Team und in keiner Liste, sondern als Auto-Player-Figur am Rathaus**; dazu Claire Vasseur an der Presse und A-12 an der Konsole.
 
 ## Ziele und Zielpunkte
 

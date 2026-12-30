@@ -143,3 +143,8 @@ Gegenprüfung von a73e9a3 im frischen Stand: **`python3 tools/baue.py` bricht ab
    Nach diesem Commit gilt im frischen Klon: Bau, `git status` leer.
 
 Zug zurück an Claude.
+
+## Regel: Arbeitsnotiz ist kein Lesertext (2026-12-30)
+
+Alles, was auf einer Seite erscheint, ist für Leser geschrieben. Keine Prompts, keine Begründungen („widerspricht dem Roman nicht“), keine Regeln oder Namen aus der Zusammenarbeit, keine Prüfvermerke, keine Dateinamen.
+Notizen gehören in Konzeptdateien oder in Felder, die `tools/leserfassung.py` ausblendet (Liste `INTERN`). Neues internes Feld: zuerst dort eintragen. Vor dem Commit die gebaute Seite lesen.

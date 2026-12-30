@@ -14,7 +14,7 @@ SLUGS = {57:"mario-quintana",58:"elena-quintana",59:"lucia-ferrer",60:"bruno-sal
 68:"ines-duarte",69:"vera-antonova",70:"anselm-vogt",71:"celeste-arnaud",72:"ruth-kaminski"}
 
 def figuren72():
-    text = (ROOT/"charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
+    text = H.leserfassung.lese((ROOT/"charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8"))
     secs = re.split(r"\n(?=## \d+\. )", text)[1:]
     out = []
     for sec in secs:
@@ -81,7 +81,7 @@ def spotify(akt):
     pid = SPOTIFY3[akt]
     return ('<details class="klapp"><summary>Musik zu Akt ' + str(akt) + ' (Spotify)</summary><div class="klapp-inhalt">'
       f'<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/{pid}?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>'
-      '<p>Ohne Spotify-Login etwa 30 Sekunden Vorschau je Song, eingeloggt ganz. Playlist muss öffentlich sein (Rinaldo stellt sie in der Spotify-App öffentlich).</p></div></details>')
+      '<p>Ohne Spotify-Login etwa 30 Sekunden Vorschau je Song, eingeloggt ganz.</p></div></details>')
 
 def bildunterschriften():
     text = (ROOT/"band3/BILDUNTERSCHRIFTEN.md").read_text(encoding="utf-8")
@@ -105,7 +105,7 @@ def roman3(figuren):
             wahl = ""
             if entscheidungen:
                 wahl = '<ul class="entscheidungen">' + "".join(f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">{H.inline(l)} → Abschnitt {z}</a></li>' for z, l in entscheidungen) + "</ul>"
-                zeilen = "".join(f'<li>{H.inline(l)}' + (' <strong>Default · Auto weiter</strong>' if j == 0 else '') + f' → Abschnitt {z}</li>' for j, (z, l) in enumerate(entscheidungen))
+                zeilen = "".join(f'<li>{H.inline(l)}' + (' <strong>Haupttrack · Auto weiter</strong>' if j == 0 else '') + f' → Abschnitt {z}</li>' for j, (z, l) in enumerate(entscheidungen))
                 wirkung = ('<details class="klapp"><summary>Auswirkungen für die Mission</summary><div class="klapp-inhalt"><p>Was deine Entscheidung hier für die Mission des Akts verändert.</p><ul>' + zeilen + '</ul></div></details>')
             else: wirkung = ""
             bild = H.figure(f"assets/img/band3-abschnitt-{n:03d}.webp", caps[n])
@@ -119,7 +119,7 @@ def roman3(figuren):
     was=re.search(r"## Was bisher geschah\n(.*)",kopf1,re.S)
     was_html=H.details("Was bisher geschah",H.md_html(was.group(1)),offen=True) if was else ""
     inhalt = (H.figure("assets/img/titel-two-lieutenants.webp", "Titelbild Two Lieutenants · Mara zwischen Lucia und Tobias, die Liste auf dem Tisch.")
-      + '<div class="lesespalte">' + was_html + "".join(akte) + H.details("Zustandsblatt", zustand, id_="zustandsblatt") + H.details("Erstvorkommen-Register", erst) + "</div>"
+      + '<div class="lesespalte">' + was_html + "".join(akte) + H.details("Zustandsblatt", zustand, id_="zustandsblatt") + H.details("Begriffe nachschlagen", erst) + "</div>"
       + H.FIGUR_SCRIPT.replace("__FIGUREN__", json.dumps(figuren, ensure_ascii=False)))
     html = H.seite("Two Lieutenants — Roman Band 3", "280 Abschnitte in fünf Akten auf der La Vuelta. Mara Voss und die Liste mit zwei Lieutenants. Entscheidungen sind Links, Würfel verändern nur die Missionslage.", inhalt, "roman3.html")
     html = html.replace("Band 1 ·", "Band 3 ·").replace("Open or Burn</a>", "Two Lieutenants</a>")

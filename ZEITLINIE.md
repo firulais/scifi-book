@@ -142,7 +142,7 @@ Mara Voss steht vor einer Entscheidung, deren Preis andere mitbezahlen könnten.
 
 | Menschen | Erlebt als | Was es heute bedeutet |
 |---|---|---|
-| [Mara Voss](charaktere.html#figur-1) · [Denis Adeyemi](charaktere.html#figur-2) · [Lina Park](charaktere.html#figur-3) | Paradiso-Krieg als Ausbildung und Dienstgerücht, Uprising als Nachrichtenlage | Befehlskette, ALEPH-Audit, Cube-Frage bei jedem Toten |
+| [Mara Voss](charaktere.html#figur-1) · [Denis Adeyemi](charaktere.html#figur-2) · [Lina Park](charaktere.html#figur-3) | Paradiso-Krieg als Ausbildung und Dienstgerücht, Uprising aus den Nachrichten | Befehlskette, ALEPH-Audit, Cube-Frage bei jedem Toten |
 | [Sshae](charaktere.html#figur-6) · [Vorn](charaktere.html#figur-7) · [Ithil](charaktere.html#figur-8) · [Othae](charaktere.html#figur-9) | Krieg als Alltag, Infiltration als Beruf | Samen vor Menschen verstecken; Ithil kennt nur Tarnung als Kindheit |
 | [Akari Tanabe](charaktere.html#figur-47) · [Daichi Mori](charaktere.html#figur-48) · [Yuna Kisaragi](charaktere.html#figur-49) | Uprising selbst erlebt, jeder anders | Papierflagge als Eid und als Falle |
 | [Shohei Iwata](charaktere.html#figur-50) · [Rin Hoshino](charaktere.html#figur-51) · [Kenjiro Sato](charaktere.html#figur-52) | Uprising als Familie, Schule, Hof | Shinju als Zuhause, nicht als Posten |

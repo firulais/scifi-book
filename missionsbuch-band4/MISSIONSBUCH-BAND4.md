@@ -122,7 +122,7 @@ Spielfiguren.
 **ALEPH SSS — Selas Team:** Sela Armitage (Anführerin), Kian Osei
 (Aufklärer), Prisha Nair (Ärztin/Ingenieurin), DAK-7 (Kampf-Remote,
 nennt sich „Sieben“), Milo Ferreira (Deva-Verbindungsoffizier, Mensch in
-ALEPH-Diensten). Ausführliche Sheets aller Figuren: `../band4/FIGUREN.md`.
+ALEPH-Diensten). Alle Figuren findest du im Charakterbuch.
 
 ## Übersicht der fünf Missionen
 
@@ -392,7 +392,7 @@ tragen, das ist der Preis, den Mission 4 einfordert.
 **Vorteile:** PanO: Denis hat es gesehen, Junes Nachricht. ALEPH:
 Prishas Versorgung, Milos Bericht. Je +3 auf einen passenden WIP-Wurf.
 
-**Ausgang (Roman-Default):** Lina stirbt, Mara trifft beide
+**Ausgang (im Roman):** Lina stirbt, Mara trifft beide
 Entscheidungen, der Cube wird für Familie und June gerettet und ohne
 Lizenz nur gespeichert. Denis lebt und hat es gesehen. Sela hatte recht.
 Mara verweigert die Unterschrift. Abweichungen eures Tisches eintragen;

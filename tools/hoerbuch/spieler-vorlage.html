@@ -55,7 +55,7 @@ img{cursor:zoom-in}
 <main>
 <p class="reihe">__LABEL__ · Infinity-Fan-Reihe · Autor: unclesrouge · gratis, inoffizieller Fan-Artikel</p>
 <h1>Hörbuch</h1>
-<p class="untertitel">280 Abschnitte wie im Buch. Auto weiter liest den Haupttrack per Default bis zu Ende.</p>
+<p class="untertitel">280 Abschnitte wie im Buch. Auto weiter liest den Haupttrack bis zum Ende.</p>
 
 <section class="spieler" id="spieler">
   <div class="meta" id="meta">Akt 1 · Abschnitt 1</div>
@@ -252,7 +252,7 @@ function zeige(n){
   bildEl.src = 'assets/img/' + DATEN.config.bild + String(n).padStart(3,'0') + '.webp';
   $('auto').classList.toggle('an', auto);
   $('autoText').textContent = auto
-    ? 'An: Haupttrack läuft per Default bis zu Ende, Outros übersprungen'
+    ? 'An: Haupttrack läuft bis zum Ende, Outros übersprungen'
     : 'Aus: Stopp nach jedem Abschnitt, du entscheidest';
   // Figuren-Chips
   $('chips').innerHTML = a.figuren.map(nr => {
@@ -279,7 +279,7 @@ function zeige(n){
     ? '<h3>Entscheidung</h3>' + a.entscheidungen.map((e,i) =>
       `<button class="wahl" onclick="waehle(${e.ziel})">${i+1} · ${e.text}
        <small>${e.ziel === a.default
-         ? '<span class="default">Default · Auto weiter</span> · ' : ''}${
+         ? '<span class="default">Haupttrack · Auto weiter</span> · ' : ''}${
          e.wirkung ? e.wirkung + ' · ' : ''}→ Abschnitt ${e.ziel}</small>
        </button>`).join('')
     : '<p>Ende.</p>';

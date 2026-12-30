@@ -26,6 +26,26 @@ def schritt(name, fn):
     fn()
 
 
+def hoerbuch_daten_bereinigen():
+    """Hörbuch-Seiten werden nicht neu gebaut: interne Felder in ihren Daten entfernen."""
+    import json
+    import re
+    import leserfassung
+    for p in (ROOT / "docs").glob("hoerbuch*.html"):
+        s = p.read_text(encoding="utf-8")
+        m = re.search(r"const DATEN = ", s)
+        if not m:
+            continue
+        daten, ende = json.JSONDecoder().raw_decode(s, m.end())
+        liste = daten.get("figuren")
+        if not liste:
+            continue
+        leserfassung.figuren(list(liste.values()) if isinstance(liste, dict) else liste)
+        neu = json.dumps(daten, ensure_ascii=False).replace("</", "<\\/")
+        neu = neu.replace("EI-Stimme (namenlos, begründet)", "EI-Stimme")
+        p.write_text(s[:m.end()] + neu + s[ende:], encoding="utf-8")
+
+
 def main():
     import baue_html
     schritt("Band 1 + Startseite + Assets", baue_html.main)
@@ -57,6 +77,8 @@ def main():
     marke = "// Buch-Menü (Handy)"
     alt = nav.read_text(encoding="utf-8").split(marke)[0].rstrip("\n")
     nav.write_text(alt + "\n\n" + (ROOT / "tools/menue.js").read_text(encoding="utf-8"), encoding="utf-8")
+
+    hoerbuch_daten_bereinigen()
 
     # Galerie liest die fertigen Seiten, läuft als eigenes Skript
     print("== Galerie")

@@ -50,7 +50,7 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 42. Fiona MacAllister, Ariadna-Verbindung — Ariadna · Verbindung
 43. Tsaeli, Tohaa-Verbündete — Tohaa · Verbündete
 44. Omar Selim, Silk-Händler — Haqqislam/Nomads · Silk-Händler
-45. EI-Stimme (namenlos, begründet) — Combined Army · EI
+45. EI-Stimme — Combined Army · EI
 46. ALEPH-Auditinstanz A-12 — ALEPH · Audit-Avatar
 47. Akari Tanabe — JSA/Shindenbutai · Kommandantin
 48. Daichi Mori — JSA/Shindenbutai · Senku-Sergeant
@@ -550,7 +550,7 @@ Vorgesetzte: Ssael, Kharvok, EI. Unterstellte: Vorn, Ithil. Einfluss/Abhängigke
 
 **Roman: Open or Burn:** Was nicht im Roman steht: In einem toten Briefkasten fand Sshae Ssaels Anweisung, der warme Container sei „kein Ziel, sondern ein Zeuge“. Darunter, in anderer Schrift, Kharvoks Warnung, Zeugen ließen sich auch ernten. Sshae verbrannte die zweite Hälfte der Botschaft und behielt die erste.
 
-**Roman: Shasvastii-Track:** Sshae führt die Zelle durch dieselbe Nacht, die Mara von der anderen Seite erlebt: Sie verzögert den EI-Befehl zum warmen Container, lernt über Ithil die Namen der Menschen und entscheidet Akt für Akt, was sie meldet, was sie verschweigt und welchen Preis die Zelle trägt. Ihr Haupttrack (100 Abschnitte) ist der Default-Pfad des Shasvastii-Tracks; Spoiler-Warnung: erst einen Track zu Ende lesen.
+**Roman: Shasvastii-Track:** Sshae führt die Zelle durch dieselbe Nacht, die Mara von der anderen Seite erlebt: Sie verzögert den EI-Befehl zum warmen Container, lernt über Ithil die Namen der Menschen und entscheidet Akt für Akt, was sie meldet, was sie verschweigt und welchen Preis die Zelle trägt. Achtung Spoiler: erst eine Seite der Geschichte zu Ende lesen.
 
 **Zeitlinie:** außerhalb menschlicher Generationen: Der EI-Krieg ist kein Ereignis, sondern Dauerzustand; der Uprising ist für sie nur ein Riss im menschlichen Lager, den man nutzt, nicht betrauert. Erlebt/erinnert: Combined-Army-Krieg und Paradiso als Einsatzraum, Flamestrike als menschliche Politik nebenbei, Gegenwart als Samenwache und Tarnung. Kreuzung: Infiltration während der Paradiso-Offensiven ist der Beruf; in Porto Azul kreuzt sich diese Zeitlinie mit Maras Team, ohne dass ein Großereignis daraus wird. Samen und Tarnung sind der Preis, den das EI verlangt.
 
@@ -592,7 +592,7 @@ Vorgesetzte: Sshae, Ssael, EI über Kharvok. Unterstellte: keine. Einfluss/Abhä
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Vorns Partnerin hinterließ im toten Briefkasten nur eine Frage: „Singen Menschen auch zu ihrer Fracht?“ Vorn verstand erst am Hafen, dass sie das Summen des Kühlbehälters meinte. An Ithil gab er nur ein Klopfzeichen weiter — langsam, dreimal — damit sie den Container nicht mit einer Waffe verwechselte.
 
-**Roman: Shasvastii-Track:** Vorn ist die Geduld der Zelle: Kameras blind machen, Spuren verwischen, Menschen wie Wetter beobachten — und sich erinnern, weil Vergessen ohne Cube sein Preis ist. Im Shasvastii-Track bekommt sein falsch gesungenes Kinderlied einen Namen und eine Hörerin; was er der EI nicht meldet, steht nur hier.
+**Roman: Shasvastii-Track:** Vorn ist die Geduld der Zelle: Kameras blind machen, Spuren verwischen, Menschen wie Wetter beobachten — und sich erinnern, weil Vergessen ohne Cube sein Preis ist. Auf der Shasvastii-Seite der Geschichte bekommt sein falsch gesungenes Kinderlied einen Namen und eine Hörerin; was er der EI nicht meldet, steht nur hier.
 
 **Zeitlinie:** außerhalb menschlicher Generationen: Der EI-Krieg ist kein Ereignis, sondern Dauerzustand; der Uprising ist für sie nur ein Riss im menschlichen Lager, den man nutzt, nicht betrauert. Erlebt/erinnert: Combined-Army-Krieg und Paradiso als Einsatzraum, Flamestrike als menschliche Politik nebenbei, Gegenwart als Samenwache und Tarnung. Kreuzung: Infiltration während der Paradiso-Offensiven ist der Beruf; in Porto Azul kreuzt sich diese Zeitlinie mit Maras Team, ohne dass ein Großereignis daraus wird. Samen und Tarnung sind der Preis, den das EI verlangt.
 
@@ -634,7 +634,7 @@ Vorgesetzte: Sshae, Ssael, EI. Unterstellte: keine. Einfluss/Abhängigkeiten: Ot
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Othae hatte Ithil vor der Mission einen Samen in die Hand gelegt und gesagt, Wärme sei noch kein Feind. Als Ithil den Container roch — Regen, Metall, Angst — schickte sie Vorn ein Signal und wartete auf Antwort, statt zu schießen. Diese Geduld steht in keinem Bericht der Zelle.
 
-**Roman: Shasvastii-Track:** Ithil lernt die Namen der Menschen am Hafen und macht aus Zielen Leute — genau das Problem, vor dem Sshae sie warnt. Ihre Neugier trägt den Track: Sie riecht den warmen Container zuerst, schreibt Gedächtnis auf menschliches Papier und muss am Ende ein eigenes Urteil tragen statt nur eine Lehre.
+**Roman: Shasvastii-Track:** Ithil lernt die Namen der Menschen am Hafen und macht aus Zielen Leute — genau das Problem, vor dem Sshae sie warnt. Ihre Neugier treibt die Zelle an: Sie riecht den warmen Container zuerst, schreibt Gedächtnis auf menschliches Papier und muss am Ende ein eigenes Urteil tragen statt nur eine Lehre.
 
 **Zeitlinie:** außerhalb menschlicher Generationen: Der EI-Krieg ist kein Ereignis, sondern Dauerzustand; der Uprising ist für sie nur ein Riss im menschlichen Lager, den man nutzt, nicht betrauert. Erlebt/erinnert: Combined-Army-Krieg und Paradiso als Einsatzraum, Flamestrike als menschliche Politik nebenbei, Gegenwart als Samenwache und Tarnung. Kreuzung: Infiltration während der Paradiso-Offensiven ist der Beruf; in Porto Azul kreuzt sich diese Zeitlinie mit Maras Team, ohne dass ein Großereignis daraus wird. Samen und Tarnung sind der Preis, den das EI verlangt.
 
@@ -676,7 +676,7 @@ Kein Befehl, Hüteramt: Über ihm stehen EI und Zellensprecher, neben ihm Sshae.
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Ssael ließ Othae über einen Boten wissen, die Zelle dürfe an diesem Kind nicht schuldig werden. Othae fragte nicht, welches Kind. Er wiederholte in jener Nacht einen Namen mehr als sonst: Noa, den er nur aus Ithils Flüstern kannte.
 
-**Roman: Shasvastii-Track:** Othae, der Samenwächter, entscheidet im Track, was gerettet werden darf und was nicht: Samen gegen Kind, Zukunft gegen Gegenwart, ein Name mehr in der Gedenkliste. Er spricht die Namen der Toten — und im Shasvastii-Track auch die der Lebenden, die seine Zelle verschont hat.
+**Roman: Shasvastii-Track:** Othae, der Samenwächter, entscheidet, was gerettet werden darf und was nicht: Samen gegen Kind, Zukunft gegen Gegenwart, ein Name mehr in der Gedenkliste. Er spricht die Namen der Toten — und auf der Shasvastii-Seite auch die der Lebenden, die seine Zelle verschont hat.
 
 **Zeitlinie:** außerhalb menschlicher Generationen: Der EI-Krieg ist kein Ereignis, sondern Dauerzustand; der Uprising ist für sie nur ein Riss im menschlichen Lager, den man nutzt, nicht betrauert. Erlebt/erinnert: Combined-Army-Krieg und Paradiso als Einsatzraum, Flamestrike als menschliche Politik nebenbei, Gegenwart als Samenwache und Tarnung. Kreuzung: Infiltration während der Paradiso-Offensiven ist der Beruf; in Porto Azul kreuzt sich diese Zeitlinie mit Maras Team, ohne dass ein Großereignis daraus wird. Samen und Tarnung sind der Preis, den das EI verlangt.
 
@@ -2126,7 +2126,7 @@ Vorgesetzte: keine festen; Händlernetz, Kliniknetz und Nomadenroute binden ihn.
 
 *Freizeit-Stimmungsbild: Omar Selim, Silk-Händler*
 
-## 45. EI-Stimme (namenlos, begründet)
+## 45. EI-Stimme
 
 **Combined Army · EI**
 
@@ -2142,7 +2142,7 @@ Oberste Instanz, kein Gesicht, nur Befehl und Preis. Intelligenz, die Völker al
 
 **Beziehungen:** Sshae: Volk gegen Befehl.
 
-**Hierarchie:** — → — → — → **EI-Stimme (namenlos, begründet)** → Kharvok → Ssael, der Zellensprecher → Sshae
+**Hierarchie:** — → — → — → **EI-Stimme** → Kharvok → Ssael, der Zellensprecher → Sshae
 
 Vorgesetzte: keine, oberste Instanz der Combined Army. Unterstellte: Kharvok, Ssael, Sshae und ihre Zelle. Einfluss: Evolution, Aufstieg, Opfer ohne Erklärung.
 
@@ -2154,17 +2154,17 @@ Vorgesetzte: keine, oberste Instanz der Combined Army. Unterstellte: Kharvok, Ss
 
 **Prompt-Profil:** Abstrakte organische Maschinen-Intelligenz, Auge.
 
-![Referenzbild EI-Stimme (namenlos, begründet)](../bilder/referenz/ei-stimme.webp)
+![Referenzbild EI-Stimme](../bilder/referenz/ei-stimme.webp)
 
-*Referenzbild: EI-Stimme (namenlos, begründet)*
+*Referenzbild: EI-Stimme*
 
-![Stimmungsbild EI-Stimme (namenlos, begründet)](../bilder/stimmung/ei-stimme-stimmung.webp)
+![Stimmungsbild EI-Stimme](../bilder/stimmung/ei-stimme-stimmung.webp)
 
 *Stimmungsbild*
 
-![Freizeit-Stimmungsbild EI-Stimme (namenlos, begründet)](../bilder/freizeit/ei-stimme-freizeit.webp)
+![Freizeit-Stimmungsbild EI-Stimme](../bilder/freizeit/ei-stimme-freizeit.webp)
 
-*Freizeit-Stimmungsbild: EI-Stimme (namenlos, begründet)*
+*Freizeit-Stimmungsbild: EI-Stimme*
 
 ## 46. ALEPH-Auditinstanz A-12
 

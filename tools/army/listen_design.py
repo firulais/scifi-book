@@ -378,7 +378,10 @@ def _sheet_daten():
     der veränderlichen figuren.json. Extraktion wie band3 figuren72()."""
     if "figuren" not in _sheet_cache:
         import re as _re
-        text = (ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
+        import sys
+        sys.path.insert(0, str(ROOT / "tools"))
+        from leserfassung import lese
+        text = lese((ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8"))
         out = []
         for sec in _re.split(r"\n(?=## \d+\. )", text)[1:]:
             m = _re.match(r"## (\d+)\. (.+)", sec)
@@ -445,7 +448,7 @@ def sheets_html_liste(liste):
     karten = "".join(sheet_html_mitglied(e, liste["name"], liste.get("band")) for e in s["mitglieder"])
     return ('<style>.drei-bilder{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}'
             '.drei-bilder img{width:100%;height:180px;object-fit:cover;border-radius:8px}</style>'
-            f'<details class="klapp"><summary>Charakter-Sheets dieser Liste '
+            f'<details class="klapp"><summary>Figuren dieser Liste '
             f'({len(s["mitglieder"])})</summary><div class="klapp-inhalt">{karten}</div></details>')
 
 def listen_html(band, mission):
