@@ -51,7 +51,7 @@ Quelle: „Infinity: A Narrative Guide of Events“ (Rinaldos Drive), in eigenen
 - Deutsche Fan-Leseliste (O-12 Podcast): Aufstand ca. NC 74, Dritte Offensive ca. NC 75. Inoffiziell. https://o12podcast.substack.com/p/die-definitive-infinity-leseliste
 - Der Klappentext des Buchs sagt dagegen „direkt nach Campaign Paradiso“. https://www.human-sphere.com/Books
 
-Auf der Seite: Reihenfolge zeigen, diese beiden Jahre nicht.
+Auf der Seite (Entscheidung Rinaldo 30.12.): Unsichere Jahre dürfen mit „vermutlich“ stehen. Japanischer Aufstand: vermutlich NC 74. Dritte Offensive: vermutlich NC 75.
 
 **Für die Seite:** Das ist eine Kette aus Menschen, nicht aus Schlachten. Ein Frachter, drei Jugendliche, eine Liste, eine Reporterin, ein Aufstand. Genau so erzählen.
 
@@ -78,7 +78,12 @@ Punkte 1 bis 4 sind Vorschläge. Sie sind noch nicht gegen alle Romanstellen gep
 2. Claude: Generator und Seite. Muse: Sätze der Figuren und Bilder, je Figur gegen die Romane geprüft.
 3. Alter vorher gegen Charakterbuch und Figurendateien abgleichen.
 
-## Offene Fragen
+## Jahre (entschieden am 30.12.)
 
-- Jahre zeigen? Am 28.12. war die Entscheidung „nur Reihenfolge“, damals ohne Beleg. Empfehlung: jetzt Jahre bis 67 NC.
-- Welches Jahr ist unsere Gegenwart? Das ist deine Setzung, die Bücher geben sie nicht vor. Vorschlag: „nach 67 NC“, ohne Zahl.
+- Belegte Jahre bis NC 67 ohne Zusatz.
+- Unbelegte mit „vermutlich“, z. B. „vermutlich NC 75“.
+- Ereignisse ohne jeden Anhaltspunkt (Flamestrike, Wotan, B4ckd00r) stehen ohne Jahr, nur in ihrer Reihenfolge.
+
+## Offene Frage
+
+- Welches Jahr ist unsere Gegenwart? Vorschlag: „nach NC 75“, ohne genaue Zahl.
