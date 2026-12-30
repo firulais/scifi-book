@@ -5,11 +5,11 @@
   const hier=location.pathname.split('/').pop()||'index.html';
   const B=[
     [1,'Open or Burn','titel-roman',[['PanO','roman.html','hoerbuch.html'],['Shasvastii','roman-shasvastii.html','hoerbuch-shasvastii.html']],'missionen.html'],
-    [2,'Paper Flag','titel-paper-flag',[['','roman2.html','hoerbuch2.html']],'missionen2.html'],
-    [3,'Two Lieutenants','titel-two-lieutenants',[['','roman3.html','hoerbuch3.html']],'missionen3.html'],
+    [2,'Paper Flag','titel-paper-flag',[['PanO','roman2.html','hoerbuch2.html'],['Shindenbutai','roman2-shindenbutai.html',null]],'missionen2.html'],
+    [3,'Two Lieutenants','titel-two-lieutenants',[['Gäste','roman3.html','hoerbuch3.html'],['Nomads','roman3-nomads.html',null]],'missionen3.html'],
     [4,'No Orders','band4/titel-mara-orc',[['PanO','roman4.html','hoerbuch4.html'],['ALEPH','roman4-aleph.html','hoerbuch4-aleph.html']],'missionen4.html'],
     [5,'The Licence','band5/titel-mara-swiss-guard',[['PanO','roman5.html','hoerbuch5.html'],['ALEPH','roman5-aleph.html','hoerbuch5-aleph.html']],'missionen5.html']];
-  const a=(ziel,text,klasse)=>'<a href="'+ziel+'" class="'+(klasse||'')+(ziel.split('#')[0]===hier?' hier':'')+'">'+text+'</a>';
+  const a=(ziel,text,klasse)=>!ziel?'':'<a href="'+ziel+'" class="'+(klasse||'')+(ziel.split('#')[0]===hier?' hier':'')+'">'+text+'</a>';
 
   // Weiterlesen: zuletzt aufgeklappten Abschnitt je Roman merken
   const roman=B.flatMap(b=>b[3].map(t=>({band:b[0],spur:t[0],seite:t[1]}))).find(r=>r.seite===hier);
@@ -40,7 +40,7 @@ header.hat-menue.menue-offen .bm{display:block}
 .bm-reihe{display:flex;gap:6px}
 .bm-spuren{flex:2;min-width:0;display:flex;flex-direction:column;gap:6px}
 .bm-spur{display:flex;gap:6px;align-items:center}
-.bm-spur span{width:70px;flex:none;font-size:12px;color:#c3ced8;overflow:hidden}
+.bm-spur span{width:82px;flex:none;font-size:12px;color:#c3ced8;overflow:hidden}
 .bm-reihe a{display:flex;align-items:center;justify-content:center;min-height:40px;border:1px solid #43566a;border-radius:8px;background:rgba(35,48,61,.9);font-weight:600;font-size:13px}
 .bm-spur a{flex:1}
 .bm-reihe>a{flex:0 0 72px}
@@ -129,7 +129,7 @@ header.hat-menue nav{display:none}
     const andere=spuren.find(t=>t!==spur);
     const z=document.createElement('div');z.className='dm-buch';
     z.innerHTML='<b>Band '+n+' · '+titel+(spur[0]?' · '+spur[0]:'')+'</b>'+a(spur[1],'Lesen')+a(spur[2],'Hören')+a(mission,'Spielen')+
-      (andere?'<span class="dm-seite">Andere Seite (verrät Handlung): <a href="'+(spur[2]===hier?andere[2]:andere[1])+'">'+andere[0]+'</a></span>':'');
+      (andere?'<span class="dm-seite">Andere Seite (verrät Handlung): <a href="'+(spur[2]===hier&&andere[2]?andere[2]:andere[1])+'">'+andere[0]+'</a></span>':'');
     header.appendChild(z);
   }
   function baueWeiterBreit(){

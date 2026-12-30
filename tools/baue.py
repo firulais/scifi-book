@@ -88,6 +88,9 @@ def main():
     import baue_html_band3
     schritt("Band 3", baue_html_band3.main)
 
+    import baue_gegenseite
+    schritt("Gegenseite Band 2 und 3", baue_gegenseite.main)
+
     import baue_band45
     schritt("Band 4", lambda: baue_band45.baue(4, web_only=True))
     schritt("Band 5", lambda: baue_band45.baue(5, web_only=True))

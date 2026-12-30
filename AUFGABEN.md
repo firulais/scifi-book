@@ -4,7 +4,8 @@ Stand 2026-12-30.
 
 ## Priorität 1
 
-- [ ] Muse: Gegenseite Band 2 und 3 neu nach `KONZEPT-ROMAN-WORKFLOW.md`, zuerst Band 2 Akt 1.
+- [x] Gegenseite Band 2 und 3: Text fertig, im Web.
+- [ ] Muse: Stimmungsbilder und Figuren zur Gegenseite (`KONZEPT-ROMAN-WORKFLOW.md`, GX.01/GX.02).
 
 ## Offen bei Rinaldo
 

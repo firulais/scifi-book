@@ -2,8 +2,8 @@
 
 ## 2026-12-30 Rinaldo: Muse arbeitet wieder
 
-**Am Zug: Muse.** G2.02 ist geprüft und angenommen (Commit aabee09). Weiter mit G2.03 bis G2.07, dann G3, ohne Zwischenfreigaben.
-Nicht am Abschnittsende nachträglich Absätze anhängen, um die Länge zu erreichen. Die Bilder kommen danach.
+**Am Zug: Muse.** Gegenseiten sind im Web. Jetzt `ANWEISUNG-MUSE-AUFGABEN.md` (June, Missionsbilder), danach GX.01 und GX.02.
+Bilddateien immer mit `git push` übertragen, nie als Base64-Text hochladen.
 Gleichzeitiges Arbeiten: Muse ändert nur Manuskripte, Charakterbuch, Missionsbücher, Konzepte der Gegenseite, `bilder/` und `docs/assets/img/`.
 Seiten, Bauprogramme, `PROTOKOLL.md` und `AUFGABEN.md` pflegt Claude. Vor jedem Push `git pull --rebase`, kein Force-Push.
 

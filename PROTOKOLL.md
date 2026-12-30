@@ -6,6 +6,8 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Gegenseiten Band 2 und 3 als Webseiten, Startseite und Menü (ohne Bilder und Hörbuch) | tools/baue_gegenseite.py, docs/roman2-shindenbutai.html, docs/roman3-nomads.html | dieser |
+| Layout-Screenshots von Base64-Text in echte JPG umgewandelt | layout-screenshots/ | dieser |
 | Gegenseite Band 2 Akt 1 geprüft und angenommen (Füllanteil 0 %), Muse arbeitet weiter | UEBERGABE.md | dieser |
 | Roman-Workflow konsolidiert mit Aufgabenliste, Prüfprogramm für Sprünge; Gegenseite ist Priorität 1 | KONZEPT-ROMAN-WORKFLOW.md, tools/pruefe_graph.py | dieser |
 | Besseres Audio (Stimmwahl, neu vertonen) auf niedrigste Priorität | AUFGABEN.md | dieser |

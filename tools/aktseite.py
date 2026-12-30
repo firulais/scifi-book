@@ -16,7 +16,7 @@ MISSION = re.compile(r'<details class="klapp[^"]*" id="mission-(\d)-spielen"><su
 
 def _bild(datei, nr):
     """Stimmungsbild der Mission; Fehlt es, das erste Bild des Akts."""
-    m = re.match(r'roman([2345])?(-aleph|-shasvastii)?\.html$', datei)
+    m = re.match(r'roman([2345])?(-aleph|-shasvastii|-shindenbutai|-nomads)?\.html$', datei)
     band, track = m.group(1) or '1', m.group(2)
     if band in '45':
         spur = 'aleph' if track else 'pano'

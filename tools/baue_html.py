@@ -376,7 +376,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css?v=20261230g">
+<link rel="stylesheet" href="assets/style.css?v=20261230h">
 </head>
 <body>
 <header>
@@ -394,7 +394,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230g"></script>
+<script src="assets/app.js?v=20261230h"></script>
 </body>
 </html>
 """
@@ -656,7 +656,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
 // automatisch plus manuell, Hörbuch zählt mit, Fortschritt anzeigen.
 (function(){
   const datei=location.pathname.split('/').pop()||'';
-  const m=datei.match(/^roman([0-9])?(-aleph)?\.html$/);
+  const m=datei.match(/^roman([0-9])?(-aleph|-shindenbutai|-nomads)?\.html$/);
   const abschnitte=[...document.querySelectorAll('details[id^="abschnitt-"]')];
   if((!m&&datei!=='roman-shasvastii.html')||!abschnitte.length)return;
   // Zweit-Track: eigener Gelesen-Speicher (roman-shasvastii -> band1-shasvastii,
@@ -2151,7 +2151,7 @@ def baue_startseite():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{block("TITEL")}</title>
-<link rel="stylesheet" href="assets/style.css?v=20261230g">
+<link rel="stylesheet" href="assets/style.css?v=20261230h">
 <style>
 {block("STIL")}
 </style>
@@ -2169,7 +2169,7 @@ def baue_startseite():
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230g"></script>
+<script src="assets/app.js?v=20261230h"></script>
 </body>
 </html>
 """

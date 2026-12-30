@@ -25,7 +25,7 @@ Playable Books Human Sphere — Infinity-Fan-Reihe von unclesrouge
 .knoepfe{display:flex;gap:.4rem}
 .spuren{flex:2;min-width:0;display:flex;flex-direction:column;gap:.4rem}
 .spur{display:flex;gap:.4rem;align-items:center}
-.spur span{width:4.5rem;flex:none;font-size:.8rem;opacity:.8}
+.spur span{width:5.4rem;flex:none;font-size:.8rem;opacity:.8}
 .knoepfe a{color:var(--text);display:flex;align-items:center;justify-content:center;min-height:2.75rem;border:1px solid var(--akzent);border-radius:.55rem;font-weight:700;text-decoration:none}
 .spur a{flex:1}
 .knoepfe>a.spielen{flex:0 0 5rem}
@@ -53,12 +53,12 @@ Playable Books Human Sphere — Infinity-Fan-Reihe von unclesrouge
 <section class="buch" id="band-2">
 <div class="titelbild" style="background-image:url(assets/img/titel-paper-flag.webp);background-position:center 45%" role="img" aria-label="Mara Voss und Akari Tanabe auf Shinju"><div><small>BAND 2</small><h2>Paper Flag</h2></div></div>
 <div class="unten"><p>Der Marschbefehl hängt an einer Rechnung. Auf Shinju will eine neue Armee anerkannt werden, und schon der erste Konvoi kostet Leben.</p>
-<div class="knoepfe"><div class="spuren"><div class="spur"><a aria-label="Band 2  lesen" href="roman2.html">Lesen</a><a aria-label="Band 2  hören" href="hoerbuch2.html">Hören</a></div></div><a class="spielen" aria-label="Band 2 Missionen spielen" href="missionen2.html">Spielen</a></div>
+<div class="knoepfe"><div class="spuren"><div class="spur"><span>PanO</span><a aria-label="Band 2  lesen" href="roman2.html">Lesen</a><a aria-label="Band 2  hören" href="hoerbuch2.html">Hören</a></div><div class="spur"><span>Shindenbutai</span><a aria-label="Band 2 Shindenbutai lesen" href="roman2-shindenbutai.html">Lesen</a></div></div><a class="spielen" aria-label="Band 2 Missionen spielen" href="missionen2.html">Spielen</a></div>
 <details class="pdfs"><summary>⤓ PDF-Downloads</summary><a href="pdf/Paper-Flag-Band2.pdf" download>Roman<small>185 Seiten · 11,9 MB</small></a><a href="pdf/Paper-Flag-Missionsbuch.pdf" download>Missionsbuch<small>145 Seiten · 4,1 MB</small></a></details></div></section>
 <section class="buch" id="band-3">
 <div class="titelbild" style="background-image:url(assets/img/titel-two-lieutenants.webp);background-position:center 20%" role="img" aria-label="Die Liste auf dem Tisch an Bord der La Vuelta"><div><small>BAND 3</small><h2>Two Lieutenants</h2></div></div>
 <div class="unten"><p>Um 03:17 kommt eine Liste: vierzehn Namen und das Foto eines Kindes. Der fünfzehnte Name fehlt.</p>
-<div class="knoepfe"><div class="spuren"><div class="spur"><a aria-label="Band 3  lesen" href="roman3.html">Lesen</a><a aria-label="Band 3  hören" href="hoerbuch3.html">Hören</a></div></div><a class="spielen" aria-label="Band 3 Missionen spielen" href="missionen3.html">Spielen</a></div>
+<div class="knoepfe"><div class="spuren"><div class="spur"><span>Gäste</span><a aria-label="Band 3  lesen" href="roman3.html">Lesen</a><a aria-label="Band 3  hören" href="hoerbuch3.html">Hören</a></div><div class="spur"><span>Nomads</span><a aria-label="Band 3 Nomads lesen" href="roman3-nomads.html">Lesen</a></div></div><a class="spielen" aria-label="Band 3 Missionen spielen" href="missionen3.html">Spielen</a></div>
 <details class="pdfs"><summary>⤓ PDF-Downloads</summary><a href="pdf/Two-Lieutenants-Band3.pdf" download>Roman<small>192 Seiten · 24,0 MB</small></a><a href="pdf/Two-Lieutenants-Missionsbuch.pdf" download>Missionsbuch<small>141 Seiten · 5,1 MB</small></a></details></div></section>
 <section class="buch" id="band-4">
 <div class="titelbild" style="background-image:url(assets/img/band4/titel-mara-orc.webp);background-position:center 45%" role="img" aria-label="Mara Voss in ORC-Rüstung in Porto Azul"><div><small>BAND 4</small><h2>No Orders</h2></div></div>
