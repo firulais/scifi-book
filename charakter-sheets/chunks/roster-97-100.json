@@ -1,0 +1,192 @@
+[
+ {
+  "nr": 97,
+  "name": "Henrik Dahl",
+  "rolle_key": "Verstärkung (Neoterra Bolts)",
+  "einheit": "Neoterra Bolts",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung (Neoterra Bolts)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung (Neoterra Bolts)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 2 Gaeste 150",
+    "rolle_original": "Verstärkung (Neoterra Bolts)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 3 Gaeste 150",
+    "rolle_original": "Verstärkung (Neoterra Bolts)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
+    "rolle_original": "Verstärkung (Neoterra Bolts)"
+   }
+  ],
+  "slug": "figur-097"
+ },
+ {
+  "nr": 98,
+  "name": "Ana Beatriz Sousa",
+  "rolle_key": "Verstärkung (Nøkken, Special Intervention And Recon Team)",
+  "einheit": "Nøkken, Special Intervention And Recon Team",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 PanO 150",
+    "rolle_original": "Verstärkung (Nøkken, Special Intervention And Recon Team)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 PanO 150",
+    "rolle_original": "Verstärkung (Nøkken, Special Intervention And Recon Team)"
+   }
+  ],
+  "slug": "figur-098"
+ },
+ {
+  "nr": 99,
+  "name": "Miguel Santos",
+  "rolle_key": "Verstärkung (Nøkken, Special Intervention And Recon Team)",
+  "einheit": "Nøkken, Special Intervention And Recon Team",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 2,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 PanO 150",
+    "rolle_original": "Verstärkung (Nøkken, Special Intervention And Recon Team)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 PanO 150",
+    "rolle_original": "Verstärkung (Nøkken, Special Intervention And Recon Team)"
+   }
+  ],
+  "slug": "figur-099"
+ },
+ {
+  "nr": 100,
+  "name": "Elin Karlsson",
+  "rolle_key": "Verstärkung (Orc Troops)",
+  "einheit": "Orc Troops",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 1 Gaeste 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 3 Gaeste 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 5 Gaeste 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   }
+  ],
+  "slug": "figur-100"
+ }
+]

@@ -572,3 +572,27 @@ Profilwert am Tisch, Army-prüfen. „Was kann ich jetzt tun?“ Akten
 sichern / Bericht ohne Namen senden (Mission 4) / June und Mara decken.
 Sein Bericht zählt als Vorteil, wo Akten zählen — und als Schuld, wo
 Namen fehlen.
+
+
+---
+
+## Army-Stand (geprüft 2026-12-29)
+
+Listen: `band4/LISTEN.json`, 20 Listen (5 Missionen × PanO/ALEPH ×
+150/300), Prüfung `../LISTEN-PRUEFUNG-BAND45.md`. Echte Werte aus den
+lokalen offiziellen Army-Daten, nichts erfunden:
+
+- Mara Voss: Mission 1 Fusilier Lieutenant 10 Punkte, 0 SWC; Mission
+  2–4 ORC Troop Lieutenant 28 Punkte, 0 SWC, MULTI Rifle; Mission 5
+  Zivilistin, keine Spielfigur (Listen-Lieutenant: unbenannte
+  Verstärkung, Denis führt im Roman).
+- Denis Adeyemi: Fusilier Hacker 15 Punkte, 0,5 SWC. Lina Park:
+  Fusilierin 10 Punkte, 0 SWC, nur Mission 1–2.
+- Sela Armitage: Post-Humans Proxy Mk.2, 22 Punkte, 0,5 SWC, keine
+  Lieutenant-Option in der Army. Kian Osei: Naga Forward Observer,
+  25 Punkte, 0 SWC. Prisha Nair: Sophotect, 25 Punkte, 0 SWC.
+  DAK-7: keine Dakini in der aktuellen SSS-Armee, Dikpala Tacbot,
+  13 Punkte, 0 SWC. Milo Ferreira: Deva Lieutenant, 20 Punkte, 0 SWC,
+  Listen-Lieutenant der SSS.
+- Tomas, Selin, June, Ibarra und Braga: Zivilisten/Auto-Player, keine
+  eigenen Listenfiguren.

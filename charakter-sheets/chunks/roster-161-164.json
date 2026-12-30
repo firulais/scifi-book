@@ -1,0 +1,190 @@
+[
+ {
+  "nr": 161,
+  "name": "Emil Strandberg",
+  "rolle_key": "Verstärkung: Linie 2 (Firefly)",
+  "einheit": "Firefly",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 2 (Firefly)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 2 (Firefly)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 2 (Firefly)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 2 (Firefly)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 2 (Firefly)"
+   }
+  ],
+  "slug": "figur-161"
+ },
+ {
+  "nr": 162,
+  "name": "Ryo Fujita",
+  "rolle_key": "Verstärkung: Linie 2 (Tanuki, Keisotsu-Ersatz)",
+  "einheit": "Tanuki, Keisotsu-Ersatz",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 2 (Tanuki, Keisotsu-Ersatz)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 2 (Tanuki, Keisotsu-Ersatz)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 2 (Tanuki, Keisotsu-Ersatz)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 2 (Tanuki, Keisotsu-Ersatz)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 2 (Tanuki, Keisotsu-Ersatz)"
+   }
+  ],
+  "slug": "figur-162"
+ },
+ {
+  "nr": 163,
+  "name": "Teresa Almeida",
+  "rolle_key": "Verstärkung: Schwere Linie (Griffin)",
+  "einheit": "Griffin",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung: Schwere Linie (Griffin)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung: Schwere Linie (Griffin)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung: Schwere Linie (Griffin)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Kestrel 300",
+    "rolle_original": "Verstärkung: Schwere Linie (Griffin)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung: Schwere Linie (Griffin)"
+   }
+  ],
+  "slug": "figur-163"
+ },
+ {
+  "nr": 164,
+  "name": "Nils Bergström",
+  "rolle_key": "Verstärkung (Blade-Ops, Neoterran Unified Commando Regiment)",
+  "einheit": "Blade-Ops, Neoterran Unified Commando Regiment",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste"
+  ],
+  "vorkommen": [
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
+    "rolle_original": "Verstärkung (Blade-Ops, Neoterran Unified Commando Regiment)"
+   }
+  ],
+  "slug": "figur-164"
+ }
+]

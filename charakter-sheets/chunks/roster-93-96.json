@@ -1,0 +1,167 @@
+[
+ {
+  "nr": 93,
+  "name": "Luciana Prado",
+  "rolle_key": "Verstärkung (Locust, Clandestine Action Team)",
+  "einheit": "Locust, Clandestine Action Team",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 1 PanO 150",
+    "rolle_original": "Verstärkung (Locust, Clandestine Action Team)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
+    "rolle_original": "Verstärkung (Locust, Clandestine Action Team)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 PanO 150",
+    "rolle_original": "Verstärkung (Locust, Clandestine Action Team)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung (Locust, Clandestine Action Team)"
+   }
+  ],
+  "slug": "figur-093"
+ },
+ {
+  "nr": 94,
+  "name": "Miso (M-Drones)",
+  "rolle_key": "Verstärkung (M-Drones)",
+  "einheit": "M-Drones",
+  "kategorie": "shas",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung (M-Drones)"
+   }
+  ],
+  "slug": "figur-094"
+ },
+ {
+  "nr": 95,
+  "name": "Ithae",
+  "rolle_key": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)",
+  "einheit": "Malignos Shasvastii Deep Incursion Corps",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 1 Shasvastii 150",
+    "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 Shasvastii 150",
+    "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 Shasvastii 150",
+    "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 Shasvastii 150",
+    "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
+   }
+  ],
+  "slug": "figur-095"
+ },
+ {
+  "nr": 96,
+  "name": "Vera Lindt",
+  "rolle_key": "Verstärkung (Motorized Bounty Hunters)",
+  "einheit": "Motorized Bounty Hunters",
+  "kategorie": "nomad",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 PanO 150",
+    "rolle_original": "Verstärkung (Motorized Bounty Hunters)"
+   }
+  ],
+  "slug": "figur-096"
+ }
+]

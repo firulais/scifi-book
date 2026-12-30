@@ -1,0 +1,230 @@
+[
+ {
+  "nr": 157,
+  "name": "Hina Yamamoto",
+  "rolle_key": "Verstärkung: Fernkampf/Tarnung (Kurayami Ninja)",
+  "einheit": "Kurayami Ninja",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Fernkampf/Tarnung (Kurayami Ninja)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Fernkampf/Tarnung (Kurayami Ninja)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Fernkampf/Tarnung (Kurayami Ninja)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Fernkampf/Tarnung (Kurayami Ninja)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Fernkampf/Tarnung (Kurayami Ninja)"
+   }
+  ],
+  "slug": "figur-157"
+ },
+ {
+  "nr": 158,
+  "name": "Daiki Inoue",
+  "rolle_key": "Verstärkung: Hacker (Tanuki)",
+  "einheit": "Tanuki",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Hacker (Tanuki)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Hacker (Tanuki)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Hacker (Tanuki)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Hacker (Tanuki)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Hacker (Tanuki)"
+   }
+  ],
+  "slug": "figur-158"
+ },
+ {
+  "nr": 159,
+  "name": "Joana Freitas",
+  "rolle_key": "Verstärkung: Linie 1 (Fennec)",
+  "einheit": "Fennec",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 1 (Fennec)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 1 (Fennec)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 1 (Fennec)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 1 (Fennec)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung: Linie 1 (Fennec)"
+   }
+  ],
+  "slug": "figur-159"
+ },
+ {
+  "nr": 160,
+  "name": "Sakura Hayashi",
+  "rolle_key": "Verstärkung: Linie 1 (Senku, Keisotsu-Ersatz)",
+  "einheit": "Senku, Keisotsu-Ersatz",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 1 (Senku, Keisotsu-Ersatz)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 1 (Senku, Keisotsu-Ersatz)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 1 (Senku, Keisotsu-Ersatz)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 3 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Senku Troops)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 1 (Senku, Keisotsu-Ersatz)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
+    "rolle_original": "Verstärkung: Linie 1 (Senku, Keisotsu-Ersatz)"
+   }
+  ],
+  "slug": "figur-160"
+ }
+]

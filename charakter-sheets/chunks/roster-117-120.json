@@ -1,0 +1,176 @@
+[
+ {
+  "nr": 117,
+  "name": "Osshae",
+  "rolle_key": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)",
+  "einheit": "Shasvastii Tactical Dominance Special Wing Noctifers",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)"
+   }
+  ],
+  "slug": "figur-117"
+ },
+ {
+  "nr": 118,
+  "name": "Vornith",
+  "rolle_key": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)",
+  "einheit": "Shasvastii Tactical Dominance Special Wing Noctifers",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 2,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)"
+   }
+  ],
+  "slug": "figur-118"
+ },
+ {
+  "nr": 119,
+  "name": "Aino Korhonen",
+  "rolle_key": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)",
+  "einheit": "Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
+    "rolle_original": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
+    "rolle_original": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)"
+   }
+  ],
+  "slug": "figur-119"
+ },
+ {
+  "nr": 120,
+  "name": "Bruno Carvalho",
+  "rolle_key": "Verstärkung (Svalarheima Nisses)",
+  "einheit": "Svalarheima Nisses",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 1 Gaeste 150",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 4 Gaeste 150",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 4 Gaeste 150",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   }
+  ],
+  "slug": "figur-120"
+ }
+]

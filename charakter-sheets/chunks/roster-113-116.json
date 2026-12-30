@@ -1,0 +1,206 @@
+[
+ {
+  "nr": 113,
+  "name": "Nhaelis",
+  "rolle_key": "Verstärkung (Shasvastii Nox Troops)",
+  "einheit": "Shasvastii Nox Troops",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 2,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 Shasvastii 150",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   }
+  ],
+  "slug": "figur-113"
+ },
+ {
+  "nr": 114,
+  "name": "Vhaeron",
+  "rolle_key": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)",
+  "einheit": "Shasvastii Sabotage And Destruction Unit Caliban",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 Shasvastii 150",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 Shasvastii 150",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   }
+  ],
+  "slug": "figur-114"
+ },
+ {
+  "nr": 115,
+  "name": "Isshael",
+  "rolle_key": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)",
+  "einheit": "Shasvastii Sabotage And Destruction Unit Caliban",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 2,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 Shasvastii 150",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 Shasvastii 150",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   }
+  ],
+  "slug": "figur-115"
+ },
+ {
+  "nr": 116,
+  "name": "Thaevis",
+  "rolle_key": "Verstärkung (Shasvastii Seed-Soldiers)",
+  "einheit": "Shasvastii Seed-Soldiers",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 1 Shasvastii 150",
+    "rolle_original": "Verstärkung (Shasvastii Seed-Soldiers)"
+   }
+  ],
+  "slug": "figur-116"
+ }
+]

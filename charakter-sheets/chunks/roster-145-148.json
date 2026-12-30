@@ -1,0 +1,134 @@
+[
+ {
+  "nr": 145,
+  "name": "Ken Watanabe",
+  "rolle_key": "Verstärkung (Jizamurai Hanryodan)",
+  "einheit": "Jizamurai Hanryodan",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 3 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Jizamurai Hanryodan)"
+   }
+  ],
+  "slug": "figur-145"
+ },
+ {
+  "nr": 146,
+  "name": "Yuki Mori",
+  "rolle_key": "Verstärkung (Ninjas)",
+  "einheit": "Ninjas",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Ninjas)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Ninjas)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 2 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Ninjas)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 4 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Ninjas)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Ninjas)"
+   }
+  ],
+  "slug": "figur-146"
+ },
+ {
+  "nr": 147,
+  "name": "Sota Nakamura",
+  "rolle_key": "Verstärkung (Nokizaru Unit)",
+  "einheit": "Nokizaru Unit",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 1 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Nokizaru Unit)"
+   }
+  ],
+  "slug": "figur-147"
+ },
+ {
+  "nr": 148,
+  "name": "Static (Robio Aibōt)",
+  "rolle_key": "Verstärkung (Robio Aibōt)",
+  "einheit": "Robio Aibōt",
+  "kategorie": "jsa",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 2 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Robio Aibōt)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 5 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Robio Aibōt)"
+   }
+  ],
+  "slug": "figur-148"
+ }
+]

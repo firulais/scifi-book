@@ -1,0 +1,127 @@
+[
+ {
+  "nr": 153,
+  "name": "Kaito Suzuki",
+  "rolle_key": "Verstärkung (Yamabushi)",
+  "einheit": "Yamabushi",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Kestrel",
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung (Yamabushi)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 2 Kestrel 150",
+    "rolle_original": "Verstärkung (Yamabushi)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Yamabushi)"
+   }
+  ],
+  "slug": "figur-153"
+ },
+ {
+  "nr": 154,
+  "name": "Mango (Yáopú Pangguling)",
+  "rolle_key": "Verstärkung (Yáopú Pangguling)",
+  "einheit": "Yáopú Pangguling",
+  "kategorie": "jsa",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 1 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Yáopú Pangguling)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Yáopú Pangguling)"
+   }
+  ],
+  "slug": "figur-154"
+ },
+ {
+  "nr": 155,
+  "name": "Quill (Yáoxiè Lù Duān)",
+  "rolle_key": "Verstärkung (Yáoxiè Lù Duān)",
+  "einheit": "Yáoxiè Lù Duān",
+  "kategorie": "jsa",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Yáoxiè Lù Duān)"
+   }
+  ],
+  "slug": "figur-155"
+ },
+ {
+  "nr": 156,
+  "name": "Vesper (Yáoxiè Rui Shi)",
+  "rolle_key": "Verstärkung (Yáoxiè Rui Shi)",
+  "einheit": "Yáoxiè Rui Shi",
+  "kategorie": "jsa",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Yáoxiè Rui Shi)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 5 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Yáoxiè Rui Shi)"
+   }
+  ],
+  "slug": "figur-156"
+ }
+]

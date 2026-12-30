@@ -1,0 +1,118 @@
+[
+ {
+  "nr": 73,
+  "name": "Inês Carvalho",
+  "rolle_key": "Aquila Guard",
+  "einheit": "Aquila Guard",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Aquila Guard"
+   }
+  ],
+  "slug": "figur-073"
+ },
+ {
+  "nr": 74,
+  "name": "Pip (Fugazi Dronbot)",
+  "rolle_key": "Fugazi Dronbot",
+  "einheit": "Fugazi Dronbot",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Fugazi Dronbot"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Fugazi Dronbot"
+   }
+  ],
+  "slug": "figur-074"
+ },
+ {
+  "nr": 75,
+  "name": "Mule (Fugazi Dronbot)",
+  "rolle_key": "Fugazi Dronbot",
+  "einheit": "Fugazi Dronbot",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 2,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Fugazi Dronbot"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Fugazi Dronbot"
+   }
+  ],
+  "slug": "figur-075"
+ },
+ {
+  "nr": 76,
+  "name": "Echo (Mulebot)",
+  "rolle_key": "Mulebot",
+  "einheit": "Mulebot",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Mulebot"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Mulebot"
+   }
+  ],
+  "slug": "figur-076"
+ }
+]

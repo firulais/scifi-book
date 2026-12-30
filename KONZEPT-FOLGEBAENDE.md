@@ -314,3 +314,21 @@ von Anfang an, nicht erst nachträglich korrigieren:
   kein Ziel in einer Zone, jedes Ziel wer/Aktion/Wurf/erfüllt,
   kein geschenkter Punkt, Vorteile gleich, Karte = Text. Testspiel:
   Anfänger spielt die Mission ohne Rückfragen.
+
+## Fraktionen: Stand Band 1–5 (2026-12-30)
+
+Hauptfraktion / zweite Sicht bisher:
+- PanOceania – Band 1, 2, 3 (Gast), 4, 5
+- Combined Army: Shasvastii – Band 1
+- JSA / Shindenbutai – Band 2, Gegner Kestrel Colonial Force (PanO)
+- Nomads – Band 3
+- ALEPH / SSS – Band 4, 5
+
+Noch in keinem Band als Hauptfraktion:
+- Yu Jing – bisher nur Nebenfiguren, z. B. Zhou Wei, Mei-Lin
+- Haqqislam – bisher nur Nebenfiguren, z. B. Haddad
+- Ariadna – noch gar nicht
+- Tohaa – noch gar nicht
+- Combined Army außer Shasvastii – z. B. Morat, noch gar nicht
+- NA2 – Söldner wie Ikari Company, StarCo, Druze, Foreign Company, noch gar nicht
+- O-12 – bisher nur Nebenfigur Claire, keine eigene Sicht

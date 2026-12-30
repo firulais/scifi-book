@@ -1,0 +1,288 @@
+[
+ {
+  "nr": 125,
+  "name": "Sshauna",
+  "rolle_key": "Verstärkung (Tensho Experts)",
+  "einheit": "Tensho Experts",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung (Tensho Experts)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 Shasvastii 150",
+    "rolle_original": "Verstärkung (Tensho Experts)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 Shasvastii 150",
+    "rolle_original": "Verstärkung (Tensho Experts)"
+   }
+  ],
+  "slug": "figur-125"
+ },
+ {
+  "nr": 126,
+  "name": "Halo (Pathfinder Dronbot)",
+  "rolle_key": "Verstärkung: Beobachter (Pathfinder Dronbot)",
+  "einheit": "Pathfinder Dronbot",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Pathfinder Dronbot"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
+   }
+  ],
+  "slug": "figur-126"
+ },
+ {
+  "nr": 127,
+  "name": "Ithvar",
+  "rolle_key": "Verstärkung: Fernkampf (Haiduk)",
+  "einheit": "Haiduk",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung: Fernkampf (Haiduk)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung: Fernkampf (Haiduk)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung: Fernkampf (Haiduk)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung: Fernkampf (Haiduk)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung: Fernkampf (Haiduk)"
+   }
+  ],
+  "slug": "figur-127"
+ },
+ {
+  "nr": 128,
+  "name": "Maja Eriksen",
+  "rolle_key": "Verstärkung: Fernkampf (Nisse)",
+  "einheit": "Nisse",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Nisse"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
+    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
+    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
+    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
+    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
+   }
+  ],
+  "slug": "figur-128"
+ }
+]

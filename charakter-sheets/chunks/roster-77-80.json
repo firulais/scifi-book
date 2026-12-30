@@ -1,0 +1,168 @@
+[
+ {
+  "nr": 77,
+  "name": "Biscuit (Mulebot)",
+  "rolle_key": "Mulebot",
+  "einheit": "Mulebot",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 2,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Mulebot"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Mulebot"
+   }
+  ],
+  "slug": "figur-077"
+ },
+ {
+  "nr": 78,
+  "name": "Orbit ('Clipper' Dronbots)",
+  "rolle_key": "Verstärkung ('Clipper' Dronbots)",
+  "einheit": "'Clipper' Dronbots",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung ('Clipper' Dronbots)"
+   }
+  ],
+  "slug": "figur-078"
+ },
+ {
+  "nr": 79,
+  "name": "Sshaelith",
+  "rolle_key": "Verstärkung ('The Shrouded' Shasvastii Pioneer Corps)",
+  "einheit": "'The Shrouded' Shasvastii Pioneer Corps",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung ('The Shrouded' Shasvastii Pioneer Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung ('The Shrouded' Shasvastii Pioneer Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung ('The Shrouded' Shasvastii Pioneer Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung ('The Shrouded' Shasvastii Pioneer Corps)"
+   }
+  ],
+  "slug": "figur-079"
+ },
+ {
+  "nr": 80,
+  "name": "Mateo Ferreira",
+  "rolle_key": "Verstärkung (Bca Magistrates)",
+  "einheit": "Bca Magistrates",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "Kestrel",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 PanO 150",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 2 Kestrel 150",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 3 Kestrel 150",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 4 Kestrel 150",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 4 Gaeste 150",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   }
+  ],
+  "slug": "figur-080"
+ }
+]

@@ -1,0 +1,225 @@
+[
+ {
+  "nr": 101,
+  "name": "Diogo Martins",
+  "rolle_key": "Verstärkung (Orc Troops)",
+  "einheit": "Orc Troops",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 2,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 1 Gaeste 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 3 Gaeste 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 5 Gaeste 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   }
+  ],
+  "slug": "figur-101"
+ },
+ {
+  "nr": 102,
+  "name": "Sanna Laine",
+  "rolle_key": "Verstärkung (Paradiso Croc Men)",
+  "einheit": "Paradiso Croc Men",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 PanO 150",
+    "rolle_original": "Verstärkung (Paradiso Croc Men)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 PanO 150",
+    "rolle_original": "Verstärkung (Paradiso Croc Men)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 PanO 150",
+    "rolle_original": "Verstärkung (Paradiso Croc Men)"
+   }
+  ],
+  "slug": "figur-102"
+ },
+ {
+  "nr": 103,
+  "name": "Pedro Oliveira",
+  "rolle_key": "Verstärkung (Paradiso Croc Men)",
+  "einheit": "Paradiso Croc Men",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 2,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 PanO 150",
+    "rolle_original": "Verstärkung (Paradiso Croc Men)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 PanO 150",
+    "rolle_original": "Verstärkung (Paradiso Croc Men)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 PanO 150",
+    "rolle_original": "Verstärkung (Paradiso Croc Men)"
+   }
+  ],
+  "slug": "figur-103"
+ },
+ {
+  "nr": 104,
+  "name": "Pixel (Pathfinder Dronbots)",
+  "rolle_key": "Verstärkung (Pathfinder Dronbots)",
+  "einheit": "Pathfinder Dronbots",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "Kestrel",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 5 Kestrel 150",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   }
+  ],
+  "slug": "figur-104"
+ }
+]

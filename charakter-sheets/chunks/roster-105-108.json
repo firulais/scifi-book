@@ -1,0 +1,185 @@
+[
+ {
+  "nr": 105,
+  "name": "Comet (Pathfinder Dronbots)",
+  "rolle_key": "Verstärkung (Pathfinder Dronbots)",
+  "einheit": "Pathfinder Dronbots",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 2,
+  "teams": [
+   "Gaeste",
+   "Kestrel",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 5 Kestrel 150",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
+    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
+   }
+  ],
+  "slug": "figur-105"
+ },
+ {
+  "nr": 106,
+  "name": "Nudge (Peacemaker Armbots)",
+  "rolle_key": "Verstärkung (Peacemaker Armbots)",
+  "einheit": "Peacemaker Armbots",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Kestrel",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Peacemaker"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung (Peacemaker Armbots)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung (Peacemaker Armbots)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Peacemaker Armbots)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Kestrel 300",
+    "rolle_original": "Verstärkung (Peacemaker Armbots)"
+   }
+  ],
+  "slug": "figur-106"
+ },
+ {
+  "nr": 107,
+  "name": "Sable (R-Drones)",
+  "rolle_key": "Verstärkung (R-Drones)",
+  "einheit": "R-Drones",
+  "kategorie": "shas",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 Shasvastii 150",
+    "rolle_original": "Verstärkung (R-Drones)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 Shasvastii 150",
+    "rolle_original": "Verstärkung (R-Drones)"
+   }
+  ],
+  "slug": "figur-107"
+ },
+ {
+  "nr": 108,
+  "name": "Rook (Racerbots)",
+  "rolle_key": "Verstärkung (Racerbots)",
+  "einheit": "Racerbots",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 1 PanO 150",
+    "rolle_original": "Verstärkung (Racerbots)"
+   }
+  ],
+  "slug": "figur-108"
+ }
+]

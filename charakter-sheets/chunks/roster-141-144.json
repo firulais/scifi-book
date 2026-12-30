@@ -1,0 +1,192 @@
+[
+ {
+  "nr": 141,
+  "name": "Camila Duarte",
+  "rolle_key": "Verstärkung (Griffin Troops)",
+  "einheit": "Griffin Troops",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 4 Kestrel 150",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   }
+  ],
+  "slug": "figur-141"
+ },
+ {
+  "nr": 142,
+  "name": "Viktor Aas",
+  "rolle_key": "Verstärkung (Griffin Troops)",
+  "einheit": "Griffin Troops",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 2,
+  "teams": [
+   "Gaeste",
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 4 Kestrel 150",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   }
+  ],
+  "slug": "figur-142"
+ },
+ {
+  "nr": 143,
+  "name": "Haruka Ishida",
+  "rolle_key": "Verstärkung (Hatamoto Imperial Guard)",
+  "einheit": "Hatamoto Imperial Guard",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Hatamoto Imperial Guard)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Hatamoto Imperial Guard)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Hatamoto Imperial Guard)"
+   }
+  ],
+  "slug": "figur-143"
+ },
+ {
+  "nr": 144,
+  "name": "Rita Monteiro",
+  "rolle_key": "Verstärkung (Hetkari Shooters)",
+  "einheit": "Hetkari Shooters",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Hetkari Shooters)"
+   }
+  ],
+  "slug": "figur-144"
+ }
+]

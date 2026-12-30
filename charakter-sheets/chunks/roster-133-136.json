@@ -1,0 +1,279 @@
+[
+ {
+  "nr": 133,
+  "name": "Vhaelis",
+  "rolle_key": "Verstärkung: Nox 1",
+  "einheit": "Nox 1",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 1"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 1"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 1"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 1"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 1"
+   }
+  ],
+  "slug": "figur-133"
+ },
+ {
+  "nr": 134,
+  "name": "Ssaethun",
+  "rolle_key": "Verstärkung: Nox 2 (Forward Observer)",
+  "einheit": "Forward Observer",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 2 (Forward Observer)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 2 (Forward Observer)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 2 (Forward Observer)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 2 (Forward Observer)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung: Nox 2 (Forward Observer)"
+   }
+  ],
+  "slug": "figur-134"
+ },
+ {
+  "nr": 135,
+  "name": "Othaelis",
+  "rolle_key": "Verstärkung: Sanitäter (Med-Tech Obsidon)",
+  "einheit": "Med-Tech Obsidon",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung: Sanitäter (Med-Tech Obsidon)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung: Sanitäter (Med-Tech Obsidon)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung: Sanitäter (Med-Tech Obsidon)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung: Sanitäter (Med-Tech Obsidon)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung: Sanitäter (Med-Tech Obsidon)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 Shasvastii 150",
+    "rolle_original": "Verstärkung (Med-Tech Obsidon Medchanoids)"
+   }
+  ],
+  "slug": "figur-135"
+ },
+ {
+  "nr": 136,
+  "name": "Hanna Viklund",
+  "rolle_key": "Verstärkung: Sanitäter (Trauma-Doc)",
+  "einheit": "Trauma-Doc",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Kestrel",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Trauma-Doc"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 PanO 150",
+    "rolle_original": "Verstärkung ('Trauma-Docs')"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Kestrel 300",
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+   }
+  ],
+  "slug": "figur-136"
+ }
+]

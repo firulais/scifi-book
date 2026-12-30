@@ -145,3 +145,13 @@ Band 4/5: 4 Fassungen × 280 = 1120, nicht 1800.
 - Ausblenden: Bauer bindet nur geprüfte Bilder ein (`GEPRUEFTE_BILDER`), ungeprüfte `<figure>` entfallen in HTML und PDF. Roman4: 8 Bilder, andere drei Fassungen: 0 Abschnittsbilder, Titelbilder bleiben. PDFs neu gebaut (Band4 PanO 102 S., ALEPH 103 S.; Band5 PanO 110 S., ALEPH 112 S.).
 - Probe 8 Band4 PanO (§1,25,40,93,137,182,231,249) neu generiert, §25 und §137 nach Sichtprüfung einmal neu (ORC-Maßstab bzw. schwere Rüstung, Monitor dunkel). Register `bilder/REGISTER-BAND4-PANO-PROBE.md`, Kontaktbogen `bilder/probe-band4-pano/KONTAKTBOGEN-PROBE8.webp`.
 - Nächste Stufen erst nach Rinaldos Kontaktbogen-Abnahme: 2a Knoten Band4 PanO 50, 2b andere Fassungen 150, 2c Zweige 920.
+
+## Zukunftstechnik-Regel (Rinaldo 2026-12-29)
+Alle Szenenbilder: keine Gegenstände von heute, sondern Holo-Anzeigen,
+moderne Lampen, Drohnen, Zukunftstechnik. Selin-Referenzblatt im
+Infinity-Stil neu (`bilder/referenzen-band45/selin-referenzblatt-infinity.webp`):
+Stehkragen, asymmetrischer Verschluss, technische Nähte, Türkis/Orange,
+Comlog mit Holo-Display, Medizinscanner statt Stethoskop, funktionale Stiefel.
+
+## Stil
+Stilvorgaben Abend vergessen. Warm farbig lebendig gezeichnet Stimmung Geschichte, figur-02/19. Nur Selin Frau, Zhou Mann, Andrade 60, Vivian 50, Ithil erwachsen.

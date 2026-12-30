@@ -1,0 +1,168 @@
+[
+ {
+  "nr": 137,
+  "name": "Ithunor",
+  "rolle_key": "Verstärkung: Tarnung (Cadmus)",
+  "einheit": "Cadmus",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung: Tarnung (Cadmus)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung: Tarnung (Cadmus)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung: Tarnung (Cadmus)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung: Tarnung (Cadmus)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung: Tarnung (Cadmus)"
+   }
+  ],
+  "slug": "figur-137"
+ },
+ {
+  "nr": 138,
+  "name": "Drift ('Sierra' Dronbots)",
+  "rolle_key": "Verstärkung ('Sierra' Dronbots)",
+  "einheit": "'Sierra' Dronbots",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung ('Sierra' Dronbots)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 2 Kestrel 150",
+    "rolle_original": "Verstärkung ('Sierra' Dronbots)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
+    "rolle_original": "Verstärkung ('Sierra' Dronbots)"
+   }
+  ],
+  "slug": "figur-138"
+ },
+ {
+  "nr": 139,
+  "name": "Otto Lindholm",
+  "rolle_key": "Verstärkung (Blink Team)",
+  "einheit": "Blink Team",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 1 Kestrel 150",
+    "rolle_original": "Verstärkung (Blink Team)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 3 Kestrel 150",
+    "rolle_original": "Verstärkung (Blink Team)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung (Blink Team)"
+   }
+  ],
+  "slug": "figur-139"
+ },
+ {
+  "nr": 140,
+  "name": "Pepper (Bulleteer Armbots)",
+  "rolle_key": "Verstärkung (Bulleteer Armbots)",
+  "einheit": "Bulleteer Armbots",
+  "kategorie": "pano",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung (Bulleteer Armbots)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 5 Kestrel 150",
+    "rolle_original": "Verstärkung (Bulleteer Armbots)"
+   }
+  ],
+  "slug": "figur-140"
+ }
+]

@@ -668,3 +668,24 @@ Team-Kürzel: Band 1 `PanO` / `Shasvastii`; Band 2 `Kestrel` / `Shindenbutai`; B
 - [ ] Eigene Listen der Leser bleiben erlaubt; die 60 Listen sind Vorschläge, keine Pflicht.
 
 Offen danach: Link-Form am ersten echten Code prüfen, dann HTML/PDF-Einbau und Live-Prüfung.
+
+
+## Band 4 — No Orders / Band 5 — The Licence (Stand 2026-12-29)
+
+Gebaut und geprüft wie Band 1–3: je Band 5 Missionen × 2 Teams
+(PanO / ALEPH SSS) × 150/300 = 20 Listen, `band4/LISTEN.json` und
+`band5/LISTEN.json`, QR in HTML/PDF, Prüfung
+`LISTEN-PRUEFUNG-BAND45.md` (40/40 exakt am Limit, genau 1 Lieutenant
+je Liste, Roundtrip OK). Generator: `tools/army/listen_design_band45.py`.
+
+Kern Band 4 PanO: Mara Mission 1 Fusilier Lieutenant, Mission 2–4 ORC
+Troop Lieutenant, Mission 5 Zivilistin (keine Spielfigur, Denis führt,
+Listen-Lieutenant unbenannte Verstärkung); Denis Fusilier Hacker;
+Lina Fusilierin nur Mission 1–2. Kern Band 5 PanO: Mara Swiss Guard
+(keine Lieutenant-Option in der Army), Denis Fusilier Hacker, Anselm
+Riva Trauma-Doc, Vera Lindqvist ORC Troop Lieutenant (Listen-Lieutenant).
+Kern ALEPH SSS (Operations Subsection, 703) beide Bände: Sela Posthuman
+Proxy Mk.2 (keine Lieutenant-Option), Kian Naga, Prisha Sophotect,
+DAK-7 Dikpala (keine Dakini in der Armee), Milo Deva Lieutenant
+(Listen-Lieutenant). Zivilisten/Auto-Player ohne eigene Liste: Tomas,
+Selin, June/Lina-Cube, Ibarra, Braga, Noemi, Caspar, Elias Brandt.

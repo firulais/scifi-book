@@ -1,0 +1,112 @@
+[
+ {
+  "nr": 169,
+  "name": "Sven Holm",
+  "rolle_key": "Verstärkung: Linie 2 (Fusilier, Paramedic)",
+  "einheit": "Fusilier, Paramedic",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste"
+  ],
+  "vorkommen": [
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
+    "rolle_original": "Verstärkung: Linie 2 (Fusilier, Paramedic)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung: Linie 2 (Fusilier, Paramedic)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung: Linie 2 (Fusilier, Paramedic)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
+    "rolle_original": "Verstärkung: Linie 2 (Fusilier, Paramedic)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
+    "rolle_original": "Verstärkung: Linie 2 (Fusilier, Paramedic)"
+   }
+  ],
+  "slug": "figur-169"
+ },
+ {
+  "nr": 170,
+  "name": "Mariana Rocha",
+  "rolle_key": "Verstärkung: Schwere Linie (ORC)",
+  "einheit": "ORC",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste"
+  ],
+  "vorkommen": [
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
+    "rolle_original": "Verstärkung: Schwere Linie (ORC)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung: Schwere Linie (ORC)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung: Schwere Linie (ORC)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
+    "rolle_original": "Verstärkung: Schwere Linie (ORC)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
+    "rolle_original": "Verstärkung: Schwere Linie (ORC)"
+   }
+  ],
+  "slug": "figur-170"
+ }
+]

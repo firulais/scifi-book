@@ -1,0 +1,142 @@
+[
+ {
+  "nr": 149,
+  "name": "Aya Kobayashi",
+  "rolle_key": "Verstärkung (S.T.R.S. Tanuki  Team)",
+  "einheit": "S.T.R.S. Tanuki  Team",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Shindenbutai 300",
+    "rolle_original": "Verstärkung (S.T.R.S. Tanuki  Team)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "rolle_original": "Verstärkung (S.T.R.S. Tanuki  Team)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 5 Shindenbutai 150",
+    "rolle_original": "Verstärkung (S.T.R.S. Tanuki  Team)"
+   }
+  ],
+  "slug": "figur-149"
+ },
+ {
+  "nr": 150,
+  "name": "Ren Takahashi",
+  "rolle_key": "Verstärkung (Shizoku Kōgeki-Tai)",
+  "einheit": "Shizoku Kōgeki-Tai",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Shizoku Kōgeki-Tai)"
+   }
+  ],
+  "slug": "figur-150"
+ },
+ {
+  "nr": 151,
+  "name": "Lars Nyberg",
+  "rolle_key": "Verstärkung (Team Crux Father-Knights)",
+  "einheit": "Team Crux Father-Knights",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Kestrel"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung (Team Crux Father-Knights)"
+   }
+  ],
+  "slug": "figur-151"
+ },
+ {
+  "nr": 152,
+  "name": "Mei Tanaka",
+  "rolle_key": "Verstärkung (Tokusetsu Butai)",
+  "einheit": "Tokusetsu Butai",
+  "kategorie": "jsa",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Shindenbutai"
+  ],
+  "vorkommen": [
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Tokusetsu Butai)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 2 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Tokusetsu Butai)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 3 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Tokusetsu Butai)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 150,
+    "liste": "Band 2 Mission 4 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Tokusetsu Butai)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Tokusetsu Butai)"
+   }
+  ],
+  "slug": "figur-152"
+ }
+]

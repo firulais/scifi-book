@@ -1,0 +1,199 @@
+[
+ {
+  "nr": 121,
+  "name": "Linnea Strand",
+  "rolle_key": "Verstärkung (Svalarheima Nisses)",
+  "einheit": "Svalarheima Nisses",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 2,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 1 Gaeste 150",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 4 Gaeste 150",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 4 Gaeste 150",
+    "rolle_original": "Verstärkung (Svalarheima Nisses)"
+   }
+  ],
+  "slug": "figur-121"
+ },
+ {
+  "nr": 122,
+  "name": "André Fonseca",
+  "rolle_key": "Verstärkung (Swiss Guard)",
+  "einheit": "Swiss Guard",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Swiss Guard"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung (Swiss Guard)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Swiss Guard)"
+   }
+  ],
+  "slug": "figur-122"
+ },
+ {
+  "nr": 123,
+  "name": "Fable (T-Drones)",
+  "rolle_key": "Verstärkung (T-Drones)",
+  "einheit": "T-Drones",
+  "kategorie": "shas",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (T-Drones)"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 1 Shasvastii 150",
+    "rolle_original": "Verstärkung (T-Drones)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung (T-Drones)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 Shasvastii 150",
+    "rolle_original": "Verstärkung (T-Drones)"
+   }
+  ],
+  "slug": "figur-123"
+ },
+ {
+  "nr": 124,
+  "name": "Widget (Taigha Creatures)",
+  "rolle_key": "Verstärkung (Taigha Creatures)",
+  "einheit": "Taigha Creatures",
+  "kategorie": "shas",
+  "art": "creature",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 1 Shasvastii 150",
+    "rolle_original": "Verstärkung (Taigha Creatures)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 Shasvastii 150",
+    "rolle_original": "Verstärkung (Taigha Creatures)"
+   }
+  ],
+  "slug": "figur-124"
+ }
+]

@@ -1,0 +1,259 @@
+[
+ {
+  "nr": 81,
+  "name": "Sofia Lindqvist",
+  "rolle_key": "Verstärkung (Black A.I.R.)",
+  "einheit": "Black A.I.R.",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Kestrel",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 PanO 150",
+    "rolle_original": "Verstärkung (Black A.I.R.)"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 1 Kestrel 150",
+    "rolle_original": "Verstärkung (Black A.I.R.)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 3 Kestrel 150",
+    "rolle_original": "Verstärkung (Black A.I.R.)"
+   }
+  ],
+  "slug": "figur-081"
+ },
+ {
+  "nr": 82,
+  "name": "Anders Björk",
+  "rolle_key": "Verstärkung (Drummers, Mobile Support Section)",
+  "einheit": "Drummers, Mobile Support Section",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "Kestrel",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 1 Kestrel 150",
+    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Kestrel 300",
+    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
+    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
+    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
+   }
+  ],
+  "slug": "figur-082"
+ },
+ {
+  "nr": 83,
+  "name": "Tango (E-Drones)",
+  "rolle_key": "Verstärkung (E-Drones)",
+  "einheit": "E-Drones",
+  "kategorie": "shas",
+  "art": "drone",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung (E-Drones)"
+   }
+  ],
+  "slug": "figur-083"
+ },
+ {
+  "nr": 84,
+  "name": "Beatriz Rocha",
+  "rolle_key": "Verstärkung (Fennec Fusiliers)",
+  "einheit": "Fennec Fusiliers",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "Kestrel",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 1 PanO 150",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 PanO 150",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 1 Kestrel 150",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 2 Kestrel 150",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 3 Kestrel 150",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 4 Kestrel 150",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 1 Gaeste 150",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   }
+  ],
+  "slug": "figur-084"
+ }
+]

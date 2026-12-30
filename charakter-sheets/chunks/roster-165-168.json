@@ -1,0 +1,158 @@
+[
+ {
+  "nr": 165,
+  "name": "Marco Reyes",
+  "rolle_key": "Verstärkung (Coyotes, Recon And Maneuver Team)",
+  "einheit": "Coyotes, Recon And Maneuver Team",
+  "kategorie": "nomad",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Liste"
+  ],
+  "vorkommen": [
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Liste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Liste 300",
+    "rolle_original": "Verstärkung (Coyotes, Recon And Maneuver Team)"
+   }
+  ],
+  "slug": "figur-165"
+ },
+ {
+  "nr": 166,
+  "name": "Zoe Ferreira",
+  "rolle_key": "Verstärkung (Mobile Brigada)",
+  "einheit": "Mobile Brigada",
+  "kategorie": "nomad",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Liste"
+  ],
+  "vorkommen": [
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Liste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Liste 300",
+    "rolle_original": "Verstärkung (Mobile Brigada)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Liste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Liste 300",
+    "rolle_original": "Verstärkung (Mobile Brigada)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Liste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Liste 300",
+    "rolle_original": "Verstärkung (Mobile Brigada)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Liste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Liste 300",
+    "rolle_original": "Verstärkung (Mobile Brigada)"
+   }
+  ],
+  "slug": "figur-166"
+ },
+ {
+  "nr": 167,
+  "name": "Ivan Petrov",
+  "rolle_key": "Verstärkung (Moderators From Bakunin)",
+  "einheit": "Moderators From Bakunin",
+  "kategorie": "nomad",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Liste"
+  ],
+  "vorkommen": [
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Liste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 1 Liste 150",
+    "rolle_original": "Verstärkung (Moderators From Bakunin)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Liste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 2 Liste 150",
+    "rolle_original": "Verstärkung (Moderators From Bakunin)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Liste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 3 Liste 150",
+    "rolle_original": "Verstärkung (Moderators From Bakunin)"
+   },
+   {
+    "band": 3,
+    "mission": 4,
+    "team": "Liste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 4 Liste 150",
+    "rolle_original": "Verstärkung (Moderators From Bakunin)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Liste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 5 Liste 150",
+    "rolle_original": "Verstärkung (Moderators From Bakunin)"
+   }
+  ],
+  "slug": "figur-167"
+ },
+ {
+  "nr": 168,
+  "name": "Beatriz Lima",
+  "rolle_key": "Verstärkung (Zulú-Cobra, Recon And Special Intervention Group)",
+  "einheit": "Zulú-Cobra, Recon And Special Intervention Group",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste"
+  ],
+  "vorkommen": [
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
+    "rolle_original": "Verstärkung (Zulú-Cobra, Recon And Special Intervention Group)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung (Zulú-Cobra, Recon And Special Intervention Group)"
+   }
+  ],
+  "slug": "figur-168"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "nr": 89,
+  "name": "Jonas Lindberg",
+  "rolle_key": "Verstärkung (Fusiliers)",
+  "einheit": "Fusiliers",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 2,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Fusiliers)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 PanO 150",
+    "rolle_original": "Verstärkung (Fusiliers)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 2 Gaeste 150",
+    "rolle_original": "Verstärkung (Fusiliers)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 2 Gaeste 150",
+    "rolle_original": "Verstärkung (Fusiliers)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 5 Gaeste 150",
+    "rolle_original": "Verstärkung (Fusiliers)"
+   }
+  ],
+  "slug": "figur-089"
+ },
+ {
+  "nr": 90,
+  "name": "Marta Vieira",
+  "rolle_key": "Verstärkung (Helot Militia)",
+  "einheit": "Helot Militia",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 PanO 150",
+    "rolle_original": "Verstärkung (Helot Militia)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 5 PanO 150",
+    "rolle_original": "Verstärkung (Helot Militia)"
+   }
+  ],
+  "slug": "figur-090"
+ },
+ {
+  "nr": 91,
+  "name": "Vornath",
+  "rolle_key": "Verstärkung (Jayth Cutthroats, Shasvastii Independent Assault Group)",
+  "einheit": "Jayth Cutthroats, Shasvastii Independent Assault Group",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung (Jayth Cutthroats, Shasvastii Independent Assault Group)"
+   }
+  ],
+  "slug": "figur-091"
+ },
+ {
+  "nr": 92,
+  "name": "Elias Norberg",
+  "rolle_key": "Verstärkung (Karhu Special Group)",
+  "einheit": "Karhu Special Group",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Karhu Special Group)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 2 Gaeste 150",
+    "rolle_original": "Verstärkung (Karhu Special Group)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
+    "rolle_original": "Verstärkung (Karhu Special Group)"
+   }
+  ],
+  "slug": "figur-092"
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "nr": 109,
+  "name": "Ingrid Halvorsen",
+  "rolle_key": "Verstärkung (Redeye Close Air Support Squad)",
+  "einheit": "Redeye Close Air Support Squad",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 1 PanO 150",
+    "rolle_original": "Verstärkung (Redeye Close Air Support Squad)"
+   }
+  ],
+  "slug": "figur-109"
+ },
+ {
+  "nr": 110,
+  "name": "Tiago Ribeiro",
+  "rolle_key": "Verstärkung (Scarecrows Active Recon Group)",
+  "einheit": "Scarecrows Active Recon Group",
+  "kategorie": "pano",
+  "art": "human",
+  "kopie": 1,
+  "teams": [
+   "Gaeste",
+   "Kestrel",
+   "PanO"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
+    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
+    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 5 Kestrel 150",
+    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 3 Gaeste 150",
+    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 150,
+    "liste": "Band 3 Mission 5 Gaeste 150",
+    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
+   }
+  ],
+  "slug": "figur-110"
+ },
+ {
+  "nr": 111,
+  "name": "Othun",
+  "rolle_key": "Verstärkung (Shasvastii Airborne Infiltration Group Cadmus)",
+  "einheit": "Shasvastii Airborne Infiltration Group Cadmus",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Airborne Infiltration Group Cadmus)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Airborne Infiltration Group Cadmus)"
+   }
+  ],
+  "slug": "figur-111"
+ },
+ {
+  "nr": 112,
+  "name": "Ssaevor",
+  "rolle_key": "Verstärkung (Shasvastii Nox Troops)",
+  "einheit": "Shasvastii Nox Troops",
+  "kategorie": "shas",
+  "art": "alien",
+  "kopie": 1,
+  "teams": [
+   "Shasvastii"
+  ],
+  "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 150,
+    "liste": "Band 1 Mission 2 Shasvastii 150",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
+   }
+  ],
+  "slug": "figur-112"
+ }
+]

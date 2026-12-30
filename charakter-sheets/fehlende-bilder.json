@@ -1,0 +1,425 @@
+[
+ {
+  "nr": 77,
+  "name": "Biscuit (Mulebot)",
+  "einheit": "Mulebot",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-77-freizeit.webp",
+  "prompt_profil": "Knee-high quadruped cargo robot (Mulebot), boxy rectangular body in worn PanOceania blue and white panels, four sturdy mechanical legs with scuffed foot pads, single round green sensor eye on the front, one slightly bent antenna, faded orange paw-print sticker on the left flank, orange paracord bracelet tied around the antenna, cargo hatch on top, scratches and dust from long service, friendly stubborn character, no text, no logo.",
+  "freizeit": "Freizeit heißt für Biscuit Wartungsritual und Gesellschaft. Nach Dienstschluss sitzt die Crew in der Werkstatt oder im Aufenthaltsraum, Andrade reinigt seine Gelenke, Jonas bürstet Staub aus den Fußpolstern, und jemand stellt ihm eine Schale Wasser hin, die er nicht braucht, aber als Geste annimmt, indem er sich daneben ablegt. Er hört Musik mit, folgt Gesprächen mit langsamem Kopfdrehen und hat einen festen Platz beim Kartenspiel, wo er als Kartenhalter und Glücksbringer dient. Bei Ausflügen in die Stadt darf er mit, ohne Ladung, mit dem Armband an der Antenne; Kinder streicheln seine Flanke, und Andrade tut so, als wäre ihm das peinlich, während er stolz danebensteht."
+ },
+ {
+  "nr": 78,
+  "name": "Orbit ('Clipper' Dronbots)",
+  "einheit": "'Clipper' Dronbots",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-78-freizeit.webp",
+  "prompt_profil": "Heavy wheeled support dronbot platform ('Clipper'), matte blue-grey armored body with white PanOceania accents, four broad rugged wheels, round sensor head with a single amber eye lens on a rotating mount, dented flank with scorch marks, small hand-painted white orbit ring with a dot on the side, worn fabric ribbon tied near the sensor head, calm old guard-dog character, no text, no logo.",
+  "freizeit": "Freizeit ist bei Orbit das Wartungsritual am Abend: Quintela prüft die Antriebe, Sofia reinigt die Sensorlinse mit einem weichen Tuch, Aiko spielt ihm leise Musik über die Hallenlautsprecher vor, weil seine Protokolle bei bestimmten Frequenzen weniger Fehlmeldungen zeigen. Die Crew sitzt dann oft auf Kisten neben ihm, isst, trinkt und erzählt, und Orbit dreht den Kopf langsam von Sprecher zu Sprecher wie ein Zuhörer. An ruhigen Tagen darf er in den Hof rollen und die Sonne auf der Panzerung genießen; Kinder der Basisangehörigen malen mit Kreide Kreise um seine Räder, und niemand bringt es übers Herz, sie wegzuwischen, bevor der Regen kommt."
+ },
+ {
+  "nr": 81,
+  "name": "Sofia Lindqvist",
+  "einheit": "Black A.I.R.",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-81-freizeit.webp",
+  "prompt_profil": "Erwachsene Frau, 34 Jahre, groß und schlank-sehnig, aschblondes streng zurückgebundenes Haar, graugrüne Augen, schmale Narbe an linker Augenbraue, ruhiges nordisches Gesicht, schlichter Metallanhänger; in Dienstkleidung dunkle taktische Sanitäts-/Black-A.I.R.-Rüstung ohne Text und ohne Logo.",
+  "freizeit": "In der Freizeit kocht Sofia mit Elin zu aufwendige Gerichte aus wenigen Zutaten, hört alte schwedische Chormusik und geht mit Maja und deren Sohn in Parks, wo sie erstaunlich geduldig Drachen steigen lässt. Mit Braga und Andrade spielt sie Karten, mit Ibarra geht sie morgens schwimmen, und allein restauriert sie mechanische Uhren, weil Zahnräder wenigstens ehrlich zeigen, warum sie stehen. Sie trägt dann weiche Wollpullover, dunkle Jeans und abgetragene Stiefel, das Haar offen, ohne Waffe und ohne Rüstung, und wirkt zum ersten Mal nicht wie jemand, der auf einen Alarm wartet."
+ },
+ {
+  "nr": 82,
+  "name": "Anders Björk",
+  "einheit": "Drummers, Mobile Support Section",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-82-freizeit.webp",
+  "prompt_profil": "Erwachsener Mann, 41 Jahre, untersetzt und kräftig, kurz geschorenes dunkelblondes Haar, graumelierter Bart, wettergegerbte Haut, leicht schiefe ehemals gebrochene Nase, warme müde Augen; in Dienstkleidung schwere mobile Unterstützungs-Rüstung der Drummers ohne Text und ohne Logo, Werkzeugdetails.",
+  "freizeit": "In der Freizeit repariert Anders mit Jussi und Marta alte Motorräder, kocht für Freunde zu große Portionen Eintopf und geht mit Aino in die Sauna, wo endlich niemand etwas von ihm will. Mit Braga spielt er Darts, mit Andrade hört er alte Rockmusik in der Werkstatt, und mit Lumi besucht er Technikmuseen, in denen er jede Maschine kommentiert, bis sie lachend die Augen verdreht. Er trägt dann karierte Hemden, abgewetzte Hosen und schwere Schuhe, ohne Waffe und ohne Rüstung, den Bart ungepflegt und die Hände endlich einmal nur schmutzig von freiwilliger Arbeit."
+ },
+ {
+  "nr": 83,
+  "name": "Tango (E-Drones)",
+  "einheit": "E-Drones",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-83-freizeit.webp",
+  "prompt_profil": "Erwachsen wirkende Shasvastii-E-Drone als Maschine, schlanker insektenhafter Körper, dunkle fast organische Panzerung, mehrere feine Gliedmaßen, beweglicher Sensorenkopf, kleine Kerbe an linker Panzerplatte, fremdartig und elegant, kein Text, kein Logo, keine menschliche Figur.",
+  "freizeit": "Freizeit bedeutet für Tango Wartungsrituale mit der Crew: Ssael prüft ihre Reaktionen in ruhigen Sequenzen, Kharvok reinigt Gelenke und Sensoren, und Foxtrott steht daneben, während kleine Testbewegungen fast wie ein Spiel wirken. In der Bucht darf Tango ohne Einsatzdruck ihre Gliedmaßen strecken, Sensoren auf wechselnde Lichtmuster richten und auf die vertrauten Geräusche der Crew reagieren. Sie trägt keine Waffe im Ruhezustand und keine zusätzliche Rüstung, nur ihre dunkle Panzerung, die Kerbe an der Seite und die stille Aufmerksamkeit einer Maschine, die ihre Leute kennt."
+ },
+ {
+  "nr": 84,
+  "name": "Beatriz Rocha",
+  "einheit": "Fennec Fusiliers",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-84-freizeit.webp",
+  "prompt_profil": "Erwachsene Frau, 29 Jahre, mittelgroß und drahtig, dunkelbraunes geflochtenes Haar, olivfarbene Haut, lebhafte braune Augen, selbstbewusstes Grinsen, verblasst rotes geflochtenes Armband; in Dienstkleidung leichte Fennec-Fusilier-Rüstung ohne Text und ohne Logo.",
+  "freizeit": "In der Freizeit tanzt Beatriz mit Inês in kleinen Bars, kocht mit Teresa zu große Familienessen und spielt mit Tiago und Rafael Straßenfußball, bei dem niemand schont, nur weil sie im Dienst ist. Mit Leonor und Ana geht sie auf Märkte, mit Andrade hört sie Musik und streitet über alte Filme, und allein läuft sie morgens am Wasser entlang, bis ihr Kopf endlich leer ist. Sie trägt dann bunte Kleider oder Shorts und weite Hemden, das Haar offen, ohne Waffe und ohne Rüstung, und lacht so laut, dass man fast vergisst, wie wachsam sie bleibt."
+ },
+ {
+  "nr": 85,
+  "name": "Tomás Almeida",
+  "einheit": "Fireflies Clandestine Demo Squad",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-85-freizeit.webp",
+  "prompt_profil": "36-year-old Portuguese man, olive skin, dark curly hair greying at the temples, short stubble beard, calm brown eyes, old burn scar on left forearm, lean build, quiet thoughtful expression",
+  "freizeit": "In der Freizeit kocht Tomás für andere, am liebsten Bacalhau nach dem Rezept seiner Mutter, und lädt dazu Freya Nilsen und Rafael Costa in die kleine Gemeinschaftsküche der Unterkunft ein, wo beide mehr essen, als sie zugeben. Mit Beatriz und Leonor geht er, wenn er zuhause ist, an den Fluss, wo Leonor Steine flitscht und er so tut, als könne er es besser. Er trägt dann eine ausgewaschene dunkelgrüne Strickjacke über einem weißen Hemd, die Ärmel hochgekrempelt, sodass die Brandnarbe sichtbar ist. Sein Hobby ist das Restaurieren alter mechanischer Uhren, weil in ihnen alles zählt, nichts explodiert und man jeden Fehler rückgängig machen kann."
+ },
+ {
+  "nr": 86,
+  "name": "Freya Nilsen",
+  "einheit": "Fireflies Clandestine Demo Squad",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-86-freizeit.webp",
+  "prompt_profil": "29-year-old Norwegian woman, tall athletic build, very pale skin with freckles across nose and shoulders, ice-blue eyes, platinum blonde hair in a long braid, two stiff fingers on right hand, direct confident expression",
+  "freizeit": "Freya klettert in der Freizeit an künstlichen Wänden und, wenn es die Station erlaubt, an echten Felsen, am liebsten mit Rafael Costa, der ihr sichert und dabei ununterbrochen redet. Mit Tomás Almeida isst sie in der Gemeinschaftsküche und lässt sich von ihm bekochen, was sie mit selbst gebackenem, meist zu hartem Brot vergilt. Sie trägt dann eine rote Fleecejacke über einem grauen Wollpullover und ihre Haare offen, was sie zehn Jahre jünger wirken lässt. Ihr stilles Hobby ist Stricken – Schals für ihre Freundinnen, nie für sich selbst –, weil es die steifen Finger beweglich hält und weil niemand einer Sprengspezialistin glaubt, dass sie es tut."
+ },
+ {
+  "nr": 87,
+  "name": "Rafael Costa",
+  "einheit": "Fireflies Clandestine Demo Squad",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-87-freizeit.webp",
+  "prompt_profil": "41-year-old Brazilian-descended man from Neoterra, broad muscular build, brown skin, shaved head, thick black beard with grey streaks, warm brown eyes, wide easy smile",
+  "freizeit": "Rafael kocht in der Freizeit selten, isst aber leidenschaftlich, am liebsten bei Tomás Almeida in der Gemeinschaftsküche, wo er Freya Nilsens hartes Brot lobt, als wäre es eine Delikatesse. Er sichert Freya beim Klettern, spielt mit den jüngeren Soldaten Karten um kleine Einsätze und verliert absichtlich, wenn jemand einen schlechten Tag hatte. Er trägt dann ein buntes, offenes Hemd über einem weißen T-Shirt und eine abgetragene Jeans, dazu immer den Löffel in der Hosentasche. Sein Hobby ist die Gitarre, die er besser spielt, als er zugibt; Camila sagt, er habe sie geheiratet, weil er für sie gesungen habe, und er widerspricht nur, um sie es noch einmal sagen zu hören."
+ },
+ {
+  "nr": 88,
+  "name": "Clara Mendes",
+  "einheit": "Fusiliers",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-88-freizeit.webp",
+  "prompt_profil": "26-year-old Portuguese-descended woman from Varuna, slim wiry athletic build, tanned skin, dark brown wavy shoulder-length hair, green eyes, small mole at left corner of mouth, dry-humoured alert expression",
+  "freizeit": "In der Freizeit schwimmt Clara, wo immer es Wasser gibt, am liebsten früh morgens mit Joana, bevor der Dienst beginnt, und danach frühstücken sie in der Kantine, als wäre es ein Café auf Varuna. Mit Kameradinnen und Kameraden aus der Linie spielt sie Karten, geht in die kleine Bar der Unterkunft und tanzt schlecht und gern. Sie trägt dann ein schlichtes olivgrünes T-Shirt, eine helle Leinenhose und das Haar offen, das geflochtene Band immer am Handgelenk. Ihr Hobby ist das Sammeln von Hafenpostkarten aus jeder Station, auf der sie war; die Sammlung klebt über dem Bett und wächst langsamer, als sie möchte – ein gutes Zeichen, sagt Joana."
+ },
+ {
+  "nr": 93,
+  "name": "Luciana Prado",
+  "einheit": "Locust, Clandestine Action Team",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-93.webp",
+  "prompt_profil": "Luciana Prado, 34-jährige brasilianische Frau aus São Paulo, mittelgroß und sehnig-athletisch, olivbraune Haut, dunkelbraune Augen, schmale Narbe am linken Kiefer, schwarzes Haar eng geflochten, ruhiger, wachsam-freundlicher Ausdruck. Dienst: dunkle, matte Tarn- und Einsatzrüstung eines verdeckten Locust-Teams von PanOceania in Anthrazit, Tiefblau und gedecktem Oliv, schlanke Silhouette, Tarnkapuze und Sensorik, keine Logos, kein Text. Zivil: dunkelgrünes Leinenkleid oder Jeans mit hellem Hemd, Haar locker oder geflochten, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.",
+  "freizeit": "In ihrer freien Zeit kocht Luciana für andere, am liebsten langsam und zu viel, mit Musik aus ihrer Heimat, einem Glas Wein für die Gäste und Wasser für sich, wenn am nächsten Tag Dienst ist. Sie geht mit Sofia Almeida und Rafael Costa auf Märkte, streitet freundlich über Gewürze, kauft Blumen für ihre Wohnung und trägt dann ein schlichtes, dunkelgrünes Leinenkleid oder Jeans und ein weiches, helles Hemd, ganz ohne Waffe und Rüstung. Ihr Kreis ist klein: die Schwestern per Videoanruf, die Kartografin bei langen Spaziergängen und Spätvorstellungen im Kino, dazu ein paar Kollegen, die wissen, wann man nicht fragt. Als Hobby repariert sie alte mechanische Uhren, weil deren Fehler ehrlich sind und sich mit Geduld beheben lassen. Manchmal sitzt sie einfach auf dem Balkon, barfuß, mit Tee, und übt, nichts zu beobachten."
+ },
+ {
+  "nr": 94,
+  "name": "Miso (M-Drones)",
+  "einheit": "M-Drones",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-94.webp",
+  "prompt_profil": "Miso, einzelne schwebende M-Drohne der Shasvastii, etwa kindskopfgroß, dunkles chitinartig segmentiertes Gehäuse in Anthrazit und Tiefviolett, Kranz feiner Sensorfäden, ein bernsteinfarben glimmendes Hauptauge, ein helleres repariertes Gehäusesegment, kleine dunkle Perle mit feinem Draht am Gehäuse befestigt. Maschine, kein Mensch, keine Arme, kein Gesicht. Infinity-inspirierter Sci-Fi-Stil, fotorealistisch-cinematisch, Hochformat, kein Text, keine Logos.",
+  "freizeit": "Misos Freizeit ist das Wartungsritual mit ihrer Crew: Nach dem Einsatz schwebt sie in ihre warme Ladebucht, die Betreuerin entwirrt ihre Sensorfäden, reinigt das Hauptauge mit einem weichen Tuch und prüft jedes Segment, während Kharvok daneben sitzt und so tut, als lese er Berichte. Manchmal darf Miso in der ruhigen Halle frei schweben, folgt Lichtflecken, umkreist die Schwesterdrohnen Faden, Echo und Punkt und übt Formationen, die niemand angeordnet hat. Die Crew spielt dann ein Spiel, bei dem sie ihr kleine, glänzende Gegenstände verstecken und wetten, wie schnell sie sie findet; Miso gewinnt immer und summt dabei tiefer. Ohne Waffe, ohne Rüstung, nur Maschine und ihre Leute: Das ist für sie so etwas wie ein Feierabend."
+ },
+ {
+  "nr": 95,
+  "name": "Ithae",
+  "einheit": "Malignos Shasvastii Deep Incursion Corps",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-95.webp",
+  "prompt_profil": "Ithae, erwachsener Shasvastii-Alien, hochgewachsen und schlank, glatte blassgraue bis leicht violett schimmernde Haut, lange Glieder, große dunkle Augen, schmales maskenhaft ruhiges Gesicht mit feinen Linien an Schläfen und Kiefer, lautlose, elegante Haltung. Dienst: dunkle, organisch-segmentierte Tarnrüstung des Malignos Deep Incursion Corps in Anthrazit, Tiefviolett und gedecktem Grün, schlanke Silhouette, Tarn- und Sensorelemente, keine Logos, kein Text. Zivil: schlichtes dunkles eng anliegendes Gewand, keine Waffe, keine Rüstung. Erwachsener Alien, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.",
+  "freizeit": "Ithaes Freizeit ist still: Er sitzt mit Vaelith, Nimae und Othae in einem abgedunkelten Raum, teilt ein einfaches, warmes Getränk, das für Menschen bitter und fremd schmecken würde, und hört zu, wie die Jüngeren von Dingen sprechen, die er längst nicht mehr erwartet. Er trägt dann keine Rüstung und keine Waffe, sondern ein schlichtes, dunkles, eng anliegendes Gewand aus weichem Material, das seine lange Silhouette betont, ohne sie zu schmücken. Sein Hobby, wenn man es so nennen will, ist das Schnitzen winziger, abstrakter Formen aus dunklem Material, Geduldsspiele für Hände, die sonst nur Waffen und Sensoren halten. Manchmal steht er lange an einem Aussichtsfenster, sieht in die Sterne und übt, an nichts zu denken, was Deckung braucht. Nimae setzt sich dann schweigend daneben, und das genügt."
+ },
+ {
+  "nr": 96,
+  "name": "Vera Lindt",
+  "einheit": "Motorized Bounty Hunters",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-96.webp",
+  "prompt_profil": "Vera Lindt, 38-jährige Nomaden-Frau, groß und kräftig gebaut, hellbraune wettergegerbte Haut, graugrüne Augen, schief verheilte gebrochene Nase, dunkelblondes Haar im praktischen Zopf, direktes, lachbereites Gesicht mit Narben. Dienst: motorisierte Kopfgeldjägerin mit leichter, abgewetzter Einsatzrüstung in Sand, Anthrazit und Rostrot, Helm in der Hand oder aufgesetzt, schweres Sci-Fi-Motorrad, keine Logos, kein Text. Zivil: abgewetzte Lederjacke, schlichtes Hemd, Jeans und Stiefel, Haar offen oder im Zopf, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.",
+  "freizeit": "In ihrer Freizeit schraubt Vera mit Petra Voss und Jonas Feld an Motorrädern, hört laute, alte Musik, trinkt dunkles Bier und erzählt Geschichten, bei denen Emil Rado die übertriebenen Stellen still korrigiert. Sie trägt dann eine abgewetzte Lederjacke über einem schlichten Hemd, Jeans und Stiefel, keine Waffe und keine Rüstung, das Haar offen oder im Zopf, und wirkt zum ersten Mal seit Tagen nicht wie eine Jägerin, sondern wie eine Frau, die einfach gern fährt. Ihr Kreis sind die Fahrer und Mechaniker der Nomaden, ein paar PanO-Kollegen, die sie respektieren, und per Video ihre Mutter und ihre Tochter, denen sie die Welt zeigt, die sie gerade durchquert. Als Hobby sammelt sie Straßenkarten fremder Orte und markiert darauf, wo sie einmal gegessen, geschlafen oder jemanden laufen lassen hat. Manchmal fährt sie ohne Ziel los, nur um den Wind zu spüren und an nichts zu denken, das einen Preis hat."
+ },
+ {
+  "nr": 97,
+  "name": "Henrik Dahl",
+  "einheit": "Neoterra Bolts",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-97-freizeit.webp",
+  "prompt_profil": "Henrik Dahl, 34-jähriger Mann von Neoterra, groß und drahtig, hellblondes kurz geschorenes Haar, wettergegerbte helle Haut, schmale Narbe über der linken Augenbraue, graublaue Augen, ruhiger, entschlossener Ausdruck; in Dienstkleidung/Rüstung der Neoterra Bolts im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß, kein Text, kein Logo.",
+  "freizeit": "In seiner Freizeit repariert Henrik alte Fahrräder und mechanische Uhren in einer Gemeinschaftswerkstatt nahe seiner Wohnung, meist mit Lise, die daneben Karten von Küstenlinien zeichnet, die es so nicht mehr gibt. Mit Freja und seinem Neffen geht er sonntags auf Märkte, trägt die Einkäufe und lässt sich von einem Achtjährigen erklären, welche Modellschiffe angeblich fliegen können. Sein Freundeskreis ist klein: Jonas Lind, zwei ehemalige Bolts und ein Koch namens Emil, der behauptet, Henrik könne nur Suppe und Schweigen. Er trägt dann ausgewaschene Hemden, eine braune Cordhose und Stiefel, die schon bessere Jahre gesehen haben – keine Uniform, keine Waffe, nur ein Mann, der mit öligen Händen Kaffee trinkt und endlich einmal nichts sichern muss."
+ },
+ {
+  "nr": 98,
+  "name": "Ana Beatriz Sousa",
+  "einheit": "Nøkken, Special Intervention And Recon Team",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-98-freizeit.webp",
+  "prompt_profil": "Ana Beatriz Sousa, 29-jährige Frau portugiesischer Herkunft, klein und athletisch, dunkelbraunes glattes streng zurückgebundenes Haar, olivfarbene Haut, dunkle wache Augen, schmales Gesicht, kleine Lücke zwischen den Schneidezähnen; in leichter Aufklärungs-Rüstung der Nøkken im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß mit maritimen Details, kein Text, kein Logo.",
+  "freizeit": "In ihrer Freizeit schwimmt Ana im offenen Wasser, morgens, wenn die Küste noch leer ist, oft mit Clara, die danach Proben sortiert, während Ana in ein Handtuch gewickelt Kaffee trinkt und so tut, als friere sie nicht. Mit Rafael und Freunden aus der Tauchschule kocht sie Fischgerichte nach Rezepten ihrer Großmutter, spielt Gitarre, schlecht und gern, und verliert beim Kartenspiel mit Absicht nie. Ihr Kreis besteht aus Clara, Rafael, zwei ehemaligen Ausbildungskameradinnen und der Bäckerin unter ihrer Wohnung, die sie zur Familie zählt, ob sie will oder nicht. Zivil trägt sie weite Leinenhemden, dunkle Shorts oder lange Röcke, Sandalen und das blaue Armband – keine Waffe, keine Rüstung, nur Salz auf der Haut und endlich kein Zeitdruck."
+ },
+ {
+  "nr": 99,
+  "name": "Miguel Santos",
+  "einheit": "Nøkken, Special Intervention And Recon Team",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-99-freizeit.webp",
+  "prompt_profil": "Miguel Santos, 31-jähriger Mann von Acontecimento, mittelgroß und sehnig, kurz geschnittenes schwarzes Haar, braune Haut, dichter Bartschatten, dunkle ruhige Augen, Narbe am linken Unterarm; in leichter Aufklärungs-Rüstung der Nøkken im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß mit maritimen Details, kein Text, kein Logo.",
+  "freizeit": "In seiner Freizeit pflegt Miguel seine Pflanzen, kocht für Dona Fatima und Joana, wenn sie zu Besuch ist, und repariert in einer kleinen Werkstatt alte Bootsmotoren, die Freunde ihm bringen, weil er angeblich alles wieder zum Laufen bekommt. Mit Ana geht er schwimmen oder essen, wobei sie bestellt und er bezahlt und beide so tun, als sei das ein faires System. Sein Kreis ist warm und unspektakulär: Joana, Dona Fatima, Ana, zwei alte Taucherfreunde und ein Nachbar, der Schach spielt und jedes Mal gewinnt. Zivil trägt Miguel offene Hemden, Jeans, abgetragene Schuhe und den Lotsenschlüssel unter dem Stoff – keine Waffe, keine Rüstung, nur ein Mann, der auf einem Balkon sitzt, Pflanzen gießt und dem Hafen zuhört."
+ },
+ {
+  "nr": 100,
+  "name": "Elin Karlsson",
+  "einheit": "Orc Troops",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-100-freizeit.webp",
+  "prompt_profil": "Elin Karlsson, 38-jährige Frau schwedischer Herkunft von Neoterra, groß und kräftig, aschblondes Haar in festem Zopf, helle Haut mit Sommersprossen, grüne Augen, leicht schief verheilte gebrochene Nase; in schwerer Rüstung der Orc Troops im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß, kein Text, kein Logo.",
+  "freizeit": "In ihrer Freizeit arbeitet Elin mit Sara im Garten einer Schrebergartenanlage, trägt Erde, repariert Zäune und lässt sich von Kapten, der Katze, bei der Heimkehr ignorieren. Mit Nils und seiner Familie geht sie im Winter Schlittschuhlaufen, wobei sie erstaunlich elegant ist und ihre Patentochter auf den Schultern trägt, als wäre sie leicht wie Schnee. Ihr Kreis besteht aus Sara, Nils, Viktor Hale, zwei ehemaligen Orcs und einer Nachbarin, die Kuchen bringt und nie nach dem Dienst fragt. Sie liest historische Romane, hört alte schwedische Lieder und trägt zivil weite Pullover, Jeans und schwere Stiefel – keine Waffe, keine Rüstung, nur eine große Frau mit einer Tasse Kaffee, die endlich einmal nichts halten muss außer Saras Hand."
+ },
+ {
+  "nr": 109,
+  "name": "Ingrid Halvorsen",
+  "einheit": "Redeye Close Air Support Squad",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-109.webp",
+  "prompt_profil": "38-year-old Norwegian woman, tall and lean, pale skin, ash-blonde hair in a strict braid, grey-green eyes, narrow scar above left eyebrow, calm weathered face, no makeup",
+  "freizeit": "Abseits des Dienstes trägt Ingrid ausgewaschene Wollpullover, dunkle Jeans und Stiefel, die schon drei Garnisonen überlebt haben, und geht mit Petra und Tomas in eine kleine Sauna am Rand des Stützpunkts, wo geschwiegen, geschwitzt und danach schweigend Bier getrunken wird. Sie rudert, wenn sie Wasser findet, schnitzt grobe Holzfiguren, die sie nie jemandem zeigt, und kocht für ihren Kreis Fischsuppe nach dem Rezept ihrer Mutter – immer zu salzig, immer mit der Bemerkung, so müsse das sein. An freien Abenden sitzt sie mit Alina und einem Stapel alter Seekarten in der Kantine und lässt sich von der Jüngeren von deren Familie erzählen, als wäre das eine fremde, beneidenswerte Welt."
+ },
+ {
+  "nr": 109,
+  "name": "Ingrid Halvorsen",
+  "einheit": "Redeye Close Air Support Squad",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-109.webp",
+  "prompt_profil": "38-year-old Norwegian woman, tall and lean, pale skin, ash-blonde hair in a strict braid, grey-green eyes, narrow scar above left eyebrow, calm weathered face, no makeup",
+  "freizeit": "Abseits des Dienstes trägt Ingrid ausgewaschene Wollpullover, dunkle Jeans und Stiefel, die schon drei Garnisonen überlebt haben, und geht mit Petra und Tomas in eine kleine Sauna am Rand des Stützpunkts, wo geschwiegen, geschwitzt und danach schweigend Bier getrunken wird. Sie rudert, wenn sie Wasser findet, schnitzt grobe Holzfiguren, die sie nie jemandem zeigt, und kocht für ihren Kreis Fischsuppe nach dem Rezept ihrer Mutter – immer zu salzig, immer mit der Bemerkung, so müsse das sein. An freien Abenden sitzt sie mit Alina und einem Stapel alter Seekarten in der Kantine und lässt sich von der Jüngeren von deren Familie erzählen, als wäre das eine fremde, beneidenswerte Welt."
+ },
+ {
+  "nr": 109,
+  "name": "Ingrid Halvorsen",
+  "einheit": "Redeye Close Air Support Squad",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-109-freizeit.webp",
+  "prompt_profil": "38-year-old Norwegian woman, tall and lean, pale skin, ash-blonde hair in a strict braid, grey-green eyes, narrow scar above left eyebrow, calm weathered face, no makeup",
+  "freizeit": "Abseits des Dienstes trägt Ingrid ausgewaschene Wollpullover, dunkle Jeans und Stiefel, die schon drei Garnisonen überlebt haben, und geht mit Petra und Tomas in eine kleine Sauna am Rand des Stützpunkts, wo geschwiegen, geschwitzt und danach schweigend Bier getrunken wird. Sie rudert, wenn sie Wasser findet, schnitzt grobe Holzfiguren, die sie nie jemandem zeigt, und kocht für ihren Kreis Fischsuppe nach dem Rezept ihrer Mutter – immer zu salzig, immer mit der Bemerkung, so müsse das sein. An freien Abenden sitzt sie mit Alina und einem Stapel alter Seekarten in der Kantine und lässt sich von der Jüngeren von deren Familie erzählen, als wäre das eine fremde, beneidenswerte Welt."
+ },
+ {
+  "nr": 110,
+  "name": "Tiago Ribeiro",
+  "einheit": "Scarecrows Active Recon Group",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-110.webp",
+  "prompt_profil": "31-year-old Portuguese man, medium height, wiry build, olive-brown skin, short black curly hair, dark observant eyes, easy smile with tired lines around the eyes, light stubble",
+  "freizeit": "In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Ana Beatriz auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Ana Beatriz auslachen, bis alle mitsingen."
+ },
+ {
+  "nr": 110,
+  "name": "Tiago Ribeiro",
+  "einheit": "Scarecrows Active Recon Group",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-110.webp",
+  "prompt_profil": "31-year-old Portuguese man, medium height, wiry build, olive-brown skin, short black curly hair, dark observant eyes, easy smile with tired lines around the eyes, light stubble",
+  "freizeit": "In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Ana Beatriz auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Ana Beatriz auslachen, bis alle mitsingen."
+ },
+ {
+  "nr": 110,
+  "name": "Tiago Ribeiro",
+  "einheit": "Scarecrows Active Recon Group",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-110-freizeit.webp",
+  "prompt_profil": "31-year-old Portuguese man, medium height, wiry build, olive-brown skin, short black curly hair, dark observant eyes, easy smile with tired lines around the eyes, light stubble",
+  "freizeit": "In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Ana Beatriz auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Ana Beatriz auslachen, bis alle mitsingen."
+ },
+ {
+  "nr": 111,
+  "name": "Othun",
+  "einheit": "Shasvastii Airborne Infiltration Group Cadmus",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-111.webp",
+  "prompt_profil": "adult Shasvastii alien, slender almost fragile build, grey-green finely textured skin, large dark eyes without visible pupils, long slender fingers, elongated head, calm alien face",
+  "freizeit": "Was Menschen Freizeit nennen, kennt Othun als die Stunden zwischen den Befehlen: Er sitzt mit Ssivane und Thessae in der Dämmerung abseits des Lagers, ohne Rüstung und ohne Waffe, in einem dunklen, weiten Gewand aus grobem Stoff, und übt mit ihnen das lautlose Weben von Schnüren zu Mustern, die seine Art seit Generationen kennt. Er sammelt Geräusche fremder Welten in seinem Gedächtnis – Regen auf Blech, ein menschliches Lachen, das Knistern eines Feuers – und gibt sie manchmal, wenn der Kreis klein ist, mit verblüffender Genauigkeit wieder. Orrun bringt ihm dann Nahrung und tut so, als höre er nicht zu, und für einen Moment ist das fast so etwas wie ein Zuhause."
+ },
+ {
+  "nr": 111,
+  "name": "Othun",
+  "einheit": "Shasvastii Airborne Infiltration Group Cadmus",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-111.webp",
+  "prompt_profil": "adult Shasvastii alien, slender almost fragile build, grey-green finely textured skin, large dark eyes without visible pupils, long slender fingers, elongated head, calm alien face",
+  "freizeit": "Was Menschen Freizeit nennen, kennt Othun als die Stunden zwischen den Befehlen: Er sitzt mit Ssivane und Thessae in der Dämmerung abseits des Lagers, ohne Rüstung und ohne Waffe, in einem dunklen, weiten Gewand aus grobem Stoff, und übt mit ihnen das lautlose Weben von Schnüren zu Mustern, die seine Art seit Generationen kennt. Er sammelt Geräusche fremder Welten in seinem Gedächtnis – Regen auf Blech, ein menschliches Lachen, das Knistern eines Feuers – und gibt sie manchmal, wenn der Kreis klein ist, mit verblüffender Genauigkeit wieder. Orrun bringt ihm dann Nahrung und tut so, als höre er nicht zu, und für einen Moment ist das fast so etwas wie ein Zuhause."
+ },
+ {
+  "nr": 111,
+  "name": "Othun",
+  "einheit": "Shasvastii Airborne Infiltration Group Cadmus",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-111-freizeit.webp",
+  "prompt_profil": "adult Shasvastii alien, slender almost fragile build, grey-green finely textured skin, large dark eyes without visible pupils, long slender fingers, elongated head, calm alien face",
+  "freizeit": "Was Menschen Freizeit nennen, kennt Othun als die Stunden zwischen den Befehlen: Er sitzt mit Ssivane und Thessae in der Dämmerung abseits des Lagers, ohne Rüstung und ohne Waffe, in einem dunklen, weiten Gewand aus grobem Stoff, und übt mit ihnen das lautlose Weben von Schnüren zu Mustern, die seine Art seit Generationen kennt. Er sammelt Geräusche fremder Welten in seinem Gedächtnis – Regen auf Blech, ein menschliches Lachen, das Knistern eines Feuers – und gibt sie manchmal, wenn der Kreis klein ist, mit verblüffender Genauigkeit wieder. Orrun bringt ihm dann Nahrung und tut so, als höre er nicht zu, und für einen Moment ist das fast so etwas wie ein Zuhause."
+ },
+ {
+  "nr": 112,
+  "name": "Ssaevor",
+  "einheit": "Shasvastii Nox Troops",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-112.webp",
+  "prompt_profil": "adult female Shasvastii alien, tall strong build, dark grey almost black skin, narrow amber eyes, old scars along left arm, elongated head, stern calm alien face",
+  "freizeit": "In den Ruhephasen trägt Ssaevor ein einfaches, dunkles Gewand ohne Rangzeichen und sitzt mit Vesskar, Thulae und Ossk um eine kleine Wärmequelle, ohne Waffen und ohne Rüstung, während Thulae ihre Schulter behandelt und Ossk mit seinen großen Händen erstaunlich feine Schnitzarbeiten aus Knochen fertigt. Sie hört zu, wenn die Jüngeren von ihren Linien erzählen, teilt ihre Rationen, ohne es zu kommentieren, und übt mit Vesskar das stille Zeichensprechen ihrer Einheit, bis es sitzt. Manchmal, wenn das Lager schläft, geht sie allein an den Rand der Dunkelheit und steht dort lange reglos – nicht als Wache, sondern als jemand, der sich erinnert."
+ },
+ {
+  "nr": 112,
+  "name": "Ssaevor",
+  "einheit": "Shasvastii Nox Troops",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-112.webp",
+  "prompt_profil": "adult female Shasvastii alien, tall strong build, dark grey almost black skin, narrow amber eyes, old scars along left arm, elongated head, stern calm alien face",
+  "freizeit": "In den Ruhephasen trägt Ssaevor ein einfaches, dunkles Gewand ohne Rangzeichen und sitzt mit Vesskar, Thulae und Ossk um eine kleine Wärmequelle, ohne Waffen und ohne Rüstung, während Thulae ihre Schulter behandelt und Ossk mit seinen großen Händen erstaunlich feine Schnitzarbeiten aus Knochen fertigt. Sie hört zu, wenn die Jüngeren von ihren Linien erzählen, teilt ihre Rationen, ohne es zu kommentieren, und übt mit Vesskar das stille Zeichensprechen ihrer Einheit, bis es sitzt. Manchmal, wenn das Lager schläft, geht sie allein an den Rand der Dunkelheit und steht dort lange reglos – nicht als Wache, sondern als jemand, der sich erinnert."
+ },
+ {
+  "nr": 112,
+  "name": "Ssaevor",
+  "einheit": "Shasvastii Nox Troops",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-112-freizeit.webp",
+  "prompt_profil": "adult female Shasvastii alien, tall strong build, dark grey almost black skin, narrow amber eyes, old scars along left arm, elongated head, stern calm alien face",
+  "freizeit": "In den Ruhephasen trägt Ssaevor ein einfaches, dunkles Gewand ohne Rangzeichen und sitzt mit Vesskar, Thulae und Ossk um eine kleine Wärmequelle, ohne Waffen und ohne Rüstung, während Thulae ihre Schulter behandelt und Ossk mit seinen großen Händen erstaunlich feine Schnitzarbeiten aus Knochen fertigt. Sie hört zu, wenn die Jüngeren von ihren Linien erzählen, teilt ihre Rationen, ohne es zu kommentieren, und übt mit Vesskar das stille Zeichensprechen ihrer Einheit, bis es sitzt. Manchmal, wenn das Lager schläft, geht sie allein an den Rand der Dunkelheit und steht dort lange reglos – nicht als Wache, sondern als jemand, der sich erinnert."
+ },
+ {
+  "nr": 127,
+  "name": "Ithvar",
+  "einheit": "Haiduk",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-127.webp",
+  "prompt_profil": "Adult male Shasvastii alien, about 45 in human years, tall gaunt build, ash-grey skin with darker stripes on neck and arms, narrow amber eyes, old scar from left temple to jaw, long limbs, calm distant expression, no hair, Infinity-inspired sci-fi style, no text, no logo",
+  "freizeit": "In der Freizeit trägt Ithvar schlichte, erdfarbene Zivilkleidung ohne Rüstung und ohne Waffe, wandert allein auf hohe, windige Plätze und schnitzt kleine Figuren aus Knochen und Holz, die er verschenkt, statt sie zu sammeln. Mit Nivra, Osseth und Talune teilt er Tee, Brotartiges und lange Pausen, in denen niemand etwas leisten muss. Er hört gern den Geschichten Älterer zu und korrigiert nie, selbst wenn er es besser weiß. Kleidung flickt er selbst, sorgfältig und sichtbar, wie eine Landkarte seines Lebens."
+ },
+ {
+  "nr": 129,
+  "name": "Nhaevor",
+  "einheit": "Nox",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-129.webp",
+  "prompt_profil": "Adult Shasvastii alien hacker, tall lean sehnig build, grey-green finely grained skin, narrow elongated skull, large dark almost black eyes, long arms and unusually long fingers, pale healed scar above left temple, calm cold expression, Infinity-inspired sci-fi Nox light infiltrator armour in dark teal and bone, hacking console gauntlet, no text, no logo, portrait orientation",
+  "freizeit": "Freizeit bedeutet für Nhaevor keine Zerstreuung, sondern Rückkehr in einen Körper, der nicht an ein Netz angeschlossen ist. Er verbringt sie mit seinem Gefährten und, wenn möglich, seiner Schwester in warmen, abgedunkelten Räumen, wo sie langsam essen, einander die Narben und Verhärtungen an Schultern und Rücken massieren und lange schweigen, ohne dass Schweigen leer wäre. Er trägt dann weiche, dunkle Zivilkleidung ohne Panzerung, keine Waffe, nur ein schlichtes Tuch um den Hals, das seine Schwester ihm gegeben hat. Manchmal hört er menschliche Musik, nicht weil sie ihm gefällt, sondern weil er verstehen will, warum Menschen zu Mustern weinen, die er als reine Wiederholung hört; mit Thaevis streitet er darüber, bis Oruun einschläft und Selkha ihnen beiden sagt, sie sollten endlich essen."
+ },
+ {
+  "nr": 130,
+  "name": "Ricardo Tavares",
+  "einheit": "Machinist",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-130.webp",
+  "prompt_profil": "38-year-old Portuguese PanOceania Machinist engineer, medium height broad shoulders, olive skin, short black hair greying at temples, neat stubble beard, dark eyes, scarred hands stiff little finger, warm loud laugh, Infinity-inspired sci-fi engineer light armour in blue and white with tool rig and repair gauntlet, no text, no logo, portrait orientation",
+  "freizeit": "In seiner Freizeit kocht Ricardo für andere, laut, großzügig und mit zu viel Knoblauch, in einem ausgewaschenen Hemd, hochgekrempelten Ärmeln und einer Schürze, die seine Schwestern ihm als Witz geschenkt haben und die er ernsthaft benutzt. Er spielt Karten mit Paulo und Carla, verliert gegen Inês beim Schach und gewinnt beim Kochen, repariert in der Nachbarschaft Fahrräder, Wasserkocher und einmal eine Hochzeitsmusikanlage, und tanzt auf Festen schlechter, als er glaubt, aber mit vollem Einsatz. Mit seiner ehemaligen Partnerin geht er, wenn beide am selben Ort sind, noch immer an den Hafen, isst gegrillten Fisch und redet über alles außer darüber, ob sie es noch einmal versuchen sollten. Keine Waffe, keine Rüstung, nur Menschen, Essen, Musik und Hände, die endlich nichts reparieren müssen."
+ },
+ {
+  "nr": 131,
+  "name": "Noora Salmi",
+  "einheit": "Fusilier",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-131.webp",
+  "prompt_profil": "29-year-old Finnish PanOceania Fusilier woman, tall slim endurance build, fair skin, ash-blonde hair tied back tightly, grey-blue eyes, small scar on chin, calm unreadable expression, Infinity-inspired sci-fi Fusilier light infantry armour in blue and white, no text, no logo, portrait orientation",
+  "freizeit": "In ihrer Freizeit sucht Noora Wasser, Kälte und Stille: Sie schwimmt, wo immer es geht, geht in die Sauna, läuft lange Strecken allein und sitzt danach mit ihrer Freundin oder mit Aada und Emil bei Kaffee und dunklem Brot, ohne viel reden zu müssen. Sie trägt dann schlichte Zivilkleidung, einen zu großen Pullover, Jeans und Stiefel, die schon viel gesehen haben, keine Waffe, keine Rüstung, das Haar offen und noch nass vom Schwimmen. Mit ihrem Bruder telefoniert sie über Schnee und den Hund, mit ihrer Großmutter über das Eisloch, und manchmal kocht sie für ihre Kameraden eine einfache Fischsuppe, die alle loben und niemand nachzukochen wagt. Ihr Kreis ist klein, aber wer dazugehört, gehört richtig dazu."
+ },
+ {
+  "nr": 132,
+  "name": "Felipe Cardoso",
+  "einheit": "Fusilier, Forward Observer",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-132.webp",
+  "prompt_profil": "31-year-old Brazilian PanOceania Fusilier Forward Observer, slim wiry athletic build, brown skin, short thick black hair, dark alert eyes, easy smile, simple compass rose tattoo on left forearm, Infinity-inspired sci-fi Fusilier light infantry armour in blue and white with observer optics, no text, no logo, portrait orientation",
+  "freizeit": "In seiner Freizeit ist Felipe der Mensch, der alle an einen Tisch bringt: Er grillt mit Ricardo, spielt Gitarre mit Paulo und Carla, verliert beim Fußball gegen seine Cousins, wenn er zu Hause ist, und gewinnt beim Karten, weil er sich jede gelegte Karte merkt und es leugnet. Er trägt dann ein offenes Hemd, kurze Hose oder Jeans und Sandalen, keine Waffe, keine Rüstung, die Kompassrose am Arm sichtbar und ein Lächeln im Gesicht, das diesmal echt ist. Mit seiner Kartografin geht er, wenn sie sich sehen, lange spazieren und lässt sich von ihr die Welt als Karte erklären, während er ihr die Welt als Geruch, Geräusch und Schatten beschreibt. Sein Kreis ist groß, laut und warm, und Felipe blüht darin auf wie eine Pflanze, die endlich Regen bekommt."
+ },
+ {
+  "nr": 133,
+  "name": "Vhaelis",
+  "einheit": "Nox 1",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-133.webp",
+  "prompt_profil": "Adult female alien Shasvastii Nox soldier, tall and slender, matte anthracite segmented skin, elongated smooth skull, three amber eyes in a triangle arrangement, fine pale scar across left cheek, long elegant fingers, dark teal-black organic sci-fi armor with subtle chitin plates, no text, no logo, portrait orientation, cinematic realistic sci-fi illustration",
+  "freizeit": "In der Ruhephase trägt Vhaelis weiche, dunkle Zivilkleidung aus gewebten Fasern, ohne Rüstung und ohne Waffe, und sucht die warmen, gedämpften Räume nahe den Brutkammern auf. Dort sitzt sie mit Ssaethun und Othaelis in einem Kreis aus Kohortengeschwistern, teilt bitteren Pilztee und hört den alten Geschichten zu, die niemand aufschreiben darf. Ihr Hobby ist das Schnitzen winziger Figuren aus Schiffsharz – Schiffe, Tiere fremder Welten, einmal sogar ein menschliches Haus mit Fenstern –, die sie verschenkt und nie behält. Manchmal spielt sie mit den Jüngeren ein lautloses Fingerspiel um getrocknete Früchte und lacht dabei, ein seltenes, helles Klicken, das nur ihre engsten Vertrauten kennen."
+ },
+ {
+  "nr": 134,
+  "name": "Ssaethun",
+  "einheit": "Forward Observer",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-134.webp",
+  "prompt_profil": "Adult male alien Shasvastii forward observer, medium height, wiry build, grey-green finely grained skin, narrow triangular face, large dark eyes with golden rims, short horn-like ridges above brows, dark teal organic sci-fi reconnaissance armor with sensor optics on shoulder, no text, no logo, portrait orientation, cinematic realistic sci-fi illustration",
+  "freizeit": "Ohne Rüstung und Waffe trägt Ssaethun weite, erdfarbene Zivilkleidung mit vielen Taschen für seine Funde und verbringt die Ruhephasen am liebsten in der Beobachtungskuppel des Schiffs. Dort sitzt er mit Vhaelis und Othaelis, trinkt bitteren Pilztee und sortiert seine Sammlung, während die anderen Geschichten erzählen. Sein Hobby ist das Zeichnen fremder Landschaften aus dem Gedächtnis, in feinen Linien auf dunklem Material, und er schenkt die Blätter den Jüngeren, die nie eine Oberfläche gesehen haben. Mit seinem Kreis spielt er ein langsames Strategiespiel aus Steinen und Schatten, bei dem er fast immer gewinnt und sich dafür entschuldigt."
+ },
+ {
+  "nr": 135,
+  "name": "Othaelis",
+  "einheit": "Med-Tech Obsidon",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-135.webp",
+  "prompt_profil": "Adult female alien Shasvastii med-tech, sturdy build, deep violet-grey skin, broad calm face, two large amber eyes, fine pale lines along forearms, large gentle hands, dark organic sci-fi medic armor with pale medical markings as abstract shapes, medical device on back, no text, no logo, portrait orientation, cinematic realistic sci-fi illustration",
+  "freizeit": "In der Ruhephase trägt Othaelis weiche, helle Zivilkleidung, ohne Rüstung und ohne Waffe, und sucht die Wärme der Brutkammern, wo sie bei den Jungen sitzt und alte Lieder klickt. Mit Vhaelis und Ssaethun teilt sie Pilztee und getrocknete Früchte in ihrem kleinen Kreis, hört zu, lacht selten und sorgt dafür, dass beide essen und schlafen. Ihr Hobby ist das Pflegen eines winzigen Pilzgartens in einer Nische der Med-Station, dessen Kulturen sie hegt wie Patienten und dessen Ernte sie an die Kohorte verteilt. Manchmal massiert sie den Ältesten die steifen Gelenke und lässt sich im Gegenzug Geschichten aus der Zeit erzählen, als der Schwarm noch jung war."
+ },
+ {
+  "nr": 136,
+  "name": "Hanna Viklund",
+  "einheit": "Trauma-Doc",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-136.webp",
+  "prompt_profil": "Adult woman, 38, tall and strong, tanned skin, grey eyes, scar on chin, dark blonde hair tied back strictly, PanOceania-inspired blue-white sci-fi medic armor with abstract medical markings, trauma backpack, determined calm expression, no text, no logo, portrait orientation, cinematic realistic sci-fi illustration",
+  "freizeit": "Ohne Uniform und Waffe trägt Hanna Jeans, abgetragene Stiefel und die bunten Hemden, die ihr Bruder ihr von Varuna schickt, und verbringt ihre Freizeit am liebsten am Wasser oder in der Küche des Stützpunkts. Mit Petra, Jonas und Aisha kocht sie riesige Töpfe Eintopf für die ganze Einheit, spielt Karten um Kleinigkeiten und verliert dabei mit großer Geste. Ihr Hobby ist das Schwimmen in offenem Wasser, egal wie kalt, und das Reparieren alter Bootsmotoren, bei dem sie flucht und singt. Ihr Kreis sind die Sanitäter und die Geretteten, die sie nicht mehr loslassen, und an guten Abenden sitzt sie mit ihnen auf dem Dach, trinkt ein Bier und erzählt von Varuna, bis die Sterne herauskommen."
+ },
+ {
+  "nr": 162,
+  "name": "Ryo Fujita",
+  "einheit": "Tanuki, Keisotsu-Ersatz",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-162.webp",
+  "prompt_profil": "26-year-old Japanese man, 172 cm, lean agile build, short wavy black hair, dark brown eyes, narrow face, small burn scar on right forearm, alert dry-humoured expression, adult",
+  "freizeit": "In der Freizeit trägt Ryo dunkle Jeans, ein einfaches Hemd mit hochgekrempelten Ärmeln und abgetragene Sneaker, und er streift mit Yui Nakamura und Daichi Mori durch Nachtmärkte, wo er Essen probiert, das er nicht benennen kann, und kleine Elektronikteile kauft, die er nicht braucht. Er spielt Go gegen ältere Männer in einer Teestube und verliert mit Anstand, repariert in der Unterkunft alles vom Wasserkocher bis zur Lampe und liest seine Seefahrergeschichten, bis ihm die Augen zufallen. Mit Kenjis Kindern, wenn er zu Hause ist, baut er Papierflugzeuge und lässt sich von ihnen besiegen. Sein Kreis ist klein und laut, wenn er lacht, und er ist der Freund, der um drei Uhr nachts noch ans Telefon geht. Ohne Waffe und Rüstung ist er leichter, frecher und wirkt jünger, als er ist."
+ },
+ {
+  "nr": 163,
+  "name": "Teresa Almeida",
+  "einheit": "Griffin",
+  "art": "referenz",
+  "ziel": "bilder/referenz/sheet-163.webp",
+  "prompt_profil": "34-year-old Portuguese woman, 178 cm, strong athletic build, dark brown curly hair tied back, olive skin, brown eyes, fine scar on chin, warm direct expression, adult",
+  "freizeit": "In der Freizeit trägt Teresa helle Blusen, dunkle Hosen oder ein Sommerkleid, wenn das Klima es erlaubt, und sie kocht für Freunde große Töpfe portugiesischer Hausmannskost, bei denen niemand hungrig oder nüchtern nach Hause geht. Mit Emil Strandberg und anderen Kestrel-Kameraden sitzt sie in Hafenbars, singt alte Fado-Lieder, wenn sie genug getrunken hat, und gewinnt beim Kartenspiel, weil sie Gesichter liest wie Einsatzkarten. Clara Mendes nimmt sie mit in Buchläden und kleine Theater, wo Teresa erstaunlich still wird und danach stundenlang über das Gesehene spricht. Ihr Hobby ist Schwimmen im offenen Wasser, früh morgens, allein, wenn die Welt noch leer ist. Ohne Waffe und Rüstung ist sie warm, laut lachend und die Freundin, die jeden Geburtstag im Kreis mit einem selbstgebackenen Kuchen feiert."
+ },
+ {
+  "nr": 165,
+  "name": "Marco Reyes",
+  "einheit": "Coyotes, Recon And Maneuver Team",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-165.webp",
+  "prompt_profil": "34-year-old Latino man from a Nomad generation ship, lean wiry athletic build, warm brown skin, dark curly medium hair, short three-day beard, fine scar through left eyebrow, alert brown eyes, quick wry smile, adult, photorealistic sci-fi character portrait, portrait orientation, no text, no logo",
+  "freizeit": "In der Freizeit spielt Marco Straßenfußball in einer umgebauten Frachtbucht, kocht für Freunde zu scharfe Eintöpfe und repariert alte Musikgeräte, die er auf Märkten findet. Er trifft sich mit Elena, wenn sie im Hafen ist, mit Nadia und Tomás zum Kartenspielen und mit alten Dockfreunden in einer lauten Bar, in der niemand über Dienstgrade spricht. Zivil trägt er ausgewaschene Hemden, eine dunkle Hose und Turnschuhe, nie Uniform und nie Waffe. Sein Hobby ist das Sammeln von Stadtplänen fremder Häfen, die er mit Bleistift voller eigener Abkürzungen versieht."
+ },
+ {
+  "nr": 166,
+  "name": "Zoe Ferreira",
+  "einheit": "Mobile Brigada",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-166.webp",
+  "prompt_profil": "29-year-old Brazilian-Portuguese woman from a Nomad generation ship, tall muscular powerful build, warm olive-brown skin, dark hair shaved short on one side and longer on top, fine line tattoo on neck, calm dark eyes, strong jaw, scarred hands, adult, photorealistic sci-fi character portrait, portrait orientation, no text, no logo",
+  "freizeit": "In der Freizeit stemmt Zoe Gewichte mit Paulo und Ingrid, geht mit Inês auf Märkte und kocht sonntags für die Familie, wobei sie Gewürze nach Gefühl statt nach Rezept dosiert. Sie repariert in der Werkstatt ihrer Eltern alte Maschinen, spielt mit ihren Patenkindern Verstecken zwischen Frachtkisten und hört alte Fado-Aufnahmen, die sie an ihren Großvater erinnern. Zivil trägt sie schlichte T-Shirts, eine Arbeitsjacke und Stiefel, ohne Waffe und ohne Rüstung. Ihr ruhiges Hobby ist das Schnitzen kleiner Holzfiguren, die sie verschenkt, statt sie zu behalten."
+ },
+ {
+  "nr": 167,
+  "name": "Ivan Petrov",
+  "einheit": "Moderators From Bakunin",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-167.webp",
+  "prompt_profil": "41-year-old Russian man from the Nomad ship Bakunin, tall lean haggard build, pale skin, grey at the temples, short dark-grey hair, deep-set blue eyes, tired kind face with dry humor, light stubble, adult, photorealistic sci-fi character portrait, portrait orientation, no text, no logo",
+  "freizeit": "In der Freizeit spielt Ivan Schach mit Masha und mit alten Kollegen in einem kleinen Café, pflegt seine Pflanzen und liest historische Romane, über deren Fehler er sich leise ärgert. Er kocht Suppen nach Rezepten seiner Mutter, geht mit Petra und Samuel in eine Sauna der Wohnringe und hilft Yuki beim Umzug, weil er es versprochen hat. Zivil trägt er dunkle Rollkragenpullover, eine schlichte Hose und abgetragene Schuhe, ohne Waffe und ohne Rüstung. Sein Hobby ist das Restaurieren alter Uhren, bei denen er die Geduld findet, die ihm im Alltag manchmal fehlt."
+ },
+ {
+  "nr": 168,
+  "name": "Beatriz Lima",
+  "einheit": "Zulú-Cobra, Recon And Special Intervention Group",
+  "art": "stimmung",
+  "ziel": "bilder/stimmung/sheet-168.webp",
+  "prompt_profil": "31-year-old Afro-Brazilian woman from Acontecimento, athletic dancer-like build, dark brown skin, black curly hair tied back tightly, striking green eyes, warm open smile that turns focused, small scars on forearms, adult, photorealistic sci-fi character portrait, portrait orientation, no text, no logo",
+  "freizeit": "In der Freizeit schwimmt Beatriz im Meer oder in Trainingsbecken, tanzt mit Freundinnen in kleinen Bars und hilft im Restaurant ihrer Mutter, wenn sie zu Hause ist. Sie trifft sich mit Rafael und Mei-Lin zum Grillen, spielt mit ihren Neffen und Nichten am Strand und liest endlich die Bücher ihres Bruders, mit einem Bleistift für eigene Randnotizen. Zivil trägt sie leichte Sommerkleider oder Shorts und ein offenes Hemd, Sandalen und die Muschel an der Lederschnur, ohne Waffe und ohne Rüstung. Ihr Hobby ist das Fotografieren von Küsten und Häfen bei Sonnenaufgang, Bilder, die sie nur ihrer Familie zeigt."
+ },
+ {
+  "nr": 169,
+  "name": "Sven Holm",
+  "einheit": "Fusilier, Paramedic",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-169-freizeit.webp",
+  "prompt_profil": "34-jähriger Mann von Varuna, groß und sehnig, kurz geschorenes hellblondes Haar, graublaue Augen, schmale Narbe über der linken Augenbraue, ruhiges, wettergegerbtes Gesicht, kein Bart. Im Dienst blaue PanOceania-Fusilier-Rüstung mit Sanitäter-Ausrüstung und Medizintasche, zivil verwaschene Hemden und alte Segeljacke.",
+  "freizeit": "Ohne Waffe und Rüstung trägt Sven verwaschene Hemden, eine alte Segeljacke und Schuhe, die er seit Jahren reparieren lässt, statt neue zu kaufen. Seine Freizeit gehört dem Wasser: Er segelt mit Petra auf gemieteten Booten, fischt schlecht und kocht dafür gut, vor allem Fischsuppe nach dem Rezept seiner Mutter. Mit Jonas Beck und Aisha Rahman spielt er Karten in einer Hafenkneipe nahe dem Stützpunkt, wo der Wirt seinen Platz kennt und niemand über Dienstgrade spricht. Sein kleiner Kreis – Petra, Jonas, Aisha und, per Übertragung, Elin – ist der Ort, an dem er lachen kann, ohne vorher zu prüfen, ob es angemessen ist."
+ },
+ {
+  "nr": 170,
+  "name": "Mariana Rocha",
+  "einheit": "ORC",
+  "art": "freizeit",
+  "ziel": "bilder/freizeit/sheet-170-freizeit.webp",
+  "prompt_profil": "38-jährige Frau von Acontecimento, kräftig gebaut, dunkelbraunes Haar als strenger Zopf, braune Augen, alte Verbrennungsnarbe am rechten Unterarm, selbstbewusstes, warmes Gesicht. Im Dienst schwere blaue PanOceania-ORC-Rüstung, zivil bunte Kleider und schwere Stiefel, Haar offen.",
+  "freizeit": "Ohne Rüstung und Waffe trägt Mariana bunte Kleider, schwere Stiefel, die zu nichts passen, und den Zopf offen, sobald sie den Stützpunkt verlässt. Sie kocht für Freunde in großen Töpfen, spielt mit Ines Duarte und Bruno Almeida in einer Kneipenmannschaft ein Ballspiel, bei dem sie mehr lacht als punktet, und tanzt auf Straßenfesten, als wäre sie zwanzig. Mit Rafael und ihrem Vater verbringt sie, wenn möglich, lange Abende auf Acontecimento mit Essen, Geschichten und dem Streit darüber, ob sie endlich einen ruhigeren Posten annehmen sollte. Ihr Kreis – Ines, Bruno, Sven, Petra und die Familie zu Hause – kennt sie als Frau, die gibt, bevor man fragt."
+ }
+]

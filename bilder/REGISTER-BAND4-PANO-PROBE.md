@@ -28,3 +28,25 @@ Prüfung je Bild: Ort? Personen/Kleidung (keine Tote außer §137)? Handlung? Ga
 | 182 | ja | ja | ja | ja | bestanden |
 | 231 | ja | ja | ja | ja | bestanden |
 | 249 | ja | ja | ja | ja | bestanden |
+
+## Korrektur 2026-12-29 (§93/137/182/231, Kontaktbogen KONTAKTBOGEN-KORREKTUR4.webp)
+Feste Referenzen: Braga = Frau 55, grauer Dutt, `bilder/referenz/helena-braga.webp` + §25-Figur; Sela = silbernes Kurzhaar, weiß-türkis SSS, `band4/bilder/sela-aleph.webp`; DAK-7 = menschengroße (~1,8 m) weiß-türkise Kampf-Remote mit Kratzern, kein Mech (Referenzbild noch anzulegen).
+- §93 Mara vor leerer ORC, ohne Panzer, Hand zur Brustplatte, Denis Liste, Lina. Rest: ORC-Kopf oben angeschnitten.
+- §137 Zollhaus Hafen, Lina Trage, Sela Schatten SSS ohne Waffe, kein Cube-Behälter. Rest: Mara zu leicht gerüstet, Lina wirkt jung.
+- §182 Braga Frau 55 wie §25, kleine helle Marke statt Karte, Schale, Halstuch.
+- §231 DAK-7 menschengroß vor Bus, Denis führt, Sela, Kinderschuh. Rest: Mara kniend statt stehend.
+Vor Knoten (2a) Rinaldos Abnahme dieser vier.
+
+## Korrektur 2 2026-12-29 (§182/137/231, Kontaktbogen KONTAKTBOGEN-KORREKTUR3.webp)
+Feste Referenzen je Figur/Zustand: `bilder/REFERENZEN-BAND45.md` + `bilder/referenzen-band45/` (Mara ORC/zivil, Denis, June, Lina, Halstuch, Braga, Sela, DAK-7, Selin). Bei jedem Prompt mitgeben, ganzen Abschnitt vorher lesen. Lina ab Tod nie mehr lebend.
+- §182 June in Tür (lange Haare, Blume, helle Jacke wie §249), nicht Lina; Halstuch bunt korall/türkis/creme; Wappen entfernt.
+- §137 Mara schwarze ORC, bloße Hand; Denis grauer Bart, blau-weiße Jacke; Selin anwesend; Zollhaus/Sela unverändert, kein Cube-Behälter.
+- §231 Mara Zivilistin wie §182, keine PanO-Panzerteile, stehend, Hände leer; DAK-7 menschengroß vor Bus unverändert.
+Alle drei selbst angesehen, bestanden. Kein Upload, keine Knoten vor Rinaldos Abnahme.
+
+## Korrektur 3 2026-12-29 (§137 Selin)
+Nur Selin geändert: Frau, Ärztin, müde/ruhig, plain weißer Kittel ohne Blumenmuster,
+Gesicht aus erstem §137-Entwurf, als Referenz festgelegt (`referenzen-band45/selin.webp`
++ `selin-referenzblatt.webp`). Rest unverändert (Zollhaus, Mara schwarze ORC bloße Hand,
+Denis, Sela Schatten, Lina tot zugedeckt, kein Cube-Behälter). Selbst angesehen, bestanden.
+Knoten erst nach Referenz-Abnahme (gestoppt 2026-12-29).
