@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Konzept Benachrichtigung bei „Zug an Claude“ abgelegt, nicht eingerichtet | `KONZEPT-BENACHRICHTIGUNG.md` | dieser |
 | Gegenseite Band 2 und 3: Arbeitsliste zum iterativen Abarbeiten statt Freigabe je Schritt | `KONZEPT-GEGENSEITE-BAND23.md` | dieser |
 | Kurzkonzepte Gegenseite Band 2 „No Return Address“ und Band 3 „The Fifteenth“ (ersetzen die groben Wünsche) | `KONZEPT-GEGENSEITE-BAND23.md` | dieser |
 | Auftrag an Muse: Gegenseite Band 2 und 3, zuerst Kurzkonzept | `KONZEPT-GEGENSEITE-BAND23.md` | dieser |
