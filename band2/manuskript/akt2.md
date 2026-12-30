@@ -8,17 +8,21 @@
 
 Am Morgen der Zeremonie war der Himmel über Shinju so klar, dass er wie eine Lüge wirkte. Kein Staub, kein Wind, nur dieses harte, weiße Licht, das jede Falte in einer Uniform zeigte und jeden Fehler in einem Gesicht. Vor der provisorischen Halle — ein Hangar, den man mit Stoffbahnen, Lack und gutem Willen in einen Festsaal verwandelt hatte — standen die Stühle in Reihen, die ein Lineal nicht gerader hätte ziehen können. Auf jedem Stuhl lag eine Karte. Auf jeder Karte ein Name. Mara Voss ging die Reihen ab und las sie, wie sie früher Verluste gelesen hatte: langsam, vollständig, ohne einen auszulassen. Sie waren schon vor ihr da gewesen und taten so, als gehörten sie zum Saal.
 
-**Bushido im Alltag** war auf Shinju kein Wort aus Büchern und keine Pose für Kameras. Es war der Senku-Soldat, der um vier Uhr morgens die Stiefel seines toten Kameraden putzte und sie neben die eigenen stellte, weil die Familie noch nicht geantwortet hatte. Es war Kommandantin Akari Tanabe, die eine falsche Kalligrafie verbrannte, statt sie zu verstecken. Es war die Köchin, die dem Siedlerkind, das gestern Steine geworfen hatte, heute dieselbe Portion gab wie allen anderen — nicht aus Güte, sondern weil eine Regel, die man nur für Freunde gilt, keine Regel ist. Ehre, verstand Mara allmählich, war hier kein Schmuck. Sie war eine Buchhaltung, die jeder führte und keiner zugab.
+**Bushido im Alltag** war auf Shinju kein Wort aus Büchern und keine Pose für Kameras. Es war der Senku-Soldat, der um vier Uhr morgens die Stiefel seines toten Kameraden putzte und sie neben die eigenen stellte, weil die Familie noch nicht geantwortet hatte. Es war Kommandantin Akari Tanabe, die eine falsche Kalligrafie verbrannte, statt sie zu verstecken. Es war die Köchin, die dem Siedlerkind, das gestern Steine geworfen hatte, heute dieselbe Portion gab wie allen anderen — nicht aus Güte, sondern weil eine Regel, die man nur für Freunde gilt, keine Regel ist. Ehre, verstand Mara allmählich, war hier kein Schmuck. Sie war eine Pflicht, die jeder kannte und keiner zugab.
 
 Die Zeremonie sollte um elf Uhr beginnen: Anerkennung der Shindenbutai als legitime Schutzmacht des Greater Independent Japan auf Shinju, ausgesprochen vor Zeugen, unterschrieben auf Papier, gefilmt für drei Planeten. PanOceania würde als Gast dabeisitzen — nicht als Herr, nicht als Feind, als Gast. Das Wort stand in drei Sprachen auf der Einladung, und in jeder klang es anders. Oberstin Vivian Cross hatte es am Vorabend so gesagt: „Wir sitzen da, wir lächeln, wir unterschreiben nichts, was wir nicht gelesen haben, und wir gehen, bevor jemand eine Hymne erfindet.“
 
-Denis Adeyemi kam mit einem Tablet unter dem Arm und dem Gesicht eines Mannes, der eine Zahl gesehen hatte, die nicht stimmte. „Die Gästeliste“, sagte er. „Version neun. Gestern Abend waren es zweihundertvierzehn Namen. Heute Morgen zweihundertneunzehn. Fünf neue, Mara. Und keiner weiß, wer sie eingetragen hat.“
+Leutnant Denis Adeyemi kam mit einem Tablet unter dem Arm und dem Gesicht eines Mannes, der eine Zahl gesehen hatte, die nicht stimmte. „Die Gästeliste“, sagte er. „Version neun. Gestern Abend waren es zweihundertvierzehn Namen. Heute Morgen zweihundertneunzehn. Fünf neue, Mara. Und keiner weiß, wer sie eingetragen hat.“
 
 „Vielleicht die JSA selbst.“
 
 „Vielleicht. Aber die fünf stehen nicht hinten. Sie stehen in Reihe drei, zwischen den Siedlerältesten und der O-12-Delegation. Wer in Reihe drei sitzt, wird fotografiert. Wer fotografiert wird, existiert.“ Er drehte das Tablet zu ihr. „Eine Gästeliste ist keine Liste, Mara. Sie ist eine Waffe mit Sitzordnung.“
 
+**O-12** war keine Regierung und keine Armee. Es war die überstaatliche Stelle, die bei Verhandlungen dabeisaß, Berichte schrieb und allen Seiten erklären konnte, warum sie gerade gegen eine Regel verstoßen hatten. Wer O-12 als Zeugen im Raum hatte, konnte hinterher schwer behaupten, etwas sei nie gesagt worden. Deshalb saß ihre Delegation in Reihe drei — nah genug, um alles zu hören, und weit genug weg, um nicht mitzuentscheiden.
+
 Hinter ihnen probte ein kleiner Chor. Junge Stimmen, ein altes Lied, der Sand kroch unter der Hangartür herein und legte sich wie Puder auf die polierten Schuhe. Mara sah auf die Uhr. Noch drei Stunden, bis der Kaiser — der ferne, unsichtbare Kaiser, in dessen Namen hier alles geschah — seine Gäste empfangen würde, ohne je im Raum zu sein.
+
+**Yu Jing** war der große Nachbar, mit dem PanOceania seit Jahren um Einfluss, Handelswege und Kolonien rang. Auf Shinju trat Yu Jing nicht als Besatzer auf, sondern als Beobachter — höflich, geduldig und mit einem Gedächtnis für jeden Satz, der in seiner Gegenwart fiel. Eine Delegation aus Yu Jing musste nichts unterschreiben, um wichtig zu sein. Es genügte, dass sie zusah und hinterher berichtete.
 
 **[1]** Mit Denis die fünf neuen Namen prüfen, bevor irgendwer sitzt. [Information: Gästeliste] → 58
 **[2]** Zu Tanabe gehen und sie direkt fragen, wer die Liste geändert hat. [Beziehung: Tanabe; Ruf] → 59
@@ -31,6 +35,8 @@ Hinter ihnen probte ein kleiner Chor. Junge Stimmen, ein altes Lied, der Sand kr
 „Zeig mir die Änderungen“, sagte Mara. „Nicht die Liste. Die Änderungen.“
 
 Denis lächelte schmal, wie immer, wenn jemand seine Sprache sprach. Er öffnete das Protokoll. Version eins bis acht waren sauber: jede Änderung mit Kürzel, Uhrzeit, Grund. Version neun war ein Geist. Fünf Namen, eingetragen um 03:17 Uhr, von einem Terminal, das laut System zu diesem Zeitpunkt abgeschaltet gewesen war. Kein Kürzel. Kein Grund. Nur die Namen, gesetzt wie Steine in einen Fluss: ein Siedlerältester, der seit Wochen keine Einladung bekommen hatte; eine Ärztin aus der Nomadenklinik; ein Händler, der Yu Jing und PanOceania gleichermaßen belieferte; ein pensionierter Lehrer; und — Denis tippte darauf — ein Mann namens Pavel Ostrov, über den das System nur wusste, dass er einmal, vor Jahren, für O-12 übersetzt hatte.
+
+**Nomads** lebten auf drei riesigen Mutterschiffen, ohne Heimatplaneten und ohne eine Regierung, die ihnen vorschrieb, wie sie zu leben hatten. Die Ärztin aus Reihe drei arbeitete in einer ihrer Kliniken. Solche Kliniken nahmen Kranke auf, die anderswo zu teuer, zu fremd oder zu unbequem waren. Wer dort arbeitete, kannte Leiden aus vielen Staaten — und schuldete keinem von ihnen Gehorsam.
 
 „Das ist keine Gästeliste“, sagte Denis. „Das ist eine Besetzung. Jemand hat Figuren auf ein Brett gestellt. Der Siedler für die Legitimität. Die Ärztin für die Menschlichkeit. Der Händler fürs Geld. Der Lehrer für die Geschichte. Und der Übersetzer —“
 
@@ -48,7 +54,7 @@ Denis nickte und schrieb die fünf Namen in sein Papierbuch, unter die Namen der
 
 ## 59
 
-Tanabe stand im Schatten der Stoffbahnen und übte ihre Rede, ohne die Lippen zu bewegen. Sie trug die Ausgehuniform der Shindenbutai, und der Sand hatte bereits den Saum gefunden. Als Mara näher kam, sah sie auf, als hätte sie den Schritt gezählt. Die anderen hielten Abstand, wie sie es von ihnen erwartete, ohne es je ausgesprochen zu haben.
+Tanabe stand im Schatten der Stoffbahnen und übte ihre Rede, ohne die Lippen zu bewegen. Sie trug die Ausgehuniform der Shindenbutai, und der Sand hatte bereits den Saum gefunden. Als Mara näher kam, sah sie auf, als hätte sie den Schritt gezählt. Tanabes Begleiter hielten Abstand, wie sie es von ihnen erwartete, ohne es je ausgesprochen zu haben.
 
 „Leutnantin Voss. Sie haben eine Frage, die Sie nicht vor meinen Leuten stellen wollen.“
 
@@ -58,11 +64,11 @@ Tanabe schwieg einen Moment zu lang. „Ich weiß“, sagte sie dann. „Ich hab
 
 „Und wenn Ihre Leute es waren?“
 
-„Dann werde ich es erfahren und es wird Folgen haben, die Sie nicht sehen werden.“ Sie faltete die Rede zusammen, einmal, zweimal, exakt auf Kante. „Verstehen Sie mich: Heute geht es nicht um Stühle. Heute sagt die Welt zum ersten Mal laut, dass wir existieren. Wenn jemand fünf Namen hinzugefügt hat, dann will er, dass die Welt fünf Gesichter sieht, die wir nicht ausgewählt haben. Oder er will uns helfen und traut sich nicht, es zu sagen. Beides ist möglich. Beides ist gefährlich.“
+„Dann werde ich es erfahren und es wird Folgen haben, die Sie nicht sehen werden.“ Sie faltete die Rede zusammen, einmal, zweimal, Kante auf Kante. „Verstehen Sie mich: Heute geht es nicht um Stühle. Heute sagt die Welt zum ersten Mal laut, dass wir existieren. Wenn jemand fünf Namen hinzugefügt hat, dann will er, dass die Welt fünf Gesichter sieht, die wir nicht ausgewählt haben. Oder er will uns helfen und traut sich nicht, es zu sagen. Beides ist möglich. Beides ist gefährlich.“
 
 „Was werden Sie tun?“
 
-„Ich werde sie begrüßen wie alle anderen. Ein Gast des Kaisers wird nicht am Stuhl gemessen.“ Tanabe sah in den Saal, wo der Chor erneut ansetzte. „Aber ich werde mir merken, wer sie begrüßt. Und wie.“
+„Ich werde sie begrüßen wie jeden Gast. Ein Gast des Kaisers wird nicht am Stuhl gemessen.“ Tanabe sah in den Saal, wo der Chor erneut ansetzte. „Aber ich werde mir merken, wer sie begrüßt. Und wie.“
 
 Mara glaubte ihr. Das war das Problem mit Tanabe: Man glaubte ihr, und dann stand man auf ihrer Seite der Linie, ohne sich bewegt zu haben. „Meine Leute beobachten Reihe drei“, sagte sie. „Diskret.“
 
@@ -78,7 +84,7 @@ Cross hörte sich den Bericht an, ohne aufzusehen. Sie stand vor einer Karte von
 
 „Und die fünf?“
 
-„Lassen wir sitzen. Wenn wir sie entfernen, ist das die Geschichte. Wenn wir sie sitzen lassen, ist es vielleicht auch die Geschichte, aber eine, die wir beobachten können.“ Cross drehte sich um. Fünfzig Jahre, graue Strähnen, die Haltung einer Frau, die Krisen beendete, bevor sie Schlagzeilen wurden. „Sie haben in Porto Azul gelernt, dass Namen Lose sind. Hier sind sie Währung. Ehre ist eine Währung, Voss, und heute gibt sie jemand aus, der nicht der Kaiser ist. Finden Sie heraus, wer. Aber finden Sie es leise heraus.“
+„Lassen wir sitzen. Wenn wir sie entfernen, ist das die Geschichte. Wenn wir sie sitzen lassen, ist es vielleicht auch die Geschichte, aber eine, die wir beobachten können.“ Cross drehte sich um. Fünfzig Jahre, graue Strähnen, die Haltung einer Frau, die Krisen beendete, bevor sie Schlagzeilen wurden. „Sie haben in Porto Azul gelernt, dass Namen Lose sind. Hier entscheiden sie, wer gesehen wird. Heute benutzt jemand diese Anerkennung für seine Zwecke, Voss, und es ist nicht der Kaiser. Finden Sie heraus, wer. Aber finden Sie es leise heraus.“
 
 „Und wenn es Yu Jing ist?“
 
@@ -96,13 +102,13 @@ Die Yu-Jing-Delegation kam nicht mit Fanfaren. Sie kam mit zwei unauffälligen W
 
 „Bei Ihnen auch, Frau Zhao.“
 
-„Touché.“ Sie sah zur Halle, wo die Fahne der Shindenbutai im Wind hing — Stoff, schwer und echt, keine Projektion. „Eine schöne Flagge. Man wird sie heute fotografieren, und morgen wird sie in drei Hauptstädten auf Bildschirmen hängen. Papier wäre ehrlicher gewesen, finden Sie nicht? Papier kann man zerreißen. Stoff muss man verbrennen, und das gibt Bilder, die niemand will.“
+„Touché.“ Sie sah zur Halle, wo die Fahne der Shindenbutai im Wind hing — Stoff, schwer und echt, keine Projektion. „Eine schöne Flagge. Man wird sie heute fotografieren, und morgen wird sie in drei Hauptstädten auf Bildschirmen hängen. Papier wäre leichter zu beseitigen gewesen, finden Sie nicht? Papier kann man zerreißen. Stoff muss man verbrennen, und das gibt Bilder, die niemand will.“
 
 „Sind Sie hier, um die Anerkennung zu stören?“
 
 „Ich bin hier, um sie zu bezeugen.“ Mei-Lin senkte die Stimme. „Yu Jing erkennt nichts an, Leutnantin. Aber Yu Jing sieht zu. Und was Yu Jing sieht, vergisst Yu Jing nicht. Später, wenn die Reden vorbei sind, würde ich gern mit Ihnen sprechen. Über ein Angebot. Kein Ultimatum — ein Angebot. Es gibt einen Unterschied, auch wenn Ihre Vorgesetzten ihn gern verwischen.“
 
-Sie ging weiter, bevor Mara antworten konnte, und begrüßte den Siedlerältesten in Reihe drei mit einer Verbeugung, die exakt einen Grad zu tief war, um Zufall zu sein. Mara merkte sich den Grad. Denis hatte recht gehabt: Jemand hatte Figuren auf ein Brett gestellt, und Mei-Lin Zhao kannte das Brett.
+Sie ging weiter, bevor Mara antworten konnte, und begrüßte den Siedlerältesten in Reihe drei mit einer Verbeugung, die einen Grad zu tief war, um Zufall zu sein. Mara merkte sich den Grad. Denis hatte recht gehabt: Jemand hatte Figuren auf ein Brett gestellt, und Mei-Lin Zhao kannte das Brett.
 
 **[Weiter → 63]**
 
@@ -116,7 +122,7 @@ Lina Park stand am Außenposten, das Gewehr locker, die Augen wach, und kaute et
 
 „Reiko was?“
 
-„Reiko hat sie fotografiert. Alle. Einzeln.“ Lina spuckte den Kaugummi in den Sand und vergrub ihn mit dem Stiefel, eine alte Gewohnheit aus einer anderen Wüste. „June hat geschrieben“, sagte sie dann, unvermittelt. „Drei Seiten. Ich habe die erste gelesen. Die anderen beiden hebe ich mir auf, für wenn es hier langweilig wird. Also nie.“
+„Reiko hat sie fotografiert. Alle. Einzeln.“ Lina spuckte den Kaugummi in den Sand und vergrub ihn mit dem Stiefel, eine alte Gewohnheit aus einer anderen Wüste. „June hat geschrieben“, sagte sie dann, unvermittelt. „Drei Seiten. Ich habe die erste gelesen. Seite zwei und drei hebe ich mir auf, für wenn es hier langweilig wird. Also nie.“
 
 Mara sah zu den Siedlern. Das Kind auf den Schultern winkte, als der Chor zu hören war. Der alte Mann winkte nicht. Er sah zur Fahne, als prüfe er, ob sie schwer genug sei, um Schatten zu werfen. „Wir lassen sie stehen“, sagte Mara. „Und wir bringen mehr Wasser. Wenn heute jemand Geschichte schreibt, dann wenigstens nicht durstig.“
 
@@ -128,7 +134,7 @@ Lina grinste. „Befehl ausgeführt, Leutnantin Herz aus Protokoll.“
 
 Um zehn Uhr stand der Saal, und der Saal war eine Behauptung. Zweihundertneunzehn Stühle, drei Fahnen — Shindenbutai, Greater Independent Japan, und, kleiner, fast entschuldigend, die der Siedler von Shinju, die Tanabe gegen den Rat ihres Stabes hatte aufhängen lassen. Die Reihenfolge der Hymnen war dreimal geändert worden. Die Sitzordnung war ein Schlachtfeld aus Höflichkeit: Wer saß näher am Podium, wer wurde zuerst begrüßt, wessen Name wurde in welcher Sprache zuerst ausgesprochen. Mara, in Reihe zwei, fühlte die Karte in ihrer Tasche: *Gast*.
 
-**Hatamoto** — die Kaiserwache — stand nicht an den Türen, wie Mara erwartet hatte. Sie stand im Raum, verteilt wie Säulen, unbeweglich, die Hände leer und sichtbar. Kenjiro Sato, fünfunddreißig, war der Älteste unter ihnen und der Stillste. Er hatte Mara am Morgen begrüßt, indem er ihren Namen exakt so ausgesprochen hatte, wie ihr Vater ihn ausgesprochen hatte — eine Höflichkeit, die auch eine Botschaft war: *Wir wissen, wer Sie sind. Wir vergessen kein Gesicht.* Jetzt sah er alles: die fünf neuen Gäste in Reihe drei, Mei-Lin Zhaos Verbeugung, Reikos Kamera, Cross' Lächeln. Sein Blick bewegte sich wie ein Zeiger, langsam und ohne Eile, und Mara verstand, dass dieser Mann der eigentliche Bericht des Tages werden würde. Was Kenjiro Sato sah, ging an den Kaiserhof. Was er nicht sah, war nicht geschehen.
+**Hatamoto** — die Kaiserwache — stand nicht an den Türen, wie Mara erwartet hatte. Sie stand im Raum, verteilt wie Säulen, unbeweglich, die Hände leer und sichtbar. Kenjiro Sato, fünfunddreißig, war der Älteste unter ihnen und der Stillste. Er hatte Mara am Morgen begrüßt, indem er ihren Namen so ausgesprochen hatte, wie ihr Vater ihn ausgesprochen hatte — eine Höflichkeit, die auch eine Botschaft war: *Wir wissen, wer Sie sind. Wir vergessen kein Gesicht.* Jetzt sah er alles: die fünf neuen Gäste in Reihe drei, Mei-Lin Zhaos Verbeugung, Reikos Kamera, Cross' Lächeln. Sein Blick bewegte sich wie ein Zeiger, langsam und ohne Eile, und Mara verstand, dass dieser Mann der eigentliche Bericht des Tages werden würde. Was Kenjiro Sato sah, ging an den Kaiserhof. Was er nicht sah, war nicht geschehen.
 
 Tanabe betrat das Podium. Kein Applaus — der war nicht vorgesehen, und die Stille war lauter. Sie begrüßte die Gäste in drei Sprachen, und bei den fünf neuen Namen stockte sie nicht einen Herzschlag. Dann geschah das, womit niemand gerechnet hatte: Der Siedlerälteste in Reihe drei stand auf. Ein alter Mann, Wasserträger, kein Redner. Er sagte einen Satz auf Japanisch, den Pavel Ostrov, der Übersetzer, lautlos mit den Lippen formte, bevor er ihn wiedergab: „Wir sind keine Gäste auf unserem eigenen Land.“
 
@@ -164,7 +170,7 @@ Mara blieb sitzen und sah Tanabe an, wie man eine Brücke ansieht, über die man
 
 „Sie haben recht“, sagte Tanabe schließlich. „Sie sind keine Gäste auf Ihrem Land. Wir sind Gäste in Ihrem Leben, und ein Gast, der das vergisst, wird zum Besatzer. Das Greater Independent Japan ist nicht hier, um Shinju zu besitzen. Es ist hier, um zu beweisen, dass Japaner und Siedler unter derselben Fahne alt werden können.“
 
-Es war eine gute Rede. Zu gut, dachte Mara, und dann schämte sie sich für den Gedanken, denn der alte Mann weinte nicht, aber seine Hände zitterten, und er setzte sich, als hätte ihm jemand eine Last abgenommen, die er seit Jahren trug. Pavel Ostrov übersetzte jeden Satz, exakt, ohne Verzierung. Mei-Lin Zhao hörte zu wie eine Frau, die eine Rechnung prüft und keinen Fehler findet — und der das nicht gefällt.
+Es war eine gute Rede. Zu gut, dachte Mara, und dann schämte sie sich für den Gedanken, denn der alte Mann weinte nicht, aber seine Hände zitterten, und er setzte sich, als hätte ihm jemand eine Last abgenommen, die er seit Jahren trug. Pavel Ostrov übersetzte jeden Satz ohne Verzierung. Mei-Lin Zhao hörte zu wie eine Frau, die eine Aufstellung prüft und keinen Fehler findet — und der das nicht gefällt.
 
 Cross beugte sich zu Mara. „Sie hat den Moment gewonnen“, murmelte sie. „Merken Sie sich das: Tanabe gewinnt Momente. Wir müssen dafür sorgen, dass sie nicht auch die Verträge gewinnt.“
 
@@ -176,7 +182,7 @@ Mara nickte und sah zu Kenjiro Sato, der den alten Mann ansah, als speichere er 
 
 Mara hob zwei Finger, kaum sichtbar. Denis verstand. Er war schon dabei: Aufzeichnung, Abgleich, die stille Arbeit eines Mannes, der Sprachen liebte, weil sie sich nicht bestechen ließen — nur biegen.
 
-Ostrov übersetzte gut. Das war die erste Erkenntnis. Die zweite kam, als Tanabe antwortete und Ostrov einen Satz ausließ. Einen einzigen: Tanabes Satz über die Siedlerfahne, darüber, dass sie nicht kleiner sei als die anderen, nur jünger. Ostrov übersetzte die Begrüßung, die Anerkennung, den Dank — und ließ die Fahne weg, wie man einen Stein aus einem Schuh schüttelt.
+Ostrov übersetzte gut. Das war die erste Erkenntnis. Die zweite kam, als Tanabe antwortete und Ostrov einen Satz ausließ. Einen einzigen: Tanabes Satz über die Siedlerfahne, darüber, dass sie nicht kleiner sei als die beiden großen Fahnen, nur jünger. Ostrov übersetzte die Begrüßung, die Anerkennung, den Dank — und ließ die Fahne weg, wie man einen Stein aus einem Schuh schüttelt.
 
 „Absicht oder Angst?“, flüsterte Denis, als der Applaus — jetzt doch, verhalten — durch den Saal ging.
 
@@ -186,7 +192,7 @@ Ostrov übersetzte gut. Das war die erste Erkenntnis. Die zweite kam, als Tanabe
 
 „Oder der Satz war geplant. Von wem auch immer.“
 
-Denis schrieb es ins Papierbuch: *Ostrov. Fahne fehlt.* Dann, nach einem Moment, fügte er hinzu: *Wer plant einen Satz, plant auch die Antwort.* Mara sah zu Reihe drei, wo der alte Mann saß, die Hände auf den Knien, und nicht wusste, dass sein Satz vielleicht nicht seiner gewesen war. Oder doch. Das war das Grausame an solchen Tagen: Auch eine wahre Sache konnte ein Werkzeug sein.
+Denis schrieb es ins Papierbuch: *Ostrov. Fahne fehlt.* Dann, nach einem Moment, fügte er hinzu: *Wer plant einen Satz, plant auch die Antwort.* Mara sah zu Reihe drei, wo der alte Mann saß, die Hände auf den Knien, und nicht wusste, dass sein Satz vielleicht nicht seiner gewesen war. Oder doch. Das war das Grausame an solchen Tagen: Auch eine wahre Sache konnte benutzt werden.
 
 **[Weiter → 69]**
 
@@ -212,7 +218,7 @@ Mara sah Mei-Lin Zhao an, und Mei-Lin Zhao sah zurück, als hätte sie darauf ge
 
 Als der alte Mann sprach, veränderte sich in Mei-Lins Gesicht nichts — und genau das war die Veränderung. Eine Frau, die Überraschung beruflich trug wie ein Kleid, wurde für einen Herzschlag leer. Dann lächelte sie wieder, höflich, bewundernd, und klatschte an der richtigen Stelle. Aber Mara hatte die Leere gesehen. Der Satz des Siedlers war nicht Yu Jings Satz gewesen. Er war auch nicht Tanabes gewesen. Er gehörte jemandem Dritten, und Mei-Lin Zhao, die alles kannte, kannte ihn nicht.
 
-„Interessant“, sagte Denis neben ihr, der ihrem Blick gefolgt war. „Unsere Freundin hat gerade etwas gelernt. Das passiert ihr selten. Das macht sie gefährlich oder ehrlich. Beides ist Arbeit.“
+„Interessant“, sagte Denis neben ihr, der ihrem Blick gefolgt war. „Unsere Freundin hat gerade etwas gelernt. Das passiert ihr selten. Das macht sie gefährlich oder offen. Beides ist Arbeit.“
 
 In der Pause kam Mei-Lin an Maras Stuhl vorbei, nah genug für einen Satz, der für niemand sonst bestimmt war: „Ihr alter Mann hat heute mehr für die JSA getan als ihre ganze Flotte. Wenn er nicht auf der Liste gestanden hätte, Leutnantin — wer hätte ihn dann gehört?“ Sie ging weiter, und der Satz blieb wie ein Geruch im Raum: Jemand hatte die fünf Namen auf die Liste gesetzt, und selbst Yu Jing wusste nicht, wer. Oder Mei-Lin wollte, dass Mara das glaubte. Bei ihr war auch das eine Waffe.
 
@@ -220,7 +226,7 @@ In der Pause kam Mei-Lin an Maras Stuhl vorbei, nah genug für einen Satz, der f
 
 ## 69
 
-Die Pause war keine Pause. Sie war der eigentliche Verhandlungsraum, nur mit Tee statt Tisch. Im Schatten der Stoffbahnen standen die Delegationen in kleinen Gruppen und taten so, als sprächen sie über das Wetter auf Shinju, während sie über die nächsten zehn Jahre sprachen. Mara hielt eine Tasse, die sie nicht trank, und sah Reiko Amamiya am Rand stehen, die Kamera gesenkt, die Augen nicht.
+Die Pause war keine Pause. Sie war der eigentliche Verhandlungsraum, nur mit Tee statt Tisch. Im Schatten der Stoffbahnen standen die Delegationen in kleinen Gruppen und taten so, als sprächen sie über Hitze und Sand auf Shinju, während sie über die nächsten zehn Jahre sprachen. Mara hielt eine Tasse, die sie nicht trank, und sah Reiko Amamiya am Rand stehen, die Kamera gesenkt, die Augen nicht.
 
 **Kempeitai** war ein Wort, das die Älteren noch aus den Geschichtsbüchern kannten und die Jüngeren aus den Warnungen ihrer Ausbilder: die Militärpolizei des alten Japan, gefürchtet, allgegenwärtig, ein Staat im Staat. Die neue JSA schwor, ihre Kempeitai sei anders — interne Sicherheit, Schutz vor Spionage, nichts weiter. Reiko Amamiya, neununddreißig, war der Beweis und die Widerlegung zugleich. Sie hatte einen echten Spion gefunden, im Uprising, als alle anderen wegsahen. Sie hatte auch einen zweiten erfunden, als der erste nicht reichte, um ihre Abteilung zu rechtfertigen. Sie roch Verrat, auch wo keiner war, und manchmal roch sie ihn, weil er da war. Tanabe duldete sie, wie man einen Wachhund duldet, der gelegentlich die eigenen Leute beißt. Reikos Blick ging über den Saal wie eine Hand über eine Landkarte: Wer sprach mit wem, wer lachte zu laut, wer stand zu nah bei Yu Jing.
 
@@ -229,6 +235,8 @@ Dann stand Mei-Lin Zhao neben Mara, als wäre sie aus dem Schatten gewachsen. �
 „Und was bekommt die JSA dafür, dass sie ihre eigene Zukunft unterschreibt?“
 
 „Ruhe“, sagte Mei-Lin. „Und etwas, das Sie interessieren dürfte: medizinische Lieferungen. Silk-basiert. Über Kanäle, die es offiziell nicht gibt. Für die Klinik hier. Für wen auch immer.“ Sie sah Mara an, und in ihrem Blick war kein Triumph, nur Präzision. Sie wusste von Tomas. Natürlich wusste sie von Tomas. „Ehre ist eine Währung, Leutnantin. Ich biete Ihnen einen Wechselkurs.“
+
+**Silk** war ein seltener medizinischer Rohstoff, aus dem die wirksamsten Heilmittel der Menschlichen Sphäre gemacht wurden. Eine kleine Dosis konnte Nerven retten, Wunden schließen und Krankheiten aufhalten, gegen die sonst nichts half. Silk war teuer, streng verteilt und für viele Kranke der Unterschied zwischen einem Leben mit Einschränkungen und einem Leben ohne Zukunft. Wer Silk anbot, bot keine Ware an. Er bot Zeit an — und wusste genau, wem sie fehlte.
 
 Mara spürte die Tasse in ihrer Hand, heiß und nutzlos. Hinter Mei-Lin fotografierte Reiko den Raum, und das Klicken war wie ein zweiter Herzschlag.
 
@@ -246,9 +254,9 @@ Mei-Lin neigte den Kopf. „Nein wozu genau? Zu Ruhe? Zu Medizin? Zu einem Jahr 
 
 „Nein zu einem Angebot, das an mich gerichtet ist, weil Sie wissen, dass mein Bruder krank ist. Das ist kein Angebot, Frau Zhao. Das ist ein Preis, und ich bin nicht zu verkaufen. Shinju auch nicht, soweit ich weiß.“
 
-„Jeder ist zu verkaufen, Leutnantin. Die Ehrlichen nennen nur ihren Preis beim Namen.“ Mei-Lin lächelte, aber es erreichte ihre Augen nicht. „Ich respektiere Ihr Nein. Ich notiere es. Yu Jing notiert alles, das wissen Sie. Wenn Sie es sich anders überlegen — die Kanäle bleiben offen. Silk verdirbt nicht. Brüder schon, verzeihen Sie die Direktheit.“
+„Jeder ist zu verkaufen, Leutnantin. Manche nennen nur offen, was sie wollen.“ Mei-Lin lächelte, aber es erreichte ihre Augen nicht. „Ich respektiere Ihr Nein. Ich notiere es. Yu Jing notiert alles, das wissen Sie. Wenn Sie es sich anders überlegen — die Kanäle bleiben offen. Silk verdirbt nicht. Brüder schon, verzeihen Sie die Direktheit.“
 
-Sie ging. Mara stand mit der kalten Tasse da und hasste die Präzision, mit der der Satz getroffen hatte. Tomas, Lichtjahre entfernt, seine linke Hand, die Dosis, die kleiner wurde. Sie hatte nein gesagt, und es war richtig, und es fühlte sich an wie ein Verrat an der einzigen Person, die sie nie verraten wollte. Das war der Preis schöner Prinzipien: Man zahlte ihn nicht selbst. Man ließ ihn von anderen zahlen und nannte es Haltung.
+Sie ging. Mara stand mit der kalten Tasse da und hasste die Präzision, mit der der Satz getroffen hatte. Tomas, Lichtjahre entfernt, seine linke Hand, die Dosis, die kleiner wurde. Sie hatte nein gesagt, und es war richtig, und es fühlte sich an wie ein Verrat an der einzigen Person, die sie nie verraten wollte. Sie hatte ihre Haltung bewahrt. Die Folgen würde Tomas tragen, nicht sie.
 
 Reiko Amamiya trat an sie heran, die Kamera gesenkt. „Sie haben mit Yu Jing gesprochen“, sagte sie. Es war keine Frage.
 
@@ -272,7 +280,7 @@ Mei-Lin zählte sie auf wie eine Speisekarte: Abzug der Kestrel-Einheiten in zw�
 
 „Planeten sind klein, wenn es um Geld geht.“ Mei-Lin sah in den Saal, wo Tanabe mit den Siedlerältesten sprach. „Verstehen Sie das Angebot, Leutnantin: Es ist gut. Es ist so gut, dass Ihre Oberstin es ablehnen wird, weil es von uns kommt, und Tanabe es ablehnen wird, weil es ihre Zukunft kostet. Und trotzdem wird es in einem Jahr das sein, was alle sich wünschen, sie hätten angenommen. Ich biete Ihnen die Chance, die Einzige zu sein, die es verstanden hat.“
 
-Mara schrieb nichts auf. Sie merkte sich alles, Wort für Wort, wie Denis es sie gelehrt hatte. Als Mei-Lin ging, blieb der Geruch ihres Parfüms zurück, teuer und fehl am Platz in der Wüste. Mara dachte: Ein Angebot, das wie Ehre aussieht und wie Kauf riecht. Sie musste Denis finden. Denis fand Rechnungen.
+Mara schrieb nichts auf. Sie merkte sich alles, Wort für Wort, wie Denis es sie gelehrt hatte. Als Mei-Lin ging, blieb der Geruch ihres Parfüms zurück, teuer und fehl am Platz in der Wüste. Mara dachte: Ein Angebot, das wie Ehre aussieht und wie Kauf riecht. Sie musste Denis finden. Denis fand die Zahlen dahinter.
 
 **[Weiter → 75]**
 
@@ -280,7 +288,7 @@ Mara schrieb nichts auf. Sie merkte sich alles, Wort für Wort, wie Denis es sie
 
 „Wer hat die fünf Namen auf die Liste gesetzt?“, fragte Mara.
 
-Mei-Lin blinzelte. Es war die erste ehrliche Bewegung, die Mara an ihr sah. „Sie glauben, wir waren es.“
+Mei-Lin blinzelte. Es war die erste ungespielte Bewegung, die Mara an ihr sah. „Sie glauben, wir waren es.“
 
 „Der Händler in Reihe drei beliefert Ihre Kanäle. Der Übersetzer lässt Sätze weg. Der Siedler spricht einen Satz, der zu gut ist, um Zufall zu sein. Ja, ich glaube, Sie waren es.“
 
@@ -288,7 +296,7 @@ Mei-Lin blinzelte. Es war die erste ehrliche Bewegung, die Mara an ihr sah. „S
 
 Sie ging, und Mara stand da mit einer Information, die wie ein Geschenk aussah und wie eine Falle roch. Jemand für alle. Niemand bezahlt ihn. Sie dachte an Pavel Ostrov, der Sätze weg ließ, und an den Händler, der alle belieferte, und an Reiko, die alles fotografierte. Oder an jemanden, den sie noch nicht gesehen hatte — was auf Shinju, wo jeder jeden zu kennen behauptete, die gefährlichste Art von Person war.
 
-Denis würde die Rechnung finden. Das tat er immer. Die Frage war nur, wessen Namen darauf standen.
+Denis würde die Zahlen finden. Das tat er immer. Die Frage war nur, wessen Namen daneben standen.
 
 **[Weiter → 75]**
 
@@ -296,15 +304,15 @@ Denis würde die Rechnung finden. Das tat er immer. Die Frage war nur, wessen Na
 
 „Ich muss das melden“, sagte Mara.
 
-„Natürlich müssen Sie das.“ Mei-Lin trat einen Schritt zurück und wurde wieder zur Delegierten, höflich, distanziert, fotografierbar. „Melden Sie es exakt. Auch den Teil mit Ihrem Bruder. Besonders den. Ihre Oberstin wird wissen wollen, warum Yu Jing ihn kennt.“
+„Natürlich müssen Sie das.“ Mei-Lin trat einen Schritt zurück und wurde wieder zur Delegierten, höflich, distanziert, fotografierbar. „Melden Sie es genau. Auch den Teil mit Ihrem Bruder. Besonders den. Ihre Oberstin wird wissen wollen, warum Yu Jing ihn kennt.“
 
 Cross hörte sich den Bericht im Nebenraum an, zwischen gestapelten Stühlen und einer Kiste mit Fahnen, die nicht aufgehängt worden waren. Sie unterbrach nicht. Am Ende sagte sie: „Gut gemacht. Und jetzt vergessen Sie das Angebot. Offiziell hat es nie stattgefunden.“
 
 „Und inoffiziell?“
 
-„Inoffiziell ist es das erste vernünftige Angebot seit dem Uprising, und genau deshalb ist es Gift. Wenn wir es annehmen, gehören wir Yu Jing. Wenn wir es ablehnen, gehören wir der JSA. Wenn wir es melden, gehören wir O-12.“ Cross rieb sich die Stirn, eine seltene, menschliche Geste. „Sie haben richtig gehandelt, Voss. Das heißt nicht, dass es uns hilft. Gehen Sie zurück in den Saal. Lächeln Sie. Seien Sie ein Gast. Und Voss — Ihr Bruder. Es tut mir leid, dass er in dieser Akte steht. Er sollte es nicht.“
+„Inoffiziell ist es das erste vernünftige Angebot seit dem Uprising, und genau deshalb ist es Gift. Wenn wir es annehmen, gehören wir Yu Jing. Wenn wir es ablehnen, gehören wir der JSA. Wenn wir es melden, gehören wir O-12.“ Cross rieb sich die Stirn, eine seltene, menschliche Geste. „Sie haben richtig gehandelt, Voss. Das heißt nicht, dass es uns hilft. Gehen Sie zurück in den Saal. Lächeln Sie. Seien Sie ein Gast. Und Voss — Ihr Bruder. Es tut mir leid, dass er in diesen Unterlagen steht. Er sollte es nicht.“
 
-Mara nickte und ging. In der Tür dachte sie, dass Cross Menschen als Werkzeug benutzte und es Vertrauen nannte — und dass sie, Mara, gerade dankbar dafür war, benutzt zu werden, statt allein zu entscheiden. Das war vielleicht die ehrlichste Bilanz des Tages.
+Mara nickte und ging. In der Tür dachte sie, dass Cross Menschen als Werkzeug benutzte und es Vertrauen nannte — und dass sie, Mara, gerade dankbar dafür war, benutzt zu werden, statt allein zu entscheiden. 
 
 **[Weiter → 75]**
 
@@ -312,15 +320,15 @@ Mara nickte und ging. In der Tür dachte sie, dass Cross Menschen als Werkzeug b
 
 „Wiederholen Sie das vor Kommandantin Tanabe“, sagte Mara. „Wenn es ein Angebot an Shinju ist, gehört es Shinju.“
 
-Mei-Lin sah sie an, lange, und etwas wie Respekt — oder Neugier — bewegte sich in ihrem Gesicht. „Sie sind mutiger oder dümmer, als Ihre Akte sagt.“
+Mei-Lin sah sie an, lange, und etwas wie Respekt — oder Neugier — bewegte sich in ihrem Gesicht. „Sie sind mutiger oder dümmer, als Ihre Unterlagen sagen.“
 
-„Meine Akte lügt. Fragen Sie Reiko.“
+„Fragen Sie Reiko, was sie über mich aufgeschrieben hat.“
 
 Tanabe kam, hörte zu, ohne sich zu setzen, die Hände hinter dem Rücken. Mei-Lin wiederholte das Angebot, Wort für Wort, ohne die Stelle mit Tomas. Tanabe hörte es zu Ende an. Dann sagte sie: „Yu Jing bietet uns Ruhe, wenn wir unterschreiben, dass wir nie wieder vorkommen. Das ist kein Angebot. Das ist ein Grabstein mit guter Kalligrafie.“
 
 „Kommandantin —“
 
-„Die Shindenbutai dankt für die Aufmerksamkeit. Wir werden heute anerkannt oder wir werden es nicht. Aber wir werden es nicht kaufen.“ Tanabe verbeugte sich exakt so tief, wie es die Etikette verlangte, und nicht einen Grad tiefer. Mei-Lin erwiderte die Verbeugung mit derselben Präzision. Zwei Frauen, zwei Staaten, ein Hangar voller Stühle.
+„Die Shindenbutai dankt für die Aufmerksamkeit. Wir werden heute anerkannt oder wir werden es nicht. Aber wir werden es nicht kaufen.“ Tanabe verbeugte sich so tief, wie es die Etikette verlangte, und nicht einen Grad tiefer. Mei-Lin erwiderte die Verbeugung mit derselben Präzision. Zwei Frauen, zwei Staaten, ein Hangar voller Stühle.
 
 Als Mei-Lin gegangen war, sagte Tanabe zu Mara: „Sie hätten es mir nicht zeigen müssen. Sie hätten es für sich behalten und etwas dafür bekommen können.“
 
@@ -328,7 +336,7 @@ Als Mei-Lin gegangen war, sagte Tanabe zu Mara: „Sie hätten es mir nicht zeig
 
 „Warum haben Sie es nicht getan?“
 
-Mara dachte an Tomas, an Silk, an Wechselkurse. „Weil ich nicht der Preis sein will“, sagte sie. Tanabe nickte, als wäre das eine Antwort, die sie in ihrem eigenen Leben schon einmal gegeben hatte — und für die sie noch zahlte.
+Mara dachte an Tomas und an Silk. „Weil ich nicht der Preis sein will“, sagte sie. Tanabe nickte, als wäre das eine Antwort, die sie in ihrem eigenen Leben schon einmal gegeben hatte — und für die sie noch zahlte.
 
 **[Weiter → 75]**
 
@@ -336,15 +344,15 @@ Mara dachte an Tomas, an Silk, an Wechselkurse. „Weil ich nicht der Preis sein
 
 Denis fand Mara hinter der Halle, wo die Generatoren summten und der Sand in kleinen Wirbeln über den Beton lief. Er hatte sein Papierbuch in der Hand und das Tablet unter dem Arm, und er sah aus wie ein Mann, der eine Leiche im Keller gefunden hatte und jetzt entscheiden musste, wem er es zuerst sagte.
 
-„Die Rechnung“, sagte er. „Hinter dem Angebot. Hinter der Liste. Hinter allem.“ Er öffnete das Buch. „Die Zeremonie kostet Geld, Mara. Stühle, Stoff, Tee, Sicherheit, Übertragung. Bezahlt wurde über eine Firma in Shinju-Stadt, die es seit elf Tagen gibt. Die Firma gehört einer anderen Firma. Die gehört einem Fonds. Der Fonds —“ er blätterte um — „gehört zu einem Netz, das ich aus Porto Azul kenne. Nicht Yu Jing. Nicht PanOceania. Ein Vermittler. Jemand, der Kriege nicht führt, sondern sie versichert.“
+„Die Zahlen“, sagte er. „Hinter dem Angebot. Hinter der Liste. Hinter allem.“ Er öffnete das Buch. „Die Zeremonie kostet Geld, Mara. Stühle, Stoff, Tee, Sicherheit, Übertragung. Bezahlt wurde über eine Firma in Shinju-Stadt, die es seit elf Tagen gibt. Die Firma gehört einer anderen Firma. Die gehört einem Fonds. Der Fonds —“ er blätterte um — „gehört zu einem Netz, das ich aus Porto Azul kenne. Nicht Yu Jing. Nicht PanOceania. Ein Vermittler. Jemand, der Kriege nicht führt, sondern sie versichert.“
 
 In diesem Moment kam eine junge Soldatin um die Ecke, schnell, die Karte in der Hand, die sie offenbar abgeben sollte, und blieb stehen, als sie die beiden sah.
 
-**Nokizaru** — „Affen der Ebene“ nannten die alten Regimenter sie halb spöttisch, halb respektvoll — waren die Aufklärer der Shindenbutai: leicht, schnell, allein weit vor der Linie, mit Karten im Kopf statt im Gerät. Rin Hoshino, einundzwanzig, Beste ihres Jahrgangs, konnte das Gelände um Shinju-Stadt auswendig zeichnen, jeden Brunnen, jeden Schatten um Mittag. Was sie nicht konnte, war, Menschen zu lesen, die nicht in ihr Bild von Helden passten. Sie meldete ehrlich, das war ihre Stärke. Sie wollte Helden sehen, das war ihre Gefahr. Jetzt stand sie da, die Meldung in der Hand, und sah Denis' Papierbuch an, als wäre es eine Waffe, die sie nicht kannte.
+**Nokizaru** — „Affen der Ebene“ nannten die alten Regimenter sie halb spöttisch, halb respektvoll — waren die Aufklärer der Shindenbutai: leicht, schnell, allein weit vor der Linie, mit Karten im Kopf statt im Gerät. Rin Hoshino, einundzwanzig, Beste ihres Jahrgangs, konnte das Gelände um Shinju-Stadt auswendig zeichnen, jeden Brunnen, jeden Schatten um Mittag. Was sie nicht konnte, war, Menschen zu lesen, die nicht in ihr Bild von Helden passten. Sie meldete, was sie sah, das war ihre Stärke. Sie wollte Helden sehen, das war ihre Gefahr. Jetzt stand sie da, die Meldung in der Hand, und sah Denis' Papierbuch an, als wäre es eine Waffe, die sie nicht kannte.
 
 „Kommandantin Tanabe lässt fragen, ob die Gäste bereit sind“, sagte Rin. „Und —“ sie zögerte — „die Siedler draußen. Es werden mehr. Und einer von ihnen trägt etwas, das ich nicht einordnen kann. Kein Gewehr. Etwas Langes, in Stoff gewickelt.“
 
-Denis sah Mara an. Die Rechnung in seinem Buch, die fünf Namen, das Angebot, jetzt ein Mann mit einem Bündel vor der Halle. Der Tag zog seine Fäden zusammen, und Mara musste entscheiden, welchen sie zuerst zog.
+Denis sah Mara an. Die Aufstellung in seinem Buch, die fünf Namen, das Angebot, jetzt ein Mann mit einem Bündel vor der Halle. Der Tag zog seine Fäden zusammen, und Mara musste entscheiden, welchen sie zuerst zog.
 
 **[1]** Mit Denis die Firmenkette bis zum Ende verfolgen, jetzt, bevor die Zeremonie weitergeht. [Information: Rechnung] → 76
 **[2]** Rin zum Außenposten begleiten und das Bündel selbst prüfen. [Information: Perimeter; Beziehung: Rin] → 77
@@ -392,13 +400,13 @@ Rin starrte auf die Namen. Lina senkte die Hand vom Gewehr. Mara dachte an Denis
 
 „Lina, Außenposten. Rin zeigt dir den Mann mit dem Bündel. Keine Schüsse, keine Helden, nur Augen.“
 
-„Verstanden.“ Lina sah Rin an, die junge Aufklärerin mit den Karten im Kopf, und etwas in ihrem Gesicht wurde weicher. „Komm, Kleine. Ich zeige dir, wie man eine Menge liest. Karten sind ehrlich. Menschen nicht.“
+„Verstanden.“ Lina sah Rin an, die junge Aufklärerin mit den Karten im Kopf, und etwas in ihrem Gesicht wurde weicher. „Komm, Kleine. Ich zeige dir, wie man eine Menge liest. Karten lügen nicht. Menschen schon.“
 
-Sie gingen, und Mara blieb mit Denis und der Rechnung. Er zeigte ihr die Kette, Firma für Firma, bis zum Vermittler, der Kriege versicherte und Geschichten besaß. Als er fertig war, sagte Mara: „Also ist die Zeremonie eine Bühne, und wir sind die Schauspieler, und jemand verkauft die Karten.“
+Sie gingen, und Mara blieb mit Denis und seiner Aufstellung. Er zeigte ihr die Kette, Firma für Firma, bis zum Vermittler, der Kriege versicherte und Geschichten besaß. Als er fertig war, sagte Mara: „Also ist die Zeremonie eine Bühne, und wir sind die Schauspieler, und jemand verkauft die Karten.“
 
 „Ja. Aber Schauspieler können improvisieren. Das hasst er. Improvisation steht in keinem Vertrag.“
 
-Mara dachte an June, die Lina drei Seiten geschrieben hatte, von denen Lina eine gelesen hatte. An Aisha, die Denis' Kinder allein großzog, während er hier Rechnungen las. An Tomas, der ein schiefes Boot bauen wollte. Familie über Lichtjahre: Briefe, die zu spät kamen, Anrufe, die abbrachen, Liebe als Fernwartung. Und hier, in der Wüste, ein Mann, der all das in eine Geschichte verwandeln wollte, die er verkaufen konnte.
+Mara dachte an June, die Lina drei Seiten geschrieben hatte, von denen Lina eine gelesen hatte. An Aisha, die Denis' Kinder allein großzog, während er hier Firmenketten las. An Tomas, der ein schiefes Boot bauen wollte. Familie über Lichtjahre: Briefe, die zu spät kamen, Anrufe, die abbrachen, Liebe als Fernwartung. Und hier, in der Wüste, ein Mann, der all das in eine Geschichte verwandeln wollte, die er verkaufen konnte.
 
 „Dann improvisieren wir“, sagte Mara. „Aber so, dass es niemandem schadet. Außer ihm.“
 
@@ -408,17 +416,17 @@ Denis lächelte zum ersten Mal an diesem Tag echt. „Das, Leutnantin, ist der e
 
 ## 79
 
-Tanabe hörte sich beides an — die Rechnung und das Bündel — ohne eine Miene zu verziehen. Sie stand in einem Nebenraum, vor ihr die Rede, neben ihr ein Glas Wasser, das sie nicht anrührte.
+Tanabe hörte sich beides an — die Firmenkette und das Bündel — ohne eine Miene zu verziehen. Sie stand in einem Nebenraum, vor ihr die Rede, neben ihr ein Glas, das sie nicht anrührte.
 
 „Ein Vermittler“, sagte sie. „Der unsere Anerkennung versichert wie ein Schiff.“ Sie sah auf ihre Hände. „Im Uprising gab es auch solche Männer. Sie verkauften uns Munition und Yu Jing die Karten unserer Stellungen. Wir nannten sie Händler, weil wir sie brauchten. Heute brauchen wir sie nicht. Aber sie brauchen uns.“
 
 „Was tun wir?“, fragte Mara.
 
-„Wir machen die Zeremonie zu Ende. Ehrlich. Ohne die fünf Namen zu verstecken und ohne sie zu benutzen. Wenn der Siedler spricht, hört er zu. Wenn der Lehrer kommt, sitzt er. Wenn die Ärztin lächelt, ist es ihr Lächeln, nicht seins.“ Tanabe stand auf. „Und den Mann mit dem Bündel lassen wir herein, wenn er will. Eine Stange mit Namen ist keine Waffe. Es sei denn, man fürchtet Namen.“
+„Wir machen die Zeremonie zu Ende. Offen. Ohne die fünf Namen zu verstecken und ohne sie zu benutzen. Wenn der Siedler spricht, hört er zu. Wenn der Lehrer kommt, sitzt er. Wenn die Ärztin lächelt, ist es ihr Lächeln, nicht seins.“ Tanabe stand auf. „Und den Mann mit dem Bündel lassen wir herein, wenn er will. Eine Stange mit Namen ist keine Waffe. Es sei denn, man fürchtet Namen.“
 
 „Reiko wird es anders sehen.“
 
-„Reiko sieht alles anders. Das ist ihre Aufgabe. Meine ist es, zu entscheiden.“ Tanabe ging zur Tür, blieb stehen. „Danke, dass Sie es mir gesagt haben, Leutnantin. Cross hätte es mir nicht gesagt. Das merke ich mir. Auch das ist eine Buchhaltung.“
+„Reiko sieht alles anders. Das ist ihre Aufgabe. Meine ist es, zu entscheiden.“ Tanabe ging zur Tür, blieb stehen. „Danke, dass Sie es mir gesagt haben, Leutnantin. Cross hätte es mir nicht gesagt. Das merke ich mir. “
 
 **[Weiter → 81]**
 
@@ -432,9 +440,9 @@ Cross sah sie an, lange. „Sie lernen zu schnell, Voss. Das ist unbequem.“ Si
 
 „Und der Mann mit dem Bündel?“
 
-„Prüfen. Höflich. Wenn es eine Stange mit Namen ist, lassen wir ihn herein. Wenn es etwas anderes ist, will ich es wissen, bevor die Kameras es wissen.“ Cross drehte sich um. „Und Voss: Die Rechnung. Denis' Kette. Das geht in keinen Bericht, den O-12 liest. Noch nicht. Erst will ich wissen, wer bei uns unterschrieben hat. Denn jemand hat unterschrieben. Firmen gründen sich nicht selbst.“
+„Prüfen. Höflich. Wenn es eine Stange mit Namen ist, lassen wir ihn herein. Wenn es etwas anderes ist, will ich es wissen, bevor die Kameras es wissen.“ Cross drehte sich um. „Und Voss: Die Kette, die Denis gefunden hat. Das geht in keinen Bericht, den O-12 liest. Noch nicht. Erst will ich wissen, wer bei uns unterschrieben hat. Denn jemand hat unterschrieben. Firmen gründen sich nicht selbst.“
 
-Mara nickte. Das war Cross: Sie benutzte Menschen als Werkzeug und nannte es Vertrauen — aber sie wusste, wo die Werkzeuge lagen, und sie vergaß nie, wer sie geschärft hatte.
+Mara nickte. Das war Cross: Sie setzte Menschen ein und nannte es Vertrauen — aber sie wusste, wen sie wohin gestellt hatte und warum.
 
 **[Weiter → 81]**
 
@@ -446,9 +454,11 @@ Die Zeremonie ging weiter, wie Zeremonien es tun: Hymnen, Reden, eine Unterschri
 
 Rin sah hin, und ihre Augen, trainiert für Gelände, lernten Menschen. „Die Frau mit dem roten Tuch“, sagte sie langsam. „Sie hat dreimal auf ihr Comlog gesehen. Und der Junge neben ihr — er hält etwas in der Tasche. Kein Stein. Etwas Flaches.“
 
+**Comlog** hieß das persönliche Gerät, das fast jeder bei sich trug: Telefon, Ausweis, Terminkalender und Briefkasten in einem. Wer dreimal darauf sah, wartete meist auf eine Nachricht, die nicht kam — oder auf eine, vor der er sich fürchtete.
+
 „Gut“, sagte Lina. „Du lernst. Jetzt die schwere Lektion: Nicht jeder, der etwas versteckt, ist ein Feind. Manche verstecken nur ihre Angst. Oder einen Brief, den sie nicht öffnen wollen.“ Sie sagte es leicht, aber Mara, die gerade dazukam, hörte June darin, und Ithils Antwort, die Lina nicht öffnete, und alles, was man bei sich trug, ohne es zu zeigen.
 
-Dann bewegte sich die Menge. Nicht panisch — wie Wasser, das eine Richtung findet. Der alte Lehrer mit der Namensstange ging langsam auf die Halle zu, und die Siedler machten ihm Platz, und die Wachen sahen zu Tanabe, und Tanabe war drinnen, und die Entscheidung lag hier draußen, bei einer Fusilierin, einer Aufklärerin und einer Leutnantin, die Gast war.
+Dann bewegte sich die Menge. Nicht panisch — sie fand eine Richtung und machte Platz. Der alte Lehrer ging langsam auf die Halle zu: ein pensionierter Lehrer aus Reihe drei, einer der fünf neuen Namen, mit einer langen Stange aus hellem Holz über der Schulter. In das Holz waren die Namen seiner Schüler geschnitzt, Jahr für Jahr, in kleinen, sorgfältigen Zeichen — keine Waffe, sondern die Liste eines Lebens. Er trug sie, und die Siedler machten ihm Platz, und die Wachen sahen zu Tanabe, und Tanabe war drinnen, und die Entscheidung lag hier draußen, bei einer Fusilierin, einer Aufklärerin und einer Leutnantin, die Gast war.
 
 **[1]** Den Lehrer hereinlassen und ihn selbst zu seinem Stuhl in Reihe drei begleiten. [Ruf: Siedler +; Risiko] → 82
 **[2]** Lina und Rin die Menge beruhigen lassen, ohne den Lehrer zu stoppen. [Beziehung: Lina, Rin] → 83
@@ -480,13 +490,13 @@ Lina verstand sofort. Sie trat in die Menge, nicht als Wache, sondern als Mensch
 
 „Siehst du“, sagte Lina. „Das ist die ganze Ausbildung. Der Rest ist Schießen, und das kann jeder Idiot.“
 
-Der Lehrer erreichte die Tür, wurde eingelassen, und die Menge atmete aus wie ein einziges Tier. Mara sah Lina und Rin nebeneinander stehen, die Fusilierin und die Nokizaru, zwei junge Frauen aus zwei Staaten, die beide Briefe bei sich trugen, die sie nicht öffneten — Lina den von June und Ithil, Rin den ihrer Freundin, die nicht mehr schrieb. Vielleicht würden sie sich das eines Tages erzählen. Vielleicht war genau dafür dieser Tag da: nicht für Fahnen, sondern für die Leute, die unter ihnen standen und lernten, einander zu lesen.
+Der Lehrer erreichte die Tür, wurde eingelassen, und die Menge atmete aus wie ein einziges Tier. Mara sah Lina und Rin nebeneinander stehen, die Fusilierin und die Nokizaru, zwei junge Frauen aus zwei Staaten, die beide Briefe bei sich trugen, die sie nicht öffneten — Lina Junes Seiten und Ithils noch geschlossenen Umschlag, Rin den Brief ihrer Freundin, die nicht mehr schrieb. Rin blieb neben Lina stehen, bis die Tür der Halle sich wieder schloss.
 
 **[Weiter → 87]**
 
 ## 84
 
-Mara rief Kenjiro Sato, und er kam, wie er alles tat: ohne Eile und ohne einen Schritt zu viel. Er sah den Lehrer, die Stange, die Menge, die Wachen. Dann tat er etwas, das niemand erwartet hatte: Er ging dem alten Mann entgegen, verbeugte sich — exakt, tief genug für einen Lehrer — und nahm die Stange nicht ab, sondern ging neben ihm, eine Handbreit entfernt, wie eine Wache, die einen Gast geleitet.
+Mara rief Kenjiro Sato, und er kam, wie er alles tat: ohne Eile und ohne einen Schritt zu viel. Er sah den Lehrer, die Stange, die Menge, die Wachen. Dann tat er etwas, das niemand erwartet hatte: Er ging dem alten Mann entgegen, verbeugte sich — tief genug für einen Lehrer — und nahm die Stange nicht ab, sondern ging neben ihm, eine Handbreit entfernt, wie eine Wache, die einen Gast geleitet.
 
 „Die Kaiserwache entscheidet, wer Gast ist“, sagte Mara leise zu Lina.
 
@@ -546,7 +556,7 @@ Claire Vasseur sah aus wie jemand, der einen Zug verpasst hatte, in dem seine ei
 
 „Wer hat den Satz eingefügt?“
 
-„Das ist die Frage, die O-12 nicht stellen darf, weil die Antwort in drei Hauptstädten peinlich wäre.“ Claire rieb sich das Gesicht. „Ich warne dich zu spät, Mara. Das ist mein Talent. Aber ich warne dich wenigstens ehrlich: Was heute unterschrieben wird, ist eine Flagge aus Papier. Sie hält, solange niemand sie zerreißt. Und der Satz darin ist das Messer.“
+„Das ist die Frage, die O-12 nicht stellen darf, weil die Antwort in drei Hauptstädten peinlich wäre.“ Claire rieb sich das Gesicht. „Ich warne dich zu spät, Mara. Das ist mein Talent. Aber ich warne dich wenigstens offen: Was heute unterschrieben wird, ist eine Flagge aus Papier. Sie hält, solange niemand sie zerreißt. Und der Satz darin ist das Messer.“
 
 Drinnen endete das Lied. Applaus, verhalten, höflich. Die Unterschrift stand bevor: Tanabe, Cross als Zeugin, O-12 als Zeugin, die Siedlerältesten als — was? Als Gäste. Mara musste entscheiden, was sie mit einer Warnung tat, die zu spät kam.
 
@@ -558,7 +568,7 @@ Drinnen endete das Lied. Applaus, verhalten, höflich. Die Unterschrift stand be
 
 ## 88
 
-Mara ging durch den Saal wie durch Wasser: langsam, gegen den Strom der Höflichkeit. Tanabe stand am Podium, die Feder — eine echte, zeremonielle Feder, kein Stift — bereits in der Hand. Mara beugte sich zu ihr und sagte den Satz, den Claire ihr gesagt hatte, Wort für Wort, ohne Verzierung.
+Mara ging Schritt für Schritt zwischen den Stühlen hindurch, gegen die Höflichkeit des Saals. Tanabe stand am Podium, die Feder — eine echte, zeremonielle Feder, kein Stift — bereits in der Hand. Mara beugte sich zu ihr und sagte den Satz, den Claire ihr gesagt hatte, Wort für Wort, ohne Verzierung.
 
 Tanabe hörte zu. Ihr Gesicht veränderte sich nicht. Nur ihre Hand, die die Feder hielt, wurde still — ganz still, wie ein Tier vor dem Sprung.
 
@@ -566,7 +576,7 @@ Tanabe hörte zu. Ihr Gesicht veränderte sich nicht. Nur ihre Hand, die die Fed
 
 „O-12. Jetzt Sie. Gleich alle, wenn Sie es wollen.“
 
-„Wenn ich jetzt nicht unterschreibe, heißt es, die JSA verweigert die Anerkennung. Wenn ich unterschreibe, verkaufe ich die Siedler, die mir heute Morgen Wasser gegeben haben.“ Tanabe sah in den Saal: Reihe drei, der alte Mann, der Lehrer mit seiner Stange, die Ärztin, der Händler, Ostrov mit seinen Lippen. „Im Uprising habe ich eine Stellung gehalten, die ich hätte aufgeben müssen, und wurde befördert. Heute halte ich eine Feder, die ich ablegen muss, und werde dafür bestraft werden. So ist das mit Ehre: Sie ist eine Währung, und der Kurs fällt immer, wenn man sie ausgibt.“
+„Wenn ich jetzt nicht unterschreibe, heißt es, die JSA verweigert die Anerkennung. Wenn ich unterschreibe, verkaufe ich die Siedler, die mir heute Morgen Wasser gegeben haben.“ Tanabe sah in den Saal: Reihe drei, der alte Mann, der Lehrer mit seiner Stange, die Ärztin, der Händler, Ostrov mit seinen Lippen. „Im Uprising habe ich eine Stellung gehalten, die ich hätte aufgeben müssen, und wurde befördert. Heute halte ich eine Feder, die ich ablegen muss, und werde dafür bestraft werden.“
 
 Sie legte die Feder hin. Nicht laut. Nur hin. Die Stille im Saal war wie ein angehaltener Atem von zweihundertneunzehn Menschen. „Bevor ich unterschreibe“, sagte Tanabe laut, in drei Sprachen, „wird der Text vorgelesen. Jeder Satz. Auch der letzte.“
 
@@ -598,7 +608,7 @@ Mara kniete sich neben den Stuhl des Siedlerältesten, in Reihe drei, zwischen d
 
 Tanabe sah ihn an. Cross sah ihn an. Mei-Lin Zhao sah ihn an und lächelte ihr leeres Lächeln, aber ihre Hand, Mara sah es, hielt das Glas zu fest. Reiko fotografierte. Kenjiro Sato senkte den Kopf um einen Grad — vor dem alten Mann, wie am Morgen.
 
-Mara setzte sich wieder in Reihe zwei, das Herz laut. Sie hatte die Warnung weitergegeben an den, den sie betraf. Das war vielleicht die einzige ehrliche Art, mit zu späten Warnungen umzugehen: sie nicht zu behalten.
+Mara setzte sich wieder in Reihe zwei, das Herz laut. Sie hatte die Warnung weitergegeben an den, den sie betraf. Sie hatte die Warnung nicht behalten. Mehr konnte sie in diesem Moment nicht tun.
 
 **[Weiter → 93]**
 
@@ -606,7 +616,7 @@ Mara setzte sich wieder in Reihe zwei, das Herz laut. Sie hatte die Warnung weit
 
 „Denis. Der Text. Jetzt.“
 
-Denis war schon unterwegs, die Finger auf dem Tablet, der Blick der eines Mannes, der Türen öffnete, die keine Griffe hatten. Zwei Minuten, in denen drinnen gesungen wurde und Mara so tat, als höre sie zu. Dann war er zurück, das Papierbuch offen, der Text darin abgeschrieben, von Hand, wie alles Wichtige.
+Denis war schon unterwegs, die Finger auf dem Tablet, der Blick der eines Mannes, der Türen öffnete, die keine Griffe hatten. Zwei Minuten, in denen drinnen gesungen wurde und Mara so tat, als höre sie zu. Dann war er zurück, das Papierbuch offen, der Text darin sorgfältig von Hand abgeschrieben.
 
 „Da“, sagte er und tippte auf den letzten Satz. „Er ersetzt die Siedlerrechte. Elegant formuliert. Wer ihn liest, nickt. Wer ihn versteht, steht auf.“ Er blätterte zurück. „Und hier: Die Fassung von gestern, die alle gelesen haben, hat den Satz nicht. Er kam heute Nacht dazu. Um 03:17 Uhr.“
 
@@ -626,13 +636,13 @@ Claire sah sie an, und in ihrem Gesicht arbeitete etwas, das wie Scham aussah un
 
 „Für den Vermittler.“
 
-„Für ein Netz, das Kriege versichert und Geschichten besitzt. Ja. Und O-12 hat es gewusst und die Warnung langsam gemacht, weil ein Skandal heute schlimmer wäre als ein Unrecht morgen. Das ist die Rechnung meiner Organisation, Mara. Ich habe sie mitgemacht, bis gestern Abend. Dann habe ich sie dir geschickt, zu spät, wie immer.“
+„Für ein Netz, das Kriege versichert und Geschichten besitzt. Ja. Und O-12 hat es gewusst und die Warnung langsam gemacht, weil ein Skandal heute schlimmer wäre als ein Unrecht morgen. So rechnet meine Organisation, Mara. Ich habe sie mitgemacht, bis gestern Abend. Dann habe ich sie dir geschickt, zu spät, wie immer.“
 
 „Warum mir?“
 
-„Weil du in Porto Azul einen Container geöffnet hast, den alle geschlossen lassen wollten. Und weil du Namen aussprichst, statt sie zu zählen.“ Claire sah zur Halle. „Tu, was du tust. Ich werde es in meinen Bericht schreiben, exakt, und wenn sie mich dafür versetzen, dann versetzen sie mich an einen Ort, wo ich früher warnen kann.“
+„Weil du in Porto Azul einen Container geöffnet hast, den alle geschlossen lassen wollten. Und weil du Namen aussprichst, statt sie zu zählen.“ Claire sah zur Halle. „Tu, was du tust. Ich werde es in meinen Bericht schreiben, genau, und wenn sie mich dafür versetzen, dann versetzen sie mich an einen Ort, wo ich früher warnen kann.“
 
-Mara nickte und ging in den Saal, wo die Feder schon in Tanabes Hand lag. Eine zu späte Warnung war immer noch eine Warnung. Man musste sie nur laut genug weitergeben.
+Mara nickte und ging in den Saal, wo die Feder schon in Tanabes Hand lag.
 
 **[Weiter → 93]**
 
@@ -652,7 +662,7 @@ Reiko sagte: „Die Leutnantin hat heute mit Yu Jing gesprochen. Allein. Das ste
 
 Cross sagte: „Die Leutnantin hat den Satz gefunden, der Ihre Siedler verkauft hätte, Kommandantin. Das steht in meinem.“
 
-Mara sah von einer zur anderen und verstand, dass sie jetzt entscheiden musste, welche Wahrheit sie in den Raum stellte — und welche sie bei sich behielt, als Preis oder als Waffe.
+Mara sah von einer zur anderen und verstand, dass sie jetzt entscheiden musste, welche Wahrheit sie in den Raum stellte — und welche sie bei sich behielt.
 
 **[1]** Alles sagen: Vermittler, Rechnung, fünf Namen, Yu-Jing-Angebot. [Information: vollständig; Risiko] → 94
 **[2]** Nur die Rechnung zeigen, das Yu-Jing-Angebot verschweigen. [Information: teilweise; Schuld] → 95
@@ -664,35 +674,35 @@ Mara sah von einer zur anderen und verstand, dass sie jetzt entscheiden musste, 
 
 Mara sagte alles. Den Vermittler, der Kriege versicherte. Die Firmenkette, die Denis gefunden hatte. Die fünf Namen um 03:17 Uhr und den Satz um dieselbe Stunde. Das Yu-Jing-Angebot, Ruhe gegen Zukunft, Silk gegen Schweigen. Sie sagte auch den Teil mit Tomas, weil er dazugehörte und weil sie es leid war, dass andere ihn als Waffe benutzten, während sie ihn als Scham versteckte.
 
-Die Stille danach war anders als im Saal. Kleiner. Ehrlicher.
+Die Stille danach war anders als im Saal. Kleiner. Ruhiger.
 
 „Sie hätten das Angebot annehmen können“, sagte Tanabe.
 
 „Ja.“
 
-„Und Sie haben es mir gezeigt, statt es zu verkaufen.“ Tanabe sah Cross an. „Ihre Leutnantin ist entweder die ehrlichste Offizierin auf Shinju oder die gefährlichste. Ich habe noch nicht entschieden.“
+„Und Sie haben es mir gezeigt, statt es zu verkaufen.“ Tanabe sah Cross an. „Ihre Leutnantin ist entweder sehr mutig oder sehr gefährlich. Ich habe noch nicht entschieden.“
 
 „Beides“, sagte Cross. „Das ist mein Problem mit ihr. Und mein Grund, sie hier zu haben.“
 
 Reiko stand am Rand und schrieb — nicht fotografierte, schrieb, von Hand, in ein kleines Buch, das Mara an Denis' Papierbuch erinnerte. „Der Vermittler“, sagte sie, ohne aufzusehen. „Wir haben eine Akte. Dünn. Zu dünn. Jemand hat sie dünn gemacht.“ Sie sah auf, und in ihrem Blick war etwas, das nicht Feindschaft war, sondern Wiedererkennen. „Ich erfinde Verräter, wenn ich keine finde, Leutnantin. Das wissen alle. Aber diesen hier muss ich nicht erfinden. Das ist neu. Das macht mich —“ sie suchte das Wort — „vorsichtig.“
 
-Tanabe nickte langsam. „Dann arbeiten wir. Alle. Bis der Text sauber ist oder die Zeremonie ehrlich scheitert. Beides ist besser als eine Unterschrift, die lügt.“
+Tanabe nickte langsam. „Dann arbeiten wir. Alle. Bis der Text sauber ist oder die Zeremonie offen scheitert. Beides ist besser als eine Unterschrift, die lügt.“
 
 **[Weiter → 99]**
 
 ## 95
 
-Mara zeigte die Rechnung und schwieg über das Angebot. Es war eine Entscheidung, die sich wie Klugheit anfühlte und wie Feigheit schmeckte. Denis' Kette lag auf dem Tisch: Firma, Firma, Fonds, Vermittler. Tanabe las sie zweimal. Cross las sie einmal und nickte, als bestätige sie etwas, das sie schon gewusst hatte.
+Mara zeigte die Aufstellung und schwieg über das Angebot. Es war eine Entscheidung, die sich wie Klugheit anfühlte und wie Feigheit schmeckte. Denis' Kette lag auf dem Tisch: Firma, Firma, Fonds, Vermittler. Tanabe las sie zweimal. Cross las sie einmal und nickte, als bestätige sie etwas, das sie schon gewusst hatte.
 
 „Und Yu Jing?“, fragte Reiko. „Ihr Gespräch in der Pause. Allein. Lange.“
 
 „Höflichkeiten“, sagte Mara, und das Wort war eine Lüge mit guter Haltung.
 
-Reiko schrieb etwas in ihr kleines Buch. Tanabe sah Mara an, lange, und Mara wusste, dass Tanabe die Lücke sah — die Form des Verschwiegenen — und sich entschied, sie nicht zu öffnen. Noch nicht. Das war eine Schuld, die Mara jetzt bei ihr hatte, und beide wussten es, und keine sprach es aus. Ehre als Währung: Manchmal zahlte man mit Schweigen und bekam Vertrauen auf Kredit.
+Reiko schrieb etwas in ihr kleines Buch. Tanabe sah Mara an, lange, und Mara wusste, dass Tanabe die Lücke sah — die Form des Verschwiegenen — und sich entschied, sie nicht zu öffnen. Noch nicht. Das war eine Schuld, die Mara jetzt bei ihr hatte, und beide wussten es, und keine sprach es aus.
 
-„Der Text wird geprüft“, sagte Tanabe schließlich. „Die Zeremonie geht weiter, wenn er sauber ist. Bis dahin bleiben die Gäste, und wir bleiben ehrlich — soweit wir es können.“ Der letzte Halbsatz war für Mara bestimmt, und sie nahm ihn an wie einen Befehl.
+„Der Text wird geprüft“, sagte Tanabe schließlich. „Die Zeremonie geht weiter, wenn er sauber ist. Bis dahin bleiben die Gäste, und wir bleiben offen — soweit wir es können.“ Der letzte Halbsatz war für Mara bestimmt, und sie nahm ihn an wie einen Befehl.
 
-Draußen sang der Chor wieder, leise, als übe er für einen Tag, der noch kommen würde. Mara dachte an Tomas und an Silk und an den Preis von Dingen, die man nicht sagte. Sie hatte Shinju geschützt und sich selbst einen kleinen, privaten Verrat geleistet. Vielleicht war das der Anfang jeder Akte, die Reiko über sie schrieb.
+Draußen sang der Chor wieder, leise, als übe er für einen Tag, der noch kommen würde. Mara dachte an Tomas und an Silk und an die Folgen ihres Schweigens. Sie hatte Shinju geschützt und sich selbst einen kleinen, privaten Verrat geleistet. Vielleicht war das der Anfang jeder Akte, die Reiko über sie schrieb.
 
 **[Weiter → 99]**
 
@@ -714,7 +724,7 @@ Mara nickte. Reiko schloss ihr Buch. Zwischen ihnen war kein Vertrauen entstande
 
 ## 97
 
-Mara verließ den Raum. Es war keine Flucht; es war die Erkenntnis, dass manche Entscheidungen nicht ihre waren und dass sie, die Gastin, die Leutnantin, die Frau mit der Rechnung, jetzt im Weg stand. Tanabe und Cross mussten entscheiden, was ihre Staaten taten. Reiko musste entscheiden, was ihre Akte sagte. Mara musste draußen stehen und die Siedler ansehen, die an den Türen warteten.
+Mara verließ den Raum. Es war keine Flucht; es war die Erkenntnis, dass manche Entscheidungen nicht ihre waren und dass sie, die Gastin, die Leutnantin, die Frau mit Denis' Aufstellung, jetzt im Weg stand. Tanabe und Cross mussten entscheiden, was ihre Staaten taten. Reiko musste entscheiden, was ihre Akte sagte. Mara musste draußen stehen und die Siedler ansehen, die an den Türen warteten.
 
 Der alte Mann saß auf einem Stuhl im Schatten, die Hände auf den Knien. Der Lehrer stand neben seiner Stange. Die Frau mit dem roten Tuch hielt ein Comlog, auf dem endlich eine Nachricht leuchtete. Das Kind auf den Schultern schlief jetzt, den Kopf an den Hals des Großvaters gelehnt.
 
@@ -722,9 +732,9 @@ Der alte Mann saß auf einem Stuhl im Schatten, die Hände auf den Knien. Der Le
 
 „Die Großen entscheiden. Wir stehen hier und sind die Kleinen, die es ausbaden.“
 
-„Wie immer.“ Lina reichte ihr Wasser. „June hat wieder geschrieben. Vierte Seite. Ich lese sie, wenn das hier vorbei ist. Oder nie. Beides ist eine Entscheidung, sagt Denis.“
+„Wie immer.“ Lina stellte sich neben sie. „June hat wieder geschrieben. Vierte Seite. Ich lese sie, wenn das hier vorbei ist. Oder nie. Beides ist eine Entscheidung, sagt Denis.“
 
-Rin kam dazu, die junge Nokizaru, und stellte sich auf Maras andere Seite, als wäre das ihr Platz. Drei Frauen am Rand einer Zeremonie, die unterbrochen war, und drinnen entschieden vier andere über einen Satz auf Papier. Mara dachte, dass Geschichte meistens so aussah: nicht wie ein Podium, sondern wie Warten im Schatten, mit Wasser in der Hand.
+Rin kam dazu, die junge Nokizaru, und stellte sich auf Maras andere Seite, als wäre das ihr Platz. Drei Frauen am Rand einer Zeremonie, die unterbrochen war, und drinnen entschieden vier andere über einen Satz auf Papier. Mara dachte, dass Geschichte meistens so aussah: nicht wie ein Podium, sondern wie Warten im Schatten.
 
 Als die Tür aufging und Tanabe herauskam, wusste Mara an ihrem Gesicht, dass die Entscheidung gefallen war — und dass sie alle etwas kosten würde.
 
@@ -742,7 +752,7 @@ Cross sah Tanabe an. Tanabe sah Mara an, lange, und dann nickte sie, einmal. „
 
 Der alte Mann kam herein, langsam, und der Lehrer mit seiner Stange, die er an die Wand lehnte wie einen Gast, der warten kann. Sie setzten sich — der Älteste auf einen der gestapelten Stühle, der Lehrer daneben — und der Raum veränderte sich. Aus einer Besprechung wurde etwas Älteres: ein Rat, in dem die, über die entschieden wurde, zuhörten.
 
-Tanabe erklärte den Satz, ehrlich, ohne Verzierung. Der alte Mann hörte zu und sagte dann: „Streichen Sie ihn. Nicht ändern. Streichen. Ein Satz, der uns zu Gästen macht, wird nicht besser, wenn er höflicher wird.“
+Tanabe erklärte den Satz ohne Verzierung. Der alte Mann hörte zu und sagte dann: „Streichen Sie ihn. Nicht ändern. Streichen. Ein Satz, der uns zu Gästen macht, wird nicht besser, wenn er höflicher wird.“
 
 Der Lehrer nickte. „Und schreiben Sie unsere Namen in den Text. Nicht als Zeugen. Als Teil. Wie auf meiner Stange. Jahr für Jahr, Name für Name. Dann ist es kein Papier, das man zerreißt. Dann ist es eine Liste, die man führt.“
 
@@ -752,15 +762,23 @@ Cross schrieb es auf. Reiko schrieb es auf. Tanabe sah Mara an, und in ihrem Bli
 
 ## 99
 
-Am Nachmittag ging die Zeremonie weiter, und sie war nicht mehr dieselbe. Der Text war geprüft, der Satz gestrichen — gestrichen, nicht geändert, wie der alte Mann verlangt hatte — und die Namen der Siedlerältesten standen jetzt im Dokument, nicht als Zeugen, sondern als Teil. Ob das juristisch hielt, würden Juristen in drei Hauptstädten entscheiden. Hier, im Hangar, hielt es, weil zweihundertneunzehn Menschen es gehört hatten und zweihundert weitere an den Türen.
+Am Nachmittag ging die Zeremonie weiter, und sie war nicht mehr dieselbe. Bevor jemand unterschrieb, ließ Tanabe den geänderten Text noch einmal vorlesen — auch den letzten Satz, der die Siedlerrechte ersetzt und die Siedler zu Gästen auf ihrem eigenen Land gemacht hätte. Der alte Siedlerälteste aus Reihe drei stand auf und sagte, dieser Satz müsse gestrichen werden, nicht höflicher formuliert. Der pensionierte Lehrer neben ihm, seine Namensstange an den Stuhl gelehnt, verlangte, die Namen der Siedlerältesten in den Text zu schreiben — nicht als Zeugen am Rand, sondern als Teil der Erklärung, Jahr für Jahr und Name für Name wie auf seiner Stange. Tanabe hörte zu, nickte und ließ beides vor den Augen des Saals tun: Der Satz wurde gestrichen, die Siedlernamen wurden aufgenommen. Erst dann ging die Feder von Hand zu Hand.
 
-Tanabe unterschrieb. Cross unterschrieb als Zeugin. Claire unterschrieb für O-12, mit einer Hand, die nicht zitterte, und einem Gesicht, das sagte, dass sie den Bericht dazu exakt schreiben würde, koste es ihre Karriere. Mei-Lin Zhao saß in ihrer Reihe und sah zu, wie Yu Jings Angebot an diesem Tag starb — nicht abgelehnt, sondern überflüssig geworden, weil die Leute im Raum etwas getan hatten, das in keinem Angebot stand: Sie hatten einander zugehört.
+Mara verglich die aufgenommenen Namen mit den Karten in Reihe drei, während Ostrov sie vorlas. Ein falsch geschriebener Name hätte genügt, um die Erklärung später anzufechten.
+
+*Kipppunkt — W20: Mara, WIP 12. Wirf W20 ≤12, +3/Vorteil max+6, −3 je Alarmstufe über1. Gelungen/Misslungen, Weg unverändert.*
+
+*Gelungen: Mara bemerkt jeden Fehler rechtzeitig und lässt ihn vor der Unterschrift berichtigen. Misslungen: Ein Name bleibt falsch geschrieben; der Fehler muss später im Protokoll erklärt werden und kostet Mara Ruf bei den Siedlern.*
+
+Tanabe unterschrieb. Cross unterschrieb als Zeugin. Claire unterschrieb für O-12 als Zeugin vor Ort, mit einer Hand, die nicht zitterte. Unterschrieben war damit nur die Erklärung hier im Hangar. Die Prüfung durch O-12 stand noch aus. Auch das Protokoll mit allen Namen musste noch geschrieben und gegengezeichnet werden.
+
+Mei-Lin Zhao saß in ihrer Reihe und sah zu, wie Yu Jings Angebot an diesem Tag starb — nicht abgelehnt, sondern überflüssig geworden, weil die Leute im Raum etwas getan hatten, das in keinem Angebot stand: Sie hatten einander zugehört.
 
 Dann kam der Moment, für den der Tag gebaut worden war: die Fahne. Die Shindenbutai-Fahne wurde gehisst, Stoff, schwer und echt, und daneben, auf gleicher Höhe, die kleine Fahne der Siedler, die nicht kleiner war, nur jünger. Der Chor sang. Die Frau mit dem roten Tuch weinte offen. Das Kind auf den Schultern wachte auf und winkte. Kenjiro Sato stand wie eine Säule und sah alles, und sein Bericht an den Kaiserhof würde diesen Moment enthalten: zwei Fahnen, eine Höhe, ein Lehrer mit einer Namensstange in Reihe drei.
 
-Mara stand in Reihe zwei, die Karte in der Tasche: *Gast*. Sie dachte an Porto Azul, an Namen, die zu Losen wurden, und an Shinju, wo Namen zu Schilden wurden, zu Stangen, zu Listen, die man führte, um Menschen zu behalten. Der Vermittler hatte seine Geschichte verloren — für heute. Aber er besaß noch die anderen Geschichten, die von morgen, und er würde sie verkaufen, wenn der Tag vorbei war und die Kameras gingen.
+Mara stand in Reihe zwei, die Karte in der Tasche: *Gast*. Sie dachte an Porto Azul, an Namen, die zu Losen wurden, und an Shinju, wo Namen zu Schilden wurden, zu Stangen, zu Listen, die man führte, um Menschen zu behalten. Der Vermittler hatte seine Geschichte verloren — für heute. Aber er besaß noch die Geschichten von morgen, und er würde sie verkaufen, wenn der Tag vorbei war und die Kameras gingen.
 
-Tanabe trat ans Mikrofon. „Die Gäste des Kaisers“, sagte sie, „sind heute zu Gastgebern geworden. Das ist keine Niederlage. Das ist der Anfang.“ Sie sah in den Saal, und ihr Blick fand Mara, kurz, und Mara musste entscheiden, was sie mit dem Rest dieses Tages tat — mit dem Abend, der kam, und den Rechnungen, die blieben.
+Tanabe trat ans Mikrofon. „Die Gäste des Kaisers“, sagte sie, „sind heute zu Gastgebern geworden. Das ist keine Niederlage. Das ist der Anfang.“ Sie sah in den Saal, und ihr Blick fand Mara, kurz, und Mara musste entscheiden, was sie mit dem Rest dieses Tages tat — mit dem Abend, der kam, und den Fragen, die blieben.
 
 **[1]** Tanabes Einladung zum Abendessen annehmen und am Tisch der Shindenbutai sitzen. [Beziehung: Tanabe; Ruf] → 100
 **[2]** Mit Denis die Beweise sichern, bevor jemand die Akten dünner macht. [Information: Rechnung] → 101
@@ -778,9 +796,13 @@ Das Abendessen fand in der Kaserne statt, an langen Tischen, ohne Kameras. Tanab
 
 „Ich finde es richtig. Das ist das Gefährlichste an mir, sagt Reiko.“
 
-Dr. Hana Fujiwara, die Tokusetsu-Ärztin, erzählte von der Klinik, von Triage ohne Silk-Überfluss, von Entscheidungen nach Wunde statt nach Dienstgrad — und von der einen, die sie anders getroffen hatte und nicht vergaß. Mara hörte zu und dachte an Haddad in Porto Azul, an Selin, an alle Ärzte, die ehrlich waren und dafür zahlten.
+Dr. Hana Fujiwara, die Tokusetsu-Ärztin, erzählte von der Klinik und von der einen Entscheidung, die sie anders getroffen hatte und nicht vergaß.
 
-Als der Tee kam, exakt serviert von Kenjiro Sato, der sich seine Gäste aussuchte und Mara offenbar dazugehörte, sagte Tanabe leise: „Heute haben wir eine Flagge aus Papier in Stoff verwandelt. Morgen wird jemand versuchen, sie zu zerreißen oder zu verbrennen. Dann brauche ich Leute, die wissen, was sie bedeutet. Auch Gäste.“
+**Triage** war die Ordnung, nach der Hana Verwundete behandelte, wenn nicht genug Hände, Zeit oder Silk für alle da waren. Nicht der Dienstgrad entschied und nicht die Uniform, sondern die Wunde: Wer sofort sterben würde, kam zuerst; wer warten konnte, wartete; und bei manchen musste Hana eingestehen, dass Hilfe zu spät käme. Triage klang nach einem Verfahren. Für die Ärztin, die sie anwandte, war es eine Liste von Gesichtern, die sie nicht vergaß.
+
+Mara hörte zu und dachte an Haddad in Porto Azul und an Selin.
+
+Als der Tee kam, sorgfältig serviert von Kenjiro Sato, der sich seine Gäste aussuchte und Mara offenbar dazugehörte, sagte Tanabe leise: „Heute haben wir eine Flagge aus Papier in Stoff verwandelt. Morgen wird jemand versuchen, sie zu zerreißen oder zu verbrennen. Dann brauche ich Leute, die wissen, was sie bedeutet. Auch Gäste.“
 
 „Ich bin Gast“, sagte Mara.
 
@@ -790,17 +812,17 @@ Als der Tee kam, exakt serviert von Kenjiro Sato, der sich seine Gäste aussucht
 
 ## 101
 
-Denis hatte die Beweise schon gesichert, bevor Mara ihn fand — dreimal, an drei Orten, einer davon auf Papier, in seinem Buch, zwischen den Namen der Toten und den fünf Namen aus Reihe drei. „Papier lügt langsamer“, sagte er. „Und es brennt ehrlicher. Man sieht die Asche.“
+Denis hatte die Beweise schon gesichert, bevor Mara ihn fand — dreimal, an drei Orten, einer davon auf Papier, in seinem Buch, zwischen den Namen der Toten und den fünf Namen aus Reihe drei. „Papier lügt langsamer“, sagte er. „Und wenn es brennt, sieht man die Asche.“
 
 Sie saßen hinter der Halle, wo die Generatoren summten, und gingen die Kette noch einmal durch: Firma, Firma, Fonds, Vermittler, Jurist, Stiftung. „Jemand bei uns hat unterschrieben“, sagte Denis. „Bei Kestrel oder bei der JSA oder bei O-12. Firmen gründen sich nicht selbst, Akten werden nicht von selbst dünner, Sätze schreiben sich nicht um 03:17 Uhr allein.“
 
 „Reiko sagt, ihre Akte wurde dünner gemacht. In ihrer eigenen Abteilung.“
 
-„Dann haben wir einen Feind mit Zugang zu allen Türen. Das ist kein Spion, Mara. Das ist ein Hausmeister der Geschichte. Er kehrt, was nicht gesehen werden soll.“ Denis schloss das Buch. „Aisha fragt, wann ich heimkomme. Ich habe gesagt: wenn die Rechnung stimmt. Sie hat gesagt: Dann kommst du nie. Sie kennt mich.“
+„Dann haben wir einen Feind mit Zugang zu allen Türen. Das ist kein Spion, Mara. Das ist ein Hausmeister der Geschichte. Er kehrt, was nicht gesehen werden soll.“ Denis schloss das Buch. „Aisha fragt, wann ich heimkomme. Ich habe gesagt: wenn die Zahlen stimmen. Sie hat gesagt: Dann kommst du nie. Sie kennt mich.“
 
 Mara sah zu den Fahnen, die im Abendwind hingen, zwei Stoffe, eine Höhe. „Wir finden ihn“, sagte sie. „Nicht heute. Aber wir finden ihn. Und dann schreiben wir seinen Namen auf eine Liste. Die richtige.“
 
-„In mein Buch“, sagte Denis. „Zwischen die anderen. Da gehört er hin.“
+„In mein Buch“, sagte Denis. „Zwischen die Namen der Toten und die fünf aus Reihe drei. Da gehört er hin.“
 
 **[Weiter → 105]**
 
@@ -814,9 +836,9 @@ Mei-Lin Zhao stand bei den Wagen, bereit zur Abreise, als Mara sie fand. Der Abe
 
 „Und Ihr Angebot? Die Ruhe, die Medizin?“
 
-„Bleibt bestehen, bis es jemand annimmt oder alle tot sind, die es brauchen.“ Sie sah Mara an, und zum ersten Mal war da keine Präzision, nur Müdigkeit. „Ihr Bruder, Leutnantin. Es tut mir leid, dass er in meiner Akte steht. Er sollte es nicht. Aber Akte ist Akte, und ich bin, was ich bin.“
+„Bleibt bestehen, bis es jemand annimmt oder alle tot sind, die es brauchen.“ Sie sah Mara an, und zum ersten Mal war da keine Präzision, nur Müdigkeit. „Ihr Bruder, Leutnantin. Es tut mir leid, dass er in meinen Unterlagen steht. Er sollte es nicht. Aber Unterlagen sind Unterlagen, und ich bin, was ich bin.“
 
-Sie stieg ein. Der Wagen fuhr in die Dämmerung, und Mara stand da und dachte, dass Ehrlichkeit von Feinden die teuerste Art war — man konnte sie nicht ablehnen, ohne selbst kleiner zu werden.
+Sie stieg ein. Der Wagen fuhr in die Dämmerung, und Mara blieb stehen, bis der Staub sich gelegt hatte.
 
 **[Weiter → 105]**
 
@@ -834,7 +856,7 @@ Rin wurde still. „Meine Freundin“, sagte sie schließlich. „Wir waren glei
 
 „Schreib ihr“, sagte Lina. „Nicht die große Erklärung. Nur: Ich habe heute eine Menge gelesen und an dich gedacht. Briefe müssen nicht alles sagen. Sie müssen nur ankommen.“
 
-Mara setzte sich zu ihnen, auf eine Kiste, in der Dämmerung von Shinju, und dachte an June, an Ithil, an Aisha, an Tomas — an alle Briefe, die unterwegs waren, über Lichtjahre und über Hangars hinweg. Familie war keine Frage der Entfernung. Familie war die Frage, ob man schrieb, bevor es zu spät war. Claire warnte zu spät. Vielleicht konnte Mara es besser. Vielleicht war das der ganze Unterschied.
+Mara setzte sich zu ihnen, auf eine Kiste, in der Dämmerung von Shinju, und dachte an June, an Ithil, an Aisha, an Tomas — an alle Briefe, die unterwegs waren, über Lichtjahre und über Hangars hinweg. Claire warnte zu spät. Mara sah Lina an und nahm sich vor, es nicht erst zu tun, wenn nichts mehr zu ändern war.
 
 **[Weiter → 105]**
 
@@ -848,11 +870,11 @@ Der Anruf nach Porto Azul dauerte, wie alle Anrufe über Lichtjahre dauerten: zu
 
 „Und du?“
 
-„Ich habe zugesehen. Geholfen. Nein gesagt zu etwas, das dir geholfen hätte.“ Sie sagte es, weil sie es ihm schuldete: das Angebot, die Silk, der Wechselkurs. Tomas hörte zu, ohne zu unterbrechen, wie er es immer tat, wenn es ernst wurde.
+„Ich habe zugesehen. Geholfen. Nein gesagt zu etwas, das dir geholfen hätte.“ Sie sagte es, weil sie es ihm schuldete: das Angebot und die Silk. Tomas hörte zu, ohne zu unterbrechen, wie er es immer tat, wenn es ernst wurde.
 
 „Mara“, sagte er schließlich. „Wenn du mich für eine Fahne verkaufst, komme ich nach Shinju und baue dir ein schiefes Boot, das sinkt. Ich will nicht gerettet werden. Ich will leben. Das habe ich dir gesagt, im Regen, und es gilt auch in der Wüste.“ Er lächelte, das echte Lächeln diesmal. „Erzähl mir von dem Lehrer mit der Stange. Das klingt nach einer Geschichte, die man behalten kann.“
 
-Sie erzählte. Die Verbindung brach zweimal ab und kam zweimal zurück, und als sie endete, saß Mara in der Dämmerung und fühlte sich nicht leichter, aber ehrlicher. Das war vielleicht der Preis und der Lohn zugleich: schön, aber mit Preis. Wie alles auf Shinju. Wie alles überhaupt.
+Sie erzählte. Die Verbindung brach zweimal ab und kam zweimal zurück, und als sie endete, saß Mara noch eine Weile in der Dämmerung, das dunkle Display in der Hand.
 
 **[Weiter → 105]**
 
@@ -860,9 +882,9 @@ Sie erzählte. Die Verbindung brach zweimal ab und kam zweimal zurück, und als 
 
 Die Nacht auf Shinju kam schnell und kalt, wie sie es in Wüsten tut, und die Halle, die am Morgen eine Behauptung gewesen war, wurde wieder ein Hangar mit Stoffbahnen und gestapelten Stühlen. Die Fahnen hingen noch, zwei Stoffe im Wind, aber die Kameras waren weg, und ohne Kameras war eine Fahne nur Stoff, der Schatten warf — oder ein Versprechen, das man im Dunkeln halten musste, wenn niemand zusah.
 
-Mara ging durch den leeren Saal. Reihe drei: die Karten lagen noch da, fünf Namen, die jemand gesetzt hatte, und die jetzt Geschichte waren, ob der Vermittler es wollte oder nicht. Der Lehrer hatte seine Stange mitgenommen. Der alte Mann war nach Hause gegangen, zu Fuß, wie er gekommen war. Ostrov war verschwunden, bevor jemand ihn fragen konnte, warum seine Lippen sich bewegt hatten, bevor er sprach. Der Händler hatte der Klinik eine Lieferung versprochen, ohne Preis, was entweder Großzügigkeit war oder der Anfang einer neuen Rechnung.
+Mara ging durch den leeren Saal. Reihe drei: die Karten lagen noch da, fünf Namen, die jemand gesetzt hatte, und die jetzt Geschichte waren, ob der Vermittler es wollte oder nicht. Der Lehrer hatte seine Stange mitgenommen. Der alte Mann war nach Hause gegangen, zu Fuß, wie er gekommen war. Ostrov war verschwunden, bevor jemand ihn fragen konnte, warum seine Lippen sich bewegt hatten, bevor er sprach. Der Händler hatte der Klinik eine Lieferung versprochen, ohne Bezahlung, was entweder Großzügigkeit war oder der Anfang einer neuen Abmachung.
 
-Cross fand sie zwischen den Stühlen. „Bericht morgen, Voss. Exakt, langweilig, vollständig. Und Voss —“ sie zögerte, eine Seltenheit — „Sie waren heute ein guter Gast. Das steht in meinem Bericht. Der Rest auch.“
+Cross fand sie zwischen den Stühlen. „Bericht morgen, Voss. Genau, langweilig, vollständig. Und Voss —“ sie zögerte, eine Seltenheit — „Sie waren heute ein guter Gast. Das steht in meinem Bericht. Der Rest auch.“
 
 Tanabe fand sie an der Tür. „Die Veteranen kommen morgen“, sagte sie. „Uprising-Leute. Sie wollen sehen, was aus ihrer Fahne geworden ist. Manche werden stolz sein. Manche werden es Verrat nennen, dass Siedlernamen im Text stehen. Reiko bereitet Akten vor. Ich bereite mich auf beides vor.“ Sie sah in die Nacht. „Kommen Sie morgen ins Lager, Leutnantin. Als Gast. Oder als das, was Sie inzwischen sind.“
 
@@ -876,15 +898,15 @@ Mara stand allein im Hangar und musste entscheiden, wie dieser Tag für sie ende
 
 ## 106
 
-Mara unterschrieb das Protokoll in einem Büro, das nach Staub und Tee roch, und las jeden Satz, bevor sie ihn unterschrieb, auch den letzten. Es war ein langweiliges Dokument, exakt und vollständig, und genau deshalb war es das wichtigste des Tages: eine Geschichte, die niemand verkaufen konnte, weil sie nur aus Tatsachen bestand.
+Mara unterschrieb das Protokoll in einem Büro, das nach Staub und Tee roch, und las jeden Satz, bevor sie ihn unterschrieb, auch den letzten. Es war ein langweiliges Dokument, genau und vollständig, und genau deshalb war es das wichtigste des Tages: eine Geschichte, die niemand verkaufen konnte, weil sie nur aus Tatsachen bestand.
 
 Cross gegenzeichnete. Claire gegenzeichnete für O-12 und sagte: „Mein Bericht wird genauso langweilig. Das ist meine Rache an den Kanälen.“
 
 „Wird man Sie versetzen?“, fragte Mara.
 
-„Vielleicht. Dann warne ich eben anderswo zu spät. Oder früher. Man lernt.“ Claire lächelte müde. „Du hast heute Namen ausgesprochen statt gezählt, Mara. Das steht in keinem Protokoll. Aber es steht in meinem Bericht. Exakt.“
+„Vielleicht. Dann warne ich eben anderswo zu spät. Oder früher. Man lernt.“ Claire lächelte müde. „Du hast heute Namen ausgesprochen statt gezählt, Mara. Das steht in keinem Protokoll. Aber es steht in meinem Bericht. Genau.“
 
-Draußen war die Nacht kalt und klar, und die Sterne über Shinju waren dieselben wie über Porto Azul, nur näher, wie es schien, und gleichgültiger. Mara ging zu ihrem Quartier und dachte, dass Anerkennung kein Moment war, sondern eine Arbeit: jeden Tag neu, Satz für Satz, Name für Name. Die Flagge aus Papier war heute Stoff geworden. Morgen würde jemand an ihr ziehen. Dann musste sie halten, was sie versprach — oder ehrlich reißen, statt heimlich zu lügen.
+Draußen war die Nacht kalt und klar, und die Sterne über Shinju waren dieselben wie über Porto Azul, nur näher, wie es schien, und gleichgültiger. Mara ging zu ihrem Quartier und dachte, dass Anerkennung kein Moment war, sondern eine Arbeit: jeden Tag neu, Satz für Satz, Name für Name. Die Flagge aus Papier war heute Stoff geworden. Morgen würde jemand an ihr ziehen. Dann musste sie halten, was sie versprach — oder offen reißen, statt heimlich zu lügen.
 
 **[Weiter → 111]**
 
@@ -900,7 +922,7 @@ Denis sah ihr zu. „Du vertraust ihm.“
 
 „Aisha hat recht. Sie hat meistens recht. Deshalb schreibst du ihr, und deshalb lügst du sie an, wenn du sagst: bald.“
 
-Denis lachte leise und wurde dann ernst. „Der Vermittler wird es erfahren, dass wir die Kette haben. Nicht von Ibarra. Von jemandem mit Zugang zu allen Türen. Dann wird er seine Geschichten ändern. Er wird uns zu Figuren machen, Mara. Dich, mich, Tanabe, den Lehrer. Wir müssen schneller ehrlich sein, als er lügen kann.“
+Denis lachte leise und wurde dann ernst. „Der Vermittler wird es erfahren, dass wir die Kette haben. Nicht von Ibarra. Von jemandem mit Zugang zu allen Türen. Dann wird er seine Geschichten ändern. Er wird uns zu Figuren machen, Mara. Dich, mich, Tanabe, den Lehrer. Wir müssen schneller offen sein, als er lügen kann.“
 
 „Dann fangen wir morgen an“, sagte Mara. „Bei den Veteranen.“
 
@@ -908,7 +930,7 @@ Denis lachte leise und wurde dann ernst. „Der Vermittler wird es erfahren, das
 
 ## 108
 
-Kenjiro Satos Tee war exakt, wie alles an ihm: die Temperatur, die Reihenfolge, die Stille dazwischen. Er servierte ihn in einem kleinen Raum hinter der Wache, für Gäste, die er sich aussuchte, und Mara saß auf einem Kissen und fühlte sich geprüft, ohne zu wissen, in welchem Fach.
+Kenjiro Satos Tee war sorgfältig zubereitet: die Temperatur, die Reihenfolge, die Stille dazwischen. Er servierte ihn in einem kleinen Raum hinter der Wache, für Gäste, die er sich aussuchte, und Mara saß auf einem Kissen und fühlte sich geprüft, ohne zu wissen, in welchem Fach.
 
 „Sie haben heute die Wache gerufen, als Sie eine Entscheidung brauchten“, sagte Kenjiro. „Und Sie haben die Siedler an die Türen gelassen. Und Sie haben mit Yu Jing gesprochen und es Tanabe gezeigt — oder auch nicht. Die Berichte widersprechen sich. Meiner nicht.“
 
@@ -918,7 +940,7 @@ Kenjiro Satos Tee war exakt, wie alles an ihm: die Temperatur, die Reihenfolge, 
 
 Mara hielt die Tasse mit beiden Händen. „Das ist zu gut für mich.“
 
-„Es ist exakt“, sagte Kenjiro. „Ich schreibe exakt. Das ist mein Dienst. Mein Bruder redete einmal zu viel und dient jetzt weit weg. Ich schweige und diene hier. Jeder zahlt seinen Preis. Ihrer ist, dass man Sie jetzt kennt, Leutnantin. Am Kaiserhof. Das ist eine Ehre und eine Gefahr, und beides kommt ohne Warnung.“
+„Es stimmt“, sagte Kenjiro. „Ich schreibe, was ich sehe. Das ist mein Dienst. Mein Bruder redete einmal zu viel und dient jetzt weit weg. Ich schweige und diene hier. Jeder trägt die Folgen. Ihre sind, dass man Sie jetzt kennt, Leutnantin. Am Kaiserhof. Das ist eine Ehre und eine Gefahr, und beides kommt ohne Warnung.“
 
 Sie tranken den Tee zu Ende, in Stille, und die Stille war nicht leer. Sie war gefüllt mit allem, was nicht gesagt werden musste, weil es schon in einem Bericht stand, den Mara nie lesen würde.
 
@@ -926,51 +948,51 @@ Sie tranken den Tee zu Ende, in Stille, und die Stille war nicht leer. Sie war g
 
 ## 109
 
-Mara sprach die Namen aus, wie jeden Abend seit dem Konvoi, draußen vor der Halle, wo die Fahnen im Nachtwind hingen. Die japanischen Namen zuerst, sorgfältig, Silbe für Silbe, wie Rin sie ihr beigebracht hatte. Dann die pan-ozeanischen. Dann, nach einem Zögern, die Namen, die heute dazugekommen waren — nicht Tote, sondern Lebende, die beinahe zu Geschichten geworden wären: der Lehrer, der alte Mann, die Frau mit dem roten Tuch und ihr Sohn, der den Ton nicht hielt.
+Mara sprach die Namen aus, wie jeden Abend seit dem Konvoi, draußen vor der Halle, wo die Fahnen im Nachtwind hingen. Die japanischen Namen zuerst, sorgfältig, Silbe für Silbe, wie Rin sie ihr beigebracht hatte. Dann die pan-ozeanischen. Dann, nach einem Zögern, die Namen, die heute dazugekommen waren — nicht Tote, sondern Lebende, die beinahe zu Geschichten geworden wären: der Lehrer, der alte Mann und die Menschen, die an den Türen zugehört hatten.
 
-Denis trat neben sie, das Papierbuch in der Hand, und sprach die Namen mit, leise, wie ein Echo, das Verantwortung übernahm. Lina kam dazu, dann Rin, die junge Nokizaru, die bei den japanischen Namen nickte und bei den anderen zuhörte, als lerne sie eine Karte auswendig, die aus Menschen bestand.
+Denis trat neben sie, das Papierbuch in der Hand, und sprach die Namen mit, leise, wie ein Echo, das Verantwortung übernahm. Lina kam dazu, dann Rin, die junge Nokizaru, die bei den japanischen Namen nickte und bei den pan-ozeanischen Namen zuhörte, als lerne sie eine Karte auswendig, die aus Menschen bestand.
 
 „Das steht in keinem Protokoll“, sagte Lina.
 
 „Nein“, sagte Mara. „Das ist der Punkt. Protokolle sind für Staaten. Namen sind für uns.“
 
-Über ihnen waren die Sterne gleichgültig und schön, und die Wüste war kalt, und irgendwo in Shinju-Stadt schrieb ein Vermittler eine neue Geschichte, und irgendwo in Porto Azul schlief Tomas mit der linken Hand offen, und irgendwo las June einen Brief, den sie geschrieben hatte, und wartete. Familie über Lichtjahre, Ehre als Währung, Namen als Listen, die man führte, um Menschen zu behalten. Mara sprach den letzten Namen aus und ließ die Stille stehen, bis sie allen gehörte.
+Über ihnen waren die Sterne gleichgültig und schön, und die Wüste war kalt, und irgendwo in Shinju-Stadt schrieb ein Vermittler eine neue Geschichte, und irgendwo in Porto Azul schlief Tomas mit der linken Hand offen, und irgendwo las June einen Brief, den sie geschrieben hatte, und wartete. Mara sprach den letzten Namen aus und ließ die Stille stehen, bis sie allen gehörte.
 
 **[Weiter → 111]**
 
 ## 110
 
-Mara fand Lina am Außenposten, wo die Nachtwache begann und die Siedler längst zu Hause waren. Lina saß auf einer Kiste, das Gewehr neben sich, und in der Hand — Mara sah es sofort — den Brief. Den ungeöffneten. Ithils Antwort, Junes Seiten, alles, was Lina bei sich trug, ohne es zu zeigen.
+Mara fand Lina am Außenposten, wo die Nachtwache begann und die Siedler längst zu Hause waren. Lina saß auf einer Kiste, das Gewehr neben sich. In der einen Hand hielt sie Junes Seiten, noch gefaltet. In der anderen lag Ithils Antwort, ein geschlossener Umschlag, dessen Siegel unberührt war.
 
-„Öffne ihn“, sagte Mara. „Heute Nacht. Nicht, weil es ein Befehl ist. Weil du heute einer jungen Aufklärerin beigebracht hast, eine Menge zu lesen, und selbst Angst vor einem Blatt Papier hast.“
+„Lies Junes Seiten“, sagte Mara. „Heute Nacht. Ithils Antwort bleibt zu, bis du sie öffnen willst — nicht, weil ich es sage. Aber June wartet schon lange genug.“
 
 „Das ist unfair.“
 
 „Ja. Freundschaft ist unfair. Dienst ist fair und kalt. Such dir aus, was du von mir willst.“
 
-Lina sah den Brief an, lange. Dann riss sie ihn auf — nicht vorsichtig, sondern wie eine Wunde, die man öffnet, um sie zu reinigen. Sie las, im Licht der Außenlampe, und ihr Gesicht veränderte sich, Seite für Seite, von Angst zu etwas anderem, das Mara nicht benennen wollte, weil es Lina gehörte.
+Lina sah auf Junes Seiten, lange. Dann faltete sie sie auseinander und las, im Licht der Außenlampe, Seite für Seite. Ithils Umschlag blieb geschlossen neben ihr auf der Kiste liegen. Ihr Gesicht veränderte sich beim Lesen, von Angst zu etwas anderem, das Mara nicht benennen wollte, weil es Lina gehörte.
 
 „Und?“, fragte Mara schließlich.
 
-„Und“, sagte Lina, und ihre Stimme war rau und lebendig, „ich muss antworten. Heute Nacht noch. Hilf mir, Mara. Ich kann Mengen lesen und schießen und Briefe nicht öffnen. Schreiben ist das Schwerste.“
+„Und“, sagte Lina, und ihre Stimme war rau und lebendig, „ich muss June antworten. Heute Nacht noch. Hilf mir, Mara. Ich kann Mengen lesen und schießen und Briefe liegen lassen. Schreiben ist das Schwerste.“
 
-Sie schrieben zusammen, auf einer Kiste, in der kalten Nacht von Shinju, einen Brief über Lichtjahre, der nicht alles sagte, aber ankommen würde. Das war vielleicht die ehrlichste Zeremonie des Tages.
+Sie schrieben zusammen, auf einer Kiste, in der kalten Nacht von Shinju, eine Antwort an June über Lichtjahre, die nicht alles sagte, aber ankommen würde. Ithils Umschlag nahm Lina ungeöffnet wieder an sich, als sie aufstand.
 
 **[Weiter → 111]**
 
 ## 111
 
-Später, als der Hangar leer war und die Stühle gestapelt und die Stoffbahnen abgenommen, blieb nur die Rechnung des Tages übrig, und sie war, wie alle ehrlichen Rechnungen, unbequem. Die Anerkennung war unterschrieben, der Satz gestrichen, die Siedlernamen im Text. Yu Jings Angebot war tot oder wartete. Der Vermittler hatte eine Geschichte verloren und würde neue schreiben. Claire hatte zu spät gewarnt und exakt berichtet. Reiko hatte eine Akte, die dünner geworden war, und eine neue, die wuchs — über Mara.
+Später, als der Hangar leer war und die Stühle gestapelt und die Stoffbahnen abgenommen, blieb nur die Aufstellung dessen übrig, was an diesem Tag geschehen war, und sie war unbequem zu lesen. Die Anerkennung war unterschrieben, der Satz gestrichen, die Siedlernamen im Text. Yu Jings Angebot war tot oder wartete. Der Vermittler hatte eine Geschichte verloren und würde neue schreiben. Claire hatte zu spät gewarnt und genau berichtet. Reiko hatte eine Akte, die dünner geworden war, und eine neue, die wuchs — über Mara.
 
-Mara stand ein letztes Mal in Reihe zwei, an ihrem Platz als Gast, und sah auf das Podium, wo Tanabe die Feder hingelegt hatte. Sie dachte an die fünf Namen in Reihe drei, die jemand gesetzt hatte, um eine Geschichte zu verkaufen, und die stattdessen zu Menschen geworden waren: ein alter Mann, der einen Satz strich; eine Ärztin, die lächelte, wie sie wollte; ein Händler, der ohne Preis lieferte, was immer das bedeutete; ein Lehrer mit einer Stange voller Namen; ein Übersetzer, der verschwunden war und dessen Lippen sich bewegt hatten, bevor er sprach.
+Mara stand ein letztes Mal in Reihe zwei, an ihrem Platz als Gast, und sah auf das Podium, wo Tanabe die Feder hingelegt hatte. Sie dachte an die fünf Namen in Reihe drei, die jemand gesetzt hatte, um eine Geschichte zu verkaufen, und die stattdessen zu Menschen geworden waren: ein alter Mann, der einen Satz strich; eine Ärztin, die lächelte, wie sie wollte; ein Händler, der ohne Bezahlung lieferte, was immer das bedeutete; ein Lehrer mit einer Stange voller Namen; ein Übersetzer, der verschwunden war und dessen Lippen sich bewegt hatten, bevor er sprach.
 
 „Morgen die Veteranen“, sagte Denis neben ihr. Er war gekommen, ohne dass sie ihn gehört hatte, das Papierbuch unter dem Arm. „Uprising-Leute. Sie werden die Fahne ansehen und entscheiden, ob sie ihre ist. Reiko bereitet Akten vor. Tanabe bereitet sich vor. Cross schreibt Berichte. Und du?“
 
 „Ich bin Gast“, sagte Mara. „Oder das, was ich inzwischen bin.“
 
-„Das steht in Reikos Akte“, sagte Denis. „Wörtlich, glaube ich. Sie schreibt exakt, wie Kenjiro. Nur mit anderen Absichten.“
+„Das steht in Reikos Akte“, sagte Denis. „Wörtlich, glaube ich. Sie schreibt genau, wie Kenjiro. Nur mit anderen Absichten.“
 
-Draußen hing die Nacht über Shinju, kalt und klar, und die zwei Fahnen bewegten sich im Wind, Stoff an Stoff, eine Höhe. Schön, dachte Mara. Aber mit Preis. Wie alles, das hielt.
+Draußen hing die Nacht über Shinju, kalt und klar, und die zwei Fahnen bewegten sich im Wind, Stoff an Stoff, eine Höhe. Die Fahnen hielten. Für diese Nacht genügte das.
 
 **[Weiter → 112]**
 
@@ -980,7 +1002,7 @@ Am nächsten Morgen kamen die Veteranen.
 
 Sie kamen nicht in Formation. Sie kamen in kleinen Gruppen, mit Stöcken, mit Narben, mit Medaillen, die sie nicht trugen, und mit Blicken, die alles maßen: die Halle, die Fahnen, die Siedler an den Türen, die junge Nokizaru am Außenposten, die Raiden-Veteranin Yuna Kisaragi, die auf sie wartete wie auf ein Urteil. Manche waren alt, manche nur alt geworden, vor der Zeit, wie es Kriege mit Menschen machen. Sie waren die, die im Uprising gekämpft hatten, damit es eine JSA gab, und jetzt sollten sie sehen, was aus ihr geworden war: ein Staat auf Papier, zwei Fahnen auf einer Höhe, Siedlernamen in einem Text.
 
-Tanabe stand bereit, sie zu empfangen, die Rede gefaltet, exakt auf Kante. Cross stand daneben, die Zeugin, die Berichte schrieb. Reiko stand am Rand, die Kamera gesenkt, die Akte bereit. Kenjiro Sato stand wie eine Säule und sah alles, und sein Bericht würde auch diesen Tag enthalten.
+Tanabe stand bereit, sie zu empfangen, die Rede gefaltet, Kante auf Kante. Cross stand daneben, die Zeugin, die Berichte schrieb. Reiko stand am Rand, die Kamera gesenkt, die Akte bereit. Kenjiro Sato stand wie eine Säule und sah alles, und sein Bericht würde auch diesen Tag enthalten.
 
 Mara stand in Reihe zwei, die Karte in der Tasche: *Gast*. Denis neben ihr, das Papierbuch unter dem Arm. Lina und Rin am Außenposten, zwei junge Frauen, die gelernt hatten, Mengen zu lesen und Briefe zu öffnen.
 
@@ -988,6 +1010,6 @@ Ein alter Veteran blieb vor der Siedlerfahne stehen, sah sie lange an und sagte 
 
 „Das wird der Tag“, sagte Mara. „Erklärungen. Und Narben.“
 
-Die alten Narben warteten, wie sie es immer taten: geduldig, ehrlich und ohne Rücksicht auf Zeremonien.
+Die alten Narben warteten, wie sie es immer taten: geduldig und ohne Rücksicht auf Zeremonien.
 
 **[Weiter → 113]**

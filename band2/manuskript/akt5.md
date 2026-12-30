@@ -6,11 +6,13 @@
 
 ## 225
 
-Die Liste kam bei Sonnenaufgang, als der Sand noch kalt war und Shinju für einen Atemzug so aussah, als könne ein Mensch hier einfach leben. Kein Konvoi, keine Trommel, keine Fahne. Nur ein Kurier der Kestrel Colonial Force mit staubigen Stiefeln, ein versiegeltes Datenpaket und die Höflichkeit eines Mannes, der wusste, dass er eine Bombe in einem Umschlag trug. Die anderen waren schon wach und taten, als wäre es ein Morgen wie jeder andere.
+Die Liste kam bei Sonnenaufgang, als der Sand noch kalt war und Shinju für einen Atemzug so aussah, als könne ein Mensch hier einfach leben. Kein Konvoi, keine Trommel, keine Fahne. Nur ein Kurier der Kestrel Colonial Force mit staubigen Stiefeln, ein versiegeltes Datenpaket und die Höflichkeit eines Mannes, der wusste, dass er eine Bombe in einem Umschlag trug. Denis und Lina waren schon wach und taten, als wäre es ein Morgen wie jeder andere.
 
 Mara Voss las sie im Zelt, während Denis Adeyemi Tee machte, der nach Metall schmeckte, und Lina Park ihre Waffe reinigte, obwohl sie sauber war. „Anerkennungsprotokoll“, stand oben. Darunter, in zwei Spalten, die Namen, die PanOceania bereit war, bei der Zeremonie zu nennen: Kommandantin Akari Tanabe. Oberstin Vivian Cross. Ein Hatamoto-Gardist namens Kenjiro Sato, weil ein Kaiserhof ohne Wache auf einem Foto unvollständig wirkte. Ein Senku-Sergeant, Daichi Mori, als Vertreter der Front. Dr. Hana Fujiwara, weil Ärzte sich gut machten. Auf pan-ozeanischer Seite Offiziere, ein Scarecrow-Aufklärer, Noah Bennett, und Mara selbst — nicht als Unterzeichnerin, nur als „anwesende Beraterin“. Denis fehlte. Lina fehlte.
 
-Auf japanischer Seite fehlten mehr. Yuna Kisaragi fehlte, die Raiden-Veteranin, die Verwundete getragen und einmal nicht gelaufen war. Rin Hoshino fehlte, einundzwanzig, Nokizaru, die jede Karte auswendig konnte und jetzt auch Gesichter. Shohei Iwata fehlte, Bauer und Jizamurai-Reservist, dessen Feld und Wasser die Siedler am Leben hielten. Reiko Amamiya fehlte natürlich auch; Kempeitai stand nie auf Listen, die man vorlas. Und die Toten fehlten alle. Tote, hatte jemand in der Fußnote entschieden, seien „für die Anerkennung nicht erforderlich“.
+Ein Anerkennungsprotokoll war kein Friedensvertrag. Es stellte nur fest, wen beide Seiten öffentlich als anwesend, beteiligt oder gefallen anerkannten, und genau diese Feststellung prüften Stäbe, Kaiserhof und O-12 später Zeile für Zeile. Wer fehlte, verlor keine Schlacht, aber oft Anspruch, Ehre oder den Platz in der Erinnerung.
+
+Auf japanischer Seite fehlten mehr. Yuna Kisaragi fehlte, die Raiden-Veteranin, die Verwundete getragen und einmal nicht gelaufen war. Rin Hoshino fehlte, einundzwanzig, Nokizaru, die jede Karte auswendig konnte und jetzt auch Gesichter. Akiko Iwata fehlte, die Bäuerin, die nach Shoheis Tod sein Feld und den Wasserwagen übernommen hatte und deren Wasser die Siedler am Leben hielt. Shohei Iwata selbst fehlte bei den Toten, obwohl sein Name dorthin gehörte. Reiko Amamiya fehlte natürlich auch; Kempeitai stand nie auf Listen, die man vorlas. Und die Toten fehlten alle. Tote, hatte jemand in der Fußnote entschieden, seien „für die Anerkennung nicht erforderlich“.
 
 Tanabe las dieselbe Liste im Nachbarzelt, allein, mit einem Pinsel in der Hand, den sie nicht eintauchte. Sie hatte im Uprising eine Stellung gehalten, die sie hätte aufgeben müssen, und war dafür befördert worden. Sie hatte einmal eine Liste unterschrieben, auf der ein Name fehlte. Das wusste nur sie — und vielleicht Reiko, die alles wusste oder erfand. Draußen übte jemand die Zeremonie auf einem Platz aus gestampftem Sand. Eine Flagge aus Papier flatterte an einem Mast, Probe für die echte. Sie riss nicht. Noch nicht.
 
@@ -56,11 +58,11 @@ Tanabe ließ sie warten. Nicht lange — genau so lange, dass es eine Entscheidu
 
 „Bei uns heißt es: erst trinken, dann streiten. Sonst streitet man durstig und sagt Dinge, die man meint.“
 
-Sie setzten sich auf zwei Kisten, mit Blick auf den Zeremonienplatz, wo Kenjiro Sato reglos stand und alles sah. Tanabe trank. Mara wartete. Die Kommandantin der Shindenbutai war siebenundvierzig und hatte einen Krieg überlebt, der ihr Land einen Staat genannt und sie dafür befördert hatte; ihr Kollege, der damals den Rückzug befahl, lebte und grüßte sie nicht mehr. Mara kannte diese Art von Rechnung. Sie hatte ihre eigene. Sie standen bereit, ohne sich aufzudrängen, und sie nahm ihre Anwesenheit zur Kenntnis, ohne hinzusehen.
+Sie setzten sich auf zwei Kisten, mit Blick auf den Zeremonienplatz, wo Kenjiro Sato reglos stand und alles sah. Tanabe trank. Mara wartete. Die Kommandantin der Shindenbutai war siebenundvierzig und hatte einen Krieg überlebt, der ihr Land einen Staat genannt und sie dafür befördert hatte; ihr Kollege, der damals den Rückzug befahl, lebte und grüßte sie nicht mehr. Mara kannte diese Art von Rechnung. Sie hatte ihre eigene. Kenjiro Sato stand am Rand des Platzes und sah zur Flagge, als Tanabe trank.
 
-„Yuna fehlt“, sagte Mara. „Rin fehlt. Shohei fehlt. Die Toten fehlen.“
+„Yuna fehlt“, sagte Mara. „Rin fehlt. Akiko Iwata fehlt. Und bei den Toten fehlt Shohei.“
 
-„Sie zählen meine Leute besser als mein Generalstab.“ Tanabe stellte den Becher ab, exakt auf die Kante der Kiste. „Wissen Sie, was Anerkennung ist, Voss? Ein Staat sagt: Diese Menschen existieren. Und jeder, der nicht genannt wird, hört: Du nicht. Mein Kaiserhof will das erste hören. Meine Leute hören das zweite.“
+„Sie zählen meine Leute besser als mein Generalstab.“ Tanabe stellte den Becher ab, genau auf die Kante der Kiste. „Wissen Sie, was Anerkennung ist, Voss? Ein Staat sagt: Diese Menschen existieren. Und jeder, der nicht genannt wird, hört: Du nicht. Mein Kaiserhof will das erste hören. Meine Leute hören das zweite.“
 
 „Und Sie?“
 
@@ -70,7 +72,6 @@ Mara nickte. Der Tee war kalt geworden, wie immer. „Dann brauchen wir eine zwe
 
 „Gesichter“, sagte Tanabe, „sind billiger als Namen. Aber nur, wenn man es laut sagt.“
 
-Rin Hoshino las die Namensliste und dachte an die Schulgeschichte vom Uprising, an Flaggen aus Papier und Namen aus Stein. Was ein Name kostete, hatte sie gelernt, bevor sie je einen Befehl bekommen hatte. Jetzt stand sie selbst in einer Akte und wusste nicht, auf welcher Liste.
 
 **[Weiter → 231]**
 
@@ -78,7 +79,7 @@ Rin Hoshino las die Namensliste und dachte an die Schulgeschichte vom Uprising, 
 
 Denis arbeitete, wie er immer arbeitete: mit einem Energieriegel in der einen Hand, dem Tablet in der anderen und einem Fluch auf den Lippen, der fast zärtlich klang. „Listen lügen nicht“, sagte er. „Sie verschweigen nur in Spalten. Aber Metadaten, Mara. Metadaten sind Klatschbasen mit Zeitstempel.“
 
-Er drehte das Tablet. Die Liste war elfmal bearbeitet worden. Erste Fassung: vierzig Namen, japanische und pan-ozeanische, Lebende und Tote, sogar Shohei Iwata mit dem Vermerk „Siedlervertreter“. Dann Streichungen, in Schichten wie Sediment. Ein Kestrel-Stabsoffizier strich die Toten: „nicht erforderlich“. Jemand aus dem Kaiserhof-Umfeld strich Yuna: „Banzai-Bild unerwünscht“. Jemand ohne Signatur, aber mit Kempeitai-Protokollmuster, strich Rin und zwei Siedlernamen. Und ganz am Anfang, in der ersten Stunde, hatte jemand Denis und Lina gestrichen — mit der Begründung „keine zeremonielle Funktion“.
+Er drehte das Tablet. Die Liste war elfmal bearbeitet worden. Erste Fassung: vierzig Namen, japanische und pan-ozeanische, Lebende und Tote, sogar Akiko Iwata mit dem Vermerk „Siedlervertreterin“ und, bei den Toten, Shohei Iwata. Dann Streichungen, in Schichten wie Sediment. Ein Kestrel-Stabsoffizier strich die Toten: „nicht erforderlich“. Jemand aus dem Kaiserhof-Umfeld strich Yuna: „Banzai-Bild unerwünscht“. Jemand ohne Signatur, aber mit Kempeitai-Protokollmuster, strich Rin und zwei Siedlernamen. Und ganz am Anfang, in der ersten Stunde, hatte jemand Denis und Lina gestrichen — mit der Begründung „keine zeremonielle Funktion“.
 
 „Keine zeremonielle Funktion“, wiederholte Lina von der Zeltöffnung her. „Ich habe Leute aus einem brennenden Wagen gezogen. War das zeremoniell genug?“
 
@@ -88,7 +89,7 @@ Er drehte das Tablet. Die Liste war elfmal bearbeitet worden. Erste Fassung: vie
 
 „Stolz ist auch ein Protokoll“, sagte Denis. „Und Reikos Muster ist da drin, Mara. Sie hat gestrichen. Oder jemand wollte, dass es so aussieht.“
 
-Das war der Punkt, an dem eine Liste aufhörte, Papier zu sein, und anfing, eine Waffe zu sein.
+Denis unterstrich die Uhrzeiten und klappte das Buch erst zu, als Lina ihm den Tee aus der Hand nahm.
 
 **[Weiter → 231]**
 
@@ -96,11 +97,11 @@ Das war der Punkt, an dem eine Liste aufhörte, Papier zu sein, und anfing, eine
 
 Lina fand Rin hinter den Wasserfässern, wo die Nokizaru-Aufklärerin ihre Karten noch einmal zeichnete, obwohl sie sie auswendig konnte. Einundzwanzig Jahre alt, beste ihres Jahrgangs, mit Maya-Idolmusik heimlich im Ohr und einem Mythos im Kopf, der in den letzten Wochen Risse bekommen hatte, durch die echte Menschen schauten. „Du stehst nicht auf der Liste“, sagte Lina.
 
-„Ich weiß.“ Rin zeichnete eine Höhenlinie, die nicht nötig war. „Yuna auch nicht. Shohei auch nicht. Meine Freundin zu Hause schreibt nicht mehr, weil ich genommen wurde und sie nicht. Jetzt werde ich hier auch nicht genommen. Vielleicht ist das mein Talent: fast dabei sein.“
+„Ich weiß.“ Rin zeichnete eine Höhenlinie, die nicht nötig war. „Yuna auch nicht. Akiko auch nicht. Und Shohei steht nicht einmal bei den Toten. Meine Freundin zu Hause schreibt nicht mehr, weil ich genommen wurde und sie nicht. Jetzt werde ich hier auch nicht genommen. Vielleicht ist das mein Talent: fast dabei sein.“
 
 Lina setzte sich in den Sand. June war Lichtjahre entfernt und wartete oder wartete nicht; Ithils Antwort lag ungeöffnet in ihrer Tasche, seit Wochen. Sie kannte das Fast-dabei-sein. „Schreib sie auf“, sagte sie. „Alle. Nicht für die Zeremonie. Für uns. Wenn wir sie nicht aufschreiben, hat die Liste recht.“
 
-Rin nahm ein Stück Verpackungskarton und schrieb mit Bleistift, langsam, in ihrer schönen Kartenschrift: Yuna Kisaragi. Shohei Iwata. Rin Hoshino — sie zögerte, dann schrieb sie sich selbst dazu, als wäre es ein Dienst. Denis Adeyemi. Lina Park. Dann die Toten, die Namen aus Maras und Tanabes Notizen, japanische und pan-ozeanische, einer unter dem anderen, ohne Dienstgrad, ohne Spalte. Lina sprach jeden Namen einmal aus, leise, wie man eine Tür schließt, damit sie nicht knallt.
+Rin nahm ein Stück Verpackungskarton und schrieb mit Bleistift, langsam, in ihrer schönen Kartenschrift: Yuna Kisaragi. Akiko Iwata. Rin Hoshino — sie zögerte, dann schrieb sie sich selbst dazu, als wäre es ein Dienst. Denis Adeyemi. Lina Park. Dann die Toten, zuerst Shohei Iwata, danach die Namen aus Maras und Tanabes Notizen, japanische und pan-ozeanische, einer unter dem anderen, ohne Dienstgrad, ohne Spalte. Lina sprach jeden Namen einmal aus, leise, wie man eine Tür schließt, damit sie nicht knallt.
 
 „Und wenn sie uns verbieten, sie zu verlesen?“, fragte Rin.
 
@@ -148,7 +149,7 @@ Tanabe ließ Mara rufen, offiziell diesmal, mit Kenjiro an der Tür, der schwieg
 
 „Oder es heißt Verrat, in zwei Sprachen.“ Tanabe stand auf. „Zwei Tage. Finden Sie einen Weg, Leutnantin, der nicht verlangt, dass jemand sein Gesicht auf den Zeremonienplatz legt. Oder finden Sie einen, bei dem es sich lohnt.“
 
-Draußen übte die Ehrenwache. Die neue Probeflagge hing schlaff in der Hitze. Papier, das nicht flatterte, sah aus wie eine Rechnung.
+Draußen übte die Ehrenwache. Die neue Probeflagge hing schlaff in der Hitze. Rin Hoshino kam am Zelt vorbei, einen gefalteten Verpackungskarton unter dem Arm, auf dem sie die fehlenden Namen zu sammeln begonnen hatte; Mara sah die ersten Zeilen in Rins Kartenschrift und nickte ihr zu.
 
 **[1]** Mara schlägt eine öffentliche Lesung vor: alle vierzig Namen, am Vorabend, ohne Fahnen, nur Menschen. [Zustand: Ruf Siedler/Tanabe, Alarmstufe +1] → 232
 
@@ -156,7 +157,7 @@ Draußen übte die Ehrenwache. Die neue Probeflagge hing schlaff in der Hitze. P
 
 **[3]** Mara bittet Kenjiro Sato um einen Weg über den Kaiserhof: Ehre, richtig adressiert. [Zustand: Beziehung Kenjiro, Ruf Kaiserhof möglich] → 234
 
-**[4]** Mara geht zu Shohei Iwata und den Siedlern: Die Liste bekommt eine dritte Spalte — die, die hier leben. [Zustand: Beziehung Siedler +1, Ruf Cross sinkt] → 235
+**[4]** Mara geht zu Akiko Iwata und den Siedlern: Die Liste bekommt eine dritte Spalte — die, die hier leben. [Zustand: Beziehung Siedler +1, Ruf Cross sinkt] → 235
 
 **[5]** Mara antwortet Mei-Lin Zhao, bevor Yu Jing die gestrichene Liste selbst veröffentlicht. [Zustand: Information Yu Jing, Schuld möglich] → 236
 
@@ -164,7 +165,7 @@ Draußen übte die Ehrenwache. Die neue Probeflagge hing schlaff in der Hitze. P
 
 Die Lesung fand am Vorabend statt, nicht auf dem Zeremonienplatz, sondern bei den Wasserfässern, wo es Schatten gab und keine Kameras der Stäbe — nur die Telefone der Siedler, die ehrlicher waren. Mara hatte keine Rede vorbereitet. Sie hatte Rins Karton, Denis' Buch und eine Stimme, die in der Wüste weiter trug, als sie wollte.
 
-Sie las die neunzehn Namen der offiziellen Liste zuerst. Dann, ohne Pause, die fehlenden. Yuna Kisaragi stand am Rand, Arme verschränkt, und sah aus, als würde sie gleich gehen oder gleich weinen; Raiden-Veteraninnen weinten nicht vor Publikum, also blieb sie. Shohei Iwata nahm den Hut ab. Rin Hoshino stand kerzengerade, als ihr Name fiel, einundzwanzig und plötzlich kein Mythos mehr, sondern eine Person, die man genannt hatte. Denis hörte seinen Namen und schrieb ihn trotzdem ins Buch, als müsste er ihn festhalten, bevor er wieder verschwand. Lina hörte ihren und dachte an June, an Ithils ungeöffneten Brief, an alles Fast-dabei.
+Sie las die neunzehn Namen der offiziellen Liste zuerst. Dann, ohne Pause, die fehlenden. Yuna Kisaragi stand am Rand, Arme verschränkt, und sah aus, als würde sie gleich gehen oder gleich weinen; Raiden-Veteraninnen weinten nicht vor Publikum, also blieb sie. Akiko Iwata hielt Shoheis Hut in beiden Händen und senkte den Kopf erst, als später bei den Toten auch sein Name fiel. Rin Hoshino stand kerzengerade, als ihr Name fiel, einundzwanzig und plötzlich kein Mythos mehr, sondern eine Person, die man genannt hatte. Denis hörte seinen Namen und schrieb ihn trotzdem ins Buch, als müsste er ihn festhalten, bevor er wieder verschwand. Lina hörte ihren und dachte an June, an Ithils ungeöffneten Brief, an alles Fast-dabei.
 
 Dann die Toten. Japanische Namen, pan-ozeanische Namen, Namen von Siedlern, die in keinem Dienstgradsystem vorkamen. Mara sprach sie langsam. Niemand unterbrach. Selbst der Wind hielt für einen Moment den Mund.
 
@@ -188,17 +189,17 @@ Claire Vasseur kam nicht nach Shinju; Claire kam als Stimme, als Siegel, als ein
 
 Es funktionierte, wie ein Messer in einer Wunde funktioniert: Es bewegte etwas. Cross rief an, kalt. Der Kaiserhof ließ über Kenjiro ausrichten, man „prüfe die Form der Nennung“. Tanabe sagte gar nichts, was bei Tanabe Zustimmung oder ein Todesurteil sein konnte.
 
-Aber Papier von O-12 hatte einen Preis, den Claire nicht auf die Rechnung geschrieben hatte: Jetzt war die Liste ein Fall. Fälle bekamen Akten, Akten bekamen Nummern, und Nummern bekamen Menschen zugeordnet, die sie nie wieder loswurden. Reiko Amamiya notierte die Fallnummer in ihrem Zelt, mit Bleistift, exakt. ALEPHs Audit A-12 meldete sich mit einer höflichen Anfrage nach den vollständigen Datensätzen aller vierzig Namen, „zur Vermeidung künftiger Ungleichbehandlung“.
+Aber Papier von O-12 hatte einen Preis, den Claire nicht auf die Rechnung geschrieben hatte: Jetzt war die Liste ein Fall. Fälle bekamen Akten, Akten bekamen Nummern, und Nummern bekamen Menschen zugeordnet, die sie nie wieder loswurden. Reiko Amamiya notierte die Fallnummer in ihrem Zelt, mit Bleistift, genau. ALEPHs Audit A-12 meldete sich mit einer höflichen Anfrage nach den vollständigen Datensätzen aller vierzig Namen, „zur Vermeidung künftiger Ungleichbehandlung“.
 
 „Siehst du“, sagte Denis und schrieb es ins Buch. „Kaum stehen Namen auf einer Liste, will jemand sie besitzen.“
 
-Mara sah auf das Wasserzeichen, das im Wüstenlicht schimmerte. Anerkennung als Verfahren. Verfahren als Waffe. Sie hatte das in Porto Azul schon gesehen, nur mit Silk statt Namen.
+Mara sah auf das Wasserzeichen, das im Wüstenlicht schimmerte, und legte das Blatt zu Denis' Buch.
 
 **[Weiter → 237]**
 
 ## 234
 
-Kenjiro Sato machte Tee, exakt, für Gäste, die er sich aussuchte. Mara war offenbar einer, was sie mehr beunruhigte als erfreute. Der Hatamoto-Gardist bewegte sich in seinem kleinen Zelt wie in einem Tempel, den nur er sah: Wasser, Schale, Drehung, Schweigen. Fünfunddreißig Jahre alt, ausgewählt, weil er schweigen konnte; sein Bruder hatte einmal zu viel geredet und diente jetzt weit weg. Kenjiro vergaß kein Gesicht. Er hatte einmal einen Scherz als Verrat gemeldet. Auch das war ein Gesicht, das er nicht vergaß.
+Kenjiro Sato machte Tee, genau, für Gäste, die er sich aussuchte. Mara war offenbar einer, was sie mehr beunruhigte als erfreute. Der Hatamoto-Gardist bewegte sich in seinem kleinen Zelt wie in einem Tempel, den nur er sah: Wasser, Schale, Drehung, Schweigen. Fünfunddreißig Jahre alt, ausgewählt, weil er schweigen konnte; sein Bruder hatte einmal zu viel geredet und diente jetzt weit weg. Kenjiro vergaß kein Gesicht. Er hatte einmal einen Scherz als Verrat gemeldet. Auch das war ein Gesicht, das er nicht vergaß.
 
 „Sie wollen, dass der Kaiserhof die Namen wieder aufnimmt“, sagte er schließlich. Es war keine Frage.
 
@@ -210,13 +211,13 @@ Mara trank. Der Tee war bitter und vollkommen. „Und wenn der Hof es nicht vers
 
 „Dann habe ich es gesagt, und es steht in einem Bericht, den ich schreibe und nie abschicke.“ Kenjiro sah sie an, zum ersten Mal direkt. „Sie sprechen die Namen der Toten aus, auch unsere. Ich habe es gehört. Ein Gardist hört alles und sagt fast nichts. Heute sage ich: Ich trage Ihre Bitte nach oben, in der Sprache, die oben verstanden wird. Was oben daraus macht, ist nicht mehr Tee. Es ist Wetter.“
 
-Draußen wartete Reiko im Schatten und tat so, als warte sie nicht. Kenjiro sah sie. Mara sah, dass er sie sah. Niemand sagte etwas. In der JSA war Schweigen auch eine Meldung.
+Draußen wartete Reiko im Schatten und tat so, als warte sie nicht. Kenjiro sah sie. Mara sah, dass er sie sah. Niemand sagte etwas. Kenjiro ging, ohne sich umzudrehen.
 
 **[Weiter → 237]**
 
 ## 235
 
-Shohei Iwatas Feld lag dort, wo Shinju aufhörte, Wüste zu sein, und anfing, ein Versprechen zu sein, das man gießen musste. Zweiundfünfzig, Bauer und Reservist, verteidigte er sein Land und seine Ehre, an guten Tagen in dieser Reihenfolge. Sein Bruder hatte verkauft und lebte gut. Shohei hatte einmal auf einen Dieb geschossen, der nur durstig war. Er versorgte Siedler mit Wasser, auch die, die ihn dafür hassten, dass er Uniform trug.
+Akiko Iwatas Feld lag dort, wo Shinju aufhörte, Wüste zu sein, und anfing, ein Versprechen zu sein, das man gießen musste. Seit Shoheis Tod führte sie es allein, verteidigte ihr Land und ihre Ehre, an guten Tagen in dieser Reihenfolge. Shoheis Bruder hatte verkauft und lebte gut. Shohei hatte einmal auf einen Dieb geschossen, der nur durstig war. Akiko versorgte Siedler mit Wasser, auch die, die sie dafür hassten, dass sie Uniformen auf ihrem Feld duldete.
 
 „Dritte Spalte“, sagte er und reichte Mara eine Melone, die nach Sonne schmeckte. „Japaner, PanOzeanier — und wir, die hier leben. Leutnantin, wir sind keine Spalte. Wir sind der Grund, warum es den Platz gibt, auf dem Ihre Zeremonie steht.“
 
@@ -224,11 +225,11 @@ Die Siedler kamen, einer nach dem anderen, keine Delegation, nur Menschen mit Na
 
 Denis schrieb ihre Namen ins Buch, langsam, mit der Erlaubnis jedes Einzelnen. Lina half, Wasser zu tragen. Rin zeichnete die Brunnen auf ihre Karte, die in keiner offiziellen Karte vorkamen, und verstand plötzlich, dass Karten auch Listen waren: Was man nicht einzeichnete, konnte man später abstreiten.
 
-Shohei sah Mara an. „Wenn mein Name auf Ihrer Liste steht, Leutnantin, dann steht er da als Bauer, nicht als Reservist. Die Uniform kann der Kaiser haben. Das Feld ist meins.“
+Akiko sah Mara an. „Wenn mein Name auf Ihrer Liste steht, Leutnantin, dann steht er da als Bäuerin, nicht als Witwe und nicht als Anhang zu Shohei. Die Uniform kann der Kaiser haben. Das Feld ist meins.“
 
-„Dann schreiben wir Bauer“, sagte Mara. „Und bei Yuna schreiben wir, was sie getan hat. Und bei den Toten schreiben wir ihre Namen, nicht ihre Funktion.“
+„Dann schreiben wir Bäuerin“, sagte Mara. „Und bei Yuna schreiben wir, was sie getan hat. Und bei den Toten schreiben wir ihre Namen, nicht ihre Funktion.“
 
-Es war ein schöner Satz. Schöne Sätze waren auf Shinju so selten wie Regen und genauso schwer zu speichern.
+Akiko nickte und öffnete den Wasserhahn für die nächste Reihe.
 
 **[Weiter → 237]**
 
@@ -256,11 +257,11 @@ Am nächsten Morgen war die Liste überall, nur nicht da, wo sie hingehörte. Ei
 
 Daichi Mori fand Mara beim Lazarett, wo Hana Fujiwara einem verwundeten Keisotsu die Hand hielt und gleichzeitig einen Stabsoffizier abwimmelte, der eine Prognose für eine Pressemitteilung wollte. „Meine Kinder haben gefragt, ob ich auf der Liste stehe“, sagte Daichi. „Ich stehe drauf. Als Vertreter der Front. Meine Frau fragt, ob die Front auch nach Hause kommt.“ Er lachte, kurz und ohne Freude. „Ich habe einen Freund als Deserteur gemeldet, im Uprising. Er steht auf keiner Liste. Er lebt. Er schickt mir zu Neujahr eine Karte ohne Absender. Was schreibe ich meinen Kindern, Leutnantin? Dass Papa genannt wird und er nicht?“
 
-Mara hatte keine Antwort, die nicht wie ein Befehl klang. Tomas, ihr Bruder in Porto Azul, hatte in der Nacht geschrieben: *Dosis wird knapper. Mach dir keine Sorgen. Erzähl mir von der Wüste.* Sie hatte zurückgeschrieben: *Die Wüste ist ehrlich. Sie gibt nichts vor.* Gelogen hatte sie nicht. Weggelassen hatte sie alles.
+Mara hatte keine Antwort, die nicht wie ein Befehl klang. Tomas, ihr Bruder in Porto Azul, hatte in der Nacht geschrieben: *Dosis wird knapper. Mach dir keine Sorgen. Erzähl mir von der Wüste.* Sie hatte zurückgeschrieben: *Die Wüste ist offen. Sie gibt nichts vor.* Gelogen hatte sie nicht. Weggelassen hatte sie alles.
 
 Cross ließ die Zeremonie vorziehen: morgen statt übermorgen, kleinere Bühne, keine Presse, „aus Sicherheitsgründen“. Tanabe ließ ausrichten, die Shindenbutai erscheine in voller Stärke oder gar nicht. Reiko ließ gar nichts ausrichten und notierte beides.
 
-Die Frage war nicht mehr, ob die Namen verlesen wurden. Die Frage war, wer den Preis zahlte, wenn sie es wurden — und wer, wenn nicht.
+Mara schrieb Cross und Tanabe dieselbe kurze Nachricht: morgen, alle Namen, keine Streichung.
 
 **[1]** Mara und Tanabe verlesen die vierzig Namen gemeinsam, Schulter an Schulter, vor beiden Flaggen. [Zustand: Beziehung Tanabe +2, Ruf Cross/Kaiserhof sinkt, Alarmstufe +1] → 238
 
@@ -274,15 +275,15 @@ Die Frage war nicht mehr, ob die Namen verlesen wurden. Die Frage war, wer den P
 
 ## 238
 
-Sie standen nebeneinander, Mara Voss und Akari Tanabe, vor einer Flagge aus Stoff und einer aus Papier, und lasen abwechselnd. Tanabe die pan-ozeanischen Namen, Mara die japanischen, damit niemand sagen konnte, jede habe nur ihre eigenen gemeint. Maras Aussprache war schlecht und ehrlich; Tanabes war exakt und warm, was die Stäbe mehr erschreckte als jeder Fehler.
+Sie standen nebeneinander, Mara Voss und Akari Tanabe, vor einer Flagge aus Stoff und einer aus Papier, und lasen abwechselnd. Tanabe die pan-ozeanischen Namen, Mara die japanischen, damit niemand sagen konnte, jede habe nur ihre eigenen gemeint. Maras Aussprache war schlecht und offen; Tanabes war genau und warm, was die Stäbe mehr erschreckte als jeder Fehler.
 
-Bei Yuna Kisaragi hielt Tanabe inne. „Raiden Seibutai“, sagte sie. „Sie trug Verwundete. Sie lief einmal nicht. Beides rettete Leben.“ Yuna stand in der zweiten Reihe und starrte geradeaus, als wäre Blickkontakt eine Kapitulation. Bei Shohei Iwata sagte Mara: „Bauer auf Shinju. Er gibt Wasser.“ Shohei nahm den Hut ab, wie bei den Toten. Bei Rin Hoshino sagte Tanabe nur: „Nokizaru. Sie meldet ehrlich.“ Rin weinte nicht. Sie stand nur sehr gerade, einundzwanzig Jahre alt und endlich auf einer Liste, die man laut las.
+Bei Yuna Kisaragi hielt Tanabe inne. „Raiden Seibutai“, sagte sie. „Sie trug Verwundete. Sie lief einmal nicht. Beides rettete Leben.“ Yuna stand in der zweiten Reihe und starrte geradeaus, als wäre Blickkontakt eine Kapitulation. Bei Akiko Iwata sagte Mara: „Bäuerin auf Shinju. Sie gibt Wasser.“ Akiko hielt Shoheis Hut fest, bis bei den Toten auch sein Name gesprochen wurde. Bei Rin Hoshino sagte Tanabe nur: „Nokizaru. Sie meldet offen.“ Rin weinte nicht. Sie stand nur sehr gerade, einundzwanzig Jahre alt und endlich auf einer Liste, die man laut las.
 
 Denis und Lina nannte Cross selbst, von der Seite, ohne Mikrofon, aber laut genug: „Korporal Denis Adeyemi. Fusilierin Lina Park. Ohne sie wäre diese Zeremonie eine Übung.“ Es kostete sie etwas. Mara sah es an ihrem Kiefer. Cross zahlte selten sichtbar; wenn sie es tat, war es echt.
 
 Dann die Toten, und die Wüste war still, und selbst die Kameras der Nomads senkten sich ein wenig, als wüssten selbst Maschinen, wann man nicht zoomt.
 
-Danach war nichts entschieden. Die Anerkennung war nicht unterschrieben, der Kaiserhof schwieg, Yu Jing lächelte irgendwo. Aber vierzig Namen waren in der Luft gewesen, und Luft ließ sich nicht zurückstreichen. Reiko schrieb in Maras Akte: *Gemeinsame Lesung mit Kommandantin Tanabe. Wirkung auf Truppe: erheblich.* Sie unterstrich *erheblich* zweimal.
+Danach war nichts entschieden. Die Anerkennung war nicht unterschrieben, der Kaiserhof schwieg, Yu Jing lächelte irgendwo. Aber vierzig Namen waren in der Luft gewesen, und Luft ließ sich nicht zurückstreichen. Reiko schrieb in Maras Akte: *Gemeinsame Lesung mit Kommandantin Tanabe. Wirkung auf Truppe: erheblich.* Sie unterstrich das Wort zweimal.
 
 **[Weiter → 243]**
 
@@ -292,7 +293,7 @@ Cross las die neunzehn Namen mit der Stimme einer Frau, die eine Rechnung verlas
 
 Dann trat Mara vor, ohne Mikrofon, in der Uniform, die sie nicht abgelegt hatte, weil Ablegen auch eine Lüge gewesen wäre. „Ich spreche jetzt als Privatperson“, sagte sie, und jeder wusste, dass es keine Privatpersonen in Uniform gab, und jeder ließ es gelten, weil die Alternative schlimmer war. „Die folgenden Namen fehlten. Sie fehlen nicht mehr.“
 
-Sie las Yuna und Rin und Shohei, Denis und Lina, die Siedler mit ihrer Erlaubnis, die Toten ohne Erlaubnis, weil Tote keine geben konnten und es trotzdem verdient hatten. Ihre Stimme trug bis zu den Wasserfässern. Tanabe stand reglos, Kenjiro neben ihr, und als Mara den letzten Namen sprach, verneigte sich Tanabe — nicht tief, nicht vor Mara, vor der Liste. Das Foto ging um die Welt, bevor Cross den Platz erreicht hatte.
+Sie las Yuna und Rin und Akiko, Denis und Lina, die Siedler mit ihrer Erlaubnis, die Toten — Shohei Iwata unter ihnen — ohne Erlaubnis, weil Tote keine geben konnten und es trotzdem verdient hatten. Ihre Stimme trug bis zu den Wasserfässern. Tanabe stand reglos, Kenjiro neben ihr, und als Mara den letzten Namen sprach, verneigte sich Tanabe — nicht tief, nicht vor Mara, vor der Liste. Das Foto ging um die Welt, bevor Cross den Platz erreicht hatte.
 
 „Sie haben mich blamiert“, sagte Cross danach, leise, im Zelt, ohne Zeugen. „Und Sie haben recht gehabt. Beides steht jetzt in Ihrer Akte, Voss. Ich weiß noch nicht, welches ich unterschreibe.“
 
@@ -328,7 +329,7 @@ Yuna Kisaragi wartete nicht auf Erlaubnis. Raiden warteten nie; das war ihre Tak
 
 Die Stille danach hatte Gewicht. „Ich bin einmal nicht gelaufen“, sagte Yuna. „Meine Kameradin lief. Sie ist ein Name auf einer Tafel zu Hause, und hier sollte sie ein Name auf Ihrer Liste sein, aber Tote sind ja nicht erforderlich.“ Sie sah zum Kaiserhof-Vertreter, dann zu Cross, dann zu den jungen Raiden, die sie fürchteten und bewunderten. „Bushido ist nicht, für einen Namen zu sterben, den ein Stab streichen kann. Bushido ist, die Verwundeten zu tragen und die Toten zu nennen und morgens wieder aufzustehen, obwohl man getrunken hat und darüber lügt. Ich lüge darüber. Jetzt nicht mehr.“
 
-Niemand applaudierte. Dann tat es Rin, allein, mit beiden Händen, einundzwanzig und furchtlos, und dann Daichi, und dann die Siedler, und dann, nach einem Moment, der ein ganzes Leben dauerte, Tanabe selbst — drei Schläge, exakt, wie ein Urteil.
+Niemand applaudierte. Dann tat es Rin, allein, mit beiden Händen, einundzwanzig und furchtlos, und dann Daichi, und dann die Siedler, und dann, nach einem Moment, der ein ganzes Leben dauerte, Tanabe selbst — drei Schläge, genau, wie ein Urteil.
 
 Der Kaiserhof-Vertreter verließ den Platz. Cross blieb. Mara blieb. Yuna ging zurück in die Reihe, als wäre nichts geschehen, und ihre Hände zitterten so stark, dass Rin ihr die Wasserflasche reichte, ohne ein Wort.
 
@@ -362,15 +363,19 @@ Reiko hörte die Arie zu Ende, allein, und schrieb den letzten Vermerk des Tages
 
 ## 243
 
-Die Zeremonie selbst war kleiner, als alle gefürchtet und größer, als alle gehofft hatten. Kein Kaiser, nur sein Bild. Kein General, nur Stäbe. Zwei Flaggen, eine aus Stoff, eine aus Papier, die man aus Trotz oder aus Ehrlichkeit nicht ersetzt hatte — niemand gab zu, wer sie wieder aufgehängt hatte. Kenjiro Sato stand Wache und sah alles. Noah Bennett, der Scarecrow, stand im Schatten und sah den Rest; er brachte immer alle zurück, außer einmal, und dieser eine war ein Name, den er nie aussprach und nie vergaß.
+Die Zeremonie selbst war kleiner, als alle gefürchtet und größer, als alle gehofft hatten. Kein Kaiser, nur sein Bild. Kein General, nur Stäbe. Zwei Flaggen, eine aus Stoff, eine aus Papier, die man aus Trotz oder aus Ehrlichkeit nicht ersetzt hatte — niemand gab zu, wer sie wieder aufgehängt hatte. Kenjiro Sato stand Wache und sah alles. Noah Bennett, der Scarecrow, stand im Schatten und sah den Rest; er brachte immer alle zurück, außer einmal, und den Namen dieses einen hatte er Mara schon gesagt, selten und ohne Zeugen, und er vergaß ihn nie.
 
-**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn die vierzig Namen öffentlich gelesen wurden, wenn Denis die Metadaten kennt, wenn Kenjiro deine Bitte nach oben trug, wenn die Siedler ihre Namen selbst gegeben haben. Gelungen: Die Zeremonie bleibt ruhig, Verletzungen heilen, die Liste wird verlesen, wie sie jetzt steht. Misslungen: Ein Zwischenfall — ein Schuss in die Luft, ein gestürzter Mast, ein Name, der im Lärm untergeht; notiere Verletzung, verlorenen Namen oder gestiegene Alarmstufe mit Namen. Kein Tod ohne Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+**Kipppunkt — W20:** Mara Voss führt diese Probe, WIP 12: Wirf einen W20 ≤ 12. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn die vierzig Namen im Anhang stehen, unabhängig davon, wer sie gelesen hat, wenn Denis die Metadaten kennt, wenn Kenjiro deine Bitte nach oben trug, wenn die Siedler ihre Namen selbst gegeben haben. Gelungen: Die Zeremonie bleibt ruhig, Verletzungen heilen, die Liste wird verlesen, wie sie jetzt steht. Misslungen: Ein Zwischenfall — ein Schuss in die Luft, ein gestürzter Mast, ein Name, der im Lärm untergeht; notiere Verletzung, verlorenen Namen oder gestiegene Alarmstufe mit Namen. Kein Tod ohne Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+
+Vor den Reden riss eine Windböe ein Halteseil des Flaggenmastes. Die Querstange kippte auf den Platz, genau auf Yuna und Akiko zu; Kenjiro riss Akiko zurück, Noah zog Yuna aus der Falllinie, und das Metall schlug in den Sand, wo eben noch ihre Stiefel gestanden hatten. Hana prüfte Hände und Gesichter, fand nur Staub und einen blutenden Kratzer an Kenjiros Unterarm, und die Zeremonie begann mit zehn Minuten Verspätung und kürzeren Reden.
+
+Der Kaiserhof-Vertreter hatte Yuna am Rand stehen sehen und Tanabe leise gewarnt, der Hof werde jede weitere Äußerung von Raiden-Personal als Rügefall behandeln. Tanabe antwortete nicht, aber Kenjiro hörte es, und Mara auch.
 
 Cross sprach von Zusammenarbeit. Der Kaiserhof-Vertreter sprach von Ehre. Tanabe sprach kurz: „Die Shindenbutai steht hier, weil unsere Toten hier liegen und unsere Kinder hier leben werden. Anerkennung ist kein Geschenk. Sie ist eine Feststellung.“ Es war der Satz des Tages, und er stand in keiner Redevorlage.
 
-Dann kam der Moment, in dem unterschrieben werden sollte: ein Protokoll, kein Vertrag, Anerkennung als Feststellung, Zusammenarbeit als Versprechen, alles in der Sprache, die oben verstanden wurde. Die Stifte lagen bereit. Die Kameras warteten. Mei-Lin Zhaos Schweigen wartete auch, irgendwo über dem Horizont.
+Dann kam der Moment, in dem unterschrieben werden sollte: ein Protokoll, kein Vertrag, Anerkennung als Feststellung, Zusammenarbeit als Versprechen, alles in der Sprache, die oben verstanden wurde. Ein Protokoll verpflichtete niemanden zu einem Bündnis, aber die Unterschriften machten die Liste zu einer geprüften Feststellung beider Seiten. Der Anhang mit den vierzig Namen gehörte dazu, gleichgültig, wer sie vorher gelesen hatte — Mara, Tanabe, Yuna oder niemand vor Publikum. Wer unterschrieb, konnte später nicht behaupten, die fehlenden Namen nie gesehen zu haben. Die Stifte lagen bereit. Die Kameras warteten. Mei-Lin Zhaos Schweigen wartete auch, irgendwo über dem Horizont.
 
-Mara stand in der zweiten Reihe, Beraterin, anwesend, nicht unterzeichnend. Lina neben ihr, Denis hinter ihr, Rin gegenüber, Yuna am Rand, Shohei mit Hut in der Hand. Alle Namen waren im Raum. Jetzt musste jemand entscheiden, was ein Name wert war, wenn ein Staat dafür sterben sollte — oder wenigstens unterschreiben.
+Mara stand in der zweiten Reihe, Beraterin, anwesend, nicht unterzeichnend. Lina neben ihr, Denis hinter ihr, Rin gegenüber, Yuna am Rand, Akiko mit Shoheis Hut in der Hand. Alle Namen waren im Raum. Jetzt musste jemand entscheiden, was ein Name wert war, wenn ein Staat dafür sterben sollte — oder wenigstens unterschreiben.
 
 **[1]** Tanabe unterschreibt zuerst, Cross danach: JSA vor PanOceania, Feststellung vor Zusammenarbeit. [Zustand: Ruf Tanabe/Kaiserhof, Beziehung Tanabe +1] → 244
 
@@ -378,7 +383,7 @@ Mara stand in der zweiten Reihe, Beraterin, anwesend, nicht unterzeichnend. Lina
 
 **[3]** Mara tritt vor und bittet um eine Minute Stille für die Toten, bevor Tinte fließt. [Zustand: Gedenkliste, Ruf Truppe, Alarmstufe möglich] → 246
 
-**[4]** Shohei Iwata unterschreibt als Siedlervertreter, mit dem Zusatz „Bauer“ hinter seinem Namen. [Zustand: Beziehung Siedler +2, Ruf Stäbe sinkt] → 247
+**[4]** Akiko Iwata unterschreibt als Siedlervertreterin, mit dem Zusatz „Bäuerin“ hinter ihrem Namen. [Zustand: Beziehung Siedler +2, Ruf Stäbe sinkt] → 247
 
 **[5]** Niemand unterschreibt heute: Vertagung, um die Liste vollständig zu machen — Ehrlichkeit statt Foto. [Zustand: Zeit -1, Ruf O-12, Alarmstufe +1] → 248
 
@@ -386,13 +391,13 @@ Mara stand in der zweiten Reihe, Beraterin, anwesend, nicht unterzeichnend. Lina
 
 Tanabe nahm den Stift, als wäre er ein Pinsel, und unterschrieb mit einer Ruhe, die alle Kameras verstand. Nicht groß, nicht klein. Ein Name, der für einen Staat stand, der es noch nicht ganz war, und für eine Frau, die einmal eine Liste mit fehlendem Namen unterschrieben hatte und es nie wieder tun würde. Als sie fertig war, sah sie nicht zum Kaiserhof-Vertreter. Sie sah zu Yuna. Yuna nickte, einmal, wie ein Soldat, der einen Befehl endlich als eigenen erkennt.
 
-Cross unterschrieb danach, exakt, ohne Schnörkel, und legte den Stift so ab, dass er parallel zur Tischkante lag. „Feststellung“, sagte sie zu Tanabe, leise, nur für sie und die Mikrofone, die alles hörten. „Zusammenarbeit.“
+Cross unterschrieb danach, genau, ohne Schnörkel, und legte den Stift so ab, dass er parallel zur Tischkante lag. „Feststellung“, sagte sie zu Tanabe, leise, nur für sie und die Mikrofone, die alles hörten. „Zusammenarbeit.“
 
 „In dieser Reihenfolge“, sagte Tanabe.
 
 „In dieser Reihenfolge.“
 
-Es war kein Frieden. Es war ein Protokoll mit zwei Unterschriften und vierzig Namen im Anhang, der nicht mehr zu streichen war, weil zu viele ihn gehört hatten. Yu Jing würde es einen Skandal nennen, der Kaiserhof einen Anfang, PanOceania eine Zusammenarbeit, die Siedler einen Dienstag. Alle hatten recht. Das war Politik auf Shinju: Niemand bekam die ganze Wahrheit, aber zum ersten Mal bekamen alle dieselbe Liste.
+Es war kein Frieden. Es war ein Protokoll mit zwei Unterschriften und vierzig Namen im Anhang, der nicht mehr zu streichen war, weil zu viele ihn gehört hatten. Yu Jing würde es einen Skandal nennen, der Kaiserhof einen Anfang, PanOceania eine Zusammenarbeit, die Siedler einen Dienstag. Denis heftete die Liste mit dem Anhang in sein Buch.
 
 Reiko Amamiya stand hinten und schrieb nichts. Das war bei ihr das lauteste Geräusch. Kenjiro sah es. Mara sah, dass Kenjiro es sah. Irgendwo über ihnen flatterte die Papierflagge und riss nicht.
 
@@ -404,7 +409,7 @@ Am Abend trank Tanabe Tee mit Mara, ohne Zeugen, und sagte: „Mein Kollege, der
 
 ## 245
 
-Cross unterschrieb zuerst, und sie tat es auf ihre Art: ohne Zögern, ohne Lächeln, und dann, bevor der Applaus einsetzen konnte, las sie die Namen, die nicht im Protokoll standen, als wären sie es. „Yuna Kisaragi. Rin Hoshino. Shohei Iwata, Bauer. Denis Adeyemi. Lina Park.“ Ihre Stimme war die einer Oberstin, die einen Befehl gab, und der Befehl lautete: Diese Menschen existieren.
+Cross unterschrieb zuerst, und sie tat es auf ihre Art: ohne Zögern, ohne Lächeln, und dann, bevor der Applaus einsetzen konnte, las sie die Namen, die nicht im Protokoll standen, als wären sie es. „Yuna Kisaragi. Rin Hoshino. Akiko Iwata, Bäuerin. Denis Adeyemi. Lina Park.“ Ihre Stimme war die einer Oberstin, die einen Befehl gab, und der Befehl lautete: Diese Menschen existieren.
 
 Der Kaiserhof-Vertreter erstarrte. Tanabe nicht. Tanabe sah Cross an wie eine Gegnerin, die gerade eine Brücke gebaut hatte, über die man gehen musste, ob man wollte oder nicht. „Oberstin“, sagte sie. „Sie machen es mir schwer, Sie zu unterschätzen.“
 
@@ -424,7 +429,7 @@ Mara dachte an Ibarra, der Dinge unterschrieb, die es offiziell nicht gab, und a
 
 „Eine Minute“, sagte Mara, und trat vor, bevor sie es sich anders überlegen konnte. „Bevor unterschrieben wird. Für die, die nicht unterschreiben können.“
 
-Die Stille, die folgte, war nicht die geplante Stille einer Zeremonie. Sie war die echte: Wind, Sand an Stoff, ein Kind bei den Siedlern, das fragte, warum alle so still seien, und eine Mutter, die es nicht zum Schweigen brachte, weil die Frage richtig war. Hana Fujiwara schloss die Augen. Daichi Mori dachte an seinen Freund ohne Absender. Noah Bennett dachte an den einen, den er nicht zurückgebracht hatte, und sprach seinen Namen zum ersten Mal lautlos mit den Lippen. Yuna dachte an ihre Kameradin, die gelaufen war. Tanabe dachte an einen Brief, den sie nie beantwortet hatte, und beschloss, ihn zu beantworten, zwanzig Jahre zu spät und genau rechtzeitig.
+Die Stille, die folgte, war nicht die geplante Stille einer Zeremonie. Sie war die echte: Wind, Sand an Stoff, ein Kind bei den Siedlern, das fragte, warum alle so still seien, und eine Mutter, die es nicht zum Schweigen brachte, weil die Frage richtig war. Hana Fujiwara schloss die Augen. Daichi Mori dachte an seinen Freund ohne Absender. Noah Bennett dachte an den einen, den er nicht zurückgebracht hatte, und formte seinen Namen lautlos mit den Lippen, wie schon zuvor, wenn niemand hinsah. Yuna dachte an ihre Kameradin, die gelaufen war. Tanabe dachte an einen Brief, den sie nie beantwortet hatte, und beschloss, ihn zu beantworten, zwanzig Jahre zu spät und genau rechtzeitig.
 
 Lina dachte an June und an Ithils Brief in ihrer Tasche. Denis dachte an Aisha und die Kinder und an ein Buch, das er ihr zeigen würde. Mara dachte an Tomas' Hände, die früher Boote gebaut hatten, und an Silk, das knapp war, und an Namen, die keine Medizin waren und trotzdem heilten, ein bisschen, wie Tee in der Wüste: nicht genug, aber warm.
 
@@ -436,11 +441,11 @@ Reiko schrieb: *Voss erzeugt Stille als Waffe. Wirkung: erheblich.* Sie unterstr
 
 ## 247
 
-Shohei Iwata trat vor, als niemand ihn rief, mit dem Hut in der Hand und Staub auf den Schuhen, die er für die Zeremonie geputzt hatte und die die Wüste schon wieder zurückgeholt hatte. „Ich unterschreibe auch“, sagte er. „Nicht als Reservist. Als Bauer. Mein Feld liegt hier. Meine Toten liegen hier. Wenn das ein Staat wird, dann mit uns. Wenn es keiner wird, dann auch mit uns.“
+Akiko Iwata trat vor, als niemand sie rief, mit Shoheis Hut in der Hand und Staub auf den Schuhen, die sie für die Zeremonie geputzt hatte und die die Wüste schon wieder zurückgeholt hatte. „Ich unterschreibe auch“, sagte sie. „Nicht als Witwe. Als Bäuerin. Mein Feld liegt hier. Meine Toten liegen hier. Wenn das ein Staat wird, dann mit uns. Wenn es keiner wird, dann auch mit uns.“
 
-Der Kaiserhof-Vertreter sah zu Tanabe. Tanabe sah zu Shohei. In dieser Sekunde entschied sich, ob die Shindenbutai ein Staat mit Bürgern war oder eine Armee mit Publikum. „Shohei Iwata“, sagte Tanabe laut. „Bauer auf Shinju. Er gibt Wasser. Er unterschreibt.“
+Der Kaiserhof-Vertreter sah zu Tanabe. Tanabe sah zu Akiko. In dieser Sekunde entschied sich, ob die Shindenbutai ein Staat mit Bürgern war oder eine Armee mit Publikum. „Akiko Iwata“, sagte Tanabe laut. „Bäuerin auf Shinju. Sie gibt Wasser. Sie unterschreibt.“
 
-Er unterschrieb langsam, in großen Buchstaben, und schrieb hinter seinen Namen: *Bauer*. Die Kameras zoomten. Die Siedler applaudierten, nicht höflich, sondern wie Menschen, die ihren eigenen Namen gehört hatten. Die Lehrerin aus den Containern weinte und lachte gleichzeitig. Der Nomad-Händler verkaufte an diesem Tag nichts und war trotzdem zufrieden, was bei ihm ein Wunder war.
+Sie unterschrieb langsam, in großen Buchstaben, und schrieb hinter ihren Namen: *Bäuerin*. Die Kameras zoomten. Die Siedler applaudierten, nicht höflich, sondern wie Menschen, die ihren eigenen Namen gehört hatten. Die Lehrerin aus den Containern weinte und lachte gleichzeitig. Der Nomad-Händler verkaufte an diesem Tag nichts und war trotzdem zufrieden, was bei ihm ein Wunder war.
 
 Cross sah Mara an. „Das war nicht Ihr Plan.“
 
@@ -450,7 +455,7 @@ Cross sah Mara an. „Das war nicht Ihr Plan.“
 
 „Doch“, sagte Mara. „Genau das.“
 
-Am Abend spielte Shohei Go gegen seinen Nachbarn, immer dieselbe Eröffnung, immer derselbe Streit, und gewann zum ersten Mal seit Jahren, weil der Nachbar die ganze Zeit von der Unterschrift sprach. Shohei sagte nichts. Er stellte nur den nächsten Stein und dachte an sein Feld, das jetzt auf einer Liste stand, die man nicht mehr streichen konnte, ohne dass die Welt es sah.
+Am Abend spielte Akiko Go gegen ihren Nachbarn Goro, immer dieselbe Eröffnung, immer derselbe Streit, und gewann zum ersten Mal seit Jahren, weil Goro die ganze Zeit von der Unterschrift sprach. Akiko sagte nichts. Sie stellte nur den nächsten Stein und dachte an ihr Feld, das jetzt auf einer Liste stand, die man nicht mehr streichen konnte, ohne dass die Welt es sah.
 
 **[Weiter → 249]**
 
@@ -462,15 +467,15 @@ Der Kaiserhof-Vertreter verließ den Platz wie ein Mann, der einen Krieg verlore
 
 Die vierundzwanzig Stunden waren die längsten auf Shinju. Denis und Rin arbeiteten die Liste durch, Name für Name, mit den Siedlern, mit Hanas Patientenlisten, mit Daichis Trupp, mit Noahs Schattenwissen. Lina trug Wasser und Namen. Yuna saß bei den jungen Raiden und erzählte, wie es war, nicht zu laufen. Mara schlief zwei Stunden und träumte von Porto Azul, von Regen, von Tomas, der ein Boot baute, das nie fertig wurde und trotzdem schwamm.
 
-Am nächsten Morgen war die Liste vollständig: vierzig Namen, dann einundvierzig, dann dreiundvierzig, weil Siedler kamen, die gehört hatten, dass man sich melden durfte, ohne Soldat zu sein. Tanabe las sie alle. Cross las sie alle. Dann unterschrieben sie, ohne Zeremonie, an einem Tisch im Schatten, während Kenjiro Tee brachte, exakt, für Gäste, die er sich ausgesucht hatte.
+Am nächsten Morgen war die Liste vollständig: vierzig Namen, dann einundvierzig, dann dreiundvierzig, weil Siedler kamen, die gehört hatten, dass man sich melden durfte, ohne Soldat zu sein. Tanabe las sie alle. Cross las sie alle. Dann unterschrieben sie, ohne Zeremonie, an einem Tisch im Schatten, während Kenjiro Tee brachte, genau, für Gäste, die er sich ausgesucht hatte.
 
-Es war kein Foto für die Geschichte. Es war besser: Es war eine Liste, die stimmte.
+Rin glich die Liste noch einmal mit ihrem Karton ab und fand keinen fehlenden Namen.
 
 **[Weiter → 249]**
 
 ## 249
 
-In der Nacht nach der Zeremonie kam die Rechnung, wie Rechnungen immer kommen: leise, mit Namen. Kestrel verlangte einen Bericht über „eigenmächtige Erweiterung des Zeremonienprotokolls“. Der Kaiserhof verlangte eine Erklärung über „unkontrollierte Äußerungen von Raiden-Personal“. Yu Jing bot den Siedlern Wasserfilter an, großzügig, mit Logo. O-12 bot ein Archiv an. ALEPH bot an, alles zu speichern, für immer, was auf Shinju wie eine Drohung klang und wie ein Versprechen.
+In der Nacht nach der Zeremonie kam die Rechnung, wie Rechnungen immer kommen: leise, mit Namen. Kestrel verlangte einen Bericht über „eigenmächtige Erweiterung des Zeremonienprotokolls“. Cross ließ darin auch den Stabsoffizier namentlich aufführen, der die Toten gestrichen hatte, und verweigerte die übliche stille Versetzung: Er sollte sich der Prüfung stellen, nicht nur den Sektor wechseln. Der Kaiserhof verlangte eine Erklärung über „unkontrollierte Äußerungen von Raiden-Personal“. Yu Jing bot den Siedlern Wasserfilter an, großzügig, mit Logo. O-12 bot ein Archiv an. ALEPH bot an, alles zu speichern, für immer, was auf Shinju wie eine Drohung klang und wie ein Versprechen.
 
 Mara saß vor ihrem Zelt und las Tomas' neue Nachricht: *Dosis reicht noch drei Wochen. Dann sehen wir. Erzähl mir, ob die Flagge gerissen ist.* Sie schrieb: *Sie hat gehalten. Papier, Tomas. Sie hat gehalten.* Dann löschte sie es und schrieb: *Ich komme heim, sobald ich kann. Bau das Boot weiter.* Beides war wahr. Keines war genug.
 
@@ -550,7 +555,7 @@ Aisha rief an, als er bei Seite dreißig war. „Du schreibst es noch einmal?“
 
 „Denis Adeyemi“, sagte Aisha, und er hörte, dass sie lächelte und weinte, in einer Reihenfolge, die er nicht wusste. „Das ist der erste ehrliche Satz seit Monaten. Schreib weiter. Dann komm heim.“
 
-Am Morgen war das Buch zweimal vorhanden: einmal als Beweismittel, einmal als Versprechen. Reiko notierte: *Adeyemi: Buch abgegeben, Kopie vermutet. Voss: lässt es zu.* Sie hatte recht. Das war ihr Talent und ihr Fluch.
+Am Morgen war das Buch zweimal vorhanden: einmal als Beweismittel, einmal als Versprechen. Reiko notierte: *Adeyemi: Buch abgegeben, Kopie vermutet. Voss: lässt es zu.*
 
 **[Weiter → 255]**
 
@@ -558,7 +563,7 @@ Am Morgen war das Buch zweimal vorhanden: einmal als Beweismittel, einmal als Ve
 
 Der Kaiserhof verlangte Yunas Disziplinierung in der Sprache, in der man Ehre sagte und Gehorsam meinte. Tanabe antwortete in derselben Sprache und meinte das Gegenteil: *Raiden-Veteranin Kisaragi hat die Ehre der Shindenbutai verteidigt, als andere sie streichen wollten. Ihre Äußerungen waren unkontrolliert, weil die Wahrheit es ist. Die Verantwortung liegt bei der Kommandantin.*
 
-Sie unterschrieb. Nicht mit Pinsel. Mit Stift, exakt, wie Cross. Kenjiro trug die Antwort nach oben, in der Sprache, die oben verstanden wurde, und sagte zu Mara im Vorbeigehen, ohne stehen zu bleiben: „Wetter.“
+Sie unterschrieb. Nicht mit Pinsel. Mit Stift, genau, wie Cross. Kenjiro trug die Antwort nach oben, in der Sprache, die oben verstanden wurde, und sagte zu Mara im Vorbeigehen, ohne stehen zu bleiben: „Oben entscheidet.“
 
 Yuna erfuhr es von Rin, die es von Daichi hatte, der es von Hana hatte, die es von einem Sanitäter hatte — das Lager war ein Dorf, und Dörfer wussten alles vor den Stäben. Sie ging zu Tanabes Zelt, blieb an der Tür stehen, wie eine Soldatin, die einen Befehl erwartete, und sagte: „Sie hätten das nicht tun müssen, Kommandantin.“
 
@@ -594,7 +599,7 @@ Danach rief sie Mara zu sich. „Das war teuer, Voss.“
 
 „Guter Mann.“ Cross sah zur Karte, wo Punkte Siedlungen waren und Menschen nicht vorkamen. „Zeichnen Sie die Namen ein, Voss. Alle. Dann fahren wir.“
 
-Mara nahm einen Stift und fing an zu schreiben, auf die offizielle Karte, in Tinte. Es war ein kleiner Vandalismus und eine große Feststellung.
+Mara nahm einen Stift und fing an zu schreiben, auf die offizielle Karte, in Tinte. Cross sah ihr zu und ließ den Stift liegen.
 
 **[Weiter → 255]**
 
@@ -602,17 +607,17 @@ Mara nahm einen Stift und fing an zu schreiben, auf die offizielle Karte, in Tin
 
 Der Konvoi fuhr drei Tage später, gemeinsam, PanOceania und Shindenbutai, mit Siedlerwagen dazwischen, die auf keiner offiziellen Karte standen und jetzt auf Maras Karte Namen hatten. Es war die erste Fahrt nach der Zeremonie, und alle taten so, als wäre es Routine, weil Routine das Wort war, mit dem Soldaten Angst verwalteten.
 
-Daichi Mori fuhr vorn, Rin Hoshino klärte auf, Yuna Kisaragi saß bei den Verwundetenwagen, obwohl sie gesund war, weil sie dort hingehörte. Noah Bennett war unsichtbar, wie immer, und Lina Park war sichtbar, wie immer, und beide brachten Leute zurück, auf ihre Art. Denis saß mit dem Tablet und dem Buch, zwei Arten von Gedächtnis. Shohei Iwata kam mit einem Wasserwagen, als Bauer, nicht als Reservist, und niemand widersprach.
+Daichi Mori fuhr vorn, Rin Hoshino klärte auf, Yuna Kisaragi saß bei den Verwundetenwagen, obwohl sie gesund war, weil sie dort hingehörte. Noah Bennett war unsichtbar, wie immer, und Lina Park war sichtbar, wie immer, und beide brachten Leute zurück, auf ihre Art. Denis saß mit dem Tablet und dem Buch, zwei Arten von Gedächtnis. Akiko Iwata kam mit dem Wasserwagen, als Bäuerin, nicht als Anhang zu einem toten Reservisten, und niemand widersprach.
 
-**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn die Liste vollständig ist und die Siedler euch vertrauen, für Rin und Lina als Aufklärung, wenn Noah die Route kennt, wenn Yuna bei den Verwundeten bleibt statt zu laufen. Gelungen: Der Konvoi kommt durch, Verletzungen heilen, kein Name geht verloren. Misslungen: Hinterhalt oder Sandsturm oder ein Wagen, der kippt — notiere Verletzung, verlorenen Weg oder einen Namen für die Gedenkliste. Kein Tod ohne Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+**Kipppunkt — W20:** Mara Voss führt diese Probe, WIP 12: Wirf einen W20 ≤ 12. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn die Liste vollständig ist und die Siedler euch vertrauen, für Rin und Lina als Aufklärung, wenn Noah die Route kennt, wenn Yuna bei den Verwundeten bleibt statt zu laufen. Gelungen: Der Konvoi kommt durch, Verletzungen heilen, kein Name geht verloren. Misslungen: Hinterhalt oder Sandsturm oder ein Wagen, der kippt — notiere Verletzung, verlorenen Weg oder einen Namen für die Gedenkliste. Kein Tod ohne Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
 
-Mara fuhr in der Mitte und dachte an Porto Azul, an Regen, an einen warmen Container, in dem alles angefangen hatte: Namen als Lose, Menschen als Fracht. Jetzt waren Namen eine Feststellung und Menschen eine Liste, die man laut las. Es war nicht genug. Es war ein Anfang, der wehtat, wie alle Anfänge.
+Mara fuhr in der Mitte und dachte an Porto Azul, an Regen, an einen warmen Container, in dem alles angefangen hatte: Namen als Lose, Menschen als Fracht. Jetzt standen Namen auf einer Liste, die man laut las. Es war nicht genug. Es war ein Anfang, der wehtat, wie alle Anfänge.
 
 Reiko Amamiya fuhr im letzten Wagen, offiziell als Beobachterin, inoffiziell als Gedächtnis der Kempeitai. Sie notierte, wer mit wem sprach, wer Wasser teilte, wer lachte. Lachen war bei ihr ein Vermerk. Mara sah es im Spiegel und lachte trotzdem, einmal, kurz, als Rin eine Karte falsch herum hielt und es merkte, bevor es jemand sah.
 
-Die Wüste war schön an diesem Tag, auf die Art, wie Wüsten schön sind: ohne Rücksicht. Der Preis kam immer später, mit Namen.
+Die Wüste blieb ohne Rücksicht. Der Preis kam immer später, mit Namen.
 
-**[1]** Mara lässt den Konvoi bei Shoheis Feld halten: Wasser, Namen, eine Stunde Menschlichkeit. [Zustand: Beziehung Siedler +1, Zeit -1] → 256
+**[1]** Mara lässt den Konvoi bei Akikos Feld halten: Wasser, Namen, eine Stunde Menschlichkeit. [Zustand: Beziehung Siedler +1, Zeit -1] → 256
 
 **[2]** Tanabe und Mara fahren die Spitze gemeinsam — zwei Kommandantinnen, ein Risiko. [Zustand: Beziehung Tanabe +1, Gefahr für beide] → 257
 
@@ -624,15 +629,15 @@ Die Wüste war schön an diesem Tag, auf die Art, wie Wüsten schön sind: ohne 
 
 ## 256
 
-Shoheis Feld war grün, wie ein Gerücht von Wasser. Der Konvoi hielt, die Motoren schwiegen, und für eine Stunde war Shinju kein Schauplatz, sondern ein Ort, an dem Menschen Melonen aßen und Kinder die Soldaten fragten, ob ihre Namen auch auf der Liste stünden. „Jetzt ja“, sagte Rin und schrieb sie auf, mit Erlaubnis der Eltern, in ihrer schönen Kartenschrift. Die Lehrerin aus den Containern brachte Tee, der nach Rauch schmeckte und nach Zuhause, wenn Zuhause ein Ort war, den man sich erst baute.
+Akikos Feld war grün, wie ein Gerücht von Wasser. Der Konvoi hielt, die Motoren schwiegen, und für eine Stunde war Shinju kein Schauplatz, sondern ein Ort, an dem Menschen Melonen aßen und Kinder die Soldaten fragten, ob ihre Namen auch auf der Liste stünden. „Jetzt ja“, sagte Rin und schrieb sie auf, mit Erlaubnis der Eltern, in ihrer klaren Kartenschrift. Die Lehrerin aus den Containern brachte Tee, der nach Rauch schmeckte und nach Zuhause, wenn Zuhause ein Ort war, den man sich erst baute.
 
-Shohei zeigte Mara den Brunnen, den er gegraben hatte, und die Stelle, wo er auf den Dieb geschossen hatte, der nur durstig war. „Er lebt“, sagte er. „Er kommt jetzt zum Wasser, wie alle. Wir reden nicht darüber. Wir reden über Go und über Regen, der nicht kommt. Das ist unsere Art von Vergebung: nicht reden, aber Wasser geben.“
+Akiko zeigte Mara den Brunnen, den Shohei gegraben hatte und den sie jetzt instand hielt, und die Stelle, wo er auf den Dieb geschossen hatte, der nur durstig war. „Er lebt“, sagte sie. „Er kommt jetzt zum Wasser, wie alle. Wir reden nicht darüber. Er redet mit Goro über Go und über Regen, der nicht kommt. Das ist unsere Art von Vergebung: nicht reden, aber Wasser geben.“
 
-„Und Ihre Ehre, Shohei?“
+„Und Ihre Ehre, Akiko?“
 
-„Meine Ehre ist ein Feld, Leutnantin. Man muss sie gießen, sonst ist sie Sand.“ Er sah zum Konvoi, zu den Flaggen, Stoff und Papier, die beide im Wind hingen. „Sie haben meinen Namen auf eine Liste gesetzt, als Bauer. Jetzt muss ich ein Bauer sein, der es verdient. Das ist teurer als Reservist. Reservist war ein Dienst. Bauer ist ein Leben.“
+„Meine Ehre ist ein Feld, Leutnantin. Man muss sie gießen, sonst ist sie Sand.“ Sie sah zum Konvoi, zu den Flaggen, Stoff und Papier, die beide im Wind hingen. „Sie haben meinen Namen auf eine Liste gesetzt, als Bäuerin. Jetzt muss ich eine Bäuerin sein, die es verdient. Das ist teurer als ein Dienst. Bäuerin ist ein Leben.“
 
-Mara trank Tee in der Wüste, der warm war und bitter und genau richtig. Tomas hätte gesagt: Echte Flaggen sind Papier, der Rest ist Glaube. Shohei hätte gesagt: Der Rest ist Wasser. Beide hatten recht, und keiner war hier, und Mara schrieb beide Sätze in ihr Notizbuch, das kein Dienstbuch war.
+Mara trank Tee in der Wüste, der warm war und bitter und genau richtig. Tomas hätte gesagt: Echte Flaggen sind Papier, der Rest ist Glaube. Akiko hätte gesagt: Der Rest ist Wasser. Mara schrieb beide Sätze in ihr Notizbuch, das kein Dienstbuch war.
 
 Als der Konvoi weiterfuhr, standen die Kinder am Feldrand und winkten, und Rin winkte zurück, einundzwanzig und endlich nicht fast dabei, sondern mittendrin.
 
@@ -656,13 +661,13 @@ Sie fuhren die Spitze gemeinsam, Tanabe und Mara, in einem Wagen, der zu klein w
 
 Der Konvoi rollte durch Sand, der ihre Spuren sofort wieder löschte. Listen blieben, Spuren nicht. Vielleicht war das der ganze Unterschied zwischen einem Staat und einer Armee: Ein Staat schrieb Namen auf, eine Armee hinterließ Spuren, die der Wind nahm.
 
-Reiko notierte im letzten Wagen: *Tanabe und Voss an der Spitze. Vertrauen erheblich.* Sie unterstrich *erheblich*. Es war ihr Wort für alles, was sie nicht kontrollieren konnte.
+Reiko notierte im letzten Wagen: *Tanabe und Voss an der Spitze.* Sie ließ die Bewertung offen.
 
 **[Weiter → 261]**
 
 ## 258
 
-Denis und Rin arbeiteten wie zwei Hälften eines Gedächtnisses: Er kannte die Systeme, sie kannte das Land. Jede Siedlung, die auf der offiziellen Karte ein Punkt ohne Namen war, bekam einen Namen — den, den die Menschen dort selbst benutzten, nicht den, den ein Stab erfinden würde. Ein Brunnen hieß „Shoheis Geduld“. Eine Container-Schule hieß „Zweite Chance“. Ein Friedhof am Rand hieß „Die Genannten“, weil dort jetzt auch die lagen, deren Namen man laut gelesen hatte.
+Denis und Rin arbeiteten wie zwei Hälften eines Gedächtnisses: Er kannte die Systeme, sie kannte das Land. Jede Siedlung, die auf der offiziellen Karte ein Punkt ohne Namen war, bekam einen Namen — den, den die Menschen dort selbst benutzten, nicht den, den ein Stab erfinden würde. Ein Brunnen hieß „Shoheis Geduld“, weil Akiko ihn so nannte und instand hielt. Eine Container-Schule hieß „Zweite Chance“. Ein Friedhof am Rand hieß „Die Genannten“, weil dort jetzt auch die lagen, deren Namen man laut gelesen hatte.
 
 „Das wird die Stäbe wahnsinnig machen“, sagte Denis zufrieden.
 
@@ -674,7 +679,7 @@ Denis und Rin arbeiteten wie zwei Hälften eines Gedächtnisses: Er kannte die S
 
 „Beides“, sagte Denis. „Bei Reiko immer beides. Bei Cross auch. Bei Tanabe auch. Willkommen in der Erwachsenenwelt, Rin. Hier sind alle beides.“
 
-Am Abend war die Karte voller Namen, in Tinte, auf offiziellem Papier, ein Vandalismus der Feststellung. Cross sah sie sich an, lange, und sagte: „Das ist keine Karte mehr, Adeyemi. Das ist ein Land.“
+Am Abend war die Karte voller Namen, in Tinte, auf offiziellem Papier, ein Vandalismus in Tinte. Cross sah sie sich an, lange, und sagte: „Das ist keine Karte mehr, Adeyemi. Das ist ein Land.“
 
 „Ja, Oberstin“, sagte Denis. „Das war der Plan.“
 
@@ -682,17 +687,17 @@ Am Abend war die Karte voller Namen, in Tinte, auf offiziellem Papier, ein Vanda
 
 ## 259
 
-Die Flanke war heiß und langweilig, was bei Soldaten ein Segen war, den man nicht laut aussprach. Yuna Kisaragi und Lina Park saßen im Schatten eines Wagens, teilten Wasser und schwiegen, bis das Schweigen ehrlich genug war für Worte.
+Die Flanke war heiß und langweilig, was bei Soldaten ein Segen war, den man nicht laut aussprach. Yuna Kisaragi und Lina Park saßen im Schatten eines Wagens, teilten Wasser und schwiegen, bis das Schweigen offen genug war für Worte.
 
-„Ich bin gelaufen, einmal“, sagte Lina. „Nicht im Kampf. Im Leben. June hat gefragt, ob wir zusammenziehen, und ich habe mich versetzen lassen. Nach Shinju. Freiwillig, fast. Mara wurde befohlen, ich bin geflohen und nenne es Dienst.“
+„Ich bin nicht gelaufen“, sagte Lina. „Das ist das Unbequeme. June hat gefragt, ob wir zusammenziehen, und bevor ich antworten musste, kam der Befehl nach Shinju. Ich wurde versetzt, nicht auf meinen Antrag — und ich war erleichtert, weil der Befehl mir die Antwort an June erspart hat. Mara wurde befohlen. Ich auch. Nur habe ich mich über meinen Befehl gefreut und es Dienst genannt.“
 
 Yuna trank, Wasser diesmal, wirklich. „Ich bin nicht gelaufen, einmal. Im Banzai. Meine Kameradin lief und starb. Alle nennen mich Veteranin, als wäre Überleben eine Leistung. Manchmal ist es nur: Man war langsamer vor Angst.“
 
 „Und jetzt?“
 
-„Jetzt trage ich Verwundete und trinke Tee mit Hana und lüge nicht mehr über das Trinken. Das ist mein Bushido. Nicht der Tod. Die Wiederholung.“ Yuna sah zu Rin, die Karten zeichnete. „Die Kleine wird gut. Sie meldet ehrlich. Pass auf sie auf, Park. Ehrliche Melder leben gefährlich in Armeen, die Mythen brauchen.“
+„Jetzt trage ich Verwundete und trinke Tee mit Hana und lüge nicht mehr über das Trinken. Das ist mein Bushido. Nicht der Tod. Die Wiederholung.“ Yuna sah zu Rin, die Karten zeichnete. „Die Kleine wird gut. Sie meldet offen. Pass auf sie auf, Park. Ehrliche Melder leben gefährlich in Armeen, die Mythen brauchen.“
 
-Lina dachte an Ithils Brief, den sie endlich gelesen hatte: kein Vorwurf, nur ein Urteil, eigenes, fremdes, ehrliches. Sie dachte an June, die wartete oder nicht wartete. „Ich schreibe June heute Abend. Nicht fliehen. Schreiben.“
+Lina dachte an Ithils Brief, den sie endlich gelesen hatte: kein Vorwurf, nur ein Urteil, eigenes, fremdes, ehrliches. Sie dachte an June, die wartete oder nicht wartete. „Ich schreibe June heute Abend. Die Antwort, die mir der Befehl erspart hat.“
 
 „Gut.“ Yuna stand auf, streckte sich, eine Raiden, die nicht lief. „Schreiben ist auch eine Wiederholung. Man muss es jeden Tag tun, sonst wird es ein Mythos.“
 
@@ -702,11 +707,11 @@ Lina dachte an Ithils Brief, den sie endlich gelesen hatte: kein Vorwurf, nur ei
 
 Reiko saß im letzten Wagen mit einer Partitur auf den Knien und einem Bleistift, der nichts schrieb, weil der Konvoi zu sehr ruckelte oder weil sie zuhörte. Mara setzte sich neben sie, ohne Einladung, was bei der Kempeitai ein Vermerk war. „Was steht in meiner Akte, Reiko?“
 
-„Dass Sie Namen aussprechen. Dass Sie Tee zu Feinden bringen. Dass Sie unterschreiben, was andere streichen. Dass Tanabe Ihnen vertraut, Cross Sie benutzt und Ibarra Sie deckt. Dass Sie mit Yu Jing schreiben und mit Siedlern Melonen essen.“ Reiko sah aus dem Fenster, wo die Wüste ihre Spuren löschte. „Es ist eine gute Akte, Leutnantin. Gut im Sinne von: Sie wird gelesen werden. Oben.“
+„Dass Sie Namen aussprechen. Dass Sie Tee zu Feinden bringen. Dass Sie unterschreiben, was andere streichen. Dass Tanabe Ihnen vertraut und Cross Sie benutzt. Dass Ihr Name in Vermerken neben Yu Jing, Rin und Ibarra auftaucht — als Kontakt, als Schutz oder als Deckung, je nachdem, wer oben liest. Und dass Sie mit Siedlern Melonen essen.“ Reiko sah aus dem Fenster, wo die Wüste ihre Spuren löschte. „Es ist eine gute Akte, Leutnantin. Gut im Sinne von: Sie wird gelesen werden. Oben.“
 
 „Und was schreiben Sie nicht?“
 
-Zum ersten Mal zögerte Reiko. „Dass Sie Rin Hoshino nicht als Wechselgeld benutzt haben. Dass Sie Yuna nicht verraten haben. Dass Sie mich gefragt haben, was ein Name kostet, statt mich zu bedrohen.“ Sie klappte die Partitur zu. „Ich erfinde Verräter, wenn ich muss. Bei Ihnen muss ich nicht. Das ist — unbequem.“
+Zum ersten Mal zögerte Reiko. „Dass hinter Rins Namen in meinen Vermerken kein Preis steht. Dass Sie Yuna nicht verraten haben. Dass Sie mich gefragt haben, was ein Name kostet, statt mich zu bedrohen.“ Sie klappte die Partitur zu. „Ich erfinde Verräter, wenn ich muss. Bei Ihnen muss ich nicht. Das ist — unbequem.“
 
 „Dann schreiben Sie die Wahrheit. Vollständig. Mit allen Namen.“
 
@@ -718,15 +723,17 @@ Mara nickte. Sie hatte Kenjiros Satz wiedererkannt und verstand: Reiko warnte si
 
 ## 261
 
-Der Konvoi kam an, wie Konvois ankommen: staubig, müde, mit allen Namen, die er losgeschickt hatte, oder mit weniger, je nach deinem Weg. Im Lager warteten Hana mit Tee, der nach Kräutern schmeckte, Daichi mit Tomaten, die Kinder auf dem Bildschirm, und eine Nachricht von Claire, die nur aus einem Satz bestand: *O-12 archiviert die vollständige Liste. Wer sie streichen will, muss jetzt uns streichen. Viel Glück.*
+Der Konvoi kam an, wie Konvois ankommen: staubig, müde, mit den Namen, die er losgeschickt hatte. Im Lager warteten Hana mit Tee, der nach Kräutern schmeckte, Daichi mit Tomaten, die Kinder auf dem Bildschirm, und eine Nachricht von Claire, die nur aus einem Satz bestand: *O-12 archiviert die vollständige Liste. Wer sie streichen will, muss jetzt uns streichen. Viel Glück.*
 
-Mei-Lin Zhao schrieb auch: *Bescheiden war es nicht. Aber die Siedler haben unsere Wasserfilter abgelehnt. Sie sagen, sie hätten jetzt Namen und bräuchten keine Logos. Beeindruckend, Leutnantin. Ärgerlich, aber beeindruckend.* Mara las es Denis vor, der es ins Buch schrieb, mit einem Stern.
+Mei-Lin Zhao schrieb auch: *Bescheiden war es nicht. Aber die Siedler haben unsere Wasserfilter abgelehnt. Sie sagen, sie hätten jetzt Namen und bräuchten keine Logos. Ich gebe zu: Ich hatte die Streichungen schon zur Veröffentlichung bereit. Dass ich sie nicht brauchte, ärgert mich mehr als Ihr Erfolg. Beeindruckend, Leutnantin. Ärgerlich, aber beeindruckend.* Mara las es Denis vor, der es ins Buch schrieb, mit einem Stern.
 
-Die Anerkennung war jetzt ein Protokoll, eine Liste, eine Karte voller Namen und ein Video, das die Welt gesehen hatte. Sie war kein Staat und kein Frieden. Sie war eine Feststellung, die man nicht mehr zurücknehmen konnte, ohne dass es jemand sah. Das war mehr, als Papierflaggen sonst leisteten.
+Die Anerkennung war jetzt ein Protokoll, eine Liste, eine Karte voller Namen und ein Video, das die Welt gesehen hatte. Sie war kein Staat und kein Frieden. Sie ließ sich nicht mehr zurücknehmen, ohne dass es jemand sah. Das war mehr, als Papierflaggen sonst leisteten.
 
 Aber Reikos Akte ging nach oben, Cross' Bericht ging nach oben, der Kaiserhof schwieg nach oben, und oben war ein Ort, an dem Namen wieder zu Losen werden konnten, wenn man nicht aufpasste. Mara wusste das aus Porto Azul. Tanabe wusste es aus dem Uprising. Beide hatten gelernt, dass der Preis eines Namens nicht bei der Zeremonie gezahlt wurde, sondern danach, in Büros, in Akten, in Versetzungen, in Dosen, die knapper wurden.
 
-Am Abend saßen sie alle beim Lazarett, japanische und pan-ozeanische Namen an einem Feuer, das in der Wüste eigentlich verboten war und das niemand meldete. Hana schimpfte auf alle und half jedem. Yuna trank Tee. Rin tanzte nicht, aber sie summte. Shohei spielte Go gegen den Nomad-Händler und stritt über dieselbe Eröffnung. Es war schön. Es hatte einen Preis. Beides stand in keinem Protokoll und war trotzdem wahr.
+Am Abend saßen sie alle beim Lazarett, japanische und pan-ozeanische Namen an einem Feuer, das in der Wüste eigentlich verboten war und das niemand meldete. Hana schimpfte auf alle und half jedem. Yuna trank Tee. Rin tanzte nicht, aber sie summte. Nachbar Goro spielte Go gegen den Nomad-Händler und stritt über dieselbe Eröffnung. Niemand meldete das Feuer.
+
+*(Leserhinweis: Prüfe jetzt Alarmstufe, Verletzungen, Schuld und Gedenkliste in deinen Notizen. Sie entscheiden in Abschnitt 279 mit über deine Ausgangsstufe.)*
 
 Die letzte Entscheidung dieses Aktes war keine militärische. Sie war menschlich, und darum die schwerste.
 
@@ -746,7 +753,7 @@ Mara stand am Feuer und las die Namen, die sie in ihrem Buch trug und in Denis' 
 
 Bei jedem Namen sah jemand zu Boden oder in die Flammen oder zu einem anderen Menschen, der denselben Namen kannte. Daichi dachte an seinen Freund ohne Absender, der lebte und nicht genannt werden wollte, und Mara ließ eine Pause für die Lebenden, die keine Liste wollten — auch das war ein Name, den man respektierte, indem man ihn nicht aussprach.
 
-Yuna sprach den Namen ihrer Kameradin selbst, laut, als Mara ihn erreichte: die, die gelaufen war. Noah sprach den Namen des einen, den er nicht zurückgebracht hatte, zum ersten Mal vor Zeugen. Lina sprach einen Namen, der nicht tot war, sondern fern: June, leise, wie ein Versprechen. Denis sprach Aishas Namen und die der Kinder, nicht als Tote, sondern als Grund.
+Yuna sprach den Namen ihrer Kameradin selbst, laut, als Mara ihn erreichte: die, die gelaufen war. Noah sprach den Namen des einen, den er nicht zurückgebracht hatte, vor Zeugen — nicht zum ersten Mal überhaupt, aber zum ersten Mal so, dass andere ihn sich merken konnten. Lina sprach einen Namen, der nicht tot war, sondern fern: June, leise, wie ein Versprechen. Denis sprach Aishas Namen und die der Kinder, nicht als Tote, sondern als Grund.
 
 Am Ende war die Liste zu Ende und das Feuer kleiner. Tanabe sagte: „Die Shindenbutai hat diese Namen gehört.“ Cross sagte: „Kestrel auch.“ Es war kein Protokoll. Es war besser. Protokolle konnte man streichen. Gehörte Namen nicht.
 
@@ -756,7 +763,7 @@ Reiko stand am Rand und schrieb nichts. Ihre Partitur lag geschlossen auf ihren 
 
 ## 263
 
-Tanabe sprach die Liste aus, und es klang anders als bei Mara: exakter, ruhiger, mit der Autorität einer Frau, die einen Krieg überlebt und einen Staat behauptet hatte und jetzt ihre Toten nannte, als wären sie eine Feststellung. Japanische Namen zuerst, dann pan-ozeanische, dann Siedler, ohne Spalte, ohne Rang. Bei Yunas Kameradin hielt sie inne und sah Yuna an, bis Yuna nickte. Bei dem Mann, dessen Name vor zwanzig Jahren gefehlt hatte, sprach sie den Namen zweimal, einmal für die Liste und einmal für den Brief.
+Tanabe sprach die Liste aus, und es klang anders als bei Mara: exakter, ruhiger, mit der Autorität einer Frau, die einen Krieg überlebt und einen Staat behauptet hatte und jetzt ihre Toten nannte, als stünden sie in einem Dienstbuch. Japanische Namen zuerst, dann pan-ozeanische, dann Siedler, ohne Spalte, ohne Rang. Bei Yunas Kameradin hielt sie inne und sah Yuna an, bis Yuna nickte. Bei dem Mann, dessen Name vor zwanzig Jahren gefehlt hatte, sprach sie den Namen zweimal, einmal für die Liste und einmal für den Brief.
 
 Kenjiro stand Wache, wie immer, und seine Lippen bewegten sich bei jedem Namen, lautlos, ein Gardist, der alles hörte und fast nichts sagte und heute alles wiederholte. Cross stand mit verschränkten Armen und hörte zu, wie eine Oberstin zuhört, die weiß, dass Zuhören auch ein Befehl sein kann.
 
@@ -770,9 +777,9 @@ Mara dachte an Porto Azul, an einen warmen Container, an Namen als Lose. Jetzt w
 
 ## 264
 
-Die Tafel war aus Stein, weil Denis darauf bestand und Rin die Inschrift zeichnete, in ihrer schönen Kartenschrift, die jetzt auch eine Grabinschrift war. „Papier reißt“, sagte Denis. „Systeme löschen. Stein bleibt. Stein ist das Papierbuch der Wüste.“
+Die Tafel war aus Stein, weil Denis darauf bestand und Rin die Inschrift zeichnete, in ihrer klaren Kartenschrift, die jetzt auch eine Grabinschrift war. „Papier reißt“, sagte Denis. „Systeme löschen. Stein bleibt. Stein ist das Papierbuch der Wüste.“
 
-Sie stellten sie am Friedhof auf, den die Siedler „Die Genannten“ nannten, Shohei mit Wasser für die Arbeiter, Hana mit Kräutern für die Gräber, die Lehrerin mit Kindern, die Buchstaben lernten, indem sie Namen lasen. Japanische Namen, pan-ozeanische Namen, Siedlernamen, in Stein, ohne Dienstgrad, ohne Flagge. Nur Namen und Daten und bei manchen ein Satz: *Sie trug Verwundete. Er gab Wasser. Sie meldete ehrlich.* Sätze, die kein Stab genehmigt hatte und die stimmten.
+Sie stellten sie am Friedhof auf, den die Siedler „Die Genannten“ nannten, Akiko mit Wasser für die Arbeiter, Hana mit Kräutern für die Gräber, die Lehrerin mit Kindern, die Buchstaben lernten, indem sie Namen lasen. Japanische Namen, pan-ozeanische Namen, Siedlernamen, in Stein, ohne Dienstgrad, ohne Flagge. Nur Namen und Daten und bei manchen ein Satz: *Sie trug Verwundete. Er gab Wasser. Sie meldete offen.* Sätze, die kein Stab genehmigt hatte und die stimmten.
 
 Yuna stand lange vor dem Namen ihrer Kameradin. „Sie lief“, sagte sie zu Rin. „Ich blieb. Jetzt stehen wir beide hier, sie in Stein, ich daneben. Das ist fairer als jede Liste.“
 
@@ -790,19 +797,19 @@ Cross und Kenjiro sicherten die Liste, wie man eine Festung sichert: doppelt, in
 
 „Vorschrift“, sagte Cross, als sie das Siegel setzte. „Manchmal ist sie ein Käfig. Manchmal ist sie ein Schloss an einer Tür, hinter der Namen schlafen.“
 
-Kenjiro machte Tee, exakt, für Gäste, die er sich ausgesucht hatte: Cross, Mara, Tanabe. Vier Schalen, eine Matte in der Wüste, Schweigen wie ein Dienst. „Oben wird man die Liste lesen“, sagte er. „Oben liest langsam. Das ist unsere Zeit.“
+Kenjiro machte Tee, genau, für Gäste, die er sich ausgesucht hatte: Cross, Mara, Tanabe. Vier Schalen, eine Matte in der Wüste, Schweigen wie ein Dienst. „Oben wird man die Liste lesen“, sagte er. „Oben liest langsam. Das ist unsere Zeit.“
 
 „Und Reikos Akte?“, fragte Mara.
 
-„Geht auch nach oben. Akten und Listen, Leutnantin. Beides Papier. Beides Wetter.“ Kenjiro stellte seine Schale exakt auf die Mitte der Matte. „Wir haben getan, was Tee tun kann. Der Rest ist Sturm oder Sonne.“
+„Geht auch nach oben. Akten und Listen, Leutnantin. Beides Papier.“ Kenjiro stellte seine Schale genau auf die Mitte der Matte. „Wir haben getan, was Tee tun kann. Der Rest ist Sturm oder Sonne.“
 
-Cross trank und verzog keine Miene, obwohl der Tee bitter war. „Ich segle lieber“, sagte sie. „Wetter egal. Aber das hier —“ sie sah auf die versiegelten Listen „— das ist auch Segeln. Man setzt die Segel und hofft, dass der Wind die Namen trägt und nicht die Akten.“
+Cross trank und verzog keine Miene, obwohl der Tee bitter war. „Ich segle lieber“, sagte sie. „Wind ist mir gleich. Aber das hier —“ sie sah auf die versiegelten Listen „— das ist auch Segeln. Man setzt die Segel und hofft, dass der Wind die Namen trägt und nicht die Akten.“
 
 **[Weiter → 267]**
 
 ## 266
 
-Mara überreichte Reiko die Gedenkliste offiziell, vor Zeugen, mit einer Verbeugung, die sie von Tanabe gelernt hatte und die nicht perfekt war und darum ehrlich. „Für die Kempeitai“, sagte sie. „Als Zeugin. Nicht als Schatten.“
+Mara überreichte Reiko die Gedenkliste offiziell, vor Zeugen, mit einer Verbeugung, die sie von Tanabe gelernt hatte und die nicht perfekt war und darum offen. „Für die Kempeitai“, sagte sie. „Als Zeugin. Nicht als Schatten.“
 
 Reiko nahm die Liste mit beiden Händen, wie man eine Partitur nimmt oder eine Waffe. „Sie machen mich verantwortlich, Leutnantin.“
 
@@ -816,17 +823,17 @@ Reiko sah sie an, lange, wie Kenjiro, wie Tanabe, wie Cross — Shinju hatte Mar
 
 „Sagen Sie: Weil es stimmt.“
 
-„Wahrheit ist kein Dienstgrad, Leutnantin.“ Reiko faltete die Liste, exakt. „Aber sie ist ein Name. Und Namen, habe ich gelernt, streicht man nicht mehr so leicht.“
+„Wahrheit ist kein Dienstgrad, Leutnantin.“ Reiko faltete die Liste, genau. „Aber sie ist ein Name. Und Namen, habe ich gelernt, streicht man nicht mehr so leicht.“
 
 **[Weiter → 267]**
 
 ## 267
 
-Am letzten Abend, bevor die Stäbe ihre Antworten schickten und die Akten nach oben gingen, kochte Hana Fujiwara Tee in der Wüste, für alle, die kamen. Kein Protokoll, keine Flagge, nur ein Feuer, Kräuter, Wasser von Shoheis Brunnen und Menschen, die auf Listen standen und Menschen, die es nicht wollten. Daichi brachte Tomaten. Rin brachte ihre Karte voller Namen. Yuna brachte nichts und blieb trotzdem, was bei ihr ein Geschenk war.
+Am letzten Abend, bevor die Stäbe ihre Antworten schickten und die Akten nach oben gingen, kochte Hana Fujiwara Tee in der Wüste, für alle, die kamen. Kein Protokoll, keine Flagge, nur ein Feuer, Kräuter, Wasser von Akikos Brunnen und Menschen, die auf Listen standen und Menschen, die es nicht wollten. Daichi brachte Tomaten. Rin brachte ihre Karte voller Namen. Yuna brachte nichts und blieb trotzdem, was bei ihr ein Geschenk war.
 
-**Kipppunkt — W20:** Wirf einen W20 ≤ WIP. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn die Gedenkliste vollständig ausgesprochen wurde, wenn Tanabe und Cross beide unterschrieben haben, für Kenjiros Tee oder Shoheis Wasser. Gelungen: Eine ruhige Nacht, Verletzungen heilen, Briefe kommen an. Misslungen: Eine schlechte Nachricht — Dosis, Versetzung, Akte; notiere, wen sie trifft, mit Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+**Kipppunkt — W20:** Mara Voss führt diese Probe, WIP 12: Wirf einen W20 ≤ 12. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn die Gedenkliste vollständig ausgesprochen wurde, wenn Tanabe und Cross beide unterschrieben haben, für Kenjiros Tee oder Akikos Wasser. Gelungen: Eine ruhige Nacht, Verletzungen heilen, Briefe kommen an. Misslungen: Eine schlechte Nachricht — Dosis, Versetzung, Akte; notiere, wen sie trifft, mit Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
 
-Mara sah in die Runde: Denis mit seinem Buch, Lina mit Ithils gelesenen Brief, Tanabe mit Tinte an den Fingern, Cross ohne Stab, Reiko am Rand, Kenjiro schweigend, Yuna mit Tee statt Flasche, Rin mittendrin, Shohei mit Go-Steinen, Hana schimpfend und helfend, Noah im Schatten, Daichi mit Kinderfotos. Schön, dachte sie, und mit Preis. Wie alles, was zählte.
+Mara sah in die Runde: Denis mit seinem Buch, Lina mit Ithils gelesenem Brief, Tanabe mit Tinte an den Fingern, Cross ohne Stab, Reiko am Rand, Kenjiro schweigend, Yuna mit Tee statt Flasche, Rin mittendrin, Akiko mit Go-Steinen, Hana schimpfend und helfend, Noah im Schatten, Daichi mit Kinderfotos. Mara zählte die Gesichter und schrieb keines davon auf eine neue Liste.
 
 Was du jetzt tust, ist die letzte menschliche Entscheidung vor den Antworten von oben.
 
@@ -834,7 +841,7 @@ Was du jetzt tust, ist die letzte menschliche Entscheidung vor den Antworten von
 
 **[2]** Denis zeigt Aisha per Video das Buch — alles, auch die Schulden. [Zustand: Beziehung Aisha, Schuld benannt] → 269
 
-**[3]** Lina schreibt June und Rin zugleich: keine Flucht mehr, nur Briefe. [Zustand: Beziehung June/Rin +1] → 270
+**[3]** Lina schreibt June und Rin zugleich: Antworten statt Schweigen. [Zustand: Beziehung June/Rin +1] → 270
 
 **[4]** Tanabe und Yuna trinken Tee mit Hana und sprechen über die Wiederholung. [Zustand: Beziehung Tanabe/Yuna +1] → 271
 
@@ -854,7 +861,7 @@ Denis hielt das Buch in die Kamera, Seite für Seite, und Aisha las schweigend, 
 
 ## 270
 
-Lina schrieb zwei Briefe in einer Nacht. An June: *Ich bin geflohen und nannte es Dienst. Ich komme zurück, wenn der Einsatz endet, und dann bleiben wir oder gehen wir, aber zusammen und laut.* An Rin, die drei Zelte weiter schlief: *Du stehst auf der Liste. Nicht fast. Mittendrin. Melde ehrlich, auch wenn es kostet. Ich passe auf dich auf, so gut ich kann.* Dann las sie Ithils Brief noch einmal und antwortete endlich, kurz: *Dein Urteil ist angekommen. Meins auch.* Drei Briefe, keine Flucht.
+Lina schrieb zwei Briefe in einer Nacht. An June: *Ich bin nicht geflohen; ich wurde nach Shinju befohlen und war erleichtert, weil der Befehl mir deine Antwort erspart hat. Das war feige, nicht der Einsatz. Ich komme zurück, wenn er endet, und dann bleiben wir oder gehen wir, aber zusammen und laut.* An Rin, die drei Zelte weiter schlief: *Du stehst auf der Liste. Nicht fast. Mittendrin. Melde offen, auch wenn es kostet. Ich passe auf dich auf, so gut ich kann.* Dann las sie Ithils Brief noch einmal und antwortete endlich, kurz: *Dein Urteil ist angekommen. Meins auch.* Drei Briefe, keine ersparte Antwort mehr.
 
 **[Weiter → 273]**
 
@@ -866,17 +873,19 @@ Hanas Tee schmeckte nach Kräutern und Schimpfen. Yuna trank, Tanabe trank, Hana
 
 ## 272
 
-Reiko schrieb die Akte zu Ende, allein, bei Opernmusik, mit Bleistift und dann, zum ersten Mal, mit Tinte. Alles stand darin: die Namen, die Lesung, die Unterschriften, Tanabes Vertrauen, Cross' Schutz, Ibarras Deckung, Maras Kontakt zu Yu Jing und zu Siedlern, ihre Weigerung, Rin als Wechselgeld zu benutzen. Auch Reikos eigener Name stand darin, als Zeugin der Gedenkliste. Sie versiegelte die Akte. Sie ging nach oben, wie Rauch, wie Wetter. Was oben daraus machte, würde Band 3 sein, ob Mara wollte oder nicht.
+Reiko schrieb die Akte zu Ende, allein, bei Opernmusik, mit Bleistift und dann, zum ersten Mal, mit Tinte. Alles stand darin: die Namen, die Lesung, die Unterschriften, Tanabes Vertrauen, Cross' Schutz und die Vermerke, in denen Maras Name neben Ibarra, Yu Jing und Rin auftauchte, ohne dass Reiko daraus mehr machte, als die Belege hergaben. Ob der Vermittler, von dem eine Randnotiz sprach, Silas Vane gewesen war, ließ sie offen und schrieb ein Fragezeichen statt einer Behauptung. Auch Reikos eigener Name stand darin, als Zeugin der Gedenkliste. Sie versiegelte die Akte. Sie ging nach oben, wie Rauch. Was oben daraus machte, würde Band 3 sein, ob Mara wollte oder nicht.
 
 **[Weiter → 273]**
 
 ## 273
 
-Am Morgen kamen die Antworten von oben, wie Wetter: Kestrel prüfte, der Kaiserhof lobte und tadelte in einem Satz, O-12 archivierte, Yu Jing lächelte, ALEPH speicherte. Die Liste blieb. Die Papierflagge hing noch, gerissen an einer Ecke, gehalten vom Rest. Mara stand davor mit kaltem Tee und dachte: Ein Name kostet einen Staat nichts und einen Menschen alles — außer, man spricht ihn laut aus, dann kostet er alle ein bisschen und rettet alle ein bisschen. Das war die ganze Rechnung von Shinju.
+Am Morgen kamen die Antworten von oben: Kestrel prüfte, der Kaiserhof lobte und tadelte in einem Satz, O-12 archivierte, Yu Jing lächelte, ALEPH speicherte. Die Liste blieb. Die Papierflagge hing noch, gerissen an einer Ecke, gehalten vom Rest. Mara stand davor mit kaltem Tee und dachte: Ein Name kostet einen Staat nichts und einen Menschen alles — außer, man spricht ihn laut aus, dann kostet er alle ein bisschen und rettet alle ein bisschen. Das war die ganze Rechnung von Shinju.
+
+Am Friedhof stand inzwischen die Tafel der Genannten — ob Denis und Rin sie gesetzt hatten oder die Siedler selbst, die Namen darauf waren dieselben, und die Kinder lernten ihre Buchstaben daran.
 
 Was du jetzt tust, ist die letzte menschliche Entscheidung vor der Auswertung.
 
-**[1]** Mara bleibt noch einen Tag und hilft Shohei am Brunnen — Bauer vor Beraterin. [Zustand: Beziehung Siedler +1] → 274
+**[1]** Mara bleibt noch einen Tag und hilft Akiko am Brunnen — Bäuerin vor Beraterin. [Zustand: Beziehung Siedler +1] → 274
 
 **[2]** Denis und Lina packen für den nächsten Einsatz — Team vor Abschied. [Zustand: Beziehung Team +1] → 275
 
@@ -888,56 +897,56 @@ Was du jetzt tust, ist die letzte menschliche Entscheidung vor der Auswertung.
 
 ## 274
 
-Shoheis Brunnen gab Wasser, wie immer, ohne Liste. Mara trug Eimer mit den Siedlern, Rin schrieb neue Namen auf, Kinder lernten Buchstaben an der Tafel der Genannten. „Sie sind eine schlechte Beraterin“, sagte Shohei zufrieden. „Sie arbeiten.“ — „Und Sie sind ein guter Bauer, Shohei. Sie geben Wasser.“ Er nickte, als wäre das eine Unterschrift. Es war eine.
+Akikos Brunnen gab Wasser, wie immer, ohne Liste. Mara trug Eimer mit den Siedlern, Rin schrieb neue Namen auf, Kinder lernten Buchstaben an der Tafel der Genannten. „Sie sind eine schlechte Beraterin“, sagte Akiko zufrieden. „Sie arbeiten.“ — „Und Sie sind eine gute Bäuerin, Akiko. Sie geben Wasser.“ Sie nickte, als wäre das eine Unterschrift. Es war eine.
 
 **[Weiter → 279]**
 
 ## 275
 
-Denis packte das Buch ein, Lina packte Junes Foto ein, beide packten die Gedenkliste ein, jeder eine Kopie. „Nächster Einsatz“, sagte Lina. „Ohne Fragen, sagt Cross.“ — „Mit Namen, sagt Mara.“ Denis grinste müde. „Dann ist es derselbe Einsatz wie immer, nur ehrlicher.“ Sie waren ein Team, das Listen trug statt Lose. Das war ihr Fortschritt, und er kostete, wie alles.
+Denis packte das Buch ein, Lina packte Junes Foto ein, beide packten die Gedenkliste ein, jeder eine Kopie. „Nächster Einsatz“, sagte Lina. „Ohne Fragen, sagt Cross.“ — „Mit Namen, sagt Mara.“ Denis grinste müde. „Dann ist es derselbe Einsatz wie immer, nur ehrlicher.“ Sie waren ein Team, das Listen trug statt Lose. Lina schloss die Tasche und prüfte die Schnallen zweimal.
 
 **[Weiter → 279]**
 
 ## 276
 
-Tanabe hing die Papierflagge selbst auf, neben die Stoffflagge, mit Kenjiros Hilfe, der schwieg wie ein Dienst. „Papier reißt“, sagte der Kaiserhof-Vertreter. „Ja“, sagte Tanabe. „Darum hängt sie hier. Damit wir sie ersetzen, bevor sie reißt, und die Namen darunter nicht vergessen.“ Yuna stand Wache, Rin stand daneben, und beide Flaggen flatterten, Stoff und Papier, Staat und Feststellung.
+Tanabe hängte die Papierflagge selbst auf, neben die Stoffflagge, mit Kenjiros Hilfe, der schwieg wie ein Dienst. „Papier reißt“, sagte der Kaiserhof-Vertreter. „Ja“, sagte Tanabe. „Darum hängt sie hier. Damit wir sie ersetzen, bevor sie reißt, und die Namen darunter nicht vergessen.“ Yuna stand Wache, Rin stand daneben, und beide Flaggen flatterten, Stoff und Papier, Staat und Papier.
 
 **[Weiter → 279]**
 
 ## 277
 
-Cross zeichnete die letzten Siedlungsnamen auf die offizielle Karte, in Tinte, mit Maras Stift. „Das ist Vandalismus, Voss.“ — „Das ist ein Land, Oberstin. Sie haben es selbst gesagt.“ Cross sah auf die Karte voller Namen und nickte, einmal, wie Yuna, wie Tanabe, wie alle auf Shinju, wenn ein Satz stimmte und kostete. „Dann fahren wir in ein Land, nicht in einen Sektor. Bringen Sie alle zurück. Mit Namen.“
+Cross zeichnete die letzten Siedlungsnamen auf die offizielle Karte, in Tinte, mit Maras Stift. „Das ist Vandalismus, Voss.“ — „Das ist ein Land, Oberstin.“ Cross sah auf die Namen und sagte: „Dann behandeln wir es so.“ Sie nickte, einmal, wie Yuna, wie Tanabe, wie alle auf Shinju, wenn ein Satz stimmte und kostete. „Dann fahren wir in ein Land, nicht in einen Sektor. Bringen Sie alle zurück. Mit Namen.“
 
 **[Weiter → 279]**
 
 ## 278
 
-Reiko schickte die Akte ab, vollständig, versiegelt, mit allen Namen, auch ihrem eigenen. Dann hörte sie die Oper zu Ende, allein, Partitur auf den Knien, Bleistift still. Oben würde man lesen, langsam, wie Kenjiro gesagt hatte. Oben würde man fragen, wer Mara Voss war, die Namen aussprach und Tee zu Feinden brachte. Die Antwort stand in der Akte. Sie war erheblich. Band 3 begann mit einem Öffnen eines Umschlags.
+Reiko schickte die Akte ab, vollständig, versiegelt, mit allen Namen, auch ihrem eigenen. Dann hörte sie die Oper zu Ende, allein, Partitur auf den Knien, Bleistift still. Oben würde man lesen, langsam, wie Kenjiro gesagt hatte. Oben würde man fragen, wer Mara Voss war, die Namen aussprach und Tee zu Feinden brachte. Die Antwort stand in der Akte. Band 3 begann damit, dass ein Umschlag geöffnet wurde.
 
 **[Weiter → 279]**
 
 ## 279
 
-Am Ende schrieb Mara ihren Bericht zu Ende, daneben Denis' Buch, Rins Karte, Tanabes Kalligrafie, Cross' Karte voller Namen, Reikos versiegelte Akte, Tomas' Nachricht, Junes Antwort oder Schweigen. Eine Liste ist ein Wartezimmer aus Papier: Alle warten darin, ob sie als Menschen oder Lose gelesen werden.
+Am Ende schrieb Mara ihren Bericht zu Ende, daneben Denis' Buch, Rins Karte, Tanabes Kalligrafie, Cross' Karte voller Namen, Reikos versiegelte Akte, Tomas' Nachricht, Junes Antwort oder Schweigen. Mara legte Bericht, Buch und Karte nebeneinander und prüfte die Namen ein letztes Mal.
 
-Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt: Alarmstufe, Zeit, Verletzungen, Ruf, Informationen, Schuld, Beziehungen, Schulden, Gedenkliste. Bestimme deine Ausgangsstufe; bei Gleichstand gilt die mit dem höheren Preis.
+Jetzt entscheidet nicht der Würfel, sondern dein Zustand, offen gezählt. Zähle so: Beziehungspunkte sind die Summe aller Beziehungsgewinne (+2 zählt doppelt); Information ist die Summe deiner Informationsgewinne; der Ruf-Saldo zählt jeden Rufgewinn +1 und jedes „Ruf sinkt“ −1; Belastung zählt jeden Schuld-Vermerk, jede Schuld/Schuldenposition und jeden verlorenen Beweis oder Namen je 1, eine schwere Verletzung 2. Archivpunkte gibt es je 1 für die vollständige Liste bei Kestrel, beim Kaiserhof und bei O-12. Prüfe die Stufen in dieser Reihenfolge: Asche, Samen, Vorschrift — trifft keine zu, gilt Preis.
 
-**Vorschrift** erreichst du, wenn Ruf und Information hoch sind, die Alarmstufe niedrig blieb, die vollständige Liste in beiden Archiven liegt und Cross und Tanabe unterschrieben haben: Die Anerkennung ist eine Feststellung, die Namen stehen in Stein und Papier — aber Verfahren frisst Zeit, Yuna bleibt ein Vermerk, und Mara bleibt Beraterin in einem System, das Akten nach oben schickt.
+**Asche** erreichst du bei Alarmstufe 4 oder höher, oder bei Belastung 4 oder höher, oder bei mindestens zwei schweren Verletzungen, oder bei mindestens drei verlorenen Namen oder Beweisen; die Gedenkliste trägt dann mindestens einen Toten, Shohei Iwata unter ihnen: Die Papierflagge ist gerissen, die Liste ein Skandal, die Toten nur am Feuer genannt — was bleibt, ist Aussprechen und die Pflicht, in Band 3 mit weniger Wegen und mehr Schuld weiterzuleben.
 
-**Preis** erreichst du, wenn die Namen gerettet wurden, aber Schuld, Verletzung, Schulden oder verlorene Beweise schwer wiegen: Rin und Yuna und Shohei stehen auf der Liste, Denis und Lina auch, die Toten wurden genannt — und Mara, Tanabe und Cross zahlen mit Karriere, Akte und nächstem Einsatz ohne Fragen. Gerettet ist nicht unversehrt.
+**Samen** erreichst du bei mindestens 4 Beziehungspunkten, vollständig ausgesprochener oder gesicherter Gedenkliste, Alarmstufe höchstens 3 und Belastung höchstens 3: Die Anerkennung wächst wie Akikos Feld, das man gießen muss — in einer Schule aus Containern, an einem Brunnen, in Briefen, die endlich beantwortet werden. Aber oben liest man Reikos Akte.
 
-**Samen** erreichst du, wenn Beziehungen zu Tanabe, Yuna, Rin, Shohei und den Siedlern stark sind und die Gedenkliste vollständig ausgesprochen wurde: Die Anerkennung wächst wie ein Feld, das man gießen muss — in einer Schule aus Containern, an einem Brunnen, in Briefen, die endlich beantwortet werden. Aber oben liest man Reikos Akte, und Samen sind auch eine Feststellung, die jemand streichen wollen wird.
+**Vorschrift** erreichst du bei Alarmstufe höchstens 2, Information mindestens 3, Ruf-Saldo mindestens +2, mindestens 2 Archivpunkten, Belastung höchstens 2 und den Unterschriften von Cross und Tanabe: Die Namen stehen in Stein und Papier — aber Verfahren frisst Zeit, Yuna bleibt ein Vermerk, und Mara bleibt Leutnantin Voss, Beraterin in einem System, das Akten nach oben schickt; keine Beförderung belohnt sie, kein Deckname schützt sie.
 
-**Asche** erreichst du, wenn Alarmstufe hoch, Namen verloren, Beweise verbrannt oder Menschen schwer verletzt sind und die Gedenkliste Namen trägt: Die Papierflagge ist gerissen, die Liste ein Skandal, die Toten nur am Feuer genannt — was bleibt, ist Aussprechen, Tee in der Wüste und die Pflicht, in Band 3 mit weniger Wegen und mehr Schuld weiterzuleben.
+**Preis** gilt für alle übrigen Fälle, besonders wenn die Namen gerettet wurden, aber die Belastung mindestens 2 beträgt: Rin und Yuna und Akiko stehen auf der Liste, Denis und Lina auch, die Toten wurden genannt — und Mara, Tanabe und Cross zahlen mit Karriere, Akte und nächstem Einsatz ohne Fragen. Gerettet ist nicht unversehrt.
 
-Notiere deine Stufe mit Begründung aus dem Zustand. Lies dann den Epilog und nimm nur, was sie hergibt — den Rest merke dir als das, was nicht war. Auch das ist ein Preis.
+Notiere deine Stufe mit den Zahlen, aus denen sie folgt. Lies dann den Epilog und nimm nur, was sie hergibt.
 
 **[Weiter → 280]**
 
 ## 280
 
-Was aus den Menschen wurde, hing an deiner Ausgangsstufe — und an Namen, die du aufgeschrieben hast. In **Vorschrift** bleibt Mara Leutnantin und Beraterin, Cross unterschreibt und segelt nie, Tanabe regiert eine Feststellung, Kenjiro wacht, die Liste liegt in beiden Archiven und in Stein am Friedhof der Genannten. In **Preis** stehen Yuna, Rin, Shohei, Denis und Lina auf der Liste, Tomas bekommt ehrlich wenig Medizin und ein Boot, das schwimmt, Aisha liest das Buch und entscheidet mit, June und Lina warten nicht mehr allein; Schulden, Verletzungen und Akten gehen mit nach Band 3. In **Samen** wächst Shinju als Land voller Namen: Rins Karten, Shoheis Brunnen, die Schule der Zweiten Chance, Tanabes beantworteter Brief, Yunas Wiederholung statt Banzai; aber oben liest man, und Samen brauchen Wasser und Schutz. In **Asche** fallen Figuren, Wege und Namen heraus: Wer schwer verletzt ist, kämpft nicht; wer tot ist, steht in der Gedenkliste und wird ausgesprochen — kein Tod ohne Namen, kein Name ohne Preis; die Papierflagge ist gerissen, und trotzdem hängt jemand eine neue auf.
+Was aus den Menschen wurde, hing an deiner Ausgangsstufe — und an Namen, die du aufgeschrieben hast. In **Vorschrift** bleibt Mara Leutnantin und Beraterin, Cross unterschreibt und segelt nie, Tanabe regiert einen Anfang, Kenjiro wacht, die Liste liegt in beiden Archiven und in Stein am Friedhof der Genannten. In **Preis** stehen Yuna, Rin, Akiko, Denis und Lina auf der Liste, Tomas bekommt offen wenig Medizin und ein Boot, das schwimmt, Aisha liest das Buch und entscheidet mit, June und Lina warten nicht mehr allein; Schulden, Verletzungen und Akten gehen mit nach Band 3. In **Samen** wächst Shinju als Land voller Namen: Rins Karten, Akikos Brunnen, die Schule der Zweiten Chance, Tanabes beantworteter Brief, Yunas Wiederholung statt Banzai; aber oben liest man, und Samen brauchen Wasser und Schutz. In **Asche** fallen Figuren, Wege und Namen heraus: Wer schwer verletzt ist, kämpft nicht; wer tot ist, steht in der Gedenkliste und wird ausgesprochen — kein Tod ohne Namen, kein Name ohne Preis; die Papierflagge ist gerissen, und trotzdem hängt jemand eine neue auf.
 
-Für Band 3 existieren nur, was deine Liste übrig ließ: Mara, Denis und Lina als Team, wenn sie leben und dienstfähig sind; Tanabe, Yuna, Rin, Shohei, Kenjiro, Hana und Daichi als zweite Sicht, wenn ihre Namen geschützt wurden; Cross, Claire, Mei-Lin und Reiko als Auto-Player, wenn Ruf und Akte sie tragen. Was verloren ging — Name, Weg, Figur, Vertrauen — kommt nicht durch einen Würfel zurück.
+Für Band 3 existieren nur, was deine Liste übrig ließ: Mara, Denis und Lina als Team, wenn sie leben und dienstfähig sind; Tanabe, Yuna, Rin, Akiko, Kenjiro, Hana und Daichi als zweite Sicht, wenn ihre Namen geschützt wurden; Cross, Claire, Mei-Lin und Reiko treten weiter auf, ohne dass du ihre Wege steuerst, wenn Ruf und Akte sie tragen. *(Leserhinweis: Diese Figuren handeln in Band 3 aus eigener Lage heraus; deine Notizen zu Ruf, Schuld und Akten bestimmen, wie sie dir begegnen.)* Mara bleibt dabei Leutnantin, und in jeder Akte bleibt sie Voss. Was verloren ging — Name, Weg, Figur, Vertrauen — kommt nicht durch einen Würfel zurück.
 
-Und oben, in einem Büro ohne Wüste, öffnete jemand Reikos Akte über Mara Voss und las den ersten Satz: *Sie spricht die Namen der Toten aus, beider Seiten.* Dann begann Band 3, schön und mit Preis, und niemand tat so, als wäre ein Name umsonst.
+Und oben, in einem Büro ohne Wüste, öffnete jemand Reikos Akte über Mara Voss und las den ersten Satz: *Sie spricht die Namen der Toten aus, beider Seiten.* Dann begann Band 3, und niemand in diesem Büro tat so, als wäre ein Name umsonst.
