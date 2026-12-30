@@ -10,6 +10,7 @@ Nicht hier: PDF und Hörbuch (siehe UEBERGABE.md, Punkt 5) und die
 Hörbuch-Spieler-Seiten docs/hoerbuch*.html (Audio-Bau, tools/hoerbuch/).
 Abhängigkeit: Pillow.
 """
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -46,6 +47,19 @@ def hoerbuch_daten_bereinigen():
         p.write_text(s[:m.end()] + neu + s[ende:], encoding="utf-8")
 
 
+SERIE = "Playable Books Human Sphere"
+
+
+def serientitel():
+    """Kopfzeile und Fenstertitel tragen den Serientitel, nie den Titel eines Bands."""
+    for p in (ROOT / "docs").glob("*.html"):
+        s = p.read_text(encoding="utf-8")
+        t = re.sub(r'(<a class="marke" href="index.html">)[^<]*</a>', rf"\g<1>{SERIE}</a>", s)
+        t = re.sub(r"— Open or Burn</title>", f"— {SERIE}</title>", t)
+        if t != s:
+            p.write_text(t, encoding="utf-8")
+
+
 def main():
     import baue_html
     schritt("Band 1 + Startseite + Assets", baue_html.main)
@@ -79,6 +93,8 @@ def main():
     nav.write_text(alt + "\n\n" + (ROOT / "tools/menue.js").read_text(encoding="utf-8"), encoding="utf-8")
 
     hoerbuch_daten_bereinigen()
+
+    serientitel()
 
     import hinweis
     hinweis.web()

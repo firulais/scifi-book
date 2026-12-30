@@ -7,7 +7,7 @@ PDF-Seitenzahlen stehen hier fest und
 werden beim PDF-Bau von Hand hier nachgezogen.
 
 <!-- TITEL -->
-Open or Burn — Infinity-Fan-Reihe von unclesrouge
+Playable Books Human Sphere — Infinity-Fan-Reihe von unclesrouge
 <!-- /TITEL -->
 
 <!-- STIL -->
@@ -41,8 +41,8 @@ Open or Burn — Infinity-Fan-Reihe von unclesrouge
 
 <!-- INHALT -->
 <div class="held"><p class="reihe">Infinity-Fan-Reihe · Autor: unclesrouge</p>
-<h1>Fünf Bände.<br>Lesen, hören, spielen.</h1>
-<p>Du entscheidest, wen Mara Voss rettet und wer dafür bezahlt. Gratis, für Erwachsene.</p>
+<h1>Jede Rettung<br>hat ihren Preis.</h1>
+<p>Du entscheidest, wen Mara Voss rettet und wer zurückbleibt. Lesen, hören, am Tisch spielen. Gratis, für Erwachsene.</p>
 <a class="start" href="roman.html">▶ Neu hier? Mit Band 1 anfangen</a></div>
 <div class="baende">
 <section class="buch" id="band-1">

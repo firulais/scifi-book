@@ -78,7 +78,7 @@ SEITE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Galerie — Open or Burn</title>
+<title>Galerie — Playable Books Human Sphere</title>
 <link rel="stylesheet" href="assets/style.css">
 <style>
 .filter{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
@@ -98,7 +98,7 @@ dialog figcaption{max-width:60rem;padding:0 1rem;text-align:center;font-size:.95
 </head>
 <body>
 <header>
-<div class="kopf"><a class="marke" href="index.html">Open or Burn</a>
+<div class="kopf"><a class="marke" href="index.html">Playable Books Human Sphere</a>
 __NAV__
 <button id="thema" type="button" aria-label="Hell oder dunkel umschalten">Hell/Dunkel</button></div>
 </header>
@@ -111,7 +111,7 @@ __NAV__
 </main>
 <dialog id="gross"><figure><img alt=""><figcaption></figcaption>
 <div class="steuer"><button data-s="-1" aria-label="Vorheriges Bild">‹</button><button data-s="0" aria-label="Schließen">✕</button><button data-s="1" aria-label="Nächstes Bild">›</button></div></figure></dialog>
-<script src="assets/app.js?v=20261230c"></script>
+<script src="assets/app.js?v=20261230d"></script>
 <script>
 const DATEN=__DATEN__;
 const raster=document.getElementById('raster'),dlg=document.getElementById('gross'),

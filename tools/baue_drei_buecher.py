@@ -96,7 +96,7 @@ def deco_factory(title, subtitle, color):
         c.line(MARGIN, H - 12.5 * mm, W - MARGIN, H - 12.5 * mm)
         c.line(MARGIN, 12.5 * mm, W - MARGIN, 12.5 * mm)
         c.setFillColor(GREY); c.setFont("LibSans", 9)
-        c.drawString(MARGIN, 8 * mm, f"Open or Burn · unclesrouge · gratis Fan-Artikel · {STEMPEL}")
+        c.drawString(MARGIN, 8 * mm, f"Playable Books Human Sphere · unclesrouge · gratis Fan-Artikel · {STEMPEL}")
         c.setFillColor(col); c.setFont("LibSans-Bold", 10)
         c.drawRightString(W - MARGIN, 8 * mm, str(d.page))
         c.restoreState()

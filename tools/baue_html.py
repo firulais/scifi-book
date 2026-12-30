@@ -373,7 +373,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css?v=20261230c">
+<link rel="stylesheet" href="assets/style.css?v=20261230d">
 </head>
 <body>
 <header>
@@ -391,7 +391,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230c"></script>
+<script src="assets/app.js?v=20261230d"></script>
 </body>
 </html>
 """
@@ -469,7 +469,7 @@ details[id],section[id],h2[id],h3[id]{scroll-margin-top:70px}
 @media(max-width:760px){
 header.hat-menue.versteckt{transform:translateY(-110%)}
 header.hat-menue .kopf{flex-wrap:nowrap;gap:.5rem;padding:.45rem .7rem;min-height:52px;position:relative}
-header.hat-menue .marke{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.95rem}
+header.hat-menue .marke{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.85rem;letter-spacing:.02em}
 header.hat-menue #menue-knopf{display:block;flex:none;width:44px;height:44px;padding:0;font-size:1.35rem;line-height:1}
 header.hat-menue #thema{flex:none;width:44px;height:44px;padding:0;font-size:1.2rem}
 header.hat-menue nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;padding:.4rem 1rem .8rem;background:var(--bg);border-bottom:2px solid var(--akzent);flex-direction:column;gap:0;max-height:calc(100dvh - 54px);overflow-y:auto;box-shadow:0 12px 24px rgba(0,0,0,.35)}
@@ -2102,7 +2102,7 @@ def baue_startseite():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{block("TITEL")}</title>
-<link rel="stylesheet" href="assets/style.css?v=20261230c">
+<link rel="stylesheet" href="assets/style.css?v=20261230d">
 <style>
 {block("STIL")}
 </style>
@@ -2120,7 +2120,7 @@ def baue_startseite():
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230c"></script>
+<script src="assets/app.js?v=20261230d"></script>
 </body>
 </html>
 """

@@ -418,7 +418,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roman Shasvastii-Track — Open or Burn</title>
-<link rel="stylesheet" href="assets/style.css?v=20261230c">
+<link rel="stylesheet" href="assets/style.css?v=20261230d">
 </head>
 <body>
 <header>
@@ -436,7 +436,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230c"></script>
+<script src="assets/app.js?v=20261230d"></script>
 </body>
 </html>
 """
@@ -557,7 +557,7 @@ def baue_pdf(akte, haupt, caps, fehlend):
         c.line(margin, 12.5 * mm, W - margin, 12.5 * mm)
         c.setFillColor(grey)
         c.setFont("LibSans", 9)
-        c.drawString(margin, 8 * mm, f"Open or Burn · unclesrouge · gratis Fan-Artikel · {STEMPEL}")
+        c.drawString(margin, 8 * mm, f"Playable Books Human Sphere · unclesrouge · gratis Fan-Artikel · {STEMPEL}")
         c.setFillColor(gruen)
         c.setFont("LibSans-Bold", 10)
         c.drawRightString(W - margin, 8 * mm, str(d.page))

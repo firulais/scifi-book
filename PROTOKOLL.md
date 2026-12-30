@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Kopfzeile und Fenstertitel: Serientitel „Playable Books Human Sphere“; neuer Slogan ohne Bandzahl „Jede Rettung hat ihren Preis.“ (PDF-Fußzeile ab dem nächsten Bau) | `STARTSEITE.md`, `tools/baue.py`, `tools/baue_html.py`, `docs/` | dieser |
 | Entscheidungen: Hinweis in eigener Zeile, runde Klammern, klein und grau (Web und PDF); `.md` unverändert | `tools/hinweis.py`, Bauskripte, `docs/` | dieser |
 | Alle 19 PDFs neu, mit Stand (Datum, Uhrzeit) in der Fußzeile und neben den Downloads | `tools/baue_pdf.py`, `tools/stand.py`, `docs/pdf/` | dieser |
 | PDFs neu: Paper Flag Roman und Missionsbuch, Charakterbuch (fehlende Quellbilder kommen aus den Webbildern); interne Zeitlinien-Notiz am Ende des Charakterbuchs entfernt, auch im Web | `tools/bildquelle.py`, `tools/leserfassung.py`, `tools/baue_drei_buecher.py`, `tools/army/listen_design.py`, `docs/pdf/` | dieser |
