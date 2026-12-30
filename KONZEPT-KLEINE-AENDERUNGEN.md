@@ -17,3 +17,10 @@
 - Nur ein Vorname erfüllt das vermutlich nicht und nennt trotzdem den Wohnort.
 - Möglich: (a) vorerst lassen, (b) vollständig, (c) vorher bei einer Rechtsberatung klären,
   ob eine datensparsame Form reicht.
+
+### Vorläufiger Stand zu K3 (30.12.)
+- § 25 MedienG verlangt „Name oder Firma“ und Wohnort; welcher Vorname, ist dort nicht geregelt (soweit gefunden).
+- Vorerst vorgesehen: zweiter Vorname + Nachname + Wohnort (Angaben hat Rinaldo im Chat genannt,
+  bewusst nicht im öffentlichen Git). Keine E-Mail.
+- Einschätzung, kein Gesetzeswortlaut: eher ausreichend als ein Vorname allein.
+- Der Serverstandort ändert nichts, es zählt der Sitz des Medieninhabers.
