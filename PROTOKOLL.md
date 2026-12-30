@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Auftrag an Muse: 540 Gegenseiten-Bilder; 46 Bilder als geliefert vermerkt | ANWEISUNG-MUSE-GEGENSEITE-BILDER.md, AUFGABEN.md, UEBERGABE.md | dieser |
 | Produktionswissen aus dem Chat gesammelt; BU-01 (12 June-Bilder) geprüft | PRODUKTIONSWISSEN.md, KONZEPT-BILDER-UPLOAD.md, UEBERGABE.md | dieser |
 | Konzept Bilder-Upload mit Aufgabenliste (aus Methode, Upload-Listen und Git-Historie) | KONZEPT-BILDER-UPLOAD.md, UEBERGABE.md | dieser |
 | Muse-Lieferung ba171a4: Charakterbuch/Missionsbücher gebaut, Zeitlinie-Stimmen zurückgewiesen, überschriebene Übergabe wiederhergestellt | docs/, UEBERGABE.md | dieser |

@@ -37,11 +37,11 @@ in `docs/assets/img/` und bindet sie ein.
 
 | Code | Anzahl | Lokal bei Muse | Zielordner im Git | Web-Name (Claude) | Status |
 |---|---:|---|---|---|---|
-| BU-01 | 12 | `bilder/june-neu/` | `bilder/june-neu/` | `band4-pano-abschnitt-NNN.webp` (ersetzen) | hochgeladen, geprüft (12 echte WebP) |
-| BU-02 | 10 | `bilder/missionen45/` | `bilder/missionen45/` | `mission-band4-N.webp`, `mission-band5-N.webp` | offen |
-| BU-03 | 4 | `bilder/zeitlinie/` | `bilder/zeitlinie/` | `zeit-N.webp` | offen |
-| BU-04 | 10 | `bilder/gegensseite-band2/` | `bilder/gegensseite-band2/` | `band2-shindenbutai-abschnitt-NNN.webp` | offen |
-| BU-05 | 10 | `bilder/gegensseite-band3/` | `bilder/gegensseite-band3/` | `band3-nomads-abschnitt-NNN.webp` | offen |
+| BU-01 | 12 | `bilder/june-neu/` | `bilder/june-neu/` | `band4-pano-abschnitt-NNN.webp` (ersetzen) | erledigt |
+| BU-02 | 10 | `bilder/missionen45/` | `bilder/missionen45/` | `mission-band4-N.webp`, `mission-band5-N.webp` | erledigt |
+| BU-03 | 4 | `bilder/zeitlinie/` | `bilder/zeitlinie/` | `zeit-N.webp` | erledigt |
+| BU-04 | 10 | `bilder/gegensseite-band2/` | `bilder/gegensseite-band2/` | `band2-shindenbutai-abschnitt-NNN.webp` | erledigt |
+| BU-05 | 10 | `bilder/gegensseite-band3/` | `bilder/gegensseite-band3/` | `band3-nomads-abschnitt-NNN.webp` | erledigt |
 | BU-06 | 46 | — | `docs/assets/img/` | verkleinern, einbinden, am Handy prüfen (Claude) | wartet |
 
 Die restlichen 540 Gegenseiten-Bilder (GX.02) folgen nach demselben Ablauf, ein Akt je Durchgang.

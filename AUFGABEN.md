@@ -5,7 +5,7 @@ Stand 2026-12-30.
 ## Priorität 1
 
 - [x] Gegenseite Band 2 und 3: Text fertig, im Web.
-- [ ] Muse: Stimmungsbilder und Figuren zur Gegenseite (`KONZEPT-ROMAN-WORKFLOW.md`, GX.01/GX.02).
+- [ ] Muse: Stimmungsbilder zur Gegenseite (GX.02, 540 offen). Figuren (GX.01) erledigt.
 
 ## Offen bei Rinaldo
 
@@ -15,15 +15,14 @@ Stand 2026-12-30.
 - [ ] Neue Spielkarten am Handy ansehen.
 - [ ] Kommt die Meldung „Zug an Claude“ am Handy an? (GitHub-App, Benachrichtigungen)
 
-## Offen bei Muse (`ANWEISUNG-MUSE-AUFGABEN.md`, `KONZEPT-GEGENSEITE-BAND23.md`)
+## Offen bei Muse
 
-- [ ] June neu (12 Bilder).
-- [ ] 10 Missionsbilder Band 4 und 5.
-- [ ] Zeitlinie: Figurenstimmen und Bilder je Zeitalter.
+- [ ] GX.02: 540 Gegenseiten-Bilder erzeugen (`ANWEISUNG-MUSE-GEGENSEITE-BILDER.md`, GB-01 bis GB-10). Commit nur auf Rinaldos Aufforderung.
+- [ ] Zeitlinie-Stimmen neu: je Figur ein eigener Satz.
 
 ## Offen bei Claude (sobald geliefert)
 
-- [ ] Muse-Lieferungen prüfen und einblenden.
+- [ ] 46 neue Bilder ansehen und ins Web einbauen (June 12, Missionen 10, Zeitlinie 4, Gegenseite 20).
 - [ ] Werte der Spielkarten gegen Infinity Army prüfen (nicht möglich aus Claudes Umgebung; Stand ist das Charakterbuch, 29.12.).
 
 ## Niedrigste Priorität: besseres Audio
@@ -33,6 +32,7 @@ Stand 2026-12-30.
 
 ## Erledigt
 
+- [x] 46 Bilder von Muse im Git (BU-01 bis BU-05), alle lesbare WebP.
 - [x] Entschieden: Hörbücher werden lokal auf Rinaldos PC gebaut.
 - [x] Zeitlinie neu mit Jahren, Filtern, Band 4/5 und Altersanzeige.
 - [x] Uprising-Texte an NC 72 angepasst.

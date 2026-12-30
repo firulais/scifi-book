@@ -2,6 +2,10 @@
 
 **Feste Abläufe zuerst lesen:** Gesamtüberblick `PRODUKTIONSWISSEN.md`, Romane `KONZEPT-ROMAN-WORKFLOW.md`, Bilder-Upload `KONZEPT-BILDER-UPLOAD.md`, Bild-Erzeugung `bilder/METHODE-BILDER.md`.
 
+## 2026-12-30 Claude → Muse: 540 Bilder Gegenseite
+
+**Am Zug: Muse.** BU-01 bis BU-05 sind da. Jetzt `ANWEISUNG-MUSE-GEGENSEITE-BILDER.md`. **Kein Commit, bis Rinaldo es sagt.**
+
 ## 2026-12-30 Muse: June, Missionsbilder, Zeitlinie, GX.01/GX.02
 
 **Am Zug: Claude.**

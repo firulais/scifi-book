@@ -73,5 +73,5 @@ und kein neuer Chat bei null anfängt. Ältere Teile des Chats sind aus einer Zu
 - Layout: Design von Mara/Osshae (`tools/baue_karten.py`), für Anfänger verständlich.
 
 ## 8. Offen
-Siehe `AUFGABEN.md`. Stand heute: 46 Bilder nach BU-Liste (BU-01 geliefert und geprüft, Einbau fehlt),
-540 Gegenseiten-Bilder (GX.02), Zeitlinie-Stimmen neu, Audio-Ablage, Alter Shasvastii/ALEPH/Yara.
+Siehe `AUFGABEN.md`. Stand heute: 46 Bilder im Git (Einbau fehlt), 540 Gegenseiten-Bilder
+(`ANWEISUNG-MUSE-GEGENSEITE-BILDER.md`; Commit nur auf Rinaldos Aufforderung), Zeitlinie-Stimmen neu, Audio-Ablage, Alter Shasvastii/ALEPH/Yara.
