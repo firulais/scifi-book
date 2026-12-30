@@ -1,6 +1,6 @@
 # Übergabe
 
-**Feste Abläufe zuerst lesen:** Romane `KONZEPT-ROMAN-WORKFLOW.md`, Bilder-Upload `KONZEPT-BILDER-UPLOAD.md`, Bild-Erzeugung `bilder/METHODE-BILDER.md`.
+**Feste Abläufe zuerst lesen:** Gesamtüberblick `PRODUKTIONSWISSEN.md`, Romane `KONZEPT-ROMAN-WORKFLOW.md`, Bilder-Upload `KONZEPT-BILDER-UPLOAD.md`, Bild-Erzeugung `bilder/METHODE-BILDER.md`.
 
 ## 2026-12-30 Muse: June, Missionsbilder, Zeitlinie, GX.01/GX.02
 

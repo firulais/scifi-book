@@ -37,7 +37,7 @@ in `docs/assets/img/` und bindet sie ein.
 
 | Code | Anzahl | Lokal bei Muse | Zielordner im Git | Web-Name (Claude) | Status |
 |---|---:|---|---|---|---|
-| BU-01 | 12 | `bilder/june-neu/` | `bilder/june-neu/` | `band4-pano-abschnitt-NNN.webp` (ersetzen) | offen |
+| BU-01 | 12 | `bilder/june-neu/` | `bilder/june-neu/` | `band4-pano-abschnitt-NNN.webp` (ersetzen) | hochgeladen, geprüft (12 echte WebP) |
 | BU-02 | 10 | `bilder/missionen45/` | `bilder/missionen45/` | `mission-band4-N.webp`, `mission-band5-N.webp` | offen |
 | BU-03 | 4 | `bilder/zeitlinie/` | `bilder/zeitlinie/` | `zeit-N.webp` | offen |
 | BU-04 | 10 | `bilder/gegensseite-band2/` | `bilder/gegensseite-band2/` | `band2-shindenbutai-abschnitt-NNN.webp` | offen |

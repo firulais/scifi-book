@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Produktionswissen aus dem Chat gesammelt; BU-01 (12 June-Bilder) geprüft | PRODUKTIONSWISSEN.md, KONZEPT-BILDER-UPLOAD.md, UEBERGABE.md | dieser |
 | Konzept Bilder-Upload mit Aufgabenliste (aus Methode, Upload-Listen und Git-Historie) | KONZEPT-BILDER-UPLOAD.md, UEBERGABE.md | dieser |
 | Muse-Lieferung ba171a4: Charakterbuch/Missionsbücher gebaut, Zeitlinie-Stimmen zurückgewiesen, überschriebene Übergabe wiederhergestellt | docs/, UEBERGABE.md | dieser |
 | Chat-Screenshot auf Rinaldos Wunsch aus dem Layout-Konzept entfernt (bleibt in der Git-Historie) | layout-screenshots/, KONZEPT-LAYOUT.md | dieser |
