@@ -37,12 +37,12 @@ in `docs/assets/img/` und bindet sie ein.
 
 | Code | Anzahl | Lokal bei Muse | Zielordner im Git | Web-Name (Claude) | Status |
 |---|---:|---|---|---|---|
-| BU-01 | 12 | `bilder/june-neu/` | `bilder/june-neu/` | `band4-pano-abschnitt-NNN.webp` (ersetzen) | erledigt |
-| BU-02 | 10 | `bilder/missionen45/` | `bilder/missionen45/` | `mission-band4-N.webp`, `mission-band5-N.webp` | erledigt |
-| BU-03 | 4 | `bilder/zeitlinie/` | `bilder/zeitlinie/` | `zeit-N.webp` | erledigt |
-| BU-04 | 10 | `bilder/gegensseite-band2/` | `bilder/gegensseite-band2/` | `band2-shindenbutai-abschnitt-NNN.webp` | erledigt |
-| BU-05 | 10 | `bilder/gegensseite-band3/` | `bilder/gegensseite-band3/` | `band3-nomads-abschnitt-NNN.webp` | erledigt |
-| BU-06 | 46 | — | `docs/assets/img/` | verkleinern, einbinden, am Handy prüfen (Claude) | wartet |
+| BU-01 | 12 | `bilder/june-neu/` | `bilder/june-neu/` | `band4-pano-abschnitt-NNN.webp` (ersetzen) | erledigt, Commit 9eeb62d |
+| BU-02 | 10 | `bilder/missionen45/` | `bilder/missionen45/` | `mission-band4-N.webp`, `mission-band5-N.webp` | erledigt, Commit 24d86d4 |
+| BU-03 | 4 | `bilder/zeitlinie/` | `bilder/zeitlinie/` | `zeit-N.webp` | erledigt, Commit 9627ed5 |
+| BU-04 | 10 | `bilder/gegensseite-band2/` | `bilder/gegensseite-band2/` | `band2-shindenbutai-abschnitt-NNN.webp` | erledigt, Commit db50fd7 |
+| BU-05 | 10 | `bilder/gegensseite-band3/` | `bilder/gegensseite-band3/` | `band3-nomads-abschnitt-NNN.webp` | erledigt, Commit 89f014f |
+| BU-06 | 46 | — | `docs/assets/img/` | verkleinern, einbinden, am Handy prüfen (Claude) | wartet auf Claude |
 
 Die restlichen 540 Gegenseiten-Bilder (GX.02) folgen nach demselben Ablauf, ein Akt je Durchgang.
 
@@ -50,3 +50,5 @@ Die restlichen 540 Gegenseiten-Bilder (GX.02) folgen nach demselben Ablauf, ein 
 
 Was einmal funktioniert, steht als Konzept mit Aufgabenliste in einer `.md` im Git.
 Keine KI verlässt sich auf ihr Gedächtnis oder den Chatverlauf.
+
+**Zug an Claude** (30.12.2026): BU-01 bis BU-05 erledigt, BU-06 ist Claudes Schritt.
