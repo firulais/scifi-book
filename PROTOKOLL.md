@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Roman-Workflow konsolidiert mit Aufgabenliste, Prüfprogramm für Sprünge; Gegenseite ist Priorität 1 | KONZEPT-ROMAN-WORKFLOW.md, tools/pruefe_graph.py | dieser |
 | Besseres Audio (Stimmwahl, neu vertonen) auf niedrigste Priorität | AUFGABEN.md | dieser |
 | Merge-Marker (Konfliktreste aus Stash) aus dem Hörbuch Band 1 entfernt, neueren Stand behalten | docs/hoerbuch.html | dieser |
 | Gegenseite Band 2 und 3 geprüft (c0caf91): 71 % bzw. 83 % Füllsätze, nicht eingebaut; Rückmeldung an Muse und Prüfprogramm | RUECKMELDUNG-MUSE-GEGENSEITE.md, tools/pruefe_wiederholung.py | dieser |

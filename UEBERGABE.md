@@ -2,6 +2,8 @@
 
 ## 2026-12-30 Rinaldo: Muse arbeitet wieder
 
+**Priorität 1 (30.12. abends): `KONZEPT-ROMAN-WORKFLOW.md` lesen, G2.01 und G2.02.**
+
 **Am Zug: Muse.** Reihenfolge: Band 4 ALEPH, dann `ANWEISUNG-MUSE-AUFGABEN.md` (June, Missionsbilder), „Zug an Claude“,
 danach `KONZEPT-GEGENSEITE-BAND23.md`. Ohne Zwischenfreigaben.
 Gleichzeitiges Arbeiten: Muse ändert nur Manuskripte, Charakterbuch, Missionsbücher, Konzepte der Gegenseite, `bilder/` und `docs/assets/img/`.

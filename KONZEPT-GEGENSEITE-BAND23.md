@@ -50,6 +50,8 @@ Ob Mario lebt, bleibt offen, wie im Haupttrack.
 - 280 Abschnitte, fünf Akte, Haupttrack 100, Treffpunkte sind die fünf Missionen, nur erwachsene Hauptfiguren.
 - Keine Boote.
 
+> Arbeitsweise und Status jetzt in `KONZEPT-ROMAN-WORKFLOW.md`.
+
 ## Arbeitsliste für Muse (iterativ, ohne Zwischenfreigaben)
 
 Arbeitsweise wie in `KONZEPT-SAMMLUNG-ARBEITSLISTE.md` §4 und `KONZEPT-FOLGEBAENDE.md` (Arbeitsweise):
