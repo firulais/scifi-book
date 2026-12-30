@@ -4,6 +4,8 @@ Stand 2026-12-30.
 
 ## Offen
 
+- [ ] Gegenseite Band 2 (Shindenbutai) und Band 3 (Nomads): erst Kurzkonzept von Muse (`KONZEPT-GEGENSEITE-BAND23.md`), Freigabe Rinaldo, dann Akt 1 als Probe.
+
 - [ ] Muse: June in Band 4 PanO §147, 157, 162, 165, 167, 184, 192, 204, 207, 214, 219, 223 neu (klar erwachsen, lange Hose, keine Blume im Haar, nicht Selin ähnlich). Danach einblenden.
 
 - [ ] Missionsbilder Band 4 und 5 (10 Stück, je Mission eines) erstellen lassen (Muse, `ANWEISUNG-MUSE-AUFGABEN.md`). Bis dahin zeigt die Missionskarte das erste Bild des Akts; neue Missionsbilder erscheinen beim nächsten Bau von selbst.
