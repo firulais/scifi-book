@@ -298,7 +298,7 @@ def baue_alle():
 # ---------- QR lokal (ReportLab-Matrix, SVG + PNG) ----------
 def qr_dateien(alle):
     from reportlab.graphics.barcode.qr import QrCodeWidget
-    ziel = ROOT / "pages-upload/docs/assets/qr"
+    ziel = ROOT / "docs/assets/qr"
     ziel.mkdir(parents=True, exist_ok=True)
     for l in alle:
         w = QrCodeWidget(l["link"])
@@ -464,7 +464,7 @@ def listen_pdf_flow(band, mission, B, farbe):
         fl.append(B.heading(f"{l['name'].upper()} — {l['punkte']} PUNKTE, "
                             f"SWC {l['swc']:g}, {l['trooper']} TROOPER", farbe, 11, before=8))
         fl.append(Paragraph(B.inline("; ".join(l["figuren_rollen"]) + "."), B.body))
-        qr_png = ROOT / "pages-upload/docs" / l["qr"].replace(".svg", ".png")
+        qr_png = ROOT / "docs" / l["qr"].replace(".svg", ".png")
         if qr_png.exists():
             fl.append(RLImage(str(qr_png), width=32 * mm, height=32 * mm))
         fl.append(Paragraph(B.inline("Code: " + l["code"]), B.cap))
@@ -508,7 +508,7 @@ def sheets_pdf_anhang(band, B, farbe):
                                      ". Rollen: " + "; ".join(rollen) + "."), B.cap))
         cells = []
         for b, lab in zip(f["bilder"], ["Referenz", "Stimmung", "Freizeit"]):
-            path = ROOT / "pages-upload/docs" / b
+            path = ROOT / "docs" / b
             if path.exists():
                 cells.append([B.thumb(path, max_w_mm=52, max_h_mm=66), Spacer(1, 2),
                               Paragraph(B.inline(f"{f['name']} · {lab}"), B.cap_c)])
@@ -542,7 +542,7 @@ def listen_pdf_flow_einfach(band, mission, h2, body, cap):
             f"{l['name']} — {l['punkte']} Punkte, SWC {l['swc']:g}, "
             f"{l['trooper']} Trooper"), h2))
         fl.append(Paragraph(html.escape("; ".join(l["figuren_rollen"]) + "."), body))
-        qr_png = ROOT / "pages-upload/docs" / l["qr"].replace(".svg", ".png")
+        qr_png = ROOT / "docs" / l["qr"].replace(".svg", ".png")
         if qr_png.exists():
             fl.append(RLImage(str(qr_png), width=32 * mm, height=32 * mm))
         fl.append(Paragraph(html.escape("Code: " + l["code"]), cap))

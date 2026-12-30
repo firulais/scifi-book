@@ -2,26 +2,26 @@
 """Baut den Shasvastii-Track von Band 1 (HTML + PDF), analog roman.html.
 
 Erzeugt/aktualisiert (alles idempotent, nichts wird hochgeladen):
-- pages-upload/docs/roman-shasvastii.html
+- docs/roman-shasvastii.html
     Akte aufklappbar, Spotify-Playlists Band 1 (IDs aus roman.html gelesen),
     Figuren zu diesem Akt nur Sshae/Vorn/Ithil/Othae (Chips figur-06..09),
     Haupttrack-Markierung (Default-Pfad, 100 Abschnitte),
     Pseudo-Mission nach jedem Akt mit Link missionen.html#mission-N,
     Track-Auswahl mit Link auf roman.html (PanO-Track) plus Spoiler-Warnung.
-- pages-upload/docs/assets/img/shasvastii-abschnitt-NNN.webp (max. 800 px breit)
+- docs/assets/img/shasvastii-abschnitt-NNN.webp (max. 800 px breit)
   und titel-shasvastii.webp (Titelbild, ebenfalls max. 800 px breit).
   Fehlende Abschnittsbilder brechen den Bau nicht ab: HTML/PDF zeigen dann
   Unterschrift plus Vermerk "Stimmungsbild folgt", der Bau meldet die Nummern.
   Nach Fertigstellung der Bilder einfach erneut laufen lassen.
-- pages-upload/docs/pdf/Open-or-Burn-Shasvastii.pdf
+- docs/pdf/Open-or-Burn-Shasvastii.pdf
     US Letter, zweispaltig, Fließtext 11 pt, nur bunte Schrift/Linien
     (Shasvastii-Grün), Bild + Unterschrift je Abschnitt.
     Unterschriften aus den Registern BILDER-AKT*.md (Bildunterschrift-Spalte),
     sonst erster Satz des Abschnitts.
-- pages-upload/docs/assets/app.js (+ tools/baue_html.py als JS-Quelle synchron):
+- docs/assets/app.js (+ tools/baue_html.py als JS-Quelle synchron):
     Gelesen-Marker eigener Speicher, Dateiname roman-shasvastii.html
     -> Speicher-Schlüssel band1-shasvastii (getrennt vom PanO-Track band1).
-- pages-upload/docs/index.html: Shasvastii-Karte im Band-1-Block (Online/PDF).
+- docs/index.html: Shasvastii-Karte im Band-1-Block (Online/PDF).
 - band1-shasvastii/hoerbuch/: Manuskript-Kopie akt1..5.md + README
     (zwei Haupttracks, lokaler Build, Piper Thorsten, 32 kbit/s).
 - charakterbuch/CHARAKTERBUCH.md: Eintrag "Roman: Shasvastii-Track" bei
@@ -45,7 +45,7 @@ from baue_html import erst_register_links, ZUSTAND_PLATZHALTER
 
 ROOT = Path(__file__).resolve().parent.parent
 HIER = ROOT / "band1-shasvastii"
-DOCS = ROOT / "pages-upload" / "docs"
+DOCS = ROOT / "docs"
 IMG_OUT = DOCS / "assets" / "img"
 BILDER = ROOT / "bilder" / "abschnitte-band1-shasvastii"
 GRUEN = "#2E6B3E"  # Shasvastii-Grün wie in tools/baue_drei_buecher.py (SHAS)
@@ -773,7 +773,7 @@ def upload_liste(fehlend, seiten, groesse, appjs_geaendert, charakter_neu):
         + (f", fehlend: {', '.join(str(n) for n in fehlend)}" if fehlend else ", vollständig")
         + f", PDF {seiten} Seiten · {groesse}.",
         "",
-        "## HTML/PDF ersetzen bzw. neu (pages-upload/docs/ -> docs/)",
+        "## HTML/PDF ersetzen bzw. neu (docs/ -> docs/)",
         "",
         "- `docs/roman-shasvastii.html` (neu)",
         "- `docs/index.html` (Band-1-Block: Shasvastii-Karte Online/PDF)",

@@ -44,7 +44,7 @@ Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli heraus
 '''
 
 def main():
-    ziel = Path(__file__).resolve().parent.parent / "pages-upload" / "docs" / "zeitlinie.html"
+    ziel = Path(__file__).resolve().parent.parent / "docs" / "zeitlinie.html"
     ziel.write_text(HTML, encoding="utf-8")
     print(ziel)
 

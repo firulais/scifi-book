@@ -7,7 +7,7 @@ import baue_html as H
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools/army"))
 from listen_design import listen_html
 ROOT = H.ROOT
-DOCS = ROOT / "pages-upload/docs"
+DOCS = ROOT / "docs"
 SPOTIFY3 = {1:'1o15JkFViKtcQ6Jtf4UaMn',2:'52uysfFvJrnRlg9y1z9ryv',3:'4bpr3zQbYrTXhOem8S0rgl',4:'7L0ZMiZnqouEF2VwRriywK',5:'64b3yaJOLfUBoKPrZLcSQa'}
 SLUGS = {57:"mario-quintana",58:"elena-quintana",59:"lucia-ferrer",60:"bruno-salas",61:"nadia-okafor",
 62:"ilya-sorokin",63:"carmen-ruiz",64:"rafael-nulo",65:"miriam-kade",66:"tobias-rehn",67:"pablo-reyes",

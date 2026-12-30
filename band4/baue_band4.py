@@ -3,7 +3,7 @@
 import html, re, shutil
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
-DOCS=ROOT/'pages-upload/docs'; PDF=DOCS/'pdf'; IMG=DOCS/'assets/img/band4'
+DOCS=ROOT/'docs'; PDF=DOCS/'pdf'; IMG=DOCS/'assets/img/band4'
 IMG.mkdir(parents=True,exist_ok=True); PDF.mkdir(parents=True,exist_ok=True)
 for f in (ROOT/'band4/bilder').glob('*.webp'):
     if not f.name.startswith('media-'): shutil.copy(f,IMG/f.name)

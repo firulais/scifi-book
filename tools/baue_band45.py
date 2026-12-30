@@ -8,7 +8,7 @@ band1/tools/.venv/bin/python. Manuskripte: band<N>/manuskript-pano|aleph/
 akt1-5.md, je Track 280 Abschnitte (Haupttrack 100). Vorhandene Bilder aus
 band<N>/bilder/ (nur benannte, keine media-generation-Rohdateien) und
 Karten missionsbuch-band<N>/svg/mission1-5.svg werden eingebunden.
-Keine Uploads: Ausgabe nach pages-upload/docs/ (+ PDF-Kopien in den
+Keine Uploads: Ausgabe nach docs/ (+ PDF-Kopien in den
 Band-Ordnern wie Band 2/3).
 """
 import json
@@ -27,7 +27,7 @@ from lesezeit import lesezeiten, lesezeit_text
 from PIL import Image
 from reportlab.platypus import Frame, NextPageTemplate, PageBreak, PageTemplate, Paragraph
 
-DOCS = ROOT / "pages-upload/docs"
+DOCS = ROOT / "docs"
 PDFDIR = DOCS / "pdf"
 
 CONFIGS = {

@@ -54,7 +54,7 @@ def build_missions2():
     for part in parts[1:]:
         m=re.match(r"# Mission (\d)",part)
         fl.append(NextPageTemplate("two"));fl.append(PageBreak())
-        if m: fl.append(B.img_flow(ROOT/f"pages-upload/docs/assets/img/mission-band2-{m.group(1)}.webp",82,f"Stimmungsbild Mission {m.group(1)}: beide Teams am Schauplatz.",max_h_mm=105))
+        if m: fl.append(B.img_flow(ROOT/f"docs/assets/img/mission-band2-{m.group(1)}.webp",82,f"Stimmungsbild Mission {m.group(1)}: beide Teams am Schauplatz.",max_h_mm=105))
         fl+=B.md_flow(part,JSA)
         if m:
             fl+=listen_pdf_flow(2,int(m.group(1)),B,JSA)

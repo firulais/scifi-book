@@ -2,7 +2,7 @@
 """Stimmungsbild je Abschnitt fuer Band 4/5, alle Tracks (wie Band 1-3).
 
 Erzeugt je Track 280 Bilder bilder/abschnitte-band<N>-<track>/abschnitt-NNN.webp
-(1600x760) + Web-Kopien pages-upload/docs/assets/img/band<N>-<track>-abschnitt-NNN.webp
+(1600x760) + Web-Kopien docs/assets/img/band<N>-<track>-abschnitt-NNN.webp
 (800 breit), Bildunterschriften tools/bildunterschriften-band45.json und Register
 bilder/REGISTER-BAND<N>-<TRACK>.md.
 
@@ -23,7 +23,7 @@ from pathlib import Path
 from PIL import Image, ImageEnhance
 
 ROOT = Path(__file__).resolve().parent.parent
-DOCS_IMG = ROOT / "pages-upload/docs/assets/img"
+DOCS_IMG = ROOT / "docs/assets/img"
 
 FIGUREN = {
     4: ["Mara Voss", "Denis Adeyemi", "Lina Park", "Tomas Voss", "Selin Yilmaz",

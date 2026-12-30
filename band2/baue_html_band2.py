@@ -6,7 +6,7 @@ import baue_html as H
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"tools/army"))
 from listen_design import listen_html
 ROOT=H.ROOT
-DOCS=ROOT/"pages-upload/docs"
+DOCS=ROOT/"docs"
 SPOTIFY2={1:'6l7Rf3ljyktx7TnUV7V9BW',2:'5iGM9LzaJItk7dJYQy7Dip',3:'3Qmo4XbMiDM6MOa3LNxj75',4:'40XQdaj6vUKz3qcOXacwPW',5:'5a5sOIu0fULVQbSVa5G0N8'}
 
 def figuren56():

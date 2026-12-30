@@ -11,7 +11,7 @@ from lesezeit import lesezeiten, lesezeit_text
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "html"
+OUT = ROOT / "docs"
 IMG = OUT / "assets" / "img"
 
 FARBEN = {

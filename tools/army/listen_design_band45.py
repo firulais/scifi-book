@@ -186,7 +186,7 @@ def schreiben(alle):
                "SWC im Rahmen, alle genau 1 Lieutenant.", "",
                "## Einbau", "",
                "- `band4/LISTEN.json` und `band5/LISTEN.json` (je 20 Listen), "
-               "QR SVG+PNG je Liste unter `pages-upload/docs/assets/qr/` "
+               "QR SVG+PNG je Liste unter `docs/assets/qr/` "
                "(lokal mit ReportLab-Matrix erzeugt, keine Scan-Prüfung).",
                "- HTML: `missionen4.html` / `missionen5.html` je Mission "
                "aufklappbares Feld „Listen (Infinity Army)“ mit Links, "

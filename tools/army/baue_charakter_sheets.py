@@ -115,7 +115,7 @@ def figuren_und_html(gesamt):
     assert len(figuren) == gesamt, len(figuren)
     (ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json").write_text(
         json.dumps(figuren, ensure_ascii=False, indent=1), encoding="utf-8")
-    docs = ROOT / "pages-upload/docs"
+    docs = ROOT / "docs"
     (docs / "charaktere.html").write_text(B3.charaktere(figuren), encoding="utf-8")
     print(f"figuren.json + charaktere.html: {len(figuren)} Figuren")
     return figuren
@@ -126,7 +126,7 @@ def missions_html():
     sys.path.insert(0, str(ROOT / "band2"))
     sys.path.insert(0, str(ROOT / "band3"))
     import baue_html as H
-    docs = ROOT / "pages-upload/docs"
+    docs = ROOT / "docs"
     (docs / "missionen.html").write_text(H.baue_missionen(H.unterschriften()[1]), encoding="utf-8")
     import baue_html_band2 as B2
     (docs / "missionen2.html").write_text(B2.missionen2(), encoding="utf-8")

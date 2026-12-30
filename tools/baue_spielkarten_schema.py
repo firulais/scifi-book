@@ -420,11 +420,11 @@ def main():
         s = slug(name)
         (ROOT / f"spielkarten-probe/{s}-spielkarte.html").write_text(
             karte_html(name, f, "bilder/"), encoding="utf-8")
-        (ROOT / f"pages-upload/docs/spielkarte-{s}.html").write_text(
+        (ROOT / f"docs/spielkarte-{s}.html").write_text(
             karte_html(name, f, "assets/img/spielkarten/"), encoding="utf-8")
         pdf = ROOT / f"spielkarten-probe/{s}-spielkarten-a5.pdf"
         karte_pdf(name, f, pdf)
-        shutil.copy(pdf, ROOT / f"pages-upload/docs/pdf/{PDFS[s]}")
+        shutil.copy(pdf, ROOT / f"docs/pdf/{PDFS[s]}")
         print(name, pdf.stat().st_size)
 
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Spielkarten Mara/Osshae/Orbit aus CHARAKTERBUCH.md bauen (Feedback E).
-HTML: spielkarten-probe/<slug>-spielkarte.html + pages-upload/docs/spielkarte-<slug>.html
+HTML: spielkarten-probe/<slug>-spielkarte.html + docs/spielkarte-<slug>.html
 PDF A5, 3 Karten/6 Seiten: spielkarten-probe/<slug>-spielkarten-a5.pdf
-     + pages-upload/docs/pdf/<Name>-Spielkarten-A5.pdf
+     + docs/pdf/<Name>-Spielkarten-A5.pdf
 Aufruf: band3/.venv/bin/python tools/baue_spielkarten.py
 """
 import html, re, shutil, sys
@@ -276,12 +276,12 @@ def main():
         s = slug(name)
         probe = ROOT / f"spielkarten-probe/{s}-spielkarte.html"
         probe.write_text(karte_html(name, f, "bilder/icons/", "bilder/"), encoding="utf-8")
-        docs = ROOT / f"pages-upload/docs/spielkarte-{s}.html"
+        docs = ROOT / f"docs/spielkarte-{s}.html"
         docs.write_text(karte_html(name, f, "assets/img/spielkarten/icons/",
                                    "assets/img/spielkarten/"), encoding="utf-8")
         pdf_probe = ROOT / f"spielkarten-probe/{s}-spielkarten-a5.pdf"
         karte_pdf(name, f, pdf_probe)
-        shutil.copy(pdf_probe, ROOT / f"pages-upload/docs/pdf/{PDFS[s]}")
+        shutil.copy(pdf_probe, ROOT / f"docs/pdf/{PDFS[s]}")
         print(name, probe.stat().st_size, pdf_probe.stat().st_size)
 
 
