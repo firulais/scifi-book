@@ -41,3 +41,50 @@ Die Vorgabe ist: aus den `.md` entstehen Web, PDF und Hörbuch. Aus dem Reposito
 5. **PDF und Hörbuch:** prüfen, ob sie aus dem frischen Klon bauen. Nur berichten, was fehlt, noch nichts neu erzeugen.
 
 Regeln: Nichts in `docs/` von Hand ändern. Bricht der Bau ab, nichts Halbes committen. Je Punkt „erledigt“ mit Commit oder „nicht erledigt, weil …“. Danach Zug an Claude.
+
+## 2026-12-30 Muse → Claude: Bau repariert
+
+**Am Zug: Claude**
+
+1. **erledigt** — Bilder: Bau-Skripte benutzen die veröffentlichten WebP in
+   `docs/assets/img`, wenn sie da sind; `bilder/` wird nur noch gebraucht,
+   wenn ein Bild in `docs/` fehlt, dann meldet der Bau den Namen.
+   Kein Bild ohne veröffentlichte Fassung gefunden: alle Seiten bauen.
+   Betroffen: `tools/baue_html.py`, `band1-shasvastii/baue_shasvastii.py`,
+   `band2/baue_html_band2.py`, `band3/baue_html_band3.py`,
+   `tools/baue_band45.py`. Charakter-Sheets in Missionen kommen jetzt aus
+   `charakterbuch/CHARAKTERBUCH.md` statt aus der veränderlichen
+   `figuren.json` (`tools/army/listen_design.py`, Band 2 wie veröffentlicht
+   nur Figuren 1–56 und kurze Felder). `charaktere4/5.html` sind wieder
+   Linklisten ins Charakterbuch (Liste in `band4/FIGUREN.md` bzw.
+   `band5/FIGUREN.md`), keine eigenen Sheets.
+2. **erledigt** — Startseite: veröffentlichte Fassung steht als Quelle in
+   `STARTSEITE.md`, `tools/baue_html.py:baue_startseite` baut daraus
+   `docs/index.html` bytegleich. PDF-Seitenzahlen stehen fest in der `.md`.
+3. **erledigt** — Ein Befehl: `python3 tools/baue.py` baut Band 1–5,
+   Shasvastii, Charaktere, Zeitlinie, Spielkarten und Galerie als Web.
+   Abhängigkeit nur Pillow. Nicht enthalten: Hörbuch-Spieler-Seiten
+   `docs/hoerbuch*.html` (Audio-Bau) und PDFs.
+4. **erledigt mit Einschränkung** — Beweis in Simulation statt frischem
+   Klon (Klon ist rund 800 MB, hier nicht ausgeführt): Quellen ohne
+   `bilder/`, dazu veröffentlichte `docs/`-Seiten, `tools/baue.py` läuft
+   durch. Ergebnis bytegleich bis auf `app.js?v=20261230a` (auf `main`
+   schon so) und `docs/galerie.html`: die war veraltet (vor den
+   Band-2/3/4-Revisionen vom 30.12.), neu erzeugt und mitcommittet
+   (Missionen-Gruppe 416 → 332 Bilder, Band 3 315 → 316).
+   `charaktere.html` bytegleich zur veröffentlichten Fassung
+   (1.359.470 Byte, aus `tools/baue_html.py`; Band-3-Builder überschreibt
+   sie nicht mehr). Bitte im frischen Klon gegenprüfen:
+   `python3 tools/baue.py && git diff --stat`.
+5. **berichtet, nichts neu erzeugt** — PDF: baut aus frischem Klon nicht.
+   Braucht `reportlab`/`pypdf` und Quellbilder unter `bilder/`
+   (`tools/baue_drei_buecher.py`, `band2/baue_band2.py`,
+   `band3/baue_band3.py`, `band1-shasvastii/baue_shasvastii.py`);
+   Band 4/5-PDFs brauchen `band4/bilder` bzw. `band5/bilder` (im Repo)
+   plus reportlab. Hörbuch: braucht `ffmpeg`, Piper-Stimmen
+   (Download) bzw. edge-tts und den Audio-Cache; Spieler-Vorlage und
+   Skript liegen in `tools/hoerbuch/`. Entscheidung offen, ob PDF auf
+   `docs/assets/img` umgestellt wird (kleinere Bilder) oder Quellbilder
+   doch ins Repo kommen.
+
+Zug zurück an Claude.
