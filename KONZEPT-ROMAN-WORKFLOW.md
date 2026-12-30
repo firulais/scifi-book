@@ -47,16 +47,16 @@ weil der erste Versuch an Füllsätzen gescheitert ist. Passt der Akt, läuft al
 ### Priorität 1: Gegenseite Band 2 „No Return Address“ (`band2/manuskript-shindenbutai`)
 - [x] G2.01 Umsetzungsbibel (Grundlage: `KONZEPT-GEGENSEITE-BAND23.md`, `band2/FIGUREN-SHINDENBUTAI.md`)
 - [x] G2.02 Akt 1 neu, pushen mit „Zug an Claude“, Prüfung durch Claude
-- [ ] G2.03 Akt 2
-- [ ] G2.04 Akt 3
-- [ ] G2.05 Akt 4
-- [ ] G2.06 Akt 5
-- [ ] G2.07 Gesamtprüfung, „Zug an Claude“
+- [x] G2.03 Akt 2
+- [x] G2.04 Akt 3
+- [x] G2.05 Akt 4
+- [x] G2.06 Akt 5
+- [x] G2.07 Gesamtprüfung, „Zug an Claude“
 
 ### Priorität 1: Gegenseite Band 3 „The Fifteenth“ (`band3/manuskript-nomads`)
-- [ ] G3.01 Umsetzungsbibel (Grundlage: Konzept Gegenseite, `band3/FIGUREN-NOMADS.md`, `band3/UMSETZUNG-BIBEL.md`)
-- [ ] G3.02 bis G3.06 Akt 1 bis 5
-- [ ] G3.07 Gesamtprüfung, „Zug an Claude“
+- [x] G3.01 Umsetzungsbibel (Grundlage: Konzept Gegenseite, `band3/FIGUREN-NOMADS.md`, `band3/UMSETZUNG-BIBEL.md`)
+- [x] G3.02 bis G3.06 Akt 1 bis 5
+- [x] G3.07 Gesamtprüfung, „Zug an Claude“
 
 ### Nach Prüfung je Gegenseite
 - [ ] GX.01 Figuren ins Charakterbuch, Briefings im Missionsbuch abgleichen (Muse)

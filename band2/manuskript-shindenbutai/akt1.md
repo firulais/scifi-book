@@ -111,9 +111,9 @@ Rin trank. Der Tee war bitter und gut. „Und du? Vertraust du ihr?“
 
 ## 6
 
-Der Friedhof lag hinter der Stadt, wo der Wind den Sand in niedrigen Wellen über die Steine schob. Rin trug den Sack auf dem Rücken und einen Brief in der Hand: an Jiro Takamine, gefallen vor Jahren, dessen Mutter jeden Monat schrieb, als könne Post einen Sohn zurückholen, wenn sie nur pünktlich genug kam.
+Der Friedhof lag hinter der Stadt, wo der Wind den Sand in niedrigen Wellen über die Steine schob. Rin trug den Sack auf dem Rücken und einen Brief in der Hand: an Genji Arai, gefallen vor Jahren, dessen Mutter jeden Monat schrieb, als könne Post einen Sohn zurückholen, wenn sie nur pünktlich genug kam.
 
-Sie kniete sich hin, wischte Sand vom Stein und las den Namen laut, wie Shohei es verlangt hatte. „Jiro Takamine.“ Ihre Stimme klang dünn in der Hitze. Ein alter Siedler am nächsten Grab nickte ihr zu, ohne aufzusehen. Hier war das kein Schauspiel. Hier war es Höflichkeit gegenüber Leuten, die sich nicht mehr bedanken konnten.
+Sie kniete sich hin, wischte Sand vom Stein und las den Namen laut, wie Shohei es verlangt hatte. „Genji Arai.“ Ihre Stimme klang dünn in der Hitze. Ein alter Siedler am nächsten Grab nickte ihr zu, ohne aufzusehen. Hier war das kein Schauspiel. Hier war es Höflichkeit gegenüber Leuten, die sich nicht mehr bedanken konnten.
 
 Den Brief legte sie unter einen Stein, wo der Wind ihn nicht gleich holte. Später würde die Mutter kommen, ihn lesen, ihn mitnehmen oder liegen lassen. Das war ihre Sache. Rins Sache war der Weg.
 
