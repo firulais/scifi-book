@@ -1,6 +1,6 @@
 # Konzept: Menü in der Web-Version am Computer (30.12.2026)
 
-Status: nur Konzept, nicht umgesetzt. Entwurf: `konzept-karten/menue-desktop.jpg`.
+Status: umgesetzt am 30.12.2026 (`tools/menue.js`). Entwurf: `konzept-karten/menue-desktop.jpg`.
 
 ## Problem
 Rund 27 gleichrangige Links in vier Zeilen. Band, Art (Roman, Hörbuch, Missionen) und Seite sind

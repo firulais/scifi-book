@@ -1182,6 +1182,66 @@ header.hat-menue.menue-offen .bm{display:block}
     const h=l.getAttribute('href');
     if(h.includes('#')&&h.split('#')[0]===hier){e.preventDefault();location.hash=h.split('#')[1];location.reload();}
   });
+  // Computer (ab 761px): eine Zeile, Bände als Karten, auf Buchseiten eine zweite Zeile
+  const ds=document.createElement('style');
+  ds.textContent=`.dm,.dm-buch,.dm-feld{display:none}
+@media(min-width:761px){
+header.hat-menue nav{display:none}
+.dm{display:flex;margin-left:auto;gap:1.2rem;align-items:center;font-size:15px}
+.dm a,.dm button{color:var(--text);text-decoration:none;background:none;border:0;padding:.3rem 0;font:inherit;cursor:pointer}
+.dm a.hier,.dm button[aria-expanded=true]{color:var(--akzent);font-weight:700}
+.dm a.dm-weiter{background:var(--akzent);color:#08131f;border-radius:.5rem;padding:.35rem .8rem;font-weight:700}
+.dm-feld{position:absolute;top:100%;left:0;right:0;background:#101418;border-bottom:2px solid #4da3ff;box-shadow:0 14px 28px rgba(0,0,0,.5);padding:14px 1rem;z-index:6}
+.dm-feld.offen{display:block}
+.dm-karten{max-width:1080px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.dm-karte{border:1px solid #2c3944;border-radius:12px;padding:110px 10px 10px;background-size:cover;background-position:center 20%;text-shadow:0 1px 6px #000;color:#e8edf2;display:flex;flex-direction:column;gap:6px}
+.dm-karte small{color:#4da3ff;font-weight:800;letter-spacing:.1em;font-size:11px}
+.dm-karte b{font-size:15px;line-height:1.2;min-height:36px}
+.dm-zeile{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.dm-zeile span{flex:0 0 100%;font-size:11px;color:#c3ced8}
+.dm-zeile a{flex:1;text-align:center;text-decoration:none;color:#e8edf2;border:1px solid #43566a;border-radius:7px;background:rgba(35,48,61,.92);font-size:12px;font-weight:600;padding:5px 0}
+.dm-karte a.hier,.dm-buch a.hier{border-color:#4da3ff;box-shadow:0 0 0 2px #4da3ff inset}
+.dm-buch{display:flex;max-width:1080px;margin:auto;padding:0 1rem .45rem;gap:.5rem;align-items:center;font-size:14px}
+.dm-buch b{color:var(--akzent);margin-right:.5rem}
+.dm-buch a{color:var(--text);text-decoration:none;border:1px solid var(--linie);border-radius:.45rem;padding:.15rem .8rem}
+.dm-buch .dm-seite{margin-left:auto;display:flex;gap:.5rem;align-items:center;color:var(--muted)}
+}`;
+  document.head.appendChild(ds);
+  const kopf=header.querySelector('.kopf'), thema=kopf.querySelector('#thema');
+  const dm=document.createElement('div');dm.className='dm';
+  dm.innerHTML='<span class="dm-w"></span><button type="button" aria-expanded="false">Bände ▾</button>'+
+    a('charaktere.html','Figuren')+a('galerie.html','Galerie')+a('zeitlinie.html','Zeitlinie');
+  kopf.insertBefore(dm,thema);
+  const feld=document.createElement('div');feld.className='dm-feld';
+  feld.innerHTML='<div class="dm-karten">'+B.map(([n,titel,bild,spuren,mission])=>
+    '<div class="dm-karte" style="background-image:linear-gradient(180deg,rgba(13,17,22,0) 20%,rgba(13,17,22,.95) 62%),url(assets/img/'+bild+'.webp)">'+
+    '<small>BAND '+n+'</small><b>'+titel+'</b>'+
+    spuren.map(([sp,r,h])=>'<div class="dm-zeile">'+(sp?'<span>'+sp+'</span>':'')+a(r,'Lesen')+a(h,'Hören')+'</div>').join('')+
+    '<div class="dm-zeile">'+a(mission,'Spielen')+'</div></div>').join('')+'</div>';
+  header.appendChild(feld);
+  const auf=dm.querySelector('button');
+  function feldZu(){feld.classList.remove('offen');auf.setAttribute('aria-expanded','false');}
+  auf.addEventListener('click',()=>{const o=feld.classList.toggle('offen');auf.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',e=>{if(!feld.contains(e.target)&&e.target!==auf)feldZu();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')feldZu();});
+
+  const buch=B.find(b=>b[4]===hier||b[3].some(t=>t[1]===hier||t[2]===hier));
+  if(buch){
+    const [n,titel,,spuren,mission]=buch;
+    const spur=spuren.find(t=>t[1]===hier||t[2]===hier)||spuren[0];
+    const andere=spuren.find(t=>t!==spur);
+    const z=document.createElement('div');z.className='dm-buch';
+    z.innerHTML='<b>Band '+n+' · '+titel+(spur[0]?' · '+spur[0]:'')+'</b>'+a(spur[1],'Lesen')+a(spur[2],'Hören')+a(mission,'Spielen')+
+      (andere?'<span class="dm-seite">Andere Seite (verrät Handlung): <a href="'+(spur[2]===hier?andere[2]:andere[1])+'">'+andere[0]+'</a></span>':'');
+    header.appendChild(z);
+  }
+  function baueWeiterBreit(){
+    let l=null;try{l=JSON.parse(localStorage.getItem('dwc-letzte'));}catch(e){}
+    const gut=l&&/^abschnitt-\d+$/.test(l.id)&&B.some(b=>b[3].some(t=>t[1]===l.seite));
+    dm.querySelector('.dm-w').innerHTML=gut?'<a class="dm-weiter" href="'+l.seite+'#'+l.id+'">▶ Weiterlesen</a>':'';
+  }
+  baueWeiterBreit();
+  document.addEventListener('toggle',()=>baueWeiterBreit(),true);
   new MutationObserver(()=>{knopf.textContent=header.classList.contains('menue-offen')?'✕':'☰';})
     .observe(header,{attributes:true,attributeFilter:['class']});
 })();

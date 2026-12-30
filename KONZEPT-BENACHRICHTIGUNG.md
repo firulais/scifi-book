@@ -1,6 +1,6 @@
 # Konzept: Benachrichtigung bei „Zug an Claude“ (30.12.2026)
 
-Status: nur Konzept, nicht eingerichtet (Rinaldo: „noch nicht“).
+Status: eingerichtet am 30.12.2026 (`.github/workflows/zug-an-claude.yml`). Zustellung am Handy noch nicht bestätigt.
 
 ## Ziel
 Rinaldo erfährt ohne Claude-Credits, wann Muse fertig ist, und schreibt Claude dann „Zug“.
