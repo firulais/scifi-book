@@ -15,12 +15,12 @@ MISSION = re.compile(r'<details class="klapp[^"]*" id="mission-(\d)-spielen"><su
 
 
 def _bild(datei, nr):
-    """Stimmungsbild der Mission; Band 4/5 haben keine eigenen, dort das erste Bild des Akts."""
+    """Stimmungsbild der Mission; Fehlt es, das erste Bild des Akts."""
     m = re.match(r'roman([2345])?(-aleph|-shasvastii)?\.html$', datei)
     band, track = m.group(1) or '1', m.group(2)
     if band in '45':
         spur = 'aleph' if track else 'pano'
-        kandidaten = [f'band{band}-{spur}-abschnitt-{(nr - 1) * 56 + 1:03}.webp']
+        kandidaten = [f'mission-band{band}-{nr}.webp', f'band{band}-{spur}-abschnitt-{(nr - 1) * 56 + 1:03}.webp']
     else:
         kandidaten = [f'mission-band{band}-{nr}.webp']
     return next((f'assets/img/{k}' for k in kandidaten if (ROOT / 'docs/assets/img' / k).exists()), None)
