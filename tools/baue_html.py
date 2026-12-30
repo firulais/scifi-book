@@ -367,7 +367,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261229b"></script>
+<script src="assets/app.js?v=20261230a"></script>
 </body>
 </html>
 """
@@ -1592,6 +1592,15 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     });
   });
   zeigen();
+})();
+
+// Menüeintrag Galerie (zur Laufzeit, übersteht das Neubauen der Seiten)
+(function(){
+  const nav=document.querySelector('header .kopf nav');
+  if(!nav||nav.querySelector('a[href="galerie.html"]'))return;
+  const a=document.createElement('a');a.href='galerie.html';a.textContent='Galerie';
+  if(location.pathname.endsWith('/galerie.html'))a.className='aktiv';
+  nav.insertBefore(a,nav.children[1]||null);
 })();
 """
 
