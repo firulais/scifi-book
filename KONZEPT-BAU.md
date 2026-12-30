@@ -27,6 +27,8 @@ Weitere Lücken:
 - Zeitlinie: Text steht im Python-Code statt in `.md`.
 - QR-Codes (Band 4/5) und Karten (Band 5) fehlen.
 
+Muse und Claude arbeiten abwechselnd, siehe `UEBERGABE.md`.
+
 ## Ziel-Aufbau
 
 | Quelle | Inhalt |

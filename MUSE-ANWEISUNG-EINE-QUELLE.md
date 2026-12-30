@@ -18,7 +18,7 @@ Warum das zählt: Was nicht im Repository liegt, ist für alle anderen verloren.
 1. Inhalt änderst du **nur in `.md`**. Nie in HTML oder PDF.
 2. Web, PDF und Hörbuch werden ausschließlich daraus gebaut.
 3. Quelle, Bau-Skript und Ergebnis gehen **zusammen** ins Repository. Kein Ergebnis ohne seine Quelle.
-4. `docs/` übernimmt ab jetzt Claude. Du lieferst Texte, Bilder, Listen und SVG.
+4. `docs/` und alles andere bearbeitet ihr abwechselnd, Regeln in `UEBERGABE.md`.
 5. „Erledigt“ meldest du je Punkt und mit Commit. Was fehlt, nennst du selbst.
 
 ## Jetzt liefern
