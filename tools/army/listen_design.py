@@ -523,6 +523,34 @@ def sheets_pdf_anhang(band, B, farbe):
             fl.append(Paragraph(B.inline(f"**{k}:** {v}"), B.body))
     return fl
 
+def listen_pdf_flow_einfach(band, mission, h2, body, cap):
+    """Flowables je Mission für die einfachen Band-4/5-Builder:
+    Name, Punkte/SWC, Rollen, QR (PNG), Code, Link. Stile kommen vom
+    Builder (h2/body/cap), keine eigenen Profilwerte."""
+    from reportlab.lib.units import mm
+    from reportlab.platypus import Image as RLImage, Paragraph, Spacer
+    daten = json.loads((ROOT / f"band{band}/LISTEN.json").read_text(encoding="utf-8"))
+    listen = [l for l in daten["listen"] if l["mission"] == mission]
+    fl = [Paragraph("Listen (Infinity Army)", h2),
+          Paragraph("Fan-Vorschläge, keine Pflicht: eigene Listen bleiben "
+                    "erlaubt. Profile und Punkte stehen in der offiziellen "
+                    "Infinity Army. QR-Code scannen oder Code in der App "
+                    "über „Load Army Code“ laden.", body),
+          Paragraph(html.escape(LESER_ERKLAERUNG), body)]
+    for l in listen:
+        fl.append(Paragraph(html.escape(
+            f"{l['name']} — {l['punkte']} Punkte, SWC {l['swc']:g}, "
+            f"{l['trooper']} Trooper"), h2))
+        fl.append(Paragraph(html.escape("; ".join(l["figuren_rollen"]) + "."), body))
+        qr_png = ROOT / "pages-upload/docs" / l["qr"].replace(".svg", ".png")
+        if qr_png.exists():
+            fl.append(RLImage(str(qr_png), width=32 * mm, height=32 * mm))
+        fl.append(Paragraph(html.escape("Code: " + l["code"]), cap))
+        fl.append(Paragraph(html.escape(
+            "Link: " + l["link"]), cap))
+        fl.append(Spacer(1, 4))
+    return fl
+
 if __name__ == "__main__":
     alle = baue_alle()
     schreiben(alle)

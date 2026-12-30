@@ -80,7 +80,7 @@ for r in rows:
     out.append(f'<text x="92" y="{y+39}" font-family="sans-serif" font-size="21" fill="{INK}">{esc(r)}</text>')
     out.append(f'<line x1="520" y1="{y+45}" x2="865" y2="{y+45}" stroke="{INK}" stroke-width="1"/>')
     y+=76
-out.append(f'<text x="480" y="{y+35}" text-anchor="middle" font-family="sans-serif" font-size="17" fill="{INK}">W20 nur Missionslage · Gespräche/Informationen/Figuren: +3 auf WIP (W20 ≤ WIP) · kein Tod ohne Namen</text>')
+out.append(f'<text x="480" y="{y+35}" text-anchor="middle" font-family="sans-serif" font-size="17" fill="{INK}">W20 ≤ WIP · Vorteil +3, höchstens +6 · Alarm −3 je Stufe über 1 · keine festen Erschwernisse</text>')
 out.append(f'<text x="480" y="{y+68}" text-anchor="middle" font-family="sans-serif" font-size="14" fill="{INK}">unclesrouge · gratis · inoffizieller Fan-Artikel</text></svg>')
 (SVG/"zustandsblatt.svg").write_text("\n".join(out),encoding="utf-8")
 print(f"{len(list(SVG.glob('*.svg')))} SVG erzeugt in {SVG}")
