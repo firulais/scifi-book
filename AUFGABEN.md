@@ -48,3 +48,7 @@ Stand 2026-12-30.
 - [ ] Danach Denis, Lina, Osshae, Orbit als `charakterbuch/karten/<figur>.md` im selben Design.
 - [ ] Abschnitt „Spielkarte“ in CHARAKTERBUCH.md (noch cm, landet im Charakterbuch-PDF) ablösen.
 - [ ] Maras Werte gegen Infinity Army prüfen (nicht geprüft).
+
+## Audio: Stimme und Speicherort (Rinaldo 2026-12-30, offen)
+- Hörprobe: Piper (jetzt) gegen Edge/Azure, Google Chirp 3 HD, ElevenLabs. Gesamt 3,4 Mio. Zeichen, Haupttracks 1,5 Mio.
+- Speicherort: Audio aus docs/ heraus (Vorschlag Cloudflare R2). Nichts verschieben oder löschen ohne Freigabe.

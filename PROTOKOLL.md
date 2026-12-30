@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Offenen Punkt Audio (Stimme und Speicherort) aufgenommen | AUFGABEN.md | dieser |
 | Markdown-Reste aus den Missionsbüchern 1–5 entfernt (sichtbare **, Nummerierung, Dateipfade, Akt-Spalte); Hörbuchseiten neu gebaut: beim Audio-Push waren 7 Seiten mit altem Stand (mit Prompt-Profil und Zeitlinie in den Figurendaten) zurückgekommen. Live-Ton Band 4 PanO geprüft: läuft | tools/baue.py, tools/baue_html.py, missionsbuch-band4/5, docs/ | dieser |
 | Konzept Menü am Computer mit Entwurfsbild, nicht umgesetzt | `KONZEPT-MENUE-DESKTOP.md` | dieser |
 | Konzept Benachrichtigung bei „Zug an Claude“ abgelegt, nicht eingerichtet | `KONZEPT-BENACHRICHTIGUNG.md` | dieser |
