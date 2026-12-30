@@ -11,7 +11,7 @@ Stand 2026-12-30.
 - [ ] Zeitlinie: je Figur ein Satz pro Ereignis in ihrer Stimme.
 - [ ] Zeitlinie: Stimmungsbild je Zeitalter.
 - [ ] Jahre nach NC 67 an einer offiziellen Quelle prüfen.
-- [ ] Hörbuch Band 4: Seite lädt Bild und Tondatei, die im Repository fehlen (404).
+- [ ] Hörbücher Band 4 und 5: keine Tondateien im Repository (`docs/assets/audio/band4`, `band5` fehlen); Band 4 meldet auch ein fehlendes Bild (404).
 
 ## Offen, Entscheidung Rinaldo
 
