@@ -2,7 +2,7 @@
 
 Vorgabe Rinaldo: Beide bearbeiten `docs/` und alles andere abwechselnd.
 
-**Am Zug: Claude** (seit 30.12., nach Muses Lieferung c1406eb bis 7a9c284)
+**Am Zug: Muse** (seit 30.12., Auftrag `MUSE-AUFTRAG-GENERATOR.md`)
 
 ## Regeln
 
@@ -16,4 +16,4 @@ Vorgabe Rinaldo: Beide bearbeiten `docs/` und alles andere abwechselnd.
 
 | Datum | Wer | Gemacht | Offen | Commits |
 |---|---|---|---|---|
-| 30.12. | Muse | Quellen Band 5, QR, Listen, Skripte geliefert | Generator und `app.js` weichen noch ab | c1406eb bis 7a9c284 |
+| 30.12. | Muse | Quellen Band 5, QR, Listen, Skripte geliefert | Veröffentlichtes `app.js` ist älter als der Generator | c1406eb bis 7a9c284 |

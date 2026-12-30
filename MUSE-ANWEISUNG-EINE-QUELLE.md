@@ -8,7 +8,7 @@ Im Repository sieht es so aus:
 
 1. **Band 5** ist als Web und PDF veröffentlicht, aber `missionsbuch-band5/` und `band5/FIGUREN.md` fehlen. Niemand außer dir kann diese Seiten neu bauen.
 2. **`band5/baue_band5.py`** wird in `tools/baue_band45.py` genannt und fehlt.
-3. **Bau-Skripte und Seite laufen auseinander:** `app.js` im Generator ist älter als das veröffentlichte. Die Skripte schreiben nach `pages-upload/docs`, das es im Repository nicht gibt.
+3. **Bau-Skripte und Seite laufen auseinander:** Das veröffentlichte `app.js` ist älter als der Generator, Band 4/5 fehlt auf der Seite. Die Skripte schreiben nach `pages-upload/docs`, das es im Repository nicht gibt.
 4. **Unvollständig hochgeladen:** QR-Codes Band 4 und 5 sowie die Karten Band 5 fehlen, die Seiten zeigen Lücken.
 
 Warum das zählt: Was nicht im Repository liegt, ist für alle anderen verloren. Der nächste Neubau überschreibt Korrekturen, und geprüft wird nur, was niemand reproduzieren kann.

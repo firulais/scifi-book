@@ -23,7 +23,7 @@ Stand 2026-12-30. Vorgabe Rinaldo: Ausgangspunkt sind immer die `.md`-Dateien de
 Weitere Lücken:
 
 - Mehrere Bau-Skripte mit eigenem Design, sie schreiben nach `pages-upload/docs` statt `docs`.
-- `app.js` im Generator ist älter als das veröffentlichte.
+- Das veröffentlichte `app.js` ist älter als der Generator (Band 4/5 fehlt).
 - Zeitlinie: Text steht im Python-Code statt in `.md`.
 - QR-Codes (Band 4/5) und Karten (Band 5) fehlen.
 
