@@ -85,3 +85,28 @@ Entscheidung Rinaldo 2026-12-28: Layout ohne bunten Balken, nur mit bunter Linie
 Korrektur Rinaldo 2026-12-28: Keine bunten Blöcke, statt bunten Blöcken nur bunte Schrift. Überschriften und Nummern in Fraktionsfarbe auf Weiß, Linien oben/unten bunt, keine Farbflächen hinter Schrift.
 
 Umgesetzt 2026-12-28: Drei Bücher neu gebaut US Letter zweispaltig 11 pt, bunte Schrift/Linien, keine Blöcke, Bildunterschriften für alle Bilder (BILDUNTERSCHRIFTEN.md), Programm tools/baue_drei_buecher.py. Roman 185 S./280 Bilder, Missionsbuch 21 S./5 SVG-Karten über beide Spalten plus Marker/Zustandsblatt, Charakterbuch 51 S./46 Figuren/138 Bilder.
+
+## 7. Screenshots Web-Layout Handy, Stand 2026-12-30
+
+Von Rinaldo am 2026-12-30 geschickt, abgelegt unter `layout-screenshots/`. Sie zeigen den live geprüften Ist-Stand auf dem Handy, dunkles Layout, und sind Referenz für alle Folgebände: gleiches Layout, nur Fraktionsfarben und Titelbilder wechseln.
+
+![Missionsbuch Band 1 mit Stand aus dem Roman](layout-screenshots/01-missionsbuch-band1-stand.jpg)
+- `01-missionsbuch-band1-stand.jpg`: Missionsbuch Band 1. Oben Stand-Kasten aus dem Roman (Alarmstufe, Informationen, Entscheidungen, Vorteile je +3, Probe W20 ≤ WIP, keine feste Zielzahl), darunter Titelbild Mara/Denis/Lina am warmen Container, aufklappbare Kapitel und Mission 1.
+
+![Mission 1 Karte nach Akt 1](layout-screenshots/02-mission1-karte-nach-akt1.jpg)
+- `02-mission1-karte-nach-akt1.jpg`: Nach Akt 1 im Roman grüne Missions-Karte „Nach Akt 1 · Am Tisch“, Mission 1 Der warme Container, Knopf „Mission spielen“, 150/300 Punkte erklärt, Gespielt-Marker, danach Akt 2. Gelesen-Marker an Abschnitt 55/56.
+
+![Roman Shasvastii Abschnitt 54](layout-screenshots/03-roman-shasvastii-abschnitt54.jpg)
+- `03-roman-shasvastii-abschnitt54.jpg`: Roman Shasvastii Abschnitt 54 mit Stimmungsbild, „Figuren in diesem Abschnitt“, Fließtext, Weiter-Link Abschnitt 55, „Auswirkungen für die Mission“. Kopfzeile Playable Books Human Sphere mit Menü und Hell/Dunkel-Schalter.
+
+![Roman Band 1 Start](layout-screenshots/04-roman-band1-start.jpg)
+- `04-roman-band1-start.jpg`: Roman-Start Band 1, Titelbild Mara und Sshae im Regen von Porto Azul, Weiterlesen wo du warst, Gelesen-Stand 16 von 280, Haupttrack 11 von 100, Missionen 0 von 5, Akt 1 mit Lesezeit, Musik zu Akt 1 (Spotify), Figuren zu diesem Akt (14), Abschnitte mit Gelesen-Marker.
+
+![Startseite Band 1 und 2 mit PDF-Downloads](layout-screenshots/05-startseite-band1-2-pdf.jpg)
+- `05-startseite-band1-2-pdf.jpg`: Startseite „Jede Rettung hat ihren Preis“, Knopf „Neu hier? Mit Band 1 anfangen“, Band 1 Open or Burn mit Lesen/Hören je PanO und Shasvastii und Spielen, PDF-Downloads mit Seitenzahl, Größe und Stand, darunter Band 2 Paper Flag.
+
+![Startseite Band 1 und 2](layout-screenshots/06-startseite-band1-2.jpg)
+- `06-startseite-band1-2.jpg`: Startseite ohne PDF-Zeilen aufgeklappt, Band 1 und Band 2 mit Titelbild, Teaser ohne Spoiler, Lesen/Hören/Spielen.
+
+![Chat Zug an Claude](layout-screenshots/07-chat-zug-an-claude.jpg)
+- `07-chat-zug-an-claude.jpg`: Kein Web-Layout, sondern Arbeitsstand im Chat: Auftrag git pull --rebase, beide Manuskripte committen und pushen, kein Force-Push, Commit-Nachricht mit „Zug an Claude“, dazu Auswahlkarte Merge-Marker. Nur als Beleg abgelegt.
