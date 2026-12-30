@@ -4,7 +4,7 @@ Stand 2026-12-30.
 
 ## Offen
 
-- [ ] Gegenseite Band 2 (Shindenbutai) und Band 3 (Nomads): Kurzkonzept liegt vor (`KONZEPT-GEGENSEITE-BAND23.md`), Freigabe Rinaldo offen, dann Akt 1 als Probe durch Muse.
+- [ ] Gegenseite Band 2 (Shindenbutai) und Band 3 (Nomads): Konzept und Arbeitsliste in `KONZEPT-GEGENSEITE-BAND23.md`; Muse arbeitet sie iterativ ab, sobald Rinaldo den Auftrag weitergibt.
 
 - [ ] Muse: June in Band 4 PanO §147, 157, 162, 165, 167, 184, 192, 204, 207, 214, 219, 223 neu (klar erwachsen, lange Hose, keine Blume im Haar, nicht Selin ähnlich). Danach einblenden.
 

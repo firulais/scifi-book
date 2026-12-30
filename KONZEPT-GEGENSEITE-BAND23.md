@@ -50,8 +50,20 @@ Ob Mario lebt, bleibt offen, wie im Haupttrack.
 - 280 Abschnitte, fünf Akte, Haupttrack 100, Treffpunkte sind die fünf Missionen, nur erwachsene Hauptfiguren.
 - Keine Boote.
 
-## Ablauf
+## Arbeitsliste für Muse (iterativ, ohne Zwischenfreigaben)
 
-1. Rinaldo gibt die Konzepte frei.
-2. Muse schreibt Akt 1 als Probe, Claude prüft gegen den Haupttrack.
-3. Danach der Rest.
+Arbeitsweise wie in `KONZEPT-SAMMLUNG-ARBEITSLISTE.md` §4 und `KONZEPT-FOLGEBAENDE.md` (Arbeitsweise):
+Mit Rinaldos Auftrag ist die Liste freigegeben. Der Reihe nach abarbeiten, nur Ergebnis oder echten
+Blocker melden. Maßstab wie in `KONZEPT-BAND4-5-AUFGABENKATALOG.md` §1. Codes stabil, Status hier nachtragen.
+
+Je Band (G2 = Band 2, G3 = Band 3):
+
+- .01 Haupttrack-Manuskript lesen; Figurenbibel und Kapitelplan der Gegenseite. Status: offen.
+- .02 bis .06 Akt 1 bis 5, je 56 Abschnitte mit Haupttrack 20. Nach jedem Akt selbst prüfen
+  (Graph, Widersprüche zum Haupttrack, Mission des Akts, Menschen und Überraschung), nachbessern,
+  dann ohne Halt weiter. Status: offen.
+- .07 Gesamtprüfung: 280/280 erreichbar, 0 Sprünge ins Leere, 100-Punkte-Review, Erstvorkommen-Register. Status: offen.
+- .08 Figuren ins Charakterbuch, Briefings im Missionsbuch abgleichen. Status: offen.
+- .09 Stimmungsbilder (eines je Abschnitt) mit Register. Status: offen.
+- .10 „Zug an Claude“: Claude prüft, baut Web und verlinkt die Startseite; PDFs erst auf Rinaldos Wort,
+  Hörbuch baut Rinaldo lokal. Status: offen.
