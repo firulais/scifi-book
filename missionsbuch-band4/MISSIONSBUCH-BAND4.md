@@ -52,12 +52,14 @@ dem Zustandsblatt und spielt weiter.
    Mission ab, sobald die Bedingung in der Spalte „Erfüllt wann“
    eingetreten ist. Nicht vorher, nicht nach Gefühl.
 6. **Classified verdeckt wählen.** Jede Seite wählt vor der Mission
-   geheim genau ein Classified, schreibt es auf einen Zettel und legt
-   ihn verdeckt an den Tischrand. Aufgedeckt wird erst nach Runde 3.
-   Jedes Classified ist so formuliert, dass der Gegner es am Tisch
-   **prüfen** kann: Marker, Position, Aktion oder ein „nicht geschossen“-
-   Vermerk, den ihr in der Runde selbst festhaltet (z. B. Chip neben der
-   Figur). Was nicht prüfbar ist, zählt nicht.
+   geheim genau ein Classified und schreibt es auf einen Zettel.
+   **Kein Chip auf Figur oder Ziel** — Chips verraten alles. Sobald die
+   Bedingung erfüllt ist, notiert die Seite auf demselben Zettel
+   **Runde, Figur und Aktion** (bei „nicht geschossen“ zusätzlich die
+   Runde ohne Schuss) und legt ihn wieder verdeckt an den Tischrand.
+   Aufgedeckt wird erst nach Runde 3; der **Gegner bestätigt** dann
+   anhand von Zettel, Spielfeld und Rundenverlauf, ob Runde, Figur und
+   Aktion stimmen. Was nicht so prüfbar ist, zählt nicht.
 7. **Auto-Player.** Die dritte Kraft — Ibarra, Braga, Hafenbehörde,
    Klinikleitung, Lizenzbüro — handelt am Ende von Runde 1 und 2 nach
    der Missionstabelle. Niemand steuert sie.
@@ -85,7 +87,7 @@ dem Zustandsblatt und spielt weiter.
   per CASEVAC gebracht, nicht geworfen.
 - **Zivilisten sind nie Ziel, Schild oder Druckmittel.** Wer in ihrer
   Nähe schießt, trägt Rufverlust und Belastung ein, auch wenn er trifft.
-- **Spezialisten** bedienen Konsolen, Akten und Cube-Behälter sicher:
+- **Spezialisten** bedienen Konsolen, Akten und Selins Bergungskoffer sicher:
   PanO Denis Adeyemi (Hacker); ALEPH Prisha Nair (Ärztin/Ingenieurin)
   und Milo Ferreira (Verbindung). Mara und Sela zählen nur dort als
   Spezialistinnen, wo die Mission es ausdrücklich sagt.
@@ -93,6 +95,14 @@ dem Zustandsblatt und spielt weiter.
   anderes sagt: Wer die Bedingung zuerst erfüllt beziehungsweise am
   Prüfzeitpunkt allein kontrolliert, hakt ab; das andere Team streicht
   das Ziel. Classified zählt je Seite getrennt.
+- **Verrat** ist nie nur eine Ansage: Er braucht eine **kurze Aktion
+  an dem in der Mission genannten Marker** und gibt dafür einen echten
+  Vorteil: **+3 auf einen WIP-Wurf in der nächsten Mission** (zählt zum
+  Maximum +6). Die Schuld mit Namen bleibt trotzdem auf dem
+  Zustandsblatt stehen und wird durch den Vorteil nicht gelöscht.
+- **Vorteile** sind je Mission benannt (zwei je Seite, siehe „am
+  Tisch“). Jeder gibt +3 auf einen passenden WIP-Wurf, höchstens +6
+  insgesamt; ohne benannten Vorteil würfelt man nackt.
 - **Punkte je Mission und Seite: Primärziele 3 + 3, Sekundärziele 2 + 2,
   Classified 1 — maximal 11 Zielpunkte.** Fünf Missionen ergeben
   5 × 11 = **55 Punkte Kampagnen-Maximum je Seite**, Classified
@@ -141,7 +151,10 @@ samt zugesagter Behandlung für Tomas. Ibarra hat schon unterschrieben.
 Braga nicht. Euer Auftrag: Hafenkonsole und Evakuierungsliste sichern,
 den verwundeten Hafenarbeiter herausholen und die Zivilisten am Tor in
 Sicherheit bringen, bevor die Linie zur Akte wird. Mara kämpft diese
-Mission noch als Fusilierin; die Rüstung kommt erst danach — und mit ihr
+Mission noch als Fusilierin; die Rüstung kommt erst danach — **das
+Missionsbuch verschiebt die Rüstung gegenüber dem Roman**, wo Mara sie
+schon in Akt 1 trägt, damit Mission 1 ohne ORC-Sonderregeln spielbar
+ist — und mit ihr
 die Frage, ob das Angebot Anerkennung ist oder die sauberste Art, eine
 unbequeme Offizierin dorthin zu stellen, wo man sie beobachten kann.
 
@@ -164,7 +177,7 @@ Sela nicht schreiben will und Milo schreiben muss.
 - ☐ PanO / ☐ ALEPH — **P2 Evakuierungsliste** (Datenkern) in Sicherheit
   bringen. — **3 Punkte**
 - ☐ PanO / ☐ ALEPH — **S1 Funkrelais** bis Ende Runde 3 halten
-  (Resilience). — **2 Punkte**
+ . — **2 Punkte**
 - ☐ PanO / ☐ ALEPH — **S2 Verwundeter Hafenarbeiter und zwei
   Zivilisten** am Tor in Sicherheit bringen (CASEVAC/CivEvac). —
   **2 Punkte**
@@ -181,8 +194,8 @@ Sela nicht schreiben will und Milo schreiben muss.
 | P2 Evakuierungsliste | jede Figur | aufnehmen und tragen | keiner | Ende Runde 3: Träger mit Liste in eigener Zone |
 | S1 Funkrelais | Spezialist | kurze Aktion, Basenkontakt, je Runde | W20 ≤ WIP | Ende jeder Runde Chip aufs Relais, wenn dein Team es kontrolliert; 2 Punkte bei Chips in mind. 2 Runden und Kontrolle am Ende von Runde 3 |
 | S2 Verwundeter + Zivilisten | jede Figur (max. 2 Zivilisten je Kontaktfigur) | mitnehmen (CASEVAC/CivEvac) | keiner | Ende Runde 3: Verwundeter und beide Zivilisten mit deiner Figur in deiner Zone |
-| Classified PanO: Sichtbar stehen | Mara | Runde 2 innerhalb 4″ um P1 beenden, in Runde 2 nicht schießen (Chip neben Mara) | keiner | Aufdecken: Chip liegt, Mara steht am Prüfzeitpunkt Runde 2 vermerkt auf dem Zustandsblatt |
-| Classified ALEPH: Befehl aufzeichnen | Sela oder DAK-7 | kurze Aktion an S1, Aufzeichnung sichern | W20 ≤ WIP (Sela 13) | Bei Erfolg, verdeckt bis Ende; Chip unter S1 als Beleg |
+| Classified PanO: Sichtbar stehen | Mara | Runde 2 innerhalb 4″ um P1 beenden, in Runde 2 nicht schießen | keiner | Aufdecken: Zettel nennt Runde 2, Mara und Aktion; Gegner bestätigt, dass sie in Runde 2 bei P1 stand und nicht schoss |
+| Classified ALEPH: Befehl aufzeichnen | Sela oder DAK-7 | kurze Aktion an S1, Aufzeichnung sichern | W20 ≤ WIP (Sela 13) | Bei Erfolg Runde, Figur und Aktion auf den Zettel; Gegner bestätigt am Ende |
 
 **Sonderregel — Verbündete:** In Runde 1 darf kein Team auf das andere
 schießen; wer es doch tut, verliert sein Classified und trägt Rufverlust
@@ -192,14 +205,20 @@ eingetragen.
 **Auto-Player:** Ende Runde 1 meldet die Hafenbehörde die Linie als
 „gesichert“, egal wie es steht: Alarm +1, wenn S2 noch am Tor steht.
 Ende Runde 2 trifft Ibarras Angebot ein (ORC-Versetzung, Tomas'
-Behandlung zugesagt): Mara darf es annehmen — dann zählt sie ab
-Mission 2 als ORC — oder ablehnen; beides eintragen, Bragas Warnung
-kommt erst in Mission 4. **Verrat:** Wer die Liste (P2) an Ibarra oder
-ans ALEPH-Audit übergibt statt sie zu sichern, bekommt die Punkte, aber
-die Namen darauf werden Ware: Alarm +1, Schuld mit Namen eintragen.
+Behandlung zugesagt): **Mara nimmt es an** — eine Ablehnen-Wahl gibt es
+nicht, Mission 2 bis 4 setzen die Rüstung voraus — und zählt ab
+Mission 2 als ORC. Eintragen; Bragas Warnung kommt erst in Mission 4.
+**Verrat:** Kurze Aktion am P2-Marker, Liste an Ibarra oder ans
+ALEPH-Audit übergeben statt sie zu sichern: Punkte und +3 auf einen
+WIP-Wurf in Mission 2, aber die Namen darauf werden Ware: Alarm +1,
+Schuld mit Namen eintragen.
 
-**Ausgang eintragen:** Alarm, Ruf PanO/ALEPH, ob Mara die Rüstung
-angenommen hat, Beziehung Mara–Sela, Namen aller Gefallenen.
+**Vorteile:** PanO: Denis' Papierbuch, Maras Gespräch mit dem
+Hafenarbeiter. ALEPH: Milos Hafenrecht, DAK-7s Aufzeichnung. Je +3
+auf einen passenden WIP-Wurf.
+
+**Ausgang eintragen:** Alarm, Ruf PanO/ALEPH, Mara hat die Rüstung
+angenommen, Beziehung Mara–Sela, Namen aller Gefallenen.
 
 ---
 
@@ -243,7 +262,7 @@ kein Zielpunkt bezahlt.
 - ☐ PanO / ☐ ALEPH — **P2 Medikamentenbehälter** in Sicherheit
   bringen. — **3 Punkte**
 - ☐ PanO / ☐ ALEPH — **S1 Sauerstoffversorgung** bis Ende Runde 3
-  funktionsfähig halten (Resilience). — **2 Punkte**
+  funktionsfähig halten. — **2 Punkte**
 - ☐ PanO / ☐ ALEPH — **S2 Mutter und Kind** hinter der engen Tür
   herausbringen (CivEvac). — **2 Punkte**
 - ☐ **Classified, geheim, 1 Punkt.**
@@ -258,8 +277,8 @@ kein Zielpunkt bezahlt.
 | P2 Medikamentenbehälter | jede Figur außer Mara in ORC-Rüstung | aufnehmen und tragen | keiner | Ende Runde 3: Träger in eigener Zone |
 | S1 Sauerstoffversorgung | Spezialist | kurze Aktion, Basenkontakt, je Runde | W20 ≤ WIP | Chips in mind. 2 Runden und Kontrolle am Ende von Runde 3 |
 | S2 Mutter und Kind | jede Figur außer Mara in ORC-Rüstung und außer DAK-7 | durch die enge Tür mitnehmen (CivEvac) | keiner | Ende Runde 3: Mutter und Kind mit deiner Figur in deiner Zone |
-| Classified PanO: Nachricht an June | Lina | kurze Aktion am Klinikterminal (bei P1), Nachricht senden, in dieser Runde nicht schießen (Chip neben Lina) | W20 ≤ WIP 12 | Bei Erfolg, verdeckt bis Ende; Chip und Rundenvermerk als Beleg |
-| Classified ALEPH: Warteliste kopieren, nichts löschen | Prisha | zweite kurze Aktion an P1, unabhängig davon, wem P1 gehört | W20 ≤ WIP | Bei Erfolg, verdeckt bis Ende; zweiter Chip auf P1 als Beleg |
+| Classified PanO: Nachricht an June | Lina | kurze Aktion am Klinikterminal (bei P1), Nachricht senden, in dieser Runde nicht schießen | W20 ≤ WIP 12 | Bei Erfolg Runde, Lina und Aktion auf den Zettel; Gegner bestätigt am Ende |
+| Classified ALEPH: Warteliste kopieren, nichts löschen | Prisha | zweite kurze Aktion an P1, unabhängig davon, wem P1 gehört | W20 ≤ WIP | Bei Erfolg, verdeckt bis Ende; Runde, Prisha und Aktion auf dem Zettel; Gegner bestätigt am Ende |
 
 **Sonderregeln — die Rüstung:** Mara in ORC-Rüstung kann die enge Tür
 (Marker S2) nicht passieren, P2 und S2 nicht tragen/begleiten und gilt
@@ -274,9 +293,13 @@ Funk): Wer die Triage-Liste löscht oder verkauft, verliert S1
 automatisch — die Versorgung bricht zusammen. Ende Runde 2 taucht das
 erste Verratszeichen auf: Tomas' Behandlungszusage trägt ein Datum, das
 vor Maras Unterschrift liegt. Eintragen, wer es bemerkt (Denis oder
-Milo). **Verrat:** P1 an Ibarra oder ans Audit geben bringt die Punkte
-und kostet die Klinik ihr Vertrauen: Selin hilft in Mission 3 nur noch
-Verwundeten, nicht euch.
+Milo). **Verrat:** Kurze Aktion am P1-Marker, P1 an Ibarra oder ans Audit
+geben: Punkte und +3 auf einen WIP-Wurf in Mission 3, aber es kostet
+die Klinik ihr Vertrauen: Selin hilft in Mission 3 nur noch
+Verwundeten, nicht euch; Schuld mit Namen eintragen.
+
+**Vorteile:** PanO: Selins Funk-Triage, Lina kennt den Flur. ALEPH:
+Prishas Klinikakte, Milos Türplan. Je +3 auf einen passenden WIP-Wurf.
 
 **Ausgang eintragen:** Alarm, Ruf Klinik/ALEPH/PanO, Linas Nachricht
 (gesendet oder nicht), Tomas' Listenstand, Beziehung Mara–Selin.
@@ -302,7 +325,7 @@ Lina liegt an der Linie, Denis hat es gesehen, Mara steht in der
 Rüstung, die sie sichtbar macht und ihre Hände zu grob für alles, was
 jetzt zählt. Zwei Entscheidungen, nicht eine: erst die über Lina, dann
 die über ihren Cube — für Familie und June retten, ohne Lizenz nur
-gespeichert, nicht zurückgeholt. Euer Auftrag am Tisch: Cube-Behälter
+gespeichert, nicht zurückgeholt. Euer Auftrag am Tisch: Selins Bergungskoffer
 und Lina selbst in Sicherheit bringen, den Befehl als Aufzeichnung
 sichern, damit er nicht zur Behauptung wird, und June erreichen, bevor
 es eine Akte tut. Mara unterschreibt in dieser Mission nichts. Das ist
@@ -321,7 +344,7 @@ entscheidet sich für die Rechnung, die sie June ins Gesicht sagen kann.
 
 ## Ziele und Zielpunkte
 
-- ☐ PanO / ☐ ALEPH — **P1 Cube-Behälter (Lina Park)** in Sicherheit
+- ☐ PanO / ☐ ALEPH — **P1 Selins Bergungskoffer** (leer, versiegelt; Linas Cube steckt noch in ihr) in Sicherheit
   bringen. — **3 Punkte**
 - ☐ PanO / ☐ ALEPH — **P2 Lina Park versorgen und per CASEVAC in
   Sicherheit bringen.** — **3 Punkte**
@@ -337,17 +360,21 @@ entscheidet sich für die Rechnung, die sie June ins Gesicht sagen kann.
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt wann |
 |---|---|---|---|---|
-| P1 Cube-Behälter | jede Figur außer Mara in ORC-Rüstung | aufnehmen und tragen | keiner | Ende Runde 3: Träger in eigener Zone; Behälter unversehrt: Siegel-Chip liegt noch auf P1 |
+| P1 Selins Bergungskoffer | jede Figur außer Mara in ORC-Rüstung | aufnehmen und tragen | keiner | Ende Runde 3: Träger in eigener Zone; Koffer unversehrt und Siegel ungebrochen (Chip auf P1) |
 | P2 Lina versorgen + CASEVAC | Prisha oder Denis (Versorgung), danach jede Figur (CASEVAC) | kurze Aktion Basenkontakt bei Lina, dann mitnehmen | W20 ≤ WIP für die Versorgung | Ende Runde 3: Lina versorgt (Chip) und mit deiner Figur in deiner Zone |
 | S1 Befehlsaufzeichnung | Spezialist (Denis / Milo, Prisha) | kurze Aktion, Basenkontakt | W20 ≤ WIP | Sofort bei Erfolg, nur erstes Team; Chip auf S1 |
-| S2 June erreichen | Mara, Denis oder Milo | kurze Aktion am Terminal, in dieser Runde nicht schießen (Chip) | W20 ≤ WIP (Mara/Denis 12) | Bei Erfolg, verdeckt bis Aufdecken nicht nötig — Chip auf S2, sofort abhaken |
-| Classified PanO: Bei Lina bleiben | Mara | eine volle Runde in Basenkontakt zu Lina beenden und in dieser Runde nicht schießen (Chip neben Mara, Runde notieren) | keiner | Aufdecken: Chip und Rundenvermerk auf dem Zustandsblatt |
-| Classified ALEPH: Cube dem Markt entziehen | Sela oder Prisha | kurze Aktion an P1, Siegel setzen, bevor P1 aufgenommen wird | W20 ≤ WIP (Sela 13) | Bei Erfolg, verdeckt bis Ende; Siegel-Chip unter P1 als Beleg |
+| S2 June erreichen | Mara, Denis oder Milo | kurze Aktion am Terminal, in dieser Runde nicht schießen | W20 ≤ WIP (Mara/Denis 12) | Sofort bei Erfolg abhaken, Chip auf S2 |
+| Classified PanO: Bei Lina bleiben | Mara | eine volle Runde in Basenkontakt zu Lina beenden und in dieser Runde nicht schießen | keiner | Aufdecken: Zettel nennt Runde, Mara und Aktion; Gegner bestätigt |
+| Classified ALEPH: Koffer dem Markt entziehen | Sela oder Prisha | kurze Aktion an P1, Selins Siegel prüfen und eigenes Siegel setzen, bevor P1 aufgenommen wird | W20 ≤ WIP (Sela 13) | Bei Erfolg Runde, Figur und Aktion auf den Zettel; Gegner bestätigt am Ende |
 
 **Sonderregeln:** Lina ist Verwundete, nie Ziel; wer auf ihren Träger
 schießt, verliert sein Classified und trägt Rufverlust ein. Mara in
 ORC-Rüstung kann P1 nicht tragen — die Rüstung, die sie schützt, macht
-ihre Hände unbrauchbar für das Einzige, was von Lina bleibt. Denis sah
+ihre Hände zu grob für Selins versiegelten Bergungskoffer. **Startlage:**
+Linas Cube steckt zu Beginn in Lina am P2-Marker; der leere, versiegelte
+Bergungskoffer steht am P1-Marker. Erst nach Versorgung und Mission wird
+der Cube medizinisch in den Koffer überführt — am Tisch wird kein Cube
+aus Lina genommen und keiner getrennt von ihr getragen. Denis sah
 alles: Wenn PanO S1 sichert, zählt Denis' Papierbuch als Vorteil (+3)
 für S2 in dieser Mission; wenn ALEPH S1 sichert, zählt Milos Bericht
 als Vorteil (+3) für P1 in Mission 4. Je Seite höchstens dieser eine
@@ -356,10 +383,14 @@ Vorteil aus Mission 3, zusätzlich zu den allgemeinen Regeln.
 **Auto-Player:** Ende Runde 1 kommt der Befehl über Funk noch einmal,
 schriftlich: Cube vor Person. Wer ihn befolgt und P2 liegen lässt,
 trägt es ein — mit Namen. Ende Runde 2 meldet sich ein Lizenzhändler
-über die Linie und bietet Geld für P1; wer annimmt, bekommt keine
-Punkte für P1, sondern eine Schuld. **Verrat:** Aufzeichnung (S1) an
-Ibarra geben löscht den Befehl aus der Akte und Denis aus dem Schutz
-seiner Vorgesetzten — das ist der Preis, den Mission 4 einfordert.
+über die Linie und bietet Geld für P1 (Koffer samt späterem Cube); wer annimmt, bekommt keine
+Punkte für P1, sondern eine Schuld. **Verrat:** Kurze Aktion am S1-Marker, Aufzeichnung an Ibarra geben:
++3 auf einen WIP-Wurf in Mission 4, aber es löscht den Befehl aus der
+Akte und Denis aus dem Schutz seiner Vorgesetzten — Schuld mit Namen
+tragen, das ist der Preis, den Mission 4 einfordert.
+
+**Vorteile:** PanO: Denis hat es gesehen, Junes Nachricht. ALEPH:
+Prishas Versorgung, Milos Bericht. Je +3 auf einen passenden WIP-Wurf.
 
 **Ausgang (Roman-Default):** Lina stirbt, Mara trifft beide
 Entscheidungen, der Cube wird für Familie und June gerettet und ohne
@@ -384,8 +415,7 @@ langsam, weil sie warnen wollte und zu spät war. Die Kündigung kostet
 Tomas die Behandlung und Denis den Schutz seiner Akte; beides steht in
 diesem Büro, in Schränken, auf der Mittellinie. Mara kündigt ohne großen
 Satz. Dann greift jemand das Büro an, und sie darf niemanden mehr
-befehlen — Denis führt, Mara steht daneben in einer Rüstung, die ihr
-nicht mehr gehört. Euer Auftrag: Unterschriftenakte und Denis' Akte
+befehlen — Denis führt, Mara steht daneben in einer Rüstung, ohne Rang. Euer Auftrag: Unterschriftenakte und Denis' Akte
 sichern, Tomas' Behandlungszusage als Dokument herausholen und die
 Büroangestellte als Zeugin in Sicherheit bringen.
 
@@ -424,25 +454,36 @@ PanO fallen lässt.
 | P2 Denis' Akte | jede Figur | aufnehmen und tragen | keiner | Ende Runde 3: Träger in eigener Zone |
 | S1 Behandlungszusage | jede Figur | aufnehmen und tragen | keiner | Ende Runde 3: Träger in eigener Zone |
 | S2 Zeugin | jede Figur | mitnehmen (CivEvac) | keiner | Ende Runde 3: Zeugin mit deiner Figur in deiner Zone |
-| Classified PanO: Nicht unterschreiben | Mara | in Basenkontakt zu P1 eine kurze Aktion „Verweigerung“ ansagen und Verweigerungs-Chip verdeckt unter P1 legen, in dieser Runde nicht schießen | keiner | Aufdecken: Chip liegt unter P1, Runde auf dem Zustandsblatt vermerkt |
-| Classified ALEPH: Bericht ohne Namen | Milo | kurze Aktion an P1 oder P2, Bericht senden, in dieser Runde nicht schießen (Chip neben Milo) | W20 ≤ WIP | Bei Erfolg, verdeckt bis Ende; Chip und Rundenvermerk als Beleg |
+| Classified PanO: Nicht unterschreiben | Mara | in Basenkontakt zu P1 eine kurze Aktion „Verweigerung“ ansagen und in dieser Runde nicht schießen | keiner | Aufdecken: Zettel nennt Runde, Mara und Aktion; Gegner bestätigt |
+| Classified ALEPH: Bericht mit Namen senden | Milo | kurze Aktion an P1 oder P2, Bericht mit den Namen der Betroffenen senden, in dieser Runde nicht schießen | W20 ≤ WIP | Bei Erfolg Runde, Milo und Aktion auf den Zettel; Gegner bestätigt am Ende |
 
 **Sonderregel — Kündigung:** Sobald P1 zum ersten Mal geöffnet wird
 (erfolgreicher Wurf eines der beiden Teams), kündigt Mara am Ende
-dieser Runde: Ab der nächsten Runde gibt sie keinen Lieutenant-Befehl
-mehr, Denis führt das PanO-Team. Das gilt auch, wenn ALEPH P1 öffnet —
-die Wahrheit kündigt für sie mit. Mara darf weiter kämpfen, aber
-niemand muss ihr gehorchen; Befehle an sie sind Bitten.
+dieser Runde. **Misslingen alle Würfe auf P1, kündigt sie spätestens
+am Ende von Runde 2** — sie ist in Mission 5 in jedem Fall Zivilistin.
+Ab der nächsten Runde gibt sie keinen Lieutenant-Befehl mehr, **Denis
+übernimmt die Führung, die Orders des PanO-Teams bleiben unverändert**
+(kein Order-Verlust durch die Kündigung). Das gilt auch, wenn ALEPH P1
+öffnet — die Wahrheit kündigt für sie mit. Mara darf weiter kämpfen,
+aber niemand muss ihr gehorchen; Befehle an sie sind Bitten.
 
 **Auto-Player:** Ende Runde 1 meldet Braga sich über Funk und warnt —
 zu spät für die Unterschrift, rechtzeitig für die Zeugin: S2 darf in
 Runde 2 einmal zusätzlich bewegt werden, wenn ein Team sie begleitet.
-Ende Runde 2 beginnt der Angriff aufs Büro: Alarm +1. Wer P2 trägt und
+Ende Runde 2 beginnt der Angriff aufs Büro: **nur Alarm +1, keine
+Angreifer-Figuren, keine Angreifer-Profile und keine Schüsse des
+Auto-Players** — der Angriff ist Druck von außen, kein drittes Team.
+Wer P2 trägt und
 keine eigene handlungsfähige Figur innerhalb von 4″/10 cm hat, muss P2
 am Ort fallen lassen (Marker bleibt dort, kein Trefferwurf des
-Auto-Players). **Verrat:** P1 an Ibarra zurückgeben löscht den
-Test aus der Akte und Tomas aus der Behandlung — Punkte ja, Preis
-eingetragen, Beziehung Mara–Ibarra beendet.
+Auto-Players). **Verrat:** Kurze Aktion am P1-Marker, P1 an Ibarra zurückgeben:
+Punkte und +3 auf einen WIP-Wurf in Mission 5, aber es löscht den Test
+aus der Akte und Tomas aus der Behandlung — Schuld mit Namen
+tragen, Beziehung Mara–Ibarra beendet.
+
+**Vorteile:** PanO: Bragas Warnung, Denis kennt seine Akte. ALEPH:
+Milos Bericht aus Mission 3, Prisha beruhigt die Zeugin. Je +3 auf
+einen passenden WIP-Wurf.
 
 **Ausgang eintragen:** Mara ist Zivilistin, Tomas' Behandlung gestrichen
 oder gerettet (S1), Denis' Akte sicher oder offen, Zeugin lebt und kann
@@ -464,15 +505,17 @@ Befehlsschutz. Was sie kann, ist das, was sie in Band 1 mit Händen und
 Stimme tat: hingehen, Namen sagen, jemanden herausreden, wo Feuer
 versagt. June wartet am Tor, Linas Cube soll zu ihr und zur Familie,
 nicht in ein Archiv und nicht auf einen Markt. Euer Auftrag: Tor
-halten, Cube an June übergeben, Zivilisten herausbringen, das
-Waffenstillstandssignal senden, bevor die Linie endgültig kippt. Mara
+halten, Cube an June übergeben, Zivilisten herausbringen, den
+Kanal zu Ruis Schwester öffnen, bevor die Linie endgültig kippt. Mara
 ist in dieser Mission keine Spielfigur mit Waffe, sondern eine
 Zivilistin mit einer Stimme — und das ist keine Schwäche, das ist die
 Mission.
 
 ## Briefing ALEPH SSS
 
-Sela macht Mara ein faires Angebot, und sie meint es fair: Schutz,
+Im ALEPH-Roman heißt der junge Mann an der Linie **Rui Tavares** und
+seine Schwester **Ana**; am Tisch ist es derselbe S1-Marker wie PanOs
+Rui Correia und seine Schwester. Sela macht Mara ein faires Angebot, und sie meint es fair: Schutz,
 Arbeit, ein Weg zur Cube-Lizenz für Lina — ohne die Lüge, die PanO ihr
 verkauft hat. Ihr Team hält dieselbe Linie, sichert dasselbe Tor,
 denselben Cube, dieselben Zivilisten, weil die Angreifer keine
@@ -491,8 +534,8 @@ noch das andere — sie will, dass Mara geht und leben kann.
   **3 Punkte**
 - ☐ PanO / ☐ ALEPH — **S1 Rui Correia und seine Schwester** an der Linie in Sicherheit
   bringen (CivEvac). — **2 Punkte**
-- ☐ PanO / ☐ ALEPH — **S2 Waffenstillstandssignal** senden
-  (Funkkonsole). — **2 Punkte**
+- ☐ PanO / ☐ ALEPH — **S2 Kanal zu Ruis Schwester öffnen**
+  (Funkkonsole; ALEPH: zu Ana Tavares). — **2 Punkte**
 - ☐ **Classified, geheim, 1 Punkt.**
 
 **Gesamt: maximal 11 Zielpunkte je Seite (6 + 4 + 1).**
@@ -504,9 +547,18 @@ noch das andere — sie will, dass Mara geht und leben kann.
 | P1 Evakuierungstor | jede bewaffnete Figur (nicht Mara) | Stellung halten | keiner | Ende Runde 3: dein Team kontrolliert P1 |
 | P2 Cube an June | jede Figur trägt; Übergabe in Basenkontakt zu June | aufnehmen, tragen, übergeben | keiner | Ende Runde 3: June hat den Cube (Chip bei June) und ist mit der übergebenden Figur in deren Zone — nur das übergebende Team zählt P2 |
 | S1 Rui Correia + Schwester | jede Figur (max. 2 je Kontaktfigur); Mara kann Rui per Gespräch lösen | Gespräch mit Rui (Mara) oder mitnehmen (CivEvac) | W20 ≤ WIP 12 nur für Maras Gespräch, sonst keiner | Ende Runde 3: Rui und seine Schwester mit deiner Figur in deiner Zone; Maras gelungenes Gespräch zählt als Kontakt für beide |
-| S2 Waffenstillstandssignal | Spezialist (Denis / Milo, Prisha) oder Mara (Gespräch) | kurze Aktion, Basenkontakt | W20 ≤ WIP (Mara 12) | Sofort bei Erfolg, nur erstes Team; Chip auf S2 |
-| Classified PanO: Herausreden statt schießen | Mara | kurze Aktion „Gespräch“ in Basenkontakt zu Rui Correia (S1), und PanO schießt in dieser Runde nicht (Chip neben Mara, Runde notieren) | W20 ≤ WIP 12 | Aufdecken: Chip, Rundenvermerk und „kein PanO-Schuss“ vom Gegner bestätigt |
-| Classified ALEPH: Faires Angebot übergeben | Sela | kurze Aktion in Basenkontakt zu Mara oder June, in dieser Runde nicht schießen (Chip neben Sela) | W20 ≤ WIP 13 | Aufdecken: Chip und Rundenvermerk; Mara/June am Prüfzeitpunkt vermerkt |
+| S2 Kanal zu Ruis Schwester öffnen | Spezialist (Denis / Milo, Prisha) oder Mara (Gespräch) | kurze Aktion an der Funkkonsole, Schwester erreichen und Weg ansagen | W20 ≤ WIP (Mara 12) | Sofort bei Erfolg, nur erstes Team; Chip auf S2. Die Schwester weiß dann, wohin sie laufen muss |
+| Classified PanO: Herausreden statt schießen | Mara | kurze Aktion „Gespräch“ in Basenkontakt zu Rui Correia (S1), und PanO schießt in dieser Runde nicht | W20 ≤ WIP 12 | Aufdecken: Zettel nennt Runde, Mara und Aktion; Gegner bestätigt auch „kein PanO-Schuss“ |
+| Classified ALEPH: Faires Angebot übergeben | Sela | kurze Aktion in Basenkontakt zu Mara oder June, in dieser Runde nicht schießen | W20 ≤ WIP 13 | Aufdecken: Zettel nennt Runde, Sela, Aktion und Mara/June; Gegner bestätigt am Ende |
+
+**Mara zusätzlich:** Unter **beide PanO-Listen (150 und 300 Punkte)**
+gilt: **Mara zusätzlich, 0 Punkte, keine Order** — sie steht in keiner
+Liste, erzeugt keinen Befehl und zählt nicht zu Punkten oder SWC.
+**Bewegung 10–10** (zwei Bewegungen zu je 4″/10 cm). Bewegt wird sie,
+indem PanO **einen beliebigen eigenen Befehl für sie ausgibt**; mit
+diesem Befehl darf sie nur bewegen und/oder eine Gesprächs-Aktion
+machen (S1, S2, Classified), nicht schießen. So kann sie S2 und ihr
+Classified erfüllen, obwohl sie in keiner Liste steht.
 
 **Sonderregeln — Zivilistin:** Mara hat keinen Lieutenant-Befehl, keine
 Rüstung und keine Waffe am Tisch; sie bewegt sich wie eine Zivilistin,
@@ -517,15 +569,25 @@ Zivilistin, nie Ziel; sie bleibt am Tor (P1/P2-Bereich), bis der Cube
 übergeben ist. Nach der Übergabe begleitet sie die übergebende Figur
 wie eine Zivilistin (CivEvac) in deren Zone; erst dort ist P2 erfüllt.
 
-**Auto-Player:** Ende Runde 1 greifen die Angreifer die Linie an: Alarm
-+1, wenn P1 von keinem Team kontrolliert wird. Ende Runde 2 kommt
+**Auto-Player:** Ende Runde 1 greifen die Angreifer die Linie an:
+**nur Alarm +1, wenn P1 von keinem Team kontrolliert wird — keine
+Angreifer-Figuren, keine Angreifer-Profile, keine Schüsse des
+Auto-Players.** Der Endkampf ist Druck auf die Linie, kein drittes Team.
+**Startlage Cube:** Linas Cube liegt zu Beginn im versiegelten
+Bergungskoffer am P2-Marker auf der Mittellinie; June wartet am
+Evakuierungstor (P1). Ende Runde 2 kommt
 Bragas letzte Nachricht — kein Befehl, eine Entschuldigung mit Akten-
-zeichen; wer S2 schon gesendet hat, darf einen Zivilisten (S1) einmal
-zusätzlich bewegen. **Verrat:** Den Cube statt an June ans Archiv oder
-an den Markt geben bringt keine Punkte für P2, sondern eine Schuld, die
-Band 5 einfordert: die Lizenzfrage.
+zeichen; wer S2 schon geöffnet hat, darf einen Zivilisten (S1) einmal
+zusätzlich bewegen. **Verrat:** Kurze Aktion am P2-Marker, den Cube statt an June ans Archiv
+oder an den Markt geben: keine Punkte für P2, aber +3 auf einen
+WIP-Wurf in Band 5, Mission 1 — und eine Schuld mit Namen, die Band 5
+einfordert: die Lizenzfrage.
 
-**Ausgang eintragen:** Ob Rui Correia lebend herauskam, ob June den
+**Vorteile:** PanO: Maras Gespräch mit Rui, Denis' Torplan. ALEPH:
+Selas faires Angebot, DAK-7 deckt June. Je +3 auf einen passenden
+WIP-Wurf.
+
+**Ausgang eintragen:** Ob Rui Correia (ALEPH: Rui Tavares) lebend herauskam, ob June den
 Cube hat, ob Mara Selas Angebot geprüft hat und welche Namen auf der
 Gedenkliste stehen. Die Marke ihres Vaters bleibt bei Mara; was June
 als Andenken bekommt, entscheidet der Roman, nicht ein Zielpunkt.
@@ -534,12 +596,14 @@ als Andenken bekommt, entscheidet der Roman, nicht ein Zielpunkt.
 
 # Anhang: Marker und Zustandsblatt
 
-**Marker je Mission:** P1, P2, S1, S2 auf der Mittellinie (siehe SVG; Mission 5 S1 = Rui Correia und seine Schwester, auch wenn die Karte allgemein „Zwei Zivilisten“ sagt),
-dazu Zivilisten-/Verwundeten-Marker mit Namen, Chips für gelungene
-Würfe, Runden-Chips für Resilience-Ziele, ein verdeckter Zettel je
-Classified. Marker mit Namen stellen, nicht als Dekoration.
+**Marker je Mission:** P1, P2, S1, S2 auf der Mittellinie (siehe SVG;
+Mission 5 S1 = Rui Correia und seine Schwester, ALEPH: Rui Tavares und
+Ana), dazu Zivilisten-/Verwundeten-Marker mit Namen, Chips für
+gelungene Würfe und Halteziele, ein verdeckter Zettel je Classified
+mit Runde, Figur und Aktion. Marker mit Namen stellen, nicht als
+Dekoration.
 
-**Nach jeder Mission eintragen:** Alarmstufe 0–3; Ruf je Fraktion (PanO,
+**Nach jeder Mission eintragen:** Alarmstufe 1–3; Ruf je Fraktion (PanO,
 ALEPH SSS, Klinik/Hafen); Schulden und Verrat mit Namen; Beziehungen
 (Mara–Sela, Mara–Tomas, Mara–Selin, Denis–Aisha, Lina–June, Milo–Familie);
 psychische Belastung; Andenken und Gedenkliste. Zustand geht in die
@@ -551,12 +615,23 @@ Rückkehr; Mara Zivilistin, Selas Angebot offen.
 Je Mission maximal 11 Punkte je Seite, über fünf Missionen maximal 55.
 Aber die Kampagne entscheidet nicht nur die Summe:
 
-- **Vorschrift:** Punkte ohne Namen — Akten gesichert, Menschen verloren.
-  Ibarra ist zufrieden. Niemand sonst.
-- **Preis:** Ziele erreicht, Rechnung eingetragen, Schulden offen.
-- **Befehl:** Eine Seite führt, die andere gehorcht — oder kündigt.
-- **Namen:** Zivilisten leben, Cube bei June, Aufzeichnung erhalten,
-  Gedenkliste vollständig. Das ist der Sieg, den dieses Buch meint.
+Prüfbar in dieser Reihenfolge — die erste erfüllte Bedingung gilt:
+
+- **Namen:** P2 Mission 5 erfüllt (Cube bei June) **und** S1 Mission 3
+  erfüllt (Aufzeichnung erhalten) **und** mindestens drei der
+  Zivilisten-Ziele (S2 Mission 1, S2 Mission 2, S2 Mission 4, S1
+  Mission 5) erfüllt **und** Gedenkliste vollständig (jeder Gefallene
+  mit Namen eingetragen). Das ist der Sieg, den dieses Buch meint.
+- **Befehl:** Eine Seite hat mindestens 11 Punkte mehr als die andere
+  **und** Maras Kündigung ist eingetragen (Mission 4). Eine Seite
+  führt, die andere gehorcht — oder kündigt.
+- **Preis:** Mindestens 22 Punkte **und** mindestens eine Schuld mit
+  Namen noch offen. Ziele erreicht, Rechnung eingetragen.
+- **Vorschrift:** Mindestens 33 Punkte, aber die Bedingungen für Namen
+  nicht erfüllt — Akten gesichert, Menschen verloren. Ibarra ist
+  zufrieden. Niemand sonst.
+- Erfüllt keine Seite eine Bedingung, gilt **Preis** mit offener
+  Rechnung: eintragen, was fehlt.
 
 **Schlusswort:** Mara bekam die Rüstung, weil Tomas eine Behandlung
 brauchte. Sie gab sie zurück, weil Lina einen Namen hatte. Dazwischen
