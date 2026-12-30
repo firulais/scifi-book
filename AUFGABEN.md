@@ -35,7 +35,7 @@ Stand 2026-12-30.
 - [x] Handy-Menü nach Entwurf umgesetzt.
 - [x] Startseite neu nach Entwurf.
 - [x] Interne Notizen aus den Webseiten entfernt.
-- [ ] Stimmungsbilder Band 4 und 5: 873 fehlen, Muse erzeugt sie (`ANWEISUNG-MUSE-BILDER-BAND45.md`), danach prüft Claude und blendet sie ein.
+- [ ] Stimmungsbilder Band 4 und 5: 748 fehlen, Muse erzeugt sie (`ANWEISUNG-MUSE-BILDER-BAND45.md`), danach prüft Claude und blendet sie ein.
 
 ## Spielkarten (30.12.2026)
 
