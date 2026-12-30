@@ -7,6 +7,10 @@ Stand 2026-12-30.
 - [x] Gegenseite Band 2 und 3: Text fertig, im Web.
 - [ ] Muse: Stimmungsbilder zur Gegenseite (GX.02, 540 offen). Figuren (GX.01) erledigt.
 
+## Sammelliste kleine Änderungen
+
+- [ ] K1 bis K3: `KONZEPT-KLEINE-AENDERUNGEN.md`. Umsetzen erst auf Rinaldos ausdrückliches Wort.
+
 ## Offen bei Rinaldo
 
 - [ ] Audio: wohin? (Empfehlung Cloudflare R2, `KONZEPT-REPO-PAGES-GROESSE.md` RG-03). Bis dahin nichts Großes mehr nach docs/.
