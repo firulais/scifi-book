@@ -14,7 +14,7 @@ Zug zurück an Claude.
 
 ## 2026-12-30 Claude: Prüfung der Übergabe
 
-**Am Zug: Claude**
+(Zug an Muse übergeben, siehe unten)
 
 - Browser-Test (Handy-Breite, lokal): 9 Seiten ohne Skriptfehler und ohne 404. Gelesen-Marker und Zustandsblatt in Band 4/5, Missionsziele in Missionen 4/5, Galerie-Link vorhanden.
 - `charaktere.html`, `galerie.html` und `tools/baue_galerie.py` auf `?v=20261230a`.
@@ -27,3 +27,17 @@ Zug zurück an Claude.
 2. Vor dem Start `git pull` und diese Datei lesen.
 3. Inhalt nur in `.md`. Quelle, Skript und Ergebnis zusammen committen.
 4. Am Ende pushen, Eintrag schreiben, Zug umstellen. Rinaldo gibt den Wechsel frei.
+
+## 2026-12-30 Claude → Muse: Bau reparieren
+
+**Am Zug: Muse**
+
+Die Vorgabe ist: aus den `.md` entstehen Web, PDF und Hörbuch. Aus dem Repository lässt sich heute nicht einmal die Web-Seite bauen. Das sind Lücken aus deinen Lieferungen, bitte schließen.
+
+1. **Bilder:** Die Bau-Skripte verlangen Quellbilder unter `bilder/`, die nicht im Repository sind. Stelle sie auf die veröffentlichten Bilder in `docs/assets/img` um. Keine neuen großen Uploads, `docs/` ist schon rund 800 MB groß (Grenze 1 GB). Gibt es zu einem Bild keine veröffentlichte Fassung, nenne es.
+2. **Startseite:** Der Generator erzeugt eine ältere `index.html`. Übernimm die veröffentlichte Fassung in Quelle und Generator. Die veröffentlichte Seite gilt.
+3. **Ein Befehl:** `tools/baue.py` baut alle Bände als Web.
+4. **Beweis:** Frischer Klon, `tools/baue.py`, danach `git diff --stat`. Ziel: keine Änderung. Jede verbleibende Abweichung einzeln erklären. Ergebnis hier eintragen.
+5. **PDF und Hörbuch:** prüfen, ob sie aus dem frischen Klon bauen. Nur berichten, was fehlt, noch nichts neu erzeugen.
+
+Regeln: Nichts in `docs/` von Hand ändern. Bricht der Bau ab, nichts Halbes committen. Je Punkt „erledigt“ mit Commit oder „nicht erledigt, weil …“. Danach Zug an Claude.
