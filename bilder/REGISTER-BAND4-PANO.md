@@ -2980,3 +2980,749 @@ Prompt wörtlich:
 > Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Szenenbild 1600x760, ganze Körper von Kopf bis Fuß mit Rand, keine abgeschnittenen Beine, ganze Köpfe. Identität nur aus den Referenzen: erste Referenz Mara Voss, 34, lange dunkle Haare im Zopf, schwarze schwere ORC-Rüstung, Helm ab; zweite Referenz June, erwachsene Frau, lange wellige braune Haare, orange Hibiskusblüte, creme-orange-türkise Jacke; dritte Referenz Denis Adeyemi, 41, dunkle Haut, grau meliertes Kurzhaar, grauer Bart, blau-weiße Jacke; vierte Referenz Selin, erwachsene Frau und Ärztin, lange dunkle Locken offen, Hibiskusblüte im Haar, weißer Arztmantel mit türkis-orangen Details. Szene am Morgen: ruhiger Trauerzug auf einer futuristischen Hafenpromenade Richtung Meer, goldenes Morgenlicht, Wind. Mara geht vorne, June hält eine kleine glatte Kapsel an ihrer Brust, Denis trägt ein geschlossenes blankes Buch, Selin geht ruhig daneben. Zwischen ihnen schwebt eine Trage, vollständig mit schlichter grauer Decke zugedeckt, keine Person sichtbar, kein Gesicht, keine lebende Lina. Nur diese vier Personen. Kein Halstuch, kein buntes Tuch in irgendeiner Hand, keine Waffe in Händen. Absolut keine Schrift, keine Buchstaben, keine Zahlen, keine Pseudo-Schrift, keine Logos, keine Schilder, keine Abzeichen.
 Prüfung (Bild angesehen): Ja. Mara vorne schwarze ORC, June Kapsel an Brust, Denis geschlossenes blankes Buch, Selin Frau/Ärztin weißer Mantel türkis-orange, zugedeckte Schwebetrage ohne Gesicht, Morgen Hafenpromenade, ganze Köpfe/Beine, keine Schrift/Logos/Tuch, keine lebende Lina. Tomas/Ibarra/Braga/Sela nicht gezeigt (im Text nur metaphorisch/fern).
 Restfehler: keiner erkennbar.
+
+
+---
+
+## Akt 4 neu 2026-12-30 (45 Bilder)
+
+# Register Band 4 PanO Akt 4 — neu erzeugt 2026-12-30
+
+45 Bilder: 170, 171, 172, 173, 174, 176, 177, 178, 179, 180, 183, 184, 185, 186, 188, 189, 190, 191, 192, 194, 195, 196, 197, 198, 200, 201, 202, 203, 204, 206, 207, 208, 209, 210, 212, 213, 214, 215, 216, 218, 219, 220, 221, 222, 223
+Quelle bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp 1600x760, Web web/band4-pano-abschnitt-NNN.webp 800x380. Kein Kontaktbogen, nichts hochgeladen.
+
+---
+
+# Register-Fragment Band 4 PanO Akt 4, §170–173
+
+Manuskript frisch gelesen: `band4/manuskript-pano/akt4.md` (main), §169–175. Alle vier: fensterloses Büro Porto Azul am Morgen, Mara in frisch angepasster ORC-Rüstung am Tisch mit Bericht, Ibarra und Braga anwesend (§172 zusätzlich Denis im Flur). Lina tot (§137), nicht gezeigt; kein Halstuch, keine Kapsel im Bild (Kapsel ist bei June, nicht im Raum).
+
+## §170
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-170.webp` (1600×760), Web `web/band4-pano-abschnitt-170.webp` (800×380)
+- Ort: fensterloses Büro, kühles Deckenlicht, Tisch mit leeren Blättern
+- Wer/Kleidung: Mara (Frau 34, dunkler Zopf, blau-weiße ORC-Rüstung), Ibarra (Mann 52, blaue Offiziersuniform), Braga (Frau 55, grauer Dutt, blau-weiße Uniform mit roten Akzenten) an der Tür
+- Tut: Mara legt die gepanzerte Hand flach auf den Bericht und stellt Ibarra zur Rede („War das ein Test?“); Ibarra steht ernst gegenüber, Braga beobachtet
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp`, `html/assets/img/figur-04-1.webp` (Ibarra, Nr. 4), `referenzen-band45/braga.webp`
+- Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weite Totale, alle Figuren ganz von Kopf bis Stiefeln mit Abstand zu allen Bildrändern, nichts angeschnitten. Fensterloses Büro am Morgen, kühles Deckenlicht, ein Tisch mit leeren weißen Blättern ohne jede Schrift. Erste Referenz nur Identität: Mara, Frau 34, dunkler Zopf, blau-weiße schwere ORC-Rüstung, legt entschlossen eine gepanzerte Hand flach auf die leeren Blätter und stellt den Mann gegenüber zur Rede. Zweite Referenz nur Identität: Ibarra, Mann 52, Hauptmann in blauer Offiziersuniform, steht ihr gegenüber, ernst, lächelt nicht, Hände leer. Dritte Referenz nur Identität: Braga, Frau 55, grauer Dutt, blaue Offiziersuniform mit roten Akzenten, steht still an der Tür und beobachtet. Ein Moment mitten im Gespräch, keine Pose. Kein lesbarer Text, keine Pseudo-Schrift, keine Logos, kein Tuch in Maras Hand, keine weiteren Personen.
+- Prüfung: Ort/Personen/Geschlecht/Handlung stimmen, kein Text, kein Tuch, keine Lina. Köpfe ganz.
+- Restfehler: Maras Stiefel unten am Bildrand angeschnitten; Braga sehr klein im Hintergrund und jünger wirkend als 55; Wandbildschirm mit Pseudo-UI-Flächen (keine Schrift, aber unerwünscht).
+
+## §171
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-171.webp` (1600×760), Web `web/band4-pano-abschnitt-171.webp` (800×380)
+- Ort: fensterloses Büro, kühles Deckenlicht, Tisch mit leeren Blättern
+- Wer/Kleidung: Mara (Frau 34, dunkler Zopf, schwere ORC-Rüstung), Braga (Frau 55, grauer Dutt, blau-weiße Uniform mit roten Akzenten, geschlossener Stift in der Hand), Ibarra (Mann 52, blaue Offiziersuniform)
+- Tut: Braga warnt ruhig sprechend mit dem geschlossenen Stift in der Hand; Mara hört zu, Ibarra tritt angespannt näher
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp`, `referenzen-band45/braga.webp`, `html/assets/img/figur-04-1.webp` (Ibarra, Nr. 4)
+- Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weite Totale, alle Figuren ganz von Kopf bis Stiefeln mit Abstand zu allen Bildrändern, nichts angeschnitten. Fensterloses Büro am Morgen, kühles Deckenlicht, Tisch mit leeren weißen Blättern ohne jede Schrift. Erste Referenz nur Identität: Mara, Frau 34, dunkler Zopf, blau-weiße schwere ORC-Rüstung, dreht sich fragend zu Braga. Zweite Referenz nur Identität: Braga, Frau 55, grauer Dutt, blaue Offiziersuniform mit roten Akzenten, hält einen geschlossenen Stift vorsichtig zwischen den Fingern und warnt ruhig sprechend. Dritte Referenz nur Identität: Ibarra, Mann 52, Hauptmann in blauer Offiziersuniform, tritt einen Schritt näher, angespannt. Ein Moment mitten im Gespräch, keine Pose. Kein lesbarer Text, keine Pseudo-Schrift, keine Logos, kein Tuch in Maras Hand, keine weiteren Personen.
+- Prüfung: Personen/Geschlecht/Alter/Handlung stimmen, Stift sichtbar, kein Text, kein Tuch, keine Lina. Köpfe ganz.
+- Restfehler: zwei große Wappen-/Logo-Embleme an der Wand (verboten); Maras Rüstung schwarz statt blau-weiß; Stiefel von Mara und Ibarra unten knapp angeschnitten; kleiner türkiser Anhänger an Ibarras Gürtel.
+
+## §172
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-172.webp` (1600×760), Web `web/band4-pano-abschnitt-172.webp` (800×380)
+- Ort: fensterloses Büro mit offener Tür zum helleren Flur, kühles Deckenlicht
+- Wer/Kleidung: Mara (Frau 34, dunkler Zopf, blau-weiß verwitterte ORC-Rüstung, sitzend), Ibarra (Mann 52, blaue Offiziersuniform, sitzend), Denis (Mann 41, dunkle Haut, kurzes graues Haar, blau-weiße Tech-Jacke) im Flur
+- Tut: Ibarra blättert in den leeren Blättern, Mara fragt und blickt zur Tür, Denis hört im Flur still zu
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp`, `html/assets/img/figur-04-1.webp` (Ibarra, Nr. 4), `referenzen-band45/denis.webp`
+- Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weite Totale, alle Figuren ganz von Kopf bis Stiefeln mit Abstand zu allen Bildrändern, nichts angeschnitten. Fensterloses Büro am Morgen, kühles Deckenlicht, offene Tür zu einem helleren Flur, Tisch mit leeren weißen Blättern ohne jede Schrift. Erste Referenz nur Identität: Mara, Frau 34, dunkler Zopf, blau-weiße schwere ORC-Rüstung, fragt Ibarra am Tisch und blickt zugleich zur Tür. Zweite Referenz nur Identität: Ibarra, Mann 52, Hauptmann in blauer Offiziersuniform, blättert in leeren Blättern. Dritte Referenz nur Identität: Denis, Mann 41, dunkle Haut, kurzes graues Haar, blaue Tech-Uniform, steht draußen im Flur, kleines Papierbuch in der Brusttasche, hört still zu und hebt nur die Augenbrauen. Ein Moment mitten im Gespräch, keine Pose. Kein lesbarer Text, keine Pseudo-Schrift, keine Logos, kein Tuch in Maras Hand, keine weiteren Personen.
+- Prüfung: Ort/Personen/Geschlecht/Handlung stimmen, Denis ganz im Türrahmen, kein Text/Logo, kein Tuch, keine Lina. Köpfe ganz. Braga in diesem Moment nicht im Bild (im Text nicht erwähnt).
+- Restfehler: Mara und Ibarra sitzen statt zu stehen; Maras Stiefelspitzen unten angeschnitten; Denis' Papierbuch in der Brusttasche nicht erkennbar, grauer Bart lässt ihn älter als 41 wirken.
+
+## §173
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-173.webp` (1600×760), Web `web/band4-pano-abschnitt-173.webp` (800×380)
+- Ort: fensterloses Büro, kühles Deckenlicht, Tisch mit leeren Blättern
+- Wer/Kleidung: Mara (Frau 34, dunkler Zopf, schwere ORC-Rüstung, Hände leer), Braga (Frau 55, grauer Dutt, blau-weiße Uniform mit roten Akzenten), Ibarra (Mann 52, blaue Offiziersuniform, Tablet mit leerem Bildschirm)
+- Tut: Braga spricht langsam und ernst zu Mara, Mara hört traurig zu, Ibarra schaut auf sein Tablet
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp`, `html/assets/img/figur-04-1.webp` (Ibarra, Nr. 4), `referenzen-band45/braga.webp`
+- Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weite Totale, alle Figuren ganz von Kopf bis Stiefeln mit Abstand zu allen Bildrändern, nichts angeschnitten. Fensterloses Büro am Morgen, kühles Deckenlicht, Tisch mit leeren weißen Blättern ohne jede Schrift. Erste Referenz nur Identität: Mara, Frau 34, dunkler Zopf, blau-weiße schwere ORC-Rüstung, steht still und traurig am Tisch, Hände leer an den Seiten, hört zu. Zweite Referenz nur Identität: Ibarra, Mann 52, Hauptmann in blauer Offiziersuniform, schaut auf ein Tablet mit leerem hellem Bildschirm ohne Schrift. Dritte Referenz nur Identität: Braga, Frau 55, grauer Dutt, blaue Offiziersuniform mit roten Akzenten, spricht langsam und ernst zu Mara. Ein Moment mitten im Gespräch, keine Pose. Kein lesbarer Text, keine Pseudo-Schrift, keine Logos, kein Tuch, keine Kapsel, keine weiteren Personen.
+- Prüfung: Personen/Geschlecht/Alter/Handlung stimmen, Tablet leer, kein Text, kein Tuch, keine Kapsel, keine Lina/June. Köpfe ganz.
+- Restfehler: Maras Rüstung schwarz statt blau-weiß; Maras Stiefel unten knapp angeschnitten; kleines Stern-Emblem auf Ibarras Schulter und türkiser Anhänger am Gürtel.
+
+---
+
+# Register-Fragment Band 4 PanO Akt 4 — §174, 176, 177, 178
+
+Manuskript frisch gelesen: `band4/manuskript-pano/akt4.md` (main), §169–181 inkl. Nachbarn.
+Gemeinsame Lage: Raum ohne Fenster / Flur davor, Porto Azul, Regenmorgen (§169). Mara in ORC-Rüstung (§169 Techniker passen sie an; §178 Rüstung an der Wand). Lina tot (§137), nicht im Bild. Kein buntes Halstuch. Tomas nur Stimme am Telefon, nicht abgebildet. Ibarra ohne eigene Referenz generisch als Offizier.
+Ablage Quelle: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` (1600×760), Web: `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` (800×380). Nichts hochgeladen.
+
+## §174 — abschnitt-174.webp
+- Ort: Flur vor dem fensterlosen Raum, Regenfenster zur Stadt.
+- Wer/Kleidung: Mara in ORC-Rüstung (langer dunkler Zopf); Braga, Frau ~55, grauer Dutt, blau-weiße Offiziersuniform, in der Tür.
+- Tut: Mara telefoniert mit Tomas, Augen geschlossen, Hand an der Wand; Braga beobachtet sie ernst aus der Tür.
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp`, `referenzen-band45/braga.webp`.
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Wide scene, whole figures fully visible head to boots with clear margin on all sides, nobody cropped. First reference only for Mara's identity: young woman, long dark braid, wearing bulky dark blue-grey ORC powered armor, standing in a bright corridor outside a windowless office, holding a small comm device to her ear while phoning, eyes closed, listening with quiet pain, free armored hand resting against the wall. Second reference only for Braga's identity: woman about 55, grey hair in a bun, blue-white officer uniform without readable insignia, standing in the open doorway behind Mara watching her gravely. Rainy morning light from a tall corridor window, wet stone city glow outside, reflective floor. No colorful scarf anywhere, no other people, no text, no letters, no logos, no pseudo-script, no signs.“
+- Prüfung (selbst angesehen): Beide Figuren ganz, Köpfe/Beine frei, Abstand zum Rand ok (Maras Stiefel nah am unteren Rand, aber sichtbar). Kein Text/Logo/Halstuch, keine Lina. Telefon kaum sichtbar, Geste liest sich trotzdem als Anruf/Anlehnen. Braga trägt kleine Orden/Ärmelabzeichen (nicht lesbar).
+- Restfehler: kleine nicht lesbare Abzeichen an Bragas Uniform; Com-Gerät sehr klein.
+
+## §176 — abschnitt-176.webp
+- Ort: Fensterloser Raum, Tisch; Denis im Flur in der Tür.
+- Wer/Kleidung: Mara in ORC-Rüstung; Ibarra (generisch, blau-weiße Jacke); Denis blau-weiße Jacke, Papierbuch bei sich.
+- Tut: Ibarra reißt den unterschriebenen Bericht vom Tisch, bevor die Tinte trocken ist; Mara steht erschüttert daneben, Denis sieht es von der Tür aus und versteht.
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp`, `referenzen-band45/denis.webp`.
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Wide scene, whole figures fully visible head to boots with clear margin on all sides, nobody cropped. First reference only for Mara's identity: young woman, long dark braid, bulky dark blue-grey ORC powered armor, standing at a table in a windowless office, hand just lifted from a completely blank sheet of paper she has signed, looking stricken. A brisk middle-aged male officer in blue-white uniform eagerly snatches the blank paper from the table before she can react. Second reference only for Denis's identity: dark-skinned man with short grey-flecked hair and grey beard, blue-white jacket, standing in the open doorway to the corridor, staring at the paper in the officer's hand with quiet disbelief, small paper notebook tucked in his chest pocket. Cold office light against warmer corridor light. Blank papers only, no colorful scarf, no text, no letters, no logos, no pseudo-script, no signs.“
+- Prüfung (selbst angesehen): Moment klar, Denis ganz in der Tür, Papiere leer/ohne lesbaren Text, kein Halstuch, keine Lina.
+- Restfehler: Maras Beine weitgehend hinter dem Tisch verdeckt und unten angeschnitten; Ibarras Füße am unteren Rand angeschnitten (Regel „ganze Figuren“ verletzt). Ibarras Jacke ähnelt Denis' Jacke stark. Denis' Buch sitzt seitlich statt in der Brusttasche. Schwache Linien auf dem Blatt in Ibarras Hand.
+
+## §177 — abschnitt-177.webp
+- Ort: Fensterloser Raum, langer Tisch (im Bild rechts fälschlich ein Fenster/Schirm).
+- Wer/Kleidung: Mara in ORC-Rüstung; Braga ~55, grauer Dutt, blau-weiße Uniform; Ibarra generisch in Uniform.
+- Tut: Mara legt den Stift hin statt zu unterschreiben („Ich kündige.“); Braga öffnet ihren Stift und unterschreibt langsam die Kenntnisnahme; Ibarra starrt fassungslos.
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp`, `referenzen-band45/braga.webp`.
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Wide scene, whole figures fully visible head to boots with clear margin on all sides, nobody cropped. First reference only for Mara's identity: young woman, long dark braid, bulky dark blue-grey ORC powered armor, standing upright at a table in a windowless office, deliberately putting a pen down beside a completely blank sheet, calm and resolute. Second reference only for Braga's identity: woman about 55, grey hair in a bun, blue-white officer uniform without readable insignia, standing at the other side of the table slowly opening her own pen and beginning to sign a second blank sheet, reading carefully. A middle-aged male officer in blue-white uniform stands frozen, staring at Mara in disbelief. Stark cold light, a thin warm rim of corridor light at the door. Blank papers only, no colorful scarf, no text, no letters, no logos, no pseudo-script, no signs.“
+- Prüfung (selbst angesehen): Alle drei Figuren im Wesentlichen ganz (Bragas Beine teils hinter Tisch, Füße sichtbar), Papiere leer, kein Halstuch, keine Lina, Handlung klar.
+- Restfehler: großes erfundenes Fraktionsbanner/Emblem an der Wand hinter Mara (Logo-Regel verletzt, nicht offiziell, aber deutlich ein Emblem). Rechts Fenster/großer Schirm, obwohl Raum ohne Fenster. Kleine Orden/Abzeichen an den Uniformen.
+
+## §178 — abschnitt-178.webp
+- Ort: Fensterloser Raum, ORC-Rüstung leer an der Wand/an Gestell; Braga an der Tür, Regen im Flur dahinter.
+- Wer/Kleidung: Mara ohne Rüstung in dunklem Undersuit/Hose (nach Text: sie sieht die Rüstung an der Wand); Braga ~55, grauer Dutt, blau-weiße Uniform.
+- Tut: Mara telefoniert mit Tomas und blickt zur leeren Rüstung; Braga wartet mit verschränkten Armen an der Tür.
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp` (nur Gesicht/Identität, Kleidung geändert), `referenzen-band45/braga.webp`.
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Wide scene, whole figures fully visible head to boots with clear margin on all sides, nobody cropped. First reference only for Mara's identity and face: young woman, long dark braid, NOT wearing armor, dressed in a plain dark undersuit and trousers, standing in a windowless office holding a small comm device to her ear while phoning, gazing at her empty bulky dark blue-grey ORC powered armor mounted on a stand against the wall beside her like a hollow shell. Second reference only for Braga's identity: woman about 55, grey hair in a bun, blue-white officer uniform without readable insignia, standing waiting at the open door, arms folded, watching Mara. Cool office light, soft warm corridor glow through the doorway, rain sheen beyond. No colorful scarf anywhere, no other people, no text, no letters, no logos, no pseudo-script, no signs, no readable clock.“
+- Prüfung (selbst angesehen): Handlung und Rüstung-an-der-Wand klar, kein Halstuch, keine Lina, Braga ganz sichtbar.
+- Restfehler: erfundenes Emblem an der Wand über der Rüstung (Logo-Regel verletzt); Wandpanel mit pseudo-UI-Punkten/Linien; Maras Stiefel am unteren Rand leicht angeschnitten; Bragas Hose weiß statt blau; Rüstung sehr groß/helmbewehrt.
+
+---
+
+# Register-Fragment Band 4 PanO Akt 4, §179, §180, §183, §184
+
+Manuskript frisch gelesen: `band4/manuskript-pano/akt4.md` (main, per curl von raw.githubusercontent.com), §178–185 ganz. §179/§180: fensterloser Raum, Mara noch in ORC-Rüstung, Kündigung statt Bericht. §183/§184: Kündigung wirksam, Mara in Zivilkleidung. Lina tot, in keinem Bild lebend; Halstuch nur in §184 als Gegenstand um Junes Hals, nie in Maras Hand. Kein Upload, kein Kontaktbogen. Rohbilder: `bilder/abschnitte-band4-pano-neu/roh-akt4-paket-179-184/`.
+
+## §179
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-179.webp` (1600×760), Web `web/band4-pano-abschnitt-179.webp` (800×380)
+- Ort: fensterloser Dienstraum am Morgen, kühles blaues Deckenlicht, warmes Tischlicht
+- Wer/Kleidung: Mara (Frau 34, dunkler Zopf, schwere dunkelblau-schwarze ORC-Rüstung, Helm ab), Braga (Frau 55, grauer Dutt, blau-weiße Uniform), Ibarra (Mann 52, graue Stoppeln, dunkelblauer Offiziersmantel)
+- Tut: Mara hat ihre Kündigung unterschrieben und legt den Stift neben das leere Blatt; Braga liest das Blatt aufmerksam, Ibarra tritt näher und bleibt unterbrochen stehen
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp`, `referenzen-band45/braga.webp`, `html/assets/img/figur-04-1.webp` (Ibarra, Nr. 4)
+- Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, genau drei erwachsene Personen, ganze Körper von Kopf bis Fuß mit Abstand zu allen Bildrändern, nichts abgeschnitten. Kalter fensterloser Dienstraum am Morgen, kühles blaues Deckenlicht gegen warmes orangefarbenes Tischlicht, ernste Stille. In der Mitte steht Mara aus dem ersten Bild, 34-jährige Frau mit langem dunklem Zopf, in schwerer dunkelblau-schwarzer ORC-Rüstung mit Blau, Weiß und Rot, Helm abgenommen, bloße Hände; sie hat gerade langsam unterschrieben und legt den Stift neben ein einziges völlig leeres weißes Blatt auf dem Tisch, Blick ruhig und erschöpft auf die ältere Frau gerichtet, kein Tuch in ihrer Hand. Links steht Braga aus dem zweiten Bild, 55-jährige Frau mit grauem Dutt in blau-weißer Offiziersuniform, sie hält das Blatt am Rand und liest es aufmerksam Zeile für Zeile, warnend und ruhig. Rechts tritt Ibarra aus dem dritten Bild, 52-jähriger Mann mit grauen Stoppeln in dunkelblauem Offiziersmantel, einen Schritt näher und bleibt wie unterbrochen stehen. Nur diese drei Personen, keine weitere Frau. Keine Schrift, keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen mit Zeichen, keine Wasserzeichen; das Blatt bleibt leer.
+- Prüfung: Angesehen. Ort/Personen/Geschlecht/Alter/Kleidung/Handlung stimmen, genau drei Personen, Blätter leer, kein Text, kein Tuch, keine Lina. Köpfe und Beine ganz.
+- Restfehler: Maras Hände sind gepanzert statt bloß; kleine abstrakte Markierungen/Orden an Uniformen und Rüstung (kein lesbares Zeichen, aber logoartig); ein zweites Blatt in Bragas Händen statt nur des Blatts auf dem Tisch; Bragas Schuhe sehr nah am unteren Bildrand.
+
+## §180
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-180.webp` (1600×760), Web `web/band4-pano-abschnitt-180.webp` (800×380)
+- Ort: fensterloser Raum, tiefe Schatten, warmer Lichtstreif über dem Tisch
+- Wer/Kleidung: Sela (Frau, silbernes Kurzhaar, weiß-türkise SSS-Rüstung mit Cape), Mara (Frau 34, dunkler Zopf, schwere ORC-Rüstung, Helm ab), Braga (Frau 55, grauer Dutt, blau-weiße Uniform), Ibarra (Mann 52, dunkelblauer Offiziersmantel)
+- Tut: Sela schreibt in ihr Protokollbuch, Mara hat den Stift abgelegt und kündigt ruhig, Braga kennzeichnet das Blatt, Ibarra starrt fassungslos
+- Referenzen (nur Identität): `referenzen-band45/mara-orc.webp`, `referenzen-band45/sela-sss.webp`, `referenzen-band45/braga.webp`, `html/assets/img/figur-04-1.webp` (Ibarra, Nr. 4)
+- Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, genau vier erwachsene Personen, ganze Körper von Kopf bis Fuß mit Abstand zu allen Bildrändern, nichts abgeschnitten. Fensterloser kalter Raum, tiefe Schatten an den Wänden, ein schmaler warmer Lichtstreif fällt über den Tisch in der Mitte, gespannte Stille. Links tritt Sela aus dem zweiten Bild aus dem Schatten, erwachsene Frau mit silbernem Kurzhaar in weiß-türkisfarbener SSS-Rüstung mit türkisem Cape, sie schreibt in ein offenes, völlig leeres Protokollbuch. In der Mitte steht Mara aus dem ersten Bild, 34-jährige Frau mit langem dunklem Zopf, in schwerer dunkelblau-schwarzer ORC-Rüstung mit Blau, Weiß und Rot, Helm abgenommen, bloße Hände; sie hat den Stift auf dem Tisch abgelegt, Kinn erhoben, und sagt ruhig ihre Kündigung, kein Tuch in ihrer Hand. Rechts kennzeichnet Braga aus dem dritten Bild, 55-jährige Frau mit grauem Dutt in blau-weißer Offiziersuniform, langsam ein leeres Blatt auf dem Tisch. Ganz rechts starrt Ibarra aus dem vierten Bild, 52-jähriger Mann mit grauen Stoppeln in dunkelblauem Offiziersmantel, fassungslos auf Mara. Nur diese vier Personen. Keine Schrift, keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen mit Zeichen, keine Wasserzeichen; alle Blätter und Buchseiten bleiben leer.
+- Prüfung: Angesehen. Ort/Personen/Geschlecht/Kleidung/Handlung stimmen, genau vier Personen, Buchseiten und Blätter leer, kein Text, kein Tuch, keine Lina. Köpfe ganz, Beine ganz.
+- Restfehler: Sela steht schon am Tisch statt erst aus dem Schatten zu treten; Maras Hände gepanzert statt bloß; kleine abstrakte Orden/Markierungen an den Uniformen; Schuhe von Sela und Braga berühren fast den unteren Bildrand.
+
+## §183
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-183.webp` (1600×760), Web `web/band4-pano-abschnitt-183.webp` (800×380)
+- Ort: kalter fensterloser Raum, kühles blaues Licht, warmer Lichtrand an der offenen Tür rechts
+- Wer/Kleidung: Mara in Zivil (Frau 34, dunkler Zopf, Petroljacke, helles Hemd, dunkle Hose), Techniker (Mann, orange-grauer Arbeitsanzug), Denis (Mann, grau meliertes Kurzhaar und grauer Bart, blau-weiße Jacke) an der Tür, Ibarra (Mann 52, dunkelblauer Offiziersmantel)
+- Tut: Mara steigt kleiner und verwundbar aus der leeren verriegelten ORC-Rüstung, der Techniker stützt ihren Ellbogen, Denis fragt leise von der Tür, Ibarra sieht mit verschränkten Armen zu
+- Referenzen (nur Identität): `referenzen-band45/mara-zivil.webp`, `referenzen-band45/mara-orc.webp` (nur leere Rüstung), `referenzen-band45/denis.webp`, `html/assets/img/figur-04-1.webp` (Ibarra, Nr. 4)
+- Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, genau vier erwachsene Personen, ganze Körper von Kopf bis Fuß mit Abstand zu allen Bildrändern, nichts abgeschnitten. Kalter fensterloser Raum, kühles blaues Licht, ein warmer Lichtrand an der offenen Tür rechts. In der Mitte steigt Mara aus dem ersten Bild in Zivilkleidung, 34-jährige Frau mit langem dunklem Zopf, dunkle Petroljacke, helles Hemd, dunkle Hose, keine Panzerteile, keine Waffe, aus einer leeren, geöffneten, verriegelten ORC-Rüstung wie aus dem zweiten Bild heraus; die schwere dunkelblau-schwarze Rüstung mit Blau, Weiß und Rot steht leer und dunkel hinter ihr und überragt sie deutlich, ihre Anzeige ist erloschen. Mara wirkt ohne Rüstung kleiner und verwundbar, ihre leeren Hände zittern leicht, kein Tuch in ihrer Hand. Ein Techniker in orange-grauem Arbeitsanzug stützt sie behutsam am Ellbogen. Rechts an der Tür steht Denis aus dem dritten Bild, erwachsener Mann mit grau meliertem Kurzhaar und grauem Bart in blau-weißer Jacke, und fragt sie leise etwas. Links sieht Ibarra aus dem vierten Bild, 52-jähriger Mann mit grauen Stoppeln in dunkelblauem Offiziersmantel, mit verschränkten Armen zu. Nur diese vier Personen, die Rüstung ist leer, niemand steckt darin. Keine Schrift, keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen mit Zeichen, keine Wasserzeichen.
+- Prüfung: Angesehen. Mara Zivil mit leeren Händen, Rüstung leer und dunkel hinter ihr, Techniker stützt sie, Denis an der Tür, Ibarra sieht zu; kein Text, kein Tuch, keine Lina. Köpfe und Beine aller Personen ganz.
+- Restfehler: Die leere Rüstung wirkt sehr groß/mech-artig und ihr oberer Teil (Kabel/Helmring) ist am oberen Bildrand angeschnitten; Denis' Frage ist nur an Haltung/Blick ablesbar, Mund geschlossen; kleines Gerät am Gürtel des Technikers mit leerem Bildschirm.
+
+## §184
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-184.webp` (1600×760), Web `web/band4-pano-abschnitt-184.webp` (800×380)
+- Ort: draußen vor dem Gebäudeeingang in Porto Azul, Morgen nach Regen, nasser Stein, Pfützen, aufbrechendes Sonnenlicht, Hafen im Hintergrund
+- Wer/Kleidung: Mara in Zivil (Frau 34, dunkler Zopf, Petroljacke, helles Hemd, dunkle Hose, Hände leer), June (erwachsene Frau, kleiner, gerade stehend, lange wellige braune Haare, orange Hibiskusblüte, creme-orange-türkise Jacke, buntes Halstuch um den Hals)
+- Tut: June trägt Linas Halstuch mit schiefem Knoten um den Hals und berührt den Knoten; Mara steht ihr mit leeren Händen gegenüber, beide in Trauer
+- Referenzen (nur Identität): `referenzen-band45/mara-zivil.webp`, `referenzen-band45/june.webp`, `referenzen-band45/halstuch-bunt.webp`
+- Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, genau zwei erwachsene Frauen, ganze Körper von Kopf bis Fuß mit Abstand zu allen Bildrändern, nichts abgeschnitten. Draußen vor einem schlichten Gebäudeeingang in Porto Azul am Morgen nach Regen, nasser heller Stein, Pfützen mit blauen und orangefarbenen Reflexen, aufbrechendes warmes Sonnenlicht durch Wolken, ferne Hafendächer unscharf im Hintergrund, keine Schilder. Links steht Mara aus dem ersten Bild in Zivilkleidung, 34-jährige Frau mit langem dunklem Zopf, dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe; ihre Hände sind leer und hängen an ihren Seiten, sie hält kein Tuch, sie sieht die andere Frau ernst und traurig an. Rechts steht June aus dem zweiten Bild, erwachsene Frau, kleiner als Mara und sehr gerade stehend, lange wellige braune Haare mit orangefarbener Hibiskusblüte, helle creme-orange-türkisfarbene Jacke; sie trägt das bunte Halstuch aus dem dritten Bild, korall-orange, türkis und creme mit Blumenmuster, zweimal gefaltet um ihren Hals, der Knoten sitzt sichtbar schief und sie lässt ihn so, eine Hand berührt den Knoten leicht, Blick in Trauer auf Mara gerichtet. Nur diese zwei Frauen, keine dritte Person. Keine Schrift, keine Pseudo-Schrift, kein Text, keine Logos, keine Wasserzeichen.
+- Prüfung: Angesehen. Genau zwei Frauen, Mara Zivil mit leeren Händen und ohne Tuch, June kleiner und gerade mit buntem Halstuch und schiefem Knoten um den Hals, nasser Morgen nach Regen; kein Text/Logo, keine Lina. Köpfe und Beine ganz.
+- Restfehler: June wirkt jung (kurze Hose, Kniestrümpfe, Turnschuhe — nicht im Text); Maras Kopf sehr nah am oberen Bildrand, aber ganz; Halstuch hängt lang wie ein Schal statt zweimal gefaltet kurz.
+
+---
+
+# Register-Fragment Band 4 PanO Akt 4 — §185, 186, 188, 189
+
+Erstellt 2026-12-30. Manuskript frisch von
+`raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md`
+gelesen (§181–190 ganz, Nachbarn eingeschlossen).
+Referenzen nur für Identität: `bilder/referenzen-band45/` (Mara zivil, Braga,
+Denis, DAK-7, Sela SSS); Selin kommt in diesen Abschnitten nicht als Person vor
+(nur ihre Nachricht in §185), daher keine Selin-Referenz nötig.
+Dateien je Abschnitt: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp`
+1600×760 und `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp`
+800×380. Je 1 Generierung, kein Upload, kein Kontaktbogen.
+Regeln geprüft: Lina nirgends lebend, kein buntes Tuch in Maras Hand,
+Mara durchgehend zivil ohne Rüstung/Waffe/Rang, Braga 55 mit grauem Dutt.
+
+## §185 — Selins Nachricht, Braga warnt, June draußen, Sirenen
+
+Referenzen: `referenzen-band45/mara-zivil.webp`, `referenzen-band45/braga.webp`
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, kalter Dienstraum in Porto Azul, offene Tür mit warmem Abendlicht und rotem Alarmlicht draußen, leichte Rauchschleier. Links Mara, Identität nur aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, in ziviler dunkler Petroljacke, hellem Hemd und dunkler Hose, ausdrücklich keine Rüstung, keine Waffe, kein Rangabzeichen; sie liest betroffen eine leuchtende, völlig leere Holo-Anzeige an ihrem Handgelenk, andere Hand leer und gesenkt. Rechts Braga, Identität nur aus dem zweiten Bild, 55-jährige Frau mit grauem Dutt in dunkler Uniform ohne Abzeichen, steht langsam und warnend neben ihr und sieht sie ernst an. Durch die offene Tür weit hinten eine wartende junge Frau als kleine Silhouette und Sirenenlicht über der Hafenstadt. Blickfang Maras Gesicht und das kalte Holo-Licht. Ganze Köpfe, ganze Beine und Füße im Bild, nichts angeschnitten. Keine weitere Hauptperson, kein Tuch in Maras Hand. Kein Text, keine Pseudo-Schrift, keine Buchstaben, keine Zahlen, keine Symbole, keine Logos, kein Wasserzeichen.
+
+Prüfung: Ja mit Restfehlern. Mara zivil mit Zopf liest leere Holo-Anzeige am
+Handgelenk, Braga 55/grauer Dutt warnend daneben, June als Silhouette draußen,
+Alarmlicht/Hafen, Köpfe und Beine ganz, kein Tuch, kein Text.
+Restfehler: Maras Stiefelspitzen berühren/unterschneiden den unteren Bildrand;
+winziges Kragenabzeichen an Braga; Holo-Anzeige zeigt ein leeres Raster
+(keine Schrift); Raum eher Schiffskanzlei als Dienstgebäude.
+
+## §186 — Denis' roter Ausweis, Buch über dem Herzen
+
+Referenzen: `referenzen-band45/denis.webp`, `referenzen-band45/mara-zivil.webp`
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Türschwelle eines Dienstgebäudes in Porto Azul, warmes Innenlicht gegen blaues Alarmlicht und Rauch draußen. Rechts Denis, Identität nur aus dem ersten Bild, erwachsener Mann mit grau meliertem Kurzhaar und grauem Bart in blau-weißer Jacke, hält einen rot leuchtenden, völlig leeren Dienstausweis ohne jede Markierung in der Hand, ein schlichtes Buch ohne Aufschrift steckt in seiner Brusttasche über dem Herzen; er geht entschlossen nach draußen und blickt zurück. Links Mara, Identität nur aus dem zweiten Bild, erwachsene Frau mit langem dunklem Zopf, in ziviler dunkler Petroljacke, hellem Hemd und dunkler Hose, ausdrücklich keine Rüstung, keine Waffe, kein Rangabzeichen, Hände leer, sieht ihn ernst und schuldbewusst an. Draußen wartet undeutlich ein Team im Alarmlicht. Blickfang der rote Ausweis zwischen ihnen. Ganze Köpfe, ganze Beine und Füße im Bild, nichts angeschnitten. Kein Tuch in Maras Hand, keine weitere Hauptperson. Kein Text, keine Pseudo-Schrift, keine Buchstaben, keine Zahlen, keine Symbole, keine Logos, kein Wasserzeichen.
+
+Prüfung: Ja mit Restfehlern. Denis mit leerem rot leuchtendem Ausweis und Buch
+in der Jackentasche geht hinaus, Mara zivil, Hände leer, Team im Alarmlicht
+draußen, Köpfe/Beine ganz, kein Tuch.
+Restfehler: Pseudo-Schrift auf dem Feuerlöscher-Etikett links neben Denis
+(klein, unleserlich — Regelverstoß, ggf. retuschieren); Buch sitzt in der
+seitlichen Jackentasche statt Brusttasche über dem Herzen; Stiefelspitzen
+beider am unteren Bildrand angeschnitten; Denis trägt eine Halskette mit
+Anhänger, die nicht im Text steht.
+
+## §188 — „Dein Team“: Denis führt, Mara tritt zurück, DAK-7 an der Tür
+
+Referenzen: `referenzen-band45/denis.webp`, `referenzen-band45/mara-zivil.webp`,
+`referenzen-band45/dak-7.webp`
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Rauch und rotes Alarmlicht vor einer Klinikmauer in Porto Azul, Zivilisten geschützt hinter der Mauer. Mitte Denis, Identität nur aus dem ersten Bild, erwachsener Mann mit grau meliertem Kurzhaar und grauem Bart in blau-weißer Jacke, gibt jetzt selbstbewusst mit erhobener Hand einen Befehl, sein Team bewegt sich auf sein Zeichen. Links tritt Mara, Identität nur aus dem zweiten Bild, erwachsene Frau mit langem dunklem Zopf, in ziviler dunkler Petroljacke, hellem Hemd und dunkler Hose, ausdrücklich keine Rüstung, keine Waffe, kein Rangabzeichen, Hände leer und sichtbar, bewusst einen Schritt aus der Befehlskette zurück und sieht zu Denis. Rechts an der Kliniktür DAK-7, Identität nur aus dem dritten Bild, schlanke menschengroße weiß-türkise Kampf-Remote, etwa so groß wie Denis, ausdrücklich kein Riesen-Mech, steht als Wache an der Tür. Blickfang Denis als neuer Anführer, Mara daneben kleiner und zivil. Ganze Köpfe, ganze Beine und Füße aller Hauptfiguren im Bild, nichts angeschnitten. Kein Tuch in Maras Hand. Kein Text, keine Pseudo-Schrift, keine Buchstaben, keine Zahlen, keine Symbole, keine Logos, kein Wasserzeichen.
+
+Prüfung: Ja mit Restfehlern. Denis Mitte befiehlt zeigend, Team bewegt sich,
+Mara zivil links daneben, Hände leer, Zivilisten hinter der Mauer, DAK-7
+weiß-türkis an der Kliniktür, Rauch/Alarmlicht, kein Text/Tuch.
+Restfehler: DAK-7 ist deutlich größer und massiger als Denis (nicht schlank
+menschengroß); Denis' Stiefel am unteren Bildrand angeschnitten; Zivilisten
+links am Bildrand angeschnitten; Prisha/Kian nicht erkennbar im Bild.
+
+## §189 — Warnung an der klemmenden Tür, alter Mann, Trage, Selas Nicken
+
+Referenzen: `referenzen-band45/mara-zivil.webp`, `referenzen-band45/denis.webp`,
+`referenzen-band45/sela-sss.webp`
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, enge Kliniktür in Porto Azul, Rauch, warmes Türlicht und rotes Alarmlicht, die linke Türhälfte klemmt sichtbar schief. Mitte Mara, Identität nur aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, in ziviler dunkler Petroljacke, hellem Hemd und dunkler Hose, ausdrücklich keine Rüstung, keine Waffe, kein Rangabzeichen; sie ruft eine Warnung und zeigt mit leerer Hand zur freien rechten Türseite, ein alter Mann hält sich an ihrem Ärmel fest und geht Schritt für Schritt mit ihr. Rechts kommt eine Trage mit zwei Trägern durch die freie rechte Seite, dahinter eine Frau mit Kind. Links im Hintergrund Denis, Identität nur aus dem zweiten Bild, erwachsener Mann mit grau meliertem Kurzhaar und grauem Bart in blau-weißer Jacke, macht aus der Warnung seinen Befehl und dirigiert sein Team. Weit rechts über die Straße Sela, Identität nur aus dem dritten Bild, erwachsene Frau mit kurzem silbernem Haar in weiß-türkiser Rüstung, nickt Mara knapp zu. Kleine helle Einschlagstelle am Türrahmen, kein Blut. Blickfang Maras Warnung an der klemmenden Tür. Ganze Köpfe, ganze Beine und Füße der Hauptfiguren im Bild, nichts angeschnitten. Kein Tuch in Maras Hand. Kein Text, keine Pseudo-Schrift, keine Buchstaben, keine Zahlen, keine Symbole, keine Logos, kein Wasserzeichen.
+
+Prüfung: Ja mit Restfehlern. Mara zivil ruft/zeigt zur freien Seite, alter Mann
+hält ihren Ärmel, schief klemmende linke Türhälfte mit Einschlagstelle, Trage
+rechts, Frau mit Kind dahinter, Denis links dirigiert, Sela silberhaarig
+weiß-türkis weit rechts, kein Text/Tuch/Blut.
+Restfehler: Maras und Denis' Füße am unteren Bildrand bzw. hinter dem
+Türrahmen angeschnitten; Selas Nicken liest sich nur als Stehen/Blicken,
+ihre Rüstung wirkt kleidartig mit Cape; Tragenpatient zugedeckt, nicht
+erkennbar.
+
+---
+
+# Register-Fragment Band 4 PanO Akt 4, Abschnitte 190–194 (190, 191, 192, 194)
+
+Erstellt 2026-12-30. Manuskript frisch gelesen:
+`raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md`,
+Abschnitte 187–198 (Abschnitt + Nachbarn). Je Abschnitt ein
+Generierungsversuch, `media.image_gen` 1600×760, insgesamt 4 Aufrufe.
+Kein Upload, kein Kontaktbogen.
+
+Dateien je Abschnitt: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp`
+1600×760 und `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp`
+800×380.
+
+Regeln eingehalten/geprüft: Lina nirgends lebend, kein buntes Tuch in Maras
+Hand, keine Pseudo-Schrift/Text/Logos, Köpfe/Beine der Hauptfiguren ganz,
+Mara durchgehend Zivil (Petroljacke, helles Hemd, dunkle Hose, keine
+Rüstung), Selin als Frau nach `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+Braga und DAK-7 kommen in diesen Abschnitten nicht vor.
+
+## Abschnitt 190
+
+Szene: Mara (Zivil) und Selin tragen zu zweit einen verwundeten Mann durch
+die Tür, Mara an den Schultern, Selin an den Beinen, Rauch und
+Evakuierungslinie.
+
+Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`,
+`bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weite Totale, alle Personen als ganze Figuren mit vollständig sichtbaren Köpfen, Beinen und Füßen und Abstand zu allen Bildrändern. Rauchiger Evakuierungseingang einer Klinik in Porto Azul, warmes Türlicht, blaue Dämmerung, orange Alarmreflexe, schmale Tür in der Bildmitte. Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, ausschließlich in Zivilkleidung: dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rangabzeichen, trägt einen bewusstlosen erwachsenen Mann an den Schultern durch die schmale Tür, angestrengt und konzentriert. Selin aus dem zweiten Bild, nur einmal, erwachsene Ärztin mit langen dunklen offenen Locken und Hibiskusblüte im Haar, weißer Mantel mit türkis-orangefarbenen Akzenten, trägt denselben Mann an den Beinen; beide arbeiten als Team, keine Servos, keine Rüstung an Mara. Der Mann ist lebendig, zugedeckt mit einer schlichten Decke, kein sichtbares Blut, keine Wunde im Detail. Im Hintergrund unscharf Rauch und fliehende Zivilisten, keine weitere Hauptfigur. Keine bunten Tücher in Maras Hand, keine Schrift, keine Pseudo-Schrift, keine Buchstaben, keine Zahlen, keine Logos, keine Wasserzeichen, alle Schilder leer.
+
+Prüfung: Ja. Mara Zivil, Selin Frau mit Hibiskus, Mann lebendig unter
+Decke, Köpfe/Beine ganz, Schilder leer, kein Text/Logo.
+Restfehler: Tür wirkt breit statt eng; Selin mit Stethoskop und kleinem
+textlosem Abzeichen am Mantel; Hintergrundfiguren am linken Rand
+angeschnitten; kein Prisha/Decke-Moment draußen (bewusst eine Szene).
+
+## Abschnitt 191
+
+Szene: Mara (Zivil) ist von der weggelegten Waffe zurückgetreten, leere
+zitternde Hände, Denis sieht sie erschrocken an, Selins Trage kommt im
+Hintergrund durch.
+
+Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`,
+`bilder/referenzen-band45/denis.webp`,
+`bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weite Totale, alle Personen als ganze Figuren mit vollständig sichtbaren Köpfen, Beinen und Füßen und Abstand zu allen Bildrändern. Rauchige Straße vor einem Zollhaus in Porto Azul, warmes Feuerlicht an einer Gebäudeecke, blaue Dämmerung, Staub in der Luft. Im Vordergrund Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, ausschließlich in Zivilkleidung: dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, kein Rangabzeichen; sie ist gerade einen Schritt von einem auf dem Boden liegenden Sci-Fi-Gewehr zurückgetreten, beide leeren Hände leicht erhoben und zitternd, erschrockener, schuldiger Blick, sie hält keine Waffe. Ihr gegenüber Denis aus dem zweiten Bild, erwachsener Mann mit graumeliertem kurzem Haar und Bart in blau-weißer Jacke, starrt sie erschrocken und enttäuscht an, nicht dankbar. Im Hintergrund rechts Selin aus dem dritten Bild, nur einmal, erwachsene Ärztin mit langen dunklen offenen Locken, Hibiskusblüte im Haar, weißer Mantel mit türkis-orangefarbenen Akzenten, bringt mit Helfern eine Trage mit zugedeckter lebender Person sicher durch eine Tür. Kein Schussmoment, kein Mündungsfeuer, kein Blut, keine Leichen. Keine bunten Tücher in Maras Hand, keine Schrift, keine Pseudo-Schrift, keine Buchstaben, keine Zahlen, keine Logos, keine Wasserzeichen, alle Schilder leer.
+
+Prüfung: Ja. Waffe liegt am Boden, Mara hält nichts, Denis erschrocken,
+Selin Frau an der Trage, Köpfe/Beine ganz, kein Text/Logo, kein Blut.
+Restfehler: Schussmoment selbst nicht gezeigt (Nachher-Moment, bewusst);
+Selin klein im Hintergrund; Denis wirkt groß/muskulös gegenüber der
+Referenz.
+
+## Abschnitt 192
+
+Szene: Mara (Zivil) bleibt bei June, June trägt Linas buntes Halstuch um
+den eigenen Hals und hält die Kapsel mit beiden Händen, Rauch/Sirenen,
+Trage im Hintergrund.
+
+Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`,
+`bilder/referenzen-band45/june.webp`,
+`bilder/referenzen-band45/halstuch-bunt.webp`.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weite Totale, beide Frauen als ganze Figuren mit vollständig sichtbaren Köpfen, Beinen und Füßen und Abstand zu allen Bildrändern. Rauchige Evakuierungslinie in Porto Azul, Sirenenlicht in Orange und Blau, warmes Kliniklicht, Menschen und eine Trage nur unscharf weit im Hintergrund. Links Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, ausschließlich in Zivilkleidung: dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rangabzeichen, leere Hände, steht ruhig und schützend neben June und hört ihr zu, ohne zu befehlen. Rechts June aus dem zweiten Bild, erwachsene Frau mit langen welligen braunen Haaren und orangefarbener Hibiskusblüte, helle creme-orange-türkise Jacke; sie trägt das bunte Halstuch aus dem dritten Bild mit Korall-Orange, Türkis und Creme um ihren eigenen Hals und hält eine kleine geschlossene metallische Kapsel fest mit beiden Händen vor der Brust. Das Halstuch ist nur an Junes Hals, niemals in Maras Hand. Keine dritte Hauptfigur, niemand sonst trägt ein buntes Tuch. Keine Schrift, keine Pseudo-Schrift, keine Buchstaben, keine Zahlen, keine Logos, keine Wasserzeichen, alle Schilder leer.
+
+Prüfung: Ja mit Restfehlern. Halstuch an Junes Hals, nicht in Maras Hand;
+Lina nicht anwesend; Mara Zivil, leere Hände; Köpfe ganz, Beine ganz,
+kein lesbarer Text/Logo.
+Restfehler: June wirkt jung und trägt kurze Shorts (Referenzwirkung);
+Kapsel liest sich wie eine kleine Metalldose; Maras Stiefel berühren fast
+den unteren Bildrand; kleines textloses Plakat im Zelt links.
+
+## Abschnitt 194
+
+Szene: Mara (Zivil) warnt an der engen Tür, Hand am Türbereich, alter Mann
+hält sich an ihrem Ärmel, Trage kommt durch, Sela zeigt zum Fenster, Denis
+führt im Hintergrund.
+
+Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`,
+`bilder/referenzen-band45/sela-sss.webp`,
+`bilder/referenzen-band45/denis.webp`.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weite Totale, alle Personen als ganze Figuren mit vollständig sichtbaren Köpfen, Beinen und Füßen und Abstand zu allen Bildrändern. Brennende Ecke eines Zollhauses in Porto Azul, Rauch, warmes Feuerlicht, blaue Dämmerung, eine enge Tür als Flaschenhals in der Bildmitte. Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, ausschließlich in Zivilkleidung: dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rangabzeichen, schlägt warnend mit der flachen Hand gegen den rechten Türrahmen und ruft eine Warnung, während sie mit der anderen Hand einen alten Mann stützt, der sich an ihrem Ärmel festhält; beide ducken sich leicht. Durch die rechte Türseite kommt eine Trage mit zugedeckter lebender Person. Rechts Sela aus dem zweiten Bild, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser SSS-Rüstung, hebt zwei Finger und zeigt warnend auf ein Fenster über der Straße. Links im Hintergrund Denis aus dem dritten Bild, erwachsener Mann mit graumeliertem kurzem Haar und Bart in blau-weißer Jacke, gibt seinem Team Befehle. Kein Blut, keine Leichen, kein Schussmoment. Keine bunten Tücher in Maras Hand, keine Schrift, keine Pseudo-Schrift, keine Buchstaben, keine Zahlen, keine Logos, keine Wasserzeichen, alle Schilder leer.
+
+Prüfung: Ja mit Restfehlern. Mara Zivil an der Tür mit altem Mann, Trage
+kommt durch, Sela silberhaarig weiß-türkis, Denis im Hintergrund, Köpfe/
+Beine ganz, kein Text/Logo, kein Blut.
+Restfehler: Maras Hand liegt an der offenen Tür statt flach am rechten
+Türrahmen; Sela zeigt mit einem Finger statt zwei und trägt
+absatzartige Rüstungsstiefel; Brand links sehr großflächig.
+
+---
+
+# Fragment Stimmungsbild Band 4 PanO Akt 4, Abschnitt 195
+
+Erstellt 2026-12-30. Manuskript frisch von
+`raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md`,
+Abschnitt 195 mit Nachbarn gelesen.
+Referenzen nur Identität: bilder/referenzen-band45/mara-zivil.webp, bilder/korrektur-selin-warm/selin-referenz-warm.webp, html/assets/img/figur-173-1.webp (Prisha).
+Dateien: `bilder/abschnitte-band4-pano-neu/abschnitt-195.webp` 1600×760 und
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-195.webp` 800×380.
+Nicht hochgeladen, kein Kontaktbogen.
+
+Szene: Mara zivil trägt mit Selin einen schweren Verletzten seitlich durch die enge Tür des brennenden Zollhauses, Prisha draußen mit Decke.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weiter Ausschnitt, alle Personen ganz von Kopf bis Fuß im Bild, Köpfe und Beine vollständig, viel Abstand zu allen Bildrändern. Brennendes Zollhaus, enge Tür, Rauch und warmes Feuerlicht, Straße in Porto Azul. Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung dunkle Petroljacke und helles Hemd, keine Rüstung, kein Rang, trägt die Schultern eines schweren verletzten Mannes; Selin aus dem zweiten Bild, erwachsene Frau und Ärztin mit langen dunklen Locken und Hibiskusblüte im Haar, weißer Mantel, trägt seine Beine. Gemeinsam drehen sie den Mann seitlich durch die enge Tür. Draußen rechts Prisha aus dem dritten Bild, erwachsene Frau in weiß-türkiser SSS-Kleidung, hält eine Decke bereit. Bewegung, Anstrengung, Rauch. Keine weitere Person doppelt, kein buntes Tuch. Keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Ja nach lokaler Retusche: Pseudo-Schrift auf Feuerlöscher-Etikett rot übermalt (kein zweiter Generierungsversuch). Köpfe/Beine ganz, Mara Zivil, Selin Frau, keine Lina, kein buntes Tuch. Restfehler: Selins winziger Ausweis als textloses Rechteck; lose Blätter am Boden ohne Schrift.
+
+---
+
+# Fragment Stimmungsbild Band 4 PanO Akt 4, Abschnitt 196
+
+Erstellt 2026-12-30. Manuskript frisch von
+`raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md`,
+Abschnitt 196 mit Nachbarn gelesen.
+Referenzen nur Identität: bilder/referenzen-band45/mara-zivil.webp, bilder/referenzen-band45/denis.webp, bilder/korrektur-selin-warm/selin-referenz-warm.webp.
+Dateien: `bilder/abschnitte-band4-pano-neu/abschnitt-196.webp` 1600×760 und
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-196.webp` 800×380.
+Nicht hochgeladen, kein Kontaktbogen.
+
+Szene: Mara zivil legt die Waffe auf den Boden und tritt mit leeren Händen zurück, Denis erschrocken gegenüber, Selin an der Trage im Hintergrund.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weiter Ausschnitt, alle Personen ganz von Kopf bis Fuß im Bild, Köpfe und Beine vollständig, viel Abstand zu allen Bildrändern. Rauchige Straße vor brennendem Zollhaus, enge Tür im Hintergrund, warmes Feuerlicht und blauer Rauch. Im Vordergrund Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung dunkle Petroljacke und helles Hemd, keine Rüstung, kein Rang: Sie legt gerade eine Waffe auf den staubigen Boden und tritt mit erhobenen leeren Händen zurück, erschrocken über sich selbst, die Waffe liegt am Boden und wird nicht gehalten. Ihr gegenüber Denis aus dem zweiten Bild, erwachsener Mann mit graumeliertem Kurzhaar und Bart, blau-weiße Jacke, schaut sie erschrocken an, nicht dankbar. Im Hintergrund Selin aus dem dritten Bild, erwachsene Ärztin mit langen dunklen Locken, Hibiskusblüte, weißer Mantel, bei einer Trage mit verletztem Mann. Kein buntes Tuch, keine Person doppelt. Keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch. Mara/Denis Köpfe und Beine ganz, Waffe liegt am Boden, Mara Zivil, Selin Frau, keine Lina, kein buntes Tuch, kein Text/Logo (leeres oranges Schild). Restfehler: Selin kniet an der Trage, ihre Beine teils von der Trage verdeckt; Blut am Verletzten sichtbar.
+
+---
+
+# Fragment Stimmungsbild Band 4 PanO Akt 4, Abschnitt 197
+
+Erstellt 2026-12-30. Manuskript frisch von
+`raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md`,
+Abschnitt 197 mit Nachbarn gelesen.
+Referenzen nur Identität: bilder/referenzen-band45/mara-zivil.webp, bilder/referenzen-band45/sela-sss.webp, bilder/referenzen-band45/denis.webp.
+Dateien: `bilder/abschnitte-band4-pano-neu/abschnitt-197.webp` 1600×760 und
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-197.webp` 800×380.
+Nicht hochgeladen, kein Kontaktbogen.
+
+Szene: Sela links neben Mara zivil in der rauchigen Straße, zeigt zum Fenster mit Zivilisten, Denis führt rechts an der Tür die Evakuierungslinie.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weiter Ausschnitt, alle Personen ganz von Kopf bis Fuß im Bild, Köpfe und Beine vollständig, viel Abstand zu allen Bildrändern. Rauchige Straße vor brennendem Zollhaus mit enger klemmender Tür, Wasserpfützen, warmes Feuerlicht. Links steht Sela aus dem zweiten Bild, erwachsene Frau mit silbernem Kurzhaar in weiß-türkiser SSS-Rüstung, ruhig und aufmerksam, zeigt mit zwei Fingern zum Fenster; direkt rechts neben ihr Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung dunkle Petroljacke und helles Hemd, keine Rüstung, keine Waffe, kein Rang, hört zu und schaut zu den Zivilisten am Fenster links im Hintergrund. Rechts im Hintergrund Denis aus dem dritten Bild, erwachsener Mann mit graumeliertem Kurzhaar und Bart, blau-weiße Jacke, führt an der Tür seine Evakuierungslinie. Kein buntes Tuch, keine Person doppelt. Keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch. Sela/Mara/Denis Köpfe und Beine ganz, Mara Zivil ohne Waffe, keine Lina, kein buntes Tuch, kein Text/Logo. Restfehler: Sela zeigt mit einem statt zwei Fingern; Zivilisten am Fenster nur teilweise sichtbar.
+
+---
+
+# Fragment Stimmungsbild Band 4 PanO Akt 4, Abschnitt 198
+
+Erstellt 2026-12-30. Manuskript frisch von
+`raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md`,
+Abschnitt 198 mit Nachbarn gelesen.
+Referenzen nur Identität: bilder/referenzen-band45/mara-zivil.webp, bilder/referenzen-band45/denis.webp, bilder/korrektur-selin-warm/selin-referenz-warm.webp.
+Dateien: `bilder/abschnitte-band4-pano-neu/abschnitt-198.webp` 1600×760 und
+`bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-198.webp` 800×380.
+Nicht hochgeladen, kein Kontaktbogen.
+
+Szene: Mara zivil sitzt erschöpft auf der Klinikstufe, Denis geht führend an ihr vorbei, Selin beruhigt Kinder bei Wasserkanistern.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weiter Ausschnitt, alle Personen ganz von Kopf bis Fuß im Bild, Köpfe und Beine vollständig, viel Abstand zu allen Bildrändern. Klinikstufe nach dem Angriff, Rauch zieht ab, warmes Türlicht, Wasserkanister und Kinder im Hintergrund. Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung dunkle Petroljacke, helles Hemd mit Blutflecken, keine Rüstung, keine Waffe, sitzt erschöpft auf der Klinikstufe und schaut freundlich zu Denis auf. Denis aus dem zweiten Bild, erwachsener Mann mit graumeliertem Kurzhaar und Bart, blau-weiße Jacke, geht an ihr vorbei und führt weiter seine Linie, nickt ihr zu. Im Hintergrund Selin aus dem dritten Bild, erwachsene Ärztin mit langen dunklen Locken, Hibiskusblüte, weißer Mantel, beruhigt zwei Kinder bei Wasserkanistern. Kein buntes Tuch, keine Person doppelt, keine sichtbare schwere Verletzung. Keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Ja nach lokaler Korrektur: Bild leicht verkleinert auf unscharf verlängertem Grund, damit Maras Stiefel ganz im Bild sind (kein zweiter Generierungsversuch). Köpfe/Beine ganz, Mara Zivil, Selin Frau, keine Lina, kein buntes Tuch. Restfehler: schmaler unscharfer Bildrand; Selins winziger Ausweis als textloses Rechteck; Tageslicht heller als die Nachbarszenen.
+
+---
+
+# Register-Fragment Band 4 PanO Akt 4, §200–203
+
+Stand: 2026-12-30. Manuskript frisch per curl von
+`raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md`
+gelesen, §199–205 als Nachbarn. Erzeugung `media.image_gen`, 1600×760, 4 Aufrufe.
+Kein Upload, kein Kontaktbogen. Lina in keinem Bild lebend, kein buntes Tuch in
+Maras Hand, Mara zivil, keine Pseudo-Schrift/Text/Logos beabsichtigt.
+Stilzeile je Prompt: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte
+Fraktionsfarben, leuchtend und lebendig.“ Referenzen nur für Identität.
+
+## §200
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-200.webp` (1600×760)
+- Web: `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-200.webp` (800×380)
+- Szene: Denis führt die Evakuierungslinie vor der Klinik im Rauch/Morgenlicht,
+  leeres Klemmbrett, Tragen im Hintergrund; Mara zivil abseits, hält Tür und
+  Wasserkanister, befiehlt nicht.
+- Referenzen: `bilder/referenzen-band45/denis.webp`,
+  `bilder/referenzen-band45/mara-zivil.webp`
+- Prompt-Kern: Denis 41, dunkle Haut, grau meliertes Kurzhaar/grauer Bart,
+  blau-weiße Jacke, Ruß, Mitte, Anweisungen; Mara 34, langer dunkler Zopf,
+  Petroljacke/helles Hemd/dunkle Hose, keine Rüstung/Waffe, abseits mit
+  Wasserkanister an der Tür; ganze Köpfe/Beine/Füße; kein Text/Pseudo-Schrift/
+  Logo/Schild/Tuch.
+- Prüfung: OK. Köpfe/Beine/Füße ganz, Klemmbrett leer, kein lesbarer Text,
+  keine Logos, Mara zivil. Rest: kleine abstrakte Wandmarken ohne Schrift.
+
+## §201
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-201.webp` (1600×760)
+- Web: `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-201.webp` (800×380)
+- Szene: Sela macht Mara an der Klinikwand im Rauch/Morgenlicht das faire
+  Angebot, offene Hand ohne Berührung; Mara zivil mit leeren Händen.
+- Referenzen: `bilder/referenzen-band45/mara-zivil.webp`,
+  `bilder/referenzen-band45/sela-sss.webp`
+- Prompt-Kern: Mara 34, langer dunkler Zopf, Zivil, keine Rüstung/Waffe/
+  Ausweis, beide leeren Hände sichtbar; Sela erwachsene Posthumane, silbernes
+  Kurzhaar, weiß-türkis SSS unter dunklem Mantel, ruhiges Angebot; warme Tür
+  zwischen ihnen; ganze Köpfe/Beine/Füße; kein Text/Pseudo-Schrift/Logo/Tuch.
+- Prüfung: OK. Köpfe/Beine/Füße ganz, leere Hände sichtbar, kein Text/Logo.
+  Rest: Selas SSS wirkt eher Rüstung/Mantel als Einsatzkleidung.
+
+## §202
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-202.webp` (1600×760)
+- Web: `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-202.webp` (800×380)
+- Szene: Braga liest langsam ein leeres Befehlsblatt, Milo spricht ruhig
+  lächelnd mit ihr, Ibarra abseits tippt schnell auf leerem Leuchtgerät,
+  Mara zivil beobachtet von der Seite.
+- Referenzen: `bilder/referenzen-band45/braga.webp`,
+  `html/assets/img/figur-175-1.webp` (Milo),
+  `html/assets/img/figur-04-1.webp` (Ibarra),
+  `bilder/referenzen-band45/mara-zivil.webp`
+- Prompt-Kern: Braga Frau 55, grauer Dutt, dunkelblaue Kleidung ohne Abzeichen,
+  liest leeres Blatt; Milo Anzug unter Weste, müdes ehrliches Gesicht, lächelt;
+  Ibarra 52, graue Stoppeln, tippt schnell auf Gerät nur mit abstrakten Balken;
+  Mara 34 zivil, beobachtet; genau vier Personen; ganze Köpfe/Beine/Füße;
+  kein Text/Pseudo-Schrift/Logo/Abzeichen/Tuch.
+- Prüfung: FEHLER / Neu erzeugen empfohlen. Köpfe ganz, kein lesbarer Text
+  (Bildschirme nur abstrakte Wellen/Balken), Braga grauer Dutt, Mara zivil.
+  Aber Beine/Füße nicht ganz: Maras und Bragas Füße hinter dem Tisch verdeckt,
+  Milos Schuhe am unteren Bildrand angeschnitten. Ibarra trägt langen Mantel.
+
+## §203
+- Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-203.webp` (1600×760)
+- Web: `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-203.webp` (800×380)
+- Szene: Tomas angezogen auf der Bettkante, hält Maras Hand und tröstet sie;
+  Mara zivil daneben, weint still; Klinik, Rauch/Hafen vor dem Fenster.
+- Referenzen: `bilder/referenzen-band45/mara-zivil.webp`,
+  `html/assets/img/figur-05-1.webp` (Tomas)
+- Prompt-Kern: Mara 34, langer dunkler Zopf, Zivil, keine Rüstung, Tränen;
+  Tomas 31, dünn/krank, Alltagskleidung, Bettkante, dünne feste Finger an
+  Maras Hand, stolz/tröstend; leerer Stuhl; ganze Köpfe/Beine/Füße;
+  kein Text/Pseudo-Schrift/Logo/Tuch, keine weiteren Personen.
+- Prüfung: FEHLER / Neu erzeugen empfohlen. Köpfe ganz, Hände/Tomas-Beine
+  ganz, Mara zivil und weinend, kein Text/Logo. Aber buntes Tuch liegt über
+  Maras Stuhl (nicht in ihrer Hand, trotzdem Verwechslungsgefahr mit Linas
+  Halstuch; weiteres Tuch auf dem Beistelltisch) und Maras Stiefel sind am
+  unteren Bildrand angeschnitten. Tomas mit kleinem Zopf/Pferdeschwanz.
+
+---
+
+# Register Akt 4 Fragment 204 — Band 4 PanO §204, 206, 207, 208
+
+Stand 2026-12-30. Quelle frisch gelesen: `raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md` (§199–210, je Bild Abschnitt + Nachbarabschnitte).
+Ablage je Bild: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` (1600×760) + `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` (800×380). Rohbilder in `bilder/abschnitte-band4-pano-neu/roh-akt4/`. 4 `media.image_gen`-Aufrufe (1600×760), keine Edits. Nichts hochgeladen, kein Kontaktbogen.
+Regeln: Lina nie lebend (nur Halstuch/Kapsel als Gegenstand bei June, wie im Text §204/§207), kein buntes Tuch in Maras Hand, keine Pseudo-Schrift/Text/Logos, Köpfe/Beine ganz, Mara Zivil.
+
+## §204
+- Ort/Tageszeit: Klinik-Warteraum, Morgen, Hafen durchs Fenster.
+- Wer/Kleidung: June Alvarez, erwachsene Frau, lange wellige braune Haare, orange Hibiskusblüte, helle creme-orange-türkise Kleidung; Mara Voss 34, Zivil (Petroljacke, helles Hemd, dunkle Hose), keine Rüstung/Waffe.
+- Handlung: June hält Linas gefaltetes Halstuch wie einen ungeöffneten Brief an der Brust und fragt, was sie hoffen darf; Mara antwortet ehrlich mit leeren offenen Händen.
+- Muss sichtbar: gefaltetes buntes Halstuch bei June, Maras leere Hände, Abstand zwischen beiden.
+- Referenzen (nur Identität): `bilder/referenzen-band45/june.webp`, `bilder/referenzen-band45/mara-zivil.webp`.
+- Rohdatei: `bilder/abschnitte-band4-pano-neu/roh-akt4/media-generation-farbige-anime-sci-fi-illustrat-0-36aeb54a-6778-4212-a27b-9326ac0b3913.webp`
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Einstellung, Figuren nur etwa 60 Prozent der Bildhöhe, viel Raum über den Köpfen und freier Boden unter den Füßen. Ruhiger Klinik-Warteraum am Morgen, warmes Sonnenlicht durch große Fenster, Hafen unscharf draußen, schlichte leere Wände. Genau zwei erwachsene Frauen, jede nur einmal, ganze Köpfe mit Abstand zum Bildrand, ganze Beine und Füße vollständig sichtbar, nichts abgeschnitten, kein Möbel vor den Beinen. Links June wie im ersten Referenzbild, deutlich erwachsene Frau mit langen welligen braunen Haaren und oranger Hibiskusblüte, helle creme-orange-türkise Jacke, steht und hält ein ordentlich gefaltetes buntes Halstuch in Korall-Orange, Türkis und Creme mit beiden Händen an der Brust wie einen ungeöffneten Brief, traurig und fragend. Rechts Mara wie im zweiten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, ausschließlich Zivilkleidung: dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rangabzeichen, beide Hände leer und offen, kein Tuch in Maras Hand, antwortet ehrlich und ohne Trostversprechen. Keine weitere Person, keine lebende Lina. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Abzeichen, keine Wasserzeichen, alle Flächen leer.“
+- Prüfung (selbst angesehen, roh + final/Web): Ort ja, Personen/Geschlecht ja, Mara Zivil ja, Handlung ja, Köpfe ganz ja, Beine/Füße ganz ja, kein Text/Logo/Pseudo-Schrift erkennbar, kein Tuch in Maras Hand ja, keine lebende Lina ja.
+- Restfehler: June wirkt jung und trägt Shorts statt langer Hose; Mara deutlich größer als June; leere Wandplatte links ohne Zeichen.
+
+## §206
+- Ort/Tageszeit: Klinik-Zimmer, Tag, Bettkante.
+- Wer/Kleidung: Tomas Voss 31, krank/dünn, schlichte Zivilkleidung; Mara Voss 34, Zivil, keine Rüstung.
+- Handlung: Tomas sitzt angezogen auf der Bettkante, hält Maras Hand fest; Mara sitzt dicht daneben und weint offen, keine Rüstung zwischen den Geschwistern.
+- Muss sichtbar: Handkontakt, Bettkante, Maras Tränen, beide Füße auf dem Boden.
+- Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `html/assets/img/figur-05-1.webp` (Tomas).
+- Rohdatei: `bilder/abschnitte-band4-pano-neu/roh-akt4/media-generation-farbige-anime-sci-fi-illustrat-0-60b6b752-fd92-4cd1-810c-f19fe8137de6.webp`
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Einstellung, Figuren nur etwa 60 Prozent der Bildhöhe, viel Raum über den Köpfen und freier Boden unter den Füßen. Schlichtes helles Klinik-Zimmer am Tag, warmes Fensterlicht, leere Wände, ein einfaches Bett an der Seite. Genau zwei erwachsene Geschwister, jede Person nur einmal, ganze Köpfe mit Abstand zum Bildrand, ganze Beine und Füße vollständig sichtbar, nichts abgeschnitten. Rechts Tomas wie im zweiten Referenzbild, 31-jähriger Mann mit dunklem welligem Haar, krank und dünn, angezogen in schlichter Zivilkleidung ohne Werkzeugweste und ohne Fahrrad, sitzt auf der Bettkante mit beiden Füßen auf dem Boden und hält fest die Hand seiner Schwester. Links neben ihm Mara wie im ersten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, ausschließlich Zivilkleidung: dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rangabzeichen, sitzt dicht neben Tomas auf der Bettkante, weint offen ohne Helm, ihre freie Hand leer, kein Tuch in ihrer Hand. Keine Rüstung zwischen den Geschwistern, keine weitere Person, keine lebende Lina. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Abzeichen, keine Wasserzeichen, alle Flächen leer.“
+- Prüfung (selbst angesehen, roh + final): Ort ja, Personen/Geschlecht ja, Mara Zivil ja, Handlung (Handhalten, Weinen) ja, Köpfe ganz ja, Beine/Füße ganz ja, kein Text/Logo/Pseudo-Schrift erkennbar, kein Tuch in Maras Hand ja, keine lebende Lina ja.
+- Restfehler: Tomas wirkt gesünder/kräftiger und lächelt leicht, Krankheit nur über schmale Statur lesbar; Stiefel statt Klinikschuhen; Wand-Steckdosenleiste ohne Zeichen.
+
+## §207
+- Ort/Tageszeit: Klinik-Wartebereich, Abend, lange Bank, Amber-Licht.
+- Wer/Kleidung: June Alvarez, erwachsene Frau, Hibiskusblüte, helle creme-orange-türkise Kleidung; Mara Voss 34, Zivil.
+- Handlung: June hält die versiegelte Kapsel in beiden Händen, gefaltetes Halstuch auf dem Schoß; Mara bleibt dicht neben ihr sitzen, Hand stützend unter Junes Händen.
+- Muss sichtbar: silberne Kapsel, gefaltetes Halstuch bei June, Maras stützende Hand, Sitzen Seite an Seite.
+- Referenzen (nur Identität): `bilder/referenzen-band45/june.webp`, `bilder/referenzen-band45/mara-zivil.webp`.
+- Rohdatei: `bilder/abschnitte-band4-pano-neu/roh-akt4/media-generation-farbige-anime-sci-fi-illustrat-0-363297bc-103f-4f6b-904d-0336b5a6ddf8.webp`
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Einstellung, Figuren nur etwa 60 Prozent der Bildhöhe, viel Raum über den Köpfen und freier Boden unter den Füßen. Ruhige Bank in einem Klinik-Wartebereich am Abend, warmes Amber-Licht, blaues Fensterlicht, schlichte leere Wände. Genau zwei erwachsene Frauen, jede nur einmal, ganze Köpfe mit Abstand zum Bildrand, ganze Beine und Füße vollständig sichtbar, nichts abgeschnitten, die Bank verdeckt keine Beine. Links June wie im ersten Referenzbild, deutlich erwachsene Frau mit langen welligen braunen Haaren und oranger Hibiskusblüte, helle creme-orange-türkise Jacke, sitzt und hält eine kleine versiegelte silberne Metallkapsel von der Größe eines Eies behutsam in beiden Händen, auf ihrem Schoß liegt ordentlich gefaltet ein buntes Halstuch in Korall-Orange, Türkis und Creme, sie schaut ernst zu Mara. Rechts Mara wie im zweiten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, ausschließlich Zivilkleidung: dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rangabzeichen, sitzt dicht neben June und bleibt bei ihr, eine offene Hand stützend unter Junes Händen, kein Tuch in Maras Hand. Keine weitere Person, keine lebende Lina. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Abzeichen, keine Wasserzeichen, alle Flächen leer.“
+- Prüfung (selbst angesehen, roh + final): Ort ja, Personen/Geschlecht ja, Mara Zivil ja, Handlung (Kapsel + Bleiben) ja, Köpfe ganz ja, Beine/Füße ganz ja, kein Text/Logo/Pseudo-Schrift erkennbar, kein Tuch in Maras Hand ja, keine lebende Lina ja.
+- Restfehler: June wirkt jung, Shorts; Kapsel ei-förmig glatt ohne Siegelnaht; beide schauen auf die Kapsel statt einander an.
+
+## §208
+- Ort/Tageszeit: Vor der Klinik in Porto Azul, Abend, Hafen im Hintergrund.
+- Wer/Kleidung: Helena Braga, 55-jährige Frau, grauer Dutt, blau-weiße Offiziersuniform ohne Orden/Abzeichen; Mara Voss 34, Zivil.
+- Handlung: Braga reicht Mara den kalten Tee (kein Dampf), ihr eigener Becher dampft; Mara nimmt ihn entgegen und hört zu.
+- Muss sichtbar: zwei Teebecher, nur einer dampfend, Bragas grauer Dutt, Klinikfassade ohne Schilder.
+- Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `bilder/referenzen-band45/braga.webp`.
+- Rohdatei: `bilder/abschnitte-band4-pano-neu/roh-akt4/media-generation-farbige-anime-sci-fi-illustrat-0-cad203ce-94a4-47af-b878-068d9bdad981.webp`
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, sehr weite Einstellung, Figuren nur etwa 60 Prozent der Bildhöhe, viel Raum über den Köpfen und freier Boden unter den Füßen. Abend vor einer schlichten Klinik in Porto Azul, warmes goldenes Licht, blaue Schatten, Hafen unscharf im Hintergrund, leere Fassade ohne Schilder. Genau zwei erwachsene Frauen, jede nur einmal, ganze Köpfe mit Abstand zum Bildrand, ganze Beine und Füße vollständig sichtbar, nichts abgeschnitten. Rechts Braga wie im zweiten Referenzbild, 55-jährige Frau mit grauem Haar im Dutt, blau-weiße Offiziersuniform ohne Orden, ohne Abzeichen und ohne Logos, hält einen dampfenden Becher Tee und reicht Mara einen zweiten Becher ohne Dampf. Links Mara wie im ersten Referenzbild, 34-jährige Frau mit langem dunklem Zopf, ausschließlich Zivilkleidung: dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rangabzeichen, nimmt den kalten Tee mit einer Hand entgegen, die andere Hand leer, kein Tuch in ihrer Hand, hört ernst zu. Kein Bericht, kein Papier, keine weitere Person, keine lebende Lina. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Symbole, keine Abzeichen, keine Wasserzeichen, alle Flächen leer.“
+- Prüfung (selbst angesehen, roh + final): Ort ja, Personen/Geschlecht/Alter (Braga 55, grauer Dutt) ja, Mara Zivil ja, Handlung (kalter Tee) ja, Köpfe ganz ja, Beine/Füße ganz ja, kein Text/Logo/Pseudo-Schrift erkennbar, kein Tuch in Maras Hand ja, keine lebende Lina ja.
+- Restfehler: winzige graue Kragenmarken an Bragas Uniform (nicht lesbar, kein Logo); Übergabe schon vollzogen statt im Reichen; Klinik eher Hotel-Lobby-Fassade.
+
+---
+
+# Register Stimmungsbilder Band 4 PanO Akt 4, Abschnitte 209, 210, 212, 213
+
+Erstellt 2026-12-30. Manuskript frisch gelesen:
+`https://raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md`,
+Abschnitte 207–215 (Zielabschnitte mit Nachbarn).
+Referenzen nur für Identität: `bilder/korrektur-selin-warm/selin-referenz-warm.webp`
+(Selin), `bilder/referenzen-band45/mara-zivil.webp` (Mara zivil),
+`bilder/referenzen-band45/sela-sss.webp` + `html/assets/img/figur-171-1.webp`
+(Sela), `bilder/referenzen-band45/denis.webp` (Denis).
+Regeln eingehalten: Lina nirgends lebend (abwesend), kein buntes Tuch in
+Maras Hand, keine Pseudo-Schrift/Text/Logos, Köpfe/Beine ganz,
+Mara Zivil, Selin Frau. Braga/DAK-7 kommen in diesen Abschnitten nicht vor.
+`media.image_gen` 1600×760, 4 Aufrufe, je Bild erster Versuch.
+Nicht hochgeladen, kein Kontaktbogen.
+
+Dateien je Abschnitt: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp`
+1600×760 und `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp`
+800×380.
+
+## Abschnitt 209
+
+Szene: Selin sucht zivile Wege für Tomas, Mara hilft, Listen zu lesen und
+Tomas' Akte als Mensch zu schreiben; dünne Linie aus Karten am Tisch.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, warmer Abend in einem kleinen Klinikbüro in Porto Azul, goldenes Lampenlicht, blaues Fensterlicht. Selin aus dem ersten Bild, nur einmal, erwachsene Frau und Ärztin mit langen dunklen Locken offen, Hibiskusblüte im Haar, weißem Mantel mit türkis-orangen Akzenten, sitzt an einem Tisch und zeigt Mara eine dünne, ehrliche Linie aus leeren farbigen Karten und blanken Listenblättern ohne jede Schrift. Mara aus dem zweiten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung, dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rang, sitzt daneben, sagt einen Namen und legt eine Hand ruhig auf die Karten. Hoffnung, Verantwortung, kein buntes Tuch in Maras Hand, keine weitere Person. Beide ganzen Körper mit Köpfen und Beinen und Füßen vollständig im Bild, deutlicher Abstand zu allen Bildrändern, nichts abgeschnitten. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch. Selin Frau mit Hibiskus, Mara zivil mit Zopf,
+Köpfe/Beine/Füße ganz, Karten blank.
+Restfehler: Selins Ausweis ist ein winziges textloses Rechteck mit
+Mini-Foto; Stethoskop und Turnschuhe wie auf der freigegebenen warmen
+Selin-Referenz; Tomas selbst nicht im Bild (Szene ist die Listenarbeit).
+
+## Abschnitt 210
+
+Szene: Sela wartet am Hafen im Abendlicht, faires Angebot schriftlich ohne
+Kleingedrucktes; Mara Zivilistin, Hände an der Hose.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Hafen von Porto Azul im Abendlicht, Wasser schlägt gegen die Kaimauer, schöne beschädigte Hafenstadt, orange und türkis leuchtender Himmel, nasse Steine. Sela aus dem ersten und zweiten Bild, nur einmal, erwachsene posthumane Frau mit silbernem Kurzhaar, ruhigem präzisem Gesicht, weiß-türkiser SSS-Kleidung mit dunklem Mantel, steht auf der Kaimauer und hält Mara einen geschlossenen blanken Umschlag ohne jede Schrift hin, faires Angebot, kein Köder. Mara aus dem dritten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung, dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rang, steht ihr gegenüber und reibt sich nachdenklich die Hände an der Hose ab, frei zu gehen oder zu bleiben. Kein buntes Tuch in Maras Hand, keine weitere Person. Beide ganzen Körper mit Köpfen und Beinen und Füßen vollständig im Bild, deutlicher Abstand zu allen Bildrändern, nichts abgeschnitten. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch. Sela silberhaarig weiß-türkis, Mara zivil,
+Umschlag blank, Köpfe/Beine/Füße ganz, Hafen Abendlicht.
+Restfehler: Selas SSS-Kleidung liest sich stark rüstungsartig mit Cape
+statt dunklem Mantel; Hintergrundgebäude sehr zerstört/scaffoldig,
+keine lesbaren Zeichen.
+
+## Abschnitt 212
+
+Szene: Nacht in Selins kleinem Zimmer, Mara wach auf der Pritsche, Gast
+statt Lieutenant; Selin am Fußende, Listen an der Wand.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Nacht in Selins kleinem trockenem Klinik-Zimmer, warmes Türlicht, ruhige blaue Schatten, Wand mit leeren farbigen Karten ohne jede Schrift. Mara aus dem zweiten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung, dunkle Petroljacke und dunkle Hose, keine Rüstung, keine Waffe, liegt wach auf einer schmalen Pritsche, ganzer Körper von Kopf bis Füßen sichtbar, lernt Gast zu sein statt Lieutenant. Selin aus dem ersten Bild, nur einmal, erwachsene Frau und Ärztin mit langen dunklen Locken offen, Hibiskusblüte im Haar, weißem Mantel mit türkis-orangen Akzenten, sitzt müde und klar am Fußende der Pritsche und spricht leise mit ihr. Kein buntes Tuch in Maras Hand, keine weitere Person. Beide Köpfe und Beine und Füße vollständig im Bild, deutlicher Abstand zu allen Bildrändern, nichts abgeschnitten. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch. Mara zivil wach liegend, Selin Frau mit
+Hibiskus, Karten blank, Köpfe/Beine/Füße ganz.
+Restfehler: Pritsche liest sich als Klinikbett mit verstellbarem Kopfteil;
+Selin sitzt seitlich nahe dem Fußende statt direkt am Fußende; winziger
+textloser Ausweis an Selins Mantel.
+
+## Abschnitt 213
+
+Szene: Nacht vor der Klinik, Denis zählt seine Leute in drei Spalten,
+Mara bleibt aus der Befehlskette und stellt die Feldflasche neben seine
+Karten.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, Nacht draußen vor der Klinik in Porto Azul, warmes Türlicht, blaue Nacht, nasse Steine mit bunten Reflexen. Denis aus dem ersten Bild, erwachsener Mann mit dunkler Haut, grau meliertem Kurzhaar und grauem Bart, blau-weißer Jacke, geht langsam vorbei und zählt seine Leute in einem blanken Notizbuch mit drei leeren farbigen Spalten ohne jede Schrift, Namen statt Zahlen, führt ohne Lieutenant. Mara aus dem zweiten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung, dunkle Petroljacke, helles Hemd, dunkle Hose, keine Rüstung, keine Waffe, kein Rang, steht respektvoll an der Tür, hört zu ohne zu befehlen und stellt eine Feldflasche neben blanke Kartenblätter ohne jede Schrift auf einen kleinen Tisch. Kein buntes Tuch in Maras Hand, keine weitere Person im Vordergrund. Beide ganzen Körper mit Köpfen und Beinen und Füßen vollständig im Bild, deutlicher Abstand zu allen Bildrändern, nichts abgeschnitten. Keine Pseudo-Schrift, kein Text, keine Buchstaben, keine Zahlen, keine Logos, keine Wasserzeichen.
+
+Prüfung: Ja, erster Versuch. Denis grau meliert mit Bart und drei blanken
+farbigen Spalten, Mara zivil mit Feldflasche an den Karten, Köpfe/Beine/
+Füße ganz, keine Schrift.
+Restfehler: Kartenblätter zeigen schwache Kartenlinien (keine Buchstaben/
+Zahlen); Denis' Notizbuch wirkt groß wie ein Zeichenblock; Hintergrund
+zeigt Hafenlichter statt reiner Klinikfront.
+
+---
+
+# Register-Fragment Band 4 PanO Akt 4, Abschnitte 214, 215, 216, 218
+
+Erstellt 2026-12-30. Manuskript frisch gelesen:
+`https://raw.githubusercontent.com/firulais/scifi-book/main/band4/manuskript-pano/akt4.md`
+(Abschnitte 209–224, Schwerpunkt 211–219).
+Referenzen nur für Identität: `bilder/referenzen-band45/mara-zivil.webp`,
+`bilder/referenzen-band45/june.webp`, `bilder/referenzen-band45/denis.webp`,
+Tomas `html/assets/img/figur-05-1.webp`. Selin, Braga und DAK-7 kommen in
+diesen vier Abschnitten nicht vor.
+Regeln eingehalten/geprüft: Lina nie lebend, kein buntes Tuch, keine
+Pseudo-Schrift/Text/Logos, Mara Zivil. Kein Upload, kein Kontaktbogen.
+Dateien je Abschnitt: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp`
+1600×760 und `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp`
+800×380. Rohdateien in `bilder/abschnitte-band4-pano-neu/roh-214-218/`.
+4 Bildaufrufe, keine Korrektur-Edits (Maximum erreicht).
+
+## Abschnitt 214
+
+Szene: Nacht, Klinikraum. Mara in Zivil wacht auf einem Stuhl bei der
+schlafenden June; gepolsterte Kapseltasche neben dem Bett. Kein Halstuch
+im Bild (Regel „kein buntes Tuch" geht der Manuskript-Erwähnung vor).
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, ruhige Nacht in einem kleinen Klinikraum in Porto Azul, warmes Lampenlicht, tiefblaues Fenster mit fernen Hafenlichtern. Links sitzt Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung mit dunkler Petrol-Hafenjacke und hellem Hemd, keine Rüstung, keine Waffe, kein Rangabzeichen; sie wacht still auf einem Stuhl und schaut zu June. Rechts schläft June aus dem zweiten Bild, erwachsene Frau mit langen welligen braunen Haaren und orangefarbener Hibiskusblüte, friedlich in einem Klinikbett unter einer schlichten Decke, lächelt im Schlaf und weint zugleich. Neben dem Bett steht eine geschlossene gepolsterte Kapseltasche. Ganz wichtig: kein buntes Tuch, kein Halstuch, kein Stoff in den Händen, das Tuch aus den Referenzbildern nicht übernehmen; keine dritte Person. Weite Einstellung, beide Köpfe und beide Körper vollständig im Bild, nichts abgeschnitten. Keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Szene, Personen, Zivilkleidung, schlafende/weinende June,
+Kapseltasche, kein buntes Tuch, kein Text/Logo: ja. Köpfe ganz: ja.
+Restfehler: Maras Stiefelspitzen unten am Bildrand leicht angeschnitten
+(Beine ganz, Füße nicht ganz); ein Infusionsständer neben Junes Bett lässt
+sie wie eine Patientin wirken (im Text schläft sie nur dort); die
+Kapseltasche liest sich als großer Koffer.
+
+## Abschnitt 215
+
+Szene: Nacht, Klinikraum. Mara in Zivil sitzt bei Tomas im Bett und hält
+seine Hand; keine Rüstung zwischen den Geschwistern.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, stille Nacht in einem Klinikraum in Porto Azul, warmes Lampenlicht gegen blaues Fensterlicht. Rechts liegt Tomas aus dem zweiten Bild, 31-jähriger erwachsener Mann mit dunklem welligem Haar und kleinem Zopf, krank und müde im Halbschlaf in einem Klinikbett unter einer schlichten Decke, seine linke Seite schwach. Links sitzt seine Schwester Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung mit dunkler Petrol-Hafenjacke und hellem Hemd, keine Rüstung, keine Waffe, kein Rangabzeichen; sie hält sanft seine Hand und bleibt bei ihm. Keine Rüstung zwischen den Geschwistern, kein Fahrrad, keine Werkzeuge, kein buntes Tuch. Weite Einstellung, beide Köpfe und beide Körper vollständig im Bild, nichts abgeschnitten. Keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Szene, Personen, Handhalten, Zivilkleidung, kein buntes Tuch,
+kein lesbarer Text/Logo: ja. Köpfe ganz: ja.
+Restfehler: Maras Unterschenkel/Füße unterhalb des Bildrands (Beine nicht
+ganz); Tomas' Bett läuft rechts aus dem Bild; Monitor rechts zeigt nur
+Wellenlinien ohne Schrift; eine zweite Jacke hängt über Maras Stuhllehne.
+
+## Abschnitt 216
+
+Szene: Früher Morgen, Klinikraum. Mara in Jeans und Hafenjacke am
+Waschbecken vor dem Spiegel, Gesicht gewaschen; Mappe und geschlossener
+Stift auf dem Tisch, Hafen im Morgenlicht.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, früher Morgen in einem kleinen Klinikraum in Porto Azul, goldenes Morgenlicht durch ein Fenster mit Hafen und Kränen draußen. Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, steht allein in Zivilkleidung vor einem Waschbecken mit Spiegel: Jeans, dunkle Petrol-Hafenjacke, helles Hemd, keine Rüstung, keine Waffe, kein Dienstausweis, kein Rangabzeichen. Sie hat sich gerade das Gesicht gewaschen, Wassertropfen auf der Haut, und schaut entschlossen und ehrlich in ihr eigenes Spiegelbild, das nur dieselbe Frau zeigt. Auf einem Tisch daneben liegen eine schlichte geschlossene Mappe und ein geschlossener Stift. Kein buntes Tuch, kein Halstuch, das Tuch aus dem Referenzbild nicht übernehmen. Weite Einstellung, Kopf, Beine und Füße vollständig im Bild, nichts abgeschnitten. Keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Ja. Mara Zivil, Spiegel nur dieselbe Frau, Kopf/Beine/Füße ganz,
+kein buntes Tuch (nur schlichte Handtücher), kein Text/Logo.
+Restfehler: winzige leere Etiketten auf Flaschen; ein medizinisches Kreuz
+am Schrank links (Symbol, kein Logo/Text); Container draußen tragen
+unleserliche Kleinstmarken.
+
+## Abschnitt 218
+
+Szene: Morgen, Klinikstufe. Mara in Zivil kniet und bindet einem Kind den
+Schuh; hinter ihr führt Denis sein Team mit Handgeste an.
+
+Prompt wörtlich:
+
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, heller Morgen auf der Stufe vor einer Klinik in Porto Azul, warmes Sonnenlicht, Hafen und Evakuierungskisten im Hintergrund. Im Vordergrund kniet Mara aus dem ersten Bild, erwachsene Frau mit langem dunklem Zopf, in Zivilkleidung mit dunkler Petrol-Hafenjacke, hellem Hemd und Jeans, keine Rüstung, keine Waffe, kein Rangabzeichen; sie bindet einem kleinen stehenden Kind freundlich den Schuh zu. Hinter ihr steht Denis aus dem zweiten Bild, erwachsener Mann mit dunkler Haut, graumeliertem Kurzhaar und grauem Bart, in blau-weißer Jacke, aufrecht und bereit, und gibt mit einer Handgeste seinem Team Anweisungen; zwei Teammitglieder hören an der Seite zu. Mara führt nicht, Denis führt. Kein buntes Tuch, kein Halstuch, kein Buch. Weite Einstellung, alle Köpfe, Beine und Füße vollständig im Bild, nichts abgeschnitten. Keine Pseudo-Schrift, kein Text, keine Logos, keine Abzeichen, keine Wasserzeichen.
+
+Prüfung: Ja. Mara Zivil am Kinderschuh, Denis führt, alle Köpfe/Beine/Füße
+ganz, kein buntes Tuch, kein lesbarer Text/Logo.
+Restfehler: winzige unleserliche Marken auf Evakuierungskisten und an der
+Kliniktür; Denis' Geste liest sich eher als Erklären denn als Befehl.
+
+---
+
+# Register-Fragment Band 4 PanO Akt 4 — §219–222 (2026-12-30)
+
+Manuskript frisch: `band4/manuskript-pano/akt4.md` (raw.githubusercontent.com/firulais/scifi-book/main), §218–224 gelesen.
+Quelle: `bilder/abschnitte-band4-pano-neu/abschnitt-NNN.webp` (1600×760), Web: `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-NNN.webp` (800×380).
+§223 offen (max. 4 Aufrufe je Antwort) — Parent ergänzt.
+Kein Upload, kein Kontaktbogen.
+
+## §219 — June mit Halstuch und Kapsel, Mara zivil
+Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `bilder/referenzen-band45/june.webp`
+Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild, beide Frauen ganz im Bild, Köpfe und Beine vollständig sichtbar, Abstand zum Bildrand. Erste Referenz nur Identität Mara, zweite nur Identität June. Mara, 34, Zivilkleidung dunkle Petroljacke, keine Rüstung, kein Rang, leere Hände, steht June gegenüber und spricht ernst und warm. June, erwachsene Frau, hält gefaltetes buntes Halstuch und eine kleine glatte Kapsel fest an der Brust, traurig und entschlossen, Blick auf Mara. Keine dritte Person. Klinikstufe am Morgen, warmes Licht, Hafenstadt im Hintergrund, Bewegung im Haar und Jacken. Keine Schrift, keine Pseudo-Schrift, keine Logos, keine Abzeichen.
+Prüfung: Lina nicht im Bild, buntes Tuch in Junes (nicht Maras) Hand, Kapsel sichtbar, Mara zivil/leere Hände, keine Schrift/Logos. Fehler: Schuhe beider am unteren Bildrand angeschnitten; June wirkt jung, kurze Hose.
+
+## §220 — Tomas auf Bettkante, Mara hält seine Hand
+Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `html/assets/img/figur-05-1.webp` (Tomas)
+Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild, beide Personen ganz im Bild, Köpfe und Beine vollständig sichtbar, Abstand zum Bildrand. Erste Referenz nur Identität Mara, zweite nur Identität Tomas. Mara, 34, Zivilkleidung dunkle Petroljacke, keine Rüstung, sitzt neben ihrem kranken Bruder Tomas auf der Kante eines Klinikbetts, hält seine Hand, Tränen, er hält sie tröstend fest. Tomas angezogen, müde aber aufrecht, als wolle er noch irgendwohin gehen. Helles Klinikfenster, warmes Morgenlicht, leise Nähe statt Dramatik. Keine Schrift, keine Pseudo-Schrift, keine Logos, keine Abzeichen.
+Prüfung: Hände gehalten, Tränen bei Mara, Tomas angezogen auf Bettkante, keine Schrift/Logos. Fehler: Schuhe am unteren Rand angeschnitten; Tomas wirkt eher heiter als krank, Infusionsständer/Monitor heutig.
+
+## §221 — Sela am Hafen, Mara liest Angebot
+Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `bilder/referenzen-band45/sela-sss.webp`
+Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild, beide Frauen ganz im Bild, Köpfe und Beine vollständig sichtbar, Abstand zum Bildrand. Erste Referenz nur Identität Mara, zweite nur Identität Sela. Mara, 34, Zivilkleidung dunkle Petroljacke und Jeans, keine Rüstung, liest konzentriert ein leeres weißes Blatt, Finger unter einer unsichtbaren Zeile. Sela, silbernes Kurzhaar, dunkler langer Mantel ohne Abzeichen, wartet ruhig daneben, Hände frei. Hafen am Morgen, Kräne und Wasser im Hintergrund, Wind in Mänteln, warmes Licht. Blatt völlig leer. Keine Schrift, keine Pseudo-Schrift, keine Logos, keine Abzeichen.
+Prüfung: Köpfe/Beine ganz, Blatt leer, Sela dunkler Mantel ohne Abzeichen, Mara zivil, keine Schrift/Logos. Kein Fehler notiert.
+
+## §222 — Mara allein zivil vor Klinik
+Referenz (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`
+Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild, eine einzige Frau ganz im Bild, Kopf und Beine vollständig sichtbar, Abstand zum Bildrand. Referenz nur Identität Mara. Mara, 34, allein in Zivilkleidung, Jeans und Hafenjacke, keine Rüstung, kein Rang, Hände frei und leer an den Seiten, steht still vor einer Klinik und schaut entschlossen in den Morgen. Keine andere Person, kein Halstuch sichtbar. Klinikfassade, Hafenlicht, Wind im Haar, ruhiger Blickfang. Keine Schrift, keine Pseudo-Schrift, keine Logos, keine Abzeichen, keine Schilder.
+Prüfung: allein, Jeans/Hafenjacke, Hände frei/leer, kein Tuch, Kopf/Beine ganz, keine Schrift/Logos/Schilder. Kein Fehler notiert.
+
+## Offen
+- §223 nicht erzeugt (Limit 4), Parent ergänzt.
+
+---
+
+## §223 | Morgen, Klinik/Hafen Porto Azul, Evakuierungslinie
+Wer: Mara Zivilistin (Jeans, Hafenjacke, keine Rüstung/Rang/Waffe, Hände leer), Denis zählt Leute, June hält Kapsel und Linas buntes Halstuch; Lina tot, nicht im Bild
+Tut: Mara geht warnend auf Wartende zu
+Referenzen: mara-zivil.webp, denis.webp, june.webp (nur Identität)
+Prompt wörtlich: Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Querformat. Erster Referenz: Mara Voss, Frau 34, nur Aussehen. Zweite: Denis Adeyemi, Mann 41 grauer Bart, nur Aussehen. Dritte: June Park, erwachsene Frau, nur Aussehen. Szene am Morgen vor Klinik und Hafen in Porto Azul, Evakuierungslinie: Mara als Zivilistin in Jeans und Hafenjacke, keine Rüstung, kein Rang, keine Waffe, Hände leer und frei, kein Tuch in der Hand, geht warnend auf wartende Menschen zu und spricht einen Namen; Denis daneben zählt seine Leute an den Fingern; June hält eine kleine warme Kapsel und ein buntes Halstuch an der Brust (Lina ist tot, nicht im Bild). Ganze Figuren, Köpfe und Beine vollständig im Bild mit Abstand zu allen Rändern, keine angeschnittenen Schuhe. Keine Schrift, keine Pseudo-Schriftzeichen, keine Logos, keine Abzeichen.
+Prüfung: Ort/Personen/Kleidung/Handlung ok, Köpfe/Beine ganz, kein Text/Logo, kein Tuch in Maras Hand
+Restfehler: June wirkt jung (kurze Hose); Kapsel kaum sichtbar, Halstuch groß; Denis zählt eher am Gerät als an Fingern
+Datei: abschnitt-223.webp 1600x760, web/band4-pano-abschnitt-223.webp 800x380
