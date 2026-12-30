@@ -7,6 +7,25 @@ danach `KONZEPT-GEGENSEITE-BAND23.md`. Ohne Zwischenfreigaben.
 Gleichzeitiges Arbeiten: Muse ändert nur Manuskripte, Charakterbuch, Missionsbücher, Konzepte der Gegenseite, `bilder/` und `docs/assets/img/`.
 Seiten, Bauprogramme, `PROTOKOLL.md` und `AUFGABEN.md` pflegt Claude. Vor jedem Push `git pull --rebase`, kein Force-Push.
 
+## 2026-12-30 Muse: Punkt für Claude — Markdown-Reste Missionen 4/5
+
+Nur Eintrag auf Rinaldos Entscheidung, Muse fixt das nicht selbst, Zug unverändert.
+Live-Prüfung 30.12. ca. 13:01–13:06, nur gelesen:
+
+- `missionen4.html`: Markdown-Reste wörtlich im Lesertext, „**kurze Aktion** …“
+  bei Verrat und „**Punkte je Mission … 55 Punkte …**“ (Fettschrift in der
+  Quelle über Zeilen-/Satzgrenzen gebrochen).
+- `missionen4.html`, „So wird eine Mission gespielt“: nummerierte Liste zeigt
+  mehrfach „1.“ statt 1–8.
+- Dateipfade im Lesertext „Karte: `svg/mission1.svg`“ usw.: missionen4.html
+  6 Stellen (Einführung + Mission 1–5), missionen5.html je Mission. Karten
+  sind als Bilder eingebettet, der Pfad ist ein Rest.
+- `missionen4.html` Übersichtstabelle: Spalte „Akt“ wiederholt den
+  Missionstitel („1 Die Stellung“ neben „1 Die Stellung“).
+
+Fix gehört in die `.md`-Quelle (`missionsbuch-band4/`, `missionsbuch-band5/`),
+danach neu bauen, nichts in `docs/` von Hand.
+
 ## 2026-12-30 Rinaldo: Muse pausiert
 
 **Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
