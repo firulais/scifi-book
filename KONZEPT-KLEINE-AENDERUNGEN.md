@@ -7,3 +7,4 @@
 | K1 | Startseite: Zeile „Figuren: Band 4 · Band 5“ streichen. Figurenseite bekommt Filter Alle · Band 1–5. | vereinbart |
 | K2 | Startseite: „Gratis“ oben im Einleitungstext streichen. Fußzeile bleibt. | vereinbart |
 | K3 | Impressum. | **gestrichen** (Rinaldo, 30.12.: leer lassen). Nichts einbauen, auch keine Ersatzangaben. |
+| K4 | Spielkarten: Zeile „CC · BTS · VITA · S · Pkt · SWC“ zu klein. Vorschlag: eigene Reihe großer Kästchen mit Kurzwort darunter (wie bei MOV bis ARM, etwas niedriger). Gilt für alle 5 Karten, Web und PDF. | auf der Liste |
