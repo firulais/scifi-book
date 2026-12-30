@@ -40,6 +40,11 @@ COL_W = (CONTENT_W - 7 * mm) / 2
 TOP, BOTTOM = 20 * mm, 16 * mm
 FRAME_H = H - TOP - BOTTOM
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from bildquelle import quelle
+from leserfassung import lese, bildtext
+
 pdfmetrics.registerFont(TTFont("LibSans", "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"))
 pdfmetrics.registerFont(TTFont("LibSans-Bold", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"))
 pdfmetrics.registerFont(TTFont("LibSans-Italic", "/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf"))
@@ -113,7 +118,7 @@ def make_doc(path, title, subtitle, color, extra_templates=()):
 
 
 def cached_jpg(path, max_px=620):
-    p = Path(path)
+    p = quelle(path)
     tmp = CACHE / (p.parent.name + "-" + p.stem + f"-{max_px}.jpg")
     if not tmp.exists() or tmp.stat().st_mtime < p.stat().st_mtime:
         im = PILImage.open(p).convert("RGB")
@@ -123,9 +128,8 @@ def cached_jpg(path, max_px=620):
 
 
 def img_flow(path, width_mm, caption, max_h_mm=70):
-    p = Path(path)
-    if not p.exists():
-        raise FileNotFoundError(p)
+    p = quelle(path)
+    caption = bildtext(caption)
     tmp = cached_jpg(p)
     im = PILImage.open(tmp)
     w = width_mm * mm
@@ -467,12 +471,12 @@ def char_captions(name, role, sec, imgs):
             else:
                 caps.append(f"{name} — {role}, eine Szene aus Shinju." if "JSA" in role or "Kestrel" in role else f"{name} — {role}, eine Szene aus Porto Azul.")
         else:
-            caps.append(f"{name} — {role}. So tritt die Figur im Buch auf.")
+            caps.append(f"{name} — {role}.")
     return caps
 
 
 def build_characters(all_caps):
-    text = (ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
+    text = lese((ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8"))
     front, *sections = re.split(r"\n(?=## \d+\. )", text)
     assert len(sections) >= 72, len(sections)
     out = ROOT / "charakterbuch/Open-or-Burn-Charakterbuch.pdf"

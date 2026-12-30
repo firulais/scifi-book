@@ -521,10 +521,10 @@ def sheets_pdf_anhang(band, B, farbe):
             if e["nr"] not in reihenfolge:
                 reihenfolge.append(e["nr"])
     fl = [PageBreak(),
-          B.heading(f"ANHANG — CHARAKTER-SHEETS BAND {band}", farbe, 18, before=0),
+          B.heading(f"ANHANG — DIE FIGUREN DER LISTEN, BAND {band}", farbe, 18, before=0),
           Paragraph(B.inline(
               f"Jedes Mitglied der Army-Listen dieses Bands bekommt ein eigenes "
-              f"Charakter-Sheet: {len(reihenfolge)} Figuren, benannte Romanfiguren "
+              f"Porträt: {len(reihenfolge)} Figuren, benannte Romanfiguren "
               f"und Verstärkung voll beschrieben mit Werdegang, Hierarchie und "
               f"Freizeit. Keine offiziellen Profilwerte — Profile stehen in der "
               f"offiziellen Infinity Army, Link und QR-Code stehen bei den Listen."), B.body)]
@@ -545,10 +545,10 @@ def sheets_pdf_anhang(band, B, farbe):
         for b, lab in zip(f["bilder"], ["Referenz", "Stimmung", "Freizeit"]):
             path = ROOT / "docs" / b
             if path.exists():
-                cells.append([B.thumb(path, max_w_mm=52, max_h_mm=66), Spacer(1, 2),
+                cells.append([B.thumb(path, max_w_mm=B.COL_W / 3 / mm - 2, max_h_mm=45), Spacer(1, 2),
                               Paragraph(B.inline(f"{f['name']} · {lab}"), B.cap_c)])
         if cells:
-            t = Table([cells], colWidths=[B.CONTENT_W / 3.0] * len(cells))
+            t = Table([cells], colWidths=[B.COL_W / 3.0] * len(cells))
             t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"),
                                    ("ALIGN", (0, 0), (-1, -1), "CENTER"),
                                    ("LEFTPADDING", (0, 0), (-1, -1), 2),

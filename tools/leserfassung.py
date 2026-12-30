@@ -17,6 +17,7 @@ def rolle(s):
 
 def lese(text):
     """Markdown ohne interne Felder (Feld endet an Leerzeile oder nächstem Feld)."""
+    text = re.sub(r"(?ms)^## Zeitlinie[ \t]*$.*?(?=^## |\Z)", "", text)  # Konzeptnotiz; Web hat eine eigene Zeitlinie
     aus, weg = [], False
     for zeile in text.split("\n"):
         m = re.match(r"\*\*([^*]+?):\*\*", zeile)

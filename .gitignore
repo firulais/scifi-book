@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 
 release/
+tools/img-cache/

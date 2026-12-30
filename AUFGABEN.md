@@ -4,13 +4,13 @@ Stand 2026-12-30.
 
 ## Offen
 
-- [ ] PDFs Band 2 und Charakterbuch zeigen noch den alten Uprising-Text (PDF-Bau aus dem Repository nicht möglich: Quellbilder fehlen).
 - [ ] Romane aller Bände auf weitere Zeitangaben gegen NC 72 prüfen (bisher nur Stellen mit „Uprising/Aufstand“).
 - [ ] Alter für Shasvastii, ALEPH-Team und Yara festlegen (Rinaldo).
 - [ ] Zeitlinie: je Figur ein Satz pro Ereignis in ihrer Stimme.
 - [ ] Zeitlinie: Stimmungsbild je Zeitalter.
 - [ ] Jahre nach NC 67 an einer offiziellen Quelle prüfen.
-- [ ] Alle PDFs enthalten noch interne Notizen und alte Texte (Neubau braucht die Quellbilder).
+- [ ] Die übrigen PDFs (Band 1, Shasvastii, Band 3 bis 5, Missionsbücher 1, 3 bis 5) enthalten noch alte Texte. Neubau geht jetzt mit den Webbildern (tools/bildquelle.py).
+- [ ] Figurenkästen der Web-Romane Band 1 (PanO, Shasvastii) lesen tools/hoerbuch/figuren.json, eine Kopie. Aus CHARAKTERBUCH.md erzeugen.
 
 ## Hörbücher (baut Rinaldo lokal, wenn alles fertig ist)
 
