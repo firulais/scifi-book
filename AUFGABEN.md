@@ -30,4 +30,4 @@ Stand 2026-12-30.
 - [x] Handy-Menü nach Entwurf umgesetzt.
 - [x] Startseite neu nach Entwurf.
 - [x] Interne Notizen aus den Webseiten entfernt.
-- [ ] Band 4 PanO: erst 8 echte Stimmungsbilder. Für 42 weitere Abschnitte (7, 13, 19 usw. wie in den anderen Tracks) Szenenbilder erzeugen.
+- [ ] Band 4 PanO: erst 8 echte Stimmungsbilder. Muse erzeugt 44 weitere (`ANWEISUNG-MUSE-BILDER-BAND4-PANO.md`), danach prüft Claude und blendet sie ein.

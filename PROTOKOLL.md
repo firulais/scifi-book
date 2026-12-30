@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Auftrag an Muse: 44 Stimmungsbilder Band 4 PanO (Ausnahme von der Pause, nur Bilder) | `ANWEISUNG-MUSE-BILDER-BAND4-PANO.md` | dieser |
 | Band 4 ALEPH, Band 5 PanO und ALEPH: je 50 gesichtete Stimmungsbilder in den Abschnitten eingeblendet; „Default-Haupttrack“ in den Manuskripten heißt „Haupttrack“ (PDF ab dem nächsten Bau) | `tools/baue_band45.py`, `band*/manuskript*`, `docs/` | dieser |
 | Kopfzeile und Fenstertitel: Serientitel „Playable Books Human Sphere“; neuer Slogan ohne Bandzahl „Jede Rettung hat ihren Preis.“ (PDF-Fußzeile ab dem nächsten Bau) | `STARTSEITE.md`, `tools/baue.py`, `tools/baue_html.py`, `docs/` | dieser |
 | Entscheidungen: Hinweis in eigener Zeile, runde Klammern, klein und grau (Web und PDF); `.md` unverändert | `tools/hinweis.py`, Bauskripte, `docs/` | dieser |
