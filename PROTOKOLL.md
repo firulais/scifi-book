@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Konzept Bilder-Upload mit Aufgabenliste (aus Methode, Upload-Listen und Git-Historie) | KONZEPT-BILDER-UPLOAD.md, UEBERGABE.md | dieser |
 | Muse-Lieferung ba171a4: Charakterbuch/Missionsbücher gebaut, Zeitlinie-Stimmen zurückgewiesen, überschriebene Übergabe wiederhergestellt | docs/, UEBERGABE.md | dieser |
 | Chat-Screenshot auf Rinaldos Wunsch aus dem Layout-Konzept entfernt (bleibt in der Git-Historie) | layout-screenshots/, KONZEPT-LAYOUT.md | dieser |
 | Gegenseiten Band 2 und 3 als Webseiten, Startseite und Menü (ohne Bilder und Hörbuch) | tools/baue_gegenseite.py, docs/roman2-shindenbutai.html, docs/roman3-nomads.html | dieser |

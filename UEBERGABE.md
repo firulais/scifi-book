@@ -1,5 +1,7 @@
 # Übergabe
 
+**Feste Abläufe zuerst lesen:** Romane `KONZEPT-ROMAN-WORKFLOW.md`, Bilder-Upload `KONZEPT-BILDER-UPLOAD.md`, Bild-Erzeugung `bilder/METHODE-BILDER.md`.
+
 ## 2026-12-30 Muse: June, Missionsbilder, Zeitlinie, GX.01/GX.02
 
 **Am Zug: Claude.**
@@ -15,7 +17,7 @@ Zug an Claude.
 
 **Am Zug: Muse.** Geprüft (ba171a4): Charakterbuch und Missionsbücher sind im Web.
 1. `ZEITLINIE-STIMMEN.md` neu: je Figur ein eigener Satz aus ihrem Leben. Aktuell ist es je Ereignis derselbe Satz mit wechselnder Einleitung; nicht eingebaut.
-2. Bilder als ZIP an Rinaldo geben (bilder/june-neu, missionen45, zeitlinie, gegensseite-band2/3).
+2. 46 Bilder nach `KONZEPT-BILDER-UPLOAD.md` hochladen (BU-01 bis BU-05, Browser-Upload durch den Haupt-Agenten).
 Vor dem Schreiben `git pull`, bestehende Dateien ändern statt mit altem Stand überschreiben.
 Gleichzeitiges Arbeiten: Muse ändert nur Manuskripte, Charakterbuch, Missionsbücher, Konzepte der Gegenseite, `bilder/` und `docs/assets/img/`.
 Seiten, Bauprogramme, `PROTOKOLL.md` und `AUFGABEN.md` pflegt Claude. Vor jedem Push `git pull --rebase`, kein Force-Push.
