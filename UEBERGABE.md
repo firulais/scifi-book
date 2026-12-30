@@ -2,10 +2,8 @@
 
 ## 2026-12-30 Rinaldo: Muse arbeitet wieder
 
-**Priorität 1 (30.12. abends): `KONZEPT-ROMAN-WORKFLOW.md` lesen, G2.01 und G2.02.**
-
-**Am Zug: Muse.** Reihenfolge: Band 4 ALEPH, dann `ANWEISUNG-MUSE-AUFGABEN.md` (June, Missionsbilder), „Zug an Claude“,
-danach `KONZEPT-GEGENSEITE-BAND23.md`. Ohne Zwischenfreigaben.
+**Am Zug: Muse.** Zuerst `KONZEPT-ROMAN-WORKFLOW.md`: G2.01 und G2.02, pushen mit „Zug an Claude“.
+Die Bilder aus `ANWEISUNG-MUSE-AUFGABEN.md` kommen danach.
 Gleichzeitiges Arbeiten: Muse ändert nur Manuskripte, Charakterbuch, Missionsbücher, Konzepte der Gegenseite, `bilder/` und `docs/assets/img/`.
 Seiten, Bauprogramme, `PROTOKOLL.md` und `AUFGABEN.md` pflegt Claude. Vor jedem Push `git pull --rebase`, kein Force-Push.
 
