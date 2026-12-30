@@ -215,6 +215,8 @@ def sprechform(text: str) -> str:
     for wort in sorted((w for w in AUSSPRACHE if not w.startswith("_")), key=len, reverse=True):
         t = re.sub(rf"(?<![A-Za-zÄÖÜäöüß0-9]){re.escape(wort)}(?![A-Za-zÄÖÜäöüß0-9])", AUSSPRACHE[wort], t)
     # Wirkungen und Zahlen sprechbar machen
+    t = re.sub(r"Kipppunkt §\s*(\d+)", lambda m: f"Kipppunkt Abschnitt {zahlwort(int(m.group(1)))}", t)
+    t = re.sub(r"§\s*(\d+)", lambda m: f"Paragraf {zahlwort(int(m.group(1)))}", t)
     t = re.sub(r"\+\s*(\d+)", lambda m: f"plus {zahlwort(int(m.group(1)))}", t)
     t = re.sub(r"[−-]\s*(\d+)", lambda m: f"minus {zahlwort(int(m.group(1)))}", t)
     t = re.sub(r"\bW20\b", "W zwanzig", t)

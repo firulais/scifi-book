@@ -73,6 +73,9 @@ def serientitel():
 
 
 def main():
+    from figuren_aus_buch import angleichen
+    angleichen()
+
     import baue_html
     schritt("Band 1 + Startseite + Assets", baue_html.main)
 
