@@ -5,8 +5,6 @@ Stand 2026-12-30.
 ## Offen bei Rinaldo
 
 - [ ] Audio: wohin? (Empfehlung Cloudflare R2, `KONZEPT-REPO-PAGES-GROESSE.md` RG-03). Bis dahin nichts Großes mehr nach docs/.
-- [ ] Stimme: Google-Schlüssel anlegen (`README-HOERBUCH.md`), `build.bat probe`, Stimme wählen.
-- [ ] Neu vertonen erst nach Stimmwahl (Band 2 Akt 1 hat einen geänderten Satz).
 - [ ] Alter für Shasvastii, ALEPH-Team und Yara festlegen.
 - [ ] Ein Charakterbuch oder Figurendateien je Band (Band 4 und 5)?
 - [ ] Neue Spielkarten am Handy ansehen.
@@ -23,6 +21,11 @@ Stand 2026-12-30.
 
 - [ ] Muse-Lieferungen prüfen und einblenden.
 - [ ] Werte der Spielkarten gegen Infinity Army prüfen (nicht möglich aus Claudes Umgebung; Stand ist das Charakterbuch, 29.12.).
+
+## Niedrigste Priorität: besseres Audio
+
+- [ ] Stimme: Google-Schlüssel anlegen (`README-HOERBUCH.md`), `build.bat probe`, Stimme wählen.
+- [ ] Neu vertonen erst nach Stimmwahl (Band 2 Akt 1 hat einen geänderten Satz).
 
 ## Erledigt
 
