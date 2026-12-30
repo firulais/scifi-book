@@ -84,3 +84,12 @@ Acontecimento, Shasvastii, Sshae, Comlog.
 
 Audiodateien, Cache, Modelle und `.venv-hoerbuch` gehören nicht ins Git
 (siehe `.gitignore`). Veröffentlichung nur auf Rinaldos Wort.
+
+## Google-Stimmen (Chirp 3 HD) zur Probe
+
+1. In der Google Cloud Console ein Projekt mit Abrechnung anlegen, „Cloud Text-to-Speech API“ einschalten, einen API-Schlüssel erzeugen und auf diese API beschränken.
+2. Den Schlüssel in `tools/hoerbuch/google-key.txt` speichern. Die Datei wird nicht ins Git übernommen. Den Schlüssel nirgends sonst hineinschreiben.
+3. `build.bat probe` erzeugt Abschnitt 1 mit allen Stimmen in `hoerbuch/…/proben`.
+
+Ohne Schlüssel schlagen nur die Google-Proben fehl, die anderen laufen durch.
+

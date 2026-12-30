@@ -324,6 +324,34 @@ async def edge_stueck(text, stimme, tempo, ziel: Path):
     await kommunikation.save(str(ziel))
 
 
+def google_schluessel():
+    """Nur lokal: Umgebungsvariable GOOGLE_TTS_KEY oder google-key.txt (steht in .gitignore)."""
+    datei = TOOL_DIR / "google-key.txt"
+    schluessel = os.environ.get("GOOGLE_TTS_KEY") or (
+        datei.read_text(encoding="utf-8").strip() if datei.exists() else "")
+    if not schluessel:
+        raise RuntimeError("Kein Google-Schlüssel. Datei tools/hoerbuch/google-key.txt anlegen.")
+    return schluessel
+
+
+def google_stueck(text, stimme, tempo, ziel: Path):
+    import base64
+    import urllib.request
+    koerper = {
+        "input": {"text": text},
+        "voice": {"languageCode": stimme[:5], "name": stimme},
+        "audioConfig": {"audioEncoding": "MP3",
+                        "speakingRate": 1 + (tempo or 0) / 100},
+    }
+    anfrage = urllib.request.Request(
+        "https://texttospeech.googleapis.com/v1/text:synthesize",
+        data=json.dumps(koerper).encode("utf-8"),
+        headers={"Content-Type": "application/json",
+                 "X-Goog-Api-Key": google_schluessel()})
+    with urllib.request.urlopen(anfrage, timeout=120) as antwort:
+        ziel.write_bytes(base64.b64decode(json.load(antwort)["audioContent"]))
+
+
 def piper_modell(stimme):
     """Piper-Modell bei Bedarf herunterladen, Pfad zur .onnx-Datei."""
     ordner = OUT / "modelle"
@@ -434,6 +462,8 @@ def synthetisiere(name, text, engine, stimme, tempo):
             try:
                 if engine == "edge":
                     asyncio.run(edge_stueck(teil, stimme, tempo, teil_pfad))
+                elif engine == "google":
+                    google_stueck(teil, stimme, tempo, teil_pfad)
                 elif engine == "piper":
                     # WAV direkt weitergeben, zusammenfuegen kodiert
                     # erst am Ende einmal MP3 (kein MP3-Concat).
@@ -441,7 +471,7 @@ def synthetisiere(name, text, engine, stimme, tempo):
                     piper_stueck(teil, stimme, tempo, teil_pfad)
                 else:
                     sys.exit(f"FEHLER: Unbekannte Engine '{engine}' "
-                             "(edge oder piper in einstellungen.json)")
+                             "(edge, google oder piper in einstellungen.json)")
                 break
             except Exception as fehler:
                 if versuche >= 4:
@@ -625,6 +655,8 @@ def baue_player(abschnitte):
 # ---------------------------------------------------------------- Hauptprogramm
 
 PROBEN = [
+    ("google", "de-DE-Chirp3-HD-Kore"),
+    ("google", "de-DE-Chirp3-HD-Charon"),
     ("edge", "de-DE-KatjaNeural"),
     ("edge", "de-AT-IngridNeural"),
     ("edge", "de-DE-ConradNeural"),

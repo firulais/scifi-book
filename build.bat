@@ -55,7 +55,7 @@ echo ============================================
 echo  Build - Open or Burn, Band 1
 echo ============================================
 echo  1  Pruefen (Manuskript, Haupttrack, Zahlen)
-echo  2  Stimmproben erzeugen (Abschnitt 1, 6 Stimmen)
+echo  2  Stimmproben erzeugen (Abschnitt 1: Google, Edge, Piper)
 echo  3  Phase 1: Haupttrack produzieren (100 Abschnitte)
 echo  4  Phase 2: Rest produzieren (180 Abschnitte)
 echo  5  Alles produzieren (280 Abschnitte)
