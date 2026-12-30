@@ -6,7 +6,8 @@
 
 - Muses Bau-Reparatur geprüft: frischer Klon, `tools/baue.py` ohne Abweichung.
 - Zeitlinie: Text jetzt in `ZEITLINIE.md`, Seite daraus gebaut. Jahre, Filter nach Fraktion, Band 4 und 5 ergänzt.
-- Offen: Alter der Figuren je Ereignis (braucht das Jahr der Gegenwart).
+- Gegenwart = NC 72 (Rinaldo). Figurenwahl zeigt das Alter je Ereignis; Alter stehen in `ZEITLINIE.md`.
+- Widerspruch offen: Charakterbuch und Romane behandeln den Uprising als lange her (Akari damals junge Offizierin). Mit NC 72 ist er drei Jahre her. Rinaldo entscheidet, dann korrigiert Muse die `.md`.
 
 ## 2026-12-30 Muse → Claude: Generator und Seite auf einen Stand
 

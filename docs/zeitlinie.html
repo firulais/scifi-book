@@ -19,6 +19,9 @@
 .linie h3{margin:.1rem 0 .3rem}.linie p{margin:0}
 .mensch p{margin:.3rem 0}
 .karte a{color:var(--akzent)}
+.filter select{width:100%;border:1px solid var(--linie);background:var(--karte);color:var(--text);border-radius:.6rem;padding:.55rem;font:inherit}
+.alter{display:none;margin-top:.4rem;font-weight:700;color:var(--akzent)}
+.alter.an{display:inline-block}
 </style>
 </head>
 <body>
@@ -37,25 +40,42 @@
 <button type="button" data-f="JSA" aria-pressed="false">Japan / Yu Jing</button>
 <button type="button" data-f="Shasvastii" aria-pressed="false">Shasvastii</button>
 <button type="button" data-f="ALEPH" aria-pressed="false">ALEPH</button>
-</div>
+<select id="wer" aria-label="Figur wählen"><option value="">Wie alt war …? Figur wählen</option>
+<option value="38" data-n="Mara">Mara Voss</option>
+<option value="31" data-n="Denis">Denis Adeyemi</option>
+<option value="53" data-n="Lina">Lina Park</option>
+<option value="25" data-n="Akari">Akari Tanabe</option>
+<option value="34" data-n="Daichi">Daichi Mori</option>
+<option value="31" data-n="Yuna">Yuna Kisaragi</option>
+<option value="20" data-n="Shohei">Shohei Iwata</option>
+<option value="51" data-n="Rin">Rin Hoshino</option>
+<option value="37" data-n="Kenjiro">Kenjiro Sato</option>
+<option value="22" data-n="Vivian">Vivian Cross</option>
+<option value="43" data-n="Noah">Noah Bennett</option>
+<option value="20" data-n="Mario">Mario Quintana</option>
+<option value="22" data-n="Elena">Elena Quintana</option>
+<option value="34" data-n="Lucia">Lucia Ferrer</option>
+<option value="34" data-n="Tobias">Tobias Rehn</option>
+<option value="9" data-n="Ruth">Ruth Kaminski</option>
+</select></div>
 <ol class="linie">
-<li data-t="PanO ALEPH"><span class="jahr">vor NC 1</span><h3>Die Human Sphere entsteht</h3><p>Aus Machtblöcken werden PanOceania, Yu Jing und Haqqislam. ALEPH zieht in den Alltag ein, und mit Cube und Resurrection wird der Tod verhandelbar, aber nicht für alle gleich.</p></li>
-<li data-t="Nomads ALEPH"><span class="jahr">NC 1</span><h3>Ein Schiff verlässt die Ordnung</h3><p>Menschen, die ohne ALEPH leben wollen, kaufen einen ausgemusterten Militärtransporter, stopfen ihn mit Wohnmodulen voll und nennen ihn Bakunin.</p></li>
-<li data-t="Nomads ALEPH"><span class="jahr">NC 10</span><h3>Die Nacht auf der Bakunin</h3><p>Während der Jubiläumsfeier schlagen Kommandos zu, Tausende sterben. Die Nomaden sagen: ALEPH. Bewiesen wurde es nie.</p></li>
-<li data-t="PanO JSA"><span class="jahr">NC 29</span><h3>Paradiso wird entdeckt</h3><p>Ein Dschungelparadies, das alle haben wollen.</p></li>
-<li data-t="PanO JSA"><span class="jahr">NC 42</span><h3>Die NeoKolonialkriege</h3><p>PanOceania und Yu Jing führen den ersten totalen Krieg zwischen den Sternen. Auch Acontecimento wird belagert.</p></li>
-<li data-t=""><span class="jahr">NC 52</span><h3>Die Verlorenen leben</h3><p>Ein Aufklärer springt durch ein unbekanntes Wurmloch und findet Ariadna: Die verschollenen Siedler haben überlebt.</p></li>
-<li data-t="PanO Shasvastii"><span class="jahr">NC 60</span><h3>Sie waren schon drinnen</h3><p>Die Combined Army greift Paradiso an. Und die Planetenarmee zerfällt von innen: Gestaltwandler der Shasvastii saßen längst in ihren Reihen.</p></li>
-<li data-t="PanO Shasvastii"><span class="jahr">NC 64</span><h3>Die Zweite Offensive</h3><p>Die Flotten riegeln Paradiso ab. Unten geht der Krieg weiter.</p></li>
-<li data-t=""><span class="jahr">NC 66</span><h3>Das fremde Schiff</h3><p>Ein riesiges Alienschiff legt an. Neunzig Minuten lang glaubt die Menschheit, sie habe verloren. Dann stellt sich heraus: Die Tohaa sind Verbündete.</p></li>
-<li data-t="PanO Nomads JSA"><span class="jahr">vermutlich NC 67</span><h3>Flamestrike</h3><p>Ein Morgen auf der Insel Flamia, die als sicher galt. Die Verbündeten wehren die Aliens ab und gehen nebenbei aufeinander los. Die Nomaden behalten das Kraftwerk Zhurong.</p></li>
-<li data-t="Nomads JSA PanO"><span class="jahr">vermutlich NC 68</span><h3>Wotan: drei Hacker und eine Datei</h3><p>Yu Jing und Nomaden kämpfen um das Sprungtor. Mitten im Chaos schicken drei junge Leute eine gestohlene Datei hinaus. Sie heißt B4ckd00r. Zwei von ihnen werden das nicht überleben.</p></li>
-<li data-t="PanO Nomads JSA ALEPH"><span class="jahr">vermutlich NC 69</span><h3>Die Liste</h3><p>Die Datei wird entschlüsselt: Namen angeblicher Verräter. Plötzlich verdächtigt jeder jeden. Auch eine japanische Generalin steht darauf.</p></li>
-<li data-t="JSA"><span class="jahr">vermutlich NC 69</span><h3>Eine Reporterin und der Aufstand</h3><p>Eine freie Reporterin berichtet: Die japanischen Soldaten, die am Orbitalkonsulat Zivilisten schützten, starben durch eigenes Feuer. Japan erhebt sich gegen Yu Jing.</p></li>
-<li data-t="JSA"><span class="jahr">vermutlich NC 70</span><h3>Kurage</h3><p>Wertvolle Erzadern auf Dawn, und die nächste Krise wächst.</p></li>
-<li data-t="PanO Shasvastii"><span class="jahr">vermutlich NC 71</span><h3>Die Dritte Offensive</h3><p>Die Combined Army durchbricht die Blockaden auf Paradiso immer häufiger.</p></li>
-<li data-t="PanO ALEPH"><span class="jahr">danach</span><h3>Raveneye, Durgama und weitere Krisen</h3><p>Berichte widersprechen sich. Niemand kennt die ganze Lage.</p></li>
-<li data-t="PanO JSA"><span class="jahr">Gegenwart</span><h3>Sandtrap und Shinju</h3><p>Zwei neue Sektor-Armeen auf Shinju: Shindenbutai und Kestrel. Hier beginnen unsere Menschen, Befehle zu befolgen und zu brechen.</p></li>
+<li data-t="PanO ALEPH" data-nc="1" data-j="s"><span class="jahr">vor NC 1</span><h3>Die Human Sphere entsteht</h3><p>Aus Machtblöcken werden PanOceania, Yu Jing und Haqqislam. ALEPH zieht in den Alltag ein, und mit Cube und Resurrection wird der Tod verhandelbar, aber nicht für alle gleich.</p><span class="alter"></span></li>
+<li data-t="Nomads ALEPH" data-nc="1" data-j="s"><span class="jahr">NC 1</span><h3>Ein Schiff verlässt die Ordnung</h3><p>Menschen, die ohne ALEPH leben wollen, kaufen einen ausgemusterten Militärtransporter, stopfen ihn mit Wohnmodulen voll und nennen ihn Bakunin.</p><span class="alter"></span></li>
+<li data-t="Nomads ALEPH" data-nc="10" data-j="s"><span class="jahr">NC 10</span><h3>Die Nacht auf der Bakunin</h3><p>Während der Jubiläumsfeier schlagen Kommandos zu, Tausende sterben. Die Nomaden sagen: ALEPH. Bewiesen wurde es nie.</p><span class="alter"></span></li>
+<li data-t="PanO JSA" data-nc="29" data-j="s"><span class="jahr">NC 29</span><h3>Paradiso wird entdeckt</h3><p>Ein Dschungelparadies, das alle haben wollen.</p><span class="alter"></span></li>
+<li data-t="PanO JSA" data-nc="42" data-j="s"><span class="jahr">NC 42</span><h3>Die NeoKolonialkriege</h3><p>PanOceania und Yu Jing führen den ersten totalen Krieg zwischen den Sternen. Auch Acontecimento wird belagert.</p><span class="alter"></span></li>
+<li data-t="" data-nc="52" data-j="s"><span class="jahr">NC 52</span><h3>Die Verlorenen leben</h3><p>Ein Aufklärer springt durch ein unbekanntes Wurmloch und findet Ariadna: Die verschollenen Siedler haben überlebt.</p><span class="alter"></span></li>
+<li data-t="PanO Shasvastii" data-nc="60" data-j="s"><span class="jahr">NC 60</span><h3>Sie waren schon drinnen</h3><p>Die Combined Army greift Paradiso an. Und die Planetenarmee zerfällt von innen: Gestaltwandler der Shasvastii saßen längst in ihren Reihen.</p><span class="alter"></span></li>
+<li data-t="PanO Shasvastii" data-nc="64" data-j="s"><span class="jahr">NC 64</span><h3>Die Zweite Offensive</h3><p>Die Flotten riegeln Paradiso ab. Unten geht der Krieg weiter.</p><span class="alter"></span></li>
+<li data-t="" data-nc="66" data-j="s"><span class="jahr">NC 66</span><h3>Das fremde Schiff</h3><p>Ein riesiges Alienschiff legt an. Neunzig Minuten lang glaubt die Menschheit, sie habe verloren. Dann stellt sich heraus: Die Tohaa sind Verbündete.</p><span class="alter"></span></li>
+<li data-t="PanO Nomads JSA" data-nc="67" data-j="v"><span class="jahr">vermutlich NC 67</span><h3>Flamestrike</h3><p>Ein Morgen auf der Insel Flamia, die als sicher galt. Die Verbündeten wehren die Aliens ab und gehen nebenbei aufeinander los. Die Nomaden behalten das Kraftwerk Zhurong.</p><span class="alter"></span></li>
+<li data-t="Nomads JSA PanO" data-nc="68" data-j="v"><span class="jahr">vermutlich NC 68</span><h3>Wotan: drei Hacker und eine Datei</h3><p>Yu Jing und Nomaden kämpfen um das Sprungtor. Mitten im Chaos schicken drei junge Leute eine gestohlene Datei hinaus. Sie heißt B4ckd00r. Zwei von ihnen werden das nicht überleben.</p><span class="alter"></span></li>
+<li data-t="PanO Nomads JSA ALEPH" data-nc="69" data-j="v"><span class="jahr">vermutlich NC 69</span><h3>Die Liste</h3><p>Die Datei wird entschlüsselt: Namen angeblicher Verräter. Plötzlich verdächtigt jeder jeden. Auch eine japanische Generalin steht darauf.</p><span class="alter"></span></li>
+<li data-t="JSA" data-nc="69" data-j="v"><span class="jahr">vermutlich NC 69</span><h3>Eine Reporterin und der Aufstand</h3><p>Eine freie Reporterin berichtet: Die japanischen Soldaten, die am Orbitalkonsulat Zivilisten schützten, starben durch eigenes Feuer. Japan erhebt sich gegen Yu Jing.</p><span class="alter"></span></li>
+<li data-t="JSA" data-nc="70" data-j="v"><span class="jahr">vermutlich NC 70</span><h3>Kurage</h3><p>Wertvolle Erzadern auf Dawn, und die nächste Krise wächst.</p><span class="alter"></span></li>
+<li data-t="PanO Shasvastii" data-nc="71" data-j="v"><span class="jahr">vermutlich NC 71</span><h3>Die Dritte Offensive</h3><p>Die Combined Army durchbricht die Blockaden auf Paradiso immer häufiger.</p><span class="alter"></span></li>
+<li data-t="PanO ALEPH" data-nc="" data-j=""><span class="jahr">danach</span><h3>Raveneye, Durgama und weitere Krisen</h3><p>Berichte widersprechen sich. Niemand kennt die ganze Lage.</p><span class="alter"></span></li>
+<li data-t="PanO JSA" data-nc="72" data-j="s"><span class="jahr">NC 72</span><h3>Sandtrap und Shinju</h3><p>Zwei neue Sektor-Armeen auf Shinju: Shindenbutai und Kestrel. Hier beginnen unsere Menschen, Befehle zu befolgen und zu brechen.</p><span class="alter"></span></li>
 </ol>
 <p><small>NC = Neuer Kalender. Mit „vermutlich“ markierte Jahre sind nicht offiziell belegt.</small></p>
 <h2>Unsere Geschichten darin</h2>
@@ -84,11 +104,25 @@
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
 <script>
+(function(){
+var fraktion='',wer=document.getElementById('wer');
+function zeige(){
+var o=wer.options[wer.selectedIndex],geb=o.value===''?null:+o.value,name=o.dataset.n;
+document.querySelectorAll('.linie li').forEach(function(li){
+var nc=li.dataset.nc,a=li.querySelector('.alter'),blass=!!fraktion&&li.dataset.t.split(' ').indexOf(fraktion)<0,t='';
+if(geb!==null&&li.dataset.j){
+if(nc===''||+nc<geb){t=name+' ist noch nicht geboren';blass=true;}
+else{var j=+nc-geb;t=name+(+nc===72?' ist ':' war ')+(li.dataset.j==='v'?'etwa ':'')+j;}
+}
+a.textContent=t;a.classList.toggle('an',!!t);li.classList.toggle('blass',blass);
+});
+}
 document.querySelectorAll('.filter button').forEach(function(b){b.addEventListener('click',function(){
 document.querySelectorAll('.filter button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-var f=b.dataset.f;
-document.querySelectorAll('.linie li').forEach(function(li){li.classList.toggle('blass',!!f&&li.dataset.t.split(' ').indexOf(f)<0)});
+fraktion=b.dataset.f;zeige();
 })});
+wer.addEventListener('change',zeige);
+})();
 </script>
 <script src="assets/app.js?v=20261230a"></script>
 </body>

@@ -73,9 +73,32 @@ Die Combined Army durchbricht die Blockaden auf Paradiso immer häufiger.
 
 Berichte widersprechen sich. Niemand kennt die ganze Lage.
 
-### Gegenwart | Sandtrap und Shinju | PanO JSA
+### NC 72 | Sandtrap und Shinju | PanO JSA
 
 Zwei neue Sektor-Armeen auf Shinju: Shindenbutai und Kestrel. Hier beginnen unsere Menschen, Befehle zu befolgen und zu brechen.
+
+## Alter
+
+Gegenwart: NC 72. Alter wie im Charakterbuch.
+
+| Name | Alter |
+|---|---|
+| Mara Voss | 34 |
+| Denis Adeyemi | 41 |
+| Lina Park | 19 |
+| Akari Tanabe | 47 |
+| Daichi Mori | 38 |
+| Yuna Kisaragi | 41 |
+| Shohei Iwata | 52 |
+| Rin Hoshino | 21 |
+| Kenjiro Sato | 35 |
+| Vivian Cross | 50 |
+| Noah Bennett | 29 |
+| Mario Quintana | 52 |
+| Elena Quintana | 50 |
+| Lucia Ferrer | 38 |
+| Tobias Rehn | 38 |
+| Ruth Kaminski | 63 |
 
 ## Geschichten
 

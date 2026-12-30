@@ -18,14 +18,31 @@ STIL = """.karte img{width:100%;border-radius:.5rem}
 .linie h3{margin:.1rem 0 .3rem}.linie p{margin:0}
 .mensch p{margin:.3rem 0}
 .karte a{color:var(--akzent)}
+.filter select{width:100%;border:1px solid var(--linie);background:var(--karte);color:var(--text);border-radius:.6rem;padding:.55rem;font:inherit}
+.alter{display:none;margin-top:.4rem;font-weight:700;color:var(--akzent)}
+.alter.an{display:inline-block}
 """
 
 SKRIPT = """<script>
+(function(){
+var fraktion='',wer=document.getElementById('wer');
+function zeige(){
+var o=wer.options[wer.selectedIndex],geb=o.value===''?null:+o.value,name=o.dataset.n;
+document.querySelectorAll('.linie li').forEach(function(li){
+var nc=li.dataset.nc,a=li.querySelector('.alter'),blass=!!fraktion&&li.dataset.t.split(' ').indexOf(fraktion)<0,t='';
+if(geb!==null&&li.dataset.j){
+if(nc===''||+nc<geb){t=name+' ist noch nicht geboren';blass=true;}
+else{var j=+nc-geb;t=name+(+nc===72?' ist ':' war ')+(li.dataset.j==='v'?'etwa ':'')+j;}
+}
+a.textContent=t;a.classList.toggle('an',!!t);li.classList.toggle('blass',blass);
+});
+}
 document.querySelectorAll('.filter button').forEach(function(b){b.addEventListener('click',function(){
 document.querySelectorAll('.filter button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-var f=b.dataset.f;
-document.querySelectorAll('.linie li').forEach(function(li){li.classList.toggle('blass',!!f&&li.dataset.t.split(' ').indexOf(f)<0)});
+fraktion=b.dataset.f;zeige();
 })});
+wer.addEventListener('change',zeige);
+})();
 </script>
 """
 
@@ -59,6 +76,9 @@ Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli heraus
 '''
 
 
+GEGENWART = 72
+
+
 def inline(text):
     return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', html.escape(text, quote=False))
 
@@ -77,10 +97,19 @@ def seite(md):
     for wert, name in (("PanO", "PanOceania"), ("Nomads", "Nomaden"), ("JSA", "Japan / Yu Jing"),
                        ("Shasvastii", "Shasvastii"), ("ALEPH", "ALEPH")):
         o.append(f'<button type="button" data-f="{wert}" aria-pressed="false">{name}</button>')
-    o.append('</div>\n<ol class="linie">')
+    o.append('<select id="wer" aria-label="Figur wählen"><option value="">Wie alt war …? Figur wählen</option>')
+    for zeile in teil["Alter"].strip().split("\n"):
+        zellen = [z.strip() for z in zeile.strip("|").split("|")]
+        if len(zellen) == 2 and zellen[1].isdigit():
+            name = zellen[0]
+            o.append(f'<option value="{GEGENWART - int(zellen[1])}" data-n="{name.split()[0]}">{name}</option>')
+    o.append('</select></div>\n<ol class="linie">')
     for kopf, absaetze in bloecke(teil["Ereignisse"]):
         jahr, titel, tags = (kopf + [""])[:3]
-        o.append(f'<li data-t="{tags}"><span class="jahr">{jahr}</span><h3>{inline(titel)}</h3><p>{inline(absaetze[0])}</p></li>')
+        zahl = re.search(r"NC (\d+)", jahr)
+        # data-j: leer = kein Alter anzeigen, v = unsicheres Jahr
+        art = "v" if "vermutlich" in jahr else ("s" if zahl or jahr == "vor NC 1" else "")
+        o.append(f'<li data-t="{tags}" data-nc="{zahl.group(1) if zahl else ""}" data-j="{art}"><span class="jahr">{jahr}</span><h3>{inline(titel)}</h3><p>{inline(absaetze[0])}</p><span class="alter"></span></li>')
     o.append('</ol>\n<p><small>NC = Neuer Kalender. Mit „vermutlich“ markierte Jahre sind nicht offiziell belegt.</small></p>')
     o.append('<h2>Unsere Geschichten darin</h2>\n<div class="karten">')
     for (titel, bild), absaetze in bloecke(teil["Geschichten"]):
