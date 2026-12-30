@@ -350,3 +350,8 @@ Entscheidung nach Feedback E: Die Karte muss ohne Regelbuch und ohne Suchen funk
 - AK-F01 Echte Werte plus Erklärung statt nur Stufen? Entschieden Rinaldo 2026-12-29: Ja, echte Werte unterbringen
 - AK-F02 Rückseite mit Abhak-Feldern? Empf. Ja
 - AK-F03 Aktivierungs-Knöpfe auch als Streifen auf der Vorderseite? Empf. Ja, Kurzform; voller Baum Rückseite oben
+
+## Stand 30.12.2026: verbindliches Design
+
+Vorlage ist der Entwurf in `konzept-karten/` (dunkle Kopfbalken, Sechseck-Werte, Aktionskacheln, Reichweiten-Balken, Menü „Was will ich tun?“). Gilt vor den Optik-Vorgaben weiter oben. Quelle je Figur: `charakterbuch/karten/<figur>.md`, Bau: `tools/baue_karten.py`; Web, PDF und Charakterseite entstehen daraus. Maße in Zoll.
+

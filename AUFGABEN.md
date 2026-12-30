@@ -31,3 +31,10 @@ Stand 2026-12-30.
 - [x] Startseite neu nach Entwurf.
 - [x] Interne Notizen aus den Webseiten entfernt.
 - [ ] Stimmungsbilder Band 4 und 5: 918 fehlen, Muse erzeugt sie (`ANWEISUNG-MUSE-BILDER-BAND45.md`), danach prüft Claude und blendet sie ein.
+
+## Spielkarten (30.12.2026)
+
+- [ ] Rinaldo sieht sich die neuen Mara-Karten am Handy an.
+- [ ] Danach Denis, Lina, Osshae, Orbit als `charakterbuch/karten/<figur>.md` im selben Design.
+- [ ] Abschnitt „Spielkarte“ in CHARAKTERBUCH.md (noch cm, landet im Charakterbuch-PDF) ablösen.
+- [ ] Maras Werte gegen Infinity Army prüfen (nicht geprüft).

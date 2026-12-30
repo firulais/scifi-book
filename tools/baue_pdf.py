@@ -56,6 +56,8 @@ for n in fertig:
     werte[n] = {"seiten": len(PdfReader(str(p)).pages),
                 "mb": f"{p.stat().st_size / 1e6:.1f}".replace(".", ","), "zeit": stand.JETZT}
 stand.DATEI.write_text(json.dumps(werte, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+import baue_karten  # Karten im neuen Design, ergänzen STAND.json selbst
+baue_karten.main()
 for c in ["tools/img-cache", "spielkarten-probe/pdf-cache", "band1-shasvastii/.pdf-bild-cache"]:
     shutil.rmtree(ROOT / c, ignore_errors=True)
 for png in (ROOT / "docs/assets/qr").glob("*.png"):

@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Mara-Karten im Entwurfs-Design: eine Quelle für Web, PDF und Charakterseite | `charakterbuch/karten/mara-voss.md`, `tools/baue_karten.py` | dieser |
 | Gelöschte Kartenentwürfe wiederhergestellt (waren seit 2d7491e weg) | `konzept-karten/` | dieser |
 | Muse arbeitet ohne Kontaktbögen; Claude prüft nach dem Hochladen | `ANWEISUNG-MUSE-BILDER-BAND45.md`, `bilder/METHODE-BILDER.md` | dieser |
 | Korrektur: Band 4 PanO hat 52 echte Szenenbilder (nicht 8), jetzt eingeblendet. Auftrag an Muse ersetzt: 918 fehlende Bilder Band 4 und 5 | `ANWEISUNG-MUSE-BILDER-BAND45.md`, `tools/baue_band45.py`, `docs/` | dieser |

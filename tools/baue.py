@@ -84,7 +84,9 @@ def main():
     schritt("Spielkarten Osshae/Orbit", baue_spielkarten.baue_web)
     # Mara/Denis/Lina nach Osshae-Schema überschreibt die alte Mara-Karte
     import baue_spielkarten_schema
-    schritt("Spielkarten Mara/Denis/Lina", baue_spielkarten_schema.baue_web)
+    schritt("Spielkarten Denis/Lina", baue_spielkarten_schema.baue_web)
+    import baue_karten
+    schritt("Spielkarten neues Design", baue_karten.baue_web)
 
     # Hörbuch-Seiten laden nav.js statt app.js: dort dasselbe Menü anhängen
     nav = ROOT / "docs/assets/nav.js"

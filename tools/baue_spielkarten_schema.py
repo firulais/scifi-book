@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from spielkarte import felder, knoepfe, slug
 
-FIGUREN = ["Mara Voss", "Denis Adeyemi", "Lina Park"]
+FIGUREN = ["Denis Adeyemi", "Lina Park"]  # Mara: tools/baue_karten.py
 PDFS = {"mara-voss": "Mara-Voss-Spielkarten-A5.pdf",
         "denis-adeyemi": "Denis-Adeyemi-Spielkarten-A5.pdf",
         "lina-park": "Lina-Park-Spielkarten-A5.pdf"}

@@ -2044,7 +2044,16 @@ def baue_charaktere(caps):
         # Spielkarte oben sichtbar, nicht unten versteckt
         if "### Spielkarte (A5)" in body:
             from spielkarte import felder as sk_felder, spielen_html
-            innen += details("Spielen — Spielkarte", spielen_html(sk_felder(body), name))
+            slug = name.lower().replace(" ", "-")
+            if (ROOT / f"charakterbuch/karten/{slug}.md").exists():
+                innen += details("Spielen — Spielkarte",
+                    f'<div class="spielkarte"><p><a href="spielkarte-{slug}.html"><img loading="lazy" '
+                    f'style="width:100%;max-width:560px;border-radius:.5em" src="assets/img/spielkarten/karte-{slug}.webp" '
+                    f'alt="Spielkarte {esc(name)}, Karte 1 von 3"></a></p>'
+                    f'<p><a href="spielkarte-{slug}.html">Alle Karten ansehen</a> · '
+                    f'<a href="pdf/{name.replace(" ", "-")}-Spielkarten-A5.pdf" download>PDF herunterladen</a></p></div>')
+            else:
+                innen += details("Spielen — Spielkarte", spielen_html(sk_felder(body), name))
         verwendet = set()
         for titel, keys in gruppen:
             inhalt = ""
