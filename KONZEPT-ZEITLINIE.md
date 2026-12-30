@@ -202,3 +202,14 @@ ohne Vermerk, dass es unsere Einordnung ist.
   Seiten, Startseiten-Karte im Reihenweit-Block, Abschnitt Zeitlinie im
   Charakterbuch. Upload offen, Liste ZEITLINIE-UPLOAD-LISTE.md.
 - Erweiterung 2026-12-28: Zeitlinie-Abschnitt je Figur in Charakter-Sheets/Charakterbuch und Erinnerungs-Absätze in den Romanen an passenden Stellen, je Akt mindestens einer, ohne Abschnittsnummern/Graph zu ändern.
+
+## Update 2026-12-30 (gilt vor älteren Abschnitten)
+
+Rinaldos Entscheidungen ersetzen ZL-F02 („keine Jahre“):
+
+- Jahre werden gezeigt. Bis NC 66 aus dem Corebook, danach „vermutlich“ (Fan-Chronologie human-sphere.com): Flamestrike 67, Wotan 68, B4ckd00r und Aufstand 69, Kurage 70, Dritte Offensive 71.
+- Reihenfolge nach dem Narrative Guide: Flamestrike, Wotan, B4ckd00r, Aufstand. Die Dritte Offensive folgt laut Fan-Quellen danach.
+- Gegenwart der Reihe: **NC 72**. Der Uprising ist damit drei Jahre her und in den Texten eine frische Wunde.
+- Seite: Text in `ZEITLINIE.md`, Zeitstrahl, Fraktionsfilter, Figurenwahl mit Alter.
+
+Offene Punkte: `AUFGABEN.md`.

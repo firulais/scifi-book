@@ -24,7 +24,7 @@ Versetzung. Nicht Beförderung, nicht Degradierung. Leutnantin Mara Voss, mit Ko
 
 **Yu Jing** war die große Macht, von der sich die Japaner losgerissen hatten: ein Staat mit Armee, Ansprüchen auf alte Kolonien und einem langen Gedächtnis für Abspaltungen. Für Yu Jing war Greater Independent Japan kein Nachbar, sondern ein Verlust, den man nicht anerkannte, solange man ihn noch rückgängig machen konnte.
 
-**Uprising** — so hieß der Aufstand selbst, und er war für die einen Befreiung und für die anderen Meuterei; in den Geschichtsbüchern stand er je nach Verlag auf einer anderen Seite, aber in den Familien stand er immer am selben Tisch, als leerer Stuhl.
+**Uprising** — so hieß der Aufstand selbst, und er war für die einen Befreiung und für die anderen Meuterei; in den Nachrichtenarchiven stand er je nach Sender auf einer anderen Seite, aber in den Familien stand er immer am selben Tisch, als leerer Stuhl.
 
 Mara las den Befehl ein zweites Mal. Shinju. Sie hatte den Namen in Lageberichten gesehen, nie laut ausgesprochen. Jetzt sollte er ihr Zuhause werden, ob sie wollte oder nicht. Sie hatte nicht freiwillig gemeldet. Niemand hatte sie gefragt. Strafe und Ehre sahen von außen gleich aus; nur von innen wusste man, welche von beiden man gerade trug, und manchmal wusste man es nicht einmal dann.
 

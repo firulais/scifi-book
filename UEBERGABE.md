@@ -1,5 +1,11 @@
 # Übergabe
 
+## 2026-12-30 Rinaldo: Muse pausiert
+
+**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+
+Claude ändert direkt. Jede Änderung kommt in `PROTOKOLL.md`, Offenes in `AUFGABEN.md`, bei Bedarf Update im Konzept.
+
 ## 2026-12-30 Claude: Zeitlinie neu
 
 **Am Zug: Claude** (Wechsel gibt Rinaldo frei)
@@ -7,7 +13,7 @@
 - Muses Bau-Reparatur geprüft: frischer Klon, `tools/baue.py` ohne Abweichung.
 - Zeitlinie: Text jetzt in `ZEITLINIE.md`, Seite daraus gebaut. Jahre, Filter nach Fraktion, Band 4 und 5 ergänzt.
 - Gegenwart = NC 72 (Rinaldo). Figurenwahl zeigt das Alter je Ereignis; Alter stehen in `ZEITLINIE.md`.
-- Widerspruch offen: Das Charakterbuch behandelt den Uprising als lange her (Akari damals junge Offizierin). Mit NC 72 ist er nur drei Jahre her. Romanstellen noch prüfen. Rinaldo entscheidet, dann korrigiert Muse die `.md`.
+- Widerspruch (inzwischen behoben, siehe `PROTOKOLL.md`): Das Charakterbuch behandelte den Uprising als lange her (Akari damals junge Offizierin). Mit NC 72 ist er nur drei Jahre her. Romanstellen noch prüfen. Rinaldo entscheidet, dann korrigiert Muse die `.md`.
 
 ## 2026-12-30 Muse → Claude: Generator und Seite auf einen Stand
 

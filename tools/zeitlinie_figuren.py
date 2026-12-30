@@ -17,13 +17,13 @@ def generation(f):
                 "den man nutzt, nicht betrauert")
     if "ALEPH" in frak:
         return "keine Generation: Auditinstanz über den Ereignissen, vom Paradiso-Krieg bis Sandtrap nur als Akte und Prüfung anwesend"
-    if any(x in rolle for x in ["Dronbot", "Drones", "Bot", "Aibōt", "Pangguling", "Rui Shi", "Lù Duān", "Taigha", "Creatures"]):
-        return ("nach dem Uprising gebaut beziehungsweise aufgewachsen; die Erinnerung an Paradiso, "
-                "Wotan und Uprising trägt die Crew, die sie wartet, füttert und beim Rufnamen ruft")
+    if any(x in rolle for x in ["Dronbot", "Drones", "Dronbot", "Aibōt", "Pangguling", "Rui Shi", "Lù Duān", "Taigha", "Creatures"]):
+        return ("ohne eigene Erinnerung an die großen Ereignisse; was Paradiso, "
+                "Wotan und Uprising bedeuten, trägt die Crew, die sie wartet, füttert und beim Rufnamen ruft")
     if "JSA" in frak or "Shindenbutai" in frak:
         if nr in (47, 48, 49, 50, 53, 143, 145, 153) or (alter and alter >= 40):
-            return "Uprising-Generation: als junge Erwachsene dabei, als Japan sich von Yu Jing trennte; jede Uniform seitdem ist eine Aussage"
-        return "Generation nach dem Uprising: Der Uprising ist Schulgeschichte und Familienerzählung, Shinju und Sandtrap sind ihre eigene Gegenwart"
+            return "Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage"
+        return "Den Uprising vor drei Jahren aus der Ferne erlebt: über Familie, Küchentisch und Nachrichten; Shinju und Sandtrap sind die eigene Gegenwart"
     if "Yu Jing" in frak:
         return "Uprising-Generation auf der anderen Seite: Der Verlust Japans ist Dienstwunde und Akte, nicht Gründungsmythos"
     if "Nomad" in frak:
@@ -33,7 +33,7 @@ def generation(f):
     if alter and alter >= 55:
         return "Generation vor dem Uprising: Paradiso-Krieg und Flamestrike als erlebte Dienst- und Nachrichtenzeit, Uprising als späterer Riss"
     if alter and alter <= 20:
-        return "Generation nach dem Uprising: Paradiso und Uprising sind Schulstoff und Familiengeschichte, die Gegenwart heißt Sandtrap"
+        return "Paradiso und den Uprising aus Nachrichten und Familiengesprächen erlebt, die Gegenwart heißt Sandtrap"
     return ("Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht "
             "und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap")
 
@@ -74,7 +74,7 @@ def erlebt(f):
     if "Shasvastii" in frak or "Combined" in frak:
         return "Erlebt/erinnert: Combined-Army-Krieg und Paradiso als Einsatzraum, Flamestrike als menschliche Politik nebenbei, Gegenwart als Samenwache und Tarnung."
     if "JSA" in frak or "Shindenbutai" in frak:
-        return "Erlebt/erinnert: Uprising als Wunde oder Schulgeschichte, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart."
+        return "Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart."
     if "Nomad" in frak:
         return "Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen."
     if "Yu Jing" in frak:

@@ -1,0 +1,13 @@
+# Änderungsprotokoll
+
+Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.md`.
+
+## 2026-12-30 (Claude)
+
+| Was | Wo | Commit |
+|---|---|---|
+| Uprising als frische Wunde (3 Jahre her): Charakterbuch, Band 2 Akt 1 und 2, Hörbuchtext Akt 1; Seiten neu gebaut. Fehler behoben: Amara Diallo hatte den Text für Maschinen | `charakterbuch/`, `band2/`, `docs/`, `tools/zeitlinie_*` | dieser |
+| Absprache: Muse pausiert, Claude ändert direkt, Protokoll, Aufgaben und Konzept werden mitgeführt | `UEBERGABE.md`, `PROTOKOLL.md`, `AUFGABEN.md` | dieser |
+| Zeitlinie: Figurenwahl mit Alter je Ereignis, Gegenwart NC 72 | `ZEITLINIE.md`, `tools/baue_zeitlinie.py` | 0cf39f4 |
+| Zeitlinie neu: eine Textquelle, Jahre, Fraktionsfilter, Band 4 und 5 | wie oben | 34a43d2 |
+| Muses Bau-Reparatur geprüft: frischer Klon ohne Abweichung | | 0ff3c79 |

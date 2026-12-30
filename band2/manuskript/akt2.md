@@ -74,7 +74,7 @@ Mara glaubte ihr. Das war das Problem mit Tanabe: Man glaubte ihr, und dann stan
 
 „Diskret“, wiederholte Tanabe, und fast lächelte sie. „Sie lernen, Leutnantin.“
 
-Als Gäste des Kaisers lächelten alle, und Akari dachte an den Uprising, an ihre jungen Jahre, in denen eine Uniform plötzlich eine Aussage gewesen war. Daichi Mori trug dieselbe Erinnerung im Dienst, Rin Hoshino nur aus der Schule. Dieselbe Wunde, drei Generationen, ein Tisch.
+Als Gäste des Kaisers lächelten alle, und Akari dachte an den Uprising, an jene Wochen vor drei Jahren, in denen eine Uniform plötzlich eine Aussage geworden war. Daichi Mori trug dieselbe Erinnerung im Dienst, Rin Hoshino nur aus der Schule. Dieselbe Wunde, drei Generationen, ein Tisch.
 
 **[Weiter → 63]**
 
