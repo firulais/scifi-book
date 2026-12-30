@@ -4,6 +4,8 @@ Stand 2026-12-30.
 
 ## Offen
 
+- [ ] Missionsbilder Band 4 und 5 (PanO und ALEPH, je 5 Missionen) erstellen lassen (Muse). Bis dahin zeigt die Missionskarte das erste Bild des Akts; danach `_bild` in `tools/aktseite.py` anpassen.
+
 - [ ] Romane aller Bände auf weitere Zeitangaben gegen NC 72 prüfen (bisher nur Stellen mit „Uprising/Aufstand“).
 - [ ] Alter für Shasvastii, ALEPH-Team und Yara festlegen (Rinaldo).
 - [ ] Zeitlinie: je Figur ein Satz pro Ereignis in ihrer Stimme.
