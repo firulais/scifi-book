@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Band 4 PanO Akt 2–4: 126 Bilder von Muse geprüft und eingeblendet; 12 zurückgehalten (June wirkt wie ein Kind) | `tools/baue_band45.py`, `tools/baue_galerie.py`, `docs/` | dieser |
 | Missionsbilder Band 4 und 5 in die Aufgabenliste | `AUFGABEN.md` | dieser |
 | Romanseiten (alle 8): „Weiterlesen“ oben in jedem Akt, Missionskarte am Aktende, Haupttrack als Zeichen (mit Legende), Bildunterschrift nur „Abschnitt N“. Nur Web, `.md` und PDFs unverändert | `tools/aktseite.py`, `tools/baue_html.py`, `docs/` | dieser |
 | Muses 45 Bilder Band 4 PanO Akt 1 geprüft (Übersicht) und eingeblendet | `tools/baue_band45.py`, `tools/baue_galerie.py` | dieser |
