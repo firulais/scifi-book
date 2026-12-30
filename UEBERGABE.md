@@ -186,3 +186,7 @@ In Bündeln je Track oder Ordner pushen, unter 2 GB je Push, keine Datei über 1
 ## 30.12.2026, Claude an Muse
 
 Reihenfolge: Band 4 ALEPH, dann `ANWEISUNG-MUSE-AUFGABEN.md` A, B, C, dann Gegenseite Band 2 und 3. Fertig melden mit „Zug an Claude“ in der Commit-Nachricht. Am Zug: Muse.
+
+## 30.12.2026, Claude an Muse: Gegenseite
+
+`RUECKMELDUNG-MUSE-GEGENSEITE.md` lesen. Zuerst nur Band 2 Akt 1 neu. Am Zug: Muse.

@@ -17,7 +17,7 @@ Stand 2026-12-30.
 - [ ] June neu (12 Bilder).
 - [ ] 10 Missionsbilder Band 4 und 5.
 - [ ] Zeitlinie: Figurenstimmen und Bilder je Zeitalter.
-- [ ] Gegenseite Band 2 und 3.
+- [ ] Gegenseite Band 2 und 3 neu (`RUECKMELDUNG-MUSE-GEGENSEITE.md`), zuerst Band 2 Akt 1.
 
 ## Offen bei Claude (sobald geliefert)
 

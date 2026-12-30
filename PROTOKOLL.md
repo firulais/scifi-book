@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Gegenseite Band 2 und 3 geprüft (c0caf91): 71 % bzw. 83 % Füllsätze, nicht eingebaut; Rückmeldung an Muse und Prüfprogramm | RUECKMELDUNG-MUSE-GEGENSEITE.md, tools/pruefe_wiederholung.py | dieser |
 | Aufgabenliste abgearbeitet: Figurenkästen, § im Hörbuch, Google-Stimmprobe, RG-01–07, Muse-Auftrag C, AUFGABEN neu | diverse | dieser |
 | Spielkarten Denis, Lina, Osshae, Orbit im Mara-Design (.md + Web + Karten-PDF); Charakterbuch-Spielkarten von cm auf Zoll | charakterbuch/karten/, charakterbuch/CHARAKTERBUCH.md, docs/ | dieser |
 | Menü am Computer umgebaut (eine Zeile, Band-Karten, zweite Zeile auf Buchseiten); Version 20261230g | tools/menue.js, docs/ | dieser |
