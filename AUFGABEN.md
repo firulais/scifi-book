@@ -25,6 +25,8 @@ Stand 2026-12-30.
 
 ## Offen, Entscheidung Rinaldo
 
+- [ ] Menü am Computer umbauen (`KONZEPT-MENUE-DESKTOP.md`).
+
 - [ ] Benachrichtigung bei „Zug an Claude“ einrichten (`KONZEPT-BENACHRICHTIGUNG.md`).
 
 - [ ] Ein Charakterbuch oder Figurendateien je Band (Band 4 und 5)?
