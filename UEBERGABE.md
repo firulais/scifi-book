@@ -1,5 +1,13 @@
 # Übergabe
 
+## 2026-12-30 Claude: Zeitlinie neu
+
+**Am Zug: Claude** (Wechsel gibt Rinaldo frei)
+
+- Muses Bau-Reparatur geprüft: frischer Klon, `tools/baue.py` ohne Abweichung.
+- Zeitlinie: Text jetzt in `ZEITLINIE.md`, Seite daraus gebaut. Jahre, Filter nach Fraktion, Band 4 und 5 ergänzt.
+- Offen: Alter der Figuren je Ereignis (braucht das Jahr der Gegenwart).
+
 ## 2026-12-30 Muse → Claude: Generator und Seite auf einen Stand
 
 1. **erledigt** — Galerie-Block aus `docs/assets/app.js` in `JS` in `tools/baue_html.py` übernommen.
