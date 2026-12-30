@@ -1,0 +1,65 @@
+# Konzept: Zeitlinie, zweite Fassung
+
+Stand 2026-12-30. Ersetzt nichts, bis Rinaldo freigibt. Ergänzt `KONZEPT-ZEITLINIE.md`.
+
+## Befund zur heutigen Seite
+
+- Neun Textblöcke, keine Jahre, kein Bild, nichts zum Antippen. Liest sich wie eine Liste.
+- Block 1 presst rund sechzig Jahre zusammen. Die NeoKolonialkriege fehlen ganz, ebenso der erste Kontakt als Ereignis.
+- Unter „Unsere Geschichten“ fehlen Band 4 und 5.
+- Der Text steht im Python-Code statt in einer `.md`.
+
+## Die Idee: Nicht die Kriege, sondern wie alt jemand dabei war
+
+Die Zeitlinie ist eine senkrechte Linie, am Handy mit dem Daumen lesbar. Links die großen Ereignisse, rechts unsere Menschen als farbige Lebensfäden: Sie beginnen bei der Geburt. Man tippt auf eine Figur, und jedes Ereignis zeigt, wie alt sie war und was es ihr genommen oder gegeben hat. Ein Satz in ihrer Stimme, mit Sprung in den Romanabschnitt.
+
+## Rückgrat mit belegten Jahren
+
+Quelle: Infinity RPG Corebook, Chronologie, gedruckte S. 13–25. In eigenen Worten. NC = Neuer Kalender, Jahr 0 ist die Ankunft von O-12 auf Concilium Prima.
+
+| NC | Ereignis | Was es für Menschen heißt | S. |
+|---|---|---|---|
+| davor | PanOceania, Yu Jing, Haqqislam; ALEPH; Cube | Tod wird verhandelbar | 13–18 |
+| 1 | Gründung der Bakunin | Leben ohne ALEPH wird möglich | 19 |
+| 10 | Violent Intermission | ALEPHs Kommandos auf einem Mutterschiff, so die Nomaden. Bewiesen ist es nicht | 20 |
+| 14 | Phantom-Konflikt | Krieg, den niemand zugibt | 20 |
+| 21 | Krisenjahrzehnt | Konzerne kämpfen mit Söldnern | 20–21 |
+| 29 | Paradiso entdeckt | Die Kolonie, um die alle streiten | 21 |
+| 42 | NeoKolonialkriege | PanOceania gegen Yu Jing, auch um Acontecimento | 22 |
+| 52 | Ariadna wiedergefunden | Die Verlorenen leben | 23 |
+| 60 | Erste Paradiso-Offensive | Die Combined Army ist da, Shasvastii schon in den eigenen Reihen | 24 |
+| 64 | Zweite Offensive | Die Flotten sperren Paradiso ab | 24 |
+| 66 | Vertrag mit den Tohaa | Die Menschheit ist nicht allein | 25 |
+| 67 | „Heute“ im Corebook | Stillstand, der nicht hält | 25 |
+
+**Danach, nur Reihenfolge, ohne Jahr:** Dritte Offensive und der Aufstand der Japaner (beide in den Paradiso- bzw. PanOceania-Büchern erwähnt), dann unsere Gegenwart auf Shinju.
+
+**Noch zu prüfen:** Wie Dritte Offensive und Aufstand zueinander liegen. Wo Flamestrike, Wotan und B4ckd00r hingehören. Diese drei habe ich in den gelesenen Büchern nicht belegt gefunden.
+
+## Was die Bücher für unsere Geschichten hergeben
+
+1. **Acontecimento wurde belagert**, im Krieg mit Yu Jing. Wer in Porto Azul alt genug ist, erinnert sich. Das ist näher als Paradiso.
+2. **Die Shasvastii haben 60 NC die Planetenarmee von innen zerlegt.** Für Sshaes Volk ist Unterwanderung also erprobtes Handwerk, für Menschen ein Trauma: Wem in der eigenen Einheit kann man trauen?
+3. **Generationen:** Liegt unsere Gegenwart nach 67 NC, ist Shohei mit 52 vor den NeoKolonialkriegen geboren und Akari mit 47 ebenso. Sie haben den Krieg gegen Yu Jing erlebt, Jüngere kennen nur die Aliens.
+4. **Die Bakunin-Nacht (10 NC)** ist für die Nomaden in Band 3 der Grund, ALEPH nie zu glauben. Sela kommt genau aus der Abteilung, der man sie zuschreibt. Das gibt Band 4 und 5 Zündstoff.
+
+Punkte 1 bis 4 sind Vorschläge. Sie sind noch nicht gegen alle Romanstellen geprüft.
+
+## Aufbau der Seite
+
+- Oben: Filter „Alles“, „PanOceania“, „Nomaden“, „JSA“, „Shasvastii“, „ALEPH“.
+- Die Linie. Ereignisse, die eine gewählte Figur erlebt hat, leuchten in ihrer Fraktionsfarbe.
+- Unsere fünf Bände als Titelbilder am unteren Ende der Linie.
+- **Ohne Spoiler:** Lebensfäden enden beim Start von Band 1, niemand erfährt hier, wer stirbt.
+- Je Zeitalter ein Stimmungsbild (Muse).
+
+## Umsetzung
+
+1. `ZEITLINIE.md`: Ereignisse und je Figur Geburtsjahr und Sätze. Einzige Quelle (Rechtschreibung und Ton dort prüfbar).
+2. Claude: Generator und Seite. Muse: Sätze der Figuren und Bilder, je Figur gegen die Romane geprüft.
+3. Alter vorher gegen Charakterbuch und Figurendateien abgleichen.
+
+## Offene Fragen
+
+- Jahre zeigen? Am 28.12. war die Entscheidung „nur Reihenfolge“, damals ohne Beleg. Empfehlung: jetzt Jahre bis 67 NC.
+- Welches Jahr ist unsere Gegenwart? Das ist deine Setzung, die Bücher geben sie nicht vor. Vorschlag: „nach 67 NC“, ohne Zahl.
