@@ -7,7 +7,8 @@
 <link rel="stylesheet" href="assets/style.css">
 <style>
 .karten .karte h2{font-size:1.25rem}
-.karte img{width:100%;border-radius:.5rem}
+.karte img,.epoche img{width:100%;border-radius:.5rem}
+.epoche{margin:.4rem 0 .6rem}
 .filter{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;flex-wrap:wrap;gap:.4rem;padding:.6rem 0}
 .filter button{border:1px solid var(--linie);background:var(--karte);color:var(--text);border-radius:2rem;padding:.45rem .8rem;font:inherit}
 .filter button[aria-pressed=true]{background:var(--akzent);border-color:var(--akzent);color:#fff}
@@ -59,16 +60,16 @@
 <option value="9" data-n="Ruth">Ruth Kaminski</option>
 </select></div>
 <ol class="linie">
-<li data-t="PanO ALEPH" data-nc="1" data-j="s"><span class="jahr">vor NC 1</span><h3>Die Human Sphere entsteht</h3><p>Aus Machtblöcken werden PanOceania, Yu Jing und Haqqislam. ALEPH zieht in den Alltag ein, und mit Cube und Resurrection wird der Tod verhandelbar, aber nicht für alle gleich.</p><span class="alter"></span></li>
+<li data-t="PanO ALEPH" data-nc="1" data-j="s"><span class="jahr">vor NC 1</span><figure class="epoche"><img loading="lazy" src="assets/img/zeit-1.webp" alt="Entstehung und Abspaltung"></figure><h3>Die Human Sphere entsteht</h3><p>Aus Machtblöcken werden PanOceania, Yu Jing und Haqqislam. ALEPH zieht in den Alltag ein, und mit Cube und Resurrection wird der Tod verhandelbar, aber nicht für alle gleich.</p><span class="alter"></span></li>
 <li data-t="Nomads ALEPH" data-nc="1" data-j="s"><span class="jahr">NC 1</span><h3>Ein Schiff verlässt die Ordnung</h3><p>Menschen, die ohne ALEPH leben wollen, kaufen einen ausgemusterten Militärtransporter, stopfen ihn mit Wohnmodulen voll und nennen ihn Bakunin.</p><span class="alter"></span></li>
 <li data-t="Nomads ALEPH" data-nc="10" data-j="s"><span class="jahr">NC 10</span><h3>Die Nacht auf der Bakunin</h3><p>Während der Jubiläumsfeier schlagen Kommandos zu, Tausende sterben. Die Nomaden sagen: ALEPH. Bewiesen wurde es nie.</p><span class="alter"></span></li>
-<li data-t="PanO JSA" data-nc="29" data-j="s"><span class="jahr">NC 29</span><h3>Paradiso wird entdeckt</h3><p>Ein Dschungelparadies, das alle haben wollen.</p><span class="alter"></span></li>
+<li data-t="PanO JSA" data-nc="29" data-j="s"><span class="jahr">NC 29</span><figure class="epoche"><img loading="lazy" src="assets/img/zeit-2.webp" alt="Expansion und Kolonialkriege"></figure><h3>Paradiso wird entdeckt</h3><p>Ein Dschungelparadies, das alle haben wollen.</p><span class="alter"></span></li>
 <li data-t="PanO JSA" data-nc="42" data-j="s"><span class="jahr">NC 42</span><h3>Die NeoKolonialkriege</h3><p>PanOceania und Yu Jing führen den ersten totalen Krieg zwischen den Sternen. Auch Acontecimento wird belagert.</p><span class="alter"></span></li>
 <li data-t="" data-nc="52" data-j="s"><span class="jahr">NC 52</span><h3>Die Verlorenen leben</h3><p>Ein Aufklärer springt durch ein unbekanntes Wurmloch und findet Ariadna: Die verschollenen Siedler haben überlebt.</p><span class="alter"></span></li>
-<li data-t="PanO Shasvastii" data-nc="60" data-j="s"><span class="jahr">NC 60</span><h3>Sie waren schon drinnen</h3><p>Die Combined Army greift Paradiso an. Und die Planetenarmee zerfällt von innen: Gestaltwandler der Shasvastii saßen längst in ihren Reihen.</p><span class="alter"></span></li>
+<li data-t="PanO Shasvastii" data-nc="60" data-j="s"><span class="jahr">NC 60</span><figure class="epoche"><img loading="lazy" src="assets/img/zeit-3.webp" alt="Die Combined Army"></figure><h3>Sie waren schon drinnen</h3><p>Die Combined Army greift Paradiso an. Und die Planetenarmee zerfällt von innen: Gestaltwandler der Shasvastii saßen längst in ihren Reihen.</p><span class="alter"></span></li>
 <li data-t="PanO Shasvastii" data-nc="64" data-j="s"><span class="jahr">NC 64</span><h3>Die Zweite Offensive</h3><p>Die Flotten riegeln Paradiso ab. Unten geht der Krieg weiter.</p><span class="alter"></span></li>
 <li data-t="" data-nc="66" data-j="s"><span class="jahr">NC 66</span><h3>Das fremde Schiff</h3><p>Ein riesiges Alienschiff legt an. Neunzig Minuten lang glaubt die Menschheit, sie habe verloren. Dann stellt sich heraus: Die Tohaa sind Verbündete.</p><span class="alter"></span></li>
-<li data-t="PanO Nomads JSA" data-nc="67" data-j="v"><span class="jahr">vermutlich NC 67</span><h3>Flamestrike</h3><p>Ein Morgen auf der Insel Flamia, die als sicher galt. Die Verbündeten wehren die Aliens ab und gehen nebenbei aufeinander los. Die Nomaden behalten das Kraftwerk Zhurong.</p><span class="alter"></span></li>
+<li data-t="PanO Nomads JSA" data-nc="67" data-j="v"><span class="jahr">vermutlich NC 67</span><figure class="epoche"><img loading="lazy" src="assets/img/zeit-4.webp" alt="Von Flamestrike bis Shinju"></figure><h3>Flamestrike</h3><p>Ein Morgen auf der Insel Flamia, die als sicher galt. Die Verbündeten wehren die Aliens ab und gehen nebenbei aufeinander los. Die Nomaden behalten das Kraftwerk Zhurong.</p><span class="alter"></span></li>
 <li data-t="Nomads JSA PanO" data-nc="68" data-j="v"><span class="jahr">vermutlich NC 68</span><h3>Wotan: drei Hacker und eine Datei</h3><p>Yu Jing und Nomaden kämpfen um das Sprungtor. Mitten im Chaos schicken drei junge Leute eine gestohlene Datei hinaus. Sie heißt B4ckd00r. Zwei von ihnen werden das nicht überleben.</p><span class="alter"></span></li>
 <li data-t="PanO Nomads JSA ALEPH" data-nc="69" data-j="v"><span class="jahr">vermutlich NC 69</span><h3>Die Liste</h3><p>Die Datei wird entschlüsselt: Namen angeblicher Verräter. Plötzlich verdächtigt jeder jeden. Auch eine japanische Generalin steht darauf.</p><span class="alter"></span></li>
 <li data-t="JSA" data-nc="69" data-j="v"><span class="jahr">vermutlich NC 69</span><h3>Eine Reporterin und der Aufstand</h3><p>Eine freie Reporterin berichtet: Die japanischen Soldaten, die am Orbitalkonsulat Zivilisten schützten, starben durch eigenes Feuer. Japan erhebt sich gegen Yu Jing.</p><span class="alter"></span></li>

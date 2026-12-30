@@ -52,3 +52,5 @@ Was einmal funktioniert, steht als Konzept mit Aufgabenliste in einer `.md` im G
 Keine KI verlässt sich auf ihr Gedächtnis oder den Chatverlauf.
 
 **Zug an Claude** (30.12.2026): BU-01 bis BU-05 erledigt, BU-06 ist Claudes Schritt.
+
+Web-Kopien erzeugt `python3 tools/bilder_web.py`, danach `python3 tools/baue.py`.

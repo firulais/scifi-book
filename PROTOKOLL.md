@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| 46 neue Bilder ins Web: June, Missionen 4/5, Zeitlinie, Gegenseite Akt-1-Knoten | tools/bilder_web.py, baue_band45.py, baue_zeitlinie.py, baue_gegenseite.py, docs/ | dieser |
 | Auftrag an Muse: 540 Gegenseiten-Bilder; 46 Bilder als geliefert vermerkt | ANWEISUNG-MUSE-GEGENSEITE-BILDER.md, AUFGABEN.md, UEBERGABE.md | dieser |
 | Produktionswissen aus dem Chat gesammelt; BU-01 (12 June-Bilder) geprüft | PRODUKTIONSWISSEN.md, KONZEPT-BILDER-UPLOAD.md, UEBERGABE.md | dieser |
 | Konzept Bilder-Upload mit Aufgabenliste (aus Methode, Upload-Listen und Git-Historie) | KONZEPT-BILDER-UPLOAD.md, UEBERGABE.md | dieser |

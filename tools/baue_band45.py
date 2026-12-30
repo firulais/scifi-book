@@ -83,7 +83,9 @@ _AKT1_PANO = {*range(2,7),*range(8,13),*range(14,19),*range(20,25),*range(26,31)
 # Akt 2-4; zurückgehalten (June wirkt wie ein Kind): 147, 157, 162, 165, 167, 184, 192, 204, 207, 214, 219, 223
 _AKT2BIS4_PANO = {36,58,59,60,61,62,64,65,66,67,68,70,71,72,73,74,76,77,78,79,80,82,83,84,85,86,88,89,90,91,92,94,95,96,97,98,100,101,102,103,104,106,107,108,109,110,111,114,115,116,117,118,120,121,122,123,124,126,127,128,129,130,132,133,134,135,136,138,139,140,141,142,144,145,146,148,150,151,152,153,154,156,158,159,160,163,164,166,170,171,172,173,174,176,177,178,179,180,183,185,186,188,189,190,191,194,195,196,197,198,200,201,202,203,206,208,209,210,212,213,215,216,218,220,221,222}
 _AKT5_PANO = {226,227,228,229,230,232,233,234,235,236,238,239,240,241,242,244,245,246,247,248,250,251,252,253,254,256,257,258,259,260,262,263,264,265,266,268,269,270,271,272,274,275,276,277,278,279}
-GEPRUEFTE_BILDER = {(4, "pano"): _SZENEN50 | {40, 182} | _AKT1_PANO | _AKT2BIS4_PANO | _AKT5_PANO,
+# June neu (30.12.2026)
+_JUNE = {147, 157, 162, 165, 167, 184, 192, 204, 207, 214, 219, 223}
+GEPRUEFTE_BILDER = {(4, "pano"): _SZENEN50 | {40, 182} | _AKT1_PANO | _AKT2BIS4_PANO | _AKT5_PANO | _JUNE,
                     (4, "aleph"): _SZENEN50, (5, "pano"): _SZENEN50, (5, "aleph"): _SZENEN50}
 
 ENTSCHEIDUNG = re.compile(
@@ -289,7 +291,11 @@ def missionen_html(band, cfg, bilder):
         assert svg_src.exists(), svg_src
         svg_dst = DOCS / f"assets/band{band}-mission{nr}.svg"
         shutil.copy(svg_src, svg_dst)
-        body = H.mission_html(band, nr, part)
+        body = ""
+        if (DOCS / f"assets/img/mission-band{band}-{nr}.webp").exists():
+            body = H.figure(f"assets/img/mission-band{band}-{nr}.webp",
+                            f"Stimmungsbild Mission {nr}: {H.MISSIONEN_ROMAN[band][nr-1][0]}")
+        body += H.mission_html(band, nr, part)
         body += H.details("Listen (Infinity Army)", listen_html(band, nr))
         body += H.figure(f"assets/band{band}-mission{nr}.svg",
                          f"Karte Mission {nr} · {H.MISSIONEN_ROMAN[band][nr-1][0]}: "

@@ -6,7 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-STIL = """.karte img{width:100%;border-radius:.5rem}
+STIL = """.karte img,.epoche img{width:100%;border-radius:.5rem}
+.epoche{margin:.4rem 0 .6rem}
 .filter{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;flex-wrap:wrap;gap:.4rem;padding:.6rem 0}
 .filter button{border:1px solid var(--linie);background:var(--karte);color:var(--text);border-radius:2rem;padding:.45rem .8rem;font:inherit}
 .filter button[aria-pressed=true]{background:var(--akzent);border-color:var(--akzent);color:#fff}
@@ -104,12 +105,18 @@ def seite(md):
             name = zellen[0]
             o.append(f'<option value="{GEGENWART - int(zellen[1])}" data-n="{name.split()[0]}">{name}</option>')
     o.append('</select></div>\n<ol class="linie">')
+    zeitalter = {"vor NC 1": (1, "Entstehung und Abspaltung"), "NC 29": (2, "Expansion und Kolonialkriege"),
+                 "NC 60": (3, "Die Combined Army"), "vermutlich NC 67": (4, "Von Flamestrike bis Shinju")}
     for kopf, absaetze in bloecke(teil["Ereignisse"]):
         jahr, titel, tags = (kopf + [""])[:3]
         zahl = re.search(r"NC (\d+)", jahr)
         # data-j: leer = kein Alter anzeigen, v = unsicheres Jahr
         art = "v" if "vermutlich" in jahr else ("s" if zahl or jahr == "vor NC 1" else "")
-        o.append(f'<li data-t="{tags}" data-nc="{zahl.group(1) if zahl else ""}" data-j="{art}"><span class="jahr">{jahr}</span><h3>{inline(titel)}</h3><p>{inline(absaetze[0])}</p><span class="alter"></span></li>')
+        epoche = ""
+        if jahr in zeitalter:
+            nr, name = zeitalter.pop(jahr)
+            epoche = f'<figure class="epoche"><img loading="lazy" src="assets/img/zeit-{nr}.webp" alt="{name}"></figure>'
+        o.append(f'<li data-t="{tags}" data-nc="{zahl.group(1) if zahl else ""}" data-j="{art}"><span class="jahr">{jahr}</span>{epoche}<h3>{inline(titel)}</h3><p>{inline(absaetze[0])}</p><span class="alter"></span></li>')
     o.append('</ol>\n<p><small>NC = Neuer Kalender. Mit „vermutlich“ markierte Jahre sind nicht offiziell belegt.</small></p>')
     o.append('<h2>Unsere Geschichten darin</h2>\n<div class="karten">')
     for (titel, bild), absaetze in bloecke(teil["Geschichten"]):

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gegenseiten Band 2 und 3 als Webseiten (roman2-shindenbutai.html, roman3-nomads.html).
-Quelle: band<N>/manuskript-<seite>/akt1-5.md. Noch ohne Stimmungsbilder und Hörbuch."""
+Quelle: band<N>/manuskript-<seite>/akt1-5.md. Bilder erscheinen, sobald sie da sind. Noch ohne Hörbuch."""
 import re
 from pathlib import Path
 
@@ -41,9 +41,13 @@ def seite_bauen(band):
                     rest.append(zeile)
             liste = "".join(f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">'
                             f"{H.inline(l)} → Abschnitt {z}</a></li>" for z, l in wahl)
+            web = f"assets/img/band{band}-{seite}-abschnitt-{n:03d}.webp"
+            szene = ""
+            if (H.ROOT / "docs" / web).exists():
+                szene = H.figure(web, f"Abschnitt {n}").replace("<figure", '<figure class="szene"', 1)
             abschnitte.append(H.details(
                 H.abschnitt_titel(n, haupt),
-                H.md_html("\n".join(rest)) + (f'<ul class="entscheidungen">{liste}</ul>' if wahl else ""),
+                szene + H.md_html("\n".join(rest)) + (f'<ul class="entscheidungen">{liste}</ul>' if wahl else ""),
                 id_=f"abschnitt-{n}"))
         akte.append(H.details(H.esc(akt_titel) + H.lesezeit_span(rel, nr),
                               H.md_html(kopf) + "".join(abschnitte) + H.pseudo_mission(band, nr),

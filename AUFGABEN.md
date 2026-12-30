@@ -22,7 +22,6 @@ Stand 2026-12-30.
 
 ## Offen bei Claude (sobald geliefert)
 
-- [ ] 46 neue Bilder ansehen und ins Web einbauen (June 12, Missionen 10, Zeitlinie 4, Gegenseite 20).
 - [ ] Werte der Spielkarten gegen Infinity Army prüfen (nicht möglich aus Claudes Umgebung; Stand ist das Charakterbuch, 29.12.).
 
 ## Niedrigste Priorität: besseres Audio
@@ -32,6 +31,7 @@ Stand 2026-12-30.
 
 ## Erledigt
 
+- [x] 46 neue Bilder angesehen und ins Web eingebaut.
 - [x] 46 Bilder von Muse im Git (BU-01 bis BU-05), alle lesbare WebP.
 - [x] Entschieden: Hörbücher werden lokal auf Rinaldos PC gebaut.
 - [x] Zeitlinie neu mit Jahren, Filtern, Band 4/5 und Altersanzeige.
