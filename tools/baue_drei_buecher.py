@@ -45,6 +45,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bildquelle import quelle
 from leserfassung import lese, bildtext
 
+from stand import STEMPEL
+import hinweis
 pdfmetrics.registerFont(TTFont("LibSans", "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"))
 pdfmetrics.registerFont(TTFont("LibSans-Bold", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"))
 pdfmetrics.registerFont(TTFont("LibSans-Italic", "/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf"))
@@ -94,7 +96,7 @@ def deco_factory(title, subtitle, color):
         c.line(MARGIN, H - 12.5 * mm, W - MARGIN, H - 12.5 * mm)
         c.line(MARGIN, 12.5 * mm, W - MARGIN, 12.5 * mm)
         c.setFillColor(GREY); c.setFont("LibSans", 9)
-        c.drawString(MARGIN, 8 * mm, "Open or Burn · unclesrouge · gratis Fan-Artikel")
+        c.drawString(MARGIN, 8 * mm, f"Open or Burn · unclesrouge · gratis Fan-Artikel · {STEMPEL}")
         c.setFillColor(col); c.setFont("LibSans-Bold", 10)
         c.drawRightString(W - MARGIN, 8 * mm, str(d.page))
         c.restoreState()
@@ -219,7 +221,7 @@ def md_flow(text, color, img_captions=None, skip_prompt=True):
                 out.append(Paragraph(inline(line), choice))
         elif block.startswith("**["):
             for line in block.splitlines():
-                out.append(Paragraph(inline(line.strip()), choice))
+                out.append(Paragraph(hinweis.pdf(line.strip(), inline), choice))
         else:
             out.append(Paragraph(inline(" ".join(block.splitlines())), body))
     return out

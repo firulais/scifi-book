@@ -902,8 +902,10 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       if(!von)return;
       const ziel=parseInt(a.dataset.abschnitt.replace('abschnitt-',''),10);
       const roh=a.textContent.replace(/\s+/g,' ').trim();
-      const klammer=roh.match(/\[(.*?)\]\s*→/);
-      const text=roh.replace(/\s*\[.*?\]\s*→.*$/,'').replace(/\s*→\s*Abschnitt\s*\d+\s*$/,'').trim();
+      const h=a.querySelector('.hinweis');
+      const hText=h?h.textContent.replace(/\s+/g,' ').trim():'';
+      const klammer=h?hText.match(/^\((.*)\)\s*→/):roh.match(/\[(.*?)\]\s*→/);
+      const text=roh.replace(hText,'').trim().replace(/\s*\[.*?\]\s*→.*$/,'').replace(/\s*→\s*Abschnitt\s*\d+\s*$/,'').trim();
       auswahl[von]={ziel:ziel,text:text,zeit:Date.now(),
         wirkungen:klammer?klammer[1].split(';').map(s=>s.trim()).filter(Boolean):[]};
       speichern();markieren();zeigen();

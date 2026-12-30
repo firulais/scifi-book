@@ -80,6 +80,12 @@ def main():
 
     hoerbuch_daten_bereinigen()
 
+    import hinweis
+    hinweis.web()
+
+    import stand
+    stand.links_aktualisieren()
+
     # Galerie liest die fertigen Seiten, läuft als eigenes Skript
     print("== Galerie")
     subprocess.run([sys.executable, str(ROOT / "tools/baue_galerie.py")],

@@ -148,3 +148,7 @@ Zug zurück an Claude.
 
 Alles, was auf einer Seite erscheint, ist für Leser geschrieben. Keine Prompts, keine Begründungen („widerspricht dem Roman nicht“), keine Regeln oder Namen aus der Zusammenarbeit, keine Prüfvermerke, keine Dateinamen.
 Notizen gehören in Konzeptdateien oder in Felder, die `tools/leserfassung.py` ausblendet (Liste `INTERN`). Neues internes Feld: zuerst dort eintragen. Vor dem Commit die gebaute Seite lesen.
+
+## PDFs
+
+PDFs nicht bei jeder Textänderung bauen, sondern auf Rinaldos Wunsch: `python3 tools/baue_pdf.py`, danach `python3 tools/baue.py`. Der Stand (Datum, Uhrzeit) steht in jedem PDF und neben dem Download.

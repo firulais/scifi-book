@@ -133,6 +133,7 @@ kein Befehl nötig.</strong></p>
 
 # ---------------- PDF ----------------
 def karte_pdf(name, f, out_path):
+    from stand import karten_stempel
     from PIL import Image as PILImage
     from reportlab.lib.colors import HexColor, white
     from reportlab.lib.pagesizes import A5
@@ -150,6 +151,9 @@ def karte_pdf(name, f, out_path):
         src = (ROOT / "bilder/spielkarten" / pfad)
         if not src.exists():
             src = ROOT / "spielkarten-probe/bilder" / pfad
+        if not src.exists():
+            from bildquelle import quelle
+            src = quelle(ROOT / "bilder/spielkarten" / pfad)
         dst = cache / (Path(pfad).stem + ".jpg")
         im = PILImage.open(src).convert("RGB"); im.thumbnail((maxpx, maxpx))
         im.save(dst, quality=82)
@@ -264,7 +268,7 @@ def karte_pdf(name, f, out_path):
                           topMargin=9 * mm, bottomMargin=9 * mm,
                           title=f"{name} Spielkarten A5", author="unclesrouge")
     frame = Frame(9 * mm, 9 * mm, A5[0] - 18 * mm, A5[1] - 18 * mm, id="f")
-    doc.addPageTemplates([PageTemplate(id="p", frames=[frame])])
+    doc.addPageTemplates([PageTemplate(id="p", frames=[frame], onPage=karten_stempel)])
     doc.build(story)
 
 

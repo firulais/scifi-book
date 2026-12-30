@@ -29,6 +29,8 @@ def quelle(pfad):
     m = re.match(r"bilder/abschnitte(-band\d)?/(abschnitt-\d+\.webp)$", rel)
     if m:
         ersatz = IMG / ((m.group(1)[1:] + "-" if m.group(1) else "") + m.group(2))
+    elif rel.startswith("bilder/abschnitte-band1-shasvastii/"):
+        ersatz = IMG / ("shasvastii-" + p.name)
     elif rel.startswith(("bilder/titel/", "bilder/spielkarten/")):
         ersatz = IMG / rel.split("/", 1)[1].removeprefix("titel/")
     else:

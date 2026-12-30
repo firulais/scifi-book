@@ -6,6 +6,8 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Entscheidungen: Hinweis in eigener Zeile, runde Klammern, klein und grau (Web und PDF); `.md` unverändert | `tools/hinweis.py`, Bauskripte, `docs/` | dieser |
+| Alle 19 PDFs neu, mit Stand (Datum, Uhrzeit) in der Fußzeile und neben den Downloads | `tools/baue_pdf.py`, `tools/stand.py`, `docs/pdf/` | dieser |
 | PDFs neu: Paper Flag Roman und Missionsbuch, Charakterbuch (fehlende Quellbilder kommen aus den Webbildern); interne Zeitlinien-Notiz am Ende des Charakterbuchs entfernt, auch im Web | `tools/bildquelle.py`, `tools/leserfassung.py`, `tools/baue_drei_buecher.py`, `tools/army/listen_design.py`, `docs/pdf/` | dieser |
 | Startseite neu: Band 1 bis 5 in Reihenfolge, je eine Karte, neue Teasertexte, PDFs eingeklappt | `STARTSEITE.md`, `docs/index.html` | dieser |
 | Interne Notizen aus den Leserseiten entfernt: Bildprompts, Arbeitsregeln mit Namen, Zeitlinien-Bausteine, „Listen-Verstärkung“-Begründungen, Referenz-/Stimmungsbild-Unterschriften, Spotify-Arbeitshinweis; Erstvorkommen-Register ist jetzt „Begriffe nachschlagen“; „Default“ heißt „Haupttrack“ | `tools/leserfassung.py`, Bauskripte, Missionsbücher, `CHARAKTERBUCH.md`, `BILDUNTERSCHRIFTEN.md` | dieser |

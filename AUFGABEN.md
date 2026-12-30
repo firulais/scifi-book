@@ -9,7 +9,6 @@ Stand 2026-12-30.
 - [ ] Zeitlinie: je Figur ein Satz pro Ereignis in ihrer Stimme.
 - [ ] Zeitlinie: Stimmungsbild je Zeitalter.
 - [ ] Jahre nach NC 67 an einer offiziellen Quelle prüfen.
-- [ ] Die übrigen PDFs (Band 1, Shasvastii, Band 3 bis 5, Missionsbücher 1, 3 bis 5) enthalten noch alte Texte. Neubau geht jetzt mit den Webbildern (tools/bildquelle.py).
 - [ ] Figurenkästen der Web-Romane Band 1 (PanO, Shasvastii) lesen tools/hoerbuch/figuren.json, eine Kopie. Aus CHARAKTERBUCH.md erzeugen.
 
 ## Hörbücher (baut Rinaldo lokal, wenn alles fertig ist)

@@ -418,7 +418,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roman Shasvastii-Track — Open or Burn</title>
-<link rel="stylesheet" href="assets/style.css?v=20261228c">
+<link rel="stylesheet" href="assets/style.css?v=20261230c">
 </head>
 <body>
 <header>
@@ -436,7 +436,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230b"></script>
+<script src="assets/app.js?v=20261230c"></script>
 </body>
 </html>
 """
@@ -472,6 +472,10 @@ def patch_appjs():
 
 # ---------------------------------------------------------------- PDF
 def baue_pdf(akte, haupt, caps, fehlend):
+    sys.path.insert(0, str(ROOT / "tools"))
+    from stand import STEMPEL
+    from bildquelle import quelle
+    import hinweis
     from reportlab.lib.colors import HexColor
     from reportlab.lib.enums import TA_JUSTIFY, TA_LEFT
     from reportlab.lib.pagesizes import LETTER
@@ -521,6 +525,7 @@ def baue_pdf(akte, haupt, caps, fehlend):
     cache.mkdir(exist_ok=True)
 
     def bild_flow(src, caption, width_mm=None, max_h_mm=62):
+        src = quelle(src)
         tmp = cache / (src.stem + ".jpg")
         if not tmp.exists() or tmp.stat().st_mtime < src.stat().st_mtime:
             with Image.open(src) as im:
@@ -552,7 +557,7 @@ def baue_pdf(akte, haupt, caps, fehlend):
         c.line(margin, 12.5 * mm, W - margin, 12.5 * mm)
         c.setFillColor(grey)
         c.setFont("LibSans", 9)
-        c.drawString(margin, 8 * mm, "Open or Burn · unclesrouge · gratis Fan-Artikel")
+        c.drawString(margin, 8 * mm, f"Open or Burn · unclesrouge · gratis Fan-Artikel · {STEMPEL}")
         c.setFillColor(gruen)
         c.setFont("LibSans-Bold", 10)
         c.drawRightString(W - margin, 8 * mm, str(d.page))
@@ -608,12 +613,12 @@ def baue_pdf(akte, haupt, caps, fehlend):
                     continue
                 if block.startswith("**["):
                     for zeile in block.splitlines():
-                        fl.append(Paragraph(pdf_inline(zeile.strip()), choice))
+                        fl.append(Paragraph(hinweis.pdf(zeile.strip(), pdf_inline), choice))
                 else:
                     fl.append(Paragraph(pdf_inline(" ".join(block.splitlines())), body))
             caption = f"Abschnitt {n} · {caps[n]}"
             src = BILDER / f"abschnitt-{n:03d}.webp"
-            if src.exists():
+            if src.exists() or n not in fehlend:
                 fl.append(bild_flow(src, caption))
             else:
                 fl.append(Paragraph(pdf_inline(caption + " (Stimmungsbild folgt.)"), cap))
