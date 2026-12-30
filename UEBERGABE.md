@@ -1,5 +1,12 @@
 # Übergabe
 
+## 2026-12-30 Rinaldo: Muse arbeitet wieder
+
+**Am Zug: Muse.** Reihenfolge: Band 4 ALEPH, dann `ANWEISUNG-MUSE-AUFGABEN.md` (June, Missionsbilder), „Zug an Claude“,
+danach `KONZEPT-GEGENSEITE-BAND23.md`. Ohne Zwischenfreigaben.
+Gleichzeitiges Arbeiten: Muse ändert nur Manuskripte, Konzepte der Gegenseite, `bilder/` und `docs/assets/img/`.
+Seiten, Bauprogramme, `PROTOKOLL.md` und `AUFGABEN.md` pflegt Claude. Vor jedem Push `git pull --rebase`, kein Force-Push.
+
 ## 2026-12-30 Rinaldo: Muse pausiert
 
 **Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
