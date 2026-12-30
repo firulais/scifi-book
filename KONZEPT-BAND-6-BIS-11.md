@@ -1,36 +1,35 @@
-# Band 6–11: Die Papierboote
+# Band 6–11: Die andere Mara
 
-Jemand faltet Papierboote. In jedem Band liegt eines dort, wo es nicht liegen kann. Niemand weiß, von wem.
+Mara bekommt Nachrichten in ihrer eigenen Stimme. Sie hat sie nie gesprochen. Sie warnen, spotten, betteln, und einmal lügen sie.
 
-## Band 6 – Die Frau, die Lina summt (Haqqislam)
+## Band 6 – Das schlafende Viertel (Haqqislam)
 
-In einem Nachtmarkt summt eine Fremde Linas Melodie. Sie kennt Junes Namen und weiß, wie Lina ihren Tee getrunken hat. Mara läuft ihr durch die halbe Stadt nach, Haddad sagt: „So etwas gibt es nicht.“ Er sagt es dreimal und glaubt es jedes Mal weniger.
-Als Mara sie endlich stellt, lacht die Frau, weint dann und fragt, ob sie bleiben darf. Was sie ist, klärt der Band nicht ganz. June kocht Tee.
+Ein ganzes Viertel schläft ein und träumt denselben Traum: Eine Frau steht vor einer Tür und lässt niemanden hinaus. Als Mara ankommt, schlagen dreihundert Menschen die Augen auf und erkennen sie. Manche küssen ihr die Hände, einer sticht zu.
+Haddad muss sie in den Traum schicken. Drinnen wartet Lina und ist sehr wütend.
 
-## Band 7 – Das Boot im Schnee (Ariadna)
+## Band 7 – Das Lied vom nächsten Dienstag (Ariadna)
 
-Tomas verschwindet nach Dawn. Mara findet ihn 500 Kilometer vom nächsten Meer, betrunken, glücklich, verlobt. Er baut mit zitternden Händen ein Boot, und ein ganzes Dorf hilft, obwohl alle ihn für verrückt halten.
-Dann steigt eine elegante Frau aus dem Versorgungszug: ihre Mutter, die seit Jahren nur Geld geschickt hat. Sie zieht die Schuhe aus und fragt, wo der Hobel ist.
+In einer Kneipe auf Dawn singt ein Dogface ein Lied über Maras Tod. Alle können den Refrain. Der Tod ist für Dienstag angesetzt.
+Mara hat fünf Tage, um den Dichter zu finden, der behauptet, er reime nur, was ihm eine Frau am Funk diktiert. Die Frau hat ihre Stimme. Am Dienstag stirbt jemand in Maras Mantel.
 
-## Band 8 – Die Hochzeit (Yu Jing und JSA)
+## Band 8 – Die Kaiserin der dritten Szene (Yu Jing und JSA)
 
-Mara bekommt eine Einladung: Mei-Lin heiratet Zhou Wei. Alle wissen, dass es eine Falle ist, nur nicht, wessen.
-Die Musiker sind Shindenbutai, die Torte enthält Akten, und mitten in der Flucht merkt Zhou Wei, der Mann, der nie etwas fühlen durfte, dass er das Jawort ernst gemeint hat. Mei-Lin auch. Das war nicht geplant.
+Zhou Wei soll Mara verhören. Stattdessen muss er sie verstecken, in einer Staatsoper, als Sängerin der Hauptrolle. Sie kann nicht singen.
+Am Premierenabend steht Mei-Lin mit gezogener Klinge in den Kulissen, Akari Tanabe dirigiert aus Versehen, und das Publikum weint, weil Mara mitten in der Arie aufhört und die Wahrheit sagt.
 
-## Band 9 – Der Same singt (Tohaa und Morat)
+## Band 9 – Lina, fast (Tohaa und Morat)
 
-Sshaes Same, den sie nie pflanzen wollte, keimt über Nacht und beginnt zu singen. Die Tohaa kommen mit Geschenken, um ihn zu holen.
-Gerettet wird er von einer Morat, die eigentlich alle töten sollte. Drei Tage trägt sie ihn unter der Rüstung durch feindliches Land und erklärt nur: „Mich hat auch einmal jemand getragen.“
+Die Tohaa machen Mara ein Geschenk: Lina, lebend. Sie lacht richtig, flucht richtig, und ihr fehlt nur eine Erinnerung, die an ihren eigenen Tod.
+Mara wäre bereit, alles zu glauben. Ausgerechnet eine Morat-Kriegerin, die sie im Faustkampf beinahe umbringt, sagt ihr beim Essen danach: „Was ihr schenken, wollen sie zurück.“
 
-## Band 10 – Die andere Tochter (NA2 und Nomads)
+## Band 10 – Der Auftrag mit dem eigenen Gesicht (NA2 und Nomads)
 
-Maras Vater lebt. Er ist ein alter Söldner bei StarCo, erkennt sie nicht und pfeift beim Kochen ihr Kinderlied.
-Er hat eine zweite Tochter. Die hat den Auftrag, Mara zu töten. Am Ende liegen beide Schwestern verwundet im selben Lastenraum, streiten, wer die bessere Kindheit hatte, und halten einander wach.
+Eine Söldnerkompanie bietet Mara viel Geld für eine Zielperson. Auf dem Bild ist sie selbst: kürzere Haare, eine Narbe, ein Kind an der Hand.
+Sie nimmt den Auftrag an, damit ihn kein anderer bekommt. Die andere Mara öffnet die Tür, sieht sie an und sagt: „Du kommst spät. Das Essen ist kalt.“
 
-## Band 11 – Der letzte Zeuge (O-12)
+## Band 11 – Zwei Frauen, ein Name (O-12)
 
-Mara steht vor O-12, und alles spricht gegen sie. Sela schweigt, Denis' Buch ist verbrannt.
-Dann steht Ibarra auf, der Mann, der Lina „nachrangig“ genannt hat. Er sagt die Wahrheit und verliert damit alles.
-Zum Schluss kommt die kleine Marta, die inzwischen nicht mehr klein ist, und stellt ein Papierboot auf den Richtertisch. Sie hat alle gefaltet, eines für jeden Namen, den Mara nicht vergessen hat. Manche lagen an Orten, an denen Marta nie war. Darauf hat keiner eine Antwort.
+Jemand hat Maras Cube kopiert und die Kopie zum Leben erweckt. Sie hat an jeder Weggabelung anders entschieden: Sie ist gegangen, hat geliebt, hat ein Kind.
+Nach dem Gesetz darf nur eine existieren. Beide schwören, die andere zu retten. Denis stellt ihnen eine einzige Frage, und die falsche Mara beantwortet sie richtig.
 
-**Letztes Bild:** Tomas' Boot läuft in Porto Azul aus. An Bord zwei Schwestern, eine Mutter, ein singender Baum, und niemand kann steuern.
+**Letztes Bild:** Eine Frau nimmt die Marke des Vaters vom Küchentisch. Der Leser weiß nicht, welche. Das Kind weiß es.
