@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Handy-Menü nach Entwurf: eine Karte je Band (Lesen, Hören, Spielen), Weiterlesen, Figuren, Galerie, Zeitlinie; Shasvastii-Roman jetzt erreichbar; auch auf den Hörbuchseiten | `tools/menue.js`, `tools/baue.py`, `tools/baue_html.py`, `docs/` | dieser |
 | Uprising als frische Wunde (3 Jahre her): Charakterbuch, Band 2 Akt 1 und 2, Hörbuchtext Akt 1; Seiten neu gebaut. Fehler behoben: Amara Diallo hatte den Text für Maschinen | `charakterbuch/`, `band2/`, `docs/`, `tools/zeitlinie_*` | dieser |
 | Absprache: Muse pausiert, Claude ändert direkt, Protokoll, Aufgaben und Konzept werden mitgeführt | `UEBERGABE.md`, `PROTOKOLL.md`, `AUFGABEN.md` | dieser |
 | Zeitlinie: Figurenwahl mit Alter je Ereignis, Gegenwart NC 72 | `ZEITLINIE.md`, `tools/baue_zeitlinie.py` | 0cf39f4 |

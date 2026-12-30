@@ -11,6 +11,7 @@ Stand 2026-12-30.
 - [ ] Zeitlinie: je Figur ein Satz pro Ereignis in ihrer Stimme.
 - [ ] Zeitlinie: Stimmungsbild je Zeitalter.
 - [ ] Jahre nach NC 67 an einer offiziellen Quelle prüfen.
+- [ ] Hörbuch Band 4: Seite lädt Bild und Tondatei, die im Repository fehlen (404).
 
 ## Offen, Entscheidung Rinaldo
 
@@ -22,3 +23,4 @@ Stand 2026-12-30.
 - [x] Zeitlinie neu mit Jahren, Filtern, Band 4/5 und Altersanzeige.
 - [x] Uprising-Texte an NC 72 angepasst.
 - [x] Web baut aus frischem Klon (`python3 tools/baue.py`).
+- [x] Handy-Menü nach Entwurf umgesetzt.

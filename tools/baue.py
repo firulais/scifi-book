@@ -52,6 +52,12 @@ def main():
     import baue_spielkarten_schema
     schritt("Spielkarten Mara/Denis/Lina", baue_spielkarten_schema.baue_web)
 
+    # Hörbuch-Seiten laden nav.js statt app.js: dort dasselbe Menü anhängen
+    nav = ROOT / "docs/assets/nav.js"
+    marke = "// Buch-Menü (Handy)"
+    alt = nav.read_text(encoding="utf-8").split(marke)[0].rstrip("\n")
+    nav.write_text(alt + "\n\n" + (ROOT / "tools/menue.js").read_text(encoding="utf-8"), encoding="utf-8")
+
     # Galerie liest die fertigen Seiten, läuft als eigenes Skript
     print("== Galerie")
     subprocess.run([sys.executable, str(ROOT / "tools/baue_galerie.py")],

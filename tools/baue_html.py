@@ -374,7 +374,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230a"></script>
+<script src="assets/app.js?v=20261230b"></script>
 </body>
 </html>
 """
@@ -1610,6 +1610,8 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   nav.insertBefore(a,nav.children[1]||null);
 })();
 """
+# Buch-Menü (Handy), eigene Quelle
+JS += (Path(__file__).resolve().parent / "menue.js").read_text(encoding="utf-8")
 
 def unterschriften():
     text = (ROOT / "BILDUNTERSCHRIFTEN.md").read_text(encoding="utf-8")
@@ -2098,7 +2100,7 @@ def baue_startseite():
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230a"></script>
+<script src="assets/app.js?v=20261230b"></script>
 </body>
 </html>
 """

@@ -77,3 +77,7 @@ wieder ein Menü). Nicht empfohlen.
   oder zweispaltig (kürzer)?
 - MN-04: Hell/Dunkel als Symbol ◐ in der Leiste (Empfehlung)
   oder als Punkt im aufgeklappten Menü?
+
+## Update 2026-12-30: Buch-Menü
+
+Das aufklappbare Menü (bis 760 px) ist nach Rinaldos Freigabe ein Buch-Menü: Kacheln Start, Figuren, Galerie, Zeitlinie, Knopf Weiterlesen (letzter aufgeklappter Abschnitt, erst sichtbar, wenn einer gelesen wurde), je Band eine Karte mit Titelbild und Lesen, Hören, Spielen. Zweispurige Bände haben eine Zeile je Spur. Quelle: `tools/menue.js` (nur dort ändern); neue Bände in der Liste `B` ergänzen. Desktop unverändert.
