@@ -33,6 +33,7 @@ figcaption{color:var(--muted);font-size:.9rem;margin-top:.35rem}
 .entscheidungen{list-style:none;padding:0}
 .entscheidungen a{display:block;border:1px solid var(--linie);border-left:3px solid var(--akzent);border-radius:.4rem;padding:.6rem .8rem;margin:.5rem 0;color:var(--text);text-decoration:none}
 .entscheidungen a:hover{border-color:var(--akzent)}
+figure.szene figcaption{display:none}
 .hinweis{display:block;margin-top:.25rem;font-size:.8em;line-height:1.4;font-weight:400;opacity:.6}
 .tabelle{overflow-x:auto}table{border-collapse:collapse;width:100%}
 th,td{border-bottom:1px solid var(--linie);padding:.4rem .6rem;text-align:left;vertical-align:top}

@@ -2,7 +2,7 @@
 
 *ALEPH-Track: Sela Armitage, Special Situations Section. Abschnitte 1–56. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Sela: WIP 14); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Default-Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Sela: WIP 14); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
 
 ## 1
 

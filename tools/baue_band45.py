@@ -76,7 +76,11 @@ CONFIGS = {
 # Schritte 1-4). Ungepruefte Pool-Ausschnitte werden beim Bau weggelassen,
 # statt sie per CSS zu verstecken; neue Bilder erst nach Sichtpruefung und
 # Kontaktbogen hier eintragen.
-GEPRUEFTE_BILDER = {(4, "pano"): {1, 25, 40, 93, 137, 182, 231, 249}}
+# Nur gesichtete Szenenbilder zeigen (KONZEPT-BILDER-BAND45-ANALYSE.md).
+# 30.12.: je 50 Szenenbilder für drei Tracks gesichtet; Band 4 PanO hat erst acht.
+_SZENEN50 = {1, 131, 261, 7, 137, 267, 13, 143, 273, 19, 149, 280, 25, 155, 31, 161, 37, 168, 169, 43, 175, 49, 181, 56, 57, 187, 63, 193, 69, 199, 75, 205, 81, 211, 87, 217, 93, 224, 225, 99, 231, 105, 237, 112, 113, 243, 119, 249, 125, 255}
+GEPRUEFTE_BILDER = {(4, "pano"): {1, 25, 40, 93, 137, 182, 231, 249},
+                    (4, "aleph"): _SZENEN50, (5, "pano"): _SZENEN50, (5, "aleph"): _SZENEN50}
 
 ENTSCHEIDUNG = re.compile(
     r"^\*\*(?:\[(\d+)\]|\[Weiter → (\d+)\])\*\*\s*(.*?)(?:\s*→\s*(\d+))?$")
@@ -146,6 +150,8 @@ def abschnitt_bild(band, track, n):
         _UNTERSCHRIFTEN = json.loads(
             (ROOT / "tools/bildunterschriften-band45.json").read_text(encoding="utf-8"))
     caption = _UNTERSCHRIFTEN[f"band{band}-{track}"][str(n)]
+    # Namen und Ort wurden automatisch erzeugt und passen oft nicht zum Bild: weglassen
+    caption = re.sub(r"^(Abschnitt \d+) · [^—]*— ", r"\1 · ", caption)
     src = ROOT / f"bilder/abschnitte-band{band}-{track}/abschnitt-{n:03d}.webp"
     web = f"assets/img/band{band}-{track}-abschnitt-{n:03d}.webp"
     assert (DOCS / web).exists(), f"Bild fehlt: {src} und docs/{web}"
@@ -187,7 +193,8 @@ def roman_html(band, track, cfg, bilder):
             bild = ""
             if n in GEPRUEFTE_BILDER.get((band, track), set()):
                 web, caption, _ = abschnitt_bild(band, track, n)
-                bild = H.figure(web, caption)
+                # Unterschrift wäre nur der erste Satz des Abschnitts: ausgeblendet
+                bild = H.figure(web, caption).replace("<figure", '<figure class="szene"', 1)
             abschnitte.append(H.details(
                 H.abschnitt_titel(n, haupt),
                 bild + H.md_html("\n".join(rest)) + wahl + wirkung,
@@ -339,7 +346,7 @@ def roman_pdf(band, track, cfg, bilder):
             fl += B.md_flow(f"## {teile[i]}\n{teile[i+1]}", farbe)
             if int(teile[i]) in GEPRUEFTE_BILDER.get((band, track), set()):
                 _, caption, src = abschnitt_bild(band, track, int(teile[i]))
-                fl.append(B.img_flow(src, B.COL_W / B.mm, caption, max_h_mm=62))
+                fl.append(B.img_flow(src, B.COL_W / B.mm, f"Abschnitt {teile[i]}", max_h_mm=62))
     doc.build(fl)
     shutil.copy(out, ROOT / f"band{band}" / out.name)
     return out

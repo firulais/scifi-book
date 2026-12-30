@@ -373,7 +373,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css?v=20261230d">
+<link rel="stylesheet" href="assets/style.css?v=20261230e">
 </head>
 <body>
 <header>
@@ -391,7 +391,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230d"></script>
+<script src="assets/app.js?v=20261230e"></script>
 </body>
 </html>
 """
@@ -431,6 +431,7 @@ figcaption{color:var(--muted);font-size:.9rem;margin-top:.35rem}
 .entscheidungen{list-style:none;padding:0}
 .entscheidungen a{display:block;border:1px solid var(--linie);border-left:3px solid var(--akzent);border-radius:.4rem;padding:.6rem .8rem;margin:.5rem 0;color:var(--text);text-decoration:none}
 .entscheidungen a:hover{border-color:var(--akzent)}
+figure.szene figcaption{display:none}
 .hinweis{display:block;margin-top:.25rem;font-size:.8em;line-height:1.4;font-weight:400;opacity:.6}
 .tabelle{overflow-x:auto}table{border-collapse:collapse;width:100%}
 th,td{border-bottom:1px solid var(--linie);padding:.4rem .6rem;text-align:left;vertical-align:top}
@@ -2102,7 +2103,7 @@ def baue_startseite():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{block("TITEL")}</title>
-<link rel="stylesheet" href="assets/style.css?v=20261230d">
+<link rel="stylesheet" href="assets/style.css?v=20261230e">
 <style>
 {block("STIL")}
 </style>
@@ -2120,7 +2121,7 @@ def baue_startseite():
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230d"></script>
+<script src="assets/app.js?v=20261230e"></script>
 </body>
 </html>
 """

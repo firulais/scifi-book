@@ -30,3 +30,4 @@ Stand 2026-12-30.
 - [x] Handy-Menü nach Entwurf umgesetzt.
 - [x] Startseite neu nach Entwurf.
 - [x] Interne Notizen aus den Webseiten entfernt.
+- [ ] Band 4 PanO: erst 8 echte Stimmungsbilder. Für 42 weitere Abschnitte (7, 13, 19 usw. wie in den anderen Tracks) Szenenbilder erzeugen.

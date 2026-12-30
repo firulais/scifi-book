@@ -2,7 +2,7 @@
 
 *Abschnitte 225–280. Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
 
-*So liest du diesen Akt: An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Default-Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Schulden, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. Vorteile aus früheren Akten geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Am Ende bestimmst du aus deinem Zustand deine Ausgangsstufe: Vorschrift, Preis, Samen oder Asche — in der JSA-Fassung dieses Bandes.*
+*So liest du diesen Akt: An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Schulden, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. Vorteile aus früheren Akten geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Am Ende bestimmst du aus deinem Zustand deine Ausgangsstufe: Vorschrift, Preis, Samen oder Asche — in der JSA-Fassung dieses Bandes.*
 
 ## 225
 
