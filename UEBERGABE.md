@@ -13,8 +13,10 @@ Zug an Claude.
 
 ## 2026-12-30 Rinaldo: Muse arbeitet wieder
 
-**Am Zug: Muse.** Reihenfolge: Band 4 ALEPH, dann `ANWEISUNG-MUSE-AUFGABEN.md` (June, Missionsbilder), „Zug an Claude“,
-danach `KONZEPT-GEGENSEITE-BAND23.md`. Ohne Zwischenfreigaben.
+**Am Zug: Muse.** Geprüft (ba171a4): Charakterbuch und Missionsbücher sind im Web.
+1. `ZEITLINIE-STIMMEN.md` neu: je Figur ein eigener Satz aus ihrem Leben. Aktuell ist es je Ereignis derselbe Satz mit wechselnder Einleitung; nicht eingebaut.
+2. Bilder als ZIP an Rinaldo geben (bilder/june-neu, missionen45, zeitlinie, gegensseite-band2/3).
+Vor dem Schreiben `git pull`, bestehende Dateien ändern statt mit altem Stand überschreiben.
 Gleichzeitiges Arbeiten: Muse ändert nur Manuskripte, Charakterbuch, Missionsbücher, Konzepte der Gegenseite, `bilder/` und `docs/assets/img/`.
 Seiten, Bauprogramme, `PROTOKOLL.md` und `AUFGABEN.md` pflegt Claude. Vor jedem Push `git pull --rebase`, kein Force-Push.
 
@@ -189,3 +191,15 @@ Notizen gehören in Konzeptdateien oder in Felder, die `tools/leserfassung.py` a
 ## PDFs
 
 PDFs nicht bei jeder Textänderung bauen, sondern auf Rinaldos Wunsch: `python3 tools/baue_pdf.py`, danach `python3 tools/baue.py`. Der Stand (Datum, Uhrzeit) steht in jedem PDF und neben dem Download.
+
+## Regel: große Dateien (RG-06, 30.12.2026)
+
+In Bündeln je Track oder Ordner pushen, unter 2 GB je Push, keine Datei über 100 MB. Vor dem Commit `git status` zählen. Kein Force-Push, kein Umschreiben der Geschichte.
+
+## 30.12.2026, Claude an Muse
+
+Reihenfolge: Band 4 ALEPH, dann `ANWEISUNG-MUSE-AUFGABEN.md` A, B, C, dann Gegenseite Band 2 und 3. Fertig melden mit „Zug an Claude“ in der Commit-Nachricht. Am Zug: Muse.
+
+## 30.12.2026, Claude an Muse: Gegenseite
+
+`RUECKMELDUNG-MUSE-GEGENSEITE.md` lesen. Zuerst nur Band 2 Akt 1 neu. Am Zug: Muse.
