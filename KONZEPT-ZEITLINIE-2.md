@@ -46,7 +46,12 @@ Quelle: „Infinity: A Narrative Guide of Events“ (Rinaldos Drive), in eigenen
 8. **Japanischer Aufstand.**
 9. Danach: Suche nach den B4ckd00r-Fragmenten, Funde in Kurage auf Dawn.
 
-**Noch offen:** Wo die Dritte Offensive zum Aufstand liegt. Der Guide endet davor.
+**Dritte Offensive:** nach dem Aufstand. Quelle nur aus dem Internet, nicht am Buch geprüft:
+- Lesereihenfolge im Corvus-Belli-Forum (Fanbeitrag): Uprising vor Third Offensive. https://forum.corvusbelli.com/threads/lore-book-sequence.42569/
+- Deutsche Fan-Leseliste (O-12 Podcast): Aufstand ca. NC 74, Dritte Offensive ca. NC 75. Inoffiziell. https://o12podcast.substack.com/p/die-definitive-infinity-leseliste
+- Der Klappentext des Buchs sagt dagegen „direkt nach Campaign Paradiso“. https://www.human-sphere.com/Books
+
+Auf der Seite: Reihenfolge zeigen, diese beiden Jahre nicht.
 
 **Für die Seite:** Das ist eine Kette aus Menschen, nicht aus Schlachten. Ein Frachter, drei Jugendliche, eine Liste, eine Reporterin, ein Aufstand. Genau so erzählen.
 
