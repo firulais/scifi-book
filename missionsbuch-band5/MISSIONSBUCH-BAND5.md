@@ -11,7 +11,7 @@ PanO: Mara (Swiss Guard Lt), Denis (Hacker/Spezialist), Anselm Riva (Arzt), Vera
 
 ---
 # Mission 1 — Die Lizenz
-*Lizenzarchiv Neoterra. Karte: `svg/mission1.svg` — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
+*Lizenzarchiv Neoterra. Karte bei dieser Mission — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
 
 ## Briefing PanO
 Mara: Archivschlüssel und Lizenzakte Lina Park sichern, Zeugin Noemi Sartor schützen. Die Lizenz ist kein Preis für Gehorsam, sondern ein Name, der zurück darf. Preis: Wer zuerst schießt, verliert Ruf bei Kirche und ALEPH.
@@ -36,7 +36,7 @@ Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sarto
 
 ---
 # Mission 2 — Die Garde
-*Ausbildungshof / Kapelle. Karte: `svg/mission2.svg` — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
+*Ausbildungshof / Kapelle. Karte bei dieser Mission — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
 
 ## Briefing PanO
 Mara: Gardebanner und Ausbildungsdaten sichern, Rekrut Elias Brandt schützen. Die Lizenz ist kein Preis für Gehorsam, sondern ein Name, der zurück darf. Preis: Wer zuerst schießt, verliert Ruf bei Kirche und ALEPH.
@@ -61,7 +61,7 @@ Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sarto
 
 ---
 # Mission 3 — Der Name
-*Anhörungssaal. Karte: `svg/mission3.svg` — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
+*Anhörungssaal. Karte bei dieser Mission — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
 
 ## Briefing PanO
 Mara: Cube-Tresor und Lizenzantrag sichern, June schützen. Die Lizenz ist kein Preis für Gehorsam, sondern ein Name, der zurück darf. Preis: Wer zuerst schießt, verliert Ruf bei Kirche und ALEPH.
@@ -86,7 +86,7 @@ Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sarto
 
 ---
 # Mission 4 — Der Preis
-*Orbitalstation San Pietro. Karte: `svg/mission4.svg` — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
+*Orbitalstation San Pietro. Karte bei dieser Mission — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
 
 ## Briefing PanO
 Mara: Andockkonsole und Medizinbehälter Denis sichern, Verwundeter Milo Ferreira schützen. Die Lizenz ist kein Preis für Gehorsam, sondern ein Name, der zurück darf. Preis: Wer zuerst schießt, verliert Ruf bei Kirche und ALEPH.
@@ -111,7 +111,7 @@ Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sarto
 
 ---
 # Mission 5 — Porto Azul
-*Hafenklinik Porto Azul. Karte: `svg/mission5.svg` — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
+*Hafenklinik Porto Azul. Karte bei dieser Mission — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
 
 ## Briefing PanO
 Mara: Klinikkonsole und Linas Cube sichern, June und Noa schützen. Die Lizenz ist kein Preis für Gehorsam, sondern ein Name, der zurück darf. Preis: Wer zuerst schießt, verliert Ruf bei Kirche und ALEPH.

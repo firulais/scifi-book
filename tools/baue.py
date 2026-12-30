@@ -50,6 +50,18 @@ def hoerbuch_daten_bereinigen():
 SERIE = "Playable Books Human Sphere"
 
 
+def markdown_reste():
+    """Stehengebliebene **fett**-Zeichen im sichtbaren Text in <strong> wandeln."""
+    for p in (ROOT / "docs").glob("*.html"):
+        s = p.read_text(encoding="utf-8")
+        teile = re.split(r"(<script\b.*?</script>|<style\b.*?</style>|<[^>]*>)", s, flags=re.S)
+        for i in range(0, len(teile), 2):
+            teile[i] = re.sub(r"\*\*([^*\n]+?)\*\*", r"<strong>\1</strong>", teile[i])
+        t = "".join(teile)
+        if t != s:
+            p.write_text(t, encoding="utf-8")
+
+
 def serientitel():
     """Kopfzeile und Fenstertitel tragen den Serientitel, nie den Titel eines Bands."""
     for p in (ROOT / "docs").glob("*.html"):
@@ -97,6 +109,7 @@ def main():
     hoerbuch_daten_bereinigen()
 
     serientitel()
+    markdown_reste()
 
     import hinweis
     hinweis.web()

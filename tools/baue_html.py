@@ -143,6 +143,9 @@ def md_html(text, skip_prompt=True):
             ordered = bool(re.match(r"^\s*\d+\.\s+", line)); items = []
             while i < len(lines) and (re.match(r"^\s*[-*]\s+", lines[i]) or re.match(r"^\s*\d+\.\s+", lines[i])):
                 items.append(re.sub(r"^\s*(?:[-*]|\d+\.)\s+", "", lines[i])); i += 1
+                while i < len(lines) and lines[i].startswith("  ") and lines[i].strip() \
+                        and not re.match(r"^\s*(?:[-*]|\d+\.)\s+|^\s*\|", lines[i]):
+                    items[-1] += " " + lines[i].strip(); i += 1
             tag = "ol" if ordered else "ul"
             out.append(f"<{tag}>" + "".join(f"<li>{inline(x)}</li>" for x in items) + f"</{tag}>")
             continue

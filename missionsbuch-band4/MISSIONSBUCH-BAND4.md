@@ -44,8 +44,7 @@ dem Zustandsblatt und spielt weiter.
 3. **Aufstellen.** Spielfeld 48 × 48 Zoll. PanO stellt in der südlichen,
    ALEPH SSS in der nördlichen Aufstellungszone auf, je 12″ tief. **Alle
    Zielmarker liegen auf der Mittellinie**, 12″/30 cm von beiden Zonen
-   entfernt, keiner in einer Zone — siehe Karte je Mission
-   (`svg/mission1.svg` bis `svg/mission5.svg`).
+   entfernt, keiner in einer Zone — siehe Karte je Mission.
 4. **Spielen.** Drei Runden, wenn nichts anderes steht. Ziele statt
    Vernichtung: Zielpunkte entscheiden, nicht Abschüsse.
 5. **Ziele abhaken.** Jede Seite hakt ihre Ziele in der Checkliste der
@@ -128,18 +127,18 @@ ALEPH-Diensten). Alle Figuren findest du im Charakterbuch.
 
 | Mission | Akt | Schauplatz | Kernziel | Preis |
 |---|---|---|---|---|
-| 1 Die Stellung | 1 Die Stellung | Hafen, Evakuierungslinie | Stellung und Liste halten | Die Rüstung macht Mara sichtbar |
-| 2 Enge Tür | 2 Enge Tür | Klinik Porto Azul | Triage, Medikamente, Kind | Schwere kann nicht behutsam sein |
-| 3 Cube | 3 Cube | Klinikvorhof, Linie | Lina und ihr Cube | Person oder Akte — der Befehl sagt Akte |
-| 4 Unterschrift | 4 Unterschrift | Stabsbüro, Evakuierung | Akte, Denis' Akte, Zeugin | Kündigung kostet Tomas' Behandlung |
-| 5 Zivilistin | 5 Zivilistin | Hafenlinie, Endkampf | Tor, Cube an June, Zivilisten | Keine Befehle mehr — nur noch Worte |
+| 1 Die Stellung | 1 | Hafen, Evakuierungslinie | Stellung und Liste halten | Die Rüstung macht Mara sichtbar |
+| 2 Enge Tür | 2 | Klinik Porto Azul | Triage, Medikamente, Kind | Schwere kann nicht behutsam sein |
+| 3 Cube | 3 | Klinikvorhof, Linie | Lina und ihr Cube | Person oder Akte — der Befehl sagt Akte |
+| 4 Unterschrift | 4 | Stabsbüro, Evakuierung | Akte, Denis' Akte, Zeugin | Kündigung kostet Tomas' Behandlung |
+| 5 Zivilistin | 5 | Hafenlinie, Endkampf | Tor, Cube an June, Zivilisten | Keine Befehle mehr — nur noch Worte |
 
 ---
 
 # Mission 1 — Die Stellung
 
 *Akt 1: Hafen von Porto Azul, Evakuierungslinie, Regen auf Containern.
-Karte: `svg/mission1.svg` — alle Ziele auf der Mittellinie.*
+Karte bei dieser Mission — alle Ziele auf der Mittellinie.*
 
 ## Briefing PanO
 
@@ -225,7 +224,7 @@ angenommen, Beziehung Mara–Sela, Namen aller Gefallenen.
 # Mission 2 — Enge Tür
 
 *Akt 2: Klinik Porto Azul, enge Flure, Wasser im Keller, ein Kind hinter
-einer Tür, durch die keine ORC-Rüstung passt. Karte: `svg/mission2.svg`.*
+einer Tür, durch die keine ORC-Rüstung passt.*
 
 ## Briefing PanO
 
@@ -309,7 +308,7 @@ Prishas Klinikakte, Milos Türplan. Je +3 auf einen passenden WIP-Wurf.
 # Mission 3 — Cube
 
 *Akt 3: Klinikvorhof, Evakuierungslinie. Lina Park ist verwundet, keine
-Rettung in Sicht. Karte: `svg/mission3.svg`.*
+Rettung in Sicht.*
 
 > Diese Mission vergibt **keine Punkte für Linas Tod**. Der Coup de Grâce
 > ist eine Entscheidung des Romans, kein Ziel am Tisch. Am Tisch geht
@@ -403,8 +402,7 @@ Gedenkliste: Lina Park, mit Namen.
 # Mission 4 — Unterschrift
 
 *Akt 4: Stabs- und Evakuierungsbüro Porto Azul. Verrat und Test liegen
-offen, der Angriff kommt sofort nach der Kündigung. Karte:
-`svg/mission4.svg`.*
+offen, der Angriff kommt sofort nach der Kündigung.*
 
 ## Briefing PanO
 
@@ -495,7 +493,7 @@ aussagen, Ruf PanO/ALEPH, Schuld mit Namen.
 
 *Akt 5: Hafenlinie, Endkampf. Denis ohne Lieutenant, ALEPH daneben, Mara
 ohne Rüstung, ohne Befehl, mit der Dienstmarke ihres Vaters in der
-Tasche. Karte: `svg/mission5.svg`.*
+Tasche.*
 
 ## Briefing PanO
 
