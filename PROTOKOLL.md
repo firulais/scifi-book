@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Spielkarten Denis, Lina, Osshae, Orbit im Mara-Design (.md + Web + Karten-PDF); Charakterbuch-Spielkarten von cm auf Zoll | charakterbuch/karten/, charakterbuch/CHARAKTERBUCH.md, docs/ | dieser |
 | Menü am Computer umgebaut (eine Zeile, Band-Karten, zweite Zeile auf Buchseiten); Version 20261230g | tools/menue.js, docs/ | dieser |
 | Meldung bei „Zug an Claude“ als GitHub Action eingerichtet | .github/workflows/zug-an-claude.yml | dieser |
 | Offenen Punkt Audio (Stimme und Speicherort) aufgenommen | AUFGABEN.md | dieser |
