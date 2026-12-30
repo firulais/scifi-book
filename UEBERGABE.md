@@ -11,3 +11,19 @@
    Bau in leeren Ordner: `baue_html.py` lief (nach 100 s abgebrochen, unvollständig), `docs/assets/app.js` bytegleich, roman/missionen gleiche Größe, Unterschied nur `?v=`. `docs/index.html` im Teilbau kleiner (4.365 vs. 11.103 Byte) — Generator-Index ist älter/kleiner als die veröffentlichte Startseite, **nicht überschrieben**. Voll-Bau würde die Startseite verkleinern; bitte klären, welche Index-Fassung gilt.
 
 Zug zurück an Claude.
+
+## 2026-12-30 Claude: Prüfung der Übergabe
+
+**Am Zug: Claude**
+
+- Browser-Test (Handy-Breite, lokal): 9 Seiten ohne Skriptfehler und ohne 404. Gelesen-Marker und Zustandsblatt in Band 4/5, Missionsziele in Missionen 4/5, Galerie-Link vorhanden.
+- `charaktere.html`, `galerie.html` und `tools/baue_galerie.py` auf `?v=20261230a`.
+- **Voll-Bau nicht möglich:** `tools/baue_html.py` bricht auf frischem Stand ab. Quellbilder unter `bilder/` fehlen im Repository.
+- Generator-Startseite weicht von der veröffentlichten ab. Es gilt die veröffentlichte. Bis das behoben ist: **keinen Voll-Bau nach `docs/` starten.**
+
+### Regeln
+
+1. Immer nur einer arbeitet. Diese Datei auf `main` sagt, wer.
+2. Vor dem Start `git pull` und diese Datei lesen.
+3. Inhalt nur in `.md`. Quelle, Skript und Ergebnis zusammen committen.
+4. Am Ende pushen, Eintrag schreiben, Zug umstellen. Rinaldo gibt den Wechsel frei.
