@@ -214,7 +214,7 @@ Stand: 2026-12-28. 280 Stimmungsbilder, eines je Abschnitt.
 - Abschnitt 199 — Daichi Mori hält den sterbenden Shohei im Staub, Mara und Tanabe trauernd daneben, Lina und Rin Hand in Hand, Siedler gesenkten Kopfes, Wasserwagen.
 - Abschnitt 200 — Mara diktiert Namen über den Kanal ins Protokoll, Tanabe hört gesenkten Kopfes zu, Konvoi/Tal und Delegationsplattform in der Ferne.
 - Abschnitt 201 — Falscher Konvoi gesichert: Daichi mit staubigen Händen und gebrochenem Lächeln im Vordergrund, Mara spricht mit ihm, Lina kippt einen Kanister aus, aus dem nur Sand rinnt.
-- Abschnitt 202 — Noah verhört Pavel Orlov im Schatten eines Wasserwagens, ruhig auf Augenhöhe mit Notizbuch, Orlov mit verbundener gestreifter Hand, Kopf gesenkt; Konvoi in der hellen Wüste dahinter.
+- Abschnitt 202 — Noah verhört Viktor Orlov im Schatten eines Wasserwagens, ruhig auf Augenhöhe mit Notizbuch, Orlov mit verbundener gestreifter Hand, Kopf gesenkt; Konvoi in der hellen Wüste dahinter.
 - Abschnitt 203 — Reiko gesteht Tanabe ihren Köder, Gewehr über der Schulter, Staub auf der Uniform, Kopf gesenkt; Tanabe streng gegenüber, Mara als Zeugin daneben, Shohei unter einer Decke im Hintergrund.
 - Abschnitt 204 — Marta Brenner wäscht Shoheis Gesicht mit Tuch und Wasser, Yusuf hält die Schüssel, Daichi kniet gesenkten Kopfes daneben, Lina und Rin am Rand Hand in Hand.
 - Abschnitt 205 — Abend am Salzrand: Mara und Tanabe staubig vor leerer Zeremonienplattform mit weißen Stühlen und schlaffen leeren Flaggen, Denis mit Papierbuch, Lina/Rin mit Wasserflaschen.
