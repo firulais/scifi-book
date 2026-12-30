@@ -5,7 +5,6 @@ Stand 2026-12-30.
 ## Offen
 
 - [ ] Muse: June in Band 4 PanO §147, 157, 162, 165, 167, 184, 192, 204, 207, 214, 219, 223 neu (klar erwachsen, lange Hose, keine Blume im Haar, nicht Selin ähnlich). Danach einblenden.
-- [ ] Band 4 PanO Akt 5 prüfen, sobald Muse fertig hochgeladen hat.
 
 - [ ] Missionsbilder Band 4 und 5 (PanO und ALEPH, je 5 Missionen) erstellen lassen (Muse). Bis dahin zeigt die Missionskarte das erste Bild des Akts; danach `_bild` in `tools/aktseite.py` anpassen.
 
@@ -35,7 +34,7 @@ Stand 2026-12-30.
 - [x] Handy-Menü nach Entwurf umgesetzt.
 - [x] Startseite neu nach Entwurf.
 - [x] Interne Notizen aus den Webseiten entfernt.
-- [ ] Stimmungsbilder Band 4 und 5: 748 fehlen, Muse erzeugt sie (`ANWEISUNG-MUSE-BILDER-BAND45.md`), danach prüft Claude und blendet sie ein.
+- [ ] Stimmungsbilder Band 4 und 5: 702 fehlen, Muse erzeugt sie (`ANWEISUNG-MUSE-BILDER-BAND45.md`), danach prüft Claude und blendet sie ein.
 
 ## Spielkarten (30.12.2026)
 

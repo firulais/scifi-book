@@ -39,7 +39,7 @@ def dazu(name, liste):
     da = {src.split("?")[0] for src, _ in liste}
     # Band 4 PanO: im Ordner liegen auch 228 ungepruefte Pool-Bilder;
     # nur die 52 Knoten-/Probe-Bilder gehoeren in die Galerie.
-    knoten = {1, 131, 261, 7, 137, 267, 13, 143, 273, 19, 149, 280, 25, 155, 31, 161, 37, 40, 168, 169, 43, 175, 49, 181, 182, 56, 57, 187, 63, 193, 69, 199, 75, 205, 81, 211, 87, 217, 93, 224, 225, 99, 231, 105, 237, 112, 113, 243, 119, 249, 125, 255} | {*range(2,7),*range(8,13),*range(14,19),*range(20,25),*range(26,31),*range(32,37),38,39,41,42,*range(44,49),*range(50,56)} | __import__("baue_band45")._AKT2BIS4_PANO if name == "Band 4 · PanO" else None
+    knoten = {1, 131, 261, 7, 137, 267, 13, 143, 273, 19, 149, 280, 25, 155, 31, 161, 37, 40, 168, 169, 43, 175, 49, 181, 182, 56, 57, 187, 63, 193, 69, 199, 75, 205, 81, 211, 87, 217, 93, 224, 225, 99, 231, 105, 237, 112, 113, 243, 119, 249, 125, 255} | {*range(2,7),*range(8,13),*range(14,19),*range(20,25),*range(26,31),*range(32,37),38,39,41,42,*range(44,49),*range(50,56)} | __import__("baue_band45")._AKT2BIS4_PANO | __import__("baue_band45")._AKT5_PANO if name == "Band 4 · PanO" else None
     for datei in sorted((DOCS / "assets/img").glob(ORDNER[name] + "-abschnitt-*.webp")):
         if knoten is not None and int(datei.stem.rsplit("-", 1)[1]) not in knoten:
             continue
