@@ -107,6 +107,3 @@ Von Rinaldo am 2026-12-30 geschickt, abgelegt unter `layout-screenshots/`. Sie z
 
 ![Startseite Band 1 und 2](layout-screenshots/06-startseite-band1-2.jpg)
 - `06-startseite-band1-2.jpg`: Startseite ohne PDF-Zeilen aufgeklappt, Band 1 und Band 2 mit Titelbild, Teaser ohne Spoiler, Lesen/Hören/Spielen.
-
-![Chat Zug an Claude](layout-screenshots/07-chat-zug-an-claude.jpg)
-- `07-chat-zug-an-claude.jpg`: Kein Web-Layout, sondern Arbeitsstand im Chat: Auftrag git pull --rebase, beide Manuskripte committen und pushen, kein Force-Push, Commit-Nachricht mit „Zug an Claude“, dazu Auswahlkarte Merge-Marker. Nur als Beleg abgelegt.

@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Chat-Screenshot auf Rinaldos Wunsch aus dem Layout-Konzept entfernt (bleibt in der Git-Historie) | layout-screenshots/, KONZEPT-LAYOUT.md | dieser |
 | Gegenseiten Band 2 und 3 als Webseiten, Startseite und Menü (ohne Bilder und Hörbuch) | tools/baue_gegenseite.py, docs/roman2-shindenbutai.html, docs/roman3-nomads.html | dieser |
 | Layout-Screenshots von Base64-Text in echte JPG umgewandelt | layout-screenshots/ | dieser |
 | Gegenseite Band 2 Akt 1 geprüft und angenommen (Füllanteil 0 %), Muse arbeitet weiter | UEBERGABE.md | dieser |
