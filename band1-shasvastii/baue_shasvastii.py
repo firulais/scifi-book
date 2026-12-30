@@ -214,7 +214,11 @@ def bild_kopieren(src, zielname, max_breite=800):
     """Verkleinertes WebP (max. 800 px breit) nach docs/assets/img, rel. Pfad zurück."""
     ziel = IMG_OUT / zielname
     ziel.parent.mkdir(parents=True, exist_ok=True)
-    if not ziel.exists() or ziel.stat().st_mtime < src.stat().st_mtime:
+    if ziel.exists():
+        return f"assets/img/{zielname}"
+    if not src.exists():
+        raise FileNotFoundError(f"Bild fehlt: {src} und {ziel}")
+    if True:
         with Image.open(src) as im:
             im = im.convert("RGB")
             if im.width > max_breite:
@@ -228,7 +232,7 @@ def bilder_bereitstellen():
     pfade, fehlend = {}, []
     for n in range(1, 281):
         src = BILDER / f"abschnitt-{n:03d}.webp"
-        if src.exists():
+        if src.exists() or (IMG_OUT / f"shasvastii-abschnitt-{n:03d}.webp").exists():
             pfade[n] = bild_kopieren(src, f"shasvastii-abschnitt-{n:03d}.webp", 800)
         else:
             pfade[n] = None
@@ -854,3 +858,14 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def baue_web():
+    """Nur roman-shasvastii.html (kein PDF/Index/Upload-Liste)."""
+    akte, entscheidungen = lese_manuskript()
+    haupt = haupttrack(entscheidungen)
+    caps, _ = unterschriften(akte)
+    bildpfade, fehlend, titelbild = bilder_bereitstellen()
+    pfad = baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild)
+    print("HTML Shasvastii gebaut:", pfad, "fehlende Bilder:", fehlend or "keine")
+    return pfad

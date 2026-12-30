@@ -210,10 +210,17 @@ def erst_register_links(html_text):
                   tabelle, html_text, flags=re.S)
 
 def bild(src: Path, zielname: str, max_breite=800):
-    """Verkleinertes WebP nach html/assets/img, gibt relativen Pfad zurück."""
+    """WebP nach docs/assets/img. Veröffentlichte Fassung in docs/ gilt:
+    existiert sie, wird sie benutzt (Quellbilder unter bilder/ sind nicht
+    im Repository). Neu erzeugen nur mit BAUE_BILDER_NEU=1 und Quelle."""
+    import os
     ziel = IMG / zielname
     ziel.parent.mkdir(parents=True, exist_ok=True)
-    if not ziel.exists() or ziel.stat().st_mtime < src.stat().st_mtime:
+    if ziel.exists() and not os.environ.get("BAUE_BILDER_NEU"):
+        return f"assets/img/{zielname}"
+    if not src.exists():
+        raise FileNotFoundError(f"Bild fehlt: Quelle {src} und docs/assets/img/{zielname}")
+    if True:
         with Image.open(src) as im:
             im = im.convert("RGB")
             if im.width > max_breite:
@@ -2049,39 +2056,60 @@ def baue_charaktere(caps):
                  "Container-Kontakt und Freizeit. Drei Bilder je Figur.",
                  figure(bild(ROOT/"bilder/titel/titel-charakterbuch.webp","titel-charakterbuch.webp",1000),"Titelbild Charakterbuch · Mara, Sshae, Ithil und Vorn.") + kopf + "".join(figuren) + grafiken, "charaktere.html")
 
+def baue_startseite():
+    """Startseite aus STARTSEITE.md (veröffentlichte Fassung gilt)."""
+    text = (ROOT / "STARTSEITE.md").read_text(encoding="utf-8")
+    def block(name):
+        m = re.search(rf"<!-- {name} -->\n(.*?)\n<!-- /{name} -->", text, re.S)
+        assert m, f"STARTSEITE.md: Block {name} fehlt"
+        return m.group(1)
+    nav = "".join(
+        f'<a href="{d}"{" class=aktiv" if d == "index.html" else ""}>{n}</a>'
+        for d, n in [("index.html", "Start"), ("roman.html", "1 Roman"),
+                     ("missionen.html", "1 Missionen"), ("roman2.html", "2 Roman"),
+                     ("missionen2.html", "2 Missionen"), ("roman3.html", "3 Roman"),
+                     ("missionen3.html", "3 Missionen"), ("roman4.html", "4 PanO"),
+                     ("roman4-aleph.html", "4 ALEPH"), ("missionen4.html", "4 Missionen"),
+                     ("roman5.html", "5 PanO"), ("roman5-aleph.html", "5 ALEPH"),
+                     ("missionen5.html", "5 Missionen"), ("charaktere.html", "Charaktere"),
+                     ("charaktere4.html", "4 Charaktere"), ("charaktere5.html", "5 Charaktere"),
+                     ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch"), ("hoerbuch4.html", "4 Hörbuch"), ("hoerbuch4-aleph.html", "4 ALEPH Hörbuch"), ("hoerbuch5.html", "5 Hörbuch"), ("hoerbuch5-aleph.html", "5 ALEPH Hörbuch")])
+    return f"""<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{block("TITEL")}</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+{block("STIL")}
+</style>
+</head>
+<body>
+<header>
+<div class="kopf"><a class="marke" href="index.html">Open or Burn</a>
+<nav>{nav}</nav>
+<button id="thema" type="button" aria-label="Hell oder dunkel umschalten">Hell/Dunkel</button></div>
+</header>
+<main>
+{block("INHALT")}
+</main>
+<footer>
+<p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
+Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
+</footer>
+<script src="assets/app.js?v=20261230a"></script>
+</body>
+</html>
+"""
+
 def main():
     (OUT / "assets").mkdir(parents=True, exist_ok=True)
     IMG.mkdir(parents=True, exist_ok=True)
     roman_caps, mission_caps, figur_caps = unterschriften()
     (OUT / "assets/style.css").write_text(CSS, encoding="utf-8")
     (OUT / "assets/app.js").write_text(JS, encoding="utf-8")
-    karten = "".join(
-        f'<div class="karte"><a href="{d}"><h2>{t}</h2></a><p>{b}</p>'
-        f'<a class="pdf" href="{d}">{online}</a> '
-        + (f'<a class="pdf" href="pdf/{pdf}" download>PDF herunterladen · {info}</a>' if pdf else '')
-        + '</div>' for d, t, b, pdf, info, online in [
-            ("roman.html", "Roman", "Mara Voss öffnet in Porto Azul einen warmen Container — und findet Menschen, "
-             "die es offiziell nicht geben darf. Du entscheidest, wen sie rettet, wem sie glaubt "
-             "und welchen Preis sie dafür zahlt.",
-             "Open-or-Burn-Band1.pdf", "185 Seiten · 18 MB", "Online lesen"),
-            ("missionen.html", "Missionsbuch", "Spiele die Einsätze selbst am Tisch: den Container öffnen, eine Mutter und ihr Kind "
-             "retten, die Klinik halten — PanOceania gegen Shasvastii, und nicht jeder kommt nach Hause.",
-             "Open-or-Burn-Missionsbuch.pdf", "21 Seiten · 0,2 MB", "Online spielen"),
-            ("charaktere.html", "Charakterbuch", "Wer sind diese Menschen? Soldaten, Ärzte, Händler, Aliens und ihre Familien, "
-             "mit Bildern, Leben, Liebe, Fehlern und dem Preis, den sie zahlen.",
-             "Open-or-Burn-Charakterbuch.pdf", "51 Seiten · 14 MB", "Online ansehen"),
-            ("hoerbuch.html", "Hörbuch", "Höre Maras Geschichte in Porto Azul. Lass sie einfach laufen oder entscheide selbst, "
-             "wie es weitergeht.", "", "", "Online hören")])
-    karten = ('<style>.karte a{text-decoration:none}.pdf{display:inline-block;margin-top:.6rem;'
-              'padding:.55rem .9rem;border:1px solid var(--akzent);border-radius:.5rem;'
-              'color:var(--akzent);font-weight:700}</style>') + karten
-    cover = bild(ROOT / "bilder/titel/titel-roman.webp", "titel-roman.webp", 1000)
-    titel_m = bild(ROOT / "bilder/titel/titel-missionsbuch.webp", "titel-missionsbuch.webp", 1000)
-    titel_c = bild(ROOT / "bilder/titel/titel-charakterbuch.webp", "titel-charakterbuch.webp", 1000)
-    start = figure(cover, "Titelbild Roman · Mara Voss und Sshae im Regen von Porto Azul.") + figure(titel_m, "Titelbild Missionsbuch · Mara, Denis und Lina am warmen Container.") + figure(titel_c, "Titelbild Charakterbuch · Mara, Sshae, Ithil und Vorn.") + f'<div class="karten">{karten}</div>'
-    (OUT / "index.html").write_text(seite(
-        "Open or Burn", "Band 1: PanOceania gegen Shasvastii in Porto Azul. "
-        "Schön, aber mit Preis. Ein playable book für Erwachsene.", start, "index.html"), encoding="utf-8")
+    (OUT / "index.html").write_text(baue_startseite(), encoding="utf-8")
     (OUT / "roman.html").write_text(baue_roman(roman_caps), encoding="utf-8")
     (OUT / "missionen.html").write_text(baue_missionen(mission_caps), encoding="utf-8")
     (OUT / "charaktere.html").write_text(baue_charaktere(figur_caps), encoding="utf-8")

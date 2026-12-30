@@ -596,3 +596,19 @@ lokalen offiziellen Army-Daten, nichts erfunden:
   Listen-Lieutenant der SSS.
 - Tomas, Selin, June, Ibarra und Braga: Zivilisten/Auto-Player, keine
   eigenen Listenfiguren.
+
+## Liste im Charakterbuch
+
+- 1. Mara Voss
+- 2. Denis Adeyemi
+- 3. Lina Park
+- 5. Tomas Voss
+- 17. Selin Yilmaz
+- 19. June Park
+- 4. Esteban Ibarra
+- 31. Helena Braga
+- 171. Sela Armitage
+- 172. Kian Osei
+- 173. Prisha Nair
+- 174. DAK-7 „Sieben“
+- 175. Milo Ferreira

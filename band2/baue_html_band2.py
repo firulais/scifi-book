@@ -32,8 +32,9 @@ def figuren56():
             bilder=[f"assets/img/figur-{nr:02d}-{i}.webp" for i in (1,2,3)]
             srcs=[ROOT/f"bilder/referenz/{slug}.webp",ROOT/f"bilder/stimmung/{slug}.webp",ROOT/f"bilder/freizeit/{slug}-freizeit.webp"]
             for src,dst in zip(srcs,bilder):
-                for base in (DOCS,ROOT/"html"):
-                    d=base/dst; d.parent.mkdir(parents=True,exist_ok=True); shutil.copy(src,d)
+                d=DOCS/dst
+                if src.exists() and not d.exists():
+                    d.parent.mkdir(parents=True,exist_ok=True); shutil.copy(src,d)
         out.append({"nr":nr,"name":name,"rolle":role,"fraktion":role.split("·")[0].strip(),
                     "bilder":bilder,"abschnitte":abschnitte})
     return out
@@ -130,56 +131,23 @@ def missionen2():
 
 def main():
     figuren=figuren56()
-    (ROOT/"hoerbuch-build/tools/hoerbuch/figuren.json").write_text(json.dumps(figuren,ensure_ascii=False,indent=1),encoding="utf-8")
-    for base in (DOCS,ROOT/"html"):
-        (base/"assets/img").mkdir(parents=True,exist_ok=True)
-        for src,name in [(ROOT/"bilder/titel/titel-paper-flag.webp","titel-paper-flag.webp"),
-                         (ROOT/"bilder/titel/titel-paper-flag-missionen.webp","titel-paper-flag-missionen.webp")]:
-            shutil.copy(src,base/"assets/img"/name)
-        for svg in (ROOT/"missionsbuch-band2/svg").glob("*.svg"):
-            shutil.copy(svg,base/"assets"/svg.name)
+    (DOCS/"assets/img").mkdir(parents=True,exist_ok=True)
+    for src,name in [(ROOT/"bilder/titel/titel-paper-flag.webp","titel-paper-flag.webp"),
+                     (ROOT/"bilder/titel/titel-paper-flag-missionen.webp","titel-paper-flag-missionen.webp")]:
+        dst=DOCS/"assets/img"/name
+        if src.exists() and not dst.exists(): shutil.copy(src,dst)
+    for svg in (ROOT/"missionsbuch-band2/svg").glob("*.svg"):
+        dst=DOCS/"assets"/svg.name
+        if not dst.exists() or dst.read_bytes()!=svg.read_bytes(): shutil.copy(svg,dst)
+    for n in range(1,281):
+        src=ROOT/f"bilder/abschnitte-band2/abschnitt-{n:03d}.webp"
+        dst=DOCS/f"assets/img/band2-abschnitt-{n:03d}.webp"
+        if dst.exists(): continue
+        if not src.exists(): raise FileNotFoundError(f"Bild fehlt: {src} und {dst}")
         from PIL import Image
-        for n in range(1,281):
-            src=ROOT/f"bilder/abschnitte-band2/abschnitt-{n:03d}.webp"
-            dst=base/f"assets/img/band2-abschnitt-{n:03d}.webp"
-            im=Image.open(src).convert("RGB")
-            im.thumbnail((800,800))
-            im.save(dst,quality=80)
-        (base/"roman2.html").write_text(roman2(figuren),encoding="utf-8")
-        (base/"missionen2.html").write_text(missionen2(),encoding="utf-8")
-        # PDFs + Ambient
-        (base/"pdf").mkdir(exist_ok=True)
-        shutil.copy(ROOT/"band2/Paper-Flag-Band2.pdf",base/"pdf/Paper-Flag-Band2.pdf")
-        shutil.copy(ROOT/"missionsbuch-band2/Paper-Flag-Missionsbuch.pdf",base/"pdf/Paper-Flag-Missionsbuch.pdf")
-        shutil.copy(ROOT/"charakterbuch/Open-or-Burn-Charakterbuch.pdf",base/"pdf/Open-or-Burn-Charakterbuch.pdf")
-        (base/"assets/audio").mkdir(parents=True,exist_ok=True)
-        for mp3 in (ROOT/"band2/docs/assets/audio").glob("*.mp3"):
-            shutil.copy(mp3,base/"assets/audio"/mp3.name)
-    # Startseite Karten Band 2 ergänzen
-    for base in (DOCS,ROOT/"html"):
-        idx=base/"index.html"; t=idx.read_text(encoding="utf-8")
-        if "roman2.html" not in t:
-            karten=('<div class="karte"><a href="roman2.html"><h2>Paper Flag — Roman Band 2</h2></a>'
-              '<p>Mara wird nach Shinju befohlen, wo Akari Tanabe und die Shindenbutai um Anerkennung kämpfen. Ehre, alte Narben und eine Flagge aus Papier — du entscheidest, was ein Name wert ist.</p>'
-              '<a class="pdf" href="roman2.html">Online lesen</a> '
-              '<a class="pdf" href="pdf/Paper-Flag-Band2.pdf" download>PDF herunterladen · 139 Seiten · 0,7 MB</a></div>'
-              '<div class="karte"><a href="missionen2.html"><h2>Paper Flag — Missionsbuch</h2></a>'
-              '<p>Spiele Kestrel gegen Shindenbutai selbst: Konvoi, Zeremonie und Sandtrap in der Wüste von Shinju. Verrat ist möglich, ein Sieg nie umsonst.</p>'
-              '<a class="pdf" href="missionen2.html">Online spielen</a> '
-              '<a class="pdf" href="pdf/Paper-Flag-Missionsbuch.pdf" download>PDF herunterladen · 21 Seiten · 0,2 MB</a></div>')
-            t=t.replace("</main>",karten+"</main>")
-            t=t.replace("46 Charaktere","56 Charaktere")
-        pdf=ROOT/"band2/Paper-Flag-Band2.pdf"
-        try:
-            from pypdf import PdfReader
-            seiten=len(PdfReader(str(pdf)).pages)
-        except Exception:
-            seiten=0
-        mb=f"{pdf.stat().st_size/1e6:.1f}".replace(".",",")
-        if seiten:
-            t=re.sub(r"(pdf/Paper-Flag-Band2\.pdf\" download>PDF herunterladen · )\d+ Seiten · [\d,]+ MB",
-                     rf"\g<1>{seiten} Seiten · {mb} MB",t)
-            idx.write_text(t,encoding="utf-8")
+        im=Image.open(src).convert("RGB"); im.thumbnail((800,800)); im.save(dst,quality=80)
+    (DOCS/"roman2.html").write_text(roman2(figuren),encoding="utf-8")
+    (DOCS/"missionen2.html").write_text(missionen2(),encoding="utf-8")
     print("HTML Band2 gebaut, Figuren",len(figuren))
 
 if __name__=="__main__":

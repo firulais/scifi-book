@@ -268,6 +268,19 @@ def karte_pdf(name, f, out_path):
     doc.build(story)
 
 
+def baue_web():
+    """Nur docs/spielkarte-*.html, kein PDF/Probe-Ordner."""
+    daten_ = figuren_felder() if "figuren_felder" in globals() else daten()
+    for name in FIGUREN:
+        f = daten_[name][1] if isinstance(daten_[name], tuple) else daten_[name]
+        s_ = slug(name)
+        try:
+            html = karte_html(name, f, "assets/img/spielkarten/icons/", "assets/img/spielkarten/")
+        except TypeError:
+            html = karte_html(name, f, "assets/img/spielkarten/")
+        (ROOT / f"docs/spielkarte-{s_}.html").write_text(html, encoding="utf-8")
+        print(name, "Web")
+
 def main():
     daten = figuren_felder()
     for name in FIGUREN:

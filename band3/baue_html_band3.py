@@ -36,14 +36,18 @@ def figuren72():
         if nr >= 73:
             srcs = [ROOT/f"bilder/referenz/sheet-{nr}.webp", ROOT/f"bilder/stimmung/sheet-{nr}.webp", ROOT/f"bilder/freizeit/sheet-{nr}-freizeit.webp"]
             for src, dst in zip(srcs, bilder):
-                d = DOCS/dst; d.parent.mkdir(parents=True, exist_ok=True)
+                d = DOCS/dst
+                if d.exists() or not src.exists(): continue
+                d.parent.mkdir(parents=True, exist_ok=True)
                 from PIL import Image as _Im
                 im = _Im.open(src).convert("RGB"); im.thumbnail((600, 750)); im.save(d, quality=80)
         elif nr >= 57:
             slug = SLUGS[nr]
             srcs = [ROOT/f"bilder/referenz/{slug}.webp", ROOT/f"bilder/stimmung/{slug}.webp", ROOT/f"bilder/freizeit/{slug}-freizeit.webp"]
             for src, dst in zip(srcs, bilder):
-                d = DOCS/dst; d.parent.mkdir(parents=True, exist_ok=True); shutil.copy(src, d)
+                d = DOCS/dst
+                if src.exists() and not d.exists():
+                    d.parent.mkdir(parents=True, exist_ok=True); shutil.copy(src, d)
         out.append({"nr":nr,"name":name,"rolle":role,"fraktion":role.split("·")[0].strip(),
                     "bilder":bilder,"abschnitte":abschnitte})
     return out
@@ -187,7 +191,7 @@ def charaktere(figuren):
 </div>
 </main>
 <footer><p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder. Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p></footer>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=20261230a"></script>
 <script>
 const liste=document.getElementById('ansicht-liste-inhalt'), kacheln=document.getElementById('ansicht-kacheln-inhalt');
 const bListe=document.getElementById('ansicht-liste'), bKacheln=document.getElementById('ansicht-kacheln');
@@ -248,52 +252,23 @@ def pdf_info(p):
 
 def main():
     figuren = figuren72()
-    (ROOT/"hoerbuch-build/tools/hoerbuch/figuren.json").write_text(json.dumps(figuren, ensure_ascii=False, indent=1), encoding="utf-8")
     (DOCS/"assets/img").mkdir(parents=True, exist_ok=True)
     for name in ["titel-two-lieutenants.webp","titel-two-lieutenants-missionen.webp","titel-two-lieutenants-charaktere.webp"]:
-        shutil.copy(ROOT/f"bilder/titel/{name}", DOCS/f"assets/img/{name}")
+        src, dst = ROOT/f"bilder/titel/{name}", DOCS/f"assets/img/{name}"
+        if src.exists() and not dst.exists(): shutil.copy(src, dst)
     for svg in (ROOT/"missionsbuch-band3/svg").glob("*.svg"):
-        shutil.copy(svg, DOCS/f"assets/{svg.name}")
-    from PIL import Image
+        dst = DOCS/f"assets/{svg.name}"
+        if not dst.exists() or dst.read_bytes() != svg.read_bytes(): shutil.copy(svg, dst)
     for n in range(1, 281):
         src = ROOT/f"bilder/abschnitte-band3/abschnitt-{n:03d}.webp"
         dst = DOCS/f"assets/img/band3-abschnitt-{n:03d}.webp"
+        if dst.exists(): continue
+        if not src.exists(): raise FileNotFoundError(f"Bild fehlt: {src} und {dst}")
+        from PIL import Image
         im = Image.open(src).convert("RGB"); im.thumbnail((800, 800)); im.save(dst, quality=80)
     (DOCS/"roman3.html").write_text(roman3(figuren), encoding="utf-8")
     (DOCS/"missionen3.html").write_text(missionen3(), encoding="utf-8")
-    (DOCS/"charaktere.html").write_text(charaktere(figuren), encoding="utf-8")
-    (DOCS/"pdf").mkdir(exist_ok=True)
-    for src, name in [(ROOT/"band3/Two-Lieutenants-Band3.pdf","Two-Lieutenants-Band3.pdf"),
-                      (ROOT/"missionsbuch-band3/Two-Lieutenants-Missionsbuch.pdf","Two-Lieutenants-Missionsbuch.pdf"),
-                      (ROOT/"charakterbuch/Open-or-Burn-Charakterbuch.pdf","Open-or-Burn-Charakterbuch.pdf")]:
-        shutil.copy(src, DOCS/f"pdf/{name}")
-    (DOCS/"assets/audio").mkdir(parents=True, exist_ok=True)
-    for mp3 in (ROOT/"band3/docs/assets/audio").glob("*.mp3"):
-        shutil.copy(mp3, DOCS/f"assets/audio/{mp3.name}")
-    # Startseite: Band-3-Block vor reihenweitem Charakterbuch, Nav + Zahlen
-    idx = DOCS/"index.html"; t = idx.read_text(encoding="utf-8")
-    if "roman3.html" not in t:
-        rs, rm = pdf_info(ROOT/"band3/Two-Lieutenants-Band3.pdf")
-        ms, mm = pdf_info(ROOT/"missionsbuch-band3/Two-Lieutenants-Missionsbuch.pdf")
-        block = f'''<section class="band">
-<p class="reihe">Band 3</p>
-<h2>Two Lieutenants</h2>
-<p>Mara Voss bekommt eine Nomads-Liste: 14 Namen, zwei Lieutenants, 6,5 SWC und eine fehlende 15. Person. An Bord der La Vuelta entscheidet sich, ob die Liste Akte, Ware, Befehl oder Namen wird.</p>
-<figure><img loading="lazy" src="assets/img/titel-two-lieutenants.webp" alt="Titelbild Band 3 Two Lieutenants · Mara zwischen Lucia und Tobias."><figcaption>Titelbild Band 3 · Two Lieutenants, La Vuelta.</figcaption></figure>
-<div class="karten">
-<div class="karte"><h2>Roman</h2><p>Eine Liste mit vierzehn Namen, zwei Lieutenants — und Mario fehlt. An Bord der La Vuelta muss Mara entscheiden, wem sie glaubt und ob diese Menschen Akte, Ware oder Namen sind.</p><a class="pdf" href="roman3.html">Online lesen</a> <a class="pdf" href="pdf/Two-Lieutenants-Band3.pdf" download>PDF herunterladen · {rs} Seiten · {rm} MB</a></div>
-<div class="karte"><h2>Missionsbuch</h2><p>Spiele die Jagd an Bord der La Vuelta selbst: die Liste sichern, Mario finden, zwei Befehlen gehorchen — oder keinem. Tunguska spielt mit, und jemand verrät dich.</p><a class="pdf" href="missionen3.html">Online spielen</a> <a class="pdf" href="pdf/Two-Lieutenants-Missionsbuch.pdf" download>PDF herunterladen · {ms} Seiten · {mm} MB</a></div>
-<div class="karte"><h2>Hörbuch</h2><p>Höre die Geschichte der La Vuelta. Lass sie einfach laufen oder entscheide selbst, wie es weitergeht.</p><a class="pdf" href="hoerbuch3.html">Online hören</a></div>
-</div>
-</section>
-
-'''
-        t = t.replace('<section class="band">\n<p class="reihe">Reihenweit</p>', block + '<section class="band">\n<p class="reihe">Reihenweit</p>')
-    cs, cm = pdf_info(ROOT/"charakterbuch/Open-or-Burn-Charakterbuch.pdf")
-    t = t.replace("56 Charaktere", "72 Charaktere")
-    t = re.sub(r"(pdf/Open-or-Burn-Charakterbuch\.pdf\" download>PDF herunterladen · )\d+ Seiten · [\d,]+ MB",
-               rf"\g<1>{cs} Seiten · {cm} MB", t)
-    idx.write_text(t, encoding="utf-8")
+    # charaktere.html baut tools/baue_html.py (Bildunterschriften + Spielkarten)
     print("HTML Band3 gebaut, Figuren", len(figuren))
 
 if __name__ == "__main__":

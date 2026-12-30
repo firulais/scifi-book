@@ -369,33 +369,65 @@ LESER_ERKLAERUNG = (
 
 # ---------- Charakter-Sheets je Listenmitglied ----------
 # Daten: charakter-sheets/slot-zuordnung.json (jeder Slot -> Figur Nr.),
-# hoerbuch-build/tools/hoerbuch/figuren.json (Texte/Bilder aller Figuren).
+# charakterbuch/CHARAKTERBUCH.md (Texte/Bilder aller Figuren).
 # Keine offiziellen Profilwerte, nur Army-Link/Code der Liste.
 _sheet_cache = {}
 
 def _sheet_daten():
+    """Figuren aus charakterbuch/CHARAKTERBUCH.md (eine Quelle), nicht aus
+    der veränderlichen figuren.json. Extraktion wie band3 figuren72()."""
     if "figuren" not in _sheet_cache:
-        fig = json.loads((ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json").read_text(encoding="utf-8"))
-        _sheet_cache["figuren"] = {f["nr"]: f for f in fig}
+        import re as _re
+        text = (ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8")
+        out = []
+        for sec in _re.split(r"\n(?=## \d+\. )", text)[1:]:
+            m = _re.match(r"## (\d+)\. (.+)", sec)
+            nr, name = int(m.group(1)), m.group(2).strip()
+            role, abschnitte = "", {}
+            for key in ["Beschreibung", "Leben und Familie", "Werdegang", "Preis",
+                        "Andenken", "Beziehungen", "Hierarchie", "Roman: Open or Burn",
+                        "Roman: Paper Flag", "Roman: Two Lieutenants",
+                        "Roman: Shasvastii-Track", "Roman: Listen-Verstärkung",
+                        "Zeitlinie", "Freizeit", "Prompt-Profil"]:
+                mm = _re.search(rf"\*\*{_re.escape(key)}[^*]*:\*\*\s*(.+?)(?:\n\n|\Z)", sec, _re.S)
+                if mm:
+                    abschnitte[key] = _re.sub(r"\s+", " ", mm.group(1)).strip()
+            for line in sec.splitlines()[1:4]:
+                if line.strip().startswith("**") and ":" not in line:
+                    role = line.strip().strip("*")
+            for para in [x.strip() for x in sec.split("\n\n")][1:]:
+                if para and not para.startswith("**") and not para.startswith("![") and not para.startswith("*"):
+                    abschnitte.setdefault("Beschreibung", _re.sub(r"\s+", " ", para).strip())
+                    break
+            out.append({"nr": nr, "name": name, "rolle": role,
+                        "fraktion": role.split("·")[0].strip(),
+                        "bilder": [f"assets/img/figur-{nr:02d}-{i}.webp" for i in (1, 2, 3)],
+                        "abschnitte": abschnitte})
+        _sheet_cache["figuren"] = {f["nr"]: f for f in out}
         slots = json.loads((ROOT / "charakter-sheets/slot-zuordnung.json").read_text(encoding="utf-8"))
         _sheet_cache["slots"] = {(s["band"], s["mission"], s["team"], s["punkte"]): s for s in slots}
         _sheet_cache["alle_slots"] = slots
     return _sheet_cache["figuren"], _sheet_cache["slots"]
 
-def sheet_html_mitglied(eintrag, liste_name):
+def sheet_html_mitglied(eintrag, liste_name, band=None):
     figuren, _ = _sheet_daten()
     f = figuren.get(eintrag["nr"])
-    if not f:
-        return ""
+    if not f or (band == 2 and eintrag["nr"] > 56):
+        return ""  # Band 2 veröffentlicht: nur Figuren 1-56, kurze Felder
     esc = html.escape
     bilder = "".join(
         f'<figure><img loading="lazy" src="{esc(b)}" alt="{esc(f["name"])} — {lab}">'
         f'<figcaption>{esc(f["name"])} · {lab}</figcaption></figure>'
         for b, lab in zip(f["bilder"], ["Referenz", "Stimmung", "Freizeit"]))
+    felder = f.get("abschnitte", {})
+    if band == 2:
+        felder = {k: felder[k] for k in
+                  ["Werdegang", "Hierarchie", "Roman: Open or Burn",
+                   "Roman: Paper Flag", "Freizeit"] if k in felder}
     abschnitte = "".join(
         f'<details class="klapp"><summary>{esc(k)}</summary>'
         f'<div class="klapp-inhalt"><p>{esc(v)}</p></div></details>'
-        for k, v in f.get("abschnitte", {}).items())
+        for k, v in felder.items())
     return (
         f'<details class="klapp sheet"><summary>{f["nr"]}. {esc(f["name"])} — '
         f'{esc(eintrag["rolle"])}</summary><div class="klapp-inhalt">'
@@ -410,7 +442,7 @@ def sheets_html_liste(liste):
     s = slots.get((liste["band"], liste["mission"], liste["team"], liste["punkte_limit"]))
     if not s:
         return ""
-    karten = "".join(sheet_html_mitglied(e, liste["name"]) for e in s["mitglieder"])
+    karten = "".join(sheet_html_mitglied(e, liste["name"], liste.get("band")) for e in s["mitglieder"])
     return ('<style>.drei-bilder{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}'
             '.drei-bilder img{width:100%;height:180px;object-fit:cover;border-radius:8px}</style>'
             f'<details class="klapp"><summary>Charakter-Sheets dieser Liste '

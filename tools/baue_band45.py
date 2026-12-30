@@ -20,12 +20,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "tools/army"))
-from listen_design import listen_html, listen_pdf_flow
+from listen_design import listen_html
 import baue_html as H
-import baue_drei_buecher as B
 from lesezeit import lesezeiten, lesezeit_text
 from PIL import Image
-from reportlab.platypus import Frame, NextPageTemplate, PageBreak, PageTemplate, Paragraph
+
+def _pdf_module():
+    """reportlab/baue_drei_buecher nur fuer PDF, Web-Bau braucht sie nicht."""
+    import baue_drei_buecher as B
+    from listen_design import listen_pdf_flow
+    from reportlab.platypus import Frame, NextPageTemplate, PageBreak, PageTemplate, Paragraph
+    return B, listen_pdf_flow, Frame, NextPageTemplate, PageBreak, PageTemplate, Paragraph
 
 DOCS = ROOT / "docs"
 PDFDIR = DOCS / "pdf"
@@ -116,8 +121,12 @@ def bilder_web(band, cfg):
     pfade = {}
     for key, (datei, caption) in cfg["bilder"].items():
         src = ROOT / f"band{band}/bilder/{datei}"
-        assert src.exists(), src
         dst = ziel / datei
+        if dst.exists():
+            # veröffentlichte Fassung gilt, Quelle darf fehlen (nicht im Repo)
+            pfade[key] = (f"assets/img/band{band}/{datei}", caption, src if src.exists() else dst)
+            continue
+        assert src.exists(), f"Bild fehlt: {src} und {dst}"
         with Image.open(src) as im:
             im = im.convert("RGB")
             if im.width > 900:
@@ -138,10 +147,9 @@ def abschnitt_bild(band, track, n):
             (ROOT / "tools/bildunterschriften-band45.json").read_text(encoding="utf-8"))
     caption = _UNTERSCHRIFTEN[f"band{band}-{track}"][str(n)]
     src = ROOT / f"bilder/abschnitte-band{band}-{track}/abschnitt-{n:03d}.webp"
-    assert src.exists(), src
     web = f"assets/img/band{band}-{track}-abschnitt-{n:03d}.webp"
-    assert (DOCS / web).exists(), web
-    return web, caption, src
+    assert (DOCS / web).exists(), f"Bild fehlt: {src} und docs/{web}"
+    return web, caption, src if src.exists() else DOCS / web
 
 
 def roman_html(band, track, cfg, bilder):
@@ -287,42 +295,24 @@ def missionen_html(band, cfg, bilder):
 
 
 def charaktere_html(band, cfg, bilder):
+    """Nur Figurenliste mit Links ins Charakterbuch (keine eigenen Sheets,
+    Rinaldo 2026-12-29). Liste steht in band<N>/FIGUREN.md."""
     text = (ROOT / f"band{band}/FIGUREN.md").read_text(encoding="utf-8")
+    m = re.search(r"^## Liste im Charakterbuch\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    assert m, f"band{band}/FIGUREN.md: Liste im Charakterbuch fehlt"
+    eintraege = re.findall(r"^- (\d+)\. (.+)$", m.group(1), re.M)
     galerie = "".join(H.figure(p, c) for p, c, _ in bilder.values())
-    if "\n### " in text:
-        # Band 4: ### Name je Figur, ## Gruppen
-        teile = re.split(r"\n(?=##+ )", text)
-        inhalt = galerie + H.md_html(teile[0])
-        for teil in teile[1:]:
-            m = re.match(r"(#{2,3}) ([^\n]+)", teil)
-            lvl, name = m.group(1), m.group(2).strip()
-            body = teil[m.end():].strip()
-            if lvl == "##":
-                inhalt += f"<h2>{H.esc(name)}</h2>" + H.md_html(body)
-            else:
-                inhalt += H.details(H.esc(name), H.md_html(body), id_=f"figur-{slug(name)}")
-    else:
-        # Band 5: - **Name** — Text je Figur unter ## Gruppen
-        inhalt = galerie
-        for teil in re.split(r"\n(?=## )", text):
-            m = re.match(r"(?:#|##) ([^\n]+)", teil)
-            if m:
-                inhalt += f"<h2>{H.esc(m.group(1).strip())}</h2>"
-            for name, body in re.findall(r"^- \*\*([^*]+)\*\*\s*[—-]\s*(.+)$", teil, re.M):
-                inhalt += H.details(H.esc(name.strip()), H.md_html(body.strip()),
-                                    id_=f"figur-{slug(name)}")
-            rest = [z for z in teil.splitlines()
-                    if z.strip() and not z.startswith(("#", "- **"))]
-            if rest:
-                inhalt += H.md_html("\n".join(rest))
+    liste = "".join(f'<li><a href="charaktere.html#figur-{nr}">{nr}. {H.esc(name.strip())}</a></li>'
+                    for nr, name in eintraege)
+    inhalt = galerie + f"<p>Alle Sheets stehen im gemeinsamen Charakterbuch. Hier nur die Liste:</p><ul>{liste}</ul>"
     html = H.seite(f"{cfg['titel']} — Charaktere Band {band}",
-                   "Alle Figuren des Bandes mit Sheet. Zivilisten sind nie Ziel, nie Schild.",
+                   "Figurenliste mit Links ins Charakterbuch.",
                    inhalt, f"charaktere{band}.html", reihe=f"Band {band} · Charaktere")
     (DOCS / f"charaktere{band}.html").write_text(html, encoding="utf-8")
     return f"charaktere{band}.html"
 
-
 def roman_pdf(band, track, cfg, bilder):
+    B, listen_pdf_flow, Frame, NextPageTemplate, PageBreak, PageTemplate, Paragraph = _pdf_module()
     farbe = cfg["farbe"] if track == "pano" else cfg["farbe_aleph"]
     track_name = "PanO" if track == "pano" else "ALEPH"
     out = PDFDIR / cfg["pdf"][track]
@@ -356,6 +346,7 @@ def roman_pdf(band, track, cfg, bilder):
 
 
 def missionen_pdf(band, cfg, bilder):
+    B, listen_pdf_flow, Frame, NextPageTemplate, PageBreak, PageTemplate, Paragraph = _pdf_module()
     farbe = cfg["farbe"]
     out = PDFDIR / cfg["pdf"]["missionen"]
     def extra(deco):
@@ -455,7 +446,7 @@ def index_aktualisieren():
     return p
 
 
-def baue(band):
+def baue(band, web_only=False):
     cfg = CONFIGS[band]
     PDFDIR.mkdir(parents=True, exist_ok=True)
     (DOCS / "assets").mkdir(parents=True, exist_ok=True)
@@ -469,10 +460,13 @@ def baue(band):
             roman_html(band, track, cfg, bilder)
     ergebnis[f"missionen{band}"] = missionen_html(band, cfg, bilder)
     ergebnis[f"charaktere{band}"] = charaktere_html(band, cfg, bilder)
+    if web_only:
+        print(f"Band {band} {cfg['titel']} Web gebaut:", ", ".join(ergebnis.values()))
+        return ergebnis, []
     pdfs = [roman_pdf(band, "pano", cfg, bilder),
             roman_pdf(band, "aleph", cfg, bilder),
             missionen_pdf(band, cfg, bilder)]
-    index_aktualisieren()
+    # Startseite kommt aus STARTSEITE.md, hier nicht mehr anfassen
     print(f"Band {band} {cfg['titel']} gebaut:")
     for name in ergebnis.values():
         p = DOCS / name
