@@ -418,7 +418,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roman Shasvastii-Track — Open or Burn</title>
-<link rel="stylesheet" href="assets/style.css?v=20261230e">
+<link rel="stylesheet" href="assets/style.css?v=20261230f">
 </head>
 <body>
 <header>
@@ -436,7 +436,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230e"></script>
+<script src="assets/app.js?v=20261230f"></script>
 </body>
 </html>
 """

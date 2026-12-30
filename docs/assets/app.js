@@ -100,16 +100,38 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   const speichern=()=>{localStorage.setItem(schluessel,JSON.stringify([...gelesen].sort((a,b)=>a-b)));
     localStorage.setItem(missionSchluessel,JSON.stringify([...gespielt].sort((a,b)=>a-b)));};
   const nrVon=el=>parseInt(el.id.replace('abschnitt-',''),10);
-  const haupt=abschnitte.filter(el=>el.querySelector(':scope > summary')?.textContent.includes('Haupttrack'));
+  const haupt=abschnitte.filter(el=>el.querySelector(':scope > summary .haupt'));
   const hauptNrn=haupt.map(nrVon);
   // Fortschrittsanzeige
   const box=document.createElement('div');box.className='gelesen-fortschritt';box.id='gelesen-fortschritt';
   box.innerHTML='<p class="gelesen-stand"></p><p class="gelesen-akte"></p>'
-    +'<p><button type="button" id="gelesen-weiter">Weiterlesen: erster ungelesener Haupttrack-Abschnitt</button> '
+    +'<p><button type="button" id="gelesen-weiter">Erster ungelesener Abschnitt im Haupttrack</button> '
     +'<button type="button" id="gelesen-reset">Gelesen-Marker zurücksetzen</button></p>';
+  const zeichen=haupt[0]?.querySelector(':scope > summary .haupt');
+  if(zeichen){const l=document.createElement('p');l.className='haupt-legende';
+    l.append(zeichen.cloneNode(true),' Haupttrack: der Hauptweg der Geschichte');box.appendChild(l);}
   const weiterAlt=document.getElementById('weiterlesen');
   if(weiterAlt)weiterAlt.after(box);else document.querySelector('main')?.prepend(box);
+  // Weiterlesen je Akt: zuletzt geöffneter Abschnitt, sonst erster ungelesener Haupttrack-Abschnitt
+  const zuletztSchluessel='open-or-burn-zuletzt-band'+band;
+  const zuletzt=()=>parseInt(localStorage.getItem(zuletztSchluessel)||'',10);
+  const aktKnoepfe=[];
+  for(let akt=1;akt<=5;akt++){
+    const imAkt=abschnitte.filter(el=>Math.ceil(nrVon(el)/56)===akt);
+    if(!imAkt.length)continue;
+    const k=document.createElement('button');k.type='button';k.className='akt-weiter';
+    imAkt[0].parentElement.prepend(k);
+    const ziel=()=>{const z=zuletzt();
+      if(Math.ceil(z/56)===akt)return z;
+      return hauptNrn.find(n=>Math.ceil(n/56)===akt&&!gelesen.has(n));};
+    k.addEventListener('click',()=>oeffne('abschnitt-'+ziel()));
+    aktKnoepfe.push(()=>{const n=ziel();k.hidden=n===undefined;
+      k.innerHTML='<span>'+(gelesen.size?'Weiterlesen':'Lesen ab')+' · Abschnitt '+n+'</span><span>→</span>';});
+  }
+  abschnitte.forEach(el=>el.addEventListener('toggle',()=>{
+    if(el.open){localStorage.setItem(zuletztSchluessel,nrVon(el));aktKnoepfe.forEach(f=>f());}}));
   function fortschritt(){
+    aktKnoepfe.forEach(f=>f());
     const hauptGelesen=hauptNrn.filter(n=>gelesen.has(n)).length;
     box.querySelector('.gelesen-stand').textContent=
       'Gelesen: '+gelesen.size+' von '+abschnitte.length+' Abschnitten · Haupttrack: '+hauptGelesen+' von '+hauptNrn.length
@@ -156,9 +178,8 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     });
   }
   // Missionen: Gespielt-Marker
-  document.querySelectorAll('details[id^="mission-"][id$="-spielen"]').forEach(el=>{
-    const n=parseInt(el.id.replace(/[^0-9]/g,''),10), summary=el.querySelector(':scope > summary');
-    if(!summary)return;
+  document.querySelectorAll('[id^="mission-"][id$="-spielen"]').forEach(el=>{
+    const n=parseInt(el.id.replace(/[^0-9]/g,''),10);
     const knopf=document.createElement('button');
     knopf.type='button';knopf.className='gelesen-knopf';
     const zeigen=()=>{knopf.textContent=gespielt.has(n)?'✓ Gespielt':'○ Gespielt';
@@ -166,7 +187,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       el.classList.toggle('gelesen',gespielt.has(n));};
     knopf.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();
       gespielt.has(n)?gespielt.delete(n):gespielt.add(n);speichern();zeigen();fortschritt();});
-    summary.appendChild(knopf);zeigen();
+    el.appendChild(knopf);zeigen();
   });
   box.querySelector('#gelesen-weiter').addEventListener('click',()=>{
     const ziel=hauptNrn.find(n=>!gelesen.has(n));
@@ -179,9 +200,9 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     abschnitte.forEach(el=>{el.classList.remove('gelesen');
       const k=el.querySelector(':scope > summary .gelesen-knopf');
       if(k){k.textContent='○ Gelesen';k.setAttribute('aria-pressed','false');}});
-    document.querySelectorAll('details[id^="mission-"][id$="-spielen"]').forEach(el=>{
+    document.querySelectorAll('[id^="mission-"][id$="-spielen"]').forEach(el=>{
       el.classList.remove('gelesen');
-      const k=el.querySelector(':scope > summary .gelesen-knopf');
+      const k=el.querySelector('.gelesen-knopf');
       if(k){k.textContent='○ Gespielt';k.setAttribute('aria-pressed','false');}});
     fortschritt();
   });

@@ -70,7 +70,7 @@ FUSS = r'''</main>
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20261230e"></script>
+<script src="assets/app.js?v=20261230f"></script>
 </body>
 </html>
 '''

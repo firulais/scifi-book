@@ -100,6 +100,8 @@ def main():
 
     import hinweis
     hinweis.web()
+    import aktseite
+    aktseite.web()
 
     import stand
     stand.links_aktualisieren()
