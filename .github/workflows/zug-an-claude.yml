@@ -12,6 +12,10 @@ jobs:
       - uses: actions/github-script@v7
         with:
           script: |
+            // Claudes eigene Commits lösen keine Meldung aus
+            const muse = context.payload.commits.some(c =>
+              c.message.includes('Zug an Claude') && c.author.name !== 'Claude');
+            if (!muse) return;
             await github.rest.issues.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
