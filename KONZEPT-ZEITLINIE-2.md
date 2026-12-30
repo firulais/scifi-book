@@ -32,9 +32,23 @@ Quelle: Infinity RPG Corebook, Chronologie, gedruckte S. 13–25. In eigenen Wor
 | 66 | Vertrag mit den Tohaa | Die Menschheit ist nicht allein | 25 |
 | 67 | „Heute“ im Corebook | Stillstand, der nicht hält | 25 |
 
-**Danach, nur Reihenfolge, ohne Jahr:** Dritte Offensive und der Aufstand der Japaner (beide in den Paradiso- bzw. PanOceania-Büchern erwähnt), dann unsere Gegenwart auf Shinju.
+## Nach der Zweiten Offensive: Reihenfolge belegt, ohne Jahr
 
-**Noch zu prüfen:** Wie Dritte Offensive und Aufstand zueinander liegen. Wo Flamestrike, Wotan und B4ckd00r hingehören. Diese drei habe ich in den gelesenen Büchern nicht belegt gefunden.
+Quelle: „Infinity: A Narrative Guide of Events“ (Rinaldos Drive), in eigenen Worten.
+
+1. **Flamestrike:** Die Combined Army überfällt die Insel Flamia.
+2. Die Nomaden besetzen dabei das Kraftwerk Zhurong und geben es Yu Jing nicht zurück.
+3. Der Nomaden-Frachter Sandinista wird aufgebracht, Shasvastii nutzten einen Schmuggelring.
+4. **Strikezone Wotan:** Yu Jing gegen Nomaden um das Sprungtor, die Combined Army nutzt das Chaos. Drei junge Hacktivisten schleusen die Datei B4ckd00r hinaus.
+5. Zwei von ihnen sterben, die dritte taucht auf der Seite der Combined Army wieder auf.
+6. **B4ckd00r:** Die Liste mutmaßlicher Kollaborateure wird öffentlich. Überall Verdacht. Auch die japanische Generalin Tanemura steht darauf.
+7. Eine freie Reporterin deckt auf: Die JSA-Truppen am Orbitalkonsulat Báijīng starben durch eigenes Feuer.
+8. **Japanischer Aufstand.**
+9. Danach: Suche nach den B4ckd00r-Fragmenten, Funde in Kurage auf Dawn.
+
+**Noch offen:** Wo die Dritte Offensive zum Aufstand liegt. Der Guide endet davor.
+
+**Für die Seite:** Das ist eine Kette aus Menschen, nicht aus Schlachten. Ein Frachter, drei Jugendliche, eine Liste, eine Reporterin, ein Aufstand. Genau so erzählen.
 
 ## Was die Bücher für unsere Geschichten hergeben
 
