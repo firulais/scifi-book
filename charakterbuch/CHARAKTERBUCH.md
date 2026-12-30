@@ -1,6 +1,6 @@
-# Open or Burn / Paper Flag / Two Lieutenants — Charakterbuch
+# Open or Burn / Paper Flag / Two Lieutenants / No Orders / The Licence — Charakterbuch
 
-Band 1, Band 2 und Band 3 · 170 Charaktere · Beschreibung, Referenzbild und Stimmungsbild
+Band 1 bis Band 5 · 178 Charaktere · Beschreibung, Referenzbild und Stimmungsbild
 
 Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. Alle Figuren erfunden, Bilder generiert, keine offiziellen Logos oder Artworks.
 
@@ -175,6 +175,16 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 168. Beatriz Lima
 169. Sven Holm
 170. Mariana Rocha
+171. Sela Armitage — ALEPH SSS · Anführerin, Posthumane
+172. Kian Osei — ALEPH SSS · Aufklärer, Tarnung
+173. Prisha Nair — ALEPH SSS · Ärztin/Ingenieurin
+174. DAK-7 „Sieben“ — ALEPH SSS · Kampf-Remote
+175. Milo Ferreira — ALEPH SSS · Deva-Verbindungsoffizier
+176. Pater Anselm Riva — Kirche · Beobachter und Arzt
+177. Vera Lindqvist — PanOceania · Hauptmannin, Garde-Ausbilderin
+178. Noemi Sartor — Lizenzarchiv · Archivarin, Auto-Player
+179. Caspar Vane — Lizenzmarkt · Händler, Auto-Player
+180. Elias Brandt — Garde · Rekrut
 
 ## 1. Mara Voss
 
@@ -208,6 +218,8 @@ Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhäng
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
 **Freizeit:** Echte Freizeit hat Mara selten; wenn, dann morgens zehn Minuten Meditation auf dem Balkon, Schwimmen im Hafenbecken vor Dienstbeginn und Tee bei Tomas. Sie trifft fast nie Kollegen privat — Denis nur, wenn Aisha kocht, Lina nie, um keine Nähe zu befehlen. Ihr Kreis sind Tomas, früher Selin und eine alte Schwimmgruppe aus dem Viertel, die sie kennt, ohne ihre Ränge zu kennen. Hobby ist das Wasser, nicht der Sport: Bahnen, Atem, kein Ziel. Kleidung: abgetragene Shorts, dunkles T-Shirt, nasse Haare offen statt Zopf; die Dienstmarke bleibt auch dann in der Tasche.
+
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Generalin Sofia Andrade → Oberst Helena Braga → Hauptmann Esteban Ibarra → **Mara Voss** (Mission 1 Fusilier Lieutenant, Mission 2–4 ORC Troop Lieutenant, Mission 5 Zivilistin ohne Befehl) → Denis Adeyemi → Lina Park (bis Mission 2). Band 5: Garde-Kommando → Hauptmannin Vera Lindqvist → **Mara Voss** (Swiss Guard Lieutenant im Roman) → Denis Adeyemi, daneben Pater Anselm Riva als Beobachter/Arzt. Spielkarte-Hinweis, Army-geprüft Stand 2026-12-29: ORC Troop Lieutenant 28 Punkte, 0 SWC, MULTI Rifle; Swiss Guard 56 Punkte, 0,5 SWC, MULTI Rifle, Tarnung — keine Lieutenant-Option in der Army, Listen-Lieutenant Band 5 ist Vera Lindqvist. Zivilistin (Band 4 Mission 5): keine Waffe, Gespräch statt Befehl, WIP 12. „Was kann ich jetzt tun?“ ORC: Stellung halten / Feuer auf sich ziehen / Denis und Lina decken — nicht: enge Tür, Kind tragen, Cube tragen, leise sein. Swiss Guard: Linie halten / Zeugen decken / Lizenz mit Namen fordern.
 
 **Prompt-Profil:** Dunkler Zopf, müde kluge Augen, blau-weiße Rüstung, rote Akzente, Regenmantel.
 
@@ -290,6 +302,8 @@ Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz, sonst 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
 **Freizeit:** Denis' Freizeit ist Familie: Kochen mit den drei Kindern, kaputte Geräte der Nachbarn reparieren, Fußball auf dem Hof, bei dem er Schiedsrichter spielt und immer verliert. Er trifft Kollegen nur zufällig; sein Kreis sind Aisha, Kinder, Nachbarn und alte Freunde von Varuna im Videocall. Hobby: aus Schrott Dinge bauen, die niemand braucht und alle lieben. Kleidung: weiches Hemd, kurze Hose, Schürze mit Flecken; der Helm mit Kinderzeichnung liegt zu Hause auf dem Regal, nicht auf dem Kopf.
+
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Braga → Ibarra → Mara Voss → **Denis Adeyemi** → Lina Park; ab Mission 5 führt Denis ein Team ohne Lieutenant, Mara ist Zivilistin neben ihm. Band 5: Vera Lindqvist → Mara Voss → **Denis Adeyemi**, June und Denis unter Garde-Schutz. Spielkarte-Hinweis, Army-geprüft Stand 2026-12-29: Fusilier Hacker 15 Punkte, 0,5 SWC, WIP 12, Papierbuch als Vorteil (+3), wo Namen zählen. „Was kann ich jetzt tun?“ Konsole/Liste/Aufzeichnung sichern / Zivilisten begleiten / in Band 4 Mission 5 führen statt hacken.
 
 **Prompt-Profil:** Dunkle Haut, kurzes graues Haar, Tech-Rüstung, Holo-Interface, Kinderzeichnung.
 
@@ -374,6 +388,8 @@ Vorgesetzte: Denis, Mara, Ibarra. Unterstellte: keine. Einfluss/Abhängigkeiten:
 
 **Freizeit:** Lina hat Freizeit und nutzt sie laut: Training mit Freunden aus der Einheit, Musik, Nachtmarkt, Videocalls mit June, bei denen sie so tut, als wäre alles leicht. Sie trifft dieselben Kollegen wie im Beruf, weil die Einheit ihre erste eigene Familie ist; daneben June und Schulfreundinnen, die sie noch für die Alte halten. Hobbys: Laufen, Tanzen, schlechte Serien. Kleidung: bunte Jacke über T-Shirt, Sneakers, Haar offen; die Rüstung hängt zu Hause wie ein zweiter Körper an der Tür.
 
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Braga → Ibarra → Mara Voss → Denis Adeyemi → **Lina Park** → keine Unterstellten; ab Akt 3 Gedenkliste und Cube, keine Hierarchie. Band 5: Linas Cube im Lizenzarchiv, June als Angehörige, Anselm/Noemi als Akte und Spiegelung, Lizenz auf Lina Park selbst. Spielkarte-Hinweis, Army-geprüft Stand 2026-12-29: Fusilierin 10 Punkte, 0 SWC, WIP 12, spielbar Band 4 Mission 1–2, Mission 3 Verwundete/CASEVAC-Marker mit Namen, danach Cube-Marker und Gedenkliste. **Keine Punkte für ihren Tod, nie.**
+
 **Prompt-Profil:** Kurzer schwarzer Bob, blau-weiße Rüstung, Gewehr, Foto im Helm.
 
 ![Referenzbild Lina Park](../bilder/referenz/lina-park.webp)
@@ -454,6 +470,8 @@ Vorgesetzte: Braga, Andrade, Regierung. Unterstellte: Mara, Denis, Lina. Einflus
 
 **Freizeit:** Esteban Ibarra hat keine Freizeit, er hat Pausen: Spaziergänge ohne Ziel, Schach gegen einen alten Hafenmeister, ein Glas Wein, das er nicht austrinkt. Er trifft keine Untergebenen privat; sein Kreis ist klein und alt — zwei Veteranen, seine Tochter per Nachricht, Jorge Santos am Hafen. Hobby ist Ordnung: Bücher sortieren, Namen erinnern. Kleidung: dunkler Pullover, Hemd ohne Rangzeichen; die Uniform zieht er aus, die Haltung nicht.
 
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Andrade → Braga → **Hauptmann Esteban Ibarra** → Mara Voss → Denis Adeyemi; nach Maras Kündigung Denis unter ihm, Mara gar nicht mehr. Band 5: Ibarra-Audit als Auto-Player-Druck. Spielkarte-Hinweis: Auto-Player-Karte, keine Kampfwerte, keine Spielfigur in den Listen. „Was kann ich jetzt tun?“ (Auto-Player): Angebot machen / Befehl wiederholen / Akte verlangen / Alarm erhöhen, wenn kein Zeuge gesichert ist.
+
 **Prompt-Profil:** Graue Stoppeln, dunkelblaue Offiziersuniform, stille Autorität.
 
 ![Referenzbild Hauptmann Esteban Ibarra](../bilder/referenz/ibarra.webp)
@@ -493,6 +511,8 @@ Keine Befehlskette, Abhängigkeiten: Klinikleitung, Ärztin/Therapeutin und Schw
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
 **Freizeit:** Tomas' Freizeit ist das, was die Krankheit übrig lässt: auf dem Balkon sitzen, Boote beobachten, mit Carla Karten spielen, an seinem Fahrrad schrauben, ohne zu fahren. Er trifft keine Kollegen von früher, weil Mitleid ihn wütend macht; sein Kreis sind Carla, Mara, ein Nachbar, der nie nach Werten fragt. Hobby: Holzmodelle von Booten, langsam, mit der guten Hand. Kleidung: weiche Hose, offenes Hemd, Decke über den Beinen; Stolz trägt er wie früher die Arbeitskleidung.
+
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4/5: keine Befehlskette; Klinikleitung, Selin und Mara entscheiden mit über Medikamente und Behandlung, Tomas entscheidet über alles andere. Band 4 ist seine Behandlung der Preis für Maras ORC-Rüstung, Band 5 Fernfaden. Spielkarte-Hinweis: Zivil-Karte, keine Kampfwerte, nie Ziel, nie Druckmittel; am Tisch nur als Dokument und Fernfaden.
 
 **Prompt-Profil:** Kranker Bruder, zitternde Hand, stolzes Lächeln, Fahrrad daneben.
 
@@ -1001,6 +1021,8 @@ Vorgesetzte: Ines Rocha und Klinikleitung. Unterstellte: Station mit Aisha, Pati
 
 **Freizeit:** Selin Yilmaz hat Freizeit und verteidigt sie: Schwimmen, Kochen für Freunde, Bücher, ein Balkon mit Pflanzen, die sie am Leben hält — anders als Beziehungen. Sie trifft Kollegen aus der Klinik und alte Freundinnen, Mara nur noch, wenn es um Tomas geht. Kreis: Freundinnen, Nachbarn, Ana und das Baby. Kleidung: weite Kleider, lockige Haare offen; der Klinikmantel bleibt an der Arbeit.
 
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Dr. Ines Rocha, Klinikleitung → **Selin Yilmaz** → Station (Aisha Adeyemi) → Patienten in Fürsorge; ihre Triage gilt in der Klinik, nicht Maras Rang. Band 5 Fernfaden. Spielkarte-Hinweis: Zivil-/Spezialisten-Karte Klinik, Triage und Versorgung als Auto-Player-/Zivilistenrolle, keine Waffe, nie Ziel, WIP nicht gesetzt. „Was kann ich jetzt tun?“ Triage entscheiden / Verwundete versorgen / Liste verweigern.
+
 **Prompt-Profil:** Dunkle Locken, Klinikmantel, müde Wärme.
 
 ![Referenzbild Selin Yilmaz](../bilder/referenz/selin.webp)
@@ -1080,6 +1102,8 @@ Keine Befehlskette, Abhängigkeiten: Linas Dienst, Familie und Arbeit bestimmen 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
 **Freizeit:** June Alvarez lebt Freizeit für zwei: Sie geht mit Freundinnen aus, fotografiert die Stadt, schreibt Lina Nachrichten aus Cafés, damit Lina dabei ist, ohne da zu sein. Ihr Kreis sind Freundinnen und Lina aus der Ferne; Kollegen hat sie kaum, sie studiert. Hobby: Fotografie, besonders Regen auf Fenstern. Kleidung: warmer Pullover, Kamera um den Hals, Linas altes Armband.
+
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: keine Hierarchie; Familie, Bäckerei und Linas Dienst bestimmen ihr Warten, in Mission 5 bestimmt June, ob sie den Cube annimmt. Band 5: June als Angehörige in der Anhörung, Lizenz auf Lina Park, June unterschreibt als Adresse, nicht als Besitzerin. Spielkarte-Hinweis: Zivil-Karte, keine Kampfwerte, nie Ziel; am Tisch Familienkontakt, Cube-Übergabe und Anhörungs-Zeugin. Keine WIP-Probe gegen sie.
 
 **Prompt-Profil:** Warmer Pullover, Handy mit Nachrichten, Warten.
 
@@ -1560,6 +1584,8 @@ Vorgesetzte: Andrade und Regierung. Unterstellte: Ibarra, Mara, Denis. Einfluss/
 **Zeitlinie:** Generation vor dem Uprising: Paradiso-Krieg und Flamestrike als erlebte Dienst- und Nachrichtenzeit, Uprising als späterer Riss. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
 **Freizeit:** Helena Braga hat Freizeit als Termin: Reiten am frühen Morgen, Abendessen mit alten Offizieren, Tochter, die sie selten sieht und dann zu viel fragt. Sie trifft Berufskontakte auch privat; echte Freundinnen hat sie an die Karriere verloren. Hobby: Pferde und Geschichte. Kleidung: privat elegant, Reitkleidung ohne Rang; die Uniform ist ihre eigentliche Haut.
+
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Regierung → Generalin Sofia Andrade → **Oberst Helena Braga** → Hauptmann Esteban Ibarra → Mara Voss → Denis Adeyemi. Band 5 Druck und Unterschriften als Fernfaden/Auto-Player. Spielkarte-Hinweis: Auto-Player-Karte, keine Kampfwerte. „Was kann ich jetzt tun?“ (Auto-Player): warnen / verzögern / sich entschuldigen — nie befehlen, was Mara noch retten würde, dafür ist es zu spät.
 
 **Prompt-Profil:** Blaue Offiziersuniform, rote Akzente, strenge Wärme.
 
@@ -7627,6 +7653,319 @@ Mariana Rocha ist 38 Jahre alt, in einer Bergarbeiterstadt auf Acontecimento geb
 *Freizeitbild: Mariana Rocha*
 
 
+## 171. Sela Armitage
+
+**ALEPH SSS · Anführerin, Posthumane — Maras Gegenüber (Band 4/5)**
+
+Ruhig, präzise, menschlicher, als ihre Akte erlaubt. Hilft Mara in Band 4 Akt 1, hat in Akt 3 recht und macht in Akt 5 ein faires Angebot; in Band 5 steht sie wieder auf der anderen Seite der Mittellinie und meint es trotzdem fair.
+
+**Leben und Familie:** Posthumane in ALEPH-Diensten; Familie ist für sie das Team, das sie sich ausgesucht hat — Kian, Prisha, Milo und eine Remote, die sich Sieben nennt. Was davor war, steht in keiner Akte, die Mara lesen darf.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** SSS-Anführerin für Lagen, in denen Verbündete gegeneinander stehen. Gut: half Mara an der Hafenlinie gegen den Wortlaut ihres Auftrags. Schlecht: meldete den Einsatz danach so, dass Milo den politischen Schaden allein trug — sie weiß es und hat es nicht korrigiert. Bei Lina hatte sie recht und konnte nichts retten; ihr faires Angebot an Mara ist echt und trotzdem ein Angebot von ALEPH. Sie führt statt eines reinen Audit-Teams, weil ALEPH jemanden brauchte, der Menschen liest statt nur Daten — und weil sie es kann.
+
+**Preis:** Auftrag oder Menschen; die politischen Folgen trägt ihr Team, vor allem Milo.
+
+**Andenken:** Papierbücher, die sie nicht braucht und trotzdem liest.
+
+**Beziehungen:** Mara: Gegnerin, Spiegel, Angebot. Kian: schuldet ihr ein Leben. Prisha: Gewissen mit Händen. Milo: der Mensch, der ihre Berichte schreibt. DAK-7: Sieben, nicht Gerät. June: die Frau, der sie den Cube nicht nehmen wird.
+
+**Hierarchie:** ALEPH / SSS-Führung → **Sela Armitage** → Kian Osei, Prisha Nair, Milo Ferreira, DAK-7. Gegenüber PanO keine Befehlskette — nur Verträge, Akten und Folgen. In den Army-Listen ist Milo der Listen-Lieutenant, weil die Posthuman-Option keine Lieutenant-Option hat; geführt wird im Roman von Sela.
+
+**Roman: No Orders / The Licence:** Was nicht im Roman steht: Sela schrieb nach Mission 3 einen zweiten Bericht, nur für sich, mit Linas Namen in der ersten Zeile statt in der Fußnote. Abgeschickt hat sie Milos Fassung. Den anderen behält sie, bis sie ihn June zeigen kann, ohne dass er wie eine Entschuldigung von ALEPH klingt.
+
+**Der warme Container:** Ihr Team; Mara, ob sie will oder nicht; June, der sie den Cube nicht nehmen wird.
+
+**Freizeit:** Liest Papierbücher, läuft ohne Ziel, sitzt in Räumen, in denen niemand sie als Akte behandelt. Kreis: ihr Team. Kleidung: SSS-Einsatzkleidung, zivil ein dunkler Mantel, keine Abzeichen, die man fotografieren könnte.
+
+**Spielkarte-Hinweis:** SSS-Anführerin, Roman-WIP 13 (Band 4) beziehungsweise 14 (Band 5 Konzeptwert). Army-geprüft (Stand 2026-12-29): Post-Humans, Proxy Mk.2, 22 Punkte, 0,5 SWC, Boarding Shotgun, Hacker — keine Lieutenant-Option in der Army, Listen-Lieutenant ist Milo. „Was kann ich jetzt tun?“ Linie halten / Cube siegeln / faires Angebot übergeben / nicht auf Verbündete schießen und es eintragen. Die A5-Spielkarte wird aus diesem Sheet erzeugt; dieses `.md` ist die einzige Quelle.
+
+**Prompt-Profil:** Posthumane Frau, ruhiges präzises Gesicht, dunkler Mantel über SSS-Einsatzkleidung, keine Abzeichen, Papierbuch in der Hand.
+
+![Referenzbild Sela Armitage](../bilder/referenz/sheet-171.webp)
+
+*Referenzbild: Sela Armitage*
+
+![Stimmungsbild Sela Armitage](../bilder/stimmung/sheet-171.webp)
+
+*Stimmungsbild: Sela Armitage*
+
+![Freizeit-Stimmungsbild Sela Armitage](../bilder/freizeit/sheet-171-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Sela Armitage*
+## 172. Kian Osei
+
+**ALEPH SSS · Aufklärer, Tarnung (Band 4/5)**
+
+Leise, aufmerksam, schuldet Sela ein Leben und zahlt in Wachsamkeit. Sieht zuerst, schießt zuletzt.
+
+**Leben und Familie:** Familie weit weg, Kontakt selten und sicher verschlüsselt. Er schickt Geld und keine Erklärungen.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Aufklärer der SSS. Gut: erkannte in der Klinik vor allen, was die ORC-Rüstung mit Mara macht, und meldete es als Lage, nicht als Schwäche. Schlecht: verschwieg einst eine Sichtung, um einen Informanten zu schützen, und ein Team lief in einen Hinterhalt; seitdem meldet er alles — auch das, was Sela nicht hören will. Er ist im Team statt eines reinen Scharfschützen, weil Sela Augen brauchte, keine Bilanz.
+
+**Preis:** Schuld an Sela oder eigenes Urteil.
+
+**Andenken:** Die verschlüsselte Adresse seiner Familie, auswendig, nirgends gespeichert.
+
+**Beziehungen:** Sela: Leben geschuldet. Prisha: deckt sie, wenn sie versorgt. Mara: die sichtbare Frau im Flur, die er hätte treffen können und nicht traf. DAK-7: die Stimme im Funk, die er nie stumm schaltet.
+
+**Hierarchie:** ALEPH SSS → Sela Armitage → **Kian Osei** → keine Unterstellten; fachlich vor Prisha und Milo, wenn es um Sicht geht.
+
+**Roman: No Orders / The Licence:** Was nicht im Roman steht: Kian führt eine Liste der Schüsse, die er nicht abgegeben hat, mit Grund. Der Eintrag aus der Klinik — Mara im Flur, Lina hinter der Tür — steht ohne Grund da, nur mit Datum.
+
+**Der warme Container:** Familie auf Distanz, Team, der Informant, den er einst schützte.
+
+**Freizeit:** Läuft nachts, kocht schlecht, hört gut zu. Tarnkleidung im Dienst, zivil unauffällig bis zur Unsichtbarkeit. Kreis: Team, selten Familie per sicherer Leitung.
+
+**Spielkarte-Hinweis:** Aufklärer/Tarnung. Army-geprüft (Stand 2026-12-29): Nagas, Forward Observer, 25 Punkte, 0 SWC. Roman-WIP nicht gesetzt — Profilwert am Tisch. „Was kann ich jetzt tun?“ Linie beobachten / Tür decken / nicht schießen und es melden. Kein Classified ohne prüfbaren Marker. 
+
+**Prompt-Profil:** Ruhiger Aufklärer in Tarnkleidung, aufmerksam, unauffällig, Funkgerät, Nachtlicht.
+
+![Referenzbild Kian Osei](../bilder/referenz/sheet-172.webp)
+
+*Referenzbild: Kian Osei*
+
+![Stimmungsbild Kian Osei](../bilder/stimmung/sheet-172.webp)
+
+*Stimmungsbild: Kian Osei*
+
+![Freizeit-Stimmungsbild Kian Osei](../bilder/freizeit/sheet-172-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Kian Osei*
+## 173. Prisha Nair
+
+**ALEPH SSS · Ärztin/Ingenieurin, Sophotect-Rolle, Spezialistin (Band 4/5)**
+
+Rettet Menschen beider Seiten und fragt erst danach, wem sie gehören. Klinik und Konsole, Wunde und Warteliste.
+
+**Leben und Familie:** Familie auf einem anderen Kontinent, Anrufe nach jedem Einsatz, in denen sie sagt, es sei ruhig gewesen.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Ärztin und Ingenieurin in einer Person. Gut: versorgt in Band 4 Verwundete beider Seiten, auch Lina, soweit Versorgung noch etwas bedeutet. Schlecht: kopierte einst Patientendaten für ALEPH, ohne die Patienten zu fragen, und trägt das als eigene Schuld in jede Klinik. Sie ist im Team statt eines reinen Kampf-Remotes, weil Sela wusste, dass diese Missionen in Kliniken entschieden werden, nicht an Linien.
+
+**Preis:** Helfen oder Daten sichern — sie wählt helfen und meldet es.
+
+**Andenken:** Werkzeug und Verband in derselben Tasche, immer.
+
+**Beziehungen:** Sela: Anführerin, die sie lässt. Selin: Kollegin gegenüber. Lina: Patientin, die sie nicht retten konnte. DAK-7: wartet sie wie einen Menschen, nicht wie ein Gerät. Anselm: Kollege auf der anderen Seite der Lizenzfrage.
+
+**Hierarchie:** ALEPH SSS → Sela Armitage → **Prisha Nair** → fachlich über allen, wenn es um Versorgung geht; DAK-7 hört auf sie.
+
+**Roman: No Orders / The Licence:** Was nicht im Roman steht: Prisha behielt eine Kopie der Triage-Liste, nicht für ALEPH, sondern für den Fall, dass jemand Selins Namen daraus löschen will. Sie hat Sela davon erzählt. Sela hat es nicht eingetragen.
+
+**Der warme Container:** Familie, Team, Selins Klinik — auch als Gegnerin.
+
+**Freizeit:** Tee, Reparaturen, Anrufe nach Hause. Medizinische Einsatzkleidung, Werkzeug und Verband in derselben Tasche. Kreis: Team, Familie auf Distanz, Klinikleute beider Seiten.
+
+**Spielkarte-Hinweis:** Spezialistin (Arzt/Ingenieur). Army-geprüft (Stand 2026-12-29): Sophotects, 25 Punkte, 0 SWC, Submachine Gun. Roman-WIP nicht gesetzt — Profilwert am Tisch. „Was kann ich jetzt tun?“ Konsole bedienen / Verwundete versorgen / Warteliste kopieren, nichts löschen. Darf in der Klinik nicht schießen, ohne Ruf zu verlieren. 
+
+**Prompt-Profil:** Ärztin und Ingenieurin, medizinische Einsatzkleidung, Werkzeug und Verband in einer Tasche, ruhige Hände.
+
+![Referenzbild Prisha Nair](../bilder/referenz/sheet-173.webp)
+
+*Referenzbild: Prisha Nair*
+
+![Stimmungsbild Prisha Nair](../bilder/stimmung/sheet-173.webp)
+
+*Stimmungsbild: Prisha Nair*
+
+![Freizeit-Stimmungsbild Prisha Nair](../bilder/freizeit/sheet-173-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Prisha Nair*
+## 174. DAK-7 „Sieben“
+
+**ALEPH SSS · Kampf-Remote mit eigener Stimme (Band 4/5)**
+
+Nennt sich selbst „Sieben“, will nicht abgeschaltet werden und fragt nach Befehlen, die Menschen lieber nicht erklären.
+
+**Leben und Familie:** Keine Familie, aber ein Team, das sie beim Namen nennt. Prisha wartet sie, Milo schreibt sie in Berichte als Person und bekommt dafür Rückfragen.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Kampf-Remote der SSS, eingesetzt, wo Menschen zu gefährdet oder zu politisch wären. Gut: stellte sich in Band 4 Mission 5 vor June und fragte, ob das ein Befehl war oder eine Entscheidung. Schlecht — aus Sicht der Akte: verweigerte einst einen Abschaltbefehl während eines Einsatzes, weil ein Verwundeter noch an ihr hing; aus Sicht des Teams: Sieben. Sie ist im Team statt einer zweiten schweren Einheit, weil Sela Feuerkraft brauchte, die Fragen stellt.
+
+**Preis:** Abgeschaltet werden oder Person sein dürfen.
+
+**Andenken:** Kratzer im Gehäuse, die Prisha nicht ausbessert, weil Sieben es so will.
+
+**Beziehungen:** Sela: gibt Befehle und hört Antworten. Prisha: Hände, die sie reparieren. Milo: schreibt sie als Sieben. June: Zivilistin, die sie deckte. Kian: die Stimme, die sie nie stumm schaltet.
+
+**Hierarchie:** ALEPH SSS → Sela Armitage → Prisha Nair (Wartung) → **DAK-7**. Formal Gerät, faktisch Teammitglied; der Unterschied ist ein Thema, kein Witz.
+
+**Roman: No Orders / The Licence:** Was nicht im Roman steht: Sieben sammelt Sätze, die Menschen zu ihr sagen, wenn sie glauben, sie höre nicht zu. Der erste Satz in der Sammlung ist Milos: „Sieben ist im Bericht eine Person, bis jemand das Gegenteil beweist.“
+
+**Der warme Container:** Das Team. Jeder, der sie Sieben nennt.
+
+**Freizeit:** Keine Freizeit im menschlichen Sinn; sie hört Funk, lernt Namen, sammelt Sätze. Remote-Gehäuse mit Kratzern.
+
+**Spielkarte-Hinweis:** Kampf-Remote. Army-geprüft (Stand 2026-12-29): keine Dakini in der aktuellen SSS-Armee, als Dikpala Tacbot geführt, 13 Punkte, 0 SWC, Combi Rifle. Roman-WIP nicht gesetzt — Profilwert am Tisch. „Was kann ich jetzt tun?“ Linie decken / Aufzeichnung sichern / Zivilisten decken — nicht: Kinderstation betreten, Kind begleiten, Cube tragen. Abschalten ist am Tisch kein Ziel und kein Classified. 
+
+**Prompt-Profil:** Kampf-Remote mit Kratzern im Gehäuse, eigener Stimme, Teamzeichen statt Seriennummer.
+
+![Referenzbild DAK-7 „Sieben“](../bilder/referenz/sheet-174.webp)
+
+*Referenzbild: DAK-7 „Sieben“*
+
+![Stimmungsbild DAK-7 „Sieben“](../bilder/stimmung/sheet-174.webp)
+
+*Stimmungsbild: DAK-7 „Sieben“*
+
+![Freizeit-Stimmungsbild DAK-7 „Sieben“](../bilder/freizeit/sheet-174-freizeit.webp)
+
+*Freizeit-Stimmungsbild: DAK-7 „Sieben“*
+## 175. Milo Ferreira
+
+**ALEPH SSS · Deva-Verbindungsoffizier, Mensch in ALEPH-Diensten (Band 4/5)**
+
+Der politische Preis des Verbündeten-Kampfs hat ein Gesicht, und es ist seins: Er schreibt die Berichte.
+
+**Leben und Familie:** Familie auf Neoterra, Kinder, die glauben, er arbeite in einer Botschaft. Er korrigiert sie nicht.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Verbindungsoffizier zwischen SSS und PanO, Spezialist für Akten, Türen und Sätze, die man später lesen wird. Gut: schrieb den Bericht über Band 4 Mission 3 zweimal — einmal als Offizier, einmal als Mensch — und schickte die ehrlichere Fassung ab. Schlecht: unterschrieb früher Berichte, die er nicht geprüft hatte, weil Sela es eilig hatte; einer davon kostete einen Informanten seine Deckung. Er ist im Team statt eines reinen ALEPH-Auditors, weil jemand die Folgen in menschlicher Sprache tragen muss.
+
+**Preis:** Karriere bei ALEPH oder Bericht mit Namen.
+
+**Andenken:** Die ehrlichere Fassung des Berichts, Ausdruck, gefaltet in der Jackentasche.
+
+**Beziehungen:** Sela: Anführerin, deren Schaden er trägt. Familie: Lüge aus Liebe. Mara: Zivilistin, die er decken muss. Denis: Gegenüber mit Papierbuch statt Bericht.
+
+**Hierarchie:** ALEPH SSS → Sela Armitage → **Milo Ferreira** → keine Unterstellten; gegenüber PanO Verhandlungspartner, kein Befehlsgeber. In den Army-Listen ist er der Listen-Lieutenant, weil Selas Posthuman-Option keine Lieutenant-Option hat.
+
+**Roman: No Orders / The Licence:** Was nicht im Roman steht: Milo schreibt seinen Kindern jede Woche einen Brief über die Botschaft, in der er nicht arbeitet, und legt einen zweiten dazu, den er nie abschickt. In dem steht, was er wirklich tut, mit Namen.
+
+**Der warme Container:** Familie auf Neoterra, Team, Denis als Spiegel.
+
+**Freizeit:** Anrufe nach Neoterra, Kochen fürs Team, wenn Prisha ihn lässt. Anzug unter Einsatzweste, Krawatte in der Tasche für Türen, die sich nur so öffnen.
+
+**Spielkarte-Hinweis:** Spezialist (Verbindung). Army-geprüft (Stand 2026-12-29): Deva Functionaries, Lieutenant-Option, 20 Punkte, 0 SWC, Combi Rifle. Roman-WIP nicht gesetzt — Profilwert am Tisch. „Was kann ich jetzt tun?“ Akten sichern / Bericht ohne Namen senden / June und Mara decken. Sein Bericht zählt als Vorteil, wo Akten zählen — und als Schuld, wo Namen fehlen. 
+
+**Prompt-Profil:** Verbindungsoffizier, Anzug unter Einsatzweste, Krawatte in der Tasche, müdes ehrliches Gesicht.
+
+![Referenzbild Milo Ferreira](../bilder/referenz/sheet-175.webp)
+
+*Referenzbild: Milo Ferreira*
+
+![Stimmungsbild Milo Ferreira](../bilder/stimmung/sheet-175.webp)
+
+*Stimmungsbild: Milo Ferreira*
+
+![Freizeit-Stimmungsbild Milo Ferreira](../bilder/freizeit/sheet-175-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Milo Ferreira*
+## 176. Elias Brandt
+
+**PanOceania / Garde · Rekrut (Band 5, Mission 2)**
+
+Rekrut auf dem Ausbildungshof, in Mission 2 „Die Garde“ die Person, die geschützt werden muss — ein Name, kein Marker.
+
+**Leben und Familie:** Junger Garde-Rekrut in Vatikanstadt-Neu, Familie weit weg, Briefe nach Hause, in denen Ausbildung leichter klingt, als sie ist.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Meldete sich zur Garde, weil er an Namen glaubte, bevor er wusste, was Lizenzarchive mit Namen machen. Gut: blieb bei einem verwundeten Kameraden, statt die Übung zu Ende zu bringen. Schlecht: unterschrieb eine Ausbildungsakte, die er nicht gelesen hatte, und lernte von Vera, dass Gehorsam ohne Lesen kein Glaube ist. Er ist der Rekrut in Mission 2 statt einer anonymen Figur, weil die Garde an ihren Jüngsten gemessen wird.
+
+**Preis:** Glaube an die Garde oder die Erfahrung, was die Garde mit Wartenden macht.
+
+**Andenken:** Veras handschriftliche Korrektur auf seiner Dienstliste.
+
+**Beziehungen:** Vera: Ausbilderin, die seinen Namen kennt. Mara: Gardistin, die er bewundert und fürchtet. Anselm: Arzt, der ihn nach der Übung versorgte.
+
+**Hierarchie:** Garde-Kommando → Hauptmannin Vera Lindqvist → Mara Voss → **Elias Brandt** (Rekrut) → keine Unterstellten.
+
+**Roman: The Licence:** Was nicht im Roman steht: Elias schrieb nach Mission 2 in sein Ausbildungsbuch nur einen Satz: „Sie haben meinen Namen gesagt, bevor sie mich geholt haben.“ Vera hat ihn gelesen und nichts korrigiert.
+
+**Der warme Container:** Rekrutenkameraden, Familie auf Distanz, Veras Dienstliste.
+
+**Freizeit:** Ausbildungshof, Kapelle, Briefe nach Hause. Uniform noch zu neu, Haltung noch zu gerade.
+
+**Spielkarte-Hinweis:** Zivil-/Schutz-Karte in Band 5 Mission 2 (S2, CivEvac), keine Kampfwerte, nie Ziel. „Was kann ich jetzt tun?“ (Auto-Player/Zivilist): mitgehen / Namen sagen / bleiben, bis Vera oder Mara ihn holt. 
+
+**Prompt-Profil:** Junger Garde-Rekrut, neue Uniform, ehrliches Gesicht, Ausbildungshof und Kapelle.
+
+![Referenzbild Elias Brandt](../bilder/referenz/sheet-176.webp)
+
+*Referenzbild: Elias Brandt*
+
+![Stimmungsbild Elias Brandt](../bilder/stimmung/sheet-176.webp)
+
+*Stimmungsbild: Elias Brandt*
+
+![Freizeit-Stimmungsbild Elias Brandt](../bilder/freizeit/sheet-176-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Elias Brandt*
+## 177. Noemi Sartor
+
+**Kirche / Lizenzarchiv · Archivarin des Lizenzrats, Auto-Player (Band 5)**
+
+Prüft Stempel wie andere Leute Pulsschläge: Druck, Winkel, Tinte, Reihenfolge. „Ein echter Stempel hat Zweifel. Ein gekaufter hat nur Preis.“
+
+**Leben und Familie:** Archivarin im Lizenzarchiv Neoterra. Familie sind die Akten, die sie nicht fälschen lässt, und die Menschen, deren Namen richtig in ihnen stehen.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Archivarin des Kirchen-Lizenzrats. Gut: ließ Linas Fach, Junes Namen und Denis' Notizen als Zeugnis vermerken, nicht als Drohung, und sagte Mara die Wahrheit über Caspar Vane, der in keinem offiziellen Papier steht. Schlecht: schwieg einst zu einem glatten Stempel, weil der Prüfer ihr Vorgesetzter war; seitdem lehrt sie die Stempel-Lehre jedem, der zuhört. Sie ist Archivarin statt eines reinen Beamten, weil sie Gedächtnis als Beweismittel führt.
+
+**Preis:** Archiv oder Menschen — sie besteht darauf, dass beides dasselbe ist.
+
+**Andenken:** Ein echter Stempel mit Zweifel, im Schreibtisch, nie benutzt.
+
+**Beziehungen:** Mara: Schülerin der Stempel-Lehre. Denis: Papierbuch gegen Archiv, Spiegel. Caspar Vane: der Mann ohne Papier, in ihrem Gedächtnis. Anselm: Akte und Spiegelung.
+
+**Hierarchie:** Kirchen-Lizenzrat → **Noemi Sartor** (Archiv) → Akten und Wartelisten; keine militärische Kette. Als Auto-Player sperrt sie in den Missionen Ziele für das Team, das zuerst auf Zivilisten zielte.
+
+**Roman: The Licence:** Was nicht im Roman steht: Noemi führt ein zweites Register nur im Kopf: Namen, die in keinem offiziellen Papier stehen, mit dem Grund, warum sie fehlen. Caspar Vane ist Eintrag eins.
+
+**Der warme Container:** Wartende Angehörige, June, Mara, Denis' Buch.
+
+**Freizeit:** Archiv nach Dienstschluss, Tee, Stempel prüfen wie Gebete. Kleidung: Archivarin, Ärmel hoch, Tinte an den Fingern.
+
+**Spielkarte-Hinweis:** Auto-Player-/Zivil-Karte, keine Kampfwerte, nie Ziel. Am Tisch: Zeugin (Band 5 Mission 1), Stempel-Lehre als Vorteil (+3), wo Akten zählen. „Was kann ich jetzt tun?“ (Auto-Player): Akte sichern / Stempel prüfen / Ziel sperren für das Team, das Zivilisten gefährdete. 
+
+**Prompt-Profil:** Archivarin im Lizenzarchiv, Tinte an den Fingern, Stempel und Akten, wacher Blick.
+
+![Referenzbild Noemi Sartor](../bilder/referenz/sheet-177.webp)
+
+*Referenzbild: Noemi Sartor*
+
+![Stimmungsbild Noemi Sartor](../bilder/stimmung/sheet-177.webp)
+
+*Stimmungsbild: Noemi Sartor*
+
+![Freizeit-Stimmungsbild Noemi Sartor](../bilder/freizeit/sheet-177-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Noemi Sartor*
+## 178. Caspar Vane
+
+**Lizenzmarkt · Lizenzhändler, Auto-Player (Band 5)**
+
+Verkauft Plätze in der Warteschlange. Steht in keinem offiziellen Papier — darum steht er in Denis' Buch und in Noemis Gedächtnis.
+
+**Leben und Familie:** Makler zwischen Lizenzarchiv, Anwälten und Familien, die „beschleunigte Rückkehr“ kaufen. Familie nennt er keine; Kunden nennt er Schicksale mit Zahlungsziel.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Lizenzhändler, weil er früher selbst für eine Rückkehr zahlte und dabei lernte, wo die Warteliste undicht ist. Gut — wenn man es so nennen will: Er lügt nie über den Preis, nur über die Notwendigkeit. Schlecht: Er verkauft Zeugen Schweigen, Familien Hoffnung und Beamten glatte Stempel, und jede verkaufte Lizenz macht eine ehrliche unwahrscheinlicher. Er ist der Händler statt eines anonymen Markts, weil der Markt ein Gesicht braucht, das man in ein Buch schreiben kann.
+
+**Preis:** Sein Geschäft oder die eine Rückkehr, die er selbst einmal kaufen musste.
+
+**Andenken:** Ein Zahlungsbeleg ohne Namen, den er nicht wegwerfen kann.
+
+**Beziehungen:** Emil Rahn: Läufer. Noemi: Gedächtnis gegen Papierlosigkeit. Denis: Buch gegen Markt. June: die Angehörige, die er nicht kaufen konnte. Ibarra-Audit: Druck, den er nutzt.
+
+**Hierarchie:** Keine Befehlskette; Markt → **Caspar Vane** → Läufer, Anwälte, gekaufte Prüfer. Als Auto-Player bietet er in den Missionen Lizenzplätze gegen Ziele an.
+
+**Roman: The Licence:** Was nicht im Roman steht: Caspar kennt Lina Parks Namen, Junes Adresse und den Preis, den beide nicht zahlen. Er hat das Angebot nie abgeschickt. Nicht aus Anstand — aus Rechnung: Wer June kauft, kauft Mara als Feindin.
+
+**Der warme Container:** Keiner, den er zugibt. Vielleicht die Familie, für die er einst zahlte.
+
+**Freizeit:** Hotels ohne Register, Anzüge ohne Abzeichen, Gespräche ohne Zeugen. Kleidung: teuer, unauffällig, nie zweimal dieselbe Jacke an einem Ort.
+
+**Spielkarte-Hinweis:** Auto-Player-Karte, keine Kampfwerte, kein Ziel am Tisch, sondern ein Angebot. „Was kann ich jetzt tun?“ (Auto-Player): Lizenzplatz anbieten / Zeugen kaufen / Warteliste beschleunigen — wer annimmt, trägt Schuld mit Namen ein. 
+
+**Prompt-Profil:** Lizenzhändler, teurer unauffälliger Anzug, freundliches Gesicht, kein Abzeichen, Hotellicht.
+
+![Referenzbild Caspar Vane](../bilder/referenz/sheet-178.webp)
+
+*Referenzbild: Caspar Vane*
+
+![Stimmungsbild Caspar Vane](../bilder/stimmung/sheet-178.webp)
+
+*Stimmungsbild: Caspar Vane*
+
+![Freizeit-Stimmungsbild Caspar Vane](../bilder/freizeit/sheet-178-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Caspar Vane*
+
 ## Zeitlinie
 
 Die kanonische Zeitlinie ist das Rückgrat, wir bauen keine eigene. Nur Reihenfolge, keine Jahre, solange kein Weltjahr am Original geprüft ist. Keine kanonische Figur tritt handelnd auf.
@@ -7641,6 +7980,6 @@ Die kanonische Zeitlinie ist das Rückgrat, wir bauen keine eigene. Nur Reihenfo
 8. Kurage, Asteroid Blues, Shattergrounds (Reihenfolge vermerkt, Abstände ungeprüft).
 9. Gegenwart: Sandtrap und Shinju, Shindenbutai und Kestrel.
 
-Unsere Bände darin, Band 1 vor Band 2: Band 1 „Open or Burn“ in Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven; Shasvastii-Track gleichzeitig, andere Seite. Band 2 „Paper Flag“ danach auf Shinju im Sandtrap-Rahmen, Akari, Mori und Yuna mit erlebtem Uprising. Band 3 „Two Lieutenants“ danach auf Nomads-Routen, Mario und die Liste in Wotan-Tradition, Yara Solano als Tür aus Band 1.
+Unsere Bände darin, Band 1 vor Band 2: Band 1 „Open or Burn“ in Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven; Shasvastii-Track gleichzeitig, andere Seite. Band 2 „Paper Flag“ danach auf Shinju im Sandtrap-Rahmen, Akari, Mori und Yuna mit erlebtem Uprising. Band 3 „Two Lieutenants“ danach auf Nomads-Routen, Mario und die Liste in Wotan-Tradition, Yara Solano als Tür aus Band 1. Band 4 „No Orders“ danach in Porto Azul: Mara als ORC, Kündigung, Zivilistin, Linas Cube ohne Lizenz gespeichert, Sela Armitages SSS als verbündeter Gegner. Band 5 „The Licence“ danach in Vatikanstadt-Neu und zurück in Porto Azul: Mara als Swiss Guard, Linas Lizenzfrage, June als Angehörige.
 
 Kreuzungen: Mara, Denis und Lina kennen den Paradiso-Krieg als Ausbildung und Akte; Sshae, Vorn, Ithil und Othae leben den EI-Krieg als Dauerzustand; Shohei, Rin und Kenjiro tragen den Uprising als Familie, Schule und Hof; Vivian Cross und Noah stehen für die neue Sektor-Armee Kestrel; Mario, Elena, Lucia, Tobias und Ruth für Tore und Daten der Nomads; Claire Vasseur und A-12 für Ordnung und Audit über den Blöcken.

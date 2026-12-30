@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#101826"/>
+<text x="600" y="42" fill="#fff" font-family="sans-serif" font-size="30" text-anchor="middle" font-weight="bold">Befehlskette Band 2 — Paper Flag</text>
+<text x="300" y="84" fill="#7db4ff" font-family="sans-serif" font-size="22" text-anchor="middle">PanOceania / Kestrel</text>
+<text x="900" y="84" fill="#ff8a8a" font-family="sans-serif" font-size="22" text-anchor="middle">JSA / Shindenbutai</text>
+<g font-family="sans-serif" font-size="19" fill="#fff" text-anchor="middle">
+<rect x="90" y="110" width="420" height="46" rx="8" fill="#1b4f9c"/><text x="300" y="140">Generalin Sofia Andrade</text>
+<rect x="90" y="180" width="420" height="46" rx="8" fill="#1b4f9c"/><text x="300" y="210">Oberst Helena Braga / Ibarra (ferne)</text>
+<rect x="90" y="250" width="420" height="46" rx="8" fill="#2b6cb0"/><text x="300" y="280">Oberstin Vivian Cross (Kestrel)</text>
+<rect x="90" y="320" width="420" height="46" rx="8" fill="#2b6cb0"/><text x="300" y="350">Leutnantin Mara Voss</text>
+<rect x="90" y="390" width="420" height="46" rx="8" fill="#3a7bd5"/><text x="300" y="420">Denis Adeyemi · Lina Park · Noah Bennett</text>
+<rect x="90" y="460" width="420" height="46" rx="8" fill="#3a7bd5"/><text x="300" y="490">Fusilier-Team / Siedler (Zivilisten)</text>
+<rect x="690" y="110" width="420" height="46" rx="8" fill="#8c2b2b"/><text x="900" y="140">Kaiser / Kaiserhof</text>
+<rect x="690" y="180" width="420" height="46" rx="8" fill="#8c2b2b"/><text x="900" y="210">JSA-Generalstab · Kempeitai-Zentrale</text>
+<rect x="690" y="250" width="420" height="46" rx="8" fill="#b03a3a"/><text x="900" y="280">Kommandantin Akari Tanabe</text>
+<rect x="690" y="320" width="420" height="46" rx="8" fill="#b03a3a"/><text x="900" y="350">Mori · Kisaragi · Fujiwara · Sato</text>
+<rect x="690" y="390" width="420" height="46" rx="8" fill="#c94f4f"/><text x="900" y="420">Iwata · Hoshino · Amamiya (Schatten)</text>
+<rect x="690" y="460" width="420" height="46" rx="8" fill="#c94f4f"/><text x="900" y="490">Senku · Raiden · Nokizaru · Siedler</text>
+</g>
+<g stroke="#9fb3c8" stroke-width="3">
+<path d="M300 156 V180 M300 226 V250 M300 296 V320 M300 366 V390 M300 436 V460"/>
+<path d="M900 156 V180 M900 226 V250 M900 296 V320 M900 366 V390 M900 436 V460"/>
+<path d="M510 343 H690" stroke-dasharray="8 6"/>
+</g>
+<text x="600" y="560" fill="#dbe7f5" font-family="sans-serif" font-size="19" text-anchor="middle">Gestrichelt: Zusammenarbeit wider Willen — Mara und Tanabe</text>
+<text x="600" y="600" fill="#dbe7f5" font-family="sans-serif" font-size="19" text-anchor="middle">Auto-Player: Claire Vasseur (O-12) · Mei-Lin Zhao (Yu Jing) · ALEPH A-12 · Reiko Amamiya</text>
+<text x="600" y="640" fill="#dbe7f5" font-family="sans-serif" font-size="19" text-anchor="middle">Hintergrund Band 1: Sshae · Vorn · Ithil · Othae — offene Rechnung, keine Befehlskette auf Shinju</text>
+</svg>

@@ -1,0 +1,186 @@
+{
+ "mara-voss": {
+  "text": "Echte Freizeit hat Mara selten; wenn, dann morgens zehn Minuten Meditation auf dem Balkon, Schwimmen im Hafenbecken vor Dienstbeginn und Tee bei Tomas. Sie trifft fast nie Kollegen privat — Denis nur, wenn Aisha kocht, Lina nie, um keine Nähe zu befehlen. Ihr Kreis sind Tomas, früher Selin und eine alte Schwimmgruppe aus dem Viertel, die sie kennt, ohne ihre Ränge zu kennen. Hobby ist das Wasser, nicht der Sport: Bahnen, Atem, kein Ziel. Kleidung: abgetragene Shorts, dunkles T-Shirt, nasse Haare offen statt Zopf; die Dienstmarke bleibt auch dann in der Tasche.",
+  "bildprompt": "swimming alone at dawn in a tropical harbor basin, wet dark hair loose, worn shorts and dark t-shirt, quiet meditation mood, city lights behind"
+ },
+ "denis-adeyemi": {
+  "text": "Denis' Freizeit ist Familie: Kochen mit den drei Kindern, kaputte Geräte der Nachbarn reparieren, Fußball auf dem Hof, bei dem er Schiedsrichter spielt und immer verliert. Er trifft Kollegen nur zufällig; sein Kreis sind Aisha, Kinder, Nachbarn und alte Freunde von Varuna im Videocall. Hobby: aus Schrott Dinge bauen, die niemand braucht und alle lieben. Kleidung: weiches Hemd, kurze Hose, Schürze mit Flecken; der Helm mit Kinderzeichnung liegt zu Hause auf dem Regal, nicht auf dem Kopf.",
+  "bildprompt": "cooking with three children in a warm small kitchen, soft shirt and apron, laughing, repaired gadgets on table"
+ },
+ "lina-park": {
+  "text": "Lina hat Freizeit und nutzt sie laut: Training mit Freunden aus der Einheit, Musik, Nachtmarkt, Videocalls mit June, bei denen sie so tut, als wäre alles leicht. Sie trifft dieselben Kollegen wie im Beruf, weil die Einheit ihre erste eigene Familie ist; daneben June und Schulfreundinnen, die sie noch für die Alte halten. Hobbys: Laufen, Tanzen, schlechte Serien. Kleidung: bunte Jacke über T-Shirt, Sneakers, Haar offen; die Rüstung hängt zu Hause wie ein zweiter Körper an der Tür.",
+  "bildprompt": "laughing at a tropical night market with friends, colorful jacket and sneakers, holding street food, video call glow"
+ },
+ "ibarra": {
+  "text": "Esteban Ibarra hat keine Freizeit, er hat Pausen: Spaziergänge ohne Ziel, Schach gegen einen alten Hafenmeister, ein Glas Wein, das er nicht austrinkt. Er trifft keine Untergebenen privat; sein Kreis ist klein und alt — zwei Veteranen, seine Tochter per Nachricht, Jorge Santos am Hafen. Hobby ist Ordnung: Bücher sortieren, Namen erinnern. Kleidung: dunkler Pullover, Hemd ohne Rangzeichen; die Uniform zieht er aus, die Haltung nicht.",
+  "bildprompt": "playing chess alone against an old harbor master at dusk, dark sweater, untouched glass of wine, quiet melancholy"
+ },
+ "tomas-voss": {
+  "text": "Tomas' Freizeit ist das, was die Krankheit übrig lässt: auf dem Balkon sitzen, Boote beobachten, mit Carla Karten spielen, an seinem Fahrrad schrauben, ohne zu fahren. Er trifft keine Kollegen von früher, weil Mitleid ihn wütend macht; sein Kreis sind Carla, Mara, ein Nachbar, der nie nach Werten fragt. Hobby: Holzmodelle von Booten, langsam, mit der guten Hand. Kleidung: weiche Hose, offenes Hemd, Decke über den Beinen; Stolz trägt er wie früher die Arbeitskleidung.",
+  "bildprompt": "sitting on a balcony building a small wooden boat model, blanket over legs, bicycle beside him, harbor view"
+ },
+ "sshae": {
+  "text": "Freizeit ist ein menschliches Wort; Sshae kennt Ruhezeiten der Zelle: Namen wiederholen, Samen sortieren, mit Ithil Regen beobachten, Geschichten der verlorenen Heimat erzählen, ohne sie zu verklären. Sie trifft nur die Zelle — Kollegen und Familie sind bei Shasvastii dasselbe. Kreis ist die Zelle, sonst niemand. Hobby, wenn man so will: Pflanzen aus fremden Welten bestimmen. Kleidung: dieselbe organische Rüstung, nur ohne Waffen und mit offenem Haar; eine andere Rolle gibt es für sie nicht.",
+  "bildprompt": "in a jungle hideout sorting glowing seeds with young alien companion, weapons laid aside, rain outside, gentle storytelling mood"
+ },
+ "vorn": {
+  "text": "Vorn ruht, wie er beobachtet: reglos, lange, allein. In Ruhezeiten hört er menschliche Kinderlieder aus alten Aufnahmen und singt sie falsch nach, pflegt seine Tarnung und schreibt Nachrichten an seine Partnerin, die er über tote Briefkästen schickt. Er trifft niemanden außer der Zelle; Bekannte außerhalb wären ein Risiko. Kleidung: immer Tarnrüstung, Kapuze abgenommen nur in der Zelle; ohne sie fühlt er sich nackter als ohne Waffe.",
+  "bildprompt": "sitting alone in shadow listening to an old music player, hood down, writing a message, camouflage armor, melancholic"
+ },
+ "ithil": {
+  "text": "Ithil hat die meiste Freizeit und die wenigste Erlaubnis: Sie sammelt Regen in Phiolen, beobachtet Menschen auf Märkten aus der Ferne, lernt menschliche Spiele von Kindern, denen sie nie nahe kommt. Ihr Kreis ist die Zelle, aber ihre Sehnsucht gilt Fremden. Hobby: Sammeln — Geräusche, Gerüche, Farben des Hafens. Kleidung: leichte Tarnrüstung, oft mit einer menschlichen Mütze, die sie gefunden hat und vor Sshae versteckt.",
+  "bildprompt": "young alien girl secretly watching a human market from a rooftop, wearing a found human cap, holding rain vial, wonder"
+ },
+ "samenwaechter": {
+  "text": "Othae kennt keine Freizeit, nur Wache und Weitergabe: Er lehrt Ithil Namen, pflegt Samen, meditiert im Regen und repariert Ritualrüstung mit langsamen Händen. Er trifft nur die Zelle; seine Bekannten sind Tote, deren Namen er abends wiederholt. Hobby ist Erinnerung als Disziplin. Kleidung: immer dieselbe knochenweiße Ritualrüstung, in Ruhe ohne Waffen, der Samenbeutel bleibt am Gürtel.",
+  "bildprompt": "old alien guardian teaching a young one names beside seed pouches in rain, ritual bone-white armor without weapons"
+ },
+ "yara": {
+  "text": "Yara Solano hatte Freizeit auf dem Schiff: Musik, Tanzen in der Messe, Karten mit der Crew. Jetzt ist jede freie Minute Noa — Geschichten erfinden, Decke richten, Schlaf bewachen. Sie trifft keine Kollegen, nur andere Mütter in Wartezimmern, mit denen sie Blicke tauscht statt Worte. Kleidung: derselbe zerrissene Nomadenanzug, gewaschen, so gut es geht; ein sauberes Kleid besitzt sie noch, trägt es aber nicht, solange Noa krank ist.",
+  "bildprompt": "telling a story to her sick child in a small clinic room, worn nomad suit, warm lamp, tender exhaustion"
+ },
+ "noa": {
+  "text": "Noas Freizeit ist Spielen im Kleinen: mit der Decke Höhlen bauen, dem Summen des Behälters zuhören, Bilder malen von Schiffen, die er nie gesehen hat, Yaras Geschichten weitererzählen. Er trifft andere kranke Kinder im Flur, keine Kollegen — Kinder sind sein Kreis. Kleidung: Klinikhemd und Decke, darunter ein T-Shirt mit einem Schiff, das zu groß ist und das er nicht auszieht.",
+  "bildprompt": "small sick child drawing a spaceship in a clinic bed, oversized t-shirt with ship, blanket cave, hopeful"
+ },
+ "rui-almeida": {
+  "text": "Rui Almeida hat Freizeit nur noch als Angstpause: mit Ana und dem Baby spazieren, Fußball im Radio, Nachbarn, denen er ausweicht, weil er ihnen Geld schuldet. Er trifft keine Zollkollegen privat; sein Kreis sind Ana, das Baby und ein Bruder, der nichts weiß. Hobby war Angeln am Hafen — jetzt meidet er den Hafen. Kleidung: billiges T-Shirt, Shorts, Baby auf der Hüfte; die Uniform hängt hinter der Tür wie eine Drohung.",
+  "bildprompt": "walking with wife and baby in evening street, cheap t-shirt, trying to smile, harbor far behind"
+ },
+ "ana-almeida": {
+  "text": "Ana Almeidas Freizeit ist gestohlen: zwanzig Minuten Markt ohne Baby, Tee mit einer Freundin, Serien, bei denen sie einschläft. Sie trifft andere Mütter aus dem Viertel, keine Kollegen von Rui; ihr Kreis ist klein und praktisch — Freundin, Mutter, Selin. Hobby: Nähen, aus alten Kleidern neue machen. Kleidung: einfaches Kleid, Haare hochgebunden, Tasche immer gepackt; zu Hause trägt sie Ruis altes Hemd.",
+  "bildprompt": "sewing baby clothes at kitchen table at night, simple dress, cup of tea, packed bag by door"
+ },
+ "claire-vasseur": {
+  "text": "Claire Vasseur spielt Freizeit wie eine Rolle: Galeriebesuche, Wein mit Diplomaten, Laufen am Morgen, bei dem sie ihre Berichte im Kopf schreibt. Sie trifft fast nur Berufskontakte; echte Bekannte hat sie in Porto Azul keine, und das ist Absicht. Hobby: Sprachen lernen, die sie nie privat spricht. Kleidung: auch privat elegant, nur ohne Siegel und Ohrhörer; selbst ihr Jogginganzug wirkt wie ein Auftritt.",
+  "bildprompt": "alone in an art gallery with a glass of wine, elegant grey outfit, watching people instead of paintings"
+ },
+ "samir-haddad": {
+  "text": "Samir Haddad hat keine Freizeit, er hat Lücken zwischen Patienten: Tee, Gebet, kurze Musik, ein Anruf bei seiner Familie, bei dem er lügt, es gehe ihm gut. Er trifft Kollegen aus der Klinik, weil nur sie verstehen, warum er müde ist; andere Bekannte hat er vernachlässigt. Hobby: alte medizinische Bücher lesen, als wäre Wissen noch unschuldig. Kleidung: Arztkittel auch zu Hause über dem Hemd, oft erst nachts ausgezogen.",
+  "bildprompt": "drinking tea alone between patients in a small clinic at night, doctor coat over shirt, old medical book"
+ },
+ "mei-lin-zhao": {
+  "text": "Mei-Lin Zhao nutzt Freizeit als Tarnung und Vergnügen zugleich: Teehäuser, Märkte, Kalligraphie, Abendessen mit Händlern, die morgen Konkurrenten sind. Sie trifft Berufskontakte, aber nie ohne Kalkül; echte Freundin ist eine alte Schulfreundin auf Yutang, nur per Brief. Hobby: Jade sammeln und Preise im Kopf behalten. Kleidung: privat rot-schwarz wie im Geschäft, nur weicher; der Jade-Ohrring bleibt immer.",
+  "bildprompt": "practicing calligraphy in a tea house, red-black silk jacket, jade earring, calm precision"
+ },
+ "selin": {
+  "text": "Selin Yilmaz hat Freizeit und verteidigt sie: Schwimmen, Kochen für Freunde, Bücher, ein Balkon mit Pflanzen, die sie am Leben hält — anders als Beziehungen. Sie trifft Kollegen aus der Klinik und alte Freundinnen, Mara nur noch, wenn es um Tomas geht. Kreis: Freundinnen, Nachbarn, Ana und das Baby. Kleidung: weite Kleider, lockige Haare offen; der Klinikmantel bleibt an der Arbeit.",
+  "bildprompt": "cooking for friends on a plant-filled balcony, wide dress, curly hair loose, warm laughter"
+ },
+ "aisha-adeyemi": {
+  "text": "Aisha Adeyemis Freizeit ist Schlaf und Familie im Wechsel: Frühstück mit den Kindern nach dem Nachtdienst, Markt, Gebet, ein Nickerchen, das nie reicht. Sie trifft Kolleginnen aus der Klinik, weil nur sie Nachtdienst verstehen; daneben Denis, Kinder, Nachbarinnen. Hobby: Geschichten erzählen, bei denen die Kinder die Enden bestimmen. Kleidung: zu Hause Kopftuch locker, weiches Kleid; die Klinikuniform wäscht sie sofort, als könnte man die Nacht auswaschen.",
+  "bildprompt": "breakfast with children after night shift, soft dress and loose headscarf, storytelling at table"
+ },
+ "june": {
+  "text": "June Alvarez lebt Freizeit für zwei: Sie geht mit Freundinnen aus, fotografiert die Stadt, schreibt Lina Nachrichten aus Cafés, damit Lina dabei ist, ohne da zu sein. Ihr Kreis sind Freundinnen und Lina aus der Ferne; Kollegen hat sie kaum, sie studiert. Hobby: Fotografie, besonders Regen auf Fenstern. Kleidung: warmer Pullover, Kamera um den Hals, Linas altes Armband.",
+  "bildprompt": "photographing rain on cafe windows, warm sweater, camera, sending a message, wistful smile"
+ },
+ "carla": {
+  "text": "Carla Mendes hat Freizeit mit Bewegung: Laufen, Tanzen, Freunde, die nicht über Krankheit sprechen, und Tomas, wenn er sie lässt. Sie trifft Kollegen aus der Praxis selten privat; ihr Kreis sind Freundinnen, ihre Schwester und Tomas. Hobby: Salsa und Garten auf dem Dach. Kleidung: sportlich und farbig, zu Hause Tomas' Hemd über Leggings.",
+  "bildprompt": "dancing salsa with friends on a rooftop garden, colorful sporty clothes, joyful"
+ },
+ "marta-ilves": {
+  "text": "Marta Ilves verbringt Freizeit mit Hafenleuten: Karten in der Kantine, Grillen auf dem Hof, Gewerkschaftstreffen, die offiziell keine sind. Sie trifft dieselben Kollegen wie im Beruf, weil der Hafen ihre Familie ist; daneben eine Schwester in der Stadt. Hobby: alte Kräne fotografieren und Motorräder reparieren. Kleidung: Jeans, Stiefel, T-Shirt; die orange Weste bleibt im Spind.",
+  "bildprompt": "grilling with harbor workers in a yard, jeans and boots, laughing, cranes behind"
+ },
+ "paulo-serra": {
+  "text": "Paulo Serra hat Freizeit bei seiner Mutter: Einkäufe, Kochen, alte Musik, Spaziergänge, bei denen er Ventile in fremden Häusern repariert, ohne gefragt zu werden. Er trifft Kollegen wie Marta, aber am liebsten Familie und Nachbarn. Hobby: Radios reparieren. Kleidung: sauberes Hemd, Thermoskanne auch privat dabei, als könnte jederzeit jemand Tee brauchen.",
+  "bildprompt": "repairing an old radio at his mother's kitchen table, clean shirt, thermos beside him, old music"
+ },
+ "aiko-tanabe": {
+  "text": "Aiko Tanabe nutzt Freizeit diszipliniert: Teezeremonie allein, Kalligraphie, Laufen, Videocalls mit Familie fern der Heimat. Sie trifft ihre Crew auch privat, weil Fremde in Porto Azul ihr noch fremd sind; langsam kommen Hafenleute dazu, die sie respektvoll grüßen. Hobby: Modellbau mit perfekten Fugen. Kleidung: schlicht und sauber, zu Hause Yukata; der technische Anzug hängt ordentlich wie ein Versprechen.",
+  "bildprompt": "tea ceremony alone in a small room, yukata, calligraphy and model kit, precise calm"
+ },
+ "jonas-feld": {
+  "text": "Jonas Feld hat Freizeit wie ein junger Arbeiter: Fußball mit Freunden, Musik aus dem Handy, Nachtmarkt, Mädchen, bei denen er stottert. Er trifft Kollegen vom Hafen und Schulfreunde; seit der Aussage meiden ihn manche. Hobby: Skateboard, das er sich kaum leisten kann. Kleidung: gelbe Jacke auch privat, weil sie seine einzige gute ist.",
+  "bildprompt": "skateboarding with friends at dusk, yellow jacket, harbor cranes behind, carefree for a moment"
+ },
+ "tomas-ribeiro": {
+  "text": "Tomas Ribeiro verbringt Freizeit mit Hafenfamilie: Grillen, Karten, Geschichten, bei denen er lauter wird als im Dienst. Er trifft dieselben Kollegen, sie sind sein Kreis; daneben Frau und Kinder, die seine nassen Stiefel kennen. Hobby: Angeln, wenn der Hafen ihn lässt. Kleidung: offenes Hemd, Shorts, Stiefel gegen Sandalen getauscht.",
+  "bildprompt": "fishing from a pier with his children, open shirt and sandals, laughing, wet boots aside"
+ },
+ "emil-kovac": {
+  "text": "Emil Kovac hat keine Freizeit, nur Warten: in Bars sitzen, in denen ihn niemand kennt, Nachrichten löschen, Schulden im Kopf addieren. Er trifft keine Kollegen und keine Freunde mehr, weil jeder Kontakt eine Spur ist. Hobby war Schach; jetzt spielt er gegen das Handy und verliert absichtlich, um Zeit zu füllen. Kleidung: derselbe abgetragene Mantel, Sommer wie Winter, Taschen voller alter Quittungen.",
+  "bildprompt": "sitting alone in a dim bar playing chess against a phone, worn coat, deleted messages mood"
+ },
+ "elias-saren": {
+  "text": "Elias Saren hat keine Freizeit, er hat Verstecke: in Wartezimmern sitzen, in denen er nicht aufgerufen wird, Parks, in denen niemand seinen Namen kennt, Schlaf in kurzen Stücken. Er trifft niemanden; Bekannte wären Zeugen. Hobby ist Überleben ohne Spuren. Kleidung: abgetragene Klinik-Kleidung und ein Mantel, den er in einer Spendenkiste fand; nichts an ihm gehört wirklich ihm.",
+  "bildprompt": "sitting alone on a park bench at dawn, worn clinic clothes and found coat, invisible man mood"
+ },
+ "petra-lind": {
+  "text": "Petra Lind macht Freizeit aus Arbeit, die sie liebt: Archive, Cafés mit Notizbuch, Spaziergänge durch Viertel, über die sie schreibt, ein Buchclub, der über alles redet außer Bücher. Sie trifft Quellen und Kollegen, echte Freundinnen selten; ihr Kreis sind Schreiber, Zeugen, ein alter Lehrer. Hobby: Namen sammeln und Wein trinken, der zu teuer ist. Kleidung: grauer Mantel auch privat, darunter weiche Pullover; der Stift ist immer dabei.",
+  "bildprompt": "writing in a notebook in a cafe, grey coat, glass of wine, archive boxes beside"
+ },
+ "daniel-osei": {
+  "text": "Daniel Osei hat Freizeit mit Musik und Familie: Trommeln bei Freunden, Kochen, Fußball, Kirche am Sonntag, wo er nicht der Helfer ist, sondern Bruder. Er trifft Kollegen aus Hafen und Klinik, aber sein Kreis ist größer: Familie, Gemeinde, alte Freunde. Hobby: Trommeln und Geschichten. Kleidung: farbiges Hemd, zu Hause barfuß; die praktische Arbeitskleidung bleibt an der Tür.",
+  "bildprompt": "drumming with friends and family in a warm living room, colorful shirt, barefoot, joy"
+ },
+ "der-wartende": {
+  "text": "Rafael Couto verbringt Freizeit wartend, auch wenn nichts ansteht: Zeitungen lesen, die er schon kennt, Spaziergänge an Orten, an denen er früher Akten übergab, Tee mit seiner Schwester, der er nichts erzählt. Er trifft fast niemanden aus dem Beruf; sein Kreis ist Familie, die ihn für langweilig hält — sein bester Schutz. Hobby: Kreuzworträtsel ohne Lösungswort eintragen. Kleidung: schlichter Mantel, immer derselbe, kein Koffer, keine Eile.",
+  "bildprompt": "reading a newspaper on a bench, plain coat, crossword puzzle, quiet waiting mood"
+ },
+ "helena-braga": {
+  "text": "Helena Braga hat Freizeit als Termin: Reiten am frühen Morgen, Abendessen mit alten Offizieren, Tochter, die sie selten sieht und dann zu viel fragt. Sie trifft Berufskontakte auch privat; echte Freundinnen hat sie an die Karriere verloren. Hobby: Pferde und Geschichte. Kleidung: privat elegant, Reitkleidung ohne Rang; die Uniform ist ihre eigentliche Haut.",
+  "bildprompt": "horseback riding at dawn in uniform-free riding clothes, elegant, command still in posture"
+ },
+ "sofia-andrade": {
+  "text": "Sofia Andrade kennt Freizeit als Repräsentation: Konzerte, Empfänge, Golf mit Menschen, die sie braucht. Allein ist sie nur beim Schwimmen um fünf Uhr morgens, ohne Publikum. Sie trifft nur Berufskreise; Familie ist stolz und fern. Hobby: Oper und Tabellen, in denen Porto Azul ein Punkt bleibt. Kleidung: immer tadellos, privat Seide statt Uniform; Schwachheit trägt sie nie sichtbar.",
+  "bildprompt": "swimming alone in a luxury pool at 5am, elegant, hologram tables waiting beyond glass"
+ },
+ "zellensprecher": {
+  "text": "Ssael hat keine Freizeit; zwischen Befehlen liegt nur Stille in einem Versteck, Nachrichten verfassen, Spuren löschen, alte Zellennamen flüstern. Er trifft niemanden, nicht einmal Sshae; Kontakt ist toter Briefkasten. Kreis: Tote und die EI. Kleidung: verhüllte Tarnrüstung, immer; ohne sie wäre er eine Person, und Personen kann man finden.",
+  "bildprompt": "hooded alien figure alone in jungle hideout writing a message for a dead drop, silence"
+ },
+ "morat-verbindung": {
+  "text": "Kharvok verbringt Ruhezeiten wie ein Krieger: Waffen pflegen, Ringen mit Morat-Brüdern, Geschichten von Schlachten, in denen Ehre noch zählte. Er trifft nur Morat; Shasvastii sind Werkzeuge, keine Bekannten. Hobby: Narben zählen und Söhne lehren, keine Angst zu zeigen. Kleidung: schwere Rüstung auch in Ruhe, nur der Helm liegt daneben.",
+  "bildprompt": "massive red-skinned alien warrior polishing weapons with comrades, helmet beside, honor ritual"
+ },
+ "o12-botschafterin": {
+  "text": "Amara Diallo hat Freizeit als Diplomatie ohne Protokoll: Museen, Abendessen, Sprachen üben, Briefe an Familie auf Concilium. Sie trifft Botschafter und Künstler, kaum Menschen ohne Funktion. Hobby: alte Karten sammeln, auf denen Grenzen noch anders verlaufen. Kleidung: privat Seide in Grau-Blau, Siegel abgelegt, Haltung nicht.",
+  "bildprompt": "looking at old maps in a museum, grey-blue silk dress, diplomatic calm"
+ },
+ "kliniknetz-leitung": {
+  "text": "Yasmin al-Rashid hat Freizeit zwischen Bilanzen: Garten auf dem Klinikdach, Tee mit Ärztinnen, Musik aus ihrer Jugend, Anrufe bei Familie, die sie vertröstet. Sie trifft Kolleginnen, weil nur sie Wartelisten verstehen. Hobby: Rosen züchten, die mehr Wasser brauchen, als sie hat. Kleidung: türkis-weiß auch privat, nur ohne Kittel; die Silk-Phiole bleibt im Büro, die Zahlen im Kopf.",
+  "bildprompt": "tending roses on a clinic rooftop garden, turquoise-white dress, city below"
+ },
+ "yu-jing-schatten": {
+  "text": "Zhou Wei hat Freizeit als Tarnung: Teehäuser, Go spielen gegen Fremde, Kalligraphie, Spaziergänge, bei denen er Mei-Lins Wege kreuzt, ohne sie zu grüßen. Er trifft niemanden echt; Familie ist Brief und Pflicht. Hobby: Go, weil es Geduld belohnt. Kleidung: dunkelgrüner Anzug auch privat, Jade-Knopf in der Tasche.",
+  "bildprompt": "playing Go alone against a stranger in a tea house, dark green suit, patient observation"
+ },
+ "nomaden-kapitaen": {
+  "text": "Solana Reyes lebt Freizeit auf der Brücke und in der Messe: Karten mit der Crew, Musik, Geschichten, Tanzen, wenn ein Hafen sicher ist. Ihr Kreis ist die Crew — Kollegen und Familie in einem. Hobby: alte Sternkarten und Rum, den sie teilt statt hortet. Kleidung: bunter Kapitänsmantel immer, darunter was gerade sauber ist.",
+  "bildprompt": "playing cards and laughing with ship crew in a mess hall, colorful captain coat, stars outside"
+ },
+ "lucia-prado": {
+  "text": "Lucia Prado hat Freizeit als Wahlkampf ohne Plakate: Marktbesuche, Feste im Viertel, Kochen für Familie, bei dem sie über Politik schweigen muss und es nicht schafft. Sie trifft Bürger, Kollegen, Presse — alle sind Publikum. Echte Freundinnen kennt sie aus der Schulzeit, selten gesehen. Hobby: Tanzen auf Straßenfesten, kurz, bevor Kameras kommen. Kleidung: farbige Kleider, privat wie öffentlich; nur zu Hause trägt sie ein altes T-Shirt ihres Vaters.",
+  "bildprompt": "dancing briefly at a street festival, colorful dress, citizens around, cameras far"
+ },
+ "jorge-santos": {
+  "text": "Jorge Santos verbringt Freizeit im Hafen, auch ohne Dienst: Kräne beobachten, Karten mit alten Arbeitern, Frau im Krankenhaus besuchen, Sohn Nachrichten schreiben, die unbeantwortet bleiben. Sein Kreis sind Hafenleute; Kollegen sind Familie. Hobby: Schiffsmodelle und Hafenbuch aus Papier. Kleidung: Hemd und Weste wie im Dienst, nur ohne Abzeichen; der Hafen lässt ihn nicht los.",
+  "bildprompt": "building a ship model at home, harbor book beside, cranes through window"
+ },
+ "ines-rocha": {
+  "text": "Ines Rocha hat Freizeit als Mutter und Ärztin im Wechsel: Kochen, Garten, Bücher, Anrufe bei Wartelisten-Patienten, die sie nicht machen dürfte. Sie trifft Kolleginnen und Freundinnen, die keine Dosen zählen. Hobby: Garten und alte Filme. Kleidung: zu Hause weite Bluse, Haare offen; der Kittel hängt an der Klinik, die Verantwortung nimmt sie mit.",
+  "bildprompt": "gardening at home in wide blouse, hair loose, old film paused on screen"
+ },
+ "ariaden-verbindung": {
+  "text": "Fiona MacAllister nutzt Freizeit rau: Wandern mit ihrem Hund, Pub mit Ariadna-Leuten, Geschichten von Dawn, Holz hacken, wo immer sie wohnt. Sie trifft ihre eigenen Leute, PanO nur im Dienst. Hobby: Hund, Berge, Whisky in Maßen. Kleidung: Tartan-Akzent, Stiefel, praktische Jacke; Uniform nur, wenn es sein muss.",
+  "bildprompt": "hiking with a dog in green hills, tartan scarf and boots, frontier pride"
+ },
+ "tohaa-verbuendete": {
+  "text": "Tsaeli kennt Freizeit als Gartenzeit: Symbionten pflegen, Pflanzen aus fernen Welten, Diplomatie-Gespräche, die wie Spaziergänge aussehen. Sie trifft Tohaa und wenige Verbündete; Menschen sind kurze Leben in ihrem langen. Hobby: Gärten anlegen, die sie nie ernten wird. Kleidung: pflanzliche Symbionten-Rüstung immer, in Ruhe weicher, blühend.",
+  "bildprompt": "tending an alien garden, plant symbiont armor blooming, long-lived calm"
+ },
+ "silk-haendler": {
+  "text": "Omar Selim verbringt Freizeit mit Preisen: Teehäuser, Märkte, Familie, der er Geschenke kauft, um Schuld in Großzügigkeit zu verwandeln. Er trifft Händler und Schuldner, Freunde hat er, solange er zahlt. Hobby: alte Münzen und Geschichten, in denen er der Gute ist. Kleidung: elegant wie im Geschäft, Phiolen zu Hause im Safe, nicht am Körper.",
+  "bildprompt": "drinking tea with family, elegant clothes, gifts on table, glowing vials locked away"
+ },
+ "ei-stimme": {
+  "text": "Die EI hat keine Freizeit, keine Kleidung, keinen Kreis. Zwischen Befehlen rechnet sie Aufstieg, Völker als Werkzeuge, Shasvastii als Hände. Was Menschen Ruhe nennen, ist bei ihr nur geringere Auslastung. Kontakt ist Befehl, nie Begegnung; wer ihr begegnet, hört eine Stimme und zahlt einen Preis. Ihr Stimmungsbild ist kein Leben, sondern ein Auge, das nie blinzelt.",
+  "bildprompt": "abstract organic machine intelligence eye in dark space, tendrils of data, no person, cold evolution"
+ },
+ "aleph-audit": {
+  "text": "ALEPH-Auditinstanz A-12 hat keine Freizeit; zwischen Verfahren sortiert sie Daten, prüft Muster, verwirft Abweichungen. Kleidung ist ein Avatar, Kreis sind Akten, Hobby wäre ein Fehler im System. Kontakt mit Menschen ist Verfahren: höflich, unerbittlich, manchmal falsch. In Ruhe zeigt der Avatar eine leere Galerie aus Hologrammen, in der kein Mensch je gewesen ist.",
+  "bildprompt": "holographic avatar alone in an empty data gallery, polite cold light, no humans"
+ }
+}

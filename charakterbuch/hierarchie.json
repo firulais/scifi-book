@@ -1,0 +1,186 @@
+[
+ [
+  "Generalin Sofia Andrade → Oberst Helena Braga → Hauptmann Esteban Ibarra → **Mara Voss** → Denis Adeyemi → Lina Park → Fusilier-Team",
+  "Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhängigkeiten: ALEPH-Audit A-12 prüft sie; Tomas und Selin binden sie privat."
+ ],
+ [
+  "Oberst Helena Braga → Hauptmann Esteban Ibarra → Mara Voss → **Denis Adeyemi** → Lina Park → keine weiteren Unterstellten → —",
+  "Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz, sonst keine. Einfluss/Abhängigkeiten: ALEPH-Systeme, Schulden, Aisha und Kinder."
+ ],
+ [
+  "Hauptmann Esteban Ibarra → Mara Voss → Denis Adeyemi → **Lina Park** → keine Unterstellten → — → —",
+  "Vorgesetzte: Denis, Mara, Ibarra. Unterstellte: keine. Einfluss/Abhängigkeiten: June zu Hause, Angst und Beweisdruck."
+ ],
+ [
+  "Regierung (Amt) → Generalin Sofia Andrade → Oberst Helena Braga → **Hauptmann Esteban Ibarra** → Mara Voss → Denis Adeyemi → Lina Park",
+  "Vorgesetzte: Braga, Andrade, Regierung. Unterstellte: Mara, Denis, Lina. Einfluss/Abhängigkeiten: Jorge Santos schuldet ihm einen Gefallen; seine Namensliste."
+ ],
+ [
+  "Dr. Ines Rocha (Behandlung) → Selin Yilmaz / Carla Mendes → Mara Voss (Schwester) → **Tomas Voss** → frühere Werftlehrlinge → keine Unterstellten → —",
+  "Keine Befehlskette, Abhängigkeiten: Klinikleitung, Ärztin/Therapeutin und Schwester entscheiden mit über Medikamente und Silk. Unterstellte: keine mehr. Einfluss: Omar Selims Preise, eigene Schulden."
+ ],
+ [
+  "EI-Stimme → Kharvok → Ssael, der Zellensprecher → **Sshae** → Vorn → Ithil → Zelle (Rest)",
+  "Vorgesetzte: Ssael, Kharvok, EI. Unterstellte: Vorn, Ithil. Einfluss/Abhängigkeiten: Othae als Hüter neben ihr, Kind in anderer Zelle."
+ ],
+ [
+  "Kharvok → Ssael, der Zellensprecher → Sshae → **Vorn** → keine Unterstellten → — → —",
+  "Vorgesetzte: Sshae, Ssael, EI über Kharvok. Unterstellte: keine. Einfluss/Abhängigkeiten: Partnerin in anderer Zelle, tote Briefkästen."
+ ],
+ [
+  "Kharvok → Ssael, der Zellensprecher → Sshae → **Ithil** → keine Unterstellten → — → —",
+  "Vorgesetzte: Sshae, Ssael, EI. Unterstellte: keine. Einfluss/Abhängigkeiten: Othae ist ihr Vater; Neugier auf Menschen."
+ ],
+ [
+  "EI-Stimme → Ssael, der Zellensprecher → Sshae (neben ihm) → **Othae, der Samenwächter** → Ithil (Tochter/Schützling) → Samen und Namen → Zukunft der Zelle",
+  "Kein Befehl, Hüteramt: Über ihm stehen EI und Zellensprecher, neben ihm Sshae. Unterstellte: keine Soldaten, nur Ithil, Samen und Namen der Toten."
+ ],
+ [
+  "Nomadenschiff (Crew) → Solana Reyes, Kapitänin → Schiffsregeln → **Yara Solano** → Noa Solano → keine weiteren → —",
+  "Vorgesetzte: Kapitänin Solana und Schiffscrew. Unterstellte: Noa als Tochter. Einfluss/Abhängigkeiten: Haddad, Omar und Mara entscheiden über Silk und Meldung."
+ ],
+ [
+  "Solana Reyes → Yara Solano → Klinik ohne Namen → **Noa Solano** → keine Unterstellten → — → —",
+  "Keine Befehlskette, Abhängigkeiten: Mutter, Kapitänin und Klinik. Unterstellte: keine. Einfluss: Cube, Silk-Preis, Maras Entscheidung."
+ ],
+ [
+  "Lucia Prado → Jorge Santos, Hafenmeister → Zolldienst Porto Azul → **Rui Almeida** → Ana Almeida und Baby (Familie) → keine Unterstellten → —",
+  "Vorgesetzte: Zolldienst, Jorge, Bürgermeisterin. Unterstellte: keine. Einfluss/Abhängigkeiten: Schulden, Emil Kovac und Käufer über Messenger; Ana und Baby als Druckmittel."
+ ],
+ [
+  "Emil Kovac (Drohung) → Rui Almeida → Selin Yilmaz (Schutz) → **Ana Almeida** → Baby → keine Unterstellten → —",
+  "Keine Befehlskette, Abhängigkeiten: Ruis Schuld, Selins Schutz, Emils Drohung. Unterstellte: nur ihr Baby in Fürsorge. Einfluss: Mara auf Probe."
+ ],
+ [
+  "O-12-Rat → Amara Diallo, Botschafterin → O-12-Dienst → **Claire Vasseur** → Mara Voss (Beobachtete) → keine Unterstellten → —",
+  "Vorgesetzte: O-12-Dienst, Amara, O-12-Rat. Unterstellte: keine; Mara ist Beobachtete, nicht Untergebene. Einfluss: ALEPH-Audit A-12."
+ ],
+ [
+  "Haqqislam-Kliniknetz → Dr. Yasmin al-Rashid → Omar Selim (Silk) → **Dr. Samir Haddad** → Elias Saren (Helfer) → Yara/Noa (Patienten) → Klinik ohne Namen",
+  "Vorgesetzte: Yasmin und Kliniknetz. Unterstellte: Helfer wie Elias, Patienten in Fürsorge. Einfluss/Abhängigkeiten: Omars Silk-Preise, Datenkäufer."
+ ],
+ [
+  "Yu-Jing-Staatssicherheit → Zhou Wei (Schatten) → Familie Zhao (Ehre) → **Mei-Lin Zhao** → Mara Voss (Kundin) → Sshae (Kundin) → Hafennetz",
+  "Vorgesetzte: keine offen; Zhou Wei und Familie wirken als Schatten. Unterstellte: keine, nur Kunden und Informanten. Einfluss: Ehre, Jade-Ohrring, beide Seiten."
+ ],
+ [
+  "Lucia Prado → Dr. Ines Rocha, Klinikleitung → Klinik Porto Azul → **Selin Yilmaz** → Aisha Adeyemi (Station) → Ana Almeida (Patientin) → Zimmer drei",
+  "Vorgesetzte: Ines Rocha und Klinikleitung. Unterstellte: Station mit Aisha, Patienten in Fürsorge. Einfluss/Abhängigkeiten: Mara als alte Liebe, Wartelisten."
+ ],
+ [
+  "Lucia Prado → Dr. Ines Rocha → Selin Yilmaz → **Aisha Adeyemi** → Pflege-Team Nachtdienst → Patienten → Denis Adeyemi (Familie)",
+  "Vorgesetzte: Selin, Ines, Klinikleitung. Unterstellte: Nachtdienst-Team, Patienten in Fürsorge. Einfluss/Abhängigkeiten: Denis' Dienst, Schulden, drei Kinder."
+ ],
+ [
+  "Lina Park (Distanz) → Familie Alvarez → Bäckerei (Arbeit) → **June Alvarez** → keine Unterstellten → — → —",
+  "Keine Befehlskette, Abhängigkeiten: Linas Dienst, Familie und Arbeit bestimmen ihr Warten. Unterstellte: keine. Einfluss: Nachrichten, Brief, Angst."
+ ],
+ [
+  "Dr. Ines Rocha → Klinik/Reha → Mara Voss (Schwester des Patienten) → **Carla Mendes** → Tomas Voss (Patient) → weitere Patienten → —",
+  "Vorgesetzte: keine festen, Klinik und Reha geben Rahmen. Unterstellte: Patienten in Therapie, voran Tomas. Einfluss/Abhängigkeiten: Tomas' Trotz, Maras Rettungswille."
+ ],
+ [
+  "Lucia Prado → Jorge Santos, Hafenmeister → Hafenleitung → **Marta Ilves** → Kranführer → Jonas Feld → Tomas Ribeiro",
+  "Vorgesetzte: Hafenleitung, Jorge, Bürgermeisterin. Unterstellte: keine formal, aber Kranführer und Arbeiter folgen ihrer Stimme. Einfluss: Zeugenliste, Sicherheit."
+ ],
+ [
+  "Lucia Prado → Jorge Santos → Marta Ilves (Sprecherin) → **Paulo Serra** → Tomas Ribeiro → Wasseranlage-Team → Mutter (Fürsorge)",
+  "Vorgesetzte: Jorge und Hafenleitung, Marta als Sprecherin. Unterstellte: Tomas und Anlage-Team fachlich. Einfluss/Abhängigkeiten: Mutter, Pumpen, Klinikwasser."
+ ],
+ [
+  "JSA-Kommando → Yuki Mori, Crewchefin → JSA-Crew → **Aiko Tanabe** → keine Unterstellten → Hafenleute (Zusammenarbeit) → —",
+  "Vorgesetzte: Crewchefin Yuki Mori und JSA-Kommando. Unterstellte: keine. Einfluss/Abhängigkeiten: Ehre der Crew, Respekt der Hafenleute."
+ ],
+ [
+  "Jorge Santos → Marta Ilves → Vorarbeiter → **Jonas Feld** → keine Unterstellten → — → —",
+  "Vorgesetzte: Vorarbeiter, Marta, Jorge. Unterstellte: keine. Einfluss/Abhängigkeiten: Petra Lind und Lina schützen seine Aussage; Angst vor Käufern."
+ ],
+ [
+  "Jorge Santos → Marta Ilves → Paulo Serra → **Tomas Ribeiro** → Hafenkollegen → keine Unterstellten → —",
+  "Vorgesetzte: Paulo, Marta, Jorge. Unterstellte: keine formal, Kollegen hören auf seine Warnung. Einfluss: Wasseranlage, Stolz, Zeugen."
+ ],
+ [
+  "Käufer (namenlos) → Auftraggeber ohne Mahnungen → Schulden → **Emil Kovac** → Rui Almeida (Bote an) → Ana Almeida (Drohung) → keine Unterstellten",
+  "Vorgesetzte: keine offenen, Käufer und Gläubiger steuern ihn. Unterstellte: keine; er trägt Drohungen zu Rui und Ana. Einfluss/Abhängigkeiten: Schulden und Angst."
+ ],
+ [
+  "Dr. Yasmin al-Rashid → Dr. Samir Haddad → Klinik ohne Namen → **Elias Saren** → Patienten (Hilfe) → keine Unterstellten → —",
+  "Vorgesetzte: Haddad und Kliniknetz. Unterstellte: keine. Einfluss/Abhängigkeiten: Behandlung ohne Namen, Schulden, Käufer, gelöschte Akte."
+ ],
+ [
+  "Redaktion/Presse → Lucia Prado (Druck) → Mara Voss (Quelle) → **Petra Lind** → Jonas Feld (Zeuge) → Rafael Couto (Zeuge) → Zeugenliste",
+  "Vorgesetzte: keine festen; Redaktion und Bürgermeisterin üben Druck aus. Unterstellte: keine, Zeugen stehen unter ihrem Schutz. Einfluss: Papier gegen ALEPH-System."
+ ],
+ [
+  "Jorge Santos (Hafen) → Marta Ilves → Dr. Samir Haddad (Klinik) → **Daniel Osei** → Claire Vasseur (Weg) → Mara Voss (Weg) → keine Unterstellten",
+  "Vorgesetzte: Hafen- und Klinikleute je nach Nacht. Unterstellte: keine. Einfluss/Abhängigkeiten: Türen, Regenwege, Geld für Durchlass."
+ ],
+ [
+  "Frühere Hafenprüfung → Jorge Santos → Claire Vasseur / Petra Lind → **Rafael Couto, der Wartende** → keine Unterstellten → Familie (Schutz) → —",
+  "Keine Befehlskette mehr, Abhängigkeiten: frühere Prüfung, Hafenmeister, O-12 und Presse als Zeugnisrahmen. Unterstellte: keine. Einfluss: Pension, Schuld, Familie."
+ ],
+ [
+  "Regierung (Amt) → Generalin Sofia Andrade → PanOceania-Oberkommando → **Oberst Helena Braga** → Hauptmann Esteban Ibarra → Mara Voss → Denis Adeyemi",
+  "Vorgesetzte: Andrade und Regierung. Unterstellte: Ibarra, Mara, Denis. Einfluss/Abhängigkeiten: Lucia Prado in ihrer Stadt, ALEPH-Audit, Ibarras Liste."
+ ],
+ [
+  "Regierung (Amt) → PanOceania-Oberkommando → Generalstab → **Generalin Sofia Andrade** → Oberst Helena Braga → Hauptmann Esteban Ibarra → Mara Voss",
+  "Vorgesetzte: Regierung und Generalstab. Unterstellte: Braga, Ibarra, Mara. Einfluss/Abhängigkeiten: ALEPH-Audit A-12, Gesundheit als Geheimnis."
+ ],
+ [
+  "EI-Stimme → Kharvok → Combined Army → **Ssael, der Zellensprecher** → Sshae → Vorn → Ithil",
+  "Vorgesetzte: EI und Kharvok als Druck. Unterstellte: Sshae, Vorn, Ithil über tote Briefkästen. Einfluss: eine Zelle, die es vielleicht nicht mehr gibt."
+ ],
+ [
+  "EI-Stimme → Combined Army → Morat-Kommando → **Kharvok, Morat-Verbindungsoffizier** → Ssael, der Zellensprecher → Sshae → Vorn",
+  "Vorgesetzte: EI und Combined Army. Unterstellte: Ssael und über ihn Sshaes Zelle als Verbindung, nicht Besitz. Einfluss: Ehre, Verachtung für Heimlichkeit."
+ ],
+ [
+  "O-12-Rat → Human Sphere (Mitglieder) → O-12-Dienst → **Amara Diallo, O-12-Botschafterin** → Claire Vasseur → Mara Voss (beobachtet) → Porto Azul",
+  "Vorgesetzte: O-12-Rat und Mitgliedermächte. Unterstellte: Claire und O-12-Beobachter. Einfluss/Abhängigkeiten: ALEPH, Sanktionen, Zivilisten."
+ ],
+ [
+  "Haqqislam → Kliniknetz → Silk-Markt → **Dr. Yasmin al-Rashid, Kliniknetz-Leitung** → Dr. Samir Haddad → Elias Saren → Patienten ohne Namen",
+  "Vorgesetzte: Haqqislam-Institutionen und Markt. Unterstellte: Haddad, Helfer, Kliniken. Einfluss/Abhängigkeiten: Omar Selims Preise, Wartelisten, Bruder."
+ ],
+ [
+  "Yu Jing → Staatssicherheit → Familie Wei/Zhao → **Zhou Wei, Yu-Jing-Schatten** → Mei-Lin Zhao (beobachtet) → Mara Voss (Kundin) → Hafennetz",
+  "Vorgesetzte: Staatssicherheit und Familie als Ehre. Unterstellte: keine offen; Mei-Lin ist Ziel, nicht Untergebene. Einfluss: Jade-Knopf, mögliche Verhaftung."
+ ],
+ [
+  "Nomadenschiff → Crew → Hafen-Schulden → **Solana Reyes, Nomaden-Kapitänin** → Yara Solano → Noa Solano → Flüchtlinge an Bord",
+  "Vorgesetzte: keine über ihr, Crew und Schulden binden sie. Unterstellte: Crew, Yara als Schutzsuchende, Noa. Einfluss: Treibstoff, Häfen, alte Bekanntschaft."
+ ],
+ [
+  "Wähler von Porto Azul → Stadtrat → PanOceania (Druck) → **Lucia Prado** → Jorge Santos → Dr. Ines Rocha → Hafen und Klinik",
+  "Vorgesetzte: Wähler und Stadtrat, PanO als Druck. Unterstellte: Jorge, städtische Klinik unter Ines, Verwaltung. Einfluss/Abhängigkeiten: Petra Linds Presse, Wahl in einem Jahr."
+ ],
+ [
+  "Lucia Prado → Stadt Porto Azul → Hafenleitung → **Jorge Santos** → Marta Ilves → Paulo Serra → Rui Almeida",
+  "Vorgesetzte: Bürgermeisterin und Stadt. Unterstellte: Marta, Paulo, Rui und Hafenleute. Einfluss/Abhängigkeiten: Ibarras Gefallen, kranke Frau, falsche Ladungen."
+ ],
+ [
+  "Lucia Prado → Stadt/Kliniknetz → Dr. Yasmin al-Rashid (Silk) → **Dr. Ines Rocha** → Selin Yilmaz → Aisha Adeyemi → Tomas Voss (Patient)",
+  "Vorgesetzte: Stadt und Klinikrahmen, Yasmin über Silk. Unterstellte: Selin, Aisha, Klinikteam; Patienten in Fürsorge. Einfluss: Wartelisten, Haddads Klinik ohne Namen."
+ ],
+ [
+  "Ariadna auf Dawn → Ariadna-Kommando → Verbindungskorps → **Fiona MacAllister, Ariadna-Verbindung** → Hund Bracken → Mara Voss (Verbündete) → keine Unterstellten",
+  "Vorgesetzte: Ariadna-Kommando auf Dawn. Unterstellte: keine, nur Hund Bracken als Kamerad. Einfluss/Abhängigkeiten: Stolz, Misstrauen gegen Hypermächte, Bündnis mit Mara."
+ ],
+ [
+  "Tohaa → Tsaelis Volk/Diplomatie → Bündnis gegen EI → **Tsaeli, Tohaa-Verbündete** → keine Unterstellten → Sshae (Feindin/Spiegel) → Mara Voss (Verbündete)",
+  "Vorgesetzte: Tohaa-Diplomatie und eigene Ziele. Unterstellte: keine im Buch. Einfluss/Abhängigkeiten: EI-Verluste, Symbiont, Bündnis ohne gleiche Interessen."
+ ],
+ [
+  "Haqqislam-Händlernetz → Dr. Yasmin al-Rashid → Solana Reyes (Nomadenroute) → **Omar Selim, Silk-Händler** → Dr. Samir Haddad → Yara Solano → Schuldner",
+  "Vorgesetzte: keine festen; Händlernetz, Kliniknetz und Nomadenroute binden ihn. Unterstellte: keine, nur Kunden und Schuldner. Einfluss: Silk-Preis, Gewissen als Kostenstelle."
+ ],
+ [
+  "— → — → — → **EI-Stimme (namenlos, begründet)** → Kharvok → Ssael, der Zellensprecher → Sshae",
+  "Vorgesetzte: keine, oberste Instanz der Combined Army. Unterstellte: Kharvok, Ssael, Sshae und ihre Zelle. Einfluss: Evolution, Aufstieg, Opfer ohne Erklärung."
+ ],
+ [
+  "ALEPH → Human-Sphere-Verwaltung → Audit-System → **ALEPH-Auditinstanz A-12** → Claire Vasseur (geprüft) → Denis Adeyemi (geprüft) → Generalin Sofia Andrade (Auditangst)",
+  "Vorgesetzte: ALEPH und Verwaltung der Human Sphere. Unterstellte: keine Menschen; Claire, Denis und Andrade werden geprüft. Einfluss: Freigaben, Berichte, Tabellen."
+ ]
+]
