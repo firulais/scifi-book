@@ -6,7 +6,7 @@ Stand 2026-12-30.
 
 - [ ] Muse: June in Band 4 PanO §147, 157, 162, 165, 167, 184, 192, 204, 207, 214, 219, 223 neu (klar erwachsen, lange Hose, keine Blume im Haar, nicht Selin ähnlich). Danach einblenden.
 
-- [ ] Missionsbilder Band 4 und 5 (PanO und ALEPH, je 5 Missionen) erstellen lassen (Muse). Bis dahin zeigt die Missionskarte das erste Bild des Akts; danach `_bild` in `tools/aktseite.py` anpassen.
+- [ ] Missionsbilder Band 4 und 5 (10 Stück, je Mission eines) erstellen lassen (Muse, `ANWEISUNG-MUSE-AUFGABEN.md`). Bis dahin zeigt die Missionskarte das erste Bild des Akts; danach `_bild` in `tools/aktseite.py` anpassen.
 
 - [ ] Romane aller Bände auf weitere Zeitangaben gegen NC 72 prüfen (bisher nur Stellen mit „Uprising/Aufstand“).
 - [ ] Alter für Shasvastii, ALEPH-Team und Yara festlegen (Rinaldo).
