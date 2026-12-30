@@ -51,7 +51,7 @@ Quelle: „Infinity: A Narrative Guide of Events“ (Rinaldos Drive), in eigenen
 - Deutsche Fan-Leseliste (O-12 Podcast): Aufstand ca. NC 74, Dritte Offensive ca. NC 75. Inoffiziell. https://o12podcast.substack.com/p/die-definitive-infinity-leseliste
 - Der Klappentext des Buchs sagt dagegen „direkt nach Campaign Paradiso“. https://www.human-sphere.com/Books
 
-Auf der Seite (Entscheidung Rinaldo 30.12.): Unsichere Jahre dürfen mit „vermutlich“ stehen. Japanischer Aufstand: vermutlich NC 74. Dritte Offensive: vermutlich NC 75.
+Auf der Seite (Entscheidung Rinaldo 30.12.): Unsichere Jahre dürfen mit „vermutlich“ stehen. Werte siehe Abschnitt „Jahre“.
 
 **Für die Seite:** Das ist eine Kette aus Menschen, nicht aus Schlachten. Ein Frachter, drei Jugendliche, eine Liste, eine Reporterin, ein Aufstand. Genau so erzählen.
 
@@ -80,10 +80,19 @@ Punkte 1 bis 4 sind Vorschläge. Sie sind noch nicht gegen alle Romanstellen gep
 
 ## Jahre (entschieden am 30.12.)
 
-- Belegte Jahre bis NC 67 ohne Zusatz.
-- Unbelegte mit „vermutlich“, z. B. „vermutlich NC 75“.
-- Ereignisse ohne jeden Anhaltspunkt (Flamestrike, Wotan, B4ckd00r) stehen ohne Jahr, nur in ihrer Reihenfolge.
+Belegte Jahre bis NC 67 aus dem Corebook ohne Zusatz. Danach mit „vermutlich“, nach der Fan-Chronologie von Human Sphere (nur als Suchauszug gesehen, Seite ließ sich nicht öffnen): https://human-sphere.com/Chronology
+
+| Ereignis | Anzeige |
+|---|---|
+| Flamestrike | vermutlich NC 67 |
+| Strikezone Wotan | vermutlich NC 68 |
+| Japanischer Aufstand | vermutlich NC 69 |
+| B4ckd00r | vermutlich NC 69–70 |
+| Dritte Offensive | vermutlich NC 71 |
+
+- **Widerspruch 1:** Eine deutsche Fan-Leseliste nennt NC 74 (Aufstand) und NC 75 (Offensive). Human Sphere passt besser zum Corebook („heute“ = 67), daher Vorrang.
+- **Widerspruch 2:** Human Sphere führt B4ckd00r nach dem Aufstand. Laut Narrative Guide wird die Liste vorher bekannt. Die Reihenfolge folgt dem offiziellen Guide.
 
 ## Offene Frage
 
-- Welches Jahr ist unsere Gegenwart? Vorschlag: „nach NC 75“, ohne genaue Zahl.
+- Welches Jahr ist unsere Gegenwart? Vorschlag: „nach NC 71“, ohne genaue Zahl.
