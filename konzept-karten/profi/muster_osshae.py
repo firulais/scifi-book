@@ -7,7 +7,7 @@ exec(src)
 css+='''.head{border-color:#35c98a}.head small{color:#8ff0c4}.no{color:#35c98a}.tag{border-color:#35c98a;font-size:10.5pt;padding:2mm 3mm}.tag b{font-size:14pt}
 .hex span{color:#8ff0c4}
 .skills{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm;margin-top:1.5mm}.skills div{background:#fff;border-left:1.5mm solid #35c98a;padding:1mm 2mm;font-size:9pt;line-height:1.15}.skills b{display:block;font-size:10pt}
-.w{height:21mm;margin-bottom:1.5mm}.band{margin:2mm 0 1.5mm}.stats{margin-top:2mm}.hero{height:52mm}.hero img{width:52mm;height:52mm}
+.w{height:19.5mm;margin-bottom:1.2mm}.w img{height:17mm}.band{margin:2mm 0 1.5mm}.stats{margin-top:2mm}.hero{height:46mm}.hero img{width:46mm;height:46mm}
 .tile{height:30mm;padding:2mm 2.5mm}.tile .t{font-size:12pt;padding-right:13mm;line-height:1}.tile .t small{display:block;font-size:8.5pt;font-weight:500;color:#46586a;text-transform:none}
 .tile .n{font-size:27pt;margin-top:1mm}.tile .d{font-size:9.5pt}
 .mh{position:absolute;right:1.5mm;top:1mm;width:12mm;height:13.5mm;background:#0c2233;color:#fff;text-align:center;padding-top:2.2mm;clip-path:polygon(50% 0,100% 22%,100% 78%,50% 100%,0 78%,0 22%);font-size:12pt;font-weight:900;line-height:1}.mh i{display:block;font-style:normal;font-size:6.5pt;color:#8ff0c4;font-weight:600}
@@ -25,11 +25,11 @@ G,R,T,V,O,Gr='#1b8f55','#c62f2f','#0b7fa8','#7a50b0','#a85a12','#64727f'
 c1='<section class="card">'+head('Osshae','Shasvastii · Noctifer · LI','1/3')+f'''<div class="hero"><img src="{img('osshae-ausweis.webp',900)}"><div class="role">
 <div class="tag"><b>Der Schatten</b>Warte. Ein sicherer Schuss.</div><div class="tag"><b>Getarnt starten</b>Als Marker oder versteckt.</div><div class="tag"><b>Licht schmerzt</b>Geduld ist auch eine Waffe.</div></div></div><div class="stats">'''+''.join(f'<div class="hex"><span>{a}</span><b>{b}</b><span>{d}</span></div>' for a,b,d in [('MOV','4-4','Inch'),('BS','12','Schuss'),('PH','10','Körper'),('WIP','13','Kopf'),('ARM','1','Panzer')])+'''</div>
 <div class="minor"><span>CC <b>15</b></span><span>BTS <b>3</b></span><span>VITA <b>1</b></span><span>S <b>2</b></span><span>30 Pkt · 1,5 SWC</span></div>
-<div class="skills"><div><b>Camouflage</b>Marker: erst entdecken, dann beschießen.</div><div><b>Mimetism</b>Feind zielt und entdeckt mit Abzug.</div><div><b>X-Visor</b>Abzüge für Entfernung kleiner, unten eingerechnet.</div><div><b>Stealth</b>Bewegen: Reaktion nur, wer ihn sieht.</div><div><b>Dogged</b>Bewusstlos? Bis Zugende weiter handeln.</div><div><b>Courage</b>Nervenprobe darf automatisch gelingen.</div></div>
+<div class="skills"><div><b>Camouflage</b>Marker: erst entdecken, dann beschießen.</div><div><b>Mimetism −6</b>Feind zielt und entdeckt mit −6.</div><div><b>Surprise Attack −3</b>Angriff aus Marker: Ziel würfelt −3.</div><div><b>X-Visor</b>Abzüge für Entfernung kleiner, unten eingerechnet.</div><div><b>Stealth</b>Bewegen: Reaktion nur, wer ihn sieht.</div><div><b>Dogged</b>Bewusstlos? Bis Zugende weiter handeln.</div><div><b>Courage</b>Nervenprobe darf automatisch gelingen.</div><div><b>Shasvastii</b>Bewusstlos: darf zum Embryo werden.</div></div>
 <div class="band">Würfle diese Zahl oder weniger · W20</div>'''+\
 weap('waffe-missile-launcher.webp','Missile Launcher · 1 Würfel',[('y',1,'12','0–8″'),('y',2,'12','8–24″'),('g',2,'15','24–40″'),('y',3,'12','40–96″')])+\
 weap('waffe-assault-pistol.webp','Assault Pistol · 4 Würfel',[('g',1,'15','0–8″'),('y',1,'12','8–16″'),('o',1,'9','16–24″'),('x',5,'✕','weiter')])+\
-'<div class="minor"><span>Ziel in Deckung: <b>−3</b></span><span>Ziel rettet: ML PS 6 + halbe ARM, 3× · Pistole PS 7 + ARM</span></div></section>'
+'<div class="minor"><span>Ziel in Deckung: <b>−3</b></span><span>Ziel rettet: ML PS 6 + halbe ARM, 3× · Pistole PS 7 + ARM</span></div><div class="minor" style="font-size:8pt;margin:0"><span>Werte: Infinity Army 7.3.0, geprüft 29.12.2026</span></div></section>'
 ML='waffe-missile-launcher.webp';AP='waffe-assault-pistol.webp'
 c2='<section class="card">'+head('Dein Zug','Osshae · 2 kurze oder 1 lange Aktion','2/3')+'<div class="flow"><span>Order</span><span>Aktion 1</span><span class="f">ARO</span><span>Aktion 2</span></div><div class="grid">'+\
 tile('move','Bewegen','Move','#1b8f55','4″','auch als Marker',('MOV','4-4'))+\
