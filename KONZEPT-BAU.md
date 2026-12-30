@@ -18,7 +18,7 @@ Stand 2026-12-30. Vorgabe Rinaldo: Ausgangspunkt sind immer die `.md`-Dateien de
 | 2 | md | md | md (Charakterbuch) | vorhanden |
 | 3 | md | md | md (Charakterbuch) | vorhanden |
 | 4 PanO/ALEPH | md | md | md (`band4/FIGUREN.md`) | fehlt im Repo |
-| 5 PanO/ALEPH | md | **keine md** | **keine md** | fehlt im Repo |
+| 5 PanO/ALEPH | md | **keine md im Repo** | **keine md im Repo** | fehlt im Repo |
 
 Weitere Lücken:
 
@@ -41,7 +41,7 @@ Ein gemeinsamer Leser für die `.md`, danach drei Ausgaben: Web, PDF, Hörbuch. 
 
 ## Reihenfolge
 
-1. Band 5: Missionsbuch und Figuren aus den veröffentlichten Seiten in `.md` zurückholen.
+1. Band 5: Muse lädt die lokalen Quellen hoch. Nur was fehlt, aus den Seiten zurückholen.
 2. Ein Web-Generator für alle Bände, Stand der Live-Seite. Ergebnis Seite für Seite mit heute vergleichen.
 3. PDF aus demselben Leser.
 4. Hörbuch: nur Abschnitte neu vertonen, deren Text sich geändert hat.
