@@ -1,6 +1,8 @@
 # Open or Burn / Paper Flag / Two Lieutenants / No Orders / The Licence — Charakterbuch
 
-Band 1 bis Band 5 · 178 Charaktere · Beschreibung, Referenzbild und Stimmungsbild
+Band 1 bis Band 5 · 201 Charaktere · Beschreibung, Referenzbild und Stimmungsbild
+
+Gegenseiten eingearbeitet (GX.01, 2026-12-30): Band 2 „No Return Address“ (Shindenbutai, Erzählerin Rin Hoshino) und Band 3 „The Fifteenth“ (Nomads, Erzähler Lucia Ferrer und Tobias Rehn). Mara, Denis und Lina erscheinen dort nur von außen. Dmitri Kholod bekommt bewusst kein eigenes Blatt: Er ist Stimme, Akte und Anrufe, keine Figur. Für die neuen Blätter 179–201 stehen Prompt-Profile bereit; ihre Bilder folgen in GX.02.
 
 Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. Alle Figuren erfunden, Bilder generiert, keine offiziellen Logos oder Artworks.
 
@@ -77,7 +79,8 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 69. Vera Antonova
 70. Anselm Vogt
 71. Céleste Arnaud
-{. Inês Carvalho
+72. Ruth Kaminski — Nomads · Moderatorin, MULTI Sniper, Gruppe 3 allein
+73. Inês Carvalho
 74. Pip (Fugazi Dronbot)
 75. Mule (Fugazi Dronbot)
 76. Echo (Mulebot)
@@ -180,11 +183,32 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 173. Prisha Nair — ALEPH SSS · Ärztin/Ingenieurin
 174. DAK-7 „Sieben“ — ALEPH SSS · Kampf-Remote
 175. Milo Ferreira — ALEPH SSS · Deva-Verbindungsoffizier
-176. Pater Anselm Riva — Kirche · Beobachter und Arzt
-177. Vera Lindqvist — PanOceania · Hauptmannin, Garde-Ausbilderin
-178. Noemi Sartor — Lizenzarchiv · Archivarin, Auto-Player
-179. Caspar Vane — Lizenzmarkt · Händler, Auto-Player
-180. Elias Brandt — Garde · Rekrut
+176. Elias Brandt — Garde · Rekrut
+177. Noemi Sartor — Lizenzarchiv · Archivarin, Auto-Player
+178. Caspar Vane — Lizenzmarkt · Händler, Auto-Player
+179. Akiko Iwata — Shinju · Siedlerin, übernimmt Feld, Brunnen und Unterschrift
+180. Sora Iwata — Shinju · Enkel, Kind an der Tafel der Genannten
+181. Goro — Shinju · Nachbar und Go-Spieler
+182. Aiko Serizawa — JSA/Shindenbutai · Raiden, gefallen, Name auf der Tafel
+183. Jiro Takamine — JSA/Shindenbutai · Veteran, gefallen in Akt 3
+184. Genji Arai — JSA/Shindenbutai · Senku, gefallen, Stiefel werden weiter geputzt
+185. Haru Ishida — JSA/Shindenbutai · Senku-Fahrer, 23
+186. Kenji Aoyama — JSA/Shindenbutai · junger Senku, 19
+187. Marta Brenner — Shinju · Siedlerin, Familie Brenner
+188. Emre — Shinju · krankes Kind, Sanitätswagen statt Shohei
+189. Satoshi Endo — Shinju · Wartungstechniker, Verkäufer von Knappheit
+190. Viktor Orlov — Söldner · erschoss Shohei Iwata
+191. Silas Vane — Auftraggeber im Schatten · bezahlte Viktor Orlov
+192. Nina — Nomads · Tochter von Lucia Ferrer und Bruno Salas, 11
+193. Alba — Nomads · Tochter von Carmen Ruiz, 10
+194. Sandro Vey — Nomads · gefeuerter Wartungstechniker, nicht an Bord
+195. Frau Alvarez — Nomads · Mutter von Zwillingen, Sektion C
+196. Funmi Okafor — Nomads · Nadias Mutter, Cube und ungehörte Nachricht
+197. Pavel Orlov — gefallen · Anselm Vogt schoss zu schnell, Tochter Mila lebt
+198. Die Juristin — Tunguska-Audit-Team · Auto-Player Band 3, Mission 4/5
+199. Jonas Reber — Tunguska-Audit-Team · Sicherheit, Auto-Player
+200. Piotr Lan — Tunguska-Audit-Team · Techniker mit Scanner, Auto-Player
+201. S. Marek — Tunguska-Audit-Team · Scharfschütze, Warnschuss streifte Nadia
 
 ## 1. Mara Voss
 
@@ -1868,6 +1892,8 @@ Vorgesetzte: keine über ihr, Crew und Schulden binden sie. Unterstellte: Crew, 
 
 **Roman: Two Lieutenants:** Was nicht im Roman steht: Solana wusste von Marios Liste, bevor Elena sie abschickte, und schwieg, weil ein Kapitän, der alles weiß, alles verantworten muss. Als Mara an Bord kam, gab Solana ihr eine Kabine mit Blick auf die Messe statt auf die Sterne: „Damit Sie sehen, wen Sie lesen.“ Kontakte: Pablo ist Neffe und Unterstellter, Stolz und Falle; Mario ist der Quartiermeister, den sie deckt und verflucht; Elena ist die Macht ohne Rang, die Solana nie befiehlt und immer hört.
 
+**Gegenseite Band 3 „The Fifteenth“:** Solana ist Kapitänin der *La Vuelta* und Pablos Tante; auf ihrem Schiff gibt es keinen Gerichtssaal. Sie meldet das Audit-Team an — Juristin, Jonas Reber, Piotr Lan, Marek — und hält das Schiff als Zuhause gegen jede Liste, die es zum Beweisstück machen will.
+
 **Zeitlinie:** Generation nach Wotan: B4ckd00r und Treason kennt sie aus Schiffsakten und Warnungen der Älteren, Sandtrap ist Gegenwart. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
 **Freizeit:** Solana Reyes lebt Freizeit auf der Brücke und in der Messe: Karten mit der Crew, Musik, Geschichten, Tanzen, wenn ein Hafen sicher ist. Ihr Kreis ist die Crew — Kollegen und Familie in einem. Hobby: alte Sternkarten und Rum, den sie teilt statt hortet. Kleidung: bunter Kapitänsmantel immer, darunter was gerade sauber ist.
@@ -2235,6 +2261,8 @@ Vorgesetzte: Kaiserhof und JSA-Generalstab; Kenjiro Sato und die Hatamoto-Wache 
 
 **Roman: Paper Flag:** Tanabe empfängt Mara Voss auf Shinju nicht als Verbündete, sondern als Frage: ob PanOceania die Shindenbutai als Staat ernst nimmt oder nur als Problem verwaltet. Beim ersten gemeinsamen Konvoi stirbt je ein Mensch auf beiden Seiten, und dass Mara beide Namen ausspricht, trägt Tanabe ihr nach und rechnet es ihr an — beides. Das Yu-Jing-Angebot, das über Mei-Lin Zhaos Kanäle kommt, liest sie als Kauf, Vivian Cross' Höflichkeit als Verfahren, Claires Warnung als zu spät. In der Sandtrap-Falle trägt ihre zweite Sicht den Akt: Sie muss wählen, ob die Namensliste der Anerkennung wichtiger ist als die Menschen, die darauf fehlen. Reiko notiert auch das.
 
+**Gegenseite Band 2 „No Return Address“:** Tanabe ist das Zentrum, um das Rin Hoshino kreist. Sie schreibt im Voraus für jeden ihrer Leute das Blatt mit seinem Namen, auch für sich; die fehlerhaften verbrennt sie. Am Ende gelingt ihr ein vollkommenes Blatt: Rins. Sie verbrennt es — ob Schutz, Urteil oder Freigabe, bleibt Rins unbeantwortete Frage. Im Anerkennungsprotokoll steht Tanabe; Yuna, Rin, Akiko, Reiko und alle Toten fehlen darin.
+
 **Zeitlinie:** Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
 **Freizeit:** Kalligrafie mit echtem Pinsel, allein, nachts, wenn die Kaserne schläft. Fehlerhafte Zeichen verbrennt sie in einer kleinen Schale, ohne Zeugen, ohne Eile. Sie trifft niemanden privat; Hana Fujiwara trinkt manchmal Tee mit ihr, und beide nennen es Dienstbesprechung. Hobby ist das Zeichen, nicht die Kunst: ein Strich, der sitzt, oder Feuer. Kleidung: dunkler, schlichter Dienstanzug auch außer Dienst, Haar streng gebunden; nur die Tinte an den Fingern verrät, dass sie ein Leben hat.
@@ -2274,6 +2302,8 @@ Vorgesetzte: Kaiserhof und JSA-Generalstab; Kenjiro Sato und die Hatamoto-Wache 
 Vorgesetzte: Tanabe. Unterstellte: sein Senku-Trupp, Shohei als Reservist. Einfluss/Abhängigkeiten: Familie auf Shinju, Wasser, die Frage, ob seine Kinder Staatsbürger oder Flüchtlinge werden.
 
 **Roman: Paper Flag:** Mori führt den Senku-Trupp beim gemeinsamen Konvoi mit Mara, Denis und Lina und ist der Erste, der einen pan-ozeanischen Toten beim Namen nennt, weil Mara es vorgemacht hat und er es nicht schlechter machen will. Noah Bennett bringt seine Leute zurück — nicht alle —, und Mori zählt nach, wie er Rationen zählt. In der Sandtrap-Falle steht sein Beet hinter der Kaserne für alles, was er verteidigt, und Shoheis Feld für alles, was er nicht retten kann. Ob seine Kinder auf der Namensliste der Anerkennung stehen, entscheidet sich in einem Raum, den er nie betritt; Claire Vasseur schreibt den Bericht darüber.
+
+**Gegenseite Band 2 „No Return Address“:** Daichi putzt um vier Uhr morgens Stiefel, auch die des toten Genji Arai. Seine Kinder fragen im Videoanruf, ob Papa mit den PanO-Leuten fährt. Ob die Stimme des Kaisers echt ist, könnte er prüfen — und schaltet das Gerät ab. Im Anerkennungsprotokoll steht sein Name; das sagt nichts darüber, wen er vermisst.
 
 **Zeitlinie:** Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
@@ -2315,6 +2345,8 @@ Vorgesetzte: Tanabe. Unterstellte: junge Raiden, indirekt Rin. Einfluss/Abhängi
 
 **Roman: Paper Flag:** Yuna trifft Mara im Veteranenlager, wo alte Narben als Pflicht verkauft werden und Reiko Amamiya einen Verräter erfindet, den Yuna fast glaubt, weil Glauben leichter ist als Erinnern. Lina Park sieht in ihr, was aus Mut werden kann; Rin Hoshino sieht eine Heldin und übersieht den Menschen, bis Yuna sie trägt statt umgekehrt. In der Sandtrap-Falle läuft Yuna wieder — oder nicht —, und Hana Fujiwara entscheidet über ihre Wunde nach Wunde, nicht nach Dienstgrad. Das ist mehr Gnade, als Yuna sich selbst gibt.
 
+**Gegenseite Band 2 „No Return Address“:** Yuna lief einmal nicht, als Aiko Serizawa lief und starb. Im Veteranenlager sagt sie das öffentlich und dazu, dass sie trinkt und darüber lügt. Anerkennung braucht sie nicht vom Kaiserhof, sondern von den Namen auf der Liste — im Anerkennungsprotokoll fehlt ausgerechnet ihr Name.
+
 **Zeitlinie:** Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
 **Freizeit:** Motorrad in der Wüste, allein, ohne Helm, gegen jede Vorschrift, bis der Wind lauter ist als die Tafel mit dem Namen. Sie trifft niemanden; die jungen Raiden lädt sie nie ein, weil sie weiß, was sie in ihr sehen. Hobby ist Geschwindigkeit als Vergessen. Kleidung: Lederjacke über Dienstshirt, Staub in den Haaren, das Namensschild in der Innentasche — auch in der Freizeit, gerade dann.
@@ -2354,6 +2386,8 @@ Vorgesetzte: Tanabe. Unterstellte: junge Raiden, indirekt Rin. Einfluss/Abhängi
 Vorgesetzte: Mori, über ihm Tanabe. Unterstellte: keine Soldaten, nur Familie und Feld. Einfluss/Abhängigkeiten: Wasserrechte, Siedler, der Bruder, der verkaufte.
 
 **Roman: Paper Flag:** Shoheis Feld und sein Wasser werden zum Maßstab, an dem sich Konvoi, Zeremonie und Namensliste messen lassen müssen: Mara Voss trinkt bei ihm Tee in der Wüste und versteht, dass Anerkennung für ihn heißt, dass seine Tochter nicht als Flüchtling gilt. Reiko Amamiya verdächtigt ihn, weil er Siedler versorgt, die nicht auf Listen stehen; Denis Adeyemi findet seinen Namen in einer Rechnung, in der er nichts zu suchen hat. In der Sandtrap-Falle verteidigt Shohei nicht die Flagge, sondern den Brunnen — und rettet damit mehr Namen, als die Zeremonie je ausgesprochen hat.
+
+**Gegenseite Band 2 „No Return Address“:** Shohei trug all die Jahre den namenlosen Feldpostbrief aus dem Uprising, adressiert „An die von drüben, die unsere Namen ausspricht“, und gab den Sack an Rin weiter, ohne zu sagen, welcher Brief der alte ist. In Akt 4 stirbt er im Amami-Tal, erschossen vom Söldner Viktor Orlov, bezahlt über Silas Vane, Befehl: eine Aufnahme erzeugen. Er stand zwischen einem falschen Konvoi mit JSA-Markierungen und Siedlern, die Wasser wollten. In jeder Ausgangsstufe steht er auf der Tafel der Genannten.
 
 **Zeitlinie:** Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
@@ -2395,6 +2429,8 @@ Vorgesetzte: Tanabe und Yuna. Unterstellte: niemand, noch. Einfluss/Abhängigkei
 
 **Roman: Paper Flag:** Rin meldet den Hinterhalt auf den gemeinsamen Konvoi ehrlich und zu spät zugleich und hört Mara Voss beide Toten beim Namen nennen — für Rin ist das Stärke, wo Reiko Amamiya Schwäche notiert. Mit Lina Park verbindet sie, was keine Zeremonie schafft: zwei junge Frauen, die dazugehören wollen und dafür lügen, June gegenüber die eine, der Freundin gegenüber die andere. Noah Bennett, der unsichtbar sein kann, ist für die Aufklärerin Rivale und Lehre. Am Ende trägt Rin Namen in ihre Karte ein statt Höhenlinien, auch japanische, auch pan-ozeanische.
 
+**Gegenseite Band 2 „No Return Address“:** Rin ist die Erzählerin der Gegenseite. Sie erbt die Feldpost eines Staates, den niemand anerkennt: Ihre Marken gelten nirgends, die Briefe werden trotzdem ausgetragen — zu Fuß, zu Lebenden und zu Gräbern. Mara Voss sieht sie nur von außen und hält sie lange für die falsche Empfängerin des namenlosen Briefs, bis Mara Namen ausspricht, die niemand ihr gegeben hat. Im Anerkennungsprotokoll fehlt Rins Name.
+
 **Zeitlinie:** Den Uprising vor drei Jahren aus der Ferne erlebt: über Familie, Küchentisch und Nachrichten; Shinju und Sandtrap sind die eigene Gegenwart. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
 **Freizeit:** Maya-Idolmusik, heimlich, tanzt im Zelt, wenn keiner sieht, mit Karten an der Wand als Publikum. Sie trifft Lina, wenn es der Dienst erlaubt, und sonst niemanden, weil alle anderen Rang oder Mythos sind. Hobby ist Tanzen gegen die Stille der Wüste. Kleidung: weites Shirt, kurze Hose, Kopfhörer wie ein Helm; die Nokizaru-Ausrüstung liegt daneben und wartet, dass sie erwachsen wird.
@@ -2434,6 +2470,8 @@ Vorgesetzte: Tanabe und Yuna. Unterstellte: niemand, noch. Einfluss/Abhängigkei
 Vorgesetzte: Kaiserhof und Hatamoto-Kommando, neben Tanabe statt unter ihr. Unterstellte: die Wache. Einfluss/Abhängigkeiten: Zeremonie, Gästeliste, alles, was er sieht und nicht sagt.
 
 **Roman: Paper Flag:** Kenjiro steht bei der Zeremonie zur Anerkennung hinter der Flagge aus Papier und sieht alles: Claire Vasseurs zu späte Warnung, Vivian Cross' Höflichkeit, Reiko Amamiyas Blick auf Mara, den Namen auf der Gästeliste, der nicht hätte fehlen dürfen. Er sagt fast nichts — fast. Mara Voss bekommt von ihm eine Tasse Tee in der Wüste, exakt serviert, und versteht erst später, dass das seine Aussage war. In der Sandtrap-Falle ist sein Schweigen ein Plan unter dreien, und keiner kennt ihn ganz.
+
+**Gegenseite Band 2 „No Return Address“:** Kenjiro steht auf der Anerkennungsliste, weil ein Kaiserhof ohne Wache auf dem Foto unvollständig wirkt, und serviert Tee für Gäste, die er sich aussucht. Im Protokoll steht sein Name — neben Tanabe, Cross, Daichi und Hana, und über allen, die fehlen.
 
 **Zeitlinie:** Den Uprising vor drei Jahren aus der Ferne erlebt: über Familie, Küchentisch und Nachrichten; Shinju und Sandtrap sind die eigene Gegenwart. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
@@ -2475,6 +2513,8 @@ Vorgesetzte: Kempeitai-Zentrale; neben Tanabe, nicht unter ihr. Unterstellte: In
 
 **Roman: Paper Flag:** Reiko notiert Maras ausgesprochene Namen als Schwäche, Shoheis Wasser als Verdacht und Yuna Kisaragis Trinken als Akte. Im Veteranenlager erfindet sie einen Verräter und verkauft ihn als Pflicht, bis Denis Adeyemis Rechnung und Claires Bericht Lücken in ihre Geschichte reißen — indirekt, über Daten, die A-12 ebenfalls liest. Sie findet auch einen echten Faden: Das Yu-Jing-Angebot über Mei-Lin Zhao ist real, nur der Verräter ist es nicht. Am Ende geht ihre Akte über Mara nach oben, Richtung Kaiserhof und Kempeitai-Zentrale. Was darin steht, entscheidet Band 3.
 
+**Gegenseite Band 2 „No Return Address“:** Reiko will Shohei Iwata als angeblichen Wasserverkäufer festnehmen und braucht Mara als pan-ozeanische Zeugin; die Anhörung im Kreis gibt Shohei frei, und Sota Nakamuras Namen schreibt sie an den Rand der Partitur, nicht in die Akte. Nach Akt 4 bleibt sie im Dienst unter Tanabes Aufsicht und muss ihren Köder und jeden Befehl dazu schriftlich offenlegen. Ihre versiegelte Akte über Mara geht nach oben, erster Satz: *Sie spricht die Namen der Toten aus, beider Seiten.* Auto-Player in Mission 3, nicht in den Spielerlisten.
+
 **Zeitlinie:** Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
 **Freizeit:** Opernaufnahmen, allein, Partituren mit Bleistift, jede Stimme markiert wie eine Aussage. Sie trifft niemanden; die versetzte Kollegin bekommt Antworten so höflich wie Verhöre. Hobby ist Zuhören, ohne zu melden. Kleidung: dunkle, makellose Zivilkleidung auch außer Dienst, Bleistift hinter dem Ohr statt Waffe an der Hüfte — die Akte trägt sie im Kopf.
@@ -2515,6 +2555,8 @@ Vorgesetzte: Tanabe. Unterstellte: Sanitäter. Einfluss/Abhängigkeiten: Silk-Kn
 
 **Roman: Paper Flag:** Hana behandelt nach dem Konvoi-Hinterhalt Verwundete beider Seiten und hört Mara Voss die Toten beim Namen nennen, während sie selbst die Lebenden nach Wunden sortiert — zwei Ethiken, ein Zelt. Tomas Voss' knapper werdende Dosis kennt sie nur aus Maras Schweigen und Selin Yilmaz' fernem Schatten; Silk ist auch auf Shinju knapp, nur ehrlicher verteilt. Yuna Kisaragis Wunde entscheidet sie nach Wunde, nicht nach Dienstgrad, und korrigiert damit ihren alten Fehler, ohne ihn zu beichten. Shohei Iwatas Wasser rettet in ihrem Lazarett mehr Leben als die Zeremonie.
 
+**Gegenseite Band 2 „No Return Address“:** Hana will, dass Verwundete Namen haben, bevor sie Fälle werden. In Akt 4 ist sie mit dem kranken Emre unterwegs; der Sanitätswagen rettet das Kind statt Shohei — die Rechnung stimmt und ist trotzdem falsch. Im Anerkennungsprotokoll steht ihr Name.
+
 **Zeitlinie:** Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
 **Freizeit:** Garten auf dem Lazarettdach, Kräuter statt Blumen, weil Schönheit auf Shinju einen Nutzen haben muss. Sie trifft Tanabe zum Tee und nennt es Dienstbesprechung, Sanitäter zum Essen und nennt es Schichtplan. Hobby ist Wachsenlassen über den Verwundeten. Kleidung: Arztkittel auch auf dem Dach, Ärmel hoch, Erde an den Händen statt Blut — an guten Tagen.
@@ -2554,6 +2596,8 @@ Vorgesetzte: Tanabe. Unterstellte: Sanitäter. Einfluss/Abhängigkeiten: Silk-Kn
 Vorgesetzte: Kestrel-Kommando; Ibarra wirkt aus der Ferne daneben. Unterstellte: Mara, Denis, Lina, Noah. Einfluss/Abhängigkeiten: Anerkennungspolitik, Schlagzeilen, die sie verhindert.
 
 **Roman: Paper Flag:** Cross empfängt Mara auf Shinju mit Ehre, die wie Strafe aussieht, und schickt sie in den gemeinsamen Konvoi mit Tanabes Shindenbutai, weil eine pan-ozeanische Leutnantin, die Namen ausspricht, billiger ist als ein Bataillon. Bei der Zeremonie lächelt sie über die Gästeliste, während Denis die Rechnung dahinter findet und Claire zu spät warnt. In der Sandtrap-Falle ist ihr Plan einer von dreien, und keiner ist ganz. Am Ende hält sie Wort — gegenüber wem, entscheidet, ob die Namensliste Anerkennung ist oder Papier. Reikos Akte über Mara liest sie nicht. Das sagt sie jedenfalls.
+
+**Gegenseite Band 2 „No Return Address“:** Cross erscheint nur von außen, als Befehl, Stimme und Unterschrift. Ob die Stimme, die Cross zu sein schien, Cross, ihr Stab oder Silas Vanes Erfindung war, bleibt ungeklärt. Im Anerkennungsprotokoll steht ihr Name; die fehlenden Namen stehen daneben, auch wenn das Protokoll sie nicht druckt.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Neue Sektor-Armee im Sandtrap-Rahmen auf Shinju; ihre Linie kreuzt in Band 2 die Shindenbutai und Mara, die befohlen kommt, nicht eingeladen.
 
@@ -2671,6 +2715,8 @@ ihn aus Quartierbuch, Liste und den Gesichtern der anderen. Denis erkennt
 in Marios Papierbuch sein eigenes Notizbuch wieder — und hasst die
 Ähnlichkeit.
 
+**Gegenseite Band 3 „The Fifteenth“:** Mario ist die fünfzehnte Person: sieben Punkte, unbewaffneter Quartiermeister. Er strich sich selbst, bezahlte die Schulden der vierzehn und verschwand — nicht tot bestätigt: Cube-Signal tot, Körper weg, Becher warm, Quartierbuch offen. Zwei Lieutenants, weil er keinem allein traute: Lucia sollte die Menschen führen, Tobias den Abbruch befehlen dürfen. Er erscheint nur in Quartierbuch, Becher, Uniform, Schulden und fremden Sätzen; kein Auftritt erklärt ihn.
+
 **Zeitlinie:** Wotan-Generation: Tore, Daten und Verrat als erlebte Geschichte der Nomads, nicht als Erzählung. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
 **Freizeit:** Karten mit Ruth und zwei alten Maschinisten, bei denen er
@@ -2750,6 +2796,8 @@ an Bord und die letzte Suppe vor dem Audit. Lina lernt bei ihr, dass
 „kein Rang“ nicht „keine Macht“ heißt. Denis isst bei ihr wie bei Aisha und
 ruft danach zu Hause an.
 
+**Gegenseite Band 3 „The Fifteenth“:** Elena ist keine Erzählerin und trotzdem die Entscheidung. Sie schickte die Liste über Yara an Mara und stellt ihr Marios Teller hin: „Iss. Das ist Marios Platz.“ Am Ende sind es sechzehn Namen — die vierzehn plus Mario plus Elena —, Noa daneben, und Elena entscheidet in der Küche mit, nicht in der Messe. Dritter Schlüssel am Datenkern, Hand an Hand mit Lucia und Tobias.
+
 **Zeitlinie:** Wotan-Generation: Tore, Daten und Verrat als erlebte Geschichte der Nomads, nicht als Erzählung. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
 **Freizeit:** Freizeit ist bei Elena die Stunde nach dem Abendessen, wenn die
@@ -2827,6 +2875,8 @@ hatte: „isst zu wenig“. Sie weinte in der Waffenkammer und schoss danach die
 beste Serie des Jahres. Kontakte: Mara ist für sie zuerst PanO und damit
 Verdacht, später die Frau, die Ninas Namen richtig ausspricht. Mit Lina
 streitet sie über Mut, mit Denis über Papier.
+
+**Gegenseite Band 3 „The Fifteenth“:** Lucia ist eine der zwei Erzählerstimmen, Gruppe 1, Corregidor, Herz. Sie führt über Essen und Namen; ihre Angst ist, ihre Leute wie eine Liste zu führen, sobald es ernst wird. Tochter Nina, elf, ist an Bord, ihr Ex-Mann Bruno in ihrer eigenen Gruppe. Mit Tobias und Elena öffnet sie den Datenkern; am Ende unterschreiben beide Lieutenants denselben Befehl.
 
 **Zeitlinie:** Generation nach Wotan: B4ckd00r und Treason kennt sie aus Schiffsakten und Warnungen der Älteren, Sandtrap ist Gegenwart. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
@@ -2980,6 +3030,8 @@ sagt sie gar nichts und hasst sich dafür bis zum Abendessen. Kontakte: Lina
 ist fast ihr Alter und ihre Freundin auf Zeit; beide tun so, als wäre das
 normal. Mara hört ihr Lachen einmal aufhören und versteht mehr als aus jedem
 Bericht.
+
+**Gegenseite Band 3 „The Fifteenth“:** Nadias Mutter Funmi Okafor liegt tot im Cube, ihre Sprachnachricht ist ungehört und wird in der Ausgangsstufe Vorschrift als Beweismittel versiegelt, in Preis gehört sie Nadia und bleibt ungehört. In Akt 4 streift Mareks Warnschuss Nadia am Arm, als Anselm sich bewegt, um ihr Platz zu machen, während sie Kinder aus dem Korridor zieht.
 
 **Zeitlinie:** Generation nach Wotan: B4ckd00r und Treason kennt sie aus Schiffsakten und Warnungen der Älteren, Sandtrap ist Gegenwart. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
@@ -3369,6 +3421,8 @@ wirklich geben würde, wenn Lucia weitergeht. Er sagt: „Fragen Sie mich, wenn
 es so weit ist.“ Sie respektiert die Antwort und hasst sie. Denis zeigt ihm
 sein Papierbuch; Tobias zeigt ihm die Ränder seines Gebetbuchs.
 
+**Gegenseite Band 3 „The Fifteenth“:** Tobias ist die zweite Erzählerstimme, Gruppe 2, Bakunin, Gewissen. Er trägt den Abbruch-Befehl und weiß nicht, ob Mario ihn damit geehrt oder benutzt hat; seine Angst ist, dass Abbrechen nur die höfliche Form von Wegsehen ist. Glaube ohne Kirche, Ex von Miriam Kade. Mit Lucia und Elena öffnet er den Datenkern.
+
 **Zeitlinie:** Generation nach Wotan: B4ckd00r und Treason kennt sie aus Schiffsakten und Warnungen der Älteren, Sandtrap ist Gegenwart. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
 **Freizeit:** Geht nachts die Decks ab, wenn das Schiff schläft, und kennt
@@ -3675,6 +3729,8 @@ wissen, und er senkt die Waffe, bevor sie es merkt. Später sagt er es ihr.
 Sie dankt ihm. Er sagt: „Danken Sie Tobias, er hätte abgebrochen.“ Mit Denis
 spricht er über Töchter und Söhne, die warten.
 
+**Gegenseite Band 3 „The Fifteenth“:** Anselm schoss früher zu schnell; Pavel Orlov starb, dessen Tochter Mila lebt. In Akt 4 wartet er in seiner Nische vor der Kapelle, Mk12 gesenkt, Hände sichtbar — der Schuss, der nicht fällt, ist seiner. Marek schießt stattdessen den Warnschuss, der Nadia streift, weil Anselm einem Menschen Platz machte statt einem Ziel.
+
 **Zeitlinie:** Generation nach Wotan: B4ckd00r und Treason kennt sie aus Schiffsakten und Warnungen der Älteren, Sandtrap ist Gegenwart. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
 **Freizeit:** Schach mit Ilya, das keiner gewinnt, Tee in der Kapelle,
@@ -3833,6 +3889,8 @@ werden. Anselm wartet.“ Für Mario schrieb sie nur: „fehlt“. Für Elena:
 ihr auf dem Beobachtungsdeck und lernt, dass eine Liste auch eine
 Gedenkliste sein kann, bevor jemand stirbt. Denis zeigt sie sein Papierbuch;
 Ruth sagt: „Gut. Papier lügt langsamer.“
+
+**Gegenseite Band 3 „The Fifteenth“:** Ruth allein in Gruppe 3 ist kein Fehler der Liste, sondern ihre Position — und ihre Einsamkeit. Marios Vertraute, Älteste an Bord, Witwe; sie sieht durchs Zielfernrohr Menschen statt Ziele. In Akt 5 kommt sie von ihrer Position herunter und setzt sich zu allen. Allein war lange genug.
 
 **Zeitlinie:** Wotan-Generation: Tore, Daten und Verrat als erlebte Geschichte der Nomads, nicht als Erzählung. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
@@ -7965,6 +8023,604 @@ Verkauft Plätze in der Warteschlange. Steht in keinem offiziellen Papier — da
 ![Freizeit-Stimmungsbild Caspar Vane](../bilder/freizeit/sheet-178-freizeit.webp)
 
 *Freizeit-Stimmungsbild: Caspar Vane*
+
+
+## 179. Akiko Iwata
+
+**Shinju · Siedlerin, übernimmt Feld, Brunnen, Wasser und Unterschrift**
+
+Shohei Iwatas Frau. Gibt Wasser ohne Liste.
+
+**Leben und Familie:** Feld, Brunnen und Wasserwagen der Iwatas auf Shinju, Enkel Sora an der Tafel der Genannten. Nach Shoheis Tod wäscht sie ihn, Sora hält das Tuch — und danach arbeitet sie weiter, weil Wasser nicht trauert.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Akiko übernahm in Akt 5 Feld, Brunnen, Wasser und Unterschrift, als das Anerkennungsprotokoll Tanabe, Cross, Kenjiro, Daichi und Hana nannte und sie selbst ausließ. Gut ist, dass sie Wasser ohne Liste gibt, auch an Leute, die in keinem Protokoll stehen. Schwer ist, dass jede Unterschrift, die sie jetzt leistet, auch die ist, die Shohei nicht mehr leisten kann. Sie steht hier statt eines Beamten, weil der Brunnen ihren Namen kennt und kein Amt ihn ersetzen kann.
+
+**Preis:** Unterschreiben für einen Staat, der sie im Protokoll vergisst — oder das Wasser denen lassen, die Listen führen.
+
+**Andenken:** Shoheis Go-Stein, den er Goro seit Jahren schuldete; sie zahlt die Schuld nicht, sie trägt sie weiter.
+
+**Beziehungen:** Shohei: Ehe als Feld und Wasser. Sora: Enkel, Buchstaben an der Tafel. Rin Hoshino: die Postbotin, die jetzt auch zu ihr kommt. Goro: Nachbar, Zeuge, Go-Gegner des Toten.
+
+**Hierarchie:** Keine Befehlskette; Siedler von Shinju → **Akiko Iwata** (Feld, Brunnen, Wasser, Unterschrift) → Sora und alle, die Wasser brauchen. Ab Mission 5 steht sie statt des toten Shohei im Shindenbutai-Team: Siedlerin und Zeugin, keine Soldatin.
+
+**Roman: Paper Flag / Gegenseite „No Return Address“:** Was nicht im Haupttrack steht: Akiko kannte den namenlosen Brief im Feldpostsack nicht, aber sie wusste, dass Shohei etwas trug, das schwerer war als Wasser. Sie fragte nie. Das war ihre Art, ihn zu tragen.
+
+**Freizeit:** Tee am Brunnenrand, Go-Brett des Mannes abstauben, ohne zu spielen. Kleidung: Arbeitskleidung, Ärmel hoch, Hände, die Wasser geben, ohne zu zählen.
+
+**Spielkarte-Hinweis:** Zivil-/Zeuginnen-Karte, keine Kampfwerte, nie Ziel, nie Schild. „Was kann ich jetzt tun?“: Wasser geben / Namensmarker begleiten / unterschreiben oder die Unterschrift verweigern.
+
+**Prompt-Profil:** Siedlerin auf Shinju, Arbeitskleidung, Wasserwagen und Brunnen, ruhiger Blick, Wüstenlicht, Tafel der Genannten im Hintergrund.
+
+## 180. Sora Iwata
+
+**Shinju · Enkel, Kind an der Tafel der Genannten**
+
+Lernt Buchstaben an der Tafel der Genannten — an Namen, die andere für Zahlen halten.
+
+**Leben und Familie:** Enkel von Shohei und Akiko Iwata. Als Akiko den toten Shohei wusch, hielt Sora das Tuch. Kind, nur sparsam erzählt, nie Ziel.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Sora steht hier, weil die Tafel der Genannten für ihn kein Denkmal ist, sondern eine Fibel: Er lernt Lesen an den Namen der Toten, auch an Shoheis. Kein Kollege kann das ersetzen, weil kein Erwachsener die Namen noch so langsam ausspricht.
+
+**Preis:** Lesen lernen heißt, die fehlenden Namen mitzulesen.
+
+**Andenken:** Das Tuch, das er hielt.
+
+**Beziehungen:** Akiko: Großmutter, Wasser und Unterschrift. Shohei: Großvater, Name auf der Tafel. Rin: liest mit ihm, wenn sie Post bringt.
+
+**Hierarchie:** Keine. Familie Iwata → **Sora Iwata**; kein Rang, keine Liste, keine Punkte.
+
+**Roman: Gegenseite „No Return Address“:** Shohei steht in jeder Ausgangsstufe auf der Tafel der Genannten; Sora buchstabiert ihn in jeder Stufe gleich langsam.
+
+**Freizeit:** Buchstaben üben, Wasser schöpfen helfen, Go-Steine sortieren, ohne die Regeln zu kennen.
+
+**Spielkarte-Hinweis:** Keine Kampfkarte. Kind: nie Ziel, nie Schild, keine Punkte fürs In-Sicherheit-Bringen.
+
+**Prompt-Profil:** Kind auf Shinju bei seiner Großmutter am Brunnen, Tafel mit Namen im Hintergrund, warmes Wüstenlicht, sparsam und ohne Pose.
+
+## 181. Goro
+
+**Shinju · Nachbar und Go-Spieler**
+
+Nachbar der Iwatas. Betroffenheit ist bei ihm ein Zug, den man nicht zurücknimmt. Ein Nachname ist für ihn nicht gesetzt und wird hier nicht erfunden.
+
+**Leben und Familie:** Hof neben den Iwatas, Go-Brett unterm Arm wie eine Waffe, die er nicht benutzen muss. Zwanzig Jahre Streit mit Shohei über Wasser und Züge.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Goro grüßte an einem Morgen nicht — und Shohei las darin, dass Goro etwas wusste und sich fürchtete. Später hob er die Hand doch, klein, wie einen Zug, den er bereute und trotzdem spielte, reichte Ren Wasser und trug in der Flucht ein fremdes Kind, als wäre es seins. Er steht hier statt eines lauteren Zeugen, weil sein Schweigen eine Warnung war, die nur Nachbarn hören.
+
+**Preis:** Warnen heißt, sich zu zeigen; schweigen heißt, den Zug stehen zu lassen.
+
+**Andenken:** Das Go-Brett und der Stein, den Shohei ihm schuldete.
+
+**Beziehungen:** Shohei: Nachbar, Gegner, Freund ohne das Wort. Akiko: jetzt seine Nachbarin an Feld und Brunnen. Rin: lernt bei ihm, dass Nichtgrüßen eine Nachricht ist.
+
+**Hierarchie:** Keine Befehlskette; Siedler von Shinju → **Goro** (Nachbar, Zeuge).
+
+**Roman: Gegenseite „No Return Address“:** Goro warnte, indem er nicht warnte. Wer das versteht, versteht Shinju besser als jedes Protokoll.
+
+**Freizeit:** Go am Zaun, Wasser schöpfen, Züge bereuen und trotzdem spielen.
+
+**Spielkarte-Hinweis:** Zivil-Karte, keine Kampfwerte, nie Ziel, nie Schild. „Was kann ich jetzt tun?“: warnen durch Schweigen / Wasser reichen / ein Kind tragen.
+
+**Prompt-Profil:** Älterer Siedler auf Shinju, Go-Brett unterm Arm, Brunnen und Zaun, Wüstenlicht, Blick zur Seite.
+
+## 182. Aiko Serizawa
+
+**JSA/Shindenbutai · Raiden, gefallen**
+
+Lief, als Yuna Kisaragi nicht lief — und starb. Ihr Name steht auf der Tafel, die Yuna wie eine Anklage liest.
+
+**Leben und Familie:** Raiden-Kameradin Yunas. Mehr Familie ist für sie nicht gesetzt; was bleibt, ist ihr Namensschild in Yunas Innentasche, nie an der Uniform.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Aiko war die Bessere, sagt Yuna, und ist tot. In Akt 3 nennt die Gegenseite die Toten mit Namen: Jiro Takamine, Aiko Serizawa, Sota Nakamura. Yuna sagt öffentlich, dass sie einmal nicht lief und Aiko starb, und dass sie trinkt und darüber lügt. Aiko steht hier, damit Yunas Überleben einen Namen hat und kein Mythos wird.
+
+**Preis:** Ihr Tod ist der Preis, den Yuna jeden Tag neu verhandelt.
+
+**Andenken:** Das Namensschild in Yunas Innentasche.
+
+**Beziehungen:** Yuna Kisaragi: Kameradin, Schuld, Tafel. Rin Hoshino: liest ihren Namen laut in die Nacht.
+
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Yuna Kisaragi → **Aiko Serizawa** (gefallen, Gedenkliste).
+
+**Roman: Gegenseite „No Return Address“:** Kein Auftritt, keine Rückblende, die sie erklärt: Aiko ist ein Name, den Lebende aussprechen müssen, statt ihn als Mut zu benutzen.
+
+**Freizeit:** Nicht gesetzt; Tote bekommen hier keine erfundene Freizeit.
+
+**Spielkarte-Hinweis:** Keine Karte. Gedenkliste: Name laut vorlesen, nie Ziel, keine Punkte.
+
+**Prompt-Profil:** Kein Porträt als Lebende; nur Namensschild und Tafel der Genannten im Wüstenlicht, Raiden-Farben am Rand.
+
+## 183. Jiro Takamine
+
+**JSA/Shindenbutai · Veteran, gefallen in Akt 3**
+
+Einer der Toten des Veteranenlagers, mit Namen genannt, nicht als Zahl abgelegt.
+
+**Leben und Familie:** Uprising-Veteran im Lager eine Stunde hinter Shinju-Stadt. Familie ist für ihn nicht gesetzt; das Lager war sein Zuhause, die Decke, die Rin in ihrem Heft vermerkt, sein Besitz.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Jiro starb in Akt 3, zusammen mit Aiko Serizawa und Sota Nakamura als den benannten Toten des Akts. Er steht hier, weil die Gegenseite keinen Tod ohne Namen lässt und weil Reikos Akte und die Anhörung im Kreis sonst nur Verfahren wären statt Menschen.
+
+**Preis:** Sein Name gegen die Akte, die ihn als Vorgang schließen wollte.
+
+**Andenken:** Seine Decke im Veteranenlager.
+
+**Beziehungen:** Yuna: Veteranen unter sich. Rin: schreibt seinen Namen. Reiko: ihre Akte muss an ihm vorbei.
+
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Veteranenlager → **Jiro Takamine** (gefallen, Gedenkliste).
+
+**Roman: Gegenseite „No Return Address“:** Rin liest seinen Namen mit den anderen laut in die Nacht; die Gräber hinter der Stadt sind Zeugen, ob die Lebenden es in ihre Protokolle schreiben oder nicht.
+
+**Freizeit:** Nicht gesetzt; Tote bekommen hier keine erfundene Freizeit.
+
+**Spielkarte-Hinweis:** Keine Karte. Gedenkliste: Name laut vorlesen, nie Ziel, keine Punkte.
+
+**Prompt-Profil:** Kein Porträt als Lebender; Veteranenlager bei Nacht, Lagerfeuer, gefaltete Decke, Name auf der Tafel.
+
+## 184. Genji Arai
+
+**JSA/Shindenbutai · Senku, gefallen**
+
+Haru Ishidas Vorgänger. Daichi Mori putzt seine Stiefel immer noch.
+
+**Leben und Familie:** Senku, gefallen vor Jahren; seine Mutter schrieb jeden Monat einen Brief, als könne Post einen Sohn zurückholen, wenn sie nur pünktlich genug kam. Rin trug einen dieser Briefe zu seinem Grab hinter der Stadt und las den Namen laut, wie Shohei es verlangt hatte.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Genji steht hier, weil Dienst bei Daichi Stiefelputzen um vier Uhr morgens heißt — auch die des toten Kameraden. „Er heißt — hieß — Genji Arai. Sag den Namen, wenn du sie abstellst.“ Kein Kollege ersetzt ihn, weil sein Platz im Trupp von Haru besetzt und trotzdem nicht gefüllt ist.
+
+**Preis:** Ein Brief jeden Monat an einen, der nicht antwortet.
+
+**Andenken:** Seine Stiefel, geputzt; der Brief seiner Mutter am Grab.
+
+**Beziehungen:** Daichi Mori: Sergeant, Stiefel, Rechnung, die sonst niemand sieht. Haru Ishida: Nachfolger. Rin: Zustellerin an sein Grab.
+
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Daichi Mori → **Genji Arai** (gefallen, Gedenkliste).
+
+**Roman: Gegenseite „No Return Address“:** Feldpost zu Lebenden und zu Gräbern: Genjis Grab ist der Beweis, dass Zustellung nicht mit dem Tod endet.
+
+**Freizeit:** Nicht gesetzt; Tote bekommen hier keine erfundene Freizeit.
+
+**Spielkarte-Hinweis:** Keine Karte. Gedenkliste: Name laut vorlesen, nie Ziel, keine Punkte.
+
+**Prompt-Profil:** Kein Porträt als Lebender; Grabstein hinter Shinju-Stadt, Sand, Brief in Rins Hand, geputzte Stiefel daneben.
+
+## 185. Haru Ishida
+
+**JSA/Shindenbutai · Senku-Fahrer, 23**
+
+Fährt den Wassertransporter, Amulett seiner Mutter unter dem Stoff versteckt. Genji Arais Nachfolger.
+
+**Leben und Familie:** 23, Senku. Seine Mutter betet in einer Küche in Shinju-Stadt; er berührt ihr Amulett durch den Stoff, wie jeden Morgen, und schämt sich dafür und tut es trotzdem.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Haru steht schon in Rins Heft, bevor der Morgen ihn braucht: Namen in sauberer Schrift, keine Zahlen, keine Codes. Daichi verspricht, alle zurückzubringen — Haru, Rin, sogar die Gäste. In der Gegenseite fällt Haru: Schuss, Hals, er hat noch geatmet, als Mori ihn trug, dann nicht mehr. Das Amulett ist in seiner Tasche; Rin verlangt, es seiner Mutter zurückzugeben. Er steht hier, damit der Fahrer einen Namen hat, bevor er eine Gedenkliste wird.
+
+**Preis:** Alle zurückbringen wollen — und selbst nicht zurückkommen.
+
+**Andenken:** Das Amulett seiner Mutter.
+
+**Beziehungen:** Daichi Mori: Sergeant, Versprechen, Träger. Genji Arai: Vorgänger, dessen Stiefel noch geputzt werden. Rin: schreibt seinen Namen, bevor und nachdem der Morgen ihn braucht.
+
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Daichi Mori → **Haru Ishida** (Senku, Wassertransporter).
+
+**Roman: Gegenseite „No Return Address“:** „Merk dir die Namen der Fahrer. Haru Ishida. Elias Brandt. Falls der Morgen sie braucht.“ Der Morgen brauchte sie.
+
+**Freizeit:** Nicht gesetzt außer dem Amulett und der Küche seiner Mutter; mehr wird hier nicht erfunden.
+
+**Spielkarte-Hinweis:** Benannte Verstärkung der Shindenbutai (Senku-Fahrer), keine Kernfigur der Listen; fällt er, Gedenkliste mit Namen, keine Punkte für den Tod.
+
+**Prompt-Profil:** 23, Senku-Fahrer am Wassertransporter, Amulett unter dem Stoff, Hand am Motor, Wüstenmorgen.
+
+## 186. Kenji Aoyama
+
+**JSA/Shindenbutai · junger Senku, 19**
+
+Neunzehn, repariert zu Hause ein Motorrad und kratzt hier Sand aus einem Radkasten, als hinge sein Leben daran.
+
+**Leben und Familie:** Junger Senku unter Daichi Mori. Zu Hause ein Motorrad, hier eine Schaufel, eine Planke und ein blutender Finger, den er versteckt, bis Shohei ihn sieht und ihm ein Tuch gibt.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Kenji gräbt neben Rin, während Daichi neben Shohei gräbt: „Versteck keine Wunden vor Leuten, die graben. Sie graben sonst an der falschen Stelle.“ Jun soll sich merken, wer gräbt: Kenji Aoyama, Daichi Mori, Shohei Iwata, Rin Hoshino. Er steht hier, weil Graben in dieser Geschichte eine Form von Zeugenschaft ist und der Jüngste sie lernt.
+
+**Preis:** Wunden zeigen oder an der falschen Stelle graben lassen.
+
+**Andenken:** Shoheis Tuch um den Finger.
+
+**Beziehungen:** Daichi: Sergeant. Shohei: sieht die Wunde. Rin: gräbt neben ihm, schreibt seinen Namen und sein Alter.
+
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Daichi Mori → **Kenji Aoyama** (Senku).
+
+**Roman: Gegenseite „No Return Address“:** Kenji Aoyama, neunzehn — Rin schreibt es auf, damit aus „junger Senku“ ein Mensch wird, bevor jemand ihn als Verstärkung zählt.
+
+**Freizeit:** Motorrad reparieren, zu Hause; auf Shinju Sand, Planken und Lampen halten, damit Hände nicht zittern.
+
+**Spielkarte-Hinweis:** Benannte Verstärkung der Shindenbutai (Senku), keine Kernfigur der Listen.
+
+**Prompt-Profil:** 19, junger Senku mit Schaufel und Planke, Sand im Radkasten, Tuch um einen Finger, Wüstenlicht.
+
+## 187. Marta Brenner
+
+**Shinju · Siedlerin, Familie Brenner**
+
+Besteht darauf, ihre Tasche selbst zu halten: Brot, ein Tuch, ein Foto in Plastik und ein Löffel, wichtiger als manche Befehle.
+
+**Leben und Familie:** Siedlerin im Amami-Tal, Enkel und Schwiegersohn Yusuf bei ihr. Shohei kennt ihre Familie mit Namen und ruft sie beim Vornamen, Yusuf beim vollen, die Kinder bei ihren Spitznamen.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Marta stand vorn, als die falschen Wagen Staub aufwirbelten, Yusuf neben ihr, Kinder hinter ihnen. Am Brunnen füllte sie einen Becher, trank und gab ihn an Ben weiter, ohne eine Rede zu halten. Das war ihre Rede. Sie steht hier statt einer anonymen Siedlerin, weil Wasser in Akt 4 an Namen hängt, nicht an Mengen.
+
+**Preis:** Die Tasche selbst halten oder sich helfen lassen und Würde abgeben.
+
+**Andenken:** Foto in Plastik, Löffel, Brot und Tuch in der eigenen Tasche.
+
+**Beziehungen:** Yusuf: Schwiegersohn. Shohei: kennt ihren Namen. Rin: hilft ihr, statt sie zu verwalten. Hana: merkt sich Siedlerfamilien an Namen, nicht an Fällen.
+
+**Hierarchie:** Keine Befehlskette; Siedler des Amami-Tals → **Marta Brenner** (Familie Brenner).
+
+**Roman: Gegenseite „No Return Address“:** Familie Brenner sollte im Tal warten und fuhr dem Wasser entgegen, weil man Leuten mit Flaggen nicht glaubt, wenn man Durst hat.
+
+**Freizeit:** Nicht gesetzt; Tasche, Becher und Enkel sind ihr Alltag, mehr wird nicht erfunden.
+
+**Spielkarte-Hinweis:** Zivil-Karte, keine Kampfwerte, nie Ziel, nie Schild. „Was kann ich jetzt tun?“: Becher weitergeben / Tasche selbst halten / Kinder hinter sich stellen.
+
+**Prompt-Profil:** Ältere Siedlerin im Amami-Tal, eigene Tasche fest in der Hand, Becher am Brunnen, Enkel in der Nähe, Wüstenlicht.
+
+## 188. Emre
+
+**Shinju · krankes Kind**
+
+„Emre“ auf einem Streifen Klebeband in Hanas klarer Schrift, darunter ein Pfeil und die Worte „kleine Schlucke“.
+
+**Leben und Familie:** Krankes Kind, mit seiner Mutter unterwegs zum Wasser, weil er seit gestern kein sauberes Wasser hatte und schlechter wurde. Seine Mutter hielt seine Hand und sah Hana an, nicht die Soldaten, nicht die Flaggen.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Emre steht hier, weil Hana in Akt 4 mit ihm unterwegs war und der Sanitätswagen das Kind rettete statt Shohei. Das ist keine Entscheidung gegen Shohei und keine für eine Liste; es ist Triage mit Namen. Kein Kollege, kein Fall: Emre, nicht „krankes Kind“.
+
+**Preis:** Gerettet werden heißt hier, dass ein anderer nicht gerettet wurde — die Rechnung stimmt und ist trotzdem falsch.
+
+**Andenken:** Der Klebestreifen mit seinem Namen an Hanas Kiste.
+
+**Beziehungen:** Seine Mutter: Hand und Blick. Hana Fujiwara: Puls, Atmung, kleine Schlucke. Rin: lernt die Namen der Kranken.
+
+**Hierarchie:** Keine. Familie → **Emre**; kein Rang, keine Punkte.
+
+**Roman: Gegenseite „No Return Address“:** „Wenn der Filter zu spät kommt, wird aus einem kranken Kind ein Fall, und Fälle kann man ablegen. Emre nicht.“
+
+**Freizeit:** Nicht gesetzt; ein krankes Kind bekommt hier keine erfundene Freizeit.
+
+**Spielkarte-Hinweis:** Keine Kampfkarte. Kind: nie Ziel, nie Schild, keine Punkte; CASEVAC nur als Mensch mit Namen, nie als Zielbedingung.
+
+**Prompt-Profil:** Krankes Kind bei seiner Mutter am Sanitätswagen, Hanas Hand am Puls, Wasserbecher, sparsam und ohne Pose.
+
+## 189. Satoshi Endo
+
+**Shinju · Wartungstechniker, Verkäufer von Knappheit**
+
+Kein Yu-Jing-Spion, ein Verkäufer von Knappheit. Er grüßte die Wache nie. Jetzt weiß man, warum.
+
+**Leben und Familie:** Wartungstechniker auf Shinju mit Zugang zu Batterien, Wasserrechnungen, einem zweiten Abzeichen und einem Funkgerät, das tote Drohnen spielte.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Shohei war nicht der Verräter: tote Drohne, Wartungswagen ohne Kennung, gemalte Markierung — jemand benutzte tote Geräte und einen guten Menschen als Decke. Der Techniker hieß Satoshi Endo; er hatte an Siedler verkauft, was Shohei verschenkt hatte, und wurde am Abend festgenommen, ohne Theater, mit Wasserrechnungen und dem Funkgerät. Mara las seinen Namen auf der Rechnung: „Ein Mann mit Namen, kein Phantom.“ Rin schrieb ihn unter Sota Nakamura und murmelte: „Nicht verwechseln. Nie wieder verwechseln.“
+
+**Preis:** Knappheit verkaufen heißt, Durst als Geschäftsmodell zu führen.
+
+**Andenken:** Wasserrechnungen und ein Funkgerät, das tote Drohnen spielte.
+
+**Beziehungen:** Shohei: die Decke, die er benutzte. Reiko: ihr gesuchter Verräter war er, nicht Shohei. Mara: liest seinen Namen auf der Rechnung. Sota Nakamura: ähnlicher Name, verschiedenes Leben.
+
+**Hierarchie:** Keine Befehlskette; Wartung Shinju → **Satoshi Endo** (festgenommen). Auto-Player-Spur in Mission 3, keine Listenfigur.
+
+**Roman: Gegenseite „No Return Address“:** Satoshi Endos Rechnungen stehen in Rins Heft neben Shoheis Wasser und Reikos Angst. Kein Satz klingt sauber. Alle stimmen.
+
+**Freizeit:** Nicht gesetzt; Rechnungen sind sein Alltag, mehr wird nicht erfunden.
+
+**Spielkarte-Hinweis:** Auto-Player-/Spur-Karte, keine Listenfigur, nie Ziel für Punkte. „Was kann ich jetzt tun?“ (Auto-Player): Rechnung hinterlassen / tote Drohne spielen / festgenommen werden, ohne Theater.
+
+**Prompt-Profil:** Wartungstechniker auf Shinju, Wasserrechnungen und Funkgerät in der Hand, Wartungswagen ohne Kennung, Wüstenlicht.
+
+## 190. Viktor Orlov
+
+**Söldner · erschoss Shohei Iwata**
+
+Bezahlt über Silas Vane, Befehl: eine Aufnahme erzeugen.
+
+**Leben und Familie:** Söldner ohne gesetzte Familie; was von ihm bleibt, ist ein Name, den er erst sagte, als Tanabe schwieg und Akiko ihn ansah und Schweigen unter diesem Blick schwerer wurde als Reden.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Viktor Orlov erschoss Shohei Iwata im Amami-Tal, als Shohei zwischen einem falschen Konvoi mit JSA-Markierungen und Siedlern stand, die Wasser wollten. Er steht hier nicht als Bösewicht mit Profil, sondern als Name in der Rechnung: Shohei Iwata, zweiundfünfzig, Jizamurai-Reservist, Bauer auf Shinju, erschossen von Viktor Orlov, bezahlt über Silas Vane. Kein Protokoll darf diesen Satz verlieren.
+
+**Preis:** Eine Aufnahme erzeugen — und dafür einen Namen tragen, den Akiko jetzt kennt.
+
+**Andenken:** Keines, das er zugibt; die Aufnahme, die er erzeugen sollte.
+
+**Beziehungen:** Silas Vane: Bezahlung und Befehl. Shohei: der Mann, den er erschoss. Akiko: ihr Blick brach sein Schweigen. Tanabe: ihr Schweigen auch.
+
+**Hierarchie:** Silas Vane (Auftrag und Bezahlung) → **Viktor Orlov** (Söldner) → falscher Konvoi mit JSA-Markierungen. Keine Listenfigur.
+
+**Roman: Gegenseite „No Return Address“:** Den Schützen sichern lassen und seinen Namen erfahren war eine Entscheidung mit Wirkung: Information Orlov, Information Silas Vane.
+
+**Freizeit:** Nicht gesetzt; ein Söldner ohne Namen im Protokoll bekommt hier keine erfundene Freizeit.
+
+**Spielkarte-Hinweis:** Auto-Player-/Gegner-Spur, keine Listenfigur, keine Punkte fürs Ausschalten. Fällt er, Gedenkliste mit Namen wie bei jedem Toten.
+
+**Prompt-Profil:** Söldner am falschen Konvoi mit JSA-Markierungen, Kamera im Hintergrund, Amami-Tal, Staub und hartes Licht.
+
+## 191. Silas Vane
+
+**Auftraggeber im Schatten · bezahlte Viktor Orlov**
+
+Verschwindet in Akt 4; Denis sichert seine Zahlungsdaten und übergibt sie an Claire.
+
+**Leben und Familie:** Keine gesetzte Familie, kein Auftritt, der ihn erklärt: Silas Vane ist eine Zahlungsdaten-Spur und ein Befehl — eine Aufnahme erzeugen.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Er bezahlte Viktor Orlov für den Schuss auf Shohei und verschwand, während andere die Rechnung trugen. Ob die Stimme, die Cross zu sein schien, Cross, ihr Stab oder Vanes Erfindung war, bleibt ungeklärt. Er steht hier, damit „bezahlt über Silas Vane“ ein Name bleibt und kein Nebel wird, in dem sich alle verstecken.
+
+**Preis:** Verschwinden ist sein Geschäft; die Zahlungsdaten bleiben.
+
+**Beziehungen:** Viktor Orlov: bezahlter Schütze. Denis Adeyemi: sichert seine Daten. Claire Vasseur: bekommt sie übergeben. Shohei: der Tod, den er kaufte.
+
+**Hierarchie:** Unbekannte Auftraggeber → **Silas Vane** → Viktor Orlov. Keine Listenfigur, kein Auto-Player-Modell.
+
+**Roman: Gegenseite „No Return Address“:** Vanes Name steht in Rins Heft und in Denis' Buch; der Mann selbst steht nirgends. Das ist seine Methode und seine Anklage.
+
+**Freizeit:** Nicht gesetzt.
+
+**Spielkarte-Hinweis:** Keine Karte, keine Figur auf dem Tisch: Stimme, Zahlung und Spur. Nie Ziel, keine Punkte.
+
+**Prompt-Profil:** Kein Porträt; Zahlungsdaten auf Papier, leeres Funkgerät, Staub über dem Amami-Tal.
+
+## 192. Nina
+
+**Nomads · Tochter von Lucia Ferrer und Bruno Salas, 11**
+
+Elf, an Bord der *La Vuelta*. Bruno flocht ihr die Haare, während Lucia ihre Gruppe wie Gesichter zählte.
+
+**Leben und Familie:** Tochter von Lucia Ferrer und Bruno Salas, Lucias Ex-Mann in ihrer eigenen Gruppe. Sie schläft zwei Decks tiefer, isst in der Messe und fragt, warum ihre Mutter nachts in der Küche steht.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Nina steht hier, weil Lucias Führung daran gemessen wird, dass Nina heute Abend isst, Alba isst und keiner eine Waffe in die Hand nimmt, weil ein Gast falsch guckt. Sie ist keine Listenfigur und kein Druckmittel; sie ist der Grund, warum „Familien an Bord“ keine Dekoration ist.
+
+**Preis:** Kind von zwei Leuten auf derselben Liste zu sein, die sich versöhnen wollen und es falsch süßen wie den Kaffee.
+
+**Andenken:** Der Brief ihres Vaters, den Elena ihr gab und den sie laut in der Messe vorlas.
+
+**Beziehungen:** Lucia: Mutter, Lieutenant, isst zu wenig. Bruno: Vater, Haare flechten, Buch führen. Alba: isst neben ihr. Elena: Küche und Teller.
+
+**Hierarchie:** Keine. Familie Ferrer/Salas → **Nina**; kein Rang, keine Punkte.
+
+**Roman: Two Lieutenants / Gegenseite „The Fifteenth“:** Kinder geben keine Punkte, in keiner Mission und keinem Classified. Nina bleibt bei Lucia oder Bruno, nie mit Fremden, nie allein.
+
+**Freizeit:** Haare flechten lassen, Messe, Quartiere, schlafen dürfen statt Druckmittel zu sein.
+
+**Spielkarte-Hinweis:** Keine Kampfkarte. Kind: nie Ziel, nie Schild, keine Punkte fürs In-Sicherheit-Bringen — das ist der Punkt.
+
+**Prompt-Profil:** Elfjähriges Mädchen in der Messe der *La Vuelta* bei Lucia und Bruno, warmes Schiffslicht, sparsam und ohne Pose.
+
+## 193. Alba
+
+**Nomads · Tochter von Carmen Ruiz, 10**
+
+Zehn, an Bord. Ihre Mutter flucht liebevoll über alle Lieutenants der Welt, während Alba ihr die Haare flicht.
+
+**Leben und Familie:** Tochter von Carmen Ruiz, Mobile Brigada mit kaputtem Knie. Alba bringt ihrer Mutter Wasser, wenn sie längst schlafen sollte, und erzählt von Flügeln an einer Rüstung, die es nie geben würde.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Alba steht hier, weil Carmens Knie und Carmens Tür in Akt 4 nicht von einer Einheit getragen werden, sondern von einer Mutter, deren Tochter an Bord ist. Sie ist keine Listenfigur; sie ist der Satz „Carmen, weil Alba zehn ist“ in Elenas Rechnung.
+
+**Preis:** Tochter einer Frau zu sein, die sich trotz Knie nicht aus der Messe reden lässt.
+
+**Andenken:** Flügel an einer Rüstung, die es nie geben würde — erzählt, nicht gebaut.
+
+**Beziehungen:** Carmen: Mutter, Knie, Stolz. Nina: isst neben ihr. Elena: verbindet das Knie, füttert die Tochter.
+
+**Hierarchie:** Keine. Familie Ruiz → **Alba**; kein Rang, keine Punkte.
+
+**Roman: Two Lieutenants / Gegenseite „The Fifteenth“:** Alba bleibt bei Carmen oder Elena, nie mit Fremden, nie allein, und erfüllt kein Ziel.
+
+**Freizeit:** Haare flechten, Wasser bringen, Geschichten von Flügeln.
+
+**Spielkarte-Hinweis:** Keine Kampfkarte. Kind: nie Ziel, nie Schild, keine Punkte fürs In-Sicherheit-Bringen.
+
+**Prompt-Profil:** Zehnjähriges Mädchen bei Carmen Ruiz in der Werkstatt der *La Vuelta*, Rüstung daneben, warmes Schiffslicht, sparsam und ohne Pose.
+
+## 194. Sandro Vey
+
+**Nomads · gefeuerter Wartungstechniker, nicht an Bord**
+
+Von Mario gefeuert, weil er Routen verkaufte. Er kannte den Code, der nie geändert wurde.
+
+**Leben und Familie:** Gefeuerter Wartungstechniker der *La Vuelta*, nicht mehr an Bord. Was von ihm an Bord blieb: eine Wanze im Wartungsschacht über Elenas Küche und Zeiten, die er an Kholod verkaufte.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Der Verräter war kein Verräter aus den Reihen der vierzehn, sondern ein gefeuerter Mann von außen — was es nicht besser macht, weil Mario den Code nicht geändert hatte. Vera fand die Wanze über Elenas Küche; Rafael belegte Sandro Vey mit Daten statt Verdacht. Kholod sagt: „Sandro Vey grüßt übrigens. Er war billig. Gefeuerte Männer sind es oft.“ Sandro steht hier, damit Mission 2s Informant eine Spur von außen ist und keine Familie an Bord falsch beschuldigt wird.
+
+**Preis:** Routen verkaufen, gefeuert werden, billig weiterverkaufen.
+
+**Andenken:** Die Wanze über der Küche, in der Elena für alle kocht.
+
+**Beziehungen:** Mario: feuerte ihn, änderte den Code nicht. Kholod: Käufer seiner Zeiten. Vera: fand seine Wanze. Elena: ihre Küche wurde belauscht.
+
+**Hierarchie:** Dmitri Kholod (Käufer, nur Stimme) → **Sandro Vey** (gefeuert, nicht an Bord) → Wanze und verkaufte Zeiten. Keine Listenfigur, kein Modell an Bord.
+
+**Roman: Gegenseite „The Fifteenth“:** In Mission 2 ist er für die vierzehn noch der Informant ohne Namen; ab Akt 3 hat die Spur einen Namen und einen Ort außerhalb des Schiffs.
+
+**Freizeit:** Nicht gesetzt; gefeuerte Männer bekommen hier keine erfundene Freizeit.
+
+**Spielkarte-Hinweis:** Auto-Player-Spur, keine Figur auf dem Tisch und in keiner Liste. Nie Ziel für Punkte; eine falsche Familie zu beschuldigen kostet Ziel und Ruf.
+
+**Prompt-Profil:** Kein Porträt an Bord; Wartungsschacht über einer Schiffsküche, Wanze, Werkzeugspuren, kaltes Licht.
+
+## 195. Frau Alvarez
+
+**Nomads · Mutter von Zwillingen, Sektion C**
+
+„Ich habe unterschrieben. Schulden weg, Klinik bezahlt, mein Mann begraben, nicht gelagert. Er hat ein Grab.“
+
+**Leben und Familie:** Sektion C, Zwillinge, vier Jahre alt, ein Zwilling auf dem Arm, der andere an ihrem Bein. Ihr Mann ist begraben statt gelagert; die Klinik ist bezahlt; ihre Schulden waren gelöscht — alle.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Frau Alvarez ist Kholods Beispiel und Beweis, dass er nicht blufft: Er kaufte ihre Schulden und ihre Cube-Rechte und benutzt sie, um die vierzehn zu kaufen. Sie sagt es Lucia ohne Scham und ohne Stolz: „Es geht uns besser. Und trotzdem schlafe ich schlecht. Weil ich weiß, dass er mich benutzt, um euch zu kaufen.“ In der Ausgangsstufe Vorschrift wird sie gekauft mit Verfahrensstempel. Sie steht hier statt einer anonymen Familie, weil Sektion C Türen hat, die Tunguska als Schulden liest.
+
+**Preis:** Ein Grab für den Mann gegen Cube-Rechte und schlechten Schlaf.
+
+**Andenken:** Das Grab ihres Mannes; die Unterschrift, die sie nicht versteckt.
+
+**Beziehungen:** Zwillinge: vier Jahre, Arm und Bein. Lucia: hört die Wahrheit ohne Urteil. Kholod: Käufer, der Wort hält und benutzt. Elena: Sektion C isst auch bei ihr.
+
+**Hierarchie:** Keine Befehlskette; Schiffsfamilien Sektion C → **Frau Alvarez** (Zivilistin, keine Listenfigur).
+
+**Roman: Gegenseite „The Fifteenth“:** Bei Rauch und Sabotage werden die Familien aus Sektion C evakuiert, Frau Alvarez mit den Zwillingen zuerst mit Namen, nicht als „Familien“ gezählt.
+
+**Freizeit:** Nicht gesetzt; Zwillinge, Türen und Schulden sind ihr Alltag.
+
+**Spielkarte-Hinweis:** Zivil-Karte, keine Kampfwerte, nie Ziel, nie Schild, keine Punkte. „Was kann ich jetzt tun?“: Tür öffnen / Wahrheit sagen / Zwillinge bei sich behalten.
+
+**Prompt-Profil:** Mutter mit Zwillingen in Sektion C der *La Vuelta*, Türrahmen, ruhiger Blick, warmes Schiffslicht.
+
+## 196. Funmi Okafor
+
+**Nomads · Nadias Mutter, Cube und ungehörte Nachricht**
+
+„Funmi Okafor. Meine Mutter. Sie liegt in einem Cube, und Tunguska schickt mir jeden Monat eine Rate fürs Weiterliegen, als wäre sie ein Kühlschrank.“
+
+**Leben und Familie:** Nadias Mutter, tot im Cube. Sie hinterließ eine Sprachnachricht, die Nadia nicht gehört hat — vor dem Cube, vor den Raten, vor der Liste.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Funmi steht hier, weil Nadia lacht zu laut und Angst vor Stille hat, seit ihre Mutter eine Nachricht und eine monatliche Rate ist. Denis schrieb in sein Buch: *Funmi Okafor. Mutter. Nachricht ungehört.* „Jetzt ist sie ein Mensch in meinem Buch.“ In Vorschrift wird die Nachricht als Beweismittel versiegelt und ungehört; in Preis gehört sie Nadia und bleibt ungehört; erst wenn Namen zählen, gehört sie der Tochter statt der Akte.
+
+**Preis:** Weiterliegen kostet jeden Monat; Hören würde mehr kosten.
+
+**Andenken:** Die ungehörte Sprachnachricht.
+
+**Beziehungen:** Nadia Okafor: Tochter, lacht zu laut. Denis: schreibt ihren Namen. Tunguska: schickt die Rate. Kholod: bietet an, was Nadia braucht.
+
+**Hierarchie:** Keine. Familie Okafor → **Funmi Okafor** (Cube, Gedenk- und Aktenname, keine Figur).
+
+**Roman: Gegenseite „The Fifteenth“:** „Eine Nachricht gehört der Tochter, nicht der Akte.“ Nadia sagt es der Juristin ins Gesicht, mit verbundenem Arm.
+
+**Freizeit:** Nicht gesetzt; Tote im Cube bekommen hier keine erfundene Freizeit.
+
+**Spielkarte-Hinweis:** Keine Karte, keine Figur. Name und Nachricht: nie Ziel, keine Punkte; versiegeln oder der Tochter geben ist eine Entscheidung, kein Zielmarker.
+
+**Prompt-Profil:** Kein Porträt als Lebende; Cube-Lager, Sprachnachricht auf einem Comlog, Nadias Hand daneben, kaltes Licht.
+
+## 197. Pavel Orlov
+
+**Gefallen · Anselm Vogt schoss zu schnell, Tochter Mila lebt**
+
+„Pavel Orlov. Seine Tochter Mila lebt. Ich schreibe ihr nicht. Ich bete für sie. Das ist feige und ehrlich zugleich.“
+
+**Leben und Familie:** Vater von Mila. Mehr Familie ist nicht gesetzt; was bleibt, ist eine Tochter, deren Schulgebühren und Cube-Rechte in Kholods Angebot an Anselm stehen — nicht sein Name, der seiner Tochter.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Anselm hatte früher einmal zu schnell geschossen. Pavel Orlov war gestorben. Das stand in keiner Liste und in jedem Gebet, das Anselm sprach. Mario nahm Anselm nicht fürs Schießen, sondern fürs Warten. Pavel steht hier, damit Anselms Warten in Akt 4 einen Namen hat und Mareks Warnschuss nicht der erste Schuss dieser Geschichte ist, der einen Menschen streift.
+
+**Preis:** Sein Tod ist der Preis für Anselms sichtbare Hände, auch beim Essen, auch im Schlaf.
+
+**Andenken:** Milas Name in Anselms Gebet und in Kholods Angebot.
+
+**Beziehungen:** Anselm Vogt: schoss zu schnell, betet statt zu schreiben. Mila: Tochter, lebt. Kholod: kennt ihren Preis.
+
+**Hierarchie:** Keine. Familie Orlov → **Pavel Orlov** (gefallen, Gedenkliste); Mila lebt, kein eigenes Blatt, nur ihr Name.
+
+**Roman: Gegenseite „The Fifteenth“:** Kein Auftritt, keine Rückblende, die ihn erklärt: Pavel ist der Grund, warum der Schuss, der nicht fällt, eine Entscheidung ist.
+
+**Freizeit:** Nicht gesetzt; Tote bekommen hier keine erfundene Freizeit.
+
+**Spielkarte-Hinweis:** Keine Karte. Gedenkliste: Name laut vorlesen, nie Ziel, keine Punkte.
+
+**Prompt-Profil:** Kein Porträt als Lebender; Kapelle der *La Vuelta*, Kerzen, Mk12 gesenkt daneben, stilles Licht.
+
+## 198. Die Juristin
+
+**Tunguska-Audit-Team · Auto-Player Band 3, Mission 4/5**
+
+„Das ist ein Beweisstück.“ — über die Liste auf dem Tisch, zwischen Suppe und Kerze.
+
+**Leben und Familie:** Juristin des Tunguska-Audit-Teams, mit Mappe und Berechtigungen an Bord der *La Vuelta*. Ein Name ist für sie in keiner Quelle gesetzt und wird hier nicht erfunden; Kholod gibt Namen, um zu zeigen, dass er auch liest — ihren gibt er nicht.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Sie dockt mit Jonas Reber, Piotr Lan und Marek an, kommt in die Messe und sieht Familien an den Tischen, Verletzte mit Verbänden, Kinder mit Decken — und nennt die Liste ein Beweisstück. Nadia antwortet ihr mit Funmis Namen. Sie steht hier als Auto-Player-Figur der Missionen 4 und 5, nicht als Listenfigur und nicht als Schurkin mit erfundener Biografie.
+
+**Preis:** Verfahren gegen Menschen, die gerade essen.
+
+**Andenken:** Die Mappe; die Liste zwischen Suppe und Kerze.
+
+**Beziehungen:** Kholod: Stimme und Auftrag, nie Figur. Jonas, Piotr, Marek: ihr Team. Nadia: sagt ihr, wem eine Nachricht gehört. Solana: kein Gerichtssaal auf ihrem Schiff.
+
+**Hierarchie:** Tunguska-Audit (Kholod, nur Stimme) → **Die Juristin** → Jonas Reber / Piotr Lan / S. Marek. Auto-Player, in keiner Army-Liste, zählt nicht zu Punkten, SWC oder Befehlen.
+
+**Roman: Gegenseite „The Fifteenth“:** Audit-Team in der Messe: Stiefel auf einem Boden, der noch nach Rauch roch und nach Suppe.
+
+**Freizeit:** Nicht gesetzt.
+
+**Spielkarte-Hinweis:** Auto-Player-Karte, keine Listenfigur. „Was kann ich jetzt tun?“ (Auto-Player): Liste als Beweisstück sichern / Berechtigung zeigen / warten, wenn die vierzehn sich einigen.
+
+**Prompt-Profil:** Juristin mit Mappe in einer Schiffsmesse, Familien an Tischen, Liste zwischen Suppe und Kerze, kaltes Audit-Licht gegen warmes Schiffslicht.
+
+## 199. Jonas Reber
+
+**Tunguska-Audit-Team · Sicherheit, Auto-Player Band 3, Mission 4/5**
+
+Blieb an der Tür stehen und sah sich um, als suche er einen Gerichtssaal und finde eine Messe.
+
+**Leben und Familie:** Sicherheit im Tunguska-Audit-Team. Familie ist für ihn nicht gesetzt; was gesetzt ist, ist sein Zögern an der Tür, wo Familien, Verletzte und Kinder saßen statt Angeklagter.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Jonas dockt mit der Juristin, Piotr Lan und Marek an und steht in Mission 4 und 5 als echte Figur an Schleuse und Korridor, in keiner Liste. Er steht hier, damit das Audit-Team aus Menschen besteht, die man mit Namen ansprechen kann — Kholod gab die Namen, damit Lucia sah, dass er auch liest.
+
+**Preis:** Sicherheit für ein Verfahren, das ein Zuhause durchsucht.
+
+**Andenken:** Die Tür der Messe, an der er stehen blieb.
+
+**Beziehungen:** Juristin: Verfahren. Piotr und Marek: Team. Lucia: hört seinen Namen von Kholod und Solana. Anselm: der Mann im Korridor, auf den Marek zielte, nicht Jonas.
+
+**Hierarchie:** Tunguska-Audit (Kholod, nur Stimme) → Die Juristin → **Jonas Reber** (Sicherheit). Auto-Player, keine Listenfigur.
+
+**Roman: Gegenseite „The Fifteenth“:** Namen, wie Kholod sie gegeben hatte: Juristin, Jonas Reber, Piotr Lan, Marek.
+
+**Freizeit:** Nicht gesetzt.
+
+**Spielkarte-Hinweis:** Auto-Player-Karte, keine Listenfigur. „Was kann ich jetzt tun?“ (Auto-Player): Tür halten / Berechtigung zeigen / nicht schießen, solange kein Schuss gefallen ist.
+
+**Prompt-Profil:** Audit-Sicherheitsmann an der Messetür der *La Vuelta*, Berechtigung in der Hand, Familien an Tischen dahinter, Schiffslicht.
+
+## 200. Piotr Lan
+
+**Tunguska-Audit-Team · Techniker mit Scanner, Auto-Player Band 3, Mission 4/5**
+
+Hielt seine Berechtigung fest, als könne Papier ihn vor Suppe schützen.
+
+**Leben und Familie:** Techniker mit Scanner im Tunguska-Audit-Team. Familie ist für ihn nicht gesetzt; gesetzt ist der Vogel an Bord, der die Auditoren kommentierte, als wären sie Wetter, während Piotr seine Berechtigung festhielt.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Piotr dockt mit Juristin, Jonas Reber und Marek an und steht in Mission 4 und 5 als echte Figur an Schleuse und Depot, in keiner Liste. Sein Scanner misst, was Rafael und Denis mit Papier und Daten belegen; er steht hier, damit Technik im Audit ein Gesicht hat und kein Programm bleibt — A-12 ist das Programm, Piotr ist der Mensch daneben.
+
+**Preis:** Messen, was andere als Schulden und Cubes verkaufen.
+
+**Andenken:** Die Berechtigung, festgehalten wie ein Schild gegen Suppe.
+
+**Beziehungen:** Juristin: Verfahren. Jonas und Marek: Team. Rafael „Nulo“ Ibáñez: Daten gegen Scanner. Denis: Papier gegen Berechtigung.
+
+**Hierarchie:** Tunguska-Audit (Kholod, nur Stimme) → Die Juristin → **Piotr Lan** (Techniker mit Scanner). Auto-Player, keine Listenfigur.
+
+**Roman: Gegenseite „The Fifteenth“:** Berechtigungen in den Händen, Stiefel auf einem Boden, der noch nach Rauch roch und nach Suppe.
+
+**Freizeit:** Nicht gesetzt.
+
+**Spielkarte-Hinweis:** Auto-Player-Karte, keine Listenfigur. „Was kann ich jetzt tun?“ (Auto-Player): scannen / Depot-Tür prüfen / Berechtigung zeigen statt zu schießen.
+
+**Prompt-Profil:** Audit-Techniker mit Scanner an der Andockschleuse der *La Vuelta*, Berechtigung in der anderen Hand, Schiffslicht.
+
+## 201. S. Marek
+
+**Tunguska-Audit-Team · Scharfschütze, Warnschuss streifte Nadia**
+
+Waffe gesenkt, sah Anselm an, der Platz gemacht hatte für einen Menschen statt für ein Ziel. Ein voller Vorname ist für ihn nicht gesetzt; im Missionsbuch steht er als S. Marek.
+
+**Leben und Familie:** Scharfschütze des Tunguska-Audit-Teams, auf dem Wartungssteg gegenüber Ruths und Ilyas Positionen. Familie ist für ihn nicht gesetzt.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** In Akt 4 schießt Marek den Warnschuss in die Wand über Anselms Nische, als Anselm sich bewegt, um Nadia Platz zu machen, die Kinder aus dem Korridor zieht; der Schuss streift Nadia am Arm. Anselms Schuss fällt nicht; Mareks fällt und trifft fast. Er steht hier, damit „Warnschuss“ einen Schützen mit Namen hat und Nadia nicht von einem Verfahren gestreift wurde, sondern von einem Menschen, der zielte.
+
+**Preis:** Ein Warnschuss, den er verantworten kann — oder keiner. Er kann ihn nicht ganz verantworten; Nadia trägt den Verband.
+
+**Andenken:** Die Wand über Anselms Nische; Nadias verbundener Arm.
+
+**Beziehungen:** Anselm Vogt: machte Platz statt zu zielen. Nadia Okafor: gestreift, Kinder im Korridor. Ruth und Ilya: Scharfschützen gegenüber, ohne Schuss. Juristin, Jonas, Piotr: sein Team.
+
+**Hierarchie:** Tunguska-Audit (Kholod, nur Stimme) → Die Juristin → **S. Marek** (Scharfschütze, Wartungssteg). Auto-Player Mission 4/5, keine Listenfigur; als ARO nur Ausweichen, solange kein Schuss auf das Audit-Team gefallen ist.
+
+**Roman: Gegenseite „The Fifteenth“:** „Wenn Marek seine Waffe hebt, dann sagen wir Namen, Tobias. Keine Ziele. Namen, bis er es hört.“
+
+**Freizeit:** Nicht gesetzt.
+
+**Spielkarte-Hinweis:** Auto-Player-Karte, keine Listenfigur, keine Punkte fürs Ausschalten. „Was kann ich jetzt tun?“ (Auto-Player): Gewehr gesenkt halten / Warnschuss verantworten / quer legen, wenn kein Schuss gefallen ist.
+
+**Prompt-Profil:** Audit-Scharfschütze auf dem Wartungssteg der *La Vuelta*, Gewehr gesenkt, Korridor und Kapelle darunter, kaltes Licht.
+
 
 ## Zeitlinie
 

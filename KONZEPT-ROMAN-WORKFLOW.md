@@ -59,9 +59,9 @@ weil der erste Versuch an Füllsätzen gescheitert ist. Passt der Akt, läuft al
 - [x] G3.07 Gesamtprüfung, „Zug an Claude“
 
 ### Nach Prüfung je Gegenseite
-- [ ] GX.01 Figuren ins Charakterbuch, Briefings im Missionsbuch abgleichen (Muse)
-- [ ] GX.02 Ein Stimmungsbild je Abschnitt mit Register (Muse, erst wenn der Text steht)
-- [x] GX.03 Web bauen, Startseite verlinken (Claude). PDF auf Rinaldos Wort, Hörbuch baut Rinaldo.
+- [x] GX.01 Figuren ins Charakterbuch, Briefings im Missionsbuch abgleichen (Muse)
+- [ ] GX.02 Ein Stimmungsbild je Abschnitt mit Register (Muse) — Register je 280 fertig, Akt-1-Hubs je 10/280 generiert, je 270 offen
+- [ ] GX.03 Web bauen, Startseite verlinken (Claude). PDF auf Rinaldos Wort, Hörbuch baut Rinaldo.
 
 ### Weitere Bände (ab Band 6, `KONZEPT-BAND6-11-ABRISS.md`)
 Noch nicht freigegeben. Je Band:
