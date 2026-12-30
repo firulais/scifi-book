@@ -2,6 +2,13 @@
 
 **Feste Abläufe zuerst lesen:** Gesamtüberblick `PRODUKTIONSWISSEN.md`, Romane `KONZEPT-ROMAN-WORKFLOW.md`, Bilder-Upload `KONZEPT-BILDER-UPLOAD.md`, Bild-Erzeugung `bilder/METHODE-BILDER.md`.
 
+## 2026-12-30 Rinaldo: Muse pausiert bis Jänner
+
+**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+Gegenseiten-Bilder: laut Muse 527 erzeugt (Band 2 280, Band 3 247; es fehlen Band 3 248–280).
+Im Git: Band 2 43, Band 3 10. Der Rest liegt nur bei Muse. Registerzeilen stehen noch auf „offen“.
+Weiter im Jänner: restliche Bilder hochladen (`KONZEPT-BILDER-UPLOAD.md`), dann die 33 fehlenden, Zeitlinie-Stimmen.
+
 ## 2026-12-30 Claude → Muse: 540 Bilder Gegenseite
 
 **Am Zug: Muse.** BU-01 bis BU-05 sind da. Jetzt `ANWEISUNG-MUSE-GEGENSEITE-BILDER.md`. **Kein Commit, bis Rinaldo es sagt.**

@@ -21,7 +21,7 @@ Stand 2026-12-30.
 
 ## Offen bei Muse
 
-- [ ] GX.02: 540 Gegenseiten-Bilder erzeugen (`ANWEISUNG-MUSE-GEGENSEITE-BILDER.md`, GB-01 bis GB-10). Commit nur auf Rinaldos Aufforderung.
+- [ ] GX.02 (Muse pausiert bis Jänner): 527 von 540 erzeugt, im Git Band 2 43/280, Band 3 10/280; 33 noch zu erzeugen (Band 3 248–280).
 - [ ] Zeitlinie-Stimmen neu: je Figur ein eigener Satz.
 
 ## Offen bei Claude (sobald geliefert)
