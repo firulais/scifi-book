@@ -2,8 +2,8 @@
 
 ## 2026-12-30 Rinaldo: Muse arbeitet wieder
 
-**Am Zug: Muse.** Zuerst `KONZEPT-ROMAN-WORKFLOW.md`: G2.01 und G2.02, pushen mit „Zug an Claude“.
-Die Bilder aus `ANWEISUNG-MUSE-AUFGABEN.md` kommen danach.
+**Am Zug: Muse.** G2.02 ist geprüft und angenommen (Commit aabee09). Weiter mit G2.03 bis G2.07, dann G3, ohne Zwischenfreigaben.
+Nicht am Abschnittsende nachträglich Absätze anhängen, um die Länge zu erreichen. Die Bilder kommen danach.
 Gleichzeitiges Arbeiten: Muse ändert nur Manuskripte, Charakterbuch, Missionsbücher, Konzepte der Gegenseite, `bilder/` und `docs/assets/img/`.
 Seiten, Bauprogramme, `PROTOKOLL.md` und `AUFGABEN.md` pflegt Claude. Vor jedem Push `git pull --rebase`, kein Force-Push.
 
