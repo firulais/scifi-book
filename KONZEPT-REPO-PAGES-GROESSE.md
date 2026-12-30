@@ -116,3 +116,62 @@ ohne Rinaldos Freigabe je Maßnahme. Gilt für `firulais/scifi-book`,
 - 2026-12-30: Konzept erstellt nach Audio-Push `fcc7543` und
   Größenprüfung (Repo grob 2,7 GB, Pages-Limit 1 GB überschritten).
   Keine Umsetzung, keine Löschung.
+
+## Ergebnisse 30.12.2026 (Claude)
+
+### RG-01 Messung (lokaler Klon, MB = 1.000.000 Byte)
+| Was | MB |
+|---|---|
+| Arbeitsstand ohne .git | 2.076 |
+| .git | 2.489 |
+| docs/ (veröffentlicht) | 1.953 |
+| davon Audio | 1.606 |
+| davon Bilder | 214 |
+| davon PDF | 100 |
+
+Größte Dateien: `docs/pdf/Two-Lieutenants-Band3.pdf` 18.8 MB; `docs/pdf/Open-or-Burn-Band1.pdf` 14.7 MB; `docs/pdf/Open-or-Burn-Shasvastii.pdf` 14.4 MB; `docs/pdf/Open-or-Burn-Charakterbuch.pdf` 12.8 MB; `docs/pdf/Paper-Flag-Band2.pdf` 11.9 MB. Keine Datei nahe 100 MB.
+
+### RG-03 Entscheidungskarte: Wohin mit dem Audio?
+Empfehlung C (Cloudflare R2): die Seite wird ohne Audio 347 MB groß. Ja / Nein / Anders (A, B oder D).
+
+### RG-04 Bilder, die keine Seite nennt
+24 Dateien, 3.4 MB. Prüfung nur nach Dateinamen; Namen, die erst im Skript zusammengesetzt werden, erscheinen fälschlich. Nichts gelöscht.
+- `docs/assets/img/band4-pano-abschnitt-157.webp`
+- `docs/assets/img/band4-pano-abschnitt-214.webp`
+- `docs/assets/img/band4-pano-abschnitt-147.webp`
+- `docs/assets/img/band4-pano-abschnitt-204.webp`
+- `docs/assets/img/band4-pano-abschnitt-223.webp`
+- `docs/assets/img/band4-pano-abschnitt-192.webp`
+- `docs/assets/img/band4-pano-abschnitt-207.webp`
+- `docs/assets/img/band4-pano-abschnitt-162.webp`
+- `docs/assets/img/titel-two-lieutenants-charaktere.webp`
+- `docs/assets/img/band4-pano-abschnitt-219.webp`
+- `docs/assets/img/band4-pano-abschnitt-184.webp`
+- `docs/assets/img/band4-pano-abschnitt-165.webp`
+- `docs/assets/img/band4-pano-abschnitt-167.webp`
+- `docs/assets/img/spielkarten/waffe-pistole.webp`
+- `docs/assets/img/spielkarten/lina-park-ausweis.webp`
+- `docs/assets/img/spielkarten/mara-voss-ausweis.webp`
+- `docs/assets/img/spielkarten/osshae-ausweis.webp`
+- `docs/assets/img/spielkarten/denis-adeyemi-ausweis.webp`
+- `docs/assets/img/spielkarten/waffe-assault-pistol.webp`
+- `docs/assets/img/spielkarten/waffe-combi-rifle.webp`
+- `docs/assets/img/spielkarten/icons/aktion-klettern.svg`
+- `docs/assets/img/spielkarten/icons/aktion-feuerunterstuetzung.svg`
+- `docs/assets/img/spielkarten/icons/aktion-deckung.svg`
+- `docs/assets/img/spielkarten/icons/aktion-lieutenant.svg`
+
+### RG-05 Budget je Folgeband (Schätzung: Bestand geteilt durch 5 Bände)
+| Art | MB je Band | Band 6–11 (6 Bände) |
+|---|---|---|
+| Audio | 321 | 1.928 |
+| Bilder | 43 | 256 |
+| PDF | 20 | 120 |
+
+Schon ohne Audio wachsen Bilder und PDF um rund 376 MB auf 723 MB. Ab etwa Band 11 wird auch das für Pages (1 GB) eng. Audio in docs/ passt für keinen weiteren Band.
+
+### RG-07
+Vermerkt: kein Umschreiben der Git-Geschichte, kein Force-Push ohne eigenes Konzept und Rinaldos Freigabe.
+
+### RG-02 Live-Prüfung Hörbuch (30.12.2026, ca. 16:40)
+Alle 8 Tracks: erster und letzter Abschnitt als Datei live abrufbar (16 von 16, keine Fehlerseite). Abgespielt: Band 4 PanO §1. Pages-Deployment zum Stand 904e00a erfolgreich. RG-01 bis RG-07 damit bearbeitet; offen bleibt nur die Entscheidung RG-03.

@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Aufgabenliste abgearbeitet: Figurenkästen, § im Hörbuch, Google-Stimmprobe, RG-01–07, Muse-Auftrag C, AUFGABEN neu | diverse | dieser |
 | Spielkarten Denis, Lina, Osshae, Orbit im Mara-Design (.md + Web + Karten-PDF); Charakterbuch-Spielkarten von cm auf Zoll | charakterbuch/karten/, charakterbuch/CHARAKTERBUCH.md, docs/ | dieser |
 | Menü am Computer umgebaut (eine Zeile, Band-Karten, zweite Zeile auf Buchseiten); Version 20261230g | tools/menue.js, docs/ | dieser |
 | Meldung bei „Zug an Claude“ als GitHub Action eingerichtet | .github/workflows/zug-an-claude.yml | dieser |

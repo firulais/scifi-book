@@ -338,3 +338,7 @@ Lesertexte, kein internes Konzept. Der Leser will wissen: Welche Geschichte kann
 - HB-W01: Übersicht als eigene Seite wie oben, oder nur Karten auf der Startseite? Empfehlung: eigene Seite, Navigation kürzer.
 - HB-W02: Dauer als „ca. 2,5 Std.“ Hauptgeschichte, oder zusätzlich „alle Wege ca. 8 Std.“? Empfehlung: nur Hauptgeschichte, Rest überfordert.
 - HB-W03: Stand automatisch aus Audios ableiten wie oben? Empfehlung: ja.
+
+## Regel: große Dateien (RG-06, 30.12.2026)
+
+In Bündeln je Track oder Ordner pushen, unter 2 GB je Push, keine Datei über 100 MB. Vor dem Commit `git status` zählen. Kein Force-Push, kein Umschreiben der Geschichte.

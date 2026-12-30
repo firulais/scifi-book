@@ -36,3 +36,9 @@ Vorlage für Ton und Stil: die Missionsbilder Band 1 bis 3. Inhalt aus der jewei
 - Keine Schrift, keine Logos, keine Abzeichen.
 
 Danach „Zug an Claude“.
+
+## C) Zeitlinie: Stimmen und Bilder (nach A und B)
+
+- Je Figur und Ereignis in `ZEITLINIE.md` ein Satz in der Stimme der Figur (Ich-Form, nur was sie laut Charakterbuch wissen kann). Ablage: neue Datei `ZEITLINIE-STIMMEN.md` (Überschrift je Ereignis, Zeile je Figur).
+- Je Zeitalter der Zeitlinie ein Stimmungsbild (quer, 1200 × 675), `docs/assets/img/zeit-<n>.webp`.
+- Fertig: Commit-Nachricht mit „Zug an Claude“.

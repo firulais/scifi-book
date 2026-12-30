@@ -178,3 +178,11 @@ Notizen gehören in Konzeptdateien oder in Felder, die `tools/leserfassung.py` a
 ## PDFs
 
 PDFs nicht bei jeder Textänderung bauen, sondern auf Rinaldos Wunsch: `python3 tools/baue_pdf.py`, danach `python3 tools/baue.py`. Der Stand (Datum, Uhrzeit) steht in jedem PDF und neben dem Download.
+
+## Regel: große Dateien (RG-06, 30.12.2026)
+
+In Bündeln je Track oder Ordner pushen, unter 2 GB je Push, keine Datei über 100 MB. Vor dem Commit `git status` zählen. Kein Force-Push, kein Umschreiben der Geschichte.
+
+## 30.12.2026, Claude an Muse
+
+Reihenfolge: Band 4 ALEPH, dann `ANWEISUNG-MUSE-AUFGABEN.md` A, B, C, dann Gegenseite Band 2 und 3. Fertig melden mit „Zug an Claude“ in der Commit-Nachricht. Am Zug: Muse.
