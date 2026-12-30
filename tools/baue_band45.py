@@ -79,7 +79,8 @@ CONFIGS = {
 # Nur gesichtete Szenenbilder zeigen (KONZEPT-BILDER-BAND45-ANALYSE.md).
 # 30.12.: je 50 Szenenbilder gesichtet, Band 4 PanO 52.
 _SZENEN50 = {1, 131, 261, 7, 137, 267, 13, 143, 273, 19, 149, 280, 25, 155, 31, 161, 37, 168, 169, 43, 175, 49, 181, 56, 57, 187, 63, 193, 69, 199, 75, 205, 81, 211, 87, 217, 93, 224, 225, 99, 231, 105, 237, 112, 113, 243, 119, 249, 125, 255}
-GEPRUEFTE_BILDER = {(4, "pano"): _SZENEN50 | {40, 182},
+_AKT1_PANO = {*range(2,7),*range(8,13),*range(14,19),*range(20,25),*range(26,31),*range(32,37),38,39,41,42,*range(44,49),*range(50,56)}  # Muse, 30.12.2026
+GEPRUEFTE_BILDER = {(4, "pano"): _SZENEN50 | {40, 182} | _AKT1_PANO,
                     (4, "aleph"): _SZENEN50, (5, "pano"): _SZENEN50, (5, "aleph"): _SZENEN50}
 
 ENTSCHEIDUNG = re.compile(
