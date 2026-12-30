@@ -1,35 +1,57 @@
-# Gegenseite für Band 2 und 3: Auftrag an Muse (30.12.2026)
+# Konzept Gegenseite Band 2 und 3 (30.12.2026, Claude)
 
-Wie bei Band 1: ein zweiter Roman, synchron zum Haupttrack. Unten stehen nur Wünsche.
-Alles andere erfindest du. Wir wollen überrascht werden: innovativ, kreativ, mit Wundern.
-Wenn du eine bessere Idee hast als unsere, nimm deine.
+Grobe Leitplanken für Muse. Wo du eine bessere, überraschendere Idee hast, nimm deine.
+Tatsachen des Haupttracks bleiben; vor dem Schreiben die Manuskripte lesen.
 
-## Band 2 Paper Flag: die Shindenbutai
+## Band 2: „No Return Address“ (Shindenbutai)
 
-- Ein Staat, den niemand anerkennt, hat trotzdem eine Feldpost. Ihre Marken gelten nirgends.
-  Jemand trägt die Briefe trotzdem. Einer ist an Mara adressiert, geschrieben, bevor sie einander kannten.
-- Tanabe verbrennt fehlerhafte Kalligrafie. Was steht wirklich auf diesen Blättern?
-- Der Kaiser: Alle handeln in seinem Namen, niemand hat ihn gehört. Bis einer glaubt, ihn zu hören.
-- Ein Regen in der Wüste, und eine Flagge aus Papier.
+**Erzählerin:** Rin Hoshino, Aufklärerin. Sie erbt die Feldpost eines Staates, den niemand anerkennt:
+Ihre Marken gelten nirgends, die Briefe werden trotzdem ausgetragen, zu Fuß, zu Lebenden und zu Gräbern.
 
-## Band 3 Two Lieutenants: die Nomads
+**Die Überraschung:** Im Sack liegt ein Brief aus dem Uprising, adressiert „An die von drüben, die unsere
+Namen ausspricht“. Er hat Jahrzehnte auf eine Empfängerin gewartet. Mara ist die erste, die passt.
 
-- Jeder der Vierzehn hat die Liste bekommen und hält jemand anderen für den zweiten Lieutenant.
-- Der fünfzehnte Name fehlt. Zwischen den Kapiteln tauchen Zettel auf, unterschrieben mit einem Strich.
-  Ob sie von Mario sind, bleibt offen, so wie im Haupttrack.
-- Elenas Quartierbuch: Rezepte, die in Wahrheit etwas anderes festhalten.
-- Etwas zwischen Blade Runner und Matrix: Jemand merkt, dass eine seiner Erinnerungen an 03:17 nicht seine ist.
+**Das Wunder daneben:** Tanabe schreibt im Voraus für jeden ihrer Leute das Blatt mit seinem Namen, auch
+für sich. Die fehlerhaften verbrennt sie. Am Ende gelingt ihr ein vollkommenes: Rins. Sie verbrennt es.
+
+| Akt | Gegenseite |
+|---|---|
+| 1 Die Flagge aus Papier | Rin bekommt den Sack. Ein Brief hat keinen Namen. |
+| 2 Gäste des Kaisers | Die „Gäste“ aus Sicht der Gastgeber. Rin hält Mara für die falsche Empfängerin. |
+| 3 Die alten Narben | Die Zustellungen führen zu den Veteranen; jeder kennt ein Stück vom Schreiber. |
+| 4 Sandtrap | Shohei stirbt; er hatte den Brief all die Jahre getragen. In der Nacht regnet es, die Tusche läuft aus der Flagge, sie marschieren unter weißem Papier. |
+| 5 Was ein Name kostet | Rin muss entscheiden: zustellen oder behalten. Was Mara liest, hängt am Weg des Lesers. |
+
+Offen lassen: Ob die Stimme des Kaisers echt ist. Daichi Mori könnte es prüfen und schaltet das Gerät ab.
+
+## Band 3: „The Fifteenth“ (Nomads, La Vuelta)
+
+**Erzählerin:** Vera Antonova, die fremde Knöpfe sammelt und als Erste sagt: „Er hat sich selbst gestrichen.“
+
+**Die Überraschung:** Um 03:17 geht Mario seit Jahren seine Runde: Türen, Herd, ein Becher Kaffee. Die Runde
+findet weiter statt. Nach und nach zeigt sich: Jeder der Vierzehn hat unbemerkt eine seiner Gewohnheiten
+übernommen. Der Fünfzehnte fehlt nicht, er ist auf alle verteilt.
+
+**Der Zweifel:** Nulo findet Aufzeichnungen, die ihn selbst um 03:17 an der Tür zeigen. Er erinnert sich nicht.
+Ob Mario lebt, bleibt offen, wie im Haupttrack.
+
+| Akt | Gegenseite |
+|---|---|
+| 1 Die Liste | Vera findet in der leeren Kabine einen Knopf, der dort nicht sein kann. Eine Fremde bekommt ihre Namen. |
+| 2 Mario | Die Suche; überall sind seine Spuren frischer als sein Verschwinden. |
+| 3 Zwei Befehle | Warum Lucia und Tobias: Keiner allein soll die Familie verkaufen oder opfern können. |
+| 4 Der Sin-Eater wartet | Anselm wartet auf den, der um die Ecke kommt, und es ist die Stunde der Runde. |
+| 5 293 Punkte | Sieben Punkte fehlen auf 300. Elena weiß, für wen der Platz ist. Vera näht den fünfzehnten Knopf an. |
 
 ## Für beide
 
-- Die Gegenseite hat recht aus ihrer Sicht. Sie ist nicht der Feind von Mara, sie ist eine zweite Wahrheit.
-- Der Leser des Haupttracks soll dort Dinge sehen, die er falsch verstanden hat.
-- Tatsachen aus dem Haupttrack bleiben. Treffpunkte sind die fünf Missionen.
-- Gleiche Form wie bisher: 280 Abschnitte, fünf Akte, Haupttrack 100, nur erwachsene Hauptfiguren.
+- Die Gegenseite ist nicht Maras Feind, sie hat eine zweite Wahrheit. Der Leser des Haupttracks sieht
+  Dinge, die er falsch verstanden hat.
+- 280 Abschnitte, fünf Akte, Haupttrack 100, Treffpunkte sind die fünf Missionen, nur erwachsene Hauptfiguren.
 - Keine Boote.
 
 ## Ablauf
 
-1. Je Band eine Seite Konzept: wer erzählt, was die Überraschung ist, was in jedem Akt geschieht. Dann „Zug an Claude“.
-2. Rinaldo gibt frei.
-3. Akt 1 als Probe, danach der Rest.
+1. Rinaldo gibt die Konzepte frei.
+2. Muse schreibt Akt 1 als Probe, Claude prüft gegen den Haupttrack.
+3. Danach der Rest.
