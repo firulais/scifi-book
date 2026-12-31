@@ -1,4 +1,4 @@
-# Konzept: Bilder lokal bauen — DeepSeek CLI → Stable Diffusion REST
+# Konzept: Bilder bauen — DeepSeek CLI → Stable Diffusion lokal oder Civitai
 
 Stand: 2026-12-31. Reihe: „Playable Books Human Sphere“ (unclesrouge).
 Status: **Konzept, keine Umsetzung.** Erst offene Fragen (Abschnitt 12)
@@ -358,3 +358,183 @@ die offenen Fragen beantwortet und die Probe freigibt.
 - Kein Testspiel, keine Balance-Aussage durch Bilder.
 - Bilder sind Fan-Arbeit: gratis, nicht-kommerziell, inoffiziell,
   eigene Prompts, keine offiziellen Artworks/Logos/Regeltexte.
+
+## 15. Variante C: Civitai („Club“) statt lokalem Stable Diffusion
+
+Ergänzt 2026-12-31 auf Rinaldos Wunsch. Gemeint ist: keine eigene
+GPU, kein lokaler Stable-Diffusion-Service. DeepSeek CLI schreibt
+weiter nur den Prompt (Abschnitte 5–6 unverändert), das Python-Skript
+schickt ihn an Civitais Cloud-Generator und lädt das Ergebnis herunter.
+Register, Prüfung, Upload und Probe-Pflicht bleiben gleich.
+
+```text
+Manuskript + Register → Python → DeepSeek CLI → Prompt-JSON
+        → Python → Civitai (CLI/API, Buzz) → Bild herunterladen
+        → WebP 1600×768 → Register → Prüfung → Upload ≤ 40
+```
+
+### 15.1 Was „Club“ hier heißt: Konto, Mitgliedschaft, Buzz
+
+- Civitai ist Plattform für Community-Modelle/LoRAs plus
+  Online-Generator. Generieren kostet **Buzz** (Civitai-Guthaben),
+  auch ohne Mitgliedschaft; ein kostenloses Konto kann generieren.
+- Mitgliedschaft („Club“, Stand der Civitai-Hilfe Nov. 2026, vor
+  Kauf auf civitai.com/pricing prüfen): Bronze 10 US$/Monat =
+  10.000 Green Buzz/Monat, Silver 25 US$ = 25.000, Gold 50 US$ =
+  50.000; dazu Bonus auf Buzz-Käufe, mehr Bilder je Job
+  (8/10/12), private Modelle, Priorität. Mitgliedschaft ist
+  optional; Buzz kann auch einzeln gekauft werden.
+- Buzz-Farben beachten: Green Buzz für civitai.com (PG/PG-13),
+  Blue Buzz gratis verdient, Yellow Buzz für civitai.red
+  (unbeschränkt). Für unsere Bilder (erwachsen, aber kein
+  expliziter Inhalt, 18+ nur wegen Gewalt/Themen) ist
+  civitai.com mit Green/Blue Buzz der vorgesehene Weg;
+  civitai.red nur, wenn der Generator auf .com eine Szene
+  ablehnt — dann erst Rinaldo fragen, nicht automatisch wechseln.
+- **Kosten je Bild sind nicht fest**: Sie hängen von Modell,
+  Schritten, Größe und Zusatz-LoRAs/Lizenzgebühren ab. Vor jeder
+  Serie erst Kostenschätzung holen (15.3), nie aus dem Gedächtnis
+  mit „x Bilder für y Buzz“ rechnen. Beispiel aus Civitai-Doku:
+  manche gehosteten Modelle kosten pauschal je Bild (z. B. 65 Buzz),
+  klassische SDXL-Checkpoints liegen anders. Die Probe misst den
+  echten Preis je Bild für unser gewähltes Modell.
+- Buzz ist nicht rückerstattbar und eine abgeschickte Generierung
+  wird beim Annehmen belastet; Abbruch holt nichts sicher zurück.
+  Deshalb: erst `--dry-run`/Kostenschätzung, dann ein Bild,
+  dann Serie. Budgetgrenze je Lauf im Skript (15.3).
+
+### 15.2 Zwei technische Wege
+
+**Weg C1: Civitai CLI (einfachster Start).**
+`civitai generate "<prompt>"` erzeugt ein Bild auf Civitais
+Generator. Wichtig aus der Civitai-Doku:
+
+- `--dry-run` schätzt die Kosten und gibt nichts aus.
+- `--max-cost <Buzz>` verweigert lokal, wenn die Schätzung darüber
+  liegt. Das ist **keine serverseitige Obergrenze**: Die echte
+  Belastung kann über der Schätzung liegen.
+- Anmeldung braucht die AI-Services-Berechtigung: persönlicher
+  API-Schlüssel (`civitai login --token <key>`) oder Browser-Login
+  mit `civitai login --scopes generate`. Standard-Login ohne
+  Scopes wird für Generierung abgelehnt.
+- Schlüssel nie ins Git, nie in den Chat; nur lokal in der
+  Civitai-CLI-Konfiguration / Umgebungsvariable auf Rinaldos Rechner.
+
+**Weg C2: Civitai Orchestration API (für das Python-Skript).**
+`POST https://orchestration.civitai.com/v2/consumer/workflows`
+mit `Authorization: Bearer <Token>`, Workflow-JSON mit Modell,
+Prompt, Negative Prompt, Größe, Seed, LoRAs. Antwort enthält
+Workflow-ID und Bild-URLs; die URLs sind signiert und laufen ab —
+Skript lädt sofort herunter, wandelt nach WebP 1600×768 und
+speichert unter dem Register-Dateinamen. Kostenvorschau über den
+`whatif`-Parameter, wo das gewählte Rezept ihn unterstützt.
+
+Empfehlung: Probe mit C1 von Hand (3 Bilder, Kosten sehen),
+Serie erst mit C2 im Skript `tools/bilder_lokal.py` als
+Backend `--backend civitai` neben `--backend a1111|comfyui`.
+DeepSeek-Paket und Prompt-JSON bleiben identisch; nur der
+Bild-Schritt wechselt. So bleibt der lokale Weg später offen.
+
+### 15.3 Ablauf im Skript (Backend Civitai)
+
+1. Register lesen, offene Abschnitte sammeln (wie Abschnitt 7).
+2. DeepSeek-JSON erzeugen und validieren; Prompt ins Register,
+   **bevor** Buzz ausgegeben wird.
+3. Kostenschätzung je Bild holen (`--dry-run`/`whatif`);
+   Summe gegen Lauf-Budget prüfen (z. B. `--max-buzz 2000`).
+   Über Budget: Stopp und melden, nichts abschicken.
+4. Ein Bild je Abschnitt abschicken (kein Batch, bis Probe
+   abgenommen ist); Workflow-ID, Modell/Version, LoRAs, Seed,
+   geschätzte und — wenn gemeldet — echte Buzz-Kosten ins
+   Register schreiben.
+5. Ergebnis sofort herunterladen (signierte URL verfällt),
+   nach WebP 1600×768 wandeln, nie vorhandene Datei ohne
+   `--force` überschreiben.
+6. Fehler/Ablehnung (Moderation, Warteschlange, Timeout):
+   Abschnitt als fehlerhaft melden, höchstens 1 Wiederholung,
+   keine Endlosschleife, die Buzz frisst. Bei unklarem Ausgang
+   (Timeout nach Absenden) erst Workflow-Status prüfen,
+   nicht blind neu abschicken — sonst doppelt bezahlt.
+7. Laufbericht mit Zahlen: erzeugt/fehlerhaft, Buzz geschätzt/
+   gemeldet, Restguthaben nur, wenn die CLI es zeigt.
+
+### 15.4 Modell, LoRA, Identität auf Civitai
+
+- Vorteil: große Auswahl an Anime-/Illustrations-Checkpoints
+  (SDXL/Flux u. a.) und LoRAs, ohne Download und ohne VRAM-Grenze;
+  Modellwechsel ist ein Parameter, kein Neuaufbau.
+- Vor Einsatz je Modell/LoRA prüfen: Lizenz und Nutzungsregeln
+  (Fan-Projekt, gratis, nicht-kommerziell, inoffiziell),
+  ob Generierung auf Civitai erlaubt ist und ob eine
+  Lizenzgebühr je Bild anfällt. Modellname + Version + LoRAs
+  ins Register, sonst nicht reproduzierbar.
+- Identität wie Abschnitt 8.3, nur in der Cloud: Stufe 1
+  Prompt-Profil, Stufe 2 img2img/Referenz, soweit der gewählte
+  Civitai-Workflow es unterstützt, Stufe 3 eigene LoRA je
+  Hauptfigur — Civitai bietet LoRA-Training gegen Buzz an;
+  das wäre ein eigenes Konzept mit Trainingsbildern, Kosten
+  und Abnahme, nicht Teil dieser Erweiterung.
+- Keine offiziellen Infinity-Artworks/Logos als Referenz
+  hochladen; Referenzbilder nur unsere eigenen Blätter.
+  Buchseiten nie hochladen, nie ins Git.
+
+### 15.5 Datenschutz und Grenzen
+
+- Prompt und Referenzbilder gehen an Civitai-Server (Cloud).
+  Manuskripttext geht **nicht** an Civitai — nur der kurze
+  Bild-Prompt aus dem DeepSeek-JSON. DeepSeek-Seite wie in
+  Abschnitt 5/12 (lokal oder API) bleibt getrennt zu klären.
+- Erzeugte Bilder können auf Civitai im Konto sichtbar sein;
+  Sichtbarkeit (privat/öffentlich) vor der Probe im Konto
+  prüfen und auf privat stellen, soweit möglich. Nichts
+  automatisch veröffentlichen.
+- Abhängigkeit: Preise, Buzz-Regeln, Modelle und API können
+  sich ändern oder wegfallen; Warteschlangen und
+  Moderations-Ablehnungen sind möglich. Register mit Prompt/
+  Seed/Modell macht den Wechsel zurück zu lokalem SD oder zu
+  einem anderen Anbieter möglich.
+- Kein Verkauf, keine kommerzielle Nutzung der Bilder über
+  das Fan-Projekt hinaus; Civitai-/Modellbedingungen gehen vor.
+
+### 15.6 Vergleich lokal vs. Civitai
+
+| Punkt | Lokal (Abschnitt 8) | Civitai (Variante C) |
+|---|---|---|
+| Hardware | GPU/VRAM nötig | keine, nur Internet |
+| Kosten | Strom/Zeit, einmalig Einrichtung | Buzz je Bild, Mitgliedschaft optional |
+| Einrichtung | A1111/ComfyUI + Modell-Download | Konto + API-Schlüssel/CLI-Login |
+| Modellwahl | was lokal liegt | großer Katalog, Lizenz je Modell prüfen |
+| Identität | IP-Adapter/LoRA lokal | Workflow-abhängig, LoRA-Training gegen Buzz |
+| Datenschutz | alles auf eigenem Rechner | Prompt/Referenz in der Cloud |
+| Tempo | GPU-abhängig, keine Warteschlange | Warteschlange/Priorität je Mitgliedschaft |
+| Risiko | Einrichtung/Updates | Preis-/Regeländerung, Ablehnung, Guthaben |
+
+### 15.7 Offene Fragen (zusätzlich zu Abschnitt 12)
+
+- OF-LB-07: Civitai-Konto vorhanden? Mitgliedschaft (Bronze/
+  Silver/Gold) oder nur Buzz kaufen — oder erst kostenlos mit
+  Blue Buzz proben?
+- OF-LB-08: Weg C1 (CLI von Hand) für die Probe, C2 (API im
+  Skript) für die Serie — so ok?
+- OF-LB-09: Welches Modell/LoRA für den Anime-Stil? Auswahl
+  gemeinsam nach Lizenz und Probe, nicht aus dem Gedächtnis.
+- OF-LB-10: Buzz-Budget je Lauf und je Band (Obergrenze im
+  Skript), und wer kauft Buzz/Mitgliedschaft (Rinaldo selbst,
+  keine Wallet über Muse)?
+- OF-LB-11: Sichtbarkeit im Civitai-Konto privat stellen,
+  bevor die Probe läuft — erledigt Rinaldo im Konto?
+
+### 15.8 Aufgaben (zusätzlich zu Abschnitt 13)
+
+| Code | Aufgabe | Status | Abnahme |
+|---|---|---|---|
+| LB-09 | Civitai-Konto/Buzz/Sichtbarkeit klären (OF-LB-07, 10, 11) | offen | Angaben im Konzept ergänzt |
+| LB-10 | Probe C1: 3 Bilder Band 3 §248–280 per Civitai CLI, Kosten notieren | offen | Kontaktbogen + Buzz je Bild, Rinaldos Abnahme |
+| LB-11 | Backend `--backend civitai` (C2 API) in `tools/bilder_lokal.py` inkl. Budget-Stopp | offen | Trockenlauf: Schätzung ohne Ausgabe, 1 Testbild |
+| LB-12 | Serie erst nach LB-10-Abnahme: Rest §248–280, Register schließen | offen | Band 3 280/280, Kosten im Register |
+
+Quellen (gelesen 2026-12-31): Civitai Developer „Generating
+images from the CLI“ (developer.civitai.com/site/guide/cli-generate),
+Civitai Education „Guide to Membership Tiers“
+(education.civitai.com/civitais-guide-to-membership-tiers/).
+Preise/Buzz vor Kauf und vor Serie erneut prüfen; sie ändern sich.
