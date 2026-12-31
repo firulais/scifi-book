@@ -10,6 +10,7 @@ Stand 2026-12-30.
 ## Sammelliste kleine Änderungen
 
 - [ ] K1 bis K3: `KONZEPT-KLEINE-AENDERUNGEN.md`. Umsetzen erst auf Rinaldos ausdrückliches Wort.
+- [ ] CV-01 bis CV-04: Bilder über Civitai prüfen (`KONZEPT-BILDER-CIVITAI.md`).
 
 ## Offen bei Rinaldo
 
