@@ -1,5 +1,6 @@
 """Civitai CLI aufrufen und das Bild als WebP unter dem Register-Namen speichern.
 Wiederholung nur bei Netzfehler, wenn nachweislich nichts eingereicht wurde."""
+import json
 import re, subprocess, sys, time
 from pathlib import Path
 from gemeinsam import ARBEIT, ROOT, Fehler, config, als_programm
@@ -40,14 +41,30 @@ def befehl(a, ordner):
         namen = ", ".join(f"Bild {i + 1} = {r['name']}" for i, r in enumerate(a["referenzen"]))
         text += f" {c['referenz_hinweis']} {namen}."
     cmd = [exe] if not exe.endswith(".py") else [sys.executable, exe]
-    cmd += ["generate", text, "--yes", "--ecosystem", c["ecosystem"],
-            "--aspect-ratio", c["aspect_ratio"], "--max-cost", str(c["max_cost_je_bild"]),
-            "--out-dir", str(ordner), "--out-name", "roh-{n}{ext}"]
-    if a.get("muse2"):
-        cmd += ["--checkpoint", str(c["checkpoint_muse2"])]
+    inhalt = [text, "--ecosystem", c["ecosystem"], "--aspect-ratio", c["aspect_ratio"]]
     for r in a.get("referenzen", []):
-        cmd += ["--image", str(als_png(r["datei"]))]
-    return cmd
+        inhalt += ["--image", str(als_png(r["datei"]))]
+    if a.get("muse2"):
+        inhalt = ["--input", str(muse2_auftrag(cmd, inhalt, ordner))]
+    return cmd + ["generate", *inhalt, "--yes", "--max-cost", str(c["max_cost_je_bild"]),
+                  "--out-dir", str(ordner), "--out-name", "roh-{n}{ext}"]
+
+
+def muse2_auftrag(cmd, inhalt, ordner):
+    """--checkpoint scheitert bei Muse 2 (404 "Missing model file"): den Auftrag von
+    der CLI bauen lassen (lädt die Referenzen hoch, kostenlos), Version eintragen."""
+    r = subprocess.run(cmd + ["generate", *inhalt, "--print-input"], capture_output=True,
+                       text=True, encoding="utf-8", errors="replace", timeout=900)
+    try:
+        auftrag = json.loads(r.stdout)
+    except ValueError:
+        aus = r.stdout + r.stderr
+        art = Gesperrt if re.search(r"unauthorized|not logged in|forbidden|scope", aus, re.I) else Fehler
+        raise art("Civitai (Auftrag bauen): " + aus[-400:])
+    auftrag["model"] = {"id": config()["checkpoint_muse2"]}
+    datei = ordner / "auftrag.json"
+    datei.write_text(json.dumps(auftrag, ensure_ascii=False), encoding="utf-8")
+    return datei
 
 
 def run(a):

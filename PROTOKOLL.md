@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Muse 2: 404 bei --checkpoint umgangen (Auftrag per --print-input/--input) | tools/bildprogramm, KONZEPT | dieser |
 | Muse 2 wählbar (--muse2); Referenzen auf 2:3 aufgefüllt, damit Hochformat kommt | tools/bildprogramm, KONZEPT | dieser |
 | Abgelehnte Prompts: überspringen, Stopp erst beim dritten | tools/bildprogramm, KONZEPT | dieser |
 | Hochformat anfordern, Querformat wird angenommen; Abbruch bei leerem Guthaben an echte CLI-Meldungen angepasst | tools/bildprogramm, KONZEPT, AUFGABEN.md | dieser |

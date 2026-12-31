@@ -865,7 +865,7 @@ Vorgabe Rinaldo: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unt
 
 ### Muse Image 2 (Recherche 31.12., Civitai-Quellcode)
 
-- Gleiche Ecosystem-Kennung `MuseImage`, Version über `--checkpoint 3521840` (v1 = 3291238, Standard).
+- Gleiche Ecosystem-Kennung `MuseImage`, Version 3521840 (v1 = 3291238, Standard). `--checkpoint` geht nicht (404 "Missing model file"), daher: `--print-input`, `model.id` eintragen, mit `--input` senden.
 - Referenzbilder: v1 bis 4, v2 bis 10.
 - Mit Referenzbildern ignoriert Civitai bei beiden `--aspect-ratio` und leitet das Format aus den Referenzen ab. Versuch: Referenzen lokal auf 2:3 auffüllen (noch nicht mit echtem Bild geprüft).
 - Test: `python worker.py --satz g3 --probe 1 --echt --muse2`
