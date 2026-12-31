@@ -789,3 +789,20 @@ Schalter `--prompts`:
 
 Reihenfolge: Zuerst der Weg über die Liste (P-01 bis P-07), er braucht kein DeepSeek. Danach der DeepSeek-Weg.
 
+## 19. Grundlage: vorhandenes Programm aus `taichi-book` (Vorgabe Rinaldo, 31.12.)
+
+Das Bildprogramm wird nicht neu geschrieben, sondern aus `firulais/taichi-book` übernommen (privates Repo, `tools/civitai/` und `tools/bildschleife/`).
+
+| Vorhanden | Nutzen hier | Modul |
+|---|---|---|
+| `bildschleife.py`, `generiere()` | Civitai-Aufruf mit `--ecosystem MuseImage`, `--image`, `--max-cost`; Protokoll je Lauf; Wiederholung nur, wenn nichts eingereicht wurde | `bild` |
+| `bildschleife.py`, `deepseek_client()` | DeepSeek per API, Schlüssel aus `DEEPSEEK_API_KEY`, Modell `deepseek-flash` | `prompt_deepseek` |
+| `bildschleife.py`, `buzzbudget` | Budget je Auftrag | Worker |
+| `einfach.py` | Probelauf als Standard, `--echt`, nichts überschreiben, Stopp bei Moderationssperre | Worker |
+| `batch_civitai.bat` | Liste von Prompts, `--dry-run`, Start per Doppelklick | `prompt_liste`, `.bat` |
+| `bildschleife.py`, `bewerte()` | DeepSeek bewertet das Bild; möglich als Schalter `--pruefen` (kostet extra, offen) | neu, optional |
+
+Anzupassen: Eingabe ist das Register statt eines Ordners; mehrere `--image` je Aufruf (bisher eines); Hochformat `--aspect-ratio 2:3`; Ausgabe als WebP unter dem Register-Dateinamen; Pfad der CLI bleibt `D:\Civitai\civitai.exe`.
+
+**Stand der Aufgaben aus 18.3:** P-01 laut `taichi-book` eingerichtet (CLI-Pfad, `civitai login --scopes generate`). P-02: Muse Image läuft über die CLI mit einem Referenzbild; offen sind mehrere Referenzen und Hochformat. P-09: Zugang geklärt (API-Schlüssel). Damit entfällt die Frage „Kommandozeile oder API“ aus 17.4.
+

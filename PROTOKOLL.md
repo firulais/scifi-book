@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Bildprogramm baut auf den Werkzeugen aus taichi-book auf (Abschnitt 19) | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md | dieser |
 | Analyse Bildprogramm, Prompt-Quelle wählbar, Aufgaben P-01 bis P-12 | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md, AUFGABEN.md | dieser |
 | Kinder-Regel: Kinder dürfen altersgerecht ins Bild | Bild-Konzepte, Gegenseiten-Register, Muse-Anweisung | dieser |
 | Konzept Bildprogramm: Worker und Module (Abschnitt 17) | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md, AUFGABEN.md | dieser |
