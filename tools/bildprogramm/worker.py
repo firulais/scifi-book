@@ -68,6 +68,7 @@ def main(argv=None):
     p.add_argument("--max-buzz", type=int, default=500)
     p.add_argument("--referenzen", type=int, default=c["max_referenzen"])
     p.add_argument("--neu-senden", action="store_true")
+    p.add_argument("--muse2", action="store_true", help="Muse Image 2 statt Muse Image")
     o = p.parse_args(argv)
 
     saetze = list(c["saetze"]) if o.satz == "alle" else [o.satz]
@@ -96,6 +97,7 @@ def main(argv=None):
         datei = ARBEIT / ("arbeit" if o.echt else "probe") / f"{name}.json"
         a = lade(datei) if o.echt and datei.exists() else {"satz": satz, "nummer": nr}
         a["max_referenzen"] = o.referenzen
+        a["muse2"] = o.muse2
         if o.neu_senden:
             a.pop("abgelehnt", None)
             a.pop("eingereicht", None)

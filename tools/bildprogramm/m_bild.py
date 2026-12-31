@@ -14,14 +14,15 @@ class Gesperrt(Fehler):
 
 
 def als_png(datei):
-    """Die CLI nimmt als Referenz nur PNG/JPEG: WebP vorher lokal umwandeln."""
-    from PIL import Image
+    """Die CLI nimmt nur PNG/JPEG. Muse leitet beim Bearbeiten das Format aus den
+    Referenzen ab, --aspect-ratio zählt dann nicht: daher auf 2:3 auffüllen."""
+    from PIL import Image, ImageOps
     quelle = ROOT / datei
-    ziel = ARBEIT / "ref" / (quelle.stem + ".png")
+    ziel = ARBEIT / "ref" / (quelle.stem + "-2x3.png")
     if not ziel.exists() or ziel.stat().st_mtime < quelle.stat().st_mtime:
         ziel.parent.mkdir(parents=True, exist_ok=True)
         with Image.open(quelle) as bild:
-            bild.convert("RGB").save(ziel, "PNG")
+            ImageOps.pad(bild.convert("RGB"), (1024, 1536), color=(128, 128, 128)).save(ziel, "PNG")
     return ziel
 
 
@@ -42,6 +43,8 @@ def befehl(a, ordner):
     cmd += ["generate", text, "--yes", "--ecosystem", c["ecosystem"],
             "--aspect-ratio", c["aspect_ratio"], "--max-cost", str(c["max_cost_je_bild"]),
             "--out-dir", str(ordner), "--out-name", "roh-{n}{ext}"]
+    if a.get("muse2"):
+        cmd += ["--checkpoint", str(c["checkpoint_muse2"])]
     for r in a.get("referenzen", []):
         cmd += ["--image", str(als_png(r["datei"]))]
     return cmd
@@ -92,7 +95,7 @@ def run(a):
     with Image.open(fertig[0]) as bild:
         bild.convert("RGB").save(ziel, "WEBP", quality=c["webp_qualitaet"])
         groesse = f"{bild.width}x{bild.height}"
-    a["bild"] = {"datei": a["abschnitt"]["datei"], "modell": c["ecosystem"], "groesse": groesse,
+    a["bild"] = {"datei": a["abschnitt"]["datei"], "modell": c["ecosystem"] + (" 2" if a.get("muse2") else ""), "groesse": groesse,
                  "buzz_geschaetzt": c["buzz_je_bild"]}
 
 

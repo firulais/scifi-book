@@ -1,6 +1,7 @@
 {
   "civitai_exe": "D:\\Civitai\\civitai.exe",
   "ecosystem": "MuseImage",
+  "checkpoint_muse2": 3521840,
   "aspect_ratio": "2:3",
   "max_cost_je_bild": 40,
   "buzz_je_bild": 13,

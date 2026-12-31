@@ -862,3 +862,10 @@ Vorgabe Rinaldo: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unt
 - Angefordert wird Hochformat (2:3). Kommt ein Bild quer, wird es übernommen und der Lauf geht weiter.
 - Waffen und Kinder nur, wenn der Abschnittstext sie nennt.
 - Der ganze Lauf stoppt bei leerem Guthaben oder fehlender Anmeldung. Abgelehnte Prompts werden übersprungen und nie erneut gesendet; beim dritten abgelehnten Prompt stoppt der Lauf.
+
+### Muse Image 2 (Recherche 31.12., Civitai-Quellcode)
+
+- Gleiche Ecosystem-Kennung `MuseImage`, Version über `--checkpoint 3521840` (v1 = 3291238, Standard).
+- Referenzbilder: v1 bis 4, v2 bis 10.
+- Mit Referenzbildern ignoriert Civitai bei beiden `--aspect-ratio` und leitet das Format aus den Referenzen ab. Versuch: Referenzen lokal auf 2:3 auffüllen (noch nicht mit echtem Bild geprüft).
+- Test: `python worker.py --satz g3 --probe 1 --echt --muse2`
