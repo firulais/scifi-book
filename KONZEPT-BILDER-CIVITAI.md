@@ -19,7 +19,7 @@ Vorbild: Bild-Werkzeuge aus Rinaldos Tai-Chi-Projekt (privat).
 Fehlversuche, Neuerzeugungen und Referenzbilder kosten zusätzlich.
 
 ## Risiken
-- Gleiche Figur über viele Bilder: die einfache Stapelliste nutzt keine Referenzbilder.
+- Gleiche Figur über viele Bilder: mit Referenzbildern arbeiten. Im Tai-Chi-Projekt geschah das bereits (Angabe Rinaldo), nicht neu untersuchen.
 - Stil muss zu den vorhandenen Bildern passen.
 - Moderationsfilter kann einzelne Prompts sperren.
 
