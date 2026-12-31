@@ -9,3 +9,4 @@
 | K3 | Impressum. | **gestrichen** (Rinaldo, 30.12.: leer lassen). Nichts einbauen, auch keine Ersatzangaben. |
 | K4 | Spielkarten: Zeile „CC · BTS · VITA · S · Pkt · SWC“ zu klein. Vorschlag: eigene Reihe großer Kästchen mit Kurzwort darunter (wie bei MOV bis ARM, etwas niedriger). Gilt für alle 5 Karten, Web und PDF. | auf der Liste |
 | K5 | Gegenseiten-Bilder einbauen: Hochformat, nichts beschneiden, am Computer Höhe begrenzen. | auf der Liste |
+| K6 | Bild-Konzepte zusammenführen in `KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md`: dazu `KONZEPT-BILDER-CIVITAI.md` und die neuen Abschnitte aus `bilder/METHODE-BILDER.md`. **Keine Information darf verloren gehen**: jede Aussage der Quellen Punkt für Punkt im Ziel abhaken, Widersprüche (z. B. Preise) nebeneinander stehen lassen und kennzeichnen, Quellen erst danach auf einen Verweis kürzen. | auf der Liste |
