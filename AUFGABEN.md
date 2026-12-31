@@ -24,7 +24,7 @@ Stand 2026-12-31.
 
 ## Offen bei Muse
 
-- **Gegenseite-Prompts vor nächster Produktion:** „alle erwachsen“ bei Kinderszenen ersetzen, Hochformat, Referenzbilder; Testbild Abschnitt 248 mit Muse Image (KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md, „Modellvergleich 31.12.“).
+- **Gegenseite-Prompts vor nächster Produktion:** Kinder-Regel entschieden und in Konzepten/offenen Prompts eingetragen; Hochformat, Referenzbilder; Testbild Abschnitt 248 mit Muse Image (KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md, „Modellvergleich 31.12.“).
 
 - [ ] GX.02: Im Git Band 2 280/280, Band 3 247/280 (geprüft: lesbar, keine Doppelten). Offen: Band 3 248–280 (Muse, Jänner).
 - [ ] Fehlende Bilder (Muse, ab Jänner, zusammen rund 950): Gegenseite Band 3 248–280 (33); Band 4 ALEPH, Band 5 PanO, Band 5 ALEPH je 230; Band 4 PanO rund 228 (nur wiederverwendete Ausschnitte).

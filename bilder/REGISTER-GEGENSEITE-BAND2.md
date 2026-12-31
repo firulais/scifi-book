@@ -2,7 +2,7 @@
 
 „Paper Flag“ / Shindenbutai auf Shinju, Wüstenstadt, Papierflagge, Feldpost. Ein Stimmungsbild je Abschnitt, 280 Abschnitte (Akt 1–5 je 56). Quelle: `band2/manuskript-shindenbutai/akt1.md` bis `akt5.md` (Stand im Arbeitsbaum 2026-12-30). Szene = bereinigter Anfang des jeweiligen Abschnitts aus dem Manuskript (Wahlzeilen und Erstvorkommen-Erklärungen entfernt, gekürzt); Prompt daraus abgeleitet, keine neue Handlung erfunden.
 
-Stilzeile wörtlich in jedem Prompt: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig“. Immer: nur Erwachsene, keine Schrift/Logos/Markenzeichen/Sprechblasen, Papiere/Bildschirme leer oder abstrakte Linien; Kinder nur als Gegenstand angedeutet, Verstorbene nicht lebend, kein Gore.
+Stilzeile wörtlich in jedem Prompt: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig“. Immer: Kinder, die im Text vorkommen, dürfen ins Bild, altersgerecht als Kinder; alle anderen Figuren erwachsen, keine Schrift/Logos/Markenzeichen/Sprechblasen, Papiere/Bildschirme leer oder abstrakte Linien; Verstorbene nicht lebend, kein Gore.
 
 Zielordner: `bilder/gegensseite-band2/abschnitt-NNN.webp` (WebP). Hub/Knoten = Start- und Sammelabschnitte je Akt (Offsets 1, 7, 13, 19, 25, 31, 37, 43, 49, 55; 55 führt in den Akt-Schluss). Stand 2026-12-30: generiert 280/280, offen 0.
 

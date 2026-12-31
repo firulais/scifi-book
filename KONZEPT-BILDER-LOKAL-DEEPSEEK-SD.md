@@ -126,10 +126,9 @@ Buch und nicht den Chat, nur dieses Paket:
    Bakunin Schwarz/Weiß/Rot, Corregidor Orange/Grau,
    Tunguska Dunkel, warmes Bordlicht.
 5. **Feste Stilzeile wörtlich** (siehe Abschnitt 4) und
-   **Negativregeln**: nur Erwachsene (Aliens erwachsen, Dronen
-   als Maschine), keine Schrift/Logos/Markenzeichen/Sprechblasen,
+   **Negativregeln**: Kinder, die im Text vorkommen, dürfen ins Bild, altersgerecht als Kinder; alle anderen Figuren erwachsen (Aliens erwachsen, Dronen als Maschine), keine Schrift/Logos/Markenzeichen/Sprechblasen,
    keine Pseudo-Schriftzeichen, Papiere/Bildschirme leer oder
-   abstrakte Linien, Kinder nur als Gegenstand angedeutet,
+   abstrakte Linien,
    Verstorbene nicht lebend, kein Gore, Figuren nicht an den
    Beinen abschneiden, Köpfe ganz im Bild, kein buntes Tuch in
    Maras Hand (Band-4-Korrektur), Lina immer deutlich erwachsen.
@@ -157,7 +156,7 @@ Beispiel-Eingabepaket (gekürzt, §248 Band 3):
   "ort": "La Vuelta, Korridor/Messe",
   "fraktionsfarben": "Bakunin Schwarz/Weiß/Rot, Corregidor Orange/Grau",
   "stilzeile": "Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig",
-  "negativregeln": ["keine Schrift", "keine Logos", "nur Erwachsene"],
+  "negativregeln": ["keine Schrift", "keine Logos", "Kinder altersgerecht, andere erwachsen"],
   "datei": "bilder/gegensseite-band3/abschnitt-248.webp",
   "groesse": [1600, 768]
 }
@@ -177,7 +176,7 @@ sonst ab und meldet den Abschnitt als fehlerhaft):
   "muss_sichtbar_sein": "ein Gegenstand, z. B. Stoffkatze",
   "wetter_licht": "Bordlicht, Abend",
   "prompt": "Farbige Anime-Sci-Fi-Illustration, … (vollständig)",
-  "negative_prompt": "text, logo, watermark, speech bubble, child, gore, cropped legs, …",
+  "negative_prompt": "text, logo, watermark, speech bubble, gore, cropped legs, …",
   "seed": 248031,
   "datei": "bilder/gegensseite-band3/abschnitt-248.webp"
 }
@@ -725,7 +724,7 @@ Worker
 
 ### 17.4 Vor dem Bauen zu klären
 
-- **Kinder:** Die Registerregel lautet „Kinder nur als Gegenstand angedeutet“, die Testbilder zu Abschnitt 248 zeigen das Kind Sibila. Welche Regel gilt?
+- **Kinder: entschieden (Rinaldo, 31.12.):** Kinder, die im Text vorkommen, dürfen ins Bild, altersgerecht als Kinder; alle anderen Figuren erwachsen.
 - DeepSeek: Kommandozeile oder API-Schlüssel?
 - Civitai CLI: Kann sie Muse Image und Referenzbilder? (nicht geprüft; sonst Civitai-API, Abschnitt 15.2)
 - Format: Abschnitte 5 und 7 nennen 1600×768 (quer), inzwischen gilt Hochformat. Zielgröße festlegen.

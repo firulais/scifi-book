@@ -17,7 +17,7 @@ zurückgenommen. Inhaltliche Festlegungen bleiben:
 - Ithil ist erwachsen, sonst wie bisher.
 - Keine Logos, kein lesbarer Text, keine Markenzeichen (auch kein
   Haken am Schuh). Pseudo-Schrift in Holos ist ein Restfehler, kein Ziel.
-- Alle Figuren erwachsen, Aliens erwachsen, Dronen als Maschine.
+- Kinder, die im Text vorkommen, dürfen ins Bild, altersgerecht als Kinder; alle anderen Figuren erwachsen (Regel 31.12.); Aliens erwachsen, Dronen als Maschine.
 - Lina ab ihrem Tod (Band 4 Akt 3) in keinem Bild mehr lebend,
   nur tot/zugedeckt in §137, danach Halstuch/Kapsel als Gegenstand.
 

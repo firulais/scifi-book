@@ -359,7 +359,7 @@ Upload-Weg. Keine Umsetzung ohne Rinaldos Freigabe.
   was steht auf dem Spiel), Stilzeile wörtlich, Wetter/Licht zur
   Szene, Bewegung/Blickfang, keine Ausrüstungslisten; drei
   Varianten, Nachbessern nur ein Punkt.
-- Alle Figuren/Aliens erwachsen, Dronen als Maschine; Lina ab Tod
+- Kinder, die im Text vorkommen, dürfen ins Bild, altersgerecht als Kinder; alle anderen Figuren erwachsen; Aliens erwachsen, Dronen als Maschine; Lina ab Tod
   nie lebend; Selin Frau, Zhou Wei Mann, Andrade 60, Vivian 50,
   Ithil erwachsen, Lina/June erwachsene Frauen.
 - Kein Text, kein Logo, keine Markenzeichen, keine

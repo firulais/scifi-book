@@ -13,7 +13,7 @@ Zuerst lesen: `bilder/METHODE-BILDER.md`, `bilder/REGISTER-GEGENSEITE-BAND2.md`,
   Stil nicht ändern. Figuren mit Referenzbild erzeugen, damit sie gleich aussehen.
 - Querformat wie die 20 fertigen (1600×768), WebP. Datei: `abschnitt-NNN.webp` im Ordner des Bands.
 - Zusätzlich in jeden Prompt: keine Schrift, keine Pseudo-Glyphen, keine Abzeichen mit Symbolen.
-- Nur Erwachsene, keine Toten lebend, kein Gore.
+- Kinder, die im Text vorkommen, dürfen ins Bild, altersgerecht als Kinder; alle anderen Figuren erwachsen (Regel 31.12.), keine Toten lebend, kein Gore.
 - Jedes Bild selbst ansehen; erst dann im Register `generiert, gesichtet`. Kein Kontaktbogen an Claude.
 - Keine Ausschnitte oder Umfärbungen anderer Bilder als neues Bild. Nichts als fertig melden, was fehlt.
 - Ohne Zwischenfreigaben weiterarbeiten, ein Akt nach dem anderen.
