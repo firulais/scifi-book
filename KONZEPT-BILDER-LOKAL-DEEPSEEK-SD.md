@@ -850,3 +850,8 @@ Auftrag Rinaldo: alle Punkte abarbeiten, die bestmöglichen Entscheidungen treff
 | P-03, P-04, P-05, P-06, P-08, P-11 | erledigt (P-11: `.bat` unter Windows ungetestet) |
 | P-07, P-09 | gebaut, mit Schein-Diensten getestet; echter Lauf offen |
 | P-10, P-12 | **offen:** braucht Rinaldos Rechner, Buzz und Abnahme |
+
+### 20.5 Nachtlauf (31.12.)
+
+Vorgabe Rinaldo: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unterbrechung. Umgesetzt mit `--satz alle --nacht` und `nacht_alle.bat`: eine Bestätigung zu Beginn, Grenze 10.000 Buzz, bei Fehlerserien warten statt abbrechen. Vor dem ersten Nachtlauf je 3 Bilder aus der Liste und über DeepSeek abnehmen. `alle` enthält auch g2 (derzeit nichts offen).
+

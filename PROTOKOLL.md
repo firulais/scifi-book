@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Nachtlauf über alle Sätze ohne Unterbrechung | tools/bildprogramm/ (worker, nacht_alle.bat), Konzept 20.5 | dieser |
 | Fehler behoben: Civitai CLI nimmt keine WebP-Referenzen, jetzt Umwandlung in PNG | tools/bildprogramm/m_bild.py | dieser |
 | Bildprogramm gebaut (Worker und Module), Entscheidungen dokumentiert | tools/bildprogramm/, Konzept Abschnitt 20, AUFGABEN.md | dieser |
 | Bildprogramm baut auf den Werkzeugen aus taichi-book auf (Abschnitt 19) | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md | dieser |

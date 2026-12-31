@@ -1,8 +1,23 @@
 """Worker: ruft die Module nacheinander auf und behält die Kontrolle. Ohne --echt kostet nichts."""
-import argparse, datetime, os, sys
+import argparse, datetime, os, sys, time
 from gemeinsam import ARBEIT, Fehler, config, lade, register_zeilen, speichere
 import kontaktbogen, m_abschnitt, m_bild, m_figuren, m_ort, m_prompt_deepseek, m_prompt_liste
 import m_referenzen, m_register, m_stil, m_text
+
+
+def melde(text):
+    """Auf den Bildschirm und in arbeit/lauf.log (zum Nachlesen am Morgen)."""
+    print(text, flush=True)
+    ARBEIT.mkdir(parents=True, exist_ok=True)
+    with (ARBEIT / "lauf.log").open("a", encoding="utf-8") as f:
+        f.write(f"{datetime.datetime.now():%d.%m. %H:%M:%S} {text}\n")
+
+
+def wach_bleiben():
+    """Windows: Rechner während des Laufs nicht in den Ruhezustand schicken."""
+    if os.name == "nt":
+        import ctypes
+        ctypes.windll.kernel32.SetThreadExecutionState(0x80000000 | 0x00000001)
 
 
 def quelle_fuer(a, wahl):
@@ -42,7 +57,8 @@ def bearbeite(a, o, sichern):
 def main(argv=None):
     c = config()
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--satz", default="g3", choices=list(c["saetze"]))
+    p.add_argument("--satz", default="g3", choices=list(c["saetze"]) + ["alle"])
+    p.add_argument("--nacht", action="store_true", help="bei Fehlerserien warten statt abbrechen")
     p.add_argument("--prompts", default="auto", choices=["auto", "liste", "deepseek"])
     p.add_argument("--echt", action="store_true", help="Bilder erzeugen (kostet Buzz)")
     p.add_argument("--nur-prompt", action="store_true", help="DeepSeek aufrufen, aber kein Bild")
@@ -54,50 +70,69 @@ def main(argv=None):
     p.add_argument("--neu-senden", action="store_true")
     o = p.parse_args(argv)
 
+    saetze = list(c["saetze"]) if o.satz == "alle" else [o.satz]
+    offen = []
     try:
-        offen = list(m_abschnitt.offene(o.satz, o.von, o.bis))
+        for satz in saetze:
+            teil = list(m_abschnitt.offene(satz, o.von, o.bis))
+            offen += [(satz, nr) for nr in (teil if o.probe is None else teil[: o.probe])]
     except Fehler as e:
         sys.exit(str(e))
-    if o.probe is not None:
-        offen = offen[: o.probe]
+    braucht_deepseek = o.prompts == "deepseek" or any(
+        satz not in ("g2", "g3") for satz, _ in offen) and o.prompts == "auto"
+    if (o.echt or o.nur_prompt) and braucht_deepseek and not os.environ.get("DEEPSEEK_API_KEY", "").strip():
+        sys.exit("DEEPSEEK_API_KEY fehlt (nötig für Band 4/5). Nichts gestartet.")
+    wach_bleiben()
     art = "ECHT" if o.echt else "PROBELAUF (kein Bild, kein Buzz)"
-    print(f"{art}: Satz {o.satz}, {len(offen)} offene Abschnitte, Prompts: {o.prompts}, "
+    melde(f"{art}: Satz {o.satz}, {len(offen)} offene Abschnitte, Prompts: {o.prompts}, "
           f"geschätzt {len(offen) * c['buzz_je_bild']} Buzz, Grenze {o.max_buzz}")
-    fertig, fehler, folge, buzz = [], [], 0, 0
-    for nr in offen:
+    fertig, fehler, folge, buzz, unklar = [], [], 0, 0, 0
+    for satz, nr in offen:
         if o.echt and buzz + c["buzz_je_bild"] > o.max_buzz:
-            print(f"Budget erreicht ({buzz} von {o.max_buzz} Buzz). Stopp.")
+            melde(f"Budget erreicht ({buzz} von {o.max_buzz} Buzz). Stopp.")
             break
-        name = f"{o.satz}-{nr:03d}"
+        name = f"{satz}-{nr:03d}"
+        start = time.time()
         datei = ARBEIT / ("arbeit" if o.echt else "probe") / f"{name}.json"
-        a = lade(datei) if o.echt and datei.exists() else {"satz": o.satz, "nummer": nr}
+        a = lade(datei) if o.echt and datei.exists() else {"satz": satz, "nummer": nr}
         a["max_referenzen"] = o.referenzen
         if o.neu_senden:
             a.pop("eingereicht", None)
         sichern = lambda: speichere(datei, {k: v for k, v in a.items() if k != "_sichern"})
         try:
             bearbeite(a, o, sichern)
-        except Fehler as e:
+        except Exception as e:  # ein Fehler beendet nie den ganzen Lauf unbemerkt
             a.pop("_sichern", None)
             a["fehler"] = str(e)
             sichern()
-            fehler.append(nr)
+            fehler.append(name)
             folge += 1
             if isinstance(e, m_bild.Unklar):
                 buzz += c["buzz_je_bild"]
-            print(f"[{name}] FEHLER: {e}")
+                unklar += 1
+            melde(f"[{name}] FEHLER: {e}")
             if isinstance(e, m_bild.Gesperrt):
-                print("Anmeldung oder Guthaben: Lauf gestoppt.")
+                melde("Anmeldung oder Guthaben: Lauf gestoppt.")
+                break
+            if unklar >= 5:
+                melde("5 Aufträge mit unklarem Ergebnis: Stopp, bitte auf civitai.com nachsehen.")
                 break
             if folge >= 3:
-                print("3 Fehler hintereinander. Stopp.")
-                break
+                if not o.nacht:
+                    melde("3 Fehler hintereinander. Stopp.")
+                    break
+                if folge >= 30:
+                    melde("30 Fehler hintereinander. Stopp.")
+                    break
+                if folge % 3 == 0:
+                    melde("Fehlerserie: 10 Minuten Pause, dann weiter.")
+                    time.sleep(float(os.environ.get("BILD_NACHTPAUSE", 600)))
             continue
         folge = 0
         a.pop("fehler", None)
         sichern()
         refs = len(a.get("referenzen", []))
-        print(f"[{name}] ok, Prompt aus {a['prompt']['quelle']}, {refs} Referenzen")
+        melde(f"[{name}] ok, Prompt aus {a['prompt']['quelle']}, {refs} Referenzen, {time.time() - start:.0f} s")
         if o.echt:
             buzz += c["buzz_je_bild"]
             fertig.append(a["bild"]["datei"])
@@ -105,7 +140,7 @@ def main(argv=None):
             speichere(ARBEIT / "laeufe" / f"{name}-{zeit}.json", lade(datei))
             datei.unlink()
     bogen = kontaktbogen.baue(fertig)
-    print(f"Fertig: {len(fertig)} Bilder, {len(fehler)} Fehler {fehler if fehler else ''}, ca. {buzz} Buzz"
+    melde(f"Fertig: {len(fertig)} Bilder, {len(fehler)} Fehler {fehler if fehler else ''}, ca. {buzz} Buzz"
           + (f", Kontaktbogen: {bogen}" if bogen else ""))
     return 1 if fehler else 0
 

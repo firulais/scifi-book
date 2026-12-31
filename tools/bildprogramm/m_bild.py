@@ -60,7 +60,11 @@ def run(a):
         for versuch in (1, 2):
             a["eingereicht"] = True
             a.get("_sichern", lambda: None)()
-            r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+            try:
+                r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8",
+                                   errors="replace", timeout=900)
+            except subprocess.TimeoutExpired:
+                raise Unklar("Civitai CLI antwortet seit 15 Minuten nicht")
             aus = r.stdout + r.stderr
             (ordner / f"civitai-{int(time.time())}.log").write_text(aus, encoding="utf-8")
             fertig = sorted(ordner.glob("roh-*"))
