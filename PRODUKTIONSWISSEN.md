@@ -1,4 +1,4 @@
-# Produktionswissen (Stand 30.12.2026, 22 Uhr)
+# Produktionswissen (Stand 31.12.2026)
 
 Gesammelt von Claude aus der Arbeit im Chat und aus den Dateien im Repository, damit keine KI
 und kein neuer Chat bei null anfängt. Ältere Teile des Chats sind aus einer Zusammenfassung
@@ -73,8 +73,7 @@ und kein neuer Chat bei null anfängt. Ältere Teile des Chats sind aus einer Zu
 - Layout: Design von Mara/Osshae (`tools/baue_karten.py`), für Anfänger verständlich.
 
 ## 8. Offen
-Siehe `AUFGABEN.md`. Stand heute: 46 Bilder im Git und im Web (`tools/bilder_web.py`), 540 Gegenseiten-Bilder
-(`ANWEISUNG-MUSE-GEGENSEITE-BILDER.md`; Commit nur auf Rinaldos Aufforderung), Zeitlinie-Stimmen neu, Audio-Ablage, Alter Shasvastii/ALEPH/Yara.
+Siehe `AUFGABEN.md`. Stand heute: 46 Bilder im Git und im Web (`tools/bilder_web.py`), von 560 Gegenseiten-Bildern fehlen 33 (Band 3 248–280), Zeitlinie-Stimmen neu, Audio-Ablage, Alter Shasvastii/ALEPH/Yara.
 
 ## Token sparen: neuer Chat oder weiterarbeiten (31.12.)
 

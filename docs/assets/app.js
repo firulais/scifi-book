@@ -26,11 +26,14 @@ document.querySelectorAll('[data-zustand]').forEach(feld=>{
 const suche=document.getElementById('suche'), fraktion=document.getElementById('fraktion');
 function filtern(){
   const q=(suche?.value||'').toLowerCase(), f=fraktion?.value||'';
+  const b=document.querySelector('.bandfilter [aria-pressed=true]')?.dataset.band||'';
   document.querySelectorAll('[data-figur]').forEach(el=>{
-    el.style.display=(!q||el.dataset.figur.includes(q))&&(!f||el.dataset.fraktion===f)?'':'none';});
+    el.style.display=(!q||el.dataset.figur.includes(q))&&(!f||el.dataset.fraktion===f)&&(!b||(el.dataset.baende||'').split(' ').includes(b))?'':'none';});
   const z=document.getElementById('treffer');
   if(z)z.textContent=[...document.querySelectorAll('[data-figur]')].filter(e=>e.style.display!=='none').length+' Charaktere';
 }
+document.querySelectorAll('.bandfilter button').forEach(k=>k.addEventListener('click',()=>{
+  document.querySelectorAll('.bandfilter button').forEach(x=>x.setAttribute('aria-pressed',x===k));filtern();}));
 suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',filtern); filtern();
 // Lightbox: Bild antippen zeigt es bildschirmfüllend, wie heute üblich.
 (function(){

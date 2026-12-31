@@ -2,6 +2,15 @@
 
 Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.md`.
 
+## 2026-12-31 (Claude)
+
+| Was | Wo | Commit |
+|---|---|---|
+| K1 Startseite ohne Figuren-Zeile, Figurenseite mit Filter Alle · Band 1–5; K2 „Gratis“ aus dem Einleitungstext | `STARTSEITE.md`, `tools/baue_html.py`, `docs/` | dieser |
+| K4 Spielkarten: Nebenwerte als zweite Kästchenreihe, 5 Karten Web und PDF | `tools/baue_karten.py`, `docs/` | dieser |
+| K5 527 Gegenseiten-Bilder im Web (113 MB), am Computer in der Höhe begrenzt | `docs/assets/img/`, `docs/roman2-shindenbutai.html`, `docs/roman3-nomads.html` | dieser |
+| K6 Bild-Konzepte zusammengeführt; veraltete Zahlen in Aufgaben, Übergabe, Produktionswissen korrigiert | `KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md` | dieser |
+
 ## 2026-12-30 (Claude)
 
 | Was | Wo | Commit |

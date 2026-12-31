@@ -2,6 +2,13 @@
 
 **Feste Abläufe zuerst lesen:** Gesamtüberblick `PRODUKTIONSWISSEN.md`, Romane `KONZEPT-ROMAN-WORKFLOW.md`, Bilder-Upload `KONZEPT-BILDER-UPLOAD.md`, Bild-Erzeugung `bilder/METHODE-BILDER.md`.
 
+**Es gilt immer der oberste Eintrag.** Ältere Einträge mit „Am Zug“ weiter unten sind Verlauf.
+
+## 2026-12-31 Claude: kleine Änderungen umgesetzt
+
+**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+K1, K2, K4, K5, K6 sind umgesetzt. Gegenseiten-Bilder: 527 im Git und im Web (Band 2 280, Band 3 247), es fehlen Band 3 248–280.
+
 ## 2026-12-30 Rinaldo: Muse pausiert bis Jänner
 
 **Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**

@@ -1,16 +1,16 @@
 # Aufgaben
 
-Stand 2026-12-30.
+Stand 2026-12-31.
 
 ## Priorität 1
 
 - [x] Gegenseite Band 2 und 3: Text fertig, im Web.
-- [ ] Muse: Stimmungsbilder zur Gegenseite (GX.02, 540 offen). Figuren (GX.01) erledigt.
+- [ ] Muse: Stimmungsbilder zur Gegenseite (GX.02): 527 im Git und im Web, offen Band 3 248–280 (33). Figuren (GX.01) erledigt.
 
 ## Sammelliste kleine Änderungen
 
-- [ ] K1 bis K3: `KONZEPT-KLEINE-AENDERUNGEN.md`. Umsetzen erst auf Rinaldos ausdrückliches Wort.
-- [ ] CV-01 bis CV-04: Bilder über Civitai prüfen (`KONZEPT-BILDER-CIVITAI.md`).
+- [x] K1, K2, K4, K5, K6 umgesetzt am 31.12. (`KONZEPT-KLEINE-AENDERUNGEN.md`). K3 gestrichen.
+- [ ] CV-01 bis CV-04: Bilder über Civitai prüfen (`KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md`, Anhang A).
 
 ## Offen bei Rinaldo
 
@@ -23,11 +23,9 @@ Stand 2026-12-30.
 ## Offen bei Muse
 
 - [ ] GX.02: Im Git Band 2 280/280, Band 3 247/280 (geprüft: lesbar, keine Doppelten). Offen: Band 3 248–280 (Muse, Jänner).
-- [ ] K5 Gegenseite ins Web (Claude, erst auf Rinaldos Wort): Hochformat behalten, nichts beschneiden, am Computer Höhe begrenzen.
 - [ ] Fehlende Bilder (Muse, ab Jänner, zusammen rund 950): Gegenseite Band 3 248–280 (33); Band 4 ALEPH, Band 5 PanO, Band 5 ALEPH je 230; Band 4 PanO rund 228 (nur wiederverwendete Ausschnitte).
-  - Muse-Budget, Stand 30.12. 22:40 (Angabe Muse): kein Abo, Wochenlimit zu 100 % verbraucht (Reset 5.1., 09:42), Zusatz-Tokens zu 99 % verbraucht, 9,1 Mio. übrig. Seither lief noch der Upload, der Rest dürfte kleiner sein.
+  - Früherer Stand (überholt): Muse-Budget 30.12. 22:40 (Angabe Muse): kein Abo, Wochenlimit zu 100 % verbraucht (Reset 5.1., 09:42), Zusatz-Tokens zu 99 % verbraucht, 9,1 Mio. übrig. Seither lief noch der Upload, der Rest dürfte kleiner sein.
   - Stand 31.12. 02:39: Zusatz-Tokens noch 4,6 Mio. (Wochenlimit 100 %, Reset 5.1., 09:42). Damit grob 300–900 Bilder, sicher planbar eher 300.
-  - Schätzung: 5.000–15.000 Tokens Overhead je Bild, grob 600–1.800 Bilder, Bildmodell unbekannt. Sicher planbar eher 600.
 - [ ] Zeitlinie-Stimmen neu: je Figur ein eigener Satz.
 
 ## Offen bei Claude (sobald geliefert)

@@ -538,3 +538,114 @@ images from the CLI“ (developer.civitai.com/site/guide/cli-generate),
 Civitai Education „Guide to Membership Tiers“
 (education.civitai.com/civitais-guide-to-membership-tiers/).
 Preise/Buzz vor Kauf und vor Serie erneut prüfen; sie ändern sich.
+
+## 16. Zusammengeführt am 31.12.2026 (K6)
+
+Die beiden Quellen stehen in Anhang A und B **im Wortlaut**. Die Tabellen haken jede Aussage ab:
+„A“/„B“ = nur dort, sonst zusätzlich im genannten Abschnitt.
+
+### 16.1 Aus `KONZEPT-BILDER-CIVITAI.md`
+
+| Aussage | Wo |
+|---|---|
+| Nur Recherche, nichts umsetzen ohne Rinaldos Wort | Kopf, A |
+| Vorbild: Bild-Werkzeuge aus dem Tai-Chi-Projekt (privat) | A |
+| Civitai-Kommandozeilenprogramm am PC, eigenes Konto | 15.2, A |
+| Liste mit einem Prompt je Zeile, Stapellauf für fehlende Bilder | A (15.3 schickt einzeln, siehe W3) |
+| Erst Probelauf, dann echt, mit Kostenlimit | 15.3, A |
+| Keine Muse-Tokens, sondern Buzz | 1, 15.1, A |
+| „MuseImage“ ist ein Bildmodell, nicht der Agent Muse | A |
+| SDXL 4 Buzz, MuseImage 13 Buzz je Bild; 950 Bilder 3.800 / 12.350 Buzz | A (siehe W1) |
+| 1.000 Buzz ≈ 1 USD; Werte aus Tai-Chi-Läufen, vor Kauf prüfen | A, 15.1 |
+| Fehlversuche, Neuerzeugung, Referenzbilder kosten extra | A |
+| Gleiche Figur: Referenzbilder; laut Rinaldo im Tai-Chi-Projekt erprobt | A (siehe W4) |
+| Stil muss zu den vorhandenen Bildern passen | 11, A |
+| Moderationsfilter kann Prompts sperren | 15.3, 15.5, A |
+| CV-01 bis CV-04 | A (siehe W2, W3) |
+
+### 16.2 Aus `bilder/METHODE-BILDER.md` (§8 und die zwei Abschnitte danach)
+
+| Aussage | Wo |
+|---|---|
+| Bildmodell über Subagenten, max. 4 Bilder je Antwort | 4, B |
+| Prompt je Zeile aus den Registern; Stilzeile wörtlich; Szene aus Manuskript | 4, B |
+| Erwachsene, keine Schrift oder Logos | 5, B |
+| WebP 1600×768 nach `bilder/gegensseite-band{2,3}/` | 4, B (siehe W5) |
+| Upload per Browser, max. 40 je Bündel, ein Commit je Bündel, nie Base64 | 10, B |
+| Band 2 280/280, Band 3 247/280, 248–280 offen | 2, B |
+| Abschnitt: nummeriert, etwa 250 Wörter, am Ende eine Wahl | 3.1, B |
+| Figuren, Ort, Handlung, Wetter/Licht, Referenzbilder | 3.2, 5, B |
+| Kein Python-Promptgenerator | 4, B |
+| Register Band 2 und 3 | 2, B |
+| Lokal: DeepSeek liefert JSON mit `prompt`, `seed`, `dateiname` | 6, B (Feld heißt dort `datei`, siehe W6) |
+| AUTOMATIC1111 oder ComfyUI, IP-Adapter | 8, B |
+| Ablage WebP, dann Upload oder `git push` | 10, B |
+| Offen: Grafikkarte und VRAM | 12 (OF-LB-01), B |
+
+### 16.3 Widersprüche (nebeneinander stehen gelassen)
+
+| Nr. | Punkt | Stand 1 | Stand 2 |
+|---|---|---|---|
+| W1 | Buzz je Bild | A: SDXL 4, MuseImage 13 | 15.1: manche gehosteten Modelle pauschal z. B. 65 |
+| W2 | Probe | CV-02: 6 Bilder, je Modell 3 | 11 und LB-10: 3 Bilder |
+| W3 | Wer schreibt die Prompts, wie wird geschickt | CV-01: Claude aus den Registern, Stapellauf | 5–7: DeepSeek; 15.3: einzeln bis zur Abnahme |
+| W4 | Figurentreue | A: schon erprobt, nicht neu untersuchen | 8.3 und 15.4: in der Probe prüfen |
+| W5 | Bildformat | Register und B: Querformat 1600×768 (Methode 4.3: 1600×760) | Im Git sind fast alle Gegenseiten-Bilder Hochformat (nachgezählt 31.12.) |
+| W6 | Feldname im JSON | B: `dateiname` | 6: `datei` |
+
+## Anhang A: KONZEPT-BILDER-CIVITAI.md (Wortlaut)
+
+## Konzept: Bilder über Civitai statt über den Muse-Agenten (31.12.2026)
+
+Stand: nur Recherche, **nichts umsetzen, bis Rinaldo es sagt.**
+Vorbild: Bild-Werkzeuge aus Rinaldos Tai-Chi-Projekt (privat).
+
+### Verfahren
+- Civitai-Kommandozeilenprogramm auf Rinaldos PC, angemeldet mit seinem Konto.
+- Eine Liste mit einem Prompt je Zeile, ein Stapellauf erzeugt die fehlenden Bilder. Erst Probelauf, dann echt, mit Kostenlimit.
+- Verbraucht **keine Muse-Tokens**, sondern Buzz (Civitai-Guthaben).
+- „MuseImage“ ist dort der Name eines Bildmodells, nicht der Agent Muse.
+
+### Kosten (Schätzung)
+| Modell | Buzz je Bild | 950 Bilder | etwa |
+|---|---:|---:|---:|
+| SDXL | 4 | 3.800 | 4 USD |
+| MuseImage | 13 | 12.350 | 12 USD |
+
+1.000 Buzz ≈ 1 USD. Werte aus den Läufen im Tai-Chi-Projekt; vor dem Kauf mit Probelauf prüfen.
+Fehlversuche, Neuerzeugungen und Referenzbilder kosten zusätzlich.
+
+### Risiken
+- Gleiche Figur über viele Bilder: mit Referenzbildern arbeiten. Im Tai-Chi-Projekt geschah das bereits (Angabe Rinaldo), nicht neu untersuchen.
+- Stil muss zu den vorhandenen Bildern passen.
+- Moderationsfilter kann einzelne Prompts sperren.
+
+### Aufgaben
+- CV-01 Claude: aus den Registern die Prompt-Liste und das Stapelskript bauen (33 Gegenseite zuerst).
+- CV-02 Rinaldo: Probe mit 6 Bildern, je Modell 3, eine Figur mehrfach.
+- CV-03 Gemeinsam: Stil und Figurentreue prüfen, Modell wählen.
+- CV-04 Rest erzeugen, ins Git, einbauen.
+
+## Anhang B: aus bilder/METHODE-BILDER.md (Wortlaut)
+
+### 8. Gegenseite Band 2/3 (2026-12-30)
+Werkzeug: Bildmodell über Subagenten (max. 4 Bilder je Antwort, daher viele parallele Subagenten je Akt/Bündel), Prompt je Zeile aus REGISTER-GEGENSEITE-BAND2/3.md (Stilzeile wörtlich, Szene aus Manuskript, Erwachsene, keine Schrift/Logos), Ausgabe WebP 1600×768 nach bilder/gegensseite-band{2,3}/abschnitt-NNN.webp. Upload: Haupt-Agent per GitHub-Browser-Upload, max. 40 Dateien je Bündel, ein Commit je Bündel, nie Base64. Stand: Band 2 280/280 generiert, Band 3 247/280, 248–280 offen.
+
+### Wie die Gegenseiten-Prompts entstanden (Muse, 30./31.12.2026)
+
+- **Abschnitt** = ein nummerierter Romanabschnitt (z. B. §248), etwa 250 Wörter, am Ende eine Wahl.
+- Je Prompt aus dem Manuskript: Figuren, Ort, Handlung, Wetter/Licht; dazu feste Stilzeile und Referenzbilder.
+- **Kein Python-Promptgenerator.** Subagenten lasen je Akt Manuskript und Register, schrieben je Abschnitt
+  den Prompt, das Bildwerkzeug erzeugte, danach als WebP benannt und geprüft.
+- Register: `bilder/REGISTER-GEGENSEITE-BAND2.md` und `-BAND3.md`.
+
+### Möglichkeit: lokal erzeugen (Idee, noch nicht umgesetzt)
+
+1. **Prompts:** DeepSeek (Kommandozeile/API) bekommt je Abschnitt Manuskripttext, Figuren mit Alter und
+   Geschlecht, Fraktion, Ort, feste Stilzeile und Negativregeln und liefert JSON
+   mit `prompt`, `seed`, `dateiname`.
+2. **Bilder:** Übergabe an den REST-Dienst von Stable Diffusion (AUTOMATIC1111 `/sdapi/v1/txt2img`)
+   oder an ComfyUI. Gleiche Figur: Referenzbilder (z. B. IP-Adapter).
+3. **Ablage:** WebP in die Bildordner, dann Upload oder `git push` vom PC.
+
+Offen: Grafikkarte und Grafikspeicher (VRAM).

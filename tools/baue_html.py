@@ -2,6 +2,7 @@
 """Baut die lesbare HTML-Seite aus denselben .md-Dateien wie die PDFs.
 SF-K13, Konzept KONZEPT-HTML.md. Keine Veröffentlichung, nur statische Dateien.
 """
+import collections
 import html, json, re, shutil, sys
 from pathlib import Path
 import sys
@@ -441,6 +442,10 @@ th,td{border-bottom:1px solid var(--linie);padding:.4rem .6rem;text-align:left;v
 th{color:var(--akzent)}
 .filter{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}
 .filter input[type=search]{flex:1;min-width:180px}
+.bandfilter{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 -.4rem}
+.bandfilter button{font:inherit;font-size:.9rem;padding:.4rem .8rem;border-radius:99px;border:1px solid var(--linie);background:var(--karte);color:var(--text);cursor:pointer}
+.bandfilter button[aria-pressed=true]{background:var(--akzent);border-color:var(--akzent);color:#08111a;font-weight:700}
+@media(min-width:641px){figure.szene img{max-height:75vh;width:auto;margin-inline:auto}}
 .zustand label{display:block;margin:.5rem 0}.zustand input{width:100%}
 footer{max-width:1080px;margin:2rem auto;padding:1rem;border-top:2px solid var(--akzent);color:var(--muted);font-size:.9rem}
 .lesespalte{max-width:760px}
@@ -595,11 +600,14 @@ document.querySelectorAll('[data-zustand]').forEach(feld=>{
 const suche=document.getElementById('suche'), fraktion=document.getElementById('fraktion');
 function filtern(){
   const q=(suche?.value||'').toLowerCase(), f=fraktion?.value||'';
+  const b=document.querySelector('.bandfilter [aria-pressed=true]')?.dataset.band||'';
   document.querySelectorAll('[data-figur]').forEach(el=>{
-    el.style.display=(!q||el.dataset.figur.includes(q))&&(!f||el.dataset.fraktion===f)?'':'none';});
+    el.style.display=(!q||el.dataset.figur.includes(q))&&(!f||el.dataset.fraktion===f)&&(!b||(el.dataset.baende||'').split(' ').includes(b))?'':'none';});
   const z=document.getElementById('treffer');
   if(z)z.textContent=[...document.querySelectorAll('[data-figur]')].filter(e=>e.style.display!=='none').length+' Charaktere';
 }
+document.querySelectorAll('.bandfilter button').forEach(k=>k.addEventListener('click',()=>{
+  document.querySelectorAll('.bandfilter button').forEach(x=>x.setAttribute('aria-pressed',x===k));filtern();}));
 suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',filtern); filtern();
 // Lightbox: Bild antippen zeigt es bildschirmfüllend, wie heute üblich.
 (function(){
@@ -2040,12 +2048,51 @@ def baue_missionen(caps):
                  "Briefing beider Seiten und Auto-Player. Classified-Punkte zählen mit, Maximum 55.",
                  "".join(bloecke), "missionen.html")
 
+def figuren_baende(teile):
+    """Nummer -> Bände, in denen die Figur vorkommt: Manuskripte, Missionsbücher,
+    Spiellisten (slot-zuordnung.json) und die Figurenlisten von Band 4/5."""
+    titel = {"Dr.", "Hauptmann", "Oberst", "Generalin", "Pater", "Frau", "Die", "der", "O-12-Botschafterin"}
+    namen = {int(teile[i]): teile[i + 1].strip() for i in range(1, len(teile), 3)}
+
+    def kern(n):
+        n = re.sub(r"[„(].*?[“)]", "", n.split(",")[0])
+        return [w for w in n.split() if w not in titel]
+
+    haeufig = collections.Counter(w for n in namen.values() for w in set(kern(n)))
+    texte = {}
+    for b in range(1, 6):
+        buch = "missionsbuch" if b == 1 else f"missionsbuch-band{b}"
+        dateien = list(ROOT.glob(f"band{b}/**/akt*.md")) + list(ROOT.glob(f"{buch}/**/*.md"))
+        if b == 1:
+            dateien += ROOT.glob("band1-shasvastii/**/akt*.md")
+        texte[b] = "\n".join(p.read_text(encoding="utf-8") for p in dateien)
+    ergebnis = {}
+    for nr, n in namen.items():
+        k = kern(n)
+        muster = [" ".join(k)] + [w for w in k if haeufig[w] == 1 and len(w) > 2]
+        ergebnis[nr] = {b for b, t in texte.items()
+                        if any(re.search(rf"(?<![\w-]){re.escape(m)}(?![\w-])", t) for m in muster)}
+    for s in json.loads((ROOT / "charakter-sheets/slot-zuordnung.json").read_text(encoding="utf-8")):
+        for m in s["mitglieder"]:
+            ergebnis.setdefault(m["nr"], set()).add(s["band"])
+    for b in (4, 5):
+        liste = (ROOT / f"band{b}/FIGUREN.md").read_text(encoding="utf-8")
+        liste = re.search(r"^## Liste im Charakterbuch\n(.*?)(?=^## |\Z)", liste, re.M | re.S).group(1)
+        for nr in re.findall(r"^- (\d+)\.", liste, re.M):
+            ergebnis.setdefault(int(nr), set()).add(b)
+    for i in range(1, len(teile), 3):
+        nr = int(teile[i])
+        if not ergebnis.get(nr):
+            ergebnis[nr] = {int(x) for x in re.findall(r"Band ([1-5])", teile[i + 2])} or {1}
+    return ergebnis
+
 def baue_charaktere(caps):
     text = leserfassung.lese((ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8"))
     teile = re.split(r"^## (\d+)\. (.+)$", text, flags=re.M)
     namen = [{"nr": int(teile[i]), "name": teile[i + 1].strip()}
              for i in range(1, len(teile), 3)]
     figuren, fraktionen = [], set()
+    baende = figuren_baende(teile)
     for i in range(1, len(teile), 3):
         nr, name, body = int(teile[i]), teile[i + 1].strip(), teile[i + 2]
         bilder = re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", body)
@@ -2112,11 +2159,16 @@ def baue_charaktere(caps):
                 innen += details(esc(k), md_html("\n".join(v)))
         suchtext = esc((name + " " + rolle).lower())
         figuren.append(
-            f'<div data-figur="{suchtext}" data-fraktion="{esc(fraktion)}">'
+            f'<div data-figur="{suchtext}" data-fraktion="{esc(fraktion)}" '
+            f'data-baende="{" ".join(map(str, sorted(baende[nr])))}">'
             + details(f"{nr}. {esc(name)}", innen, farbe=farbe,
                       id_=f"figur-{nr}") + "</div>")
     optionen = "".join(f'<option>{esc(f)}</option>' for f in sorted(fraktionen))
-    kopf = (f'<div class="filter"><input type="search" id="suche" placeholder="Name oder Rolle suchen">'
+    knoepfe = "".join(
+        f'<button type="button" data-band="{w}" aria-pressed="{str(not w).lower()}">{t}</button>'
+        for w, t in [("", "Alle")] + [(str(b), f"Band {b}") for b in range(1, 6)])
+    kopf = (f'<div class="bandfilter" role="group" aria-label="Band">{knoepfe}</div>'
+            f'<div class="filter"><input type="search" id="suche" placeholder="Name oder Rolle suchen">'
             f'<select id="fraktion"><option value="">Alle Fraktionen</option>{optionen}</select>'
             f'<span id="treffer"></span></div>')
     grafiken = ""

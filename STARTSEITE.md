@@ -42,7 +42,7 @@ Playable Books Human Sphere — Infinity-Fan-Reihe von unclesrouge
 <!-- INHALT -->
 <div class="held"><p class="reihe">Infinity-Fan-Reihe · Autor: unclesrouge</p>
 <h1>Jede Rettung<br>hat ihren Preis.</h1>
-<p>Du entscheidest, wen Mara Voss rettet und wer zurückbleibt. Lesen, hören, am Tisch spielen. Gratis, für Erwachsene.</p>
+<p>Du entscheidest, wen Mara Voss rettet und wer zurückbleibt. Lesen, hören, am Tisch spielen. Für Erwachsene.</p>
 <a class="start" href="roman.html">▶ Neu hier? Mit Band 1 anfangen</a></div>
 <div class="baende">
 <section class="buch" id="band-1">
@@ -72,6 +72,5 @@ Playable Books Human Sphere — Infinity-Fan-Reihe von unclesrouge
 <details class="pdfs"><summary>⤓ PDF-Downloads</summary><a href="pdf/The-Licence-Band5-PanO.pdf" download>Roman PanO<small>110 Seiten · 0,6 MB</small></a><a href="pdf/The-Licence-Band5-ALEPH.pdf" download>Roman ALEPH<small>112 Seiten · 0,6 MB</small></a><a href="pdf/The-Licence-Missionsbuch-Band5.pdf" download>Missionsbuch<small>23 Seiten · 0,6 MB</small></a></details></div></section>
 </div>
 <nav class="kacheln" aria-label="Mehr"><a href="charaktere.html"><i>☺</i>Figuren</a><a href="galerie.html"><i>▦</i>Galerie</a><a href="zeitlinie.html"><i>⟟</i>Zeitlinie</a></nav>
-<p class="mehr">Figuren: <a href="charaktere4.html">Band 4</a> · <a href="charaktere5.html">Band 5</a></p>
 <p class="mehr"><a href="pdf/Open-or-Burn-Charakterbuch.pdf" download>Charakterbuch als PDF (330 Seiten · 12,8 MB)</a></p>
 <!-- /INHALT -->

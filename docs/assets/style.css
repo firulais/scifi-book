@@ -40,6 +40,10 @@ th,td{border-bottom:1px solid var(--linie);padding:.4rem .6rem;text-align:left;v
 th{color:var(--akzent)}
 .filter{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}
 .filter input[type=search]{flex:1;min-width:180px}
+.bandfilter{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 -.4rem}
+.bandfilter button{font:inherit;font-size:.9rem;padding:.4rem .8rem;border-radius:99px;border:1px solid var(--linie);background:var(--karte);color:var(--text);cursor:pointer}
+.bandfilter button[aria-pressed=true]{background:var(--akzent);border-color:var(--akzent);color:#08111a;font-weight:700}
+@media(min-width:641px){figure.szene img{max-height:75vh;width:auto;margin-inline:auto}}
 .zustand label{display:block;margin:.5rem 0}.zustand input{width:100%}
 footer{max-width:1080px;margin:2rem auto;padding:1rem;border-top:2px solid var(--akzent);color:var(--muted);font-size:.9rem}
 .lesespalte{max-width:760px}

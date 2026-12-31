@@ -88,6 +88,20 @@ def kachel(v, lang=False):
             f'<div class="d">{satz}</div>{marke}{w}</div>')
 
 
+KURZWORT = {'CC': 'Nahkampf', 'BTS': 'Schutz', 'VITA': 'Leben', 'STR': 'Struktur', 'S': 'Größe',
+            'Pkt': 'Punkte', 'SWC': 'Spezial'}
+
+
+def nebenwerte(zeile):
+    """„CC 13 · … · 0,5 SWC“ als zweite, etwas niedrigere Reihe wie MOV bis ARM."""
+    felder = ''
+    for teil in zeile.split('·'):
+        a, b = teil.split()
+        name, zahl = (a, b) if a in KURZWORT else (b, a)
+        felder += f'<div class="hex"><span>{name}</span><b>{zahl}</b><span>{KURZWORT[name]}</span></div>'
+    return f'<div class="stats neben">{felder}</div>'
+
+
 def karten(b, stempel):
     k, z, r = b['Kopf'], b['Zug'], b['Reaktion']
     rollen = ''
@@ -108,7 +122,7 @@ def karten(b, stempel):
     k1 = ('<section class="card" id="karte-1">' + kopf(eins(k, 'Name'), eins(k, 'Unterzeile'), '1/3')
           + f'<div class="hero"><img src="{bild(eins(k, "Ausweis"), 900)}" alt="{eins(k, "Name")}">'
           f'<div class="role">{rollen}</div></div><div class="stats">{werte}</div>'
-          f'<div class="minor">{eins(k, "Klein")}</div>'
+          f'{nebenwerte(eins(k, "Klein"))}'
           '<div class="band">Würfle diese Zahl oder weniger · W20</div>'
           f'{waffen}<div class="minor">{eins(k, "Fuß")}</div><div class="stand">{stempel}</div></section>')
     k2 = ('<section class="card" id="karte-2">' + kopf(eins(z, 'Titel'), eins(z, 'Unterzeile'), '2/3')
@@ -167,10 +181,11 @@ body{font-family:KartenRoboto,Roboto,sans-serif;font-stretch:condensed;color:#0f
 .tile .wp{position:absolute;right:1.5mm;bottom:.8mm;width:15mm;height:11mm;object-fit:contain}
 .band{margin:2.5mm 0 1.5mm;font-weight:800;font-size:11pt;text-transform:uppercase;letter-spacing:2pt;border-bottom:.8mm solid #0c2233}
 .long{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5mm}.long .tile{height:31mm;padding:2mm 1mm}.long .t{font-size:9pt;padding:0;gap:1mm}.long .t small{font-size:7pt}.long .t svg{width:5mm;height:5mm}.long .n{font-size:21pt}.long .d{font-size:8.5pt}
-.hero{height:70mm;margin-top:2mm;display:flex;gap:3mm}.hero img{width:70mm;height:70mm;object-fit:cover;clip-path:polygon(6mm 0,100% 0,100% calc(100% - 6mm),calc(100% - 6mm) 100%,0 100%,0 6mm)}
+.hero{height:64mm;margin-top:2mm;display:flex;gap:3mm}.hero img{width:64mm;height:64mm;object-fit:cover;clip-path:polygon(6mm 0,100% 0,100% calc(100% - 6mm),calc(100% - 6mm) 100%,0 100%,0 6mm)}
 .role{flex:1;display:flex;flex-direction:column;justify-content:space-between}.tag{background:#fff;border-left:2mm solid #19a7e0;padding:2.5mm 3mm;font-size:11pt}.tag b{display:block;font-size:16pt;text-transform:uppercase;line-height:1.05}
 .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:1.5mm;margin-top:3mm}
 .hex{background:#0c2233;color:#fff;text-align:center;height:27mm;padding-top:4mm;clip-path:polygon(50% 0,100% 22%,100% 78%,50% 100%,0 78%,0 22%)}.hex b{display:block;font-size:24pt;line-height:1}.hex span{font-size:8.5pt;color:#7fd6ff;text-transform:uppercase;display:block}
+.neben{grid-template-columns:repeat(6,1fr);margin-top:1.5mm}.neben .hex{height:20mm;padding-top:3.2mm;background:#19384f}.neben .hex b{font-size:18pt;line-height:1.1}.neben .hex span{font-size:8pt}
 .minor{text-align:center;font-size:10pt;margin:1.5mm 0}
 .w{background:#fff;margin-bottom:2mm;display:flex;align-items:center;gap:2mm;padding:1mm 2mm;height:22mm}
 .w img{width:24mm;height:20mm;object-fit:contain}.wb{flex:1}.w h3{font-size:11pt;text-transform:uppercase}
