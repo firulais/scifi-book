@@ -64,4 +64,4 @@ Stand 2026-12-31.
 - [x] Bildprogramm: Hochformat anfordern, Querformat trotzdem annehmen (Entscheidung 31.12.), 248–250 bleiben.
 - [ ] Bildprogramm: Bilder mit grauen/unscharfen Balken oben und unten (31.12. Nachmittag) lokal beschneiden oder neu erzeugen, erst nach Freigabe.
 - [ ] PDFs der Missionsbücher Band 2 und 3 neu bauen (enthalten noch die Profilwerte), nur auf Anforderung.
-- [ ] Spielkarten: zeigen Profilwerte; entscheiden, ob sie bleiben.
+- [x] Spielkarten behalten ihre Profilwerte (Entscheidung 31.12.).
