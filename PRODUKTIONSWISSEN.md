@@ -75,3 +75,11 @@ und kein neuer Chat bei null anfängt. Ältere Teile des Chats sind aus einer Zu
 ## 8. Offen
 Siehe `AUFGABEN.md`. Stand heute: 46 Bilder im Git und im Web (`tools/bilder_web.py`), 540 Gegenseiten-Bilder
 (`ANWEISUNG-MUSE-GEGENSEITE-BILDER.md`; Commit nur auf Rinaldos Aufforderung), Zeitlinie-Stimmen neu, Audio-Ablage, Alter Shasvastii/ALEPH/Yara.
+
+## Token sparen: neuer Chat oder weiterarbeiten (31.12.)
+
+- Bei jedem Arbeitsschritt wird der bisherige Verlauf mitgelesen. Lange Chats sind deshalb pro Schritt teurer.
+- Ein neuer Chat hat Startaufwand: Er liest PRODUKTIONSWISSEN.md, UEBERGABE.md, AUFGABEN.md und das betroffene Konzept. Das Klonen selbst (Download) zählt kaum.
+- Neuer Chat lohnt sich für Pakete mit vielen Schritten (z. B. K1–K6), nicht für ein, zwei kurze Fragen.
+- Wurde ein langer Chat automatisch zusammengefasst, ist der Vorteil kleiner.
+- Nachmessen: Prozentstand auf der Nutzungsseite vorher und nachher vergleichen.

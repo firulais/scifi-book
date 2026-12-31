@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Abschnitt „Token sparen: neuer Chat oder weiterarbeiten“ | PRODUKTIONSWISSEN.md | dieser |
 | Recherche Bilder über Civitai, als Konzept | KONZEPT-BILDER-CIVITAI.md, AUFGABEN.md | dieser |
 | K5 und fehlende Bilder in die Aufgabenliste | AUFGABEN.md, KONZEPT-KLEINE-AENDERUNGEN.md | dieser |
 | Gegenseiten-Bilder von Muse geprüft (527, 507 davon Hochformat); noch nicht eingebaut | AUFGABEN.md | dieser |
