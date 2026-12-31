@@ -129,6 +129,9 @@ def main():
     print("== Galerie")
     subprocess.run([sys.executable, str(ROOT / "tools/baue_galerie.py")],
                    check=True, cwd=ROOT)
+
+    import zaehler
+    zaehler.main()
     print("Web gebaut: docs/")
 
 

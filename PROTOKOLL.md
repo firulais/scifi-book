@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Besucherzähler GoatCounter (ohne Cookies) in alle Seiten; wird beim Bauen wieder eingesetzt | docs/*.html, tools/zaehler.py, tools/baue.py | dieser |
 | PDFs Missionsbücher Band 2 und 3 ohne Profilwerte neu gebaut | docs/pdf, docs/index.html | dieser |
 | Offizielle Profilwerte der Auto-Player aus Missionsbüchern Band 2 und 3 entfernt (PDFs noch alt) | missionsbuch-band2/3, docs/missionen2/3.html, AUFGABEN.md | dieser |
 | Graue Balken: Referenzen werden auf 2:3 zugeschnitten statt aufgefüllt | tools/bildprogramm/m_bild.py, KONZEPT | dieser |
