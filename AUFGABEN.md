@@ -22,7 +22,8 @@ Stand 2026-12-30.
 ## Offen bei Muse
 
 - [ ] GX.02: Im Git Band 2 280/280, Band 3 247/280 (geprüft: lesbar, keine Doppelten). Offen: Band 3 248–280 (Muse, Jänner).
-- [ ] Gegenseite ins Web (Claude): 507 Bilder sind Hochformat statt 1600×768; Entscheidung Rinaldo, wie anzeigen.
+- [ ] K5 Gegenseite ins Web (Claude, erst auf Rinaldos Wort): Hochformat behalten, nichts beschneiden, am Computer Höhe begrenzen.
+- [ ] Fehlende Bilder (Muse, ab Jänner, zusammen rund 950): Gegenseite Band 3 248–280 (33); Band 4 ALEPH, Band 5 PanO, Band 5 ALEPH je 230; Band 4 PanO rund 228 (nur wiederverwendete Ausschnitte).
 - [ ] Zeitlinie-Stimmen neu: je Figur ein eigener Satz.
 
 ## Offen bei Claude (sobald geliefert)
