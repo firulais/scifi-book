@@ -75,7 +75,7 @@ def run(a):
             if netz and gesendet:
                 raise Unklar("Netzfehler nach dem Einreichen: " + aus[-300:])
             a["eingereicht"] = False
-            if re.search(r"insufficient|not enough buzz|unauthorized|not logged in|forbidden|scope", aus, re.I):
+            if re.search(r"insufficient|not enough buzz|enough funds|exceeds your [^\n]*balance|flagged|content moderation|unauthorized|not logged in|forbidden|scope", aus, re.I):
                 raise Gesperrt(aus[-400:])
             if not (netz and versuch == 1):
                 raise Fehler("Civitai: " + aus[-400:])

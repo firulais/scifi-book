@@ -61,4 +61,4 @@ Stand 2026-12-31.
 - [x] Tondateien Band 4/5 sind im Repository, alle Tracks live.
 - [x] RG-01 bis RG-07 (außer Entscheidung RG-03).
 
-- [ ] Bildprogramm: Querformat trotz --aspect-ratio 2:3 klären (g3 248–250). Danach: Waffen/Kinder nur, wenn der Text sie nennt. Vorher kein Nachtlauf.
+- [x] Bildprogramm: Stimmungsbilder in Querformat (Entscheidung 31.12.), 248–250 bleiben.

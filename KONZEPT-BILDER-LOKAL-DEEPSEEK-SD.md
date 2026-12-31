@@ -855,3 +855,10 @@ Auftrag Rinaldo: alle Punkte abarbeiten, die bestmöglichen Entscheidungen treff
 
 Vorgabe Rinaldo: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unterbrechung. Umgesetzt mit `--satz alle --nacht` und `nacht_alle.bat`: eine Bestätigung zu Beginn, Grenze 10.000 Buzz, bei Fehlerserien warten statt abbrechen. Vor dem ersten Nachtlauf je 3 Bilder aus der Liste und über DeepSeek abnehmen. `alle` enthält auch g2 (derzeit nichts offen).
 
+
+
+### Entscheidung 31.12. 15:15: Querformat, Abbruch
+
+- Stimmungsbilder des Bildprogramms sind Querformat (3:2).
+- Waffen und Kinder nur, wenn der Abschnittstext sie nennt.
+- Der ganze Lauf stoppt bei leerem Guthaben, fehlender Anmeldung oder abgelehntem Prompt (wiederholte Ablehnungen können das Konto sperren).
