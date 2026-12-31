@@ -14,7 +14,7 @@ Stand 2026-12-31.
 
 ## Offen bei Rinaldo
 
-- [ ] Bildprogramm (Worker und Module): Aufgaben P-01 bis P-12 in KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md 18.3; Prompts wahlweise aus der Liste oder von DeepSeek.
+- [ ] Bildprogramm testen: `tools/bildprogramm/build_bilder.bat` starten, 3 echte Bilder aus Band 3 abnehmen (ca. 39 Buzz). Offen: P-02, P-07, P-09, P-10, P-12 (Konzept Abschnitt 20).
 
 - [ ] Audio: wohin? (Empfehlung Cloudflare R2, `KONZEPT-REPO-PAGES-GROESSE.md` RG-03). Bis dahin nichts Großes mehr nach docs/.
 - [ ] Alter für Shasvastii, ALEPH-Team und Yara festlegen.

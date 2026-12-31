@@ -806,3 +806,47 @@ Anzupassen: Eingabe ist das Register statt eines Ordners; mehrere `--image` je A
 
 **Stand der Aufgaben aus 18.3:** P-01 laut `taichi-book` eingerichtet (CLI-Pfad, `civitai login --scopes generate`). P-02: Muse Image läuft über die CLI mit einem Referenzbild; offen sind mehrere Referenzen und Hochformat. P-09: Zugang geklärt (API-Schlüssel). Damit entfällt die Frage „Kommandozeile oder API“ aus 17.4.
 
+
+## 20. Umsetzung und Entscheidungen (31.12.)
+
+Auftrag Rinaldo: alle Punkte abarbeiten, die bestmöglichen Entscheidungen treffen und hier dokumentieren. Programm: `tools/bildprogramm/` (Bedienung in `LIESMICH.md`). Wo dieser Abschnitt früheren Abschnitten widerspricht, gilt er.
+
+### 20.1 Entscheidungen (von Claude, änderbar)
+
+| Frage | Entscheidung | Grund |
+|---|---|---|
+| Ort im Git | `scifi-book/tools/bildprogramm/`, neu geschrieben nach dem Muster aus `taichi-book` | Daten liegen hier; privater Code wird nicht ins öffentliche Repo kopiert |
+| Bildmodell | Muse Image (`MuseImage`), in `config.json` änderbar | Modellvergleich 31.12. |
+| Format | `--aspect-ratio 2:3`, Größe wie geliefert, WebP Qualität 82 | Hochformat, nichts beschneiden |
+| Offen ist | weder Register-Zieldatei noch Web-Bild `docs/assets/img/…-abschnitt-NNN.webp` | Band 4/5 haben im Web schon Bilder ohne Zieldatei |
+| Prompt-Quelle | `auto`: Liste, wenn vorhanden, sonst DeepSeek | 18.1 |
+| Figuren | Registerzeile, dazu eindeutige Vornamen aus dem Text | Register ist teils unvollständig |
+| Referenzbilder | `docs/assets/img/figur-NN-1.webp`, höchstens 4, Zusatz „nur Gesicht und Kleidung“; `--referenzen 0` schaltet ab | Die in den Profilen genannten `referenz/`-Dateien sind nicht im Git |
+| Probelauf | Ohne `--echt` wird nichts Bezahltes aufgerufen, auch nicht DeepSeek; `--nur-prompt` ruft nur DeepSeek | Kein Kostenrisiko durch Vertippen |
+| Budget | `--max-buzz` 500, gerechnet mit 13 Buzz je Bild; je Aufruf `--max-cost 40` | Die Ausgabe von `--dry-run` wird nicht ausgewertet (Format nicht getestet) |
+| Netzfehler | Wiederholung nur, wenn nichts eingereicht war; sonst `--neu-senden` nach Kontrolle auf civitai.com | nicht doppelt bezahlen |
+| Stopp | 3 Fehler hintereinander, fehlende Anmeldung oder Guthaben | |
+| Register | Protokoll in `bilder/LAUF-BILDPROGRAMM.md`; nur die Gegenseite bekommt den Status | Register Band 4/5 haben keine Status-Spalte |
+| Bildprüfung durch DeepSeek | nicht gebaut; Kontaktbogen und Rinaldos Abnahme | spart Kosten |
+| Band 4 PANO | die rund 228 wiederverwendeten Ausschnitte bleiben | nichts ersetzen ohne Freigabe |
+
+### 20.2 Umfang
+
+723 offene Bilder: Gegenseite Band 3 33 (Liste), Band 4 ALEPH, Band 5 PanO und Band 5 ALEPH je 230 (DeepSeek). Schätzung 9.399 Buzz, rund 9 $. Die bisher genannten „rund 950“ enthielten die Ausschnitte von Band 4 PANO.
+
+### 20.3 Getestet und nicht getestet
+
+- Getestet (Linux, Schein-CLI und Schein-DeepSeek, ohne Kosten): Probelauf für alle offenen Sätze, beide Prompt-Wege, Budget-Stopp, Netzfehler nach dem Einreichen samt Neustart, 3-Fehler-Stopp, Guthaben-Stopp, Speichern als WebP, Register und Protokoll. Für alle 723 offenen Abschnitte wird der Text gefunden.
+- **Nicht getestet:** echte Civitai CLI (Muse mit mehreren `--image` und 2:3), echtes DeepSeek, Windows und `build_bilder.bat`, Qualität der Bilder.
+- Bekannte Lücken: Figuren ohne Charakterseite (z. B. Sibila) haben weder Beschreibung noch Referenzbild; mehrdeutige Vornamen werden nicht ergänzt.
+- Die Web-Seiten werden nicht automatisch neu gebaut; das ist ein eigener Schritt nach der Abnahme.
+
+### 20.4 Stand der Aufgaben aus 18.3
+
+| Code | Stand |
+|---|---|
+| P-01 | laut `taichi-book` eingerichtet, am Rechner zu bestätigen |
+| P-02 | **offen:** echtes Testbild |
+| P-03, P-04, P-05, P-06, P-08, P-11 | erledigt (P-11: `.bat` unter Windows ungetestet) |
+| P-07, P-09 | gebaut, mit Schein-Diensten getestet; echter Lauf offen |
+| P-10, P-12 | **offen:** braucht Rinaldos Rechner, Buzz und Abnahme |
