@@ -13,6 +13,18 @@ class Gesperrt(Fehler):
     """Anmeldung/Guthaben: ganzer Lauf stoppt."""
 
 
+def als_png(datei):
+    """Die CLI nimmt als Referenz nur PNG/JPEG: WebP vorher lokal umwandeln."""
+    from PIL import Image
+    quelle = ROOT / datei
+    ziel = ARBEIT / "ref" / (quelle.stem + ".png")
+    if not ziel.exists() or ziel.stat().st_mtime < quelle.stat().st_mtime:
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        with Image.open(quelle) as bild:
+            bild.convert("RGB").save(ziel, "PNG")
+    return ziel
+
+
 def befehl(a, ordner):
     c = config()
     exe = c["civitai_exe"]
@@ -27,7 +39,7 @@ def befehl(a, ordner):
             "--aspect-ratio", c["aspect_ratio"], "--max-cost", str(c["max_cost_je_bild"]),
             "--out-dir", str(ordner), "--out-name", "roh-{n}{ext}"]
     for r in a.get("referenzen", []):
-        cmd += ["--image", str(ROOT / r["datei"])]
+        cmd += ["--image", str(als_png(r["datei"]))]
     return cmd
 
 
