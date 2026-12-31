@@ -867,6 +867,6 @@ Vorgabe Rinaldo: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unt
 
 - Gleiche Ecosystem-Kennung `MuseImage`, Version 3521840 (v1 = 3291238, Standard). `--checkpoint` geht nicht (404 "Missing model file"), daher: `--print-input`, `model.id` eintragen, mit `--input` senden.
 - Referenzbilder: v1 bis 4, v2 bis 10.
-- Mit Referenzbildern ignoriert Civitai bei beiden `--aspect-ratio` und leitet das Format aus den Referenzen ab. Versuch: Referenzen lokal auf 2:3 auffüllen (noch nicht mit echtem Bild geprüft).
+- Mit Referenzbildern ignoriert Civitai bei beiden `--aspect-ratio` und leitet das Format aus den Referenzen ab. Referenzen lokal auf 2:3 zuschneiden. Auffüllen mit Grau brachte Hochformat, aber bei einigen Bildern graue Balken oben und unten.
 - Test: `python worker.py --satz g3 --probe 1 --echt --muse2` (erfolgreich 31.12.: Hochformat, 13 Buzz, 240 s je Bild)
 - Produktion: `nacht_alle.bat` mit Muse 2, reihum ein Bild je Satz; Kontaktbogen (letzte 20) nach jedem Bild.

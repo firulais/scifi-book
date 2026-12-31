@@ -62,3 +62,4 @@ Stand 2026-12-31.
 - [x] RG-01 bis RG-07 (außer Entscheidung RG-03).
 
 - [x] Bildprogramm: Hochformat anfordern, Querformat trotzdem annehmen (Entscheidung 31.12.), 248–250 bleiben.
+- [ ] Bildprogramm: Bilder mit grauen/unscharfen Balken oben und unten (31.12. Nachmittag) lokal beschneiden oder neu erzeugen, erst nach Freigabe.

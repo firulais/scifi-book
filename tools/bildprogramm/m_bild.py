@@ -16,14 +16,15 @@ class Gesperrt(Fehler):
 
 def als_png(datei):
     """Die CLI nimmt nur PNG/JPEG. Muse leitet beim Bearbeiten das Format aus den
-    Referenzen ab, --aspect-ratio zählt dann nicht: daher auf 2:3 auffüllen."""
+    Referenzen ab, --aspect-ratio zählt dann nicht: daher auf 2:3 zuschneiden (graue Ränder
+    wurden von Muse ins Bild übernommen)."""
     from PIL import Image, ImageOps
     quelle = ROOT / datei
-    ziel = ARBEIT / "ref" / (quelle.stem + "-2x3.png")
+    ziel = ARBEIT / "ref" / (quelle.stem + "-2x3z.png")
     if not ziel.exists() or ziel.stat().st_mtime < quelle.stat().st_mtime:
         ziel.parent.mkdir(parents=True, exist_ok=True)
         with Image.open(quelle) as bild:
-            ImageOps.pad(bild.convert("RGB"), (1024, 1536), color=(128, 128, 128)).save(ziel, "PNG")
+            ImageOps.fit(bild.convert("RGB"), (1024, 1536), centering=(0.5, 0.15)).save(ziel, "PNG")
     return ziel
 
 

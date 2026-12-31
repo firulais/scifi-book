@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Graue Balken: Referenzen werden auf 2:3 zugeschnitten statt aufgefüllt | tools/bildprogramm/m_bild.py, KONZEPT | dieser |
 | nacht_alle.bat ohne Probelauf vorab | tools/bildprogramm/nacht_alle.bat | dieser |
 | Produktion: Muse 2 im Nachtlauf, reihum aus allen Sätzen, Kontaktbogen laufend | tools/bildprogramm, KONZEPT | dieser |
 | Muse 2: 404 bei --checkpoint umgangen (Auftrag per --print-input/--input) | tools/bildprogramm, KONZEPT | dieser |
