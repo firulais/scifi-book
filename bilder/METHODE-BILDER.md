@@ -181,3 +181,22 @@ folgen der Figur. Probe: Zhou Wei in
 
 ## 8. Gegenseite Band 2/3 (2026-12-30)
 Werkzeug: Bildmodell über Subagenten (max. 4 Bilder je Antwort, daher viele parallele Subagenten je Akt/Bündel), Prompt je Zeile aus REGISTER-GEGENSEITE-BAND2/3.md (Stilzeile wörtlich, Szene aus Manuskript, Erwachsene, keine Schrift/Logos), Ausgabe WebP 1600×768 nach bilder/gegensseite-band{2,3}/abschnitt-NNN.webp. Upload: Haupt-Agent per GitHub-Browser-Upload, max. 40 Dateien je Bündel, ein Commit je Bündel, nie Base64. Stand: Band 2 280/280 generiert, Band 3 247/280, 248–280 offen.
+
+## Wie die Gegenseiten-Prompts entstanden (Muse, 30./31.12.2026)
+
+- **Abschnitt** = ein nummerierter Romanabschnitt (z. B. §248), etwa 250 Wörter, am Ende eine Wahl.
+- Je Prompt aus dem Manuskript: Figuren, Ort, Handlung, Wetter/Licht; dazu feste Stilzeile und Referenzbilder.
+- **Kein Python-Promptgenerator.** Subagenten lasen je Akt Manuskript und Register, schrieben je Abschnitt
+  den Prompt, das Bildwerkzeug erzeugte, danach als WebP benannt und geprüft.
+- Register: `bilder/REGISTER-GEGENSEITE-BAND2.md` und `-BAND3.md`.
+
+## Möglichkeit: lokal erzeugen (Idee, noch nicht umgesetzt)
+
+1. **Prompts:** DeepSeek (Kommandozeile/API) bekommt je Abschnitt Manuskripttext, Figuren mit Alter und
+   Geschlecht, Fraktion, Ort, feste Stilzeile und Negativregeln und liefert JSON
+   mit `prompt`, `seed`, `dateiname`.
+2. **Bilder:** Übergabe an den REST-Dienst von Stable Diffusion (AUTOMATIC1111 `/sdapi/v1/txt2img`)
+   oder an ComfyUI. Gleiche Figur: Referenzbilder (z. B. IP-Adapter).
+3. **Ablage:** WebP in die Bildordner, dann Upload oder `git push` vom PC.
+
+Offen: Grafikkarte und Grafikspeicher (VRAM).
