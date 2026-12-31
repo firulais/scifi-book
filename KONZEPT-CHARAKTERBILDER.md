@@ -372,4 +372,58 @@ Upload-Weg. Keine Umsetzung ohne Rinaldos Freigabe.
   ins Repository; `docs/` abwechselnd Muse/Claude, Zug über
   `UEBERGABE.md`.
 
+## 9. Nachprüfung 2026-12-31: Mara neu, Civitai Muse Image / Image 2
+
+Rinaldo fragte, wie das allererste Bild erstellt wurde, und
+verlangte eine Wiederholung mit genauer Beschreibung. Tatsächlich
+gemacht, wirklich und echt:
+
+1. Allererstes Bild im Projekt: Mara-Voss-Referenzblatt,
+   erzeugt 2026-12-28 03:34 CET mit `media.image_gen`,
+   1408×1760, Datei `bilder/referenz/mara-voss.webp`.
+   Kein Eingabe-/Referenzbild, kein Foto, kein offizielles
+   Artwork — nur Text-Prompt aus dem erfundenen Figurenprofil.
+   Der wörtliche Original-Prompt ist nicht gespeichert; die
+   `media-generation-*.json` enthält nur Werkzeug, Größe und
+   Medien-Handle.
+2. Wiederholung 2026-12-31 ca. 03:07 CET: kein Eingabebild
+   gewählt, Prompt aus Mara-Profil plus Stilzeile geschrieben,
+   Bildwerkzeug einmal aufgerufen, 1408×1760, Ergebnis
+   unverändert gezeigt:
+   `workspace/imagine_media/media-generation-character-reference-sheet-port-0-d69a18ed-0f4e-4967-9256-3e6b608e768c.webp`.
+3. Exakt übergebener Prompt der Wiederholung, nicht erfunden
+   und nicht neu generiert:
+
+   > Character reference sheet, portrait orientation. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. One adult woman, 34, PanOceania lieutenant, dark braid, tired intelligent eyes, blue-white light armor with red accents, father's service badge, raincoat, calm sad determined, never sexualized. One large full-body figure, smaller front side back views, detail insets badge braid boots, light neutral background. No text, no logo, no brand marks.
+
+4. Version: Das Bildwerkzeug von Muse nennt keine Version;
+   ob intern v1 oder v2 lief, ist unbekannt und wird nicht
+   behauptet.
+5. Rinaldo testete denselben Prompt selbst auf Civitai
+   (Screenshots 2026-12-31 03:10/03:11 CET, Dateien
+   `workspace/user/files/1000131614_0_6xkt.jpg` und
+   `workspace/user/files/1000131612_1_ba45.jpg`):
+   - Modell „Muse - Image“, CREATE IMAGE, **13 BUZZ**,
+     Ergebnis Referenzblatt Mara, helle Rüstung, langer
+     blauer Mantel, Detailbilder Dienstmarke/Zopf/Stiefel.
+   - Modell „Muse - Image 2“, CREATE IMAGE, **13 BUZZ**,
+     Ergebnis Referenzblatt Mara, dunklerer blauer Mantel,
+     Kopfansicht oben rechts, Detailbilder unten.
+   - Rinaldos Befund: „Das Bild der v2 sieht wie dein Bild
+     aus.“ Die v2-Fassung ist der Muse-Wiederholung sehr
+     nah (Aufbau, Mantel, Zopf, Detailzeile).
+   - Download laut Screenshot: Datei 716,79 KB von
+     backblazeb2.com.
+   - Älterer Civitai-Eintrag im Screenshot: 15.12. 21:12,
+     IMAGE TO IMAGE, 13 BUZZ, Graphit-Zeichnung — nicht Teil
+     dieses Tests, nur im Verlauf sichtbar.
+6. Schlussfolgerung für die Wiederholung ohne Muse-Tokens:
+   Derselbe Prompt auf Civitai „Muse - Image 2“ liefert ein
+   gleichartiges Referenzblatt für 13 Buzz je Bild. Für eine
+   Serie gilt Abschnitt 7: Probe zuerst, Kosten je Bild vor
+   Serie mit `--dry-run`/Kostenschätzung prüfen, Budget-Stopp,
+   Modell/LoRA-Lizenz und private Sichtbarkeit prüfen, Prompt
+   und Kosten je Bild ins Register. Keine Umsetzung, kein Kauf
+   und keine Bilderproduktion ohne Rinaldos Freigabe.
+
 Zug an Claude.
