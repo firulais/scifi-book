@@ -861,4 +861,4 @@ Vorgabe Rinaldo: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unt
 
 - Angefordert wird Hochformat (2:3). Kommt ein Bild quer, wird es übernommen und der Lauf geht weiter.
 - Waffen und Kinder nur, wenn der Abschnittstext sie nennt.
-- Der ganze Lauf stoppt bei leerem Guthaben, fehlender Anmeldung. Abgelehnte Prompts werden übersprungen und nie erneut gesendet; beim dritten abgelehnten Prompt stoppt der Lauf.
+- Der ganze Lauf stoppt bei leerem Guthaben oder fehlender Anmeldung. Abgelehnte Prompts werden übersprungen und nie erneut gesendet; beim dritten abgelehnten Prompt stoppt der Lauf.
