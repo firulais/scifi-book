@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Gegenseiten-Bilder von Muse geprüft (527, 507 davon Hochformat); noch nicht eingebaut | AUFGABEN.md | dieser |
 | Muse pausiert bis Jänner, Stand der Gegenseiten-Bilder festgehalten | UEBERGABE.md, AUFGABEN.md | dieser |
 | Sammelliste kleine Änderungen als Konzept (noch nichts umgesetzt) | KONZEPT-KLEINE-AENDERUNGEN.md, AUFGABEN.md | dieser |
 | 46 neue Bilder ins Web: June, Missionen 4/5, Zeitlinie, Gegenseite Akt-1-Knoten | tools/bilder_web.py, baue_band45.py, baue_zeitlinie.py, baue_gegenseite.py, docs/ | dieser |

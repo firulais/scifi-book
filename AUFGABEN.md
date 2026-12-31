@@ -21,7 +21,8 @@ Stand 2026-12-30.
 
 ## Offen bei Muse
 
-- [ ] GX.02 (Muse pausiert bis Jänner): 527 von 540 erzeugt, im Git Band 2 43/280, Band 3 10/280; 33 noch zu erzeugen (Band 3 248–280).
+- [ ] GX.02: Im Git Band 2 280/280, Band 3 247/280 (geprüft: lesbar, keine Doppelten). Offen: Band 3 248–280 (Muse, Jänner).
+- [ ] Gegenseite ins Web (Claude): 507 Bilder sind Hochformat statt 1600×768; Entscheidung Rinaldo, wie anzeigen.
 - [ ] Zeitlinie-Stimmen neu: je Figur ein eigener Satz.
 
 ## Offen bei Claude (sobald geliefert)
