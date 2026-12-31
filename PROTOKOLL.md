@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Modellvergleich ins Stimmungsbild-Konzept verschoben | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md | dieser |
 | K6: zwei Bildkonzepte (Stimmung, Charaktere) festgehalten | KONZEPT-KLEINE-AENDERUNGEN.md | dieser |
 | Modellvergleich Bildrendering (6 Testbilder) und offene Prompt-Korrekturen | KONZEPT-BILDER-CIVITAI.md, AUFGABEN.md | dieser |
 | K1 Startseite ohne Figuren-Zeile, Figurenseite mit Filter Alle · Band 1–5; K2 „Gratis“ aus dem Einleitungstext | `STARTSEITE.md`, `tools/baue_html.py`, `docs/` | dieser |
