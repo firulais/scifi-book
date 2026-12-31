@@ -140,6 +140,11 @@ def main(argv=None):
             zeit = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
             speichere(ARBEIT / "laeufe" / f"{name}-{zeit}.json", lade(datei))
             datei.unlink()
+            breite, hoehe = map(int, a["bild"]["groesse"].split("x"))
+            if breite >= hoehe:
+                melde(f"STOPP: Bild ist {breite}x{hoehe}, also kein Hochformat. Kein weiteres Bild, bitte prüfen.")
+                fehler.append(f"{name}: Querformat")
+                break
     bogen = kontaktbogen.baue(fertig)
     melde(f"Fertig: {len(fertig)} Bilder, {len(fehler)} Fehler {fehler if fehler else ''}, ca. {buzz} Buzz"
           + (f", Kontaktbogen: {bogen}" if bogen else ""))
