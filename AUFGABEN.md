@@ -14,6 +14,8 @@ Stand 2026-12-31.
 
 ## Offen bei Rinaldo
 
+- [ ] Bildprogramm (Worker und Module): Punkte aus KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md 17.4 klären, dann PW-02 bis PW-06.
+
 - [ ] Audio: wohin? (Empfehlung Cloudflare R2, `KONZEPT-REPO-PAGES-GROESSE.md` RG-03). Bis dahin nichts Großes mehr nach docs/.
 - [ ] Alter für Shasvastii, ALEPH-Team und Yara festlegen.
 - [ ] Ein Charakterbuch oder Figurendateien je Band (Band 4 und 5)?

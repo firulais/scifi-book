@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Konzept Bildprogramm: Worker und Module (Abschnitt 17) | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md, AUFGABEN.md | dieser |
 | Modellvergleich ins Stimmungsbild-Konzept verschoben | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md | dieser |
 | K6: zwei Bildkonzepte (Stimmung, Charaktere) festgehalten | KONZEPT-KLEINE-AENDERUNGEN.md | dieser |
 | Modellvergleich Bildrendering (6 Testbilder) und offene Prompt-Korrekturen | KONZEPT-BILDER-CIVITAI.md, AUFGABEN.md | dieser |

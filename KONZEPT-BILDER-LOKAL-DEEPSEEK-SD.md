@@ -673,3 +673,70 @@ Gleicher deutscher Prompt, Civitai-Generator, Test von Rinaldo. Je ein Bild pro 
 - Hochformat einstellen.
 - Referenzbilder der Figuren mitgeben (Pablo sieht zwischen den Muse-Bildern verschieden aus).
 - FLUX-Probe nicht als Urteil über FLUX werten: mögliche Ursachen (langer deutscher Erzählsatz, LoRAs) sind nicht geprüft.
+
+## 17. Programmaufbau: Worker und Module (Vorgabe Rinaldo, 31.12.)
+
+Nur Konzept, noch kein Code. Dieser Abschnitt ersetzt den Aufbau als ein Skript aus Abschnitt 7; die Regeln dort (nicht überschreiben, höchstens 1 Wiederholung, Probe, kein Commit aus dem Programm) gelten weiter.
+
+### 17.1 Grundsatz
+
+- Ein **Worker** ruft die Module nacheinander auf und behält die Kontrolle. Module rufen einander nicht auf.
+- Alle Daten eines Abschnitts liegen in **einer Arbeitsdatei** (`arbeit.json`).
+- Jedes Modul ist unabhängig: Es liest die Arbeitsdatei, ergänzt nur seinen eigenen Eintrag und meldet ok oder Fehler. So lässt es sich einzeln testen und austauschen.
+
+### 17.2 Ablauf je Abschnitt
+
+```
+Worker
+ 1  abschnitt   nächsten offenen Abschnitt holen
+ 2  text        Abschnittstext aus der Akt-.md
+ 3  figuren     Figuren, Alter, Aussehen
+ 4  referenzen  Referenzbilder dieser Figuren
+ 5  ort         Ort, Fraktionsfarben, Licht
+ 6  stil        Stilzeile, Verbote, Hochformat
+ 7  prompt      alles an DeepSeek, Prompt zurück
+ 8  bild        Civitai CLI, Bild laden
+ 9  register    Ergebnis eintragen
+ -> nächster Abschnitt, bis keiner offen ist
+```
+
+| Modul | Liest | Schreibt in `arbeit.json` |
+|---|---|---|
+| `abschnitt` | Register (`bilder/REGISTER-*.md`) | Band, Akt, Nummer, Zieldatei, Registerzeile |
+| `text` | Akt-Datei des Manuskripts | bereinigter Text |
+| `figuren` | Registerzeile, Prompt-Profile, Charakterbuch | Name, Geschlecht, Alter, Fraktion, Kleidung, Zustand |
+| `referenzen` | Referenzliste | Bildpfade (Muse Image höchstens 4) |
+| `ort` | Registerzeile, Bandangaben | Ort, Farben, Licht |
+| `stil` | Konfigurationsdatei | Stilzeile wörtlich, Verbote, Format |
+| `prompt` | ganze Arbeitsdatei | Prompt-JSON von DeepSeek (Abschnitt 6), geprüft |
+| `bild` | Prompt, Referenzen | Datei, Modell, Seed, Buzz, Auftrags-ID |
+| `register` | ganze Arbeitsdatei | trägt Prompt, Modell, Seed, Buzz und Status ins Register ein |
+
+`register` ist von Claude ergänzt: Ohne diesen Schritt weiß der Worker beim nächsten Lauf nicht, was fertig ist.
+
+### 17.3 Kontrolle durch den Worker
+
+- Prüft nach jedem Modul das Ergebnis; fehlt etwas, geht der Abschnitt nicht weiter.
+- Fehler: Abschnitt als fehlerhaft vermerken, weiter zum nächsten; nach 3 Fehlern hintereinander Stopp.
+- Vor `bild`: Kosten schätzen (`--dry-run`), Lauf-Budget prüfen, bei Überschreitung Stopp.
+- Abbruch und Neustart: Die Arbeitsdatei bleibt liegen. Ist schon eine Auftrags-ID eingetragen, erst den Status bei Civitai prüfen (nicht doppelt bezahlen).
+- Fertige Arbeitsdateien unter `laeufe/` ablegen (Protokoll je Bild).
+- Schalter: `--probe 3` (nur 3 Bilder), `--trocken` (alles bis zum Prompt, kein Bild, kein Buzz), `--band`, `--von`, `--bis`.
+
+### 17.4 Vor dem Bauen zu klären
+
+- **Kinder:** Die Registerregel lautet „Kinder nur als Gegenstand angedeutet“, die Testbilder zu Abschnitt 248 zeigen das Kind Sibila. Welche Regel gilt?
+- DeepSeek: Kommandozeile oder API-Schlüssel?
+- Civitai CLI: Kann sie Muse Image und Referenzbilder? (nicht geprüft; sonst Civitai-API, Abschnitt 15.2)
+- Format: Abschnitte 5 und 7 nennen 1600×768 (quer), inzwischen gilt Hochformat. Zielgröße festlegen.
+
+### 17.5 Aufgaben
+
+| Code | Aufgabe |
+|---|---|
+| PW-01 | Offene Punkte aus 17.4 klären |
+| PW-02 | Aufbau von `arbeit.json` und Konfigurationsdatei festlegen |
+| PW-03 | Worker und Module 1–6, Prüfung mit `--trocken` |
+| PW-04 | Modul `prompt` (DeepSeek), 3 Beispiel-Prompts abnehmen |
+| PW-05 | Module `bild` und `register`, Probe mit 3 Bildern |
+| PW-06 | Serie nach Freigabe |
