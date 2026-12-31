@@ -26,6 +26,7 @@ Stand 2026-12-30.
 - [ ] K5 Gegenseite ins Web (Claude, erst auf Rinaldos Wort): Hochformat behalten, nichts beschneiden, am Computer Höhe begrenzen.
 - [ ] Fehlende Bilder (Muse, ab Jänner, zusammen rund 950): Gegenseite Band 3 248–280 (33); Band 4 ALEPH, Band 5 PanO, Band 5 ALEPH je 230; Band 4 PanO rund 228 (nur wiederverwendete Ausschnitte).
   - Muse-Budget, Stand 30.12. 22:40 (Angabe Muse): kein Abo, Wochenlimit zu 100 % verbraucht (Reset 5.1., 09:42), Zusatz-Tokens zu 99 % verbraucht, 9,1 Mio. übrig. Seither lief noch der Upload, der Rest dürfte kleiner sein.
+  - Stand 31.12. 02:39: Zusatz-Tokens noch 4,6 Mio. (Wochenlimit 100 %, Reset 5.1., 09:42). Damit grob 300–900 Bilder, sicher planbar eher 300.
   - Schätzung: 5.000–15.000 Tokens Overhead je Bild, grob 600–1.800 Bilder, Bildmodell unbekannt. Sicher planbar eher 600.
 - [ ] Zeitlinie-Stimmen neu: je Figur ein eigener Satz.
 
