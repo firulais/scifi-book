@@ -111,7 +111,7 @@ __NAV__
 </main>
 <dialog id="gross"><figure><img alt=""><figcaption></figcaption>
 <div class="steuer"><button data-s="-1" aria-label="Vorheriges Bild">‹</button><button data-s="0" aria-label="Schließen">✕</button><button data-s="1" aria-label="Nächstes Bild">›</button></div></figure></dialog>
-<script src="assets/app.js?v=20261230h"></script>
+<script src="assets/app.js?v=20261231a"></script>
 <script>
 const DATEN=__DATEN__;
 const raster=document.getElementById('raster'),dlg=document.getElementById('gross'),
