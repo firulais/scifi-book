@@ -332,6 +332,8 @@ oder wir wählen gemeinsam nach VRAM.
 
 ## 13. Aufgabenliste
 
+> Abgelöst durch die Aufgabenliste in Abschnitt 18.3 (31.12.).
+
 Erstellt 2026-12-31. Status je Aufgabe offen, bis Rinaldo
 die offenen Fragen beantwortet und die Probe freigibt.
 
@@ -524,6 +526,8 @@ Bild-Schritt wechselt. So bleibt der lokale Weg später offen.
   bevor die Probe läuft — erledigt Rinaldo im Konto?
 
 ### 15.8 Aufgaben (zusätzlich zu Abschnitt 13)
+
+> Abgelöst durch die Aufgabenliste in Abschnitt 18.3 (31.12.).
 
 | Code | Aufgabe | Status | Abnahme |
 |---|---|---|---|
@@ -731,6 +735,8 @@ Worker
 
 ### 17.5 Aufgaben
 
+> Abgelöst durch die Aufgabenliste in Abschnitt 18.3 (31.12.).
+
 | Code | Aufgabe |
 |---|---|
 | PW-01 | Offene Punkte aus 17.4 klären |
@@ -739,3 +745,47 @@ Worker
 | PW-04 | Modul `prompt` (DeepSeek), 3 Beispiel-Prompts abnehmen |
 | PW-05 | Module `bild` und `register`, Probe mit 3 Bildern |
 | PW-06 | Serie nach Freigabe |
+
+## 18. Analyse des Umsetzungskonzepts und gültige Aufgabenliste (31.12.)
+
+### 18.1 Prompt-Quelle: wählbar
+
+Schalter `--prompts`:
+
+| Wert | Bedeutung | Module |
+|---|---|---|
+| `liste` | fertiger Prompt aus der Spalte „Prompt“ im Register | abschnitt, prompt_liste, referenzen, bild, register |
+| `deepseek` | Abschnittstext aus der Akt-.md, DeepSeek schreibt den Prompt | alle Module aus 17.2 |
+| `auto` (Vorschlag) | Liste, wenn ein Prompt vorhanden ist, sonst DeepSeek | je Abschnitt |
+
+`prompt_liste` und `prompt_deepseek` liefern dasselbe Prompt-JSON (Abschnitt 6). Alles danach ist gleich. Die Quelle wird je Bild im Register vermerkt.
+
+### 18.2 Befunde
+
+1. **Fertige Prompts gibt es nur in den Gegenseiten-Registern** (Band 2: fertig; Band 3: 33 offen, 248–280). Die Register Band 4/5 haben keine Prompt-Spalte. Für diese Bilder braucht es DeepSeek oder erst eine neue Liste.
+2. **„Offen“ ist nicht einheitlich:** Gegenseite hat eine Status-Spalte, Band 4/5 nennen nur Quelle und Datei. Regel: offen ist, wessen Zieldatei fehlt.
+3. **Figurenliste unvollständig:** In der Registerzeile 248 fehlt Sibila. Das Modul `figuren` muss den Abschnittstext mitprüfen.
+4. **Format:** Abschnitte 5 bis 7 nennen 1600×768 quer, gewünscht ist Hochformat.
+5. **Civitai CLI** (Doku, nicht selbst getestet): Referenzbilder gehen mit `--image`, verlangen aber `--ecosystem`; nicht jedes nimmt Referenzen, zu viele werden stillschweigend abgeschnitten. Ob Muse Image über die CLI geht, ist offen. Einen Seed gibt es nur über den Roh-Eingang, nicht als Schalter.
+6. **Bildprüfung fehlt:** Kein Modul sieht das Bild. Abnahme bleibt bei Rinaldo; ein lokaler Kontaktbogen kostet keine Tokens.
+7. **Drei ältere Aufgabenlisten** (13, 15.8, 17.5) überschneiden sich. Gültig ist nur 18.3.
+
+### 18.3 Aufgabenliste
+
+| Code | Aufgabe | Abnahme | Status |
+|---|---|---|---|
+| P-01 | Civitai CLI installieren, anmelden (Schlüssel nur lokal) | `--dry-run` zeigt Kosten | offen |
+| P-02 | Prüfen: Muse Image per CLI, Referenzbilder, Hochformat | 1 Testbild; sonst API (15.2) | offen |
+| P-03 | Zielgröße und Ablageordner je Band festlegen | im Konzept eingetragen | offen |
+| P-04 | `arbeit.json` und Konfiguration festlegen | Beispiel für Abschnitt 248 | offen |
+| P-05 | Worker mit `--trocken`, `--probe`, `--band`, `--von`, `--bis`, `--prompts` | Leerlauf über 33 Abschnitte | offen |
+| P-06 | Module `abschnitt` und `prompt_liste` | 33 Prompts aus Band 3 gelesen | offen |
+| P-07 | Module `referenzen`, `bild`, `register`, Budget-Stopp, Neustart | 3 Bilder Band 3 aus der Liste | offen |
+| P-08 | Module `text`, `figuren`, `ort`, `stil` | Arbeitsdatei für 3 Abschnitte geprüft | offen |
+| P-09 | DeepSeek-Zugang klären, Modul `prompt_deepseek` | 3 Prompts abgenommen | offen |
+| P-10 | Probe 3 Bilder Band 4/5 über DeepSeek | Abnahme Rinaldo | offen |
+| P-11 | Kontaktbogen lokal, `build_bilder.bat` | Start per Doppelklick | offen |
+| P-12 | Serie nach Freigabe, danach Upload getrennt (Abschnitt 10) | Dateizahl = Register | offen |
+
+Reihenfolge: Zuerst der Weg über die Liste (P-01 bis P-07), er braucht kein DeepSeek. Danach der DeepSeek-Weg.
+

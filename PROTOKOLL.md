@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Analyse Bildprogramm, Prompt-Quelle wählbar, Aufgaben P-01 bis P-12 | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md, AUFGABEN.md | dieser |
 | Kinder-Regel: Kinder dürfen altersgerecht ins Bild | Bild-Konzepte, Gegenseiten-Register, Muse-Anweisung | dieser |
 | Konzept Bildprogramm: Worker und Module (Abschnitt 17) | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md, AUFGABEN.md | dieser |
 | Modellvergleich ins Stimmungsbild-Konzept verschoben | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md | dieser |

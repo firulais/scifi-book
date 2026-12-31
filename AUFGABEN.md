@@ -14,7 +14,7 @@ Stand 2026-12-31.
 
 ## Offen bei Rinaldo
 
-- [ ] Bildprogramm (Worker und Module): Punkte aus KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md 17.4 klären, dann PW-02 bis PW-06.
+- [ ] Bildprogramm (Worker und Module): Aufgaben P-01 bis P-12 in KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md 18.3; Prompts wahlweise aus der Liste oder von DeepSeek.
 
 - [ ] Audio: wohin? (Empfehlung Cloudflare R2, `KONZEPT-REPO-PAGES-GROESSE.md` RG-03). Bis dahin nichts Großes mehr nach docs/.
 - [ ] Alter für Shasvastii, ALEPH-Team und Yara festlegen.
