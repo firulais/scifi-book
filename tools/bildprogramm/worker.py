@@ -1,6 +1,6 @@
 """Worker: ruft die Module nacheinander auf und behält die Kontrolle. Ohne --echt kostet nichts."""
 import argparse, datetime, os, sys, time
-from gemeinsam import ARBEIT, Fehler, config, lade, register_zeilen, speichere
+from gemeinsam import ARBEIT, ROOT, Fehler, config, lade, register_zeilen, speichere
 import kontaktbogen, m_abschnitt, m_bild, m_figuren, m_ort, m_prompt_deepseek, m_prompt_liste
 import m_referenzen, m_register, m_stil, m_text
 
@@ -136,6 +136,7 @@ def main(argv=None):
         if o.echt:
             buzz += c["buzz_je_bild"]
             fertig.append(a["bild"]["datei"])
+            melde(f"          Bild: {ROOT / a['bild']['datei']}")
             zeit = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
             speichere(ARBEIT / "laeufe" / f"{name}-{zeit}.json", lade(datei))
             datei.unlink()

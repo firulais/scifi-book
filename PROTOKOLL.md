@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Speicherort jedes Bildes wird angezeigt | tools/bildprogramm/worker.py | dieser |
 | Nachtlauf über alle Sätze ohne Unterbrechung | tools/bildprogramm/ (worker, nacht_alle.bat), Konzept 20.5 | dieser |
 | Fehler behoben: Civitai CLI nimmt keine WebP-Referenzen, jetzt Umwandlung in PNG | tools/bildprogramm/m_bild.py | dieser |
 | Bildprogramm gebaut (Worker und Module), Entscheidungen dokumentiert | tools/bildprogramm/, Konzept Abschnitt 20, AUFGABEN.md | dieser |
