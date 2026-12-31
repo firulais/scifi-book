@@ -178,6 +178,6 @@ Tageszeit, Wetter, innerer Konflikt, ein Gegenstand. Licht/Wetter
 folgen der Figur. Probe: Zhou Wei in
 `bilder/korrektur-37-massstab/` (Prompt wörtlich im Register dort).
 
-## Änderung 30.12.2026
 
-Keine Kontaktbögen mehr an Rinaldo (kosten zu viele Credits). Hochladen direkt nach eigener Sichtprüfung; Claude prüft danach.
+## 8. Gegenseite Band 2/3 (2026-12-30)
+Werkzeug: Bildmodell über Subagenten (max. 4 Bilder je Antwort, daher viele parallele Subagenten je Akt/Bündel), Prompt je Zeile aus REGISTER-GEGENSEITE-BAND2/3.md (Stilzeile wörtlich, Szene aus Manuskript, Erwachsene, keine Schrift/Logos), Ausgabe WebP 1600×768 nach bilder/gegensseite-band{2,3}/abschnitt-NNN.webp. Upload: Haupt-Agent per GitHub-Browser-Upload, max. 40 Dateien je Bündel, ein Commit je Bündel, nie Base64. Stand: Band 2 280/280 generiert, Band 3 247/280, 248–280 offen.
