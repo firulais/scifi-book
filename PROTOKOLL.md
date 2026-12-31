@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Produktion: Muse 2 im Nachtlauf, reihum aus allen Sätzen, Kontaktbogen laufend | tools/bildprogramm, KONZEPT | dieser |
 | Muse 2: 404 bei --checkpoint umgangen (Auftrag per --print-input/--input) | tools/bildprogramm, KONZEPT | dieser |
 | Muse 2 wählbar (--muse2); Referenzen auf 2:3 aufgefüllt, damit Hochformat kommt | tools/bildprogramm, KONZEPT | dieser |
 | Abgelehnte Prompts: überspringen, Stopp erst beim dritten | tools/bildprogramm, KONZEPT | dieser |

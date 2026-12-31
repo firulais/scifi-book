@@ -2,6 +2,7 @@
 import argparse, datetime, os, sys, time
 from gemeinsam import ARBEIT, ROOT, Fehler, config, lade, register_zeilen, speichere
 import kontaktbogen, m_abschnitt, m_bild, m_figuren, m_ort, m_prompt_deepseek, m_prompt_liste
+import itertools
 import m_referenzen, m_register, m_stil, m_text
 
 
@@ -72,11 +73,13 @@ def main(argv=None):
     o = p.parse_args(argv)
 
     saetze = list(c["saetze"]) if o.satz == "alle" else [o.satz]
-    offen = []
+    offen, gruppen = [], []
     try:
         for satz in saetze:
             teil = list(m_abschnitt.offene(satz, o.von, o.bis))
-            offen += [(satz, nr) for nr in (teil if o.probe is None else teil[: o.probe])]
+            gruppen.append([(satz, nr) for nr in (teil if o.probe is None else teil[: o.probe])])
+        # reihum je Satz ein Bild, damit Fehler in jedem Satz früh sichtbar sind
+        offen = [x for runde in itertools.zip_longest(*gruppen) for x in runde if x]
     except Fehler as e:
         sys.exit(str(e))
     braucht_deepseek = o.prompts == "deepseek" or any(
@@ -150,6 +153,7 @@ def main(argv=None):
         if o.echt:
             buzz += c["buzz_je_bild"]
             fertig.append(a["bild"]["datei"])
+            kontaktbogen.baue(fertig[-20:])  # schon während des Laufs ansehen
             melde(f"          Bild: {ROOT / a['bild']['datei']}")
             zeit = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
             speichere(ARBEIT / "laeufe" / f"{name}-{zeit}.json", lade(datei))
