@@ -6,7 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
-| Querformat übernommen; Abbruch bei leerem Guthaben an echte CLI-Meldungen angepasst | tools/bildprogramm, KONZEPT, AUFGABEN.md | dieser |
+| Hochformat anfordern, Querformat wird angenommen; Abbruch bei leerem Guthaben an echte CLI-Meldungen angepasst | tools/bildprogramm, KONZEPT, AUFGABEN.md | dieser |
 | Erste 3 echte Bilder g3 248–250 quer statt 2:3: Lauf stoppt jetzt beim ersten Querformat | tools/bildprogramm/worker.py, AUFGABEN.md | dieser |
 | Speicherort jedes Bildes wird angezeigt | tools/bildprogramm/worker.py | dieser |
 | Nachtlauf über alle Sätze ohne Unterbrechung | tools/bildprogramm/ (worker, nacht_alle.bat), Konzept 20.5 | dieser |

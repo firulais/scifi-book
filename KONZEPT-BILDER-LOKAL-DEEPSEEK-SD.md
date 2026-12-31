@@ -859,6 +859,6 @@ Vorgabe Rinaldo: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unt
 
 ### Entscheidung 31.12. 15:15: Querformat, Abbruch
 
-- Stimmungsbilder des Bildprogramms sind Querformat (3:2).
+- Angefordert wird Hochformat (2:3). Kommt ein Bild quer, wird es übernommen und der Lauf geht weiter.
 - Waffen und Kinder nur, wenn der Abschnittstext sie nennt.
 - Der ganze Lauf stoppt bei leerem Guthaben, fehlender Anmeldung oder abgelehntem Prompt (wiederholte Ablehnungen können das Konto sperren).

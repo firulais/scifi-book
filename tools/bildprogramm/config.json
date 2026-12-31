@@ -1,7 +1,7 @@
 {
   "civitai_exe": "D:\\Civitai\\civitai.exe",
   "ecosystem": "MuseImage",
-  "aspect_ratio": "3:2",
+  "aspect_ratio": "2:3",
   "max_cost_je_bild": 40,
   "buzz_je_bild": 13,
   "max_referenzen": 4,
@@ -9,7 +9,7 @@
   "deepseek_model": "deepseek-flash",
   "deepseek_url": "https://api.deepseek.com/chat/completions",
   "stilzeile": "Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig",
-  "regeln": "Querformat. Kinder, die im Text vorkommen, altersgerecht als Kinder; alle anderen Figuren erwachsen. Keine Schrift, keine Logos, keine Markenzeichen, keine Sprechblasen; Papiere und Bildschirme leer oder abstrakte Linien. Verstorbene nicht lebend, kein Gore. Köpfe ganz im Bild.",
+  "regeln": "Hochformat. Kinder, die im Text vorkommen, altersgerecht als Kinder; alle anderen Figuren erwachsen. Keine Schrift, keine Logos, keine Markenzeichen, keine Sprechblasen; Papiere und Bildschirme leer oder abstrakte Linien. Verstorbene nicht lebend, kein Gore. Köpfe ganz im Bild.",
   "referenz_hinweis": "Die Referenzbilder legen nur Gesicht und Kleidung fest, nicht Bildaufbau oder Hintergrund. Waffen und Kinder nur, wenn der Abschnittstext sie nennt.",
   "saetze": {
     "g2":       {"register": "bilder/REGISTER-GEGENSEITE-BAND2.md", "manuskript": "band2/manuskript-shindenbutai", "web": "band2-shindenbutai", "ort": "Wüstenstadt auf Shinju, Shindenbutai, Papierflagge, Feldpost"},
