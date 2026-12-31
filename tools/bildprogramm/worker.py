@@ -86,7 +86,7 @@ def main(argv=None):
     art = "ECHT" if o.echt else "PROBELAUF (kein Bild, kein Buzz)"
     melde(f"{art}: Satz {o.satz}, {len(offen)} offene Abschnitte, Prompts: {o.prompts}, "
           f"geschätzt {len(offen) * c['buzz_je_bild']} Buzz, Grenze {o.max_buzz}")
-    fertig, fehler, folge, buzz, unklar = [], [], 0, 0, 0
+    fertig, fehler, folge, buzz, unklar, abgelehnt = [], [], 0, 0, 0, 0
     for satz, nr in offen:
         if o.echt and buzz + c["buzz_je_bild"] > o.max_buzz:
             melde(f"Budget erreicht ({buzz} von {o.max_buzz} Buzz). Stopp.")
@@ -97,7 +97,11 @@ def main(argv=None):
         a = lade(datei) if o.echt and datei.exists() else {"satz": satz, "nummer": nr}
         a["max_referenzen"] = o.referenzen
         if o.neu_senden:
+            a.pop("abgelehnt", None)
             a.pop("eingereicht", None)
+        if o.echt and a.get("abgelehnt"):
+            melde(f"[{name}] übersprungen: Prompt wurde schon abgelehnt (mit --neu-senden erzwingen)")
+            continue
         sichern = lambda: speichere(datei, {k: v for k, v in a.items() if k != "_sichern"})
         try:
             bearbeite(a, o, sichern)
@@ -111,8 +115,16 @@ def main(argv=None):
                 buzz += c["buzz_je_bild"]
                 unklar += 1
             melde(f"[{name}] FEHLER: {e}")
+            if isinstance(e, m_bild.Abgelehnt):
+                a["abgelehnt"] = True
+                sichern()
+                abgelehnt += 1
+                if abgelehnt >= 3:
+                    melde("3 abgelehnte Prompts: Stopp, damit das Konto nicht gesperrt wird.")
+                    break
+                folge -= 1
             if isinstance(e, m_bild.Gesperrt):
-                melde("Guthaben, Anmeldung oder abgelehnter Prompt (Grund siehe oben): Lauf gestoppt.")
+                melde("Guthaben oder Anmeldung (Grund siehe oben): Lauf gestoppt.")
                 break
             if unklar >= 5:
                 melde("5 Aufträge mit unklarem Ergebnis: Stopp, bitte auf civitai.com nachsehen.")

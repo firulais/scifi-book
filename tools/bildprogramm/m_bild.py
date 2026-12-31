@@ -25,6 +25,10 @@ def als_png(datei):
     return ziel
 
 
+class Abgelehnt(Fehler):
+    """Prompt vom Inhaltsfilter abgelehnt: nie erneut senden."""
+
+
 def befehl(a, ordner):
     c = config()
     exe = c["civitai_exe"]
@@ -75,7 +79,9 @@ def run(a):
             if netz and gesendet:
                 raise Unklar("Netzfehler nach dem Einreichen: " + aus[-300:])
             a["eingereicht"] = False
-            if re.search(r"insufficient|not enough buzz|enough funds|exceeds your [^\n]*balance|flagged|content moderation|unauthorized|not logged in|forbidden|scope", aus, re.I):
+            if re.search(r"prompt[^\n]*(flagged|refused)|content moderation", aus, re.I):
+                raise Abgelehnt("Prompt abgelehnt: " + aus[-400:])
+            if re.search(r"insufficient|not enough buzz|enough funds|exceeds your [^\n]*balance|unauthorized|not logged in|forbidden|scope", aus, re.I):
                 raise Gesperrt(aus[-400:])
             if not (netz and versuch == 1):
                 raise Fehler("Civitai: " + aus[-400:])
