@@ -4,9 +4,9 @@ setlocal
 cd /d "%~dp0"
 title Alle Spielkarten - Open or Burn
 rem Erzeugt die Textdateien aller Figuren und baut die Webkarten.
-rem   neue_karte_all.bat           nur fehlende, vorhandene bleiben
+rem   neue_karte_all.bat           nur fehlende, vorhandene bleiben (eine Karte je Ausruestung, ca. 155)
 rem   neue_karte_all.bat neu       auch vorhandene ueberschreiben
-rem   neue_karte_all.bat pdf       dazu die PDFs (je Karte etwa 2 MB)
+rem   neue_karte_all.bat pdf       dazu die PDFs (je Karte etwa 2 MB, zusammen ca. 300 MB)
 rem Veroeffentlicht nichts. Zum Veroeffentlichen danach publish_all.bat starten.
 
 where python >nul 2>nul

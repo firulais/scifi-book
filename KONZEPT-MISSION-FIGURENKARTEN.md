@@ -1,6 +1,6 @@
 # Konzept: Spielkarten direkt auf der Missionsseite (Stand 02.01.2027)
 
-Status: Vorschlag, noch nichts auf der Website geändert.
+Status: im Code umgesetzt (02.01.2027). Bauen und Veröffentlichen macht Rinaldo lokal.
 Entwurf zum Antippen: https://claude.ai/artifact/2Cxj18sL69RPUa8bdTKLHm
 
 ## Ziel
@@ -74,16 +74,18 @@ Werte und Waffen rechnet der Generator je Ausrüstung.
 | 153 | Kaito Suzuki | 2 |
 | 160 | Sakura Hayashi | 2 |
 
-## Technik
-- Je Kartenseite ein WebP (ca. 100 KB), geladen erst beim Antippen.
-- Rundbild: docs/assets/img/ausweis/ (liegt schon vor).
+## Technik (so umgesetzt)
+- Die Kartenansicht zeigt die vorhandene Kartenseite in einem Fenster,
+  keine zusätzlichen Bilder je Kartenseite.
+- Kartendateien: <figur>.md, <figur>-2.md; Kopfzeile "Listen:" ordnet zu.
+- tools/karten/zuordnung.py, tools/karten/web/, tools/army/listen_design.py.
 - Fehlt eine Karte: Knopf grau, "Karte folgt".
-- Änderungen: tools/army/listen_design.py, tools/karten/neue_karte.py.
+- Band 2 zeigt wie bisher nur die Figuren 1 bis 56.
 
 ## Weitere Vorschläge
 1. Alle Karten der Liste als ein PDF zum Ausdrucken.
 2. QR-Code einklappen (am selben Handy nutzlos), dafür Knopf "In Infinity Army öffnen".
 3. Die gewählte Punktzahl merken.
 4. Später: Seite ohne Netz nutzbar machen (Spieltisch).
-5. Prüfen: docs/assets ist lokal ca. 2 GB. GitHub Pages nennt 1 GB als
-   Grenze. Die Seite läuft, vor mehr Bildern aber ansehen.
+5. Größe geprüft: die Dateien von docs/ im Git sind rund 0,5 GB (Grenze bei
+   GitHub Pages: 1 GB). PDFs für alle Karten brächten rund 300 MB dazu.

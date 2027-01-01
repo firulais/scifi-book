@@ -99,4 +99,4 @@ Stand 2027-01-01.
 - [x] Rinaldo: alles nach den neuen Regeln (01.01.2027).
 
 ## Offen seit 2027-01-02
-- KONZEPT-MISSION-FIGURENKARTEN.md: wartet auf Freigabe.
+- KONZEPT-MISSION-FIGURENKARTEN.md: im Code umgesetzt. Rinaldo baut lokal (neue_karte_all.bat), prüft am Handy, dann publish_all.bat.

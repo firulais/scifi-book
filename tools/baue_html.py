@@ -656,7 +656,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   document.addEventListener('click',e=>{
     if(e.target.closest('#lightbox .lb-knopf'))return;
     const bild=e.target.closest('img');
-    if(bild&&!bild.closest('#lightbox')&&!bild.closest('.chip')){oeffnen(bild);return;}
+    if(bild&&!bild.closest('#lightbox')&&!bild.closest('.chip,.lk-rund,.kf')){oeffnen(bild);return;}
     if(e.target===box||e.target===gross)schliessen();
   });
   box.querySelector('#lb-zu').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();schliessen();});
@@ -2143,15 +2143,14 @@ def figuren_baende(teile):
             ergebnis[nr] = {int(x) for x in re.findall(r"Band ([1-5])", teile[i + 2])} or {1}
     return ergebnis
 
-def karten_datei(nr, name):
-    """(Dateiname, Kartenname) der Spielkarte einer Figur, sonst ("", "")."""
-    for q in sorted((ROOT / "charakterbuch/karten").glob("*.md")):
-        kopf = q.read_text(encoding="utf-8").split("\n## ")[0]
-        n = re.search(r"(?m)^Name: (.+)$", kopf)
-        f = re.search(r"(?m)^Nr: (\d+)$", kopf)
-        if n and (int(f.group(1)) == nr if f else q.stem == name.lower().replace(" ", "-")):
-            return q.stem, n.group(1).strip()
-    return "", ""
+def karten_dateien(nr, name):
+    """Alle Spielkarten einer Figur (eine je Ausrüstung), die erste zuerst."""
+    sys.path.insert(0, str(ROOT / "tools/karten"))
+    from zuordnung import alle_karten
+    ersatz = name.lower().replace(" ", "-")
+    da = [k for k in alle_karten() if k["name"]
+          and (k["nr"] == nr if k["nr"] is not None else k["stem"] == ersatz)]
+    return sorted(da, key=lambda k: (len(k["stem"]), k["stem"]))
 
 
 def baue_charaktere(caps):
@@ -2196,20 +2195,27 @@ def baue_charaktere(caps):
                    ("Freizeit", ["Freizeit"])]
         innen = f"<p><strong>{esc(rolle)}</strong></p>" + figuren_html
         # Spielkarte oben sichtbar, nicht unten versteckt
-        slug, karte_name = karten_datei(nr, name)
-        if slug or "### Spielkarte (A5)" in body:
-            from spielkarte import felder as sk_felder, spielen_html
-            if slug:
-                pdf = f'{karte_name.replace(" ", "-")}-Spielkarten-A5.pdf'
+        karten = karten_dateien(nr, name)
+        if karten:
+            from zuordnung import kurz, pdf_name
+            erste = karten[0]["stem"]
+            zeilen = []
+            for k in karten:
+                wo = kurz(k["listen"])
+                pdf = pdf_name(k["name"], k["stem"])
                 pdf_link = (f' · <a href="pdf/{pdf}" download>PDF herunterladen</a>'
                             if (ROOT / "docs/pdf" / pdf).exists() else "")
-                innen += details("Spielen — Spielkarte",
-                    f'<div class="spielkarte"><p><a href="spielkarte-{slug}.html"><img loading="lazy" '
-                    f'style="width:100%;max-width:560px;border-radius:.5em" src="assets/img/spielkarten/karte-{slug}.webp" '
-                    f'alt="Spielkarte {esc(name)}, Karte 1 von 3"></a></p>'
-                    f'<p><a href="spielkarte-{slug}.html">Alle Karten ansehen</a>{pdf_link}</p></div>')
-            else:
-                innen += details("Spielen — Spielkarte", spielen_html(sk_felder(body), name))
+                text = f"Karten für {wo}" if wo else "Alle Karten ansehen"
+                zeilen.append(f'<p><a href="spielkarte-{k["stem"]}.html">{text}</a>{pdf_link}</p>')
+            vorschau = (f'<p><a href="spielkarte-{erste}.html"><img loading="lazy" '
+                        f'style="width:100%;max-width:560px;border-radius:.5em" src="assets/img/spielkarten/karte-{erste}.webp" '
+                        f'alt="Spielkarte {esc(name)}, Karte 1 von 3"></a></p>'
+                        if (ROOT / f"docs/assets/img/spielkarten/karte-{erste}.webp").exists() else "")
+            innen += details("Spielen — Spielkarte",
+                             f'<div class="spielkarte">{vorschau}{"".join(zeilen)}</div>')
+        elif "### Spielkarte (A5)" in body:
+            from spielkarte import felder as sk_felder, spielen_html
+            innen += details("Spielen — Spielkarte", spielen_html(sk_felder(body), name))
         verwendet = set()
         for titel, keys in gruppen:
             inhalt = ""

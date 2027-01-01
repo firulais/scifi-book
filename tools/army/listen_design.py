@@ -10,6 +10,7 @@ Aufruf mit der venv (ReportLab/Pillow für QR):
 import html
 import json
 import random
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -500,71 +501,95 @@ def _sheet_daten():
         _sheet_cache["alle_slots"] = slots
     return _sheet_cache["figuren"], _sheet_cache["slots"]
 
-def sheet_html_mitglied(eintrag, liste_name, band=None):
-    figuren, _ = _sheet_daten()
-    f = figuren.get(eintrag["nr"])
-    if not f or (band == 2 and eintrag["nr"] > 56):
-        return ""  # Band 2 veröffentlicht: nur Figuren 1-56, kurze Felder
-    esc = html.escape
-    bilder = "".join(
-        f'<figure><img loading="lazy" src="{esc(b)}" alt="{esc(f["name"])} — {lab}">'
-        f'<figcaption>{esc(f["name"])} · {lab}</figcaption></figure>'
-        for b, lab in zip(f["bilder"], ["Referenz", "Stimmung", "Freizeit"]))
-    felder = f.get("abschnitte", {})
-    if band == 2:
-        felder = {k: felder[k] for k in
-                  ["Werdegang", "Hierarchie", "Roman: Open or Burn",
-                   "Roman: Paper Flag", "Freizeit"] if k in felder}
-    abschnitte = "".join(
-        f'<details class="klapp"><summary>{esc(k)}</summary>'
-        f'<div class="klapp-inhalt"><p>{esc(v)}</p></div></details>'
-        for k, v in felder.items())
-    return (
-        f'<details class="klapp sheet"><summary>{f["nr"]}. {esc(f["name"])} — '
-        f'{esc(eintrag["rolle"])}</summary><div class="klapp-inhalt">'
-        f'<p>{esc(f.get("rolle", ""))} · Liste: {esc(liste_name)}</p>'
-        f'<div class="drei-bilder">{bilder}</div>{abschnitte}'
-        f'<p><a href="charaktere.html">Im Charakterbuch ansehen</a></p>'
-        f'</div></details>')
+def _ausweis(name):
+    """Rundes Ausweisbild wie auf der Charakterseite (tools/baue_figuren.py)."""
+    import sys
+    sys.path.insert(0, str(ROOT / "tools"))
+    from baue_figuren import slug
+    s = slug(name)
+    if (ROOT / f"docs/assets/img/ausweis/{s}.webp").exists() or \
+            (ROOT / f"bilder/spielkarten/{s}-ausweis.webp").exists():
+        return f"assets/img/ausweis/{s}.webp"
+    return ""
 
-def sheets_html_liste(liste):
-    """Aufklappbare Charakter-Sheets aller Mitglieder einer Liste."""
+def _figur_zeile(eintrag, liste, karten):
+    import sys
+    sys.path.insert(0, str(ROOT / "tools/karten"))
+    from zuordnung import karte_fuer
+    figuren, _ = _sheet_daten()
+    f = figuren[eintrag["nr"]]
+    esc = html.escape
+    name = f["name"].split(" (")[0]
+    m = re.search(r"\((.*)\)$", eintrag["rolle"])
+    rolle = m.group(1) if m else eintrag["rolle"]
+    stem = karte_fuer(eintrag["nr"], liste["name"], karten)
+    bild = _ausweis(f["name"])
+    rund = (f'<img loading="lazy" src="{bild}" alt="">' if bild
+            else esc("".join(w[0] for w in name.split()[:2])))
+    daten = (f' data-karte="{stem}" data-name="{esc(name)}" data-bild="{bild}"' if stem else " disabled")
+    return (f'<div class="lk-reihe">'
+            f'<button type="button" class="lk-karte lk-rund" aria-label="Karte von {esc(name)}"{daten}>{rund}</button>'
+            f'<div class="lk-text"><b>{esc(name)}</b><span>{esc(rolle)}</span>'
+            f'<a href="charaktere.html#figur-{eintrag["nr"]}">Zur Figur ›</a></div>'
+            f'<button type="button" class="lk-karte lk-knopf"{daten}>{"Karte" if stem else "Karte folgt"}</button></div>')
+
+def figuren_html_liste(liste, karten):
+    """Alle Mitglieder einer Liste: rundes Bild, Name, Knopf zur Spielkarte."""
     _, slots = _sheet_daten()
     s = slots.get((liste["band"], liste["mission"], liste["team"], liste["punkte_limit"]))
     if not s:
         return ""
-    karten = "".join(sheet_html_mitglied(e, liste["name"], liste.get("band")) for e in s["mitglieder"])
-    return ('<style>.drei-bilder{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}'
-            '.drei-bilder img{width:100%;height:180px;object-fit:cover;border-radius:8px}</style>'
-            f'<details class="klapp"><summary>Figuren dieser Liste '
-            f'({len(s["mitglieder"])})</summary><div class="klapp-inhalt">{karten}</div></details>')
+    # Band 2 veröffentlicht: nur Figuren 1-56
+    da = [e for e in s["mitglieder"] if not (liste.get("band") == 2 and e["nr"] > 56)]
+    roman = [e for e in da if not e["rolle"].startswith("Verstärkung")]
+    rest = [e for e in da if e["rolle"].startswith("Verstärkung")]
+    out, stems = [], []
+    for titel, gruppe in (("Aus dem Roman", roman), ("Verstärkung für den Tisch", rest)):
+        if gruppe:
+            out.append(f'<div class="lk-gruppe">{titel}</div>')
+            out += [_figur_zeile(e, liste, karten) for e in gruppe]
+    stems = [m for m in re.findall(r'class="lk-karte lk-knopf" data-karte="([^"]+)"', "".join(out))]
+    if stems:
+        out.append(f'<a class="lk-breit" href="drucken.html?k={",".join(stems)}">Alle Karten dieser Liste drucken (PDF)</a>'
+                   '<button type="button" class="lk-netz lk-breit">Karten für den Spieltisch speichern (ohne Netz)</button>')
+    return "".join(out)
 
 def listen_html(band, mission):
-    """Aufklappbares Feld je Mission, aus bandX/LISTEN.json."""
+    """Figuren und Karten je Mission, aus bandX/LISTEN.json."""
+    import sys
+    sys.path.insert(0, str(ROOT / "tools/karten"))
+    from zuordnung import alle_karten
     daten = json.loads((ROOT / f"band{band}/LISTEN.json").read_text(encoding="utf-8"))
     listen = [l for l in daten["listen"] if l["mission"] == mission]
     if not listen:
         return ""
+    karten = alle_karten()
     esc = html.escape
-    teile = ['<style>.army-code{word-break:break-all;font-size:.8em}'
-             '.liste{margin:1rem 0}.liste img{background:#fff}</style>'
+    punkte = sorted({l["punkte_limit"] for l in listen})
+    teile = ['<link rel="stylesheet" href="assets/listen.css"><script src="assets/listen.js" defer></script>'
+             '<style>.army-code{word-break:break-all;font-size:.8em}'
+             '.liste{margin:1rem 0}.liste figure img{background:#fff}</style>'
              '<p>Fan-Vorschläge, keine Pflicht: eigene Listen bleiben erlaubt. '
              'Profile und Punkte stehen in der offiziellen Infinity Army.</p>'
              f'<p>{LESER_ERKLAERUNG}</p>']
+    if len(punkte) > 1:
+        teile.append('<div class="lk-punkte">' + "".join(
+            f'<button type="button" data-punkte="{p}" aria-pressed="false">{p} Punkte</button>'
+            for p in punkte) + '</div>')
     for l in listen:
-        rollen = "; ".join(esc(r) for r in l["figuren_rollen"])
         teile.append(
-            f'<div class="liste"><h4>{esc(l["name"])} — {l["punkte"]} Punkte, '
+            f'<div class="liste" data-pkt="{l["punkte_limit"]}"><h4>{esc(l["name"])} — {l["punkte"]} Punkte, '
             f'SWC {l["swc"]:g}, {l["trooper"]} Trooper</h4>'
-            f'<p>{rollen}</p>'
-            f'<p><a class="pdf" href="{esc(l["link"])}" target="_blank" rel="noopener">'
-            f'In Infinity Army öffnen</a> '
-            f'<button type="button" class="pdf" data-copy="{esc(l["code"])}">Code kopieren</button></p>'
+            + figuren_html_liste(l, karten)
+            + f'<p><a class="pdf lk-breit" href="{esc(l["link"])}" target="_blank" rel="noopener">'
+            f'In Infinity Army öffnen</a></p>'
+            f'<details class="klapp"><summary>Army-Code und QR-Code</summary><div class="klapp-inhalt">'
+            f'<p><button type="button" class="pdf" data-copy="{esc(l["code"])}">Code kopieren</button></p>'
             f'<p><code class="army-code">{esc(l["code"])}</code></p>'
             f'<figure><img loading="lazy" src="{esc(l["qr"])}" width="180" height="180" '
             f'alt="QR-Code {esc(l["name"])}">'
             f'<figcaption>QR-Code: {esc(l["name"])} in Infinity Army öffnen.</figcaption></figure>'
-            + sheets_html_liste(l) + '</div>')
+            '</div></details></div>')
     teile.append('<script>document.querySelectorAll("[data-copy]").forEach(function(b){'
                  'b.addEventListener("click",function(){navigator.clipboard&&'
                  'navigator.clipboard.writeText(b.getAttribute("data-copy"));'

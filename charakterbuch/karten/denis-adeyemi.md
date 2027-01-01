@@ -4,6 +4,8 @@ Einzige Quelle der Karten. Format wie bei Mara Voss.
 
 @Kopf
 Name: Denis Adeyemi
+Nr: 2
+Listen: Band 1 Mission 1 PanO 150; Band 1 Mission 1 PanO 300; Band 1 Mission 2 PanO 150; Band 1 Mission 2 PanO 300; Band 1 Mission 3 PanO 150; Band 1 Mission 3 PanO 300; Band 1 Mission 4 PanO 150; Band 1 Mission 4 PanO 300; Band 1 Mission 5 PanO 150; Band 1 Mission 5 PanO 300; Band 3 Mission 1 Gaeste 150; Band 3 Mission 1 Gaeste 300; Band 3 Mission 2 Gaeste 150; Band 3 Mission 2 Gaeste 300; Band 3 Mission 3 Gaeste 150; Band 3 Mission 3 Gaeste 300; Band 3 Mission 4 Gaeste 150; Band 3 Mission 4 Gaeste 300; Band 3 Mission 5 Gaeste 150; Band 3 Mission 5 Gaeste 300
 Unterzeile: PanOceania · Fusilier · Hacker
 Ausweis: denis-adeyemi-ausweis
 Rolle: Der Türöffner | Öffne Konsolen und Systeme.

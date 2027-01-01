@@ -5,12 +5,14 @@ entstehen aus demselben HTML. Figuren ohne Datei bauen noch die alten Skripte.
 
   python3 tools/baue_karten.py        Web, PDF und Vorschaubild (PDF/Bild brauchen Playwright)
 """
-import base64, html, io, json, re, tempfile
+import base64, html, io, json, re, shutil, sys, tempfile
 from pathlib import Path
 import markdown
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools/karten"))
+from zuordnung import kurz, pdf_name  # noqa: E402
 QUELLEN = ROOT / "charakterbuch/karten"
 BILDER = ROOT / "bilder/spielkarten"
 ROBOTO = ROOT / "tools/schrift/Roboto.ttf"  # liegt im Repo: gleiches Bild auf Windows und Linux
@@ -128,7 +130,8 @@ def karten(b, stempel):
           f'<div class="role">{rollen}</div></div><div class="stats">{werte}</div>'
           f'{nebenwerte(eins(k, "Klein"))}'
           '<div class="band">Würfle diese Zahl oder weniger · W20</div>'
-          f'{waffen}<div class="minor">{eins(k, "Fuß")}</div><div class="stand">{stempel}</div></section>')
+          f'{waffen}<div class="minor">{eins(k, "Fuß")}</div><div class="stand">'
+          f'{" · ".join(x for x in (kurz(eins(k, "Listen").split(";")), stempel) if x)}</div></section>')
     k2 = ('<section class="card" id="karte-2">' + kopf(eins(z, 'Titel'), eins(z, 'Unterzeile'), '2/3')
           + '<div class="flow"><span>Befehl</span><span>Aktion 1</span><span class="f">Feind reagiert</span>'
           '<span>Aktion 2</span></div><div class="grid">' + ''.join(map(kachel, alle(z, 'Kachel')))
@@ -212,7 +215,16 @@ mark{font-size:8pt;font-weight:800;border:.3mm solid #0c2233;border-radius:1mm;p
 BILDSCHIRM = '''@media screen{body{width:148mm;margin:0 auto;padding:2mm 0}html{background:#2b3742}
 section{margin:0 0 4mm}.m{background:#fff;padding:4mm}
 .leiste{display:flex;gap:2mm;margin:0 0 3mm}.leiste a{flex:1;background:#0c2233;color:#fff;text-align:center;text-decoration:none;font-weight:700;padding:3mm 0;font-size:11pt}}
-@media print{.leiste{display:none}}'''
+@media print{.leiste{display:none}}
+.eingebettet .leiste{display:none}'''
+# Im Fenster der Missionsseite: ohne Kopfleiste, Wischen blättert von Karte zu Karte.
+WISCHEN = '''<script>if(window.parent!==window){document.documentElement.classList.add('eingebettet');
+let x,y;addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;
+if(Math.abs(dx)<60||Math.abs(dx)<1.5*Math.abs(dy))return;
+const s=[...document.querySelectorAll('.card,#menu')],o=s.map(c=>c.getBoundingClientRect().top+scrollY);
+let i=0;o.forEach((t,n)=>{if(t<=scrollY+50)i=n});
+scrollTo({top:o[Math.max(0,Math.min(s.length-1,i+(dx<0?1:-1)))],behavior:'smooth'})},{passive:true})}</script>'''
 
 
 def schrift():
@@ -237,22 +249,33 @@ def quellen():
 def seite(pfad, stempel, font):
     b, secs = lies(pfad)
     name = eins(b['Kopf'], 'Name')
-    pdf = name.replace(' ', '-') + '-Spielkarten-A5.pdf'
+    pdf = pdf_name(name, pfad.stem)
+    missionen = kurz(eins(b['Kopf'], 'Listen').split(';'))
+    titel = f'{name} — Spielkarten' + (f' ({missionen})' if missionen else '')
+    nr = eins(b['Kopf'], 'Nr')
     return (f'<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">'
-            f'<meta name="viewport" content="width=580"><title>{html.escape(name)} — Spielkarten</title>'
+            f'<meta name="viewport" content="width=580"><title>{html.escape(titel)}</title>'
             f'<style>{font}{CSS}{BILDSCHIRM}</style></head><body>'
-            f'<nav class="leiste"><a href="charaktere.html">← Charaktere</a><a href="#menu">Was will ich tun?</a>'
+            f'<nav class="leiste"><a href="charaktere.html{"#figur-" + nr if nr else ""}">← Charaktere</a><a href="#menu">Was will ich tun?</a>'
             + (f'<a href="pdf/{pdf}" download>PDF</a>' if (ROOT / "docs/pdf" / pdf).exists() else '') + '</nav>'
-            + karten(b, stempel) + menue(name, secs) + '</body></html>'), name, pdf
+            + karten(b, stempel) + menue(name, secs) + WISCHEN + '</body></html>'), name, pdf
+
+
+def web_dateien():
+    """Skripte und Seiten für die Karten auf der Missionsseite nach docs/ legen."""
+    for name, ziel in (("listen.js", "assets/listen.js"), ("listen.css", "assets/listen.css"),
+                       ("sw.js", "sw.js"), ("drucken.html", "drucken.html")):
+        shutil.copyfile(ROOT / "tools/karten/web" / name, ROOT / "docs" / ziel)
 
 
 def baue_web():
     """Nur die HTML-Seiten; Stempel = der des letzten PDF-Baus."""
+    web_dateien()
     stand = json.loads((ROOT / "docs/pdf/STAND.json").read_text(encoding="utf-8"))
     font = schrift()
     for q in quellen():
         b, _ = lies(q)
-        pdf = eins(b['Kopf'], 'Name').replace(' ', '-') + '-Spielkarten-A5.pdf'
+        pdf = pdf_name(eins(b['Kopf'], 'Name'), q.stem)
         zeit = stand.get(pdf, {}).get('zeit')
         h, name, _ = seite(q, f'Stand {zeit}' if zeit else '', font)
         (ROOT / f"docs/spielkarte-{q.stem}.html").write_text(h, encoding="utf-8")
@@ -266,6 +289,7 @@ def main():
     from pypdf import PdfReader
     from stand import STEMPEL, JETZT, DATEI
     font = schrift()
+    web_dateien()
     zwischen = Path(tempfile.gettempdir()) / "karte.png"
     wahl = [a for a in sys.argv[1:] if not a.startswith('--')]  # z. B. esteban-ibarra
     nur_web = '--nur-web' in sys.argv

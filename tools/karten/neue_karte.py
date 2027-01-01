@@ -46,14 +46,14 @@ def zoll(cm):
 
 
 # ---------- Wer spielt welche Army-Einheit? ----------
-def figuren():
-    """Name -> (Nummer, Fraktion, Auswahl aus dem Army-Code)."""
+def auftritte():
+    """Name -> (Nummer, [(Fraktion, Auswahl aus dem Army-Code, Listenname), …])."""
     slots = json.loads((ROOT / "charakter-sheets/slot-zuordnung.json").read_text(encoding="utf-8"))
     listen = {}
     for b in range(1, 6):
         for l in json.loads((ROOT / f"band{b}/LISTEN.json").read_text(encoding="utf-8"))["listen"]:
             listen[l["name"]] = l
-    out = {}
+    nach_nr = {}
     for s in sorted(slots, key=lambda s: (s["band"], s["mission"], s["punkte"])):
         l = listen[s["liste"]]
         d = decode_list(l["code"])
@@ -63,8 +63,80 @@ def figuren():
         for m, o in zip(s["mitglieder"], opts):
             name = re.sub(r" \(.*\)$", "", m["name"]).split(",")[0]
             name = re.sub(r"^(Hauptmann|Oberstin|Oberst|Generalin|Kommandantin|Pater|Dr\.) ", "", name)
-            out.setdefault(name, (m["nr"], d["faction"], o))
-    return out
+            nach_nr.setdefault(m["nr"], (name, []))[1].append((d["faction"], o, l["name"]))
+    return {name: (nr, wo) for nr, (name, wo) in nach_nr.items()}
+
+
+def kennung(d):
+    """Gleiche Ausrüstung und gleiche Werte = dieselbe Karte."""
+    werte = {k: d["p"].get(k) for k in ("move", "cc", "bs", "ph", "wip", "arm", "bts", "w", "s")}
+    return json.dumps([d["einheit"], werte, sorted((w["name"], w["zusatz"]) for w in d["waffen"]),
+                       sorted(map(str, d["skills"])), sorted(map(str, d["equip"])), d["punkte"], d["swc"]],
+                      sort_keys=True)
+
+
+def ausruestungen(wo):
+    """Die verschiedenen Ausrüstungen einer Figur, in der Reihenfolge der Bände."""
+    out = {}
+    for fid, wahl, liste in wo:
+        d = daten(fid, wahl)
+        out.setdefault(kennung(d), {"d": d, "listen": []})["listen"].append(liste)
+    return list(out.values())
+
+
+def passt(text, d):
+    """Passt eine Datei ohne „Listen:“-Zeile (von früher oder von Hand) zu dieser Ausrüstung?"""
+    swc = str(d["swc"]).replace(".", ",")
+    return f"· {d['punkte']} Pkt · {swc} SWC" in text
+
+
+def dateien(name, var):
+    """Jeder Ausrüstung eine Datei geben: vorhandene behalten, neue bekommen -2, -3, …"""
+    basis = slug(name)
+    da = {}
+    for q in ZIEL.glob(f"{basis}*.md"):
+        if re.fullmatch(rf"{re.escape(basis)}(-\d+)?", q.stem):
+            da[q.stem] = q.read_text(encoding="utf-8")
+    offen = list(var)
+    for stem, text in sorted(da.items()):
+        m = re.search(r"(?m)^Listen: (.+)$", text)
+        if m:
+            bisher = {x.strip() for x in m.group(1).split(";")}
+            treffer = [v for v in offen if bisher & set(v["listen"])]
+        else:
+            treffer = [v for v in offen if passt(text, v["d"])]
+        if treffer:
+            treffer[0]["stem"] = stem
+            offen.remove(treffer[0])
+    nr = 1
+    for v in offen:
+        while True:
+            stem = basis if nr == 1 else f"{basis}-{nr}"
+            nr += 1
+            if stem not in da and all(x.get("stem") != stem for x in var):
+                break
+        v["stem"] = stem
+    return var
+
+
+def kopfzeilen(pfad, nr, listen):
+    """„Nr:“ und „Listen:“ im Kopf setzen. Der übrige Text bleibt unberührt."""
+    alt = pfad.read_text(encoding="utf-8")
+    neu = re.sub(r"(?m)^(Nr|Listen): .*\n", "", alt)
+    zeilen = f"Nr: {nr}\nListen: {'; '.join(listen)}\n"
+    neu = re.sub(r"(?m)^(Name: .*\n)", lambda m: m.group(1) + zeilen, neu, count=1)
+    if neu != alt:
+        pfad.write_text(neu, encoding="utf-8")
+
+
+def uebernehmen(text, vorlage):
+    """Rollensätze und Ausweisbild der ersten Karte der Figur weiterverwenden."""
+    for muster, anzahl in ((r"(?m)^Rolle: .*$", 2), (r"(?m)^Ausweis: .*$", 1)):
+        alt = re.findall(muster, vorlage)[:anzahl]
+        if len(alt) == anzahl:
+            it = iter(alt)
+            text = re.sub(muster, lambda m: next(it), text, count=anzahl)
+    return text
 
 
 # ---------- Army-Daten einer Auswahl ----------
@@ -648,13 +720,17 @@ Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
 
 
 def main(argv):
-    alle = figuren()
+    alle = auftritte()
     neu, ohne = "--neu" in argv, "--ohne-deepseek" in argv
     wunsch = [a for a in argv if not a.startswith("--")]
     if "--liste" in argv:
+        gesamt = fertig = 0
         for n in sorted(alle):
-            print(("  fertig " if (ZIEL / f"{slug(n)}.md").exists() else "  offen  ") + n)
-        print(len(alle), "Figuren mit Army-Werten")
+            var = dateien(n, ausruestungen(alle[n][1]))
+            da = sum((ZIEL / f"{v['stem']}.md").exists() for v in var)
+            gesamt, fertig = gesamt + len(var), fertig + da
+            print(f"  {'fertig' if da == len(var) else 'offen '}  {n}  ({da} von {len(var)} Karten)")
+        print(f"{len(alle)} Figuren, {fertig} von {gesamt} Karten vorhanden")
         return
     if "--alle" in argv:
         wunsch = sorted(alle)
@@ -667,17 +743,26 @@ def main(argv):
             print(f"{w}: " + ("nicht eindeutig: " + ", ".join(treffer) if treffer else "keine Army-Werte"))
             continue
         name = treffer[0]
-        ziel = ZIEL / f"{slug(name)}.md"
-        if ziel.exists() and not neu:
-            if "--alle" not in argv:
+        nr, wo = alle[name]
+        var = dateien(name, ausruestungen(wo))
+        # zuerst die erste Karte der Figur: von ihr kommen die Rollensätze
+        var.sort(key=lambda v: v["stem"] != slug(name))
+        vorlage = ""
+        for v in var:
+            ziel = ZIEL / f"{v['stem']}.md"
+            if ziel.exists() and not neu:
+                if "--alle" not in argv:
+                    stems.append(ziel.stem)
+                print(f"{name}: gibt es schon ({ziel.name}), Text bleibt unverändert")
+            else:
+                d = v["d"]
+                t = texte(name, d, buchtext(nr), ohne) if not vorlage else STANDARD
+                text = karte(name, nr, d, t)
+                ziel.write_text(uebernehmen(text, vorlage) if vorlage else text, encoding="utf-8")
+                print(f"{name}: {ziel.relative_to(ROOT)}")
                 stems.append(ziel.stem)
-            print(f"{name}: gibt es schon ({ziel.name}), bleibt unverändert")
-            continue
-        nr, fid, wahl = alle[name]
-        d = daten(fid, wahl)
-        ziel.write_text(karte(name, nr, d, texte(name, d, buchtext(nr), ohne)), encoding="utf-8")
-        print(f"{name}: {ziel.relative_to(ROOT)}")
-        stems.append(ziel.stem)
+            kopfzeilen(ziel, nr, v["listen"])
+            vorlage = vorlage or ziel.read_text(encoding="utf-8")
     if "--bauen" in argv and stems:
         subprocess.run([sys.executable, str(ROOT / "tools/baue_karten.py"), *stems]
                        + ([] if "--pdf" in argv else ["--nur-web"]), check=True)

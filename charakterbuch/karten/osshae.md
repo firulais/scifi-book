@@ -4,6 +4,8 @@ Einzige Quelle der Karten. Format wie bei Mara Voss.
 
 @Kopf
 Name: Osshae
+Nr: 117
+Listen: Band 1 Mission 2 Shasvastii 300
 Unterzeile: Shasvastii · Noctifer · Missile Launcher
 Ausweis: osshae-ausweis
 Rolle: Der Unsichtbare | Warte, schieß einmal, verschwinde.

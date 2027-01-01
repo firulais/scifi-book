@@ -174,3 +174,8 @@ KONZEPT-MISSION-FIGURENKARTEN.md und Entwurf erstellt. Keine Änderung an der We
 
 ## 2027-01-02: Vorgabe Karte je Ausrüstung
 Ins Konzept Mission-Figurenkarten aufgenommen (35 Figuren, 155 Kartensätze).
+
+## 2027-01-02: Spielkarten auf der Missionsseite (Code)
+Eine Karte je Ausrüstung, Figurenzeilen mit Rundbild und Kartenfenster,
+Punkte-Umschalter, Drucken, Speichern ohne Netz. Getestet in einer
+Wegwerf-Kopie (ohne DeepSeek, ohne Windows). docs/ nicht geändert.
