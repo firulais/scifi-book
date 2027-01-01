@@ -145,3 +145,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 ## 2027-01-01 Claude: Datenquellen ins Kartenkonzept
 
 - `KONZEPT-A5-CHARAKTERKARTEN.md` um den Abschnitt „Datenquellen für die Kartenwerte“ ergänzt. Header-Adresse aus dem eingefügten Text berichtigt (getestet).
+
+## 2027-01-01 Claude: Army-Daten unter Windows lesen
+
+- `baue_listen.py` liest die zwischengespeicherten Army-Daten jetzt ausdrücklich als UTF-8. Ohne das wäre `neue_karte.bat` unter Windows an Sonderzeichen gescheitert oder hätte sie falsch gelesen.

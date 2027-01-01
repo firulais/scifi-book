@@ -155,7 +155,7 @@ def hole(pfad, datei):
     if not ziel.exists():
         req = urllib.request.Request(f"{API}{pfad}", headers=HEADERS)
         ziel.write_bytes(urllib.request.urlopen(req, timeout=30).read())
-    return json.loads(ziel.read_text())
+    return json.loads(ziel.read_text(encoding="utf-8"))
 
 
 def metadata():
