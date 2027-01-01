@@ -8,6 +8,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools/bildprogramm"))
 from ausweis import slug  # gleiche Dateinamen wie der lokale Bildjob
+sys.path.insert(0, str(ROOT / "tools"))
+import baue_hierarchien
 
 SEITEN = {"1": "roman", "1s": "roman-shasvastii", "2": "roman2", "2g": "roman2-shindenbutai",
           "3": "roman3", "3g": "roman3-nomads", "4": "roman4", "4a": "roman4-aleph",
@@ -181,6 +183,7 @@ def main():
     bilder = ausweisbilder(figuren)
     print(f"Figurenliste: {figurenliste(bilder)} Kreise")
     print(f"Kommt vor in: {kommt_vor_in(figuren)} Karten")
+    baue_hierarchien.bauen(figuren, bilder, kern, initialen)
     for k, seite in SEITEN.items():
         p = ROOT / f"docs/{seite}.html"
         s = p.read_text(encoding="utf-8")

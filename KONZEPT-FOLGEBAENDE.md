@@ -410,3 +410,6 @@ Verbindlich für jeden neuen Band. Einzelheiten und Stand: `KONZEPT-CHARAKTERKAR
 - **Jede benannte Figur in einer Army-Liste braucht einen Charakterbuch-Eintrag**, bevor der Band
   veröffentlicht wird. Beim Bauen darf die Meldung „Listen: kein Charakterbuch-Eintrag für …“ nicht
   erscheinen. (Anlass: Pater Anselm Riva und Vera Lindqvist in Band 4/5.)
+- **Jede neue Figur kommt in eine Kette** in `charakterbuch/HIERARCHIEN.md`, mit einem ganzen Satz.
+  Beim Bauen darf „Figuren ohne Kette“ nicht erscheinen. Daraus entstehen die Seite „Hierarchien“
+  und das „Umfeld“ auf der Karte.

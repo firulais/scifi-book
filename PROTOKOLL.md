@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Hierarchien-Seite und Umfeld auf den Karten (CK-04 bis CK-08) | charakterbuch/HIERARCHIEN.md, tools/baue_hierarchien.py, Menü | dieser |
 | CK-11 Karten Riva und Lindqvist; CK-03 Muster Umfeld | CHARAKTERBUCH.md, tools/baue_figuren.py, MUSTER-UMFELD.md | dieser |
 | Konzept: Listenfiguren brauchen einen Charakterbuch-Eintrag (CK-11) | KONZEPT-FOLGEBAENDE.md, KONZEPT-CHARAKTERKARTEN-UMFELD.md | dieser |
 | Charakterkarten: „Kommt vor in“ mit Links auf die Missionen (CK-01, CK-02). Wirkt erst nach lokalem Bauen | tools/baue_figuren.py | dieser |

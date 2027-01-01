@@ -386,7 +386,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
                      ("missionen3.html", "3 Missionen"), ("roman4.html", "4 PanO"),
                      ("roman4-aleph.html", "4 ALEPH"), ("missionen4.html", "4 Missionen"),
                      ("roman5.html", "5 PanO"), ("roman5-aleph.html", "5 ALEPH"),
-                     ("missionen5.html", "5 Missionen"), ("charaktere.html", "Charaktere"),
+                     ("missionen5.html", "5 Missionen"), ("charaktere.html", "Charaktere"), ("hierarchien.html", "Hierarchien"),
                      ("charaktere4.html", "4 Charaktere"), ("charaktere5.html", "5 Charaktere"),
                      ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch"), ("hoerbuch4.html", "4 Hörbuch"), ("hoerbuch4-aleph.html", "4 ALEPH Hörbuch"), ("hoerbuch5.html", "5 Hörbuch"), ("hoerbuch5-aleph.html", "5 ALEPH Hörbuch")])
     return f"""<!DOCTYPE html>
@@ -2251,7 +2251,7 @@ def baue_startseite():
                      ("missionen3.html", "3 Missionen"), ("roman4.html", "4 PanO"),
                      ("roman4-aleph.html", "4 ALEPH"), ("missionen4.html", "4 Missionen"),
                      ("roman5.html", "5 PanO"), ("roman5-aleph.html", "5 ALEPH"),
-                     ("missionen5.html", "5 Missionen"), ("charaktere.html", "Charaktere"),
+                     ("missionen5.html", "5 Missionen"), ("charaktere.html", "Charaktere"), ("hierarchien.html", "Hierarchien"),
                      ("charaktere4.html", "4 Charaktere"), ("charaktere5.html", "5 Charaktere"),
                      ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch"), ("hoerbuch4.html", "4 Hörbuch"), ("hoerbuch4-aleph.html", "4 ALEPH Hörbuch"), ("hoerbuch5.html", "5 Hörbuch"), ("hoerbuch5-aleph.html", "5 ALEPH Hörbuch")])
     return f"""<!DOCTYPE html>

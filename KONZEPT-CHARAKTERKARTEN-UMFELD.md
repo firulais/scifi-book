@@ -57,6 +57,8 @@ Eine eigene Seite, je Hierarchie ein Abschnitt:
 ## 5. Datenquelle
 
 Alles kommt aus dem Charakterbuch, nichts wird in `docs/` von Hand gepflegt.
+**Umgesetzt:** statt Feldern je Figur eine Datei `charakterbuch/HIERARCHIEN.md` (ein Baum je Kette).
+Die folgenden Felder waren der erste Vorschlag.
 Neue Felder je Figur:
 
 ```
@@ -84,11 +86,12 @@ Auftretens, Änderungen späterer Bände sind zugeklappt („Ab Band 3, verrät 
 - [x] CK-11 Karten 202 (Pater Anselm Riva) und 203 (Vera Lindqvist) aus den Blättern in `band5/FIGUREN.md`.
   Offen: Bilder (Ausweisbild, Referenz, Stimmung, Freizeit) entstehen lokal
 - [x] CK-03 Muster in `MUSTER-UMFELD.md` (Andrade, Braga, Ibarra, Mara)
-- [ ] CK-04 Rinaldo gibt das Muster frei
-- [ ] CK-05 Felder für alle Figuren ausfüllen, Hierarchie für Hierarchie, Texte in ganzen Sätzen
-- [ ] CK-06 Prüfskript: Gegenrichtung, unbekannte Namen, Figuren ohne Umfeld
-- [ ] CK-07 Karte in `charaktere.html` bauen
-- [ ] CK-08 Übersichtsseite der Hierarchien
+- [x] CK-04 Muster freigegeben (Rinaldo 2027-01-01)
+- [x] CK-05 Alle Ketten in `charakterbuch/HIERARCHIEN.md` (12 Ketten)
+- [x] CK-06 Prüfen beim Bauen: Meldung „Figuren ohne Kette“. Die Gegenrichtung stimmt von selbst, weil
+  „Über mir“ und „Unter mir“ aus demselben Baum kommen
+- [x] CK-07 „Umfeld“ auf den Karten
+- [x] CK-08 Seite `hierarchien.html` (`tools/baue_hierarchien.py`), im Menü
 - [ ] CK-09 Bildjob so erweitern, dass er auch Listenfiguren einplant; fehlende Ausweisbilder erzeugen
 - [ ] CK-10 Am Handy und am PC abnehmen
 
