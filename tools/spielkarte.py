@@ -108,8 +108,9 @@ def spielen_html(f, name="Mara Voss"):
             bild = re.search(r"Bild \S+/([^/ ]+\.webp)", v)
             img = (f'<img src="assets/img/spielkarten/{bild.group(1)}" '
                    f'alt="{html.escape(k)}" width="120" height="120">') if bild else ""
+            text = re.sub(r"Bild \S+, ", "", v)
             waffen += (f"<li>{img}<br><strong>{html.escape(k[6:])}</strong>: "
-                       f"{html.escape(re.sub(r'Bild \S+, ', '', v))}</li>")
+                       f"{html.escape(text)}</li>")
     ausweis = re.search(r"([^/ ]+\.webp)", f.get("Ausweisbild", ""))
     ausweis_img = (f'<img src="assets/img/spielkarten/{ausweis.group(1)}" '
                    f'alt="Ausweisbild {html.escape(name)}" width="160" height="160">') if ausweis else ""

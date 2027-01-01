@@ -84,8 +84,9 @@ def karte_html(name, f, icon_prefix, img_prefix):
             bild = re.search(r"Bild \S+/([^/ ]+\.webp)", v)
             img = (f'<img class="waffe" src="{img_prefix}{bild.group(1)}" alt="{html.escape(k)}">'
                    ) if bild else ""
+            ohne_bild = re.sub(r"Bild \S+, ", "", v)
             waffen += (f"<p>{img}<strong>{html.escape(k[6:])}</strong><br>"
-                       f"{html.escape(re.sub(r'Bild \S+, ', '', v))}</p>")
+                       f"{html.escape(ohne_bild)}</p>")
     faeh = "".join(f"<p>{html.escape(f[k])}</p>" for k in f if k.startswith("Fähigkeit"))
     e = html.escape
     return f"""<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
@@ -233,7 +234,8 @@ def karte_pdf(name, f, out_path):
     story += [Spacer(1, 2 * mm), Paragraph("Waffen und fertige Zielzahlen", H2)]
     for k, v in f.items():
         if k.startswith("Waffe "):
-            story.append(Paragraph(f"<b>{e(k[6:])}</b>: {e(re.sub(r'Bild \S+, ', '', v))}", TXT))
+            ohne_bild = re.sub(r"Bild \S+, ", "", v)
+            story.append(Paragraph(f"<b>{e(k[6:])}</b>: {e(ohne_bild)}", TXT))
     story += [Paragraph(f"<b>Zielzahlen</b> (ohne weitere Modifikatoren): {e(f.get('Zielzahlen',''))}", TXT),
               Paragraph(f"<b>Entdecken:</b> {e(f.get('Entdecken',''))}", TXT), PageBreak()]
     # Karte 2: Ich bin dran
