@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 3: Der Name
+# Akt 3: Der Name
 
-*ALEPH-Track: Sela Armitage, Special Situations Section. Abschnitte 113–168. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Sela: WIP 14); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 3 umfasst die Abschnitte 113 bis 168.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 14 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 17 oder weniger.
 
 ## 113
 
@@ -120,7 +136,7 @@ Sela hätte ihn aufhalten können. Sie tat es nicht. Mara musste selbst sehen un
 
 Zehn Minuten, bevor Tür aufging. Sela musste wählen, wem sie gehörten.
 
-**[1]** June im Korridor Wasser und Wahrheit geben, ohne sie zu benutzen. [Mission: June, WIP-Wurf; Beziehung: June] → 120
+**[1]** June im Korridor Wasser und Wahrheit geben, ohne sie zu benutzen. [Mission: June; Beziehung: June] → 120
 **[2]** Kian Boten und zweiten Zugang markieren lassen. [Information: Bote; Alarm: steigt] → 121
 **[3]** Prisha Cube-Daten und June Werte prüfen, Patientin statt Ware. [Information: Cube; Beziehung: Prisha] → 122
 **[4]** DAK-7 nach Namen und Preisen fragen, Liste aktualisieren. [Beziehung: DAK-7 +1; Information: Namen] → 123
@@ -132,7 +148,15 @@ June kam in Pause in Korridor, um zu atmen, und fand Sela, die nicht tat, als w�
 
 „Faires. Sie hat abgelehnt. Respektiere ich mehr, als Sie glauben.“
 
-*[Würfel: W20 ≤ WIP (Sela, WIP 14), +3, weil Sela ehrlich über Anwesenheit und Angebot spricht, +3 für Milos langsame Übersetzung, höchstens +6, −3 je Alarmstufe über 1. Erfolg: June geht aufrechter zurück, Wartende wird Adresse, die sich wehrt. Misserfolg: June misstraut ALEPH, Alarm +1, aber Wahrheit steht im Raum und Bote kann sie nicht mehr überraschen. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Glaubt June dir?
+Wer: Sela
+Zahl: 14
+Vorteil: Du sprichst offen über dein Angebot.
+Vorteil: Milo übersetzt langsam und genau.
+Geschafft: June geht aufrechter zurück.
+Nicht geschafft: June misstraut ALEPH.
+```
 
 „Jetzt wird Mann durch Tür gehen und sagen, Linas Lizenz verkauft, Stiftung, Druck, Schulden. Ich sage es vorher, damit Sie es nicht von ihm hören. Sie haben genug von Fremden gehört, was mit Lina geschieht.“
 
@@ -242,7 +266,15 @@ Sie hätte ihn aufhalten können. Sie tat es nicht. Mara musste es selbst sehen 
 
 Sela ließ den Boten an sich vorbeigehen und spiegelte sein Tablet mit einem Blick, den kein Mensch so hätte halten können. Lizenznummer, Träger, Summe, Datum. Verkauft vor drei Wochen, an eine Stiftung, hinter der Ibarra und Braga standen wie Schatten hinter einem Altar.
 
-*Würfel: W20 ≤ WIP (Sela) +3 für posthumane Sinne, −3 je Alarmstufe über 1. Erfolg: Die Spiegelung ist vollständig, inklusive der Verladeliste für San Pietro. Misserfolg: Die Summe und das Datum stehen, der Rest ist Rauch — aber Rauch reicht, um Feuer zu beweisen.*
+```wurf
+Frage: Wird die Kopie vollständig?
+Wer: Sela
+Zahl: 14
+Vorteil: Du nutzt deine besonderen Sinne.
+Geschafft: Auch die Verladeliste ist dabei.
+Nicht geschafft: Nur die Summe und das Datum sind lesbar.
+Eintrag geschafft: Info+1
+```
 
 „Hab es“, sagte sie leise. „Und mehr. Das ist kein Einzelfall. Da ist eine Liste. Lizenzen, Namen, Daten. Die nächste Verladung geht über die Orbitalstation San Pietro. Was unten nicht verkauft werden darf, wird oben verladen, wo kein Archiv hinsieht und keine Angehörige wartet.“
 
@@ -746,11 +778,19 @@ Die Vorsitzende schrieb den Vermerk, mit Datum und Unterschrift. Die Anhörung w
 
 Sela sagte nichts. Recht haben fühlte sich nicht wie ein Sieg an. Es fühlte sich an wie eine Rechnung, die jetzt erst fällig wurde: San Pietro, die Verladeliste, die Namen ohne June, Denis Adeyemi, auf den es der Handel abgesehen haben würde, weil Papier gefährlicher war als Waffen, wenn es die Wahrheit trug.
 
-*Würfel: W20 ≤ WIP (Sela) +3 für Zeugen, +3 für die Spiegelung, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Der Vermerk schützt Mara, die SSS bleibt unentdeckt. Misserfolg: Oben wird man fragen, warum Sela nur bezeugt hat — und sie wird antworten, Wort für Wort.*
+```wurf
+Frage: Schützt dein Vermerk Mara?
+Wer: Sela
+Zahl: 14
+Vorteil: Es gibt Zeugen.
+Vorteil: Die Kopie ist gesichert.
+Geschafft: Der Vermerk schützt Mara.
+Nicht geschafft: Man wird dich fragen, warum du nur zugesehen hast.
+```
 
 Dann kamen Söldner durch Archivkorridor, vier Männer und eine Frau, zivile Kleidung, militärische Haltung, Überführungsauftrag wie Raub. Kian meldete Ausgänge, Prisha Medkit, Dakini Servicegang, Milo Deva-Ruhe, Sela zählte Sekunden und Namen. Korridor gehörte Mara, aber Zeugen mussten sichtbar sein, sonst waren sie nur Gerüchte. Sela musste ihr Team so stellen, dass Verweigerung hielt, ohne Mara ihre Entscheidung zu stehlen.
 
-**[1]** Vermerk und Spiegelung sichern, SSS sichtbar als Zeugin. [Mission: Vermerk, WIP-Wurf; Information: Beweis] → 156
+**[1]** Vermerk und Spiegelung sichern, SSS sichtbar als Zeugin. [Mission: Vermerk; Information: Beweis] → 156
 **[2]** Milo Zentrale antworten lassen, Verweigerung in Grammatik. [Ruf: ALEPH −; Beziehung: Milo] → 157
 **[3]** Kian Söldner markieren und Ausgang für Zeugen sichern. [Information: Söldner; Alarm: steigt] → 158
 **[4]** Prisha Verwundete und June versorgen, Namen statt Akten. [Menschen zuerst; Beziehung: Prisha/June] → 159
@@ -760,7 +800,15 @@ Dann kamen Söldner durch Archivkorridor, vier Männer und eine Frau, zivile Kle
 
 Sela sicherte Vermerk und Spiegelung, SSS sichtbar Zeugin, Kameras sehen, sonst Gerüchte, Milo Zentrale Antwort, Kian Ausgänge, Prisha Medkit, Dakini Liste, Mara Verweigerung Personen Orte, Lina Person, Vorsitzende Datum Unterschrift, Lizenz eingefroren, Handel geprüft.
 
-*[Würfel: W20 ≤ WIP (Sela, WIP 14), +3 für Zeugen, +3 für Spiegelung, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Vermerk schützt Mara, SSS bleibt Zeugin statt Händler. Misserfolg: Oben fragen, warum Sela nur bezeugt hat, Alarm +1 — sie antwortet Wort für Wort, Namen zuerst. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Schützt dein Vermerk Mara?
+Wer: Sela
+Zahl: 14
+Vorteil: Es gibt Zeugen.
+Vorteil: Die Kopie ist gesichert.
+Geschafft: Der Vermerk schützt Mara.
+Nicht geschafft: Man wird dich fragen, warum du nur zugesehen hast.
+```
 
 Söldner Korridor Verwaltung, Zeugen finden, Anselm Priester Kreuz Schlagzeile, Vera Mara, Denis June Buch Schild, Dakini Blick noch nicht ihres, Kampf kurz hässlich, Sela Sekunden Namen zählen.
 
@@ -840,7 +888,15 @@ Erst als es vorbei war, trat Sela einen Schritt vor, damit die Kameras sie sahen
 
 „ALEPH war hier“, würde sie melden. Gut. Das war der Sinn. Manche Wahrheiten mussten gemeldet werden, damit sie wirkten.
 
-*Würfel: W20 ≤ WIP (Sela) +3 für Kians Korridor, −3 je Alarmstufe über 1. Erfolg: Niemand wird verletzt, die Zeugen bleiben. Misserfolg: Vera trägt einen Schnitt davon, Mara eine Prellung — Namen bleiben, Wunden auch.*
+```wurf
+Frage: Bleiben alle unverletzt?
+Wer: Sela
+Zahl: 14
+Vorteil: Kian hält den Fluchtweg frei.
+Geschafft: Niemand wird verletzt.
+Nicht geschafft: Vera wird am Arm verletzt, Mara am Rumpf.
+Eintrag nicht geschafft: Verl:Vera,Arm; Verl:Mara,Rumpf
+```
 
 Erst als es vorbei war, trat Sela einen Schritt vor, damit Kameras sie sahen. Söldnerfrau ergab sich, Vera trug Schnitt, Mara Prellung, Anselm Hand an Halterung, June Stirn an Schulterpanzer, Denis Buch wie Schild. Handel war teurer geworden, als Ibarra und Braga zahlen wollten, aber San Pietro wartete mit Verladeliste, Namen ohne June, Denis als Ziel, weil Papier gefährlicher war als Waffen. Sela musste entscheiden, was SSS jetzt festhielt, bevor Zentrale, Kirche und Markt ihre Wahrheiten schrieben.
 

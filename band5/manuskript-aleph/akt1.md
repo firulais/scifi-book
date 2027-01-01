@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 1: Die Lizenz
+# Akt 1: Die Lizenz
 
-*ALEPH-Track: Sela Armitage, Special Situations Section. Abschnitte 1–56. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Sela: WIP 14); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 1 umfasst die Abschnitte 1 bis 56.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 14 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 17 oder weniger.
 
 ## 1
 
@@ -112,7 +128,7 @@ Sela blutete aus Wange und Seite und merkte sich alle Namen: Yusuf Demir und sei
 
 Sie musste wählen, wie eine Posthumane kämpfte, wenn der Kampf vorbei war und der Markt erst begann.
 
-**[1]** Noors Aussage sichtbar aufnehmen, ohne versteckte Mikrofone. [Mission: Aussage, WIP-Wurf; Beziehung: Noor] → 8
+**[1]** Noors Aussage sichtbar aufnehmen, ohne versteckte Mikrofone. [Mission: Aussage; Beziehung: Noor] → 8
 **[2]** Dario Venn verhören und Mira als Namen ernst nehmen. [Information: Schütze; Schuld: Dario] → 9
 **[3]** Die Patienten versorgen und ihre Namen für den Bericht sichern. [Menschen zuerst; Beziehung: Klinik] → 10
 **[4]** Dakini reparieren lassen und ihre Stimme als Zeugin speichern. [Beziehung: DAK-7 +1; Information: Remote] → 11
@@ -122,7 +138,16 @@ Sie musste wählen, wie eine Posthumane kämpfte, wenn der Kampf vorbei war und 
 
 Sela ließ Milo das Aufnahmegerät sichtbar auf den Tisch legen, keine versteckten Mikrofone, kein Druck, Prisha an Noors Händen, Dakini an der Tür. „Ich stemple Listen“, sagte Noor. „Ich sehe Namen, Daten, Vermerke. Lina Park: Anhörung möglich, Kirche interessiert, Mara Voss als Bürgin. Samuel Okafor: Junge ohne Familie, gestrichen. Elena Quintana, Großmutter, keine Lobby. Mira Ilves, Schwester eines Fahrers, arm. Jemand markiert Zahlungskräftige und streicht die anderen.“
 
-*[Würfel: W20 ≤ WIP (Sela, WIP 14), +3, weil die Aufnahme sichtbar und ohne Druck geschieht, +3 für Milos langsame Übersetzung zwischen ALEPH und Mensch, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Noor nennt Braga, Ibarra-Druck und Elio Fontanas Kopien. Misserfolg: Sie stockt, Alarm +1, aber sie bleibt lebend und ehrlich, und Elio wird genannt. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Erzählt Noor alles, was sie weiß?
+Wer: Sela
+Zahl: 14
+Vorteil: Das Gespräch wird offen und ohne Druck aufgenommen.
+Vorteil: Milo übersetzt langsam und genau.
+Geschafft: Noor nennt Braga und sagt, wo die Kopien sind.
+Nicht geschafft: Sie stockt, nennt aber wenigstens Elio.
+Eintrag geschafft: Info+1
+```
 
 „Versprechen Sie, dass die Namen gelesen werden“, sagte Noor. „Alle. Nicht nur Lina.“
 
@@ -494,7 +519,7 @@ Sela kam durch Wartungsgang, Kian unsichtbar voraus, Dakini leise trotz Metall, 
 
 Mara rief durch Rauch, Braga lächelte nervös, Vera maß SSS und Garde wie zwei Feuer, die denselben Wald schützen wollten. Sela musste wählen, wo ihr Team stand, bevor Listen verschwanden.
 
-**[1]** Dakini und Kian Terminal und Söldner sichern lassen. [Mission: Terminal, WIP-Wurf; Information: Listen] → 32
+**[1]** Dakini und Kian Terminal und Söldner sichern lassen. [Mission: Terminal; Information: Listen] → 32
 **[2]** Mara Voss im Rauch decken, ohne ihr den Eid zu nehmen. [Beziehung: Mara; Ruf: fair] → 33
 **[3]** Elio und Noor herausziehen und Samuel Namen laut sichern. [Beziehung: Zeugen; Information: Kopien] → 34
 **[4]** Milo zu Vera schicken, bevor Garde und SSS aufeinander schießen. [Ruf: Deeskalation; Beziehung: Milo] → 35
@@ -504,7 +529,16 @@ Mara rief durch Rauch, Braga lächelte nervös, Vera maß SSS und Garde wie zwei
 
 Dakini trat in den Gang, Schulter verbunden, Stimme ruhig und spöttisch: „Marta Ilves, Jonah Krell. Bitte Waffen nieder. Ich bin Kampf-Remote mit eigener Stimme und wenig Geduld für Leute, die auf Namen schießen.“ Marta schoss, Dakini wich aus, schneller als Metall sollte, Kian war schon am Terminal, unsichtbar, bis Hände auf Tasten lagen.
 
-*[Würfel: W20 ≤ WIP (Sela, WIP 14), +3 für Kians Tarnung, +3, wenn Dakini die Söldner beim Namen anspricht, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Listen kopiert, Verkauf gestoppt, Braga sauer und lebend. Misserfolg: Ein Teil ist schon draußen, Alarm +1, aber Samuel, Lina und Zeugen bleiben gesichert. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Stoppt ihr den Verkauf der Listen?
+Wer: Sela
+Zahl: 14
+Vorteil: Kian ist gut getarnt.
+Vorteil: Dakini spricht die Söldner mit Namen an.
+Geschafft: Die Listen sind kopiert, der Verkauf ist gestoppt.
+Nicht geschafft: Ein Teil ist schon draußen. Die Zeugen bleiben sicher.
+Eintrag geschafft: Info+1
+```
 
 Jonah stach nach Dakini, Funken, sie hielt ihn fest, bis Weiterkämpfen sinnlos war. „Jonah Krell. Sie leben. Mehr, als Ihr Auftraggeber versprochen hätte.“
 

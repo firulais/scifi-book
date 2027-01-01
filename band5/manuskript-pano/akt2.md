@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 2: Die Garde
+# Akt 2: Die Garde
 
-*PanO-Track: Mara Voss, Swiss Guard Lieutenant. Abschnitte 57–112. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Mara und Denis: WIP 12); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin der Swiss Guard, der Leibgarde des Vatikans. Akt 2 umfasst die Abschnitte 57 bis 112.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 57
 
@@ -170,7 +186,7 @@ Pater Anselm Riva trat ein, Arzt und Kirchenbeobachter, mit einer Tasse Tee, die
 
 Vera schloss den Schrank halb. „Anprobe oder Theorie?“
 
-**[1]** Die Rüstung sofort anlegen und ihre Grenzen testen. [Mission: Tarnung, WIP-Wurf; Verletzung möglich] → 70
+**[1]** Die Rüstung sofort anlegen und ihre Grenzen testen. [Mission: Tarnung] → 70
 **[2]** Anselm nach Linas Cube-Anhörung fragen, bevor die Rüstung sie schluckt. [Information: Anhörung; Beziehung: Anselm] → 71
 **[3]** Mit Sara Conti die Tarnung testen: Mantel, Schritt, Servo-Geräusch. [Mission: Tarnung; Beziehung: Sara] → 72
 **[4]** Vera nach den Farben der Uniform und der Zeremonie fragen. [Information: Garde; Beziehung: Vera] → 73
@@ -180,7 +196,15 @@ Vera schloss den Schrank halb. „Anprobe oder Theorie?“
 
 Die Rüstung schloss sich um Mara wie eine Entscheidung, die man nicht mehr zurücknimmt. Servos flüsterten, die Sensorhaut meldete Druck, Temperatur, Herzschlag. Unter dem weiten Mantel verschwand die Maschine fast vollständig; nur ihr Schritt klang zu sicher für Stoff. Vera ließ sie Treppen steigen, knien, eine Hellebarde halten, ohne dass die Servos die Zeremonie verrieten. „Langsamer“, befahl sie. „Eine Gardistin eilt nicht. Sie ist schon da.“
 
-*[WIP-Wurf: Mara, Tarnung in schwerer Rüstung. Vorteil +3, wenn sie in Abschnitt 60 die Schussfelder geprüft hat. Erfolg: Die Übungswache übersieht die Rüstung, Ruf bei der Garde steigt. Misserfolg: Ein Servo singt zu laut, Alarmstufe +1 und Vera lässt die Anprobe von vorn beginnen. Der Weg bleibt derselbe; nur der Preis ändert sich.]*
+```wurf
+Frage: Fällst du in der schweren Rüstung nicht auf?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast die Schussfelder geprüft.
+Geschafft: Die Wache bemerkt nichts, und man achtet dich mehr.
+Nicht geschafft: Ein Gelenk der Rüstung surrt zu laut.
+Eintrag geschafft: Ruf:Kirche+1
+```
 
 Beim Knien spürte Mara das Notfall-Cube-Fach an ihrer Seite, leer und gepolstert. Für einen Augenblick war es Linas Fach. Dann war es ihres. Die Rüstung unterschied nicht zwischen Retterin und Geretteter, und genau das machte sie ehrlich. Vera klopfte gegen die Brustplatte unter dem Mantel. Es klang dumpf, fast wie Holz. „Gut. Jetzt sehen Sie aus wie Tradition und stehen wie eine Mauer. Merken Sie sich beides, wenn Denis anruft. Er wird es hassen.“
 
@@ -320,7 +344,7 @@ Anselm brachte Tee und Fragen. Denis schrieb Nachrichten über Makler, Zeugen, J
 
 Am dritten Abend stand Mara vor der Dienstliste und sah eine freie Schicht, die niemand wollte: Pilgerzug am Bahnhof, Archivnacht, Hellebardenprüfung, Sprachdienst für eine Familie, deren Tochter gespeichert war. Vera wartete. „Wählen Sie, Lieutenant. Ausbildung ist auch Entscheidung, bevor es schießt.“
 
-**[1]** Den Pilgerzug am Bahnhof führen und Namen statt Menge sehen. [Mission: Pilgerdienst, WIP-Wurf; Ruf: Garde] → 82
+**[1]** Den Pilgerzug am Bahnhof führen und Namen statt Menge sehen. [Mission: Pilgerdienst; Ruf: Garde] → 82
 **[2]** Die Hellebardenprüfung bei Vera ablegen, ohne ORC-Stolz. [Ruf: diszipliniert; Beziehung: Vera] → 83
 **[3]** Sprachdienst für eine Familie leisten, deren Tochter gespeichert ist. [Beziehung: Pilger; Schuld: Namen] → 84
 **[4]** Archivnachtdienst mit Noemi Sartor und die Stempel prüfen. [Information: Stempel; Beziehung: Noemi] → 85
@@ -332,7 +356,16 @@ Am Bahnhof roch es nach Regen, Kaffee und Angst vor Verspätung. Pilger strömte
 
 Eine Frau verlor ihren Mann im Gedränge und schrie seinen Namen, immer wieder, als könnte Lautstärke ihn zurückholen. Mara fand ihn an einem Kiosk, verwirrt, mit zwei Bechern Tee, und brachte ihn zurück, ohne die Formation zu brechen.
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3, weil sie die Pilgerführer beim Namen kennt, +3 für Saras Tarnungsübung, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Der Zug bleibt ruhig, ein Makler am Rand wird erkannt und gemeldet. Misserfolg: Gedränge, ein Kind fällt, Mara fängt es, aber ein Beobachter fotografiert ihre zu sichere Bewegung; Alarm +1. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Bleibt der Pilgerzug ruhig?
+Wer: Mara
+Zahl: 12
+Vorteil: Du kennst die Führer beim Namen.
+Vorteil: Sara hat mit dir Tarnen geübt.
+Geschafft: Du erkennst einen Vermittler am Rand und meldest ihn.
+Nicht geschafft: Im Gedränge fällt ein Kind, und jemand fotografiert dich.
+Eintrag geschafft: Info+1
+```
 
 Vera nickte am Tor. „Sie haben gesehen, statt zu glänzen. Das ist Garde.“
 
@@ -404,11 +437,11 @@ Die folgenden Tage rochen nach Steinstaub und Disziplin. Mara lernte, im Zeremon
 
 Das war neu. Mara sah von der Liste auf. Namen, Zeiten, Stempel, eine Unterschrift, die zu glatt war. „Linas Fach?“ Anselm schüttelte den Kopf. „Noch nicht. Aber jemand prüft, welche Cubes Angehörige haben, die zahlen, und welche nur Angehörige haben, die warten.“ June, dachte Mara. Denis mit seinem Papierbuch. Vera schloss die Liste. „Morgen Nachtdienst. Sie bewachen das Archiv, in dem Sie fast gestorben wären. Bereit?“
 
-**[1]** Den Nachtdienst ohne Rüstung antreten, nur Uniform und Namen. [Ruf: Garde; Verletzung möglich] → 88
+**[1]** Den Nachtdienst ohne Rüstung antreten, nur Uniform und Namen. [Ruf: Garde] → 88
 **[2]** In voller Tarnrüstung gehen und Denis um einen stillen Blick auf die Liste bitten. [Information: Lizenzhandel; Alarm +1] → 89
 **[3]** Mit Sara und Noah den Nachtdienst als Team gehen. [Beziehung: Garde +1; Ruf: Team] → 90
 **[4]** Anselm in der Kapelle helfen und Pilger statt Akten hören. [Beziehung: Anselm; Glaube] → 91
-**[5]** Die Besucherliste selbst lesen und Denis nur die Fäden schicken. [Mission: Liste, WIP-Wurf; Information: Handel] → 92
+**[5]** Die Besucherliste selbst lesen und Denis nur die Fäden schicken. [Mission: Liste; Information: Handel] → 92
 
 ## 88
 
@@ -424,7 +457,15 @@ Ein Geräusch am Dienstgang ließ sie herumfahren. Nur ein Reinigungsdrohne, dan
 
 In voller Tarnrüstung war Mara eine Zeremonie mit Mauer darunter. Denis, über einen stillen Kanal zugeschaltet, las die Besucherliste, die Anselm fotografiert hatte, und fluchte so leise, dass es fast Gebet war. „Die glatte Unterschrift gehört keinem Prüfer“, sagte er. „Sie gehört einem Makler. Jemand kauft Wartelistenplätze und verkauft sie an Familien, die schneller zahlen als trauern.“ Mara stand im Archivgang und sah Namen an, die zu Preisen werden sollten.
 
-*[WIP-Wurf: Denis, Liste lesen. Vorteil +3, wenn Mara in Abschnitt 77 seine Notizen prüfen ließ. Erfolg: Er erkennt das Muster der gefälschten Stempel, Information über den Lizenzhandel steigt. Misserfolg: Der Kanal rauscht, Alarmstufe +1, und jemand im Archiv weiß, dass die Garde hinsieht. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Erkennt Denis das Muster der falschen Stempel?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast seine Notizen geprüft.
+Geschafft: Du verstehst mehr vom Handel mit den Papieren.
+Nicht geschafft: Im Archiv merkt jemand, dass ihr hinschaut.
+Eintrag geschafft: Info+1
+```
 
 „Lina?“, fragte Mara. Denis blätterte hörbar im Papierbuch, als könnte Papier die Liste beschämen. „Noch kein Preis an ihrem Fach. Aber June steht als Angehörige drin, ohne Zahlungsfähigkeit. Das macht Lina für Makler uninteressant und für Erpresser interessant.“ Mara spürte die Rüstung schwerer werden, obwohl die Servos nichts änderten. „Dann bewachen wir June auch.“ „Wir bewachen alle, die warten“, sagte Denis. „Schreib ich auf.“
 
@@ -466,7 +507,16 @@ Mara las die Besucherliste selbst, Zeile für Zeile, Stempel für Stempel, wie N
 
 „Du wirst nie arbeitslos, solange Papier brennt.“ Mara markierte drei Einträge: ein Anwalt ohne Mandanten, ein Prüfer mit zu glatter Unterschrift, ein Besucherband ohne Namen, immer zur selben Stunde. „Hier. Jemand prüft, welche Cubes Angehörige haben, die zahlen, und welche nur warten.“
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3 für Noemis Stempel-Lehre, +3, wenn Denis seine Notizen vorher prüfen ließ, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Mara erkennt das Muster und meldet es mit Namen und Zeiten. Misserfolg: Ein Eintrag bleibt unklar, Alarm +1, weil jemand im Archiv weiß, dass die Garde hinsieht. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Erkennst du das Muster?
+Wer: Mara
+Zahl: 12
+Vorteil: Noemi hat dir die Stempel erklärt.
+Vorteil: Denis hat seine Notizen prüfen lassen.
+Geschafft: Du meldest es mit Namen und Zeiten.
+Nicht geschafft: Ein Eintrag bleibt unklar, und jemand merkt es.
+Eintrag geschafft: Info+1
+```
 
 Am Dienstgang lag ein Besucherband, frisch, ohne Namen. Mara hob es mit zwei Fingern auf und meldete es, statt zu stürmen. Vera: „Gut. Jetzt sind Sie Garde.“
 
@@ -562,7 +612,7 @@ Mara sah die Rüstung an. Schwere Panzerung gegen Erpressung war ein schlechter 
 
 Denis legte auf, aber die Liste blieb in Maras Kopf wie ein Stein im Schuh. Morgen war die letzte Übung vor San Pietro, übermorgen begann die Anhörungswoche. Dazwischen lag eine Nacht, in der Zeugen gekauft, geängstigt oder zum Schweigen gebracht werden konnten. Mara sah auf die offene Rüstung, auf die Uniform, auf ihr Comlog mit Junes letzter Nachricht. Sie musste wählen, wem diese Nacht gehörte, bevor Vera sie wieder in Formation stellte.
 
-**[1]** Mit Noemi und Denis das Maklermuster prüfen, bevor Zeugen verschwinden. [Mission: Muster, WIP-Wurf; Information: Zeugen] → 100
+**[1]** Mit Noemi und Denis das Maklermuster prüfen, bevor Zeugen verschwinden. [Mission: Muster; Information: Zeugen] → 100
 **[2]** June vor der Übung besuchen und die grüne Jacke abholen. [Beziehung: June +1; Zeit: knapp] → 101
 **[3]** Vera den Besucherband-Bericht geben und die Übung als Zeugenschutz planen. [Information: Übung; Beziehung: Vera] → 102
 **[4]** Mit Anselm über Eid, Glaube und Linas Anhörung sprechen. [Beziehung: Anselm; Glaube] → 103
@@ -572,7 +622,16 @@ Denis legte auf, aber die Liste blieb in Maras Kopf wie ein Stein im Schuh. Morg
 
 Mara rief Noemi Sartor in die Rüstkammer und Denis auf den Schirm, Papier gegen Liste, Archiv gegen Buch. Zwei Familien erpresst, eine gezahlt, ein Zeuge verstummt. Noemi prüfte Stempel, Denis Daten, Mara Zeiten und Tore. Zusammen ergaben sie ein Muster wie ein Fingerabdruck auf einer Schatulle: Emil Rahn lief, Caspar Vane verkaufte, ein Anwalt beschleunigte, ein Prüfer stempelte zu glatt.
 
-*[Würfel: W20 ≤ WIP (Denis, WIP 12), +3 für sein Papierbuch, +3 für Noemis Stempelkenntnis, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Das Muster ist beweisbar, Zeugen bekommen Schutz, bevor sie verschwinden. Misserfolg: Eine Zeile fehlt, Alarm +1, und jemand weiß, dass die Garde hinsieht — aber June und Denis stehen jetzt auf der Schutzliste. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Kannst du das Muster beweisen?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Noemi kennt die Stempel.
+Geschafft: Die Zeugen bekommen Schutz.
+Nicht geschafft: Eine Zeile fehlt. June und Denis stehen trotzdem auf der Schutzliste.
+Eintrag geschafft: Info+1
+```
 
 „June schläft, Denis schreibt, Lina wartet“, sagte Noemi. „Und wir stehen dazwischen, Lieutenant. Das ist Garde, auch ohne Hellebarde.“
 
@@ -646,13 +705,23 @@ Mara legte das Comlog weg und bereitete die Übung vor, mit einem Zeugen außerh
 
 Die letzte Übung des Akts fand vor der Orbitalstation San Pietro statt, auf einem Trainingsdeck, das eine Anlegestelle nachbaute: Pilger, Techniker, ein Cube-Transport, ein fingierter Angriff. Vera stellte Mara an den Korridor, durch den der Transport musste. „Ihre Aufgabe ist nicht, alle zu besiegen“, sagte sie. „Ihre Aufgabe ist, dass der Name ankommt.“ Anselm spielte den Arzt, Denis über Funk den Hacker, June — nur als aufgezeichnete Stimme — sagte: „Lina Park.“ Dann gingen die Lichter aus.
 
-*[WIP-Wurf: Mara, Korridor halten. Vorteil +3 für die Tarnrüstung, +3, wenn sie in Abschnitt 94 oder 37 die Menge ohne Enttarnung geschützt hat; höchstens +6, je Alarmstufe über 1 −3. Erfolg: Der Transport kommt durch, Ruf bei Garde und Kirche steigt. Misserfolg: Mara wird getroffen markiert, Verletzung oder Schuld steigt, aber der Transport kommt trotzdem durch. Nur die Lage ändert sich.]*
+```wurf
+Frage: Kommt der Transport durch?
+Wer: Mara
+Zahl: 12
+Vorteil: Du trägst die getarnte Rüstung.
+Vorteil: Du hast die Menge geschützt, ohne aufzufallen.
+Geschafft: Garde und Kirche achten dich mehr.
+Nicht geschafft: Mara wird am Arm getroffen.
+Eintrag geschafft: Ruf:Kirche+1
+Eintrag nicht geschafft: Verl:Mara,Arm
+```
 
 Mara trat in den Korridor, Mantel offen genug für Bewegung, Rüstung darunter endlich ehrlich. Sie schoss nicht zuerst. Sie stand. Sie nannte die Techniker beim Namen, wies Pilger in Deckung, ließ Denis die Türen zählen und Anselm die Verwundeten markieren. Als der fingierte Angreifer durchbrach, war Mara die Wand, an der er scheiterte. Vera stoppte die Übung. „Genug. Sie sind keine ORC mehr, Frau Voss. Sie sind Garde. Das ist schwerer und besser.“
 
 Vera ließ die Übung nicht enden. „Zweite Runde“, sagte sie, und das Trainingsdeck wurde dunkler, enger, ehrlicher. „Diesmal kommt der Transport mit einem echten Fach, leer, aber versiegelt. Angreifer kennen den Korridor. Pilger kennen keine Deckung. Und Sie, Lieutenant, kennen jetzt die Namen aller Beteiligten. Zeigen Sie mir, was Garde tut, wenn Stehen allein nicht reicht.“ Anselm nahm seine Arztrolle wieder auf, Denis zählte Türen, Junes aufgezeichnete Stimme sagte noch einmal: „Lina Park.“ Dann fiel das Licht aus, und Mara musste handeln.
 
-**[1]** Den Korridor halten und den Transport mit Namen durchbringen. [Mission: Korridor, WIP-Wurf; Ruf: Garde] → 106
+**[1]** Den Korridor halten und den Transport mit Namen durchbringen. [Mission: Korridor; Ruf: Garde] → 106
 **[2]** Einen verwundeten Gardisten retten, statt den Angreifer zu jagen. [Beziehung: Garde +1; Schuld: Namen] → 107
 **[3]** Pilger und Techniker evakuieren, bevor der Transport kommt. [Menschen zuerst; Ruf: Pilger] → 108
 **[4]** Den Angreifer markieren und festnehmen, ohne ihn zu töten. [Kampf; Information: Makler] → 109
@@ -662,7 +731,17 @@ Vera ließ die Übung nicht enden. „Zweite Runde“, sagte sie, und das Traini
 
 Mara trat in den Korridor, Mantel offen genug für Bewegung, Rüstung darunter ehrlich, und tat, was Vera gelehrt hatte: stehen, Namen nennen, Raum halten, ohne zu besitzen. Techniker in Deckung, Pilger an die Wand, Anselm zu den Verwundeten, Denis zählte Türen, Junes Stimme sagte: „Lina Park.“ Der fingierte Angreifer kam schnell, mit Markierungswaffe und Maklergesicht, und Mara war die Wand, an der er scheiterte.
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3 für die Tarnrüstung, +3, wenn sie die Menge am Tor ohne Enttarnung geschützt hat, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Der Transport kommt durch, Ruf bei Garde und Kirche steigt. Misserfolg: Mara wird getroffen markiert, Verletzung oder Schuld steigt, aber der Name kommt trotzdem an. Nur die Lage ändert sich.]*
+```wurf
+Frage: Kommt der Transport durch?
+Wer: Mara
+Zahl: 12
+Vorteil: Du trägst die getarnte Rüstung.
+Vorteil: Du hast die Menge am Tor geschützt.
+Geschafft: Garde und Kirche achten dich mehr.
+Nicht geschafft: Mara wird am Arm getroffen.
+Eintrag geschafft: Ruf:Kirche+1
+Eintrag nicht geschafft: Verl:Mara,Arm
+```
 
 Vera stoppte die Übung. „Genug. Sie sind keine ORC mehr, Frau Voss. Sie sind Garde. Das ist schwerer und besser.“
 

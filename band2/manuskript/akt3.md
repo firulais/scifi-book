@@ -1,8 +1,24 @@
 # Akt 3: Die alten Narben
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 3 umfasst die Abschnitte 113 bis 168.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 113
 
@@ -426,10 +442,18 @@ Die **Tokusetsu** waren die medizinischen Spezialisten der JSA, Ärztinnen, Sani
 
 Draußen rief Daichi nach seinen Leuten, Yuna trug einen Verwundeten auf den Schultern, Lina hielt die Zufahrt frei, Denis funkte nach einem zweiten Wagen, und irgendwo in diesem Lärm wartete Reikos Frist wie eine Uhr, die auch im Sturm weiterlief. Mara musste wählen, wo ihre Hände am nötigsten waren — und jede Wahl ließ anderswo jemanden warten.
 
-**Kipppunkt – Sturm:** Mara, WIP 12. Wurf: W20 ≤ 12; jeder Vorteil +3, höchstens +6; je Alarmstufe über 1 −3. Das Ergebnis verändert Alarm, Zeit oder Verletzung, nicht den Weg zu den folgenden Abschnitten.
+```wurf
+Frage: Hältst du im Sturm alles zusammen?
+Wer: Mara
+Zahl: 12
+Geschafft: Ihr seid schneller als der Sturm.
+Nicht geschafft: Mara verletzt sich am Bein.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Verl:Mara,Bein
+```
 
 **[1]** Bei Hana triagieren und ihre Entscheidungen mittragen. [Beziehung: Hana +1; Schuld: Triage] → 132
-**[2]** Mit Yuna Verwundete tragen, bis die Arme versagen. [Beziehung: Yuna +1; Verletzung: Erschöpfung] → 133
+**[2]** Mit Yuna Verwundete tragen, bis die Arme versagen. [Beziehung: Yuna +1] → 133
 **[3]** Daichi helfen, der zwischen Trupp und Familie zerrissen wird. [Beziehung: Daichi +1; Information: Familie] → 134
 **[4]** Denis beim Funk und bei der Silk-Rationierung unterstützen, Tomas im Kopf. [Information: Ration; psychische Belastung +1] → 135
 **[5]** Mit Lina die Zufahrt und die Siedler sichern. [Ruf bei Siedlern +1; Alarmstufe −1] → 136

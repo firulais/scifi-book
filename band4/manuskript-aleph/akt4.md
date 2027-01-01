@@ -1,8 +1,24 @@
 # Akt 4: Unterschrift
 
-*Band 4 — No Orders, ALEPH-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Mara 12, Denis 12, Lina 12, Sela 13); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
 
 ## 169
 
@@ -110,7 +126,7 @@ Tomas meldete sich per Verbindung: Er wolle leben, aber nicht als Preis für Lin
 
 „Steht im Bericht, dass Lina mich heiraten wollte“, fragte June, „oder nur *Person zweitrangig*?“
 
-Mara sah auf das leere Feld. Dass sie den Bericht nicht tragen würde, stand fest. Offen war nur noch: Wie kündigt sie? *Kein Würfel entscheidet hier. Kein W20, kein Vorteil, keine Alarmstufe verändert diese Entscheidung.*
+Mara sah auf das leere Feld. Dass sie den Bericht nicht tragen würde, stand fest. Offen war nur noch: Wie kündigt sie? *Hier wird nicht gewürfelt. Diese Entscheidung triffst du allein.*
 
 **[1]** Sie kündigt über den Widerruf: erst unterschreiben, um Tomas und Denis zu schützen, dann die Unterschrift zurücknehmen. [Schuld: Mara; Zählmarke: offene Kündigung] → 176
 **[2]** Sie kündigt offen und ohne großen Satz: Dienstausweis und Tablet über den Tisch. [Zählmarke: offene Kündigung] → 177
@@ -222,7 +238,16 @@ Ibarra bot noch einmal eine feste ORC-Stelle an, Sicherheit, Ehre, Tomas, Denis,
 
 „Ja“, sagte Mara. „Und ich lege sie ab, statt Lina akzeptabel zu nennen. Nein, dann fängt es an.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Sela die Drohung im Hafen rechtzeitig liest, bevor der Alarm kommt. Vorteile: Kians Augen (+3), Milos Satz (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie gewarnt. Misslungen: Alarmstufe +1, Alarm überrascht. Der Würfel entscheidet nicht über Maras Kündigung — nur über die Lage.*
+```wurf
+Frage: Erkennst du die Gefahr im Hafen rechtzeitig?
+Wer: Sela
+Zahl: 13
+Vorteil: Kian hält Ausschau.
+Vorteil: Milo hat dich gewarnt.
+Geschafft: Deine Leute sind gewarnt.
+Nicht geschafft: Der Angriff überrascht euch.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara gibt den Dienstausweis ab und wird Zivilistin, wissend. [Schuld: offen] → 182
 **[2]** Mara hört Tomas' Botschaft und trägt den Preis als Schwester. [Beziehung: Tomas +1] → 183
@@ -318,7 +343,16 @@ Sie durfte nicht befehlen. Denis musste führen, ohne sie als Schatten. „Denis
 
 Er nickte, bleich und wütend und bereit. „Dann bleib aus meiner Befehlskette, Mara. Und bleib am Leben.“
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Linie ohne Mara als Lieutenant hält. Vorteile: Kameras (+3), vorbereitete Tür (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält. Misslungen: Alarmstufe +1, Linie weicht zurück. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Hält Denis die Linie ohne seine Anführerin Mara?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast die Kameras.
+Vorteil: Die Tür ist vorbereitet.
+Geschafft: Die Linie hält.
+Nicht geschafft: Die Linie weicht zurück.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara sagt Denis: Das ist jetzt deine Linie — und tritt zurück. [Beziehung: Denis +1] → 188
 **[2]** Mara trägt Verwundete ohne Rüstung, Hände statt Metall. [Zählmarke: gerettete Zivilisten] → 189
@@ -410,7 +444,16 @@ Dann kam Milos Stimme über Selas Comlog: SSS-Rückzugsbefehl. Team abziehen, Cu
 
 Sela hörte zu, sah auf die Linie, auf Denis, auf June mit der Kapsel, auf Mara ohne Rang, und sagte: „Wir bleiben, bis die Evakuierung durch ist. Bericht mit meinem Namen.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Sela die SSS-Linie hält, obwohl der Rückzugsbefehl gekommen ist. Vorteile: Milos Satz (+3), Denis' Namen (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Evakuierung geht durch. Misslungen: Alarmstufe +1, Politik frisst Wahrheit. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Hältst du die Linie, obwohl der Rückzug befohlen ist?
+Wer: Sela
+Zahl: 13
+Vorteil: Milo hat dich bestärkt.
+Vorteil: Denis hat die Namen.
+Geschafft: Die Räumung gelingt.
+Nicht geschafft: Die Politik verdrängt die Wahrheit.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Sela verweigert den Rückzug und bleibt bis zur Evakuierung. [Beziehung: Sela +1] → 194
 **[2]** Braga übernimmt Kommando und liest jeden Befehl langsam. [Information: Braga] → 195
@@ -654,7 +697,16 @@ Mara schlief in einem Zimmer, das nicht mehr ihr Quartier war, auf einer Pritsch
 
 Morgen würde der Endkampf kommen, oder die Evakuierung eskalieren, oder beides. Denis würde ohne Lieutenant führen. ALEPH würde helfen und politische Folgen ernten. Mara würde als Zivilistin dabeistehen und lernen, was eine Stimme ohne Rang wert war: warnen, tragen, Namen sagen, jemanden herausreden, wo Feuer versagte.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Linie in der Nacht hält, ohne Mara als Lieutenant. Vorteile: Kameras (+3), Namen (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält. Misslungen: Alarmstufe +1, Linie weicht zurück. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Hält Denis die Linie durch die Nacht?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast die Kameras.
+Vorteil: Du kennst die Namen deiner Leute.
+Geschafft: Die Linie hält.
+Nicht geschafft: Die Linie weicht zurück.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara schläft in Selins Zimmer und lernt, Gast zu sein. [Beziehung: Selin] → 212
 **[2]** Mara hört Denis zählen und bleibt aus seiner Kette. [Beziehung: Denis +1] → 213
@@ -740,7 +792,16 @@ Denis zählte seine Leute. June hielt Kapsel und Halstuch. Tomas wartete ohne Te
 
 Der Endkampf kam, oder die Evakuierung eskalierte, oder beides.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Sela Linie und Zeugen sichert, bevor der Endkampf beginnt. Vorteile: Milos Satz (+3), Denis' Namen (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Zeugen gesichert. Misslungen: Alarmstufe +1, Politik frisst Wahrheit. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Sicherst du die Linie und die Zeugen vor dem letzten Kampf?
+Wer: Sela
+Zahl: 13
+Vorteil: Milo hat dich bestärkt.
+Vorteil: Denis hat die Namen.
+Geschafft: Die Zeugen sind sicher.
+Nicht geschafft: Die Politik verdrängt die Wahrheit.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara geht zu Denis: Deine Linie — und bleibt Freundin. [Beziehung: Denis +1] → 218
 **[2]** Mara geht zu June und streitet ohne Macht. [Beziehung: June +1] → 219

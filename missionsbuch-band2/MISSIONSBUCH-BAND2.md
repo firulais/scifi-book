@@ -10,7 +10,7 @@ Dieses Missionsbuch gehört zum Roman *Paper Flag*. Mara Voss wurde nicht gefrag
 
 Ohne Roman spielbar; mit Roman weißt du, warum Mara beide Namen ausspricht, Denis Papier führt, Lina einen Brief nicht öffnet und Tanabe fehlerhafte Kalligrafie verbrennt.
 
-**Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: Vorteile, Alarmstufen, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt sie an euren Tisch an, notiert es auf dem Zustandsblatt und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Flagge aus Papier.
+**Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: Vorteile, Alarmstufen, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt sie an euren Tisch an, notiert es auf dem Spielstand und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Flagge aus Papier.
 
 ## So wird eine Mission gespielt
 
@@ -31,7 +31,7 @@ Eigene Worte, keine Regeltext-Kopie:
 - **Objective Points statt Vernichtung.** Wer mehr Ziele erreicht, gewinnt. Alle Gegner ausschalten und trotzdem verlieren ist möglich — wenn Wagen, Liste oder Name weg ist.
 - **Classified Objectives.** Jede Seite **wählt** geheim genau ein Zusatzziel — eigenes oder Alternativ, nie beide —, 1 Punkt, Aufdeckung am Ende, zählt in der Kampagnenwertung mit.
 - **Specialist Troops.** Nur Spezialisten bedienen Konsolen, Listen, Datenkerne und medizinische Behälter sicher: Hacker, Ingenieure, Ärzte, Beobachter. Fehlt er, schließt sich der Weg.
-- **CivEvac.** Zivilisten herausbringen statt beschießen; Kontaktfigur begleitet maximal zwei. Zivilist als Schild = Rufverlust, ins Zustandsblatt eintragen. Siedler haben Rechte, Preise und Gedächtnis.
+- **CivEvac.** Zivilisten herausbringen statt beschießen; Kontaktfigur begleitet maximal zwei. Zivilist als Schild = Rufverlust, in den Spielstand eintragen. Siedler haben Rechte, Preise und Gedächtnis.
 - **CASEVAC.** Verletzte und medizinische Behälter zum Abholpunkt bringen. Kein Gepäck: ein Leben mit Namen, auf Shinju oft ohne Silk-Überfluss.
 - **Designated Target.** Benannte Person erreichen, markieren, befragen oder schützen — fast nie ein Abschuss. Ein Mensch, der etwas weiß.
 - **Resilience Operations.** Wasser, Energie, Funk, Kühlung über Runden halten/reparieren/sabotieren; am Rundenende zählt Kontrolle und Funktion. In der Wüste ist Wasser die Frage, wer morgen lebt.
@@ -41,15 +41,38 @@ Eigene Worte, keine Regeltext-Kopie:
 Hausregeln, die Roman und Tisch verbinden; sie ersetzen keine offiziellen Regeln.
 
 ### Romanentscheidungen als Setting
-Vor jeder Mission bis zu drei Notizen je Spieler: **Gespräch angenommen** (Information zählt als Vorteil für einen passenden WIP-Wurf), **Treffen wahrgenommen** (eine Figur mehr: Spezialist, helfender Zivilist oder schuldiger Auto-Player), **Schuld offen** (Auto-Player darf einmal verzögern/verteuern/verraten, aber sichtbar).
+**Vom Roman in die Mission**
 
-Im Roman beeinflusst der Würfel nur die Missionslage, nie direkt die Textverzweigung. Am Tisch umgekehrt: Der Ausgang verändert den Roman, kein Wurf löscht eine Figur. Menschen sterben mit Namen oder gar nicht.
+Alles, was in deinem Roman-Akt passiert ist, gilt in der Mission danach. Jede Seite bringt mit, was in ihrem eigenen Roman passiert ist. Auf der Webseite steht die Liste in deinem Spielstand.
+
+| Im Roman | In der Mission |
+|---|---|
+| Alarm 1 bis 3 (bei den Shasvastii: Druck der EI) | Du beginnst genau mit diesem Stand |
+| Fuß oder Bein verletzt | Bewegung −1 |
+| Arm, Hand oder Schulter verletzt | Schießen −1 |
+| Kopf verletzt oder Schock | Willenskraft −1 |
+| Rumpf verletzt | Körper −1 |
+| Schwer verletzt | −2 statt −1 |
+| Zeit gewonnen oder verloren | In Runde 1 ein Befehl mehr oder weniger |
+| Information | Einmal je Mission bei einem Wurf 3 dazuzählen |
+| Schuld | Der Auto-Player verzögert einmal eine Aktion |
+| Beziehung 2 oder mehr mit einer Person | Einmal je Mission einen misslungenen Wurf wiederholen |
+| Ruf 2 oder mehr | Der Auto-Player handelt erst ab Runde 2 |
+| Ruf −2 oder weniger | Der Auto-Player darf einmal zusätzlich handeln |
+| Verlorener Name | Die Wiederholung aus „Beziehung“ entfällt |
+| Tarnung 3 (Shasvastii) | Eine Figur beginnt getarnt |
+
+Je Figur gilt höchstens ein Abzug, je Team höchstens zwei. Alles gilt nur für die nächste Mission.
+
+**Ein Alarm für alles:** Er beginnt am Anfang des Buchs bei 1 und läuft durch Roman, Mission und nächsten Akt. Am Tisch gilt dieselbe Regel wie im Buch: Gelingt ein Wurf, sinkt der Alarm um 1, sonst steigt er um 1. Er bleibt zwischen 1 und 3.
+
+Am Tisch gilt: Der Ausgang verändert den Roman, kein Wurf löscht eine Figur. Menschen sterben mit Namen oder gar nicht.
 
 ### Die eine Probe
-An Kipppunkten würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Es gibt keine festen Erschwernisse oder Erleichterungen an einzelnen Zielen. Jeder passende Vorteil gibt **+3 auf den WIP-Wert, höchstens +6**; je Alarmstufe über 1 gilt **−3**. **Jede Mission startet mit Alarmstufe 1, Maximum ist 3** (Alarm 2 = −3, Alarm 3 = −6); Alarm sinkt während einer Mission nicht unter 1. Misslungen: Alarm +1, Zeitverlust oder neue Schuld. Ohne Würfel: einigen und Preis eintragen; er steht bei jeder Mission.
+An Kipppunkten würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Es gibt keine festen Erschwernisse oder Erleichterungen an einzelnen Zielen. Jeder passende Vorteil gibt **+3 auf den WIP-Wert, höchstens +6**; je Alarmstufe über 1 gilt **−3**. **Jede Mission startet mit dem Alarm aus dem Roman (ohne Roman: 1), Maximum ist 3** (Alarm 2 = −3, Alarm 3 = −6); Ein gelungener Wurf senkt den Alarm um 1, nicht unter 1. Misslungen: Alarm +1, Zeitverlust oder neue Schuld. Ohne Würfel: einigen und Preis eintragen; er steht bei jeder Mission.
 
 ### Zustandstransfer
-Nach jeder Mission eintragen: **Alarmstufe 1–3** (Endstand notieren; die nächste Mission startet trotzdem wieder bei 1, Maximum 3), **Ruf je Fraktion**, **Schulden/Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Tanabe–Kaiserhof, Yuna–tote Kameradin, Reiko–Akte über Mara), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
+Nach jeder Mission eintragen: **Alarmstufe 1–3** (Endstand notieren; die nächste Mission beginnt mit diesem Stand), **Ruf je Fraktion**, **Schulden/Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Tanabe–Kaiserhof, Yuna–tote Kameradin, Reiko–Akte über Mara), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
 
 ### Briefing beider Seiten und Intrigen
 Jede Mission beginnt mit zwei Briefings: PanOceania / Kestrel und die Shindenbutai (JSA) sagen jeweils aus eigener Sicht, was ihr Auftrag ist, was sie gewinnen können und welchen Preis sie fürchten. Lest beide, bevor ihr aufstellt — wer nur das eigene liest, kennt den Befehl, aber nicht den Krieg. Dazu kommen zwei Teams plus Auto-Player als echte Figuren mit eigenem Ziel, Information und Preis — Yu Jing über Mei-Lin Zhao, O-12 über Claire Vasseur, ALEPH-Audit A-12, ein Nomad-Händler, die Siedler und in Mission 3 und 5 Reiko Amamiya, die dann **nicht** im Shindenbutai-Team steht, sondern als dritte Kraft auf dem Tisch. Jede Auto-Player-Figur handelt am Ende von Runde 1 und 2 nach der Tabelle unten. Niemand steuert sie. Konflikt ist Anspruch gegen Anspruch: Anerkennung als Waffe, Flaggen als Verträge, Veteranen als Kapital, Ehre als Währung, die andere ausgeben.
@@ -60,7 +83,7 @@ Jede Mission beginnt mit zwei Briefings: PanOceania / Kestrel und die Shindenbut
 
 - **Bewegen und handeln:** Am Ende von Runde 1 und am Ende von Runde 2 — nach beiden Spielerzügen, in der Reihenfolge der Tabelle — macht jede Auto-Player-Figur zuerst ihre Tabellen-Aktion (Angebot, Warnung, Forderung) und bewegt sich dann bis zu ihrem ersten MOV-Wert auf dem kürzesten sicheren Weg zu ihrem Zielort. Sie betritt dabei keinen Basenkontakt, den die Tabelle nicht verlangt, und bleibt stehen, wenn der Weg versperrt ist. In Runde 3 bewegt sie sich nicht mehr; sie bleibt, wo sie ist — und kann dort noch ARO geben, angesprochen oder angegriffen werden.
 - **ARO:** Wie eine normale Figur: Wird sie in Sichtlinie oder Kontrollzone aktiviert, darf sie reagieren. Sie eröffnet von sich aus kein Feuer; ihre ARO ist Ausweichen — oder, wenn sie selbst angegriffen wird, Rückschuss/Nahkampf mit dem Army-Profil (Waffe wie am Modell beziehungsweise in der Army). Unbewaffnete Zivilisten (Siedler, Gäste, Veteranen) können nur ausweichen.
-- **Angreifbar:** Beschuss, Nahkampf und Hacking treffen sie nach ihrem Profil. Fällt sie bewusstlos oder tot, entfällt ihre nächste Tabellen-Aktion — aber der Preis steht: **Alarm +1 (Maximum 3), Rufverlust bei ihrer Fraktion, Eintrag ins Zustandsblatt, bei Tod der Name auf die Gedenkliste.** Einen Auto-Player auszuschalten gibt nie Zielpunkte. Bewusstlose können per CASEVAC geborgen werden wie Verletzte.
+- **Angreifbar:** Beschuss, Nahkampf und Hacking treffen sie nach ihrem Profil. Fällt sie bewusstlos oder tot, entfällt ihre nächste Tabellen-Aktion — aber der Preis steht: **Alarm +1 (Maximum 3), Rufverlust bei ihrer Fraktion, Eintrag in den Spielstand, bei Tod der Name auf die Gedenkliste.** Einen Auto-Player auszuschalten gibt nie Zielpunkte. Bewusstlose können per CASEVAC geborgen werden wie Verletzte.
 - **Ansprechen:** Basenkontakt und kurze Aktion „ansprechen“ — kein Wurf, wenn die Tabelle nichts anderes sagt. Angebote werden offen angenommen oder abgelehnt; Annahme und Preis werden sofort eingetragen.
 - **Zivilisten** (Siedler, Gäste, Veteranen, Delegation) sind ebenfalls echte Figuren mit dem Zivilisten-Profil unten, keine Marker; Marker zeigen nur noch Namen, Wasser, Ladung und Zustände. Kinder sind nie Spielfiguren und nie Ziele.
 
@@ -113,7 +136,7 @@ Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstär
 - **Einmal je Seite:** Jedes Ziel zählt für eine Seite höchstens einmal. Kontroll-/Trägerziele (Wagen, Konsole, Akte, Dokument, Gruppe) bekommt nur die Seite, die die Bedingung am Prüfzeitpunkt erfüllt. Schutz-/Bewahrungsziele, bei denen die Tabelle „beide möglich“ sagt, können beide Seiten erfüllen — aber nur, wenn die genannte Bedingung wirklich eingetreten ist, nicht für bloßes Nichtstun, wo eine Aktion verlangt ist.
 - **Prüfzeitpunkt:** Wenn nichts anderes steht, wird am Ende von Runde 3 nach der letzten Auto-Player-Wirkung geprüft. „Kontrolliert“ heißt: eigene Figur in Basenkontakt mit dem Ziel/Marker und keine gegnerische Figur in Basenkontakt. „Sicher“ heißt: Figur beziehungsweise Marker in der genannten Zielzone bzw. am genannten Ort und nicht bewusstlos/tot.
 - **Classified exakt:** Jede Seite wählt vor dem Aufstellen geheim genau ein Classified aus der Classified-Tabelle der Mission (eigenes oder Alternativ). Erfüllt ist es nur nach der Spalte „Prüfbar erfüllt, wenn“; aufgedeckt wird erst vor der Punktezählung. Kein nachträgliches Wechseln, kein zweites Classified.
-- **Karten und Mittellinie:** Jede Karte zeigt eine gestrichelte **Mittellinie** (24 Zoll / 60 cm von jeder Spielfeldkante, 12 Zoll / 30 cm von jeder Aufstellungszone; Aufstellungszonen sind 12 Zoll tief). Zielmarker stehen auf oder unmittelbar an der Mittellinie, wenn die Mission nichts anderes sagt — kein Ziel in einer Aufstellungszone. Die Karten liegen als SVG im Ordner **`svg/`** neben dieser Datei (`svg/mission1-konvoi.svg` bis `svg/mission5-namensliste.svg`, dazu `svg/marker.svg` und `svg/zustandsblatt.svg`); die Bildlinks in den Missionen zeigen dorthin. Der Alarm-0-Marker aus `svg/marker.svg` wird nicht benutzt: Alarm startet bei 1.
+- **Karten und Mittellinie:** Jede Karte zeigt eine gestrichelte **Mittellinie** (24 Zoll / 60 cm von jeder Spielfeldkante, 12 Zoll / 30 cm von jeder Aufstellungszone; Aufstellungszonen sind 12 Zoll tief). Zielmarker stehen auf oder unmittelbar an der Mittellinie, wenn die Mission nichts anderes sagt — kein Ziel in einer Aufstellungszone. Die Karten liegen als SVG im Ordner **`svg/`** neben dieser Datei (`svg/mission1-konvoi.svg` bis `svg/mission5-namensliste.svg`, dazu `svg/marker.svg` und `svg/zustandsblatt.svg`); die Bildlinks in den Missionen zeigen dorthin. Der Alarm-0-Marker aus `svg/marker.svg` wird nicht benutzt: Der Alarm ist nie kleiner als 1.
 
 ---
 
@@ -165,7 +188,7 @@ Vor dem Spiel bekommt ein Wagen den Namensmarker „japanischer Name“ (für da
 
 | Seite | Classified | Prüfbar erfüllt, wenn |
 |---|---|---|
-| PanO/Kestrel | Mara spricht am Ende beide Namen der Gefallenen aus — oder, wenn niemand fiel, den Namen des ersten Siedlers, der Wasser bekam. | Nach Runde 3, vor der Zählung, liest der PanO-Spieler die Namen laut vor und trägt sie ins Zustandsblatt ein. Kein Wurf. |
+| PanO/Kestrel | Mara spricht am Ende beide Namen der Gefallenen aus — oder, wenn niemand fiel, den Namen des ersten Siedlers, der Wasser bekam. | Nach Runde 3, vor der Zählung, liest der PanO-Spieler die Namen laut vor und trägt sie in den Spielstand ein. Kein Wurf. |
 | Shindenbutai | Tanabe lässt keinen Wagen zurück, auf dem ein japanischer Name steht. | Der vor dem Spiel mit Namensmarker versehene Wagen ist am Ende von Runde 3 in der östlichen Zielzone oder von der Shindenbutai kontrolliert. Sonst nicht erfüllt. |
 | Alternativ (beide) | Niemand stirbt in dieser Mission. | Am Ende ist keine Figur und kein Zivilist tot (bewusstlos ist erlaubt). Gilt für die Seite, die es gewählt hat. |
 
@@ -176,7 +199,7 @@ Vor dem Spiel bekommt ein Wagen den Namensmarker „japanischer Name“ (für da
 |---|---|---|---|---|
 | Wagen fahren | jede Figur in Basenkontakt mit einem Wagen | kurze Aktion „fahren“: Wagen bis 8 Zoll (20 cm) entlang der Straße bewegen; je Wagen höchstens einmal je Runde | keiner | Der Wagen steht danach an der neuen Position; Fahren allein gibt keine Punkte. |
 | P1 (3) | beide Seiten, je Wagen | Wagen fahren und/oder am Wagen bleiben | keiner | Ende Runde 3 kontrolliert die Seite mindestens 2 der 3 Wagen (Basenkontakt, kein Gegner in Basenkontakt). Nur eine Seite kann P1 bekommen. |
-| P2 (3) | Spezialist (Denis, Hana oder gleichwertig) | am Medizinwagen sichern, dann Ladungsmarker per CASEVAC zur Wasserstation bringen und dort übergeben | WIP an der Wasserstation (Vorteile je +3, max. +6) | Ladungsmarker liegt an der Wasserstation und der Wurf ist gelungen. Misslungen: mit neuem Befehl wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| P2 (3) | Spezialist (Denis, Hana oder gleichwertig) | am Medizinwagen sichern, dann Ladungsmarker per CASEVAC zur Wasserstation bringen und dort übergeben | WIP an der Wasserstation (Vorteile je +3, max. +6) | Ladungsmarker liegt an der Wasserstation und der Wurf ist gelungen. Misslungen: mit neuem Befehl wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | S1 (2) | jede Figur bei einer Siedler-Figur | CivEvac zur Wasserstation/Zielzone oder kurze Aktion „Wasser geben“ in Basenkontakt | keiner | Alle 4 Siedler-Figuren sind sicher oder mit Wasser-Marker versehen und keiner wurde von der eigenen Seite als Schild benutzt (beide möglich). |
 | S2 (2) | Spezialist am Funkmast | kurze Aktion „halten/reparieren“ | WIP | Funkmast-Marker zeigt am Ende von Runde 3 „funktioniert“ und die eigene Seite hat ihn nicht sabotiert (beide möglich). |
 | Classified (1) | siehe Classified-Tabelle | wie dort genannt | keiner, außer dort genannt | Nur nach der Spalte „Prüfbar erfüllt, wenn“ der gewählten Zeile. |
@@ -214,7 +237,7 @@ Denis/Hacker an Funk und Wagen, Hana/Arzt am Medizinwagen, Iwata zählt als Vort
 
 Anerkennung ist eine Gästeliste: Wer eingeladen ist, existiert politisch; wer fehlt, war nie da. Mara Voss sichert als Gast, Vivian Cross sitzt auf der Tribüne und ist selbst das sichtbarste Ziel des Abends — ein Designated Target in Uniform, das lächeln muss. Yu Jing drückt über Mei-Lin Zhao mit einem Angebot wie Ehre und einer Rechnung dahinter, die Denis Adeyemi an der Konsole finden kann. Cross will einen ruhigen Abend und ein Protokoll ohne Flecken. Mara will wissen, wessen Name fehlt und warum alle so tun, als wäre das Höflichkeit.
 
-Ihr Auftrag: die Gästeliste sichern, kopieren oder korrigieren, die Zeremonie ohne verletzten Gast und mit stehender Flagge durchbringen, das Yu-Jing-Dokument besorgen, bevor es vernichtet wird, und bei Alarm alle Gäste in Sicherheit bringen, ohne einen als Druckmittel zu benutzen. Ruf zählt doppelt — im Zustandsblatt, nicht in Punkten — und Schießen kostet ihn bei allen, auch bei der eigenen Seite. Denis entscheidet selbst, ob Mara die Rechnung sieht; ein fehlender Name kann laut ausgesprochen werden, vor Zeugen. Der Preis der Vorschrift ist ein archiviertes Lächeln. Der Preis der Wahrheit ist eine Schuld, die Denis und Reiko beide eintragen werden.
+Ihr Auftrag: die Gästeliste sichern, kopieren oder korrigieren, die Zeremonie ohne verletzten Gast und mit stehender Flagge durchbringen, das Yu-Jing-Dokument besorgen, bevor es vernichtet wird, und bei Alarm alle Gäste in Sicherheit bringen, ohne einen als Druckmittel zu benutzen. Ruf zählt doppelt — im Spielstand, nicht in Punkten — und Schießen kostet ihn bei allen, auch bei der eigenen Seite. Denis entscheidet selbst, ob Mara die Rechnung sieht; ein fehlender Name kann laut ausgesprochen werden, vor Zeugen. Der Preis der Vorschrift ist ein archiviertes Lächeln. Der Preis der Wahrheit ist eine Schuld, die Denis und Reiko beide eintragen werden.
 
 ## Briefing Shindenbutai (JSA)
 
@@ -255,7 +278,7 @@ Festplatz: Bühne/Flaggenmast Mitte, Tribüne Nord, Empfangszelt mit Gästeliste
 | Seite | Classified | Prüfbar erfüllt, wenn |
 |---|---|---|
 | PanO/Kestrel | Denis findet die Rechnung und entscheidet selbst, ob Mara sie sieht. | Denis (oder ein PanO-Spezialist) trägt am Ende den Dokument-Marker oder hat ihn übergeben, und der PanO-Spieler hat die Entscheidung „zeigen / nicht zeigen“ verdeckt notiert. Aufdeckung erst bei der Zählung. |
-| Shindenbutai | Kenjiro meldet einen Scherz nicht als Verrat — einmal, und er trägt es ein. | Kenjiro macht bis Ende Runde 3 in Basenkontakt mit dem Scherz-Marker (ab Runde 2 an der Presse) die kurze Aktion „anhören, nicht melden“, kein Wurf, und der Eintrag steht im Zustandsblatt. Fällt Kenjiro vorher, ist es nicht erfüllt. |
+| Shindenbutai | Kenjiro meldet einen Scherz nicht als Verrat — einmal, und er trägt es ein. | Kenjiro macht bis Ende Runde 3 in Basenkontakt mit dem Scherz-Marker (ab Runde 2 an der Presse) die kurze Aktion „anhören, nicht melden“, kein Wurf, und der Eintrag steht im Spielstand. Fällt Kenjiro vorher, ist es nicht erfüllt. |
 | Alternativ (beide) | Ein fehlender Name wird laut ausgesprochen, vor Zeugen. | Eine eigene Figur macht an Bühne oder Presse die kurze Aktion „Namen aussprechen“; der Spieler liest einen vor dem Spiel verdeckt notierten, auf der Gästeliste fehlenden Namen laut vor und trägt ihn ein. Kein Wurf. |
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
@@ -263,7 +286,7 @@ Festplatz: Bühne/Flaggenmast Mitte, Tribüne Nord, Empfangszelt mit Gästeliste
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt, wann |
 |---|---|---|---|---|
-| P1 (3) | Spezialist an der Konsole (Denis, Kenjiro oder gleichwertig) | kurze Aktion an der Konsole auf der Mittellinie: Liste sichern/kopieren/korrigieren | WIP (Vorteile je +3, max. +6; Claires Warnung zählt als +3-Vorteil) | Die Seite, deren Spezialist zuletzt erfolgreich an der Konsole war, hält den Listen-Marker am Ende von Runde 3. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| P1 (3) | Spezialist an der Konsole (Denis, Kenjiro oder gleichwertig) | kurze Aktion an der Konsole auf der Mittellinie: Liste sichern/kopieren/korrigieren | WIP (Vorteile je +3, max. +6; Claires Warnung zählt als +3-Vorteil) | Die Seite, deren Spezialist zuletzt erfolgreich an der Konsole war, hält den Listen-Marker am Ende von Runde 3. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | P2 (3) | jede Figur am Flaggenmast | Flagge steht zu Beginn; fällt sie (siehe Ablauf), kurze Aktion „Flagge aufrichten“ in Basenkontakt | keiner | Am Ende von Runde 3 steht die Flagge und keine der 4 Gäste-Figuren ist verletzt/tot (beide möglich). |
 | S1 (2) | jede Figur beim Dokument-Marker | kurze Aktion „Dokument nehmen“, Marker tragen; Abgabe an Presse oder in eigener Aufstellungszone | keiner | Eine eigene Figur trägt den Dokument-Marker am Ende von Runde 3 oder hat ihn abgegeben. Wird er bis Ende Runde 2 nicht genommen, wird er vernichtet und S1 ist für beide verloren. |
 | S2 (2) | jede Figur bei einer Gäste-Figur | CivEvac ins Empfangszelt oder Teehaus (je Kontaktfigur höchstens 2 Gäste) | keiner | Alle 4 Gäste-Figuren stehen sicher in Empfangszelt/Teehaus und keiner wurde als Schild/Druckmittel benutzt (beide möglich). |
@@ -346,14 +369,14 @@ Lager am Felsfuß: Unterkünfte Nord, Lazarett Ost, Wasserstation/Iwatas Feld S�
 |---|---|---|
 | PanO/Kestrel | Mara glaubt einer Person im Lager und sagt es laut, vor Zeugen. | Mara macht am Lagerfeuer die kurze Aktion „glauben und aussprechen“, kein Wurf; mindestens eine Veteranen-Figur ist innerhalb von 8 Zoll, der Name wird laut vorgelesen und eingetragen. |
 | Shindenbutai | Yuna spricht den Namen ihrer Kameradin aus und trinkt danach nicht. | Yuna macht am Lagerfeuer die kurze Aktion „Namen aussprechen“, kein Wurf, Name laut vorgelesen und eingetragen; danach macht Yuna bis Spielende keine Aktion am Versorgungs-/Alkohol-Marker (Nicht-getrunken-Marker an Yuna). |
-| Alternativ (beide) | Reikos erfundener Verräter bekommt einen echten Namen — seinen eigenen, als Mensch, nicht als Akte. | Eine eigene Figur macht in Basenkontakt mit Reiko Amamiya oder mit Shohei die kurze Aktion „echten Namen eintragen“, kein Wurf; der Name der Veteranen-Figur wird laut vorgelesen und ins Zustandsblatt eingetragen. |
+| Alternativ (beide) | Reikos erfundener Verräter bekommt einen echten Namen — seinen eigenen, als Mensch, nicht als Akte. | Eine eigene Figur macht in Basenkontakt mit Reiko Amamiya oder mit Shohei die kurze Aktion „echten Namen eintragen“, kein Wurf; der Name der Veteranen-Figur wird laut vorgelesen und in den Spielstand eingetragen. |
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 ### Mission 3 am Tisch
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt, wann |
 |---|---|---|---|---|
-| P1 (3) | Spezialist am Aktencontainer (Denis, Kenjiro oder gleichwertig) | kurze Aktion „Akte sichern/kopieren“ am Container auf der Mittellinie; jede Seite kann einmal kopieren (eigener Akten-Marker) | WIP (Vorteile je +3, max. +6) | Die Seite trägt ihren Akten-Marker am Ende von Runde 3 oder hat ihn ans Tor gebracht. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). Wird die Akte Ende Runde 2 an Reiko gegeben, ist P1 für beide verloren. |
+| P1 (3) | Spezialist am Aktencontainer (Denis, Kenjiro oder gleichwertig) | kurze Aktion „Akte sichern/kopieren“ am Container auf der Mittellinie; jede Seite kann einmal kopieren (eigener Akten-Marker) | WIP (Vorteile je +3, max. +6) | Die Seite trägt ihren Akten-Marker am Ende von Runde 3 oder hat ihn ans Tor gebracht. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). Wird die Akte Ende Runde 2 an Reiko gegeben, ist P1 für beide verloren. |
 | P2 (3) | jede Figur bei Shohei | kurze Aktion „Shohei warnen“ in Basenkontakt (Warn-Marker an Shohei) oder CivEvac mit Shohei ans Tor/ins Feldhaus | keiner | Shohei ist gewarnt oder sicher am Tor/Feldhaus und trägt am Ende keinen Verräter-Marker. Die Seite, die gewarnt/eskortiert hat, bekommt P2. Wird Shohei Ende Runde 2 als Verräter markiert (weder gewarnt noch sicher), ist P2 für beide verloren. |
 | S1 (2) | Spezialist an Wasserstation bzw. Lazarett (Hana oder gleichwertig) | kurze Aktion „prüfen/reparieren“ je Marker; beide starten funktionsfähig, Ende Runde 1 lässt Reiko die Wasserstation sperren (siehe Auto-Player) | WIP je Reparatur | Beide Marker zeigen am Ende von Runde 3 „funktioniert“ (beide möglich). |
 | S2 (2) | jede Figur bei einer Veteranen-Figur am Lagerfeuer | CivEvac in Unterkünfte oder Lazarett (je Kontaktfigur höchstens 2) | keiner | Alle 4 Veteranen-Figuren sind sicher in Unterkünften/Lazarett und keiner wurde als Schild benutzt (beide möglich). |
@@ -370,7 +393,7 @@ Drei Runden. 1: Feuer, Zuhören zählt als Vorteil bei passenden WIP-Würfen. 2:
 Reiko steht als echte Figur im Lager, aber sie ist **nicht** Teil des Shindenbutai-Teams und steht in keiner Army-Liste: Ziel ein Aktenname, Information echt und erfunden, Tanabe kann sie nicht offen stoppen, ohne verdächtig zu werden. Sie bewegt sich nach der Tabelle, kann ARO geben und ist angreifbar — sie zu erschießen ist möglich und kostet Alarm, Ruf und einen Namen auf der Gedenkliste, bringt aber keine Punkte.
 
 - **Ende Runde 1:** Reiko tritt vom Kempeitai-Zelt an den Feuerplatz und nennt den Verdächtigen: **Shohei Iwata**. Alarm +1 (Maximum 3). Zugleich lässt sie die Wasserstation sperren (Marker auf „defekt“ drehen), bis ein Spezialist sie repariert (S1). Zuhören am Feuer verrät, ob der Verdacht einen Kern hat.
-- **Ende Runde 2:** Reiko geht zum Aktencontainer und verlangt Akte oder Person. Akte geben: Beweispunkte weg, kein Name fällt. Person geben: Reiko gewinnt, Lager verliert Ruf. Beides verweigern: Tanabe als Behinderung markiert, Alarm +1, Mission 4 mit Akte über Mara/Tanabe. Liegt Reiko zu diesem Zeitpunkt bewusstlos oder tot, entfällt die Forderung — Alarm und Rufverlust für ihren Ausfall stehen trotzdem im Zustandsblatt.
+- **Ende Runde 2:** Reiko geht zum Aktencontainer und verlangt Akte oder Person. Akte geben: Beweispunkte weg, kein Name fällt. Person geben: Reiko gewinnt, Lager verliert Ruf. Beides verweigern: Tanabe als Behinderung markiert, Alarm +1, Mission 4 mit Akte über Mara/Tanabe. Liegt Reiko zu diesem Zeitpunkt bewusstlos oder tot, entfällt die Forderung — Alarm und Rufverlust für ihren Ausfall stehen trotzdem im Spielstand.
 - **Verrat:** Falscher Name schützt echten heute und schafft Papier-Verräter morgen; er steht in Mission 5 auf der Liste. Eintragen, wer ihn schrieb.
 
 ## Spezialisten und Zivilisten
@@ -434,9 +457,9 @@ Schlucht Nord–Süd, Salzpfanne Mitte, Felsbrücke Ost, Außenposten West, Wass
 
 | Seite | Classified | Prüfbar erfüllt, wenn |
 |---|---|---|
-| PanO/Kestrel | Noah bringt alle zurück — oder Mara trägt ein, wen er nicht zurückbrachte, mit Namen. | Entweder ist am Ende keine benannte PanO-Figur tot/zurückgelassen, oder jeder Tote/Zurückgelassene steht mit Namen im Zustandsblatt und wurde vor der Zählung laut vorgelesen. |
+| PanO/Kestrel | Noah bringt alle zurück — oder Mara trägt ein, wen er nicht zurückbrachte, mit Namen. | Entweder ist am Ende keine benannte PanO-Figur tot/zurückgelassen, oder jeder Tote/Zurückgelassene steht mit Namen im Spielstand und wurde vor der Zählung laut vorgelesen. |
 | Shindenbutai | Daichi meldet sich bei seinen Kindern, bevor der Sturm das Funkrelais nimmt, oder er lässt den Ruf einem Verwundeten. | Daichi macht bis Ende Runde 2 am Funkrelais die kurze Aktion „melden“ (kein Wurf) oder ein Verwundeten-Marker wird bis Ende Runde 2 per CASEVAC ans Relais gebracht und der Ruf für ihn abgesetzt; die Wahl wird eingetragen. |
-| Alternativ (beide) | Ihr teilt eure Information über den dritten Plan laut und zahlt den Preis dafür. | Zu Beginn von Runde 2 liest der Spieler die Information laut vor und zahlt sofort den Preis: Alarm +1 (Maximum 3) oder eine benannte Schuld im Zustandsblatt. Ohne Preis nicht erfüllt. |
+| Alternativ (beide) | Ihr teilt eure Information über den dritten Plan laut und zahlt den Preis dafür. | Zu Beginn von Runde 2 liest der Spieler die Information laut vor und zahlt sofort den Preis: Alarm +1 (Maximum 3) oder eine benannte Schuld im Spielstand. Ohne Preis nicht erfüllt. |
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (**P1 3 + P2 3 = 6 Primär, S1 2 + S2 2 = 4 Sekundär, + 1 Classified = maximal 11**). Wer alles retten will, wird die Rechnung hier lernen: 11 Punkte sind erreichbar, alles ist es nicht.
 ### Mission 4 am Tisch
@@ -445,7 +468,7 @@ Schlucht Nord–Süd, Salzpfanne Mitte, Felsbrücke Ost, Außenposten West, Wass
 |---|---|---|---|---|
 | P1 (3) | jede Figur bei einer der drei Gruppen auf der Mittellinie | Gruppe bewegen/eskortieren: Wagen fahren (wie Mission 1), Delegation/Siedler per CivEvac (je Kontaktfigur höchstens 2 Figuren) | keiner | Alle Figuren beziehungsweise Wagen einer Gruppe sind am Ende von Runde 3 in ihrer Sicherheitszone (Konvoi: Südausgang; Delegation: Wasserstation; Siedler: Ende Siedlerweg/Südausgang) und keiner ist tot. Die Seite, deren Figuren die Gruppe zuletzt eskortiert/kontrolliert haben, bekommt P1; eine Gruppe zählt nur für eine Seite. |
 | P2 (3) | wie P1, zweite Gruppe | wie P1 | keiner | Eine zweite, andere Gruppe ist wie bei P1 vollständig sicher. Dieselbe Gruppe kann nicht P1 und P2 geben. |
-| S1 (2) | Spezialist am Funkrelais (Denis oder gleichwertig) | kurze Aktion „Hilferuf/Planbeweis senden“ | WIP (Vorteile je +3, max. +6) | Wurf gelungen und Sende-Marker am Relais; nur die sendende Seite bekommt S1. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| S1 (2) | Spezialist am Funkrelais (Denis oder gleichwertig) | kurze Aktion „Hilferuf/Planbeweis senden“ | WIP (Vorteile je +3, max. +6) | Wurf gelungen und Sende-Marker am Relais; nur die sendende Seite bekommt S1. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | S2 (2) | Spezialist an der Wasserstation und jede Figur bei der Verletzten-Figur | Station prüfen/reparieren; Verletzten per CASEVAC zur Station bringen, Namen laut vorlesen | WIP für die Station; keiner für CASEVAC | Station zeigt am Ende von Runde 3 „funktioniert“ und mindestens eine benannte Verletzten-Figur liegt an der Station (beide Bedingungen). |
 | Classified (1) | siehe Classified-Tabelle | wie dort genannt | keiner, außer dort genannt | Nur nach der Spalte „Prüfbar erfüllt, wenn“ der gewählten Zeile. |
 
@@ -524,7 +547,7 @@ Rathausplatz: Listentafel/Konsole Mitte, Rathaus Nord, Teehaus Ost, Lazarett/Was
 
 | Seite | Classified | Prüfbar erfüllt, wenn |
 |---|---|---|
-| PanO/Kestrel | Mara trägt einen Namen ein, den Cross nicht genehmigt hat — oder sie lässt es und trägt den Grund in Denis' Buch ein. | Mara macht an Tafel/Konsole die kurze Aktion „eintragen oder Grund eintragen“, kein Wurf; entweder liegt ein zusätzlicher, nicht genehmigter Namensmarker an der Tafel oder der Grund steht im Zustandsblatt (Denis' Buch). Nur eines von beiden. |
+| PanO/Kestrel | Mara trägt einen Namen ein, den Cross nicht genehmigt hat — oder sie lässt es und trägt den Grund in Denis' Buch ein. | Mara macht an Tafel/Konsole die kurze Aktion „eintragen oder Grund eintragen“, kein Wurf; entweder liegt ein zusätzlicher, nicht genehmigter Namensmarker an der Tafel oder der Grund steht im Spielstand (Denis' Buch). Nur eines von beiden. |
 | Shindenbutai | Tanabe lässt das fehlerhafte Zeichen stehen und schreibt *wird nachgetragen* daneben, vor Zeugen. | Tanabe macht an der Tafel die kurze Aktion „wird nachgetragen“, kein Wurf, Marker an der Tafel; mindestens ein Namensmarker ist innerhalb von 8 Zoll als Zeuge, und der Marker liegt am Ende noch an der Tafel. |
 | Alternativ (beide) | Der fehlende Name wird gefunden und ausgesprochen, auch wenn er nicht eingetragen werden kann. | Eine eigene Figur macht an Tafel, Konsole oder Presse die kurze Aktion „fehlenden Namen aussprechen“, kein Wurf; der Name wird laut vorgelesen und eingetragen, auch wenn kein Namensmarker an die Tafel kommt. |
 
@@ -533,7 +556,7 @@ Rathausplatz: Listentafel/Konsole Mitte, Rathaus Nord, Teehaus Ost, Lazarett/Was
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt, wann |
 |---|---|---|---|---|
-| P1 (3) | Spezialist an Konsole/Tafel (Denis, Tanabe/Rin oder gleichwertig) | kurze Aktion „Liste sichern/veröffentlichen“ an der Tafel auf der Mittellinie | WIP (Vorteile je +3, max. +6) | Die Seite, deren Spezialist zuletzt erfolgreich war, hält den Veröffentlichungs-Marker an der Tafel am Ende von Runde 3. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| P1 (3) | Spezialist an Konsole/Tafel (Denis, Tanabe/Rin oder gleichwertig) | kurze Aktion „Liste sichern/veröffentlichen“ an der Tafel auf der Mittellinie | WIP (Vorteile je +3, max. +6) | Die Seite, deren Spezialist zuletzt erfolgreich war, hält den Veröffentlichungs-Marker an der Tafel am Ende von Runde 3. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | P2 (3) | jede Figur bei einem Namensmarker; Akiko darf Namensmarker begleiten | Namensmarker an die Tafel bringen (kurze Aktion „Name eintragen“ in Basenkontakt mit Marker und Tafel) und am Ende laut vorlesen | keiner | Mindestens 3 der 6 Namensmarker liegen an der Tafel und wurden vorgelesen = 3 Punkte (2 = 2, 1 = 1, 0 = 0; beide möglich). Vor dem Spiel werden die 6 Marker mit Namen aus der Kampagne beschriftet; ohne Kampagne mit sechs Namen aus den Briefings, Shoheis Name darf als Gedenkname dabei sein. |
 | S1 (2) | jede Figur bei den Namensmarkern | Anwesenheit schützen; CivEvac nur auf Wunsch des Markers (vor dem Spiel oder durch Ereignis markiert) | keiner | Alle 6 Namensmarker sind am Ende von Runde 3 auf dem Platz anwesend und unverletzt (beide möglich). |
 | S2 (2) | Spezialist an Wasserstation bzw. Lazarett (Hana oder gleichwertig) | kurze Aktion „prüfen/reparieren“ je Marker | WIP je Reparatur | Beide Marker zeigen am Ende von Runde 3 „funktioniert“ (beide möglich). |
@@ -566,23 +589,23 @@ Denis Konsole, Tanabe/Rin Tafel, Hana Lazarett/Wasser, Kenjiro Gäste, Akiko Iwa
 
 **Wirkung Roman/Folgeband:** Entscheidet Band 3: Siedler Bürger oder Bittsteller, Veteranen Zeugen oder Kapital, Reikos Akte Warnung oder Urteil, Mara Zeugin oder Verdächtige. Ausgang verändert die Welt.
 
-# Anhang: Marker und Zustandsblatt
+# Anhang: Marker und Spielstand
 
-Druckt die Marker aus oder ersetzt sie durch eure Token — sie zeigen Namen, Wasser, Ladung und Zustände, nie Menschen: Auto-Player und Zivilisten sind echte Figuren auf dem Tisch. Das Zustandsblatt führt ihr über alle fünf Missionen.
+Druckt die Marker aus oder ersetzt sie durch eure Token — sie zeigen Namen, Wasser, Ladung und Zustände, nie Menschen: Auto-Player und Zivilisten sind echte Figuren auf dem Tisch. Der Spielstand führt ihr über alle fünf Missionen.
 
 ![Marker](svg/marker.svg)
 
-![Zustandsblatt](svg/zustandsblatt.svg)
+![Spielstand](svg/zustandsblatt.svg)
 
 ## Wertung über die Kampagne
 
-Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Punkte**. Die Rechnung, damit niemand raten muss: Je Mission und Seite sind maximal 6 Primärpunkte + 4 Sekundärpunkte + 1 Classified-Punkt = **11 Punkte** möglich. Über fünf Missionen ergibt das 5 × 11 = **55 Punkte Kampagnen-Maximum je Seite**. Ohne Classified wären es 5 × 10 = 50 Punkte; die fünf Classified-Punkte zählen also mit und können die Kampagne entscheiden. Aber lest auch das Zustandsblatt laut vor: Alarm, Ruf, Schulden, Beziehungen, Belastung, Gedenkliste. Wer die meisten Punkte und die längste Gedenkliste hat, hat nicht gewonnen. Er hat nur gezählt.
+Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Punkte**. Die Rechnung, damit niemand raten muss: Je Mission und Seite sind maximal 6 Primärpunkte + 4 Sekundärpunkte + 1 Classified-Punkt = **11 Punkte** möglich. Über fünf Missionen ergibt das 5 × 11 = **55 Punkte Kampagnen-Maximum je Seite**. Ohne Classified wären es 5 × 10 = 50 Punkte; die fünf Classified-Punkte zählen also mit und können die Kampagne entscheiden. Aber lest auch der Spielstand laut vor: Alarm, Ruf, Schulden, Beziehungen, Belastung, Gedenkliste. Wer die meisten Punkte und die längste Gedenkliste hat, hat nicht gewonnen. Er hat nur gezählt.
 
 - **44–55 Punkte und Gedenkliste kurz:** Preis oder Samen. Die Welt ist verändert, die Menschen noch da, die Namen stehen auf der Liste.
 - **28–43 Punkte:** Vorschrift oder Preis. Etwas wurde gerettet, etwas verkauft, ein Name fehlt.
 - **Unter 28 Punkte oder Gedenkliste lang:** Asche droht. Spielt Band 3 mit den Folgen, nicht mit neuen Figuren ohne Namen.
 
-Und noch einmal ehrlich: **Kein Playtest, nicht balanciert.** Wenn eure Kampagne bei 20 oder bei 55 Punkten endet, sagt das etwas über eure Entscheidungen und vielleicht über unsere Vorteile und Alarmstufen. Notiert beides. Das Zustandsblatt ist ehrlicher als jede Balance-Behauptung.
+Und noch einmal ehrlich: **Kein Playtest, nicht balanciert.** Wenn eure Kampagne bei 20 oder bei 55 Punkten endet, sagt das etwas über eure Entscheidungen und vielleicht über unsere Vorteile und Alarmstufen. Notiert beides. Der Spielstand ist ehrlicher als jede Balance-Behauptung.
 
 ## Schlusswort
 

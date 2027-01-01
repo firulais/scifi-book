@@ -1,5 +1,25 @@
 # Akt 4: Sandtrap
 
+**Worum geht es?**
+
+Hauptfigur ist Rin Hoshino. Sie gehört zu den Shindenbutai, einer japanischen Kampfeinheit. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Rins Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
+
 ## 169
 
 Vor Sonnenaufgang lag Rins Karte auf einer Munitionskiste, beschwert mit einem Becher kalten Tees. Sie hatte das Wadi selbst gezeichnet: die Engstelle, den abgebrochenen Rand, den Seitenarm, in dem nach Regen Wasser stand und bei Trockenheit nur Salz. Tanabe beugte sich darüber.
@@ -134,7 +154,16 @@ Tanabes Stimme kam über Funk, ruhig wie ein Pinselstrich. „Niemand schießt a
 
 **Sandtrap** nannten die Ausbilder so eine Lage: keine Falle aus Draht, sondern Gelände, das selbst entschied. Sand fraß Räder, Hitze machte Zeit zur Waffe. Sie wartete, bis Menschen sich festfuhren und einander die Schuld gaben.
 
-*Kipppunkt – Sandtrap: Rin Hoshino (WIP 12) wirft einmal W20 ≤ WIP. Vorteil: +3 für ihre handgezeichnete Karte, +3, wenn Denis' Signaturfund über Funk geteilt wurde, höchstens +6; je Alarmstufe über 1 gilt −3. Erfolg: Ihr erkennt rechtzeitig, dass die Kamera nur auf eine Reaktion wartet, und gewinnt Zeit. Misserfolg: Alarmstufe +1, der Knoten meldet eure Position weiter. Der Wurf ändert nur die Lage, nie den Textweg.*
+```wurf
+Frage: Merkst du rechtzeitig, dass die Kamera auf euch lauert?
+Wer: Rin Hoshino
+Zahl: 12
+Vorteil: Du hast deine eigene Karte gezeichnet.
+Vorteil: Denis hat seinen Fund über Funk geteilt.
+Geschafft: Ihr gewinnt Zeit.
+Nicht geschafft: Eure Position wird weitergemeldet.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mit Rin und Daichi graben, bis der Wasserwagen wieder rollt. [Zeit −1; Beziehung: Daichi +1] → 176
 **[2]** Vor die Kamera treten und Wasser statt Waffen zeigen. [Ruf Siedler +1; Information: Kamera] → 177
@@ -614,13 +643,22 @@ Der falsche Konvoi fuhr auf der Talstraße, JSA-Markierungen wie geliehene Ehre.
 
 Mara Voss trat neben sie, Denis und Lina hinter ihr; Rin sah nur Schultern und Hände, keine Gedanken. Die bestellte Aufnahme brauchte eine Reaktion: Feuer, Flucht oder einen Toten mit falscher Flagge im Bild.
 
-*Kipppunkt – Falscher Konvoi: Akari Tanabe (WIP 13) oder Rin Hoshino (WIP 12) wirft einmal W20 ≤ WIP. Vorteil: +3 für Rins Karte mit dem Seitenarm, +3, wenn Reikos Meldung früh geteilt wurde, höchstens +6; je Alarmstufe über 1 gilt −3. Erfolg: Ihr gewinnt Zeit und erreicht das Tal, bevor die Siedler die Wagen umringen. Misserfolg: Alarmstufe +1, die Kamera bekommt ihre Reaktion. Der Wurf ändert nur die Lage, nie den Textweg.*
+```wurf
+Frage: Seid ihr im Tal, bevor die Siedler die Wagen umringen?
+Wer: Rin
+Zahl: 12
+Vorteil: Rins Karte zeigt den Seitenarm.
+Vorteil: Reikos Meldung wurde früh geteilt.
+Geschafft: Ihr kommt rechtzeitig an.
+Nicht geschafft: Die Kamera bekommt ihre Bilder.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mit Tanabe offen ins Tal fahren, ohne auf die Delegation zu warten. [Ruf O-12 +1; Zeit +1] → 200
 **[2]** Kenjiro die Meldung an Claire geben lassen, mit allen Namen. [Information: Protokoll; Ruf O-12 +1] → 201
 **[3]** Reiko auf der Anhöhe decken lassen und ihre Schuld nicht vergessen. [Beziehung: Reiko +1; Schuld: offen] → 202
 **[4]** Yuna die Ostanhöhe halten lassen, ohne auf fremde Helme zu schießen. [Beziehung: Yuna +1; Alarmstufe unverändert] → 203
-**[5]** Rin den Seitenarm zu Fuß nehmen, um die Siedler zu warnen. [Zeit +1; Verletzung: möglich] → 204
+**[5]** Rin den Seitenarm zu Fuß nehmen, um die Siedler zu warnen. [Zeit +1] → 204
 
 ## 200
 

@@ -1,8 +1,24 @@
 # Akt 3: Zwei Befehle
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Lage an Bord — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 3 umfasst die Abschnitte 113 bis 168.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 113
 
@@ -275,7 +291,7 @@ Mara musste wählen, wo sie prüfte, bevor aus Verdacht Gewalt wurde. Die Famili
 **[1]** Mit Carmen und Inés die Familien sichern und die schwere Tür prüfen. [Beziehung: Carmen/Inés +1; Alarmstufe −1] → 126
 **[2]** Zu Ilya und Anselm, den beiden Schützen, die nicht schießen wollen. [Information: Schusslinien; Beziehung: Anselm +1] → 127
 **[3]** Mit Miriam und Céleste in der Krankenstation Triage vorbereiten. [Information: Verletzte; Beziehung: Céleste +1] → 128
-**[4]** Pablo und Nadia begleiten, die jungen Leute, die zu laut lachen und zu schnell laufen. [Beziehung: Pablo/Nadia +1; Verletzung: Risiko] → 129
+**[4]** Pablo und Nadia begleiten, die jungen Leute, die zu laut lachen und zu schnell laufen. [Beziehung: Pablo/Nadia +1] → 129
 **[5]** Mit Rafael und Vera die Datenspur des toten Codes verfolgen. [Information: Saboteur; Zeit −1] → 130
 
 ## 126
@@ -402,7 +418,7 @@ Verletzte gab es, mit Namen, wie Miriam es verlangt hatte. Nadia Okafor, Verbren
 
 Mara musste wählen, wo ihre Hände zuerst gebraucht wurden. Jede Wahl war eine Gruppe, jede Gruppe eine Wahrheit.
 
-**[1]** Mit Lucia und Bruno den Korridor öffnen und Gruppe eins zur Rettung zwingen. [Beziehung: Lucia/Bruno +1; Verletzung: Rauch] → 132
+**[1]** Mit Lucia und Bruno den Korridor öffnen und Gruppe eins zur Rettung zwingen. [Beziehung: Lucia/Bruno +1; Verletzung: Lucia, Rumpf] → 132
 **[2]** Mit Tobias und Pablo die Familien evakuieren, Abbruch als Rettung. [Beziehung: Tobias/Pablo +1; Alarmstufe −1] → 133
 **[3]** Bei Miriam und Céleste triagieren, Namen statt Gruppen. [Beziehung: Miriam +1; Information: Verletzte] → 134
 **[4]** Mit Vera und Rafael den Sabotageort sichern, bevor Spuren verbrennen. [Information: Saboteur; Zeit −1] → 135
@@ -888,7 +904,16 @@ Dann brachte Vera, die aus Gruppe zwei herübergekommen war, eine flache Wanze i
 
 „Die Wanze erklärt die Sätze“, sagte Elena. „Den warmen Kaffee in Marios Kabine erklärt sie nicht. Das bleibt offen, und ich lasse mir von Tunguska keine Erklärung verkaufen.“
 
-**Kipppunkt — Denis Adeyemi, WIP 12:** W20 ≤ 12 +3 für Denis' Papierliste der Sätze +3 für Veras Fundort, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Die Aufnahme der Wanze bleibt intakt, Kholods Zahlung an Sandro Vey ist belegt, Alarmstufe −1. **Fehlschlag:** Die Wanze löscht sich beim Auslesen, Name und Wartungslog bleiben, aber Kholod wird gewarnt, Alarmstufe +1. Der Weg durch den Text ändert sich nicht, nur die Lage an Bord.
+```wurf
+Frage: Rettet Denis die Aufnahme der Wanze?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast die Papierliste von Denis.
+Vorteil: Vera hat den Fundort gezeigt.
+Geschafft: Kholods Zahlung ist damit bewiesen.
+Nicht geschafft: Die Wanze löscht sich, und Kholod ist gewarnt.
+Eintrag geschafft: Info+1
+```
 
 Sie musste wählen, wo sie die letzte Stunde verbrachte, bevor das Audit-Team andockte und aus Namen Akten machen wollte.
 

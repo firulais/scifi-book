@@ -1,6 +1,24 @@
 # Akt 4: Samen
 
-*Deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffiziell, eigener Text und eigene Figuren.*
+**Worum geht es?**
+
+Hauptfigur ist Sshae. Sie führt eine kleine Gruppe der Shasvastii an. Die Shasvastii sind ein außerirdisches Volk, das hier im Verborgenen lebt. Die EI ist die fremde Intelligenz, die den Shasvastii Befehle gibt. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Druck der EI, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Sshaes Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Ist der Druck der EI bei 2, ziehst du 3 ab. Bei 3 ziehst du 6 ab.
+- Geschafft: Der Druck sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 169
 
@@ -1110,8 +1128,6 @@ Ssaels Stimme ohne Körper schwieg. Kharvoks Druck blieb. Die EI zählte in Kont
 „Dann sehen wir es“, sagte Othae. „Sehen nur vorher. Löschen, zerstören, verhandeln — später. In dieser Reihenfolge.“
 
 Er legte die Hand auf den Beutel, in dem eine Phiole fehlte, und Ithil legte ihre Hand kurz daneben, wo ihr kleiner Samen lag. Was gerettet werden durfte, war entschieden. Was es kosten würde, nicht.
-
-*Missionslage: Ein W20 an dieser Stelle verändert nur Tarnung, EI-Druck, Samen oder Beziehungen der Anlage-Mission — Vorteile geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Er entscheidet nicht, welchen Weg der Roman nimmt; das tun die, die tragen.*
 
 **[1]** Othae entscheidet, welcher Samen bei der Zelle bleibt und welcher geht. Zustand: *Samen / Othae*. → 218
 

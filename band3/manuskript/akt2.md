@@ -1,8 +1,24 @@
 # Akt 2: Mario
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Lage an Bord — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 2 umfasst die Abschnitte 57 bis 112.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 57
 
@@ -36,7 +52,7 @@ Elena stellte einen Becher vor Mara, ohne zu fragen, ob sie Kaffee wollte. Er wa
 **[2]** Mit Lucia in der Corregidor-Messe die vierzehn Namen laut lesen. [Beziehung: Lucia; Ruf an Bord] → 59
 **[3]** Tobias in die Bakunin-Kapelle folgen und seinen Abbruch-Befehl hören. [Beziehung: Tobias; Information: Glaube] → 60
 **[4]** Ruth Kaminski aufsuchen, die allein in Gruppe 3 steht. [Information: Mario; Beziehung: Ruth] → 61
-**[5]** Denis und Rafael „Nulo“ Ibáñez die Tunguska-Konten nebeneinanderlegen lassen. [Kipppunkt: Denis, WIP 12; Information: Schulden] → 62
+**[5]** Denis und Rafael „Nulo“ Ibáñez die Tunguska-Konten nebeneinanderlegen lassen. [Information: Schulden] → 62
 
 ## 58
 
@@ -139,7 +155,14 @@ Nulo sah auf seine Hände. „Wenn ich es wüsste, würde ich es sagen. Wenn ich
 
 Denis schrieb es auf. *Jemand an Bord. Zugriff. Nacht.* Und darunter, nach einem Moment: *Nulo hat Angst.*
 
-> **Kipppunkt — W20: Denis Adeyemi, WIP 12.** Wirf W20 ≤ 12, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Denis und Nulo gleichen Papier und Daten ab, ohne eine Spur zu hinterlassen; die Zugriffszeit steht fest, Alarmstufe bleibt. **Fehlschlag:** Die Abfrage löst eine stille Markierung im Tunguska-Konto aus, Alarmstufe +1, und Kholod weiß, dass jemand seine Bücher liest. Der Weg ändert sich nicht.
+```wurf
+Frage: Gleichen Denis und Nulo Papier und Daten ab, ohne Spur?
+Wer: Denis
+Zahl: 12
+Geschafft: Ihr wisst jetzt, wann der Zugriff passiert ist.
+Nicht geschafft: Jemand liest mit: Kholod weiß, dass ihr sucht.
+Eintrag geschafft: Info+1
+```
 
 **[Weiter → 63]**
 
@@ -299,7 +322,7 @@ Miriam war eine **Reverend Healer**, eine von Bakunins Heilerinnen und Seelsorge
 Die Verbindung endete. Man hörte Noas Atem. Elena stellte den Topf auf den Tisch, als wäre Essen eine Antwort auf Bilanz.
 
 **[1]** Yara und Noa in die Küche begleiten und den Silk-Preis laut aussprechen lassen. [Beziehung: Yara; Schuld: Noa] → 70
-**[2]** Nulo die Tunguska-Konten öffnen lassen, Denis mit Papier daneben. [Kipppunkt: Rafael „Nulo“ Ibáñez, WIP 13; Information: Konten] → 71
+**[2]** Nulo die Tunguska-Konten öffnen lassen, Denis mit Papier daneben. [Information: Konten] → 71
 **[3]** Miriam Kade, Reverend Healer, in der Krankenstation nach Marios letzter Behandlung fragen. [Beziehung: Miriam; Information: Mario] → 72
 **[4]** Céleste Arnaud, Reverend Moira, herausfordern, was sie über die Liste weiß. [Beziehung: Céleste; Ruf] → 73
 **[5]** Pablo Reyes und Inés Duarte auf Wache begleiten und ihre Angst hören. [Beziehung: Pablo, Inés] → 74
@@ -345,7 +368,14 @@ Sie arbeiteten schweigend, bis die Zahlen anfingen, Gesichter zu bekommen. Mario
 
 Denis schrieb in sein Buch: *Nulos Signatur. Kopiert? Er hat Angst, Vera zu verlieren, nicht Geld.* Dann zeigte er es Nulo. Nulo las es und nickte, als wäre Papier zum ersten Mal ehrlicher als Daten.
 
-> **Kipppunkt — W20: Rafael „Nulo“ Ibáñez, WIP 13.** Wirf W20 ≤ 13, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Nulo liest die Konten, ohne seine kopierte Signatur zu berühren; ihr erfahrt die Zugriffszeiten, Alarmstufe bleibt. **Fehlschlag:** Ein Protokoll springt an, Alarmstufe +1, und wer die Signatur kopiert hat, weiß jetzt, dass ihr es wisst. Der Weg ändert sich nicht.
+```wurf
+Frage: Liest Nulo die Konten, ohne seine kopierte Signatur zu berühren?
+Wer: Rafael
+Zahl: 13
+Geschafft: Ihr erfahrt die Zugriffszeiten.
+Nicht geschafft: Ein Protokoll schlägt an.
+Eintrag geschafft: Info+1
+```
 
 **[Weiter → 75]**
 
@@ -564,8 +594,8 @@ Elena stellte einen warmen Becher auf Marios Stuhl. „Für den Fall“, sagte s
 
 Ruth stand an der Tür, allein, wach. Anselm wartete. Vera war ein Schatten. Nulo sah auf Bildschirme, die nichts zeigten. Irgendwo an Bord war ein Mensch, der Kholod Sätze verkaufte, und irgendwo war eine herausgerissene Seite, die sagte, wer fehlte.
 
-**[1]** Mit Denis' Papierkarte die Lagerebene durchsuchen, Bett für Bett. [Kipppunkt: Mara Voss, WIP 12; Information: Verstecke] → 82
-**[2]** Mit Nulos Datenkarte die Systeme prüfen, wo Mario nicht sein sollte. [Kipppunkt: Rafael „Nulo“ Ibáñez, WIP 13; Information: Zugriffe] → 83
+**[1]** Mit Denis' Papierkarte die Lagerebene durchsuchen, Bett für Bett. [Information: Verstecke] → 82
+**[2]** Mit Nulos Datenkarte die Systeme prüfen, wo Mario nicht sein sollte. [Information: Zugriffe] → 83
 **[3]** Lucia und Tobias gemeinsam in Marios Kabine schicken, ohne Mara. [Beziehung: Lucia, Tobias; Information: Kabine] → 84
 **[4]** Elena in der Küche lassen und ihr zuhören, statt zu suchen. [Beziehung: Elena; Information: Ehe] → 85
 **[5]** Mara ruft Tomas an und sagt ihm die Wahrheit über den Preis von Nein. [Schuld: Tomas; Beziehung] → 86
@@ -588,7 +618,13 @@ Denis schrieb: *Arbeitsjacke, Knopf fehlt. Route. Bett für Namenlose.* Dann, na
 
 In der Ecke stand ein warmer Becher. Nicht Elenas. Ein anderer, noch warm, der Kaffee stark und ohne Zucker, wie Mario ihn trank. Jemand war hier gewesen. Vor Kurzem. Jemand, der Marios Verstecke kannte und seinen Kaffee trank, während alle suchten.
 
-> **Kipppunkt — W20: Mara Voss, WIP 12.** Wirf W20 ≤ 12, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Ihr durchsucht die Lagerebene, ohne die Betten der Namenlosen zu verraten; die Spur bleibt warm, Alarmstufe bleibt. **Fehlschlag:** Ein Kind wacht auf und schreit, die Ebene wird laut, Alarmstufe +1, und wer hier Kaffee trank, hört euch kommen. Der Weg ändert sich nicht.
+```wurf
+Frage: Durchsucht ihr das Lager, ohne jemanden zu wecken?
+Wer: Mara
+Zahl: 12
+Geschafft: Die Spur bleibt frisch.
+Nicht geschafft: Ein Kind wacht auf und schreit.
+```
 
 **[Weiter → 87]**
 
@@ -612,7 +648,14 @@ Auf einem Bildschirm erschien eine Nachricht ohne Absender, kurz, in Marios Art,
 
 „Oder jemand, der Mario kennt und uns Hoffnung verkauft“, sagte Nulo. „Hoffnung ist auch eine Ware. Tunguska handelt damit, wenn Schulden nicht reichen.“
 
-> **Kipppunkt — W20: Rafael „Nulo“ Ibáñez, WIP 13.** Wirf W20 ≤ 13, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Nulo liest die Zugriffe, ohne eine neue Spur zu legen; ihr wisst, dass nur die Ränder der Akten gelesen wurden, Alarmstufe bleibt. **Fehlschlag:** Das System markiert seine kopierte Signatur ein zweites Mal, Alarmstufe +1, und der Verkäufer weiß, dass ihr in den Protokollen wart. Der Weg ändert sich nicht.
+```wurf
+Frage: Liest Nulo die Zugriffe, ohne eine neue Spur zu legen?
+Wer: Rafael
+Zahl: 13
+Geschafft: Ihr wisst, dass nur die Ränder der Akten gelesen wurden.
+Nicht geschafft: Der Verkäufer weiß, dass ihr in den Protokollen wart.
+Eintrag geschafft: Info+1
+```
 
 
 **[Weiter → 87]**
@@ -697,7 +740,7 @@ Ruth stand an der Tür. „Er wollte nie Trooper sein. Er wollte Betten machen. 
 Elena nahm die Seite und faltete sie, einmal, exakt, wie Tanabe eine Rede gefaltet hatte in einem anderen Leben. „Er kommt nach Hause, um sich zu erklären. Oder er bleibt weg und ich erkläre ihn. Beides wird wehtun.“
 
 **[1]** Beatriz die Seite zeigen und ihre Antwort hören. [Beziehung: Tochter; Information: Mario] → 88
-**[2]** Denis' Papier gegen Nulos Daten stellen: Wer kannte die Seite? [Kipppunkt: Denis Adeyemi, WIP 12; Information: Leck] → 89
+**[2]** Denis' Papier gegen Nulos Daten stellen: Wer kannte die Seite? [Information: Leck] → 89
 **[3]** Yara den Silk-Vertrag für Noa vorlegen, den Mario angezahlt hatte. [Schuld: Noa; Beziehung: Yara] → 90
 **[4]** Alba den getrockneten Apfel geben, den Mario ihr versprochen hatte. [Beziehung: Carmen, Alba; Herz] → 91
 **[5]** Ilya und Ruth als Scharfschützen nebeneinanderstellen und schweigen lassen. [Beziehung: Ilya, Ruth; Information: Routen] → 92
@@ -735,7 +778,14 @@ Nulo zeigte Zugriffe, Zeiten, kopierte Signaturen. „Es ist nicht eine Person m
 
 Mara sah die beiden Karten an, Papier und Daten, und verstand, dass Mario das gewusst hatte: Zwei Lieutenants, weil einer allein gekauft werden konnte. Vierzehn Menschen, weil einer allein verkauft werden konnte. Eine fünfzehnte Person gestrichen, weil er sich selbst nicht traute.
 
-> **Kipppunkt — W20: Denis Adeyemi, WIP 12.** Wirf W20 ≤ 12, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Papier und Daten decken sich; die Liste der verkauften Sätze ist vollständig, Alarmstufe bleibt. **Fehlschlag:** Eine Zeit in den Protokollen widerspricht Denis' Buch, Alarmstufe +1, und ihr verdächtigt eine Stunde lang die Falschen. Der Weg ändert sich nicht.
+```wurf
+Frage: Passen Papier und Daten zusammen?
+Wer: Denis
+Zahl: 12
+Geschafft: Die Liste der verkauften Einträge ist vollständig.
+Nicht geschafft: Eine Uhrzeit passt nicht, und ihr verdächtigt die Falschen.
+Eintrag geschafft: Info+1
+```
 
 **[Weiter → 93]**
 
@@ -920,10 +970,10 @@ Eine Nachricht ohne Absender erschien auf allen Comlogs: *Füttert die Kinder. Z
 
 Solana Reyes stand in der Tür, Kapitänin, Tante, Richterin. „Morgen dockt das Audit an. Heute Nacht entscheidet ihr, ob ihr Familie seid oder Akten. Ich öffne keine Tür für Kholod, bis ihr es sagt. Das ist mein Schiff. Das ist meine Schuld. Das ist mein Befehl.“
 
-**[1]** Marios Kabine Bett für Bett durchsuchen, mit Elena. [Kipppunkt: Mara Voss, WIP 12; Information: Kabine] → 100
+**[1]** Marios Kabine Bett für Bett durchsuchen, mit Elena. [Information: Kabine] → 100
 **[2]** Elena fragen, wer Marios Kaffee so machen konnte wie er. [Beziehung: Elena; Information: Verkäufer] → 101
 **[3]** Ruth die Wahrheit über ihre alte Augen und den Verkäufer sagen lassen. [Beziehung: Ruth; Information: Leck] → 102
-**[4]** Nulo die Protokolle öffnen lassen, Denis schreibt jeden Satz auf. [Kipppunkt: Rafael „Nulo“ Ibáñez, WIP 13; Information: Protokolle] → 103
+**[4]** Nulo die Protokolle öffnen lassen, Denis schreibt jeden Satz auf. [Information: Protokolle] → 103
 **[5]** Lucia und Tobias einen gemeinsamen Befehl geben lassen, zum ersten Mal. [Beziehung: Lucia, Tobias; Ruf] → 104
 
 ## 100
@@ -940,7 +990,14 @@ Unter dem Bett, in einer Kiste mit Decken, lag eine Uniform ohne Rang, unbewaffn
 
 Elena faltete die Uniform wieder, exakt. „Er kommt nach Hause, um sie anzuziehen oder zu verbrennen. Beides entscheide ich mit ihm, nicht Kholod.“
 
-> **Kipppunkt — W20: Mara Voss, WIP 12.** Wirf W20 ≤ 12, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Die Kabine gibt ihre Spuren her, ohne dass Elena etwas zerreißt, das sie später bereut; Alarmstufe bleibt. **Fehlschlag:** Ein Alarmfaden an der Kiste meldet die Öffnung an ein fremdes Protokoll, Alarmstufe +1. Der Weg ändert sich nicht.
+```wurf
+Frage: Untersucht ihr die Kabine, ohne etwas zu zerstören?
+Wer: Mara
+Zahl: 12
+Geschafft: Ihr findet die Spuren.
+Nicht geschafft: Ein versteckter Faden an der Kiste meldet die Öffnung.
+Eintrag geschafft: Info+1
+```
 
 
 **[Weiter → 105]**
@@ -996,7 +1053,13 @@ Denis schrieb: *Verkäufer = Angst + Schuld + Liebe? Nicht Gier.* Dann, darunter
 
 Nulo löschte nichts. Das war neu. „Papier“, sagte er, „lügt langsamer. Daten auch, wenn man sie nicht löscht. Ich lerne.“
 
-> **Kipppunkt — W20: Rafael „Nulo“ Ibáñez, WIP 13.** Wirf W20 ≤ 13, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Die Protokolle bleiben vollständig lesbar, Alarmstufe bleibt. **Fehlschlag:** Eine Löschroutine frisst die älteste Zugriffszeit, Alarmstufe +1, und eine Frage bleibt offen, die Kholod füllen wird. Der Weg ändert sich nicht.
+```wurf
+Frage: Rettet Nulo die Protokolle vor der Löschung?
+Wer: Rafael
+Zahl: 13
+Geschafft: Alles bleibt lesbar.
+Nicht geschafft: Die älteste Zugriffszeit ist gelöscht.
+```
 
 
 **[Weiter → 105]**
@@ -1042,7 +1105,7 @@ Elena stellte zweiundzwanzig Eier hin, gezählt. „Esst. Wer nicht isst, wird f
 Diesmal lachte Nadia echt, Carmen fluchte liebevoll, Pablo stand gerade, und Mara wusste, dass der Tag schwer werden würde und schön, aber mit Preis.
 
 **[1]** Mit Elena die zweiundzwanzig Eier austeilen und Marios Stuhl leer lassen. [Beziehung: Elena; Herz] → 106
-**[2]** Denis' Papierbuch und Nulos Daten zu einer einzigen Liste der Sätze verbinden. [Kipppunkt: Denis Adeyemi, WIP 12; Information: Verkäufer] → 107
+**[2]** Denis' Papierbuch und Nulos Daten zu einer einzigen Liste der Sätze verbinden. [Information: Verkäufer] → 107
 **[3]** Yara und Noa fragen, ob der Silk-Preis heute gezahlt, gelöscht oder gestohlen wird. [Schuld: Noa; Beziehung: Yara] → 108
 **[4]** Lucia die vierzehn als Familie führen lassen, nicht als Team. [Beziehung: Lucia; Ruf an Bord] → 109
 **[5]** Tobias den Abbruch-Befehl laut aussprechen lassen, vor allen. [Beziehung: Tobias; Information: Befehl] → 110
@@ -1075,7 +1138,13 @@ Lucia stand. „Wir füttern ihn nicht. Wir essen. Wer verkauft, soll aufstehen 
 
 Niemand stand auf. Die Nachricht wurde nicht gesendet. Oder sie wurde gesendet und Nulo sah es nicht. Das war die Unsicherheit, mit der sie in das Audit gehen würden: Mario gestrichen, Verkäufer unbekannt, Familie am Tisch.
 
-> **Kipppunkt — W20: Denis Adeyemi, WIP 12.** Wirf W20 ≤ 12, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Die gemeinsame Liste ist lückenlos; was laut gelesen wurde, kann Kholod nicht mehr heimlich benutzen, Alarmstufe bleibt. **Fehlschlag:** Ein Satz fehlt in Denis' Buch, Alarmstufe +1, und genau den wird Kholod vorlesen. Der Weg ändert sich nicht.
+```wurf
+Frage: Wird eure gemeinsame Liste lückenlos?
+Wer: Denis
+Zahl: 12
+Geschafft: Kholod kann nichts mehr heimlich benutzen.
+Nicht geschafft: Ein Eintrag fehlt, und genau den wird Kholod vorlesen.
+```
 
 **[Weiter → 111]**
 

@@ -1,8 +1,24 @@
 # Akt 1: Der warme Container
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Mara: WIP 12); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe ist eine Zahl und beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3 auf den Wurf.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 1 umfasst die Abschnitte 1 bis 56.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 1
 
@@ -340,7 +356,16 @@ Was Mara nicht wusste: Über den Stapeln, reglos im Regen, lagen Beobachter, die
 
 „Zwölf Minuten. Wenn niemand Alarm schlägt. Wenn ALEPH weiter wegsieht. Wenn der Regen uns deckt.“ Denis sah auf sein Deck. „Viele Wenns, Mara. Das ist kein Plan, das ist ein Gebet mit Zahlen.“
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob die Runde ausbleibt. Vorteile: Gespräche und Informationen (+3 je Vorteil, höchstens +6). Die Alarmstufe beginnt bei 1; je Alarmstufe über 1 gilt −3. Gelungen: Zeit +1. Misslungen: Alarmstufe +1. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Bleibt die Wachrunde aus?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast mit jemandem gesprochen, der helfen kann.
+Vorteil: Du hast eine nützliche Information.
+Geschafft: Niemand kommt. Du gewinnst Zeit.
+Nicht geschafft: Die Wachen werden aufmerksam.
+Eintrag geschafft: Zeit+1
+```
 
 Lina hielt das kleine Holzboot fest, das sie am Container aus einer Pfütze gefischt hatte, nass und ganz, und sah Mara an. „Leutnant, wenn da ein Kind ist —“
 
@@ -634,7 +659,17 @@ Die Frage hing zwischen ihnen wie ein Messer, das beide sahen. Mara dachte an di
 
 Denis sah weg. Lina hielt den Atem an. Rui flüsterte ein Gebet oder eine Rechnung, man hörte keinen Unterschied.
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob Ibarra Zeit gibt. Vorteile: Ein ehrliches Gespräch, Ruis Name oder Denis' Daten (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, Ruf +1. Misslungen: Alarmstufe +1, Ibarra kommt selbst. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Gibt dir dein Vorgesetzter Ibarra mehr Zeit?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast ehrlich mit jemandem gesprochen.
+Vorteil: Du kennst Ruis Namen.
+Vorteil: Du hast die Daten von Denis.
+Geschafft: Du gewinnst Zeit, und man vertraut dir mehr.
+Nicht geschafft: Ibarra kommt selbst.
+Eintrag geschafft: Zeit+1; Ruf:PanOceania+1
+```
 
 „Geben Sie mir zwanzig Minuten“, sagte Mara. „Dann bekommen Sie eine Antwort, die stimmt.“
 
@@ -898,7 +933,17 @@ Yara saß auf der Decke, Noa halb in ihrem Schoß, der Behälter summend daneben
 
 „Er wird schwächer“, sagte Yara. „Seht ihr? Die Lippen. So war es auf dem Schiff, bevor —“ Sie brach ab und legte die Stirn an Noas Haar. „Ich brauche den Arzt. Jetzt. Nicht in zwanzig Minuten, wenn dein Hauptmann kommt und entscheidet, was für Menschen ihr seid.“
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob Noa stabil bleibt, bis sie sich bewegen. Vorteile: Ruis Weg, Denis' Daten oder Yaras Vertrauen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Noa wird schwächer, Alarmstufe +1. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Bleibt Noa stabil, bis ihr aufbrechen könnt?
+Wer: Mara
+Zahl: 12
+Vorteil: Rui zeigt euch den Weg.
+Vorteil: Du hast die Daten von Denis.
+Vorteil: Yara vertraut dir.
+Geschafft: Noa hält durch. Du gewinnst Zeit.
+Nicht geschafft: Noa wird schwächer.
+Eintrag geschafft: Zeit+1
+```
 
 Mara spürte die Uhr wie eine Hand im Nacken. Ibarra kam. Die Wache drehte ihre Runde. ALEPH schwieg oder sah weg.
 
@@ -1190,7 +1235,18 @@ Noa atmete. Der Behälter summte. Yara stand aufrecht, obwohl ihre Beine zittert
 
 Ibarra trat aus dem Schatten der Stapel. Er sah Mara an, dann Yara, dann das Kind. „Letzte Chance, Leutnant. Du kannst noch melden. Transport, Formulare, sauberer Raum. Oder du gehst weiter und trägst es.“
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob die Straße frei bleibt. Vorteile: Ruis Weg, Denis' gelöschte Kameras, Ibarras Zeugenschaft oder fremde Hilfe im Dunkeln (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1. Misslungen: Alarmstufe +1, jemand hat sie gesehen. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Bleibt die Straße frei?
+Wer: Mara
+Zahl: 12
+Vorteil: Rui zeigt euch den Weg.
+Vorteil: Denis hat die Kameras gelöscht.
+Vorteil: Ibarra kann alles bezeugen.
+Vorteil: Jemand Fremdes hilft euch im Dunkeln.
+Geschafft: Ihr kommt schnell durch.
+Nicht geschafft: Jemand hat euch gesehen.
+Eintrag geschafft: Zeit+1
+```
 
 „Sie wussten mehr, als Sie gesagt haben“, sagte Mara. „Von Anfang an.“
 

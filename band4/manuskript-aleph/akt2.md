@@ -1,8 +1,24 @@
 # Akt 2: Die enge Tür
 
-*Band 4 — No Orders, ALEPH-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Sela Armitage 13, Mara 12, Denis 12, Lina 12); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 2 umfasst die Abschnitte 57 bis 112.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
 
 ## 57
 
@@ -44,7 +60,15 @@ Ein **Cube** — für alle, die es noch nie erklärt bekommen hatten — war das
 
 „Versperrt. Von außen. Mit einer Kette, die neu ist. Sela — jemand wollte, dass diese Klinik heute Nacht voll bleibt und langsam unter Wasser gerät. Oder jemand wollte, dass sie als geräumt gilt, während sie es nicht ist. Beides ist dieselbe Handschrift.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Kian Werkzeugspuren und ein Stück Kette als Beweis sichert, bevor das Wasser sie nimmt. Vorteil +3, weil Kian die geschnittene Leitung gefunden hat (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Information: Beweis gesichert. Misslungen: Alarmstufe +1, das Wasser nimmt die Spuren, und nur Kians Wort bleibt. Der Weg bleibt derselbe — der Beweis nicht.*
+```wurf
+Frage: Sichert Kian die Beweise, bevor das Wasser sie nimmt?
+Wer: Sela
+Zahl: 13
+Vorteil: Kian hat die durchgeschnittene Leitung gefunden.
+Geschafft: Der Beweis ist gesichert.
+Nicht geschafft: Das Wasser nimmt die Spuren.
+Eintrag geschafft: Info+1
+```
 
 **[Weiter → 63]**
 
@@ -160,7 +184,15 @@ Die Schranktür ging auf. Caio, sieben Jahre, nass, mit einem Verband um den Arm
 
 „Nicht loslassen“, versprach Mara. „Auch nicht, wenn es laut wird.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Caio ruhig mitgeht und Carla aufhört zu schreien. Vorteil +3, weil Mara ohne Rüstung gekommen ist und Caio Hände sieht, keine Maschine (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, die Klinik beruhigt sich. Misslungen: Alarmstufe +1, draußen fällt ein Schuss, Caio reißt sich los und rennt ins tiefe Wasser — Mara fängt ihn, aber die Angst ist zurück. Der Weg bleibt derselbe — die Angst nicht.*
+```wurf
+Frage: Geht Caio ruhig mit?
+Wer: Sela
+Zahl: 13
+Vorteil: Mara ist ohne Rüstung gekommen.
+Geschafft: Die Klinik beruhigt sich.
+Nicht geschafft: Draußen fällt ein Schuss, und Caio rennt ins Wasser. Mara holt ihn zurück.
+Eintrag geschafft: Zeit+1
+```
 
 **[Weiter → 69]**
 
@@ -352,7 +384,16 @@ Mara lief durch das Wasser zur Rüstung, stieg ein, und die Brustplatte schloss 
 
 Das Feuer begann. Porto Azul, das an diesem Tag schon einen Kai verloren und eine Klinik gerettet hatte, bekam seine zweite Schlacht — kleiner, dunkler und ehrlicher als die erste, weil alle wussten, worum es ging: Namen in einem Schrank, eine Liste, die log, und eine Tür, die für Menschen gebaut war.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob die Klinik die Nacht hält, ohne dass ein Kind stirbt. Vorteile: Kians Meldung (+3), DAK-7 in der Tür (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, kein weiteres Grab. Misslungen: Alarmstufe +1, ein Verwundeter mehr, dessen Name gesagt werden muss. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Übersteht die Klinik die Nacht?
+Wer: Sela
+Zahl: 13
+Vorteil: Du hast Kians Meldung.
+Vorteil: DAK-7 steht in der Tür.
+Geschafft: Kein Kind stirbt.
+Nicht geschafft: Es gibt einen Verwundeten mehr.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Die Tür mit DAK-7 halten, während Lina die Kinder herausbringt. [Gefahr: DAK-7; Beziehung: Lina +1] → 76
 **[2]** Mit Mara in der Rüstung die Gasse blockieren und die Fahrzeuge zum Stehen zwingen. [Beziehung: Mara +1; Alarmstufe steigt] → 77
@@ -394,7 +435,16 @@ Das erste Fahrzeug drehte ab und nahm die Gasse rückwärts, Scheinwerfer aus, e
 
 „Nuno. Nuno Carvalho. Und der, der mir die Liste gab, heißt —“ Er sah zu Milo, der näher kam, und verstummte, als hätte jemand einen Schalter umgelegt. Sela sah es. Milo sah, dass sie es sah. Zwischen ihnen stand ein Name, den niemand aussprach, und er war schwerer als die Rüstung.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Nuno Carvalho den Namen ausspricht, bevor die Angst ihn schließt. Vorteile: Kians Ruhe (+3), Tiago Mendes' Schulden als Spur (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information: Mittelsmann. Misslungen: Alarmstufe +1, der Name bleibt unausgesprochen. Der Weg bleibt derselbe — die Wahrheit nicht.*
+```wurf
+Frage: Sagt Nuno Carvalho den Namen, bevor die Angst ihn verstummen lässt?
+Wer: Sela
+Zahl: 13
+Vorteil: Kian bleibt ruhig.
+Vorteil: Du hast die Spur der Schulden von Tiago Mendes.
+Geschafft: Du kennst den Vermittler.
+Nicht geschafft: Er schweigt.
+Eintrag geschafft: Info+1
+```
 
 **[Weiter → 81]**
 
@@ -654,7 +704,16 @@ Milo seufzte, wie Devas seufzen, wenn ein Satz, den sie als Waffe gebaut haben, 
 
 „Dann stehen wir mit Namen darin“, sagte Sela und tippte die Toten in den Anhang, einen nach dem anderen. „Das gilt auch für uns.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob die Liste des Transports vollständig ist und die Namen stimmen, bevor die Räder sich drehen. Vorteile: Denis' Buch (+3), Selins Siegel (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert, Zeit +1. Misslungen: Alarmstufe +1, eine Zeile fehlt oder lügt, und Sela muss fahren, ohne es beweisen zu können. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Ist die Liste für den Transport vollständig und richtig?
+Wer: Sela
+Zahl: 13
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Selin hat die Liste bestätigt.
+Geschafft: Alle Namen stimmen.
+Nicht geschafft: Eine Zeile fehlt oder ist falsch.
+Eintrag geschafft: Info+1; Zeit+1
+```
 
 **[1]** Mit Mara als Zeugin fahren, linke Seite, wie am Kai und an der Klinik. [Beziehung: Mara +1] → 94
 **[2]** Lina die engen Stellen der Straße abgehen lassen, bevor der Transport fährt. [Beziehung: Lina; Information: Straße] → 95
@@ -738,7 +797,16 @@ Denis las Namen über Funk, leise und genau. Lina bewegte sich in Maras Schatten
 
 Dann, an einer Brücke mit schmalem Geländer, wo das Wasser hoch stand und die Straße eng wurde, hielt der Transport, weil Zivilisten am Rand warteten und ein alter Mann seine Hand gehalten bekommen wollte, wenn die Behälter vorbeifuhren. Paulo, wie der Hausmeister. Er sagte, alte Männer in Porto Azul hoben alles auf, auch Angst.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Lina die Zivilisten an der Brücke ruhig durch die enge Stelle bringt. Vorteile: Maras Linie (+3), Denis' Namen (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, kein Mensch als Zahl am Rand. Misslungen: Alarmstufe +1, Panik an der Brücke, aber Lina geht trotzdem — nur der Preis ändert sich, nicht der Weg.*
+```wurf
+Frage: Bringt Lina die Menschen ruhig über die Brücke?
+Wer: Sela
+Zahl: 13
+Vorteil: Maras Leute sichern euch.
+Vorteil: Denis hat die Namen.
+Geschafft: Alle kommen durch.
+Nicht geschafft: Auf der Brücke bricht Panik aus.
+Eintrag geschafft: Zeit+1
+```
 
 Sela musste entscheiden, wie diese Fahrt weiterging: mit einem Befehl, einem Zuhören, einem Namen — oder mit dem Eingeständnis, dass eine Straße auch eine Tür war.
 
@@ -822,7 +890,16 @@ Lina wartete auf Junes Antwort. Denis trug das Buch. Selin trug die Namen der Pa
 
 Der nächste Befehl würde kommen. Er kam immer. Diesmal roch er nach Evakuierungslinie, Verwundeten, einem Cube, der gesichert werden sollte, und einer Entscheidung, die man nicht mit Halten allein lösen konnte.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Sela die Spur der Liste sichert, bevor die Nacht sie nimmt. Vorteile: Denis' Buch (+3), Kians Fotos (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert. Misslungen: Alarmstufe +1, jemand bemerkt den Zugriff. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Sicherst du die Spur der Liste noch in dieser Nacht?
+Wer: Sela
+Zahl: 13
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Du hast Kians Fotos.
+Geschafft: Die Spur ist gesichert.
+Nicht geschafft: Jemand bemerkt deinen Zugriff.
+Eintrag geschafft: Info+1
+```
 
 **[1]** Links von Mara in die Nacht fahren, sichtbar, wie es der Handel verlangt. [Beziehung: Mara +1] → 106
 **[2]** Lina und Junes ausbleibende Antwort: warten wie ein Mensch. [Beziehung: Lina] → 107

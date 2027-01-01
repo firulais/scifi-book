@@ -1,10 +1,24 @@
 # Akt 3: Die alten Narben
 
-*Band 2 „No Return Address“ — Gegenseite Shindenbutai. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten in Missionslage wird ein W20 geworfen. Er verändert Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. W20 ≤ WIP; jeder Vorteil +3, höchstens +6; je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Rin Hoshino. Sie gehört zu den Shindenbutai, einer japanischen Kampfeinheit. Akt 3 umfasst die Abschnitte 113 bis 168.
 
-> **Notizblatt:** Die Alarmstufe startet bei 1. Notiere nur, was deine Wahl in eckigen Klammern auslöst: Beziehung, Ruf, Information, Schuld, Erinnerung, Zeit, Verletzung, Kipppunkt und neue Alarmstufe.
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Rins Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 113
 
@@ -380,14 +394,22 @@ Der Sturm kam schnell. Erst wurde das Licht gelb, dann der Wind heiß, dann riss
 
 Reikos Frist lief weiter, auch im Sturm. Rin sah sie am Container stehen, Akte unter dem Arm, und für einen Moment hasste sie die Akte mehr als den Wind. Dann rief Reiko selbst Befehle, klar und ohne Papier, und der Hass musste warten, wie alle hier warteten, die nicht bluteten.
 
-> **Kipppunkt — W20: Rin Hoshino, WIP 12. Wirf W20 ≤ 12, +3 je Vorteil höchstens +6, −3 je Alarmstufe über 1. Gelungen: Rin findet im Staub den sichersten Weg zwischen Leitung und Wagen, Alarmstufe bleibt 1, Information: Sturmweg. Misslungen: Sand und ein rutschender Kanister verletzen sie leicht, Verletzung: Hand, Alarmstufe +1; die Verwundeten werden trotzdem geborgen. Weg ändert sich nicht.**
+```wurf
+Frage: Findet Rin den sichersten Weg durch den Staub?
+Wer: Rin Hoshino
+Zahl: 12
+Geschafft: Du kennst jetzt den Weg durch den Sturm.
+Nicht geschafft: Ein rutschender Kanister verletzt Rin an der Hand.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Verl:Rin,Arm
+```
 
 „Wo sind deine Hände am nötigsten?“, fragte Mara im Vorbeilaufen, schon mit Blut an den Ärmeln, das nicht ihres war.
 
 Rin musste wählen, und jede Wahl ließ anderswo jemanden warten.
 
 **[1]** Bei Hana triagieren und ihre Entscheidungen mittragen. [Beziehung: Hana +1; Schuld: Triage] → 132
-**[2]** Mit Yuna Verwundete tragen, bis die Arme versagen. [Beziehung: Yuna +1; Verletzung: Erschöpfung] → 133
+**[2]** Mit Yuna Verwundete tragen, bis die Arme versagen. [Beziehung: Yuna +1] → 133
 **[3]** Daichi und seine Senku an den Rohren sichern. [Beziehung: Daichi +1; Ruf Shindenbutai +1] → 134
 **[4]** Am Funk mit Denis und Hana rationieren, was es nicht gibt. [Information: Vorräte; Beziehung: Denis +1] → 135
 **[5]** Mit Lina die Zufahrt für Siedler und Wagen freihalten. [Beziehung: Lina +1; Ruf Siedler +1] → 136
@@ -804,7 +826,15 @@ Tanabe entschied, bevor Reiko antworten konnte, und ihre Stimme trug über den K
 
 Akiko legte die Hand auf Shoheis Arm, Sora buchstabierte leise den Anfang seines Namens, und der Kreis löste sich in Stimmen, Tee, Erleichterung und die Arbeit, die wartete. Shohei sah Rin an und nickte zum Sack, einmal, als sage er: Weiter tragen. Noch nicht zustellen. Erst verstehen.
 
-> **Kipppunkt — W20: Yuna Kisaragi, WIP 12. Wirf W20 ≤ 12, +3 je Vorteil höchstens +6, −3 je Alarmstufe über 1. Gelungen: Die Suche nach dem Händler beginnt ohne Alarm, Alarmstufe bleibt 1, Information: Spur. Misslungen: Der Händler hört von der Anhörung und räumt sein Versteck, Zeit −1, Alarmstufe +1; gefunden wird er trotzdem, nur später. Weg ändert sich nicht.**
+```wurf
+Frage: Beginnt die Suche nach dem Händler unauffällig?
+Wer: Yuna
+Zahl: 12
+Geschafft: Du hast eine Spur.
+Nicht geschafft: Der Händler räumt sein Versteck. Ihr findet ihn erst später.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 „Jetzt suchen wir“, sagte Yuna, nüchtern, Hände leer, bereit zu laufen, wenn es zählte. „Wagen, Ruine, Rechnungen. Und Rin führt die Namen, damit wir keinen falschen festnehmen, nur weil er in eine Spalte passt.“
 

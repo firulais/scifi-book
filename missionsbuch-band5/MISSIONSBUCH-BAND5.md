@@ -1,9 +1,34 @@
 # The Licence — Missionsbuch Band 5
 
-**Band 5 · unclesrouge · gratis, inoffizieller Fan-Artikel, eigener Text/Bilder, keine offiziellen Logos/Regeltexte.** PanO Swiss Guard (Mara Voss) gegen ALEPH Special Situations Section (Sela Armitage). Verbündete, die gegeneinander spielen: politische Folgen stehen im Zustandsblatt. **Nicht playgetestet, nicht balanciert.**
+**Band 5 · unclesrouge · gratis, inoffizieller Fan-Artikel, eigener Text/Bilder, keine offiziellen Logos/Regeltexte.** PanO Swiss Guard (Mara Voss) gegen ALEPH Special Situations Section (Sela Armitage). Verbündete, die gegeneinander spielen: politische Folgen stehen im Spielstand. **Nicht playgetestet, nicht balanciert.**
+
+## Vom Roman in die Mission
+
+Alles, was in deinem Roman-Akt passiert ist, gilt in der Mission danach. Jede Seite bringt mit, was in ihrem eigenen Roman passiert ist. Auf der Webseite steht die Liste in deinem Spielstand.
+
+| Im Roman | In der Mission |
+|---|---|
+| Alarm 1 bis 3 (bei den Shasvastii: Druck der EI) | Du beginnst genau mit diesem Stand |
+| Fuß oder Bein verletzt | Bewegung −1 |
+| Arm, Hand oder Schulter verletzt | Schießen −1 |
+| Kopf verletzt oder Schock | Willenskraft −1 |
+| Rumpf verletzt | Körper −1 |
+| Schwer verletzt | −2 statt −1 |
+| Zeit gewonnen oder verloren | In Runde 1 ein Befehl mehr oder weniger |
+| Information | Einmal je Mission bei einem Wurf 3 dazuzählen |
+| Schuld | Der Auto-Player verzögert einmal eine Aktion |
+| Beziehung 2 oder mehr mit einer Person | Einmal je Mission einen misslungenen Wurf wiederholen |
+| Ruf 2 oder mehr | Der Auto-Player handelt erst ab Runde 2 |
+| Ruf −2 oder weniger | Der Auto-Player darf einmal zusätzlich handeln |
+| Verlorener Name | Die Wiederholung aus „Beziehung“ entfällt |
+| Tarnung 3 (Shasvastii) | Eine Figur beginnt getarnt |
+
+Je Figur gilt höchstens ein Abzug, je Team höchstens zwei. Alles gilt nur für die nächste Mission.
+
+**Ein Alarm für alles:** Er beginnt am Anfang des Buchs bei 1 und läuft durch Roman, Mission und nächsten Akt. Am Tisch gilt dieselbe Regel wie im Buch: Gelingt ein Wurf, sinkt der Alarm um 1, sonst steigt er um 1. Er bleibt zwischen 1 und 3.
 
 ## Regeln kurz
-W20 ≤ WIP der Figur; Vorteil +3, höchstens +6; Alarm −3 je Stufe über 1; keine festen Erschwernisse. Aktion = kurze Aktion im Basenkontakt, wenn nichts anderes steht. Kontrolliert = nur dein Team hat handlungsfähige Figur innerhalb 4″/10 cm. In Sicherheit = eigene Aufstellungszone. Getragenes fällt mit Träger. Fehlschlag: neuer Befehl, erster Fehlschlag je Team/Mission Alarm +1. Einzelspiel ohne Kampagne: Alarm 1, keine Vorteile/Schulden. Punkte/Mission/Seite: Primär 6 + Sekundär 4 + Classified 1 = max 11; Kampagne 55. Ziele abhaken, Classified verdeckt bis Aufdecken.
+W20 ≤ WIP der Figur; Vorteil +3, höchstens +6; Alarm −3 je Stufe über 1; keine festen Erschwernisse. Aktion = kurze Aktion im Basenkontakt, wenn nichts anderes steht. Kontrolliert = nur dein Team hat handlungsfähige Figur innerhalb 4″/10 cm. In Sicherheit = eigene Aufstellungszone. Getragenes fällt mit Träger. Fehlschlag: neuer Befehl, jeder Fehlschlag Alarm +1, jeder Erfolg −1. Einzelspiel ohne Kampagne: Alarm 1, keine Vorteile/Schulden. Punkte/Mission/Seite: Primär 6 + Sekundär 4 + Classified 1 = max 11; Kampagne 55. Ziele abhaken, Classified verdeckt bis Aufdecken.
 
 ## Teams
 PanO: Mara (Swiss Guard Lt), Denis (Hacker/Spezialist), Anselm Riva (Arzt), Vera Lindqvist, June/Lina-Cube Zivil. ALEPH SSS: Sela Armitage, Kian Osei, Prisha Nair (Spezialistin), DAK-7, Milo Ferreira. Auto-Player: Lizenzrat Noemi Sartor, Caspar Vane, Ibarra-Audit.

@@ -1,10 +1,24 @@
 # Akt 1: Die Flagge aus Papier
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 1 umfasst die Abschnitte 1 bis 56.
 
-> **Notizblatt:** Die Alarmstufe startet bei 1. Notiere, was deine gewählte Option in eckigen Klammern auslöst — zum Beispiel [Beziehung: Tomas +1; Schuld: offen] — und ebenso Information, Ruf, Erinnerung, Zeit und Verletzungen. Bei einem Kipppunkt notiere außerdem Gelungen oder Misslungen und die neue Alarmstufe. Was nicht in Klammern steht, musst du nicht festhalten.
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 1
 
@@ -488,7 +502,13 @@ Mara sprach Tanabe über die Funkbrücke an, die Denis vor der Abfahrt gebaut ha
 
 Denis saß neben ihr, die Finger über dem Deck, und hielt den Kanal gegen das Rauschen der beiden Stäbe und den höflichen Zugriff von A-12 offen. „Sie hört zu“, murmelte er. „Sie antwortet nur noch nicht. Das ist bei Kommandantinnen eine eigene Sprache.“
 
-> **Kipppunkt — W20: Denis, WIP 12. Wirf W20 ≤ 12, +3 je Vorteil höchstens +6, −3 je Alarmstufe über 1. Gelungen: Die Brücke bleibt stabil, Tanabe akzeptiert sie für den Konvoi, Alarmstufe −1 (mindestens 1). Misslungen: A-12 markiert die Verbindung und der Kanal rauscht, Alarmstufe +1; Tanabe duldet die Brücke nur bis Shinju-Stadt. Weg ändert sich nicht.**
+```wurf
+Frage: Hält die Funkbrücke zwischen den beiden Seiten?
+Wer: Denis
+Zahl: 12
+Geschafft: Tanabe nutzt die Brücke für den Konvoi.
+Nicht geschafft: Jemand hört mit. Tanabe duldet die Brücke nur bis Shinju-Stadt.
+```
 
 Dann kam Tanabes Stimme in Maras Helm, klar und überrascht: „Voss? Das ist — unerwartet.“
 
@@ -772,7 +792,13 @@ Denis schloss die Augen, mitten im Feuer, wie ein Mann, der betet, und ließ sic
 
 Mara spürte Wut, kalt und klar. „Gib Noah und Rin die Positionen. Gib sie Mori. Gib sie allen. Wenn sie uns als Bild wollen, bekommen sie ein Bild von Leuten, die sich gegenseitig warnen.“
 
-> **Kipppunkt — W20: Denis, WIP 12. Wirf W20 ≤ 12, +3 je Vorteil höchstens +6, −3 je Alarmstufe über 1. Gelungen: Die Positionen stimmen, beide Seiten können die Schützen niederhalten, Alarmstufe bleibt. Misslungen: Der Rückkanal verrät den Konvoi an die Schützen, Alarmstufe +1, die Positionen sind nur ungefähr. Weg ändert sich nicht.**
+```wurf
+Frage: Bekommt ihr die genauen Standorte der Schützen?
+Wer: Denis
+Zahl: 12
+Geschafft: Beide Seiten können die Schützen in Deckung zwingen.
+Nicht geschafft: Die Standorte stimmen nur ungefähr.
+```
 
 Die Positionen gingen über die Brücke, in zwei Sprachen, und das Feuer wurde sparsam, menschlich, wenn Feuer menschlich sein konnte. Ein Schütze floh über die Felsen. Der Gefangene lag bereits gebunden hinter dem Wagen. Einer schoss weiter, weil er bezahlt worden war und Geld auf Shinju viele Namen hatte.
 

@@ -1,10 +1,24 @@
 # Akt 2: Gäste des Kaisers
 
-*Band 2 „No Return Address“ — Gegenseite Shindenbutai. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten in Missionslage wird ein W20 geworfen. Er verändert Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. W20 ≤ WIP; jeder Vorteil +3, höchstens +6; je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Rin Hoshino. Sie gehört zu den Shindenbutai, einer japanischen Kampfeinheit. Akt 2 umfasst die Abschnitte 57 bis 112.
 
-> **Notizblatt:** Die Alarmstufe startet bei 1. Notiere nur, was deine Wahl in eckigen Klammern auslöst: Beziehung, Ruf, Information, Schuld, Erinnerung, Zeit, Verletzung, Kipppunkt und neue Alarmstufe.
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Rins Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 57
 
@@ -362,9 +376,17 @@ Mara saß in Reihe eins und las Namen, während andere Reden hörten: Karten, Re
 
 Dann sah Rin den fünften Stuhl in Reihe drei: nicht mehr leer. Ein Mann saß dort, den sie nicht hatte hereinkommen sehen, Hände flach auf den Knien, zu ruhig für einen Gast. Ihre Hand ging zum Sack, nicht zur Waffe. Post zuerst.
 
-> **Kipppunkt:** Rin prüft den Mann in Reihe drei, ohne die Zeremonie zu stören. Wurf: W20 ≤ WIP 12 (Vorteil +3, wenn sie die Sitzordnung kennt; höchstens +6; Alarm −3 je Stufe über 1). **Erfolg:** Information: fünfter Name; Alarmstufe bleibt. **Fehlschlag:** Alarmstufe +1; der Mann bemerkt sie und verschwindet in der Pause. Der Würfel ändert nur die Lage, nie den Weg.
+```wurf
+Frage: Durchschaut Rin den Mann in Reihe drei?
+Wer: Rin
+Zahl: 12
+Vorteil: Du kennst die Sitzordnung.
+Geschafft: Du erfährst den fünften Namen.
+Nicht geschafft: Der Mann bemerkt dich und verschwindet in der Pause.
+Eintrag geschafft: Info+1
+```
 
-**[1]** Den Mann in Reihe drei unauffällig beobachten und seinen Namen noch einmal lesen. [Information: fünfter Name; Kipppunkt] → 76
+**[1]** Den Mann in Reihe drei unauffällig beobachten und seinen Namen noch einmal lesen. [Information: fünfter Name] → 76
 **[2]** Yuna an der Seitentür ein Zeichen geben, ohne den Chor zu unterbrechen. [Beziehung: Yuna +1; Alarmstufe prüfen] → 77
 **[3]** Reiko den Mann zeigen und hören, was die Akte über ihn weiß. [Information: Akte; Beziehung: Reiko +1] → 78
 **[4]** Mara beobachten statt den Mann, und sehen, ob sie ihn bemerkt. [Information: Mara; Schuld: offen] → 79
@@ -756,7 +778,16 @@ Daichi hörte auf zu lachen. Er sah Mara an, dann die Stiefel, dann Rin. „Sie 
 
 Zu fremd, zu PanO, zu spät — die Ausreden lagen im Staub und galten nichts mehr. Mara Voss sprach die Namen der Toten aus, beider Seiten, auch die, die ihr niemand gegeben hatte. Rin trug den Brief ab jetzt nicht mehr als Post, sondern als Frage.
 
-> **Kipppunkt:** Rin hält die Fassung und meldet den Moment Tanabe, statt Mara vor allen anzusprechen. Wurf: W20 ≤ WIP 12 (Vorteil +3, wenn sie Maras Namenlesen beobachtet hat; höchstens +6; Alarm −3 je Stufe über 1). **Erfolg:** Erinnerung: Genji Arai; Ruf Shindenbutai +1. **Fehlschlag:** Schuld: offen; Reiko bemerkt Rins Reaktion und schreibt sie auf. Der Würfel ändert nur die Lage, nie den Weg.
+```wurf
+Frage: Bleibt Rin gefasst und meldet den Moment an Tanabe?
+Wer: Rin
+Zahl: 12
+Vorteil: Du hast gesehen, wie Mara die Namen liest.
+Geschafft: Die Shindenbutai achten dich mehr.
+Nicht geschafft: Reiko bemerkt deine Reaktion und schreibt sie auf.
+Eintrag geschafft: Ruf:Shindenbutai+1
+Eintrag nicht geschafft: Schuld:offen
+```
 
 **[1]** Daichi antworten und Genji Arais Namen mit ihm noch einmal aussprechen. [Erinnerung: Genji Arai; Beziehung: Daichi +1] → 100
 **[2]** Mara nachgehen und sie fragen, woher sie den Namen kennt. [Information: Mara; Schuld: offen] → 101

@@ -1,10 +1,24 @@
 # Akt 1: Die Flagge aus Papier
 
-*Band 2 „No Return Address“ — Gegenseite Shindenbutai. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten in Missionslage wird ein W20 geworfen. Er verändert Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. W20 ≤ WIP; jeder Vorteil +3, höchstens +6; je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Rin Hoshino. Sie gehört zu den Shindenbutai, einer japanischen Kampfeinheit. Akt 1 umfasst die Abschnitte 1 bis 56.
 
-> **Notizblatt:** Die Alarmstufe startet bei 1. Notiere nur, was deine Wahl in eckigen Klammern auslöst: Beziehung, Ruf, Information, Schuld, Erinnerung, Zeit, Verletzung, Kipppunkt und neue Alarmstufe.
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Rins Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 1
 
@@ -492,7 +506,7 @@ Tanabes Stimme kam über die Brücke: „Rin. Lage.“
 Mara meldete sich: „Wir entscheiden jetzt, gemeinsam, bevor jemand für uns entscheidet.“
 
 **[1]** Langsam durchfahren, Senku und Kestrel gemischt, bereit für alles. [Ruf Shindenbutai +1; Zeit: Konvoi] → 26
-**[2]** Anhalten und mit Noah Bennett zu Fuß erkunden. [Information: Wadi; Zeit −1; Kipppunkt möglich] → 27
+**[2]** Anhalten und mit Noah Bennett zu Fuß erkunden. [Information: Wadi; Zeit −1] → 27
 **[3]** Shohei mit den Siedlern am Brunnen sprechen lassen. [Beziehung: Siedler +1; Information: Ren] → 28
 **[4]** Kameras abschalten und ohne Bild fahren, nur Menschen. [Ruf Kestrel +1; Schuld: Bild verweigert] → 29
 **[5]** Yuna an die Schattenkante schicken, wo sie Wache stehen kann. [Beziehung: Yuna +1; Information: Schatten] → 30
@@ -522,7 +536,14 @@ Hinter ihr sagte jemand leise ein Gebet, vielleicht Haru, vielleicht Elias, viel
 
 Rin stieg aus, das Gewehr tief, die Hände sichtbar, weil Siedler zusahen und Schatten vielleicht auch. Das Wadi roch nach heißem Stein und altem Wasser. Sie ging langsam, von Deckung zu Deckung, und zählte Schritte, wie sie Briefe zählte: jeder einer, keiner doppelt.
 
-> **Kipppunkt — W20: Rin Hoshino, WIP 12. Wirf W20 ≤ 12, +3 je Vorteil höchstens +6, −3 je Alarmstufe über 1. Gelungen: Rin erkennt die Schützenpositionen an den Schattenkanten, Alarmstufe bleibt 1, Information: Wadi. Misslungen: Ein Stein löst sich, Staub verrät sie, Alarmstufe +1; der Konvoi muss trotzdem durch. Weg ändert sich nicht.**
+```wurf
+Frage: Erkennt Rin, wo die Schützen liegen?
+Wer: Rin Hoshino
+Zahl: 12
+Geschafft: Du weißt jetzt, wie das Wadi liegt.
+Nicht geschafft: Ein Stein löst sich und verrät euch.
+Eintrag geschafft: Info+1
+```
 
 Noah meldete sich über die Brücke, leise: „Scarecrow hier. Drei Positionen, vielleicht vier. Sie warten auf ein Bild, nicht auf einen Sieg. Jemand will Tote von beiden Seiten.“
 
@@ -607,8 +628,8 @@ Das war kein Film. Es war Lärm und Stau und die Erkenntnis, dass ein Konvoi aus
 
 „Rin!“ Tanabe. „Entscheide, wo du gebraucht wirst. Jetzt.“
 
-**[1]** Feuer erwidern und die Schützen oben niederhalten. [Verletzung möglich; Ruf Shindenbutai +1] → 32
-**[2]** Ren und die Siedler zuerst bergen, auch unter Feuer. [Beziehung: Siedler +1; Verletzung möglich] → 33
+**[1]** Feuer erwidern und die Schützen oben niederhalten. [Ruf Shindenbutai +1] → 32
+**[2]** Ren und die Siedler zuerst bergen, auch unter Feuer. [Beziehung: Siedler +1] → 33
 **[3]** Denis über die Brücke die Schützen finden helfen. [Information: Schützen; Alarmstufe +1 bei Fehler] → 34
 **[4]** Mit Tanabe und Mara gemeinsam vorgehen, sichtbar. [Ruf Kestrel +1; Ruf Shindenbutai +1] → 35
 **[5]** Yuna helfen, die Verwundeten zu tragen, statt zu laufen. [Beziehung: Yuna +1; Erinnerung: Tragen] → 36
@@ -617,7 +638,14 @@ Das war kein Film. Es war Lärm und Stau und die Erkenntnis, dass ein Konvoi aus
 
 Rin schoss, wie sie es gelernt hatte: kurze Feuerstöße, oben an die Schattenkante, nicht auf Menschen, die sie nicht sah, sondern auf Positionen, die sie melden konnte. Lina schoss neben ihr, Daichi von der anderen Seite, und die Wand hielt, hinter der Hana und Shohei Ren und die Siedler aus der Schusslinie zogen.
 
-> **Kipppunkt — W20: Rin Hoshino, WIP 12. Wirf W20 ≤ 12, +3 je Vorteil höchstens +6, −3 je Alarmstufe über 1. Gelungen: Die Schützen weichen zurück, ein Gefangener bleibt, Alarmstufe bleibt 1. Misslungen: Rin wird von Steinsplittern getroffen, Verletzung: Schulter, Alarmstufe +1; der Konvoi kommt trotzdem durch. Weg ändert sich nicht.**
+```wurf
+Frage: Ziehen sich die Schützen zurück?
+Wer: Rin Hoshino
+Zahl: 12
+Geschafft: Die Schützen weichen, und ihr habt einen Gefangenen.
+Nicht geschafft: Steinsplitter treffen Rin an der Schulter.
+Eintrag nicht geschafft: Verl:Rin,Arm
+```
 
 Ein Schütze fiel, nicht tot, verletzt und schreiend, und plötzlich war es stiller, als es ein Gefecht sein durfte. Die anderen Schatten verschwanden, wie Vögel, wie Kinder, wie alles, was hier überleben wollte. Rin blieb liegen, bis Tanabe „Sichern!“ rief und Mara „Nicht schießen, Gefangener lebt!“ ergänzte, in beiden Netzen, damit niemand aus Versehen Rache nahm.
 

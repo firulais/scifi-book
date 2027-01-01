@@ -1,6 +1,24 @@
 # Akt 2: Mario
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Lage an Bord — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+**Worum geht es?**
+
+Hauptfigur ist Lucia Ferrer. Sie ist Leutnantin bei den Nomads, einem Volk, das auf großen Raumschiffen lebt. Akt 2 umfasst die Abschnitte 57 bis 112.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Lucias Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
 
 ## 57
 
@@ -264,7 +282,7 @@ Lucia trat an den Tisch. Das Quartierbuch war Papier, weil Mario Papier traute u
 
 „Wir suchen ihn“, sagte sie. „Nicht als Akte. Als Mann, der eine Seite herausgerissen hat. Und wir fangen hier an, bevor Kholod uns erzählt, was auf der Seite stand.“
 
-**[1]** Das Quartierbuch Seite für Seite lesen, mit Elena in der Tür. [Kipppunkt: Lucia, WIP 13; Information: Quartierbuch] → 70
+**[1]** Das Quartierbuch Seite für Seite lesen, mit Elena in der Tür. [Information: Quartierbuch] → 70
 **[2]** Die gefaltete Uniform ohne Rang untersuchen und Bruno dazuholen. [Information: Uniform] → 71
 **[3]** Ilya fragen, was ein Ex-Mönch in einer leeren Kabine sieht. [Herz: Ilya] → 72
 **[4]** Rafael die Konten der vierzehn gegen Marios Einträge legen lassen. [Information: Schulden] → 73
@@ -282,7 +300,15 @@ Elena blieb in der Tür. „Er hat nie gesagt: Ich habe das für dich getan. Nic
 
 Lucia blätterte weiter, langsamer. Die letzte beschriebene Seite trug nur die Liste, vierzehn Namen in Gruppen, zwei Lieutenants markiert, und darunter, in derselben steilen Schrift: *Lucia führt die Menschen. Tobias darf stoppen. Ruth sieht. Elena entscheidet, wer isst.* Kein fünfzehnter Name. Die Seite davor fehlte.
 
-> **Kipppunkt — W20: Lucia Ferrer, WIP 13.** Wirf W20 ≤ 13, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Lucia findet im Buchrücken den Abdruck der herausgerissenen Seite und liest drei Worte, ohne die Naht zu beschädigen; Information gesichert, Alarmstufe bleibt. **Fehlschlag:** Die Naht reißt weiter, ein Fetzen geht verloren, und Kholod wird später behaupten, ihr hättet Beweise vernichtet; Ruf Besatzung −1. Der Weg ändert sich nicht.
+```wurf
+Frage: Liest Lucia den Abdruck der fehlenden Seite?
+Wer: Lucia
+Zahl: 13
+Geschafft: Du liest drei Worte, ohne etwas zu beschädigen.
+Nicht geschafft: Ein Fetzen geht verloren, und man misstraut dir.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Ruf:Besatzung-1
+```
 
 „Er hat uns Befehle hinterlassen“, sagte Lucia. „Nicht einen. Vier. Und keiner davon steht auf der Liste.“
 
@@ -714,7 +740,7 @@ Elena stand am Herd und rührte in einem Topf, der für morgen war, für das And
 
 „Dann fragen wir sie“, sagte Lucia. „Alle vierzehn. Ob sie bleiben. Nicht als Befehl. Als Frage.“
 
-**[1]** Mit Elena die Tochter auf Corregidor anrufen, endlich, und hören, was sie weiß. [Kipppunkt: Elena, WIP 12; Information: Tochter] → 94
+**[1]** Mit Elena die Tochter auf Corregidor anrufen, endlich, und hören, was sie weiß. [Information: Tochter] → 94
 **[2]** Bruno und Nina in ihrer Kabine besuchen und die Frage stellen, ohne sie zu stellen. [Herz: Bruno] → 95
 **[3]** Ilya und Nadia in der Messe finden, wo sie nicht schlafen können. [Beziehung: Ilya, Nadia] → 96
 **[4]** Rafael und Vera in der dunklen Ecke der Messe stören, wo sie nicht schlafen wollen. [Herz: Rafael, Vera] → 97
@@ -732,7 +758,15 @@ Stille in der Leitung, lang genug für ein ganzes Leben. „Er war nicht hier, M
 
 „Es war einer“, sagte Elena leise. „Oder eine Vorsorge. Bei deinem Vater weiß man nie, ob eine Tür offen ist, weil er raus ist oder weil er will, dass man das denkt.“
 
-> **Kipppunkt — W20: Elena Quintana, WIP 12.** Wirf W20 ≤ 12, +3 je Vorteil, höchstens +6, −3 je Alarmstufe über 1. **Erfolg:** Elena hält das Gespräch ruhig und erfährt, dass Marios Geld ohne Bedingung kam und kein Tunguska-Konto es berührt hat; Information gesichert, Alarmstufe bleibt. **Fehlschlag:** Die Verbindung bricht ab, bevor die Tochter den Absender des Geldes nennen kann, und Kholod wird morgen behaupten, die Familie habe verkauft; Ruf Besatzung −1. Der Weg ändert sich nicht.
+```wurf
+Frage: Erfährt Elena, woher das Geld kam?
+Wer: Elena
+Zahl: 12
+Geschafft: Marios Geld kam ohne Bedingung.
+Nicht geschafft: Die Verbindung bricht ab, und man misstraut dir.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Ruf:Besatzung-1
+```
 
 „Ich bleibe“, sagte Elena zu ihrer Tochter, und zu Lucia, und zu sich selbst. „Ich koche. Wenn er zurückkommt, bekommt er Suppe und einen Streit. Wenn nicht, bekommt ihr Suppe und keinen Streit. Das ist mein Angebot. Es ist besser als Kholods, weil es echt ist.“
 

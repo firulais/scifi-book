@@ -1,8 +1,24 @@
 # Akt 1: Die Stellung
 
-*Band 4 — No Orders, PanO-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+): Krieg, Tod und Trauer werden nicht ausgespart.*
+**Worum geht es?**
 
-*So liest du diesen Band: An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Gedenkliste. Der Haupttrack hat 100 Abschnitte, je Akt 20. Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Mara 12, Denis 12, Lina 12); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 1 umfasst die Abschnitte 1 bis 56.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 1
 
@@ -18,7 +34,7 @@ Hinter den Containern standen Fremde in sauberer Ausrüstung und sahen zu, als w
 
 **[1]** Denis soll das Hafentor und den Kran unter Kontrolle bringen, bevor die Linie bricht. [Information: Hafensystem; Alarmstufe möglich] → 2
 **[2]** Lina soll die Verwundeten aus der Schusslinie ziehen, Mara gibt Deckung. [Beziehung: Lina +1; Schuld: offen] → 3
-**[3]** Mara hält selbst die Mitte und zwingt die Schützen, auf sie zu zielen statt auf Zivilisten. [Verletzung: Mara; Ruf +1] → 4
+**[3]** Mara hält selbst die Mitte und zwingt die Schützen, auf sie zu zielen statt auf Zivilisten. [Verletzung: Mara, Arm; Ruf +1] → 4
 **[4]** Rui Almeida bergen und seinen Namen laut sagen, damit niemand ihn als Zahl liegen lässt. [Gedenkliste: Rui Almeida; Zeit −1] → 5
 **[5]** Die Evakuierungslinie ordnen: Dona Inês, ihr Orangenkorb und alle, die nicht wissen, wohin. [Beziehung: Zivilisten +1; Zeit +1] → 6
 
@@ -32,7 +48,15 @@ Denis fluchte leise auf Französisch, was bei ihm hieß, dass er Angst hatte und
 
 Auf seinem Schirm liefen Zeilen, Namen von Schiffen, Fracht, ein Wartungsprotokoll, das seit Monaten niemand unterschrieben hatte. Denis las alles, auch das Kleingedruckte, weil er wusste, dass Menschen dort starben: in Zeilen, die keiner las. Aisha, seine Frau, schrieb ihm in solchen Momenten nie. Sie wusste, wann Schweigen Liebe war.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob das Tor sich halb schließt und den Schützen die Sicht nimmt. Vorteil +3, weil Denis das Hafensystem kennt (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Alarmstufe bleibt, Zeit +1. Misslungen: Das Tor kreischt, Funken sprühen, Alarmstufe +1, und alle wissen, wo Denis liegt. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Schließt Denis das Tor weit genug, um den Schützen die Sicht zu nehmen?
+Wer: Denis
+Zahl: 12
+Vorteil: Denis kennt das System im Hafen.
+Geschafft: Das Tor nimmt ihnen die Sicht.
+Nicht geschafft: Das Tor kreischt, und alle wissen, wo Denis liegt.
+Eintrag geschafft: Zeit+1
+```
 
 Das Tor bewegte sich. Langsam, schief, mit einem Geräusch wie ein Tier, das sich wehrt. Dahinter verstummte für zwei Atemzüge das Feuer. Zwei Atemzüge waren im Hafen ein Vermögen.
 
@@ -214,7 +238,17 @@ Mara hörte zu und verstand: Das war die gefährlichste Waffe der SSS. Nicht Kia
 
 Der Angriff kam nicht wie eine Welle. Er kam wie eine Rechnung, die fällig wurde: Schützen auf dem Kran, ein Fahrzeug am Tor, Rauch, Schreie, die Fähre, die ablegen musste, bevor sie zur Falle wurde. Mara stand in der Mitte und gab Befehle, bis ihre Stimme riss. Denis hackte, Lina zog, Sela rechnete, Prisha nähte, Milo redete, Kian verschwand und tauchte auf, DAK-7 brannte an einer Schulter und schoss weiter.
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob die Fähre mit allen Verwundeten ablegt. Vorteile: Selas Flanke (+3), Denis' Tor (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Ruf +1. Misslungen: Die Fähre legt trotzdem ab, aber ein Verwundeter bleibt zurück, Alarmstufe +1, und Mara trägt den Namen als Schuld. Der Weg bleibt derselbe — die Rechnung nicht.*
+```wurf
+Frage: Legt die Fähre mit allen Verwundeten ab?
+Wer: Mara
+Zahl: 12
+Vorteil: Sela deckt die Seite.
+Vorteil: Denis hat das Tor im Griff.
+Geschafft: Alle sind an Bord, und man achtet dich mehr.
+Nicht geschafft: Ein Verwundeter bleibt zurück.
+Eintrag geschafft: Zeit+1; Ruf:PanOceania+1
+Eintrag nicht geschafft: Schuld:Verwundeter
+```
 
 Die Fähre löste sich vom Kai. Beatriz an Bord. Der Junge an Bord. Die alte Frau mit den Orangen an Bord, Korb auf dem Schoß, als wäre das die wichtigste Fracht von Porto Azul. Rui Almeida nicht. Rui lag unter einer Plane, und seine Kinder würden heute Abend lernen, dass ein Hafen auch ein Ort war, an dem Väter nicht nach Hause kamen.
 
@@ -533,14 +567,23 @@ Mara stand in der Tür, ohne Rüstung, die Hände leer, und musste entscheiden, 
 **[1]** Mit Denis die vierzig fehlenden Sekunden suchen, bevor jemand sie endgültig löscht. [Information: Lücke; Alarmstufe möglich] → 32
 **[2]** Sela antworten und fragen, was ALEPH mit den Bildern macht. [Beziehung: Sela; Information: Audit] → 33
 **[3]** Tomas anrufen und ihm vom Termin erzählen — ehrlich, auch die Leine. [Beziehung: Tomas +1] → 34
-**[4]** Selin in der Klinik aufsuchen: Schulter, Tomas, und was zwischen ihnen blieb. [Beziehung: Selin +1; Verletzung: versorgt] → 35
+**[4]** Selin in der Klinik aufsuchen: Schulter, Tomas, und was zwischen ihnen blieb. [Beziehung: Selin +1] → 35
 **[5]** Bei Lina bleiben, bis die Nachricht an June abgeschickt ist — oder auch nicht. [Beziehung: Lina +1] → 36
 
 ## 32
 
 „Vierzig Sekunden“, sagte Denis und drehte den Schirm zu Mara. „Vor dem ersten Schuss. Das Hafenprotokoll springt von 06:11:20 auf 06:12:00, als hätte die Zeit geblinzelt. Jemand mit Zugang zur Hafenbehörde hat geschnitten, sauber, mit einem Werkzeug, das PanO benutzt, wenn es Dinge nicht getan haben will.“
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis eine Kopie der Lücke sichert, bevor sie endgültig überschrieben wird. Vorteile: sein Papierbuch (+3), Selas Warnung (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert, Zeit +1. Misslungen: Alarmstufe +1 — jemand bemerkt den Zugriff, und Denis' Name steht ab jetzt in einer Liste, in der er nicht stehen wollte. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Kopiert Denis die Lücke, bevor sie überschrieben wird?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Sela hat dich gewarnt.
+Geschafft: Die Daten sind gesichert.
+Nicht geschafft: Jemand schreibt Denis auf eine Liste.
+Eintrag geschafft: Info+1; Zeit+1
+```
 
 „Wenn das stimmt“, sagte Mara langsam, „wusste jemand von uns, wann es losgeht. Und hat die Linie trotzdem so stehen lassen.“
 
@@ -806,12 +849,21 @@ Am Abend stand Mara Voss in schwerer Rüstung vor der Klinik von Porto Azul, Ru�
 
 Drinnen stieg das Wasser im Keller. Draußen ordnete sich die Evakuierungslinie neu, Kreide, Sandsäcke, gute Absichten. Selin machte Triage, Prisha wartete auf ihre Erlaubnis, Kian lag irgendwo auf einem Dach, Milo redete mit Behörden, DAK-7 trug Kisten, Denis schrieb Namen, Lina stand an der schmalen Tür und wartete auf das Zeichen, durchzugehen, wo Mara nicht konnte.
 
-*Kipppunkt — Lina (WIP 12): Wirf W20 ≤ 12, ob Lina die erste Runde durch den alten Trakt schafft, bevor das Wasser die Treppe nimmt. Vorteile: Maras Linie draußen (+3), Selins Liste (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Lina bringt die ersten Patienten heraus. Misslungen: Alarmstufe +1, Wasser und Panik steigen, aber Lina geht trotzdem — nur der Preis ändert sich, nicht der Weg.*
+```wurf
+Frage: Holt Lina die ersten Kranken heraus, bevor das Wasser kommt?
+Wer: Lina
+Zahl: 12
+Vorteil: Maras Leute sichern draußen.
+Vorteil: Du hast Selins Liste.
+Geschafft: Die ersten Kranken sind draußen.
+Nicht geschafft: Wasser und Panik steigen.
+Eintrag geschafft: Zeit+1
+```
 
 Mara musste entscheiden, wie diese Nacht begann: mit einem Befehl, einem Zuhören, einem Namen — oder mit dem Eingeständnis, dass Halten manchmal hieß, andere gehen zu lassen.
 
 **[1]** Mara gibt Lina das Zeichen und hört zu, Minute für Minute, ohne blind zu befehlen. [Beziehung: Lina +1] → 50
-**[2]** Mara hält die Linie draußen sichtbar und zieht jeden Blick auf sich. [Ruf +1; Verletzung möglich] → 51
+**[2]** Mara hält die Linie draußen sichtbar und zieht jeden Blick auf sich. [Ruf +1] → 51
 **[3]** Mara bittet Sela um Kians Augen auf den Dächern und Prishas Hände in der Klinik. [Beziehung: Sela +1] → 52
 **[4]** Mara lässt Denis die Liste laut vorlesen, damit kein Name als Zahl hineingeht. [Gedenkliste; Information: Liste] → 53
 **[5]** Mara spricht mit Selin an der Tür, Ärztin und Lieutenantin, bevor es losgeht. [Beziehung: Selin +1] → 54

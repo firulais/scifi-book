@@ -1,8 +1,24 @@
 # Akt 2: Enge Tür
 
-*Band 4 — No Orders, PanO-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Mara 12, Denis 12, Lina 12); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 2 umfasst die Abschnitte 57 bis 112.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 57
 
@@ -22,7 +38,7 @@ Mara versuchte es. Die Rüstung kratzte, ein Bilderrahmen fiel, jemand schrie, u
 
 **[1]** Denis übernimmt Kliniksystem, Aufzüge und Türen, bevor Panik die Evakuierung frisst. [Information: Kliniksystem; Alarmstufe möglich] → 58
 **[2]** Lina führt Zivilisten und Kinder durch die engen Räume, Mara deckt von der Tür aus. [Beziehung: Lina +1; Zeit +1] → 59
-**[3]** Mara geht in den gefluteten Keller, weil die Rüstung ins Wasser kann und sonst niemand sollte. [Verletzung möglich; Beziehung: Selin] → 60
+**[3]** Mara geht in den gefluteten Keller, weil die Rüstung ins Wasser kann und sonst niemand sollte. [Beziehung: Selin] → 60
 **[4]** Sela und die SSS am Seiteneingang empfangen: Hilfe annehmen, Grenzen sagen. [Beziehung: Sela; Information: SSS] → 61
 **[5]** Selin bei der Triage helfen, soweit eine Festung helfen kann: Linie, Namen, Ruhe. [Beziehung: Selin +1; Ruf: Klinik] → 62
 
@@ -34,7 +50,16 @@ Denis fand den Technikraum, indem er einem Hausmeister folgte, der mehr wusste a
 
 Er hackte nicht wie in Filmen. Er las Wartungspläne, bat das System um Aufzüge, schloss Brandschutztüren, öffnete andere, markierte Fluchtwege auf den Wandtafeln in grünem Licht. Aisha schrieb: *Iss etwas.* Er antwortete: *Später. Namen zuerst.* Dann schrieb er Paulo, Selin, das Mädchen — er fragte nach ihrem Namen, als er sie wiedersah: Marta, sieben, Hund in der Tasche hieß Bento und war wichtiger als alle Akten.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Aufzug und Türen arbeiten und die Evakuierung schneller wird. Vorteil +3, weil Paulo das Haus kennt (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, Alarmstufe bleibt. Misslungen: Ein Aufzug bleibt zwischen Stockwerken stehen, Zeit −1, Alarmstufe +1. Der Weg bleibt derselbe — die Angst nicht.*
+```wurf
+Frage: Gehen Aufzug und Türen auf?
+Wer: Denis
+Zahl: 12
+Vorteil: Paulo kennt das Haus.
+Geschafft: Die Räumung geht schneller.
+Nicht geschafft: Der Aufzug bleibt stecken, und ihr verliert Zeit.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 „Grün heißt gehen“, rief Denis den Leuten zu. „Rot heißt warten. Und niemand rennt über Marta und Bento, verstanden? Das ist jetzt Dienstvorschrift.“
 
@@ -54,7 +79,16 @@ Lina trug Marta durch den Flur, Bento in der Tasche zwischen ihnen, und redete, 
 
 Lina lachte und musste stehen bleiben, weil ihr die Augen brannten. Hinter ihr kamen Zivilisten, eine Schwangere, ein alter Mann mit Gehstock, Beatriz Costa auf einer Trage, die Lina erkannte und die Hand hob. „Kaffee immer noch schlecht“, flüsterte Beatriz. „Gut. Dann lebe ich.“
 
-*Kipppunkt — Lina (WIP 12): Wirf W20 ≤ 12, ob die Gruppe ruhig bleibt und Beatriz den Nebenausgang verrät. Vorteil +3, weil die Leute Lina vertrauen (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Information: Nebenausgang, Zeit +1. Misslungen: Panik an der Treppe, Alarmstufe +1, Lina muss eine Verwundete zurücklassen, bis Hilfe kommt, Schuld steigt. Der Weg bleibt derselbe — das Gewissen nicht.*
+```wurf
+Frage: Bleibt die Gruppe ruhig, und zeigt Beatriz den Nebenausgang?
+Wer: Lina
+Zahl: 12
+Vorteil: Die Leute vertrauen Lina.
+Geschafft: Du kennst jetzt den Nebenausgang.
+Nicht geschafft: Panik auf der Treppe. Eine Verwundete muss warten.
+Eintrag geschafft: Info+1; Zeit+1
+Eintrag nicht geschafft: Schuld:Verwundete
+```
 
 Am Nebenausgang wartete Regen. Lina setzte Marta ab, sah auf ihr Comlog und schrieb June endlich mehr als drei Worte. Nicht gesendet. Noch nicht. Aber geschrieben, wie ein Name in Denis' Buch: damit es wahr wurde, wenn sie es später las.
 
@@ -210,7 +244,17 @@ Sie hielten die Klinik, obwohl der Rückzug befohlen war, weil Verwundete noch l
 
 Schützen prüften die Straße, dann das Dach gegenüber, dann die Evakuierungslinie, als wollten sie lernen, wo Mara stand. Alle schossen auf die Schwere. Das System funktionierte. Denis hackte hinter ihr, Lina bewegte sich in ihrem Schatten, Prisha nähte, Milo redete, DAK-7 stand draußen im Regen und nahm Treffer, die für Fenster bestimmt waren.
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob die Klinik leer wird, ohne dass ein Verwundeter zurückbleibt. Vorteile: Selins klare Sortierung (+3), Selas Flanke (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Ruf +1. Misslungen: Alarmstufe +1, die Klinik wird leer, aber Mara wird verwundet und Tomas' Behandlung wird in der Akte mit ihrem Zustand verknüpft — die Leine wird kürzer. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Wird die Klinik leer, ohne dass jemand zurückbleibt?
+Wer: Mara
+Zahl: 12
+Vorteil: Selin hat die Kranken klar eingeteilt.
+Vorteil: Sela deckt die Seite.
+Geschafft: Alle sind draußen, und man achtet dich mehr.
+Nicht geschafft: Alle sind draußen, aber Mara wird verwundet.
+Eintrag geschafft: Zeit+1; Ruf:PanOceania+1
+Eintrag nicht geschafft: Verl:Mara,Arm
+```
 
 Als Selin endlich „Leer“ sagte, klang es nicht wie Sieg. Es klang wie ein Raum, in dem niemand mehr atmete, den man retten musste. Marta winkte Mara zu, Bento in der Tasche, und sagte: „Du bist doch kein Roboter. Roboter entschuldigen sich nicht.“
 
@@ -218,7 +262,7 @@ Mara hatte sich entschuldigt, als sie einen Rahmen zerbrochen hatte. Sie erinner
 
 **[1]** Lina bringt die letzte Gruppe hinaus und schreibt June endlich die Wahrheit. [Beziehung: Lina +1; Beziehung: June] → 70
 **[2]** Denis verfolgt die zurückgehaltene Meldung und findet eine Spur auf der eigenen Seite. [Information: Verrat; Schuld: Denis] → 71
-**[3]** Mara zieht einen letzten Verwundeten durch Wasser und enge Tür, behutsam, soweit Metall es erlaubt. [Ruf +1; Verletzung möglich] → 72
+**[3]** Mara zieht einen letzten Verwundeten durch Wasser und enge Tür, behutsam, soweit Metall es erlaubt. [Ruf +1] → 72
 **[4]** DAK-7 im Regen danken und fragen, was sie heute gezählt hat. [Beziehung: DAK-7] → 73
 **[5]** Milo und dem Wachmann zuhören: Sätze wie Waffen, Namen wie Versprechen. [Beziehung: Milo; Information: Bericht] → 74
 
@@ -594,11 +638,20 @@ Denis las die Liste des Transports laut vor, Name für Name, damit kein Mensch a
 
 Selin stand in der Kliniktür und nickte. Tomas wartete auf seine Behandlung. June wartete auf Lina. Ibarra wartete mit schnellen Unterschriften. Braga wartete langsam.
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob die Liste vollständig ist und die Namen stimmen, bevor der Konvoi fährt. Vorteile: Denis' Buch (+3), Selas Ansage (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert, Zeit +1. Misslungen: Alarmstufe +1, eine Zeile fehlt oder lügt, und Mara muss fahren, ohne es beweisen zu können. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Ist die Liste vollständig, bevor der Konvoi fährt?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Sela hat angesagt, was kommt.
+Geschafft: Alle Namen stimmen.
+Nicht geschafft: Eine Zeile fehlt oder ist falsch.
+Eintrag geschafft: Info+1; Zeit+1
+```
 
 Mara musste entscheiden, wie diese Fahrt begann: mit einem Befehl, einem Zuhören, einem Namen — oder mit dem Eingeständnis, dass Halten manchmal hieß, Zeugin zu sein statt Unterschrift.
 
-**[1]** Mara steigt in die Rüstung und führt sichtbar, wie es der Handel verlangt. [Ruf +1; Verletzung möglich] → 94
+**[1]** Mara steigt in die Rüstung und führt sichtbar, wie es der Handel verlangt. [Ruf +1] → 94
 **[2]** Lina geht die engen Stellen der Straße ab, bevor der Konvoi fährt. [Beziehung: Lina +1; Information: Straße] → 95
 **[3]** Denis sichert Liste, Zeiten und Spur auf Papier, bevor Räder sich drehen. [Information: Zeuge] → 96
 **[4]** Sela an der linken Seite: Augen leihen, Namen teilen, Grenzen sagen. [Beziehung: Sela +1] → 97
@@ -684,7 +737,16 @@ Denis las Namen über Funk, leise und genau. Lina bewegte sich in Maras Schatten
 
 Dann, an einer Brücke mit schmalem Geländer, wo das Wasser hoch stand und die Straße eng wurde, hielt der Konvoi, weil Zivilisten am Rand warteten und ein alter Mann seine Hand gehalten bekommen wollte, wenn die Behälter vorbeifuhren. Paulo, wie der Hausmeister. Er sagte, alte Männer in Porto Azul hoben alles auf, auch Angst.
 
-*Kipppunkt — Lina (WIP 12): Wirf W20 ≤ 12, ob Lina die Zivilisten an der Brücke ruhig durch die enge Stelle bringt. Vorteile: Maras Linie (+3), Denis' Namen (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, kein Mensch als Zahl am Rand. Misslungen: Alarmstufe +1, Panik an der Brücke, aber Lina geht trotzdem — nur der Preis ändert sich, nicht der Weg.*
+```wurf
+Frage: Bringt Lina die Menschen ruhig über die Brücke?
+Wer: Lina
+Zahl: 12
+Vorteil: Maras Leute sichern euch.
+Vorteil: Denis hat die Namen.
+Geschafft: Alle kommen durch.
+Nicht geschafft: Auf der Brücke bricht Panik aus.
+Eintrag geschafft: Zeit+1
+```
 
 Mara musste entscheiden, wie diese Fahrt weiterging: mit einem Befehl, einem Zuhören, einem Namen — oder mit dem Eingeständnis, dass eine Straße auch eine Tür war.
 
@@ -768,7 +830,16 @@ Lina trug Junes Ja wie eine zweite Weste. Denis trug das Buch. Selin trug die Na
 
 Der nächste Befehl würde kommen. Er kam immer. Diesmal roch er nach Evakuierungslinie, Verwundeten, einem Cube, der gesichert werden sollte, und einer Entscheidung, die man nicht mit Halten allein lösen konnte.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Spur der Liste sichert, bevor die Nacht sie nimmt. Vorteile: sein Papierbuch (+3), Selas Ansage (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert. Misslungen: Alarmstufe +1, jemand bemerkt den Zugriff. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Sichert Denis die Spur der Liste noch in dieser Nacht?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Sela hat angesagt, was kommt.
+Geschafft: Die Spur ist gesichert.
+Nicht geschafft: Jemand bemerkt den Zugriff.
+Eintrag geschafft: Info+1
+```
 
 **[1]** Mara führt den Konvoi in die Nacht, sichtbar, wie es der Handel verlangt. [Ruf +1] → 106
 **[2]** Lina schreibt June noch einmal, ehrlich, bevor die nächste Stellung kommt. [Beziehung: June +1] → 107

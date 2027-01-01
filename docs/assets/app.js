@@ -108,14 +108,14 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   // Fortschrittsanzeige
   const box=document.createElement('div');box.className='gelesen-fortschritt';box.id='gelesen-fortschritt';
   box.innerHTML='<p class="gelesen-stand"></p><p class="gelesen-akte"></p>'
-    +'<p><button type="button" id="gelesen-weiter">Erster ungelesener Abschnitt im Haupttrack</button> '
+    +'<p><button type="button" id="gelesen-weiter">Erster ungelesener Abschnitt im Hauptweg</button> '
     +'<button type="button" id="gelesen-reset">Gelesen-Marker zurücksetzen</button></p>';
   const zeichen=haupt[0]?.querySelector(':scope > summary .haupt');
   if(zeichen){const l=document.createElement('p');l.className='haupt-legende';
-    l.append(zeichen.cloneNode(true),' Haupttrack: der Hauptweg der Geschichte');box.appendChild(l);}
+    l.append(zeichen.cloneNode(true),' Hauptweg: der Hauptweg der Geschichte');box.appendChild(l);}
   const weiterAlt=document.getElementById('weiterlesen');
   if(weiterAlt)weiterAlt.after(box);else document.querySelector('main')?.prepend(box);
-  // Weiterlesen je Akt: zuletzt geöffneter Abschnitt, sonst erster ungelesener Haupttrack-Abschnitt
+  // Weiterlesen je Akt: zuletzt geöffneter Abschnitt, sonst erster ungelesener Hauptweg-Abschnitt
   const zuletztSchluessel='open-or-burn-zuletzt-band'+band;
   const zuletzt=()=>parseInt(localStorage.getItem(zuletztSchluessel)||'',10);
   const aktKnoepfe=[];
@@ -137,7 +137,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     aktKnoepfe.forEach(f=>f());
     const hauptGelesen=hauptNrn.filter(n=>gelesen.has(n)).length;
     box.querySelector('.gelesen-stand').textContent=
-      'Gelesen: '+gelesen.size+' von '+abschnitte.length+' Abschnitten · Haupttrack: '+hauptGelesen+' von '+hauptNrn.length
+      'Gelesen: '+gelesen.size+' von '+abschnitte.length+' Abschnitten · Hauptweg: '+hauptGelesen+' von '+hauptNrn.length
       +' · Missionen gespielt: '+gespielt.size+' von 5';
     const akte=[];
     for(let akt=1;akt<=5;akt++){
@@ -194,7 +194,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   });
   box.querySelector('#gelesen-weiter').addEventListener('click',()=>{
     const ziel=hauptNrn.find(n=>!gelesen.has(n));
-    if(ziel===undefined){alert('Haupttrack komplett gelesen.');return;}
+    if(ziel===undefined){alert('Hauptweg komplett gelesen.');return;}
     oeffne('abschnitt-'+ziel);
   });
   box.querySelector('#gelesen-reset').addEventListener('click',()=>{
@@ -336,12 +336,12 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
         ['dak-7','DAK-7 „Sieben“',1,''],['milo-ferreira','Milo Ferreira',1,''],['mara-voss','Mara Voss',1,'']]}
   };
   const ERKLAERUNG={
-    'Alarmstufe':['bewirkt: je Stufe über 1 −3 auf WIP bei der Probe (W20 ≤ WIP).','0 heißt: Niemand weiß, dass du da bist. 1: Sie ahnen etwas. 2: Sie suchen dich. 3: Sie jagen dich offen. Steigt durch laute Aktionen, Fehler und Verrat.'],
-    'Zeit':['bewirkt: ob du noch selbst entscheidest.','Jeder Akt startet mit Zeit 3. Umwege, Gespräche und Warten kosten Zeit. Bei 0 entscheidet die Geschichte ohne dich weiter.'],
+    'Alarmstufe':['Bei 2 ziehst du beim Würfeln 3 ab, bei 3 ziehst du 6 ab.','1 heißt: Sie ahnen etwas. 2: Sie suchen dich. 3: Sie jagen dich offen. Schaffst du einen Wurf, sinkt der Alarm, sonst steigt er.'],
+    'Zeit':['Wirkt nur auf die Mission.','Gewonnene Zeit bringt dir in Runde 1 einen Befehl mehr, verlorene Zeit einen weniger.'],
     'Zielpunkte':['bewirkt: die Wertung am Ende.','Punkte aus den Missionen für erreichte Ziele. Sie zeigen, ob der Sieg einer war oder nur Überleben.'],
     'Ruf':['bewirkt: ob Türen und Gespräche offen stehen.','Getrennt je Seite, von −3 bis +3: −3 Feind, −1 misstrauisch, 0 fremd, +1 geachtet, +3 vertraut. Menschen erinnern sich, was du getan hast.'],
     'Schulden':['bewirkt: Hilfe, die du einfordern kannst — und Forderungen an dich.','Wer wem etwas schuldet: Geld, einen Gefallen, ein Leben. Schulden holen einen ein, wenn man es am wenigsten will.'],
-    'Informationen':['bewirkt: +3 auf WIP je passender Information, alle Vorteile zusammen höchstens +6 (Probe: W20 ≤ WIP).','Was du weißt und andere nicht: Namen, Codes, Pläne. Wissen hilft in Gesprächen und Missionen, weil du vorbereitet bist.'],
+    'Informationen':['Einmal je Mission darfst du bei einem Wurf 3 dazuzählen.','Was du weißt und andere nicht: Namen, Codes, Pläne. Wissen hilft in Gesprächen und Missionen, weil du vorbereitet bist.'],
     'Ausrüstung':['bewirkt: welche Szenen du lösen kannst.','Was du dabeihast. Was du nicht hast, kannst du nicht benutzen.'],
     'Beziehungen':['bewirkt: Hilfe, Warnungen und zweite Chancen.','Von −3 bis +3: gebrochen, angespannt, fremd, vertraut, nah, Familie. Gebrochenes Vertrauen kostet all das — oft für immer.'],
     'Verletzungen':['bewirkt: wer kämpfen, helfen oder überleben kann.','Wer verwundet ist und wie schwer. Verletzte brauchen Hilfe und können an einer Wunde sterben, wenn niemand sich kümmert.'],
@@ -421,12 +421,28 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     if(n.startsWith('zustand'))return 'Zustand';
     return 'Sonstiges';
   }
+  function wuerfeLaden(band){return laden('open-or-burn-wurf-band'+band,{});}
+  // Alarm bzw. Druck der EI: Start 1, Bereich 1 bis 3, in Lesereihenfolge.
+  function alarmLauf(auswahl,wuerfe,band,bis){
+    const name=band==='1-shasvastii'?'EI-Druck':'Alarmstufe';
+    const ereignisse=[];
+    Object.entries(wuerfe||{}).forEach(([k,w])=>ereignisse.push([parseInt(k,10),0,w.ok?-1:1]));
+    Object.entries(auswahl||{}).forEach(([von,e])=>teileVon(e.wirkungen).forEach(t=>{
+      if(kategorie(t,band)!==name||/bei |oder |möglich|gefahr/i.test(t))return;
+      const m=t.match(/([+−-])\s*(\d+)\s*$/);
+      if(m)ereignisse.push([parseInt(von,10),1,(m[1]==='+'?1:-1)*parseInt(m[2],10)]);}));
+    ereignisse.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+    return ereignisse.filter(e=>e[0]<bis).reduce((a,e)=>klemme(a+e[2],1,3),1);
+  }
   function berechnen(auswahl,band){
     const summen={},texte={},infos=[],zeitAkt={1:0,2:0,3:0,4:0,5:0};
     let infoZahl=0;
+    const wuerfe=wuerfeLaden(band);
     const eintraege=Object.entries(auswahl||{}).map(([von,e])=>[parseInt(von,10),e])
       .filter(([von])=>von>0).sort((a,b)=>a[0]-b[0]);
-    eintraege.forEach(([von,e])=>{
+    const alle=eintraege.concat(Object.entries(wuerfe).map(([k,w])=>
+      [parseInt(k,10),{wirkungen:w.wirkungen||[]}])).sort((a,b)=>a[0]-b[0]);
+    alle.forEach(([von,e])=>{
       teileVon(e.wirkungen).forEach(teil=>{
         const kat=kategorie(teil,band);
         const bedingt=/bei |oder |möglich|gefahr|fehlschlag|misserfolg/i.test(teil);
@@ -454,8 +470,9 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     });
     const summeKat=kat=>Object.values(summen[kat]||{}).reduce((a,b)=>a+b,0);
     return {summen:summen,texte:texte,infos:infos,infoZahl:infoZahl,zeitAkt:zeitAkt,
-      eintraege:eintraege,alarm:klemme(summeKat('Alarmstufe'),0,3),
-      tarnung:klemme(2+summeKat('Tarnung'),0,3),eiDruck:klemme(summeKat('EI-Druck'),0,3),
+      eintraege:eintraege,wuerfe:wuerfe,alle:alle,
+      alarm:alarmLauf(auswahl,wuerfe,band,9999),
+      tarnung:klemme(2+summeKat('Tarnung'),0,3),eiDruck:alarmLauf(auswahl,wuerfe,band,9999),
       summeKat:summeKat};
   }
   function feldText(auto,kat){
@@ -472,61 +489,81 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     return v<=-3?'Feind':v===-2?'abgelehnt':v===-1?'misstrauisch':v===0?'fremd':
       v===1?'geachtet':v===2?'geschätzt':'vertraut';
   }
-  // Keine festen Erschwernisse/Zielzahlen: nur Vorteile (+3, höchstens +6)
-  // und Alarm-Abzug (−3 je Stufe über 1) verändern den WIP-Wert.
-  // Automatisch gezählt werden Informationen; passende Gespräche und
-  // zusätzliche Figuren zählen am Tisch genauso je +3, zusammen höchstens +6.
-  function wipVorteil(auto){
-    const vorteile=Math.min(2,auto.infos.length);
-    const vorteil=3*vorteile,alarmAbzug=-3*Math.max(0,auto.alarm-1);
-    return {vorteile:vorteile,vorteil:vorteil,alarmAbzug:alarmAbzug,
-      netto:vorteil+alarmAbzug};
+  // „Für die Mission“: was der gerade gelesene Akt in die Mission mitgibt
+  // (KONZEPT-LESBARKEIT.md, 2b).
+  function fuerMission(auswahl,band,akt){
+    const shas=band==='1-shasvastii';
+    const imAkt=([k])=>aktVon(parseInt(k,10))===akt;
+    const wahl=Object.fromEntries(Object.entries(auswahl||{}).filter(imAkt));
+    const wurf=Object.entries(wuerfeLaden(band)).filter(imAkt);
+    const teile=[];
+    Object.values(wahl).forEach(e=>teile.push(...teileVon(e.wirkungen)));
+    wurf.forEach(([,w])=>teile.push(...teileVon(w.wirkungen)));
+    const summe={};let info=0,zeit=0,schuld=0;const verletzt={};
+    teile.forEach(t=>{
+      const kat=kategorie(t,band);
+      const m=t.match(/([+−-])\s*(\d+)\s*$/);
+      const w=m?(m[1]==='+'?1:-1)*parseInt(m[2],10):1;
+      if(kat==='Informationen')info+=w;
+      else if(kat==='Zeit')zeit+=m?w:0;
+      else if(kat==='Schulden')schuld++;
+      else if(kat==='Verletzungen'){
+        const x=t.replace(/^verletzung:?\s*/i,'').split(',').map(v=>v.trim());
+        if(x.length>1&&!/möglich/i.test(t))verletzt[x[0]]={teil:x[1],schwer:x.includes('schwer')};
+      }else if((kat==='Beziehungen'||kat.startsWith('Ruf '))&&m){
+        const n=t.replace(/\s*[+−-]\s*\d+\s*$/,'').replace(/^[^:]*:\s*/,'').trim();
+        const key=(kat==='Beziehungen'?'B|':'R|')+n;summe[key]=(summe[key]||0)+w;
+      }
+    });
+    const alarm=alarmLauf(auswahl,wuerfeLaden(band),band,akt*56+1);
+    const zeilen=[(shas?'Druck der EI':'Alarm')+': Du beginnst die Mission mit '+alarm+'.'];
+    const werte={Bein:'Bewegung −1',Fuß:'Bewegung −1',Arm:'Schießen −1',Hand:'Schießen −1',
+      Schulter:'Schießen −1',Kopf:'Willenskraft −1',Rumpf:'Körper −1'};
+    Object.entries(verletzt).slice(0,2).forEach(([wer,v])=>{
+      const s=werte[v.teil]||'Körper −1';
+      zeilen.push(wer+': '+(v.schwer?s.replace('−1','−2'):s)+' (verletzt: '+v.teil+').');});
+    if(zeit>0)zeilen.push('Zeit gewonnen: In Runde 1 hast du einen Befehl mehr.');
+    if(zeit<0)zeilen.push('Zeit verloren: In Runde 1 hast du einen Befehl weniger.');
+    if(info>0)zeilen.push('Information: Einmal in dieser Mission darfst du bei einem Wurf 3 dazuzählen.');
+    if(schuld)zeilen.push('Schuld: Einmal verzögert der Auto-Player eine deiner Aktionen.');
+    Object.entries(summe).forEach(([k,v])=>{
+      const n=k.slice(2);
+      if(k[0]==='B'&&v>=2)zeilen.push(n+' steht dir nah: Einmal darfst du einen misslungenen Wurf wiederholen.');
+      if(k[0]==='R'&&v>=2)zeilen.push('Guter Ruf ('+n+'): Der Auto-Player handelt erst ab Runde 2.');
+      if(k[0]==='R'&&v<=-2)zeilen.push('Schlechter Ruf ('+n+'): Der Auto-Player darf einmal zusätzlich handeln.');
+    });
+    if(shas&&berechnen(wahl,band).tarnung>=3)zeilen.push('Gute Tarnung: Eine Figur beginnt getarnt.');
+    return {zeilen:zeilen,gelesen:Object.keys(wahl).length+wurf.length};
   }
-  // Missionsseiten: Werte wirken sichtbar (ZB-04), Vorteil statt fester Zahl.
+  function missionsBlock(titel,daten){
+    const box=document.createElement('div');box.className='fuer-mission';
+    const k=document.createElement('p');const s=document.createElement('strong');s.textContent=titel;k.appendChild(s);
+    const ul=document.createElement('ul');
+    daten.zeilen.forEach(z=>{const li=document.createElement('li');li.textContent=z;ul.appendChild(li);});
+    box.append(k,ul);return box;
+  }
+  // Missionsseiten: je Mission die Liste aus dem passenden Akt.
   const missionTreffer=datei.match(/^missionen([2-5])?\.html$/);
   if(missionTreffer){
-    const band=missionTreffer[1]||'1',cfg=ZB[band];
-    const auswahl=laden('open-or-burn-auswahl-band'+band,{});
-    const auto=berechnen(auswahl,band),probe=wipVorteil(auto);
+    const nr=missionTreffer[1]||'1';
+    const baende=[nr];
+    if(nr==='1')baende.push('1-shasvastii');
+    if(nr==='4'||nr==='5')baende.push(nr+'-aleph');
     const box=document.createElement('div');box.className='zustand-auto zb-mission';
-    const kopf=document.createElement('p');
-    kopf.innerHTML='<strong>Dein Stand aus dem Roman ('+cfg.titel+'):</strong> ';
-    const link=document.createElement('a');link.href=cfg.roman+'#zustandsblatt';
-    link.textContent='Zustandsblatt öffnen';kopf.appendChild(link);box.appendChild(kopf);
-    const lage=document.createElement('p');
-    lage.textContent='Alarmstufe '+auto.alarm+' von 3 · Informationen: '+auto.infos.length
-      +' · Entscheidungen: '+auto.eintraege.length+'.';
-    box.appendChild(lage);
-    if(auto.infos.length){
-      const liste=document.createElement('ul');
-      auto.infos.slice(0,2).forEach(info=>{
-        const li=document.createElement('li');
-        li.textContent='Wegen '+info.text+' (§'+info.von+'): Vorteil +3 auf WIP.';
-        liste.appendChild(li);});
-      if(auto.infos.length>2){
-        const li=document.createElement('li');
-        li.textContent='Weitere Informationen geben keinen weiteren Vorteil: '
-          +'alle Vorteile zusammen höchstens +6.';
-        liste.appendChild(li);}
-      box.appendChild(liste);
-    }
-    const satz=document.createElement('p');
-    satz.textContent=auto.eintraege.length
-      ?('Probe: W20 ≤ WIP '+(probe.netto?vorzeichen(probe.netto):'±0')
-        +' (Vorteile '+(probe.vorteil?vorzeichen(probe.vorteil):'±0')
-        +' aus Informationen, höchstens +6; Alarmstufe '
-        +(probe.alarmAbzug?vorzeichen(probe.alarmAbzug):'±0')
-        +'). Passende Gespräche und zusätzliche Figuren zählen ebenfalls je +3 '
-        +'als Vorteil, alle Vorteile zusammen höchstens +6. '
-        +'Keine festen Erschwernisse und keine feste Zielzahl.')
-      :'Noch keine Entscheidung im Roman angetippt. Sobald du liest und wählst, steht hier, was deine Informationen und die Alarmstufe für die Probe (W20 ≤ WIP) bedeuten.';
-    box.appendChild(satz);
-    if(auto.alarm>=2){
-      const warn=document.createElement('p');warn.className='zb-warnung';
-      warn.textContent='Alarmstufe '+auto.alarm+': '+(auto.alarm>=3
-        ?'Sie jagen dich offen — diese Mission wird schwerer.':'Sie suchen dich — Vorsicht an jeder Ecke.');
-      box.appendChild(warn);
-    }
+    baende.forEach(band=>{
+      const cfg=ZB[band],auswahl=laden('open-or-burn-auswahl-band'+band,{});
+      if(!Object.keys(auswahl).length&&!Object.keys(wuerfeLaden(band)).length)return;
+      const k=document.createElement('p');const a=document.createElement('a');
+      a.href=cfg.roman+'#zustandsblatt';a.textContent='Dein Spielstand: '+cfg.titel;
+      k.appendChild(a);box.appendChild(k);
+      for(let m=1;m<=5;m++){
+        const d=fuerMission(auswahl,band,m);
+        if(d.gelesen)box.appendChild(missionsBlock('Für Mission '+m,d));}
+    });
+    if(!box.children.length){
+      const p=document.createElement('p');
+      p.textContent='Dein Spielstand ist noch leer. Liest du zuerst den Akt im Roman, steht hier, was du in die Mission mitnimmst.';
+      box.appendChild(p);}
     const main=document.querySelector('main');
     if(main)main.prepend(box);
     return;
@@ -542,7 +579,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   const speichern=()=>{localStorage.setItem(auswahlSchluessel,JSON.stringify(auswahl));
     localStorage.setItem(manuellSchluessel,JSON.stringify(manuell));};
   const blatt=[...document.querySelectorAll('details.klapp')].find(d=>
-    (d.querySelector(':scope > summary')?.textContent||'').trim().startsWith('Zustandsblatt'));
+    (d.querySelector(':scope > summary')?.textContent||'').trim().startsWith('Dein Spielstand'));
   if(!blatt)return;
   blatt.id='zustandsblatt';
   const inhalt=blatt.querySelector(':scope > .klapp-inhalt')||blatt;
@@ -579,7 +616,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   }
   function exportieren(){
     const daten={typ:'open-or-burn-zustand',version:2,band:band,titel:cfg.titel,
-      datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell,ziele:laden('open-or-burn-ziele-band'+band.replace('-shasvastii',''),{})};
+      datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell,wuerfe:wuerfeLaden(band),ziele:laden('open-or-burn-ziele-band'+band.replace('-shasvastii',''),{})};
     const blob=new Blob([JSON.stringify(daten,null,2)],{type:'application/json'});
     const a=document.createElement('a');a.href=URL.createObjectURL(blob);
     a.download='zustandsblatt-band'+band+'.json';a.click();
@@ -592,7 +629,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     const anzahl=auto.eintraege.length;
     panel.innerHTML='';
     const kopf=document.createElement('p');
-    kopf.innerHTML='<strong>Ein Blatt, ein Stand — '+cfg.titel+'.</strong> '+anzahl
+    kopf.innerHTML='<strong>'+cfg.titel+'.</strong> '+anzahl
       +' Entscheidung'+(anzahl===1?'':'en')+' getroffen. Nur in diesem Browser gespeichert; '
       +'anderes Gerät = Export unten. Händisch ändern geht immer, deine Änderung bleibt stehen.';
     panel.appendChild(kopf);
@@ -620,8 +657,8 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     }
     // ZB-02: Lage auf einen Blick.
     const manuellZahl=kat=>{const m=String(manuell[kat]||'').match(/-?\d+/);return m?parseInt(m[0],10):null;};
-    const alarmAnzeige=klemme(manuellZahl('Alarmstufe')??auto.alarm,0,3);
-    const zeitAnzeige=3+auto.zeitAkt[aktAktuell];
+    const alarmAnzeige=klemme(manuellZahl('Alarmstufe')??auto.alarm,1,3);
+    const zeitAnzeige=auto.zeitAkt[aktAktuell];
     const bezEintraege=Object.entries(auto.summen['Beziehungen']||{}).sort((a,b)=>b[1]-a[1]);
     const infoAnzeige=auto.infos.length;
     const kern=document.createElement('div');kern.className='zb-kern';
@@ -637,14 +674,14 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       kernKarte('EI-Druck',auto.eiDruck+' / 3',auto.eiDruck===0?'eigene Entscheidung':auto.eiDruck===1?'der EI hört mit':auto.eiDruck===2?'der EI drängt':'nur noch Gehorsam',auto.eiDruck>=2?'gefahr':auto.eiDruck===1?'warn':'gut');
     }else{
       kernKarte('Alarmstufe',alarmAnzeige+' / 3',
-        ['niemand weiß, dass du da bist','sie ahnen etwas','sie suchen dich','sie jagen dich offen'][alarmAnzeige],
+        ['sie ahnen etwas','sie suchen dich','sie jagen dich offen'][alarmAnzeige-1],
         alarmAnzeige>=3?'gefahr':alarmAnzeige===2?'warn':'gut');
     }
-    kernKarte('Zeit Akt '+aktAktuell,zeitAnzeige+' / 3',
-      zeitAnzeige<=0?'Frist weg — die Geschichte entscheidet ohne dich':zeitAnzeige===1?'es wird eng':'noch Luft',
-      zeitAnzeige<=0?'gefahr':zeitAnzeige===1?'warn':'gut');
+    kernKarte('Zeit Akt '+aktAktuell,vorzeichen(zeitAnzeige),
+      zeitAnzeige<0?'in der Mission ein Befehl weniger':zeitAnzeige>0?'in der Mission ein Befehl mehr':'ausgeglichen',
+      zeitAnzeige<0?'warn':'gut');
     kernKarte('Informationen',String(infoAnzeige),
-      infoAnzeige?'Vorteil '+vorzeichen(wipVorteil(auto).vorteil)+' auf WIP in der Mission (höchstens +6)':'noch kein Wissen gesammelt',
+      infoAnzeige?'in der Mission einmal 3 dazuzählen':'noch kein Wissen gesammelt',
       infoAnzeige?'gut':'warn');
     if(bezEintraege.length){
       const [name,wert]=bezEintraege[0];
@@ -655,6 +692,9 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     const schuldenZeilen=(auto.texte['Schulden']||[]).length+Object.keys(auto.summen['Schulden']||{}).length;
     kernKarte('Schulden',String(schuldenZeilen),schuldenZeilen?'offen — jemand wartet':'keine offene Schuld',schuldenZeilen?'warn':'gut');
     panel.appendChild(kern);
+    for(let m=1;m<=aktAktuell;m++){
+      const d=fuerMission(auswahl,band,m);
+      if(d.gelesen)panel.appendChild(missionsBlock('Für Mission '+m,d));}
     if(!anzahl&&!Object.keys(manuell).length){
       const leer=document.createElement('p');leer.className='zustand-auto-leer';
       leer.textContent='Noch nichts eingetragen. Sobald du eine Auswahl angetippt hast, trägt sie sich hier ein.';
@@ -719,7 +759,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       if(kat==='Zeit')massstab=' · Start 3 je Akt: '+[1,2,3,4,5].map(a=>'Akt '+a+' '+(3+auto.zeitAkt[a])+'/3').join(' · ');
       if(kat==='Beziehungen')massstab=' · Skala −3…+3 (fremd/vertraut/Familie)';
       if(kat.startsWith('Ruf'))massstab=' · Skala −3…+3, Stand '+vorzeichen(auto.summeKat(kat))+' ('+rufWort(auto.summeKat(kat))+')';
-      if(kat==='Informationen')massstab=' · Vorteil '+vorzeichen(wipVorteil(auto).vorteil)+' auf WIP (höchstens +6)';
+      if(kat==='Informationen')massstab=' · in der Mission einmal 3 dazuzählen';
       titel.textContent=kat+massstab+(kat in manuell?' · händisch geändert':'');
       kopfZeile.appendChild(titel);
       const h=hilfe(kat);if(h)kopfZeile.appendChild(h);
@@ -798,11 +838,10 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     // ZB-04: Ausgangsstufe vorschlagen, nicht erzwingen.
     if(max>=225||anzahl>=80){
       const bezPos=bezEintraege.filter(([,w])=>w>0).reduce((a,[,w])=>a+w,0);
-      let vorschlag=cfg.ausgang[0],grund='Werte im Rahmen: Alarmstufe '+alarmAnzeige
-        +', Zeit Akt '+aktAktuell+' '+zeitAnzeige+'/3, Informationen '+infoAnzeige+'.';
-      if(alarmAnzeige>=3||zeitAnzeige<=0||schuldenZeilen>=3){
-        vorschlag='Preis';grund='Alarmstufe '+alarmAnzeige+', Zeit '+zeitAnzeige
-          +'/3, offene Schulden '+schuldenZeilen+': Der Ausgang kostet.';
+      let vorschlag=cfg.ausgang[0],grund='Alarm '+alarmAnzeige+', Informationen '+infoAnzeige+'.';
+      if(alarmAnzeige>=3){
+        vorschlag=(band==='1'||band==='2'||band==='1-shasvastii')?'Asche':'Preis';
+        grund=(band==='1-shasvastii'?'Druck der EI ':'Alarm ')+alarmAnzeige+': Der Ausgang kostet.';
       }else if(infoAnzeige>=6&&bezPos>=2){
         vorschlag=band==='3'?'Namen':(band==='2'?'Vorschrift':'Samen');
         grund='Informationen '+infoAnzeige+' und Beziehungen +'+bezPos
@@ -853,7 +892,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       if(titel)b.title=titel;b.addEventListener('click',aktion);knoepfe.appendChild(b);
       knoepfe.appendChild(document.createTextNode(' '));return b;
     }
-    knopf('Blatt drucken / als PDF','Aktuellen Stand sauber auf eine Seite setzen',()=>{
+    knopf('Spielstand drucken / als PDF','Aktuellen Stand sauber auf eine Seite setzen',()=>{
       document.documentElement.classList.add('zb-druck');
       const fertig=()=>{document.documentElement.classList.remove('zb-druck');
         window.removeEventListener('afterprint',fertig);};
@@ -861,9 +900,9 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     knopf('Stand exportieren','JSON-Datei für anderes Gerät oder Sicherung',exportieren);
     knopf('Stand kopieren','JSON in die Zwischenablage',async()=>{
       const daten={typ:'open-or-burn-zustand',version:2,band:band,titel:cfg.titel,
-        datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell,ziele:laden('open-or-burn-ziele-band'+band.replace('-shasvastii',''),{})};
+        datum:new Date().toISOString(),auswahl:auswahl,manuell:manuell,wuerfe:wuerfeLaden(band),ziele:laden('open-or-burn-ziele-band'+band.replace('-shasvastii',''),{})};
       try{await navigator.clipboard.writeText(JSON.stringify(daten,null,2));
-        alert('Stand kopiert. Auf dem anderen Gerät im Zustandsblatt importieren.');}
+        alert('Stand kopiert. Auf dem anderen Gerät im Spielstand importieren.');}
       catch(e){prompt('Stand kopieren:',JSON.stringify(daten));}});
     const dateiFeld=document.createElement('input');dateiFeld.type='file';
     dateiFeld.accept='.json,application/json';dateiFeld.hidden=true;
@@ -875,8 +914,8 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
         if(String(daten.band)!==String(band)&&!confirm('Stand ist von Band '+daten.band
           +', dieses Blatt ist Band '+band+'. Trotzdem importieren?'))return;
         auswahl=daten.auswahl||{};manuell=daten.manuell||{};if(daten.ziele)localStorage.setItem('open-or-burn-ziele-band'+band.replace('-shasvastii',''),JSON.stringify(daten.ziele));
-        speichern();markieren();zeigen();alert('Stand importiert.');
-      }).catch(()=>alert('Import fehlgeschlagen: keine gültige Zustandsblatt-Datei.'));
+        localStorage.setItem('open-or-burn-wurf-band'+band,JSON.stringify(daten.wuerfe||{}));speichern();markieren();zeigen();alert('Stand importiert.');
+      }).catch(()=>alert('Import fehlgeschlagen: keine gültige Spielstand-Datei.'));
     });
     knoepfe.appendChild(dateiFeld);
     knopf('Stand importieren','JSON-Datei von einem anderen Gerät',()=>dateiFeld.click());
@@ -890,7 +929,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
           const t=feldText(auto,kat);if(t&&!werte[kat])werte[kat]=t;});
         localStorage.setItem('open-or-burn-uebertrag-band'+cfg.naechster,JSON.stringify(
           {von:band,vonTitel:cfg.titel,datum:new Date().toISOString(),werte:werte,uebernommen:false}));
-        alert('Übertrag gespeichert. In '+cfg.naechsterTitel+' fragt das Zustandsblatt, ob es ihn übernehmen soll.');});
+        alert('Übertrag gespeichert. In '+cfg.naechsterTitel+' fragt der Spielstand, ob er ihn übernehmen soll.');});
     if(anzahl)knopf('Letzte Entscheidung rückgängig','',()=>{
       const eintraege=Object.entries(auswahl);
       eintraege.sort((a,b)=>((a[1].zeit||0)-(b[1].zeit||0))||(a[0]-b[0]));
@@ -904,11 +943,10 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       if(confirm('Vor dem Zurücksetzen den Stand exportieren? OK = erst exportieren, Abbrechen = ohne Export weiter.'))
         exportieren();
       if(!confirm('Alle getroffenen Entscheidungen und Einträge für '+cfg.titel+' löschen?'))return;
-      auswahl={};manuell={};speichern();markieren();zeigen();});
+      auswahl={};manuell={};localStorage.removeItem('open-or-burn-wurf-band'+band);speichern();markieren();zeigen();document.dispatchEvent(new Event('ob-stand'));});
     panel.appendChild(knoepfe);
     const hinweis=document.createElement('p');hinweis.className='zb-hinweis';
-    hinweis.textContent='Nur in diesem Browser gespeichert. Browser-Daten gelöscht = Stand weg, '
-      +'wenn du ihn nicht exportiert hast. Die Probe (W20 ≤ WIP, Vorteile und Alarm-Abzug) steht auch auf der Missionsseite.';
+    hinweis.textContent='Dein Spielstand bleibt auf diesem Gerät. Löschst du die Browserdaten, ist er weg.';
     panel.appendChild(hinweis);
   }
   function markieren(){
@@ -932,9 +970,19 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       const text=roh.replace(hText,'').trim().replace(/\s*\[.*?\]\s*→.*$/,'').replace(/\s*→\s*Abschnitt\s*\d+\s*$/,'').trim();
       auswahl[von]={ziel:ziel,text:text,zeit:Date.now(),
         wirkungen:klammer?klammer[1].split(';').map(s=>s.trim()).filter(Boolean):[]};
-      speichern();markieren();zeigen();
+      speichern();markieren();zeigen();document.dispatchEvent(new Event('ob-stand'));
     });
   });
+  const wurfSchluessel='open-or-burn-wurf-band'+band;
+  const wurfAendern=f=>{const w=wuerfeLaden(band);f(w);
+    localStorage.setItem(wurfSchluessel,JSON.stringify(w));zeigen();
+    document.dispatchEvent(new Event('ob-stand'));};
+  window.OB={
+    alarmVor:nr=>alarmLauf(auswahl,wuerfeLaden(band),band,nr),
+    wurfLesen:(nr,i)=>wuerfeLaden(band)[nr+'#'+i],
+    wurfSpeichern:(nr,i,g)=>wurfAendern(w=>{w[nr+'#'+i]=g;}),
+    wurfLoeschen:(nr,i)=>wurfAendern(w=>{delete w[nr+'#'+i];})
+  };
   markieren();zeigen();
   if(location.hash==='#zustandsblatt'){blatt.open=true;}
 })();
@@ -942,7 +990,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
 // Missionsziele abhaken (KONZEPT-MISSIONSZIELE-ABHAKEN.md, Rinaldo 2026-12-29):
 // Jedes Ziel Kästchen+Punkte, je Seite getrennt, Classified verdeckt wählen
 // und erst am Ende aufdecken, Abschluss-Knopf zählt für Kampagne (max. 11 je
-// Mission, 55 je Band) und trägt ins Zustandsblatt ein. Solo: Gegenseite
+// Mission, 55 je Band) und trägt in deinen Spielstand ein. Solo: Gegenseite
 // leer = nicht gespielt. Speicher wie Gelesen, Export/Import mit Zustandsblatt.
 (function(){
   const bloecke=[...document.querySelectorAll('.mz')];
@@ -981,7 +1029,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
         +fertig+' von 5 Missionen abgeschlossen';
       if(fertig===5)text+=' · Wertung: '+(punkte>=44?'44–55 — stark, aber lies die Gedenkliste laut vor'
         :punkte>=28?'28–43 — erreicht, mit Preis':'unter 28 — überlebt ist auch ein Ausgang')
-        +' · Ausgangsvorschlag steht im Zustandsblatt, überschreibbar';
+        +' · Ausgangsvorschlag steht in deinem Spielstand, überschreibbar';
       else if(!fertig)text+=' · noch nicht gespielt';
       return text;
     }).join('  |  ');
@@ -1247,4 +1295,104 @@ header.hat-menue nav{display:none}
   document.addEventListener('toggle',()=>baueWeiterBreit(),true);
   new MutationObserver(()=>{knopf.textContent=header.classList.contains('menue-offen')?'✕':'☰';})
     .observe(header,{attributes:true,attributeFilter:['class']});
+})();
+
+/* Wuerfelfeld am Abschnitt (KONZEPT-LESBARKEIT.md, Abschnitt 5).
+   Laeuft nach dem Spielstand und benutzt dessen window.OB. */
+(function(){
+  const felder=[...document.querySelectorAll('.wurf[data-wurf]')];
+  if(!felder.length)return;
+  const OB=window.OB||(function(){
+    // Seiten ohne Spielstand (Gegenseiten): Wuerfe nur je Seite merken.
+    const k='open-or-burn-wurf-'+(location.pathname.split('/').pop()||'');
+    const lies=()=>{try{return JSON.parse(localStorage.getItem(k)||'{}')||{};}catch(e){return {};}};
+    const setz=f=>{const w=lies();f(w);try{localStorage.setItem(k,JSON.stringify(w));}catch(e){}
+      document.dispatchEvent(new Event('ob-stand'));};
+    return {alarmVor:nr=>Object.entries(lies()).map(([x,w])=>[parseInt(x,10),w.ok?-1:1])
+        .filter(e=>e[0]<nr).sort((a,b)=>a[0]-b[0]).reduce((a,e)=>Math.max(1,Math.min(3,a+e[1])),1),
+      wurfLesen:(nr,i)=>lies()[nr+'#'+i],wurfSpeichern:(nr,i,g)=>setz(w=>{w[nr+'#'+i]=g;}),
+      wurfLoeschen:(nr,i)=>setz(w=>{delete w[nr+'#'+i];})};
+  })();
+  function bauen(feld,idx){
+    let d;try{d=JSON.parse(feld.dataset.wurf);}catch(e){return;}
+    const abschnitt=feld.closest('details[id^="abschnitt-"]');
+    if(!abschnitt)return;
+    const nr=parseInt(abschnitt.id.split('-')[1],10);
+    const wert=d.shas?'Druck der EI':'Alarm';
+    const vorteile=new Set();
+    let alarm=1,alarmSelbst=false;
+    feld.classList.add('an');
+    feld.querySelector('.wurf-schwer').hidden=true;
+    const liste=feld.querySelector('.wurf-vorteile');
+    if(liste)[...liste.children].forEach((li,i)=>{
+      const b=document.createElement('button');b.type='button';b.textContent=li.textContent;
+      b.setAttribute('aria-pressed','false');
+      b.addEventListener('click',()=>{vorteile.has(i)?vorteile.delete(i):vorteile.add(i);
+        b.setAttribute('aria-pressed',vorteile.has(i));rechnen();});
+      li.textContent='';li.appendChild(b);});
+    const zeile=document.createElement('div');zeile.className='wurf-alarm';
+    const minus=document.createElement('button'),plus=document.createElement('button'),stand=document.createElement('span');
+    minus.type=plus.type='button';minus.textContent='−';plus.textContent='+';
+    minus.setAttribute('aria-label',wert+' senken');plus.setAttribute('aria-label',wert+' erhöhen');
+    minus.addEventListener('click',()=>{alarm=Math.max(1,alarm-1);alarmSelbst=true;rechnen();});
+    plus.addEventListener('click',()=>{alarm=Math.min(3,alarm+1);alarmSelbst=true;rechnen();});
+    zeile.append(minus,stand,plus);
+    const los=document.createElement('div');los.className='wurf-los';
+    const wuerfel=document.createElement('button');wuerfel.type='button';wuerfel.className='wurf-wuerfel';
+    wuerfel.textContent='20';wuerfel.setAttribute('aria-label','Würfeln');
+    const knopf=document.createElement('button');knopf.type='button';knopf.className='wurf-knopf';knopf.textContent='Würfeln';
+    los.append(wuerfel,knopf);
+    const selbst=document.createElement('p');selbst.className='wurf-hilfe wurf-hilfe-selbst';
+    selbst.textContent='Selbst gewürfelt? Tippe deine Zahl an.';
+    const pyramide=document.createElement('div');pyramide.className='wurf-pyramide';
+    const tasten=[];let z=1;
+    [2,3,4,5,6].forEach(breite=>{
+      const r=document.createElement('div');r.className='wurf-reihe';
+      for(let i=0;i<breite;i++,z++){
+        const t=document.createElement('button');t.type='button';t.textContent=z;const n=z;
+        t.addEventListener('click',()=>ergebnis(n));tasten.push(t);r.appendChild(t);}
+      pyramide.appendChild(r);});
+    const aus=document.createElement('div');aus.setAttribute('aria-live','polite');
+    const ja=feld.querySelector('.wurf-ja');
+    feld.insertBefore(zeile,ja);feld.insertBefore(los,ja);
+    feld.insertBefore(selbst,ja);feld.insertBefore(pyramide,ja);feld.insertBefore(aus,ja);
+    const ziel=()=>d.zahl+Math.min(6,3*vorteile.size)-3*(alarm-1);
+    function rechnen(){
+      if(!alarmSelbst)alarm=OB.alarmVor(nr);
+      stand.textContent=wert+' '+alarm+' von 3';
+      feld.querySelector('.wurf-zahl').textContent=ziel()+' oder weniger';
+      tasten.forEach((t,i)=>t.classList.toggle('gut',i+1<=ziel()));
+    }
+    function zeigen(g){
+      feld.classList.add('fertig');aus.innerHTML='';
+      const box=document.createElement('div');box.className='wurf-ergebnis'+(g.ok?'':' schlecht');
+      const kopf=document.createElement('p');const s=document.createElement('strong');
+      s.textContent=(g.ok?'Geschafft':'Nicht geschafft')+' · du hast '+g.zahl+' gewürfelt ('+g.ziel+' oder weniger war nötig).';
+      kopf.appendChild(s);
+      const text=document.createElement('p');
+      text.textContent=(g.ok?ja:feld.querySelector('.wurf-nein')).textContent.replace(/^[^:]+:\s*/,'');
+      box.append(kopf,text);
+      const knoepfe=document.createElement('div');knoepfe.className='wurf-knoepfe';
+      const weiter=document.createElement('button');weiter.type='button';weiter.textContent='Weiter ↓';
+      weiter.addEventListener('click',()=>{const w=abschnitt.querySelector('.entscheidungen');
+        if(w)w.scrollIntoView({behavior:'smooth',block:'center'});});
+      const neu=document.createElement('button');neu.type='button';neu.textContent='Zurücksetzen';
+      neu.addEventListener('click',()=>{OB.wurfLoeschen(nr,idx);feld.classList.remove('fertig');aus.innerHTML='';
+        tasten.forEach(t=>t.classList.remove('gewaehlt'));alarmSelbst=false;rechnen();});
+      knoepfe.append(weiter,neu);box.appendChild(knoepfe);aus.appendChild(box);
+    }
+    function ergebnis(n){
+      const ok=n<=ziel();
+      const g={ok:ok,zahl:n,ziel:ziel(),alarm:alarm,wirkungen:ok?d.ja:d.nein};
+      OB.wurfSpeichern(nr,idx,g);zeigen(g);
+    }
+    const wuerfeln=()=>ergebnis(1+Math.floor(Math.random()*20));
+    wuerfel.addEventListener('click',wuerfeln);knopf.addEventListener('click',wuerfeln);
+    const alt=OB.wurfLesen(nr,idx);
+    if(alt){alarm=alt.alarm;rechnen();zeigen(alt);}else rechnen();
+    document.addEventListener('ob-stand',()=>{if(!feld.classList.contains('fertig'))rechnen();});
+  }
+  const zaehler={};
+  felder.forEach(f=>{const a=f.closest('details[id^="abschnitt-"]');const k=a?a.id:'';
+    zaehler[k]=(zaehler[k]||0)+1;bauen(f,zaehler[k]);});
 })();

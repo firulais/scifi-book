@@ -1,8 +1,24 @@
 # Akt 4: Der Sin-Eater wartet
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Lage an Bord — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 169
 
@@ -92,7 +108,17 @@ Rafael „Nulo“ Ibáñez saß vor einem Terminal, das nicht ihm gehörte, in e
 
 Denis schrieb: *Nicht rennen.* „Aisha sagt, Vorbereitung ist die halbe Ehe. Die andere Hälfte ist Entschuldigung.“
 
-> **Kipppunkt — Rafael Ibáñez (WIP):** Wirf W20 ≤ Rafaels WIP, ob die Vorbereitung den Zugriff trägt. Vorteile: Denis' Papiernotizen, Veras Ablenkung im System, ein ruhiger Moment ohne Alarm (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Zeit und Ruhe für den Zugriff, Information über die Schlösser. Fehlschlag: Alarmstufe +1, Kholod erfährt vom Versuch. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Ist Rafaels Vorbereitung gut genug für den Zugriff?
+Wer: Rafael
+Zahl: 13
+Vorteil: Du hast die Notizen von Denis.
+Vorteil: Vera lenkt das System ab.
+Vorteil: Es gibt einen ruhigen Moment.
+Geschafft: Ihr habt Zeit und versteht die Schlösser.
+Nicht geschafft: Kholod erfährt von dem Versuch.
+Eintrag geschafft: Zeit+1; Info+1
+```
 
 „Vera sagt, ich entschuldige mich zu viel und sage zu wenig.“ Rafael sah auf seine Hände. „Mario hat mich bezahlt, weil ich schweigen kann. Vielleicht sollte ich heute einmal laut sein.“
 
@@ -166,8 +192,8 @@ Mara spürte, wie das Schiff die Luft anhielt. Anselm in seiner Nische, Gruppe z
 
 Kholods Stimme: „Beginnen wir. Erste Schicht Versiegelung in sechzig Sekunden.“
 
-**[1]** Carmen die Kinder aus der Kapelle in die Werkstatt tragen lassen, trotz Knie. [Menschen zuerst; Verletzung: Carmen möglich] → 176
-**[2]** Rafael den ersten Zugriff versuchen lassen, jetzt, vorbereitet. [Kipppunkt: Rafael, WIP; Alarm bei Fehlschlag] → 177
+**[1]** Carmen die Kinder aus der Kapelle in die Werkstatt tragen lassen, trotz Knie. [Menschen zuerst] → 176
+**[2]** Rafael den ersten Zugriff versuchen lassen, jetzt, vorbereitet. [Alarm bei Fehlschlag] → 177
 **[3]** Lucia vor die Juristin treten lassen, Herz gegen Mappe. [Beziehung: Lucia; Ruf: Besatzung] → 178
 **[4]** Tobias den Abbruch laut aussprechen lassen, vor allen. [Gewissen: Tobias; Konflikt: Lucia] → 179
 **[5]** Zweite Sicht: Pablo Reyes will Held sein und Inés Duarte hält ihn fest. [Zweite Sicht: Nomads] → 180
@@ -202,7 +228,17 @@ Denis zählte laut mit, weil Papier Zählen liebte und Rafael Stille hasste, wen
 
 „Ich kann ihn erraten, wie man ein Rezept errät. Mit Hunger und Fehlern.“ Er atmete. „Aber wenn ich fehle, meldet der Kern uns an Kholod, und die erste Schicht versiegelt sich über unseren Fingern. Also halte die Tür im Blick, Denis, und sag mir, wenn Piotr Lan mit seinem Scanner um die Ecke kommt.“
 
-> **Kipppunkt — Rafael Ibáñez (WIP):** Wirf W20 ≤ Rafaels WIP für den ersten Zugriff. Vorteile: Vorbereitung, Denis' Zahlen, Veras Ablenkung im System (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Das erste Schloss öffnet sich leise, Zeit gewonnen. Fehlschlag: Alarmstufe +1, die erste Schicht versiegelt sich schneller, Kholod weiß Bescheid. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Öffnet Rafael das erste Schloss?
+Wer: Rafael
+Zahl: 13
+Vorteil: Alles ist gut vorbereitet.
+Vorteil: Du hast die Zahlen von Denis.
+Vorteil: Vera lenkt das System ab.
+Geschafft: Das Schloss geht leise auf.
+Nicht geschafft: Die erste Sicherung schließt sich schneller.
+Eintrag geschafft: Zeit+1
+```
 
 Rafael fluchte leise auf Spanisch, dann auf Russisch, dann in einer Sprache, die nur Hacker und Vera verstanden. Das Terminal wurde grün. Nicht ganz. Ein Streifen Grün wie ein Türspalt.
 
@@ -296,7 +332,18 @@ Das Audit-Team rückte vor, langsam, professionell, Waffen nicht erhoben, aber b
 
 Dann bewegte sich Jonas Reber zu schnell. Vielleicht stolperte er. Vielleicht griff er nach seinem Funkgerät. Vielleicht war er jung und hatte Angst und seine Hand tat, was Angst tut. Anselms Mk12 kam hoch, Neurokinetik griff, der Korridor wurde zu einer einzigen Linie zwischen Finger und Ziel.
 
-> **Kipppunkt — Anselm Vogt (WIP):** Wirf W20 ≤ Anselms WIP, ob das Warten hält. Vorteile: ein Name, der ausgesprochen wird; Kinder, die sichtbar sind; ein Befehl, der Schüsse verbietet (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Kein Schuss, Ruf und Beziehung steigen, Zeit gewonnen. Fehlschlag: Alarmstufe +1, jemand wird verletzt oder eine Waffe geht los, Schuld bleibt. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Wartet Anselm ab, ohne dass ein Schuss fällt?
+Wer: Anselm
+Zahl: 12
+Vorteil: Ein Name wurde ausgesprochen.
+Vorteil: Die Kinder sind gut sichtbar.
+Vorteil: Es gibt den Befehl, nicht zu schießen.
+Geschafft: Kein Schuss fällt. Man vertraut dir mehr.
+Nicht geschafft: Anselm wird am Arm verletzt, und eine Schuld bleibt.
+Eintrag geschafft: Ruf:Besatzung+1; Zeit+1
+Eintrag nicht geschafft: Verl:Anselm,Arm; Schuld:offen
+```
 
 Mara hörte Miriam in der Kapelle sagen: „Anselm. Name. Sag den Namen.“
 
@@ -307,7 +354,7 @@ Der Schuss fiel nicht.
 **[1]** Anselm den Namen des Sicherheitsmanns zurufen, den Ruth durchs Glas gelesen hat. [Beziehung: Anselm/Ruth; Schuss verhindert] → 182
 **[2]** Céleste aus der Kapelle treten lassen, ODD flimmernd, als Schild. [Risiko: Céleste; Beziehung: Miriam] → 183
 **[3]** Bruno und Lucia gemeinsam den Korridor deeskalieren lassen. [Beziehung: Bruno/Lucia; Ruf] → 184
-**[4]** Vera einen E/Mauler einsetzen lassen, Waffen statt Menschen stoppen. [Kipppunkt: Vera, WIP; Alarm] → 185
+**[4]** Vera einen E/Mauler einsetzen lassen, Waffen statt Menschen stoppen. [Alarm] → 185
 **[5]** Zweite Sicht: Kholod hört zu und rechnet neu. [Zweite Sicht: Tunguska-Stimme] → 186
 
 ## 182
@@ -372,7 +419,16 @@ Ihr **E/Mauler** war kein Gewehr. Es war ein Gerät, das elektromagnetische Ladu
 
 „Rafael“, flüsterte sie in den Kanal, „wenn ich das werfe, fallen ihre Waffen aus. Und meine Tarnung auch. Und vielleicht dein Terminal. Halt dich fest und zähl mit, wie Denis auf Papier.“
 
-> **Kipppunkt — Vera Antonova (WIP):** Wirf W20 ≤ Veras WIP für den E/Mauler. Vorteile: Tarnung, Rafaels Warnung, Jonas' Name ist bekannt (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Waffen und Systeme stoppen, niemand wird verletzt, Vera bleibt unbemerkt. Fehlschlag: Alarmstufe +1, ihre Tarnung fällt, ein System meldet den Eingriff an Kholod. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Legt Vera die Waffen und Systeme lahm, ohne entdeckt zu werden?
+Wer: Vera
+Zahl: 12
+Vorteil: Du hast eine gute Tarnung.
+Vorteil: Rafael hat dich gewarnt.
+Vorteil: Du kennst den Namen Jonas.
+Geschafft: Alles steht still, und niemand wird verletzt.
+Nicht geschafft: Veras Tarnung fällt, und Kholod erfährt davon.
+```
 
 „Vera“, sagte Rafael, „du hast Angst vor Nähe. Das hier ist Nähe. Vier bewaffnete Leute und ein Jonas.“
 
@@ -414,7 +470,17 @@ Rafael kniete am Terminal. Denis stand mit Papier daneben. Lucia links, Tobias r
 
 „Drei Schlüssel gleichzeitig“, sagte Rafael. „Lucia: Herz. Tobias: Gewissen. Elena: Suppe. Ich meine: Berechtigung. Wenn einer fehlt, versiegelt sich alles und Kholod bekommt den Kern als geschlossene Rechnung. Wenn alle da sind, öffnen wir vor Zeugen, und Kholods zweite Schicht kommt in vier Minuten.“
 
-> **Kipppunkt — Rafael Ibáñez (WIP):** Wirf W20 ≤ Rafaels WIP, ob die drei Schlüssel gleichzeitig greifen. Vorteile: Vorbereitung, ausgesprochene Namen, Zeugen aus dem Audit-Team (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Die Schlösser öffnen sich, ohne dass die Versiegelung zuschlägt. Fehlschlag: Alarmstufe +1, die zweite Schicht rückt näher, Zeit geht verloren. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Greifen alle drei Schlüssel zur gleichen Zeit?
+Wer: Rafael
+Zahl: 13
+Vorteil: Alles ist gut vorbereitet.
+Vorteil: Die Namen wurden ausgesprochen.
+Vorteil: Jemand vom Prüfteam schaut zu.
+Geschafft: Die Schlösser gehen auf.
+Nicht geschafft: Ihr verliert Zeit, und die zweite Sicherung rückt näher.
+Eintrag nicht geschafft: Zeit-1
+```
 
 „Was steht in dem Kern, Rafael?“, fragte Mara. „Sag es laut. Alle sollen es hören, bevor wir ihn öffnen.“
 
@@ -428,7 +494,7 @@ Stille im Korridor. Lina griff Maras Arm. Denis schrieb nichts. Das war bei ihm 
 
 „Öffnen“, sagte Elena, „und danach essen wir. Wer Akten liest, braucht Suppe. Das ist ein Gesetz.“
 
-**[1]** Alle drei Schlüssel gleichzeitig einsetzen. [Kipppunkt: Rafael, WIP; Alarm/Zeit] → 188
+**[1]** Alle drei Schlüssel gleichzeitig einsetzen. [Alarm/Zeit] → 188
 **[2]** Rafael und Vera zuerst das System täuschen lassen. [Beziehung: Rafael/Vera; Vorteil +3] → 189
 **[3]** Denis die Papierwahrheit gegen das System stellen lassen. [Information: Denis; Schuld] → 190
 **[4]** Lina und Yara Noa aus der Kapelle holen, damit ihre Akte ein Gesicht hat. [Beziehung: Yara/Noa; Ruf] → 191
@@ -448,7 +514,15 @@ Lucia legte die Hand auf das Schloss. Tobias legte seine daneben. Elena legte ih
 
 Etwas klickte, tief im Metall, wie ein Schloss, das sich an Hände erinnerte. Das Terminal wurde grün. Dann gelb. Dann grün, tiefer, wie Wasser, in dem man stehen konnte.
 
-> **Kipppunkt — Elena Quintana (WIP):** Wirf W20 ≤ Elenas WIP, ob das Rezeptschloss sie erkennt. Vorteile: Lucias und Tobias' Hände an den anderen Schlössern, Zeugen, die nicht drängen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Das Schloss öffnet sich leise, Elena behält die Deutung ihres Rezepts. Fehlschlag: Alarmstufe +1, Kholod erfährt das Schlüsselwort aus dem Protokoll. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Erkennt das Rezeptschloss Elena?
+Wer: Elena
+Zahl: 12
+Vorteil: Lucia und Tobias helfen an den anderen Schlössern.
+Vorteil: Die Zeugen drängen nicht.
+Geschafft: Das Schloss geht leise auf.
+Nicht geschafft: Kholod erfährt das Schlüsselwort.
+```
 
 „Zweites Schloss offen“, flüsterte Rafael. „Drittes — es liest Elena. Es liest ihr Rezept. Mario, du sentimentaler Verbrecher. Das Schlüsselwort ist ein Rezept für Suppe, die man kocht, wenn jemand gestorben ist und die Lebenden trotzdem essen müssen.“
 
@@ -556,9 +630,9 @@ Ein Schuss fiel. Oben auf dem Steg. Marek hatte auf Anselms Nische gezielt, als 
 
 Oben senkte sich Mareks Gewehr. Langsam. Quer. Piotr Lan ließ das Lüftungsgitter los, die blutende Hand ans Tuch gepresst, und rief zu Jonas hinüber: „Keiner schießt mehr. Keiner.“ Jonas Reber, Waffe halb erhoben, nickte wie ein Mann, der froh war, dass ihm jemand den Befehl abnahm.
 
-**[1]** Carmen trotz Knie die Tür zur Werkstatt halten lassen. [Verletzung: Carmen; Menschen zuerst] → 194
+**[1]** Carmen trotz Knie die Tür zur Werkstatt halten lassen. [Verletzung: Carmen, Bein; Menschen zuerst] → 194
 **[2]** Elena die Küche als Festung und Verbandplatz öffnen lassen. [Beziehung: Elena; Heilung] → 195
-**[3]** Nadia Okafor finden, die vor Stille und Schuss Angst hat. [Verletzung: Nadia; Beziehung] → 196
+**[3]** Nadia Okafor finden, die vor Stille und Schuss Angst hat. [Verletzung: Nadia, Arm; Beziehung] → 196
 **[4]** Inés Duarte zu ihrer Mutter schicken und Pablo an ihre Stelle stellen. [Zweite Sicht: Nomads] → 197
 **[5]** Zweite Sicht: Ilya und Ruth sehen einander durchs Glas und schießen nicht. [Zweite Sicht: Scharfschützen] → 198
 
@@ -798,7 +872,18 @@ Kholods Stimme aus dem Lautsprecher, jetzt ohne Höflichkeit, nur noch müde: �
 
 „Ja“, sagte Mara. „Vor allen. Mit Namen. Das ist der Unterschied zwischen Audit und Wahrheit: Audit liest allein und verkauft. Wahrheit liest zusammen und trägt.“
 
-> **Kipppunkt — Rafael Ibáñez (WIP):** Wirf W20 ≤ Rafaels WIP, ob die letzte Schicht sich offen und vor allen Zeugen öffnet, statt sich zu versiegeln. Vorteile: drei Schlüssel gleichzeitig, Vorbereitung, Zeugen aus dem Audit-Team (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Der Kern ist offen und alle an Bord wissen es; Information steigt. Fehlschlag: Alarmstufe +1, die Versiegelung frisst Zeit, ALEPH und O-12 greifen härter ein. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Öffnet sich die letzte Sicherung vor aller Augen?
+Wer: Rafael
+Zahl: 13
+Vorteil: Alle drei Schlüssel greifen gleichzeitig.
+Vorteil: Alles ist gut vorbereitet.
+Vorteil: Jemand vom Prüfteam schaut zu.
+Geschafft: Der Datenkern ist offen, und alle wissen es.
+Nicht geschafft: Es kostet viel Zeit, und die Aufsicht greift härter ein.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 Denis schrieb: *Offen = Gefahr. Geschlossen = Verkauf. Wähle Gefahr mit Namen.*
 
@@ -826,7 +911,19 @@ Der Kern öffnete sich. Nicht mit einem Knall. Mit einem Seufzen kalter Luft und
 
 Kholod schwieg lange. Dann: „Lesen Sie, Frau Voss. Lesen Sie laut. Wenn es schon eine Lesung ist, dann wenigstens eine ehrliche.“
 
-> **Kipppunkt — Mara Voss (WIP 12):** Wirf W20 ≤ 12, ob das laute Lesen die Lage hält. Vorteile: ausgesprochene Namen, Denis' Papier, Leutnantin und Leutnant mit einem Befehl, Zeugen aus dem Audit-Team (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Die Lesung bleibt ruhig, Ruf und Information steigen. Fehlschlag: Alarmstufe +1, Panik oder Verfahren sprengen die Lesung, Zeit geht verloren. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Bleiben alle ruhig, während du laut vorliest?
+Wer: Mara
+Zahl: 12
+Vorteil: Die Namen wurden ausgesprochen.
+Vorteil: Du hast die Papiere von Denis.
+Vorteil: Zwei Leutnants geben einen klaren Befehl.
+Vorteil: Jemand vom Prüfteam schaut zu.
+Geschafft: Die Lesung bleibt ruhig, und man achtet dich mehr.
+Nicht geschafft: Es gibt Streit, und du verlierst Zeit.
+Eintrag geschafft: Ruf:Besatzung+1; Info+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 Mara sah auf die erste Akte. Nadia Okafor. Schulden für Mutters Cube. Dann Rafael Ibáñez. Schulden bei Tunguska. Dann Noa. Dann Mario Quintana. Dann, weiter unten, wie ein Stein im Schuh: Mara Voss.
 
@@ -923,7 +1020,7 @@ Denis schrieb: *Kholod bietet Kauf. O-12 Vorschrift. PanO Akte. Familien Namen.*
 **[1]** Lucia Kholods Angebot laut ablehnen lassen, vor allen. [Ruf: Besatzung; Schuld bleibt] → 212
 **[2]** Tobias und Miriam ihre alte Geschichte vor dem Kern klären lassen. [Beziehung: Tobias/Miriam] → 213
 **[3]** Bruno und Lucia eine kleine Versöhnung versuchen lassen. [Beziehung: Bruno/Lucia] → 214
-**[4]** Carmen und ihre Tochter über das Knie und die Zukunft sprechen lassen. [Beziehung: Carmen; Verletzung] → 215
+**[4]** Carmen und ihre Tochter über das Knie und die Zukunft sprechen lassen. [Beziehung: Carmen; Verletzung: Carmen, Bein] → 215
 **[5]** Zweite Sicht: Yara und Noa, Silk-Preis und Cube-Akte. [Zweite Sicht: Yara/Noa] → 216
 
 ## 212

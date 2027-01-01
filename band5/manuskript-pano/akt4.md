@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 4: Der Preis
+# Akt 4: Der Preis
 
-*PanO-Track: Mara Voss, Swiss Guard Lieutenant. Abschnitte 169–224. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Mara und Denis: WIP 12); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin der Swiss Guard, der Leibgarde des Vatikans. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 169
 
@@ -114,7 +130,7 @@ Vera meldete Granatsplitter an der Schleuse. Anselm meldete Verwundete in der Ka
 
 Mara musste wählen, wo sie stand, bevor das Archiv zu löschen begann.
 
-**[1]** Mit Vera die Schleuse in zweiter Welle halten und Angreifer benennen. [Mission: Schleuse, WIP-Wurf; Kampf] → 176
+**[1]** Mit Vera die Schleuse in zweiter Welle halten und Angreifer benennen. [Mission: Schleuse; Kampf] → 176
 **[2]** Denis ans Hauptterminal bringen und ihm beide Hände freihalten. [Zeit; Beziehung: Denis] → 177
 **[3]** Anselm und Priya die Archivangestellten in die Kapellenzelle bringen. [Menschen zuerst; Ruf: Garde] → 178
 **[4]** Die Gefangenen entwaffnen und ihre Namen für Denis sichern. [Information: Angreifer; Schuld: Namen] → 179
@@ -126,7 +142,17 @@ Mara stellte sich neben Vera in die Schleuse, sichtbar, schwere Rüstung, Wappen
 
 „Namen“, rief Mara, bevor sie schoss. „Wer hier stirbt, stirbt nicht als Fremder. Ergebt euch, und ihr lebt als Zeugen.“
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3 für Veras Formation, +3, wenn Sara und Noah die Zivilisten schon evakuiert haben, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Die Schleuse hält, ein Angreifer ergibt sich und nennt Braga. Misserfolg: Granatsplitter finden eine Naht, Mara blutet, Alarm +1 — aber die Schleuse hält, weil Garde nicht weicht. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Hält die Schleuse?
+Wer: Mara
+Zahl: 12
+Vorteil: Vera führt ihre Leute geschickt.
+Vorteil: Die Zivilisten sind schon in Sicherheit.
+Geschafft: Ein Angreifer gibt auf und nennt Braga.
+Nicht geschafft: Mara wird von Splittern am Rumpf verletzt.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Verl:Mara,Rumpf
+```
 
 Vera schoss, Mara ging vor, Schritt für Schritt. Aus dem Archiv kam Denis' Stimme: „Mara. Sie sind schon drin.“
 
@@ -206,7 +232,7 @@ Er fiel nicht. Er hielt sich am Terminal fest, Blut zwischen den Fingern, und ti
 
 Mara sah Rot, nicht als Farbe, sondern als Entscheidung. Sie musste wählen, wo sie stand: bei Denis, bei den Servern oder bei der Tür, durch die Verstärkung der Angreifer kam.
 
-**[1]** Denis mit dem eigenen Körper decken und die Löschung aussitzen. [Verletzung möglich; Beziehung: Denis] → 182
+**[1]** Denis mit dem eigenen Körper decken und die Löschung aussitzen. [Beziehung: Denis] → 182
 **[2]** Die Serverreihe verteidigen, auch wenn Denis allein am Terminal bleibt. [Lizenz; Schuld] → 183
 **[3]** Zur Tür vorstoßen und den Angriff im Nahkampf brechen. [Kampf; Alarm +1] → 184
 **[4]** Priya Sen die Siegel sichern lassen, während Mara den Raum hält. [Information: Siegel; Beziehung: Priya] → 185
@@ -798,7 +824,7 @@ Mara stand zwischen Archiv und Krankenstation, verwundet, müde bis in die Knoch
 
 Mara musste wählen, was sie festhielt, bevor der Preis nach Porto Azul weiterzog.
 
-**[1]** Das Protokoll mit allen Namen unterschreiben lassen. [Mission: Protokoll, WIP-Wurf; Vorschrift] → 218
+**[1]** Das Protokoll mit allen Namen unterschreiben lassen. [Mission: Protokoll; Vorschrift] → 218
 **[2]** Zu Denis und June gehen, bevor die Mächtigen weiter sprechen. [Menschen zuerst; Beziehung: Denis/June] → 219
 **[3]** Priya und Noemi die Akte für Porto Azul versiegeln lassen. [Information: Akte; Beziehung: Priya/Noemi] → 220
 **[4]** Vera und Anselm den Eid für Porto Azul erneuern lassen. [Beziehung: Vera/Anselm; Glaube] → 221
@@ -808,7 +834,15 @@ Mara musste wählen, was sie festhielt, bevor der Preis nach Porto Azul weiterzo
 
 Mara ließ das Protokoll unterschreiben, Name für Name, Zeuge für Zeuge: Brandt, Vera, Anselm, Priya, Noemi am Kanal, June am Bildschirm, Denis' Buch als vierter Beweis, Sela als Zeugenlinie außen. Tote und Lebende, Angreifer und Verwundete, Lina Park ausgesetzt aber da, June Park Angehörige, Denis Adeyemi verwundet und lebend.
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3 für Zeugen und Vermerk, +3 für Denis' Aufzeichnung, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Das Protokoll schützt Mara vor sofortiger Verhaftung und Lina vor anonymer Überführung. Misserfolg: Brandt vermerkt Ungehorsam, Alarm +1, aber der Vermerk steht, und Vermerke lassen sich nicht verhaften. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Schützt das Protokoll dich und Lina?
+Wer: Mara
+Zahl: 12
+Vorteil: Es gibt Zeugen und den Vermerk.
+Vorteil: Denis hat alles aufgezeichnet.
+Geschafft: Du bleibst vorerst frei, und Lina bleibt nicht namenlos.
+Nicht geschafft: Brandt vermerkt, dass du nicht gehorcht hast.
+```
 
 „Kein Tod ohne Namen“, sagte Mara und schrieb jeden einzelnen in ihren Bericht, auch die Angreifer. „Kein Name ohne Zeugen. Keine Lizenz ohne Rückkehrerin.“
 

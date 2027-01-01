@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 5: Porto Azul
+# Akt 5: Porto Azul
 
-*PanO-Track: Mara Voss, Swiss Guard Lieutenant. Abschnitte 225–280. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Mara und Denis: WIP 12); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin der Swiss Guard, der Leibgarde des Vatikans. Akt 5 umfasst die Abschnitte 225 bis 280.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 *Notiere in diesem Akt jeden vergebenen Punkt: **Vorschrift, Preis, Befehl, Namen** — am Ende zählst du sie für deine Ausgangsstufe. Alarm, Zeit, Verletzung, Ruf und Beziehung notierst du ebenfalls.*
 
@@ -92,7 +108,17 @@ Mara musste wählen, wo sie stand, bevor der Generator fiel.
 
 Mara stellte sich wieder auf die Treppe, breit, weiß, ohne Deckung, gebaut für Prozessionen und nicht für Krieg, und rief den Schatten zwischen den Lagerhäusern zu: „Mara Voss, Lieutenant der Swiss Guard. Wenn ihr schießt, schießt ihr auf einen Menschen, nicht auf eine Stellung. Generator, Klinik, Patienten — alles hat Namen. Merkt euch das, falls ihr es später erklären müsst.“
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3 für die Garde-Rüstung, +3, wenn Vera die Hafenflanke hält, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Die Angreifer zögern, Generator und Treppe halten, Ruf steigt. Misserfolg: Ein Treffer reißt die Schulterplatte weiter auf, Verletzung steigt, Alarm +1 — aber die Klinik bleibt, weil Mara steht. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Zögern die Angreifer?
+Wer: Mara
+Zahl: 12
+Vorteil: Du trägst die Rüstung der Garde.
+Vorteil: Vera hält die Seite zum Hafen.
+Geschafft: Generator und Treppe halten, und man achtet dich mehr.
+Nicht geschafft: Ein Treffer verletzt Mara am Arm.
+Eintrag geschafft: Ruf:Kirche+1
+Eintrag nicht geschafft: Verl:Mara,Arm
+```
 
 Vera nutzte die Sekunden von der Flanke, Denis meldete Bewegungen aus dem Transporter, June hielt die Tür für Anselms Patienten offen. Ein Treffer schlug Funken, Schmerz heiß und ehrlich, und Mara blieb stehen, bis der Hof leer war und Hülsen auf dem Stein lagen wie eine Rechnung.
 
@@ -173,7 +199,7 @@ Mara musste wählen, was sie tat, bevor Notversorgung, Klauseln und Wahrheit zug
 **[1]** Die Fischer und Nachbarn als Zeugen benennen, statt sie zu verstecken. [Zustand: Namen +1, Ruf +1] → 238
 **[2]** Die Anhörung nach Kirchenrecht vorbereiten, Zeugen und Jacke bereit. [Zustand: Vorschrift +1, Beziehung June +1] → 239
 **[3]** Bragas Anwalt Filipe Andrade anhören und seine Sätze protokollieren. [Zustand: Preis +1, Information +1] → 240
-**[4]** Den Serverwagen und die Mole sichern, bevor Braga löscht. [Zustand: Befehl +1, Verletzung möglich] → 241
+**[4]** Den Serverwagen und die Mole sichern, bevor Braga löscht. [Zustand: Befehl +1] → 241
 **[5]** Denis und June im Keller schützen und Linas Namen laut sagen. [Zustand: Namen +1, Beziehung June/Denis +1] → 242
 
 ## 238
@@ -250,14 +276,23 @@ Der Generator fiel, Notversorgung sprang an, und die Lizenz wurde als Kette sich
 
 Als der Generator fiel, war Porto Azul für drei Herzschläge nur Meer, Atem und Angst. Dann sprang die Notversorgung an, und Denis' Stimme kam aus dem Transporter, dünn vor Schmerz, hell vor Triumph: „Ich bin im Lizenzserver. Fragt nicht wie. Fragt, was da steht — es steht schlimm.“ Linas Lizenz war ein handelbares Recht, verknüpft mit Maras Dienst. Bei Maras Tod, Kündigung oder Ungehorsam fiel der Cube an den Lizenzhalter zurück — nicht die Kirche, sondern eine Stiftung, hinter der Braga stand.
 
-*Kipppunkt: Denis versucht trotz Verwundung, die Klauseln zu spiegeln, bevor Braga den Server löscht. Wurf: W20 ≤ WIP, +3 für Denis' Vorbereitung, +3, wenn du Information oder Beziehung June gesammelt hast (höchstens +6), −3 je Alarmstufe über 1. Erfolg: Die Klauseln sind gesichert, Information +1, und Braga kann nichts mehr leugnen. Misserfolg: Nur Fragmente bleiben, Alarm +1, und Braga weiß, dass ihr es wisst. Der Wurf verändert nur die Lage, nicht deinen Weg.*
+```wurf
+Frage: Kopiert Denis die Klauseln trotz seiner Wunde?
+Wer: Denis
+Zahl: 12
+Vorteil: Denis ist gut vorbereitet.
+Vorteil: Du hast etwas über June oder stehst ihr nahe.
+Geschafft: Die Klauseln sind sicher.
+Nicht geschafft: Nur Teile bleiben, und Braga weiß, dass ihr es wisst.
+Eintrag geschafft: Info+1
+```
 
 June sagte nichts, und ihr Schweigen war das lauteste Geräusch im Raum. Die Lizenz war eine Kette mit zwei Enden: eines um Linas Cube, eines um Maras Hals.
 
 **[1]** Mara spiegelt die Klauseln öffentlich — an Kirche, ALEPH und jede Redaktion, die zuhört. [Zustand: Namen +1, Alarm +1] → 244
 **[2]** Mara verlangt die Anhörung nach Kirchenrecht: Lina und June werden gehört, bevor irgendwer entscheidet. [Zustand: Vorschrift +1, Beziehung June +1] → 245
 **[3]** Mara verhandelt mit Braga: Dienstjahre gegen eine saubere Lizenz, ohne Kopie, ohne Stunde. [Zustand: Preis +1, Schulden möglich] → 246
-**[4]** Mara befiehlt Vera den Sturm auf Bragas Serverwagen am Hafen, bevor er löscht. [Zustand: Befehl +1, Verletzung möglich] → 247
+**[4]** Mara befiehlt Vera den Sturm auf Bragas Serverwagen am Hafen, bevor er löscht. [Zustand: Befehl +1] → 247
 **[5]** Mara ruft Selas ALEPH-Team als Zeugen an — wer beobachtet wird, kann schwerer verkaufen. [Zustand: Vorschrift +1, Ruf ALEPH +1] → 248
 
 ## 244
@@ -561,7 +596,7 @@ Mara fühlte die Dienstmarke an ihrer Brust wie ein Gewicht und eine Entscheidun
 **[1]** June und Lina Zeit geben, statt sofort Formalitäten zu verlangen. [Zustand: Namen +1, Beziehung June +1] → 268
 **[2]** Linas Wahl mit Anselm, Sela und Denis als Vermerk sichern. [Zustand: Vorschrift +1, Namen +1] → 269
 **[3]** Die Schulden und den Markt offen benennen, statt sie Lina zu lassen. [Zustand: Preis +1, Schulden möglich] → 270
-**[4]** Klinik, Hafen und Wiege sichern, bis Linas Wahl umgesetzt ist. [Zustand: Befehl +1, Verletzung möglich] → 271
+**[4]** Klinik, Hafen und Wiege sichern, bis Linas Wahl umgesetzt ist. [Zustand: Befehl +1] → 271
 **[5]** Die Zeugen von Porto Azul benennen und Denis' Buch schließen lassen. [Zustand: Namen +1, Ruf +1] → 272
 
 ## 268
@@ -610,7 +645,16 @@ Porto Azul wusste jetzt, was Rückkehr kosten konnte, und Lina wusste, dass sie 
 
 Vera hielt Treppe und Hof, Kian den Hafen unsichtbar, DAK-7 das Dach, Prisha Patienten und Werte, Milo die diplomatische Tür, Sela den Vorgang, Mara Keller und Wiege, Anselm die Namen, June die Tür, Denis den Server und sein Buch. Keine Besatzung, Beobachtung. Keine Toten ohne Namen, auch nicht auf Bragas Seite.
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3 für Veras Formation, +3 für Selas Zeugenlinie, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Klinik, Hafen und Wiege bleiben sicher, Braga zieht sich vor Zeugen zurück. Misserfolg: Ein Schuss, eine Prellung, Alarm +1 — aber Linas Wahl bleibt umgesetzt, weil Zeugen sie festhalten. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Zieht sich Braga vor den Zeugen zurück?
+Wer: Mara
+Zahl: 12
+Vorteil: Vera führt ihre Leute geschickt.
+Vorteil: Selas Zeugen stehen bereit.
+Geschafft: Klinik, Hafen und Wiege bleiben sicher.
+Nicht geschafft: Ein Schuss verletzt Mara am Rumpf.
+Eintrag nicht geschafft: Verl:Mara,Rumpf
+```
 
 Tiago von der Mole, Rui Tavares vom Boot, Frau Duarte, Herr Okafor, kleine Marta — Namen überall, die Denis aufschrieb, damit niemand Posten wurde.
 
@@ -722,7 +766,7 @@ Und Mara Voss, ex-ORC, Zivilistin, Lieutenant der Schweizer Garde, stand richtig
 
 ## 279
 
-Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zähle alle Punkte aus den neun Entscheidungen dieses Akts — **Vorschrift, Preis, Befehl, Namen**. Die höchste Zahl bestimmt deine Ausgangsstufe. Bei Gleichstand gilt die Stufe mit dem höheren Preis, in dieser Reihenfolge: Preis vor Befehl vor Vorschrift vor Namen. Notiere deine Stufe mit der Zählung, zum Beispiel *Namen 2, Befehl 1*. Keine Stufe ist ein Sieg ohne Rechnung, und Linas Wahl bleibt in jeder Stufe ihre eigene — das hast du in Abschnitt 262 bis 266 gehört.
+Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zähle alle Punkte aus den neun Entscheidungen dieses Akts — **Vorschrift, Preis, Befehl, Namen**. Endet dein Buch mit Alarm 3, bekommt Preis einen Punkt dazu. Die höchste Zahl bestimmt deine Ausgangsstufe. Bei Gleichstand gilt die Stufe mit dem höheren Preis, in dieser Reihenfolge: Preis vor Befehl vor Vorschrift vor Namen. Notiere deine Stufe mit der Zählung, zum Beispiel *Namen 2, Befehl 1*. Keine Stufe ist ein Sieg ohne Rechnung, und Linas Wahl bleibt in jeder Stufe ihre eigene — das hast du in Abschnitt 262 bis 266 gehört.
 
 **Vorschrift:** Anhörung, Zeugen und Übertragung machen die Lizenz zu einem Verfahren, das Lina schützt und sie zugleich in Akten hält. Braga verliert den Markt, Ibarra behält die Aufsicht, Mara bleibt Gardistin unter Beobachtung. Sicherer als der Handel, schlechter als ein Leben ohne Formular.
 
@@ -731,6 +775,8 @@ Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zä
 **Befehl:** Treppe, Flanke oder Serverwagen wurden gehalten, der Kampf gewonnen, die Klinik gesichert. Verwundete haben Namen, Tote — wenn dein Weg sie kostete — stehen in Denis' Buch, ausgesprochen, nicht gezählt. Die Garde ehrt Mara, und ehrt sie für das Falsche zuerst.
 
 **Namen:** Cube, Patienten, June und Lina wurden als Menschen gelesen, nicht als Posten. Die Lizenz gehört der Rückkehrerin, der Dienst ist Dienst und keine Tilgung. Porto Azul behält Zeugen, Braga behält Feinde, und Mara bleibt — aus Glauben an Namen, nicht an Ketten.
+
+**Was dein Ende entscheidet:** Es zählen die Punkte aus den neun Entscheidungen dieses Akts. Dein Alarm wirkt mit: Bei Alarm 3 bekommt Preis einen Punkt dazu.
 
 **[Weiter → 280]**
 

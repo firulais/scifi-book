@@ -1,6 +1,24 @@
 # Akt 2: Was Menschen heilen
 
-*Infinity-Fan-Roman, Autor unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren.*
+**Worum geht es?**
+
+Hauptfigur ist Sshae. Sie führt eine kleine Gruppe der Shasvastii an. Die Shasvastii sind ein außerirdisches Volk, das hier im Verborgenen lebt. Die EI ist die fremde Intelligenz, die den Shasvastii Befehle gibt. Akt 2 umfasst die Abschnitte 57 bis 112.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Druck der EI, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Sshaes Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Ist der Druck der EI bei 2, ziehst du 3 ab. Bei 3 ziehst du 6 ab.
+- Geschafft: Der Druck sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 57
 
@@ -374,7 +392,18 @@ Ithil nickte und log, wie man lügt, wenn man bleiben will, und die Ärztin wuss
 
 ## 75
 
-Hier war der Kipppunkt, und Kipppunkte sind keine Türen; sie sind Würfe. *WIP-Wurf (W20 ≤ WIP): Tresor, Schloss, Zeit, Tarnung. Vorteile: Ithils Wissen von innen, Vorns Klinikrhythmus, Othaes Warnung, Sshaes Verzögerung des EI-Befehls (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
+```wurf
+Frage: Schaffst du es an Tresor und Schloss vorbei?
+Zahl: 12
+Vorteil: Ithil kennt das Haus von innen.
+Vorteil: Vorn kennt den Ablauf der Klinik.
+Vorteil: Othae hat dich gewarnt.
+Vorteil: Sshae hat den Befehl der EI hinausgezögert.
+Geschafft: Du kommst leise hinein und bleibst verborgen.
+Nicht geschafft: Du hinterlässt Spuren.
+Eintrag geschafft: Tarn+1
+Eintrag nicht geschafft: Tarn-1
+```
 
 Die Frau mit dem Zopf stand vor derselben Tür, auf der anderen Seite des Flurs, und Sshae sah sie durch den Spalt der angelehnten Tür, ruhig, die Hand erhoben, nicht zögernd, nur wartend, bis die Pflegerin um die Ecke war. Zwei Frauen, ein Buch, eine Nacht. Die EI drückte hinter Sshaes Augen: *Jetzt. Zeugen löschen.* Sshae atmete, wie Othae es sie gelehrt hatte, als sie noch ein Kind einer Zelle gewesen war, die es nicht mehr gab: ein, Namen, aus, Namen.
 
@@ -714,7 +743,18 @@ Der Kurier ging zum Hafen, zu den Zollbüros, zu einem Schließfach, und die Zel
 
 „Wenn wir sie holen“, sagte Ithil, „wissen die Käufer, dass wir sie haben.“
 
-Hier war wieder ein Kipppunkt, kein Wegweiser. *WIP-Wurf (W20 ≤ WIP): Spur sichern, bevor sie gelöscht wird. Vorteile: Ithils Wissen aus der Klinik, Vorns Flur, Othaes Warnung und Sshaes Lüge an die EI (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
+```wurf
+Frage: Sicherst du die Spur, bevor sie gelöscht wird?
+Zahl: 12
+Vorteil: Ithil kennt die Klinik.
+Vorteil: Vorn hält den Flur.
+Vorteil: Othae hat dich gewarnt.
+Vorteil: Sshae hat die EI belogen.
+Geschafft: Du hast die Spur.
+Nicht geschafft: Die Suche kostet dich wertvolle Zeit.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 „Und der Rest?“, fragte Vorn.
 
@@ -936,7 +976,19 @@ Ithil nickte, ernst wie ein Eid. Vorn sang einen falschen Ton. Othae, im Verstec
 
 „Mitternacht“, sagte Sshae. „Zollbüros. Kurier, Schuldenmann, große Frau, Vater mit Baby. Alle in derselben Nacht, alle mit demselben Papier. Die EI nennt das eine Gelegenheit. Ich nenne es Wetter.“
 
-Hier war der nächste Kipppunkt, und Kipppunkte waren keine Türen, sondern Würfe. *WIP-Wurf (W20 ≤ WIP): Schließfach, Kamera, Zeitfenster, Tarnung. Vorteile: Gespräche mit dem Vater, Ithils Klinikwissen, Vorns Flur, Othaes Warnung und Sshaes Lüge an die EI (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Tarnung, EI-Druck, Samen, Beziehungen — nie direkt deinen Weg.*
+```wurf
+Frage: Öffnest du das Schließfach im richtigen Augenblick?
+Zahl: 12
+Vorteil: Du hast mit dem Vater gesprochen.
+Vorteil: Ithil kennt die Klinik.
+Vorteil: Vorn hält den Flur.
+Vorteil: Othae hat dich gewarnt.
+Vorteil: Sshae hat die EI belogen.
+Geschafft: Du bist schnell fertig.
+Nicht geschafft: Eine Kamera streift dich.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Tarn-1
+```
 
 Die Händlerin schickte eine Nachricht an niemanden und alle: *Gefallen offen. Hafen wird unruhig. Zweiter Käufer bewegt sich.* Vorn las sie an einer Wand, wo sie nicht hätte stehen dürfen, und meldete sie Wort für Wort.
 

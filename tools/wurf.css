@@ -1,0 +1,32 @@
+/* Wuerfelfeld (KONZEPT-LESBARKEIT.md, Abschnitt 5) */
+.wurf{border:2px solid var(--akzent);border-radius:.9rem;background:var(--bg);padding:.9rem;margin:1.2rem 0}
+.wurf p{margin:.5rem 0}
+.wurf-frage{font-weight:800;font-size:1.15rem;line-height:1.35}
+.wurf-zahl{color:var(--akzent)}
+.wurf-gut{display:block;color:var(--muted);font-size:.9rem}
+.wurf-hilfe{color:var(--muted);font-size:.95rem}
+.wurf-vorteile{padding-left:1.2rem}
+.wurf.an .wurf-vorteile{list-style:none;padding:0}
+.wurf-vorteile button{display:block;width:100%;text-align:left;margin:.35rem 0;min-height:44px;cursor:pointer}
+.wurf-vorteile button::before{content:'○ ';color:var(--akzent)}
+.wurf-vorteile button[aria-pressed=true]{border-color:var(--akzent);font-weight:700}
+.wurf-vorteile button[aria-pressed=true]::before{content:'● '}
+.wurf-alarm{display:flex;align-items:center;gap:.6rem;justify-content:space-between}
+.wurf-alarm button{width:44px;height:44px;cursor:pointer;padding:0;font-size:1.3rem}
+.wurf-los{display:flex;gap:.8rem;align-items:center;margin:.8rem 0}
+.wurf-wuerfel{width:72px;height:80px;flex:none;border:0;cursor:pointer;padding:0;background:var(--akzent);color:#08111c;font-weight:800;font-size:1.5rem;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.wurf-knopf{flex:1;min-height:52px;cursor:pointer;background:var(--akzent);color:#08111c;border:0;font-weight:800}
+.wurf-pyramide{display:flex;flex-direction:column;align-items:center;margin:.6rem 0}
+.wurf-reihe{display:flex;gap:3px;margin-top:-9px}
+.wurf-reihe:first-child{margin-top:0}
+.wurf-pyramide button{width:44px;height:50px;border:0;padding:0;cursor:pointer;font-weight:800;color:#08111c;background:#ff9f43;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.wurf-pyramide button.gut{background:#57d977}
+.wurf-pyramide button.gewaehlt{background:#fff;font-size:1.25rem}
+.wurf-ergebnis{border-radius:.6rem;padding:.7rem .9rem;border-left:5px solid #57d977;background:var(--karte)}
+.wurf-ergebnis.schlecht{border-left-color:#ff9f43}
+.wurf.fertig .wurf-ja,.wurf.fertig .wurf-nein,.wurf.fertig .wurf-los,.wurf.fertig .wurf-pyramide,.wurf.fertig .wurf-hilfe-selbst{display:none}
+.wurf-knoepfe{display:flex;gap:.6rem;flex-wrap:wrap}
+.wurf-knoepfe button{min-height:44px;cursor:pointer}
+.fuer-mission{border:1px solid #57d977;border-left:4px solid #57d977;border-radius:.6rem;padding:.5rem .9rem;margin:.8rem 0}
+.fuer-mission ul{margin:.3rem 0;padding-left:1.2rem}
+

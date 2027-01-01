@@ -1,6 +1,24 @@
 # Akt 3: Wegwerfvolk
 
-*Deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffiziell, eigener Text, eigene Figuren. Keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
+
+Hauptfigur ist Sshae. Sie führt eine kleine Gruppe der Shasvastii an. Die Shasvastii sind ein außerirdisches Volk, das hier im Verborgenen lebt. Die EI ist die fremde Intelligenz, die den Shasvastii Befehle gibt. Akt 3 umfasst die Abschnitte 113 bis 168.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Druck der EI, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Sshaes Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Ist der Druck der EI bei 2, ziehst du 3 ab. Bei 3 ziehst du 6 ab.
+- Geschafft: Der Druck sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 113
 
@@ -86,7 +104,16 @@ Der Schaltschrank am Fuß von Kran sieben war warm. Zu warm für den Regen. Ssha
 
 Ob der Wurf gelingt oder nicht: Das Modul kommt heraus, aber der Hafen merkt es. Gelingt er, bleibt die Tarnung der Zelle unberührt und nur eine Warnlampe stirbt. Misslingt er, heult für neunzig Sekunden der Alarm, Arbeiter rennen, und irgendwo lächelt ein Auftraggeber, weil er jetzt weiß, dass jemand hinsieht — und Sshae muss entscheiden, ob dieses Lächeln auch ihr gilt.
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Vorns Geruchssinn und Ithils Namensliste (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage, nicht den Weg.*
+```wurf
+Frage: Bekommt ihr das Sabotagegerät leise vom Kran?
+Zahl: 12
+Vorteil: Vorn riecht, was andere übersehen.
+Vorteil: Du hast Ithils Namensliste.
+Geschafft: Niemand merkt, dass ihr da wart.
+Nicht geschafft: Man sieht, dass jemand am Kran war.
+Eintrag geschafft: Tarn+1
+Eintrag nicht geschafft: Tarn-1
+```
 
 *Zustand: Sabotagegerät Kran sieben von Menschen entfernt, Information +1, Tarnung je nach Wurf gut oder angekratzt, EI-Druck steigt.*
 
@@ -566,7 +593,16 @@ Vorn lag im Schatten eines Containers und roch, was Menschen nicht rochen: heiß
 
 Ob der Wurf gelingt oder nicht: Der Zug hält, aber der Hafen merkt es. Gelingt er, bleibt die Tarnung der Zelle unberührt und nur eine Warnlampe stirbt. Misslingt er, heult ein Alarm, Arbeiter rennen, und irgendwo lächelt ein Auftraggeber, weil er jetzt weiß, dass jemand hinsieht — und Sshae muss entscheiden, ob dieses Lächeln auch ihr gilt, oder nur den Menschen, die sie beobachtet und nicht rettet.
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP) — Vorteile: Vorns Geruchssinn und Ithils Namensliste (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage, nicht den Weg.*
+```wurf
+Frage: Bleibt ihr am Gleis unentdeckt?
+Zahl: 12
+Vorteil: Vorn riecht, was andere übersehen.
+Vorteil: Du hast Ithils Namensliste.
+Geschafft: Ihr verschwindet ohne Spur.
+Nicht geschafft: Jemand hat euch fast gesehen.
+Eintrag geschafft: Tarn+1
+Eintrag nicht geschafft: Tarn-1
+```
 
 *Zustand: Information +1 (Gleis-Schnitt, dieselbe Handschrift), Tarnung je nach Wurf gut oder angekratzt, EI-Druck hoch.*
 

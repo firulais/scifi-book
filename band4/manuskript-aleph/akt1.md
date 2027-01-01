@@ -1,8 +1,24 @@
 # Akt 1: Die Stellung
 
-*Band 4 — No Orders, ALEPH-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+): Krieg, Tod und Trauer werden nicht ausgespart.*
+**Worum geht es?**
 
-*So liest du diesen Band: An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Gedenkliste. Der Haupttrack hat 100 Abschnitte, je Akt 20. Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Sela Armitage 13, Mara 12, Denis 12, Lina 12); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 1 umfasst die Abschnitte 1 bis 56.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
 
 ## 1
 
@@ -54,7 +70,15 @@ Er stieg die Kranbahn hinauf, während unter ihm der Kai schrie. Sela sah ihn nu
 
 „Gut“, sagte Sela. Kein Tod ohne Namen. Das war keine Vorschrift der SSS. Das war ihre.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob die Menge am Kai der Fähre folgt statt der Panik. Vorteil +3, weil Kian die Fähre gerettet hat (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Alarmstufe bleibt bei 1, Zeit +1. Misslungen: Alarmstufe +1 — jemand hat Kians Schuss gefilmt, und bis Mittag wird halb Porto Azul glauben, ALEPH habe den Hafen beschossen. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Folgt die Menge am Kai der Fähre statt der Panik?
+Wer: Sela
+Zahl: 13
+Vorteil: Kian hat die Fähre gerettet.
+Geschafft: Die Menschen kommen schnell an Bord.
+Nicht geschafft: Jemand hat Kians Schuss gefilmt.
+Eintrag geschafft: Zeit+1
+```
 
 Unten sah Mara Voss zum Silo hinauf, dann in die Richtung, aus der der Schuss gekommen sein musste, dann — direkt, unmöglich, genau — zu Sela aufs Dach. Sie hob zwei Finger an die Stirn. Kein Salut. Eine Quittung.
 
@@ -96,7 +120,15 @@ Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer f
 
 „Ich habe die Zukunft in der Vergangenheitsform beschrieben. Die Hafenbehörde wird uns ersucht haben, sobald sie wieder ein Büro hat.“ Milo lächelte nicht. Devas lächelten, wenn es half. „Aber merken Sie sich den Satz, Sela. Irgendjemand wird ihn Ihnen vorhalten. Wahrscheinlich ich, wenn es schiefgeht.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Milos Satz die Angreifer lange genug zögern lässt. Vorteil +3 für den Satz auf offenem Kanal (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, die Linie hält bis zur Fähre. Misslungen: Alarmstufe +1 — ein Angreifer antwortet auf offenem Kanal mit Selas Namen; jemand wusste, dass die SSS hier war, bevor sie es zeigte. Der Weg bleibt derselbe — das Wissen nicht.*
+```wurf
+Frage: Zögern die Angreifer lange genug?
+Wer: Sela
+Zahl: 13
+Vorteil: Milo hat auf offenem Kanal gesprochen.
+Geschafft: Eure Linie hält bis zur Fähre.
+Nicht geschafft: Ein Angreifer nennt Selas Namen. Jemand wusste von euch.
+Eintrag geschafft: Zeit+1
+```
 
 **[Weiter → 7]**
 
@@ -219,7 +251,15 @@ Unten las Mara die Nachricht zum zweiten Mal. Sela sah, wie sie bei einer Zeile 
 
 „Das“, sagte Milo nach einer Pause, „ist entweder sehr mutig oder der Anfang Ihrer Akte als Problem. Bei der SSS ist das oft dasselbe Formular.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Mara nicht merkt, dass Sela die Nachricht kennt. Vorteile: Milos Höflichkeit (+3), Maras Erschöpfung (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Die Beziehung bleibt sauber. Misslungen: Alarmstufe +1, und Mara sieht Selas Blick einen Herzschlag zu lange auf ihrem Comlog ruhen — sie weiß es, und sie wird es sich merken. Der Weg bleibt derselbe — das Vertrauen nicht.*
+```wurf
+Frage: Bleibt verborgen, dass du die Nachricht kennst?
+Wer: Sela
+Zahl: 13
+Vorteil: Milo war höflich.
+Vorteil: Mara ist erschöpft.
+Geschafft: Mara merkt nichts.
+Nicht geschafft: Mara sieht deinen Blick und merkt ihn sich.
+```
 
 **[Weiter → 13]**
 
@@ -409,7 +449,16 @@ Die Brustplatte schloss sich. Die Servos nahmen ihr Gewicht und gaben ihr ein gr
 
 Das war, dachte Sela, der ehrlichste Befehl des Tages.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob die Boote abdrehen, bevor die Rüstung zum Foto wird. Vorteile: Kians Meldung (+3), DAK-7 an Selas Seite (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, kein weiteres Grab am Kai. Misslungen: Alarmstufe +1, ein Boot brennt, und die Schlagzeile gehört den Angreifern. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Drehen die Boote rechtzeitig ab?
+Wer: Sela
+Zahl: 13
+Vorteil: Du hast Kians Meldung.
+Vorteil: DAK-7 steht an deiner Seite.
+Geschafft: Niemand stirbt am Kai.
+Nicht geschafft: Ein Boot brennt, und die Angreifer bekommen die Schlagzeile.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Links von Mara kämpfen und ihr die Zivilisten vom Leib halten, die sie in der Rüstung nicht spüren kann. [Beziehung: Mara +1; Gefahr: Sela] → 20
 **[2]** Kian auf die Boote ansetzen und den Angriff an der Quelle beenden. [Alarmstufe steigt; Information: Angreifer] → 21
@@ -459,7 +508,16 @@ Mara senkte die Waffe. Die Servos seufzten. „Sie geben Befehle wie Braga“, s
 
 „Braga und ich haben beide gelernt, dass schnelle Befehle schnelle Gräber machen. Ibarra hat das nicht gelernt oder es ist ihm egal. Das ist der ganze Unterschied zwischen Ihren Vorgesetzten, Mara. Merken Sie ihn sich.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob der Gefangene den Mittelsmann beim Namen nennt, bevor Milo ihn zum Schweigen bringt. Vorteile: Kians Ruhe (+3), Tiago Mendes' Schulden als Spur (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information: Mittelsmann. Misslungen: Alarmstufe +1, der Name geht im Funkverkehr verloren. Der Weg bleibt derselbe — das Wissen nicht.*
+```wurf
+Frage: Nennt der Gefangene den Namen des Vermittlers?
+Wer: Sela
+Zahl: 13
+Vorteil: Kian bleibt ruhig.
+Vorteil: Du hast die Spur der Schulden von Tiago Mendes.
+Geschafft: Du kennst den Vermittler.
+Nicht geschafft: Der Name geht im Funk unter.
+Eintrag geschafft: Info+1
+```
 
 **[Weiter → 25]**
 
@@ -936,7 +994,16 @@ Vor der Klinik von Porto Azul stand die Rüstung, und die Nacht roch nach Regen,
 
 Sela stand links von Mara, wie am Kai, und sah zu, wie eine Schwester, die für ihren Bruder unterschrieben hatte, lernen musste, was die Rüstung nicht konnte: keine Hand halten, ohne zu rechnen, keine Tür leise öffnen, kein Kind tragen, ohne dass das Kind die Maschine hörte. Und was sie konnte: stehen, sichtbar, beschießbar, nützlich, eine Linie aus Metall, hinter der Menschen arbeiteten.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob die erste Runde durch den alten Trakt gelingt, bevor das Wasser die Treppe nimmt. Vorteile: Linas Mut (+3), Selins Liste (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Ana und das Baby kommen heraus. Misslungen: Alarmstufe +1, Wasser und Panik steigen, aber Lina geht trotzdem — nur der Preis ändert sich, nicht der Weg.*
+```wurf
+Frage: Holt ihr die Menschen aus dem alten Trakt, bevor das Wasser kommt?
+Wer: Sela
+Zahl: 13
+Vorteil: Lina hat Mut gefasst.
+Vorteil: Du hast Selins Liste.
+Geschafft: Ana und das Baby kommen heraus.
+Nicht geschafft: Wasser und Panik steigen.
+Eintrag geschafft: Zeit+1
+```
 
 Sela musste entscheiden, wie diese Nacht begann: mit einem Befehl, einem Zuhören, einem Namen — oder mit dem Eingeständnis, dass Helfen manchmal hieß, andere gehen zu lassen und die Folgen zu tragen.
 

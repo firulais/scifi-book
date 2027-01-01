@@ -5,7 +5,7 @@ Erzeugt/aktualisiert (alles idempotent, nichts wird hochgeladen):
 - docs/roman-shasvastii.html
     Akte aufklappbar, Spotify-Playlists Band 1 (IDs aus roman.html gelesen),
     Figuren zu diesem Akt nur Sshae/Vorn/Ithil/Othae (Chips figur-06..09),
-    Haupttrack-Markierung (Default-Pfad, 100 Abschnitte),
+    Hauptweg-Markierung (Default-Pfad, 100 Abschnitte),
     Pseudo-Mission nach jedem Akt mit Link missionen.html#mission-N,
     Track-Auswahl mit Link auf roman.html (PanO-Track) plus Spoiler-Warnung.
 - docs/assets/img/shasvastii-abschnitt-NNN.webp (max. 800 px breit)
@@ -23,7 +23,7 @@ Erzeugt/aktualisiert (alles idempotent, nichts wird hochgeladen):
     -> Speicher-Schlüssel band1-shasvastii (getrennt vom PanO-Track band1).
 - docs/index.html: Shasvastii-Karte im Band-1-Block (Online/PDF).
 - band1-shasvastii/hoerbuch/: Manuskript-Kopie akt1..5.md + README
-    (zwei Haupttracks, lokaler Build, Piper Thorsten, 32 kbit/s).
+    (zwei Hauptwege, lokaler Build, Piper Thorsten, 32 kbit/s).
 - charakterbuch/CHARAKTERBUCH.md: Eintrag "Roman: Shasvastii-Track" bei
     Sshae/Vorn/Ithil/Othae, falls noch nicht vorhanden.
 - band1-shasvastii/UPLOAD-LISTE.md: Bündel mit höchstens 40 Dateien.
@@ -60,6 +60,10 @@ MISSIONEN = [
 FIGUREN_NR = (6, 7, 8, 9)  # Sshae, Vorn, Ithil, Othae
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+import wurf  # noqa: E402
+
+
 def esc(s):
     return html.escape(s, quote=True)
 
@@ -77,6 +81,15 @@ def md_html(text):
     out, lines, i = [], text.splitlines(), 0
     while i < len(lines):
         line = lines[i].rstrip()
+        if line.startswith("```wurf"):
+            block = []
+            i += 1
+            while i < len(lines) and lines[i].strip() != "```":
+                block.append(lines[i])
+                i += 1
+            out.append(wurf.als_html(wurf.lies("\n".join(block)), shas=True))
+            i += 1
+            continue
         if not line.strip() or line.strip() == "---":
             i += 1
             continue
@@ -339,6 +352,11 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
     assert [f["nr"] for f in figuren] == list(FIGUREN_NR), [f["nr"] for f in figuren]
     ids = spotify_ids()
     akt_html = []
+    vorspaenne = {}
+    for nr in range(1, 6):
+        t = (HIER / "manuskript" / f"akt{nr}.md").read_text(encoding="utf-8")
+        t = re.split(r"(?m)^## \d+\s*$", t)[0]
+        vorspaenne[nr] = "\n".join(t.splitlines()[1:]).strip()
     for akt in range(1, 6):
         akt_titel, abschnitte = akte[akt]
         teile = []
@@ -353,13 +371,11 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
                     for z, l in entscheidungen[n]) + "</ul>"
                 zeilen = "".join(
                     f"<li>{inline(l)}"
-                    + (" <strong>Haupttrack · Auto weiter</strong>" if i == 0 else "")
+                    + (" <strong>Hauptweg · Auto weiter</strong>" if i == 0 else "")
                     + f" → Abschnitt {z}</li>"
                     for i, (z, l) in enumerate(entscheidungen[n]))
-                wirkung = ('<details class="klapp"><summary>Auswirkungen für die Mission</summary>'
-                           '<div class="klapp-inhalt"><p>Was deine Entscheidung hier für die '
-                           'Mission des Akts verändert. Würfel verändern nur die Missionslage, '
-                           'nie direkt den Textweg.</p><ul>' + zeilen + "</ul></div></details>")
+                wirkung = ('<details class="klapp"><summary>Was deine Wahl verändert</summary>'
+                           '<div class="klapp-inhalt"><p>Dein Spielstand trägt das selbst ein.</p><ul>' + zeilen + "</ul></div></details>")
             cap = f"Abschnitt {n} · {caps[n]}"
             if bildpfade[n]:
                 bild_html = figure(bildpfade[n], cap)
@@ -368,7 +384,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
                              f"(Stimmungsbild zu Abschnitt {n} folgt.)</figcaption></figure>")
             treffer = [f for f in figuren
                        if f["name"].split(",")[0] in body or (f["nr"] == 9 and "Othae" in body)]
-            marke = ' <span style="color:var(--text);text-transform:none">Haupttrack</span>' if n in haupt else ""
+            marke = ' <span style="color:var(--text);text-transform:none">Hauptweg</span>' if n in haupt else ""
             inhalt = bild_html + chips_feld(treffer, "Figuren in diesem Abschnitt") \
                 + md_html("\n".join(rest)) + wahl + wirkung
             teile.append(details(f"Abschnitt {n}{marke}", inhalt, id_=f"abschnitt-{n}"))
@@ -377,7 +393,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
             + esc(lesezeit_text(lesezeiten(HIER / 'manuskript')[akt])) + '</span>',
             spotify_embed(akt, ids[akt - 1])
             + chips_feld(figuren, f"Figuren zu diesem Akt ({len(figuren)})")
-            + "".join(teile) + pseudo_mission(akt),
+            + md_html(vorspaenne[akt]) + "".join(teile) + pseudo_mission(akt),
             offen=(akt == 1)))
 
     zustand = ZUSTAND_PLATZHALTER  # ZB-01, app.js baut das Blatt
@@ -396,7 +412,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
               + auswahl
               + '<p><button id="weiterlesen" type="button" hidden>Weiterlesen, wo du warst</button></p>'
               + '<div class="lesespalte">' + "".join(akt_html)
-              + details("Zustandsblatt", zustand, id_="zustandsblatt")
+              + details("Dein Spielstand", zustand, id_="zustandsblatt")
               + details("Begriffe nachschlagen", erst) + "</div>"
               + FIGUR_SCRIPT.replace("__FIGUREN__", json.dumps(figuren, ensure_ascii=False)))
 
@@ -412,6 +428,10 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
                      ("missionen5.html", "5 Missionen"), ("charaktere.html", "Charaktere"),
                      ("charaktere4.html", "4 Charaktere"), ("charaktere5.html", "5 Charaktere"),
                      ("zeitlinie.html", "Zeitlinie"), ("hoerbuch.html", "1 Hörbuch"), ("hoerbuch2.html", "2 Hörbuch"), ("hoerbuch3.html", "3 Hörbuch"), ("hoerbuch-shasvastii.html", "Shas Hörbuch"), ("hoerbuch4.html", "4 Hörbuch"), ("hoerbuch4-aleph.html", "4 ALEPH Hörbuch"), ("hoerbuch5.html", "5 Hörbuch"), ("hoerbuch5-aleph.html", "5 ALEPH Hörbuch")])
+    import baue_html
+    kopf = "".join(f'<p class="untertitel">{a}</p>' for a in baue_html.kopftext(
+        "Dieselbe Nacht in Porto Azul, erzählt aus Sicht von Sshae und ihrer kleinen Gruppe der Shasvastii, "
+        "eines außerirdischen Volkes.", shas=True).split("\n\n"))
     seite = f"""<!DOCTYPE html>
 <html lang="de" data-theme="dark">
 <head>
@@ -427,9 +447,9 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <button id="thema" type="button" aria-label="Hell oder dunkel umschalten">Hell/Dunkel</button></div>
 </header>
 <main>
-<p class="reihe">Band 1 · Shasvastii-Track · Infinity-Fan-Reihe · Autor: unclesrouge</p>
-<h1>Roman: Shasvastii-Track</h1>
-<p class="untertitel">280 Abschnitte in fünf Akten, dieselbe Nacht aus Sicht der Zelle. Entscheidungen sind Links, Würfel verändern nur die Missionslage, nie direkt den Textweg.</p>
+<p class="reihe">Band 1 · Shasvastii</p>
+<h1>Der warme Container</h1>
+{kopf}
 {inhalt}
 </main>
 <footer>
@@ -592,22 +612,22 @@ def baue_pdf(akte, haupt, caps, fehlend):
                     "anderen Seite: Lies die nummerierten Abschnitte und wähle am Ende, wie es "
                     "weitergeht. <b>Spoiler-Warnung:</b> Wer beide Tracks lesen will, liest erst "
                     "einen zu Ende und spielt die Missionen dazwischen.", body),
-          Paragraph("Nur an Kipppunkten wird ein W20 geworfen. Der Wurf verändert die "
-                    "Missionslage — Tarnung, EI-Druck, Samen, Zeit oder Beziehung — nie direkt "
-                    "den Weg durch den Text. Probe: W20 ≤ WIP der Figur. Jedes passende Gespräch, jede Information und jede zusätzliche Figur gibt +3 auf WIP, alle Vorteile zusammen höchstens +6; je Alarmstufe über 1 −3. Keine festen Erschwernisse und keine festen Zielzahlen. "
-                    "Ohne Würfel ist das Buch genauso lesbar. Die mit "
-                    "„Haupttrack“ markierten Abschnitte sind der Default-Pfad (erste Entscheidung).", body),
+          Paragraph("Bei manchen Herausforderungen würfelst du mit einem Würfel, der 20 Seiten hat. "
+                    "Bei jeder steht, was du brauchst. Gelingt der Wurf, sinkt der Druck der EI um 1, "
+                    "sonst steigt er um 1. Er beginnt bei 1 und bleibt zwischen 1 und 3. Am Ende "
+                    "jedes Akts schreibst du deinen Spielstand auf; er gilt in der Mission.", body),
           Paragraph("Zu jedem Abschnitt gehört ein Stimmungsbild mit Unterschrift. Die "
                     "Missionen zu den fünf Akten stehen im eigenen Missionsbuch, die Figuren "
                     "im Charakterbuch.", body)]
+    import baue_drei_buecher as B
     for akt in range(1, 6):
         akt_titel, abschnitte = akte[akt]
         fl.append(heading(akt_titel.upper(), 19, before=16))
         fl.append(Paragraph(lesezeit_text(lesezeiten(HIER / 'manuskript')[akt]) + '.', body))
         for n in sorted(abschnitte):
-            marke = " · HAUPTTRACK" if n in haupt else ""
+            marke = " · HAUPTWEG" if n in haupt else ""
             fl.append(heading(f"{n}{marke}", 20 if not marke else 16, before=12, after=4))
-            for block in re.split(r"\n\s*\n", abschnitte[n].strip()):
+            for block in re.split(r"\n\s*\n", wurf.ersetze_durch_text(abschnitte[n], shas=True).strip()):
                 block = block.strip()
                 if not block:
                     continue
@@ -629,10 +649,11 @@ def baue_pdf(akte, haupt, caps, fehlend):
             f"Ziel: {html.escape(ziel_m)} Die Mission steht im Missionsbuch "
             f"(online: missionen.html#mission-{akt}). 150 Punkte für die Geschichte, "
             "300 Punkte für das volle Spiel. Ausgang und Zustand eintragen.", body))
+        fl += B.spielstand_flow(akt, GRUEN, shas=True)
     fl.append(heading("ENDE VON BAND 1 — SHASVASTII-TRACK", 16, before=16))
     fl.append(Paragraph("Was die Zelle gerettet hat und was es gekostet hat, geht in den "
                         "Folgeband. Trage Tarnung, EI-Druck, Samen, Namen, Beziehungen, "
-                        "Schulden und die Gedenkliste ins Zustandsblatt ein.", body))
+                        "Schulden und die Gedenkliste in deinen Spielstand ein.", body))
     doc.build(fl)
     return ziel
 
@@ -677,15 +698,15 @@ Manuskript-Kopie des Shasvastii-Tracks (`manuskript/akt1..5.md`, 280 Abschnitte,
 5 Akte à 56). Quelle bleibt `band1-shasvastii/manuskript/`; diese Kopie wird vom
 Bau-Programm `band1-shasvastii/baue_shasvastii.py` bei jedem Lauf erneuert.
 
-## Zwei Haupttracks
+## Zwei Hauptwege
 
-Band 1 hat zwei gleichwertige Tracks mit je eigenem Haupttrack (Default-Pfad,
+Band 1 hat zwei gleichwertige Tracks mit je eigenem Hauptweg (Default-Pfad,
 erste Entscheidung je Abschnitt, 100 Abschnitte):
 
-- **PanO-Track** (Mara Voss): `band1/manuskript/akt1..5.md`, Haupttrack 100.
-- **Shasvastii-Track** (Sshae, Vorn, Ithil, Othae): diese Kopie, Haupttrack 100.
+- **PanO-Track** (Mara Voss): `band1/manuskript/akt1..5.md`, Hauptweg 100.
+- **Shasvastii-Track** (Sshae, Vorn, Ithil, Othae): diese Kopie, Hauptweg 100.
 
-Der Spieler wählt eine Seite; Auto-weiter folgt dem Haupttrack der gewählten
+Der Spieler wählt eine Seite; Auto-weiter folgt dem Hauptweg der gewählten
 Seite, die Mission nach jedem Akt ist das gemeinsame Zwischenkapitel.
 Gehört zählt je Track getrennt als gelesen (Speicher `band1` bzw.
 `band1-shasvastii`, wie der Gelesen-Marker der HTML-Seiten).
@@ -699,7 +720,7 @@ Audio entsteht lokal bei Rinaldo, nicht bei Muse und nicht im Git:
   für beide Tracks dieselbe Stimme.
 - Bitrate: **32 kbit/s** (Mono, 24 kHz), wie der bestehende Hörbuch-Build
   (`hoerbuch-build/tools/hoerbuch/baue_hoerbuch.py`, `-b:a 32k`).
-- Phase 1: nur die 100 Haupttrack-Abschnitte je Track; Phase 2: die übrigen
+- Phase 1: nur die 100 Hauptweg-Abschnitte je Track; Phase 2: die übrigen
   180 Abschnitte je Track, danach 280/280 spielbar.
 - Start wie bisher über `hoerbuch-build/build-hoerbuch.bat`
   (Menü: Prüfen, Stimmproben, Phase 1, Phase 2); der Shasvastii-Track nutzt
@@ -726,7 +747,7 @@ CHARAKTER_EINTRAEGE = {
               "die Mara von der anderen Seite erlebt: Sie verzögert den EI-Befehl zum "
               "warmen Container, lernt über Ithil die Namen der Menschen und entscheidet "
               "Akt für Akt, was sie meldet, was sie verschweigt und welchen Preis die "
-              "Zelle trägt. Ihr Haupttrack (100 Abschnitte) ist der Default-Pfad des "
+              "Zelle trägt. Ihr Hauptweg (100 Abschnitte) ist der Default-Pfad des "
               "Shasvastii-Tracks; Spoiler-Warnung: erst einen Track zu Ende lesen."),
     "Vorn": ("**Roman: Shasvastii-Track:** Vorn ist die Geduld der Zelle: Kameras blind "
              "machen, Spuren verwischen, Menschen wie Wetter beobachten — und sich "
@@ -779,7 +800,7 @@ def upload_liste(fehlend, seiten, groesse, appjs_geaendert, charakter_neu):
         "Nichts hochgeladen. Erzeugt von `band1-shasvastii/baue_shasvastii.py`; "
         "nach Fertigstellung fehlender Bilder Bau erneut laufen lassen und Liste neu erzeugen.",
         "",
-        f"Stand: 280 Abschnitte, Haupttrack 100, Bilder {len(bilder)}/280"
+        f"Stand: 280 Abschnitte, Hauptweg 100, Bilder {len(bilder)}/280"
         + (f", fehlend: {', '.join(str(n) for n in fehlend)}" if fehlend else ", vollständig")
         + f", PDF {seiten} Seiten · {groesse}.",
         "",
@@ -805,7 +826,7 @@ def upload_liste(fehlend, seiten, groesse, appjs_geaendert, charakter_neu):
         "",
         "- `band1-shasvastii/baue_shasvastii.py` (Bau HTML+PDF+Bilder+Listen)",
         "- `band1-shasvastii/hoerbuch/README.md` und `band1-shasvastii/hoerbuch/manuskript/akt1..5.md` "
-        "(Manuskript-Kopie, zwei Haupttracks, lokaler Build Piper Thorsten 32 kbit/s)",
+        "(Manuskript-Kopie, zwei Hauptwege, lokaler Build Piper Thorsten 32 kbit/s)",
         "- `charakterbuch/CHARAKTERBUCH.md` (Eintrag Roman: Shasvastii-Track bei "
         "Sshae/Vorn/Ithil/Othae)",
         "- `tools/baue_html.py` (JS-Konstante synchron zu app.js: Gelesen-Speicher "
@@ -835,7 +856,7 @@ def main():
     for akt in range(1, 6):
         assert len(akte[akt][1]) == 56, f"Akt {akt}: {len(akte[akt][1])} Abschnitte"
     haupt = haupttrack(entscheidungen)
-    assert len(haupt) == 100, f"Haupttrack: {len(haupt)} statt 100"
+    assert len(haupt) == 100, f"Hauptweg: {len(haupt)} statt 100"
     caps, aus_register = unterschriften(akte)
     assert len(caps) == 280
     bildpfade, fehlend, titelbild = bilder_bereitstellen()
@@ -850,7 +871,7 @@ def main():
     buendel = upload_liste(fehlend, seiten, groesse, appjs_geaendert, charakter_neu)
 
     print(f"HTML: {html_pfad.relative_to(ROOT)} "
-          f"(280 Abschnitte, Haupttrack {len(haupt)}, 5 Pseudo-Missionen)")
+          f"(280 Abschnitte, Hauptweg {len(haupt)}, 5 Pseudo-Missionen)")
     print(f"Bilder: {280 - len(fehlend)}/280 Abschnittsbilder + Titelbild "
           f"(max. 800 px), fehlend: {fehlend if fehlend else 'keine'}")
     print(f"Unterschriften: {aus_register} aus Registern BILDER-AKT*.md, "

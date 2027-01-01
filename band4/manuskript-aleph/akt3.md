@@ -1,8 +1,24 @@
 # Akt 3: Cube
 
-*Band 4 — No Orders, ALEPH-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+): Tod, Trauer und ein Coup de Grâce werden nicht ausgespart.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Sela Armitage 13, Mara 12, Denis 12, Lina 12); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 3 umfasst die Abschnitte 113 bis 168.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
 
 ## 113
 
@@ -14,7 +30,16 @@ Milo Ferreira stand neben ihr, Deva, Verbindungsoffizier, gebaut für Gespräche
 
 Sela sah zu, wie Lina das Kind hochhob und zur Tür trug, wie Mara die Linie drehte, wie Denis die Route las. „ALEPH beobachtet eine Stadt“, sagte sie. „Ich stehe in ihr. Team: Wir helfen. Wie, entscheide ich jetzt.“
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob die Warnung die Linie rechtzeitig dreht. Vorteile: Kians Meldung (+3), Denis' Route (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Zivilisten hinter den Wagen. Misslungen: Alarmstufe +1, die Angreifer sehen die Linie. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Dreht die Linie nach deiner Warnung rechtzeitig um?
+Wer: Sela
+Zahl: 13
+Vorteil: Du hast Kians Meldung.
+Vorteil: Denis kennt die Route.
+Geschafft: Die Menschen sind hinter den Wagen in Sicherheit.
+Nicht geschafft: Die Angreifer sehen euch.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Sela warnt Mara offen über den PanO-Kanal, mit ihrem Namen darunter. [Beziehung: Mara +1; Schuld: Sela] → 114
 **[2]** Sela bleibt im Schatten und lässt Kian allein vorgehen. [Information: Osttor; Alarmstufe möglich] → 115
@@ -242,7 +267,15 @@ Lina hob die Hand zum Visier, als könnte sie June durch das Bild berühren. „
 
 Selin schüttelte den Kopf: Sedierung würde das Bewusstsein löschen, aber den Cube vielleicht retten; Warten würde beides verlieren. Mara musste entscheiden, was Linas letzte Minuten sein sollten.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Sela Verbindung und Gasse zugleich hält und June Linas letzte Worte klar hört. Vorteil +3 durch Denis' vorbereiteten Kanal (höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, June hört klar. Misslungen: Alarmstufe +1, die Verbindung bricht immer wieder ab. Der Würfel entscheidet nicht über Leben, Tod oder eine moralische Entscheidung — nur über die Lage.*
+```wurf
+Frage: Hört June die letzten Worte von Lina klar?
+Wer: Sela
+Zahl: 13
+Vorteil: Denis hat den Kanal vorbereitet.
+Geschafft: June hört jedes Wort.
+Nicht geschafft: Die Verbindung bricht immer wieder ab.
+Eintrag geschafft: Zeit+1
+```
 
 **[Weiter → 131]**
 
@@ -292,7 +325,7 @@ Das war die erste Entscheidung. Nur diese. Nicht der Cube. Nicht Ibarra. Nicht d
 
 Sela stand drei Schritte entfernt und griff nicht ein. Sie hatte recht gehabt mit allem, was sie über PanO gesagt hatte. Es fühlte sich nicht wie ein Sieg an. Es fühlte sich an wie Mitschuld.
 
-*Kein Würfel entscheidet hier. Kein W20, kein Vorteil, keine Alarmstufe verändert diese Entscheidung. Der Würfel verändert nur die Missionslage — nie eine moralische Entscheidung und nie den Weg durch den Text.*
+*Hier wird nicht gewürfelt. Diese Entscheidung triffst du allein.*
 
 **[1]** Sela bleibt Zeugin, drei Schritte entfernt, und greift nicht ein. [Schuld: Sela; Gedenkliste: Lina Park] → 132
 **[2]** Sela lässt Linas vollständige Nachricht an June aufnehmen, bevor Mara entscheidet. [Beziehung: June; Zählmarke: vollständige Nachricht an June] → 133
@@ -578,7 +611,16 @@ Ein Angreifer starb an der Ambulanz; Sela las später seinen Namen von seiner Ma
 
 Mara hielt die Linie vorne, sichtbar, wie es der Handel verlangte. Denis hackte hinter ihr, Lina lag auf der Trage mit Namen statt Nummer, June hielt eine Kapsel oder eine Nachricht, Tomas wartete auf Behandlung, Ibarra auf Unterschrift, Braga auf den richtigen Moment zu warnen.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob die Linie die Nachhut hält, ohne dass ein weiterer Name fällt. Vorteile: Kians Meldung (+3), DAK-7 in der Tür (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält. Misslungen: Alarmstufe +1, ein Verwundeter mehr, dessen Name gesagt werden muss. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Hält die Nachhut, ohne dass noch jemand fällt?
+Wer: Sela
+Zahl: 13
+Vorteil: Du hast Kians Meldung.
+Vorteil: DAK-7 steht in der Tür.
+Geschafft: Die Linie hält.
+Nicht geschafft: Es gibt einen Verwundeten mehr.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Sela kämpft links von Mara, Stimme und Augen, wie am Kai. [Beziehung: Mara +1; Gefahr: Sela] → 150
 **[2]** Sela lässt Kian die Dächer sichern und Namen der Toten lesen. [Gedenkliste; Beziehung: Kian] → 151
@@ -756,7 +798,16 @@ Sela schrieb in ihren eigenen Bericht nur einen Satz, den sie nicht streichen w�
 
 Draußen rief jemand die Namen der Toten an der Linie auf, und bei Lina Park blieb es einen Atemzug still.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Sela die Wahrheit sichert, bevor Ibarra die Akte schließt. Vorteile: Denis' Buch (+3), Milos Bericht (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert. Misslungen: Alarmstufe +1, jemand bemerkt den Zugriff. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Sicherst du die Wahrheit, bevor Ibarra die Akte schließt?
+Wer: Sela
+Zahl: 13
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Du hast Milos Bericht.
+Geschafft: Die Beweise sind gesichert.
+Nicht geschafft: Jemand bemerkt deinen Zugriff.
+Eintrag geschafft: Info+1
+```
 
 **[1]** Sela bleibt bei June, bis die Kapsel warm ist von Händen, nicht von Akten. [Beziehung: June +1] → 162
 **[2]** Sela spricht mit Mara: Soldatin oder Zeugin, bevor die Anhörung fragt. [Beziehung: Mara +1] → 163

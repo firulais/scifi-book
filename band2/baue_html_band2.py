@@ -93,21 +93,21 @@ def roman2(figuren):
             wahl=""
             if entscheidungen:
                 wahl='<ul class="entscheidungen">'+"".join(f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">{H.inline(l)} → Abschnitt {z}</a></li>' for z,l in entscheidungen)+"</ul>"
-                zeilen="".join(f'<li>{H.inline(l)}'+(' <strong>Haupttrack · Auto weiter</strong>' if j==0 else '')+f' → Abschnitt {z}</li>' for j,(z,l) in enumerate(entscheidungen))
-                wirkung=('<details class="klapp"><summary>Auswirkungen für die Mission</summary><div class="klapp-inhalt"><p>Was deine Entscheidung hier für die Mission des Akts verändert.</p><ul>'+zeilen+'</ul></div></details>')
+                zeilen="".join(f'<li>{H.inline(l)}'+(' <strong>Hauptweg · Auto weiter</strong>' if j==0 else '')+f' → Abschnitt {z}</li>' for j,(z,l) in enumerate(entscheidungen))
+                wirkung=('<details class="klapp"><summary>Was deine Wahl verändert</summary><div class="klapp-inhalt"><p>Dein Spielstand trägt das selbst ein.</p><ul>'+zeilen+'</ul></div></details>')
             else: wirkung=""
             bild=H.figure(f"assets/img/band2-abschnitt-{n:03d}.webp",caps[n])
             tr=treffer(body,figuren); akt_figuren.append(tr)
             inhalt=chips_feld(tr,"Figuren in diesem Abschnitt")+bild+H.md_html("\n".join(rest))+wahl+wirkung
             abschnitte.append(H.details(H.abschnitt_titel(n,haupt),inhalt,id_=f"abschnitt-{n}"))
-        akte.append(H.details(H.esc(titel)+H.lesezeit_span('band2/manuskript',nr),spotify(nr)+figuren_akt(akt_figuren)+"".join(abschnitte)+H.pseudo_mission(2,nr),offen=(nr==1)))
+        akte.append(H.details(H.esc(titel)+H.lesezeit_span('band2/manuskript',nr),spotify(nr)+figuren_akt(akt_figuren)+H.md_html(H.vorspann_ohne_rueckblick(teile[0]))+"".join(abschnitte)+H.pseudo_mission(2,nr),offen=(nr==1)))
     erst=H.erst_register_links(H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
     zustand=H.ZUSTAND_PLATZHALTER  # ZB-01, app.js baut das Blatt
     inhalt=(H.figure("assets/img/titel-paper-flag.webp","Titelbild Paper Flag · Mara Voss und Akari Tanabe auf Shinju.")
-      +'<div class="lesespalte">'+"".join(akte)+H.details("Zustandsblatt",zustand,id_="zustandsblatt")+H.details("Begriffe nachschlagen",erst)+"</div>"
+      +'<div class="lesespalte">'+"".join(akte)+H.details("Dein Spielstand",zustand,id_="zustandsblatt")+H.details("Begriffe nachschlagen",erst)+"</div>"
       +H.FIGUR_SCRIPT.replace("__FIGUREN__",json.dumps(figuren,ensure_ascii=False)))
-    html=H.seite("Paper Flag — Roman Band 2","280 Abschnitte in fünf Akten auf Shinju. Mara Voss und die Shindenbutai. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",inhalt,"roman2.html")
-    return html.replace("Band 1 ·","Band 2 ·").replace("Open or Burn</a>","Paper Flag</a>")
+    html=H.seite("Paper Flag",H.kopftext("Mara Voss und die Shindenbutai, eine japanische Kampfeinheit, auf dem Planeten Shinju."),inhalt,"roman2.html")
+    return html.replace('class="reihe">Band 1<','class="reihe">Band 2<').replace("Open or Burn</a>","Paper Flag</a>")
 
 def missionen2():
     text=(ROOT/"missionsbuch-band2/MISSIONSBUCH-BAND2.md").read_text(encoding="utf-8")

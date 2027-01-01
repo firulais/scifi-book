@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 3: Der Name
+# Akt 3: Der Name
 
-*PanO-Track: Mara Voss, Swiss Guard Lieutenant. Abschnitte 113–168. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Mara und Denis: WIP 12); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin der Swiss Guard, der Leibgarde des Vatikans. Akt 3 umfasst die Abschnitte 113 bis 168.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 113
 
@@ -305,7 +321,7 @@ Mara spürte die Rüstung schwerer werden, obwohl die Servos nichts änderten. S
 Mara musste wählen, wie sie die Pause nutzte, bevor der Verrat durch die Tür kam.
 
 **[1]** June in den Arm nehmen und Linas Jacke zwischen ihnen halten. [Beziehung: June +1; Schuld: offen] → 132
-**[2]** Mit Denis die nächtlichen Abfragen und Stempel prüfen. [Mission: Abfragen, WIP-Wurf; Information: Handel] → 133
+**[2]** Mit Denis die nächtlichen Abfragen und Stempel prüfen. [Mission: Abfragen; Information: Handel] → 133
 **[3]** Anselm nach der Kirche fragen, die ihre eigenen Worte bricht. [Beziehung: Anselm; Glaube] → 134
 **[4]** Noemi Sartor anrufen und Linas Akte sichern lassen. [Information: Akte; Beziehung: Noemi] → 135
 **[5]** Vera nach Schutz für June und Denis fragen, bevor es weitergeht. [Ruf: Garde; Beziehung: Vera] → 136
@@ -328,7 +344,16 @@ Denis schrieb den Satz auf, Anselm brachte Wasser, Vera sah weg, was bei ihr Res
 
 Denis breitete seine Notizen auf der Korridorbank aus: drei Abfragen an die Lizenzdatenbank, alle nach Mitternacht, alle mit kirchlichen Zugangscodes, alle gelöscht. Noemi Sartors Stempel-Lehre stand daneben, Druck, Winkel, Tinte, Zweifel. Mara las mit Garde-Augen: Zeiten, Türen, wer Zugang hatte, wer June beobachten konnte, wer Linas Namen als Druckmittel brauchte.
 
-*[Würfel: W20 ≤ WIP (Denis, WIP 12), +3 für sein Papierbuch, +3 für Noemis Stempelkenntnis, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Denis erkennt das Muster — dieselbe Lizenz, zweimal vergeben, einmal gegen Dienst, einmal gegen Geld. Misserfolg: Eine Zeile fehlt, aber Summe und Datum stehen da, und Summen lügen selten; Alarm +1. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Erkennt Denis das Muster?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast sein Notizbuch.
+Vorteil: Noemi kennt die Stempel.
+Geschafft: Dasselbe Papier wurde zweimal verkauft.
+Nicht geschafft: Eine Zeile fehlt, aber Summe und Datum stehen da.
+Eintrag geschafft: Info+1
+```
 
 „Verkauft“, murmelte Denis. „Vor der Anhörung. Vielleicht vor deiner Vereidigung. Man hat dir eine Lizenz versprochen, die schon einen Käufer hatte.“
 
@@ -408,7 +433,15 @@ Denis brauchte keine Erlaubnis und keine Tastatur. Er brauchte nur, dass der hö
 
 „Da“, sagte Denis und drehte sein Papierbuch herum, als wäre Papier ein Bildschirm. Er hatte abgeschrieben, was er gesehen hatte, schneller, als Mara lesen konnte: Lizenznummer, Träger, Summe, Datum. „Verkauft vor drei Wochen. Vor der Anhörung. Vor Maras Vereidigung sogar. Man hat ihr eine Lizenz versprochen, die schon verkauft war. Das ist kein Fehler im System. Das ist das System, mit einem Preisschild.“
 
-*Würfel: W20 ≤ WIP (Denis) +3 für das Papierbuch, −3 je Alarmstufe über 1. Erfolg: Die Abschrift ist vollständig, inklusive Käuferkonto. Misserfolg: Eine Zeile fehlt — aber die Summe steht da, und Summen lügen selten.*
+```wurf
+Frage: Wird die Abschrift vollständig?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast das Notizbuch von Denis.
+Geschafft: Auch das Konto des Käufers ist dabei.
+Nicht geschafft: Eine Zeile fehlt.
+Eintrag geschafft: Info+1
+```
 
 „Das Konto gehört einer Stiftung“, sagte Denis. „Stiftungen sind wie Beichtstühle für Geld: Man hört die Stimme, aber man sieht das Gesicht nicht. Ibarra und Braga stehen nicht drauf. Sie stehen dahinter, das ist ihr Stil. Druck von hinten, Lächeln von vorne.“
 
@@ -488,7 +521,7 @@ Mara sah auf Linas Cube, achtundneunzig Komma vier Prozent, ein Name mit Preissc
 
 „Eine Stunde, Leutnantin“, sagte Vera. „Nutzen Sie sie wie Garde.“
 
-**[1]** Mit Denis und Noemi die Beweise auf Papier und Spiegelung sichern. [Mission: Beweise, WIP-Wurf; Information: Handel] → 144
+**[1]** Mit Denis und Noemi die Beweise auf Papier und Spiegelung sichern. [Mission: Beweise; Information: Handel] → 144
 **[2]** June Schutz und einen Platz geben, statt sie zu entfernen. [Beziehung: June +1; Namen: Angehörige] → 145
 **[3]** Anselm bitten, die Kirche an ihre eigenen Worte zu erinnern — schriftlich. [Beziehung: Anselm; Glaube] → 146
 **[4]** Vera fragen, ob die Garde hinter einer Verweigerung steht. [Beziehung: Vera; Ruf: Garde] → 147
@@ -500,7 +533,16 @@ Denis und Noemi arbeiteten wie zwei Priester verschiedener Religionen am selben 
 
 **Stiftung** klang nach Wohltat und war oft ein Beichtstuhl für Geld: Man hörte die Stimme, aber man sah das Gesicht nicht. Genau darum brauchte es Papier, Zeugen und Namen, die laut ausgesprochen wurden, bis das Gesicht erscheinen musste.
 
-*[Würfel: W20 ≤ WIP (Denis, WIP 12), +3 für sein Papierbuch, +3 für Noemis Akte, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Die Abschrift ist vollständig, inklusive Käuferkonto und Verladeliste für San Pietro. Misserfolg: Eine Zeile fehlt, aber Summe, Datum und Linas Name stehen da; Alarm +1, weil jemand im System zusieht. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Wird die Abschrift vollständig?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Du hast die Akte von Noemi.
+Geschafft: Konto des Käufers und Verladeliste sind dabei.
+Nicht geschafft: Eine Zeile fehlt, und jemand sieht euch zu.
+Eintrag geschafft: Info+1
+```
 
 „San Pietro“, murmelte Denis. „Da oben wird verladen, was unten nicht verkauft werden darf.“
 
@@ -682,11 +724,19 @@ June legte ihre Stirn kurz an Maras Schulterpanzer. Das Metall war kalt, die Ges
 
 „Adresse“, sagte Mara. „Versprochen. Auch wenn es mich alles kostet, was man mir versprochen hat.“
 
-*Würfel: W20 ≤ WIP (Mara) +3 für Zeugen, +3 für Denis' Aufzeichnung, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Der Vermerk schützt Mara vor sofortiger Verhaftung. Misserfolg: Sie wird unter Arrest gestellt — aber der Vermerk steht, und Vermerke lassen sich nicht verhaften.*
+```wurf
+Frage: Schützt der Vermerk Mara vor Verhaftung?
+Wer: Mara
+Zahl: 12
+Vorteil: Es gibt Zeugen.
+Vorteil: Denis hat alles aufgezeichnet.
+Geschafft: Mara bleibt vorerst frei.
+Nicht geschafft: Mara wird unter Arrest gestellt, aber der Vermerk bleibt.
+```
 
 Dann hörte man Stiefel im Archivkorridor, zu viele, zu zivil, zu sicher. Der höfliche Bote griff nach seinem Tablet und fand Denis' Blick darauf. Vera trat an die Tür, Anselm blieb bei der Halterung, June stand neben Mara, ohne Rüstung, ohne Waffe, mit einem Satz in Denis' Buch. Mara hatte verweigert. Jetzt musste sie den Raum so vorbereiten, dass Verweigerung nicht nur ein Satz blieb, sondern eine Stellung, die hielt, wenn der Handel seine zweite Seite schickte.
 
-**[1]** Den Korridor als Stellung vorbereiten: Vera Tür, Anselm Cube, Denis June. [Mission: Stellung, WIP-Wurf; Ruf: Garde] → 156
+**[1]** Den Korridor als Stellung vorbereiten: Vera Tür, Anselm Cube, Denis June. [Mission: Stellung; Ruf: Garde] → 156
 **[2]** Den höflichen Boten als Zeugen festhalten, statt ihn laufen zu lassen. [Information: Bote; Alarm +1] → 157
 **[3]** June und Denis hinter den Tisch bringen und Linas Jacke sichtbar lassen. [Beziehung: June/Denis; Namen: Zeugen] → 158
 **[4]** Die Kameras und Zeugen laut benennen, damit Gewalt teuer wird. [Ruf: Zeugen; Alarm: steigt] → 159
@@ -698,7 +748,16 @@ Mara ordnete den Raum wie einen Korridor, den ein Name durchqueren musste: Vera 
 
 „Personen und Orte, in dieser Reihenfolge“, sagte sie. „Lina, June, Denis, Zeugen. Dann der Raum. Dann die Akte.“
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3 für Zeugen und Vermerk, +3 für Veras Formation, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Die Söldner finden keine Lücke und keine Panik, nur Haltung. Misserfolg: Ein Korridorwinkel bleibt offen, Alarm +1, Mara trägt eine Prellung davon — aber der Cube bleibt, wo sein Name gehört. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Finden die Söldner keine Lücke?
+Wer: Mara
+Zahl: 12
+Vorteil: Es gibt Zeugen und den Vermerk.
+Vorteil: Vera führt ihre Leute geschickt.
+Geschafft: Deine Leute stehen fest.
+Nicht geschafft: Mara wird am Rumpf verletzt.
+Eintrag nicht geschafft: Verl:Mara,Rumpf
+```
 
 Draußen kamen Stiefel näher. Mara atmete aus. Gerade, nicht starr.
 
@@ -772,7 +831,15 @@ Vera trat neben sie, Waffe in der Hand, Haltung wie aus dem Lehrbuch und Zorn wi
 
 Es wurde nicht geschossen. Es wurde gerungen, kurz und hässlich, im Korridor, wo Maras schwere Rüstung endlich das tat, wofür sie gebaut war: Sie stand zwischen einem Namen und denen, die ihn verkaufen wollten. Ein Söldner ging zu Boden, die Frau ergab sich mit erhobenen Händen und einem Blick, der sagte, dass ihr Auftraggeber ihr diesen Teil verschwiegen hatte.
 
-*Würfel: W20 ≤ WIP (Mara) +3 für die Rüstung, −3 je Alarmstufe über 1. Erfolg: Niemand wird verletzt. Misserfolg: Mara trägt eine Prellung davon, Vera einen Schnitt — Namen bleiben, Wunden auch.*
+```wurf
+Frage: Bleiben alle unverletzt?
+Wer: Mara
+Zahl: 12
+Vorteil: Du trägst die Rüstung.
+Geschafft: Niemand wird verletzt.
+Nicht geschafft: Mara wird am Rumpf verletzt, Vera am Arm.
+Eintrag nicht geschafft: Verl:Mara,Rumpf; Verl:Vera,Arm
+```
 
 Die Söldnerin stand mit erhobenen Händen im Korridor und sah aus, als hätte ihr Auftraggeber ihr den wichtigsten Teil verschwiegen: dass hier Zeugen, Kameras, ein Priester und eine Gardistin standen, die einen Namen verteidigte. Ein Söldner lag am Boden, Vera blutete aus der Hand, Mara spürte die Prellung unter der Rüstung, June hielt Denis' Buch wie einen Schild. Der Kampf war vorbei, aber der Handel nicht. Mara musste entscheiden, was aus den Menschen wurde, die gerade noch Lina hatten stehlen sollen.
 

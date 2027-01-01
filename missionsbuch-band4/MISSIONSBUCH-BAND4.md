@@ -28,7 +28,7 @@ Romans.
 **Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht
 balanciert.** Vorteile, Alarmstufen und Punktwerte sind gesetzt, nicht
 geprüft. Kippt eine Mission an eurem Tisch, passt sie an, notiert es auf
-dem Zustandsblatt und spielt weiter.
+dem Spielstand und spielt weiter.
 
 ## So wird eine Mission gespielt
 
@@ -65,6 +65,31 @@ dem Zustandsblatt und spielt weiter.
 8. **Ausgang eintragen.** Alarmstufe, Ruf, Schulden, Beziehungen,
    Belastung, Gedenkliste. Namen und Rechnung eintragen.
 
+## Vom Roman in die Mission
+
+Alles, was in deinem Roman-Akt passiert ist, gilt in der Mission danach. Jede Seite bringt mit, was in ihrem eigenen Roman passiert ist. Auf der Webseite steht die Liste in deinem Spielstand.
+
+| Im Roman | In der Mission |
+|---|---|
+| Alarm 1 bis 3 (bei den Shasvastii: Druck der EI) | Du beginnst genau mit diesem Stand |
+| Fuß oder Bein verletzt | Bewegung −1 |
+| Arm, Hand oder Schulter verletzt | Schießen −1 |
+| Kopf verletzt oder Schock | Willenskraft −1 |
+| Rumpf verletzt | Körper −1 |
+| Schwer verletzt | −2 statt −1 |
+| Zeit gewonnen oder verloren | In Runde 1 ein Befehl mehr oder weniger |
+| Information | Einmal je Mission bei einem Wurf 3 dazuzählen |
+| Schuld | Der Auto-Player verzögert einmal eine Aktion |
+| Beziehung 2 oder mehr mit einer Person | Einmal je Mission einen misslungenen Wurf wiederholen |
+| Ruf 2 oder mehr | Der Auto-Player handelt erst ab Runde 2 |
+| Ruf −2 oder weniger | Der Auto-Player darf einmal zusätzlich handeln |
+| Verlorener Name | Die Wiederholung aus „Beziehung“ entfällt |
+| Tarnung 3 (Shasvastii) | Eine Figur beginnt getarnt |
+
+Je Figur gilt höchstens ein Abzug, je Team höchstens zwei. Alles gilt nur für die nächste Mission.
+
+**Ein Alarm für alles:** Er beginnt am Anfang des Buchs bei 1 und läuft durch Roman, Mission und nächsten Akt. Am Tisch gilt dieselbe Regel wie im Buch: Gelingt ein Wurf, sinkt der Alarm um 1, sonst steigt er um 1. Er bleibt zwischen 1 und 3.
+
 ## Regeln kurz
 
 - **Die eine Probe: W20 ≤ WIP der Figur.** Keine festen Erschwernisse an
@@ -76,8 +101,7 @@ dem Zustandsblatt und spielt weiter.
   WIP-Wert eures Profils am Tisch — dieses Buch erfindet keine Werte.
 - **Aktion** heißt, wenn nichts anderes steht: kurze Aktion in
   Basenkontakt mit dem Marker. Fehlschlag: neuer Befehl darf es erneut
-  versuchen; der erste Fehlschlag je Team und Mission erhöht den Alarm
-  um 1.
+  versuchen; jeder Fehlschlag erhöht den Alarm um 1, jeder Erfolg senkt ihn um 1.
 - **Kontrolliert** heißt: Nur dein Team hat am Prüfzeitpunkt eine
   handlungsfähige Figur innerhalb von 4″/10 cm um den Marker.
 - **In Sicherheit** heißt: in der eigenen Aufstellungszone. Getragenes
@@ -98,7 +122,7 @@ dem Zustandsblatt und spielt weiter.
   an dem in der Mission genannten Marker** und gibt dafür einen echten
   Vorteil: **+3 auf einen WIP-Wurf in der nächsten Mission** (zählt zum
   Maximum +6). Die Schuld mit Namen bleibt trotzdem auf dem
-  Zustandsblatt stehen und wird durch den Vorteil nicht gelöscht.
+  Spielstand stehen und wird durch den Vorteil nicht gelöscht.
 - **Vorteile** sind je Mission benannt (zwei je Seite, siehe „am
   Tisch“). Jeder gibt +3 auf einen passenden WIP-Wurf, höchstens +6
   insgesamt; ohne benannten Vorteil würfelt man nackt.
@@ -592,7 +616,7 @@ als Andenken bekommt, entscheidet der Roman, nicht ein Zielpunkt.
 
 ---
 
-# Anhang: Marker und Zustandsblatt
+# Anhang: Marker und Spielstand
 
 **Marker je Mission:** P1, P2, S1, S2 auf der Mittellinie (siehe SVG;
 Mission 5 S1 = Rui Correia und seine Schwester, ALEPH: Rui Tavares und

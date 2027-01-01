@@ -1,8 +1,24 @@
 # Akt 3: Zwei Befehle
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Lage an Bord — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+**Worum geht es?**
 
-*Notizblatt: Alarmstufe startet bei 1. Notiere nur, was Wahlen in eckigen Klammern auslösen: Herz/Beziehung, Befehl (Lucia/Tobias/beide), Preis/Schulden, Vorschrift/Information, Ruf je Seite, Zeit, Verletzungen, Kipppunkt gelungen/misslungen und neue Alarmstufe.*
+Hauptfigur ist Lucia Ferrer. Sie ist Leutnantin bei den Nomads, einem Volk, das auf großen Raumschiffen lebt. Akt 3 umfasst die Abschnitte 113 bis 168.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Lucias Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
 
 ## 113
 
@@ -380,7 +396,16 @@ Beide verstummten. Es war Elena, die sich zwischen die Bildschirme stellte, in d
 
 Der Haushalt schlug die Liste. Carmen stemmte sich gegen die schwere Tür. Pablo trug Zwillinge. Nadia lachte nicht mehr; sie rief Namen, einen nach dem anderen, und die Stille, vor der sie Angst hatte, blieb aus, weil sie sie mit Namen füllte. Anselm machte am Kapelleneingang Platz für Kinder und verlor seine Stellung, ohne zu zögern. Ruth meldete von oben: „Korridor B frei, Korridor C Rauch, keine Ziele, nur Menschen, ich wiederhole: nur Menschen.“
 
-> **Kipppunkt — Tobias Rehn, WIP 13:** W20 ≤ 13, +3 für Elenas Reihenfolge, +3 für Ruths Meldungen von oben, höchstens +6, −3 je Alarmstufe über 1. **Gelungen:** Die Evakuierung bleibt geordnet, Alarmstufe bleibt 1, niemand wird im Rauch vergessen. **Misslungen:** Alarmstufe +1, Zeit −1, und ein Name muss zweimal gerufen werden, bevor er antwortet. Der Weg durch den Text ändert sich nicht, nur die Lage an Bord.
+```wurf
+Frage: Bleibt die Räumung geordnet?
+Wer: Tobias
+Zahl: 13
+Vorteil: Elena hat die Reihenfolge festgelegt.
+Vorteil: Ruth meldet von oben.
+Geschafft: Niemand wird im Rauch vergessen.
+Nicht geschafft: Ein Name muss zweimal gerufen werden, und ihr verliert Zeit.
+Eintrag nicht geschafft: Zeit-1
+```
 
 **[1]** Tobias evakuiert mit Namen und Reihenfolge: Frau Alvarez, Zwillinge, Herr Okafor, Teenager — Messe, alle. [Befehl Tobias: +1] → 132
 **[2]** Tobias geht zu Lucia an die Brechstange und öffnet den Korridor mit ihr, Schulter an Schulter. [Befehl beide: +1] → 133
@@ -898,7 +923,15 @@ Lucia stand auf, Tobias stand auf, und für einen Moment sahen alle vierzehn, El
 
 „Wir sagen Namen“, sagte Tobias. „Vierzehn, plus Mario, plus Elena. Sechzehn. Noa daneben, ein Kind, kein Punkt, keine Akte.“
 
-> **Kipppunkt — Lucia Ferrer, WIP 13:** W20 ≤ 13, +3 für Elenas Reihenfolge, +3 für Tobias' denselben Satz, höchstens +6, −3 je Alarmstufe über 1. **Gelungen:** Die Messe bleibt ein Haushalt, Alarmstufe bleibt 1, und die Liste liegt als Beweisstück auf dem Tisch, nicht als Ware. **Misslungen:** Alarmstufe +1, ein Name wird zum Vorwurf, und Lucia muss sich entschuldigen, statt zu befehlen. Der Weg durch den Text ändert sich nicht, nur die Lage an Bord.
+```wurf
+Frage: Bleibt die Runde am Tisch friedlich?
+Wer: Lucia
+Zahl: 13
+Vorteil: Elena hat die Reihenfolge festgelegt.
+Vorteil: Tobias sagt dasselbe wie du.
+Geschafft: Die Liste liegt als Beweis auf dem Tisch.
+Nicht geschafft: Es gibt Vorwürfe, und Lucia muss sich entschuldigen.
+```
 
 Lucia musste entscheiden, wem die Liste in dieser letzten Stunde gehörte — und ob sie überhaupt jemandem gehörte.
 

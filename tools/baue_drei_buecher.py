@@ -68,6 +68,8 @@ choice = ParagraphStyle("choice", parent=body, leftIndent=8, spaceAfter=3, align
 toc = ParagraphStyle("toc", parent=body, fontSize=10, leading=13.5, spaceAfter=2, alignment=TA_LEFT)
 
 
+import wurf
+
 def heading(text, color, size=17, before=10, after=6, align=TA_LEFT):
     """Bunte Schrift auf Weiß — keine Farbfläche, kein Block."""
     st = ParagraphStyle(f"h{size}{color}{align}", fontName="LibSans-Bold", fontSize=size,
@@ -150,9 +152,32 @@ def thumb(path, max_w_mm=52, max_h_mm=33):
     return RLImage(str(tmp), width=im.width * scale, height=im.height * scale)
 
 
+def spielstand_flow(akt, color, shas=False):
+    """Eine Spalte zum Mitschreiben am Ende jedes Akts (Web trägt es selbst ein)."""
+    titel = ParagraphStyle(f"st{color}", parent=body, fontName="LibSans-Bold",
+                           textColor=HexColor(color), spaceAfter=0, alignment=TA_LEFT)
+    felder = [("Druck der EI" if shas else "Alarm", "1        2        3        (Start: 1)", 1),
+              ("Zeit", "", 1), ("Verletzungen", "Name und Körperteil", 2),
+              ("Information", "", 2), ("Ruf", "", 1), ("Beziehungen", "", 2), ("Schulden", "", 2),
+              ("Sonstiges", "Vorschrift, Befehl, Samen, Tarnung, Namen", 3),
+              ("Meine Entscheidungen", "Abschnitt und Wahl", 5)]
+    zeilen, hoehen = [], []
+    for name, hilfe, n in felder:
+        zeilen.append([[Paragraph(name, titel), Paragraph(hilfe, small)]]); hoehen.append(None)
+        for _ in range(n):
+            zeilen.append([""]); hoehen.append(7.2 * mm)
+    t = Table(zeilen, colWidths=[COL_W], rowHeights=hoehen)
+    stil = [("LEFTPADDING", (0, 0), (-1, -1), 2), ("BOTTOMPADDING", (0, 0), (-1, -1), 1)]
+    stil += [("LINEBELOW", (0, i), (0, i), 0.5, HexColor("#b8b8b8")) for i, h in enumerate(hoehen) if h]
+    t.setStyle(TableStyle(stil))
+    return [FrameBreak(), heading(f"DEIN SPIELSTAND — AKT {akt}", color, 14.5, before=0),
+            Paragraph("Schreib mit, was passiert. Das gilt in der Mission nach diesem Akt.", body), t]
+
+
 def md_flow(text, color, img_captions=None, skip_prompt=True):
     """Markdown -> Flowables. img_captions: dict rel-Pfad -> Unterschrift."""
     out = []
+    text = wurf.ersetze_durch_text(text)
     for block in re.split(r"\n\s*\n", text.strip()):
         block = block.strip()
         if not block or block == "---":
@@ -377,10 +402,10 @@ def build_roman(captions):
                     "nummerierten Abschnitte und wähle am Ende, wie es weitergeht. Die zweite "
                     "Sicht gehört den Shasvastii — du kennst beide Seiten, bevor sie "
                     "aufeinandertreffen.", body),
-          Paragraph("Nur an Kipppunkten wird ein W20 geworfen. Der Wurf verändert die "
-                    "Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — "
-                    "nie direkt den Weg durch den Text. Probe: W20 ≤ WIP der Figur. Jedes passende Gespräch, jede Information und jede zusätzliche Figur gibt +3 auf WIP, alle Vorteile zusammen höchstens +6; je Alarmstufe über 1 −3. Keine festen Erschwernisse und keine festen Zielzahlen. "
-                    "Ohne Würfel ist das Buch genauso lesbar.", body),
+          Paragraph("Bei manchen Herausforderungen würfelst du mit einem Würfel, der 20 Seiten hat. "
+                    "Bei jeder steht, was du brauchst. Gelingt der Wurf, sinkt dein Alarm um 1, "
+                    "sonst steigt er um 1. Er beginnt bei 1 und bleibt zwischen 1 und 3. Am Ende "
+                    "jedes Akts schreibst du deinen Spielstand auf; er gilt in der Mission.", body),
           Paragraph("Zu jedem Abschnitt gehört ein Stimmungsbild. Die Missionen zu den fünf "
                     "Akten stehen im eigenen Missionsbuch, die Menschen im Charakterbuch.", body)]
     for akt in range(1, 6):
@@ -392,10 +417,11 @@ def build_roman(captions):
             fl += md_flow(part, color)
             fl.append(img_flow(ROOT / f"bilder/abschnitte/abschnitt-{num:03d}.webp",
                                COL_W / mm, captions[num], max_h_mm=62))
+        fl += spielstand_flow(akt, PANO)
     fl.append(heading("ENDE VON BAND 1", PANO, 16, before=16))
     fl.append(Paragraph("Was du gerettet hast und was es gekostet hat, geht in den Folgeband. "
-                        "Trage Zustand, Schulden, Beziehungen und die Gedenkliste ins "
-                        "Zustandsblatt des Missionsbuchs ein.", body))
+                        "Trage Zustand, Schulden, Beziehungen und die Gedenkliste in "
+                        "deinen Spielstand ein.", body))
     doc.build(fl)
     return out
 

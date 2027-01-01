@@ -1,8 +1,24 @@
 # Akt 5: Zivilistin
 
-*Band 4 — No Orders, PanO-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Mara 12, Denis 12, Lina 12, Sela 13); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 5 umfasst die Abschnitte 225 bis 280.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 225
 
@@ -102,7 +118,16 @@ Mara stand zwischen Klinik und Linie, ohne Waffe, ohne Rang, mit einem Herzen, d
 
 Ein Kind verlor seinen Schuh mitten auf der Straße und weinte nach ihm, als wäre der Schuh das Letzte, was noch Ordnung versprach.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Linie im Endkampf ohne Mara als Lieutenant hält. Vorteile: Kameras (+3), vorbereitete Tür (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält. Misslungen: Alarmstufe +1, Linie weicht zurück. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Hält Denis die Linie im letzten Kampf?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast die Kameras.
+Vorteil: Die Tür ist vorbereitet.
+Geschafft: Die Linie hält.
+Nicht geschafft: Die Linie weicht zurück.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara hilft Selin in der Klinik, Hände statt Rüstung. [Beziehung: Selin +1] → 232
 **[2]** Mara führt Zivilisten durch die Tür, Tatsachen statt Befehle. [Zählmarke: gerettete Zivilisten] → 233
@@ -250,7 +275,16 @@ Sela öffnete einen Kanal, kein Befehl, nur eine Leitung in den Kontrollraum, ü
 
 Rui lachte überrascht und weinte dann. Sela sah Mara an und übergab ihr die Leitung mit einer kleinen Geste: Dein Gespräch, Zivilistin. ALEPH konnte Türen öffnen. Durchgehen musste Mara.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob der Kanal zu Ruis Schwester stabil bleibt. Vorteile: Milos Satz (+3), Schwester wartet (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Kanal stabil. Misslungen: Alarmstufe +1, Kanal bricht. Der Würfel entscheidet nicht, ob Rui ein Mensch ist — nur über die Lage.*
+```wurf
+Frage: Bleibt die Verbindung zu Ruis Schwester stehen?
+Wer: Sela
+Zahl: 13
+Vorteil: Milo hat dich bestärkt.
+Vorteil: Seine Schwester wartet schon.
+Geschafft: Die Verbindung hält.
+Nicht geschafft: Die Verbindung bricht ab.
+Eintrag geschafft: Zeit+1
+```
 
 „Rui“, sagte Mara. „Deine Schwester wartet. Ich warte auch. Keine Waffe. Keine Lüge.“
 
@@ -296,12 +330,21 @@ Mara stand in der engen Tür, halb im Rauch, halb im Licht der Generatoren. Rui 
 
 „Nein“, sagte Mara. „Dann bist du sein Bruder, der nicht noch mehr Gräber gräbt. Leg den Schalter auf den Boden. Langsam. Ich zähle mit dir. Nicht als Befehl. Als Mensch.“
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob Rui lebend und sauber herauskommt. Vorteile: Mateus' Name (+3), Schwester wartet (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Rui Correia lebend herausgeredet, Zeit +1. Misslungen: Alarmstufe +1, Feuer oder Verwundete, Rui kommt trotzdem heraus, aber der Preis steigt. Der Würfel entscheidet nicht über Maras Wert — nur über die Lage.*
+```wurf
+Frage: Kommt Rui lebend und ohne Gewalt heraus?
+Wer: Mara
+Zahl: 12
+Vorteil: Du kennst den Namen Mateus.
+Vorteil: Seine Schwester wartet.
+Geschafft: Du redest Rui heraus.
+Nicht geschafft: Er kommt heraus, aber es gibt Feuer und Verletzte.
+Eintrag geschafft: Zeit+1
+```
 
 „Eins“, sagte Mara. „Zwei. Drei.“
 
 **[1]** Rui legt den Schalter ab und kommt lebend heraus, Schwester wartet. [Zählmarke: Rui Correia lebend herausgeredet] → 244
-**[2]** Rui kommt heraus, aber Feuer steigt und Preis wird sichtbar. [Verletzung: Mara; Schuld: offen] → 245
+**[2]** Rui kommt heraus, aber Feuer steigt und Preis wird sichtbar. [Verletzung: Mara, Arm; Schuld: offen] → 245
 **[3]** Mara zählt mit Rui, langsam, nicht als Befehl, als Mensch. [Beziehung: Rui] → 246
 **[4]** Mara sagt Mateus' Namen laut, damit die Linie ihn hört. [Information: Namen] → 247
 **[5]** Mara bleibt in der Tür, Hände sichtbar, bis Rui loslässt. [Ruf +1] → 248
@@ -806,6 +849,8 @@ June legte die Hand auf ihren Stapel, als könnte sie ihn festhalten, bis er sic
 Am Abend faltete June Linas Halstuch unter die Kapsel und stellte den schiefen Kuchen daneben. Tomas schlief in der Klinik. Denis schrieb Namen auf. Sela wartete am Hafen.
 
 Mara blieb sitzen, bis June den ersten Bissen nahm. Dann stand sie auf.
+
+**Was dein Ende entscheidet:** Es zählen deine Zählmarken. Endet dein Buch mit Alarm 3, ziehst du eine davon ab.
 
 **[1]** Mara geht als Zivilistin weiter, ohne Rüstung und ohne Befehl. → 280
 **[2]** Mara zählt Namen statt Stufen und geht weiter. [Information: Namen] → 277

@@ -7,6 +7,19 @@ Stand 2027-01-01.
 - [x] Gegenseite Band 2 und 3: Text fertig, im Web.
 - [x] Stimmungsbilder zur Gegenseite (GX.02): Band 2 und 3 je 280/280 im Git und im Web (01.01.2027). Figuren (GX.01) erledigt.
 
+## Lesbarkeit und Würfel (veröffentlicht 01.01.2027)
+
+- [ ] Rinaldo: veröffentlichte Seiten am Handy ansehen.
+- [ ] Neue Werte in den Missionen am Tisch testen.
+- [ ] Hörbücher an die geänderten Texte anpassen (zurückgestellt).
+- [ ] Missionsbücher: „Verlorener Name“ und die Werteabzüge trägt die Webseite noch nicht selbst ein.
+
+## Figurenbilder 179–201 (Charakterbuch)
+
+- [ ] Claude: lokales Bildprogramm (`tools/bildprogramm/`) um Figurenbilder erweitern. Je Figur Referenz, Stimmung, Freizeit (69 Bilder, grob 900 Buzz), Vorgaben wie in den Prompt-Profilen. Noch nicht begonnen.
+- [ ] Vorher klären: Hat Muse die 69 Bilder noch erzeugt? Dann nur hochladen.
+- [ ] Danach Web und Charakterbuch-PDF neu bauen.
+
 ## Sammelliste kleine Änderungen
 
 - [x] K1, K2, K4, K5, K6 umgesetzt am 31.12. (`KONZEPT-KLEINE-AENDERUNGEN.md`). K3 gestrichen.
@@ -72,4 +85,3 @@ Stand 2027-01-01.
 
 - [ ] Rinaldo: ein paar neue Listen in der Infinity Army öffnen und ansehen.
 - [ ] Muse: Absatz „Roman: Listen-Verstärkung“ im Charakterbuch an die neuen Listen anpassen (22 Figuren ohne Liste).
-- [ ] Figur 179 (Akiko Iwata) und ggf. weitere ohne Bilder: Bilder ergänzen, dann Charakterbuch-PDF neu bauen.

@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 4: Der Preis
+# Akt 4: Der Preis
 
-*ALEPH-Track: Sela Armitage, Special Situations Section. Abschnitte 169–224. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Sela: WIP 14); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 14 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 17 oder weniger.
 
 ## 169
 
@@ -158,7 +174,16 @@ Sela nickte und lief zurück in den Rauch, wo Mara immer noch die Tür hielt und
 
 Sela sah die Bilder an sich vorbeilaufen: Mara in der Tür. Vera, die Befehle gab wie Hammerschläge. Anselm bei einem verwundeten Angreifer. Denis am Terminal, Blut auf der Konsole, Papierbuch daneben wie ein Anker.
 
-> **Würfel — Kipppunkt:** Kian sichert die Kameraarchive, bevor Bragas Leute die Löschung auslösen. Wurf: W20 ≤ WIP 14 (Sela) — +3, weil Kian die Wartungscodes kennt, +3, weil Milo die Zeitstempel gegenprüft (höchstens +6), −3 je Alarmstufe über 1. Erfolg: Die Aufnahmen liegen in drei Archiven, Braga kann sie nicht mehr anonym machen. Misserfolg: Ein Archiv geht verloren, die Beweise werden dünner und Selas Angebot muss ohne Bilder auskommen. Der Wurf ändert nur die Beweislage, nicht deinen Weg.
+```wurf
+Frage: Rettet Kian die Kamerabilder vor der Löschung?
+Wer: Kian
+Zahl: 14
+Vorteil: Kian kennt die Wartungscodes.
+Vorteil: Milo prüft die Uhrzeiten nach.
+Geschafft: Die Aufnahmen sind sicher.
+Nicht geschafft: Ein Teil der Beweise geht verloren.
+Eintrag geschafft: Info+1
+```
 
 „Gesichert“, sagte Kian. „Was immer heute passiert, es passiert vor Zeugen. Ich hoffe, Braga mag Publikum.“
 
@@ -378,7 +403,16 @@ Ilse Brandt lachte, schmerzverzerrt. „Sie bieten uns Fairness, ALEPH? Das ist 
 
 „Ich biete euch Zeugen“, sagte Sela. „June Park hört mit. Denis Adeyemi lebt. Lina Park ist nicht gelöscht. Euer Auftrag ist gescheitert. Jetzt entscheidet, ob ihr Söldner bleibt oder Namen werdet.“
 
-> **Würfel — Kipppunkt:** Sela verhört die Verwundeten, bevor Bragas Anwalt sie zum Schweigen bringt. Wurf: W20 ≤ WIP 14 (Sela) — +3, weil June als Zeugin mithört, +3, weil Milo die Zahlungen schon belegt hat (höchstens +6), −3 je Alarmstufe über 1. Erfolg: Einer nennt Braga und den zweiten Kanal zu Ibarra. Misserfolg: Sie schweigen, und die Beweise bleiben Aufnahmen ohne Stimmen. Der Wurf ändert nur die Beweislage, nicht deinen Weg.
+```wurf
+Frage: Redet einer der Verwundeten?
+Wer: Sela
+Zahl: 14
+Vorteil: June hört als Zeugin zu.
+Vorteil: Milo hat die Zahlungen schon belegt.
+Geschafft: Einer nennt Braga und die Verbindung zu Ibarra.
+Nicht geschafft: Alle schweigen.
+Eintrag geschafft: Info+1
+```
 
 Rafael Okonkwo sah auf seine verbundenen Hände. „Porto Azul“, sagte er schließlich. „Hafenfirma. Mehr sage ich nur vor Gericht.“
 

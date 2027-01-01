@@ -1,10 +1,24 @@
 # Akt 1: Die Liste
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge, erzählt von den vierzehn auf Marios Liste. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Lage an Bord — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. Alarmstufe startet bei 1.*
+Hauptfigur ist Lucia Ferrer. Sie ist Leutnantin bei den Nomads, einem Volk, das auf großen Raumschiffen lebt. Akt 1 umfasst die Abschnitte 1 bis 56.
 
-*Notizblatt: Notiere Herz/Beziehung, Befehl (Lucia, Tobias oder beide), Preis/Schulden, Vorschrift/Information, Ruf je Seite, Zeit, Verletzungen und Kipppunkt-Fehlschläge. Am Ende, in Abschnitt 279, wird ehrlich gezählt.*
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Lucias Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
 
 ## Was bisher geschah
 
@@ -326,7 +340,7 @@ Nadia berührte die Tasche, in der das Comlog ihrer toten Mutter lag. „Und wen
 
 **[1]** Bruno vor allen antworten und die Gruppe auf den Abend einschwören. [Befehl: Lucia +1; Herz/Beziehung: Bruno −1] → 14
 **[2]** Nadia und Ilya beiseitenehmen, wo Lachen und Psalmen die Angst verdecken. [Herz/Beziehung: Nadia/Ilya +1] → 15
-**[3]** Carmen und Alba in der Krankenstation besuchen, Knie vor Stolz. [Herz/Beziehung: Carmen +1; Verletzung: Knie] → 16
+**[3]** Carmen und Alba in der Krankenstation besuchen, Knie vor Stolz. [Herz/Beziehung: Carmen +1; Verletzung: Carmen, Bein] → 16
 **[4]** Rafael in seinem Bildschirmeck aufsuchen und seine Schulden beim Namen nennen. [Preis/Schulden: Rafael offen; Vorschrift/Information: Daten] → 17
 **[5]** Mit Bruno und Nina allein reden, Familie vor Gruppe. [Herz/Beziehung: Bruno/Nina +1; Zeit: −1] → 18
 
@@ -468,7 +482,14 @@ Pablo wurde rot. „Ich will nur nicht, dass Tante Solana denkt, ich hätte Angs
 
 „Angst haben wir alle. Sie fährt trotzdem.“
 
-> **Kipppunkt – Tobias Rehn, WIP 13:** W20 ≤ 13 (Vorteil +3, höchstens +6; Alarm −3 je Stufe über 1): Gruppe zwei bleibt ruhig, Waffen im Schrank, **Befehl: Tobias +1**. Fehlwurf: **Alarmstufe +1**, Pablos Angst wird zum Gerücht. Nur die Lage ändert sich, nie der Weg.
+```wurf
+Frage: Bleibt die zweite Gruppe ruhig?
+Wer: Tobias
+Zahl: 13
+Geschafft: Die Waffen bleiben im Schrank.
+Nicht geschafft: Pablos Angst wird zum Gerücht.
+Eintrag geschafft: Befehl:Tobias+1
+```
 
 Miriam sah ihn an. „Und Lucia führt?“
 
@@ -1192,7 +1213,14 @@ Rafael las: „*Tunguska-Audit angekündigt. Datenkern zu sichern und zu prüfen
 
 Lucia sah die Messe an: vierzehn Menschen, drei Gäste, Kinder, die alles hörten. Die Ankündigung machte aus Elenas Entscheidung einen Countdown.
 
-> **Kipppunkt – Lucia Ferrer, WIP 13:** Wirf einen W20. Bei **W20 ≤ 13** (Vorteile +3, höchstens +6; je Alarmstufe über 1 −3) bleibt die Messe ruhig genug, dass Solana die volle Frist aushandeln kann; notiere **Herz/Beziehung: Besatzung +1**. Bei einem Fehlwurf steigt die **Alarmstufe um 1**, weil Kholod von der Unruhe an Bord erfährt. Der Wurf ändert nur die Lage, nie den Weg.
+```wurf
+Frage: Bleibt die Runde am Tisch ruhig, damit Solana die ganze Frist aushandelt?
+Wer: Lucia
+Zahl: 13
+Geschafft: Die Besatzung steht dir näher.
+Nicht geschafft: Kholod erfährt von der Unruhe an Bord.
+Eintrag geschafft: Bez:Besatzung+1
+```
 
 „Achtundvierzig Stunden“, sagte Elena. „Bis dahin essen wir, streiten wir und lesen Namen. Tunguska will die Liste als Beweis. Wir machen sie zu Menschen.“ Alle sahen auf den leeren Stuhl.
 

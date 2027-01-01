@@ -1,8 +1,24 @@
 # Akt 2: Gäste des Kaisers
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 2 umfasst die Abschnitte 57 bis 112.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 57
 
@@ -766,9 +782,14 @@ Am Nachmittag ging die Zeremonie weiter, und sie war nicht mehr dieselbe. Bevor 
 
 Mara verglich die aufgenommenen Namen mit den Karten in Reihe drei, während Ostrov sie vorlas. Ein falsch geschriebener Name hätte genügt, um die Erklärung später anzufechten.
 
-*Kipppunkt — W20: Mara, WIP 12. Wirf W20 ≤12, +3/Vorteil max+6, −3 je Alarmstufe über1. Gelungen/Misslungen, Weg unverändert.*
-
-*Gelungen: Mara bemerkt jeden Fehler rechtzeitig und lässt ihn vor der Unterschrift berichtigen. Misslungen: Ein Name bleibt falsch geschrieben; der Fehler muss später im Protokoll erklärt werden und kostet Mara Ruf bei den Siedlern.*
+```wurf
+Frage: Fällt dir jeder Fehler rechtzeitig auf?
+Wer: Mara
+Zahl: 12
+Geschafft: Jeder Name wird vor der Unterschrift richtig geschrieben.
+Nicht geschafft: Ein Name bleibt falsch. Die Siedler nehmen dir das übel.
+Eintrag nicht geschafft: Ruf:Siedler-1
+```
 
 Tanabe unterschrieb. Cross unterschrieb als Zeugin. Claire unterschrieb für O-12 als Zeugin vor Ort, mit einer Hand, die nicht zitterte. Unterschrieben war damit nur die Erklärung hier im Hangar. Die Prüfung durch O-12 stand noch aus. Auch das Protokoll mit allen Namen musste noch geschrieben und gegengezeichnet werden.
 

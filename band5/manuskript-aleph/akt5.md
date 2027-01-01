@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 5: Porto Azul
+# Akt 5: Porto Azul
 
-*ALEPH-Track: Sela Armitage, Special Situations Section. Abschnitte 225–280. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Sela: WIP 14); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 5 umfasst die Abschnitte 225 bis 280.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 14 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 17 oder weniger.
 
 *Notiere in diesem Akt jeden vergebenen Punkt: **Vorschrift, Preis, Befehl, Namen** — am Ende zählst du sie für deine Ausgangsstufe. Alarm, Zeit, Verletzung, Ruf und Beziehung notierst du ebenfalls.*
 
@@ -194,7 +210,17 @@ Sela sammelte ihr Team auf dem Klinikdach: Kian unsichtbar im Hafen, Prisha müd
 
 „Dann bereiten wir die Spiegelung vor“, sagte Sela. „Klauseln, Käuferliste, Stiftung, Rückfall an Braga. Alles, was Lina zur Ware macht, wird Zeuge gegen den Markt.“
 
-> **Würfel — Kipppunkt:** Kian und Prisha bereiten die Spiegelung der Klauseln vor, bevor der Generator fällt. Wurf: W20 ≤ WIP 14 (Sela) — +3 für Kians Markierungen, +3, wenn du Information oder Beziehung Prisha gesammelt hast (höchstens +6), −3 je Alarmstufe über 1. Erfolg: Die Spiegelung ist bereit, Information +1. Misserfolg: Nur Fragmente sind vorbereitet, Alarm +1, und Braga bekommt Zeit. Der Wurf verändert nur die Lage, nicht deinen Weg.
+```wurf
+Frage: Ist die Kopie der Klauseln bereit, bevor der Strom ausfällt?
+Wer: Kian
+Zahl: 14
+Vorteil: Kian hat alles markiert.
+Vorteil: Du hast etwas über Prisha oder stehst ihr nahe.
+Geschafft: Alles ist vorbereitet.
+Nicht geschafft: Nur Teile sind vorbereitet, und Braga gewinnt Zeit.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 Milo sah sie an. „Und wenn die Zentrale fragt, warum die SSS Zeugen statt Beute sammelt?“
 
@@ -298,7 +324,16 @@ Als der Generator fiel, wurde die Klinik rot und still, und Denis Adeyemis Stimm
 
 > **Erklärblock — Klauseln:** *Die Klauseln machen Linas Lizenz handelbar und verknüpfen sie mit Maras Dienst. Fällt Mara, fällt der Cube an Bragas Stiftung. Genau das muss ans Licht. Überspringbar für Kenner.*
 
-*Kipppunkt: Kian und Prisha spiegeln die Klauseln, bevor Braga den Server löscht. Wurf: W20 ≤ WIP, +3 für Kians Markierungen, +3, wenn du Information oder Beziehung Prisha gesammelt hast (höchstens +6), −3 je Alarmstufe über 1. Erfolg: Klauseln und Käuferliste sind gesichert, Information +1. Misserfolg: Nur Fragmente bleiben, Alarm +1, und Braga löscht Spuren. Der Wurf verändert nur die Lage, nicht deinen Weg.*
+```wurf
+Frage: Kopiert ihr die Klauseln, bevor Braga sie löscht?
+Wer: Kian
+Zahl: 14
+Vorteil: Kian hat alles markiert.
+Vorteil: Du hast etwas über Prisha oder stehst ihr nahe.
+Geschafft: Klauseln und Käuferliste sind sicher.
+Nicht geschafft: Nur Teile bleiben, und Braga löscht Spuren.
+Eintrag geschafft: Info+1
+```
 
 Unten stand June bei der Wiege, oben hielt Mara die Treppe, und dazwischen lag die Frage, die kein Auftrag beantwortete: Wem gehörte eine Rückkehr — Kirche, Markt, ALEPH, Geliebter oder der Frau selbst?
 
@@ -307,7 +342,7 @@ Die Klauseln lagen offen wie eine Wunde. Sela musste entscheiden, ob sie sie ver
 **[1]** Sela veröffentlicht die Klauseln über ALEPH-Kanäle: Wer gesehen wird, kann nicht heimlich verkaufen. [Zustand: Namen +1, Alarm +1] → 244
 **[2]** Sela fordert die Anhörung nach Kirchenrecht und stellt die SSS als Zeugen daneben. [Zustand: Vorschrift +1, Ruf Kirche +1] → 245
 **[3]** Sela bietet ALEPH-Schutz für Cube und Lizenz an — Sicherheit gegen Aufsicht. [Zustand: Preis +1, Ruf ALEPH +1] → 246
-**[4]** Sela befiehlt den Zugriff auf Bragas Serverwagen an der Mole, bevor er löscht. [Zustand: Befehl +1, Verletzung möglich] → 247
+**[4]** Sela befiehlt den Zugriff auf Bragas Serverwagen an der Mole, bevor er löscht. [Zustand: Befehl +1] → 247
 **[5]** Sela übergibt die Beweise an June und die Familie: Die Akte gehört den Betroffenen. [Zustand: Namen +1, Beziehung June +1] → 248
 
 ## 244
@@ -476,7 +511,16 @@ Sela fühlte ihre SSS-Dienstmarke an der Brust, blank und ohne Namen, wie ALEPH 
 
 June nickte. Mara bewachte die Tür. Sela musste entscheiden, was sie in diesem Raum war: Zeugin, Retterin, Käuferin mit besserem Angebot, Befehlshaberin — oder eine Posthumane, die einer Gespeicherten die Frage stellte, die man ihr selbst einst nicht gestellt hatte, und dann schwieg.
 
-> **Würfel — Kipppunkt:** Prisha stabilisiert Linas Stimme für die kurze Weckung ohne Körper. Wurf: W20 ≤ WIP 14 (Sela) — +3, weil Prisha die Wiege kennt, +3, wenn June ruhig bei ihr bleibt (höchstens +6), −3 je Alarmstufe über 1. Erfolg: Linas Stimme ist klar und sie hört alles. Misserfolg: Die Stimme flackert, die Stunde wird kürzer und alle müssen ehrlicher sprechen. Der Wurf verändert nur die Lage, nicht Linas Wahl und nicht deinen Weg.
+```wurf
+Frage: Wird Linas Stimme klar?
+Wer: Prisha
+Zahl: 14
+Vorteil: Prisha kennt die Wiege.
+Vorteil: June bleibt ruhig an ihrer Seite.
+Geschafft: Lina hört und spricht klar.
+Nicht geschafft: Die Stimme flackert, und die Zeit wird kürzer.
+Eintrag nicht geschafft: Zeit-1
+```
 
 **[1]** Sela schweigt schon vor der Stimme und lässt June den Raum geben [Zustand: Namen +1, Beziehung June +1] → 256
 **[2]** Sela bereitet die ganze Wahrheit für Lina vor [Zustand: Namen +1, Ruf ALEPH −1] → 257
@@ -846,7 +890,7 @@ Sela bewachte die Tür, ohne sie besitzen zu wollen, und Porto Azul atmete salzi
 
 ## 279
 
-Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zähle alle Punkte aus den neun Entscheidungen dieses Akts — **Vorschrift, Preis, Befehl, Namen**. Die höchste Zahl bestimmt deine Ausgangsstufe. Bei Gleichstand gilt die Stufe mit dem höheren Preis, in dieser Reihenfolge: Preis vor Befehl vor Vorschrift vor Namen. Notiere deine Stufe mit der Zählung, zum Beispiel *Namen 2, Vorschrift 1*. Keine Stufe ist ein Sieg ohne Rechnung, und Linas Wahl bleibt in jeder Stufe ihre eigene — das hast du in Abschnitt 262 bis 266 gehört.
+Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zähle alle Punkte aus den neun Entscheidungen dieses Akts — **Vorschrift, Preis, Befehl, Namen**. Endet dein Buch mit Alarm 3, bekommt Preis einen Punkt dazu. Die höchste Zahl bestimmt deine Ausgangsstufe. Bei Gleichstand gilt die Stufe mit dem höheren Preis, in dieser Reihenfolge: Preis vor Befehl vor Vorschrift vor Namen. Notiere deine Stufe mit der Zählung, zum Beispiel *Namen 2, Vorschrift 1*. Keine Stufe ist ein Sieg ohne Rechnung, und Linas Wahl bleibt in jeder Stufe ihre eigene — das hast du in Abschnitt 262 bis 266 gehört.
 
 **Vorschrift:** Anhörung, Zeugen und Übertragung machen die Lizenz zu einem Verfahren, das Lina schützt und sie zugleich in Akten hält. Braga verliert den Markt, ALEPH behält den Vorgang, Sela bleibt SSS unter Beobachtung. Sicherer als der Handel, schlechter als ein Leben ohne Formular.
 
@@ -855,6 +899,8 @@ Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zä
 **Befehl:** Dach, Treppe oder Mole wurden gehalten, der Kampf gewonnen, die Klinik gesichert. Verwundete haben Namen, Tote — wenn dein Weg sie kostete — stehen in Denis' Buch, ausgesprochen, nicht gezählt. Die SSS ehrt Sela, und ehrt sie für das Falsche zuerst.
 
 **Namen:** Cube, Patienten, June und Lina wurden als Menschen gelesen, nicht als Vorgänge. Die Lizenz gehört der Rückkehrerin, Schutz ist ein Angebot und keine Aufsicht. Porto Azul behält Zeugen, Braga behält Feinde, und Sela bleibt — aus Glauben an Namen.
+
+**Was dein Ende entscheidet:** Es zählen die Punkte aus den neun Entscheidungen dieses Akts. Dein Alarm wirkt mit: Bei Alarm 3 bekommt Preis einen Punkt dazu.
 
 **[Weiter → 280]**
 

@@ -1,8 +1,8 @@
 # Erstvorkommen-Register Band 2 Paper Flag
 
-Erklärung Haupttrack = eigener Erklärungsabsatz an der ersten Nennung auf dem Haupttrack (erste Entscheidung, 100 Abschnitte). Details: `ERSTVORKOMMEN-HAUPTTRACK.md`.
+Erklärung Hauptweg = eigener Erklärungsabsatz an der ersten Nennung auf dem Hauptweg (erste Entscheidung, 100 Abschnitte). Details: `ERSTVORKOMMEN-HAUPTTRACK.md`.
 
-| Begriff | Erstvorkommen gesamt | Erste Haupttrack-Nennung | Erklärung Haupttrack | Vertiefung |
+| Begriff | Erstvorkommen gesamt | Erste Hauptweg-Nennung | Erklärung Hauptweg | Vertiefung |
 |---|---:|---:|---:|---|
 | Shinju | 1 | 1 | 1 | 7 |
 | Shindenbutai | 2 | 2 | 2 | 13 |
@@ -17,5 +17,5 @@ Erklärung Haupttrack = eigener Erklärungsabsatz an der ersten Nennung auf dem 
 | Raiden Seibutai | 12 (als „Raiden“) | 13 | 13 | 113 |
 | Jizamurai | 19 | 19 | 19 | 113 |
 | Tokusetsu | 19 | 19 | 19 | 131 |
-| Scarecrow | 7 (als „Scarecrows“) | 7 | 7 | 173 (abseits Haupttrack) |
-| Sandtrap | 3 (abseits Haupttrack) | 167 | 167 | 175 |
+| Scarecrow | 7 (als „Scarecrows“) | 7 | 7 | 173 (abseits Hauptweg) |
+| Sandtrap | 3 (abseits Hauptweg) | 167 | 167 | 175 |

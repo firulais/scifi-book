@@ -1,6 +1,24 @@
 # Akt 2: Die Klinik ohne Namen
 
-*Infinity-Fan-Roman, Autor unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren.*
+**Worum geht es?**
+
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 2 umfasst die Abschnitte 57 bis 112.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 57
 
@@ -351,12 +369,23 @@ Selin stand am Flurende und tat so, als läse sie eine Akte, und ihre Anwesenhei
 Mara legte die Hand an die Tür. Schön war das Licht der Klinik in der Nacht, warm wie ein Versprechen. Der Preis stand dahinter, in einem Tresor, in Handschrift. „Ich gehe rein“, sagte sie. „Egal, was der Würfel sagt: Wir zahlen, was er kostet. Aber wir wählen selbst, wie.“
 
 **[1]** Denis hackt den Server, während Mara das Papier sucht. [Alarmstufe +1 bei Misserfolg, Information: Serverdaten] → 76
-**[2]** Mara fragt Selin nach dem Tresor-Code aus Vertrauen. [Beziehung: Selin; Vorteil: WIP +3] → 77
-**[3]** Aisha kommt als zusätzliche Figur hinzu und hält den Flur. [Vorteil: WIP +3; Schuld: Aisha] → 78
+**[2]** Mara fragt Selin nach dem Tresor-Code aus Vertrauen. [Beziehung: Selin; Vorteil: +3] → 77
+**[3]** Aisha kommt als zusätzliche Figur hinzu und hält den Flur. [Vorteil: +3; Schuld: Aisha] → 78
 **[4]** Mei-Lins Code benutzen — schnell, aber mit Gefallen. [Schuld: Mei-Lin, Zeit gewonnen] → 79
 **[5]** Zweite Sicht: Die junge Patientin hilft drinnen und sieht den Tresor. [Information: Patientin, Alarmgefahr] → 80
 
-*Kipppunkt — Mara (WIP 12): Wähle zuerst deinen Weg, wirf dann W20 ≤ 12, ob Tresor, Schloss und Zeit mitspielen. Vorteile: Gespräche, Informationen, Hilfe von innen oder draußen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf — nie direkt deinen Weg.*
+```wurf
+Frage: Spielen Tresor und Schloss mit?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast mit jemandem gesprochen, der helfen kann.
+Vorteil: Du hast eine nützliche Information.
+Vorteil: Du hast Hilfe von drinnen oder draußen.
+Geschafft: Du bist schnell drin.
+Nicht geschafft: Es dauert viel länger als geplant.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 ## 76
 
@@ -470,7 +499,7 @@ Schön war die Klinik im Alarmlicht, rot und warm. Aber Schönheit ohne Rechnung
 
 **[1]** Mara nimmt das Original-Ledger mit. [Alarmstufe +1, Information: vollständig, Schuld: Haddad] → 82
 **[2]** Denis stellt sich dem Schuldenmann in der Klinik. [Schuld: Denis, Beziehung: Aisha] → 83
-**[3]** Lina schützt einen Patienten statt zu fliehen. [Verletzung möglich, Ruf: Lina] → 84
+**[3]** Lina schützt einen Patienten statt zu fliehen. [Ruf: Lina] → 84
 **[4]** Zweite Sicht: Die Anführerin entscheidet, Mara nicht zu töten. [Beziehung: Anführerin–Mara, Information] → 85
 **[5]** Mara verhandelt direkt mit Haddad im Flur. [Schuld: Haddad–Mara offen] → 86
 
@@ -708,7 +737,21 @@ Denis arbeitete am Server, als hinge sein Gewissen an jedem Fortschrittsbalken. 
 
 „Die Stiftung“, sagte Denis. „Drei Konten, ein Hafenlogistiker, ein Zollstempel, der zu oft auftaucht, und ein Code, der älter ist als Tomas’ Behandlung.“ Er drehte den Bildschirm. „Und die fehlende Seite: Die Fasern am Rand sagen Messer, die Tinte sagt Haddad, aber der Druck sagt jemand anderes hat das Buch vorher geöffnet. Jemand mit ruhiger Hand und schlechter Absicht.“
 
-Hier kippte es wieder. *Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob die Spur gesichert wird, bevor sie gelöscht wird. Vorteile: Gespräche, Warnungen, Vertrauen und Linas Beobachtung (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Ruf, Schuld — nie direkt deinen Weg.*
+Hier kippte es wieder.
+
+```wurf
+Frage: Sicherst du die Spur, bevor sie gelöscht wird?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast mit jemandem gesprochen.
+Vorteil: Jemand hat dich gewarnt.
+Vorteil: Jemand vertraut dir.
+Vorteil: Lina hat gut beobachtet.
+Geschafft: Du hast die Spur.
+Nicht geschafft: Du verlierst die Spur für eine Weile.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 „Wenn wir die Spur verlieren?“, fragte Lina.
 
@@ -972,7 +1015,22 @@ Am Abend lagen alle Spuren auf der Werkbank und sahen aus wie ein Leben, das man
 
 „Wenn wir sie holen“, sagte Lina, „wissen die Käufer, dass wir sie haben.“
 
-Mara sah auf die Uhr. Hier kippte es zum nächsten Mal. *Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12 für Schließfach, Kamera und Zeitfenster. Vorteile: Gespräche mit Rui, Mei-Lins Weg, Denis am System, Lina als Augen und Selins Klinik als Ablenkung (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Der Wurf verändert nur die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Schuld — nie direkt deinen Weg.*
+Mara sah auf die Uhr. Hier kippte es zum nächsten Mal.
+
+```wurf
+Frage: Klappt es mit Schließfach, Kamera und Zeitfenster?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast mit Rui gesprochen.
+Vorteil: Du kennst Mei-Lins Weg.
+Vorteil: Denis sitzt am System.
+Vorteil: Lina hält Ausschau.
+Vorteil: Selins Klinik lenkt ab.
+Geschafft: Alles greift ineinander. Du gewinnst Zeit.
+Nicht geschafft: Du brauchst Hilfe und schuldest nun jemandem etwas.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Schuld:Helfer
+```
 
 Mei-Lin schickte eine Nachricht: *Gefallen offen. Hafen wird unruhig. Zweiter Käufer bewegt sich.*
 

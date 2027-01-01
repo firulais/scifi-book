@@ -1,8 +1,24 @@
 # Akt 5: 293 Punkte
 
-*Abschnitte 225–280. Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*So liest du diesen Akt: An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Schulden, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Lage an Bord, nie direkt deinen Weg: §240 Denis (WIP 12), §252 Rafael (WIP 13), §256 Mara (WIP 12), §264 Anselm (WIP 12) — Erfolg und Fehlschlag stehen jeweils dort. Vorteile aus früheren Akten geben +3 auf WIP, höchstens +6; je Alarmstufe (0–3) über 1 gilt −3. Notiere an jedem Kipppunkt Erfolg oder Fehlschlag; §279 rechnet damit. Am Ende bestimmst du aus deinem Zustand deine Ausgangsstufe: Vorschrift, Preis, Befehl oder Namen.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 5 umfasst die Abschnitte 225 bis 280.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 225
 
@@ -256,7 +272,7 @@ Elena stellte Mara eine Suppe hin, ungefragt, wie allen. „Iss. Du kennst den S
 
 **[2]** Mara antwortet Claire ehrlich: Verfahren schützt keine Kinder in Akten — und bittet um Zeit, statt zu lügen. [Zustand: Beziehung Claire, Ruf O-12 sinkt, Zeit +1 möglich] → 239
 
-**[3]** Denis prüft, was O-12 mit den Akten wirklich tun würde: Archiv, Zugriff, wer liest Noas Zeile. [Kipppunkt §240: Denis, WIP 12] → 240
+**[3]** Denis prüft, was O-12 mit den Akten wirklich tun würde: Archiv, Zugriff, wer liest Noas Zeile. → 240
 
 **[4]** Lina schreibt Tomas und June, statt Bericht zu schreiben — die Menschen zuerst, die Vorschrift danach. [Zustand: Beziehung Tomas/June, Herz, Zeit −1] → 241
 
@@ -310,7 +326,15 @@ Rafael, der zugehört hatte, ohne dass man ihn bemerkt hätte — seine Art — 
 
 Denis schrieb alles auf, Name für Name, Zugriff für Zugriff. „Information ist keine Rettung“, sagte er. „Aber sie ist der Unterschied zwischen verkauft werden und wissen, an wen.“
 
-**Kipppunkt — Denis, WIP 12** (W20 ≤ 12, Vorteile +3 bis +6, Alarm über 1 je −3): *Erfolg:* Denis findet die Zugriffsliste vollständig. [Information +2] *Fehlschlag:* Er findet sie, aber seine Anfrage wird protokolliert; die Juristin erfährt davon, bevor er zurück ist. [Information +1, Alarmstufe +1]
+```wurf
+Frage: Findet Denis die ganze Liste der Zugriffe?
+Wer: Denis
+Zahl: 12
+Geschafft: Die Liste ist vollständig.
+Nicht geschafft: Er findet sie, aber seine Suche wird bemerkt.
+Eintrag geschafft: Info+2
+Eintrag nicht geschafft: Info+1
+```
 
 **[Weiter → 243]**
 
@@ -476,7 +500,7 @@ Mara nickte langsam. Das war kein Befehl. Das war schlimmer und besser: eine Ent
 
 **[2]** Carmen und Nadia bereiten die Familien vor: Wer liest, wer weint, wer entscheidet. [Zustand: Beziehung Carmen/Nadia, Schulden sichtbar] → 251
 
-**[3]** Rafael und Vera kopieren auf Papier, was Systeme löschen würden — und streiten über Nähe. [Kipppunkt §252: Rafael, WIP 13] → 252
+**[3]** Rafael und Vera kopieren auf Papier, was Systeme löschen würden — und streiten über Nähe. → 252
 
 **[4]** Anselm wartet im Korridor und spricht mit Mara über den Schuss, der nicht fällt. [Zustand: Beziehung Anselm, Schuld, Alarmstufe sinkt] → 253
 
@@ -524,7 +548,15 @@ Rafael kopierte auf Papier, was Systeme löschen würden, und Vera sah ihm zu, g
 
 Er schrieb weiter, Name für Name, ihre drei falschen und den echten, und unterstrich den echten, einmal, wie ein Mann, der eine Akte in eine Adresse verwandelt. „Dann kopieren wir. Papier gegen Verkauf. Denis wäre stolz. Aisha auch, sagt er.“
 
-**Kipppunkt — Rafael, WIP 13** (W20 ≤ 13, Vorteile +3 bis +6, Alarm über 1 je −3): *Erfolg:* Die Papierkopien sind vollständig, jede Familie ihre Seite. [Information +1, Kopien vollständig] *Fehlschlag:* Eine Seite fehlt — nicht Noas, nicht Funmis, aber eine —, und der Zugriff hinterlässt eine Spur, die Piotr Lan bemerkt. [Zeit −1, Alarmstufe +1, Kopien lückenhaft]
+```wurf
+Frage: Werden die Papierkopien vollständig?
+Wer: Rafael
+Zahl: 13
+Geschafft: Jede Familie bekommt ihre Seite.
+Nicht geschafft: Eine Seite fehlt, und ihr verliert Zeit.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 **[Weiter → 255]**
 
@@ -578,11 +610,11 @@ Mara stand dazwischen, PanO-Leutnantin ohne Befehl, den sie ausführen wollte, m
 
 Am Rand der Messe stand die Juristin auf, die Mappe in der Hand, Jonas Reber, Piotr Lan und Marek neben ihr — längst an Bord, längst Zeugen, jetzt wieder Audit. Nicht laut. Höflich. Wie Kholod. Wie ein Verfahren, das seine Frist erreicht hatte.
 
-**[1]** Mara geht der Juristin entgegen, unbewaffnet, mit der Liste der Namen — nicht der Punkte. [Kipppunkt §256: Mara, WIP 12] → 256
+**[1]** Mara geht der Juristin entgegen, unbewaffnet, mit der Liste der Namen — nicht der Punkte. → 256
 
 **[2]** Lucia stellt das Team sichtbar auf: vierzehn Menschen, zwei Lieutenants, keine Ware. [Zustand: Befehl Lucia, Alarmstufe +1, Beziehung Team] → 257
 
-**[3]** Tobias evakuiert den letzten Gang und hält den Abbruch bereit, koste es den Zugriff. [Zustand: Befehl Tobias, Zeit +1, Verletzung möglich] → 258
+**[3]** Tobias evakuiert den letzten Gang und hält den Abbruch bereit, koste es den Zugriff. [Zustand: Befehl Tobias, Zeit +1] → 258
 
 **[4]** Denis und Lina sichern Papierkopien bei den Familien, bevor Türen sich öffnen. [Zustand: Information +1, Gedenkliste, Schulden] → 259
 
@@ -604,7 +636,15 @@ Die Juristin sah auf ihre Mappe, dann auf die Menschen, dann wieder auf die Mapp
 
 „Darum lesen wir ihre Namen aus“, sagte Mara. „Damit sie nicht verloren gehen, wenn ihr sie archiviert.“
 
-**Kipppunkt — Mara, WIP 12** (W20 ≤ 12, Vorteile +3 bis +6, Alarm über 1 je −3): *Erfolg:* Die Juristin nimmt sich die Zeit und schreibt Namen statt Aktenzeichen. [Alarmstufe −1, mindestens 0; Ruf Besatzung +1] *Fehlschlag:* Sie schließt die Mappe; Kholods Frist läuft ab jetzt gegen das Team. [Alarmstufe +1, Zeit −1]
+```wurf
+Frage: Nimmt sich die Juristin Zeit für die Namen?
+Wer: Mara
+Zahl: 12
+Geschafft: Die Besatzung achtet dich mehr.
+Nicht geschafft: Sie schließt die Mappe, und die Frist läuft.
+Eintrag geschafft: Ruf:Besatzung+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 **[Weiter → 261]**
 
@@ -686,9 +726,9 @@ Die Entscheidung war jetzt keine mehr, die man aufschieben konnte. Sie war eine,
 
 **[2]** Rafael und Vera löschen, was nur Tunguska nützt, und lassen, was Familien gehört. [Zustand: Information, Alarmstufe +1, Schuld möglich] → 263
 
-**[3]** Anselm wartet im Korridor, Tobias hält den Abbruch, Lucia hält das Team — ob ein Schuss fällt, entscheidet sein Warten. [Kipppunkt §264: Anselm, WIP 12; Verletzung möglich] → 264
+**[3]** Anselm wartet im Korridor, Tobias hält den Abbruch, Lucia hält das Team — ob ein Schuss fällt, entscheidet sein Warten. → 264
 
-**[4]** Carmen hält die Tür, Bruno deckt sie, Nadia spricht zu den Familien — Körper vor Akten. [Zustand: Verletzung möglich, Beziehung Carmen/Bruno/Nadia] → 265
+**[4]** Carmen hält die Tür, Bruno deckt sie, Nadia spricht zu den Familien — Körper vor Akten. [Zustand: Beziehung Carmen/Bruno/Nadia] → 265
 
 **[5]** Pablo und Inés bringen die letzten Kinder in Sicherheit und lernen, was Held heißt. [Zustand: Herz, Beziehung Pablo/Inés, Zeit +1] → 266
 
@@ -740,7 +780,14 @@ Jonas zitterte. Ilya zitterte nur nach dem Schuss; Jonas zitterte davor, was ehr
 
 „Wir alle haben Vorschrift“, sagte Tobias. „Ich habe Abbruch-Bedingungen. Lucia hat ein Herz. Elena hat Suppe. Wähl, welche Vorschrift dich heute Nacht schlafen lässt.“
 
-**Kipppunkt — Anselm, WIP 12** (W20 ≤ 12, Vorteile +3 bis +6, Alarm über 1 je −3): *Erfolg:* Die Waffe sinkt. Langsam, wie ein Preis, den jemand zu zahlen bereit war. Anselm atmete aus, seine Hände blieben ruhig, der Schuss fiel nicht — und das war kein Sieg ohne Rechnung: Die Rechnung war sein ganzes Warten, Jahre davon, jetzt eingelöst in einem Korridor, in dem Jonas lebte, statt als Name in Denis' Buch zu stehen. [Alarmstufe −1, mindestens 0; kein Schuss] *Fehlschlag:* Der Schuss fällt doch, zu schnell, aus Angst. Er trifft nicht Pablo und nicht Sibila — Bruno wirft sich dazwischen und geht mit einer Schulterwunde zu Boden, und Anselm tritt in die Schusslinie und nimmt Jonas die Waffe aus den Händen, statt zu schießen, und trägt dabei selbst eine Wunde davon, die Miriam später nähen muss. Niemand stirbt in diesem Korridor. Aber beide, Bruno und Anselm, stehen ab jetzt in Denis' Buch unter Verletzungen — und was daraus in der Ausgangsstufe **Befehl** wird, steht in §279. [Verletzung Bruno, Verletzung Anselm, Alarmstufe +1]
+```wurf
+Frage: Senkt Anselm die Waffe, ohne zu schießen?
+Wer: Anselm
+Zahl: 12
+Geschafft: Kein Schuss fällt.
+Nicht geschafft: Ein Schuss fällt. Bruno und Anselm werden am Arm verletzt.
+Eintrag nicht geschafft: Verl:Bruno,Arm; Verl:Anselm,Arm
+```
 
 **[Weiter → 267]**
 
@@ -896,7 +943,7 @@ Was du jetzt tust, ist die letzte menschliche Entscheidung vor der Auswertung.
 
 ## 274
 
-Mara wusch ab, Elena trocknete ab, und eine Weile war das die ganze Politik der *La Vuelta*, wie am Anfang. Was an Namen ausgesprochen, an Kopien verteilt, an Entscheidungen getroffen war, stand in Denis' Buch und auf deinem Zustandsblatt — hier, in der Küche, wurde nichts davon behauptet und nichts zurückgenommen. Das Noch-nicht war ehrlich und schwer.
+Mara wusch ab, Elena trocknete ab, und eine Weile war das die ganze Politik der *La Vuelta*, wie am Anfang. Was an Namen ausgesprochen, an Kopien verteilt, an Entscheidungen getroffen war, stand in Denis' Buch und auf deinem Spielstand — hier, in der Küche, wurde nichts davon behauptet und nichts zurückgenommen. Das Noch-nicht war ehrlich und schwer.
 
 „Du bist eine schlechte Offizierin“, sagte Elena zufrieden. „Du arbeitest.“
 
@@ -974,9 +1021,9 @@ Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zä
 - **Befehl:** jede Marke Befehl Lucia, Befehl Tobias oder Befehl beide Lieutenants.
 - **Preis/Schulden:** jede Marke Schulden, Schuld möglich oder Verhandlung mit Kholod.
 - **Vorschrift/Information:** jede Marke Information, Ruf PanO/O-12 oder schriftlicher Befehl verlangt.
-- Dazu: Alarmstufe (0–3), Zeit (Start 3 in diesem Akt), Verletzungen und Kipppunkt-Fehlschläge (§240, §252, §256, §264).
+- Dazu: Alarm (1 bis 3), Zeit (Start 3 in diesem Akt), Verletzungen und misslungene Würfe (§240, §252, §256, §264).
 
-**Schwellen:** **Namen** ab 6 Herz/Beziehung und vollständiger Gedenkliste (sechzehn Namen, Noa daneben). **Befehl** ab 4 Befehl und (Alarmstufe ≥ 2 oder mindestens eine Verletzung oder Kipppunkt §264 fehlgeschlagen). **Preis** ab 3 Preis/Schulden und weniger Herz/Beziehung als Preis/Schulden + 3. **Vorschrift** ab 4 Vorschrift/Information und Alarmstufe ≤ 1. Erreichst du mehrere Schwellen, gilt die mit dem höheren Preis in dieser Reihenfolge: Befehl vor Preis vor Namen vor Vorschrift. Erreichst du keine, gilt die Stufe mit den meisten Marken; bei Gleichstand dieselbe Reihenfolge. Keine Stufe ist ein Sieg ohne Rechnung.
+**Schwellen:** **Namen** ab 6 Herz/Beziehung und vollständiger Gedenkliste (sechzehn Namen, Noa daneben). **Befehl** ab 4 Befehl und (Alarm 2 oder 3 oder mindestens eine Verletzung oder dem misslungenen Wurf in §264). **Preis** ab 3 Preis/Schulden und weniger Herz/Beziehung als Preis/Schulden + 3. **Vorschrift** ab 4 Vorschrift/Information und Alarm 1. Erreichst du mehrere Schwellen, gilt die mit dem höheren Preis in dieser Reihenfolge: Befehl vor Preis vor Namen vor Vorschrift. Erreichst du keine, gilt die Stufe mit den meisten Marken; bei Gleichstand dieselbe Reihenfolge. Keine Stufe ist ein Sieg ohne Rechnung.
 
 **Vorschrift** (Schwelle oben) heißt: Liste und Akten gehen an O-12, das Verfahren schützt, was Verfahren schützen kann — und frisst, was es frisst. Das Team wird festgehalten, verhört, zerstreut; Lucia und Tobias verlieren ihre Leute an Anhörungen, Nadia an Formulare über Funmis Cube — die Sprachnachricht wird als Beweismittel versiegelt, ungehört —, Rafael an Beobachtung. Frau Alvarez bleibt gekauft, jetzt mit Verfahrensstempel. Noas Akte wird ein Vorgang mit Anhörungsrecht für Yara: sicherer als Tunguska, schlechter als ein Leben. Mara bleibt Leutnantin mit Akte, *spricht Namen aus, beide Seiten*, und zahlt mit dem nächsten Einsatz ohne Fragen. Mario bleibt ein Fall, Elena eine Zeugin, die Suppe in keiner Akte steht.
 
@@ -987,6 +1034,8 @@ Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zä
 **Namen** (Schwelle oben) heißt: Die Liste wird verbrannt, in Elenas Küche, über dem Herd, wo Noa kleine Nudeln isst und nichts davon weiß, bis er alt genug ist zu fragen. Vierzehn plus Mario plus Elena werden als Menschen gelesen, sechzehn Namen, kein Punkt, keine Ware. Die Akten gehen in die Hände, die sie betreffen; Yara entscheidet später mit Noa, Nadia behält Funmis ungehörte Nachricht und entscheidet selbst, wann sie sie hört, Rafael bleibt beobachtet und ehrlich, Vera bleibt in der Nähe, so gut sie kann. Nur Frau Alvarez bleibt Kholods Kauf — ein Name, den die Küche nicht zurückholen konnte, und Elena stellt ihr trotzdem Suppe hin, jedes Mal. Das Schiff schuldet weiter, Tunguska wartet, O-12 archiviert den Zweifel, PanO schreibt Mara in eine Akte. Aber am Tisch sitzen Menschen, die einander beim Namen kennen, und Elena entscheidet mit, und das Herz trägt, was Punkte nicht tragen konnten.
 
 Notiere deine Stufe mit Begründung aus deinem Zustand. Lies dann den Epilog und nimm nur, was sie hergibt — den Rest merke dir als das, was nicht war. Auch das ist ein Preis.
+
+**Was dein Ende entscheidet:** Es zählen deine Marken für Namen, Befehl, Preis und Vorschrift. Dein Alarm wirkt mit: Bei Alarm 2 oder 3 ist Befehl leichter erreichbar, Vorschrift gelingt nur bei Alarm 1.
 
 **[Weiter → 280]**
 

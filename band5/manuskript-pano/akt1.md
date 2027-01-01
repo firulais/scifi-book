@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 1: Die Lizenz
+# Akt 1: Die Lizenz
 
-*PanO-Track: Mara Voss, Swiss Guard Lieutenant. Abschnitte 1–56. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Mara und Denis: WIP 12); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin der Swiss Guard, der Leibgarde des Vatikans. Akt 1 umfasst die Abschnitte 1 bis 56.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 1
 
@@ -20,7 +36,7 @@ Mara rannte nicht weg. Weglaufen hatte sie in Porto Azul verlernt. Sie musste en
 
 **[1]** Den Brunnen als Deckung nutzen und June zur Kapelle schicken. [Alarm: steigt; Beziehung: June] → 2
 **[2]** Enzo Marek entgegengehen, unbewaffnet, und ihn beim Namen rufen, den sie noch nicht kennt — bluffen. [Ruf: kalt; Information: Angreifer] → 3
-**[3]** Die Schatulle unter die Steinbank schieben und sich selbst als Ziel anbieten. [Schuld: Lina; Verletzung möglich] → 4
+**[3]** Die Schatulle unter die Steinbank schieben und sich selbst als Ziel anbieten. [Schuld: Lina] → 4
 **[4]** Denis Adeyemi anrufen, mitten im Feuer, und ihn die Kameras übernehmen lassen. [Information: Kameras; Beziehung: Denis +1] → 5
 **[5]** Sich auf den Brunnenrand stellen, laut Anweisungen rufen und alles mit dem Comlog filmen. [Ruf: Zeugen; Alarm: steigt] → 6
 
@@ -112,7 +128,7 @@ Dann musste sie wählen, wem ihre zwei Minuten gehörten.
 
 **[1]** Enzo Marek versorgen und ihn nach dem Auftraggeber fragen, bevor die Garde ihn nimmt. [Information: Auftraggeber; Schuld: Enzo] → 8
 **[2]** Beatriz Lima und ihre Tochter versorgen, Namen und Zeugen sichern. [Beziehung: Zeugen +1; Schuld: Pilger] → 9
-**[3]** Paolo Serra von der Loggia holen, bevor er flieht oder verblutet. [Information: Schütze; Verletzung möglich] → 10
+**[3]** Paolo Serra von der Loggia holen, bevor er flieht oder verblutet. [Information: Schütze] → 10
 **[4]** June und Linas Cube in die Kapelle bringen und die Tür bewachen. [Beziehung: June +1; Zeit: knapp] → 11
 **[5]** Pilgerzeugen sammeln und Denis die Aufnahmen sichern lassen. [Information: Zeugen; Beziehung: Denis +1] → 12
 
@@ -124,7 +140,16 @@ Er lachte, und Blut kam mit. „Du versorgst mich und verhörst mich. Zivilistin
 
 „Ich war ORC. Wir konnten beides.“ Sie sah ihn an, nicht die Klinge, nicht den Platz. Ihn. „Du hast gesagt, sie zahlen für die Lizenz. Wer ist sie, Enzo? Ein Mann? Eine Firma? Eine Akte mit Siegel?“
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3, weil sie ihn versorgt statt bedroht, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Er nennt einen Mittelsmann und ein Wort — „Warteliste“. Misserfolg: Er schweigt, aber er merkt sich, dass sie ihn nicht liegen ließ; Beziehung Enzo steigt, Information nicht. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Redet der Mann, den du versorgst?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hilfst ihm, statt ihm zu drohen.
+Geschafft: Er nennt einen Vermittler und das Wort „Warteliste“.
+Nicht geschafft: Er schweigt, vergisst aber deine Hilfe nicht.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Bez:Enzo+1
+```
 
 „Warteliste“, flüsterte er schließlich, oder vielleicht war es nur Schmerz. „Lina Park steht drauf. Jemand kauft Plätze, bevor sie vergeben werden.“
 
@@ -686,10 +711,10 @@ Braga lächelte. „Lieutenant, wir können das wie Kaufleute beenden.“
 
 Mara musste wählen, was sie zuerst rettete: Daten, Menschen oder den Eid, der beides verlangte.
 
-**[1]** Bragas Datenmodul sichern, bevor er es löscht oder wirft. [Mission: Datenmodul, WIP-Wurf; Information: Listen] → 44
+**[1]** Bragas Datenmodul sichern, bevor er es löscht oder wirft. [Mission: Datenmodul; Information: Listen] → 44
 **[2]** Marta Ilves versorgen und ihr die Aufgabe anbieten, mit Namen. [Beziehung: Marta; Ruf: Garde] → 45
 **[3]** Jonah Krell entwaffnen, ohne ihn zu töten oder Cubes zu gefährden. [Kampf; Schuld: Jonah] → 46
-**[4]** Die Regalreihen und Cubes vor Rauch und Feuer schützen. [Namen: Cubes; Verletzung möglich] → 47
+**[4]** Die Regalreihen und Cubes vor Rauch und Feuer schützen. [Namen: Cubes] → 47
 **[5]** June in der Kapelle warnen und Denis die Käuferliste laut vorlesen lassen. [Beziehung: June; Information: Käufer] → 48
 
 ## 44
@@ -698,7 +723,16 @@ Mara ging auf Braga zu, langsam, die Hellebarde gesenkt, damit er sah, dass sie 
 
 „Ware“, sagte Braga. „Sie lernen schnell, Lieutenant.“
 
-*[Würfel: W20 ≤ WIP (Mara, WIP 12), +3, wenn Denis die Listen schon gespiegelt hat, +3 für Veras Formation an der Treppe, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Das Modul bleibt heil, Käufer und Preise sind beweisbar. Misserfolg: Braga wirft es, es zerspringt, aber Denis' Spiegelung und die Namen der Zeugen bleiben; Alarm +1. Der Weg bleibt derselbe, nur der Beweis wird teurer.]*
+```wurf
+Frage: Bleibt der Datenträger heil?
+Wer: Mara
+Zahl: 12
+Vorteil: Denis hat die Listen schon kopiert.
+Vorteil: Vera hält die Treppe.
+Geschafft: Käufer und Preise sind bewiesen.
+Nicht geschafft: Er zerbricht. Die Kopie und die Zeugen bleiben.
+Eintrag geschafft: Info+1
+```
 
 Sie fing seine Hand, bevor er werfen konnte, oder sie fing das Modul im Fall — später würden Zeugen sich streiten, und Denis würde beides aufschreiben. Braga sah auf ihre Hand um sein Handgelenk und lächelte dünn. „Die Kirche hat dich also doch gekauft.“
 
@@ -780,7 +814,7 @@ Mara musste wählen, wie der erste Einsatz einer Gardistin endete: mit Handschel
 
 **[1]** Braga verhandeln lassen, aber jeden Namen laut fordern. [Information: Käufer; Ruf: Namen] → 50
 **[2]** Braga schweigend festnehmen und dem Verfahren überlassen. [Vorschrift; Ruf: Garde] → 51
-**[3]** Denis das Datenmodul spiegeln lassen, bevor es in Akten verschwindet. [Mission: Spiegelung, WIP-Wurf; Information: Beweis] → 52
+**[3]** Denis das Datenmodul spiegeln lassen, bevor es in Akten verschwindet. [Mission: Spiegelung; Information: Beweis] → 52
 **[4]** Marta und Jonah als Zeugen schützen, statt sie Braga zu überlassen. [Beziehung: Zeugen; Schuld: Söldner] → 53
 **[5]** Sela Armitage den Beweis schicken und ihre Reaktion prüfen. [Information: ALEPH; Ruf: Kirche −] → 54
 
@@ -822,7 +856,16 @@ Vera zögerte einen Herzschlag, dann nickte sie. „Vor Zeugen, Lieutenant. Und 
 
 Denis kam selbst herunter, Papierbuch unter dem Arm, und arbeitete am Terminal wie ein Priester an einem Altar, den er nicht verehrte. „Käufer, Preise, Wartelisten, Siegel“, murmelte er. „Mara, hier steht Lina. Und hier steht ein Konto, das zu Ibarras Umfeld gehört. Nicht Beweis. Aber ein Faden.“
 
-*[Würfel: W20 ≤ WIP (Denis, WIP 12), +3 für sein Papierbuch als Vergleich, +3, wenn Noemi als Archivarin bezeugt, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Die Spiegelung ist vollständig und gerichtsverwertbar. Misserfolg: Ein Teil ist beschädigt, aber Käuferliste und Linas Eintrag bleiben lesbar; Alarm +1, weil jemand im System zusieht. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Wird die Kopie vor Gericht gelten?
+Wer: Denis
+Zahl: 12
+Vorteil: Du vergleichst mit dem Notizbuch.
+Vorteil: Noemi bezeugt alles.
+Geschafft: Die Kopie ist vollständig.
+Nicht geschafft: Ein Teil ist beschädigt, und jemand sieht euch zu.
+Eintrag geschafft: Info+1
+```
 
 Braga sah zu und lächelte nicht mehr. Papier und Spiegelung zusammen waren eine Mauer, die man nicht kaufen konnte, ohne dass es jemand aufschrieb.
 

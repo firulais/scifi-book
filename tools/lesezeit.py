@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Geschätzte Lesezeit des Haupttracks je Akt, generisch aus dem Manuskript.
+"""Geschätzte Lesezeit des Hauptwege je Akt, generisch aus dem Manuskript.
 
 Regel (Rinaldo 2026-12-28): Wortzahl der 20 Default-Abschnitte je Akt
 (Default-Pfad = erste Entscheidung), 190 Worte/Minute, gerundete Minuten,
@@ -9,6 +9,9 @@ Zielnummern. Keine Handzahlen: Bau-Programme rufen lesezeiten() auf.
 """
 import re
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import wurf  # noqa: E402
 
 WORTE_PRO_MINUTE = 190
 ENTSCHEIDUNG = re.compile(
@@ -19,7 +22,7 @@ def _abschnitte(manuskript_dir):
     """{nr: (akt, body, [ziele])} aus akt1..5.md."""
     out = {}
     for akt in range(1, 6):
-        text = (Path(manuskript_dir) / f"akt{akt}.md").read_text(encoding="utf-8")
+        text = wurf.ersetze_durch_text((Path(manuskript_dir) / f"akt{akt}.md").read_text(encoding="utf-8"))
         teile = re.split(r"^## (\d+)\s*$", text, flags=re.M)
         for i in range(1, len(teile), 2):
             body = teile[i + 1]
@@ -44,7 +47,7 @@ def _worte(body):
 
 
 def lesezeiten(manuskript_dir):
-    """{akt: {"abschnitte": n, "worte": w, "minuten": m}} für den Haupttrack."""
+    """{akt: {"abschnitte": n, "worte": w, "minuten": m}} für den Hauptweg."""
     secs = _abschnitte(manuskript_dir)
     pfad, n = [], 1
     while n in secs and n not in pfad:
@@ -64,7 +67,7 @@ def lesezeiten(manuskript_dir):
 
 def lesezeit_text(eintrag):
     """Einheitlicher Anzeigetext, z. B. für Akt-Überschrift und PDF-Aktanfang."""
-    return (f"Haupttrack ca. {eintrag['minuten']} Min. Lesezeit "
+    return (f"Hauptweg ca. {eintrag['minuten']} Min. Lesezeit "
             f"(Schätzung, {eintrag['abschnitte']} Abschnitte)")
 
 

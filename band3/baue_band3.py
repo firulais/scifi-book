@@ -38,6 +38,7 @@ def build_roman3():
             fl+=B.md_flow(f"## {num}\n{teile[i+1]}",JSA)
             fl.append(B.img_flow(ROOT/f"bilder/abschnitte-band3/abschnitt-{num:03d}.webp",
                                  B.COL_W/B.mm,caps[num],max_h_mm=62))
+        fl+=B.spielstand_flow(a,JSA)
     doc.build(fl); return out
 
 def build_missions3():

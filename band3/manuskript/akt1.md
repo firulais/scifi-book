@@ -1,8 +1,24 @@
 # Akt 1: Die Liste
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Lage an Bord — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 1 umfasst die Abschnitte 1 bis 56.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## Was bisher geschah
 
@@ -1096,7 +1112,13 @@ Elena stellte einen Topf auf den Tisch, laut genug, dass alle zuhörten. „Acht
 
 Bevor Mara entschied, wo sie in diesen achtundvierzig Stunden stand, musste der Raum erst wieder atmen können.
 
-> **Kipppunkt:** Wähle Mara, Denis oder Lina — jede der drei Figuren hat **WIP 12**. Wirf einen W20: Bei **W20 ≤ 12** (Vorteile +3, höchstens +6; je Alarmstufe über 1 −3) bleibt die Messe ruhig genug, dass Solana die volle Frist aushandeln kann; notiere **Beziehung: Besatzung +1**. Bei einem Fehlwurf steigt die **Alarmstufe um 1**, weil Kholod von der Unruhe an Bord erfährt. Der Wurf entscheidet nicht, welchen Weg du jetzt wählst — nur, in welchem Zustand du ihn gehst.
+```wurf
+Frage: Bleibt die Runde am Tisch ruhig, damit Solana die ganze Frist aushandelt?
+Zahl: 12
+Geschafft: Die Besatzung steht dir näher.
+Nicht geschafft: Kholod erfährt von der Unruhe an Bord.
+Eintrag geschafft: Bez:Besatzung+1
+```
 
 Mara musste entscheiden, wo sie stand: auf der Brücke, am Fenster, an den Bildschirmen, in der Rüstungswerkstatt oder in der Küche, während die Frist lief.
 

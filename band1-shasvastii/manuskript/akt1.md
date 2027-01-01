@@ -1,8 +1,24 @@
 # Akt 1: Die, die schon da waren
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Tarnung, EI-Druck, Samen, Zeit oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Sshae. Sie führt eine kleine Gruppe der Shasvastii an. Die Shasvastii sind ein außerirdisches Volk, das hier im Verborgenen lebt. Die EI ist die fremde Intelligenz, die den Shasvastii Befehle gibt. Akt 1 umfasst die Abschnitte 1 bis 56.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Druck der EI, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Sshaes Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Ist der Druck der EI bei 2, ziehst du 3 ab. Bei 3 ziehst du 6 ab.
+- Geschafft: Der Druck sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 1
 
@@ -196,7 +212,16 @@ Ithil roch sie zuerst: Menschen, die sich näherten, nicht wie Arbeiter, nicht w
 
 Unten sprach die große Frau leise mit den ihren. Worte kamen nur in Fetzen herauf: Container. Plombe. Leer. Warm. Dann klopfte es von innen, dreimal, Pause, dreimal, und alle drei Menschen erstarrten auf eine Weise, die Sshae respektierte. Sie hatten gehört. Sie hatten verstanden. Sie liefen nicht weg.
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob die Zelle unbemerkt bleibt, während die Menschen am Container stehen. Vorteile: Ithils Namen, Vorns Kameras oder Othaes Warnung (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Tarnung +1. Misslungen: EI-Druck +1, weil ein Bericht fällig wird. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Bleibt deine Zelle unbemerkt, während die Menschen am Container stehen?
+Zahl: 12
+Vorteil: Du kennst Ithils Namen.
+Vorteil: Vorn hat die Kameras im Blick.
+Vorteil: Othae hat dich gewarnt.
+Geschafft: Niemand bemerkt euch.
+Nicht geschafft: Ein Bericht an die EI wird fällig.
+Eintrag geschafft: Tarn+1
+```
 
 „Sie öffnen nicht“, flüsterte Ithil. „Warum öffnen sie nicht? Da klopft jemand.“
 
@@ -698,7 +723,16 @@ Unten kam eine Stimme über Funk, die Sshae nicht kannte und sofort einordnete: 
 
 Sshaes Gerät vibrierte im selben Rhythmus, als hätten sich zwei Befehlsnetze über dem Hafen gekreuzt und beide verlangten eine Antwort, die ein Kind kosten konnte. EI. *Zeitfenster. Sichern. Bericht.*
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob Sshaes Verzögerung hält, ohne dass die EI eine andere Zelle schickt. Vorteile: Ithils Namen, Othaes Samen oder ein halber Bericht (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Zeit +1, Tarnung +1. Misslungen: EI-Druck +1, ein Preis wird fällig. Der Weg bleibt derselbe.*
+```wurf
+Frage: Hält Sshaes Verzögerung, ohne dass die EI eine andere Zelle schickt?
+Zahl: 12
+Vorteil: Du kennst Ithils Namen.
+Vorteil: Du hast Othaes Samen.
+Vorteil: Du hast einen halben Bericht.
+Geschafft: Die EI wartet. Du gewinnst Zeit und bleibst verborgen.
+Nicht geschafft: Die EI verlangt einen Preis.
+Eintrag geschafft: Zeit+1; Tarn+1
+```
 
 „Zwanzig Minuten haben sie“, sagte Ithil. „Wie viel haben wir?“
 
@@ -982,7 +1016,16 @@ Die Zelle folgte auf Dächern und in Schatten. Die anderen waren auch da, vertei
 
 „Beschwören und Merken sehen von außen gleich aus. Innen entscheidet die Angst.“
 
-*Kipppunkt: WIP-Wurf (W20 ≤ WIP), ob der Abtransport unbemerkt durch den Wartungsgang kommt. Vorteile: Vorns Kameras, Ruis Führung oder Sshaes Zeichen (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3). Gelungen: Tarnung +1, Zeit +1. Misslungen: Alarmstufe der Menschen +1, die Zelle muss näher heran. Der Weg bleibt derselbe.*
+```wurf
+Frage: Kommt der Abtransport unbemerkt durch den Wartungsgang?
+Zahl: 12
+Vorteil: Vorn hat die Kameras im Blick.
+Vorteil: Rui führt euch.
+Vorteil: Sshae hat ein Zeichen gegeben.
+Geschafft: Ihr kommt schnell und ungesehen durch.
+Nicht geschafft: Deine Zelle muss näher an die Menschen heran.
+Eintrag geschafft: Tarn+1; Zeit+1
+```
 
 Das Gerät vibrierte. EI. *Bericht. Abtransport? Ledger?*
 

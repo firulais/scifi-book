@@ -1,8 +1,24 @@
 # Akt 5: Zivilistin
 
-*Band 4 — No Orders, ALEPH-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Mara 12, Denis 12, Lina 12, Sela 13); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 5 umfasst die Abschnitte 225 bis 280.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
 
 ## 225
 
@@ -90,7 +106,16 @@ Denis' Plan hielt oder wich: Klinik als Kern, Tür als Nadelöhr, Hafenstraße a
 
 Ein Mann mit weißer Fahne stand am Klinikannex und sah nicht wie ein Bote aus. Capitão Rui Tavares verlangte den Cube von Lina Park als „geborgene Firmeneigentum“.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Linie ohne Lieutenant hält. Vorteile: Plan und Kameras (+3), vorbereitete Tür (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält bis zur Tür. Misslungen: Alarmstufe +1, Linie weicht, Klinik bleibt offen. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Hält Denis die Linie bis zur Tür?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast Plan und Kameras.
+Vorteil: Die Tür ist vorbereitet.
+Geschafft: Die Linie hält.
+Nicht geschafft: Die Linie weicht, und die Klinik bleibt offen.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara hilft Selin an der Seitenstraße, Verwundete statt Keller. [Beziehung: Selin +1] → 232
 **[2]** Mara führt Zivilisten durch die Tür, Tatsachen statt Befehle. [Zählmarke: gerettete Zivilisten] → 233
@@ -266,7 +291,16 @@ Das Gespräch ging weiter, wo es begonnen hatte: Tavares' Waffe gesenkt, aber be
 
 Tavares sah zu seinen Leuten zurück. Einer von ihnen senkte die Waffe zuerst, ohne dass ein Befehl gefallen war.
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob Mara Tavares herausredet, wo Feuer versagt. Vorteile: June zeigt Linas Namen und Urkunde (+3), Ana in der Klinik (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Tavares senkt die Waffe, Zeit +1. Misslungen: Alarmstufe +1, er zögert, Hardliner schießen. Der Würfel entscheidet nicht über Linas Wert — nur über die Lage.*
+```wurf
+Frage: Redet Mara Tavares die Waffe aus der Hand?
+Wer: Mara
+Zahl: 12
+Vorteil: June zeigt Linas Namen und Urkunde.
+Vorteil: Ana ist in der Klinik in Sicherheit.
+Geschafft: Tavares senkt die Waffe.
+Nicht geschafft: Er zögert zu lange, und andere schießen.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Tavares senkt die Waffe und befiehlt Rückzug aus dem Annex. [Zählmarke: Rui herausgeredet] → 244
 **[2]** Tavares zögert, Hardliner schießen, seine Leute nicht. [Alarmstufe +1] → 245
@@ -352,7 +386,16 @@ An der Kreuzung drängten die Hardliner noch einmal vor, und die Linie musste oh
 
 Braga kam mit Verstärkung über die Seitenstraße, Denis schloss die Falle an der Hafenstraße, Kian nahm den Hardlinern die Dächer. DAK-7, einarmig und rauchend, stellte sich vor Prisha und ein Kind und blieb stehen, bis Prisha sie mit Tränen in den Augen abschaltete.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Sela Linie und Zeugen sichert, obwohl die Hardliner drücken. Vorteile: Milos Satz (+3), Denis' Namen (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Zeugen gesichert. Misslungen: Alarmstufe +1, Politik frisst Wahrheit. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Sicherst du die Linie und die Zeugen gegen die Scharfmacher?
+Wer: Sela
+Zahl: 13
+Vorteil: Milo hat dich bestärkt.
+Vorteil: Denis hat die Namen.
+Geschafft: Die Zeugen sind sicher.
+Nicht geschafft: Die Politik verdrängt die Wahrheit.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Sela hält die Tür und lässt niemanden als Fracht sichern. [Beziehung: Sela +1] → 250
 **[2]** Milo schreibt die Wahrheit, SSS vor Ort andere Lage. [Information: SSS] → 251
@@ -730,6 +773,8 @@ Tomas ging mit Selins Überweisung in der Hand zur Klinik. Denis führte die Lin
 June trug Linas Halstuch und die Kapsel. Braga ließ Ibarra unter Bewachung abführen und las den Begleitbericht, bevor er ihn unterschrieb.
 
 Wenn du die Nachricht an June notiert hast, lag Linas Aufnahme bei June. Wenn du den Cube für Linas Familie notiert hast, hatte Mara selbst dafür gesorgt, dass die Kapsel bei ihr ankam.
+
+**Was dein Ende entscheidet:** Es zählen deine Zählmarken. Endet dein Buch mit Alarm 3, ziehst du eine davon ab.
 
 **[1]** Mara geht als Zivilistin aus Porto Azul, ohne Rüstung und ohne Befehl. → 280
 **[2]** Mara zählt Personen statt Stufen: wer bleibt, wer geht. [Information: Personen] → 277

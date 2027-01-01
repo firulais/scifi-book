@@ -1,8 +1,24 @@
 # Akt 4: Sandtrap
 
-*Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information oder Schuld — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 169
 
@@ -164,7 +180,16 @@ Denis beugte sich über sein Deck. „Sie sendet über einen zivilen Knoten. Die
 
 Mara sah auf den festgefahrenen Wagen, auf die Anhöhe und auf den Sand. Drei Pläne. Eine Falle. Und ihre Leute in der Mitte.
 
-*Kipppunkt – Sandtrap: Mara Voss (WIP, Willenskraft, 12) oder Denis Adeyemi (WIP 12) wirft einmal W20 ≤ WIP. Vorteil: +3 für Rins Karte, +3 für Denis' Signaturfund, höchstens +6; je Alarmstufe über 1 gilt −3. Erfolg: Ihr erkennt rechtzeitig, dass die Kamera nur auf eine Reaktion wartet, und gewinnt Zeit. Misserfolg: Alarmstufe +1, der Knoten meldet eure Position weiter. Der Wurf ändert nur die Lage, nicht die Zielnummer der folgenden Wahl.*
+```wurf
+Frage: Merkst du rechtzeitig, dass die Kamera auf euch lauert?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast Rins Karte.
+Vorteil: Denis hat das Signal gefunden.
+Geschafft: Ihr gewinnt Zeit.
+Nicht geschafft: Eure Position wird weitergemeldet.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Den festgefahrenen Wagen mit allen Händen freigraben, unter den Kameras. [Zeit −1; Ruf: Siedler] → 176
 **[2]** Noah die Kamera auf der Anhöhe finden und blind machen lassen. [Information: Yu-Jing-Plan; Risiko: Noah] → 177

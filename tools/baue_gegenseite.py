@@ -8,12 +8,10 @@ import baue_html as H
 
 SEITEN = {
     2: ("shindenbutai", "Shindenbutai", "Paper Flag — No Return Address",
-        "Rin Hoshino trägt die Feldpost eines Staates, den niemand anerkennt. 280 Abschnitte in fünf Akten. "
-        "Die andere Seite zu Band 2 — sie verrät Handlung.",
+        "Rin Hoshino trägt die Feldpost eines Staates, den niemand anerkennt. Dies ist die andere Seite zu Band 2, sie verrät Handlung.",
         "titel-paper-flag", "Mara Voss und Akari Tanabe auf Shinju"),
     3: ("nomads", "Nomads", "Two Lieutenants — The Fifteenth",
-        "Die Liste aus der Sicht derer, die darauf stehen. 280 Abschnitte in fünf Akten. "
-        "Die andere Seite zu Band 3 — sie verrät Handlung.",
+        "Die Liste aus der Sicht derer, die darauf stehen. Dies ist die andere Seite zu Band 3, sie verrät Handlung.",
         "titel-two-lieutenants", "Die Liste auf dem Tisch an Bord der La Vuelta"),
 }
 ZEILE = re.compile(r"^\*\*(?:\[(\d+)\]|\[Weiter → (\d+)\])\*\*\s*(.*?)(?:\s*→\s*(\d+))?$")
@@ -57,7 +55,7 @@ def seite_bauen(band):
               + '<div class="lesespalte">' + "".join(akte) + "</div>")
     datei = f"roman{band}-{seite}.html"
     (H.ROOT / "docs" / datei).write_text(
-        H.seite(titel, unter, inhalt, datei, reihe=f"Band {band} · {name}"), encoding="utf-8")
+        H.seite(titel.split(" — ")[0], H.kopftext(unter), inhalt, datei, reihe=f"Band {band} · {name}"), encoding="utf-8")
 
 
 def main():

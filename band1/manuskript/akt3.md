@@ -1,6 +1,24 @@
 # Akt 3: Wegwerfagenten
 
-*Deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffiziell, eigener Text, eigene Figuren. Keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
+
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 3 umfasst die Abschnitte 113 bis 168.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 113
 
@@ -100,7 +118,17 @@ Lina hielt die Taschenlampe und den Atem. Mara deckte den Hof. Im Schrank, zwisc
 
 „Zerstören ist leicht“, sagte Denis. „Zerstören, ohne dass es vorher noch einmal lügt, ist Arbeit.“
 
-*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Denis' Erfahrung und Linas ruhige Hand an der Lampe. Der Wurf verändert nur die Missionslage, nicht den Weg.*
+```wurf
+Frage: Bleibt der Kran still, während ihr das Modul herausholt?
+Wer: Mara
+Zahl: 12
+Vorteil: Denis hat damit Erfahrung.
+Vorteil: Lina hält die Lampe ruhig.
+Geschafft: Nur eine Warnlampe geht kaputt. Du gewinnst Zeit.
+Nicht geschafft: Der Hafen bemerkt euch sofort.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 Ob der Wurf gelingt oder nicht: Das Modul kommt heraus, aber der Hafen merkt es. Gelingt er, bleibt der Kran stumm und nur eine Warnlampe stirbt. Misslingt er, heult für neunzig Sekunden der Alarm, Arbeiter rennen, und irgendwo lächelt ein Auftraggeber, weil er jetzt weiß, dass jemand hinsieht. Denis steckt das Modul in eine abgeschirmte Box wie ein totes Tier. „Beweis“, sagt er. „Und Rechnung. Jemand hat das gebaut. Jemand hat dafür bezahlt.“
 
@@ -408,7 +436,17 @@ Mara kniete sich hin. „Kannst du es sichern?“
 
 Um 22:09 Uhr wurde es still. Zu still. Lina flüsterte: „Da kommt was.“ Dann fiel irgendwo ein Metallstück auf Beton, klein wie ein Versprechen, und alle hielten den Atem an.
 
-*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Tomas Ribeiros Warnung und Paulos Vorbereitung. Der Wurf verändert nur die Missionslage: Alarmstufe, Zeit und Verletzungsgefahr, nicht den Weg.*
+```wurf
+Frage: Gelingt der Schlag gegen die Wasseranlage ohne Verletzte?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast die Warnung von Tomas Ribeiro.
+Vorteil: Paulo hat alles vorbereitet.
+Geschafft: Ihr seid schnell fertig.
+Nicht geschafft: Mara wird am Arm verletzt.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Verl:Mara,Arm
+```
 
 *Zustand: Wasseranlage gewarnt, Gitter sabotiert, Beziehung zu den Helots steigt, Angriff beginnt.*
 
@@ -598,7 +636,17 @@ Die Antwort kam schnell. *Du hast versagt. Preis sinkt. Wasseranlage morgen, son
 
 „Da“, sagte Denis. „Drohung schriftlich. Sie werden schlampig, weil sie glauben, er sei allein.“ Er folgte der Spur, während Lina ihm Kaffee brachte, den er nicht trank, und Mara die Tür bewachte, als könnte die Nacht hereinkommen und sich setzen.
 
-*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Denis' Papierbuch und — wenn Claire sie in 120 übergeben hat — ihre Musterdaten. Der Wurf verändert nur die Missionslage: ob die Spur heiß bleibt oder die Alarmstufe um 1 steigt, nicht den Weg.*
+```wurf
+Frage: Bleibt die Spur heiß?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Claire hat dir ihre Musterdaten gegeben.
+Geschafft: Ihr folgt der Spur ohne Umweg.
+Nicht geschafft: Die Spur wird kalt.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 „Noch eine Wallet“, sagte Denis. „Noch ein Wegwerfagent, irgendwo, der gerade eine freundliche Nachricht über Schuldenberatung bekommt. Ich kann die Zahlung markieren, aber ich kann nicht jeden retten, der heute Nacht sein Handy ansieht und Hoffnung hat.“
 
@@ -694,7 +742,17 @@ Der Zug bremste, Metall auf Metall, ein Geräusch wie ein Tier, das sich wehrt. 
 
 Mara legte ihm kurz die Hand auf die Schulter. „Sie kommen an. Wir tragen sie notfalls selbst.“
 
-*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Linas Warnung und Denis' genauer Blick auf die Schnittstelle. Der Wurf verändert nur die Missionslage: Zeit, Alarmstufe und ob jemand verletzt wird, nicht den Weg.*
+```wurf
+Frage: Verhindert ihr die Entgleisung, ohne dass jemand verletzt wird?
+Wer: Mara
+Zahl: 12
+Vorteil: Lina hat dich gewarnt.
+Vorteil: Denis hat die Schnittstelle genau geprüft.
+Geschafft: Der Zug bleibt heil. Du gewinnst Zeit.
+Nicht geschafft: Mara verletzt sich die Hand.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Verl:Mara,Arm
+```
 
 *Zustand: Entgleisung verhindert, Medikamente sicher, Beweise +1, Lina hat gehandelt und zittert erst danach.*
 
@@ -948,7 +1006,17 @@ Claire sah auf die Zeugenliste. „Eine Zeugenliste statt einer Verdächtigenlis
 
 „Dann steht der Preis an der richtigen Stelle“, sagte Mara, und beide lächelten kurz, wie Frauen, die Rechnungen kennen.
 
-*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Zeugen mit Namen und Linas Aussage. Der Wurf verändert nur die Missionslage: Ruf, Zeit und wie hart das Verfahren wird, nicht den Weg.*
+```wurf
+Frage: Läuft die Anhörung gut an?
+Wer: Mara
+Zahl: 12
+Vorteil: Du hast Zeugen mit Namen.
+Vorteil: Du hast Linas Aussage.
+Geschafft: Man glaubt dir.
+Nicht geschafft: Dein Ruf leidet.
+Eintrag geschafft: Ruf:PanOceania+1
+Eintrag nicht geschafft: Ruf:PanOceania-1
+```
 
 *Zustand: Anhörung vorbereitet, Zeugen bereit, Lina steht zu ihrem Schuss, Ruf auf dem Spiel.*
 
@@ -1092,7 +1160,17 @@ Lina senkte das Gewehr einen Fingerbreit, dann ganz. „Jonas Feld“, wiederhol
 
 Er legte es hin und weinte, und Paulo brachte Tee, zu heiß, genau richtig, für einen Saboteur, der keiner geworden war.
 
-*Kipppunkt: Mara Voss, WIP 12 — W20 ≤ 12, +3 je Vorteil (höchstens +6), −3 je Alarmstufe über 1. Vorteile: Linas Namen-Frage und Paulos Ruhe. Der Wurf verändert nur die Missionslage: ob Jonas Feld redet oder schweigt, nicht den Weg.*
+```wurf
+Frage: Redet Jonas Feld?
+Wer: Mara
+Zahl: 12
+Vorteil: Lina hat nach seinem Namen gefragt.
+Vorteil: Paulo bleibt ruhig bei ihm.
+Geschafft: Er redet.
+Nicht geschafft: Er schweigt, und du versprichst ihm etwas.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Schuld:Jonas Feld
+```
 
 *Zustand: Lina hat nicht geschossen, Jonas Feld lebt, Belastung bleibt und wird tragbar.*
 

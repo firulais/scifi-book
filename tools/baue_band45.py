@@ -5,7 +5,7 @@ Gelesen-Marker, Zustandsblatt, abhakbare Missionsziele ueber assets/app.js)
 
 Aufruf ueber band4/baue_band4.py bzw. band5/baue_band5.py mit
 band1/tools/.venv/bin/python. Manuskripte: band<N>/manuskript-pano|aleph/
-akt1-5.md, je Track 280 Abschnitte (Haupttrack 100). Vorhandene Bilder aus
+akt1-5.md, je Track 280 Abschnitte (Hauptweg 100). Vorhandene Bilder aus
 band<N>/bilder/ (nur benannte, keine media-generation-Rohdateien) und
 Karten missionsbuch-band<N>/svg/mission1-5.svg werden eingebunden.
 Keine Uploads: Ausgabe nach docs/ (+ PDF-Kopien in den
@@ -48,8 +48,8 @@ CONFIGS = {
         "akt_bilder": {"pano": {3: "cube", 5: "team"}, "aleph": {5: "cube"}},
         "pdf": {"pano": "No-Orders-Band4-PanO.pdf", "aleph": "No-Orders-Band4-ALEPH.pdf",
                 "missionen": "No-Orders-Missionsbuch-Band4.pdf"},
-        "untertitel_pano": "280 Abschnitte in fünf Akten. Mara Voss erhält einen Auftrag, bei dem Befehl und Gewissen nicht dasselbe verlangen. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
-        "untertitel_aleph": "280 Abschnitte in fünf Akten. Sela Armitage, ALEPH Special Situations Section: verbündeter Gegner, politische Folgen. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
+        "untertitel_pano": "Mara Voss erhält einen Auftrag, bei dem Befehl und Gewissen nicht dasselbe verlangen.",
+        "untertitel_aleph": "Sela Armitage, ALEPH Special Situations Section: Sie ist Verbündete und Gegnerin zugleich, und ihr Auftrag hat politische Folgen.",
         "untertitel_missionen": "Fünf spielbare Missionen, PanO gegen ALEPH SSS — Verbündete, die gegeneinander spielen. Briefings getrennt je Seite, Ziele abhakbar, Classified verdeckt.",
         "index_text": "Mara Voss erhält einen Auftrag, bei dem Befehl und Gewissen nicht dasselbe verlangen. Gegenüber: Sela Armitage, ALEPH Special Situations Section. Zwei Tracks, fünf Missionen, 18+.",
     },
@@ -65,8 +65,8 @@ CONFIGS = {
         "akt_bilder": {"pano": {3: "cube", 5: "team"}, "aleph": {5: "cube"}},
         "pdf": {"pano": "The-Licence-Band5-PanO.pdf", "aleph": "The-Licence-Band5-ALEPH.pdf",
                 "missionen": "The-Licence-Missionsbuch-Band5.pdf"},
-        "untertitel_pano": "280 Abschnitte in fünf Akten. Mara Voss steht vor einer Entscheidung, deren Preis andere mitbezahlen könnten. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
-        "untertitel_aleph": "280 Abschnitte in fünf Akten. Sela Armitage, ALEPH Special Situations Section, verfolgt einen Auftrag mit politischen Folgen. Entscheidungen sind Links, Würfel verändern nur die Missionslage.",
+        "untertitel_pano": "Mara Voss steht vor einer Entscheidung, deren Preis andere mitbezahlen könnten.",
+        "untertitel_aleph": "Sela Armitage, ALEPH Special Situations Section, verfolgt einen Auftrag mit politischen Folgen.",
         "untertitel_missionen": "Fünf spielbare Missionen, PanO gegen ALEPH SSS — Verbündete, die gegeneinander spielen. Briefings getrennt je Seite, Ziele abhakbar, Classified verdeckt.",
         "index_text": "Mara Voss steht vor einer Entscheidung, deren Preis andere mitbezahlen könnten. Gegenüber: Sela Armitage, ALEPH Special Situations Section. Zwei Tracks, fünf Missionen.",
     },
@@ -109,7 +109,7 @@ def slug(name):
 
 
 def pruefe_track(band, track):
-    """280 Abschnitte 1-280, alle Entscheidungsziele gueltig, Haupttrack 100."""
+    """280 Abschnitte 1-280, alle Entscheidungsziele gueltig, Hauptweg 100."""
     nummern, ziele = [], {}
     for akt in range(1, 6):
         text = (ROOT / f"band{band}/manuskript-{track}/akt{akt}.md").read_text(encoding="utf-8")
@@ -192,12 +192,12 @@ def roman_html(band, track, cfg, bilder):
                     f"{H.inline(l)} → Abschnitt {z}</a></li>" for z, l in entscheidungen) + "</ul>"
                 zeilen = "".join(
                     f"<li>{H.inline(l)}"
-                    + (" <strong>Haupttrack · Auto weiter</strong>" if j == 0 else "")
+                    + (" <strong>Hauptweg · Auto weiter</strong>" if j == 0 else "")
                     + f" → Abschnitt {z}</li>" for j, (z, l) in enumerate(entscheidungen))
                 wirkung = H.details(
-                    "Auswirkungen für die Mission",
-                    "<p>Was deine Entscheidung hier für die Mission des Akts verändert. "
-                    "Würfel verändern nur die Missionslage, nie direkt den Textweg.</p><ul>"
+                    "Was deine Wahl verändert",
+                    "<p>Dein Spielstand trägt das selbst ein. "
+                    "</p><ul>"
                     + zeilen + "</ul>")
             bild = ""
             if n in GEPRUEFTE_BILDER.get((band, track), set()):
@@ -222,13 +222,13 @@ def roman_html(band, track, cfg, bilder):
     inhalt = (H.figure(pfad, caption)
               + '<p><button id="weiterlesen" type="button" hidden>Weiterlesen, wo du warst</button></p>'
               + '<div class="lesespalte">' + "".join(akte)
-              + H.details("Zustandsblatt", H.ZUSTAND_PLATZHALTER, id_="zustandsblatt")
+              + H.details("Dein Spielstand", H.ZUSTAND_PLATZHALTER, id_="zustandsblatt")
               + "</div>")
     seite_name = f"roman{band}.html" if track == "pano" else f"roman{band}-aleph.html"
     track_name = "PanO" if track == "pano" else "ALEPH"
-    html = H.seite(f"{cfg['titel']} — Roman Band {band} ({track_name})",
-                   cfg[f"untertitel_{track}"], inhalt, seite_name,
-                   reihe=f"Band {band} · {track_name}-Track")
+    html = H.seite(cfg['titel'].split("— ")[-1],
+                   H.kopftext(cfg[f"untertitel_{track}"]), inhalt, seite_name,
+                   reihe=f"Band {band} · {track_name if track_name == 'PanO' else 'ALEPH'}")
     (DOCS / seite_name).write_text(html, encoding="utf-8")
     return seite_name
 
@@ -342,7 +342,7 @@ def roman_pdf(band, track, cfg, bilder):
           B.heading(cfg["titel"].upper(), farbe, 26, before=6),
           Paragraph(B.inline(f"Band {band} der Infinity-Fan-Reihe · {track_name}-Track · "
                              "Autor: unclesrouge · Gratis, inoffizieller Fan-Artikel. "
-                             "280 Abschnitte in fünf Akten, Haupttrack 100 Abschnitte. "
+                             "280 Abschnitte in fünf Akten, Hauptweg 100 Abschnitte. "
                              "Geprüfte Stimmungsbilder stehen bei ausgewählten Abschnitten."), B.body)]
     zeiten = lesezeiten(ROOT / f"band{band}/manuskript-{track}")
     for akt in range(1, 6):
@@ -360,6 +360,7 @@ def roman_pdf(band, track, cfg, bilder):
             if int(teile[i]) in GEPRUEFTE_BILDER.get((band, track), set()):
                 _, caption, src = abschnitt_bild(band, track, int(teile[i]))
                 fl.append(B.img_flow(src, B.COL_W / B.mm, f"Abschnitt {teile[i]}", max_h_mm=62))
+        fl += B.spielstand_flow(akt, farbe)
     doc.build(fl)
     shutil.copy(out, ROOT / f"band{band}" / out.name)
     return out
@@ -471,7 +472,7 @@ def baue(band, web_only=False):
     PDFDIR.mkdir(parents=True, exist_ok=True)
     (DOCS / "assets").mkdir(parents=True, exist_ok=True)
     # app.js/style.css aus der Quelle tools/baue_html.py (Gelesen/Zustand/Ziele)
-    (DOCS / "assets/app.js").write_text(H.JS, encoding="utf-8")
+    (DOCS / "assets/app.js").write_text(H.JS + H.WURF_JS, encoding="utf-8")
     (DOCS / "assets/style.css").write_text(H.CSS, encoding="utf-8")
     bilder = bilder_web(band, cfg)
     ergebnis = {}

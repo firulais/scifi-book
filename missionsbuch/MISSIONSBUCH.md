@@ -27,7 +27,7 @@ Die Missionen folgen dem Rahmen, den aktuelle ITS-Saisons setzen, hier in eigene
 - **Objective Points statt Vernichtung.** Wer mehr Ziele erreicht, gewinnt die Mission. Ein Team kann den Kampf verlieren und die Mission gewinnen. Ein Team kann alle Gegner ausschalten und trotzdem verlieren, weil das Kind, der Ledger oder der Name weg ist.
 - **Classified Objectives.** Jede Seite wählt oder zieht vor der Mission geheim genau ein Zusatzziel aus den Angaben der Mission. Es zählt höchstens einen Zielpunkt, wird erst am Ende aufgedeckt und zählt in die Kampagnenwertung mit. Intrige beginnt damit, dass niemand alles weiß.
 - **Specialist Troops.** Nur Spezialisten können Konsolen, Tresore, Datenkerne und medizinische Behälter sicher bedienen: Hacker, Ingenieure, Ärzte, Beobachter und vergleichbare Rollen eurer Listen. Fehlt der Spezialist, schließt sich der Weg. Das ist keine Strafe. Das ist der Grund, warum Denis nachts wach ist.
-- **CivEvac.** Zivilisten werden nicht erschossen, sie werden herausgebracht. Eine Figur in Kontakt mit einem Zivilisten kann ihn begleiten; der Zivilist bleibt bei ihr, bis sie ihn absetzt oder selbst ausfällt. Maximal zwei Zivilisten je Begleiter. Wer einen Zivilisten als Schild benutzt, verliert Ruf — und trägt es ins Zustandsblatt ein.
+- **CivEvac.** Zivilisten werden nicht erschossen, sie werden herausgebracht. Eine Figur in Kontakt mit einem Zivilisten kann ihn begleiten; der Zivilist bleibt bei ihr, bis sie ihn absetzt oder selbst ausfällt. Maximal zwei Zivilisten je Begleiter. Wer einen Zivilisten als Schild benutzt, verliert Ruf — und trägt es in den Spielstand ein.
 - **CASEVAC.** Verletzte und medizinische Behälter — Noas Silk-Charge, ein verwundeter Kamerad — müssen zu einem Abholpunkt gebracht werden. Der Behälter ist kein Gepäck. In ihm ist ein Leben mit Namen.
 - **Designated Target.** Manchmal ist eine benannte Person das Ziel: nicht zum Töten, sondern zum Erreichen, Markieren, Befragen oder Schützen. In diesem Buch ist das Designated Target fast nie ein Abschuss. Es ist ein Mensch, der etwas weiß.
 - **Resilience Operations.** Infrastrukturziele — Kran, Energie, Wasser, Kühlung — werden nicht einmal berührt und vergessen. Sie müssen über Runden gehalten, repariert oder sabotiert werden. Am Ende jeder Runde zählt, wer sie kontrolliert und ob sie noch funktionieren. Eine Stadt ist ein Organismus. Wer ihre Adern schneidet, hört es im nächsten Akt.
@@ -36,15 +36,30 @@ Die Missionen folgen dem Rahmen, den aktuelle ITS-Saisons setzen, hier in eigene
 
 Das sind unsere Hausregeln. Sie stehen über keiner offiziellen Regel und ersetzen keine. Sie verbinden Roman und Tisch.
 
-### Romanentscheidungen als Setting
+### Vom Roman in die Mission
 
-Vor jeder Mission notiert jeder Spieler bis zu drei Dinge aus dem Roman oder aus früheren Missionen:
+Alles, was in deinem Roman-Akt passiert ist, gilt in der Mission danach. Jede Seite bringt mit, was in ihrem eigenen Roman passiert ist. Auf der Webseite steht die Liste in deinem Spielstand.
 
-- **Gespräch angenommen.** Eine Information: Code, Dienstplan, Name, Warnung. Sie zählt als Vorteil für einen passenden WIP-Wurf (siehe „Die eine Probe“).
-- **Treffen wahrgenommen.** Eine Figur mehr in der Mission: ein zusätzlicher Spezialist, ein Zivilist, der hilft, oder ein Auto-Player, der euch etwas schuldet.
-- **Schuld offen.** Jemand kann sie einfordern. Der Auto-Player darf einmal eine eurer Aktionen verzögern, verteuern oder verraten — aber er muss es im Spiel zeigen, nicht heimlich.
+| Im Roman | In der Mission |
+|---|---|
+| Alarm 1 bis 3 (bei den Shasvastii: Druck der EI) | Du beginnst genau mit diesem Stand |
+| Fuß oder Bein verletzt | Bewegung −1 |
+| Arm, Hand oder Schulter verletzt | Schießen −1 |
+| Kopf verletzt oder Schock | Willenskraft −1 |
+| Rumpf verletzt | Körper −1 |
+| Schwer verletzt | −2 statt −1 |
+| Zeit gewonnen oder verloren | In Runde 1 ein Befehl mehr oder weniger |
+| Information | Einmal je Mission bei einem Wurf 3 dazuzählen |
+| Schuld | Der Auto-Player verzögert einmal eine Aktion |
+| Beziehung 2 oder mehr mit einer Person | Einmal je Mission einen misslungenen Wurf wiederholen |
+| Ruf 2 oder mehr | Der Auto-Player handelt erst ab Runde 2 |
+| Ruf −2 oder weniger | Der Auto-Player darf einmal zusätzlich handeln |
+| Verlorener Name | Die Wiederholung aus „Beziehung“ entfällt |
+| Tarnung 3 (Shasvastii) | Eine Figur beginnt getarnt |
 
-Im Roman gilt die Würfel-Regel: Gewürfelt wird schon im Text, aber der Wurf beeinflusst den Text nicht direkt, nur die Missionslage. Am Tisch gilt dasselbe umgekehrt: Der Ausgang der Mission verändert den Romanverlauf, aber kein einzelner Wurf löscht eine Figur aus der Geschichte. Menschen sterben in diesem Buch mit Namen oder gar nicht.
+Je Figur gilt höchstens ein Abzug, je Team höchstens zwei. Alles gilt nur für die nächste Mission.
+
+**Ein Alarm für alles:** Er beginnt am Anfang des Buchs bei 1 und läuft durch Roman, Mission und nächsten Akt. Am Tisch gilt dieselbe Regel wie im Buch: Gelingt ein Wurf, sinkt der Alarm um 1, sonst steigt er um 1. Er bleibt zwischen 1 und 3.
 
 ### Die eine Probe
 
@@ -56,7 +71,7 @@ Ohne Würfel geht es auch: Die Spieler einigen sich, ob es gelingt, und tragen d
 
 Nach jeder Mission übertragt ihr:
 
-- **Alarmstufe 0–3.** Hoher Alarm macht die nächste Mission härter (siehe „Die eine Probe“), Auto-Player misstrauischer.
+- **Alarm 1 bis 3.** Der Endstand geht in den nächsten Akt und in die nächste Mission mit.
 - **Ruf je Fraktion.** Wer Zivilisten rettet, steigt. Wer sie benutzt, fällt. Ruf öffnet Gespräche und schließt Türen.
 - **Schulden und Verrat.** Wer wem was schuldet, mit Namen. Schulden sind Figuren, die später wiederkommen.
 - **Beziehungen.** Mara–Tomas, Denis–Aisha, Lina–June, Sshae–EI, Ithil–Menschen. Jede Mission bewegt mindestens eine.
@@ -161,7 +176,7 @@ Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Akt
 | Yara und Noa mitnehmen | jede Figur | keiner | beide folgen ihr |
 | Mit Rui reden | jede Figur | keiner | er löscht am Ende von Runde 1 nichts |
 
-Misslingt der Konsolenwurf, kann er mit einem neuen Befehl wiederholt werden. Der erste Fehlschlag je Team erhöht die Alarmstufe um 1.
+Misslingt der Konsolenwurf, kann er mit einem neuen Befehl wiederholt werden. Jeder Fehlschlag erhöht den Alarm um 1.
 
 **Wann ist ein Ziel erfüllt? (am Ende von Runde 3)**
 
@@ -264,7 +279,7 @@ Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Akt
 | Haddad mitnehmen (CivEvac) | jede Figur | keiner | Er folgt ihr |
 | Mit Haddad reden | jede Figur | keiner | Er geht freiwillig mit (siehe unten) |
 
-Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Der erste Fehlschlag je Team erhöht die Alarmstufe um 1.
+Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Jeder Fehlschlag erhöht den Alarm um 1.
 
 **Wann ist ein Ziel erfüllt? (am Ende von Runde 3)**
 
@@ -295,7 +310,7 @@ Jeder Vorteil zählt einmal je Team. Vorteile über die Obergrenze der Grundrege
 
 **Haddad, freiwillig oder CivEvac:** Haddad startet als Zivilist an der Mittellinie neben dem Büro. Hat eine Figur deines Teams mit ihm geredet (kurze Aktion, Basenkontakt, kein Wurf) und hat dein Team keinen Patienten und nicht Haddad angegriffen, geht er freiwillig mit: Er folgt dieser Figur wie bei CivEvac, braucht aber keinen Spezialisten. Sonst gilt normales CivEvac: kurze Aktion einer beliebigen Figur im Basenkontakt, er folgt ihr. Wird er angegriffen, bleibt er stehen und folgt niemandem mehr; dann ist das Ziel für beide Teams verloren.
 
-**Classified prüfbar:** Beide Classifieds brauchen das Ledger. Die Figur, die das Ledger trägt, oder ein Spezialist im Basenkontakt mit ihr macht eine kurze Aktion und einen WIP-Wurf (Vorteile zählen hier nicht). Gelingt er, ist die Zeile entfernt beziehungsweise gelöscht, ohne den Rest des Ledgers zu zerstören; der Punkt zählt am Ende, wenn das Classified aufgedeckt wird. Misslingt er, kann er mit einem neuen Befehl wiederholt werden; der erste Fehlschlag je Team erhöht die Alarmstufe um 1.
+**Classified prüfbar:** Beide Classifieds brauchen das Ledger. Die Figur, die das Ledger trägt, oder ein Spezialist im Basenkontakt mit ihr macht eine kurze Aktion und einen WIP-Wurf (Vorteile zählen hier nicht). Gelingt er, ist die Zeile entfernt beziehungsweise gelöscht, ohne den Rest des Ledgers zu zerstören; der Punkt zählt am Ende, wenn das Classified aufgedeckt wird. Misslingt er, kann er mit einem neuen Befehl wiederholt werden; jeder Fehlschlag erhöht den Alarm um 1, jeder Erfolg senkt ihn um 1.
 
 ## Ablauf
 
@@ -305,7 +320,7 @@ Drei Runden. Runde 1: Klinikbetrieb, Zivilisten bewegen sich, Alarm niedrig; Mei
 
 Mei-Lin verkauft beiden Seiten und gehört keiner. Ihre Familie auf Yutang, ihre Schulden sind Ehre.
 
-- **Ende Runde 1:** Mei-Lin bietet beiden Teams einen Code an. Preis: eine Schuld, ein Name oder Ruf bei Yu Jing — im Zustandsblatt eintragen.
+- **Ende Runde 1:** Mei-Lin bietet beiden Teams einen Code an. Preis: eine Schuld, ein Name oder Ruf bei Yu Jing — im Spielstand eintragen.
 - **Runde 2:** Das erste Team, das mit einer kurzen Aktion im Basenkontakt mit Mei-Lin den Preis zahlt, bekommt den Code: ein Vorteil beim Tresor (ist der Tresor schon offen, ein Vorteil auf den nächsten WIP-Wurf dieser Mission). Zahlt bis Ende von Runde 2 niemand, geht Mei-Lin und der Code ist für beide verloren.
 - **Eine Figur mehr:** Hat ein Team gezahlt, kommt Mei-Lin zu Beginn von Runde 3 als zusätzliche Figur dieses Teams ins Spiel, an ihrem Marker an der Ostseite. Sie erzeugt keinen Befehl, kämpft nicht und trägt weder Ledger noch Silk-Charge; sie kann Türen öffnen und Haddad führen (er folgt ihr wie bei CivEvac). Wird sie angegriffen, verschwindet sie sofort.
 - **Verrat:** Wird Mei-Lin betrogen, verkauft sie eure Anwesenheit an Claire. Mission 3 beginnt mit Alarmstufe +1.
@@ -389,7 +404,7 @@ Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Akt
 | Claire die Beweise zuerst zeigen | Figur, die S1 trägt | keiner | O-12-Schutz für dein Team (siehe unten) |
 | Toten Briefkasten öffnen | nur Vorn | keiner | Beweis, dass seine Partnerin nicht mehr schreibt |
 
-Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Der erste Fehlschlag je Team erhöht die Alarmstufe um 1.
+Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Jeder Fehlschlag erhöht den Alarm um 1.
 
 **Sabotage und Reparatur:** Zu Beginn jeder Runde fällt genau ein Knoten aus, in dieser Reihenfolge: Runde 1 R1 Kransteuerung, Runde 2 R2 Energie, Runde 3 R3 Wasser. Niemand steuert die Sabotage. Ein ausgefallener Knoten bleibt ausgefallen, bis ein Spezialist ihn mit der Aktion oben repariert. Wird das Sabotagegerät zerstört, fallen danach keine weiteren Knoten aus; bereits ausgefallene Knoten bleiben bis zur Reparatur ausgefallen.
 
@@ -420,7 +435,7 @@ Drei Runden. Zu Beginn jeder Runde fällt ein Knoten aus, angekündigt durch ein
 Claire hat diplomatische Tarnung und eine eigene Schuld: Sie meldete einmal zu spät. Das Audit ist höflich, unerbittlich und manchmal falsch.
 
 - **Ende Runde 1:** Claire bietet O-12-Schutz an. Preis: Sie sieht eure Beweise zuerst — kurze Aktion der Figur, die S1 trägt, im Basenkontakt mit Claire, bis zum Ende von Runde 2. Das erste Team, das ihr die Beweise zeigt, bekommt den Schutz (siehe „Mission 3 am Tisch“).
-- **Ende Runde 2:** Das Audit deutet eine Entscheidung falsch. Jedes Team ohne Zeugen mit Namen verliert 1 Stufe Ruf im Zustandsblatt, außer es hat Claires O-12-Schutz. Ein Zeuge ist Marta Ilves oder Paulo Serra, angesprochen vor dem Ende von Runde 2.
+- **Ende Runde 2:** Das Audit deutet eine Entscheidung falsch. Jedes Team ohne Zeugen mit Namen verliert 1 Stufe Ruf im Spielstand, außer es hat Claires O-12-Schutz. Ein Zeuge ist Marta Ilves oder Paulo Serra, angesprochen vor dem Ende von Runde 2.
 - **Verrat:** Wer Claire belügt, wird in Mission 5 an einem Fenster stehen, das sich von der falschen Seite öffnet.
 
 ## Spezialisten und Zivilisten
@@ -496,7 +511,7 @@ Hausregeln dieser Mission, keine offiziellen Infinity- oder ITS-Regeln. Alle Akt
 | Spur sichern (S1, bis Ende Runde 2) | Spezialist | WIP | Ziel für dein Team, kann nicht mehr gelöscht werden |
 | Samenbehälter tragen (S2) | jede Figur | keiner | Figur trägt ihn; fällt sie, bleibt er liegen |
 
-Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Der erste Fehlschlag je Team erhöht die Alarmstufe um 1. S1 muss bis Ende von Runde 2 gesichert sein; danach löscht ALEPH die Spur (siehe Auto-Player).
+Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Jeder Fehlschlag erhöht den Alarm um 1. S1 muss bis Ende von Runde 2 gesichert sein; danach löscht ALEPH die Spur (siehe Auto-Player).
 
 **Wann ist ein Ziel erfüllt? (am Ende von Runde 3)**
 
@@ -517,7 +532,7 @@ Misslingt ein WIP-Wurf, kann er mit einem neuen Befehl wiederholt werden. Der er
 
 ## Ablauf
 
-Drei Runden. Runde 1: Beobachten, Spuren, Regen. Runde 2: Träger erscheint auf der Mittellinie, Auto-Player handelt; S1 muss bis Ende dieser Runde gesichert sein. Runde 3: Wer den Namen hat (P1 oder P2), wählt zu Beginn von Runde 3 **gehen oder bleiben**: Gehen heißt, die Figur mit dem Namen bewegt sich in die eigene Aufstellungszone und bleibt dort — der Name ist sicher, aber sie tut in Runde 3 nichts anderes mehr für Ziele. Bleiben heißt, sie bleibt innerhalb von 4″ (10 cm) um den Briefkasten, die Alarmstufe steigt für dieses Team um 1, und am Ende trägt es eine Schuld oder Rufverlust im Zustandsblatt ein — dafür kann es in Runde 3 noch S2 holen oder den Träger schützen. Die Wahl ändert keine Punkte, sie entscheidet nur, was die Nacht kostet.
+Drei Runden. Runde 1: Beobachten, Spuren, Regen. Runde 2: Träger erscheint auf der Mittellinie, Auto-Player handelt; S1 muss bis Ende dieser Runde gesichert sein. Runde 3: Wer den Namen hat (P1 oder P2), wählt zu Beginn von Runde 3 **gehen oder bleiben**: Gehen heißt, die Figur mit dem Namen bewegt sich in die eigene Aufstellungszone und bleibt dort — der Name ist sicher, aber sie tut in Runde 3 nichts anderes mehr für Ziele. Bleiben heißt, sie bleibt innerhalb von 4″ (10 cm) um den Briefkasten, die Alarmstufe steigt für dieses Team um 1, und am Ende trägt es eine Schuld oder Rufverlust im Spielstand ein — dafür kann es in Runde 3 noch S2 holen oder den Träger schützen. Die Wahl ändert keine Punkte, sie entscheidet nur, was die Nacht kostet.
 
 ## Auto-Player: Mei-Lin Zhao und ALEPH
 
@@ -548,7 +563,7 @@ Beobachter an Spur und Briefkasten, Hacker gegen die Löschung, Arzt, wenn der T
 
 Die Anlage raffinierte Silk für die Klinik ohne Namen — für Noa, für Tomas — und verkaufte Behandlungsdaten, Cube-Fragmente und Namen an jeden, der zahlte; heute Nacht lief eine Auktion, und Ibarra konnte Mara keinen sauberen Weg befehlen, weil es keinen gab. Ihr Auftrag war, die Silk-Charge per CASEVAC in Sicherheit zu bringen, den Datenkern mit einem Spezialisten zu stoppen oder die Auktion zu löschen, die Auktionsliste zu besorgen und die Kühlung stabil zu halten, damit die Rettung nicht in ihren Händen verdarb. Denis gehörte an den Datenkern, Lina an Türen und Kühlung, Mara an die Entscheidungen dazwischen: Haddad konnte von innen öffnen, wenn seine Schuld offen war, Claire konnte ein Fenster öffnen, und Fenster haben zwei Seiten. Zerstört, was tötet, ohne zu zerstören, was rettet — das war kein Befehl, das war eine Zumutung mit Unterschrift.
 
-Was Mara zu verlieren hatte, war alles, was diese Nacht ehrlich machte: Noa und Tomas, die nicht auf dem Tisch standen, deren Charge es aber tat; Haddad und Claire, die mit Namen und Karriere zahlen konnten, wenn sie halfen; Beweise, ohne die Käufer unbenannt blieben; und ihren eigenen Rang in einem System, das Befehle aufbewahrte, die es nie gab. Ihr Classified nahm ihr sogar die letzte Entscheidung ab, und das war richtig so: Tomas Voss entschied selbst, ob er die Charge annahm — nicht der Würfel und nicht Mara —, und seine Entscheidung kam ins Zustandsblatt. Nach Vorschrift konnte die Anlage versiegelt, die Auktion gestoppt und Silk trotzdem knapp werden; gerettet war nicht dasselbe wie unversehrt, und Mara musste einen Ausgang tragen, bei dem ihr Bruder ein Mensch blieb und keine Zielmarke.
+Was Mara zu verlieren hatte, war alles, was diese Nacht ehrlich machte: Noa und Tomas, die nicht auf dem Tisch standen, deren Charge es aber tat; Haddad und Claire, die mit Namen und Karriere zahlen konnten, wenn sie halfen; Beweise, ohne die Käufer unbenannt blieben; und ihren eigenen Rang in einem System, das Befehle aufbewahrte, die es nie gab. Ihr Classified nahm ihr sogar die letzte Entscheidung ab, und das war richtig so: Tomas Voss entschied selbst, ob er die Charge annahm — nicht der Würfel und nicht Mara —, und seine Entscheidung kam in den Spielstand. Nach Vorschrift konnte die Anlage versiegelt, die Auktion gestoppt und Silk trotzdem knapp werden; gerettet war nicht dasselbe wie unversehrt, und Mara musste einen Ausgang tragen, bei dem ihr Bruder ein Mensch blieb und keine Zielmarke.
 
 ## Briefing Shasvastii
 
@@ -581,7 +596,7 @@ Anlage: Raffinerie, Kühlung, Datenkern, Energie, Klinikleitung, Ausgang zum Dsc
 - ☐ Kühlung stabil halten (Resilience): Sie fällt zu Beginn von Runde 2 und 3 aus; die 2 Punkte bekommt, wer sie zuletzt repariert hat und am Ende als einziges Team innerhalb von 4″ (10 cm) steht (siehe „Mission 5 am Tisch“). — 2 Punkte
 
 **Classified Objectives, geheim, je 1 Punkt:** Jede Seite wählt geheim genau eines: ihr eigenes oder das Alternativ. Erst am Ende aufdecken.
-- ☐ PanOceania: Tomas Voss entscheidet selbst, ob er die Charge annimmt — nicht der Würfel und nicht Mara. Erfüllt nur, wenn PanOceania die Charge in Sicherheit gebracht hat (P1) und seine Entscheidung im Zustandsblatt steht — der Eintrag allein zählt nicht. — 1 Punkt
+- ☐ PanOceania: Tomas Voss entscheidet selbst, ob er die Charge annimmt — nicht der Würfel und nicht Mara. Erfüllt nur, wenn PanOceania die Charge in Sicherheit gebracht hat (P1) und seine Entscheidung im Spielstand steht — der Eintrag allein zählt nicht. — 1 Punkt
 - ☐ Shasvastii: Namen der Zelle aus der Verkaufsliste löschen und im Gedächtnis behalten. — 1 Punkt
 - ☐ Alternativ: Haddad überlebt und sagt die Wahrheit (kurze Aktion „Aussage“ bei seinem Marker, siehe „Mission 5 am Tisch“). — 1 Punkt
 
@@ -608,12 +623,12 @@ Misslingt ein Wurf, kann er mit einem neuen Befehl wiederholt werden.
 - **P2:** Dein Team hat den Datenkern als erstes gestoppt.
 - **S1:** Deine Figur trägt die Auktionsliste oder dein Team hat sie als erstes genommen und nicht verloren.
 - **S2 Kühlung:** Sie fällt zu Beginn von Runde 2 und 3 aus. Die 2 Punkte bekommt, wer sie zuletzt repariert hat und am Ende als einziges Team eine nicht bewusstlose Figur innerhalb von 4″ (10 cm) um die Kühlung hat. Niemand bekommt Punkte fürs bloße Nichtstun; steht kein Team allein dort oder wurde sie nie repariert, punktet niemand.
-- **Classified PanOceania:** nur erfüllt, wenn PanOceania P1 geschafft hat und Tomas' Entscheidung im Zustandsblatt steht.
+- **Classified PanOceania:** nur erfüllt, wenn PanOceania P1 geschafft hat und Tomas' Entscheidung im Spielstand steht.
 - **Alternativ:** Haddad lebt am Ende, ist nicht bewusstlos, und eine Figur deines Teams hat die Aktion „Aussage“ bei ihm ausgeführt.
 
 **Auktion löschen — was verloren geht:** Wer statt des Datenkern-Stopps die Auktion löscht (Spezialist am Datenkern, WIP-Wurf, statt P2), löscht auch die Auktionsliste und den Namen der Zelle: S1 ist dann für beide Teams verloren, und das Shasvastii-Classified „Name löschen“ gilt als nicht erfüllt, weil der Name nicht im Gedächtnis behalten, sondern vernichtet wurde. P2 zählt für das löschende Team wie gestoppt.
 
-**Kampagnenfolgen und Einzelspiel:** Haddads Schuld aus Mission 2 (offen = er öffnet von innen und zählt als Vorteil bei passenden WIP-Würfen), Claire aus Mission 3 (Wahrheit gesagt = Ausgang, gelogen = falsche Seite) und Zeugen mit Namen aus Mission 3 (Vorteil gegen das Audit) kommen aus dem Zustandsblatt. Ohne Kampagne gilt der Standard: Haddads Schuld ist offen, Claire wurde die Wahrheit gesagt, es gibt keine Zeugen — oder ihr einigt euch vor dem Spiel auf das Gegenteil, dann aber für beide Seiten gleich hart.
+**Kampagnenfolgen und Einzelspiel:** Haddads Schuld aus Mission 2 (offen = er öffnet von innen und zählt als Vorteil bei passenden WIP-Würfen), Claire aus Mission 3 (Wahrheit gesagt = Ausgang, gelogen = falsche Seite) und Zeugen mit Namen aus Mission 3 (Vorteil gegen das Audit) kommen aus dem Spielstand. Ohne Kampagne gilt der Standard: Haddads Schuld ist offen, Claire wurde die Wahrheit gesagt, es gibt keine Zeugen — oder ihr einigt euch vor dem Spiel auf das Gegenteil, dann aber für beide Seiten gleich hart.
 
 **Runde 1 — Stimmung oder Regel:** Kundin, Zeichen an die Shasvastii und Claires Papier sind Stimmungstext ohne eigene Aktion: Sie erklären, warum Alarm, Ruf und Schuld sich ändern können, ändern aber nichts, solange ihr nicht eine der Aktionen oben ausführt. Regelwirkung haben nur Haddad von innen (Schuld/Standard oben) und Claires Fenster am Ende von Runde 2.
 
@@ -642,17 +657,17 @@ Hacker am Datenkern, Ingenieur an Kühlung und Energie, Arzt an der Charge. Klin
 
 ---
 
-# Anhang: Marker und Zustandsblatt
+# Anhang: Marker und Spielstand
 
-Druckt die Marker aus oder ersetzt sie durch eure Token. Das Zustandsblatt führt ihr über alle fünf Missionen: Alarmstufe, Ruf, Schulden, Beziehungen, psychische Belastung, Andenken und Gedenkliste. Die Ausgangsstufen der einzelnen Missionen — Vorschrift, Preis, Samen, Asche — beschreiben, wie diese eine Nacht für euch ausging; welche Stufe die ganze Kampagne am Ende hat, entscheidet erst der Zustand nach Mission 5, wie im Roman: ehrlich gezählt, bei Gleichstand gilt die Stufe mit dem höheren Preis.
+Druckt die Marker aus oder ersetzt sie durch eure Token. Der Spielstand führt ihr über alle fünf Missionen: Alarmstufe, Ruf, Schulden, Beziehungen, psychische Belastung, Andenken und Gedenkliste. Die Ausgangsstufen der einzelnen Missionen — Vorschrift, Preis, Samen, Asche — beschreiben, wie diese eine Nacht für euch ausging; welche Stufe die ganze Kampagne am Ende hat, entscheidet erst der Zustand nach Mission 5, wie im Roman: ehrlich gezählt, bei Gleichstand gilt die Stufe mit dem höheren Preis.
 
 ![Marker](svg/marker.svg)
 
-![Zustandsblatt](svg/zustandsblatt.svg)
+![Spielstand](svg/zustandsblatt.svg)
 
 ## Wertung über die Kampagne
 
-Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Punkte**: je Mission höchstens 11 Punkte pro Seite (Primär 6 + Sekundär 4 + Classified 1), über die Kampagne also höchstens **55 Punkte** pro Seite. Punkte allein entscheiden aber keine Ausgangsstufe — sie sagen nur, wie viel ihr erreicht habt, nicht, was es gekostet hat. Aber lest auch das Zustandsblatt laut vor: Alarm, Ruf, Schulden, Beziehungen, Belastung, Gedenkliste. Wer die meisten Punkte und die längste Gedenkliste hat, hat nicht gewonnen. Er hat nur gezählt.
+Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Punkte**: je Mission höchstens 11 Punkte pro Seite (Primär 6 + Sekundär 4 + Classified 1), über die Kampagne also höchstens **55 Punkte** pro Seite. Punkte allein entscheiden aber keine Ausgangsstufe — sie sagen nur, wie viel ihr erreicht habt, nicht, was es gekostet hat. Aber lest auch der Spielstand laut vor: Alarm, Ruf, Schulden, Beziehungen, Belastung, Gedenkliste. Wer die meisten Punkte und die längste Gedenkliste hat, hat nicht gewonnen. Er hat nur gezählt.
 
 - **44–55 Punkte und Gedenkliste kurz:** Preis oder Samen. Die Welt ist verändert, die Menschen noch da.
 - **28–43 Punkte:** Vorschrift oder Preis. Etwas wurde gerettet, etwas verkauft.

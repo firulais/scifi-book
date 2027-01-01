@@ -1,8 +1,24 @@
 # Akt 4: Der Sin-Eater wartet
 
-*Band 3 „The Fifteenth“ — Gegenseite Nomads. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Lage an Bord — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur; jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Lucia Ferrer. Sie ist Leutnantin bei den Nomads, einem Volk, das auf großen Raumschiffen lebt. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Lucias Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
 
 ## 169
 
@@ -164,7 +180,7 @@ Sein Abbruch-Befehl lag ihm auf der Zunge wie ein Stein. Mario hatte ihn ihm geg
 
 Kholods Stimme aus den Lautsprechern: „Beginnen wir. Erste Schicht Versiegelung in sechzig Sekunden.“
 
-**[1]** Carmen die Kinder aus der Kapelle in die Werkstatt tragen lassen, trotz Knie. [Herz: Carmen/Alba; Verletzung: Carmen möglich] → 176
+**[1]** Carmen die Kinder aus der Kapelle in die Werkstatt tragen lassen, trotz Knie. [Herz: Carmen/Alba] → 176
 **[2]** Rafael den ersten Zugriff versuchen lassen, jetzt, vorbereitet. [Vorschrift/Information: erstes Schloss; Alarmstufe +1 bei Fehlschlag] → 177
 **[3]** Lucia vor die Juristin treten lassen, Herz gegen Mappe. [Befehl Lucia +1; Ruf Besatzung: +1] → 178
 **[4]** Tobias spricht den Abbruch laut aus, vor allen, und Lucia antwortet. [Befehl Tobias +1; Herz: Lucia/Tobias] → 179
@@ -294,7 +310,18 @@ Dann bewegte sich Jonas Reber zu schnell. Vielleicht stolperte er. Vielleicht gr
 
 Und Anselm, der wartete, der verhandelte, der einmal zu schnell gewesen war, sagte: „Ich kenne ihn nicht.“
 
-> **Kipppunkt — Anselm Vogt (WIP):** Wirf W20 ≤ Anselms WIP, ob das Warten hält. Vorteile: ein Name, der ausgesprochen wird; Kinder, die sichtbar sind; ein Befehl, der Schüsse verbietet (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Kein Schuss, Ruf und Beziehung steigen, Zeit gewonnen. Fehlschlag: Alarmstufe +1, jemand wird verletzt oder eine Waffe geht los, Schuld bleibt. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Wartet Anselm ab, ohne dass ein Schuss fällt?
+Wer: Anselm
+Zahl: 12
+Vorteil: Ein Name wurde ausgesprochen.
+Vorteil: Die Kinder sind gut sichtbar.
+Vorteil: Es gibt den Befehl, nicht zu schießen.
+Geschafft: Kein Schuss fällt. Man vertraut dir mehr.
+Nicht geschafft: Anselm wird am Arm verletzt, und eine Schuld bleibt.
+Eintrag geschafft: Ruf:Besatzung+1; Zeit+1
+Eintrag nicht geschafft: Verl:Anselm,Arm; Schuld:offen
+```
 
 **[1]** Ruth ruft Anselm den Namen zu, den sie durchs Glas gelesen hat. [Herz: Anselm/Ruth; Befehl beide +1] → 182
 **[2]** Céleste tritt aus der Kapelle, ODD flimmernd, als Schild vor die Kinder. [Herz: Céleste/Miriam; Ruf Besatzung: +1] → 183
@@ -522,9 +549,9 @@ Ein Schuss fiel. Oben auf dem Steg. Marek hatte auf Anselms Nische gezielt, als 
 
 Oben senkte sich Mareks Gewehr. Langsam. Quer. Piotr ließ das Gitter los, die blutende Hand ans Tuch gepresst, und rief zu Jonas hinüber: „Keiner schießt mehr. Keiner.“ Jonas, Waffe halb erhoben, nickte wie ein Mann, der froh war, dass ihm jemand den Befehl abnahm.
 
-**[1]** Carmen hält trotz Knie die Tür zur Werkstatt, Alba und Nina bei ihr. [Verletzung: Carmen; Herz: Carmen/Alba] → 194
+**[1]** Carmen hält trotz Knie die Tür zur Werkstatt, Alba und Nina bei ihr. [Verletzung: Carmen, Bein; Herz: Carmen/Alba] → 194
 **[2]** Elena öffnet ihre Küche als Verbandplatz, auch für Piotr Lan. [Herz: Elena; Ruf Tunguska: +1] → 195
-**[3]** Bruno findet Nadia hinter dem Wassertank, verbundener Arm, lachend vor Angst. [Verletzung: Nadia; Herz: Nadia/Bruno] → 196
+**[3]** Bruno findet Nadia hinter dem Wassertank, verbundener Arm, lachend vor Angst. [Verletzung: Nadia, Arm; Herz: Nadia/Bruno] → 196
 **[4]** Inés geht zu ihrer Mutter, Pablo tritt an ihre Stelle und trägt. [Herz: Inés/Pablo; Befehl Tobias +1] → 197
 **[5]** Ilya und Ruth sehen Marek durchs Glas und schießen nicht. [Befehl Lucia +1; Ruf Tunguska: +1] → 198
 
@@ -651,7 +678,7 @@ Kholods Stimme, dünn jetzt: „Datenkern-Zugriff läuft. Zweite Schicht durchbr
 „Dann lesen wir“, sagte Lucia. „Alle. Mit Namen.“
 
 **[1]** Anselm verlässt die Nische und geht zu Nadia in Elenas Küche. [Herz: Anselm/Nadia; Preis/Schulden: Schuld offen] → 200
-**[2]** Miriam näht Nadia auf Elenas Tisch, Céleste hält ihre Hand. [Verletzung: Nadia versorgt; Herz: Miriam] → 201
+**[2]** Miriam näht Nadia auf Elenas Tisch, Céleste hält ihre Hand. [Herz: Miriam] → 201
 **[3]** Céleste hält den Korridor, sichtbar, ohne ODD, vor der Juristin. [Herz: Céleste/Miriam; Ruf O-12: +1] → 202
 **[4]** Lucia und Tobias wiederholen den gemeinsamen Befehl laut, Bruno trägt. [Befehl beide +1; Herz: Bruno/Lucia] → 203
 **[5]** Ruth sieht Jonas Reber durchs Glas, ohne Waffe, und lässt ihn leben. [Herz: Ruth; Ruf Tunguska: +1] → 204
@@ -750,7 +777,18 @@ Kholods Stimme, jetzt ohne Höflichkeit, nur müde: „Letzte Schicht. Jetzt seh
 
 „Ja“, sagte Mara. Lucia sah nur, dass sie stehen blieb und Linas Hand nahm. „Vor allen. Mit Namen.“
 
-> **Kipppunkt — Rafael Ibáñez (WIP):** Wirf W20 ≤ Rafaels WIP, ob die letzte Schicht sich offen und vor allen Zeugen öffnet, statt sich zu versiegeln. Vorteile: drei Schlüssel gleichzeitig, Vorbereitung, Zeugen aus dem Audit-Team (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3). Erfolg: Der Kern ist offen, alle an Bord wissen es, Information steigt. Fehlschlag: Alarmstufe +1, die Versiegelung frisst Zeit, ALEPH und O-12 greifen härter ein. Der Weg bleibt derselbe — die Lage nicht.
+```wurf
+Frage: Öffnet sich die letzte Sicherung vor aller Augen?
+Wer: Rafael
+Zahl: 13
+Vorteil: Alle drei Schlüssel greifen gleichzeitig.
+Vorteil: Alles ist gut vorbereitet.
+Vorteil: Jemand vom Prüfteam schaut zu.
+Geschafft: Der Datenkern ist offen, und alle wissen es.
+Nicht geschafft: Es kostet viel Zeit, und die Aufsicht greift härter ein.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Zeit-1
+```
 
 Denis schrieb: *Offen = Gefahr. Geschlossen = Verkauf. Wähle Gefahr mit Namen.*
 
@@ -869,7 +907,7 @@ Denis schrieb: *Kholod bietet Kauf. O-12 Vorschrift. PanO Akte. Familien Namen.*
 **[1]** Lucia lehnt Kholods Angebot laut ab, vor allen, Tobias spricht das Gewissen dazu. [Befehl beide +1; Preis/Schulden: bleiben offen] → 212
 **[2]** Miriam klärt mit Tobias ihre alte Geschichte, während sie Verbände sortiert. [Herz: Tobias/Miriam] → 213
 **[3]** Bruno versucht eine kleine Versöhnung, Lucia lässt sie zu, mit Bedingungen. [Herz: Bruno/Lucia] → 214
-**[4]** Carmen spricht mit Alba über Knie, Operation und Kholods Preis. [Verletzung: Carmen; Preis/Schulden: Knie] → 215
+**[4]** Carmen spricht mit Alba über Knie, Operation und Kholods Preis. [Verletzung: Carmen, Bein; Preis/Schulden: Knie] → 215
 **[5]** Elena sieht Yara und Noa zu und erklärt, was Silk an einem Kind kostet. [Herz: Elena/Yara; Preis/Schulden: Noa] → 216
 
 ## 212

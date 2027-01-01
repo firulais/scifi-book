@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Abschnittsgraph prüfen. Aufruf: python3 tools/pruefe_graph.py <manuskript-ordner> [...]
-Prüft 1-280, Sprünge ins Leere, Erreichbarkeit und den Default-Haupttrack (erste Entscheidung bzw. Weiter)."""
+Prüft 1-280, Sprünge ins Leere, Erreichbarkeit und den Default-Hauptweg (erste Entscheidung bzw. Weiter)."""
 import glob, re, sys
 
 
@@ -31,7 +31,7 @@ def pruefe(ordner):
     je_akt = [sum(1 for x in weg if a * 56 < x <= (a + 1) * 56) for a in range(5)]
     print(f"{ordner}: {len(ab)}/280 Abschnitte, fehlend {len(fehlt)}, doppelt {len(doppelt)}, "
           f"ins Leere {len(leer)}, unerreichbar {len(set(ab) - gesehen)}, "
-          f"Haupttrack {len(weg)} (je Akt {je_akt}), Ende {weg[-1] if weg else '-'}")
+          f"Hauptweg {len(weg)} (je Akt {je_akt}), Ende {weg[-1] if weg else '-'}")
 
 
 if __name__ == "__main__":

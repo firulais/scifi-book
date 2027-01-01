@@ -8043,7 +8043,7 @@ Shohei Iwatas Frau. Gibt Wasser ohne Liste.
 
 **Hierarchie:** Keine Befehlskette; Siedler von Shinju → **Akiko Iwata** (Feld, Brunnen, Wasser, Unterschrift) → Sora und alle, die Wasser brauchen. Ab Mission 5 steht sie statt des toten Shohei im Shindenbutai-Team: Siedlerin und Zeugin, keine Soldatin.
 
-**Roman: Paper Flag / Gegenseite „No Return Address“:** Was nicht im Haupttrack steht: Akiko kannte den namenlosen Brief im Feldpostsack nicht, aber sie wusste, dass Shohei etwas trug, das schwerer war als Wasser. Sie fragte nie. Das war ihre Art, ihn zu tragen.
+**Roman: Paper Flag / Gegenseite „No Return Address“:** Was nicht im Hauptweg steht: Akiko kannte den namenlosen Brief im Feldpostsack nicht, aber sie wusste, dass Shohei etwas trug, das schwerer war als Wasser. Sie fragte nie. Das war ihre Art, ihn zu tragen.
 
 **Freizeit:** Tee am Brunnenrand, Go-Brett des Mannes abstauben, ohne zu spielen. Kleidung: Arbeitskleidung, Ärmel hoch, Hände, die Wasser geben, ohne zu zählen.
 

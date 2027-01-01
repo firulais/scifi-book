@@ -1,8 +1,24 @@
 # Akt 5: Was ein Name kostet
 
-*Abschnitte 225–280. Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*So liest du diesen Akt: An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Schulden, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. Vorteile aus früheren Akten geben +3 auf WIP, höchstens +6; je Alarmstufe über 1 gilt −3. Am Ende bestimmst du aus deinem Zustand deine Ausgangsstufe: Vorschrift, Preis, Samen oder Asche — in der JSA-Fassung dieses Bandes.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 5 umfasst die Abschnitte 225 bis 280.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 225
 
@@ -365,7 +381,19 @@ Reiko hörte die Arie zu Ende, allein, und schrieb den letzten Vermerk des Tages
 
 Die Zeremonie selbst war kleiner, als alle gefürchtet und größer, als alle gehofft hatten. Kein Kaiser, nur sein Bild. Kein General, nur Stäbe. Zwei Flaggen, eine aus Stoff, eine aus Papier, die man aus Trotz oder aus Ehrlichkeit nicht ersetzt hatte — niemand gab zu, wer sie wieder aufgehängt hatte. Kenjiro Sato stand Wache und sah alles. Noah Bennett, der Scarecrow, stand im Schatten und sah den Rest; er brachte immer alle zurück, außer einmal, und den Namen dieses einen hatte er Mara schon gesagt, selten und ohne Zeugen, und er vergaß ihn nie.
 
-**Kipppunkt — W20:** Mara Voss führt diese Probe, WIP 12: Wirf einen W20 ≤ 12. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn die vierzig Namen im Anhang stehen, unabhängig davon, wer sie gelesen hat, wenn Denis die Metadaten kennt, wenn Kenjiro deine Bitte nach oben trug, wenn die Siedler ihre Namen selbst gegeben haben. Gelungen: Die Zeremonie bleibt ruhig, Verletzungen heilen, die Liste wird verlesen, wie sie jetzt steht. Misslungen: Ein Zwischenfall — ein Schuss in die Luft, ein gestürzter Mast, ein Name, der im Lärm untergeht; notiere Verletzung, verlorenen Namen oder gestiegene Alarmstufe mit Namen. Kein Tod ohne Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+```wurf
+Frage: Bleibt die Gedenkfeier ruhig?
+Wer: Mara
+Zahl: 12
+Vorteil: Alle vierzig Namen stehen im Anhang.
+Vorteil: Denis kennt die Daten dahinter.
+Vorteil: Kenjiro hat deine Bitte weitergetragen.
+Vorteil: Die Siedler haben ihre Namen selbst genannt.
+Geschafft: Die Liste wird verlesen, und Wunden heilen.
+Nicht geschafft: Im Lärm geht ein Name verloren.
+Eintrag geschafft: Heil
+Eintrag nicht geschafft: Name
+```
 
 Vor den Reden riss eine Windböe ein Halteseil des Flaggenmastes. Die Querstange kippte auf den Platz, genau auf Yuna und Akiko zu; Kenjiro riss Akiko zurück, Noah zog Yuna aus der Falllinie, und das Metall schlug in den Sand, wo eben noch ihre Stiefel gestanden hatten. Hana prüfte Hände und Gesichter, fand nur Staub und einen blutenden Kratzer an Kenjiros Unterarm, und die Zeremonie begann mit zehn Minuten Verspätung und kürzeren Reden.
 
@@ -609,7 +637,19 @@ Der Konvoi fuhr drei Tage später, gemeinsam, PanOceania und Shindenbutai, mit S
 
 Daichi Mori fuhr vorn, Rin Hoshino klärte auf, Yuna Kisaragi saß bei den Verwundetenwagen, obwohl sie gesund war, weil sie dort hingehörte. Noah Bennett war unsichtbar, wie immer, und Lina Park war sichtbar, wie immer, und beide brachten Leute zurück, auf ihre Art. Denis saß mit dem Tablet und dem Buch, zwei Arten von Gedächtnis. Akiko Iwata kam mit dem Wasserwagen, als Bäuerin, nicht als Anhang zu einem toten Reservisten, und niemand widersprach.
 
-**Kipppunkt — W20:** Mara Voss führt diese Probe, WIP 12: Wirf einen W20 ≤ 12. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn die Liste vollständig ist und die Siedler euch vertrauen, für Rin und Lina als Aufklärung, wenn Noah die Route kennt, wenn Yuna bei den Verwundeten bleibt statt zu laufen. Gelungen: Der Konvoi kommt durch, Verletzungen heilen, kein Name geht verloren. Misslungen: Hinterhalt oder Sandsturm oder ein Wagen, der kippt — notiere Verletzung, verlorenen Weg oder einen Namen für die Gedenkliste. Kein Tod ohne Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+```wurf
+Frage: Kommt der Konvoi durch?
+Wer: Mara
+Zahl: 12
+Vorteil: Die Liste ist vollständig, und die Siedler vertrauen euch.
+Vorteil: Rin und Lina klären den Weg auf.
+Vorteil: Noah kennt die Route.
+Vorteil: Yuna bleibt bei den Verwundeten.
+Geschafft: Der Konvoi kommt an, und Wunden heilen.
+Nicht geschafft: Ein Wagen kippt, und Mara verletzt sich am Bein.
+Eintrag geschafft: Heil
+Eintrag nicht geschafft: Verl:Mara,Bein
+```
 
 Mara fuhr in der Mitte und dachte an Porto Azul, an Regen, an einen warmen Container, in dem alles angefangen hatte: Namen als Lose, Menschen als Fracht. Jetzt standen Namen auf einer Liste, die man laut las. Es war nicht genug. Es war ein Anfang, der wehtat, wie alle Anfänge.
 
@@ -831,7 +871,18 @@ Reiko sah sie an, lange, wie Kenjiro, wie Tanabe, wie Cross — Shinju hatte Mar
 
 Am letzten Abend, bevor die Stäbe ihre Antworten schickten und die Akten nach oben gingen, kochte Hana Fujiwara Tee in der Wüste, für alle, die kamen. Kein Protokoll, keine Flagge, nur ein Feuer, Kräuter, Wasser von Akikos Brunnen und Menschen, die auf Listen standen und Menschen, die es nicht wollten. Daichi brachte Tomaten. Rin brachte ihre Karte voller Namen. Yuna brachte nichts und blieb trotzdem, was bei ihr ein Geschenk war.
 
-**Kipppunkt — W20:** Mara Voss führt diese Probe, WIP 12: Wirf einen W20 ≤ 12. Vorteile (+3 je Vorteil, höchstens +6; je Alarmstufe über 1 −3): wenn die Gedenkliste vollständig ausgesprochen wurde, wenn Tanabe und Cross beide unterschrieben haben, für Kenjiros Tee oder Akikos Wasser. Gelungen: Eine ruhige Nacht, Verletzungen heilen, Briefe kommen an. Misslungen: Eine schlechte Nachricht — Dosis, Versetzung, Akte; notiere, wen sie trifft, mit Namen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+```wurf
+Frage: Wird es eine ruhige Nacht?
+Wer: Mara
+Zahl: 12
+Vorteil: Alle Namen der Gedenkliste wurden ausgesprochen.
+Vorteil: Tanabe und Cross haben beide unterschrieben.
+Vorteil: Kenjiro oder Akiko haben sich um dich gekümmert.
+Geschafft: Briefe kommen an, und Wunden heilen.
+Nicht geschafft: Eine schlechte Nachricht trifft jemanden, der dir nahe ist.
+Eintrag geschafft: Heil
+Eintrag nicht geschafft: Schuld:offene Nachricht
+```
 
 Mara sah in die Runde: Denis mit seinem Buch, Lina mit Ithils gelesenem Brief, Tanabe mit Tinte an den Fingern, Cross ohne Stab, Reiko am Rand, Kenjiro schweigend, Yuna mit Tee statt Flasche, Rin mittendrin, Akiko mit Go-Steinen, Hana schimpfend und helfend, Noah im Schatten, Daichi mit Kinderfotos. Mara zählte die Gesichter und schrieb keines davon auf eine neue Liste.
 
@@ -931,15 +982,17 @@ Am Ende schrieb Mara ihren Bericht zu Ende, daneben Denis' Buch, Rins Karte, Tan
 
 Jetzt entscheidet nicht der Würfel, sondern dein Zustand, offen gezählt. Zähle so: Beziehungspunkte sind die Summe aller Beziehungsgewinne (+2 zählt doppelt); Information ist die Summe deiner Informationsgewinne; der Ruf-Saldo zählt jeden Rufgewinn +1 und jedes „Ruf sinkt“ −1; Belastung zählt jeden Schuld-Vermerk, jede Schuld/Schuldenposition und jeden verlorenen Beweis oder Namen je 1, eine schwere Verletzung 2. Archivpunkte gibt es je 1 für die vollständige Liste bei Kestrel, beim Kaiserhof und bei O-12. Prüfe die Stufen in dieser Reihenfolge: Asche, Samen, Vorschrift — trifft keine zu, gilt Preis.
 
-**Asche** erreichst du bei Alarmstufe 4 oder höher, oder bei Belastung 4 oder höher, oder bei mindestens zwei schweren Verletzungen, oder bei mindestens drei verlorenen Namen oder Beweisen; die Gedenkliste trägt dann mindestens einen Toten, Shohei Iwata unter ihnen: Die Papierflagge ist gerissen, die Liste ein Skandal, die Toten nur am Feuer genannt — was bleibt, ist Aussprechen und die Pflicht, in Band 3 mit weniger Wegen und mehr Schuld weiterzuleben.
+**Asche** erreichst du bei Alarm 3, oder bei Belastung 4 oder höher, oder bei mindestens zwei schweren Verletzungen, oder bei mindestens drei verlorenen Namen oder Beweisen; die Gedenkliste trägt dann mindestens einen Toten, Shohei Iwata unter ihnen: Die Papierflagge ist gerissen, die Liste ein Skandal, die Toten nur am Feuer genannt — was bleibt, ist Aussprechen und die Pflicht, in Band 3 mit weniger Wegen und mehr Schuld weiterzuleben.
 
-**Samen** erreichst du bei mindestens 4 Beziehungspunkten, vollständig ausgesprochener oder gesicherter Gedenkliste, Alarmstufe höchstens 3 und Belastung höchstens 3: Die Anerkennung wächst wie Akikos Feld, das man gießen muss — in einer Schule aus Containern, an einem Brunnen, in Briefen, die endlich beantwortet werden. Aber oben liest man Reikos Akte.
+**Samen** erreichst du bei mindestens 4 Beziehungspunkten, vollständig ausgesprochener oder gesicherter Gedenkliste, Alarm höchstens 2 und Belastung höchstens 3: Die Anerkennung wächst wie Akikos Feld, das man gießen muss — in einer Schule aus Containern, an einem Brunnen, in Briefen, die endlich beantwortet werden. Aber oben liest man Reikos Akte.
 
-**Vorschrift** erreichst du bei Alarmstufe höchstens 2, Information mindestens 3, Ruf-Saldo mindestens +2, mindestens 2 Archivpunkten, Belastung höchstens 2 und den Unterschriften von Cross und Tanabe: Die Namen stehen in Stein und Papier — aber Verfahren frisst Zeit, Yuna bleibt ein Vermerk, und Mara bleibt Leutnantin Voss, Beraterin in einem System, das Akten nach oben schickt; keine Beförderung belohnt sie, kein Deckname schützt sie.
+**Vorschrift** erreichst du bei Alarm höchstens 2, Information mindestens 3, Ruf-Saldo mindestens +2, mindestens 2 Archivpunkten, Belastung höchstens 2 und den Unterschriften von Cross und Tanabe: Die Namen stehen in Stein und Papier — aber Verfahren frisst Zeit, Yuna bleibt ein Vermerk, und Mara bleibt Leutnantin Voss, Beraterin in einem System, das Akten nach oben schickt; keine Beförderung belohnt sie, kein Deckname schützt sie.
 
 **Preis** gilt für alle übrigen Fälle, besonders wenn die Namen gerettet wurden, aber die Belastung mindestens 2 beträgt: Rin und Yuna und Akiko stehen auf der Liste, Denis und Lina auch, die Toten wurden genannt — und Mara, Tanabe und Cross zahlen mit Karriere, Akte und nächstem Einsatz ohne Fragen. Gerettet ist nicht unversehrt.
 
 Notiere deine Stufe mit den Zahlen, aus denen sie folgt. Lies dann den Epilog und nimm nur, was sie hergibt.
+
+**Was dein Ende entscheidet:** Zuerst zählt dein Alarm. Bei Alarm 3 reißt die Papierflagge. Samen und Vorschrift sind nur bei Alarm 1 oder 2 möglich. Außerdem zählen Beziehungen, Informationen, Ruf, Belastung und die Gedenkliste.
 
 **[Weiter → 280]**
 

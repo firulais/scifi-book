@@ -1,5 +1,25 @@
 # Akt 5: Was ein Name kostet
 
+**Worum geht es?**
+
+Hauptfigur ist Rin Hoshino. Sie gehört zu den Shindenbutai, einer japanischen Kampfeinheit. Akt 5 umfasst die Abschnitte 225 bis 280.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Rins Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
+
 ## 225
 
 Am Morgen nach Shohei Iwatas Begräbnis lag das Feldregister auf Akikos Küchentisch, zwischen einer Schale Reis, die niemand angerührt hatte, und seinem Brunnenbuch. Der Beamte aus Shinju-Stadt hatte es gebracht, als wäre es ein Beileid. Vier Spalten: Feld, Brunnen, Wasserwagen, Unterschrift. In den ersten drei stand noch Shoheis Name, in der vierten eine leere Zeile, sauber wie eine Wunde.
@@ -202,7 +222,15 @@ Nicht darauf standen: Yuna Kisaragi. Rin Hoshino. Akiko Iwata. Denis Adeyemi. Li
 
 Cross las die Liste vollständig, Seite für Seite, Tanabe sah zu, ohne eine Zeile zu erklären. Rin spürte den Brief im Sack wie einen Stein im Stiefel: Wer hier unterschrieb, entschied, welche Namen die Zukunft kennen würde.
 
-> **Kipppunkt:** Tanabe versucht, vor Cross die fehlenden Namen als Anhang durchzusetzen, ohne die Unterschrift zu sprengen. Wurf: W20 ≤ WIP 13 (Vorteil +3, höchstens +6; Alarm −3 je Stufe über 1). **Erfolg:** Information +1; Alarmstufe bleibt. **Fehlschlag:** Alarmstufe +1; Ruf Kestrel/PanOceania sinkt. Der Würfel ändert nur die Lage, nie den Weg.
+```wurf
+Frage: Setzt Tanabe die fehlenden Namen als Anhang durch?
+Wer: Tanabe
+Zahl: 13
+Geschafft: Du erfährst, was dahintersteckt.
+Nicht geschafft: PanOceania achtet dich weniger.
+Eintrag geschafft: Info+1
+Eintrag nicht geschafft: Ruf:PanOceania-1
+```
 
 **[1]** Tanabe unterschreibt, aber nur mit schriftlichem Anhang der fehlenden Namen. [Unterschriften: Cross und Tanabe; Archivpunkt: Kestrel; Schuld: Anhang] → 238
 **[2]** Yuna draußen Wache stehen lassen und hören, was sie nicht in den Raum trägt. [Beziehung: Yuna +1; Erinnerung: Tür] → 239
@@ -737,7 +765,15 @@ Ein Streit drohte, als ein Fahrer sich vordrängelte, weil sein Wagen angeblich 
 
 Ein Brunnen gab Wasser ohne Liste. Die Liste sorgte dafür, dass niemand am Brunnen namenlos blieb. Beides zusammen war vielleicht ein Land, dachte Rin, kein großes, kein anerkanntes, aber eines, in dem man trinken konnte, ohne sich zu schämen, und sterben, ohne gelöscht zu werden.
 
-> **Kipppunkt:** Yuna versucht, den Streit am Brunnen zu schlichten, ohne Waffe und ohne Drohung, bis Akiko die Reihenfolge bestimmt hat. Wurf: W20 ≤ WIP 12 (Vorteil +3, höchstens +6; Alarm −3 je Stufe über 1). **Erfolg:** Ruf Siedler +1; Alarmstufe bleibt. **Fehlschlag:** Alarmstufe +1; Yuna trägt eine leichte Verletzung davon. Der Würfel ändert nur die Lage, nie den Weg.
+```wurf
+Frage: Schlichtet Yuna den Streit am Brunnen ohne Waffe?
+Wer: Yuna
+Zahl: 12
+Geschafft: Die Siedler achten dich mehr.
+Nicht geschafft: Yuna wird leicht am Bein verletzt.
+Eintrag geschafft: Ruf:Siedler+1
+Eintrag nicht geschafft: Verl:Yuna,Bein
+```
 
 **[1]** Akiko den Brunnen öffnen lassen und ihre Reihenfolge vor allen verteidigen. [Beziehung: Akiko +1; Ruf Siedler +1] → 268
 **[2]** Yuna die Ordnung ohne Waffe halten lassen, Hände offen, Stimme ruhig. [Beziehung: Yuna +1; Erinnerung: Brunnen] → 269
@@ -923,13 +959,15 @@ Als die Akte versiegelt war, legte Reiko den Bleistift weg und hörte den letzte
 
 Die Namen waren gelesen, alle, auch die unbequemen, unter Papier- und Stoffflagge. Jetzt entscheidet nicht der Würfel, sondern der Zustand, offen gezählt. Zähle nur, was in eckigen Klammern stand, über alle Akte: Beziehungspunkte = Summe aller „Beziehung: … +1“ (+2 doppelt); Information = Summe aller „Information +1“; Ruf-Saldo = jeder „Ruf … +1“ plus 1, jedes „Ruf … sinkt“ minus 1; Belastung = jeder „Schuld: …“-Vermerk und jeder verlorene Name oder Beweis je 1, schwere Verletzung 2. Archivpunkte je 1 für die vollständige Liste bei Kestrel, O-12 und Kaiserhof. Prüfe in dieser Reihenfolge: Asche, Samen, Vorschrift — trifft keine zu, gilt Preis. Shohei Iwata steht in jeder Stufe auf der Tafel der Genannten.
 
-**Asche** gilt bei Alarmstufe 4 oder höher, oder Belastung 4 oder höher, oder mindestens zwei schweren Verletzungen, oder mindestens drei verlorenen Namen oder Beweisen: Die Papierflagge ist gerissen, die Liste ein Skandal, die Toten nur am Feuer genannt — was bleibt, ist Aussprechen und die Pflicht, mit weniger Wegen und mehr Schuld weiterzuleben.
+**Asche** gilt bei Alarm 3, oder Belastung 4 oder höher, oder mindestens zwei schweren Verletzungen, oder mindestens drei verlorenen Namen oder Beweisen: Die Papierflagge ist gerissen, die Liste ein Skandal, die Toten nur am Feuer genannt — was bleibt, ist Aussprechen und die Pflicht, mit weniger Wegen und mehr Schuld weiterzuleben.
 
-**Samen** gilt bei mindestens 4 Beziehungspunkten, vollständig ausgesprochener oder gesicherter Gedenkliste, Alarmstufe höchstens 3 und Belastung höchstens 3: Die Anerkennung wächst wie Akikos Feld, das man gießen muss — an einem Brunnen, an einer Tafel, in Briefen, die endlich beantwortet werden. Aber oben liest man Reikos Akte.
+**Samen** gilt bei mindestens 4 Beziehungspunkten, vollständig ausgesprochener oder gesicherter Gedenkliste, Alarm höchstens 2 und Belastung höchstens 3: Die Anerkennung wächst wie Akikos Feld, das man gießen muss — an einem Brunnen, an einer Tafel, in Briefen, die endlich beantwortet werden. Aber oben liest man Reikos Akte.
 
-**Vorschrift** gilt bei Alarmstufe höchstens 2, Information mindestens 3, Ruf-Saldo mindestens +2, mindestens 2 Archivpunkten, Belastung höchstens 2 und den Unterschriften von Cross und Tanabe: Die Namen stehen in Stein und Papier — aber Verfahren frisst Zeit, Yuna bleibt ein Vermerk, und Tanabe bleibt Kommandantin eines Anfangs, den andere verwalten.
+**Vorschrift** gilt bei Alarm höchstens 2, Information mindestens 3, Ruf-Saldo mindestens +2, mindestens 2 Archivpunkten, Belastung höchstens 2 und den Unterschriften von Cross und Tanabe: Die Namen stehen in Stein und Papier — aber Verfahren frisst Zeit, Yuna bleibt ein Vermerk, und Tanabe bleibt Kommandantin eines Anfangs, den andere verwalten.
 
 **Preis** gilt sonst: Yuna, Rin, Akiko, Denis und Lina stehen auf der Liste, die Toten wurden genannt — Tanabe, Cross und Mara zahlen mit Karriere, Akte und nächstem Einsatz. Gerettet ist nicht unversehrt. Notiere Stufe und Zahlen, lies dann den Epilog.
+
+**Was dein Ende entscheidet:** Zuerst zählt dein Alarm. Bei Alarm 3 reißt die Papierflagge. Samen und Vorschrift sind nur bei Alarm 1 oder 2 möglich. Außerdem zählen Beziehungen, Informationen, Ruf, Belastung und die Gedenkliste.
 
 **[Weiter → 280]**
 

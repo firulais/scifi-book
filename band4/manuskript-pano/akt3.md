@@ -1,8 +1,24 @@
 # Akt 3: Cube
 
-*Band 4 — No Orders, PanO-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+): Tod, Trauer und ein Coup de Grâce werden nicht ausgespart.*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Mara 12, Denis 12, Lina 12); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 3 umfasst die Abschnitte 113 bis 168.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 *Zählmarken für den Ausgang in Akt 5: Notiere dir, wenn der Text es sagt, je einen Punkt für: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Rui Correia lebend herausgeredet und Sela Armitages Angebot geprüft. Höchstens sechs Punkte.*
 
@@ -16,9 +32,18 @@ Unten, zwischen den Wartenden, lag Lina Park auf einer Trage. Selin, die Ärztin
 
 Sie war an der Linie getroffen worden, als sie ein Kind zur Schwelle gebracht hatte, das sich von seiner Mutter losgerissen hatte. Das Kind lebte. Lina blutete aus Bauch und Rücken, und Selins Hand war rot bis zum Handgelenk.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob die Route verborgen bleibt. Vorteile: Denis' Papierbuch mit den Zeiten (+3), Selas Warnung von den Dächern (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, die Linie bewegt sich ungesehen. Misslungen: Alarmstufe +1, die Dächer sehen die Route. Der Würfel entscheidet nicht über Leben, Tod oder eine moralische Entscheidung — nur über die Lage.*
+```wurf
+Frage: Bleibt eure Route verborgen?
+Wer: Denis
+Zahl: 12
+Vorteil: Denis hat die Zeiten aufgeschrieben.
+Vorteil: Sela warnt von den Dächern.
+Geschafft: Ihr zieht ungesehen weiter.
+Nicht geschafft: Von den Dächern aus sieht man euch.
+Eintrag geschafft: Zeit+1
+```
 
-**[1]** Mara bleibt bei Lina und deckt die Trage mit ihrem Körper. [Beziehung: Lina +1; Verletzung möglich] → 114
+**[1]** Mara bleibt bei Lina und deckt die Trage mit ihrem Körper. [Beziehung: Lina +1] → 114
 **[2]** Mara sichert zuerst Dach und Route, bevor die Linie bricht. [Information: Route; Schuld: offen] → 115
 **[3]** Mara hilft Selin an der Trage, soweit Metall helfen kann: Linie, Namen, Ruhe. [Beziehung: Selin +1] → 116
 **[4]** Mara nimmt Linas Hand — bloße Hand, Haut an Haut, kein Metall dazwischen. [Beziehung: Lina +1] → 117
@@ -306,7 +331,7 @@ Mara sah Selin an. Die Ärztin nickte einmal, mit Tränen, die sie nicht wegwisc
 
 Denis stand jetzt in der Tür, das Gewehr gesenkt. Er sah es. Er würde es immer gesehen haben. Sela stand drei Schritte entfernt und griff nicht ein. June hörte zu, klein und klar aus dem Comlog.
 
-*Kein Würfel entscheidet hier. Kein W20, kein Vorteil, keine Alarmstufe verändert diese Entscheidung. Der Würfel verändert nur die Missionslage — nie eine moralische Entscheidung und nie den Weg durch den Text.*
+*Hier wird nicht gewürfelt. Diese Entscheidung triffst du allein.*
 
 **[1]** Mara erlöst Lina sofort, wie sie es verlangt, ohne wegzusehen. [Schuld: Mara; Gedenkliste: Lina Park] → 132
 **[2]** Mara nimmt zuerst Linas vollständige Nachricht an June auf und erlöst sie danach. [Zählmarke: Nachricht an June] → 133
@@ -698,9 +723,18 @@ Die Evakuierungslinie zog weiter zum Hafen, und Lina Park wurde mitgetragen, nic
 
 Die Angreifer versuchten es noch einmal über die Dächer, Cube-Jäger, die Namen in Behältern wollten, und die Linie hielt, weil Mara vorne stand, Denis hackte, Prisha nähte, Kian verschwand und auftauchte, DAK-7 einen Arm verlor und stehen blieb, bis Prisha sie abschaltete.
 
-*Kipppunkt — Mara (WIP 12): Wirf W20 ≤ 12, ob die Linie die Nachhut hält, ohne dass ein weiterer Name fällt. Vorteile: Selas Flanke (+3), Denis' Route (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält. Misslungen: Alarmstufe +1, ein Verwundeter mehr, dessen Name gesagt werden muss. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Hält die Nachhut, ohne dass noch jemand fällt?
+Wer: Mara
+Zahl: 12
+Vorteil: Sela deckt die Seite.
+Vorteil: Denis kennt die Route.
+Geschafft: Die Linie hält.
+Nicht geschafft: Es gibt einen Verwundeten mehr.
+Eintrag geschafft: Zeit+1
+```
 
-**[1]** Mara hält die Linie vorne, sichtbar, wie es der Handel verlangt. [Ruf +1; Verletzung möglich] → 156
+**[1]** Mara hält die Linie vorne, sichtbar, wie es der Handel verlangt. [Ruf +1] → 156
 **[2]** Mara bringt June die Nachricht und den Cube selbst, ehrlich, ohne Formular. [Beziehung: June +1] → 157
 **[3]** Mara ruft Tomas an und sagt die Wahrheit, auch die Leine. [Beziehung: Tomas +1] → 158
 **[4]** Mara lässt Denis Wache halten und Namen schreiben, Zeuge statt Anhang. [Beziehung: Denis +1] → 159
@@ -790,7 +824,16 @@ Draußen begann Porto Azul, seine Toten zu zählen. Lina Park stand auf der List
 
 Die Linie zog weiter zum Hafen. Mara trug zwei getrennte Entscheidungen mit sich: Erst Lina erlösen, dann über ihren Cube entscheiden; die Kapsel lag bei June. Recht haben war billig, wenn andere den Preis zahlten, und Sela hatte recht gehabt und trotzdem geholfen. Eine fehlende Unterschrift konnte ehrlicher sein als eine schnelle, und morgen würde im fensterlosen Raum Tomas' Name neben Denis' Akte auf dem Tisch liegen.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Wahrheit auf Papier sichert, bevor Ibarra die Akte schließt. Vorteile: sein Buch (+3), Selas Kopie (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Information gesichert. Misslungen: Alarmstufe +1, jemand bemerkt den Zugriff. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Schreibt Denis alles auf, bevor Ibarra die Akte schließt?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast das Notizbuch von Denis.
+Vorteil: Du hast Selas Kopie.
+Geschafft: Die Wahrheit steht auf Papier.
+Nicht geschafft: Jemand bemerkt den Zugriff.
+Eintrag geschafft: Info+1
+```
 
 **[1]** Mara geht zu June und bleibt, bis die Kapsel warm ist von Händen, nicht von Akten. [Beziehung: June +1] → 162
 **[2]** Mara geht zu Tomas und sagt die Wahrheit, auch die Leine. [Beziehung: Tomas +1] → 163

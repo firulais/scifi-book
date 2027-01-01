@@ -1,8 +1,24 @@
-# Band 5: The Licence — Akt 2: Die Garde
+# Akt 2: Die Garde
 
-*ALEPH-Track: Sela Armitage, Special Situations Section. Abschnitte 57–112. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Erwachsenenbuch (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text. Gewürfelt wird W20 ≤ WIP der Figur (Sela: WIP 14); jeder Vorteil gibt +3, höchstens +6, je Alarmstufe über 1 gilt −3. An jedem Entscheidungsabschnitt wählst du einen von fünf Wegen; die erste Wahl ist der Haupttrack. Alle fünf führen zum nächsten Entscheidungsabschnitt, aber nicht mit demselben Zustand.*
+Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, eine Spezialeinheit der künstlichen Intelligenz ALEPH. Akt 2 umfasst die Abschnitte 57 bis 112.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 14 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 17 oder weniger.
 
 ## 57
 
@@ -100,7 +116,7 @@ Sela stand im Schatten, Milo mit Deckgeschichte, Kian auf Dach, Prisha mit Werte
 
 „Zehn Minuten, bevor Kamera Geschichte schreibt“, sagte Milo. Sela musste wählen, wie sie Elian aus Schlange holte, ohne ihn zu erschrecken.
 
-**[1]** Kian Beobachter markieren und Elian durch die Menge führen. [Mission: Zeugenrettung, WIP-Wurf; Information: Makler] → 64
+**[1]** Kian Beobachter markieren und Elian durch die Menge führen. [Mission: Zeugenrettung; Information: Makler] → 64
 **[2]** Milo als Deva offiziell auftreten und Kamera mit Gesicht füttern. [Ruf: Deeskalation; Beziehung: Milo] → 65
 **[3]** Prisha Elian als Patienten tarnen und Herz beruhigen. [Menschen zuerst; Information: Spur verwischt] → 66
 **[4]** DAK-7 Ablenkung spielen lassen, sanfte Hände, harte Tür. [Alarm: steigt; Beziehung: DAK-7] → 67
@@ -110,7 +126,15 @@ Sela stand im Schatten, Milo mit Deckgeschichte, Kian auf Dach, Prisha mit Werte
 
 Kian markierte Beobachter, Fluchtwege, Kamerawinkel, tote Ecken, wie Naga Kämpfe gewinnen, indem sie entscheiden, wo sie stattfinden und wer sie zuerst sieht. Sela führte Elian durch Menge, Pilger, Techniker, Kind mit Eis, Wasser statt Kaffee, Hand nicht am Arm, nur Nähe als Schutz.
 
-*[Würfel: W20 ≤ WIP (Sela, WIP 14), +3 für Kians Markierungen, +3, wenn Prisha Elians Herz beruhigt hat, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Beobachter verlieren Spur, Elian erreicht Druckerei, Alarm sinkt. Misserfolg: Kamera fängt Gesicht, Alarm +1, Milo muss Deckgeschichte opfern — aber Elian lebt und Liste bleibt Papier. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Hängt ihr die Beobachter ab?
+Wer: Sela
+Zahl: 14
+Vorteil: Kian hat die Beobachter markiert.
+Vorteil: Prisha hat Elian beruhigt.
+Geschafft: Elian erreicht unbemerkt die Druckerei.
+Nicht geschafft: Eine Kamera filmt sein Gesicht.
+```
 
 „Sie sind nicht Kirche“, sagte Elian. „Nicht PanO?“
 
@@ -192,7 +216,7 @@ Elian legte die Liste auf den Tisch. Namen von Cubes, Angehörige, Zahlungsfähi
 
 Draußen stoppte ein Fahrzeug zu leise. Kian meldete: „Besuch. Nicht Pilger.“
 
-**[1]** Elian durch den Druckereikeller hinausbringen, Dakini hält die Tür. [Mission: Zeugenrettung, WIP-Wurf] → 70
+**[1]** Elian durch den Druckereikeller hinausbringen, Dakini hält die Tür. [Mission: Zeugenrettung] → 70
 **[2]** Milo als Deva offiziell verhandeln lassen und Zeit kaufen. [Beziehung: Milo; Alarm +1] → 71
 **[3]** Prisha Elians Daten löschen und ihn als Patienten tarnen. [Information: Spur verwischt; Schuld] → 72
 **[4]** Kian das Fahrzeug draußen markieren und Fluchtwege sichern. [Information: Fahrzeug; Alarm +1] → 73
@@ -202,7 +226,14 @@ Draußen stoppte ein Fahrzeug zu leise. Kian meldete: „Besuch. Nicht Pilger.�
 
 DAK-7 stellte sich in die Tür, nicht groß, aber endgültig. „Bitte gehen Sie weiter“, sagte die Remote freundlich. „Hier wird nur Papier gerettet.“ Sela führte Elian durch den Keller, vorbei an Farbtonnen und alten Plakaten, während Kian oben Schatten zählte. Elian stolperte über seine eigene Angst und hielt die Liste an die Brust, als wäre sie ein Kind.
 
-*[WIP-Wurf: Sela, Zeugenrettung. Vorteil +3, wenn Kian in Abschnitt 59 die Beobachter markiert hat. Erfolg: Der Kellerweg bleibt unbemerkt, Alarm sinkt. Misserfolg: Ein Sensor singt, Alarmstufe +1 und Prisha muss Elians Herz mit Medikamenten beruhigen. Der Weg bleibt derselbe; nur der Preis ändert sich.]*
+```wurf
+Frage: Bleibt der Weg durch den Keller unbemerkt?
+Wer: Sela
+Zahl: 14
+Vorteil: Kian hat die Beobachter markiert.
+Geschafft: Niemand bemerkt euch.
+Nicht geschafft: Ein Sensor schlägt an.
+```
 
 Oben klopfte es, höflich und falsch. Milo antwortete durch die Tür mit Deva-Ruhe: „Hier ist nur eine Druckerei für Pilgerzettel.“ Eine Stimme draußen sagte: „Wir suchen einen Prüfer, der krank ist.“ DAK-7 antwortete: „Alle hier sind krank vor Sorge. Kommen Sie morgen wieder.“ Elian lachte im Keller, hysterisch und lebendig. Sela legte ihm eine Hand auf den Rücken. „Atmen. Namen bleiben stehen, auch Ihrer.“
 
@@ -442,7 +473,7 @@ Elian öffnete den Umschlag. „Ich sage aus“, sagte er. „Nicht für ALEPH. 
 
 Dann kam Milos Nachricht: Ein zweiter Zeuge war verschwunden, eine Archivarin namens Petra Halloran, zuletzt gesehen am Dienstgang des Lizenzarchivs.
 
-**[1]** Petra sofort suchen, bevor die Spur kalt wird. [Mission: Rettung, WIP-Wurf; Alarm +1] → 88
+**[1]** Petra sofort suchen, bevor die Spur kalt wird. [Mission: Rettung; Alarm +1] → 88
 **[2]** Elians Aussage zuerst sichern und Petra über Kian beobachten lassen. [Information: Aussage; Zeitverlust] → 89
 **[3]** Mara indirekt warnen, dass Zeugen verschwinden. [Beziehung: Mara; Ruf: SSS] → 90
 **[4]** Ana Ruiz suchen und ihre Kinder als Namen schützen. [Beziehung: Ana; Information: Petra] → 91
@@ -452,7 +483,15 @@ Dann kam Milos Nachricht: Ein zweiter Zeuge war verschwunden, eine Archivarin na
 
 Petra Halloran hatte ihren Mantel im Archiv gelassen, ihre Tasche bei einer Kollegin und ihren Namen in einer Dienstliste, die jemand nachträglich geglättet hatte. Kian fand die Spur am Dienstgang: ein Besucherband, ein Kratzer an der Tür, ein Geruch nach Reinigungsmittel, der zu frisch war. Sela folgte, Prisha mit Notfallkoffer, DAK-7 als Schatten, der sich Mühe gab, klein zu wirken.
 
-*[WIP-Wurf: Kian, Spur lesen. Vorteil +3, wenn Elian in Abschnitt 87 zur Aussage bereit war und seine Liste die Dienstzeiten erklärt. Erfolg: Petra wird lebend in einem Wartungsraum gefunden, Information steigt. Misserfolg: Die Spur führt zu einem leeren Raum, Alarmstufe +1 und Petra bleibt verschwunden, aber ihre Notiz wird gefunden. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Liest Kian die Spur richtig?
+Wer: Kian
+Zahl: 14
+Vorteil: Elian ist zur Aussage bereit.
+Geschafft: Ihr findet Petra lebend.
+Nicht geschafft: Der Raum ist leer. Ihr findet nur ihre Notiz.
+Eintrag geschafft: Info+1
+```
 
 Der Wartungsraum war leer bis auf einen Stuhl, ein Glas Wasser und eine Notiz in Petras Handschrift: „Nicht kaufen lassen. Namen sind keine Ware.“ Elian, über Funk zugeschaltet, atmete hörbar. „Das ist Petra. Sie schreibt wie ein Stempel, aber meint es wie ein Gebet.“ Sela faltete die Notiz sorgfältig. Entweder war Petra geflohen und hatte ein Zeichen hinterlassen, oder jemand wollte, dass sie gefunden wurde, ohne gefunden zu werden.
 
@@ -520,7 +559,7 @@ Prisha prüfte Anas Hände, Kian die Fenster, Milo die Geschichte. DAK-7 stand b
 
 Sela nahm den Schlüssel. „Sie sind jetzt auch Zeugin, Ana.“ Ana nickte und weinte nicht. „Dann retten Sie mich bitte so, dass ich noch Suppe kochen kann. Ich habe Kinder. Namen, wissen Sie.“ Sela wusste. Sie notierte die Namen der Kinder von Hand, wie Elians, wie Linas. ALEPH mochte Muster sammeln. Sela sammelte, wen sie nicht verlieren durfte.
 
-**[1]** Mit Ana und Kian die Kopie aus dem Wartungsraum holen. [Mission: Beweis, WIP-Wurf] → 94
+**[1]** Mit Ana und Kian die Kopie aus dem Wartungsraum holen. [Mission: Beweis] → 94
 **[2]** Ana zuerst in Sicherheit bringen und die Kopie später holen. [Beziehung: Ana; Zeitverlust] → 95
 **[3]** Milo Deckgeschichte für Ana und Kinder bauen, Suppe inklusive. [Ruf: Deeskalation; Beziehung: Milo/Ana] → 96
 **[4]** Prisha Ana versorgen und Elian Aussage medizinisch sichern. [Menschen zuerst; Beziehung: Prisha] → 97
@@ -530,7 +569,15 @@ Sela nahm den Schlüssel. „Sie sind jetzt auch Zeugin, Ana.“ Ana nickte und 
 
 Der Wartungsraum roch nach Öl und kaltem Wasser. Ana zeigte den zweiten Boden, Kian sicherte den Gang, Sela hob die Platte. Darunter lag Petras Kopie in einer wasserdichten Hülle, daneben ein zweites Besucherband und eine Liste von Zeiten, zu denen Kameras gedreht worden waren. Kein Schatz, nur Papier und Beweis, dass Angst organisiert gewesen war.
 
-*[WIP-Wurf: Sela, Beweis sichern. Vorteil +3, wenn Ana in Abschnitt 93 freiwillig sprach. Erfolg: Kopie und Zeiten passen zu Elians Aussage, Information steigt stark. Misserfolg: Ein Alarm meldet den Raum, Alarmstufe +1 und das Team muss durch den Dienstgang fliehen. Der Weg bleibt derselbe; nur der Preis ändert sich.]*
+```wurf
+Frage: Sicherst du den Beweis?
+Wer: Sela
+Zahl: 14
+Vorteil: Ana hat freiwillig gesprochen.
+Geschafft: Die Kopie passt zu Elians Aussage.
+Nicht geschafft: Ein Alarm geht los, und ihr müsst fliehen.
+Eintrag geschafft: Info+2
+```
 
 Ana hielt die Hülle, als wäre sie heiß. „Petra sagte, Papier schreit nicht. Aber es wartet.“ Kian meldete Schritte, dann keine Schritte, dann das Schweigen einer Kamera, die wieder richtig hing. Sela verstand die Botschaft: Jemand ließ sie finden, was gefunden werden sollte, und behielt, was wehtun würde. Trotzdem war die Kopie echt genug, um Elian zu stützen und Ana zu gefährden.
 
@@ -596,7 +643,7 @@ Elian, der zugehört hatte, sagte: „Ich habe Angst.“ Sela nickte. „Gut. An
 
 Unten stoppte ein Fahrzeug zu leise vor der Bäckerei. Kian meldete vom Fenster: „Offiziell, zu glatte Stempel, Kamera läuft schon. Sie wollen Elian zur Befragung bringen, bevor Anhörung Zeugen hört.“ Ana hielt Elians Hand, Prisha stand auf, Milo ordnete Papiere wie Waffen, Dakini wischte Mehl von den Händen und wurde wieder Kampf-Remote mit eigener Stimme. Sela musste die Zeugen so vorbereiten, dass ein Befehl an Namen scheiterte, nicht an Schüssen.
 
-**[1]** Elian und Ana Aussagen ordnen, Samuel und Lina zuerst. [Mission: Aussagen, WIP-Wurf; Information: Zeugen] → 100
+**[1]** Elian und Ana Aussagen ordnen, Samuel und Lina zuerst. [Mission: Aussagen; Information: Zeugen] → 100
 **[2]** Milo Bericht schreiben lassen, ALEPH genug, Menschen mehr. [Ruf: ALEPH −; Beziehung: Milo] → 101
 **[3]** Prisha Elian und Ana beruhigen, bevor Fahrzeug kommt. [Menschen zuerst; Beziehung: Prisha] → 102
 **[4]** Kian Straße und Fahrzeug markieren, Besucherband als Beweis. [Information: Fahrzeug; Alarm +1] → 103
@@ -606,7 +653,15 @@ Unten stoppte ein Fahrzeug zu leise vor der Bäckerei. Kian meldete vom Fenster:
 
 Sela ordnete Aussagen auf Tisch über Bäckerei, Elian, Petra Kopie, Ana Namen, Samuel und Lina zuerst, dann Elena, Mira, June, Denis, Mara, Zeugen statt Deutung. Milo ordnete, Prisha versorgte, Kian Fenster, Dakini faltete Teig und Beweise mit gleicher Vorsicht.
 
-*[Würfel: W20 ≤ WIP (Sela, WIP 14), +3 für Elians gesicherte Aussage, +3, wenn Ana freiwillig sprach und Kinder als Namen geschützt wurden, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Aussagen passen, Anhörung wird hässlich für Makler, nicht für Zeugen. Misserfolg: Eine Zeit fehlt, Alarm +1, offizielles Fahrzeug kommt früher — aber niemand wird anonym genommen. Der Weg bleibt derselbe.]*
+```wurf
+Frage: Passen die Aussagen zusammen?
+Wer: Sela
+Zahl: 14
+Vorteil: Elians Aussage ist gesichert.
+Vorteil: Ana hat freiwillig gesprochen.
+Geschafft: Alles passt zusammen.
+Nicht geschafft: Eine Uhrzeit fehlt, und ein Dienstwagen kommt früher.
+```
 
 „Anhörung wird hässlich“, sagte Milo. „Makler, Kirche, Garde, ALEPH, jeder Deutung, keiner Schuld.“
 
@@ -684,7 +739,17 @@ Männer zögerten, gingen vertagt. Nacht musste verteilt werden.
 
 Der Angriff kam nicht mit Schüssen, sondern mit einem offiziellen Fahrzeug und einem Befehl, Elian zur Befragung zu bringen. Zu glatte Stempel, zu ruhige Männer, eine Kamera, die schon lief. Sela trat vor die Bäckerei, Milo neben ihr, Prisha mit Ana und Elian im Hintergrund, Kian unsichtbar, DAK-7 mit Mehl an den Händen und einer Stimme wie ein geschlossener Riegel. „Namen“, sagte Sela. „Ihre zuerst.“
 
-*[WIP-Wurf: Sela und Milo, Zeugen halten. Vorteil +3 für Elians gesicherte Aussage, +3, wenn Ana in Abschnitt 95 zuerst in Sicherheit gebracht wurde; höchstens +6, je Alarmstufe über 1 −3. Erfolg: Die Männer ziehen ab, Ruf der SSS steigt und die Zeugen bleiben frei. Misserfolg: Ein Zeuge wird markiert, Verletzung oder Schuld steigt, aber niemand wird mitgenommen. Nur die Lage ändert sich.]*
+```wurf
+Frage: Ziehen die Männer ab?
+Wer: Sela
+Zahl: 14
+Vorteil: Elians Aussage ist gesichert.
+Vorteil: Ana wurde zuerst in Sicherheit gebracht.
+Geschafft: Die Zeugen bleiben frei, und man achtet dich mehr.
+Nicht geschafft: Ein Zeuge wird markiert, und Sela wird am Arm verletzt.
+Eintrag geschafft: Ruf:ALEPH SSS+1
+Eintrag nicht geschafft: Verl:Sela,Arm
+```
 
 Die Männer zögerten. Offiziell zu wirken war leicht, solange niemand nach Namen fragte. Milo lächelte sein Deva-Lächeln. „Ich bezeuge gern, dass Sie hier waren. Mit Zeit, Fahrzeug und Gesichtern.“ Kian ließ von einem Dach ein Besucherband fallen, frisch und ohne Namen, genau vor ihre Füße. Einer der Männer sah es an, als hätte Papier ihn gebissen. Sie gingen, nicht besiegt, nur vertagt, wie Makler es taten, wenn Zeugen zu viele wurden.
 

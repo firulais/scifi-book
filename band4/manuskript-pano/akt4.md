@@ -1,8 +1,24 @@
 # Akt 4: Unterschrift
 
-*Band 4 — No Orders, PanO-Track. Ein deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte. Nur für Erwachsene (18+).*
+**Worum geht es?**
 
-*Würfelregel: Nur an Kipppunkten wird ein W20 geworfen. Er verändert die Missionslage — Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld oder Beziehung — nie direkt den Weg durch den Text und nie eine moralische Entscheidung. Gewürfelt wird W20 ≤ WIP der Figur (Mara 12, Denis 12, Lina 12, Sela 13); jeder Vorteil gibt +3, höchstens +6. Die Alarmstufe beginnt bei 1 (ruhig); je Alarmstufe über 1 gilt −3.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 169
 
@@ -130,7 +146,7 @@ Mara dachte an Linas Hand. An June, die eine Kapsel hielt. An Tomas, der nicht g
 
 Die Frage war nicht mehr, ob sie kündigte. Die Frage war: Wie kündigt sie?
 
-*Kein Würfel entscheidet hier. Kein W20, kein Vorteil, keine Alarmstufe verändert diese Entscheidung. Der Würfel verändert nur die Missionslage — nie eine moralische Entscheidung und nie den Weg durch den Text.*
+*Hier wird nicht gewürfelt. Diese Entscheidung triffst du allein.*
 
 **[1]** Wie kündigt sie? Sie unterschreibt zuerst, um Tomas und Denis zu schützen — und widerruft dann und kündigt. [Schuld: Mara; Beziehung: Denis] → 176
 **[2]** Wie kündigt sie? Offen, sofort und ohne großen Satz. [Zählmarke: offene Kündigung] → 177
@@ -257,7 +273,7 @@ Ibarra sah zu, wie Mara in Zivilkleidung dastand, zu dünn für den kalten Raum.
 Draußen wartete June Park. Jemand hatte ihr gesagt, dass es eine Nachricht gab. Niemand hatte ihr gesagt, welche. Und über Porto Azul begannen Sirenen, weil der Preis nie allein kam, sondern mit Alarm.
 
 **[1]** Mara gibt den Dienstausweis ab und hält Linas Halstuch fest. [Schuld: offen; Beziehung: June] → 182
-**[2]** Mara steigt aus der verriegelten Rüstung und lernt, kleiner zu sein. [Verletzung: Stolz; Ruf −1] → 183
+**[2]** Mara steigt aus der verriegelten Rüstung und lernt, kleiner zu sein. [Ruf −1] → 183
 **[3]** Mara geht zu June draußen und erzählt die Wahrheit, ohne Aktenversion. [Beziehung: June +1] → 184
 **[4]** Mara liest Selins Nachricht über Tomas und entscheidet, nicht zu lügen. [Beziehung: Tomas; Schuld: Mara] → 185
 **[5]** Mara sieht Denis' roten Ausweis und schützt ihn, indem sie Verantwortung trägt. [Beziehung: Denis +1] → 186
@@ -354,7 +370,16 @@ Sie durfte nicht befehlen. Nicht rechtlich, nicht moralisch, nicht als Gewohnhei
 
 Er nickte, bleich und wütend und bereit. „Dann bleib aus meiner Befehlskette, Mara. Und bleib am Leben.“
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob die erste Linie hält, ohne Mara als Lieutenant. Vorteile: Denis' Kameras (+3), vorbereitete Tür (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält. Misslungen: Alarmstufe +1, Linie weicht zurück. Der Würfel entscheidet nicht über Maras Kündigung — nur über die Lage.*
+```wurf
+Frage: Hält die erste Linie ohne Mara?
+Wer: Denis
+Zahl: 12
+Vorteil: Denis hat die Kameras.
+Vorteil: Die Tür ist vorbereitet.
+Geschafft: Die Linie hält.
+Nicht geschafft: Die Linie weicht zurück.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara sagt Denis: Dein Team — und tritt aus der Befehlskette. [Beziehung: Denis +1] → 188
 **[2]** Mara ruft als Zivilistin eine Warnung, ohne zu befehlen. [Ruf +1; Schuld: offen] → 189
@@ -458,7 +483,16 @@ Der junge Soldat sah an ihr vorbei zu Denis. Mara trat einen Schritt zurück und
 
 Denis hörte es und gab den Befehl, den sie gegeben hätte, nur mit seiner eigenen Stimme. Das Team bewegte sich. Die Linie hielt oder wich bis zur Klinikwand zurück, Schritt für Schritt, und Denis gab harte, richtige Entscheidungen, die er sich nie verzeihen und nie bereuen würde.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Evakuierungslinie ohne Mara als Lieutenant hält. Vorteile: Kameras (+3), vorbereitete Tür (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Klinik bleibt offen. Misslungen: Alarmstufe +1, Linie weicht bis zur Wand zurück. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Hält Denis die Räumung ohne Mara?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast die Kameras.
+Vorteil: Die Tür ist vorbereitet.
+Geschafft: Die Klinik bleibt offen.
+Nicht geschafft: Die Linie weicht bis zur Wand zurück.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara ruft eine Warnung zur Tür, ohne zu befehlen. [Ruf +1] → 194
 **[2]** Mara hilft Selin, Verwundete durch die Tür zu tragen. [Zählmarke: gerettete Zivilisten] → 195
@@ -746,7 +780,16 @@ Morgen würde Porto Azul wieder angegriffen werden, oder die Evakuierung würde 
 
 Sie stand auf, wusch sich das Gesicht und zog Zivilkleidung an, die nach Rauch roch.
 
-*Kipppunkt — Denis (WIP 12): Wirf W20 ≤ 12, ob Denis die Linie in der Nacht hält, ohne Mara als Lieutenant. Vorteile: Kameras (+3), Namen der Leute (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Linie hält. Misslungen: Alarmstufe +1, Linie weicht zurück. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Hält Denis die Linie durch die Nacht?
+Wer: Denis
+Zahl: 12
+Vorteil: Du hast die Kameras.
+Vorteil: Du kennst die Namen deiner Leute.
+Geschafft: Die Linie hält.
+Nicht geschafft: Die Linie weicht zurück.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara schläft in Selins Zimmer und lernt, Gast zu sein statt Lieutenant. [Beziehung: Selin] → 212
 **[2]** Mara hört Denis zählen und bleibt aus seiner Befehlskette. [Beziehung: Denis +1] → 213
@@ -838,7 +881,16 @@ Denis zählte seine Leute. June hielt Linas Halstuch und eine Kapsel. Tomas wart
 
 Der Endkampf kam, oder die Evakuierung eskalierte, oder beides. ALEPH würde helfen und politische Folgen ernten. Mara würde als Zivilistin dabeistehen und lernen, was eine Stimme ohne Rang wert war.
 
-*Kipppunkt — Sela (WIP 13): Wirf W20 ≤ 13, ob Sela die Linie und die Zeugen sichert, bevor der Endkampf beginnt. Vorteile: Milos Satz (+3), Denis' Namen (+3), höchstens +6; je Alarmstufe über 1 −3. Gelungen: Zeit +1, Zeugen gesichert. Misslungen: Alarmstufe +1, Politik frisst Wahrheit. Der Weg bleibt derselbe — die Lage nicht.*
+```wurf
+Frage: Sicherst du die Linie und die Zeugen vor dem letzten Kampf?
+Wer: Sela
+Zahl: 13
+Vorteil: Milo hat dich bestärkt.
+Vorteil: Denis hat die Namen.
+Geschafft: Die Zeugen sind sicher.
+Nicht geschafft: Die Politik verdrängt die Wahrheit.
+Eintrag geschafft: Zeit+1
+```
 
 **[1]** Mara geht zu Denis und sagt: Dein Team — und bleibt Freundin statt Vorgesetzte. [Beziehung: Denis +1] → 218
 **[2]** Mara geht zu June und streitet ohne Macht um Linas Möglichkeit. [Beziehung: June +1] → 219

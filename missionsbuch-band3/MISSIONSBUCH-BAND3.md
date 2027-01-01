@@ -10,7 +10,7 @@ Dieses Missionsbuch gehört zum Roman *Two Lieutenants*. Mara Voss bekommt eine 
 
 Ohne Roman spielbar; mit Roman weißt du, warum Elena Quintana in der Küche mehr Macht hat als mancher Lieutenant, warum Ruth Kaminski allein in Gruppe 3 steht, warum Anselm Vogt wartet, statt zu schießen — und wer die fünfzehnte Person ist.
 
-**Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: Vorteile, Alarmstufen, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Das gilt doppelt auf engem Schiff, wo Korridore, Kinder und eine Kapelle jede Balance kippen können. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt sie an euren Tisch an, notiert es auf dem Zustandsblatt und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Liste mit zwei Lieutenants als legal.
+**Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: Vorteile, Alarmstufen, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Das gilt doppelt auf engem Schiff, wo Korridore, Kinder und eine Kapelle jede Balance kippen können. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt sie an euren Tisch an, notiert es auf dem Spielstand und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Liste mit zwei Lieutenants als legal.
 
 ## So wird eine Mission gespielt
 
@@ -31,7 +31,7 @@ Eigene Worte, keine Regeltext-Kopie:
 - **Objective Points statt Vernichtung.** Wer mehr Ziele erreicht, gewinnt. Alle Gegner ausschalten und trotzdem verlieren ist möglich — wenn die Liste, der Datenkern oder ein Name weg ist. Auf einem Schiff mit Kindern an Bord ist Vernichtung ohnehin kein Sieg, sondern ein Bericht, den jemand schreiben muss.
 - **Classified Objectives.** Jede Seite **wählt** geheim genau ein Zusatzziel — eigenes oder Alternativ, nie beide —, 1 Punkt, Aufdeckung am Ende, zählt in der Kampagnenwertung mit. Jede Zeile der Classified-Tabelle nennt Handlung und prüfbare Erfüllung; ein Alternativ ohne Handlung gibt es nicht.
 - **Specialist Troops.** Nur Spezialisten bedienen Konsolen, Listen, Datenkerne, Audit-Depots und medizinische Behälter sicher: Hacker, Ingenieure, Ärzte, Beobachter. Fehlt er, schließt sich der Weg. Elena ist Spezialistin ohne Rang: Küche und Sanitätsdienst zählen hier mehr als Dienstgrade.
-- **CivEvac.** Zivilisten herausbringen statt beschießen; eine Kontaktfigur begleitet maximal zwei. Zivilist als Schild = Rufverlust, ins Zustandsblatt eintragen. **Kinder geben keine Punkte** (siehe „Das Schiff als Regel“): Kein Primär-, Sekundär- oder Classified-Ziel dieses Buchs wird durch Kinder erfüllt. An Bord leben Familien, Kinder, eine alte Mutter, eine Köchin ohne Rang. Sie haben Rechte, Preise und Gedächtnis — und sie kennen jeden Korridor besser als ihr.
+- **CivEvac.** Zivilisten herausbringen statt beschießen; eine Kontaktfigur begleitet maximal zwei. Zivilist als Schild = Rufverlust, in den Spielstand eintragen. **Kinder geben keine Punkte** (siehe „Das Schiff als Regel“): Kein Primär-, Sekundär- oder Classified-Ziel dieses Buchs wird durch Kinder erfüllt. An Bord leben Familien, Kinder, eine alte Mutter, eine Köchin ohne Rang. Sie haben Rechte, Preise und Gedächtnis — und sie kennen jeden Korridor besser als ihr.
 - **CASEVAC.** Verletzte und medizinische Behälter zum Abholpunkt bringen. Kein Gepäck: ein Leben mit Namen, oft ohne Silk-Überfluss, manchmal mit einem Knie, das nicht mehr trägt.
 - **Designated Target.** Benannte Person erreichen, markieren, befragen oder schützen — fast nie ein Abschuss. Ein Mensch, der etwas weiß: ein verschwundener Quartiermeister, eine Köchin, ein Auditor, der nur als Stimme existiert.
 - **Resilience Operations.** Wasser, Energie, Funk, Kühlung, Lebenserhaltung über Runden halten, reparieren oder sabotieren; am Rundenende zählt Kontrolle und Funktion. Auf einem Schiff ist Lebenserhaltung keine Dekoration. Wer sie abschaltet, um zu gewinnen, hat gegen alle an Bord gespielt.
@@ -42,17 +42,40 @@ Hausregeln, die Roman und Tisch verbinden; sie ersetzen keine offiziellen Regeln
 
 ### Romanentscheidungen als Setting
 
-Vor jeder Mission bis zu drei Notizen je Spieler: **Gespräch angenommen** (Information zählt als Vorteil für einen passenden WIP-Wurf), **Treffen wahrgenommen** (eine Figur mehr: Spezialist, helfender Zivilist oder schuldiger Auto-Player), **Schuld offen** (Auto-Player darf einmal verzögern, verteuern oder verraten, aber sichtbar).
+**Vom Roman in die Mission**
 
-Im Roman beeinflusst der Würfel nur die Missionslage, nie direkt die Textverzweigung. Am Tisch umgekehrt: Der Ausgang verändert den Roman, kein Wurf löscht eine Figur. Menschen sterben mit Namen oder gar nicht.
+Alles, was in deinem Roman-Akt passiert ist, gilt in der Mission danach. Jede Seite bringt mit, was in ihrem eigenen Roman passiert ist. Auf der Webseite steht die Liste in deinem Spielstand.
+
+| Im Roman | In der Mission |
+|---|---|
+| Alarm 1 bis 3 (bei den Shasvastii: Druck der EI) | Du beginnst genau mit diesem Stand |
+| Fuß oder Bein verletzt | Bewegung −1 |
+| Arm, Hand oder Schulter verletzt | Schießen −1 |
+| Kopf verletzt oder Schock | Willenskraft −1 |
+| Rumpf verletzt | Körper −1 |
+| Schwer verletzt | −2 statt −1 |
+| Zeit gewonnen oder verloren | In Runde 1 ein Befehl mehr oder weniger |
+| Information | Einmal je Mission bei einem Wurf 3 dazuzählen |
+| Schuld | Der Auto-Player verzögert einmal eine Aktion |
+| Beziehung 2 oder mehr mit einer Person | Einmal je Mission einen misslungenen Wurf wiederholen |
+| Ruf 2 oder mehr | Der Auto-Player handelt erst ab Runde 2 |
+| Ruf −2 oder weniger | Der Auto-Player darf einmal zusätzlich handeln |
+| Verlorener Name | Die Wiederholung aus „Beziehung“ entfällt |
+| Tarnung 3 (Shasvastii) | Eine Figur beginnt getarnt |
+
+Je Figur gilt höchstens ein Abzug, je Team höchstens zwei. Alles gilt nur für die nächste Mission.
+
+**Ein Alarm für alles:** Er beginnt am Anfang des Buchs bei 1 und läuft durch Roman, Mission und nächsten Akt. Am Tisch gilt dieselbe Regel wie im Buch: Gelingt ein Wurf, sinkt der Alarm um 1, sonst steigt er um 1. Er bleibt zwischen 1 und 3.
+
+Am Tisch gilt: Der Ausgang verändert den Roman, kein Wurf löscht eine Figur. Menschen sterben mit Namen oder gar nicht.
 
 ### Die eine Probe
 
-An Kipppunkten würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Es gibt keine festen Erschwernisse oder Erleichterungen an einzelnen Zielen. Jeder passende Vorteil gibt **+3 auf den WIP-Wert, höchstens +6**; je Alarmstufe über 1 gilt **−3**. **Jede Mission startet mit Alarmstufe 1, Maximum ist 3** (Alarm 2 = −3, Alarm 3 = −6 auf den WIP-Wert); Alarm sinkt während einer Mission nicht unter 1. Misslungen: Der erste Fehlschlag je Team und Mission gibt Alarm +1 (Maximum 3), dazu Zeitverlust oder neue Schuld nach der Tabelle „Am Tisch“. Weitere Auslöser stehen bei „Das Schiff als Regel“. Ohne Würfel: einigen und Preis eintragen; er steht bei jeder Mission.
+An Kipppunkten würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Es gibt keine festen Erschwernisse oder Erleichterungen an einzelnen Zielen. Jeder passende Vorteil gibt **+3 auf den WIP-Wert, höchstens +6**; je Alarmstufe über 1 gilt **−3**. **Jede Mission startet mit dem Alarm aus dem Roman (ohne Roman: 1), Maximum ist 3** (Alarm 2 = −3, Alarm 3 = −6 auf den WIP-Wert); Ein gelungener Wurf senkt den Alarm um 1, nicht unter 1. Misslungen: Jeder Fehlschlag gibt Alarm +1, jeder Erfolg −1 (Maximum 3), dazu Zeitverlust oder neue Schuld nach der Tabelle „Am Tisch“. Weitere Auslöser stehen bei „Das Schiff als Regel“. Ohne Würfel: einigen und Preis eintragen; er steht bei jeder Mission.
 
 ### Zustandstransfer
 
-Nach jeder Mission eintragen: **Alarmstufe 1–3** (Endstand notieren; die nächste Mission startet trotzdem wieder bei 1, Maximum 3), **Ruf je Fraktion** (PanOceania, Nomads — Bakunin, Corregidor und Tunguska getrennt, wenn ihr wollt —, O-12), **Schulden und Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Yara–Noa, Lucia–Bruno, Miriam–Tobias, Rafael–Vera, Elena–Mario), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
+Nach jeder Mission eintragen: **Alarmstufe 1–3** (Endstand notieren; die nächste Mission beginnt mit diesem Stand), **Ruf je Fraktion** (PanOceania, Nomads — Bakunin, Corregidor und Tunguska getrennt, wenn ihr wollt —, O-12), **Schulden und Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Yara–Noa, Lucia–Bruno, Miriam–Tobias, Rafael–Vera, Elena–Mario), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
 
 ### Briefing beider Seiten und Intrigen
 
@@ -63,10 +86,10 @@ Jede Mission beginnt mit zwei Briefings: eines für Mara und die Gäste, eines f
 Die *La Vuelta* ist kein Spielfeld mit Wänden, sie ist ein Zuhause mit Waffen im Schrank. Hausregeln für alle fünf Missionen:
 
 - **Kinder an Bord — keine Punkte.** Die Kinder heißen **Nina** (elf, Tochter von Lucia Ferrer und Bruno Salas), **Alba** (zehn, Tochter von Carmen Ruiz) und **Noa** (bei Yara Solano); dazu die anderen Schiffskinder. Stellt Nina, Alba und Noa als Zivilisten-Figuren mit Namensschild bei ihren Eltern beziehungsweise bei Elena — sie sind niemals Ziel, Schild oder Druckmittel und werden nie beschossen, gehackt oder im Nahkampf angegriffen. **Kinder geben keine Punkte:** Kein Primär-, Sekundär- oder Classified-Ziel wird durch ein Kind, durch CivEvac eines Kindes oder durch bloßes Unversehrtbleiben eines Kindes erfüllt; die früheren Kinder-Sekundärziele sind in jeder Mission durch ein anderes Sekundärziel ersetzt. Kinder dürfen nur mit Eltern, Elena oder Yara bewegt werden (CivEvac-Regel, maximal zwei je Kontaktfigur). Wer in ihrer Nähe (innerhalb von 4 Zoll) schießt oder ein Kind gefährdet, trägt **Alarm +1 (Maximum 3)**, Rufverlust und Belastung ein, auch wenn er trifft; wer ein Kind verletzt, verliert zusätzlich das Classified dieser Mission. Wer sie in Sicherheit bringt, bekommt dafür keine Punkte — das ist der Punkt.
-- **Waffen der Gäste im Schrank (Mission 1 bis 3).** Mara Voss, Denis Adeyemi, Lina Park und Yara Solano sind Gäste: Ihre Fernkampfwaffen liegen zu Beginn von Mission 1, 2 und 3 im **Waffen-Schrank** (Marker an der Karte, Süd beziehungsweise an der Schleuse). Unbewaffnet heißt: keine Fernkampfangriffe und kein Rückschuss in der ARO; Ausweichen, Bewegen, Aktionen und Nahkampf bleiben möglich. Elena Quintana trägt nie eine Waffe. Eine Gäste-Figur in Basenkontakt mit dem Schrank holt mit einer **kurzen Aktion „Waffe entnehmen“** ihre Waffe; ab dann gilt sie als bewaffnet. Mit Erlaubnis — Elena, Solana Reyes, Lucia Ferrer oder Tobias Rehn in Sichtlinie und nicht bewusstlos — kostet das nichts außer der Aktion. Ohne Erlaubnis: **Alarm +1 (Maximum 3)**, Rufverlust bei den Nomads, Eintrag ins Zustandsblatt. Jede Mission 1 bis 3 beginnt wieder mit Waffen im Schrank, auch in der Kampagne: Solana besteht darauf, und sie hat die Schlüssel. Ab Mission 4, wenn das Audit-Team an Bord ist, tragen die Gäste ihre Waffen; der Schrank ist dann nur noch Gelände und Zielmarker, wo die Mission ihn nennt. Die vierzehn der Liste tragen ihre Waffen wie in eurer Liste — aber wer in Messe oder Küche zuerst eine Waffe hebt, bricht die Küchenregel unten.
-- **Türen.** Alle Türen starten **geschlossen**; eine geschlossene Tür blockiert Bewegung und Sichtlinie. Eine Figur in Basenkontakt öffnet oder schließt eine normale Tür mit einer **kurzen Aktion**, ohne Wurf. **Verschlossene Türen** (Audit-Depot, Quartiere/Kabinen, Andockschleuse, Waffen-Schrank) öffnet nur ein Spezialist mit kurzer Aktion und **WIP-Wurf (W20 ≤ WIP, Vorteile +3, höchstens +6; je Alarmstufe über 1 gilt −3)** oder Elena beziehungsweise Solana mit kurzer Aktion „Schlüssel“ ohne Wurf. Misslungen: Tür bleibt zu, mit neuem Befehl wiederholbar; erster Fehlschlag je Team und Mission **Alarm +1 (Maximum 3)**. **Gewaltsam öffnen** geht immer mit einer kurzen Aktion ohne Wurf, kostet aber **Alarm +1 (Maximum 3)** und Rufverlust, wenn dahinter jemand schläft, isst oder betet — und an Bord schläft, isst oder betet immer jemand. Elena weiß, hinter welcher Tür was ist. Fragt sie, statt zu treten.
+- **Waffen der Gäste im Schrank (Mission 1 bis 3).** Mara Voss, Denis Adeyemi, Lina Park und Yara Solano sind Gäste: Ihre Fernkampfwaffen liegen zu Beginn von Mission 1, 2 und 3 im **Waffen-Schrank** (Marker an der Karte, Süd beziehungsweise an der Schleuse). Unbewaffnet heißt: keine Fernkampfangriffe und kein Rückschuss in der ARO; Ausweichen, Bewegen, Aktionen und Nahkampf bleiben möglich. Elena Quintana trägt nie eine Waffe. Eine Gäste-Figur in Basenkontakt mit dem Schrank holt mit einer **kurzen Aktion „Waffe entnehmen“** ihre Waffe; ab dann gilt sie als bewaffnet. Mit Erlaubnis — Elena, Solana Reyes, Lucia Ferrer oder Tobias Rehn in Sichtlinie und nicht bewusstlos — kostet das nichts außer der Aktion. Ohne Erlaubnis: **Alarm +1 (Maximum 3)**, Rufverlust bei den Nomads, Eintrag in den Spielstand. Jede Mission 1 bis 3 beginnt wieder mit Waffen im Schrank, auch in der Kampagne: Solana besteht darauf, und sie hat die Schlüssel. Ab Mission 4, wenn das Audit-Team an Bord ist, tragen die Gäste ihre Waffen; der Schrank ist dann nur noch Gelände und Zielmarker, wo die Mission ihn nennt. Die vierzehn der Liste tragen ihre Waffen wie in eurer Liste — aber wer in Messe oder Küche zuerst eine Waffe hebt, bricht die Küchenregel unten.
+- **Türen.** Alle Türen starten **geschlossen**; eine geschlossene Tür blockiert Bewegung und Sichtlinie. Eine Figur in Basenkontakt öffnet oder schließt eine normale Tür mit einer **kurzen Aktion**, ohne Wurf. **Verschlossene Türen** (Audit-Depot, Quartiere/Kabinen, Andockschleuse, Waffen-Schrank) öffnet nur ein Spezialist mit kurzer Aktion und **WIP-Wurf (W20 ≤ WIP, Vorteile +3, höchstens +6; je Alarmstufe über 1 gilt −3)** oder Elena beziehungsweise Solana mit kurzer Aktion „Schlüssel“ ohne Wurf. Misslungen: Tür bleibt zu, mit neuem Befehl wiederholbar; jeder Fehlschlag **Alarm +1 (Maximum 3)**. **Gewaltsam öffnen** geht immer mit einer kurzen Aktion ohne Wurf, kostet aber **Alarm +1 (Maximum 3)** und Rufverlust, wenn dahinter jemand schläft, isst oder betet — und an Bord schläft, isst oder betet immer jemand. Elena weiß, hinter welcher Tür was ist. Fragt sie, statt zu treten.
 - **Die Küche ist neutral — Elena, 4 Zoll.** Solange Elena Quintana bei Bewusstsein in Küche oder Messe ist, gilt eine **neutrale Zone von 4 Zoll um Elena**: In diese Zone hinein, aus ihr heraus und in ihr wird nicht geschossen und nicht im Nahkampf angegriffen; Figuren dürfen sie betreten, um zu essen, zu sprechen oder eine Aktion der Mission auszuführen. Wer die Regel bricht: **Alarm +1 (Maximum 3)**, Rufverlust bei allen Nomads und das Classified dieser Mission gilt für die brechende Seite als nicht erfüllt — und den Respekt aller vierzehn verliert er auch, wenn er keines gewählt hatte. Fällt Elena bewusstlos oder verlässt sie Küche und Messe, endet die Zone, bis sie zurück ist. Elena zu beschießen ist ein Angriff auf eine Zivilistin und wird wie ein Angriff auf ein Kind eingetragen, nur ohne die Ausrede, man habe sie nicht gekannt.
-- **Alarm 1 bis 3 — Auslöser.** Jede Mission startet mit **Alarmstufe 1**; **Maximum ist 3**; Alarm sinkt in der Mission nicht unter 1 und wird am Ende ins Zustandsblatt eingetragen (nächste Mission startet wieder bei 1). **Alarm +1 (Maximum 3)** gibt es für: den ersten misslungenen WIP-Wurf je Team und Mission; eine gewaltsam geöffnete Tür; Waffen aus dem Schrank ohne Erlaubnis (Mission 1 bis 3); einen Schuss in Elenas 4-Zoll-Zone, in der Messe oder innerhalb von 4 Zoll um ein Kind; eine falsche Beschuldigung (Informant, Saboteur, Familie); einen Angriff auf eine Auto-Player-Figur oder eine Zivilistin; und die Auslöser, die die Mission bei „Am Tisch“ oder „Auto-Player“ ausdrücklich nennt. Wirkung: je Alarmstufe über 1 **−3 auf jeden WIP-Wert** (Alarm 2 = −3, Alarm 3 = −6); Vorteile geben weiter +3, höchstens +6. Alarm ist kein Punktestand: Er gibt und nimmt keine Zielpunkte, er macht nur jede Probe schwerer und jeden Preis sichtbarer.
+- **Alarm 1 bis 3 — Auslöser.** Jede Mission startet mit dem **Alarm aus dem Roman** (ohne Roman: 1); **Maximum ist 3**; ein gelungener Wurf senkt den Alarm um 1, nicht unter 1; er wird am Ende in den Spielstand eingetragen (die nächste Mission beginnt mit diesem Stand). **Alarm +1 (Maximum 3)** gibt es für: jeden misslungenen Willenskraft-Wurf; eine gewaltsam geöffnete Tür; Waffen aus dem Schrank ohne Erlaubnis (Mission 1 bis 3); einen Schuss in Elenas 4-Zoll-Zone, in der Messe oder innerhalb von 4 Zoll um ein Kind; eine falsche Beschuldigung (Informant, Saboteur, Familie); einen Angriff auf eine Auto-Player-Figur oder eine Zivilistin; und die Auslöser, die die Mission bei „Am Tisch“ oder „Auto-Player“ ausdrücklich nennt. Wirkung: je Alarmstufe über 1 **−3 auf jeden WIP-Wert** (Alarm 2 = −3, Alarm 3 = −6); Vorteile geben weiter +3, höchstens +6. Alarm ist kein Punktestand: Er gibt und nimmt keine Zielpunkte, er macht nur jede Probe schwerer und jeden Preis sichtbarer.
 
 ## Auto-Player: echte Figuren, keine Listenfiguren
 
@@ -74,7 +97,7 @@ Die *La Vuelta* ist kein Spielfeld mit Wänden, sie ist ein Zuhause mit Waffen i
 
 - **Bewegen und handeln:** Am Ende von Runde 1 und am Ende von Runde 2 — nach beiden Spielerzügen, in der Reihenfolge der Tabelle — macht jede Auto-Player-Figur zuerst ihre Tabellen-Aktion (Forderung, Angebot, Scan) und bewegt sich dann bis zu ihrem ersten MOV-Wert auf dem kürzesten sicheren Weg zu ihrem Zielort. Sie betritt dabei keinen Basenkontakt, den die Tabelle nicht verlangt, öffnet Türen mit einer kurzen Aktion wie jede Figur und bleibt stehen, wenn der Weg versperrt ist. In Runde 3 bewegt sie sich nicht mehr; sie bleibt, wo sie ist — und kann dort noch ARO geben, angesprochen oder angegriffen werden.
 - **ARO:** Wie eine normale Figur: Wird sie in Sichtlinie oder Kontrollzone aktiviert, darf sie reagieren. Sie eröffnet von sich aus kein Feuer; ihre ARO ist Ausweichen — oder, wenn sie selbst angegriffen wird, Rückschuss/Nahkampf mit dem Army-Profil (Waffe wie am Modell beziehungsweise in der Army). Marek auf dem Steg darf als ARO nur ausweichen, solange kein Schuss auf das Audit-Team gefallen ist; danach gilt die normale Regel.
-- **Angreifbar:** Beschuss, Nahkampf und Hacking treffen sie nach ihrem Profil. Fällt sie bewusstlos oder tot, entfällt ihre nächste Tabellen-Aktion — aber der Preis steht: **Alarm +1 (Maximum 3), Rufverlust bei Tunguska beziehungsweise O-12, Eintrag ins Zustandsblatt, bei Tod der Name auf die Gedenkliste.** Einen Auto-Player auszuschalten gibt nie Zielpunkte. Bewusstlose können per CASEVAC geborgen werden wie Verletzte.
+- **Angreifbar:** Beschuss, Nahkampf und Hacking treffen sie nach ihrem Profil. Fällt sie bewusstlos oder tot, entfällt ihre nächste Tabellen-Aktion — aber der Preis steht: **Alarm +1 (Maximum 3), Rufverlust bei Tunguska beziehungsweise O-12, Eintrag in den Spielstand, bei Tod der Name auf die Gedenkliste.** Einen Auto-Player auszuschalten gibt nie Zielpunkte. Bewusstlose können per CASEVAC geborgen werden wie Verletzte.
 - **Ansprechen:** Basenkontakt und kurze Aktion „ansprechen“ — kein Wurf, wenn die Tabelle nichts anderes sagt. Angebote werden offen angenommen oder abgelehnt; Annahme und Preis werden sofort eingetragen.
 - **Zivilisten** (Schiffsfamilien, Inés' Mutter, die Kinder Nina, Alba und Noa) sind ebenfalls echte Figuren, keine Marker; Marker zeigen nur noch Namen, Türen, Liste, Kern und Zustände. Kinder sind nie Ziele und geben keine Punkte (siehe „Das Schiff als Regel“).
 
@@ -123,7 +146,7 @@ Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstär
 - **Prüfzeitpunkt:** Wenn nichts anderes steht, wird am Ende von Runde 3 nach der letzten Auto-Player-Wirkung geprüft. „Kontrolliert“ heißt: eigene Figur in Basenkontakt mit dem Ziel/Marker und keine gegnerische Figur in Basenkontakt. „Sicher“ heißt: Figur beziehungsweise Marker in der genannten Zielzone beziehungsweise am genannten Ort und nicht bewusstlos/tot. Ein getragener Marker fällt, wenn die tragende Figur bewusstlos oder tot wird; er kann mit einer kurzen Aktion wieder aufgenommen werden.
 - **Classified exakt:** Jede Seite **wählt** vor dem Aufstellen geheim genau ein Classified aus der Classified-Tabelle der Mission (eigenes oder Alternativ). Erfüllt ist es nur durch die dort genannte Handlung und nach der Spalte „Prüfbar erfüllt, wenn“; aufgedeckt wird erst vor der Punktezählung. Kein nachträgliches Wechseln, kein zweites Classified. Ein Alternativ ohne Handlung steht in keiner Tabelle.
 - **Kinder geben keine Punkte:** Nina, Alba, Noa und die anderen Schiffskinder erfüllen kein Ziel und kein Classified, auch nicht durch CivEvac oder Unversehrtbleiben. Die Briefings erzählen Auftrag und Preis; Punkte gibt es nur nach „Ziele und Zielpunkte“ und „Am Tisch“. Wo ein Briefing Kinder, CivEvac oder bloßes Halten nennt, gilt diese Regel.
-- **Karten:** Die Karten liegen als SVG im Ordner **`svg/`** neben dieser Datei (`svg/mission1-liste.svg` bis `svg/mission5-293-punkte.svg`, dazu `svg/marker.svg` und `svg/zustandsblatt.svg`); die Bildlinks in den Missionen zeigen dorthin. Zielmarker stehen an den Orten der Mission, nicht in einer Aufstellungszone; Türen, Waffen-Schrank und Elenas Küche sind Gelände mit den Regeln oben. Der Alarm-0-Marker aus `svg/marker.svg` wird nicht benutzt: Alarm startet bei 1.
+- **Karten:** Die Karten liegen als SVG im Ordner **`svg/`** neben dieser Datei (`svg/mission1-liste.svg` bis `svg/mission5-293-punkte.svg`, dazu `svg/marker.svg` und `svg/zustandsblatt.svg`); die Bildlinks in den Missionen zeigen dorthin. Zielmarker stehen an den Orten der Mission, nicht in einer Aufstellungszone; Türen, Waffen-Schrank und Elenas Küche sind Gelände mit den Regeln oben. Der Alarm-0-Marker aus `svg/marker.svg` wird nicht benutzt: Der Alarm ist nie kleiner als 1.
 
 ---
 
@@ -187,13 +210,13 @@ Marker: **Listen-Marker** in der Messe (Papier und Datei), **14 Namensmarker** (
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt, wenn |
 |---|---|---|---|---|
-| P1 (3) | Spezialist (Denis, Nulo, Elena oder gleichwertig) am Listen-Marker | kurze Aktion „Liste sichern und lesen“ | WIP (Vorteile je +3, max. +6: Elenas Vertrauen, Denis' Papierbuch, angenommenes Gespräch mit Lucia oder Tobias; je Alarmstufe über 1 −3) | Die Seite, deren Spezialist zuletzt erfolgreich war, kontrolliert den Listen-Marker am Ende von Runde 3. Misslungen: mit neuem Befehl wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| P1 (3) | Spezialist (Denis, Nulo, Elena oder gleichwertig) am Listen-Marker | kurze Aktion „Liste sichern und lesen“ | WIP (Vorteile je +3, max. +6: Elenas Vertrauen, Denis' Papierbuch, angenommenes Gespräch mit Lucia oder Tobias; je Alarmstufe über 1 −3) | Die Seite, deren Spezialist zuletzt erfolgreich war, kontrolliert den Listen-Marker am Ende von Runde 3. Misslungen: mit neuem Befehl wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | P2 (3) | jede Figur bei einem Menschen der Liste oder an der Namens-Tafel | kurze Aktion „Name aussprechen und eintragen“, je Figur höchstens ein Name je Runde | keiner | Eine Seite hat mindestens 10 der 14 Namensmarker beansprucht. Weniger: 0 Punkte für beide. |
-| S1 (2) | Spezialist oder Elena am Küchen-Marker | kurze Aktion „Küche versorgen“ | WIP; Elena ohne Wurf | Die handelnde Seite kontrolliert den Küchen-Marker am Ende von Runde 3. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| S1 (2) | Spezialist oder Elena am Küchen-Marker | kurze Aktion „Küche versorgen“ | WIP; Elena ohne Wurf | Die handelnde Seite kontrolliert den Küchen-Marker am Ende von Runde 3. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | S2 (2) | jede Figur an einem Kabinentür-Marker | kurze Aktion „Tür sichern“ je Marker | keiner (gewaltsames Öffnen: Alarm +1, siehe Türen) | Eine Seite kontrolliert mindestens 2 der 3 Marker und hat an jedem kontrollierten Marker eine Sicherungs-Aktion ausgeführt. |
 | Classified (1) | siehe Classified-Tabelle | wie dort genannt | keiner, außer dort genannt | Nur nach der Spalte „Prüfbar erfüllt, wenn“ der gewählten Zeile. |
 | Waffen-Schrank | Gäste-Figur in Basenkontakt mit dem Schrank | kurze Aktion „Waffe entnehmen“ (Mission 1 bis 3) | keiner | Mit Erlaubnis (Elena, Solana, Lucia oder Tobias in Sichtlinie) ohne Kosten; ohne Erlaubnis Alarm +1 (max. 3) und Rufverlust. |
-| Alarm | — | — | — | Start 1, Maximum 3. Auslöser: erster Fehlschlag je Team, gewaltsame Tür, Schrank ohne Erlaubnis, Schuss in Elenas 4-Zoll-Zone oder nahe einem Kind. |
+| Alarm | — | — | — | Start wie im Roman, Bereich 1 bis 3. Gelungener Wurf −1. Auslöser: jeder Fehlschlag, gewaltsame Tür, Schrank ohne Erlaubnis, Schuss in Elenas 4-Zoll-Zone oder nahe einem Kind. |
 
 ## Ablauf
 
@@ -282,13 +305,13 @@ Marker: **3 Spur-Marker** (Quartierbuch in der Wäscherei/Küche, Schuldenliste 
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt, wenn |
 |---|---|---|---|---|
-| P1 (3) | Spezialist (Denis, Nulo, Elena, Inés oder gleichwertig) an einem Spur-Marker | kurze Aktion „Spur lesen“ je Marker | WIP je Marker (Vorteile je +3, max. +6: Elenas Führung, Denis' Papierbuch, Ruths Vertrauen, Gespräch mit Bruno; je Alarmstufe über 1 −3) | Eine Seite hat mindestens 2 der 3 Spur-Marker beansprucht. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| P1 (3) | Spezialist (Denis, Nulo, Elena, Inés oder gleichwertig) an einem Spur-Marker | kurze Aktion „Spur lesen“ je Marker | WIP je Marker (Vorteile je +3, max. +6: Elenas Führung, Denis' Papierbuch, Ruths Vertrauen, Gespräch mit Bruno; je Alarmstufe über 1 −3) | Eine Seite hat mindestens 2 der 3 Spur-Marker beansprucht. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | P2 (3) | jede Figur am Verdacht-Marker, danach Spezialist oder Mara/Lucia/Tobias | kurze Aktion „befragen“, dann kurze Aktion „Informant benennen“ | WIP beim Benennen (Vorteile je +3, max. +6) | Der aufgedeckte Informant ist von einer Seite benannt und markiert. Falscher Marker: Alarm +1 (max. 3), Rufverlust, Marker entfernt. |
-| S1 (2) | Spezialist an einem Ebenen-Marker | kurze Aktion „prüfen/reparieren“ je Marker | WIP je Marker | Eine Seite hat mindestens 2 der 3 Ebenen-Marker beansprucht. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| S1 (2) | Spezialist an einem Ebenen-Marker | kurze Aktion „prüfen/reparieren“ je Marker | WIP je Marker | Eine Seite hat mindestens 2 der 3 Ebenen-Marker beansprucht. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | S2 (2) | Spezialist am Depot-Tür-Marker | kurze Aktion „Depot versiegeln“ | WIP | Die zuletzt erfolgreiche Seite kontrolliert den Depot-Tür-Marker am Ende von Runde 3. |
 | Classified (1) | siehe Classified-Tabelle | wie dort genannt | keiner, außer dort genannt | Nur nach der Spalte „Prüfbar erfüllt, wenn“ der gewählten Zeile. |
 | Waffen-Schrank | Gäste-Figur in Basenkontakt mit dem Schrank | kurze Aktion „Waffe entnehmen“ (Mission 1 bis 3) | keiner | Mit Erlaubnis ohne Kosten; ohne Erlaubnis Alarm +1 (max. 3) und Rufverlust. |
-| Alarm | — | — | — | Start 1, Maximum 3. Auslöser: erster Fehlschlag je Team, falsche Beschuldigung, gewaltsame Tür, Schrank ohne Erlaubnis, Schuss nahe einem Kind oder in Elenas 4-Zoll-Zone. |
+| Alarm | — | — | — | Start wie im Roman, Bereich 1 bis 3. Gelungener Wurf −1. Auslöser: jeder Fehlschlag, falsche Beschuldigung, gewaltsame Tür, Schrank ohne Erlaubnis, Schuss nahe einem Kind oder in Elenas 4-Zoll-Zone. |
 
 ## Ablauf
 
@@ -369,7 +392,7 @@ Marker: **Depot-Marker** an der versiegelten Depot-Tür Mitte, **Abbruch-Marker*
 |---|---|---|---|
 | Gäste | Mara sagt laut, welchem Befehl sie folgen würde, und trägt den Preis ein. | Mara führt im Korridor zwischen Messe und Kapelle in Sichtlinie von Lucia oder Tobias die kurze Aktion „Befehlswahl aussprechen“ aus und legt einen verdeckten Classified-Marker in den Korridor; der Spieler notiert verdeckt „Zugriff“ oder „Abbruch“ und den Preis. | Die Aktion ist ausgeführt, der Marker liegt am Ende von Runde 3 im Korridor und Mara ist nicht bewusstlos/tot. |
 | Liste | Bruno und Lucia oder Miriam und Tobias versöhnen sich für einen Satz lang, vor Zeugen. | Eine der beiden Figuren führt in Basenkontakt mit der anderen und in Sichtlinie einer dritten Figur die kurze Aktion „einen Satz Versöhnung“ aus und legt einen verdeckten Classified-Marker an beide. | Die Aktion ist ausgeführt und beide Figuren sind am Ende von Runde 3 nicht bewusstlos/tot. |
-| Alternativ (beide) | Alle hören zu, statt zu antworten. | Eine Figur eurer Seite führt am Galerie-Funkmarker (bei Ruths Position) die kurze Aktion „alle zum Zuhören bringen“ aus und schafft den WIP-Wurf; bei der Liste darf Ruth selbst die Aktion ausführen. | Der Wurf ist gelungen und der Funkmarker ist am Ende von Runde 3 von eurer Seite kontrolliert. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| Alternativ (beide) | Alle hören zu, statt zu antworten. | Eine Figur eurer Seite führt am Galerie-Funkmarker (bei Ruths Position) die kurze Aktion „alle zum Zuhören bringen“ aus und schafft den WIP-Wurf; bei der Liste darf Ruth selbst die Aktion ausführen. | Der Wurf ist gelungen und der Funkmarker ist am Ende von Runde 3 von eurer Seite kontrolliert. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
 
@@ -377,13 +400,13 @@ Marker: **Depot-Marker** an der versiegelten Depot-Tür Mitte, **Abbruch-Marker*
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt, wenn |
 |---|---|---|---|---|
-| P1 (3) | Spezialist am Depot-Marker (Zugriff) oder Spezialist/Tobias/Miriam am Abbruch-Marker (Abbruch) | kurze Aktion „Zugriff vorbereiten“ oder „Abbruch sichern“ | WIP (Vorteile je +3, max. +6: Nulos Daten, Denis' Papier, Lucias Namen, Tobias' Gewissen, Miriams Stimme, Elenas Küche; je Alarmstufe über 1 −3) | Die Seite mit dem zuletzt gelegten Befehls-Marker kontrolliert den Depot-Marker am Ende von Runde 3. Kein Erfolg oder keine Kontrolle: 0. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| P1 (3) | Spezialist am Depot-Marker (Zugriff) oder Spezialist/Tobias/Miriam am Abbruch-Marker (Abbruch) | kurze Aktion „Zugriff vorbereiten“ oder „Abbruch sichern“ | WIP (Vorteile je +3, max. +6: Nulos Daten, Denis' Papier, Lucias Namen, Tobias' Gewissen, Miriams Stimme, Elenas Küche; je Alarmstufe über 1 −3) | Die Seite mit dem zuletzt gelegten Befehls-Marker kontrolliert den Depot-Marker am Ende von Runde 3. Kein Erfolg oder keine Kontrolle: 0. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | P2 (3) | Spezialist (Carmen, Denis, Nulo oder gleichwertig) am Verdacht-Marker | kurze Aktion „untersuchen“, dann kurze Aktion „Sabotage stoppen“ | WIP beim Stoppen (Vorteile je +3, max. +6) | Der Sabotagepunkt ist von einer Seite gestoppt und der Saboteur markiert. Falscher Marker: Alarm +1 (max. 3), Rufverlust, Marker entfernt. |
 | S1 (2) | Elena/Miriam/Céleste oder Spezialist an Messe- und Kapellen-Marker | kurze Aktion „offen halten/versorgen“ je Marker | keiner für Elena/Miriam/Céleste, sonst WIP | Eine Seite kontrolliert beide Marker am Ende von Runde 3 und hat an beiden eine Aktion ausgeführt. Geteilt: 0 für beide. |
 | S2 (2) | jede Figur an einem Korridor-Tür-Marker | kurze Aktion „Tür sichern“ je Marker | keiner (gewaltsames Öffnen: Alarm +1) | Eine Seite kontrolliert mindestens 2 der 3 Marker mit je einer Sicherungs-Aktion. |
 | Classified (1) | siehe Classified-Tabelle | wie dort genannt | keiner, außer dort genannt | Nur nach der Spalte „Prüfbar erfüllt, wenn“ der gewählten Zeile. |
 | Waffen-Schrank | Gäste-Figur in Basenkontakt mit dem Schrank | kurze Aktion „Waffe entnehmen“ (Mission 1 bis 3) | keiner | Mit Erlaubnis ohne Kosten; ohne Erlaubnis Alarm +1 (max. 3) und Rufverlust. |
-| Alarm | — | — | — | Start 1, Maximum 3. Auslöser: erster Fehlschlag je Team, falsche Beschuldigung, gewaltsame Tür, Schrank ohne Erlaubnis, Schuss nahe einem Kind oder in Elenas 4-Zoll-Zone, angenommene Kaufangebote nur mit Eintrag (kein Alarm, aber Schuld). |
+| Alarm | — | — | — | Start wie im Roman, Bereich 1 bis 3. Gelungener Wurf −1. Auslöser: jeder Fehlschlag, falsche Beschuldigung, gewaltsame Tür, Schrank ohne Erlaubnis, Schuss nahe einem Kind oder in Elenas 4-Zoll-Zone, angenommene Kaufangebote nur mit Eintrag (kein Alarm, aber Schuld). |
 
 ## Ablauf
 
@@ -473,12 +496,12 @@ Marker: **3 Korridor-Abschnitt-Marker** (Schleuse, Anselms Stellung Mitte, Depot
 | Ziel | Wer | Aktion | Wurf | Erfüllt, wenn |
 |---|---|---|---|---|
 | P1 (3) | jede Figur an einem Korridor-Abschnitt-Marker | kurze Aktion „Stellung sichern“ je Marker | keiner | Eine Seite kontrolliert mindestens 2 der 3 Marker am Ende von Runde 3 und hat keinen Zivilisten und kein Kind verletzt. |
-| P2 (3) | Spezialist (Denis, Nulo, Piotr ist Auto-Player und zählt nicht) am Kern-Marker | kurze Aktion „Kern öffnen“ oder „Kern versiegeln“ | WIP (Vorteile je +3, max. +6: Zugriffsvorbereitung aus Mission 3, Nulos Daten, Denis' Papierbuch, Miriams oder Elenas Stimme; je Alarmstufe über 1 −3) | Die zuletzt erfolgreiche Seite kontrolliert den Kern-Marker am Ende von Runde 3; der gezeigte Zustand (offen/versiegelt) gilt für Mission 5. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| P2 (3) | Spezialist (Denis, Nulo, Piotr ist Auto-Player und zählt nicht) am Kern-Marker | kurze Aktion „Kern öffnen“ oder „Kern versiegeln“ | WIP (Vorteile je +3, max. +6: Zugriffsvorbereitung aus Mission 3, Nulos Daten, Denis' Papierbuch, Miriams oder Elenas Stimme; je Alarmstufe über 1 −3) | Die zuletzt erfolgreiche Seite kontrolliert den Kern-Marker am Ende von Runde 3; der gezeigte Zustand (offen/versiegelt) gilt für Mission 5. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | S1 (2) | Miriam, Céleste oder Spezialist am Kapellen-Marker | kurze Aktion „Kapelle versorgen“ | keiner für Miriam/Céleste, sonst WIP | Die handelnde Seite kontrolliert den Kapellen-Marker am Ende von Runde 3. |
 | S2 (2) | jede Figur bei Carmen oder einem Verletzten mit Namen | kurze Aktion „stützen/aufnehmen“, bewegen, kurze Aktion „übergeben“ am Übergabe-Marker | keiner | Eine Seite hat zuerst eine Übergabe abgeschlossen und kontrolliert den Übergabe-Marker am Ende von Runde 3. |
 | Classified (1) | siehe Classified-Tabelle | wie dort genannt | keiner, außer dort genannt | Nur nach der Spalte „Prüfbar erfüllt, wenn“ der gewählten Zeile. |
 | Auto-Player | Juristin, Jonas, Piotr, Marek als Figuren | Tabellen-Aktion Ende Runde 1 und 2, dann bewegen (Auto-Player-Tabelle) | keiner, außer Mission nennt ihn | Fällt eine Figur, entfällt ihre nächste Aktion; Alarm +1 (max. 3), Rufverlust, Gedenkliste bei Tod. Keine Punkte für Ausschalten. |
-| Alarm | — | — | — | Start 1, Maximum 3. Auslöser: erster Fehlschlag je Team, Schuss im Korridor, Schuss nahe einem Kind oder in Elenas 4-Zoll-Zone, Angriff auf Audit-Team oder Zivilisten, gewaltsame Tür. |
+| Alarm | — | — | — | Start wie im Roman, Bereich 1 bis 3. Gelungener Wurf −1. Auslöser: jeder Fehlschlag, Schuss im Korridor, Schuss nahe einem Kind oder in Elenas 4-Zoll-Zone, Angriff auf Audit-Team oder Zivilisten, gewaltsame Tür. |
 
 ## Ablauf
 
@@ -569,13 +592,13 @@ Die Gedenkliste zählt hier als Kampagnenwertung mit: Lest sie laut vor, bevor i
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt, wenn |
 |---|---|---|---|---|
-| P1 (3) | Spezialist (Denis, Nulo oder gleichwertig) am Kern-Marker | kurze Aktion „Kern löschen/versiegeln/den Familien übergeben/verkaufen“ | WIP (Vorteile je +3, max. +6: Quartierbuch aus Mission 2, geöffneter Kern aus Mission 4, Denis' Papierbuch, Nulos Wahrheit, Elenas Entscheidung; je Alarmstufe über 1 −3) | Die zuletzt erfolgreiche Seite kontrolliert den Kern-Marker am Ende von Runde 3; der gezeigte Ausgang entscheidet die Ausgangsstufe. Verkaufen: 3 Punkte und Verrat. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| P1 (3) | Spezialist (Denis, Nulo oder gleichwertig) am Kern-Marker | kurze Aktion „Kern löschen/versiegeln/den Familien übergeben/verkaufen“ | WIP (Vorteile je +3, max. +6: Quartierbuch aus Mission 2, geöffneter Kern aus Mission 4, Denis' Papierbuch, Nulos Wahrheit, Elenas Entscheidung; je Alarmstufe über 1 −3) | Die zuletzt erfolgreiche Seite kontrolliert den Kern-Marker am Ende von Runde 3; der gezeigte Ausgang entscheidet die Ausgangsstufe. Verkaufen: 3 Punkte und Verrat. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | P2 (3) | jede Figur bei der genannten Person oder an der Namens-Tafel | kurze Aktion „Name aussprechen und eintragen“, je Figur höchstens ein Name je Runde | keiner | Eine Seite hat die meisten der 16 Namensmarker und mindestens 10. Gleichstand oder weniger: 0 für beide. |
 | S1 (2) | Vera, Lina oder Spezialist am Schleusen-Marker | kurze Aktion „Schleuse sichern“ | keiner für Vera/Lina, sonst WIP | Die handelnde Seite kontrolliert den Schleusen-Marker am Ende von Runde 3. |
-| S2 (2) | Spezialist an einem Versorgungs-Marker | kurze Aktion „prüfen/versorgen“ je Marker | WIP je Marker | Eine Seite hat mindestens 2 der 3 Versorgungs-Marker beansprucht. Misslungen: wiederholbar; erster Fehlschlag je Team Alarm +1 (max. 3). |
+| S2 (2) | Spezialist an einem Versorgungs-Marker | kurze Aktion „prüfen/versorgen“ je Marker | WIP je Marker | Eine Seite hat mindestens 2 der 3 Versorgungs-Marker beansprucht. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | Classified (1) | siehe Classified-Tabelle | wie dort genannt | keiner, außer dort genannt | Nur nach der Spalte „Prüfbar erfüllt, wenn“ der gewählten Zeile. |
 | Auto-Player | Juristin, Jonas, Piotr, Marek und Claire Vasseur als Figuren | Tabellen-Aktion Ende Runde 1 und 2, dann bewegen (Auto-Player-Tabelle) | keiner, außer Mission nennt ihn | Fällt eine Figur, entfällt ihre nächste Aktion; Alarm +1 (max. 3), Rufverlust, Gedenkliste bei Tod. Keine Punkte für Ausschalten. |
-| Alarm | — | — | — | Start 1, Maximum 3. Auslöser: erster Fehlschlag je Team, Schuss an Schleuse oder Korridor, Schuss nahe einem Kind oder in Elenas 4-Zoll-Zone, Angriff auf Audit-Team, Claire oder Zivilisten, gewaltsame Tür. |
+| Alarm | — | — | — | Start wie im Roman, Bereich 1 bis 3. Gelungener Wurf −1. Auslöser: jeder Fehlschlag, Schuss an Schleuse oder Korridor, Schuss nahe einem Kind oder in Elenas 4-Zoll-Zone, Angriff auf Audit-Team, Claire oder Zivilisten, gewaltsame Tür. |
 
 ## Ablauf
 
@@ -604,13 +627,13 @@ Denis und Nulo am Kern, Elena und Miriam bei Familien und Verletzten, Vera an de
 
 **Wirkung Roman/Folgeband:** Entscheidet Band 4: Team frei, verhaftet, verkauft oder Familie; Noas Akte gelöscht, kopiert oder zurückgegeben; Mara Zeugin, Verdächtige oder Schuldnerin; Marios Spur offen, geschlossen oder ein Grab ohne Körper. Ausgang verändert die Welt.
 
-# Anhang: Marker und Zustandsblatt
+# Anhang: Marker und Spielstand
 
-Druckt die Marker aus oder ersetzt sie durch eure Token — sie zeigen Namen, Türen, Liste, Kern und Zustände, nie Menschen: Auto-Player-Figuren (Mission 4 und 5), Zivilisten und die Kinder Nina, Alba und Noa sind echte Figuren auf dem Tisch. Das Zustandsblatt führt ihr über alle fünf Missionen.
+Druckt die Marker aus oder ersetzt sie durch eure Token — sie zeigen Namen, Türen, Liste, Kern und Zustände, nie Menschen: Auto-Player-Figuren (Mission 4 und 5), Zivilisten und die Kinder Nina, Alba und Noa sind echte Figuren auf dem Tisch. Der Spielstand führt ihr über alle fünf Missionen.
 
 ![Marker](svg/marker.svg)
 
-![Zustandsblatt](svg/zustandsblatt.svg)
+![Spielstand](svg/zustandsblatt.svg)
 
 ## Wertung über die Kampagne
 
@@ -618,9 +641,9 @@ Druckt die Marker aus oder ersetzt sie durch eure Token — sie zeigen Namen, T�
 
 **Kampagnenwertung:** Addiert die Zielpunkte aller fünf Missionen **einschließlich der Classified-Punkte**, je Seite getrennt. Die Rechnung, damit niemand raten muss: Je Mission und Seite sind maximal 6 Primärpunkte + 4 Sekundärpunkte + 1 Classified-Punkt = **11 Punkte** möglich. Über fünf Missionen ergibt das 5 × 11 = **55 Punkte Kampagnen-Maximum je Seite**. Ohne Classified wären es 5 × 10 = 50 Punkte; die fünf Classified-Punkte zählen also mit und können die Kampagne entscheiden. Die Seite mit der höheren Summe gewinnt die Kampagne; bei Gleichstand entscheidet zuerst die kürzere Gedenkliste, dann der niedrigere Alarm-Endstand aus Mission 5, dann bleibt es ein Unentschieden mit zwei Wahrheiten — wie an Bord üblich.
 
-**Ausgänge sind keine Punkte:** Die Ausgangsstufe jeder Mission (Vorschrift / Preis / Befehl / Namen) wird nach der Regel „Welche Stufe gilt“ bei der Mission gewählt, nicht aus der Punktzahl abgeleitet. Man kann eine Mission mit Punkten gewinnen und trotzdem „Preis“ oder „Vorschrift“ eintragen — verkauft ist verkauft, auch mit 11 Punkten. Umgekehrt kann „Namen“ mit weniger Punkten gelten, wenn alle Namen durch Aktionen ausgesprochen wurden und niemand verkauft wurde. Tragt Stufe, Alarm-Endstand (1 bis 3), Ruf, Schulden, Beziehungen, Belastung und Gedenkliste ins Zustandsblatt ein; die nächste Mission startet wieder mit Alarm 1.
+**Ausgänge sind keine Punkte:** Die Ausgangsstufe jeder Mission (Vorschrift / Preis / Befehl / Namen) wird nach der Regel „Welche Stufe gilt“ bei der Mission gewählt, nicht aus der Punktzahl abgeleitet. Man kann eine Mission mit Punkten gewinnen und trotzdem „Preis“ oder „Vorschrift“ eintragen — verkauft ist verkauft, auch mit 11 Punkten. Umgekehrt kann „Namen“ mit weniger Punkten gelten, wenn alle Namen durch Aktionen ausgesprochen wurden und niemand verkauft wurde. Tragt Stufe, Alarm-Endstand (1 bis 3), Ruf, Schulden, Beziehungen, Belastung und Gedenkliste in den Spielstand ein; die nächste Mission startet wieder mit Alarm 1.
 
-Aber lest auch das Zustandsblatt laut vor: Alarm, Ruf, Schulden, Beziehungen, Belastung, Gedenkliste. Wer die meisten Punkte und die längste Gedenkliste hat, hat nicht gewonnen. Er hat nur gezählt — 293 Punkte auf einer Liste, 55 auf eurem Blatt, und kein einziger davon ist ein Mensch.
+Aber lest auch der Spielstand laut vor: Alarm, Ruf, Schulden, Beziehungen, Belastung, Gedenkliste. Wer die meisten Punkte und die längste Gedenkliste hat, hat nicht gewonnen. Er hat nur gezählt — 293 Punkte auf einer Liste, 55 auf eurem Blatt, und kein einziger davon ist ein Mensch.
 
 ### Wertungsstufen
 
@@ -629,9 +652,9 @@ Die Stufen beschreiben die Kampagne der Seite mit der höheren Punktzahl; die Au
 - **44–55 Punkte und Gedenkliste kurz:** Befehl oder Namen — wenn auch die Mission-5-Stufe so lautet. Die Akten gehören den Familien oder sind gelöscht, die Menschen noch da, Nina, Alba und Noa schlafen an Bord eines Schiffs, das weiter schuldet und weiter lebt.
 - **28–43 Punkte:** Vorschrift oder Preis. Etwas wurde gerettet, etwas verkauft, ein Name fehlt, eine Schuld bleibt offen und trägt einen Namen.
 - **Unter 28 Punkte oder Gedenkliste lang:** Vorschrift droht, Preis ist gezahlt, Namen sind Aktenzeichen. Spielt Band 4 mit den Folgen, nicht mit neuen Figuren ohne Namen.
-- **Verkauft bleibt Preis:** Wurde der Kern in Mission 5 verkauft, ist die Kampagnenstufe höchstens „Preis“, egal, wie viele Punkte beide Seiten haben. Der Verrat steht im Zustandsblatt, mit Namen.
+- **Verkauft bleibt Preis:** Wurde der Kern in Mission 5 verkauft, ist die Kampagnenstufe höchstens „Preis“, egal, wie viele Punkte beide Seiten haben. Der Verrat steht im Spielstand, mit Namen.
 
-Und noch einmal ehrlich: **Kein Playtest, nicht balanciert.** Wenn eure Kampagne bei 20 oder bei 55 Punkten endet, sagt das etwas über eure Entscheidungen und vielleicht über unsere Vorteile und Alarmstufen. Notiert beides. Das Zustandsblatt ist ehrlicher als jede Balance-Behauptung.
+Und noch einmal ehrlich: **Kein Playtest, nicht balanciert.** Wenn eure Kampagne bei 20 oder bei 55 Punkten endet, sagt das etwas über eure Entscheidungen und vielleicht über unsere Vorteile und Alarmstufen. Notiert beides. Der Spielstand ist ehrlicher als jede Balance-Behauptung.
 
 ## Schlusswort
 

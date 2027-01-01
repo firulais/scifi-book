@@ -1,6 +1,24 @@
 # Akt 4: Samen
 
-*Deutscher Infinity-Fan-Roman von unclesrouge. Gratis, inoffiziell, eigener Text und eigene Figuren.*
+**Worum geht es?**
+
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 4 umfasst die Abschnitte 169 bis 224.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 169
 
@@ -1186,8 +1204,6 @@ Sepsoris — das Wort allein ließ den Raum kälter werden, obwohl niemand es la
 Sie dachte an Tomas — an sein Ja, wenn er es gesagt hatte, an sein Zögern, wenn nicht —, an Selin in der Klinik, an Aisha und die Kinder, an June, an das Grün, in dem niemand zuerst geschossen hatte. Alle trugen Namen. Alle trugen Kosten. Die Anlage rettete Noa und Tomas und tötete andere durch Verrat, und es gab keinen sauberen Weg, nur Entscheidungen, deren Folgen man trug.
 
 Draußen regnete es. Die Anlage leuchtete. Morgen Nacht würde der Name den Besitzer wechseln, wenn niemand ihn hielt — oder er würde gehalten werden, von Händen, die gelernt hatten zu tragen statt zu löschen.
-
-*Missionslage: Ein W20 an dieser Stelle verändert nur Alarmstufe, Zeit, Information oder Schuld der Anlage-Mission. Gewürfelt wird W20 ≤ WIP; Vorteile geben +3 auf WIP, höchstens +6, und je Alarmstufe über 1 gilt −3. Kipppunkte sind an Figur und WIP gebunden — bei Mara ist der Kipppunkt WIP 12. Der Würfel entscheidet nicht, welchen Weg der Roman nimmt; das tun die Menschen.*
 
 **[1]** Mara gibt die Kopie an Ibarra und verlangt seine Wahrheit schriftlich. Zustand: *Ibarra / Schuld, Ruf*. → 218
 

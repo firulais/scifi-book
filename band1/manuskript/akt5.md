@@ -1,8 +1,24 @@
 # Akt 5: Was rettet und tötet
 
-*Abschnitte 225–280. Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel; eigener Text, eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.*
+**Worum geht es?**
 
-*So liest du diesen Akt: An jedem Wirbelabschnitt wählst du einen von fünf Wegen. Alle fünf führen zum nächsten Wirbel, aber nicht mit demselben Zustand — notiere, was dein Weg verändert: Alarmstufe, Zeit, Verletzung, Ruf, Information, Schuld, Beziehung, Gedenkliste. Ein W20-Wurf kommt nur an Kipppunkten vor und verändert nur die Missionslage, nie direkt deinen Weg. An jedem Kipppunkt steht, welche Figur würfelt; in diesem Akt ist es Mara Voss mit WIP 12. Ihr Zielwert ist 12, plus 3 je zutreffendem Vorteil, höchstens +6, minus 3 je Alarmstufe über 1: Wirf einen W20 und bleibe bei oder unter diesem Zielwert. Vorteile aus früheren Akten zählen nur, wenn sie am Kipppunkt genannt sind und auf deinem Weg wirklich zutreffen. Am Ende wertest du aus, welche Ausgangsstufe du erreicht hast: Vorschrift, Preis, Samen oder Asche.*
+Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 5 umfasst die Abschnitte 225 bis 280.
+
+**So liest du**
+
+Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+
+**Würfeln**
+
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+
+Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+
+- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
+- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
+- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+
+Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
 
 ## 225
 
@@ -374,11 +390,23 @@ Stille. Dann: „Ich habe zu wenig Schlaf und zu viel Wissen, Voss. Bringen Sie 
 
 Das war ein Kompliment, fast. Von Ibarra zählte das.
 
-**Kipppunkt — Mara würfelt:** Wirf einen W20 ≤ 12 (Maras WIP) + Vorteile. Vorteile geben +3 je zutreffendem Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3 auf den Zielwert: wenn du das Ledger aus der Klinik ohne Namen kennst (Akt 2); wenn Rui Almeidas Schuld und Messenger-Spur bekannt sind (Akt 3); wenn Mei-Lin Zhao dir einen Namen schuldet; wenn Claire Vasseur in 242 am Tisch saß. Gelungen: Du gewinnst Zeit: Die Käufer zögern, Alarmstufe bleibt. Misslungen: Die Alarmstufe steigt um 1 und jemand wird verletzt — notiere wen, aber dein Weg ändert sich nicht. Der Würfel entscheidet die Lage, nie deine Entscheidung.
+```wurf
+Frage: Zögern die Käufer?
+Wer: Mara
+Zahl: 12
+Vorteil: Du kennst das Kassenbuch aus der Klinik.
+Vorteil: Du weißt von Ruis Schuld und seinem Boten.
+Vorteil: Mei-Lin Zhao schuldet dir einen Namen.
+Vorteil: Claire Vasseur saß mit am Tisch.
+Geschafft: Die Käufer zögern. Du gewinnst Zeit.
+Nicht geschafft: Mara wird am Arm verletzt.
+Eintrag geschafft: Zeit+1
+Eintrag nicht geschafft: Verl:Mara,Arm
+```
 
 Mara sah in die Runde: Denis, Lina, Sshae, Vorn, Ithil, Samenwächter, Haddad und Claire in der Halle, Petra, Yara und Noa noch auf der Klinikseite, wo die Patienten warteten. „Wir haben zwanzig Minuten bis Mitternacht. Jeder nimmt eine Aufgabe. Keine Helden. Namen merken.“
 
-**[1]** Die Klinikseite verteidigen: Wartezimmer, Noa, Yara, Petra. [Zustand: Beziehung Patienten, Verletzung möglich] → 244
+**[1]** Die Klinikseite verteidigen: Wartezimmer, Noa, Yara, Petra. [Zustand: Beziehung Patienten] → 244
 
 **[2]** Patienten evakuieren, bevor die Käufer die Türen finden. [Zustand: Zeit −1, Schuld −1] → 245
 
@@ -608,7 +636,7 @@ Mara sah die Dosen, das Ledger, die Türen, die Gesichter. Alles zugleich ging n
 
 **[4]** Die Anlage übernehmen, statt sie zu zerstören — Kontrolle statt Feuer. [Zustand: Alarmstufe +1, Vorschrift gebrochen] → 259
 
-**[5]** Die Käufer festsetzen, bevor sie Zeugen werden oder verschwinden. [Zustand: Ruf O-12, Verletzung möglich] → 260
+**[5]** Die Käufer festsetzen, bevor sie Zeugen werden oder verschwinden. [Zustand: Ruf O-12] → 260
 
 ## 256
 
@@ -712,7 +740,18 @@ Sshae trat aus dem Schatten. „Du hast unsere Namen gesucht.“
 
 Wenn du die Namen der Zelle in 236 oder 258 getilgt hattest, sagte er: „Ich habe sie gefunden, bevor ihr sie getilgt habt. Die Lücke, die ihr gemacht habt, hat eine Form, und Formen kann man lesen.“ Hattest du sie nicht getilgt, sagte er: „Ich habe sie gefunden, weil sie noch auf euren Listen stehen, halb anonymisiert, halb nicht. Wer sie lesen kann, braucht keinen Käufer.“ Er lächelte nicht. „Die Anlage wird sterben oder den Besitzer wechseln. So oder so wird jemand verraten. Ich bin hier, damit der Verrat einen Namen hat.“
 
-**Kipppunkt — Mara würfelt:** Wirf einen W20 ≤ 12 (Maras WIP) + Vorteile. Vorteile geben +3 je zutreffendem Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3 auf den Zielwert: wenn das Ledger in 232 oder 257 vollständig kopiert wurde, wenn Claires Name aus 247 in Denis' Buch steht, wenn Sshae Mara in 238 ihre Toten anvertraut hat, wenn Haddad in 245 oder 254 in der Anlage geblieben ist, statt mit den Patienten zu fahren. Gelungen: Der Zeuge wartet, Alarmstufe bleibt. Misslungen: Alarmstufe +1, jemand wird verletzt oder verraten — notiere wen und wie. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+```wurf
+Frage: Wartet der Zeuge auf euch?
+Wer: Mara
+Zahl: 12
+Vorteil: Das Kassenbuch ist vollständig kopiert.
+Vorteil: Claires Name steht im Buch von Denis.
+Vorteil: Sshae hat dir ihre Toten anvertraut.
+Vorteil: Haddad ist in der Anlage geblieben.
+Geschafft: Der Zeuge wartet.
+Nicht geschafft: Mara wird am Bein verletzt.
+Eintrag nicht geschafft: Verl:Mara,Bein
+```
 
 „Dann merken Sie sich gut“, sagte Mara. „Wir fangen jetzt an, ehrlich zu sein. Das wird laut.“
 
@@ -824,7 +863,7 @@ Wie ihr sie zerstört, entscheidet, was übrig bleibt — und was für immer feh
 
 **[4]** Sshae und der Samenwächter entscheiden, was von der Anlage als Samen bleibt. [Zustand: Beziehung Shasvastii +2, Vorschrift gebrochen] → 271
 
-**[5]** Zerstörung verzögern, bis jede Dosis und jeder Name draußen ist — koste es Zeit und Sicherheit. [Zustand: Beziehung Patienten +1, Verletzung möglich] → 272
+**[5]** Zerstörung verzögern, bis jede Dosis und jeder Name draußen ist — koste es Zeit und Sicherheit. [Zustand: Beziehung Patienten +1] → 272
 
 ## 268
 
@@ -900,7 +939,19 @@ Als sie draußen waren, alle, mit Namen, zählte Denis laut und schrieb jeden au
 
 Danach war es still wie nach Regen: nicht trocken, nur ehrlicher. Die Anlage war zerstört, geflutet, versiegelt, gedächtnislos oder samenstill — je nach deinem Weg, aber sie verkauft heute Nacht keine Namen mehr. Das war der Sieg, und er fühlte sich an wie ein Wartezimmer nach Mitternacht: leer, nass, voller Stühle, auf denen Menschen mit Namen gesessen hatten.
 
-**Kipppunkt — Mara würfelt:** Wirf einen W20 ≤ 12 (Maras WIP) + Vorteile. Vorteile geben +3 je zutreffendem Vorteil, höchstens +6; je Alarmstufe über 1 gilt −3 auf den Zielwert: wenn die Patienten in 245 oder 254 evakuiert wurden, wenn die Dosen in 256 zu Noa und Tomas gebracht wurden, wenn Lina und Ithil in 248 auf dem Dach lagen, wenn der Samenwächter in 241 bei Haddad blieb. Gelungen: Verletzungen, die heilen — mit Namen notieren. Misslungen: Jemand wird schwer verletzt oder ein Name geht verloren — wen und was es kostet, mit Namen notieren. Kein Tod ohne Namen: Stirbt jemand, gehört der Name in die Gedenkliste und wird ausgesprochen. Dein Weg ändert sich nicht; der Würfel entscheidet nur die Lage.
+```wurf
+Frage: Übersteht ihr die letzte Nacht?
+Wer: Mara
+Zahl: 12
+Vorteil: Die Patienten sind in Sicherheit.
+Vorteil: Die Medikamente sind bei Noa und Tomas.
+Vorteil: Lina und Ithil wachen auf dem Dach.
+Vorteil: Der Samenwächter ist bei Haddad geblieben.
+Geschafft: Wunden heilen.
+Nicht geschafft: Mara wird schwer verletzt.
+Eintrag geschafft: Heil
+Eintrag nicht geschafft: Verl:Mara,Rumpf,schwer
+```
 
 Ibarra meldete sich, leise: „Voss. Bericht. In einem Satz, wenn Sie können. In vielen, wenn Sie müssen.“
 
@@ -1016,9 +1067,9 @@ Draußen wurde es hell über dem Hafen. Die Stadt tat wieder so, als wäre sie s
 
 Am Morgen schrieb Mara den Bericht. Daneben lag, was dein Weg hergegeben hatte: Denis' Papierbuch, Claires Meldung, falls sie eine geschrieben hatte, Ibarras Unterschrift, falls er sie gegeben hatte, Petras Namen, eine nasse Kinderzeichnung, falls jemand sie gerettet hatte, Tomas' Nachricht aus 246, falls Mara sie bekommen hatte, Junes Antwort oder Schweigen, falls Lina in 276 den Brief abgeschickt hatte, Sshaes Namen, falls sie ausgesprochen worden waren. Und ein Satz, der in jedem Bericht dieser Nacht stehen musste, gleich welchen Weg du genommen hattest: Elias Saren lebt, Haddad behandelt ihn in der Klinik ohne Namen, und Ibarras Schuld — dass er von der Anlage wusste und schwieg — steht mit Ibarras Namen darunter, nicht getilgt, nicht verkauft. Ein Bericht ist ein Wartezimmer aus Papier: Alle warten darin, ob sie als Menschen oder Lose gelesen werden.
 
-Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt: Alarmstufe, Zeit, Verletzungen, Ruf, Informationen, Schuld, Beziehungen, Schulden, Belastung, Andenken, Gedenkliste. Zähle so, damit die Schwellen unten prüfbar sind — in dieser Datei steht kein Zustandsblatt mit anderen Zahlen; hast du aus früheren Akten einen Ruf- oder Alarmwert mitgebracht, nimm ihn als Ausgangswert und addiere nur, was dieser Akt verändert hat:
+Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt: Alarmstufe, Zeit, Verletzungen, Ruf, Informationen, Schuld, Beziehungen, Schulden, Belastung, Andenken, Gedenkliste. Nimm dafür deinen Spielstand. Hast du aus früheren Akten einen Ruf- oder Alarmwert mitgebracht, beginne damit und rechne dazu, was dieser Akt verändert hat:
 
-- **Alarmstufe:** Beginne bei 1, wenn du keinen Wert mitbringst. Addiere jede notierte Erhöhung (Alarmstufe +1 zählt 1, +2 zählt 2) und jeden misslungenen Kipppunkt (+1). Senke sie nur, wenn ein Abschnitt es ausdrücklich sagt.
+- **Alarm:** Nimm deinen Stand, eine Zahl von 1 bis 3. Er steht in deinem Spielstand. Liest du auf Papier, beginne bei 1 und rechne jeden Wurf mit: geschafft minus 1, nicht geschafft plus 1.
 - **Ruf:** Beginne bei 0, wenn du keinen Wert mitbringst. Zähle +1 für jeden notierten Rufgewinn (»Ruf steigt«, »Ruf O-12«, »Ruf O-12/Klinik«), −1 für jeden notierten Rufverlust (»Ruf bei Ibarra sinkt«). In 265 entscheidest du ehrlich: Hat Ibarra vor allen geantwortet und unterschrieben, zählt sein Ruf als +1; hat er geschwiegen oder Mara fallen lassen, als −1.
 - **Information:** Addiere die gedruckten Zahlen (Information +1, +2); ein Eintrag ohne Zahl (»Information Käufer«, »Information Lage«, »Information Erinnerung«, »Information Samen«) zählt +1.
 - **Beziehung Shasvastii:** Addiere die gedruckten Zahlen bei Sshae, Vorn, Ithil, Samenwächter und Shasvastii; ein Eintrag ohne Zahl zählt +1.
@@ -1033,9 +1084,11 @@ Prüfe die Stufen in der Reihenfolge Asche, Samen, Vorschrift, Preis und nimm di
 
 **Samen** erreichst du, wenn deine Beziehung Shasvastii mindestens 4 beträgt und kein Käufer ihre Namen erhalten hat — ob du sie in 236 oder 258 getilgt, in 264 ausgesprochen statt verkauft, in 271 den Samenwächter hast entscheiden lassen oder die Anlage zerstört hast, bevor ein Verkauf abgeschlossen wurde: Die Zelle überlebt als Erinnerung in Menschen und Shasvastii zugleich, Ithils Urteil und Linas Brief wachsen weiter, aber die EI und der Zeuge wissen, dass es einen Anfang gab, der wehtut.
 
-**Asche** erreichst du, wenn deine Alarmstufe 5 oder höher ist, wenn mindestens ein Name auf deiner Gedenkliste steht, wenn du eine schwere Verletzung (Wert 2) notiert hast oder wenn ein Käufer Namen der Zelle tatsächlich erhalten hat und du das notiert hast: Die Anlage ist tot und mit ihr zu viel anderes; was bleibt, ist Aussprechen der Toten, Tee für alle, die kommen, und die Pflicht, in Band 2 mit weniger Figuren, weniger Wegen und mehr Schuld weiterzuleben.
+**Asche** erreichst du, wenn dein Alarm bei 3 ist, wenn mindestens ein Name auf deiner Gedenkliste steht, wenn du eine schwere Verletzung (Wert 2) notiert hast oder wenn ein Käufer Namen der Zelle tatsächlich erhalten hat und du das notiert hast: Die Anlage ist tot und mit ihr zu viel anderes; was bleibt, ist Aussprechen der Toten, Tee für alle, die kommen, und die Pflicht, in Band 2 mit weniger Figuren, weniger Wegen und mehr Schuld weiterzuleben.
 
 Notiere deine Stufe mit Begründung aus dem Zustand: Alarmstufe, Ruf, Information, Beziehung Shasvastii, Schuld, Verletzungen und Gedenkliste, jede Zahl mit dem Abschnitt, aus dem sie kommt. Lies dann den Epilog und nimm nur, was sie hergibt — den Rest merke dir als das, was nicht war. Auch das ist ein Preis.
+
+**Was dein Ende entscheidet:** Zuerst zählt dein Alarm. Bei Alarm 1 oder 2 ist Vorschrift möglich, bei Alarm 3 endet die Nacht in Asche. Außerdem zählen deine Wahlen: Informationen, Ruf, Schuld, Verletzungen und die Namen auf der Gedenkliste.
 
 **[Weiter → 280]**
 
