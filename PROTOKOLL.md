@@ -105,3 +105,9 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 | Zeitlinie: Figurenwahl mit Alter je Ereignis, Gegenwart NC 72 | `ZEITLINIE.md`, `tools/baue_zeitlinie.py` | 0cf39f4 |
 | Zeitlinie neu: eine Textquelle, Jahre, Fraktionsfilter, Band 4 und 5 | wie oben | 34a43d2 |
 | Muses Bau-Reparatur geprüft: frischer Klon ohne Abweichung | | 0ff3c79 |
+
+## 2027-01-01 (Claude)
+
+- Army-Listen: 300er = 150er plus Zusatz (alle Bände), Ibarra in Band 1 Mission 1. 45 300er und 6 150er geändert; Punkte, SWC, Lieutenant, Trooper, Code-Roundtrip je Liste geprüft. Nicht geprüft: Anzeige in der Web-Army, Fireteam-Regeln.
+- Figurenzuordnung ohne Umbenennen angepasst (neu: `tools/army/aktualisiere_slots.py`); `quellen/` in `.gitignore`.
+- Web gebaut, 5 Missionsbuch-PDFs neu. Charakterbuch-PDF offen (Figur 179 ohne Bilder).

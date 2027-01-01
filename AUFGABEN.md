@@ -67,3 +67,9 @@ Stand 2027-01-01.
 - [ ] Bildprogramm: Bilder mit grauen/unscharfen Balken oben und unten (31.12. Nachmittag) lokal beschneiden oder neu erzeugen, erst nach Freigabe.
 - [x] PDFs der Missionsbücher Band 2 und 3 ohne Profilwerte neu gebaut (31.12., 16:58).
 - [x] Spielkarten behalten ihre Profilwerte (Entscheidung 31.12.).
+
+## Offen seit 2027-01-01 (Army-Listen)
+
+- [ ] Rinaldo: ein paar neue Listen in der Infinity Army öffnen und ansehen.
+- [ ] Muse: Absatz „Roman: Listen-Verstärkung“ im Charakterbuch an die neuen Listen anpassen (22 Figuren ohne Liste).
+- [ ] Figur 179 (Akiko Iwata) und ggf. weitere ohne Bilder: Bilder ergänzen, dann Charakterbuch-PDF neu bauen.

@@ -7,6 +7,9 @@ verschiedenen Listen = gleiche Figur, ausser die Rolle kommt in einer Liste
 mehrfach vor (dann zweite/dritte Figur derselben Einheit). Rollen werden nur
 zusammengelegt, wenn sie nie in derselben Liste gemeinsam vorkommen.
 Keine offiziellen Profilwerte, nur Rollenname aus LISTEN.json.
+
+ACHTUNG: vergibt Namen neu nach Reihenfolge. Nach Listenänderungen stattdessen
+aktualisiere_slots.py verwenden (Figuren behalten Nummer und Namen).
 """
 import json, re, collections
 from pathlib import Path

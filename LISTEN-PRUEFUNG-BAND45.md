@@ -1,6 +1,6 @@
 # Army-Listen Band 4/5: Prüfung aller 40 Listen
 
-Stand: 2026-12-29. Erzeugt mit `tools/army/listen_design_band45.py` aus den offiziellen Army-Daten (lokal unter `quellen/army/`, nicht im Git). Geprüft je Liste: Punkte, SWC, genau 1 Lieutenant, AVA, max. 15 Trooper, Gruppen höchstens 10, Code-Roundtrip byte-identisch und Punkte/SWC nach Dekodierung gleich. Nicht geprüft: Fireteam- und sonstige Spezialregeln, Sichtprüfung in der Web-Army (steht aus; ein erreichbarer Link ist kein Anzeigebeweis).
+Stand: 2027-01-01. Erzeugt mit `tools/army/listen_design_band45.py` aus den offiziellen Army-Daten (lokal unter `quellen/army/`, nicht im Git). Geprüft je Liste: Punkte, SWC, genau 1 Lieutenant, AVA, max. 15 Trooper, Gruppen höchstens 10, Code-Roundtrip byte-identisch und Punkte/SWC nach Dekodierung gleich. Nicht geprüft: Fireteam- und sonstige Spezialregeln, Sichtprüfung in der Web-Army (steht aus; ein erreichbarer Link ist kein Anzeigebeweis).
 
 ## Abweichungen zur Besetzung
 
@@ -15,51 +15,51 @@ Stand: 2026-12-29. Erzeugt mit `tools/army/listen_design_band45.py` aus den offi
 
 | Liste | Punkte | SWC | Trooper | Lieutenant | Roundtrip |
 |---|---|---|---|---|---|
-| Band 4 Mission 1 PanO 300 | 300/300 | 6 | 15 | 1 | OK |
 | Band 4 Mission 1 PanO 150 | 150/150 | 2 | 8 | 1 | OK |
-| Band 4 Mission 1 ALEPH 300 | 300/300 | 5 | 14 | 1 | OK |
+| Band 4 Mission 1 PanO 300 | 299/300 | 3.5 | 15 | 1 | OK |
 | Band 4 Mission 1 ALEPH 150 | 150/150 | 2 | 7 | 1 | OK |
-| Band 4 Mission 2 PanO 300 | 300/300 | 2.5 | 15 | 1 | OK |
+| Band 4 Mission 1 ALEPH 300 | 299/300 | 4 | 14 | 1 | OK |
 | Band 4 Mission 2 PanO 150 | 150/150 | 3 | 8 | 1 | OK |
-| Band 4 Mission 2 ALEPH 300 | 300/300 | 2.5 | 15 | 1 | OK |
+| Band 4 Mission 2 PanO 300 | 299/300 | 3.5 | 15 | 1 | OK |
 | Band 4 Mission 2 ALEPH 150 | 150/150 | 0.5 | 7 | 1 | OK |
-| Band 4 Mission 3 PanO 300 | 300/300 | 5 | 15 | 1 | OK |
+| Band 4 Mission 2 ALEPH 300 | 300/300 | 1 | 15 | 1 | OK |
 | Band 4 Mission 3 PanO 150 | 150/150 | 1.5 | 8 | 1 | OK |
-| Band 4 Mission 3 ALEPH 300 | 300/300 | 1 | 14 | 1 | OK |
+| Band 4 Mission 3 PanO 300 | 299/300 | 3 | 15 | 1 | OK |
 | Band 4 Mission 3 ALEPH 150 | 150/150 | 0.5 | 7 | 1 | OK |
-| Band 4 Mission 4 PanO 300 | 300/300 | 6 | 15 | 1 | OK |
+| Band 4 Mission 3 ALEPH 300 | 300/300 | 1 | 14 | 1 | OK |
 | Band 4 Mission 4 PanO 150 | 150/150 | 3 | 8 | 1 | OK |
-| Band 4 Mission 4 ALEPH 300 | 300/300 | 2 | 15 | 1 | OK |
+| Band 4 Mission 4 PanO 300 | 295/300 | 6 | 15 | 1 | OK |
 | Band 4 Mission 4 ALEPH 150 | 150/150 | 1.5 | 7 | 1 | OK |
-| Band 4 Mission 5 PanO 300 | 300/300 | 4 | 15 | 1 | OK |
+| Band 4 Mission 4 ALEPH 300 | 296/300 | 2 | 14 | 1 | OK |
 | Band 4 Mission 5 PanO 150 | 150/150 | 2 | 8 | 1 | OK |
-| Band 4 Mission 5 ALEPH 300 | 300/300 | 5 | 15 | 1 | OK |
+| Band 4 Mission 5 PanO 300 | 299/300 | 3.5 | 15 | 1 | OK |
 | Band 4 Mission 5 ALEPH 150 | 150/150 | 2.5 | 7 | 1 | OK |
-| Band 5 Mission 1 PanO 300 | 300/300 | 1.5 | 13 | 1 | OK |
+| Band 4 Mission 5 ALEPH 300 | 299/300 | 5.5 | 14 | 1 | OK |
 | Band 5 Mission 1 PanO 150 | 150/150 | 2.5 | 6 | 1 | OK |
-| Band 5 Mission 1 ALEPH 300 | 300/300 | 1.5 | 14 | 1 | OK |
+| Band 5 Mission 1 PanO 300 | 300/300 | 2.5 | 14 | 1 | OK |
 | Band 5 Mission 1 ALEPH 150 | 150/150 | 0.5 | 7 | 1 | OK |
-| Band 5 Mission 2 PanO 300 | 300/300 | 1 | 14 | 1 | OK |
+| Band 5 Mission 1 ALEPH 300 | 300/300 | 1.5 | 14 | 1 | OK |
 | Band 5 Mission 2 PanO 150 | 150/150 | 2.5 | 6 | 1 | OK |
-| Band 5 Mission 2 ALEPH 300 | 300/300 | 3 | 14 | 1 | OK |
+| Band 5 Mission 2 PanO 300 | 300/300 | 2.5 | 14 | 1 | OK |
 | Band 5 Mission 2 ALEPH 150 | 150/150 | 0.5 | 8 | 1 | OK |
-| Band 5 Mission 3 PanO 300 | 300/300 | 3 | 14 | 1 | OK |
+| Band 5 Mission 2 ALEPH 300 | 295/300 | 3 | 14 | 1 | OK |
 | Band 5 Mission 3 PanO 150 | 150/150 | 2.5 | 6 | 1 | OK |
-| Band 5 Mission 3 ALEPH 300 | 300/300 | 1.5 | 15 | 1 | OK |
+| Band 5 Mission 3 PanO 300 | 296/300 | 3 | 14 | 1 | OK |
 | Band 5 Mission 3 ALEPH 150 | 150/150 | 0.5 | 8 | 1 | OK |
-| Band 5 Mission 4 PanO 300 | 300/300 | 4.5 | 14 | 1 | OK |
+| Band 5 Mission 3 ALEPH 300 | 295/300 | 1 | 15 | 1 | OK |
 | Band 5 Mission 4 PanO 150 | 150/150 | 2.5 | 5 | 1 | OK |
-| Band 5 Mission 4 ALEPH 300 | 300/300 | 4.5 | 14 | 1 | OK |
+| Band 5 Mission 4 PanO 300 | 300/300 | 4.5 | 14 | 1 | OK |
 | Band 5 Mission 4 ALEPH 150 | 150/150 | 0.5 | 7 | 1 | OK |
-| Band 5 Mission 5 PanO 300 | 300/300 | 5 | 13 | 1 | OK |
+| Band 5 Mission 4 ALEPH 300 | 299/300 | 2 | 14 | 1 | OK |
 | Band 5 Mission 5 PanO 150 | 150/150 | 2 | 6 | 1 | OK |
-| Band 5 Mission 5 ALEPH 300 | 300/300 | 1 | 15 | 1 | OK |
+| Band 5 Mission 5 PanO 300 | 295/300 | 5 | 13 | 1 | OK |
 | Band 5 Mission 5 ALEPH 150 | 150/150 | 0.5 | 7 | 1 | OK |
+| Band 5 Mission 5 ALEPH 300 | 297/300 | 1 | 14 | 1 | OK |
 
-Gesamt: 40 Listen, 40 exakt am Limit, alle innerhalb von 5 Punkten am Limit, alle SWC im Rahmen, alle genau 1 Lieutenant.
+Gesamt: 40 Listen, 26 exakt am Limit, alle innerhalb von 5 Punkten am Limit, alle SWC im Rahmen, alle genau 1 Lieutenant.
 
 ## Einbau
 
-- `band4/LISTEN.json` und `band5/LISTEN.json` (je 20 Listen), QR SVG+PNG je Liste unter `pages-upload/docs/assets/qr/` (lokal mit ReportLab-Matrix erzeugt, keine Scan-Prüfung).
+- `band4/LISTEN.json` und `band5/LISTEN.json` (je 20 Listen), QR SVG+PNG je Liste unter `docs/assets/qr/` (lokal mit ReportLab-Matrix erzeugt, keine Scan-Prüfung).
 - HTML: `missionen4.html` / `missionen5.html` je Mission aufklappbares Feld „Listen (Infinity Army)“ mit Links, kopierbaren Codes und QR-SVG.
 - PDF: Missionsbücher Band 4/5 je Mission Listen mit Code und QR-PNG.

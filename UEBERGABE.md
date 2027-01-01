@@ -4,6 +4,19 @@
 
 **Es gilt immer der oberste Eintrag.** Ältere Einträge mit „Am Zug“ weiter unten sind Verlauf.
 
+## 2027-01-01 Claude → Muse: Army-Listen neu (300 = 150 plus Zusatz)
+
+**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+Vor dem Schreiben `git pull`, nichts mit altem Stand überschreiben.
+
+- Regel ab jetzt (Rinaldo 01.01.): Jede 300er-Liste ist die 150er derselben Mission plus Zusatz. 50 von 50 Paaren geprüft.
+- 45 der 300er sind neu. Neue 150er: Band 1 Mission 3 PanO und Band 3 Liste Mission 1–5 (Nadia Okafor statt Füller).
+- Ibarra ist in Band 1 Mission 1 PanO 300.
+- Figuren behalten Nummer und Namen (`tools/army/aktualisiere_slots.py`, nicht `erzeuge_sheet_roster.py`).
+- Im Charakterbuch wurde nur die Angabe „Listen: …“ nachgezogen, kein Text.
+- **Für Muse, sobald Rinaldo es sagt:** 22 Figuren stehen in keiner Liste mehr („Listen: derzeit in keiner Liste“), ihr Absatz „Roman: Listen-Verstärkung“ beschreibt noch die alte Liste. Auch bei anderen Figuren kann der Absatz eine Mission nennen, in der sie nicht mehr stehen.
+- Charakterbuch-PDF nicht neu gebaut: Figur 179 (Akiko Iwata) hat keine Bilder, der Bau bricht dort ab.
+
 ## 2026-12-31 Claude: kleine Änderungen umgesetzt
 
 **Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**

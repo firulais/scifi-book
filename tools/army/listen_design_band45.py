@@ -20,11 +20,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from baue_listen import decode_list, encode_list, metadata, pruefe
-from listen_design import E, POOLS, gruppen, loese, qr_dateien
+from listen_design import E, POOLS, _vorher, gruppen, paar, qr_dateien
 
 ROOT = Path(__file__).resolve().parents[2]
 LINK = "https://infinitytheuniverse.com/army/list/{}"
-DATUM = "2026-12-29"
+DATUM = "2027-01-01"
 
 # Füller-Pool ALEPH SSS: generische Einheiten, keine benannten Charaktere,
 # keine Söldner (IDs >= 10000), keine Spec-Ops/Team-Ops, keine Netrods/Yudbots.
@@ -112,16 +112,13 @@ def baue_alle():
     for band in (4, 5):
         for mission in range(1, 6):
             for team, fid, kern, zusatz in teams(band, mission):
-                for limit in (300, 150):
+                basis = [E(fid, t[0], t[1], t[2], pg=t[3] if len(t) > 3 else 1)
+                         for t in kern]
+                beide = paar(fid, basis, _vorher(band, f"Band {band} Mission {mission} {team} 300"),
+                             band, f"{band}-{mission}-{team}-150")
+                for limit in (150, 300):
                     name = f"Band {band} Mission {mission} {team} {limit}"
-                    basis = [E(fid, t[0], t[1], t[2], pg=t[3] if len(t) > 3 else 1)
-                             for t in kern]
-                    if limit == 300:
-                        basis += [E(fid, t[0], t[1], t[2],
-                                    pg=t[3] if len(t) > 3 else 1)
-                                  for t in zusatz]
-                    eintraege = loese(fid, basis, limit,
-                                      seed=f"{band}-{mission}-{team}-{limit}")
+                    eintraege = beide[limit]
                     lst = {"faction": fid, "factionSlug": meta[fid]["slug"],
                            "name": name, "points": limit,
                            "groups": gruppen(eintraege, band, team)}

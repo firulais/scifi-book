@@ -5,8 +5,8 @@
   "mission": 1,
   "team": "PanO",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDEgUGFuTyAzMDCBLAIBAQAKAAUBBwAAAAEBBgAAAAEBAQAAAAgBAwAAAAkBAgAAAAMBAgAAAA4BAQAAABABAQAAABMBAQAAABMBAQAAAgEABQAkAQEAAAAPAQEAAAABAQgAAAAmAQEAAAAmAQEAAA%3D%3D",
-  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDEgUGFuTyAzMDCBLAIBAQAKAAUBBwAAAAEBBgAAAAEBAQAAAAgBAwAAAAkBAgAAAAMBAgAAAA4BAQAAABABAQAAABMBAQAAABMBAQAAAgEABQAkAQEAAAAPAQEAAAABAQgAAAAmAQEAAAAmAQEAAA%3D%3D",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDEgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAIcYAQMAAACDAQEGAAAAhxEBBAAAAIcLAQUAAACHcQEBAAAABQEBAAAAAwECAAACAQAFAA4BAQAAABABAQAAAA8BAQAAAAEBCAAAAAUBCgAA",
+  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDEgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAIcYAQMAAACDAQEGAAAAhxEBBAAAAIcLAQUAAACHcQEBAAAABQEBAAAAAwECAAACAQAFAA4BAQAAABABAQAAAA8BAQAAAAEBCAAAAAUBCgAA",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -27,75 +27,75 @@
     "neu": false
    },
    {
-    "rolle": "Aquila Guard",
-    "nr": 73,
-    "name": "Inês Carvalho",
+    "rolle": "Verstärkung (Redeye Close Air Support Squad)",
+    "nr": 109,
+    "name": "Ingrid Halvorsen",
     "neu": true
    },
    {
-    "rolle": "Swiss Guard",
-    "nr": 122,
-    "name": "André Fonseca",
+    "rolle": "Verstärkung (Locust, Clandestine Action Team)",
+    "nr": 93,
+    "name": "Luciana Prado",
     "neu": true
    },
    {
-    "rolle": "Nisse",
+    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
+    "nr": 85,
+    "name": "Tomás Almeida",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fennec Fusiliers)",
+    "nr": 84,
+    "name": "Beatriz Rocha",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Racerbots)",
+    "nr": 108,
+    "name": "Rook (Racerbots)",
+    "neu": true
+   },
+   {
+    "rolle": "Hauptmann Esteban Ibarra (ORC)",
+    "nr": 4,
+    "name": "Hauptmann Esteban Ibarra",
+    "neu": false
+   },
+   {
+    "rolle": "Verstärkung: Fernkampf (Nisse)",
     "nr": 128,
     "name": "Maja Eriksen",
     "neu": true
    },
    {
-    "rolle": "Trauma-Doc",
+    "rolle": "Verstärkung: Sanitäter (Trauma-Doc)",
     "nr": 136,
     "name": "Hanna Viklund",
     "neu": true
    },
    {
-    "rolle": "Pathfinder Dronbot",
+    "rolle": "Verstärkung: Beobachter (Pathfinder Dronbot)",
     "nr": 126,
     "name": "Halo (Pathfinder Dronbot)",
     "neu": true
    },
    {
-    "rolle": "Fugazi Dronbot",
-    "nr": 74,
-    "name": "Pip (Fugazi Dronbot)",
-    "neu": true
-   },
-   {
-    "rolle": "Fugazi Dronbot",
-    "nr": 75,
-    "name": "Mule (Fugazi Dronbot)",
-    "neu": true
-   },
-   {
-    "rolle": "Peacemaker",
-    "nr": 106,
-    "name": "Nudge (Peacemaker Armbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Machinist",
+    "rolle": "Verstärkung: Ingenieur (Machinist)",
     "nr": 130,
     "name": "Ricardo Tavares",
     "neu": true
    },
    {
-    "rolle": "Fusilier (Forward Observer)",
+    "rolle": "Verstärkung: Linie 2 (Fusilier, Forward Observer)",
     "nr": 132,
     "name": "Felipe Cardoso",
     "neu": true
    },
    {
-    "rolle": "Mulebot",
-    "nr": 76,
-    "name": "Echo (Mulebot)",
-    "neu": true
-   },
-   {
-    "rolle": "Mulebot",
-    "nr": 77,
-    "name": "Biscuit (Mulebot)",
+    "rolle": "Verstärkung (Orc Troops)",
+    "nr": 100,
+    "name": "Elin Karlsson",
     "neu": true
    }
   ]
@@ -165,8 +165,8 @@
   "mission": 1,
   "team": "Shasvastii",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAxIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCB9gECAAAAgf4BAgAAAIIQAQMAAACFCgEGAAAAghABAQAA",
-  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAxIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCB9gECAAAAgf4BAgAAAIIQAQMAAACFCgEGAAAAghABAQAA",
+  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAxIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAggABAQAAAIH2AQIAAACB%2FgECAAAAhRABAgAAAIUKAQcAAACFCgEGAAACAQAFAIH7AQEAAACCAQGHIwAAAIICAQIAAACCEAEDAAAAggQBBgAA",
+  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAxIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAggABAQAAAIH2AQIAAACB%2FgECAAAAhRABAgAAAIUKAQcAAACFCgEGAAACAQAFAIH7AQEAAACCAQGHIwAAAIICAQIAAACCEAEDAAAAggQBBgAA",
   "mitglieder": [
    {
     "rolle": "Sshae (Lieutenant)",
@@ -193,9 +193,27 @@
     "neu": false
    },
    {
-    "rolle": "Verstärkung: Nox 1",
-    "nr": 133,
-    "name": "Vhaelis",
+    "rolle": "Verstärkung (Shasvastii Seed-Soldiers)",
+    "nr": 116,
+    "name": "Thaevis",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)",
+    "nr": 95,
+    "name": "Ithae",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (T-Drones)",
+    "nr": 123,
+    "name": "Fable (T-Drones)",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Taigha Creatures)",
+    "nr": 124,
+    "name": "Widget (Taigha Creatures)",
     "neu": true
    },
    {
@@ -229,33 +247,15 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)",
-    "nr": 95,
-    "name": "Ithae",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (T-Drones)",
-    "nr": 123,
-    "name": "Fable (T-Drones)",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)",
     "nr": 114,
     "name": "Vhaeron",
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Shasvastii Nox Troops)",
-    "nr": 112,
-    "name": "Ssaevor",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)",
-    "nr": 115,
-    "name": "Isshael",
+    "rolle": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)",
+    "nr": 117,
+    "name": "Osshae",
     "neu": true
    }
   ]
@@ -325,8 +325,8 @@
   "mission": 2,
   "team": "PanO",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDIgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAAUBAQAAAA4BAQAAAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAAMBBgAAAgEABQAJAQIAAAADAQYAAAAkAQQAAACHCwEEAAAABAEFAAA%3D",
-  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDIgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAAUBAQAAAA4BAQAAAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAAMBBgAAAgEABQAJAQIAAAADAQYAAAAkAQQAAACHCwEEAAAABAEFAAA%3D",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDIgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAIcRAQYAAACHEAECAAAAhMYBBgAAAA0BBgAAAIcLAQUAAAAFAQEAAAAOAQEAAAIBAAUADwEBAAAAEAEBAAAAAQEBAAAAAQEIAAAACQECAAA%3D",
+  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDIgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAIcRAQYAAACHEAECAAAAhMYBBgAAAA0BBgAAAIcLAQUAAAAFAQEAAAAOAQEAAAIBAAUADwEBAAAAEAEBAAAAAQEBAAAAAQEIAAAACQECAAA%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -345,6 +345,36 @@
     "nr": 3,
     "name": "Lina Park",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
+    "nr": 85,
+    "name": "Tomás Almeida",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Black A.I.R.)",
+    "nr": 81,
+    "name": "Sofia Lindqvist",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Helot Militia)",
+    "nr": 90,
+    "name": "Marta Vieira",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Paradiso Croc Men)",
+    "nr": 102,
+    "name": "Sanna Laine",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fennec Fusiliers)",
+    "nr": 84,
+    "name": "Beatriz Rocha",
+    "neu": true
    },
    {
     "rolle": "Hauptmann Esteban Ibarra (ORC)",
@@ -383,39 +413,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung: Fernkampf (Nisse)",
-    "nr": 128,
-    "name": "Maja Eriksen",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung (Swiss Guard)",
     "nr": 122,
     "name": "André Fonseca",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Svalarheima Nisses)",
-    "nr": 120,
-    "name": "Bruno Carvalho",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Peacemaker Armbots)",
-    "nr": 106,
-    "name": "Nudge (Peacemaker Armbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fennec Fusiliers)",
-    "nr": 84,
-    "name": "Beatriz Rocha",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Neoterra Bolts)",
-    "nr": 97,
-    "name": "Henrik Dahl",
     "neu": true
    }
   ]
@@ -485,8 +485,8 @@
   "mission": 2,
   "team": "Shasvastii",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAyIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCFFgEEAAAAggQBAwAAAIIEAQIAAACB9QEDAAAAhQoBAQAA",
-  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAyIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCFFgEEAAAAggQBAwAAAIIEAQIAAACB9QEDAAAAhQoBAQAA",
+  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAyIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBCwAAAIH2AQQAAACFEAECAAAAgf8BAQAAAIUKAQcAAACFCgEGAAACAQAFAIH7AQEAAACCAQGHIwAAAIICAQIAAACCBAEDAAAAggQBAgAA",
+  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAyIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBCwAAAIH2AQQAAACFEAECAAAAgf8BAQAAAIUKAQcAAACFCgEGAAACAQAFAIH7AQEAAACCAQGHIwAAAIICAQIAAACCBAEDAAAAggQBAgAA",
   "mitglieder": [
    {
     "rolle": "Sshae (Lieutenant)",
@@ -513,9 +513,27 @@
     "neu": false
    },
    {
-    "rolle": "Verstärkung: Nox 1",
-    "nr": 133,
-    "name": "Vhaelis",
+    "rolle": "Verstärkung (Shasvastii Nox Troops)",
+    "nr": 112,
+    "name": "Ssaevor",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)",
+    "nr": 95,
+    "name": "Ithae",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Taigha Creatures)",
+    "nr": 124,
+    "name": "Widget (Taigha Creatures)",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (R-Drones)",
+    "nr": 107,
+    "name": "Sable (R-Drones)",
     "neu": true
    },
    {
@@ -549,12 +567,6 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Tensho Experts)",
-    "nr": 125,
-    "name": "Sshauna",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)",
     "nr": 117,
     "name": "Osshae",
@@ -564,18 +576,6 @@
     "rolle": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)",
     "nr": 118,
     "name": "Vornith",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung ('The Shrouded' Shasvastii Pioneer Corps)",
-    "nr": 79,
-    "name": "Sshaelith",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Shasvastii Nox Troops)",
-    "nr": 112,
-    "name": "Ssaevor",
     "neu": true
    }
   ]
@@ -645,8 +645,8 @@
   "mission": 3,
   "team": "PanO",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDMgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAAUBAQAAAA4BAQAAAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAAMBBgAAAgEABQAJAQMAAACFzQEFAAAAAQEIAAAAEAECAAAAAwECAAA%3D",
-  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDMgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAAUBAQAAAA4BAQAAAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAAMBBgAAAgEABQAJAQMAAACFzQEFAAAAAQEIAAAAEAECAAAAAwECAAA%3D",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDMgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAA0BBAAAABABAgAAAIcUAQEAAAADAQIAAACGHQEBAAAABQEBAAAADgEBAAACAQAFAA8BAQAAABABAQAAAAEBCAAAAAMBBgAAAIcSAQMAAA%3D%3D",
+  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDMgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAA0BBAAAABABAgAAAIcUAQEAAAADAQIAAACGHQEBAAAABQEBAAAADgEBAAACAQAFAA8BAQAAABABAQAAAAEBCAAAAAMBBgAAAIcSAQMAAA%3D%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -665,6 +665,36 @@
     "nr": 3,
     "name": "Lina Park",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Paradiso Croc Men)",
+    "nr": 102,
+    "name": "Sanna Laine",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Pathfinder Dronbots)",
+    "nr": 104,
+    "name": "Pixel (Pathfinder Dronbots)",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Scarecrows Active Recon Group)",
+    "nr": 110,
+    "name": "Tiago Ribeiro",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Svalarheima Nisses)",
+    "nr": 120,
+    "name": "Bruno Carvalho",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Motorized Bounty Hunters)",
+    "nr": 96,
+    "name": "Vera Lindt",
+    "neu": true
    },
    {
     "rolle": "Hauptmann Esteban Ibarra (ORC)",
@@ -691,12 +721,6 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung: Linie 1 (Fusilier)",
-    "nr": 131,
-    "name": "Noora Salmi",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung: Linie 2 (Fusilier, Forward Observer)",
     "nr": 132,
     "name": "Felipe Cardoso",
@@ -709,33 +733,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Swiss Guard)",
-    "nr": 122,
-    "name": "André Fonseca",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Karhu Special Group)",
-    "nr": 92,
-    "name": "Elias Norberg",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fusiliers)",
-    "nr": 88,
-    "name": "Clara Mendes",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Pathfinder Dronbots)",
-    "nr": 104,
-    "name": "Pixel (Pathfinder Dronbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Svalarheima Nisses)",
-    "nr": 120,
-    "name": "Bruno Carvalho",
+    "rolle": "Verstärkung (Griffin Troops)",
+    "nr": 141,
+    "name": "Camila Duarte",
     "neu": true
    }
   ]
@@ -746,8 +746,8 @@
   "mission": 3,
   "team": "PanO",
   "punkte": 150,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDMgUGFuTyAxNTCAlgEBAQAIAAEBCgAAAAEBBgAAAAEBAQAAAAUBCwAAAAUBAgAAABABAgAAACQBAQAAABIBBQAA",
-  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDMgUGFuTyAxNTCAlgEBAQAIAAEBCgAAAAEBBgAAAAEBAQAAAAUBCwAAAAUBAgAAABABAgAAACQBAQAAABIBBQAA",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDMgUGFuTyAxNTCAlgEBAQAIAAEBCgAAAAEBBgAAAAEBAQAAAA0BBAAAABABAgAAAIcUAQEAAAADAQIAAACGHQEBAAA%3D",
+  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDMgUGFuTyAxNTCAlgEBAQAIAAEBCgAAAAEBBgAAAAEBAQAAAA0BBAAAABABAgAAAIcUAQEAAAADAQIAAACGHQEBAAA%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -768,15 +768,9 @@
     "neu": false
    },
    {
-    "rolle": "Verstärkung (Orc Troops)",
-    "nr": 100,
-    "name": "Elin Karlsson",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Orc Troops)",
-    "nr": 101,
-    "name": "Diogo Martins",
+    "rolle": "Verstärkung (Paradiso Croc Men)",
+    "nr": 102,
+    "name": "Sanna Laine",
     "neu": true
    },
    {
@@ -786,15 +780,21 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Peacemaker Armbots)",
-    "nr": 106,
-    "name": "Nudge (Peacemaker Armbots)",
+    "rolle": "Verstärkung (Scarecrows Active Recon Group)",
+    "nr": 110,
+    "name": "Tiago Ribeiro",
     "neu": true
    },
    {
-    "rolle": "Verstärkung ('Clipper' Dronbots)",
-    "nr": 78,
-    "name": "Orbit ('Clipper' Dronbots)",
+    "rolle": "Verstärkung (Svalarheima Nisses)",
+    "nr": 120,
+    "name": "Bruno Carvalho",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Motorized Bounty Hunters)",
+    "nr": 96,
+    "name": "Vera Lindt",
     "neu": true
    }
   ]
@@ -805,8 +805,8 @@
   "mission": 3,
   "team": "Shasvastii",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAzIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCB9QEEAAAAguUBAQAAAIH2AQIAAACCAQGHIgAAAIH%2BAQIAAA%3D%3D",
-  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAzIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCB9QEEAAAAguUBAQAAAIH2AQIAAACCAQGHIgAAAIH%2BAQIAAA%3D%3D",
+  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAzIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAgfYBAwAAAIH%2BAQEAAACFFgEDAAAAgf8BAQAAAIUKAQEAAACFCgEHAAACAQAFAIUKAQYAAACB%2BwEBAAAAggIBAgAAAIH1AQQAAACCEAEIAAA%3D",
+  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiAzIFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAgfYBAwAAAIH%2BAQEAAACFFgEDAAAAgf8BAQAAAIUKAQEAAACFCgEHAAACAQAFAIUKAQYAAACB%2BwEBAAAAggIBAgAAAIH1AQQAAACCEAEIAAA%3D",
   "mitglieder": [
    {
     "rolle": "Sshae (Lieutenant)",
@@ -833,6 +833,30 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)",
+    "nr": 95,
+    "name": "Ithae",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (T-Drones)",
+    "nr": 123,
+    "name": "Fable (T-Drones)",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Tensho Experts)",
+    "nr": 125,
+    "name": "Sshauna",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (R-Drones)",
+    "nr": 107,
+    "name": "Sable (R-Drones)",
+    "neu": true
+   },
+   {
     "rolle": "Verstärkung: Nox 1",
     "nr": 133,
     "name": "Vhaelis",
@@ -857,12 +881,6 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung: Tarnung (Cadmus)",
-    "nr": 137,
-    "name": "Ithunor",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung: Fernkampf (Haiduk)",
     "nr": 127,
     "name": "Ithvar",
@@ -875,27 +893,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (E-Drones)",
-    "nr": 83,
-    "name": "Tango (E-Drones)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)",
-    "nr": 95,
-    "name": "Ithae",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Shasvastii Airborne Infiltration Group Cadmus)",
-    "nr": 111,
-    "name": "Othun",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (T-Drones)",
-    "nr": 123,
-    "name": "Fable (T-Drones)",
+    "rolle": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)",
+    "nr": 114,
+    "name": "Vhaeron",
     "neu": true
    }
   ]
@@ -965,8 +965,8 @@
   "mission": 4,
   "team": "PanO",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDQgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAAUBAQAAAA4BAQAAAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAAMBBgAAAgEABQCGcwEBAAAAhxEBBAAAAIMBAQQAAACHFAEEAAAAhwsBCgAA",
-  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDQgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAAUBAQAAAA4BAQAAAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAAMBBgAAAgEABQCGcwEBAAAAhxEBBAAAAIMBAQQAAACHFAEEAAAAhwsBCgAA",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDQgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAIXMAQQAAACFzAEBAAAAhh0BAwAAAIMBAQMAAACHEQEGAAAABQEBAAAADgEBAAACAQAFAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAIZzAQEAAA%3D%3D",
+  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDQgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAIXMAQQAAACFzAEBAAAAhh0BAwAAAIMBAQMAAACHEQEGAAAABQEBAAAADgEBAAACAQAFAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAIZzAQEAAA%3D%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -985,6 +985,36 @@
     "nr": 3,
     "name": "Lina Park",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Nøkken, Special Intervention And Recon Team)",
+    "nr": 98,
+    "name": "Ana Beatriz Sousa",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Nøkken, Special Intervention And Recon Team)",
+    "nr": 99,
+    "name": "Miguel Santos",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Motorized Bounty Hunters)",
+    "nr": 96,
+    "name": "Vera Lindt",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Locust, Clandestine Action Team)",
+    "nr": 93,
+    "name": "Luciana Prado",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
+    "nr": 85,
+    "name": "Tomás Almeida",
+    "neu": true
    },
    {
     "rolle": "Hauptmann Esteban Ibarra (ORC)",
@@ -1023,39 +1053,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung: Fernkampf (Nisse)",
-    "nr": 128,
-    "name": "Maja Eriksen",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)",
     "nr": 119,
     "name": "Aino Korhonen",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
-    "nr": 85,
-    "name": "Tomás Almeida",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Locust, Clandestine Action Team)",
-    "nr": 93,
-    "name": "Luciana Prado",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Scarecrows Active Recon Group)",
-    "nr": 110,
-    "name": "Tiago Ribeiro",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fennec Fusiliers)",
-    "nr": 84,
-    "name": "Beatriz Rocha",
     "neu": true
    }
   ]
@@ -1125,8 +1125,8 @@
   "mission": 4,
   "team": "Shasvastii",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiA0IFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCB9QEIAAAAghABAwAAAIIQAQcAAACCAQGHIgAAAIH8AQEAAA%3D%3D",
-  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiA0IFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCB9QEIAAAAghABAwAAAIIQAQcAAACCAQGHIgAAAIH8AQEAAA%3D%3D",
+  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiA0IFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAghABCAAAAIH2AQIAAACFCgEBAAAAhQoBBwAAAIUKAQYAAACB%2BwEBAAACAQAEAIIBAYcjAAAAggIBAgAAAIH1AQgAAACCAQGHIgAA",
+  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiA0IFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAghABCAAAAIH2AQIAAACFCgEBAAAAhQoBBwAAAIUKAQYAAACB%2BwEBAAACAQAEAIIBAYcjAAAAggIBAgAAAIH1AQgAAACCAQGHIgAA",
   "mitglieder": [
    {
     "rolle": "Sshae (Lieutenant)",
@@ -1151,6 +1151,18 @@
     "nr": 9,
     "name": "Othae, der Samenwächter",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)",
+    "nr": 114,
+    "name": "Vhaeron",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)",
+    "nr": 95,
+    "name": "Ithae",
+    "neu": true
    },
    {
     "rolle": "Verstärkung: Nox 1",
@@ -1195,27 +1207,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)",
-    "nr": 114,
-    "name": "Vhaeron",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)",
-    "nr": 115,
-    "name": "Isshael",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung (Shasvastii Airborne Infiltration Group Cadmus)",
     "nr": 111,
     "name": "Othun",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (M-Drones)",
-    "nr": 94,
-    "name": "Miso (M-Drones)",
     "neu": true
    }
   ]
@@ -1273,8 +1267,8 @@
   "mission": 5,
   "team": "PanO",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDUgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAAUBAQAAAA4BAQAAAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAAMBBgAAAgEABQCHDgECAAAABQEKAAAAAwECAAAAhwsBCQAAAAQBCQAA",
-  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDUgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAAUBAQAAAA4BAQAAAA8BAQAAABABAQAAAAEBAQAAAAEBCAAAAAMBBgAAAgEABQCHDgECAAAABQEKAAAAAwECAAAAhwsBCQAAAAQBCQAA",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDUgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAITGAQMAAAABAQUAAACHDAEDAAAADgEBAAAADQEFAAAADQECAAAABQEBAAACAQAFAA8BAQAAABABAQAAAAEBAQAAAAMBBgAAAIZzAQEAAA%3D%3D",
+  "code": "ZQpwYW5vY2VhbmlhGUJhbmQgMSBNaXNzaW9uIDUgUGFuTyAzMDCBLAIBAQAKAAEBCgAAAAEBBgAAAAEBAQAAAITGAQMAAAABAQUAAACHDAEDAAAADgEBAAAADQEFAAAADQECAAAABQEBAAACAQAFAA8BAQAAABABAQAAAAEBAQAAAAMBBgAAAIZzAQEAAA%3D%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -1295,16 +1289,46 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Helot Militia)",
+    "nr": 90,
+    "name": "Marta Vieira",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fusiliers)",
+    "nr": 88,
+    "name": "Clara Mendes",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Bca Magistrates)",
+    "nr": 80,
+    "name": "Mateo Ferreira",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung ('Trauma-Docs')",
+    "nr": 136,
+    "name": "Hanna Viklund",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Paradiso Croc Men)",
+    "nr": 102,
+    "name": "Sanna Laine",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Paradiso Croc Men)",
+    "nr": 103,
+    "name": "Pedro Oliveira",
+    "neu": true
+   },
+   {
     "rolle": "Hauptmann Esteban Ibarra (ORC)",
     "nr": 4,
     "name": "Hauptmann Esteban Ibarra",
     "neu": false
-   },
-   {
-    "rolle": "Verstärkung: Sanitäter (Trauma-Doc)",
-    "nr": 136,
-    "name": "Hanna Viklund",
-    "neu": true
    },
    {
     "rolle": "Verstärkung: Ingenieur (Machinist)",
@@ -1325,45 +1349,15 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung: Linie 2 (Fusilier, Forward Observer)",
-    "nr": 132,
-    "name": "Felipe Cardoso",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung: Fernkampf (Nisse)",
     "nr": 128,
     "name": "Maja Eriksen",
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Drummers, Mobile Support Section)",
-    "nr": 82,
-    "name": "Anders Björk",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Orc Troops)",
-    "nr": 100,
-    "name": "Elin Karlsson",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Svalarheima Nisses)",
-    "nr": 120,
-    "name": "Bruno Carvalho",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fennec Fusiliers)",
-    "nr": 84,
-    "name": "Beatriz Rocha",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Neoterra Bolts)",
-    "nr": 97,
-    "name": "Henrik Dahl",
+    "rolle": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)",
+    "nr": 119,
+    "name": "Aino Korhonen",
     "neu": true
    }
   ]
@@ -1439,8 +1433,8 @@
   "mission": 5,
   "team": "Shasvastii",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiA1IFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCB9QEEAAAAhQ4BAgAAAIUKAQcAAACB9gECAAAAhQoBAwAA",
-  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiA1IFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAhQoBAQAAAIUKAQcAAACFCgEGAAAAgfsBAQAAAIIBAYcjAAAAggIBAgAAAgEABQCB9QEEAAAAhQ4BAgAAAIUKAQcAAACB9gECAAAAhQoBAwAA",
+  "link": "https://infinitytheuniverse.com/army/list/glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiA1IFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAgfsBBQAAAIIQAQQAAACFFgEDAAAAhQoBAQAAAIUKAQcAAACFCgEGAAACAQAFAIIBAYcjAAAAggIBAgAAAIH1AQQAAACFDgECAAAAhQoBBwAA",
+  "code": "glsKc2hhc3Zhc3RpaR9CYW5kIDEgTWlzc2lvbiA1IFNoYXN2YXN0aWkgMzAwgSwCAQEACgCFCgEKAAAAgfYBAwAAAIH1AQUAAACCAAEBAAAAgfsBBQAAAIIQAQQAAACFFgEDAAAAhQoBAQAAAIUKAQcAAACFCgEGAAACAQAFAIIBAYcjAAAAggIBAgAAAIH1AQQAAACFDgECAAAAhQoBBwAA",
   "mitglieder": [
    {
     "rolle": "Sshae (Lieutenant)",
@@ -1467,6 +1461,24 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Med-Tech Obsidon Medchanoids)",
+    "nr": 135,
+    "name": "Othaelis",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)",
+    "nr": 114,
+    "name": "Vhaeron",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Tensho Experts)",
+    "nr": 125,
+    "name": "Sshauna",
+    "neu": true
+   },
+   {
     "rolle": "Verstärkung: Nox 1",
     "nr": 133,
     "name": "Vhaelis",
@@ -1482,12 +1494,6 @@
     "rolle": "Verstärkung: Hacker (Nox)",
     "nr": 129,
     "name": "Nhaevor",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung: Sanitäter (Med-Tech Obsidon)",
-    "nr": 135,
-    "name": "Othaelis",
     "neu": true
    },
    {
@@ -1518,18 +1524,6 @@
     "rolle": "Verstärkung (Shasvastii Nox Troops)",
     "nr": 112,
     "name": "Ssaevor",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)",
-    "nr": 95,
-    "name": "Ithae",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Shasvastii Nox Troops)",
-    "nr": 113,
-    "name": "Nhaelis",
     "neu": true
    }
   ]
@@ -1593,8 +1587,8 @@
   "mission": 1,
   "team": "Kestrel",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDEgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcOAQIAAAARAQEAAACHFAECAAAAhyABAwAAAIcRAQQAAA%3D%3D",
-  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDEgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcOAQIAAAARAQEAAACHFAECAAAAhyABAwAAAIcRAQQAAA%3D%3D",
+  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDEgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHEAEBAAAAhw0BAwAAAIcOAQUAAACHCwEFAAAAhwwBAQAAAA4BAQAAAgEABQAPAQEAAACHCwEBAAAAhxEBAgAAAIcSAQEAAACHGAECAAA%3D",
+  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDEgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHEAEBAAAAhw0BAwAAAIcOAQUAAACHCwEFAAAAhwwBAQAAAA4BAQAAAgEABQAPAQEAAACHCwEBAAAAhxEBAgAAAIcSAQEAAACHGAECAAA%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant, Fennec)",
@@ -1619,6 +1613,30 @@
     "nr": 56,
     "name": "Noah Bennett",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Black A.I.R.)",
+    "nr": 81,
+    "name": "Sofia Lindqvist",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Blink Team)",
+    "nr": 139,
+    "name": "Otto Lindholm",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Drummers, Mobile Support Section)",
+    "nr": 82,
+    "name": "Anders Björk",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fennec Fusiliers)",
+    "nr": 84,
+    "name": "Beatriz Rocha",
+    "neu": true
    },
    {
     "rolle": "Oberstin Vivian Cross (Magistrate)",
@@ -1657,33 +1675,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Drummers, Mobile Support Section)",
-    "nr": 82,
-    "name": "Anders Björk",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung ('Sierra' Dronbots)",
-    "nr": 138,
-    "name": "Drift ('Sierra' Dronbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Scarecrows Active Recon Group)",
-    "nr": 110,
-    "name": "Tiago Ribeiro",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Yamabushi)",
-    "nr": 153,
-    "name": "Kaito Suzuki",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
-    "nr": 85,
-    "name": "Tomás Almeida",
+    "rolle": "Verstärkung (Redeye Close Air Support Squad)",
+    "nr": 109,
+    "name": "Ingrid Halvorsen",
     "neu": true
    }
   ]
@@ -1753,8 +1747,8 @@
   "mission": 1,
   "team": "Shindenbutai",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDEgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIcbAQYAAACAngEEAAAAgIcBBQAA",
-  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDEgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIcbAQYAAACAngEEAAAAgIcBBQAA",
+  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDEgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAgKIBAwAAAIciAQEAAACHHwEBAAAAhxkBAQAAAgEABQCHGwEBAAAAhxsBAwAAAIchAQEAAACHGwEGAAAAgJ4BBAAA",
+  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDEgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAgKIBAwAAAIciAQEAAACHHwEBAAAAhxkBAQAAAgEABQCHGwEBAAAAhxsBAwAAAIchAQEAAACHGwEGAAAAgJ4BBAAA",
   "mitglieder": [
    {
     "rolle": "Akari Tanabe (Lieutenant, Senku)",
@@ -1793,15 +1787,21 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Yáopú Pangguling)",
+    "nr": 154,
+    "name": "Mango (Yáopú Pangguling)",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Nokizaru Unit)",
+    "nr": 147,
+    "name": "Sota Nakamura",
+    "neu": true
+   },
+   {
     "rolle": "Kenjiro Sato (Hatamoto)",
     "nr": 52,
     "name": "Kenjiro Sato",
-    "neu": false
-   },
-   {
-    "rolle": "Reiko Amamiya (Teishin, Kempeitai-Ersatz)",
-    "nr": 53,
-    "name": "Reiko Amamiya",
     "neu": false
    },
    {
@@ -1838,12 +1838,6 @@
     "rolle": "Verstärkung (Tokusetsu Butai)",
     "nr": 152,
     "name": "Mei Tanaka",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Ninjas)",
-    "nr": 146,
-    "name": "Yuki Mori",
     "neu": true
    }
   ]
@@ -1913,8 +1907,8 @@
   "mission": 2,
   "team": "Kestrel",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDIgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcTAQIAAAAkAQQAAAAQAQIAAACHEgEBAAAAEAEBAAA%3D",
-  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDIgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcTAQIAAAAkAQQAAAAQAQIAAACHEgEBAAAAEAEBAAA%3D",
+  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDIgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHIAEEAAAADwEJAAAAhwwBAgAAABEBAgAAAIcLAQcAAACHDAEBAAACAQAFAA4BAQAAAIcLAQEAAACHEQECAAAAhxIBAQAAAIZzAQEAAA%3D%3D",
+  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDIgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHIAEEAAAADwEJAAAAhwwBAgAAABEBAgAAAIcLAQcAAACHDAEBAAACAQAFAA4BAQAAAIcLAQEAAACHEQECAAAAhxIBAQAAAIZzAQEAAA%3D%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant, Fennec)",
@@ -1941,6 +1935,36 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Yamabushi)",
+    "nr": 153,
+    "name": "Kaito Suzuki",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Machinists)",
+    "nr": 130,
+    "name": "Ricardo Tavares",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Bca Magistrates)",
+    "nr": 80,
+    "name": "Mateo Ferreira",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung ('Sierra' Dronbots)",
+    "nr": 138,
+    "name": "Drift ('Sierra' Dronbots)",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fennec Fusiliers)",
+    "nr": 84,
+    "name": "Beatriz Rocha",
+    "neu": true
+   },
+   {
     "rolle": "Oberstin Vivian Cross (Magistrate)",
     "nr": 55,
     "name": "Vivian Cross",
@@ -1950,12 +1974,6 @@
     "rolle": "Verstärkung: Sanitäter (Trauma-Doc)",
     "nr": 136,
     "name": "Hanna Viklund",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung: Ingenieur (Machinist)",
-    "nr": 130,
-    "name": "Ricardo Tavares",
     "neu": true
    },
    {
@@ -1977,33 +1995,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Hetkari Shooters)",
-    "nr": 144,
-    "name": "Rita Monteiro",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Peacemaker Armbots)",
-    "nr": 106,
-    "name": "Nudge (Peacemaker Armbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Pathfinder Dronbots)",
-    "nr": 104,
-    "name": "Pixel (Pathfinder Dronbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Griffin Troops)",
-    "nr": 141,
-    "name": "Camila Duarte",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Pathfinder Dronbots)",
-    "nr": 105,
-    "name": "Comet (Pathfinder Dronbots)",
+    "rolle": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)",
+    "nr": 119,
+    "name": "Aino Korhonen",
     "neu": true
    }
   ]
@@ -2079,8 +2073,8 @@
   "mission": 2,
   "team": "Shindenbutai",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDIgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIcfAQEAAACAhwEEAAAAgKIBAgAA",
-  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDIgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIcfAQEAAACAhwEEAAAAgKIBAgAA",
+  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDIgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAgIcBBwAAAICeAQIAAACHKQEBAAAAhx8BAQAAAgEABQCHGQEBAAAAhxsBAQAAAIcbAQMAAACHIQEBAAAAhx4BAQAA",
+  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDIgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAgIcBBwAAAICeAQIAAACHKQEBAAAAhx8BAQAAAgEABQCHGQEBAAAAhxsBAQAAAIcbAQMAAACHIQEBAAAAhx4BAQAA",
   "mitglieder": [
    {
     "rolle": "Akari Tanabe (Lieutenant, Senku)",
@@ -2119,15 +2113,27 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Ninjas)",
+    "nr": 146,
+    "name": "Yuki Mori",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Tokusetsu Butai)",
+    "nr": 152,
+    "name": "Mei Tanaka",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Robio Aibōt)",
+    "nr": 148,
+    "name": "Static (Robio Aibōt)",
+    "neu": true
+   },
+   {
     "rolle": "Kenjiro Sato (Hatamoto)",
     "nr": 52,
     "name": "Kenjiro Sato",
-    "neu": false
-   },
-   {
-    "rolle": "Reiko Amamiya (Teishin, Kempeitai-Ersatz)",
-    "nr": 53,
-    "name": "Reiko Amamiya",
     "neu": false
    },
    {
@@ -2155,21 +2161,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Hatamoto Imperial Guard)",
-    "nr": 143,
-    "name": "Haruka Ishida",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Ninjas)",
-    "nr": 146,
-    "name": "Yuki Mori",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Yáopú Pangguling)",
-    "nr": 154,
-    "name": "Mango (Yáopú Pangguling)",
+    "rolle": "Verstärkung (Shizoku Kōgeki-Tai)",
+    "nr": 150,
+    "name": "Ren Takahashi",
     "neu": true
    }
   ]
@@ -2245,8 +2239,8 @@
   "mission": 3,
   "team": "Kestrel",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDMgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcXAQUAAAAQAQEAAACHFAEDAAAAIwECAAAAhw4BBQAA",
-  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDMgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcXAQUAAAAQAQEAAACHFAEDAAAAIwECAAAAhw4BBQAA",
+  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDMgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDQEBAAAAhxABBAAAAIcMAQEAAACHCwEJAAAAhwwBAQAAAA4BAQAAAgEABQAPAQEAAACHCwEBAAAAhxEBAgAAAIcSAQEAAACHGAECAAA%3D",
+  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDMgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDQEBAAAAhxABBAAAAIcMAQEAAACHCwEJAAAAhwwBAQAAAA4BAQAAAgEABQAPAQEAAACHCwEBAAAAhxEBAgAAAIcSAQEAAACHGAECAAA%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant, Fennec)",
@@ -2271,6 +2265,30 @@
     "nr": 56,
     "name": "Noah Bennett",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Blink Team)",
+    "nr": 139,
+    "name": "Otto Lindholm",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Black A.I.R.)",
+    "nr": 81,
+    "name": "Sofia Lindqvist",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Bca Magistrates)",
+    "nr": 80,
+    "name": "Mateo Ferreira",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fennec Fusiliers)",
+    "nr": 84,
+    "name": "Beatriz Rocha",
+    "neu": true
    },
    {
     "rolle": "Oberstin Vivian Cross (Magistrate)",
@@ -2309,33 +2327,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Team Crux Father-Knights)",
-    "nr": 151,
-    "name": "Lars Nyberg",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Pathfinder Dronbots)",
-    "nr": 104,
-    "name": "Pixel (Pathfinder Dronbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Scarecrows Active Recon Group)",
-    "nr": 110,
-    "name": "Tiago Ribeiro",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Bulleteer Armbots)",
-    "nr": 140,
-    "name": "Pepper (Bulleteer Armbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Drummers, Mobile Support Section)",
-    "nr": 82,
-    "name": "Anders Björk",
+    "rolle": "Verstärkung (Redeye Close Air Support Squad)",
+    "nr": 109,
+    "name": "Ingrid Halvorsen",
     "neu": true
    }
   ]
@@ -2405,8 +2399,8 @@
   "mission": 3,
   "team": "Shindenbutai",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDMgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIcfAQEAAACAnwECAAAAhxsBBAAA",
-  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDMgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIcfAQEAAACAnwECAAAAhxsBBAAA",
+  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDMgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAgJ4BAgAAAIcdAQUAAACHGQEEAAAAhx8BAQAAAgEABQCHGwEBAAAAhxsBAwAAAIchAQEAAACHHwEBAAAAgJ8BAgAA",
+  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDMgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAgJ4BAgAAAIcdAQUAAACHGQEEAAAAhx8BAQAAAgEABQCHGwEBAAAAhxsBAwAAAIchAQEAAACHHwEBAAAAgJ8BAgAA",
   "mitglieder": [
    {
     "rolle": "Akari Tanabe (Lieutenant, Senku)",
@@ -2445,22 +2439,28 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Tokusetsu Butai)",
+    "nr": 152,
+    "name": "Mei Tanaka",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Jizamurai Hanryodan)",
+    "nr": 145,
+    "name": "Ken Watanabe",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Senku Troops)",
+    "nr": 160,
+    "name": "Sakura Hayashi",
+    "neu": true
+   },
+   {
     "rolle": "Kenjiro Sato (Hatamoto)",
     "nr": 52,
     "name": "Kenjiro Sato",
     "neu": false
-   },
-   {
-    "rolle": "Reiko Amamiya (Teishin, Kempeitai-Ersatz)",
-    "nr": 53,
-    "name": "Reiko Amamiya",
-    "neu": false
-   },
-   {
-    "rolle": "Verstärkung: Linie 1 (Senku, Keisotsu-Ersatz)",
-    "nr": 160,
-    "name": "Sakura Hayashi",
-    "neu": true
    },
    {
     "rolle": "Verstärkung: Linie 2 (Tanuki, Keisotsu-Ersatz)",
@@ -2490,12 +2490,6 @@
     "rolle": "Verstärkung (Yáoxiè Rui Shi)",
     "nr": 156,
     "name": "Vesper (Yáoxiè Rui Shi)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (S.T.R.S. Tanuki  Team)",
-    "nr": 149,
-    "name": "Aya Kobayashi",
     "neu": true
    }
   ]
@@ -2571,8 +2565,8 @@
   "mission": 4,
   "team": "Kestrel",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDQgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcOAQIAAAAkAQQAAACHEQEGAAAAhxEBAgAAAIcRAQUAAA%3D%3D",
-  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDQgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcOAQIAAAAkAQQAAACHEQEGAAAAhxEBAgAAAIcRAQUAAA%3D%3D",
+  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDQgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAAAPAQgAAACHDAEDAAAAhxIBAwAAAIcLAQUAAACHDAEBAAAADgEBAAACAQAFAIcLAQEAAACHEQECAAAAhxIBAQAAAIcOAQIAAAAQAQIAAA%3D%3D",
+  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDQgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAAAPAQgAAACHDAEDAAAAhxIBAwAAAIcLAQUAAACHDAEBAAAADgEBAAACAQAFAIcLAQEAAACHEQECAAAAhxIBAQAAAIcOAQIAAAAQAQIAAA%3D%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant, Fennec)",
@@ -2599,6 +2593,30 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Machinists)",
+    "nr": 130,
+    "name": "Ricardo Tavares",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Bca Magistrates)",
+    "nr": 80,
+    "name": "Mateo Ferreira",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Griffin Troops)",
+    "nr": 141,
+    "name": "Camila Duarte",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fennec Fusiliers)",
+    "nr": 84,
+    "name": "Beatriz Rocha",
+    "neu": true
+   },
+   {
     "rolle": "Oberstin Vivian Cross (Magistrate)",
     "nr": 55,
     "name": "Vivian Cross",
@@ -2608,12 +2626,6 @@
     "rolle": "Verstärkung: Sanitäter (Trauma-Doc)",
     "nr": 136,
     "name": "Hanna Viklund",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung: Ingenieur (Machinist)",
-    "nr": 130,
-    "name": "Ricardo Tavares",
     "neu": true
    },
    {
@@ -2641,27 +2653,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Peacemaker Armbots)",
-    "nr": 106,
-    "name": "Nudge (Peacemaker Armbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
-    "nr": 85,
-    "name": "Tomás Almeida",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
-    "nr": 86,
-    "name": "Freya Nilsen",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
-    "nr": 87,
-    "name": "Rafael Costa",
+    "rolle": "Verstärkung (Pathfinder Dronbots)",
+    "nr": 104,
+    "name": "Pixel (Pathfinder Dronbots)",
     "neu": true
    }
   ]
@@ -2731,8 +2725,8 @@
   "mission": 4,
   "team": "Shindenbutai",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDQgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIceAQMAAACHIAEFAAAAgKABAgAA",
-  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDQgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIceAQMAAACHIAEFAAAAgKABAgAA",
+  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDQgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAgIcBCQAAAICeAQQAAACHHwEBAAAAhxkBAQAAAgEABQCHGwEBAAAAhxsBAwAAAIchAQEAAACHIAEFAAAAhyIBAQAA",
+  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDQgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAgIcBCQAAAICeAQQAAACHHwEBAAAAhxkBAQAAAgEABQCHGwEBAAAAhxsBAwAAAIchAQEAAACHIAEFAAAAhyIBAQAA",
   "mitglieder": [
    {
     "rolle": "Akari Tanabe (Lieutenant, Senku)",
@@ -2771,15 +2765,21 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Ninjas)",
+    "nr": 146,
+    "name": "Yuki Mori",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Tokusetsu Butai)",
+    "nr": 152,
+    "name": "Mei Tanaka",
+    "neu": true
+   },
+   {
     "rolle": "Kenjiro Sato (Hatamoto)",
     "nr": 52,
     "name": "Kenjiro Sato",
-    "neu": false
-   },
-   {
-    "rolle": "Reiko Amamiya (Teishin, Kempeitai-Ersatz)",
-    "nr": 53,
-    "name": "Reiko Amamiya",
     "neu": false
    },
    {
@@ -2807,21 +2807,15 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Shizoku Kōgeki-Tai)",
-    "nr": 150,
-    "name": "Ren Takahashi",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung (Yamabushi)",
     "nr": 153,
     "name": "Kaito Suzuki",
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Yáoxiè Lù Duān)",
-    "nr": 155,
-    "name": "Quill (Yáoxiè Lù Duān)",
+    "rolle": "Verstärkung (Nokizaru Unit)",
+    "nr": 147,
+    "name": "Sota Nakamura",
     "neu": true
    }
   ]
@@ -2891,8 +2885,8 @@
   "mission": 5,
   "team": "Kestrel",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDUgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcSAQMAAACHEgEBAAAAhxQBAgAAAIcLAQIAAACHDAEBAAA%3D",
-  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDUgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAACHDAEBAAAADgEBAAAADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAACAQAFAIcSAQMAAACHEgEBAAAAhxQBAgAAAIcLAQIAAACHDAEBAAA%3D",
+  "link": "https://infinitytheuniverse.com/army/list/axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDUgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAAAjAQIAAACHFAEBAAAAEAECAAAAhxEBAQAAAIcMAQEAAAAOAQEAAAIBAAUADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAAAhw4BAgAA",
+  "code": "axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlHEJhbmQgMiBNaXNzaW9uIDUgS2VzdHJlbCAzMDCBLAIBAQAKAIcLAQsAAACHCwEHAAAAhwsBAQAAAIcUAQUAAAAjAQIAAACHFAEBAAAAEAECAAAAhxEBAQAAAIcMAQEAAAAOAQEAAAIBAAUADwEBAAAAhwsBAQAAAIcRAQIAAACHEgEBAAAAhw4BAgAA",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant, Fennec)",
@@ -2917,6 +2911,30 @@
     "nr": 56,
     "name": "Noah Bennett",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Bulleteer Armbots)",
+    "nr": 140,
+    "name": "Pepper (Bulleteer Armbots)",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Scarecrows Active Recon Group)",
+    "nr": 110,
+    "name": "Tiago Ribeiro",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Pathfinder Dronbots)",
+    "nr": 104,
+    "name": "Pixel (Pathfinder Dronbots)",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
+    "nr": 85,
+    "name": "Tomás Almeida",
+    "neu": true
    },
    {
     "rolle": "Oberstin Vivian Cross (Magistrate)",
@@ -2955,33 +2973,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Griffin Troops)",
-    "nr": 141,
-    "name": "Camila Duarte",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Griffin Troops)",
-    "nr": 142,
-    "name": "Viktor Aas",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Scarecrows Active Recon Group)",
-    "nr": 110,
-    "name": "Tiago Ribeiro",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fennec Fusiliers)",
-    "nr": 84,
-    "name": "Beatriz Rocha",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Bca Magistrates)",
-    "nr": 80,
-    "name": "Mateo Ferreira",
+    "rolle": "Verstärkung (Drummers, Mobile Support Section)",
+    "nr": 82,
+    "name": "Anders Björk",
     "neu": true
    }
   ]
@@ -3051,8 +3045,8 @@
   "mission": 5,
   "team": "Shindenbutai",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDUgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIcfAQEAAACAhwEBAAAAgJ4BBAAA",
-  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDUgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhx8BAQAAAIccAQEAAACHGQEBAAAAhxsBAQAAAgEABQCHGwEDAAAAhyEBAQAAAIcfAQEAAACAhwEBAAAAgJ4BBAAA",
+  "link": "https://infinitytheuniverse.com/army/list/hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDUgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhxsBAgAAAICfAQIAAACHKQEBAAAAhx8BAQAAAgEABQCHGQEBAAAAhxsBAQAAAIcbAQMAAACHIQEBAAAAhx4BAQAA",
+  "code": "hE4Mc2hpbmRlbmJ1dGFpIUJhbmQgMiBNaXNzaW9uIDUgU2hpbmRlbmJ1dGFpIDMwMIEsAgEBAAoAhxkBCAAAAIcZAQEAAACApwECAAAAhx0BAQAAAIciAQMAAACAngEBAAAAhxsBAgAAAICfAQIAAACHKQEBAAAAhx8BAQAAAgEABQCHGQEBAAAAhxsBAQAAAIcbAQMAAACHIQEBAAAAhx4BAQAA",
   "mitglieder": [
    {
     "rolle": "Akari Tanabe (Lieutenant, Senku)",
@@ -3091,15 +3085,27 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (S.T.R.S. Tanuki  Team)",
+    "nr": 149,
+    "name": "Aya Kobayashi",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Yáoxiè Rui Shi)",
+    "nr": 156,
+    "name": "Vesper (Yáoxiè Rui Shi)",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Robio Aibōt)",
+    "nr": 148,
+    "name": "Static (Robio Aibōt)",
+    "neu": true
+   },
+   {
     "rolle": "Kenjiro Sato (Hatamoto)",
     "nr": 52,
     "name": "Kenjiro Sato",
-    "neu": false
-   },
-   {
-    "rolle": "Reiko Amamiya (Teishin, Kempeitai-Ersatz)",
-    "nr": 53,
-    "name": "Reiko Amamiya",
     "neu": false
    },
    {
@@ -3127,21 +3133,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Hatamoto Imperial Guard)",
-    "nr": 143,
-    "name": "Haruka Ishida",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Ninjas)",
-    "nr": 146,
-    "name": "Yuki Mori",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Tokusetsu Butai)",
-    "nr": 152,
-    "name": "Mei Tanaka",
+    "rolle": "Verstärkung (Shizoku Kōgeki-Tai)",
+    "nr": 150,
+    "name": "Ren Takahashi",
     "neu": true
    }
   ]
@@ -3217,8 +3211,8 @@
   "mission": 1,
   "team": "Gaeste",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDEgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIcOAQIAAAADAQUAAACEwAEEAAAAEQEBAAA%3D",
-  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDEgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIcOAQIAAAADAQUAAACEwAEEAAAAEQEBAAA%3D",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDEgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAAAwEFAAAABQEDAAAAhwsBBgAAAA8BAQAAAAEBAQAAAgEABQABAQkAAAAQAQEAAAAFAQEAAAADAQYAAACHDgECAAA%3D",
+  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDEgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAAAwEFAAAABQEDAAAAhwsBBgAAAA8BAQAAAAEBAQAAAgEABQABAQkAAAAQAQEAAAAFAQEAAAADAQYAAACHDgECAAA%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -3249,6 +3243,24 @@
     "nr": 58,
     "name": "Elena Quintana",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Svalarheima Nisses)",
+    "nr": 120,
+    "name": "Bruno Carvalho",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Orc Troops)",
+    "nr": 100,
+    "name": "Elin Karlsson",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fennec Fusiliers)",
+    "nr": 84,
+    "name": "Beatriz Rocha",
+    "neu": true
    },
    {
     "rolle": "Verstärkung: Ingenieur (Machinist)",
@@ -3290,24 +3302,6 @@
     "rolle": "Verstärkung (Drummers, Mobile Support Section)",
     "nr": 82,
     "name": "Anders Björk",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Svalarheima Nisses)",
-    "nr": 120,
-    "name": "Bruno Carvalho",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Zulú-Cobra, Recon And Special Intervention Group)",
-    "nr": 168,
-    "name": "Beatriz Lima",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung ('Sierra' Dronbots)",
-    "nr": 138,
-    "name": "Drift ('Sierra' Dronbots)",
     "neu": true
    }
   ]
@@ -3463,11 +3457,14 @@
     "nr": 72,
     "name": "Ruth Kaminski",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Mobile Brigada)",
+    "nr": 166,
+    "name": "Zoe Ferreira",
+    "neu": true
    }
-  ],
-  "benannte_mitglieder": 14,
-  "unbenannte_slots": 1,
-  "vermerk": "14 benannte Mitglieder (die 14 Menschen der Liste), keine 15. benannte Figur: Frühere 15. Namenszuordnung am 2026-12-30 gestrichen. Der 15. Trooper im unveränderten, gültigen Code bleibt unbenannte Verstärkung ohne Sheet/Name (kein Mario, kein Romanname); mitglieder listet nur benannte Sheets, Trooperzahl im Code ist 15, exakt 300 Punkte."
+  ]
  },
  {
   "liste": "Band 3 Mission 1 Liste 150",
@@ -3475,8 +3472,8 @@
   "mission": 1,
   "team": "Liste",
   "punkte": 150,
-  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDEgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQEAAACBogEDAAAAgZ4BBgAA",
-  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDEgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQEAAACBogEDAAAAgZ4BBgAA",
+  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDEgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEBAAAAgaIBAwAA",
+  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDEgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEBAAAAgaIBAwAA",
   "mitglieder": [
    {
     "rolle": "Lucia Ferrer (Alguacil, Lieutenant)",
@@ -3488,6 +3485,12 @@
     "rolle": "Bruno Salas (Alguacil)",
     "nr": 60,
     "name": "Bruno Salas",
+    "neu": false
+   },
+   {
+    "rolle": "Nadia Okafor (Alguacil)",
+    "nr": 61,
+    "name": "Nadia Okafor",
     "neu": false
    },
    {
@@ -3519,15 +3522,8 @@
     "nr": 70,
     "name": "Anselm Vogt",
     "neu": false
-   },
-   {
-    "rolle": "Verstärkung (Moderators From Bakunin)",
-    "nr": 167,
-    "name": "Ivan Petrov",
-    "neu": true
    }
-  ],
-  "vermerk": "7 der 14 benannten Figuren plus 1 Verstärkungs-Sheet (Ivan Petrov, kein Mitglied der 14) = 8 Mitglieder, exakt 150 Punkte. Fehlende Figuren der 14: Nadia Okafor, Ilya Sorokin, Pablo Reyes, Inés Duarte, Vera Antonova, Céleste Arnaud, Ruth Kaminski. Zielbezug: Primärziel verlangt mindestens 10 der 14 Namen anwesend/benannt, Ruth Kaminski steht auf der Galerie — mit dieser 150er-Liste allein (7 von 14) nicht erfüllbar; fehlende Namen als Marker führen oder 300er-Liste spielen. Code/Link unverändert und gültig."
+  ]
  },
  {
   "liste": "Band 3 Mission 2 Gaeste 300",
@@ -3535,8 +3531,8 @@
   "mission": 2,
   "team": "Gaeste",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDIgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIcNAQIAAACEwAECAAAABQEDAAAAAwEFAAA%3D",
-  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDIgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIcNAQIAAACEwAECAAAABQEDAAAAAwEFAAA%3D",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDIgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAABAEGAAAAAQEFAAAAhc0BAgAAAAEBCQAAAA8BAQAAAgEABQABAQEAAAAQAQEAAAAFAQEAAAADAQYAAACGcwEBAAA%3D",
+  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDIgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAABAEGAAAAAQEFAAAAhc0BAgAAAAEBCQAAAA8BAQAAAgEABQABAQEAAAAQAQEAAAAFAQEAAAADAQYAAACGcwEBAAA%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -3569,6 +3565,30 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Neoterra Bolts)",
+    "nr": 97,
+    "name": "Henrik Dahl",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fusiliers)",
+    "nr": 88,
+    "name": "Clara Mendes",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Karhu Special Group)",
+    "nr": 92,
+    "name": "Elias Norberg",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fusiliers)",
+    "nr": 89,
+    "name": "Jonas Lindberg",
+    "neu": true
+   },
+   {
     "rolle": "Verstärkung: Ingenieur (Machinist)",
     "nr": 130,
     "name": "Ricardo Tavares",
@@ -3578,12 +3598,6 @@
     "rolle": "Verstärkung: Linie 1 (Fusilier)",
     "nr": 131,
     "name": "Noora Salmi",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung: Linie 2 (Fusilier, Paramedic)",
-    "nr": 169,
-    "name": "Sven Holm",
     "neu": true
    },
    {
@@ -3605,27 +3619,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung (Blink Team)",
-    "nr": 139,
-    "name": "Otto Lindholm",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Zulú-Cobra, Recon And Special Intervention Group)",
-    "nr": 168,
-    "name": "Beatriz Lima",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Orc Troops)",
-    "nr": 100,
-    "name": "Elin Karlsson",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Svalarheima Nisses)",
-    "nr": 120,
-    "name": "Bruno Carvalho",
+    "rolle": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)",
+    "nr": 119,
+    "name": "Aino Korhonen",
     "neu": true
    }
   ]
@@ -3787,11 +3783,14 @@
     "nr": 72,
     "name": "Ruth Kaminski",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Coyotes, Recon And Maneuver Team)",
+    "nr": 165,
+    "name": "Marco Reyes",
+    "neu": true
    }
-  ],
-  "benannte_mitglieder": 14,
-  "unbenannte_slots": 1,
-  "vermerk": "14 benannte Mitglieder (die 14 Menschen der Liste), keine 15. benannte Figur: Frühere 15. Namenszuordnung am 2026-12-30 gestrichen. Der 15. Trooper im unveränderten, gültigen Code bleibt unbenannte Verstärkung ohne Sheet/Name (kein Mario, kein Romanname); mitglieder listet nur benannte Sheets, Trooperzahl im Code ist 15, exakt 300 Punkte."
+  ]
  },
  {
   "liste": "Band 3 Mission 2 Liste 150",
@@ -3799,8 +3798,8 @@
   "mission": 2,
   "team": "Liste",
   "punkte": 150,
-  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDIgTGlzdGUgMTUwgJYBAQEACACBKAEBAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQkAAACBogEDAAAAgZ4BBgAA",
-  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDIgTGlzdGUgMTUwgJYBAQEACACBKAEBAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQkAAACBogEDAAAAgZ4BBgAA",
+  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDIgTGlzdGUgMTUwgJYBAQEACACBKAEBAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEJAAAAgaIBAwAA",
+  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDIgTGlzdGUgMTUwgJYBAQEACACBKAEBAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEJAAAAgaIBAwAA",
   "mitglieder": [
    {
     "rolle": "Lucia Ferrer (Alguacil)",
@@ -3812,6 +3811,12 @@
     "rolle": "Bruno Salas (Alguacil)",
     "nr": 60,
     "name": "Bruno Salas",
+    "neu": false
+   },
+   {
+    "rolle": "Nadia Okafor (Alguacil)",
+    "nr": 61,
+    "name": "Nadia Okafor",
     "neu": false
    },
    {
@@ -3843,15 +3848,8 @@
     "nr": 70,
     "name": "Anselm Vogt",
     "neu": false
-   },
-   {
-    "rolle": "Verstärkung (Moderators From Bakunin)",
-    "nr": 167,
-    "name": "Ivan Petrov",
-    "neu": true
    }
-  ],
-  "vermerk": "7 der 14 benannten Figuren plus 1 Verstärkungs-Sheet (Ivan Petrov, kein Mitglied der 14) = 8 Mitglieder, exakt 150 Punkte. Fehlende Figuren der 14: Nadia Okafor, Ilya Sorokin, Pablo Reyes, Inés Duarte, Vera Antonova, Céleste Arnaud, Ruth Kaminski. Zielbezug: Vera Antonova (Classified Vera/Rafael), Inés Duarte (Korridore, Mutter in Kabine 9) und Ruth Kaminski (Vertrauen/Galerie) fehlen in der 150er-Liste; diese Ziele nur mit Marker/Ersatzfigur oder 300er-Liste. Code/Link unverändert und gültig."
+  ]
  },
  {
   "liste": "Band 3 Mission 3 Gaeste 300",
@@ -3859,8 +3857,8 @@
   "mission": 3,
   "team": "Gaeste",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDMgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIcOAQIAAACHEgECAAAAgwEBBAAAAIcLAQkAAA%3D%3D",
-  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDMgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIcOAQIAAACHEgECAAAAgwEBBAAAAIcLAQkAAA%3D%3D",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDMgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAABQELAAAABAEJAAAAhxQBAQAAAA8BAQAAAAEBAQAAAgEABQABAQkAAAAQAQEAAAAFAQEAAAADAQYAAACHDgECAAA%3D",
+  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDMgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAABQELAAAABAEJAAAAhxQBAQAAAA8BAQAAAAEBAQAAAgEABQABAQkAAAAQAQEAAAAFAQEAAAADAQYAAACHDgECAAA%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -3891,6 +3889,24 @@
     "nr": 58,
     "name": "Elena Quintana",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Orc Troops)",
+    "nr": 100,
+    "name": "Elin Karlsson",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Neoterra Bolts)",
+    "nr": 97,
+    "name": "Henrik Dahl",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Scarecrows Active Recon Group)",
+    "nr": 110,
+    "name": "Tiago Ribeiro",
+    "neu": true
    },
    {
     "rolle": "Verstärkung: Ingenieur (Machinist)",
@@ -3932,24 +3948,6 @@
     "rolle": "Verstärkung (Drummers, Mobile Support Section)",
     "nr": 82,
     "name": "Anders Björk",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Griffin Troops)",
-    "nr": 141,
-    "name": "Camila Duarte",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Locust, Clandestine Action Team)",
-    "nr": 93,
-    "name": "Luciana Prado",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fennec Fusiliers)",
-    "nr": 84,
-    "name": "Beatriz Rocha",
     "neu": true
    }
   ]
@@ -4105,11 +4103,14 @@
     "nr": 72,
     "name": "Ruth Kaminski",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Mobile Brigada)",
+    "nr": 166,
+    "name": "Zoe Ferreira",
+    "neu": true
    }
-  ],
-  "benannte_mitglieder": 14,
-  "unbenannte_slots": 1,
-  "vermerk": "14 benannte Mitglieder (die 14 Menschen der Liste), keine 15. benannte Figur: Frühere 15. Namenszuordnung am 2026-12-30 gestrichen. Der 15. Trooper im unveränderten, gültigen Code bleibt unbenannte Verstärkung ohne Sheet/Name (kein Mario, kein Romanname); mitglieder listet nur benannte Sheets, Trooperzahl im Code ist 15, exakt 300 Punkte."
+  ]
  },
  {
   "liste": "Band 3 Mission 3 Liste 150",
@@ -4117,8 +4118,8 @@
   "mission": 3,
   "team": "Liste",
   "punkte": 150,
-  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDMgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQEAAACBogEDAAAAgZ4BBgAA",
-  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDMgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQEAAACBogEDAAAAgZ4BBgAA",
+  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDMgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEBAAAAgaIBAwAA",
+  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDMgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEBAAAAgaIBAwAA",
   "mitglieder": [
    {
     "rolle": "Lucia Ferrer (Alguacil, Lieutenant)",
@@ -4130,6 +4131,12 @@
     "rolle": "Bruno Salas (Alguacil)",
     "nr": 60,
     "name": "Bruno Salas",
+    "neu": false
+   },
+   {
+    "rolle": "Nadia Okafor (Alguacil)",
+    "nr": 61,
+    "name": "Nadia Okafor",
     "neu": false
    },
    {
@@ -4161,15 +4168,8 @@
     "nr": 70,
     "name": "Anselm Vogt",
     "neu": false
-   },
-   {
-    "rolle": "Verstärkung (Moderators From Bakunin)",
-    "nr": 167,
-    "name": "Ivan Petrov",
-    "neu": true
    }
-  ],
-  "vermerk": "7 der 14 benannten Figuren plus 1 Verstärkungs-Sheet (Ivan Petrov, kein Mitglied der 14) = 8 Mitglieder, exakt 150 Punkte. Fehlende Figuren der 14: Nadia Okafor, Ilya Sorokin, Pablo Reyes, Inés Duarte, Vera Antonova, Céleste Arnaud, Ruth Kaminski. Zielbezug: Kernziele sind mit Lucia/Tobias/Rafael/Miriam/Bruno abgedeckt; Ruth Kaminski (alternatives Classified: Satz von der Galerie) fehlt in der 150er-Liste. Code/Link unverändert und gültig."
+  ]
  },
  {
   "liste": "Band 3 Mission 4 Gaeste 300",
@@ -4177,8 +4177,8 @@
   "mission": 4,
   "team": "Gaeste",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDQgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIZzAQMAAAAQAQEAAAAEAQMAAACG1wEBAAA%3D",
-  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDQgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIZzAQMAAAAQAQEAAAAEAQMAAACG1wEBAAA%3D",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDQgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAAAwEFAAAAAwEDAAAAhwwBAQAAAA8BAQAAAAEBAQAAAgEABAABAQkAAAAQAQEAAAAFAQEAAACGcwEDAAA%3D",
+  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDQgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAAAwEFAAAAAwEDAAAAhwwBAQAAAA8BAQAAAAEBAQAAAgEABAABAQkAAAAQAQEAAAAFAQEAAACGcwEDAAA%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -4211,6 +4211,24 @@
     "neu": false
    },
    {
+    "rolle": "Verstärkung (Svalarheima Nisses)",
+    "nr": 120,
+    "name": "Bruno Carvalho",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Svalarheima Nisses)",
+    "nr": 121,
+    "name": "Linnea Strand",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Bca Magistrates)",
+    "nr": 80,
+    "name": "Mateo Ferreira",
+    "neu": true
+   },
+   {
     "rolle": "Verstärkung: Ingenieur (Machinist)",
     "nr": 130,
     "name": "Ricardo Tavares",
@@ -4241,33 +4259,9 @@
     "neu": true
    },
    {
-    "rolle": "Verstärkung: Fernkampf (Nisse)",
-    "nr": 128,
-    "name": "Maja Eriksen",
-    "neu": true
-   },
-   {
     "rolle": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)",
     "nr": 119,
     "name": "Aino Korhonen",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Pathfinder Dronbots)",
-    "nr": 104,
-    "name": "Pixel (Pathfinder Dronbots)",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Neoterra Bolts)",
-    "nr": 97,
-    "name": "Henrik Dahl",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Blade-Ops, Neoterran Unified Commando Regiment)",
-    "nr": 164,
-    "name": "Nils Bergström",
     "neu": true
    }
   ]
@@ -4423,11 +4417,14 @@
     "nr": 72,
     "name": "Ruth Kaminski",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Mobile Brigada)",
+    "nr": 166,
+    "name": "Zoe Ferreira",
+    "neu": true
    }
-  ],
-  "benannte_mitglieder": 14,
-  "unbenannte_slots": 1,
-  "vermerk": "14 benannte Mitglieder (die 14 Menschen der Liste), keine 15. benannte Figur: Frühere 15. Namenszuordnung am 2026-12-30 gestrichen. Der 15. Trooper im unveränderten, gültigen Code bleibt unbenannte Verstärkung ohne Sheet/Name (kein Mario, kein Romanname); mitglieder listet nur benannte Sheets, Trooperzahl im Code ist 15, exakt 300 Punkte."
+  ]
  },
  {
   "liste": "Band 3 Mission 4 Liste 150",
@@ -4435,8 +4432,8 @@
   "mission": 4,
   "team": "Liste",
   "punkte": 150,
-  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDQgTGlzdGUgMTUwgJYBAQEACACBKAEBAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQkAAACBogEDAAAAgZ4BBgAA",
-  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDQgTGlzdGUgMTUwgJYBAQEACACBKAEBAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQkAAACBogEDAAAAgZ4BBgAA",
+  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDQgTGlzdGUgMTUwgJYBAQEACACBKAEBAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEJAAAAgaIBAwAA",
+  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDQgTGlzdGUgMTUwgJYBAQEACACBKAEBAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEJAAAAgaIBAwAA",
   "mitglieder": [
    {
     "rolle": "Lucia Ferrer (Alguacil)",
@@ -4448,6 +4445,12 @@
     "rolle": "Bruno Salas (Alguacil)",
     "nr": 60,
     "name": "Bruno Salas",
+    "neu": false
+   },
+   {
+    "rolle": "Nadia Okafor (Alguacil)",
+    "nr": 61,
+    "name": "Nadia Okafor",
     "neu": false
    },
    {
@@ -4479,15 +4482,8 @@
     "nr": 70,
     "name": "Anselm Vogt",
     "neu": false
-   },
-   {
-    "rolle": "Verstärkung (Moderators From Bakunin)",
-    "nr": 167,
-    "name": "Ivan Petrov",
-    "neu": true
    }
-  ],
-  "vermerk": "7 der 14 benannten Figuren plus 1 Verstärkungs-Sheet (Ivan Petrov, kein Mitglied der 14) = 8 Mitglieder, exakt 150 Punkte. Fehlende Figuren der 14: Nadia Okafor, Ilya Sorokin, Pablo Reyes, Inés Duarte, Vera Antonova, Céleste Arnaud, Ruth Kaminski. Zielbezug: Ilya Sorokin und Ruth Kaminski (Galerie-Enden, alternatives Classified: Gewehre senken), Vera Antonova (Türen) und Inés Duarte (Quartiere) fehlen in der 150er-Liste; Anselm/Carmen/Miriam sind enthalten. Code/Link unverändert und gültig."
+  ]
  },
  {
   "liste": "Band 3 Mission 5 Gaeste 300",
@@ -4495,8 +4491,8 @@
   "mission": 5,
   "team": "Gaeste",
   "punkte": 300,
-  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDUgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIcOAQIAAACHEgEBAAAAhc0BAgAAAIcRAQUAAA%3D%3D",
-  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDUgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAADwEBAAAAAQEBAAAAAQEJAAAAEAEBAAAABQEBAAACAQAFAAMBBgAAAIcOAQIAAACHEgEBAAAAhc0BAgAAAIcRAQUAAA%3D%3D",
+  "link": "https://infinitytheuniverse.com/army/list/ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDUgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAABQEGAAAAhxQBBAAAAAEBBQAAAA8BAQAAAAEBAQAAAgEABQABAQkAAAAQAQEAAAAFAQEAAAADAQYAAACHDgECAAA%3D",
+  "code": "ZQpwYW5vY2VhbmlhG0JhbmQgMyBNaXNzaW9uIDUgR2Flc3RlIDMwMIEsAgEBAAoAAQEKAAAAAQEGAAAAAQEBAAAADQECAAAADgEBAAAABQEGAAAAhxQBBAAAAAEBBQAAAA8BAQAAAAEBAQAAAgEABQABAQkAAAAQAQEAAAAFAQEAAAADAQYAAACHDgECAAA%3D",
   "mitglieder": [
    {
     "rolle": "Mara Voss (Lieutenant)",
@@ -4527,6 +4523,24 @@
     "nr": 58,
     "name": "Elena Quintana",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Orc Troops)",
+    "nr": 100,
+    "name": "Elin Karlsson",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Scarecrows Active Recon Group)",
+    "nr": 110,
+    "name": "Tiago Ribeiro",
+    "neu": true
+   },
+   {
+    "rolle": "Verstärkung (Fusiliers)",
+    "nr": 88,
+    "name": "Clara Mendes",
+    "neu": true
    },
    {
     "rolle": "Verstärkung: Ingenieur (Machinist)",
@@ -4568,24 +4582,6 @@
     "rolle": "Verstärkung (Drummers, Mobile Support Section)",
     "nr": 82,
     "name": "Anders Björk",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Griffin Troops)",
-    "nr": 141,
-    "name": "Camila Duarte",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Karhu Special Group)",
-    "nr": 92,
-    "name": "Elias Norberg",
-    "neu": true
-   },
-   {
-    "rolle": "Verstärkung (Fireflies Clandestine Demo Squad)",
-    "nr": 85,
-    "name": "Tomás Almeida",
     "neu": true
    }
   ]
@@ -4741,11 +4737,14 @@
     "nr": 72,
     "name": "Ruth Kaminski",
     "neu": false
+   },
+   {
+    "rolle": "Verstärkung (Mobile Brigada)",
+    "nr": 166,
+    "name": "Zoe Ferreira",
+    "neu": true
    }
-  ],
-  "benannte_mitglieder": 14,
-  "unbenannte_slots": 1,
-  "vermerk": "14 benannte Mitglieder (die 14 Menschen der Liste), keine 15. benannte Figur: Frühere 15. Namenszuordnung am 2026-12-30 gestrichen. Der 15. Trooper im unveränderten, gültigen Code bleibt unbenannte Verstärkung ohne Sheet/Name (kein Mario, kein Romanname); mitglieder listet nur benannte Sheets, Trooperzahl im Code ist 15, exakt 300 Punkte."
+  ]
  },
  {
   "liste": "Band 3 Mission 5 Liste 150",
@@ -4753,8 +4752,8 @@
   "mission": 5,
   "team": "Liste",
   "punkte": 150,
-  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDUgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQEAAACBogEDAAAAgZ4BBgAA",
-  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDUgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIF%2BAQEAAACBkgEFAAAAgZUBAQAAAIGeAQEAAACBogEDAAAAgZ4BBgAA",
+  "link": "https://infinitytheuniverse.com/army/list/gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDUgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEBAAAAgaIBAwAA",
+  "code": "gfUGbm9tYWRzGkJhbmQgMyBNaXNzaW9uIDUgTGlzdGUgMTUwgJYBAQEACACBKAEKAAAAgSgBAQAAAIEoAQEAAACBfgEBAAAAgZIBBQAAAIGVAQEAAACBngEBAAAAgaIBAwAA",
   "mitglieder": [
    {
     "rolle": "Lucia Ferrer (Alguacil, Lieutenant)",
@@ -4766,6 +4765,12 @@
     "rolle": "Bruno Salas (Alguacil)",
     "nr": 60,
     "name": "Bruno Salas",
+    "neu": false
+   },
+   {
+    "rolle": "Nadia Okafor (Alguacil)",
+    "nr": 61,
+    "name": "Nadia Okafor",
     "neu": false
    },
    {
@@ -4797,14 +4802,7 @@
     "nr": 70,
     "name": "Anselm Vogt",
     "neu": false
-   },
-   {
-    "rolle": "Verstärkung (Moderators From Bakunin)",
-    "nr": 167,
-    "name": "Ivan Petrov",
-    "neu": true
    }
-  ],
-  "vermerk": "7 der 14 benannten Figuren plus 1 Verstärkungs-Sheet (Ivan Petrov, kein Mitglied der 14) = 8 Mitglieder, exakt 150 Punkte. Fehlende Figuren der 14: Nadia Okafor, Ilya Sorokin, Pablo Reyes, Inés Duarte, Vera Antonova, Céleste Arnaud, Ruth Kaminski. Zielbezug: Primärziel verlangt alle 14 Namen benannt/anwesend — mit dieser 150er-Liste allein (7 von 14) nicht erfüllbar; fehlende Namen als Marker führen oder 300er-Liste spielen. Code/Link unverändert und gültig."
+  ]
  }
 ]

@@ -15,11 +15,11 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from baue_listen import BEWEIS, decode_list, encode_list, fraktion, metadata, pruefe
+from baue_listen import decode_list, encode_list, fraktion, metadata, pruefe
 
 ROOT = Path(__file__).resolve().parents[2]
 LINK = "https://infinitytheuniverse.com/army/list/{}"
-DATUM = "2026-12-28"
+DATUM = "2027-01-01"
 
 # ---------- Einheiten-Zugriff ----------
 _cache = {}
@@ -118,7 +118,7 @@ def teams(mission):
         (781, 3, "Céleste Arnaud (Taskmaster, Reverend-Moira-Ersatz)"),
         (414, 2, "Ruth Kaminski (Moderator, Spitfire statt MULTI Sniper)"),
     ]
-    liste_kern_idx = [0, 1, 4, 5, 6, 7, 11]  # Lucia, Bruno, Carmen, Rafael, Miriam, Tobias, Anselm
+    liste_kern_idx = [0, 1, 2, 4, 5, 6, 7, 11]  # Lucia, Bruno, Nadia, Carmen, Rafael, Miriam, Tobias, Anselm
     return {
         1: [("PanO", 101, pano_kern, pano_zusatz),
             ("Shasvastii", 603, shas_kern, shas_zusatz)],
@@ -134,7 +134,7 @@ ABWEICHUNGEN = [
     "Shindenbutai: keine Keisotsu/Kempeitai in der Armee, Linie als Senku/Tanuki, Reiko Amamiya als Teishin.",
     "Nomads (vanilla): keine Reverend Healer/Moira in der Armee, Miriam Kade als Daktari (Ärztin), Céleste Arnaud als Taskmaster.",
     "Ruth Kaminski: Moderator hat aktuell keine MULTI-Sniper-Option, Spitfire-Option genommen.",
-    "Band 1 Mission 1 PanO 300 ist die bewiesene Beispielliste (Mara als ORC-Lieutenant), exakt 300 Punkte.",
+    "Jede 300er-Liste ist die 150er-Liste derselben Mission plus Zusatz (seit 01.01.2027).",
 ]
 
 # ---------- Füller-Pools: generische Einheiten der Armee, keine Charaktere/Söldner ----------
@@ -230,6 +230,100 @@ def loese(fid, basis, limit, seed):
     assert limit - 5 <= p <= limit, (fid, limit, p)
     return basis + gewaehlt
 
+# ---------- 300er = 150er plus Zusatz ----------
+def _vorher(band, name):
+    """(Rolle, unit, profileGroup, option) der bisherigen Liste, in Rollen-Reihenfolge."""
+    pfad = ROOT / f"band{band}/LISTEN.json"
+    l = next(x for x in json.loads(pfad.read_text(encoding="utf-8"))["listen"] if x["name"] == name)
+    opts = [o for g in decode_list(l["code"])["groups"] for o in g["options"]]
+    if band == 3 and " Liste " in name and len(opts) >= 14:
+        # gruppen() stellt Ruth (Index 13) ans Ende
+        opts = opts[:13] + [opts[-1]] + opts[13:-1]
+    return [(r, o["unit"], o["profileGroup"], o["option"])
+            for r, o in zip(l["figuren_rollen"], opts)]
+
+def erweitere(fid, basis150, vorher, band, pflicht=()):
+    """300er-Liste: alle Einträge der 150er plus Zusatz (295-300 Punkte).
+
+    Benannte Figuren der bisherigen 300er und `pflicht` bleiben zwingend drin,
+    möglichst viele übrige bisherige Mitglieder auch. In Band 1-3 nur Rollen,
+    für die es im Charakterbuch noch eine freie Figur gibt."""
+    import numpy as np
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    from erzeuge_sheet_roster import MERGE, is_reinf
+    schluessel = lambda r: MERGE.get(r, r)
+    frei = None
+    if band <= 3:
+        frei = {}
+        for f in json.loads((ROOT / "charakter-sheets/roster.json").read_text(encoding="utf-8")):
+            frei[f["rolle_key"]] = frei.get(f["rolle_key"], 0) + 1
+        for e in basis150:
+            if is_reinf(e["rolle"]):
+                k = schluessel(e["rolle"])
+                frei[k] = frei.get(k, 0) - 1
+                if frei[k] < 0:
+                    raise ValueError(f"keine freie Figur für {k}")
+    offen = {}
+    for e in basis150:
+        offen[schluessel(e["rolle"])] = offen.get(schluessel(e["rolle"]), 0) + 1
+    kand = []  # (eintrag, gewicht, min, max)
+    for r, uid, oid, pg in pflicht:
+        if not offen.get(schluessel(r)):
+            kand.append((E(fid, uid, oid, r, pg), 0, 1, 1))
+    for r, uid, pg, oid in vorher:
+        k = schluessel(r)
+        if offen.get(k):
+            offen[k] -= 1
+            continue
+        if any(c[0]["rolle"] == k for c in kand if c[2] == 1):
+            continue
+        muss = 0 if is_reinf(r) else 1
+        kand.append((E(fid, uid, oid, k, pg), 1000 if k.startswith("Verstärkung:") else 300,
+                     muss, 1))
+    for e in fueller(fid):
+        if frei is None or frei.get(e["rolle"], 0) > 0:
+            kand.append((e, -5, 0, 3))
+    n = len(kand)
+    limit_rest = 300 - sum(e["punkte"] for e in basis150)
+    zeilen, lo, hi = [], [], []
+    def nb(koeff, u, o):
+        zeilen.append(koeff); lo.append(u); hi.append(o)
+    nb([c[0]["punkte"] for c in kand], limit_rest - 5, limit_rest)
+    nb([c[0]["swc"] for c in kand], -1e9, 6 - sum(e["swc"] for e in basis150))
+    nb([1] * n, 0, 15 - len(basis150))
+    nb([int(c[0]["lt"]) for c in kand], 0, 0)
+    for uid in {c[0]["unit"] for c in kand}:
+        ava = min(c[0]["ava"] for c in kand if c[0]["unit"] == uid)
+        if ava != 255:
+            nb([int(c[0]["unit"] == uid) for c in kand], 0,
+               ava - sum(e["unit"] == uid for e in basis150))
+    if frei is not None:
+        for k in {schluessel(c[0]["rolle"]) for c in kand if is_reinf(c[0]["rolle"])}:
+            nb([int(schluessel(c[0]["rolle"]) == k) for c in kand], 0, max(0, frei.get(k, 0)))
+    ziel = [-(c[1] + 0.5 * c[0]["punkte"]) for c in kand]
+    erg = milp(ziel, integrality=np.ones(n),
+               bounds=Bounds([c[2] for c in kand], [c[3] for c in kand]),
+               constraints=LinearConstraint(np.array(zeilen, float), lo, hi),
+               options={"time_limit": 60})
+    if erg.x is None:
+        raise ValueError("keine 300er aus dieser 150er möglich")
+    zusatz = []
+    for c, x in zip(kand, erg.x):
+        zusatz += [dict(c[0]) for _ in range(int(round(x)))]
+    return list(basis150) + zusatz
+
+def paar(fid, basis, vorher, band, seed, pflicht=()):
+    """150er und dazu passende 300er. Geht die 300er mit der ersten 150er
+    nicht auf, werden andere Füller für die 150er probiert."""
+    for i in range(40):
+        try:
+            klein = loese(fid, basis, 150, seed if i == 0 else f"{seed}-v{i}")
+            return {150: klein,
+                    300: erweitere(fid, klein, vorher, band, pflicht)}
+        except (ValueError, AssertionError):
+            continue
+    raise ValueError(f"kein 150/300-Paar: {seed}")
+
 def gruppen(eintraege, band, team):
     if band == 3 and team == "Liste" and len(eintraege) >= 14:
         # Originalgruppen der Mario-Liste: 1-7, 8-13, Ruth allein, Füller in Gruppe 2
@@ -245,30 +339,24 @@ def baue_alle():
     for band in (1, 2, 3):
         for mission in range(1, 6):
             for team, fid, kern, zusatz in teams(mission)[band]:
-                for limit in (300, 150):
+                basis = [E(fid, u, o, r) for u, o, r in kern]
+                pflicht = [(r, u, o, 1) for u, o, r in zusatz if "Ibarra" in r]
+                beide = paar(fid, basis, _vorher(band, f"Band {band} Mission {mission} {team} 300"),
+                             band, f"{band}-{mission}-{team}-150", pflicht)
+                for limit in (150, 300):
                     name = f"Band {band} Mission {mission} {team} {limit}"
-                    if band == 1 and mission == 1 and team == "PanO" and limit == 300:
-                        lst = dict(BEWEIS)
-                        eintraege = [dict(o) for g in BEWEIS["groups"] for o in g["options"]]
-                        rollen = [o["rolle"] for o in eintraege]
-                    else:
-                        basis = [E(fid, u, o, r) for u, o, r in kern]
-                        if limit == 300:
-                            basis += [E(fid, u, o, r) for u, o, r in zusatz]
-                        eintraege = loese(fid, basis, limit,
-                                          seed=f"{band}-{mission}-{team}-{limit}")
-                        if band == 3 and team == "Liste" and limit == 300:
-                            # Originalreihenfolge der Mario-Liste wiederherstellen
-                            folge = ["Lucia", "Bruno", "Nadia", "Ilya", "Carmen",
-                                     "Rafael", "Miriam", "Tobias", "Pablo", "Inés",
-                                     "Vera", "Anselm", "Céleste", "Ruth"]
-                            eintraege[:14] = sorted(
-                                eintraege[:14],
-                                key=lambda e: folge.index(e["rolle"].split()[0]))
-                        rollen = [e["rolle"] for e in eintraege]
-                        lst = {"faction": fid, "factionSlug": meta[fid]["slug"],
-                               "name": name, "points": limit,
-                               "groups": gruppen(eintraege, band, team)}
+                    eintraege = beide[limit]
+                    if limit == 300 and band == 3 and team == "Liste":
+                        # Originalreihenfolge der Mario-Liste wiederherstellen
+                        folge = ["Lucia", "Bruno", "Nadia", "Ilya", "Carmen",
+                                 "Rafael", "Miriam", "Tobias", "Pablo", "Inés",
+                                 "Vera", "Anselm", "Céleste", "Ruth"]
+                        eintraege = sorted(eintraege, key=lambda e: folge.index(e["rolle"].split()[0])
+                                           if e["rolle"].split()[0] in folge else 99)
+                    rollen = [e["rolle"] for e in eintraege]
+                    lst = {"faction": fid, "factionSlug": meta[fid]["slug"],
+                           "name": name, "points": limit,
+                           "groups": gruppen(eintraege, band, team)}
                     erg = pruefe(lst)
                     assert erg["punkte"] <= limit and erg["punkte"] >= limit - 5, (name, erg)
                     assert erg["swc"] <= (6 if limit == 300 else 3), (name, erg)
@@ -365,7 +453,7 @@ def schreiben(alle):
 
 # ---------- HTML- und PDF-Bausteine für die Bau-Programme ----------
 LESER_ERKLAERUNG = (
-    "Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstärkung für den Tisch: Einheiten, die deine Armee auf 150 oder 300 Punkte bringen, aber keine Romanfiguren sind. Du darfst sie durch eigene Modelle ersetzen, die Geschichte bleibt dieselbe. Die 150er-Liste ist die kleine Fassung: Ihr Kern sind die Figuren aus dem Akt, der Rest füllt auch dort auf 150 Punkte auf. Wer nur die Geschichte spielen will, nimmt die 150er-Liste.")
+    "Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstärkung für den Tisch: Einheiten, die deine Armee auf 150 oder 300 Punkte bringen, aber keine Romanfiguren sind. Du darfst sie durch eigene Modelle ersetzen, die Geschichte bleibt dieselbe. Die 150er-Liste ist die kleine Fassung: Ihr Kern sind die Figuren aus dem Akt, der Rest füllt auch dort auf 150 Punkte auf. Die 300er-Liste ist die 150er plus Zusatz: Du stellst dieselben Figuren auf und nimmst weitere dazu. Wer nur die Geschichte spielen will, nimmt die 150er-Liste.")
 
 # ---------- Charakter-Sheets je Listenmitglied ----------
 # Daten: charakter-sheets/slot-zuordnung.json (jeder Slot -> Figur Nr.),

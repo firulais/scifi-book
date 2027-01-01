@@ -10,16 +10,7 @@
   "teams": [
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Aquila Guard"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-073"
  },
  {
@@ -33,24 +24,7 @@
   "teams": [
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Fugazi Dronbot"
-   },
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Fugazi Dronbot"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-074"
  },
  {
@@ -64,24 +38,7 @@
   "teams": [
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Fugazi Dronbot"
-   },
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Fugazi Dronbot"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-075"
  },
  {
@@ -95,24 +52,7 @@
   "teams": [
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Mulebot"
-   },
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Mulebot"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-076"
  },
  {
@@ -126,24 +66,7 @@
   "teams": [
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Mulebot"
-   },
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Mulebot"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-077"
  },
  {
@@ -157,16 +80,7 @@
   "teams": [
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 3 PanO 150",
-    "rolle_original": "Verstärkung ('Clipper' Dronbots)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-078"
  },
  {
@@ -181,14 +95,6 @@
    "Shasvastii"
   ],
   "vorkommen": [
-   {
-    "band": 1,
-    "mission": 2,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 2 Shasvastii 300",
-    "rolle_original": "Verstärkung ('The Shrouded' Shasvastii Pioneer Corps)"
-   },
    {
     "band": 1,
     "mission": 3,
@@ -234,8 +140,24 @@
     "band": 1,
     "mission": 5,
     "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
     "punkte": 150,
     "liste": "Band 1 Mission 5 PanO 150",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
     "rolle_original": "Verstärkung (Bca Magistrates)"
    },
    {
@@ -250,8 +172,24 @@
     "band": 2,
     "mission": 3,
     "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
     "punkte": 150,
     "liste": "Band 2 Mission 3 Kestrel 150",
+    "rolle_original": "Verstärkung (Bca Magistrates)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Kestrel 300",
     "rolle_original": "Verstärkung (Bca Magistrates)"
    },
    {
@@ -263,11 +201,11 @@
     "rolle_original": "Verstärkung (Bca Magistrates)"
    },
    {
-    "band": 2,
-    "mission": 5,
-    "team": "Kestrel",
+    "band": 3,
+    "mission": 4,
+    "team": "Gaeste",
     "punkte": 300,
-    "liste": "Band 2 Mission 5 Kestrel 300",
+    "liste": "Band 3 Mission 4 Gaeste 300",
     "rolle_original": "Verstärkung (Bca Magistrates)"
    },
    {
@@ -298,6 +236,14 @@
     "band": 1,
     "mission": 2,
     "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung (Black A.I.R.)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
     "punkte": 150,
     "liste": "Band 1 Mission 2 PanO 150",
     "rolle_original": "Verstärkung (Black A.I.R.)"
@@ -306,8 +252,24 @@
     "band": 2,
     "mission": 1,
     "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung (Black A.I.R.)"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
     "punkte": 150,
     "liste": "Band 2 Mission 1 Kestrel 150",
+    "rolle_original": "Verstärkung (Black A.I.R.)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
     "rolle_original": "Verstärkung (Black A.I.R.)"
    },
    {
@@ -336,14 +298,6 @@
   ],
   "vorkommen": [
    {
-    "band": 1,
-    "mission": 5,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 PanO 300",
-    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
-   },
-   {
     "band": 2,
     "mission": 1,
     "team": "Kestrel",
@@ -361,18 +315,18 @@
    },
    {
     "band": 2,
-    "mission": 3,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 3 Kestrel 300",
-    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
-   },
-   {
-    "band": 2,
     "mission": 4,
     "team": "Kestrel",
     "punkte": 300,
     "liste": "Band 2 Mission 4 Kestrel 300",
+    "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Kestrel 300",
     "rolle_original": "Verstärkung (Drummers, Mobile Support Section)"
    },
    {
@@ -413,16 +367,7 @@
   "teams": [
    "Shasvastii"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 3 Shasvastii 300",
-    "rolle_original": "Verstärkung (E-Drones)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-083"
  },
  {
@@ -439,6 +384,14 @@
    "PanO"
   ],
   "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
    {
     "band": 1,
     "mission": 1,
@@ -464,19 +417,11 @@
     "rolle_original": "Verstärkung (Fennec Fusiliers)"
    },
    {
-    "band": 1,
-    "mission": 4,
-    "team": "PanO",
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
     "punkte": 300,
-    "liste": "Band 1 Mission 4 PanO 300",
-    "rolle_original": "Verstärkung (Fennec Fusiliers)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 PanO 300",
+    "liste": "Band 2 Mission 1 Kestrel 300",
     "rolle_original": "Verstärkung (Fennec Fusiliers)"
    },
    {
@@ -491,8 +436,24 @@
     "band": 2,
     "mission": 2,
     "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
     "punkte": 150,
     "liste": "Band 2 Mission 2 Kestrel 150",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
     "rolle_original": "Verstärkung (Fennec Fusiliers)"
    },
    {
@@ -507,16 +468,24 @@
     "band": 2,
     "mission": 4,
     "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Kestrel 300",
+    "rolle_original": "Verstärkung (Fennec Fusiliers)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Kestrel",
     "punkte": 150,
     "liste": "Band 2 Mission 4 Kestrel 150",
     "rolle_original": "Verstärkung (Fennec Fusiliers)"
    },
    {
-    "band": 2,
-    "mission": 5,
-    "team": "Kestrel",
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
     "punkte": 300,
-    "liste": "Band 2 Mission 5 Kestrel 300",
+    "liste": "Band 3 Mission 1 Gaeste 300",
     "rolle_original": "Verstärkung (Fennec Fusiliers)"
    },
    {
@@ -525,14 +494,6 @@
     "team": "Gaeste",
     "punkte": 150,
     "liste": "Band 3 Mission 1 Gaeste 150",
-    "rolle_original": "Verstärkung (Fennec Fusiliers)"
-   },
-   {
-    "band": 3,
-    "mission": 3,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 3 Gaeste 300",
     "rolle_original": "Verstärkung (Fennec Fusiliers)"
    }
   ],
@@ -556,8 +517,24 @@
     "band": 1,
     "mission": 1,
     "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
     "punkte": 150,
     "liste": "Band 1 Mission 1 PanO 150",
+    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
     "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
    },
    {
@@ -586,34 +563,10 @@
    },
    {
     "band": 2,
-    "mission": 1,
+    "mission": 5,
     "team": "Kestrel",
     "punkte": 300,
-    "liste": "Band 2 Mission 1 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
+    "liste": "Band 2 Mission 5 Kestrel 300",
     "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
    },
    {
@@ -622,14 +575,6 @@
     "team": "Kestrel",
     "punkte": 150,
     "liste": "Band 2 Mission 5 Kestrel 150",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 3,
-    "mission": 5,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 5 Gaeste 300",
     "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
    }
   ],
@@ -648,88 +593,7 @@
    "Kestrel",
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 1 PanO 150",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 1,
-    "mission": 2,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 2 PanO 150",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 4 PanO 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 4 PanO 150",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 1,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 1 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 5,
-    "team": "Kestrel",
-    "punkte": 150,
-    "liste": "Band 2 Mission 5 Kestrel 150",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 3,
-    "mission": 5,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 5 Gaeste 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-086"
  },
  {
@@ -745,88 +609,7 @@
    "Kestrel",
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 1 PanO 150",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 1,
-    "mission": 2,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 2 PanO 150",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 4 PanO 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 4 PanO 150",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 1,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 1 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 2,
-    "mission": 5,
-    "team": "Kestrel",
-    "punkte": 150,
-    "liste": "Band 2 Mission 5 Kestrel 150",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   },
-   {
-    "band": 3,
-    "mission": 5,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 5 Gaeste 300",
-    "rolle_original": "Verstärkung (Fireflies Clandestine Demo Squad)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-087"
  },
  {
@@ -844,10 +627,10 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 3,
+    "mission": 5,
     "team": "PanO",
     "punkte": 300,
-    "liste": "Band 1 Mission 3 PanO 300",
+    "liste": "Band 1 Mission 5 PanO 300",
     "rolle_original": "Verstärkung (Fusiliers)"
    },
    {
@@ -862,8 +645,8 @@
     "band": 3,
     "mission": 2,
     "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 2 Gaeste 150",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
     "rolle_original": "Verstärkung (Fusiliers)"
    },
    {
@@ -872,6 +655,14 @@
     "team": "Gaeste",
     "punkte": 150,
     "liste": "Band 3 Mission 2 Gaeste 150",
+    "rolle_original": "Verstärkung (Fusiliers)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
     "rolle_original": "Verstärkung (Fusiliers)"
    },
    {
@@ -899,19 +690,11 @@
   ],
   "vorkommen": [
    {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
     "punkte": 300,
-    "liste": "Band 1 Mission 3 PanO 300",
-    "rolle_original": "Verstärkung (Fusiliers)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 5 PanO 150",
+    "liste": "Band 3 Mission 2 Gaeste 300",
     "rolle_original": "Verstärkung (Fusiliers)"
    },
    {
@@ -920,22 +703,6 @@
     "team": "Gaeste",
     "punkte": 150,
     "liste": "Band 3 Mission 2 Gaeste 150",
-    "rolle_original": "Verstärkung (Fusiliers)"
-   },
-   {
-    "band": 3,
-    "mission": 2,
-    "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 2 Gaeste 150",
-    "rolle_original": "Verstärkung (Fusiliers)"
-   },
-   {
-    "band": 3,
-    "mission": 5,
-    "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 5 Gaeste 150",
     "rolle_original": "Verstärkung (Fusiliers)"
    }
   ],
@@ -957,8 +724,24 @@
     "band": 1,
     "mission": 2,
     "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung (Helot Militia)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
     "punkte": 150,
     "liste": "Band 1 Mission 2 PanO 150",
+    "rolle_original": "Verstärkung (Helot Militia)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
     "rolle_original": "Verstärkung (Helot Militia)"
    },
    {
@@ -1009,11 +792,11 @@
   ],
   "vorkommen": [
    {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
     "punkte": 300,
-    "liste": "Band 1 Mission 3 PanO 300",
+    "liste": "Band 3 Mission 2 Gaeste 300",
     "rolle_original": "Verstärkung (Karhu Special Group)"
    },
    {
@@ -1022,14 +805,6 @@
     "team": "Gaeste",
     "punkte": 150,
     "liste": "Band 3 Mission 2 Gaeste 150",
-    "rolle_original": "Verstärkung (Karhu Special Group)"
-   },
-   {
-    "band": 3,
-    "mission": 5,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 5 Gaeste 300",
     "rolle_original": "Verstärkung (Karhu Special Group)"
    }
   ],
@@ -1048,6 +823,14 @@
    "PanO"
   ],
   "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Verstärkung (Locust, Clandestine Action Team)"
+   },
    {
     "band": 1,
     "mission": 1,
@@ -1071,14 +854,6 @@
     "punkte": 150,
     "liste": "Band 1 Mission 4 PanO 150",
     "rolle_original": "Verstärkung (Locust, Clandestine Action Team)"
-   },
-   {
-    "band": 3,
-    "mission": 3,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 3 Gaeste 300",
-    "rolle_original": "Verstärkung (Locust, Clandestine Action Team)"
    }
   ],
   "slug": "figur-093"
@@ -1094,16 +869,7 @@
   "teams": [
    "Shasvastii"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 4 Shasvastii 300",
-    "rolle_original": "Verstärkung (M-Drones)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-094"
  },
  {
@@ -1138,6 +904,14 @@
     "band": 1,
     "mission": 2,
     "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
     "punkte": 150,
     "liste": "Band 1 Mission 2 Shasvastii 150",
     "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
@@ -1162,16 +936,16 @@
     "band": 1,
     "mission": 4,
     "team": "Shasvastii",
-    "punkte": 150,
-    "liste": "Band 1 Mission 4 Shasvastii 150",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 Shasvastii 300",
     "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
    },
    {
     "band": 1,
-    "mission": 5,
+    "mission": 4,
     "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 Shasvastii 300",
+    "punkte": 150,
+    "liste": "Band 1 Mission 4 Shasvastii 150",
     "rolle_original": "Verstärkung (Malignos Shasvastii Deep Incursion Corps)"
    }
   ],
@@ -1189,6 +963,30 @@
    "PanO"
   ],
   "vorkommen": [
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Motorized Bounty Hunters)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung (Motorized Bounty Hunters)"
+   },
+   {
+    "band": 1,
+    "mission": 4,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
+    "rolle_original": "Verstärkung (Motorized Bounty Hunters)"
+   },
    {
     "band": 1,
     "mission": 4,
@@ -1214,19 +1012,11 @@
   ],
   "vorkommen": [
    {
-    "band": 1,
+    "band": 3,
     "mission": 2,
-    "team": "PanO",
+    "team": "Gaeste",
     "punkte": 300,
-    "liste": "Band 1 Mission 2 PanO 300",
-    "rolle_original": "Verstärkung (Neoterra Bolts)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 PanO 300",
+    "liste": "Band 3 Mission 2 Gaeste 300",
     "rolle_original": "Verstärkung (Neoterra Bolts)"
    },
    {
@@ -1241,16 +1031,16 @@
     "band": 3,
     "mission": 3,
     "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 3 Gaeste 150",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
     "rolle_original": "Verstärkung (Neoterra Bolts)"
    },
    {
     "band": 3,
-    "mission": 4,
+    "mission": 3,
     "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 4 Gaeste 300",
+    "punkte": 150,
+    "liste": "Band 3 Mission 3 Gaeste 150",
     "rolle_original": "Verstärkung (Neoterra Bolts)"
    }
   ],
@@ -1272,8 +1062,8 @@
     "band": 1,
     "mission": 4,
     "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 4 PanO 150",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
     "rolle_original": "Verstärkung (Nøkken, Special Intervention And Recon Team)"
    },
    {
@@ -1303,8 +1093,8 @@
     "band": 1,
     "mission": 4,
     "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 4 PanO 150",
+    "punkte": 300,
+    "liste": "Band 1 Mission 4 PanO 300",
     "rolle_original": "Verstärkung (Nøkken, Special Intervention And Recon Team)"
    },
    {
@@ -1333,26 +1123,18 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 3 PanO 150",
-    "rolle_original": "Verstärkung (Orc Troops)"
-   },
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 3 PanO 150",
-    "rolle_original": "Verstärkung (Orc Troops)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
+    "mission": 1,
     "team": "PanO",
     "punkte": 300,
-    "liste": "Band 1 Mission 5 PanO 300",
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 1,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 1 Gaeste 300",
     "rolle_original": "Verstärkung (Orc Troops)"
    },
    {
@@ -1365,10 +1147,10 @@
    },
    {
     "band": 3,
-    "mission": 2,
+    "mission": 3,
     "team": "Gaeste",
     "punkte": 300,
-    "liste": "Band 3 Mission 2 Gaeste 300",
+    "liste": "Band 3 Mission 3 Gaeste 300",
     "rolle_original": "Verstärkung (Orc Troops)"
    },
    {
@@ -1377,6 +1159,14 @@
     "team": "Gaeste",
     "punkte": 150,
     "liste": "Band 3 Mission 3 Gaeste 150",
+    "rolle_original": "Verstärkung (Orc Troops)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
     "rolle_original": "Verstärkung (Orc Troops)"
    },
    {
@@ -1402,64 +1192,7 @@
    "Gaeste",
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 3 PanO 150",
-    "rolle_original": "Verstärkung (Orc Troops)"
-   },
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 3 PanO 150",
-    "rolle_original": "Verstärkung (Orc Troops)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 PanO 300",
-    "rolle_original": "Verstärkung (Orc Troops)"
-   },
-   {
-    "band": 3,
-    "mission": 1,
-    "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 1 Gaeste 150",
-    "rolle_original": "Verstärkung (Orc Troops)"
-   },
-   {
-    "band": 3,
-    "mission": 2,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 2 Gaeste 300",
-    "rolle_original": "Verstärkung (Orc Troops)"
-   },
-   {
-    "band": 3,
-    "mission": 3,
-    "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 3 Gaeste 150",
-    "rolle_original": "Verstärkung (Orc Troops)"
-   },
-   {
-    "band": 3,
-    "mission": 5,
-    "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 5 Gaeste 150",
-    "rolle_original": "Verstärkung (Orc Troops)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-101"
  },
  {
@@ -1478,16 +1211,40 @@
     "band": 1,
     "mission": 2,
     "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 PanO 300",
+    "rolle_original": "Verstärkung (Paradiso Croc Men)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "PanO",
     "punkte": 150,
     "liste": "Band 1 Mission 2 PanO 150",
     "rolle_original": "Verstärkung (Paradiso Croc Men)"
    },
    {
     "band": 1,
-    "mission": 5,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Paradiso Croc Men)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
     "team": "PanO",
     "punkte": 150,
-    "liste": "Band 1 Mission 5 PanO 150",
+    "liste": "Band 1 Mission 3 PanO 150",
+    "rolle_original": "Verstärkung (Paradiso Croc Men)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
     "rolle_original": "Verstärkung (Paradiso Croc Men)"
    },
    {
@@ -1515,18 +1272,10 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 2,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 2 PanO 150",
-    "rolle_original": "Verstärkung (Paradiso Croc Men)"
-   },
-   {
-    "band": 1,
     "mission": 5,
     "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 5 PanO 150",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
     "rolle_original": "Verstärkung (Paradiso Croc Men)"
    },
    {
@@ -1572,26 +1321,18 @@
    },
    {
     "band": 2,
-    "mission": 2,
+    "mission": 4,
     "team": "Kestrel",
     "punkte": 300,
-    "liste": "Band 2 Mission 2 Kestrel 300",
+    "liste": "Band 2 Mission 4 Kestrel 300",
     "rolle_original": "Verstärkung (Pathfinder Dronbots)"
    },
    {
     "band": 2,
-    "mission": 2,
+    "mission": 5,
     "team": "Kestrel",
     "punkte": 300,
-    "liste": "Band 2 Mission 2 Kestrel 300",
-    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
-   },
-   {
-    "band": 2,
-    "mission": 3,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 3 Kestrel 300",
+    "liste": "Band 2 Mission 5 Kestrel 300",
     "rolle_original": "Verstärkung (Pathfinder Dronbots)"
    },
    {
@@ -1600,14 +1341,6 @@
     "team": "Kestrel",
     "punkte": 150,
     "liste": "Band 2 Mission 5 Kestrel 150",
-    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
-   },
-   {
-    "band": 3,
-    "mission": 4,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 4 Gaeste 300",
     "rolle_original": "Verstärkung (Pathfinder Dronbots)"
    }
   ],
@@ -1626,64 +1359,7 @@
    "Kestrel",
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 3 PanO 300",
-    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
-   },
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 3 PanO 150",
-    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
-   },
-   {
-    "band": 2,
-    "mission": 2,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 2 Kestrel 300",
-    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
-   },
-   {
-    "band": 2,
-    "mission": 2,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 2 Kestrel 300",
-    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
-   },
-   {
-    "band": 2,
-    "mission": 3,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 3 Kestrel 300",
-    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
-   },
-   {
-    "band": 2,
-    "mission": 5,
-    "team": "Kestrel",
-    "punkte": 150,
-    "liste": "Band 2 Mission 5 Kestrel 150",
-    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
-   },
-   {
-    "band": 3,
-    "mission": 4,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 4 Gaeste 300",
-    "rolle_original": "Verstärkung (Pathfinder Dronbots)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-105"
  },
  {
@@ -1698,48 +1374,7 @@
    "Kestrel",
    "PanO"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Peacemaker"
-   },
-   {
-    "band": 1,
-    "mission": 2,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 2 PanO 300",
-    "rolle_original": "Verstärkung (Peacemaker Armbots)"
-   },
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 150,
-    "liste": "Band 1 Mission 3 PanO 150",
-    "rolle_original": "Verstärkung (Peacemaker Armbots)"
-   },
-   {
-    "band": 2,
-    "mission": 2,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 2 Kestrel 300",
-    "rolle_original": "Verstärkung (Peacemaker Armbots)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung (Peacemaker Armbots)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-106"
  },
  {
@@ -1758,8 +1393,24 @@
     "band": 1,
     "mission": 2,
     "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "rolle_original": "Verstärkung (R-Drones)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
     "punkte": 150,
     "liste": "Band 1 Mission 2 Shasvastii 150",
+    "rolle_original": "Verstärkung (R-Drones)"
+   },
+   {
+    "band": 1,
+    "mission": 3,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 Shasvastii 300",
     "rolle_original": "Verstärkung (R-Drones)"
    },
    {
@@ -1789,6 +1440,14 @@
     "band": 1,
     "mission": 1,
     "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Verstärkung (Racerbots)"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
     "punkte": 150,
     "liste": "Band 1 Mission 1 PanO 150",
     "rolle_original": "Verstärkung (Racerbots)"
@@ -1812,8 +1471,32 @@
     "band": 1,
     "mission": 1,
     "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 PanO 300",
+    "rolle_original": "Verstärkung (Redeye Close Air Support Squad)"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "PanO",
     "punkte": 150,
     "liste": "Band 1 Mission 1 PanO 150",
+    "rolle_original": "Verstärkung (Redeye Close Air Support Squad)"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung (Redeye Close Air Support Squad)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
     "rolle_original": "Verstärkung (Redeye Close Air Support Squad)"
    }
   ],
@@ -1835,26 +1518,18 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 4,
+    "mission": 3,
     "team": "PanO",
     "punkte": 300,
-    "liste": "Band 1 Mission 4 PanO 300",
+    "liste": "Band 1 Mission 3 PanO 300",
     "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
    },
    {
-    "band": 2,
-    "mission": 1,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 1 Kestrel 300",
-    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
-   },
-   {
-    "band": 2,
+    "band": 1,
     "mission": 3,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 3 Kestrel 300",
+    "team": "PanO",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
     "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
    },
    {
@@ -1877,8 +1552,24 @@
     "band": 3,
     "mission": 3,
     "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 3 Gaeste 300",
+    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
+   },
+   {
+    "band": 3,
+    "mission": 3,
+    "team": "Gaeste",
     "punkte": 150,
     "liste": "Band 3 Mission 3 Gaeste 150",
+    "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
+   },
+   {
+    "band": 3,
+    "mission": 5,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 5 Gaeste 300",
     "rolle_original": "Verstärkung (Scarecrows Active Recon Group)"
    },
    {
@@ -1906,14 +1597,6 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 3,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 3 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Airborne Infiltration Group Cadmus)"
-   },
-   {
-    "band": 1,
     "mission": 4,
     "team": "Shasvastii",
     "punkte": 300,
@@ -1937,14 +1620,6 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 1,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
-   },
-   {
-    "band": 1,
     "mission": 2,
     "team": "Shasvastii",
     "punkte": 300,
@@ -1957,14 +1632,6 @@
     "team": "Shasvastii",
     "punkte": 150,
     "liste": "Band 1 Mission 2 Shasvastii 150",
-    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 Shasvastii 300",
     "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
    },
    {
@@ -1989,48 +1656,7 @@
   "teams": [
    "Shasvastii"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
-   },
-   {
-    "band": 1,
-    "mission": 2,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 2 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
-   },
-   {
-    "band": 1,
-    "mission": 2,
-    "team": "Shasvastii",
-    "punkte": 150,
-    "liste": "Band 1 Mission 2 Shasvastii 150",
-    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Nox Troops)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-113"
  },
  {
@@ -2055,18 +1681,10 @@
    },
    {
     "band": 1,
-    "mission": 1,
+    "mission": 3,
     "team": "Shasvastii",
     "punkte": 300,
-    "liste": "Band 1 Mission 1 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
-   },
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 4 Shasvastii 300",
+    "liste": "Band 1 Mission 3 Shasvastii 300",
     "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
    },
    {
@@ -2083,6 +1701,14 @@
     "team": "Shasvastii",
     "punkte": 150,
     "liste": "Band 1 Mission 4 Shasvastii 150",
+    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
     "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
    },
    {
@@ -2107,56 +1733,7 @@
   "teams": [
    "Shasvastii"
   ],
-  "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
-   },
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
-   },
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 4 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
-   },
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 4 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
-   },
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "Shasvastii",
-    "punkte": 150,
-    "liste": "Band 1 Mission 4 Shasvastii 150",
-    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "Shasvastii",
-    "punkte": 150,
-    "liste": "Band 1 Mission 5 Shasvastii 150",
-    "rolle_original": "Verstärkung (Shasvastii Sabotage And Destruction Unit Caliban)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-115"
  },
  {
@@ -2171,6 +1748,14 @@
    "Shasvastii"
   ],
   "vorkommen": [
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (Shasvastii Seed-Soldiers)"
+   },
    {
     "band": 1,
     "mission": 1,
@@ -2196,10 +1781,10 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 2,
+    "mission": 1,
     "team": "Shasvastii",
     "punkte": 300,
-    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "liste": "Band 1 Mission 1 Shasvastii 300",
     "rolle_original": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)"
    },
    {
@@ -2225,14 +1810,6 @@
    "Shasvastii"
   ],
   "vorkommen": [
-   {
-    "band": 1,
-    "mission": 2,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 2 Shasvastii 300",
-    "rolle_original": "Verstärkung (Shasvastii Tactical Dominance Special Wing Noctifers)"
-   },
    {
     "band": 1,
     "mission": 2,
@@ -2266,6 +1843,30 @@
     "rolle_original": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)"
    },
    {
+    "band": 1,
+    "mission": 5,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 PanO 300",
+    "rolle_original": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Kestrel 300",
+    "rolle_original": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)"
+   },
+   {
+    "band": 3,
+    "mission": 2,
+    "team": "Gaeste",
+    "punkte": 300,
+    "liste": "Band 3 Mission 2 Gaeste 300",
+    "rolle_original": "Verstärkung (Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers)"
+   },
+   {
     "band": 3,
     "mission": 4,
     "team": "Gaeste",
@@ -2291,14 +1892,6 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 2,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 2 PanO 300",
-    "rolle_original": "Verstärkung (Svalarheima Nisses)"
-   },
-   {
-    "band": 1,
     "mission": 3,
     "team": "PanO",
     "punkte": 300,
@@ -2307,10 +1900,10 @@
    },
    {
     "band": 1,
-    "mission": 5,
+    "mission": 3,
     "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 PanO 300",
+    "punkte": 150,
+    "liste": "Band 1 Mission 3 PanO 150",
     "rolle_original": "Verstärkung (Svalarheima Nisses)"
    },
    {
@@ -2331,18 +1924,10 @@
    },
    {
     "band": 3,
-    "mission": 2,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 2 Gaeste 300",
-    "rolle_original": "Verstärkung (Svalarheima Nisses)"
-   },
-   {
-    "band": 3,
     "mission": 4,
     "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 4 Gaeste 150",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
     "rolle_original": "Verstärkung (Svalarheima Nisses)"
    },
    {
@@ -2370,59 +1955,11 @@
   ],
   "vorkommen": [
    {
-    "band": 1,
-    "mission": 2,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 2 PanO 300",
-    "rolle_original": "Verstärkung (Svalarheima Nisses)"
-   },
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 3 PanO 300",
-    "rolle_original": "Verstärkung (Svalarheima Nisses)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 PanO 300",
-    "rolle_original": "Verstärkung (Svalarheima Nisses)"
-   },
-   {
-    "band": 3,
-    "mission": 1,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 1 Gaeste 300",
-    "rolle_original": "Verstärkung (Svalarheima Nisses)"
-   },
-   {
-    "band": 3,
-    "mission": 1,
-    "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 1 Gaeste 150",
-    "rolle_original": "Verstärkung (Svalarheima Nisses)"
-   },
-   {
-    "band": 3,
-    "mission": 2,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 2 Gaeste 300",
-    "rolle_original": "Verstärkung (Svalarheima Nisses)"
-   },
-   {
     "band": 3,
     "mission": 4,
     "team": "Gaeste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 4 Gaeste 150",
+    "punkte": 300,
+    "liste": "Band 3 Mission 4 Gaeste 300",
     "rolle_original": "Verstärkung (Svalarheima Nisses)"
    },
    {
@@ -2450,26 +1987,10 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 1,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Swiss Guard"
-   },
-   {
-    "band": 1,
     "mission": 2,
     "team": "PanO",
     "punkte": 300,
     "liste": "Band 1 Mission 2 PanO 300",
-    "rolle_original": "Verstärkung (Swiss Guard)"
-   },
-   {
-    "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 3 PanO 300",
     "rolle_original": "Verstärkung (Swiss Guard)"
    }
   ],
@@ -2538,8 +2059,24 @@
     "band": 1,
     "mission": 1,
     "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 1 Shasvastii 300",
+    "rolle_original": "Verstärkung (Taigha Creatures)"
+   },
+   {
+    "band": 1,
+    "mission": 1,
+    "team": "Shasvastii",
     "punkte": 150,
     "liste": "Band 1 Mission 1 Shasvastii 150",
+    "rolle_original": "Verstärkung (Taigha Creatures)"
+   },
+   {
+    "band": 1,
+    "mission": 2,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 2 Shasvastii 300",
     "rolle_original": "Verstärkung (Taigha Creatures)"
    },
    {
@@ -2567,10 +2104,10 @@
   "vorkommen": [
    {
     "band": 1,
-    "mission": 2,
+    "mission": 3,
     "team": "Shasvastii",
     "punkte": 300,
-    "liste": "Band 1 Mission 2 Shasvastii 300",
+    "liste": "Band 1 Mission 3 Shasvastii 300",
     "rolle_original": "Verstärkung (Tensho Experts)"
    },
    {
@@ -2579,6 +2116,14 @@
     "team": "Shasvastii",
     "punkte": 150,
     "liste": "Band 1 Mission 3 Shasvastii 150",
+    "rolle_original": "Verstärkung (Tensho Experts)"
+   },
+   {
+    "band": 1,
+    "mission": 5,
+    "team": "Shasvastii",
+    "punkte": 300,
+    "liste": "Band 1 Mission 5 Shasvastii 300",
     "rolle_original": "Verstärkung (Tensho Experts)"
    },
    {
@@ -2611,7 +2156,7 @@
     "team": "PanO",
     "punkte": 300,
     "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Pathfinder Dronbot"
+    "rolle_original": "Verstärkung: Beobachter (Pathfinder Dronbot)"
    },
    {
     "band": 1,
@@ -2762,14 +2307,6 @@
     "team": "PanO",
     "punkte": 300,
     "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Nisse"
-   },
-   {
-    "band": 1,
-    "mission": 2,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 2 PanO 300",
     "rolle_original": "Verstärkung: Fernkampf (Nisse)"
    },
    {
@@ -2778,14 +2315,6 @@
     "team": "PanO",
     "punkte": 300,
     "liste": "Band 1 Mission 3 PanO 300",
-    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
-   },
-   {
-    "band": 1,
-    "mission": 4,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 4 PanO 300",
     "rolle_original": "Verstärkung: Fernkampf (Nisse)"
    },
    {
@@ -2818,14 +2347,6 @@
     "team": "Gaeste",
     "punkte": 300,
     "liste": "Band 3 Mission 3 Gaeste 300",
-    "rolle_original": "Verstärkung: Fernkampf (Nisse)"
-   },
-   {
-    "band": 3,
-    "mission": 4,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 4 Gaeste 300",
     "rolle_original": "Verstärkung: Fernkampf (Nisse)"
    },
    {
@@ -2914,7 +2435,7 @@
     "team": "PanO",
     "punkte": 300,
     "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Machinist"
+    "rolle_original": "Verstärkung: Ingenieur (Machinist)"
    },
    {
     "band": 1,
@@ -2962,7 +2483,7 @@
     "team": "Kestrel",
     "punkte": 300,
     "liste": "Band 2 Mission 2 Kestrel 300",
-    "rolle_original": "Verstärkung: Ingenieur (Machinist)"
+    "rolle_original": "Verstärkung (Machinists)"
    },
    {
     "band": 2,
@@ -2986,7 +2507,7 @@
     "team": "Kestrel",
     "punkte": 300,
     "liste": "Band 2 Mission 4 Kestrel 300",
-    "rolle_original": "Verstärkung: Ingenieur (Machinist)"
+    "rolle_original": "Verstärkung (Machinists)"
    },
    {
     "band": 2,
@@ -3070,14 +2591,6 @@
    },
    {
     "band": 1,
-    "mission": 3,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 3 PanO 300",
-    "rolle_original": "Verstärkung: Linie 1 (Fusilier)"
-   },
-   {
-    "band": 1,
     "mission": 4,
     "team": "PanO",
     "punkte": 300,
@@ -3153,7 +2666,7 @@
     "team": "PanO",
     "punkte": 300,
     "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Fusilier (Forward Observer)"
+    "rolle_original": "Verstärkung: Linie 2 (Fusilier, Forward Observer)"
    },
    {
     "band": 1,
@@ -3178,14 +2691,6 @@
     "punkte": 300,
     "liste": "Band 1 Mission 4 PanO 300",
     "rolle_original": "Verstärkung: Linie 2 (Fusilier, Forward Observer)"
-   },
-   {
-    "band": 1,
-    "mission": 5,
-    "team": "PanO",
-    "punkte": 300,
-    "liste": "Band 1 Mission 5 PanO 300",
-    "rolle_original": "Verstärkung: Linie 2 (Fusilier, Forward Observer)"
    }
   ],
   "slug": "figur-132"
@@ -3202,22 +2707,6 @@
    "Shasvastii"
   ],
   "vorkommen": [
-   {
-    "band": 1,
-    "mission": 1,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 1 Shasvastii 300",
-    "rolle_original": "Verstärkung: Nox 1"
-   },
-   {
-    "band": 1,
-    "mission": 2,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 2 Shasvastii 300",
-    "rolle_original": "Verstärkung: Nox 1"
-   },
    {
     "band": 1,
     "mission": 3,
@@ -3350,7 +2839,7 @@
     "team": "Shasvastii",
     "punkte": 300,
     "liste": "Band 1 Mission 5 Shasvastii 300",
-    "rolle_original": "Verstärkung: Sanitäter (Med-Tech Obsidon)"
+    "rolle_original": "Verstärkung (Med-Tech Obsidon Medchanoids)"
    },
    {
     "band": 1,
@@ -3382,7 +2871,7 @@
     "team": "PanO",
     "punkte": 300,
     "liste": "Band 1 Mission 1 PanO 300",
-    "rolle_original": "Trauma-Doc"
+    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
    },
    {
     "band": 1,
@@ -3414,7 +2903,7 @@
     "team": "PanO",
     "punkte": 300,
     "liste": "Band 1 Mission 5 PanO 300",
-    "rolle_original": "Verstärkung: Sanitäter (Trauma-Doc)"
+    "rolle_original": "Verstärkung ('Trauma-Docs')"
    },
    {
     "band": 1,
@@ -3497,14 +2986,6 @@
    },
    {
     "band": 1,
-    "mission": 3,
-    "team": "Shasvastii",
-    "punkte": 300,
-    "liste": "Band 1 Mission 3 Shasvastii 300",
-    "rolle_original": "Verstärkung: Tarnung (Cadmus)"
-   },
-   {
-    "band": 1,
     "mission": 4,
     "team": "Shasvastii",
     "punkte": 300,
@@ -3537,10 +3018,10 @@
   "vorkommen": [
    {
     "band": 2,
-    "mission": 1,
+    "mission": 2,
     "team": "Kestrel",
     "punkte": 300,
-    "liste": "Band 2 Mission 1 Kestrel 300",
+    "liste": "Band 2 Mission 2 Kestrel 300",
     "rolle_original": "Verstärkung ('Sierra' Dronbots)"
    },
    {
@@ -3549,14 +3030,6 @@
     "team": "Kestrel",
     "punkte": 150,
     "liste": "Band 2 Mission 2 Kestrel 150",
-    "rolle_original": "Verstärkung ('Sierra' Dronbots)"
-   },
-   {
-    "band": 3,
-    "mission": 1,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 1 Gaeste 300",
     "rolle_original": "Verstärkung ('Sierra' Dronbots)"
    }
   ],
@@ -3579,6 +3052,14 @@
     "band": 2,
     "mission": 1,
     "team": "Kestrel",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Kestrel 300",
+    "rolle_original": "Verstärkung (Blink Team)"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Kestrel",
     "punkte": 150,
     "liste": "Band 2 Mission 1 Kestrel 150",
     "rolle_original": "Verstärkung (Blink Team)"
@@ -3587,16 +3068,16 @@
     "band": 2,
     "mission": 3,
     "team": "Kestrel",
-    "punkte": 150,
-    "liste": "Band 2 Mission 3 Kestrel 150",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Kestrel 300",
     "rolle_original": "Verstärkung (Blink Team)"
    },
    {
-    "band": 3,
-    "mission": 2,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 2 Gaeste 300",
+    "band": 2,
+    "mission": 3,
+    "team": "Kestrel",
+    "punkte": 150,
+    "liste": "Band 2 Mission 3 Kestrel 150",
     "rolle_original": "Verstärkung (Blink Team)"
    }
   ],
@@ -3616,10 +3097,10 @@
   "vorkommen": [
    {
     "band": 2,
-    "mission": 3,
+    "mission": 5,
     "team": "Kestrel",
     "punkte": 300,
-    "liste": "Band 2 Mission 3 Kestrel 300",
+    "liste": "Band 2 Mission 5 Kestrel 300",
     "rolle_original": "Verstärkung (Bulleteer Armbots)"
    },
    {
@@ -3647,11 +3128,19 @@
   ],
   "vorkommen": [
    {
+    "band": 1,
+    "mission": 3,
+    "team": "PanO",
+    "punkte": 300,
+    "liste": "Band 1 Mission 3 PanO 300",
+    "rolle_original": "Verstärkung (Griffin Troops)"
+   },
+   {
     "band": 2,
-    "mission": 2,
+    "mission": 4,
     "team": "Kestrel",
     "punkte": 300,
-    "liste": "Band 2 Mission 2 Kestrel 300",
+    "liste": "Band 2 Mission 4 Kestrel 300",
     "rolle_original": "Verstärkung (Griffin Troops)"
    },
    {
@@ -3660,38 +3149,6 @@
     "team": "Kestrel",
     "punkte": 150,
     "liste": "Band 2 Mission 4 Kestrel 150",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   },
-   {
-    "band": 2,
-    "mission": 5,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 5 Kestrel 300",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   },
-   {
-    "band": 2,
-    "mission": 5,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 5 Kestrel 300",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   },
-   {
-    "band": 3,
-    "mission": 3,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 3 Gaeste 300",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   },
-   {
-    "band": 3,
-    "mission": 5,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 5 Gaeste 300",
     "rolle_original": "Verstärkung (Griffin Troops)"
    }
   ],
@@ -3709,56 +3166,7 @@
    "Gaeste",
    "Kestrel"
   ],
-  "vorkommen": [
-   {
-    "band": 2,
-    "mission": 2,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 2 Kestrel 300",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   },
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Kestrel",
-    "punkte": 150,
-    "liste": "Band 2 Mission 4 Kestrel 150",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   },
-   {
-    "band": 2,
-    "mission": 5,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 5 Kestrel 300",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   },
-   {
-    "band": 2,
-    "mission": 5,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 5 Kestrel 300",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   },
-   {
-    "band": 3,
-    "mission": 3,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 3 Gaeste 300",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   },
-   {
-    "band": 3,
-    "mission": 5,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 5 Gaeste 300",
-    "rolle_original": "Verstärkung (Griffin Troops)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-142"
  },
  {
@@ -3775,26 +3183,10 @@
   "vorkommen": [
    {
     "band": 2,
-    "mission": 2,
-    "team": "Shindenbutai",
-    "punkte": 300,
-    "liste": "Band 2 Mission 2 Shindenbutai 300",
-    "rolle_original": "Verstärkung (Hatamoto Imperial Guard)"
-   },
-   {
-    "band": 2,
     "mission": 3,
     "team": "Shindenbutai",
     "punkte": 300,
     "liste": "Band 2 Mission 3 Shindenbutai 300",
-    "rolle_original": "Verstärkung (Hatamoto Imperial Guard)"
-   },
-   {
-    "band": 2,
-    "mission": 5,
-    "team": "Shindenbutai",
-    "punkte": 300,
-    "liste": "Band 2 Mission 5 Shindenbutai 300",
     "rolle_original": "Verstärkung (Hatamoto Imperial Guard)"
    }
   ],
@@ -3811,16 +3203,7 @@
   "teams": [
    "Kestrel"
   ],
-  "vorkommen": [
-   {
-    "band": 2,
-    "mission": 2,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 2 Kestrel 300",
-    "rolle_original": "Verstärkung (Hetkari Shooters)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-144"
  },
  {
@@ -3835,6 +3218,14 @@
    "Shindenbutai"
   ],
   "vorkommen": [
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Jizamurai Hanryodan)"
+   },
    {
     "band": 2,
     "mission": 3,
@@ -3860,14 +3251,6 @@
   "vorkommen": [
    {
     "band": 2,
-    "mission": 1,
-    "team": "Shindenbutai",
-    "punkte": 300,
-    "liste": "Band 2 Mission 1 Shindenbutai 300",
-    "rolle_original": "Verstärkung (Ninjas)"
-   },
-   {
-    "band": 2,
     "mission": 2,
     "team": "Shindenbutai",
     "punkte": 300,
@@ -3886,16 +3269,16 @@
     "band": 2,
     "mission": 4,
     "team": "Shindenbutai",
-    "punkte": 150,
-    "liste": "Band 2 Mission 4 Shindenbutai 150",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
     "rolle_original": "Verstärkung (Ninjas)"
    },
    {
     "band": 2,
-    "mission": 5,
+    "mission": 4,
     "team": "Shindenbutai",
-    "punkte": 300,
-    "liste": "Band 2 Mission 5 Shindenbutai 300",
+    "punkte": 150,
+    "liste": "Band 2 Mission 4 Shindenbutai 150",
     "rolle_original": "Verstärkung (Ninjas)"
    }
   ],
@@ -3917,8 +3300,24 @@
     "band": 2,
     "mission": 1,
     "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Nokizaru Unit)"
+   },
+   {
+    "band": 2,
+    "mission": 1,
+    "team": "Shindenbutai",
     "punkte": 150,
     "liste": "Band 2 Mission 1 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Nokizaru Unit)"
+   },
+   {
+    "band": 2,
+    "mission": 4,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
     "rolle_original": "Verstärkung (Nokizaru Unit)"
    }
   ],
@@ -3940,8 +3339,24 @@
     "band": 2,
     "mission": 2,
     "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Robio Aibōt)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
     "punkte": 150,
     "liste": "Band 2 Mission 2 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Robio Aibōt)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
     "rolle_original": "Verstärkung (Robio Aibōt)"
    },
    {
@@ -3977,10 +3392,10 @@
    },
    {
     "band": 2,
-    "mission": 3,
+    "mission": 5,
     "team": "Shindenbutai",
     "punkte": 300,
-    "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
     "rolle_original": "Verstärkung (S.T.R.S. Tanuki  Team)"
    },
    {
@@ -4008,10 +3423,18 @@
   "vorkommen": [
    {
     "band": 2,
-    "mission": 4,
+    "mission": 2,
     "team": "Shindenbutai",
     "punkte": 300,
-    "liste": "Band 2 Mission 4 Shindenbutai 300",
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Shizoku Kōgeki-Tai)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
     "rolle_original": "Verstärkung (Shizoku Kōgeki-Tai)"
    }
   ],
@@ -4028,16 +3451,7 @@
   "teams": [
    "Kestrel"
   ],
-  "vorkommen": [
-   {
-    "band": 2,
-    "mission": 3,
-    "team": "Kestrel",
-    "punkte": 300,
-    "liste": "Band 2 Mission 3 Kestrel 300",
-    "rolle_original": "Verstärkung (Team Crux Father-Knights)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-151"
  },
  {
@@ -4064,8 +3478,24 @@
     "band": 2,
     "mission": 2,
     "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Tokusetsu Butai)"
+   },
+   {
+    "band": 2,
+    "mission": 2,
+    "team": "Shindenbutai",
     "punkte": 150,
     "liste": "Band 2 Mission 2 Shindenbutai 150",
+    "rolle_original": "Verstärkung (Tokusetsu Butai)"
+   },
+   {
+    "band": 2,
+    "mission": 3,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 3 Shindenbutai 300",
     "rolle_original": "Verstärkung (Tokusetsu Butai)"
    },
    {
@@ -4080,16 +3510,16 @@
     "band": 2,
     "mission": 4,
     "team": "Shindenbutai",
-    "punkte": 150,
-    "liste": "Band 2 Mission 4 Shindenbutai 150",
+    "punkte": 300,
+    "liste": "Band 2 Mission 4 Shindenbutai 300",
     "rolle_original": "Verstärkung (Tokusetsu Butai)"
    },
    {
     "band": 2,
-    "mission": 5,
+    "mission": 4,
     "team": "Shindenbutai",
-    "punkte": 300,
-    "liste": "Band 2 Mission 5 Shindenbutai 300",
+    "punkte": 150,
+    "liste": "Band 2 Mission 4 Shindenbutai 150",
     "rolle_original": "Verstärkung (Tokusetsu Butai)"
    }
   ],
@@ -4110,10 +3540,10 @@
   "vorkommen": [
    {
     "band": 2,
-    "mission": 1,
+    "mission": 2,
     "team": "Kestrel",
     "punkte": 300,
-    "liste": "Band 2 Mission 1 Kestrel 300",
+    "liste": "Band 2 Mission 2 Kestrel 300",
     "rolle_original": "Verstärkung (Yamabushi)"
    },
    {
@@ -4151,16 +3581,16 @@
     "band": 2,
     "mission": 1,
     "team": "Shindenbutai",
-    "punkte": 150,
-    "liste": "Band 2 Mission 1 Shindenbutai 150",
+    "punkte": 300,
+    "liste": "Band 2 Mission 1 Shindenbutai 300",
     "rolle_original": "Verstärkung (Yáopú Pangguling)"
    },
    {
     "band": 2,
-    "mission": 2,
+    "mission": 1,
     "team": "Shindenbutai",
-    "punkte": 300,
-    "liste": "Band 2 Mission 2 Shindenbutai 300",
+    "punkte": 150,
+    "liste": "Band 2 Mission 1 Shindenbutai 150",
     "rolle_original": "Verstärkung (Yáopú Pangguling)"
    }
   ],
@@ -4177,16 +3607,7 @@
   "teams": [
    "Shindenbutai"
   ],
-  "vorkommen": [
-   {
-    "band": 2,
-    "mission": 4,
-    "team": "Shindenbutai",
-    "punkte": 300,
-    "liste": "Band 2 Mission 4 Shindenbutai 300",
-    "rolle_original": "Verstärkung (Yáoxiè Lù Duān)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-155"
  },
  {
@@ -4207,6 +3628,14 @@
     "team": "Shindenbutai",
     "punkte": 300,
     "liste": "Band 2 Mission 3 Shindenbutai 300",
+    "rolle_original": "Verstärkung (Yáoxiè Rui Shi)"
+   },
+   {
+    "band": 2,
+    "mission": 5,
+    "team": "Shindenbutai",
+    "punkte": 300,
+    "liste": "Band 2 Mission 5 Shindenbutai 300",
     "rolle_original": "Verstärkung (Yáoxiè Rui Shi)"
    },
    {
@@ -4419,7 +3848,7 @@
     "team": "Shindenbutai",
     "punkte": 300,
     "liste": "Band 2 Mission 3 Shindenbutai 300",
-    "rolle_original": "Verstärkung: Linie 1 (Senku, Keisotsu-Ersatz)"
+    "rolle_original": "Verstärkung (Senku Troops)"
    },
    {
     "band": 2,
@@ -4624,16 +4053,7 @@
   "teams": [
    "Gaeste"
   ],
-  "vorkommen": [
-   {
-    "band": 3,
-    "mission": 4,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 4 Gaeste 300",
-    "rolle_original": "Verstärkung (Blade-Ops, Neoterran Unified Commando Regiment)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-164"
  },
  {
@@ -4717,48 +4137,7 @@
   "teams": [
    "Liste"
   ],
-  "vorkommen": [
-   {
-    "band": 3,
-    "mission": 1,
-    "team": "Liste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 1 Liste 150",
-    "rolle_original": "Verstärkung (Moderators From Bakunin)"
-   },
-   {
-    "band": 3,
-    "mission": 2,
-    "team": "Liste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 2 Liste 150",
-    "rolle_original": "Verstärkung (Moderators From Bakunin)"
-   },
-   {
-    "band": 3,
-    "mission": 3,
-    "team": "Liste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 3 Liste 150",
-    "rolle_original": "Verstärkung (Moderators From Bakunin)"
-   },
-   {
-    "band": 3,
-    "mission": 4,
-    "team": "Liste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 4 Liste 150",
-    "rolle_original": "Verstärkung (Moderators From Bakunin)"
-   },
-   {
-    "band": 3,
-    "mission": 5,
-    "team": "Liste",
-    "punkte": 150,
-    "liste": "Band 3 Mission 5 Liste 150",
-    "rolle_original": "Verstärkung (Moderators From Bakunin)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-167"
  },
  {
@@ -4772,24 +4151,7 @@
   "teams": [
    "Gaeste"
   ],
-  "vorkommen": [
-   {
-    "band": 3,
-    "mission": 1,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 1 Gaeste 300",
-    "rolle_original": "Verstärkung (Zulú-Cobra, Recon And Special Intervention Group)"
-   },
-   {
-    "band": 3,
-    "mission": 2,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 2 Gaeste 300",
-    "rolle_original": "Verstärkung (Zulú-Cobra, Recon And Special Intervention Group)"
-   }
-  ],
+  "vorkommen": [],
   "slug": "figur-168"
  },
  {
@@ -4810,14 +4172,6 @@
     "team": "Gaeste",
     "punkte": 300,
     "liste": "Band 3 Mission 1 Gaeste 300",
-    "rolle_original": "Verstärkung: Linie 2 (Fusilier, Paramedic)"
-   },
-   {
-    "band": 3,
-    "mission": 2,
-    "team": "Gaeste",
-    "punkte": 300,
-    "liste": "Band 3 Mission 2 Gaeste 300",
     "rolle_original": "Verstärkung: Linie 2 (Fusilier, Paramedic)"
    },
    {
