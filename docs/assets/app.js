@@ -62,7 +62,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   document.addEventListener('click',e=>{
     if(e.target.closest('#lightbox .lb-knopf'))return;
     const bild=e.target.closest('img');
-    if(bild&&!bild.closest('#lightbox')&&!bild.closest('.chip')){oeffnen(bild);return;}
+    if(bild&&!bild.closest('#lightbox')&&!bild.closest('.chip,.lk-rund,.kf')){oeffnen(bild);return;}
     if(e.target===box||e.target===gross)schliessen();
   });
   box.querySelector('#lb-zu').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();schliessen();});

@@ -1,0 +1,23 @@
+.liste [hidden],.liste[hidden]{display:none}
+.lk-punkte{display:flex;gap:8px;margin:12px 0}
+.lk-punkte button{flex:1;min-height:44px;font-weight:700}
+.lk-punkte button[aria-pressed=true]{background:var(--akzent);border-color:var(--akzent);color:var(--bg)}
+.lk-gruppe{margin:14px 0 8px;font-size:.8rem;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.lk-reihe{display:flex;align-items:center;gap:12px;padding:10px;margin:0 0 8px;background:var(--karte);border:1px solid var(--linie);border-radius:14px}
+.lk-rund{width:56px;height:56px;flex:none;padding:0;border-radius:50%;border:2px solid var(--akzent);overflow:hidden;display:grid;place-items:center;font-weight:700}
+.liste .lk-rund img{width:100%;height:100%;max-width:none;object-fit:cover;margin:0;border:0;border-radius:0;display:block}
+.lk-text{flex:1;min-width:0;line-height:1.3}.lk-text b{display:block}.lk-text span{display:block;font-size:.8rem;color:var(--muted)}
+.lk-text a{display:inline-block;font-size:.8rem;padding:4px 0}
+button.lk-karte.lk-knopf{flex:none;min-height:48px;min-width:72px;border:0;background:var(--akzent);color:var(--bg);font-weight:800;border-radius:10px}
+button.lk-knopf:disabled{background:var(--linie);color:var(--muted);font-weight:400;font-size:.75rem}
+.lk-breit{display:block;width:100%;min-height:48px;margin-top:8px;text-align:center;box-sizing:border-box;border:1px solid var(--akzent);border-radius:10px;padding:12px;text-decoration:none;font-weight:700;line-height:1.3}
+.kf{position:fixed;inset:0;z-index:1000;background:#080b0e;color:#e8edf2;display:flex;flex-direction:column}
+.kf-kopf{display:flex;align-items:center;gap:10px;padding:10px 12px}.kf-kopf div{flex:1;line-height:1.3}.kf-kopf small{display:block;color:#a7b4c0}
+.kf-kopf img{width:44px;height:44px;border-radius:50%;border:2px solid #4da3ff;object-fit:cover;margin:0}
+.kf button{background:#171e25;color:#e8edf2;border:1px solid #2c3944;border-radius:10px;min-height:48px}
+.kf .kf-zu{width:48px;font-size:1.4rem}
+.kf-box{flex:1;min-height:0;position:relative;overflow:hidden}
+.kf-box iframe{position:absolute;top:0;width:580px;border:0;transform-origin:0 0;background:#2b3742}
+.kf-tipp{text-align:center;font-size:.8rem;color:#a7b4c0;padding:4px}
+.kf-fuss{display:flex;gap:8px;padding:4px 12px calc(12px + env(safe-area-inset-bottom))}
+.kf-fuss button{flex:1}.kf .kf-weiter{background:#4da3ff;color:#0a1016;border:0;font-weight:800}

@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=580">
+<title>Alle Karten dieser Liste</title>
+<style id="eigen">@page{size:148mm 210mm;margin:0}
+body{width:148mm;margin:0 auto}
+.werkzeug{display:flex;gap:8px;padding:8px 0;font:16px system-ui,sans-serif}
+.werkzeug button,.werkzeug a{flex:1;padding:14px;font:700 16px system-ui,sans-serif;text-align:center;border:0;border-radius:8px;background:#0c2233;color:#fff;text-decoration:none}
+#karten .card{margin:0 0 4mm}
+@media print{.werkzeug{display:none}body{margin:0}#karten .card{margin:0}}</style></head><body>
+<div class="werkzeug"><a href="javascript:history.back()">← Zurück</a><button type="button" id="druck" disabled>Lade Karten …</button></div>
+<div id="karten"></div>
+<script>
+(async function () {
+  const namen = (new URLSearchParams(location.search).get('k') || '').split(',').filter(n => /^[a-z0-9-]+$/.test(n));
+  const ziel = document.getElementById('karten');
+  let fehlt = 0, stil = false;
+  for (const n of namen) {
+    try {
+      const a = await fetch('spielkarte-' + n + '.html');
+      if (!a.ok) throw 0;
+      const d = new DOMParser().parseFromString(await a.text(), 'text/html');
+      if (!stil) {
+        const s = document.createElement('style');
+        s.textContent = d.querySelector('style').textContent.replace(/@media screen\{[\s\S]*$/, '');
+        document.head.insertBefore(s, document.getElementById('eigen'));
+        stil = true;
+      }
+      d.querySelectorAll('.card').forEach(c => ziel.appendChild(document.importNode(c, true)));
+    } catch (e) { fehlt++; }
+  }
+  const b = document.getElementById('druck');
+  b.disabled = !ziel.children.length;
+  b.textContent = 'Drucken oder als PDF speichern' + (fehlt ? ' (' + fehlt + ' fehlen)' : '');
+  b.onclick = () => window.print();
+})();
+</script><script data-goatcounter="https://firulais-scifi-book.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body></html>
