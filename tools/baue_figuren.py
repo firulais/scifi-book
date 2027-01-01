@@ -57,10 +57,44 @@ def versioniert(datei):
     return f'<script src="{datei}?v={h}"></script>'
 
 
+KOPF_STIL = """<style id="figur-kreise">
+details.klapp[id^="figur-"]>summary{display:flex;align-items:center;gap:14px}
+details.klapp[id^="figur-"]>summary::after{float:none;margin-left:auto}
+summary .kreis{width:56px;height:56px;flex:none;border-radius:50%;border:2px solid var(--akzent);overflow:hidden;display:grid;place-items:center;font-size:1rem;letter-spacing:0}
+summary .kreis img{width:100%;height:100%;max-width:none;object-fit:cover;margin:0;border:0;border-radius:0}
+</style>"""
+TITEL = ("Dr.", "Die", "Hauptmann", "Hauptmännin", "Hauptmannin", "Leutnant", "Leutnantin", "Oberleutnant",
+         "Sergeant", "Korporal", "Major", "Oberst", "Inspektorin", "Inspektor", "Frau", "Herr")
+
+
+def initialen(name):
+    woerter = [re.sub(r"[^\w]", "", w) for w in name.split(",")[0].split() if w not in TITEL]
+    return "".join(w[0] for w in woerter if w)[:2]
+
+
+def figurenliste(bilder):
+    """charaktere.html: statt der Nummer ein Kreis mit dem Ausweisbild."""
+    p = ROOT / "docs/charaktere.html"
+    s = p.read_text(encoding="utf-8")
+
+    def kopf(m):
+        nr, name = int(m[2]), m[3]
+        kreis = (f'<img loading="lazy" src="{bilder[nr]}" alt="">' if nr in bilder
+                 else initialen(html.unescape(name)))
+        return f'{m[1]}<summary><span class="kreis">{kreis}</span><span>{name}</span></summary>'
+
+    s, n = re.subn(r'(<details class="klapp[^"]*" id="figur-(\d+)"[^>]*>)<summary>\d+\. (.*?)</summary>', kopf, s)
+    if n and 'id="figur-kreise"' not in s:
+        s = s.replace("</head>", KOPF_STIL + "</head>", 1)
+    p.write_text(s, encoding="utf-8")
+    return n
+
+
 def main():
     (ROOT / "docs/assets/figuren.js").write_bytes((ROOT / "tools/figuren.js").read_bytes())
     figuren = list(buch())
     bilder = ausweisbilder(figuren)
+    print(f"Figurenliste: {figurenliste(bilder)} Kreise")
     for k, seite in SEITEN.items():
         p = ROOT / f"docs/{seite}.html"
         s = p.read_text(encoding="utf-8")

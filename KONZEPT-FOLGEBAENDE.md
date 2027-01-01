@@ -351,6 +351,8 @@ Verbindlich für jeden neuen Band und jeden Track. Hintergrund: `KONZEPT-NAMEN-O
   „Fraktion · Rolle“, Kurzbeschreibung, „Ganze Figur ansehen“ mit Spoilerwarnung.
 - Der Schalter „Aa“ schaltet nur die Unterstreichung aus, die Kästen bleiben.
 
+- Auch die Figurenliste (`charaktere.html`) zeigt statt der Nummer diesen Kreis.
+
 ### Wer im Kasten steht
 
 - Genau die Figuren, deren **Rufname** in den Absätzen des Abschnitts steht, also dieselben,
