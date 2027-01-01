@@ -928,7 +928,7 @@ Keine Befehlskette, Abhängigkeiten: Ruis Schuld, Selins Schutz, Emils Drohung. 
 
 **Freizeit:** Ana Almeidas Freizeit ist gestohlen: zwanzig Minuten Markt ohne Baby, Tee mit einer Freundin, Serien, bei denen sie einschläft. Sie trifft andere Mütter aus dem Viertel, keine Kollegen von Rui; ihr Kreis ist klein und praktisch — Freundin, Mutter, Selin. Hobby: Nähen, aus alten Kleidern neue machen. Kleidung: einfaches Kleid, Haare hochgebunden, Tasche immer gepackt; zu Hause trägt sie Ruis altes Hemd.
 
-**Prompt-Profil:** Junge Mutter mit Baby, müde, entschlossen, Küchenmesser gesenkt.
+**Prompt-Profil:** Junge Frau, müde, entschlossener Blick, schlichte Alltagskleidung.
 
 ![Referenzbild Ana Almeida](../bilder/referenz/ana-almeida.webp)
 
