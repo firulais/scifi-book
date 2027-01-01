@@ -293,9 +293,9 @@ def karte_pdf(name, f, out_path):
     s = slug(name); akzent = HexColor(AKZENT[s]); rot = HexColor("#96504a")
     dunkel, grau, linie = HexColor("#24303a"), HexColor("#6b757e"), HexColor("#c9d4da")
     cache = ROOT / "spielkarten-probe/pdf-cache"; cache.mkdir(exist_ok=True)
-    pdfmetrics.registerFont(TTFont("LS", "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"))
-    pdfmetrics.registerFont(TTFont("LSB", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"))
-    pdfmetrics.registerFont(TTFont("LSI", "/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf"))
+    pdfmetrics.registerFont(TTFont("LS", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-Regular.ttf')))
+    pdfmetrics.registerFont(TTFont("LSB", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-Bold.ttf')))
+    pdfmetrics.registerFont(TTFont("LSI", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-Italic.ttf')))
     pdfmetrics.registerFontFamily("LS", normal="LS", bold="LSB", italic="LSI")
 
     def st(n, size, color=dunkel, bold=False):

@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Alle PDFs nach docs/pdf bauen. Schreibt keine .md-Dateien. Danach: python3 tools/baue.py"""
-import json, shutil, sys, traceback
+import json, shutil, subprocess, sys, traceback
 from pathlib import Path
+
+# Windows liest Dateien sonst nicht als UTF-8
+if not sys.flags.utf8_mode:
+    sys.exit(subprocess.call([sys.executable, "-X", "utf8", __file__, *sys.argv[1:]]))
 
 ROOT = Path(__file__).resolve().parent.parent
 for d in ["tools", "tools/army", "band2", "band3", "band1-shasvastii"]:

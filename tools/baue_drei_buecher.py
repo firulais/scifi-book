@@ -47,10 +47,10 @@ from leserfassung import lese, bildtext
 
 from stand import STEMPEL
 import hinweis
-pdfmetrics.registerFont(TTFont("LibSans", "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"))
-pdfmetrics.registerFont(TTFont("LibSans-Bold", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"))
-pdfmetrics.registerFont(TTFont("LibSans-Italic", "/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf"))
-pdfmetrics.registerFont(TTFont("LibSans-BoldItalic", "/usr/share/fonts/truetype/liberation/LiberationSans-BoldItalic.ttf"))
+pdfmetrics.registerFont(TTFont("LibSans", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-Regular.ttf')))
+pdfmetrics.registerFont(TTFont("LibSans-Bold", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-Bold.ttf')))
+pdfmetrics.registerFont(TTFont("LibSans-Italic", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-Italic.ttf')))
+pdfmetrics.registerFont(TTFont("LibSans-BoldItalic", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-BoldItalic.ttf')))
 pdfmetrics.registerFontFamily("LibSans", normal="LibSans", bold="LibSans-Bold",
                               italic="LibSans-Italic", boldItalic="LibSans-BoldItalic")
 

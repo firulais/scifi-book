@@ -55,9 +55,9 @@ from reportlab.lib.enums import TA_JUSTIFY
 from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Image as RLImage,PageBreak
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-pdfmetrics.registerFont(TTFont('LibSans','/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf'))
-pdfmetrics.registerFont(TTFont('LibSans-Bold','/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf'))
-pdfmetrics.registerFont(TTFont('LibSans-Italic','/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf'))
+pdfmetrics.registerFont(TTFont('LibSans',str(Path(__file__).resolve().parent.parent / "tools" / "schrift" / 'LiberationSans-Regular.ttf')))
+pdfmetrics.registerFont(TTFont('LibSans-Bold',str(Path(__file__).resolve().parent.parent / "tools" / "schrift" / 'LiberationSans-Bold.ttf')))
+pdfmetrics.registerFont(TTFont('LibSans-Italic',str(Path(__file__).resolve().parent.parent / "tools" / "schrift" / 'LiberationSans-Italic.ttf')))
 pdfmetrics.registerFontFamily('LibSans',normal='LibSans',bold='LibSans-Bold',italic='LibSans-Italic',boldItalic='LibSans-Bold')
 body=ParagraphStyle('b',fontName='LibSans',fontSize=11,leading=14.5,alignment=TA_JUSTIFY,spaceAfter=6)
 h1=ParagraphStyle('h1',parent=body,fontName='LibSans-Bold',fontSize=20,leading=24,spaceBefore=12)

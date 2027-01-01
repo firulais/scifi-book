@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| PDF-Bau unter Windows: Schrift aus dem Repo, Dateien als UTF-8 gelesen | tools/baue_pdf.py, tools/schrift/, Bau-Skripte | dieser |
 | PDF-Bau robust: fehlende Bilder werden gemeldet, ein Fehler hält die anderen PDFs nicht auf | tools/baue_pdf.py, tools/baue_drei_buecher.py | dieser |
 | Band 5 ALEPH Akt 2 in verständlicher Sprache neu geschrieben (nur Quellen) | band5/manuskript-aleph/akt2.md | dieser |
 | Karte zeigt die volle Kette bis zur Spitze; altes Feld „Hierarchie“ dort ersetzt (bleibt im Charakterbuch) | tools/baue_hierarchien.py | dieser |

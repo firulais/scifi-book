@@ -162,9 +162,9 @@ def karte_pdf(name, f, out_path):
 
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
-    pdfmetrics.registerFont(TTFont("LS", "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"))
-    pdfmetrics.registerFont(TTFont("LSB", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"))
-    pdfmetrics.registerFont(TTFont("LSI", "/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf"))
+    pdfmetrics.registerFont(TTFont("LS", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-Regular.ttf')))
+    pdfmetrics.registerFont(TTFont("LSB", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-Bold.ttf')))
+    pdfmetrics.registerFont(TTFont("LSI", str(Path(__file__).resolve().parent / "schrift" / 'LiberationSans-Italic.ttf')))
     pdfmetrics.registerFontFamily("LS", normal="LS", bold="LSB", italic="LSI")
     def st(n, size, leading=None, color=dunkel, bold=False):
         return ParagraphStyle(n, fontName="LSB" if bold else "LS",

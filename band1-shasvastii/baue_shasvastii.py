@@ -512,7 +512,7 @@ def baue_pdf(akte, haupt, caps, fehlend):
                         ("LibSans-Italic", "LiberationSans-Italic.ttf"),
                         ("LibSans-BoldItalic", "LiberationSans-BoldItalic.ttf")):
         if name not in pdfmetrics.getRegisteredFontNames():
-            pdfmetrics.registerFont(TTFont(name, f"/usr/share/fonts/truetype/liberation/{datei}"))
+            pdfmetrics.registerFont(TTFont(name, str(Path(__file__).resolve().parent.parent / "tools" / "schrift" / datei)))
     pdfmetrics.registerFontFamily("LibSans", normal="LibSans", bold="LibSans-Bold",
                                   italic="LibSans-Italic", boldItalic="LibSans-BoldItalic")
 
