@@ -60,7 +60,7 @@ def prompt(f):
             "Gesicht, Haare, Kleidung und Zeichenstil wie im Referenzbild. Das Referenzbild kann ein "
             "Blatt mit mehreren Ansichten sein: keine Ansichten, Kästchen oder Farbfelder übernehmen. "
             "Bei Wesen oder Maschinen ohne Kopf das Wesen mittig und groß. "
-            f"Figur: {f['name']}. {f['profil']} Kinder altersgerecht als Kinder. "
+            f"Figur: {f['profil']} Kinder altersgerecht als Kinder. "
             "Keine Schrift, keine Logos, keine Markenzeichen.")
 
 
@@ -145,7 +145,7 @@ def main(argv=None):
             continue
         a.update({"satz": "ausweis", "nummer": f["nr"], "muse2": True,
                   "abschnitt": {"datei": rel}, "prompt": {"quelle": "ausweis", "text": prompt(f)},
-                  "referenzen": [{"name": f["name"], "datei": f"docs/assets/img/figur-{f['nr']:02d}-1.webp"}]})
+                  "referenzen": [{"name": "die Figur", "datei": f"docs/assets/img/figur-{f['nr']:02d}-1.webp"}]})
         sichern = lambda: speichere(stand, {k: v for k, v in a.items() if k != "_sichern"})
         a["_sichern"] = sichern
         if ziel.exists():
