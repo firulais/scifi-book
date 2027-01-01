@@ -345,7 +345,7 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 
 ### Noch offen
 
-- Band 5 ALEPH Band 5 ALEPH ist in allen fünf Akten überarbeitet; alle anderen Bücher sind noch im alten Stil.
+- Band 5 ALEPH Band 5 ALEPH ist in allen fünf Akten überarbeitet; im Band 5 PanO ist Akt 1 überarbeitet; alles andere ist noch im alten Stil.
 - Auswahltexte und Würfelkästen sind noch nicht überarbeitet.
 - Charakterbuch-PDF: Für die Figuren 179 bis 201 fehlen die 23 Freizeitbilder, und die Bilder sind noch nicht in `charakterbuch/CHARAKTERBUCH.md` eingetragen. (Stand 01.01. spät: 179 bis 201 sind eingetragen; jetzt fehlen die Bilder zu den neuen Figuren ab 202.)
 
@@ -377,6 +377,18 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 - Die unerklärte Figur „Marta“ (Abschnitte 277 und 280) ist gestrichen.
 - Selas Schulterwunde (nur auf manchen Wegen) wird in gemeinsamen Abschnitten nicht mehr erwähnt.
 - Abschnitt 280: Die vier Enden stehen als vier kurze Absätze untereinander.
+
+### Entscheidungen von Claude bei Band 5 PanO, Akt 1
+
+- „Erklärblöcke“ gestrichen, die Erklärungen stehen beim ersten Auftreten im Text.
+- Abschnitt 3: Mara kennt den Namen Enzo noch nicht. Sie blufft jetzt mit „Ich weiß, wie du heißt!“.
+- Abschnitte 2, 3, 5, 6: Die Schatulle geht am Ende zu June, damit Abschnitt 7 passt.
+- Abschnitt 8: Der Text nach dem Würfelkasten setzt keinen geglückten Wurf mehr voraus.
+- Abschnitt 14: Die Anhörung kommt nach dem ersten Einsatz (wie in 27 und 55), nicht erst nach fünf Jahren.
+- Abschnitt 30: Noemi nennt Caspar Vane, damit der Name auf allen Wegen bekannt sein kann.
+- Abschnitt 33: Noch unbekannte Namen (Marta, Jonah, Vane) sind gestrichen.
+- Abschnitt 35: Der Verweis „Band vier“ ist durch „damals in Porto Azul“ ersetzt.
+- Abschnitt 55: Braga spricht „als alles vorbei war“, damit er auch nach einer Festnahme passt.
 
 ## Arbeitsweise (01.01.2027, von Rinaldo festgelegt)
 
