@@ -29,7 +29,9 @@ rem Browser fuer die PDFs. Ist er schon da, passiert nichts.
 python -m playwright install chromium
 if errorlevel 1 goto fehler
 
-python tools\baue_karten.py
+set PDF=n
+set /p PDF=Auch PDFs bauen (je Karte etwa 2 MB)? j/n [n]: 
+if /i "%PDF%"=="j" (python tools\baue_karten.py) else (python tools\baue_karten.py --nur-web)
 if errorlevel 1 goto fehler
 python tools\baue.py
 if errorlevel 1 goto fehler

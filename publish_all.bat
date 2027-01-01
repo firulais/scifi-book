@@ -9,7 +9,7 @@ rem Der Push veroeffentlicht die Seite ueber GitHub Pages.
 call build_web.bat /nopause
 if errorlevel 1 goto fehler
 
-git add docs bilder
+git add docs bilder charakterbuch/karten
 if errorlevel 1 goto fehler
 git diff --cached --quiet
 if errorlevel 1 (

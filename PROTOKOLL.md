@@ -135,3 +135,9 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 - Neu `build_karten.bat`: holt den Stand, installiert Fehlendes, baut die Spielkarten und die Webseite. Veröffentlicht nichts (dafür `publish_all.bat`).
 - `tools/baue_karten.py`: Zwischenbild im Temp-Ordner des Systems, Schrift Roboto liegt in `tools/schrift/` (Lizenz OFL dabei).
 - Unter Linux getestet, unter Windows noch nicht.
+
+## 2027-01-01 Claude: Spielkarten selbst erzeugen
+
+- Neu `tools/karten/neue_karte.py` und `neue_karte.bat`: erzeugt die Textdatei einer Karte aus den Army-Daten (109 Figuren aus den Listen Band 1–3), DeepSeek nur für zwei kurze Sätze je Rolle, auf Wunsch Webkarte und PDF.
+- `baue_karten.py`: einzelne Karten, `--nur-web`, Karte auch ohne Waffenbild. `build_karten.bat` fragt, ob PDFs gebaut werden. `publish_all.bat` nimmt `charakterbuch/karten` mit.
+- Getestet unter Linux: alle Karten erzeugt, keine läuft über. Nicht getestet: Windows, DeepSeek-Aufruf. Regeltexte der erzeugten Karten sind noch nicht Zeile für Zeile gegen N5 geprüft.

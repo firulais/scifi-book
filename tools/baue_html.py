@@ -2143,6 +2143,17 @@ def figuren_baende(teile):
             ergebnis[nr] = {int(x) for x in re.findall(r"Band ([1-5])", teile[i + 2])} or {1}
     return ergebnis
 
+def karten_datei(nr, name):
+    """(Dateiname, Kartenname) der Spielkarte einer Figur, sonst ("", "")."""
+    for q in sorted((ROOT / "charakterbuch/karten").glob("*.md")):
+        kopf = q.read_text(encoding="utf-8").split("\n## ")[0]
+        n = re.search(r"(?m)^Name: (.+)$", kopf)
+        f = re.search(r"(?m)^Nr: (\d+)$", kopf)
+        if n and (int(f.group(1)) == nr if f else q.stem == name.lower().replace(" ", "-")):
+            return q.stem, n.group(1).strip()
+    return "", ""
+
+
 def baue_charaktere(caps):
     text = leserfassung.lese((ROOT / "charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8"))
     teile = re.split(r"^## (\d+)\. (.+)$", text, flags=re.M)
@@ -2185,16 +2196,18 @@ def baue_charaktere(caps):
                    ("Freizeit", ["Freizeit"])]
         innen = f"<p><strong>{esc(rolle)}</strong></p>" + figuren_html
         # Spielkarte oben sichtbar, nicht unten versteckt
-        if "### Spielkarte (A5)" in body:
+        slug, karte_name = karten_datei(nr, name)
+        if slug or "### Spielkarte (A5)" in body:
             from spielkarte import felder as sk_felder, spielen_html
-            slug = name.lower().replace(" ", "-")
-            if (ROOT / f"charakterbuch/karten/{slug}.md").exists():
+            if slug:
+                pdf = f'{karte_name.replace(" ", "-")}-Spielkarten-A5.pdf'
+                pdf_link = (f' · <a href="pdf/{pdf}" download>PDF herunterladen</a>'
+                            if (ROOT / "docs/pdf" / pdf).exists() else "")
                 innen += details("Spielen — Spielkarte",
                     f'<div class="spielkarte"><p><a href="spielkarte-{slug}.html"><img loading="lazy" '
                     f'style="width:100%;max-width:560px;border-radius:.5em" src="assets/img/spielkarten/karte-{slug}.webp" '
                     f'alt="Spielkarte {esc(name)}, Karte 1 von 3"></a></p>'
-                    f'<p><a href="spielkarte-{slug}.html">Alle Karten ansehen</a> · '
-                    f'<a href="pdf/{name.replace(" ", "-")}-Spielkarten-A5.pdf" download>PDF herunterladen</a></p></div>')
+                    f'<p><a href="spielkarte-{slug}.html">Alle Karten ansehen</a>{pdf_link}</p></div>')
             else:
                 innen += details("Spielen — Spielkarte", spielen_html(sk_felder(body), name))
         verwendet = set()

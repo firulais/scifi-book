@@ -36,7 +36,10 @@ def ic(p, c='currentColor', s=10):
 
 
 def bild(name, px):
-    im = Image.open(BILDER / f"{name}.webp").convert('RGBA'); im.thumbnail((px, px))
+    pfad = ROOT / name if '/' in name else BILDER / f"{name}.webp"
+    if not pfad.exists():  # ohne Bild: durchsichtig, die Karte entsteht trotzdem
+        return 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'
+    im = Image.open(pfad).convert('RGBA'); im.thumbnail((px, px))
     b = io.BytesIO(); im.save(b, 'WEBP', quality=86)
     return 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
 
@@ -117,7 +120,8 @@ def karten(b, stempel):
         for zelle in zellen.split(';'):
             farbe, breite, zahl, text = zelle.split(None, 3)
             balken += f'<div class="{farbe}" style="flex:{breite}"><b>{zahl}</b>{text}</div>'
-        waffen += (f'<div class="w"><img src="{bild(pic, 400)}" alt=""><div class="wb"><h3>{name}</h3>'
+        foto = '' if pic == '-' else f'<img src="{bild(pic, 400)}" alt="">'
+        waffen += (f'<div class="w">{foto}<div class="wb"><h3>{name}</h3>'
                    f'<div class="r">{balken}</div></div></div>')
     k1 = ('<section class="card" id="karte-1">' + kopf(eins(k, 'Name'), eins(k, 'Unterzeile'), '1/3')
           + f'<div class="hero"><img src="{bild(eins(k, "Ausweis"), 900)}" alt="{eins(k, "Name")}">'
@@ -238,7 +242,7 @@ def seite(pfad, stempel, font):
             f'<meta name="viewport" content="width=580"><title>{html.escape(name)} — Spielkarten</title>'
             f'<style>{font}{CSS}{BILDSCHIRM}</style></head><body>'
             f'<nav class="leiste"><a href="charaktere.html">← Charaktere</a><a href="#menu">Was will ich tun?</a>'
-            f'<a href="pdf/{pdf}" download>PDF</a></nav>'
+            + (f'<a href="pdf/{pdf}" download>PDF</a>' if (ROOT / "docs/pdf" / pdf).exists() else '') + '</nav>'
             + karten(b, stempel) + menue(name, secs) + '</body></html>'), name, pdf
 
 
@@ -257,13 +261,18 @@ def baue_web():
 
 def main():
     """PDF, Web und Vorschaubild der Karte 1."""
+    import sys
     from playwright.sync_api import sync_playwright
     from pypdf import PdfReader
     from stand import STEMPEL, JETZT, DATEI
     font = schrift()
     zwischen = Path(tempfile.gettempdir()) / "karte.png"
+    wahl = [a for a in sys.argv[1:] if not a.startswith('--')]  # z. B. esteban-ibarra
+    nur_web = '--nur-web' in sys.argv
     for q in quellen():
-        h, name, pdf = seite(q, STEMPEL, font)
+        if wahl and q.stem not in wahl:
+            continue
+        h, name, pdf = seite(q, '' if nur_web else STEMPEL, font)
         (ROOT / f"docs/spielkarte-{q.stem}.html").write_text(h, encoding="utf-8")
         ziel = ROOT / "docs/pdf" / pdf
         with sync_playwright() as p:
@@ -274,14 +283,20 @@ def main():
                                ".filter(x=>x.className!='stand').map(x=>x.getBoundingClientRect().bottom))-c.getBoundingClientRect().bottom))")
             assert max(ueber) <= 0, f"{name}: Karte läuft über {ueber}"
             g.locator('#karte-1').screenshot(path=str(zwischen))
-            g.emulate_media(media='print')
-            # Übersichtskarten randlos, Menü und Detailkarten mit Rand (@page je Abschnitt)
-            g.add_style_tag(content="@page{size:148mm 210mm;margin:7mm}@page karte{margin:0}"
-                                    ".card{page:karte}.m{break-before:page}.card:last-of-type{break-after:auto}")
-            g.pdf(path=str(ziel), prefer_css_page_size=True, print_background=True)
+            if not nur_web:
+                g.emulate_media(media='print')
+                # Übersichtskarten randlos, Menü und Detailkarten mit Rand (@page je Abschnitt)
+                g.add_style_tag(content="@page{size:148mm 210mm;margin:7mm}@page karte{margin:0}"
+                                        ".card{page:karte}.m{break-before:page}.card:last-of-type{break-after:auto}")
+                g.pdf(path=str(ziel), prefer_css_page_size=True, print_background=True)
             br.close()
         im = Image.open(zwischen).convert('RGB'); im.thumbnail((900, 1300))
         im.save(ROOT / f"docs/assets/img/spielkarten/karte-{q.stem}.webp", quality=88)
+        if nur_web:
+            print(name, "Web")
+            continue
+        # die Seite noch einmal schreiben: jetzt gibt es das PDF und den Link dazu
+        (ROOT / f"docs/spielkarte-{q.stem}.html").write_text(seite(q, STEMPEL, font)[0], encoding="utf-8")
         stand = json.loads(DATEI.read_text(encoding="utf-8"))
         stand[pdf] = {"seiten": len(PdfReader(ziel).pages), "zeit": JETZT,
                       "mb": f"{ziel.stat().st_size / 1e6:.1f}".replace('.', ',')}
