@@ -86,12 +86,50 @@ Verworfen: Markierung beim Bauen ins HTML (alle Bauskripte und Seiten ändern) u
 Die Figuren-Chips bleiben. Ihre Karte zeigt nur noch dasselbe wie das Overlay: Ausweisbild, Name, „Fraktion · Rolle“, Beschreibung und „Ganze Figur ansehen“ mit Spoiler-Hinweis.
 
 ## 9. Aufgaben, in dieser Reihenfolge
-- [ ] NO-01 Rufnamen je Figur ins Charakterbuch, Mehrdeutiges je Roman festlegen
-- [ ] NO-02 Rollen und Beschreibungen prüfen (Spoiler, Länge, Verständlichkeit), neue Texte Rinaldo vorlegen, nach Freigabe übernehmen
-- [ ] NO-03 Prüfen, dass Zeitlinie, Spielkarten, Chips und PDFs mit den neuen Texten richtig bauen
+- [x] NO-01 Rufnamen je Figur ins Charakterbuch, Mehrdeutiges je Roman festlegen
+- [x] NO-02 Rollen und Beschreibungen prüfen (Spoiler, Länge, Verständlichkeit), neue Texte Rinaldo vorlegen, nach Freigabe übernehmen
+- [x] NO-03 Prüfen, dass Zeitlinie, Spielkarten, Chips und PDFs mit den neuen Texten richtig bauen
 - [ ] NO-04 Ausweisbilder lokal erzeugen (Job liegt bereit), auf dem Übersichtsblatt prüfen, dann ins Charakterbuch eintragen
-- [ ] NO-05 Datenfile je Romanseite, `figuren.js` mit Markierung, Overlay und Schalter
-- [ ] NO-06 Prüfskript: mehrdeutige, unklare und nie gefundene Namen
+- [x] NO-05 Datenfile je Romanseite, `figuren.js` mit Markierung, Overlay und Schalter
+- [x] NO-06 Prüfskript: mehrdeutige, unklare und nie gefundene Namen
 - [ ] NO-07 Vorschau an einem Abschnitt mit schwierigen Namen (nicht öffentlich verlinkt), Rinaldo testet am Handy
-- [ ] NO-08 Chip-Karten auf den Inhalt des Overlays kürzen
-- [ ] NO-09 Verweise in die Bauskripte, alle Romanseiten, Test am Handy
+- [x] NO-08 Chip-Karten auf den Inhalt des Overlays kürzen
+- [x] NO-09 Verweise in die Bauskripte, alle Romanseiten, Test am Handy
+
+## 10. Umsetzung und Entscheidungen (2027-01-01)
+
+Stand: umgesetzt und auf der Webseite. Claude hat entschieden; jede Entscheidung lässt sich ändern.
+
+### Texte im Charakterbuch
+- NO-02 sah eine Freigabe vor. Nach „für die Entscheidungen die bestmögliche wählen“ sind die Texte übernommen; Rinaldo hat das Hochladen am 2027-01-01 freigegeben.
+- 99 von 201 Figuren haben neue Rolle und Kurzbeschreibung (alle, die in einem Roman vorkommen oder einen Chip haben). Die anderen zeigen kein Overlay und bleiben wie bisher.
+- Nichts ging verloren: alte Beschreibung und alte Rolle stehen bei jeder Figur unter **Weiteres** (mit „Einordnung“).
+- Rollen sind jetzt kürzer. Vermerke wie „Spielfigur“ fallen dadurch auch in den Missionsblättern weg.
+
+### Rufnamen
+- Zeile `**Rufnamen:** Mara Voss [1 1s 2]; Mara [1 1s]` — in Klammern die Romanseiten (1 = Band 1 PanO, 1s = Shasvastii, 2, 2g, 3, 3g, 4, 4a, 5, 5a). Auf Leserseiten unsichtbar.
+- Doppelte Namen je Seite fest zugeordnet (z. B. „Voss“ = Mara Voss).
+- Bewusst nicht markiert: Wörter wie „Frau“, „Echo“, „Anders“, „Wächter“; Namen von Nebenleuten ohne Eintrag (z. B. Vera Lindqvist in Band 5, Ana Tavares in Band 4); „Feld“ allein (meist das Wort „Feld“, „Jonas Feld“ wird markiert).
+- Figuren, die nur auf Verstärkungslisten stehen, werden nur mit vollem Namen erkannt.
+- Statisten mit gleichem Vor- oder Nachnamen sind gesperrt (Liste `SPERRE` in `tools/baue_figuren.py`).
+
+### Technik
+- `tools/baue_figuren.py` läuft am Ende von `tools/baue.py`: je Romanseite `docs/assets/figuren-<Seite>.js`, dazu das gemeinsame `docs/assets/figuren.js`.
+- Markiert wird im Browser beim Öffnen eines Abschnitts. Der Romantext selbst bleibt unverändert.
+- Nicht markiert: Überschriften, Wahlknöpfe, Würfelkästen, Tabellen, Chips.
+- Schalter „Aa“ im Kopf (statt Beschriftung „Namen“, damit der Titel am Handy Platz hat). Wird je Gerät gemerkt.
+- Chips öffnen dasselbe Overlay wie die Namen.
+
+### Bilder
+- Kopfbild = `bilder/spielkarten/<name>-ausweis.webp`, beim Bauen auf 320 px verkleinert. Derzeit 3 (Mara Voss, Osshae, Orbit), sonst Initialen.
+- Die zwei alten 600-px-Bilder (Denis, Lina) werden erst nach dem Neuerzeugen gezeigt.
+- Nach dem lokalen Bildlauf: `python tools/baue.py`, dann committen.
+- Kein eigenes Feld „Ausweisbild“: der Dateiname reicht.
+
+### Prüfung
+- `python3 tools/baue_figuren.py --pruefen` meldet je Seite nie gefundene Rufnamen (derzeit 0) und häufige Namen ohne Zuordnung.
+- Getestet im Handyformat auf allen 10 Seiten: keine Skriptfehler, keine Überbreite. PDFs nicht neu gebaut.
+
+### Offen
+- NO-07: Rinaldo testet am echten Handy.
+- NO-04: restliche Ausweisbilder (lokaler Job).

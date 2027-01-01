@@ -27,7 +27,7 @@ Stand 2027-01-01.
 
 ## Offen bei Rinaldo
 
-- [ ] Namen-Overlay im Roman: Konzept ansehen und entscheiden (`KONZEPT-NAMEN-OVERLAY.md`, NO-01 bis NO-09).
+- [ ] Namen-Overlay: online. Rinaldo: am Handy testen (`KONZEPT-NAMEN-OVERLAY.md`, Abschnitt 10).
 - [ ] Bildprogramm testen: `tools/bildprogramm/build_bilder.bat` starten, 3 echte Bilder aus Band 3 abnehmen (ca. 39 Buzz). Offen: P-02, P-07, P-09, P-10, P-12 (Konzept Abschnitt 20).
 
 - [ ] Audio: wohin? Neue Varianten und Vorschlag (drei Audio-Seiten auf GitHub Pages): `KONZEPT-REPO-PAGES-GROESSE.md`, Nachtrag 01.01., RG-08 bis RG-12.

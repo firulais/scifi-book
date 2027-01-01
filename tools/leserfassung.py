@@ -7,7 +7,7 @@ Neue interne Felder nur hier in INTERN eintragen.
 """
 import re
 
-INTERN = ("Prompt-Profil", "Zeitlinie", "Roman: Listen-Verstärkung",
+INTERN = ("Rufnamen", "Prompt-Profil", "Zeitlinie", "Roman: Listen-Verstärkung",
           "Spielkarte-Hinweis", "Band 4 und Band 5 — Hierarchie und Spielkarte")
 
 

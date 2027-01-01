@@ -4,6 +4,12 @@
 
 **Es gilt immer der oberste Eintrag.** Ältere Einträge mit „Am Zug“ weiter unten sind Verlauf.
 
+## 2027-01-01 Claude: Namen-Overlay umgesetzt
+
+**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+
+Umgesetzt (Entscheidungen: `KONZEPT-NAMEN-OVERLAY.md`, Abschnitt 10). Hochgeladen auf Rinaldos Wort. Nach neuen Ausweisbildern: `python tools/baue.py`.
+
 ## 2027-01-01 Claude: Namen-Overlay und Ausweisbilder
 
 **Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**

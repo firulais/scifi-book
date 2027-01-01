@@ -212,9 +212,13 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 
 ## 1. Mara Voss
 
-**PanOceania · Leutnantin, Spielfigur**
+**PanOceania · Leutnantin**
 
-34, aus Porto Azul auf Acontecimento. Denkt schneller, als sie spricht, und sagt weniger, als sie denkt. Dienst ist für sie Pflicht und Flucht zugleich.
+Eine 34-jährige Offizierin aus der Hafenstadt Porto Azul. Sie denkt schneller, als sie spricht. Der Dienst ist für sie Pflicht und Zuflucht zugleich.
+
+**Rufnamen:** Mara Voss [1 1s 2 2g 3 3g 4 4a 5 5a]; Mara [1 1s 2 2g 3 3g 4 4a 5 5a]; Voss [1 1s 2 2g 3 3g 4 4a 5 5a]
+
+**Weiteres:** 34, aus Porto Azul auf Acontecimento. Denkt schneller, als sie spricht, und sagt weniger, als sie denkt. Dienst ist für sie Pflicht und Flucht zugleich. (Einordnung: PanOceania · Leutnantin, Spielfigur)
 
 **Leben und Familie:** Vater im Einsatz gestorben, Mutter auf Neoterra schickt Geld statt Worte, Bruder Tomas krank. Kindheit am Hafen, Regen, Fahrrad.
 
@@ -298,7 +302,11 @@ Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhäng
 
 **PanOceania · Korporal, Hacker**
 
-41, warm, witzig als Abwehr, still, wenn es ernst wird. Hände ruhig, Gewissen nicht.
+41 Jahre, warmherzig und witzig. Er knackt fremde Systeme mit ruhigen Händen. Wird es ernst, wird er still.
+
+**Rufnamen:** Denis Adeyemi [1 1s 2 2g 3 3g 4 4a 5 5a]; Adeyemi [1 1s 2 2g 3 3g 4 4a 5 5a]; Denis [1 1s 2 2g 3 3g 4 4a 5 5a]
+
+**Weiteres:** 41, warm, witzig als Abwehr, still, wenn es ernst wird. Hände ruhig, Gewissen nicht. (Einordnung: PanOceania · Korporal, Hacker)
 
 **Leben und Familie:** Drei Kinder, Frau Aisha im Nachtdienst, Schulden für Ausbildung und Behandlung. Fischerfamilie von Varuna, Computer aus Schrott.
 
@@ -383,7 +391,11 @@ Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz, sonst 
 
 **PanOceania · Fusilierin**
 
-19, neu, zu mutig, ehrlich, flucht, wenn sie Angst hat. Will dazugehören.
+19 Jahre, neu in der Truppe, mutig und ehrlich. Wenn sie Angst hat, flucht sie. Sie will unbedingt dazugehören.
+
+**Rufnamen:** Lina Park [1 1s 2 2g 3 3g 4 4a 5 5a]; Lina [1 1s 2 2g 3 3g 4 4a 5 5a]; Park [1 1s 2 2g 3 3g 4 4a 5 5a]
+
+**Weiteres:** 19, neu, zu mutig, ehrlich, flucht, wenn sie Angst hat. Will dazugehören. (Einordnung: PanOceania · Fusilierin)
 
 **Leben und Familie:** Freundin June zu Hause, Mutter Lehrerin, Vater Hafenarbeiter, stolz und ängstlich. Behütete Kindheit, Training als Flucht.
 
@@ -466,9 +478,13 @@ Vorgesetzte: Denis, Mara, Ibarra. Unterstellte: keine. Einfluss/Abhängigkeiten:
 
 ## 4. Hauptmann Esteban Ibarra
 
-**PanOceania · Hauptmann, Chef**
+**PanOceania · Hauptmann, Vorgesetzter**
 
-52, schläft zu wenig, weiß zu viel. Leise Sätze wie Befehle, selten ein Kompliment — dann zählt es.
+Maras Chef, 52, schläft wenig und weiß viel. Seine leisen Sätze klingen wie Befehle. Lobt er einmal, zählt das.
+
+**Rufnamen:** Ibarra [1 1s 2 3 4 4a 5 5a]
+
+**Weiteres:** 52, schläft zu wenig, weiß zu viel. Leise Sätze wie Befehle, selten ein Kompliment — dann zählt es. (Einordnung: PanOceania · Hauptmann, Chef)
 
 **Leben und Familie:** Frau gestorben, Tochter auf Neoterra, Kontakt dünn. Psychologisches Gutachten: funktionsfähig, belastet, verweigert Therapie.
 
@@ -512,9 +528,13 @@ Vorgesetzte: Braga, Andrade, Regierung. Unterstellte: Mara, Denis, Lina. Einflus
 
 ## 5. Tomas Voss
 
-**Zivil · Maras Bruder, früher Bootsbauer**
+**Zivil · Maras Bruder**
 
-31, Witz und Stolz, Sätze, die abbrechen. Will nicht gerettet werden, will leben.
+31 Jahre, früher Bootsbauer, mit Witz und Stolz. Er will nicht gerettet werden, er will leben.
+
+**Rufnamen:** Tomas Voss [1 1s 4 4a 5]; Tomas [1 1s 2 3 4 4a 5 5a]
+
+**Weiteres:** 31, Witz und Stolz, Sätze, die abbrechen. Will nicht gerettet werden, will leben. (Einordnung: Zivil · Maras Bruder, früher Bootsbauer)
 
 **Leben und Familie:** Krankheit, linke Seite schwach, Zittern, Medikamente teuer. Hände waren sein Stolz. Carla stößt er weg, wenn es ihm schlecht geht.
 
@@ -554,9 +574,13 @@ Keine Befehlskette, Abhängigkeiten: Klinikleitung, Ärztin/Therapeutin und Schw
 
 ## 6. Sshae
 
-**Shasvastii · Anführerin des Bergungsteams**
+**Shasvastii · Anführerin eines Bergungsteams**
 
-Führt, weil niemand sonst die Namen der Toten ausspricht. Sparsam, Bilder aus Wachstum und Wetter, nie laut.
+Sie führt ein kleines Team der fremden Shasvastii. Sie spricht sparsam und nie laut und nennt die Namen der Toten.
+
+**Rufnamen:** Sshae [1 1s 2]
+
+**Weiteres:** Führt, weil niemand sonst die Namen der Toten ausspricht. Sparsam, Bilder aus Wachstum und Wetter, nie laut. (Einordnung: Shasvastii · Anführerin des Bergungsteams)
 
 **Leben und Familie:** Kindheit in einer Zelle, die es nicht mehr gibt. Partner tot, Kind in anderer Zelle. Misstraut der EI und braucht sie.
 
@@ -596,9 +620,13 @@ Vorgesetzte: Ssael, Kharvok, EI. Unterstellte: Vorn, Ithil. Einfluss/Abhängigke
 
 ## 7. Vorn
 
-**Shasvastii · Malignos**
+**Shasvastii · Späher**
 
-Schweigsam, geduldig, beobachtet Menschen wie Wetter. Fast keine Sprache; wenn, dann genau.
+Schweigsam und geduldig. Er beobachtet Menschen wie das Wetter. Wenn er etwas sagt, dann genau.
+
+**Rufnamen:** Vorn [1 1s]
+
+**Weiteres:** Schweigsam, geduldig, beobachtet Menschen wie Wetter. Fast keine Sprache; wenn, dann genau. (Einordnung: Shasvastii · Malignos)
 
 **Leben und Familie:** Partnerin in anderer Zelle, tote Briefkästen. Erste Mission mit zwölf. Singt ein menschliches Kinderlied falsch.
 
@@ -640,7 +668,11 @@ Vorgesetzte: Sshae, Ssael, EI über Kharvok. Unterstellte: keine. Einfluss/Abhä
 
 **Shasvastii · junge Beobachterin**
 
-Erste Mission, neugierig auf Menschen, schnelle Urteile. Fragen, Staunen, Zorn, wenn sie sich schämt.
+Sie ist auf ihrer ersten Mission und neugierig auf Menschen. Sie urteilt schnell, fragt viel und wird zornig, wenn sie sich schämt.
+
+**Rufnamen:** Ithil [1 1s 2 2g]
+
+**Weiteres:** Erste Mission, neugierig auf Menschen, schnelle Urteile. Fragen, Staunen, Zorn, wenn sie sich schämt. (Einordnung: Shasvastii · junge Beobachterin)
 
 **Leben und Familie:** Eltern: Samenwächter und eine Heilerin. Jemand in der Zelle, dem sie Regen versprochen hat.
 
@@ -680,9 +712,13 @@ Vorgesetzte: Sshae, Ssael, EI. Unterstellte: keine. Einfluss/Abhängigkeiten: Ot
 
 ## 9. Othae, der Samenwächter
 
-**Shasvastii · Wächter**
+**Shasvastii · Wächter der Samen**
 
-Trägt, was übrig bleiben soll. Spricht wenig, entscheidet viel. Sätze wie Samen — kurz, mit Folgen.
+Er bewahrt, was vom eigenen Volk übrig bleiben soll. Er spricht wenig und entscheidet viel.
+
+**Rufnamen:** Othae [1s]
+
+**Weiteres:** Trägt, was übrig bleiben soll. Spricht wenig, entscheidet viel. Sätze wie Samen — kurz, mit Folgen. (Einordnung: Shasvastii · Wächter)
 
 **Leben und Familie:** Alt, Verletzungen, die er verbirgt. Kennt Sshaes Kind und sagt es nie. Glaube als Disziplin.
 
@@ -722,9 +758,13 @@ Kein Befehl, Hüteramt: Über ihm stehen EI und Zellensprecher, neben ihm Sshae.
 
 ## 10. Yara Solano
 
-**Nomads · Mutter, Auto-Player**
+**Nomads · Mutter auf der Flucht**
 
-Lügt gut, weil sie muss, und hasst sich dafür. Ruhig, erschöpft, beschützend.
+Eine erschöpfte Mutter, die ihr Kind schützt. Sie lügt gut, weil sie muss, und mag sich dafür nicht.
+
+**Rufnamen:** Yara Solano [3 3g]; Yara [1 1s 3 3g]
+
+**Weiteres:** Lügt gut, weil sie muss, und hasst sich dafür. Ruhig, erschöpft, beschützend. (Einordnung: Nomads · Mutter, Auto-Player)
 
 **Leben und Familie:** Mutter von Noa, neun Jahre, Cube beschädigt. Silk oder Abschied — dafür geht sie in einen Container.
 
@@ -769,7 +809,11 @@ Vorgesetzte: Kapitänin Solana und Schiffscrew. Unterstellte: Noa als Tochter. E
 
 **Nomads · Kind, neun Jahre**
 
-Brave, quiet — ein Kind, das zu früh gelernt hat, still zu sein, wenn Erwachsene Angst haben.
+Ein stilles Kind, das früh gelernt hat, leise zu sein, wenn Erwachsene Angst haben.
+
+**Rufnamen:** Noa Solano [3 3g]; Noa [1 1s 3 3g 5 5a]
+
+**Weiteres:** Brave, quiet — ein Kind, das zu früh gelernt hat, still zu sein, wenn Erwachsene Angst haben. (Einordnung: Nomads · Kind, neun Jahre)
 
 **Leben und Familie:** Cube beschädigt, Körper gibt auf, Klinik sagt Silk oder Abschied. Mutter Yara kämpft um jede Dosis.
 
@@ -812,9 +856,13 @@ Keine Befehlskette, Abhängigkeiten: Mutter, Kapitänin und Klinik. Unterstellte
 
 ## 12. Rui Almeida
 
-**Zivil · Zollbeamter, Wegwerfagent wider Willen**
+**Zivil · Zollbeamter**
 
-Weint, bevor die erste Frage gestellt ist. Kein Bösewicht — ein Mann mit Schulden.
+Ein Beamter am Hafen mit Schulden. Er ist kein schlechter Mensch, aber leicht unter Druck zu setzen.
+
+**Rufnamen:** Rui Almeida [1 1s 4 4a]; Almeida [1 1s 4 4a]; Rui [1 1s 4 4a 5 5a]
+
+**Weiteres:** Weint, bevor die erste Frage gestellt ist. Kein Bösewicht — ein Mann mit Schulden. (Einordnung: Zivil · Zollbeamter, Wegwerfagent wider Willen)
 
 **Leben und Familie:** Frau Ana, Baby, Schulden bei Leuten ohne Mahnungen. Angeworben über Geldnot und Messenger.
 
@@ -852,9 +900,13 @@ Vorgesetzte: Zolldienst, Jorge, Bürgermeisterin. Unterstellte: keine. Einfluss/
 
 ## 13. Ana Almeida
 
-**Zivil · Ruis Frau, Mutter**
+**Zivil · Ruis Frau**
 
-Rechnet, ohne Zahlen zu brauchen. Wütend und liebend, beides, gleichzeitig.
+Eine Mutter, die den Alltag zusammenhält und rechnet, ohne Zahlen zu brauchen. Sie ist wütend und liebevoll zugleich.
+
+**Rufnamen:** Ana Almeida [1 1s]; Ana [1 1s 4 4a]
+
+**Weiteres:** Rechnet, ohne Zahlen zu brauchen. Wütend und liebend, beides, gleichzeitig. (Einordnung: Zivil · Ruis Frau, Mutter)
 
 **Leben und Familie:** Baby auf der Hüfte, Wohnung riecht nach Milch, Wäsche und Reis. Wusste von den Schulden, nicht vom Rest. Packt wie eine Soldatin.
 
@@ -892,9 +944,13 @@ Keine Befehlskette, Abhängigkeiten: Ruis Schuld, Selins Schutz, Emils Drohung. 
 
 ## 14. Claire Vasseur
 
-**O-12 · Beobachterin, Auto-Player**
+**O-12 · Beobachterin**
 
-Diplomatische Tarnung, höfliches Lächeln, eigene Agenda. Steht im Weg und lächelt dabei.
+Sie beobachtet für O-12, eine Art Weltbehörde. Sie lächelt höflich, steht gern im Weg und verfolgt eigene Ziele.
+
+**Rufnamen:** Claire Vasseur [1 1s 2 2g 3 3g]; Vasseur [1 1s 2 2g 3 3g]; Claire [1 1s 2 2g 3 3g]
+
+**Weiteres:** Diplomatische Tarnung, höfliches Lächeln, eigene Agenda. Steht im Weg und lächelt dabei. (Einordnung: O-12 · Beobachterin, Auto-Player)
 
 **Leben und Familie:** Eigene Schuld: Sie meldete einmal zu spät. Jetzt meldet sie vielleicht zu früh — oder gar nicht.
 
@@ -939,9 +995,13 @@ Vorgesetzte: O-12-Dienst, Amara, O-12-Rat. Unterstellte: keine; Mara ist Beobach
 
 ## 15. Dr. Samir Haddad
 
-**Haqqislam · Arzt der Klinik ohne Namen**
+**Haqqislam · Arzt**
 
-Rettet und verkauft, beides. Hände zittern, wenn er müde ist.
+Er leitet die Arbeit in einer Klinik ohne Namen. Ist er müde, zittern seine Hände.
+
+**Rufnamen:** Samir Haddad [1 1s]; Haddad [1 1s 2 5 5a]; Samir [1 1s]
+
+**Weiteres:** Rettet und verkauft, beides. Hände zittern, wenn er müde ist. (Einordnung: Haqqislam · Arzt der Klinik ohne Namen)
 
 **Leben und Familie:** Klinik ohne Namen, Silk-Preise, Patienten ohne Akten. Daten verkauft, um Silk zu kaufen — beides wahr.
 
@@ -979,9 +1039,13 @@ Vorgesetzte: Yasmin und Kliniknetz. Unterstellte: Helfer wie Elias, Patienten in
 
 ## 16. Mei-Lin Zhao
 
-**Yu Jing · Händlerin, Auto-Player**
+**Yu Jing · Händlerin**
 
-Verkauft beiden Seiten, gehört keiner. Höflich, präzise, gefährlich ehrlich über Preise.
+Sie handelt mit allen Seiten und gehört keiner. Höflich, genau und gefährlich ehrlich, wenn es um Preise geht.
+
+**Rufnamen:** Mei-Lin Zhao [1 1s 2 2g]; Mei-Lin [1 1s 2 2g 3]; Zhao [1 1s 2 2g]
+
+**Weiteres:** Verkauft beiden Seiten, gehört keiner. Höflich, präzise, gefährlich ehrlich über Preise. (Einordnung: Yu Jing · Händlerin, Auto-Player)
 
 **Leben und Familie:** Familie auf Yutang, Schulden anderer Art: Ehre. Ihr Code öffnet Türen und schließt andere.
 
@@ -1021,9 +1085,13 @@ Vorgesetzte: keine offen; Zhou Wei und Familie wirken als Schatten. Unterstellte
 
 ## 17. Selin Yilmaz
 
-**Zivil · Ärztin, Maras Ex**
+**Zivil · Ärztin, Maras frühere Freundin**
 
-Liebe, die nicht reichte, Respekt, der blieb. Müde, klar, ohne Vorwurf — fast.
+Sie und Mara waren ein Paar. Die Liebe reichte nicht, der Respekt ist geblieben. Sie ist müde und klar.
+
+**Rufnamen:** Selin [1 1s 2 4 4a 5]
+
+**Weiteres:** Liebe, die nicht reichte, Respekt, der blieb. Müde, klar, ohne Vorwurf — fast. (Einordnung: Zivil · Ärztin, Maras Ex)
 
 **Leben und Familie:** Arbeitet in der Klinik, nimmt Ana und das Baby auf, verlangt ein Gespräch statt Geld.
 
@@ -1063,9 +1131,13 @@ Vorgesetzte: Ines Rocha und Klinikleitung. Unterstellte: Station mit Aisha, Pati
 
 ## 18. Aisha Adeyemi
 
-**Zivil · Krankenschwester im Nachtdienst**
+**Zivil · Krankenschwester**
 
-Klug, müde, will nicht wissen, was Denis nachts tut — bis sie es wissen muss.
+Denis’ Partnerin arbeitet im Nachtdienst. Sie ist klug und müde und fragt lieber nicht, was er nachts tut.
+
+**Rufnamen:** Aisha [1 1s 2 3 3g 4 4a 5]
+
+**Weiteres:** Klug, müde, will nicht wissen, was Denis nachts tut — bis sie es wissen muss. (Einordnung: Zivil · Krankenschwester im Nachtdienst)
 
 **Leben und Familie:** Denis' Frau, drei Kinder, Nachtdienst, Dienstplan auf dem Küchentisch zwischen Brotdose und Schulheft.
 
@@ -1105,7 +1177,11 @@ Vorgesetzte: Selin, Ines, Klinikleitung. Unterstellte: Nachtdienst-Team, Patient
 
 **Zivil · Linas Freundin**
 
-Wartet zu Hause, schickt Herzen und Nachrichten an eine Version von Lina, die es nicht gibt.
+Sie wartet zu Hause und schickt Lina Herzen und Nachrichten. Vom Dienst kennt sie nur wenig.
+
+**Rufnamen:** June [1 1s 2 2g 3 3g 4 4a 5 5a]
+
+**Weiteres:** Wartet zu Hause, schickt Herzen und Nachrichten an eine Version von Lina, die es nicht gibt. (Einordnung: Zivil · Linas Freundin)
 
 **Leben und Familie:** Beziehung über Distanz, Foto im Helm, Brief, der nie kommt — bis er kommt.
 
@@ -1147,7 +1223,11 @@ Keine Befehlskette, Abhängigkeiten: Linas Dienst, Familie und Arbeit bestimmen 
 
 **Zivil · Physiotherapeutin**
 
-Freundlich und fest. Lässt sich nicht wegstoßen, auch wenn Tomas es versucht.
+Freundlich und hartnäckig. Sie lässt sich nicht wegschicken, auch wenn ihr Patient es versucht.
+
+**Rufnamen:** Mendes [4a]; Carla [1 2 4a 5 5a]
+
+**Weiteres:** Freundlich und fest. Lässt sich nicht wegstoßen, auch wenn Tomas es versucht. (Einordnung: Zivil · Physiotherapeutin)
 
 **Leben und Familie:** Tomas' Partnerin, kennt seine schlechten Tage und seine Ausreden.
 
@@ -1187,7 +1267,11 @@ Vorgesetzte: keine festen, Klinik und Reha geben Rahmen. Unterstellte: Patienten
 
 **Hafen · Kranführerin**
 
-Ölige Hände, verschränkte Arme, geradeaus. Spricht für die Kranführer, wenn der Hafen streikt, ohne es Streik zu nennen.
+Sie spricht für die Kranführer im Hafen. Sie hat ölige Hände, verschränkt die Arme und redet geradeheraus.
+
+**Rufnamen:** Marta Ilves [1 1s 5 5a]; Marta [1 1s 5 5a]; Ilves [1 1s 5 5a]
+
+**Weiteres:** Ölige Hände, verschränkte Arme, geradeaus. Spricht für die Kranführer, wenn der Hafen streikt, ohne es Streik zu nennen. (Einordnung: Hafen · Kranführerin)
 
 **Leben und Familie:** Nachtschicht, Kran sieben, Kollegen, die Namen haben und keine Nummern sind.
 
@@ -1225,9 +1309,13 @@ Vorgesetzte: Hafenleitung, Jorge, Bürgermeisterin. Unterstellte: keine formal, 
 
 ## 22. Paulo Serra
 
-**Hafen · Elektriker, Wasseranlage**
+**Hafen · Elektriker**
 
-38, ruhig, kümmert sich um seine Mutter. Verteidigt die Wasseranlage wie einen Krankenraum.
+38 Jahre, ruhig, kümmert sich um seine Mutter. Er betreut die Wasseranlage und verteidigt sie wie ein Krankenzimmer.
+
+**Rufnamen:** Paulo Serra [1 1s 4a]; Paulo [1 1s 4 4a]; Serra [1 1s 4a 5 5a]
+
+**Weiteres:** 38, ruhig, kümmert sich um seine Mutter. Verteidigt die Wasseranlage wie einen Krankenraum. (Einordnung: Hafen · Elektriker, Wasseranlage)
 
 **Leben und Familie:** Thermoskanne, Ventile, Rohre, Angst vor jedem falschen Geräusch.
 
@@ -1265,9 +1353,13 @@ Vorgesetzte: Jorge und Hafenleitung, Marta als Sprecherin. Unterstellte: Tomas u
 
 ## 23. Aiko Tanabe
 
-**JSA · Technikerin der Crew**
+**JSA · Technikerin**
 
-Präzise, respektvoll, Verbeugung, die mehr sagt als Worte.
+Genau und respektvoll. Ihre Verbeugung sagt oft mehr als ihre Worte.
+
+**Rufnamen:** Aiko Tanabe [1]; Tanabe [1]; Aiko [1]
+
+**Weiteres:** Präzise, respektvoll, Verbeugung, die mehr sagt als Worte. (Einordnung: JSA · Technikerin der Crew)
 
 **Leben und Familie:** Crew fern der Heimat, Technik als Sprache, Ehre als Haltung.
 
@@ -1305,9 +1397,13 @@ Vorgesetzte: Crewchefin Yuki Mori und JSA-Kommando. Unterstellte: keine. Einflus
 
 ## 24. Jonas Feld
 
-**Hafen · junger Arbeiter, Zeuge**
+**Hafen · junger Arbeiter**
 
-Ängstlicher Zeuge, der reden kann, wenn man seinen Namen sagt statt seiner Nummer.
+Ein ängstlicher Zeuge vom Hafen. Er redet eher, wenn man ihn beim Namen nennt statt bei einer Nummer.
+
+**Rufnamen:** Jonas Feld [1 1s]; Jonas [1 1s]
+
+**Weiteres:** Ängstlicher Zeuge, der reden kann, wenn man seinen Namen sagt statt seiner Nummer. (Einordnung: Hafen · junger Arbeiter, Zeuge)
 
 **Leben und Familie:** Jung, gelbe Jacke, gesehen, was er nicht sehen sollte.
 
@@ -1345,9 +1441,13 @@ Vorgesetzte: Vorarbeiter, Marta, Jorge. Unterstellte: keine. Einfluss/Abhängigk
 
 ## 25. Tomas Ribeiro
 
-**Hafen · Arbeiter**
+**Hafen · Hafenarbeiter**
 
-Tropfend und stolz, warnt andere, bevor er an sich denkt.
+Stolz und hilfsbereit. Er warnt andere, bevor er an sich selbst denkt.
+
+**Rufnamen:** Tomas Ribeiro [1]; Ribeiro [1 4 4a]
+
+**Weiteres:** Tropfend und stolz, warnt andere, bevor er an sich denkt. (Einordnung: Hafen · Arbeiter)
 
 **Leben und Familie:** Regenkleidung, Hafen, Wasseranlage, Kollegen wie Familie.
 
@@ -1385,9 +1485,13 @@ Vorgesetzte: Paulo, Marta, Jorge. Unterstellte: keine formal, Kollegen hören au
 
 ## 26. Emil Kovac
 
-**Hafen · Mittelsmann wider Willen**
+**Hafen · Bote wider Willen**
 
-Geheimnisvoll aus Angst, nicht aus Macht. Schulden und Furcht machen ihn zum Boten.
+Ein Mann aus dem Hafen mit Schulden. Er tut geheimnisvoll, weil er Angst hat, nicht weil er Macht hätte.
+
+**Rufnamen:** Emil Kovac [1 1s]; Kovac [1 1s]; Emil [1 1s]
+
+**Weiteres:** Geheimnisvoll aus Angst, nicht aus Macht. Schulden und Furcht machen ihn zum Boten. (Einordnung: Hafen · Mittelsmann wider Willen)
 
 **Leben und Familie:** Abgetragener Mantel, Nachrichten, die er nicht lesen sollte.
 
@@ -1425,9 +1529,13 @@ Vorgesetzte: keine offenen, Käufer und Gläubiger steuern ihn. Unterstellte: ke
 
 ## 27. Elias Saren
 
-**Zivil · gelöschter Helfer, der Niemand**
+**Zivil · Helfer**
 
-Dünn, müde, gelöscht aus Akten. Schulden, Angst, Behandlung ohne Namen. Ob er lebt, bleibt offen.
+Ein schmaler, müder Mann, der Schulden hat und Angst. Er packt an, wo Hilfe gebraucht wird, und redet wenig über sich.
+
+**Rufnamen:** Elias Saren [1 1s]; Elias [1 1s]; Saren [1 1s]
+
+**Weiteres:** Dünn, müde, gelöscht aus Akten. Schulden, Angst, Behandlung ohne Namen. Ob er lebt, bleibt offen. (Einordnung: Zivil · gelöschter Helfer, der Niemand)
 
 **Leben und Familie:** Abschnitte 199–224. Helfer, den niemand melden durfte, Patient ohne Namen.
 
@@ -1465,9 +1573,13 @@ Vorgesetzte: Haddad und Kliniknetz. Unterstellte: keine. Einfluss/Abhängigkeite
 
 ## 28. Petra Lind
 
-**Ermittlerin/Schreiberin · Namen**
+**Zivil · Ermittlerin**
 
-Scharfe Augen, Notizbuch, Stift. Schreibt Namen auf, damit sie keine Lose werden.
+Sie hat scharfe Augen und immer ein Notizbuch dabei. Sie schreibt Namen auf, damit niemand zur bloßen Nummer wird.
+
+**Rufnamen:** Petra Lind [1 1s]; Petra [1 1s 5a]; Lind [1 1s]
+
+**Weiteres:** Scharfe Augen, Notizbuch, Stift. Schreibt Namen auf, damit sie keine Lose werden. (Einordnung: Ermittlerin/Schreiberin · Namen)
 
 **Leben und Familie:** Grauer Mantel, Akten, Zeugenlisten, Kinderzeichnungen neben Beweisen.
 
@@ -1507,7 +1619,11 @@ Vorgesetzte: keine festen; Redaktion und Bürgermeisterin üben Druck aus. Unter
 
 **Hafen/Klinik · Arbeiter**
 
-Ruhig, praktisch, da, wenn Türen geöffnet oder geschlossen werden müssen.
+Ruhig und praktisch. Er ist da, wenn jemand eine Tür öffnen oder schließen muss.
+
+**Rufnamen:** Daniel Osei [1]; Daniel [1 1s]; Osei [1]
+
+**Weiteres:** Ruhig, praktisch, da, wenn Türen geöffnet oder geschlossen werden müssen. (Einordnung: Hafen/Klinik · Arbeiter)
 
 **Leben und Familie:** Arbeit zwischen Hafen und Klinik, kennt beide Seiten der Nacht.
 
@@ -1545,9 +1661,13 @@ Vorgesetzte: Hafen- und Klinikleute je nach Nacht. Unterstellte: keine. Einfluss
 
 ## 30. Rafael Couto, der Wartende
 
-**Zeuge · Abschnitt 261**
+**Zivil · Reisender**
 
-Steigt ohne Uniform, Koffer oder Eile aus, wie jemand, der Berichte kennt und Namen behält. Kein Käufer, ein Zeuge.
+Er trägt keine Uniform, hat es nie eilig und behält Namen im Gedächtnis.
+
+**Rufnamen:** Rafael Couto [1s]; Rafael [1s]; Couto [1s]
+
+**Weiteres:** Steigt ohne Uniform, Koffer oder Eile aus, wie jemand, der Berichte kennt und Namen behält. Kein Käufer, ein Zeuge. (Einordnung: Zeuge · Abschnitt 261)
 
 **Leben und Familie:** Leben zwischen Akten und Regen, Familie, die er schützt, indem er schweigt — bis Schweigen teurer wird als Wahrheit.
 
@@ -1585,9 +1705,13 @@ Keine Befehlskette mehr, Abhängigkeiten: frühere Prüfung, Hafenmeister, O-12 
 
 ## 31. Oberst Helena Braga
 
-**PanOceania · Sektor-Kommando Acontecimento**
+**PanOceania · Oberst**
 
-55, kennt Ibarra seit dem Einsatz mit der Namensliste. Schützt ihn und benutzt ihn, beides ehrlich.
+55 Jahre, befehligt den Bereich, in dem Mara dient. Sie kennt Ibarra lange und schützt und benutzt ihn zugleich.
+
+**Rufnamen:** Braga [4 4a 5 5a]
+
+**Weiteres:** 55, kennt Ibarra seit dem Einsatz mit der Namensliste. Schützt ihn und benutzt ihn, beides ehrlich. (Einordnung: PanOceania · Sektor-Kommando Acontecimento)
 
 **Leben und Familie:** Tochter in der Klinikverwaltung, eigene Schuld, Ehe, die an Dienstplänen zerbrach.
 
@@ -1627,9 +1751,13 @@ Vorgesetzte: Andrade und Regierung. Unterstellte: Ibarra, Mara, Denis. Einfluss/
 
 ## 32. Generalin Sofia Andrade
 
-**PanOceania · Oberkommando Neoterra**
+**PanOceania · Generalin**
 
-60, sieht Acontecimento als Zahl in einer Tabelle und Mara als Risiko. Ehrgeiz mit Angst vor dem Audit.
+60 Jahre, führt vom Hauptquartier aus. Für sie ist Maras Welt eine Zahl in einer Tabelle, und Prüfer fürchtet sie.
+
+**Rufnamen:** Andrade [5 5a]
+
+**Weiteres:** 60, sieht Acontecimento als Zahl in einer Tabelle und Mara als Risiko. Ehrgeiz mit Angst vor dem Audit. (Einordnung: PanOceania · Oberkommando Neoterra)
 
 **Leben und Familie:** Aufstieg von Varuna, Familie stolz und fern, Gesundheit als Geheimnis.
 
@@ -1667,9 +1795,13 @@ Vorgesetzte: Regierung und Generalstab. Unterstellte: Braga, Ibarra, Mara. Einfl
 
 ## 33. Ssael, der Zellensprecher
 
-**Shasvastii · Stimme der Zelle**
+**Shasvastii · Sprecher einer Zelle**
 
-Ohne Namen, Befehle über tote Briefkästen. Vielleicht tot, vielleicht EI-Stimme, vielleicht beides.
+Eine Stimme ohne Gesicht, die den Shasvastii Befehle über geheime Briefkästen schickt.
+
+**Rufnamen:** Ssael [1s]
+
+**Weiteres:** Ohne Namen, Befehle über tote Briefkästen. Vielleicht tot, vielleicht EI-Stimme, vielleicht beides. (Einordnung: Shasvastii · Stimme der Zelle)
 
 **Leben und Familie:** Eine Zelle, die es nicht mehr gibt, Nachrichten, die weiter ankommen.
 
@@ -1707,9 +1839,13 @@ Vorgesetzte: EI und Kharvok als Druck. Unterstellte: Sshae, Vorn, Ithil über to
 
 ## 34. Kharvok, Morat-Verbindungsoffizier
 
-**Combined Army · Morat**
+**Combined Army · Verbindungsoffizier**
 
-Druck von außen, eigene Ehre, eigene Verachtung für Shasvastii-Heimlichkeit.
+Ein Krieger der Morat. Er macht Druck, hat seine eigene Ehre und verachtet alles Heimliche.
+
+**Rufnamen:** Kharvok [1s]
+
+**Weiteres:** Druck von außen, eigene Ehre, eigene Verachtung für Shasvastii-Heimlichkeit. (Einordnung: Combined Army · Morat)
 
 **Leben und Familie:** Kriegerfamilie, Narben als Rang, ein Sohn, der ihn fürchtet.
 
@@ -1869,7 +2005,11 @@ Vorgesetzte: Staatssicherheit und Familie als Ehre. Unterstellte: keine offen; M
 
 **Nomads · Kapitänin**
 
-Ferne Hilfe, Schiff als Heimat, Freiheit mit Rechnung.
+Ihr Schiff ist ihre Heimat. Sie hilft aus der Ferne, und Freiheit hat bei ihr ihren Preis.
+
+**Rufnamen:** Solana Reyes [3 3g]; Solana [3 3g]
+
+**Weiteres:** Ferne Hilfe, Schiff als Heimat, Freiheit mit Rechnung. (Einordnung: Nomads · Kapitänin)
 
 **Leben und Familie:** Crew als Familie, Schulden bei Häfen, Yara als alte Bekannte.
 
@@ -1956,7 +2096,11 @@ Vorgesetzte: Wähler und Stadtrat, PanO als Druck. Unterstellte: Jorge, städtis
 
 **Porto Azul · Hafenmeister**
 
-Kennt jeden Container und jeden Preis, schuldet Ibarra einen Gefallen.
+Er kennt jeden Container und jeden Preis im Hafen und schuldet Ibarra einen Gefallen.
+
+**Rufnamen:** Jorge [4 4a]
+
+**Weiteres:** Kennt jeden Container und jeden Preis, schuldet Ibarra einen Gefallen. (Einordnung: Porto Azul · Hafenmeister)
 
 **Leben und Familie:** 40 Jahre Hafen, Frau krank, Sohn weg, Kräne wie schlafende Tiere.
 
@@ -2194,9 +2338,13 @@ Vorgesetzte: keine, oberste Instanz der Combined Army. Unterstellte: Kharvok, Ss
 
 ## 46. ALEPH-Auditinstanz A-12
 
-**ALEPH · Audit-Avatar**
+**ALEPH · künstlicher Prüfer**
 
-Höflich, unerbittlich, manchmal falsch. Verfahren statt Gesicht.
+Ein Prüfprogramm der künstlichen Intelligenz ALEPH. Es ist höflich, unerbittlich und irrt sich manchmal.
+
+**Rufnamen:** A-12 [2 2g 3 3g 4]
+
+**Weiteres:** Höflich, unerbittlich, manchmal falsch. Verfahren statt Gesicht. (Einordnung: ALEPH · Audit-Avatar)
 
 **Leben und Familie:** Daten aller, Verständnis weniger.
 
@@ -2243,7 +2391,11 @@ Vorgesetzte: ALEPH und Verwaltung der Human Sphere. Unterstellte: keine Menschen
 
 **JSA/Shindenbutai · Kommandantin**
 
-47, Kommandantin der Shindenbutai auf Shinju. Glaubt an den Kaiser und zweifelt an den Leuten, die in seinem Namen sprechen. Ruhig, bis Ruhe wie Verachtung wirkt.
+47 Jahre, führt eine japanische Kampfgruppe auf Shinju. Sie glaubt an den Kaiser, aber nicht an jeden, der in seinem Namen spricht.
+
+**Rufnamen:** Akari Tanabe [2 2g]; Tanabe [2 2g 3]; Akari [2 2g]
+
+**Weiteres:** 47, Kommandantin der Shindenbutai auf Shinju. Glaubt an den Kaiser und zweifelt an den Leuten, die in seinem Namen sprechen. Ruhig, bis Ruhe wie Verachtung wirkt. (Einordnung: JSA/Shindenbutai · Kommandantin)
 
 **Leben und Familie:** Keine eigene Familie mehr, die sie so nennen würde: Eltern tot, ein Bruder in Yu Jing, der nicht schreibt. Ihr Zuhause ist ein Dienstzimmer mit Kalligrafie an der Wand und einem Stuhl zu viel.
 
@@ -2283,9 +2435,13 @@ Vorgesetzte: Kaiserhof und JSA-Generalstab; Kenjiro Sato und die Hatamoto-Wache 
 
 ## 48. Daichi Mori
 
-**JSA/Shindenbutai · Senku-Sergeant**
+**JSA/Shindenbutai · Sergeant**
 
-38, Frontlinie und Familienvater. Will, dass seine Kinder auf Shinju als Japaner aufwachsen, nicht als Flüchtlinge mit Flagge.
+38 Jahre, Soldat und Familienvater. Er will, dass seine Kinder auf Shinju eine Heimat haben.
+
+**Rufnamen:** Daichi Mori [2 2g]; Daichi [2 2g]; Mori [2 2g]
+
+**Weiteres:** 38, Frontlinie und Familienvater. Will, dass seine Kinder auf Shinju als Japaner aufwachsen, nicht als Flüchtlinge mit Flagge. (Einordnung: JSA/Shindenbutai · Senku-Sergeant)
 
 **Leben und Familie:** Frau und zwei Kinder in der Siedlung hinter der Kaserne, ein Gemüsebeet als drittes Kind. Er schickt Geld, Nachrichten und Samen — in dieser Reihenfolge, wenn er ehrlich ist, umgekehrt, wenn er schreibt.
 
@@ -2325,9 +2481,13 @@ Vorgesetzte: Tanabe. Unterstellte: sein Senku-Trupp, Shohei als Reservist. Einfl
 
 ## 49. Yuna Kisaragi
 
-**JSA/Shindenbutai · Raiden-Veteranin**
+**JSA/Shindenbutai · Veteranin**
 
-41, Raiden Seibutai. Banzai als Taktik und als Trauma. Überlebt, weil sie einmal nicht gelaufen ist.
+41 Jahre, erfahrene Sturmsoldatin. Sie hat gelernt, dass nicht jeder Angriff nach vorn richtig ist.
+
+**Rufnamen:** Yuna Kisaragi [2 2g]; Kisaragi [2 2g]; Yuna [2 2g 3]
+
+**Weiteres:** 41, Raiden Seibutai. Banzai als Taktik und als Trauma. Überlebt, weil sie einmal nicht gelaufen ist. (Einordnung: JSA/Shindenbutai · Raiden-Veteranin)
 
 **Leben und Familie:** Keine Familie, die sie besucht; eine Kameradin auf einer Tafel, junge Raiden, die sie fürchten und bewundern. Ihr Zuhause ist eine Koje, ein Motorrad und eine Flasche, die es offiziell nicht gibt.
 
@@ -2367,9 +2527,13 @@ Vorgesetzte: Tanabe. Unterstellte: junge Raiden, indirekt Rin. Einfluss/Abhängi
 
 ## 50. Shohei Iwata
 
-**JSA/Shindenbutai · Jizamurai-Reservist**
+**JSA/Shindenbutai · Bauer und Reservist**
 
-52, Bauer auf Shinju und Reservist. Verteidigt sein Feld und seine Ehre, in dieser Reihenfolge an guten Tagen.
+52 Jahre, bestellt auf Shinju sein Feld. Er verteidigt Feld und Ehre, an guten Tagen in dieser Reihenfolge.
+
+**Rufnamen:** Shohei Iwata [2 2g]; Shohei [2 2g]; Iwata [2 2g]
+
+**Weiteres:** 52, Bauer auf Shinju und Reservist. Verteidigt sein Feld und seine Ehre, in dieser Reihenfolge an guten Tagen. (Einordnung: JSA/Shindenbutai · Jizamurai-Reservist)
 
 **Leben und Familie:** Frau, erwachsene Tochter in der Siedlung, ein Bruder, der verkaufte und gut lebt. Sein Land auf Shinju ist Erbe, Schuld und Beweis zugleich.
 
@@ -2409,9 +2573,13 @@ Vorgesetzte: Mori, über ihm Tanabe. Unterstellte: keine Soldaten, nur Familie u
 
 ## 51. Rin Hoshino
 
-**JSA/Shindenbutai · Nokizaru-Aufklärerin**
+**JSA/Shindenbutai · Aufklärerin**
 
-21, Nokizaru, jung, Mythos im Kopf. Erste echte Tote mit Namen stehen ihr noch bevor — und kommen.
+21 Jahre, jung und voller Heldengeschichten. Sie hat noch nicht erlebt, wie Krieg wirklich ist.
+
+**Rufnamen:** Rin Hoshino [2 2g]; Hoshino [2 2g]; Rin [2 2g]
+
+**Weiteres:** 21, Nokizaru, jung, Mythos im Kopf. Erste echte Tote mit Namen stehen ihr noch bevor — und kommen. (Einordnung: JSA/Shindenbutai · Nokizaru-Aufklärerin)
 
 **Leben und Familie:** Eltern auf einer anderen Welt, stolz per Nachricht; eine Freundin mit gleichem Ergebnis, die zurückblieb und nicht mehr schreibt. Ihr Zuhause ist ein Zelt, Karten an der Wand, Musik im Ohr.
 
@@ -2451,9 +2619,13 @@ Vorgesetzte: Tanabe und Yuna. Unterstellte: niemand, noch. Einfluss/Abhängigkei
 
 ## 52. Kenjiro Sato
 
-**JSA/Shindenbutai · Hatamoto-Gardist**
+**JSA/Shindenbutai · Leibgardist**
 
-35, Kaiserwache. Schweigen als Dienst. Sieht alles und sagt fast nichts.
+35 Jahre, dient in der Wache des Kaisers. Er sieht alles und sagt fast nichts.
+
+**Rufnamen:** Kenjiro Sato [2 2g]; Kenjiro [2 2g]; Sato [2 2g]
+
+**Weiteres:** 35, Kaiserwache. Schweigen als Dienst. Sieht alles und sagt fast nichts. (Einordnung: JSA/Shindenbutai · Hatamoto-Gardist)
 
 **Leben und Familie:** Ein Bruder, der einmal zu viel redete und jetzt weit weg dient. Kenjiro schreibt ihm Briefe ohne Inhalt, pünktlich, wie eine Wache ihre Runde geht.
 
@@ -2493,9 +2665,13 @@ Vorgesetzte: Kaiserhof und Hatamoto-Kommando, neben Tanabe statt unter ihr. Unte
 
 ## 53. Reiko Amamiya
 
-**JSA/Shindenbutai · Kempeitai-Beobachterin**
+**JSA/Shindenbutai · Beobachterin der Militärpolizei**
 
-39, interne Sicherheit. Jagt Verräter und erfindet sie notfalls. Auto-Player im eigenen Team.
+39 Jahre, zuständig für die innere Sicherheit. Sie sucht Verräter, notfalls auch dort, wo keine sind.
+
+**Rufnamen:** Reiko Amamiya [2 2g]; Amamiya [2 2g]; Reiko [2 2g]
+
+**Weiteres:** 39, interne Sicherheit. Jagt Verräter und erfindet sie notfalls. Auto-Player im eigenen Team. (Einordnung: JSA/Shindenbutai · Kempeitai-Beobachterin)
 
 **Leben und Familie:** Keine Familie, die sie anruft; eine Kollegin mit Skrupeln, die versetzt wurde und ihr zu Geburtstagen schreibt, höflich wie ein Verhör. Ihr Zuhause ist eine Wohnung mit Opernaufnahmen und Akten ohne Namen.
 
@@ -2535,9 +2711,13 @@ Vorgesetzte: Kempeitai-Zentrale; neben Tanabe, nicht unter ihr. Unterstellte: In
 
 ## 54. Dr. Hana Fujiwara
 
-**JSA/Shindenbutai · Tokusetsu-Ärztin**
+**JSA/Shindenbutai · Ärztin**
 
-44, Tokusetsu-Ärztin ohne Silk-Überfluss. Triage als Ethik, Gegenstück zu Haddad aus Band 1 — ohne dessen Verkaufen.
+44 Jahre, versorgt die Truppe mit knappen Mitteln. Wer zuerst behandelt wird, ist für sie eine Frage des Gewissens.
+
+**Rufnamen:** Hana Fujiwara [2 2g]; Fujiwara [2 2g]; Hana [2 2g]
+
+**Weiteres:** 44, Tokusetsu-Ärztin ohne Silk-Überfluss. Triage als Ethik, Gegenstück zu Haddad aus Band 1 — ohne dessen Verkaufen. (Einordnung: JSA/Shindenbutai · Tokusetsu-Ärztin)
 
 **Leben und Familie:** Geschieden, ein Sohn, der bei Verwandten aufwächst und ihre Briefe beantwortet, wenn er krank ist. Ihr Zuhause ist das Lazarettdach mit Kräutern statt Blumen.
 
@@ -2579,7 +2759,11 @@ Vorgesetzte: Tanabe. Unterstellte: Sanitäter. Einfluss/Abhängigkeiten: Silk-Kn
 
 **PanOceania/Kestrel · Oberstin**
 
-50, Oberstin der Kestrel Colonial Force, Maras neue Vorgesetzte vor Ort. Will Shinju sichern und Mara benutzen, weil Mara „mit schwierigen Leuten kann“.
+50 Jahre, Maras Vorgesetzte auf Shinju. Sie will den Planeten sichern und setzt Mara für schwierige Fälle ein.
+
+**Rufnamen:** Vivian Cross [2 2g]; Vivian [2 2g]; Cross [2 2g 3]
+
+**Weiteres:** 50, Oberstin der Kestrel Colonial Force, Maras neue Vorgesetzte vor Ort. Will Shinju sichern und Mara benutzen, weil Mara „mit schwierigen Leuten kann“. (Einordnung: PanOceania/Kestrel · Oberstin)
 
 **Leben und Familie:** Verheiratet mit einer Frau, die sie zweimal im Jahr sieht und täglich anruft, um nicht zu reden. Kein Zuhause, nur Häfen, Kasernen und ein Segelboot, das auf sie wartet wie ein Vorwurf.
 
@@ -2619,9 +2803,13 @@ Vorgesetzte: Kestrel-Kommando; Ibarra wirkt aus der Ferne daneben. Unterstellte:
 
 ## 56. Noah Bennett
 
-**PanOceania/Kestrel · Scarecrow-Aufklärer**
+**PanOceania/Kestrel · Aufklärer**
 
-29, Scarecrow-Aufklärer der Kestrel Colonial Force. Kann unsichtbar sein. Bringt alle zurück — fast alle, und das Fast ist sein Leben.
+29 Jahre, kann sich unsichtbar machen. Sein Ziel ist, alle wieder heil nach Hause zu bringen.
+
+**Rufnamen:** Noah Bennett [2 2g]; Bennett [2 2g]; Noah [2 2g 5]
+
+**Weiteres:** 29, Scarecrow-Aufklärer der Kestrel Colonial Force. Kann unsichtbar sein. Bringt alle zurück — fast alle, und das Fast ist sein Leben. (Einordnung: PanOceania/Kestrel · Scarecrow-Aufklärer)
 
 **Leben und Familie:** Eltern tot, ein Partner, der nicht unsichtbar sein konnte und ein Name ist. Noah schreibt ihm noch Nachrichten, die niemand liest, und löscht sie nie.
 
@@ -2659,11 +2847,15 @@ Vorgesetzte: Cross, fachlich neben Mara. Unterstellte: keine. Einfluss/Abhängig
 
 ## 57. Mario Quintana
 
-**Nomads/Corregidor · verschwundener Quartiermeister, Listenmacher**
+**Nomads/Corregidor · Quartiermeister**
 
-52, graumeliert, Stoppeln, kleiner Bauch, trockener Humor. Kennt jeden
+52 Jahre, graues Haar, kleiner Bauch, trockener Humor. Er besorgt, was gebraucht wird, führt Listen und kennt jeden.
 Schlüssel, jede Schuld und jeden Geburtstag an Bord der *La Vuelta* — und
 hat trotzdem die Liste geschrieben, die alle in Gefahr bringt.
+
+**Rufnamen:** Mario Quintana [3 3g]; Mario [3 3g]
+
+**Weiteres:** 52, graumeliert, Stoppeln, kleiner Bauch, trockener Humor. Kennt jeden (Einordnung: Nomads/Corregidor · verschwundener Quartiermeister, Listenmacher)
 
 **Leben und Familie:** Verheiratet mit Elena, getrennt lebend in zwei
 Kabinen auf demselben Deck; sie essen zusammen, schlafen getrennt und streiten
@@ -2745,11 +2937,15 @@ Gürtel, trockener müder Humor, Schiffslager der *La Vuelta*.
 
 ## 58. Elena Quintana
 
-**Nomads · Schiffsköchin und Sanitäterin ohne Rang**
+**Nomads · Köchin und Sanitäterin**
 
-50, dunkler Dutt mit Silbersträhnen, Lachfalten, Schürze über hochgekrempelten
+50 Jahre, dunkler Dutt, Lachfalten und Schürze. Sie kocht auf dem Schiff und versorgt Wunden, ohne einen Rang zu haben.
 Ärmeln. Kein Rang, keine Waffe, keine Akte — und die mächtigste Person an
 Bord, weil alle bei ihr essen und die Hälfte bei ihr weint.
+
+**Rufnamen:** Elena Quintana [3 3g 5a]; Elena [3 3g 5a]
+
+**Weiteres:** 50, dunkler Dutt mit Silbersträhnen, Lachfalten, Schürze über hochgekrempelten (Einordnung: Nomads · Schiffsköchin und Sanitäterin ohne Rang)
 
 **Leben und Familie:** Marios Frau, getrennt lebend, nicht geschieden; das
 Schiff hat dafür kein Formular und sie keins verlangt. Tochter Beatriz auf
@@ -2825,11 +3021,15 @@ Küche der *La Vuelta*.
 
 ## 59. Lucia Ferrer
 
-**Nomads/Corregidor · Alguacil Lieutenant, Gruppe 1**
+**Nomads/Corregidor · Lieutenant, erste Gruppe**
 
-38, kurze dunkle Locken, Sommersprossen, Sarkasmus als Dienstsprache. Führt
+38 Jahre, kurze dunkle Locken und Sommersprossen. Sie führt eine Gruppe und spricht im Dienst gern spöttisch.
 über Essen und Namen: Wer bei ihr im Team ist, wird gefüttert und beim
 Vornamen gerufen, auch unter Feuer.
+
+**Rufnamen:** Lucia Ferrer [3 3g]; Ferrer [3 3g]; Lucia [3 3g]
+
+**Weiteres:** 38, kurze dunkle Locken, Sommersprossen, Sarkasmus als Dienstsprache. Führt (Einordnung: Nomads/Corregidor · Alguacil Lieutenant, Gruppe 1)
 
 **Leben und Familie:** Tochter Nina, elf, lebt an Bord bei Lucias Schwester,
 wenn Lucia im Einsatz ist, und korrigiert ihre Mutter in drei Sprachen.
@@ -2905,11 +3105,15 @@ dem Rücken, Korridor der *La Vuelta*.
 
 ## 60. Bruno Salas
 
-**Nomads/Corregidor · Alguacil, Gruppe 1**
+**Nomads/Corregidor · Soldat, erste Gruppe**
 
-40, breit, Bart, schrammige Rüstung, ein Grinsen, das um Verzeihung bittet,
+40 Jahre, breit, mit Bart und zerkratzter Rüstung. Sein Grinsen wirkt oft wie eine Entschuldigung.
 bevor er etwas gesagt hat. Guter Schütze, schlechter Verlierer, Lucias
 Ex-Mann und ihr Unterstellter — in dieser Reihenfolge, jeden Tag neu.
+
+**Rufnamen:** Bruno Salas [3 3g]; Bruno [3 3g]; Salas [3 3g]
+
+**Weiteres:** 40, breit, Bart, schrammige Rüstung, ein Grinsen, das um Verzeihung bittet, (Einordnung: Nomads/Corregidor · Alguacil, Gruppe 1)
 
 **Leben und Familie:** Vater von Nina, elf, die ihn lieber hat als seine
 Befehle und ihm das sagt. Seine Eltern starben auf Corregidor, sein Bruder
@@ -2982,11 +3186,15 @@ verlegen-hoffnungsvolles Grinsen, Korridor der *La Vuelta*.
 
 ## 61. Nadia Okafor
 
-**Nomads/Corregidor · Alguacilin, Gruppe 1**
+**Nomads/Corregidor · Soldatin, erste Gruppe**
 
-24, lange Zöpfe, lacht zu laut und zu oft, besonders wenn es still wird.
+24 Jahre, lange Zöpfe. Sie lacht laut und oft, besonders wenn es still wird.
 Jüngste im Team, schnellste Beine, größte Angst vor dem Moment, in dem
 niemand mehr etwas sagt.
+
+**Rufnamen:** Nadia Okafor [3 3g]; Nadia [3 3g]
+
+**Weiteres:** 24, lange Zöpfe, lacht zu laut und zu oft, besonders wenn es still wird. (Einordnung: Nomads/Corregidor · Alguacilin, Gruppe 1)
 
 **Leben und Familie:** Ihre Mutter liegt auf einem Tunguska-Schiff im
 Cube-Archiv-Verfahren: tot, aber nicht gelöscht, solange die Familie zahlt.
@@ -3060,11 +3268,15 @@ der *La Vuelta*.
 
 ## 62. Ilya Sorokin
 
-**Nomads/Bakunin · Grenzer, MULTI Sniper, Gruppe 1**
+**Nomads/Bakunin · Scharfschütze**
 
-45, rasierter Kopf, Narbe an der Wange, Gebetsperlen in der Hand, die nicht
+45 Jahre, rasierter Kopf, Narbe an der Wange. In der Hand hält er oft Gebetsperlen.
 zittert — erst nach dem Schuss. Spricht wenig, zitiert Psalmen falsch und
 weiß es.
+
+**Rufnamen:** Ilya Sorokin [3 3g]; Sorokin [3 3g]; Ilya [3 3g]
+
+**Weiteres:** 45, rasierter Kopf, Narbe an der Wange, Gebetsperlen in der Hand, die nicht (Einordnung: Nomads/Bakunin · Grenzer, MULTI Sniper, Gruppe 1)
 
 **Leben und Familie:** War Mönch auf Bakunin, bis sein Kloster ihn bat zu
 gehen, weil er die Beichte eines Kommandanten nicht für sich behalten konnte:
@@ -3137,11 +3349,15 @@ Holz-Gebetsperlen, stiller Ex-Mönch, Koje an Bord.
 
 ## 63. Carmen Ruiz
 
-**Nomads/Corregidor · Mobile Brigada, Gruppe 1**
+**Nomads/Corregidor · Soldatin in schwerer Rüstung**
 
-42, schwere orange-graue Rüstung, Helm unter dem Arm, Kinderzeichnung auf der
+42 Jahre, trägt eine schwere Rüstung in Orange und Grau. Darauf klebt eine Kinderzeichnung.
 Brustplatte, Knie kaputt, Herz groß, Fluchen liebevoll und in drei Sprachen.
 Wer hinter Carmen steht, steht sicher. Sie selbst steht auf einem Bein.
+
+**Rufnamen:** Carmen Ruiz [3 3g]; Carmen [3 3g]; Ruiz [3 3g 5a]
+
+**Weiteres:** 42, schwere orange-graue Rüstung, Helm unter dem Arm, Kinderzeichnung auf der (Einordnung: Nomads/Corregidor · Mobile Brigada, Gruppe 1)
 
 **Leben und Familie:** Tochter Alba, zehn, lebt an Bord, malt die Rüstung
 ihrer Mutter immer mit Flügeln. Geschieden von einem Maschinisten, der zwei
@@ -3213,11 +3429,15 @@ der Brustplatte, warmes fluchendes Grinsen, Werkstatt der *La Vuelta*.
 
 ## 64. Rafael „Nulo“ Ibáñez
 
-**Nomads/Tunguska · Spektr Hacker, Gruppe 1**
+**Nomads/Tunguska · Hacker**
 
-30, schmal, dunkle Kapuze, Holo-Interfaces um den Unterarm, Blick auf den
+30 Jahre, schmal, mit dunkler Kapuze und leuchtenden Anzeigen am Unterarm. Er schaut lieber dorthin als in Gesichter.
 Boden. Sieht alles, sagt nichts. „Nulo“ nennen ihn die anderen, weil er in
 keiner Akte vollständig steht — was bei Tunguska kein Zufall ist.
+
+**Rufnamen:** Rafael „Nulo“ Ibáñez [3 3g]; Rafael Ibáñez [3 3g]; Rafael [3 3g]; Ibáñez [3 3g]; Nulo [3 3g]
+
+**Weiteres:** 30, schmal, dunkle Kapuze, Holo-Interfaces um den Unterarm, Blick auf den (Einordnung: Nomads/Tunguska · Spektr Hacker, Gruppe 1)
 
 **Leben und Familie:** Eltern tot, Schwester in einem Tunguska-Archiv
 beschäftigt und damit Geisel und Schutz zugleich. Rafael schuldet Tunguska
@@ -3291,11 +3511,15 @@ Umhängetasche, scheuer Blick nach unten, Koje an Bord.
 
 ## 65. Miriam Kade
 
-**Nomads/Bakunin · Reverend Healer, Gruppe 2**
+**Nomads/Bakunin · Heilerin**
 
-36, dunkler Pferdeschwanz, schwarz-weiß-rote Rüstung, weiße Sanitätstasche,
+36 Jahre, dunkler Pferdeschwanz, Rüstung in Schwarz, Weiß und Rot. Ihre Sanitätstasche hat sie immer dabei.
 Hände ruhig, Zunge scharf. Ärztin und Priesterin, Mira Kades Schwester —
 und die Frau, die bei beiden Berufen zweifelt, ob sie den anderen verrät.
+
+**Rufnamen:** Miriam Kade [3 3g]; Miriam [3 3g 5]; Kade [3 3g]
+
+**Weiteres:** 36, dunkler Pferdeschwanz, schwarz-weiß-rote Rüstung, weiße Sanitätstasche, (Einordnung: Nomads/Bakunin · Reverend Healer, Gruppe 2)
 
 **Leben und Familie:** Schwester Mira, deren Name in Band 1 fällt und deren
 Akte Miriam nie ganz gelesen hat, weil sie die Hälfte schon kennt. Eltern
@@ -3369,11 +3593,15 @@ scharfe skeptische Augen, Kapelle der *La Vuelta*.
 
 ## 66. Tobias Rehn
 
-**Nomads/Bakunin · Moderator Lieutenant, Gruppe 2**
+**Nomads/Bakunin · Lieutenant, zweite Gruppe**
 
-38, kurzes braunes Haar, müdes Gesicht, Gebetbuch ohne Titel in der Hand.
+38 Jahre, kurzes braunes Haar und müdes Gesicht. Er führt eine Gruppe und hält oft ein Gebetbuch in der Hand.
 Das Gewissen des Teams: Sein Befehl ist der Abbruch, und alle wissen, dass
 er ihn geben wird, wenn es sein muss — außer ihm.
+
+**Rufnamen:** Tobias Rehn [3 3g]; Tobias [3 3g]; Rehn [3 3g]
+
+**Weiteres:** 38, kurzes braunes Haar, müdes Gesicht, Gebetbuch ohne Titel in der Hand. (Einordnung: Nomads/Bakunin · Moderator Lieutenant, Gruppe 2)
 
 **Leben und Familie:** Eltern tot, ein Bruder auf Bakunin, der Priester
 wurde und ihm schreibt, Tobias sei der Gläubigere von beiden, was Tobias für
@@ -3450,11 +3678,15 @@ Gewissen, Gewehr umgehängt, Kapellenkorridor der *La Vuelta*.
 
 ## 67. Pablo Reyes
 
-**Nomads/Bakunin · Moderator, Gruppe 2**
+**Nomads/Bakunin · junger Soldat**
 
-23, orangefarbener Schal, Rüstung eine Nummer zu groß, Grinsen eine Nummer
+23 Jahre, oranger Schal, Rüstung eine Nummer zu groß. Auch sein Grinsen ist ziemlich groß.
 zu ehrlich. Solana Reyes' Neffe, will Held sein und lernt an Bord der
 *La Vuelta*, was Helden kosten.
+
+**Rufnamen:** Pablo Reyes [3 3g]; Pablo [3 3g]
+
+**Weiteres:** 23, orangefarbener Schal, Rüstung eine Nummer zu groß, Grinsen eine Nummer (Einordnung: Nomads/Bakunin · Moderator, Gruppe 2)
 
 **Leben und Familie:** Sohn von Solanas jüngerer Schwester, aufgewachsen
 zwischen Schiffen, nie auf einem Planeten länger als einen Monat. Solana ist
@@ -3526,11 +3758,15 @@ gehalten, Kapellenkorridor der *La Vuelta*.
 
 ## 68. Inés Duarte
 
-**Nomads/Bakunin · Moderatorin, Gruppe 2**
+**Nomads/Bakunin · Soldatin, zweite Gruppe**
 
-48, graumelierter Bob, trockener Humor, Einkaufstasche in der einen Hand,
+48 Jahre, grauer Bob und trockener Humor. Eine Einkaufstasche hat sie fast immer in der Hand.
 Gewehr in der anderen — in dieser Reihenfolge wichtig. Schießt ungern und
 gut. Pflegt ihre Mutter an Bord und nennt das keinen Dienst, sondern Dienstag.
+
+**Rufnamen:** Inés Duarte [3 3g]; Inés [3 3g]
+
+**Weiteres:** 48, graumelierter Bob, trockener Humor, Einkaufstasche in der einen Hand, (Einordnung: Nomads/Bakunin · Moderatorin, Gruppe 2)
 
 **Leben und Familie:** Mutter, 74, lebt in der Kabine nebenan, vergisst
 Namen, aber keine Lieder; Inés singt mit ihr, wenn niemand zuhört, und
@@ -3603,11 +3839,15 @@ Einkaufstasche mit Gemüse in der anderen Hand, Korridor der *La Vuelta*.
 
 ## 69. Vera Antonova
 
-**Nomads/Bakunin · Zero, Gruppe 2**
+**Nomads/Bakunin · Agentin mit Tarnumhang**
 
-29, dunkler Pferdeschwanz, Tarnumhang, E/Mauler auf dem Rücken, Arme
+29 Jahre, dunkler Pferdeschwanz, Tarnumhang und eine Waffe auf dem Rücken. Sie kann fast ungesehen bleiben.
 verschränkt wie eine Tür. Sammelt fremde Knöpfe an einem Riemen und fremde
 Geheimnisse im Kopf; beides gibt sie nicht zurück.
+
+**Rufnamen:** Vera Antonova [3 3g]; Antonova [3 3g]; Vera [3 3g]
+
+**Weiteres:** 29, dunkler Pferdeschwanz, Tarnumhang, E/Mauler auf dem Rücken, Arme (Einordnung: Nomads/Bakunin · Zero, Gruppe 2)
 
 **Leben und Familie:** Eltern auf Bakunin, ein Bruder, der sie „die
 Verschwundene“ nennt, weil sie Besuche ankündigt und dann im Dienst ist.
@@ -3680,11 +3920,15 @@ fremden Knöpfen, verschränkte Arme, Koje an Bord der *La Vuelta*.
 
 ## 70. Anselm Vogt
 
-**Nomads/Bakunin · Sin-Eater, Mk12, Neurokinetik, Gruppe 2**
+**Nomads/Bakunin · Kämpfer mit Geisteskraft**
 
-44, langes braunes Haar, Bart, Narbe an der Wange, schwere Rüstung mit
+44 Jahre, langes braunes Haar, Bart und Narbe. Er trägt schwere Rüstung und kann allein mit dem Geist angreifen.
 Kabeln, Mk12 wie ein Gebet, das man abstützt. Wartet beruflich. Betet.
 Der Schuss, der nicht fällt, ist seine Geschichte.
+
+**Rufnamen:** Anselm Vogt [3 3g]; Anselm [3 3g 5 5a]; Vogt [3 3g]
+
+**Weiteres:** 44, langes braunes Haar, Bart, Narbe an der Wange, schwere Rüstung mit (Einordnung: Nomads/Bakunin · Sin-Eater, Mk12, Neurokinetik, Gruppe 2)
 
 **Leben und Familie:** Witwer? Nein: geschieden, eine Tochter auf Bakunin,
 die ihm Zeichnungen von Schiffen schickt und fragt, wann er aufhört zu
@@ -3758,11 +4002,15 @@ Gebet gesenkt, Koje an Bord der *La Vuelta*.
 
 ## 71. Céleste Arnaud
 
-**Nomads/Bakunin · Reverend Moira, ODD, Gruppe 2**
+**Nomads/Bakunin · Kämpferin mit Tarngerät**
 
-34, kurzes platinblondes Haar, Stolz wie eine zweite Rüstung, optisches
+34 Jahre, kurzes hellblondes Haar, sehr stolz. Ein Gerät lässt ihre Umrisse verschwimmen.
 Flimmern um die Silhouette. Liebt Frauen, hasst Lügen, auch eigene — besonders
 eigene, und sagt das laut, bevor es jemand anders tut.
+
+**Rufnamen:** Céleste Arnaud [3 3g]; Céleste [3 3g]; Arnaud [3 3g]
+
+**Weiteres:** 34, kurzes platinblondes Haar, Stolz wie eine zweite Rüstung, optisches (Einordnung: Nomads/Bakunin · Reverend Moira, ODD, Gruppe 2)
 
 **Leben und Familie:** Eltern auf Bakunin, eine Schwester, die Nonne wurde
 und Céleste für verloren hält, was beide bei Familienessen amüsiert und
@@ -3835,12 +4083,16 @@ Gewehr umgehängt, Kapelle der *La Vuelta*.
 
 ## 72. Ruth Kaminski
 
-**Nomads/Bakunin · Moderatorin, MULTI Sniper, Gruppe 3 allein**
+**Nomads/Bakunin · Scharfschützin**
 
-63, langer silberner Zopf, Lesebrille auf der Stirn, Ehering, Katze in der
+63 Jahre, langer silberner Zopf, Lesebrille und Ehering. Sie bildet allein eine eigene Gruppe.
 Kabine, Gewehr wie ein Werkzeug, das man pflegt und ungern benutzt. Älteste
 an Bord, Witwe, Marios Vertraute. Sieht durchs Zielfernrohr Menschen statt
 Ziele — das ist ihr Dienst und ihr Problem.
+
+**Rufnamen:** Ruth Kaminski [3 3g]; Kaminski [3 3g]; Ruth [3 3g]
+
+**Weiteres:** 63, langer silberner Zopf, Lesebrille auf der Stirn, Ehering, Katze in der (Einordnung: Nomads/Bakunin · Moderatorin, MULTI Sniper, Gruppe 3 allein)
 
 **Leben und Familie:** Ihr Mann Piotr starb vor neun Jahren an Bord, in der
 Kabine, in der sie noch wohnt, mit der Katze, die er ihr hinterließ und die
@@ -4941,9 +5193,13 @@ Ana Beatriz Sousa ist 29 Jahre alt, Tochter einer portugiesischstämmigen Famili
 
 ## 99. Miguel Santos
 
-**PanOceania · Nøkken, Special Intervention And Recon Team, Listen-Verstärkung**
+**PanOceania · Taucher und Spezialsoldat**
 
-Miguel Santos ist 31 Jahre alt, auf Acontecimento aufgewachsen, Sohn eines Hafenlotsen und einer Krankenschwester, und besitzt die ruhige Körperlichkeit eines Mannes, der gelernt hat, sich in engen Räumen und unter Wasser nicht zu verschwenden. Er ist mittelgroß, sehnig, mit kurz geschnittenem schwarzem Haar, brauner Haut, einem dichten Bartschatten und dunklen Augen, die müde wirken, bis er lächelt. Er spricht langsam, denkt lange nach und sagt dann Sätze, an die sich andere noch Wochen später erinnern. In der Gruppe ist er derjenige, der Streit mit einem Witz und einer Tasse Kaffee beendet, bevor er groß wird.
+31 Jahre, ruhig, mit kurzem schwarzem Haar. Er beendet Streit gern mit einem Witz und einer Tasse Kaffee.
+
+**Rufnamen:** Miguel Santos [4 4a]; Miguel [4 4a]
+
+**Weiteres:** Miguel Santos ist 31 Jahre alt, auf Acontecimento aufgewachsen, Sohn eines Hafenlotsen und einer Krankenschwester, und besitzt die ruhige Körperlichkeit eines Mannes, der gelernt hat, sich in engen Räumen und unter Wasser nicht zu verschwenden. Er ist mittelgroß, sehnig, mit kurz geschnittenem schwarzem Haar, brauner Haut, einem dichten Bartschatten und dunklen Augen, die müde wirken, bis er lächelt. Er spricht langsam, denkt lange nach und sagt dann Sätze, an die sich andere noch Wochen später erinnern. In der Gruppe ist er derjenige, der Streit mit einem Witz und einer Tasse Kaffee beendet, bevor er groß wird. (Einordnung: PanOceania · Nøkken, Special Intervention And Recon Team, Listen-Verstärkung)
 
 **Leben und Familie:** Miguels Kindheit roch nach Diesel, Salz und dem Desinfektionsmittel seiner Mutter; sein Vater nahm ihn früh mit auf Lotsenboote und lehrte ihn, dass ein Hafen kein Ort ist, sondern ein Versprechen, das man jeden Tag neu einlösen muss. Er hat eine Schwester, Joana, die als Lehrerin arbeitet und ihm regelmäßig Bücher schickt, die er angeblich nie liest und in Wahrheit mit Eselsohren zurückgibt. Er war mit einer Schiffstechnikerin verheiratet, die Ehe endete ohne Bitterkeit, aber mit der Einsicht, dass zwei Menschen, die beide ständig unterwegs sind, irgendwann nur noch Nachrichten austauschen. Heute lebt er allein in einer Wohnung voller Pflanzen, die seine Nachbarin Dona Fatima gießt, wenn er weg ist, und er träumt von einem kleinen Boot, das er selbst repariert und mit dem er niemanden retten muss.
 
@@ -6572,9 +6828,11 @@ Pepper ist ein Bulleteer-Armbot der Kestrel-Verstärkung, kompakt, schnell und v
 
 ## 141. Camila Duarte
 
-**PanOceania · Griffin Troops, Listen-Verstärkung**
+**PanOceania · Soldatin**
 
-Camila Duarte ist 34 Jahre alt, in Porto Alegre aufgewachsen und trägt ihre Herkunft in einer warmen, direkten Art, die in der Kaserne schnell Vertrauen schafft. Sie ist mittelgroß und athletisch, mit olivbrauner Haut, dunkelbraunen, meist streng zurückgebundenen Haaren, einer schmalen Narbe an der linken Augenbraue und wachen, fast schwarzen Augen. Im Dienst wirkt sie ruhig und humorvoll, wird aber sehr bestimmt, sobald jemand Verantwortung auf andere abschieben will. Ihre Hände sind vom Training und von alter Handwerksarbeit rau, und sie lächelt selten für Kameras, dafür oft im falschen, ehrlichen Moment.
+34 Jahre, aus Porto Alegre, mit Narbe an der Augenbraue. Sie ist ruhig und humorvoll und wird streng, wenn jemand Verantwortung abschiebt.
+
+**Weiteres:** Camila Duarte ist 34 Jahre alt, in Porto Alegre aufgewachsen und trägt ihre Herkunft in einer warmen, direkten Art, die in der Kaserne schnell Vertrauen schafft. Sie ist mittelgroß und athletisch, mit olivbrauner Haut, dunkelbraunen, meist streng zurückgebundenen Haaren, einer schmalen Narbe an der linken Augenbraue und wachen, fast schwarzen Augen. Im Dienst wirkt sie ruhig und humorvoll, wird aber sehr bestimmt, sobald jemand Verantwortung auf andere abschieben will. Ihre Hände sind vom Training und von alter Handwerksarbeit rau, und sie lächelt selten für Kameras, dafür oft im falschen, ehrlichen Moment. (Einordnung: PanOceania · Griffin Troops, Listen-Verstärkung)
 
 **Leben und Familie:** Camilas Mutter war Busfahrerin, ihr Vater reparierte Kühlanlagen in Hafenhallen; Geld war knapp, aber am Sonntag saßen immer zu viele Menschen an einem zu kleinen Tisch. Sie hat zwei jüngere Brüder, von denen einer als Krankenpfleger arbeitet und der andere noch studiert, und sie überweist ihnen regelmäßig einen Teil ihres Soldes, ohne darüber zu reden. Mit ihrer Frau Renata, einer Grundschullehrerin, teilt sie eine kleine Wohnung nahe der Basis, einen Balkon voller Kräuter und die stille Vereinbarung, nach jedem Einsatz zuerst zu kochen und erst danach zu erzählen. Ein Kind haben sie bisher aufgeschoben, nicht aus fehlendem Wunsch, sondern weil Camila keine Versprechen machen will, die ein Einsatzplan brechen kann.
 
@@ -6800,9 +7058,13 @@ Yuki Mori ist 29, wurde in einem Küstenort auf Shinju geboren und dient als Nin
 
 ## 147. Sota Nakamura
 
-**Shindenbutai · Nokizaru Unit, Listen-Verstärkung**
+**Shindenbutai · Kletterer und Plänkler**
 
-Sota Nakamura ist 26, stammt aus einer Bergarbeiterfamilie aus den Hügeln von Shinju und dient in der Nokizaru Unit, den agilen Plänklern der Shindenbutai, die über Dächer und durch Ruinen klettern, wo andere nicht einmal hinkommen. Er ist mittelgroß, drahtig, hat ein ständig grinsendes Gesicht, eine Zahnlücke, die er sich nie richten ließ, und dunkelbraunes Haar, das unter jedem Helm rebelliert. Sota redet schnell, lacht laut und wirkt auf Fremde wie ein sorgloser Junge – bis man ihn in einer Ruine arbeiten sieht, wo jede seiner Bewegungen sitzt. Seine Fröhlichkeit ist echt, aber sie ist auch die Rüstung, die er nie ablegt.
+26 Jahre, drahtig, mit Zahnlücke. Er redet schnell, lacht laut und klettert, wo andere nicht hinkommen.
+
+**Rufnamen:** Sota Nakamura [2 2g]; Sota [2 2g]
+
+**Weiteres:** Sota Nakamura ist 26, stammt aus einer Bergarbeiterfamilie aus den Hügeln von Shinju und dient in der Nokizaru Unit, den agilen Plänklern der Shindenbutai, die über Dächer und durch Ruinen klettern, wo andere nicht einmal hinkommen. Er ist mittelgroß, drahtig, hat ein ständig grinsendes Gesicht, eine Zahnlücke, die er sich nie richten ließ, und dunkelbraunes Haar, das unter jedem Helm rebelliert. Sota redet schnell, lacht laut und wirkt auf Fremde wie ein sorgloser Junge – bis man ihn in einer Ruine arbeiten sieht, wo jede seiner Bewegungen sitzt. Seine Fröhlichkeit ist echt, aber sie ist auch die Rüstung, die er nie ablegt. (Einordnung: Shindenbutai · Nokizaru Unit, Listen-Verstärkung)
 
 **Leben und Familie:** Sota ist das jüngste von vier Geschwistern und der Einzige, der nicht im Bergbau oder in der Verwaltung gelandet ist; seine Mutter, eine ehemalige Sprengmeisterin, sagt stolz, er habe das Klettern von ihr und das Mundwerk von seinem Vater, einem Busfahrer mit unerschöpflichem Vorrat an Geschichten. Seine älteste Schwester Keiko ist Ärztin und behandelt ihn bei jedem Heimaturlaub wie einen Patienten, seine Brüder arbeiten noch in den Minen und necken ihn als den Familienhelden mit den sauberen Händen. Er hat eine Freundin, die Rettungssanitäterin Mina, die ihn in einer Notaufnahme kennengelernt hat, als er mit gebrochenem Handgelenk Witze riss; die beiden planen nichts Großes, weil beide wissen, wie Pläne in ihren Berufen enden. Seine Dienstwohnung teilt er mit zwei Kameraden und einem Kühlschrank, der nur durch gegenseitige Drohungen funktioniert.
 
@@ -7484,9 +7746,11 @@ Nils Bergström ist 31, geboren in einer Kleinstadt auf Neoterra in einer Famili
 
 ## 165. Marco Reyes
 
-**Nomads · Coyotes, Recon And Maneuver Team, Listen-Verstärkung**
+**Nomads · Kundschafter**
 
-Marco Reyes ist 34 Jahre alt, in einer Dockarbeiterfamilie auf dem Nomadenschiff Corregidor aufgewachsen und spricht Spanisch mit dem harten Akzent der Werftdecks. Er ist schlank, drahtig und schneller, als er aussieht, mit dunklen Locken, einem Drei-Tage-Bart und einer feinen Narbe durch die linke Augenbraue. Marco wirkt locker und witzig, zählt aber ununterbrochen Ausgänge, Kameras und Fluchtwege. Wer ihn für einen Sprücheklopfer hält, merkt meist zu spät, dass er längst weg ist.
+34 Jahre, vom Nomadenschiff Corregidor. Er wirkt locker und witzig, zählt aber ständig Ausgänge und Fluchtwege.
+
+**Weiteres:** Marco Reyes ist 34 Jahre alt, in einer Dockarbeiterfamilie auf dem Nomadenschiff Corregidor aufgewachsen und spricht Spanisch mit dem harten Akzent der Werftdecks. Er ist schlank, drahtig und schneller, als er aussieht, mit dunklen Locken, einem Drei-Tage-Bart und einer feinen Narbe durch die linke Augenbraue. Marco wirkt locker und witzig, zählt aber ununterbrochen Ausgänge, Kameras und Fluchtwege. Wer ihn für einen Sprücheklopfer hält, merkt meist zu spät, dass er längst weg ist. (Einordnung: Nomads · Coyotes, Recon And Maneuver Team, Listen-Verstärkung)
 
 **Leben und Familie:** Sein Vater reparierte Außenhüllen, seine Mutter führte eine kleine Kantine für Schichtarbeiter, und beide leben noch auf Corregidor, wo Marco jede freie Kabine als Gästezimmer für Verwandte betrachtet. Er hat eine jüngere Schwester, Elena, die als Sanitäterin auf einem Handelsschiff fährt und ihm regelmäßig vorwirft, sich nie zu melden. Verheiratet ist er nicht; eine lange Beziehung zerbrach daran, dass er nach jedem Einsatz erst einmal drei Tage verschwand, statt nach Hause zu kommen. Heute schickt er seiner Mutter Geld, seiner Schwester Nachrichten und sich selbst seltener Ruhe, als gut wäre.
 
@@ -7598,9 +7862,13 @@ Ivan Petrov ist 41 Jahre alt, auf Bakunin geboren und in den engen, lauten Wohnr
 
 ## 168. Beatriz Lima
 
-**PanO · Zulú-Cobra, Recon And Special Intervention Group, Listen-Verstärkung**
+**PanO · Spezialsoldatin**
 
-Beatriz Lima ist 31 Jahre alt, in einer Küstenstadt auf Acontecimento aufgewachsen und Tochter einer Fischerfamilie, die das Meer besser kannte als jede Karte. Sie ist athletisch, dunkelhäutig und beweglich wie eine Tänzerin, mit schwarzem Lockenhaar, das sie im Dienst streng zurückbindet, und grünen Augen, die selten etwas übersehen. Beatriz wirkt warm und offen, wird aber im Einsatz vollkommen still und präzise. Sie lacht gern, nur nie über die falschen Dinge zur falschen Zeit.
+31 Jahre, aus einer Fischerfamilie, mit grünen Augen. Sie ist warmherzig und wird im Einsatz ganz still und genau.
+
+**Rufnamen:** Beatriz Lima [4 4a 5]; Beatriz [4 4a 5]
+
+**Weiteres:** Beatriz Lima ist 31 Jahre alt, in einer Küstenstadt auf Acontecimento aufgewachsen und Tochter einer Fischerfamilie, die das Meer besser kannte als jede Karte. Sie ist athletisch, dunkelhäutig und beweglich wie eine Tänzerin, mit schwarzem Lockenhaar, das sie im Dienst streng zurückbindet, und grünen Augen, die selten etwas übersehen. Beatriz wirkt warm und offen, wird aber im Einsatz vollkommen still und präzise. Sie lacht gern, nur nie über die falschen Dinge zur falschen Zeit. (Einordnung: PanO · Zulú-Cobra, Recon And Special Intervention Group, Listen-Verstärkung)
 
 **Leben und Familie:** Ihr Vater fährt noch immer hinaus, ihre Mutter führt ein kleines Restaurant am Hafen, und Beatriz schickt von jedem Sold etwas nach Hause, ohne darüber zu sprechen. Sie hat zwei Brüder, von denen einer als Mechaniker arbeitet und der andere studiert und ihr regelmäßig Bücher schickt, die sie im Einsatz nie zu Ende liest. Eine feste Partnerschaft hat sie nicht; sie sagt, sie wolle niemanden anlügen, der auf sie wartet, während sie nicht weiß, wann sie zurückkommt. Dafür ist sie die Tante, die bei jedem Heimaturlaub mit Geschenken und Geschichten auftaucht und die Kinder ihrer Brüder hoffnungslos verwöhnt.
 
@@ -7713,9 +7981,13 @@ Mariana Rocha ist 38 Jahre alt, in einer Bergarbeiterstadt auf Acontecimento geb
 
 ## 171. Sela Armitage
 
-**ALEPH SSS · Anführerin, Posthumane — Maras Gegenüber (Band 4/5)**
+**ALEPH SSS · Anführerin, weiterentwickelter Mensch**
 
-Ruhig, präzise, menschlicher, als ihre Akte erlaubt. Hilft Mara in Band 4 Akt 1, hat in Akt 3 recht und macht in Akt 5 ein faires Angebot; in Band 5 steht sie wieder auf der anderen Seite der Mittellinie und meint es trotzdem fair.
+Sie führt eine Spezialtruppe der künstlichen Intelligenz ALEPH. Ruhig, genau und menschlicher, als ihre Akte vermuten lässt.
+
+**Rufnamen:** Sela Armitage [4 4a 5 5a]; Armitage [4 4a 5 5a]; Sela [4 4a 5 5a]
+
+**Weiteres:** Ruhig, präzise, menschlicher, als ihre Akte erlaubt. Hilft Mara in Band 4 Akt 1, hat in Akt 3 recht und macht in Akt 5 ein faires Angebot; in Band 5 steht sie wieder auf der anderen Seite der Mittellinie und meint es trotzdem fair. (Einordnung: ALEPH SSS · Anführerin, Posthumane — Maras Gegenüber (Band 4/5))
 
 **Leben und Familie:** Posthumane in ALEPH-Diensten; Familie ist für sie das Team, das sie sich ausgesucht hat — Kian, Prisha, Milo und eine Remote, die sich Sieben nennt. Was davor war, steht in keiner Akte, die Mara lesen darf.
 
@@ -7752,9 +8024,13 @@ Ruhig, präzise, menschlicher, als ihre Akte erlaubt. Hilft Mara in Band 4 Akt 1
 *Freizeit-Stimmungsbild: Sela Armitage*
 ## 172. Kian Osei
 
-**ALEPH SSS · Aufklärer, Tarnung (Band 4/5)**
+**ALEPH SSS · Aufklärer**
 
-Leise, aufmerksam, schuldet Sela ein Leben und zahlt in Wachsamkeit. Sieht zuerst, schießt zuletzt.
+Leise und aufmerksam. Er kann sich tarnen, sieht zuerst und schießt zuletzt. Sela verdankt er sein Leben.
+
+**Rufnamen:** Kian Osei [4 4a 5 5a]; Osei [4 4a 5 5a]; Kian [4 4a 5 5a]
+
+**Weiteres:** Leise, aufmerksam, schuldet Sela ein Leben und zahlt in Wachsamkeit. Sieht zuerst, schießt zuletzt. (Einordnung: ALEPH SSS · Aufklärer, Tarnung (Band 4/5))
 
 **Leben und Familie:** Familie weit weg, Kontakt selten und sicher verschlüsselt. Er schickt Geld und keine Erklärungen.
 
@@ -7791,9 +8067,13 @@ Leise, aufmerksam, schuldet Sela ein Leben und zahlt in Wachsamkeit. Sieht zuers
 *Freizeit-Stimmungsbild: Kian Osei*
 ## 173. Prisha Nair
 
-**ALEPH SSS · Ärztin/Ingenieurin, Sophotect-Rolle, Spezialistin (Band 4/5)**
+**ALEPH SSS · Ärztin und Ingenieurin**
 
-Rettet Menschen beider Seiten und fragt erst danach, wem sie gehören. Klinik und Konsole, Wunde und Warteliste.
+Sie rettet Menschen auf beiden Seiten und fragt erst danach, zu wem sie gehören.
+
+**Rufnamen:** Prisha Nair [4 4a 5 5a]; Prisha [4 4a 5 5a]; Nair [4 4a 5 5a]
+
+**Weiteres:** Rettet Menschen beider Seiten und fragt erst danach, wem sie gehören. Klinik und Konsole, Wunde und Warteliste. (Einordnung: ALEPH SSS · Ärztin/Ingenieurin, Sophotect-Rolle, Spezialistin (Band 4/5))
 
 **Leben und Familie:** Familie auf einem anderen Kontinent, Anrufe nach jedem Einsatz, in denen sie sagt, es sei ruhig gewesen.
 
@@ -7830,9 +8110,13 @@ Rettet Menschen beider Seiten und fragt erst danach, wem sie gehören. Klinik un
 *Freizeit-Stimmungsbild: Prisha Nair*
 ## 174. DAK-7 „Sieben“
 
-**ALEPH SSS · Kampf-Remote mit eigener Stimme (Band 4/5)**
+**ALEPH SSS · Kampfroboter mit eigener Stimme**
 
-Nennt sich selbst „Sieben“, will nicht abgeschaltet werden und fragt nach Befehlen, die Menschen lieber nicht erklären.
+Nennt sich selbst „Sieben“. Er will nicht abgeschaltet werden und stellt Fragen, die niemand gern beantwortet.
+
+**Rufnamen:** Sieben [2g 3 3g 4 4a 5a]; DAK-7 [4 4a 5 5a]
+
+**Weiteres:** Nennt sich selbst „Sieben“, will nicht abgeschaltet werden und fragt nach Befehlen, die Menschen lieber nicht erklären. (Einordnung: ALEPH SSS · Kampf-Remote mit eigener Stimme (Band 4/5))
 
 **Leben und Familie:** Keine Familie, aber ein Team, das sie beim Namen nennt. Prisha wartet sie, Milo schreibt sie in Berichte als Person und bekommt dafür Rückfragen.
 
@@ -7869,9 +8153,13 @@ Nennt sich selbst „Sieben“, will nicht abgeschaltet werden und fragt nach Be
 *Freizeit-Stimmungsbild: DAK-7 „Sieben“*
 ## 175. Milo Ferreira
 
-**ALEPH SSS · Deva-Verbindungsoffizier, Mensch in ALEPH-Diensten (Band 4/5)**
+**ALEPH SSS · Verbindungsoffizier**
 
-Der politische Preis des Verbündeten-Kampfs hat ein Gesicht, und es ist seins: Er schreibt die Berichte.
+Ein Mensch im Dienst der künstlichen Intelligenz ALEPH. Er kümmert sich um die Politik und schreibt die Berichte.
+
+**Rufnamen:** Milo Ferreira [4 4a 5 5a]; Ferreira [4 4a 5 5a]; Milo [4 4a 5 5a]
+
+**Weiteres:** Der politische Preis des Verbündeten-Kampfs hat ein Gesicht, und es ist seins: Er schreibt die Berichte. (Einordnung: ALEPH SSS · Deva-Verbindungsoffizier, Mensch in ALEPH-Diensten (Band 4/5))
 
 **Leben und Familie:** Familie auf Neoterra, Kinder, die glauben, er arbeite in einer Botschaft. Er korrigiert sie nicht.
 
@@ -7908,9 +8196,13 @@ Der politische Preis des Verbündeten-Kampfs hat ein Gesicht, und es ist seins: 
 *Freizeit-Stimmungsbild: Milo Ferreira*
 ## 176. Elias Brandt
 
-**PanOceania / Garde · Rekrut (Band 5, Mission 2)**
+**PanOceania / Garde · Rekrut**
 
-Rekrut auf dem Ausbildungshof, in Mission 2 „Die Garde“ die Person, die geschützt werden muss — ein Name, kein Marker.
+Ein junger Soldat in der Ausbildung bei der Garde.
+
+**Rufnamen:** Elias Brandt [2 2g 5 5a]; Brandt [2 2g 5 5a]; Elias [2 2g 5 5a]
+
+**Weiteres:** Rekrut auf dem Ausbildungshof, in Mission 2 „Die Garde“ die Person, die geschützt werden muss — ein Name, kein Marker. (Einordnung: PanOceania / Garde · Rekrut (Band 5, Mission 2))
 
 **Leben und Familie:** Junger Garde-Rekrut in Vatikanstadt-Neu, Familie weit weg, Briefe nach Hause, in denen Ausbildung leichter klingt, als sie ist.
 
@@ -7947,9 +8239,13 @@ Rekrut auf dem Ausbildungshof, in Mission 2 „Die Garde“ die Person, die gesc
 *Freizeit-Stimmungsbild: Elias Brandt*
 ## 177. Noemi Sartor
 
-**Kirche / Lizenzarchiv · Archivarin des Lizenzrats, Auto-Player (Band 5)**
+**Kirche / Lizenzarchiv · Archivarin**
 
-Prüft Stempel wie andere Leute Pulsschläge: Druck, Winkel, Tinte, Reihenfolge. „Ein echter Stempel hat Zweifel. Ein gekaufter hat nur Preis.“
+Sie prüft Stempel so genau wie andere einen Puls. Druck, Winkel, Tinte: Ihr entgeht wenig.
+
+**Rufnamen:** Noemi Sartor [5 5a]; Sartor [5 5a]; Noemi [5 5a]
+
+**Weiteres:** Prüft Stempel wie andere Leute Pulsschläge: Druck, Winkel, Tinte, Reihenfolge. „Ein echter Stempel hat Zweifel. Ein gekaufter hat nur Preis.“ (Einordnung: Kirche / Lizenzarchiv · Archivarin des Lizenzrats, Auto-Player (Band 5))
 
 **Leben und Familie:** Archivarin im Lizenzarchiv Neoterra. Familie sind die Akten, die sie nicht fälschen lässt, und die Menschen, deren Namen richtig in ihnen stehen.
 
@@ -7986,9 +8282,13 @@ Prüft Stempel wie andere Leute Pulsschläge: Druck, Winkel, Tinte, Reihenfolge.
 *Freizeit-Stimmungsbild: Noemi Sartor*
 ## 178. Caspar Vane
 
-**Lizenzmarkt · Lizenzhändler, Auto-Player (Band 5)**
+**Lizenzmarkt · Lizenzhändler**
 
-Verkauft Plätze in der Warteschlange. Steht in keinem offiziellen Papier — darum steht er in Denis' Buch und in Noemis Gedächtnis.
+Er verkauft Plätze in der Warteschlange für Lizenzen. In offiziellen Papieren taucht er nicht auf.
+
+**Rufnamen:** Caspar Vane [5 5a]; Caspar [5 5a]; Vane [5 5a]
+
+**Weiteres:** Verkauft Plätze in der Warteschlange. Steht in keinem offiziellen Papier — darum steht er in Denis' Buch und in Noemis Gedächtnis. (Einordnung: Lizenzmarkt · Lizenzhändler, Auto-Player (Band 5))
 
 **Leben und Familie:** Makler zwischen Lizenzarchiv, Anwälten und Familien, die „beschleunigte Rückkehr“ kaufen. Familie nennt er keine; Kunden nennt er Schicksale mit Zahlungsziel.
 
@@ -8027,9 +8327,13 @@ Verkauft Plätze in der Warteschlange. Steht in keinem offiziellen Papier — da
 
 ## 179. Akiko Iwata
 
-**Shinju · Siedlerin, übernimmt Feld, Brunnen, Wasser und Unterschrift**
+**Shinju · Siedlerin**
 
-Shohei Iwatas Frau. Gibt Wasser ohne Liste.
+Shohei Iwatas Frau. Sie gibt Wasser, ohne eine Liste zu führen.
+
+**Rufnamen:** Akiko Iwata [2 2g]; Akiko [2 2g]
+
+**Weiteres:** Shohei Iwatas Frau. Gibt Wasser ohne Liste. (Einordnung: Shinju · Siedlerin, übernimmt Feld, Brunnen, Wasser und Unterschrift)
 
 **Leben und Familie:** Feld, Brunnen und Wasserwagen der Iwatas auf Shinju, Enkel Sora an der Tafel der Genannten. Nach Shoheis Tod wäscht sie ihn, Sora hält das Tuch — und danach arbeitet sie weiter, weil Wasser nicht trauert.
 
@@ -8053,9 +8357,13 @@ Shohei Iwatas Frau. Gibt Wasser ohne Liste.
 
 ## 180. Sora Iwata
 
-**Shinju · Enkel, Kind an der Tafel der Genannten**
+**Shinju · Kind, Enkel der Iwatas**
 
-Lernt Buchstaben an der Tafel der Genannten — an Namen, die andere für Zahlen halten.
+Ein Kind, das gerade Buchstaben lernt.
+
+**Rufnamen:** Sora Iwata [2g]; Sora [2 2g]
+
+**Weiteres:** Lernt Buchstaben an der Tafel der Genannten — an Namen, die andere für Zahlen halten. (Einordnung: Shinju · Enkel, Kind an der Tafel der Genannten)
 
 **Leben und Familie:** Enkel von Shohei und Akiko Iwata. Als Akiko den toten Shohei wusch, hielt Sora das Tuch. Kind, nur sparsam erzählt, nie Ziel.
 
@@ -8079,9 +8387,13 @@ Lernt Buchstaben an der Tafel der Genannten — an Namen, die andere für Zahlen
 
 ## 181. Goro
 
-**Shinju · Nachbar und Go-Spieler**
+**Shinju · Nachbar**
 
-Nachbar der Iwatas. Betroffenheit ist bei ihm ein Zug, den man nicht zurücknimmt. Ein Nachname ist für ihn nicht gesetzt und wird hier nicht erfunden.
+Er wohnt neben den Iwatas und spielt Go, ein altes Brettspiel.
+
+**Rufnamen:** Goro [2 2g]
+
+**Weiteres:** Nachbar der Iwatas. Betroffenheit ist bei ihm ein Zug, den man nicht zurücknimmt. Ein Nachname ist für ihn nicht gesetzt und wird hier nicht erfunden. (Einordnung: Shinju · Nachbar und Go-Spieler)
 
 **Leben und Familie:** Hof neben den Iwatas, Go-Brett unterm Arm wie eine Waffe, die er nicht benutzen muss. Zwanzig Jahre Streit mit Shohei über Wasser und Züge.
 
@@ -8105,9 +8417,13 @@ Nachbar der Iwatas. Betroffenheit ist bei ihm ein Zug, den man nicht zurücknimm
 
 ## 182. Aiko Serizawa
 
-**JSA/Shindenbutai · Raiden, gefallen**
+**JSA/Shindenbutai · Sturmsoldatin**
 
-Lief, als Yuna Kisaragi nicht lief — und starb. Ihr Name steht auf der Tafel, die Yuna wie eine Anklage liest.
+Eine Kameradin von Yuna Kisaragi. Ihr Name steht auf einer Gedenktafel.
+
+**Rufnamen:** Aiko Serizawa [2 2g]; Serizawa [2 2g]; Aiko [2 2g]
+
+**Weiteres:** Lief, als Yuna Kisaragi nicht lief — und starb. Ihr Name steht auf der Tafel, die Yuna wie eine Anklage liest. (Einordnung: JSA/Shindenbutai · Raiden, gefallen)
 
 **Leben und Familie:** Raiden-Kameradin Yunas. Mehr Familie ist für sie nicht gesetzt; was bleibt, ist ihr Namensschild in Yunas Innentasche, nie an der Uniform.
 
@@ -8131,9 +8447,13 @@ Lief, als Yuna Kisaragi nicht lief — und starb. Ihr Name steht auf der Tafel, 
 
 ## 183. Jiro Takamine
 
-**JSA/Shindenbutai · Veteran, gefallen in Akt 3**
+**JSA/Shindenbutai · Veteran**
 
-Einer der Toten des Veteranenlagers, mit Namen genannt, nicht als Zahl abgelegt.
+Ein alter Soldat, der zum Veteranenlager auf Shinju gehört.
+
+**Rufnamen:** Jiro Takamine [2 2g]; Takamine [2 2g]; Jiro [2 2g]
+
+**Weiteres:** Einer der Toten des Veteranenlagers, mit Namen genannt, nicht als Zahl abgelegt. (Einordnung: JSA/Shindenbutai · Veteran, gefallen in Akt 3)
 
 **Leben und Familie:** Uprising-Veteran im Lager eine Stunde hinter Shinju-Stadt. Familie ist für ihn nicht gesetzt; das Lager war sein Zuhause, die Decke, die Rin in ihrem Heft vermerkt, sein Besitz.
 
@@ -8157,9 +8477,13 @@ Einer der Toten des Veteranenlagers, mit Namen genannt, nicht als Zahl abgelegt.
 
 ## 184. Genji Arai
 
-**JSA/Shindenbutai · Senku, gefallen**
+**JSA/Shindenbutai · Soldat**
 
-Haru Ishidas Vorgänger. Daichi Mori putzt seine Stiefel immer noch.
+Daichi Moris früherer Kamerad. Mori putzt noch immer seine Stiefel.
+
+**Rufnamen:** Genji Arai [2g]; Genji [2g]; Arai [2g]
+
+**Weiteres:** Haru Ishidas Vorgänger. Daichi Mori putzt seine Stiefel immer noch. (Einordnung: JSA/Shindenbutai · Senku, gefallen)
 
 **Leben und Familie:** Senku, gefallen vor Jahren; seine Mutter schrieb jeden Monat einen Brief, als könne Post einen Sohn zurückholen, wenn sie nur pünktlich genug kam. Rin trug einen dieser Briefe zu seinem Grab hinter der Stadt und las den Namen laut, wie Shohei es verlangt hatte.
 
@@ -8183,9 +8507,13 @@ Haru Ishidas Vorgänger. Daichi Mori putzt seine Stiefel immer noch.
 
 ## 185. Haru Ishida
 
-**JSA/Shindenbutai · Senku-Fahrer, 23**
+**JSA/Shindenbutai · Fahrer**
 
-Fährt den Wassertransporter, Amulett seiner Mutter unter dem Stoff versteckt. Genji Arais Nachfolger.
+23 Jahre, fährt den Wassertransporter. Unter der Kleidung trägt er ein Amulett seiner Mutter.
+
+**Rufnamen:** Haru Ishida [2 2g]; Ishida [2 2g]; Haru [2 2g]
+
+**Weiteres:** Fährt den Wassertransporter, Amulett seiner Mutter unter dem Stoff versteckt. Genji Arais Nachfolger. (Einordnung: JSA/Shindenbutai · Senku-Fahrer, 23)
 
 **Leben und Familie:** 23, Senku. Seine Mutter betet in einer Küche in Shinju-Stadt; er berührt ihr Amulett durch den Stoff, wie jeden Morgen, und schämt sich dafür und tut es trotzdem.
 
@@ -8209,9 +8537,13 @@ Fährt den Wassertransporter, Amulett seiner Mutter unter dem Stoff versteckt. G
 
 ## 186. Kenji Aoyama
 
-**JSA/Shindenbutai · junger Senku, 19**
+**JSA/Shindenbutai · junger Soldat**
 
-Neunzehn, repariert zu Hause ein Motorrad und kratzt hier Sand aus einem Radkasten, als hinge sein Leben daran.
+19 Jahre. Zu Hause repariert er ein Motorrad, hier kratzt er Sand aus den Radkästen.
+
+**Rufnamen:** Kenji Aoyama [2 2g]; Aoyama [2 2g]; Kenji [2 2g]
+
+**Weiteres:** Neunzehn, repariert zu Hause ein Motorrad und kratzt hier Sand aus einem Radkasten, als hinge sein Leben daran. (Einordnung: JSA/Shindenbutai · junger Senku, 19)
 
 **Leben und Familie:** Junger Senku unter Daichi Mori. Zu Hause ein Motorrad, hier eine Schaufel, eine Planke und ein blutender Finger, den er versteckt, bis Shohei ihn sieht und ihm ein Tuch gibt.
 
@@ -8235,9 +8567,13 @@ Neunzehn, repariert zu Hause ein Motorrad und kratzt hier Sand aus einem Radkast
 
 ## 187. Marta Brenner
 
-**Shinju · Siedlerin, Familie Brenner**
+**Shinju · Siedlerin**
 
-Besteht darauf, ihre Tasche selbst zu halten: Brot, ein Tuch, ein Foto in Plastik und ein Löffel, wichtiger als manche Befehle.
+Sie trägt ihre Tasche selbst: Brot, ein Tuch, ein Foto und ein Löffel sind ihr wichtiger als manche Befehle.
+
+**Rufnamen:** Marta Brenner [2 2g]; Brenner [2 2g]; Marta [2 2g]
+
+**Weiteres:** Besteht darauf, ihre Tasche selbst zu halten: Brot, ein Tuch, ein Foto in Plastik und ein Löffel, wichtiger als manche Befehle. (Einordnung: Shinju · Siedlerin, Familie Brenner)
 
 **Leben und Familie:** Siedlerin im Amami-Tal, Enkel und Schwiegersohn Yusuf bei ihr. Shohei kennt ihre Familie mit Namen und ruft sie beim Vornamen, Yusuf beim vollen, die Kinder bei ihren Spitznamen.
 
@@ -8263,7 +8599,11 @@ Besteht darauf, ihre Tasche selbst zu halten: Brot, ein Tuch, ein Foto in Plasti
 
 **Shinju · krankes Kind**
 
-„Emre“ auf einem Streifen Klebeband in Hanas klarer Schrift, darunter ein Pfeil und die Worte „kleine Schlucke“.
+Ein krankes Kind, um das sich die Ärztin kümmert.
+
+**Rufnamen:** Emre [2 2g]
+
+**Weiteres:** „Emre“ auf einem Streifen Klebeband in Hanas klarer Schrift, darunter ein Pfeil und die Worte „kleine Schlucke“. (Einordnung: Shinju · krankes Kind)
 
 **Leben und Familie:** Krankes Kind, mit seiner Mutter unterwegs zum Wasser, weil er seit gestern kein sauberes Wasser hatte und schlechter wurde. Seine Mutter hielt seine Hand und sah Hana an, nicht die Soldaten, nicht die Flaggen.
 
@@ -8287,9 +8627,13 @@ Besteht darauf, ihre Tasche selbst zu halten: Brot, ein Tuch, ein Foto in Plasti
 
 ## 189. Satoshi Endo
 
-**Shinju · Wartungstechniker, Verkäufer von Knappheit**
+**Shinju · Wartungstechniker**
 
-Kein Yu-Jing-Spion, ein Verkäufer von Knappheit. Er grüßte die Wache nie. Jetzt weiß man, warum.
+Er wartet Anlagen auf Shinju und geht an der Wache vorbei, ohne zu grüßen.
+
+**Rufnamen:** Satoshi Endo [2 2g]; Satoshi [2 2g]; Endo [2 2g]
+
+**Weiteres:** Kein Yu-Jing-Spion, ein Verkäufer von Knappheit. Er grüßte die Wache nie. Jetzt weiß man, warum. (Einordnung: Shinju · Wartungstechniker, Verkäufer von Knappheit)
 
 **Leben und Familie:** Wartungstechniker auf Shinju mit Zugang zu Batterien, Wasserrechnungen, einem zweiten Abzeichen und einem Funkgerät, das tote Drohnen spielte.
 
@@ -8313,9 +8657,13 @@ Kein Yu-Jing-Spion, ein Verkäufer von Knappheit. Er grüßte die Wache nie. Jet
 
 ## 190. Viktor Orlov
 
-**Söldner · erschoss Shohei Iwata**
+**Söldner · Söldner**
 
-Bezahlt über Silas Vane, Befehl: eine Aufnahme erzeugen.
+Ein Mann, der für Geld Aufträge ausführt.
+
+**Rufnamen:** Viktor Orlov [2 2g]; Viktor [2 2g]; Orlov [2 2g]
+
+**Weiteres:** Bezahlt über Silas Vane, Befehl: eine Aufnahme erzeugen. (Einordnung: Söldner · erschoss Shohei Iwata)
 
 **Leben und Familie:** Söldner ohne gesetzte Familie; was von ihm bleibt, ist ein Name, den er erst sagte, als Tanabe schwieg und Akiko ihn ansah und Schweigen unter diesem Blick schwerer wurde als Reden.
 
@@ -8339,9 +8687,13 @@ Bezahlt über Silas Vane, Befehl: eine Aufnahme erzeugen.
 
 ## 191. Silas Vane
 
-**Auftraggeber im Schatten · bezahlte Viktor Orlov**
+**Auftraggeber im Schatten · Auftraggeber**
 
-Verschwindet in Akt 4; Denis sichert seine Zahlungsdaten und übergibt sie an Claire.
+Ein Mann, der lieber im Schatten bleibt und andere bezahlt.
+
+**Rufnamen:** Silas Vane [2 2g]; Silas [2 2g]; Vane [2 2g]
+
+**Weiteres:** Verschwindet in Akt 4; Denis sichert seine Zahlungsdaten und übergibt sie an Claire. (Einordnung: Auftraggeber im Schatten · bezahlte Viktor Orlov)
 
 **Leben und Familie:** Keine gesetzte Familie, kein Auftritt, der ihn erklärt: Silas Vane ist eine Zahlungsdaten-Spur und ein Befehl — eine Aufnahme erzeugen.
 
@@ -8363,9 +8715,13 @@ Verschwindet in Akt 4; Denis sichert seine Zahlungsdaten und übergibt sie an Cl
 
 ## 192. Nina
 
-**Nomads · Tochter von Lucia Ferrer und Bruno Salas, 11**
+**Nomads · Kind, elf Jahre**
 
-Elf, an Bord der *La Vuelta*. Bruno flocht ihr die Haare, während Lucia ihre Gruppe wie Gesichter zählte.
+Tochter von Lucia Ferrer und Bruno Salas, lebt an Bord. Ihr Vater flicht ihr die Haare.
+
+**Rufnamen:** Nina [3 3g]
+
+**Weiteres:** Elf, an Bord der *La Vuelta*. Bruno flocht ihr die Haare, während Lucia ihre Gruppe wie Gesichter zählte. (Einordnung: Nomads · Tochter von Lucia Ferrer und Bruno Salas, 11)
 
 **Leben und Familie:** Tochter von Lucia Ferrer und Bruno Salas, Lucias Ex-Mann in ihrer eigenen Gruppe. Sie schläft zwei Decks tiefer, isst in der Messe und fragt, warum ihre Mutter nachts in der Küche steht.
 
@@ -8389,9 +8745,13 @@ Elf, an Bord der *La Vuelta*. Bruno flocht ihr die Haare, während Lucia ihre Gr
 
 ## 193. Alba
 
-**Nomads · Tochter von Carmen Ruiz, 10**
+**Nomads · Kind, zehn Jahre**
 
-Zehn, an Bord. Ihre Mutter flucht liebevoll über alle Lieutenants der Welt, während Alba ihr die Haare flicht.
+Tochter von Carmen Ruiz, lebt an Bord. Sie flicht ihrer Mutter gern die Haare.
+
+**Rufnamen:** Alba [3 3g]
+
+**Weiteres:** Zehn, an Bord. Ihre Mutter flucht liebevoll über alle Lieutenants der Welt, während Alba ihr die Haare flicht. (Einordnung: Nomads · Tochter von Carmen Ruiz, 10)
 
 **Leben und Familie:** Tochter von Carmen Ruiz, Mobile Brigada mit kaputtem Knie. Alba bringt ihrer Mutter Wasser, wenn sie längst schlafen sollte, und erzählt von Flügeln an einer Rüstung, die es nie geben würde.
 
@@ -8415,9 +8775,13 @@ Zehn, an Bord. Ihre Mutter flucht liebevoll über alle Lieutenants der Welt, wä
 
 ## 194. Sandro Vey
 
-**Nomads · gefeuerter Wartungstechniker, nicht an Bord**
+**Nomads · früherer Wartungstechniker**
 
-Von Mario gefeuert, weil er Routen verkaufte. Er kannte den Code, der nie geändert wurde.
+Er hat auf dem Schiff gearbeitet und wurde entlassen. Er ist nicht mehr an Bord.
+
+**Rufnamen:** Sandro Vey [3 3g]; Sandro [3 3g]; Vey [3 3g]
+
+**Weiteres:** Von Mario gefeuert, weil er Routen verkaufte. Er kannte den Code, der nie geändert wurde. (Einordnung: Nomads · gefeuerter Wartungstechniker, nicht an Bord)
 
 **Leben und Familie:** Gefeuerter Wartungstechniker der *La Vuelta*, nicht mehr an Bord. Was von ihm an Bord blieb: eine Wanze im Wartungsschacht über Elenas Küche und Zeiten, die er an Kholod verkaufte.
 
@@ -8441,9 +8805,13 @@ Von Mario gefeuert, weil er Routen verkaufte. Er kannte den Code, der nie geänd
 
 ## 195. Frau Alvarez
 
-**Nomads · Mutter von Zwillingen, Sektion C**
+**Nomads · Mutter von Zwillingen**
 
-„Ich habe unterschrieben. Schulden weg, Klinik bezahlt, mein Mann begraben, nicht gelagert. Er hat ein Grab.“
+Sie lebt mit ihren Kindern an Bord des Schiffs.
+
+**Rufnamen:** Frau Alvarez [3 3g]
+
+**Weiteres:** „Ich habe unterschrieben. Schulden weg, Klinik bezahlt, mein Mann begraben, nicht gelagert. Er hat ein Grab.“ (Einordnung: Nomads · Mutter von Zwillingen, Sektion C)
 
 **Leben und Familie:** Sektion C, Zwillinge, vier Jahre alt, ein Zwilling auf dem Arm, der andere an ihrem Bein. Ihr Mann ist begraben statt gelagert; die Klinik ist bezahlt; ihre Schulden waren gelöscht — alle.
 
@@ -8467,9 +8835,13 @@ Von Mario gefeuert, weil er Routen verkaufte. Er kannte den Code, der nie geänd
 
 ## 196. Funmi Okafor
 
-**Nomads · Nadias Mutter, Cube und ungehörte Nachricht**
+**Nomads · Nadias Mutter**
 
-„Funmi Okafor. Meine Mutter. Sie liegt in einem Cube, und Tunguska schickt mir jeden Monat eine Rate fürs Weiterliegen, als wäre sie ein Kühlschrank.“
+Nadia Okafor denkt oft an sie.
+
+**Rufnamen:** Funmi Okafor [3 3g]; Funmi [3 3g]
+
+**Weiteres:** „Funmi Okafor. Meine Mutter. Sie liegt in einem Cube, und Tunguska schickt mir jeden Monat eine Rate fürs Weiterliegen, als wäre sie ein Kühlschrank.“ (Einordnung: Nomads · Nadias Mutter, Cube und ungehörte Nachricht)
 
 **Leben und Familie:** Nadias Mutter, tot im Cube. Sie hinterließ eine Sprachnachricht, die Nadia nicht gehört hat — vor dem Cube, vor den Raten, vor der Liste.
 
@@ -8493,9 +8865,13 @@ Von Mario gefeuert, weil er Routen verkaufte. Er kannte den Code, der nie geänd
 
 ## 197. Pavel Orlov
 
-**Gefallen · Anselm Vogt schoss zu schnell, Tochter Mila lebt**
+**Gefallen · Vater einer Tochter**
 
-„Pavel Orlov. Seine Tochter Mila lebt. Ich schreibe ihr nicht. Ich bete für sie. Das ist feige und ehrlich zugleich.“
+Ein Mann, an den Anselm Vogt oft denkt.
+
+**Rufnamen:** Pavel Orlov [3 3g]; Pavel [2 3 3g]; Orlov [3 3g]
+
+**Weiteres:** „Pavel Orlov. Seine Tochter Mila lebt. Ich schreibe ihr nicht. Ich bete für sie. Das ist feige und ehrlich zugleich.“ (Einordnung: Gefallen · Anselm Vogt schoss zu schnell, Tochter Mila lebt)
 
 **Leben und Familie:** Vater von Mila. Mehr Familie ist nicht gesetzt; was bleibt, ist eine Tochter, deren Schulgebühren und Cube-Rechte in Kholods Angebot an Anselm stehen — nicht sein Name, der seiner Tochter.
 
@@ -8519,9 +8895,13 @@ Von Mario gefeuert, weil er Routen verkaufte. Er kannte den Code, der nie geänd
 
 ## 198. Die Juristin
 
-**Tunguska-Audit-Team · Auto-Player Band 3, Mission 4/5**
+**Tunguska-Audit-Team · Prüferin**
 
-„Das ist ein Beweisstück.“ — über die Liste auf dem Tisch, zwischen Suppe und Kerze.
+Sie gehört zu einem Team, das das Schiff überprüft. Für sie ist alles zuerst ein Beweisstück.
+
+**Rufnamen:** Juristin [3 3g]
+
+**Weiteres:** „Das ist ein Beweisstück.“ — über die Liste auf dem Tisch, zwischen Suppe und Kerze. (Einordnung: Tunguska-Audit-Team · Auto-Player Band 3, Mission 4/5)
 
 **Leben und Familie:** Juristin des Tunguska-Audit-Teams, mit Mappe und Berechtigungen an Bord der *La Vuelta*. Ein Name ist für sie in keiner Quelle gesetzt und wird hier nicht erfunden; Kholod gibt Namen, um zu zeigen, dass er auch liest — ihren gibt er nicht.
 
@@ -8545,9 +8925,13 @@ Von Mario gefeuert, weil er Routen verkaufte. Er kannte den Code, der nie geänd
 
 ## 199. Jonas Reber
 
-**Tunguska-Audit-Team · Sicherheit, Auto-Player Band 3, Mission 4/5**
+**Tunguska-Audit-Team · Sicherheitsmann**
 
-Blieb an der Tür stehen und sah sich um, als suche er einen Gerichtssaal und finde eine Messe.
+Er gehört zum Prüfteam. Er sucht einen Gerichtssaal und findet eine Küche voller Menschen.
+
+**Rufnamen:** Jonas Reber [3 3g]; Jonas [3 3g]; Reber [3 3g]
+
+**Weiteres:** Blieb an der Tür stehen und sah sich um, als suche er einen Gerichtssaal und finde eine Messe. (Einordnung: Tunguska-Audit-Team · Sicherheit, Auto-Player Band 3, Mission 4/5)
 
 **Leben und Familie:** Sicherheit im Tunguska-Audit-Team. Familie ist für ihn nicht gesetzt; was gesetzt ist, ist sein Zögern an der Tür, wo Familien, Verletzte und Kinder saßen statt Angeklagter.
 
@@ -8571,9 +8955,13 @@ Blieb an der Tür stehen und sah sich um, als suche er einen Gerichtssaal und fi
 
 ## 200. Piotr Lan
 
-**Tunguska-Audit-Team · Techniker mit Scanner, Auto-Player Band 3, Mission 4/5**
+**Tunguska-Audit-Team · Techniker**
 
-Hielt seine Berechtigung fest, als könne Papier ihn vor Suppe schützen.
+Er gehört zum Prüfteam und trägt ein Suchgerät. Seine Vollmacht hält er fest wie einen Schutzschild.
+
+**Rufnamen:** Piotr Lan [3 3g]; Piotr [3 3g]; Lan [3 3g]
+
+**Weiteres:** Hielt seine Berechtigung fest, als könne Papier ihn vor Suppe schützen. (Einordnung: Tunguska-Audit-Team · Techniker mit Scanner, Auto-Player Band 3, Mission 4/5)
 
 **Leben und Familie:** Techniker mit Scanner im Tunguska-Audit-Team. Familie ist für ihn nicht gesetzt; gesetzt ist der Vogel an Bord, der die Auditoren kommentierte, als wären sie Wetter, während Piotr seine Berechtigung festhielt.
 
@@ -8597,9 +8985,13 @@ Hielt seine Berechtigung fest, als könne Papier ihn vor Suppe schützen.
 
 ## 201. S. Marek
 
-**Tunguska-Audit-Team · Scharfschütze, Warnschuss streifte Nadia**
+**Tunguska-Audit-Team · Scharfschütze**
 
-Waffe gesenkt, sah Anselm an, der Platz gemacht hatte für einen Menschen statt für ein Ziel. Ein voller Vorname ist für ihn nicht gesetzt; im Missionsbuch steht er als S. Marek.
+Er gehört zum Prüfteam. Seinen Vornamen kennt niemand.
+
+**Rufnamen:** S. Marek [3 3g]; Marek [3 3g 5 5a]
+
+**Weiteres:** Waffe gesenkt, sah Anselm an, der Platz gemacht hatte für einen Menschen statt für ein Ziel. Ein voller Vorname ist für ihn nicht gesetzt; im Missionsbuch steht er als S. Marek. (Einordnung: Tunguska-Audit-Team · Scharfschütze, Warnschuss streifte Nadia)
 
 **Leben und Familie:** Scharfschütze des Tunguska-Audit-Teams, auf dem Wartungssteg gegenüber Ruths und Ilyas Positionen. Familie ist für ihn nicht gesetzt.
 

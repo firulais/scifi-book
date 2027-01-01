@@ -132,6 +132,8 @@ def main():
 
     import zaehler
     zaehler.main()
+    import baue_figuren
+    baue_figuren.main()
     print("Web gebaut: docs/")
 
 
