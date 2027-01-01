@@ -97,3 +97,6 @@ Stand 2027-01-01.
 - [x] Claude: Kartenregeln mit N5.3 im Infinity-Wiki verglichen (01.01.2027).
 - [ ] Claude und Rinaldo: `neue_karte.bat`, `neue_karte_all.bat` und die DeepSeek-Texte unter Windows testen.
 - [x] Rinaldo: alles nach den neuen Regeln (01.01.2027).
+
+## Offen seit 2027-01-02
+- KONZEPT-MISSION-FIGURENKARTEN.md: wartet auf Freigabe.

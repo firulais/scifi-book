@@ -168,3 +168,6 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 - Neu: `tools/karten/faehigkeiten.py` mit eigenen Karten für Hackerprogramme, Fireteams, Fähigkeiten und Ausrüstung.
 - 110 Figuren unter Linux erzeugt; keine Karte und keine Detailseite läuft über. Windows und DeepSeek nicht getestet.
 - Fehler behoben: Bei Othae, Thaevis, Ithunor und Othun zeigte der Generator die Keim-Werte; jetzt die ausgewachsene Form.
+
+## 2027-01-02: Konzept Spielkarten auf der Missionsseite
+KONZEPT-MISSION-FIGURENKARTEN.md und Entwurf erstellt. Keine Änderung an der Website.
