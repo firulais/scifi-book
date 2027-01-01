@@ -345,7 +345,7 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 
 ### Noch offen
 
-- Band 5 ALEPH Akt 5 und alle anderen Bände sind noch im alten Stil.
+- Band 5 ALEPH Band 5 ALEPH ist in allen fünf Akten überarbeitet; alle anderen Bücher sind noch im alten Stil.
 - Auswahltexte und Würfelkästen sind noch nicht überarbeitet.
 - Charakterbuch-PDF: Für die Figuren 179 bis 201 fehlen die 23 Freizeitbilder, und die Bilder sind noch nicht in `charakterbuch/CHARAKTERBUCH.md` eingetragen. (Stand 01.01. spät: 179 bis 201 sind eingetragen; jetzt fehlen die Bilder zu den neuen Figuren ab 202.)
 
@@ -369,6 +369,14 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 - Die Kästen „Erklärblock“ („Überspringbar für Kenner“) sind gestrichen. Die nötigen Erklärungen stehen als Sätze im Text.
 - Hinweise auf „Band vier“ und „Akt drei“ sind aus der Erzählung und aus den Figurenreden gestrichen.
 - Die Wunde an Selas Schulter (nur Abschnitt 171) wird in gemeinsamen Abschnitten nicht mehr erwähnt.
+
+### Entscheidungen von Claude bei Akt 5
+
+- Die kursive Punkte-Anleitung im Kopf des Akts und die Zustandsangaben an den Wahlen sind unverändert.
+- Die „Erklärblöcke“ sind gestrichen, die Erklärungen stehen im Text.
+- Die unerklärte Figur „Marta“ (Abschnitte 277 und 280) ist gestrichen.
+- Selas Schulterwunde (nur auf manchen Wegen) wird in gemeinsamen Abschnitten nicht mehr erwähnt.
+- Abschnitt 280: Die vier Enden stehen als vier kurze Absätze untereinander.
 
 ## Arbeitsweise (01.01.2027, von Rinaldo festgelegt)
 

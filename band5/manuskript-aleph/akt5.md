@@ -10,15 +10,17 @@ Wie man liest und würfelt, steht am Anfang von Akt 1.
 
 ## 225
 
-Porto Azul lag im Abendlicht wie eine Postkarte, die jemand mit Blut unterschrieben hatte. Sela Armitage stand auf dem Klinikdach und sah Hafen, Lagerhäuser und die weiße Treppe, auf der gleich eine Gardistin stehen würde, die ihren Namen rief, statt Deckung zu suchen. Sela kannte Mara Voss seit dem fairen Angebot aus Band 4. Faire Angebote waren selten, Menschen, die sie prüften, noch seltener. „SSS-Auftrag“, sagte Milo Ferreira in ihrem Ohr, der Deva-Verbindungsoffizier, der einzige Mensch im Team, der Türen mit einem Lächeln öffnete. „Lizenzhandel sichern, Zeugen schützen, Cube nicht anrühren. ALEPH will einen Vorgang, keine Beute.“
+Sela Armitage stand auf dem Dach der Klinik von Porto Azul. Unter ihr lagen der Hafen, die Lagerhäuser und eine weiße Treppe. Dort würde gleich Mara Voss stehen, die Frau von der Wache. Sela hatte Mara einmal ein faires Angebot gemacht, und Mara hatte es genau geprüft. Das tun nur wenige.
 
-> **Erklärblock — Porto Azul:** *Porto Azul ist Hafen, Klinik und Junes Zimmer, das auf Lina wartet. Hier endet der Lizenzhandel vor Zeugen — oder er gewinnt. Überspringbar für Kenner.*
+Im Keller der Klinik lag Linas Cube in einer **Wiege**. So heißt die Halterung, die ihn sicher hält. Linas Angehörige June wartete dort.
 
-Kian Osei, der Naga-Aufklärer, war schon unsichtbar am Hafen. Prisha Nair, Sophotect, Ärztin und Ingenieurin, prüfte unten die Kliniksysteme und die Verwundeten, in dieser Reihenfolge nur, weil die Systeme lauter klagten. DAK-7 stand neben Sela, eine Kampf-Remote mit eigener Stimme und eigenem Stolz: „Ich mag diesen Ort. Er riecht nach Salz und Entscheidungen.“ Dann fiel der erste Schuss aufs Generatorhaus, und Braga begann seinen Kauf mit Feuer.
+„Unser Auftrag“, sagte Milo, der Vermittler, in Selas Ohr. „Den Handel mit der Lizenz aufhalten, die Zeugen schützen und den Cube nicht anrühren. ALEPH will ein sauberes Verfahren und keine Beute.“
 
-Sela war Posthumane. Sie wusste, was es hieß, in einem Körper aufzuwachen und zu fragen, wem er gehörte. Genau deshalb war sie hier.
+Der Späher Kian war schon unbemerkt am Hafen. Die Ärztin Prisha prüfte unten die Geräte der Klinik und sah nach den Verletzten. Neben Sela stand die Kampfmaschine Dakini. „Ich mag diesen Ort“, sagte Dakini. „Er riecht nach Salz und nach Entscheidungen.“
 
-Sela sah Mara auf der Treppe, June bei der Wiege, Denis am Buch. Vier Namen, ein Hafen, ein Markt. Sie musste entscheiden, was die SSS hier war.
+Dann fiel der erste Schuss auf das Haus mit dem Stromgenerator. Der Händler Braga wollte die Lizenz mit Gewalt.
+
+Sela ist eine Posthumane: ein Mensch, der gestorben war und von ALEPH einen neuen Körper bekommen hat. Sie wusste, wie es ist, aufzuwachen und nicht zu wissen, wem man gehört. Darum war sie hier. Sie musste entscheiden, was ihr Team in diesem Kampf sein sollte.
 
 **[1]** Sela hält mit DAK-7 Dach und Treppe und deckt Maras Stellung, offen und sichtbar. [Zustand: Befehl +1, Alarm +1] → 226
 **[2]** Sela schickt Kian in Bragas Hafennetz: Namen, Boote, Käufer, keine Schüsse. [Zustand: Namen +1, Information +1] → 227
@@ -28,67 +30,97 @@ Sela sah Mara auf der Treppe, June bei der Wiege, Denis am Buch. Vier Namen, ein
 
 ## 226
 
-DAK-7 feuerte, wie andere beteten: präzise, sparsam, ohne Zweifel. Sela hielt die Treppe von oben, Mara von unten, und zwischen ihnen lag ein Hof, den Bragas Leute zweimal zu nehmen versuchten und zweimal mit Namen wieder verließen, weil Sela jeden Verwundeten über Funk meldete, statt ihn als Ziel zu zählen. „Mann an der Mole, Schulter, lebt. Frau am Container, Bein, lebt. Junge mit Gewehr, weint, lebt.“ DAK-7 sagte: „Du meldest sie wie Wetter.“ — „Wetter hat keine Mutter“, sagte Sela. „Die schon.“
+Dakini schoss sparsam und genau. Sela und Dakini sicherten die Treppe von oben, Mara stand unten. Zwischen ihnen lag ein Hof. Bragas Leute versuchten zweimal, ihn zu erobern, und mussten sich zweimal zurückziehen.
 
-Mara unten rief ihren Namen in die Schatten, und Sela verstand zum ersten Mal ganz, warum ALEPH diese Frau beobachtete: Sie machte aus Stellungen Menschen, auch aus feindlichen. Das war ineffizient, gefährlich und das Einzige, was Kriege manchmal davon abhielt, Märkte zu werden. Ein Schuss riss Sela die Schulter auf; der Körper meldete Schmerz wie eine Nachricht aus einem fremden Land. Sie blieb stehen. Posthumane lernten früh, dass ein Körper ein Zuhause war, kein Werkzeug — oder sie lernten es nie und wurden Werkzeuge mit Erinnerungen.
+Sela meldete jeden Verletzten über Funk, auch die Gegner. „Mann an der Mole, an der Schulter getroffen, lebt. Junge mit Gewehr, weint, lebt.“
 
-Als der Hof leer war, sah Mara zu ihr herauf. Kein Gruß, kein Dank. Nur ein Nicken zwischen zwei Frauen, die auf verschiedenen Seiten derselben Tür standen. DAK-7 sagte leise: „Schön. Und teuer.“ Sela nickte. „Immer beides.“
+„Du meldest sie wie das Wetter“, sagte Dakini.
+
+„Das Wetter hat keine Mutter“, sagte Sela. „Diese Leute schon.“
+
+Unten rief Mara ihren eigenen Namen ins Dunkel, damit auch die Gegner wussten, dass dort ein Mensch stand. Jetzt verstand Sela, warum ALEPH diese Frau beobachtete. Mara machte aus Feinden wieder Menschen. Das war gefährlich, aber manchmal verhinderte es das Schlimmste.
+
+Als der Hof leer war, sah Mara zu ihr herauf und nickte. Mehr nicht. „Schön“, sagte Dakini leise. „Und teuer.“ Sela nickte. „Immer beides.“
 
 **[Weiter → 231]**
 
 ## 227
 
-Kian Osei bewegte sich durch den Hafen wie ein Gerücht: Man sah ihn nie, aber danach wusste man Dinge. Er fand die Boote mit falschen Farben, die Käuferliste in einem Netzschuppen, den jungen Rui Tavares, der nur fahren wollte, und den Serverwagen am Ende der Mole, bewacht von Männern, die ihre Namen nicht sagten, weil Braga sie ihnen abgenommen hatte, wie man Waffen abnimmt. Kian nahm sie ihnen nicht. Er gab sie zurück, indem er sie aufschrieb und Sela schickte: Tiago, Rui, Filipe Andrade, der Anwalt. Namen waren der Anfang jeder Rettung und jeder Anklage.
+Kian schlich durch den Hafen. Niemand sah ihn, aber danach wusste das Team viel mehr. Er fand Boote mit falschen Farben, eine Liste der Käufer in einem Schuppen und einen Wagen mit Rechnern am Ende der Mole. Dort standen Bragas Daten.
 
-„Du sammelst Menschen“, sagte Milo über Funk. „ALEPH sammelt Vorgänge.“ — „Vorgänge ohne Namen sind Ware“, sagte Kian, und seine Stimme war so leise, dass das Meer sie fast behielt. Er legte eine Markierung an den Serverwagen, eine zweite an Bragas Boot, eine dritte an die Tür des Schuppens, in dem ein Fischer namens Duarte seine Familie versteckte und trotzdem Kaffee für Fremde kochte, weil Porto Azul so war.
+Kian notierte Namen: Tiago und Rui Tavares, zwei junge Männer, und Filipe Andrade, Bragas Anwalt. Er fand auch einen Fischer namens Duarte, der seine Familie versteckte und trotzdem für Fremde Kaffee kochte.
 
-Als Sela die Liste las, wusste sie, dass Braga nicht nur eine Lizenz verkaufen wollte. Er verkaufte ein System, in dem Rückkehr ein Recht der Reichen und Warten eine Pflicht der Liebenden war. Kian hatte keine Schüsse abgegeben. Er hatte etwas Gefährlicheres getan: Er hatte Zeugen geschaffen.
+„Du sammelst Menschen“, sagte Milo über Funk. „ALEPH sammelt Vorgänge.“
+
+„Vorgänge ohne Namen sind Ware“, sagte Kian leise.
+
+Er markierte den Wagen, Bragas Boot und den Schuppen. Als Sela die Liste las, begriff sie: Braga wollte nicht nur eine Lizenz verkaufen. Wenn er durchkam, würden nur noch Reiche aus dem Speicher zurückkehren. Kian hatte keinen Schuss abgegeben. Er hatte etwas Gefährlicheres getan: Er hatte Beweise geschaffen.
 
 **[Weiter → 231]**
 
 ## 228
 
-Prisha Nair behandelte Menschen und Maschinen mit derselben Zärtlichkeit und derselben Ungeduld. „Frau Duarte, Ihr Herz ist kein Motor, es darf langsam. Herr Okafor, die Krücke ist kein Eingeständnis. Und du, Generator, du stirbst mir jetzt nicht, ich habe dich erst gestern repariert.“ Sela trug Patienten, hielt Lampen, sprach mit einer alten Frau, die ihre Hand nicht losließ und fragte, ob ALEPH auch Seelen speichere. „Wir speichern Erinnerungen“, sagte Sela ehrlich. „Seelen sind Ihr Fachgebiet, Frau Duarte. Ich passe nur auf, dass niemand sie verkauft.“
+Prisha behandelte Menschen und Geräte mit derselben Sorgfalt und derselben Ungeduld. „Frau Duarte, Ihr Herz darf langsam schlagen“, sagte sie. „Und du, Generator, du gehst mir jetzt nicht kaputt.“
 
-Die alte Frau lachte und ließ los. Unten im Keller lag Lina Parks Cube in seiner Wiege, und June stand daneben wie eine Wache ohne Uniform. Prisha prüfte die Wiege, die Werte, den vorbereiteten Körper, und sagte dann den Satz, den Sela von ihr erwartet und gefürchtet hatte: „Technisch ist alles bereit. Menschlich ist nichts bereit, solange niemand sie gefragt hat.“
+Sela trug Patienten und hielt Lampen. Eine alte Frau ließ ihre Hand nicht los. „Speichert ALEPH auch Seelen?“, fragte sie.
 
-Sela sah June an. June sah zurück, ohne Bitte und ohne Vorwurf. „Sie sind Posthumane“, sagte June. „Sie wissen, wie es ist.“ — „Ja“, sagte Sela. „Darum werde ich nicht zulassen, dass man sie weckt wie ein Gerät, das man einschaltet, weil die Rechnung bezahlt ist.“ Prisha nickte und schrieb in die Akte, was keine Akte fassen konnte: *Patientin ist eine Person. Vor Rückkehr fragen.*
+„Wir speichern Erinnerungen“, sagte Sela ehrlich. „Für Seelen sind Sie zuständig. Ich passe nur auf, dass niemand sie verkauft.“
+
+Im Keller lag Linas Cube in der Wiege, und June stand daneben. Prisha prüfte die Werte und den neuen Körper, der für Lina bereitlag. „Technisch ist alles fertig“, sagte sie. „Aber nichts ist richtig, solange niemand Lina gefragt hat.“
+
+June sah Sela an. „Sie sind auch zurückgekommen. Sie wissen, wie das ist.“
+
+„Ja“, sagte Sela. „Darum lasse ich nicht zu, dass man sie einschaltet wie ein Gerät, nur weil jemand bezahlt hat.“
+
+Prisha schrieb in die Akte: *Die Patientin ist eine Person. Vor der Rückkehr fragen.*
 
 **[Weiter → 231]**
 
 ## 229
 
-Milo Ferreira verhandelte in einem Raum, der nach Kaffee und Angst roch, und er tat es mit dem Lächeln eines Mannes, der wusste, dass Höflichkeit eine Waffe war, die keine Hülsen hinterließ. Bragas Anwalt Filipe Andrade legte Klauseln auf den Tisch wie Karten. Pater Anselm Riva legte die Patientenliste daneben. „Meine Mandanten bieten Rechtssicherheit“, sagte Andrade. „Die Kirche bietet Seelsorge“, sagte Anselm. „Und ALEPH“, sagte Milo, „bietet Zeugen. Was hier geschieht, wird gesehen, aufgezeichnet und nicht mehr heimlich verkauft. Das ist kein Angebot, Herr Andrade. Das ist Wetter. Ziehen Sie sich warm an.“
+Milo verhandelte in einem Raum, der nach Kaffee und Angst roch. Bragas Anwalt Filipe Andrade legte Verträge auf den Tisch. Pater Anselm legte die Liste der Patienten daneben.
 
-Sela stand an der Wand und hörte zu, wie Verfahren gegen Markt antrat, langsam, trocken, unaufhaltsam. Sie dachte an Mara, die draußen eine Treppe hielt, und an Lina, die in einer Wiege lag und von all dem nichts wusste — oder alles, je nachdem, was ein Cube träumte. Posthumane träumten. Sela wusste es. Sie hatte in ihren ersten Nächten Namen gerufen, die zu einem früheren Leben gehörten, und gelernt, dass Rückkehr kein Neustart war, sondern ein Wiedersehen mit sich selbst.
+„Meine Auftraggeber bieten Rechtssicherheit“, sagte Andrade.
 
-„Anhörung“, sagte Anselm schließlich. „Die Lebenden werden gehört. Die Gespeicherte wird gefragt. Käufer schweigen.“ Andrade packte seine Karten ein. Milo lächelte. „Sehen Sie, Herr Anwalt? Verfahren. Es schützt sogar Sie — vor Ihrem Mandanten.“
+„Die Kirche kümmert sich um die Menschen“, sagte Anselm.
+
+„Und ALEPH bietet Zeugen“, sagte Milo freundlich. „Was hier geschieht, wird gesehen und aufgezeichnet. Heimlich verkaufen kann das niemand mehr.“
+
+Sela stand an der Wand und hörte zu, wie ein ordentliches Verfahren langsam gegen den Handel gewann. Sie dachte an Lina in der Wiege. Auch Sela hatte nach ihrer Rückkehr Namen aus ihrem früheren Leben gerufen. Zurückkommen war kein Neuanfang, sondern ein Wiedersehen mit sich selbst.
+
+„Es wird eine Anhörung geben“, sagte Anselm schließlich. „Die Lebenden werden gehört, Lina wird gefragt, und die Käufer schweigen.“
+
+Andrade packte seine Papiere ein. „Sehen Sie, Herr Anwalt“, sagte Milo, „ein Verfahren schützt sogar Sie vor Ihrem Auftraggeber.“
 
 **[Weiter → 231]**
 
 ## 230
 
-Braga bot ALEPH, was er allen bot: eine Abkürzung mit sauberem Gewissen. „Die SSS bekommt die Käuferliste, die Stiftung bekommt die Lizenz, Lina Park wacht auf, und Ihre Posthumane — verzeihen Sie, Sie selbst — bekommen einen Präzedenzfall, der ALEPHs Rückkehrprogramm stärkt. Alle gewinnen, Sela. Sie müssen nur wegsehen, während meine Leute eine Stunde lang kopieren, was ohnehin nur Daten sind.“ Er sagte *nur Daten*, und in diesem Moment wusste Sela, dass er nie in einem fremden Körper aufgewacht war und gefragt hatte, wer er noch war.
+Braga meldete sich selbst bei Sela. Er bot ihr eine Abkürzung an. „Ihre Einheit bekommt die Liste der Käufer“, sagte er. „Die Stiftung bekommt die Lizenz, und Lina Park wacht auf. Sie müssen nur eine Stunde wegsehen, während meine Leute Daten kopieren. Es sind ja nur Daten.“
 
-„Daten“, wiederholte sie. „Lina Park lacht, wenn June müde ist. Sie ist stur, sie hat Angst vor engen Räumen, sie hat June versprochen, nur zurückzukommen, wenn sie noch sie selbst sein darf. Welche Spalte davon kopieren Ihre Leute in einer Stunde?“ Braga lächelte wie ein Mann, der eine Predigt hört und an den Preis der Kerzen denkt. „Sie sind sentimental für eine Maschine.“ — „Ich bin Posthumane“, sagte Sela. „Sentimental ist mein Dienstgrad.“
+Sela wusste sofort: Dieser Mann war nie in einem fremden Körper aufgewacht.
 
-Denis zeichnete von der Klinik aus alles auf, das wusste Braga nicht, und Milo, der es wusste, lächelte in seinem Ohr. „Angebot abgelehnt“, sagte Sela. „Aber danke für die Aufzeichnung. Zeugen sind so wichtig in Porto Azul.“ Der Kanal schloss sich, und draußen begannen wieder die Schüsse.
+„Nur Daten?“, sagte sie. „Lina Park lacht, wenn June müde ist. Sie ist stur. Sie hat Angst vor engen Räumen. Sie hat June versprochen, nur zurückzukommen, wenn sie noch sie selbst sein darf. Was davon kopieren Ihre Leute in einer Stunde?“
+
+„Für eine Maschine sind Sie sehr gefühlvoll“, sagte Braga.
+
+„Ich bin keine Maschine“, sagte Sela.
+
+Denis hatte von der Klinik aus alles aufgezeichnet. Das wusste Braga nicht. „Angebot abgelehnt“, sagte Sela. „Aber danke für die Aufnahme.“ Dann begannen draußen wieder die Schüsse.
 
 **[Weiter → 231]**
 
 ## 231
 
-Der erste Angriff war gebrochen, aber Porto Azul atmete noch nicht. Rauch hing über der Mole, die Klinik summte im Notstrom, und Braga zog seine Leute in die Lagerhäuser zurück, wo Käufer, Boote und Serverwagen warteten wie eine zweite, leisere Armee.
+Der erste Angriff war abgewehrt. Rauch hing über dem Hafen, und die Klinik lief mit Notstrom. Braga zog seine Leute in die Lagerhäuser zurück. Dort warteten Käufer, Boote und der Wagen mit den Rechnern.
 
-Sela stand auf dem Klinikdach und hörte vier Stimmen: Kian im Hafen, unsichtbar und überall. Prisha in der Klinik, die Menschen und Maschinen reparierte. Milo im Verhandlungsraum, der Höflichkeit als Waffe benutzte. DAK-7 neben ihr, Sensoren auf die Treppe gerichtet, wo Mara stand und ihren Namen in die Schatten rief.
+Sela hörte ihr Team über Funk. „Braga wird wiederkommen“, sagte Milo. „Nicht nur mit Waffen, sondern mit Papier. In seinen Verträgen steht eine Stiftung, die Lina bekommt, wenn Mara stirbt oder nicht mehr gehorcht.“
 
-„Braga wird wieder kommen“, sagte Milo. „Nicht mit mehr Feuer. Mit mehr Papier. Käufer, Klauseln, eine Stiftung, die Lina als Rückfall bekommt, wenn Mara fällt.“
+„Dann brauchen wir Zeugen, bevor er Papier braucht“, sagte Sela. „Namen, Aufnahmen, June und das Notizbuch von Denis.“
 
-„Dann brauchen wir Zeugen, bevor er Papier braucht“, sagte Sela. „Namen, Aufnahmen, June, Denis' Buch. Und eine Entscheidung, was wir sind: Vorgang, Angebot, Befehl — oder Menschen, die eine Tür bewachen, ohne sie zu besitzen.“
+Der neue Körper, in den ein Cube zurückkehrt, heißt **Lhost**. Er lag bereit. Aber bereit hieß noch nicht, dass Lina das wollte.
 
-> **Erklärblock — Lhost und Cube-Wiege:** *Ein Lhost ist der neue Körper, in den ein Cube zurückkehrt. Die Wiege hält den Cube sicher, bis die gespeicherte Person gefragt wurde. Technisch bereit heißt nicht menschlich bereit. Überspringbar für Kenner.*
-
-Unten stand June bei der Wiege. Oben hielt Mara die Treppe. Dazwischen lag Sela, Posthumane, SSS, Zeugin — und die Frage, wem eine Rückkehr gehörte.
+Unten stand June bei der Wiege. Oben hielt Mara die Treppe. Sela musste entscheiden, wem eine Rückkehr gehört, und wo sie selbst jetzt gebraucht wurde.
 
 **[1]** Sela hält Dach und Treppe mit DAK-7, offen und sichtbar [Zustand: Befehl +1, Alarm +1] → 232
 **[2]** Sela schickt Kian tiefer in Bragas Hafennetz [Zustand: Namen +1, Information +1] → 233
@@ -98,103 +130,95 @@ Unten stand June bei der Wiege. Oben hielt Mara die Treppe. Dazwischen lag Sela,
 
 ## 232
 
-DAK-7 feuerte, wie andere beteten: präzise, sparsam, ohne Zweifel. Sela hielt die Treppe von oben, Mara von unten, und zwischen ihnen lag ein Hof, den Bragas Leute ein zweites Mal zu nehmen versuchten, diesmal durch die Lagerhäuser, mit Rauch und Namen, die Sela über Funk meldete, statt sie als Ziele zu zählen.
+Dakini schoss sparsam und genau. Bragas Leute versuchten es noch einmal, diesmal durch die Lagerhäuser und im Schutz von Rauch. Sela und Dakini hielten die Treppe von oben, Mara von unten.
 
-„Mann am Container, Bein, lebt. Frau an der Mole, Schulter, lebt. Junge mit Gewehr, weint, lebt und heißt Tiago.“
+Sela meldete wieder jeden Verletzten. „Mann am Container, ins Bein getroffen, lebt. Junge mit Gewehr, weint, lebt und heißt Tiago.“
 
-DAK-7 sagte: „Du meldest sie wie Wetter.“
+„Du meldest sie wie das Wetter“, sagte Dakini.
 
-„Wetter hat keine Mutter“, sagte Sela. „Die schon.“
+„Das Wetter hat keine Mutter“, sagte Sela. „Diese Leute schon.“
 
-Ein Schuss riss ihr die Schulter auf, der Körper meldete Schmerz wie eine Nachricht aus einem fremden Land. Sie blieb stehen. Posthumane lernten früh, dass ein Körper ein Zuhause war, kein Werkzeug — oder sie lernten es nie und wurden Werkzeuge mit Erinnerungen.
+Als der Hof leer war, sah Mara zu ihr herauf und nickte. Zwei Frauen auf verschiedenen Seiten derselben Tür.
 
-Als der Hof leer war, sah Mara zu ihr herauf. Kein Gruß, kein Dank. Nur ein Nicken zwischen zwei Frauen, die auf verschiedenen Seiten derselben Tür standen.
+„Schön“, sagte Dakini. „Und teuer.“
 
-DAK-7 sagte leise: „Schön. Und teuer.“
-
-Sela nickte. „Immer beides. Und jetzt die Namen, bevor Braga sie zu Posten macht.“
+„Immer beides“, sagte Sela. „Und jetzt die Namen aufschreiben, bevor Braga aus diesen Leuten bloße Nummern macht.“
 
 **[Weiter → 237]**
 
 ## 233
 
-Kian Osei bewegte sich durch den Hafen wie ein Gerücht: Man sah ihn nie, aber danach wusste man Dinge. Er fand die zweite Käuferliste in einem Netzschuppen, die Boote mit falschen Farben, den jungen Rui Tavares, der nur fahren wollte, und den Serverwagen am Ende der Mole.
+Kian durchsuchte den Hafen ein zweites Mal. In einem Schuppen fand er noch eine Liste der Käufer. Er sah die Boote mit den falschen Farben und den Wagen mit den Rechnern.
 
-„Tiago, Rui, Filipe Andrade, der Anwalt“, meldete er. „Und ein Fischer namens Duarte, der seine Familie versteckt und trotzdem Kaffee für Fremde kocht, weil Porto Azul so ist.“
+„Tiago, Rui Tavares und der Anwalt Filipe Andrade“, meldete er. „Und der Fischer Duarte, der seine Familie versteckt und trotzdem Kaffee kocht.“
 
-„Du sammelst Menschen“, sagte Milo über Funk. „ALEPH sammelt Vorgänge.“
+„Du sammelst Menschen“, sagte Milo.
 
-„Vorgänge ohne Namen sind Ware“, sagte Kian, so leise, dass das Meer es fast behielt.
+„Ohne Namen wäre alles nur Ware“, sagte Kian.
 
-Sela las die Liste und wusste: Braga verkaufte nicht nur eine Lizenz. Er verkaufte ein System, in dem Rückkehr ein Recht der Reichen und Warten eine Pflicht der Liebenden war. Kian hatte keine Schüsse abgegeben. Er hatte Zeugen geschaffen, und Zeugen waren in Porto Azul gefährlicher als Gewehre.
+Sela las die Liste. Braga verkaufte mehr als eine Lizenz. Er wollte, dass Rückkehr nur noch etwas für Reiche ist und dass Liebende ewig warten müssen. Kian hatte keinen Schuss abgegeben, aber Zeugen geschaffen. In Porto Azul waren Zeugen gefährlicher als Gewehre.
 
-„Markiere alles“, sagte Sela. „Boote, Server, Schuppen, Käufer. Wenn Braga löscht, löscht er vor Publikum.“
+„Markiere alles“, sagte Sela. „Wenn Braga etwas löscht, dann vor Publikum.“
 
 **[Weiter → 237]**
 
 ## 234
 
-Prisha Nair behandelte Menschen und Maschinen mit derselben Zärtlichkeit und derselben Ungeduld. „Frau Duarte, Ihr Herz ist kein Motor, es darf langsam. Herr Okafor, die Krücke ist kein Eingeständnis. Und du, Generator, du stirbst mir jetzt nicht, ich habe dich erst gestern repariert.“
+Prisha kümmerte sich um Patienten und Geräte. „Herr Okafor, eine Krücke ist keine Schande“, sagte sie. „Und du, Generator, hältst durch.“
 
-Sela trug Patienten, hielt Lampen, sprach mit einer alten Frau, die ihre Hand nicht losließ und fragte, ob ALEPH auch Seelen speichere.
+Sela trug Patienten und hielt Lampen. Eine alte Frau fragte, ob ALEPH auch Seelen speichere. „Wir speichern Erinnerungen“, sagte Sela. „Für Seelen sind Sie zuständig. Ich passe nur auf, dass niemand sie verkauft.“
 
-„Wir speichern Erinnerungen“, sagte Sela ehrlich. „Seelen sind Ihr Fachgebiet, Frau Duarte. Ich passe nur auf, dass niemand sie verkauft.“
+Im Keller stand June neben Linas Wiege. Prisha prüfte die Werte und den neuen Körper. „Technisch ist alles bereit“, sagte sie. „Aber nichts ist richtig, solange niemand Lina gefragt hat.“
 
-Unten im Keller lag Lina Parks Cube in seiner Wiege, und June stand daneben wie eine Wache ohne Uniform. Prisha prüfte Werte, Körper, Übertragung und sagte den Satz, den Sela erwartet und gefürchtet hatte: „Technisch ist alles bereit. Menschlich ist nichts bereit, solange niemand sie gefragt hat.“
+„Sie sind auch zurückgekommen“, sagte June zu Sela. „Sie wissen, wie das ist.“
 
-June sah Sela an. „Sie sind Posthumane. Sie wissen, wie es ist.“
+„Ja. Darum lasse ich nicht zu, dass man sie einschaltet wie ein Gerät, nur weil eine Rechnung bezahlt ist.“
 
-„Ja“, sagte Sela. „Darum werde ich nicht zulassen, dass man sie weckt wie ein Gerät, das man einschaltet, weil die Rechnung bezahlt ist.“
-
-Prisha schrieb in die Akte: *Patientin ist eine Person. Vor Rückkehr fragen.*
+Prisha schrieb in die Akte: *Die Patientin ist eine Person. Vor der Rückkehr fragen.*
 
 **[Weiter → 237]**
 
 ## 235
 
-Milo Ferreira verhandelte in einem Raum, der nach Kaffee und Angst roch, mit dem Lächeln eines Mannes, der wusste, dass Höflichkeit eine Waffe war, die keine Hülsen hinterließ. Bragas Anwalt Filipe Andrade legte Klauseln auf den Tisch wie Karten. Pater Anselm Riva legte die Patientenliste daneben.
+Milo verhandelte wieder freundlich und unnachgiebig. Bragas Anwalt legte Verträge auf den Tisch, Pater Anselm die Liste der Patienten.
 
-„Meine Mandanten bieten Rechtssicherheit“, sagte Andrade.
+„Meine Auftraggeber bieten Rechtssicherheit“, sagte Andrade.
 
-„Die Kirche bietet Seelsorge“, sagte Anselm.
+„Die Kirche kümmert sich um die Menschen“, sagte Anselm.
 
-„Und ALEPH“, sagte Milo, „bietet Zeugen. Was hier geschieht, wird gesehen, aufgezeichnet und nicht mehr heimlich verkauft. Das ist kein Angebot, Herr Andrade. Das ist Wetter. Ziehen Sie sich warm an.“
+„Und ALEPH bietet Zeugen“, sagte Milo. „Alles hier wird aufgezeichnet. Heimlich verkaufen geht nicht mehr.“
 
-Sela stand an der Wand und hörte zu, wie Verfahren gegen Markt antrat, langsam, trocken, unaufhaltsam. Sie dachte an Mara auf der Treppe und an Lina in der Wiege, die von all dem nichts wusste — oder alles, je nachdem, was ein Cube träumte.
+Sela stand an der Wand. Ein ordentliches Verfahren ist langsam und trocken, aber schwer aufzuhalten. Sie dachte an Mara auf der Treppe und an Lina in der Wiege, die von all dem nichts wusste.
 
-„Anhörung“, sagte Anselm schließlich. „Die Lebenden werden gehört. Die Gespeicherte wird gefragt. Käufer schweigen.“
+„Es wird eine Anhörung geben“, sagte Anselm. „Die Lebenden werden gehört, die Gespeicherte wird gefragt, und die Käufer schweigen.“
 
-Andrade packte seine Karten ein. Milo lächelte. „Sehen Sie, Herr Anwalt? Verfahren. Es schützt sogar Sie — vor Ihrem Mandanten.“
+Andrade packte seine Papiere ein. „Sehen Sie“, sagte Milo, „ein Verfahren schützt sogar Sie vor Ihrem Auftraggeber.“
 
 **[Weiter → 237]**
 
 ## 236
 
-Braga bot ALEPH, was er allen bot: eine Abkürzung mit sauberem Gewissen. „Die SSS bekommt die Käuferliste, die Stiftung bekommt die Lizenz, Lina Park wacht auf, und Sie bekommen einen Präzedenzfall, der ALEPHs Rückkehrprogramm stärkt. Alle gewinnen, Sela. Sie müssen nur wegsehen, während meine Leute eine Stunde lang kopieren, was ohnehin nur Daten sind.“
+Braga bot Sela eine Abkürzung an. „Ihre Einheit bekommt die Liste der Käufer“, sagte er. „Lina Park wacht auf, und ALEPH kann zeigen, wie gut sein Programm für die Rückkehr ist. Sie müssen nur eine Stunde wegsehen, während meine Leute kopieren. Es sind ja nur Daten.“
 
-Er sagte *nur Daten*, und Sela wusste, dass er nie in einem fremden Körper aufgewacht war und gefragt hatte, wer er noch war.
+„Nur Daten?“, sagte Sela. „Lina Park lacht, wenn June müde ist. Sie ist stur. Sie hat Angst vor engen Räumen. Sie will nur zurückkommen, wenn sie noch sie selbst sein darf. Was davon kopieren Ihre Leute?“
 
-„Daten“, wiederholte sie. „Lina Park lacht, wenn June müde ist. Sie ist stur, sie hat Angst vor engen Räumen, sie hat June versprochen, nur zurückzukommen, wenn sie noch sie selbst sein darf. Welche Spalte davon kopieren Ihre Leute in einer Stunde?“
+„Für eine Maschine sind Sie sehr gefühlvoll.“
 
-„Sie sind sentimental für eine Maschine.“
+„Ich bin ein Mensch mit einem neuen Körper“, sagte Sela. „Und gefühlvoll gehört bei mir zum Dienst.“
 
-„Ich bin Posthumane“, sagte Sela. „Sentimental ist mein Dienstgrad.“
-
-Denis zeichnete alles auf, Milo lächelte in ihrem Ohr. „Angebot abgelehnt“, sagte Sela. „Aber danke für die Aufzeichnung. Zeugen sind so wichtig in Porto Azul.“
-
-Der Kanal schloss sich, und draußen begannen wieder die Schüsse.
+Denis hatte alles aufgezeichnet. „Angebot abgelehnt“, sagte Sela. „Aber danke für die Aufnahme. Zeugen sind in Porto Azul sehr wichtig.“ Draußen fielen wieder Schüsse.
 
 **[Weiter → 237]**
 
 ## 237
 
-Die zweite Welle kam nicht mit Gewehren, sondern mit Booten, Anwälten und einem Serverwagen, der heiß und summend am Ende der Mole stand. Braga wollte löschen, kopieren, verkaufen — alles, was man mit einer Lizenz tun konnte, wenn man sie für Ware hielt.
+Die zweite Welle kam nicht nur mit Gewehren. Sie kam mit Booten, mit Anwälten und mit dem Wagen voller Rechner am Ende der Mole. Braga wollte die Lizenz kopieren, löschen und verkaufen.
 
-Sela sammelte ihr Team auf dem Klinikdach: Kian unsichtbar im Hafen, Prisha müde und klar, Milo mit Kaffee und Formularen, DAK-7 still wie eine Statue mit Meinung. Unten hielt Mara die Treppe, June stand bei der Wiege, Denis saß am Terminal und schrieb Namen in ein Papierbuch, weil Papier nicht log, wenn der Strom ausfiel.
+Sela rief ihr Team auf das Dach. Denis saß unten an einem Rechner und schrieb die Namen zusätzlich in sein Notizbuch, denn Papier bleibt auch ohne Strom lesbar.
 
-„Der Generator wird fallen“, sagte Prisha. „Nicht heute Nacht vielleicht, aber bald. Dann wird die Klinik rot und still, und Denis muss in den Lizenzserver, bevor Braga ihn löscht.“
+„Der Generator wird bald ausfallen“, sagte Prisha. „Dann wird es in der Klinik dunkel. Vorher muss alles vorbereitet sein, damit Denis in den Rechner mit den Lizenzen kommt, bevor Braga alles löscht.“
 
-„Dann bereiten wir die Spiegelung vor“, sagte Sela. „Klauseln, Käuferliste, Stiftung, Rückfall an Braga. Alles, was Lina zur Ware macht, wird Zeuge gegen den Markt.“
+„Dann bereiten wir eine Kopie vor“, sagte Sela. „Verträge, Käuferliste, Stiftung. Alles, was Lina zur Ware macht, soll als Beweis gegen den Handel dienen.“
 
 ```wurf
 Frage: Ist die Kopie der Klauseln bereit, bevor der Strom ausfällt?
@@ -208,9 +232,9 @@ Eintrag geschafft: Info+1
 Eintrag nicht geschafft: Zeit-1
 ```
 
-Milo sah sie an. „Und wenn die Zentrale fragt, warum die SSS Zeugen statt Beute sammelt?“
+Milo sah sie an. „Und wenn die Zentrale fragt, warum wir Beweise sammeln statt Beute?“
 
-„Dann antworten wir mit Namen“, sagte Sela. „Lina. June. Denis. Mara. Das ist unser Vorgang.“
+„Dann antworten wir mit Namen“, sagte Sela. „Lina, June, Denis und Mara.“
 
 **[1]** Sela sichert mit DAK-7 Mole und Serverwagen [Zustand: Befehl +1, Alarm +1] → 238
 **[2]** Sela lässt Kian Käufer und Boote beim Namen sichern [Zustand: Namen +1, Information +1] → 239
@@ -220,95 +244,91 @@ Milo sah sie an. „Und wenn die Zentrale fragt, warum die SSS Zeugen statt Beut
 
 ## 238
 
-Der Zugriff auf die Mole war kurz, laut und hässlich, wie Zugriffe sind, wenn ein Markt sich wehrt. Kian führte durch Schatten, DAK-7 deckte von oben, Vera und Mara kamen über die Boote, und Sela ging in der Mitte, sichtbar, damit Bragas Leute ein Ziel hatten, das zurückschoss, statt Fischerhäuser zu treffen.
+Der Angriff auf die Mole war kurz, laut und hässlich. Kian führte durch die Schatten, Dakini deckte von oben, Vera und Mara kamen über die Boote. Sela ging in der Mitte und ließ sich sehen, damit Bragas Leute auf sie achteten und nicht auf die Häuser der Fischer.
 
-Ein junger Mann fiel verwundet, rief seinen Namen, bevor Anselm ihn verband: Tiago. „Ich wollte nur fahren“, weinte er. „Alle wollen hier nur fahren.“
+Ein junger Mann wurde verletzt. „Ich heiße Tiago“, weinte er. „Ich wollte nur das Boot fahren.“
 
-Sela kniete neben ihm, während Prisha seine Schulter versorgte. „Dann fährst du als Zeuge nach Hause, Tiago. Nicht als Posten.“
+Sela kniete sich neben ihn, während Prisha seine Schulter versorgte. „Dann kommst du als Zeuge nach Hause“, sagte sie, „und nicht als Gefangener ohne Namen.“
 
-Der Serverwagen fiel, heiß und summend, mit Klauseln, Löschbefehlen und Käuferliste. DAK-7 meldete: „Keine Toten. Drei Verwundete, alle mit Namen.“
+Dann hatten sie den Wagen mit den Rechnern. Darin waren die Verträge, die Befehle zum Löschen und die Liste der Käufer. „Keine Toten“, meldete Dakini. „Drei Verletzte, alle mit Namen.“
 
-Milo sagte über Funk: „Befehl ausgeführt, Sela. Jetzt muss er nur noch richtig gewesen sein.“
+„Befehl ausgeführt“, sagte Milo. „Jetzt muss er nur noch richtig gewesen sein.“
 
-„Das entscheidet nicht der Befehl“, sagte sie. „Das entscheidet, was wir mit den Namen tun.“
-
-Unten wartete June, oben stand Mara, und Porto Azul atmete wieder, salzig und schuldig und schön.
+„Das entscheidet sich damit, was wir mit den Namen tun“, sagte Sela.
 
 **[Weiter → 243]**
 
 ## 239
 
-Kian schickte Namen, bis Selas Monitor wie ein Hafenregister aussah: Tiago, Rui Tavares, Filipe Andrade, Duarte der Fischer, Frau Duarte mit dem langsamen Herzen, Herr Okafor mit der Krücke, Käufer aus drei Städten, die Rückkehr für ein Recht der Reichen hielten.
+Kian schickte Namen, bis Selas Bildschirm voll war: Tiago, Rui Tavares, Filipe Andrade, der Fischer Duarte, seine Frau mit dem schwachen Herzen, Herr Okafor mit der Krücke und Käufer aus drei Städten.
 
-„Jeder Name ist ein Zeuge oder ein Angeklagter“, sagte Kian. „Manchmal beides. Porto Azul ist ehrlich so.“
+„Jeder ist ein Zeuge oder ein Angeklagter“, sagte Kian. „Manche sind beides.“
 
-Sela speicherte alles dort, wo ALEPH Vorgänge sammelte, und noch einmal dort, wo sie Menschen behielt. Milo protokollierte, Denis schrieb in sein Papierbuch, Prisha versiegelte die Wiege gegen jeden Zugriff, der nicht June oder Lina selbst war.
+Sela speicherte alles zweimal: einmal für die Akten von ALEPH und einmal für sich selbst. Milo schrieb ein Protokoll, Denis schrieb in sein Notizbuch, und Prisha sicherte die Wiege, sodass nur June oder Lina selbst etwas daran ändern konnten.
 
-„Braga verkauft ein System“, sagte Sela. „Wir machen es sichtbar. Käufer, Klauseln, Stiftung, Rückfall. Wenn der Generator fällt, fallen seine Spuren nicht mit.“
+„Wir machen Bragas Geschäft sichtbar“, sagte Sela. „Dann verschwinden seine Spuren nicht, wenn der Strom ausfällt.“
 
-DAK-7 sagte vom Dach: „Ich mag Listen. Sie bedeuten, dass wir noch wissen, wen wir nicht verlieren dürfen.“
-
-„Dann verliere keinen“, sagte Sela. „Weder Patienten noch Feinde noch Lina. Namen bleiben.“
+„Ich mag Listen“, sagte Dakini vom Dach. „Sie zeigen, dass wir noch wissen, wen wir nicht verlieren dürfen.“
 
 **[Weiter → 243]**
 
 ## 240
 
-Sela blieb im Keller bei June und der Wiege, während draußen Boote ablegten und Anwälte Karten packten. Es war die untypischste Entscheidung für eine SSS-Anführerin und die einzige, die sich wie Anstand anfühlte.
+Sela blieb im Keller bei June und der Wiege. Draußen legten Boote ab. Für eine Anführerin ihrer Einheit war das eine ungewöhnliche Entscheidung. Es fühlte sich richtig an.
 
 „Sie jagen Braga nicht“, sagte June.
 
-„Ich jage Zeugen“, sagte Sela. „Braga kommt zu uns, weil Lina hier ist. Und Lina ist hier, weil Sie warten. Ich bleibe, wo der Name ist.“
+„Ich bleibe bei dem, um den es geht“, sagte Sela. „Braga will hierher, weil Lina hier ist.“
 
-Prisha prüfte die Wiege, die Werte, den vorbereiteten Körper. „Technisch bereit. Menschlich erst, wenn sie gefragt wurde.“
+Prisha prüfte die Wiege. „Technisch ist alles bereit. Wirklich bereit ist es erst, wenn man sie gefragt hat.“
 
-June legte die Hand an die Wiege, nicht besitzend, nur anwesend. „Sie hat Angst vor engen Räumen. Sie lacht, wenn ich müde bin. Sie ist stur. Schreiben Sie das in Ihre Akte, Sela, damit ALEPH weiß, wen es nicht besitzt.“
+June legte die Hand an die Wiege. „Sie hat Angst vor engen Räumen. Sie lacht, wenn ich müde bin. Sie ist stur. Schreiben Sie das in Ihre Akte, damit ALEPH weiß, wen es nicht besitzt.“
 
-Sela schrieb es, Wort für Wort, in den Teil der Akte, den Milo später Fragen nennen würde. „Lina Park. Geliebt, stur, frei zu entscheiden. Nicht Ware, nicht Vorgang, nicht Präzedenzfall.“
+Sela schrieb es Wort für Wort auf: *Lina Park. Geliebt, stur, frei zu entscheiden. Keine Ware.*
 
-June nickte. „Dann bleiben Sie. Als Zeugin. Nicht als Käuferin.“
+June nickte. „Dann bleiben Sie. Als Zeugin und nicht als Käuferin.“
 
 **[Weiter → 243]**
 
 ## 241
 
-Anselm führte die Anhörung im Klinikkeller, bevor der Generator fallen konnte: Milo protokollierte für die SSS, Prisha wachte über die Wiege, June sprach, wie nur jemand spricht, der zu lange gewartet hat, um noch zu lügen.
+Pater Anselm begann die Anhörung im Keller der Klinik, bevor der Strom ausfiel. Milo schrieb mit, Prisha wachte über die Wiege, und June sprach.
 
-„Sie ist kein Grundstück“, sagte June. „Sie ist meine Frau. Und wenn sie Nein sagt, ist es Nein, auch wenn es mich umbringt.“
+„Sie ist kein Grundstück“, sagte June. „Sie ist meine Frau. Wenn sie Nein sagt, ist es Nein, auch wenn es mich umbringt.“
 
-Bragas Anwalt Filipe Andrade versuchte, Klauseln gegen Sätze zu stellen, und verlor, weil Sätze hier Namen trugen und Klauseln nur Nummern. Sela stand als Zeugin an der Wand und dachte an ihre eigene Rückkehr, an die Fragen, die man ihr gestellt hatte, und an die eine, die fehlte.
+Bragas Anwalt hielt seine Verträge dagegen. Er verlor, denn in Junes Sätzen kamen Menschen vor und in seinen Verträgen nur Nummern.
 
-„Gehört werden die Lebenden“, sagte Anselm. „Gefragt wird die Gespeicherte. Käufer schweigen.“
+Sela stand als Zeugin an der Wand. Sie dachte an ihre eigene Rückkehr und an die eine Frage, die man ihr damals nicht gestellt hatte.
 
-Milo schrieb es auf, Denis schrieb es in sein Papierbuch, Sela speicherte es dort, wo ALEPH nicht hinsah.
+„Die Lebenden werden gehört“, sagte Anselm. „Die Gespeicherte wird gefragt. Die Käufer schweigen.“
 
-Draußen fiel der erste Schuss aufs Generatorhaus. Die Anhörung war vorbei. Die Klauseln warteten im Server wie eine Wunde, die man öffnen musste, bevor Braga sie schloss.
+Draußen fiel ein Schuss auf das Haus mit dem Generator. Die Anhörung wurde unterbrochen. Die Verträge lagen noch auf Bragas Rechnern. Man musste sie öffnen, bevor er sie löschte.
 
 **[Weiter → 243]**
 
 ## 242
 
-Das ALEPH-Angebot war fair, und genau darin lag seine Gefahr: Schutz für Cube und Lizenz, sicherer Körper, Anhörung, Ethikrat, kein Braga — gegen Aufsicht, Daten, Präzedenzfall.
+Sela ließ Milo ein Angebot von ALEPH vortragen. ALEPH wollte den Cube und die Lizenz schützen, für einen sicheren Körper sorgen und Braga fernhalten. Dafür verlangte ALEPH die Aufsicht über Lina und ihre Daten. Außerdem wollte es diesen Fall als Vorbild für künftige Rückkehrer nutzen.
 
-Milo trug es vor, June hörte zu, die Hände gefaltet, damit sie nicht zitterten. Mara stand an der Tür und sagte nichts, was bei ihr hieß, dass sie alles dachte.
+June hörte mit gefalteten Händen zu. Mara stand schweigend an der Tür.
 
 „Und wenn Lina Nein sagt?“, fragte June.
 
-Milo zögerte eine Sekunde zu lang. Sela antwortete: „Dann ist es Nein. Auch gegenüber ALEPH. Auch gegenüber mir.“
+Milo zögerte etwas zu lang. „Dann ist es Nein“, sagte Sela. „Auch zu ALEPH. Auch zu mir.“ Sie sah Milo an, bis er nickte.
 
-Prisha sagte leise: „Sicherheit gegen Aufsicht. Das ist der Preis jeder Rettung, die eine Institution anbietet. Man muss ihn kennen, bevor man ihn zahlt.“
+„Sicherheit gegen Aufsicht“, sagte Prisha leise. „Diesen Preis verlangt jede große Stelle, die retten will. Man muss ihn kennen, bevor man ihn zahlt.“
 
-Sela sah Milo an, bis er nickte. Der Nick war ein Versprechen, das in keinem Protokoll stand und deshalb galt.
-
-Braga verlor in dieser Stunde die Erzählung, dass es keine Alternative zu ihm gebe. Aber ALEPHs Alternative war eine eigene Kette, gepolstert und gut beleuchtet. Ob Lina sie tragen wollte, durfte nur Lina entscheiden.
+Jetzt konnte Braga nicht mehr behaupten, dass nur er helfen könne. Aber auch ALEPHs Angebot hatte Fesseln. Ob Lina sie tragen wollte, durfte nur Lina entscheiden.
 
 **[Weiter → 243]**
 
 ## 243
 
-Als der Generator fiel, wurde die Klinik rot und still, und Denis Adeyemis Stimme kam über Funk, dünn vor Schmerz, hell vor Triumph: Er war im Lizenzserver. Die Klauseln lagen offen wie eine Wunde: Linas Lizenz war handelbar, verknüpft mit Mara Voss' Dienst, und bei Maras Tod, Kündigung oder Ungehorsam fiel der Cube an eine Stiftung zurück, hinter der Braga stand. Sela las die Zeilen zweimal. ALEPH hatte Rückkehrprogramme und Ethikräte — und trotzdem stand hier ein Markt, der Menschen in Rechte zerlegte und Liebe als Zahlungsausfall führte.
+Dann fiel der Generator aus. In der Klinik brannte nur noch das rote Notlicht. Über Funk kam die Stimme von Denis, schwach vor Schmerz und voller Freude: Er war im Rechner mit den Lizenzen.
 
-> **Erklärblock — Klauseln:** *Die Klauseln machen Linas Lizenz handelbar und verknüpfen sie mit Maras Dienst. Fällt Mara, fällt der Cube an Bragas Stiftung. Genau das muss ans Licht. Überspringbar für Kenner.*
+Nun lagen die Verträge offen. Man nennt die Bedingungen darin **Klauseln**. Sie sagten: Linas Lizenz darf verkauft werden. Sie hängt an Maras Dienst. Wenn Mara stirbt, kündigt oder nicht gehorcht, fällt der Cube an eine Stiftung. Hinter der Stiftung steht Braga.
+
+Sela las die Zeilen zweimal. Hier wurde ein Mensch in Rechte zerlegt, und Liebe wurde als ausgefallene Zahlung behandelt.
 
 ```wurf
 Frage: Kopiert ihr die Klauseln, bevor Braga sie löscht?
@@ -321,9 +341,7 @@ Nicht geschafft: Nur Teile bleiben, und Braga löscht Spuren.
 Eintrag geschafft: Info+1
 ```
 
-Unten stand June bei der Wiege, oben hielt Mara die Treppe, und dazwischen lag die Frage, die kein Auftrag beantwortete: Wem gehörte eine Rückkehr — Kirche, Markt, ALEPH, Geliebter oder der Frau selbst?
-
-Die Klauseln lagen offen wie eine Wunde. Sela musste entscheiden, ob sie sie veröffentlichte, verhandelte, sicherte oder den Betroffenen gab.
+Unten stand June bei der Wiege, oben hielt Mara die Treppe. Wem gehört eine Rückkehr: der Kirche, dem Händler, ALEPH, der Angehörigen oder der Frau selbst? Sela musste entscheiden, was sie mit den Klauseln machte.
 
 **[1]** Sela veröffentlicht die Klauseln über ALEPH-Kanäle: Wer gesehen wird, kann nicht heimlich verkaufen. [Zustand: Namen +1, Alarm +1] → 244
 **[2]** Sela fordert die Anhörung nach Kirchenrecht und stellt die SSS als Zeugen daneben. [Zustand: Vorschrift +1, Ruf Kirche +1] → 245
@@ -333,67 +351,91 @@ Die Klauseln lagen offen wie eine Wunde. Sela musste entscheiden, ob sie sie ver
 
 ## 244
 
-Die Veröffentlichung lief über ALEPH-Kanäle in die Welt, und Porto Azul wurde für eine Nacht der Ort, an dem ein Markt ans Licht gezerrt wurde. Milo las die Reaktionen vor wie Wetterberichte: Redaktionen, Kirchenämter, Lizenzhalter, die plötzlich erklärten, sie hätten von nichts gewusst, und Familien, die schrieben: *Bei uns war es auch so.* Sela hörte zu und speicherte jeden Namen, weil ALEPH Vorgänge sammelte und sie Menschen. DAK-7 stand auf dem Dach und sagte: „Es wird laut da draußen.“ — „Gut“, sagte Sela. „Stille war Bragas Ware.“
+Sela veröffentlichte die Klauseln über die Kanäle von ALEPH. In dieser Nacht sahen viele Menschen, wie der Handel arbeitete. Milo las die Antworten vor. Zeitungen fragten nach. Käufer behaupteten plötzlich, sie hätten von nichts gewusst. Familien schrieben: *Bei uns war es auch so.*
 
-Ibarra meldete sich über offizielle Kanäle, höflich und eisig, und verlangte, die SSS solle die Verbreitung einstellen. Milo antwortete mit einer Höflichkeit, die schärfer war als jede Drohung: „Die SSS sichert einen Vorgang, Herr Ibarra. Wenn der Vorgang Ihnen peinlich ist, ist das eine Information, keine Störung.“ Anselm, der zuhörte, bekreuzigte sich und lächelte zugleich, was bei ihm hieß: Gott und die Bürokratie waren sich ausnahmsweise einig.
+„Es wird laut da draußen“, sagte Dakini.
 
-June kam ans Fenster und sah die Menschen im Hafen, die Linas Namen jetzt kannten. „Fremde kennen ihren Namen“, sagte sie zu Sela. „Ist das Schutz oder Diebstahl?“ — „Beides möglich“, sagte Sela ehrlich. „Darum muss sie selbst entscheiden, was ihr Name ab jetzt bedeutet.“
+„Gut“, sagte Sela. „Die Stille war Bragas Ware.“
+
+Dann meldete sich Ibarra, ein mächtiger Partner von Braga. Er verlangte höflich und kalt, die Verbreitung zu stoppen. „Wenn Ihnen der Vorgang peinlich ist, Herr Ibarra“, sagte Milo, „dann ist das eine Auskunft und keine Störung.“
+
+June stand am Fenster. „Fremde kennen jetzt ihren Namen“, sagte sie. „Schützt sie das, oder nimmt man ihr etwas weg?“
+
+„Beides kann sein“, sagte Sela ehrlich. „Darum muss sie selbst entscheiden, was ihr Name jetzt bedeutet.“
 
 **[Weiter → 249]**
 
 ## 245
 
-Die Anhörung im Klinikkeller war das Förmlichste und Menschlichste, was Sela in Porto Azul erlebte. Anselm führte sie nach Kirchenrecht, Milo protokollierte für die SSS, Prisha wachte über die Wiege, und June sprach, wie nur jemand spricht, der zu lange gewartet hat, um noch zu lügen. Sie erzählte von Linas Lachen, ihrer Sturheit, dem Versprechen: nur zurück, wenn sie noch sie selbst sein durfte. „Sie ist kein Grundstück“, sagte June. „Sie ist meine Frau. Und wenn sie Nein sagt, ist es Nein, auch wenn es mich umbringt.“
+Im Keller der Klinik wurde die Anhörung nach dem Recht der Kirche abgehalten. Anselm leitete sie, Milo schrieb das Protokoll, und June sprach. Sie erzählte von Linas Lachen und ihrem Versprechen: nur zurückzukommen, wenn sie noch sie selbst sein durfte. „Sie ist kein Grundstück. Sie ist meine Frau.“
 
-Bragas Anwalt Filipe Andrade versuchte, Klauseln gegen Sätze zu stellen, und verlor, weil Sätze hier Namen trugen und Klauseln nur Nummern. Sela stand als Zeugin an der Wand und dachte an ihre eigene Rückkehr, an die Fragen, die man ihr gestellt hatte, und an die, die man ihr nicht gestellt hatte. ALEPH hatte sie gefragt, ob sie dienen wolle. Niemand hatte gefragt, ob sie bereit sei, wieder sie selbst zu sein. Sie hatte es trotzdem geschafft. Lina sollte es besser haben.
+Bragas Anwalt hielt seine Verträge dagegen und verlor. In Junes Sätzen kamen Menschen vor, in seinen Verträgen nur Nummern.
 
-„Gehört werden die Lebenden“, sagte Anselm. „Gefragt wird die Gespeicherte. Käufer schweigen.“ Milo schrieb es auf, Denis schrieb es in sein Papierbuch, und Sela speicherte es dort, wo ALEPH nicht hinsah: in dem Teil von ihr, der noch träumte.
+Sela stand als Zeugin an der Wand. ALEPH hatte sie damals gefragt, ob sie dienen wolle. Niemand hatte gefragt, ob sie bereit sei, wieder sie selbst zu sein. Lina sollte es besser haben.
+
+„Die Lebenden werden gehört“, sagte Anselm. „Die Gespeicherte wird gefragt. Die Käufer schweigen.“ Milo und Denis schrieben es auf. Sela merkte es sich an der Stelle in ihr, an der sie noch träumen konnte.
 
 **[Weiter → 249]**
 
 ## 246
 
-Das ALEPH-Angebot war fair, und genau darin lag seine Gefahr. Schutz für Cube und Lizenz, ein sicheres Verfahren, ein Körper nach höchstem Standard, Anhörung, Ethikrat, keine Stiftung, kein Braga — gegen Aufsicht, Daten, einen Präzedenzfall für das Rückkehrprogramm. Milo trug es vor wie ein Mann, der ein gutes Geschäft von einem schlechten unterscheiden konnte und trotzdem wusste, dass beides ein Geschäft war. June hörte zu, die Hände gefaltet, damit sie nicht zitterten. Mara stand an der Tür und sagte nichts, was bei ihr hieß, dass sie alles dachte.
+Sela bot den Schutz von ALEPH an. Milo trug das Angebot vor: ein sicheres Verfahren, der beste neue Körper, keine Stiftung und kein Braga. Dafür wollte ALEPH die Aufsicht und die Daten.
 
-„Und wenn Lina Nein sagt?“, fragte June. Milo zögerte eine Sekunde zu lang. Sela antwortete an seiner Stelle: „Dann ist es Nein. Auch gegenüber ALEPH. Auch gegenüber mir.“ Sie sah Milo an, bis er nickte, und der Nick war ein Versprechen, das in keinem Protokoll stand und deshalb galt. Prisha sagte leise: „Sicherheit gegen Aufsicht. Das ist der Preis jeder Rettung, die eine Institution anbietet. Man muss ihn kennen, bevor man ihn zahlt.“
+Das Angebot war fair, und gerade darum war es gefährlich. June hörte mit gefalteten Händen zu.
 
-Braga verlor in dieser Stunde mehr als einen Markt: Er verlor die Erzählung, dass es keine Alternative zu ihm gebe. Aber Sela wusste, dass ALEPHs Alternative eine eigene Kette war, nur gepolstert und gut beleuchtet. Ob Lina sie tragen wollte, durfte nur Lina entscheiden — und das war der Punkt, an dem selbst ein faires Angebot enden musste.
+„Und wenn Lina Nein sagt?“, fragte sie. Milo zögerte. „Dann ist es Nein“, sagte Sela. „Auch zu ALEPH. Auch zu mir.“
+
+„Sicherheit gegen Aufsicht“, sagte Prisha leise. „Man muss den Preis kennen, bevor man ihn zahlt.“
+
+Braga konnte nun nicht mehr behaupten, es gebe nur seinen Weg. Aber auch dieser Weg hatte Fesseln, nur gut gepolsterte. Ob Lina sie tragen wollte, durfte nur Lina entscheiden.
 
 **[Weiter → 249]**
 
 ## 247
 
-Der Zugriff auf die Mole war kurz, laut und hässlich, wie Zugriffe sind, wenn ein Markt sich wehrt. Kian führte durch die Schatten, DAK-7 deckte von oben, Vera und Mara kamen über die Boote, und Sela ging in der Mitte, sichtbar, damit Bragas Leute ein Ziel hatten, das zurückschoss, statt Fischerhäuser zu treffen. Ein junger Mann fiel verwundet, rief seinen Namen, bevor Anselm ihn verband: Tiago. „Ich wollte nur fahren“, weinte er. „Alle wollen hier nur fahren.“ Sela kniete neben ihm, während Prisha seine Schulter versorgte. „Dann fährst du als Zeuge nach Hause, Tiago. Nicht als Posten.“
+Sela befahl den Angriff auf den Wagen mit den Rechnern, bevor Braga alles löschte. Es wurde kurz, laut und hässlich. Kian führte durch die Schatten, Dakini deckte von oben, Vera und Mara kamen über die Boote.
 
-Der Serverwagen fiel, heiß und summend, mit Klauseln, Löschbefehlen und Käuferliste. DAK-7 meldete: „Keine Toten. Drei Verwundete, alle mit Namen.“ Sela nickte und fühlte den Schmerz in ihrer eigenen Schulter wie eine Unterschrift. Milo sagte über Funk: „Befehl ausgeführt, Sela. Jetzt muss er nur noch richtig gewesen sein.“ — „Das entscheidet nicht der Befehl“, sagte sie. „Das entscheidet, was wir mit den Namen tun.“
+Ein junger Mann wurde verletzt. „Ich heiße Tiago“, weinte er. „Ich wollte nur das Boot fahren.“
 
-Unten in der Klinik wartete June, oben auf der Treppe stand Mara, und der Hafen von Porto Azul atmete wieder, salzig und schuldig und schön.
+Sela kniete neben ihm, während Prisha ihn versorgte. „Dann kommst du als Zeuge nach Hause“, sagte sie.
+
+Der Wagen gehörte ihnen, mit Verträgen, Löschbefehlen und Käuferliste. „Keine Toten“, meldete Dakini. „Drei Verletzte, alle mit Namen.“
+
+„Befehl ausgeführt“, sagte Milo. „Jetzt muss er nur noch richtig gewesen sein.“
+
+„Das entscheidet sich damit, was wir mit den Namen tun“, sagte Sela. Der Hafen wurde wieder ruhig.
 
 **[Weiter → 249]**
 
 ## 248
 
-Sela übergab die Beweise nicht an eine Institution, sondern an June — in Denis' Papierbuch kopiert, von Milo bezeugt, von Prisha versiegelt. „Die Akte gehört den Betroffenen“, sagte sie. „ALEPH bekommt eine Kopie als Zeuge, die Kirche eine als Anhörung, Braga keine als Ware. Und Lina bekommt das Original, wenn sie aufwacht — oder wenn sie entscheidet, es nicht zu tun.“ June hielt das Buch wie einen Anker und lachte einmal, erschrocken und frei. „Sie geben mir Macht, Sela. Wissen Sie, wie gefährlich das ist?“ — „Ja“, sagte Sela. „Darum gebe ich sie Ihnen und nicht mir.“
+Sela gab die Beweise keiner Behörde, sondern June. Alles wurde in ein Notizbuch von Denis kopiert. Milo war Zeuge, und Prisha versiegelte es.
 
-Milo sah sie an wie einen Vorgang, der aus der Akte trat. „Die SSS wird Fragen stellen.“ — „Dann beantworten wir sie mit Namen“, sagte Sela. Kian meldete vom Hafen, dass Bragas Boote ablegten, ohne Cube, ohne Lizenz, ohne die Stille, die sie gekauft hatten. DAK-7 sagte: „Ich mag diesen Ausgang. Er riecht nach Papier und Meer.“
+„Die Akte gehört denen, die es betrifft“, sagte Sela. „ALEPH und die Kirche bekommen Kopien. Braga bekommt nichts. Und Lina bekommt das Original, wenn sie aufwacht.“
 
-Anselm sprach ein Gebet, das kein Besitz war. Mara stand an der Tür und bewachte sie, ohne sie besitzen zu wollen. Und im Keller wurde es still genug für die einzige Frage, die zählte: Was wollte Lina Park?
+June lachte erschrocken und frei. „Sie geben mir Macht. Wissen Sie, wie gefährlich das ist?“
+
+„Ja“, sagte Sela. „Darum gebe ich sie Ihnen und nicht mir.“
+
+„Unsere Zentrale wird Fragen stellen“, sagte Milo. „Dann antworten wir mit Namen.“
+
+Kian meldete, dass Bragas Boote ablegten, ohne den Cube und ohne die Lizenz. Anselm betete, und Mara stand an der Tür. Im Keller wurde es still. Nur eine Frage war jetzt wichtig: Was will Lina Park?
 
 **[Weiter → 249]**
 
 ## 249
 
-Die Klauseln waren offen, die Käuferliste gesichert oder fragmentiert, Braga verwundet in seiner Erzählung, aber noch nicht besiegt. Porto Azul stand zwischen Klinik und Hafen, zwischen Anhörung und Markt, zwischen einer Wiege im Keller und einem Serverwagen an der Mole.
+Die Verträge waren offen. Die Liste der Käufer war ganz oder in Teilen gerettet. Braga war geschwächt, aber noch nicht besiegt.
 
-Sela ging durch die Klinik und sah die Namen: Frau Duarte, Herr Okafor, Tiago mit verbundener Schulter, Rui, der nur fahren wollte, Denis am Terminal, June bei der Wiege, Mara an der Tür, Anselm mit gefalteten Händen, Prisha mit müden Augen, Milo mit Formularen, Kian als Gerücht, DAK-7 als Stimme vom Dach.
+Sela ging durch die Klinik und sah die Menschen: Frau Duarte, Herrn Okafor, Denis am Rechner, June bei der Wiege, Mara an der Tür, Anselm, Prisha und Milo.
 
-„Jetzt kommt die Stunde, in der Institutionen ihre Preise nennen“, sagte Milo. „Kirche, ALEPH, Braga, Stiftung. Alle wollen Lina sichern. Keiner fragt sie.“
+„Jetzt nennen alle ihren Preis“, sagte Milo. „Die Kirche, ALEPH, Braga und die Stiftung. Alle wollen Lina sichern. Keiner fragt sie.“
 
-„Dann fragen wir sie“, sagte Sela. „Aber zuerst sichern wir die Stunde, in der sie antworten kann. Zeugen, Wege, Wiege, Körper, June. Und keine Entscheidung über sie, verpackt als Rettung für sie.“
+„Dann fragen wir sie“, sagte Sela. „Aber zuerst sorgen wir dafür, dass sie in Ruhe antworten kann. Und wir entscheiden nichts über sie und nennen das dann Rettung.“
 
-> **Erklärblock — Übertragung:** *Eine Lizenz kann auf die Rückkehrerin selbst übertragen werden. Dann gehört Lina ihr eigenes Nein, ihr Warten und ihr Anfang. Überspringbar für Kenner.*
+Eine Lizenz kann man auf die gespeicherte Person selbst übertragen. Dann bestimmt nur noch sie darüber.
 
-Prisha sah auf die Werte. „Die Stimme kann bald geweckt werden. Kurz, ohne Körper, nur Gegenwart. Bereit heißt: Wir fragen. Nicht: Wir entscheiden.“
+Prisha sah auf die Werte. „Wir können Linas Stimme bald wecken“, sagte sie. „Kurz und ohne Körper. Dann fragen wir sie.“
 
 **[1]** Sela veröffentlicht Zeugenliste und Klauseln weiter [Zustand: Namen +1, Alarm +1] → 250
 **[2]** Sela lässt Anselm die Anhörung zu Ende führen [Zustand: Vorschrift +1, Ruf Kirche +1] → 251
@@ -403,99 +445,91 @@ Prisha sah auf die Werte. „Die Stimme kann bald geweckt werden. Kurz, ohne Kö
 
 ## 250
 
-Die Veröffentlichung lief weiter über ALEPH-Kanäle, und Porto Azul wurde der Ort, an dem ein Markt ans Licht gezerrt wurde. Redaktionen, Kirchenämter, Lizenzhalter, Familien, die schrieben: *Bei uns war es auch so.*
+Sela veröffentlichte weiter die Liste der Zeugen und die Klauseln. Zeitungen, Kirchenämter und Familien meldeten sich. Viele schrieben: *Bei uns war es auch so.*
 
-Sela speicherte jeden Namen, weil ALEPH Vorgänge sammelte und sie Menschen. DAK-7 stand auf dem Dach. „Es wird laut da draußen.“
+„Es wird laut da draußen“, sagte Dakini.
 
-„Gut“, sagte Sela. „Stille war Bragas Ware.“
+„Gut. Die Stille war Bragas Ware.“
 
-Ibarra verlangte über offizielle Kanäle, die SSS solle die Verbreitung einstellen. Milo antwortete mit Höflichkeit, die schärfer war als jede Drohung: „Die SSS sichert einen Vorgang, Herr Ibarra. Wenn der Vorgang Ihnen peinlich ist, ist das eine Information, keine Störung.“
+Ibarra verlangte, die Einheit solle damit aufhören. Milo antwortete sehr höflich: „Wenn Ihnen das peinlich ist, Herr Ibarra, dann ist das eine Auskunft und keine Störung.“
 
-June sah die Menschen im Hafen, die Linas Namen jetzt kannten. „Fremde kennen ihren Namen. Ist das Schutz oder Diebstahl?“
+June sah die Menschen im Hafen, die jetzt Linas Namen kannten. „Schützt sie das, oder nimmt man ihr etwas weg?“
 
-„Beides möglich“, sagte Sela ehrlich. „Darum muss sie selbst entscheiden, was ihr Name ab jetzt bedeutet.“
+„Beides kann sein“, sagte Sela. „Darum muss sie selbst entscheiden, was ihr Name jetzt bedeutet.“
 
 **[Weiter → 255]**
 
 ## 251
 
-Anselm führte die Anhörung zu Ende, langsam, förmlich, menschlich: Lebende gehört, Gespeicherte gefragt, Käufer schweigend. Milo protokollierte, Denis schrieb, Prisha wachte, June sprach von Linas Lachen und dem Versprechen, nur zurückzukommen, wenn sie noch sie selbst sein durfte.
+Anselm führte die Anhörung langsam und förmlich zu Ende. Die Lebenden wurden gehört, und die Käufer mussten schweigen. Milo und Denis schrieben mit. June sprach von Linas Lachen und ihrem Versprechen.
 
-Filipe Andrade versuchte ein letztes Mal, Klauseln gegen Sätze zu stellen, und verlor, weil Sätze Namen trugen.
+Bragas Anwalt hielt noch einmal seine Verträge dagegen und verlor.
 
-Sela stand als Zeugin an der Wand und dachte an ihre eigene Rückkehr. ALEPH hatte sie gefragt, ob sie dienen wolle. Niemand hatte gefragt, ob sie bereit sei, wieder sie selbst zu sein. Lina sollte es besser haben.
+Sela stand an der Wand. Niemand hatte sie damals gefragt, ob sie bereit sei, wieder sie selbst zu sein. Lina sollte es besser haben.
 
-„Gehört werden die Lebenden“, sagte Anselm. „Gefragt wird die Gespeicherte.“
+„Die Gespeicherte wird gefragt“, sagte Anselm.
 
-Milo schrieb es auf. Sela speicherte es dort, wo ALEPH nicht hinsah: in dem Teil von ihr, der noch träumte.
-
-Draußen wartete Braga mit Booten und Papier. Drinnen wartete eine Wiege mit einer Person. Das Verfahren hatte den Markt nicht besiegt, aber es hatte ihm die Stille genommen.
+Draußen wartete Braga mit Booten und Papieren. Drinnen lag eine Person in einer Wiege. Das Verfahren hatte den Handel noch nicht besiegt. Aber der Handel konnte nicht mehr im Stillen geschehen.
 
 **[Weiter → 255]**
 
 ## 252
 
-Sela verhandelte mit ihrer eigenen Zentrale, als wäre sie Braga mit besserer Grammatik: Schutz ja, Aufsicht nein. Körper ja, Präzedenzfall nur, wenn Lina zustimmte. Daten nur als Zeuge, nie als Ware.
+Sela verhandelte mit ihrer eigenen Zentrale so hart wie mit Braga. Schutz ja, Aufsicht nein. Ein neuer Körper ja, ein Vorbild für andere Fälle nur, wenn Lina zustimmt. Die Daten nur als Beweis und nie als Ware.
 
-Milo hörte zu und schrieb nichts auf, was bei ihm ein Eingeständnis war. „Die Zentrale wird Fragen stellen.“
+Milo hörte zu und schrieb nichts auf. „Die Zentrale wird Fragen stellen“, sagte er.
 
-„Dann beantworten wir sie mit Namen“, sagte Sela. „Lina Park entscheidet. June Park hört zu. Denis Adeyemi hat geblutet. Mara Voss hat die Tür gehalten. Wenn ALEPH das nicht versteht, versteht es die Menschen nicht, die es schützen soll.“
+„Dann antworten wir mit Namen“, sagte Sela. „Lina Park entscheidet. June Park hört zu. Denis hat geblutet. Mara hat die Tür gehalten.“
 
-Prisha nickte. „Sicherheit gegen Aufsicht ist der Preis. Du hast ihn gerade gesenkt, Sela. Nicht abgeschafft. Gesenkt.“
+Prisha nickte. „Du hast den Preis gesenkt. Abgeschafft hast du ihn nicht.“
 
-„Mehr kann ein Angebot nicht tun“, sagte Sela. „Es muss ablehnbar bleiben, sonst ist es Erpressung mit besserem Licht.“
+„Mehr kann ein Angebot nicht leisten. Man muss es ablehnen können, sonst ist es Erpressung.“
 
-June sah sie an. „Dann lassen Sie Lina ablehnen. Auch Sie. Auch ALEPH. Auch mich, wenn es sein muss.“
+June sah sie an. „Dann darf Lina auch Nein sagen. Zu ALEPH, zu Ihnen und, wenn es sein muss, zu mir.“
 
-Sela nickte. „Auch mich.“
+„Auch zu mir“, sagte Sela.
 
 **[Weiter → 255]**
 
 ## 253
 
-Sela gab Befehle, wie man Türen schließt: Klinik, Mole, Wiege, Treppe, Hafenwege. DAK-7 aufs Dach, Kian in die Schatten, Vera und Mara an die Boote, Prisha an die Wiege, Milo an die Zeugenliste.
+Sela gab klare Befehle. Dakini auf das Dach, Kian in die Schatten, Vera und Mara zu den Booten, Prisha zur Wiege, Milo zur Liste der Zeugen.
 
-„Keine Toten ohne Namen“, sagte sie. „Keine Verwundeten ohne Meldung. Keine Entscheidung über Lina, während wir sie sichern. Wir bewachen eine Tür. Wir besitzen sie nicht.“
+„Kein Verletzter bleibt ungemeldet“, sagte sie. „Und wir entscheiden nichts über Lina, während wir sie schützen. Wir bewachen eine Tür. Sie gehört uns nicht.“
 
-Bragas Leute versuchten es noch einmal durch die Lagerhäuser, mit Rauch und einem Boot, das Kian schon markiert hatte. Tiago, verwundet und Zeuge, rief ihren Namen, statt zu schießen. Rui ließ den Motor aus. Porto Azul begann, sich selbst zu verteidigen, mit Namen statt Farben.
+Bragas Leute versuchten es noch einmal durch die Lagerhäuser. Doch Tiago, verletzt und jetzt Zeuge, rief seinen Namen, statt zu schießen. Rui stellte den Motor seines Bootes ab.
 
-DAK-7 meldete: „Hof leer, Mole gesichert, Wiege unberührt. Ich protokolliere Schönheit und Preis in derselben Zeile.“
+„Der Hof ist leer, die Mole gesichert, die Wiege unberührt“, meldete Dakini.
 
-Sela sah Mara an der Tür, June im Keller, Denis am Buch. „Gut. Jetzt fragen wir Lina. Nicht der Befehl. Sie.“
+Sela sah zu Mara, June und Denis. „Gut“, sagte sie. „Jetzt fragen wir Lina. Nicht der Befehl entscheidet, sondern sie.“
 
 **[Weiter → 255]**
 
 ## 254
 
-Sela übergab die Beweise nicht an eine Institution, sondern an June — in Denis' Papierbuch kopiert, von Milo bezeugt, von Prisha versiegelt.
+Sela gab die Beweise June. Alles stand in einem Notizbuch von Denis, Milo war Zeuge, und Prisha versiegelte es.
 
-„Die Akte gehört den Betroffenen“, sagte sie. „ALEPH bekommt eine Kopie als Zeuge, die Kirche eine als Anhörung, Braga keine als Ware. Und Lina bekommt das Original, wenn sie aufwacht — oder wenn sie entscheidet, es nicht zu tun.“
+„Die Akte gehört denen, die es betrifft“, sagte Sela. „ALEPH und die Kirche bekommen Kopien, Braga bekommt nichts. Lina bekommt das Original, wenn sie aufwacht. Oder wenn sie sich dagegen entscheidet.“
 
-June hielt das Buch wie einen Anker und lachte einmal, erschrocken und frei. „Sie geben mir Macht, Sela. Wissen Sie, wie gefährlich das ist?“
+June hielt das Buch fest. „Wissen Sie, wie gefährlich es ist, mir diese Macht zu geben?“
 
 „Ja“, sagte Sela. „Darum gebe ich sie Ihnen und nicht mir.“
 
-Milo sah sie an wie einen Vorgang, der aus der Akte trat. „Die SSS wird Fragen stellen.“
+Kian meldete, dass Bragas Boote ablegten. „Ich mag diesen Ausgang“, sagte Dakini. „Er riecht nach Papier und Meer.“
 
-„Dann beantworten wir sie mit Namen.“
-
-Kian meldete, dass Bragas Boote ablegten, ohne Cube, ohne Lizenz, ohne Stille. DAK-7 sagte: „Ich mag diesen Ausgang. Er riecht nach Papier und Meer.“
-
-Im Keller wurde es still genug für die einzige Frage, die zählte: Was wollte Lina Park?
+Im Keller wurde es still. Jetzt zählte nur noch eine Frage: Was will Lina Park?
 
 **[Weiter → 255]**
 
 ## 255
 
-Prisha bereitete die Stimme vor: Werte, Wiege, Lautsprecher, June an der Seite, Mara an der Tür, Denis mit dem Buch, Anselm mit gefalteten Händen, Milo ohne Formular, Kian als Gerücht im Hafen, DAK-7 still auf dem Dach.
+Prisha bereitete alles vor: die Wiege, die Lautsprecher und die Werte. June stand daneben, Mara an der Tür, Denis mit seinem Buch.
 
-„Kurz ohne Körper“, erklärte Prisha noch einmal. „Nur Stimme und Gegenwart. Sie hört alles: Schuss, Cube, Lizenz, Markt, Warten, ALEPH. Dann entscheidet sie: zurückkehren, gespeichert bleiben oder warten, bis die Rückkehr ihre eigene ist.“
+„Wir wecken nur ihre Stimme, ohne Körper“, erklärte Prisha. „Sie wird alles hören: den Schuss, die Lizenz, den Handel und das Warten. Dann entscheidet sie, ob sie zurückkehrt, gespeichert bleibt oder wartet.“
 
-Sela fühlte ihre SSS-Dienstmarke an der Brust, blank und ohne Namen, wie ALEPH sie ausgab: *diese Person dient*, nicht, wer sie war. Was Posthumane behielten, mussten sie selbst behalten: Namen, Träume, eine Stimme, die ihren Namen sagte.
+Sela spürte ihre Dienstmarke an der Brust. Auf der Rückseite stand kein Name. So gibt ALEPH sie aus: Wer sie trägt, dient. Wer man ist, muss man selbst wissen.
 
-„Bereit?“, fragte Prisha.
-
-June nickte. Mara bewachte die Tür. Sela musste entscheiden, was sie in diesem Raum war: Zeugin, Retterin, Käuferin mit besserem Angebot, Befehlshaberin — oder eine Posthumane, die einer Gespeicherten die Frage stellte, die man ihr selbst einst nicht gestellt hatte, und dann schwieg.
+„Bereit?“, fragte Prisha. June nickte. Sela musste entscheiden, was sie in diesem Raum sein wollte: Zeugin, Retterin oder eine, die befiehlt.
 
 ```wurf
 Frage: Wird Linas Stimme klar?
@@ -516,99 +550,95 @@ Eintrag nicht geschafft: Zeit-1
 
 ## 256
 
-Sela trat an die Wand, bevor Prisha die Stimme weckte, und gab June den Raum, den Institutionen sonst mit Angeboten füllten. Kein SSS-Bericht, kein ALEPH-Schutz, kein Befehl. Nur June, die Wiege und eine Posthumane, die schwieg.
+Sela trat an die Wand, noch bevor Prisha die Stimme weckte. Sie überließ June den Raum. Kein Bericht, kein Angebot, kein Befehl.
 
 „Sie schweigen wirklich“, sagte June leise.
 
-„Ich lerne“, sagte Sela. „Posthumane vergessen nicht, was zählt. Und das hier zählt mehr als mein Auftrag.“
+„Ich lerne es gerade“, sagte Sela. „Das hier ist wichtiger als mein Auftrag.“
 
-Prisha prüfte die Werte. Mara bewachte die Tür, ohne sie zu besitzen. Denis hielt sein Buch bereit, Seite vierzig, Namen, Zeiten, Lina Park, June, Mara, Sela.
+Prisha prüfte die Werte. Mara bewachte die Tür. Denis hielt sein Notizbuch bereit.
 
-„Wenn sie Nein sagt“, sagte June, „ist es Nein. Auch wenn es mich umbringt.“
+„Wenn sie Nein sagt, dann ist es Nein“, sagte June. „Auch wenn es mich umbringt.“
 
-„Dann bewachen wir das Nein“, sagte Sela. „Wie eine Tür, die ihr gehört.“
+„Dann schützen wir ihr Nein“, sagte Sela.
 
-Die Lautsprecher knackten. Eine Stimme würde kommen, oder eine Stille, die auch eine Antwort war. Sela blieb an der Wand und ließ June sprechen, weil Linas erste Stimme keiner Institution gehörte.
+Die Lautsprecher knackten. Gleich würde eine Stimme kommen, oder eine Stille, die auch eine Antwort war. Sela wartete und ließ June als Erste sprechen.
 
 **[Weiter → 261]**
 
 ## 257
 
-Sela bereitete die Wahrheit vor, wie man eine Wunde vorbereitet: sauber, vollständig, ohne Trost, der log. ALEPHs Interesse an einem Präzedenzfall. Die SSS als Zeugin und Auge. Ihr eigenes Aufwachen in einem Körper, der sich wie ein geliehenes Zuhause angefühlt hatte. Die Fragen, die man ihr gestellt hatte, und die eine, die fehlte.
+Sela bereitete die ganze Wahrheit vor, ohne tröstende Lügen. Dazu gehörte, dass ALEPH aus diesem Fall ein Vorbild machen wollte. Dazu gehörte auch, wie sie selbst in einem Körper aufgewacht war, der sich geliehen anfühlte.
 
-Milo stand still. „Du wirst der Zentrale schaden.“
+„Damit schadest du der Zentrale“, sagte Milo.
 
-„Ich werde Lina nützen“, sagte Sela. „Wenn das der Zentrale schadet, sollte die Zentrale aufhören, in Spalten zu verschweigen, was Menschen wissen müssen.“
+„Ich helfe Lina“, sagte Sela. „Wenn das der Zentrale schadet, soll sie aufhören zu verschweigen, was die Menschen wissen müssen.“
 
-Prisha sah auf die Werte. „Stimme bald bereit. Sprich ehrlich und kurz. Sie hört alles, auch das, was du nicht sagst.“
+„Die Stimme ist bald bereit“, sagte Prisha. „Sprich ehrlich und kurz.“
 
-June hielt den Lautsprecher wie eine Hand. „Sagen Sie ihr auch, dass ich warte. Und dass Warten kein Besitz ist.“
+June hielt den Lautsprecher, als wäre er eine Hand. „Sagen Sie ihr, dass ich warte. Und dass sie mir dadurch nichts schuldet.“
 
-Sela nickte. „Das sage ich zuerst. Dann ALEPH. Dann mich. Dann schweige ich, damit sie entscheidet.“
+Sela nickte. „Das sage ich zuerst. Dann spreche ich von ALEPH und von mir. Dann schweige ich, damit sie entscheiden kann.“
 
 **[Weiter → 261]**
 
 ## 258
 
-Sela bereitete das Angebot vor, fair und gefährlich: bester Körper, sicherestes Verfahren, kein Braga, keine Stiftung, keine Kette — gegen Aufsicht, Daten, Präzedenzfall.
+Sela bereitete ein Angebot vor: der beste neue Körper, das sicherste Verfahren, kein Braga und keine Stiftung. Dafür bekäme ALEPH die Aufsicht und die Daten.
 
-Prisha schloss die Augen. „Sicherheit gegen Aufsicht. Du weißt, was Lina hören wird: einen besseren Käufer.“
+„Du weißt, was Lina hören wird“, sagte Prisha. „Nur einen besseren Käufer.“
 
-„Ich weiß“, sagte Sela. „Darum muss es ablehnbar sein. Auch von ihr. Auch jetzt. Wenn sie Nein sagt, ist es Nein gegenüber ALEPH und mir.“
+„Darum muss sie ablehnen können“, sagte Sela.
 
-Milo schrieb nichts auf. June sagte leise: „Sela. Vorsicht. Ein Angebot im falschen Moment ist ein Befehl mit Lächeln.“
+„Vorsicht“, sagte June. „Ein Angebot im falschen Moment ist ein Befehl mit einem Lächeln.“
 
-Sela sah auf ihre blanke Dienstmarke. „Dann spreche ich es als Angebot und trage das Nein wie einen Namen. Lina Park entscheidet. Nicht der Preis.“
+Sela sah auf ihre Dienstmarke. „Ich werde es als Angebot aussprechen. Und wenn sie Nein sagt, nehme ich das Nein an.“
 
-Die Wiege summte. Prisha hob die Hand. „Stimme bereit. Wer spricht, trägt die Folgen.“
+Die Wiege summte. Prisha hob die Hand. „Die Stimme ist bereit. Wer jetzt spricht, trägt die Folgen.“
 
 **[Weiter → 261]**
 
 ## 259
 
-Sela bereitete den Ablauf vor, wie ALEPH sie gelehrt hatte: Lizenz geprüft, Zeugen da, Körper bereit, Rückkehr gesichert, SSS garantiert. Es klang sauber. Es klang falsch.
+Sela bereitete alles so vor, wie ALEPH es sie gelehrt hatte: Lizenz geprüft, Zeugen da, Körper bereit, Rückkehr gesichert. Es klang ordentlich. Und es klang falsch.
 
-DAK-7 schwieg auf dem Dach, was bei ihr ein Urteil war. Prisha sah sie an wie eine Ärztin, die eine falsche Diagnose hört. June trat einen Schritt weg von Sela, hin zum Lautsprecher, und diese Bewegung sagte mehr als jede Rede.
+June trat einen Schritt von ihr weg, näher zum Lautsprecher. Prisha sah Sela an wie eine Ärztin, die eine falsche Diagnose hört.
 
-„Gesichert“, sagte Milo leise. „Garantiert. Bereit. Sela, hörst du dich?“
+„Gesichert und bereit“, sagte Milo leise. „Hörst du dir selbst zu?“
 
-„Ich höre einen Vorgang“, sagte Sela. „Nicht einen Menschen.“
+„Ich höre eine Akte“, sagte Sela. „Keinen Menschen.“
 
-Sie legte die Dienstmarke auf den Tisch, blank und ohne Namen, und sah sie an wie ein Urteil. „Wenn ich so spreche, wird Lina zurückkehren oder bleiben, aber nicht wegen mir. Trotz mir. Das muss ich tragen, wenn ich den Befehl wähle.“
+Sie legte die Dienstmarke auf den Tisch. „Wenn ich so spreche und Lina trotzdem zurückkehrt, dann nicht wegen mir, sondern trotz mir. Das muss ich tragen.“
 
-Prisha prüfte die Werte. „Stimme bereit. Entscheide, was du in diesem Raum bist.“
+„Die Stimme ist bereit“, sagte Prisha. „Entscheide, was du hier sein willst.“
 
 **[Weiter → 261]**
 
 ## 260
 
-Anselm bereitete die Übertragung vor, Milo und Sela als Zeugen, Denis mit dem Papierbuch, June mit dem Stift wie einem Anker: Die Lizenz für Lina Park ging auf Lina Park über. Nicht Kirche, nicht Stiftung, nicht ALEPH.
+Anselm bereitete die Übertragung vor. Damit sollte die Lizenz für Lina Park auf Lina Park selbst übergehen, nicht an die Kirche, nicht an die Stiftung und nicht an ALEPH. Milo und Sela waren Zeugen. June hielt den Stift bereit.
 
-„Was dir gehört, gehört dir“, würde Sela zum Lautsprecher sagen. „Auch das Nein. Auch das Warten. Auch wir.“
+„Technisch ist alles bereit“, sagte Prisha. „Und menschlich auch, weil wir sie fragen.“
 
-Prisha nickte wie bei einer bestandenen Prüfung. „Technisch bereit. Menschlich bereit, weil wir fragen.“
+June lachte erschrocken und frei. „Ihr macht aus einer Fessel ein Papier und gebt es ihr. Sogar ALEPH.“
 
-June lachte einmal, erschrocken und frei. „Ihr habt aus einer Kette ein Dokument gemacht und gebt es ihr. Sogar ALEPH.“
+„Es hat immer ihr gehört“, sagte Sela. „Wir haben nur lange gebraucht, um das zuzugeben.“
 
-„Es war immer ihres“, sagte Sela. „Wir haben nur lange gebraucht, es zuzugeben.“
+„Schön“, sagte Dakini über Funk. „Und fast nicht teuer.“
 
-DAK-7 sagte über Funk: „Schön. Und nicht teuer. Fast.“
-
-Sela lächelte und bewachte die Tür, ohne sie besitzen zu wollen. Die Wiege summte, die Stimme kam, und Lina würde selbst entscheiden, ob sie zurückkehrte, blieb oder wartete.
+Die Wiege summte. Lina würde selbst entscheiden, ob sie zurückkehrte, gespeichert blieb oder wartete.
 
 **[Weiter → 261]**
 
 ## 261
 
-Prisha erklärte es June zweimal, langsam, weil es das Wichtigste war: Bevor ein Cube in einen neuen Körper — einen Lhost — zurückkehrte, konnte man die gespeicherte Person kurz ohne Körper wecken, nur Stimme und Gegenwart, um sie zu fragen. Lina würde alles hören: Maras Coup de Grâce und den geretteten Cube, die Lizenz und den Markt, Junes Warten und ALEPHs Interesse. Dann würde Lina entscheiden: zurückkehren, gespeichert bleiben oder warten, bis die Rückkehr ihre eigene war.
+Prisha erklärte June alles noch einmal, langsam, denn es war das Wichtigste. Bevor eine gespeicherte Person in einen neuen Körper zurückkehrt, kann man kurz nur ihre Stimme wecken. So kann man sie fragen.
 
-> **Erklärblock — Stimme ohne Körper:** *Vor der Rückkehr in einen Lhost kann die gespeicherte Person kurz nur als Stimme geweckt und gefragt werden. Lina entscheidet selbst: zurück, bleiben oder warten. Überspringbar für Kenner.*
+Lina würde alles erfahren: dass Mara geschossen hatte, um ihren Geist zu retten, dass ihre Lizenz verkauft werden sollte, dass June gewartet hatte und dass ALEPH sich für sie interessierte. Dann würde sie entscheiden.
 
-Sela fühlte ihre SSS-Dienstmarke an der Brust, blank und ohne Namen, wie ALEPH sie ausgab: *diese Person dient*, nicht, wer sie war. Was Posthumane behielten, mussten sie selbst behalten: Namen, Träume, eine Stimme, die ihren Namen sagte. June hielt gar nichts fest. Mara bewachte die Tür. Denis hielt sein Buch bereit, Anselm die Hände gefaltet.
+Anselm faltete die Hände. Mara bewachte die Tür. Denis hielt sein Buch bereit.
 
-„Bereit?“, fragte Prisha. June nickte. Sela musste entscheiden, was sie in diesem Raum war: Zeugin, Retterin, Käuferin mit besserem Angebot, Befehlshaberin — oder eine Posthumane, die einer Gespeicherten die Frage stellte, die man ihr selbst einst nicht gestellt hatte, und dann schwieg.
-
-Prisha hob die Hand. Die Stimme kam. Sela musste entscheiden, ob sie schwieg, sprach, bot, befahl oder übertrug — und Linas Wahl blieb Linas.
+Prisha hob die Hand. Gleich kam die Stimme. Sela musste entscheiden, ob sie schwieg, die Wahrheit sagte, etwas anbot, auf den Auftrag bestand oder die Übertragung bezeugte. Die Wahl selbst blieb bei Lina.
 
 **[1]** Sela schweigt und lässt June sprechen. Linas erste Stimme gehört keiner Institution. [Zustand: Namen +1, Beziehung June +1] → 262
 **[2]** Sela sagt Lina die ganze Wahrheit, auch über ALEPHs Interesse und ihre eigene Rückkehr. [Zustand: Namen +1, Ruf ALEPH −1] → 263
@@ -618,63 +648,97 @@ Prisha hob die Hand. Die Stimme kam. Sela musste entscheiden, ob sie schwieg, sp
 
 ## 262
 
-Linas Stimme kam aus dem Lautsprecher wie aus einem Nebenzimmer, und June machte einen Laut, der kein Wort war. „June?“ — „Ich bin hier, du sture, wunderbare Frau. Ich war die ganze Zeit hier.“ Lina lachte, und Sela speicherte das Lachen dort, wo ALEPH nicht hinsah. Dann hörte Lina alles: den Schuss, den Cube, die Lizenz, Braga, ALEPH, Maras Dienst, Junes Warten. Sie schwieg lange. „Wer ist noch da?“, fragte sie. „Eine Gardistin an der Tür“, sagte June. „Ein Pater, ein Hacker mit Papierbuch und eine Posthumane, die schweigt. Das ist neu, hat Mara gesagt.“
+Linas Stimme kam aus dem Lautsprecher, als spräche sie aus dem Nebenzimmer. June gab einen Laut von sich, der kein Wort war.
 
-„Gut“, sagte Lina. „Dann frage ich dich, June: Willst du mich zurück, oder willst du, dass ich frei entscheide?“ June weinte und lachte zugleich. „Beides. Und wenn ich wählen muss: frei. Komm nur, wenn es deine Tür ist.“ Die Stille danach war ein Mensch, der nachdachte. „Dann komme ich zurück“, sagte Lina. „Nicht als Lizenz, nicht als Präzedenzfall, nicht als Beweis, dass irgendwer gut ist. Als ich. Und Sela —“ Die Stimme wurde fester. „Du hast geschwiegen. Das merke ich mir. Posthumane vergessen so etwas nicht, oder?“ — „Nein“, sagte Sela. „Wir behalten, was zählt.“
+„June?“
+
+„Ich bin hier, du sture, wunderbare Frau. Ich war die ganze Zeit hier.“
+
+Lina lachte, und Sela merkte sich dieses Lachen für sich selbst. Dann erfuhr Lina alles. Sie schwieg lange. „Wer ist noch da?“, fragte sie.
+
+„Eine Frau von der Wache an der Tür, ein Pater, ein Mann mit einem Notizbuch und eine von ALEPH, die schweigt“, sagte June. „Das ist anscheinend neu.“
+
+„Willst du mich zurück, June, oder willst du, dass ich frei entscheide?“
+
+June weinte und lachte. „Beides. Und wenn ich wählen muss: frei.“
+
+Wieder war es lange still. „Dann komme ich zurück“, sagte Lina. „Nicht als Lizenz und nicht als Beweis, dass irgendwer gut ist. Als ich selbst. Und Sela, dass du geschwiegen hast, merke ich mir.“
 
 **[Weiter → 267]**
 
 ## 263
 
-Sela sprach, und sie ließ nichts aus. ALEPHs Interesse an einem Präzedenzfall, die SSS als Zeugin und als Auge, ihr eigenes Aufwachen in einem Körper, der sich wie ein geliehenes Zuhause angefühlt hatte, die Fragen, die man ihr gestellt hatte, und die eine, die fehlte: *Bist du bereit, wieder du selbst zu sein?* „Ich sage dir das nicht, damit du uns vertraust“, sagte Sela. „Ich sage es, damit du entscheidest und alles weißt. Auch das, was ALEPH lieber in Spalten verschweigt.“ Milo stand still und schrieb nichts auf, was bei ihm ein Eingeständnis war.
+Sela sprach und ließ nichts aus. Sie sagte, dass ALEPH aus Linas Rückkehr ein Vorbild machen wollte. Sie erzählte, wie sie selbst in einem Körper aufgewacht war, der sich geliehen anfühlte. Niemand hatte sie damals gefragt: Bist du bereit, wieder du selbst zu sein?
 
-Lina schwieg so lange, dass Prisha die Werte prüfte. Dann: „Du bist die Erste, die mir ihre eigene Rückkehr erzählt, statt meine zu verkaufen. Darum glaube ich dir. Und darum bleibe ich noch gespeichert.“ June griff nach dem Lautsprecher wie nach einer Hand. „Lina —“ — „Hör mich, mein Herz. Ich komme zurück, wenn es mein Anfang ist, nicht ihr Präzedenzfall und nicht Maras Erlösung. Besucht mich. Erzählt mir Porto Azul. Bringt mir das Meer als Geräusch. Und Sela: Wenn ich klopfe, öffnest du keine Akte. Du öffnest eine Tür.“
+„Ich sage das nicht, damit du uns vertraust“, sagte Sela. „Ich sage es, damit du alles weißt, bevor du entscheidest.“
 
-Es war ein Nein, und es war frei. Sela nickte, obwohl Lina es nicht sehen konnte. „Deine Tür“, sagte sie. „Ich bewache sie, ohne sie zu besitzen.“
+Lina schwieg so lange, dass Prisha die Werte prüfte. „Du bist die Erste, die mir von ihrer eigenen Rückkehr erzählt, statt meine zu verkaufen“, sagte Lina. „Darum glaube ich dir. Und darum bleibe ich noch gespeichert.“
+
+June griff nach dem Lautsprecher. „Lina!“
+
+„Hör zu, mein Herz. Ich komme, wenn es mein eigener Anfang ist. Besucht mich. Erzählt mir von Porto Azul. Und Sela: Wenn ich klopfe, öffnest du keine Akte, sondern eine Tür.“
+
+Es war ein Nein, und es war frei. „Deine Tür“, sagte Sela. „Ich bewache sie, aber sie gehört dir.“
 
 **[Weiter → 267]**
 
 ## 264
 
-„ALEPH schützt dich“, sagte Sela, bevor June sprechen konnte. „Der beste Körper, das sicherste Verfahren, kein Braga, keine Stiftung, keine Kette. Du musst nur jetzt zurückkehren, solange das Fenster offen ist.“ Es klang fair. Es klang wie das Angebot, das sie Mara einst gemacht hatte, und wie alles, was Institutionen falsch machten: eine Entscheidung über Lina, verpackt als Rettung für Lina. Prisha schloss die Augen. Milo sagte nichts. June sagte leise: „Sela. Nein.“
+„ALEPH schützt dich“, sagte Sela, bevor June sprechen konnte. „Der beste Körper, kein Braga, keine Stiftung. Du musst nur jetzt zurückkommen, solange es geht.“
 
-Linas Stimme kam kalt und klar. „Du bist Posthumane. Du weißt, wie es ist, aufzuwachen und zu fragen, wem der Körper gehört. Und trotzdem bietest du mir einen besseren Käufer an und nennst es Schutz.“ Die Werte flackerten, Prisha mahnte zur Ruhe, aber Lina war nicht fertig. „Ich bleibe gespeichert, bis niemand mehr für mich zahlt — auch nicht mit Sicherheit. June, mein Herz: Leb, und besuch mich. Und wenn die Welt gelernt hat, mich zu fragen statt mich zu sichern, dann frage ich mich selbst.“
+Es klang fair. Aber es war eine Entscheidung über Lina, die wie eine Rettung verpackt war. „Sela, nein“, sagte June leise.
 
-Sela stand an der Wand und fühlte die blanke Dienstmarke wie ein Urteil. Sie hatte den Preis angeboten, weil ein faires Angebot das Einzige war, was ALEPH sie gelehrt hatte. Lina hatte ihn abgelehnt, weil sie das Einzige wollte, was Sela selbst einst gebraucht hätte: gefragt zu werden.
+Linas Stimme war kalt und klar. „Du bist selbst zurückgekommen. Du weißt, wie es ist, aufzuwachen und zu fragen, wem der Körper gehört. Trotzdem bietest du mir nur einen besseren Käufer an und nennst das Schutz.“
+
+Die Werte flackerten. „Ich bleibe gespeichert, bis niemand mehr für mich zahlt, auch nicht mit Sicherheit. June, leb weiter und besuch mich.“
+
+Sela stand an der Wand. Sie hatte ein Angebot gemacht, weil ALEPH ihr nichts anderes beigebracht hatte. Lina wollte nur eines: gefragt werden. Das hätte Sela selbst damals auch gebraucht.
 
 **[Weiter → 267]**
 
 ## 265
 
-„Der Vorgang ist gesichert“, sagte Sela, und ihre Stimme klang wie ein Auftrag. „Die Lizenz ist geprüft, die Zeugen sind da, der Körper ist bereit. Die Rückkehr findet statt. Die SSS garantiert den Ablauf.“ DAK-7 schwieg auf dem Dach, was bei ihr ein Urteil war. Prisha sah sie an wie eine Ärztin, die eine falsche Diagnose hört. June trat einen Schritt weg von Sela, hin zum Lautsprecher, und diese Bewegung sagte mehr als jede Rede.
+„Alles ist gesichert“, sagte Sela, und es klang wie ein Befehl. „Die Lizenz ist geprüft, der Körper bereit. Die Rückkehr findet statt.“
 
-„Gesichert“, wiederholte Lina langsam. „Garantiert. Bereit. Ihr habt alles bereit, außer mich zu fragen, ob ich bereit bin. ALEPH hat dich so geweckt, oder, Sela? Mit Ablauf und Garantie.“ Sela antwortete nicht, und ihr Schweigen war die Antwort. „Ich kehre zurück, June“, sagte Lina. „Für dich und für mich, nicht für ihren Ablauf. Aber hört alle zu: Wenn ich aufwache, schulde ich niemandem Dank für eine Tür, die mir gehörte. Und Sela — du wirst nicht an meinem Bett stehen. Du wirst deine Marke tragen und lernen, was Dienst heißt, wenn er nicht entscheidet.“
+June trat von ihr weg, näher zum Lautsprecher. Das sagte mehr als jede Rede.
 
-Sie kehrte zurück, weil sie es wählte, trotz des Auftrags, nicht wegen ihm. Sela salutierte vor einer geschlossenen Tür und verstand zu spät, dass ein gesicherter Vorgang noch kein Mensch war.
+„Gesichert“, wiederholte Lina langsam. „Ihr habt alles vorbereitet, aber niemand fragt, ob ich bereit bin. So hat ALEPH auch dich geweckt, oder, Sela?“
+
+Sela schwieg, und das war die Antwort.
+
+„Ich komme zurück“, sagte Lina. „Für June und für mich, nicht für euren Plan. Ich schulde niemandem Dank für eine Tür, die mir gehört. Und du, Sela, wirst nicht an meinem Bett stehen. Du wirst lernen, was Dienst heißt, wenn man nicht selbst entscheidet.“
+
+Lina kehrte zurück, weil sie es wollte, trotz des Befehls. Sela grüßte eine geschlossene Tür und begriff zu spät, dass eine gesicherte Akte noch kein Mensch ist.
 
 **[Weiter → 267]**
 
 ## 266
 
-Anselm las die Übertragung vor, Milo und Sela bezeugten sie, Denis schrieb sie in sein Papierbuch, und June hielt den Stift wie einen Anker: Die Lizenz für Lina Park ging auf Lina Park über. Nicht auf die Kirche, nicht auf die Stiftung, nicht auf ALEPH, deren Schutz fortan ein Angebot war und keine Aufsicht. „Was dir gehört, gehört dir“, sagte Sela zum Lautsprecher. „Auch das Nein. Auch das Warten. Auch wir.“
+Anselm las die Übertragung vor. Milo und Sela waren Zeugen, und Denis schrieb alles in sein Buch. Die Lizenz für Lina Park ging auf Lina Park über. ALEPHs Schutz war von nun an nur noch ein Angebot und keine Aufsicht.
 
-Lina hörte alles und lachte dann, überrascht und echt. „Ihr habt aus einer Kette ein Dokument gemacht und es mir gegeben. Sogar ALEPH.“ — „Es war immer deins“, sagte June. „Wir haben nur lange gebraucht, es zuzugeben.“ Die Stille danach war warm. „Dann entscheide ich“, sagte Lina. „Ich kehre zurück. Nicht heute Nacht, nicht als Schauspiel für Porto Azul oder Präzedenzfall für ALEPH. In drei Tagen, wenn der Körper geprüft ist, wenn June ausgeschlafen hat, wenn Mara ihre Marke poliert und Sela ihre endlich beschriftet. Mein Anfang, meine Zeit.“
+„Was dir gehört, gehört dir“, sagte Sela in den Lautsprecher. „Auch das Nein. Auch das Warten.“
 
-Drei Tage waren kein Warten mehr, sondern ein Termin, den ein Mensch sich selbst gegeben hatte. Prisha nickte wie bei einer bestandenen Prüfung. DAK-7 sagte über Funk: „Schön. Und nicht teuer. Fast.“ Sela lächelte und bewachte die Tür, ohne sie besitzen zu wollen.
+Lina hörte alles und lachte dann überrascht. „Ihr habt aus einer Fessel ein Papier gemacht und es mir gegeben. Sogar ALEPH.“
+
+„Es war immer deins“, sagte June. „Wir haben nur lange gebraucht.“
+
+„Dann entscheide ich“, sagte Lina. „Ich komme zurück, aber nicht heute Nacht. In drei Tagen, wenn der Körper geprüft ist und June ausgeschlafen hat. Und wenn Sela bis dahin ihren Namen auf ihre Marke geschrieben hat.“
+
+Das war kein Warten mehr, sondern ein Termin, den sich ein Mensch selbst gegeben hatte.
 
 **[Weiter → 267]**
 
 ## 267
 
-Lina hatte gesprochen, und Porto Azul war danach ein anderer Ort, egal, welchen Weg sie gewählt hatte: zurückkehren, gespeichert bleiben, warten, in drei Tagen kommen oder trotz aller Angebote ihre eigene Tür nehmen. Ihre Wahl blieb ihre eigene. Das war der Punkt, den kein Markt, keine Kirche und keine SSS mehr wegprotokollieren konnte.
+Lina hatte gesprochen. Was sie auch gewählt hatte: Es war ihre eigene Wahl. Das konnte kein Händler, keine Kirche und keine Einheit mehr ändern.
 
-Sela stand im Keller und hörte die Klinik atmen: Prisha bei den Werten, June bei der Wiege oder am Fenster, Mara an der Tür, Denis mit seinem Buch, Anselm mit gefalteten Händen, Milo mit einem Bericht, der Fragen stellen würde, Kian als Gerücht im Hafen, DAK-7 still auf dem Dach.
+Sela stand im Keller. Prisha prüfte die Werte. June saß bei Lina, Mara stand an der Tür, Denis schrieb, und Anselm betete still.
 
-„Jetzt kommt die Stunde nach der Stimme“, sagte Milo. „Berichte, Zeugen, Braga, Ibarra, Zentrale. Alle wollen wissen, was Lina entschieden hat, als wäre es ein Vorgang.“
+„Jetzt kommen die Berichte“, sagte Milo. „Braga, Ibarra, die Zentrale. Alle wollen wissen, was Lina entschieden hat, als wäre es ein Geschäftsvorfall.“
 
-„Dann schreiben wir Namen“, sagte Sela. „Lina Park hat entschieden. June Park hat gewartet und losgelassen. Denis Adeyemi hat geblutet und geschrieben. Mara Voss hat die Tür gehalten. Sela Armitage hat gelernt, zu schweigen oder zu sprechen und die Folgen zu tragen.“
+„Dann schreiben wir Namen“, sagte Sela. „Lina Park hat entschieden. June Park hat gewartet und losgelassen. Denis Adeyemi hat geblutet und geschrieben. Mara Voss hat die Tür gehalten.“
 
-Draußen lag Porto Azul im Abendlicht, schön und teuer. Drinnen musste Sela entscheiden, was sie mit der Stunde nach Linas Stimme tat.
+Draußen lag Porto Azul im Abendlicht. Sela musste entscheiden, was sie in der Stunde nach Linas Antwort tat.
 
 **[1]** Sela schreibt den Bericht mit allen Namen [Zustand: Namen +1, Ruf ALEPH −1] → 268
 **[2]** Sela lässt Milo Verfahren und Zeugenliste schließen [Zustand: Vorschrift +1, Ruf Kirche +1] → 269
@@ -684,103 +748,99 @@ Draußen lag Porto Azul im Abendlicht, schön und teuer. Drinnen musste Sela ent
 
 ## 268
 
-Sela schrieb den Bericht selbst, mit allen Namen, allen Zeiten, allen Bedingungen, die ALEPH nicht autorisiert hatte: June als Zeugin, Lina entscheidet selbst, Denis ohne Gegenleistung, Mara frei, Schutz nur als Angebot.
+Sela schrieb den Bericht selbst, mit allen Namen, Uhrzeiten und Bedingungen, die ALEPH nicht erlaubt hatte. June war Zeugin, Lina entschied selbst, Denis bekam Hilfe ohne Gegenleistung, und Mara war frei.
 
-„Verantwortung: S. Armitage“, schrieb sie darunter, wie die Zentrale es verlangen würde, aber sie schrieb es wie ein Versprechen.
+Darunter schrieb sie: *Verantwortung: S. Armitage.*
 
-Milo las es zweimal. „Sie lassen dich den Preis zahlen.“
+„Sie werden dich den Preis zahlen lassen“, sagte Milo.
 
-„Das ist fair“, sagte Sela. „Ich habe es angeboten, geschwiegen oder gesprochen. Ich trage es. Und wenn es gut geht, gehört der Sieg Lina, June, Denis und Mara. Nicht mir. Nicht ALEPH.“
+„Das ist gerecht“, sagte Sela. „Wenn es gut ausgeht, gehört der Erfolg Lina, June, Denis und Mara, nicht mir und nicht ALEPH.“
 
-DAK-7 neigte den Kopf. „Ich protokolliere: Sela Armitage hat eine Karriere für eine Lizenz riskiert, die nicht ihre ist. Menschen würden das Liebe nennen. Ich nenne es eine interessante Fehlfunktion.“
+„Sela Armitage riskiert ihren Beruf für eine Lizenz, die ihr nicht gehört“, sagte Dakini. „Ich nenne das eine interessante Störung.“
 
 June ging an ihnen vorbei, müde und aufrecht. „Was immer Lina entscheidet, ihr steht an der Tür.“
 
-„Richtig stehen wir“, sagte Sela. „Als Zeugen. Nicht als Besitzer.“
+„Als Zeugen“, sagte Sela. „Nicht als Besitzer.“
 
 **[Weiter → 273]**
 
 ## 269
 
-Milo schloss Verfahren und Zeugenliste, langsam, trocken, unaufhaltsam: Anhörung, Übertragung, Klauseln, Käufer, Braga, Ibarra, Stiftung, Rückfall. Anselm unterschrieb, Priya Sen aus dem Archiv, Tomas Brek von seiner Trage, June für die Betroffenen, Denis auf Seite vierzig.
+Milo schloss das Verfahren und die Liste der Zeugen ab. Anhörung, Übertragung, Klauseln und Käufer standen nun in den Akten. Anselm unterschrieb, dann Priya Sen aus dem Archiv, Tomas Brek, June und Denis.
 
-„Verfahren schützt Menschen, wenn man es zwingt“, sagte Milo.
+„Ein Verfahren schützt Menschen, wenn man es dazu zwingt“, sagte Milo.
 
-„Dann zwingen wir es“, sagte Sela. „Jeder Name protokolliert, jede Übergabe vor Zeugen, Linas Wahl als ihre eigene, nicht als Ergebnis.“
+„Dann zwingen wir es“, sagte Sela. „Jede Übergabe geschieht vor Zeugen. Und Linas Wahl gilt als ihre eigene.“
 
-Filipe Andrade packte seine Karten ein und ging, ohne Stille, ohne Cube, ohne Lizenz. Braga verlor den Markt, ALEPH behielt den Vorgang, Sela blieb SSS unter Beobachtung. Sicherer als der Handel, schlechter als ein Leben ohne Formular.
+Bragas Anwalt packte seine Papiere ein und ging ohne Cube und ohne Lizenz. Braga hatte das Geschäft verloren. ALEPH behielt die Akte, und Sela würde beobachtet werden. Das war sicherer als der Handel, auch wenn ein Leben ohne Formulare schöner wäre.
 
-Anselm faltete die Hände. „Gehört wurden die Lebenden. Gefragt wurde die Gespeicherte.“
+„Die Gespeicherte wurde gefragt“, sagte Anselm.
 
-Sela nickte. „Und sie hat geantwortet. Das schreiben wir groß, Milo. Größer als jeden Vorgang.“
+„Und sie hat geantwortet“, sagte Sela. „Das schreiben wir groß, Milo.“
 
 **[Weiter → 273]**
 
 ## 270
 
-Sela trug den Preis offen: Ein Angebot war gehört, gewogen oder bezahlt worden — Bragas oder ALEPHs — und Porto Azul wusste jetzt, was eine Rückkehr kosten konnte.
+Sela sprach offen aus, was der Preis war. Ein Angebot war gemacht worden, von Braga oder von ALEPH. Nun wusste ganz Porto Azul, was eine Rückkehr kosten kann.
 
-„Institutionen merken sich Linas Namen“, sagte Milo. „Auch wenn sie frei entscheidet.“
+„Die großen Stellen merken sich Linas Namen“, sagte Milo. „Auch wenn sie frei entschieden hat.“
 
-„Dann merken wir uns ihre Namen auch“, sagte Sela. „Braga, Ibarra, Stiftung, Zentrale. Zeugen sind Gedächtnis mit Unterschrift.“
+„Dann merken wir uns ihre Namen auch“, sagte Sela. „Braga, Ibarra, die Stiftung und unsere Zentrale.“
 
-Prisha sah auf die Wiege, die Werte, den Körper oder das Warten, je nachdem, was Lina gewählt hatte. „Schutz ist ein Angebot. Keine Aufsicht. Das hast du gesagt. Jetzt musst du es leben, wenn die Zentrale anruft.“
+Prisha sah zur Wiege. „Du hast gesagt: Schutz ist ein Angebot und keine Aufsicht. Daran musst du dich halten, wenn die Zentrale anruft.“
 
-Sela fühlte die blanke Dienstmarke an der Brust. „Ich lebe es. Fair heißt ablehnbar. Auch für mich. Auch gegenüber ALEPH.“
+Sela spürte die Dienstmarke an der Brust. „Das werde ich. Fair ist nur, was man ablehnen kann. Auch mir gegenüber.“
 
-June hielt Denis' Buch wie einen Anker. „Dann steht ihr an der Tür, ohne sie zu besitzen.“
+June hielt Denis’ Buch. „Dann steht ihr an der Tür und nehmt sie euch nicht.“
 
-„Genau dort“, sagte Sela. „Schön und teuer. Immer beides.“
+„Genau“, sagte Sela.
 
 **[Weiter → 273]**
 
 ## 271
 
-Sela sicherte Klinik und Hafen nach Linas Stimme, weil Braga Niederlagen selten ohne zweite Welle akzeptierte. DAK-7 aufs Dach, Kian in die Schatten, Vera und Mara an die Boote, Prisha an die Wiege, Milo an die Zeugenliste.
+Sela sicherte die Klinik und den Hafen. Braga gab selten nach nur einer Niederlage auf. Dakini ging auf das Dach, Kian in die Schatten, Vera und Mara zu den Booten, Prisha zur Wiege.
 
-„Keine Toten ohne Namen“, sagte sie. „Keine Verwundeten ohne Meldung. Keine Entscheidung über Lina, während wir sie sichern.“
+„Kein Verletzter bleibt ungemeldet“, sagte Sela. „Und wir entscheiden nichts über Lina.“
 
-Bragas letzte Leute legten ab, ohne Cube, ohne Lizenz, ohne Stille. Tiago, verwundet und Zeuge, rief ihren Namen. Rui ließ den Motor aus. Duarte kochte Kaffee für Fremde, weil Porto Azul so war.
+Bragas letzte Leute fuhren ab, ohne Cube und ohne Lizenz. Tiago rief seinen Namen, statt zu schießen. Der Fischer Duarte kochte Kaffee für Fremde.
 
-DAK-7 meldete: „Hof leer, Mole gesichert, Wiege unberührt. Keine Toten. Drei Verwundete, alle mit Namen.“
+„Der Hof ist leer, die Mole sicher, die Wiege unberührt“, meldete Dakini.
 
-Milo sagte: „Befehl ausgeführt. Jetzt muss er nur noch richtig gewesen sein.“
+„Befehl ausgeführt“, sagte Milo. „Jetzt muss er nur noch richtig gewesen sein.“
 
-„Das entscheidet, was wir mit den Namen tun“, sagte Sela und sah Mara an der Tür, June im Keller, Denis am Buch. „Und Lina hat entschieden. Wir bewachen nur die Tür.“
+Sela sah zu Mara, June und Denis. „Lina hat entschieden“, sagte sie. „Wir bewachen nur die Tür.“
 
 **[Weiter → 273]**
 
 ## 272
 
-Sela blieb bei June, Denis und der Wiege, während draußen Berichte, Boote und Anwälte Porto Azul verließen. Es war keine Taktik. Es war Wache halten, und Wache halten war auch eine Form von Kampf.
+Sela blieb bei June, Denis und der Wiege, während draußen die Anwälte und Boote Porto Azul verließen. Wache zu halten ist auch eine Art zu kämpfen.
 
-Denis lag blass und stur, Papierbuch in Reichweite, Seite vierzig aufgeschlagen. June saß bei der Wiege oder am Fenster, je nachdem, was Lina gewählt hatte, müde und aufrecht.
+Denis lag blass im Bett, sein Notizbuch in Reichweite. June saß daneben, müde und aufrecht.
 
 „Er hat nach Lina gefragt“, sagte June. „Nicht nach sich.“
 
-„Prisha sagt, er wird leben“, sagte Sela. „Mit Narbe und Meinung dazu. Lina hat entschieden, June. Nicht ich, nicht die Kirche, nicht Braga, nicht ALEPH.“
+„Er wird wieder gesund“, sagte Sela. „Und Lina hat entschieden, June. Nicht ich, nicht die Kirche, nicht Braga und nicht ALEPH.“
 
-June nickte langsam. „Dann hören wir zu. Und besuchen sie, oder empfangen sie, oder warten drei Tage, wie sie es gesagt hat. Ihre Tür, Sela.“
+June nickte langsam. „Dann halten wir uns an das, was sie gesagt hat. Es ist ihre Tür.“
 
-„Ihre Tür“, sagte Sela. „Ich bewache sie, ohne sie zu besitzen.“
+„Ihre Tür“, sagte Sela. „Ich bewache sie.“
 
-Draußen brannten die Lichter des Hafens. Drinnen atmete ein Name weiter, frei und teuer und schön.
+Draußen brannten die Lichter am Hafen.
 
 **[Weiter → 273]**
 
 ## 273
 
-Am letzten Abend in Porto Azul, bevor Zählung und Ausgang alles in Stufen sortierten, stand Sela auf der Kliniktreppe und sah Hafen, Lagerhäuser und die weiße Treppe, auf der Mara ihren Namen gerufen hatte, statt Deckung zu suchen.
+Am letzten Abend stand Sela auf der Treppe der Klinik. Von dort sah sie den Hafen und die Stelle, an der Mara ihren Namen gerufen hatte.
 
-Kian kam aus den Schatten, Prisha aus der Klinik, Milo mit Kaffee für alle, DAK-7 vom Dach: „Du siehst aus wie eine Frage.“ June ging an ihnen vorbei, müde und aufrecht, Mara stand im Türlicht, eine Gardistin, die eine Tür bewachte, ohne sie zu besitzen.
+Kian kam aus dem Schatten, Prisha aus der Klinik, und Milo brachte Kaffee für alle. „Du siehst aus wie eine Frage“, sagte Dakini vom Dach. June ging vorbei, müde und aufrecht. Mara stand im Licht der Tür.
 
-„Was immer Lina entscheidet“, sagte June, „ihr steht an der Tür.“
+Sela spürte ihre Dienstmarke. Auf der Rückseite stand noch immer kein Name. Was eine Posthumane behalten will, muss sie selbst festhalten.
 
-„Richtig stehen wir“, sagte Sela.
-
-Sie fühlte die Dienstmarke an der Brust, blank, ohne Namen, wie ALEPH sie ausgab. Was Posthumane behielten, mussten sie selbst behalten: Namen, Träume, eine Stimme, die ihren Namen sagte.
-
-Jetzt musste Sela entscheiden, was sie in den Bericht, in die Marke und in ihr eigenes Gedächtnis schrieb — Vorschrift, Preis, Befehl oder Namen. Linas Wahl blieb in jeder Stufe ihre eigene. Das hatte sie gehört, und das würde sie nicht wegprotokollieren.
+Jetzt musste Sela entscheiden, was sie in ihren Bericht und in ihr Gedächtnis schrieb. Ging es um die **Vorschrift**, um den **Preis**, um den **Befehl** oder um die **Namen**? Linas Wahl blieb in jedem Fall ihre eigene.
 
 **[1]** Sela schreibt Namen in Bericht und Marke [Zustand: Namen +1, Beziehung June +1] → 274
 **[2]** Sela schließt Verfahren, Anhörung und Übertragung [Zustand: Vorschrift +1, Ruf Kirche +1] → 275
@@ -790,101 +850,93 @@ Jetzt musste Sela entscheiden, was sie in den Bericht, in die Marke und in ihr e
 
 ## 274
 
-Sela schrieb Namen in den Bericht, größer als jeden Vorgang: Lina Park, June Park, Denis Adeyemi, Mara Voss, Tomas Brek, Priya Sen, Anselm Riva, Vera Lindqvist, Tiago, Rui, Duarte, Frau Duarte, Herr Okafor.
+Sela schrieb Namen in den Bericht, größer als alles andere: Lina Park, June Park, Denis Adeyemi, Mara Voss, Tomas Brek, Priya Sen, Anselm Riva, Vera Lindqvist, Tiago, Rui und die Familie Duarte.
 
-„Das ist kein Bericht“, sagte Milo. „Das ist ein Hafenregister.“
+„Das ist kein Bericht“, sagte Milo. „Das ist ein Einwohnerverzeichnis.“
 
-„Das ist Porto Azul“, sagte Sela. „Menschen, keine Posten. Wenn die Zentrale Fragen stellt, antworten wir mit Namen.“
+„Das ist Porto Azul“, sagte Sela. „Wenn die Zentrale fragt, antworten wir mit Namen.“
 
-DAK-7 sagte: „Ich protokolliere Schönheit und Preis in derselben Zeile. Es ist meine beste Zeile.“
+„Das ist meine liebste Zeile im Protokoll“, sagte Dakini.
 
-June ging an ihnen vorbei und nickte. Mara stand im Türlicht. Sela nahm die Dienstmarke von der Brust und sah die blanke Rückseite an, wo noch kein Name stand.
+Sela nahm die Dienstmarke ab und sah auf die leere Rückseite. „Lina. June. Mara. Sela“, sagte sie leise. Diese Namen wollte sie behalten, auch wenn sich Körper und Aufträge ändern.
 
-„Lina. June. Mara. Sela“, sagte sie leise. „Keine Nummer, kein Vorgang. Nur Namen, die ich behalten will, wenn Körper und Aufträge wechseln.“
-
-Porto Azul lag im Abendlicht, schön und teuer, und kein Name war umsonst gewesen.
+Porto Azul lag im Abendlicht, und kein Name war umsonst gewesen.
 
 **[Weiter → 279]**
 
 ## 275
 
-Sela schloss Verfahren, Anhörung und Übertragung mit Milo, Anselm und Denis' Papierbuch: Lebende gehört, Gespeicherte gefragt, Käufer schweigend, Lizenz bei Lina, Zeugen überall.
+Sela schloss mit Milo und Anselm das Verfahren ab. Die Lebenden waren gehört, die Gespeicherte gefragt, und die Käufer hatten geschwiegen. Die Lizenz lag bei Lina.
 
-„Verfahren schützt, wenn man es zwingt“, sagte Milo.
+„Ein Verfahren schützt, wenn man es dazu zwingt“, sagte Milo.
 
-„Dann zwingen wir es weiter“, sagte Sela. „Jede Übergabe vor Zeugen, jede Unterschrift lesbar, Linas Wahl als ihre eigene.“
+„Dann zwingen wir es weiter“, sagte Sela. „Jede Übergabe vor Zeugen und jede Unterschrift lesbar.“
 
-Anselm faltete die Hände. „Gott und Bürokratie waren sich ausnahmsweise einig.“
+„Gott und die Formulare waren sich ausnahmsweise einig“, sagte Anselm.
 
-Prisha sah auf die Wiege. „Technisch bereit war nie genug. Menschlich bereit heißt gefragt.“
-
-Sela steckte die Dienstmarke wieder an und unterschrieb den Bericht, weil Verfahren Menschen schützen konnten, wenn man sie zwang. Sicherer als der Handel, schlechter als ein Leben ohne Formular — aber Lina gehörte sich selbst, und das stand jetzt in Akten, die Braga nicht löschen konnte.
-
-Draußen brannten die Hafenlichter. Drinnen atmete ein Name weiter.
+Sela steckte die Dienstmarke wieder an und unterschrieb. Ein Leben ohne Formulare wäre schöner. Aber Lina gehörte nun sich selbst, und das stand in Akten, die Braga nicht löschen konnte.
 
 **[Weiter → 279]**
 
 ## 276
 
-Sela wog die Dienstmarke in der Hand und wusste, dass ein faires Angebot immer noch ein Angebot war, das man ablehnen durfte. Bragas Preis, ALEPHs Preis, ihr eigener Preis — alle lagen auf dem Tisch wie Karten, die Filipe Andrade nicht mehr spielen konnte.
+Sela wog die Dienstmarke in der Hand. Auch ein faires Angebot bleibt ein Angebot, das man ablehnen darf. Bragas Preis, ALEPHs Preis und ihr eigener Preis: Alle lagen nun offen.
 
 „Du trägst eine Schuld“, sagte Milo.
 
-„Ich trage Namen“, sagte Sela. „Schuld ist nur die Rechnung dafür, dass ich sie nicht besessen habe.“
+„Ich trage Namen“, sagte Sela.
 
-Prisha trat dazu. „Lina entscheidet frei. Institutionen merken sich ihren Namen. Du auch. Das ist der Preis.“
+„Lina ist frei“, sagte Prisha. „Aber die großen Stellen kennen jetzt ihren Namen, und du auch. Das ist der Preis.“
 
-June hielt Denis' Buch. „Dann steht ihr an der Tür, ohne sie zu besitzen. Auch wenn es teuer ist.“
+June hielt Denis’ Buch. „Dann passt ihr auf, ohne sie euch zu nehmen, auch wenn es teuer wird.“
 
-Sela nickte und steckte die Marke wieder an. Schön war Porto Azul im Abendlicht, und es hatte seinen Preis, und kein Name war umsonst gewesen — auch nicht der einer Posthumanen, die endlich lernte, dass Fairness ablehnbar bleiben musste.
+Sela nickte und steckte die Marke wieder an. Sie hatte gelernt, dass man Fairness ablehnen können muss, sonst ist sie keine.
 
 **[Weiter → 279]**
 
 ## 277
 
-Sela polierte die Dienstmarke für die Ehrung, die die SSS ihr geben würde, und las vorher die Namen der Verwundeten, zweimal, damit der Glanz nicht lauter wurde als Tiago, Rui und die kleine Marta.
+Sela polierte die Dienstmarke für die Ehrung, die ihre Einheit ihr geben würde. Vorher las sie die Namen der Verletzten, zweimal, damit der Glanz nicht wichtiger wurde als Tiago und Rui.
 
-„Dach, Treppe, Mole gehalten“, sagte Milo. „Klinik gesichert. Kampf gewonnen.“
+„Dach, Treppe und Mole gehalten, Klinik gesichert“, sagte Milo. „Kampf gewonnen.“
 
-„Verwundete haben Namen“, sagte Sela. „Tote — wenn mein Weg sie kostete — stehen in Denis' Buch, ausgesprochen, nicht gezählt. Die SSS ehrt mich für das Falsche zuerst. Ich lese die Namen, damit ich das Richtige nicht vergesse.“
+„Die Verletzten haben Namen“, sagte Sela. „Meine Einheit ehrt mich zuerst für das Falsche. Ich lese die Namen, damit ich das Richtige nicht vergesse.“
 
-DAK-7 sagte vom Dach: „Keine Toten ohne Namen. Ich habe es protokolliert. Es ist ein guter Befehl, auch wenn er kein Befehl war.“
+„Ich habe es notiert“, sagte Dakini. „Ein guter Befehl, obwohl es keiner war.“
 
-Mara stand im Türlicht, June ging vorbei, Prisha schloss die Klinikakte. Sela steckte die Marke an, blank und glänzend, und wusste: Ein gesicherter Vorgang war noch kein Mensch. Aber eine bewachte Tür konnte einer sein, wenn Lina selbst entschied, hindurchzugehen oder zu warten.
+Sela steckte die Marke an. Eine gesicherte Akte ist noch kein Mensch. Aber eine bewachte Tür kann einem Menschen helfen, selbst zu entscheiden.
 
 **[Weiter → 279]**
 
 ## 278
 
-Sela übergab Bericht und Beweise an June — und durch June an Lina, wann immer sie sie lesen, hören oder ablehnen wollte. In Denis' Papierbuch kopiert, von Milo bezeugt, von Prisha versiegelt, von Anselm gehört.
+Sela übergab Bericht und Beweise an June, damit Lina sie lesen, hören oder auch ablehnen konnte. Alles stand in Denis’ Notizbuch, von Milo bezeugt und von Prisha versiegelt.
 
-„Die Akte gehört den Betroffenen“, sagte sie. „ALEPH bekommt eine Kopie als Zeuge, die Kirche eine als Anhörung, Braga keine als Ware. Lina bekommt das Original und das Nein und das Warten.“
+„Die Akte gehört denen, die es betrifft“, sagte Sela. „ALEPH und die Kirche bekommen Kopien. Braga bekommt nichts. Lina bekommt das Original.“
 
-June hielt das Buch wie einen Anker. „Sie geben mir Macht, Sela.“
+June hielt das Buch fest. „Sie geben mir Macht, Sela.“
 
-„Ja“, sagte Sela. „Darum gebe ich sie Ihnen und nicht mir.“
+„Ja. Darum gebe ich sie Ihnen und nicht mir.“
 
-Milo sah sie an. „Die SSS wird Fragen stellen.“
+„Die Zentrale wird Fragen stellen“, sagte Milo.
 
-„Dann beantworten wir sie mit Namen.“
+„Dann antworten wir mit Namen.“
 
-Kian meldete vom Hafen, dass Bragas Boote ablegten. DAK-7 sagte: „Ich mag diesen Ausgang. Er riecht nach Papier und Meer.“
-
-Sela bewachte die Tür, ohne sie besitzen zu wollen, und Porto Azul atmete salzig und schuldig und schön.
+Kian meldete, dass Bragas Boote abgelegt hatten. „Ich mag diesen Ausgang“, sagte Dakini. „Er riecht nach Papier und Meer.“
 
 **[Weiter → 279]**
 
 ## 279
 
-Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zähle alle Punkte aus den neun Entscheidungen dieses Akts — **Vorschrift, Preis, Befehl, Namen**. Endet dein Buch mit Alarm 3, bekommt Preis einen Punkt dazu. Die höchste Zahl bestimmt deine Ausgangsstufe. Bei Gleichstand gilt die Stufe mit dem höheren Preis, in dieser Reihenfolge: Preis vor Befehl vor Vorschrift vor Namen. Notiere deine Stufe mit der Zählung, zum Beispiel *Namen 2, Vorschrift 1*. Keine Stufe ist ein Sieg ohne Rechnung, und Linas Wahl bleibt in jeder Stufe ihre eigene — das hast du in Abschnitt 262 bis 266 gehört.
+Jetzt entscheidet nicht der Würfel, sondern das, was du gewählt hast. Zähle die Punkte aus den neun Entscheidungen dieses Akts: **Vorschrift, Preis, Befehl und Namen**. Steht dein Alarm am Ende auf 3, bekommt Preis einen Punkt dazu. Die höchste Zahl bestimmt dein Ende. Bei Gleichstand gilt diese Reihenfolge: Preis vor Befehl, Befehl vor Vorschrift, Vorschrift vor Namen. Schreib dein Ende mit den Zahlen auf, zum Beispiel *Namen 2, Vorschrift 1*. Kein Ende ist ein Sieg ohne Nachteil. Linas Wahl bleibt in jedem Fall ihre eigene.
 
-**Vorschrift:** Anhörung, Zeugen und Übertragung machen die Lizenz zu einem Verfahren, das Lina schützt und sie zugleich in Akten hält. Braga verliert den Markt, ALEPH behält den Vorgang, Sela bleibt SSS unter Beobachtung. Sicherer als der Handel, schlechter als ein Leben ohne Formular.
+**Vorschrift:** Anhörung, Zeugen und Übertragung machen aus der Lizenz ein ordentliches Verfahren. Es schützt Lina, hält sie aber auch in den Akten. Braga verliert sein Geschäft, ALEPH behält die Akte, und Sela wird beobachtet.
 
-**Preis:** Ein Angebot wurde gehört, gewogen oder bezahlt — Bragas oder ALEPHs —, und Porto Azul weiß jetzt, was eine Rückkehr kosten kann. Lina entscheidet frei, aber Institutionen merken sich ihren Namen. Sela trägt eine Schuld, die kein Auftrag tilgt.
+**Preis:** Ein Angebot von Braga oder ALEPH wurde gehört, abgewogen oder bezahlt. Porto Azul weiß jetzt, was eine Rückkehr kosten kann. Lina entscheidet frei, aber große Stellen merken sich ihren Namen. Sela trägt eine Schuld.
 
-**Befehl:** Dach, Treppe oder Mole wurden gehalten, der Kampf gewonnen, die Klinik gesichert. Verwundete haben Namen, Tote — wenn dein Weg sie kostete — stehen in Denis' Buch, ausgesprochen, nicht gezählt. Die SSS ehrt Sela, und ehrt sie für das Falsche zuerst.
+**Befehl:** Dach, Treppe oder Mole wurden gehalten, der Kampf gewonnen und die Klinik gesichert. Die Verletzten und Toten werden beim Namen genannt. Die Einheit ehrt Sela, zuerst aber für das Falsche.
 
-**Namen:** Cube, Patienten, June und Lina wurden als Menschen gelesen, nicht als Vorgänge. Die Lizenz gehört der Rückkehrerin, Schutz ist ein Angebot und keine Aufsicht. Porto Azul behält Zeugen, Braga behält Feinde, und Sela bleibt — aus Glauben an Namen.
+**Namen:** Lina, June und die Patienten wurden als Menschen behandelt und nicht als Fälle. Die Lizenz gehört Lina, und Schutz ist nur ein Angebot. Porto Azul behält Zeugen, Braga behält Feinde, und Sela bleibt.
 
 **Was dein Ende entscheidet:** Es zählen die Punkte aus den neun Entscheidungen dieses Akts. Dein Alarm wirkt mit: Bei Alarm 3 bekommt Preis einen Punkt dazu.
 
@@ -892,8 +944,20 @@ Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zä
 
 ## 280
 
-Am letzten Abend in Porto Azul stand Sela auf der Kliniktreppe und nahm die Dienstmarke von der Brust. Sie war blank, wie ALEPH sie ausgab: kein Name, keine Nummer, nur das Zeichen der SSS, das sagte *diese Person dient* und nicht, wer sie war. Kian kam aus den Schatten des Hafens, Prisha aus der Klinik, Milo mit Kaffee für alle, und DAK-7 sagte vom Dach: „Du siehst aus wie eine Frage.“ June ging an ihnen vorbei, müde und aufrecht, und Mara stand im Türlicht, die eigene Marke an der Brust, eine Gardistin, die eine Tür bewachte, ohne sie zu besitzen.
+Am letzten Abend stand Sela auf der Treppe der Klinik und nahm ihre Dienstmarke in die Hand. Auf der Rückseite stand kein Name und keine Nummer. Die Marke sagte nur, dass ihre Trägerin dient, nicht, wer sie ist.
 
-In **Vorschrift** steckte Sela die Marke wieder an und unterschrieb den Bericht, weil Verfahren Menschen schützen können, wenn man sie zwingt. In **Preis** wog sie die Marke in der Hand und wusste, dass ein faires Angebot immer noch ein Angebot war, das man ablehnen durfte. In **Befehl** polierte sie die Marke für die Ehrung und las vorher die Namen der Verwundeten, zweimal, damit der Glanz nicht lauter wurde als Tiago, Rui und die kleine Marta. In **Namen** ritzte sie mit Prishas Werkzeug vier Worte in die blanke Rückseite: *Lina. June. Mara. Sela.* Keine Nummer, kein Vorgang — nur Namen, die sie behalten wollte, wenn Körper und Aufträge wechselten.
+Kian, Prisha und Milo kamen zu ihr. „Du siehst aus wie eine Frage“, sagte Dakini. June ging vorbei, und Mara bewachte die Tür.
 
-„Was immer Lina entscheidet“, sagte June im Vorbeigehen, „ihr steht an der Tür.“ — „Richtig stehen wir“, sagte Sela und steckte die Marke wieder an. Schön war Porto Azul im Abendlicht, und es hatte seinen Preis, und kein Name war umsonst gewesen — auch nicht der einer Posthumanen, die endlich auf ihrer eigenen Marke stand.
+Was Sela nun tat, hing von deinem Ende ab.
+
+Bei **Vorschrift** steckte Sela die Marke wieder an und unterschrieb den Bericht, weil ein Verfahren Menschen schützen kann.
+
+Bei **Preis** wog sie die Marke lange in der Hand. Sie wusste, dass auch ein faires Angebot eines ist, das man ablehnen darf.
+
+Bei **Befehl** polierte sie die Marke für die Ehrung und las vorher zweimal die Namen der Verletzten.
+
+Bei **Namen** ritzte sie mit einem Werkzeug von Prisha vier Worte in die Rückseite: *Lina. June. Mara. Sela.*
+
+„Was immer Lina entscheidet“, sagte June im Vorbeigehen, „ihr steht an der Tür.“
+
+„Da stehen wir richtig“, sagte Sela. Kein Name war umsonst gewesen, auch ihr eigener nicht.
