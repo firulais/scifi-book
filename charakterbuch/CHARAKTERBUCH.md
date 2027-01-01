@@ -9289,6 +9289,70 @@ Er gehört zum Prüfteam. Seinen Vornamen kennt niemand.
 
 *Freizeit-Stimmungsbild: S. Marek*
 
+## 202. Pater Anselm Riva
+
+**Kirche / Lizenzarchiv · Arzt und Beobachter**
+
+Er ist Priester und Arzt. Er fragt zuerst, wer ein Mensch ist, und erst danach, wem die Akte gehört.
+
+**Rufnamen:** Pater Anselm Riva [5 5a]; Anselm Riva [5 5a]; Pater Anselm [5 5a]; Riva [5 5a]
+
+**Weiteres:** Bereitet die Anhörung vor, in der die Angehörigen sprechen dürfen. Er glaubt an Namen, nicht an Akten.
+
+**Leben und Familie:** Priester und Arzt in Vatikanstadt-Neu, Lizenzarchiv. Familie sind die Patienten und die Gespeicherten, deren Namen er ausspricht, wenn sonst nur Nummern gelesen werden.
+
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Kirchenbeobachter am Lizenzarchiv, weil er als Arzt zuerst fragt, wer der Mensch ist, und erst danach, wem die Akte gehört. Gut: ließ in Anhörungen Angehörige sprechen, die nach Vorschrift nur Zuschauer gewesen wären. Schlecht: unterschrieb einst eine Warteliste, die er für Ordnung hielt, bis er begriff, dass Ordnung auch ein Preis sein kann. Er steht bei Mara statt eines reinen Archivbeamten, weil die Lizenzfrage einen Menschen braucht, der beides kennt: die Akte und den Puls.
+
+**Preis:** Glaube an Namen oder Gehorsam gegenüber der Institution, die die Namen verwaltet.
+
+**Andenken:** Die Liste der Gehörten, handschriftlich, ohne Aktenzeichen.
+
+**Beziehungen:** Mara: Gardistin und Zeugin, nicht Tilgung. June: Angehörige, nicht Adresse. Noemi: Akte und Spiegelung. Vera: Wache an der Tür. Prisha: Kollegin gegenüber.
+
+**Hierarchie:** Kirchen-Lizenzrat → **Pater Anselm Riva** (Beobachter/Arzt) → Anhörung und Archiv; daneben Vera Lindqvist (Garde) → Mara Voss (Swiss Guard Lieutenant im Roman) → Denis Adeyemi. Anselm befiehlt Mara nicht; er bezeugt.
+
+**Roman: The Licence:** Was nicht im Roman steht: Anselm spricht vor jeder Anhörung die Namen der Gespeicherten aus, deren Angehörige nicht kommen konnten. Lina Parks Name stand schon auf dieser Liste, bevor ihre Anhörung angesetzt war.
+
+**Der warme Container:** Patienten, Angehörige, June mit Linas Jacke, Mara als Zeugin.
+
+**Freizeit:** Klinikrunden ohne Dienstplan, Gebet ohne Publikum, Suppe für Wartende. Kleidung: Priesterkleidung unter Arztkittel, beides abgetragen.
+
+**Spielkarte-Hinweis:** Arzt/Spezialist, keine schwere Waffe als Rolle. Army-geprüft (Stand 2026-12-29): als Trauma-Doc geführt, 14 Punkte, 0 SWC. Roman-WIP nicht gesetzt — Profilwert am Tisch. „Was kann ich jetzt tun?“ Verwundete versorgen / Anhörung bezeugen / Lizenzakte mit Namen lesen, nicht mit Nummer.
+
+**Prompt-Profil:** Älterer Arzt und Priester, abgetragener Arztkittel über dunkler Priesterkleidung, ruhiger aufmerksamer Blick.
+
+## 203. Hauptmannin Vera Lindqvist
+
+**PanOceania · Garde-Ausbilderin**
+
+Sie bildet die Swiss Guard aus. Sie prüft, ob Mara aus Überzeugung handelt oder nur Befehle befolgt.
+
+**Rufnamen:** Vera Lindqvist [5 5a]; Lindqvist [5 5a]
+
+**Weiteres:** Steht bei den Anhörungen an der Tür und unterschreibt, wenn Namen protokolliert werden.
+
+**Leben und Familie:** Garde-Ausbilderin in Vatikanstadt-Neu. Familie ist die Garde, die sie ausbildet, und die Rekruten, deren Namen sie kennt, bevor sie ihre Akten kennt.
+
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Ausbilderin der Swiss Guard, weil sie Gehorsam und Glauben auseinanderhalten kann: Ein Befehl ist kein Glaubenssatz. Gut: stellte sich bei einer Anhörung an die Tür, statt die Zeugen nach Vorschrift draußen warten zu lassen. Schlecht: ließ einst einen Rekruten durchfallen, dessen Zweifel sie für Schwäche hielt, und weiß heute, dass es Ehrlichkeit war. Sie prüft Mara statt eines reinen Vorgesetzten, weil Mara keine Vorgesetzten mehr erträgt, die nur Unterschriften sind.
+
+**Preis:** Die Garde schützen oder die Menschen, die die Garde schützen soll.
+
+**Andenken:** Die Dienstliste mit den Namen der Rekruten, handschriftlich korrigiert.
+
+**Beziehungen:** Mara: Prüfung, die zu Respekt wird. Anselm: Tür und Altar, beide Wache. June/Denis: Schutzliste. Elias Brandt: Rekrut, dessen Name zählt.
+
+**Hierarchie:** Kirchen-Lizenzrat / Garde-Kommando → **Hauptmannin Vera Lindqvist** → Mara Voss (Swiss Guard Lieutenant im Roman) → Denis Adeyemi; Anselm Riva daneben als Beobachter/Arzt. In den Army-Listen ist Vera der Listen-Lieutenant, weil die Swiss Guard keine Lieutenant-Option hat.
+
+**Roman: The Licence:** Was nicht im Roman steht: Vera führt über jede Gardistin zwei Listen: die offizielle und die mit den Fragen, die sie gestellt hat. Maras zweite Liste ist die längste. Vera hat sie nie als Mangel eingetragen.
+
+**Der warme Container:** Rekruten, Mara, June und Denis unter Garde-Schutz.
+
+**Freizeit:** Ausbildungshof im Morgengrauen, Kapelle ohne Dienst, Briefe an Rekrutenfamilien. Uniform ohne Schmuck, Stimme ohne Lautstärke.
+
+**Spielkarte-Hinweis:** Garde-Ausbilderin. Army-geprüft (Stand 2026-12-29): als ORC Troop, Lieutenant-Option, geführt, 28 Punkte, 0 SWC, MULTI Rifle — Listen-Lieutenant, weil Swiss Guard keine Lieutenant-Option hat. Roman-WIP nicht gesetzt — Profilwert am Tisch. „Was kann ich jetzt tun?“ Linie halten / Zeugen decken / Befehl prüfen, bevor er ausgeführt wird.
+
+**Prompt-Profil:** Hauptmannin und Ausbilderin, schlichte dunkle Uniform ohne Schmuck, strenger ruhiger Blick.
+
 ## Zeitlinie
 
 Die kanonische Zeitlinie ist das Rückgrat, wir bauen keine eigene. Nur Reihenfolge, keine Jahre, solange kein Weltjahr am Original geprüft ist. Keine kanonische Figur tritt handelnd auf.

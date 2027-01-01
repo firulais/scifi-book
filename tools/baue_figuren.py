@@ -13,7 +13,7 @@ SEITEN = {"1": "roman", "1s": "roman-shasvastii", "2": "roman2", "2g": "roman2-s
           "3": "roman3", "3g": "roman3-nomads", "4": "roman4", "4a": "roman4-aleph",
           "5": "roman5", "5a": "roman5-aleph"}
 # Statisten, die mit dem Vor- oder Nachnamen einer Figur beginnen: nie markieren.
-SPERRE = ["June Park", "Ines Duarte", "Tomas Brek", "Elias Rocha", "Emil Rahn", "Emil Vargas",
+SPERRE = ["June Park", "Ines Duarte", "Tomas Brek", "Elias Rocha", "Emil Rahn", "Emil Vargas", "Sara Lindqvist", "Sofia Lindqvist",
           "Rafael Okonkwo", "Herr Okafor", "Samuel Okafor", "Ana Tavares", "Miriam Santos",
           "Sieben Jahre", "Sieben Tage", "Sieben Minuten", "Sieben Stunden"]
 
