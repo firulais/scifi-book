@@ -194,6 +194,13 @@ Alle 8 Tracks: erster und letzter Abschnitt als Datei live abrufbar (16 von 16, 
 | B | GitHub-Release-Anhänge | 0 | kein Pages-Limit | 4535 Einzeldateien unpraktisch, nicht zum Ausliefern gedacht |
 | D | Bitrate senken | 0 | kein Umzug | Audio ist schon bei 32 kbit/s; Qualität würde hörbar leiden |
 | G | Google Drive | im vorhandenen Speicher | Konto vorhanden | nicht zum Ausliefern an Webseiten gedacht: direkte Links seit 2024 oft gesperrt (403), Download-Kontingent je Datei, jede der 4535 Dateien braucht eine eigene ID; **nicht empfohlen** (nur als Sicherung oder zum Herunterladen ganzer Hörbücher geeignet) |
+| H | Bunny.net (Speicher + CDN, Firma aus Slowenien) | ca. 1 USD/Monat (Mindestbetrag, reicht bis etwa 100 GB Traffic in Europa/Nordamerika) | Konto, Zahlungsmittel | kostet etwas; keine eigene Domain nötig (Adresse *.b-cdn.net); **beste Bezahlvariante** |
+| I | Backblaze B2 | 10 GB Speicher frei, Traffic frei bis zum 3-Fachen des Speichers (hier ca. 5 GB/Monat), dann 0,01 USD/GB | Konto, für öffentlichen Bucket Zahlungsmittel | wenig Freitraffic |
+| J | Internet Archive (archive.org) | gratis | Konto | Dateien dauerhaft öffentlich im Archiv, Ladezeiten schwanken; Fanwerk mit fremder Marke, schwer zurückzuholen |
+| K | Vorlesen im Browser (Web Speech API), keine Audiodateien | gratis | Umbau des Players | Stimme und Qualität hängen vom Gerät ab, keine Figurenstimmen |
+| L | Opus statt MP3 (ca. 20 kbit/s) | gratis | alle 4535 Dateien neu kodieren (möglichst aus den Originalen), ältere iPhones prüfen | Audio dann ca. 1 GB: allein knapp an der Grenze, hilft nur zusammen mit E |
+| M | Hörbücher zusätzlich auf YouTube (ein Video je Akt) | gratis | Videos erzeugen und hochladen | ersetzt den Player auf der Website nicht, bringt aber Publikum |
+| - | Netlify (gratis nur ca. 15 GB Traffic/Monat) | | | nicht empfohlen |
 
 ### Vorschlag E im Detail
 - `firulais/scifi-audio-1`: Band 1 bis 3, rund 890 MB (knapp unter 1 GB).
