@@ -193,6 +193,7 @@ Alle 8 Tracks: erster und letzter Abschnitt als Datei live abrufbar (16 von 16, 
 | C | Cloudflare R2 | 10 GB frei, kein Traffic-Entgelt; eigene Domain nötig (jährliche Kosten) | viel Platz, wächst mit | Konto, vermutlich Zahlungsmittel; die freie r2.dev-Adresse ist gedrosselt und nur zum Testen gedacht |
 | B | GitHub-Release-Anhänge | 0 | kein Pages-Limit | 4535 Einzeldateien unpraktisch, nicht zum Ausliefern gedacht |
 | D | Bitrate senken | 0 | kein Umzug | Audio ist schon bei 32 kbit/s; Qualität würde hörbar leiden |
+| G | Google Drive | im vorhandenen Speicher | Konto vorhanden | nicht zum Ausliefern an Webseiten gedacht: direkte Links seit 2024 oft gesperrt (403), Download-Kontingent je Datei, jede der 4535 Dateien braucht eine eigene ID; **nicht empfohlen** (nur als Sicherung oder zum Herunterladen ganzer Hörbücher geeignet) |
 
 ### Vorschlag E im Detail
 - `firulais/scifi-audio-1`: Band 1 bis 3, rund 890 MB (knapp unter 1 GB).

@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Konzept: Google Drive als Audio-Ablage geprüft (nicht empfohlen) | KONZEPT-REPO-PAGES-GROESSE.md | dieser |
 | Konzept: Varianten fürs Audio (zweite GitHub-Pages-Seite, Cloudflare Pages, R2) | KONZEPT-REPO-PAGES-GROESSE.md, AUFGABEN.md | dieser |
 | Neue Bilder lokal verkleinern (WebP 82), Originale in _originale/ außerhalb von Git | tools/bildprogramm/komprimieren.py/.bat, .gitignore | dieser |
 | Konzept: Angaben zu Muse Image 2 ergänzt | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md | dieser |
