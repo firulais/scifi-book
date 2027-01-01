@@ -332,3 +332,64 @@ Noch in keinem Band als Hauptfraktion:
 - Combined Army außer Shasvastii – z. B. Morat, noch gar nicht
 - NA2 – Söldner wie Ikari Company, StarCo, Druze, Foreign Company, noch gar nicht
 - O-12 – bisher nur Nebenfigur Claire, keine eigene Sicht
+
+## Figurenkästen und Namen antippen (Rinaldo 2027-01-01)
+
+Verbindlich für jeden neuen Band und jeden Track. Hintergrund: `KONZEPT-NAMEN-OVERLAY.md`.
+
+### Was die Leser sehen
+
+- **„Figuren in diesem Abschnitt“**: in jedem Abschnitt mit mindestens einer erkannten Figur,
+  zugeklappt, direkt unter dem Abschnittsbild (ohne Bild ganz oben).
+- **„Figuren zu diesem Akt (Anzahl)“**: in jedem Akt, zugeklappt, vor dem ersten Abschnitt.
+  Enthält jede Figur aus den Abschnitten des Akts genau einmal.
+- Reihenfolge in beiden Kästen: erstes Auftreten im Text.
+- Je Figur ein Kreis (68 px, rund, Rand in Akzentfarbe) mit Namen darunter.
+- Das Bild im Kreis ist **dasselbe Ausweisbild** wie im Fenster. Keine Figurenblätter,
+  keine Ausschnitte. Ohne Ausweisbild: Initialen.
+- Ein Tipp auf Kreis oder unterstrichenen Namen öffnet dasselbe Fenster: Bild, Name,
+  „Fraktion · Rolle“, Kurzbeschreibung, „Ganze Figur ansehen“ mit Spoilerwarnung.
+- Der Schalter „Aa“ schaltet nur die Unterstreichung aus, die Kästen bleiben.
+
+### Wer im Kasten steht
+
+- Genau die Figuren, deren **Rufname** in den Absätzen des Abschnitts steht, also dieselben,
+  die im Text unterstrichen sind.
+- Nicht gezählt: Überschriften, Wahlknöpfe, Würfelkästen, Tabellen.
+- Statisten ohne Eintrag im Charakterbuch erscheinen nicht.
+
+### Was je neuer Figur ins Charakterbuch gehört
+
+1. `## Nummer. Name`
+2. Rollenzeile `**Fraktion · Rolle**` (kurz).
+3. Kurzbeschreibung: 2 bis 3 ganze Sätze, höchstens 200 Zeichen, ohne Vorwissen
+   verständlich, Stand beim ersten Auftreten, keine Spoiler.
+4. `**Rufnamen:** Voller Name [6 6g]; Vorname [6]; Nachname [6g]` (längste Form zuerst,
+   in Klammern die Seitenkürzel). Nur eindeutige Formen; Alltagswörter weglassen.
+5. `**Prompt-Profil:**` und ein Figurenbild `docs/assets/img/figur-NN-1.webp` als Vorlage.
+6. Längere Angaben in die Felder darunter, nicht in die Kurzbeschreibung.
+
+### Was je neuem Band einzurichten ist
+
+- In `tools/baue_figuren.py`: je Romanseite ein Kürzel in `SEITEN` ergänzen
+  (z. B. `"6": "roman6"`), neue gleichnamige Statisten in `SPERRE`.
+- Aufbau der Romanseite wie bisher: je Akt ein `details.klapp`, darin je Abschnitt ein
+  `details#abschnitt-N`, Text in `<p>`.
+- Der Seitengenerator baut **keine eigenen Figurenkästen**. Sie entstehen im Browser aus
+  `tools/figuren.js`. Quelle ist nur diese Datei, `docs/assets/` wird nie von Hand geändert.
+
+### Ausweisbilder und Bauen (lokal, Rinaldo)
+
+- `tools\bildprogramm\build_ausweise.bat`, danach das Übersichtsblatt `arbeit\ausweis-bogen-*.jpg`
+  ansehen. Fehlende einzeln: `python ausweis.py --nur <Nummern> --echt` im Ordner
+  `tools\bildprogramm`.
+- Der Bildjob plant nur Figuren ein, die er in `band*/manuskript*` mit vollem Namen oder
+  eindeutigem Vor- oder Nachnamen findet.
+- Dann `publish_all.bat`.
+
+### Abnahme je Band
+
+- `python tools/baue_figuren.py --pruefen`: 0 nie gefundene Rufnamen; häufige Namen
+  „ohne Zuordnung“ durchsehen.
+- Je Track: in jedem Akt beide Kästen öffnen, Bilder und Namen prüfen, ein Fenster antippen,
+  am Handy und am PC.

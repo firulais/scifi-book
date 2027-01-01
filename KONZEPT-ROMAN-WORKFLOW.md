@@ -42,6 +42,9 @@ Gemeldet werden nur Ergebnis oder echter Blocker.
 **Eine Ausnahme:** Beim Neustart der Gegenseite kommt nach Band 2 Akt 1 einmal „Zug an Claude“,
 weil der erste Versuch an Füllsätzen gescheitert ist. Passt der Akt, läuft alles ohne Halt.
 
+**Figuren:** Für jede neue Figur Rolle, Kurzbeschreibung und Rufnamen pflegen und die Figurenkästen
+prüfen: `KONZEPT-FOLGEBAENDE.md`, Abschnitt „Figurenkästen und Namen antippen“.
+
 ## Aufgabenliste (Codes stabil, Status hier nachtragen)
 
 ### Priorität 1: Gegenseite Band 2 „No Return Address“ (`band2/manuskript-shindenbutai`)

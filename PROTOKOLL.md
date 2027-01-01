@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Konzept neue Bände: Figurenkästen und Namen antippen im Detail | KONZEPT-FOLGEBAENDE.md, KONZEPT-ROMAN-WORKFLOW.md | dieser |
 | Figurenkästen je Abschnitt und Akt in allen 10 Romanseiten, runde Kreise mit Ausweisbildern. Wirkt erst nach lokalem Bauen | tools/figuren.js, tools/baue_figuren.py | dieser |
 | Neu: Webseite lokal bauen und veröffentlichen per Doppelklick | build_web.bat, publish_all.bat, README.md | dieser |
 | Bau läuft wieder mit Python 3.10 (Backslash in f-Strings entfernt) | tools/spielkarte.py, tools/baue_spielkarten.py | dieser |
