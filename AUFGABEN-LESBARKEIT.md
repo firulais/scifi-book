@@ -53,7 +53,8 @@ Konzept und Aufgaben NO-01 bis NO-09: `KONZEPT-NAMEN-OVERLAY.md`. Umgesetzt und 
 - [x] Band 5 ALEPH, Akt 1 lesen (Rinaldo) und veröffentlichen
 - [x] Band 5 ALEPH, Akt 2
 - [x] Band 5 ALEPH, Akt 3
-- [ ] Band 5 ALEPH, Akt 4 und 5
+- [x] Band 5 ALEPH, Akt 4
+- [ ] Band 5 ALEPH, Akt 5
 - [ ] Band 5 PanO
 - [ ] Band 4 (PanO und ALEPH)
 - [ ] Band 3
