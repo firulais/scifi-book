@@ -105,12 +105,9 @@ def roman3(figuren):
             wahl = ""
             if entscheidungen:
                 wahl = '<ul class="entscheidungen">' + "".join(f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">{H.inline(l)} → Abschnitt {z}</a></li>' for z, l in entscheidungen) + "</ul>"
-                zeilen = "".join(f'<li>{H.inline(l)}' + (' <strong>Hauptweg · Auto weiter</strong>' if j == 0 else '') + f' → Abschnitt {z}</li>' for j, (z, l) in enumerate(entscheidungen))
-                wirkung = ('<details class="klapp"><summary>Was deine Wahl verändert</summary><div class="klapp-inhalt"><p>Dein Spielstand trägt das selbst ein.</p><ul>' + zeilen + '</ul></div></details>')
-            else: wirkung = ""
             bild = H.figure(f"assets/img/band3-abschnitt-{n:03d}.webp", caps[n])
             tr = treffer(body, figuren); akt_figuren.append(tr)
-            inhalt = chips_feld(tr, "Figuren in diesem Abschnitt") + bild + H.md_html("\n".join(rest)) + wahl + wirkung
+            inhalt = chips_feld(tr, "Figuren in diesem Abschnitt") + bild + H.md_html("\n".join(rest)) +wahl
             abschnitte.append(H.details(H.abschnitt_titel(n, haupt), inhalt, id_=f"abschnitt-{n}"))
         akte.append(H.details(H.esc(titel) + H.lesezeit_span('band3/manuskript', nr), spotify(nr) + figuren_akt(akt_figuren) + H.md_html(H.vorspann_ohne_rueckblick(teile[0]))+"".join(abschnitte) + H.pseudo_mission(3, nr), offen=(nr == 1)))
     erst = H.erst_register_links(H.md_html((ROOT/"band3/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
@@ -191,7 +188,7 @@ def charaktere(figuren):
 </div>
 </main>
 <footer><p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder. Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p></footer>
-<script src="assets/app.js?v=20270101a"></script>
+<script src="assets/app.js?v=20270101b"></script>
 <script>
 const liste=document.getElementById('ansicht-liste-inhalt'), kacheln=document.getElementById('ansicht-kacheln-inhalt');
 const bListe=document.getElementById('ansicht-liste'), bKacheln=document.getElementById('ansicht-kacheln');

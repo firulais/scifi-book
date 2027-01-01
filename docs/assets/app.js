@@ -112,7 +112,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     +'<button type="button" id="gelesen-reset">Gelesen-Marker zurücksetzen</button></p>';
   const zeichen=haupt[0]?.querySelector(':scope > summary .haupt');
   if(zeichen){const l=document.createElement('p');l.className='haupt-legende';
-    l.append(zeichen.cloneNode(true),' Hauptweg: der Hauptweg der Geschichte');box.appendChild(l);}
+    l.append(zeichen.cloneNode(true),' Hauptweg: der Weg, wenn du immer die erste Möglichkeit wählst');box.appendChild(l);}
   const weiterAlt=document.getElementById('weiterlesen');
   if(weiterAlt)weiterAlt.after(box);else document.querySelector('main')?.prepend(box);
   // Weiterlesen je Akt: zuletzt geöffneter Abschnitt, sonst erster ungelesener Hauptweg-Abschnitt
@@ -966,7 +966,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       const roh=a.textContent.replace(/\s+/g,' ').trim();
       const h=a.querySelector('.hinweis');
       const hText=h?h.textContent.replace(/\s+/g,' ').trim():'';
-      const klammer=h?hText.match(/^\((.*)\)\s*→/):roh.match(/\[(.*?)\]\s*→/);
+      const klammer=h?['',h.dataset.roh||'']:roh.match(/\[(.*?)\]\s*→/);
       const text=roh.replace(hText,'').trim().replace(/\s*\[.*?\]\s*→.*$/,'').replace(/\s*→\s*Abschnitt\s*\d+\s*$/,'').trim();
       auswahl[von]={ziel:ziel,text:text,zeit:Date.now(),
         wirkungen:klammer?klammer[1].split(';').map(s=>s.trim()).filter(Boolean):[]};

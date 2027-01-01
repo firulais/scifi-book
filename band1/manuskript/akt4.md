@@ -4,21 +4,7 @@
 
 Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer der großen Mächte. Akt 4 umfasst die Abschnitte 169 bis 224.
 
-**So liest du**
-
-Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
-
-**Würfeln**
-
-Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
-
-Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 12 oder weniger (Maras Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
-
-- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
-- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
-- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
-
-Beispiel: Mit einem Vorteil reicht eine 15 oder weniger.
+Wie man liest und würfelt, steht am Anfang von Akt 1.
 
 ## 169
 

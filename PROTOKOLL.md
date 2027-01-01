@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Lesbarkeit 2: Wahlfolgen in ganzen Sätzen, doppelter Wahlblock entfernt, Anleitung nur bei Akt 1, Begriffe erklärt; PDFs neu | Manuskripte, tools/hinweis.py, Bau-Skripte, docs/ | dieser |
 | Zeitlinie: Buchinhalte bei den Ereignissen ergänzt | ZEITLINIE.md, docs/zeitlinie.html | dieser |
 | Zeitlinie: Abschnitt „Die offiziellen Bücher“ (12 Titel, Jahre als Schätzung) | ZEITLINIE.md, tools/baue_zeitlinie.py, docs/zeitlinie.html | dieser |
 | Lesbarkeit: verständliche Seitenköpfe und Vorspanne; 160 Würfelstellen mit Würfelfeld, ein Alarm 1–3 durch Buch und Mission; Spielstand im Web und in den PDFs; Missionsbücher übernehmen alles aus dem Roman; PDFs neu (jetzt mit den freigegebenen Bildern) | Manuskripte, Missionsbücher, tools/wurf.*, Bau-Skripte, docs/ | dieser |

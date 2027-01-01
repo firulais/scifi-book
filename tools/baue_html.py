@@ -373,12 +373,8 @@ def vorspann_ohne_rueckblick(kopf):
 
 
 def kopftext(story, shas=False):
-    """Seitenkopf der Romane: Worum geht es, So liest du, Umfang (Konzept, Abschnitt 3)."""
-    wert = "der Druck der EI" if shas else "dein Alarm"
-    return (story + "\n\nSo liest du: Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren "
-            f"Möglichkeiten. Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt {wert}, "
-            "sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein "
-            "Fehlschlag auch sie schwerer.\n\n280 Abschnitte in fünf Akten.")
+    """Seitenkopf der Romane: Geschichte und Umfang. Die Anleitung steht einmal bei Akt 1."""
+    return story + "\n\n280 Abschnitte in fünf Akten."
 
 
 def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
@@ -399,7 +395,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css?v=20270101a">
+<link rel="stylesheet" href="assets/style.css?v=20270101b">
 </head>
 <body>
 <header>
@@ -417,7 +413,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft. Infinity-Fan-Reihe von unclesrouge.</p>
 </footer>
-<script src="assets/app.js?v=20270101a"></script>
+<script src="assets/app.js?v=20270101b"></script>
 </body>
 </html>
 """
@@ -710,7 +706,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
     +'<button type="button" id="gelesen-reset">Gelesen-Marker zurücksetzen</button></p>';
   const zeichen=haupt[0]?.querySelector(':scope > summary .haupt');
   if(zeichen){const l=document.createElement('p');l.className='haupt-legende';
-    l.append(zeichen.cloneNode(true),' Hauptweg: der Hauptweg der Geschichte');box.appendChild(l);}
+    l.append(zeichen.cloneNode(true),' Hauptweg: der Weg, wenn du immer die erste Möglichkeit wählst');box.appendChild(l);}
   const weiterAlt=document.getElementById('weiterlesen');
   if(weiterAlt)weiterAlt.after(box);else document.querySelector('main')?.prepend(box);
   // Weiterlesen je Akt: zuletzt geöffneter Abschnitt, sonst erster ungelesener Hauptweg-Abschnitt
@@ -1564,7 +1560,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       const roh=a.textContent.replace(/\s+/g,' ').trim();
       const h=a.querySelector('.hinweis');
       const hText=h?h.textContent.replace(/\s+/g,' ').trim():'';
-      const klammer=h?hText.match(/^\((.*)\)\s*→/):roh.match(/\[(.*?)\]\s*→/);
+      const klammer=h?['',h.dataset.roh||'']:roh.match(/\[(.*?)\]\s*→/);
       const text=roh.replace(hText,'').trim().replace(/\s*\[.*?\]\s*→.*$/,'').replace(/\s*→\s*Abschnitt\s*\d+\s*$/,'').trim();
       auswahl[von]={ziel:ziel,text:text,zeit:Date.now(),
         wirkungen:klammer?klammer[1].split(';').map(s=>s.trim()).filter(Boolean):[]};
@@ -2029,17 +2025,8 @@ def baue_roman(caps):
                 wahl = '<ul class="entscheidungen">' + "".join(
                     f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">{inline(l)} → Abschnitt {z}</a></li>'
                     for z, l in entscheidungen) + "</ul>"
-            wirkung = ""
-            if entscheidungen:
-                zeilen = "".join(
-                    f'<li>{inline(l)}'
-                    + (' <strong>Hauptweg · Auto weiter</strong>' if i == 0 else '')
-                    + f' → Abschnitt {z}</li>'
-                    for i, (z, l) in enumerate(entscheidungen))
-                wirkung = ('<details class="klapp"><summary>Was deine Wahl verändert</summary>'
-                           '<div class="klapp-inhalt"><p>Dein Spielstand trägt das selbst ein.</p><ul>' + zeilen + '</ul></div></details>')
             treffer = figuren_treffer(body); akt_figuren.append(treffer)
-            inhalt = figure(img, caps.get(n, f"Abschnitt {n}")) + chips_feld(treffer, "Figuren in diesem Abschnitt") + md_html("\n".join(rest)) + wahl + wirkung
+            inhalt = figure(img, caps.get(n, f"Abschnitt {n}")) + chips_feld(treffer, "Figuren in diesem Abschnitt") + md_html("\n".join(rest)) + wahl
             abschnitte.append(details(abschnitt_titel(n, haupt), inhalt, id_=f"abschnitt-{n}"))
         akte.append(details(esc(titel) + lesezeit_span('band1/manuskript', nr), spotify_embed(nr) + figuren_akt(akt_figuren) + md_html(vorspann_ohne_rueckblick(teile[0])) + "".join(abschnitte) + pseudo_mission(1, nr), offen=(nr == 1)))
     # ZB-01: ein Blatt, ein Stand — app.js baut das Zustandsblatt aus den
@@ -2273,7 +2260,7 @@ def baue_startseite():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{block("TITEL")}</title>
-<link rel="stylesheet" href="assets/style.css?v=20270101a">
+<link rel="stylesheet" href="assets/style.css?v=20270101b">
 <style>
 {block("STIL")}
 </style>
@@ -2291,7 +2278,7 @@ def baue_startseite():
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20270101a"></script>
+<script src="assets/app.js?v=20270101b"></script>
 </body>
 </html>
 """

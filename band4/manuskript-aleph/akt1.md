@@ -6,19 +6,21 @@ Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, 
 
 **So liest du**
 
-Am Ende eines Abschnitts tippst du auf „Weiter“ oder auf eine von mehreren Möglichkeiten. Bei einer Wahl ist die erste Möglichkeit der Hauptweg. Alle führen zur nächsten Wahl, aber je nach Wahl weißt oder hast du danach etwas anderes.
+Am Ende eines Abschnitts wählst du, wie es weitergeht, oder tippst auf „Weiter“. Unter jeder Möglichkeit steht, was sie für dich verändert. Der Hauptweg ist der Weg, auf dem du immer die erste Möglichkeit wählst.
 
 **Würfeln**
 
-Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du. Schaffst du sie, sinkt dein Alarm, sonst steigt er. Er entscheidet am Ende mit, wie deine Geschichte ausgeht. Spielst du die Mission, macht ein Fehlschlag auch sie schwerer.
+Manchmal musst du eine Herausforderung bestehen. Dafür würfelst du mit einem Würfel, der 20 Seiten hat. Du schaffst es mit 13 oder weniger. Diese Zahl ist die Willenskraft von Sela. Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
 
-Gewürfelt wird mit einem 20-seitigen Würfel. Du schaffst es mit 13 oder weniger (Selas Willenskraft). Würfelt eine andere Figur, steht ihre Zahl an der Stelle.
+- **Ein Vorteil** ist etwas, das du schon hast und das dir hilft, zum Beispiel ein Name, den du kennst. Jeder Vorteil erhöht deine Zahl um 3, höchstens um 6.
+- **Dein Alarm** zeigt, wie wachsam deine Gegner sind. Er beginnt bei 1 und bleibt zwischen 1 und 3. Bei 2 ziehst du 3 ab, bei 3 ziehst du 6 ab.
+- **Geschafft:** Der Alarm sinkt um 1. **Nicht geschafft:** Der Alarm steigt um 1.
 
-- Jeder Vorteil erhöht diese Zahl um 3, höchstens um 6.
-- Bei Alarm 2 ziehst du 3 ab, bei Alarm 3 ziehst du 6 ab.
-- Geschafft: Der Alarm sinkt um 1. Nicht geschafft: Er steigt um 1. Er bleibt zwischen 1 und 3.
+Beispiel: Mit einem Vorteil und Alarm 1 reicht eine 16 oder weniger.
 
-Beispiel: Mit einem Vorteil reicht eine 16 oder weniger.
+**Die Mission**
+
+Nach jedem Akt kannst du die Ereignisse mit Spielfiguren am Tisch nachspielen. Das nennt sich Mission. Was im Buch passiert ist, nimmst du dorthin mit. Das Buch funktioniert auch ohne Mission.
 
 ## 1
 

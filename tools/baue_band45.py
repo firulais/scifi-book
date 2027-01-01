@@ -185,20 +185,11 @@ def roman_html(band, track, cfg, bilder):
                     entscheidungen.append((int(m.group(4) or m.group(2)), m.group(3) or "Weiter"))
                 else:
                     rest.append(zeile)
-            wahl = wirkung = ""
+            wahl = ""
             if entscheidungen:
                 wahl = '<ul class="entscheidungen">' + "".join(
                     f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">'
                     f"{H.inline(l)} → Abschnitt {z}</a></li>" for z, l in entscheidungen) + "</ul>"
-                zeilen = "".join(
-                    f"<li>{H.inline(l)}"
-                    + (" <strong>Hauptweg · Auto weiter</strong>" if j == 0 else "")
-                    + f" → Abschnitt {z}</li>" for j, (z, l) in enumerate(entscheidungen))
-                wirkung = H.details(
-                    "Was deine Wahl verändert",
-                    "<p>Dein Spielstand trägt das selbst ein. "
-                    "</p><ul>"
-                    + zeilen + "</ul>")
             bild = ""
             if n in GEPRUEFTE_BILDER.get((band, track), set()):
                 web, caption, _ = abschnitt_bild(band, track, n)
@@ -206,7 +197,7 @@ def roman_html(band, track, cfg, bilder):
                 bild = H.figure(web, caption).replace("<figure", '<figure class="szene"', 1)
             abschnitte.append(H.details(
                 H.abschnitt_titel(n, haupt),
-                bild + H.md_html("\n".join(rest)) + wahl + wirkung,
+                bild + H.md_html("\n".join(rest)) + wahl,
                 id_=f"abschnitt-{n}"))
         akt_bild = ""
         key = cfg["akt_bilder"].get(track, {}).get(nr)

@@ -364,18 +364,11 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
             body = abschnitte[n]
             rest = [z for z in body.splitlines()
                     if not re.match(r"^\*\*(?:\[\d+\]|\[Weiter → \d+\])\*\*", z.strip())]
-            wahl, wirkung = "", ""
+            wahl = ""
             if entscheidungen[n]:
                 wahl = '<ul class="entscheidungen">' + "".join(
                     f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">{inline(l)} → Abschnitt {z}</a></li>'
                     for z, l in entscheidungen[n]) + "</ul>"
-                zeilen = "".join(
-                    f"<li>{inline(l)}"
-                    + (" <strong>Hauptweg · Auto weiter</strong>" if i == 0 else "")
-                    + f" → Abschnitt {z}</li>"
-                    for i, (z, l) in enumerate(entscheidungen[n]))
-                wirkung = ('<details class="klapp"><summary>Was deine Wahl verändert</summary>'
-                           '<div class="klapp-inhalt"><p>Dein Spielstand trägt das selbst ein.</p><ul>' + zeilen + "</ul></div></details>")
             cap = f"Abschnitt {n} · {caps[n]}"
             if bildpfade[n]:
                 bild_html = figure(bildpfade[n], cap)
@@ -386,7 +379,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
                        if f["name"].split(",")[0] in body or (f["nr"] == 9 and "Othae" in body)]
             marke = ' <span style="color:var(--text);text-transform:none">Hauptweg</span>' if n in haupt else ""
             inhalt = bild_html + chips_feld(treffer, "Figuren in diesem Abschnitt") \
-                + md_html("\n".join(rest)) + wahl + wirkung
+                + md_html("\n".join(rest)) + wahl
             teile.append(details(f"Abschnitt {n}{marke}", inhalt, id_=f"abschnitt-{n}"))
         akt_html.append(details(
             esc(akt_titel) + ' <span style="color:var(--text);text-transform:none;font-weight:400">· '
@@ -438,7 +431,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roman Shasvastii-Track — Open or Burn</title>
-<link rel="stylesheet" href="assets/style.css?v=20270101a">
+<link rel="stylesheet" href="assets/style.css?v=20270101b">
 </head>
 <body>
 <header>
@@ -456,7 +449,7 @@ def baue_html(akte, entscheidungen, haupt, caps, bildpfade, titelbild):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20270101a"></script>
+<script src="assets/app.js?v=20270101b"></script>
 </body>
 </html>
 """

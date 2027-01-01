@@ -93,12 +93,9 @@ def roman2(figuren):
             wahl=""
             if entscheidungen:
                 wahl='<ul class="entscheidungen">'+"".join(f'<li><a href="#abschnitt-{z}" data-abschnitt="abschnitt-{z}">{H.inline(l)} → Abschnitt {z}</a></li>' for z,l in entscheidungen)+"</ul>"
-                zeilen="".join(f'<li>{H.inline(l)}'+(' <strong>Hauptweg · Auto weiter</strong>' if j==0 else '')+f' → Abschnitt {z}</li>' for j,(z,l) in enumerate(entscheidungen))
-                wirkung=('<details class="klapp"><summary>Was deine Wahl verändert</summary><div class="klapp-inhalt"><p>Dein Spielstand trägt das selbst ein.</p><ul>'+zeilen+'</ul></div></details>')
-            else: wirkung=""
             bild=H.figure(f"assets/img/band2-abschnitt-{n:03d}.webp",caps[n])
             tr=treffer(body,figuren); akt_figuren.append(tr)
-            inhalt=chips_feld(tr,"Figuren in diesem Abschnitt")+bild+H.md_html("\n".join(rest))+wahl+wirkung
+            inhalt=chips_feld(tr,"Figuren in diesem Abschnitt")+bild+H.md_html("\n".join(rest))+wahl
             abschnitte.append(H.details(H.abschnitt_titel(n,haupt),inhalt,id_=f"abschnitt-{n}"))
         akte.append(H.details(H.esc(titel)+H.lesezeit_span('band2/manuskript',nr),spotify(nr)+figuren_akt(akt_figuren)+H.md_html(H.vorspann_ohne_rueckblick(teile[0]))+"".join(abschnitte)+H.pseudo_mission(2,nr),offen=(nr==1)))
     erst=H.erst_register_links(H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
