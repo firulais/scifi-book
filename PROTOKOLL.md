@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Opus-Wandler für die Hörbücher (lokal), Messung an 150 Dateien | tools/opus.py, KONZEPT-REPO-PAGES-GROESSE.md | dieser |
 | Konzept: weitere Audio-Varianten H bis M (Bunny, B2, archive.org, Browser-Vorlesen, Opus, YouTube) | KONZEPT-REPO-PAGES-GROESSE.md | dieser |
 | Konzept: Google Drive als Audio-Ablage geprüft (nicht empfohlen) | KONZEPT-REPO-PAGES-GROESSE.md | dieser |
 | Konzept: Varianten fürs Audio (zweite GitHub-Pages-Seite, Cloudflare Pages, R2) | KONZEPT-REPO-PAGES-GROESSE.md, AUFGABEN.md | dieser |

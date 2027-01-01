@@ -202,6 +202,8 @@ Alle 8 Tracks: erster und letzter Abschnitt als Datei live abrufbar (16 von 16, 
 | M | Hörbücher zusätzlich auf YouTube (ein Video je Akt) | gratis | Videos erzeugen und hochladen | ersetzt den Player auf der Website nicht, bringt aber Publikum |
 | - | Netlify (gratis nur ca. 15 GB Traffic/Monat) | | | nicht empfohlen |
 
+Messung Variante L (150 Dateien, WebM/Opus mono, 01.01.2027), hochgerechnet auf 1530 MiB MP3: 16 kbit/s ca. 830 MiB, 20 kbit/s ca. 985 MiB, 24 kbit/s ca. 1170 MiB. Lokal erstellbar mit `python tools/opus.py` (Ausgabe `_opus/`, Originale bleiben). Der Player ist noch nicht umgestellt.
+
 ### Vorschlag E im Detail
 - `firulais/scifi-audio-1`: Band 1 bis 3, rund 890 MB (knapp unter 1 GB).
 - `firulais/scifi-audio-2`: Band 4 und 5, rund 710 MB; Platz für keinen ganzen weiteren Band mehr, Band 6 bekäme eine eigene Seite.
