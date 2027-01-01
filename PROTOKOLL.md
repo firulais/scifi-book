@@ -155,3 +155,8 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 ## 2027-01-01 Claude: neue_karte_all.bat
 
 - Neue Startdatei für alle Figuren. Vorhandene Karten bleiben; `neu` überschreibt sie (mit Rückfrage), `pdf` baut die PDFs dazu. Unter Windows nicht getestet.
+
+## 2027-01-01 Claude: Karten nach Regeln
+
+- `neue_karte.py` wählt die Detailkarten aus den Army-Daten nach dem Regelbuch N5 (`tools/karten/REGELN.md` mit Seitenzahlen). Springen und Klettern nach N5.3 statt PDF v1 (Begründung dort).
+- Alle 110 Karten unter Linux erzeugt, keine läuft über. Windows und DeepSeek nicht getestet.

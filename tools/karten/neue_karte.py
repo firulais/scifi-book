@@ -83,7 +83,8 @@ def daten(fid, wahl):
         for i in eintrag.get("extra") or []:
             e = extra.get(i)
             if e:
-                out.append(f'{zoll(float(e["name"]))}″' if e.get("type") == "DISTANCE" else e["name"])
+                plus = "+" if e["name"].startswith("+") else ""
+                out.append(f'{plus}{zoll(float(e["name"]))}″' if e.get("type") == "DISTANCE" else e["name"])
         return out
 
     def namen(feld, quelle):
@@ -98,11 +99,19 @@ def daten(fid, wahl):
             modus = next((w for w in modi if "Suppressive Fire" in (w.get("properties") or [])), modi[0])
             waffen.append({**modus, "zusatz": zusaetze(e), "modi": len(modi)})
     skills = namen("skills", "skills")
+    skilltab = {x["id"]: x["name"] for x in meta["skills"]}
+    roh = {}
+    for e in (prof.get("skills") or []) + (opt.get("skills") or []):
+        for i in e.get("extra") or []:
+            if i in extra:
+                roh.setdefault(skilltab.get(e["id"]), []).append((extra[i].get("type"), extra[i]["name"]))
+    chartab = {c["id"]: c["name"] for c in fac["filters"].get("chars", [])}
+    chars = {chartab.get(c) for c in prof.get("chars") or []}
     equip = namen("equip", "equips")
     return {"armee": armee, "einheit": unit["name"].title(), "auswahl": opt["name"],
             "typ": typ.get(prof.get("type"), ""), "klasse": klasse.get(unit.get("category"), ""),
             "p": prof, "punkte": opt["points"], "swc": opt["swc"], "waffen": waffen,
-            "skills": skills, "equip": equip,
+            "skills": skills, "equip": equip, "roh": roh, "chars": chars,
             "lt": any(n == "Lieutenant" for n, _ in skills),
             "regulaer": all(o.get("type") != "IRREGULAR" for o in opt.get("orders", []))}
 
@@ -145,6 +154,46 @@ def rettet(w):
 
 def mit_zusatz(name, z):
     return f"{name} ({', '.join(z)})" if z else name
+
+
+# ---------- Was darf die Figur? (Quellen: tools/karten/REGELN.md) ----------
+# Springen/Klettern: Das Regelbuch N5 v1 sagt fest 6″. Seit N5.3 gilt erster
+# MOV-Wert + 2″, und die Army-Daten sind auf N5.3 abgestimmt (Jump/Climb mit
+# Klammerwert ersetzt die 2″). Wer nach v1 spielt: SPRUNG_V1 = True.
+SPRUNG_V1 = False
+
+
+def regeln(d):
+    sk = {n for n, _ in d["skills"]}
+    eq = {n for n, _ in d["equip"]}
+    typ = d["typ"]
+    moto, aerial = "Motorcycle" in eq, "Aerial" in sk
+    erst = zoll(d["p"]["move"][0])
+
+    def strecke(skill):
+        bonus = [zoll(float(n)) for art, n in d["roh"].get(skill, []) if art == "DISTANCE"]
+        if SPRUNG_V1:
+            return bonus[0] if bonus else 6
+        return erst + (bonus[0] if bonus else 2)
+
+    ausweich_ph, ausweich_weit = d["p"]["ph"], 2
+    for art, n in d["roh"].get("Dodge", []):
+        if art == "DISTANCE" and n.startswith("+"):
+            ausweich_weit = max(ausweich_weit, 2 + zoll(float(n)))
+        elif n == "+3":
+            ausweich_ph = d["p"]["ph"] + 3
+        elif n.startswith("PH="):
+            ausweich_ph = int(n[3:])
+    return {
+        "hinlegen": typ not in ("TAG", "VH") and not moto and not aerial,
+        "vorsichtig": typ not in ("TAG", "REM") and not moto and not aerial,
+        "klettern": not moto, "moto": moto,
+        "sprung": strecke("Jump"), "kletter": strecke("Climb"),
+        "superjump": "Super-Jump" in sk, "kletterplus": "Climbing Plus" in sk,
+        "deckung": "No Cover" not in sk, "deckung_mod": "No Cover" not in sk and "Limited Cover" not in sk,
+        "ph": ausweich_ph, "dodge": ausweich_weit, "sk": sk,
+        "hackbar": "Hackable" in d["chars"], "impetuous": "Impetuous" in d["chars"],
+    }
 
 
 # ---------- Kurze Texte: DeepSeek oder Standard ----------
@@ -201,6 +250,8 @@ def ausweis(name, nr):
 # ---------- Textdatei zusammensetzen ----------
 def karte(name, nr, d, t):
     p = d["p"]
+    r = regeln(d)
+    sk = r["sk"]
     move = "-".join(str(zoll(x)) for x in p["move"])
     erst = zoll(p["move"][0])
     struktur = "STR" if p.get("str") else "VITA"
@@ -232,28 +283,43 @@ def karte(name, nr, d, t):
 
     def schusskachel(w, reaktion):
         a = max(schuss(d, w), key=lambda x: x[2])
-        dice = "1 Würfel" if reaktion else f"{salven(w)} Würfel"
+        voll = reaktion and sk & {"Total Reaction", "Neurocinetics"}
+        eins = (reaktion and not voll) or (not reaktion and "Neurocinetics" in sk)
+        dice = "1 Würfel" if eins else f"{salven(w)} Würfel"
         return (f"Kachel: shoot | {w['name']} | BS Attack | rot | ≤{a[2]} | {a[0]}–{a[1]}″ · {dice} | "
                 f"BS {p['bs']} | {WAFFENBILD.get(w['name'], '-')}")
 
-    allgemein = [f"Kachel: dodge | Ausweichen | Dodge | violett | ≤{p['ph']} | dann 2″ weg | PH {p['ph']}"]
+    allgemein = [f"Kachel: dodge | Ausweichen | Dodge | violett | ≤{r['ph']} | dann {r['dodge']}″ weg | PH {p['ph']}"]
     nahk = [f"Kachel: cc | Nahkampf | CC Attack | orange | ≤{p['cc']} | nur Base an Base | CC {p['cc']}"]
     reset = [f"Kachel: reset | Reset | Reset | blau | ≤{p['wip']} | gegen Hacker | WIP {p['wip']}"]
     sehen = [f"Kachel: eye | Entdecken | Discover | blau | ≤{p['wip'] + 3} | bis 8″ | WIP {p['wip']}"]
     nichts = "Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -"
     z += ["", "@Zug", "Titel: Dein Zug", f"Unterzeile: {name} · 2 kurze oder 1 lange Aktion",
           f"Kachel: move | Bewegen | Move | grün | {erst}″ | 2 × Move: {move.replace('-', '″ + ')}″ | MOV {move}"]
-    z += sehen + [schusskachel(w, False) for w in haupt] + nahk + allgemein + reset + [nichts]
-    z += [f"Lang: move | Vorsichtig | Cautious Move | blau | {erst}″ | ungesehen",
-          f"Lang: jump | Springen | Jump | grün | {erst + 2}″ | über Lücken",
-          f"Lang: climb | Klettern | Climb | grün | {erst + 2}″ | Wände hoch"]
-    z.append("Lang: supp | Sperrfeuer | Suppressive Fire | rot | 3 W | bis 24″"
-             if any("Suppressive Fire" in (w.get("properties") or []) for w in fern) else
-             "Lang: idle | Warten | Idle | grau | — | nichts tun")
+    extra_kacheln, lang = [], []
+    if r["vorsichtig"]:
+        lang.append(f"Lang: move | Vorsichtig | Cautious Move | blau | {erst}″ | ungesehen")
+    if r["superjump"]:
+        extra_kacheln.append(f"Kachel: jump | Springen | Jump | grün | {r['sprung']}″ | auch mit Schuss | MOV {move}")
+    else:
+        lang.append(f"Lang: jump | Springen | Jump | grün | {r['sprung']}″ | über Lücken")
+    if r["klettern"] and r["kletterplus"]:
+        extra_kacheln.append(f"Kachel: climb | Klettern | Climb | grün | {r['kletter']}″ | auch mit Schuss | MOV {move}")
+    elif r["klettern"]:
+        lang.append(f"Lang: climb | Klettern | Climb | grün | {r['kletter']}″ | Wände hoch")
+    sperr = next((w for w in fern if "Suppressive Fire" in (w.get("properties") or [])), None)
+    if sperr:
+        lang.append("Lang: supp | Sperrfeuer | Suppressive Fire | rot | 3 W | bis 24″")
+    kacheln = sehen + [schusskachel(w, False) for w in haupt] + nahk + allgemein + extra_kacheln + reset + [nichts]
+    for weg in (nichts, *reset):  # mehr als 7 Kacheln neben "Bewegen" passen nicht auf die Karte
+        if len(kacheln) > 7 and weg in kacheln:
+            kacheln.remove(weg)
+    z += kacheln
+    z += lang
     z.append("Fuß: Nur eines pro Befehl: Schießen · Nahkampf · Ausweichen · Reset")
 
-    rette = (f"Kachel: shield | Getroffen | Saving Roll | blau | ≤{7 + p['arm']} | gegen Gewehr, Deckung "
-             f"{10 + p['arm']} | ARM {p['arm']}")
+    rette = (f"Kachel: shield | Getroffen | Saving Roll | blau | ≤{7 + p['arm']} | gegen Gewehr"
+             + (f", Deckung {10 + p['arm']}" if r["deckung"] else "") + f" | ARM {p['arm']}")
     z += ["", "@Reaktion", "Titel: Reaktion!", "Unterzeile: Feind handelt · du wählst 1 · kostet nichts",
           "Schritte: Siehst du ihn? ; Wähle 1 ; Würfeln",
           "Kachel: idle | Nichts | Idle | grau | — | nicht auffallen | -"]
@@ -268,6 +334,20 @@ def karte(name, nr, d, t):
         z.extend(["", f"## {gruppe} | {titel} | {en} | {icon} | {farbe} | {zahl} | {unter} | {frage} | "
                       f"{hx} | {badge} | {pic}", "", text.strip()])
 
+    lange = []
+    if not r["superjump"]:
+        lange.append("Springen")
+    if r["klettern"] and not r["kletterplus"]:
+        lange.append("Klettern")
+    if r["vorsichtig"]:
+        lange.append("Vorsichtig bewegen")
+    if sperr:
+        lange.append("Unterdrückungsfeuer")
+    hinweise = ""
+    if r["impetuous"]:
+        hinweise += f"\n\n**Ungestüm (Impetuous):** Vor den Befehlen darfst du {name} einmal ohne Befehl aktivieren."
+    if not d["regulaer"]:
+        hinweise += f"\n\n**Irregulär:** Der Befehl von {name} gehört nur {name}."
     teil("Ich bin dran", "So läuft mein Zug", "Order", "idle", "blau", "2", "kurze Aktionen oder 1 lange",
          "Wie funktioniert mein Zug?", text=f"""
 ### Schritt für Schritt
@@ -275,7 +355,16 @@ def karte(name, nr, d, t):
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
-5. Jetzt erst messen, würfeln, Wirkung anwenden.""")
+5. Jetzt erst messen, würfeln, Wirkung anwenden.
+
+### Was ich kombinieren darf
+| 1. Aktion | 2. Aktion |
+|---|---|
+| Bewegen, Entdecken, Nichts | Bewegen, Entdecken, Nichts |
+| Bewegen, Entdecken, Nichts | Schießen, Nahkampf, Ausweichen, Reset |
+| **oder 1 lange Aktion** | {", ".join(lange) or "keine"} |{hinweise}""")
+    terrain = "\n\nIn passendem Gelände (Terrain) ist dein erster Wert **1″ größer**." if "Terrain" in sk else ""
+    liegend = f"\n| 1 × Bewegen, liegend | bis {(erst + 1) // 2}″ |" if r["hinlegen"] else ""
     teil("Ich bin dran", "Laufen", "Move", "move", "grün", f"{erst}″", "kurz · kein Wurf", "Ich will wohin",
          f"MOV:{move}", "KURZ", text=f"""
 ### So geht's
@@ -286,11 +375,60 @@ def karte(name, nr, d, t):
 | Ich sage | Ich komme |
 |---|---|
 | 1 × Bewegen | bis {erst}″ |
-| 2 × Bewegen | bis {move.replace('-', '″ + ')}″ |""")
+| 2 × Bewegen | bis {move.replace('-', '″ + ')}″ |{liegend}{terrain}""")
+    zeilen = [f"| **Niedrig:** nicht höher als deine Silhouette (S {p['s']}) | **Bewegen** | {erst}″ |",
+              f"| **Höher**, oder eine Lücke | **Springen** | {r['sprung']}″ |"]
+    if r["klettern"]:
+        zeilen.append(f"| **Senkrechte Wand** | **Klettern** | {r['kletter']}″ |")
+    teil("Ich bin dran", "Hindernis", "Move / Jump / Climb", "jump", "grün", "?", "erst die Höhe prüfen",
+         "Da ist etwas im Weg", text="| Was ist da? | Was ich tue | Wie weit |\n|---|---|---|\n" + "\n".join(zeilen)
+         + ("" if r["klettern"] else "\n\nMit dem Motorrad kannst du **nicht klettern** und nicht nach oben springen."))
+    sj = r["superjump"]
+    teil("Ich bin dran", "Springen", "Jump", "jump", "grün", f"{r['sprung']}″",
+         "kurz · auch mit Schuss" if sj else "lang · kein Wurf", "Ich will springen",
+         badge="KURZ" if sj else "LANG", text=f"""
+### So geht's
+1. „Springen“ ansagen.
+2. Miss höchstens **{r['sprung']}″**: weit{"" if r["moto"] else ", hinauf"}, hinunter oder im Bogen.
+3. Am Ziel muss die ganze Base Platz haben.
+
+### Achtung
+- Passt die Weite nicht: {name} bleibt stehen.
+- Keine Deckung während dieses Befehls.""" + ("\n- Liegst du, stehst du durch den Sprung auf." if r["hinlegen"] else "")
+         + ("\n\n**Super-Jump:** Du darfst dabei auch schießen." if sj else ""))
+    if r["klettern"]:
+        kp = r["kletterplus"]
+        teil("Ich bin dran", "Klettern", "Climb", "climb", "grün", f"{r['kletter']}″",
+             "kurz · auch mit Schuss" if kp else "lang · kein Wurf", "Ich will hinauf oder hinunter",
+             badge="KURZ" if kp else "LANG", text=f"""
+### So geht's
+1. Deine Base **berührt** die Wand schon.
+2. Miss die Höhe, bis **{r['kletter']}″**.
+3. Ist oben Platz für die ganze Base, endet die Bewegung dort.
+
+### Achtung
+- Reicht ein Befehl nicht, bleibst du an der Wand hängen. Dort keine Deckung.
+""" + ("- **Climbing Plus:** Du darfst an der Wand schießen und reagieren." if kp else
+       "- An der Wand kannst du **nur weiterklettern** und nicht reagieren."))
+    if r["vorsichtig"]:
+        extra = ""
+        if r["hackbar"]:
+            extra += "\n- Start und Ziel liegen in keinem Hacking-Bereich eines Feindes (du bist hackbar)."
+        zk = "" if "Stealth" in sk else " und ihrer Kontrollzone (8″)"
+        teil("Ich bin dran", "Vorsichtig bewegen", "Cautious Movement", "move", "blau", f"{erst}″",
+             "lang · keine Reaktion", "Ich will ungesehen weiter", f"MOV:{move}", "LANG", text=f"""
+### Darf ich?
+- **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker{zk}.{extra}
+- Du bist nicht markiert (Targeted).
+""" + ("\n**Stealth:** In deinem Zug stört die Kontrollzone der Feinde nicht." if "Stealth" in sk else "")
+             + f"\n\n### Wirkung\nBis {erst}″ bewegen, und **niemand darf reagieren**.")
     for w in haupt:
-        zeilen = "\n".join(f"| {a}–{b}″ | **{n}** | {n - 3} |" for a, b, n in schuss(d, w))
+        mm = "Marksmanship" in sk
+        zeilen = "\n".join(f"| {a}–{b}″ | **{n}** | {n if mm else n - 3} |" for a, b, n in schuss(d, w))
+        anzahl = 1 if "Neurocinetics" in sk else salven(w)
+        besonders = "".join(f"\n- Army-Zusatz: **{mit_zusatz(n, x)}**" for n, x in d["skills"] if n == "BS Attack")
         teil("Ich bin dran", f"Schießen: {w['name']}", "BS Attack", "shoot", "rot",
-             f"≤{max(x[2] for x in schuss(d, w))}", f"{salven(w)} Würfel", f"Ich will mit {w['name']} schießen",
+             f"≤{max(x[2] for x in schuss(d, w))}", f"{anzahl} Würfel", f"Ich will mit {w['name']} schießen",
              f"BS:{p['bs']}", "KURZ", WAFFENBILD.get(w["name"], "-"), f"""
 ### Darf ich?
 - {name} **sieht** das Ziel und ist nicht im Nahkampf.
@@ -301,44 +439,179 @@ def karte(name, nr, d, t):
 {zeilen}
 
 ### Nach dem Treffer
-- Je Treffer rettet das Ziel: W20 **{rettet(w)}**, in Deckung +3.""")
+- Je Treffer rettet das Ziel: W20 **{rettet(w)}**, in Deckung +3.{besonders}""")
+    if sperr:
+        zeilen = "\n".join(f"| {von} | **{w}** | {w if 'Marksmanship' in sk else w - 3} |"
+                             for von, w in (("bis 16″", p["bs"]), ("16–24″", p["bs"] - 3)))
+        teil("Ich bin dran", "Unterdrückungsfeuer", "Suppressive Fire", "supp", "rot", f"≤{p['bs']}",
+             "lang · dann 3 Würfel", "Ich will einen Weg sperren", f"BS:{p['bs']}", "LANG", text=f"""
+### So geht's
+1. „Unterdrückungsfeuer“ mit **{sperr['name']}** ansagen. Kein Wurf.
+2. Marker neben {name} legen.
+3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
+
+| Entfernung | Ziel offen | in Deckung |
+|---|---|---|
+{zeilen}
+
+Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
+
+### Wann ist es vorbei?
+- Du gibst {name} wieder einen Befehl oder reagierst anders.
+- Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.""")
     teil("Ich bin dran", "Entdecken", "Discover", "eye", "blau", f"≤{p['wip'] + 3}", "kurz · WIP-Wurf",
          "Da ist ein getarnter Marker", f"WIP:{p['wip']}", "KURZ", text=f"""
 | Entfernung | Marker offen | Marker in Deckung |
 |---|---|---|
 | bis 8″ | **{p['wip'] + 3}** | **{p['wip']}** |
 | 8–32″ | **{p['wip']}** | **{p['wip'] - 3}** |
-| 32–48″ | **{p['wip'] - 3}** | **{p['wip'] - 6}** |""")
+| 32–48″ | **{p['wip'] - 3}** | **{p['wip'] - 6}** |
+| 48–96″ | **{p['wip'] - 6}** | **{p['wip'] - 9}** |""")
     teil("Ich bin dran", "Nahkampf", "CC Attack", "cc", "orange", f"≤{p['cc']}", "kurz · 1 Würfel",
          "Ich stehe direkt am Feind", f"CC:{p['cc']}", "KURZ", text=f"""
 ### So geht's
 1. Die Bases **berühren** sich.
 2. W20 ≤ **{p['cc']}** ist ein Treffer.
 {f"3. Das Ziel rettet: W20 **{rettet(nah)}** ({nah['name']})." if nah else ""}""")
+    if "Doctor" in sk:
+        teil("Ich bin dran", "Arzt", "Doctor", "shield", "grün", f"≤{p['wip']}", "kurz · WIP-Wurf",
+             "Ein Freund liegt bewusstlos", f"WIP:{p['wip']}", "KURZ", text=f"""
+1. Deine Base berührt die bewusstlose Figur (mit VITA, nicht STR).
+2. W20 ≤ **{p['wip']}**.
+3. Erfolg: eine Wunde weg, sie ist wieder da.
+4. Misserfolg: **Sie ist tot.**""")
+    if "Engineer" in sk:
+        teil("Ich bin dran", "Ingenieur", "Engineer", "shield", "grün", f"≤{p['wip']}", "kurz · WIP-Wurf",
+             "Eine Maschine ist beschädigt", f"WIP:{p['wip']}", "KURZ", text=f"""
+1. Deine Base berührt ein Ziel mit **STR**.
+2. W20 ≤ **{p['wip']}**.
+3. Erfolg: eine Wunde weg. Bei Remote Presence reicht ein Erfolg, um es aufzuwecken.
+4. Misserfolg: **eine Wunde mehr.**""")
+    if "Sensor" in sk:
+        teil("Ich bin dran", "Sensor", "Sensor", "eye", "blau", f"≤{p['wip'] + 6}", "kurz · WIP +6",
+             "Versteckt sich jemand in der Nähe?", f"WIP:{p['wip']}", "KURZ", text=f"""
+W20 ≤ **{p['wip'] + 6}** deckt alle getarnten und versteckten Feinde bis **8″** auf. Du musst sie nicht sehen.""")
+    if "Forward Observer" in sk:
+        teil("Ich bin dran", "Ziel markieren", "Forward Observer", "eye", "orange", f"≤{p['wip']}",
+             "kurz oder Reaktion", "Ich will ein Ziel markieren", f"WIP:{p['wip']}", "KURZ", text=f"""
+| Entfernung | Meine Zahl |
+|---|---|
+| bis 24″ | **{p['wip']}** (2 Würfel im eigenen Zug) |
+| 24–48″ | **{p['wip'] - 3}** |
+
+Erfolg: Das Ziel ist **markiert** (Targeted). Wer darauf schießt, hat **+3**.""")
+    if r["hinlegen"] or r["deckung"]:
+        text = ""
+        if r["deckung"]:
+            text += "### Deckung\nDeine Base berührt Gelände, das dich **teilweise** verdeckt:\n"
+            text += "- Der Schütze hat **−3**.\n" if r["deckung_mod"] else "- Der Schütze hat **keinen** Abzug (Limited Cover).\n"
+            text += "- Du rettest mit **+3**."
+        else:
+            text += "Du bekommst **keine Deckung** (No Cover)."
+        for n, x in d["skills"]:
+            if n == "Mimetism" and x:
+                text += f"\n\n**Mimetism:** Wer auf dich schießt oder dich entdecken will, hat **{x[0].replace('-', '−')}**."
+        if r["hinlegen"]:
+            text += ("\n\n### Hinlegen und Aufstehen\n- Nur am Anfang oder Ende einer Bewegung.\n"
+                     f"- Liegend läufst du halb so weit ({(erst + 1) // 2}″).")
+        teil("Ich bin dran", "Hinlegen und Deckung" if r["hinlegen"] else "Deckung", "Prone / Partial Cover",
+             "shield", "blau", "−3" if r["deckung_mod"] else "+3", "für den Schützen" if r["deckung_mod"] else "beim Retten",
+             "Ich will mich schützen", text=text)
     teil("Der Feind handelt", "Reagieren", "ARO", "shoot", "rot", "1", "Reaktion, kostet nichts",
          "Der Feind tut etwas. Was darf ich?", text=f"""
 | Lage | Was geht |
 |---|---|
 | {name} **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
-| Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |""")
-    teil("Der Feind handelt", "Ausweichen", "Dodge", "dodge", "violett", f"≤{p['ph']}", "PH-Wurf · dann 2″",
+| Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
+
+Eine Reaktion pro feindlichem Befehl. Wer sie nicht ansagt, verliert sie.""")
+    weit = f"bis **{r['dodge']}″**"
+    teil("Der Feind handelt", "Ausweichen", "Dodge", "dodge", "violett", f"≤{r['ph']}", f"PH-Wurf · dann {r['dodge']}″",
          "Ich will ausweichen", f"PH:{p['ph']}", "KURZ", text=f"""
 ### So geht's
-1. W20 ≤ **{p['ph']}**.
+1. W20 ≤ **{r['ph']}**.
 2. Ein Wurf gilt gegen **alle** Angriffe dieses Befehls.
-3. Erfolg: nicht getroffen und bis **2″** bewegen.""")
+3. Erfolg: nicht getroffen und {weit} bewegen.
+
+### Meine Zahl ist nur {r['ph'] - 3}, wenn
+- der Feind näher als 8″ ist, ich ihn aber **nicht sehe**, oder
+- ich einer Schablone ohne Sicht auf den Schützen ausweiche, oder
+- die Schablone von einer Mine oder anderen Falle kommt.""")
+    teil("Der Feind handelt", "Reset und Warnen", "Reset / Look Out!", "reset", "blau", f"≤{p['wip']}",
+         "WIP-Wurf", "Hacker oder ein Freund in Gefahr", f"WIP:{p['wip']}", "KURZ", text=f"""
+### Reset: W20 ≤ {p['wip']}
+- Gegen Hacker-Angriffe und gelenkte Schüsse. Du bist {"**hackbar**" if r["hackbar"] else "nicht hackbar"}.
+- Damit wirst du auch eine **Markierung** los (dann Zahl {p['wip'] - 3}).
+
+### Kameraden warnen (Look Out!)
+- Du siehst den Feind.
+- Deine anderen Figuren würfeln Ausweichen mit **PH −3** und dürfen sich zu ihm drehen.""")
+    teil("Mir passiert etwas", "Würfeln", "Roll / Face to Face", "idle", "blau", "W20", "gleich oder kleiner gewinnt",
+         "Wie wird gewürfelt?", text="""
+### Normaler Wurf
+Niemand hält dagegen: **gleich oder kleiner** als deine Zahl = Erfolg.
+
+### Vergleichswurf
+1. Beide würfeln.
+2. Fehlwürfe wegräumen.
+3. Ein höherer Erfolg streicht die niedrigeren des Gegners.
+
+### Kritisch
+Genau deine Zahl: schlägt jeden normalen Wurf. Haben beide einen Kritischen, scheitern beide.""")
+    struktur_text = []
+    if p.get("str") and "Remote Presence" in sk:
+        struktur_text = [(p["w"], "bewusstlos (Stufe 1)"), (p["w"] + 1, "bewusstlos (Stufe 2)"), (p["w"] + 2, "tot")]
+    else:
+        struktur_text = [(p["w"], "bewusstlos: liegt, keine Befehle, keine Reaktion"), (p["w"] + 1, "tot")]
+    tabelle = "\n".join(f"| {a} | {b} |" for a, b in struktur_text)
+    zaeh = ""
+    if "No Wound Incapacitation" in sk:
+        zaeh += "\n\n**No Wound Incapacitation:** Statt bewusstlos kannst du normal weitermachen. Die nächste Wunde tötet."
+    if "Dogged" in sk:
+        zaeh += "\n\n**Dogged:** Statt bewusstlos kannst du diesen Zug weitermachen. Danach bist du tot."
+    heil = "Nur ein Ingenieur" if p.get("str") else "Nur ein Arzt"
     teil("Mir passiert etwas", "Getroffen", "Saving Roll", "shield", "rot", f"≤{7 + p['arm']}",
          "Rettungswurf gegen ein Gewehr", "Ich werde getroffen", f"ARM:{p['arm']}", text=f"""
 ### Retten: 1 W20 je Treffer
-Zahl = **Stärke der feindlichen Waffe + ARM {p['arm']}** (oder BTS {p['bts']}, wenn die Waffe das verlangt).
-In Deckung +3.
+Zahl = **Stärke der feindlichen Waffe + ARM {p['arm']}** (oder BTS {p['bts']}, wenn die Waffe das verlangt).{" In Deckung +3." if r["deckung"] else ""}
 
 ### Aushalten
 | Wunden | Zustand |
 |---|---|
-| {p['w']} | bewusstlos: liegt, keine Befehle, keine Reaktion |
-| {p['w'] + 1} | tot |""")
+{tabelle}{zaeh}
+
+Bewusstlos: {heil} an deiner Base oder eine Sonderregel holt dich zurück.""")
+    if "Religious Troop" in sk:
+        nerv = ("Du **bestehst immer**, ohne Wurf, und bleibst stehen.\n\nWillst du trotzdem weg: "
+                f"WIP-Wurf (≤ **{p['wip']}**). Bei Erfolg machst du, was unten steht.")
+    elif "Courage" in sk:
+        nerv = f"**Courage:** Du darfst ohne Wurf bestehen und stehen bleiben. Sonst WIP-Wurf ≤ **{p['wip']}**."
+    else:
+        nerv = f"WIP-Wurf ≤ **{p['wip']}**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** scheitern."
+    letzte = "hinlegen" if r["hinlegen"] else "nichts (du kannst dich nicht hinlegen)"
+    teil("Mir passiert etwas", "Nervenprobe", "Guts Roll", "dodge", "violett", f"≤{p['wip']}", "Guts Roll · WIP",
+         "Ich habe den Treffer überstanden", f"WIP:{p['wip']}", text=f"""
+### Wann?
+Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
+
+{nerv}
+
+### Bei Misserfolg: das Erste, was geht
+| Wahl | Was du tust |
+|---|---|
+| 1. | bis 2″ aus der Sicht der Angreifer |
+| 2. | sonst bis 2″ in Deckung |
+| 3. | sonst {letzte} |""")
+    if d["lt"]:
+        teil("Mir passiert etwas", f"{name} als Lieutenant", "Lieutenant", "idle", "orange", "+1", "eigener Befehl",
+             f"Was, wenn {name} fällt?", text=f"""
+### Solange du stehst
+1 zusätzlicher Befehl, nur für {name}.
+
+### Wenn du fällst
+- Im nächsten Zug sind alle Figuren **irregulär**: kein gemeinsamer Befehlstopf.
+- Am Ende dieses Zuges bestimmst du einen neuen Lieutenant.""")
     alle_s = [mit_zusatz(n, x) for n, x in d["skills"] if n != "Lieutenant"]
     alle_e = [mit_zusatz(n, x) for n, x in d["equip"]]
     rest = [mit_zusatz(w["name"], w["zusatz"]) for w in d["waffen"] if w not in haupt]
