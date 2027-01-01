@@ -345,6 +345,17 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 
 ### Noch offen
 
-- Band 5 ALEPH Akt 2 bis 5 und alle anderen Bände sind noch im alten Stil.
+- Band 5 ALEPH Akt 3 bis 5 und alle anderen Bände sind noch im alten Stil.
 - Auswahltexte und Würfelkästen sind noch nicht überarbeitet.
-- Charakterbuch-PDF: Für die Figuren 179 bis 201 fehlen die 23 Freizeitbilder, und die Bilder sind noch nicht in `charakterbuch/CHARAKTERBUCH.md` eingetragen.
+- Charakterbuch-PDF: Für die Figuren 179 bis 201 fehlen die 23 Freizeitbilder, und die Bilder sind noch nicht in `charakterbuch/CHARAKTERBUCH.md` eingetragen. (Stand 01.01. spät: 179 bis 201 sind eingetragen; jetzt fehlen die Bilder zu den neuen Figuren ab 202.)
+
+### Entscheidungen von Claude bei Akt 2
+
+- In den Abschnitten 82 bis 86 spricht June noch nicht. Vorher sprach sie dort und in Abschnitt 87 noch einmal.
+- Die kursiven Einschübe „Erstvorkommen“ sind gestrichen. Nötige Erklärungen stehen als kurzer Satz im Text.
+- Die doppelte Passage in Abschnitt 105 ist nur noch einmal da.
+- „Deva“, „Naga“ und „Sophotect“ sind durch Vermittler, Späher und Ärztin ersetzt.
+
+## Arbeitsweise (01.01.2027, von Rinaldo festgelegt)
+
+Bauen und Veröffentlichen läuft lokal bei Rinaldo (`build_web.bat`, `publish_all.bat`). Claude ändert nur die Quellen und lädt keine `docs/` mehr hoch.

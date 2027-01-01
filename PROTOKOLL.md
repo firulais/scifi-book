@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Band 5 ALEPH Akt 2 in verständlicher Sprache neu geschrieben (nur Quellen) | band5/manuskript-aleph/akt2.md | dieser |
 | Karte zeigt die volle Kette bis zur Spitze; altes Feld „Hierarchie“ dort ersetzt (bleibt im Charakterbuch) | tools/baue_hierarchien.py | dieser |
 | Hierarchien-Seite und Umfeld auf den Karten (CK-04 bis CK-08) | charakterbuch/HIERARCHIEN.md, tools/baue_hierarchien.py, Menü | dieser |
 | CK-11 Karten Riva und Lindqvist; CK-03 Muster Umfeld | CHARAKTERBUCH.md, tools/baue_figuren.py, MUSTER-UMFELD.md | dieser |

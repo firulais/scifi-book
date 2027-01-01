@@ -8,13 +8,13 @@ Wie man liest und würfelt, steht am Anfang von Akt 1.
 
 ## 57
 
-Sela Armitage sah den Zeugen, bevor er wusste, dass er einer war. Elian Varga, Lizenzprüfer im Archiv von Vatikanstadt-Neu, stand in einer Warteschlange für Kaffee und hielt seinen Becher mit beiden Händen, als könnte Wärme ihn vor einer Unterschrift schützen. Er hatte Stempel gesehen, die nicht stimmten. Er hatte Namen gesehen, die zu Preisen wurden. Seit dem Archivangriff schlief er schlecht und log gut, wenn Vorgesetzte fragten, ob alles in Ordnung sei.
+Sela sah den Zeugen, bevor er selbst wusste, dass er einer war. Elian Varga prüft Lizenzen im Archiv. Er stand in der Schlange vor einem Café und hielt seinen Becher mit beiden Händen. Er hatte gefälschte Stempel gesehen. Er hatte gesehen, wie hinter Namen Preise standen. Seit dem Überfall auf das Archiv schlief er schlecht.
 
-*Erstvorkommen — Special Situations Section: Die SSS ist ALEPHs Hand für Fälle, die zu menschlich für Maschinen und zu gefährlich für Bürokratie sind. Sie rettet, lügt, verhandelt und schießt in dieser Reihenfolge, wenn es gut läuft. Sela führt ihr Team nicht wie eine Göttin, sondern wie eine Posthumane, die weiß, was ein Körper kostet, wenn man ihn mehrmals bewohnt hat.*
+Selas Einheit, die SSS, hilft in Fällen, die für Behörden zu gefährlich sind. Heute sollte sie Elian schützen.
 
-Milo Ferreira, Deva-Verbindungsoffizier und Mensch genug für Zweifel, sprach leise über Funk. „Er will reden, aber nicht mit uns. Er will reden, ohne danach zu verschwinden.“ Kian Osei meldete von einem Dach: „Zwei Beobachter. Einer Makler, einer Presse oder schlimmer.“ Prisha Nair prüfte medizinische Daten, die sie nicht haben durfte. „Herz rast. Wenn wir ihn erschrecken, kippt er um, bevor er aussagt.“
+Der Vermittler Milo sprach leise über Funk: „Er will reden. Aber er will danach nicht verschwinden.“ Der Späher Kian lag auf einem Dach. „Zwei Beobachter“, meldete er. „Einer ist ein Makler, der mit Namen handelt. Den anderen kenne ich nicht.“ Die Ärztin Prisha hatte Elians Puls im Blick. „Sein Herz rast. Wenn wir ihn erschrecken, kippt er um.“
 
-Sela trat aus dem Schatten der Kolonnade. „Dann erschrecken wir ihn freundlich.“
+Sela trat aus dem Schatten. „Dann erschrecken wir ihn freundlich.“
 
 **[1]** Elian offen ansprechen und ihm ALEPHs Schutz anbieten. [Beziehung: Elian; Alarm +1] → 58
 **[2]** Kian die Beobachter markieren lassen, bevor Sela sich zeigt. [Information: Makler; Zeitverlust] → 59
@@ -24,83 +24,89 @@ Sela trat aus dem Schatten der Kolonnade. „Dann erschrecken wir ihn freundlich
 
 ## 58
 
-„Elian Varga“, sagte Sela, und er zuckte zusammen, als hätte sein Name ihn verraten. Kaffee schwappte über seine Finger. Sie reichte ihm ein Tuch, langsam, damit ihre Hände keine Drohung waren. „Ich bin Sela Armitage. Ich habe Mara Voss ein faires Angebot gemacht und es gehalten. Ich mache Ihnen eines: Sie reden, Sie leben, Ihr Name bleibt Ihrer.“ Elian lachte zittrig. „ALEPH sammelt Namen wie die Kirche Cubes.“
+„Elian Varga“, sagte Sela. Er zuckte zusammen, und Kaffee lief über seine Finger. Sie reichte ihm langsam ein Tuch. „Ich bin Sela Armitage. Ich mache Ihnen ein Angebot: Sie reden, und wir sorgen dafür, dass Sie leben.“
 
-„Nein“, sagte Sela. „ALEPH sammelt Muster. Ich sammle Menschen, die Muster brechen.“ Hinter ihr bewegte sich die Menge, Pilger, Techniker, ein Kind mit Eis. Kian meldete: „Beobachter eins filmt. Beobachter zwei geht.“ Milo fluchte leise auf eine Weise, die kein Deva-Protokoll vorsah. Elian sah Sela an und suchte nach der Maschine in ihrem Gesicht. Er fand Müdigkeit, Geduld und etwas, das fast Mitleid war.
+Elian lachte zittrig. „ALEPH sammelt Namen wie die Kirche Cubes.“
 
-„Ich habe eine Liste“, flüsterte er. „Nicht auf einem Server. Papier. Mein Großvater sagte, Papier schreit nicht, wenn man es löscht.“ Sela nickte, als wäre das Weisheit und keine Gefahr. „Dann bringen wir Papier und Mann an einen Ort, wo beides überlebt.“ Ein Beobachter hob die Kamera höher. Zeit wurde teurer.
+„ALEPH sammelt Daten“, sagte Sela. „Ich kümmere mich um Menschen.“ Kian meldete: „Beobachter eins filmt. Beobachter zwei geht weg.“ Milo fluchte leise.
+
+Elian sah Sela lange an. Er erwartete eine Maschine und fand ein müdes, geduldiges Gesicht. „Ich habe eine Liste“, flüsterte er. „Auf Papier. Mein Großvater sagte: Papier schreit nicht, wenn man es löscht.“
+
+„Dann bringen wir Sie und Ihr Papier an einen sicheren Ort“, sagte Sela. Der Beobachter hob seine Kamera höher. Die Zeit wurde knapp.
 
 **[Weiter → 63]**
 
 ## 59
 
-Sela blieb im Schatten, bis Kian die Beobachter markiert hatte. „Eins: Makler, teure Schuhe, billiges Lächeln. Zwei: kein Presseausweis, aber Militärhaltung. Wenn der Zeuge fällt, fällt er nicht zufällig.“ Prisha meldete Elians Herzfrequenz wie Wetter. Milo bereitete eine Deckgeschichte vor, in der Elian nur ein müder Prüfer war, der zu viel Kaffee trank und zu wenig schlief. Es war fast wahr. Die besten Lügen sind es.
+Sela wartete im Schatten, bis Kian beide Beobachter kannte. „Einer ist ein Makler mit teuren Schuhen“, meldete er. „Der andere steht wie ein Soldat. Wenn dem Zeugen etwas passiert, dann nicht zufällig.“
 
-*Erstvorkommen — Naga: Kian Osei ist Aufklärer, getarnt, geduldig und fast unsichtbar, wenn er es will. Ein Naga gewinnt Kämpfe, indem er entscheidet, wo sie stattfinden und wer sie zuerst sieht. Kian hasst es, wenn andere seine Stille für Zustimmung halten.*
+Kian ist ein Meister der Tarnung. Er entscheidet, wer wen zuerst sieht.
 
-Sela trat erst vor, als Kian die Fluchtwege kannte. Elian sah sie und wusste sofort, dass Warten vorbei war. „Sie sind nicht Kirche“, sagte er. „Nein.“ „Nicht PanO?“ „Nein.“ Er schluckte. „Dann sind Sie der Preis oder die Rettung.“ Sela reichte ihm Wasser statt Kaffee. „Heute Rettung. Morgen verhandeln wir über den Preis, mit Ihrem Namen auf dem Papier, nicht darunter.“
+Erst als Kian die Fluchtwege kannte, trat Sela vor. Elian verstand sofort. „Sie sind nicht von der Kirche“, sagte er. „Nein.“ „Auch nicht vom Staat?“ „Nein.“ Er schluckte. „Dann kosten Sie mich alles, oder Sie retten mich.“
 
-Elian griff nach dem Wasser. Seine Hand zitterte, aber er trank. „Ich habe eine Liste. Papier. Wenn ich sie hole, folgen sie mir.“ Kian meldete: „Sie folgen schon.“
+Sela gab ihm Wasser statt Kaffee. „Heute retten wir Sie. Über den Rest reden wir morgen.“
+
+Seine Hand zitterte, aber er trank. „Ich habe eine Liste auf Papier. Wenn ich sie hole, folgen sie mir.“
+
+Kian meldete: „Sie folgen Ihnen schon.“
 
 **[Weiter → 63]**
 
 ## 60
 
-Milo Ferreira baute eine Deckgeschichte, in der Elian nur müder Prüfer war, zu viel Kaffee, zu wenig Schlaf, Herz rast, Vorgesetzte fragen, ob alles in Ordnung sei, und er lügt gut, weil Wahrheit ihn verschwinden lassen könnte. Es war fast wahr. Beste Lügen sind es, sagte Milo, Deva, menschliche Stimme einer künstlichen Intelligenz, die gelernt hatte, Vertrauen lässt sich nicht berechnen.
+Milo erfand eine Geschichte zur Tarnung. Darin war Elian nur ein müder Angestellter, der zu viel Kaffee trank und zu wenig schlief. Das war fast die Wahrheit, und solche Geschichten glaubt man am ehesten.
 
-„Er will reden, aber nicht mit uns“, sagte Milo leise über Funk. „Er will reden, ohne danach zu verschwinden.“
+Kian meldete vom Dach zwei Beobachter. Prisha warnte: „Sein Herz rast. Erschreckt ihn nicht, sonst kippt er um.“
 
-Kian meldete vom Dach zwei Beobachter, Makler und Presse oder Schlimmeres. Prisha prüfte medizinische Daten, die sie nicht haben durfte. „Herz rast. Erschrecken wir ihn, kippt er um, bevor er aussagt.“
+Sela trat aus dem Schatten. „Dann erschrecken wir ihn freundlich. Wir nennen ihn beim Namen, geben ihm Wasser und bieten ihm Schutz.“
 
-Sela trat aus Schatten der Kolonnade. „Dann erschrecken wir ihn freundlich. Mit Namen, Wasser statt Kaffee, Schutz statt Muster.“
-
-Elian hielt Becher mit beiden Händen, als könnte Wärme ihn vor Unterschrift schützen. Er hatte Stempel gesehen, die nicht stimmten, Namen, die Preise wurden. Sela sah Zeugen, bevor er wusste, dass er einer war.
+Elian hielt seinen Becher mit beiden Händen, als könnte die Wärme ihn beschützen. Er wusste zu viel: Er hatte gefälschte Stempel gesehen und Namen, hinter denen Preise standen.
 
 **[Weiter → 63]**
 
 ## 61
 
-Prisha Nair prüfte Elians Werte aus Ferne, Sophotect, Ärztin und Ingenieurin, und sagte: „Herz rast, Hände zittern, Kaffee ist Feind und Schutz zugleich. Wenn wir ihn erschrecken, kippt er um, bevor er aussagt. Gib ihm Wasser, Namen, Zeit, Sela. Keine Göttin, keine Maschine, nur Posthumane, die weiß, was Körper kostet, wenn man ihn mehrmals bewohnt hat.“
+Prisha prüfte Elians Werte aus der Ferne. „Sein Herz rast, und seine Hände zittern“, sagte sie. „Gib ihm Wasser und Zeit, Sela. Sei keine Maschine.“
 
-Sela trat langsam vor, Hände offen, Tuch bereit, Stimme ruhig. „Elian Varga. Ich bin Sela Armitage. Ich habe Mara Voss faires Angebot gemacht und gehalten. Ich mache Ihnen eines: Sie reden, Sie leben, Ihr Name bleibt Ihrer.“
+Sela trat langsam näher, mit offenen Händen. „Elian Varga, ich bin Sela Armitage. Ich mache Ihnen ein Angebot: Sie reden, und wir sorgen dafür, dass Sie leben.“
 
-Kaffee schwappte über Finger. Er lachte zittrig. „ALEPH sammelt Namen wie Kirche Cubes.“
+Kaffee lief über seine Finger. „ALEPH sammelt Namen wie die Kirche Cubes“, sagte er.
 
-„Nein. ALEPH sammelt Muster. Ich sammle Menschen, die Muster brechen.“
+„ALEPH sammelt Daten. Ich kümmere mich um Menschen.“
 
-Kian meldete Beobachter, Milo fluchte leise ohne Deva-Protokoll, Prisha hielt Elians Puls im Blick. Elian suchte Maschine in Selas Gesicht und fand Müdigkeit, Geduld, fast Mitleid.
-
-„Ich habe Liste. Papier. Großvater sagte, Papier schreit nicht, wenn man es löscht.“
+Kian meldete zwei Beobachter, und Prisha achtete auf Elians Puls. Elian sah Sela lange an und beruhigte sich ein wenig. „Ich habe eine Liste auf Papier“, sagte er leise. „Mein Großvater sagte: Papier schreit nicht, wenn man es löscht.“
 
 **[Weiter → 63]**
 
 ## 62
 
-DAK-7 stand in Kolonnade, schlank, hell, Stimme selbst gewählt, ruhig, spöttisch, nie mechanisch, wenn es zählte, und zeigte Elian mit einer Handbewegung Fluchtwege, ohne ihn zu berühren. „Bitte hier entlang, wenn Männer mit glatten Stempeln kommen. Ich bin aus Metall und schlechten Entscheidungen gebaut. Sie nicht. Ihr Name ist Elian Varga, nicht Vorgang.“
+Dakini, die Kampfmaschine des Teams, stand unter den Säulen am Platz. Sie zeigte Elian mit einer Handbewegung die Fluchtwege, ohne ihn anzufassen. „Wenn Männer mit falschen Stempeln kommen, gehen Sie bitte hier entlang“, sagte sie. „Sie heißen Elian Varga. Sie sind keine Nummer.“
 
-Elian starrte die Kampf-Remote an. „Sie sprechen wie Mensch.“
+Elian starrte sie an. „Sie reden wie ein Mensch.“
 
-„Ich übe. Prisha sagt, sanfte Hände machen mich menschlicher. Ich sage, Namen speichern macht mich Zeugin.“
+„Ich übe noch“, sagte Dakini.
 
-Kian meldete Beobachter, Makler teure Schuhe, Militärhaltung, Kamera höher. Milo bereitete Deckgeschichte, Prisha Herzfrequenz wie Wetter. Sela trat vor, Wasser statt Kaffee. „Heute Rettung, Elian. Morgen verhandeln wir Preis, mit Ihrem Namen auf Papier, nicht darunter.“
+Kian meldete einen Makler und einen Mann, der wie ein Soldat stand. Sela trat vor und gab Elian Wasser statt Kaffee. „Heute retten wir Sie.“
 
-Er griff nach Wasser, Hand zitternd, trank. „Ich habe Liste, Papier. Wenn ich sie hole, folgen sie mir.“
+Seine Hand zitterte, aber er trank. „Ich habe eine Liste auf Papier. Wenn ich sie hole, folgen sie mir.“
 
-Kian: „Sie folgen schon.“
+„Sie folgen schon“, sagte Kian.
 
-Dakini stellte sich in Tür der Kolonnade, nicht groß, endgültig. „Dann folgen sie an mir vorbei. Viel Glück.“
+Dakini stellte sich in den Weg. „Dann müssen sie an mir vorbei. Viel Glück.“
 
 **[Weiter → 63]**
 
 ## 63
 
-Die Kaffeeschlange war ein Schlachtfeld mit Pilgern, Technikern, Kind mit Eis und zwei Beobachtern, die Elian Varga sahen wie Preis auf Liste. Makler mit teuren Schuhen und billigem Lächeln, zweiter mit Militärhaltung und Kamera, beide bereit, Zeugen verschwinden zu lassen, bevor Anhörung sie hörte. Elian hielt Becher mit beiden Händen, Herz rast, Liste auf Papier irgendwo versteckt, Großvaters Weisheit im Kopf: Papier schreit nicht, wenn man es löscht.
+In der Kaffeeschlange standen Pilger, Techniker und ein Kind mit einem Eis. Dazwischen lauerten zwei Männer. Für sie war Elian ein Preis auf einer Liste. Sie wollten ihn verschwinden lassen, bevor ihn jemand anhören konnte.
 
-Sela stand im Schatten, Milo mit Deckgeschichte, Kian auf Dach, Prisha mit Werten, Dakini in Kolonnade. SSS rettete, log, verhandelte und schoss in dieser Reihenfolge, wenn es gut lief. Heute musste es gut laufen, weil Elian reden wollte, ohne danach zu verschwinden, und weil Lina Park nicht verkäuflich und darum gefährlich war.
+Selas Team war bereit. Kian lag auf dem Dach, Milo hatte eine Tarngeschichte, Prisha achtete auf Elians Herz, und Dakini stand unter den Säulen.
 
-**Zeugenschutz** hieß hier nicht verstecken und vergessen. Es hieß Namen aussprechen, Gesichter zeigen, Aussagen sichtbar aufnehmen und Preise verteilen, bis Makler Zeugen zu teuer fanden.
+**Zeugenschutz** heißt für Sela nicht, jemanden zu verstecken und zu vergessen. Der Zeuge soll sichtbar aussagen. Je mehr Menschen ihn kennen, desto schwerer kann man ihn verschwinden lassen.
 
-„Zehn Minuten, bevor Kamera Geschichte schreibt“, sagte Milo. Sela musste wählen, wie sie Elian aus Schlange holte, ohne ihn zu erschrecken.
+„Gleich gehen die Bilder an die Öffentlichkeit“, sagte Milo. „Uns bleiben zehn Minuten.“
+
+Sela musste entscheiden, wie sie Elian aus der Schlange holte, ohne ihn zu erschrecken.
 
 **[1]** Kian Beobachter markieren und Elian durch die Menge führen. [Mission: Zeugenrettung; Information: Makler] → 64
 **[2]** Milo als Deva offiziell auftreten und Kamera mit Gesicht füttern. [Ruf: Deeskalation; Beziehung: Milo] → 65
@@ -110,7 +116,7 @@ Sela stand im Schatten, Milo mit Deckgeschichte, Kian auf Dach, Prisha mit Werte
 
 ## 64
 
-Kian markierte Beobachter, Fluchtwege, Kamerawinkel, tote Ecken, wie Naga Kämpfe gewinnen, indem sie entscheiden, wo sie stattfinden und wer sie zuerst sieht. Sela führte Elian durch Menge, Pilger, Techniker, Kind mit Eis, Wasser statt Kaffee, Hand nicht am Arm, nur Nähe als Schutz.
+Kian hatte sich die Beobachter, die Fluchtwege und die Winkel der Kamera gemerkt. Sela führte Elian durch die Menge. Sie hielt ihn nicht am Arm fest. Sie blieb nur dicht bei ihm.
 
 ```wurf
 Frage: Hängt ihr die Beobachter ab?
@@ -122,85 +128,85 @@ Geschafft: Elian erreicht unbemerkt die Druckerei.
 Nicht geschafft: Eine Kamera filmt sein Gesicht.
 ```
 
-„Sie sind nicht Kirche“, sagte Elian. „Nicht PanO?“
+„Sie sind also nicht von der Kirche“, sagte Elian.
 
-„Nein. Heute Rettung. Morgen Preis verhandeln, Name auf Papier, nicht darunter.“
+„Nein. Heute retten wir Sie. Über den Rest reden wir morgen.“
 
-Er trank Wasser, Hand zitternd. „Liste ist Papier. Wenn ich sie hole, folgen sie mir.“
+Er trank einen Schluck Wasser. „Die Liste ist auf Papier. Wenn ich sie hole, folgen sie mir.“
 
-Kian über Funk: „Sie folgen schon. Aber jetzt folgen sie auch mir, und ich bin schlechter Umgang für Makler.“
-
-Dakini hielt Kolonnade. Rettung sah aus wie Mann, der noch atmete.
+„Sie folgen schon“, sagte Kian über Funk. „Aber jetzt folgen sie auch mir, und das wird ihnen nicht gefallen.“
 
 **[Weiter → 69]**
 
 ## 65
 
-Milo trat vor Kamera, Deva-Lächeln, offene Hände, Mensch, der zwischen ALEPH und Angst übersetzte. „Guten Tag. Milo Ferreira, Verbindungsoffizier, SSS. Sie filmen einen Lizenzprüfer, der Kaffee trinkt und schlecht schläft. Ich bezeuge gern, dass Sie hier waren, mit Zeit, Fahrzeug und Gesichtern. Bitte lächeln Sie auch. Archiv liebt Gesichter.“
+Milo stellte sich direkt vor die Kamera und lächelte. „Guten Tag. Ich bin Milo Ferreira von der SSS. Sie filmen gerade einen Angestellten beim Kaffeetrinken. Ich bezeuge gern, dass Sie hier waren, mit Uhrzeit und Gesicht. Bitte lächeln Sie auch.“
 
-Makler mit teuren Schuhen zögerte, Militärhaltung senkte Kamera einen Fingerbreit. Offiziell zu sein war Rüstung, die Makler hassten, weil sie Zeugen schuf. Sela führte Elian durch Menge, Prisha maß Puls, Kian zählte Schatten, Dakini stand in Kolonnade wie geschlossener Riegel.
+Der Makler zögerte, und der andere Mann senkte die Kamera ein wenig. Wer offen auftritt, macht Zeugen, und das mögen solche Leute nicht. Sela führte Elian währenddessen durch die Menge.
 
-„Sie haben meinen Namen jetzt“, flüsterte Elian.
+„Jetzt kennen sie meinen Namen“, flüsterte Elian.
 
-Milo stieg später in Wagen und schloss Tür. „Sie hatten ihn schon. Jetzt haben sie auch meinen. Das verteilt Preis.“
+Im Wagen schloss Milo die Tür. „Den kannten sie schon. Jetzt kennen sie auch meinen. So trägst du die Gefahr nicht allein.“
 
-Sela sah ihn an, dankbar und besorgt. Rettung mit Gesicht war teurer, aber Namen blieben stehen, wenn Devas sie aussprachen und Kameras sie nicht mehr anonym löschen konnten.
+Sela sah ihn an, dankbar und besorgt.
 
 **[Weiter → 69]**
 
 ## 66
 
-Prisha arbeitete schnell, ohne Sentimentalität, Sophotect, Ärztin und Ingenieurin, die entschied, welcher Körper gerade mehr Mensch war. Elians Kom stumm, Jacke in Spendenkiste, Patientenband am Handgelenk, Wasser statt Kaffee, Atem langsam, dankbar, uninteressant. „Sie sind Pilger mit Kreislaufproblemen, Elian Varga. Atmen wie einer. Namen bleiben Ihrer, Spur wird langweilig.“
+Prisha arbeitete schnell. Sie schaltete Elians Funkgerät ab und warf seine Jacke in eine Spendenkiste. Dann band sie ihm ein Patientenband um. „Sie sind jetzt ein Pilger mit Kreislaufproblemen. Atmen Sie langsam und schauen Sie langweilig.“
 
-Sela löschte keine Wahrheit, nur Spuren, Kameraausschnitte, Türprotokolle, falscher Weg zu leerem Bett. Es fühlte sich schmutzig an, wie jede Rettung, die Lügen brauchte. Milo beobachtete. „ALEPH wird fragen, warum wir Daten vernichten.“
+Sela löschte Spuren: Bilder aus Kameras und Einträge an Türen. Sie legte eine falsche Fährte zu einem leeren Bett. Das gefiel ihr nicht.
 
-„ALEPH wird fragen, warum Zeuge lebt. Ich antworte lieber darauf.“
+„ALEPH wird fragen, warum wir Daten löschen“, sagte Milo.
 
-Dakini trug Gebetszettel und sagte: „Patient braucht Ruhe. Papier braucht Tinte. Beobachter brauchen anderen Ort.“
+„Besser als die Frage, warum der Zeuge tot ist.“
 
-Elian wurde weggebracht, Liste unter Hemd, Herzschlag langsamer, gerettet und ausgelöscht zugleich. Sela notierte Namen von Hand, damit Auslöschung nicht Gewohnheit wurde: Elian Varga, Lizenzprüfer, Kaffee mit beiden Händen, Angst mit Namen.
+Dakini trug einen Stapel Gebetszettel. „Der Patient braucht Ruhe“, sagte sie.
+
+Elian wurde weggebracht, die Liste unter dem Hemd. Sela schrieb seinen Namen mit der Hand auf. Wer gerettet und versteckt wird, soll nicht vergessen werden.
 
 **[Weiter → 69]**
 
 ## 67
 
-DAK-7 stellte sich in Kolonnade, nicht groß, endgültig, Mehl noch nicht an Händen, Stimme ruhig und spöttisch. „Bitte gehen Sie weiter. Hier wird nur Papier gerettet und Kaffee getrunken. Ich bin Kampf-Remote mit eigener Stimme und wenig Geduld für Leute, die Zeugen filmen wie Ware.“
+Dakini stellte sich unter die Säulen. „Bitte gehen Sie weiter“, sagte sie spöttisch. „Hier wird nur Kaffee getrunken. Ich habe wenig Geduld mit Leuten, die heimlich Zeugen filmen.“
 
-Makler schoss nicht, Kamera hob sich, Militärhaltung rechnete aus, ob Metall mit Humor teurer war als Zeuge. Sela führte Elian durch Menge, Kian markierte Fluchtwege, Prisha Puls, Milo Deckgeschichte fast wahr.
+Der Mann mit der Kamera überlegte, ob er sich mit einer Kampfmaschine anlegen wollte. Inzwischen führte Sela Elian durch die Menge.
 
-„Sie sprechen wie Mensch“, flüsterte Elian zu Dakini im Vorbeigehen.
+„Sie reden wie ein Mensch“, flüsterte Elian im Vorbeigehen.
 
-„Ich übe sanfte Hände. Prisha sagt menschlicher, ich sage Zeugin. Ihr Name ist Elian Varga, nicht Vorgang. Gehen Sie, atmen Sie, Liste bleibt Papier.“
+„Ich übe. Gehen Sie weiter und atmen Sie.“
 
-Oben klopfte es später an Druckerei, höflich und falsch. Milo antwortete Deva-Ruhe, Dakini: „Alle hier krank vor Sorge. Morgen wieder.“
+Später klopften die Männer an der Tür der alten Druckerei, in der sich das Team versteckte. „Hier sind alle krank vor Sorge“, rief Dakini. „Kommen Sie morgen wieder.“
 
-Elian lachte hysterisch und lebendig. Rettung sah aus wie Mann, der noch atmete.
+Elian lachte laut. Er war nervös, aber er lebte.
 
 **[Weiter → 69]**
 
 ## 68
 
-Sela fragte Elian nicht zuerst nach Liste, sondern nach Familie, Wohnung, Angst, Großvater, der gesagt hatte, Papier schreit nicht, wenn man es löscht. „Wenn ich aussage, verliere ich Arbeit, Wohnung, vielleicht mehr“, sagte er, Becher mit beiden Händen, Herz rast, Stempel im Kopf, die nicht stimmten, Namen, die Preise wurden.
+Sela fragte Elian nicht zuerst nach der Liste. Sie fragte nach seiner Familie und seiner Angst. „Wenn ich aussage, verliere ich meine Arbeit und meine Wohnung“, sagte er. „Vielleicht noch mehr.“
 
-„Wenn Sie schweigen, verlieren andere ihre Toten ein zweites Mal“, sagte Sela, nicht zu nah, Wasser statt Kaffee. „Samuel Okafor gestrichen, weil arm. Lina Park nicht verkäuflich, darum gefährdet. June wartet statt zahlt, Mara dient statt kauft. Sie haben das gesehen, Elian. Darum sind Sie Zeuge, bevor Sie es wussten.“
+„Wenn Sie schweigen, verlieren andere ihre Toten ein zweites Mal“, sagte Sela. „Samuel Okafor wurde gestrichen, weil er arm ist. June wartet auf Lina und bezahlt niemanden. Sie haben gesehen, wie das läuft. Deshalb sind Sie ein Zeuge.“
 
-Er suchte Maschine in ihrem Gesicht, fand Müdigkeit, Geduld, fast Mitleid. „Ich will reden, ohne danach zu verschwinden.“
+„Ich will reden, ohne danach zu verschwinden.“
 
-„Dann reden Sie sichtbar, mit Namen, Schutz, Team. Milo bezeugt, Prisha hält Herz, Kian Schatten, Dakini Tür, ich Bericht mit Namen an Anfang.“
+„Dann reden Sie offen. Milo bezeugt es, Prisha passt auf Ihr Herz auf, und Kian und Dakini bewachen Sie.“
 
-Elian trank Wasser. „Liste ist Papier. Bringen wir Papier und Mann an Ort, wo beides überlebt.“
+Elian trank einen Schluck. „Dann bringen wir das Papier und mich an einen sicheren Ort.“
 
 **[Weiter → 69]**
 
 ## 69
 
-Das Versteck war eine alte Druckerei unter einer Pilgerherberge, wo Maschinen standen, die Gebetszettel und gefälschte Besucherbanden gleichermaßen hätten drucken können. Elian saß zwischen Papierstapeln und erzählte, während Prisha seinen Puls maß und Milo die Tür bewachte, als könnte Höflichkeit Kugeln aufhalten. DAK-7 „Dakini“ stand in der Ecke, Kampf-Remote mit eigener Stimme, und sagte: „Ich mag Papier. Es brennt ehrlich.“
+Das Versteck war eine alte Druckerei unter einer Herberge für Pilger. Prisha maß Elians Puls, Milo bewachte die Tür, und Dakini stand in der Ecke. „Ich mag Papier“, sagte sie. „Es brennt ehrlich.“
 
-*Erstvorkommen — Dakini und Sophotect: DAK-7 ist eine Kampf-Remote, von ALEPH gesteuert und doch mit eigener Stimme und Vorlieben. Prisha Nair ist Sophotect, Ärztin und Ingenieurin zugleich: Sie repariert Körper und Maschinen und entscheidet manchmal, welcher von beiden gerade mehr Mensch ist.*
+Elian legte die Liste auf den Tisch. Darauf standen die Namen von Toten und ihren Angehörigen. Daneben stand, wer zahlen kann und wer zum Schweigen gebracht werden soll. Auch Lina Park stand darauf, mit June als Angehöriger. „Neben ihr steht: nicht verkäuflich“, sagte Elian. „Das ist gefährlich. Wenn man einen Platz nicht kaufen kann, muss man die Zeugen ausschalten.“
 
-Elian legte die Liste auf den Tisch. Namen von Cubes, Angehörige, Zahlungsfähigkeit, Zeugen, die zum Schweigen gebracht werden sollten. Lina Park stand darauf, mit June als Angehöriger und einer Markierung, die Elian nicht deuten konnte. „Nicht verkäuflich“, sagte er. „Darum gefährlich. Wer nicht kauft, muss Zeugen brechen.“ Sela sah den Namen lange an. Mara würde stehen, June würde sprechen, Denis würde schreiben. Und jemand bereitete vor, dass keiner von ihnen gehört wurde.
+Sela sah den Namen lange an. Mara, June und Denis würden für Lina sprechen. Jemand wollte verhindern, dass man sie hörte.
 
-Draußen stoppte ein Fahrzeug zu leise. Kian meldete: „Besuch. Nicht Pilger.“
+Draußen hielt leise ein Auto. „Besuch“, meldete Kian. „Keine Pilger.“
 
 **[1]** Elian durch den Druckereikeller hinausbringen, Dakini hält die Tür. [Mission: Zeugenrettung] → 70
 **[2]** Milo als Deva offiziell verhandeln lassen und Zeit kaufen. [Beziehung: Milo; Alarm +1] → 71
@@ -210,7 +216,7 @@ Draußen stoppte ein Fahrzeug zu leise. Kian meldete: „Besuch. Nicht Pilger.�
 
 ## 70
 
-DAK-7 stellte sich in die Tür, nicht groß, aber endgültig. „Bitte gehen Sie weiter“, sagte die Remote freundlich. „Hier wird nur Papier gerettet.“ Sela führte Elian durch den Keller, vorbei an Farbtonnen und alten Plakaten, während Kian oben Schatten zählte. Elian stolperte über seine eigene Angst und hielt die Liste an die Brust, als wäre sie ein Kind.
+Dakini stellte sich in die Tür. „Bitte gehen Sie weiter“, sagte sie freundlich. Sela führte Elian durch den Keller, vorbei an Farbtonnen und alten Plakaten. Er drückte die Liste an die Brust wie ein Kind.
 
 ```wurf
 Frage: Bleibt der Weg durch den Keller unbemerkt?
@@ -221,69 +227,85 @@ Geschafft: Niemand bemerkt euch.
 Nicht geschafft: Ein Sensor schlägt an.
 ```
 
-Oben klopfte es, höflich und falsch. Milo antwortete durch die Tür mit Deva-Ruhe: „Hier ist nur eine Druckerei für Pilgerzettel.“ Eine Stimme draußen sagte: „Wir suchen einen Prüfer, der krank ist.“ DAK-7 antwortete: „Alle hier sind krank vor Sorge. Kommen Sie morgen wieder.“ Elian lachte im Keller, hysterisch und lebendig. Sela legte ihm eine Hand auf den Rücken. „Atmen. Namen bleiben stehen, auch Ihrer.“
+Oben klopfte es. Milo antwortete durch die Tür: „Hier werden nur Gebetszettel gedruckt.“ Eine Stimme sagte: „Wir suchen einen kranken Angestellten.“ Dakini rief: „Hier sind alle krank vor Sorge. Kommen Sie morgen wieder.“
 
-Sie kamen in einer Gasse heraus, wo Prisha mit einem unauffälligen Wagen wartete. Elian stieg ein, ohne die Liste loszulassen. Rettung sah selten wie Sieg aus. Meistens sah sie aus wie ein Mann, der noch atmete.
+Elian lachte im Keller, halb vor Angst. Sela legte ihm die Hand auf den Rücken. „Ruhig atmen.“
+
+Sie kamen in einer Gasse heraus. Dort wartete Prisha mit einem unauffälligen Wagen. Elian stieg ein, ohne die Liste loszulassen.
 
 **[Weiter → 75]**
 
 ## 71
 
-Milo trat vor die Tür, Deva-Lächeln, offene Hände, ein Mensch, der gelernt hatte, zwischen ALEPH und Angst zu übersetzen. „Guten Tag“, sagte er zu den Männern draußen. „Sie stehen vor einer Druckerei, die der Herberge gehört. Wenn Sie einen Lizenzprüfer suchen, wenden Sie sich an das Archiv. Wenn Sie einen Kranken suchen, an das Hospital. Wenn Sie Ärger suchen, muss ich Sie enttäuschen.“ Es war so höflich, dass es fast eine Drohung war.
+Milo öffnete die Tür und lächelte. „Guten Tag. Diese Druckerei gehört zur Herberge. Suchen Sie einen Angestellten des Archivs, dann fragen Sie im Archiv. Suchen Sie einen Kranken, dann fragen Sie im Krankenhaus. Suchen Sie Ärger, muss ich Sie enttäuschen.“
 
-*Erstvorkommen — Deva: Milo Ferreira ist Verbindungsoffizier, kein Priester und kein Soldat, sondern die menschliche Stimme einer künstlichen Intelligenz, die gelernt hat, dass Vertrauen nicht berechnet werden kann. Devas verhandeln, trösten und lügen, damit andere nicht schießen müssen.*
+Milo ist kein Soldat. Er redet, damit niemand schießen muss.
 
-Drinnen führte Sela Elian zum Keller, während Prisha seine Jacke tauschte und Kian die Beobachter im Blick behielt. Die Männer draußen zögerten. Offiziell zu sein war eine Rüstung, die Makler hassten, weil sie Zeugen schuf. Einer fotografierte Milo. Milo lächelte in die Kamera. „Bitte lächeln Sie auch. Das Archiv liebt Gesichter.“
+Inzwischen brachte Sela Elian zum Keller, und Prisha gab ihm eine andere Jacke. Die Männer draußen zögerten. Einer fotografierte Milo. Milo lächelte in die Kamera. „Bitte lächeln Sie auch.“
 
-Sie gingen, nicht besiegt, nur vertagt. Elian saß im Wagen und zitterte. „Sie haben meinen Namen jetzt.“ Milo stieg ein und schloss die Tür. „Sie hatten ihn schon. Jetzt haben sie auch meinen. Das verteilt den Preis.“ Sela sah ihn an, dankbar und besorgt. Rettung mit Gesicht war teurer.
+Die Männer gingen, aber sie würden wiederkommen. Elian saß zitternd im Wagen. „Jetzt haben sie meinen Namen.“
+
+„Den hatten sie schon“, sagte Milo. „Jetzt haben sie auch meinen. So trägst du das nicht allein.“
 
 **[Weiter → 75]**
 
 ## 72
 
-Prisha arbeitete schnell und ohne Sentimentalität. Elians Kom wurde stumm, seine Jacke verschwand in einer Spendenkiste, ein Patientenband schloss sich um sein Handgelenk. „Sie sind jetzt ein Pilger mit Kreislaufproblemen“, sagte sie. „Atmen Sie wie einer. Langsam. Dankbar. Uninteressant.“ Elian nickte und sah plötzlich älter aus, was half.
+Prisha schaltete Elians Funkgerät ab und warf seine Jacke in eine Spendenkiste. Sie band ihm ein Patientenband um. „Sie sind jetzt ein Pilger mit Kreislaufproblemen“, sagte sie. „Atmen Sie langsam.“
 
-Sela löschte keine Wahrheit, nur Spuren: Kameraausschnitte, Türprotokolle, einen falschen Weg durch die Herberge, der zu einem leeren Bett führte. Es fühlte sich schmutzig an, wie jede Rettung, die Lügen brauchte. Milo beobachtete sie. „ALEPH wird fragen, warum wir Daten vernichten.“ „ALEPH wird fragen, warum ein Zeuge lebt“, sagte Sela. „Ich antworte lieber darauf.“
+Sela löschte Bilder aus den Kameras und legte eine falsche Spur zu einem leeren Bett.
 
-Draußen suchten die Männer einen Prüfer und fanden Pilger, Suppe, Gebete und eine Krankenschwester, die Prisha spielte, als wäre sie dafür geboren. DAK-7 trug einen Stapel Gebetszettel und sagte: „Patient braucht Ruhe. Papier braucht Tinte. Sie brauchen einen anderen Ort.“ Elian wurde im Wagen weggebracht, Liste unter dem Hemd, Herzschlag langsamer. Er war gerettet und ausgelöscht zugleich. Sela notierte seinen Namen von Hand, damit Auslöschung nicht zur Gewohnheit wurde. Elian Varga, Lizenzprüfer, Kaffee mit beiden Händen, Angst mit Namen: Sie schrieb es auf, weil Gerettete sonst zu Akten werden und Akten zu Preisen, sobald niemand mehr widerspricht.
+„ALEPH wird fragen, warum wir Daten löschen“, sagte Milo.
+
+„Und ich antworte: damit der Zeuge lebt.“
+
+Die Männer draußen suchten einen Angestellten. Sie fanden nur Pilger, Suppe und eine Krankenschwester, die Prisha spielte. Elian wurde im Wagen weggebracht, die Liste unter dem Hemd. Sela schrieb seinen Namen mit der Hand auf: Elian Varga. Wer versteckt wird, darf nicht vergessen werden.
 
 **[Weiter → 75]**
 
 ## 73
 
-Draußen stoppte Fahrzeug zu leise, Kian meldete Schatten, Makler, Militärhaltung, Kamera, Besucherband ohne Namen. Sela führte Elian durch Druckereikeller, Dakini hielt Tür, Milo verhandelte Deva-Ruhe, Prisha tauschte Jacke, maß Puls, löschte Spuren, nicht Wahrheit.
+Draußen hielt leise ein Auto. Männer stiegen aus, einer hatte eine Kamera. Sela führte Elian durch den Keller. Dakini bewachte die Tür, Milo redete mit den Männern, und Prisha gab Elian eine andere Jacke.
 
-„Besuch. Nicht Pilger“, sagte Kian, Naga, Gerücht mit Augen, und markierte Fahrzeug, Gesichter, Zeiten, damit offiziell Wirken Zeugen schuf statt Angst. „Sie suchen Prüfer, der krank ist. Wir geben ihnen Pilger, Suppe, Gebete und Krankenschwester Prisha, geboren für Rolle.“
+„Keine Pilger“, sagte Kian. Er merkte sich das Auto, die Gesichter und die Uhrzeit. So konnte später niemand behaupten, die Männer seien nie da gewesen.
 
-DAK-7 trug Gebetszettel: „Patient braucht Ruhe. Papier braucht Tinte. Sie brauchen anderen Ort.“
+Dakini hielt einen Stapel Gebetszettel. „Hier braucht jemand Ruhe“, sagte sie. „Suchen Sie woanders.“
 
-Elian lachte im Keller hysterisch und lebendig, Liste an Brust wie Kind. Sela Hand auf Rücken: „Atmen. Namen bleiben stehen, auch Ihrer.“
+Elian lachte leise vor Angst. Sela legte ihm die Hand auf den Rücken. „Ruhig atmen.“
 
-Sie kamen in Gasse heraus, Prisha Wagen, Elian stieg ein, ohne Liste loszulassen. Rettung selten Sieg, meistens Mann, der noch atmete, und Team, das Preise verteilte.
+In einer Gasse wartete Prisha mit dem Wagen. Elian stieg ein und ließ die Liste nicht los.
 
 **[Weiter → 75]**
 
 ## 74
 
-Elian legte Liste auf Tisch in Druckerei, Papierstapel, Gebetszettel, gefälschte Besucherbanden, Maschinen, die beides drucken konnten, und las laut, Stimme zitternd, Prisha Puls, Milo Tür, Dakini Ecke: „Lina Park, Angehörige June, nicht verkäuflich, darum gefährlich. Samuel Okafor, Junge ohne Familie, gestrichen. Elena Quintana, keine Lobby. Mira Ilves, arm. Zeugen, die zum Schweigen gebracht werden sollen: ich, Petra Halloran, Ana Ruiz.“
+Elian legte die Liste auf einen Tisch in der Druckerei und las mit zitternder Stimme vor: „Lina Park, Angehörige June, nicht verkäuflich. Samuel Okafor, gestrichen. Elena Quintana, niemand setzt sich für sie ein. Mira Ilves, arm.“ Er stockte. „Und die Zeugen, die schweigen sollen: ich, Petra Halloran und Ana Ruiz.“
 
-Sela sah Namen lange an. Mara würde stehen, June sprechen, Denis schreiben, jemand bereitete vor, dass keiner gehört wurde. „Nicht kaufen lassen“, sagte Dakini leise. „Papier brennt ehrlich. Menschen können für Papier schreien.“
+Sela schwieg lange. Jemand bereitete vor, dass niemand diese Menschen hören würde.
 
-Elian faltete Liste sorgfältig. „Wer nicht kauft, muss Zeugen brechen. Darum bin ich hier, Sela. Nicht für ALEPH. Für Namen, die keine Preise sind.“
+Elian faltete die Liste sorgfältig. „Ich bin nicht wegen ALEPH hier“, sagte er. „Ich bin hier, weil ein Name kein Preis sein darf.“
 
-Draußen stoppte Fahrzeug zu leise. Kian: „Besuch. Nicht Pilger.“
+Draußen hielt leise ein Auto. „Besuch“, sagte Kian. „Keine Pilger.“
 
-Sela stand auf. „Dann bringen wir Papier und Mann an Ort, wo beides überlebt.“
+Sela stand auf. „Dann bringen wir Sie und die Liste an einen sicheren Ort.“
 
 **[Weiter → 75]**
 
 ## 75
 
-Das sichere Haus lag über einer Bäckerei, die morgens nach Brot und abends nach Geheimnissen roch. Elian schlief endlich, die Liste in einem Umschlag unter seinem Kissen, als könnte Papier Träume bewachen. Prisha überwachte seine Werte. Kian saß am Fenster und sah die Straße an, bis die Straße sich benahm. DAK-7 lernte von der Bäckerin, wie man Teig faltet, und sagte: „Sanfte Hände. Ungewöhnlich für mich. Ich übe.“
+Das sichere Haus lag über einer Bäckerei. Elian schlief endlich, die Liste unter dem Kissen. Prisha wachte über ihn, Kian beobachtete die Straße. Dakini lernte von der Bäckerin, wie man Teig faltet. „Sanfte Hände“, sagte sie. „Das ist neu für mich.“
 
-Milo legte Sela eine Nachricht vor: Das Archiv verlangte Elians Rückkehr, die Garde verstärkte das Tor, Mara Voss übte Stillstehen in bunter Uniform. Sela lächelte kurz. „Sie lernt.“ Milo sah sie an. „Sie bewachen Mara fast so sehr wie Elian.“ „Ich bewache den Namen Lina Park“, sagte Sela. „Mara ist nur die Mauer davor. June ist die Stimme. Denis ist das Papier. Elian ist der Beweis, dass jemand Preise an Namen schreibt.“
+Milo brachte Neuigkeiten. Das Archiv verlangte, dass Elian zurückkommt. Die Garde hatte ihr Tor verstärkt. Mara Voss lernte dort gerade, als Gardistin stillzustehen. „Du passt auf Mara fast so auf wie auf Elian“, sagte er.
 
-Elian wachte auf und hörte den letzten Satz. „Wenn ich aussage, verliere ich Arbeit, Wohnung, vielleicht mehr.“ Sela setzte sich zu ihm, nicht zu nah. „Wenn Sie schweigen, verlieren andere ihre Toten ein zweites Mal.“ Er sah den Umschlag an. „Dann brauche ich einen Ort, an dem Aussage nicht Selbstmord ist.“ Kian meldete vom Fenster: „Straße wird wieder interessant.“
+„Ich passe auf Lina auf“, sagte Sela. „Mara schützt sie, June spricht für sie, Denis schreibt alles auf. Und Elian kann beweisen, dass jemand Plätze verkauft.“
+
+Elian war aufgewacht. „Wenn ich aussage, verliere ich vielleicht alles.“
+
+„Wenn Sie schweigen, verlieren andere ihre Toten ein zweites Mal.“
+
+„Dann brauche ich einen Ort, an dem eine Aussage mich nicht das Leben kostet.“
+
+Kian meldete vom Fenster: „Auf der Straße tut sich wieder etwas.“
 
 **[1]** Elian zur Orbitalstation San Pietro bringen, weg vom Archiv. [Mission: Transport; Alarm möglich] → 76
 **[2]** Ihn in Vatikanstadt-Neu verstecken und die Garde indirekt warnen. [Information an Mara; Beziehung: Garde] → 77
@@ -293,83 +315,87 @@ Elian wachte auf und hörte den letzten Satz. „Wenn ich aussage, verliere ich 
 
 ## 76
 
-Der Transport zur Orbitalstation San Pietro begann als Pilgerfahrt und endete als Übung in Geduld. Elian trug eine Mütze, die ihm nicht stand, Prisha trug seine Medikamente, Kian trug die Stille vor ihnen her. Milo hatte Plätze gebucht unter Namen, die es gab, aber nicht hier. DAK-7 blieb als Gepäck deklariert zurück und sagte zum Abschied: „Ich bin kein Koffer. Aber für Elian spiele ich einen.“
+Die Reise zur Raumstation San Pietro sah aus wie eine Pilgerfahrt. Elian trug eine Mütze, die ihm nicht stand. Prisha trug seine Medikamente, und Kian ging voraus. Dakini blieb zurück. „Ich wäre als Koffer mitgekommen“, sagte sie zum Abschied.
 
-Im Aufzug zur Station sah Elian Neoterra kleiner werden und hielt sich am Geländer fest. „Von oben sehen Namen aus wie Lichter“, sagte er. Sela stand neben ihm. „Von oben lügt man leichter. Darum bringen wir Sie nicht weg, um Sie zu verstecken. Wir bringen Sie weg, damit Sie zurückkommen und sprechen können.“ Er nickte, als wäre Rückkehr ein Versprechen, das er sich leisten wollte.
+Im Aufzug zur Station sah Elian den Planeten Neoterra kleiner werden. „Von oben sehen Namen aus wie Lichter“, sagte er.
 
-Auf San Pietro empfing sie eine Technikerin, die keine Fragen stellte und Tee brachte. Sichere Räume, medizinische Überwachung, ein Fenster zur Erde. Elian legte die Liste auf den Tisch und weinte endlich, kurz und wütend. Prisha tat so, als prüfe sie Werte. Milo schrieb einen Bericht, der weniger enthielt, als er wusste. Sela sah hinaus und dachte an Mara auf einem Trainingsdeck, irgendwo nahe, in bunter Uniform und schwerer Rüstung. Zwei Rettungen, ein Name.
+„Wir bringen Sie nicht weg, um Sie zu verstecken“, sagte Sela. „Sie sollen zurückkommen und sprechen können.“
+
+Oben warteten sichere Räume, ein Arzt und ein Fenster zur Erde. Elian legte die Liste auf den Tisch und weinte endlich, kurz und wütend. Milo schrieb einen Bericht und ließ vieles darin weg.
+
+Sela sah aus dem Fenster. Irgendwo in der Nähe übte Mara in ihrer neuen Rüstung. Zwei Menschen in Gefahr, und beide wegen desselben Namens: Lina.
 
 **[Weiter → 81]**
 
 ## 77
 
-Sie blieben in Vatikanstadt-Neu, weil Flucht manchmal aussieht wie Schuld. Elian wechselte das Zimmer über der Bäckerei mit einem Keller unter einer Werkstatt, dann mit einer Kapelle, in der Anselm Riva angeblich nur Kerzen zählte. Sela schickte keine Nachricht an Mara. Sie schickte eine an die Garde: ein Besucherband ohne Namen, eine Zeit, ein Stempel, der zu glatt war. Wer sehen wollte, sah.
+Sie blieben in Vatikanstadt-Neu. Elian wechselte mehrmals das Versteck: vom Zimmer über der Bäckerei in einen Keller und dann in eine Kapelle.
 
-Milo las die Kopie und runzelte die Stirn. „Indirekt ist auch eine Sprache.“ „Die einzige, die Mara nicht in Gefahr bringt“, sagte Sela. Kian meldete, dass die Garde am Tor Pilgerführer beim Namen begrüßte und ein Mann mit Kamera plötzlich weniger filmte. Prisha lächelte. „Mara lernt schnell.“ DAK-7, mit Mehl an den Fingern, sagte: „Mauern, die Namen kennen, sind schwerer zu kaufen.“
+Sela schrieb Mara nicht direkt, um sie nicht in Gefahr zu bringen. Sie schickte der Garde nur einen Hinweis: ein Besucherband ohne Namen, eine Uhrzeit und einen gefälschten Stempel. Wer hinsehen wollte, verstand.
 
-Elian hörte zu und verstand, dass er nicht allein gerettet wurde. Er war Teil eines Netzes aus Bäckerei, Kapelle, Garde und ALEPH, das hielt, weil Menschen es hielten. „Wenn ich aussage“, sagte er, „will ich June vorher hören. Nicht sehen. Hören, wie sie Linas Namen sagt. Damit ich weiß, wofür ich Angst habe.“ Sela nickte. „Das lässt sich einrichten. Ehrlich, nicht als Köder.“
+Kurz darauf meldete Kian, dass die Garde am Tor jeden beim Namen begrüßte. Ein Mann mit Kamera filmte plötzlich viel weniger. „Mara lernt schnell“, sagte Prisha.
+
+Elian verstand, dass ihm viele halfen: die Bäckerin, die Kapelle, die Garde und Selas Team. „Bevor ich aussage, will ich June hören“, sagte er. „Ich will hören, wie sie Linas Namen sagt. Dann weiß ich, wofür ich Angst habe.“
+
+Sela nickte. „Das lässt sich einrichten.“
 
 **[Weiter → 81]**
 
 ## 78
 
-DAK-7 lernte von Bäckerin, wie man Teig faltet, sanfte Hände, ungewöhnlich für Kampf-Remote, und sagte: „Ich übe. Brot braucht Zeit und darf nicht gedrängt werden. Zeugen auch nicht.“ Elian schlief endlich, Liste in Umschlag unter Kissen, als könnte Papier Träume bewachen. Prisha überwachte Werte, Kian Fenster und Straße, Milo Nachricht vom Archiv, Garde verstärkte Tor, Mara übte Stillstehen in bunter Uniform.
+Dakini lernte von der Bäckerin, Teig zu falten. „Brot braucht Zeit“, sagte sie. „Man darf es nicht drängen. Zeugen auch nicht.“
 
-Sela lächelte kurz. „Sie lernt.“
+Elian schlief, die Liste unter dem Kissen. Milo meldete: Das Archiv verlangte Elian zurück, und die Garde hatte ihr Tor verstärkt, wo Mara jetzt Dienst tat. „Du passt auf Mara fast so auf wie auf Elian“, sagte er.
 
-Milo: „Sie bewachen Mara fast so sehr wie Elian.“
+„Ich passe auf Lina auf. Mara schützt sie, June spricht für sie, und Elian kann beweisen, dass jemand Plätze verkauft.“
 
-„Ich bewache Namen Lina Park. Mara ist Mauer davor, June Stimme, Denis Papier, Elian Beweis, dass jemand Preise an Namen schreibt.“
+Elian wachte auf. „Wenn ich aussage, verliere ich vielleicht alles.“
 
-Elian wachte auf, hörte letzten Satz. „Wenn ich aussage, verliere ich Arbeit, Wohnung, vielleicht mehr.“
+„Wenn Sie schweigen, verlieren andere ihre Toten ein zweites Mal.“
 
-Sela setzte sich, nicht zu nah. „Wenn Sie schweigen, verlieren andere Tote ein zweites Mal.“
-
-Dakini legte gefaltetes Teigstück auf Blech. „Schön. Aber mit Preis.“ Niemand widersprach. Unten Brot, oben Entscheidung.
+Dakini legte das gefaltete Teigstück auf ein Blech. Niemand sagte etwas. Elian musste sich entscheiden.
 
 **[Weiter → 81]**
 
 ## 79
 
-Milo beantwortete Archiv-Forderung mit Deva-Ruhe, offene Hände, Ehrlichkeit echt: Elian Varga sei Zeuge unter Schutz, Aussage sichtbar, Namen protokolliert, Garde und SSS als Überschneidung, keine anonyme Befragung, keine glatten Stempel. „Sie hatten seinen Namen schon. Jetzt haben Sie auch meinen, Selas, Prishas, Kians, Dakinis. Das verteilt Preis, bis Makler Zeugen zu teuer finden.“
+Milo antwortete dem Archiv offen und höflich: Elian Varga ist ein Zeuge unter Schutz. Er wird sichtbar aussagen. Niemand befragt ihn heimlich.
 
-Sela sah ihn an, dankbar und besorgt. Rettung mit Gesicht war teurer, aber Namen blieben stehen. Elian schlief, Liste unter Kissen, Prisha Werte, Kian Straße, Dakini Teig und Beweise mit gleicher Vorsicht.
+Er nannte dabei auch die Namen des ganzen Teams. „Jetzt kennen sie nicht nur Elian“, sagte er, „sondern uns alle. Uns alle verschwinden zu lassen, wäre zu teuer.“
 
-„Archiv verlangt Rückkehr, Garde verstärkt Tor, Mara übt Stillstehen“, sagte Milo. „Sie lernt, Sela. Und wir lernen, Zeugen nicht als Akten zu behandeln.“
+Sela sah ihn dankbar und besorgt an. So offen zu handeln, war gefährlicher. Aber es schützte den Zeugen.
 
-Elian wachte auf. „Ich brauche Ort, an dem Aussage nicht Selbstmord ist.“
+Elian wachte auf. „Ich brauche einen Ort, an dem eine Aussage mich nicht das Leben kostet.“
 
-Kian vom Fenster: „Straße wird wieder interessant.“
+Kian meldete vom Fenster: „Auf der Straße tut sich wieder etwas.“
 
-Sela nickte. „Dann hören Sie June zuerst. Ehrlich, nicht als Köder. Lina Park, Stimme ohne Bild.“
+„Zuerst hören Sie June“, sagte Sela. „Nur ihre Stimme.“
 
 **[Weiter → 81]**
 
 ## 80
 
-Sela bereitete gesicherte Leitung zu June vor, nur Stimme, kein Bild, Denis daneben hörbar, Papier, Kaffee, Stuhl kratzte, und fragte Elian ehrlich, was er brauchte, um auszusagen, ohne danach zu verschwinden: Schutz, Ort, June hören, Petra finden, Ana schützen, Samuel wieder auf Liste, Lina nicht verkäuflich und darum gefährdet.
+Sela bereitete eine sichere Funkverbindung zu June vor, nur mit Ton. Dann fragte sie Elian, was er brauchte, um auszusagen.
 
-„Ich will June hören“, sagte Elian. „Nicht sehen. Hören, wie sie Linas Namen sagt. Damit ich weiß, wofür ich Angst habe.“
+„Schutz und einen sicheren Ort“, sagte Elian. „Petra und Ana müssen auch geschützt werden. Und ich will June hören, wie sie Linas Namen sagt. Dann weiß ich, wofür ich Angst habe.“
 
-Milo sah Sela an, als wollte er sagen, Zivilisten gefährlicher als wir. Sela nickte. Genau darum mussten sie leben.
+Milo sah Sela an, als wollte er sagen: Diese Leute ohne Waffen leben gefährlicher als wir. Sela nickte. Gerade deshalb musste man sie schützen.
 
-Prisha legte Wasser hin, Kian meldete keine Bewegung, fast Frieden, Dakini sagte: „Papier schreit nicht. Menschen können es für Papier tun.“
+Prisha stellte Elian Wasser hin. Er öffnete den Umschlag mit der Liste. „Ich werde aussagen“, sagte er. „Nicht für ALEPH und nicht gegen die Kirche. Für die Menschen auf dieser Liste.“
 
-Elian öffnete Umschlag, Liste, Namen, Preise, Zeugen. „Ich sage aus. Nicht für ALEPH, nicht gegen Kirche. Für Namen, die keine Preise sind.“
-
-Dann kam Milos Nachricht: Petra Halloran verschwunden, Dienstgang Lizenzarchiv.
+Dann kam eine Nachricht von Milo: Die Archivarin Petra Halloran war verschwunden.
 
 **[Weiter → 81]**
 
 ## 81
 
-Vor Junes Stimme lag sicheres Haus über Bäckerei in Stille, die nach Brot und Geheimnissen roch. Elian hielt Umschlag, Liste, Angst, Prisha Werte, Kian Fenster, Milo Nachricht von Petra Halloran, Archivarin, zuletzt Dienstgang, Ana Ruiz als Kollegin, die Türen fürchtete, die zu leise schlossen. Sela wusste, Zeugen verschwanden vor Anhörungen, gekauft, geängstigt, inszeniert, mit Stuhl, Wasserglas, gedrehter Kamera und Notiz: Nicht kaufen lassen, Namen sind keine Ware.
+Im sicheren Haus über der Bäckerei war es still. Elian wartete darauf, Junes Stimme zu hören. Inzwischen kam eine schlechte Nachricht: Die Archivarin Petra Halloran war nach ihrem Dienst nicht mehr gesehen worden. Ihre Kollegin Ana Ruiz hatte große Angst.
 
-June würde Lina Park sagen, Denis Papier und Reihenfolge, Elian schließen Augen und entscheiden, ob Aussage Selbstmord oder Anfang war. Mara übte Stillstehen, Garde begrüßte Pilgerführer beim Namen, Makler filmten weniger, wenn Namen laut wurden.
+Sela wusste, was das bedeuten konnte. Vor einer Anhörung verschwinden Zeugen. Man kauft sie oder macht ihnen Angst.
 
-„Noch eine Entscheidung, bevor June spricht“, sagte Milo. „Petra suchen, Elian sichern, Mara warnen, Ana finden, Team essen lassen — Reihenfolge ist Rettung, Sela.“
+„Wir müssen Petra suchen, Elian schützen, Mara warnen und Ana finden“, sagte Milo. „Und das Team hat seit Stunden nichts gegessen. Womit fangen wir an?“
 
-SSS rettete, log, verhandelte, schoss in dieser Reihenfolge, wenn es gut lief. Sela musste Reihenfolge wählen, bevor Markt sie schrieb.
+Sela musste schnell eine Reihenfolge wählen.
 
 **[1]** Elian Aussage vorbereiten und June als Stimme ankündigen. [Information: Aussage; Beziehung: Elian] → 82
 **[2]** Kian Petra-Spur sichern lassen, bevor June spricht. [Information: Petra; Alarm +1] → 83
@@ -379,85 +405,75 @@ SSS rettete, log, verhandelte, schoss in dieser Reihenfolge, wenn es gut lief. S
 
 ## 82
 
-Sela bereitete Elian auf Junes Stimme vor, nur Stimme, kein Bild, Denis Papier daneben, Lina Park als Name, der sicheren Raum still machte. „Sie wird von Lachen erzählen, Sturheit, Hand halten wie Dienstposten, Versprechen zurückzukommen, Gremium unvernünftig. Sie wird nicht um Mitleid bitten. Sie wird Adresse sein, nicht Nummer.“
+Sela bereitete Elian auf das Gespräch vor. „June wird Ihnen von Lina erzählen“, sagte sie. „Sie wird nicht um Mitleid bitten. Sie will nur, dass Lina ein Mensch bleibt und keine Nummer.“
 
-Elian schloss Augen, Umschlag in Händen, Herz langsamer unter Prishas Blick. „Ich will hören, wofür ich Angst habe. Samuel gestrichen, Petra verschwunden, Ana Kollegin, ich Prüfer mit Liste. Wenn June Lina sagt, weiß ich, Namen sind keine Preise.“
+Elian schloss die Augen. Unter Prishas Blick wurde sein Herz ruhiger. „Samuel wurde gestrichen, Petra ist verschwunden, und ich habe die Liste“, sagte er. „Wenn June von Lina spricht, weiß ich, wofür ich das tue.“
 
-Milo bezeugte als Deva, Dakini speicherte Kopie in Speicher, den ALEPH nicht automatisch las, für Fall, dass Systeme vergessen, was Menschen sagten. Kian meldete Straße ruhig, fast Frieden.
+Milo versprach, alles zu bezeugen. Dakini wollte eine Kopie der Aussage an einem Ort speichern, den ALEPH nicht von selbst liest. Kian meldete, dass auf der Straße alles ruhig war.
 
-Dann sprach June, und Raum wurde still. Denis fügte Daten, Reihenfolge, Namen hinzu. Elian öffnete Umschlag. „Ich sage aus. Nicht für ALEPH. Für Namen.“
-
-Milos Nachricht kam: Petra Halloran verschwunden.
+Dann wurde die Verbindung zu June aufgebaut.
 
 **[Weiter → 87]**
 
 ## 83
 
-Kian sicherte Petra-Spur am Dienstgang, Besucherband, Kratzer an Tür, Reinigungsmittel zu frisch, Kamera gedreht, Stuhl, Wasserglas, Notiz in Handschrift wie Stempel und Gebet: Nicht kaufen lassen, Namen sind keine Ware. Sela hörte über Funk, während Elian auf Junes Stimme wartete, Prisha Puls, Milo Deva-Ruhe, Dakini Tür.
+Kian untersuchte den Gang, in dem Petra zuletzt gesehen worden war. Er fand ein Besucherband und Kratzer an einer Tür. Im Wartungsraum dahinter standen ein Stuhl und ein Glas Wasser. Auf einem Zettel stand in Petras Schrift: Lasst euch nicht kaufen. Namen sind keine Ware.
 
-„Entweder geflohen und Zeichen hinterlassen oder jemand will, dass wir sie finden, ohne sie zu finden“, meldete Kian, Naga, Gerücht mit Augen. „Inszenierte Angst, Sela. Deutungshoheit. Wer Geschichte erzählt, bestimmt, ob Namen Preise bekommen.“
+„Entweder ist sie geflohen und hat ein Zeichen hinterlassen“, meldete Kian. „Oder jemand will uns Angst machen. Wer die Geschichte erzählt, bestimmt, was die Leute glauben.“
 
-Elian flüsterte: „Das ist Petra. Sie schreibt wie Stempel, meint es wie Gebet.“
+Elian hörte zu. „Das ist Petra“, flüsterte er. „So schreibt sie.“
 
-Sela faltete Notiz in Gedanken sorgfältig. „Wir hören June, sichern deine Aussage, suchen Petra und Ana. Reihenfolge ist Rettung.“
-
-June sprach, Lina Park, Raum still, Denis Papier, Elian Augen geschlossen. Danach öffnete er Umschlag und sagte aus, während Petra wartend ein Name mit eigener Entscheidung blieb.
+„Wir sichern zuerst Ihre Aussage“, sagte Sela. „Dann suchen wir Petra und Ana.“ Elian wartete nun auf das Gespräch mit June.
 
 **[Weiter → 87]**
 
 ## 84
 
-Sela warnte Mara ohne Absender, mit genug Wahrheit: Zeugen verschwinden, Besucherband ohne Namen, Petra Halloran Dienstgang, Elian Varga Aussage bereit, Lina Park nicht verkäuflich und darum gefährdet, June und Denis schützen. Milo sah ihr beim Senden zu. „Sie vertrauen ihr.“
+Sela schickte Mara eine Warnung ohne Absender: Zeugen verschwinden. Petra Halloran ist weg. Schützt June und Denis.
 
-„Ich vertraue ihrem Preis. Sie zahlt ihn schon.“
+„Du vertraust ihr“, sagte Milo.
 
-Kian fand Petra-Spur, Prisha Notfallkoffer, Dakini Decke als Wärme gegen Inszenierung, Wartungsraum Stuhl, Wasserglas, Notiz. Elian über Funk: „Das ist sie. Oder jemand, der sie gut kopiert.“
+„Ich weiß, was sie schon geopfert hat“, sagte Sela.
 
-Von Garde kam keine Antwort, nur Änderung am Tor: mehr Namen, mehr Ruhe, Mann mit Kamera ging plötzlich. Mara hatte verstanden. Sela spürte Erleichterung und Schuld, weil Erleichterung oft bedeutete, jemand anders trug Last.
+Von der Garde kam keine Antwort. Aber am Tor passierte etwas: Die Wachen fragten nun jeden nach dem Namen, und ein Mann mit einer Kamera ging plötzlich weg. Mara hatte verstanden. Sela war erleichtert und fühlte sich gleich schuldig, weil nun eine andere die Last trug.
 
-June sprach über Leitung, Lina Park, Denis Papier, Elian entschied Aussage. Sela nickte. „Weiter. Petra finden, Elian halten, Ana schützen, Namen nicht verkaufen.“
+Inzwischen fand Kian im Gang des Archivs einen Zettel von Petra. „Petra finden, Elian schützen, Ana schützen“, sagte Sela. „In dieser Nacht darf niemand verloren gehen.“
 
 **[Weiter → 87]**
 
 ## 85
 
-Sela suchte Ana Ruiz, Petras Kollegin, Angst vor Türen, die zu leise schlossen, Kinder mit Namen, Suppe, die sie noch kochen wollte, wenn Rettung sie nicht zu Akte machte. Kian markierte Werkstatt, Motoren zerlegt wie ehrliche Tiere, Prisha Hände, Milo Geschichte, Dakini Tür: „Ich bewache. Sie sprechen. Arbeitsteilung.“
+Sela suchte Petras Kollegin Ana Ruiz und fand sie in einer Werkstatt. Ana fürchtete jede Tür, die zu leise zufiel. Sie erzählte von Händlern, die Angehörige danach einteilen, wie viel sie zahlen können. „Petra ist gegangen, bevor man sie kaufen konnte“, sagte sie. „Wenn Elian redet, rede ich auch.“ Dann legte sie einen Schlüssel auf den Tisch. „Für den Wartungsraum. Unter dem Boden liegt Petras Kopie der Liste.“
 
-Ana lachte nervös, erzählte Makler, Angehörige nach Zahlungsfähigkeit sortiert, Stempel glatt, weil niemand prüfen durfte, Lina Park Name, der nicht passte, weil June wartete statt zahlte und Mara diente statt kaufte. „Petra ist gegangen, bevor man sie kaufen konnte. Wenn Elian redet, rede ich auch. Schlüssel Wartungsraum, zweiter Boden, Kopie.“
+Sela nahm den Schlüssel und schrieb die Namen von Anas Kindern mit der Hand auf. „Sie sind jetzt eine Zeugin“, sagte sie. „Wir schützen Sie so, dass Sie weiter für Ihre Kinder Suppe kochen können.“
 
-Sela nahm Schlüssel, notierte Kinder von Hand, wie Elian, wie Lina. ALEPH sammelte Muster, Sela sammelte, wen sie nicht verlieren durfte.
-
-„Sie sind Zeugin, Ana. Wir retten Sie so, dass Sie noch Suppe kochen können.“
-
-June sprach später, Elian sagte aus, Petra blieb wartend Name mit Entscheidung.
+Ana nickte.
 
 **[Weiter → 87]**
 
 ## 86
 
-Team aß über Bäckerei, Brot, Suppe, Kaffee, Prisha versorgte Elian und Dakini, Milo kochte und roch Lügen, Kian Fenster, Sela Namen statt Akten: Elian, Petra, Ana, Samuel, Lina, June, Denis, Mara. Menschen, die nur funktionieren, hören irgendwann auf, Menschen zu schützen und verwalten Akten. Sela ließ sie atmen, lachen kurz, Angst mit Reihenfolge lernen.
+Das Team aß über der Bäckerei Brot und Suppe und trank Kaffee. Prisha versorgte Elian und Dakini. Sela ließ alle kurz durchatmen. Wer nur noch funktioniert, sieht irgendwann nur noch Akten.
 
-Dakini faltete Teig, sanfte Hände, und sagte: „Brot braucht Zeit. Zeugen auch. Ich übe beides und speichere Namen, die ALEPH vergisst.“
+Dakini faltete Teig. „Brot braucht Zeit“, sagte sie. „Zeugen auch.“
 
-Elian hielt Umschlag, Herz langsamer. „Ich habe Angst.“
+Elian hielt seinen Umschlag fest. „Ich habe Angst“, sagte er.
 
-„Gut. Angst heißt, Sie wissen, was es kostet. Mut ist Angst mit Reihenfolge.“
+„Gut“, sagte Sela. „Dann wissen Sie, was auf dem Spiel steht. Mutig ist, wer Angst hat und trotzdem den nächsten Schritt macht.“
 
-June sprach über Leitung, nur Stimme, Lina Park, Raum still, Denis Papier, Kaffee, Stuhl kratzte. Elian schloss Augen, öffnete Umschlag, sagte aus, nicht für ALEPH, für Namen.
-
-Dann Milos Nachricht: Petra Halloran verschwunden, Dienstgang, Ana Kollegin, nächste Zeugin, nächste Rettung.
+Dann bereitete Milo die Funkverbindung zu June vor.
 
 **[Weiter → 87]**
 
 ## 87
 
-June sprach über eine gesicherte Leitung, nur Stimme, kein Bild. Denis war daneben zu hören, Papier, Kaffee, ein Stuhl, der kratzte. „Lina Park“, sagte June, und der sichere Raum wurde still. „Sie hat gelacht, wenn sie nervös war. Sie hat meine Hand gehalten, als wäre das ein Dienstposten. Sie hat versprochen, zurückzukommen, und ich halte sie an diesem Versprechen fest, auch wenn ein Gremium es für unvernünftig hält.“ Elian schloss die Augen.
+June sprach über eine sichere Verbindung, nur mit Ton. Neben ihr hörte man Denis, Papier und einen Stuhl. „Lina Park“, sagte June, und im Raum wurde es still. „Sie hat gelacht, wenn sie nervös war. Sie hat versprochen zurückzukommen. Ich halte sie an diesem Versprechen fest, auch wenn ein Gremium das unvernünftig findet.“
 
-Denis fügte hinzu: „Ich habe Daten, Reihenfolge, Namen. Papier. Wenn jemand Zeugen kauft, schreibe ich den Preis daneben.“ Milo sah Sela an, als wollte er sagen: Diese Zivilisten sind gefährlicher als wir. Sela nickte. Genau darum mussten sie leben.
+Denis sagte: „Ich schreibe alles auf Papier. Wenn jemand Zeugen kauft, schreibe ich den Preis daneben.“
 
-Elian öffnete den Umschlag. „Ich sage aus“, sagte er. „Nicht für ALEPH. Nicht gegen die Kirche. Für die Namen auf dieser Liste, die keine Preise sind.“ Prisha legte ihm Wasser hin. Kian meldete keine Bewegung auf der Straße, was fast wie Frieden klang. DAK-7 sagte leise: „Papier schreit nicht. Aber Menschen können es für Papier tun.“ Sela speicherte den Satz, ohne ihn ALEPH zu melden. Manche Dinge gehörten dem Team.
+Elian öffnete den Umschlag. „Ich sage aus“, sagte er. „Für die Menschen auf dieser Liste.“ Dakini sagte leise: „Papier schreit nicht. Aber Menschen können für das Papier schreien.“
 
-Dann kam Milos Nachricht: Ein zweiter Zeuge war verschwunden, eine Archivarin namens Petra Halloran, zuletzt gesehen am Dienstgang des Lizenzarchivs.
+Dann kam eine neue Nachricht von Milo. Petra Halloran war nicht nur zu spät. Sie war verschwunden. Zuletzt hatte man sie in einem Gang des Archivs gesehen.
 
 **[1]** Petra sofort suchen, bevor die Spur kalt wird. [Mission: Rettung; Alarm +1] → 88
 **[2]** Elians Aussage zuerst sichern und Petra über Kian beobachten lassen. [Information: Aussage; Zeitverlust] → 89
@@ -467,7 +483,7 @@ Dann kam Milos Nachricht: Ein zweiter Zeuge war verschwunden, eine Archivarin na
 
 ## 88
 
-Petra Halloran hatte ihren Mantel im Archiv gelassen, ihre Tasche bei einer Kollegin und ihren Namen in einer Dienstliste, die jemand nachträglich geglättet hatte. Kian fand die Spur am Dienstgang: ein Besucherband, ein Kratzer an der Tür, ein Geruch nach Reinigungsmittel, der zu frisch war. Sela folgte, Prisha mit Notfallkoffer, DAK-7 als Schatten, der sich Mühe gab, klein zu wirken.
+Petra hatte ihren Mantel im Archiv gelassen. Kian fand ihre Spur in einem Gang: ein Besucherband, einen Kratzer an einer Tür und den Geruch von Putzmittel. Sela folgte ihm mit Prisha und Dakini.
 
 ```wurf
 Frage: Liest Kian die Spur richtig?
@@ -479,71 +495,69 @@ Nicht geschafft: Der Raum ist leer. Ihr findet nur ihre Notiz.
 Eintrag geschafft: Info+1
 ```
 
-Der Wartungsraum war leer bis auf einen Stuhl, ein Glas Wasser und eine Notiz in Petras Handschrift: „Nicht kaufen lassen. Namen sind keine Ware.“ Elian, über Funk zugeschaltet, atmete hörbar. „Das ist Petra. Sie schreibt wie ein Stempel, aber meint es wie ein Gebet.“ Sela faltete die Notiz sorgfältig. Entweder war Petra geflohen und hatte ein Zeichen hinterlassen, oder jemand wollte, dass sie gefunden wurde, ohne gefunden zu werden.
+Im Wartungsraum standen nur ein Stuhl und ein Glas Wasser. Daneben lag ein Zettel in Petras Schrift: Lasst euch nicht kaufen. Namen sind keine Ware. „Das ist Petra“, sagte Elian über Funk. Vielleicht war sie geflohen und hatte ein Zeichen hinterlassen. Vielleicht hatte jemand den Zettel für sie hingelegt.
 
-Kian sah zur Decke. „Kamera hier wurde gedreht. Nicht abgeschaltet. Gedreht, damit wir den Stuhl sehen.“ Milo fluchte leise. Jemand inszenierte Angst. Sela verstand: Zeugenrettung war nicht nur Flucht. Es war Deutungshoheit. Wer die Geschichte erzählte, bestimmte, ob Namen Preise bekamen.
+Kian sah zur Decke. „Die Kamera wurde gedreht, damit man genau den Stuhl sieht.“ Jemand wollte ihnen Angst machen.
 
 **[Weiter → 93]**
 
 ## 89
 
-Sela sicherte Elians Aussage zuerst, Wort für Wort, mit Pausen, Zittern und Korrekturen. Prisha maß seinen Puls, Milo bezeugte als Deva, DAK-7 speicherte eine Kopie in einem Speicher, den ALEPH nicht automatisch las. „Für den Fall, dass Systeme vergessen, was Menschen gesagt haben“, erklärte die Remote. Elian unterschrieb mit seinem Namen, groß und lesbar. Es sah aus wie Mut, weil es einer war.
+Sela sicherte zuerst Elians Aussage, Wort für Wort, mit allen Pausen und Korrekturen. Prisha maß seinen Puls, Milo war Zeuge, und Dakini speicherte eine Kopie. Elian unterschrieb groß und lesbar mit seinem Namen. Das kostete ihn Mut.
 
-Kian beobachtete derweil Petras Spur und meldete in kurzen Sätzen: Dienstgang, Wartungsraum, gedrehte Kamera, Notiz. „Nicht kaufen lassen. Namen sind keine Ware.“ Sela hörte den Satz und wusste, dass Petra entweder geflohen war oder als Botschaft benutzt wurde. Beides verlangte Eile, aber Elians Aussage war jetzt ein Anker. Wer einen Zeugen hatte, konnte den zweiten suchen, ohne alles zu verlieren.
+Kian suchte inzwischen nach Petra. In einem Wartungsraum fand er ihren Zettel: Lasst euch nicht kaufen. Namen sind keine Ware. Petra war entweder geflohen, oder jemand benutzte sie, um Angst zu machen.
 
-Milo schickte die Aussage an einen Ort, den nur wenige kannten. „Wenn ALEPH fragt, warum so langsam“, sagte er, „sage ich: Menschen brauchen Zeit, um nicht Ware zu sein.“ Sela sah Elian an, der endlich schlief, ohne den Umschlag festzuhalten. Rettung hieß manchmal, einen Mann schlafen zu lassen, während draußen die nächste Gefahr ihre Schuhe band.
+Aber eine Aussage war nun sicher. Elian schlief endlich, ohne den Umschlag festzuhalten.
 
-Kian meldete: „Petras Kollegin will reden. Allein. Jetzt.“
+Dann meldete Kian: „Petras Kollegin will mit dir reden. Allein und sofort.“
 
 **[Weiter → 93]**
 
 ## 90
 
-Die Warnung an Mara ging ohne Absender und mit genug Wahrheit: Zeugen verschwinden, Besucherband ohne Namen, Lina Park nicht verkäuflich und darum gefährdet, June und Denis schützen. Sela wusste, dass Mara die Nachricht lesen würde wie eine Soldatin und beantworten wie eine Gardistin: durch Stehenbleiben. Milo sah ihr beim Senden zu. „Sie vertrauen ihr.“ „Ich vertraue ihrem Preis“, sagte Sela. „Sie zahlt ihn schon.“
+Sela schickte Mara eine Warnung ohne Absender: Zeugen verschwinden. Schützt June und Denis. „Du vertraust ihr“, sagte Milo. „Ich weiß, was sie schon geopfert hat“, sagte Sela.
 
-Kian fand Petras Spur am Dienstgang, Prisha bereitete einen Notfallkoffer vor, DAK-7 trug eine Decke, als könnte Wärme eine Waffe gegen Inszenierung sein. Der Wartungsraum enthielt Stuhl, Wasserglas und Petras Notiz: „Nicht kaufen lassen. Namen sind keine Ware.“ Elian flüsterte über Funk: „Das ist sie. Oder jemand, der sie gut kopiert.“ Sela faltete die Notiz. Kopie oder Original, der Satz blieb wahr und gefährlich.
+Kian fand Petras Spur. Im Wartungsraum standen ein Stuhl und ein Glas Wasser, und daneben lag ein Zettel: Lasst euch nicht kaufen. Namen sind keine Ware. „Das ist sie“, sagte Elian über Funk. „Oder jemand ahmt sie gut nach.“
 
-Von der Garde kam keine Antwort, nur eine Änderung am Tor: mehr Namen, mehr Ruhe, ein Mann mit Kamera, der plötzlich ging. Mara hatte verstanden. Sela spürte Erleichterung und sofort Schuld darüber, weil Erleichterung in ihrem Beruf oft bedeutete, dass jemand anders die Last trug. „Weiter“, sagte sie. „Petra finden. Elian halten. Namen nicht verkaufen.“
+Von der Garde kam keine Antwort. Aber am Tor wurde nun jeder nach dem Namen gefragt, und ein Mann mit Kamera verschwand. Mara hatte verstanden. Sela war erleichtert und fühlte sich zugleich schuldig, weil Mara nun mehr zu tragen hatte.
 
 **[Weiter → 93]**
 
 ## 91
 
-Sela suchte Ana Ruiz in Werkstatt, Motoren zerlegt wie ehrliche Tiere, Angst vor leisen Türen, Kinder mit Namen, Suppe als Maßstab für Rettung. „Petra ist nicht verschwunden“, sagte Ana. „Sie ist gegangen, bevor man sie kaufen konnte. Wenn Elian redet, rede ich auch. Schlüssel Wartungsraum, zweiter Boden, Kopie.“
+Sela fand Ana Ruiz in einer Werkstatt. „Petra ist nicht einfach verschwunden“, sagte Ana. „Sie ist gegangen, bevor man sie kaufen konnte. Wenn Elian redet, rede ich auch.“ Sie gab Sela den Schlüssel zu einem Wartungsraum. Dort lag unter dem Boden Petras Kopie der Liste.
 
-Prisha prüfte Hände, Kian Fenster, Milo Geschichte, Dakini Tür. Ana erzählte Makler, Zahlungsfähigkeit, glatte Stempel, Lina Park nicht passend, weil June wartete und Mara diente. Sela notierte Kinder von Hand, wie Elian, wie Lina, ALEPH Muster, Sela Menschen, die sie nicht verlieren durfte.
+Ana erzählte von Händlern, die Angehörige danach einteilen, wie viel sie zahlen können. June zahlt nicht, sie wartet. Mara kauft niemanden, sie dient. Deshalb passte Lina nicht in dieses Geschäft.
 
-„Sie sind Zeugin, Ana. Wir retten Sie so, dass Sie noch Suppe kochen können.“
+Sela schrieb die Namen von Anas Kindern auf. „Wir schützen Sie“, sagte sie.
 
-Ana nickte, weinte nicht. „Dann holen wir Kopie, aber Kinder zuerst im Kopf, Sela. Namen, wissen Sie.“
-
-„Ich weiß.“
-
-Elian Aussage war gesichert, Petra wartend, Ana bereit, Kopie im Wartungsraum wie offenes Fenster, das rief und gefährdete zugleich.
+„Dann holen wir die Kopie“, sagte Ana. „Aber vergessen Sie meine Kinder nicht.“
 
 **[Weiter → 93]**
 
 ## 92
 
-Sela gab Denis und June Zeugenliste über gesicherte Leitung, Papier gegen Verschwinden, Namen gegen Markt: Elian Varga Aussage bereit, Petra Halloran wartend, Ana Ruiz Kollegin mit Schlüssel, Samuel Okafor gestrichen und wieder gelesen, Lina Park nicht verkäuflich, June Angehörige, Denis Schreiber, Mara Mauer. Denis schrieb alles, Reihenfolge, Daten, Preise daneben, wenn jemand Zeugen kaufte.
+Sela schickte June und Denis eine Liste der Zeugen: Elian Varga hat ausgesagt. Petra Halloran wartet in einem Versteck. Ana Ruiz hat den Schlüssel zu einer Kopie. Denis schrieb alles auf Papier, mit Datum und Reihenfolge.
 
-June sagte Lina Park, Raum still, und dann: „Sag Elian, ich höre ihn, wenn er spricht. Sag Ana, Kinder sind Namen, keine Druckmittel. Sag Petra, sie entscheidet selbst, wann sie ihren Namen gibt.“
+June ließ etwas ausrichten: „Sag Elian, ich höre ihn, wenn er spricht. Sag Ana, ihre Kinder dürfen nie ein Druckmittel sein. Und sag Petra, sie entscheidet selbst, wann sie sich meldet.“
 
-Milo sah Sela an, Zivilisten gefährlicher als wir. Sela nickte, genau darum mussten sie leben.
+Milo war beeindruckt. „Diese Leute ohne Waffen sind mutiger als wir.“
 
-Prisha legte Elian Wasser hin, Kian meldete Straße ruhig, Dakini: „Papier schreit nicht. Menschen können es für Papier tun.“
-
-Elian unterschrieb Aussage groß und lesbar. Mut sah aus wie Unterschrift, weil er einer war. Petra Kopie wartete im Wartungsraum.
+Elian unterschrieb seine Aussage groß und lesbar. Petras Kopie lag noch im Wartungsraum.
 
 **[Weiter → 93]**
 
 ## 93
 
-Petras Kollegin hieß Ana Ruiz und hatte Angst vor Türen, die sich zu leise schlossen. Sie traf Sela in einer Werkstatt, wo Motoren zerlegt lagen wie ehrliche Tiere. „Petra ist nicht verschwunden“, sagte Ana. „Sie ist gegangen, bevor man sie kaufen konnte. Sie hat mir gesagt: Wenn Elian redet, rede ich auch. Wenn Elian schweigt, bin ich nur eine Kollegin mit schlechter Erinnerung.“ Sie legte einen Schlüssel auf den Tisch. „Wartungsraum, zweiter Boden. Dort liegt ihre Kopie.“
+Petras Kollegin heißt Ana Ruiz. Sie hat Angst vor Türen, die zu leise zufallen. Sie traf Sela in einer Werkstatt zwischen zerlegten Motoren. „Petra ist gegangen, bevor man sie kaufen konnte“, sagte Ana. „Sie hat gesagt: Wenn Elian redet, rede ich auch.“ Dann legte sie einen Schlüssel auf den Tisch. „Für den Wartungsraum. Unter dem Boden liegt ihre Kopie der Liste.“
 
-Prisha prüfte Anas Hände, Kian die Fenster, Milo die Geschichte. DAK-7 stand bei der Tür und sagte: „Ich bewache. Sie sprechen. Das ist Arbeitsteilung.“ Ana lachte nervös und erzählte von Maklern, die Angehörige nach Zahlungsfähigkeit sortierten, von Stempeln, die glatt waren, weil niemand sie prüfen durfte, von Lina Park als Name, der nicht passte, weil June wartete statt zahlte und Mara diente statt kaufte.
+Ana erzählte von Händlern, die Angehörige danach einteilen, wie viel sie zahlen können. Von Stempeln, die niemand prüfen darf. Und von Lina Park, die nicht in dieses Geschäft passt.
 
-Sela nahm den Schlüssel. „Sie sind jetzt auch Zeugin, Ana.“ Ana nickte und weinte nicht. „Dann retten Sie mich bitte so, dass ich noch Suppe kochen kann. Ich habe Kinder. Namen, wissen Sie.“ Sela wusste. Sie notierte die Namen der Kinder von Hand, wie Elians, wie Linas. ALEPH mochte Muster sammeln. Sela sammelte, wen sie nicht verlieren durfte.
+„Sie sind jetzt auch eine Zeugin“, sagte Sela.
+
+„Dann retten Sie mich so, dass ich weiter für meine Kinder kochen kann.“
+
+Sela schrieb die Namen der Kinder mit der Hand auf.
 
 **[1]** Mit Ana und Kian die Kopie aus dem Wartungsraum holen. [Mission: Beweis] → 94
 **[2]** Ana zuerst in Sicherheit bringen und die Kopie später holen. [Beziehung: Ana; Zeitverlust] → 95
@@ -553,7 +567,7 @@ Sela nahm den Schlüssel. „Sie sind jetzt auch Zeugin, Ana.“ Ana nickte und 
 
 ## 94
 
-Der Wartungsraum roch nach Öl und kaltem Wasser. Ana zeigte den zweiten Boden, Kian sicherte den Gang, Sela hob die Platte. Darunter lag Petras Kopie in einer wasserdichten Hülle, daneben ein zweites Besucherband und eine Liste von Zeiten, zu denen Kameras gedreht worden waren. Kein Schatz, nur Papier und Beweis, dass Angst organisiert gewesen war.
+Der Wartungsraum roch nach Öl. Ana zeigte auf eine Platte im Boden. Kian bewachte den Gang, und Sela hob die Platte hoch. Darunter lagen Petras Kopie in einer wasserdichten Hülle, ein Besucherband und eine Liste der Zeiten, zu denen Kameras gedreht worden waren.
 
 ```wurf
 Frage: Sicherst du den Beweis?
@@ -565,69 +579,75 @@ Nicht geschafft: Ein Alarm geht los, und ihr müsst fliehen.
 Eintrag geschafft: Info+2
 ```
 
-Ana hielt die Hülle, als wäre sie heiß. „Petra sagte, Papier schreit nicht. Aber es wartet.“ Kian meldete Schritte, dann keine Schritte, dann das Schweigen einer Kamera, die wieder richtig hing. Sela verstand die Botschaft: Jemand ließ sie finden, was gefunden werden sollte, und behielt, was wehtun würde. Trotzdem war die Kopie echt genug, um Elian zu stützen und Ana zu gefährden.
+Ana hielt die Hülle vorsichtig fest. Kian hörte Schritte, dann nichts mehr. Dann hing eine Kamera wieder richtig. Jemand ließ sie finden, was sie finden sollten. Trotzdem stützte die Kopie Elians Aussage.
 
-Draußen wartete Prisha mit dem Wagen, DAK-7 mit einer Decke für Ana, Milo mit einer Deckgeschichte, die Suppe und Kinder einschloss. Ana stieg ein und sagte die Namen ihrer Kinder noch einmal, leise, wie ein Passwort gegen Verschwinden. Sela wiederholte sie. Rettung war auch Gedächtnis.
+Draußen wartete Prisha mit dem Wagen. Dakini legte Ana eine Decke um. Ana sagte leise die Namen ihrer Kinder, und Sela wiederholte sie.
 
 **[Weiter → 99]**
 
 ## 95
 
-Sela brachte Ana zuerst in Sicherheit, obwohl die Kopie im Wartungsraum wie ein offenes Fenster rief. Prisha fuhr, Kian blieb als Schatten zurück, Milo erfand eine Familienfeier, bei der Ana dringend gebraucht wurde, und DAK-7 trug Einkäufe, als wäre eine Kampf-Remote mit Brot das Normalste der Welt. Ana saß zwischen Tüten und zitterte. „Meine Kinder“, sagte sie. Sela nannte ihre Namen, die Ana ihr gegeben hatte. „Wir holen sie nicht als Druckmittel. Wir schützen sie als Menschen.“
+Sela brachte zuerst Ana in Sicherheit und ließ die Kopie noch liegen. Prisha fuhr den Wagen. Milo erfand eine Familienfeier, zu der Ana dringend musste. Dakini trug die Einkäufe.
 
-Später holte Kian die Kopie allein, leise wie ein Gedanke. Er brachte wasserdichte Hülle, Besucherband und Kamerazeiten in die Bäckerei, wo Elian wach war und Ana Suppe aß, die die Bäckerin ihr ohne Fragen hingestellt hatte. „Petra wartet“, sagte Kian. „Nicht gefangen. Wartend. Sie will sehen, ob wir Namen halten, bevor sie ihren gibt.“
+„Meine Kinder“, sagte Ana. Sela nannte ihre Namen. „Wir schützen sie.“
 
-Elian sah Ana an. „Dann halten wir.“ Ana nickte mit vollem Mund und Tränen in den Augen. Es war kein schöner Moment, aber ein wahrer. Sela notierte: Zeugenrettung war nicht ein einzelner Mann mit Liste. Es war ein Tisch, an dem Angst Suppe bekam und trotzdem sprach. ALEPH würde das Muster nennen. Sela nannte es Anfang.
+Später holte Kian die Kopie allein. Er brachte sie in die Bäckerei, wo Elian wach war und Ana Suppe aß. „Petra ist nicht gefangen“, sagte Kian. „Sie wartet. Sie will sehen, ob wir Wort halten, bevor sie sich meldet.“
+
+„Dann halten wir Wort“, sagte Elian. Ana nickte mit Tränen in den Augen. Es war kein schöner Moment, aber ein ehrlicher.
 
 **[Weiter → 99]**
 
 ## 96
 
-Milo baute Deckgeschichte für Ana, Familienfeier, Suppe, Kinder dringend gebraucht, Einkäufe, Brot, Tüten, Kampf-Remote mit Einkäufen als Normalstes der Welt. Deva-Lächeln, offene Hände, Mensch zwischen ALEPH und Angst, der beiden langsamer sprechen ließ. „Sie sind Zeugin, Ana, aber zuerst Mutter, Kollegin, Frau, die Suppe kocht. Rettung muss so aussehen, dass Leben weitergeht.“
+Milo erfand für Ana eine Geschichte: Sie muss dringend zu einer Familienfeier. „Sie sind eine Zeugin“, sagte er. „Aber zuerst sind Sie Mutter und Kollegin. Ihr Leben soll weitergehen.“
 
-Sela holte Kopie aus Wartungsraum, zweiter Boden, wasserdichte Hülle, Besucherband, Kamerazeiten, Kian Gang, Ana Schlüssel, Prisha Wagen, Dakini Decke. Ana hielt Hülle wie heiß. „Petra sagte, Papier schreit nicht. Aber es wartet.“
+Dann holte Sela mit Ana und Kian die Kopie aus dem Wartungsraum. Sie lag unter dem Boden, zusammen mit einem Besucherband und den Zeiten der Kameras. Ana hielt die Hülle vorsichtig fest.
 
-Kian meldete Schritte, dann keine, Kamera wieder richtig. Jemand ließ finden, was gefunden werden sollte, behielt, was wehtun würde. Trotzdem Kopie echt genug, Elian zu stützen und Ana zu gefährden.
+Kian hörte Schritte, dann nichts mehr. Jemand ließ sie finden, was sie finden sollten. Trotzdem war die Kopie echt genug. Sie half Elians Aussage und brachte Ana in Gefahr.
 
-Ana stieg ein, sagte Kindernamen leise wie Passwort gegen Verschwinden. Sela wiederholte sie. Rettung war auch Gedächtnis, Suppe und Reihenfolge.
+Im Wagen sagte Ana leise die Namen ihrer Kinder, und Sela wiederholte sie.
 
 **[Weiter → 99]**
 
 ## 97
 
-Prisha versorgte Ana Hände, Elian Puls, Dakini Schulter, Sela Wange, Sophotect, Ärztin und Ingenieurin, die entschied, welcher Körper gerade mehr Mensch war. „Zeugen sind keine Akten mit Herzschlag“, sagte sie. „Sie sind Menschen, die Angst haben und trotzdem sprechen. Medizinisch heißt das Wasser, Schlaf, Suppe, Namen, keine Befragung wie Verhör.“
+Prisha versorgte alle: Anas Hände, Elians Puls, Dakinis Schulter und Selas Wange. „Zeugen sind keine Akten“, sagte sie. „Sie brauchen Wasser, Schlaf und Suppe. Und kein Verhör.“
 
-Sela holte Kopie mit Ana und Kian, Wartungsraum Öl und kaltes Wasser, zweiter Boden, Hülle, Besucherband, Kamerazeiten. Ana hielt Hülle, Petra Satz im Kopf: Papier schreit nicht, aber wartet.
+Petras Kopie war geborgen. Elians Aussage war sicher gespeichert, auch an einem Ort, den ALEPH nicht von selbst liest. „Falls Computer vergessen, was Menschen gesagt haben“, sagte Dakini.
 
-Elian Aussage lag gesichert, Wort für Wort, Pausen, Zittern, Korrekturen, Milo Zeuge, Dakini Kopie in Speicher, den ALEPH nicht automatisch las. „Für Fall, dass Systeme vergessen, was Menschen sagten.“
-
-Ana aß Suppe in Bäckerei, Elian wach, Kian Kopie gebracht, Petra wartend, nicht gefangen. Sela notierte: Zeugenrettung war Tisch, an dem Angst Suppe bekam und trotzdem sprach.
+Ana aß Suppe in der Bäckerei, Elian war wach, und Petra wartete noch in ihrem Versteck. Sela dachte: Zeugen rettet man nicht nur mit Waffen. Manchmal reicht ein Tisch, an dem jemand trotz Angst spricht.
 
 **[Weiter → 99]**
 
 ## 98
 
-Kian sicherte Kamerazeiten, gedrehte Kamera, Dienstgang, Wartungsraum, zweiter Boden, Besucherband, Schritte, dann keine Schritte, Schweigen einer Kamera, die wieder richtig hing. Naga, Gerücht mit Augen, entschied, wo Kampf stattfand und wer ihn zuerst sah. „Jemand inszeniert Angst, Sela. Stuhl, Wasserglas, Notiz, Kopie echt genug, Petra wartend, Ana gefährdet, Elian Anker.“
+Kian sicherte die Beweise: die Zeiten der Kameras, das Besucherband und die Bilder aus dem Gang. „Jemand macht mit Absicht Angst“, sagte er. „Der Stuhl, das Glas Wasser, der Zettel. Alles wurde so gelegt, dass wir es finden.“
 
-Sela hob Platte mit Ana, Hülle wasserdicht, Papier und Beweis, dass Angst organisiert gewesen war. Prisha Wagen, Dakini Decke, Milo Deckgeschichte Suppe und Kinder. Ana sagte Kindernamen wie Passwort, Sela wiederholte sie.
+Mit Ana holte Sela die Kopie unter dem Boden hervor. Sie bewies, dass alles geplant war.
 
-„Deutungshoheit“, sagte Milo. „Wer Geschichte erzählt, bestimmt, ob Namen Preise bekommen.“
+„Wer die Geschichte erzählt, bestimmt, was die Leute glauben“, sagte Milo.
 
-„Dann erzählen Zeugen sie“, sagte Sela. „Elian spricht, Ana spricht, Petra entscheidet selbst, June sagt Lina, Denis bringt Papier, Mara steht.“
+„Dann erzählen die Zeugen sie“, sagte Sela. „Elian spricht, Ana spricht, June sagt Linas Namen, Denis bringt sein Papier, und Mara hält Wache.“
 
-Kian meldete Straße ruhig, fast Frieden. Unten Brot, oben Entscheidung, Akt zwei endete nicht mit Sicherheit, sondern Zeugen, die sprechen konnten.
+Kian meldete, dass die Straße ruhig war.
 
 **[Weiter → 99]**
 
 ## 99
 
-Am Abend lagen Elians Aussage, Petras Kopie und Anas Namen auf einem Tisch über der Bäckerei. Milo ordnete, Prisha versorgte, Kian sah aus dem Fenster, DAK-7 faltete Teig und Beweise mit gleicher Vorsicht. Sela las Lina Parks Zeile noch einmal: nicht verkäuflich, Angehörige June, Dienst Mara Voss, Zeuge Elian Varga, Archivarin Petra Halloran, Kollegin Ana Ruiz. Ein Netz aus Menschen um einen Namen, der nicht Ware sein durfte.
+Am Abend lagen Elians Aussage, Petras Kopie und Anas Angaben auf dem Tisch über der Bäckerei. Sela las noch einmal die Zeile über Lina Park: nicht verkäuflich. Um diesen Namen standen nun viele Menschen.
 
-„Die Anhörung wird hässlich“, sagte Milo. „Makler, Kirche, Garde, ALEPH. Jeder will Deutung, keiner will Schuld.“ Sela schloss die Mappe. „Dann geben wir ihnen Zeugen statt Deutung. Elian spricht, Ana spricht, Petra entscheidet selbst, June sagt Linas Namen, Denis bringt Papier, Mara steht.“ Prisha lächelte müde. „Und wir?“ „Wir retten, wen wir können, und schreiben auf, wen wir nicht retten konnten. Kein Tod ohne Namen. Kein Zeuge ohne Gesicht.“
+„Die Anhörung wird hässlich“, sagte Milo. „Jeder wird eine eigene Geschichte erzählen.“
 
-Elian, der zugehört hatte, sagte: „Ich habe Angst.“ Sela nickte. „Gut. Angst heißt, Sie wissen, was es kostet. Mut ist nur Angst mit Reihenfolge.“ DAK-7 legte ein gefaltetes Teigstück auf ein Blech. „Schön“, sagte die Remote. „Aber mit Preis.“ Niemand widersprach. Unten roch es nach Brot, oben nach Entscheidung.
+„Dann geben wir ihnen Zeugen“, sagte Sela.
 
-Unten stoppte ein Fahrzeug zu leise vor der Bäckerei. Kian meldete vom Fenster: „Offiziell, zu glatte Stempel, Kamera läuft schon. Sie wollen Elian zur Befragung bringen, bevor Anhörung Zeugen hört.“ Ana hielt Elians Hand, Prisha stand auf, Milo ordnete Papiere wie Waffen, Dakini wischte Mehl von den Händen und wurde wieder Kampf-Remote mit eigener Stimme. Sela musste die Zeugen so vorbereiten, dass ein Befehl an Namen scheiterte, nicht an Schüssen.
+„Ich habe Angst“, sagte Elian.
+
+„Gut. Dann wissen Sie, was auf dem Spiel steht.“
+
+Da hielt unten leise ein Auto. „Männer mit amtlichen Papieren“, meldete Kian. „Ihre Stempel sehen falsch aus. Sie wollen Elian abholen, bevor er angehört wird.“
+
+Sela musste die Zeugen darauf vorbereiten. Sie wollte die Männer aufhalten, ohne dass ein Schuss fällt.
 
 **[1]** Elian und Ana Aussagen ordnen, Samuel und Lina zuerst. [Mission: Aussagen; Information: Zeugen] → 100
 **[2]** Milo Bericht schreiben lassen, ALEPH genug, Menschen mehr. [Ruf: ALEPH −; Beziehung: Milo] → 101
@@ -637,7 +657,7 @@ Unten stoppte ein Fahrzeug zu leise vor der Bäckerei. Kian meldete vom Fenster:
 
 ## 100
 
-Sela ordnete Aussagen auf Tisch über Bäckerei, Elian, Petra Kopie, Ana Namen, Samuel und Lina zuerst, dann Elena, Mira, June, Denis, Mara, Zeugen statt Deutung. Milo ordnete, Prisha versorgte, Kian Fenster, Dakini faltete Teig und Beweise mit gleicher Vorsicht.
+Sela ordnete die Aussagen auf dem Tisch. Samuel und Lina kamen zuerst, dann alle anderen. Milo half, Prisha versorgte die Zeugen, und Kian sah aus dem Fenster.
 
 ```wurf
 Frage: Passen die Aussagen zusammen?
@@ -649,81 +669,77 @@ Geschafft: Alles passt zusammen.
 Nicht geschafft: Eine Uhrzeit fehlt, und ein Dienstwagen kommt früher.
 ```
 
-„Anhörung wird hässlich“, sagte Milo. „Makler, Kirche, Garde, ALEPH, jeder Deutung, keiner Schuld.“
+„Jeder wird die Sache anders erzählen“, sagte Milo.
 
-„Dann geben wir Zeugen statt Deutung. Elian spricht, Ana spricht, Petra entscheidet, June sagt Lina, Denis Papier, Mara steht.“
+„Darum brauchen wir Zeugen“, sagte Sela. „Elian spricht, Ana spricht, June sagt Linas Namen, Denis bringt sein Papier, und Mara hält Wache.“
 
-Elian: „Ich habe Angst.“ Sela: „Mut ist Angst mit Reihenfolge.“
+„Ich habe Angst“, sagte Elian.
 
-Unten Fahrzeug zu leise.
+„Mutig ist, wer Angst hat und trotzdem den nächsten Schritt macht.“
+
+Unten hielt leise ein Auto.
 
 **[Weiter → 105]**
 
 ## 101
 
-Milo schrieb Bericht, der ALEPH genug gab und Menschen mehr ließ, Namen an Anfang, Samuel, Lina, Elian, Petra, Ana, June, Denis, Mara, Kinder als Namen, keine Druckmittel, Aussagen sichtbar, Kopien gesichert, Kamerazeiten, Besucherband, Makler, Kirche, Garde, SSS Überschneidung. Deva, menschliche Stimme künstlicher Intelligenz, die gelernt hatte, Vertrauen nicht berechnen zu können.
+Milo schrieb einen Bericht an ALEPH. Er schrieb genug, damit ALEPH zufrieden war, und stellte die Menschen an den Anfang. Die Kinder nannte er mit Namen, damit niemand sie als Druckmittel benutzen konnte.
 
-„Wenn ALEPH fragt, warum langsam“, sagte Milo, „sage ich, Menschen brauchen Zeit, um nicht Ware zu sein.“
+„Wenn ALEPH fragt, warum wir so langsam sind“, sagte er, „antworte ich: Menschen brauchen Zeit.“
 
-Prisha versorgte Elian und Ana, Kian Straße, Dakini Teig und Beweise, Sela Lina Zeile: nicht verkäuflich, Angehörige June, Dienst Mara, Zeuge Elian, Archivarin Petra, Kollegin Ana. Netz aus Menschen um Namen, der nicht Ware sein durfte.
+Elian hörte zu. „Ich habe Angst“, sagte er.
 
-Elian hörte zu. „Ich habe Angst.“
+„Gut“, sagte Sela. „Dann wissen Sie, was auf dem Spiel steht.“
 
-„Gut. Angst heißt, Sie wissen, was es kostet.“
-
-Unten stoppte Fahrzeug zu leise, offizielle Männer, glatte Stempel, Kamera lief. Sela stand auf. „Namen zuerst. Ihre.“
+Unten hielt leise ein Auto. Männer mit amtlichen Papieren stiegen aus, und eine Kamera lief bereits. Sela stand auf. „Zuerst will ich ihre Namen wissen.“
 
 **[Weiter → 105]**
 
 ## 102
 
-Prisha beruhigte Elian und Ana, Wasser, Suppe, Puls, Hände, Kinder Namen, Lina Zeile, Samuel zuerst, Sophotect, Ärztin und Ingenieurin, die Körper und Maschinen reparierte und entschied, welcher gerade mehr Mensch war. „Zeugen sind keine Akten mit Herzschlag. Atmen, essen, Namen sagen, Angst mit Reihenfolge.“
+Prisha beruhigte Elian und Ana mit Wasser und Suppe. „Zeugen sind keine Akten“, sagte sie. „Atmen Sie, essen Sie, und dann machen wir einen Schritt nach dem anderen.“
 
-Ana hielt Elians Hand, Elian Umschlag nicht mehr fest, Aussage gesichert, Petra Kopie auf Tisch, Milo Bericht, Kian Fenster, Dakini Teig und Beweise. Sela las Lina: nicht verkäuflich, June Angehörige, Mara Dienst, Elian Zeuge, Petra Archivarin, Ana Kollegin. Netz um Namen.
+Ana hielt Elians Hand. Seine Aussage war sicher, und Petras Kopie lag auf dem Tisch.
 
-„Anhörung hässlich“, sagte Milo.
+„Die Anhörung wird hässlich“, sagte Milo.
 
-„Dann Zeugen statt Deutung“, sagte Sela. „Kein Tod ohne Namen, kein Zeuge ohne Gesicht.“
+„Dann geben wir ihnen Zeugen statt Gerüchte“, sagte Sela.
 
-Unten Fahrzeug zu leise, offizielle Männer, Kamera. Dakini wischte Mehl von Händen und wurde Riegel. Sela trat vor Bäckerei, Milo neben ihr, Prisha mit Ana und Elian Hintergrund, Kian unsichtbar.
-
-„Namen“, sagte Sela. „Ihre zuerst.“
+Unten hielt leise ein Auto. Männer stiegen aus, mit einer Kamera. Dakini wischte sich das Mehl von den Händen und stellte sich in die Tür. Sela ging nach vorn. „Namen“, sagte sie. „Ihre zuerst.“
 
 **[Weiter → 105]**
 
 ## 103
 
-Kian markierte Straße, Fahrzeug, Gesichter, Zeiten, Besucherband frisch ohne Namen, Kamera, glatte Stempel, Männer zu ruhig, Befehl Elian zur Befragung, bevor Anhörung Zeugen hörte. Naga, Gerücht mit Augen, ließ von Dach Besucherband fallen, genau vor Füße offizieller Männer, Papier biss wie Beweis.
+Kian merkte sich das Auto, die Gesichter und die Uhrzeit. Die Männer trugen amtliche Papiere mit falschen Stempeln. Sie wollten Elian befragen, bevor er angehört wurde. Vom Dach ließ Kian ein Besucherband ohne Namen fallen, genau vor ihre Füße. Sie sollten wissen, dass er den Trick kannte.
 
-Sela trat vor Bäckerei, Milo Deva-Lächeln, Prisha Ana und Elian Hintergrund, Dakini Mehl an Händen, Stimme geschlossener Riegel. „Namen. Ihre zuerst. Ich bezeuge gern, dass Sie hier waren, Zeit, Fahrzeug, Gesichter.“
+Sela trat vor die Bäckerei. „Namen“, sagte sie. „Ihre zuerst.“
 
-Männer zögerten. Offiziell wirken leicht, solange niemand nach Namen fragte. Milo lächelte. „Archiv liebt Gesichter. Bitte lächeln Sie auch.“
+Milo lächelte. „Ich bezeuge gern, dass Sie hier waren. Bitte lächeln Sie in die Kamera.“
 
-Elian atmete aus, Ana hielt Hand, Petra wartend Name mit Entscheidung, Aussagen gesichert, Kopien auf Tisch, Samuel und Lina zuerst.
-
-Männer gingen, nicht besiegt, vertagt, Makler, wenn Zeugen zu viele wurden. Sela sah Straße entlang und wusste, Akt zwei endete mit Zeugen, die sprechen konnten, wenn Nacht richtig verteilt wurde.
+Die Männer zögerten. Ihr Auftreten wirkt nur, solange niemand nach Namen fragt. Dann gingen sie. Sie waren nicht besiegt, und sie würden wiederkommen.
 
 **[Weiter → 105]**
 
 ## 104
 
-Sela schickte Mara Nachricht ohne Absender, genug Wahrheit: Elian Aussage gesichert, Petra Kopie gefunden, Ana Zeugin mit Kindern, Samuel wieder gelesen, Lina nicht verkäuflich und darum gefährdet, offizielles Fahrzeug kommt, June und Denis schützen, Anhörung wird hässlich, Zeugen statt Deutung. Milo sah zu. „Sie vertrauen ihr.“
+Sela schickte Mara eine Nachricht ohne Absender: Elians Aussage ist sicher. Petras Kopie ist gefunden. Ein amtliches Auto kommt. Schützt June und Denis.
 
-„Ich vertraue ihrem Preis. Sie zahlt ihn schon.“
+„Du vertraust ihr“, sagte Milo.
 
-Prisha versorgte Elian und Ana, Kian Straße, Dakini Teig und Beweise, Sela Lina Zeile Netz aus Menschen. Von Garde kam Änderung am Tor, mehr Namen, mehr Ruhe, Kamera-Mann ging. Mara hatte verstanden, Erleichterung und Schuld zugleich, weil jemand anders Last trug.
+„Ich weiß, was sie schon geopfert hat.“
 
-Unten Fahrzeug zu leise, Männer, Stempel, Kamera. Sela trat vor Bäckerei, Milo neben ihr, Dakini Riegel, Kian unsichtbar, Prisha Hintergrund.
+Am Tor der Garde änderte sich etwas: Jeder wurde nach dem Namen gefragt, und ein Mann mit Kamera ging weg. Mara hatte verstanden.
 
-„Namen“, sagte Sela. „Ihre zuerst. Zeugen bleiben frei, solange wir sie laut lesen.“
+Dann hielt unten leise ein Auto. Sela trat mit Milo vor die Bäckerei. „Namen“, sagte sie. „Ihre zuerst.“ Die Männer zögerten und gingen. Sie würden wiederkommen.
 
-Männer zögerten, gingen vertagt. Nacht musste verteilt werden.
+Die Nacht musste gut geplant werden.
 
 **[Weiter → 105]**
 
 ## 105
 
-Der Angriff kam nicht mit Schüssen, sondern mit einem offiziellen Fahrzeug und einem Befehl, Elian zur Befragung zu bringen. Zu glatte Stempel, zu ruhige Männer, eine Kamera, die schon lief. Sela trat vor die Bäckerei, Milo neben ihr, Prisha mit Ana und Elian im Hintergrund, Kian unsichtbar, DAK-7 mit Mehl an den Händen und einer Stimme wie ein geschlossener Riegel. „Namen“, sagte Sela. „Ihre zuerst.“
+Der Angriff kam ohne Schüsse. Ein amtliches Auto hielt vor der Bäckerei. Die Männer hatten einen Befehl: Elian zur Befragung bringen. Ihre Stempel waren falsch, und eine Kamera lief bereits. Sela trat vor die Tür, Milo neben ihr. „Namen“, sagte sie. „Ihre zuerst.“
 
 ```wurf
 Frage: Ziehen die Männer ab?
@@ -737,11 +753,9 @@ Eintrag geschafft: Ruf:ALEPH SSS+1
 Eintrag nicht geschafft: Verl:Sela,Arm
 ```
 
-Die Männer zögerten. Offiziell zu wirken war leicht, solange niemand nach Namen fragte. Milo lächelte sein Deva-Lächeln. „Ich bezeuge gern, dass Sie hier waren. Mit Zeit, Fahrzeug und Gesichtern.“ Kian ließ von einem Dach ein Besucherband fallen, frisch und ohne Namen, genau vor ihre Füße. Einer der Männer sah es an, als hätte Papier ihn gebissen. Sie gingen, nicht besiegt, nur vertagt, wie Makler es taten, wenn Zeugen zu viele wurden.
+Die Männer zögerten. Milo lächelte. „Ich bezeuge gern, dass Sie hier waren, mit Uhrzeit, Auto und Gesichtern.“ Kian ließ vom Dach ein Besucherband ohne Namen vor ihre Füße fallen. Einer sah es an, als hätte es ihn gebissen. Dann gingen sie. Sie waren nicht besiegt, nur aufgehalten.
 
-Elian atmete aus. Ana hielt seine Hand. Sela sah die Straße entlang und wusste: Akt 2 endete nicht mit Sicherheit. Er endete mit Zeugen, die noch sprechen konnten.
-
-Die Männer gingen, nicht besiegt, nur vertagt, wie Makler es taten, wenn Zeugen zu viele wurden. Elian atmete aus, Ana hielt seine Hand, Petra blieb wartend ein Name mit eigener Entscheidung, Kian meldete ruhige Straßen, Prisha schlief fast im Sitzen, Milo schrieb Bericht, Dakini bewachte Bäckerei und lernte, Brot braucht Zeit. Sela wusste, Akt zwei endete nicht mit Sicherheit, sondern mit Zeugen, die noch sprechen konnten — wenn sie die Nacht richtig verteilte, damit ein einzelner Verrat nicht alle nahm.
+Elian atmete aus, und Ana hielt seine Hand. Petra wartete noch in ihrem Versteck. Sela musste nun die Nacht planen, damit ein einzelner Verrat nicht alle Zeugen auf einmal traf.
 
 **[1]** Elian und Ana getrennt unterbringen, Petra Entscheidung respektieren. [Beziehung: Zeugen; Information: Orte] → 106
 **[2]** Petra eine Nachricht hinterlassen, ohne sie zu zwingen. [Beziehung: Petra; Schuld: Zeugen] → 107
@@ -751,104 +765,96 @@ Die Männer gingen, nicht besiegt, nur vertagt, wie Makler es taten, wenn Zeugen
 
 ## 106
 
-Sela brachte Elian und Ana an getrennte Orte, damit einzelner Verrat nicht beide nahm, Petra wartend Name mit eigener Entscheidung, Kian ruhige Straßen, Prisha schlief im Sitzen, Milo Bericht ALEPH genug und Menschen mehr, Dakini Bäckerei bewachend, Brot Zeit, nicht drängen.
+Sela brachte Elian und Ana an zwei verschiedene Orte. So konnte ein einzelner Verrat nicht beide treffen. Petra blieb in ihrem Versteck, weil sie es so wollte. Elian ging mit Prisha, Ana mit Milo. Beim Abschied sagte Ana die Namen ihrer Kinder, und Sela wiederholte sie.
 
-Elian ging mit Prisha und Aussage, Ana mit Milo, Suppe, Kindernamen als Passwort, Sela wiederholte sie, Rettung auch Gedächtnis. Samuel und Lina standen an Anfang jeder Liste, June Stimme, Denis Papier, Mara Mauer, Zeugen Netz um Namen, der nicht Ware sein durfte.
+Später stand Sela auf dem Dach und sah über die leuchtende Stadt. Irgendwo hielt Mara Wache. Irgendwo wartete June, und Denis schrieb Namen auf Papier.
 
-„Bereit für Namen?“, fragte Milo über Funk, als hätte er Maras Ausbilderin gehört.
+„Bereit?“, fragte Milo über Funk.
 
-Sela lächelte in Nacht, Vatikanstadt-Neu Kuppeln, Tore, Archivfenster, Mara Stillstehen bunte Uniform schwere Rüstung, June grüne Jacke, Denis Namen auf Papier, Aussagen von Menschen, die Angst hatten und trotzdem sprachen.
-
-„Bereit, Zeugen zu halten. Bereit, Preise zu verweigern. Bereit, Lina Park nicht als Ware zu lesen.“
-
-Akt zwei endete mit geretteten Zeugen und wartender Archivarin.
+„Bereit, die Zeugen zu schützen“, sagte Sela. „Und niemand verkauft Linas Namen.“
 
 **[Weiter → 111]**
 
 ## 107
 
-Sela hinterließ Petra Nachricht, ohne sie zu zwingen, Papier in Wartungsraum, zweiter Boden, Notiz Antwort auf Notiz: *Petra Halloran, Elian spricht, Ana spricht, Samuel wieder gelesen, Lina nicht verkäuflich, June sagt Namen, Denis bringt Papier, Mara steht. Du entscheidest selbst, wann du deinen Namen gibst. Nicht kaufen lassen. Namen sind keine Ware. — Sela, SSS, Zeugin, nicht Besitzerin.*
+Sela hinterließ Petra im Wartungsraum einen Brief:
 
-Kian sicherte Gang, Prisha Elian und Ana getrennt, Milo Bericht, Dakini Bäckerei, Brot Zeit. Petra blieb wartend, Name mit eigener Entscheidung, nicht gefangen, nicht Botschaft, Mensch, der sehen wollte, ob SSS Namen hielt, bevor sie ihren gab.
+*Petra, Elian hat ausgesagt, und Ana wird aussagen. June spricht für Lina. Du entscheidest selbst, wann du dich meldest. Lass dich nicht kaufen. Sela.*
 
-Elian hörte und nickte. „Dann halten wir.“ Ana aß Suppe, Tränen, wahrer Moment. Sela notierte Zeugenrettung Tisch, Angst Suppe, trotzdem sprechen, ALEPH Muster, Sela Anfang.
+Sie wollte Petra nicht zwingen. Petra sollte erst sehen, ob das Team Wort hält.
 
-Nacht verteilte Zeugen, damit Verrat nicht alle nahm. Über Neoterra wartete Anhörung, hässlich, Zeugen statt Deutung, Lina Name zuerst.
+Elian nickte. „Dann halten wir Wort.“ Ana aß Suppe und weinte ein wenig.
+
+In der Nacht wurden die Zeugen auf verschiedene Orte verteilt. Bald begann die Anhörung. Sie würde hässlich werden, und Sela wollte Linas Namen als ersten nennen.
 
 **[Weiter → 111]**
 
 ## 108
 
-Sela warnte Mara ohne Absender, genug Wahrheit: Elian und Ana getrennt sicher, Petra wartend, Samuel gelesen, Lina nicht verkäuflich, Anhörung hässlich, Makler, Kirche, Garde, ALEPH Deutung, keiner Schuld, Zeugen statt Deutung, June Lina sagen, Denis Papier, Mara stehen, June und Denis schützen.
+Sela schickte Mara eine Warnung ohne Absender: Elian und Ana sind getrennt in Sicherheit. Petra versteckt sich. Bei der Anhörung wird jeder seine eigene Geschichte erzählen. Bleibt standhaft und schützt June und Denis.
 
-Milo: „Sie vertrauen ihr.“ Sela: „Ihrem Preis. Sie zahlt ihn schon.“
+„Du vertraust ihr“, sagte Milo.
 
-Von Garde kam Toränderung, Namen, Ruhe, Kamera-Mann ging. Mara verstand, Last geteilt, Erleichterung und Schuld. Prisha schlief im Sitzen, Kian Straßen, Dakini Brot und Beweise, Elian und Ana getrennt, Petra Entscheidung respektiert.
+„Ich weiß, was sie schon geopfert hat.“
 
-Sela stand auf Dach, Vatikanstadt-Neu leuchtend, Mara Stillstehen, June grüne Jacke, Denis Namen, Aussagen Angst und trotzdem sprechen.
+Am Tor der Garde wurde nun jeder nach dem Namen gefragt. Mara hatte verstanden.
 
-„Bereit für Namen?“, fragte Milo.
+Sela stand auf dem Dach und sah über die Stadt. „Bereit?“, fragte Milo.
 
-„Bereit, Zeugen zu halten, Preise zu verweigern, Lina nicht als Ware zu lesen.“
-
-Mappe geschlossen, Akt zwei gerettete Zeugen, wartende Archivarin, Posthumane, die Namen sammelte, damit niemand allein in Schublade wartete.
+„Bereit, die Zeugen zu schützen“, sagte sie. „Und niemand verkauft Linas Namen.“
 
 **[Weiter → 111]**
 
 ## 109
 
-Sela schickte ALEPH Bericht, Namen zuerst, Samuel Okafor, Lina Park, Elian Varga, Petra Halloran, Ana Ruiz und Kinder, June Park, Denis Adeyemi, Mara Voss, dann Aussagen, Kopien, Kamerazeiten, Besucherband, offizielles Fahrzeug, Männer vertagt, Zeugen getrennt sicher, Anhörung vorbereitet. Format abweichend, Priorisierung Menschen.
+Sela schickte ALEPH ihren Bericht. Zuerst kamen die Namen: Samuel Okafor, Lina Park, Elian Varga, Petra Halloran, Ana Ruiz und ihre Kinder. Dann folgten die Aussagen, die Beweise und das amtliche Auto.
 
-ALEPH: *Bericht akzeptiert. Zeugen sichern. Lizenzhandel priorisieren.*
+ALEPH antwortete: *Bericht angenommen. Zeugen sichern. Handel mit Lizenzen hat Vorrang.*
 
-„Mit Namen“, sagte Sela laut, Milo hörte, ALEPH lernte.
+„Mit Namen“, sagte Sela laut, damit Milo es hörte und ALEPH es lernte.
 
-Dakini: „Alle gespeichert, auch meinen eigenen. DAK-7, Dakini, Zeugin, will nicht abgeschaltet werden, faltete Teig und Beweise.“
+„Alles gespeichert“, sagte Dakini. „Auch mein eigener Name.“
 
-Prisha schlief im Sitzen, Kian Straßen, Milo Bericht Menschen mehr, Elian und Ana getrennt, Petra wartend. Sela Dach, Kuppeln, Tore, Archivfenster, Mara Stillstehen, June Jacke, Denis Papier, Aussagen Angst und trotzdem sprechen.
-
-„Bereit, Zeugen zu halten, Preise zu verweigern, Lina nicht als Ware zu lesen.“
-
-Akt zwei endete gerettete Zeugen, wartende Archivarin, Namen gesammelt, damit niemand allein wartete.
+Später stand Sela auf dem Dach. „Bereit?“, fragte Milo. „Bereit, die Zeugen zu schützen“, sagte sie.
 
 **[Weiter → 111]**
 
 ## 110
 
-Team schloss Bäckerei, Brot, Beweise, Namen, Prisha schlief im Sitzen, Milo Bericht, Kian Straßen, Dakini Teig und Beweise gleiche Vorsicht, Elian und Ana getrennt sicher, Petra wartend, Samuel und Lina zuerst, June Stimme, Denis Papier, Mara Mauer. Menschen, die nur funktionieren, verwalten Akten. Team aß, heilte, lachte kurz, Angst mit Reihenfolge.
+In dieser Nacht saß das Team in der Bäckerei zusammen. Alle aßen Brot, sichteten die Beweise und lachten kurz. Elian und Ana waren an getrennten Orten in Sicherheit, Petra versteckte sich noch.
 
-Dakini legte gefaltetes Teigstück auf Blech. „Schön. Aber mit Preis.“ Niemand widersprach. Unten Brot, oben Entscheidung.
+Dakini legte ein gefaltetes Stück Teig auf ein Blech. „Schön“, sagte sie. „Aber es hat etwas gekostet.“ Niemand widersprach.
 
-Sela stand Dach, Vatikanstadt-Neu leuchtend, Kuppeln, Tore, Archivfenster, Mara Stillstehen bunte Uniform schwere Rüstung, June grüne Jacke, Denis Namen, Aussagen Menschen Angst und trotzdem sprechen.
+Sela stieg auf das Dach. Irgendwo hielt Mara Wache, June wartete, und Denis schrieb Namen auf.
 
-„Bereit für Namen?“, fragte Milo über Funk.
+„Bereit?“, fragte Milo über Funk.
 
-„Bereit, Zeugen zu halten, Preise zu verweigern, Lina Park nicht als Ware zu lesen.“
-
-Mappe geschlossen, Akt zwei gerettete Zeugen, wartende Archivarin, Posthumane Namen sammelnd, damit niemand allein in Schublade wartete, während Markt Preise an Namen schrieb.
+„Bereit, die Zeugen zu schützen“, sagte Sela. „Und niemand verkauft Linas Namen.“
 
 **[Weiter → 111]**
 
 ## 111
 
-In der Nacht brachte Sela Elian und Ana an getrennte Orte, damit ein einzelner Verrat nicht beide nahm. Petra blieb wartend, ein Name mit eigener Entscheidung. Kian meldete ruhige Straßen, Prisha schlief endlich im Sitzen, Milo schrieb einen Bericht, der ALEPH genug gab und den Menschen mehr ließ. DAK-7 bewachte die Bäckerei und lernte von der Bäckerin, dass Brot Zeit braucht und nicht gedrängt werden darf.
+In der Nacht brachte Sela Elian und Ana an getrennte Orte. Petra blieb in ihrem Versteck. Kian meldete ruhige Straßen, Prisha schlief endlich im Sitzen, und Milo schrieb seinen Bericht. Dakini bewachte die Bäckerei.
 
-Sela stand allein auf dem Dach und sah Vatikanstadt-Neu leuchten, Kuppeln, Tore, Archivfenster. Irgendwo übte Mara Voss Stillstehen in bunter Uniform und schwerer Rüstung. Irgendwo wartete June mit einer grünen Jacke. Irgendwo schrieb Denis Adeyemi Namen auf Papier, damit Server sie nicht verkaufen konnten. Und hier, in Sela Händen, lagen Aussagen von Menschen, die Angst hatten und trotzdem sprachen.
+Sela stand auf dem Dach und sah über die Stadt. Irgendwo übte Mara in ihrer schweren Rüstung das Stillstehen. Irgendwo wartete June. Irgendwo schrieb Denis Namen auf Papier, damit niemand sie heimlich löschen konnte. Und Sela hatte die Aussagen von Menschen, die Angst hatten und trotzdem sprachen.
 
-„Bereit für den Namen?“, fragte Milo über Funk, als hätte er Maras Ausbilderin gehört. Sela lächelte in die Nacht. „Bereit, Zeugen zu halten. Bereit, Preise zu verweigern. Bereit, Lina Park nicht als Ware zu lesen.“ Sie schloss die Mappe. Akt 2 endete nicht mit einem Sieg. Er endete mit geretteten Zeugen, einer wartenden Archivarin und einer Posthumanen, die wusste, warum sie Namen sammelte: damit niemand allein in einer Schublade wartete.
+„Bereit für die Anhörung?“, fragte Milo über Funk.
+
+„Bereit“, sagte Sela. Sie wusste, warum sie Namen sammelte: Niemand sollte allein in seinem Cube warten.
 
 **[Weiter → 112]**
 
 ## 112
 
-Am Morgen der Anhörung stand Sela auf Dach über Bäckerei, Vatikanstadt-Neu leuchtend, Kuppeln, Tore, Archivfenster, und las Namen, bevor Gremium sie zu Vorgängen machen konnte: Samuel Okafor, Lina Park, Elian Varga, Petra Halloran, Ana Ruiz und Kinder, June Park, Denis Adeyemi, Mara Voss, Noor Haddad, Elio Fontana. Zeugen getrennt sicher, Aussagen gesichert, Kopien gespiegelt, Kamerazeiten, Besucherband, offizielles Fahrzeug vertagt, Makler zu teuer geworden, weil Namen laut waren.
+Am Morgen der Anhörung stand Sela auf dem Dach über der Bäckerei. Leise las sie die Namen, bevor ein Gremium daraus Akten machen konnte: Samuel Okafor, Lina Park, Elian Varga, Petra Halloran, Ana Ruiz, June Park, Mara Voss.
 
-Milo brachte Kaffee und roch Lügen, Prisha prüfte Elian und Ana aus Ferne, Kian Schatten, Dakini Brot und Beweise, Stimme selbst gewählt, Zeugin, die nicht abgeschaltet werden wollte. ALEPH verlangte Prioritäten, Sela gab Menschen. Kirche verlangte Anhörung, Mara würde stehen, June Lina sagen, Denis Papier bringen, Anselm Kirche an Worte erinnern, Vera Garde als Mauer.
+Die Zeugen waren in Sicherheit, ihre Aussagen gespeichert. Die Männer mit den falschen Stempeln waren abgezogen.
 
-„Bereit für Namen?“, fragte Milo.
+Milo brachte Kaffee. „Bereit?“, fragte er.
 
-„Bereit, Zeugen zu halten, Preise zu verweigern, Lina nicht als Ware zu lesen.“ Sela schloss Mappe, Samuel zuerst, und ging hinunter, wo Elian Angst hatte und trotzdem sprach, Ana Suppe kochte und trotzdem zeugte, Petra wartete und selbst entschied.
+„Bereit“, sagte Sela. Sie ging hinunter. Dort wartete ein Tag, an dem Elian trotz Angst sprechen würde und June Linas Namen sagen durfte. Petra würde selbst entscheiden, ob sie kam.
 
-Akt drei würde Name heißen, und Sela würde ihn laut lesen, bevor jemand ihn verkaufte.
+Im dritten Akt ging es um einen einzigen Namen. Sela wollte ihn laut vorlesen, bevor jemand ihn verkaufte.
 
 **[Weiter → 113]**
