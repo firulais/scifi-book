@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""charakterbuch/HIERARCHIEN.md -> docs/hierarchien.html und „Umfeld“ auf den Charakterkarten.
+"""charakterbuch/HIERARCHIEN.md -> docs/hierarchien.html und „Hierarchie“ auf den Charakterkarten.
 Wird von tools/baue_figuren.py aufgerufen."""
 import html, re
 from pathlib import Path
@@ -10,7 +10,7 @@ STIL = """<style id="hier-stil">
 .hk,.hk ul{list-style:none;margin:0;padding:0}
 .hk ul{margin-left:12px;padding-left:12px;border-left:2px solid var(--akzent)}
 .hk li{margin:0;padding:0;position:relative}
-.hk li:not(:last-child):has(>.hz)::before{content:"";position:absolute;left:26px;top:66px;bottom:-8px;width:2px;background:var(--akzent)}
+.hk li.weiter::before{content:"";position:absolute;left:26px;top:66px;bottom:-8px;width:2px;background:var(--akzent)}
 .hz{display:flex;gap:14px;align-items:flex-start;padding:10px 0;color:inherit;text-decoration:none}
 .hz b,.hz span.t{display:block}.hz small{display:block;font-size:.95em;line-height:1.45}
 .hb{width:54px;height:54px;flex:none;border-radius:50%;border:2px solid var(--akzent);overflow:hidden;display:grid;place-items:center;font-size:.95rem}
@@ -21,6 +21,8 @@ STIL = """<style id="hier-stil">
 .hg{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:12px;padding:8px 0}
 .hg a{text-align:center;font-size:.8rem;line-height:1.25;color:inherit;text-decoration:none}.hg .hb{margin:0 auto 4px}
 .hk details{margin:6px 0}.hk summary{cursor:pointer;padding:6px 0}
+.hk li.ich>.hz{background:color-mix(in srgb,var(--akzent) 16%,transparent);border-radius:12px;box-shadow:0 0 0 2px var(--akzent)}
+.hk li.ich>.hz .hb{border-width:3px}
 .uk{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--akzent);margin:18px 0 4px}
 </style>"""
 
@@ -99,10 +101,11 @@ class Seite:
             if k["art"] == "gruppe":
                 aus.append(f"<li>{self.gruppe(k)}</li>")
                 continue
+            li = '<li class="weiter">' if sum(u["art"] != "gruppe" for u in k["unter"]) == 1 else "<li>"
             if k["art"] == "amt":
-                aus.append(f"<li>{self.amt(k)}</li>")
+                aus.append(f"{li}{self.amt(k)}</li>")
             else:
-                aus.append(f'<li>{self.zeile(k["nr"], k["satz"])}')
+                aus.append(f'{li}{self.zeile(k["nr"], k["satz"])}')
                 eigene = [(b if a == k["nr"] else a, s) for a, b, s in quer if k["nr"] in (a, b)]
                 neu = [(x, s) for x, s in eigene if s not in gezeigt]
                 gezeigt.update(s for _, s in neu)
@@ -149,22 +152,44 @@ def orte(ketten):
     return ergebnis
 
 
+def kette_bis(s, nr, k, x):
+    """Kette von der Spitze bis zur Figur (hervorgehoben), darunter die direkt Unterstellten."""
+    def pfad(liste, davor):
+        for y in liste:
+            if y is x:
+                return davor
+            if (p := pfad(y["unter"], davor + [y])) is not None:
+                return p
+    oben = [y for y in pfad(k["baum"], []) if y["art"] != "gruppe"]
+    als = lambda y: s.amt(y) if y["art"] == "amt" else s.zeile(y["nr"], y["satz"], "")
+    satz = x["satz"] if x["art"] == "figur" else f"Gehört zur Gruppe „{x['name']}“."
+    unter = x["unter"] if x["art"] == "figur" else []
+    if not oben and not unter:
+        return ""
+    aus = "".join(f'<li class="weiter">{als(y)}</li>' for y in oben)
+    aus += f'<li class="ich">{s.zeile(nr, satz, "")}</li>'
+    if unter:
+        aus += "<li><ul>" + "".join(
+            f'<li>{s.gruppe(u, "") if u["art"] == "gruppe" else als(u)}</li>' for u in unter) + "</ul></li>"
+    return f'<ul class="hk">{aus}</ul>'
+
+
 def umfeld(s, nr, ort, ketten):
-    teile = []
+    """Abschnitt „Hierarchie“ einer Karte; dazu, ob er das alte Textfeld ersetzt."""
+    teile, kette = [], ""
 
     def abschnitt(titel, inhalt):
         if inhalt:
             teile.append(f'<p class="uk">{titel}</p>{inhalt}')
-    als = lambda x: (s.amt(x) if x["art"] == "amt" else s.zeile(x["nr"], "", ""))
     if ort:
         k, x, oben, liste = ort[0]
-        abschnitt("Über mir", als(oben) if oben else "")
-        if x["art"] == "figur":
-            abschnitt("Neben mir", "".join(s.zeile(g["nr"], "", "") for g in liste
-                                           if g["art"] == "figur" and g["nr"] != nr))
-            abschnitt("Unter mir", "".join(s.gruppe(u, "") if u["art"] == "gruppe" else als(u) for u in x["unter"]))
-        else:
-            abschnitt("Neben mir", s.gruppe(x, "", ohne=nr))
+        kette = kette_bis(s, nr, k, x)
+        abschnitt(html.escape(k["titel"]), kette)
+        neben = ([g["nr"] for g in liste if g["art"] == "figur" and g["nr"] != nr] if x["art"] == "figur"
+                 else [i for i in x["ids"] if i != nr])
+        if neben:
+            name = "Neben mir" if x["art"] == "figur" else x["name"]
+            teile.append(s.gruppe({"name": name, "ids": neben}, ""))
     wichtig, gesehen = "", set()
     for k in ketten:
         for a, b, satz in k["quer"]:
@@ -177,17 +202,18 @@ def umfeld(s, nr, ort, ketten):
         k, x, *_ = ort[0]
         satz = x.get("satz") or f"Gehört zur Gruppe „{x['name']}“."
         abschnitt("Im großen Ganzen", f'<p>{html.escape(satz)} {html.escape(k["intro"])}</p>'
-                  f'<p><a href="hierarchien.html#{k["key"]}">Die ganze Kette: {html.escape(k["titel"])}</a></p>')
-        spaeter = [t for i, t in k["spaeter"] if i == nr]
-        spaeter += [f'Auch in der Kette <a href="hierarchien.html#{y["key"]}">{html.escape(y["titel"])}</a> (ab Band {y["band"]}).'
-                    for y, *_ in ort[1:] if y["key"] != k["key"]]
+                  f'<p><a href="hierarchien.html#{k["key"]}">Alle Ketten: Seite Hierarchien</a></p>')
+        spaeter = "".join(f"<p>{html.escape(t)}</p>" for i, t in k["spaeter"] if i == nr)
+        for y, z, *_ in ort[1:]:
+            if y["key"] != k["key"]:
+                spaeter += (f'<p class="uk">{html.escape(y["titel"])} · ab Band {y["band"]}</p>'
+                            + kette_bis(s, nr, y, z))
         if spaeter:
-            teile.append("<details><summary>Später (verrät Handlung)</summary>"
-                         + "".join(f"<p>{t}</p>" for t in spaeter) + "</details>")
+            teile.append(f"<details><summary>Später (verrät Handlung)</summary>{spaeter}</details>")
     if not teile:
-        return ""
-    return ('<details class="klapp "><summary>Umfeld</summary><div class="klapp-inhalt">'
-            + "".join(teile) + "</div></details>")
+        return "", False
+    return ('<details class="klapp "><summary>Hierarchie</summary><div class="klapp-inhalt">'
+            + "".join(teile) + "</div></details>"), bool(kette)
 
 
 OEFFNEN = """<script>(function(){function auf(){var e=location.hash&&document.getElementById(location.hash.slice(1));
@@ -212,7 +238,10 @@ def bauen(figuren, bilder, kern, initialen):
         teile = re.split(r'(?=<details class="klapp[^"]*" id="figur-\d+")', seite)
         for i, teil in enumerate(teile[1:], 1):
             nr = int(re.search(r'id="figur-(\d+)"', teil)[1])
-            block = umfeld(s, nr, ort.get(nr, []), ketten)
+            block, ersetzt = umfeld(s, nr, ort.get(nr, []), ketten)
+            if ersetzt:
+                teil = re.sub(r'(?s)<details class="klapp "><summary>Hierarchie</summary>'
+                              r'<div class="klapp-inhalt">.*?</div></details>', "", teil)
             stelle = teil.find('<details class="klapp "><summary>Beschreibung')
             if stelle < 0:
                 stelle = teil.find('<details class="klapp "><summary>Werdegang')
@@ -230,4 +259,4 @@ def bauen(figuren, bilder, kern, initialen):
               "Tippe eine Kette an, dann eine Figur.</p>" + "".join(s.kette(k) for k in ketten))
     (ROOT / "docs/hierarchien.html").write_text(
         kopf + inhalt + fuss.replace("</body>", OEFFNEN + "</body>", 1), encoding="utf-8")
-    print(f"Hierarchien: {len(ketten)} Ketten, Umfeld auf {anzahl} Karten")
+    print(f"Hierarchien: {len(ketten)} Ketten, Hierarchie auf {anzahl} Karten")
