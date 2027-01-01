@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Neue Bilder lokal verkleinern (WebP 82), Originale in _originale/ außerhalb von Git | tools/bildprogramm/komprimieren.py/.bat, .gitignore | dieser |
 | Konzept: Angaben zu Muse Image 2 ergänzt | KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md | dieser |
 | Ersatz-Motiv für den abgelehnten Prompt b4-aleph-084 (ersatz.json) | tools/bildprogramm | dieser |
 | Absturz am Laufende behoben: Gesamtübersicht auf Seiten zu 100 Bildern (JPEG-Höhengrenze) | tools/bildprogramm/kontaktbogen.py | dieser |
