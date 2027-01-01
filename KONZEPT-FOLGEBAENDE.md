@@ -395,3 +395,15 @@ Verbindlich für jeden neuen Band und jeden Track. Hintergrund: `KONZEPT-NAMEN-O
   „ohne Zuordnung“ durchsehen.
 - Je Track: in jedem Akt beide Kästen öffnen, Bilder und Namen prüfen, ein Fenster antippen,
   am Handy und am PC.
+
+## Charakterkarten: Einsätze, Umfeld, Zusammenspiel (Rinaldo 2027-01-01)
+
+Verbindlich für jeden neuen Band. Einzelheiten und Stand: `KONZEPT-CHARAKTERKARTEN-UMFELD.md`.
+
+- **Jede** Figur bekommt eine Persönlichkeit und eine Karte, auch wenn sie nur in einer Army-Liste steht.
+- Jede Karte zeigt „Kommt vor in“: alle Missionen mit Link. Die Liste wird aus den Army-Listen erzeugt,
+  neue Listen müssen deshalb in derselben Datenform abgelegt werden wie `charakter-sheets/slot-zuordnung.json`.
+- Jede neue Figur wird in ihr Umfeld eingehängt: Vorgesetzte, Unterstellte, Team, wichtige
+  Verbindungen und „Im großen Ganzen“. Gegenrichtungen bei den Bestandsfiguren nachziehen.
+- Je neuem Band die Übersicht der Hierarchien fortschreiben: was ändert sich, wer kommt dazu.
+- Auch Listenfiguren bekommen ein Ausweisbild.

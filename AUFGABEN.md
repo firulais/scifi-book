@@ -25,6 +25,10 @@ Stand 2027-01-01.
 - [x] K1, K2, K4, K5, K6 umgesetzt am 31.12. (`KONZEPT-KLEINE-AENDERUNGEN.md`). K3 gestrichen.
 - [ ] CV-01 bis CV-04: Bilder über Civitai prüfen (`KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md`, Anhang A).
 
+## Charakterkarten: Einsätze und Umfeld
+
+- [ ] Konzept ansehen, drei Fragen entscheiden, Umsetzung freigeben (`KONZEPT-CHARAKTERKARTEN-UMFELD.md`, CK-01 bis CK-10).
+
 ## Offen bei Rinaldo
 
 - [ ] Namen-Overlay: online. Rinaldo: am Handy testen (`KONZEPT-NAMEN-OVERLAY.md`, Abschnitt 10).

@@ -1,0 +1,98 @@
+# Konzept: Charakterkarten mit Einsätzen, Umfeld und Zusammenspiel
+
+Stand 2027-01-01 (Claude, nach Vorgabe Rinaldo). **Nur Konzept, Umsetzung erst auf Rinaldos Wort.**
+
+## 1. Ziel
+
+Viele Figuren stehen nur in den Army-Listen der Missionen, haben aber eine eigene
+Persönlichkeit. Die Charakterkarte (`charaktere.html`) soll zeigen:
+
+1. in welchen Missionen die Figur vorkommt, als Liste mit Links,
+2. ihr direktes Umfeld, vor allem entlang der Hierarchien,
+3. wie die Figuren im großen Ganzen zusammenspielen.
+
+## 2. Bestand (gezählt am 2027-01-01)
+
+- 201 Figuren, jede hat ein Feld **Hierarchie** (Fließtext, Namen werden schon verlinkt).
+- `charakter-sheets/slot-zuordnung.json`: 60 Listen für Band 1–3. Darin 109 Figuren,
+  74 davon kommen in keinem Roman vor. 63 haben noch kein Ausweisbild.
+- Die Listen von Band 4 und 5 stehen **nicht** in dieser Datei (CK-01).
+- 30 Figuren stehen weder in einer Liste (Band 1–3) noch im Roman.
+- Die Missionsseiten haben Sprungmarken `#mission-1` bis `#mission-5`.
+
+## 3. Aufbau der Karte
+
+Neu, unter der Kurzbeschreibung:
+
+### „Kommt vor in“
+
+Eine Zeile je Mission, nach Band sortiert, jede mit Link:
+
+- Band 1 · Mission 2 „Titel“ · PanO · Liste 150 und 300 · Rolle in der Liste
+
+Gibt es keinen Einsatz: „In keiner Mission.“ Romane stehen darunter als eigene Zeile
+(„Im Roman: Band 1, Band 3“).
+
+### „Umfeld“
+
+Runde Ausweisbilder mit Name und Link, in Gruppen:
+
+- **Über mir** (Vorgesetzte), **Neben mir** (Gleichgestellte, Team), **Unter mir**
+- **Wichtig für mich** (Familie, Schuld, Gegner): je Person ein ganzer Satz
+
+### „Im großen Ganzen“
+
+2 bis 3 Sätze: Wozu gehört die Figur, wer braucht sie, was hängt an ihr.
+Darunter ein Link auf die Übersicht ihrer Hierarchie.
+
+## 4. Übersicht der Hierarchien
+
+Eine eigene Seite, je Hierarchie ein Abschnitt:
+
+- Kette von oben nach unten mit Ausweisbildern, antippbar
+- Querverbindungen zu anderen Hierarchien (wer wem etwas schuldet, wer wen täuscht)
+- je Band, was sich ändert (Kündigung, Versetzung, Seitenwechsel)
+- am Handy als Liste von oben nach unten, kein breites Schaubild
+
+## 5. Datenquelle
+
+Alles kommt aus dem Charakterbuch, nichts wird in `docs/` von Hand gepflegt.
+Neue Felder je Figur:
+
+```
+**Vorgesetzte:** Name
+**Unterstellte:** Name; Name
+**Team:** Name; Name
+**Verbindungen:** Name — ein Satz [Band]
+**Im großen Ganzen:** 2 bis 3 Sätze
+```
+
+- „Unterstellte“ und „Vorgesetzte“ müssen in beide Richtungen zusammenpassen (Prüfskript).
+- „Kommt vor in“ wird **nicht** von Hand geschrieben, sondern aus den Listen erzeugt.
+- Das bisherige Fließtext-Feld **Hierarchie** ist die Vorlage und bleibt erhalten.
+
+## 6. Spoiler
+
+Umfeld und Übersicht verraten Wendungen. Vorschlag: sichtbar ist der Stand des ersten
+Auftretens, Änderungen späterer Bände sind zugeklappt („Ab Band 3, verrät Handlung“).
+
+## 7. Aufgaben
+
+- [ ] CK-01 Listen von Band 4 und 5 in dieselbe Form bringen wie `slot-zuordnung.json`
+- [ ] CK-02 „Kommt vor in“ erzeugen, Links auf die Missionen, Prüfung je Link
+- [ ] CK-03 Neue Felder festlegen und an einer Hierarchie erproben (PanO Porto Azul: Andrade, Braga, Ibarra, Mara)
+- [ ] CK-04 Rinaldo gibt das Muster frei
+- [ ] CK-05 Felder für alle Figuren ausfüllen, Hierarchie für Hierarchie, Texte in ganzen Sätzen
+- [ ] CK-06 Prüfskript: Gegenrichtung, unbekannte Namen, Figuren ohne Umfeld
+- [ ] CK-07 Karte in `charaktere.html` bauen
+- [ ] CK-08 Übersichtsseite der Hierarchien
+- [ ] CK-09 Bildjob so erweitern, dass er auch Listenfiguren einplant; fehlende Ausweisbilder erzeugen
+- [ ] CK-10 Am Handy und am PC abnehmen
+
+Reihenfolge: CK-01 und CK-02 zuerst, sie brauchen keine neuen Texte.
+
+## 8. Offen bei Rinaldo (mit Vorschlag)
+
+1. Übersicht als eigene Seite oder Teil von `charaktere.html`? Vorschlag: eigene Seite.
+2. Spoiler wie in Abschnitt 6? Vorschlag: ja.
+3. „Kommt vor in“ auch mit den Romanabschnitten einzeln? Vorschlag: nein, nur der Band.

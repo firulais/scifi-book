@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Konzept Charakterkarten: Missionen mit Link, Umfeld, Hierarchien; Regeln für weitere Bände | KONZEPT-CHARAKTERKARTEN-UMFELD.md, KONZEPT-FOLGEBAENDE.md, AUFGABEN.md | dieser |
 | Figurenliste: statt der Nummer ein Kreis mit Ausweisbild. Wirkt erst nach lokalem Bauen | tools/baue_figuren.py | dieser |
 | Konzept neue Bände: Figurenkästen und Namen antippen im Detail | KONZEPT-FOLGEBAENDE.md, KONZEPT-ROMAN-WORKFLOW.md | dieser |
 | Figurenkästen je Abschnitt und Akt in allen 10 Romanseiten, runde Kreise mit Ausweisbildern. Wirkt erst nach lokalem Bauen | tools/figuren.js, tools/baue_figuren.py | dieser |
