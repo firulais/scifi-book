@@ -131,7 +131,23 @@ def cached_jpg(path, max_px=620):
     return tmp
 
 
+FEHLENDE_BILDER = []  # wird am Ende gemeldet, der Bau läuft trotzdem durch
+
+
+def bild_da(path, wofuer=""):
+    """False, wenn das Bild fehlt oder sich nicht öffnen lässt."""
+    try:
+        with PILImage.open(quelle(path)) as im:
+            im.verify()
+        return True
+    except Exception:
+        FEHLENDE_BILDER.append(f"{wofuer}: {Path(path).name}" if wofuer else Path(path).name)
+        return False
+
+
 def img_flow(path, width_mm, caption, max_h_mm=70):
+    if not bild_da(path):
+        return Paragraph("Bild folgt.", cap)
     p = quelle(path)
     caption = bildtext(caption)
     tmp = cached_jpg(p)
@@ -536,7 +552,9 @@ def build_characters(all_caps):
         title = lines[0].replace("## ", "").strip()
         name = re.sub(r"^\d+\.\s*", "", title)
         imgs = re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", sec)
-        assert len(imgs) == 3, (title, imgs)
+        if len(imgs) < 3:
+            FEHLENDE_BILDER.append(f"{title}: nur {len(imgs)} von 3 Bildern eingetragen")
+        imgs = imgs[:3]
         role, body_lines = "", []
         for line in lines[1:]:
             if not role and line.strip().startswith("**") and line.strip().endswith("**") \
@@ -557,7 +575,10 @@ def build_characters(all_caps):
         cells = []
         for (alt, rel), caption in zip(imgs, caps):
             path = (ROOT / "charakterbuch" / rel).resolve()
-            cells.append([thumb(path), Spacer(1, 2), Paragraph(inline(caption), cap_c)])
+            if bild_da(path, title):
+                cells.append([thumb(path), Spacer(1, 2), Paragraph(inline(caption), cap_c)])
+        while len(cells) < 3:
+            cells.append([Paragraph("Bild folgt.", cap_c)])
         t = Table([cells], colWidths=[CONTENT_W / 3.0] * 3)
         t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"),
                                ("ALIGN", (0, 0), (-1, -1), "CENTER"),
@@ -585,6 +606,10 @@ def build_characters(all_caps):
         else:
             fl += md_flow(sk_body, color)
     doc.build(fl)
+    if FEHLENDE_BILDER:
+        print(f"Hinweis: {len(FEHLENDE_BILDER)} Bilder fehlen, im PDF steht 'Bild folgt':")
+        for f in FEHLENDE_BILDER:
+            print("  -", f)
     return out
 
 
