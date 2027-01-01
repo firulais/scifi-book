@@ -345,7 +345,7 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 
 ### Noch offen
 
-- Band 5 ALEPH Akt 3 bis 5 und alle anderen Bände sind noch im alten Stil.
+- Band 5 ALEPH Akt 4 und 5 und alle anderen Bände sind noch im alten Stil.
 - Auswahltexte und Würfelkästen sind noch nicht überarbeitet.
 - Charakterbuch-PDF: Für die Figuren 179 bis 201 fehlen die 23 Freizeitbilder, und die Bilder sind noch nicht in `charakterbuch/CHARAKTERBUCH.md` eingetragen. (Stand 01.01. spät: 179 bis 201 sind eingetragen; jetzt fehlen die Bilder zu den neuen Figuren ab 202.)
 
@@ -355,6 +355,14 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 - Die kursiven Einschübe „Erstvorkommen“ sind gestrichen. Nötige Erklärungen stehen als kurzer Satz im Text.
 - Die doppelte Passage in Abschnitt 105 ist nur noch einmal da.
 - „Deva“, „Naga“ und „Sophotect“ sind durch Vermittler, Späher und Ärztin ersetzt.
+
+### Entscheidungen von Claude bei Akt 3
+
+- Der Text ist deutlich gekürzt (rund 10.400 auf 8.300 Wörter). Viele Abschnitte waren nur Stichwortketten und Wiederholungen.
+- Mara weigert sich erst in Abschnitt 155 offen. Vorher nahmen die Abschnitte 134 bis 148 und 153/154 die Weigerung und den Befehl teilweise vorweg.
+- Die Abschnitte 156 bis 160 enden jetzt vor dem Kampf. Der Kampf steht nur noch in Abschnitt 161.
+- Maras Antwort an Sela kommt nur noch in Abschnitt 167.
+- „Akt vier“ als Figurenrede ist gestrichen.
 
 ## Arbeitsweise (01.01.2027, von Rinaldo festgelegt)
 
