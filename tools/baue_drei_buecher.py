@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Drei Bücher neu bauen — Layout Rinaldo 2026-12-28.
+"""Drei Bücher neu bauen — Layout 2026-12-28.
 
 US Letter, zweispaltig, Fließtext 11 pt, keine bunten Blöcke:
 nur bunte Schrift (Fraktionsfarbe) und bunte Linie oben/unten.

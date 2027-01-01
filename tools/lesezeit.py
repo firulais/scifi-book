@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Geschätzte Lesezeit des Hauptwege je Akt, generisch aus dem Manuskript.
 
-Regel (Rinaldo 2026-12-28): Wortzahl der 20 Default-Abschnitte je Akt
+Regel (2026-12-28): Wortzahl der 20 Default-Abschnitte je Akt
 (Default-Pfad = erste Entscheidung), 190 Worte/Minute, gerundete Minuten,
 als Schätzung gekennzeichnet. Gezählt werden Fließtext und Entscheidungstexte
 (inkl. Wirkungen in eckigen Klammern), ohne Markdown-Marker, Pfeile und

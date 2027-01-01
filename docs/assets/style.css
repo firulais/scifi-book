@@ -113,7 +113,7 @@ details.klapp.gelesen>summary .gelesen-knopf{opacity:1;color:var(--akzent);borde
 .mission-karte.gelesen .gelesen-knopf{color:#57d977;border-color:#57d977}
 .hierarchie-link{color:var(--akzent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--akzent)}
 
-/* Mobile Navigation kompakt (KONZEPT-MOBILE-NAVIGATION.md, Rinaldo 2026-12-28):
+/* Mobile Navigation kompakt (KONZEPT-MOBILE-NAVIGATION.md, 2026-12-28):
    eine Zeile Titel + ☰ + ◐, Menü klappt auf, Scroll runter Leiste weg,
    rauf zurück. Desktop unverändert. Regeln greifen nur mit .hat-menue
    (setzt app.js/nav.js), damit Seiten ohne Skript nichts verlieren. */

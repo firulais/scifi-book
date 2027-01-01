@@ -86,7 +86,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
 })();
 
 
-// Gelesen-Marker je Abschnitt (KONZEPT-GELESEN-MARKER.md, Rinaldo 2026-12-28):
+// Gelesen-Marker je Abschnitt (KONZEPT-GELESEN-MARKER.md, 2026-12-28):
 // automatisch plus manuell, Hörbuch zählt mit, Fortschritt anzeigen.
 (function(){
   const datei=location.pathname.split('/').pop()||'';
@@ -212,7 +212,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   fortschritt();
 })();
 
-// Mobile Navigation kompakt (KONZEPT-MOBILE-NAVIGATION.md, Rinaldo 2026-12-28):
+// Mobile Navigation kompakt (KONZEPT-MOBILE-NAVIGATION.md, 2026-12-28):
 // ☰-Knopf erzeugen, Menü auf-/zuklappen, Kopfleiste beim Runterscrollen
 // ausblenden und beim Raufscrollen zurückholen. Nur mobil (max. 760 px),
 // Desktop unverändert. Gleicher Block in assets/nav.js für die Hörbuch-Seiten.
@@ -256,7 +256,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
 })();
 
 // Zustandsblatt verbessert (KONZEPT-ZUSTANDSBLATT-VERBESSERUNG.md,
-// ZB-01 bis ZB-10, Rinaldo 2026-12-28, Empfehlungen ZB-F01 bis ZB-F04: ja):
+// ZB-01 bis ZB-10, 2026-12-28, Empfehlungen ZB-F01 bis ZB-F04: ja):
 // Ein Blatt, ein Stand — Automatik-Felder sind das Blatt, alte händische
 // Felder und Druck-Tabelle entfallen (Werte werden übernommen, Drucken
 // per Knopf). Oben Lage auf einen Blick, jeder Wert mit Maßstab und
@@ -265,7 +265,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
 // Export/Import/Kopieren, Übertrag in den nächsten Band mit Bestätigung,
 // Figuren als Karten. Gilt für Band 1 PanO, Band 1 Shasvastii, Band 2,
 // Band 3 und als WIP-Vorteil auf den Missionsseiten.
-// Würfelregel (Rinaldo 2026-12-29): W20 ≤ WIP, keine festen Erschwernisse
+// Würfelregel (2026-12-29): W20 ≤ WIP, keine festen Erschwernisse
 // und keine festen Zielzahlen; Vorteil +3, höchstens +6, Alarm −3 je Stufe über 1.
 // Hörbuch-Seiten laden app.js nicht und bleiben unangetastet.
 (function(){
@@ -987,7 +987,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
   if(location.hash==='#zustandsblatt'){blatt.open=true;}
 })();
 
-// Missionsziele abhaken (KONZEPT-MISSIONSZIELE-ABHAKEN.md, Rinaldo 2026-12-29):
+// Missionsziele abhaken (KONZEPT-MISSIONSZIELE-ABHAKEN.md, 2026-12-29):
 // Jedes Ziel Kästchen+Punkte, je Seite getrennt, Classified verdeckt wählen
 // und erst am Ende aufdecken, Abschluss-Knopf zählt für Kampagne (max. 11 je
 // Mission, 55 je Band) und trägt in deinen Spielstand ein. Solo: Gegenseite

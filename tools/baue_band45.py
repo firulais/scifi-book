@@ -316,7 +316,7 @@ def missionen_html(band, cfg, bilder):
 
 def charaktere_html(band, cfg, bilder):
     """Nur Figurenliste mit Links ins Charakterbuch (keine eigenen Sheets,
-    Rinaldo 2026-12-29). Liste steht in band<N>/FIGUREN.md."""
+    2026-12-29). Liste steht in band<N>/FIGUREN.md."""
     text = (ROOT / f"band{band}/FIGUREN.md").read_text(encoding="utf-8")
     m = re.search(r"^## Liste im Charakterbuch\n(.*?)(?=^## |\Z)", text, re.M | re.S)
     assert m, f"band{band}/FIGUREN.md: Liste im Charakterbuch fehlt"

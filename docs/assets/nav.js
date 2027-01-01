@@ -1,6 +1,6 @@
 // Mobile Navigation für die Hörbuch-Seiten (laden kein app.js).
 // Gleicher Block wie am Ende von assets/app.js.
-// Mobile Navigation kompakt (KONZEPT-MOBILE-NAVIGATION.md, Rinaldo 2026-12-28):
+// Mobile Navigation kompakt (KONZEPT-MOBILE-NAVIGATION.md, 2026-12-28):
 // ☰-Knopf erzeugen, Menü auf-/zuklappen, Kopfleiste beim Runterscrollen
 // ausblenden und beim Raufscrollen zurückholen. Nur mobil (max. 760 px),
 // Desktop unverändert. Gleicher Block in assets/nav.js für die Hörbuch-Seiten.
