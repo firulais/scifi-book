@@ -81,7 +81,8 @@ Auftretens, Änderungen späterer Bände sind zugeklappt („Ab Band 3, verrät 
 - [x] CK-01 Band 4 und 5: die vorhandenen `LISTEN.json` werden direkt mitgelesen, keine neue Datei nötig
 - [x] CK-02 „Kommt vor in“ (`tools/baue_figuren.py`), nach Band gruppiert, 25 Links geprüft. Wirkt nach lokalem Bauen.
   Offen: Pater Anselm Riva und Vera Lindqvist stehen in Listen von Band 4/5, haben aber keinen Charakterbuch-Eintrag (CK-11)
-- [ ] CK-11 Charakterbuch-Einträge für Pater Anselm Riva und Vera Lindqvist
+- [ ] CK-11 Charakterbuch-Einträge für Pater Anselm Riva und Vera Lindqvist: neue Nummern, Rolle, Kurzbeschreibung,
+  Rufnamen, Umfeld, Prompt-Profil, Figurenbild und Ausweisbild; danach ohne Meldung bauen
 - [ ] CK-03 Neue Felder festlegen und an einer Hierarchie erproben (PanO Porto Azul: Andrade, Braga, Ibarra, Mara)
 - [ ] CK-04 Rinaldo gibt das Muster frei
 - [ ] CK-05 Felder für alle Figuren ausfüllen, Hierarchie für Hierarchie, Texte in ganzen Sätzen

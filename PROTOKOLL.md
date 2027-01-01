@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Konzept: Listenfiguren brauchen einen Charakterbuch-Eintrag (CK-11) | KONZEPT-FOLGEBAENDE.md, KONZEPT-CHARAKTERKARTEN-UMFELD.md | dieser |
 | Charakterkarten: „Kommt vor in“ mit Links auf die Missionen (CK-01, CK-02). Wirkt erst nach lokalem Bauen | tools/baue_figuren.py | dieser |
 | Konzept Charakterkarten: Missionen mit Link, Umfeld, Hierarchien; Regeln für weitere Bände | KONZEPT-CHARAKTERKARTEN-UMFELD.md, KONZEPT-FOLGEBAENDE.md, AUFGABEN.md | dieser |
 | Figurenliste: statt der Nummer ein Kreis mit Ausweisbild. Wirkt erst nach lokalem Bauen | tools/baue_figuren.py | dieser |

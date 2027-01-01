@@ -407,3 +407,6 @@ Verbindlich für jeden neuen Band. Einzelheiten und Stand: `KONZEPT-CHARAKTERKAR
   Verbindungen und „Im großen Ganzen“. Gegenrichtungen bei den Bestandsfiguren nachziehen.
 - Je neuem Band die Übersicht der Hierarchien fortschreiben: was ändert sich, wer kommt dazu.
 - Auch Listenfiguren bekommen ein Ausweisbild.
+- **Jede benannte Figur in einer Army-Liste braucht einen Charakterbuch-Eintrag**, bevor der Band
+  veröffentlicht wird. Beim Bauen darf die Meldung „Listen: kein Charakterbuch-Eintrag für …“ nicht
+  erscheinen. (Anlass: Pater Anselm Riva und Vera Lindqvist in Band 4/5.)
