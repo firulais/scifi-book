@@ -5,7 +5,7 @@ entstehen aus demselben HTML. Figuren ohne Datei bauen noch die alten Skripte.
 
   python3 tools/baue_karten.py        Web, PDF und Vorschaubild (PDF/Bild brauchen Playwright)
 """
-import base64, html, io, json, re
+import base64, html, io, json, re, tempfile
 from pathlib import Path
 import markdown
 from PIL import Image
@@ -13,7 +13,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 QUELLEN = ROOT / "charakterbuch/karten"
 BILDER = ROOT / "bilder/spielkarten"
-ROBOTO = Path("/usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf")
+ROBOTO = ROOT / "tools/schrift/Roboto.ttf"  # liegt im Repo: gleiches Bild auf Windows und Linux
 C = {'blau': '#0b6f9a', 'grün': '#1b8f55', 'rot': '#c62f2f', 'violett': '#7a50b0',
      'orange': '#a85a12', 'grau': '#64727f'}
 G = {'Ich bin dran': '#19a7e0', 'Der Feind handelt': '#ff6a2b', 'Mir passiert etwas': '#7a50b0'}
@@ -261,6 +261,7 @@ def main():
     from pypdf import PdfReader
     from stand import STEMPEL, JETZT, DATEI
     font = schrift()
+    zwischen = Path(tempfile.gettempdir()) / "karte.png"
     for q in quellen():
         h, name, pdf = seite(q, STEMPEL, font)
         (ROOT / f"docs/spielkarte-{q.stem}.html").write_text(h, encoding="utf-8")
@@ -272,14 +273,14 @@ def main():
             ueber = g.evaluate("[...document.querySelectorAll('.card')].map(c=>Math.round(Math.max(...[...c.children]"
                                ".filter(x=>x.className!='stand').map(x=>x.getBoundingClientRect().bottom))-c.getBoundingClientRect().bottom))")
             assert max(ueber) <= 0, f"{name}: Karte läuft über {ueber}"
-            g.locator('#karte-1').screenshot(path='/tmp/karte.png')
+            g.locator('#karte-1').screenshot(path=str(zwischen))
             g.emulate_media(media='print')
             # Übersichtskarten randlos, Menü und Detailkarten mit Rand (@page je Abschnitt)
             g.add_style_tag(content="@page{size:148mm 210mm;margin:7mm}@page karte{margin:0}"
                                     ".card{page:karte}.m{break-before:page}.card:last-of-type{break-after:auto}")
             g.pdf(path=str(ziel), prefer_css_page_size=True, print_background=True)
             br.close()
-        im = Image.open('/tmp/karte.png').convert('RGB'); im.thumbnail((900, 1300))
+        im = Image.open(zwischen).convert('RGB'); im.thumbnail((900, 1300))
         im.save(ROOT / f"docs/assets/img/spielkarten/karte-{q.stem}.webp", quality=88)
         stand = json.loads(DATEI.read_text(encoding="utf-8"))
         stand[pdf] = {"seiten": len(PdfReader(ziel).pages), "zeit": JETZT,

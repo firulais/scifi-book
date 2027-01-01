@@ -129,3 +129,9 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 - Army-Listen: 300er = 150er plus Zusatz (alle Bände), Ibarra in Band 1 Mission 1. 45 300er und 6 150er geändert; Punkte, SWC, Lieutenant, Trooper, Code-Roundtrip je Liste geprüft. Nicht geprüft: Anzeige in der Web-Army, Fireteam-Regeln.
 - Figurenzuordnung ohne Umbenennen angepasst (neu: `tools/army/aktualisiere_slots.py`); `quellen/` in `.gitignore`.
 - Web gebaut, 5 Missionsbuch-PDFs neu. Charakterbuch-PDF offen (Figur 179 ohne Bilder).
+
+## 2027-01-01 Claude: Spielkarten unter Windows
+
+- Neu `build_karten.bat`: holt den Stand, installiert Fehlendes, baut die Spielkarten und die Webseite. Veröffentlicht nichts (dafür `publish_all.bat`).
+- `tools/baue_karten.py`: Zwischenbild im Temp-Ordner des Systems, Schrift Roboto liegt in `tools/schrift/` (Lizenz OFL dabei).
+- Unter Linux getestet, unter Windows noch nicht.
