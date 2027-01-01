@@ -173,4 +173,4 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 KONZEPT-MISSION-FIGURENKARTEN.md und Entwurf erstellt. Keine Änderung an der Website.
 
 ## 2027-01-02: Vorgabe Karte je Ausrüstung
-Ins Konzept Mission-Figurenkarten aufgenommen (35 Figuren, 165 Kartensätze).
+Ins Konzept Mission-Figurenkarten aufgenommen (35 Figuren, 155 Kartensätze).

@@ -18,13 +18,61 @@ Der Spieler kommt mit einem Tipp von der Mission zur Karte.
 - wischen: nächste Seite derselben Figur
 - "Vorige / Nächste Figur", "Schließen"; die Zurück-Taste schließt auch
 
-## Wichtig: Karte je Mission, nicht je Figur
-35 von 109 Figuren haben je nach Liste eine andere Ausrüstung.
-Es gibt 165 verschiedene Kombinationen aus Figur und Profil.
-Heute macht der Generator eine Karte je Figur. Er muss künftig je Profil
-eine Karte machen, sonst zeigt die Mission falsche Waffen.
-Die fünf von Hand gemachten Karten dabei nicht überschreiben; prüfen, zu
-welchem Profil sie passen.
+## Festgelegt: eigene Karte je Ausrüstung
+Wichtiger Fund: 35 von 109 Figuren haben je nach Mission eine andere
+Ausrüstung. Sie bekommen für jede Ausrüstung eine eigene Charakterkarte
+(Vorgabe vom 02.01.2027). Über alle Figuren sind das 155 Kartensätze.
+
+- Die Mission öffnet immer die Karte, die zu ihrer Liste passt.
+- Gleiche Ausrüstung in mehreren Missionen: eine gemeinsame Karte.
+- Werte, Waffen, Fähigkeiten und Punkte kommen aus dem Profil der Liste.
+- Name, Bild und Rundbild bleiben bei allen Karten der Figur gleich.
+- Auf der Karte steht, für welche Missionen sie gilt (z. B. "B1 M1").
+- Charakterseite: alle Karten der Figur, nach Mission beschriftet.
+- Der Generator erzeugt je Ausrüstung eine eigene Datei und Webkarte.
+
+Vorschlag zu den fünf Handkarten (Mara, Denis, Lina, Osshae, Orbit):
+nicht überschreiben. Ihre Texte gelten auch für die weiteren Varianten,
+Werte und Waffen rechnet der Generator je Ausrüstung.
+
+### Die 35 Figuren
+| Nr | Figur | Ausrüstungen |
+|---|---|---|
+| 1 | Mara Voss | 2 |
+| 2 | Denis Adeyemi | 2 |
+| 3 | Lina Park | 2 |
+| 59 | Lucia Ferrer | 2 |
+| 66 | Tobias Rehn | 2 |
+| 79 | Sshaelith | 2 |
+| 80 | Mateo Ferreira | 3 |
+| 81 | Sofia Lindqvist | 3 |
+| 82 | Anders Björk | 2 |
+| 84 | Beatriz Rocha | 4 |
+| 85 | Tomás Almeida | 3 |
+| 90 | Marta Vieira | 2 |
+| 93 | Luciana Prado | 2 |
+| 95 | Ithae | 3 |
+| 96 | Vera Lindt | 2 |
+| 97 | Henrik Dahl | 2 |
+| 100 | Elin Karlsson | 4 |
+| 102 | Sanna Laine | 3 |
+| 109 | Ingrid Halvorsen | 2 |
+| 110 | Tiago Ribeiro | 2 |
+| 112 | Ssaevor | 2 |
+| 114 | Vhaeron | 3 |
+| 117 | Osshae | 2 |
+| 119 | Aino Korhonen | 2 |
+| 120 | Bruno Carvalho | 2 |
+| 123 | Fable (T-Drones) | 2 |
+| 128 | Maja Eriksen | 2 |
+| 130 | Ricardo Tavares | 3 |
+| 135 | Othaelis | 2 |
+| 139 | Otto Lindholm | 2 |
+| 146 | Yuki Mori | 2 |
+| 149 | Aya Kobayashi | 2 |
+| 152 | Mei Tanaka | 2 |
+| 153 | Kaito Suzuki | 2 |
+| 160 | Sakura Hayashi | 2 |
 
 ## Technik
 - Je Kartenseite ein WebP (ca. 100 KB), geladen erst beim Antippen.
