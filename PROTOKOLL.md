@@ -149,3 +149,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 ## 2027-01-01 Claude: Army-Daten unter Windows lesen
 
 - `baue_listen.py` liest die zwischengespeicherten Army-Daten jetzt ausdrücklich als UTF-8. Ohne das wäre `neue_karte.bat` unter Windows an Sonderzeichen gescheitert oder hätte sie falsch gelesen.
+
+## 2027-01-01 Claude: neue_karte_all.bat
+
+- Neue Startdatei für alle Figuren. Vorhandene Karten bleiben; `neu` überschreibt sie (mit Rückfrage), `pdf` baut die PDFs dazu. Unter Windows nicht getestet.
