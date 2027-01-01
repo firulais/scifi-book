@@ -355,3 +355,25 @@ Entscheidung nach Feedback E: Die Karte muss ohne Regelbuch und ohne Suchen funk
 
 Vorlage ist der Entwurf in `konzept-karten/` (dunkle Kopfbalken, Sechseck-Werte, Aktionskacheln, Reichweiten-Balken, Menü „Was will ich tun?“). Gilt vor den Optik-Vorgaben weiter oben. Quelle je Figur: `charakterbuch/karten/<figur>.md`, Bau: `tools/baue_karten.py`; Web, PDF und Charakterseite entstehen daraus. Maße in Zoll.
 
+
+## Datenquellen für die Kartenwerte (Ergänzung Rinaldo 2027-01-01)
+
+Werte, Profile, Waffen, Skills und Punktekosten (N5) kommen als JSON-Dateien aus der Army-API von Corvus Belli.
+
+| Inhalt | Adresse |
+|---|---|
+| Namen zu Waffen, Skills, Ausrüstung, Fraktionen | `https://api.corvusbelli.com/army/infinity/en/metadata` |
+| Einheiten einer Fraktion oder Sektorarmee | `https://api.corvusbelli.com/army/units/en/{fraktions_id}` (z. B. `101` für PanOceania) |
+| Bilder der Miniaturen und Shop-Links | `https://api.corvusbelli.com/army/units/en/{fraktions_id}/miniatures` |
+
+- Nötiger Header: `Origin: https://infinityuniverse.com`. Ohne ihn antwortet die API mit 403. Am 2027-01-01 getestet: alle drei Adressen liefern Daten. Mit `infinitytheuniverse.com` (so im eingefügten Text) kommt 403.
+- Die Einheiten verweisen nur per Nummer auf Waffen und Skills. Die Namen dazu stehen in den Metadaten.
+- Im Repo schon genutzt: `tools/army/baue_listen.py` (Abruf), `tools/karten/neue_karte.py` (Kartentext). Zwischenspeicher `quellen/army/`, nicht im Git.
+
+Hilfen aus der Community (aus dem eingefügten Text übernommen, noch nicht geprüft):
+
+- Aufbau der Dateien: https://human-sphere.com/ARMY_JSON_Guide
+- Fertiger Parser und Exporter: https://github.com/twonirwana/Infinity-Data
+- Würfelrechner und Profildaten: https://infinity.ghostlords.com/
+- Army-Codes lesen: https://infinity.scot/parsing-infinity-army-codes-n5/
+- Turnier-Statistiken, keine Einheitenwerte: https://infinitythemeta.com/

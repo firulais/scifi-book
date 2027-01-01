@@ -141,3 +141,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 - Neu `tools/karten/neue_karte.py` und `neue_karte.bat`: erzeugt die Textdatei einer Karte aus den Army-Daten (109 Figuren aus den Listen Band 1–3), DeepSeek nur für zwei kurze Sätze je Rolle, auf Wunsch Webkarte und PDF.
 - `baue_karten.py`: einzelne Karten, `--nur-web`, Karte auch ohne Waffenbild. `build_karten.bat` fragt, ob PDFs gebaut werden. `publish_all.bat` nimmt `charakterbuch/karten` mit.
 - Getestet unter Linux: alle Karten erzeugt, keine läuft über. Nicht getestet: Windows, DeepSeek-Aufruf. Regeltexte der erzeugten Karten sind noch nicht Zeile für Zeile gegen N5 geprüft.
+
+## 2027-01-01 Claude: Datenquellen ins Kartenkonzept
+
+- `KONZEPT-A5-CHARAKTERKARTEN.md` um den Abschnitt „Datenquellen für die Kartenwerte“ ergänzt. Header-Adresse aus dem eingefügten Text berichtigt (getestet).
