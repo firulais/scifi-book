@@ -89,3 +89,10 @@ Stand 2027-01-01.
 
 - [ ] Rinaldo: ein paar neue Listen in der Infinity Army öffnen und ansehen.
 - [ ] Muse: Absatz „Roman: Listen-Verstärkung“ im Charakterbuch an die neuen Listen anpassen (22 Figuren ohne Liste).
+
+## Offen seit 2027-01-01 (Spielkarten aus dem Generator)
+
+- [ ] Claude: eigene Karten für Hacking-Programme, Fireteams und seltene Fähigkeiten (bisher nur mit Namen genannt).
+- [ ] Claude: die übrigen Kartenregeln (aus PDF v1) mit N5.3 im Infinity-Wiki vergleichen. Bisher nur Springen und Klettern geprüft.
+- [ ] Claude und Rinaldo: `neue_karte.bat`, `neue_karte_all.bat` und die DeepSeek-Texte unter Windows testen.
+- [ ] Rinaldo: Springen und Klettern nach N5.3 lassen oder nach PDF v1 (`SPRUNG_V1` in `tools/karten/neue_karte.py`)?
