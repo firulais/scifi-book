@@ -106,7 +106,7 @@ header.hat-menue.menue-offen .bm{display:block}
   box.innerHTML='<div class="bm-oben">'+a('index.html','<i>⌂</i>Start')+
     '<button type="button" aria-expanded="false"><i>☺</i>Figuren</button>'+
     a('galerie.html','<i>▦</i>Galerie')+a('zeitlinie.html','<i>⟟</i>Zeitlinie')+'</div>'+
-    '<div class="bm-figuren" hidden>'+a('charaktere.html','Band 1–3')+a('charaktere4.html','Band 4')+a('charaktere5.html','Band 5')+'</div>'+
+    '<div class="bm-figuren" hidden>'+a('charaktere.html','Band 1–3')+a('charaktere4.html','Band 4')+a('charaktere5.html','Band 5')+a('hierarchien.html','Hierarchien')+'</div>'+
     '<div class="bm-w"></div>'+
     B.map(([n,titel,bild,spuren,mission])=>
       '<div class="bm-band" style="background-image:linear-gradient(90deg,rgba(13,17,22,.92) 30%,rgba(13,17,22,.12)),url(assets/img/'+bild+'.webp)">'+
@@ -161,7 +161,7 @@ header.hat-menue nav{display:none}
   const kopf=header.querySelector('.kopf'), thema=kopf.querySelector('#thema');
   const dm=document.createElement('div');dm.className='dm';
   dm.innerHTML='<span class="dm-w"></span><button type="button" aria-expanded="false">Bände ▾</button>'+
-    a('charaktere.html','Figuren')+a('galerie.html','Galerie')+a('zeitlinie.html','Zeitlinie');
+    a('charaktere.html','Figuren')+a('hierarchien.html','Hierarchien')+a('galerie.html','Galerie')+a('zeitlinie.html','Zeitlinie');
   kopf.insertBefore(dm,thema);
   const feld=document.createElement('div');feld.className='dm-feld';
   feld.innerHTML='<div class="dm-karten">'+B.map(([n,titel,bild,spuren,mission])=>
