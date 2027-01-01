@@ -7,6 +7,9 @@ Nichts umsetzen, bis Rinaldo es sagt. Abschnittsnummern beziehen sich auf das Ko
 
 Derzeit keine offenen Fragen.
 
+## Figurennamen antippen
+Konzept und Aufgaben NO-01 bis NO-09: `KONZEPT-NAMEN-OVERLAY.md`. Nicht bauen, bis Rinaldo es sagt.
+
 ## Vor dem Bauen prüfen
 - [x] Ausgewogenheit mit den Texteinträgen nachrechnen (Alarm-Senkungen, Vorteile je Weg) (2), Ergebnis in Konzept 2
 - [x] Band 5 und Shasvastii: Würfe pro Leseweg zählen (2), Ergebnis in Konzept 2

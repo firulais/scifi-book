@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Namen-Overlay: Konzept überarbeitet und Layout; Job für die Ausweisbilder (noch nicht mit echtem Civitai gelaufen) | KONZEPT-NAMEN-OVERLAY.md, AUFGABEN*.md, layout-screenshots/, tools/bildprogramm/ausweis.py, build_ausweise.bat | dieser |
 | Lesbarkeit 2: Wahlfolgen in ganzen Sätzen, doppelter Wahlblock entfernt, Anleitung nur bei Akt 1, Begriffe erklärt; PDFs neu | Manuskripte, tools/hinweis.py, Bau-Skripte, docs/ | dieser |
 | Zeitlinie: Buchinhalte bei den Ereignissen ergänzt | ZEITLINIE.md, docs/zeitlinie.html | dieser |
 | Zeitlinie: Abschnitt „Die offiziellen Bücher“ (12 Titel, Jahre als Schätzung) | ZEITLINIE.md, tools/baue_zeitlinie.py, docs/zeitlinie.html | dieser |

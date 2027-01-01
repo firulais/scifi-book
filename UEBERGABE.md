@@ -4,6 +4,11 @@
 
 **Es gilt immer der oberste Eintrag.** Ältere Einträge mit „Am Zug“ weiter unten sind Verlauf.
 
+## 2027-01-01 Claude: Namen-Overlay und Ausweisbilder
+
+**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+Konzept: `KONZEPT-NAMEN-OVERLAY.md` (Overlay noch nicht bauen). Ausweisbilder: Rinaldo startet lokal `tools/bildprogramm/build_ausweise.bat`, zuerst 3 Probebilder.
+
 ## 2027-01-01 Claude → Muse: Army-Listen neu (300 = 150 plus Zusatz)
 
 **Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
