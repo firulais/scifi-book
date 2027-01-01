@@ -395,7 +395,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css?v=20270101b">
+<link rel="stylesheet" href="assets/style.css?v=20270101c">
 </head>
 <body>
 <header>
@@ -413,7 +413,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft. Infinity-Fan-Reihe von unclesrouge.</p>
 </footer>
-<script src="assets/app.js?v=20270101b"></script>
+<script src="assets/app.js?v=20270101c"></script>
 </body>
 </html>
 """
@@ -2260,7 +2260,7 @@ def baue_startseite():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{block("TITEL")}</title>
-<link rel="stylesheet" href="assets/style.css?v=20270101b">
+<link rel="stylesheet" href="assets/style.css?v=20270101c">
 <style>
 {block("STIL")}
 </style>
@@ -2278,7 +2278,7 @@ def baue_startseite():
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20270101b"></script>
+<script src="assets/app.js?v=20270101c"></script>
 </body>
 </html>
 """

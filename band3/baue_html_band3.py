@@ -188,7 +188,7 @@ def charaktere(figuren):
 </div>
 </main>
 <footer><p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder. Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p></footer>
-<script src="assets/app.js?v=20270101b"></script>
+<script src="assets/app.js?v=20270101c"></script>
 <script>
 const liste=document.getElementById('ansicht-liste-inhalt'), kacheln=document.getElementById('ansicht-kacheln-inhalt');
 const bListe=document.getElementById('ansicht-liste'), bKacheln=document.getElementById('ansicht-kacheln');

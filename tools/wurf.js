@@ -41,7 +41,7 @@
     zeile.append(minus,stand,plus);
     const los=document.createElement('div');los.className='wurf-los';
     const wuerfel=document.createElement('button');wuerfel.type='button';wuerfel.className='wurf-wuerfel';
-    wuerfel.textContent='20';wuerfel.setAttribute('aria-label','Würfeln');
+    wuerfel.textContent='?';wuerfel.setAttribute('aria-label','Würfeln');
     const knopf=document.createElement('button');knopf.type='button';knopf.className='wurf-knopf';knopf.textContent='Würfeln';
     los.append(wuerfel,knopf);
     const selbst=document.createElement('p');selbst.className='wurf-hilfe wurf-hilfe-selbst';

@@ -319,3 +319,30 @@ Alles hier gilt für jeden neuen Band und jede neue Fassung. Einzelheiten stehen
 - Die Webseite zeigt in „Für Mission N“ die Folgen aus dem Roman; am Tisch gilt die Tabelle im Missionsbuch.
 - PDF: nach jedem Akt eine Spalte „Dein Spielstand“ zum Ausfüllen.
 - Noch offen: Werte am Tisch testen; Hörbücher.
+
+## Textstil: Abschnitte für Leser ohne Vorwissen (01.01.2027)
+
+Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
+
+- Ganze, kurze Sätze. Auch Artikel nicht weglassen („Sie hielt den Gang“, nicht „Dakini Gang haltend“).
+- Eine Sache nach der anderen. Lange Aufzählungen von Namen kürzen.
+- Figuren beim Auftreten mit ihrer Rolle nennen („die Ärztin Prisha“, „Selas Späher Kian“).
+- Fachwörter beim ersten Mal erklären (Cube, Lizenz, Silk, SSS, Swiss Guard). „Kampf-Remote“ heißt „Kampfmaschine“, „Naga-Aufklärer“ heißt „Späher“, „Deva“ heißt „Vermittler“.
+- Keine Autorennotizen im Text („je nach Weg“).
+- Keine Bildersprache, die man erst entschlüsseln muss („zwei Feuer, die denselben Wald schützen“).
+- Unverändert bleiben: Namen, Handlung, Würfelkästen, Auswahlmöglichkeiten, Sprungziele.
+
+### Entscheidungen von Claude bei Akt 1
+
+- Darios Verletzung heißt nur noch „verletzt“, wo beide Wege zusammenlaufen. In Abschnitt 3 bricht das Handgelenk, in Abschnitt 4 das Bein.
+- Dario nennt Mira „meine Tochter“. Die zweite Mira heißt immer „Mira Ilves“.
+- Milos Frage „Wem gehören sie?“ wurde zu „Auf wessen Seite stehen diese Menschen dann?“.
+- Der Spitzname „Sieben“ für Dakini und die unerklärte Figur „Anselm“ in Abschnitt 43 sind gestrichen.
+- Kurze Zusammenfassungen, die nur Bekanntes wiederholten (vor allem Abschnitte 41 bis 56), sind gekürzt.
+- Würfelfeld: Der Würfel zeigt vor dem Wurf „?“ statt „20“.
+
+### Noch offen
+
+- Band 5 ALEPH Akt 2 bis 5 und alle anderen Bände sind noch im alten Stil.
+- Auswahltexte und Würfelkästen sind noch nicht überarbeitet.
+- Charakterbuch-PDF: Für die Figuren 179 bis 201 fehlen die 23 Freizeitbilder, und die Bilder sind noch nicht in `charakterbuch/CHARAKTERBUCH.md` eingetragen.
