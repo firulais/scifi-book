@@ -14,12 +14,27 @@ QUELLEN = [("june-neu", "{}", 800), ("missionen45", "{}", 800), ("zeitlinie", "{
            ("gegensseite-band2", "band2-shindenbutai-{}", 800),
            ("gegensseite-band3", "band3-nomads-{}", 800)]
 
+# Stimmungsbilder Band 4/5 aus dem lokalen Bildprogramm; ersetzen die alten Ausschnitte
+for _b, _t in [(4, "aleph"), (5, "pano"), (5, "aleph")]:
+    QUELLEN.append((f"abschnitte-band{_b}-{_t}", f"band{_b}-{_t}-{{}}", 800))
+# Von Civitai unscharf geliefert (01.01.2027): nicht veröffentlichen, neu erzeugen
+UNSCHARF = {("abschnitte-band4-aleph", "abschnitt-083"), ("abschnitte-band5-pano", "abschnitt-021"),
+            ("abschnitte-band5-pano", "abschnitt-046")}
+
+
+def veraltet(q, z):
+    """Ziel hat ein anderes Seitenverhältnis als die Quelle (alter Querformat-Ausschnitt)."""
+    with Image.open(q) as a, Image.open(z) as b:
+        return abs(a.width / a.height - b.width / b.height) > 0.03
+
 
 def main():
     for ordner, muster, breite in QUELLEN:
         for q in sorted((ROOT / "bilder" / ordner).glob("*.webp")):
             z = ZIEL / f"{muster.format(q.stem)}.webp"
-            if z.exists() and "--neu" not in sys.argv:
+            if (ordner, q.stem) in UNSCHARF:
+                continue
+            if z.exists() and "--neu" not in sys.argv and not (ordner.startswith("abschnitte-") and veraltet(q, z)):
                 continue
             bild = Image.open(q).convert("RGB")
             if bild.width > breite:

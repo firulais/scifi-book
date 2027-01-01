@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| 723 Bilder aus dem lokalen Lauf gesichtet, 720 ins Web eingebaut (3 unscharfe ausgelassen) | tools/bilder_web.py, tools/baue_band45.py, docs/ | dieser |
 | Opus-Wandler für die Hörbücher (lokal), Messung an 150 Dateien | tools/opus.py, KONZEPT-REPO-PAGES-GROESSE.md | dieser |
 | Konzept: weitere Audio-Varianten H bis M (Bunny, B2, archive.org, Browser-Vorlesen, Opus, YouTube) | KONZEPT-REPO-PAGES-GROESSE.md | dieser |
 | Konzept: Google Drive als Audio-Ablage geprüft (nicht empfohlen) | KONZEPT-REPO-PAGES-GROESSE.md | dieser |

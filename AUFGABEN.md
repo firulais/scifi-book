@@ -5,7 +5,7 @@ Stand 2027-01-01.
 ## Priorität 1
 
 - [x] Gegenseite Band 2 und 3: Text fertig, im Web.
-- [ ] Muse: Stimmungsbilder zur Gegenseite (GX.02): 527 im Git und im Web, offen Band 3 248–280 (33). Figuren (GX.01) erledigt.
+- [x] Stimmungsbilder zur Gegenseite (GX.02): Band 2 und 3 je 280/280 im Git und im Web (01.01.2027). Figuren (GX.01) erledigt.
 
 ## Sammelliste kleine Änderungen
 
@@ -27,8 +27,9 @@ Stand 2027-01-01.
 
 - **Gegenseite-Prompts vor nächster Produktion:** Kinder-Regel entschieden und in Konzepten/offenen Prompts eingetragen; Hochformat, Referenzbilder; Testbild Abschnitt 248 mit Muse Image (KONZEPT-BILDER-LOKAL-DEEPSEEK-SD.md, „Modellvergleich 31.12.“).
 
-- [ ] GX.02: Im Git Band 2 280/280, Band 3 247/280 (geprüft: lesbar, keine Doppelten). Offen: Band 3 248–280 (Muse, Jänner).
-- [ ] Fehlende Bilder (Muse, ab Jänner, zusammen rund 950): Gegenseite Band 3 248–280 (33); Band 4 ALEPH, Band 5 PanO, Band 5 ALEPH je 230; Band 4 PanO rund 228 (nur wiederverwendete Ausschnitte).
+- [x] GX.02: Band 3 248–280 am 01.01.2027 mit dem lokalen Bildprogramm erzeugt und eingebaut (nicht mehr bei Muse).
+- [ ] Fehlende Bilder: nur noch 3 (Civitai lieferte sie unscharf, nicht eingebunden): Band 4 ALEPH 83, Band 5 PanO 21 und 46. Ersatzmotive in tools/bildprogramm/ersatz.json nötig. Muse hat keine offenen Bilder mehr.
+- [ ] Beobachtung für Rinaldo: June (Band 5) wirkt durch die Referenz sehr jung und trägt überall dieselbe Freizeitkleidung; ändern nur auf Wunsch.
   - Früherer Stand (überholt): Muse-Budget 30.12. 22:40 (Angabe Muse): kein Abo, Wochenlimit zu 100 % verbraucht (Reset 5.1., 09:42), Zusatz-Tokens zu 99 % verbraucht, 9,1 Mio. übrig. Seither lief noch der Upload, der Rest dürfte kleiner sein.
   - Stand 31.12. 02:39: Zusatz-Tokens noch 4,6 Mio. (Wochenlimit 100 %, Reset 5.1., 09:42). Damit grob 300–900 Bilder, sicher planbar eher 300.
 - [ ] Zeitlinie-Stimmen neu: je Figur ein eigener Satz.

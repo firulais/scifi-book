@@ -86,7 +86,10 @@ _AKT5_PANO = {226,227,228,229,230,232,233,234,235,236,238,239,240,241,242,244,24
 # June neu (30.12.2026)
 _JUNE = {147, 157, 162, 165, 167, 184, 192, 204, 207, 214, 219, 223}
 GEPRUEFTE_BILDER = {(4, "pano"): _SZENEN50 | {40, 182} | _AKT1_PANO | _AKT2BIS4_PANO | _AKT5_PANO | _JUNE,
-                    (4, "aleph"): _SZENEN50, (5, "pano"): _SZENEN50, (5, "aleph"): _SZENEN50}
+                    # 01.01.2027: Bilder aus dem lokalen Lauf gesichtet; 3 unscharfe fehlen
+                    (4, "aleph"): set(range(1, 281)) - {83},
+                    (5, "pano"): set(range(1, 281)) - {21, 46},
+                    (5, "aleph"): set(range(1, 281))}
 
 ENTSCHEIDUNG = re.compile(
     r"^\*\*(?:\[(\d+)\]|\[Weiter → (\d+)\])\*\*\s*(.*?)(?:\s*→\s*(\d+))?$")
