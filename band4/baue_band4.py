@@ -37,7 +37,7 @@ def md(text):
 NAV='<nav><a href="index.html">Start</a> <a href="roman4.html">4 PanO</a> <a href="roman4-aleph.html">4 ALEPH</a> <a href="missionen4.html">4 Missionen</a> <a href="charaktere4.html">4 Charaktere</a> <a href="roman5.html">5 PanO</a> <a href="roman5-aleph.html">5 ALEPH</a> <a href="missionen5.html">5 Missionen</a> <a href="charaktere.html">Charaktere</a></nav>'
 CSS='body{font-family:Georgia,serif;max-width:760px;margin:auto;padding:20px;line-height:1.55;background:#fbfaf7;color:#1a2332}nav{font-family:sans-serif;font-size:14px;margin-bottom:24px}nav a{margin-right:10px}img{max-width:100%;height:auto}table{border-collapse:collapse;font-size:14px}td,th{border:1px solid #bbb;padding:6px;text-align:left}h1,h2{font-family:sans-serif}'
 def page(title,body):
-    return f'<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><style>{CSS}</style></head><body>{NAV}{body}<script src="assets/nav.js?v=20261231a"></script></body></html>'
+    return f'<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><style>{CSS}</style></head><body>{NAV}{body}<script src="assets/nav.js?v=20270101a"></script></body></html>'
 def acts(track):
     return '\n\n'.join((ROOT/f'band4/manuskript-{track}/akt{i}.md').read_text() for i in range(1,6))
 pano=acts('pano'); aleph=acts('aleph')
