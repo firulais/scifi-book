@@ -77,6 +77,56 @@ Berichte widersprechen sich. Niemand kennt die ganze Lage.
 
 Zwei neue Sektor-Armeen auf Shinju: Shindenbutai und Kestrel. Hier beginnen unsere Menschen, Befehle zu befolgen und zu brechen.
 
+## Bücher
+
+### Downfall | Roman, erschienen 2022 | Paradiso-Krieg, Jahr offen
+
+Vier sehr verschiedene Soldaten verteidigen auf Paradiso den Posten Alpha Four Four, ohne zu wissen, was darunter liegt.
+
+### By Fire and Sword | Roman, erschienen 2024 | kurz nach Downfall
+
+PanOceania bereitet in Norstralia den Gegenschlag vor.
+
+### Uprising | Spielband, erschienen 2018 | vermutlich NC 69
+
+Japan (JSA) kämpft sich von Yu Jing los.
+
+### Death Song | Roman, erschienen 2025 | nach dem Uprising
+
+Der japanische Krieger Takeshi „Neko“ Oyama ist zur Legende geworden und muss zurück ins Feindesland, auf die Insel Kuraimori.
+
+### Team Zed | Roman, erschienen 2023 | vermutlich um NC 70
+
+Angriffe aus den Nomad Nations bringen Yu Jing fast zu Fall, und die Vergeltung bedroht den Frieden.
+
+### Third Offensive | Spielband, erschienen 2018 | vermutlich NC 71
+
+Die Combined Army durchbricht die Blockade, der Kampf um Paradiso eskaliert.
+
+### Daedalus’ Fall | Spielband, erschienen 2019 | nach der Dritten Offensive
+
+Das Daedalus-Sprungtor geht verloren, und die Tohaa auf Paradiso sind von ihrer Heimat abgeschnitten.
+
+### Airaghardt | Roman, erschienen 2024 | vermutlich NC 71 bis 72
+
+Ein in Ungnade gefallener PanOceania-Offizier landet auf Dawn bei den Caledoniern.
+
+### Raveneye | Spielband, erschienen 2022 | vermutlich NC 71 bis 72
+
+Der Angriff auf eine als Relaisstation getarnte Orbitalfestung öffnet den Morat den Weg.
+
+### Endsong | Spielband, erschienen 2023 | vermutlich NC 72
+
+Acheron und Cerberus fallen, die Combined Army greift im Großen an.
+
+### Aftermath | Comic, erschienen 2023 | vermutlich NC 72
+
+Die Hackerin Uhahu und der caledonische Kämpfer Denma Connolly manipulieren ein Aristeia!-Spiel und geraten in eine Verschwörung.
+
+### N5 Hyperthermal | Spielband, erschienen 2026 | Jahr unsicher, vermutlich nach NC 72
+
+Auf Shinju werden ein Königsmord und die Jagd nach einem Flüchtigen zum Zündfunken für die ganze Human Sphere.
+
 ## Alter
 
 Gegenwart: NC 72. Alter wie im Charakterbuch.

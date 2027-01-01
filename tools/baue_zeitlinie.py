@@ -118,6 +118,10 @@ def seite(md):
             epoche = f'<figure class="epoche"><img loading="lazy" src="assets/img/zeit-{nr}.webp" alt="{name}"></figure>'
         o.append(f'<li data-t="{tags}" data-nc="{zahl.group(1) if zahl else ""}" data-j="{art}"><span class="jahr">{jahr}</span>{epoche}<h3>{inline(titel)}</h3><p>{inline(absaetze[0])}</p><span class="alter"></span></li>')
     o.append('</ol>\n<p><small>NC = Neuer Kalender. Mit „vermutlich“ markierte Jahre sind nicht offiziell belegt.</small></p>')
+    o.append('<h2>Die offiziellen Bücher</h2>\n<p>Romane, Spielbände und Comic von Corvus Belli und Partnern, ungefähr in der Reihenfolge der Handlung. Die meisten Jahre sind Schätzungen.</p>\n<div class="karten">')
+    for (titel, art, zeit), absaetze in bloecke(teil["Bücher"]):
+        o.append(f'<section class="karte mensch"><p><span class="jahr">{inline(zeit)}</span></p><p><strong>{inline(titel)}</strong> · <small>{inline(art)}</small></p><p>{inline(absaetze[0])}</p></section>')
+    o.append('</div>\n')
     o.append('<h2>Unsere Geschichten darin</h2>\n<div class="karten">')
     for (titel, bild), absaetze in bloecke(teil["Geschichten"]):
         o.append(f'<section class="karte"><img loading="lazy" src="assets/img/{bild}.webp" alt="Titelbild {titel}"><h2>{inline(titel)}</h2>'
