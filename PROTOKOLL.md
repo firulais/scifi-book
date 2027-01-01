@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Neu: Webseite lokal bauen und veröffentlichen per Doppelklick | build_web.bat, publish_all.bat, README.md | dieser |
 | Bau läuft wieder mit Python 3.10 (Backslash in f-Strings entfernt) | tools/spielkarte.py, tools/baue_spielkarten.py | dieser |
 | Band 5 ALEPH Akt 1 in verständlicher Sprache neu geschrieben, Würfel zeigt „?“, PDFs neu | band5/manuskript-aleph/akt1.md, tools/wurf.js, docs/, KONZEPT-LESBARKEIT.md | dieser |
 | Namen-Overlay umgesetzt: neue Rollen/Beschreibungen und Rufnamen für 99 Figuren, Markierung und Overlay auf 10 Romanseiten | CHARAKTERBUCH.md, tools/baue_figuren.py, tools/baue.py, tools/leserfassung.py, docs/ | dieser |

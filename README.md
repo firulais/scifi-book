@@ -8,6 +8,9 @@ Live-Seite: https://firulais.github.io/scifi-book/
 
 ## Lokal bauen
 
+- `build_web.bat` — Stand holen und Webseite bauen (veröffentlicht nichts).
+- `publish_all.bat` — bauen, `docs/` und `bilder/` committen, pushen (= online).
+
 Repository klonen, dann im Wurzelverzeichnis:
 
 - `build.bat` — Menü: Prüfen, Stimmproben, Phase 1 Haupttrack
