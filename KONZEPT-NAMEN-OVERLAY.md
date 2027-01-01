@@ -118,7 +118,7 @@ Stand: umgesetzt und auf der Webseite. Claude hat entschieden; jede Entscheidung
 - Markiert wird im Browser beim Öffnen eines Abschnitts. Der Romantext selbst bleibt unverändert.
 - Nicht markiert: Überschriften, Wahlknöpfe, Würfelkästen, Tabellen, Chips.
 - Schalter „Aa“ im Kopf (statt Beschriftung „Namen“, damit der Titel am Handy Platz hat). Wird je Gerät gemerkt.
-- Chips öffnen dasselbe Overlay wie die Namen.
+- Kästen „Figuren in diesem Abschnitt“ und „Figuren zu diesem Akt“ erzeugt `tools/figuren.js` im Browser, in allen 10 Romanseiten, aus denselben Namen wie die Markierung. Gleiche runde Kreise, gleiches Ausweisbild wie im Overlay, ein Tipp öffnet das Overlay.
 
 ### Bilder
 - Kopfbild = `bilder/spielkarten/<name>-ausweis.webp`, beim Bauen auf 320 px verkleinert. Derzeit 3 (Mara Voss, Osshae, Orbit), sonst Initialen.

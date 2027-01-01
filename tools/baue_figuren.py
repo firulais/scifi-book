@@ -58,6 +58,7 @@ def versioniert(datei):
 
 
 def main():
+    (ROOT / "docs/assets/figuren.js").write_bytes((ROOT / "tools/figuren.js").read_bytes())
     figuren = list(buch())
     bilder = ausweisbilder(figuren)
     for k, seite in SEITEN.items():
