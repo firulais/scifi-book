@@ -2,6 +2,12 @@
 
 Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.md`.
 
+## 2027-01-01 (Claude)
+
+| Was | Wo | Commit |
+|---|---|---|
+| Konzept: Figurennamen im Roman antippen (Overlay mit Portrait), nur Konzept | KONZEPT-NAMEN-OVERLAY.md, AUFGABEN.md | dieser |
+
 ## 2026-12-31 (Claude)
 
 | Was | Wo | Commit |

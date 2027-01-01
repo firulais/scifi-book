@@ -1,6 +1,6 @@
 # Aufgaben
 
-Stand 2026-12-31.
+Stand 2027-01-01.
 
 ## Priorität 1
 
@@ -14,6 +14,7 @@ Stand 2026-12-31.
 
 ## Offen bei Rinaldo
 
+- [ ] Namen-Overlay im Roman: Konzept ansehen und entscheiden (`KONZEPT-NAMEN-OVERLAY.md`, NO-01 bis NO-06).
 - [ ] Bildprogramm testen: `tools/bildprogramm/build_bilder.bat` starten, 3 echte Bilder aus Band 3 abnehmen (ca. 39 Buzz). Offen: P-02, P-07, P-09, P-10, P-12 (Konzept Abschnitt 20).
 
 - [ ] Audio: wohin? (Empfehlung Cloudflare R2, `KONZEPT-REPO-PAGES-GROESSE.md` RG-03). Bis dahin nichts Großes mehr nach docs/.
