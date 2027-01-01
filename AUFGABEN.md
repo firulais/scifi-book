@@ -27,7 +27,7 @@ Stand 2027-01-01.
 
 ## Charakterkarten: Einsätze und Umfeld
 
-- [ ] Konzept ansehen, drei Fragen entscheiden, Umsetzung freigeben (`KONZEPT-CHARAKTERKARTEN-UMFELD.md`, CK-01 bis CK-10).
+- [ ] Fragen entschieden (01.01.). Umsetzung freigeben (`KONZEPT-CHARAKTERKARTEN-UMFELD.md`, CK-01 bis CK-10).
 
 ## Offen bei Rinaldo
 

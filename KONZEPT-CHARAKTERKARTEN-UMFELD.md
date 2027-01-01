@@ -91,8 +91,8 @@ Auftretens, Änderungen späterer Bände sind zugeklappt („Ab Band 3, verrät 
 
 Reihenfolge: CK-01 und CK-02 zuerst, sie brauchen keine neuen Texte.
 
-## 8. Offen bei Rinaldo (mit Vorschlag)
+## 8. Entschieden (Rinaldo 2027-01-01)
 
-1. Übersicht als eigene Seite oder Teil von `charaktere.html`? Vorschlag: eigene Seite.
-2. Spoiler wie in Abschnitt 6? Vorschlag: ja.
-3. „Kommt vor in“ auch mit den Romanabschnitten einzeln? Vorschlag: nein, nur der Band.
+1. Die Übersicht der Hierarchien wird eine eigene Seite.
+2. Spätere Wendungen sind zugeklappt, mit Spoilerwarnung (wie Abschnitt 6).
+3. Bei den Romanen steht nur der Band, keine einzelnen Abschnitte.
