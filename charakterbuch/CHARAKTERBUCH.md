@@ -8355,6 +8355,18 @@ Shohei Iwatas Frau. Sie gibt Wasser, ohne eine Liste zu führen.
 
 **Prompt-Profil:** Siedlerin auf Shinju, Arbeitskleidung, Wasserwagen und Brunnen, ruhiger Blick, Wüstenlicht, Tafel der Genannten im Hintergrund.
 
+![Referenzbild Akiko Iwata](../bilder/referenz/sheet-179.webp)
+
+*Referenzbild: Akiko Iwata*
+
+![Stimmungsbild Akiko Iwata](../bilder/stimmung/sheet-179.webp)
+
+*Stimmungsbild: Akiko Iwata*
+
+![Freizeit-Stimmungsbild Akiko Iwata](../bilder/freizeit/sheet-179-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Akiko Iwata*
+
 ## 180. Sora Iwata
 
 **Shinju · Kind, Enkel der Iwatas**
@@ -8384,6 +8396,18 @@ Ein Kind, das gerade Buchstaben lernt.
 **Spielkarte-Hinweis:** Keine Kampfkarte. Kind: nie Ziel, nie Schild, keine Punkte fürs In-Sicherheit-Bringen.
 
 **Prompt-Profil:** Kind auf Shinju bei seiner Großmutter am Brunnen, Tafel mit Namen im Hintergrund, warmes Wüstenlicht, sparsam und ohne Pose.
+
+![Referenzbild Sora Iwata](../bilder/referenz/sheet-180.webp)
+
+*Referenzbild: Sora Iwata*
+
+![Stimmungsbild Sora Iwata](../bilder/stimmung/sheet-180.webp)
+
+*Stimmungsbild: Sora Iwata*
+
+![Freizeit-Stimmungsbild Sora Iwata](../bilder/freizeit/sheet-180-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Sora Iwata*
 
 ## 181. Goro
 
@@ -8415,6 +8439,18 @@ Er wohnt neben den Iwatas und spielt Go, ein altes Brettspiel.
 
 **Prompt-Profil:** Älterer Siedler auf Shinju, Go-Brett unterm Arm, Brunnen und Zaun, Wüstenlicht, Blick zur Seite.
 
+![Referenzbild Goro](../bilder/referenz/sheet-181.webp)
+
+*Referenzbild: Goro*
+
+![Stimmungsbild Goro](../bilder/stimmung/sheet-181.webp)
+
+*Stimmungsbild: Goro*
+
+![Freizeit-Stimmungsbild Goro](../bilder/freizeit/sheet-181-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Goro*
+
 ## 182. Aiko Serizawa
 
 **JSA/Shindenbutai · Sturmsoldatin**
@@ -8444,6 +8480,18 @@ Eine Kameradin von Yuna Kisaragi. Ihr Name steht auf einer Gedenktafel.
 **Spielkarte-Hinweis:** Keine Karte. Gedenkliste: Name laut vorlesen, nie Ziel, keine Punkte.
 
 **Prompt-Profil:** Kein Porträt als Lebende; nur Namensschild und Tafel der Genannten im Wüstenlicht, Raiden-Farben am Rand.
+
+![Referenzbild Aiko Serizawa](../bilder/referenz/sheet-182.webp)
+
+*Referenzbild: Aiko Serizawa*
+
+![Stimmungsbild Aiko Serizawa](../bilder/stimmung/sheet-182.webp)
+
+*Stimmungsbild: Aiko Serizawa*
+
+![Freizeit-Stimmungsbild Aiko Serizawa](../bilder/freizeit/sheet-182-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Aiko Serizawa*
 
 ## 183. Jiro Takamine
 
@@ -8475,6 +8523,18 @@ Ein alter Soldat, der zum Veteranenlager auf Shinju gehört.
 
 **Prompt-Profil:** Kein Porträt als Lebender; Veteranenlager bei Nacht, Lagerfeuer, gefaltete Decke, Name auf der Tafel.
 
+![Referenzbild Jiro Takamine](../bilder/referenz/sheet-183.webp)
+
+*Referenzbild: Jiro Takamine*
+
+![Stimmungsbild Jiro Takamine](../bilder/stimmung/sheet-183.webp)
+
+*Stimmungsbild: Jiro Takamine*
+
+![Freizeit-Stimmungsbild Jiro Takamine](../bilder/freizeit/sheet-183-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Jiro Takamine*
+
 ## 184. Genji Arai
 
 **JSA/Shindenbutai · Soldat**
@@ -8504,6 +8564,18 @@ Daichi Moris früherer Kamerad. Mori putzt noch immer seine Stiefel.
 **Spielkarte-Hinweis:** Keine Karte. Gedenkliste: Name laut vorlesen, nie Ziel, keine Punkte.
 
 **Prompt-Profil:** Kein Porträt als Lebender; Grabstein hinter Shinju-Stadt, Sand, Brief in Rins Hand, geputzte Stiefel daneben.
+
+![Referenzbild Genji Arai](../bilder/referenz/sheet-184.webp)
+
+*Referenzbild: Genji Arai*
+
+![Stimmungsbild Genji Arai](../bilder/stimmung/sheet-184.webp)
+
+*Stimmungsbild: Genji Arai*
+
+![Freizeit-Stimmungsbild Genji Arai](../bilder/freizeit/sheet-184-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Genji Arai*
 
 ## 185. Haru Ishida
 
@@ -8535,6 +8607,18 @@ Daichi Moris früherer Kamerad. Mori putzt noch immer seine Stiefel.
 
 **Prompt-Profil:** 23, Senku-Fahrer am Wassertransporter, Amulett unter dem Stoff, Hand am Motor, Wüstenmorgen.
 
+![Referenzbild Haru Ishida](../bilder/referenz/sheet-185.webp)
+
+*Referenzbild: Haru Ishida*
+
+![Stimmungsbild Haru Ishida](../bilder/stimmung/sheet-185.webp)
+
+*Stimmungsbild: Haru Ishida*
+
+![Freizeit-Stimmungsbild Haru Ishida](../bilder/freizeit/sheet-185-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Haru Ishida*
+
 ## 186. Kenji Aoyama
 
 **JSA/Shindenbutai · junger Soldat**
@@ -8564,6 +8648,18 @@ Daichi Moris früherer Kamerad. Mori putzt noch immer seine Stiefel.
 **Spielkarte-Hinweis:** Benannte Verstärkung der Shindenbutai (Senku), keine Kernfigur der Listen.
 
 **Prompt-Profil:** 19, junger Senku mit Schaufel und Planke, Sand im Radkasten, Tuch um einen Finger, Wüstenlicht.
+
+![Referenzbild Kenji Aoyama](../bilder/referenz/sheet-186.webp)
+
+*Referenzbild: Kenji Aoyama*
+
+![Stimmungsbild Kenji Aoyama](../bilder/stimmung/sheet-186.webp)
+
+*Stimmungsbild: Kenji Aoyama*
+
+![Freizeit-Stimmungsbild Kenji Aoyama](../bilder/freizeit/sheet-186-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Kenji Aoyama*
 
 ## 187. Marta Brenner
 
@@ -8595,6 +8691,18 @@ Sie trägt ihre Tasche selbst: Brot, ein Tuch, ein Foto und ein Löffel sind ihr
 
 **Prompt-Profil:** Ältere Siedlerin im Amami-Tal, eigene Tasche fest in der Hand, Becher am Brunnen, Enkel in der Nähe, Wüstenlicht.
 
+![Referenzbild Marta Brenner](../bilder/referenz/sheet-187.webp)
+
+*Referenzbild: Marta Brenner*
+
+![Stimmungsbild Marta Brenner](../bilder/stimmung/sheet-187.webp)
+
+*Stimmungsbild: Marta Brenner*
+
+![Freizeit-Stimmungsbild Marta Brenner](../bilder/freizeit/sheet-187-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Marta Brenner*
+
 ## 188. Emre
 
 **Shinju · krankes Kind**
@@ -8624,6 +8732,18 @@ Ein krankes Kind, um das sich die Ärztin kümmert.
 **Spielkarte-Hinweis:** Keine Kampfkarte. Kind: nie Ziel, nie Schild, keine Punkte; CASEVAC nur als Mensch mit Namen, nie als Zielbedingung.
 
 **Prompt-Profil:** Krankes Kind bei seiner Mutter am Sanitätswagen, Hanas Hand am Puls, Wasserbecher, sparsam und ohne Pose.
+
+![Referenzbild Emre](../bilder/referenz/sheet-188.webp)
+
+*Referenzbild: Emre*
+
+![Stimmungsbild Emre](../bilder/stimmung/sheet-188.webp)
+
+*Stimmungsbild: Emre*
+
+![Freizeit-Stimmungsbild Emre](../bilder/freizeit/sheet-188-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Emre*
 
 ## 189. Satoshi Endo
 
@@ -8655,6 +8775,18 @@ Er wartet Anlagen auf Shinju und geht an der Wache vorbei, ohne zu grüßen.
 
 **Prompt-Profil:** Wartungstechniker auf Shinju, Wasserrechnungen und Funkgerät in der Hand, Wartungswagen ohne Kennung, Wüstenlicht.
 
+![Referenzbild Satoshi Endo](../bilder/referenz/sheet-189.webp)
+
+*Referenzbild: Satoshi Endo*
+
+![Stimmungsbild Satoshi Endo](../bilder/stimmung/sheet-189.webp)
+
+*Stimmungsbild: Satoshi Endo*
+
+![Freizeit-Stimmungsbild Satoshi Endo](../bilder/freizeit/sheet-189-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Satoshi Endo*
+
 ## 190. Viktor Orlov
 
 **Söldner · Söldner**
@@ -8685,6 +8817,18 @@ Ein Mann, der für Geld Aufträge ausführt.
 
 **Prompt-Profil:** Söldner am falschen Konvoi mit JSA-Markierungen, Kamera im Hintergrund, Amami-Tal, Staub und hartes Licht.
 
+![Referenzbild Viktor Orlov](../bilder/referenz/sheet-190.webp)
+
+*Referenzbild: Viktor Orlov*
+
+![Stimmungsbild Viktor Orlov](../bilder/stimmung/sheet-190.webp)
+
+*Stimmungsbild: Viktor Orlov*
+
+![Freizeit-Stimmungsbild Viktor Orlov](../bilder/freizeit/sheet-190-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Viktor Orlov*
+
 ## 191. Silas Vane
 
 **Auftraggeber im Schatten · Auftraggeber**
@@ -8712,6 +8856,18 @@ Ein Mann, der lieber im Schatten bleibt und andere bezahlt.
 **Spielkarte-Hinweis:** Keine Karte, keine Figur auf dem Tisch: Stimme, Zahlung und Spur. Nie Ziel, keine Punkte.
 
 **Prompt-Profil:** Kein Porträt; Zahlungsdaten auf Papier, leeres Funkgerät, Staub über dem Amami-Tal.
+
+![Referenzbild Silas Vane](../bilder/referenz/sheet-191.webp)
+
+*Referenzbild: Silas Vane*
+
+![Stimmungsbild Silas Vane](../bilder/stimmung/sheet-191.webp)
+
+*Stimmungsbild: Silas Vane*
+
+![Freizeit-Stimmungsbild Silas Vane](../bilder/freizeit/sheet-191-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Silas Vane*
 
 ## 192. Nina
 
@@ -8743,6 +8899,18 @@ Tochter von Lucia Ferrer und Bruno Salas, lebt an Bord. Ihr Vater flicht ihr die
 
 **Prompt-Profil:** Elfjähriges Mädchen in der Messe der *La Vuelta* bei Lucia und Bruno, warmes Schiffslicht, sparsam und ohne Pose.
 
+![Referenzbild Nina](../bilder/referenz/sheet-192.webp)
+
+*Referenzbild: Nina*
+
+![Stimmungsbild Nina](../bilder/stimmung/sheet-192.webp)
+
+*Stimmungsbild: Nina*
+
+![Freizeit-Stimmungsbild Nina](../bilder/freizeit/sheet-192-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Nina*
+
 ## 193. Alba
 
 **Nomads · Kind, zehn Jahre**
@@ -8772,6 +8940,18 @@ Tochter von Carmen Ruiz, lebt an Bord. Sie flicht ihrer Mutter gern die Haare.
 **Spielkarte-Hinweis:** Keine Kampfkarte. Kind: nie Ziel, nie Schild, keine Punkte fürs In-Sicherheit-Bringen.
 
 **Prompt-Profil:** Zehnjähriges Mädchen bei Carmen Ruiz in der Werkstatt der *La Vuelta*, Rüstung daneben, warmes Schiffslicht, sparsam und ohne Pose.
+
+![Referenzbild Alba](../bilder/referenz/sheet-193.webp)
+
+*Referenzbild: Alba*
+
+![Stimmungsbild Alba](../bilder/stimmung/sheet-193.webp)
+
+*Stimmungsbild: Alba*
+
+![Freizeit-Stimmungsbild Alba](../bilder/freizeit/sheet-193-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Alba*
 
 ## 194. Sandro Vey
 
@@ -8803,6 +8983,18 @@ Er hat auf dem Schiff gearbeitet und wurde entlassen. Er ist nicht mehr an Bord.
 
 **Prompt-Profil:** Kein Porträt an Bord; Wartungsschacht über einer Schiffsküche, Wanze, Werkzeugspuren, kaltes Licht.
 
+![Referenzbild Sandro Vey](../bilder/referenz/sheet-194.webp)
+
+*Referenzbild: Sandro Vey*
+
+![Stimmungsbild Sandro Vey](../bilder/stimmung/sheet-194.webp)
+
+*Stimmungsbild: Sandro Vey*
+
+![Freizeit-Stimmungsbild Sandro Vey](../bilder/freizeit/sheet-194-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Sandro Vey*
+
 ## 195. Frau Alvarez
 
 **Nomads · Mutter von Zwillingen**
@@ -8832,6 +9024,18 @@ Sie lebt mit ihren Kindern an Bord des Schiffs.
 **Spielkarte-Hinweis:** Zivil-Karte, keine Kampfwerte, nie Ziel, nie Schild, keine Punkte. „Was kann ich jetzt tun?“: Tür öffnen / Wahrheit sagen / Zwillinge bei sich behalten.
 
 **Prompt-Profil:** Mutter mit Zwillingen in Sektion C der *La Vuelta*, Türrahmen, ruhiger Blick, warmes Schiffslicht.
+
+![Referenzbild Frau Alvarez](../bilder/referenz/sheet-195.webp)
+
+*Referenzbild: Frau Alvarez*
+
+![Stimmungsbild Frau Alvarez](../bilder/stimmung/sheet-195.webp)
+
+*Stimmungsbild: Frau Alvarez*
+
+![Freizeit-Stimmungsbild Frau Alvarez](../bilder/freizeit/sheet-195-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Frau Alvarez*
 
 ## 196. Funmi Okafor
 
@@ -8863,6 +9067,18 @@ Nadia Okafor denkt oft an sie.
 
 **Prompt-Profil:** Kein Porträt als Lebende; Cube-Lager, Sprachnachricht auf einem Comlog, Nadias Hand daneben, kaltes Licht.
 
+![Referenzbild Funmi Okafor](../bilder/referenz/sheet-196.webp)
+
+*Referenzbild: Funmi Okafor*
+
+![Stimmungsbild Funmi Okafor](../bilder/stimmung/sheet-196.webp)
+
+*Stimmungsbild: Funmi Okafor*
+
+![Freizeit-Stimmungsbild Funmi Okafor](../bilder/freizeit/sheet-196-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Funmi Okafor*
+
 ## 197. Pavel Orlov
 
 **Gefallen · Vater einer Tochter**
@@ -8892,6 +9108,18 @@ Ein Mann, an den Anselm Vogt oft denkt.
 **Spielkarte-Hinweis:** Keine Karte. Gedenkliste: Name laut vorlesen, nie Ziel, keine Punkte.
 
 **Prompt-Profil:** Kein Porträt als Lebender; Kapelle der *La Vuelta*, Kerzen, Mk12 gesenkt daneben, stilles Licht.
+
+![Referenzbild Pavel Orlov](../bilder/referenz/sheet-197.webp)
+
+*Referenzbild: Pavel Orlov*
+
+![Stimmungsbild Pavel Orlov](../bilder/stimmung/sheet-197.webp)
+
+*Stimmungsbild: Pavel Orlov*
+
+![Freizeit-Stimmungsbild Pavel Orlov](../bilder/freizeit/sheet-197-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Pavel Orlov*
 
 ## 198. Die Juristin
 
@@ -8923,6 +9151,18 @@ Sie gehört zu einem Team, das das Schiff überprüft. Für sie ist alles zuerst
 
 **Prompt-Profil:** Juristin mit Mappe in einer Schiffsmesse, Familien an Tischen, Liste zwischen Suppe und Kerze, kaltes Audit-Licht gegen warmes Schiffslicht.
 
+![Referenzbild Die Juristin](../bilder/referenz/sheet-198.webp)
+
+*Referenzbild: Die Juristin*
+
+![Stimmungsbild Die Juristin](../bilder/stimmung/sheet-198.webp)
+
+*Stimmungsbild: Die Juristin*
+
+![Freizeit-Stimmungsbild Die Juristin](../bilder/freizeit/sheet-198-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Die Juristin*
+
 ## 199. Jonas Reber
 
 **Tunguska-Audit-Team · Sicherheitsmann**
@@ -8952,6 +9192,18 @@ Er gehört zum Prüfteam. Er sucht einen Gerichtssaal und findet eine Küche vol
 **Spielkarte-Hinweis:** Auto-Player-Karte, keine Listenfigur. „Was kann ich jetzt tun?“ (Auto-Player): Tür halten / Berechtigung zeigen / nicht schießen, solange kein Schuss gefallen ist.
 
 **Prompt-Profil:** Audit-Sicherheitsmann an der Messetür der *La Vuelta*, Berechtigung in der Hand, Familien an Tischen dahinter, Schiffslicht.
+
+![Referenzbild Jonas Reber](../bilder/referenz/sheet-199.webp)
+
+*Referenzbild: Jonas Reber*
+
+![Stimmungsbild Jonas Reber](../bilder/stimmung/sheet-199.webp)
+
+*Stimmungsbild: Jonas Reber*
+
+![Freizeit-Stimmungsbild Jonas Reber](../bilder/freizeit/sheet-199-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Jonas Reber*
 
 ## 200. Piotr Lan
 
@@ -8983,6 +9235,18 @@ Er gehört zum Prüfteam und trägt ein Suchgerät. Seine Vollmacht hält er fes
 
 **Prompt-Profil:** Audit-Techniker mit Scanner an der Andockschleuse der *La Vuelta*, Berechtigung in der anderen Hand, Schiffslicht.
 
+![Referenzbild Piotr Lan](../bilder/referenz/sheet-200.webp)
+
+*Referenzbild: Piotr Lan*
+
+![Stimmungsbild Piotr Lan](../bilder/stimmung/sheet-200.webp)
+
+*Stimmungsbild: Piotr Lan*
+
+![Freizeit-Stimmungsbild Piotr Lan](../bilder/freizeit/sheet-200-freizeit.webp)
+
+*Freizeit-Stimmungsbild: Piotr Lan*
+
 ## 201. S. Marek
 
 **Tunguska-Audit-Team · Scharfschütze**
@@ -9013,6 +9277,17 @@ Er gehört zum Prüfteam. Seinen Vornamen kennt niemand.
 
 **Prompt-Profil:** Audit-Scharfschütze auf dem Wartungssteg der *La Vuelta*, Gewehr gesenkt, Korridor und Kapelle darunter, kaltes Licht.
 
+![Referenzbild S. Marek](../bilder/referenz/sheet-201.webp)
+
+*Referenzbild: S. Marek*
+
+![Stimmungsbild S. Marek](../bilder/stimmung/sheet-201.webp)
+
+*Stimmungsbild: S. Marek*
+
+![Freizeit-Stimmungsbild S. Marek](../bilder/freizeit/sheet-201-freizeit.webp)
+
+*Freizeit-Stimmungsbild: S. Marek*
 
 ## Zeitlinie
 
