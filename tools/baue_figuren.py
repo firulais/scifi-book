@@ -90,11 +90,97 @@ def figurenliste(bilder):
     return n
 
 
+TEAMS = {"Gaeste": "Gäste", "Liste": "Die Liste"}
+
+
+def kern(name):
+    name = re.sub(r" ?[„\"][^“\"]+[“\"]", "", name.split(",")[0].split(" (")[0])
+    return " ".join(w for w in name.split() if w not in TITEL)
+
+
+def einsaetze(figuren):
+    """Nr -> {(Band, Mission, Team): [Rolle, Punktgrößen]} aus den Army-Listen; dazu unbekannte Namen."""
+    nach_name = {kern(name): nr for nr, name, *_ in figuren}
+    listen = []  # (band, mission, team, punkte, nr, rolle)
+    for x in json.loads((ROOT / "charakter-sheets/slot-zuordnung.json").read_text(encoding="utf-8")):
+        listen += [(x["band"], x["mission"], x["team"], x["punkte"], m["nr"], m["rolle"]) for m in x["mitglieder"]]
+    unbekannt = set()
+    for band in (4, 5):
+        daten = json.loads((ROOT / f"band{band}/LISTEN.json").read_text(encoding="utf-8"))
+        for x in daten["listen"]:
+            for rolle in x["figuren_rollen"]:
+                if rolle.startswith("Verstärkung"):
+                    continue
+                nr = nach_name.get(kern(rolle))
+                if nr is None:
+                    unbekannt.add(rolle)
+                else:
+                    listen.append((band, x["mission"], x["team"], x["punkte_limit"], nr, rolle))
+    ergebnis = {}
+    for band, mission, team, punkte, nr, rolle in listen:
+        klammer = re.search(r"\(([^()]*)\)\s*$", rolle)
+        if klammer and not rolle.startswith("Verstärkung"):
+            rolle = klammer[1]
+        eintrag = ergebnis.setdefault(nr, {}).setdefault((band, mission, team), [rolle, set()])
+        eintrag[1].add(punkte)
+    return ergebnis, sorted(unbekannt)
+
+
+def missionsseite(band):
+    return "missionen.html" if band == 1 else f"missionen{band}.html"
+
+
+def kommt_vor_in(figuren):
+    """charaktere.html: je Karte die Missionen (mit Link) und die Romanbände."""
+    titel = {}
+    for band in range(1, 6):
+        s = (ROOT / "docs" / missionsseite(band)).read_text(encoding="utf-8")
+        for nr, t in re.findall(r'id="mission-(\d)"[^>]*><summary>Mission \d — ([^<]+)', s):
+            titel[band, int(nr)] = t.strip()
+    missionen, unbekannt = einsaetze(figuren)
+    if unbekannt:
+        print("Listen: kein Charakterbuch-Eintrag für", ", ".join(unbekannt))
+    rufe = {nr: ruf for nr, _, _, _, ruf in figuren}
+    p = ROOT / "docs/charaktere.html"
+    seite = p.read_text(encoding="utf-8")
+    if "Kommt vor in" in seite:
+        return 0
+    teile = re.split(r'(?=<details class="klapp[^"]*" id="figur-\d+")', seite)
+    for i, teil in enumerate(teile[1:], 1):
+        nr = int(re.search(r'id="figur-(\d+)"', teil)[1])
+        gruppen = {}
+        for (band, mission, team), (rolle, punkte) in sorted(missionen.get(nr, {}).items()):
+            assert (band, mission) in titel, f"Band {band} Mission {mission} fehlt auf der Missionsseite"
+            nur = f" · nur {min(punkte)} Punkte" if len(punkte) == 1 else ""
+            gruppen.setdefault((band, team, rolle), []).append(
+                f'<li><a href="{missionsseite(band)}#mission-{mission}">{mission}. {titel[band, mission]}</a>{nur}</li>')
+        anzahl = len({k[:2] for k in missionen.get(nr, {})})
+        inhalt = "".join(
+            f'<p><strong>Band {band}</strong> · {TEAMS.get(team, team)} · {html.escape(rolle)}</p><ul>{"".join(z)}</ul>'
+            for (band, team, rolle), z in gruppen.items()) or "<p>In keiner Army-Liste.</p>"
+        baende = {}
+        for _, seiten in rufe.get(nr, []):
+            for k in sorted(seiten):
+                baende.setdefault(k[0], k)
+        if baende:
+            inhalt += "<p>Im Roman: " + ", ".join(
+                f'<a href="{SEITEN[k]}.html">Band {b}</a>' for b, k in sorted(baende.items())) + "</p>"
+        zahl = f" ({anzahl} {'Mission' if anzahl == 1 else 'Missionen'})" if anzahl else ""
+        block = (f'<details class="klapp "><summary>Kommt vor in{zahl}</summary>'
+                 f'<div class="klapp-inhalt">{inhalt}</div></details>')
+        stelle = teil.find('<details class="klapp "><summary>')
+        assert stelle > 0, f"Figur {nr}: keine Unterabschnitte"
+        teile[i] = teil[:stelle] + block + teil[stelle:]
+    p.write_text("".join(teile), encoding="utf-8")
+    return len(teile) - 1
+
+
 def main():
     (ROOT / "docs/assets/figuren.js").write_bytes((ROOT / "tools/figuren.js").read_bytes())
     figuren = list(buch())
     bilder = ausweisbilder(figuren)
     print(f"Figurenliste: {figurenliste(bilder)} Kreise")
+    print(f"Kommt vor in: {kommt_vor_in(figuren)} Karten")
     for k, seite in SEITEN.items():
         p = ROOT / f"docs/{seite}.html"
         s = p.read_text(encoding="utf-8")
