@@ -35,3 +35,15 @@ Das Programm rechnet deshalb nach N5.3. Für v1: `SPRUNG_V1 = True` in `neue_kar
 Hacking-Programme, Fireteams, Command Tokens, Legen von Minen und alle übrigen
 Fähigkeiten: Sie stehen nur mit Namen auf „Was kann ich noch?“. Die anderen Regeln
 wurden nicht gegen N5.3 verglichen.
+
+## Stand N5.3 (01.01.2027)
+
+Alle Kartenregeln wurden mit dem offiziellen Wiki (infinitythewiki.com, Stand N5.3) abgeglichen. Bei Abweichungen gilt das Wiki, auch wenn oben eine Seite aus dem PDF v1 steht. Neu berücksichtigt: X Visor (Reichweiten-Abzüge), Martial Arts im Nahkampf, Super-Jump als lange Aktion (MOV + 4″), Stealth beim vorsichtigen Bewegen, Reset gegen IMM-B.
+
+Eigene Karten (`tools/karten/faehigkeiten.py`), jeweils gleichnamige Wiki-Seite:
+
+- Hacken: Quantronic_Combat_(Hacking), Hacking_Device, Hacking_Programs_Chart, Firewall, Repeater, je Programm eine Seite.
+- Fireteam: Fireteams:_Basic_Rules, Fireteam_Integrity, Fireteam_Bonuses, Fireteams_in_the_Active_Turn, Fireteams_in_the_Reactive_Turn. Wer mit wem: Fireteam-Tabelle aus den Army-Daten.
+- Fähigkeiten und Ausrüstung: die Seite mit dem englischen Namen, der auf der Karte steht.
+
+Keine eigene Karte: Waffen ohne Schusswerte (Minen, D-Charges, Nanopulser und ähnliche).

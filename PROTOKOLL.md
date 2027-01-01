@@ -161,3 +161,10 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 - `neue_karte.py` wählt die Detailkarten aus den Army-Daten nach dem Regelbuch N5 (`tools/karten/REGELN.md` mit Seitenzahlen). Springen und Klettern nach N5.3 statt PDF v1 (Begründung dort).
 - Alle 110 Karten unter Linux erzeugt, keine läuft über. Windows und DeepSeek nicht getestet.
+
+## 2027-01-01 Claude: Karten nach N5.3, neue Detailkarten
+
+- Regeln mit dem offiziellen Wiki (N5.3) abgeglichen. Korrigiert: X Visor, Martial Arts, Super-Jump lang, Stealth, Reset gegen IMM-B.
+- Neu: `tools/karten/faehigkeiten.py` mit eigenen Karten für Hackerprogramme, Fireteams, Fähigkeiten und Ausrüstung.
+- 110 Figuren unter Linux erzeugt; keine Karte und keine Detailseite läuft über. Windows und DeepSeek nicht getestet.
+- Fehler behoben: Bei Othae, Thaevis, Ithunor und Othun zeigte der Generator die Keim-Werte; jetzt die ausgewachsene Form.

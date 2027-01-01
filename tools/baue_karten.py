@@ -208,7 +208,7 @@ mark{font-size:8pt;font-weight:800;border:.3mm solid #0c2233;border-radius:1mm;p
 .m p{margin:.6mm 0}.m ul,.m ol{padding-left:5mm}.m table{width:100%;border-collapse:collapse;margin:.8mm 0;font-size:11pt}.m th{background:#0c2233;color:#fff;text-align:left;padding:.6mm 1.5mm;font-size:9pt;text-transform:uppercase}.m td{border-bottom:.3mm solid #c5d2dc;padding:.6mm 1.5mm}.m tr:nth-child(even) td{background:#eef3f7}
 .back{display:block;text-align:right;font-size:8pt;color:#64727f;text-decoration:none;margin-top:1mm}
 #menu header{min-height:0;padding:2.5mm 4mm}#menu h2{color:#fff;font-size:10pt;text-transform:uppercase;letter-spacing:1.5pt;padding:.6mm 3mm;margin:1.5mm 0 .3mm}
-#menu a{display:flex;align-items:center;gap:2.5mm;text-decoration:none;color:#0f1b26;padding:.45mm 1.5mm;border-bottom:.3mm solid #c5d2dc;font-size:11pt;line-height:1.05}#menu a span{flex:1}#menu a small{color:#64727f;margin-left:2mm;font-size:8pt}#menu a b{font-size:12.5pt;color:var(--c);width:7mm;text-align:right}'''
+#menu h2{break-after:avoid}#menu a{break-inside:avoid;display:flex;align-items:center;gap:2.5mm;text-decoration:none;color:#0f1b26;padding:.45mm 1.5mm;border-bottom:.3mm solid #c5d2dc;font-size:11pt;line-height:1.05}#menu a span{flex:1}#menu a small{color:#64727f;margin-left:2mm;font-size:8pt}#menu a b{font-size:12.5pt;color:var(--c);width:7mm;text-align:right}'''
 BILDSCHIRM = '''@media screen{body{width:148mm;margin:0 auto;padding:2mm 0}html{background:#2b3742}
 section{margin:0 0 4mm}.m{background:#fff;padding:4mm}
 .leiste{display:flex;gap:2mm;margin:0 0 3mm}.leiste a{flex:1;background:#0c2233;color:#fff;text-align:center;text-decoration:none;font-weight:700;padding:3mm 0;font-size:11pt}}

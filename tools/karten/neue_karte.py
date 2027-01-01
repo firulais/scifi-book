@@ -24,6 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools/army"))
 from baue_listen import decode_list, fraktion, metadata  # noqa: E402
+sys.path.insert(0, str(ROOT / "tools/karten"))
+import faehigkeiten  # noqa: E402
 
 ZIEL = ROOT / "charakterbuch/karten"
 BILDER = ROOT / "bilder/spielkarten"
@@ -73,6 +75,11 @@ def daten(fid, wahl):
     pg = next(p for p in unit["profileGroups"] if p["id"] == wahl["profileGroup"])
     opt = next(o for o in pg["options"] if o["id"] == wahl["option"])
     prof = pg["profiles"][0]
+    if len(pg["profiles"]) > 1 and prof["move"][0] < 0:  # Keim zuerst: die Karte zeigt die ausgewachsene Form
+        keim, form = prof, pg["profiles"][1]
+        skill_namen = {x["id"]: x["name"] for x in meta["skills"]}
+        mit = [e for e in keim.get("skills") or [] if skill_namen.get(e["id"]) == "Transmutation"]
+        prof = {**form, "skills": (form.get("skills") or []) + mit}
     extra = {e["id"]: e for e in fac["filters"]["extras"]}
     typ = {t["id"]: t["name"] for t in fac["filters"].get("type", [])}
     klasse = {t["id"]: t["name"] for t in fac["filters"].get("category", [])}
@@ -108,7 +115,7 @@ def daten(fid, wahl):
     chartab = {c["id"]: c["name"] for c in fac["filters"].get("chars", [])}
     chars = {chartab.get(c) for c in prof.get("chars") or []}
     equip = namen("equip", "equips")
-    return {"armee": armee, "einheit": unit["name"].title(), "auswahl": opt["name"],
+    return {"fid": fid, "slug": unit.get("slug", ""), "armee": armee, "einheit": unit["name"].title(), "auswahl": opt["name"],
             "typ": typ.get(prof.get("type"), ""), "klasse": klasse.get(unit.get("category"), ""),
             "p": prof, "punkte": opt["points"], "swc": opt["swc"], "waffen": waffen,
             "skills": skills, "equip": equip, "roh": roh, "chars": chars,
@@ -127,7 +134,10 @@ def schuss(d, w):
     basis = d["p"]["wip"] if "BS Weapon (WIP)" in eig else d["p"]["ph"] if "BS Weapon (PH)" in eig else d["p"]["bs"]
     baender = sorted((v["max"], int(v["mod"])) for v in w["distance"].values() if v)
     out, von = [], 0
+    xvisor = any(n == "X Visor" for n, _ in d["equip"])
     for bis, mod in baender:
+        if xvisor:
+            mod = {-3: 0, -6: -3}.get(mod, mod)
         zahl = basis + mod
         if out and out[-1][2] == zahl:
             out[-1] = (out[-1][0], zoll(bis), zahl)
@@ -171,6 +181,8 @@ def regeln(d):
     erst = zoll(d["p"]["move"][0])
 
     def strecke(skill):
+        if skill == "Jump" and "Super-Jump" in sk:
+            skill = "Super-Jump" if d["roh"].get("Super-Jump") and any(a == "DISTANCE" for a, _ in d["roh"]["Super-Jump"]) else "Jump"
         bonus = [zoll(float(n)) for art, n in d["roh"].get(skill, []) if art == "DISTANCE"]
         if SPRUNG_V1:
             return bonus[0] if bonus else 6
@@ -189,7 +201,7 @@ def regeln(d):
         "vorsichtig": typ not in ("TAG", "REM") and not moto and not aerial,
         "klettern": not moto, "moto": moto,
         "sprung": strecke("Jump"), "kletter": strecke("Climb"),
-        "superjump": "Super-Jump" in sk, "kletterplus": "Climbing Plus" in sk,
+        "superjump": "Super-Jump" in sk, "sprung_lang": erst + 4, "kletterplus": "Climbing Plus" in sk,
         "deckung": "No Cover" not in sk, "deckung_mod": "No Cover" not in sk and "Limited Cover" not in sk,
         "ph": ausweich_ph, "dodge": ausweich_weit, "sk": sk,
         "hackbar": "Hackable" in d["chars"], "impetuous": "Impetuous" in d["chars"],
@@ -290,7 +302,9 @@ def karte(name, nr, d, t):
                 f"BS {p['bs']} | {WAFFENBILD.get(w['name'], '-')}")
 
     allgemein = [f"Kachel: dodge | Ausweichen | Dodge | violett | ≤{r['ph']} | dann {r['dodge']}″ weg | PH {p['ph']}"]
-    nahk = [f"Kachel: cc | Nahkampf | CC Attack | orange | ≤{p['cc']} | nur Base an Base | CC {p['cc']}"]
+    stufe = next((int(n[-1]) for n in sk if n.startswith("Martial Arts")), 0)
+    cc = p["cc"] + (3 if stufe > 1 else 0)
+    nahk = [f"Kachel: cc | Nahkampf | CC Attack | orange | ≤{cc} | nur Base an Base | CC {p['cc']}"]
     reset = [f"Kachel: reset | Reset | Reset | blau | ≤{p['wip']} | gegen Hacker | WIP {p['wip']}"]
     sehen = [f"Kachel: eye | Entdecken | Discover | blau | ≤{p['wip'] + 3} | bis 8″ | WIP {p['wip']}"]
     nichts = "Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -"
@@ -395,7 +409,7 @@ def karte(name, nr, d, t):
 ### Achtung
 - Passt die Weite nicht: {name} bleibt stehen.
 - Keine Deckung während dieses Befehls.""" + ("\n- Liegst du, stehst du durch den Sprung auf." if r["hinlegen"] else "")
-         + ("\n\n**Super-Jump:** Du darfst dabei auch schießen." if sj else ""))
+         + (f"\n\n**Super-Jump:** Kurz darfst du dabei auch schießen. Als lange Aktion springst du bis **{r['sprung_lang']}″**." if sj else ""))
     if r["klettern"]:
         kp = r["kletterplus"]
         teil("Ich bin dran", "Klettern", "Climb", "climb", "grün", f"{r['kletter']}″",
@@ -412,7 +426,7 @@ def karte(name, nr, d, t):
        "- An der Wand kannst du **nur weiterklettern** und nicht reagieren."))
     if r["vorsichtig"]:
         extra = ""
-        if r["hackbar"]:
+        if r["hackbar"] and "Stealth" not in sk:
             extra += "\n- Start und Ziel liegen in keinem Hacking-Bereich eines Feindes (du bist hackbar)."
         zk = "" if "Stealth" in sk else " und ihrer Kontrollzone (8″)"
         teil("Ich bin dran", "Vorsichtig bewegen", "Cautious Movement", "move", "blau", f"{erst}″",
@@ -420,7 +434,7 @@ def karte(name, nr, d, t):
 ### Darf ich?
 - **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker{zk}.{extra}
 - Du bist nicht markiert (Targeted).
-""" + ("\n**Stealth:** In deinem Zug stört die Kontrollzone der Feinde nicht." if "Stealth" in sk else "")
+""" + ("\n**Stealth:** Kontrollzonen und Hackbereiche der Feinde stören nicht." if "Stealth" in sk else "")
              + f"\n\n### Wirkung\nBis {erst}″ bewegen, und **niemand darf reagieren**.")
     for w in haupt:
         mm = "Marksmanship" in sk
@@ -442,7 +456,7 @@ def karte(name, nr, d, t):
 - Je Treffer rettet das Ziel: W20 **{rettet(w)}**, in Deckung +3.{besonders}""")
     if sperr:
         zeilen = "\n".join(f"| {von} | **{w}** | {w if 'Marksmanship' in sk else w - 3} |"
-                             for von, w in (("bis 16″", p["bs"]), ("16–24″", p["bs"] - 3)))
+                             for von, w in (("bis 16″", p["bs"]), ("16–24″", p["bs"] - (0 if any(n == "X Visor" for n, _ in d["equip"]) else 3))))
         teil("Ich bin dran", "Unterdrückungsfeuer", "Suppressive Fire", "supp", "rot", f"≤{p['bs']}",
              "lang · dann 3 Würfel", "Ich will einen Weg sperren", f"BS:{p['bs']}", "LANG", text=f"""
 ### So geht's
@@ -459,19 +473,20 @@ Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 ### Wann ist es vorbei?
 - Du gibst {name} wieder einen Befehl oder reagierst anders.
 - Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.""")
+    xv = any(n == "X Visor" for n, _ in d["equip"])
     teil("Ich bin dran", "Entdecken", "Discover", "eye", "blau", f"≤{p['wip'] + 3}", "kurz · WIP-Wurf",
          "Da ist ein getarnter Marker", f"WIP:{p['wip']}", "KURZ", text=f"""
 | Entfernung | Marker offen | Marker in Deckung |
 |---|---|---|
 | bis 8″ | **{p['wip'] + 3}** | **{p['wip']}** |
 | 8–32″ | **{p['wip']}** | **{p['wip'] - 3}** |
-| 32–48″ | **{p['wip'] - 3}** | **{p['wip'] - 6}** |
-| 48–96″ | **{p['wip'] - 6}** | **{p['wip'] - 9}** |""")
-    teil("Ich bin dran", "Nahkampf", "CC Attack", "cc", "orange", f"≤{p['cc']}", "kurz · 1 Würfel",
+| 32–48″ | **{p['wip'] + (0 if xv else -3)}** | **{p['wip'] + (-3 if xv else -6)}** |
+| 48–96″ | **{p['wip'] + (-3 if xv else -6)}** | **{p['wip'] + (-6 if xv else -9)}** |""")
+    teil("Ich bin dran", "Nahkampf", "CC Attack", "cc", "orange", f"≤{cc}", "kurz · 1 Würfel",
          "Ich stehe direkt am Feind", f"CC:{p['cc']}", "KURZ", text=f"""
 ### So geht's
 1. Die Bases **berühren** sich.
-2. W20 ≤ **{p['cc']}** ist ein Treffer.
+2. W20 ≤ **{cc}** ist ein Treffer.{" Dein Gegner hat −3 (Martial Arts)." if stufe else ""}
 {f"3. Das Ziel rettet: W20 **{rettet(nah)}** ({nah['name']})." if nah else ""}""")
     if "Doctor" in sk:
         teil("Ich bin dran", "Arzt", "Doctor", "shield", "grün", f"≤{p['wip']}", "kurz · WIP-Wurf",
@@ -542,7 +557,7 @@ Eine Reaktion pro feindlichem Befehl. Wer sie nicht ansagt, verliert sie.""")
          "WIP-Wurf", "Hacker oder ein Freund in Gefahr", f"WIP:{p['wip']}", "KURZ", text=f"""
 ### Reset: W20 ≤ {p['wip']}
 - Gegen Hacker-Angriffe und gelenkte Schüsse. Du bist {"**hackbar**" if r["hackbar"] else "nicht hackbar"}.
-- Damit wirst du auch eine **Markierung** los (dann Zahl {p['wip'] - 3}).
+- Damit wirst du auch eine **Markierung** los (Zahl {p['wip'] - 3}) oder ein **Festsetzen** IMM-B (Zahl {p['wip'] - 3}).
 
 ### Kameraden warnen (Look Out!)
 - Du siehst den Feind.
@@ -612,6 +627,13 @@ Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
 ### Wenn du fällst
 - Im nächsten Zug sind alle Figuren **irregulär**: kein gemeinsamer Befehlstopf.
 - Am Ende dieses Zuges bestimmst du einen neuen Lieutenant.""")
+    sktab, eqtab = {}, {}
+    for tab, eintraege in ((sktab, d["skills"]), (eqtab, d["equip"])):
+        for n, x in eintraege:
+            tab.setdefault(n, []).extend(x)
+    faehigkeiten.hacken(d, sktab, eqtab, name, teil)
+    faehigkeiten.fireteam(d, sktab, name, teil)
+    faehigkeiten.sonder(d, sktab, eqtab, r, name, teil)
     alle_s = [mit_zusatz(n, x) for n, x in d["skills"] if n != "Lieutenant"]
     alle_e = [mit_zusatz(n, x) for n, x in d["equip"]]
     rest = [mit_zusatz(w["name"], w["zusatz"]) for w in d["waffen"] if w not in haupt]
@@ -621,7 +643,7 @@ Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
     if zeilen:
         teil("Mir passiert etwas", "Was kann ich noch?", "Skills", "idle", "blau", "+",
              "steht so in der Army", "Habe ich Besonderes?",
-             text=zeilen + "\nDie genauen Regeln dazu stehen im Infinity-Wiki.")
+             text=zeilen + "\nZu Waffen ohne eigene Karte stehen die Regeln im Infinity-Wiki.")
     return "\n".join(z) + "\n"
 
 
