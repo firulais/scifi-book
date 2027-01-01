@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Zeitlinie: Buchinhalte bei den Ereignissen ergänzt | ZEITLINIE.md, docs/zeitlinie.html | dieser |
 | Zeitlinie: Abschnitt „Die offiziellen Bücher“ (12 Titel, Jahre als Schätzung) | ZEITLINIE.md, tools/baue_zeitlinie.py, docs/zeitlinie.html | dieser |
 | Lesbarkeit: verständliche Seitenköpfe und Vorspanne; 160 Würfelstellen mit Würfelfeld, ein Alarm 1–3 durch Buch und Mission; Spielstand im Web und in den PDFs; Missionsbücher übernehmen alles aus dem Roman; PDFs neu (jetzt mit den freigegebenen Bildern) | Manuskripte, Missionsbücher, tools/wurf.*, Bau-Skripte, docs/ | dieser |
 | 723 Bilder aus dem lokalen Lauf gesichtet, 720 ins Web eingebaut (3 unscharfe ausgelassen) | tools/bilder_web.py, tools/baue_band45.py, docs/ | dieser |

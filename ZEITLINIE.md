@@ -59,7 +59,7 @@ Die Datei wird entschlüsselt: Namen angeblicher Verräter. Plötzlich verdächt
 
 ### vermutlich NC 69 | Eine Reporterin und der Aufstand | JSA
 
-Eine freie Reporterin berichtet: Die japanischen Soldaten, die am Orbitalkonsulat Zivilisten schützten, starben durch eigenes Feuer. Japan erhebt sich gegen Yu Jing.
+Eine freie Reporterin berichtet: Die japanischen Soldaten, die am Orbitalkonsulat Zivilisten schützten, starben durch eigenes Feuer. Japan erhebt sich gegen Yu Jing. Davon erzählt der Spielband „Uprising“. Im Roman „Death Song“ muss der Krieger Takeshi „Neko“ Oyama später zurück auf die besetzte Insel Kuraimori.
 
 ### vermutlich NC 70 | Kurage | JSA
 
@@ -67,15 +67,15 @@ Wertvolle Erzadern auf Dawn, und die nächste Krise wächst.
 
 ### vermutlich NC 71 | Die Dritte Offensive | PanO Shasvastii
 
-Die Combined Army durchbricht die Blockaden auf Paradiso immer häufiger.
+Die Combined Army durchbricht die Blockaden auf Paradiso immer häufiger. Im Spielband „Third Offensive“ eskaliert der Kampf; in „Daedalus’ Fall“ geht danach das Daedalus-Sprungtor verloren und schneidet die Tohaa auf Paradiso von ihrer Heimat ab.
 
 ### danach | Raveneye, Durgama und weitere Krisen | PanO ALEPH
 
-Berichte widersprechen sich. Niemand kennt die ganze Lage.
+Berichte widersprechen sich. Niemand kennt die ganze Lage. Im Spielband „Raveneye“ öffnet der Angriff auf eine getarnte Orbitalfestung den Morat den Weg. In „Endsong“ fallen Acheron und Cerberus.
 
 ### NC 72 | Sandtrap und Shinju | PanO JSA
 
-Zwei neue Sektor-Armeen auf Shinju: Shindenbutai und Kestrel. Hier beginnen unsere Menschen, Befehle zu befolgen und zu brechen.
+Zwei neue Sektor-Armeen auf Shinju: Shindenbutai und Kestrel. Hier beginnen unsere Menschen, Befehle zu befolgen und zu brechen. Um diese Zeit spielt auch der Comic „Aftermath“. Der Spielband „N5 Hyperthermal“ macht Shinju später zum Brandherd.
 
 ## Bücher
 
