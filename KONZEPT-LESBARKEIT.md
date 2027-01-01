@@ -269,6 +269,8 @@ Alles hier gilt für jeden neuen Band und jede neue Fassung. Einzelheiten stehen
 ### Sprache (1)
 - Für Leser ohne Vorwissen: einfache, ganze Sätze, positiv formuliert.
 - Kein Fachjargon: nicht „Lage“, „WIP“, „Kipppunkt“, „Haupttrack“.
+- Auch die Abschnittstexte selbst folgen den Regeln unter „Textstil“ weiter unten. Muster: Band 5 ALEPH, Akt 1.
+- Jeder neue Band wird gleich in diesem Stil geschrieben.
 
 ### Aufbau (3, 4, 7)
 - Seitenkopf: Geschichte, darunter ein eigener Absatz „So liest du“, am Schluss „[Zahl] Abschnitte in [Zahl] Akten.“

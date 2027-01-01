@@ -46,3 +46,22 @@ Konzept und Aufgaben NO-01 bis NO-09: `KONZEPT-NAMEN-OVERLAY.md`. Umgesetzt und 
 - [x] A27: Überall Alarm ergänzen, wo er fehlt, auch dort, wo heute „Alarm bleibt“ steht (E3, folgt aus der Alarmregel)
 - [x] A28: Am Ende jedes Buchs in einfachen Sätzen erklären, was das Ende bestimmt (2)
 - [x] A10: Band 1, Abschnitt 279: Doppelzählung entfernen (2)
+
+## Verständliche Texte (Stil: KONZEPT-LESBARKEIT.md, „Textstil“)
+
+- [x] Band 5 ALEPH, Akt 1 neu schreiben
+- [ ] Band 5 ALEPH, Akt 1 lesen (Rinaldo) und veröffentlichen
+- [ ] Band 5 ALEPH, Akt 2 bis 5
+- [ ] Band 5 PanO
+- [ ] Band 4 (PanO und ALEPH)
+- [ ] Band 3
+- [ ] Band 2
+- [ ] Band 1 (PanO und Shasvastii)
+- [ ] Auswahltexte und Würfelkästen in allen Bänden
+- [ ] Nach jedem Teil: Web und PDFs neu bauen, prüfen, erst nach Freigabe veröffentlichen
+
+## Charakterbuch-PDF, Figuren 179 bis 201
+
+- [ ] 23 Freizeitbilder erzeugen
+- [ ] Alle Bilder in `charakterbuch/CHARAKTERBUCH.md` eintragen
+- [ ] Charakterbuch-PDF neu bauen
