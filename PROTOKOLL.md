@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Ersatz-Motiv für den abgelehnten Prompt b4-aleph-084 (ersatz.json) | tools/bildprogramm | dieser |
 | Absturz am Laufende behoben: Gesamtübersicht auf Seiten zu 100 Bildern (JPEG-Höhengrenze) | tools/bildprogramm/kontaktbogen.py | dieser |
 | Konzept: Figurennamen im Roman antippen (Overlay mit Portrait), nur Konzept | KONZEPT-NAMEN-OVERLAY.md, AUFGABEN.md | dieser |
 

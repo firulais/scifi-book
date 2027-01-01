@@ -1,5 +1,7 @@
 """Worker: ruft die Module nacheinander auf und behält die Kontrolle. Ohne --echt kostet nichts."""
-import argparse, datetime, os, sys, time
+import argparse
+import json, datetime, os, sys, time
+from pathlib import Path
 from gemeinsam import ARBEIT, ROOT, Fehler, config, lade, register_zeilen, speichere
 import kontaktbogen, m_abschnitt, m_bild, m_figuren, m_ort, m_prompt_deepseek, m_prompt_liste
 import itertools
@@ -27,21 +29,37 @@ def quelle_fuer(a, wahl):
     return "liste" if len(a["abschnitt"]["zeile"].get("Prompt", "")) >= 40 else "deepseek"
 
 
+def ersatz_fuer(name):
+    """Von Hand festgelegtes Motiv aus ersatz.json, z. B. nach einem abgelehnten Prompt."""
+    datei = Path(__file__).with_name("ersatz.json")
+    return json.loads(datei.read_text(encoding="utf-8")).get(name) if datei.exists() else None
+
+
 def bearbeite(a, o, sichern):
     """Ein Abschnitt. Schritte, die schon in der Arbeitsdatei stehen, werden nicht wiederholt."""
     m_abschnitt.run(a)
-    quelle = quelle_fuer(a, o.prompts)
+    ersatz = ersatz_fuer(f"{a['satz']}-{a['nummer']:03d}")
+    if ersatz:
+        a["abschnitt"]["zeile"]["Figuren"] = ersatz["figuren"]
+    quelle = "ersatz" if ersatz else quelle_fuer(a, o.prompts)
     if a.get("prompt") and a["prompt"]["quelle"] != quelle and not a.get("eingereicht"):
         del a["prompt"]
-    try:
-        m_text.run(a)
-    except Fehler:
-        if quelle == "deepseek":
-            raise
+    if ersatz:
+        a["text"] = ""  # keine weiteren Figuren aus dem Abschnittstext
+    else:
+        try:
+            m_text.run(a)
+        except Fehler:
+            if quelle == "deepseek":
+                raise
     m_figuren.run(a); sichern()
     m_referenzen.run(a); m_ort.run(a); m_stil.run(a); sichern()
     if not a.get("prompt"):
-        if quelle == "liste":
+        if ersatz:
+            s = a["stil"]
+            a["prompt"] = {"quelle": "ersatz", "szene": ersatz["szene"],
+                           "text": f"{s['stilzeile']}. {a['ort']['welt']}. {ersatz['szene']} {s['regeln']}"}
+        elif quelle == "liste":
             m_prompt_liste.run(a)
         elif o.echt or o.nur_prompt:
             m_prompt_deepseek.run(a)
@@ -104,6 +122,10 @@ def main(argv=None):
         if o.neu_senden:
             a.pop("abgelehnt", None)
             a.pop("eingereicht", None)
+        ersatz = ersatz_fuer(name)
+        if ersatz and a.get("prompt", {}).get("szene") != ersatz["szene"]:
+            for alt in ("abgelehnt", "eingereicht", "prompt"):  # neues Motiv, neuer Versuch
+                a.pop(alt, None)
         if o.echt and a.get("abgelehnt"):
             melde(f"[{name}] übersprungen: Prompt wurde schon abgelehnt (mit --neu-senden erzwingen)")
             continue
