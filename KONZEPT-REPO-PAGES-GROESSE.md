@@ -175,3 +175,40 @@ Vermerkt: kein Umschreiben der Git-Geschichte, kein Force-Push ohne eigenes Konz
 
 ### RG-02 Live-Prüfung Hörbuch (30.12.2026, ca. 16:40)
 Alle 8 Tracks: erster und letzter Abschnitt als Datei live abrufbar (16 von 16, keine Fehlerseite). Abgespielt: Band 4 PanO §1. Pages-Deployment zum Stand 904e00a erfolgreich. RG-01 bis RG-07 damit bearbeitet; offen bleibt nur die Entscheidung RG-03.
+
+## Nachtrag 01.01.2027: Wohin mit dem Audio (ersetzt die Empfehlung aus RG-03)
+
+**Nur Konzept. Nichts angelegt, nichts verschoben.**
+
+### Ausgangslage (gemessen)
+- Audio: 4535 MP3, rund 1,6 GB, bereits 32 kbit/s mono. Größte Datei 1,3 MB.
+- Seite ohne Audio: rund 350 MB. Neue Stimmungsbilder als Web-Kopien: grob 100 MB dazu.
+- Je Band (MiB): B1 420, B2 197, B3 233, B4 319, B5 361.
+
+### Varianten
+| | Lösung | Kosten | Vorteil | Nachteil |
+|---|---|---|---|---|
+| E | Zweite und dritte GitHub-Pages-Seite nur für Audio | 0 | kein neues Konto, gleiche Adresse firulais.github.io, wenig Umbau | je Seite 1 GB und 100 GB/Monat; Aufteilen zur Umgehung der Grenze ist eine Grauzone; je weiterem Band wieder enger |
+| F | Cloudflare Pages (Audio oder ganze Seite) | 0 | Abrufe statischer Dateien unbegrenzt, Grenzen je Datei 25 MiB und 20.000 Dateien passen | neues Konto; Adresse *.pages.dev; 20.000 Dateien reichen für etwa 30 Tracks mehr |
+| C | Cloudflare R2 | 10 GB frei, kein Traffic-Entgelt; eigene Domain nötig (jährliche Kosten) | viel Platz, wächst mit | Konto, vermutlich Zahlungsmittel; die freie r2.dev-Adresse ist gedrosselt und nur zum Testen gedacht |
+| B | GitHub-Release-Anhänge | 0 | kein Pages-Limit | 4535 Einzeldateien unpraktisch, nicht zum Ausliefern gedacht |
+| D | Bitrate senken | 0 | kein Umzug | Audio ist schon bei 32 kbit/s; Qualität würde hörbar leiden |
+
+### Vorschlag E im Detail
+- `firulais/scifi-audio-1`: Band 1 bis 3, rund 890 MB (knapp unter 1 GB).
+- `firulais/scifi-audio-2`: Band 4 und 5, rund 710 MB; Platz für keinen ganzen weiteren Band mehr, Band 6 bekäme eine eigene Seite.
+- Alternative mit mehr Luft: drei Seiten (B1 | B2+B3 | B4+B5).
+- Hauptseite verweist auf `/scifi-audio-1/...`; Hörbuch-Bau auf Rinaldos PC schreibt in die Audio-Ordner.
+
+### Empfehlung
+1. Jetzt: E mit drei Audio-Seiten (kein neues Konto, keine Kosten).
+2. Falls GitHub sich meldet oder die Reihe stark wächst: F.
+3. R2 nur, wenn ohnehin eine eigene Domain gewünscht ist.
+
+### Aufgaben
+- [ ] RG-08 Entscheidung Rinaldo: E, F oder C.
+- [ ] RG-09 Rinaldo legt die Repositories bzw. das Konto an.
+- [ ] RG-10 Ein Track als Probe umziehen, live am Handy testen.
+- [ ] RG-11 Alle Tracks kopieren, Links und Hörbuch-Bau anpassen, prüfen.
+- [ ] RG-12 Erst nach Freigabe: Audio aus `docs/` der Hauptseite entfernen. Das verkleinert die Seite, nicht die Git-Geschichte (siehe RG-07).
+

@@ -17,7 +17,7 @@ Stand 2027-01-01.
 - [ ] Namen-Overlay im Roman: Konzept ansehen und entscheiden (`KONZEPT-NAMEN-OVERLAY.md`, NO-01 bis NO-06).
 - [ ] Bildprogramm testen: `tools/bildprogramm/build_bilder.bat` starten, 3 echte Bilder aus Band 3 abnehmen (ca. 39 Buzz). Offen: P-02, P-07, P-09, P-10, P-12 (Konzept Abschnitt 20).
 
-- [ ] Audio: wohin? (Empfehlung Cloudflare R2, `KONZEPT-REPO-PAGES-GROESSE.md` RG-03). Bis dahin nichts Großes mehr nach docs/.
+- [ ] Audio: wohin? Neue Varianten und Vorschlag (drei Audio-Seiten auf GitHub Pages): `KONZEPT-REPO-PAGES-GROESSE.md`, Nachtrag 01.01., RG-08 bis RG-12.
 - [ ] Alter für Shasvastii, ALEPH-Team und Yara festlegen.
 - [ ] Ein Charakterbuch oder Figurendateien je Band (Band 4 und 5)?
 - [ ] Neue Spielkarten am Handy ansehen.
