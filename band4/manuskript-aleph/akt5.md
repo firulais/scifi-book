@@ -296,17 +296,17 @@ Eintrag geschafft: Zeit+1
 
 ## 244
 
-Tavares senkte die Waffe. „Meine Schwester heißt Graça“, sagte er. „Wenn ihr etwas passiert, Voss —“
+Zuerst legte Tavares das Magazin auf den Boden, dann die Waffe daneben. „Alle raus“, rief er über die Schulter. Zwei seiner Männer zögerten. „Ich habe gesagt, alle. Der Vertrag ist Müll.“
 
-„Selin kümmert sich um sie. Frag sie selbst.“
+Er ging als Letzter und blieb vor Mara stehen. „Darf ich zu ihr? Zu Graça?“
 
-Er gab den Befehl zum Rückzug aus dem Annex, und die meisten folgten ihm, weil ein Vertrag, der auf Betrug beruht, keine Treue verdient. June stand in der Tür, die Kapsel in den Händen, und Tavares sah sie an. „Lina Park“, sagte er leise. „Ich habe den Namen im Transfer gelesen. Da stand nur *Person*. Es tut mir leid.“
+„Nicht mit der Weste.“
 
-June nickte einmal. Vergebung war es nicht. Aber es war ein Anfang.
+Er zog sie aus, ließ sie in den Staub fallen und lief los, in Socken und Hemd, nachdem er auch die Stiefel abgestreift hatte, um im Krankenzimmer leise zu sein.
 
 *Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
-Kein Feuer hatte das geschafft. Eine Stimme ohne Rang.
+*Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
 **[Weiter → 249]**
 
@@ -324,15 +324,21 @@ Es war kein Sieg. Es war ein Mann, der sich entschied, nicht weiter für Ibarra 
 
 ## 246
 
-June stand in der Tür, Kapsel in den Händen, und Tavares sah sie an. „Lina Park“, sagte er leise. „Ich habe den Namen im Transfer gelesen. Da stand nur *Person*. Es tut mir leid.“
+Tavares hörte June zu Ende an. Dann nahm er den Helm ab und hielt ihn vor dem Bauch, wie man es an einem Grab tut.
 
-June nickte einmal. Vergebung war es nicht. Aber es war ein Anfang.
+„Was war das für ein Kuchen?“, fragte er.
 
-Tavares senkte die Waffe und befahl Rückzug aus dem Annex. Die meisten folgten ihm, weil ein Vertrag, der auf Betrug beruht, keine Treue verdient.
+June blinzelte. „Wie bitte?“
+
+„Der schlechte. Damit ich mehr von ihr weiß als ein Wort im Vertrag.“
+
+„Zitrone. Innen roh.“
+
+Er nickte, sehr ernst, und befahl seinen Leuten den Abzug. Die meisten gingen sofort. Zwei mussten ihre Waffen erst vor June ablegen, darauf bestand er.
 
 *Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
-Mara stand daneben, Zivilistin, und ließ June und Tavares sprechen, wo Feuer versagte.
+*Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
 **[Weiter → 249]**
 
@@ -352,15 +358,17 @@ June nickte einmal. Vergebung war es nicht. Aber es war ein Anfang.
 
 ## 248
 
-Während die Hardliner die Kreuzung stürmten, kam die SSS-Anweisung über Milos Kanal, endgültig und unmissverständlich: *Cube sicherstellen. Zeugin Voss in SSS-Gewahrsam nehmen. Politische Kontrolle herstellen.*
+Milos Kanal knackte. *Cube sicherstellen. Zeugin Voss in Gewahrsam nehmen.* Alle in der Nähe hatten es gehört, auch Tavares.
 
-Sela las sie und löschte sie nicht. Sie speicherte sie als Beweis. „Nein“, sagte sie zu Milo. „Wir sichern keine Menschen wie Fracht. Nicht heute. Nicht mit Linas Namen im Bericht.“
+Sela nahm die Handfesseln vom Gürtel, sah sie an und warf sie in eine Regentonne. Mara, die schon die Schultern angespannt hatte, atmete aus.
 
-Milo sah sie an und nickte langsam. „Dann schreibe ich, dass die SSS vor Ort eine andere Lage vorfand.“
+Tavares starrte auf die Tonne. „Ihre eigenen Leute?“
 
-„Schreib die Wahrheit“, sagte Sela. „Die ist schlimm genug.“
+„Meine eigenen.“
 
-Tavares senkte die Waffe, weil eine Zivilistin ihn herausgeredet hatte, wo Feuer versagte.
+Er dachte darüber nach. Dann legte er seine Waffe oben auf den Deckel. „Wenn man bei euch Nein sagen darf, darf ich es bei meinen auch.“
+
+*Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
 *Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
@@ -445,13 +453,13 @@ Mara stand einen Schritt hinter ihm, wo ein Schatten gestanden hätte, und sagte
 
 ## 254
 
-DAK-7, einarmig und rauchend, Ersatzarm abgerissen, stellte sich vor Prisha und ein Kind und blieb stehen, bis Prisha sie mit Tränen in den Augen abschaltete.
+Als Prisha den Notschalter gedrückt hatte, blieb sie mit der Hand darauf hocken. Die Remote stand noch, schief, als hielte sie immer noch etwas auf.
 
-„Sie wird nie wieder schön“, hatte Prisha gesagt. „Aber sie steht.“
+Das Kind, das hinter ihr gestanden hatte, zupfte an Prishas Ärmel. „Ist sie tot?“
 
-Jetzt stand sie nicht mehr, und Prisha schrie ihren Namen, als wäre sie ein Mensch, und vielleicht war sie in diesem Moment einer: „Sieben.“
+Prisha setzte zu einer Erklärung über Speicherkerne an und brach ab. „Sie ruht aus.“
 
-Mara trug das Kind durch die Tür, Tatsachen statt Befehle, und sagte Namen laut, damit Verwundete wussten, dass sie keine Nummern waren.
+Das Kind überlegte, zog dann seine Jacke aus und hängte sie der Remote über den Armstumpf, gegen die Kälte. Prisha ließ die Jacke hängen.
 
 **[Weiter → 255]**
 
@@ -493,11 +501,13 @@ Er schrieb sie auf und ließ keine Spalte für *akzeptabel*. Sein Team stand hin
 
 ## 258
 
-Mara stand ohne Dienstausweis in der Reihe der Trauernden und wurde von niemandem weggeschickt. Keine ORC-Rüstung, kein Rang, kein Dienstausweis, nur ein geliehenes Hemd und Hände, die nach Desinfektion rochen.
+Neben Mara stand eine Frau, die sie nicht kannte, mit dem Foto eines jungen Mannes. Sie hörte bei jedem Namen hin und nickte, wenn es der falsche war.
 
-June hielt die Kapsel an sich gedrückt. Denis las weiter, und Sela stand abseits, den Bericht unter dem Arm.
+Als die Liste zu Ende ging, hatte sie nicht genickt und nicht geweint. „Er fehlt“, sagte sie.
 
-Porto Azul lag im Abendlicht, der Hafen golden, das Meer ruhig. Mara sagte die Namen der Toten leise mit.
+„Wie heißt er?“
+
+Die Frau nannte ihn. Mara hätte früher eine Suchmeldung befohlen. Jetzt nahm sie die Frau am Arm und ging mit ihr zu Denis, und sie warteten, bis er die Feder ansetzte.
 
 **[Weiter → 261]**
 
@@ -635,15 +645,17 @@ June lachte und weinte zugleich und schloss die Finger um Halstuch und Kopie.
 
 ## 269
 
-June faltete Linas Halstuch um die Dienstausweis-Kopie, die Kapsel in der gepolsterten Tasche, Transfer-Kopie daneben, damit niemand die Geschichte allein besaß.
+June breitete das Halstuch auf ihren Knien aus. „Wir hätten im Oktober geheiratet“, sagte sie. „Das weiß niemand. Nicht einmal Lina. Ich hatte beim Amt schon nach Terminen gefragt.“
 
-„Kein Dienstausweis mehr für mich“, sagte Mara. „Nur das hier für dich, das sagt: Lina Park war hier. Sie wollte dich heiraten, richtig, mit schlechtem Kuchen.“
+Mara setzte sich auf die Stufe. „Welcher Tag?“
 
-June nickte im Abendlicht und weinte nicht mehr, oder noch, es war schwer zu unterscheiden.
+„Der siebzehnte.“
 
-„Meine Frau, fast“, sagte June.
+„Dann komme ich am siebzehnten.“
 
-„Ehrlich ist ein Anfang“, sagte Mara, „auch wenn die Lizenz noch fehlt.“
+June sah sie misstrauisch an. „Es gibt nichts zu feiern.“
+
+„Dann bringe ich Kuchen, der dazu passt.“ June faltete das Tuch wieder zusammen. Sie widersprach nicht.
 
 **[Weiter → 273]**
 
@@ -675,22 +687,21 @@ Mara nickte und blieb Zeugin statt Schatten, Zivilistin statt Lieutenant.
 
 ## 272
 
-Sela erhielt ihre Vorladung zur SSS-Prüfung und las sie zweimal, Zeile für Zeile, Bericht mit Namen statt Fracht in der Tasche.
+Sela hielt die Vorladung gegen das Licht. „Der Termin ist am selben Tag wie Junes Anhörung.“
 
-„ALEPH wird Fragen stellen“, sagte Milo.
+„Das ist Absicht“, sagte Milo. „Dann können Sie dort nicht aussagen.“
 
-„Dann antworte ich mit Namen“, sagte Sela und legte die Vorladung auf den Bericht, genau auf Lina Parks Namen.
+Sela holte einen Stift hervor und schrieb quer über das Blatt, sie bitte um eine Verlegung, und nannte den Grund im ersten Satz. Milo las über ihre Schulter. „Das ist ungeschickt.“
 
-Mara hörte zu und verstand, dass fair auch hieß, Nein zu respektieren, ohne Preis, ohne Leine.
+„Ja. Aber jetzt steht der Grund in deren Akte, mit meinem Namen.“
 
 **[Weiter → 273]**
 
 ## 273
 
+**Ausgangsstufen zählen.** Zähle nur, was du wirklich notiert hast: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Nelson Tavares lebend herausgeredet, Sela Armitages Angebot geprüft. Höchstens sechs Punkte, jeder nur einmal. Was du nicht notiert hast, zählt nicht, auch dann nicht, wenn June die Kapsel am Ende trotzdem trug, weil Denis sie geholt hatte.
 
-**Ausgangsstufen zählen.** Zähle nur, was du wirklich notiert hast: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Nelson Tavares lebend herausgeredet, Sela Armitages Angebot geprüft. Höchstens sechs Punkte, jeder nur einmal. Was du nicht notiert hast, zählt nicht — auch dann nicht, wenn June die Kapsel am Ende trotzdem trug, weil Denis sie geholt hatte.
-
-June saß daneben, Halstuch und Kapsel bei sich. Denis rief an der Linie Namen auf. Sela las ihre Vorladung, ohne sie zu zerreißen.
+Auch Mara zählte, ohne Papier, an den Fingern. Beim kleinen Finger hörte sie auf und steckte die Hand in die Tasche.
 
 **[1]** Stufe I — Aufbruch: fünf bis sechs Punkte, Zeugen und Weg zur Lizenz. [Ausgang: Aufbruch] → 274
 **[2]** Stufe II — Preis: drei bis vier Punkte, richtig getan und bezahlt. [Ausgang: Preis] → 275
@@ -731,8 +742,11 @@ Mara ging als Zivilistin weiter, ohne Rüstung, ohne Befehl, ohne Orders.
 
 ## 277
 
+Gepackt war schnell: ein geliehenes Hemd, eine Zahnbürste von Selin und die Marke.
 
-Mara packte ihre kleine Tasche, ohne Rüstung und ohne Dienstausweis. Sela legte ihren Bericht daneben, die Vorladung obendrauf. June trug Linas Halstuch und die Kapsel. Denis schrieb. Tomas zog die Jacke an und ging zu seinem Termin.
+An der Tür hielt Sela sie auf. „Wohin?“
+
+Mara merkte, dass sie keine Adresse hatte. Acht Jahre lang hatte ein Marschbefehl das beantwortet. „Zu Tomas“, sagte sie schließlich. „Erst einmal.“
 
 Wenn du *vollständige Nachricht an June* notiert hast, trägt June Linas letzte Worte bei sich. Wenn du *Cube für Linas Familie* notiert hast, war es Maras Entscheidung, die die Kapsel zu June brachte; wenn nicht, haben Denis und Selin sie geholt. Wenn du *Selas Angebot geprüft* notiert hast, hat Mara es gelesen und abgelehnt.
 
@@ -768,14 +782,12 @@ Wenn du die Nachricht an June notiert hast, lag Linas Aufnahme bei June. Wenn du
 
 ## 280
 
+Am nächsten Morgen fuhr die erste reguläre Fähre. Am Fahrkartenschalter saß eine verschlafene Frau und fragte nach Rang oder Dienstnummer, für den Militärtarif.
 
-Porto Azul lag im Abendlicht, der Hafen golden, das Meer ruhig. Denis las die Namen noch einmal, langsam: Lina Park. Elian Sampaio. Armando Sampedro. Paulo Serra. Jorge Falcão. Graça Vilar lebte. Tomas Voss lebte.
+„Nichts davon“, sagte Mara.
 
-June hielt die Kapsel und Linas Halstuch. Mara Voss ging als Zivilistin, ohne Rüstung und ohne Dienstausweis, die Dienstmarke ihres Vaters in der Tasche. Sie hatte Lina erlöst, wie Lina es verlangt hatte, und offen gekündigt, statt sie akzeptablen Verlust zu nennen. Denis führte seine Linie ohne sie. Sela ging mit ihrem Bericht zur Prüfung.
+„Dann voller Preis.“
 
-Wenn du *vollständige Nachricht an June* notiert hast, hörte June Linas letzte Worte noch einmal, bevor sie die Tasche schloss. Wenn du *Cube für Linas Familie* notiert hast, war die Kapsel durch Maras Entscheidung bei ihr; wenn nicht, durch Denis' Rückholung. Wenn du *Nelson Tavares lebend herausgeredet* notiert hast, verließ er den Annex lebend. Wenn du *Selas Angebot geprüft* notiert hast, hatte Mara gelesen, Nein gesagt und war gegangen.
-
-Mara ging weiter, Tür für Tür, Name für Name, ohne Orders.
+Sie zählte die Münzen auf das Brett. Es reichte knapp. Auf dem Deck roch es nach Diesel und nassem Tau, und unten am Kai schrubbte jemand die Wand, an der ihr Plakat gehangen hatte. Mara sah zu, bis die Fähre ablegte. Dann suchte sie sich einen Platz im Windschatten und schlief ein.
 
 **Ende von Band 4, ALEPH-Track.**
-
