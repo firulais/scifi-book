@@ -55,9 +55,11 @@ Alle Texte liegen als einfache Textdateien (`.md`) vor. Daraus entstehen Webseit
 
 | Datei | Was sie tut |
 |---|---|
-| `build_and_publish_all.bat` | wirklich alles: Hörbücher, Karten, PDFs, Webseite, und online stellen (läuft lange) |
-| `publish_all.bat` | alle PDFs und die Webseite bauen und online stellen |
-| `publish_web.bat` | Webseite bauen und online stellen |
+| `publish_all.bat` | wirklich alles: Ton, PDFs, Webseite, dann hochladen (läuft lange) |
+| `publish_web.bat` | Webseite bauen und hochladen |
+| `publish_pdf.bat` | PDFs und Webseite bauen und hochladen |
+| `publish_hoerbuch.bat` | Hörbücher bauen und hochladen |
+| `publish.bat` | nur hochladen, was schon gebaut ist |
 | `build_web.bat` | nur die Webseite bauen |
 | `build_pdf.bat` | alle PDFs bauen |
 | `build_romane.bat` | nur die Romane als PDF, auch nur ein Band: `build_romane.bat band5` |
@@ -68,7 +70,7 @@ Alle Texte liegen als einfache Textdateien (`.md`) vor. Daraus entstehen Webseit
 | `new_karte.bat` | eine Spielkarte anlegen |
 | `new_karte_alle.bat` | alle Spielkarten anlegen |
 | `build_hoerbuch.bat` | Hörbuch-Menü, auch direkt: `build_hoerbuch.bat check` |
-| `build_hoerbuch_alle.bat` | alle Hörbücher über Nacht, lädt selbst hoch |
+| `build_hoerbuch_alle.bat` | alle Hörbücher über Nacht, nur bauen |
 | `start_player.bat` | Hörbuch lokal anhören |
 | `build_release.bat` | ZIP-Paket unter `release/`, ohne Upload |
 

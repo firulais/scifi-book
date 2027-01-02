@@ -4,6 +4,7 @@ __pycache__/
 *.pyc
 
 release/
+publish-fehler.txt
 tools/img-cache/
 tools/hoerbuch/google-key.txt
 

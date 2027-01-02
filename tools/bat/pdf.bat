@@ -26,7 +26,7 @@ if errorlevel 1 goto fehler
 if defined PDF_FEHLER goto fehler
 
 echo.
-echo PDFs gebaut, sie liegen in docs\pdf. Veroeffentlichen: publish_web.bat
+echo PDFs gebaut, sie liegen in docs\pdf. Veroeffentlichen: publish.bat
 if not defined NOPAUSE pause
 exit /b 0
 

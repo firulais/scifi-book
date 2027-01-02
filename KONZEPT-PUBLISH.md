@@ -1,6 +1,6 @@
 # Konzept: die publish-Dateien neu ordnen
 
-Stand 02.01.2027. **Vorschlag, noch nicht umgesetzt.**
+Stand 02.01.2027. **Umgesetzt am 02.01.2027**, unter Windows noch nicht getestet. Entschieden: `publish_all.bat` baut wirklich alles, und es gibt **keine Rückfrage**. Eigene Textänderungen werden deshalb nur aufgelistet, nicht mit hochgeladen.
 
 ## Heute
 
@@ -43,10 +43,10 @@ Jede `publish_…`-Datei besteht aus zwei Schritten: die passende `build_…`-Da
 
 1. **Zeigen:** wie viele Seiten, PDFs, Tondateien und Bilder neu sind.
 2. **Warnen:** wenn `docs` größer als 1 GB ist (Grenze von GitHub für Webseiten).
-3. **Eigene Texte:** Gibt es geänderte Texte außerhalb von `docs`, werden sie aufgelistet. Frage: mit hochladen?
-4. **Fragen:** „Jetzt online stellen? j/n“. Mit `/ja` entfällt die Frage, für den Nachtlauf.
-5. **Notiz:** zum Beispiel „Veröffentlicht: 12 Seiten, 3 PDFs“.
-6. **Ende:** Link zur Seite und Liste der Fehler.
+3. **Eigene Texte:** Änderungen außerhalb der Webseite werden aufgelistet, aber nicht hochgeladen.
+4. **Ohne Rückfrage** hochladen, Commit für Commit.
+5. **Notiz:** zum Beispiel „Veröffentlicht: 3 PDFs, 12 Seiten“.
+6. **Ende:** Link zur Seite oder Liste der Tonfehler.
 
 ## Ton
 
@@ -68,8 +68,3 @@ Jede `publish_…`-Datei besteht aus zwei Schritten: die passende `build_…`-Da
 - Wohin der Ton kommt, weil die Seite zu groß ist: siehe `KONZEPT-REPO-PAGES-GROESSE.md`. Das ist das dringendere Problem.
 - Nur geänderte Abschnitte neu vertonen.
 - Automatisch prüfen, ob die Seite wirklich aktualisiert wurde (Problem 4). Das kann später dazukommen.
-
-## Zu entscheiden
-
-1. Passen die Namen, vor allem `publish_all.bat` als „wirklich alles, mit Ton“?
-2. Rückfrage vor dem Hochladen: ja oder nein?
