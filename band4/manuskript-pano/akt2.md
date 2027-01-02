@@ -673,15 +673,11 @@ Mara hörte zu, Minute für Minute, und lernte wieder, dass Führung auch heiße
 
 ## 96
 
-Denis sicherte alles auf Papier, bevor sich Räder drehten: Liste, Zeiten, Befehle, fehlende Minuten, zurückgehaltene Meldung, Zugang PanO-intern, Transport-Liste drei Tage alt, Namen in den Behältern, Namen der Lebenden daneben. „Zeuge“, sagte er. „Das ist das Wort. Ein Transport mit Zeugen ist ein Transport. Ein Transport ohne Zeugen ist ein Verschwinden.“
+Bevor sich die Räder drehten, ging Denis die Transportliste mit dem Finger durch. Beim vierten Behälter stockte er. Die Nummer stand zweimal da.
 
-„Braga hat das gesagt“, sagte Mara.
+„Ein Schreibfehler?“, fragte Mara.
 
-„Braga sagt viele wahre Dinge langsam. Ich schreibe sie schnell auf, damit sie nicht verloren gehen. Das ist unsere Arbeitsteilung.“ Er klappte das Buch zu und steckte es in die Brusttasche, wo es hingehörte, über dem Herzen, „Wenn mir etwas passiert, gib Aisha das Buch. Nicht die Kopie. Das Buch. Sie weiß, welche Namen man laut liest.“
-
-„Dir passiert nichts“, sagte Mara automatisch.
-
-Denis lächelte müde. „Das ist ein Befehl, den du nicht geben kannst, Lieutenant. Aber danke für den Versuch. Fahren wir als Zeugen, nicht als Unterschrift.“
+„Oder ein Behälter, der unterwegs verschwinden darf. Wenn nachher einer fehlt, stimmt die Liste immer noch.“ Er klebte auf beide ein Stück Band und schrieb mit dickem Stift A und B darauf. „Jetzt sind es zwei. Das kann jeder Posten nachzählen.“
 
 **[Weiter → 99]**
 
@@ -859,17 +855,11 @@ Mara legte die gepanzerte Hand vorsichtig an Linas Schulter, so behutsam, wie Me
 
 ## 108
 
-Denis schrieb, bis die Hand krampfte. Zeiten, Befehle, fehlende Minuten, Ibarras Schnelligkeit, Bragas Langsamkeit, Selas Hilfe, Selas Löschungen, Linas Nachricht, Junes Ja, Tomas' Termin, Namen in Behältern, Horácio an der Brücke, Manuel Serôdio, der die Fähren vertäut hatte, seit er vierzehn war.
+Auf der Straße nach Norden hielt die Kolonne an einem Posten. Der Soldat wollte nur Stückzahlen. Denis reichte ihm das Buch durchs Fenster. „Zählen Sie selbst.“
 
-Denis schob das Buch über den Tisch, bis es Maras gepanzerte Hand berührte. „Für Aisha, falls ich nicht zurückkomme. Nicht die Kopie.“
+Der Soldat blätterte, sah Namen statt Nummern und begann halblaut zu lesen. Bei Horácio stutzte er. „Der von der Brücke? Bei dem habe ich Fische gekauft.“
 
-„Dir passiert nichts“, sagte Mara automatisch.
-
-„Dir passiert nichts“, sagte Mara. Denis sah auf die Behälter hinter ihr und schrieb weiter.
-
-Er schrieb eine neue Seite: *Straße nach Norden. Alle durch, die durch mussten.* Darunter: *Mara hält. Lina heiratet. Tomas behandelt. Sela warnt. Zeugen fahren mit.*
-
-Dann klappte er das Buch zu und steckte es in die Brusttasche, über dem Herzen.
+Er salutierte nicht und sagte nichts weiter. Aber er schrieb seine eigene Uhrzeit darunter und unterschrieb.
 
 **[Weiter → 111]**
 
@@ -911,12 +901,10 @@ Der nächste Befehl kam noch in der Nacht: Evakuierungslinie, Verwundete, ein Cu
 
 ## 112
 
-Mara stieg in die Rüstung, und die Welt wurde enger, lauter, ferner. Ihre Hand suchte die Tasche, die Marke, den kalten Stein — und griff ins Leere. Unter Metall kam sie nicht heran. Sie musste warten, ohne sich festzuhalten, führen, ohne zu berühren, schützen, ohne behutsam sein zu dürfen.
+Die Rüstung war geschlossen, als Lina etwas hochhielt: die Marke, die Mara in der Jacke vergessen hatte. „Wohin damit?“
 
-„Bereit?“, fragte Lina von unten, klein, lebendig, verlobt, furchtbar jung und älter als alle.
+„Steck sie ein.“
 
-Mara bewegte die schweren Arme, hörte das eigene Atmen wie durch eine Tür. „Bereit“, sagte sie. „Halten wir die nächste Stellung. Und lesen wir die Namen, bevor jemand sie löscht — auch dann, wenn ein Befehl sie anders nennt.“
-
-Hinter ihnen lag die Klinik mit ihrer Tür. Vor ihnen lag die Evakuierungslinie, die Verwundeten, der Cube. 
+„Ich heirate nicht mit fremdem Blech in der Tasche.“ Lina band die Kette mit zwei Knoten außen an den Brustpanzer. Die Marke klapperte bei jedem Schritt. „So. Jetzt hört man dich kommen.“
 
 **[Weiter → 113]**

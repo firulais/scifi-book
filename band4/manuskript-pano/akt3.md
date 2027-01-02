@@ -249,17 +249,13 @@ Lina nickte. „Gut. Dann hör zu.“
 
 ## 127
 
-„Selin“, sagte Mara, laut genug für den offenen Kanal und für Ibarra. „Was braucht Lina?“
+Lina wollte keine großen Worte mehr. Sie wollte wissen, wie spät es war.
 
-Die Ärztin verstand sofort. „Schmerzmittel. Ruhe. Eine Hand, die nicht weggeht. Und dass niemand ihren Körper wie einen Tresor behandelt, solange sie noch darin wohnt.“
+„Kurz vor sechs“, sagte Selin.
 
-Im Funk wurde es still. Ibarra sagte nichts. Vielleicht schrieb er bereits. Denis atmete hörbar aus. Sela stand im Schatten und nickte einmal, als wäre das der ehrlichste Satz des Tages und trotzdem nicht genug.
+„June steht um sechs auf.“ Lina schwieg und atmete flach. „Sag ihr nicht, dass ich tapfer war. Sag ihr, ich habe gemeckert. Das glaubt sie.“
 
-Lina griff nach Selins Ärmel und ließ ihn wieder los. „Mara. Sag, was du brauchst.“
-
-„Dass du nicht allein gehst“, sagte Mara. „Und dass ich entscheide wie ein Mensch, nicht wie eine Sicherung für Fracht.“
-
-„Das“, flüsterte Lina, „kannst du haben. Aber Mara — nicht stundenlang. Bitte.“
+Mara kniete sich neben die Trage. Denis schrieb den Satz auf, und seine Hand rutschte dabei ab. Im Funk fragte Ibarra nach dem Stand. Niemand antwortete ihm.
 
 **[Weiter → 131]**
 
@@ -509,19 +505,11 @@ Mara wickelte den Cube in Linas Halstuch. Es roch nach Rauch und nach dem billig
 
 ## 143
 
-Sela Armitage stand im Schatten des Zollhauses, keine Waffe in der Hand. Hinter ihr, draußen, sicherte ihr Team die Linie: Kian Boateng fast unsichtbar an der Mauer, Prisha Nair bei einem verwundeten Zivilisten, die Dakini-Remote DAK-7 reglos wie ein Gedanke aus Metall, Milo Ferreira mit dem Gesicht eines Mannes, der schon den Bericht schrieb und ihn nicht mochte.
+Die Linie zog zum Hafen. Linas Trage ging in der Mitte, und vier Leute trugen sie, obwohl zwei genügt hätten.
 
-„Du hast getan, was ich dir am Kai gesagt habe, dass sie von dir verlangen würden“, sagte Sela. Kein Triumph. Das machte es schlimmer. „Erst die Person nachrangig. Dann deine Unterschrift darunter.“
+An der Rampe verlangte ein Posten die Frachtpapiere. „Keine Fracht“, sagte Denis und hielt ihm sein Buch hin. June ging daneben, die versiegelte Kapsel in beiden Händen.
 
-„Du hast recht gehabt“, sagte Mara. „Bist du gekommen, um das zu hören?“
-
-„Nein. Ich bin gekommen, weil die Linie ohne uns zusammengebrochen wäre. Und weil du noch entscheiden kannst, was als Nächstes aus dir wird.“
-
-Denis trat an Maras Seite und klappte sein Buch auf. „Sie gehört nicht deiner Section, Sela.“
-
-„Nein“, sagte Sela. „Sie ist eine Zeugin. Das ist gefährlicher.“
-
-Die Linie zog weiter zum Hafen, Linas Trage wurde mitgetragen, nicht als Gepäck, sondern als Tote mit Namen. June hielt die versiegelte Kapsel mit beiden Händen. Tomas wartete auf eine Behandlung, die an Maras Gehorsam hing.
+Sela blieb im Schatten des Zollhauses zurück. Mara drehte sich einmal um. Sela hob keine Hand. Sie stand nur da und sah zu, bis der Letzte vorbei war.
 
 **[1]** Mara hört Sela zu: Wahrheit in kleinen Dosen, kein Vertrag. [Beziehung: Sela +1; Information: Warnung] → 144
 **[2]** Mara schickt Sela weg und trägt Stolz und Dummheit allein. [Schuld: Mara; Ruf +1] → 145
@@ -843,17 +831,11 @@ Mara blieb, bis die Kapsel warm war von Händen, nicht von Akten, und verstand, 
 
 ## 163
 
-In der Werkstatt roch es nach Öl und kaltem Tee. Tomas hielt eine Schraube zwischen zwei Fingern und sah Mara an. „Lina?“
+In der Werkstatt roch es nach Öl und kaltem Tee. Tomas fragte nicht nach dem Kampf. Er fragte: „Hat es wehgetan? Ihr, meine ich.“
 
-„Tot. Sie hat ein Kind zur Schwelle gebracht. Ich habe sie erlöst, wie sie es verlangt hat. Die Kapsel ist bei June, gespeichert ohne Lizenz. Ich unterschreibe Ibarras Bericht nicht.“
+Mara brauchte lange. „Sie hat darum gebeten, dass es schnell geht.“
 
-Tomas stellte das Glas ab. „Und meine Behandlung hängt an deiner Unterschrift.“
-
-„Ja. Und ich entscheide wie ein Mensch, nicht wie eine Akte mit deinem Namen darin. Das hast du mir geschrieben.“
-
-Er lächelte schief, stolz und wütend und ihr Bruder. „Dann lesen wir Linas Namen laut, Schwester. Und June backt schiefen Kuchen, und ich weine und tue so, als wäre es der Rauch, und wir finden einen anderen Weg für meine Behandlung oder keinen, aber du bleibst meine Schwester und kein Pfand.“
-
-Mara nickte. „Plan verstanden.“
+Er nickte, schob ihr einen Hocker hin und drückte ihr eine Feile in die Hand. Eine Weile arbeiteten sie nebeneinander, ohne zu reden. Erst dann sagte er: „Wegen meiner Behandlung. Wir suchen einen anderen Weg. Du unterschreibst das nicht.“
 
 **[Weiter → 167]**
 

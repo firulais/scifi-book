@@ -387,17 +387,13 @@ Vítors Schwester umarmte ihn und schlug ihm auf die Schulter. „Du lebender Id
 
 ## 247
 
-„Mateus Correia“, sagte Mara laut in der engen Tür, damit Denis, Sela, Selin und die Linie es hörten. „Nicht akzeptabel. Nicht nachrangig. Ein Bruder, der Knoten machte, die nicht aufgehen, und sagte, ein Hafen ist ein Versprechen, dass Leute wiederkommen.“
+Vítor hatte den Daumen noch auf dem Schalter. „Sag den Namen“, verlangte er.
 
-Vítor schluchzte hinter dem Schalter, wütend darüber, dass Tränen kamen, wo Rache sein sollte. Dann legte er ihn ab, langsam, und hob die Hände.
+„Mateus Correia.“
 
-Mara führte ihn hinaus. Denis senkte die Waffe. Sela hielt ihre Section zurück. Vítors Schwester rannte durch die Linie.
+Er schloss die Augen. Dann legte er den Schalter auf den Boden, sehr vorsichtig, und hob die Hände. Mara ging rückwärts vor ihm hinaus, damit jeder, der schießen wollte, zuerst sie traf. Draußen rannte seine Schwester durch die Linie und schlug ihn ins Gesicht. Dann hielt sie ihn fest und ließ nicht mehr los.
 
 *Notiere einen Punkt: Vítor Correia lebend herausgeredet.*
-
-„Mateus Correia“, sagte Vítor.
-
-„Ich vergesse ihn nicht“, sagte Mara. „Kein Tod ohne Namen.“
 
 **[Weiter → 249]**
 
@@ -443,29 +439,21 @@ June kam mit Linas Halstuch und sah Vítor, der unter Bewachung saß und lebte. 
 
 ## 250
 
-June sah Vítor, der unter Bewachung saß und lebte, die Schwester neben ihm, Mateus' Name noch in der Luft. „Sie hätte das gemocht“, sagte June leise. „Dass du jemanden herausredest, statt ihn zu erschießen. Lina, meine ich.“
+June sah Vítor unter Bewachung sitzen, seine Schwester neben ihm. Sie blieb lange stehen. „Er lebt“, sagte sie. „Seinetwegen hätten heute Leute sterben können.“
 
-„Ich hätte Lina lieber herausgeredet“, sagte Mara.
+„Ja.“
 
-„Ich weiß. Deshalb glaube ich dir.“
-
-Das war keine Vergebung. Es war ein Anfang, der weh tat, und Mara blieb, bis June Linas Halstuch wieder um den Hals trug und Vítor nicht mehr zitterte.
-
-Über Porto Azul klarte der Rauch auf. Schön, dachte Mara. Und mit Preis.
+„Ich bin nicht sicher, ob ich das fair finde.“ June zog das Halstuch enger. „Lina wäre sicher gewesen. Sie hätte ihm Tee gebracht.“ Nach einer Weile ging sie und holte eine Tasse. Sie stellte sie neben ihn, ohne ihn anzusehen.
 
 **[Weiter → 255]**
 
 ## 251
 
-Denis schrieb *Lina Park* und darunter *Mateus Correia*. Dann hielt er inne und ließ den Rest der Seite leer.
+Denis schrieb den letzten Namen des Tages auf. Dann blätterte er zurück und zählte die Seiten. „Achtundzwanzig. Mein erstes Buch war nach einem Jahr noch halb leer.“
 
-„Keine Toten ohne Namen“, sagte Denis.
+Er hielt es Mara hin. „Liest du gegen? Ich vertraue meinen Augen nicht mehr.“
 
-„Keine Lebenden als Fracht“, sagte Mara.
-
-Er nickte und ging weiter, sein Team hinter ihm, nicht hinter ihr. Er hatte ohne Lieutenant geführt, mit Kameras, Türen und Namen, und das Team war ihm gefolgt.
-
-Mara brachte Selin einen Eimer, leerte ihn aus und stellte ihn genau dorthin zurück, wo Prisha ihn brauchte.
+Sie las leise, Name für Name. Bei zweien hatte er sich verschrieben. Er strich nichts durch, sondern setzte das Richtige daneben.
 
 **[Weiter → 255]**
 
@@ -485,17 +473,11 @@ Mara nickte und hielt Schalen, drückte Verbände, trug Wasser, ohne Befehle zu 
 
 ## 253
 
-Tomas saß in der Klinik am Fenster, ohne Behandlungstermin, aber mit Tee, den Selin ihm aufgezwungen hatte. Mara setzte sich neben ihn, keine Rüstung zwischen ihnen.
+Tomas hatte vom Fenster aus alles gesehen. „Du bist ohne Waffe hineingegangen“, sagte er. Seine Stimme zitterte. „Weißt du, was du mir damit angetan hast?“
 
-„Vítor lebt“, sagte sie. „Mateus Correia wird genannt. Denis hat ohne mich geführt. June hält Halstuch und Hoffnung.“
+„Er hätte sonst geschossen.“
 
-„Und du?“, fragte Tomas.
-
-„Ich bin Zivilistin. Keine Marke, kein Rang, eine Stimme ohne Rang, die jemanden herausgeredet hat, wo Feuer versagte.“
-
-Tomas nahm ihre Hand, dünn und fest. „Dann bleib meine Schwester, Mara. Kein Pfand.“
-
-Sie weinte, endlich, ohne Helm, der es versteckte. Tomas hielt sie fest und sagte nichts Kluges. Das war genug.
+„Vielleicht auf dich.“ Er packte ihr Handgelenk. „Du bist jetzt alles, was ich habe, und keine Rüstung mehr dazwischen.“ Mara wollte ihn beruhigen. Stattdessen sagte sie die Wahrheit: „Ich hatte auch Angst.“ Erst da ließ er los.
 
 **[Weiter → 255]**
 
@@ -569,15 +551,13 @@ Mara aß den Kuchen.
 
 ## 258
 
-Denis kam mit Ruß an der Wange herein, stellte Mara eine Wasserflasche hin und schrieb erst dann weiter. Sein Team wartete an der Tür, nicht hinter Mara.
+Denis kam herein, stellte ihr eine Wasserflasche hin und trank dann selbst daraus. „Einer aus meinem Team will aufhören“, sagte er. „Nach heute.“
 
-„Ich bin stolz auf dich“, sagte sie. „Wie eine Freundin.“
+„Was hast du ihm gesagt?“
 
-„Mein Team lebt. Meistens.“ Er trank aus ihrer Flasche, als wäre das selbstverständlich, und gab sie zurück. „Ich habe ohne dich geführt.“
+„Dass er darf.“ Er sah sie an. „Vor einer Woche hätte ich gesagt, er soll die Nacht abwarten.“
 
-„Ich habe es gesehen.“
-
-Denis nickte und ging zu seinen Leuten hinaus.
+Mara nickte. Denis schraubte die Flasche zu und ging zu seinen Leuten hinaus.
 
 **[Weiter → 261]**
 
@@ -852,4 +832,3 @@ Mara Voss war Zivilistin, ohne Rüstung, ohne Rang, ohne Dienstausweis. Die Mark
 Mara ging weiter, Tür für Tür, Name für Name, ohne Orders.
 
 **Ende von Band 4, PanO-Track.**
-
