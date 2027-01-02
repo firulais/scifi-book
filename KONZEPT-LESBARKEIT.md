@@ -266,6 +266,14 @@ In ganzen Sätzen, ohne Abkürzungen wie „WIP“ oder „Kipppunkt“. Beispie
 ## 9. Guide für Folgebände
 Alles hier gilt für jeden neuen Band und jede neue Fassung. Einzelheiten stehen in den genannten Abschnitten.
 
+### Namen (von Rinaldo festgelegt, 02.01.2027)
+- Kein Vorname kommt in allen Bänden zweimal vor, außer es ist dieselbe Figur. Das gilt auch für Nebenpersonen, die nur in Kartenbeschreibungen stehen.
+- Schreibvarianten zählen als gleich (Paulo/Paolo, Mateus/Mateo/Matteo, Ines/Inés).
+- Gleicher Familienname nur bei Verwandten.
+- Bei einer Doppelung behält der erste Auftritt den Namen, der spätere wird umbenannt.
+- Vor jedem neuen Namen im Charakterbuch und in allen Manuskripten nachsehen, ob Vor- oder Familienname schon vergeben ist (KONZEPT-NAMEN-EINDEUTIG.md).
+- Neue Figuren mit Sprechrolle bekommen eine Charakterbuch-Karte mit Rufnamen. Beim Bauen darf keine neue Meldung „NAMENSVETTERN“ mit einem echten Personennamen erscheinen.
+
 ### Sprache (1)
 - Für Leser ohne Vorwissen: einfache, ganze Sätze, positiv formuliert.
 - Kein Fachjargon: nicht „Lage“, „WIP“, „Kipppunkt“, „Haupttrack“.
