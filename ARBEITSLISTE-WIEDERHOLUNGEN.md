@@ -133,7 +133,7 @@ Maschinell ermittelt (02.01.2027). Ein Eintrag „B ← A“ heißt: Abschnitt B
 
 ## band5/manuskript-aleph/akt3.md (1 stark, 2 prüfen)
 
-- [ ] stark: 156 ← 155
+- [x] stark: 156 ← 155 (doppelte Würfelfrage gestrichen)
 - [ ] prüfen: 136 ← 127; 149 ← 143
 
 ## band5/manuskript-aleph/akt4.md (0 stark, 3 prüfen)
@@ -146,7 +146,7 @@ Maschinell ermittelt (02.01.2027). Ein Eintrag „B ← A“ heißt: Abschnitt B
 
 ## band5/manuskript-pano/akt2.md (1 stark, 2 prüfen)
 
-- [ ] stark: 106 ← 105
+- [x] stark: 106 ← 105 (doppelte Würfelfrage gestrichen)
 - [ ] prüfen: 110 ← 105; 112 ← 111
 
 ## band5/manuskript-pano/akt3.md (0 stark, 8 prüfen)

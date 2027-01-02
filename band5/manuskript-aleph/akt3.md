@@ -676,16 +676,6 @@ Sela schrieb ihren eigenen Vermerk neben den von Mara: Wer sie war, für wen sie
 
 „Ja.“
 
-```wurf
-Frage: Schützt dein Vermerk Mara?
-Wer: Sela
-Zahl: 14
-Vorteil: Es gibt Zeugen.
-Vorteil: Die Kopie ist gesichert.
-Geschafft: Der Vermerk schützt Mara.
-Nicht geschafft: Man wird dich fragen, warum du nur zugesehen hast.
-```
-
 Die Vorsitzende stempelte beide Blätter. „Dann stehen Sie jetzt in derselben Akte wie die Leutnantin.“
 
 **[Weiter → 161]**

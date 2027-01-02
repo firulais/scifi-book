@@ -723,18 +723,6 @@ Auf der Bank daneben saß Denis mit seinem Buch. „Du hast beim dritten Mal gez
 
 „Streich das.“
 
-```wurf
-Frage: Kommt der Transport durch?
-Wer: Mara
-Zahl: 12
-Vorteil: Du trägst die getarnte Rüstung.
-Vorteil: Du hast die Menge am Tor geschützt.
-Geschafft: Garde und Kirche achten dich mehr.
-Nicht geschafft: Mara wird am Arm getroffen.
-Eintrag geschafft: Ruf:Kirche+1
-Eintrag nicht geschafft: Verl:Mara,Arm
-```
-
 „Nein“, sagte Denis und unterstrich es.
 
 **[Weiter → 111]**
