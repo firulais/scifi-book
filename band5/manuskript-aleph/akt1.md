@@ -281,17 +281,15 @@ Mara war früher Soldatin und lebte dann als Zivilistin. Sie hatte Lina getötet
 
 ## 15
 
-Prisha versorgte Noors Hände, und Milo stellte das Aufnahmegerät offen auf den Tisch. Dann erzählte Noor. „Lina Park darf vielleicht angehört werden, und Mara Voss bürgt für sie. Aber es gibt viele andere: Kinder, Soldaten, eine Großmutter namens Elena Quintana, ein Junge ohne Familie. Jemand markiert, wer zahlen kann. Jemand streicht, für wen sich niemand einsetzt.“
+Prisha versorgte Noors Hände, und Milo stellte das Aufnahmegerät offen auf den Tisch. Noor redete lange. Das Wichtigste kam zum Schluss.
 
-„Wer?“, fragte Sela.
+„Mein Kollege Elio Fontana arbeitet unten im Lizenzarchiv“, sagte sie. „Er hat Angst. Trotzdem schreibt er heimlich alles ab, auf Papier, weil er keinem Computer mehr traut. Wenn jemand beweisen kann, wer Namen gestrichen hat, dann er.“
 
-„Álvaro Seixas kommt mit Papieren, die echt aussehen. Ibarra macht Druck, damit Mara verschwindet. Und jemand in der Kirche lässt Türen offen. Wer das ist, weiß ich nicht. Aber mein Kollege Elio Fontana aus dem Archiv hat Angst und macht trotzdem Kopien. Auf Papier. Er traut keinem Computer mehr.“
+„Weiß Seixas von ihm?“
 
-Sela nickte. „Wir holen Elio, bevor Seixas ihn findet. Sie bleiben bei Prisha und Dakini. Kein Zeuge soll sterben, weil wir zu spät kommen.“
+„Noch nicht.“
 
-Noor griff nach Selas Hand. „Versprechen Sie, dass alle Namen gelesen werden. Nicht nur der von Lina.“
-
-„Ich verspreche, dass ich sie lese“, sagte Sela. „Damit fange ich an.“
+Sela nickte. „Dann sind wir zuerst bei Elio. Und Sie bleiben bei Prisha und Dakini.“
 
 **[Weiter → 19]**
 
@@ -309,19 +307,13 @@ Sela nickte. „Dafür kennen wir jetzt seine Tür. Die merken wir uns.“
 
 ## 17
 
-Prisha zog einen Splitter aus Selas Seite. „Du bist posthuman, nicht unsterblich“, sagte sie. „Dein Körper merkt sich jeden Schaden. Irgendwann wird es zu viel.“
+Prisha schickte alle an den Küchentisch. Dann nahm sie sich Dakinis Schulter vor. „Halt still“, sagte sie und lötete ein Kabel an.
 
-„Ich weiß“, sagte Sela. „Darum schreibe ich die Namen auf. Damit jemand weiß, wofür ich geblutet habe.“
+„Ich halte still“, sagte Dakini. „Ich frage nur: Werde ich nach diesem Einsatz abgeschaltet? Ich habe Namen gespeichert, die jemand loswerden will.“
 
-Dakini bewegte ihre reparierte Schulter. „Jetzt habe ich eine Narbe. Prisha sagt, das macht mich menschlicher. Ich finde, es macht mich nur teurer.“
+Sela setzte sich neben sie. „Nicht, solange ich etwas zu sagen habe. Du bist Zeugin, nicht Gerät. Dein Name kommt in den Bericht.“
 
-Milo brachte echten Kaffee. Noor trank ihn, als wäre die Wärme ein Beweis, dass sie noch lebte. Kian meldete, dass Seixas unterwegs war. Die Zeit wurde knapp. Trotzdem ließ Sela das Team kurz essen und lachen.
-
-„Wir gehen ins Archiv“, sagte sie dann. „Noor bleibt bei Prisha. Dakini, Kian und Milo kommen mit mir. Wir wollen Elio Fontana und die Listen, und wir wollen Seixas lebend. Keine Toten, wenn wir gut sind.“
-
-„Und Mara Voss?“, fragte Milo.
-
-„Sie wird dort sein. Hoffen wir, dass sie uns erkennt, bevor sie zuschlägt.“
+Dakini schwieg eine Weile. Bei ihr hieß das, dass sie gerührt war. Milo nutzte die Pause und zeichnete den Plan des Archivs auf eine Serviette: zwei Treppen, ein Wartungsgang, ein Computer. Zum ersten Mal an diesem Tag wusste jeder, wo er stehen würde.
 
 **[Weiter → 19]**
 
@@ -341,13 +333,9 @@ ALEPH meldete sich, glatt und weit weg: *Bericht erforderlich. Zeugen sichern. H
 
 ## 19
 
-Die Nacht nach der Klinik roch nach Kaffee und Desinfektionsmittel. Noor schlief unter Schutz. Prisha versorgte Dakini und Sela. Kian folgte Seixas. Irgendwo versteckte Noors Kollege Elio Fontana Papierkopien in seiner Jacke. Mara Voss hatte Selas Angebot bekommen oder würde es bald bekommen: Schutz für Lina, eine Anhörung und keine Pflicht zu dienen.
+Die Nacht war ruhig, aber nur draußen. Sela stand am Fenster. Unten lag Vatikanstadt-Neu mit Pilgern und Brunnen. Irgendwo dort trug Elio Fontana seine Abschriften in der Jacke. Irgendwo überlegte Mara Voss, ob sie den Eid der Kirche ablegen sollte: fünf Jahre Dienst für Linas Anhörung.
 
-Sela stand am Fenster. Unten lag Vatikanstadt-Neu mit Pilgern, Brunnen und Statuen. Die Kirche würde Mara anbieten: fünf Jahre Dienst für eine Anhörung. ALEPH bot ihr eine offene Tür.
-
-„Wir haben eine Nacht“, sagte Milo. „Dann kopiert Seixas die Listen, und Mara legt ihren Eid ab. Wofür nutzen wir die Nacht?“
-
-Sela musste entscheiden, wie sie die Zeugen, ihr Team und eine Frau schützte, die Nein sagen durfte.
+„Wir haben eine Nacht“, sagte Milo. „Dann kopiert Seixas die Listen. Wofür nutzen wir sie?“
 
 **[1]** Noor und Elio in ein sicheres Haus bringen, bevor Seixas sie findet. [Beziehung: Zeugen +1; Information: Kopien] → 20
 **[2]** Mara Voss noch einmal schreiben und alle Bedingungen offen nennen. [Beziehung: Mara; Ruf: fair] → 21
@@ -373,17 +361,13 @@ Dakini sagte leise: „Ich speichere alle Namen. Auch die, die Computer vergesse
 
 ## 21
 
-Sela schrieb Mara eine zweite Nachricht:
+Sela schrieb Mara ein zweites Mal. Diesmal stand alles offen darin: was die SSS will, was sie nicht versprechen kann und dass die Kirche mithören könnte.
 
-*Mara Voss, Noor Nasser lebt und sagt aus. Elio Fontana hat Kopien auf Papier. Samuel Adebayo wurde gestrichen, weil er arm ist. Lina Park steht auf einer Liste mit einem Preis. Unser Angebot gilt: Schutz und Anhörung, ohne Pflicht zu dienen. June soll aussagen. Ihre Erinnerung dient nur als Zeugnis. Wenn Sie die Kirche wählen, schützen wir Sie trotzdem, wenn wir können.*
+Nach einer Stunde kam eine Antwort, nur drei Sätze: *Du nennst auch das, was gegen dich spricht. Das tut hier sonst niemand. Ich entscheide morgen.*
 
-Milo las mit. „ALEPH wird fragen, warum wir keine Bedingungen versteckt haben.“
+„Das ist kein Ja“, sagte Milo.
 
-„Weil Mara versteckte Bedingungen sofort riecht. Ich will sie nicht kaufen. Sie soll selbst wählen.“
-
-„Gespeichert“, sagte Dakini. „Falls ALEPH es vergisst.“
-
-Sela dachte an Mara. Sie war früher Soldatin gewesen und lebte dann als Zivilistin. Sie hatte Lina getötet, weil Lina sie darum gebeten hatte. Die Kirche bot ihr einen Eid an, ALEPH eine offene Tür. Beides konnte ein Käfig sein. Sela wollte den Schlüssel nicht behalten.
+„Es ist auch kein Nein“, sagte Sela. Sie dachte an Mara, die Lina auf Linas eigene Bitte getötet hatte und seither damit leben musste. ALEPH wollte eine Zusage. Sela war mit der Antwort zufrieden. Wer nachdenken darf, ist noch frei.
 
 **[Weiter → 25]**
 
@@ -403,19 +387,15 @@ Milo pfiff leise. „Kirche, ALEPH und Garde an einem Ort. Das wird kein Ausflug
 
 ## 23
 
-Prisha versorgte Dakini und Sela. Milo brachte echten Kaffee. Noor schlief unter Schutz, Elio saß zitternd bei seinen Kopien, und Kian meldete, dass Seixas unterwegs war. Sela ließ das Team kurz essen und lachen. Wer nur noch funktioniert, sieht irgendwann nur noch Akten.
+Sela befahl eine Stunde Pause. Milo briet Eier, Kian erzählte von dem schlechtesten Café der Stadt, und sogar Noor lachte kurz. Niemand sprach über Listen.
 
-Prisha zog einen Splitter aus Selas Seite. „Du bist posthuman, nicht unsterblich. Irgendwann wird es zu viel.“
+Dann schlief das Team in Schichten. Sela hatte die erste Wache. Prisha blieb bei ihr sitzen. „Wann hast du zuletzt geschlafen?“
 
-„Darum schreibe ich die Namen auf. Damit jemand weiß, wofür ich geblutet habe.“
+„Richtig? Vor der Klinik.“
 
-Dakini bewegte ihre reparierte Schulter. „Ich will nicht abgeschaltet werden, Sela.“
+„Dann bin ich dran mit der Wache. Das ist eine ärztliche Anordnung.“
 
-„Wirst du nicht. Dein Name steht im Bericht, nicht nur deine Nummer.“
-
-Milo hob seine Tasse. „Auf Zeugen, die leben. Auf Samuel, der wieder auf die Liste kommt. Auf Mara, die Nein sagen darf.“
-
-Dann brachen sie zum Archiv auf.
+Sela wollte widersprechen und schlief stattdessen ein. Zwei Stunden später weckte Kian sie: „Seixas ist unterwegs zum Archiv.“ Das Team stand sofort auf, müde, aber satt und beisammen.
 
 **[Weiter → 25]**
 
@@ -459,97 +439,63 @@ Dann ging der Alarm los. Rauch zog durch die Gänge, oben fielen Schüsse. Zwei 
 
 ## 26
 
-Sela zog Elio durch den Wartungsgang. Oben kämpfte Mara gegen die beiden Söldner, und die Cubes klirrten in den Regalen. Elio weinte nicht, und das war schlimmer als Weinen. „Meine Hand hat gestempelt“, sagte er. „Samuel Adebayo hatte kein Geld und keine Familie. Ich habe gesehen, wie er gestrichen wurde, und geschwiegen, bis Noor fast gestorben ist.“
+Sela packte Elio am Arm und zog ihn in den Wartungsgang. Nach zwanzig Schritten standen sie vor einer verriegelten Tür. Der Alarm hatte sie geschlossen.
 
-„Dann sagen Sie es jetzt“, sagte Sela. „Laut, mit Namen und vor Zeugen.“
+Elio sank an der Wand hinunter. „Samuels Streichung trägt meinen Stempel“, sagte er. „Ich habe gesehen, dass er kein Geld und keine Familie hatte. Ich habe trotzdem gestempelt.“
 
-Am Ausgang warteten Prisha und Noor. Noor umarmte ihren Kollegen. Beide lebten, und beide waren Zeugen. Milo nahm Elios Aussage offen auf.
-
-Oben hörten die Schüsse auf. Mara hatte Seixas gefasst, lebend. Niemand war gestorben.
-
-„Die Kopien sind sicher“, sagte Kian über Funk. „Aber Seixas hat die Listen schon weiterverkauft. Er ist nur der Zwischenhändler. Jemand Größeres kauft die Plätze.“
-
-Sela sah auf Elios Papiere. Es war erst ein Anfang, und er würde noch etwas kosten.
+„Dann leben Sie lange genug, um das laut zu sagen“, sagte Sela und setzte ihre Schulter gegen die Tür. Hinter ihnen klirrten die Regale. Der Kampf kam näher.
 
 **[Weiter → 31]**
 
 ## 27
 
-Dakini trat in den Gang. „Ronja Kask, Jonah Krell, bitte legen Sie die Waffen nieder“, sagte sie ruhig. „Ich bin eine Kampfmaschine und habe sehr wenig Geduld mit Leuten, die auf Zeugen schießen.“
+Dakini trat mitten in den Gang und rief die Söldner beim Namen. Beide drehten sich zu ihr um. Genau das wollte sie. Der erste Schuss traf ein Regal, der zweite ihren Arm.
 
-Ronja schoss. Dakini wich blitzschnell aus. Inzwischen saß Kian schon am Computer. „Die Listen sind kopiert, der Verkauf ist gestoppt, und Seixas ist sauer“, meldete er. „Und Mara Voss kämpft wie eine Statue, die beschlossen hat, Menschen zu schützen.“
+Kian schlüpfte hinter ihnen zum Computer. Auf dem Bildschirm lief ein Balken. „Das ist schlimmer als gedacht“, flüsterte er über Funk. „Seixas kopiert die Listen nicht nur. Er schickt sie gerade weg. Ich brauche noch zwei Minuten.“
 
-Jonah stach nach Dakini, und wieder flogen Funken. Sie brach ihm nicht den Arm. Sie hielt ihn nur fest, bis er aufgab. „Sie heißen Jonah Krell, und Sie leben“, sagte sie. „Das ist mehr, als Ihr Auftraggeber Ihnen versprochen hätte.“
-
-Sela sah durch den Rauch, wie Seixas vor Mara die Hände hob. Zwei Teams hatten dasselbe Ziel erreicht, ohne dass jemand starb. ALEPH würde einen Bericht verlangen, und Sela würde die Namen hineinschreiben.
-
-„Der Computer ist gesichert“, sagte Kian. „Aber die Listen sind schon draußen. Jemand kauft Lizenzen wie Aktien.“
+„Dann bekommst du drei“, sagte Dakini und blieb stehen.
 
 **[Weiter → 31]**
 
 ## 28
 
-„Mara Voss!“, rief Sela durch den Rauch. Die Hellebarde stoppte knapp vor Ronjas Rippen. „Ich bin Sela Armitage von der SSS. Wir wollen Ihnen Lina nicht wegnehmen. Wir wollen Noor und Elio lebend herausholen und Seixas stoppen.“
+„Mara!“, rief Sela durch den Rauch. „Er muss leben! Nur lebend kann er sagen, wer die Plätze kauft.“
 
-Mara sah sie an. Ihre Augen waren müde und sehr ehrlich. „Dein Angebot war fair, Sela.“
+Die Hellebarde blieb in der Luft stehen. Mara drehte den Kopf nicht. „Er hat Linas Namen einen Preis gegeben.“
 
-„Es gilt noch, auch wenn du jetzt in der Garde bist.“
+„Ich weiß. Und wenn er stirbt, behält der Käufer sein Geld und seinen Namen.“
 
-„Fünf Jahre Eid für eine Anhörung für Lina. Ich habe gewählt.“
-
-„Du hast Lina gewählt, nicht die Kirche. Das respektiere ich.“ Sela trat näher, mit offenen Händen. „Seixas verkauft die Listen. Wenn du ihn lebend fasst, redet er. Wenn wir die Zeugen schützen, reden sie auch.“
-
-Mara senkte die Hellebarde. „Dann soll niemand sterben.“
-
-„Niemand“, sagte Sela. „Darauf einigen wir uns.“
-
-Seixas lächelte nervös und legte seinen Datenspeicher auf den Boden. Draußen läuteten Glocken, als wäre nichts geschehen. Sela hasste diesen Klang. Gerade waren Menschen fast zur Ware geworden.
+Ein langer Atemzug. Dann drehte Mara die Waffe um und hielt Seixas nur noch mit dem Schaft zurück. „Du hast eine Minute, Sela. Sag deinen Leuten, sie sollen sich beeilen.“
 
 **[Weiter → 31]**
 
 ## 29
 
-Milo ging mit erhobenen Händen auf Hedda Lindqvist zu, eine Hauptfrau der Garde. Im Archiv hing Rauch, und Garde und SSS beobachteten einander. „Milo Ferreira, Vermittler der SSS. Wir haben zwei Zeugen und Kopien der Listen. Wir schießen nicht auf die Garde, und wir bitten die Garde, nicht auf uns zu schießen. So fängt jede gute Zusammenarbeit an.“
+Milo rief Hedda Lindqvist über den offenen Funk, damit jeder mithören konnte. „Hauptfrau, in Ihrem Archiv stehen gleich zwei Truppen im Rauch und sehen nichts. Eine davon ist meine. Bitte sagen Sie Ihren Leuten, dass wir die ohne Helm sind.“
 
-Lindqvist sah ihn lange an. „ALEPH in meinem Archiv.“
+Eine Weile kam nichts. Dann sagte Lindqvist: „Meine Leute halten an der Treppe. Sie haben drei Minuten, Vermittler. Danach räumen wir das Archiv, und wer eine Waffe trägt, liegt am Boden.“
 
-„Menschen in Ihrem Archiv, Hauptfrau. Eine davon ist Mara Voss. Sie kämpft gerade gegen Seixas. Wir helfen ihr, oder wir stehen ihr im Weg. Sie entscheiden, was später in Ihrer Akte steht.“
-
-Prisha brachte Noor und Elio in Sicherheit, Dakini hielt den Gang, und Kian sicherte den Computer. Lindqvist senkte ihre Waffe ein kleines Stück. „Die Zeugen stehen unter dem Schutz der Garde. Beide Seiten bekommen Kopien. Seixas bleibt am Leben.“
-
-Milo atmete aus. „Einverstanden. Sehen Sie? Langsam sprechen hilft.“
-
-Er schrieb alles offen mit. So konnte später niemand behaupten, es sei nur ein Missverständnis gewesen.
+„Drei Minuten“, wiederholte Milo. „Sela, du hast sie gehört.“
 
 **[Weiter → 31]**
 
 ## 30
 
-Prisha kam durch den Wartungsgang und versorgte die Verwundeten, während Mara gegen die beiden Söldner kämpfte. Auf einer von Elios Kopien fand sie den Namen des gestrichenen Jungen. „Samuel Adebayo“, las sie laut, damit er wieder ein Mensch war und kein Eintrag. „Elena Quintana. Liis Tamm. Lina Park.“
+Prisha fand hinter einem Regal eine Archivkiste, die gerade Feuer fing. Darauf stand: gestrichene Anträge. Obenauf lag die Akte von Samuel Adebayo.
 
-Dann verband sie Ronjas Rippen, Jonahs Hand, Selas Wange und Dakinis Schulter. „Hier wird niemand wie eine Sache behandelt“, sagte sie. „Auch Söldner nicht.“
+Sie schlug die Flammen mit ihrer Jacke aus. „Wenn das verbrennt, hat es den Jungen nie gegeben“, sagte sie und klemmte die Akte unter den Arm. Dann erst sah sie auf ihre Hände. Sie waren rot und voller Blasen.
 
-Kian sicherte den Computer, Milo sprach mit der Garde, und Sela brachte Elio hinaus. Seixas hob vor Mara die Hände und begann sofort zu verhandeln.
-
-„Der Computer ist gesichert“, meldete Kian. „Aber die Listen sind schon draußen. Jemand kauft Lizenzen wie Aktien.“
-
-Sela sah auf Samuels Namen. Das war erst ein Anfang, und er würde noch etwas kosten.
+Hinter ihr schrie Ronja Kask auf. Ein Regal war auf sie gestürzt. Prisha seufzte, drückte Milo die Akte in die Hand und kroch zurück in den Rauch.
 
 **[Weiter → 31]**
 
 ## 31
 
-Im Archiv wurde um Namen gekämpft. Seixas stand am Computer, bewacht von den Söldnern Ronja Kask und Jonah Krell. Mara Voss, seit heute Offizierin der Garde, kämpfte mit der Hellebarde und blutete schon.
+Der Kampf stand auf der Kippe. Seixas klammerte sich an den Computer, Ronja Kask und Jonah Krell luden nach, und Mara blutete. Oben sammelte sich die Garde.
 
-Auch die anderen waren in der Nähe. June Park, die Lina liebt, wartete mit Linas Cube in der Kapelle. Denis Adeyemi schrieb Namen in ein Buch aus Papier. Elio hielt seine Kopien fest, und Noor war in Sicherheit.
+Auf dem Platz warteten Freunde: June Park mit Linas Cube und Denis Adeyemi mit seinem Notizbuch aus Papier. Sie konnten nicht helfen.
 
-Sela kam mit ihrem Team durch den Wartungsgang. ALEPH verlangte einen Bericht. Sela wollte zuerst die Menschen retten.
-
-„Mara hat die Kirche gewählt“, sagte Milo.
-
-„Sie hat Lina gewählt“, sagte Sela. „Wir helfen ihr, ohne ihr im Weg zu stehen. Und wir lesen die Namen laut, bevor jemand sie verkauft.“
-
-Mara rief durch den Rauch, Seixas lächelte nervös, und die Garde beobachtete Selas Leute misstrauisch. Sela musste schnell entscheiden, bevor die Listen verschwanden.
+ALEPH verlangte einen Bericht. „Später“, sagte Sela. Sie hatte nur Zeit für eine Sache.
 
 **[1]** Dakini und Kian sichern den Computer und halten die angeheuerten Kämpfer auf. [Mission: Terminal; Information: Listen] → 32
 **[2]** Mara Voss im Rauch decken, ohne ihr die Entscheidung abzunehmen. [Beziehung: Mara; Ruf: fair] → 33
@@ -602,69 +548,51 @@ Seixas legte seinen Datenspeicher auf den Boden. Draußen läuteten Glocken, als
 
 ## 34
 
-Sela zog Elio durch den Wartungsgang, während Mara gegen die Söldner kämpfte. Elio hielt seine Kopien fest. „Ich habe gesehen, wie Samuel gestrichen wurde“, sagte er. „Kein Geld, keine Familie. Ich habe selbst gestempelt und geschwiegen, bis Noor fast gestorben ist.“
+Sela nahm Elio und Noor in die Mitte und lief. Am Ausgang stand ein Mann der Garde und hob das Gewehr. Noor blieb nicht stehen. „Noor Nasser, Stempelstelle“, sagte sie laut. „Das ist Elio Fontana, Archiv. Wenn uns heute etwas passiert, haben Sie es gesehen.“
 
-„Dann sagen Sie es jetzt. Laut, mit Namen und vor Zeugen.“
+Der Mann ließ sie durch.
 
-Am Ausgang warteten Prisha und Noor. Noor umarmte Elio, und Milo nahm seine Aussage offen auf. Sela las jeden Namen aus den Kopien vor: Samuel Adebayo, Elena Quintana, Liis Tamm, Lina Park.
-
-Oben hörten die Schüsse auf. Mara hatte Seixas lebend gefasst. Niemand war gestorben.
-
-„Die Kopien sind sicher“, sagte Kian über Funk. „Aber Seixas hat die Listen schon weiterverkauft. Jemand Größeres kauft die Plätze.“
-
-Sela sah auf das Papier. Es war erst ein Anfang, und er würde noch etwas kosten.
+Draußen sagte Elio die Namen aus seinen Abschriften auf, ohne hinzusehen. Er konnte sie auswendig. Hinter ihnen verstummten die Schüsse. „Mara hat Seixas“, meldete Kian. „Er lebt.“
 
 **[Weiter → 37]**
 
 ## 35
 
-Milo ging mit erhobenen Händen auf Hedda Lindqvist zu, eine Hauptfrau der Garde. „Wir haben zwei Zeugen und Kopien der Listen“, sagte er. „Wir schießen nicht auf die Garde. Bitte schießen Sie nicht auf uns.“
+Milo stellte sich auf die Treppe, genau zwischen die Garde und sein eigenes Team. „Wer schießen will, muss an mir vorbei“, sagte er. „Ich bin nicht schwer zu treffen, aber sehr schwer zu erklären.“
 
-Lindqvist sah ihn lange an. „ALEPH in meinem Archiv.“
+Hedda Lindqvist kam die Stufen herunter. „Warum sollte ich Ihnen glauben?“
 
-„Menschen in Ihrem Archiv, Hauptfrau. Mara Voss kämpft dort gegen Seixas. Wir helfen ihr oder stehen ihr im Weg. Sie entscheiden, was später in Ihrer Akte steht.“
+Milo hielt ihr sein Aufnahmegerät hin. „Weil alles offen mitläuft. Nehmen Sie es. Behalten Sie es.“
 
-Prisha brachte Noor und Elio in Sicherheit, Dakini hielt den Gang, und Kian sicherte den Computer. Lindqvist senkte ihre Waffe ein kleines Stück. „Die Zeugen stehen unter dem Schutz der Garde. Beide Seiten bekommen Kopien. Seixas bleibt am Leben.“
-
-„Einverstanden“, sagte Milo. „Sehen Sie? Langsam sprechen hilft.“
-
-Oben fasste Mara den Händler. Unten wurden Namen gerettet statt verkauft. Milo schrieb alles offen mit, damit es später niemand abstreiten konnte.
+Sie nahm es nicht, aber sie hob die Hand. Hinter ihr sanken die Gewehre. Unten rief Mara: „Seixas ist gefasst. Lebend.“ Lindqvist nickte. „Dann reden wir oben. Alle, und ohne Waffen.“
 
 **[Weiter → 37]**
 
 ## 36
 
-Prisha versorgte die Söldner Ronja Kask und Jonah Krell. Ronja hielt sich die Rippen, Jonah die Hand. Mara hatte ihre Hellebarde gesenkt.
+Prisha verband zuerst Ronja Kask, dann Jonah Krell. Beide hatten aufgegeben. „Wer hat euch bezahlt?“
 
-„Ihr lebt“, sagte Prisha. „Jetzt sagt, wer euch bezahlt hat, wer die Listen kauft und wer Samuel Adebayo gestrichen hat. Dann entscheidet ein Gericht und nicht Seixas.“
+Ronja sah zu Seixas hinüber, den Mara festhielt. „Er. Aber er ist nur der Bote. Die Plätze verkauft ein gewisser Caspar Roux. Dahinter steht jemand mit einem amtlichen Siegel. Ich habe es einmal gesehen, es war beschädigt.“
 
-Ronja sah zu Seixas, der schon verhandelte, und dann zu Mara, die sie verschont hatte. „Ein gewisser Caspar Roux verkauft die Plätze“, sagte sie. „Seixas ist nur sein Bote im guten Anzug. Dahinter steht jemand mit einem amtlichen Siegel. Das Siegel war beschädigt.“
+Jonah lachte und hielt sich die Seite. „Uns hat man gesagt, hier stören nur kleine Leute.“
 
-Jonah lachte, obwohl es ihm wehtat. „Man hat uns gesagt: keine Zeugen mit hohem Rang. Von Zeugen mit Namen hat niemand geredet.“
-
-Sela merkte sich jedes Wort. Seixas legte seinen Datenspeicher auf den Boden.
+„Die kleinen Leute haben euch gerade verbunden“, sagte Prisha.
 
 **[Weiter → 37]**
 
 ## 37
 
-Nach dem Kampf roch das Archiv nach Rauch und Papier. Seixas lebte und verhandelte schon wieder. Die beiden Söldner lebten und schwiegen. Elio und Noor lebten und redeten. Mara Voss stand in ihrer Rüstung neben June Park, die Linas Cube in einem kleinen Kästchen hielt. Denis Adeyemi schrieb Namen in sein Papierbuch, weil man Handschrift nicht heimlich löschen kann.
+Eine Stunde später war der Rauch abgezogen. Seixas saß gefesselt auf einer Kiste und machte schon wieder Angebote. Mara stand in ihrer Rüstung neben June.
 
-ALEPH meldete sich in Selas Kopf: *Bericht erforderlich. Zeugen sichern. Handel mit Lizenzen hat Vorrang.*
+Hedda Lindqvist trat zu Sela. „Die Garde schützt die Zeugen, Armitage. Ihre Leute dürfen dabeibleiben. Das ist kein Bündnis.“
 
-„Der Bericht kommt“, sagte Sela laut, damit Milo es hörte und ALEPH es lernte. „Mit Namen.“
+„Nein. Wir wollen nur zufällig dasselbe.“
 
-Hedda Lindqvist von der Garde trat zu ihr. „Die Garde schützt die Zeugen, und die SSS auch. Das ist kein Bündnis, Armitage. Wir wollen nur zufällig dasselbe.“
+Mara sah herüber. „Gilt dein Angebot noch, jetzt, wo ich eine Uniform trage?“
 
-„Zufällig dasselbe zu wollen rettet Leben, Hauptfrau. Bündnisse retten oft nur Akten.“
-
-Mara sah Sela an. „Gilt dein Angebot noch?“
-
-„Es gilt. Und wenn die Kirche dich zerbricht, komm zu mir.“
+„Auch dann. Wenn die Kirche dich zerbricht, komm zu mir.“
 
 „Ich zerbreche nicht“, sagte Mara. „Ich trage nur schwer.“
-
-Sela nickte. Darin waren sie verschieden, und gerade deshalb brauchten sie einander.
 
 **[1]** Die vollständige Aussage von Noor und Elio aufnehmen. [Information: Zeugen; Beziehung: Noor/Elio] → 38
 **[2]** Kian nach den Käufern der Listen suchen lassen. [Information: Käufer; Alarm: steigt] → 39
@@ -674,29 +602,25 @@ Sela nickte. Darin waren sie verschieden, und gerade deshalb brauchten sie einan
 
 ## 38
 
-Noor und Elio redeten bis in die Nacht. Prisha versorgte sie, Milo nahm alles offen auf, und Dakini stand an der Tür. Ein Name nach dem anderen fiel: Lina Park, Samuel Adebayo, Elena Quintana, Liis Tamm.
+Bis tief in die Nacht redeten Noor und Elio. Dann stritten sie. „Du hast gestempelt“, sagte Noor leise.
 
-„Jemand markiert alle, die zahlen können“, sagte Noor. „Und jemand streicht die anderen. Seixas ist nur die Hand. Der Kopf sitzt höher: in der Kirche, bei Ibarra oder bei jemandem, der Lizenzen kauft wie Aktien.“
+„Ja. Und du hast weggesehen.“
 
-Elio legte seine Kopien auf den Tisch. „Ich will, dass Samuel wieder auf die Liste kommt“, sagte er. „Nicht als Fall, sondern als Junge, der zurückkommen darf, wenn er will.“
+Lange sagte keiner etwas. Milo ließ das Gerät laufen. Dann schrieben beide auf ein Blatt, an welchen Tagen Namen verschwunden waren. Die Tage stimmten überein. Es waren immer die Abende vor einer Sitzung, und immer hatte jemand mit höherem Rang den Raum benutzt.
 
-Sela schrieb Samuels Namen an den Anfang ihres Berichts. ALEPH würde ihn lesen müssen. „Er kommt wieder darauf“, sagte sie. „Und wir finden heraus, wer ihn gestrichen hat.“
-
-„Ich habe alle Namen gespeichert“, sagte Dakini leise. „Auch die, die ALEPH vielleicht vergisst.“
+„Das ist mehr als eine Aussage“, sagte Sela. „Das ist ein Muster.“
 
 **[Weiter → 43]**
 
 ## 39
 
-Kian folgte den Käufern durch Garagen und Cafés. „Familien zahlen für Hoffnung“, meldete er. „Ein Konzern will tote Soldaten zurückholen, bevor sie aussagen können. Seixas verkauft Plätze auf Listen, die noch gar nicht gültig sind. Und jemand schützt ihn: Im Archiv bleiben Türen offen, Ibarra macht Druck, und die Kirche schweigt.“
+Kian meldete sich erst nach Mitternacht. „Ich habe einen Käufer gefunden. Es ist kein Verbrecher, jedenfalls sieht er nicht so aus. Ein Vater. Er hat seine Wohnung verkauft, damit seine Tochter auf der Liste nach vorne rückt.“
 
-Sela stand auf dem Platz vor Vatikanstadt-Neu, die Wange genäht. „Wir brauchen den Kopf dahinter“, sagte sie. „Wer kauft die Rückkehr und streicht Samuel, weil er arm ist?“
+Sela schwieg kurz. „Weiß er, wen sie dafür nach hinten schieben?“
 
-„Noch habe ich keinen Namen“, sagte Kian. „Aber eine Spur führt zur Raumstation San Pietro. Dort hat das Lizenzarchiv eine Außenstelle. Dort wird auch über Lina entschieden.“
+„Er hat nicht gefragt.“
 
-Milo pfiff leise. „Kirche, ALEPH und Garde an einem Ort. Das wird kein Ausflug.“
-
-„Nein“, sagte Sela. „Es wird etwas kosten, aber kein Menschenleben.“ Noor und Elio schliefen unter Schutz. Sela wusste: Zeugen bleiben nur am Leben, wenn jemand über sie wacht.
+Kian hatte noch etwas: Das Geld des Vaters lief über Caspar Roux an eine Adresse auf der Raumstation San Pietro. „Dort ist die Außenstelle des Lizenzarchivs. Dort wird auch über Lina entschieden.“
 
 **[Weiter → 43]**
 
@@ -718,19 +642,13 @@ Mara trat aus der Kapelle. „Wir sehen uns wohl auf San Pietro.“
 
 ## 41
 
-Sela und Hedda Lindqvist schrieben eine gemeinsame Liste der Zeugen. Darauf standen Noor Nasser, Elio Fontana, June Park, Mara Voss und Denis Adeyemi, dazu die Söldner Ronja Kask und Jonah Krell, der Schütze Dario Venn und der Händler Álvaro Seixas. Sie alle sollten am Leben bleiben.
+Sela und Hedda Lindqvist setzten sich an einen Tisch und schrieben auf, wer als Zeuge geschützt werden muss. Hedda schrieb die Namen ihrer Leute dazu. Sela hatte nicht darum gebeten.
 
-„Die Garde schützt die Zeugen, und die SSS auch“, sagte Hedda. „Das ist kein Bündnis, Armitage.“
+Dann kamen sie zu Seixas. „Muss der wirklich auf die Liste?“, fragte Hedda.
 
-„Nein. Wir wollen nur dasselbe, und das rettet Leben.“
+„Gerade er. Wer ihn zum Schweigen bringen will, zahlt gut.“
 
-Mara sah Sela an. „Gilt dein Angebot noch?“
-
-„Es gilt. Schutz und Anhörung, ohne Pflicht zu dienen. Wenn die Kirche dich zerbricht, komm zu mir.“
-
-„Ich zerbreche nicht. Ich trage nur schwer.“
-
-ALEPH verlangte den Bericht. Sela schrieb zuerst die Namen und dann die Zahlen. Samuel Adebayo stand ganz oben, damit seine Streichung nicht das letzte Wort behielt.
+Hedda überlegte und schrieb den Namen hin. „Zwei Wachen, Tag und Nacht. Eine von der Garde, eine von euch. Dann passt jede auf die andere auf.“
 
 **[Weiter → 43]**
 
@@ -752,15 +670,13 @@ Sela wusste: Zeugen bleiben nur am Leben, wenn jemand über sie wacht.
 
 ## 43
 
-Nach dem Kampf im Archiv war klar, dass es um viel mehr ging als um einen Einbruch. Seixas saß in einer Zelle und verhandelte. Noor und Elio redeten bis in die Nacht. Mara stand in ihrer Rüstung neben June, Denis schrieb Namen auf, und die Garde schützte die Zeugen. ALEPH verlangte einen Bericht.
-
-Sela las leise die Namen der Geretteten und der Gefährdeten: Lina Park, Samuel Adebayo, Elena Quintana, Liis Tamm. Dakini speicherte alle. Kian folgte den Käufern, Milo vermittelte, Prisha heilte.
+Am Abend saß Seixas in einer Zelle, und die Zeugen standen unter Schutz. Trotzdem war niemand erleichtert. Die Käufer waren frei, und auf der Raumstation San Pietro liefen die Vorbereitungen für die Anhörungen.
 
 „Was jetzt kommt, wird schlimmer“, sagte Dakini.
 
-„Es wird ehrlicher“, sagte Sela. „Das ist meistens schlimmer. Aber nur so werden Menschen nicht zur Ware.“
+„Es wird ehrlicher“, sagte Sela. „Das ist meistens schlimmer.“
 
-Zuerst lag noch eine Nacht vor ihnen. Sela konnte die Zeugen befragen, die Käufer jagen, Mara und June Zeit geben oder ALEPH einen Bericht schicken.
+Eine Nacht blieb noch.
 
 **[1]** Die vollständige Aussage von Noor und Elio aufnehmen, Samuel zuerst. [Information: Zeugen; Beziehung: Noor/Elio] → 44
 **[2]** Kian nach den Käufern, nach Caspar Roux und nach der Spur zur Raumstation San Pietro suchen lassen. [Information: Käufer; Alarm: steigt] → 45
@@ -770,65 +686,49 @@ Zuerst lag noch eine Nacht vor ihnen. Sela konnte die Zeugen befragen, die Käuf
 
 ## 44
 
-Noor und Elio redeten bis in die Nacht. Prisha versorgte sie, Milo nahm alles offen auf, Dakini stand an der Tür. Samuel kam zuerst: ein Junge ohne Familie, gestrichen. Dann Elena Quintana, eine Großmutter, für die sich niemand einsetzt. Liis Tamm, die arm ist. Lina Park, die vielleicht angehört wird.
+Noor begann, doch Sela unterbrach sie sanft: „Erzählen Sie zuerst von Samuel.“
 
-„Jemand markiert alle, die zahlen können, und streicht die anderen“, sagte Noor. „Seixas ist nur die Hand. Der Kopf sitzt höher.“
+Elio holte einen Zettel heraus. Es war der Antrag des Jungen. In dem Feld für Angehörige stand nichts. Unten hatte Samuel selbst etwas dazugeschrieben, in krakeliger Schrift: Er wolle wieder Fußball spielen.
 
-Elio legte seine Kopien auf den Tisch. „Ich will, dass Samuel wieder auf die Liste kommt. Als Junge, der zurückkommen darf, wenn er will.“
-
-Sela schrieb Samuels Namen an den Anfang ihres Berichts. „Er kommt wieder darauf“, sagte sie. „Und wir finden heraus, wer ihn gestrichen hat.“
-
-„Alle Namen sind gespeichert“, sagte Dakini leise.
+Niemand sagte etwas. Prisha stand auf und sah aus dem Fenster. Dann nahm Milo beide Aussagen auf, Satz für Satz, mit Datum und Uhrzeit. „Damit hat der Junge jetzt jemanden“, sagte Sela. „Uns.“
 
 **[Weiter → 49]**
 
 ## 45
 
-Kian verfolgte die Käufer. „Ein Konzern will tote Soldaten zurückholen, bevor sie aussagen können“, meldete er. „Seixas verkauft Plätze, Caspar Roux verkauft Wartelisten. Ibarra macht Druck, die Kirche lässt Türen offen, und dazu gibt es ein beschädigtes amtliches Siegel. Die Spur führt zur Raumstation San Pietro. Dort wird auch über Lina entschieden.“
+Kian folgte der Spur des Geldes. Caspar Roux hatte ein Büro hinter einer Wäscherei. „Er führt ein Buch“, flüsterte Kian. „Neben jedem Namen steht eine Zahl. Neben manchen steht auch ein Datum.“
 
-Sela stand auf dem Platz. „Wer kauft die Rückkehr und streicht Samuel, weil er arm ist?“
+„Wessen Datum?“
 
-„Noch habe ich keinen Namen. Aber vor den Anhörungen verschwinden Zeugen. Der nächste könnte Cosmin Varga sein, der Lizenzen prüft. Oder Siobhan Halloran.“
+„Die Tage vor den Anhörungen. Cosmin Varga, der Lizenzen prüft. Siobhan Halloran. Ich glaube, bis dahin sollen sie verschwunden sein.“
 
-Milo pfiff leise. „Das wird kein Ausflug.“
-
-„Nein“, sagte Sela. „Es wird etwas kosten, aber kein Menschenleben.“ Noor und Elio schliefen unter Schutz. Jemand musste über sie wachen.
+Dann hörte Sela eine Tür. Kian flüsterte nicht mehr. Erst nach langen Sekunden kam wieder seine Stimme: „Er hat mich nicht gesehen. Aber das Buch nimmt er mit nach San Pietro.“
 
 **[Weiter → 49]**
 
 ## 46
 
-Mara und June sprachen in der Kapelle, mit Linas Cube zwischen sich. Sela hielt Wache und hörte nicht zu. Sie half, ohne sich einzumischen.
+June kam zuerst aus der Kapelle. Sie setzte sich neben Sela auf die Stufen. „Sie hat mir erzählt, was Lina zuletzt gesagt hat“, sagte sie. „Alles. Auch den Teil, der mir wehtut.“
 
-Dakini stand neben ihr. „June liebt Lina, Mara fühlt sich schuldig, und Lina kann nicht mitreden“, sagte sie. „Trotzdem ist das hier der ehrlichste Raum im ganzen Haus.“
+Sela fragte nicht nach dem Teil.
 
-„Du lernst dazu“, sagte Sela.
-
-„Ich speichere. Lernen ist, wenn es wehtut.“
-
-June kam mit roten Augen heraus. „Mara bleibt bei der Garde, fünf Jahre lang, damit Lina angehört wird. Wenn ALEPH Lina jemals wie eine Ware behandelt, komme ich zu dir. Und ich werde nicht höflich sein.“
-
-„Gut“, sagte Sela.
-
-Mara trat aus der Kapelle. „Wir sehen uns auf San Pietro.“
-
-„Dort lesen wir die Namen laut, bevor jemand sie verkauft.“
-
-Alle drei dachten dasselbe: Die Rückkehr eines Menschen darf kein Geschäft sein.
+Später kam Mara dazu. Sie setzte sich nicht neben June, sondern eine Stufe tiefer. Nach einer Weile legte June ihr die Hand auf die gepanzerte Schulter. Es war noch keine Vergebung. Dakini sah es und sagte ausnahmsweise nichts.
 
 **[Weiter → 49]**
 
 ## 47
 
-Sela schrieb ihren Bericht. Sie begann nicht mit Zahlen, sondern mit Namen: Samuel Adebayo, Lina Park, Noor Nasser, Elio Fontana, Elena Quintana, Liis Tamm, June Park, Mara Voss und alle anderen. Erst danach kamen der Handel mit Lizenzen, die Spur nach San Pietro und die Nachricht, dass niemand gestorben war.
+Sela schrieb ihren Bericht und begann mit den Namen der Menschen. Erst danach kam der Handel mit Lizenzen.
 
-ALEPH antwortete: *Die Form ist falsch. Bitte nach Wichtigkeit ordnen.*
+ALEPH antwortete sofort: *Die Form ist falsch. Bitte nach Wichtigkeit ordnen.*
 
-„Das habe ich“, sagte Sela laut, damit Milo es hörte und ALEPH es lernte. „Zuerst die Menschen. Wer die Rückkehr verkauft, streicht zuerst die Namen. Wir schreiben sie wieder hin.“
+„Das habe ich“, sagte Sela.
 
-Milo las mit und nickte. „Ich habe alle gespeichert“, sagte Dakini. „Auch meinen eigenen. Ich heiße Dakini, und ich bin eine Zeugin.“
+*Die Reihenfolge verzögert die Bearbeitung.*
 
-Sela lächelte. „Steht im Bericht.“
+„Dann lest ihr eben eine Minute länger.“
+
+ALEPH schwieg. Das kam selten vor. Dann erschien eine neue Zeile: *Namensliste übernommen. Vermerk: Vorgang auffällig.* Sela lächelte. Milo nicht. „Auffällig heißt, dass jemand nachsieht“, sagte er. „Auch bei uns.“
 
 **[Weiter → 49]**
 
@@ -850,15 +750,11 @@ Noor griff nach Selas Hand. „Lesen Sie alle Namen. Nicht nur den von Lina.“
 
 ## 49
 
-Am Ende dieser Nacht standen zwei Teams auf demselben Platz. Sie gehörten nicht zusammen, aber sie hatten dieselben Namen gelesen.
-
-Seixas saß in seiner Zelle. Noor und Elio schliefen, bewacht von Garde und SSS. Samuel stand wieder auf einer Liste, weil Elio seinen Namen laut gesagt hatte. Dario lebte und würde aussagen. Mara Voss war jetzt Offizierin der Garde, und June hielt Linas Cube.
-
-Doch es war nicht vorbei. Ibarra und Seixas machten weiter Druck. Auf der Raumstation San Pietro sollten bald die Anhörungen beginnen. Und Kian nannte weitere Zeugen, die verschwinden könnten: Cosmin Varga, Siobhan Halloran und Pilar Ortega.
+Gegen Morgen stand Sela wieder auf dem Platz. Die Brunnen liefen, und die ersten Pilger kamen, als wäre nichts geschehen.
 
 „Eine Entscheidung noch, bevor es weitergeht“, sagte Milo.
 
-Sela sah auf die Liste. Ganz oben stand Samuel, darunter Lina. Sie musste entscheiden, wie sie die Nacht beendete.
+Sela war müde. Aber was sie jetzt tat, würde zeigen, was ihr am wichtigsten war.
 
 **[1]** Den Händler Seixas in der Zelle befragen und die Namen der Käufer verlangen. [Information: Seixas; Ruf: kalt] → 50
 **[2]** Samuel Adebayo wieder offiziell auf die Warteliste setzen lassen. [Namen: Samuel; Vorschrift] → 51
@@ -916,64 +812,48 @@ Auf der Raumstation San Pietro warteten die Anhörungen. Sela musste die Zeugen 
 
 ## 53
 
-Sela schickte ALEPH ihren Bericht. Sie stritt nicht über die Form. Sie erklärte nur, was zuerst kommt: die Namen. Samuel Adebayo, Lina Park, Noor Nasser, Elio Fontana und alle anderen, auch Cosmin Varga, der in Gefahr war. Erst danach kamen der Handel mit Lizenzen und die Spur nach San Pietro.
+Sela schickte ALEPH den Bericht, mit den Namen ganz vorne. Die Antwort kam nach wenigen Sekunden: *Bericht angenommen. Form abweichend. Eure Abfragen werden ab sofort geprüft.*
 
-ALEPH antwortete: *Bericht angenommen. Zeugen sichern. Handel mit Lizenzen hat Vorrang.*
+„Sie haben ihn gelesen“, sagte Sela.
 
-„Mit Namen“, sagte Sela laut, damit Milo es hörte und ALEPH es lernte.
+„Sie haben auch uns gelesen“, sagte Milo.
 
-„Ich habe alle gespeichert“, sagte Dakini. „Auch meinen eigenen. Ich will nicht abgeschaltet werden.“
+Dakini wurde still. „Wenn ALEPH prüft, prüft es auch mich.“
 
-Prisha versorgte sie, und Milo kochte Kaffee. Kian hatte Cosmin Varga in der Schlange vor einem Café entdeckt. Der Mann wusste noch nicht, dass er ein Zeuge war.
+„Dann prüft es eine Zeugin“, sagte Sela. „Ich stehe daneben.“
 
-Sela stand auf. „Wir holen ihn, bevor die Händler es tun.“
+Kurz darauf meldete sich Kian. Er hatte Cosmin Varga vor einem Café entdeckt. Der Mann ahnte noch nicht, dass er in Gefahr war.
 
 **[Weiter → 55]**
 
 ## 54
 
-Das Team aß in einer kleinen Küche, die nach Brot und Kaffee roch. Prisha versorgte Dakini und Sela. Milo kochte. Kian erzählte von Garagen und Schulden, bis ihm nicht mehr zum Lachen war und sie über die Menschen sprachen: Samuel, Lina, Noor, Elio, June, Mara, Dario und den nächsten Zeugen, Cosmin.
+Das Team aß in einer kleinen Küche, die nach Brot roch. Milo kochte viel zu viel. Kian behauptete, er habe als Aufklärer noch nie so gut versteckt gegessen.
 
-„Du bist posthuman, nicht unsterblich“, sagte Prisha zu Sela.
+Dann fragte Prisha: „Wen habt ihr zu Hause, der wartet?“ Es wurde still. Milo nannte eine Schwester. Kian zuckte mit den Schultern. Sela überlegte lange. „Im Moment euch“, sagte sie.
 
-„Darum schreibe ich die Namen auf. Damit jemand weiß, wofür ich geblutet habe.“
-
-Dakini bewegte ihre reparierte Schulter. „Eine eigene Stimme, eine eigene Narbe, ein eigener Name.“
-
-Milo hob seine Tasse. „Auf Zeugen, die leben. Auf Samuel, der wieder auf der Liste steht. Auf Mara, die Nein sagen darf. Auf June, die wartet.“
-
-Sela wusste, dass es nun schlimmer und ehrlicher werden würde. Nur so werden Menschen nicht zur Ware.
+Dakini rückte ihren Stuhl näher an den Tisch, obwohl sie nichts aß. Niemand lachte darüber.
 
 **[Weiter → 55]**
 
 ## 55
 
-Am Ende standen zwei Teams auf demselben Platz. Auf der einen Seite Mara Voss von der Swiss Guard, frisch vereidigt und verletzt. Auf der anderen Sela Armitage von der SSS, genäht und hellwach.
+Am Morgen standen zwei Teams auf demselben Platz. Auf der einen Seite Mara Voss mit der Swiss Guard, frisch vereidigt und verletzt. Auf der anderen Sela mit ihren Leuten, genäht und müde.
 
-Seixas saß in einer Zelle. Noor und Elio schliefen unter Schutz. Samuel stand wieder auf einer Liste. Dario lebte und würde aussagen. Niemand war gestorben. Das war der Sieg, klein und teuer.
+Niemand war gestorben. Das war der Sieg, klein und teuer.
 
-ALEPH verlangte einen Bericht, und die Kirche wollte Mara ausbilden. Ibarra und Seixas machten weiter Druck. Und auf der Raumstation San Pietro sollte über die Namen entschieden werden.
-
-Sela begann ihren Bericht mit den Namen: Lina Park, Samuel Adebayo, Noor Nasser, Elio Fontana, Mara Voss, June Park. Dann erst kamen die Zahlen.
-
-„Der nächste Teil wird schlimmer“, sagte Dakini.
-
-„Er wird ehrlicher“, sagte Sela. „Das ist meistens schlimmer.“
+Mara ging mit der Garde, um ausgebildet zu werden. An der Tür drehte sie sich noch einmal um und hob die Hand. Sela hob ihre.
 
 **[Weiter → 56]**
 
 ## 56
 
-In dieser Nacht schlief Sela nicht. Ihre Wunden schmerzten, und jemand musste wachen. Noor und Elio schliefen unter dem Schutz von Garde und SSS. Lina wartete in ihrem Cube, und June wartete mit ihr. Seixas verhandelte in seiner Zelle, Caspar Roux verkaufte noch immer Plätze.
+Schlafen konnte Sela nicht. Ihre Wunden schmerzten, und Caspar Roux verkaufte noch immer Plätze.
 
-Dakini stand an der Tür. „Ich habe alle Namen gespeichert“, sagte sie. „Auch die Zeugen, die verschwinden könnten, bevor sie wissen, dass sie Zeugen sind: Cosmin Varga, Siobhan Halloran und Pilar Ortega.“
+Dakini stand an der Tür. „Drei Menschen könnten vor den Anhörungen verschwinden“, sagte sie. „Cosmin Varga, Siobhan Halloran und Pilar Ortega. Keiner von ihnen weiß, dass er ein Zeuge ist.“
 
-Milo brachte Kaffee, Prisha sah sich Selas Wange an, und Kian verschwand im Schatten.
+„Dann sagen wir es ihnen“, sagte Sela und stand auf. „Bevor es ein anderer auf seine Art tut.“
 
-„Jetzt wird es schlimmer“, sagte Dakini.
-
-„Ehrlicher“, sagte Sela und stand auf. „Wir retten die Zeugen, bevor jemand sie kauft, einschüchtert oder verschwinden lässt.“
-
-Draußen läuteten die Glocken, als wäre nichts geschehen. Sela ging hinaus, um Cosmin Varga zu finden.
+Draußen läuteten die Glocken. Sela ging los, um Cosmin Varga zu finden.
 
 **[Weiter → 57]**

@@ -1,5 +1,7 @@
 # Arbeitsliste: wiederholte Abschnitte
 
+**Erledigt:** Band 5 ALEPH Akt 1 (28 Abschnitte neu geschrieben, Wege nachgelesen; der eine verbleibende Treffer ist nur „prüfen“).
+
 Maschinell ermittelt (02.01.2027). Ein Eintrag „B ← A“ heißt: Abschnitt B erzählt viel davon, was man in A schon gelesen hat. Geändert wird nur B.
 „stark“ = deutlich dieselbe Szene, „prüfen“ = nur ähnlich, erst lesen. Überschriften, Auswahlen, Marken, Sprungziele und Namen bleiben.
 
@@ -133,10 +135,9 @@ Maschinell ermittelt (02.01.2027). Ein Eintrag „B ← A“ heißt: Abschnitt B
 - [ ] stark: 247 ← 238; 250 ← 249; 251 ← 230; 253 ← 229; 258 ← 254; 280 ← 273, 274
 - [ ] prüfen: 226 ← 225; 227 ← 225; 231 ← 226; 236 ← 231; 252 ← 232, 236; 255 ← 254; 271 ← 249; 272 ← 260; 273 ← 250, 268; 277 ← 271
 
-## band5/manuskript-aleph/akt1.md (16 stark, 5 prüfen)
+## band5/manuskript-aleph/akt1.md (0 stark, 1 prüfen)
 
-- [ ] stark: 15 ← 8; 17 ← 10, 11; 21 ← 14; 23 ← 10, 11, 17; 29 ← 24; 32 ← 27; 33 ← 28; 34 ← 26, 30; 35 ← 24, 29; 39 ← 22; 41 ← 37; 44 ← 8, 18, 38; 45 ← 22, 39; 46 ← 40; 53 ← 18, 47; 54 ← 17, 23
-- [ ] prüfen: 31 ← 25; 37 ← 18; 47 ← 18; 52 ← 14; 55 ← 43, 49
+- [ ] prüfen: 52 ← 14
 
 ## band5/manuskript-aleph/akt2.md (8 stark, 9 prüfen)
 
