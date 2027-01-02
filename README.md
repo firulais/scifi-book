@@ -1,4 +1,4 @@
-# Open or Burn: Playable Books Human Sphere
+# Playable Books Human Sphere
 
 Eine Science-Fiction-Reihe zum **Lesen, Hören und Spielen**. Du entscheidest, wen Mara Voss rettet und wer zurückbleibt.
 
