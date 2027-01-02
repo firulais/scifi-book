@@ -116,7 +116,9 @@ Sela musste entscheiden, wie sie Cosmin aus der Schlange holte, ohne ihn zu ersc
 
 ## 64
 
-Kian hatte sich die Beobachter, die Fluchtwege und die Winkel der Kamera gemerkt. Sela führte Cosmin durch die Menge. Sie hielt ihn nicht am Arm fest. Sie blieb nur dicht bei ihm.
+Kian lotste sie vom Dach aus. „Links. Warten. Jetzt!“ Sela schob Cosmin hinter einen Lieferkarren, dann durch den Hinterausgang einer Apotheke. Sie hielt ihn nicht fest. Sie blieb nur dicht bei ihm.
+
+Mitten im Laufen blieb Cosmin stehen. „Mein Becher“, sagte er. „Er steht noch auf der Theke. Mit meinem Namen darauf.“
 
 ```wurf
 Frage: Hängt ihr die Beobachter ab?
@@ -128,13 +130,7 @@ Geschafft: Cosmin erreicht unbemerkt die Druckerei.
 Nicht geschafft: Eine Kamera filmt sein Gesicht.
 ```
 
-„Sie sind also nicht von der Kirche“, sagte Cosmin.
-
-„Nein. Heute retten wir Sie. Über den Rest reden wir morgen.“
-
-Er trank einen Schluck Wasser. „Die Liste ist auf Papier. Wenn ich sie hole, folgen sie mir.“
-
-„Sie folgen schon“, sagte Kian über Funk. „Aber jetzt folgen sie auch mir, und das wird ihnen nicht gefallen.“
+„Dann denken die, Sie kommen zurück“, sagte Sela und zog ihn weiter.
 
 **[Weiter → 69]**
 
@@ -251,15 +247,13 @@ Die Männer gingen, aber sie würden wiederkommen. Cosmin saß zitternd im Wagen
 
 ## 72
 
-Prisha schaltete Cosmins Funkgerät ab und warf seine Jacke in eine Spendenkiste. Sie band ihm ein Patientenband um. „Sie sind jetzt ein Pilger mit Kreislaufproblemen“, sagte sie. „Atmen Sie langsam.“
+Prisha schaltete Cosmins Funkgerät ab und band ihm ein Patientenband um. Dann spielte sie selbst die Krankenschwester und öffnete den Männern. „Sie suchen einen Angestellten? Hier liegt nur ein Pilger mit Fieber. Möchten Sie sich anstecken?“
 
-Sela löschte Bilder aus den Kameras und legte eine falsche Spur zu einem leeren Bett.
+Die Männer wichen zurück. Sela legte inzwischen mit einem alten Ausweis eine falsche Spur zum Krankenhaus.
 
-„ALEPH wird fragen, warum wir Daten löschen“, sagte Milo.
+„ALEPH wird fragen, warum wir Daten fälschen“, sagte Milo.
 
-„Und ich antworte: damit der Zeuge lebt.“
-
-Die Männer draußen suchten einen Angestellten. Sie fanden nur Pilger, Suppe und eine Krankenschwester, die Prisha spielte. Cosmin wurde im Wagen weggebracht, die Liste unter dem Hemd. Sela schrieb seinen Namen mit der Hand auf: Cosmin Varga. Wer versteckt wird, darf nicht vergessen werden.
+„Besser als die Frage, warum der Zeuge tot ist“, sagte Sela. Wohl war ihr dabei nicht.
 
 **[Weiter → 75]**
 
@@ -293,19 +287,15 @@ Sela stand auf. „Dann bringen wir Sie und die Liste an einen sicheren Ort.“
 
 ## 75
 
-Das sichere Haus lag über einer Bäckerei. Cosmin schlief endlich, die Liste unter dem Kissen. Prisha wachte über ihn, Kian beobachtete die Straße. Dakini lernte von der Bäckerin, wie man Teig faltet. „Sanfte Hände“, sagte sie. „Das ist neu für mich.“
+Das sichere Haus lag über einer Bäckerei. Cosmin schlief endlich, die Liste unter dem Kissen. Prisha wachte über ihn, Kian beobachtete die Straße.
 
-Milo brachte Neuigkeiten. Das Archiv verlangte, dass Cosmin zurückkommt. Die Garde hatte ihr Tor verstärkt. Mara Voss lernte dort gerade, als Gardistin stillzustehen. „Du passt auf Mara fast so auf wie auf Cosmin“, sagte er.
+Milo brachte Neuigkeiten. „Das Archiv verlangt, dass Cosmin zurückkommt. Höflich, aber noch heute. Und am Tor der Garde steht seit Mittag eine Neue: Mara Voss. Sie lernt gerade stillzustehen.“
 
-„Ich passe auf Lina auf“, sagte Sela. „Mara schützt sie, June spricht für sie, Denis schreibt alles auf. Und Cosmin kann beweisen, dass jemand Plätze verkauft.“
+„Und?“
 
-Cosmin war aufgewacht. „Wenn ich aussage, verliere ich vielleicht alles.“
+„Wir brauchen einen Ort, an dem Cosmin die nächsten Tage überlebt. Hier riecht es gut, aber die Tür ist aus Holz.“
 
-„Wenn Sie schweigen, verlieren andere ihre Toten ein zweites Mal.“
-
-„Dann brauche ich einen Ort, an dem eine Aussage mich nicht das Leben kostet.“
-
-Kian meldete vom Fenster: „Auf der Straße tut sich wieder etwas.“
+Da meldete Kian vom Fenster: „Auf der Straße tut sich etwas.“
 
 **[1]** Cosmin zur Raumstation San Pietro bringen, weit weg vom Archiv. [Mission: Transport; Alarm möglich] → 76
 **[2]** Cosmin in der Stadt verstecken und die Garde auf Umwegen warnen. [Information an Mara; Beziehung: Garde] → 77
@@ -343,33 +333,21 @@ Sela nickte. „Das lässt sich einrichten.“
 
 ## 78
 
-Dakini lernte von der Bäckerin, Teig zu falten. „Brot braucht Zeit“, sagte sie. „Man darf es nicht drängen. Zeugen auch nicht.“
+Cosmin blieb in der Bäckerei. Dakini bezog Posten in der Backstube, und die Bäckerin gab ihr eine Schürze. „Wenn du schon herumstehst, kannst du falten.“
 
-Cosmin schlief, die Liste unter dem Kissen. Milo meldete: Das Archiv verlangte Cosmin zurück, und die Garde hatte ihr Tor verstärkt, wo Mara jetzt Dienst tat. „Du passt auf Mara fast so auf wie auf Cosmin“, sagte er.
+Dakini faltete den ersten Teig zu fest. Den zweiten auch. Beim zwölften nickte die Bäckerin. „Man darf ihn nicht drängen“, sagte Dakini, sehr zufrieden mit sich.
 
-„Ich passe auf Lina auf. Mara schützt sie, June spricht für sie, und Cosmin kann beweisen, dass jemand Plätze verkauft.“
-
-Cosmin wachte auf. „Wenn ich aussage, verliere ich vielleicht alles.“
-
-„Wenn Sie schweigen, verlieren andere ihre Toten ein zweites Mal.“
-
-Dakini legte das gefaltete Teigstück auf ein Blech. Niemand sagte etwas. Cosmin musste sich entscheiden.
+Am Nachmittag kam Cosmin herunter, sah eine Kampfmaschine in Mehl und lachte zum ersten Mal ohne Angst. Dann sah er durch das Schaufenster und wurde wieder still.
 
 **[Weiter → 81]**
 
 ## 79
 
-Milo antwortete dem Archiv offen und höflich: Cosmin Varga ist ein Zeuge unter Schutz. Er wird sichtbar aussagen. Niemand befragt ihn heimlich.
+Milo antwortete dem Archiv offen und höflich: „Cosmin Varga ist ein Zeuge unter Schutz. Er wird sichtbar aussagen. Wer ihn sprechen will, spricht mit uns.“ Darunter setzte er die Namen des ganzen Teams.
 
-Er nannte dabei auch die Namen des ganzen Teams. „Jetzt kennen sie nicht nur Cosmin“, sagte er, „sondern uns alle. Uns alle verschwinden zu lassen, wäre zu teuer.“
+„Jetzt kennen sie uns alle“, sagte er. „Uns alle verschwinden zu lassen, ist teuer.“
 
-Sela sah ihn dankbar und besorgt an. So offen zu handeln, war gefährlicher. Aber es schützte den Zeugen.
-
-Cosmin wachte auf. „Ich brauche einen Ort, an dem eine Aussage mich nicht das Leben kostet.“
-
-Kian meldete vom Fenster: „Auf der Straße tut sich wieder etwas.“
-
-„Zuerst hören Sie June“, sagte Sela. „Nur ihre Stimme.“
+Sela las die Nachricht zweimal. Sie war mutig, und sie verriet, dass Cosmin noch in der Stadt war. „Dann bleiben wir heute Nacht alle wach“, sagte sie.
 
 **[Weiter → 81]**
 
@@ -483,7 +461,7 @@ Dann kam eine neue Nachricht von Milo. Siobhan Halloran war nicht nur zu spät. 
 
 ## 88
 
-Siobhan hatte ihren Mantel im Archiv gelassen. Kian fand ihre Spur in einem Gang: ein Besucherband, einen Kratzer an einer Tür und den Geruch von Putzmittel. Sela folgte ihm mit Prisha und Dakini.
+Kian nahm Siobhans Spur noch einmal auf, diesmal weiter als bis zur Tür. Er fand Wachs an einer Klinke, eine abgerissene Fahrkarte und Schritte, die zum Lieferaufzug führten. Sela folgte ihm mit Prisha.
 
 ```wurf
 Frage: Liest Kian die Spur richtig?
@@ -495,43 +473,39 @@ Nicht geschafft: Der Raum ist leer. Ihr findet nur ihre Notiz.
 Eintrag geschafft: Info+1
 ```
 
-Im Wartungsraum standen nur ein Stuhl und ein Glas Wasser. Daneben lag ein Zettel in Siobhans Schrift: Lasst euch nicht kaufen. Namen sind keine Ware. „Das ist Siobhan“, sagte Cosmin über Funk. Vielleicht war sie geflohen und hatte ein Zeichen hinterlassen. Vielleicht hatte jemand den Zettel für sie hingelegt.
-
-Kian sah zur Decke. „Die Kamera wurde gedreht, damit man genau den Stuhl sieht.“ Jemand wollte ihnen Angst machen.
+Auf dem Boden des Aufzugs klebte ein Besucherband. Jemand hatte mit dem Fingernagel ein S hineingedrückt. „Sie will gefunden werden“, sagte Prisha, „aber nicht von jedem.“
 
 **[Weiter → 93]**
 
 ## 89
 
-Sela sicherte zuerst Cosmins Aussage, Wort für Wort, mit allen Pausen und Korrekturen. Prisha maß seinen Puls, Milo war Zeuge, und Dakini speicherte eine Kopie. Cosmin unterschrieb groß und lesbar mit seinem Namen. Das kostete ihn Mut.
+Sela sicherte zuerst Cosmins Aussage, Wort für Wort, mit allen Pausen und Korrekturen. Zweimal brach er ab. Beim dritten Mal sprach er bis zum Ende und nannte auch den Tag, an dem er selbst einen falschen Stempel durchgehen ließ.
 
-Kian suchte inzwischen nach Siobhan. In einem Wartungsraum fand er ihren Zettel: Lasst euch nicht kaufen. Namen sind keine Ware. Siobhan war entweder geflohen, oder jemand benutzte sie, um Angst zu machen.
+„Das müssen Sie nicht sagen“, meinte Milo.
 
-Aber eine Aussage war nun sicher. Cosmin schlief endlich, ohne den Umschlag festzuhalten.
+„Doch. Sonst findet es ein anderer und sagt, der Rest sei auch gelogen.“
 
-Dann meldete Kian: „Siobhans Kollegin will mit dir reden. Allein und sofort.“
+Er unterschrieb groß und lesbar. Dann meldete Kian: „Siobhans Kollegin will mit dir reden. Allein und sofort.“
 
 **[Weiter → 93]**
 
 ## 90
 
-Sela schickte Mara eine Warnung ohne Absender: Zeugen verschwinden. Schützt June und Denis. „Du vertraust ihr“, sagte Milo. „Ich weiß, was sie schon geopfert hat“, sagte Sela.
+Sela schickte Mara noch eine Warnung ohne Absender. Diesmal nannte sie die Namen, die in Gefahr waren. Milo runzelte die Stirn. „Wenn das jemand abfängt?“
 
-Kian fand Siobhans Spur. Im Wartungsraum standen ein Stuhl und ein Glas Wasser, und daneben lag ein Zettel: Lasst euch nicht kaufen. Namen sind keine Ware. „Das ist sie“, sagte Cosmin über Funk. „Oder jemand ahmt sie gut nach.“
+„Dann weiß er, dass die Garde es auch weiß.“
 
-Von der Garde kam keine Antwort. Aber am Tor wurde nun jeder nach dem Namen gefragt, und ein Mann mit Kamera verschwand. Mara hatte verstanden. Sela war erleichtert und fühlte sich zugleich schuldig, weil Mara nun mehr zu tragen hatte.
+Kurz darauf kam zum ersten Mal eine Antwort, ein einziges Wort: *Gesehen.* Kein Gruß und kein Name. Sela las es dreimal. Mara durfte als Gardistin nicht helfen, und sie tat es trotzdem.
 
 **[Weiter → 93]**
 
 ## 91
 
-Sela fand Pilar Ortega in einer Werkstatt. „Siobhan ist nicht einfach verschwunden“, sagte Pilar. „Sie ist gegangen, bevor man sie kaufen konnte. Wenn Cosmin redet, rede ich auch.“ Sie gab Sela den Schlüssel zu einem Wartungsraum. Dort lag unter dem Boden Siobhans Kopie der Liste.
+Sela dachte zuerst an Pilars Kinder. Sie holte sie mit Dakini von der Schule ab, bevor es ein anderer tat. Die Kleine wollte wissen, ob Dakini beißt. „Nur auf ausdrücklichen Wunsch“, sagte Dakini.
 
-Pilar erzählte von Händlern, die Angehörige danach einteilen, wie viel sie zahlen können. June zahlt nicht, sie wartet. Mara kauft niemanden, sie dient. Deshalb passte Lina nicht in dieses Geschäft.
+In der Bäckerei bekamen beide Kinder Suppe und ein Bett. Sela schickte Pilar ein Bild davon, sonst nichts.
 
-Sela schrieb die Namen von Pilars Kindern auf. „Wir schützen Sie“, sagte sie.
-
-„Dann holen wir die Kopie“, sagte Pilar. „Aber vergessen Sie meine Kinder nicht.“
+Die Antwort kam sofort: *Danke. Jetzt kann ich reden. Werkstatt am Kanal, komm allein.*
 
 **[Weiter → 93]**
 
@@ -549,15 +523,13 @@ Cosmin unterschrieb seine Aussage groß und lesbar. Siobhans Kopie lag noch im W
 
 ## 93
 
-Siobhans Kollegin heißt Pilar Ortega. Sie hat Angst vor Türen, die zu leise zufallen. Sie traf Sela in einer Werkstatt zwischen zerlegten Motoren. „Siobhan ist gegangen, bevor man sie kaufen konnte“, sagte Pilar. „Sie hat gesagt: Wenn Cosmin redet, rede ich auch.“ Dann legte sie einen Schlüssel auf den Tisch. „Für den Wartungsraum. Unter dem Boden liegt ihre Kopie der Liste.“
+Pilar Ortega wartete in einer Werkstatt zwischen zerlegten Motoren. Bei jeder Tür, die zufiel, zuckte sie zusammen. „Siobhan ist gegangen, bevor man sie kaufen konnte“, sagte sie. „Wenn Cosmin redet, rede ich auch.“
 
-Pilar erzählte von Händlern, die Angehörige danach einteilen, wie viel sie zahlen können. Von Stempeln, die niemand prüfen darf. Und von Lina Park, die nicht in dieses Geschäft passt.
+Dann legte sie einen Schlüssel auf den Tisch. „Für den Wartungsraum. Unter dem Boden liegt Siobhans Kopie der Liste.“
 
 „Sie sind jetzt auch eine Zeugin“, sagte Sela.
 
 „Dann retten Sie mich so, dass ich weiter für meine Kinder kochen kann.“
-
-Sela schrieb die Namen der Kinder mit der Hand auf.
 
 **[1]** Mit Pilar und Kian die Kopie aus dem Wartungsraum holen. [Mission: Beweis] → 94
 **[2]** Zuerst Pilar in Sicherheit bringen und die Kopie später holen. [Beziehung: Pilar; Zeitverlust] → 95
@@ -611,11 +583,13 @@ Im Wagen sagte Pilar leise die Namen ihrer Kinder, und Sela wiederholte sie.
 
 ## 97
 
-Prisha versorgte alle: Pilars Hände, Cosmins Puls, Dakinis Schulter und Selas Wange. „Zeugen sind keine Akten“, sagte sie. „Sie brauchen Wasser, Schlaf und Suppe. Und kein Verhör.“
+Prisha bestand darauf, dass zuerst alle versorgt wurden. Sie verband Pilars aufgeschürfte Hände und maß Cosmins Puls. Dann schrieb sie ein Attest: Cosmin Varga war klar bei Verstand, als er aussagte, mit Datum und Uhrzeit.
 
-Siobhans Kopie war geborgen. Cosmins Aussage war sicher gespeichert, auch an einem Ort, den ALEPH nicht von selbst liest. „Falls Computer vergessen, was Menschen gesagt haben“, sagte Dakini.
+„Wozu?“, fragte Cosmin.
 
-Pilar aß Suppe in der Bäckerei, Cosmin war wach, und Siobhan wartete noch in ihrem Versteck. Sela dachte: Zeugen rettet man nicht nur mit Waffen. Manchmal reicht ein Tisch, an dem jemand trotz Angst spricht.
+„Weil sie sonst behaupten, Sie seien verwirrt gewesen.“
+
+Siobhans Kopie holte Kian unterdessen allein. Als er zurückkam, roch er nach Öl. „Sie war noch da“, sagte er nur.
 
 **[Weiter → 99]**
 
@@ -657,7 +631,9 @@ Sela musste die Zeugen darauf vorbereiten. Sie wollte die Männer aufhalten, ohn
 
 ## 100
 
-Sela ordnete die Aussagen auf dem Tisch. Samuel und Lina kamen zuerst, dann alle anderen. Milo half, Prisha versorgte die Zeugen, und Kian sah aus dem Fenster.
+Sela legte die Aussagen nebeneinander auf den Tisch. Cosmin nannte einen falschen Stempel am Dienstag, Pilar am Mittwoch.
+
+„Wer von uns irrt sich?“, fragte Pilar erschrocken.
 
 ```wurf
 Frage: Passen die Aussagen zusammen?
@@ -669,71 +645,51 @@ Geschafft: Alles passt zusammen.
 Nicht geschafft: Eine Uhrzeit fehlt, und ein Dienstwagen kommt früher.
 ```
 
-„Jeder wird die Sache anders erzählen“, sagte Milo.
-
-„Darum brauchen wir Zeugen“, sagte Sela. „Cosmin spricht, Pilar spricht, June sagt Linas Namen, Denis bringt sein Papier, und Mara hält Wache.“
-
-„Ich habe Angst“, sagte Cosmin.
-
-„Mutig ist, wer Angst hat und trotzdem den nächsten Schritt macht.“
-
-Unten hielt leise ein Auto.
+„Vielleicht keiner“, sagte Sela. „Vielleicht waren es zwei Stempel.“ Cosmin dachte lange nach. Dann wurde er blass. „Es waren drei“, sagte er.
 
 **[Weiter → 105]**
 
 ## 101
 
-Milo schrieb einen Bericht an ALEPH. Er schrieb genug, damit ALEPH zufrieden war, und stellte die Menschen an den Anfang. Die Kinder nannte er mit Namen, damit niemand sie als Druckmittel benutzen konnte.
+Milo schrieb einen Bericht an ALEPH. Er brauchte vier Anläufe. Der erste war zu ehrlich, der zweite zu glatt, der dritte zu lang.
 
-„Wenn ALEPH fragt, warum wir so langsam sind“, sagte er, „antworte ich: Menschen brauchen Zeit.“
+Im vierten stand, was ALEPH wissen musste, und die Kinder von Pilar standen darin als Menschen, die niemand als Druckmittel benutzen durfte. Wo Siobhan sein könnte, stand nirgends.
 
-Cosmin hörte zu. „Ich habe Angst“, sagte er.
+„Du lässt etwas weg“, sagte Sela.
 
-„Gut“, sagte Sela. „Dann wissen Sie, was auf dem Spiel steht.“
-
-Unten hielt leise ein Auto. Männer mit amtlichen Papieren stiegen aus, und eine Kamera lief bereits. Sela stand auf. „Zuerst will ich ihre Namen wissen.“
+„Ich lasse jemanden leben“, sagte Milo.
 
 **[Weiter → 105]**
 
 ## 102
 
-Prisha beruhigte Cosmin und Pilar mit Wasser und Suppe. „Zeugen sind keine Akten“, sagte sie. „Atmen Sie, essen Sie, und dann machen wir einen Schritt nach dem anderen.“
+Prisha stellte Wasser und Suppe auf den Tisch. „Wenn die Männer kommen, bleibt ihr sitzen“, sagte sie zu Cosmin und Pilar. „Ihr müsst niemandem antworten. Nicht ohne Zeugen.“
 
-Pilar hielt Cosmins Hand. Seine Aussage war sicher, und Siobhans Kopie lag auf dem Tisch.
+Dann übte sie mit ihnen einen einzigen Satz, bis beide ihn ruhig sagen konnten: „Ich sage bei der Anhörung aus, und nur dort.“
 
-„Die Anhörung wird hässlich“, sagte Milo.
-
-„Dann geben wir ihnen Zeugen statt Gerüchte“, sagte Sela.
-
-Unten hielt leise ein Auto. Männer stiegen aus, mit einer Kamera. Dakini wischte sich das Mehl von den Händen und stellte sich in die Tür. Sela ging nach vorn. „Namen“, sagte sie. „Ihre zuerst.“
+Beim fünften Mal zitterte Pilars Stimme nicht mehr.
 
 **[Weiter → 105]**
 
 ## 103
 
-Kian merkte sich das Auto, die Gesichter und die Uhrzeit. Die Männer trugen amtliche Papiere mit falschen Stempeln. Sie wollten Cosmin befragen, bevor er angehört wurde. Vom Dach ließ Kian ein Besucherband ohne Namen fallen, genau vor ihre Füße. Sie sollten wissen, dass er den Trick kannte.
+Kian verteilte kleine Kameras: eine über der Tür, eine gegenüber, eine im Fenster der Bäckerei. „Sie werden amtliche Papiere zeigen“, sagte er. „Dann will ich jedes Blatt lesen können.“
 
-Sela trat vor die Bäckerei. „Namen“, sagte sie. „Ihre zuerst.“
+„Und wenn sie die Kameras finden?“
 
-Milo lächelte. „Ich bezeuge gern, dass Sie hier waren. Bitte lächeln Sie in die Kamera.“
+„Sie finden zwei. Die dritte steckt in einem Brot.“
 
-Die Männer zögerten. Ihr Auftreten wirkt nur, solange niemand nach Namen fragt. Dann gingen sie. Sie waren nicht besiegt, und sie würden wiederkommen.
+Die Bäckerin sah ihn lange an. „Das Brot bezahlst du.“
 
 **[Weiter → 105]**
 
 ## 104
 
-Sela schickte Mara eine Nachricht ohne Absender: Cosmins Aussage ist sicher. Siobhans Kopie ist gefunden. Ein amtliches Auto kommt. Schützt June und Denis.
+Sela schrieb Mara nur vier Wörter: *Heute Nacht. Amtlicher Besuch.*
 
-„Du vertraust ihr“, sagte Milo.
+Mehr wagte sie nicht. Mara diente jetzt der Kirche. Eine längere Nachricht konnte sie den Eid kosten und Lina die Anhörung.
 
-„Ich weiß, was sie schon geopfert hat.“
-
-Am Tor der Garde änderte sich etwas: Jeder wurde nach dem Namen gefragt, und ein Mann mit Kamera ging weg. Mara hatte verstanden.
-
-Dann hielt unten leise ein Auto. Sela trat mit Milo vor die Bäckerei. „Namen“, sagte sie. „Ihre zuerst.“ Die Männer zögerten und gingen. Sie würden wiederkommen.
-
-Die Nacht musste gut geplant werden.
+Die Antwort kam nach wenigen Minuten: *Namen verlangen. Laut.* Sela zeigte Milo das Blatt. „Ein Rat von der Garde“, sagte er. „Den nehmen wir.“
 
 **[Weiter → 105]**
 
@@ -765,96 +721,76 @@ Cosmin atmete aus, und Pilar hielt seine Hand. Siobhan wartete noch in ihrem Ver
 
 ## 106
 
-Sela brachte Cosmin und Pilar an zwei verschiedene Orte. So konnte ein einzelner Verrat nicht beide treffen. Siobhan blieb in ihrem Versteck, weil sie es so wollte. Cosmin ging mit Prisha, Pilar mit Milo. Beim Abschied sagte Pilar die Namen ihrer Kinder, und Sela wiederholte sie.
+Sela brachte die beiden an zwei verschiedene Orte, Cosmin zu Prisha, Pilar zu Milo. So konnte ein einzelner Verrat nicht beide treffen. Nicht einmal die beiden kannten die zweite Adresse.
 
-Später stand Sela auf dem Dach und sah über die leuchtende Stadt. Irgendwo hielt Mara Wache. Irgendwo wartete June, und Denis schrieb Namen auf Papier.
+An der Tür gab Cosmin Pilar seinen Umschlag. „Falls ich nicht ankomme.“
 
-„Bereit?“, fragte Milo über Funk.
-
-„Bereit, die Zeugen zu schützen“, sagte Sela. „Und niemand verkauft Linas Namen.“
+Sie gab ihn zurück. „Sie kommen an. Tragen Sie ihn selbst.“
 
 **[Weiter → 111]**
 
 ## 107
 
-Sela hinterließ Siobhan im Wartungsraum einen Brief:
+Sela legte im Wartungsraum einen Brief unter das Wasserglas:
 
-*Siobhan, Cosmin hat ausgesagt, und Pilar wird aussagen. June spricht für Lina. Du entscheidest selbst, wann du dich meldest. Lass dich nicht kaufen. Sela.*
+*Siobhan, du entscheidest selbst, ob und wann du dich meldest. Bis dahin sucht dich niemand von uns.*
 
-Sie wollte Siobhan nicht zwingen. Siobhan sollte erst sehen, ob das Team Wort hält.
+„Das ist ein großes Versprechen“, sagte Kian.
 
-Cosmin nickte. „Dann halten wir Wort.“ Pilar aß Suppe und weinte ein wenig.
-
-In der Nacht wurden die Zeugen auf verschiedene Orte verteilt. Bald begann die Anhörung. Sie würde hässlich werden, und Sela wollte Linas Namen als ersten nennen.
+Am nächsten Morgen war der Brief fort. Auf dem Glas stand mit nassem Finger ein einziger Strich. Kian sah ihn an. „Das heißt wohl: gelesen.“
 
 **[Weiter → 111]**
 
 ## 108
 
-Sela schickte Mara eine Warnung ohne Absender: Cosmin und Pilar sind getrennt in Sicherheit. Siobhan versteckt sich. Bei der Anhörung wird jeder seine eigene Geschichte erzählen. Bleibt standhaft und schützt June und Denis.
+Sela bat Mara um ein Treffen, nur zwei Minuten am Seitentor. Mara stand in ihrer Rüstung und sah geradeaus.
 
-„Du vertraust ihr“, sagte Milo.
+„Bei der Anhörung wird jeder etwas anderes erzählen“, sagte Sela leise. „Ich bringe Zeugen mit. Keine Vermutungen.“
 
-„Ich weiß, was sie schon geopfert hat.“
-
-Am Tor der Garde wurde nun jeder nach dem Namen gefragt. Mara hatte verstanden.
-
-Sela stand auf dem Dach und sah über die Stadt. „Bereit?“, fragte Milo.
-
-„Bereit, die Zeugen zu schützen“, sagte sie. „Und niemand verkauft Linas Namen.“
+„Dann bring sie durch dieses Tor“, sagte Mara, ohne den Kopf zu bewegen. „Bei Sonnenaufgang habe ich hier Dienst.“
 
 **[Weiter → 111]**
 
 ## 109
 
-Sela schickte ALEPH ihren Bericht. Zuerst kamen die Namen: Samuel Adebayo, Lina Park, Cosmin Varga, Siobhan Halloran, Pilar Ortega und ihre Kinder. Dann folgten die Aussagen, die Beweise und das amtliche Auto.
+Sela schickte ALEPH den Bericht, mit den Namen zuerst. Die Antwort kam sofort: *Angenommen. Zwei Zeugen ohne bekannten Aufenthaltsort. Bitte ergänzen.*
 
-ALEPH antwortete: *Bericht angenommen. Zeugen sichern. Handel mit Lizenzen hat Vorrang.*
+„Nein“, sagte Sela.
 
-„Mit Namen“, sagte Sela laut, damit Milo es hörte und ALEPH es lernte.
+*Begründung erforderlich.*
 
-„Alles gespeichert“, sagte Dakini. „Auch mein eigener Name.“
+„Was ihr nicht wisst, kann euch niemand stehlen.“
 
-Später stand Sela auf dem Dach. „Bereit?“, fragte Milo. „Bereit, die Zeugen zu schützen“, sagte sie.
+Nach einer langen Pause erschien: *Begründung angenommen.* Dakini wirkte beeindruckt. „Das speichere ich“, sagte sie.
 
 **[Weiter → 111]**
 
 ## 110
 
-In dieser Nacht saß das Team in der Bäckerei zusammen. Alle aßen Brot, sichteten die Beweise und lachten kurz. Cosmin und Pilar waren an getrennten Orten in Sicherheit, Siobhan versteckte sich noch.
+Die Bäckerei schloss früh. Alle saßen um den Backtisch, zwischen Brot und Beweisen. Kian sortierte die Besucherbänder nach Farben, Milo las vor, und Prisha schlief im Sitzen ein.
 
-Dakini legte ein gefaltetes Stück Teig auf ein Blech. „Schön“, sagte sie. „Aber es hat etwas gekostet.“ Niemand widersprach.
+Die Bäckerin stellte noch ein Blech hin. „Für die zwei, die nicht hier sein können.“
 
-Sela stieg auf das Dach. Irgendwo hielt Mara Wache, June wartete, und Denis schrieb Namen auf.
-
-„Bereit?“, fragte Milo über Funk.
-
-„Bereit, die Zeugen zu schützen“, sagte Sela. „Und niemand verkauft Linas Namen.“
+Niemand rührte es an. Dakini deckte ein Tuch darüber, damit es warm blieb.
 
 **[Weiter → 111]**
 
 ## 111
 
-In der Nacht brachte Sela Cosmin und Pilar an getrennte Orte. Siobhan blieb in ihrem Versteck. Kian meldete ruhige Straßen, Prisha schlief endlich im Sitzen, und Milo schrieb seinen Bericht. Dakini bewachte die Bäckerei.
+Die Nacht blieb ruhig. Gegen vier Uhr kam eine Nachricht von einer unbekannten Nummer: *Ist die Anhörung öffentlich?* Mehr stand nicht da.
 
-Sela stand auf dem Dach und sah über die Stadt. Irgendwo übte Mara in ihrer schweren Rüstung das Stillstehen. Irgendwo wartete June. Irgendwo schrieb Denis Namen auf Papier, damit niemand sie heimlich löschen konnte. Und Sela hatte die Aussagen von Menschen, die Angst hatten und trotzdem sprachen.
+Sela ahnte, wer fragte. Sie schrieb zurück: *Ja. Und niemand zwingt dich.*
 
-„Bereit für die Anhörung?“, fragte Milo über Funk.
-
-„Bereit“, sagte Sela. Sie wusste, warum sie Namen sammelte: Niemand sollte allein in seinem Cube warten.
+Eine Antwort kam nicht mehr.
 
 **[Weiter → 112]**
 
 ## 112
 
-Am Morgen der Anhörung stand Sela auf dem Dach über der Bäckerei. Leise las sie die Namen, bevor ein Gremium daraus Akten machen konnte: Samuel Adebayo, Lina Park, Cosmin Varga, Siobhan Halloran, Pilar Ortega, June Park, Mara Voss.
+Als es hell wurde, stand Sela auf dem Dach. Milo brachte Kaffee. „Bereit?“
 
-Die Zeugen waren in Sicherheit, ihre Aussagen gespeichert. Die Männer mit den falschen Stempeln waren abgezogen.
+„Frag mich unten“, sagte sie.
 
-Milo brachte Kaffee. „Bereit?“, fragte er.
-
-„Bereit“, sagte Sela. Sie ging hinunter. Dort wartete ein Tag, an dem Cosmin trotz Angst sprechen würde und June Linas Namen sagen durfte. Siobhan würde selbst entscheiden, ob sie kam.
-
-Im dritten Akt ging es um einen einzigen Namen. Sela wollte ihn laut vorlesen, bevor jemand ihn verkaufte.
+Unten wartete Cosmin, frisch rasiert und sehr blass. Er hielt seinen Umschlag mit beiden Händen. „Gehen wir“, sagte er, bevor ihn jemand fragen konnte.
 
 **[Weiter → 113]**
