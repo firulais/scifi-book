@@ -31,6 +31,8 @@ Die Namen sagen nicht, was passiert. `build_all.bat` klingt nach „alles“, ba
 | start-player.bat | start_player.bat | Hörbuch lokal anhören |
 | release.bat | build_release.bat | ZIP-Paket erstellen |
 
+Dazu neu: `build_and_publish_all.bat` baut wirklich alles (Hörbücher, dann `publish_all.bat`) und stellt es online.
+
 ## Gleicher Aufbau in jeder Datei
 
 1. Kopf: Titel und zwei Zeilen „was es tut, was nicht“.

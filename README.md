@@ -55,6 +55,7 @@ Alle Texte liegen als einfache Textdateien (`.md`) vor. Daraus entstehen Webseit
 
 | Datei | Was sie tut |
 |---|---|
+| `build_and_publish_all.bat` | wirklich alles: Hörbücher, Karten, PDFs, Webseite, und online stellen (läuft lange) |
 | `publish_all.bat` | alle PDFs und die Webseite bauen und online stellen |
 | `publish_web.bat` | Webseite bauen und online stellen |
 | `build_web.bat` | nur die Webseite bauen |
