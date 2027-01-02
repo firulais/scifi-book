@@ -7,7 +7,7 @@ Reihenfolge: zuerst Band 4 ALEPH fertig machen, dann A, dann B. Regeln wie in
 
 Abschnitte: 147, 157, 162, 165, 167, 184, 192, 204, 207, 214, 219, 223.
 
-- June Alvarez ist eine erwachsene Frau in Linas Alter, mit erwachsenen Proportionen.
+- June Park ist eine erwachsene Frau in Linas Alter, mit erwachsenen Proportionen.
 - Lange Hose.
 - Keine Blume im Haar; eigenes Gesicht und eigene Frisur, klar anders als Selin.
 - Dateinamen und Größen wie bisher (vorhandene Dateien ersetzen).

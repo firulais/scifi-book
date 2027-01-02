@@ -272,12 +272,12 @@ def md_flow(text, color, img_captions=None, skip_prompt=True):
 NAMES = ["Mara", "Tomas", "Denis", "Lina", "Mara Voss", "Tomas Voss", "Denis Adeyemi", "Lina Park", "Esteban Ibarra", "Ibarra",
          "Sshae", "Vorn", "Ithil", "Othae", "Yara Solano", "Yara", "Noa", "Rui Almeida", "Rui",
          "Ana Almeida", "Claire Vasseur", "Claire", "Samir Haddad", "Haddad", "Mei-Lin Zhao",
-         "Mei-Lin", "Selin Yilmaz", "Selin", "Aisha Adeyemi", "Aisha", "June Alvarez", "June",
+         "Mei-Lin", "Selin Yilmaz", "Selin", "Aisha Adeyemi", "Aisha", "June Park", "June",
          "Carla Mendes", "Carla", "Marta Ilves", "Marta", "Paulo Serra", "Paulo", "Aiko Tanabe",
-         "Aiko", "Jonas Feld", "Jonas", "Tomas Ribeiro", "Emil Kovac", "Emil", "Elias Saren",
+         "Aiko", "Jonas Feld", "Jonas", "Vasco Ribeiro", "Emil Kovac", "Emil", "Elias Saren",
          "Elias", "Petra Lind", "Petra", "Daniel Osei", "Daniel", "Rafael Couto", "Helena Braga",
          "Braga", "Sofia Andrade", "Andrade", "Ssael", "Kharvok", "Amara Diallo", "Yasmin al-Rashid",
-         "Zhou Wei", "Solana Reyes", "Lucia Prado", "Jorge Santos", "Ines Rocha",
+         "Zhou Wei", "Solana Reyes", "Graciela Prado", "Baltasar Coelho", "Vanda Rocha",
          "Fiona MacAllister", "Tsaeli", "Omar Selim", "Omar"]
 PLACES = ["Klinik ohne Namen", "Silk-Anlage", "Hafen von Porto Azul", "Porto Azul", "Klinik",
           "Containerterminal", "Hafen", "Zoll", "Acontecimento", "Neoterra", "Varuna",
@@ -469,7 +469,7 @@ def build_missions():
             fl.append(heading(f"KARTE — MISSION {m.group(1)}: {ACTS[int(m.group(1))].upper()}",
                               SHAS, 16, before=0))
             fl.append(svg_drawing(ROOT / "missionsbuch/svg" / svg, CONTENT_W))
-            fl.append(Paragraph(inline(MISSION_CAPTIONS.get(svg, "Befehlskette Band 2: PanOceania/Kestrel mit Oberstin Vivian Cross über Mara Voss, JSA/Shindenbutai mit Kommandantin Akari Tanabe über Senku, Raiden und Nokizaru.")), cap))
+            fl.append(Paragraph(inline(MISSION_CAPTIONS.get(svg, "Befehlskette Band 2: PanOceania/Kestrel mit Oberstin Vivian Cross über Mara Voss, JSA/Shindenbutai mit Kommandantin Akari Shimada über Senku, Raiden und Nokizaru.")), cap))
             fl.append(NextPageTemplate("two"))
         else:  # Anhang: Marker und Zustandsblatt über beide Spalten
             for svg in ("marker.svg", "zustandsblatt.svg"):
@@ -477,7 +477,7 @@ def build_missions():
                 fl.append(heading("MARKER" if svg == "marker.svg" else "ZUSTANDSBLATT",
                                   SHAS, 16, before=0))
                 fl.append(svg_drawing(ROOT / "missionsbuch/svg" / svg, CONTENT_W))
-                fl.append(Paragraph(inline(MISSION_CAPTIONS.get(svg, "Befehlskette Band 2: Oberstin Vivian Cross über Mara Voss, Kommandantin Akari Tanabe über Senku, Raiden und Nokizaru.")), cap))
+                fl.append(Paragraph(inline(MISSION_CAPTIONS.get(svg, "Befehlskette Band 2: Oberstin Vivian Cross über Mara Voss, Kommandantin Akari Shimada über Senku, Raiden und Nokizaru.")), cap))
                 fl.append(NextPageTemplate("two"))
     fl += sheets_pdf_anhang(1, sys.modules[__name__], SHAS)
     doc.build(fl)
@@ -545,7 +545,7 @@ def build_characters(all_caps):
         fl.append(NextPageTemplate("full")); fl.append(PageBreak())
         fl.append(heading(title, PANO, 16, before=0))
         fl.append(svg_drawing(ROOT / "charakterbuch/svg" / svg, CONTENT_W))
-        fl.append(Paragraph(inline(MISSION_CAPTIONS.get(svg, "Befehlskette Band 2: Oberstin Vivian Cross über Mara Voss, Kommandantin Akari Tanabe über Senku, Raiden und Nokizaru.")), cap))
+        fl.append(Paragraph(inline(MISSION_CAPTIONS.get(svg, "Befehlskette Band 2: Oberstin Vivian Cross über Mara Voss, Kommandantin Akari Shimada über Senku, Raiden und Nokizaru.")), cap))
         fl.append(NextPageTemplate("two"))
     for sec in sections:
         lines = sec.strip().splitlines()

@@ -15,12 +15,8 @@ SEITEN = {"1": "roman", "1s": "roman-shasvastii", "2": "roman2", "2g": "roman2-s
           "3": "roman3", "3g": "roman3-nomads", "4": "roman4", "4a": "roman4-aleph",
           "5": "roman5", "5a": "roman5-aleph"}
 # Statisten, die mit dem Vor- oder Nachnamen einer Figur beginnen: nie markieren.
-SPERRE = ["June Park", "Ines Duarte", "Tomas Brek", "Elias Rocha", "Emil Rahn", "Emil Vargas", "Sara Lindqvist", "Sofia Lindqvist",
-          "Rafael Okonkwo", "Herr Okafor", "Samuel Okafor", "Ana Tavares", "Miriam Santos",
-          "Tomas Ilves", "Mira Ilves", "Marta Ilves", "Elias Roth",
-          "Rui Correia", "Rui Tavares", "Rui Costa", "Manuel Ribeiro", "Tomás Ribeiro", "Beatriz Costa",
-          "Jorge Almeida", "Paulo Ferreira", "Carla Nunes", "Yusuf Brenner", "Mira Kade", "Mila Orlov", "Sieben Punkte", "Ilse Brandt", "Filipe Andrade", "Tiago Mendes",
-          "Sieben Jahre", "Sieben Tage", "Sieben Minuten", "Sieben Stunden"]
+SPERRE = ["Yusuf Brenner", "Mira Kade", "Mila Lenkov",
+          "Sieben Punkte", "Sieben Jahre", "Sieben Tage", "Sieben Minuten", "Sieben Stunden"]
 
 
 def buch():
@@ -90,7 +86,7 @@ KEIN_NAME = {"Beziehung", "Subjekt", "Belastung", "Audit", "Druckmittel", "Natü
 
 
 def namensvettern(text, formen, voll):
-    """Kurzname neben einem fremden Namensteil („Rui Braga“ für „Braga“) = wahrscheinlich ein anderer Mensch.
+    """Kurzname neben einem fremden Namensteil („Álvaro Seixas“ für „Braga“) = wahrscheinlich ein anderer Mensch.
 
     formen: Kurzform -> Nr der Karte, voll: Nr -> Namensteile der Karte. Liefert {Fund: Anzahl}."""
     klein = set(re.findall(r"\b[a-zäöüß]{2,}\b", text))

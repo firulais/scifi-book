@@ -10,7 +10,7 @@ Erwachsenenbuch, keine Plastik-Menschen:
 - preis, andenken, beziehungen
 - hierarchie: 3 Stufen über, 3 unter, mit Namen (PanO: Mara Voss/Ibarra/Braga/Andrade;
   Shasvastii: Sshae/Ssael/Kharvok/EI; Kestrel: Vivian Cross/Mara;
-  Shindenbutai: Akari Tanabe; Liste: Lucia/Tobias/Solana; unterstellte erfundene Namen)
+  Shindenbutai: Akari Shimada; Liste: Lucia/Tobias/Solana; unterstellte erfundene Namen)
 - roman: Statisten-Anwesenheit in den Missionen, ohne Roman zu widersprechen
 - freizeit: was, mit wem, Kollegen/Bekannte, Kreis, Hobby, Kleidung, ohne Waffe/Rüstung
 - prompt_profil: Aussehen konstant

@@ -8,7 +8,7 @@ Stand: 2026-12-28. Stimmungsbilder `bilder/abschnitte-band2/abschnitt-<nr>.webp`
 | 114 | Reikos Container-Büro, drei Blätter exakt parallel auf dem Schreibtisch, Mara gegenüber | Reikos Büro war ein Container mit Vorhängen, einem echten Schreibtisch und einer Oper, die nur ihr gehörte. | Reiko Amamiya, Mara Voss |
 | 115 | Yuna zieht die Plane von ihrem staubigen Motorrad hinter den Containern, Mara sieht zu | Yuna zog die Plane weg wie ein Tuch von einem Altar und sagte, Shohei sei kein Verräter. | Yuna Kisaragi, Mara Voss |
 | 116 | Shoheis Feld: dunkle Erdreihen in heller Wüste, ein trotziger Baum, Shohei prüft Erde mit den Fingern | Shohei kniete zwischen den Reihen und prüfte die Erde, wie ein Arzt einen Puls prüft. | Shohei Iwata, Mara Voss |
-| 117 | Tanabe im Zelt mit Kalligrafieblatt am Comlog, Mara als Hologramm | Tanabe verbrannte ihre Fehler; das war ihre Art, mit ihnen zu leben. | Akari Tanabe, Mara Voss (Hologramm) |
+| 117 | Tanabe im Zelt mit Kalligrafieblatt am Comlog, Mara als Hologramm | Tanabe verbrannte ihre Fehler; das war ihre Art, mit ihnen zu leben. | Akari Shimada, Mara Voss (Hologramm) |
 | 118 | Denis im Schatten eines Transporters, Papierbuch auf den Knien, Comlog in der Hand | Denis bewohnte zwei Jahrhunderte gleichzeitig, weil keines allein sicher war. | Denis Adeyemi, Mara Voss |
 | 119 | Mittag im Lager, Veteranen im Erzählkreis, Rin mit glänzenden Augen, Yuna sieht traurig zu | Jede Geschichte hatte zwei Enden: was geschehen war, und was man den Rekruten erzählte. | Rin Hoshino, Yuna Kisaragi, Mara Voss, Veteranen |
 | 120 | Pumpstation drei, Noah zeigt Mara Fußspuren und Drohnenlandung im Sand | Die Pumpstation war ein Betonkasten in der Wüste, und die Rohre tickten wie Uhren, die niemand gestellt hatte. | Noah Bennett, Mara Voss |
@@ -29,24 +29,24 @@ Stand: 2026-12-28. Stimmungsbilder `bilder/abschnitte-band2/abschnitt-<nr>.webp`
 | 135 | Denis am Funk mit Papierbuch rationiert per Zuruf, Mara hält die Liste | Denis rationierte, was es nicht gab, und Mara hörte Selins Zahlen wie ein Echo. | Denis Adeyemi, Mara Voss |
 | 136 | Lina und Rin staubbedeckt an der Zufahrt, Siedler mit Eimern, Akiko verteilt Wasser | „Danke“ war hier ein Befehl, den Leute gern befolgten. | Lina Park, Rin Hoshino, Akiko Iwata, Siedler |
 | 137 | Reiko mit Militärpolizei am Feld bei tiefem Sonnenstand, Shohei in den Reihen, Veteranen versammelt | Die Sonne machte alles golden, was sie berührte, auch die Ungerechtigkeit. | Reiko Amamiya, Shohei Iwata, Yuna Kisaragi, Akiko Iwata, Veteranen |
-| 138 | Mara fordert Anhörung vor allen, Reiko gegenüber, Tanabe kommt hinzu | „Sicherheit ohne Zeugen ist nur Gewalt mit Akte.“ | Mara Voss, Reiko Amamiya, Akari Tanabe, Veteranen, Siedler |
+| 138 | Mara fordert Anhörung vor allen, Reiko gegenüber, Tanabe kommt hinzu | „Sicherheit ohne Zeugen ist nur Gewalt mit Akte.“ | Mara Voss, Reiko Amamiya, Akari Shimada, Veteranen, Siedler |
 | 139 | Mara stellt sich zwischen Shohei und Reiko und bürgt mit Name und Dienstgrad | Mara hatte Shohei gerettet und sich selbst als Geisel gegeben. | Mara Voss, Shohei Iwata, Reiko Amamiya |
-| 140 | Mara ruft Tanabe auf Lautsprecher an, Tanabe als Hologramm, Reiko verneigt sich vor dem Comlog | Tanabes Stimme war ruhig wie Kalligrafie: „Prüfung. Anhörung morgen.“ | Mara Voss, Akari Tanabe (Hologramm), Reiko Amamiya |
+| 140 | Mara ruft Tanabe auf Lautsprecher an, Tanabe als Hologramm, Reiko verneigt sich vor dem Comlog | Tanabes Stimme war ruhig wie Kalligrafie: „Prüfung. Anhörung morgen.“ | Mara Voss, Akari Shimada (Hologramm), Reiko Amamiya |
 | 141 | Mara spricht Beweise vor Veteranen und Siedlern aus, Rin schreibt mit | Wer Shohei heute verhaftet, verhaftet einen Verdacht und lässt den echten Verräter zuhören. | Mara Voss, Rin Hoshino, Veteranen, Siedler |
 | 142 | Vier-Augen-Gespräch in Reikos Container, Oper leise, Akte geschlossen | „Geben Sie Shohei frei, und ich helfe Ihnen, den Echten zu finden.“ | Reiko Amamiya, Mara Voss |
 | 143 | Nacht vor der Anhörung, Rin am Schrein, Denis schreibt Namen, Yuna trinkt nicht | Die Nacht vor der Anhörung schlief das Lager schlecht. | Rin Hoshino, Denis Adeyemi, Yuna Kisaragi, Mara Voss |
 | 144 | Yuna bringt nachts zwei Tassen Tee zu Mara vor dem Zelt | Tee war nachts hier eine Entscheidung. | Yuna Kisaragi, Mara Voss |
 | 145 | Shohei nachts unter seinem Baum im Feld reicht Mara eine Frucht | „Glauben Sie mir nicht, weil ich Wasser gebe. Prüfen Sie mich, weil ich einmal geschossen habe.“ | Shohei Iwata, Mara Voss |
 | 146 | Mara nachts vor Reikos erleuchtetem Container, Reiko öffnet müde und menschlich | Teilweise glauben ist die ehrlichste Form. | Mara Voss, Reiko Amamiya |
-| 147 | Tanabe schreibt Kalligrafie bei Lampenlicht, Mara fragt nach dem System | Führung heißt, Hass wie Schulden zu sammeln und zu hoffen, dass ein Staat übrig bleibt. | Akari Tanabe, Mara Voss |
+| 147 | Tanabe schreibt Kalligrafie bei Lampenlicht, Mara fragt nach dem System | Führung heißt, Hass wie Schulden zu sammeln und zu hoffen, dass ein Staat übrig bleibt. | Akari Shimada, Mara Voss |
 | 148 | Mara allein nachts, schreibt Namen in ihr Notizbuch | Keine Beweise, nur Menschen in Reihen, wie Pflanzen, die Wasser brauchten. | Mara Voss |
-| 149 | Anhörung im Kreis ohne Podest, Tanabe in der Mitte, Reiko mit Akte, Shohei mit Erde unter den Nägeln | Glauben und Prüfen sind Geschwister. | Akari Tanabe, Reiko Amamiya, Shohei Iwata, Mara Voss, Kreis |
-| 150 | Daichi sagt ruhig im Kreis aus und gibt seine Befangenheit zu | Korrekt ist nicht immer richtig. | Daichi Mori, Reiko Amamiya, Akari Tanabe, Kreis |
+| 149 | Anhörung im Kreis ohne Podest, Tanabe in der Mitte, Reiko mit Akte, Shohei mit Erde unter den Nägeln | Glauben und Prüfen sind Geschwister. | Akari Shimada, Reiko Amamiya, Shohei Iwata, Mara Voss, Kreis |
+| 150 | Daichi sagt ruhig im Kreis aus und gibt seine Befangenheit zu | Korrekt ist nicht immer richtig. | Daichi Mori, Reiko Amamiya, Akari Shimada, Kreis |
 | 151 | Yuna ohne Helm, leere Hände, sagt aus; Rin weint und schreibt weiter | „Wer Verrat sucht, soll bei denen suchen, die nie etwas tragen.“ | Yuna Kisaragi, Rin Hoshino, Mara Voss, Kreis |
-| 152 | Hana legt das offene Lazarettbuch vor Tanabe, Reiko sieht auf die Zeiten | Reikos Akte wurde dünner, ohne dass ein Blatt fehlte. | Hana Fujiwara, Reiko Amamiya, Akari Tanabe, Kreis |
+| 152 | Hana legt das offene Lazarettbuch vor Tanabe, Reiko sieht auf die Zeiten | Reikos Akte wurde dünner, ohne dass ein Blatt fehlte. | Hana Fujiwara, Reiko Amamiya, Akari Shimada, Kreis |
 | 153 | Denis erklärt tote Drohne und Markierung, Papierbuch in der Hand, Drohnen-Hologramm | „Daten beweisen, dass jemand lügt. Sie beweisen nicht, dass Shohei es ist.“ | Denis Adeyemi, Reiko Amamiya, Mara Voss, Kreis |
 | 154 | Mara spricht Namen im Kreis aus, Reiko sieht bei einem Namen scharf auf | „Ich bürge dafür, dass wir prüfen, bevor wir opfern.“ | Mara Voss, Reiko Amamiya, Kreis |
-| 155 | Tanabe entscheidet über dem Kreis, Reiko und Shohei verneigen sich | Shohei Iwata wird nicht festgenommen. | Akari Tanabe, Reiko Amamiya, Shohei Iwata, Akiko Iwata, Mara Voss |
+| 155 | Tanabe entscheidet über dem Kreis, Reiko und Shohei verneigen sich | Shohei Iwata wird nicht festgenommen. | Akari Shimada, Reiko Amamiya, Shohei Iwata, Akiko Iwata, Mara Voss |
 | 156 | Yuna fährt ohne Helm, Mara hinter ihr, Staub wie ein zweiter Himmel, leerer Wagen an der Relaisruine | Kein Yu-Jing-Spion, nur ein Händler mit Knappheit. | Yuna Kisaragi, Mara Voss |
 | 157 | Shohei führt Mara an der Wasserlinie entlang, Siedler mit Kanistern, Akiko mit Tee | Aufschreiben macht aus Stehlen eine Erlaubnis. | Shohei Iwata, Mara Voss, Akiko Iwata, Siedler |
 | 158 | Daichi vor dem Zelt, Frau und Kinder mit Tomaten auf dem Bildschirm, Mara bleibt bis zur Entwarnung | Familie ist der Grund, warum Akten existieren sollten, nicht umgekehrt. | Daichi Mori, Mara Voss, Lina Park, Daichis Familie (Bildschirm) |
@@ -54,7 +54,7 @@ Stand: 2026-12-28. Stimmungsbilder `bilder/abschnitte-band2/abschnitt-<nr>.webp`
 | 160 | Mara am Comlog, Vivian Cross und Claire Vasseur als Hologramme | „Ich mache aus einer Akte Menschen, Oberstin. Das Theater war schon da.“ | Mara Voss, Vivian Cross (Hologramm), Claire Vasseur (Hologramm) |
 | 161 | Festnahme Haru Endos am Abend ohne Theater, Reiko mit geschlossener Akte vor Mara | Kein großer Spion, nur ein Mann, der Knappheit in Geld verwandelt hatte. | Reiko Amamiya, Mara Voss, Haru Endo |
 | 162 | Mara schreibt nachts den ganzen wahren Bericht im Zelt, Papierflagge über dem Tisch | Wahrheit war auch eine Flagge aus Papier. | Mara Voss |
-| 163 | Tanabe liest Maras Bericht und nickt einmal, Mara lernt Politik | Ehre ist manchmal nur ein Name für Schulden, die man nicht einzeln ansehen will. | Akari Tanabe, Mara Voss |
+| 163 | Tanabe liest Maras Bericht und nickt einmal, Mara lernt Politik | Ehre ist manchmal nur ein Name für Schulden, die man nicht einzeln ansehen will. | Akari Shimada, Mara Voss |
 | 164 | Akiko liest Maras knappen Bericht, Hand auf dem Namen ihres Mannes | „Namen sind hier alles. Sie haben seinen behalten.“ | Mara Voss, Akiko Iwata |
 | 165 | In Reikos Container schreibt Reiko einen Namen an den Rand der Partitur, nicht in die Akte | „Für mich“, sagte Reiko. „Nicht für oben.“ | Mara Voss, Reiko Amamiya |
 | 166 | Mara schreibt zuerst Tomas, lacht und weint im Zelt, Tomas mit Kaffee einer Hand als Hologramm | Glauben und Prüfen, Schwester. Kaffee mit einer Hand gelingt jetzt. | Mara Voss, Tomas Voss (Hologramm) |

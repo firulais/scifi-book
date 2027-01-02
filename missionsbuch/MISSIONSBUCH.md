@@ -96,7 +96,7 @@ Zu jeder dieser Figuren gibt es ein Porträt: Kernfiguren, Auto-Player, Zivilist
 
 **Shasvastii — Sshaes Zelle.** Sshae als Anführerin und Lieutenant, Vorn als getarnter Beobachter, Ithil als junge Spezialistin und Othae, der Samenwächter, als Träger dessen, was übrig bleiben soll. Maras Team kennt Othaes Namen im Roman nicht; am Tisch darf er auf dem Marker stehen, in der Geschichte bleibt er für PanOceania der Samenwächter. Sie sind keine Monster. Sie haben Namen, Tote und einen Befehl, der sich falsch anfühlt.
 
-**Auto-Player und Zivilisten.** Yara und Noa Solano, Rui Almeida, Dr. Samir Haddad, Mei-Lin Zhao, Claire Vasseur, Selin Yilmaz, Aisha Adeyemi und June Alvarez als Stimme in Nachrichten. Stellt sie als Zivilisten, HVT oder Marker auf; sie gehören zu keiner der beiden Listen und kosten keine Listenpunkte. Ihre Figuren dürfen aus jeder Fraktion eurer Sammlung kommen; wichtig ist, dass sie Namen haben. Kinder sind nie Spielfiguren und nie Ziele: Noa wird begleitet und geschützt, nicht eingesetzt.
+**Auto-Player und Zivilisten.** Yara und Noa Solano, Rui Almeida, Dr. Samir Haddad, Mei-Lin Zhao, Claire Vasseur, Selin Yilmaz, Aisha Adeyemi und June Park als Stimme in Nachrichten. Stellt sie als Zivilisten, HVT oder Marker auf; sie gehören zu keiner der beiden Listen und kosten keine Listenpunkte. Ihre Figuren dürfen aus jeder Fraktion eurer Sammlung kommen; wichtig ist, dass sie Namen haben. Kinder sind nie Spielfiguren und nie Ziele: Noa wird begleitet und geschützt, nicht eingesetzt.
 
 ### Was die Figuren erinnern
 

@@ -35,14 +35,14 @@ Marken gelten nirgends, die Briefe werden trotzdem ausgetragen — zu Fuß,
 zu Lebenden und zu Gräbern. Erzählhaltung nah an Rin, dritte Person;
 die übrigen Shindenbutai-Figuren bekommen eigene Branch-Abschnitte mit
 Innensicht, aber der rote Faden — Sack, Briefe, Zustellungen — bleibt
-Rins Weg. Kommandantin **Akari Tanabe** (47, WIP 13) ist das Zentrum,
+Rins Weg. Kommandantin **Akari Shimada** (47, WIP 13) ist das Zentrum,
 um das Rin kreist: Kalligrafie mit echtem Pinsel, fehlerhafte Blätter
 verbrennt sie, statt sie zu verstecken. Sie will Shinju als Land beweisen,
 nicht als Papieranspruch — und ihre Leute lebend heimbringen.
 
 Weitere Figuren (aus `FIGUREN-SHINDENBUTAI.md`, verbindlich):
 **Yuna Kisaragi** (41), Raiden-Veteranin, Hände zittern, wenn sie nüchtern
-ist; lief einmal nicht, als Aiko Serizawa lief und starb; Anerkennung
+ist; lief einmal nicht, als Sayuri Serizawa lief und starb; Anerkennung
 braucht sie von den Namen auf der Liste, nicht vom Kaiserhof (WIP 12).
 **Daichi Mori**, Senku-Sergeant; Dienst ist Stiefel putzen um vier Uhr
 morgens, auch die des toten Kameraden; Kinder im Videoanruf fragen, ob
@@ -132,7 +132,7 @@ widerrufen, was geschah.
   Menschen als Decke. Anhörung im Kreis statt Festnahme; Shohei wird
   freigegeben. Yuna sagt öffentlich, dass sie einmal nicht lief und Aiko
   Serizawa starb, und dass sie trinkt und darüber lügt. Tote des Akts mit
-  Namen: Jiro Takamine, Aiko Serizawa, Sota Nakamura. Reiko schreibt
+  Namen: Jiro Takamine, Sayuri Serizawa, Sota Nakamura. Reiko schreibt
   Sotas Namen an den Rand der Partitur, nicht in die Akte.
 - Akt 4 „Sandtrap“: Konvoi mit Wasser, Medikamenten und Filter ins
   Amami-Tal, danach Zeremonienplattform am Salzrand; O-12-Prüfung der

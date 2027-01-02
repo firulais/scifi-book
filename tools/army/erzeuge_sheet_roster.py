@@ -46,11 +46,11 @@ def unit_of(r):
 
 # Namen je Kategorie, Reihenfolge = Auftreten im Roster
 NAMES = {
- "pano": ["Inês Carvalho","Mateo Ferreira","Sofia Lindqvist","Anders Björk","Beatriz Rocha","Tomás Almeida","Freya Nilsen","Rafael Costa","Clara Mendes","Jonas Lindberg","Marta Vieira","Elias Norberg","Luciana Prado","Henrik Dahl","Ana Beatriz Sousa","Miguel Santos","Elin Karlsson","Diogo Martins","Sanna Laine","Pedro Oliveira","Ingrid Halvorsen","Tiago Ribeiro","Aino Korhonen","Bruno Carvalho","Linnea Strand","André Fonseca","Maja Eriksen","Ricardo Tavares","Noora Salmi","Felipe Cardoso","Hanna Viklund","Otto Lindholm","Camila Duarte","Viktor Aas","Rita Monteiro","Lars Nyberg","Joana Freitas","Emil Strandberg","Teresa Almeida","Nils Bergström","Beatriz Lima","Sven Holm","Mariana Rocha","Erik Lund","Catarina Sousa","Oskar Berg","Inês Duarte","Gustav Nyholm","Helena Costa","Alvar Lind","Rosa Ferreira","Stian Moe","Luísa Mendes","Torben Dahl","Amélie Roche","Kasper Lund","Beatriz Nunes","Morten Haug","Clara Lindqvist","Rui Tavares"],
- "jsa": ["Haruka Ishida","Ken Watanabe","Yuki Mori","Sota Nakamura","Aya Kobayashi","Ren Takahashi","Mei Tanaka","Kaito Suzuki","Hina Yamamoto","Daiki Inoue","Sakura Hayashi","Ryo Fujita","Nana Ogawa","Shohei Kato","Yui Nakajima","Taiga Morita","Akane Hirano","Kenta Aoki","Mio Shimizu","Haruto Ikeda","Rina Matsumoto","Sora Kimura","Yuna Okada","Kazuki Hoshino","Airi Fujiwara","Renji Sato"],
+ "pano": ["Raquel Sá","Valter Lobo","Tuva Sjöberg","Anders Björk","Susana Lopes","Gil Pacheco","Freya Nilsen","Xavier Serpa","Benedita Faria","Oskar Lindberg","Olívia Barros","Axel Norberg","Luciana Amorim","Torben Dahl","Inácia Sousa","Miguel Santos","Elin Karlsson","Diogo Martins","Sanna Laine","Pedro Oliveira","Ingrid Moen","Hélder Antunes","Aino Korhonen","Renato Brito","Linnea Strand","André Fonseca","Maja Eriksen","Ricardo Bastos","Noora Salmi","Felipe Cardoso","Hanna Viklund","Otto Lindholm","Camila Telles","Sindre Aas","Rita Monteiro","Lars Nyberg","Joana Freitas","Albin Strandberg","Teresa Guerra","Nils Bergström","Filomena Lima","Sven Holm","Mariana Seabra","Erik Lund","Catarina Sousa","Oskar Berg","Inês Duarte","Gustav Nyholm","Helena Costa","Alvar Lind","Rosa Ferreira","Stian Moe","Luísa Mendes","Torben Dahl","Amélie Roche","Kasper Lund","Beatriz Nunes","Morten Haug","Clara Lindqvist","Nelson Tavares"],
+ "jsa": ["Misaki Ueda","Ken Watanabe","Yuki Kondo","Sota Nakamura","Aya Kobayashi","Ren Takahashi","Mei Tanaka","Kaito Suzuki","Hina Yamamoto","Daiki Inoue","Sakura Hayashi","Ryo Fujita","Nana Ogawa","Shohei Kato","Yui Nakajima","Taiga Morita","Akane Hirano","Kenta Aoki","Mio Shimizu","Haruto Ikeda","Rina Matsumoto","Sora Kimura","Yuna Okada","Kazuki Hoshino","Airi Fujiwara","Renji Sato"],
  "shas": ["Sshaelith","Vornath","Ithae","Othun","Ssaevor","Nhaelis","Vhaeron","Isshael","Thaevis","Osshae","Vornith","Sshauna","Ithvar","Nhaevor","Vhaelis","Ssaethun","Othaelis","Ithunor","Vhaenith","Sshaevan","Nhaethis","Ossvar","Ithaeon","Vornelis","Sshaith","Thaevor","Nhaunith","Vhaeshan","Issvar","Othaenor"],
- "nomad": ["Vera Lindt","Marco Reyes","Zoe Ferreira","Ivan Petrov","Luna Garcia","Omar Haddad","Nina Kowalski","Diego Fuentes","Sara Lindgren","Pavel Novak","Mia Santos","Alexei Volkov"],
- "other": ["Wei Chen","Li Na","Zhang Wei","Chen Jing","Ariane Dubois","Finn O'Connor","Elena Petrova","Yusuf Demir","Greta Weiss","Hassan Ali"],
+ "nomad": ["Gudrun Lindt","Marco Villalba","Zoe Ferreira","Ivan Petrov","Luna Garcia","Omar Haddad","Nina Kowalski","Diego Fuentes","Sara Lindgren","Pavel Novak","Mia Santos","Alexei Volkov"],
+ "other": ["Wei Chen","Li Na","Zhang Wei","Chen Jing","Ariane Dubois","Finn O'Connor","Elena Petrova","Tarik Demir","Greta Weiss","Hassan Ali"],
 }
 DRONE_CALL = ["Pip","Mule","Echo","Biscuit","Orbit","Tango","Miso","Pixel","Comet","Nudge","Sable","Rook","Fable","Widget","Halo","Drift","Pepper","Static","Mango","Quill","Vesper","Button","Lantern","Zipper"]
 
@@ -126,7 +126,7 @@ def main():
     figuren = json.loads((ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json").read_text(encoding="utf-8"))
     for f in figuren:
         named[f["name"]] = f["nr"]
-    ALIAS = {"Dr. Hana Fujiwara": "Dr. Hana Fujiwara", "Rafael „Nulo“ Ibáñez": "Rafael „Nulo“ Ibáñez", "Othae": "Othae, der Samenwächter"}
+    ALIAS = {"Dr. Hana Fujiwara": "Dr. Hana Fujiwara", "Joaquín „Nulo“ Ibáñez": "Joaquín „Nulo“ Ibáñez", "Othae": "Othae, der Samenwächter"}
     def named_nr(r):
         base = re.split(r" \(", r)[0].replace("Oberstin ", "").split(",")[0].strip()
         if base in ALIAS:

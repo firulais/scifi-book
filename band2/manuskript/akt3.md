@@ -41,7 +41,7 @@ Da war es wieder: der Bericht. Papier, das Menschen zu Namen oder zu Nummern mac
 **[1]** Mit Reiko allein ihre Akte durchgehen, bevor jemand festgenommen wird. [Information: Reikos Beweise; Ruf bei Kempeitai +1] → 114
 **[2]** Yuna fragen, was sie über Shohei und Reiko weiß. [Beziehung: Yuna +1; Information: Veteranen] → 115
 **[3]** Sofort zu Shoheis Feld fahren und ihn selbst hören. [Zeit −1; Beziehung: Shohei +1] → 116
-**[4]** Kommandantin Tanabe anrufen und ihre Erlaubnis zum Prüfen verlangen. [Ruf: Tanabe; Schuld: Befehl] → 117
+**[4]** Kommandantin Shimada anrufen und ihre Erlaubnis zum Prüfen verlangen. [Ruf: Shimada; Schuld: Befehl] → 117
 **[5]** Denis die Zeitstempel und Protokolle prüfen lassen. [Information: Daten; Alarmstufe +1] → 118
 
 ## 114
@@ -84,7 +84,7 @@ Yuna schwang sich auf das Motorrad, startete es aber nicht. „Reiko war im Upri
 
 „Warum erzählst du mir das?“, fragte Mara.
 
-„Weil du Namen aussprichst.“ Yuna sagte es ohne Spott. „Bei der Zeremonie. Bei den Toten. Reiko notiert das als Schwäche. Ich notiere es als den Grund, warum ich dir das hier sage.“ Sie zögerte. „Meine Kameradin hieß Aiko Serizawa. Sie lief. Ich blieb. Alle sagen, ich hätte Verwundete getragen, und das stimmt auch, aber zuerst blieb ich stehen, weil meine Beine nicht wollten. Erst danach wurde es eine Entscheidung. Verstehst du? Die Geschichte macht es sauber. Es war nicht sauber.“
+„Weil du Namen aussprichst.“ Yuna sagte es ohne Spott. „Bei der Zeremonie. Bei den Toten. Reiko notiert das als Schwäche. Ich notiere es als den Grund, warum ich dir das hier sage.“ Sie zögerte. „Meine Kameradin hieß Sayuri Serizawa. Sie lief. Ich blieb. Alle sagen, ich hätte Verwundete getragen, und das stimmt auch, aber zuerst blieb ich stehen, weil meine Beine nicht wollten. Erst danach wurde es eine Entscheidung. Verstehst du? Die Geschichte macht es sauber. Es war nicht sauber.“
 
 Mara verstand. Sie dachte an ihren Vater, an Türen, die er nicht geöffnet hatte, an Tomas' linke Hand. „Was soll ich tun?“
 
@@ -119,15 +119,15 @@ Mara dachte an Tomas, an Silk, an Rechnungen, die nie kleiner wurden, nur anders
 
 ## 117
 
-Kommandantin Akari Tanabe nahm den Anruf in ihrem Zelt entgegen, vor sich ein Blatt mit Kalligrafie, ein Zeichen, das sie gerade vollendet hatte und das sie, wie Mara wusste, verbrennen würde, wenn es fehlerhaft war. Tanabe verbrannte ihre Fehler. Das war ihre Art, mit ihnen zu leben: nicht leugnen, aber auch nicht ausstellen.
+Kommandantin Akari Shimada nahm den Anruf in ihrem Zelt entgegen, vor sich ein Blatt mit Kalligrafie, ein Zeichen, das sie gerade vollendet hatte und das sie, wie Mara wusste, verbrennen würde, wenn es fehlerhaft war. Shimada verbrannte ihre Fehler. Das war ihre Art, mit ihnen zu leben: nicht leugnen, aber auch nicht ausstellen.
 
 „Reiko will Shohei Iwata festnehmen“, sagte Mara. „Ich bitte um Zeit zur Prüfung.“
 
-„Reiko hat mich bereits informiert.“ Tanabes Stimme war ruhig. „Sie hat auch informiert, dass Sie zögern würden. Sie kennt Menschen, Leutnant. Das ist ihr Dienst und ihre Krankheit.“
+„Reiko hat mich bereits informiert.“ Shimadas Stimme war ruhig. „Sie hat auch informiert, dass Sie zögern würden. Sie kennt Menschen, Leutnant. Das ist ihr Dienst und ihre Krankheit.“
 
 „Glauben Sie ihr?“
 
-Eine Pause. Mara hörte Papier. „Ich glaube, dass es einen echten Verräter gab und vielleicht wieder gibt. Ich glaube, dass Shohei Wasser verteilt, das nicht seins ist. Ich glaube, dass beides wahr sein kann, ohne dass er ein Spion ist.“ Tanabe atmete aus. „Im Uprising unterschrieb ich eine Liste, auf der ein Name fehlte. Ein Verwundeter, den wir zurückließen, weil die Liste sonst zu lang gewesen wäre. Ich weiß seinen Namen noch. Ich spreche ihn aus, wenn ich allein bin. Das hilft ihm nicht. Es hilft mir, nicht wieder zu unterschreiben.“
+Eine Pause. Mara hörte Papier. „Ich glaube, dass es einen echten Verräter gab und vielleicht wieder gibt. Ich glaube, dass Shohei Wasser verteilt, das nicht seins ist. Ich glaube, dass beides wahr sein kann, ohne dass er ein Spion ist.“ Shimada atmete aus. „Im Uprising unterschrieb ich eine Liste, auf der ein Name fehlte. Ein Verwundeter, den wir zurückließen, weil die Liste sonst zu lang gewesen wäre. Ich weiß seinen Namen noch. Ich spreche ihn aus, wenn ich allein bin. Das hilft ihm nicht. Es hilft mir, nicht wieder zu unterschreiben.“
 
 „Dann geben Sie mir bis zum Abend.“
 
@@ -135,9 +135,9 @@ Eine Pause. Mara hörte Papier. „Ich glaube, dass es einen echten Verräter ga
 
 Mara sah durch die Zeltöffnung auf das Lager, auf Veteranen, die ihre Narben wie Orden trugen und wie Lasten. „Und der Kaiser?“
 
-„Der Kaiser“, sagte Tanabe, „ist der Name, in dem wir unsere Schulden sammeln, damit wir sie nicht einzeln ansehen müssen. Manchmal ist das Gnade. Manchmal ist es Feigheit mit besserer Kalligrafie.“ Sie legte den Pinsel weg. „Prüfen Sie. Bringen Sie mir einen Namen, der stimmt, oder einen Beweis, dass dieser nicht stimmt. Aber bringen Sie mir keine Gefühle. Gefühle habe ich selbst, und sie sind nicht dienstfähig.“
+„Der Kaiser“, sagte Shimada, „ist der Name, in dem wir unsere Schulden sammeln, damit wir sie nicht einzeln ansehen müssen. Manchmal ist das Gnade. Manchmal ist es Feigheit mit besserer Kalligrafie.“ Sie legte den Pinsel weg. „Prüfen Sie. Bringen Sie mir einen Namen, der stimmt, oder einen Beweis, dass dieser nicht stimmt. Aber bringen Sie mir keine Gefühle. Gefühle habe ich selbst, und sie sind nicht dienstfähig.“
 
-Als Mara auflegte, wusste sie, dass Tanabe ihr Zeit gegeben hatte und zugleich eine Rechnung.
+Als Mara auflegte, wusste sie, dass Shimada ihr Zeit gegeben hatte und zugleich eine Rechnung.
 
 **[Weiter → 119]**
 
@@ -167,7 +167,7 @@ Er markierte die Drohnenspur auf einer Karte: Pumpstation drei, dann ein Bogen z
 
 Am Mittag brannte die Sonne auf das Lager, bis selbst die Schatten müde aussahen. Die Veteranen saßen im Kreis und erzählten, und jede Geschichte hatte zwei Enden: das, was geschehen war, und das, was man den Rekruten erzählte, damit sie nicht gleich wieder gingen. Rin Hoshino, die junge Nokizaru-Aufklärerin, hörte mit glänzenden Augen zu und übersah, wie Yuna sie ansah: nicht verächtlich, sondern traurig, wie man jemanden ansieht, der auf eine Klippe zuläuft und sie für eine Bühne hält.
 
-Mara hatte bis zum Abend. Reikos Akte, Yunas Warnung, Shoheis Wasser, Tanabes Rechnung, Denis' Geistdrohne — alles stimmte irgendwie und nichts bewies genug. Sie musste die nächsten Stunden wählen, und jede Wahl ließ eine andere Tür zufallen.
+Mara hatte bis zum Abend. Reikos Akte, Yunas Warnung, Shoheis Wasser, Shimadas Rechnung, Denis' Geistdrohne — alles stimmte irgendwie und nichts bewies genug. Sie musste die nächsten Stunden wählen, und jede Wahl ließ eine andere Tür zufallen.
 
 Lina Park kam vom Patrouillengang zurück, Staub auf den Stiefeln, June weit weg in ihren Gedanken, der ungeöffnete Brief an Ithil wie ein Stein in ihrer Tasche, von dem Mara nur wusste, weil Lina einmal betrunken davon gesprochen und es am Morgen geleugnet hatte. „Die Siedler sind nervös“, meldete Lina. „Sie haben gehört, dass Shohei verhaftet werden soll. Wenn das passiert, gibt es heute Abend kein Wasser und morgen vielleicht einen Aufstand mit Eimern.“
 
@@ -294,7 +294,7 @@ Mara erzählte ihm von Shohei, von Wasser, von Reiko, in kurzen Sätzen, wie man
 
 ## 125
 
-Am Nachmittag kam der Wind und brachte den Geruch der Lazarettkräuter über das Lager. Mara stand vor dem Schrein aus Munitionskisten und las die Namen auf den kleinen Holztafeln. Veteranen hatten sie geschnitzt, manche mit zitternder Hand. Aiko Serizawa stand dort. Mara sprach den Namen leise aus, wie sie alle Namen aussprach, und fühlte Yunas Blick im Rücken, bevor sie sie hörte.
+Am Nachmittag kam der Wind und brachte den Geruch der Lazarettkräuter über das Lager. Mara stand vor dem Schrein aus Munitionskisten und las die Namen auf den kleinen Holztafeln. Veteranen hatten sie geschnitzt, manche mit zitternder Hand. Sayuri Serizawa stand dort. Mara sprach den Namen leise aus, wie sie alle Namen aussprach, und fühlte Yunas Blick im Rücken, bevor sie sie hörte.
 
 „Reiko weiß, dass du prüfst“, sagte Yuna. „Sie hat die Militärpolizei schon zum Feld geschickt. Nicht zur Festnahme, sagt sie. Zur Sicherung. Wörter sind bei ihr wie Messer mit Scheiden aus Seide.“
 
@@ -402,15 +402,15 @@ Mara steckte das Abzeichen ein. „Lies meine nicht mehr.“
 
 Der Schrein war kein Tempel, nur Kisten, Räucherstäbchen und Namen. Yuna kniete nicht. Sie stand, wie Raiden stehen, wenn sie nicht laufen: unruhig, als wäre Stillstand eine Übung, die sie nie bestanden hatte.
 
-„Ich glaube nicht an den Kaiser“, sagte sie plötzlich. „Nicht so, wie Rin es tut, mit glänzenden Augen. Ich glaube an Aiko. An die, die lief. Wenn ich ihren Namen ausspreche, ist sie nicht nur eine Tafel. Das ist mein Glaube. Er ist klein und er gehört mir.“
+„Ich glaube nicht an den Kaiser“, sagte sie plötzlich. „Nicht so, wie Rin es tut, mit glänzenden Augen. Ich glaube an Sayuri. An die, die lief. Wenn ich ihren Namen ausspreche, ist sie nicht nur eine Tafel. Das ist mein Glaube. Er ist klein und er gehört mir.“
 
 Mara stand neben ihr. „Ich glaube an Tomas. An Denis' Kinder. An Lina, die Briefe nicht öffnet. Mein Glaube ist auch klein.“
 
 „Klein ist gut. Große Glauben fressen Leute.“ Yuna zündete ein Räucherstäbchen an, gegen die Vorschrift, wie alles bei ihr. „Im Uprising beteten wir vor dem Angriff. Manche zum Kaiser, manche zu ihren Müttern, einer zu einem Fußballverein. Alle liefen. Nur ich blieb, und ich hatte am lautesten gebetet. Vielleicht hat Gott mich gehört und entschieden, dass ich genug habe. Oder meine Beine haben entschieden. Ich werde es nie wissen. Das ist die Narbe: nicht dass sie starb. Dass ich nicht weiß, warum ich lebte.“
 
-Mara sprach Aiko Serizawas Namen aus. Dann den Namen des Gefreiten, der bei Hana gestorben war, den sie nicht kannte, und sie sagte „der Gefreite“ und schämte sich, keinen Namen zu haben. Yuna nickte, als wäre Scham auch eine Form von Gebet.
+Mara sprach Sayuri Serizawas Namen aus. Dann den Namen des Gefreiten, der bei Hana gestorben war, den sie nicht kannte, und sie sagte „der Gefreite“ und schämte sich, keinen Namen zu haben. Yuna nickte, als wäre Scham auch eine Form von Gebet.
 
-„Reiko glaubt an die Akte“, sagte Yuna. „Tanabe glaubt an den Kaiser und zweifelt an seinen Sprechern. Shohei glaubt an Wasser. Du musst wählen, wem du glaubst, Mara. Nicht heute Abend. Heute Abend musst du nur entscheiden, wen du nicht opferst, während du noch suchst.“
+„Reiko glaubt an die Akte“, sagte Yuna. „Shimada glaubt an den Kaiser und zweifelt an seinen Sprechern. Shohei glaubt an Wasser. Du musst wählen, wem du glaubst, Mara. Nicht heute Abend. Heute Abend musst du nur entscheiden, wen du nicht opferst, während du noch suchst.“
 
 Der Rauch stieg gerade auf, weil der Wind kurz innehielt, wie aus Respekt oder Erschöpfung. Mara fühlte, wie ihre Schultern sanken.
 
@@ -462,7 +462,7 @@ Mara trug die Liste in der Tasche, neben der Dienstmarke, neben Selins Zahlen.
 
 ## 133
 
-Yuna trug Verwundete, wie sie alles tat: zu schnell, zu schwer, ohne Helm gegen den Sturm. Mara trug mit ihr, einen Senku, dessen Bein falsch stand, einen Siedler, der nach seiner Frau rief, einen Rekruten, der lachte, weil Schock manchmal wie Humor aussah. Sand in den Augen, Blut an den Händen, Yunas Stimme neben ihr: „Links, Mara. Atmen. Nicht loslassen. Aiko, hilf mir, du sture —“ Sie brach ab.
+Yuna trug Verwundete, wie sie alles tat: zu schnell, zu schwer, ohne Helm gegen den Sturm. Mara trug mit ihr, einen Senku, dessen Bein falsch stand, einen Siedler, der nach seiner Frau rief, einen Rekruten, der lachte, weil Schock manchmal wie Humor aussah. Sand in den Augen, Blut an den Händen, Yunas Stimme neben ihr: „Links, Mara. Atmen. Nicht loslassen. Sayuri, hilf mir, du sture —“ Sie brach ab.
 
 „Du sprichst mit ihr.“
 
@@ -541,7 +541,7 @@ Am Abend war der Sturm vorbei und die Frist nicht. Reiko kam mit der Militärpol
 
 „Früher starben dreiundzwanzig Leute, weil wir gewartet haben.“ Reikos Stimme blieb ruhig. Das machte sie gefährlicher als Schreien.
 
-Mara trat vor, zwischen Reiko und das Feld, und fühlte alle Blicke wie Gewicht. Tanabe war nicht da. Cross war in der Stadt. Claire warnte zu spät, wie immer. Hier waren nur Menschen, eine Akte und ein Baum, der zuhörte, weil er nichts meldete.
+Mara trat vor, zwischen Reiko und das Feld, und fühlte alle Blicke wie Gewicht. Shimada war nicht da. Cross war in der Stadt. Claire warnte zu spät, wie immer. Hier waren nur Menschen, eine Akte und ein Baum, der zuhörte, weil er nichts meldete.
 
 Mara sprach zuerst den Namen aus, der seit dem Sturm fehlte: „Jiro Takamine ist tot. Achtundsechzig, Uprising. Er lag unter den Kanistern am gekippten Wagen; Hana konnte nur noch bei ihm bleiben. Er wird nicht als Sturmschaden abgelegt.“ Ein Veteran senkte den Kopf. Akiko griff nach der Hand ihres Enkels.
 
@@ -551,9 +551,9 @@ Reiko sah sie an. „Morgen, Leutnant. Dann bringen Sie Beweise, keine Namen all
 
 Sie musste jetzt wählen, wie sie den Abend überstand, ohne Shohei zu opfern und ohne einen echten Verräter laufen zu lassen. Jede Wahl hatte einen Preis, und Reiko schrieb mit, auch wenn sie keinen Stift in der Hand hielt.
 
-**[1]** Eine öffentliche Anhörung vor Veteranen und Siedlern fordern. [Ruf: Tanabe −1; Alarmstufe +1] → 138
+**[1]** Eine öffentliche Anhörung vor Veteranen und Siedlern fordern. [Ruf: Shimada −1; Alarmstufe +1] → 138
 **[2]** Shohei im Lager unter Maras Verantwortung stellen statt Arrest. [Schuld: Mara; Beziehung: Shohei +1] → 139
-**[3]** Tanabe entscheiden lassen und ihren Befehl öffentlich verlangen. [Ruf: Tanabe; Zeit −1] → 140
+**[3]** Shimada entscheiden lassen und ihren Befehl öffentlich verlangen. [Ruf: Shimada; Zeit −1] → 140
 **[4]** Denis' Drohnendaten und Hanas Alibi vor allen aussprechen. [Information: öffentlich; Ruf: Kempeitai −1] → 141
 **[5]** Mit Reiko allein verhandeln: ein echter Name gegen Shoheis Freiheit. [Schuld: Reiko; Information: Handel] → 142
 
@@ -565,7 +565,7 @@ Reiko sah sich um: Veteranen, Siedler, Rekruten mit glänzenden Augen, die lernt
 
 „Sicherheit ohne Zeugen ist nur Gewalt mit Akte.“
 
-Tanabe kam, als hätte sie gewartet, bis der Satz gefallen war. Sie hörte, nickte einmal und setzte die Anhörung für den nächsten Morgen an, im Lager, mit Zeugen beider Seiten. „Bis dahin bleibt Iwata auf seinem Feld, unter Bewachung. Wer flieht, beweist Schuld. Wer ihn anrührt, beweist meine.“
+Shimada kam, als hätte sie gewartet, bis der Satz gefallen war. Sie hörte, nickte einmal und setzte die Anhörung für den nächsten Morgen an, im Lager, mit Zeugen beider Seiten. „Bis dahin bleibt Iwata auf seinem Feld, unter Bewachung. Wer flieht, beweist Schuld. Wer ihn anrührt, beweist meine.“
 
 Shohei verneigte sich, nicht tief, wie ein Bauer, nicht wie ein Angeklagter. Akiko atmete aus. Yuna grinste Reiko an, ohne Freude. „Theater, Reiko. Bring deine Akte. Wir bringen Menschen.“
 
@@ -581,7 +581,7 @@ Reiko musterte sie. „Sie bürgen für einen Verdächtigen.“
 
 „Ich bürge für einen Menschen, bis Sie einen Verräter beweisen. Das ist ein Unterschied, den Ihre Akte lernen muss.“
 
-Tanabe, die gekommen war, ohne dass Mara sie bemerkt hatte, sagte: „Genehmigt. Leutnant Voss haftet. Iwata bleibt im Lager, nicht auf dem Feld.“ Es war ein Befehl und eine Warnung zugleich: Mara hatte Shohei gerettet und sich selbst als Geisel gegeben.
+Shimada, die gekommen war, ohne dass Mara sie bemerkt hatte, sagte: „Genehmigt. Leutnant Voss haftet. Iwata bleibt im Lager, nicht auf dem Feld.“ Es war ein Befehl und eine Warnung zugleich: Mara hatte Shohei gerettet und sich selbst als Geisel gegeben.
 
 Shohei packte eine Tasche, Akiko packte Essen dazu, ihr Enkel gab Mara eine Frucht vom Baum. „Für die Wache“, sagte er ernsthaft. „Großvater sagt, Wachen hören besser zu, wenn sie essen.“
 
@@ -591,15 +591,15 @@ Im Lager bezog Shohei für die Nacht ein Zelt neben Mara, bewacht und beschützt
 
 ## 140
 
-Mara rief Tanabe an, vor allen, auf Lautsprecher, damit niemand später sagen konnte, der Befehl sei anders gewesen. „Kommandantin, entscheiden Sie. Arrest oder Prüfung. Öffentlich.“
+Mara rief Shimada an, vor allen, auf Lautsprecher, damit niemand später sagen konnte, der Befehl sei anders gewesen. „Kommandantin, entscheiden Sie. Arrest oder Prüfung. Öffentlich.“
 
-Stille in der Leitung. Dann Tanabes Stimme, ruhig wie Kalligrafie: „Prüfung. Anhörung morgen. Iwata bleibt unter Bewachung auf seinem Feld. Reiko, Ihre Akte wird vorgelegt, vollständig, auch die Teile, die Ihnen nicht gefallen. Leutnant Voss, Ihre Beweise ebenso. Wer einen Namen opfert, um eine Akte zu retten, antwortet mir.“
+Stille in der Leitung. Dann Shimadas Stimme, ruhig wie Kalligrafie: „Prüfung. Anhörung morgen. Iwata bleibt unter Bewachung auf seinem Feld. Reiko, Ihre Akte wird vorgelegt, vollständig, auch die Teile, die Ihnen nicht gefallen. Leutnant Voss, Ihre Beweise ebenso. Wer einen Namen opfert, um eine Akte zu retten, antwortet mir.“
 
 Reiko verneigte sich vor dem Comlog, genau. „Verstanden.“
 
-„Und Reiko“, sagte Tanabe, „ich weiß, was Sie im Uprising geleistet haben. Ich weiß auch, was danach geschah. Beides steht in meiner Erinnerung, nicht nur in Ihrer Akte. Enttäuschen Sie mich nicht, indem Sie nur die Hälfte davon sind.“
+„Und Reiko“, sagte Shimada, „ich weiß, was Sie im Uprising geleistet haben. Ich weiß auch, was danach geschah. Beides steht in meiner Erinnerung, nicht nur in Ihrer Akte. Enttäuschen Sie mich nicht, indem Sie nur die Hälfte davon sind.“
 
-Als die Verbindung endete, atmete das Feld aus. Shohei blieb. Die Militärpolizei zog ab. Yuna sagte leise: „Tanabe hat dich benutzt, Mara. Und Reiko. Und mich. Sie sammelt Schulden und nennt es Führung.“
+Als die Verbindung endete, atmete das Feld aus. Shohei blieb. Die Militärpolizei zog ab. Yuna sagte leise: „Shimada hat dich benutzt, Mara. Und Reiko. Und mich. Sie sammelt Schulden und nennt es Führung.“
 
 „Vielleicht ist Führung das“, sagte Mara. „Schulden so zu verteilen, dass niemand allein daran stirbt.“
 
@@ -647,14 +647,14 @@ Die Nacht vor der Anhörung schlief das Lager schlecht. Veteranen erzählten lei
 
 Mara saß allein vor ihrem Zelt, Selins Zahlen auf dem Comlog, Tomas' Stimme im Kopf, Reikos Akte wie ein Schatten am Rand des Lichts. Morgen musste sie aussagen, wem sie glaubte. Nicht, was sie wusste — Wissen war lückenhaft wie eine Leitung in der Wüste. Glauben war die Entscheidung, welche Lücke sie mit ihrem Namen füllte.
 
-Sie dachte an Yunas stehen gebliebene Beine, an Shoheis Wasser, an Reikos Angst, an Tanabes verbrannte Zeichen, an Hanas Blumen, die sie nicht zeigte. Jeder hier trug eine Narbe und nannte sie Pflicht, Ehre, Triage, Akte, Feld. Mara trug ihre Dienstmarke und einen Bruder, dessen Dosis dünner wurde.
+Sie dachte an Yunas stehen gebliebene Beine, an Shoheis Wasser, an Reikos Angst, an Shimadas verbrannte Zeichen, an Hanas Blumen, die sie nicht zeigte. Jeder hier trug eine Narbe und nannte sie Pflicht, Ehre, Triage, Akte, Feld. Mara trug ihre Dienstmarke und einen Bruder, dessen Dosis dünner wurde.
 
 Wem glaubte sie? Die Antwort würde morgen in einem Bericht stehen. Heute Nacht musste sie sie nur sich selbst sagen.
 
 **[1]** Yuna glauben: Wer stehen blieb, kennt den Preis des Laufens. [Beziehung: Yuna +1] → 144
 **[2]** Shohei glauben: Wer Wasser gibt, verkauft es nicht. [Beziehung: Shohei +1] → 145
 **[3]** Reiko teilweise glauben: Es gibt einen echten Verräter, nur falsch benannt. [Information: Jagd; Ruf: Kempeitai +1] → 146
-**[4]** Tanabe glauben: Das System muss sich selbst korrigieren, sonst frisst es seine Bauern. [Ruf: Tanabe +1] → 147
+**[4]** Shimada glauben: Das System muss sich selbst korrigieren, sonst frisst es seine Bauern. [Ruf: Shimada +1] → 147
 **[5]** Niemandem ganz glauben, nur den Namen und den Wunden. [psychische Belastung −1; Schuld: Zweifel] → 148
 
 ## 144
@@ -663,11 +663,11 @@ Yuna kam mit zwei Tassen Tee, obwohl Tee nachts hier eine Entscheidung war. „D
 
 „Du auch nicht. Und du trinkst nicht.“
 
-„Versuch es nicht zu loben. Lob macht es zu einer Leistung, und Leistungen muss man wiederholen.“ Sie setzte sich. „Morgen sage ich aus. Über Aiko. Über das Stehenbleiben. Reiko wird sagen, ich sei befangen, weil ich Shohei mag und trinke und lüge. Sie wird recht haben. Und ich werde trotzdem die Wahrheit sagen. Das ist neu für mich. Früher habe ich die Wahrheit getrunken, bis sie still war.“
+„Versuch es nicht zu loben. Lob macht es zu einer Leistung, und Leistungen muss man wiederholen.“ Sie setzte sich. „Morgen sage ich aus. Über Sayuri. Über das Stehenbleiben. Reiko wird sagen, ich sei befangen, weil ich Shohei mag und trinke und lüge. Sie wird recht haben. Und ich werde trotzdem die Wahrheit sagen. Das ist neu für mich. Früher habe ich die Wahrheit getrunken, bis sie still war.“
 
 Mara nahm den Tee. „Ich glaube dir, Yuna. Nicht, weil du rein bist. Weil du deine Narbe nicht als Orden trägst.“
 
-„Glauben ist gefährlich, Mara. Aiko hat geglaubt, Laufen rettet uns. Ich habe geglaubt, Stehen rettet mich. Beides war nur halb wahr.“ Yuna sah zum Schrein. „Morgen sprechen wir Namen aus. Ihren. Shoheis. Jiros. Vielleicht hört der Kaiser zu. Vielleicht nur wir. Reicht das?“
+„Glauben ist gefährlich, Mara. Sayuri hat geglaubt, Laufen rettet uns. Ich habe geglaubt, Stehen rettet mich. Beides war nur halb wahr.“ Yuna sah zum Schrein. „Morgen sprechen wir Namen aus. Ihren. Shoheis. Jiros. Vielleicht hört der Kaiser zu. Vielleicht nur wir. Reicht das?“
 
 „Es muss reichen. Es ist alles, was wir haben, das nicht aus Papier ist.“
 
@@ -713,9 +713,9 @@ Sie besprachen die Jagd: Wartungswagen, Drohne, Relaisruine, Wasserlinie. Zwei F
 
 ## 147
 
-Tanabe schrieb Kalligrafie bei Lampenlicht, als Mara kam. Ein Zeichen, vollendet, fehlerhaft vielleicht, noch nicht verbrannt.
+Shimada schrieb Kalligrafie bei Lampenlicht, als Mara kam. Ein Zeichen, vollendet, fehlerhaft vielleicht, noch nicht verbrannt.
 
-„Sie glauben an das System?“, fragte Tanabe, ohne aufzusehen.
+„Sie glauben an das System?“, fragte Shimada, ohne aufzusehen.
 
 „Ich glaube, dass Sie es korrigieren wollen. Das ist nicht dasselbe.“
 
@@ -731,9 +731,9 @@ Mara verneigte sich, nicht tief, und ging zurück durch das dunkle Lager.
 
 ## 148
 
-Mara blieb allein und schrieb Namen in ihr Notizbuch, wie Denis, wie Hana, wie alle, die keine Akte führen wollten: Tomas, Aiko Serizawa, Jiro Takamine, Tetsu, den Funker, dessen Namen sie nicht kannte und der trotzdem zählte, Bao-Yu Chen und ihre Kinder, Akiko Iwata, Daichis Tochter mit der Tomate. Keine Beweise. Nur Menschen, in Reihen, wie Pflanzen, die Wasser brauchten.
+Mara blieb allein und schrieb Namen in ihr Notizbuch, wie Denis, wie Hana, wie alle, die keine Akte führen wollten: Tomas, Sayuri Serizawa, Jiro Takamine, Tetsu, den Funker, dessen Namen sie nicht kannte und der trotzdem zählte, Bao-Yu Chen und ihre Kinder, Akiko Iwata, Daichis Tochter mit der Tomate. Keine Beweise. Nur Menschen, in Reihen, wie Pflanzen, die Wasser brauchten.
 
-Sie glaubte niemandem ganz. Yuna log über das Trinken. Shohei hatte geschossen. Reiko hatte erfunden. Tanabe hatte eine Liste unterschrieben, auf der ein Name fehlte. Hana hatte nach Dienstgrad triagiert. Mara selbst hatte Berichte geschrieben, die Menschen zu Losen machten, in Porto Azul, und trug die Schuld wie eine Dienstmarke.
+Sie glaubte niemandem ganz. Yuna log über das Trinken. Shohei hatte geschossen. Reiko hatte erfunden. Shimada hatte eine Liste unterschrieben, auf der ein Name fehlte. Hana hatte nach Dienstgrad triagiert. Mara selbst hatte Berichte geschrieben, die Menschen zu Losen machten, in Porto Azul, und trug die Schuld wie eine Dienstmarke.
 
 Und trotzdem musste sie morgen wählen. Zweifel war kein Ort, an dem man leben konnte. Sie schrieb unter die Namen: *Prüfen und glauben sind Geschwister.* Tomas' Satz, in ihrer Schrift, wie eine Leihgabe.
 
@@ -746,9 +746,9 @@ Mara schlief kurz vor der Dämmerung, das Buch auf der Brust.
 
 ## 149
 
-Die Anhörung fand im Kreis statt, ohne Podest, Tanabe in der Mitte wie ein Zeichen, das alle lesen mussten. Veteranen, Siedler, Rekruten, Reiko mit ihrer Akte, Shohei mit Erde unter den Nägeln, Akiko hinter ihm. Mara stand, wo sie alle sehen konnte, und fühlte Tomas' Satz wie eine Hand im Rücken: Glauben und Prüfen sind Geschwister.
+Die Anhörung fand im Kreis statt, ohne Podest, Shimada in der Mitte wie ein Zeichen, das alle lesen mussten. Veteranen, Siedler, Rekruten, Reiko mit ihrer Akte, Shohei mit Erde unter den Nägeln, Akiko hinter ihm. Mara stand, wo sie alle sehen konnte, und fühlte Tomas' Satz wie eine Hand im Rücken: Glauben und Prüfen sind Geschwister.
 
-Reiko trug vor: Wasser, Zeitstempel, Markierung, der Schuss vor zwei Jahren. Alles stimmte und nichts bewies. Dann sah Tanabe Mara an. „Leutnant Voss. Ihre Zeugen.“
+Reiko trug vor: Wasser, Zeitstempel, Markierung, der Schuss vor zwei Jahren. Alles stimmte und nichts bewies. Dann sah Shimada Mara an. „Leutnant Voss. Ihre Zeugen.“
 
 Mara musste wählen, wen sie zuerst sprechen ließ, denn die Reihenfolge war auch ein Argument, und Reiko schrieb mit, und Rin schrieb mit, und die Siedler hielten ihre Eimer wie Schilde. Die Reihenfolge würde mitentscheiden, wer gehört wurde.
 
@@ -766,13 +766,13 @@ Reiko: „Befangen.“
 
 „Ja“, sagte Daichi. „Durch Wasser, durch Kinder, durch Scham. Schreiben Sie es auf. Es stimmt.“
 
-Tanabe nickte. Der Kreis atmete.
+Shimada nickte. Der Kreis atmete.
 
 **[Weiter → 155]**
 
 ## 151
 
-Yuna stand, ohne Helm, ohne Zigarette, Hände leer. „Ich bin Raiden. Ich lief einmal nicht, und Aiko Serizawa lief und starb. Ich trinke und lüge darüber, das steht in Reikos Akte und es stimmt. Aber Shohei ist kein Verräter. Er trägt Wasser, wie ich Verwundete trage: zu schwer, zu oft, ohne gefragt zu werden. Wer Verrat sucht, soll bei denen suchen, die nie etwas tragen.“
+Yuna stand, ohne Helm, ohne Zigarette, Hände leer. „Ich bin Raiden. Ich lief einmal nicht, und Sayuri Serizawa lief und starb. Ich trinke und lüge darüber, das steht in Reikos Akte und es stimmt. Aber Shohei ist kein Verräter. Er trägt Wasser, wie ich Verwundete trage: zu schwer, zu oft, ohne gefragt zu werden. Wer Verrat sucht, soll bei denen suchen, die nie etwas tragen.“
 
 Reiko schwieg. Rin weinte, leise, und schrieb weiter.
 
@@ -780,7 +780,7 @@ Reiko schwieg. Rin weinte, leise, und schrieb weiter.
 
 ## 152
 
-Hana legte das Lazarettbuch vor Tanabe, offen, ohne Zeremonie. „01:40 bis 03:10. Schnittwunde, Shohei Iwata. Er hielt Tetsu, den Jungen, auf den er einmal geschossen hatte, während ich dessen Arm richtete. Triage ohne Silk heißt, ich entscheide, wer wartet. In dieser Nacht wartete niemand, weil ein Bauer half. Das ist mein Zeugnis. Meine eigene Schande steht nicht in diesem Buch, aber ich trage sie. Sie macht mich nicht lügen.“
+Hana legte das Lazarettbuch vor Shimada, offen, ohne Zeremonie. „01:40 bis 03:10. Schnittwunde, Shohei Iwata. Er hielt Tetsu, den Jungen, auf den er einmal geschossen hatte, während ich dessen Arm richtete. Triage ohne Silk heißt, ich entscheide, wer wartet. In dieser Nacht wartete niemand, weil ein Bauer half. Das ist mein Zeugnis. Meine eigene Schande steht nicht in diesem Buch, aber ich trage sie. Sie macht mich nicht lügen.“
 
 Reiko sah auf die Zeiten. Ihre Akte wurde dünner, ohne dass ein Blatt fehlte.
 
@@ -800,7 +800,7 @@ Denis blätterte in seinem Papierbuch. „Und in den alten Unterlagen steht ein 
 
 ## 154
 
-Mara sprach selbst und sprach Namen aus: Shohei Iwata, Akiko Iwata, Tetsu, Bao-Yu Chen und ihre Kinder, Aiko Serizawa, Jiro Takamine. Dann sah sie Reiko an. „Und der Funker, der sich nach Ihrer Ermittlung im Arrest erhängte — sprechen Sie seinen Namen aus.“
+Mara sprach selbst und sprach Namen aus: Shohei Iwata, Akiko Iwata, Tetsu, Bao-Yu Chen und ihre Kinder, Sayuri Serizawa, Jiro Takamine. Dann sah sie Reiko an. „Und der Funker, der sich nach Ihrer Ermittlung im Arrest erhängte — sprechen Sie seinen Namen aus.“
 
 Reiko hielt den Blick. „Sota Nakamura.“
 
@@ -812,7 +812,7 @@ Stille. Dann nickte ein Veteran mit einem Bein, und die Siedler stellten ihre Ei
 
 ## 155
 
-Tanabe entschied, bevor Reiko antworten konnte, und ihre Stimme trug über den Kreis wie ein Pinselstrich, der nicht verbrannt werden würde. „Shohei Iwata wird nicht festgenommen. Er wird verwarnt wegen unerlaubter Wasserverteilung und verpflichtet, jede Ausgabe zu melden. Die Ermittlung gegen den unbekannten Verräter geht weiter, gemeinsam: Kempeitai, Shindenbutai — der JSA-Verband vor Ort — und Kestrel. Reiko Amamiya führt sie. Leutnant Voss begleitet sie.“
+Shimada entschied, bevor Reiko antworten konnte, und ihre Stimme trug über den Kreis wie ein Pinselstrich, der nicht verbrannt werden würde. „Shohei Iwata wird nicht festgenommen. Er wird verwarnt wegen unerlaubter Wasserverteilung und verpflichtet, jede Ausgabe zu melden. Die Ermittlung gegen den unbekannten Verräter geht weiter, gemeinsam: Kempeitai, Shindenbutai — der JSA-Verband vor Ort — und Kestrel. Reiko Amamiya führt sie. Leutnant Voss begleitet sie.“
 
 Reiko verneigte sich, genau, und Mara sah in ihrem Gesicht keine Niederlage, sondern Erleichterung, die sie sofort wieder versteckte. Shohei verneigte sich tiefer, Akiko weinte, ihr Enkel hielt die Frucht hoch wie einen Orden. Reiko trat an Mara vorbei und sagte leise: „Der Funker hieß Sota Nakamura. Wenn Sie ihn schreiben, schreiben Sie ihn richtig.“
 
@@ -834,7 +834,7 @@ Yuna fuhr das Motorrad ohne Helm, Mara hinter ihr, Staub wie ein zweiter Himmel.
 
 „Das ist der Verrat unserer Zeit“, sagte Mara und sicherte die Rechnung. „Nicht Ideologie. Rechnung.“
 
-Yuna lachte, erschöpft und nüchtern. „Aiko wäre enttäuscht. Kein Banzai. Nur Papier.“
+Yuna lachte, erschöpft und nüchtern. „Sayuri wäre enttäuscht. Kein Banzai. Nur Papier.“
 
 Mara steckte die Rechnung ein. „Zurück ins Lager.“
 
@@ -842,7 +842,7 @@ Mara steckte die Rechnung ein. „Zurück ins Lager.“
 
 ## 157
 
-Shohei führte Mara an der Wasserlinie entlang, zeigte Ventile, Gräben, Stellen, an denen Durstige nachts kamen. Die Fremden waren Siedler mit Kanistern, keine Soldaten, und Mara ließ sie trinken und meldete jede Ausgabe, wie Tanabe befohlen hatte, laut, vor Zeugen.
+Shohei führte Mara an der Wasserlinie entlang, zeigte Ventile, Gräben, Stellen, an denen Durstige nachts kamen. Die Fremden waren Siedler mit Kanistern, keine Soldaten, und Mara ließ sie trinken und meldete jede Ausgabe, wie Shimada befohlen hatte, laut, vor Zeugen.
 
 „Sehen Sie?“, sagte Shohei. „Aufschreiben macht es zu einer Erlaubnis. Jetzt darf ich geben, was ich vorher stehlen musste, um offen zu sein. Das System lernt langsam, Leutnant. Wie ein alter Bauer mit schlechten Knien.“
 
@@ -901,7 +901,7 @@ Reiko stand vor Mara, Akte geschlossen. „Sie hatten recht. Teilweise.“
 Mara musste jetzt wählen, wie sie selbst schrieb, denn ihr Bericht würde nach Porto Azul, zu Ibarra, zu Cross, in eine andere Akte gehen. Worte konnten schützen oder verraten. Sie dachte an Tomas' gestreckte Dosis, an Yunas Nüchternheit, an Shoheis Baum, an Sotas Namen, den Reiko ausgesprochen hatte.
 
 **[1]** Die ganze Wahrheit schreiben, auch Reikos erfundenen Verräter. [Ruf: Kempeitai −1; Schuld: Wahrheit] → 162
-**[2]** Die JSA-Ehre schützen und Reikos Fehler als Verfahren darstellen. [Ruf: Tanabe +1] → 163
+**[2]** Die JSA-Ehre schützen und Reikos Fehler als Verfahren darstellen. [Ruf: Shimada +1] → 163
 **[3]** Nur Shoheis Namen schützen und den Rest knapp halten. [Beziehung: Shohei +1] → 164
 **[4]** Reiko privat konfrontieren, bevor irgendwer schreibt. [Beziehung: Reiko; Information: Akte] → 165
 **[5]** Erst Tomas schreiben, dann den Bericht. [Beziehung: Tomas +1] → 166
@@ -916,7 +916,7 @@ Sie schickte den Bericht ab und fühlte keine Erleichterung.
 
 ## 163
 
-Mara schrieb Verfahren statt Fehler, Prüfung statt Erfindung, und schützte Reikos Gesicht, wie Tanabe ihre Zeichen verbrannte: ordentlich, nicht mutig. Tanabe las es und nickte einmal. „Sie lernen Politik, Leutnant.“
+Mara schrieb Verfahren statt Fehler, Prüfung statt Erfindung, und schützte Reikos Gesicht, wie Shimada ihre Zeichen verbrannte: ordentlich, nicht mutig. Shimada las es und nickte einmal. „Sie lernen Politik, Leutnant.“
 
 „Ich lerne, dass Ehre manchmal nur ein Name für Schulden ist, die man nicht einzeln ansehen will.“
 
@@ -932,7 +932,7 @@ Mara schrieb knapp: Wasserverteilung, Anhörung, Festnahme eines Technikers. Sho
 
 „Danke“, sagte sie. „Namen sind hier alles. Sie haben seinen behalten.“
 
-Reiko würde ihre eigene Akte schreiben, Tanabe ihre Erinnerung, Denis seine Namen.
+Reiko würde ihre eigene Akte schreiben, Shimada ihre Erinnerung, Denis seine Namen.
 
 **[Weiter → 167]**
 
@@ -960,9 +960,9 @@ Sie lachte im Zelt, allein, und weinte ein bisschen. Dann schrieb sie den Berich
 
 ## 167
 
-In der Nacht saßen sie am Schrein, ohne Befehl und ohne Zeremonie: Yuna nüchtern, Lina mit einem Brief an June, Denis mit seinem Papierbuch, Rin mit ihrem Heft, Daichi nach dem Videoanruf, Hana mit Kräutern vom Dach, Shohei und Akiko mit Tee. Tanabe kam kurz, sah den Kreis und ging wieder, als wüsste sie, dass manche Dinge ohne Kommandantin ruhiger waren. Kenjiro stellte eine Teeschale für niemanden hin, genau, sah kurz zum Himmel, als prüfe er das Wetter, und sagte nichts. Reiko kam nicht. Ihre Akte über Mara ging nach oben; alle wussten es, niemand sprach es aus.
+In der Nacht saßen sie am Schrein, ohne Befehl und ohne Zeremonie: Yuna nüchtern, Lina mit einem Brief an June, Denis mit seinem Papierbuch, Rin mit ihrem Heft, Daichi nach dem Videoanruf, Hana mit Kräutern vom Dach, Shohei und Akiko mit Tee. Shimada kam kurz, sah den Kreis und ging wieder, als wüsste sie, dass manche Dinge ohne Kommandantin ruhiger waren. Kenjiro stellte eine Teeschale für niemanden hin, genau, sah kurz zum Himmel, als prüfe er das Wetter, und sagte nichts. Reiko kam nicht. Ihre Akte über Mara ging nach oben; alle wussten es, niemand sprach es aus.
 
-Mara sprach die Namen aus, die dieser Akt gekostet hatte: Jiro Takamine, Aiko Serizawa, Sota Nakamura. Und die Lebenden, die er verändert hatte: Shohei, Yuna, Reiko, Hana, Daichi. Niemand applaudierte. Der Wind hielt kurz inne. Das war hier eine Form von Glauben: klein, geteilt, tragbar.
+Mara sprach die Namen aus, die dieser Akt gekostet hatte: Jiro Takamine, Sayuri Serizawa, Sota Nakamura. Und die Lebenden, die er verändert hatte: Shohei, Yuna, Reiko, Hana, Daichi. Niemand applaudierte. Der Wind hielt kurz inne. Das war hier eine Form von Glauben: klein, geteilt, tragbar.
 
 „Morgen wird es schlimmer“, sagte Yuna. „Sandtrap, sagen die Aufklärer. Alle Seiten haben einen Plan.“
 

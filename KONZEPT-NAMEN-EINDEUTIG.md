@@ -1,6 +1,11 @@
 # Konzept: Jeder Name gehört nur einer Figur
 
-Stand 2027-01-02. **Vorschlag, noch nichts umbenannt.**
+Stand 2027-01-02. **Umgesetzt am 2027-01-02 (Quellen, ungebaut).** Die offenen Fragen wurden nach den Vorschlägen entschieden.
+
+Abweichungen von der Tabelle:
+- „Ana Beatriz“ und „Beatriz Lima“ sind eine Person: Filomena Lima.
+- Zusätzlich: Pavel Orlov heißt Fjodor Lenkov (Pavel Ostrov aus Band 2 war zuerst), Pater Anselm Riva heißt Pater Benedikt Riva (Anselm Vogt war zuerst), Dona Inês heißt Dona Filipa.
+- Noch offen: Nebenpersonen, die nur im Fließtext der Charakterbuch-Karten vorkommen (z. B. Ana Pinto, Bruno Leal, Aisha Rahman).
 
 ## Regeln
 1. Kein Vorname kommt in allen Bänden zweimal vor. Auch Schreibvarianten zählen als gleich (Paulo/Paolo, Mateus/Mateo/Matteo, Ines/Inés).

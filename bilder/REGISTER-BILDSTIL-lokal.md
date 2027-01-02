@@ -51,7 +51,7 @@ in einem Commit in bilder/REGISTER-BILDSTIL.md im Branch übernehmen.
   auf Nachttisch; §217/224 textnah, June ohne Alter im Charakterbuch.
 - Band 4 ALEPH Akt 5 §225,231,237,243,249,255,261,267,273,280 erzeugt,
   KONTAKTBOGEN-AKT5.webp. Mara Zivilistin geliehenes Hemd. Buch Icestorm
-  S.3. Rui Tavares ohne Blatt. Anmerkungen: §225 Hand in Tasche; §231
+  S.3. Nelson Tavares ohne Blatt. Anmerkungen: §225 Hand in Tasche; §231
   DAK-7 sehr groß, Kian/Prisha fehlen; §243 Selin fehlt; §249 DAK-7
   kniend statt stehend, Braga/Denis/Kian nur fern; §255 Kerzen Eigen-
   zutat; §261 Terrasse statt Klinikstufe, Stift offen; §267 June jung,

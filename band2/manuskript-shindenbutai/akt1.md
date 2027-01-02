@@ -93,7 +93,7 @@ Yuna Kisaragi stand am Tor, wo sie am liebsten stand: mit dem Rücken zur Wand u
 
 **Raiden** waren schwere Infanterie in Servorüstung, die Art Soldatin, die man in Filmen durch Wände gehen ließ. Yuna war Veteranin, einundvierzig, und ging durch keine Wand mehr, wenn es sich vermeiden ließ. Sie konnte Wache stehen wie keine Zweite. Feiern konnte sie nicht.
 
-„Postbotin“, sagte Yuna und nickte zum Sack. „Tanabe weiß davon?“
+„Postbotin“, sagte Yuna und nickte zum Sack. „Shimada weiß davon?“
 
 „Shohei sagt, sie weiß alles, was sie nicht verbietet.“
 
@@ -101,7 +101,7 @@ Yuna Kisaragi stand am Tor, wo sie am liebsten stand: mit dem Rücken zur Wand u
 
 „Du kennst sie?“
 
-„Ich kenne alle, denen ich etwas schulde.“ Yuna sah wieder auf die Straße. „Aiko Serizawa lief einmal, und ich lief nicht. Seitdem bringe ich nichts mehr zu spät. Außer mich selbst, jeden Morgen.“ Sie lachte, kurz und hässlich. „Geh, Rin. Und wenn du meinen Namen je auf so einem Umschlag siehst — lies ihn laut. Auch wenn ich danebenstehe und fluche.“
+„Ich kenne alle, denen ich etwas schulde.“ Yuna sah wieder auf die Straße. „Sayuri Serizawa lief einmal, und ich lief nicht. Seitdem bringe ich nichts mehr zu spät. Außer mich selbst, jeden Morgen.“ Sie lachte, kurz und hässlich. „Geh, Rin. Und wenn du meinen Namen je auf so einem Umschlag siehst — lies ihn laut. Auch wenn ich danebenstehe und fluche.“
 
 **[Weiter → 7]**
 
@@ -147,17 +147,17 @@ Die Gäste kamen mit Staub an den Stiefeln und Kameras an den Wagen, und Shinju-
 
 **Shinju** war ihre Welt: Wüste, Salz, Brunnen, die nach Metall schmeckten, und Siedler, die hier gelebt hatten, bevor jemand Karten zeichnete. Wer Shinju nur aus Berichten kannte, sah Routen und Rohstoffe. Rin sah die Salzstraße, den zweiten Brunnen, den niemand genehmigt hatte, und die Namen an jeder Tür.
 
-Kommandantin Akari Tanabe trat vor, siebenundvierzig, die Uniform ohne eine Falte zu viel. „Oberstin. Willkommen auf Shinju.“
+Kommandantin Akari Shimada trat vor, siebenundvierzig, die Uniform ohne eine Falte zu viel. „Oberstin. Willkommen auf Shinju.“
 
 „Kommandantin.“ Cross sah zur Flagge hoch. „Morgen der Konvoi. Gemeinsam.“
 
-„Gemeinsam“, sagte Tanabe, und es klang wie ein Versprechen und eine Drohung in einem Wort. Rin merkte sich die Leutnantin, die derweil nicht die Flagge ansah, sondern die Gesichter der Siedler am Straßenrand, eins nach dem anderen, als läse sie eine Liste.
+„Gemeinsam“, sagte Shimada, und es klang wie ein Versprechen und eine Drohung in einem Wort. Rin merkte sich die Leutnantin, die derweil nicht die Flagge ansah, sondern die Gesichter der Siedler am Straßenrand, eins nach dem anderen, als läse sie eine Liste.
 
 **[1]** Die Leutnantin Voss aus der Nähe beobachten, ohne gesehen zu werden. [Information: Mara von außen; Erinnerung: Namen] → 8
 **[2]** Daichi beim Empfang helfen und seine Kinder im Videoanruf hören. [Beziehung: Daichi +1; Ruf Siedler +1] → 9
 **[3]** Hana Fujiwara im Lazarett die Medikamentenliste bringen. [Beziehung: Hana +1; Information: Wasser] → 10
 **[4]** Zu Shohei und Akiko an den zweiten Brunnen gehen. [Beziehung: Iwata +1; Information: Brunnen] → 11
-**[5]** Tanabe beim Schreiben zusehen, bevor das Abendessen beginnt. [Beziehung: Tanabe +1; Erinnerung: Blatt] → 12
+**[5]** Shimada beim Schreiben zusehen, bevor das Abendessen beginnt. [Beziehung: Shimada +1; Erinnerung: Blatt] → 12
 
 ## 8
 
@@ -209,9 +209,9 @@ Hana Fujiwara zählte Medikamente im Lazarett, das ein Zelt war und trotzdem roc
 
 „Gut. Der erste Brunnen schmeckt nach Salz, der zweite ist nicht genehmigt, und die Kinder haben Durchfall von beiden.“ Hana sah auf. „Weißt du, was Anerkennung ist, Rin? Sauberes Wasser, das niemand unterschreiben muss. Der Rest ist Zeremonie.“
 
-„Tanabe sagt, wir beweisen Shinju als Land.“
+„Shimada sagt, wir beweisen Shinju als Land.“
 
-„Tanabe hat recht. Und ich auch.“ Hana drückte ihr eine Liste in die Hand. „Bring das Shohei. Er weiß, welche Familien zuerst Wasser brauchen, und er lügt nicht darüber, auch nicht für die Kamera. Das ist mehr, als ich von den meisten Uniformen sagen kann — unsere eingeschlossen.“
+„Shimada hat recht. Und ich auch.“ Hana drückte ihr eine Liste in die Hand. „Bring das Shohei. Er weiß, welche Familien zuerst Wasser brauchen, und er lügt nicht darüber, auch nicht für die Kamera. Das ist mehr, als ich von den meisten Uniformen sagen kann — unsere eingeschlossen.“
 
 
 Rin faltete die Liste und steckte sie in den Sack, zu den Briefen, wo sie hingehörte: Namen von Familien, die Wasser brauchten, bevor eine Zeremonie sie anerkannte. Hana sah es und nickte. „Post und Wasser“, sagte sie. „Beides muss ankommen. Der Rest ist Dekoration.“
@@ -236,15 +236,15 @@ Der zweite Brunnen lag hinter Shoheis Feld, wo das Grün am Rand der Trockenheit
 
 ## 12
 
-Tanabes Raum roch nach Tusche und Tee. Sie saß am niedrigen Tisch, den Pinsel in der Hand, und schrieb ein Blatt mit einem Namen, den Rin nicht lesen konnte, weil Tanabe es umdrehte, sobald die Tür sich öffnete. Nicht hastig. Nur endgültig.
+Shimadas Raum roch nach Tusche und Tee. Sie saß am niedrigen Tisch, den Pinsel in der Hand, und schrieb ein Blatt mit einem Namen, den Rin nicht lesen konnte, weil Shimada es umdrehte, sobald die Tür sich öffnete. Nicht hastig. Nur endgültig.
 
 „Kommandantin. Die Gäste sind untergebracht. Morgen Konvoi, wie befohlen.“
 
-„Gut.“ Tanabe legte den Pinsel ab, exakt parallel zur Tischkante. „Setz dich, Rin. Du trägst jetzt die Post. Dann musst du wissen, was Papier hier bedeutet.“
+„Gut.“ Shimada legte den Pinsel ab, exakt parallel zur Tischkante. „Setz dich, Rin. Du trägst jetzt die Post. Dann musst du wissen, was Papier hier bedeutet.“
 
 Rin setzte sich. Auf dem Tisch lagen Blätter, manche leer, manche beschrieben, eins halb verbrannt in einer Schale. „Sie verbrennen die fehlerhaften.“
 
-„Ich verstecke keine Fehler. Ich beende sie.“ Tanabe sah sie an, und Rin spürte den Blick wie eine Prüfung, die man nicht bestehen, nur ehrlich ablegen konnte. „Für jeden von euch schreibe ich ein Blatt. Mit seinem Namen. Im Voraus. Wenn es gelingt, bleibt es. Wenn nicht —“ Sie nickte zur Schale.
+„Ich verstecke keine Fehler. Ich beende sie.“ Shimada sah sie an, und Rin spürte den Blick wie eine Prüfung, die man nicht bestehen, nur ehrlich ablegen konnte. „Für jeden von euch schreibe ich ein Blatt. Mit seinem Namen. Im Voraus. Wenn es gelingt, bleibt es. Wenn nicht —“ Sie nickte zur Schale.
 
 „Für mich auch?“
 
@@ -252,23 +252,23 @@ Rin setzte sich. Auf dem Tisch lagen Blätter, manche leer, manche beschrieben, 
 
 „Und wenn es gelingt?“
 
-Tanabe schwieg einen Moment zu lang. „Dann entscheide ich, was es bedeutet. Schutz, Urteil oder Freigabe. Das ist meine Last, nicht deine.“ Sie schenkte Tee ein. „Morgen fährst du vorne. Sieh Menschen, Rin. Keine Helden. Helden übersehen die Kinder am Straßenrand.“
+Shimada schwieg einen Moment zu lang. „Dann entscheide ich, was es bedeutet. Schutz, Urteil oder Freigabe. Das ist meine Last, nicht deine.“ Sie schenkte Tee ein. „Morgen fährst du vorne. Sieh Menschen, Rin. Keine Helden. Helden übersehen die Kinder am Straßenrand.“
 
 **[Weiter → 13]**
 
 ## 13
 
-Das Abendessen fand in einem Zelt statt, das Tücher und guter Wille in einen Raum verwandelt hatten. Cross saß an einem Ende, Tanabe am anderen, und dazwischen eine Karte aus Papier, auf der die Route des Morgens lag wie eine Frage, die zwei Sprachen beantworten mussten. Rin saß dort, wo Aufklärer sitzen: nah genug, um alles zu hören, weit genug, um nicht gefragt zu werden. Bis Mara Voss sie fragte.
+Das Abendessen fand in einem Zelt statt, das Tücher und guter Wille in einen Raum verwandelt hatten. Cross saß an einem Ende, Shimada am anderen, und dazwischen eine Karte aus Papier, auf der die Route des Morgens lag wie eine Frage, die zwei Sprachen beantworten mussten. Rin saß dort, wo Aufklärer sitzen: nah genug, um alles zu hören, weit genug, um nicht gefragt zu werden. Bis Mara Voss sie fragte.
 
 „Die Engstelle im Wadi“, sagte Mara, offen, vor allen. „Auf meiner Karte war ein Kreuz, ausradiert. Auf Ihrer sicher auch, Kommandantin.“
 
-Stille am Tisch. Denis hörte auf zu schreiben. Lina sah auf ihren Teller. Tanabe legte die Stäbchen ab, exakt, und Rin verstand: Das war der Moment, in dem aus Gästen Partner wurden oder aus Partnern Feinde.
+Stille am Tisch. Denis hörte auf zu schreiben. Lina sah auf ihren Teller. Shimada legte die Stäbchen ab, exakt, und Rin verstand: Das war der Moment, in dem aus Gästen Partner wurden oder aus Partnern Feinde.
 
 **Yu Jing** war die große Macht, von der sich die Japaner losgerissen hatten, ein Staat mit langem Gedächtnis für Abspaltungen. Für Yu Jing war Greater Independent Japan kein Nachbar, sondern ein Verlust, den man nicht anerkannte, solange man ihn rückgängig machen konnte. Jeder am Tisch wusste, dass Yu Jing zuhörte, auch wenn kein Yu-Jing-Gesandter im Zelt saß.
 
 **Uprising** hieß der Aufstand selbst, für die einen Befreiung, für die anderen Meuterei. In den Familien stand er als leerer Stuhl am Tisch. Rin hatte solche Stühle gesehen. Sie saß jetzt an einem Tisch, an dem man versuchte, keinen neuen zu schaffen.
 
-„Das Kreuz war meiner“, sagte Tanabe schließlich. „Ich habe es ausradiert, weil ein Kreuz auf einer Karte ein Ziel ist. Rin kennt das Wadi. Sie fährt vorne. Fragen Sie sie, Leutnantin. Sie lügt nicht über Wege.“
+„Das Kreuz war meiner“, sagte Shimada schließlich. „Ich habe es ausradiert, weil ein Kreuz auf einer Karte ein Ziel ist. Rin kennt das Wadi. Sie fährt vorne. Fragen Sie sie, Leutnantin. Sie lügt nicht über Wege.“
 
 Alle sahen Rin an. Ihr Herz schlug laut. Sie dachte an den Sack unter ihrem Feldbett und an Namen, die man ausspricht, statt sie zu radieren.
 
@@ -284,18 +284,18 @@ Rin sagte die Route auf wie ein Gedicht, das sie nicht mochte und trotzdem auswe
 
 Mara nickte, nicht wie eine Offizierin, die einen Bericht abnimmt, sondern wie jemand, der eine Warnung behält. „Sie sehen Menschen“, sagte sie. „Keine Helden. Gut.“
 
-„Das sagt Tanabe auch.“
+„Das sagt Shimada auch.“
 
-„Dann sind wir uns in einer Sache einig, die in keinem Vertrag steht.“ Mara sah zu Tanabe. „Kommandantin, Ihre Aufklärerin fährt vorne. Meine Lina kann zu ihr, wenn Sie erlauben. Zwei junge Augen.“
+„Dann sind wir uns in einer Sache einig, die in keinem Vertrag steht.“ Mara sah zu Shimada. „Kommandantin, Ihre Aufklärerin fährt vorne. Meine Lina kann zu ihr, wenn Sie erlauben. Zwei junge Augen.“
 
-Tanabe prüfte Rin mit einem Blick. „Erlaubt. Wenn Rin es will.“
+Shimada prüfte Rin mit einem Blick. „Erlaubt. Wenn Rin es will.“
 
 Rin wollte nicht und wollte doch. Lina Park grinste sie über den Tisch an, das Foto im Helm, Angst im Blick und trotzdem da. „Einverstanden“, sagte Rin. „Aber sie sagt mir, wenn sie etwas sieht, das nicht in meine Karte passt. Auch wenn es ein Mensch ist.“
 
 „Besonders dann“, sagte Lina. Denis schrieb es in sein Papierbuch. Reiko schrieb es in ihres. Zwei Bücher, derselbe Satz, verschiedene Absichten.
 
 
-Tanabe hob ihr Glas, nur Wasser, weil Dienst war, und Cross hob ihres, und der Tisch verstand die Geste, ohne dass jemand sie erklärte: Morgen würde man gemeinsam fahren, und heute Abend hatte man einander zugehört, was seltener war.
+Shimada hob ihr Glas, nur Wasser, weil Dienst war, und Cross hob ihres, und der Tisch verstand die Geste, ohne dass jemand sie erklärte: Morgen würde man gemeinsam fahren, und heute Abend hatte man einander zugehört, was seltener war.
 
 **[Weiter → 19]**
 
@@ -307,13 +307,13 @@ Yuna stand draußen, wo das Licht des Zelts endete, eine Flasche in der Hand, in
 
 „Du musst morgen nicht als Erste fahren.“
 
-„Nein. Ich fahre, wo Tanabe mich hinstellt. Das ist der Unterschied zwischen mir und einer Heldin: Heldinnen wählen. Ich gehorche und trinke und lüge darüber.“ Sie sah Rin an. „Schreib das in deine Post, wenn du willst. Yuna Kisaragi, einundvierzig, lügt über das Trinken. Dann ist es wenigstens ein Name und kein Gerücht.“
+„Nein. Ich fahre, wo Shimada mich hinstellt. Das ist der Unterschied zwischen mir und einer Heldin: Heldinnen wählen. Ich gehorche und trinke und lüge darüber.“ Sie sah Rin an. „Schreib das in deine Post, wenn du willst. Yuna Kisaragi, einundvierzig, lügt über das Trinken. Dann ist es wenigstens ein Name und kein Gerücht.“
 
-Rin nahm die Flasche, als Yuna sie ihr hinhielt, und gab sie zurück, ohne zu trinken. „Aiko Serizawa“, sagte sie leise. „Du hast ihren Namen heute gesagt. Vor mir.“
+Rin nahm die Flasche, als Yuna sie ihr hinhielt, und gab sie zurück, ohne zu trinken. „Sayuri Serizawa“, sagte sie leise. „Du hast ihren Namen heute gesagt. Vor mir.“
 
 Yunas Gesicht veränderte sich. „Sag ihn noch einmal. Richtig.“
 
-„Aiko Serizawa.“
+„Sayuri Serizawa.“
 
 „Gut.“ Yuna atmete aus, als hätte jemand einen Stein von ihrer Brust genommen und ihn daneben gelegt, nicht weg. „Morgen, wenn es laut wird, trage ich, statt zu laufen. Merk dir das. Und wenn ich es nicht tue, sag meinen Namen, bis ich mich erinnere.“
 
@@ -330,9 +330,9 @@ Daichi zeigte Rin auf seinem Comlog ein Gemüsebeet hinter einer Kaserne, die es
 
 „Morgen fahre ich mit PanO-Leuten, die keine Hörner haben, und bringe Filter zu Leuten, die Wasser brauchen.“ Er steckte das Comlog weg. „Weißt du, was mich ärgert, Rin? Nicht die Gefahr. Die Zeremonie danach. Drei Tage, Gästeliste, Unterschriften. Als wäre Shinju erst wahr, wenn Fremde es auf Papier bestätigen.“
 
-„Tanabe will es als Land beweisen, nicht als Papieranspruch.“
+„Shimada will es als Land beweisen, nicht als Papieranspruch.“
 
-„Tanabe ist klüger als ich. Deshalb kommandiert sie, und ich putze Stiefel.“ Er lächelte. „Aber wenn meine Kinder fragen, ob Papa mit den Bösen fährt, sage ich: Papa fährt mit Menschen. Das ist keine Politik. Das ist Erziehung.“
+„Shimada ist klüger als ich. Deshalb kommandiert sie, und ich putze Stiefel.“ Er lächelte. „Aber wenn meine Kinder fragen, ob Papa mit den Bösen fährt, sage ich: Papa fährt mit Menschen. Das ist keine Politik. Das ist Erziehung.“
 
 Rin dachte an Akiko, die Wasser ohne Liste gab, und an den Sack voller Marken, die nirgends galten. „Vielleicht ist das die Anerkennung“, sagte sie. „Menschen, keine Bilder.“
 
@@ -355,14 +355,14 @@ Reiko Amamiya schrieb, ohne aufzusehen, und Rin wusste, dass sie wusste, dass Ri
 
 „Vielleicht sammelt sie Menschen.“
 
-„Das ist das Gefährlichste.“ Reiko sah auf, und für einen Moment war sie nicht Akte, sondern Frau, müde und wach zugleich. „Rin. Dein Sack. Der Brief ohne Namen. Weiß Tanabe davon?“
+„Das ist das Gefährlichste.“ Reiko sah auf, und für einen Moment war sie nicht Akte, sondern Frau, müde und wach zugleich. „Rin. Dein Sack. Der Brief ohne Namen. Weiß Shimada davon?“
 
 Rin erstarrte. „Woher —“
 
 „Shohei trägt ihn seit Jahren. Jetzt trägst du ihn. Ich notiere Veränderungen, das ist mein Dienst.“ Reiko klappte das Buch zu. „Zustelle ihn nicht aus Neugier. Und behalte ihn nicht aus Angst. Beides wäre eine Entscheidung, die du später als Schicksal verkaufen würdest.“
 
 
-Rin ging zurück an den Tisch, wo Mara gerade Tanabe etwas fragte und Tanabe antwortete, ohne auszuweichen, und sie verstand, dass Akten und Briefe beide Papier waren — der Unterschied lag darin, ob man den Menschen vorher fragte oder nachher verurteilte.
+Rin ging zurück an den Tisch, wo Mara gerade Shimada etwas fragte und Shimada antwortete, ohne auszuweichen, und sie verstand, dass Akten und Briefe beide Papier waren — der Unterschied lag darin, ob man den Menschen vorher fragte oder nachher verurteilte.
 
 **[Weiter → 19]**
 
@@ -389,7 +389,7 @@ Als Denis ging, ließ er eine Seite seines Buches offen liegen, nur einen Moment
 
 ## 19
 
-Am Morgen war Shinju kalt, wie Wüsten es morgens sind, und der Konvoi stellte sich auf wie ein Satz, den zwei Sprachen gemeinsam sprechen mussten, ohne sich auf die Grammatik zu einigen. Vier Wagen: Tanabes Führung, Maras Wagen mit Denis und Lina, ein Transporter mit Brunnenfiltern und Medikamenten, gefahren von Elias Brandt, sechsundzwanzig, Kestrel, und ein Wassertransporter mit Haru Ishida, dreiundzwanzig, Senku, der das Amulett seiner Mutter durch den Stoff berührte, bevor er den Motor startete.
+Am Morgen war Shinju kalt, wie Wüsten es morgens sind, und der Konvoi stellte sich auf wie ein Satz, den zwei Sprachen gemeinsam sprechen mussten, ohne sich auf die Grammatik zu einigen. Vier Wagen: Shimadas Führung, Maras Wagen mit Denis und Lina, ein Transporter mit Brunnenfiltern und Medikamenten, gefahren von Tilman Brandt, sechsundzwanzig, Kestrel, und ein Wassertransporter mit Haru Ishida, dreiundzwanzig, Senku, der das Amulett seiner Mutter durch den Stoff berührte, bevor er den Motor startete.
 
 Rin fuhr vorne, die Route im Kopf, den Sack im Wagen hinter ihr, weil Post nicht wartete, nur weil ein Konvoi fuhr. Shohei ritt als Lotse mit, weil er jeden Brunnen und jeden Streit kannte. Hana saß bei den Medikamenten. Yuna fuhr nicht als Erste. Daichi prüfte Stiefel, Spiegel, Wasser, in dieser Reihenfolge.
 
@@ -397,13 +397,13 @@ Rin fuhr vorne, die Route im Kopf, den Sack im Wagen hinter ihr, weil Post nicht
 
 Denis baute die Funkbrücke zwischen den Netzen, bevor jemand abfuhr. „Brücke steht“, kam seine Stimme in Rins Helm. „Kestrel hört JSA, JSA hört Kestrel. A-12 hört auch zu, höflich wie immer.“
 
-Cross stand am Tor. Tanabe hob die Hand. Kein Banzai, kein Pathos. Nur: Fahrt.
+Cross stand am Tor. Shimada hob die Hand. Kein Banzai, kein Pathos. Nur: Fahrt.
 
 **[1]** Vorne fahren und auf Kinder, Vögel und leere Straßen achten. [Information: Route; Ruf Shindenbutai +1] → 20
-**[2]** Die Funkbrücke testen und Tanabes Reaktion abwarten. [Information: Funkbrücke; Beziehung: Denis von außen] → 21
+**[2]** Die Funkbrücke testen und Shimadas Reaktion abwarten. [Information: Funkbrücke; Beziehung: Denis von außen] → 21
 **[3]** Lina Park zu sich nach vorne holen, zwei junge Augen. [Beziehung: Lina +1; Information: Route] → 22
 **[4]** Shohei fragen, welcher Siedler heute nicht grüßt. [Information: Siedler; Beziehung: Shohei +1] → 23
-**[5]** Bei Haru und Elias bleiben, zwei Fahrern, einem Konvoi. [Beziehung: Haru +1; Erinnerung: Fahrer] → 24
+**[5]** Bei Haru und Tilman bleiben, zwei Fahrern, einem Konvoi. [Beziehung: Haru +1; Erinnerung: Fahrer] → 24
 
 ## 20
 
@@ -413,9 +413,9 @@ Dann, hinter der Biegung zur Salzstraße, waren die Kinder weg.
 
 Nicht weggelaufen — weg. Keine Stimmen, keine Vögel, nur Staub und ein Brunnen, an dem niemand Wasser holte. Rins Mund wurde trocken, nicht vom Durst. „Alle Wagen, langsamer“, meldete sie über die Brücke, in beide Netze. „Kinder weg, Vögel weg. Hier stimmt etwas nicht.“
 
-Mara antwortete zuerst: „Verstanden, Rin. Gut gesehen.“ Tanabe danach, ruhig: „Senku bereit. Langsam weiter. Langsam ist auch eine Art von Mut.“
+Mara antwortete zuerst: „Verstanden, Rin. Gut gesehen.“ Shimada danach, ruhig: „Senku bereit. Langsam weiter. Langsam ist auch eine Art von Mut.“
 
-Rin hielt das Lenkrad fest und dachte an Tanabes Worte: Helden übersehen die Kinder am Straßenrand. Sie hatte sie gesehen, indem sie ihre Abwesenheit sah. Das war Aufklärerarbeit und trotzdem kein Trost. Irgendwo vor ihnen lag das Wadi, eng und steinig, und jemand hatte dafür gesorgt, dass die Straße leer war, bevor Soldaten verstanden, warum. Sie meldete die nächste Biegung, die nächste Schattenkante, und ihre Stimme zitterte nicht. Ihre Hände schon, ein bisschen, wie Yunas ohne Flasche.
+Rin hielt das Lenkrad fest und dachte an Shimadas Worte: Helden übersehen die Kinder am Straßenrand. Sie hatte sie gesehen, indem sie ihre Abwesenheit sah. Das war Aufklärerarbeit und trotzdem kein Trost. Irgendwo vor ihnen lag das Wadi, eng und steinig, und jemand hatte dafür gesorgt, dass die Straße leer war, bevor Soldaten verstanden, warum. Sie meldete die nächste Biegung, die nächste Schattenkante, und ihre Stimme zitterte nicht. Ihre Hände schon, ein bisschen, wie Yunas ohne Flasche.
 
 
 Lina meldete von hinten, dass die Wagen Abstand hielten, und Denis bestätigte die Brücke, und Rin dachte, dass ein Konvoi wie ein Brief war: Er musste ankommen, nicht glänzen, und jeder Name darin zählte, auch die, die nur fuhren.
@@ -430,9 +430,9 @@ Denis lachte in ihrem Helm. „Kestrel hört dich, JSA hört dich, A-12 hört di
 
 **ALEPH** war die große künstliche Intelligenz der Menschlichen Sphäre, die Netze und Verwaltungsabläufe zusammenhielt; ihre Audits, hier A-12, prüften, wer was gesendet, gelöscht oder verändert hatte. Hilfe und Überwachung waren schwer zu trennen. Rin mochte Papier lieber. Papier hörte nicht zu.
 
-„Voss an Tanabe“, kam Maras Stimme, klar in beiden Netzen. „Wenn es knallt, warnen wir uns gegenseitig, statt in zwei Sprachen blind zu fahren.“
+„Voss an Shimada“, kam Maras Stimme, klar in beiden Netzen. „Wenn es knallt, warnen wir uns gegenseitig, statt in zwei Sprachen blind zu fahren.“
 
-Stille. Dann Tanabe: „Brücke bleibt, Voss. Aber wenn Ihre Seite sie missbraucht, schneide ich sie durch. Mit Namen.“
+Stille. Dann Shimada: „Brücke bleibt, Voss. Aber wenn Ihre Seite sie missbraucht, schneide ich sie durch. Mit Namen.“
 
 „Verstanden. Wenn meine Seite sie missbraucht, helfe ich Ihnen beim Schneiden.“
 
@@ -452,7 +452,7 @@ Stille. Dann lachten beide, kurz und echt, und Rin spürte, wie etwas in ihr sic
 
 „Die Kinder sind weg“, sagte Lina. „Und die Vögel auch.“
 
-Rin meldete es, Mara bestätigte, Tanabe befahl langsam. Lina hielt sich am Griff fest und sah nicht auf die Karte, sondern auf die Straße, auf Menschen, die nicht da waren. „In Porto Azul“, sagte sie leise, „habe ich Namen gelernt, die nicht in meinem Lehrbuch standen. Hier lerne ich, dass Abwesenheit auch ein Name ist.“
+Rin meldete es, Mara bestätigte, Shimada befahl langsam. Lina hielt sich am Griff fest und sah nicht auf die Karte, sondern auf die Straße, auf Menschen, die nicht da waren. „In Porto Azul“, sagte sie leise, „habe ich Namen gelernt, die nicht in meinem Lehrbuch standen. Hier lerne ich, dass Abwesenheit auch ein Name ist.“
 
 „Schreib ihn auf“, sagte Rin. „Denis hat Papier. Ich habe einen Sack. Irgendwo muss er hin, bevor er ein Bericht wird.“
 
@@ -479,15 +479,15 @@ Rin meldete langsamer, bevor Mara es tat. Shohei hob die Hand zu Goro. Goro wand
 
 Haru Ishida berührte das Amulett seiner Mutter durch den Stoff, versteckt, wie jeden Morgen, und schämte sich dafür und tat es trotzdem. Seine Mutter betete in einer Küche in Shinju-Stadt für ihn, zu einem Kaiser, den sie nie gesehen hatte, und zu Göttern, die älter waren als jeder Staat. Haru glaubte an beides und an nichts, je nach Tageszeit.
 
-Elias Brandt fuhr den Filtertransporter und machte ein Foto der Wüste am Morgen, einhändig, gegen die Vorschrift, für seine Schwester in Porto Azul: ein Bild, das nicht nach Krieg aussah. Er schickte es nicht ab, das Netz war für den Einsatz reserviert. Später, dachte er. Später ist ein Wort, das Soldaten wie Kredit benutzen.
+Tilman Brandt fuhr den Filtertransporter und machte ein Foto der Wüste am Morgen, einhändig, gegen die Vorschrift, für seine Schwester in Porto Azul: ein Bild, das nicht nach Krieg aussah. Er schickte es nicht ab, das Netz war für den Einsatz reserviert. Später, dachte er. Später ist ein Wort, das Soldaten wie Kredit benutzen.
 
 „Brandt an Ishida“, kam es über die Brücke, in Lehrbuch-Japanisch, stockend. „Dein Wasser. Ist es gut?“
 
 Haru lachte überrascht. „Gut. Deine Filter?“
 
-„Gut. Machen Wasser gut. Zusammen —“ Elias suchte das Wort. „Zusammen Ankunft.“
+„Gut. Machen Wasser gut. Zusammen —“ Tilman suchte das Wort. „Zusammen Ankunft.“
 
-„Zusammen Ankunft“, wiederholte Haru, und beide lachten, zwei Fahrer, ein Konvoi, ein Satz in keiner Sprache und in beiden verstanden. Rin hörte es vorne und lächelte, bis sie sah, dass die Kinder weg waren und die Vögel auch. Haru meldete es. Elias meldete es. Das Lachen blieb im Funklog, gespeichert, wie Namen in Papier.
+„Zusammen Ankunft“, wiederholte Haru, und beide lachten, zwei Fahrer, ein Konvoi, ein Satz in keiner Sprache und in beiden verstanden. Rin hörte es vorne und lächelte, bis sie sah, dass die Kinder weg waren und die Vögel auch. Haru meldete es. Tilman meldete es. Das Lachen blieb im Funklog, gespeichert, wie Namen in Papier.
 
 **[Weiter → 25]**
 
@@ -501,7 +501,7 @@ Am Brunnen vor dem Wadi stand ein Junge, Ren, vielleicht fünfzehn, mit einem Ei
 
 **Nomads** waren keine Nation, sondern Gemeinschaften auf Mutterschiffen: Händler, Hacker, Techniker, die verkauften, was andere brauchten, und Informationen als Ware behandelten. Filter, die man umsonst brachte, waren für jemanden ein verlorenes Geschäft. Geld hatte viele Namen. Menschen auch.
 
-Tanabes Stimme kam über die Brücke: „Rin. Lage.“
+Shimadas Stimme kam über die Brücke: „Rin. Lage.“
 
 „Engstelle wie auf der Karte. Spuren verwischt. Junge am Brunnen, nervös. Kinder weg.“ Rin schluckte. „Ich sehe Menschen, Kommandantin. Keine Helden. Und Schatten, wo keine sein sollten.“
 
@@ -515,7 +515,7 @@ Mara meldete sich: „Wir entscheiden jetzt, gemeinsam, bevor jemand für uns en
 
 ## 26
 
-„Durchfahren. Langsam. Gemischt“, sagte Mara über die Brücke, und Tanabe ergänzte: „Wenn jemand schießt, schießt er auf beide Flaggen. Das soll er sich gut überlegen.“
+„Durchfahren. Langsam. Gemischt“, sagte Mara über die Brücke, und Shimada ergänzte: „Wenn jemand schießt, schießt er auf beide Flaggen. Das soll er sich gut überlegen.“
 
 Rin fuhr als Erste in das Wadi, Lina neben ihr, beide still. Die Wände rückten näher. Stein, Schatten, ein Vogel, der aufflog und sofort wieder verschwand, als hätte er sich geirrt. Hinter ihnen kamen die Wagen in gemischter Reihenfolge: Senku, Kestrel, Wasser, Filter, Medikamente. Ein Satz in zwei Sprachen, langsam gesprochen, damit niemand ihn falsch verstand.
 
@@ -523,18 +523,18 @@ Ren stand am Brunnen und sah ihnen nach, den Eimer in beiden Händen wie einen S
 
 Rin meldete jede Biegung. „Schatten links, keine Bewegung. Stein rechts, frisch gefallen oder gelegt. Straße eng, Ausweichen unmöglich.“ Ihre Stimme blieb ruhig. Ihr Fuß auf dem Pedal war es nicht.
 
-„Gut, Rin“, sagte Tanabe. „Weiter.“
+„Gut, Rin“, sagte Shimada. „Weiter.“
 
 „Verstanden.“ Sie dachte an den Sack hinter ihr, an Briefe an Lebende und Tote, und an einen ohne Namen, der auf eine Frau wartete, die Namen aussprach. Mara Voss fuhr hinter ihr, sichtbar, ein Ziel und eine Brücke zugleich. Rin hoffte, dass der Brief sich irrte. Sie hoffte es nicht sehr überzeugend.
 
 
-Hinter ihr sagte jemand leise ein Gebet, vielleicht Haru, vielleicht Elias, vielleicht keiner von beiden, und Rin meldete die nächste Schattenkante, als wäre Melden auch ein Gebet, nur mit Koordinaten statt Worten an Götter, die älter waren als Staaten.
+Hinter ihr sagte jemand leise ein Gebet, vielleicht Haru, vielleicht Tilman, vielleicht keiner von beiden, und Rin meldete die nächste Schattenkante, als wäre Melden auch ein Gebet, nur mit Koordinaten statt Worten an Götter, die älter waren als Staaten.
 
 **[Weiter → 31]**
 
 ## 27
 
-„Anhalten“, sagte Tanabe. „Rin, zu Fuß. Noah Bennett sichert von der anderen Seite. Lina bleibt beim Wagen.“
+„Anhalten“, sagte Shimada. „Rin, zu Fuß. Noah Bennett sichert von der anderen Seite. Lina bleibt beim Wagen.“
 
 Rin stieg aus, das Gewehr tief, die Hände sichtbar, weil Siedler zusahen und Schatten vielleicht auch. Das Wadi roch nach heißem Stein und altem Wasser. Sie ging langsam, von Deckung zu Deckung, und zählte Schritte, wie sie Briefe zählte: jeder einer, keiner doppelt.
 
@@ -551,7 +551,7 @@ Noah meldete sich über die Brücke, leise: „Scarecrow hier. Drei Positionen, 
 
 Rin sah es dann selbst: ein Lauf, der sich nicht bewegte, ein Schatten, der zu gerade war. Ihr Herz schlug gegen die Rippen. Sie meldete Koordinaten wie Namen, exakt, und kroch zurück, Staub in den Zähnen. „Kommandantin. Sie sind da. Sie warten, bis wir alle drin sind.“
 
-„Verstanden“, sagte Tanabe. „Dann enttäuschen wir sie gemeinsam.“
+„Verstanden“, sagte Shimada. „Dann enttäuschen wir sie gemeinsam.“
 
 **[Weiter → 31]**
 
@@ -580,7 +580,7 @@ Ren blieb bei Shohei, die Hand noch am Eimer, und Rin sah, wie Goro am Brunnenra
 
 „Kameras aus“, sagte Mara über die Brücke. „Alle. Stäbe, Siedler, unsere. Wenn wir ein Bild sind, sind wir ein Ziel. Wenn wir Menschen sind, sind wir ein Konvoi.“
 
-Rin hörte, wie Denis die Netze dämpfte und Tanabe den Befehl wiederholte, in ihrer Sprache, ohne Zögern. Siedler senkten ihre Comlogs. Ein Kestrel-Offizier protestierte, Cross schnitt ihm das Wort ab, von weit weg und sehr klar: „Aus. Das Bild ohne Kameras ist besser als jedes mit. Das sage ich einmal.“
+Rin hörte, wie Denis die Netze dämpfte und Shimada den Befehl wiederholte, in ihrer Sprache, ohne Zögern. Siedler senkten ihre Comlogs. Ein Kestrel-Offizier protestierte, Cross schnitt ihm das Wort ab, von weit weg und sehr klar: „Aus. Das Bild ohne Kameras ist besser als jedes mit. Das sage ich einmal.“
 
 Ohne Kameras wurde das Wadi ehrlicher und gefährlicher zugleich. Keine Zeugen hieß auch: keine Abschreckung. Rin fuhr langsam und sah Ren am Brunnen, Shohei daneben, Yuna an der Schattenkante, die Hände ruhig, weil Arbeit sie festhielt.
 
@@ -605,35 +605,35 @@ Yuna stand an der Schattenkante, wo das Wadi eng wurde, und tat, was sie am best
 
 „Woher weißt du das?“
 
-„Soldaten warten auf Befehle. Diese warten auf eine Reaktion.“ Yuna trank, diesmal Wasser. „Jemand will, dass wir aufeinander schießen oder zusammen sterben, Hauptsache ein Bild. Aiko lief einmal in so ein Bild. Ich lief nicht. Seitdem sehe ich die Ränder.“
+„Soldaten warten auf Befehle. Diese warten auf eine Reaktion.“ Yuna trank, diesmal Wasser. „Jemand will, dass wir aufeinander schießen oder zusammen sterben, Hauptsache ein Bild. Sayuri lief einmal in so ein Bild. Ich lief nicht. Seitdem sehe ich die Ränder.“
 
 Rin sah zu den Schatten und sah nichts, was sie hätte melden können, außer Yunas Gewissheit. Das reichte. „Kommandantin, Yuna meldet bezahlte Schützen, Ziel ist die Reaktion.“
 
-Tanabe antwortete: „Verstanden. Yuna bleibt an der Kante. Rin, zurück zum Wagen. Wenn es knallt, tragt ihr, statt zu laufen. Alle.“
+Shimada antwortete: „Verstanden. Yuna bleibt an der Kante. Rin, zurück zum Wagen. Wenn es knallt, tragt ihr, statt zu laufen. Alle.“
 
-Yuna lächelte dünn. „Hörst du? Tanabe kennt mich.“ Sie stellte die Flasche ab, exakt, wie Kenjiro Tassen stellte. „Geh, Postbotin. Und merk dir die Namen der Fahrer. Haru Ishida. Elias Brandt. Falls der Morgen sie braucht.“
+Yuna lächelte dünn. „Hörst du? Shimada kennt mich.“ Sie stellte die Flasche ab, exakt, wie Kenjiro Tassen stellte. „Geh, Postbotin. Und merk dir die Namen der Fahrer. Haru Ishida. Tilman Brandt. Falls der Morgen sie braucht.“
 
 
-Rin ging zurück zum Wagen und meldete Yunas Positionen, exakt, und Tanabe bestätigte, und Mara bestätigte, und für einen Moment klang die Brücke wie ein Tisch, an dem alle saßen, statt wie ein Netz, das alle belauschte.
+Rin ging zurück zum Wagen und meldete Yunas Positionen, exakt, und Shimada bestätigte, und Mara bestätigte, und für einen Moment klang die Brücke wie ein Tisch, an dem alle saßen, statt wie ein Netz, das alle belauschte.
 
 **[Weiter → 31]**
 
 ## 31
 
-Der erste Schuss traf den Staub vor Rins Wagen und machte aus dem Morgen einen Einsatz. Der zweite traf Stein. Der dritte traf etwas, das kein Stein war, und Rin hörte Haru schreien oder Elias oder beide, und die Brücke wurde ein Chor aus Namen, Befehlen und Schmerz.
+Der erste Schuss traf den Staub vor Rins Wagen und machte aus dem Morgen einen Einsatz. Der zweite traf Stein. Der dritte traf etwas, das kein Stein war, und Rin hörte Haru schreien oder Tilman oder beide, und die Brücke wurde ein Chor aus Namen, Befehlen und Schmerz.
 
-„Kontakt oben links! Senku, Deckung! Kestrel, nicht auf Siedler!“ Tanabes Stimme schnitt durch den Lärm. Mara antwortete im selben Atem: „Lina, Rin, Mori — ihr seid die Wand, hinter der alle rauskommen!“
+„Kontakt oben links! Senku, Deckung! Kestrel, nicht auf Siedler!“ Shimadas Stimme schnitt durch den Lärm. Mara antwortete im selben Atem: „Lina, Rin, Mori — ihr seid die Wand, hinter der alle rauskommen!“
 
 Rin lag hinter dem Wagen, Staub im Mund, das Gewehr in den Händen, und sah Ren am Brunnen stehen, erstarrt, den Eimer noch immer festgehalten. Shohei zog ihn zu Boden. Yuna bewegte sich an der Schattenkante, nicht laufend, tragend, wie sie es versprochen hatte. Daichi schrie Harus Namen. Denis schrie Koordinaten. Hana schrie nach einer Trage, bevor jemand wusste, für wen.
 
 Das war kein Film. Es war Lärm und Stau und die Erkenntnis, dass ein Konvoi aus Menschen bestand, die alle gleichzeitig sterben konnten, wenn sie falsch standen. Rin dachte an den Sack im Wagen, an Briefe, die jetzt vielleicht neue Empfänger bekamen, und hasste den Gedanken und behielt ihn trotzdem, weil er wahr war.
 
-„Rin!“ Tanabe. „Entscheide, wo du gebraucht wirst. Jetzt.“
+„Rin!“ Shimada. „Entscheide, wo du gebraucht wirst. Jetzt.“
 
 **[1]** Feuer erwidern und die Schützen oben niederhalten. [Ruf Shindenbutai +1] → 32
 **[2]** Ren und die Siedler zuerst bergen, auch unter Feuer. [Beziehung: Siedler +1] → 33
 **[3]** Denis über die Brücke die Schützen finden helfen. [Information: Schützen; Alarmstufe +1 bei Fehler] → 34
-**[4]** Mit Tanabe und Mara gemeinsam vorgehen, sichtbar. [Ruf Kestrel +1; Ruf Shindenbutai +1] → 35
+**[4]** Mit Shimada und Mara gemeinsam vorgehen, sichtbar. [Ruf Kestrel +1; Ruf Shindenbutai +1] → 35
 **[5]** Yuna helfen, die Verwundeten zu tragen, statt zu laufen. [Beziehung: Yuna +1; Erinnerung: Tragen] → 36
 
 ## 32
@@ -649,9 +649,9 @@ Nicht geschafft: Steinsplitter treffen Rin an der Schulter.
 Eintrag nicht geschafft: Verl:Rin,Arm
 ```
 
-Ein Schütze fiel, nicht tot, verletzt und schreiend, und plötzlich war es stiller, als es ein Gefecht sein durfte. Die anderen Schatten verschwanden, wie Vögel, wie Kinder, wie alles, was hier überleben wollte. Rin blieb liegen, bis Tanabe „Sichern!“ rief und Mara „Nicht schießen, Gefangener lebt!“ ergänzte, in beiden Netzen, damit niemand aus Versehen Rache nahm.
+Ein Schütze fiel, nicht tot, verletzt und schreiend, und plötzlich war es stiller, als es ein Gefecht sein durfte. Die anderen Schatten verschwanden, wie Vögel, wie Kinder, wie alles, was hier überleben wollte. Rin blieb liegen, bis Shimada „Sichern!“ rief und Mara „Nicht schießen, Gefangener lebt!“ ergänzte, in beiden Netzen, damit niemand aus Versehen Rache nahm.
 
-Rin stand auf, die Knie weich. Harus Wagen stand schief. Elias' Wagen auch. Hana kniete schon im Staub und sprach Namen aus, bevor sie Diagnosen sprach. Rin hörte sie und wusste, bevor sie es wusste, dass der Morgen seine Rechnung geschrieben hatte und sie in Namen bezahlt wurde.
+Rin stand auf, die Knie weich. Harus Wagen stand schief. Tilmans Wagen auch. Hana kniete schon im Staub und sprach Namen aus, bevor sie Diagnosen sprach. Rin hörte sie und wusste, bevor sie es wusste, dass der Morgen seine Rechnung geschrieben hatte und sie in Namen bezahlt wurde.
 
 
 Daichi kam zu ihr, sah ihre Schulter an und sagte nichts über Blut, nur: „Stiefel später. Erst Wasser.“ Rin lachte, kurz und schmerzend, und nahm die Flasche und trank, während Hana im Hintergrund Namen sprach, die jetzt Geschichte waren.
@@ -668,9 +668,9 @@ Rin lief zu Ren, bevor sie sich anders überlegen konnte, wie Lina in Porto Azul
 
 „Später“, knurrte Goro. „Erst leben, dann Go.“
 
-Rin sicherte die Seite, Lina die andere, und für einen Moment war die Front keine Linie zwischen Armeen, sondern ein Kreis um Menschen mit Eimern und Kindern. Mara meldete über die Brücke: „Siedler gesichert. Rin hat sie. Tanabe, Ihre Aufklärerin sieht Menschen.“
+Rin sicherte die Seite, Lina die andere, und für einen Moment war die Front keine Linie zwischen Armeen, sondern ein Kreis um Menschen mit Eimern und Kindern. Mara meldete über die Brücke: „Siedler gesichert. Rin hat sie. Shimada, Ihre Aufklärerin sieht Menschen.“
 
-„Das weiß ich“, sagte Tanabe. „Deshalb fährt sie vorne.“
+„Das weiß ich“, sagte Shimada. „Deshalb fährt sie vorne.“
 
 Als das Feuer nachließ, weinte Ren endlich, laut und ohne Scham. Shohei hielt ihn fest. Rin hielt die Waffe tief und dachte: So sieht ein Zeichen aus, wenn es ein Junge ist. Jemand hatte ihn benutzt wie eine Flagge aus Papier. Sie würde seinen Namen behalten, Ren, und den des Mannes, der ihn benutzt hatte, sobald sie ihn kannte.
 
@@ -684,7 +684,7 @@ Rin gab ihm, was sie sah: „Oben links, Schattenkante, Lauf bewegt sich nach je
 
 „Gut, Rin. Weiter so. Du bist meine Augen, ich bin deine Ohren.“ Denis tippte, das Papierbuch offen neben dem Deck, als müsse er alles zweimal festhalten, einmal für Netze und einmal für Menschen. „Da. Sie hören einen Kanal, der nicht ihrer ist. Ein Mittelsmann. Kein Name, nur Geld und Anweisungen: ein Toter von jeder Seite, dann hassen sie sich wieder, wie es sich gehört.“
 
-Tanabe hörte mit. Cross hörte mit. Reiko, die mit dem zweiten Wagen gekommen war, schrieb mit. Rin spürte, wie sich etwas in ihr verhärtete: Jemand hatte Haru und Elias als Satz geplant, zwei Tote, ein Bild, eine gerissene Flagge.
+Shimada hörte mit. Cross hörte mit. Reiko, die mit dem zweiten Wagen gekommen war, schrieb mit. Rin spürte, wie sich etwas in ihr verhärtete: Jemand hatte Haru und Tilman als Satz geplant, zwei Tote, ein Bild, eine gerissene Flagge.
 
 „Positionen an alle“, sagte Denis. „Jetzt.“
 
@@ -694,17 +694,17 @@ Daichi und Lina schossen, die Schatten wichen, ein Schütze blieb verletzt zurü
 
 ## 35
 
-Tanabe und Mara gingen gemeinsam vor, Seite an Seite, sichtbar, ohne Kameras, und Rin folgte einen Schritt dahinter, weil Aufklärer sehen mussten, was Kommandantinnen riskierten. Es war das Dümmste und Richtigste an diesem Morgen.
+Shimada und Mara gingen gemeinsam vor, Seite an Seite, sichtbar, ohne Kameras, und Rin folgte einen Schritt dahinter, weil Aufklärer sehen mussten, was Kommandantinnen riskierten. Es war das Dümmste und Richtigste an diesem Morgen.
 
 „Wenn sie schießen, schießen sie auf beide“, sagte Mara leise.
 
-„Dann wissen alle, wer sie sind“, antwortete Tanabe. „Das ist auch eine Art Anerkennung. Eine hässliche.“
+„Dann wissen alle, wer sie sind“, antwortete Shimada. „Das ist auch eine Art Anerkennung. Eine hässliche.“
 
 Die Schützen schossen nicht. Vielleicht war das Bild zu klar, vielleicht der Befehl zu eng, vielleicht schämte sich sogar bezahlte Arbeit vor zwei Frauen, die nicht liefen. Daichi sicherte links, Yuna rechts, und der Konvoi rollte langsam aus der Engstelle, Wagen für Wagen, Mensch für Mensch.
 
-Rin sah Mara von der Seite: Staub im Gesicht, Blut an der Schulter, das sie nicht bemerkte oder ignorierte, und eine Ruhe, die nicht gespielt war. Sie sah Tanabe: aufrecht, die Hand bereit, ein Zeichen zu geben, das Leben oder Tod hieß. Zwei Kommandantinnen, ein Weg.
+Rin sah Mara von der Seite: Staub im Gesicht, Blut an der Schulter, das sie nicht bemerkte oder ignorierte, und eine Ruhe, die nicht gespielt war. Sie sah Shimada: aufrecht, die Hand bereit, ein Zeichen zu geben, das Leben oder Tod hieß. Zwei Kommandantinnen, ein Weg.
 
-„Zusammen Ankunft“, murmelte Rin, Elias' Satz, und Tanabe hörte es und nickte, kaum sichtbar. „Ja“, sagte sie. „Schreib das in deinen Bericht, Rin. Mit Namen.“
+„Zusammen Ankunft“, murmelte Rin, Tilmans Satz, und Shimada hörte es und nickte, kaum sichtbar. „Ja“, sagte sie. „Schreib das in deinen Bericht, Rin. Mit Namen.“
 
 
 Rin meldete die Engstelle als passiert, erst als der letzte Wagen durch war, und ihre Stimme brach fast vor Erleichterung, und Lina legte ihr kurz die Hand auf den Arm, ohne hinzusehen, wie man einen Brief festhält, damit der Wind ihn nicht nimmt.
@@ -713,15 +713,15 @@ Rin meldete die Engstelle als passiert, erst als der letzte Wagen durch war, und
 
 ## 36
 
-Yuna lief nicht. Das war ihre Geschichte und ihr Trauma und ihre Entscheidung, jeden Morgen neu. Als das Feuer begann, stand sie einen Herzschlag still an der Schattenkante, die Hände zitternd, Aiko Serizawa im Kopf, die lief und starb.
+Yuna lief nicht. Das war ihre Geschichte und ihr Trauma und ihre Entscheidung, jeden Morgen neu. Als das Feuer begann, stand sie einen Herzschlag still an der Schattenkante, die Hände zitternd, Sayuri Serizawa im Kopf, die lief und starb.
 
 Dann trug sie.
 
-Sie trug Elias Brandt aus seinem Wagen, sechsundzwanzig, das Foto seiner Schwester noch auf dem Comlog, und legte ihn in den Schatten, wo Hana kniete. Sie trug Wasser, Verbände, einen verwundeten Kestrel-Fusilier, dessen Namen sie erst fragte, als er schon auf ihren Schultern lag. „Sag ihn“, keuchte sie. „Ich trage keine Fälle. Ich trage Menschen.“
+Sie trug Tilman Brandt aus seinem Wagen, sechsundzwanzig, das Foto seiner Schwester noch auf dem Comlog, und legte ihn in den Schatten, wo Hana kniete. Sie trug Wasser, Verbände, einen verwundeten Kestrel-Fusilier, dessen Namen sie erst fragte, als er schon auf ihren Schultern lag. „Sag ihn“, keuchte sie. „Ich trage keine Fälle. Ich trage Menschen.“
 
 Rin half ihr bei Haru, dreiundzwanzig, das Amulett aus der Tasche gerutscht, die Mutter in Shinju-Stadt noch ahnungslos in ihrer Küche. Haru atmete noch, als Daichi ihn trug. Dann atmete er nicht mehr, und Daichi sagte seinen Namen, laut, mitten im Lärm, wie einen Befehl an die Welt, ihn nicht zu verlieren.
 
-Yuna setzte sich in den Staub, die Hände jetzt ruhig, weil Arbeit sie festgehalten hatte. „Ich bin nicht gelaufen“, sagte sie zu Rin. „Schreib das auf. Yuna Kisaragi trug. Aiko Serizawa lief. Beides wahr. Keins löscht das andere.“
+Yuna setzte sich in den Staub, die Hände jetzt ruhig, weil Arbeit sie festgehalten hatte. „Ich bin nicht gelaufen“, sagte sie zu Rin. „Schreib das auf. Yuna Kisaragi trug. Sayuri Serizawa lief. Beides wahr. Keins löscht das andere.“
 
 Rin nickte und behielt beide Namen, wie Karten, wie Briefe, für immer.
 
@@ -731,35 +731,35 @@ Rin nickte und behielt beide Namen, wie Karten, wie Briefe, für immer.
 
 Hana sprach ihre Triage aus, wie sie es immer tat, ohne zu beschönigen, und Rin stand daneben mit dem Sack, den sie aus dem Wagen geholt hatte, als könne Papier etwas gutmachen.
 
-„Elias Brandt“, sagte Hana und sah Mara an, nicht weg. „Schuss, Brust. Er war tot, bevor Yuna ihn trug. Das Foto auf seinem Comlog ist schön. Geben Sie es seiner Schwester, wie es ist, ohne Krieg.“
+„Tilman Brandt“, sagte Hana und sah Mara an, nicht weg. „Schuss, Brust. Er war tot, bevor Yuna ihn trug. Das Foto auf seinem Comlog ist schön. Geben Sie es seiner Schwester, wie es ist, ohne Krieg.“
 
-„Haru Ishida“, sagte sie und sah Tanabe an. „Schuss, Hals. Er hat noch geatmet, als Mori ihn trug. Jetzt nicht mehr. Das Amulett seiner Mutter ist in seiner Tasche. Geben Sie es ihr zurück, Kommandantin, mit seinen Worten, wenn es welche gab.“
+„Haru Ishida“, sagte sie und sah Shimada an. „Schuss, Hals. Er hat noch geatmet, als Mori ihn trug. Jetzt nicht mehr. Das Amulett seiner Mutter ist in seiner Tasche. Geben Sie es ihr zurück, Kommandantin, mit seinen Worten, wenn es welche gab.“
 
-Es gab keine letzten Worte. Das war die Wahrheit, die kein Film zeigte. Elias hatte ein Foto gemacht. Haru hatte ein Amulett berührt. Das musste reichen, und es reichte nicht, und beides war wahr.
+Es gab keine letzten Worte. Das war die Wahrheit, die kein Film zeigte. Tilman hatte ein Foto gemacht. Haru hatte ein Amulett berührt. Das musste reichen, und es reichte nicht, und beides war wahr.
 
-Der Konvoi stand im Wadi, Wagen beschädigt, Filter heil, Medikamente heil, Menschen nicht. Ren weinte in Shoheis Armen. Der gefangene Schütze saß mit gebundenen Händen und sah auf den Boden. Goro brachte Wasser, bevor jemand stehlen musste. Denis spielte leise das Funklog ab: Elias' stockendes Japanisch, „Zusammen Ankunft“, Harus Lachen. Niemand sagte etwas, bis die Aufzeichnung endete.
+Der Konvoi stand im Wadi, Wagen beschädigt, Filter heil, Medikamente heil, Menschen nicht. Ren weinte in Shoheis Armen. Der gefangene Schütze saß mit gebundenen Händen und sah auf den Boden. Goro brachte Wasser, bevor jemand stehlen musste. Denis spielte leise das Funklog ab: Tilmans stockendes Japanisch, „Zusammen Ankunft“, Harus Lachen. Niemand sagte etwas, bis die Aufzeichnung endete.
 
-Cross' Stimme über Funk: „Voss. Bericht.“ Tanabe sah Mara an. Reiko stand mit ihrem Buch bereit. Rin sah Mara an und dachte an den Brief ohne Namen, schwerer als der ganze Sack.
+Cross' Stimme über Funk: „Voss. Bericht.“ Shimada sah Mara an. Reiko stand mit ihrem Buch bereit. Rin sah Mara an und dachte an den Brief ohne Namen, schwerer als der ganze Sack.
 
 **[1]** Mara die Namen aussprechen lassen und selbst zuhören, richtig. [Erinnerung: Namen; Beziehung: Mara von außen] → 38
 **[2]** Zuerst Verwundete und Ren versorgen, Namen später. [Beziehung: Hana +1; Schuld: Aufschub] → 39
 **[3]** Den gefangenen Schützen befragen, wer bezahlt hat. [Information: Mittelsmann; Schuld: Wut] → 40
-**[4]** Cross und Tanabe gemeinsam Bericht erstatten lassen. [Ruf Kestrel +1; Ruf Shindenbutai +1] → 41
+**[4]** Cross und Shimada gemeinsam Bericht erstatten lassen. [Ruf Kestrel +1; Ruf Shindenbutai +1] → 41
 **[5]** Mit Reiko dieselben Namen verschieden hören. [Information: Kempeitai; Erinnerung: Akte] → 42
 
 ## 38
 
 Mara stellte sich in die Mitte des Wadis, wo Staub und Blut und heißer Stein waren, und sprach die Namen aus, vor allen, richtig, ohne Kamera, die es festhielt, außer Denis' Papier und Reikos Buch und Rins Kopf.
 
-„Elias Brandt. Sechsundzwanzig. Kestrel Colonial Force. Er wollte seiner Schwester ein Foto von der Wüste schicken, das nicht nach Krieg aussieht. Er hat es gemacht. Wir geben es ihr.“
+„Tilman Brandt. Sechsundzwanzig. Kestrel Colonial Force. Er wollte seiner Schwester ein Foto von der Wüste schicken, das nicht nach Krieg aussieht. Er hat es gemacht. Wir geben es ihr.“
 
-Sie sah Tanabe an. Tanabe nickte, kaum sichtbar, eine Erlaubnis und eine Bitte.
+Sie sah Shimada an. Shimada nickte, kaum sichtbar, eine Erlaubnis und eine Bitte.
 
 „Haru Ishida. Dreiundzwanzig. Senku, Shindenbutai. Seine Mutter hat ihm ein Amulett genäht. Er hat es jeden Morgen berührt. Wir geben es ihr zurück.“
 
 Stille. Kein Banzai, kein Pathos. Daichi senkte den Kopf. Yuna senkte den Kopf. Lina weinte, ohne es zu verstecken. Rin stand gerade, wie eine Aufklärerin, die einen Menschen gesehen hatte, keinen Helden, und spürte den namenlosen Brief in ihrem Sack wie ein Herz, das nicht ihres war.
 
-Tanabe trat vor und sprach die Namen noch einmal, in ihrer Sprache, mit ihrer Betonung. „Elias Brandt. Haru Ishida. Sie sind für denselben Konvoi gestorben. Das steht in keinem Lehrbuch. Es steht jetzt hier.“
+Shimada trat vor und sprach die Namen noch einmal, in ihrer Sprache, mit ihrer Betonung. „Tilman Brandt. Haru Ishida. Sie sind für denselben Konvoi gestorben. Das steht in keinem Lehrbuch. Es steht jetzt hier.“
 
 Mara nahm eine Liste aus ihrer Tasche, einen Umschlag, der einmal weiß gewesen war, und schrieb zwei Namen dazu, Kante auf Kante, sorgfältig. Rin sah es und dachte: *Die von drüben, die unsere Namen ausspricht.* Vielleicht. Vielleicht war es zu früh, zu fremd, zu PanO. Aber sie hatte es gehört, mit eigenen Ohren, im Wadi, ohne Publikum. Sie behielt es wie eine Route, die man noch nicht meldet, weil man sie erst gehen muss.
 
@@ -778,7 +778,7 @@ Ren trank aus Shoheis Flasche und sagte seinen Namen, als wäre er neu: „Ren. 
 
 „Ren“, sagte Mara. „Du lebst. Das ist dein Auftrag.“
 
-Als die Verwundeten versorgt waren, stand Mara auf, schwindelig, und sprach die Namen aus, leise zuerst, dann laut: Elias Brandt, Haru Ishida. Später als es hätte sein sollen, früher als in den Berichten der Stäbe. Tanabe nickte. Daichi senkte den Kopf.
+Als die Verwundeten versorgt waren, stand Mara auf, schwindelig, und sprach die Namen aus, leise zuerst, dann laut: Tilman Brandt, Haru Ishida. Später als es hätte sein sollen, früher als in den Berichten der Stäbe. Shimada nickte. Daichi senkte den Kopf.
 
 „Spät“, sagte Reiko, ohne aufzusehen.
 
@@ -797,15 +797,15 @@ Der gefangene Schütze hieß, wie er sagte, niemand, arbeitete für niemanden un
 
 „Geld hat viele Namen.“
 
-„Menschen auch. Elias Brandt. Haru Ishida. Sprechen Sie sie aus.“
+„Menschen auch. Tilman Brandt. Haru Ishida. Sprechen Sie sie aus.“
 
 „Was?“
 
 „Sprechen Sie die Namen der Männer aus, die Sie getötet haben. Wenn Sie es nicht können, sind Sie kein Soldat und kein Profi. Dann sind Sie nur ein Mann, den jemand wegwerfen wird, sobald er nicht mehr nützt.“
 
-Stille. Dann, kaum hörbar: „Elias Brandt. Haru — Haru Ishida.“ Er weinte, ohne zu weinen. „Ein Mittelsmann. Kein Name. Er sagte, ein Toter von jeder Seite, dann hassen sie sich wieder, wie es sich gehört. Er sagte, die Flagge aus Papier reißt leicht. Man muss nur an der richtigen Stelle ziehen.“
+Stille. Dann, kaum hörbar: „Tilman Brandt. Haru — Haru Ishida.“ Er weinte, ohne zu weinen. „Ein Mittelsmann. Kein Name. Er sagte, ein Toter von jeder Seite, dann hassen sie sich wieder, wie es sich gehört. Er sagte, die Flagge aus Papier reißt leicht. Man muss nur an der richtigen Stelle ziehen.“
 
-Tanabe stand hinter Mara und hörte alles. Cross hörte über Funk mit. Reiko schrieb auch den Mittelsmann auf, den es nicht gab.
+Shimada stand hinter Mara und hörte alles. Cross hörte über Funk mit. Reiko schrieb auch den Mittelsmann auf, den es nicht gab.
 
 „Danke“, sagte Mara, und es war kein Verzeihen. „Sie werden aussagen. Mit Namen. Ihren eigenen zuerst.“ Er sagte ihn. Denis schrieb ihn in Papier. Rin behielt ihn im Kopf, neben den anderen, und wusste: Ein Name ohne Adresse war ein Brief. Ein Mann ohne Namen war eine Waffe, die jemand weggeworfen hatte.
 
@@ -813,23 +813,23 @@ Tanabe stand hinter Mara und hörte alles. Cross hörte über Funk mit. Reiko sc
 
 ## 41
 
-„Oberstin Cross, Kommandantin Tanabe. Ein Bericht. Gemeinsam. Ein Satz, zwei Flaggen, oder wir lassen es und die Gerüchte schreiben ihn für uns.“ Mara sagte es über die Brücke, und Rin hielt den Atem an, weil sie wusste, wie Stäbe auf solche Sätze reagierten.
+„Oberstin Cross, Kommandantin Shimada. Ein Bericht. Gemeinsam. Ein Satz, zwei Flaggen, oder wir lassen es und die Gerüchte schreiben ihn für uns.“ Mara sagte es über die Brücke, und Rin hielt den Atem an, weil sie wusste, wie Stäbe auf solche Sätze reagierten.
 
-Cross' Stimme, nach einer Pause: „Sprechen Sie, Voss. Ich höre zu. Tanabe hört zu. A-12 hört auch zu, nehme ich an.“
+Cross' Stimme, nach einer Pause: „Sprechen Sie, Voss. Ich höre zu. Shimada hört zu. A-12 hört auch zu, nehme ich an.“
 
-Tanabe trat neben Mara, aufrecht, Staub im Gesicht. „Gemeinsam. Nicht nacheinander. Gemeinsam.“
+Shimada trat neben Mara, aufrecht, Staub im Gesicht. „Gemeinsam. Nicht nacheinander. Gemeinsam.“
 
-Mara sprach, Tanabe ergänzte, Denis schrieb in Papier, Reiko in ihr Buch, und beide Bücher würden später verglichen werden und sich widersprechen und in den Namen übereinstimmen, und das war das Wichtigste.
+Mara sprach, Shimada ergänzte, Denis schrieb in Papier, Reiko in ihr Buch, und beide Bücher würden später verglichen werden und sich widersprechen und in den Namen übereinstimmen, und das war das Wichtigste.
 
 „Gemeinsamer Konvoi Kestrel und Shindenbutai im Wadi angegriffen. Filter und Medikamente heil. Siedlerjunge Ren gerettet. Ein Schütze gefangen.“
 
-„Zwei Tote mit Namen“, sagte Tanabe. „Elias Brandt, Kestrel. Haru Ishida, Senku. Sie starben für denselben Konvoi.“
+„Zwei Tote mit Namen“, sagte Shimada. „Tilman Brandt, Kestrel. Haru Ishida, Senku. Sie starben für denselben Konvoi.“
 
 „Wir fahren weiter nach Shinju-Stadt“, sagte Mara. „Zusammen Ankunft, wie unsere Fahrer gesagt haben.“
 
 Stille im Funk. Dann Cross: „Verstanden. Bringen Sie die Menschen zurück. Und Voss — das Bild ohne Kameras ist besser als jedes mit. Das sage ich nur einmal.“
 
-Rin sah Tanabe an, die Elias' stockendes Japanisch wiederholte: „Zusammen Ankunft.“ Es klang wie ein Blatt, das gelungen war und nicht verbrannt werden musste.
+Rin sah Shimada an, die Tilmans stockendes Japanisch wiederholte: „Zusammen Ankunft.“ Es klang wie ein Blatt, das gelungen war und nicht verbrannt werden musste.
 
 **[Weiter → 43]**
 
@@ -837,7 +837,7 @@ Rin sah Tanabe an, die Elias' stockendes Japanisch wiederholte: „Zusammen Anku
 
 Reiko schrieb: *Voss spricht Namen aus. Auch unsere. Schwäche oder Waffe? Beobachten.*
 
-Rin schrieb nichts. Sie behielt die Namen im Kopf, wie Karten: Elias Brandt, sechsundzwanzig, Foto ohne Krieg. Haru Ishida, dreiundzwanzig, Amulett der Mutter. Sie hatte Haru gekannt, flüchtig, wie man Kameraden kennt, die man jeden Morgen sieht und nie wirklich fragt. Jetzt fragte sie sich, warum sie nie gefragt hatte, und wusste, dass diese Frage sie verändern würde, wenn sie sie zuließ.
+Rin schrieb nichts. Sie behielt die Namen im Kopf, wie Karten: Tilman Brandt, sechsundzwanzig, Foto ohne Krieg. Haru Ishida, dreiundzwanzig, Amulett der Mutter. Sie hatte Haru gekannt, flüchtig, wie man Kameraden kennt, die man jeden Morgen sieht und nie wirklich fragt. Jetzt fragte sie sich, warum sie nie gefragt hatte, und wusste, dass diese Frage sie verändern würde, wenn sie sie zuließ.
 
 „Sie weinen“, sagte Reiko, ohne aufzusehen.
 
@@ -845,7 +845,7 @@ Rin schrieb nichts. Sie behielt die Namen im Kopf, wie Karten: Elias Brandt, sec
 
 „Aufklärer, die weinen, sehen Menschen. Das ist gefährlich für den Mythos.“ Reiko klappte ihr Buch zu. „Und nützlich für die Wahrheit. Ich notiere beides. Das ist mein Dienst.“
 
-Kenjiro, der mit dem zweiten Wagen gekommen war, stand an der Seite und schwieg und sah alles: Reikos Buch, Rins Tränen, Tanabes Hand auf Daichis Schulter, Yunas ruhige Hände, Maras Blut an der Schulter.
+Kenjiro, der mit dem zweiten Wagen gekommen war, stand an der Seite und schwieg und sah alles: Reikos Buch, Rins Tränen, Shimadas Hand auf Daichis Schulter, Yunas ruhige Hände, Maras Blut an der Schulter.
 
 „Tee?“, fragte Kenjiro schließlich, höflich, mitten im Wadi, als wäre das eine Meldung. Alle, die es hörten, wussten: Er hatte alles gesehen und würde fast nichts sagen. Fast. Aber den Namen Haru Ishida würde er aussprechen, wenn er Tee für dessen Mutter machte. Das wusste nur er — und jetzt Rin.
 
@@ -857,15 +857,15 @@ Sie wischte sich die Augen und meldete: „Route nach Shinju-Stadt klar. Ich seh
 
 Sie fuhren weiter nach Shinju-Stadt, langsam, gemischt, mit zwei Toten, die sie nicht zurückließen, weil Zurücklassen eine Sprache war, die niemand hier mehr sprechen wollte. Rin fuhr vorne, Lina neben ihr, beide still, und die Stadt kam näher wie eine Antwort, die man sich verdient hatte und trotzdem fürchtete.
 
-Siedler standen am Straßenrand, diesmal mit Kindern, mit Eimern, mit Gesichtern, die wussten, was ein Konvoi mit zwei stillen Wagen bedeutete. Shohei grüßte jeden mit Namen. Goro grüßte zurück. Ren trug einen Eimer und sprach Namen leise nach, wie eine Übung: Elias Brandt. Haru Ishida.
+Siedler standen am Straßenrand, diesmal mit Kindern, mit Eimern, mit Gesichtern, die wussten, was ein Konvoi mit zwei stillen Wagen bedeutete. Shohei grüßte jeden mit Namen. Goro grüßte zurück. Ren trug einen Eimer und sprach Namen leise nach, wie eine Übung: Tilman Brandt. Haru Ishida.
 
 Die Papierflagge hing über der Stadt, staubig jetzt, echt jetzt. Filter wurden abgeladen, Medikamente gezählt, der zweite Brunnen bekam, was er brauchte, und Hana sprach Triage auch für Wasser: wer zuerst, wer warten konnte, wer nur noch begleitet werden musste. Akiko gab aus, ohne Liste, und niemand hielt sie auf, nicht einmal die Vorschrift.
 
-Tanabe und Cross standen an einer Karte aus Papier und legten fest, was Gerüchte sonst für sie festlegen würden. Mara stand dazwischen, die Schulter verbunden, die Liste in der Tasche. Rin sah sie von außen und dachte an den Sack, an den Brief, an eine Empfängerin, die vielleicht schon da war und es nicht wusste. Oder die es wusste und wartete, wie Post wartet: geduldig, ohne Adresse.
+Shimada und Cross standen an einer Karte aus Papier und legten fest, was Gerüchte sonst für sie festlegen würden. Mara stand dazwischen, die Schulter verbunden, die Liste in der Tasche. Rin sah sie von außen und dachte an den Sack, an den Brief, an eine Empfängerin, die vielleicht schon da war und es nicht wusste. Oder die es wusste und wartete, wie Post wartet: geduldig, ohne Adresse.
 
-„Rin“, rief Tanabe. „Bericht. Dann Post. In dieser Reihenfolge, falls jemand fragt. In umgekehrter, falls es ernst wird.“
+„Rin“, rief Shimada. „Bericht. Dann Post. In dieser Reihenfolge, falls jemand fragt. In umgekehrter, falls es ernst wird.“
 
-**[1]** Tanabe und Cross den Plan festlegen sehen, Namen inklusive. [Information: Plan; Ruf Shindenbutai +1] → 44
+**[1]** Shimada und Cross den Plan festlegen sehen, Namen inklusive. [Information: Plan; Ruf Shindenbutai +1] → 44
 **[2]** Harus Amulett zu seiner Mutter bringen, persönlich. [Beziehung: Familie Ishida +1; Schuld: getragen] → 45
 **[3]** Die Karte mit dem Wadi neu zeichnen, Spuren und Namen eintragen. [Information: Mittelsmann; Erinnerung: Karte] → 46
 **[4]** Mit Lina Nachtwache halten, zwei junge Augen über der Stadt. [Beziehung: Lina +1; Zeit: Nacht] → 47
@@ -873,22 +873,22 @@ Tanabe und Cross standen an einer Karte aus Papier und legten fest, was Gerücht
 
 ## 44
 
-In einem Raum ohne Fenster, mit einer Karte aus Papier auf dem Tisch, saßen Cross, Tanabe und Mara und legten fest, was Gerüchte sonst festlegen würden. Rin stand an der Tür, Bericht in der Hand, und hörte zu, wie aus einem Hinterhalt ein Plan wurde.
+In einem Raum ohne Fenster, mit einer Karte aus Papier auf dem Tisch, saßen Cross, Shimada und Mara und legten fest, was Gerüchte sonst festlegen würden. Rin stand an der Tür, Bericht in der Hand, und hörte zu, wie aus einem Hinterhalt ein Plan wurde.
 
 „Zeremonie in drei Tagen“, sagte Cross. „Gästeliste, Anerkennung, O-12, Yu Jing über Mei-Lin Zhao, Nomads mit Angeboten, A-12 mit Datenhunger. Wir machen den Plan öffentlich, auf Papier, an einer Wand, wo Siedler ihn lesen können, bevor Stäbe ihn erklären.“
 
-„Mit Namen“, sagte Tanabe. „Elias Brandt. Haru Ishida. Ren, der Junge, als Geretteter, nicht als Zeichen. Shohei Iwata als Lotse. Akiko Iwata für den Brunnen, ob es der Vorschrift gefällt oder nicht.“
+„Mit Namen“, sagte Shimada. „Tilman Brandt. Haru Ishida. Ren, der Junge, als Geretteter, nicht als Zeichen. Shohei Iwata als Lotse. Akiko Iwata für den Brunnen, ob es der Vorschrift gefällt oder nicht.“
 
 Mara nickte. „Und der Mittelsmann als offene Frage, nicht als Gerücht. Wer Geld für Tote von beiden Seiten zahlt, soll wissen, dass wir es wissen.“
 
-Rin schrieb mit, in ihrem Kopf und auf ihrem Blatt. Sie sah Cross, die Menschen als Werkzeug benutzte und es Vertrauen nannte, und Tanabe, die Blätter verbrannte, statt Fehler zu verstecken, und Mara dazwischen, die Namen aussprach, als wären sie Befehle an die Welt. Vielleicht waren sie das.
+Rin schrieb mit, in ihrem Kopf und auf ihrem Blatt. Sie sah Cross, die Menschen als Werkzeug benutzte und es Vertrauen nannte, und Shimada, die Blätter verbrannte, statt Fehler zu verstecken, und Mara dazwischen, die Namen aussprach, als wären sie Befehle an die Welt. Vielleicht waren sie das.
 
-„Rin Hoshino“, sagte Tanabe, ohne aufzusehen. „Dein Bericht war gut. Deine Post wartet. Geh.“
+„Rin Hoshino“, sagte Shimada, ohne aufzusehen. „Dein Bericht war gut. Deine Post wartet. Geh.“
 
 Rin ging, den Sack auf der Schulter, und wusste, dass ein Plan auf Papier nur so gut war wie die Menschen, die ihn zu Fuß trugen.
 
 
-Cross sah ihr nach, nicht unfreundlich, und sagte zu Tanabe: „Ihre Postbotin sieht Menschen.“ Tanabe antwortete: „Deshalb trägt sie Post. Und deshalb fährt sie vorne.“ Rin hörte es noch an der Tür und trug es mit sich wie einen Brief an sich selbst.
+Cross sah ihr nach, nicht unfreundlich, und sagte zu Shimada: „Ihre Postbotin sieht Menschen.“ Shimada antwortete: „Deshalb trägt sie Post. Und deshalb fährt sie vorne.“ Rin hörte es noch an der Tür und trug es mit sich wie einen Brief an sich selbst.
 
 **[Weiter → 49]**
 
@@ -898,13 +898,13 @@ Harus Mutter wohnte in der Salzstraße, in einem Haus, das nach Tee und gebügel
 
 Sie klingelte. Die Frau öffnete, sah Rins Gesicht, sah das Amulett, und wusste alles, bevor Rin ein Wort sagte. So war das mit Müttern und mit Krieg: Die Nachricht kam immer vor dem Boten an.
 
-„Haru Ishida“, sagte Rin, weil Namen das Erste sein mussten. „Dreiundzwanzig. Senku. Er hat es jeden Morgen berührt, Frau Ishida. Auch heute. Er starb für denselben Konvoi wie Elias Brandt von der Kestrel. Tanabe spricht seinen Namen in der Zeremonie. Ich spreche ihn jetzt.“
+„Haru Ishida“, sagte Rin, weil Namen das Erste sein mussten. „Dreiundzwanzig. Senku. Er hat es jeden Morgen berührt, Frau Ishida. Auch heute. Er starb für denselben Konvoi wie Tilman Brandt von der Kestrel. Shimada spricht seinen Namen in der Zeremonie. Ich spreche ihn jetzt.“
 
 Die Mutter nahm das Amulett mit beiden Händen. Sie weinte nicht laut. Sie setzte sich auf die Stufe, als hätten ihre Knie entschieden, was ihr Herz noch verhandelte. Rin setzte sich daneben, den Sack zwischen den Füßen, und blieb, bis Kenjiro kam, ohne gerufen worden zu sein, und Tee machte, für eine Gastgeberin, die er sich ausgesucht hatte.
 
-„Er hat gesagt, die PanO-Fahrer lachen über sein Japanisch“, sagte die Mutter schließlich. „Elias. Er mochte ihn.“
+„Er hat gesagt, die PanO-Fahrer lachen über sein Japanisch“, sagte die Mutter schließlich. „Tilman. Er mochte ihn.“
 
-„Elias mochte ihn auch“, sagte Rin. „Zusammen Ankunft, haben sie gesagt.“ Die Mutter wiederholte es, stockend, und es klang wie ein Gebet und wie ein Witz und wie beides zugleich, was vielleicht die einzige ehrliche Form von Trost war.
+„Tilman mochte ihn auch“, sagte Rin. „Zusammen Ankunft, haben sie gesagt.“ Die Mutter wiederholte es, stockend, und es klang wie ein Gebet und wie ein Witz und wie beides zugleich, was vielleicht die einzige ehrliche Form von Trost war.
 
 **[Weiter → 49]**
 
@@ -916,7 +916,7 @@ Denis sah ihr über die Schulter, das Papierbuch unter dem Arm. „Du schreibst 
 
 „Du schreibst sie in Bücher.“
 
-„Dann sind wir beide verdächtig.“ Er setzte sich. „Der Mittelsmann: Geld über drei Konten, keins mit Namen, alle mit Handschrift. Jemand will, dass die Flagge reißt, und zahlt dafür, dass wir uns hassen, wie es sich gehört.“ Er sah auf ihre Karte. „Haru hier. Elias hier. Ren hier. Das ist keine Karte, Rin. Das ist eine Gedenkliste mit Wegen.“
+„Dann sind wir beide verdächtig.“ Er setzte sich. „Der Mittelsmann: Geld über drei Konten, keins mit Namen, alle mit Handschrift. Jemand will, dass die Flagge reißt, und zahlt dafür, dass wir uns hassen, wie es sich gehört.“ Er sah auf ihre Karte. „Haru hier. Tilman hier. Ren hier. Das ist keine Karte, Rin. Das ist eine Gedenkliste mit Wegen.“
 
 „Post braucht Wege“, sagte Rin. „Tote auch.“
 
@@ -954,7 +954,7 @@ Reiko schrieb ihre Akte in einem Raum allein, bei Opernaufnahmen, die sie nur f�
 
 „Ist das eine Anklage?“
 
-„Es ist eine Beobachtung. Anklagen kommen später, mit Unterschriften.“ Reiko sah auf. „Dein Bericht, Rin. Du hast Ren als Geretteten geschrieben, nicht als Zeichen. Gut. Du hast Haru und Elias nebeneinander geschrieben. Gefährlich. Richtig.“
+„Es ist eine Beobachtung. Anklagen kommen später, mit Unterschriften.“ Reiko sah auf. „Dein Bericht, Rin. Du hast Ren als Geretteten geschrieben, nicht als Zeichen. Gut. Du hast Haru und Tilman nebeneinander geschrieben. Gefährlich. Richtig.“
 
 „Und der Brief ohne Namen?“
 
@@ -968,38 +968,38 @@ Rin nickte und ging, die Musik noch im Ohr, den Sack noch auf der Schulter, die 
 
 Am nächsten Morgen war Shinju wieder schön, was das Gemeinste war, und der Konvoi war Geschichte, was das Gefährlichste war, weil Geschichte Leuten gehörte, die nicht dabei gewesen waren. Rin trug Post durch eine Stadt, die Wasser holte, Filter einbaute und so tat, als wäre Normalität eine Entscheidung, die man jeden Morgen neu traf. Vielleicht war sie das.
 
-An der Wand am Markt hing der Plan auf Papier, Namen inklusive, und Siedler lasen ihn, bevor Stäbe ihn erklären konnten. Elias Brandt. Haru Ishida. Ren, gerettet. Shohei, Lotse. Akiko, Brunnen. Darunter, kleiner, die offene Frage nach dem Mittelsmann, der für Tote von beiden Seiten gezahlt hatte.
+An der Wand am Markt hing der Plan auf Papier, Namen inklusive, und Siedler lasen ihn, bevor Stäbe ihn erklären konnten. Tilman Brandt. Haru Ishida. Ren, gerettet. Shohei, Lotse. Akiko, Brunnen. Darunter, kleiner, die offene Frage nach dem Mittelsmann, der für Tote von beiden Seiten gezahlt hatte.
 
-**Kempeitai**-Akte, Kestrel-Bericht, Rins Karte, Denis' Buch: Vier Papiere, dieselben Namen, verschiedene Absichten. Rin dachte an Tanabes Blätter und an den Sack auf ihrem Rücken und verstand langsam, dass Anerkennung nicht ein Stempel war, sondern die Frage, wessen Papier am Ende zählte — und wer es zu Fuß trug, wenn Netze es löschten.
+**Kempeitai**-Akte, Kestrel-Bericht, Rins Karte, Denis' Buch: Vier Papiere, dieselben Namen, verschiedene Absichten. Rin dachte an Shimadas Blätter und an den Sack auf ihrem Rücken und verstand langsam, dass Anerkennung nicht ein Stempel war, sondern die Frage, wessen Papier am Ende zählte — und wer es zu Fuß trug, wenn Netze es löschten.
 
 Yuna stand am Tor, nüchtern, zitternd, wach. Daichi sprach mit seinen Kindern und sagte, PanOceania habe keine Hörner, nur Menschen. Hana zählte Medikamente. Kenjiro machte Tee für Gäste, die er sich aussuchte. Mara stand mit Denis und Lina am Rand und sah zu, wie Siedler Wasser aus dem zweiten Brunnen holten, der jetzt fast genehmigt war.
 
-„Rin“, rief Tanabe aus dem Wachraum. „Zeremonie in drei Tagen. Gästeliste wächst. Ich brauche deine Augen und deine Post.“
+„Rin“, rief Shimada aus dem Wachraum. „Zeremonie in drei Tagen. Gästeliste wächst. Ich brauche deine Augen und deine Post.“
 
 Rin nickte. Der namenlose Brief lag zuunterst im Sack. Sie hatte ihn nicht vergessen. Er hatte sie nicht vergessen. Das war der Unterschied zwischen Post und Schuld.
 
-**[1]** Den Plan an der Wand mit Tanabe öffentlich prüfen, Namen inklusive. [Ruf Siedler +1; Information: Zeremonie] → 50
+**[1]** Den Plan an der Wand mit Shimada öffentlich prüfen, Namen inklusive. [Ruf Siedler +1; Information: Zeremonie] → 50
 **[2]** Akiko und Shohei am Brunnen helfen, Wasser ohne Liste auszugeben. [Beziehung: Iwata +1; Ruf Siedler +1] → 51
 **[3]** Ren und seinen Vater besuchen und hören, wie es den Siedlern geht. [Beziehung: Ren +1; Information: Mittelsmann] → 52
 **[4]** Mit Yuna und Daichi die Verwundeten besuchen, bevor Stäbe es tun. [Beziehung: Yuna +1; Beziehung: Daichi +1] → 53
-**[5]** Tanabe beim Kalligrafieren zusehen und fragen, wessen Blatt es ist. [Beziehung: Tanabe +1; Erinnerung: Blatt] → 54
+**[5]** Shimada beim Kalligrafieren zusehen und fragen, wessen Blatt es ist. [Beziehung: Shimada +1; Erinnerung: Blatt] → 54
 
 ## 50
 
-Sie prüften den Plan an der Wand, Tanabe, Cross und Rin, während Siedler lasen und Kinder die Namen buchstabierten, als wären sie eine Lektion. Sora Iwata, Shoheis Enkel, stand auf Zehenspitzen und las: „Ha-ru I-shi-da.“ Akiko hielt ihn fest, damit er nicht fiel, und sagte den Namen noch einmal, richtig, für ihn und für alle.
+Sie prüften den Plan an der Wand, Shimada, Cross und Rin, während Siedler lasen und Kinder die Namen buchstabierten, als wären sie eine Lektion. Sora Iwata, Shoheis Enkel, stand auf Zehenspitzen und las: „Ha-ru I-shi-da.“ Akiko hielt ihn fest, damit er nicht fiel, und sagte den Namen noch einmal, richtig, für ihn und für alle.
 
 „Gästeliste“, sagte Cross. „Zweihundertvierzehn Namen, Tendenz wachsend. O-12 schickt Claire Vasseur. Yu Jing schickt Höflichkeit und wartet. Nomads schicken Angebote.“
 
-„Und wir schicken Post“, sagte Tanabe und sah Rin an. „Einladungen, Bestätigungen, Absagen. Zu Fuß, wo Netze nicht zählen. Rin trägt sie. Wer einen Brief von ihr bekommt, existiert in dieser Stadt, ob ein Stab ihn kennt oder nicht.“
+„Und wir schicken Post“, sagte Shimada und sah Rin an. „Einladungen, Bestätigungen, Absagen. Zu Fuß, wo Netze nicht zählen. Rin trägt sie. Wer einen Brief von ihr bekommt, existiert in dieser Stadt, ob ein Stab ihn kennt oder nicht.“
 
 Rin spürte die Blicke der Siedler und verstand die Last und die Ehre zugleich, wie zwei Seiten desselben Blattes. Mara stand am Rand, nicht im Bild, und nickte ihr zu, kurz, wie eine Kollegin, nicht wie eine Leutnantin. Rin nickte zurück.
 
-„Elias Brandt“, las Sora weiter, stolz. „E-li-as.“
+„Tilman Brandt“, las Sora weiter, stolz. „E-li-as.“
 
 „Gut“, sagte Akiko. „So bleiben sie.“ Rin dachte an den Brief ohne Namen und an eine Frau, die Namen aussprach, und an einen Jungen, der sie buchstabierte. Vielleicht gab es mehr als eine Empfängerin. Vielleicht war das die Wahrheit, die Shohei ihr nicht gesagt hatte, weil sie sie selbst gehen musste.
 
 
-Cross las die Namen an der Wand noch einmal, langsam, als prüfe sie einen Bericht, und sagte dann: „Gut. So bleibt es.“ Tanabe nickte. Rin dachte, dass Anerkennung manchmal nur darin bestand, dass Fremde aufhörten, Namen falsch zu schreiben.
+Cross las die Namen an der Wand noch einmal, langsam, als prüfe sie einen Bericht, und sagte dann: „Gut. So bleibt es.“ Shimada nickte. Rin dachte, dass Anerkennung manchmal nur darin bestand, dass Fremde aufhörten, Namen falsch zu schreiben.
 
 **[Weiter → 55]**
 
@@ -1031,7 +1031,7 @@ Ren trug einen Eimer herein und stellte ihn ab, exakt, wie Kenjiro Tassen stellt
 
 „Es geht immer um Menschen“, sagte sein Vater und legte ihm eine Hand auf die Schulter. „Deshalb geben wir Wasser, bevor jemand stehlen muss. Shohei hat mir das beigebracht, nachdem er auf einen Dieb geschossen hatte. Wir lernen langsam hier. Aber wir lernen.“
 
-Rin schrieb Rens Aussage in ihren Kopf, nicht in eine Akte, und versprach, sie Tanabe zu bringen, mit Namen, ohne Bild. Auf dem Heimweg dachte sie an Mittelsmänner ohne Namen und Briefe ohne Namen und daran, dass sie den einen jagen und den anderen zustellen musste, und dass beides mit Aussprechen begann.
+Rin schrieb Rens Aussage in ihren Kopf, nicht in eine Akte, und versprach, sie Shimada zu bringen, mit Namen, ohne Bild. Auf dem Heimweg dachte sie an Mittelsmänner ohne Namen und Briefe ohne Namen und daran, dass sie den einen jagen und den anderen zustellen musste, und dass beides mit Aussprechen begann.
 
 **[Weiter → 55]**
 
@@ -1041,30 +1041,30 @@ Im Lazarett lagen Verwundete beider Seiten, und Hana sprach ihre Namen aus, bevo
 
 „Du hast getragen“, sagte der Fusilier zu Yuna. „Ich habe es gesehen. Du bist nicht gelaufen.“
 
-Yuna stellte den Becher ab, die Hände zitternd, nüchtern. „Ich trage, statt zu laufen. Das ist mein Dienst. Aiko Serizawa lief und starb. Ich sage ihren Namen, damit meiner nicht der einzige bleibt.“
+Yuna stellte den Becher ab, die Hände zitternd, nüchtern. „Ich trage, statt zu laufen. Das ist mein Dienst. Sayuri Serizawa lief und starb. Ich sage ihren Namen, damit meiner nicht der einzige bleibt.“
 
 Daichi setzte sich zu einem jungen Senku, dessen Bein verbunden war, und zeigte ihm das Beet auf dem Comlog. „Meine Kinder gießen es zweimal die Woche vor Liebe. Du kommst heim und hilfst mir, es zu retten. Das ist ein Befehl.“
 
-Rin trug Briefe von Bett zu Bett: an Verwundete, von Familien, von Kameraden, einer an Elias' Schwester, den Mara geschrieben hatte und den Rin nicht öffnete, weil Post Post war. Sie las die Namen laut, wenn sie sie ablegte. Hana nickte jedes Mal. „So“, sagte sie. „Namen vor Fällen. Du lernst, Postbotin.“
+Rin trug Briefe von Bett zu Bett: an Verwundete, von Familien, von Kameraden, einer an Tilmans Schwester, den Mara geschrieben hatte und den Rin nicht öffnete, weil Post Post war. Sie las die Namen laut, wenn sie sie ablegte. Hana nickte jedes Mal. „So“, sagte sie. „Namen vor Fällen. Du lernst, Postbotin.“
 
 
-Als Rin ging, rief der Kestrel-Fusilier ihr nach, sie solle Elias' Schwester schreiben, dass er gelacht habe am Morgen, und Rin versprach es und schrieb es in ihren Kopf, zu den Namen, wo Versprechen hingehörten, bis sie Briefe wurden.
+Als Rin ging, rief der Kestrel-Fusilier ihr nach, sie solle Tilmans Schwester schreiben, dass er gelacht habe am Morgen, und Rin versprach es und schrieb es in ihren Kopf, zu den Namen, wo Versprechen hingehörten, bis sie Briefe wurden.
 
 **[Weiter → 55]**
 
 ## 54
 
-Tanabe übte Kalligrafie allein, mit echtem Pinsel, in einem Raum, in dem niemand ihre Zweifel sah. Sie schrieb Zeichen für Ehre, für Kaiser, für Shinju, und Rin stand in der Tür und wartete, bis sie eingeladen wurde, wie man vor einem Gebet wartet.
+Shimada übte Kalligrafie allein, mit echtem Pinsel, in einem Raum, in dem niemand ihre Zweifel sah. Sie schrieb Zeichen für Ehre, für Kaiser, für Shinju, und Rin stand in der Tür und wartete, bis sie eingeladen wurde, wie man vor einem Gebet wartet.
 
 „Komm herein, Rin. Du hast Post für mich?“
 
 „Einladungen. Bestätigungen. Eine Absage von einem Mann, der seinen Namen falsch geschrieben fand.“ Rin legte die Briefe ab. „Er hat recht. Ich habe es geprüft.“
 
-Tanabe lächelte, kaum sichtbar. „Namen richtig schreiben ist die halbe Anerkennung. Die andere Hälfte ist, sie auszusprechen, wenn es kostet.“ Sie schrieb weiter, ein Blatt, ein Name, den Rin nicht las, weil Tanabe es umdrehte. Diesmal verbrannte sie nichts. Die Schale blieb leer.
+Shimada lächelte, kaum sichtbar. „Namen richtig schreiben ist die halbe Anerkennung. Die andere Hälfte ist, sie auszusprechen, wenn es kostet.“ Sie schrieb weiter, ein Blatt, ein Name, den Rin nicht las, weil Shimada es umdrehte. Diesmal verbrannte sie nichts. Die Schale blieb leer.
 
 „Kein Fehler heute?“, fragte Rin.
 
-„Oder ein Fehler, den ich behalte.“ Tanabe legte den Pinsel ab. „Für jeden von euch ein Blatt, Rin. Auch für dich. Wenn es gelingt, entscheide ich, was es bedeutet. Schutz, Urteil oder Freigabe.“
+„Oder ein Fehler, den ich behalte.“ Shimada legte den Pinsel ab. „Für jeden von euch ein Blatt, Rin. Auch für dich. Wenn es gelingt, entscheide ich, was es bedeutet. Schutz, Urteil oder Freigabe.“
 
 „Und wenn ich es wissen will?“
 
@@ -1094,15 +1094,15 @@ Rin legte den Brief zurück, zuoberst diesmal, wo er drückte. In drei Tagen war
 
 ## 56
 
-In der Nacht vor der Zeremonie, als Shinju-Stadt schlief und die Wachen ihre Runden gingen und die Flagge still hing, kam die Nachricht, die alle erwartet und niemand gewollt hatte. Rin erfuhr sie von Tanabe, die sie in einer anderen Sprache gelesen hatte, und von Denis' Papier, das sie Wort für Wort festhielt, weil Netze löschen konnten und Menschen nicht.
+In der Nacht vor der Zeremonie, als Shinju-Stadt schlief und die Wachen ihre Runden gingen und die Flagge still hing, kam die Nachricht, die alle erwartet und niemand gewollt hatte. Rin erfuhr sie von Shimada, die sie in einer anderen Sprache gelesen hatte, und von Denis' Papier, das sie Wort für Wort festhielt, weil Netze löschen konnten und Menschen nicht.
 
 Mei-Lin Zhao, Yu Jings Faden, höflich und unerbittlich: *Yu Jing bittet um ein Gespräch nach der Zeremonie. Nicht heute Nacht und nicht als Bedingung an morgen. Wir wollen über Anerkennung sprechen, über Greater Independent Japan als Verhandlungspartner und über Shinju. Bringen Sie, wen Sie für nötig halten, Leutnantin. Wir werden es auch tun.*
 
-Kein Ultimatum, keine Forderung an die Zeremonie, nur ein Gespräch danach — und gerade das machte es schwer, es einfach abzulehnen. Cross schwieg und wartete. Reiko schrieb. Tanabe sah Rin an, als wäre sie eine Route, die man noch nicht gemeldet hatte.
+Kein Ultimatum, keine Forderung an die Zeremonie, nur ein Gespräch danach — und gerade das machte es schwer, es einfach abzulehnen. Cross schwieg und wartete. Reiko schrieb. Shimada sah Rin an, als wäre sie eine Route, die man noch nicht gemeldet hatte.
 
 Mara antwortete über denselben Kanal, kurz und ohne Zusage über den Inhalt: *Nach der Zeremonie. Ort und Tisch klären wir morgen gemeinsam.* Rin hörte es von außen und behielt es im Kopf, wie Karten, wie Namen.
 
-Später stand sie allein am Tor, den Sack auf der Schulter, den namenlosen Brief zuoberst, und las die Namen des Tages laut in die Nacht, für sich und für die Wüste: Elias Brandt. Haru Ishida. Aiko Serizawa. Jiro Takamine. Genji Arai. Ren, der lebte. Shohei, der trug. Akiko, die gab.
+Später stand sie allein am Tor, den Sack auf der Schulter, den namenlosen Brief zuoberst, und las die Namen des Tages laut in die Nacht, für sich und für die Wüste: Tilman Brandt. Haru Ishida. Sayuri Serizawa. Jiro Takamine. Genji Arai. Ren, der lebte. Shohei, der trug. Akiko, die gab.
 
 Morgen war Zeremonie. Rin wusste noch nicht, was morgen wuchs oder gestrichen wurde. Sie wusste nur: Sie trug Post eines Staates, den niemand anerkannte, zu Lebenden und zu Gräbern, und einen Brief, der auf eine Empfängerin gewartet hatte, die es noch nicht gab. Jetzt gab es sie vielleicht. Rin würde sie finden, zu Fuß, mit Namen — oder den Brief behalten und tragen wie Shohei, ehrlich, mit Preis.
 

@@ -9,7 +9,7 @@ import baue_html as H
 SEITEN = {
     2: ("shindenbutai", "Shindenbutai", "Paper Flag — No Return Address",
         "Rin Hoshino trägt die Feldpost eines Staates, den niemand anerkennt. Dies ist die andere Seite zu Band 2, sie verrät Handlung.",
-        "titel-paper-flag", "Mara Voss und Akari Tanabe auf Shinju"),
+        "titel-paper-flag", "Mara Voss und Akari Shimada auf Shinju"),
     3: ("nomads", "Nomads", "Two Lieutenants — The Fifteenth",
         "Die Liste aus der Sicht derer, die darauf stehen. Dies ist die andere Seite zu Band 3, sie verrät Handlung.",
         "titel-two-lieutenants", "Die Liste auf dem Tisch an Bord der La Vuelta"),

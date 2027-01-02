@@ -147,7 +147,7 @@ In Band 4 geht sie durch die enge Tür, die Mara nicht schafft, schreibt
 June die Nachricht — und wird an der Linie verwundet, ohne Rettung.
 Mara trifft beide Entscheidungen; Linas Cube wird für Familie und June
 gerettet, ohne Lizenz nur gespeichert, keine Rückkehr in Band 4. Sie
-kam in Maras Team statt Rekrutin Sara Lindqvist, weil Lindqvist
+kam in Maras Team statt Rekrutin Ebba Nordin, weil Lindqvist
 besonnener war und Mara jemanden brauchte, der zu mutig ist, um
 wegzusehen.
 
@@ -239,7 +239,7 @@ Patienten nicht als Fälle behandelte.
 **Beziehungen:** Mara: Respekt gegen alte Liebe. Tomas: Patient, dessen
 Schwester sie war. Prisha: Kollegin auf der anderen Seite der Linie.
 
-**Hierarchie:** Dr. Ines Rocha, Klinikleitung → **Selin Yilmaz** →
+**Hierarchie:** Dr. Vanda Rocha, Klinikleitung → **Selin Yilmaz** →
 Station (Aisha Adeyemi) → Patienten in Fürsorge. Keine militärische
 Kette; in der Klinik gilt ihre Triage, nicht Maras Rang.
 
@@ -310,7 +310,7 @@ Schublade. In Band 4 unterschreibt er Maras ORC-Versetzung schnell —
 der Test: ob sie falsche Befehle ausführt, wenn Tomas der Preis ist.
 Verrat oder Fürsorge, je nachdem, wer fragt; die Akte (Mission 4 P1)
 entscheidet, was davon beweisbar ist. Er wurde Chef statt Hauptmann
-Rafael Costa, weil Costa die Wahrheit gemeldet hätte.
+Xavier Serpa, weil Costa die Wahrheit gemeldet hätte.
 
 **Preis:** Wahrheit oder seine Leute.
 
@@ -401,7 +401,7 @@ Menschen liest statt nur Daten — und weil sie es kann.
 ein Leben. Prisha: Gewissen mit Händen. Milo: der Mensch, der ihre
 Berichte schreibt. DAK-7: Sieben, nicht Gerät.
 
-**Hierarchie:** ALEPH / SSS-Führung → **Sela Armitage** → Kian Osei,
+**Hierarchie:** ALEPH / SSS-Führung → **Sela Armitage** → Kian Boateng,
 Prisha Nair, Milo Ferreira, DAK-7. Gegenüber PanO keine Befehlskette —
 nur Verträge, Akten und Folgen.
 
@@ -417,7 +417,7 @@ Linie halten / Cube siegeln (Mission 3) / faires Angebot übergeben
 (Mission 5) / nicht auf Verbündete schießen und es eintragen. Werte und
 Waffen aus Army-Daten prüfen; Posthumane-Fähigkeiten nicht erfinden.
 
-### Kian Osei
+### Kian Boateng
 
 **ALEPH SSS · Aufklärer, Tarnung**
 
@@ -440,7 +440,7 @@ Augen brauchte, keine Bilanz.
 versorgt. Mara: die sichtbare Frau im Flur, die er hätte treffen können
 und nicht traf.
 
-**Hierarchie:** ALEPH SSS → Sela Armitage → **Kian Osei** → keine
+**Hierarchie:** ALEPH SSS → Sela Armitage → **Kian Boateng** → keine
 Unterstellten; fachlich vor Prisha und Milo, wenn es um Sicht geht.
 
 **Freizeit / Kreis / Kleidung:** Läuft nachts, kocht schlecht, hört gut
@@ -589,7 +589,7 @@ lokalen offiziellen Army-Daten, nichts erfunden:
 - Denis Adeyemi: Fusilier Hacker 15 Punkte, 0,5 SWC. Lina Park:
   Fusilierin 10 Punkte, 0 SWC, nur Mission 1–2.
 - Sela Armitage: Post-Humans Proxy Mk.2, 22 Punkte, 0,5 SWC, keine
-  Lieutenant-Option in der Army. Kian Osei: Naga Forward Observer,
+  Lieutenant-Option in der Army. Kian Boateng: Naga Forward Observer,
   25 Punkte, 0 SWC. Prisha Nair: Sophotect, 25 Punkte, 0 SWC.
   DAK-7: keine Dakini in der aktuellen SSS-Armee, Dikpala Tacbot,
   13 Punkte, 0 SWC. Milo Ferreira: Deva Lieutenant, 20 Punkte, 0 SWC,
@@ -608,7 +608,7 @@ lokalen offiziellen Army-Daten, nichts erfunden:
 - 4. Esteban Ibarra
 - 31. Helena Braga
 - 171. Sela Armitage
-- 172. Kian Osei
+- 172. Kian Boateng
 - 173. Prisha Nair
 - 174. DAK-7 „Sieben“
 - 175. Milo Ferreira

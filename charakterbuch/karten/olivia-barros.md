@@ -1,34 +1,34 @@
-# Clara Mendes: Spielkarten
+# Olívia Barros: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Clara Mendes
-Nr: 88
-Listen: Band 1 Mission 5 PanO 150; Band 1 Mission 5 PanO 300; Band 3 Mission 2 Gaeste 150; Band 3 Mission 2 Gaeste 300; Band 3 Mission 5 Gaeste 150; Band 3 Mission 5 Gaeste 300
-Unterzeile: PanOceania · Fusiliers
-Ausweis: clara-mendes-ausweis
-Rolle: Fusilierin | Clara ist Fusilierin bei PanOceania.
-Rolle: Waffenwahl | Nah mit Pistole, fern mit Sniper. | shield
-Rolle: Befehl | Deiner geht in den Team-Topf.
+Name: Olívia Barros
+Nr: 90
+Listen: Band 1 Mission 2 PanO 150; Band 1 Mission 2 PanO 300
+Unterzeile: PanOceania · Helot Militia
+Ausweis: olivia-barros-ausweis
+Rolle: Fischertochter | Fischertochter und Milizionärin.
+Rolle: Ruhig zielen | Aus der Ruhe präzise schießen. | shield
+Rolle: Befehl | Irregulär: nur für diese Figur.
 Wert: MOV | 4-4 | Inch
-Wert: BS | 12 | Schuss
+Wert: BS | 11 | Schuss
 Wert: PH | 10 | Körper
 Wert: WIP | 12 | Kopf
-Wert: ARM | 1 | Panzer
-Klein: CC 13 · BTS 0 · VITA 1 · S 2 · 16 Pkt · 1 SWC
-Waffe: - | MULTI Sniper Rifle · 2 Würfel | y 1 9 0–8″ ; y 1 12 8–16″ ; g 1 15 16–48″ ; y 1 9 48–96″ ; x 1 ✕ weiter
-Waffe: waffe-pistole | Pistol · 2 Würfel | g 1 15 0–8″ ; y 1 12 8–16″ ; o 1 6 16–24″ ; x 1 ✕ weiter
+Wert: ARM | 0 | Panzer
+Klein: CC 12 · BTS 0 · VITA 1 · S 2 · 17 Pkt · 1,5 SWC
+Waffe: - | MULTI Sniper Rifle · 2 Würfel | o 1 8 0–8″ ; y 1 11 8–16″ ; g 1 14 16–48″ ; o 1 8 48–96″ ; x 1 ✕ weiter
+Waffe: waffe-pistole | Pistol · 2 Würfel | g 1 14 0–8″ ; y 1 11 8–16″ ; o 1 5 16–24″ ; x 1 ✕ weiter
 Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: MULTI Sniper Rifle ≤ 5 + ARM, 2 Würfe · Pistol ≤ 9 + ARM
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Clara Mendes · 2 kurze oder 1 lange Aktion
+Unterzeile: Olívia Barros · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 4″ | 2 × Move: 4″ + 4″ | MOV 4-4
 Kachel: eye | Entdecken | Discover | blau | ≤15 | bis 8″ | WIP 12
-Kachel: shoot | MULTI Sniper Rifle | BS Attack | rot | ≤15 | 16–48″ · 2 Würfel | BS 12 | -
-Kachel: shoot | Pistol | BS Attack | rot | ≤15 | 0–8″ · 2 Würfel | BS 12 | waffe-pistole
-Kachel: cc | Nahkampf | CC Attack | orange | ≤13 | nur Base an Base | CC 13
+Kachel: shoot | MULTI Sniper Rifle | BS Attack | rot | ≤14 | 16–48″ · 1 Würfel | BS 11 | -
+Kachel: shoot | Pistol | BS Attack | rot | ≤14 | 0–8″ · 1 Würfel | BS 11 | waffe-pistole
+Kachel: cc | Nahkampf | CC Attack | orange | ≤12 | nur Base an Base | CC 12
 Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
 Kachel: reset | Reset | Reset | blau | ≤12 | gegen Hacker | WIP 12
 Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -
@@ -43,19 +43,19 @@ Unterzeile: Feind handelt · du wählst 1 · kostet nichts
 Schritte: Siehst du ihn? ; Wähle 1 ; Würfeln
 Kachel: idle | Nichts | Idle | grau | — | nicht auffallen | -
 Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
-Kachel: shoot | MULTI Sniper Rifle | BS Attack | rot | ≤15 | 16–48″ · 1 Würfel | BS 12 | -
-Kachel: shoot | Pistol | BS Attack | rot | ≤15 | 0–8″ · 1 Würfel | BS 12 | waffe-pistole
-Kachel: cc | Nahkampf | CC Attack | orange | ≤13 | nur Base an Base | CC 13
+Kachel: shoot | MULTI Sniper Rifle | BS Attack | rot | ≤14 | 16–48″ · 2 Würfel | BS 11 | -
+Kachel: shoot | Pistol | BS Attack | rot | ≤14 | 0–8″ · 2 Würfel | BS 11 | waffe-pistole
+Kachel: cc | Nahkampf | CC Attack | orange | ≤12 | nur Base an Base | CC 12
 Kachel: eye | Entdecken | Discover | blau | ≤15 | bis 8″ | WIP 12
 Kachel: reset | Reset | Reset | blau | ≤12 | gegen Hacker | WIP 12
-Kachel: shield | Getroffen | Saving Roll | blau | ≤8 | gegen Gewehr, Deckung 11 | ARM 1
+Kachel: shield | Getroffen | Saving Roll | blau | ≤7 | gegen Gewehr, Deckung 10 | ARM 0
 Band: Nicht vergessen
 Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Clara Mendes.
+1. Nimm **1 Befehl** und aktiviere Olívia Barros.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -68,18 +68,22 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 | Bewegen, Entdecken, Nichts | Schießen, Nahkampf, Ausweichen, Reset |
 | **oder 1 lange Aktion** | Springen, Klettern, Vorsichtig bewegen |
 
+**Irregulär:** Der Befehl von Olívia Barros gehört nur Olívia Barros.
+
 ## Ich bin dran | Laufen | Move | move | grün | 4″ | kurz · kein Wurf | Ich will wohin | MOV:4-4 | KURZ | -
 
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Clara Mendes ans Ziel.
+3. Stell Olívia Barros ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
 | 1 × Bewegen | bis 4″ |
 | 2 × Bewegen | bis 4″ + 4″ |
 | 1 × Bewegen, liegend | bis 2″ |
+
+In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 
 ## Ich bin dran | Hindernis | Move / Jump / Climb | jump | grün | ? | erst die Höhe prüfen | Da ist etwas im Weg | - | - | -
 
@@ -97,7 +101,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Clara Mendes bleibt stehen.
+- Passt die Weite nicht: Olívia Barros bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -115,40 +119,41 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | Vorsichtig bewegen | Cautious Movement | move | blau | 4″ | lang · keine Reaktion | Ich will ungesehen weiter | MOV:4-4 | LANG | -
 
 ### Darf ich?
-- **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker und ihrer Kontrollzone (8″).
+- **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker.
 - Du bist nicht markiert (Targeted).
 
+**Stealth:** Kontrollzonen und Hackbereiche der Feinde stören nicht.
 
 ### Wirkung
 Bis 4″ bewegen, und **niemand darf reagieren**.
 
-## Ich bin dran | Schießen: MULTI Sniper Rifle | BS Attack | shoot | rot | ≤15 | 2 Würfel | Ich will mit MULTI Sniper Rifle schießen | BS:12 | KURZ | -
+## Ich bin dran | Schießen: MULTI Sniper Rifle | BS Attack | shoot | rot | ≤14 | 1 Würfel | Ich will mit MULTI Sniper Rifle schießen | BS:11 | KURZ | -
 
 ### Darf ich?
-- Clara Mendes **sieht** das Ziel und ist nicht im Nahkampf.
+- Olívia Barros **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–8″ | **9** | 6 |
-| 8–16″ | **12** | 9 |
-| 16–48″ | **15** | 12 |
-| 48–96″ | **9** | 6 |
+| 0–8″ | **8** | 5 |
+| 8–16″ | **11** | 8 |
+| 16–48″ | **14** | 11 |
+| 48–96″ | **8** | 5 |
 
 ### Nach dem Treffer
 - Je Treffer rettet das Ziel: W20 **≤ 5 + ARM, 2 Würfe**, in Deckung +3.
 
-## Ich bin dran | Schießen: Pistol | BS Attack | shoot | rot | ≤15 | 2 Würfel | Ich will mit Pistol schießen | BS:12 | KURZ | waffe-pistole
+## Ich bin dran | Schießen: Pistol | BS Attack | shoot | rot | ≤14 | 1 Würfel | Ich will mit Pistol schießen | BS:11 | KURZ | waffe-pistole
 
 ### Darf ich?
-- Clara Mendes **sieht** das Ziel und ist nicht im Nahkampf.
+- Olívia Barros **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–8″ | **15** | 12 |
-| 8–16″ | **12** | 9 |
-| 16–24″ | **6** | 3 |
+| 0–8″ | **14** | 11 |
+| 8–16″ | **11** | 8 |
+| 16–24″ | **5** | 2 |
 
 ### Nach dem Treffer
 - Je Treffer rettet das Ziel: W20 **≤ 9 + ARM**, in Deckung +3.
@@ -162,11 +167,11 @@ Bis 4″ bewegen, und **niemand darf reagieren**.
 | 32–48″ | **9** | **6** |
 | 48–96″ | **6** | **3** |
 
-## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤13 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:13 | KURZ | -
+## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤12 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:12 | KURZ | -
 
 ### So geht's
 1. Die Bases **berühren** sich.
-2. W20 ≤ **13** ist ein Treffer.
+2. W20 ≤ **12** ist ein Treffer.
 3. Das Ziel rettet: W20 **≤ 8 + ARM** (CC Weapon).
 
 ## Ich bin dran | Hinlegen und Deckung | Prone / Partial Cover | shield | blau | −3 | für den Schützen | Ich will mich schützen | - | - | -
@@ -184,7 +189,7 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 | Lage | Was geht |
 |---|---|
-| Clara Mendes **sieht** ihn | alles auf der Reaktionskarte |
+| Olívia Barros **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 
@@ -225,10 +230,10 @@ Niemand hält dagegen: **gleich oder kleiner** als deine Zahl = Erfolg.
 ### Kritisch
 Genau deine Zahl: schlägt jeden normalen Wurf. Haben beide einen Kritischen, scheitern beide.
 
-## Mir passiert etwas | Getroffen | Saving Roll | shield | rot | ≤8 | Rettungswurf gegen ein Gewehr | Ich werde getroffen | ARM:1 | - | -
+## Mir passiert etwas | Getroffen | Saving Roll | shield | rot | ≤7 | Rettungswurf gegen ein Gewehr | Ich werde getroffen | ARM:0 | - | -
 
 ### Retten: 1 W20 je Treffer
-Zahl = **Stärke der feindlichen Waffe + ARM 1** (oder BTS 0, wenn die Waffe das verlangt). In Deckung +3.
+Zahl = **Stärke der feindlichen Waffe + ARM 0** (oder BTS 0, wenn die Waffe das verlangt). In Deckung +3.
 
 ### Aushalten
 | Wunden | Zustand |
@@ -252,7 +257,68 @@ WIP-Wurf ≤ **12**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** s
 | 2. | sonst bis 2″ in Deckung |
 | 3. | sonst hinlegen |
 
+## Ich bin dran | Fireteam bilden | Fireteam | move | orange | 3 | Figuren höchstens | Mit wem gehe ich als Team? | - | - | -
+
+**PanOceania Fireteams II** (Duo (2), Haris (3)): Bolt, Blade, Orc, Helot Militiaman, Bulleteer, Nisse, Patsy Garnett, Joan Of Arc, Joan Of Arc V2.
+
+### So geht's
+- Beim Aufstellen einen **Anführer** markieren. Später kostet ein neues Team 1 Command-Token.
+- **1 regulärer Befehl** aktiviert das ganze Team.
+- Alle bleiben in der Kontrollzone (8″) des Anführers.
+- Bewegen, Ausweichen und Reset machen alle. Alles andere macht nur der Anführer.
+
+## Ich bin dran | Fireteam Boni | Fireteam Bonuses | shield | orange | + | gelten zusammen | Was bringt mir das Team? | - | - | -
+
+| Stufe | Dafür nötig | Bonus für alle |
+|---|---|---|
+| 1 | verschiedene Einheiten | ein Befehl für alle |
+| 2 | 2 aus derselben Einheit | Schießen: 1 Würfel mehr, 1 streichen |
+| 3 | 3 aus derselben Einheit | +3 Entdecken, +1 Ausweichen |
+
+### Das Team endet oder du fliegst raus
+- Anführer bewusstlos, tot oder abgeschnitten: Team aufgelöst.
+- Du bist weiter als 8″ vom Anführer weg.
+- Du gehst in Unterdrückungsfeuer oder wirst zum Marker.
+- Du sagst eine andere Reaktion an als das Team.
+
+Zurück kannst du am Ende der nächsten Statusphase, wenn du wieder nah genug bist.
+
+## Ich bin dran | Tarnung | Camouflage | eye | grün | ? | Marker statt Figur | Ich will getarnt sein | - | - | -
+
+- Beim Aufstellen legst du statt der Figur einen **Tarnmarker** (einmal im Spiel).
+- Wer dich angreifen will, muss dich erst **entdecken**.
+- Gegen den Marker gehen nur Entdecken, Ausweichen, Warnen und Reset.
+- Später erneut tarnen: lange Aktion, und kein Feind darf dich sehen.
+- Als Marker gehörst du zu keinem Fireteam.
+
+## Ich bin dran | Neurocinetics | Neurocinetics | shoot | rot | 1 | Würfel in meinem Zug | Wie viele Würfel habe ich? | - | - | -
+
+- In deinem Zug schießt du immer nur mit **1 Würfel**.
+- Beim Reagieren nutzt du die **volle** Salve gegen ein Ziel.
+
+## Ich bin dran | Überraschung | Surprise Attack | eye | rot | −3 | für das Ziel | Ich greife aus der Tarnung an | - | - | -
+
+Greifst du **als Marker** oder aus dem Versteck an (Schuss, Nahkampf oder Hack), hat das Ziel zusätzlich **−3**. Nur in deinem Zug.
+
+## Ich bin dran | Schleichen | Stealth | move | grün | ✓ | nur in deinem Zug | Ich will unbemerkt näher | - | - | -
+
+- Bei Bewegen oder Nichts reagiert nur, wer dich **sieht**.
+- Vorsichtig bewegen geht auch in feindlichen Kontrollzonen und Hackbereichen.
+- Nicht gegen Sixth Sense, Combat Instinct oder Minen. Nicht, wenn du markiert bist.
+
+## Mir passiert etwas | Immunität | Immunity | shield | grün | ✓ | Shock | Wirkt die Spezialmunition? | - | - | -
+
+Gegen **Shock** gilt: Der Treffer zählt wie normale Munition, ohne Sonderwirkung. Bei einem Kritischen machst du den Zusatzwurf trotzdem. Nicht gegen Hackerangriffe.
+
 ## Mir passiert etwas | Was kann ich noch? | Skills | idle | blau | + | steht so in der Army | Habe ich Besonderes? | - | - | -
+
+### Fähigkeiten
+- Immunity (Shock)
+- Neurocinetics
+- Terrain (Aquatic)
+- Stealth
+- Surprise Attack (-3)
+- Camouflage (1 Use)
 
 ### Weitere Waffen
 - CC Weapon

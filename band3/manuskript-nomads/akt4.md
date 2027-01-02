@@ -10,7 +10,7 @@ Wie man liest und würfelt, steht am Anfang von Akt 1.
 
 Lucia Ferrer hörte das Audit-Team, bevor sie es sah: vier Paar Stiefel, die nicht zum Schiff gehörten, und ein Scanner, der an jeder Wand kurz piepte, als müsse er sich entschuldigen. Die *La Vuelta* wurde leiser, wie sie es immer wurde, wenn Fremde mit Berechtigungen durch ihre Gänge gingen. In der Messe roch es nach Elenas Suppe. Darunter lag der Geruch von nasser Wolle und Angst, und Lucia dachte an Nina, die oben in der Werkstatt die Kleinen zählte, statt sich zu verstecken. Ihre Tochter hatte Haltung gelernt, wo andere Kinder Weglaufen lernten. Ob das ein Verdienst war, wusste Lucia nicht.
 
-Solana hatte die Namen über Bordfunk vorgelesen, damit niemand die Fremden als Uniformen behandeln konnte: Jonas Reber, Sicherheit, jung, eine Hand nie weit vom Funkgerät. Piotr Lan, Techniker, Handschuhe an, Handschuhe aus. S. Marek, Scharfschütze, schon auf dem Wartungssteg gegenüber Ruth. Und die Juristin mit der Mappe, die jeden Raum betrat, als müsse er erst eine Akte werden, bevor er existieren durfte. Dmitri Kholod saß in der Messe an einem Teller, den Elena ihm hingestellt hatte und den er nicht anrührte. Seine Stimme kam aus den Lautsprechern, sobald er das ganze Schiff meinte.
+Solana hatte die Namen über Bordfunk vorgelesen, damit niemand die Fremden als Uniformen behandeln konnte: Florian Reber, Sicherheit, jung, eine Hand nie weit vom Funkgerät. Piotr Lan, Techniker, Handschuhe an, Handschuhe aus. S. Marek, Scharfschütze, schon auf dem Wartungssteg gegenüber Ruth. Und die Juristin mit der Mappe, die jeden Raum betrat, als müsse er erst eine Akte werden, bevor er existieren durfte. Dmitri Kholod saß in der Messe an einem Teller, den Elena ihm hingestellt hatte und den er nicht anrührte. Seine Stimme kam aus den Lautsprechern, sobald er das ganze Schiff meinte.
 
 Anselm Vogt saß in der Nische vor der Kapelle, wo der Korridor sich verengte, bevor er zum Datenkern abbog. Er saß nicht wie ein Soldat. Er saß wie ein Mann, der in einer Kirche auf ein Urteil wartete, das er sich selbst gesprochen hatte.
 
@@ -24,7 +24,7 @@ Dann Kholod, höflich wie ein Bankauszug: „Frau Ferrer. Herr Rehn. Das Audit b
 
 **[1]** Tobias setzt sich zu Anselm in die Nische und wartet mit ihm, statt zu drängen. [Befehl Tobias +1; Beziehung: Anselm] → 170
 **[2]** Miriam und Céleste in der Kapelle zuhören, bevor sie sich zerreißen. [Vorschrift/Information: Seele der Liste; Herz: Reverendinnen] → 171
-**[3]** Rafael den Zugriff am Terminal planen lassen, Denis mit Papier daneben. [Vorschrift/Information: Schlösser; Zeit −1] → 172
+**[3]** Joaquín den Zugriff am Terminal planen lassen, Denis mit Papier daneben. [Vorschrift/Information: Schlösser; Zeit −1] → 172
 **[4]** Elena die Messe räumen und die Kinder in Sicherheit bringen lassen. [Herz: Elena; Ruf Besatzung: +1] → 173
 **[5]** Ruth und Ilya auf den Stegen Stellung beziehen lassen, ohne ein Ziel zu haben. [Befehl Lucia +1; Ruf Besatzung: +1] → 174
 
@@ -38,7 +38,7 @@ Tobias Rehn setzte sich neben Anselm in die Nische. Nicht hinter ihn, wo ein Leu
 
 „Und wenn Kholods Leute kommen?“
 
-„Dann sind es Leute.“ Ein schmales Lächeln, das nicht bis zu den Augen reichte. „Jonas Reber hat einen Namensstreifen und eine Hand, die zittert. Piotr Lan zieht Handschuhe an und aus, wenn er nervös ist. Die Juristin dreht einen Ring. Marek oben hat noch kein Wort gesagt. Das hilft. Nicht genug. Aber es hilft.“
+„Dann sind es Leute.“ Ein schmales Lächeln, das nicht bis zu den Augen reichte. „Florian Reber hat einen Namensstreifen und eine Hand, die zittert. Piotr Lan zieht Handschuhe an und aus, wenn er nervös ist. Die Juristin dreht einen Ring. Marek oben hat noch kein Wort gesagt. Das hilft. Nicht genug. Aber es hilft.“
 
 Aus der Messe kam Kinderlachen, zu laut, wie Kinder lachen, wenn Erwachsene ihnen versichert haben, es sei alles in Ordnung. Lina Park führte zwei von ihnen an der Hand vorbei, Richtung Kapelle. Ein Junge mit Zahnlücke winkte Anselm zu, ernsthaft, wie man einem Pfarrer winkt.
 
@@ -48,7 +48,7 @@ Anselm winkte zurück. Mit der Hand, die nicht am Abzug lag.
 
 „Und wenn einer schießt, der winkt?“
 
-„Dann habe ich zu lange gewartet.“ Anselms Gesicht wurde alt. Tobias wusste von Pavel Orlov, dessen Name in keiner Akte stand, die Anselm je öffnen würde, und von Mila, die lebte und deren Vater nicht. Er fragte nicht. Manche Beichten brauchten keinen Priester, nur einen Zeugen, der sitzen blieb.
+„Dann habe ich zu lange gewartet.“ Anselms Gesicht wurde alt. Tobias wusste von Fjodor Lenkov, dessen Name in keiner Akte stand, die Anselm je öffnen würde, und von Mila, die lebte und deren Vater nicht. Er fragte nicht. Manche Beichten brauchten keinen Priester, nur einen Zeugen, der sitzen blieb.
 
 „Mario hat mir den Abbruch gegeben“, sagte Tobias nach einer Weile. „Dir hat er einen Korridor gegeben. Ich weiß nicht, wem von uns er weniger getraut hat.“
 
@@ -84,11 +84,11 @@ Miriam legte Verbände in Reihen auf die Bank, Schmerzmittel daneben, Wasser, De
 
 ## 172
 
-Rafael Ibáñez saß vor einem Terminal, das nicht ihm gehörte, in einem Raum, der offiziell eine Abstellkammer war und inoffiziell alles enthielt, was das Schiff am Leben hielt. Denis Adeyemi stand hinter ihm, Papierbuch offen, Bleistift bereit. Rafael mochte den Mann widerwillig. Wer Schulden mit Bleistift führte, konnte sie wenigstens nicht per Knopfdruck verkaufen.
+Joaquín Ibáñez saß vor einem Terminal, das nicht ihm gehörte, in einem Raum, der offiziell eine Abstellkammer war und inoffiziell alles enthielt, was das Schiff am Leben hielt. Denis Adeyemi stand hinter ihm, Papierbuch offen, Bleistift bereit. Joaquín mochte den Mann widerwillig. Wer Schulden mit Bleistift führte, konnte sie wenigstens nicht per Knopfdruck verkaufen.
 
 „Erklär es mir wie einem Vater“, sagte Denis. „Langsam und ohne Stolz.“
 
-„Der **Datenkern** ist kein Computer. Er ist ein Tresor mit Gedächtnis.“ Rafaels Finger lagen still auf der Kante des Terminals, was bei ihm ein Zeichen von Angst war. „Schuldenakten. **Cube**-Akten — die Sicherungen der Persönlichkeiten, ohne die ein Mensch nach dem Tod nicht zurückkommt, sondern nur erinnert wird. Routen. Zahlungen. Tunguska will ihn versiegeln und verkaufen. ALEPH will ihn auditieren. Wir wollen ihn öffnen, bevor beides passiert.“
+„Der **Datenkern** ist kein Computer. Er ist ein Tresor mit Gedächtnis.“ Joaquíns Finger lagen still auf der Kante des Terminals, was bei ihm ein Zeichen von Angst war. „Schuldenakten. **Cube**-Akten — die Sicherungen der Persönlichkeiten, ohne die ein Mensch nach dem Tod nicht zurückkommt, sondern nur erinnert wird. Routen. Zahlungen. Tunguska will ihn versiegeln und verkaufen. ALEPH will ihn auditieren. Wir wollen ihn öffnen, bevor beides passiert.“
 
 „Und das Problem?“
 
@@ -96,11 +96,11 @@ Rafael Ibáñez saß vor einem Terminal, das nicht ihm gehörte, in einem Raum, 
 
 Denis schrieb: *Nicht rennen. Elena = Schlüssel.*
 
-„Drittens Alarm“, sagte Rafael. „Jeder Fehlversuch meldet uns an Kholod, an ALEPH, an O-12. Also vorbereitet zugreifen oder gar nicht. Vera lenkt im System ab, solange sie kann. Sie sagt, ich entschuldige mich zu viel und sage zu wenig.“
+„Drittens Alarm“, sagte Joaquín. „Jeder Fehlversuch meldet uns an Kholod, an ALEPH, an O-12. Also vorbereitet zugreifen oder gar nicht. Vera lenkt im System ab, solange sie kann. Sie sagt, ich entschuldige mich zu viel und sage zu wenig.“
 
 „Aisha sagt, Vorbereitung ist die halbe Ehe“, sagte Denis. „Die andere Hälfte ist Entschuldigung.“
 
-Rafael lachte kurz und überrascht. Dann wurde er ernst, auf die Art, die Vera an ihm kannte und die sonst niemand zu sehen bekam. „Mario hat mich bezahlt, weil ich schweigen kann. Schulden bei Tunguska, Zinsen wie eine zweite Miete. Vielleicht sollte ich heute einmal laut sein. Vor allen. Mit Zahlen.“
+Joaquín lachte kurz und überrascht. Dann wurde er ernst, auf die Art, die Vera an ihm kannte und die sonst niemand zu sehen bekam. „Mario hat mich bezahlt, weil ich schweigen kann. Schulden bei Tunguska, Zinsen wie eine zweite Miete. Vielleicht sollte ich heute einmal laut sein. Vor allen. Mit Zahlen.“
 
 „Dann sei laut in Zahlen“, sagte Denis und hielt den Bleistift bereit wie ein Mikrofon. „Ich schreibe mit. Papier vergisst nichts und verkauft nichts. Das ist mehr, als man von den meisten Systemen sagen kann.“
 
@@ -130,7 +130,7 @@ Elena zählte die Köpfe, die an ihr vorbeizogen, und merkte sich jeden. Nicht d
 
 Ruth Kaminski lag auf dem Wartungssteg über dem Andockkorridor, ihr MULTI Sniper-Gewehr neben sich wie ein alter Hund, der nicht mehr jagte, aber alles roch. Gruppe drei, allein auf der Liste. Mario hatte sie so gesetzt, und Ruth, Älteste an Bord, Witwe, hatte lange genug gelebt, um zu wissen, dass Alleinsein manchmal eine Position war und manchmal nur Einsamkeit mit besserem Namen.
 
-Durch ihr Glas sah sie den Korridor wie eine Bühne, auf der alle ihre Rollen kannten, nur das Stück nicht. Anselm in seiner Nische. Tobias neben ihm, was Ruth registrierte und für gut befand. Jonas Reber mit der Hand am Funkgerät. Die Juristin mit der Mappe. Piotr Lan, der seine Handschuhe an- und auszog. Und auf dem gegenüberliegenden Steg Marek, dessen Gewehr über den Korridor zeigte und dessen Gesicht Ruth sich merkte, wie sie sich alle Gesichter merkte: nicht als Ziel, als Mensch mit einer Narbe am Kinn.
+Durch ihr Glas sah sie den Korridor wie eine Bühne, auf der alle ihre Rollen kannten, nur das Stück nicht. Anselm in seiner Nische. Tobias neben ihm, was Ruth registrierte und für gut befand. Florian Reber mit der Hand am Funkgerät. Die Juristin mit der Mappe. Piotr Lan, der seine Handschuhe an- und auszog. Und auf dem gegenüberliegenden Steg Marek, dessen Gewehr über den Korridor zeigte und dessen Gesicht Ruth sich merkte, wie sie sich alle Gesichter merkte: nicht als Ziel, als Mensch mit einer Narbe am Kinn.
 
 Auf der anderen Seite bezog Ilya Sorokin Stellung, Grenzer, Ex-Mönch, Lucias Gruppe eins. Er sah zu ihr herüber und hob zwei Finger, kein Gruß, eine Frage: *Siehst du ihn auch?* Ruth hob einen Finger zurück: *Ich sehe ihn. Ich sehe alle. Das ist mein Fluch und meine Arbeit.*
 
@@ -150,7 +150,7 @@ Sie legte den Finger nicht an den Abzug. Sie legte ihn an die Seite des Gewehrs,
 
 Die zehn Minuten waren um, und Kholod hielt Wort, was ihn gefährlicher machte als die, die es nicht taten.
 
-„Die Messe wird geräumt“, sagte die Juristin in der Tür, Jonas Reber einen Schritt hinter ihr, Piotr Lan mit dem Scanner an der Wand. Mitte vierzig, müde Augen, ein Ring, den sie drehte, wenn sie nachdachte. „Die Kapelle wird versiegelt. Der Datenkern wird auditiert. Widerstand wird protokolliert.“
+„Die Messe wird geräumt“, sagte die Juristin in der Tür, Florian Reber einen Schritt hinter ihr, Piotr Lan mit dem Scanner an der Wand. Mitte vierzig, müde Augen, ein Ring, den sie drehte, wenn sie nachdachte. „Die Kapelle wird versiegelt. Der Datenkern wird auditiert. Widerstand wird protokolliert.“
 
 „Die Messe ist schon geräumt“, sagte Elena und stellte sich in die Tür ihrer Küche, Kelle in der Hand. „Die Kinder sind in Kapelle und Werkstatt. Wenn Sie versiegeln, versiegeln Sie Kinder. Schreiben Sie das in Ihr Protokoll. Mit Namen. Ich gebe sie Ihnen. Sibila. Noa. Nina. Alba.“
 
@@ -167,7 +167,7 @@ Sein Abbruch-Befehl lag ihm auf der Zunge wie ein Stein. Mario hatte ihn ihm geg
 Kholods Stimme aus den Lautsprechern: „Beginnen wir. Erste Schicht Versiegelung in sechzig Sekunden.“
 
 **[1]** Carmen die Kinder aus der Kapelle in die Werkstatt tragen lassen, trotz Knie. [Herz: Carmen/Alba] → 176
-**[2]** Rafael den ersten Zugriff versuchen lassen, jetzt, vorbereitet. [Vorschrift/Information: erstes Schloss; Alarmstufe +1 bei Fehlschlag] → 177
+**[2]** Joaquín den ersten Zugriff versuchen lassen, jetzt, vorbereitet. [Vorschrift/Information: erstes Schloss; Alarmstufe +1 bei Fehlschlag] → 177
 **[3]** Lucia vor die Juristin treten lassen, Herz gegen Mappe. [Befehl Lucia +1; Ruf Besatzung: +1] → 178
 **[4]** Tobias spricht den Abbruch laut aus, vor allen, und Lucia antwortet. [Befehl Tobias +1; Herz: Lucia/Tobias] → 179
 **[5]** Pablo will Held sein, Inés hält ihn am Ärmel fest. [Herz: Pablo/Inés; Befehl Tobias +1] → 180
@@ -192,15 +192,15 @@ Miriam kam mit dem Verbandskasten. „Wenn das Knie bricht, brichst du mit.“
 
 ## 177
 
-„Jetzt“, sagte Rafael, und seine Finger liefen über das Terminal, wie Vera durch Tarnung lief: ohne Spuren, ohne Geräusch, ohne die Erlaubnis abzuwarten, die er sich selbst nie gab.
+„Jetzt“, sagte Joaquín, und seine Finger liefen über das Terminal, wie Vera durch Tarnung lief: ohne Spuren, ohne Geräusch, ohne die Erlaubnis abzuwarten, die er sich selbst nie gab.
 
-Denis zählte laut mit, weil Papier Zählen liebte und Rafael Stille hasste, wenn sie nach Schuld klang. „Erstes Schloss. Berechtigung Lucia. Zweites Schloss. Berechtigung Tobias. Die beiden streiten sich gerade, aber ihre Schlüssel vertragen sich. Drittes Schloss —“
+Denis zählte laut mit, weil Papier Zählen liebte und Joaquín Stille hasste, wenn sie nach Schuld klang. „Erstes Schloss. Berechtigung Lucia. Zweites Schloss. Berechtigung Tobias. Die beiden streiten sich gerade, aber ihre Schlüssel vertragen sich. Drittes Schloss —“
 
-„Elena“, sagte Rafael. „Es ist Elena. Mario hat den dritten Schlüssel der Köchin gegeben. Natürlich. Wer die Suppe hat, hat das Schiff.“
+„Elena“, sagte Joaquín. „Es ist Elena. Mario hat den dritten Schlüssel der Köchin gegeben. Natürlich. Wer die Suppe hat, hat das Schiff.“
 
 „Kannst du ihn ersetzen?“
 
-„Ich kann ihn erraten, wie man ein Rezept errät. Mit Hunger und Fehlern.“ Er atmete durch. Vera hielt im System eine Ablenkung offen, eine falsche Meldung hier, eine gelöschte dort, und Rafael spürte ihre Anwesenheit in den Daten wie eine Hand auf seiner Schulter, die sie in Wirklichkeit nie lange liegen ließ. „Aber wenn ich fehle, meldet der Kern uns an Kholod, und die erste Schicht versiegelt sich über unseren Fingern. Also halt die Tür im Blick, Denis, und sag mir, wenn Piotr Lan mit seinem Scanner um die Ecke kommt.“
+„Ich kann ihn erraten, wie man ein Rezept errät. Mit Hunger und Fehlern.“ Er atmete durch. Vera hielt im System eine Ablenkung offen, eine falsche Meldung hier, eine gelöschte dort, und Joaquín spürte ihre Anwesenheit in den Daten wie eine Hand auf seiner Schulter, die sie in Wirklichkeit nie lange liegen ließ. „Aber wenn ich fehle, meldet der Kern uns an Kholod, und die erste Schicht versiegelt sich über unseren Fingern. Also halt die Tür im Blick, Denis, und sag mir, wenn Piotr Lan mit seinem Scanner um die Ecke kommt.“
 
 Er fluchte leise auf Spanisch, dann auf Russisch, dann in einer Sprache, die nur Hacker und Vera verstanden. Das Terminal wurde grün. Nicht ganz. Ein Streifen Grün wie ein Türspalt, durch den kalte Luft kam.
 
@@ -282,7 +282,7 @@ Pablo sah zur Kapelle, zu den Kindern hinter Glas, zu Lucia und Tobias, die jetz
 
 Der Korridor vor der Kapelle wurde zur Engstelle, und Engstellen entschieden nicht, wer recht hatte. Sie entschieden nur, wer zuerst auswich. Lucia stand an der Kapellentür und sah es kommen wie Wetter.
 
-Das Audit-Team rückte vor, langsam, professionell, Waffen nicht erhoben, aber bereit. Vorn Jonas Reber, Namensstreifen auf der Weste, an der ein Knopf fehlte — Lucia fiel es nur auf, weil Vera Knöpfe sammelte und sie seitdem überall sah. Hinter Jonas die Juristin, Piotr Lan mit dem Scanner an der Wand, oben Marek, dessen Gewehr über den Korridor zeigte. Anselm in seiner Nische hob den Kopf. Seine Neurokinetik summte leise, ein Ton wie ein Gebet mit Strom. Ruth atmete aus. Ilya tat dasselbe. Kinder hinter Glas, Erwachsene davor.
+Das Audit-Team rückte vor, langsam, professionell, Waffen nicht erhoben, aber bereit. Vorn Florian Reber, Namensstreifen auf der Weste, an der ein Knopf fehlte — Lucia fiel es nur auf, weil Vera Knöpfe sammelte und sie seitdem überall sah. Hinter Florian die Juristin, Piotr Lan mit dem Scanner an der Wand, oben Marek, dessen Gewehr über den Korridor zeigte. Anselm in seiner Nische hob den Kopf. Seine Neurokinetik summte leise, ein Ton wie ein Gebet mit Strom. Ruth atmete aus. Ilya tat dasselbe. Kinder hinter Glas, Erwachsene davor.
 
 „Erste Schicht versiegelt“, meldete Kholod. „Der Kern schließt sich. Wer ihn jetzt öffnet, braucht alle drei Schlüssel gleichzeitig. Das haben Sie nicht. Das hat niemand. Mario Quintana hat das so gebaut, damit niemand allein —“ Er brach ab, als hätte er zu viel gesagt.
 
@@ -292,7 +292,7 @@ Das Audit-Team rückte vor, langsam, professionell, Waffen nicht erhoben, aber b
 
 „Auf diesem Schiff ist das dasselbe.“
 
-Dann bewegte sich Jonas Reber zu schnell. Vielleicht stolperte er. Vielleicht griff er nach dem Funkgerät. Vielleicht war er jung und hatte Angst, und seine Hand tat, was Angst tut. Anselms Mk12 kam hoch, die Neurokinetik griff, und der Korridor wurde zu einer einzigen Linie zwischen Finger und Ziel. Lucia hörte Miriam in der Kapelle: „Anselm. Name. Sag den Namen.“
+Dann bewegte sich Florian Reber zu schnell. Vielleicht stolperte er. Vielleicht griff er nach dem Funkgerät. Vielleicht war er jung und hatte Angst, und seine Hand tat, was Angst tut. Anselms Mk12 kam hoch, die Neurokinetik griff, und der Korridor wurde zu einer einzigen Linie zwischen Finger und Ziel. Lucia hörte Miriam in der Kapelle: „Anselm. Name. Sag den Namen.“
 
 Und Anselm, der wartete, der verhandelte, der einmal zu schnell gewesen war, sagte: „Ich kenne ihn nicht.“
 
@@ -317,17 +317,17 @@ Eintrag nicht geschafft: Verl:Anselm,Arm; Schuld:offen
 
 ## 182
 
-„Jonas Reber!“ Ruths Stimme kam von oben, klar wie ein Schuss, der nicht tötete. „Steht auf seiner Weste, Anselm, wie bei der Ankunft vorgelesen. Jonas Reber. Mutter vermutlich. Frühstück vermutlich schlecht. Kein Ziel. Ein Jonas.“
+„Florian Reber!“ Ruths Stimme kam von oben, klar wie ein Schuss, der nicht tötete. „Steht auf seiner Weste, Anselm, wie bei der Ankunft vorgelesen. Florian Reber. Mutter vermutlich. Frühstück vermutlich schlecht. Kein Ziel. Ein Florian.“
 
 Durch ihr Glas sah Ruth Anselms Finger bleiben, wo er war. Sein ganzes System — Neurokinetik, Training, Bakunin, Sünde und Warten — hing an diesem einen Namen wie an einem Nagel. Sie hatte Männer durch dieses Glas sterben sehen und Männer leben lassen, und der Unterschied war selten die Waffe gewesen. Es war fast immer gewesen, ob jemand rechtzeitig einen Namen gesagt hatte.
 
-„Jonas Reber“, sagte Anselm laut. „Hände, wo ich sie sehen kann. Nicht, weil ich dich töten will. Weil ich es nicht will und mein Finger das noch lernen muss.“
+„Florian Reber“, sagte Anselm laut. „Hände, wo ich sie sehen kann. Nicht, weil ich dich töten will. Weil ich es nicht will und mein Finger das noch lernen muss.“
 
 Der junge Sicherheitsmann hob die Hände. „Ich wollte nur — mein Funkgerät — ich habe eine Tochter, sie heißt —“
 
 „Sag ihren Namen nicht mir. Sag ihn dir selbst. Und dann geh einen Schritt zurück. Langsam. Wie ein Mann, der nach Hause will.“
 
-Jonas ging zurück. Die anderen auch, einen Schritt, dann noch einen. Die Juristin atmete aus, als hätte sie die ganze Zeit die Luft angehalten.
+Florian ging zurück. Die anderen auch, einen Schritt, dann noch einen. Die Juristin atmete aus, als hätte sie die ganze Zeit die Luft angehalten.
 
 **[Weiter → 187]**
 
@@ -343,7 +343,7 @@ Kholods Stimme aus dem Lautsprecher, kühler als zuvor: „Frau Arnaud, Sie sind
 
 Miriam stand in der Kapellentür. „Céleste. Komm zurück. Du bist kein Schild, und ich habe keine Lust, dich zu beerdigen.“
 
-„Siehst du“, sagte Céleste zu Jonas Reber, dessen Waffe noch halb erhoben war. „Sie liebt mich. Auf ihre Art. Mit Beleidigungen. Das ist Bakunin. Wir beten und fluchen im selben Satz, weil Gott beides versteht.“
+„Siehst du“, sagte Céleste zu Florian Reber, dessen Waffe noch halb erhoben war. „Sie liebt mich. Auf ihre Art. Mit Beleidigungen. Das ist Bakunin. Wir beten und fluchen im selben Satz, weil Gott beides versteht.“
 
 **[Weiter → 187]**
 
@@ -353,9 +353,9 @@ Miriam stand in der Kapellentür. „Céleste. Komm zurück. Du bist kein Schild
 
 „Bruno“, sagte Lucia warnend.
 
-„Lucia. Ex-Frau. Leutnantin. Liebe meines Lebens, die mich nicht mehr liebt, was ich respektiere und jeden Tag neu verliere.“ Er sah die Sicherheitsleute an. „Ich bin Bruno Salas, Alguacil, guter Schütze, schlechter Verlierer. Ich will Versöhnung, sie will sie nicht, oder doch, das ist unser privater Krieg. Euer Krieg ist hier fehl am Platz. Ihr wollt Akten. Wir wollen Kinder. Beides passt nicht in denselben Korridor, also machen wir Platz: Ihr einen Schritt zurück, wir einen Schritt zur Seite, die Juristin schreibt auf, dass niemand geschossen hat, und Kholod bekommt eine Rechnung ohne Leichen. Leichen sind teuer, Jonas. Meine Tochter Nina ist elf und steht hinter dieser Tür. Frag mich, was ein Vater wert ist, der nach Hause kommt.“
+„Lucia. Ex-Frau. Leutnantin. Liebe meines Lebens, die mich nicht mehr liebt, was ich respektiere und jeden Tag neu verliere.“ Er sah die Sicherheitsleute an. „Ich bin Bruno Salas, Alguacil, guter Schütze, schlechter Verlierer. Ich will Versöhnung, sie will sie nicht, oder doch, das ist unser privater Krieg. Euer Krieg ist hier fehl am Platz. Ihr wollt Akten. Wir wollen Kinder. Beides passt nicht in denselben Korridor, also machen wir Platz: Ihr einen Schritt zurück, wir einen Schritt zur Seite, die Juristin schreibt auf, dass niemand geschossen hat, und Kholod bekommt eine Rechnung ohne Leichen. Leichen sind teuer, Florian. Meine Tochter Nina ist elf und steht hinter dieser Tür. Frag mich, was ein Vater wert ist, der nach Hause kommt.“
 
-Jonas sah zu Boden. Die Juristin schrieb tatsächlich etwas auf. Lucia sah Bruno an, und in ihrem Gesicht war Wut und etwas Älteres, das sie nicht zeigen wollte und das er trotzdem sah, weil er es seit Jahren sah.
+Florian sah zu Boden. Die Juristin schrieb tatsächlich etwas auf. Lucia sah Bruno an, und in ihrem Gesicht war Wut und etwas Älteres, das sie nicht zeigen wollte und das er trotzdem sah, weil er es seit Jahren sah.
 
 „Bleib in der Nähe“, sagte sie. „Aber rede weniger über Liebe und mehr über Abstände. Einen Schritt, Bruno. Für alle.“
 
@@ -369,11 +369,11 @@ Vera Antonova war schon im Korridor, bevor jemand sie sah. Das war ihr Beruf und
 
 Ihr **E/Mauler** war kein Gewehr. Er warf elektromagnetische Ladungen, um Waffen, Rüstungen und Systeme zu stoppen, statt Körper zu öffnen. Vera liebte ihn, wie manche Leute ein Messer liebten, das nur Brot schnitt: Er bewies, dass man eingreifen konnte, ohne zu töten.
 
-„Rafael“, flüsterte sie in den Kanal, „wenn ich das werfe, fallen ihre Waffen aus. Und meine Tarnung auch. Und vielleicht dein Terminal. Halt dich fest und zähl mit, wie Denis auf Papier.“
+„Joaquín“, flüsterte sie in den Kanal, „wenn ich das werfe, fallen ihre Waffen aus. Und meine Tarnung auch. Und vielleicht dein Terminal. Halt dich fest und zähl mit, wie Denis auf Papier.“
 
-„Vera“, sagte Rafael, „du hast Angst vor Nähe. Das hier ist Nähe. Vier bewaffnete Leute und ein Jonas.“
+„Vera“, sagte Joaquín, „du hast Angst vor Nähe. Das hier ist Nähe. Vier bewaffnete Leute und ein Florian.“
 
-„Ich sammle Knöpfe, Rafael. An Jonas' Weste fehlt einer; er lag im Korridor, ich habe ihn aufgehoben. Wenn Jonas stirbt, behalte ich ihn nicht. Ich will keine Knöpfe von Toten mehr.“
+„Ich sammle Knöpfe, Joaquín. An Florians Weste fehlt einer; er lag im Korridor, ich habe ihn aufgehoben. Wenn Florian stirbt, behalte ich ihn nicht. Ich will keine Knöpfe von Toten mehr.“
 
 Sie warf. Der E/Mauler entlud sich mit einem Knistern. Zwei Waffen klickten tot. Anselms Neurokinetik flackerte, und für einen Moment war sein Warten nur noch Warten, ohne System — nur ein Mann mit einem Finger und einem Gewissen. Er schoss nicht.
 
@@ -381,7 +381,7 @@ Sie warf. Der E/Mauler entlud sich mit einem Knistern. Zwei Waffen klickten tot.
 
 „Protokollieren Sie auch“, sagte Vera und wurde sichtbar, mitten im Korridor, Hände oben, den Knopf in der Faust, „dass niemand gestorben ist. Das ist auch eine Tatsache. Schreiben Sie sie groß.“
 
-Sichtbar zu bleiben kostete sie mehr als das Werfen. Sie blieb es trotzdem, und Rafael am anderen Ende des Kanals sagte nichts, was bei ihm ein Liebesgeständnis war.
+Sichtbar zu bleiben kostete sie mehr als das Werfen. Sie blieb es trotzdem, und Joaquín am anderen Ende des Kanals sagte nichts, was bei ihm ein Liebesgeständnis war.
 
 **[Weiter → 187]**
 
@@ -389,13 +389,13 @@ Sichtbar zu bleiben kostete sie mehr als das Werfen. Sie blieb es trotzdem, und 
 
 Inés Duarte lief zwischen Kapelle und der Kabine ihrer Mutter, wie sie seit Tagen lief, und hörte Kholods Stimme aus den Lautsprechern, während sie lief. Er saß in der Messe an Elenas Teller und einem Tee, der kalt wurde, und man hörte ihm an, dass er rechnete. Leute, die rechneten, klangen immer gleich, fand Inés. Wie Türen, die sich langsam schlossen.
 
-„Jonas Reber senkt die Waffe“, meldete die Juristin über den kurzen Kanal, den das ganze Schiff mithören konnte, weil Piotr Lan irgendetwas falsch geschaltet hatte oder richtig. „Die Reverendinnen stehen vor Kindern. Die Köchin hat einen Schlüssel. Leutnantin und Leutnant entscheiden zusammen. Herr Kholod, das ist kein Audit mehr. Das ist eine Familie mit Waffen.“
+„Florian Reber senkt die Waffe“, meldete die Juristin über den kurzen Kanal, den das ganze Schiff mithören konnte, weil Piotr Lan irgendetwas falsch geschaltet hatte oder richtig. „Die Reverendinnen stehen vor Kindern. Die Köchin hat einen Schlüssel. Leutnantin und Leutnant entscheiden zusammen. Herr Kholod, das ist kein Audit mehr. Das ist eine Familie mit Waffen.“
 
 Stille im Lautsprecher. Dann Kholod, leise: „Familien sind die teuersten Akten.“
 
 Inés blieb vor der Kabinentür stehen, die Hand am Rahmen. Drinnen schlief ihre Mutter oder tat so. Sie vergaß Namen, neuerdings auch den ihrer Tochter, und Inés hatte aufgehört, sie zu korrigieren. Namen kamen und gingen. Hände blieben.
 
-„Weiter auditieren“, sagte Kholod, lauter jetzt, für Jonas, Piotr, Marek und die Juristin. „Aber keine Schüsse. Wer schießt, zahlt. Das gilt auch für uns. Marek, Finger vom Abzug, bis ich es anders sage.“
+„Weiter auditieren“, sagte Kholod, lauter jetzt, für Florian, Piotr, Marek und die Juristin. „Aber keine Schüsse. Wer schießt, zahlt. Das gilt auch für uns. Marek, Finger vom Abzug, bis ich es anders sage.“
 
 **[Weiter → 187]**
 
@@ -405,11 +405,11 @@ Sie standen vor der Tür zum Datenkern, und die Tür war unscheinbar, wie alle w
 
 „Mario“, sagte Elena und berührte das Schild. „Schulden und Cubes zwischen Reis und Öl. Tunguska hätte zuerst die Suppe gefunden.“
 
-„Drei Schlüssel gleichzeitig“, sagte Rafael. „Lucia, Tobias, Elena. Fehlt einer, versiegelt sich alles, und Kholod bekommt den Kern als geschlossene Rechnung. Sind alle da, öffnen wir vor Zeugen. Seine zweite Schicht kommt in vier Minuten.“
+„Drei Schlüssel gleichzeitig“, sagte Joaquín. „Lucia, Tobias, Elena. Fehlt einer, versiegelt sich alles, und Kholod bekommt den Kern als geschlossene Rechnung. Sind alle da, öffnen wir vor Zeugen. Seine zweite Schicht kommt in vier Minuten.“
 
-„Was steht in dem Kern, Rafael?“, fragte Mara. „Sag es laut. Alle sollen es hören, bevor wir ihn öffnen.“
+„Was steht in dem Kern, Joaquín?“, fragte Mara. „Sag es laut. Alle sollen es hören, bevor wir ihn öffnen.“
 
-Rafael sah nicht auf. „Schuldenakten von Nomadenfamilien. Cube-Akten. Routen, die Mario verkauft hat. Zahlungen an vierzehn Leute. Noas Akte. Und —“ Er schluckte. „Und eine Akte mit deinem Namen, Mara Voss. PanO hat dich nicht nur geschickt. PanO hat dich auch abgelegt.“
+Joaquín sah nicht auf. „Schuldenakten von Nomadenfamilien. Cube-Akten. Routen, die Mario verkauft hat. Zahlungen an vierzehn Leute. Noas Akte. Und —“ Er schluckte. „Und eine Akte mit deinem Namen, Mara Voss. PanO hat dich nicht nur geschickt. PanO hat dich auch abgelegt.“
 
 Stille im Korridor. Lina griff Maras Arm. Denis schrieb nichts. Tobias sah Mara an und sah nur, dass sie stehen blieb. Was in ihr vorging, gehörte ihr. Er kannte das. Er trug selbst genug, das niemand von außen lesen sollte.
 
@@ -420,14 +420,14 @@ Stille im Korridor. Lina griff Maras Arm. Denis schrieb nichts. Tobias sah Mara 
 „Öffnen“, sagte Elena, „und danach essen wir. Wer Akten liest, braucht Suppe. Das ist ein Gesetz.“
 
 **[1]** Alle drei Schlüssel gleichzeitig einsetzen, Hand an Hand am Schloss. [Befehl beide +1; Herz: Elena] → 188
-**[2]** Rafael und Vera täuschen zuerst das System, sichtbar und laut. [Herz: Rafael/Vera; Vorschrift/Information: Ablenkung] → 189
+**[2]** Joaquín und Vera täuschen zuerst das System, sichtbar und laut. [Herz: Joaquín/Vera; Vorschrift/Information: Ablenkung] → 189
 **[3]** Denis stellt seine Papierwahrheit gegen das System, Lucia hört zu. [Vorschrift/Information: Mario; Preis/Schulden: offen] → 190
 **[4]** Pablo begleitet Lina, Yara und Noa aus der Kapelle, damit die Akte ein Gesicht hat. [Herz: Pablo; Ruf Besatzung: +1] → 191
 **[5]** Miriam und Céleste streiten in der Kapelle ein letztes Mal um die Seele der Liste. [Herz: Reverendinnen; Vorschrift/Information: Seele] → 192
 
 ## 188
 
-„Auf drei“, sagte Rafael. „Nicht auf mein Drei. Auf eures. Ihr seid die Schlüssel, ich bin nur der Mann, der zu viel sieht und heute einmal genug sagt.“
+„Auf drei“, sagte Joaquín. „Nicht auf mein Drei. Auf eures. Ihr seid die Schlüssel, ich bin nur der Mann, der zu viel sieht und heute einmal genug sagt.“
 
 Lucia legte die Hand auf das Schloss. Tobias legte seine daneben. Elena legte ihre Hand auf beide, warm und rau, mit Schwielen vom Topf und einem Verband am Daumen, den sie sich am Morgen selbst geklebt hatte.
 
@@ -439,7 +439,7 @@ Lucia legte die Hand auf das Schloss. Tobias legte seine daneben. Elena legte ih
 
 Etwas klickte, tief im Metall, wie ein Schloss, das sich an Hände erinnerte. Das Terminal wurde grün, dann gelb, dann grün, tiefer, wie Wasser, in dem man stehen konnte. Elena spürte Lucias Puls unter ihrer Handfläche und Tobias' Zittern, das er versteckte, indem er sich nicht bewegte. Zwei Leutnants, die einander nicht besiegt hatten. Ihr Mann hatte das so gebaut, und sie hasste ihn dafür und liebte ihn dafür, in derselben Sekunde, wie seit zwanzig Jahren.
 
-„Zweites Schloss offen“, flüsterte Rafael. „Drittes — es liest Elena. Es liest ihr Rezept. Mario, du sentimentaler Verbrecher. Das Schlüsselwort ist ein Rezept für Suppe, die man kocht, wenn jemand gestorben ist und die Lebenden trotzdem essen müssen.“
+„Zweites Schloss offen“, flüsterte Joaquín. „Drittes — es liest Elena. Es liest ihr Rezept. Mario, du sentimentaler Verbrecher. Das Schlüsselwort ist ein Rezept für Suppe, die man kocht, wenn jemand gestorben ist und die Lebenden trotzdem essen müssen.“
 
 Elena lachte und weinte gleichzeitig. „Er hat es behalten. Der Idiot hat mein Trauer-Suppenrezept als Passwort benutzt.“
 
@@ -449,17 +449,17 @@ Die Tür zum Datenkern öffnete sich einen Spalt. Kalte Luft strömte heraus. Da
 
 ## 189
 
-Vera Antonova stand hinter Rafael, sichtbar jetzt, was für sie schlimmer war als jede Waffe. Sichtbar bedeutete: Jemand konnte sie sehen, sich an sie erinnern, sie vermissen, wenn sie ging. Sie sammelte Knöpfe, weil Knöpfe nicht vermissten.
+Vera Antonova stand hinter Joaquín, sichtbar jetzt, was für sie schlimmer war als jede Waffe. Sichtbar bedeutete: Jemand konnte sie sehen, sich an sie erinnern, sie vermissen, wenn sie ging. Sie sammelte Knöpfe, weil Knöpfe nicht vermissten.
 
 „Du musst das System täuschen“, sagte sie. „Ich täusche Menschen. Das ist fast dasselbe, nur mit mehr Schuld.“
 
-„Vera“, sagte Rafael, ohne aufzusehen, „ich bin in dich verliebt. Das sage ich jetzt, weil gleich ein Alarm losgehen könnte und ich nicht will, dass mein letzter Satz eine Zahl war.“
+„Vera“, sagte Joaquín, ohne aufzusehen, „ich bin in dich verliebt. Das sage ich jetzt, weil gleich ein Alarm losgehen könnte und ich nicht will, dass mein letzter Satz eine Zahl war.“
 
 Stille am Terminal. Denis schrieb nichts, aus Respekt, was Vera ihm hoch anrechnete.
 
-Sie berührte Rafaels Schulter. Kurz. „Ich habe Angst vor Nähe, Rafael. Nicht vor dir. Wenn wir das überleben, trinken wir Kaffee. Echten. In der Messe. Vor Leuten. Das ist für mich ein Einsatz ohne Tarnung.“
+Sie berührte Joaquíns Schulter. Kurz. „Ich habe Angst vor Nähe, Joaquín. Nicht vor dir. Wenn wir das überleben, trinken wir Kaffee. Echten. In der Messe. Vor Leuten. Das ist für mich ein Einsatz ohne Tarnung.“
 
-Seine Finger wurden ruhiger. Er täuschte das Audit mit ihrer Hilfe: ein falscher Techniker hier, eine gelöschte Meldung dort. Vera hielt den Knopf bereit, den sie von Marios alter Uniform gesammelt hatte — nicht Jonas' Knopf, der blieb in ihrer Tasche, bis sie ihn zurückgeben konnte. Sie steckte Marios Knopf in den Leser, und der Kern erkannte ihn, wie ein Hund einen Geruch erkennt.
+Seine Finger wurden ruhiger. Er täuschte das Audit mit ihrer Hilfe: ein falscher Techniker hier, eine gelöschte Meldung dort. Vera hielt den Knopf bereit, den sie von Marios alter Uniform gesammelt hatte — nicht Florians Knopf, der blieb in ihrer Tasche, bis sie ihn zurückgeben konnte. Sie steckte Marios Knopf in den Leser, und der Kern erkannte ihn, wie ein Hund einen Geruch erkennt.
 
 „Mario“, flüsterte sie. „Du hast uns Knöpfe hinterlassen. Und Schulden. Und einander.“
 
@@ -485,7 +485,7 @@ Mara sah Denis an. Lucia sah nur Maras Profil und den Moment, in dem ihre Hand s
 
 Pablo Reyes ging mit Lina Park zur Kapelle, weil Inés ihm gesagt hatte, Tragen sei Kochen für Anfänger, und Begleiten sei Tragen ohne Gewicht. Er trug trotzdem: eine Decke, einen Wasserbecher, und die Verantwortung, nicht im Weg zu stehen, wenn eine Mutter mit ihrem Kind durch einen Korridor voller Waffen ging.
 
-Yara Solano kam heraus, Noa auf der Hüfte, und die bewaffneten Leute traten zur Seite, weil selbst Audit-Sicherheitsleute wussten, dass man einer Mutter Platz machte oder ein schlechter Mensch war. Pablo sah Jonas Reber zur Seite treten und die Juristin ihre Mappe senken, und er dachte, dass Heldentum vielleicht genau das war: Platz machen, rechtzeitig, ohne Publikum.
+Yara Solano kam heraus, Noa auf der Hüfte, und die bewaffneten Leute traten zur Seite, weil selbst Audit-Sicherheitsleute wussten, dass man einer Mutter Platz machte oder ein schlechter Mensch war. Pablo sah Florian Reber zur Seite treten und die Juristin ihre Mappe senken, und er dachte, dass Heldentum vielleicht genau das war: Platz machen, rechtzeitig, ohne Publikum.
 
 Noa sah den Spalt der Kerntür, die kalte Luft, die ernsten Gesichter. „Ist da drin mein Cube?“
 
@@ -509,9 +509,9 @@ Yara sah Mara an. „Danke, dass du dich hinkniest. Es steht dir.“
 
 In der Kapelle, zwischen Kindern und Kerzen, stritten Miriam und Céleste ein letztes Mal um die Seele der Liste, und diesmal hörten die Kinder zu, was den Streit ehrlicher machte.
 
-„Wenn der Kern offen ist, werden alle ihre Schulden sehen“, sagte Miriam. „Nadia wird weinen. Rafael wird schweigen, oder zum ersten Mal nicht. Carmen wird fluchen. Lucia wird führen, Tobias wird bremsen. Und wir verbinden die Wunden, die keine Waffen gemacht haben. Das ist unsere Arbeit. Nicht die Seele retten. Die Menschen halten, während ihre Seele sich selbst rettet oder nicht.“
+„Wenn der Kern offen ist, werden alle ihre Schulden sehen“, sagte Miriam. „Nadia wird weinen. Joaquín wird schweigen, oder zum ersten Mal nicht. Carmen wird fluchen. Lucia wird führen, Tobias wird bremsen. Und wir verbinden die Wunden, die keine Waffen gemacht haben. Das ist unsere Arbeit. Nicht die Seele retten. Die Menschen halten, während ihre Seele sich selbst rettet oder nicht.“
 
-Céleste setzte sich neben sie, ODD aus, sichtbar, verletzlich wie ein Mensch ohne Flimmern. „Die Seele der Liste ist nicht Mario. Es ist, dass vierzehn Leute einander nicht verkauft haben, obwohl jeder einen Preis hatte. Nadia für den Cube ihrer Mutter. Rafael für seine Schulden. Bruno für Lucia. Ich für meinen Stolz. Du für Tobias. Wir alle hätten verkaufen können. Wir haben es nicht getan. Noch nicht. Das ist die Seele. Sie ist nicht rein. Sie ist nur noch nicht verkauft.“
+Céleste setzte sich neben sie, ODD aus, sichtbar, verletzlich wie ein Mensch ohne Flimmern. „Die Seele der Liste ist nicht Mario. Es ist, dass vierzehn Leute einander nicht verkauft haben, obwohl jeder einen Preis hatte. Nadia für den Cube ihrer Mutter. Joaquín für seine Schulden. Bruno für Lucia. Ich für meinen Stolz. Du für Tobias. Wir alle hätten verkaufen können. Wir haben es nicht getan. Noch nicht. Das ist die Seele. Sie ist nicht rein. Sie ist nur noch nicht verkauft.“
 
 „Das ist fast ein Gebet“, sagte Miriam.
 
@@ -523,7 +523,7 @@ Sie beteten. Nicht schön. Ehrlich. Sibila betete mit, ohne die Worte zu kennen,
 
 ## 193
 
-Die drei Schlüssel hatten gegriffen — Lucia, Tobias und Elena, Hand an Hand am Schloss, Rafael am Terminal, Denis mit Papier daneben. Die Tür zum Datenkern stand einen Spalt offen, kalte Luft strömte heraus, und alle im Korridor hatten es gesehen: Jonas und die Juristin am Gangende, Piotr mit seinem Scanner, Marek oben auf dem Steg. Was immer der Weg hierher gewesen war, der Kern ließ sich jetzt nicht mehr heimlich versiegeln.
+Die drei Schlüssel hatten gegriffen — Lucia, Tobias und Elena, Hand an Hand am Schloss, Joaquín am Terminal, Denis mit Papier daneben. Die Tür zum Datenkern stand einen Spalt offen, kalte Luft strömte heraus, und alle im Korridor hatten es gesehen: Florian und die Juristin am Gangende, Piotr mit seinem Scanner, Marek oben auf dem Steg. Was immer der Weg hierher gewesen war, der Kern ließ sich jetzt nicht mehr heimlich versiegeln.
 
 Dann musste die Messe ein zweites Mal geräumt werden, weil Kholods zweite Schicht sich versiegelte und die Lüftung in den unteren Gängen ausfiel, als hätte das Schiff beschlossen, die Luft anzuhalten, bis die Erwachsenen sich entschieden. Hitze stieg aus der Werkstatt. Kinder weinten jetzt wirklich, nicht laut vor Angst, sondern leise vor Erschöpfung, was schlimmer war. Piotr Lan riss an der Wand ein Lüftungsgitter auf, um den unteren Gängen Luft zu geben, und schnitt sich die Hand an der Kante. Er fluchte, wickelte ein Tuch darum und hielt das Gitter trotzdem fest, bis der Strom durch war. Lucia registrierte das und legte es zu den Dingen, die sie Kholod nie sagen würde und Piotr nie vergessen.
 
@@ -533,7 +533,7 @@ Ein Schuss fiel. Oben auf dem Steg. Marek hatte auf Anselms Nische gezielt, als 
 
 „Marek!“ Ruths Stimme schnitt durch den Korridor. „Gewehr quer. Jetzt. Oder ich nenne deinen Namen so lange, bis du ihn selbst nicht mehr erträgst.“
 
-Oben senkte sich Mareks Gewehr. Langsam. Quer. Piotr ließ das Gitter los, die blutende Hand ans Tuch gepresst, und rief zu Jonas hinüber: „Keiner schießt mehr. Keiner.“ Jonas, Waffe halb erhoben, nickte wie ein Mann, der froh war, dass ihm jemand den Befehl abnahm.
+Oben senkte sich Mareks Gewehr. Langsam. Quer. Piotr ließ das Gitter los, die blutende Hand ans Tuch gepresst, und rief zu Florian hinüber: „Keiner schießt mehr. Keiner.“ Florian, Waffe halb erhoben, nickte wie ein Mann, der froh war, dass ihm jemand den Befehl abnahm.
 
 **[1]** Carmen hält trotz Knie die Tür zur Werkstatt, Alba und Nina bei ihr. [Verletzung: Carmen, Bein; Herz: Carmen/Alba] → 194
 **[2]** Elena öffnet ihre Küche als Verbandplatz, auch für Piotr Lan. [Herz: Elena; Ruf Tunguska: +1] → 195
@@ -593,7 +593,7 @@ Bruno Salas fand sie, weil er Kinder gezählt hatte und bei Nadia aufgehört hat
 
 „Marek hat geschossen“, sagte Bruno. „Warnschuss, Abpraller. Ruth hat ihn das Gewehr senken lassen.“
 
-„Marek.“ Nadia lachte wieder, schrill. „Dann weiß ich wenigstens, wessen Namen ich fluchen muss. Jonas hätte ich verziehen, der hat Angst wie ich. Marek zielt beruflich. Das ist ein Unterschied.“ Sie griff Brunos Hand. „Sag meiner Mutter nichts. Ihr Cube ist in dem Kern, Bruno. Funmis Nachricht habe ich nie gehört, weil Hören heißt, dass sie tot ist. Wenn wir den Kern löschen, lösche ich sie. Wenn wir ihn verkaufen, verkaufe ich sie. Also lesen und zurückgeben. Den Familien. Mir. Ich will meine Mutter zurück, nicht ihre Akte.“
+„Marek.“ Nadia lachte wieder, schrill. „Dann weiß ich wenigstens, wessen Namen ich fluchen muss. Florian hätte ich verziehen, der hat Angst wie ich. Marek zielt beruflich. Das ist ein Unterschied.“ Sie griff Brunos Hand. „Sag meiner Mutter nichts. Ihr Cube ist in dem Kern, Bruno. Funmis Nachricht habe ich nie gehört, weil Hören heißt, dass sie tot ist. Wenn wir den Kern löschen, lösche ich sie. Wenn wir ihn verkaufen, verkaufe ich sie. Also lesen und zurückgeben. Den Familien. Mir. Ich will meine Mutter zurück, nicht ihre Akte.“
 
 **[Weiter → 199]**
 
@@ -645,17 +645,17 @@ Mareks Gewehr blieb quer. Ilya senkte seines. Ruth senkte ihres. Kein Schuss. Da
 
 Der Schuss, der Nadia gestreift hatte, war zu spät gefallen und zu früh, und Anselm Vogt stand in seiner Nische und sah seine Hände an, als gehörten sie einem Fremden, der ihn verraten hatte. Tobias stand neben ihm, wo er den ganzen Morgen gestanden hatte, und sagte nichts, weil Trost hier eine Lüge gewesen wäre.
 
-„Ich habe gewartet“, sagte Anselm. „Ich habe den Namen gesagt. Jonas Reber. Ich habe nicht geschossen. Und dann hat jemand geschossen, und Nadia blutet, und mein Warten war — was? Heiligkeit oder Feigheit?“
+„Ich habe gewartet“, sagte Anselm. „Ich habe den Namen gesagt. Florian Reber. Ich habe nicht geschossen. Und dann hat jemand geschossen, und Nadia blutet, und mein Warten war — was? Heiligkeit oder Feigheit?“
 
 „Es war Warten“, sagte Tobias. „Manchmal rettet es. Manchmal kommt es zu spät. Beides ist wahr. Das ist der Preis, den du zahlst, damit andere nicht zahlen müssen. Ich kenne den Preis, Anselm. Meiner hat auch einen Namen.“
 
 „Nadias Arm. Mein Gewissen ist ein Korridor, in dem alle bluten, außer mir.“
 
-Dann bewegte sich Jonas Reber am Ende des Korridors, Waffe wieder in der Hand, weil ein Befehl in seinem Ohr schrie und Angst in seinem Körper. Er hob sie, nicht auf Kinder, auf Anselm, auf den Sin-Eater, der ihn beim Namen genannt hatte. Anselms Neurokinetik griff. Diesmal fiel der Schuss.
+Dann bewegte sich Florian Reber am Ende des Korridors, Waffe wieder in der Hand, weil ein Befehl in seinem Ohr schrie und Angst in seinem Körper. Er hob sie, nicht auf Kinder, auf Anselm, auf den Sin-Eater, der ihn beim Namen genannt hatte. Anselms Neurokinetik griff. Diesmal fiel der Schuss.
 
-Er traf Jonas' Waffe. Nicht Jonas. Die Mk12 bellte einmal, präzise wie ein Gebet, das endlich erhört wurde, und Jonas' Gewehr sprang ihm aus den Händen und klapperte über den Boden. Jonas stand da, Hände oben, lebendig, weinend vor Erleichterung und Scham.
+Er traf Florians Waffe. Nicht Florian. Die Mk12 bellte einmal, präzise wie ein Gebet, das endlich erhört wurde, und Florians Gewehr sprang ihm aus den Händen und klapperte über den Boden. Florian stand da, Hände oben, lebendig, weinend vor Erleichterung und Scham.
 
-„Zu spät für Nadia“, sagte Anselm leise. „Rechtzeitig für Jonas. Herr, deine Buchhaltung ist grausam.“
+„Zu spät für Nadia“, sagte Anselm leise. „Rechtzeitig für Florian. Herr, deine Buchhaltung ist grausam.“
 
 Lucia und Tobias kamen gleichzeitig in den Korridor, Leutnantin und Leutnant, beide mit demselben Satz: „Keine weiteren Schüsse.“ Sie sahen einander an, überrascht, dass Herz und Gewissen denselben Befehl geben konnten. Piotr stand mit verbundener Hand am Lüftungsgitter und hielt es weiter offen. Oben blieb Mareks Gewehr quer, Ruths und Ilyas auch.
 
@@ -667,7 +667,7 @@ Kholods Stimme, dünn jetzt: „Datenkern-Zugriff läuft. Zweite Schicht durchbr
 **[2]** Miriam näht Nadia auf Elenas Tisch, Céleste hält ihre Hand. [Herz: Miriam] → 201
 **[3]** Céleste hält den Korridor, sichtbar, ohne ODD, vor der Juristin. [Herz: Céleste/Miriam; Ruf O-12: +1] → 202
 **[4]** Lucia und Tobias wiederholen den gemeinsamen Befehl laut, Bruno trägt. [Befehl beide +1; Herz: Bruno/Lucia] → 203
-**[5]** Ruth sieht Jonas Reber durchs Glas, ohne Waffe, und lässt ihn leben. [Herz: Ruth; Ruf Tunguska: +1] → 204
+**[5]** Ruth sieht Florian Reber durchs Glas, ohne Waffe, und lässt ihn leben. [Herz: Ruth; Ruf Tunguska: +1] → 204
 
 ## 200
 
@@ -709,7 +709,7 @@ Nadia lachte, diesmal nicht zu laut. „Näht weiter, Miriam. Ich will laufen, w
 
 Céleste Arnaud hielt den Korridor, sichtbar, ohne ODD, und das war ihr Opfer: kein Flimmern, keine Tarnung, nur eine Frau in Weiß vor einer Tür, hinter der Kinder Suppe aßen und eine Verwundete genäht wurde.
 
-„Sie können durch mich hindurch“, sagte sie zu Jonas Reber, zu Piotr Lan mit der verbundenen Hand, zu der Juristin mit der Mappe. „Aber Sie müssen mich ansehen, während Sie es tun, und ich werde Ihre Namen sagen. Das ist eine Reverend Moira: Wir stehen im Weg, wenn der Weg falsch ist.“
+„Sie können durch mich hindurch“, sagte sie zu Florian Reber, zu Piotr Lan mit der verbundenen Hand, zu der Juristin mit der Mappe. „Aber Sie müssen mich ansehen, während Sie es tun, und ich werde Ihre Namen sagen. Das ist eine Reverend Moira: Wir stehen im Weg, wenn der Weg falsch ist.“
 
 Die Juristin sah auf ihre Mappe, dann auf Céleste. „Frau Arnaud, ich habe eine Tochter. Sie ist zwölf. Sie fragt mich, was ich arbeite. Ich sage: Audit. Sie fragt: Ist das gut? Ich sage: Es ist nötig. Heute weiß ich nicht, ob nötig und gut noch dieselbe Straße sind.“
 
@@ -725,9 +725,9 @@ Miriam kam aus der Küche, Blut an den Händen, und stellte sich neben Céleste.
 
 „Keine weiteren Schüsse“, sagten Lucia Ferrer und Tobias Rehn gemeinsam, noch einmal, laut, für das Protokoll, für Kholod, für ALEPH, für O-12, für die Kinder hinter der Tür. Bruno Salas hörte es und trug weiter, weil Tragen seine Art war, Befehle zu unterschreiben.
 
-Es war ein kleiner Satz und ein großer Moment: Leutnantin und Leutnant, Herz und Gewissen, Corregidor und Bakunin, derselbe Befehl, ohne dass einer den anderen besiegt hatte. Waffen sanken. Jonas legte seine auf den Boden. Piotr ließ das Lüftungsgitter los und setzte sich. Die Juristin schrieb.
+Es war ein kleiner Satz und ein großer Moment: Leutnantin und Leutnant, Herz und Gewissen, Corregidor und Bakunin, derselbe Befehl, ohne dass einer den anderen besiegt hatte. Waffen sanken. Florian legte seine auf den Boden. Piotr ließ das Lüftungsgitter los und setzte sich. Die Juristin schrieb.
 
-„Lucia“, sagte Tobias leise, als die Lautsprecher schwiegen. „Wenn der Kern offen ist und alle ihre Schulden sehen, werden manche gehen wollen. Nadia, Rafael, Bruno. Vielleicht ich.“
+„Lucia“, sagte Tobias leise, als die Lautsprecher schwiegen. „Wenn der Kern offen ist und alle ihre Schulden sehen, werden manche gehen wollen. Nadia, Joaquín, Bruno. Vielleicht ich.“
 
 „Dann gehen sie als Menschen, nicht als Ware. Und wenn sie bleiben, bleiben sie als Menschen. Das ist mein Befehl. Deiner?“
 
@@ -745,7 +745,7 @@ Bruno, hinter ihnen, einen Stuhl für Carmen in den Händen, murmelte: „Leutna
 
 ## 204
 
-Durch ihr Zielfernrohr sah Ruth Kaminski Jonas Reber, wie er ohne Waffe im Korridor stand, Hände oben, Gesicht nass, und sie ließ ihn leben, was für eine Scharfschützin keine Selbstverständlichkeit war, sondern eine Entscheidung, die man jedes Mal neu traf.
+Durch ihr Zielfernrohr sah Ruth Kaminski Florian Reber, wie er ohne Waffe im Korridor stand, Hände oben, Gesicht nass, und sie ließ ihn leben, was für eine Scharfschützin keine Selbstverständlichkeit war, sondern eine Entscheidung, die man jedes Mal neu traf.
 
 „Mario“, flüsterte sie, die alte Witwe, Gruppe drei allein. „Du hast mich allein gesetzt, weil ich Menschen sehe. Ich sehe sie, Mario. Alle. Du bist nicht tot, du bist nur feige und schuldig und geliebt, wie wir alle. Komm zurück, wenn du kannst. Elena stellt dir einen Teller hin, und ich schieße nicht auf dich. Das ist mehr Gnade, als du verdient hast, und genau die, die du uns gegeben hast.“
 
@@ -757,7 +757,7 @@ Unten öffnete sich der Datenkern weiter. Kalte Luft. Warme Küche. Ein Schiff z
 
 ## 205
 
-Der Datenkern öffnete sich in Schichten, wie eine Zwiebel, wie eine Beichte, wie ein Schiff, das seine Gänge preisgab, wenn man die richtigen Namen sagte. Lucia stand mit Tobias und Elena als Schlüssel am Schloss, Rafael am Terminal, Denis mit Papier, Vera sichtbar neben ihm, Mara und Lina als Gäste mit leeren Händen, Yara mit Noa als Grund. Jonas, Piotr und die Juristin Zeugen im Korridor, Marek oben, Kholod in der Messe an seinem kalten Tee. Rafael hatte die letzte Schicht so geschaltet, dass ihr Öffnen über Bordfunk und alle Bildschirme ging. Wer an Bord war, wusste es in derselben Sekunde: Der Kern war offen und ließ sich nicht mehr heimlich schließen.
+Der Datenkern öffnete sich in Schichten, wie eine Zwiebel, wie eine Beichte, wie ein Schiff, das seine Gänge preisgab, wenn man die richtigen Namen sagte. Lucia stand mit Tobias und Elena als Schlüssel am Schloss, Joaquín am Terminal, Denis mit Papier, Vera sichtbar neben ihm, Mara und Lina als Gäste mit leeren Händen, Yara mit Noa als Grund. Florian, Piotr und die Juristin Zeugen im Korridor, Marek oben, Kholod in der Messe an seinem kalten Tee. Joaquín hatte die letzte Schicht so geschaltet, dass ihr Öffnen über Bordfunk und alle Bildschirme ging. Wer an Bord war, wusste es in derselben Sekunde: Der Kern war offen und ließ sich nicht mehr heimlich schließen.
 
 Kholods Stimme, jetzt ohne Höflichkeit, nur müde: „Letzte Schicht. Jetzt sehen Sie alles. Schulden, Cubes, Routen, Zahlungen. Auch Ihre Akte, Frau Voss. Auch Marios Schuld. Auch Noas Preis. Wollen Sie das wirklich vor allen lesen?“
 
@@ -765,7 +765,7 @@ Kholods Stimme, jetzt ohne Höflichkeit, nur müde: „Letzte Schicht. Jetzt seh
 
 ```wurf
 Frage: Öffnet sich die letzte Sicherung vor aller Augen?
-Wer: Rafael
+Wer: Joaquín
 Zahl: 13
 Vorteil: Alle drei Schlüssel greifen gleichzeitig.
 Vorteil: Alles ist gut vorbereitet.
@@ -781,8 +781,8 @@ Denis schrieb: *Offen = Gefahr. Geschlossen = Verkauf. Wähle Gefahr mit Namen.*
 Elena stellte den Topf ab. „Dann lesen wir. Und danach essen wir, egal, was drinsteht. Wer Akten liest, braucht Suppe. Das Gesetz gilt auch für PanO-Leutnantinnen mit eigenen Akten.“
 
 **[1]** Elena zählt auf drei, die erste Akte wird laut gelesen, alle lesen mit. [Vorschrift/Information: Lesung; Herz: Elena] → 206
-**[2]** Rafael zeigt seine Tunguska-Schulden selbst, bevor andere sie lesen. [Preis/Schulden: Rafael offen; Herz: Rafael/Vera] → 207
-**[3]** Vera legt ihre Knöpfe auf den Tisch und bleibt sichtbar. [Herz: Vera/Rafael; Gedenkliste: Knöpfe] → 208
+**[2]** Joaquín zeigt seine Tunguska-Schulden selbst, bevor andere sie lesen. [Preis/Schulden: Joaquín offen; Herz: Joaquín/Vera] → 207
+**[3]** Vera legt ihre Knöpfe auf den Tisch und bleibt sichtbar. [Herz: Vera/Joaquín; Gedenkliste: Knöpfe] → 208
 **[4]** Tobias hört Denis Maras Akte ankündigen und sieht Mara nur von außen. [Vorschrift/Information: Mara; Herz: Tobias] → 209
 **[5]** Ilya zitiert einen Psalm falsch und zittert nach dem Nicht-Schuss. [Herz: Ilya/Ruth; Ruf Tunguska: +1] → 210
 
@@ -790,15 +790,15 @@ Elena stellte den Topf ab. „Dann lesen wir. Und danach essen wir, egal, was dr
 
 „Auf drei“, sagte Elena, weil Köchinnen, Quartiermeister, Leutnantin und Leutnant alle auf drei zählten, wenn es ernst wurde. „Eins für die Kinder. Zwei für die Verwundeten. Drei für Mario, den Idioten.“
 
-Rafael drückte. Lucia hielt. Tobias bremste. Vera blieb sichtbar. Denis schrieb. Mara las die ersten Zeilen laut, die auf jedem Bildschirm an Bord erschienen, wie Namen auf einer Gedenkliste, nur umgekehrt: nicht Tote, sondern Lebende, die man zu Zahlen gemacht hatte.
+Joaquín drückte. Lucia hielt. Tobias bremste. Vera blieb sichtbar. Denis schrieb. Mara las die ersten Zeilen laut, die auf jedem Bildschirm an Bord erschienen, wie Namen auf einer Gedenkliste, nur umgekehrt: nicht Tote, sondern Lebende, die man zu Zahlen gemacht hatte.
 
 Der Kern öffnete sich. Nicht mit einem Knall. Mit einem Seufzen kalter Luft und einem Bildschirm, der nicht mehr gelb war, sondern klar.
 
-„Offen“, flüsterte Rafael. „Er kann nicht mehr versiegelt werden, ohne dass alle es sehen. Kholod, hören Sie? Ihr Audit ist jetzt eine Lesung. ALEPH, O-12, alle hören mit. Mario hat den Kern so gebaut, dass er nur vor Zeugen aufgeht.“
+„Offen“, flüsterte Joaquín. „Er kann nicht mehr versiegelt werden, ohne dass alle es sehen. Kholod, hören Sie? Ihr Audit ist jetzt eine Lesung. ALEPH, O-12, alle hören mit. Mario hat den Kern so gebaut, dass er nur vor Zeugen aufgeht.“
 
 Kholod schwieg lange. Dann: „Lesen Sie, Frau Voss. Lesen Sie laut. Wenn es schon eine Lesung ist, dann wenigstens eine ehrliche.“
 
-Elena sah die erste Akte: Nadia Okafor, Schulden für Mutters Cube. Dann Rafael. Dann Noa. Dann Mario. Dann, weiter unten, Mara Voss. Sie stellte die Suppe in die Mitte, wie einen Altar, der nährte statt zu fordern. „Wir lesen wie Menschen“, sagte Mara. „Mit Pausen. Mit Suppe. Mit Namen.“
+Elena sah die erste Akte: Nadia Okafor, Schulden für Mutters Cube. Dann Joaquín. Dann Noa. Dann Mario. Dann, weiter unten, Mara Voss. Sie stellte die Suppe in die Mitte, wie einen Altar, der nährte statt zu fordern. „Wir lesen wie Menschen“, sagte Mara. „Mit Pausen. Mit Suppe. Mit Namen.“
 
 Elena nickte. Das war ein Gesetz, das sie unterschreiben konnte.
 
@@ -806,15 +806,15 @@ Elena nickte. Das war ein Gesetz, das sie unterschreiben konnte.
 
 ## 207
 
-Rafael Ibáñez zeigte seine Schulden selbst auf dem Bildschirm, bevor Mara sie vorlesen musste, weil Lautsein manchmal die einzige ehrliche Tarnung war. Der offene Kern zeigte sie ohnehin allen. Er wollte nur der Erste sein, der sie aussprach.
+Joaquín Ibáñez zeigte seine Schulden selbst auf dem Bildschirm, bevor Mara sie vorlesen musste, weil Lautsein manchmal die einzige ehrliche Tarnung war. Der offene Kern zeigte sie ohnehin allen. Er wollte nur der Erste sein, der sie aussprach.
 
 „Ich schulde Tunguska Geld“, sagte er laut, vor Lucia, Tobias, Elena, Vera, Denis, Mara, vor Kholods Lautsprecher und ALEPHs Ohr. „Für ein System, das ich gebaut habe, für eine Schwester, die ich nicht retten konnte, für Stille, die ich gekauft habe, weil Reden weh tat. Mario hat mich bezahlt, damit ich den Kern öffne, der meine eigene Akte enthält. Das ist Marios Humor: Er stellt einen Hacker vor seine Schuld und sagt: Öffne dich selbst.“
 
-Vera stand neben ihm, sichtbar, Jonas' Knopf in der Faust. „Ich wusste es. Nicht die Zahl. Die Scham. Scham riecht wie heißes Metall. Ich sammle Knöpfe, weil ich Angst habe, dass Menschen gehen, wenn sie meine Angst sehen. Du bist geblieben, als ich sichtbar wurde. Ich bleibe, wenn du laut bist. Das ist unser Vertrag. Kein Audit. Ein Vertrag.“
+Vera stand neben ihm, sichtbar, Florians Knopf in der Faust. „Ich wusste es. Nicht die Zahl. Die Scham. Scham riecht wie heißes Metall. Ich sammle Knöpfe, weil ich Angst habe, dass Menschen gehen, wenn sie meine Angst sehen. Du bist geblieben, als ich sichtbar wurde. Ich bleibe, wenn du laut bist. Das ist unser Vertrag. Kein Audit. Ein Vertrag.“
 
-Denis schrieb die Zahl auf Papier und zeigte sie Rafael. „Das ist deine Schuld. Nicht dein Wert.“
+Denis schrieb die Zahl auf Papier und zeigte sie Joaquín. „Das ist deine Schuld. Nicht dein Wert.“
 
-Rafael lachte, nassäugig. „Nulo, der nichts sagt, hat alles gesagt. Vera, Kaffee in der Messe. Vor Leuten. Nach dem Lesen.“
+Joaquín lachte, nassäugig. „Nulo, der nichts sagt, hat alles gesagt. Vera, Kaffee in der Messe. Vor Leuten. Nach dem Lesen.“
 
 „Du bleibst“, sagte Vera. „Ich halte dich fest. Und danach Kaffee. Sichtbar.“
 
@@ -824,11 +824,11 @@ Rafael lachte, nassäugig. „Nulo, der nichts sagt, hat alles gesagt. Vera, Kaf
 
 Vera Antonova legte ihre Knöpfe auf den Tisch neben dem Terminal, einen nach dem anderen, wie eine Beichte in kleinen, runden Stücken.
 
-„Dieser von einer Uniform auf Bakunin. Dieser von einem Mann, der ging, bevor ich aufwachte. Dieser von Marios Jacke, als er noch Quartiermeister war und Suppe aß und lachte. Und dieser lag heute im Korridor, von Jonas Rebers Weste; den bekommt er zurück, er lebt ja. Ich sammle Knöpfe, weil Menschen gehen und Knöpfe bleiben. Das ist meine Angst vor Nähe, in Metall und Plastik.“
+„Dieser von einer Uniform auf Bakunin. Dieser von einem Mann, der ging, bevor ich aufwachte. Dieser von Marios Jacke, als er noch Quartiermeister war und Suppe aß und lachte. Und dieser lag heute im Korridor, von Florian Rebers Weste; den bekommt er zurück, er lebt ja. Ich sammle Knöpfe, weil Menschen gehen und Knöpfe bleiben. Das ist meine Angst vor Nähe, in Metall und Plastik.“
 
-Rafael sah die Knöpfe an, dann Vera. „Marios Knopf hast du behalten, Jonas' gibst du zurück. Du hast uns geöffnet, Vera.“
+Joaquín sah die Knöpfe an, dann Vera. „Marios Knopf hast du behalten, Florians gibst du zurück. Du hast uns geöffnet, Vera.“
 
-„Ich habe uns alle geöffnet. Das ist schrecklich und richtig.“ Sie atmete. „Ich liebe dich, Rafael. Sichtbar, vor Zeugen, ohne Tarnung. Wenn du gehst, sammle ich keinen Knopf von dir. Ich werde dich vermissen wie einen Menschen, nicht wie ein Stück. Das ist mein Fortschritt. Er tut weh.“
+„Ich habe uns alle geöffnet. Das ist schrecklich und richtig.“ Sie atmete. „Ich liebe dich, Joaquín. Sichtbar, vor Zeugen, ohne Tarnung. Wenn du gehst, sammle ich keinen Knopf von dir. Ich werde dich vermissen wie einen Menschen, nicht wie ein Stück. Das ist mein Fortschritt. Er tut weh.“
 
 Lina Park murmelte: „Das ist die ehrlichste Liebeserklärung, die ich je in einem Datenkern-Raum gehört habe.“
 
@@ -846,7 +846,7 @@ Tobias hörte Denis Maras Akte ankündigen, bevor der Kern sie zeigte, und er sa
 
 „Mara“, sagte Denis leise, aber laut genug für den Raum. „In dem Kern ist eine Akte über dich. PanO, Befehle, die du befolgt hast, Befehle, die du gebrochen hast, Namen, die du gelesen hast, Namen, die du nicht retten konntest. Kholod wird sie lesen wollen. ALEPH auch. Claire von O-12 auch, als Freundin und als Beobachterin, was beides weh tut.“
 
-„Ich weiß“, sagte Mara. „Rafael hat es gesagt. Ich öffne trotzdem.“
+„Ich weiß“, sagte Mara. „Joaquín hat es gesagt. Ich öffne trotzdem.“
 
 „Warum?“, fragte Lina.
 
@@ -858,7 +858,7 @@ Denis schrieb: *Mara zahlt mit Akte. Nicht verkaufen. Lesen.*
 
 ## 210
 
-Ilya Sorokin lag auf dem Steg und zitterte, obwohl er nicht geschossen hatte. Marek gegenüber zitterte nicht, was schlimmer war. Früher zitterte Ilya nur nach dem Schuss, wie ein Körper, der erst hinterher begriff, was die Hand getan hatte. Heute zitterte er nach dem Nicht-Schuss, nach Marek, nach Ruth, nach Jonas Rebers Händen.
+Ilya Sorokin lag auf dem Steg und zitterte, obwohl er nicht geschossen hatte. Marek gegenüber zitterte nicht, was schlimmer war. Früher zitterte Ilya nur nach dem Schuss, wie ein Körper, der erst hinterher begriff, was die Hand getan hatte. Heute zitterte er nach dem Nicht-Schuss, nach Marek, nach Ruth, nach Florian Rebers Händen.
 
 „Der Herr ist mein Hirte“, murmelte er. „Mir wird nichts mangeln, außer einem Schuss, den ich nicht abgegeben habe, und Schlaf, und Geld, und einer Kapelle, die nicht versiegelt ist. Marek, deiner hat Nadia gestreift. Sag ihr das selbst, wenn wir unten sind.“
 
@@ -876,11 +876,11 @@ Ilya legte das Gewehr ab, langsam, und stieg vom Steg, Beine steif, Herz laut, d
 
 ## 211
 
-Der Kern war offen, und mit ihm kam der Druck von außen, wie Wasser durch eine Schleuse, die man geöffnet hatte, weil das Schiff sonst sank. Tobias las die Nachrichten, die Rafael auf den Bildschirm legte, damit alle sie sahen und keiner sie allein tragen musste.
+Der Kern war offen, und mit ihm kam der Druck von außen, wie Wasser durch eine Schleuse, die man geöffnet hatte, weil das Schiff sonst sank. Tobias las die Nachrichten, die Joaquín auf den Bildschirm legte, damit alle sie sahen und keiner sie allein tragen musste.
 
 ALEPH A-12, höflich, präzise, ohne Gesicht: *Audit-Daten sind Eigentum. Offenlegung wird protokolliert. Frau Voss, Ihre Akte ist Teil der Offenlegung.* Claire Vasseur von O-12, menschlicher und deshalb schwerer: *Mara, ich protokolliere, was ich muss. Ich schütze, was ich kann. Lies laut, aber lies ehrlich. — Claire.*
 
-Kholods Stimme zuletzt, wie ein Mann, der ein Angebot machte, weil er keine Befehle mehr hatte, die funktionierten: „Frau Ferrer. Herr Rehn. Frau Quintana. Frau Voss. Der Kern ist offen. Das kann ich nicht rückgängig machen. Aber ich kann kaufen, was offen ist. Tunguska zahlt die Schulden der vierzehn. Nadias Mutters Cube, Rafael frei, Carmen Knie operiert, Noa gesichert, Mario — Mario vergessen. Dafür geben Sie mir die Akten, die Liste und Ihre Unterschriften, dass alles ein Audit war. Preis gegen Seelen, wenn Sie es poetisch wollen. Ich will es buchhalterisch.“
+Kholods Stimme zuletzt, wie ein Mann, der ein Angebot machte, weil er keine Befehle mehr hatte, die funktionierten: „Frau Ferrer. Herr Rehn. Frau Quintana. Frau Voss. Der Kern ist offen. Das kann ich nicht rückgängig machen. Aber ich kann kaufen, was offen ist. Tunguska zahlt die Schulden der vierzehn. Nadias Mutters Cube, Joaquín frei, Carmen Knie operiert, Noa gesichert, Mario — Mario vergessen. Dafür geben Sie mir die Akten, die Liste und Ihre Unterschriften, dass alles ein Audit war. Preis gegen Seelen, wenn Sie es poetisch wollen. Ich will es buchhalterisch.“
 
 Lucia sah Tobias an. Tobias sah Elena an. Elena sah den Topf an. Kholod stand inzwischen selbst in der Tür zur Messe, den kalten Tee in der Hand, weil er sein Angebot nicht mehr nur über Lautsprecher machen wollte — oder weil Elena ihn hergewunken hatte, wie man einen Gast herwinkt, der zu lange im Flur steht.
 
@@ -900,7 +900,7 @@ Denis schrieb: *Kholod bietet Kauf. O-12 Vorschrift. PanO Akte. Familien Namen.*
 
 Lucia Ferrer lehnte Kholods Angebot laut ab, vor allen, und ihre Stimme trug durch Küche, Kapelle, Korridor und Lautsprecher bis in Kholods kalten Tee.
 
-„Nein, Dmitri. Wir verkaufen nicht. Nicht Nadias Mutter, nicht Rafaels Scham, nicht Carmens Knie, nicht Noas Zukunft, nicht Marios Schuld, nicht Maras Akte. Wir schulden weiter, das ist wahr. Schulden sind ehrlich, wenn man sie trägt. Verkauf ist Lüge, wenn man Seelen als Akten nennt.“
+„Nein, Dmitri. Wir verkaufen nicht. Nicht Nadias Mutter, nicht Joaquíns Scham, nicht Carmens Knie, nicht Noas Zukunft, nicht Marios Schuld, nicht Maras Akte. Wir schulden weiter, das ist wahr. Schulden sind ehrlich, wenn man sie trägt. Verkauf ist Lüge, wenn man Seelen als Akten nennt.“
 
 „Frau Ferrer“, sagte Kholod in der Tür, „Schulden fressen Schiffe. Tunguska wird die *La Vuelta* pfänden, PanO wird Frau Voss abziehen, O-12 wird die Liste als Beweisstück nehmen. Ihr Nein ist teuer.“
 
@@ -908,7 +908,7 @@ Lucia Ferrer lehnte Kholods Angebot laut ab, vor allen, und ihre Stimme trug dur
 
 „Mein Gewissen sagt: Niemand stirbt für diesen Befehl. Auch nicht vor Scham, auch nicht vor Schulden. Wir passen aufeinander auf, während wir zahlen.“
 
-Elena hob die Kelle. „Und mein Befehl lautet: Essen. Wer Nein zu Kholod sagt, braucht Kraft. Suppe für alle, auch für Jonas, Piotr und die Juristin, wenn sie ihre Tochter anruft und ihr die Wahrheit sagt.“
+Elena hob die Kelle. „Und mein Befehl lautet: Essen. Wer Nein zu Kholod sagt, braucht Kraft. Suppe für alle, auch für Florian, Piotr und die Juristin, wenn sie ihre Tochter anruft und ihr die Wahrheit sagt.“
 
 Die Juristin, Mappe in der Hand, sagte leise: „Ich rufe sie an. Nach der Suppe. Mit Namen.“
 
@@ -994,11 +994,11 @@ Die Juristin schrieb. Dann hielt sie ihnen das Blatt hin, und Lucia unterschrieb
 
 Mara sah Anselm an. „Wartest du noch, Sin-Eater?“
 
-„Ich warte, Mara. Beruflich, betend, mit Namen. Der Schuss, der nicht fiel, hat Jonas gerettet. Der Schuss, der zu spät fiel, hat Nadia gestreift und Jonas' Waffe getroffen. Jetzt warte ich auf Worte, die treffen, ohne zu töten.“
+„Ich warte, Mara. Beruflich, betend, mit Namen. Der Schuss, der nicht fiel, hat Florian gerettet. Der Schuss, der zu spät fiel, hat Nadia gestreift und Florians Waffe getroffen. Jetzt warte ich auf Worte, die treffen, ohne zu töten.“
 
 Elena stellte die Suppe in die Mitte. „Lesen und essen. In der Reihenfolge, die das Herz braucht.“
 
-**[1]** Anselm legt die Mk12 ab und liest mit allen, Vera gibt Jonas seinen Knopf zurück. [Befehl beide +1; Herz: Anselm/Vera] → 218
+**[1]** Anselm legt die Mk12 ab und liest mit allen, Vera gibt Florian seinen Knopf zurück. [Befehl beide +1; Herz: Anselm/Vera] → 218
 **[2]** Céleste und Miriam sprechen die Seele der Liste gemeinsam aus. [Herz: Reverendinnen; Vorschrift/Information: Seele] → 219
 **[3]** Elena öffnet die Messe wieder, Marek entschuldigt sich bei Nadia mit Namen. [Herz: Elena/Nadia; Ruf Tunguska: +1] → 220
 **[4]** Ruth, Ilya und Marek legen ihre Gewehre nebeneinander ab. [Befehl Lucia +1; Herz: Ruth] → 221
@@ -1010,15 +1010,15 @@ Anselm Vogt legte die Mk12 ab. Nicht auf den Boden wie eine Kapitulation, sonder
 
 „Ein Sin-Eater ohne Waffe“, sagte Bruno. „Das ist wie ein Koch ohne Kelle. Elena, pass auf, er will deinen Job.“
 
-„Ich will Suppe. Und lesen. Und Nadia tragen, wenn sie laufen muss. Und Jonas Reber sagen, dass er nach Hause gehen soll zu seiner Tochter und ihr erzählen, dass ein Mann ihn beim Namen genannt hat, statt ihn zu erschießen. Das ist meine Predigt heute. Kurz, ohne Kirche, mit Suppe.“
+„Ich will Suppe. Und lesen. Und Nadia tragen, wenn sie laufen muss. Und Florian Reber sagen, dass er nach Hause gehen soll zu seiner Tochter und ihr erzählen, dass ein Mann ihn beim Namen genannt hat, statt ihn zu erschießen. Das ist meine Predigt heute. Kurz, ohne Kirche, mit Suppe.“
 
-Jonas stand noch im Korridor, weil niemand ihm gesagt hatte, er dürfe gehen. Vera trat zu ihm und drückte ihm den Knopf in die Hand, der von seiner Weste gefallen war. „Der gehört dir. Du lebst, also sammle ich ihn nicht.“
+Florian stand noch im Korridor, weil niemand ihm gesagt hatte, er dürfe gehen. Vera trat zu ihm und drückte ihm den Knopf in die Hand, der von seiner Weste gefallen war. „Der gehört dir. Du lebst, also sammle ich ihn nicht.“
 
-Jonas sah den Knopf an, dann Anselm. „Ich gehe. Ich sage Kholod, dass ich nicht schieße. Ich sage meiner Tochter, dass ich lebe. Danke für den Namen.“
+Florian sah den Knopf an, dann Anselm. „Ich gehe. Ich sage Kholod, dass ich nicht schieße. Ich sage meiner Tochter, dass ich lebe. Danke für den Namen.“
 
-„Danke für die Hände oben. Wir haben uns gegenseitig gerettet, Jonas. Das steht in keiner Akte, aber Denis schreibt es auf Papier, wenn du willst.“
+„Danke für die Hände oben. Wir haben uns gegenseitig gerettet, Florian. Das steht in keiner Akte, aber Denis schreibt es auf Papier, wenn du willst.“
 
-Denis schrieb: *Jonas Reber lebt. Anselm wartete. Nadia trägt Narbe. Alle Namen.*
+Denis schrieb: *Florian Reber lebt. Anselm wartete. Nadia trägt Narbe. Alle Namen.*
 
 Anselm aß Suppe und las die erste Akte mit, Nadias Mutter Funmi, und betete leise für eine Frau in einem Cube, die er nie gesehen hatte. Beten für Fremde war die ehrlichste Form von Warten.
 
@@ -1046,13 +1046,13 @@ Sie hielten sich nicht an den Händen. Sie standen nebeneinander, was für sie d
 
 Elena Quintana sicherte Kinder und Messe endgültig, indem sie die Messe wieder öffnete, als wäre Öffnen die stärkste Versiegelung.
 
-„Tische zurück. Stühle hin. Kinder an den Tisch, Alte an den Tisch, Verwundete an den Tisch, Sicherheitsleute an den Rand, wenn sie ihre Waffen ablegen und ihre Namen sagen. Juristin, rufen Sie Ihre Tochter an, dann essen Sie. Piotr Lan, Verband prüfen, Suppe essen. Jonas Reber, nach Hause gehen, aber erst Suppe, damit Ihre Tochter einen Vater bekommt, der nicht vor Hunger umfällt.“
+„Tische zurück. Stühle hin. Kinder an den Tisch, Alte an den Tisch, Verwundete an den Tisch, Sicherheitsleute an den Rand, wenn sie ihre Waffen ablegen und ihre Namen sagen. Juristin, rufen Sie Ihre Tochter an, dann essen Sie. Piotr Lan, Verband prüfen, Suppe essen. Florian Reber, nach Hause gehen, aber erst Suppe, damit Ihre Tochter einen Vater bekommt, der nicht vor Hunger umfällt.“
 
 Die Messe füllte sich wieder, müder, ehrlicher, mit Akten auf dem Tisch neben den Tellern, als gehörten Schulden und Suppe zusammen, weil sie es auf diesem Schiff immer getan hatten. Carmen saß in der Tür, Alba neben ihr, Teller auf dem guten Knie. Nina zählte die Stühle laut durch. Nadia aß mit der unverletzten Hand und lachte richtig. Dann stand Marek vor ihr, Gewehr abgelegt, und sagte: „Nadia Okafor. Mein Warnschuss, mein Abpraller, mein Name steht im Bericht. Es tut mir leid.“
 
 Nadia sah ihn an und nickte einmal. „Gut. Dann iss Suppe, Marek, und schieß nie wieder Warnungen in Korridore mit Kindern.“
 
-Pablo trug Teller statt Heldenruhm. Inés aß stehend, wie Töchter essen, die gleich wieder zu ihrer Mutter gehen müssen. Am Tischende saßen Rafael und Vera mit zwei Bechern Kaffee, sichtbar, vor Leuten, und Vera hielt ihren Becher fest, als wäre Bleiben eine Übung mit beiden Händen.
+Pablo trug Teller statt Heldenruhm. Inés aß stehend, wie Töchter essen, die gleich wieder zu ihrer Mutter gehen müssen. Am Tischende saßen Joaquín und Vera mit zwei Bechern Kaffee, sichtbar, vor Leuten, und Vera hielt ihren Becher fest, als wäre Bleiben eine Übung mit beiden Händen.
 
 „Elena“, sagte Mara, „du hast die Messe geräumt und wieder gefüllt. Das ist ein ganzes Kommando.“
 
@@ -1088,7 +1088,7 @@ Denis hielt sein Papierbuch bereit. „Ich korrigiere, wenn sie lügt.“
 
 Elena hielt die Kelle. „Ich füttere, wenn sie weh tut.“
 
-Lucia und Tobias standen hinter ihr, Leutnantin und Leutnant, ein Befehl mit zwei Unterschriften: keine weiteren Schüsse, auch nicht mit Akten. Miriam und Céleste sichtbar, Anselm ohne Mk12, Ruth, Ilya und Marek mit abgelegten Gewehren, Carmen an der Tür, Alba und Nina bei ihr, Nadia mit verbundenem Arm, Rafael laut, Vera sichtbar, Bruno tragend, Pablo tragend, Inés müde von ihrer Mutter zurück, Yara mit Noa schlafend.
+Lucia und Tobias standen hinter ihr, Leutnantin und Leutnant, ein Befehl mit zwei Unterschriften: keine weiteren Schüsse, auch nicht mit Akten. Miriam und Céleste sichtbar, Anselm ohne Mk12, Ruth, Ilya und Marek mit abgelegten Gewehren, Carmen an der Tür, Alba und Nina bei ihr, Nadia mit verbundenem Arm, Joaquín laut, Vera sichtbar, Bruno tragend, Pablo tragend, Inés müde von ihrer Mutter zurück, Yara mit Noa schlafend.
 
 Mara atmete. „Dann lesen wir. Schulden, Cubes, Noa, Mario, mich. Alles. Mit Namen. Mit Pausen. Mit Suppe.“
 
@@ -1098,7 +1098,7 @@ Mara atmete. „Dann lesen wir. Schulden, Cubes, Noa, Mario, mich. Alles. Mit Na
 
 Der Datenkern war offen, und die Akten lagen da wie ein Tisch, den Elena gedeckt hatte: alles sichtbar, nichts versteckt, jeder Teller mit einem Namen. Tobias stand neben Lucia und zählte nicht Befehle. Er zählte Menschen, die blieben, während ihre Schulden vorgelesen wurden, und es waren alle.
 
-Zuerst die Schulden. Nadia Okafor, Mutters Cube, Zinsen, die wuchsen wie Angst in Stille. Rafael Ibáñez, Tunguska, Scham in Zahlen. Carmen Ruiz, Knie, eine Operation, die sie sich nicht leisten konnte. Bruno Salas, Spielschulden und Liebesschulden, beides schlecht verzinst. Lucia Ferrer, Tochter, Schiff, Ex-Mann. Tobias Rehn, ein Befehl, der richtig war und falsch ausging, in Daten gegossen. Miriam Kade, Schwester Mira, Zweifel. Céleste Arnaud, Stolz und Lügen, die sie hasste. Vera Antonova, Knöpfe und Fluchten. Anselm Vogt, ein Schuss zu spät, ein Schuss nicht gefallen. Ilya Sorokin, Ex-Mönch, Zittern. Ruth Kaminski, Witwe, Gruppe drei allein. Pablo Reyes, jung, Heldentum als Kredit. Inés Duarte, Mutter, Pflege, Ungernheit.
+Zuerst die Schulden. Nadia Okafor, Mutters Cube, Zinsen, die wuchsen wie Angst in Stille. Joaquín Ibáñez, Tunguska, Scham in Zahlen. Carmen Ruiz, Knie, eine Operation, die sie sich nicht leisten konnte. Bruno Salas, Spielschulden und Liebesschulden, beides schlecht verzinst. Lucia Ferrer, Tochter, Schiff, Ex-Mann. Tobias Rehn, ein Befehl, der richtig war und falsch ausging, in Daten gegossen. Miriam Kade, Schwester Mira, Zweifel. Céleste Arnaud, Stolz und Lügen, die sie hasste. Vera Antonova, Knöpfe und Fluchten. Anselm Vogt, ein Schuss zu spät, ein Schuss nicht gefallen. Ilya Sorokin, Ex-Mönch, Zittern. Ruth Kaminski, Witwe, Gruppe drei allein. Pablo Reyes, jung, Heldentum als Kredit. Inés Duarte, Mutter, Pflege, Ungernheit.
 
 Dann die Cube-Akten. Funmi, wartend, ihre Sprachnachricht ungehört und Nadias Eigentum, nicht Beweisstück. Noa, Kind, Preis, Zukunft, Silk und Sicherung, eine Akte, die Yara mit beiden Händen festhielt, als könnte sie sie durch Berühren in ein Kind verwandeln, das Noa schon war. Andere Familien, andere Mütter, Väter, Kinder, alle als Daten, alle als Menschen, wenn man ihre Namen laut las, was Mara tat, langsam, mit Pausen, während Elena Suppe austeilte und Denis auf Papier korrigierte, was das System falsch schrieb.
 
@@ -1126,6 +1126,6 @@ Tobias nickte. „Morgen entscheiden wir. Heute schießt niemand. Heute essen wi
 
 Anselm hob seine Schale wie einen Kelch. „Auf die, die nicht geschossen haben. Auf die, die zu spät schossen und bereuten. Auf die, die morgen entscheiden müssen.“
 
-Alle tranken Suppe, als wäre es Wein, als wäre es Leben. Rafael und Vera tranken Kaffee dazu, sichtbar, vor Leuten. Jonas drehte seinen zurückgegebenen Knopf zwischen den Fingern. Piotr hielt die verbundene Hand um einen warmen Becher. Marek saß weit weg von jedem Gewehr. Die Juristin schrieb Namen statt Nummern und hatte ihre Tochter angerufen, leise, vom Gang aus. Alba malte Flügel auf eine Serviette. Draußen wartete das Audit. Drinnen wartete die Entscheidung, und zum ersten Mal wartete sie bei Menschen, die einander beim Namen kannten.
+Alle tranken Suppe, als wäre es Wein, als wäre es Leben. Joaquín und Vera tranken Kaffee dazu, sichtbar, vor Leuten. Florian drehte seinen zurückgegebenen Knopf zwischen den Fingern. Piotr hielt die verbundene Hand um einen warmen Becher. Marek saß weit weg von jedem Gewehr. Die Juristin schrieb Namen statt Nummern und hatte ihre Tochter angerufen, leise, vom Gang aus. Alba malte Flügel auf eine Serviette. Draußen wartete das Audit. Drinnen wartete die Entscheidung, und zum ersten Mal wartete sie bei Menschen, die einander beim Namen kannten.
 
 **[Weiter → 225]**

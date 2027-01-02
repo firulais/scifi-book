@@ -10,8 +10,8 @@ und hier laufend zu ergänzen.
 
 | Abschnitt | Prompt-Kurzform | Bildunterschrift | Figuren im Bild |
 |---|---|---|---|
-| 169 | Kommandantenzelt auf Shinju, Kartentisch, schlaffe Flagge, Wasserkonvoi in Hitze und Sandwind | Am Morgen des vierten Tages hing die Flagge über dem Hauptquartier schlaff an ihrer Stange, als schäme sie sich für das, was unter ihr geplant wurde. | Mara Voss, Akari Tanabe, Denis Adeyemi |
-| 170 | Mara und Tanabe allein im Zelt, menschlicher Handschlag über der Karte, Flagge knallt im Wind | „Dann teilen wir“, sagte Tanabe und reichte Mara die Hand — nicht militärisch, menschlich. | Mara Voss, Akari Tanabe |
+| 169 | Kommandantenzelt auf Shinju, Kartentisch, schlaffe Flagge, Wasserkonvoi in Hitze und Sandwind | Am Morgen des vierten Tages hing die Flagge über dem Hauptquartier schlaff an ihrer Stange, als schäme sie sich für das, was unter ihr geplant wurde. | Mara Voss, Akari Shimada, Denis Adeyemi |
+| 170 | Mara und Tanabe allein im Zelt, menschlicher Handschlag über der Karte, Flagge knallt im Wind | „Dann teilen wir“, sagte Tanabe und reichte Mara die Hand — nicht militärisch, menschlich. | Mara Voss, Akari Shimada |
 | 171 | Denis mit Papierbuch im Schatten eines Wasserwagens, Mara setzt sich zu ihm in den Sand | Denis rechnete mit Papier, wie immer, wenn er Angst hatte, dass ein System seine Spuren fraß. | Denis Adeyemi, Mara Voss |
 | 172 | Lina und Rin über handgezeichneter Wadi-Karte, Kreis um die Engstelle | Lina malte einen kleinen Kreis um die Engstelle: „Da. Das ist unsere Angst. Jetzt gehört sie uns, nicht denen.“ | Lina Park, Rin Hoshino |
 

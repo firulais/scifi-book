@@ -1,13 +1,13 @@
-# Luciana Prado: Spielkarten
+# Luciana Amorim: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Luciana Prado
+Name: Luciana Amorim
 Nr: 93
 Listen: Band 1 Mission 4 PanO 150; Band 1 Mission 4 PanO 300
 Unterzeile: PanOceania · Locust, Clandestine Action Team
-Ausweis: luciana-prado-ausweis
+Ausweis: luciana-amorim-ausweis
 Rolle: Tarnagentin | Agentin im verdeckten Einsatz.
 Rolle: Aus Deckung | Rifle und Ladung aus Deckung nutzen. | shield
 Rolle: Befehl | Deiner geht in den Team-Topf.
@@ -23,7 +23,7 @@ Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Boarding Shotgun ≤ 6 + A
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Luciana Prado · 2 kurze oder 1 lange Aktion
+Unterzeile: Luciana Amorim · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 4″ | 2 × Move: 4″ + 4″ | MOV 4-4
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
 Kachel: shoot | Boarding Shotgun | BS Attack | rot | ≤18 | 0–8″ · 2 Würfel | BS 12 | -
@@ -55,7 +55,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Luciana Prado.
+1. Nimm **1 Befehl** und aktiviere Luciana Amorim.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -73,7 +73,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Luciana Prado ans Ziel.
+3. Stell Luciana Amorim ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
@@ -99,7 +99,7 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Luciana Prado bleibt stehen.
+- Passt die Weite nicht: Luciana Amorim bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -128,7 +128,7 @@ Bis 4″ bewegen, und **niemand darf reagieren**.
 ## Ich bin dran | Schießen: Boarding Shotgun | BS Attack | shoot | rot | ≤18 | 2 Würfel | Ich will mit Boarding Shotgun schießen | BS:12 | KURZ | -
 
 ### Darf ich?
-- Luciana Prado **sieht** das Ziel und ist nicht im Nahkampf.
+- Luciana Amorim **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
@@ -143,7 +143,7 @@ Bis 4″ bewegen, und **niemand darf reagieren**.
 ## Ich bin dran | Schießen: Grenades | BS Attack | shoot | rot | ≤15 | 1 Würfel | Ich will mit Grenades schießen | BS:12 | KURZ | -
 
 ### Darf ich?
-- Luciana Prado **sieht** das Ziel und ist nicht im Nahkampf.
+- Luciana Amorim **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
@@ -187,7 +187,7 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 | Lage | Was geht |
 |---|---|
-| Luciana Prado **sieht** ihn | alles auf der Reaktionskarte |
+| Luciana Amorim **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 

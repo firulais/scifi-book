@@ -12,7 +12,7 @@ Mara Voss las den Einsatzbefehl zum dritten Mal. Ein Konvoi sollte Wasser, Medik
 
 „Das ist keine Route“, sagte Denis Adeyemi und legte sein Papierbuch auf den Kartentisch. „Das ist eine Einladung mit Rückantwort.“
 
-Kommandantin Akari Tanabe stand gegenüber, die Hände flach auf der Karte, als hielte sie Shinju fest, damit es nicht wegwehte. „Die Siedler brauchen das Wasser heute. Die Zeremonie braucht Zeugen heute. Wenn wir eines verschieben, verlieren wir das andere. Das wissen alle, die uns zusehen.“
+Kommandantin Akari Shimada stand gegenüber, die Hände flach auf der Karte, als hielte sie Shinju fest, damit es nicht wegwehte. „Die Siedler brauchen das Wasser heute. Die Zeremonie braucht Zeugen heute. Wenn wir eines verschieben, verlieren wir das andere. Das wissen alle, die uns zusehen.“
 
 „Und wer sieht zu?“, fragte Mara.
 
@@ -258,9 +258,9 @@ Sie legte das Glas weg und griff nach ihrem Gewehr. Nicht um zu schießen. Um zu
 
 Der Konvoi kam durch die Engstelle, aber das Wadi ließ ihn nicht los. Am Ausgang, wo die Straße sich zum Amami-Tal öffnete, stand ein Siedlerwagen quer, die Achse gebrochen, beladen mit Kindern, einer alten Frau und einem Mann, der mit beiden Händen winkte, als könnte Winken einen Konvoi anhalten, ohne dass jemand sterben musste. Es konnte. Mara hielt an.
 
-Shohei Iwata stieg aus, bevor der Wagen stand. „Das ist Familie Brenner“, rief er. „Marta Brenner, ihre Enkel, ihr Schwiegersohn Yusuf. Sie sollten nicht hier sein. Sie sollten im Tal warten.“
+Shohei Iwata stieg aus, bevor der Wagen stand. „Das ist Familie Brenner“, rief er. „Greta Brenner, ihre Enkel, ihr Schwiegersohn Yusuf. Sie sollten nicht hier sein. Sie sollten im Tal warten.“
 
-„Wir haben gehört, das Wasser kommt nicht“, sagte Marta Brenner, siebzig, staubig, würdevoll wie eine Königin ohne Land. „Da sind wir dem Wasser entgegengefahren. Das tut man, wenn man Durst hat und den Leuten mit Flaggen nicht glaubt.“
+„Wir haben gehört, das Wasser kommt nicht“, sagte Greta Brenner, siebzig, staubig, würdevoll wie eine Königin ohne Land. „Da sind wir dem Wasser entgegengefahren. Das tut man, wenn man Durst hat und den Leuten mit Flaggen nicht glaubt.“
 
 Hana Fujiwara war schon bei den Kindern, prüfte Pulse, verteilte Wasser in kleinen Schlucken. „Das kranke Kind ist im Tal“, sagte sie zu Mara. „Wenn wir hier die Brenners laden, verlieren wir zwanzig Minuten. Wenn wir sie hier lassen, verlieren wir sie vielleicht an die Hitze. Triage ist keine Mathematik, Leutnant. Sie ist die Kunst, zu sagen, wen man zuerst enttäuscht.“
 
@@ -330,7 +330,7 @@ Shohei sah sie an, wie ein Bauer einen Himmel ansieht, der Regen verspricht und 
 
 „Ich schicke den Mann, dem die Brenners vertrauen, mit den Brenners. Und ich fahre, damit Yu Jing keine Erklärung verliest, in der Ihr Land kein Staat ist.“
 
-„Mein Land“, sagte Shohei leise. „Ich habe ein Feld, Leutnant. Das Land gehört Leuten mit Flaggen. Mein Feld gehört mir, weil ich es gieße.“ Er stieg in den Wasserwagen, half Marta Brenner hinauf, setzte ein Kind neben sich. „Wenn Sie sterben, gieße ich Daichis Beet und Ihres dazu. Aber Sie haben kein Beet. Sie haben nur Befehle. Das ist der Unterschied zwischen uns, und er ist nicht zu Ihren Gunsten.“
+„Mein Land“, sagte Shohei leise. „Ich habe ein Feld, Leutnant. Das Land gehört Leuten mit Flaggen. Mein Feld gehört mir, weil ich es gieße.“ Er stieg in den Wasserwagen, half Greta Brenner hinauf, setzte ein Kind neben sich. „Wenn Sie sterben, gieße ich Daichis Beet und Ihres dazu. Aber Sie haben kein Beet. Sie haben nur Befehle. Das ist der Unterschied zwischen uns, und er ist nicht zu Ihren Gunsten.“
 
 Der Wagen fuhr zurück. Der Konvoi fuhr weiter, schneller, leichter, ärmer um einen Mann, der Namen kannte.
 
@@ -406,7 +406,7 @@ Ein falscher Konvoi. Yu Jings Plan hatte eine zweite Tür.
 
 Mara trat vor. Tanabe trat mit ihr vor. Das war der Moment, in dem aus einer Abmachung ein Bündnis wurde, weil Kameras Zeugen waren und Zeugen Schulden schufen, die man nicht löschen konnte.
 
-„Mein Name ist Mara Voss, Leutnantin, PanOceania, Kestrel angegliedert“, sagte sie. „Das ist Kommandantin Akari Tanabe, Shindenbutai. Unser Konvoi hat heute Wasser ins Amami-Tal gebracht, unter Beobachtung von Kameras, die nicht uns gehörten. Wir wurden aufgehalten, nicht durch Feinde, sondern durch Sand, Hitze und Pläne, die darauf bauten, dass wir aufeinander schießen oder Siedler im Stich lassen. Wir haben beides nicht getan.“
+„Mein Name ist Mara Voss, Leutnantin, PanOceania, Kestrel angegliedert“, sagte sie. „Das ist Kommandantin Akari Shimada, Shindenbutai. Unser Konvoi hat heute Wasser ins Amami-Tal gebracht, unter Beobachtung von Kameras, die nicht uns gehörten. Wir wurden aufgehalten, nicht durch Feinde, sondern durch Sand, Hitze und Pläne, die darauf bauten, dass wir aufeinander schießen oder Siedler im Stich lassen. Wir haben beides nicht getan.“
 
 Tanabe sprach weiter, ruhig, in drei Sprachen, wie eine Frau, die Kalligrafie mit echtem Pinsel schrieb und fehlerhafte Zeichen verbrannte. „Das Greater Independent Japan bittet nicht um Anerkennung als Gefallen. Es zeigt, was es tut: Es liefert Wasser. Es schützt Siedler, die nicht seine Bürger sind. Es steht neben PanOceania, ohne sich zu knien. Wenn das kein Staat ist, dann sagen Sie uns, was einer ist, und wir werden es lernen. Aber sagen Sie es mit Namen, nicht mit Erklärungen, die schon geschrieben waren, bevor wir ankamen.“
 
@@ -500,7 +500,7 @@ Tanabe nickte. „Dann decken Sie die Delegation. Und wenn jemand fragt, was Sie
 
 ## 193
 
-Der falsche Konvoi erreichte das Amami-Tal, als die Sonne ihren höchsten Punkt überschritt und die Hitze jede Entscheidung langsamer und jede Lüge schneller machte. Die Siedler kamen aus ihren Häusern, weil Wasserwagen Wasser bedeuteten, egal, welche Markierung sie trugen. Marta Brenner stand vorne, Yusuf neben ihr, Kinder hinter ihnen, und Shohei Iwata — der mit den Brenners zurückgefahren war oder mit dem Wasser im Tal geblieben, je nachdem, welchen Weg der Tag genommen hatte — trat vor, weil er die Gesichter kannte und die Wagen nicht.
+Der falsche Konvoi erreichte das Amami-Tal, als die Sonne ihren höchsten Punkt überschritt und die Hitze jede Entscheidung langsamer und jede Lüge schneller machte. Die Siedler kamen aus ihren Häusern, weil Wasserwagen Wasser bedeuteten, egal, welche Markierung sie trugen. Greta Brenner stand vorne, Yusuf neben ihr, Kinder hinter ihnen, und Shohei Iwata — der mit den Brenners zurückgefahren war oder mit dem Wasser im Tal geblieben, je nachdem, welchen Weg der Tag genommen hatte — trat vor, weil er die Gesichter kannte und die Wagen nicht.
 
 „Das sind nicht unsere“, sagte Shohei laut. „Daichi fährt nicht so. Hana sitzt nicht so. Das sind fremde Helme.“
 
@@ -514,7 +514,7 @@ Mara war noch eine Minute vom Tal entfernt, Tanabe neben ihr im Fahrzeug, Lina u
 
 „Und wenn sie schießen?“, rief Lina.
 
-Mara sah den Staub, die Häuser, Marta Brenners weiße Haare in der Sonne. „Dann schießen wir auf die, die schießen. Nicht auf Markierungen. Auf Hände. Auf Waffen. Auf Namen, die wir kennen.“
+Mara sah den Staub, die Häuser, Greta Brenners weiße Haare in der Sonne. „Dann schießen wir auf die, die schießen. Nicht auf Markierungen. Auf Hände. Auf Waffen. Auf Namen, die wir kennen.“
 
 Der zweite Schuss fiel. Jemand schrie. Ein Kind, vielleicht. Oder ein Mann, der ein Kind wegzog.
 
@@ -534,7 +534,7 @@ Ein Schuss schlug in den Sand vor ihnen. Ein zweiter in die Motorhaube. Tanabe z
 
 „Weiterfahren“, sagte Mara. „Langsam. Als wären wir Wasser.“
 
-Die Siedler sahen sie kommen und verstanden, was Siedler immer verstehen: Wer langsam kommt und nicht schießt, kommt für sie. Marta Brenner trat zur Seite und zog die Kinder hinter die Mauer. Yusuf öffnete das Tor zum Hof. Shohei stand in der Mitte der Straße und winkte sie durch, mit beiden Armen, wie ein Mann, der einen Fluss lenkt.
+Die Siedler sahen sie kommen und verstanden, was Siedler immer verstehen: Wer langsam kommt und nicht schießt, kommt für sie. Greta Brenner trat zur Seite und zog die Kinder hinter die Mauer. Yusuf öffnete das Tor zum Hof. Shohei stand in der Mitte der Straße und winkte sie durch, mit beiden Armen, wie ein Mann, der einen Fluss lenkt.
 
 Der falsche Konvoi zögerte. Seine Helme drehten sich. Der hohe Wagen versuchte zu wenden und blieb im Sand stecken, genau wie der echte am Morgen. Shinju war gerecht auf seine Art: Es fraß alle Räder gleich.
 
@@ -586,7 +586,7 @@ Lina und Rin liefen in das Tal, als andere noch rechneten, ob Laufen klug war. L
 
 „In die Häuser!“, rief Rin auf Japanisch, dann auf Englisch, dann in dem Siedlerdialekt, den Shohei ihr beigebracht hatte. „Weg von den Wagen! Die Wagen sind falsch! Die Menschen sind echt!“
 
-Lina zog Marta Brenner hinter eine Mauer, trug ein Kind, das nicht ihres war und sich an ihren Helm klammerte, und sah Rin, die Yusuf und zwei Enkel durch eine Gasse führte, die auf keiner Karte stand, außer auf ihrer.
+Lina zog Greta Brenner hinter eine Mauer, trug ein Kind, das nicht ihres war und sich an ihren Helm klammerte, und sah Rin, die Yusuf und zwei Enkel durch eine Gasse führte, die auf keiner Karte stand, außer auf ihrer.
 
 „Du kennst hier alles“, keuchte Lina.
 
@@ -614,7 +614,7 @@ Dann fiel der Schuss von der Anhöhe, von einem dritten Ort, von einem Mann alle
 
 Er fiel in den Staub des Amami-Tals, das er mit Wasser versorgt hatte, und sein letzter klarer Gedanke war, dass Daichis Beet gegossen werden musste und dass er es versprochen hatte und dass Versprechen auf Shinju eine Art von Wasser waren: Man gab sie weiter, oder sie verdunsteten.
 
-Marta Brenner schrie seinen Namen. Das war gut. Ein Tod ohne Namen wäre das Schlimmste gewesen. Shohei Iwata hatte einen Namen, und er wurde ausgesprochen.
+Greta Brenner schrie seinen Namen. Das war gut. Ein Tod ohne Namen wäre das Schlimmste gewesen. Shohei Iwata hatte einen Namen, und er wurde ausgesprochen.
 
 **[Weiter → 199]**
 
@@ -628,7 +628,7 @@ Daichi Mori hielt Shoheis Kopf, als er starb. Er war mit dem Wasserwagen gekomme
 
 Shohei lächelte, oder der Staub machte es so aussehen. Dann war er still.
 
-Der falsche Konvoi ergab sich, als Yuna die Anhöhe hielt und Reiko von der anderen Seite deckte und Noah den Söldner mit der zerschossenen Waffe brachte, lebendig, mit einem Namen, den er erst nicht sagen wollte: *Pavel Orlov*, Söldner, bezahlt von Silas Vane, Befehl: ein Bild erzeugen. Cross' Rettungseinheit kam an, als alles vorbei war, sauber, pünktlich für die Kameras, zu spät für Shohei.
+Der falsche Konvoi ergab sich, als Yuna die Anhöhe hielt und Reiko von der anderen Seite deckte und Noah den Söldner mit der zerschossenen Waffe brachte, lebendig, mit einem Namen, den er erst nicht sagen wollte: *Fjodor Lenkov*, Söldner, bezahlt von Silas Vane, Befehl: ein Bild erzeugen. Cross' Rettungseinheit kam an, als alles vorbei war, sauber, pünktlich für die Kameras, zu spät für Shohei.
 
 Tanabe stand neben Mara im Staub. „Wir haben den Konvoi gerettet. Die Zeremonie vielleicht. Die Menschen nicht alle.“
 
@@ -638,19 +638,19 @@ Tanabe stand neben Mara im Staub. „Wir haben den Konvoi gerettet. Die Zeremoni
 
 **[1]** Shoheis Namen sofort an Claire und die Delegation melden, für das Protokoll. [Gedenkliste: Shohei Iwata; Ruf: Wahrheit] → 200
 **[2]** Daichi bei Shohei lassen und selbst den falschen Konvoi sichern. [Beziehung: Daichi; Zeit −1] → 201
-**[3]** Noah Pavel Orlov verhören lassen, bevor Cross ihn übernimmt. [Information: Vane/Cross-Stab] → 202
+**[3]** Noah Fjodor Lenkov verhören lassen, bevor Cross ihn übernimmt. [Information: Vane/Cross-Stab] → 202
 **[4]** Reiko zur Rede stellen, vor Tanabe, über ihren Köder. [Wahrheit: Kempeitai; Bündnis: Risiko] → 203
-**[5]** Zweite Sicht: Marta Brenner wäscht Shoheis Gesicht mit dem Wasser, das er gebracht hat. [Zweite Sicht: Siedler] → 204
+**[5]** Zweite Sicht: Greta Brenner wäscht Shoheis Gesicht mit dem Wasser, das er gebracht hat. [Zweite Sicht: Siedler] → 204
 
 ## 200
 
-Mara öffnete den O-12-Kanal. „Claire. Für das Protokoll. Ein Toter. Name: Shohei Iwata, zweiundfünfzig, Jizamurai-Reservist, Bauer auf Shinju. Er stand zwischen einem falschen Konvoi mit JSA-Markierungen und Siedlern, die Wasser wollten. Er wurde von einem Söldner namens Pavel Orlov erschossen, bezahlt über Silas Vane, Befehl: ein Bild erzeugen. Der echte Konvoi hat Wasser geliefert. Das kranke Kind Emre ist auf dem Weg ins Krankenhaus. Die Zeremonie wurde verzögert, weil Menschen vorgingen.“
+Mara öffnete den O-12-Kanal. „Claire. Für das Protokoll. Ein Toter. Name: Shohei Iwata, zweiundfünfzig, Jizamurai-Reservist, Bauer auf Shinju. Er stand zwischen einem falschen Konvoi mit JSA-Markierungen und Siedlern, die Wasser wollten. Er wurde von einem Söldner namens Fjodor Lenkov erschossen, bezahlt über Silas Vane, Befehl: ein Bild erzeugen. Der echte Konvoi hat Wasser geliefert. Das kranke Kind Emre ist auf dem Weg ins Krankenhaus. Die Zeremonie wurde verzögert, weil Menschen vorgingen.“
 
 Claire schwieg einen Moment. „Ich protokolliere es. Mit Namen.“
 
 „Mit allen Namen. Daichi Mori hat gegraben und gehalten. Hana Fujiwara hat geteilt, was sie hatte. Yuna Kisaragi hat nicht laufen lassen. Reiko Amamiya hat gedeckt, was sie gefährdet hatte. Noah Bennett hat alle zurückgebracht, die er konnte. Denis Adeyemi hat die Wahrheit gesagt, mit seinem Namen darunter. Lina Park und Rin Hoshino haben Siedler in die Häuser gebracht. Kenjiro Sato hat gemeldet, was er sah, statt zu schweigen.“
 
-„Und Mara Voss und Akari Tanabe sind offen ins Tal gefahren“, sagte Claire. „Das protokolliere ich auch.“
+„Und Mara Voss und Akari Shimada sind offen ins Tal gefahren“, sagte Claire. „Das protokolliere ich auch.“
 
 Tanabe hörte zu. „Sie machen aus einem Gefecht eine Liste.“
 
@@ -678,7 +678,7 @@ Mara nickte. Sie verstand mehr von Bushido, als sie je in einem Buch gelesen hä
 
 ## 202
 
-Noah brachte Pavel Orlov in den Schatten eines Wasserwagens, bevor Cross' Leute ihn übernehmen konnten. Orlov war vierzig, müde, mit einer Hand, die Yunas Schuss gestreift hatte, und Augen, die schon viele Bilder erzeugt hatten.
+Noah brachte Fjodor Lenkov in den Schatten eines Wasserwagens, bevor Cross' Leute ihn übernehmen konnten. Orlov war vierzig, müde, mit einer Hand, die Yunas Schuss gestreift hatte, und Augen, die schon viele Bilder erzeugt hatten.
 
 „Ich sollte nicht töten“, sagte er. „Ich sollte schießen, damit sie schießen. Ein Bild. Vane sagte: Niemand stirbt für ein Bild, das ist das Schöne daran. Er hat gelogen. Oder er hat geglaubt, was er sagte, was schlimmer ist.“
 
@@ -706,7 +706,7 @@ Reiko Amamiya kam ins Tal, als alles vorbei war, mit ihrem Gewehr über der Schu
 
 „Warum?“, fragte Mara.
 
-Reiko sah auf Shoheis Körper, der unter einer Decke lag, die Marta Brenner gebracht hatte. „Weil ich Verrat rieche, auch wo keiner ist. Weil ich einmal einen echten Spion fand und einen zweiten erfand, damit der erste nicht Zufall war. Weil meine Kollegin mit Skrupeln versetzt wurde und ich geblieben bin und das für einen Beweis hielt, dass ich recht hatte.“ Sie atmete aus. „Shohei Iwata. Ich spreche den Namen aus. Ich werde ihn in meiner Akte führen, nicht als Kollateralschaden. Als meinen Fehler.“
+Reiko sah auf Shoheis Körper, der unter einer Decke lag, die Greta Brenner gebracht hatte. „Weil ich Verrat rieche, auch wo keiner ist. Weil ich einmal einen echten Spion fand und einen zweiten erfand, damit der erste nicht Zufall war. Weil meine Kollegin mit Skrupeln versetzt wurde und ich geblieben bin und das für einen Beweis hielt, dass ich recht hatte.“ Sie atmete aus. „Shohei Iwata. Ich spreche den Namen aus. Ich werde ihn in meiner Akte führen, nicht als Kollateralschaden. Als meinen Fehler.“
 
 Tanabe schwieg lange. „Sie bleiben im Dienst, Reiko. Nicht als Belohnung. Als Schuldnerin. Sie werden die Wahrheit über Vane und den falschen Konvoi mit mir zusammen schreiben, und wenn die Kempeitai Sie dafür versetzt, dann versetzt sie uns beide.“
 
@@ -716,7 +716,7 @@ Reiko nickte. Es war keine Vergebung. Es war ein Anfang, der weh tat, wie alle e
 
 ## 204
 
-Marta Brenner wusch Shohei Iwatas Gesicht mit Wasser aus dem echten Konvoi. Sie tat es langsam, mit einem Tuch, das sie aus ihrem Haus geholt hatte, und sie sprach dabei, nicht zu den Soldaten, sondern zu ihm.
+Greta Brenner wusch Shohei Iwatas Gesicht mit Wasser aus dem echten Konvoi. Sie tat es langsam, mit einem Tuch, das sie aus ihrem Haus geholt hatte, und sie sprach dabei, nicht zu den Soldaten, sondern zu ihm.
 
 „Du hast uns Wasser gebracht, als die Flaggen noch stritten, wem wir gehören. Du hast auf einen Dieb geschossen, der durstig war, und es nie vergessen, und deshalb hast du danach jedem Durstigen zuerst Wasser gegeben und dann Fragen gestellt. Dein Bruder lebt gut, Shohei. Du hast gut gelebt. Das ist nicht dasselbe, aber es ist mehr.“
 
@@ -784,7 +784,7 @@ Cross' Stimme im Funk wurde scharf wie ein Messer, das man zu oft geschliffen ha
 
 „Ich werfe eine Bühne weg. Die Anerkennung, wenn sie kommt, kommt für das, was wir tun, nicht für das, was wir zeigen. Heute haben wir Wasser geliefert und einen Mann verloren. Heute bleiben wir im Tal.“
 
-Sie blieben. Die Soldaten aßen mit den Siedlern, was da war: Brot, Datteln, Noahs zu scharfes Essen, das er aus dem Nichts kochte, wie Scarecrows aus dem Stein kamen. „Immer zu scharf, immer Absicht“, sagte er, und Marta Brenner lachte zum ersten Mal an diesem Tag und weinte gleich darauf, weil Lachen und Weinen Nachbarn waren.
+Sie blieben. Die Soldaten aßen mit den Siedlern, was da war: Brot, Datteln, Noahs zu scharfes Essen, das er aus dem Nichts kochte, wie Scarecrows aus dem Stein kamen. „Immer zu scharf, immer Absicht“, sagte er, und Greta Brenner lachte zum ersten Mal an diesem Tag und weinte gleich darauf, weil Lachen und Weinen Nachbarn waren.
 
 Lina saß neben Rin und schrieb June eine Nachricht, echt, nicht offiziell: *Ich lebe. Ein Mann namens Shohei ist tot. Ich habe eine Freundin namens Rin, die Karten auswendig kann und Angst in Kreise malt. Komm nicht hierher. Warte auf mich. Ich komme zurück.*
 
@@ -800,7 +800,7 @@ Mara sah Tanabe an, die mit Yusuf sprach, ernsthaft, über Bewässerung. „Das 
 
 Mara ging zu Cross, als die Rettungseinheit ihre sauberen Wagen in Reihen stellte für Bilder, die niemand mehr brauchte. Denis ging mit ihr, sein Papierbuch in der Hand wie ein Schild, das aus Wahrheit bestand.
 
-„Oberstin“, sagte Mara. „Pavel Orlov sagt, eine Stimme mit kolonialem Akzent habe gesagt: Kestrel braucht einen Zwischenfall, den es lösen kann. Denis hat den Kestrel-Code im Störsender. Claire hat das Protokoll. Noah hat die Speicherkarte. Reiko schreibt ihre Schuld auf. Was schreiben Sie?“
+„Oberstin“, sagte Mara. „Fjodor Lenkov sagt, eine Stimme mit kolonialem Akzent habe gesagt: Kestrel braucht einen Zwischenfall, den es lösen kann. Denis hat den Kestrel-Code im Störsender. Claire hat das Protokoll. Noah hat die Speicherkarte. Reiko schreibt ihre Schuld auf. Was schreiben Sie?“
 
 Cross sah sie an, fünfzig Jahre alt, Kolonialoffizierin, eine Frau, die Krisen ohne Schlagzeilen beendete und Menschen als Werkzeug benutzte und es Vertrauen nannte. „Sie beschuldigen mich, Voss.“
 
@@ -828,7 +828,7 @@ Tanabe sah sie an, wie sie am Morgen die Karte angesehen hatte, als hielte sie S
 
 Tanabe atmete aus. „Dann halten wir die Zeremonie kurz und ehrlich und gehen danach ins Tal. Beides. Nicht alles retten, aber beides versuchen und den Preis selbst zahlen, statt ihn Siedlern zu schicken. Das habe ich von einer Leutnantin gelernt, die Container öffnet und Staaten.“
 
-Sie gingen gemeinsam auf die Plattform, sprachen Shoheis Namen, lieferten keine Erklärung, die schon geschrieben war, und gingen danach ins Tal, wo Marta Brenner ihnen Wasser gab, als wären sie Gäste und nicht Soldaten. Kenjiro Sato servierte Tee im Tal, exakt, für Gäste, die er sich aussuchte: Marta, Yusuf, Daichi, Mara. Es war die beste Teezeremonie des Tages, weil niemand sie filmte.
+Sie gingen gemeinsam auf die Plattform, sprachen Shoheis Namen, lieferten keine Erklärung, die schon geschrieben war, und gingen danach ins Tal, wo Greta Brenner ihnen Wasser gab, als wären sie Gäste und nicht Soldaten. Kenjiro Sato servierte Tee im Tal, exakt, für Gäste, die er sich aussuchte: Marta, Yusuf, Daichi, Mara. Es war die beste Teezeremonie des Tages, weil niemand sie filmte.
 
 „Ein Bündnis“, sagte Tanabe leise zu Mara, als die Sterne über Shinju aufgingen, fremd und klar.
 
@@ -946,7 +946,7 @@ Danach saßen sie still und hörten Noahs Kochtopf klappern und Denis' Stift kra
 
 Noah brachte Mara eine Schüssel von dem zu scharfen Essen, das er für Leute kochte, die nicht schlafen konnten. Sie aß, hustete, lachte, weinte ein bisschen, was am Essen lag oder an allem.
 
-„Du hast gesagt, du bringst alle zurück“, sagte sie. „Heute hast du alle zurückgebracht, außer Shohei. Und Pavel Orlov lebendig. Das ist mehr, als die Pläne vorgesehen hatten.“
+„Du hast gesagt, du bringst alle zurück“, sagte sie. „Heute hast du alle zurückgebracht, außer Shohei. Und Fjodor Lenkov lebendig. Das ist mehr, als die Pläne vorgesehen hatten.“
 
 Noah setzte sich neben sie, den Schnitt am Arm verbunden, Staub noch in den Augenbrauen. „Mein Partner hieß Elias Grant. Er stand zu lange, damit ich wegkam. Ich sage den Namen selten. Scarecrows sollen keine Namen kennen, heißt es. Ich kenne seinen. Ich kenne jetzt auch Shohei Iwata. Und Sachiko Arai, von Yuna. Und Emre, der lebt. Das ist meine Liste. Sie wird länger, je besser ich werde. Das ist der Preis dafür, alle zurückzubringen: Man merkt sich die, die es nicht geschafft haben.“
 
@@ -1000,7 +1000,7 @@ Mara las die Liste laut vor. Name für Name, klar, langsam, wie man Wasser verte
 
 Als sie zu den fehlenden Namen kam, las sie zuerst: „Shohei Iwata, zweiundfünfzig, Bauer auf Shinju, Jizamurai-Reservist, gestorben im Amami-Tal, als er Siedler beschützte. Er steht nicht auf der Liste, weil er tot ist. Er gehört darauf, weil er gelebt hat, wie ein Bürger lebt, bevor es Papier dafür gibt.“
 
-Daichi senkte den Kopf. Marta Brenner, die Claire hereingelassen hatte, sagte laut: „Shohei Iwata.“ Yusuf sagte es. Die Kinder sagten es.
+Daichi senkte den Kopf. Greta Brenner, die Claire hereingelassen hatte, sagte laut: „Shohei Iwata.“ Yusuf sagte es. Die Kinder sagten es.
 
 Mara las weiter: die Siedler, die Wasser bekommen hatten, die Soldaten beider Seiten, die gegraben, getragen, gedeckt hatten, Emre, der lebte, Sachiko Arai, die nicht mehr lebte und trotzdem genannt wurde, Elias Grant, den Noah ihr gegeben hatte. Sie las, bis die Liste kein Papier mehr war, sondern ein Raum voller Menschen, die einander hörten.
 
@@ -1048,7 +1048,7 @@ Die Liste lag auf dem Tisch, länger, ehrlicher, schwerer. Papier, das Namen tru
 
 ## 221
 
-Sie holten die Siedler ins Hauptquartier. Marta Brenner kam mit Yusuf und den Enkeln, andere Familien aus dem Amami-Tal, staubig, würdevoll, mit Wasserflaschen in den Händen, als wären sie Beweise. Kenjiro Sato servierte Tee, exakt, für Gäste, die er sich aussuchte, und heute wählte er alle.
+Sie holten die Siedler ins Hauptquartier. Greta Brenner kam mit Yusuf und den Enkeln, andere Familien aus dem Amami-Tal, staubig, würdevoll, mit Wasserflaschen in den Händen, als wären sie Beweise. Kenjiro Sato servierte Tee, exakt, für Gäste, die er sich aussuchte, und heute wählte er alle.
 
 „Sagen Sie Ihre Namen“, sagte Tanabe. „Selbst. Damit keine Liste Sie vergisst, weil ein Schreiber Sie nicht kannte.“
 
@@ -1070,7 +1070,7 @@ Hana Fujiwara kam vom Krankenhaus, müde bis in die Knochen, mit dem Geruch von 
 
 „Emre ist aufgewacht“, sagte sie. „Sein erster Satz war: *Hat das Wasser gewonnen?* Seine Mutter hat ihm erzählt, dass Mara Voss angehalten hat und Daichi Mori gegraben hat und Shohei Iwata gestanden hat, wo er stehen musste. Er hat gefragt, ob Shohei auch Wasser bekommen hat. Ich habe gesagt: Shohei hat Wasser gebracht. Das ist die Wahrheit, die ein Neunjähriger tragen kann. Den Rest erzählen wir ihm, wenn er alt genug ist.“
 
-Stille im Hauptquartier. Daichi senkte den Kopf. Marta Brenner weinte, leise, würdevoll. Lina und Rin hielten einander fest. Noah in seiner Ecke sagte, so leise, dass nur Mara es hörte: „Einer mehr, der antwortet. Emre. Ich zähle ihn zweimal, vor Freude.“
+Stille im Hauptquartier. Daichi senkte den Kopf. Greta Brenner weinte, leise, würdevoll. Lina und Rin hielten einander fest. Noah in seiner Ecke sagte, so leise, dass nur Mara es hörte: „Einer mehr, der antwortet. Emre. Ich zähle ihn zweimal, vor Freude.“
 
 Hana sah auf die Namensliste. „Schreiben Sie Emre darauf. Nicht als Bürger. Als Zeugen, dass Wasser wichtiger war als eine Zeremonie und dass ein Kind lebt, weil Soldaten angehalten haben, statt pünktlich zu sein. Und schreiben Sie Shohei Iwata darauf, weil er tot ist und trotzdem dazugehört. Triage ist die Kunst, zu sagen, wen man zuerst enttäuscht. Heute enttäuschen wir die Liste, damit die Menschen stimmen.“
 

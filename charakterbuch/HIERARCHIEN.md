@@ -25,17 +25,17 @@ PanOceania, von der Regierung bis zum Team im Hafen.
               - 2 | Er ist der Hacker und schreibt mit, was geschieht.
                 - 3 | Sie ist die Jüngste und will dazugehören.
               - +Verstärkungen im Team: 73-78, 80-82, 84-90, 92, 93, 96-106, 108-110, 119-122, 126, 128, 130-132, 168-170
-~ 4 40 | Jorge Santos, der Hafenmeister, schuldet Hauptmann Ibarra einen Gefallen.
+~ 4 40 | Baltasar Coelho, der Hafenmeister, schuldet Hauptmann Ibarra einen Gefallen.
 ~ 1 5 | Tomas ist Maras kranker Bruder. Sie will ihn retten, er will selbst entscheiden.
 ~ 1 17 | Selin, die Ärztin, stand Mara einmal nahe.
-~ 31 39 | Die Bürgermeisterin Lucia Prado bittet Oberst Braga, ihre Stadt aus den Berichten herauszuhalten.
+~ 31 39 | Die Bürgermeisterin Graciela Prado bittet Oberst Braga, ihre Stadt aus den Berichten herauszuhalten.
 ~ 32 35 | Die Botschafterin Amara Diallo warnt Generalin Andrade, dass man den Hafen beobachtet.
 ~ 32 46 | Generalin Andrade lässt alle Beteiligten vom künstlichen Prüfer A-12 überprüfen.
 ~ 2 18 | Aisha ist Denis' Frau und arbeitet nachts in der Klinik.
 ~ 3 19 | June ist Linas Freundin und wartet zu Hause auf sie.
 ! 1 | Ab Band 2 wird Mara an die Kestrel-Truppe ausgeliehen.
 ! 1 | Ab Band 4 kündigt Mara. Denis führt dann das Team.
-! 1 | Ab Band 5 ist Hauptmannin Vera Lindqvist ihre Vorgesetzte.
+! 1 | Ab Band 5 ist Hauptmannin Hedda Lindqvist ihre Vorgesetzte.
 
 ## stadt | Porto Azul: Rathaus und Hafen | 1
 Die Stadt, in der alles beginnt. Hier gilt kein militärischer Rang.
@@ -65,7 +65,7 @@ Wer in Porto Azul und darüber hinaus die Kranken versorgt.
   - 15 | Er ist Arzt in einer Klinik, die nicht nach Namen fragt.
     - 27 | Er hilft in der Klinik.
 ~ 44 36 | Omar Selim handelt mit Silk, dem wichtigsten Rohstoff, und arbeitet mit Dr. al-Rashid.
-~ 41 39 | Die Klinikleiterin Dr. Rocha ist auf die Bürgermeisterin Lucia Prado angewiesen.
+~ 41 39 | Die Klinikleiterin Dr. Rocha ist auf die Bürgermeisterin Graciela Prado angewiesen.
 
 ## o12 | O-12, die Weltversammlung | 1
 O-12 beobachtet, ob sich die Mächte an die Regeln halten.
@@ -153,7 +153,7 @@ Die Nomaden leben auf Raumschiffen. An Bord zählt das Schiff, nicht der Rang vo
     - +Gedenkliste: 197
 ~ 57 58 | Mario und Elena Quintana halten das Leben an Bord zusammen.
 ~ 11 10 | Noa ist Yaras Kind.
-~ 197 196 | Pavel Orlov und Funmi Okafor stehen als Namen auf den Gedenk- und Aktenlisten.
+~ 197 196 | Fjodor Lenkov und Funmi Okafor stehen als Namen auf den Gedenk- und Aktenlisten.
 
 ## tunguska | Das Prüfteam aus Tunguska | 3
 Es kommt an Bord, um Schulden und Akten zu prüfen.
@@ -188,8 +188,8 @@ Wer entscheidet, wessen gespeichertes Leben zurückkehren darf.
       - 176 | Er ist Rekrut.
   - 202 | Er ist Arzt und Beobachter. Befehle gibt er nicht, er bezeugt.
   - 177 | Sie ist die Archivarin und prüft jeden Stempel.
-~ 178 177 | Caspar Vane verkauft Plätze auf der Warteliste, die Noemi Sartor in keiner Akte findet.
-~ 202 19 | Pater Anselm sorgt dafür, dass June als Angehörige gehört wird.
+~ 178 177 | Caspar Roux verkauft Plätze auf der Warteliste, die Noemi Sartor in keiner Akte findet.
+~ 202 19 | Pater Benedikt sorgt dafür, dass June als Angehörige gehört wird.
 
 ## rand | Am Rand der Geschichte | 1
 Menschen ohne feste Befehlskette, die trotzdem dazugehören.

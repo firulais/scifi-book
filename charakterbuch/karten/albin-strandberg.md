@@ -1,35 +1,35 @@
-# Mateo Ferreira: Spielkarten
+# Albin Strandberg: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Mateo Ferreira
-Nr: 80
-Listen: Band 1 Mission 5 PanO 150; Band 1 Mission 5 PanO 300; Band 2 Mission 4 Kestrel 150; Band 2 Mission 4 Kestrel 300
-Unterzeile: PanOceania · Bca Magistrates
-Ausweis: mateo-ferreira-ausweis
-Rolle: Bca-Magistrat | Spricht Recht, wo andere befehlen.
-Rolle: Waffen-Tipp | Stun Pistol stoppt, Combi Rifle trifft. | shield
+Name: Albin Strandberg
+Nr: 161
+Listen: Band 2 Mission 1 Kestrel 300; Band 2 Mission 2 Kestrel 300; Band 2 Mission 3 Kestrel 300; Band 2 Mission 4 Kestrel 300; Band 2 Mission 5 Kestrel 300
+Unterzeile: Kestrel Colonial Force · Fireflies Clandestine Demo Squad
+Ausweis: albin-strandberg-ausweis
+Rolle: Ruhiger Retter | Ruhiger Firefly, holt Kameraden raus.
+Rolle: Nahkampf-Tipp | MP nah, Panzerfaust und Ladung bereit. | shield
 Rolle: Befehl | Deiner geht in den Team-Topf.
 Wert: MOV | 4-4 | Inch
-Wert: BS | 12 | Schuss
-Wert: PH | 10 | Körper
+Wert: BS | 13 | Schuss
+Wert: PH | 11 | Körper
 Wert: WIP | 13 | Kopf
-Wert: ARM | 1 | Panzer
-Klein: CC 15 · BTS 3 · VITA 1 · S 2 · 21 Pkt · 0 SWC
-Waffe: waffe-combi-rifle | Combi Rifle · 3 Würfel | g 1 15 0–16″ ; y 1 9 16–32″ ; o 1 6 32–48″ ; x 1 ✕ weiter
-Waffe: - | Heavy Pistol · 2 Würfel | g 1 15 0–8″ ; y 1 12 8–16″ ; o 1 6 16–24″ ; x 1 ✕ weiter
-Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Combi Rifle ≤ 7 + ARM · Heavy Pistol ≤ 6 + ARM
+Wert: ARM | 2 | Panzer
+Klein: CC 17 · BTS 6 · VITA 1 · S 2 · 19 Pkt · 0 SWC
+Waffe: - | Submachine Gun · 3 Würfel | g 1 16 0–8″ ; g 1 13 8–16″ ; y 1 10 16–24″ ; o 1 7 24–32″ ; x 1 ✕ weiter
+Waffe: - | Panzerfaust · 1 Würfel | y 1 10 0–8″ ; g 1 13 8–16″ ; g 1 16 16–32″ ; y 1 10 32–48″ ; x 1 ✕ weiter
+Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Submachine Gun ≤ 7 + ARM · Panzerfaust ≤ 6 + ARM/2, 3 Würfe
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Mateo Ferreira · 2 kurze oder 1 lange Aktion
+Unterzeile: Albin Strandberg · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 4″ | 2 × Move: 4″ + 4″ | MOV 4-4
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
-Kachel: shoot | Combi Rifle | BS Attack | rot | ≤15 | 0–16″ · 3 Würfel | BS 12 | waffe-combi-rifle
-Kachel: shoot | Heavy Pistol | BS Attack | rot | ≤15 | 0–8″ · 2 Würfel | BS 12 | -
-Kachel: cc | Nahkampf | CC Attack | orange | ≤15 | nur Base an Base | CC 15
-Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
+Kachel: shoot | Submachine Gun | BS Attack | rot | ≤16 | 0–8″ · 3 Würfel | BS 13 | -
+Kachel: shoot | Panzerfaust | BS Attack | rot | ≤16 | 16–32″ · 1 Würfel | BS 13 | -
+Kachel: cc | Nahkampf | CC Attack | orange | ≤17 | nur Base an Base | CC 17
+Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
 Kachel: reset | Reset | Reset | blau | ≤13 | gegen Hacker | WIP 13
 Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -
 Lang: move | Vorsichtig | Cautious Move | blau | 4″ | ungesehen
@@ -43,20 +43,20 @@ Titel: Reaktion!
 Unterzeile: Feind handelt · du wählst 1 · kostet nichts
 Schritte: Siehst du ihn? ; Wähle 1 ; Würfeln
 Kachel: idle | Nichts | Idle | grau | — | nicht auffallen | -
-Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
-Kachel: shoot | Combi Rifle | BS Attack | rot | ≤15 | 0–16″ · 1 Würfel | BS 12 | waffe-combi-rifle
-Kachel: shoot | Heavy Pistol | BS Attack | rot | ≤15 | 0–8″ · 1 Würfel | BS 12 | -
-Kachel: cc | Nahkampf | CC Attack | orange | ≤15 | nur Base an Base | CC 15
+Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
+Kachel: shoot | Submachine Gun | BS Attack | rot | ≤16 | 0–8″ · 1 Würfel | BS 13 | -
+Kachel: shoot | Panzerfaust | BS Attack | rot | ≤16 | 16–32″ · 1 Würfel | BS 13 | -
+Kachel: cc | Nahkampf | CC Attack | orange | ≤17 | nur Base an Base | CC 17
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
 Kachel: reset | Reset | Reset | blau | ≤13 | gegen Hacker | WIP 13
-Kachel: shield | Getroffen | Saving Roll | blau | ≤8 | gegen Gewehr, Deckung 11 | ARM 1
+Kachel: shield | Getroffen | Saving Roll | blau | ≤9 | gegen Gewehr, Deckung 12 | ARM 2
 Band: Nicht vergessen
 Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Mateo Ferreira.
+1. Nimm **1 Befehl** und aktiviere Albin Strandberg.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -74,13 +74,15 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Mateo Ferreira ans Ziel.
+3. Stell Albin Strandberg ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
 | 1 × Bewegen | bis 4″ |
 | 2 × Bewegen | bis 4″ + 4″ |
 | 1 × Bewegen, liegend | bis 2″ |
+
+In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 
 ## Ich bin dran | Hindernis | Move / Jump / Climb | jump | grün | ? | erst die Höhe prüfen | Da ist etwas im Weg | - | - | -
 
@@ -98,7 +100,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Mateo Ferreira bleibt stehen.
+- Passt die Weite nicht: Albin Strandberg bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -116,59 +118,64 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | Vorsichtig bewegen | Cautious Movement | move | blau | 4″ | lang · keine Reaktion | Ich will ungesehen weiter | MOV:4-4 | LANG | -
 
 ### Darf ich?
-- **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker und ihrer Kontrollzone (8″).
+- **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker.
 - Du bist nicht markiert (Targeted).
 
+**Stealth:** Kontrollzonen und Hackbereiche der Feinde stören nicht.
 
 ### Wirkung
 Bis 4″ bewegen, und **niemand darf reagieren**.
 
-## Ich bin dran | Schießen: Combi Rifle | BS Attack | shoot | rot | ≤15 | 3 Würfel | Ich will mit Combi Rifle schießen | BS:12 | KURZ | waffe-combi-rifle
+## Ich bin dran | Schießen: Submachine Gun | BS Attack | shoot | rot | ≤16 | 3 Würfel | Ich will mit Submachine Gun schießen | BS:13 | KURZ | -
 
 ### Darf ich?
-- Mateo Ferreira **sieht** das Ziel und ist nicht im Nahkampf.
+- Albin Strandberg **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–16″ | **15** | 12 |
-| 16–32″ | **9** | 6 |
-| 32–48″ | **6** | 3 |
+| 0–8″ | **16** | 13 |
+| 8–16″ | **13** | 10 |
+| 16–24″ | **10** | 7 |
+| 24–32″ | **7** | 4 |
 
 ### Nach dem Treffer
 - Je Treffer rettet das Ziel: W20 **≤ 7 + ARM**, in Deckung +3.
+- Army-Zusatz: **BS Attack (SR-1)**
 
-## Ich bin dran | Schießen: Heavy Pistol | BS Attack | shoot | rot | ≤15 | 2 Würfel | Ich will mit Heavy Pistol schießen | BS:12 | KURZ | -
+## Ich bin dran | Schießen: Panzerfaust | BS Attack | shoot | rot | ≤16 | 1 Würfel | Ich will mit Panzerfaust schießen | BS:13 | KURZ | -
 
 ### Darf ich?
-- Mateo Ferreira **sieht** das Ziel und ist nicht im Nahkampf.
+- Albin Strandberg **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–8″ | **15** | 12 |
-| 8–16″ | **12** | 9 |
-| 16–24″ | **6** | 3 |
+| 0–8″ | **10** | 7 |
+| 8–16″ | **13** | 10 |
+| 16–32″ | **16** | 13 |
+| 32–48″ | **10** | 7 |
 
 ### Nach dem Treffer
-- Je Treffer rettet das Ziel: W20 **≤ 6 + ARM**, in Deckung +3.
+- Je Treffer rettet das Ziel: W20 **≤ 6 + ARM/2, 3 Würfe**, in Deckung +3.
+- Army-Zusatz: **BS Attack (SR-1)**
 
-## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤12 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:12 | LANG | -
+## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤13 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:13 | LANG | -
 
 ### So geht's
-1. „Unterdrückungsfeuer“ mit **Combi Rifle** ansagen. Kein Wurf.
-2. Marker neben Mateo Ferreira legen.
+1. „Unterdrückungsfeuer“ mit **Submachine Gun** ansagen. Kein Wurf.
+2. Marker neben Albin Strandberg legen.
 3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
 
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| bis 16″ | **12** | 9 |
-| 16–24″ | **9** | 6 |
+| bis 16″ | **13** | 10 |
+| 16–24″ | **10** | 7 |
 
 Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 
 ### Wann ist es vorbei?
-- Du gibst Mateo Ferreira wieder einen Befehl oder reagierst anders.
+- Du gibst Albin Strandberg wieder einen Befehl oder reagierst anders.
 - Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤16 | kurz · WIP-Wurf | Da ist ein getarnter Marker | WIP:13 | KURZ | -
@@ -180,12 +187,12 @@ Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 | 32–48″ | **10** | **7** |
 | 48–96″ | **7** | **4** |
 
-## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤15 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:15 | KURZ | -
+## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤17 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:17 | KURZ | -
 
 ### So geht's
 1. Die Bases **berühren** sich.
-2. W20 ≤ **15** ist ein Treffer.
-3. Das Ziel rettet: W20 **≤ 8 + ARM** (CC Weapon).
+2. W20 ≤ **17** ist ein Treffer.
+3. Das Ziel rettet: W20 **≤ 6 + ARM/2, 3 Würfe** (D-Charges).
 
 ## Ich bin dran | Hinlegen und Deckung | Prone / Partial Cover | shield | blau | −3 | für den Schützen | Ich will mich schützen | - | - | -
 
@@ -202,20 +209,20 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 | Lage | Was geht |
 |---|---|
-| Mateo Ferreira **sieht** ihn | alles auf der Reaktionskarte |
+| Albin Strandberg **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 
 Eine Reaktion pro feindlichem Befehl. Wer sie nicht ansagt, verliert sie.
 
-## Der Feind handelt | Ausweichen | Dodge | dodge | violett | ≤10 | PH-Wurf · dann 2″ | Ich will ausweichen | PH:10 | KURZ | -
+## Der Feind handelt | Ausweichen | Dodge | dodge | violett | ≤11 | PH-Wurf · dann 2″ | Ich will ausweichen | PH:11 | KURZ | -
 
 ### So geht's
-1. W20 ≤ **10**.
+1. W20 ≤ **11**.
 2. Ein Wurf gilt gegen **alle** Angriffe dieses Befehls.
 3. Erfolg: nicht getroffen und bis **2″** bewegen.
 
-### Meine Zahl ist nur 7, wenn
+### Meine Zahl ist nur 8, wenn
 - der Feind näher als 8″ ist, ich ihn aber **nicht sehe**, oder
 - ich einer Schablone ohne Sicht auf den Schützen ausweiche, oder
 - die Schablone von einer Mine oder anderen Falle kommt.
@@ -243,10 +250,10 @@ Niemand hält dagegen: **gleich oder kleiner** als deine Zahl = Erfolg.
 ### Kritisch
 Genau deine Zahl: schlägt jeden normalen Wurf. Haben beide einen Kritischen, scheitern beide.
 
-## Mir passiert etwas | Getroffen | Saving Roll | shield | rot | ≤8 | Rettungswurf gegen ein Gewehr | Ich werde getroffen | ARM:1 | - | -
+## Mir passiert etwas | Getroffen | Saving Roll | shield | rot | ≤9 | Rettungswurf gegen ein Gewehr | Ich werde getroffen | ARM:2 | - | -
 
 ### Retten: 1 W20 je Treffer
-Zahl = **Stärke der feindlichen Waffe + ARM 1** (oder BTS 3, wenn die Waffe das verlangt). In Deckung +3.
+Zahl = **Stärke der feindlichen Waffe + ARM 2** (oder BTS 6, wenn die Waffe das verlangt). In Deckung +3.
 
 ### Aushalten
 | Wunden | Zustand |
@@ -270,27 +277,55 @@ WIP-Wurf ≤ **13**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** s
 | 2. | sonst bis 2″ in Deckung |
 | 3. | sonst hinlegen |
 
-## Mir passiert etwas | Nachfolge | Chain of Command | idle | blau | ✓ | du übernimmst | Der Lieutenant fällt aus | - | - | -
+## Ich bin dran | Fireteam bilden | Fireteam | move | orange | 3 | Figuren höchstens | Mit wem gehe ich als Team? | - | - | -
 
-Fällt der Lieutenant aus und du stehst noch, wirst **du** sofort Lieutenant. Die Armee bleibt regulär.
+**KESTREL Fireteams** (Duo (2), Haris (3)): Griffin, Firefly, Hetkari.
 
-## Ich bin dran | Teammeister | FT Master | idle | blau | +2″ | oder alle regulär | Was bringe ich dem Team? | - | - | -
+**ARMORED Fireteams** (Duo (2)): Tikbalang, Squalo Mk-II, Maximus Optimate, Firefly, Bulleteer.
 
-Im Fireteam sind alle Mitglieder **regulär**. Sind sie es schon, darf das Team bis **10″** von dir entfernt sein.
+### So geht's
+- Beim Aufstellen einen **Anführer** markieren. Später kostet ein neues Team 1 Command-Token.
+- **1 regulärer Befehl** aktiviert das ganze Team.
+- Alle bleiben in der Kontrollzone (8″) des Anführers.
+- Bewegen, Ausweichen und Reset machen alle. Alles andere macht nur der Anführer.
 
-Gilt für: Jackals.
+## Ich bin dran | Fireteam Boni | Fireteam Bonuses | shield | orange | + | gelten zusammen | Was bringt mir das Team? | - | - | -
 
-## Ich bin dran | Spezialist | Specialist Operative | idle | blau | ✓ | für Missionsziele | Darf ich das Missionsziel bedienen? | - | - | -
+| Stufe | Dafür nötig | Bonus für alle |
+|---|---|---|
+| 1 | verschiedene Einheiten | ein Befehl für alle |
+| 2 | 2 aus derselben Einheit | Schießen: 1 Würfel mehr, 1 streichen |
+| 3 | 3 aus derselben Einheit | +3 Entdecken, +1 Ausweichen |
 
-In Missionen zählst du als **Spezialist**.
+### Das Team endet oder du fliegst raus
+- Anführer bewusstlos, tot oder abgeschnitten: Team aufgelöst.
+- Du bist weiter als 8″ vom Anführer weg.
+- Du gehst in Unterdrückungsfeuer oder wirst zum Marker.
+- Du sagst eine andere Reaktion an als das Team.
 
-## Mir passiert etwas | Gegenspionage | Counterintelligence | idle | blau | 1 | Befehl statt mehr | Der Gegner stört meine Befehle | - | - | -
+Zurück kannst du am Ende der nächsten Statusphase, wenn du wieder nah genug bist.
 
-Stört der Gegner eure Befehle mit einem Command-Token, verliert ihr nur **einen**. Gilt, solange du auf dem Tisch stehst.
+## Ich bin dran | Schuss-Extra | BS Attack | shoot | rot | + | gilt beim Schießen | Was ist an meinem Schuss besonders? | - | - | -
 
-## Ich bin dran | Gesichtsprüfung | Biometric Visor | eye | blau | 0 | Abzug gegen Verkleidete | Ist das wirklich ein Freund? | - | - | -
+- **SR−1:** Das Ziel hat beim Retten −1.
 
-Gegen Verkleidete (Impersonation-1) hast du keinen Abzug. Ihr Überraschungsangriff wirkt nicht, wenn du sie siehst.
+## Ich bin dran | Repeater legen | Deployable Repeater | reset | violett | 3 | Stück im Spiel | Ich lege einen Repeater | - | KURZ | -
+
+Kurze Aktion „Gerät ablegen“. Er erweitert den Hackbereich deiner Hacker um **8″** um den Marker. Er hat STR 1.
+
+## Ich bin dran | Unteroffizier | NCO | idle | blau | +1 | Befehl vom Lieutenant | Darf ich den Lt-Befehl nutzen? | - | - | -
+
+Du darfst den besonderen Befehl des Lieutenants als taktischen Befehl selbst verwenden.
+
+## Ich bin dran | Schleichen | Stealth | move | grün | ✓ | nur in deinem Zug | Ich will unbemerkt näher | - | - | -
+
+- Bei Bewegen oder Nichts reagiert nur, wer dich **sieht**.
+- Vorsichtig bewegen geht auch in feindlichen Kontrollzonen und Hackbereichen.
+- Nicht gegen Sixth Sense, Combat Instinct oder Minen. Nicht, wenn du markiert bist.
+
+## Der Feind handelt | Albedo | Albedo | shield | blau | −6 | für Visiere | Jemand zielt mit Spezialvisier | - | - | -
+
+Feinde mit Multispektralvisier oder Marksmanship haben **−6**, wenn sie auf dich schießen oder dich entdecken wollen.
 
 ## Mir passiert etwas | Immunität | Immunity | shield | grün | ✓ | Shock | Wirkt die Spezialmunition? | - | - | -
 
@@ -299,18 +334,19 @@ Gegen **Shock** gilt: Der Treffer zählt wie normale Munition, ohne Sonderwirkun
 ## Mir passiert etwas | Was kann ich noch? | Skills | idle | blau | + | steht so in der Army | Habe ich Besonderes? | - | - | -
 
 ### Fähigkeiten
-- Counterintelligence
-- FT Master (Jackals)
+- BS Attack (SR-1)
 - Immunity (Shock)
-- Specialist Operative
-- Chain of Command
+- Stealth
+- NCO
+- Terrain (Total)
 
 ### Ausrüstung
-- Biometric Visor
+- Albedo (-6)
+- Deployable Repeater
 
 ### Weitere Waffen
-- Nanopulser
-- Stun Pistol (+1B)
+- D-Charges
+- Pistol
 - CC Weapon
 
 Zu Waffen ohne eigene Karte stehen die Regeln im Infinity-Wiki.

@@ -30,13 +30,13 @@ Sela musste entscheiden, wie ALEPH helfen konnte, ohne sich etwas zu nehmen.
 
 ## 170
 
-Kian glitt durch den Wartungsschacht über der Schleuse. Niemand sah ihn, auch kein Messgerät. Unter ihm hielten Mara und Hauptmannin Vera Lindqvist den ersten Angriff auf. Kian sah, was die Wache nicht sah: Die Angreifer trugen Ausweise der Station. Die Ausweise waren gefälscht, aber sehr gut gemacht.
+Kian glitt durch den Wartungsschacht über der Schleuse. Niemand sah ihn, auch kein Messgerät. Unter ihm hielten Mara und Hauptmannin Hedda Lindqvist den ersten Angriff auf. Kian sah, was die Wache nicht sah: Die Angreifer trugen Ausweise der Station. Die Ausweise waren gefälscht, aber sehr gut gemacht.
 
-„Zwei erkenne ich: Mateo Rinaldi und Ilse Brandt“, meldete er. „Sie haben früher hier im Sicherheitsdienst gearbeitet. Jemand hat sie bezahlt. Ich verfolge das Geld.“
+„Zwei erkenne ich: Fabio Rinaldi und Ilse Kortmann“, meldete er. „Sie haben früher hier im Sicherheitsdienst gearbeitet. Jemand hat sie bezahlt. Ich verfolge das Geld.“
 
 Sela rechnete im Kopf. Wie groß war die Gefahr, dass Linas Lizenz gelöscht wurde? Dass Mara starb? Dass ein Eingreifen Streit mit der Kirche brachte? Zahlen waren ehrlich, aber sie halfen hier nicht genug.
 
-„Das Geld kommt über eine Hafenfirma in Porto Azul“, sagte Kian bald. „Dahinter steht Braga. Eine zweite Spur führt zu Ibarra. Vor Gericht reicht das noch nicht.“
+„Das Geld kommt über eine Hafenfirma in Porto Azul“, sagte Kian bald. „Dahinter steht Seixas. Eine zweite Spur führt zu Ibarra. Vor Gericht reicht das noch nicht.“
 
 „Dann sorgen wir dafür, dass es reicht“, sagte Sela. „Wir brauchen Aufnahmen, Uhrzeiten und Zeugen. Die Welt soll wissen, wer das war.“
 
@@ -50,7 +50,7 @@ Dakini bewegte sich schnell durch einen Versorgungstunnel. Sela folgte ihr. „N
 
 „Verstanden“, sagte Dakini. „Ich verletze sie nur so, dass sie über ihren Beruf nachdenken.“
 
-Sie kamen von der Seite an die Schleuse heran. Mara stand dort mitten im Durchgang wie eine lebende Tür. Ein Angreifer zielte auf Vera. Dakini schoss ihm die Waffe aus der Hand.
+Sie kamen von der Seite an die Schleuse heran. Mara stand dort mitten im Durchgang wie eine lebende Tür. Ein Angreifer zielte auf Hedda. Dakini schoss ihm die Waffe aus der Hand.
 
 Dann wurde es hässlich. Ein zweiter Angreifer traf Sela an der Schulter. Sela ist eine Posthumane, ein Mensch mit einem neu gebauten Körper. Bluten kann sie trotzdem. Sie rollte sich ab, schoss zurück und traf den Mann ins Bein. Er lebte und konnte später aussagen.
 
@@ -64,19 +64,19 @@ Dann wurde es hässlich. Ein zweiter Angreifer traf Sela an der Schulter. Sela i
 
 Prisha ging zur Krankenstation, bevor es Verletzte gab. Sie wusste, dass welche kommen würden. Prisha ist Ärztin und Ingenieurin, und sie hasst den Satz „zu spät“.
 
-Die Ärztin der Station, Dr. Ines Halvorsen, sah sie an der Tür. „Können Sie operieren?“
+Die Ärztin der Station, Dr. Solveig Halvorsen, sah sie an der Tür. „Können Sie operieren?“
 
 „Fast alles. Nur keine Wunder.“
 
 „Dann bleiben Sie.“
 
-Sie bereiteten Tragen, Blut und einen Operationstisch vor. Draußen fielen Schüsse. Milo brachte eine Liste der Leute im Archiv: Priya Sen, die dort arbeitet, und Denis Adeyemi an einem Rechner. Pater Anselm war schon bei den Verwundeten.
+Sie bereiteten Tragen, Blut und einen Operationstisch vor. Draußen fielen Schüsse. Milo brachte eine Liste der Leute im Archiv: Priya Sen, die dort arbeitet, und Denis Adeyemi an einem Rechner. Pater Benedikt war schon bei den Verwundeten.
 
 „Denis kann mit Rechnern umgehen, aber nicht kämpfen“, sagte Milo. „Wenn er fällt, verliert Mara ihren wichtigsten Helfer.“
 
 „Wenn er fällt, dann hoffentlich in meine Hände“, sagte Prisha.
 
-Der erste Verletzte war ein Wachmann namens Tomas Brek mit Splittern im Bein. Prisha arbeitete, während Sela meldete: „Im Archiv läuft ein Programm, das Linas Lizenz löscht. Denis ist dort. Mara auch.“
+Der erste Verletzte war ein Wachmann namens Dorian Brek mit Splittern im Bein. Prisha arbeitete, während Sela meldete: „Im Archiv läuft ein Programm, das Linas Lizenz löscht. Denis ist dort. Mara auch.“
 
 Prisha sah auf ihre blutigen Handschuhe. „Dann wird es hier gleich voll.“
 
@@ -86,13 +86,13 @@ Prisha sah auf ihre blutigen Handschuhe. „Dann wird es hier gleich voll.“
 
 Milo nahm sich die Warteliste der Station vor. Darauf steht, welche Lizenz wann bearbeitet wird. Er verglich die Liste mit den Geldwegen der Angreifer. Wer hatte für einen besseren Platz bezahlt? Wessen Name war nach hinten gerutscht?
 
-„Ich habe drei Käufer“, sagte Milo nach einer Minute. „Zwei Kaufleute und einen Offizier. Alle haben über Firmen von Braga gezahlt. Und Lina Park wurde zweimal nach hinten gesetzt, ohne Begründung und ohne lesbare Unterschrift.“
+„Ich habe drei Käufer“, sagte Milo nach einer Minute. „Zwei Kaufleute und einen Offizier. Alle haben über Firmen von Seixas gezahlt. Und Lina Park wurde zweimal nach hinten gesetzt, ohne Begründung und ohne lesbare Unterschrift.“
 
 „Wer unleserlich unterschreibt, hat etwas zu verbergen“, sagte Sela. „Sichere das dreifach. Auch wenn wir heute verlieren, gibt es dann Beweise.“
 
 Dakini meldete sich aus dem Tunnel. „Zweiter Angriff an Schleuse drei. Die Wache hält. Mara Voss steht mitten im Durchgang und sucht keine Deckung. Ich fange an, sie zu mögen.“
 
-„Weiter, Milo“, sagte Sela. „Namen, Tage und Beträge. Braga soll wissen, dass wir seine Liste haben.“
+„Weiter, Milo“, sagte Sela. „Namen, Tage und Beträge. Seixas soll wissen, dass wir seine Liste haben.“
 
 **[Weiter → 175]**
 
@@ -104,11 +104,11 @@ Dakini meldete sich aus dem Tunnel. „Zweiter Angriff an Schleuse drei. Die Wac
 
 Sie lief durch die Versorgungsräume und klebte kleine Kameras an Schleusen, Aufzüge und Tunnel. Wer die Station verlassen wollte, wurde dabei gefilmt.
 
-Auf dem Bildschirm sah Sela, wie Mara und Vera die erste Welle aufhielten. Ein Angreifer fiel. Pater Anselm kniete schon bei ihm, denn beim Helfen fragt er nicht, auf welcher Seite jemand steht.
+Auf dem Bildschirm sah Sela, wie Mara und Hedda die erste Welle aufhielten. Ein Angreifer fiel. Pater Benedikt kniete schon bei ihm, denn beim Helfen fragt er nicht, auf welcher Seite jemand steht.
 
 „Alle Ausgänge werden aufgezeichnet“, meldete Dakini.
 
-„Gut“, sagte Sela. „Braga bezahlt dafür, unerkannt zu bleiben. Das wird er nicht.“
+„Gut“, sagte Sela. „Seixas bezahlt dafür, unerkannt zu bleiben. Das wird er nicht.“
 
 Dann kam der Alarm aus dem Archiv. Das Löschprogramm lief. Auf dem Bildschirm saß Denis an seinem Rechner, klein und stur.
 
@@ -127,7 +127,7 @@ Sela hörte ihr Team über Funk. Kian verfolgte Zahlungen, Milo las Wartelisten,
 Auf dem Bildschirm fiel ein Wachmann und stand wieder auf. Sela dachte zuerst an die Namen: Denis, Lina, June und Mara. Erst dann dachte sie an die Taktik.
 
 **[1]** Die Wege für die Verletzten sichern, damit niemand mit der Trage ins Feuer läuft. [Menschen zuerst] → 176
-**[2]** Kian die Kameras der Station übernehmen lassen, bevor Braga die Bilder löscht. [Information] → 177
+**[2]** Kian die Kameras der Station übernehmen lassen, bevor Seixas die Bilder löscht. [Information] → 177
 **[3]** Milo die Leitung der Station offiziell warnen lassen. [Ruf; Alarm +1] → 178
 **[4]** Prisha einen zweiten Platz für Operationen einrichten lassen. [Beziehung: Prisha; Zeit] → 179
 **[5]** Selbst zur Tür des Archivs gehen und Mara Deckung geben, ohne ihr den Kampf abzunehmen. [Kampf; Beziehung: Mara] → 180
@@ -138,7 +138,7 @@ Auf dem Bildschirm fiel ein Wachmann und stand wieder auf. Sela dachte zuerst an
 
 „Ich stelle mich zwischen die Tragen und die Dummheit“, sagte Dakini. „Das ist eine große Fläche.“
 
-Sela lief selbst mit. Um die Ecke kam eine Trage mit einem jungen Wachmann namens Elias Roth. Er war sehr blass. Ein Angreifer wollte den Gang überqueren. Dakini schoss einmal knapp vor ihm in die Wand, und er kehrte um.
+Sela lief selbst mit. Um die Ecke kam eine Trage mit einem jungen Wachmann namens Leander Roth. Er war sehr blass. Ein Angreifer wollte den Gang überqueren. Dakini schoss einmal knapp vor ihm in die Wand, und er kehrte um.
 
 Prisha nahm die Trage an der Tür an. „Gut so“, sagte sie. „Bringt mir die Verletzten lebend, dann halte ich sie am Leben.“
 
@@ -152,11 +152,11 @@ Sela nickte und lief zurück in den Rauch. Dort hielt Mara noch immer die Tür.
 
 ## 177
 
-„Kian“, sagte Sela, „hol dir die Aufnahmen aller Kameras, bevor Bragas Leute sie löschen.“
+„Kian“, sagte Sela, „hol dir die Aufnahmen aller Kameras, bevor Seixas’ Leute sie löschen.“
 
 „Schon dabei“, flüsterte Kian aus seinem Schacht. „Die Technik der Station ist alt, aber zuverlässig. Ich kopiere Schleuse, Archiv, Krankenstation und Hafen.“
 
-Sela sah die Bilder. Mara stand in der Tür. Vera rief kurze Befehle. Pater Anselm half einem verletzten Angreifer. Denis saß am Rechner. Auf der Tischplatte war Blut, daneben lag sein Notizbuch.
+Sela sah die Bilder. Mara stand in der Tür. Hedda rief kurze Befehle. Pater Benedikt half einem verletzten Angreifer. Denis saß am Rechner. Auf der Tischplatte war Blut, daneben lag sein Notizbuch.
 
 ```wurf
 Frage: Rettet Kian die Bilder der Kameras, bevor sie gelöscht werden?
@@ -171,7 +171,7 @@ Eintrag geschafft: Info+1
 
 „Fertig“, sagte Kian. „Was heute auch geschieht, es gibt Zeugen.“
 
-„Braga liebt gute Geschäfte“, sagte Sela. „Zeugen verderben ihm das Geschäft.“
+„Seixas liebt gute Geschäfte“, sagte Sela. „Zeugen verderben ihm das Geschäft.“
 
 **[Weiter → 181]**
 
@@ -183,11 +183,11 @@ Eintrag geschafft: Info+1
 
 „Lieber ehrlich einmischen als fromm lügen. Ruf an.“
 
-Milo rief an. Am anderen Ende meldete sich der Stab von Kommandant Elias Brandt, sehr kühl. Milo blieb höflich und genau. Er nannte die Uhrzeiten, die Schleuse, das Archiv, Denis am Rechner und Mara an der Tür.
+Milo rief an. Am anderen Ende meldete sich der Stab von Kommandant Konrad Wendt, sehr kühl. Milo blieb höflich und genau. Er nannte die Uhrzeiten, die Schleuse, das Archiv, Denis am Rechner und Mara an der Tür.
 
 „Sie haben alles gehört“, sagte er am Ende. „Wenn Sie jetzt wegsehen, steht das mit Ihrem Namen im Protokoll.“
 
-Sela nickte. „Braga wollte keine Zeugen. Jetzt gibt es sogar eine Akte.“
+Sela nickte. „Seixas wollte keine Zeugen. Jetzt gibt es sogar eine Akte.“
 
 Kian meldete sich. „Das Löschprogramm läuft weiter. Denis hält dagegen. Er blutet und hält trotzdem dagegen. Ich mag den Mann.“
 
@@ -211,15 +211,15 @@ Sela wich ihrem Blick nicht aus. „Es wird fair. June hört als Zeugin alles mi
 
 ## 180
 
-Sela ging selbst nach vorn. Die Tür zum Archiv überließ sie Mara, denn die war Maras Aufgabe. Sela nahm den Gang davor. Dort wollten zwei Angreifer Vera von der Seite treffen.
+Sela ging selbst nach vorn. Die Tür zum Archiv überließ sie Mara, denn die war Maras Aufgabe. Sela nahm den Gang davor. Dort wollten zwei Angreifer Hedda von der Seite treffen.
 
 Sela schoss dem einen die Waffe aus der Hand und dem anderen ins Bein. Dann blieb sie einen Moment zu lange stehen, weil sie Mara sehen wollte. Mara stand in ihrer schweren Rüstung wie ein Schild vor Denis.
 
-Mara sah sie. Es war nur ein kurzer Blick durch den Rauch, ohne Dank, aber mit Anerkennung. Sela nickte und zog sich zurück, bevor Vera sie für eine Feindin halten konnte.
+Mara sah sie. Es war nur ein kurzer Blick durch den Rauch, ohne Dank, aber mit Anerkennung. Sela nickte und zog sich zurück, bevor Hedda sie für eine Feindin halten konnte.
 
 „Du hast ihr Deckung gegeben“, sagte Milo über Funk. „Aber du hast nicht übernommen.“
 
-„Genau darauf kommt es an. ALEPH hilft. ALEPH besitzt nicht. Sonst sind wir wie Braga, nur mit besserer Technik.“
+„Genau darauf kommt es an. ALEPH hilft. ALEPH besitzt nicht. Sonst sind wir wie Seixas, nur mit besserer Technik.“
 
 Kian meldete sich. „Das Löschprogramm ist beim zweiten Siegel. Denis braucht noch ein paar Minuten.“
 
@@ -231,7 +231,7 @@ Kian meldete sich. „Das Löschprogramm ist beim zweiten Siegel. Denis braucht 
 
 Im Lizenzarchiv löschte das Programm ein Siegel nach dem anderen. Denis arbeitete dagegen, obwohl er verletzt war. Mara stand zwischen ihm und den Schützen.
 
-„Ich könnte das Programm von außen stören“, sagte Kian. „Aber wenn ALEPH in ein Archiv der Kirche eingreift, ist das genau der Skandal, den Braga will.“
+„Ich könnte das Programm von außen stören“, sagte Kian. „Aber wenn ALEPH in ein Archiv der Kirche eingreift, ist das genau der Skandal, den Seixas will.“
 
 „Wenn wir nichts tun, ist Lina weg“, sagte Milo.
 
@@ -251,7 +251,7 @@ Sela musste wählen. Griff sie ein, konnte sie Mara helfen, aber ALEPH stand als
 
 ## 182
 
-Sela tat das Schwerste: Sie sah zu und arbeitete. Kian sicherte Aufnahmen, Milo die Uhrzeiten, Dakini die Fluchtwege. Sela schrieb alles in einen Bericht, der Braga und Ibarra eines Tages vor Gericht bringen sollte.
+Sela tat das Schwerste: Sie sah zu und arbeitete. Kian sicherte Aufnahmen, Milo die Uhrzeiten, Dakini die Fluchtwege. Sela schrieb alles in einen Bericht, der Seixas und Ibarra eines Tages vor Gericht bringen sollte.
 
 „Du willst Mara gar nicht retten“, sagte Milo leise. „Du willst, dass sie dich braucht.“
 
@@ -275,17 +275,17 @@ Sela atmete aus. Lina war nicht gelöscht, nur beschädigt.
 
 „Dakini“, sagte Sela, „drei Schüsse. Keine Toten.“
 
-Dakini kroch durch den Raum über dem Archiv. Der erste Schuss schlug einem Mann, der auf Denis zielte, die Waffe aus der Hand. Der zweite traf eine Angreiferin namens Carla Nunes ins Knie. Beim dritten ließ Rafael Okonkwo, der eine Brandladung trug, diese fallen und hob die Hände.
+Dakini kroch durch den Raum über dem Archiv. Der erste Schuss schlug einem Mann, der auf Denis zielte, die Waffe aus der Hand. Der zweite traf eine Angreiferin namens Dalia Nunes ins Knie. Beim dritten ließ Chidi Okonkwo, der eine Brandladung trug, diese fallen und hob die Hände.
 
 Es wurde still. Dann kam Maras Stimme über den Funk der Station: „Wer auch immer das war: Danke. Und jetzt zeigt euch.“
 
-Sela blieb verborgen. Vera hätte auf eine fremde Kampfmaschine geschossen, die aus der Decke fällt.
+Sela blieb verborgen. Hedda hätte auf eine fremde Kampfmaschine geschossen, die aus der Decke fällt.
 
 „Denis lebt“, meldete Prisha. „Er hat das Programm gestoppt. Die Kopie ist halb gelöscht und die Lizenz beschädigt.“
 
 „Ich habe drei Menschen gerettet und einen Skandal ausgelöst“, sagte Dakini. „Das gleicht sich aus.“
 
-Auf dem Bildschirm verband Pater Anselm Denis. „Jetzt kommt das Schwierige“, sagte Sela. „Das Angebot. Wenn es nicht fair ist, verzeiht Mara uns das nie. Und sie hätte recht.“
+Auf dem Bildschirm verband Pater Benedikt Denis. „Jetzt kommt das Schwierige“, sagte Sela. „Das Angebot. Wenn es nicht fair ist, verzeiht Mara uns das nie. Und sie hätte recht.“
 
 **[Weiter → 187]**
 
@@ -327,9 +327,9 @@ Sela schrieb es Wort für Wort auf. „Steht drin, mit Ihrem Namen. Ich halte di
 
 „Dakini“, sagte Sela, „nicht schießen. Nur markieren. Ich will Gesichter, Namen, Waffen und Fluchtwege. Wir sorgen dafür, dass diese Leute später aussagen.“
 
-„Eine ungewöhnliche Art, mich zu verwenden“, sagte Dakini. „Aber ich markiere sehr schön. Drei Schützen im Archiv. Einer trägt eine Brandladung. Einer hat einen Bezahlchip von Braga in der Tasche.“
+„Eine ungewöhnliche Art, mich zu verwenden“, sagte Dakini. „Aber ich markiere sehr schön. Drei Schützen im Archiv. Einer trägt eine Brandladung. Einer hat einen Bezahlchip von Seixas in der Tasche.“
 
-Auf Selas Bildschirm leuchteten die Markierungen auf: Carla Nunes, Rafael Okonkwo und ein dritter mit dem Ausweis eines Toten. Kian kopierte alles, und Milo schrieb die Uhrzeiten dazu. Braga würde bald merken, dass seine Söldner Gesichter hatten.
+Auf Selas Bildschirm leuchteten die Markierungen auf: Dalia Nunes, Chidi Okonkwo und ein dritter mit dem Ausweis eines Toten. Kian kopierte alles, und Milo schrieb die Uhrzeiten dazu. Seixas würde bald merken, dass seine Söldner Gesichter hatten.
 
 „Denis bremst das Programm“, meldete Kian. „Er ist langsam und blutet, aber er schafft es. Mara verschafft ihm die Zeit.“
 
@@ -339,11 +339,11 @@ Auf Selas Bildschirm leuchteten die Markierungen auf: Carla Nunes, Rafael Okonkw
 
 ## 187
 
-Das Löschprogramm war gestoppt. Sicher war die Station noch lange nicht. In den Gängen hing Rauch, und die Krankenstation war voll. Aber es gab Beweise in drei Archiven, und die konnten Braga und Ibarra nicht mehr heimlich löschen.
+Das Löschprogramm war gestoppt. Sicher war die Station noch lange nicht. In den Gängen hing Rauch, und die Krankenstation war voll. Aber es gab Beweise in drei Archiven, und die konnten Seixas und Ibarra nicht mehr heimlich löschen.
 
-Sela ging durch die Station und merkte sich die Namen. Der Wachmann Tomas Brek lag verletzt auf einer Trage. Priya Sen sicherte im Archiv, was von Linas Siegeln übrig war. Pater Anselm betete und verband Wunden. Vera zählte ihre Leute.
+Sela ging durch die Station und merkte sich die Namen. Der Wachmann Dorian Brek lag verletzt auf einer Trage. Priya Sen sicherte im Archiv, was von Linas Siegeln übrig war. Pater Benedikt betete und verband Wunden. Hedda zählte ihre Leute.
 
-„Die Lizenz wird gesperrt“, sagte Milo. „Das heißt, sie ist nicht gelöscht, aber niemand darf sie benutzen, bis ein Verfahren entschieden hat. Die Leitung der Station will Ruhe. Die Kirche will Mara. Braga sucht jemanden, dem er die Schuld geben kann.“
+„Die Lizenz wird gesperrt“, sagte Milo. „Das heißt, sie ist nicht gelöscht, aber niemand darf sie benutzen, bis ein Verfahren entschieden hat. Die Leitung der Station will Ruhe. Die Kirche will Mara. Seixas sucht jemanden, dem er die Schuld geben kann.“
 
 „Und June will Lina“, sagte Sela. „Denis will leben, und Mara will selbst entscheiden. Nur darum geht es mir.“
 
@@ -351,15 +351,15 @@ Kian meldete neue Schiffe. Der Kampf mit Waffen war vorbei. Jetzt begann der Kam
 
 **[1]** Der Archivarin Priya Sen helfen, Linas Siegel zu sichern. [Information; Beziehung: Priya] → 188
 **[2]** Die verletzten Angreifer befragen lassen, bevor ihre Anwälte kommen. [Information; Schuld] → 189
-**[3]** Der Hauptfrau Vera die Beweise geben, bevor die Leitung der Station sie verlangt. [Beziehung: Garde] → 190
-**[4]** Pater Anselm helfen, alle Toten und Verletzten mit Namen aufzuschreiben. [Menschen zuerst; Schuld] → 191
+**[3]** Der Hauptfrau Hedda die Beweise geben, bevor die Leitung der Station sie verlangt. [Beziehung: Garde] → 190
+**[4]** Pater Benedikt helfen, alle Toten und Verletzten mit Namen aufzuschreiben. [Menschen zuerst; Schuld] → 191
 **[5]** Kian die Fluchtwege bewachen lassen, bis die Leitung der Station da ist. [Zeit; Alarm +1] → 192
 
 ## 188
 
 Priya Sen saß im Archiv vor Linas beschädigter Akte wie eine Ärztin am Krankenbett. Sela setzte sich ohne Waffe neben sie und hielt die Lampe.
 
-„Eine Lizenz hat drei Siegel“, erklärte Priya. „Eines vom Staat, eines von der Kirche, eines von den Ärzten. Das vom Staat ist beschädigt, das der Kirche ist heil, das der Ärzte halb. Wenn wir das ungenau aufschreiben, wird Braga sagen, ALEPH habe gefälscht.“
+„Eine Lizenz hat drei Siegel“, erklärte Priya. „Eines vom Staat, eines von der Kirche, eines von den Ärzten. Das vom Staat ist beschädigt, das der Kirche ist heil, das der Ärzte halb. Wenn wir das ungenau aufschreiben, wird Seixas sagen, ALEPH habe gefälscht.“
 
 „Dann schreiben wir genau“, sagte Sela. „Jedes Siegel, jede Sekunde, jeden Namen. Auch meinen.“
 
@@ -375,9 +375,9 @@ Sie arbeiteten lange. Draußen räumte die Station auf. Am Ende blinkte Linas Na
 
 Die verletzten Angreifer lagen in einem bewachten Raum. Sela ging mit Milo hinein und legte ein Aufnahmegerät offen auf den Tisch.
 
-„Mateo Rinaldi, Ilse Brandt, Carla Nunes, Rafael Okonkwo“, sagte sie. „Ihr habt Namen. Sagt, wer euch bezahlt hat. Sonst wird Braga euch als Kosten abschreiben, und niemand fragt nach euch.“
+„Fabio Rinaldi, Ilse Kortmann, Dalia Nunes, Chidi Okonkwo“, sagte sie. „Ihr habt Namen. Sagt, wer euch bezahlt hat. Sonst wird Seixas euch als Kosten abschreiben, und niemand fragt nach euch.“
 
-Ilse Brandt lachte, obwohl es ihr wehtat. „ALEPH bietet uns Fairness an? Das ist neu.“
+Ilse Kortmann lachte, obwohl es ihr wehtat. „ALEPH bietet uns Fairness an? Das ist neu.“
 
 „Ich biete euch Zeugen“, sagte Sela. „June Park hört mit. Denis Adeyemi lebt. Lina Park ist nicht gelöscht. Euer Auftrag ist gescheitert.“
 
@@ -387,12 +387,12 @@ Wer: Sela
 Zahl: 14
 Vorteil: June hört als Zeugin zu.
 Vorteil: Milo hat die Zahlungen schon belegt.
-Geschafft: Einer nennt Braga und die Verbindung zu Ibarra.
+Geschafft: Einer nennt Seixas und die Verbindung zu Ibarra.
 Nicht geschafft: Alle schweigen.
 Eintrag geschafft: Info+1
 ```
 
-Rafael Okonkwo sah auf seine verbundenen Hände. „Eine Hafenfirma in Porto Azul“, sagte er schließlich. „Mehr sage ich nur vor Gericht.“
+Chidi Okonkwo sah auf seine verbundenen Hände. „Eine Hafenfirma in Porto Azul“, sagte er schließlich. „Mehr sage ich nur vor Gericht.“
 
 „Vor Gericht“, sagte Sela. „Das ist ein Anfang.“
 
@@ -400,33 +400,33 @@ Rafael Okonkwo sah auf seine verbundenen Hände. „Eine Hafenfirma in Porto Azu
 
 ## 190
 
-Sela fand Vera Lindqvist an der Schleuse. Vera hatte den Helm unter dem Arm, und ihre Leute standen um sie herum. Sela reichte ihr ein Datengerät.
+Sela fand Hedda Lindqvist an der Schleuse. Hedda hatte den Helm unter dem Arm, und ihre Leute standen um sie herum. Sela reichte ihr ein Datengerät.
 
 „Aufnahmen, Zahlungen, Wartelisten und die Namen der Angreifer“, sagte sie. „Kopien liegen in drei Archiven. Diese hier gehört der Wache, denn die Wache hat die Tür gehalten.“
 
-Vera nahm das Gerät so vorsichtig wie eine fremde Waffe. „Sie geben mir Beweise gegen Braga und Ibarra. Und was ist mit Ihrem Angebot an Mara?“
+Hedda nahm das Gerät so vorsichtig wie eine fremde Waffe. „Sie geben mir Beweise gegen Seixas und Ibarra. Und was ist mit Ihrem Angebot an Mara?“
 
 „Es gilt. Schriftlich, fair und mit June als Zeugin. Aber Mara entscheidet. Wenn sie bei Ihnen bleibt, dann aus eigenem Willen.“
 
-Vera sah sie lange an. „So habe ich mir jemanden von ALEPH nicht vorgestellt.“
+Hedda sah sie lange an. „So habe ich mir jemanden von ALEPH nicht vorgestellt.“
 
 „Passen Sie auf Mara auf, Hauptmannin“, sagte Sela. „Nicht auf eine Lizenz mit Gewehr. Auf einen Menschen.“
 
-Vera nickte knapp. Bei ihr war das schon viel.
+Hedda nickte knapp. Bei ihr war das schon viel.
 
 **[Weiter → 193]**
 
 ## 191
 
-Pater Anselm schrieb die Namen der Verletzten und der Toten auf. Er sagte, mit namenlosen Zahlen beginne das Vergessen. Sela setzte sich zu ihm und half, bei Freunden und bei Feinden.
+Pater Benedikt schrieb die Namen der Verletzten und der Toten auf. Er sagte, mit namenlosen Zahlen beginne das Vergessen. Sela setzte sich zu ihm und half, bei Freunden und bei Feinden.
 
-„Tomas Brek lebt. Elias Roth lebt. Mateo Rinaldi ist tot. Ilse Brandt ist verletzt, Carla Nunes auch. Rafael Okonkwo lebt und redet vielleicht.“
+„Dorian Brek lebt. Leander Roth lebt. Fabio Rinaldi ist tot. Ilse Kortmann ist verletzt, Dalia Nunes auch. Chidi Okonkwo lebt und redet vielleicht.“
 
-„Sie schreiben auch die Angreifer auf“, sagte Anselm.
+„Sie schreiben auch die Angreifer auf“, sagte Benedikt.
 
 „Niemand stirbt ohne Namen“, sagte Sela. „Auch sie nicht.“
 
-Anselm sah sie müde an. „Und Lina Park?“
+Benedikt sah sie müde an. „Und Lina Park?“
 
 „Sie ist gespeichert, ihre Lizenz ist gesperrt, und ihr Name steht noch. June wartet. Denis wird versorgt. Mara muss entscheiden. Schreiben Sie das auch auf.“
 
@@ -442,9 +442,9 @@ Er schrieb es mit ruhiger Hand. Draußen landeten die ersten Schiffe der Mächti
 
 Sela musste trotz allem lächeln. Dakini meldete sich. „Zwei weitere Fluchtversuche, beide aufgezeichnet. Die Leitung der Station bekommt ein Archiv, das sie nicht bestellt hat.“
 
-„Mit genauen Uhrzeiten“, sagte Sela. „Braga soll lernen, dass man in Porto Azul und auf San Pietro jetzt dieselben Zeugen hat.“
+„Mit genauen Uhrzeiten“, sagte Sela. „Seixas soll lernen, dass man in Porto Azul und auf San Pietro jetzt dieselben Zeugen hat.“
 
-Milo kam dazu. „Die Zentrale will wissen, warum du Mara nicht fester an uns bindest. Und Kommandant Brandt landet in zwanzig Minuten.“
+Milo kam dazu. „Die Zentrale will wissen, warum du Mara nicht fester an uns bindest. Und Kommandant Wendt landet in zwanzig Minuten.“
 
 „Dann haben wir zwanzig Minuten, um fair zu bleiben“, sagte Sela.
 
@@ -454,9 +454,9 @@ Milo kam dazu. „Die Zentrale will wissen, warum du Mara nicht fester an uns bi
 
 Denis wurde in die Krankenstation gebracht, blass, verletzt und lebend. Prisha übernahm ihn an der Tür. „Ein Organ im Bauch ist gerissen. Wir operieren sofort. Milo, ruf June an. Sag ihr die Wahrheit in der richtigen Reihenfolge: Er lebt. Er wird operiert. Lina ist noch da.“
 
-Mara blieb vor der geschlossenen Tür stehen, die Hand erhoben, als wollte sie klopfen. Vera kam dazu und sah Sela scharf an.
+Mara blieb vor der geschlossenen Tür stehen, die Hand erhoben, als wollte sie klopfen. Hedda kam dazu und sah Sela scharf an.
 
-„Haben Sie uns geholfen oder benutzt?“, fragte Vera. „Ich weiß nicht, was schlimmer wäre.“
+„Haben Sie uns geholfen oder benutzt?“, fragte Hedda. „Ich weiß nicht, was schlimmer wäre.“
 
 „Beides ist möglich“, sagte Sela ehrlich. „Darum mache ich Mara ein Angebot, das sie ablehnen kann.“
 
@@ -466,7 +466,7 @@ Milo reichte ihr das Datengerät. Oben stand, was ALEPH erlaubt hatte. Darunter 
 
 „Eine Stelle ist billig. Ein Name ist es nicht.“
 
-**[1]** Mara das Angebot offen vor Vera und Pater Anselm machen. [Ruf; Beziehung: Vera] → 194
+**[1]** Mara das Angebot offen vor Hedda und Pater Benedikt machen. [Ruf; Beziehung: Hedda] → 194
 **[2]** Mara allein ansprechen, damit sie frei antworten kann. [Information; Schuld] → 195
 **[3]** Warten, bis Denis aus der Operation kommt. Anstand geht vor. [Menschen zuerst; Zeit −1] → 196
 **[4]** Das Angebot zuerst June schicken, damit sie es prüfen kann. [Beziehung: June; Information] → 197
@@ -474,13 +474,13 @@ Milo reichte ihr das Datengerät. Oben stand, was ALEPH erlaubt hatte. Darunter 
 
 ## 194
 
-„Mara Voss“, sagte Sela auf dem offenen Funk, sodass alle mithörten. „Wir haben die Angreifer gefilmt und ihre Zahlungen verfolgt. ALEPH bietet Folgendes an: Linas Cube kommt an einen neutralen Ort. Die beschädigten Siegel werden erneuert. June wird geschützt. Denis bekommt Hilfe ohne Bedingung. Du sagst dafür öffentlich gegen den Handel mit Lizenzen aus. Nicht für ALEPH, sondern gegen Braga und Ibarra.“
+„Mara Voss“, sagte Sela auf dem offenen Funk, sodass alle mithörten. „Wir haben die Angreifer gefilmt und ihre Zahlungen verfolgt. ALEPH bietet Folgendes an: Linas Cube kommt an einen neutralen Ort. Die beschädigten Siegel werden erneuert. June wird geschützt. Denis bekommt Hilfe ohne Bedingung. Du sagst dafür öffentlich gegen den Handel mit Lizenzen aus. Nicht für ALEPH, sondern gegen Seixas und Ibarra.“
 
-Vera trat vor. „Sie verlangen, dass Mara die Wache verrät.“
+Hedda trat vor. „Sie verlangen, dass Mara die Wache verrät.“
 
 „Ich biete ihr an, nicht länger nur eine Lizenz mit Gewehr zu sein“, sagte Sela. „Die Kirche hat Mara, weil ihr an Lina etwas liegt. Das ist keine Berufung. Das ist Erpressung bei Kerzenlicht.“
 
-Anselm sah Mara an. „Stimmt das?“
+Benedikt sah Mara an. „Stimmt das?“
 
 Mara antwortete nicht sofort. Sie sah auf ihre blutige Hand, auf die Tür der Krankenstation und auf Linas blinkenden Namen.
 
@@ -492,7 +492,7 @@ Das war kein Ja. „Dann nimm dir Zeit“, sagte Sela. „Das Angebot bleibt. Di
 
 ## 195
 
-Sela sprach mit Mara allein, auf einem Funkkanal, den Kian gegen Lauscher gesichert hatte. „Weder Vera noch Anselm noch ich sollen deine Antwort formen“, sagte sie.
+Sela sprach mit Mara allein, auf einem Funkkanal, den Kian gegen Lauscher gesichert hatte. „Weder Hedda noch Benedikt noch ich sollen deine Antwort formen“, sagte sie.
 
 „Sprich“, sagte Mara. Sie klang, als hätte sie zu lange in der Rüstung gestanden.
 
@@ -514,7 +514,7 @@ Sela schloss den Kanal. „Jetzt sehen wir, ob Fairness genügt“, sagte sie zu
 
 Sela wartete. Das tut eine Anführerin ihrer Einheit fast nie. Milo sah sie an, als hätte sie die Waffe weggelegt.
 
-„Während wir warten, wird die Lizenz gesperrt“, sagte er. „Braga erzählt seine Version. Und die Kirche bindet Mara an sich.“
+„Während wir warten, wird die Lizenz gesperrt“, sagte er. „Seixas erzählt seine Version. Und die Kirche bindet Mara an sich.“
 
 „Und Denis wird operiert“, sagte Sela. „Mara soll nicht über Lina entscheiden, während ihr Freund blutet. Wenn unser Angebot nur in der Panik wirkt, ist es keins.“
 
@@ -570,17 +570,17 @@ Das Angebot war verschickt. Zurücknehmen konnte Sela es nicht mehr, ohne sich s
 
 Milo starrte sie an. „Du sagst Nein zu ALEPH?“
 
-„Ich sage Nein zu einem Auftrag, der wie Braga klingt, nur höflicher. Wenn wir Mara benutzen, verlieren wir sie. Wenn wir Lina benutzen, verlieren wir den Grund, warum wir hier sind.“
+„Ich sage Nein zu einem Auftrag, der wie Seixas klingt, nur höflicher. Wenn wir Mara benutzen, verlieren wir sie. Wenn wir Lina benutzen, verlieren wir den Grund, warum wir hier sind.“
 
 Prisha kam dazu und wusch sich die Hände. „Denis ist außer Gefahr. June ist auf dem Bildschirm bei ihm. Sie fragt nach Lina, nach Mara und nach dir. Sie will wissen, ob du ein Mensch bist, der für etwas einsteht, oder nur ein Teil eines Systems.“
 
 „Sag ihr, ich stehe mit meinem Namen dafür ein“, sagte Sela. „Wer einen Namen hat, den kann man zur Rechenschaft ziehen.“
 
-Kian meldete neue Schiffe: die Leitung der Station, Leute der Kirche und einen Anwalt, der für Braga arbeitet, ohne es zuzugeben. Die Zentrale wollte Mara binden, June wollte Lina, und Mara wollte selbst entscheiden.
+Kian meldete neue Schiffe: die Leitung der Station, Leute der Kirche und einen Anwalt, der für Seixas arbeitet, ohne es zuzugeben. Die Zentrale wollte Mara binden, June wollte Lina, und Mara wollte selbst entscheiden.
 
 **[1]** Deine Zentrale die fairen Bedingungen schriftlich bestätigen lassen. [Ruf: ALEPH −; Information] → 200
 **[2]** Direkt mit June sprechen und ihr alle Beweise geben. [Beziehung: June; Zeit] → 201
-**[3]** Mit Vera und Pater Anselm eine gemeinsame Liste der Zeugen aufstellen. [Beziehung: Garde; Schuld] → 202
+**[3]** Mit Hedda und Pater Benedikt eine gemeinsame Liste der Zeugen aufstellen. [Beziehung: Garde; Schuld] → 202
 **[4]** Kian festhalten lassen, wie deine Zentrale euch abhört. [Information; Ruf: ALEPH −] → 203
 **[5]** Prisha fragen, was Denis braucht, und es ohne Bedingung besorgen. [Menschen zuerst; Beziehung: Prisha] → 204
 
@@ -624,17 +624,17 @@ June nickte. „Dann schicken Sie mir die Beweise. Alle.“
 
 ## 202
 
-Sela ging ohne Waffe und ohne Dakini zu Vera Lindqvist und Pater Anselm. „Ich schlage eine gemeinsame Liste der Zeugen vor“, sagte sie. „Wache, Kirche, Archiv und ALEPH. Jeder Handgriff an Linas Akte geschieht vor Zeugen. Wer Lina löschen will, muss es dann vor allen tun.“
+Sela ging ohne Waffe und ohne Dakini zu Hedda Lindqvist und Pater Benedikt. „Ich schlage eine gemeinsame Liste der Zeugen vor“, sagte sie. „Wache, Kirche, Archiv und ALEPH. Jeder Handgriff an Linas Akte geschieht vor Zeugen. Wer Lina löschen will, muss es dann vor allen tun.“
 
-Vera sah sie lange an. „Sie vertrauen uns?“
+Hedda sah sie lange an. „Sie vertrauen uns?“
 
-„Ich vertraue darauf, dass Sie Mara nicht fallen lassen. Und dass Anselm einen Menschen nicht wie eine Akte behandelt. Das reicht für eine Liste.“
+„Ich vertraue darauf, dass Sie Mara nicht fallen lassen. Und dass Benedikt einen Menschen nicht wie eine Akte behandelt. Das reicht für eine Liste.“
 
-Anselm faltete die Hände. „Die Kirche wird sagen, ALEPH habe sich eingemischt.“
+Benedikt faltete die Hände. „Die Kirche wird sagen, ALEPH habe sich eingemischt.“
 
 „Wir haben uns alle eingemischt“, sagte Sela. „Die Frage ist nur, ob wir es zugeben.“
 
-Priya Sen brachte die Akte. Der verletzte Wachmann Tomas Brek unterschrieb auf seiner Trage. Prisha unterschrieb für Denis, und Kian legte seine Aufnahmen an drei Orten ab. Als Kommandant Brandt eintraf, war die Liste fertig. Niemand konnte mehr heimlich handeln.
+Priya Sen brachte die Akte. Der verletzte Wachmann Dorian Brek unterschrieb auf seiner Trage. Prisha unterschrieb für Denis, und Kian legte seine Aufnahmen an drei Orten ab. Als Kommandant Wendt eintraf, war die Liste fertig. Niemand konnte mehr heimlich handeln.
 
 **[Weiter → 205]**
 
@@ -648,7 +648,7 @@ Priya Sen brachte die Akte. Der verletzte Wachmann Tomas Brek unterschrieb auf s
 
 Milo hörte zu und sagte nichts. Bei ihm heißt das viel. „Sela hat Nein gesagt und es auch noch aufgeschrieben“, meldete Dakini. „Das ist erfrischend und schlecht für die Laufbahn.“
 
-„Schick eine Kopie an Priya Sen und eine an June“, sagte Sela. „Zeugen kann Braga nicht fälschen.“
+„Schick eine Kopie an Priya Sen und eine an June“, sagte Sela. „Zeugen kann Seixas nicht fälschen.“
 
 Auf dem Bildschirm stand Mara noch vor der Krankenstation. Sela wusste: Sie musste ihr Angebot jetzt verteidigen, auch gegen die eigene Seite.
 
@@ -664,7 +664,7 @@ Prisha kam aus dem Operationsraum. Sela fragte nicht nach der Zentrale. Sie frag
 
 Milo schrieb. „Die Zentrale wird fragen, was wir dafür bekommen.“
 
-„Einen lebenden Zeugen, der uns vielleicht nie dankt. Und die Gewissheit, dass wir nicht wie Braga sind.“
+„Einen lebenden Zeugen, der uns vielleicht nie dankt. Und die Gewissheit, dass wir nicht wie Seixas sind.“
 
 Prisha nickte. „Dann ist dein Angebot fair. Jetzt sorg dafür, dass Mara das auch so hört, wenn die Mächtigen landen.“
 
@@ -674,31 +674,31 @@ Prisha nickte. „Dann ist dein Angebot fair. Jetzt sorg dafür, dass Mara das a
 
 Die Schiffe der Mächtigen landeten. Nun redete man auf San Pietro anders. Aus Schüssen wurden Protokolle, aus Verletzten wurden Fälle, und aus Lina Park wurde eine Akte mit beschädigtem Siegel. Sela hasste das fast mehr als den Kampf.
 
-Kommandant Elias Brandt kam mit Offizieren. Ein Anwalt kam und sprach von Ruhe. Die Kirche brachte Anselm und Vera in Not zwischen Eid und Anstand. Braga selbst war nicht da. Aber sein Geld wirkte überall.
+Kommandant Konrad Wendt kam mit Offizieren. Ein Anwalt kam und sprach von Ruhe. Die Kirche brachte Benedikt und Hedda in Not zwischen Eid und Anstand. Seixas selbst war nicht da. Aber sein Geld wirkte überall.
 
 „Sie werden Mara drängen“, sagte Milo. „Waffe abgeben, Bericht unterschreiben, Akte übergeben und schweigen.“
 
-„Dann stellen wir Zeugen dagegen“, sagte Sela. „June auf dem Bildschirm, Priya im Archiv, Tomas Brek auf seiner Trage, Denis’ Notizen und Kians Aufnahmen. Wer Mara allein in einen Raum bringen will, muss erst all diese Menschen hinauswerfen.“
+„Dann stellen wir Zeugen dagegen“, sagte Sela. „June auf dem Bildschirm, Priya im Archiv, Dorian Brek auf seiner Trage, Denis’ Notizen und Kians Aufnahmen. Wer Mara allein in einen Raum bringen will, muss erst all diese Menschen hinauswerfen.“
 
 „Der Anwalt schwitzt schon“, sagte Dakini. „Ich rate, ihn zu filmen.“
 
 „Filme alles. Aber schieß auf niemanden.“
 
-**[1]** June live auf den großen Bildschirm holen, bevor Kommandant Brandt spricht. [Beziehung: June; Alarm +1] → 206
+**[1]** June live auf den großen Bildschirm holen, bevor Kommandant Wendt spricht. [Beziehung: June; Alarm +1] → 206
 **[2]** Die Archivarin Priya Sen die Siegel vor allen erklären lassen. [Information; Ruf] → 207
-**[3]** Den verletzten Gardisten Tomas Brek von seiner Trage aus aussagen lassen. [Menschen zuerst; Beziehung: Garde] → 208
+**[3]** Den verletzten Gardisten Dorian Brek von seiner Trage aus aussagen lassen. [Menschen zuerst; Beziehung: Garde] → 208
 **[4]** Den Anwalt vor den Kameras nach seinem Auftraggeber fragen. [Information; Alarm +1] → 209
 **[5]** Mara eine Minute Ruhe geben, bevor alle auf sie einreden. [Beziehung: Mara; Zeit] → 210
 
 ## 206
 
-Sela holte June auf den großen Bildschirm im Gang, bevor Kommandant Brandt seine Rede beginnen konnte.
+Sela holte June auf den großen Bildschirm im Gang, bevor Kommandant Wendt seine Rede beginnen konnte.
 
 „Ich bin June Park“, sagte June, und es wurde still. „Denis Adeyemi lebt. Lina Park ist nicht gelöscht. Mara Voss hat sie verteidigt. Ich höre alles, was hier über Lina entschieden wird. Und Lina entscheidet selbst, sobald sie kann. Wer das anders sieht, soll es jetzt vor Zeugen sagen.“
 
-Brandt sah auf den Bildschirm, dann auf die Kameras und dann auf Vera. Vera sah nicht weg.
+Wendt sah auf den Bildschirm, dann auf die Kameras und dann auf Hedda. Hedda sah nicht weg.
 
-„Das ist eine Einmischung“, sagte Brandt.
+„Das ist eine Einmischung“, sagte Wendt.
 
 „Das ist eine Zeugin“, sagte Sela. „Eine Einmischung wäre es, wenn ich Lina für mich wollte. Ich will nur, dass die Namen richtig genannt werden.“
 
@@ -714,7 +714,7 @@ Priya Sen kam mit der Akte aus dem Archiv und erklärte vor allen, was beschädi
 
 Sela stand daneben und schwieg. Priyas Wort wog hier mehr als jede Drohung. Der Anwalt sprach von Zuständigkeit, aber neben dieser Frau klang das klein.
 
-Vera nickte Priya zu. Brandt sah auf die Liste der Zeugen und begriff, dass nichts mehr heimlich ging.
+Hedda nickte Priya zu. Wendt sah auf die Liste der Zeugen und begriff, dass nichts mehr heimlich ging.
 
 „Jetzt ist Lina nicht mehr nur eine Akte“, sagte Sela leise zu Milo. „Jetzt gibt es ein Verfahren, und alle sehen zu.“
 
@@ -722,17 +722,17 @@ Vera nickte Priya zu. Brandt sah auf die Liste der Zeugen und begriff, dass nich
 
 ## 208
 
-Der verletzte Wachmann Tomas Brek wollte von seiner Trage aus aussagen, bevor man Mara die Waffe abnahm. Prisha erlaubte es widerwillig. Dakini hielt die Kamera. Sela hielt sich zurück, denn das war die Stimme der Wache.
+Der verletzte Wachmann Dorian Brek wollte von seiner Trage aus aussagen, bevor man Mara die Waffe abnahm. Prisha erlaubte es widerwillig. Dakini hielt die Kamera. Sela hielt sich zurück, denn das war die Stimme der Wache.
 
-„Ich war an Schleuse drei“, sagte Tomas, blass und wütend. „Die Angreifer hatten Ausweise der Station. Mara Voss stand in der Mitte und hat die Tür gehalten. Wer sagt, die Wache habe versagt, lügt. Wer sagt, ALEPH habe uns angegriffen, lügt auch. Sela Armitage hat uns Deckung gegeben und nichts übernommen.“
+„Ich war an Schleuse drei“, sagte Dorian, blass und wütend. „Die Angreifer hatten Ausweise der Station. Mara Voss stand in der Mitte und hat die Tür gehalten. Wer sagt, die Wache habe versagt, lügt. Wer sagt, ALEPH habe uns angegriffen, lügt auch. Sela Armitage hat uns Deckung gegeben und nichts übernommen.“
 
-Vera sah ihn überrascht und stolz an. Brandts Offiziere sahen auf ihre Stiefel.
+Hedda sah ihn überrascht und stolz an. Wendts Offiziere sahen auf ihre Stiefel.
 
 „Ist aufgeschrieben“, sagte Milo.
 
 „Danke“, sagte Sela.
 
-„Nicht für Sie“, sagte Tomas. „Für Mara. Und für Lina, wer immer sie ist. Sie hat einen Namen. Das reicht mir.“
+„Nicht für Sie“, sagte Dorian. „Für Mara. Und für Lina, wer immer sie ist. Sie hat einen Namen. Das reicht mir.“
 
 **[Weiter → 211]**
 
@@ -746,9 +746,9 @@ Der Anwalt lächelte. „Meine Auftraggeber haben ein Recht darauf, ungenannt zu
 
 Kian flüsterte ihr über Funk zu: „Sein Geld kommt von derselben Hafenfirma in Porto Azul. Ich habe es dreifach gesichert.“
 
-Sela verzog keine Miene. „Dann halten wir auch das fest: Ihren Namen, die Firma, den Weg des Geldes und die Uhrzeit. Braga wollte Ruhe. Jetzt bekommt er eine Akte.“
+Sela verzog keine Miene. „Dann halten wir auch das fest: Ihren Namen, die Firma, den Weg des Geldes und die Uhrzeit. Seixas wollte Ruhe. Jetzt bekommt er eine Akte.“
 
-Brandt räusperte sich. „Das wird ein Gerichtsverfahren.“
+Wendt räusperte sich. „Das wird ein Gerichtsverfahren.“
 
 „Gut“, sagte Sela. „Dort gibt es Zeugen.“
 
@@ -772,9 +772,9 @@ Sela ging hinaus und ließ sie allein. Draußen warteten die Mächtigen. Für se
 
 ## 211
 
-Dann ging es los. Kommandant Brandt verlangte Maras Waffe, ihren Bericht und Linas Akte „zur Sicherung“. Der Anwalt sprach von Verfahren und Ruhe. Mit Ruhe meinen mächtige Leute meist, dass andere still sein sollen.
+Dann ging es los. Kommandant Wendt verlangte Maras Waffe, ihren Bericht und Linas Akte „zur Sicherung“. Der Anwalt sprach von Verfahren und Ruhe. Mit Ruhe meinen mächtige Leute meist, dass andere still sein sollen.
 
-Über all dem steht **O-12**, das Gericht und die Ordnung zwischen den Mächten. Dort landet so ein Fall am Ende. Und Braga fürchtet nichts mehr, als dass viele dabei zusehen.
+Über all dem steht **O-12**, das Gericht und die Ordnung zwischen den Mächten. Dort landet so ein Fall am Ende. Und Seixas fürchtet nichts mehr, als dass viele dabei zusehen.
 
 Sela stand am Rand, ihr Team hinter ihr. Sie hätte Mara jetzt drängen können, das Angebot anzunehmen, vor den Kameras und im schwächsten Moment. Das hätte gewirkt. Und es hätte bewiesen, dass ihre Fairness nur eine Taktik war.
 
@@ -798,7 +798,7 @@ Sela trat vor die Kameras, bevor Milo sie aufhalten konnte.
 
 „Ich bin Sela Armitage von der Special Situations Section“, sagte sie. „ALEPH hat den Angriff auf das Archiv aufgezeichnet. Die Angreifer wurden bezahlt, um Lina Parks Lizenz zu löschen. Denis Adeyemi wurde verletzt, als er sie verteidigte. Mara Voss hat die Station gehalten. Wer diese Akte jetzt ohne Zeugen anfasst, macht weiter, was die Angreifer begonnen haben.“
 
-Brandt wurde blass. Der Anwalt schwieg. Vera sah Sela überrascht an. Anselm nickte, als hätte jemand seine Gedanken ausgesprochen.
+Wendt wurde blass. Der Anwalt schwieg. Hedda sah Sela überrascht an. Benedikt nickte, als hätte jemand seine Gedanken ausgesprochen.
 
 Mara legte ihre Waffe auf den Tisch und ihre Hand auf die Akte. „Übergeben wird nur vor Zeugen“, sagte sie. „Jeder Name wird aufgeschrieben.“
 
@@ -818,7 +818,7 @@ Sela zog sich zurück, denn nicht jeder Raum war ihre Sache. Sie ging zu Denis. 
 
 June sah sie prüfend an. „Und Mara?“
 
-„Mara entscheidet selbst. Nicht ich, nicht die Kirche und nicht Braga. Ich achte, was sie wählt, auch wenn meine Zentrale das hasst.“
+„Mara entscheidet selbst. Nicht ich, nicht die Kirche und nicht Seixas. Ich achte, was sie wählt, auch wenn meine Zentrale das hasst.“
 
 Denis öffnete kurz die Augen. „Fair“, murmelte er. „Schreiben Sie das auf. Seite vierzig.“
 
@@ -846,13 +846,13 @@ Denis öffnete kurz die Augen. „Fair“, murmelte er. „Schreiben Sie das auf
 
 ## 215
 
-Sela gab Kommandant Brandt die Liste der Zeugen, bevor er Maras Waffe verlangen konnte. Darauf standen Wache, Kirche, Archiv und ALEPH, dazu June, Priya Sen, Tomas Brek und Denis’ Notizen.
+Sela gab Kommandant Wendt die Liste der Zeugen, bevor er Maras Waffe verlangen konnte. Darauf standen Wache, Kirche, Archiv und ALEPH, dazu June, Priya Sen, Dorian Brek und Denis’ Notizen.
 
 „Übergeben wird nur vor Zeugen“, sagte Sela. „Jeder Name wird aufgeschrieben, jede Unterschrift ist lesbar, und es gibt drei Kopien. Wenn Sie die Akte sichern wollen, tun Sie es vor allen.“
 
-Brandt las langsam. Er begriff, dass nichts mehr heimlich ging. Der Anwalt wollte etwas sagen. Vera trat einen Schritt vor, und June sah streng vom Bildschirm herab.
+Wendt las langsam. Er begriff, dass nichts mehr heimlich ging. Der Anwalt wollte etwas sagen. Hedda trat einen Schritt vor, und June sah streng vom Bildschirm herab.
 
-„Vor Zeugen“, sagte Brandt schließlich.
+„Vor Zeugen“, sagte Wendt schließlich.
 
 Mara legte ihre Waffe auf den Tisch und ihre Hand auf die Akte. „Jeder Name wird aufgeschrieben“, sagte sie.
 
@@ -862,17 +862,17 @@ Sela trat zurück. Sie hatte Mara nicht für sich gewonnen. Sie hatte ihr Raum g
 
 ## 216
 
-„Dakini“, sagte Sela, „richte die Kameras auf die Mächtigen. Nicht auf Mara. Auf Brandt, den Anwalt und die Offiziere.“
+„Dakini“, sagte Sela, „richte die Kameras auf die Mächtigen. Nicht auf Mara. Auf Wendt, den Anwalt und die Offiziere.“
 
 „Verstanden“, sagte Dakini. „Ich filme die Macht in ihrer natürlichen Umgebung: gut gekleidet, schlecht vorbereitet und allergisch gegen Zeugen.“
 
-Ein rotes Licht nach dem anderen ging an. Brandt zupfte an seiner Uniform. Der Anwalt hörte auf zu lächeln.
+Ein rotes Licht nach dem anderen ging an. Wendt zupfte an seiner Uniform. Der Anwalt hörte auf zu lächeln.
 
 „Mein Angebot gilt, Mara“, sagte Sela auf dem offenen Funk. „Wenn du bei der Wache bleibst, dann weil du an Linas Namen glaubst, nicht aus Angst.“
 
 Mara sah zu ihr herüber. In ihrem Blick lag keine Dankbarkeit, aber Anerkennung. Das war Sela mehr wert.
 
-Die Lizenz blieb gesperrt, aber nicht verloren. Und Braga in Porto Azul merkte, dass seine Anwälte vor Kameras genauso scheitern konnten wie seine Söldner.
+Die Lizenz blieb gesperrt, aber nicht verloren. Und Seixas in Porto Azul merkte, dass seine Anwälte vor Kameras genauso scheitern konnten wie seine Söldner.
 
 **[Weiter → 217]**
 
@@ -882,7 +882,7 @@ Am Abend war es wieder ruhig auf San Pietro. Sela saß mit ihrem Team in einem k
 
 Milo las die Nachricht der Zentrale vor. Sela sollte erklären, warum sie Mara nicht an ALEPH gebunden hatte. „Sie wollen dich dafür bezahlen lassen, dass du fair warst.“
 
-„Dann schreiben wir die Rechnung richtig“, sagte Sela. „Lina Park, Denis Adeyemi, June, Mara, Tomas Brek, Priya Sen, Anselm Riva und Vera Lindqvist. Wer diese Namen nicht versteht, versteht die Menschen nicht, die er schützen soll.“
+„Dann schreiben wir die Rechnung richtig“, sagte Sela. „Lina Park, Denis Adeyemi, June, Mara, Dorian Brek, Priya Sen, Benedikt Riva und Hedda Lindqvist. Wer diese Namen nicht versteht, versteht die Menschen nicht, die er schützen soll.“
 
 Prisha kam dazu. „Denis kann bald fliegen. June wartet in Porto Azul. Mara will auch dorthin. Dort gibt es die Klinik, den Hafen und die Anhörung.“
 
@@ -893,7 +893,7 @@ Sela sah aus dem Fenster auf die Lichter von Porto Azul. „Dort entscheidet sic
 **[1]** Den Bericht an die Zentrale mit allen Namen unterschreiben. [Ruf: ALEPH −; Schuld] → 218
 **[2]** Kian nach Porto Azul vorausschicken, um Klinik und Hafen zu sichern. [Information; Zeit] → 219
 **[3]** Prisha und Denis die Reise nach Porto Azul vorbereiten lassen. [Menschen zuerst] → 220
-**[4]** Vera und Pater Anselm vor der Abreise eine Liste der Zeugen geben. [Beziehung: Garde; Schuld] → 221
+**[4]** Hedda und Pater Benedikt vor der Abreise eine Liste der Zeugen geben. [Beziehung: Garde; Schuld] → 221
 **[5]** DAK-7 in der Nacht bei Linas Akte Wache halten lassen. [Zeit; Beziehung: DAK-7] → 222
 
 ## 218
@@ -914,13 +914,13 @@ Auf dem Bildschirm erschien June, müde und hellwach. „Ich warte in Porto Azul
 
 ## 219
 
-„Kian“, sagte Sela, „du fliegst voraus nach Porto Azul. Behalte die Klinik, den Hafen, Junes Wohnung und Bragas Firmen im Auge. Wenn Braga noch einen Angriff plant, will ich vorher die Namen wissen.“
+„Kian“, sagte Sela, „du fliegst voraus nach Porto Azul. Behalte die Klinik, den Hafen, Junes Wohnung und Seixas’ Firmen im Auge. Wenn Seixas noch einen Angriff plant, will ich vorher die Namen wissen.“
 
 „Ich werde ein Gerücht in einer Hafenstadt sein“, sagte Kian. „Das bin ich am liebsten.“
 
 Milo zeichnete Karten: die Klinik am Hafen, den Anhörungsraum und die Wege für die Zeugen. Prisha prüfte, ob Denis fliegen konnte. „Ja. Wenn wir ihn wie Glas behandeln.“
 
-Sela sah auf die Lichter unter der Station. In Porto Azul wartete June, dort zahlte Braga seine Leute, und dort sollte sich Linas Schicksal entscheiden.
+Sela sah auf die Lichter unter der Station. In Porto Azul wartete June, dort zahlte Seixas seine Leute, und dort sollte sich Linas Schicksal entscheiden.
 
 „Ich führe eine Liste aller Namen, die wir nicht verlieren dürfen“, sagte Dakini. „Sie ist lang. Das gefällt mir.“
 
@@ -944,19 +944,19 @@ Bald ging es nach Porto Azul. Dort musste Lina selbst entscheiden, und niemand s
 
 ## 221
 
-Sela schrieb mit Vera Lindqvist und Pater Anselm eine Liste für die Abreise: wer mit Mara flog, wer mit Denis, wer Linas Akte bewachte und wer jede Übergabe aufschrieb.
+Sela schrieb mit Hedda Lindqvist und Pater Benedikt eine Liste für die Abreise: wer mit Mara flog, wer mit Denis, wer Linas Akte bewachte und wer jede Übergabe aufschrieb.
 
-„Sie vertrauen uns immer noch?“, fragte Vera.
+„Sie vertrauen uns immer noch?“, fragte Hedda.
 
-„Ich vertraue darauf, dass Sie Mara nicht fallen lassen. Und dass Anselm einen Menschen nicht wie eine Akte behandelt.“
+„Ich vertraue darauf, dass Sie Mara nicht fallen lassen. Und dass Benedikt einen Menschen nicht wie eine Akte behandelt.“
 
-„Die Kirche wird sagen, ALEPH habe sich eingemischt“, sagte Anselm.
+„Die Kirche wird sagen, ALEPH habe sich eingemischt“, sagte Benedikt.
 
 „Wir haben uns alle eingemischt. Wichtig ist, dass Lina am Ende trotzdem selbst entscheidet.“
 
-Vera unterschrieb, dann Anselm, Priya Sen aus dem Archiv und June vom Bildschirm aus. Sela unterschrieb zuletzt, klein, unter allen anderen.
+Hedda unterschrieb, dann Benedikt, Priya Sen aus dem Archiv und June vom Bildschirm aus. Sela unterschrieb zuletzt, klein, unter allen anderen.
 
-„In Porto Azul endet es“, sagte Vera.
+„In Porto Azul endet es“, sagte Hedda.
 
 „Dort entscheidet Lina“, sagte Sela. „Das ist nicht dasselbe.“
 
@@ -980,7 +980,7 @@ Sela nickte und ging, um den Flug nach Porto Azul vorzubereiten.
 
 ## 223
 
-San Pietro kreiste wieder still über Neoterra. Denis lag verletzt in der Krankenstation und lebte. Linas Lizenz war gesperrt, aber nicht gelöscht. In drei Archiven lagen Beweise gegen Braga und Ibarra.
+San Pietro kreiste wieder still über Neoterra. Denis lag verletzt in der Krankenstation und lebte. Linas Lizenz war gesperrt, aber nicht gelöscht. In drei Archiven lagen Beweise gegen Seixas und Ibarra.
 
 Milo fand Sela an einem Fenster. „Die Zentrale will wissen, warum du Mara nicht gebunden hast.“
 

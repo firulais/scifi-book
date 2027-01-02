@@ -5,7 +5,7 @@ Stand: 2026-12-30. Aufgabe A+B aus `ANWEISUNG-MUSE-AUFGABEN.md` (remote
 Quellen gelesen: `band4/manuskript-pano/akt3.md` + `akt4.md` (Abschnitte
 147–223), `missionsbuch-band4/MISSIONSBUCH-BAND4.md`,
 `missionsbuch-band5/MISSIONSBUCH-BAND5.md`, `bilder/REFERENZEN-BAND45.md`,
-`charakterbuch/CHARAKTERBUCH.md` (June Alvarez, Nr. 19).
+`charakterbuch/CHARAKTERBUCH.md` (June Park, Nr. 19).
 
 Stilzeile in jedem Prompt wörtlich:
 „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben,
@@ -63,7 +63,7 @@ Generiert in 800×1168, auf 800×1169 skaliert (echte WebP-Dateien).
 | `mission-band4-4.webp` | B4 M4 Unterschrift: Stabsbüro, Kündigung, Denis führt, Zeugin | mara-orc, denis | Mara legt Dienstmarke + Kündigung (leere Blätter, kein Text) auf den Schreibtisch, Denis übernimmt Führung und sichert Aktenkoffer, Büroangestellte als Zeugin zur Tür geführt, Alarmlicht |
 | `mission-band4-5.webp` | B4 M5 Zivilistin: Hafenlinie/Tor, Denis ohne Lieutenant, Cube an June, Mara ohne Befehle | denis, mara-zivil, june | Denis führt in der Mitte, Mara zivil redet mit offenen Händen einen bewaffneten jungen Mann herunter, June (erwachsen, lange Hose, keine Blume, Halstuch) nimmt am Tor die Cube-Kapsel entgegen, Zivilisten strömen durchs Tor |
 | `mission-band5-1.webp` | B5 M1 Die Lizenz: Lizenzarchiv Neoterra, Archivschlüssel/Lizenzakte, Zeugin Noemi Sartor | mara-zivil, sela-sss | Mara in blau-weißer Swiss-Guard-Rüstung mit Hellebarde sichert Archivschlüssel+Lizenzakte an Konsole, Sela schützt Archivarin-Zeugin mit Stempelkoffer, Kapselregale gold/türkis |
-| `mission-band5-2.webp` | B5 M2 Die Garde: Ausbildungshof/Kapelle, Gardebanner, Rekrut Elias Brandt, Tarnfeld | mara-zivil | Mara (Swiss Guard) fängt/stützt stolpernden jungen Rekruten, Hellebarde gesenkt, Gardisten sichern neutrales Banner (kein Emblem) + Ausbildungsdaten, Tarnfeld-Generator schimmert |
+| `mission-band5-2.webp` | B5 M2 Die Garde: Ausbildungshof/Kapelle, Gardebanner, Rekrut Tilman Brandt, Tarnfeld | mara-zivil | Mara (Swiss Guard) fängt/stützt stolpernden jungen Rekruten, Hellebarde gesenkt, Gardisten sichern neutrales Banner (kein Emblem) + Ausbildungsdaten, Tarnfeld-Generator schimmert |
 | `mission-band5-3.webp` | B5 M3 Der Name: Anhörungssaal, Cube-Tresor/Lizenzantrag, June schützen | mara-zivil, june | Mara (Swiss Guard, Hellebarde aufrecht) schützt June (erwachsen, lange Hose, keine Blume, Halstuch), June hält Lizenzantrag-Koffer und steht aufrecht vor dem Saal, leuchtender Cube-Tresor dahinter |
 | `mission-band5-4.webp` | B5 M4 Der Preis: Orbitalstation San Pietro, Andockkonsole, Medizinbehälter, verwundeter Milo | mara-zivil, denis | Andockbucht mit Planetenfenster, Mara an Andockkonsole schirmt Verwundeten auf Schwebetrage ab, Denis bringt versiegelten Medizinbehälter durch Dampf |
 | `mission-band5-5.webp` | B5 M5 Porto Azul: Hafenklinik, Klinikkonsole, Linas Cube, June und Noa | mara-zivil, june | Hafenklinik im Goldlicht, Silk-Kühlungstanks, Mara übergibt Cube-Kapsel an June (erwachsen, lange Hose, keine Blume, Halstuch), junger erwachsener Gardist (Noa/Noah) schützt sie |

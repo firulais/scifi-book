@@ -6,7 +6,7 @@ Stand 2026-12-28. Stil: farbige Anime-Sci-Fi-Illustration (Infinity-Stil), Shinj
 |---|---|---|---|---|
 | 33 | `abschnitt-033.webp` (1000×667) | Mara zieht Jungen mit Empfänger und Shohei hinter Felsen, Streifschuss Schulter, Staub-Einschläge, Hana mit Medizintasche kommt dazu, Konvoi im Wadi | Mara ist eine Brücke und steht im Weg: Sie birgt den Jungen und Shohei hinter dem Felsen, während Hana schon da ist. | Mara Voss, Shohei Iwata, Hana Fujiwara |
 | 34 | `abschnitt-034.webp` (1000×667) | Denis mit geschlossenen Augen mitten im Feuer in fremden Netzen, abstrakte Signalbögen zu den Hügeln, Mara daneben ruft Befehl, Konvoi unten im Wadi | Denis findet die Schützen über das, was sie hören — aber Finden ist nicht Retten. | Denis Adeyemi, Mara Voss |
-| 35 | `abschnitt-035.webp` (1000×667) | Mara und Tanabe Seite an Seite sichtbar im offenen Wadi, beide Einheiten geben Deckung, Wasserfilter-Konvoi dahinter, Staub-Einschläge | Zwei Frauen, zwei Flaggen, ein Wadi: Mara und Tanabe gehen gemeinsam vor, ohne Kameras. | Mara Voss, Akari Tanabe |
+| 35 | `abschnitt-035.webp` (1000×667) | Mara und Tanabe Seite an Seite sichtbar im offenen Wadi, beide Einheiten geben Deckung, Wasserfilter-Konvoi dahinter, Staub-Einschläge | Zwei Frauen, zwei Flaggen, ein Wadi: Mara und Tanabe gehen gemeinsam vor, ohne Kameras. | Mara Voss, Akari Shimada |
 | 36 | `abschnitt-036.webp` (1000×667) | Yuna trägt Verwundeten ruhig gehend, Mori trägt von der anderen Seite, zwei Träger treffen sich in der Wadi-Mitte, Stille nach dem Feuer | Yuna läuft nicht. Sie trägt — und Mori trägt von der anderen Seite, bis das Wadi still wird. | Yuna Kisaragi, Daichi Mori |
 
 ## Prüfung / ehrliche Vermerke

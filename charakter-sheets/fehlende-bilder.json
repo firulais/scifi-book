@@ -19,7 +19,7 @@
  },
  {
   "nr": 81,
-  "name": "Sofia Lindqvist",
+  "name": "Tuva Sjöberg",
   "einheit": "Black A.I.R.",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-81-freizeit.webp",
@@ -46,7 +46,7 @@
  },
  {
   "nr": 84,
-  "name": "Beatriz Rocha",
+  "name": "Susana Lopes",
   "einheit": "Fennec Fusiliers",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-84-freizeit.webp",
@@ -55,12 +55,12 @@
  },
  {
   "nr": 85,
-  "name": "Tomás Almeida",
+  "name": "Gil Pacheco",
   "einheit": "Fireflies Clandestine Demo Squad",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-85-freizeit.webp",
   "prompt_profil": "36-year-old Portuguese man, olive skin, dark curly hair greying at the temples, short stubble beard, calm brown eyes, old burn scar on left forearm, lean build, quiet thoughtful expression",
-  "freizeit": "In der Freizeit kocht Tomás für andere, am liebsten Bacalhau nach dem Rezept seiner Mutter, und lädt dazu Freya Nilsen und Rafael Costa in die kleine Gemeinschaftsküche der Unterkunft ein, wo beide mehr essen, als sie zugeben. Mit Beatriz und Leonor geht er, wenn er zuhause ist, an den Fluss, wo Leonor Steine flitscht und er so tut, als könne er es besser. Er trägt dann eine ausgewaschene dunkelgrüne Strickjacke über einem weißen Hemd, die Ärmel hochgekrempelt, sodass die Brandnarbe sichtbar ist. Sein Hobby ist das Restaurieren alter mechanischer Uhren, weil in ihnen alles zählt, nichts explodiert und man jeden Fehler rückgängig machen kann."
+  "freizeit": "In der Freizeit kocht Tomás für andere, am liebsten Bacalhau nach dem Rezept seiner Mutter, und lädt dazu Freya Nilsen und Xavier Serpa in die kleine Gemeinschaftsküche der Unterkunft ein, wo beide mehr essen, als sie zugeben. Mit Beatriz und Leonor geht er, wenn er zuhause ist, an den Fluss, wo Leonor Steine flitscht und er so tut, als könne er es besser. Er trägt dann eine ausgewaschene dunkelgrüne Strickjacke über einem weißen Hemd, die Ärmel hochgekrempelt, sodass die Brandnarbe sichtbar ist. Sein Hobby ist das Restaurieren alter mechanischer Uhren, weil in ihnen alles zählt, nichts explodiert und man jeden Fehler rückgängig machen kann."
  },
  {
   "nr": 86,
@@ -69,20 +69,20 @@
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-86-freizeit.webp",
   "prompt_profil": "29-year-old Norwegian woman, tall athletic build, very pale skin with freckles across nose and shoulders, ice-blue eyes, platinum blonde hair in a long braid, two stiff fingers on right hand, direct confident expression",
-  "freizeit": "Freya klettert in der Freizeit an künstlichen Wänden und, wenn es die Station erlaubt, an echten Felsen, am liebsten mit Rafael Costa, der ihr sichert und dabei ununterbrochen redet. Mit Tomás Almeida isst sie in der Gemeinschaftsküche und lässt sich von ihm bekochen, was sie mit selbst gebackenem, meist zu hartem Brot vergilt. Sie trägt dann eine rote Fleecejacke über einem grauen Wollpullover und ihre Haare offen, was sie zehn Jahre jünger wirken lässt. Ihr stilles Hobby ist Stricken – Schals für ihre Freundinnen, nie für sich selbst –, weil es die steifen Finger beweglich hält und weil niemand einer Sprengspezialistin glaubt, dass sie es tut."
+  "freizeit": "Freya klettert in der Freizeit an künstlichen Wänden und, wenn es die Station erlaubt, an echten Felsen, am liebsten mit Xavier Serpa, der ihr sichert und dabei ununterbrochen redet. Mit Gil Pacheco isst sie in der Gemeinschaftsküche und lässt sich von ihm bekochen, was sie mit selbst gebackenem, meist zu hartem Brot vergilt. Sie trägt dann eine rote Fleecejacke über einem grauen Wollpullover und ihre Haare offen, was sie zehn Jahre jünger wirken lässt. Ihr stilles Hobby ist Stricken – Schals für ihre Freundinnen, nie für sich selbst –, weil es die steifen Finger beweglich hält und weil niemand einer Sprengspezialistin glaubt, dass sie es tut."
  },
  {
   "nr": 87,
-  "name": "Rafael Costa",
+  "name": "Xavier Serpa",
   "einheit": "Fireflies Clandestine Demo Squad",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-87-freizeit.webp",
   "prompt_profil": "41-year-old Brazilian-descended man from Neoterra, broad muscular build, brown skin, shaved head, thick black beard with grey streaks, warm brown eyes, wide easy smile",
-  "freizeit": "Rafael kocht in der Freizeit selten, isst aber leidenschaftlich, am liebsten bei Tomás Almeida in der Gemeinschaftsküche, wo er Freya Nilsens hartes Brot lobt, als wäre es eine Delikatesse. Er sichert Freya beim Klettern, spielt mit den jüngeren Soldaten Karten um kleine Einsätze und verliert absichtlich, wenn jemand einen schlechten Tag hatte. Er trägt dann ein buntes, offenes Hemd über einem weißen T-Shirt und eine abgetragene Jeans, dazu immer den Löffel in der Hosentasche. Sein Hobby ist die Gitarre, die er besser spielt, als er zugibt; Camila sagt, er habe sie geheiratet, weil er für sie gesungen habe, und er widerspricht nur, um sie es noch einmal sagen zu hören."
+  "freizeit": "Rafael kocht in der Freizeit selten, isst aber leidenschaftlich, am liebsten bei Gil Pacheco in der Gemeinschaftsküche, wo er Freya Nilsens hartes Brot lobt, als wäre es eine Delikatesse. Er sichert Freya beim Klettern, spielt mit den jüngeren Soldaten Karten um kleine Einsätze und verliert absichtlich, wenn jemand einen schlechten Tag hatte. Er trägt dann ein buntes, offenes Hemd über einem weißen T-Shirt und eine abgetragene Jeans, dazu immer den Löffel in der Hosentasche. Sein Hobby ist die Gitarre, die er besser spielt, als er zugibt; Camila sagt, er habe sie geheiratet, weil er für sie gesungen habe, und er widerspricht nur, um sie es noch einmal sagen zu hören."
  },
  {
   "nr": 88,
-  "name": "Clara Mendes",
+  "name": "Benedita Faria",
   "einheit": "Fusiliers",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-88-freizeit.webp",
@@ -91,12 +91,12 @@
  },
  {
   "nr": 93,
-  "name": "Luciana Prado",
+  "name": "Luciana Amorim",
   "einheit": "Locust, Clandestine Action Team",
   "art": "stimmung",
   "ziel": "bilder/stimmung/sheet-93.webp",
-  "prompt_profil": "Luciana Prado, 34-jährige brasilianische Frau aus São Paulo, mittelgroß und sehnig-athletisch, olivbraune Haut, dunkelbraune Augen, schmale Narbe am linken Kiefer, schwarzes Haar eng geflochten, ruhiger, wachsam-freundlicher Ausdruck. Dienst: dunkle, matte Tarn- und Einsatzrüstung eines verdeckten Locust-Teams von PanOceania in Anthrazit, Tiefblau und gedecktem Oliv, schlanke Silhouette, Tarnkapuze und Sensorik, keine Logos, kein Text. Zivil: dunkelgrünes Leinenkleid oder Jeans mit hellem Hemd, Haar locker oder geflochten, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.",
-  "freizeit": "In ihrer freien Zeit kocht Luciana für andere, am liebsten langsam und zu viel, mit Musik aus ihrer Heimat, einem Glas Wein für die Gäste und Wasser für sich, wenn am nächsten Tag Dienst ist. Sie geht mit Sofia Almeida und Rafael Costa auf Märkte, streitet freundlich über Gewürze, kauft Blumen für ihre Wohnung und trägt dann ein schlichtes, dunkelgrünes Leinenkleid oder Jeans und ein weiches, helles Hemd, ganz ohne Waffe und Rüstung. Ihr Kreis ist klein: die Schwestern per Videoanruf, die Kartografin bei langen Spaziergängen und Spätvorstellungen im Kino, dazu ein paar Kollegen, die wissen, wann man nicht fragt. Als Hobby repariert sie alte mechanische Uhren, weil deren Fehler ehrlich sind und sich mit Geduld beheben lassen. Manchmal sitzt sie einfach auf dem Balkon, barfuß, mit Tee, und übt, nichts zu beobachten."
+  "prompt_profil": "Luciana Amorim, 34-jährige brasilianische Frau aus São Paulo, mittelgroß und sehnig-athletisch, olivbraune Haut, dunkelbraune Augen, schmale Narbe am linken Kiefer, schwarzes Haar eng geflochten, ruhiger, wachsam-freundlicher Ausdruck. Dienst: dunkle, matte Tarn- und Einsatzrüstung eines verdeckten Locust-Teams von PanOceania in Anthrazit, Tiefblau und gedecktem Oliv, schlanke Silhouette, Tarnkapuze und Sensorik, keine Logos, kein Text. Zivil: dunkelgrünes Leinenkleid oder Jeans mit hellem Hemd, Haar locker oder geflochten, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.",
+  "freizeit": "In ihrer freien Zeit kocht Luciana für andere, am liebsten langsam und zu viel, mit Musik aus ihrer Heimat, einem Glas Wein für die Gäste und Wasser für sich, wenn am nächsten Tag Dienst ist. Sie geht mit Sofia Almeida und Xavier Serpa auf Märkte, streitet freundlich über Gewürze, kauft Blumen für ihre Wohnung und trägt dann ein schlichtes, dunkelgrünes Leinenkleid oder Jeans und ein weiches, helles Hemd, ganz ohne Waffe und Rüstung. Ihr Kreis ist klein: die Schwestern per Videoanruf, die Kartografin bei langen Spaziergängen und Spätvorstellungen im Kino, dazu ein paar Kollegen, die wissen, wann man nicht fragt. Als Hobby repariert sie alte mechanische Uhren, weil deren Fehler ehrlich sind und sich mit Geduld beheben lassen. Manchmal sitzt sie einfach auf dem Balkon, barfuß, mit Tee, und übt, nichts zu beobachten."
  },
  {
   "nr": 94,
@@ -118,29 +118,29 @@
  },
  {
   "nr": 96,
-  "name": "Vera Lindt",
+  "name": "Gudrun Lindt",
   "einheit": "Motorized Bounty Hunters",
   "art": "stimmung",
   "ziel": "bilder/stimmung/sheet-96.webp",
-  "prompt_profil": "Vera Lindt, 38-jährige Nomaden-Frau, groß und kräftig gebaut, hellbraune wettergegerbte Haut, graugrüne Augen, schief verheilte gebrochene Nase, dunkelblondes Haar im praktischen Zopf, direktes, lachbereites Gesicht mit Narben. Dienst: motorisierte Kopfgeldjägerin mit leichter, abgewetzter Einsatzrüstung in Sand, Anthrazit und Rostrot, Helm in der Hand oder aufgesetzt, schweres Sci-Fi-Motorrad, keine Logos, kein Text. Zivil: abgewetzte Lederjacke, schlichtes Hemd, Jeans und Stiefel, Haar offen oder im Zopf, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.",
+  "prompt_profil": "Gudrun Lindt, 38-jährige Nomaden-Frau, groß und kräftig gebaut, hellbraune wettergegerbte Haut, graugrüne Augen, schief verheilte gebrochene Nase, dunkelblondes Haar im praktischen Zopf, direktes, lachbereites Gesicht mit Narben. Dienst: motorisierte Kopfgeldjägerin mit leichter, abgewetzter Einsatzrüstung in Sand, Anthrazit und Rostrot, Helm in der Hand oder aufgesetzt, schweres Sci-Fi-Motorrad, keine Logos, kein Text. Zivil: abgewetzte Lederjacke, schlichtes Hemd, Jeans und Stiefel, Haar offen oder im Zopf, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.",
   "freizeit": "In ihrer Freizeit schraubt Vera mit Petra Voss und Jonas Feld an Motorrädern, hört laute, alte Musik, trinkt dunkles Bier und erzählt Geschichten, bei denen Emil Rado die übertriebenen Stellen still korrigiert. Sie trägt dann eine abgewetzte Lederjacke über einem schlichten Hemd, Jeans und Stiefel, keine Waffe und keine Rüstung, das Haar offen oder im Zopf, und wirkt zum ersten Mal seit Tagen nicht wie eine Jägerin, sondern wie eine Frau, die einfach gern fährt. Ihr Kreis sind die Fahrer und Mechaniker der Nomaden, ein paar PanO-Kollegen, die sie respektieren, und per Video ihre Mutter und ihre Tochter, denen sie die Welt zeigt, die sie gerade durchquert. Als Hobby sammelt sie Straßenkarten fremder Orte und markiert darauf, wo sie einmal gegessen, geschlafen oder jemanden laufen lassen hat. Manchmal fährt sie ohne Ziel los, nur um den Wind zu spüren und an nichts zu denken, das einen Preis hat."
  },
  {
   "nr": 97,
-  "name": "Henrik Dahl",
+  "name": "Torben Dahl",
   "einheit": "Neoterra Bolts",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-97-freizeit.webp",
-  "prompt_profil": "Henrik Dahl, 34-jähriger Mann von Neoterra, groß und drahtig, hellblondes kurz geschorenes Haar, wettergegerbte helle Haut, schmale Narbe über der linken Augenbraue, graublaue Augen, ruhiger, entschlossener Ausdruck; in Dienstkleidung/Rüstung der Neoterra Bolts im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß, kein Text, kein Logo.",
+  "prompt_profil": "Torben Dahl, 34-jähriger Mann von Neoterra, groß und drahtig, hellblondes kurz geschorenes Haar, wettergegerbte helle Haut, schmale Narbe über der linken Augenbraue, graublaue Augen, ruhiger, entschlossener Ausdruck; in Dienstkleidung/Rüstung der Neoterra Bolts im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß, kein Text, kein Logo.",
   "freizeit": "In seiner Freizeit repariert Henrik alte Fahrräder und mechanische Uhren in einer Gemeinschaftswerkstatt nahe seiner Wohnung, meist mit Lise, die daneben Karten von Küstenlinien zeichnet, die es so nicht mehr gibt. Mit Freja und seinem Neffen geht er sonntags auf Märkte, trägt die Einkäufe und lässt sich von einem Achtjährigen erklären, welche Modellschiffe angeblich fliegen können. Sein Freundeskreis ist klein: Jonas Lind, zwei ehemalige Bolts und ein Koch namens Emil, der behauptet, Henrik könne nur Suppe und Schweigen. Er trägt dann ausgewaschene Hemden, eine braune Cordhose und Stiefel, die schon bessere Jahre gesehen haben – keine Uniform, keine Waffe, nur ein Mann, der mit öligen Händen Kaffee trinkt und endlich einmal nichts sichern muss."
  },
  {
   "nr": 98,
-  "name": "Ana Beatriz Sousa",
+  "name": "Inácia Sousa",
   "einheit": "Nøkken, Special Intervention And Recon Team",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-98-freizeit.webp",
-  "prompt_profil": "Ana Beatriz Sousa, 29-jährige Frau portugiesischer Herkunft, klein und athletisch, dunkelbraunes glattes streng zurückgebundenes Haar, olivfarbene Haut, dunkle wache Augen, schmales Gesicht, kleine Lücke zwischen den Schneidezähnen; in leichter Aufklärungs-Rüstung der Nøkken im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß mit maritimen Details, kein Text, kein Logo.",
+  "prompt_profil": "Inácia Sousa, 29-jährige Frau portugiesischer Herkunft, klein und athletisch, dunkelbraunes glattes streng zurückgebundenes Haar, olivfarbene Haut, dunkle wache Augen, schmales Gesicht, kleine Lücke zwischen den Schneidezähnen; in leichter Aufklärungs-Rüstung der Nøkken im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß mit maritimen Details, kein Text, kein Logo.",
   "freizeit": "In ihrer Freizeit schwimmt Ana im offenen Wasser, morgens, wenn die Küste noch leer ist, oft mit Clara, die danach Proben sortiert, während Ana in ein Handtuch gewickelt Kaffee trinkt und so tut, als friere sie nicht. Mit Rafael und Freunden aus der Tauchschule kocht sie Fischgerichte nach Rezepten ihrer Großmutter, spielt Gitarre, schlecht und gern, und verliert beim Kartenspiel mit Absicht nie. Ihr Kreis besteht aus Clara, Rafael, zwei ehemaligen Ausbildungskameradinnen und der Bäckerin unter ihrer Wohnung, die sie zur Familie zählt, ob sie will oder nicht. Zivil trägt sie weite Leinenhemden, dunkle Shorts oder lange Röcke, Sandalen und das blaue Armband – keine Waffe, keine Rüstung, nur Salz auf der Haut und endlich kein Zeitdruck."
  },
  {
@@ -163,7 +163,7 @@
  },
  {
   "nr": 109,
-  "name": "Ingrid Halvorsen",
+  "name": "Ingrid Moen",
   "einheit": "Redeye Close Air Support Squad",
   "art": "referenz",
   "ziel": "bilder/referenz/sheet-109.webp",
@@ -172,7 +172,7 @@
  },
  {
   "nr": 109,
-  "name": "Ingrid Halvorsen",
+  "name": "Ingrid Moen",
   "einheit": "Redeye Close Air Support Squad",
   "art": "stimmung",
   "ziel": "bilder/stimmung/sheet-109.webp",
@@ -181,7 +181,7 @@
  },
  {
   "nr": 109,
-  "name": "Ingrid Halvorsen",
+  "name": "Ingrid Moen",
   "einheit": "Redeye Close Air Support Squad",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-109-freizeit.webp",
@@ -190,30 +190,30 @@
  },
  {
   "nr": 110,
-  "name": "Tiago Ribeiro",
+  "name": "Hélder Antunes",
   "einheit": "Scarecrows Active Recon Group",
   "art": "referenz",
   "ziel": "bilder/referenz/sheet-110.webp",
   "prompt_profil": "31-year-old Portuguese man, medium height, wiry build, olive-brown skin, short black curly hair, dark observant eyes, easy smile with tired lines around the eyes, light stubble",
-  "freizeit": "In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Ana Beatriz auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Ana Beatriz auslachen, bis alle mitsingen."
+  "freizeit": "In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Filomena auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Filomena auslachen, bis alle mitsingen."
  },
  {
   "nr": 110,
-  "name": "Tiago Ribeiro",
+  "name": "Hélder Antunes",
   "einheit": "Scarecrows Active Recon Group",
   "art": "stimmung",
   "ziel": "bilder/stimmung/sheet-110.webp",
   "prompt_profil": "31-year-old Portuguese man, medium height, wiry build, olive-brown skin, short black curly hair, dark observant eyes, easy smile with tired lines around the eyes, light stubble",
-  "freizeit": "In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Ana Beatriz auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Ana Beatriz auslachen, bis alle mitsingen."
+  "freizeit": "In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Filomena auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Filomena auslachen, bis alle mitsingen."
  },
  {
   "nr": 110,
-  "name": "Tiago Ribeiro",
+  "name": "Hélder Antunes",
   "einheit": "Scarecrows Active Recon Group",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-110-freizeit.webp",
   "prompt_profil": "31-year-old Portuguese man, medium height, wiry build, olive-brown skin, short black curly hair, dark observant eyes, easy smile with tired lines around the eyes, light stubble",
-  "freizeit": "In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Ana Beatriz auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Ana Beatriz auslachen, bis alle mitsingen."
+  "freizeit": "In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Filomena auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Filomena auslachen, bis alle mitsingen."
  },
  {
   "nr": 111,
@@ -289,7 +289,7 @@
  },
  {
   "nr": 130,
-  "name": "Ricardo Tavares",
+  "name": "Ricardo Bastos",
   "einheit": "Machinist",
   "art": "referenz",
   "ziel": "bilder/referenz/sheet-130.webp",
@@ -361,16 +361,16 @@
  },
  {
   "nr": 163,
-  "name": "Teresa Almeida",
+  "name": "Teresa Guerra",
   "einheit": "Griffin",
   "art": "referenz",
   "ziel": "bilder/referenz/sheet-163.webp",
   "prompt_profil": "34-year-old Portuguese woman, 178 cm, strong athletic build, dark brown curly hair tied back, olive skin, brown eyes, fine scar on chin, warm direct expression, adult",
-  "freizeit": "In der Freizeit trägt Teresa helle Blusen, dunkle Hosen oder ein Sommerkleid, wenn das Klima es erlaubt, und sie kocht für Freunde große Töpfe portugiesischer Hausmannskost, bei denen niemand hungrig oder nüchtern nach Hause geht. Mit Emil Strandberg und anderen Kestrel-Kameraden sitzt sie in Hafenbars, singt alte Fado-Lieder, wenn sie genug getrunken hat, und gewinnt beim Kartenspiel, weil sie Gesichter liest wie Einsatzkarten. Clara Mendes nimmt sie mit in Buchläden und kleine Theater, wo Teresa erstaunlich still wird und danach stundenlang über das Gesehene spricht. Ihr Hobby ist Schwimmen im offenen Wasser, früh morgens, allein, wenn die Welt noch leer ist. Ohne Waffe und Rüstung ist sie warm, laut lachend und die Freundin, die jeden Geburtstag im Kreis mit einem selbstgebackenen Kuchen feiert."
+  "freizeit": "In der Freizeit trägt Teresa helle Blusen, dunkle Hosen oder ein Sommerkleid, wenn das Klima es erlaubt, und sie kocht für Freunde große Töpfe portugiesischer Hausmannskost, bei denen niemand hungrig oder nüchtern nach Hause geht. Mit Albin Strandberg und anderen Kestrel-Kameraden sitzt sie in Hafenbars, singt alte Fado-Lieder, wenn sie genug getrunken hat, und gewinnt beim Kartenspiel, weil sie Gesichter liest wie Einsatzkarten. Benedita Faria nimmt sie mit in Buchläden und kleine Theater, wo Teresa erstaunlich still wird und danach stundenlang über das Gesehene spricht. Ihr Hobby ist Schwimmen im offenen Wasser, früh morgens, allein, wenn die Welt noch leer ist. Ohne Waffe und Rüstung ist sie warm, laut lachend und die Freundin, die jeden Geburtstag im Kreis mit einem selbstgebackenen Kuchen feiert."
  },
  {
   "nr": 165,
-  "name": "Marco Reyes",
+  "name": "Marco Villalba",
   "einheit": "Coyotes, Recon And Maneuver Team",
   "art": "stimmung",
   "ziel": "bilder/stimmung/sheet-165.webp",
@@ -397,7 +397,7 @@
  },
  {
   "nr": 168,
-  "name": "Beatriz Lima",
+  "name": "Filomena Lima",
   "einheit": "Zulú-Cobra, Recon And Special Intervention Group",
   "art": "stimmung",
   "ziel": "bilder/stimmung/sheet-168.webp",
@@ -415,7 +415,7 @@
  },
  {
   "nr": 170,
-  "name": "Mariana Rocha",
+  "name": "Mariana Seabra",
   "einheit": "ORC",
   "art": "freizeit",
   "ziel": "bilder/freizeit/sheet-170-freizeit.webp",

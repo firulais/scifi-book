@@ -4,7 +4,7 @@ Autor: unclesrouge. Gratis, inoffizieller Fan-Artikel, eigener Text und
 eigene Figuren, keine offiziellen Logos, Artworks oder Regeltexte.
 
 Gegenseite zum Hauptband: dieselben Ereignisse auf Shinju, erzählt aus
-der Shindenbutai. Hauptfigur ist Kommandantin Akari Tanabe; Yuna
+der Shindenbutai. Hauptfigur ist Kommandantin Akari Shimada; Yuna
 Kisaragi und Rin Hoshino tragen Nebenwege. Mara Voss, Denis Adeyemi
 und Lina Park erscheinen nur von außen.
 
@@ -17,7 +17,7 @@ Zivil-/Auto-Player-Karten: nie Ziel, nie Schild.
 
 ## Shindenbutai
 
-### Akari Tanabe
+### Akari Shimada
 47, Kommandantin. Kalligrafie mit echtem Pinsel; fehlerhafte Blätter
 verbrennt sie, statt sie zu verstecken. Will Shinju als Land beweisen,
 nicht als Papieranspruch — und ihre Leute lebend heimbringen.

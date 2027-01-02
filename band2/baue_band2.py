@@ -23,7 +23,7 @@ def build_roman2():
     caps=bildunterschriften()
     out = ROOT/"band2/Paper-Flag-Band2.pdf"
     doc = B.make_doc(out, "Paper Flag", "Band 2", JSA)
-    fl=[B.img_flow(ROOT/"bilder/titel/titel-paper-flag.webp",82,"Titelbild Paper Flag · Mara Voss und Akari Tanabe in der Wüste von Shinju, eine Flagge aus Papier zwischen ihnen.",max_h_mm=105)]
+    fl=[B.img_flow(ROOT/"bilder/titel/titel-paper-flag.webp",82,"Titelbild Paper Flag · Mara Voss und Akari Shimada in der Wüste von Shinju, eine Flagge aus Papier zwischen ihnen.",max_h_mm=105)]
     fl.append(B.heading("PAPER FLAG",JSA,26,before=6))
     fl.append(Paragraph(B.inline("Band 2 der Infinity-Fan-Reihe · Autor: unclesrouge · Gratis, inoffizieller Fan-Artikel."),B.body))
     fl.append(Paragraph(B.inline("Zu jedem der 280 Abschnitte gehört ein Stimmungsbild."),B.body))

@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Namen in allen Bänden eindeutig gemacht (ungebaut) | KONZEPT-NAMEN-EINDEUTIG.md | dieser |
 | Band 5 ALEPH Auswahltexte und Würfelkästen verständlich (nur Quellen) | band5/manuskript-aleph/ | dieser |
 | Band 5 PanO Akt 1 verständlich neu geschrieben (nur Quellen) | band5/manuskript-pano/akt1.md | dieser |
 | Band 5 ALEPH Akt 5 verständlich neu geschrieben (nur Quellen) | band5/manuskript-aleph/akt5.md | dieser |

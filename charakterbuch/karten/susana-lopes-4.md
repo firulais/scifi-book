@@ -1,40 +1,41 @@
-# Marta Vieira: Spielkarten
+# Susana Lopes: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Marta Vieira
-Nr: 90
-Listen: Band 1 Mission 2 PanO 150; Band 1 Mission 2 PanO 300
-Unterzeile: PanOceania · Helot Militia
-Ausweis: marta-vieira-ausweis
-Rolle: Fischertochter | Fischertochter und Milizionärin.
-Rolle: Ruhig zielen | Aus der Ruhe präzise schießen. | shield
-Rolle: Befehl | Irregulär: nur für diese Figur.
+Name: Susana Lopes
+Nr: 84
+Listen: Band 3 Mission 1 Gaeste 150; Band 3 Mission 1 Gaeste 300
+Unterzeile: PanOceania · Fennec Fusiliers
+Ausweis: susana-lopes-ausweis
+Rolle: Fennec-Soldatin | Loyale, schnelle Soldatin, wacher Blick.
+Rolle: Minen-Trick | Mine legen, schießen, dann zuschlagen. | shield
+Rolle: Befehl | Deiner geht in den Team-Topf.
 Wert: MOV | 4-4 | Inch
-Wert: BS | 11 | Schuss
+Wert: BS | 12 | Schuss
 Wert: PH | 10 | Körper
 Wert: WIP | 12 | Kopf
 Wert: ARM | 0 | Panzer
-Klein: CC 12 · BTS 0 · VITA 1 · S 2 · 17 Pkt · 1,5 SWC
-Waffe: - | MULTI Sniper Rifle · 2 Würfel | o 1 8 0–8″ ; y 1 11 8–16″ ; g 1 14 16–48″ ; o 1 8 48–96″ ; x 1 ✕ weiter
-Waffe: waffe-pistole | Pistol · 2 Würfel | g 1 14 0–8″ ; y 1 11 8–16″ ; o 1 5 16–24″ ; x 1 ✕ weiter
-Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: MULTI Sniper Rifle ≤ 5 + ARM, 2 Würfe · Pistol ≤ 9 + ARM
+Klein: CC 13 · BTS 3 · VITA 1 · S 2 · 12 Pkt · 0 SWC
+Waffe: waffe-combi-rifle | Combi Rifle · 3 Würfel | g 1 15 0–16″ ; y 1 9 16–32″ ; o 1 6 32–48″ ; x 1 ✕ weiter
+Waffe: waffe-pistole | Pistol · 2 Würfel | g 1 15 0–8″ ; y 1 12 8–16″ ; o 1 6 16–24″ ; x 1 ✕ weiter
+Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Combi Rifle ≤ 7 + ARM · Pistol ≤ 9 + ARM
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Marta Vieira · 2 kurze oder 1 lange Aktion
+Unterzeile: Susana Lopes · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 4″ | 2 × Move: 4″ + 4″ | MOV 4-4
 Kachel: eye | Entdecken | Discover | blau | ≤15 | bis 8″ | WIP 12
-Kachel: shoot | MULTI Sniper Rifle | BS Attack | rot | ≤14 | 16–48″ · 1 Würfel | BS 11 | -
-Kachel: shoot | Pistol | BS Attack | rot | ≤14 | 0–8″ · 1 Würfel | BS 11 | waffe-pistole
-Kachel: cc | Nahkampf | CC Attack | orange | ≤12 | nur Base an Base | CC 12
+Kachel: shoot | Combi Rifle | BS Attack | rot | ≤15 | 0–16″ · 3 Würfel | BS 12 | waffe-combi-rifle
+Kachel: shoot | Pistol | BS Attack | rot | ≤15 | 0–8″ · 2 Würfel | BS 12 | waffe-pistole
+Kachel: cc | Nahkampf | CC Attack | orange | ≤13 | nur Base an Base | CC 13
 Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
 Kachel: reset | Reset | Reset | blau | ≤12 | gegen Hacker | WIP 12
 Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -
 Lang: move | Vorsichtig | Cautious Move | blau | 4″ | ungesehen
 Lang: jump | Springen | Jump | grün | 6″ | über Lücken
 Lang: climb | Klettern | Climb | grün | 6″ | Wände hoch
+Lang: supp | Sperrfeuer | Suppressive Fire | rot | 3 W | bis 24″
 Fuß: Nur eines pro Befehl: Schießen · Nahkampf · Ausweichen · Reset
 
 @Reaktion
@@ -43,9 +44,9 @@ Unterzeile: Feind handelt · du wählst 1 · kostet nichts
 Schritte: Siehst du ihn? ; Wähle 1 ; Würfeln
 Kachel: idle | Nichts | Idle | grau | — | nicht auffallen | -
 Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
-Kachel: shoot | MULTI Sniper Rifle | BS Attack | rot | ≤14 | 16–48″ · 2 Würfel | BS 11 | -
-Kachel: shoot | Pistol | BS Attack | rot | ≤14 | 0–8″ · 2 Würfel | BS 11 | waffe-pistole
-Kachel: cc | Nahkampf | CC Attack | orange | ≤12 | nur Base an Base | CC 12
+Kachel: shoot | Combi Rifle | BS Attack | rot | ≤15 | 0–16″ · 1 Würfel | BS 12 | waffe-combi-rifle
+Kachel: shoot | Pistol | BS Attack | rot | ≤15 | 0–8″ · 1 Würfel | BS 12 | waffe-pistole
+Kachel: cc | Nahkampf | CC Attack | orange | ≤13 | nur Base an Base | CC 13
 Kachel: eye | Entdecken | Discover | blau | ≤15 | bis 8″ | WIP 12
 Kachel: reset | Reset | Reset | blau | ≤12 | gegen Hacker | WIP 12
 Kachel: shield | Getroffen | Saving Roll | blau | ≤7 | gegen Gewehr, Deckung 10 | ARM 0
@@ -55,7 +56,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Marta Vieira.
+1. Nimm **1 Befehl** und aktiviere Susana Lopes.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -66,16 +67,14 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 |---|---|
 | Bewegen, Entdecken, Nichts | Bewegen, Entdecken, Nichts |
 | Bewegen, Entdecken, Nichts | Schießen, Nahkampf, Ausweichen, Reset |
-| **oder 1 lange Aktion** | Springen, Klettern, Vorsichtig bewegen |
-
-**Irregulär:** Der Befehl von Marta Vieira gehört nur Marta Vieira.
+| **oder 1 lange Aktion** | Springen, Klettern, Vorsichtig bewegen, Unterdrückungsfeuer |
 
 ## Ich bin dran | Laufen | Move | move | grün | 4″ | kurz · kein Wurf | Ich will wohin | MOV:4-4 | KURZ | -
 
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Marta Vieira ans Ziel.
+3. Stell Susana Lopes ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
@@ -101,7 +100,7 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Marta Vieira bleibt stehen.
+- Passt die Weite nicht: Susana Lopes bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -119,44 +118,60 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 ## Ich bin dran | Vorsichtig bewegen | Cautious Movement | move | blau | 4″ | lang · keine Reaktion | Ich will ungesehen weiter | MOV:4-4 | LANG | -
 
 ### Darf ich?
-- **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker.
+- **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker und ihrer Kontrollzone (8″).
 - Du bist nicht markiert (Targeted).
 
-**Stealth:** Kontrollzonen und Hackbereiche der Feinde stören nicht.
 
 ### Wirkung
 Bis 4″ bewegen, und **niemand darf reagieren**.
 
-## Ich bin dran | Schießen: MULTI Sniper Rifle | BS Attack | shoot | rot | ≤14 | 1 Würfel | Ich will mit MULTI Sniper Rifle schießen | BS:11 | KURZ | -
+## Ich bin dran | Schießen: Combi Rifle | BS Attack | shoot | rot | ≤15 | 3 Würfel | Ich will mit Combi Rifle schießen | BS:12 | KURZ | waffe-combi-rifle
 
 ### Darf ich?
-- Marta Vieira **sieht** das Ziel und ist nicht im Nahkampf.
+- Susana Lopes **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–8″ | **8** | 5 |
-| 8–16″ | **11** | 8 |
-| 16–48″ | **14** | 11 |
-| 48–96″ | **8** | 5 |
+| 0–16″ | **15** | 12 |
+| 16–32″ | **9** | 6 |
+| 32–48″ | **6** | 3 |
 
 ### Nach dem Treffer
-- Je Treffer rettet das Ziel: W20 **≤ 5 + ARM, 2 Würfe**, in Deckung +3.
+- Je Treffer rettet das Ziel: W20 **≤ 7 + ARM**, in Deckung +3.
 
-## Ich bin dran | Schießen: Pistol | BS Attack | shoot | rot | ≤14 | 1 Würfel | Ich will mit Pistol schießen | BS:11 | KURZ | waffe-pistole
+## Ich bin dran | Schießen: Pistol | BS Attack | shoot | rot | ≤15 | 2 Würfel | Ich will mit Pistol schießen | BS:12 | KURZ | waffe-pistole
 
 ### Darf ich?
-- Marta Vieira **sieht** das Ziel und ist nicht im Nahkampf.
+- Susana Lopes **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–8″ | **14** | 11 |
-| 8–16″ | **11** | 8 |
-| 16–24″ | **5** | 2 |
+| 0–8″ | **15** | 12 |
+| 8–16″ | **12** | 9 |
+| 16–24″ | **6** | 3 |
 
 ### Nach dem Treffer
 - Je Treffer rettet das Ziel: W20 **≤ 9 + ARM**, in Deckung +3.
+
+## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤12 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:12 | LANG | -
+
+### So geht's
+1. „Unterdrückungsfeuer“ mit **Combi Rifle** ansagen. Kein Wurf.
+2. Marker neben Susana Lopes legen.
+3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
+
+| Entfernung | Ziel offen | in Deckung |
+|---|---|---|
+| bis 16″ | **12** | 9 |
+| 16–24″ | **9** | 6 |
+
+Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
+
+### Wann ist es vorbei?
+- Du gibst Susana Lopes wieder einen Befehl oder reagierst anders.
+- Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤15 | kurz · WIP-Wurf | Da ist ein getarnter Marker | WIP:12 | KURZ | -
 
@@ -167,11 +182,11 @@ Bis 4″ bewegen, und **niemand darf reagieren**.
 | 32–48″ | **9** | **6** |
 | 48–96″ | **6** | **3** |
 
-## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤12 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:12 | KURZ | -
+## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤13 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:13 | KURZ | -
 
 ### So geht's
 1. Die Bases **berühren** sich.
-2. W20 ≤ **12** ist ein Treffer.
+2. W20 ≤ **13** ist ein Treffer.
 3. Das Ziel rettet: W20 **≤ 8 + ARM** (CC Weapon).
 
 ## Ich bin dran | Hinlegen und Deckung | Prone / Partial Cover | shield | blau | −3 | für den Schützen | Ich will mich schützen | - | - | -
@@ -189,7 +204,7 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 | Lage | Was geht |
 |---|---|
-| Marta Vieira **sieht** ihn | alles auf der Reaktionskarte |
+| Susana Lopes **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 
@@ -233,7 +248,7 @@ Genau deine Zahl: schlägt jeden normalen Wurf. Haben beide einen Kritischen, sc
 ## Mir passiert etwas | Getroffen | Saving Roll | shield | rot | ≤7 | Rettungswurf gegen ein Gewehr | Ich werde getroffen | ARM:0 | - | -
 
 ### Retten: 1 W20 je Treffer
-Zahl = **Stärke der feindlichen Waffe + ARM 0** (oder BTS 0, wenn die Waffe das verlangt). In Deckung +3.
+Zahl = **Stärke der feindlichen Waffe + ARM 0** (oder BTS 3, wenn die Waffe das verlangt). In Deckung +3.
 
 ### Aushalten
 | Wunden | Zustand |
@@ -257,68 +272,15 @@ WIP-Wurf ≤ **12**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** s
 | 2. | sonst bis 2″ in Deckung |
 | 3. | sonst hinlegen |
 
-## Ich bin dran | Fireteam bilden | Fireteam | move | orange | 3 | Figuren höchstens | Mit wem gehe ich als Team? | - | - | -
+## Ich bin dran | Spezialist | Specialist Operative | idle | blau | ✓ | für Missionsziele | Darf ich das Missionsziel bedienen? | - | - | -
 
-**PanOceania Fireteams II** (Duo (2), Haris (3)): Bolt, Blade, Orc, Helot Militiaman, Bulleteer, Nisse, Patsy Garnett, Joan Of Arc, Joan Of Arc V2.
-
-### So geht's
-- Beim Aufstellen einen **Anführer** markieren. Später kostet ein neues Team 1 Command-Token.
-- **1 regulärer Befehl** aktiviert das ganze Team.
-- Alle bleiben in der Kontrollzone (8″) des Anführers.
-- Bewegen, Ausweichen und Reset machen alle. Alles andere macht nur der Anführer.
-
-## Ich bin dran | Fireteam Boni | Fireteam Bonuses | shield | orange | + | gelten zusammen | Was bringt mir das Team? | - | - | -
-
-| Stufe | Dafür nötig | Bonus für alle |
-|---|---|---|
-| 1 | verschiedene Einheiten | ein Befehl für alle |
-| 2 | 2 aus derselben Einheit | Schießen: 1 Würfel mehr, 1 streichen |
-| 3 | 3 aus derselben Einheit | +3 Entdecken, +1 Ausweichen |
-
-### Das Team endet oder du fliegst raus
-- Anführer bewusstlos, tot oder abgeschnitten: Team aufgelöst.
-- Du bist weiter als 8″ vom Anführer weg.
-- Du gehst in Unterdrückungsfeuer oder wirst zum Marker.
-- Du sagst eine andere Reaktion an als das Team.
-
-Zurück kannst du am Ende der nächsten Statusphase, wenn du wieder nah genug bist.
-
-## Ich bin dran | Tarnung | Camouflage | eye | grün | ? | Marker statt Figur | Ich will getarnt sein | - | - | -
-
-- Beim Aufstellen legst du statt der Figur einen **Tarnmarker** (einmal im Spiel).
-- Wer dich angreifen will, muss dich erst **entdecken**.
-- Gegen den Marker gehen nur Entdecken, Ausweichen, Warnen und Reset.
-- Später erneut tarnen: lange Aktion, und kein Feind darf dich sehen.
-- Als Marker gehörst du zu keinem Fireteam.
-
-## Ich bin dran | Neurocinetics | Neurocinetics | shoot | rot | 1 | Würfel in meinem Zug | Wie viele Würfel habe ich? | - | - | -
-
-- In deinem Zug schießt du immer nur mit **1 Würfel**.
-- Beim Reagieren nutzt du die **volle** Salve gegen ein Ziel.
-
-## Ich bin dran | Überraschung | Surprise Attack | eye | rot | −3 | für das Ziel | Ich greife aus der Tarnung an | - | - | -
-
-Greifst du **als Marker** oder aus dem Versteck an (Schuss, Nahkampf oder Hack), hat das Ziel zusätzlich **−3**. Nur in deinem Zug.
-
-## Ich bin dran | Schleichen | Stealth | move | grün | ✓ | nur in deinem Zug | Ich will unbemerkt näher | - | - | -
-
-- Bei Bewegen oder Nichts reagiert nur, wer dich **sieht**.
-- Vorsichtig bewegen geht auch in feindlichen Kontrollzonen und Hackbereichen.
-- Nicht gegen Sixth Sense, Combat Instinct oder Minen. Nicht, wenn du markiert bist.
-
-## Mir passiert etwas | Immunität | Immunity | shield | grün | ✓ | Shock | Wirkt die Spezialmunition? | - | - | -
-
-Gegen **Shock** gilt: Der Treffer zählt wie normale Munition, ohne Sonderwirkung. Bei einem Kritischen machst du den Zusatzwurf trotzdem. Nicht gegen Hackerangriffe.
+In Missionen zählst du als **Spezialist**.
 
 ## Mir passiert etwas | Was kann ich noch? | Skills | idle | blau | + | steht so in der Army | Habe ich Besonderes? | - | - | -
 
 ### Fähigkeiten
-- Immunity (Shock)
-- Neurocinetics
-- Terrain (Aquatic)
-- Stealth
-- Surprise Attack (-3)
-- Camouflage (1 Use)
+- Terrain (Desert)
+- Specialist Operative
 
 ### Weitere Waffen
 - CC Weapon

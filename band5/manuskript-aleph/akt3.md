@@ -16,7 +16,7 @@ Selas Einheit heißt **Special Situations Section**, kurz SSS. ALEPH setzt sie e
 
 Eine **Cube-Anhörung** ist kein Gerichtsprozess. Ein Gremium prüft dort, ob ein gespeicherter Mensch eine Person mit Namen und Angehörigen bleibt. Sonst gilt er als Datensatz, über den andere verfügen dürfen.
 
-„Die Lizenz wurde schon verkauft“, sagte Sela. Die Lizenz ist das Recht, über den Cube zu bestimmen. „Vor drei Wochen, an eine Stiftung. Dahinter stehen zwei mächtige Männer, Ibarra und Braga. Heute tut man so, als wäre noch alles offen. Das ist es nicht. Mara Voss steht auf einer Bühne und kennt das Stück nicht.“
+„Die Lizenz wurde schon verkauft“, sagte Sela. Die Lizenz ist das Recht, über den Cube zu bestimmen. „Vor drei Wochen, an eine Stiftung. Dahinter stehen zwei mächtige Männer, Ibarra und Seixas. Heute tut man so, als wäre noch alles offen. Das ist es nicht. Mara Voss steht auf einer Bühne und kennt das Stück nicht.“
 
 „Und wir?“, fragte Milo.
 
@@ -26,13 +26,13 @@ Eine **Cube-Anhörung** ist kein Gerichtsprozess. Ein Gremium prüft dort, ob ei
 **[2]** Die Ärztin Prisha die Daten auf Linas Cube prüfen lassen. [Information: Cube] → 115
 **[3]** Die Kampfmaschine DAK-7 fragen, was sie von Menschen hält, die andere verkaufen. [Beziehung: DAK-7 +1] → 116
 **[4]** Den Vermittler Milo offiziell um Einlass bitten lassen. [Beziehung: Milo +1] → 117
-**[5]** Vor der Anhörung prüfen, was die Zeugen Elian, Petra und Ana sagen können. [Information: Zeugen; Beziehung: Elian/Petra/Ana] → 118
+**[5]** Vor der Anhörung prüfen, was die Zeugen Cosmin, Siobhan und Pilar sagen können. [Information: Zeugen; Beziehung: Cosmin/Siobhan/Pilar] → 118
 
 ## 114
 
 Kian meldete sich aus dem Lizenzarchiv. Er konnte sich in einem Raum bewegen, ohne dass ihn jemand bemerkte. Seine Stimme war sehr leise.
 
-„Die Anhörung läuft“, sagte er. „June ist da. Denis Adeyemi ist da, mit seinem Notizbuch aus Papier. Pater Anselm steht an der Tür. Hauptmannin Vera Lindqvist steht hinter Mara. Und Sela: Es gibt einen zweiten Eingang. Dort wartet ein Bote mit einem Tablet. Er ist sehr höflich.“
+„Die Anhörung läuft“, sagte er. „June ist da. Denis Adeyemi ist da, mit seinem Notizbuch aus Papier. Pater Benedikt steht an der Tür. Hauptmannin Hedda Lindqvist steht hinter Mara. Und Sela: Es gibt einen zweiten Eingang. Dort wartet ein Bote mit einem Tablet. Er ist sehr höflich.“
 
 „Der Handel ist immer höflich“, sagte Sela.
 
@@ -84,7 +84,7 @@ Milo rief im Archiv an. Er ist der Vermittler: ALEPHs Gesicht für Menschen, die
 
 „Das Archiv bestätigt die Anhörung“, sagte er danach. „Über die Lizenz sagt es nichts. Sehr höflich sagt es gar nichts.“
 
-„Und Ibarra und Braga?“, fragte Sela.
+„Und Ibarra und Seixas?“, fragte Sela.
 
 „Sie lächeln vorne und machen hinten Druck. Die Stiftung sieht sauber aus. Genau dafür braucht man sie.“ Milo rieb sich das Gesicht. Er war der Einzige im Team, der müde werden konnte. „Wenn wir eingreifen, heißt es, ALEPH stiehlt einen Cube. Wenn wir nichts tun, wird ein Name verkauft. Und Mara erfährt es von einem höflichen Mann mit Tablet.“
 
@@ -100,7 +100,7 @@ Milo rief im Archiv an. Er ist der Vermittler: ALEPHs Gesicht für Menschen, die
 
 Sela ging die Liste der Zeugen durch. Für sie waren das Menschen und keine Datensätze.
 
-Elian Varga prüft Lizenzen. Er hatte Angst, aber er hatte ausgesagt. Petra Halloran arbeitet im Archiv. Sie hatte selbst entschieden, eine Kopie aufzubewahren. Ana Ruiz ist eine Kollegin und hat Kinder. Samuel Okafor ist ein Junge ohne Familie. Sein Name war schon einmal gestrichen worden. Dann waren da June, die Angehörige, und Mara, die Zeugin.
+Cosmin Varga prüft Lizenzen. Er hatte Angst, aber er hatte ausgesagt. Siobhan Halloran arbeitet im Archiv. Sie hatte selbst entschieden, eine Kopie aufzubewahren. Pilar Ortega ist eine Kollegin und hat Kinder. Samuel Adebayo ist ein Junge ohne Familie. Sein Name war schon einmal gestrichen worden. Dann waren da June, die Angehörige, und Mara, die Zeugin.
 
 „Sind wir nur das Publikum?“, fragte Milo.
 
@@ -114,7 +114,7 @@ Sela schloss die Mappe. „Die Lizenz wurde vor drei Wochen verkauft. Wir sorgen
 
 ## 119
 
-Vor Maras Aussage gab es eine kurze Wartezeit. Drinnen saßen June und Denis mit seinem Notizbuch. Pater Anselm stand an der Tür, Vera hinter Mara. Der Cube steckte in einer Halterung und trug nur eine Nummer. Sela war als Beobachterin da, mit einem Ausweis, der fast echt war. Ihr Team war in der Nähe.
+Vor Maras Aussage gab es eine kurze Wartezeit. Drinnen saßen June und Denis mit seinem Notizbuch. Pater Benedikt stand an der Tür, Hedda hinter Mara. Der Cube steckte in einer Halterung und trug nur eine Nummer. Sela war als Beobachterin da, mit einem Ausweis, der fast echt war. Ihr Team war in der Nähe.
 
 Bald würde Mara alles aussprechen: den Schuss, ihre Schuld und ihren Dienst für eine Lizenz, die schon verkauft war. In elf Minuten würde dann der Bote kommen, höflich und pünktlich, und den Cube für verkauft erklären.
 
@@ -220,7 +220,7 @@ Milo rief im Archiv an und bat höflich um eine Auskunft.
 
 „Das Archiv bestätigt die Anhörung“, sagte er. „Über die Lizenz sagt es nichts und über den Käufer auch nichts.“
 
-„Und Ibarra und Braga?“
+„Und Ibarra und Seixas?“
 
 „Sie lächeln vorne und machen hinten Druck. Die Stiftung sieht sauber aus, damit man Schmutziges über sie abwickeln kann.“ Er rieb sich müde das Gesicht. „Wenn wir eingreifen, heißt es, ALEPH stiehlt einen Cube. Wenn nicht, erfährt Mara alles von einem Mann mit Tablet.“
 
@@ -242,7 +242,7 @@ Sela ging selbst ins Archiv. Sie stand im Gang, während Mara drinnen aussagte. 
 
 Sela schloss die Augen. Lina hatte damals genickt. Mara hatte geschossen, damit Linas Geist gerettet werden konnte.
 
-Drinnen weinte June, oder sie lachte, oder beides. Denis schrieb auf Papier, was andere löschen würden. Pater Anselm sagte Sätze, die sich die Kirche merken sollte. Vera stand dicht hinter Mara.
+Drinnen weinte June, oder sie lachte, oder beides. Denis schrieb auf Papier, was andere löschen würden. Pater Benedikt sagte Sätze, die sich die Kirche merken sollte. Hedda stand dicht hinter Mara.
 
 „Mara ist gut“, sagte Kian in Selas Ohr. „Zu gut für das Geschäft, das man mit ihr gemacht hat.“
 
@@ -259,12 +259,12 @@ Sela hätte ihn aufhalten können. Sie tat es nicht. Mara sollte es selbst sehen
 **[1]** Den Boten beobachten und seine Daten heimlich kopieren. [Information: Handel] → 126
 **[2]** Mara warnen, bevor die Tür aufgeht. [Beziehung: Mara +1] → 127
 **[3]** June im Gang abfangen und ihr die Wahrheit sagen. [Beziehung: June +1] → 128
-**[4]** Mara und die Hauptfrau Vera beobachten und sehen, wie Mara sich auf ein Nein vorbereitet. [Beziehung: Mara/Vera; Information: Haltung] → 129
+**[4]** Mara und die Hauptfrau Hedda beobachten und sehen, wie Mara sich auf ein Nein vorbereitet. [Beziehung: Mara/Hedda; Information: Haltung] → 129
 **[5]** Denis’ Notizbuch und deine Kopie als doppelten Beweis sichern. [Information: Beweis; Beziehung: Denis] → 130
 
 ## 126
 
-Sela ließ den Boten an sich vorbeigehen. Mit ihren besonderen Augen las sie dabei sein Tablet und speicherte, was sie sah: die Nummer der Lizenz, den Käufer, die Summe und das Datum. Die Lizenz war vor drei Wochen an die Stiftung von Ibarra und Braga verkauft worden.
+Sela ließ den Boten an sich vorbeigehen. Mit ihren besonderen Augen las sie dabei sein Tablet und speicherte, was sie sah: die Nummer der Lizenz, den Käufer, die Summe und das Datum. Die Lizenz war vor drei Wochen an die Stiftung von Ibarra und Seixas verkauft worden.
 
 ```wurf
 Frage: Wird die Kopie vollständig?
@@ -290,7 +290,7 @@ Drinnen ging die Tür auf. Der höfliche Mann trat ein. Sela hörte, wie ein Stu
 
 Sela schickte Mara eine kurze Warnung ohne Absender: *Die Lizenz ist verkauft. Hören Sie dem Boten zu und entscheiden Sie dann selbst. S.*
 
-Durch den Türspalt sah sie, wie Mara auf ihr Handgerät blickte. Mara richtete sich auf. Vera bemerkte es sofort. Eine Ausbilderin bemerkt alles.
+Durch den Türspalt sah sie, wie Mara auf ihr Handgerät blickte. Mara richtete sich auf. Hedda bemerkte es sofort. Eine Ausbilderin bemerkt alles.
 
 „Du hast eingegriffen“, sagte Kian.
 
@@ -326,7 +326,7 @@ June nickte langsam und ging zurück in den Raum. Als der Bote kam, stand sie sc
 
 ## 129
 
-Sela stand im Gang und hörte Mara aussagen. Mara erzählte, dass Lina genickt hatte, dass sie geschossen hatte und warum. Denis schrieb alles auf Papier. Vera stand hinter Mara, bereit, jeden Fehler abzufangen.
+Sela stand im Gang und hörte Mara aussagen. Mara erzählte, dass Lina genickt hatte, dass sie geschossen hatte und warum. Denis schrieb alles auf Papier. Hedda stand hinter Mara, bereit, jeden Fehler abzufangen.
 
 „Mara ist gut“, sagte Kian. „Zu gut für dieses Geschäft.“
 
@@ -346,7 +346,7 @@ Denis schrieb sogar die Pausen mit. Er notierte, wie lange es still war, nachdem
 
 „Wie viele Namen stehen auf der Liste?“, fragte Milo.
 
-„Zu viele, um sie hier vorzulesen. Ich fange mit denen an, die wir kennen: Samuel, Elena, Mira und Lina. So behält die Streichung nicht das letzte Wort.“
+„Zu viele, um sie hier vorzulesen. Ich fange mit denen an, die wir kennen: Samuel, Elena, Liis und Lina. So behält die Streichung nicht das letzte Wort.“
 
 Drinnen trat der Bote ein. Ein Stuhl fiel um. June stand auf. Sela wusste, dass jetzt ein Befehl kommen würde, schriftlich und mit Siegel.
 
@@ -356,7 +356,7 @@ Drinnen trat der Bote ein. Ein Stuhl fiel um. June stand auf. Sela wusste, dass 
 
 Der Verrat stand jetzt auf Papier und in Selas Gedächtnis. Das machte ihn nicht kleiner. Man konnte ihn nur schwerer leugnen.
 
-Drinnen kippte die Anhörung. Anselm legte die Hand auf die Halterung mit dem Cube. June sprach. Denis schrieb. Mara begriff, dass ihr Dienst nur die Verzierung für ein Geschäft gewesen war.
+Drinnen kippte die Anhörung. Benedikt legte die Hand auf die Halterung mit dem Cube. June sprach. Denis schrieb. Mara begriff, dass ihr Dienst nur die Verzierung für ein Geschäft gewesen war.
 
 Das Geschäft lief über eine **Stiftung**. Das klingt nach Wohltätigkeit. In Wahrheit versteckt eine solche Stiftung, wer hinter dem Geld steht.
 
@@ -369,7 +369,7 @@ Bis der Befehl eintraf, blieb etwa eine Stunde. Sela musste ihr Team aufstellen,
 **[1]** Die Ladeliste für die Raumstation San Pietro prüfen und die Namen laut lesen. [Information: San Pietro; Namen: Liste] → 132
 **[2]** Kian die angeheuerten Kämpfer markieren lassen und den Gang Mara überlassen. [Information: Söldner; Alarm: steigt] → 133
 **[3]** Prisha und DAK-7 sichern offen und höflich den Gang. [Alarm −1; Beziehung: Team] → 134
-**[4]** Die Zeugen Elian, Petra und Ana schützen, bevor der Befehl wirkt. [Beziehung: Zeugen; Information: Aussage] → 135
+**[4]** Die Zeugen Cosmin, Siobhan und Pilar schützen, bevor der Befehl wirkt. [Beziehung: Zeugen; Information: Aussage] → 135
 **[5]** Mara schreiben, dass die Beweise und die Zeugen sicher sind. [Beziehung: Mara +1; Information: Beweis] → 136
 
 ## 132
@@ -378,7 +378,7 @@ Sela wertete die Liste für San Pietro aus. Sie enthielt nur Nummern: Cube um Cu
 
 „Dort wird aus einem Menschen ein Paket mit Gewicht und Versicherungswert“, sagte Prisha. „Wer die Lizenz kauft, darf bestimmen, ob dieser Mensch je wieder aufwacht.“
 
-„Ibarra und Braga sammeln Schweigen“, sagte Milo. „Damit setzt man andere unter Druck.“
+„Ibarra und Seixas sammeln Schweigen“, sagte Milo. „Damit setzt man andere unter Druck.“
 
 Sela las die Namen hinter den Nummern und merkte sich jeden.
 
@@ -426,7 +426,7 @@ Alle mussten sichtbar bleiben. Wenn die Wache, der Pater, die Angehörige und di
 
 ## 135
 
-Sela schützte die anderen Zeugen, bevor der Befehl eintraf. Sie sicherte die Aussagen von Elian, Petra und Ana und machte Kopien davon. Ana hatte mit ihren Kindern ein Passwort verabredet, für alle Fälle.
+Sela schützte die anderen Zeugen, bevor der Befehl eintraf. Sie sicherte die Aussagen von Cosmin, Siobhan und Pilar und machte Kopien davon. Pilar hatte mit ihren Kindern ein Passwort verabredet, für alle Fälle.
 
 „Zeugen verschwinden oft vor einer Anhörung“, sagte Sela. „Man kauft sie, macht ihnen Angst oder täuscht einen Unfall vor. Wir machen das zu teuer. Wir lesen ihre Namen laut vor und zeigen ihre Gesichter.“
 
@@ -440,7 +440,7 @@ Drinnen stand Mara auf.
 
 ## 136
 
-Sela schickte Mara eine kurze Nachricht ohne Absender: *Die Lizenz ist verkauft, an Ibarra und Bragas Stiftung. Weitere Cubes sollen nach San Pietro. Die Zeugen sind sicher. Ein Befehl kommt. Entscheiden Sie selbst. Ich stehe daneben. S.*
+Sela schickte Mara eine kurze Nachricht ohne Absender: *Die Lizenz ist verkauft, an Ibarra und Seixas’ Stiftung. Weitere Cubes sollen nach San Pietro. Die Zeugen sind sicher. Ein Befehl kommt. Entscheiden Sie selbst. Ich stehe daneben. S.*
 
 Durch den Türspalt sah sie, wie Mara auf ihr Handgerät blickte und sich aufrichtete.
 
@@ -460,7 +460,7 @@ Drinnen fiel ein Stuhl um. June war aufgesprungen. Der Bote lächelte und sagte,
 
 Der Verrat stand jetzt auf Papier, in Denis’ Buch und in Selas Gedächtnis. Man konnte ihn nicht mehr einfach leugnen.
 
-Sela stand im Gang und hörte, wie die Anhörung kippte. June sprach laut. Vera schwieg, und ihr Schweigen wirkte stärker als ein Befehl. Mara begriff, dass man sie benutzt hatte.
+Sela stand im Gang und hörte, wie die Anhörung kippte. June sprach laut. Hedda schwieg, und ihr Schweigen wirkte stärker als ein Befehl. Mara begriff, dass man sie benutzt hatte.
 
 „Sie hat es verstanden“, sagte Kian.
 
@@ -475,7 +475,7 @@ Sela sah auf ihre Hände. Sie waren stark und genau, gebaut für Lagen ohne Vors
 **[1]** Die Ladeliste für die Raumstation San Pietro prüfen. [Information: San Pietro] → 138
 **[2]** Kian die angeheuerten Kämpfer suchen lassen. [Information: Söldner] → 139
 **[3]** Prisha und DAK-7 den Gang sichern lassen. [Alarm −1] → 140
-**[4]** Die Aussagen von Elian und Ana an die Zentrale schicken, mit den Namen zuerst. [Information: Zeugen; Ruf: ALEPH −] → 141
+**[4]** Die Aussagen von Cosmin und Pilar an die Zentrale schicken, mit den Namen zuerst. [Information: Zeugen; Ruf: ALEPH −] → 141
 **[5]** June und Denis schützen lassen: Wer wartet und was auf Papier steht, geht vor. [Beziehung: June/Denis; Schuld: Zeugen] → 142
 
 ## 138
@@ -484,7 +484,7 @@ Sela wertete die Liste für San Pietro aus. Sie enthielt Cube um Cube, und keine
 
 „Dort wird aus einem Menschen ein Paket mit Gewicht und Versicherungswert“, sagte Prisha. „Wer die Lizenz kauft, darf bestimmen, ob dieser Mensch je wieder aufwacht.“
 
-„Ibarra und Braga sammeln Schweigen“, sagte Milo. „Damit kann man andere unter Druck setzen, ohne laut zu werden.“
+„Ibarra und Seixas sammeln Schweigen“, sagte Milo. „Damit kann man andere unter Druck setzen, ohne laut zu werden.“
 
 Sela las die Namen hinter den Nummern und merkte sich jeden. Dieses Wissen konnte ihr niemand abkaufen.
 
@@ -520,7 +520,7 @@ Prisha stellte sich mit ihrer Arzttasche an die Ecke des Gangs. Dakini wartete s
 
 „Du darfst höflich sein“, sagte Sela. „Aber schießen darfst du nicht, solange Mara dich nicht braucht. Wir sind Zeugen und keine Retter. Wer rettet, nimmt dem anderen die Entscheidung ab. Das ist Lina Park schon oft genug passiert.“
 
-Prisha sah zur Tür. „June hat seit Wochen nicht geschlafen“, sagte sie. „Denis schreibt, als hinge sein Leben daran. Vera wird sich vor Mara stellen. Und Mara?“
+Prisha sah zur Tür. „June hat seit Wochen nicht geschlafen“, sagte sie. „Denis schreibt, als hinge sein Leben daran. Hedda wird sich vor Mara stellen. Und Mara?“
 
 „Mara wird gerade stehen“, sagte Sela. „Nicht starr. Gerade.“
 
@@ -530,7 +530,7 @@ Drinnen wurde es still. Bald würde der Befehl auf dem Tisch liegen.
 
 ## 141
 
-Sela schickte die Aussagen von Elian und Ana an die Zentrale von ALEPH. Sie setzte die Namen der Menschen an den Anfang. Erst danach kamen der Handel mit den Lizenzen und die Liste für San Pietro.
+Sela schickte die Aussagen von Cosmin und Pilar an die Zentrale von ALEPH. Sie setzte die Namen der Menschen an den Anfang. Erst danach kamen der Handel mit den Lizenzen und die Liste für San Pietro.
 
 Die Zentrale fragte zurück, warum der Cube noch nicht für ALEPH gesichert sei.
 
@@ -562,7 +562,7 @@ Bis zum Befehl blieb wenig Zeit. Zwei Befehle waren zu erwarten. Die Kirche wür
 
 Sela löschte den Befehl der Zentrale nicht. Sie speicherte auch ihre Weigerung, damit sie später dafür geradestehen konnte.
 
-Draußen warteten vier Männer und eine Frau mit Waffen in den Versorgungsgängen. Drinnen standen June, Denis, Anselm, Vera und Mara um den Tisch mit dem Cube.
+Draußen warteten vier Männer und eine Frau mit Waffen in den Versorgungsgängen. Drinnen standen June, Denis, Benedikt, Hedda und Mara um den Tisch mit dem Cube.
 
 „Sela, was hat die Zentrale geschrieben?“, fragte Milo.
 
@@ -636,7 +636,7 @@ Prisha stellte sich mit ihrer Arzttasche an die Ecke des Gangs. Dakini wartete s
 
 „Du darfst höflich sein“, sagte Sela. „Aber schießen darfst du nicht, solange Mara dich nicht braucht. Wir sind Zeugen und keine Retter.“
 
-„June hat seit Wochen nicht geschlafen“, sagte Prisha. „Vera wird sich vor Mara stellen. Das weiß ich auch ohne Untersuchung.“
+„June hat seit Wochen nicht geschlafen“, sagte Prisha. „Hedda wird sich vor Mara stellen. Das weiß ich auch ohne Untersuchung.“
 
 „Und Mara wird gerade stehen“, sagte Sela.
 
@@ -740,7 +740,7 @@ Im Gang warteten die vier Männer und die Frau. Sie rechneten damit, gleich den 
 
 „Wir bleiben sichtbar“, sagte Sela. „Wir schießen nicht zuerst. Und wir nehmen Mara die Entscheidung nicht ab.“
 
-„Sie steht jetzt auf“, sagte Milo, der die Übertragung verfolgte. „Vera steht neben ihr. Anselm hat die Hand auf der Halterung.“
+„Sie steht jetzt auf“, sagte Milo, der die Übertragung verfolgte. „Hedda steht neben ihr. Benedikt hat die Hand auf der Halterung.“
 
 „Ich habe den Tag und die Uhrzeit notiert“, sagte Dakini. „Das wird ein Satz, den man sich merken sollte.“
 
@@ -756,7 +756,7 @@ June stand dicht bei Denis. „Lina hat einen Namen“, flüsterte sie. „Keine
 
 „Das steht hier schon“, sagte Denis und zeigte auf sein Buch. „Zweimal unterstrichen.“
 
-Sela zählte im Stillen die Namen: Samuel, Elena, Mira und Lina. Sie dachte an Elian, Petra und Ana, die ausgesagt hatten.
+Sela zählte im Stillen die Namen: Samuel, Elena, Liis und Lina. Sie dachte an Cosmin, Siobhan und Pilar, die ausgesagt hatten.
 
 Drinnen legte Mara den Befehl auf den Tisch zurück. Sie stand gerade. „Ich habe etwas versprochen“, sagte sie. „Das halte ich, auch wenn es mich alles kostet, was man mir versprochen hat.“
 
@@ -814,7 +814,7 @@ Geschafft: Der Vermerk schützt Mara.
 Nicht geschafft: Man wird dich fragen, warum du nur zugesehen hast.
 ```
 
-Die Schritte im Gang wurden lauter. Kian nannte die Ausgänge, Prisha öffnete ihre Arzttasche. Mara stellte sich vor den Tisch, Vera an ihre Seite.
+Die Schritte im Gang wurden lauter. Kian nannte die Ausgänge, Prisha öffnete ihre Arzttasche. Mara stellte sich vor den Tisch, Hedda an ihre Seite.
 
 **[Weiter → 161]**
 
@@ -848,7 +848,7 @@ Er sperrte in Gedanken schon die Wege ab. Ein Ausgang blieb für June und Denis 
 
 Dakini rückte im Versorgungsgang näher. „Ich sage zuerst Bitte“, erklärte sie.
 
-Mara stellte sich vor den Tisch. Anselm legte die Hand auf die Halterung mit dem Cube. Vera trat neben Mara.
+Mara stellte sich vor den Tisch. Benedikt legte die Hand auf die Halterung mit dem Cube. Hedda trat neben Mara.
 
 **[Weiter → 161]**
 
@@ -890,9 +890,9 @@ Die Tür zum Gang wurde aufgestoßen.
 
 Die Söldner kamen durch den Archivgang, vier Männer und eine Frau. Sie hatten den Auftrag, den Cube abzuholen. Sie rechneten mit Papierkram und fanden Zeugen.
 
-Sela hätte eingreifen können, und ihr Team auch. Aber der Gang gehörte Mara. Sie stand in schwerer Rüstung zwischen dem Cube und denen, die ihn verkaufen wollten. Vera stand neben ihr, Anselm bei der Halterung. Denis beugte sich schützend über June.
+Sela hätte eingreifen können, und ihr Team auch. Aber der Gang gehörte Mara. Sie stand in schwerer Rüstung zwischen dem Cube und denen, die ihn verkaufen wollten. Hedda stand neben ihr, Benedikt bei der Halterung. Denis beugte sich schützend über June.
 
-„Wer schießt, schießt auf einen Priester vor einem Kreuz“, sagte Anselm ruhig. „Überlegen Sie sich die Schlagzeile.“
+„Wer schießt, schießt auf einen Priester vor einem Kreuz“, sagte Benedikt ruhig. „Überlegen Sie sich die Schlagzeile.“
 
 Niemand schoss. Es wurde gerungen, kurz und hässlich. Sela hielt Dakini mit einem Blick zurück: *Noch nicht. Das ist Maras Sache.* Ein Söldner ging zu Boden. Die Frau hob die Hände. Man hatte ihr nicht gesagt, dass hier Menschen standen und keine Akten.
 
@@ -904,14 +904,14 @@ Wer: Sela
 Zahl: 14
 Vorteil: Kian hält den Fluchtweg frei.
 Geschafft: Niemand wird verletzt.
-Nicht geschafft: Vera wird am Arm verletzt, Mara am Rumpf.
-Eintrag nicht geschafft: Verl:Vera,Arm; Verl:Mara,Rumpf
+Nicht geschafft: Hedda wird am Arm verletzt, Mara am Rumpf.
+Eintrag nicht geschafft: Verl:Hedda,Arm; Verl:Mara,Rumpf
 ```
 
-Der Handel war jetzt viel teurer geworden, als Ibarra und Braga erwartet hatten. Aber auf San Pietro warteten die nächsten Cubes. Sela musste entscheiden, was sie jetzt sicherte, bevor andere die Geschichte auf ihre Weise aufschrieben.
+Der Handel war jetzt viel teurer geworden, als Ibarra und Seixas erwartet hatten. Aber auf San Pietro warteten die nächsten Cubes. Sela musste entscheiden, was sie jetzt sicherte, bevor andere die Geschichte auf ihre Weise aufschrieben.
 
 **[1]** Die angeheuerte Kämpferin als Zeugin festhalten und den Namen ihres Auftraggebers verlangen. [Information: Söldnerin; Beziehung: Zeugin] → 162
-**[2]** Vera und Mara versorgen und bezeugen, wie sie sich verhalten haben. [Menschen zuerst; Beziehung: Mara/Vera] → 163
+**[2]** Hedda und Mara versorgen und bezeugen, wie sie sich verhalten haben. [Menschen zuerst; Beziehung: Mara/Hedda] → 163
 **[3]** June und Denis nach dem Kampf schützen. [Beziehung: June/Denis; Namen: Lina] → 164
 **[4]** ALEPH einen Bericht schicken, der Maras Nein Wort für Wort enthält. [Ruf: ALEPH −; Information: Bericht] → 165
 **[5]** Die Reise zur Raumstation San Pietro vorbereiten, mit Team, Ladeliste und Schutz für Denis. [Information: San Pietro; Beziehung: Team] → 166
@@ -920,23 +920,23 @@ Der Handel war jetzt viel teurer geworden, als Ibarra und Braga erwartet hatten.
 
 Sela sprach die gefangene Söldnerin an. „Sie sind für mich eine Zeugin“, sagte sie. „Wie heißen Sie, und wer hat Sie geschickt?“
 
-Die Frau zögerte lange. „Ines Duarte“, sagte sie dann. Denis schrieb den Namen Buchstabe für Buchstabe auf, damit ihn später niemand glattbügeln konnte.
+Die Frau zögerte lange. „Conceição Moniz“, sagte sie dann. Denis schrieb den Namen Buchstabe für Buchstabe auf, damit ihn später niemand glattbügeln konnte.
 
-„Man hat mir gesagt, es sei ein Verwaltungsauftrag“, erklärte Ines. „Einen Cube abholen und eine Angehörige wegschicken. Von einer Anhörung, einem Priester und einer Hauptmannin war keine Rede.“
+„Man hat mir gesagt, es sei ein Verwaltungsauftrag“, erklärte Conceição. „Einen Cube abholen und eine Angehörige wegschicken. Von einer Anhörung, einem Priester und einer Hauptmannin war keine Rede.“
 
 „Die Frau, um deren Cube es geht, heißt Lina Park“, sagte Sela. „Sagen Sie uns, wer ihn gekauft hat und wer Denis auf San Pietro haben will.“
 
-Ines nannte einen Mann namens Caspar Vane, der die Abholung bestellt hatte. Mehr wollte sie erst unter Schutz sagen.
+Conceição nannte einen Mann namens Caspar Roux, der die Abholung bestellt hatte. Mehr wollte sie erst unter Schutz sagen.
 
 **[Weiter → 167]**
 
 ## 163
 
-Prisha versorgte die Verletzten. Vera hatte einen Schnitt abbekommen und Mara eine Prellung, beide hielten sich aufrecht. Auch der Söldner am Boden bekam Hilfe.
+Prisha versorgte die Verletzten. Hedda hatte einen Schnitt abbekommen und Mara eine Prellung, beide hielten sich aufrecht. Auch der Söldner am Boden bekam Hilfe.
 
 „Sie hat es getan“, sagte Milo, müde und stolz. „Offen, mit Begründung und vor Zeugen.“
 
-Vera prüfte, ob sie die Hand noch bewegen konnte. Mara sah zu Sela herüber. Die beiden nickten sich zu, mehr nicht. Ein Bündnis war das nicht. Es war Anerkennung.
+Hedda prüfte, ob sie die Hand noch bewegen konnte. Mara sah zu Sela herüber. Die beiden nickten sich zu, mehr nicht. Ein Bündnis war das nicht. Es war Anerkennung.
 
 „Recht gehabt zu haben ist kein Sieg“, sagte Sela leise. „Auf San Pietro warten noch mehr Namen.“
 
@@ -960,7 +960,7 @@ Sela schrieb im Stillen schon die Warnung, die sie Mara am Abend schicken wollte
 
 ## 165
 
-Sela schickte der Zentrale einen ausführlichen Bericht. Die Namen setzte sie an den Anfang: Samuel, Lina, Elian, Petra, Ana, June, Denis, Mara, Anselm und Vera. Dann schilderte sie Maras Weigerung Wort für Wort. Sie schrieb auch, wie ähnlich sich die beiden Befehle gewesen waren. Am Ende standen die Söldner, die Verletzungen, die gesperrte Lizenz und die Liste für San Pietro.
+Sela schickte der Zentrale einen ausführlichen Bericht. Die Namen setzte sie an den Anfang: Samuel, Lina, Cosmin, Siobhan, Pilar, June, Denis, Mara, Benedikt und Hedda. Dann schilderte sie Maras Weigerung Wort für Wort. Sie schrieb auch, wie ähnlich sich die beiden Befehle gewesen waren. Am Ende standen die Söldner, die Verletzungen, die gesperrte Lizenz und die Liste für San Pietro.
 
 Die Antwort klang glatt und fern: *Bericht angenommen. Zeugen sichern. Dem Handel mit Lizenzen Vorrang geben.*
 
@@ -1010,7 +1010,7 @@ Sela dachte an Lina Park. Ihr Name war heute ein Name geblieben. Auf San Pietro 
 
 ## 168
 
-In der Nacht vor San Pietro schrieb Sela ihren Bericht zu Ende. Ganz oben standen die Menschen: Samuel Okafor, Lina Park, Elian Varga, Petra Halloran, Ana Ruiz mit ihren Kindern, June Park, Denis Adeyemi, Mara Voss, Anselm Riva und Vera Lindqvist.
+In der Nacht vor San Pietro schrieb Sela ihren Bericht zu Ende. Ganz oben standen die Menschen: Samuel Adebayo, Lina Park, Cosmin Varga, Siobhan Halloran, Pilar Ortega mit ihren Kindern, June Park, Denis Adeyemi, Mara Voss, Benedikt Riva und Hedda Lindqvist.
 
 Darunter stand, was geschehen war: der Verkauf der Lizenz, die beiden Befehle, Maras Weigerung und die Söldner.
 

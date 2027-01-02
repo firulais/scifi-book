@@ -94,8 +94,8 @@ Stand 2026-12-28. Stil: farbige Anime-Sci-Fi-Illustration, saubere Linien, satte
 - Datei: `referenz/jonas-feld.webp`
 - Prompt-Profil: young harbor worker, yellow jacket, frightened witness. Full body character reference, consistent design, neutral background.
 
-## Tomas Ribeiro
-- Datei: `referenz/tomas-ribeiro.webp`
+## Vasco Ribeiro
+- Datei: `referenz/vasco-ribeiro.webp`
 - Prompt-Profil: harbor worker, wet rain gear, proud, warning. Full body character reference, consistent design, neutral background.
 
 ## Emil Kovac
@@ -115,11 +115,11 @@ Stand 2026-12-28. Stil: farbige Anime-Sci-Fi-Illustration, saubere Linien, satte
 - Prompt-Profil: dark skin, harbor/clinic worker, calm, practical clothes. Full body character reference, consistent design, neutral background.
 
 ## Neue Personen SF-K07
-Elias Saren neu als Niemand, Der Wartende, Helena Braga, Sofia Andrade, Zellensprecher, Morat-Verbindung, O-12-Botschafterin, Kliniknetz-Leitung, Yu-Jing-Schatten, Nomaden-Kapitänin, Lucia Prado, Jorge Santos, Ines Rocha, Ariadna-Verbindung, Tohaa-Verbündete, Silk-Händler, EI-Stimme, ALEPH-Audit. Prompt-Profile in charakterbuch/neue-personen.json und CHARAKTERBUCH.md, Referenzbilder bilder/referenz/<slug>.webp, Stimmungsbilder bilder/stimmung/<slug>-stimmung.webp.
+Elias Saren neu als Niemand, Der Wartende, Helena Braga, Sofia Andrade, Zellensprecher, Morat-Verbindung, O-12-Botschafterin, Kliniknetz-Leitung, Yu-Jing-Schatten, Nomaden-Kapitänin, Graciela Prado, Baltasar Coelho, Vanda Rocha, Ariadna-Verbindung, Tohaa-Verbündete, Silk-Händler, EI-Stimme, ALEPH-Audit. Prompt-Profile in charakterbuch/neue-personen.json und CHARAKTERBUCH.md, Referenzbilder bilder/referenz/<slug>.webp, Stimmungsbilder bilder/stimmung/<slug>-stimmung.webp.
 
 ## Band 2 Paper Flag
 
-- akari-tanabe: Referenzbild bilder/referenz/akari-tanabe.webp, Stimmung bilder/stimmung/akari-tanabe.webp, Freizeit bilder/freizeit/akari-tanabe-freizeit.webp
+- akari-shimada: Referenzbild bilder/referenz/akari-shimada.webp, Stimmung bilder/stimmung/akari-shimada.webp, Freizeit bilder/freizeit/akari-shimada-freizeit.webp
 - daichi-mori: Referenzbild bilder/referenz/daichi-mori.webp, Stimmung bilder/stimmung/daichi-mori.webp, Freizeit bilder/freizeit/daichi-mori-freizeit.webp
 - yuna-kisaragi: Referenzbild bilder/referenz/yuna-kisaragi.webp, Stimmung bilder/stimmung/yuna-kisaragi.webp, Freizeit bilder/freizeit/yuna-kisaragi-freizeit.webp
 - shohei-iwata: Referenzbild bilder/referenz/shohei-iwata.webp, Stimmung bilder/stimmung/shohei-iwata.webp, Freizeit bilder/freizeit/shohei-iwata-freizeit.webp

@@ -416,9 +416,9 @@ Einer von ihnen, ein breiter Mann mit grauem Bart, tauchte am Beckenrand auf und
 
 Mara kniete sich hin. „Kannst du es sichern?“
 
-„Ich kann es sichern, Leutnantin. Aber ich will, dass mein Name im Bericht steht. Nicht ‚Hilfskraft‘. Tomas Ribeiro, Helot von Varuna, Schicht C. Wir sind keine Ersatzteile.“
+„Ich kann es sichern, Leutnantin. Aber ich will, dass mein Name im Bericht steht. Nicht ‚Hilfskraft‘. Vasco Ribeiro, Helot von Varuna, Schicht C. Wir sind keine Ersatzteile.“
 
-„Tomas Ribeiro“, wiederholte Mara und schrieb es auf, obwohl ein anderer Tomas in ihrem Kopf lächelte und sagte: *Namen zuerst, Schwester.* „Steht drin.“
+„Vasco Ribeiro“, wiederholte Mara und schrieb es auf, obwohl ein anderer Tomas in ihrem Kopf lächelte und sagte: *Namen zuerst, Schwester.* „Steht drin.“
 
 Um 22:09 Uhr wurde es still. Zu still. Lina flüsterte: „Da kommt was.“ Dann fiel irgendwo ein Metallstück auf Beton, klein wie ein Versprechen, und alle hielten den Atem an.
 
@@ -426,7 +426,7 @@ Um 22:09 Uhr wurde es still. Zu still. Lina flüsterte: „Da kommt was.“ Dann
 Frage: Gelingt der Schlag gegen die Wasseranlage ohne Verletzte?
 Wer: Mara
 Zahl: 12
-Vorteil: Du hast die Warnung von Tomas Ribeiro.
+Vorteil: Du hast die Warnung von Vasco Ribeiro.
 Vorteil: Paulo hat alles vorbereitet.
 Geschafft: Ihr seid schnell fertig.
 Nicht geschafft: Mara wird am Arm verletzt.
@@ -668,7 +668,7 @@ Vorn trat aus dem Schatten, nur für einen Herzschlag, und legte dem Boten eine 
 
 ## 143
 
-Am Morgen streikte der Hafen, ohne es Streik zu nennen. Marta Ilves stand vor Kran sieben, die Arme verschränkt, und sagte: „Wir arbeiten, wenn wir wissen, wer uns umbringen wollte. Vorher nicht. Das ist keine Politik, das ist Arithmetik.“ Paulo Serra nickte, Tomas Ribeiro, der Helot, stand tropfend daneben, und selbst der ariadnische Schweißer schwieg zustimmend.
+Am Morgen streikte der Hafen, ohne es Streik zu nennen. Marta Ilves stand vor Kran sieben, die Arme verschränkt, und sagte: „Wir arbeiten, wenn wir wissen, wer uns umbringen wollte. Vorher nicht. Das ist keine Politik, das ist Arithmetik.“ Paulo Serra nickte, Vasco Ribeiro, der Helot, stand tropfend daneben, und selbst der ariadnische Schweißer schwieg zustimmend.
 
 Mara hätte Befehle geben können. Ibarra hätte es vielleicht getan, leise, wie Führung. Stattdessen sagte sie: „Ihr habt recht. Ich kann euch nicht alles sagen. Ich kann euch sagen: Rui Almeida ist nicht der Schuldige, den man euch verkaufen will. Und die Wasseranlage und die Energie waren Ziele, nicht Unfälle.“
 
@@ -694,13 +694,13 @@ Manche Namen sprach man in Porto Azul nur leise, und Speculo war einer davon: In
 
 ## 144
 
-Sie verhandelten in einer Halle, die nach Kaffee, Regenjacken und Zorn roch. Marta Ilves sprach für die Kranführer, Paulo für die Wasserleute, Tomas Ribeiro für die Helots, und eine junge Frau von der JSA-Crew übersetzte für ihren Kapitän, obwohl alle dieselbe Sprache sprachen und nur die Ehre Übersetzung brauchte.
+Sie verhandelten in einer Halle, die nach Kaffee, Regenjacken und Zorn roch. Marta Ilves sprach für die Kranführer, Paulo für die Wasserleute, Vasco Ribeiro für die Helots, und eine junge Frau von der JSA-Crew übersetzte für ihren Kapitän, obwohl alle dieselbe Sprache sprachen und nur die Ehre Übersetzung brauchte.
 
 „Wir sind keine Wegwerfware“, sagte Marta. „Nicht Rui, nicht wir, nicht die da.“ Sie nickte zur JSA-Frau. „Wenn jemand unseren Hafen sabotiert, dann sagen wir, was wir gesehen haben. Aber wir sagen es Leuten, die unsere Namen kennen.“
 
 Mara schrieb jeden Namen auf, langsam, vor allen Augen. Denis schrieb mit, ins Papierbuch. Lina las die Namen laut vor, wie sie es im Kühlcontainer getan hatte, und diesmal klang es nicht wie ein Gebet, sondern wie ein Vertrag.
 
-„Paulo Serra. Marta Ilves. Tomas Ribeiro. Aiko Tanabe.“ Die JSA-Frau hob den Kopf, überrascht und stolz. „Sie haben meinen Namen richtig gesagt.“
+„Paulo Serra. Marta Ilves. Vasco Ribeiro. Aiko Tanabe.“ Die JSA-Frau hob den Kopf, überrascht und stolz. „Sie haben meinen Namen richtig gesagt.“
 
 „Namen zuerst“, sagte Lina und errötete.
 
@@ -976,7 +976,7 @@ Ibarra über Funk, leise: „Mara. Vier Stunden. Bring mir die Wahrheit in einer
 
 ## 156
 
-Sie bereiteten die Anhörung vor wie eine Mission: Ziel, Wege, Zeugen, Namen. Marta Ilves kam mit öligen Händen, Paulo Serra mit Tee für alle, Tomas Ribeiro tropfend und stolz, Aiko Tanabe von der JSA-Crew mit einer Verbeugung, die mehr sagte als Worte.
+Sie bereiteten die Anhörung vor wie eine Mission: Ziel, Wege, Zeugen, Namen. Marta Ilves kam mit öligen Händen, Paulo Serra mit Tee für alle, Vasco Ribeiro tropfend und stolz, Aiko Tanabe von der JSA-Crew mit einer Verbeugung, die mehr sagte als Worte.
 
 „Wir sagen, was wir gesehen haben“, sagte Marta. „Kran sieben, Schaltschrank, Hinkender. Rui war nicht da. Emil Kovac war da, und der ist tot, und seine Frau soll hören, wer ihn benutzt hat.“
 
@@ -1094,7 +1094,7 @@ Die Anhörung war noch nicht zu Ende, da fiel im Hafen wieder der Strom aus — 
 
 „Sie wollen einen großen Unfall, bevor die Wahrheit zu groß wird“, sagte Claire. Ihr Ausweis war schon halb entwertet, ihre Stimme nicht. „Schleuse, Wasser, Klinik. Vier Finger an derselben Kehle, jetzt die Faust.“
 
-Mara sah auf ihre Leute: Lina, blass, die Hände leer und bereit; Denis, das Papierbuch unter dem Arm; Paulo und Marta und Tomas Ribeiro, Arbeiter mit Namen; Ana mit dem Baby; Rui in Fesseln, der sagte: „Lasst mich helfen. Ich kenne die Tore. Ich habe sie verraten, ich kann sie auch schützen.“
+Mara sah auf ihre Leute: Lina, blass, die Hände leer und bereit; Denis, das Papierbuch unter dem Arm; Paulo und Marta und Vasco Ribeiro, Arbeiter mit Namen; Ana mit dem Baby; Rui in Fesseln, der sagte: „Lasst mich helfen. Ich kenne die Tore. Ich habe sie verraten, ich kann sie auch schützen.“
 
 Ibarra über Funk, leise wie immer: „Mara. Keine Heldentaten ohne Zeugen. Und keine Zeugen ohne Schutz. Bring sie alle nach Hause, auch den in Fesseln.“
 
@@ -1114,7 +1114,7 @@ Im Schatten des Kais bewegte sich etwas, das kein Mensch war und trotzdem zuhör
 
 Mara führte sie offen zur Schleuse, keine Schatten, keine Lügen: Arbeiter mit Lampen, Lina mit gesichertem Gewehr, Denis mit dem Papierbuch, Rui in Fesseln zwischen zwei Fusilieren, Ana und das Baby in der Klinik, wo Selin die Türen bewachte wie eine Ärztin, die Triage im Schlaf kann.
 
-„Ihr seht uns kommen“, sagte Mara über den Hafenfunk, für alle Kameras, alle Auftraggeber, alle Verfahren. „Das ist Absicht. Wer heute Nacht sabotiert, tut es vor Zeugen mit Namen. Marta Ilves. Paulo Serra. Tomas Ribeiro. Aiko Tanabe. Lina Park. Denis Adeyemi. Rui Almeida. Claire Vasseur. Mara Voss.“
+„Ihr seht uns kommen“, sagte Mara über den Hafenfunk, für alle Kameras, alle Auftraggeber, alle Verfahren. „Das ist Absicht. Wer heute Nacht sabotiert, tut es vor Zeugen mit Namen. Marta Ilves. Paulo Serra. Vasco Ribeiro. Aiko Tanabe. Lina Park. Denis Adeyemi. Rui Almeida. Claire Vasseur. Mara Voss.“
 
 Claire lächelte, trocken im Regen, der wieder eingesetzt hatte. „Eine Zeugenliste als Waffe. In meinem Bericht nenne ich es Führung.“
 

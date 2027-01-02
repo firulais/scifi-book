@@ -585,7 +585,7 @@ Mara musste entscheiden, welche Gruppe sie zuerst als Menschen kennenlernte, nic
 **[1]** Mit Lucia Gruppe eins durchgehen: Alguaciles, Brigada, Hacker, Scharfschütze. [Information: Gruppe 1; Beziehung: Lucia] → 26
 **[2]** Mit Tobias Gruppe zwei durchgehen: Moderatoren, Reverendinnen, Sin-Eater, Zero. [Information: Gruppe 2; Beziehung: Tobias] → 27
 **[3]** Mit Ruth allein sprechen, Gruppe drei, ein Stuhl, ein Fenster, Sterne. [Information: Mario; Beziehung: Ruth] → 28
-**[4]** Rafael „Nulo“ und Vera suchen, die alles sehen und nichts sagen. [Information: Daten; Schuld: Tunguska] → 29
+**[4]** Joaquín „Nulo“ und Vera suchen, die alles sehen und nichts sagen. [Information: Daten; Schuld: Tunguska] → 29
 **[5]** Miriam und Céleste in der Krankenstation besuchen, wo Glauben und Medizin streiten. [Information: Reverendinnen; Beziehung: Miriam] → 30
 
 ## 26
@@ -656,7 +656,7 @@ Mara trank den Tee. Er war stark und ehrlich. „Warum allein, Ruth?“
 
 ## 29
 
-Rafael „Nulo“ Ibáñez hatte eine Werkstatt, die aussah wie ein Gehirn von außen: Kabel, Bildschirme, ein Bett in der Ecke, ein Foto von Vera, das er nicht versteckte, weil Verstecken bei ihm als Lüge galt und er genug Lügen für Tunguska hatte.
+Joaquín „Nulo“ Ibáñez hatte eine Werkstatt, die aussah wie ein Gehirn von außen: Kabel, Bildschirme, ein Bett in der Ecke, ein Foto von Vera, das er nicht versteckte, weil Verstecken bei ihm als Lüge galt und er genug Lügen für Tunguska hatte.
 
 „Sie sehen alles“, sagte Mara.
 

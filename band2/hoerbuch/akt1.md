@@ -260,7 +260,7 @@ Er lief weg, barfuß im Staub, und Mara stand noch eine Weile da und ließ Shinj
 
 Auf der anderen Seite der Stadt, in einem Lager, das nicht wie ein Lager aussah, sondern wie ein Dorf, das sich an Ordnung erinnerte, übte die Shindenbutai das Ankommen der Fremden.
 
-Kommandantin Akari Tanabe, siebenundvierzig, stand vor einer Karte aus Papier und hörte sich an, was ihre Leute nicht sagten. Senku-Sergeant Daichi Mori sagte nicht, dass seine Kinder auf dem Videoanruf gefragt hatten, ob Papa morgen mit den PanOceania-Leuten fahre, die im Fernsehen immer die Bösen seien. Raiden-Veteranin Yuna Kisaragi sagte nicht, dass ihre Hände zitterten, wenn sie nüchtern war, und dass sie es hasste, nüchtern zu sein vor einem Konvoi. Nokizaru-Aufklärerin Rin Hoshino, einundzwanzig, beste ihres Jahrgangs, sagte nicht, dass sie sich die Route auswendig eingeprägt hatte und trotzdem Angst hatte, einen Menschen zu übersehen, weil sie Helden sehen wollte.
+Kommandantin Akari Shimada, siebenundvierzig, stand vor einer Karte aus Papier und hörte sich an, was ihre Leute nicht sagten. Senku-Sergeant Daichi Mori sagte nicht, dass seine Kinder auf dem Videoanruf gefragt hatten, ob Papa morgen mit den PanOceania-Leuten fahre, die im Fernsehen immer die Bösen seien. Raiden-Veteranin Yuna Kisaragi sagte nicht, dass ihre Hände zitterten, wenn sie nüchtern war, und dass sie es hasste, nüchtern zu sein vor einem Konvoi. Nokizaru-Aufklärerin Rin Hoshino, einundzwanzig, beste ihres Jahrgangs, sagte nicht, dass sie sich die Route auswendig eingeprägt hatte und trotzdem Angst hatte, einen Menschen zu übersehen, weil sie Helden sehen wollte.
 
 „Die Leutnantin Voss“, sagte Reiko Amamiya, Kempeitai, neununddreißig, und legte eine Akte auf den Tisch, dünn und deshalb gefährlich. „Sie schreibt Berichte, in denen Namen stehen. Auch unsere, wenn es dazu kommt. Das ist entweder Respekt oder eine Waffe. Ich werde es herausfinden.“
 
@@ -280,7 +280,7 @@ Das Abendessen fand in einem Zelt statt, das man mit Tüchern und gutem Willen i
 
 **Senku** waren darin die Frontlinientruppen, die, die zuerst gingen und zuletzt kamen, angeführt von Sergeants wie Daichi Mori, achtunddreißig, Familienvater, der Rationen teilte und einmal einen Freund als Deserteur gemeldet hatte und seitdem wusste, was Pflicht kostete, wenn man sie ernst nahm. Senku war kein glamouröser Name. Senku war der Name derer, die da waren, wenn es ernst wurde.
 
-Kommandantin Akari Tanabe hob ihre Tasse. „Leutnantin Voss. Man sagt, Sie sprechen Namen aus, die andere als Zahlen führen.“
+Kommandantin Akari Shimada hob ihre Tasse. „Leutnantin Voss. Man sagt, Sie sprechen Namen aus, die andere als Zahlen führen.“
 
 „Man sagt viel, Kommandantin.“
 
@@ -412,7 +412,7 @@ Reiko schrieb. Mara wusste nicht, ob es eine Drohung war oder ein Anfang. Bei Re
 
 Am Morgen war Shinju kalt, wie Wüsten es sind, wenn sie ehrlich sind, und der Konvoi stellte sich auf wie ein Satz, den zwei Sprachen gemeinsam sprechen mussten, ohne sich auf die Grammatik zu einigen.
 
-Vier Wagen: Tanabes Führungswagen mit Senku, Maras Wagen mit Denis und Lina, ein Transporter mit Brunnenfiltern und Medikamenten, gefahren von einem Kestrel-Fusilier namens Elias Brandt, sechsundzwanzig, der seiner Schwester in Porto Azul versprochen hatte, ein Foto von der Wüste zu schicken, das nicht nach Krieg aussah, und ein JSA-Transporter mit Wasser und einem jungen Senku namens Haru Ishida, dreiundzwanzig, dessen Mutter ihm ein Amulett genäht hatte, das er versteckte, weil Kameraden sonst lachten, und das er trotzdem jeden Morgen berührte, bevor er den Motor startete. Shohei Iwata, der Jizamurai-Reservist und Bauer, fuhr als Lotse mit, weil er jeden Brunnen und jeden Streit auf der Route kannte. Dr. Hana Fujiwara, Tokusetsu-Ärztin, saß im Transporter bei den Medikamenten, weil sie Siedlern traute und Stäben nicht. Noah Bennett war irgendwo unsichtbar und brachte hoffentlich alle zurück. Yuna Kisaragi fuhr nicht als Erste. Rin Hoshino war die Augen vorne.
+Vier Wagen: Tanabes Führungswagen mit Senku, Maras Wagen mit Denis und Lina, ein Transporter mit Brunnenfiltern und Medikamenten, gefahren von einem Kestrel-Fusilier namens Tilman Brandt, sechsundzwanzig, der seiner Schwester in Porto Azul versprochen hatte, ein Foto von der Wüste zu schicken, das nicht nach Krieg aussah, und ein JSA-Transporter mit Wasser und einem jungen Senku namens Haru Ishida, dreiundzwanzig, dessen Mutter ihm ein Amulett genäht hatte, das er versteckte, weil Kameraden sonst lachten, und das er trotzdem jeden Morgen berührte, bevor er den Motor startete. Shohei Iwata, der Jizamurai-Reservist und Bauer, fuhr als Lotse mit, weil er jeden Brunnen und jeden Streit auf der Route kannte. Dr. Hana Fujiwara, Tokusetsu-Ärztin, saß im Transporter bei den Medikamenten, weil sie Siedlern traute und Stäben nicht. Noah Bennett war irgendwo unsichtbar und brachte hoffentlich alle zurück. Yuna Kisaragi fuhr nicht als Erste. Rin Hoshino war die Augen vorne.
 
 Cross stand am Tor und sah zu, wie PanOceania und Shindenbutai sich in eine Reihe stellten, und sagte zu Mara, nur für sie: „Ein Bild, Voss. Machen Sie es wahr, oder bringen Sie die Menschen zurück. In dieser Reihenfolge, falls jemand fragt. In umgekehrter, falls es ernst wird.“
 
@@ -514,7 +514,7 @@ Mara gab den Befehl weiter, in beide Netze, und dachte an Tomas, der Sätze baut
 
 ## 24
 
-Elias Brandt fuhr den Transporter mit den Filtern und dachte an seine Schwester, der er ein Foto versprochen hatte, das nicht nach Krieg aussah. Die Wüste am Morgen sah nicht nach Krieg aus. Sie sah nach Anfang aus, nach kaltem Licht und Staub, der noch nicht wusste, dass er aufgewirbelt werden würde. Er machte das Foto mit dem Comlog, einhändig, gegen die Vorschrift, und schickte es nicht ab, weil das Netz für den Einsatz reserviert war. Später, dachte er. Später ist ein Wort, das Soldaten benutzen wie einen Kredit.
+Tilman Brandt fuhr den Transporter mit den Filtern und dachte an seine Schwester, der er ein Foto versprochen hatte, das nicht nach Krieg aussah. Die Wüste am Morgen sah nicht nach Krieg aus. Sie sah nach Anfang aus, nach kaltem Licht und Staub, der noch nicht wusste, dass er aufgewirbelt werden würde. Er machte das Foto mit dem Comlog, einhändig, gegen die Vorschrift, und schickte es nicht ab, weil das Netz für den Einsatz reserviert war. Später, dachte er. Später ist ein Wort, das Soldaten benutzen wie einen Kredit.
 
 Haru Ishida fuhr den Wassertransporter und berührte das Amulett seiner Mutter durch den Stoff, versteckt, wie jeden Morgen. Er dachte an sie, wie sie in einer Küche in Shinju-Stadt stand und für ihn betete, zu einem Kaiser, den sie nie gesehen hatte, und zu Göttern, die älter waren als jeder Staat. Er glaubte an beides und an nichts, je nach Tageszeit, und schämte sich für beides. Seine Kameraden lachten über Amulette. Seine Mutter nähte sie. Dazwischen lag sein Leben.
 
@@ -666,7 +666,7 @@ Dann kam der zweite, und der dritte, und das Wadi füllte sich mit dem Geräusch
 
 Tanabe stand aufrecht hinter ihrem Wagen, wie Cross am Landefeld, und befahl, als wäre Aufrechtstehen eine Waffe. „Senku, Feuer erwidern, aber keine Siedler treffen! Wer einen Zivilisten trifft, antwortet mir und dem Kaiser, in dieser Reihenfolge!“
 
-Hana Fujiwara kletterte aus dem Transporter mit ihrer Tasche, weil Verwundete nicht warteten, bis Stäbe sich einigten. Elias Brandt hielt seinen Transporter als Deckung für Harus Wagen. Haru hielt seinen als Deckung für Elias'. Zwei Fahrer, ein Konvoi, ein Satz, der jetzt mit Blech und Blut geschrieben wurde.
+Hana Fujiwara kletterte aus dem Transporter mit ihrer Tasche, weil Verwundete nicht warteten, bis Stäbe sich einigten. Tilman Brandt hielt seinen Transporter als Deckung für Harus Wagen. Haru hielt seinen als Deckung für Elias'. Zwei Fahrer, ein Konvoi, ein Satz, der jetzt mit Blech und Blut geschrieben wurde.
 
 Mara musste wählen, wie sie kämpfte. Jede Art hatte ihren Preis, und der Preis hatte Namen.
 
@@ -776,7 +776,7 @@ Sie trug. Das konnte sie. Sie trug den Verwundeten hinter den Wagen, sie trug Wa
 
 „Yuna!“, rief Mori. „Links, Elias —“
 
-Sie war schon unterwegs, als es zu spät wurde für einen Satz und nicht zu spät für alles andere. Sie fand Elias Brandt hinter seinem Transporter, das Comlog in der Hand, das Foto von der Wüste auf dem Schirm, schön und ohne Krieg, und sie trug ihn zu Hana, obwohl sie wusste, was Hana sagen würde, weil Tragen ihre Art war, nicht aufzugeben, bevor eine Ärztin es ehrlich aussprach.
+Sie war schon unterwegs, als es zu spät wurde für einen Satz und nicht zu spät für alles andere. Sie fand Tilman Brandt hinter seinem Transporter, das Comlog in der Hand, das Foto von der Wüste auf dem Schirm, schön und ohne Krieg, und sie trug ihn zu Hana, obwohl sie wusste, was Hana sagen würde, weil Tragen ihre Art war, nicht aufzugeben, bevor eine Ärztin es ehrlich aussprach.
 
 „Yuna Kisaragi“, sagte sie zu sich selbst, wie eine Übung, wie Kalligrafie. „Du trägst. Du läufst nicht. Du lebst. Das ist deine Ehre. Sie sieht nur anders aus als im Film.“
 
@@ -788,7 +788,7 @@ Und Haru Ishida lag auf der anderen Seite des Wadis, und Mori trug ihn, und zwei
 
 Hana Fujiwara sprach Triage ehrlich aus, wie sie es immer tat, und das war ihre Ethik und ihre Grausamkeit.
 
-„Elias Brandt“, sagte sie, und sah Mara an, nicht weg. „Schuss, Brust. Er war tot, bevor Yuna ihn trug. Das Foto auf seinem Comlog ist schön. Geben Sie es seiner Schwester, wie es ist, ohne Krieg. Das war sein Wunsch, habe ich gehört.“
+„Tilman Brandt“, sagte sie, und sah Mara an, nicht weg. „Schuss, Brust. Er war tot, bevor Yuna ihn trug. Das Foto auf seinem Comlog ist schön. Geben Sie es seiner Schwester, wie es ist, ohne Krieg. Das war sein Wunsch, habe ich gehört.“
 
 „Haru Ishida“, sagte sie, und sah Tanabe an, nicht weg. „Schuss, Hals. Er hat noch geatmet, als Mori ihn trug. Jetzt nicht mehr. Das Amulett seiner Mutter ist in seiner Tasche. Geben Sie es ihr zurück, Kommandantin, mit seinen Worten, wenn es welche gab.“
 
@@ -812,7 +812,7 @@ Mara musste wählen, wie sie diesen Moment führte. Die Toten hatten Namen. Die 
 
 Mara stellte sich in die Mitte des Wadis, wo Staub und Blut und heißer Stein waren, und sprach die Namen aus.
 
-„Elias Brandt“, sagte sie. „Sechsundzwanzig. Kestrel Colonial Force. Er wollte seiner Schwester ein Foto von der Wüste schicken, das nicht nach Krieg aussieht. Er hat es gemacht. Wir geben es ihr.“
+„Tilman Brandt“, sagte sie. „Sechsundzwanzig. Kestrel Colonial Force. Er wollte seiner Schwester ein Foto von der Wüste schicken, das nicht nach Krieg aussieht. Er hat es gemacht. Wir geben es ihr.“
 
 Sie sah Tanabe an. Tanabe nickte, kaum sichtbar, eine Erlaubnis und eine Bitte.
 
@@ -820,7 +820,7 @@ Sie sah Tanabe an. Tanabe nickte, kaum sichtbar, eine Erlaubnis und eine Bitte.
 
 Stille. Kein Banzai, kein Pathos. Mori senkte den Kopf. Yuna senkte den Kopf. Lina weinte, ohne es zu verstecken. Denis schrieb in sein Papierbuch, Namen statt Zahlen, weil Papier nicht gelöscht werden konnte. Rin stand gerade, wie eine Aufklärerin, die einen Menschen gesehen hatte, keinen Helden, und wusste, dass das der Anfang von Erfahrung war.
 
-Tanabe trat vor und sprach die Namen noch einmal, in ihrer Sprache, mit ihrer Betonung, und es klang wie ein Zeichen, das gelungen war und nicht verbrannt werden musste. „Elias Brandt. Haru Ishida. Sie sind für denselben Konvoi gestorben. Das steht in keinem Lehrbuch. Es steht jetzt hier.“
+Tanabe trat vor und sprach die Namen noch einmal, in ihrer Sprache, mit ihrer Betonung, und es klang wie ein Zeichen, das gelungen war und nicht verbrannt werden musste. „Tilman Brandt. Haru Ishida. Sie sind für denselben Konvoi gestorben. Das steht in keinem Lehrbuch. Es steht jetzt hier.“
 
 Reiko Amamiya schrieb in ihr kleines Buch. Rin Hoshino schrieb nichts, sie behielt es im Kopf, wie Karten, auswendig, für immer.
 
@@ -840,7 +840,7 @@ Der Junge trank Wasser aus Shoheis Flasche und sagte seinen Namen, zum ersten Ma
 
 Tanabe versorgte ihre Leute, Cross' Stimme wartete im Funk, Reiko schrieb, Rin sah zu und lernte, dass Aufschub auch eine Entscheidung war und dass Mara sie trug, wie sie Taschen und Rechnungen und Schuld trug.
 
-Als die Verwundeten versorgt waren, stand Mara auf, schwindelig, und sprach die Namen aus, leise zuerst, dann laut, vor allen, richtig: Elias Brandt, Haru Ishida. Es war später als es hätte sein sollen und früher als in den Berichten, die Stäbe schreiben würden. Tanabe nickte. Mori senkte den Kopf. Denis schrieb.
+Als die Verwundeten versorgt waren, stand Mara auf, schwindelig, und sprach die Namen aus, leise zuerst, dann laut, vor allen, richtig: Tilman Brandt, Haru Ishida. Es war später als es hätte sein sollen und früher als in den Berichten, die Stäbe schreiben würden. Tanabe nickte. Mori senkte den Kopf. Denis schrieb.
 
 „Spät“, sagte Reiko, ohne aufzusehen.
 
@@ -856,13 +856,13 @@ Der gefangene Schütze hieß, wie er sagte, niemand, und arbeitete für niemande
 
 Er sah weg. „Geld hat viele Namen.“
 
-„Menschen auch. Elias Brandt. Haru Ishida. Sprechen Sie sie aus.“
+„Menschen auch. Tilman Brandt. Haru Ishida. Sprechen Sie sie aus.“
 
 „Was?“
 
 „Sprechen Sie die Namen der Männer aus, die Sie getötet haben. Wenn Sie es nicht können, sind Sie kein Soldat und kein Profi. Dann sind Sie nur ein Werkzeug, das jemand wegwerfen wird, sobald es stumpf ist.“
 
-Stille. Dann, kaum hörbar: „Elias Brandt. Haru — Haru Ishida.“ Er weinte, ohne zu weinen, wie der Junge, wie Kinder, die Männer sein wollten. „Ein Mittelsmann. Kein Name. Er sagte, ein Toter von jeder Seite, dann hassen sie sich wieder, wie es sich gehört. Er sagte, die Flagge aus Papier reißt leicht. Man muss nur an der richtigen Stelle ziehen.“
+Stille. Dann, kaum hörbar: „Tilman Brandt. Haru — Haru Ishida.“ Er weinte, ohne zu weinen, wie der Junge, wie Kinder, die Männer sein wollten. „Ein Mittelsmann. Kein Name. Er sagte, ein Toter von jeder Seite, dann hassen sie sich wieder, wie es sich gehört. Er sagte, die Flagge aus Papier reißt leicht. Man muss nur an der richtigen Stelle ziehen.“
 
 Tanabe stand hinter Mara und hörte alles. Cross hörte über Funk mit. Reiko schrieb, und diesmal schrieb sie auch den Mittelsmann auf, den es nicht gab, und die Flagge aus Papier, die riss.
 
@@ -884,7 +884,7 @@ Mara sprach, und Tanabe ergänzte, und Denis schrieb in Papier, und Reiko schrie
 
 „Gemeinsamer Konvoi PanOceania/Kestrel und Shindenbutai im Wadi angegriffen“, sagte Mara. „Filter und Medikamente heil. Siedlerjunge Ren gerettet. Ein Schütze gefangen.“
 
-„Zwei Tote mit Namen“, sagte Tanabe. „Elias Brandt, Kestrel. Haru Ishida, Senku. Sie starben für denselben Konvoi.“
+„Zwei Tote mit Namen“, sagte Tanabe. „Tilman Brandt, Kestrel. Haru Ishida, Senku. Sie starben für denselben Konvoi.“
 
 „Wir fahren weiter nach Shinju-Stadt“, sagte Mara. „Zusammen Ankunft, wie unsere Fahrer gesagt haben.“
 
@@ -898,7 +898,7 @@ Tanabe sah Mara an. „Zusammen Ankunft“, wiederholte sie, in Elias' falschem,
 
 Reiko Amamiya schrieb: *Voss spricht Namen aus. Auch unsere. Schwäche oder Waffe? Beobachten.*
 
-Rin Hoshino schrieb nichts. Sie behielt die Namen im Kopf, wie Karten: Elias Brandt, sechsundzwanzig, Foto ohne Krieg. Haru Ishida, dreiundzwanzig, Amulett der Mutter. Sie hatte Haru gekannt, flüchtig, wie man Kameraden kennt, die man jeden Morgen sieht und nie wirklich fragt. Jetzt fragte sie sich, warum sie nie gefragt hatte, und wusste, dass diese Frage sie verändern würde, wenn sie sie zuließ.
+Rin Hoshino schrieb nichts. Sie behielt die Namen im Kopf, wie Karten: Tilman Brandt, sechsundzwanzig, Foto ohne Krieg. Haru Ishida, dreiundzwanzig, Amulett der Mutter. Sie hatte Haru gekannt, flüchtig, wie man Kameraden kennt, die man jeden Morgen sieht und nie wirklich fragt. Jetzt fragte sie sich, warum sie nie gefragt hatte, und wusste, dass diese Frage sie verändern würde, wenn sie sie zuließ.
 
 „Sie weinen“, sagte Reiko, ohne aufzusehen.
 
@@ -922,7 +922,7 @@ Die Siedler standen am Straßenrand, als der Konvoi ankam, Kinder, alte Frauen, 
 
 Cross wartete in Shinju-Stadt, ohne Sonnenbrille, und sah Mara an, wie eine Seglerin auf Wetter sieht, das sie nicht bestellt hat. „Zwei Tote, Voss. Ein Bild ohne Kameras. Ein Junge gerettet. Ein Gefangener, der aussagt. Was soll ich in meinen Bericht schreiben?“
 
-„Die Namen, Oberstin. Elias Brandt. Haru Ishida. Richtig ausgesprochen. Der Rest ist Zeitung.“
+„Die Namen, Oberstin. Tilman Brandt. Haru Ishida. Richtig ausgesprochen. Der Rest ist Zeitung.“
 
 Tanabe stand neben Mara, aufrecht, müde, eine Kommandantin, die fehlerhafte Zeichen verbrannte und dieses hier nicht verbrennen würde. „Und dass wir weiterfahren, Cross. Morgen, übermorgen. Gemeinsam, bis es normal ist und niemand mehr Kameras braucht, um es zu glauben.“
 
@@ -964,7 +964,7 @@ Elias' Schwester war nicht auf Shinju, sie war in Porto Azul, und ein Foto über
 
 Harus Mutter war in Shinju-Stadt, in einer Küche, die nach Reis und Kräutern roch, und Tanabe ging mit Mara, und Mori ging mit, und niemand sprach von Ehre, weil Ehre in einer Küche mit einer Mutter, die ein Amulett genäht hatte, ein zu großes Wort war.
 
-„Haru Ishida“, sagte Mara, richtig ausgesprochen, und gab das Amulett zurück. „Er hat es jeden Morgen berührt. Er hat mit Elias Brandt gelacht, zusammen Ankunft, in keiner Sprache und in beiden verstanden. Er ist nicht allein gestorben. Das ist wenig. Es ist alles, was ich habe.“
+„Haru Ishida“, sagte Mara, richtig ausgesprochen, und gab das Amulett zurück. „Er hat es jeden Morgen berührt. Er hat mit Tilman Brandt gelacht, zusammen Ankunft, in keiner Sprache und in beiden verstanden. Er ist nicht allein gestorben. Das ist wenig. Es ist alles, was ich habe.“
 
 Die Mutter hielt das Amulett und weinte, ohne zu weinen, wie ihr Sohn es getan hätte, und dann weinte sie wirklich, und Tanabe stand aufrecht und weinte nicht und trug es, wie Yuna Verwundete trug. Mori sagte etwas auf Japanisch, leise, ein Gebet oder eine Entschuldigung, und die Mutter nickte, als wäre beides dasselbe.
 
@@ -1026,11 +1026,11 @@ Reiko Amamiya schrieb ihre Akte in einem Raum allein, bei Opernaufnahmen, die si
 
 *Voss, Mara, Leutnantin, Kestrel. Spricht Namen aus, auch unsere, richtig, vor allen, in Küchen. Schwäche: Sie trägt Schuld offen, sie blutet und macht weiter, sie verbindet Netze, die getrennt bleiben sollten. Waffe: Menschen folgen ihr, weil sie sie sieht. Beobachtung fortsetzen. Akte geht nach oben, wenn nötig.*
 
-Sie hielt inne. Dann schrieb sie, kleiner: *Haru Ishida. Elias Brandt. Zusammen Ankunft.* Und starrte auf die Zeile, als hätte sie ein fehlerhaftes Zeichen gemacht, das man verbrennen musste. Sie verbrannte es nicht.
+Sie hielt inne. Dann schrieb sie, kleiner: *Haru Ishida. Tilman Brandt. Zusammen Ankunft.* Und starrte auf die Zeile, als hätte sie ein fehlerhaftes Zeichen gemacht, das man verbrennen musste. Sie verbrannte es nicht.
 
 Rin Hoshino schrieb ihren ersten ehrlichen Bericht in einem Zelt, bei Maya-Idolmusik, die sie leise stellte, damit niemand es hörte.
 
-*Ich habe Menschen gesehen, keine Helden. Haru Ishida ist tot. Elias Brandt ist tot. Mara Voss hat beide Namen ausgesprochen, richtig, und Tanabe hat sie wiederholt. Ich habe Angst gehabt und meine Route gekannt und beides hat gestimmt. Ich will weiter Aufklärerin sein. Ich will Menschen sehen.*
+*Ich habe Menschen gesehen, keine Helden. Haru Ishida ist tot. Tilman Brandt ist tot. Mara Voss hat beide Namen ausgesprochen, richtig, und Tanabe hat sie wiederholt. Ich habe Angst gehabt und meine Route gekannt und beides hat gestimmt. Ich will weiter Aufklärerin sein. Ich will Menschen sehen.*
 
 Sie las es durch, wie eine Karte, auswendig, und unterschrieb mit ihrem Namen, richtig ausgesprochen: Rin Hoshino.
 
@@ -1068,7 +1068,7 @@ Sie machten den Plan öffentlich, auf Papier, an einer Wand in Shinju-Stadt, wo 
 
 „Das ist Ehre“, sagte Tanabe, und unterschrieb, weil ein Staat, der ernst genommen werden wollte, seine Pläne zeigen musste, auch wenn Papier riss.
 
-Reiko schrieb. Rin las die Wand wie eine Karte, auswendig. Shohei las sie seinem Nachbarn vor, der nicht grüßte und trotzdem zuhörte. Ren las die Namen Elias Brandt und Haru Ishida und sprach sie leise nach, richtig, wie eine Übung, wie Kalligrafie.
+Reiko schrieb. Rin las die Wand wie eine Karte, auswendig. Shohei las sie seinem Nachbarn vor, der nicht grüßte und trotzdem zuhörte. Ren las die Namen Tilman Brandt und Haru Ishida und sprach sie leise nach, richtig, wie eine Übung, wie Kalligrafie.
 
 Mei-Lin Zhao, Yu Jings Faden aus Porto Azul, schickte eine Nachricht, höflich, unerbittlich: *Interessant, Leutnantin. Papier an einer Wand. Wir werden sehen, was der Wind davon hält.*
 
@@ -1082,7 +1082,7 @@ Mara antwortete nicht. Denis schrieb die Nachricht in Papier. Lina sah zum Himme
 
 Mara schrieb Tomas, keinen Dienstbericht, wie versprochen: Was sie gegessen hatte (zu scharf, Noahs Absicht), ob die Leute lachten (Denis, Lina, Rin, Mori über Hörner), ob sie lachte (einmal, im Wadi, aus Angst, und einmal in einer Küche, aus Respekt, und beides zählte).
 
-Dann schrieb sie die Namen. Elias Brandt, sechsundzwanzig, Foto ohne Krieg für seine Schwester. Haru Ishida, dreiundzwanzig, Amulett der Mutter, zusammen Ankunft. Sie schrieb, dass sie beide Namen ausgesprochen hatte, richtig, vor allen, und dass Reiko es als Schwäche notiert hatte und Rin als Stärke, und dass beides stimmen konnte, wie Strafe und Ehre, wie Verstehen und Hassen.
+Dann schrieb sie die Namen. Tilman Brandt, sechsundzwanzig, Foto ohne Krieg für seine Schwester. Haru Ishida, dreiundzwanzig, Amulett der Mutter, zusammen Ankunft. Sie schrieb, dass sie beide Namen ausgesprochen hatte, richtig, vor allen, und dass Reiko es als Schwäche notiert hatte und Rin als Stärke, und dass beides stimmen konnte, wie Strafe und Ehre, wie Verstehen und Hassen.
 
 *Silk ist knapp, Tomas. Ich weiß. Die Rechnung läuft weiter, Ibarra hat unterschrieben, was es nicht gibt. Ich kann dir kein Schiff kaufen. Ich kann dir Holz schicken, wenn ich zurückkomme, und du baust ein schiefes, ehrliches Boot, und wir schwimmen, wenn es sinkt. Papa hat es uns beigebracht.*
 
@@ -1102,7 +1102,7 @@ Ren und sein Vater lebten in einem Haus aus Stein und gutem Willen, mit einem Br
 
 „Wir sind keine Verräter“, sagte der Vater, und grüßte diesmal, zögernd, wie ein Mann, der ein Zeichen lernt. „Wir sind Siedler. Wir überleben durch Zeichen, die Soldaten übersehen. Mein Sohn hat Geld genommen. Ich habe nicht gegrüßt. Shohei hat Wasser gegeben. Sie haben Namen ausgesprochen. Das ist unsere Geschichte. Schreiben Sie sie so, Leutnantin, wenn Sie schreiben.“
 
-„Ich schreibe Namen“, sagte Mara. „Ren. Elias Brandt. Haru Ishida. Und Ihren, wenn Sie ihn mir geben.“
+„Ich schreibe Namen“, sagte Mara. „Ren. Tilman Brandt. Haru Ishida. Und Ihren, wenn Sie ihn mir geben.“
 
 Er gab ihn, leise, und Denis schrieb ihn in Papier, und Ren sprach ihn nach, als wäre es das erste Mal, dass sein Vater einen Namen hatte statt nur eine Schuld.
 
@@ -1136,9 +1136,9 @@ Draußen hing die Flagge still über Shinju-Stadt. Drinnen atmeten Verwundete be
 
 ## 54
 
-Akari Tanabe übte Kalligrafie allein, mit echtem Pinsel, in einem Raum, in dem niemand ihre Zweifel sah. Sie schrieb Zeichen für Ehre, für Kaiser, für Shinju, für Pflicht, und jedes gelang, weil ihre Hand geübt war, auch wenn ihr Herz es nicht war.
+Akari Shimada übte Kalligrafie allein, mit echtem Pinsel, in einem Raum, in dem niemand ihre Zweifel sah. Sie schrieb Zeichen für Ehre, für Kaiser, für Shinju, für Pflicht, und jedes gelang, weil ihre Hand geübt war, auch wenn ihr Herz es nicht war.
 
-Dann schrieb sie zwei Namen, langsam, sorgfältig: Elias Brandt in lateinischen Buchstaben, die sie üben musste, und Haru Ishida in Zeichen, die sie auswendig konnte. Das erste Zeichen für Elias misslang, ein Strich zu viel, ein Zweifel zu sichtbar.
+Dann schrieb sie zwei Namen, langsam, sorgfältig: Tilman Brandt in lateinischen Buchstaben, die sie üben musste, und Haru Ishida in Zeichen, die sie auswendig konnte. Das erste Zeichen für Elias misslang, ein Strich zu viel, ein Zweifel zu sichtbar.
 
 Früher hätte sie es verbrannt. Fehlerhafte Zeichen verbrannte sie, damit niemand ihre Zweifel sah. Das war ihre Ordnung, ihre Ehre, ihre Bühne.
 
@@ -1180,7 +1180,7 @@ Mei-Lin Zhao, Yu Jings Faden, höflich, unerbittlich, über einen Kanal, den Den
 
 Mara las die Nachricht zweimal, wie sie den Befehl gelesen hatte, langsam, wie eine Tür, hinter der jemand weinte. Ein Name weniger auf einer Liste. Ein Angebot, das wie Ehre aussah und wie Kauf roch. Denis sah sie an. Lina sah sie an. In einem anderen Lager las Tanabe dieselbe Nachricht, in einer anderen Sprache, mit demselben Preis. Reiko schrieb. Rin behielt es im Kopf. Cross schwieg, wie eine Seglerin, die den Wind einschätzt.
 
-Mara nahm die Gedenkliste aus ihrer Tasche, den Umschlag, der einmal weiß gewesen war, und las die Namen laut, in der Nacht, für sich und für die Wüste: Elias Brandt. Haru Ishida. Und alle davor, die tot waren und die nur verloren waren und die noch lebten und Namen hatten.
+Mara nahm die Gedenkliste aus ihrer Tasche, den Umschlag, der einmal weiß gewesen war, und las die Namen laut, in der Nacht, für sich und für die Wüste: Tilman Brandt. Haru Ishida. Und alle davor, die tot waren und die nur verloren waren und die noch lebten und Namen hatten.
 
 „Kein Name fehlt“, sagte sie leise, zu Mei-Lin, zu Yu Jing, zu sich selbst, zu ihrem Vater, der gesagt hatte, Angst sei Wetter. „Nicht auf meiner Liste. Nicht für Anerkennung aus Papier.“
 

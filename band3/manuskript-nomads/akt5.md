@@ -30,7 +30,7 @@ Tobias Rehn stand in der Tür, Tasse in beiden Händen, und trank nicht. „Zwei
 
 **[2]** Nadia Okafor sagt laut, was der Cube ihrer Mutter Funmi kostet, und der Raum muss zuhören statt rechnen. [Herz/Beziehung +1, Preis/Schulden +1] → 227
 
-**[3]** Rafael und Vera prüfen heimlich, ob Kholods versprochene Löschung technisch echt wäre oder nur ein neuer Käfig. [Vorschrift/Information +1, Zeit −1] → 228
+**[3]** Joaquín und Vera prüfen heimlich, ob Kholods versprochene Löschung technisch echt wäre oder nur ein neuer Käfig. [Vorschrift/Information +1, Zeit −1] → 228
 
 **[4]** Lucia bleibt in der Küche, wäscht mit Elena ab und liest Marios Quartierbuch mit trockenen Händen. [Herz/Beziehung +1, Vorschrift/Information +1] → 229
 
@@ -70,9 +70,9 @@ Lucia schrieb nichts auf. Manche Sätze gehörten in kein Buch, nicht einmal in 
 
 ## 228
 
-Rafael „Nulo“ Ibáñez saß am Terminal wie ein Mann, der sich entschuldigte, indem er verschwand, und Vera Antonova stand hinter ihm, nah genug, dass er es merkte, fern genug, dass er nichts sagen konnte. Das war ihre ganze Grammatik seit Wochen.
+Joaquín „Nulo“ Ibáñez saß am Terminal wie ein Mann, der sich entschuldigte, indem er verschwand, und Vera Antonova stand hinter ihm, nah genug, dass er es merkte, fern genug, dass er nichts sagen konnte. Das war ihre ganze Grammatik seit Wochen.
 
-„Wenn Tunguska löscht“, sagte Rafael leise, „löscht es in Schichten. Erst die sichtbare Akte. Dann die Sicherungen. Dann die Metadaten, wer wann gelesen hat. Technisch geht das. Ich habe es selbst gebaut, für Leute, die weniger höflich waren als Kholod.“
+„Wenn Tunguska löscht“, sagte Joaquín leise, „löscht es in Schichten. Erst die sichtbare Akte. Dann die Sicherungen. Dann die Metadaten, wer wann gelesen hat. Technisch geht das. Ich habe es selbst gebaut, für Leute, die weniger höflich waren als Kholod.“
 
 „Aber?“, fragte Vera.
 
@@ -108,7 +108,7 @@ Solana Reyes kam in die Küche wie eine Kapitänin in einen Gerichtssaal, den si
 
 „Kein Gerichtssaal auf meinem Schiff“, sagte sie. „Aber eine Frage darf man stellen. Kholod will kaufen, O-12 will versiegeln, PanO will Bericht. Bevor irgendwer für euch entscheidet: Will einer von euch verkauft werden? Einzeln. Laut. Ohne Punkte.“
 
-Sie ging die Runde ab, Name für Name, und Lucia sah zu, wie vierzehn Menschen auf eine Frage antworteten, die keine Liste je gestellt hatte. Bruno: „Nein. Ich verliere lieber selbst.“ Nadia, den verbundenen Arm erhoben wie eine Stimme: „Nein.“ Ilya: „Der Herr hat mich nicht als Ware geschaffen. Glaube ich. Der Psalm sagt ungefähr das.“ Carmen: „Mein Knie vielleicht. Mich nicht.“ Rafael schwieg lange, sah Vera an und sagte: „Nein. Und das kostet mich am meisten, also schreibt es groß.“
+Sie ging die Runde ab, Name für Name, und Lucia sah zu, wie vierzehn Menschen auf eine Frage antworteten, die keine Liste je gestellt hatte. Bruno: „Nein. Ich verliere lieber selbst.“ Nadia, den verbundenen Arm erhoben wie eine Stimme: „Nein.“ Ilya: „Der Herr hat mich nicht als Ware geschaffen. Glaube ich. Der Psalm sagt ungefähr das.“ Carmen: „Mein Knie vielleicht. Mich nicht.“ Joaquín schwieg lange, sah Vera an und sagte: „Nein. Und das kostet mich am meisten, also schreibt es groß.“
 
 Tobias' Gruppe antwortete knapper, wie Bakunin antwortete: Pablo zu schnell, Inés zu trocken, Anselm gar nicht, nur mit einem Kopfschütteln, das mehr wog als Reden. Miriam und Céleste sagten Nein in zwei verschiedenen Tonarten und stritten danach sofort darüber, wessen Nein das ehrlichere gewesen war. Ruth war nicht im Raum; Ruth war oben, allein, und Solana nickte zur Decke hinauf, als hätte sie auch diese Antwort gehört.
 
@@ -242,7 +242,7 @@ Tobias nickte, und sein Nicken war kein Gehorsam, sondern eine zweite Unterschri
 
 ## 238
 
-Lucia gab den Zugriffsbefehl, wie sie Essen verteilte: Name für Name, niemand als Position. „Bruno, Schleusentür, aber ohne Waffe in der Hand, bis ich es sage. Nadia, Familien, du kennst ihre Namen, nicht ihre Akten. Ilya, oben, aber du schießt auf nichts, was atmet, ohne meinen Satz davor. Carmen, Tür zur Küche, dein Knie entscheidet mit, also setz dich, wenn es muss, und fluch, wenn es hilft. Rafael, Terminal. Vera, bei ihm, und diesmal sichtbar.“
+Lucia gab den Zugriffsbefehl, wie sie Essen verteilte: Name für Name, niemand als Position. „Bruno, Schleusentür, aber ohne Waffe in der Hand, bis ich es sage. Nadia, Familien, du kennst ihre Namen, nicht ihre Akten. Ilya, oben, aber du schießt auf nichts, was atmet, ohne meinen Satz davor. Carmen, Tür zur Küche, dein Knie entscheidet mit, also setz dich, wenn es muss, und fluch, wenn es hilft. Joaquín, Terminal. Vera, bei ihm, und diesmal sichtbar.“
 
 „Sichtbar ist nicht mein Fach“, sagte Vera.
 
@@ -256,7 +256,7 @@ Nina, elf, stand in der Küchentür und zählte laut mit, wen ihre Mutter wohin 
 
 ## 239
 
-Tobias evakuierte, wie er betete: mit Namen, Reihenfolge und einer Ruhe, die andere Leute wütend machte, weil sie selbst keine hatten. „Frau Alvarez, Zwillinge, Kapelle, dort ist es warm. Herr Okafor, Vogelkäfig mitnehmen, ja, der Vogel auch, er heißt wie?“
+Tobias evakuierte, wie er betete: mit Namen, Reihenfolge und einer Ruhe, die andere Leute wütend machte, weil sie selbst keine hatten. „Frau Medina, Zwillinge, Kapelle, dort ist es warm. Herr Okafor, Vogelkäfig mitnehmen, ja, der Vogel auch, er heißt wie?“
 
 „Er heißt Kapitän“, sagte der alte Mann beleidigt.
 
@@ -300,7 +300,7 @@ Miriam fand Tobias in der Kapelle, wo er nicht betete, sondern saß, was bei ihm
 
 Er sah seine Hände an, die Tasse, die er nicht getrunken hatte, die Befehle, die er nicht gegeben hatte. „Und wenn ich abbreche und Lucia dadurch verliert? Wenn ich nicht abbreche und Anselm schießt, wie er früher zu schnell geschossen hat?“
 
-„Dann trägst du es“, sagte Miriam. „Wie ich Pavel Orlovs Namen trage, wenn Anselm ihn ausspricht. Wie Nadia Funmis Nachricht trägt, ungehört. Wir tragen hier alle etwas, Tobias. Die Frage ist nur, ob wir es allein tragen oder am Tisch. Du hast mich einmal geliebt, weil ich dir das gesagt habe. Du hast mich verlassen, weil ich es weiter gesagt habe. Beides war ehrlich.“
+„Dann trägst du es“, sagte Miriam. „Wie ich Fjodor Lenkovs Namen trage, wenn Anselm ihn ausspricht. Wie Nadia Funmis Nachricht trägt, ungehört. Wir tragen hier alle etwas, Tobias. Die Frage ist nur, ob wir es allein tragen oder am Tisch. Du hast mich einmal geliebt, weil ich dir das gesagt habe. Du hast mich verlassen, weil ich es weiter gesagt habe. Beides war ehrlich.“
 
 Er lachte leise, ohne Freude und ohne Groll, und stand auf. „Dann an den Tisch“, sagte er. „Bevor ich hier noch eine Liturgie aus Zögern mache.“
 
@@ -310,7 +310,7 @@ Er lachte leise, ohne Freude und ohne Groll, und stand auf. „Dann an den Tisch
 
 Oben, über der Andockschleuse, lagen Ruth Kaminski und Ilya Sorokin nebeneinander wie zwei alte Sätze in einem Buch, das niemand mehr laut las. Ruth, die Älteste an Bord, allein in Gruppe drei, sah durchs Zielfernrohr und meldete keine Ziele. Sie meldete Menschen.
 
-„Juristin, Mappe, müde Augen. Jonas Reber, Hand an der Waffe, aber die Hand zittert, nicht der Finger. Piotr Lan, verbundene Hand, trägt sie wie eine Entschuldigung. Marek, weit weg von jedem Gewehr, und das ist neu bei ihm. Er sieht aus wie ein Mann, der seinen Warnschuss noch hört.“
+„Juristin, Mappe, müde Augen. Florian Reber, Hand an der Waffe, aber die Hand zittert, nicht der Finger. Piotr Lan, verbundene Hand, trägt sie wie eine Entschuldigung. Marek, weit weg von jedem Gewehr, und das ist neu bei ihm. Er sieht aus wie ein Mann, der seinen Warnschuss noch hört.“
 
 „Der Nadia gestreift hat“, sagte Ilya.
 
@@ -330,13 +330,13 @@ Tobias stand in Elenas Küche und sah zu, wie aus einem Datenkern ein Tisch wurd
 
 „Die Familien bekommen ihre Seiten“, sagte Elena. „Nicht Kopien von Kopien, nicht Auszüge mit Stempel. Ihre Seiten. Wer liest, liest. Wer weint, weint hier, wo es Suppe gibt. Wer entscheidet, entscheidet nicht allein in einer Kabine mit einem Comlog, auf dem Kholod lächelt.“
 
-„Und was Tunguska nützt und sonst niemandem“, fragte Rafael vom Terminal her, „löschen wir? Die Verkaufslisten, die Zugriffsvermerke, die Preise auf Kinder?“
+„Und was Tunguska nützt und sonst niemandem“, fragte Joaquín vom Terminal her, „löschen wir? Die Verkaufslisten, die Zugriffsvermerke, die Preise auf Kinder?“
 
 „Das entscheidet kein Hacker allein“, sagte Tobias. „Und kein Lieutenant allein. Und keine Köchin allein, Elena, auch wenn du es könntest.“
 
 „Könnte ich“, sagte Elena. „Tu ich aber nicht. Mario ist gegangen, damit keiner allein entscheidet. Das war sein einziger guter Befehl, und er steht in keinem Buch.“
 
-Draußen wartete das Audit. Drinnen warteten die Familien aus Sektion C, Frau Alvarez mit den Zwillingen, die Kholod schon gekauft hatte, als Beweis, dass er nicht bluffte. Tobias legte den Abbruch-Befehl gedanklich auf den Tisch, neben den Kern, und wählte, was zuerst geschehen sollte.
+Draußen wartete das Audit. Drinnen warteten die Familien aus Sektion C, Frau Medina mit den Zwillingen, die Kholod schon gekauft hatte, als Beweis, dass er nicht bluffte. Tobias legte den Abbruch-Befehl gedanklich auf den Tisch, neben den Kern, und wählte, was zuerst geschehen sollte.
 
 **[1]** Elena verteilt die Akten an die Familien, Küche als Kanzlei, Suppe als Siegel. [Herz/Beziehung +1, Vorschrift/Information +1] → 244
 
@@ -352,7 +352,7 @@ Draußen wartete das Audit. Drinnen warteten die Familien aus Sektion C, Frau Al
 
 Elena verteilte die Akten, wie sie Essen verteilte: ohne Rang, mit Namen, und wer nicht lesen konnte, dem las sie vor, langsam, ohne die Zahlen zu verschönern. Die Küche wurde eine Kanzlei, in der es nach Reis und Papier roch, und das Siegel auf jeder Seite war ein Suppenfleck, den niemand wegwischte, weil Elena gesagt hatte: „Fett auf Papier ist schlimm. Suppe auf eurer eigenen Seite ist ein Beweis, dass ihr hier wart und gegessen habt, während ihr sie gelesen habt. Das steht in keiner Akte von denen.“
 
-Frau Alvarez saß mit den Zwillingen am Rand, gekauft und beschämt, und hielt ihre Seite wie einen Brief, den sie nicht öffnen durfte. „Er hat bezahlt“, flüsterte sie. „Tunguska. Die Raten sind gestundet, die Akte versiegelt, und ich habe unterschrieben, dass ich nichts schulde. Jetzt schulde ich ihm Dank, und das ist schlimmer, oder? Sagt mir, dass es nicht schlimmer ist.“
+Frau Medina saß mit den Zwillingen am Rand, gekauft und beschämt, und hielt ihre Seite wie einen Brief, den sie nicht öffnen durfte. „Er hat bezahlt“, flüsterte sie. „Tunguska. Die Raten sind gestundet, die Akte versiegelt, und ich habe unterschrieben, dass ich nichts schulde. Jetzt schulde ich ihm Dank, und das ist schlimmer, oder? Sagt mir, dass es nicht schlimmer ist.“
 
 „Es ist schlimmer“, sagte Elena ehrlich und stellte ihr Suppe hin. „Und du isst trotzdem hier. Gekauft heißt nicht verbannt. Nicht in meiner Küche.“
 
@@ -378,11 +378,11 @@ Alba, zehn, malte Flügel auf Carmens Rüstung, wo sie saß, und Carmen fluchte 
 
 Anselm Vogt wartete im Korridor vor der Kapelle, in seiner Nische, die Mk12 gesenkt, die Hände sichtbar, wie er seit Tagen wartete: als Sin-Eater, dessen ganze Kunst darin bestand, den Schuss nicht zu tun, den seine Neurokinetik ihm anbot, bevor sein Gewissen ihn geprüft hatte. Tobias setzte sich neben ihn auf den Boden, was kein Lieutenant tut und ein Mensch manchmal muss.
 
-„Früher habe ich zu schnell geschossen“, sagte Anselm. „Pavel Orlov starb. Mila, seine Tochter, hatte die Hand an seinem Gürtel. Beide Namen, Tobias. Kholod hat mir angeboten, sie aus den Berichten zu löschen. Ruhe, im Gegenzug für Stellung und Zeitpunkt. Mario bot mir Warten an. Warten ist ehrlicher. Vergessen ist eine Lüge mit Stempel.“
+„Früher habe ich zu schnell geschossen“, sagte Anselm. „Fjodor Lenkov starb. Mila, seine Tochter, hatte die Hand an seinem Gürtel. Beide Namen, Tobias. Kholod hat mir angeboten, sie aus den Berichten zu löschen. Ruhe, im Gegenzug für Stellung und Zeitpunkt. Mario bot mir Warten an. Warten ist ehrlicher. Vergessen ist eine Lüge mit Stempel.“
 
 „Und heute?“, fragte Tobias.
 
-„Heute warte ich auf Menschen, nicht auf Ziele. Jonas Reber wird um die Ecke kommen, zu schnell, mit Angst in der Hand, wie schon einmal. Marek hat Nadia gestreift, weil ich einem Menschen Platz gemacht habe statt einem Ziel. Ich würde es wieder tun. Das ist mein Befehl an mich selbst, und er steht über deinem Abbruch und Lucias Zugriff, verstehst du? Wenn Lucia Schießen sagt und du Stopp sagst, warte ich dazwischen und entscheide als Mensch, nicht als Kabel.“
+„Heute warte ich auf Menschen, nicht auf Ziele. Florian Reber wird um die Ecke kommen, zu schnell, mit Angst in der Hand, wie schon einmal. Marek hat Nadia gestreift, weil ich einem Menschen Platz gemacht habe statt einem Ziel. Ich würde es wieder tun. Das ist mein Befehl an mich selbst, und er steht über deinem Abbruch und Lucias Zugriff, verstehst du? Wenn Lucia Schießen sagt und du Stopp sagst, warte ich dazwischen und entscheide als Mensch, nicht als Kabel.“
 
 Tobias legte ihm eine Hand auf die Schulter, ohne Gebet, nur Nähe. Der Korridor blieb still, der Alarm sank, und Anselm atmete wie ein Mann, der eine Stellung verlassen hatte, ohne aufzustehen.
 
@@ -418,7 +418,7 @@ Inés' Mutter saß in der Kapelle und vergaß Namen, wie sie es seit Monaten tat
 
 ## 249
 
-Lucia stand in der Messetür und hörte die Stiefel des Audit-Teams an der Andockschleuse, bevor sie sie sah. Juristin, Jonas Reber, Piotr Lan, Marek — vier Menschen mit Berechtigungen, die in Akt vier in dieses Schiff gekommen waren wie ein Verfahren mit Beinen, und die inzwischen Suppe gegessen, Namen geschrieben und einen Warnschuss zu bereuen hatten. Marek weit weg von jedem Gewehr. Piotr mit verbundener Hand. Jonas, der einen zurückgegebenen Knopf zwischen den Fingern drehte, als wäre er ein Beweis, dass man Dinge zurückgeben konnte.
+Lucia stand in der Messetür und hörte die Stiefel des Audit-Teams an der Andockschleuse, bevor sie sie sah. Juristin, Florian Reber, Piotr Lan, Marek — vier Menschen mit Berechtigungen, die in Akt vier in dieses Schiff gekommen waren wie ein Verfahren mit Beinen, und die inzwischen Suppe gegessen, Namen geschrieben und einen Warnschuss zu bereuen hatten. Marek weit weg von jedem Gewehr. Piotr mit verbundener Hand. Florian, der einen zurückgegebenen Knopf zwischen den Fingern drehte, als wäre er ein Beweis, dass man Dinge zurückgeben konnte.
 
 „Sie kommen nicht als Feinde“, sagte Tobias neben ihr. „Das macht es schwerer. Feinde kann man zählen. Gäste muss man füttern.“
 
@@ -432,7 +432,7 @@ Lucia sah ihre vierzehn an, verteilt über Messe und Küche und Korridor, und wu
 
 **[2]** Elena bringt Suppe ans Audit-Team — wer isst, schießt nicht sofort, sagt sie. [Herz/Beziehung +1, Alarmstufe −1] → 251
 
-**[3]** Rafael und Vera kopieren auf Papier, was Systeme löschen würden — und streiten über Nähe. → 252
+**[3]** Joaquín und Vera kopieren auf Papier, was Systeme löschen würden — und streiten über Nähe. → 252
 
 **[4]** Mara geht der Juristin entgegen, unbewaffnet, mit Namen statt Punkten — Tobias sieht es nur von außen. [Vorschrift/Information +1, Preis/Schulden +1] → 253
 
@@ -444,7 +444,7 @@ Lucia stellte sie auf, wie Mario sie auf die Liste gesetzt hatte, und doch ganz 
 
 „Vierzehn Menschen“, sagte Lucia, als die Juristin mit ihrer Mappe in die Messe trat. „Zwei Lieutenants. Eine Köchin, die entscheidet. Ein Kapitän, der kein Gerichtssaal ist. Und ein leerer Platz, der nicht Ihrer ist und nicht Kholods. Schreiben Sie das auf, bevor Sie *Team* schreiben. Ein Team kann man festhalten. Diese Leute müssen Sie füttern, verhören, zerstreuen und danach in den Spiegel sehen. Das ist der Unterschied, und er steht ab jetzt in Ihrem Bericht, ob Sie wollen oder nicht.“
 
-Der Alarm stieg, weil Sichtbarkeit immer Alarm ist: Jonas' Hand ging zur Waffe und blieb dort, zitternd, Piotr hielt die verbundene Hand um einen warmen Becher, Marek sah auf den Boden wie ein Mann, der seinen Schuss noch einmal hörte, den, der Nadia gestreift hatte, als Anselm einem Menschen Platz gemacht hatte.
+Der Alarm stieg, weil Sichtbarkeit immer Alarm ist: Florians Hand ging zur Waffe und blieb dort, zitternd, Piotr hielt die verbundene Hand um einen warmen Becher, Marek sah auf den Boden wie ein Mann, der seinen Schuss noch einmal hörte, den, der Nadia gestreift hatte, als Anselm einem Menschen Platz gemacht hatte.
 
 Die Juristin schrieb. Nicht Aktenzeichen. Namen. Lucia sah es an der Länge der Zeilen und an der Art, wie die Frau zwischendurch aufsah, um ein Gesicht zu dem Wort zu bekommen. Das war kein Sieg. Es war ein Anfang, der teuer werden konnte. Aber niemand in diesem Raum war Ware, solange alle standen und einander beim Namen kannten.
 
@@ -452,11 +452,11 @@ Die Juristin schrieb. Nicht Aktenzeichen. Namen. Lucia sah es an der Länge der 
 
 ## 251
 
-Elena trug den Topf in die Messe, als wäre es eine Standarte, und stellte Schalen vor das Audit-Team, vor Juristin, Jonas, Piotr und Marek, ohne zu fragen, ob Berechtigungen Suppe erlaubten.
+Elena trug den Topf in die Messe, als wäre es eine Standarte, und stellte Schalen vor das Audit-Team, vor Juristin, Florian, Piotr und Marek, ohne zu fragen, ob Berechtigungen Suppe erlaubten.
 
 „Essen“, sagte sie. „Wer isst, schießt nicht sofort. Wer isst, versiegelt auch nicht sofort. Das ist keine Bestechung, Frau Juristin, das ist ein Haushalt. In einem Haushalt setzt man sich, wenn die Köchin es sagt, und Sie sind hier zu Gast, ob Ihr Formular das vorsieht oder nicht.“
 
-Jonas aß zuerst, zu schnell, wie ein Mann, der seit Tagen von Berechtigungen lebte. Piotr hielt die Schale mit der verbundenen Hand und der gesunden und sah aus, als täte ihm die Wärme mehr weh als die Wunde. Marek saß weit weg von jedem Gewehr und aß langsam, mit gesenktem Kopf, und Nadia, den Arm in der Schlinge, sah ihn an und sagte: „Schmeckt es? Das ist die Küche, über der eure Wanze hing. Sandro Vey hat sie gesetzt, nicht wir. Merk dir den Unterschied, wenn du wieder zielst.“
+Florian aß zuerst, zu schnell, wie ein Mann, der seit Tagen von Berechtigungen lebte. Piotr hielt die Schale mit der verbundenen Hand und der gesunden und sah aus, als täte ihm die Wärme mehr weh als die Wunde. Marek saß weit weg von jedem Gewehr und aß langsam, mit gesenktem Kopf, und Nadia, den Arm in der Schlinge, sah ihn an und sagte: „Schmeckt es? Das ist die Küche, über der eure Wanze hing. Sandro Vey hat sie gesetzt, nicht wir. Merk dir den Unterschied, wenn du wieder zielst.“
 
 „Ich ziele nicht mehr hier“, sagte Marek leise.
 
@@ -468,9 +468,9 @@ Kholods Stimme kam über Funk, amüsiert, fast respektvoll: „Frau Quintana, Si
 
 ## 252
 
-Rafael und Vera kopierten auf Papier, was Systeme löschen würden: jede Familie ihre Seite, Funmis Zeile, Noas Zeile, Marios Schuld, die Verkaufslisten, die Zugriffsvermerke. Papier, weil Papier kein System war und kein System es fernlöschen konnte, weil ein Blatt in einer Schublade ehrlicher war als ein Server in Tunguska.
+Joaquín und Vera kopierten auf Papier, was Systeme löschen würden: jede Familie ihre Seite, Funmis Zeile, Noas Zeile, Marios Schuld, die Verkaufslisten, die Zugriffsvermerke. Papier, weil Papier kein System war und kein System es fernlöschen konnte, weil ein Blatt in einer Schublade ehrlicher war als ein Server in Tunguska.
 
-„Du stehst zu nah“, sagte Rafael, ohne aufzusehen.
+„Du stehst zu nah“, sagte Joaquín, ohne aufzusehen.
 
 „Ich stehe, wo ich die Seiten sehen kann“, sagte Vera. „Wenn du Nähe nicht aushältst, sag es. Aber sag es als Mensch, nicht als Hacker, der sich hinter einem Terminal versteckt, sobald eine Frau ihn ansieht.“
 
@@ -478,7 +478,7 @@ Er lachte, erschrocken und dankbar zugleich, und seine Hände blieben ruhig übe
 
 ```wurf
 Frage: Werden die Papierkopien vollständig?
-Wer: Rafael
+Wer: Joaquín
 Zahl: 13
 Geschafft: Jede Familie bekommt ihre Seite.
 Nicht geschafft: Eine Seite fehlt, und ihr verliert Zeit.
@@ -522,13 +522,13 @@ Tobias stand in der Messe, zwischen Audit-Team und Familien, zwischen Kholods St
 
 „Bevor irgendwer löscht, verkauft oder versiegelt“, sagte Tobias, „sprechen wir aus, wer hier ist. Nicht die Punkte. Nicht die SWC. Die Namen. Wer sie gehört hat, kann danach immer noch unterschreiben, was er will. Aber er unterschreibt es über Menschen, nicht über eine Liste.“
 
-Die Juristin hob den Stift. Jonas sah zu Pablo, der Sibila trug, statt Held zu spielen. Piotr hielt den warmen Becher. Marek sah auf seine leeren Hände. Kholod schwieg über Funk, und sein Schweigen war teurer als seine Angebote, weil es zeigte, dass auch er zuhörte.
+Die Juristin hob den Stift. Florian sah zu Pablo, der Sibila trug, statt Held zu spielen. Piotr hielt den warmen Becher. Marek sah auf seine leeren Hände. Kholod schwieg über Funk, und sein Schweigen war teurer als seine Angebote, weil es zeigte, dass auch er zuhörte.
 
 Lucia trat neben Tobias, nicht hinter ihn, und Elena stellte den leeren Teller auf den Tisch, an Marios Platz, als wäre das ein Satz, den man nicht übersetzen musste. Sechzehn Namen, Noa daneben. Tobias atmete ein und wählte, wie sie ausgesprochen werden sollten: laut vor allen, in der Löschung, an der Tür, im Korridor oder bei den Kindern, die keine Punkte brachten und darum alles bedeuteten.
 
 **[1]** Tobias und Lucia sprechen alle sechzehn Namen aus, vor Audit, Funk und Akte — Namen vor Verfahren. [Herz/Beziehung +2, Gedenkliste: sechzehn Namen, Noa daneben] → 256
 
-**[2]** Rafael und Vera löschen, was nur Tunguska nützt, und lassen, was den Familien gehört. [Befehl beide +1, Alarmstufe +1, Vorschrift/Information +1] → 257
+**[2]** Joaquín und Vera löschen, was nur Tunguska nützt, und lassen, was den Familien gehört. [Befehl beide +1, Alarmstufe +1, Vorschrift/Information +1] → 257
 
 **[3]** Carmen hält die Tür, Bruno deckt sie, Nadia spricht zu den Familien — Körper vor Akten. [Herz/Beziehung +1, Alarmstufe +1] → 258
 
@@ -540,7 +540,7 @@ Lucia trat neben Tobias, nicht hinter ihn, und Elena stellte den leeren Teller a
 
 Sie sprachen sie aus, abwechselnd, Lucia und Tobias, wie sie Befehle gaben und wie sie stritten: ohne sich zu unterbrechen, zum ersten Mal seit Tagen.
 
-„Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz. Rafael Ibáñez.“
+„Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz. Joaquín Ibáñez.“
 
 „Tobias Rehn. Pablo Reyes. Inés Duarte. Vera Antonova. Anselm Vogt. Céleste Arnaud. Miriam Kade.“
 
@@ -556,7 +556,7 @@ Lucia sah Tobias an und wusste: Ab jetzt konnte niemand mehr behaupten, er habe 
 
 ## 257
 
-Rafael löschte, wie er kopiert hatte: in Schichten, ehrlich, mit Vera an seiner Seite, die diesmal nicht zu nah stand und nicht zu fern, sondern genau dort, wo sie die Seiten sehen konnte. Was nur Tunguska nützte, ging: die Verkaufslisten, die Preise auf Kinder, die Zugriffsvermerke, die Vermerke *gelöscht auf Wunsch des Schuldners*, die Grabsteine mit Quittung. Was den Familien gehörte, blieb, auf Papier in ihren Händen und als Zeile, die sie selbst lesen konnten.
+Joaquín löschte, wie er kopiert hatte: in Schichten, ehrlich, mit Vera an seiner Seite, die diesmal nicht zu nah stand und nicht zu fern, sondern genau dort, wo sie die Seiten sehen konnte. Was nur Tunguska nützte, ging: die Verkaufslisten, die Preise auf Kinder, die Zugriffsvermerke, die Vermerke *gelöscht auf Wunsch des Schuldners*, die Grabsteine mit Quittung. Was den Familien gehörte, blieb, auf Papier in ihren Händen und als Zeile, die sie selbst lesen konnten.
 
 „Das ist Beweismittelvernichtung“, sagte die Juristin, aber sie sagte es leise, wie eine Frau, die einen Satz auswendig kennt und ihn zum ersten Mal prüft, bevor sie ihn benutzt.
 
@@ -564,7 +564,7 @@ Rafael löschte, wie er kopiert hatte: in Schichten, ehrlich, mit Vera an seiner
 
 Der Alarm stieg, weil Systeme schrien, wenn man ihnen Ware nahm, und Kholods Stimme wurde zum ersten Mal an diesem Tag unhöflich, nur einen halben Ton, aber alle hörten es. „Herr Ibáñez, Ihre Zinsen —“
 
-„Enden oder nicht“, sagte Rafael und löschte weiter, Hände ruhig, Schulden sichtbar. „Ich schlafe lieber mit Zinsen als mit einem Grabstein über Noas Zeile. Vera, sag ihm, dass das ein Grund ist, aber nicht der einzige.“
+„Enden oder nicht“, sagte Joaquín und löschte weiter, Hände ruhig, Schulden sichtbar. „Ich schlafe lieber mit Zinsen als mit einem Grabstein über Noas Zeile. Vera, sag ihm, dass das ein Grund ist, aber nicht der einzige.“
 
 „Er hat es gehört“, sagte Vera. „Alle haben es gehört. Das ist der Unterschied zwischen Löschen und Verschwinden.“
 
@@ -572,7 +572,7 @@ Der Alarm stieg, weil Systeme schrien, wenn man ihnen Ware nahm, und Kholods Sti
 
 ## 258
 
-Carmen hielt die Tür zur Messe mit ihrem Körper, das Knie ein Verräter mit Dienstgrad, und Bruno Salas stand halb vor ihr, halb vor dem Korridor, ohne Waffe in der Hand, wie ein Mann, der gelernt hatte, dass Decken nicht Schießen bedeutet. Nadia, den verbundenen Arm erhoben, sprach zu den Familien aus Sektion C, die sich hinter der Tür drängten, Frau Alvarez mit den Zwillingen zuvorderst, gekauft und beschämt und trotzdem hier.
+Carmen hielt die Tür zur Messe mit ihrem Körper, das Knie ein Verräter mit Dienstgrad, und Bruno Salas stand halb vor ihr, halb vor dem Korridor, ohne Waffe in der Hand, wie ein Mann, der gelernt hatte, dass Decken nicht Schießen bedeutet. Nadia, den verbundenen Arm erhoben, sprach zu den Familien aus Sektion C, die sich hinter der Tür drängten, Frau Medina mit den Zwillingen zuvorderst, gekauft und beschämt und trotzdem hier.
 
 „Ihr habt eure Seiten gelesen“, sagte Nadia. „Jetzt bleibt ihr sitzen, esst und lasst euch nicht einzeln in Kabinen rufen, wo Kholod lächelt oder ein Formular wartet. Einzeln verkauft man sich billiger. Zusammen sind wir ein Haushalt, und einen Haushalt kann man nicht versiegeln, ohne dass es jemand riecht — nach Suppe, nach Papier, nach Menschen.“
 
@@ -600,7 +600,7 @@ In der Kapelle saß Inés' Mutter und vergaß Namen und erkannte ihre Tochter an
 
 In der Kapelle stritten Miriam und Céleste noch immer, oder sie beteten schon, und von außen war der Unterschied nicht zu sehen, was beide als Kompliment genommen hätten. Anselms Nische war leer, sein Warten hatte sich in den Korridor verlagert, und die beiden Reverendinnen saßen auf derselben Bank, Rivalinnen und Freundinnen, und trugen die Seele der Liste zwischen sich wie eine Schale, die keiner allein halten konnte.
 
-„Wenn wir versiegeln“, sagte Céleste, „schützt das Verfahren Noa und frisst Nadia. Funmis Nachricht wird Beweismittel, ungehört. Frau Alvarez bleibt gekauft, mit Stempel. Das ist Vorschrift, und sie hat einen Preis, den ich nicht schönbeten werde.“
+„Wenn wir versiegeln“, sagte Céleste, „schützt das Verfahren Noa und frisst Nadia. Funmis Nachricht wird Beweismittel, ungehört. Frau Medina bleibt gekauft, mit Stempel. Das ist Vorschrift, und sie hat einen Preis, den ich nicht schönbeten werde.“
 
 „Wenn wir verkaufen“, sagte Miriam, „löscht Kholod die Schulden und versiegelt die Seelen. Nadia könnte Funmi hören und wird es nicht tun, weil sie den Preis kennt. Noa verschwindet aus den Registern, solange Suchen sich nicht lohnt. Das ist Preis, und er hält Wort, das Schlimmste daran.“
 
@@ -620,7 +620,7 @@ Lucia stand in der Messe und zählte, was noch stand: vierzehn Menschen, sechzeh
 
 Elena stellte den leeren Teller in die Mitte. „Essen ist auch ein Befehl“, sagte sie. „Der älteste an Bord. Mario hat ihn mir hinterlassen, zusammen mit einem Becher und einer Schuld, die ich nicht weitergebe.“
 
-Lucia sah ihre Leute an: Nadia mit dem verbundenen Arm, Carmen mit dem Knie, Rafael mit den Zinsen, Vera mit den Knöpfen, Anselm mit dem Warten, Ruth oben allein, Bruno, der als Bruno stand. Was ein Team in Menschen kostete, stand in keinem Kern. Es stand in diesem Raum und atmete und hatte Hunger und Angst und Namen.
+Lucia sah ihre Leute an: Nadia mit dem verbundenen Arm, Carmen mit dem Knie, Joaquín mit den Zinsen, Vera mit den Knöpfen, Anselm mit dem Warten, Ruth oben allein, Bruno, der als Bruno stand. Was ein Team in Menschen kostete, stand in keinem Kern. Es stand in diesem Raum und atmete und hatte Hunger und Angst und Namen.
 
 **[1]** Lucia zählt den Zustand ehrlich mit Tobias: Alarm, Zeit, Verletzungen, Ruf, Schuld, Beziehungen. [Vorschrift/Information +1, Herz/Beziehung +1] → 262
 
@@ -662,11 +662,11 @@ Elena stellte einen vierten Teller hin, ohne zu fragen, für wen. Manche Plätze
 
 ## 264
 
-Der Korridor zur Kapelle war der Engpass aller Wahrheiten, und Anselm Vogt wartete darin, offen, die Mk12 gesenkt, die Hände sichtbar, wie er seit Tagen wartete. Tobias hielt den Abbruch in der Tasche wie einen Stein. Lucia hielt das Team in der Messe wie einen Tisch. Und Jonas Reber kam um die Ecke, zu schnell, die Waffe wieder in der Hand, weil ein Befehl in seinem Ohr schrie und Angst in seinem Körper, wie schon einmal, als Anselm ihn beim Namen genannt und er gelebt hatte.
+Der Korridor zur Kapelle war der Engpass aller Wahrheiten, und Anselm Vogt wartete darin, offen, die Mk12 gesenkt, die Hände sichtbar, wie er seit Tagen wartete. Tobias hielt den Abbruch in der Tasche wie einen Stein. Lucia hielt das Team in der Messe wie einen Tisch. Und Florian Reber kam um die Ecke, zu schnell, die Waffe wieder in der Hand, weil ein Befehl in seinem Ohr schrie und Angst in seinem Körper, wie schon einmal, als Anselm ihn beim Namen genannt und er gelebt hatte.
 
-Bruno Salas kam von der anderen Seite, ohne Waffe in der Hand, und stellte sich halb vor Pablo, der Sibila trug, halb vor Jonas, als könnte ein Körper zwei Richtungen zugleich decken. „Jonas“, sagte Bruno. „Deine Tochter. Meine Nina. Kein Korridor ist das wert.“
+Bruno Salas kam von der anderen Seite, ohne Waffe in der Hand, und stellte sich halb vor Pablo, der Sibila trug, halb vor Florian, als könnte ein Körper zwei Richtungen zugleich decken. „Florian“, sagte Bruno. „Deine Tochter. Meine Nina. Kein Korridor ist das wert.“
 
-Anselm sprach keinen Befehl. Er sprach einen Namen. „Jonas Reber. Ich habe früher zu schnell geschossen. Pavel Orlov starb, Mila hatte die Hand an seinem Gürtel. Ich sehe beides, den Mann mit der Waffe und das Kind daneben. Sieh du auch beides, dann sinkt deine Hand von allein.“
+Anselm sprach keinen Befehl. Er sprach einen Namen. „Florian Reber. Ich habe früher zu schnell geschossen. Fjodor Lenkov starb, Mila hatte die Hand an seinem Gürtel. Ich sehe beides, den Mann mit der Waffe und das Kind daneben. Sieh du auch beides, dann sinkt deine Hand von allein.“
 
 Jetzt entschied sich, ob die Waffe sank oder ob der Schuss fiel, zu schnell, aus Angst, und Bruno und Anselm mit Wunden zu Boden gingen, die Miriam später nähen musste. Niemand würde in diesem Korridor sterben. Aber was hier geschah, würde in der Ausgangsstufe Befehl weiterleben, mit Namen und Zeugen.
 
@@ -689,7 +689,7 @@ Ruth Kaminski kam von oben herunter, langsam, die Treppe wie eine Stellung, die 
 
 „Bericht“, sagte Lucia leise, weil Ruths Sehen immer Bericht gewesen war.
 
-„Juristin schreibt Namen. Jonas isst und sieht Pablo an, der ein Kind trägt statt Held zu spielen. Piotr hält den Becher mit beiden Händen. Marek sitzt weit weg von jedem Gewehr und bereut lautlos, was bei ihm laut ist. Kholod wartet über Funk und wird unhöflich, wenn man ihn warten lässt. Claire hat Namen geschickt. PanO schweigt. ALEPH wartet.“ Ruth legte den Löffel ab. „Und wir, Lucia? Wir sitzen an einem Tisch. Das ist die Lageänderung, die in keinem Protokoll steht. Mario hat mich allein gesetzt, damit einer hinsieht. Ich habe hingesehen. Es sind Menschen. Alle. Auch die mit Berechtigungen.“
+„Juristin schreibt Namen. Florian isst und sieht Pablo an, der ein Kind trägt statt Held zu spielen. Piotr hält den Becher mit beiden Händen. Marek sitzt weit weg von jedem Gewehr und bereut lautlos, was bei ihm laut ist. Kholod wartet über Funk und wird unhöflich, wenn man ihn warten lässt. Claire hat Namen geschickt. PanO schweigt. ALEPH wartet.“ Ruth legte den Löffel ab. „Und wir, Lucia? Wir sitzen an einem Tisch. Das ist die Lageänderung, die in keinem Protokoll steht. Mario hat mich allein gesetzt, damit einer hinsieht. Ich habe hingesehen. Es sind Menschen. Alle. Auch die mit Berechtigungen.“
 
 Elena füllte ihre Schale nach, ohne zu fragen. Ruth aß und blieb sitzen, und das war ihr Befehl an sich selbst, der letzte des Tages.
 
@@ -717,7 +717,7 @@ Elena stellte das Comlog neben den leeren Teller und kochte weiter. Manche Antwo
 
 Tobias stand am Abend in der Küche, wo der Kern noch immer offen lag und kleiner geworden war, je mehr Seiten in Händen lagen, und er wusste, dass jetzt die letzte Entscheidung kam, die keine Liste treffen konnte. Lucia zählte Namen, er zählte Befehle, Elena zählte Menschen am Tisch — sechzehn, Noa daneben — und alle drei Zählungen waren ehrlich und keine ausreichte allein. Mario hatte zwei Lieutenants eingesetzt, weil er keinem allein traute oder beiden traute, und Elena hatte die Liste geschickt, weil sie wollte, dass jemand die vierzehn als Menschen las, bevor Tunguska sie als Ware las. Jetzt lasen alle. Jetzt musste jemand entscheiden, was aus dem Lesen wurde.
 
-„Letzte Befehle“, sagte Lucia. „Zwei Unterschriften unter einem Befehl, wie in Akt vier, als wir den Kern geöffnet haben, Hand an Hand am Schloss, Rafael am Terminal, Denis mit Papier daneben. Diesmal ohne Schloss. Nur wir.“
+„Letzte Befehle“, sagte Lucia. „Zwei Unterschriften unter einem Befehl, wie in Akt vier, als wir den Kern geöffnet haben, Hand an Hand am Schloss, Joaquín am Terminal, Denis mit Papier daneben. Diesmal ohne Schloss. Nur wir.“
 
 „Und Elena entscheidet mit“, sagte Tobias. „In der Küche, nicht in der Messe. Das war von Anfang an der Punkt, den alle übersehen haben, weil sie keinen Rang hat. Mario war die fünfzehnte Person. Elena ist die sechzehnte. Die Liste war nie vollständig, und das war ihr Geheimnis und ihre Rettung.“
 
@@ -727,7 +727,7 @@ Elena stellte den Topf vom Herd. „Dann entscheidet“, sagte sie. „Aber ents
 
 **[2]** Nadia entscheidet über Funmis Nachricht: heute nicht hören, aber auch nicht versiegeln lassen. [Herz/Beziehung +1, Preis/Schulden +1] → 269
 
-**[3]** Rafael und Vera bleiben in der Nähe, Schulden und Knöpfe auf dem Tisch. [Herz/Beziehung +1, Preis/Schulden +1] → 270
+**[3]** Joaquín und Vera bleiben in der Nähe, Schulden und Knöpfe auf dem Tisch. [Herz/Beziehung +1, Preis/Schulden +1] → 270
 
 **[4]** Elena entscheidet, was mit der Liste geschieht, und sagt es laut vor allen. [Herz/Beziehung +1, Gedenkliste: sechzehn Namen, Noa daneben] → 271
 
@@ -765,11 +765,11 @@ Sie lachte dann, zu laut, wie immer, und schämte sich nicht, und der Raum lacht
 
 ## 270
 
-Rafael und Vera saßen am Terminal, das jetzt dunkel war, und zwischen ihnen lagen seine Schulden, ausgedruckt auf Papier, und ihre Knöpfe, fremde Knöpfe von Uniformen, die sie nie gesehen hatte, gesammelt wie Ausreden und jetzt ausgelegt wie eine Beichte.
+Joaquín und Vera saßen am Terminal, das jetzt dunkel war, und zwischen ihnen lagen seine Schulden, ausgedruckt auf Papier, und ihre Knöpfe, fremde Knöpfe von Uniformen, die sie nie gesehen hatte, gesammelt wie Ausreden und jetzt ausgelegt wie eine Beichte.
 
-„Tunguska löscht alles“, sagte Rafael. „Zinsen, Vermerke, die Spur, dass ich je gerechnet habe, um zu schlafen. Ich müsste nur unterschreiben, dass die Liste Ware war. Sag mir, dass das kein Grund ist.“
+„Tunguska löscht alles“, sagte Joaquín. „Zinsen, Vermerke, die Spur, dass ich je gerechnet habe, um zu schlafen. Ich müsste nur unterschreiben, dass die Liste Ware war. Sag mir, dass das kein Grund ist.“
 
-„Es ist ein Grund“, sagte Vera, wie am Morgen. „Es ist nur nicht der einzige. Ich habe Angst vor Nähe, Rafael. Das weißt du. Ich sammle Knöpfe, weil Knöpfe nicht bleiben müssen. Menschen schon, wenn man sie lässt. Ich bleibe in der Nähe, so gut ich kann, auch wenn deine Zinsen bleiben und Tunguska dich beobachtet und wir in einer Küche sitzen, in der Elena entscheidet und Lucia Namen zählt.“
+„Es ist ein Grund“, sagte Vera, wie am Morgen. „Es ist nur nicht der einzige. Ich habe Angst vor Nähe, Joaquín. Das weißt du. Ich sammle Knöpfe, weil Knöpfe nicht bleiben müssen. Menschen schon, wenn man sie lässt. Ich bleibe in der Nähe, so gut ich kann, auch wenn deine Zinsen bleiben und Tunguska dich beobachtet und wir in einer Küche sitzen, in der Elena entscheidet und Lucia Namen zählt.“
 
 Er schob die Schuldenrechnung weg, nicht in den Müll, sondern unter einen Knopf, als Siegel, das kein Amt ausgestellt hatte. „Dann bleiben die Zinsen“, sagte er. „Und ich schlafe schlecht und ehrlich. Mario hat mich bezahlt, damit ich nicht aus Dankbarkeit bleibe. Ich bleibe aus einem anderen Grund, und der steht in keiner Akte.“
 
@@ -805,7 +805,7 @@ Die Schleuse schloss sich, das Schiff atmete, und die vierzehn blieben mit ihren
 
 ## 273
 
-Lucia stand zum letzten Mal an diesem Tag in Elenas Küche und zählte Stühle, weil Stühle nicht zurückzählten, und kam auf sechzehn Plätze und einen daneben, wo Noa kleine Nudeln aß und nichts davon wusste, bis er alt genug sein würde zu fragen. Der Kern lag offen und kleiner geworden auf dem Tisch, die Familien hatten ihre Seiten, die Kopien lagen auf Papier, vollständig oder lückenhaft, je nachdem, was der Würfel an Rafaels Terminal entschieden hatte. Das Audit-Team saß in der Messe und schrieb Namen statt Nummern. Kholod wartete über Funk mit einem Preis, der Wort hielt. Claire wartete mit einer Frist und Namen, die sie geschickt hatte. PanO schwieg laut. ALEPH wartete.
+Lucia stand zum letzten Mal an diesem Tag in Elenas Küche und zählte Stühle, weil Stühle nicht zurückzählten, und kam auf sechzehn Plätze und einen daneben, wo Noa kleine Nudeln aß und nichts davon wusste, bis er alt genug sein würde zu fragen. Der Kern lag offen und kleiner geworden auf dem Tisch, die Familien hatten ihre Seiten, die Kopien lagen auf Papier, vollständig oder lückenhaft, je nachdem, was der Würfel an Joaquíns Terminal entschieden hatte. Das Audit-Team saß in der Messe und schrieb Namen statt Nummern. Kholod wartete über Funk mit einem Preis, der Wort hielt. Claire wartete mit einer Frist und Namen, die sie geschickt hatte. PanO schwieg laut. ALEPH wartete.
 
 „Was ein Team in Menschen kostet“, sagte Lucia zu Tobias, der neben ihr stand, an keinem Ende eines Tisches mehr, sondern daneben. „293 Punkte, 6,5 SWC, zwei Lieutenants, eine Moderatorin allein, die jetzt am Tisch sitzt. Sieben Punkte fehlen, und die fünfzehnte Person ist gegangen, und die sechzehnte kocht. Das ist die Rechnung, die in keinem Kern steht.“
 
@@ -819,7 +819,7 @@ Elena stellte den leeren Teller in die Mitte und Marios gewaschenen Becher daneb
 
 **[3]** Nadia trägt Funmis Nachricht an den Tisch und entscheidet selbst, wann sie sie hört. [Herz/Beziehung +1, Preis/Schulden +1] → 276
 
-**[4]** Rafael und Vera sichern die letzten Papierkopien bei den Familien, Knopf als Siegel. [Vorschrift/Information +1, Herz/Beziehung +1] → 277
+**[4]** Joaquín und Vera sichern die letzten Papierkopien bei den Familien, Knopf als Siegel. [Vorschrift/Information +1, Herz/Beziehung +1] → 277
 
 **[5]** Ruth bleibt am Tisch sitzen und meldet, was sie sieht: Menschen statt Ziele, bis zuletzt. [Herz/Beziehung +1, Alarmstufe −1] → 278
 
@@ -841,11 +841,11 @@ Nina kam herein, zählte die Leute in der Küche laut durch und kam auf mehr, al
 
 Sie sprachen sie aus, Lucia und Tobias, gemeinsam, ein letzter Befehl von beiden Lieutenants, wie sie den Kern geöffnet hatten, Hand an Hand am Schloss, nur dass diesmal kein Schloss da war, sondern ein Tisch, eine Küche und sechzehn Namen, die in keinem System allein standen.
 
-„Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz. Rafael Ibáñez. Tobias Rehn. Pablo Reyes. Inés Duarte. Vera Antonova. Anselm Vogt. Céleste Arnaud. Miriam Kade. Ruth Kaminski. Mario Quintana. Elena Quintana.“
+„Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz. Joaquín Ibáñez. Tobias Rehn. Pablo Reyes. Inés Duarte. Vera Antonova. Anselm Vogt. Céleste Arnaud. Miriam Kade. Ruth Kaminski. Mario Quintana. Elena Quintana.“
 
 „Und Noa“, sagte Elena. „Daneben. Kein Punkt. Ein Kind, das kleine Nudeln isst und später fragen wird.“
 
-Die Juristin schrieb mit, Jonas hörte zu, Piotr hielt den Becher, Marek sah auf seine leeren Hände. Kholod schwieg über Funk, Claire schwieg in Schrift, PanO schwieg laut, ALEPH wartete. Frau Alvarez hielt ihre Zwillinge und ihre Seite und weinte, gekauft und beschämt und trotzdem hier, ein Name, den die Küche nicht zurückholen konnte und dem Elena trotzdem Suppe hinstellte, jedes Mal.
+Die Juristin schrieb mit, Florian hörte zu, Piotr hielt den Becher, Marek sah auf seine leeren Hände. Kholod schwieg über Funk, Claire schwieg in Schrift, PanO schwieg laut, ALEPH wartete. Frau Medina hielt ihre Zwillinge und ihre Seite und weinte, gekauft und beschämt und trotzdem hier, ein Name, den die Küche nicht zurückholen konnte und dem Elena trotzdem Suppe hinstellte, jedes Mal.
 
 „Das ist die Gedenkliste“, sagte Tobias. „Vollständig. Wer jetzt unterschreibt, unterschreibt über Menschen. Wer löscht, löscht Zeilen, keine Namen. Wer verkauft, verkauft Gesichter, die er gesehen hat. Wer versiegelt, versiegelt Stimmen, die er gehört hat. Das ist der Preis jeder Stufe, und er steht ab jetzt in jedem Bericht, auch in denen, die andere schreiben.“
 
@@ -867,13 +867,13 @@ Sie nahm das Comlog wieder an sich und lachte, zu laut, und der Raum lachte mit.
 
 ## 277
 
-Rafael und Vera gingen von Familie zu Familie und sicherten die letzten Papierkopien, Blatt für Blatt, Name für Name, und Vera legte auf jeden Stapel einen fremden Knopf, wie ein Siegel, das kein Amt ausgestellt hatte und das trotzdem galt, weil die Hände, die es legten, an Bord bekannt waren.
+Joaquín und Vera gingen von Familie zu Familie und sicherten die letzten Papierkopien, Blatt für Blatt, Name für Name, und Vera legte auf jeden Stapel einen fremden Knopf, wie ein Siegel, das kein Amt ausgestellt hatte und das trotzdem galt, weil die Hände, die es legten, an Bord bekannt waren.
 
-„Vollständig oder lückenhaft“, sagte Rafael, „es gehört jetzt euch. Kein System löscht es fern, kein Vermerk sagt, ihr hättet es weghaben wollen. Wenn Tunguska sucht, findet es Papier in Schubladen und Menschen, die gelesen haben. Wenn O-12 sucht, findet es Zeugen. Das ist keine Sicherheit. Es ist nur ehrlicher als ein Server.“
+„Vollständig oder lückenhaft“, sagte Joaquín, „es gehört jetzt euch. Kein System löscht es fern, kein Vermerk sagt, ihr hättet es weghaben wollen. Wenn Tunguska sucht, findet es Papier in Schubladen und Menschen, die gelesen haben. Wenn O-12 sucht, findet es Zeugen. Das ist keine Sicherheit. Es ist nur ehrlicher als ein Server.“
 
 „Und deine Zinsen?“, fragte eine Frau aus Sektion C, deren Seite zwei Schulden trug und einen Cube.
 
-„Bleiben“, sagte Rafael und sah Vera an, die in der Nähe blieb, so gut sie konnte. „Ich schlafe schlecht und ehrlich. Mario hat mich bezahlt, damit ich nicht aus Dankbarkeit bleibe. Ich bleibe, weil hier Menschen Namen haben und Knöpfe Siegel sind und Elena Suppe kocht, wenn die Welt versiegelt werden soll.“
+„Bleiben“, sagte Joaquín und sah Vera an, die in der Nähe blieb, so gut sie konnte. „Ich schlafe schlecht und ehrlich. Mario hat mich bezahlt, damit ich nicht aus Dankbarkeit bleibe. Ich bleibe, weil hier Menschen Namen haben und Knöpfe Siegel sind und Elena Suppe kocht, wenn die Welt versiegelt werden soll.“
 
 Carmen hielt die Tür, das Knie durchgedrückt, und fluchte liebevoll, als Alba Flügel auf den letzten Stapel malte. Körper vor Akten, Papier vor Systemen, Namen vor Punkten — das war die ganze Taktik eines Haushalts, der sich nicht verkaufen ließ, ohne dass es jemand sah, roch und aufschrieb.
 
@@ -883,7 +883,7 @@ Carmen hielt die Tür, das Knie durchgedrückt, und fluchte liebevoll, als Alba 
 
 Ruth Kaminski blieb am Tisch sitzen, obwohl ihre Stellung oben leer war und die Schleuse unbeobachtet, und meldete, was sie sah, wie sie immer gemeldet hatte, nur ohne Zielfernrohr und ohne Alleinsein.
 
-„Juristin schreibt Namen statt Nummern. Jonas isst und sieht Pablo an, der ein Kind getragen hat statt Held zu spielen. Piotr hält den Becher mit beiden Händen, die verbundene tut weh und hält trotzdem. Marek sitzt weit weg von jedem Gewehr und bereut lautlos, was bei ihm laut ist. Frau Alvarez hält ihre Zwillinge und ihre Seite. Nadia lacht zu laut und schämt sich nicht. Carmen flucht liebevoll, Alba malt Flügel. Rafael und Vera bleiben in der Nähe. Miriam und Céleste streiten und beten auf derselben Bank. Inés sitzt bei ihrer Mutter, keine Lieder. Anselm wartet, damit andere leben. Elena kocht. Lucia zählt Namen. Tobias zählt Befehle. Und ich sitze hier.“
+„Juristin schreibt Namen statt Nummern. Florian isst und sieht Pablo an, der ein Kind getragen hat statt Held zu spielen. Piotr hält den Becher mit beiden Händen, die verbundene tut weh und hält trotzdem. Marek sitzt weit weg von jedem Gewehr und bereut lautlos, was bei ihm laut ist. Frau Medina hält ihre Zwillinge und ihre Seite. Nadia lacht zu laut und schämt sich nicht. Carmen flucht liebevoll, Alba malt Flügel. Joaquín und Vera bleiben in der Nähe. Miriam und Céleste streiten und beten auf derselben Bank. Inés sitzt bei ihrer Mutter, keine Lieder. Anselm wartet, damit andere leben. Elena kocht. Lucia zählt Namen. Tobias zählt Befehle. Und ich sitze hier.“
 
 „Alarm?“, fragte Lucia.
 
@@ -908,13 +908,13 @@ Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zä
 
 **Schwellen:** **Namen** ab 6 Herz/Beziehung und vollständiger Gedenkliste. **Befehl** ab 4 Befehl und (Alarm 2 oder 3 oder mindestens eine Verletzung oder dem misslungenen Wurf in §264). **Preis** ab 3 Preis/Schulden und weniger Herz/Beziehung als Preis/Schulden + 3. **Vorschrift** ab 4 Vorschrift/Information und Alarm 1. Erreichst du mehrere Schwellen, gilt die mit dem höheren Preis in dieser Reihenfolge: Befehl vor Preis vor Namen vor Vorschrift. Erreichst du keine, gilt die Stufe mit den meisten Marken; bei Gleichstand dieselbe Reihenfolge. Keine Stufe ist ein Sieg ohne Rechnung.
 
-**Namen** heißt: Die Liste wird verbrannt, in Elenas Küche, über dem Herd, wo Noa kleine Nudeln isst und nichts davon weiß, bis er alt genug ist zu fragen. Sechzehn Namen werden als Menschen gelesen, kein Punkt, keine Ware. Die Akten gehen in die Hände, die sie betreffen; Yara entscheidet später mit Noa, Nadia behält Funmis ungehörte Nachricht und entscheidet selbst, wann sie sie hört, Rafael bleibt beobachtet und ehrlich, Vera bleibt in der Nähe, so gut sie kann. Nur Frau Alvarez bleibt Kholods Kauf — ein Name, den die Küche nicht zurückholen konnte, und Elena stellt ihr trotzdem Suppe hin, jedes Mal. Das Schiff schuldet weiter, Tunguska wartet, O-12 archiviert den Zweifel. Aber am Tisch sitzen Menschen, die einander beim Namen kennen, und Elena entscheidet mit.
+**Namen** heißt: Die Liste wird verbrannt, in Elenas Küche, über dem Herd, wo Noa kleine Nudeln isst und nichts davon weiß, bis er alt genug ist zu fragen. Sechzehn Namen werden als Menschen gelesen, kein Punkt, keine Ware. Die Akten gehen in die Hände, die sie betreffen; Yara entscheidet später mit Noa, Nadia behält Funmis ungehörte Nachricht und entscheidet selbst, wann sie sie hört, Joaquín bleibt beobachtet und ehrlich, Vera bleibt in der Nähe, so gut sie kann. Nur Frau Medina bleibt Kholods Kauf — ein Name, den die Küche nicht zurückholen konnte, und Elena stellt ihr trotzdem Suppe hin, jedes Mal. Das Schiff schuldet weiter, Tunguska wartet, O-12 archiviert den Zweifel. Aber am Tisch sitzen Menschen, die einander beim Namen kennen, und Elena entscheidet mit.
 
-**Befehl** heißt: Die Mission wird ausgeführt, die Verkaufsakten werden gelöscht, die Familien bekommen, was ihnen gehört, das Team bleibt frei — und gebrochen. Carmen Ruiz trägt ihr Knie und die Tür in jedem Wetter. Bruno Salas trägt die Schulterwunde aus dem Korridor, wenn §264 fehlgeschlagen ist, und lebt, weil Miriam seinen Namen schrieb, bevor sie ihn nähte; Nina hält ihm den Becher, Lucia sagt nichts und bleibt. Und Anselm Vogt, der Sin-Eater, der beruflich wartete und sich offen in den Korridor stellte, damit kein Schuss Pablo, Sibila oder Jonas traf, stirbt an der Wunde aus dieser Stellung — oder, wenn §264 gelungen war, an dem zweiten Schuss, den niemand mehr aufhalten konnte, als der Zugriff ausgeführt wurde. Er stirbt im Korridor zur Kapelle, mit Namen, mit Zeugen, mit Tobias' Hand an seiner Schulter und Miriams Stimme, die seinen Namen ausspricht, bis er ihn nicht mehr hört. Kein anonymer Tod. Ein Name in der Gedenkliste, ein Stuhl zu viel in der Kapelle, Elena, die Suppe für danach kocht und weint, ohne aufzuhören. Frei, ja. Unversehrt, nein.
+**Befehl** heißt: Die Mission wird ausgeführt, die Verkaufsakten werden gelöscht, die Familien bekommen, was ihnen gehört, das Team bleibt frei — und gebrochen. Carmen Ruiz trägt ihr Knie und die Tür in jedem Wetter. Bruno Salas trägt die Schulterwunde aus dem Korridor, wenn §264 fehlgeschlagen ist, und lebt, weil Miriam seinen Namen schrieb, bevor sie ihn nähte; Nina hält ihm den Becher, Lucia sagt nichts und bleibt. Und Anselm Vogt, der Sin-Eater, der beruflich wartete und sich offen in den Korridor stellte, damit kein Schuss Pablo, Sibila oder Florian traf, stirbt an der Wunde aus dieser Stellung — oder, wenn §264 gelungen war, an dem zweiten Schuss, den niemand mehr aufhalten konnte, als der Zugriff ausgeführt wurde. Er stirbt im Korridor zur Kapelle, mit Namen, mit Zeugen, mit Tobias' Hand an seiner Schulter und Miriams Stimme, die seinen Namen ausspricht, bis er ihn nicht mehr hört. Kein anonymer Tod. Ein Name in der Gedenkliste, ein Stuhl zu viel in der Kapelle, Elena, die Suppe für danach kocht und weint, ohne aufzuhören. Frei, ja. Unversehrt, nein.
 
-**Preis** heißt: Kern und Liste gehen an Tunguska, die Schulden der vierzehn werden gelöscht, Funmis Cube-Raten enden und ihre Sprachnachricht gehört Nadia — die sie jetzt hören könnte und es nicht tut, weil sie den Preis kennt —, Rafaels Zinsen enden, Noa verschwindet aus den Registern, solange es sich nicht lohnt, ihn zu suchen. Frau Alvarez war nur der Anfang; jetzt sind alle gekauft, höflich, mit Beleg. Das Schiff atmet, die Kasse stimmt, niemand blutet. Und die Seelen sind versiegelt: vierzehn Menschen, die nicht mehr existieren dürfen, Elena mit einem Becher für einen Mann, dessen Schuld erledigt markiert ist. Schulden weg, Seelen weg. Kholod hält Wort. Das ist das Schlimmste daran.
+**Preis** heißt: Kern und Liste gehen an Tunguska, die Schulden der vierzehn werden gelöscht, Funmis Cube-Raten enden und ihre Sprachnachricht gehört Nadia — die sie jetzt hören könnte und es nicht tut, weil sie den Preis kennt —, Joaquíns Zinsen enden, Noa verschwindet aus den Registern, solange es sich nicht lohnt, ihn zu suchen. Frau Medina war nur der Anfang; jetzt sind alle gekauft, höflich, mit Beleg. Das Schiff atmet, die Kasse stimmt, niemand blutet. Und die Seelen sind versiegelt: vierzehn Menschen, die nicht mehr existieren dürfen, Elena mit einem Becher für einen Mann, dessen Schuld erledigt markiert ist. Schulden weg, Seelen weg. Kholod hält Wort. Das ist das Schlimmste daran.
 
-**Vorschrift** heißt: Liste und Akten gehen an O-12, das Verfahren schützt, was Verfahren schützen kann — und frisst, was es frisst. Das Team wird festgehalten, verhört, zerstreut; Lucia und Tobias verlieren ihre Leute an Anhörungen, Nadia an Formulare über Funmis Cube — die Sprachnachricht wird als Beweismittel versiegelt, ungehört —, Rafael an Beobachtung. Frau Alvarez bleibt gekauft, jetzt mit Verfahrensstempel. Noas Akte wird ein Vorgang mit Anhörungsrecht für Yara: sicherer als Tunguska, schlechter als ein Leben. Mario bleibt ein Fall, Elena eine Zeugin, die Suppe in keiner Akte steht.
+**Vorschrift** heißt: Liste und Akten gehen an O-12, das Verfahren schützt, was Verfahren schützen kann — und frisst, was es frisst. Das Team wird festgehalten, verhört, zerstreut; Lucia und Tobias verlieren ihre Leute an Anhörungen, Nadia an Formulare über Funmis Cube — die Sprachnachricht wird als Beweismittel versiegelt, ungehört —, Joaquín an Beobachtung. Frau Medina bleibt gekauft, jetzt mit Verfahrensstempel. Noas Akte wird ein Vorgang mit Anhörungsrecht für Yara: sicherer als Tunguska, schlechter als ein Leben. Mario bleibt ein Fall, Elena eine Zeugin, die Suppe in keiner Akte steht.
 
 Notiere deine Stufe mit Begründung aus deinem Zustand. Lies dann den Epilog und nimm nur, was sie hergibt — den Rest merke dir als das, was nicht war. Auch das ist ein Preis.
 
@@ -926,12 +926,12 @@ Notiere deine Stufe mit Begründung aus deinem Zustand. Lies dann den Epilog und
 
 Was bleibt, hängt an deiner Stufe, und jede trägt ihre Rechnung in Namen, nicht in Punkten.
 
-In **Vorschrift** sind die Akten sicher und die Menschen zerstreut: Lucia führt Anhörungen statt Gruppen, Tobias trägt den Abbruch, den er nicht befehlen durfte, Nadia kämpft mit Formularen um Funmis Cube, und die Sprachnachricht bleibt versiegelt und ungehört, bis ein Amt sie freigibt oder vergisst. Frau Alvarez grüßt Elena nicht mehr, aus Scham, und Elena grüßt zurück, aus Prinzip. Noa wächst als Vorgang auf, mit Anhörungsrecht und ohne Zeile, die jemand am Tisch vorliest. Die Juristin schreibt ihren Bericht so, dass Namen darin stehen; das ist weniger, als die Küche wollte, und mehr, als Verfahren sonst hergibt.
+In **Vorschrift** sind die Akten sicher und die Menschen zerstreut: Lucia führt Anhörungen statt Gruppen, Tobias trägt den Abbruch, den er nicht befehlen durfte, Nadia kämpft mit Formularen um Funmis Cube, und die Sprachnachricht bleibt versiegelt und ungehört, bis ein Amt sie freigibt oder vergisst. Frau Medina grüßt Elena nicht mehr, aus Scham, und Elena grüßt zurück, aus Prinzip. Noa wächst als Vorgang auf, mit Anhörungsrecht und ohne Zeile, die jemand am Tisch vorliest. Die Juristin schreibt ihren Bericht so, dass Namen darin stehen; das ist weniger, als die Küche wollte, und mehr, als Verfahren sonst hergibt.
 
-In **Preis** sind die Schulden weg und die Seelen versiegelt: Nadia schläft nachts und hasst die Stille weniger und sich dafür mehr, Funmis Nachricht liegt ungehört in ihrer Tasche; Rafael ist frei von Tunguska und bleibt bei Vera, die Nähe lernt wie eine Sprache; Carmens Knie tut weh in einem Schiff, das atmet, Alba und Nina gehen in Schulen, die keine Fragen stellen und dafür alles wissen; Noa wächst ohne Akte auf, solange niemand sucht, und Yara weiß, dass Sicherheit, die man kaufen muss, eine Schuld ist, die Zinsen trägt. Kholod hält Wort. Niemand blutet. Und Elena stellt einen Becher hin für einen Mann, dessen Schuld erledigt markiert ist und der trotzdem an jedem Tisch fehlt.
+In **Preis** sind die Schulden weg und die Seelen versiegelt: Nadia schläft nachts und hasst die Stille weniger und sich dafür mehr, Funmis Nachricht liegt ungehört in ihrer Tasche; Joaquín ist frei von Tunguska und bleibt bei Vera, die Nähe lernt wie eine Sprache; Carmens Knie tut weh in einem Schiff, das atmet, Alba und Nina gehen in Schulen, die keine Fragen stellen und dafür alles wissen; Noa wächst ohne Akte auf, solange niemand sucht, und Yara weiß, dass Sicherheit, die man kaufen muss, eine Schuld ist, die Zinsen trägt. Kholod hält Wort. Niemand blutet. Und Elena stellt einen Becher hin für einen Mann, dessen Schuld erledigt markiert ist und der trotzdem an jedem Tisch fehlt.
 
-In **Befehl** ist die Mission ausgeführt und das Team frei und gebrochen: Die Verkaufsakten sind gelöscht, die Familien haben, was ihnen gehört, Carmen trägt Knie und Tür, Bruno trägt die Schulter und lebt laut, Nina hält ihm den Becher. Anselm Vogts Name steht in der Gedenkliste, ausgesprochen, vollständig, mit Preis: Pavel Orlov und Mila Orlova, die er nie wieder ablegte, und sein eigener Name daneben, den Miriam aussprach, bis er ihn nicht mehr hörte. Ein Stuhl zu viel in der Kapelle, Suppe für danach, Tobias' Hand, die leer zurückkam. Frei, ja. Unversehrt, nein. Wer den Befehl gab, trägt ihn; beide Lieutenants unterschrieben, keiner allein.
+In **Befehl** ist die Mission ausgeführt und das Team frei und gebrochen: Die Verkaufsakten sind gelöscht, die Familien haben, was ihnen gehört, Carmen trägt Knie und Tür, Bruno trägt die Schulter und lebt laut, Nina hält ihm den Becher. Anselm Vogts Name steht in der Gedenkliste, ausgesprochen, vollständig, mit Preis: Fjodor Lenkov und Mila Lenkova, die er nie wieder ablegte, und sein eigener Name daneben, den Miriam aussprach, bis er ihn nicht mehr hörte. Ein Stuhl zu viel in der Kapelle, Suppe für danach, Tobias' Hand, die leer zurückkam. Frei, ja. Unversehrt, nein. Wer den Befehl gab, trägt ihn; beide Lieutenants unterschrieben, keiner allein.
 
-In **Namen** verbrennt die Liste und die Menschen bleiben: sechzehn Namen, ein Kind daneben, eine Küche als Kanzlei, Akten in den Händen der Familien, Schulden, die weiterlaufen und trotzdem nicht das letzte Wort haben. Lucia führt über Essen und Namen, Tobias über Abbruch und Gewissen, Elena entscheidet mit, Solana hält das Schiff, Ruth sitzt am Tisch und sieht Menschen statt Ziele, Ilya schläft, Carmen flucht liebevoll und Alba malt Flügel auf ihre Rüstung, Nadia lacht zu laut und hört Funmis Nachricht an einem Tag, den nur sie kennt, Rafael und Vera bleiben in der Nähe, Miriam und Céleste streiten und beten, Inés sitzt bei ihrer Mutter, keine Lieder, Pablo trägt Kinder statt Heldentum, Bruno verliert leise und lebt laut, Nina korrigiert ihre Mutter in drei Sprachen. Yara und Noa sitzen am Tisch, kleine Nudeln, große Fragen später. Die Gäste gehen als Zeugen, nicht als Käufer, und kommen wieder, wenn Namen gerufen werden.
+In **Namen** verbrennt die Liste und die Menschen bleiben: sechzehn Namen, ein Kind daneben, eine Küche als Kanzlei, Akten in den Händen der Familien, Schulden, die weiterlaufen und trotzdem nicht das letzte Wort haben. Lucia führt über Essen und Namen, Tobias über Abbruch und Gewissen, Elena entscheidet mit, Solana hält das Schiff, Ruth sitzt am Tisch und sieht Menschen statt Ziele, Ilya schläft, Carmen flucht liebevoll und Alba malt Flügel auf ihre Rüstung, Nadia lacht zu laut und hört Funmis Nachricht an einem Tag, den nur sie kennt, Joaquín und Vera bleiben in der Nähe, Miriam und Céleste streiten und beten, Inés sitzt bei ihrer Mutter, keine Lieder, Pablo trägt Kinder statt Heldentum, Bruno verliert leise und lebt laut, Nina korrigiert ihre Mutter in drei Sprachen. Yara und Noa sitzen am Tisch, kleine Nudeln, große Fragen später. Die Gäste gehen als Zeugen, nicht als Käufer, und kommen wieder, wenn Namen gerufen werden.
 
 Und Marios Spur bleibt offen, in jeder Stufe: ein Papier-Quartierbuch in Elenas Händen, ein warmer Becher in einer leeren Kabine, eine Nachricht ohne Absender — *293 sind genug. Fragt Elena. Verkauft die Namen nicht.* Ob er lebt, ob er ging, ob jemand seine Handschrift kannte, entscheidet kein Würfel und keine Akte. Übertrag in den nächsten Band: Schulden, Akten, Funmis Sprachnachricht, Marios Becher, deine Ausgangsstufe. Schön war es, und es hatte seinen Preis, und niemand auf der *La Vuelta* tat so, als wäre ein Name umsonst.

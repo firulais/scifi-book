@@ -241,7 +241,7 @@ Marker/Auto-Player (keine eigene Liste): Siedler und Yu Jing (Auto-Player); Kenj
 
 | Figur | Rolle in Mission | Einheitenvorschlag Infinity | 300 | 150 |
 |---|---|---|---|---|
-| Kommandantin Akari Tanabe | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
+| Kommandantin Akari Shimada | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
 | Daichi Mori | Senku-Sergeant | Senku | ja | ja |
 | Yuna Kisaragi | Raiden-Veteranin | Raiden Seibutai | ja | ja |
 | Shohei Iwata | Jizamurai-Reservist, kennt Siedler | Jizamurai Hanryodan | ja | ja |
@@ -283,7 +283,7 @@ Marker/Auto-Player (keine eigene Liste): Yu Jing und O-12 (Auto-Player); Yuna Ki
 
 | Figur | Rolle in Mission | Einheitenvorschlag Infinity | 300 | 150 |
 |---|---|---|---|---|
-| Kommandantin Akari Tanabe | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
+| Kommandantin Akari Shimada | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
 | Daichi Mori | Senku-Sergeant | Senku | ja | ja |
 | Yuna Kisaragi | Raiden-Veteranin | Raiden Seibutai | ja | ja |
 | Shohei Iwata | Jizamurai-Reservist, kennt Siedler | Jizamurai Hanryodan | ja | ja |
@@ -325,7 +325,7 @@ Marker/Auto-Player (keine eigene Liste): Reiko Amamiya Auto-Player im eigenen Te
 
 | Figur | Rolle in Mission | Einheitenvorschlag Infinity | 300 | 150 |
 |---|---|---|---|---|
-| Kommandantin Akari Tanabe | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
+| Kommandantin Akari Shimada | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
 | Daichi Mori | Senku-Sergeant | Senku | ja | ja |
 | Yuna Kisaragi | Raiden-Veteranin | Raiden Seibutai | ja | ja |
 | Shohei Iwata | Jizamurai-Reservist, kennt Siedler | Jizamurai Hanryodan | ja | ja |
@@ -367,7 +367,7 @@ Marker/Auto-Player (keine eigene Liste): Drei Pläne zugleich (Auto-Player), Kon
 
 | Figur | Rolle in Mission | Einheitenvorschlag Infinity | 300 | 150 |
 |---|---|---|---|---|
-| Kommandantin Akari Tanabe | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
+| Kommandantin Akari Shimada | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
 | Daichi Mori | Senku-Sergeant | Senku | ja | ja |
 | Yuna Kisaragi | Raiden-Veteranin | Raiden Seibutai | ja | ja |
 | Shohei Iwata | Jizamurai-Reservist, kennt Siedler | Jizamurai Hanryodan | ja | ja |
@@ -409,7 +409,7 @@ Marker/Auto-Player (keine eigene Liste): O-12, ALEPH und Kaiserhof (Auto-Player)
 
 | Figur | Rolle in Mission | Einheitenvorschlag Infinity | 300 | 150 |
 |---|---|---|---|---|
-| Kommandantin Akari Tanabe | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
+| Kommandantin Akari Shimada | Anführerin / Lieutenant | Senku, Lieutenant-Option (Shindenbutai) | ja | ja |
 | Daichi Mori | Senku-Sergeant | Senku | ja | ja |
 | Yuna Kisaragi | Raiden-Veteranin | Raiden Seibutai | ja | ja |
 | Shohei Iwata | Jizamurai-Reservist, kennt Siedler | Jizamurai Hanryodan | ja | ja |
@@ -459,7 +459,7 @@ Marker/Auto-Player (keine eigene Liste): Tunguska-Audit angekündigt, ALEPH zäh
 | Nadia Okafor | Alguacilin | Alguacil | ja | nein |
 | Ilya Sorokin | Grenzer, MULTI Sniper | Grenzer, MULTI Sniper | ja | nein |
 | Carmen Ruiz | Mobile Brigada | Mobile Brigada | ja | ja |
-| Rafael „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
+| Joaquín „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
 | Miriam Kade | Reverend Healer, Ärztin | Reverend Healer | ja | ja |
 | Tobias Rehn | Moderator Lieutenant, Gruppe 2 | Moderator, Lieutenant-Option | ja | ja |
 | Pablo Reyes | Moderator | Moderator | ja | nein |
@@ -503,7 +503,7 @@ Marker/Auto-Player (keine eigene Liste): Tunguska-Konten und Informant an Bord (
 | Nadia Okafor | Alguacilin | Alguacil | ja | nein |
 | Ilya Sorokin | Grenzer, MULTI Sniper | Grenzer, MULTI Sniper | ja | nein |
 | Carmen Ruiz | Mobile Brigada | Mobile Brigada | ja | ja |
-| Rafael „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
+| Joaquín „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
 | Miriam Kade | Reverend Healer, Ärztin | Reverend Healer | ja | ja |
 | Tobias Rehn | Moderator Lieutenant, Gruppe 2 | Moderator, Lieutenant-Option | ja | ja |
 | Pablo Reyes | Moderator | Moderator | ja | nein |
@@ -547,7 +547,7 @@ Marker/Auto-Player (keine eigene Liste): Dmitri Kholod, A-12, O-12 (Auto-Player,
 | Nadia Okafor | Alguacilin | Alguacil | ja | nein |
 | Ilya Sorokin | Grenzer, MULTI Sniper | Grenzer, MULTI Sniper | ja | nein |
 | Carmen Ruiz | Mobile Brigada | Mobile Brigada | ja | ja |
-| Rafael „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
+| Joaquín „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
 | Miriam Kade | Reverend Healer, Ärztin | Reverend Healer | ja | ja |
 | Tobias Rehn | Moderator Lieutenant, Gruppe 2 | Moderator, Lieutenant-Option | ja | ja |
 | Pablo Reyes | Moderator | Moderator | ja | nein |
@@ -591,7 +591,7 @@ Marker/Auto-Player (keine eigene Liste): Audit-Team, Kholods Angebot, A-12 im Ke
 | Nadia Okafor | Alguacilin | Alguacil | ja | nein |
 | Ilya Sorokin | Grenzer, MULTI Sniper | Grenzer, MULTI Sniper | ja | nein |
 | Carmen Ruiz | Mobile Brigada | Mobile Brigada | ja | ja |
-| Rafael „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
+| Joaquín „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
 | Miriam Kade | Reverend Healer, Ärztin | Reverend Healer | ja | ja |
 | Tobias Rehn | Moderator Lieutenant, Gruppe 2 | Moderator, Lieutenant-Option | ja | ja |
 | Pablo Reyes | Moderator | Moderator | ja | nein |
@@ -635,7 +635,7 @@ Marker/Auto-Player (keine eigene Liste): Kholod, O-12, PanO (Auto-Player); Solan
 | Nadia Okafor | Alguacilin | Alguacil | ja | nein |
 | Ilya Sorokin | Grenzer, MULTI Sniper | Grenzer, MULTI Sniper | ja | nein |
 | Carmen Ruiz | Mobile Brigada | Mobile Brigada | ja | ja |
-| Rafael „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
+| Joaquín „Nulo“ Ibáñez | Spektr Hacker | Spektr, Hacker-Option | ja | ja |
 | Miriam Kade | Reverend Healer, Ärztin | Reverend Healer | ja | ja |
 | Tobias Rehn | Moderator Lieutenant, Gruppe 2 | Moderator, Lieutenant-Option | ja | ja |
 | Pablo Reyes | Moderator | Moderator | ja | nein |
@@ -683,9 +683,9 @@ Troop Lieutenant, Mission 5 Zivilistin (keine Spielfigur, Denis führt,
 Listen-Lieutenant unbenannte Verstärkung); Denis Fusilier Hacker;
 Lina Fusilierin nur Mission 1–2. Kern Band 5 PanO: Mara Swiss Guard
 (keine Lieutenant-Option in der Army), Denis Fusilier Hacker, Anselm
-Riva Trauma-Doc, Vera Lindqvist ORC Troop Lieutenant (Listen-Lieutenant).
+Riva Trauma-Doc, Hedda Lindqvist ORC Troop Lieutenant (Listen-Lieutenant).
 Kern ALEPH SSS (Operations Subsection, 703) beide Bände: Sela Posthuman
 Proxy Mk.2 (keine Lieutenant-Option), Kian Naga, Prisha Sophotect,
 DAK-7 Dikpala (keine Dakini in der Armee), Milo Deva Lieutenant
 (Listen-Lieutenant). Zivilisten/Auto-Player ohne eigene Liste: Tomas,
-Selin, June/Lina-Cube, Ibarra, Braga, Noemi, Caspar, Elias Brandt.
+Selin, June/Lina-Cube, Ibarra, Braga, Noemi, Caspar, Tilman Brandt.

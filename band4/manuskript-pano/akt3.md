@@ -6,7 +6,7 @@ Hauptfigur ist Mara Voss. Sie ist Leutnantin bei PanOceania, kurz PanO, einer de
 
 Wie man liest und würfelt, steht am Anfang von Akt 1.
 
-*Zählmarken für den Ausgang in Akt 5: Notiere dir, wenn der Text es sagt, je einen Punkt für: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Rui Correia lebend herausgeredet und Sela Armitages Angebot geprüft. Höchstens sechs Punkte.*
+*Zählmarken für den Ausgang in Akt 5: Notiere dir, wenn der Text es sagt, je einen Punkt für: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Vítor Correia lebend herausgeredet und Sela Armitages Angebot geprüft. Höchstens sechs Punkte.*
 
 ## 113
 
@@ -193,7 +193,7 @@ Mara sah Denis an und verstand: Er würde es gesehen haben, was immer jetzt kam.
 
 ## 124
 
-Sela Armitage kam nicht durch die Tür. Sie stand einfach im Schatten des Zollhauses, als hätte der Raum sie erst bemerkt, als sie es erlaubte. Keine Waffe in der Hand. Hinter ihr, draußen, sicherte ihr Team die Linie: Kian Osei fast unsichtbar an der Mauer, Prisha Nair bei einem verwundeten Zivilisten, die Dakini-Remote DAK-7 reglos wie ein Gedanke aus Metall.
+Sela Armitage kam nicht durch die Tür. Sie stand einfach im Schatten des Zollhauses, als hätte der Raum sie erst bemerkt, als sie es erlaubte. Keine Waffe in der Hand. Hinter ihr, draußen, sicherte ihr Team die Linie: Kian Boateng fast unsichtbar an der Mauer, Prisha Nair bei einem verwundeten Zivilisten, die Dakini-Remote DAK-7 reglos wie ein Gedanke aus Metall.
 
 „Du hast am Kai geholfen“, sagte Mara. „In der Klinik gewarnt. Jetzt stehst du hier und siehst zu, wie Lina stirbt. Hilf oder geh, Sela.“
 
@@ -509,7 +509,7 @@ Mara wickelte den Cube in Linas Halstuch. Es roch nach Rauch und nach dem billig
 
 ## 143
 
-Sela Armitage stand im Schatten des Zollhauses, keine Waffe in der Hand. Hinter ihr, draußen, sicherte ihr Team die Linie: Kian Osei fast unsichtbar an der Mauer, Prisha Nair bei einem verwundeten Zivilisten, die Dakini-Remote DAK-7 reglos wie ein Gedanke aus Metall, Milo Ferreira mit dem Gesicht eines Mannes, der schon den Bericht schrieb und ihn nicht mochte.
+Sela Armitage stand im Schatten des Zollhauses, keine Waffe in der Hand. Hinter ihr, draußen, sicherte ihr Team die Linie: Kian Boateng fast unsichtbar an der Mauer, Prisha Nair bei einem verwundeten Zivilisten, die Dakini-Remote DAK-7 reglos wie ein Gedanke aus Metall, Milo Ferreira mit dem Gesicht eines Mannes, der schon den Bericht schrieb und ihn nicht mochte.
 
 „Du hast getan, was ich dir am Kai gesagt habe, dass sie von dir verlangen würden“, sagte Sela. Kein Triumph. Das machte es schlimmer. „Erst die Person nachrangig. Dann deine Unterschrift darunter.“
 
@@ -551,7 +551,7 @@ Mara dachte an die zugesagte Behandlung und spürte, wie der Köder in ihrer Bru
 
 Sela nickte, als hätte sie genau diese Antwort erwartet und respektierte sie trotzdem. „Die Linie hält noch zwanzig Minuten. Danach müsst ihr selbst sehen.“
 
-Sie ging. Kian Osei verschwand von der Mauer, Prisha Nair übergab den Verwundeten an Selin, DAK-7 drehte den Kopf ein letztes Mal zu Linas Trage. Keine Drohung. Keine Rettung. Nur die Abwesenheit von Hilfe, die Mara selbst gewählt hatte.
+Sie ging. Kian Boateng verschwand von der Mauer, Prisha Nair übergab den Verwundeten an Selin, DAK-7 drehte den Kopf ein letztes Mal zu Linas Trage. Keine Drohung. Keine Rettung. Nur die Abwesenheit von Hilfe, die Mara selbst gewählt hatte.
 
 Denis sagte: „Das war stolz.“
 

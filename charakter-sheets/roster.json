@@ -1,7 +1,7 @@
 [
  {
   "nr": 73,
-  "name": "Inês Carvalho",
+  "name": "Raquel Sá",
   "rolle_key": "Aquila Guard",
   "einheit": "Aquila Guard",
   "kategorie": "pano",
@@ -124,7 +124,7 @@
  },
  {
   "nr": 80,
-  "name": "Mateo Ferreira",
+  "name": "Valter Lobo",
   "rolle_key": "Verstärkung (Bca Magistrates)",
   "einheit": "Bca Magistrates",
   "kategorie": "pano",
@@ -221,7 +221,7 @@
  },
  {
   "nr": 81,
-  "name": "Sofia Lindqvist",
+  "name": "Tuva Sjöberg",
   "rolle_key": "Verstärkung (Black A.I.R.)",
   "einheit": "Black A.I.R.",
   "kategorie": "pano",
@@ -372,7 +372,7 @@
  },
  {
   "nr": 84,
-  "name": "Beatriz Rocha",
+  "name": "Susana Lopes",
   "rolle_key": "Verstärkung (Fennec Fusiliers)",
   "einheit": "Fennec Fusiliers",
   "kategorie": "pano",
@@ -501,7 +501,7 @@
  },
  {
   "nr": 85,
-  "name": "Tomás Almeida",
+  "name": "Gil Pacheco",
   "rolle_key": "Verstärkung (Fireflies Clandestine Demo Squad)",
   "einheit": "Fireflies Clandestine Demo Squad",
   "kategorie": "pano",
@@ -598,7 +598,7 @@
  },
  {
   "nr": 87,
-  "name": "Rafael Costa",
+  "name": "Xavier Serpa",
   "rolle_key": "Verstärkung (Fireflies Clandestine Demo Squad)",
   "einheit": "Fireflies Clandestine Demo Squad",
   "kategorie": "pano",
@@ -614,7 +614,7 @@
  },
  {
   "nr": 88,
-  "name": "Clara Mendes",
+  "name": "Benedita Faria",
   "rolle_key": "Verstärkung (Fusiliers)",
   "einheit": "Fusiliers",
   "kategorie": "pano",
@@ -678,7 +678,7 @@
  },
  {
   "nr": 89,
-  "name": "Jonas Lindberg",
+  "name": "Oskar Lindberg",
   "rolle_key": "Verstärkung (Fusiliers)",
   "einheit": "Fusiliers",
   "kategorie": "pano",
@@ -710,7 +710,7 @@
  },
  {
   "nr": 90,
-  "name": "Marta Vieira",
+  "name": "Olívia Barros",
   "rolle_key": "Verstärkung (Helot Militia)",
   "einheit": "Helot Militia",
   "kategorie": "pano",
@@ -780,7 +780,7 @@
  },
  {
   "nr": 92,
-  "name": "Elias Norberg",
+  "name": "Axel Norberg",
   "rolle_key": "Verstärkung (Karhu Special Group)",
   "einheit": "Karhu Special Group",
   "kategorie": "pano",
@@ -812,7 +812,7 @@
  },
  {
   "nr": 93,
-  "name": "Luciana Prado",
+  "name": "Luciana Amorim",
   "rolle_key": "Verstärkung (Locust, Clandestine Action Team)",
   "einheit": "Locust, Clandestine Action Team",
   "kategorie": "pano",
@@ -953,7 +953,7 @@
  },
  {
   "nr": 96,
-  "name": "Vera Lindt",
+  "name": "Gudrun Lindt",
   "rolle_key": "Verstärkung (Motorized Bounty Hunters)",
   "einheit": "Motorized Bounty Hunters",
   "kategorie": "nomad",
@@ -1000,7 +1000,7 @@
  },
  {
   "nr": 97,
-  "name": "Henrik Dahl",
+  "name": "Torben Dahl",
   "rolle_key": "Verstärkung (Neoterra Bolts)",
   "einheit": "Neoterra Bolts",
   "kategorie": "pano",
@@ -1048,7 +1048,7 @@
  },
  {
   "nr": 98,
-  "name": "Ana Beatriz Sousa",
+  "name": "Inácia Sousa",
   "rolle_key": "Verstärkung (Nøkken, Special Intervention And Recon Team)",
   "einheit": "Nøkken, Special Intervention And Recon Team",
   "kategorie": "pano",
@@ -1457,7 +1457,7 @@
  },
  {
   "nr": 109,
-  "name": "Ingrid Halvorsen",
+  "name": "Ingrid Moen",
   "rolle_key": "Verstärkung (Redeye Close Air Support Squad)",
   "einheit": "Redeye Close Air Support Squad",
   "kategorie": "pano",
@@ -1504,7 +1504,7 @@
  },
  {
   "nr": 110,
-  "name": "Tiago Ribeiro",
+  "name": "Hélder Antunes",
   "rolle_key": "Verstärkung (Scarecrows Active Recon Group)",
   "einheit": "Scarecrows Active Recon Group",
   "kategorie": "pano",
@@ -1879,7 +1879,7 @@
  },
  {
   "nr": 120,
-  "name": "Bruno Carvalho",
+  "name": "Renato Brito",
   "rolle_key": "Verstärkung (Svalarheima Nisses)",
   "einheit": "Svalarheima Nisses",
   "kategorie": "pano",
@@ -2417,7 +2417,7 @@
  },
  {
   "nr": 130,
-  "name": "Ricardo Tavares",
+  "name": "Ricardo Bastos",
   "rolle_key": "Verstärkung: Ingenieur (Machinist)",
   "einheit": "Machinist",
   "kategorie": "pano",
@@ -3116,7 +3116,7 @@
  },
  {
   "nr": 141,
-  "name": "Camila Duarte",
+  "name": "Camila Telles",
   "rolle_key": "Verstärkung (Griffin Troops)",
   "einheit": "Griffin Troops",
   "kategorie": "pano",
@@ -3156,7 +3156,7 @@
  },
  {
   "nr": 142,
-  "name": "Viktor Aas",
+  "name": "Sindre Aas",
   "rolle_key": "Verstärkung (Griffin Troops)",
   "einheit": "Griffin Troops",
   "kategorie": "pano",
@@ -3171,7 +3171,7 @@
  },
  {
   "nr": 143,
-  "name": "Haruka Ishida",
+  "name": "Misaki Ueda",
   "rolle_key": "Verstärkung (Hatamoto Imperial Guard)",
   "einheit": "Hatamoto Imperial Guard",
   "kategorie": "jsa",
@@ -3239,7 +3239,7 @@
  },
  {
   "nr": 146,
-  "name": "Yuki Mori",
+  "name": "Yuki Kondo",
   "rolle_key": "Verstärkung (Ninjas)",
   "einheit": "Ninjas",
   "kategorie": "jsa",
@@ -3879,7 +3879,7 @@
  },
  {
   "nr": 161,
-  "name": "Emil Strandberg",
+  "name": "Albin Strandberg",
   "rolle_key": "Verstärkung: Linie 2 (Firefly)",
   "einheit": "Firefly",
   "kategorie": "pano",
@@ -3989,7 +3989,7 @@
  },
  {
   "nr": 163,
-  "name": "Teresa Almeida",
+  "name": "Teresa Guerra",
   "rolle_key": "Verstärkung: Schwere Linie (Griffin)",
   "einheit": "Griffin",
   "kategorie": "pano",
@@ -4058,7 +4058,7 @@
  },
  {
   "nr": 165,
-  "name": "Marco Reyes",
+  "name": "Marco Villalba",
   "rolle_key": "Verstärkung (Coyotes, Recon And Maneuver Team)",
   "einheit": "Coyotes, Recon And Maneuver Team",
   "kategorie": "nomad",
@@ -4142,7 +4142,7 @@
  },
  {
   "nr": 168,
-  "name": "Beatriz Lima",
+  "name": "Filomena Lima",
   "rolle_key": "Verstärkung (Zulú-Cobra, Recon And Special Intervention Group)",
   "einheit": "Zulú-Cobra, Recon And Special Intervention Group",
   "kategorie": "pano",
@@ -4203,7 +4203,7 @@
  },
  {
   "nr": 170,
-  "name": "Mariana Rocha",
+  "name": "Mariana Seabra",
   "rolle_key": "Verstärkung: Schwere Linie (ORC)",
   "einheit": "ORC",
   "kategorie": "pano",

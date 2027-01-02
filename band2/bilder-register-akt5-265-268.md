@@ -4,7 +4,7 @@ Stand 2026-12-28. Infinity-Stil, Shinju/Wüste/JSA, kein lesbarer Text/keine Log
 
 | Abschnitt | Datei | Motiv | Referenzen | Größe | Bytes | SHA-256 (Anfang) |
 |---|---|---|---|---|---|---|
-| 265 | bilder/abschnitte-band2/abschnitt-265.webp | Cross versiegelt Liste, Kenjiro mit vier Teeschalen auf Matte in der Wüste, Mara und Tanabe bei versiegelten Listenbündeln, Dämmerung | vivian-cross, kenjiro-sato, mara-voss, akari-tanabe | 1000×667 | 118216 | 5792783c6ada8e4f |
+| 265 | bilder/abschnitte-band2/abschnitt-265.webp | Cross versiegelt Liste, Kenjiro mit vier Teeschalen auf Matte in der Wüste, Mara und Tanabe bei versiegelten Listenbündeln, Dämmerung | vivian-cross, kenjiro-sato, mara-voss, akari-shimada | 1000×667 | 118216 | 5792783c6ada8e4f |
 | 266 | bilder/abschnitte-band2/abschnitt-266.webp | Mara überreicht Reiko mit Verbeugung die Gedenkliste vor Zeugen, Gedenkstein und Siedlung dahinter | mara-voss, reiko-amamiya | 1000×667 | 111142 | ce68a55f7e70ac92 |
 | 267 | bilder/abschnitte-band2/abschnitt-267.webp | Hana kocht Tee am Wüstenfeuer, Mara, Denis mit Buch, Rin mit Kartenrolle, Yuna mit Teeschale, Daichi mit Tomatenkorb, Brunnen und Zelte | hana-fujiwara, mara-voss, denis-adeyemi, rin-hoshino, yuna-kisaragi, daichi-mori | 1000×667 | 103190 | 3659a9aab116de99 |
 | 268 | bilder/abschnitte-band2/abschnitt-268.webp | Mara nachts im Zelt mit Wüstentee im Holo-Anruf mit Tomas, Papierflagge daneben, Sterne über der Wüste | mara-voss, tomas-voss | 1000×667 | 118044 | 5eed75cbdbe055a0 |

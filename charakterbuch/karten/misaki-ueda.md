@@ -1,13 +1,13 @@
-# Haruka Ishida: Spielkarten
+# Misaki Ueda: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Haruka Ishida
+Name: Misaki Ueda
 Nr: 143
 Listen: Band 2 Mission 3 Shindenbutai 300
 Unterzeile: Shindenbutai · Hatamoto Imperial Guard
-Ausweis: haruka-ishida-ausweis
+Ausweis: misaki-ueda-ausweis
 Rolle: Hatamoto-Wache | Haruka ist eine stille Hatamoto-Wache.
 Rolle: Fern und nah | Fern Repeater/Pistole, nah Nahwaffen. | shield
 Rolle: Befehl | Deiner geht in den Team-Topf.
@@ -22,7 +22,7 @@ Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Heavy Pistol ≤ 6 + ARM
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Haruka Ishida · 2 kurze oder 1 lange Aktion
+Unterzeile: Misaki Ueda · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 6″ | 2 × Move: 6″ + 2″ | MOV 6-2
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
 Kachel: shoot | Heavy Pistol | BS Attack | rot | ≤16 | 0–8″ · 2 Würfel | BS 13 | -
@@ -52,7 +52,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Haruka Ishida.
+1. Nimm **1 Befehl** und aktiviere Misaki Ueda.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -70,7 +70,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Haruka Ishida ans Ziel.
+3. Stell Misaki Ueda ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
@@ -94,7 +94,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Haruka Ishida bleibt stehen.
+- Passt die Weite nicht: Misaki Ueda bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -123,7 +123,7 @@ Bis 6″ bewegen, und **niemand darf reagieren**.
 ## Ich bin dran | Schießen: Heavy Pistol | BS Attack | shoot | rot | ≤16 | 2 Würfel | Ich will mit Heavy Pistol schießen | BS:13 | KURZ | -
 
 ### Darf ich?
-- Haruka Ishida **sieht** das Ziel und ist nicht im Nahkampf.
+- Misaki Ueda **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
@@ -165,7 +165,7 @@ Du bekommst **keine Deckung** (No Cover).
 
 | Lage | Was geht |
 |---|---|
-| Haruka Ishida **sieht** ihn | alles auf der Reaktionskarte |
+| Misaki Ueda **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 

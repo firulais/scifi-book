@@ -9,10 +9,10 @@ Commit: `Quellbilder referenz Buendel 1`
 
 - workspace/scifi-book/bilder/referenz/aiko-tanabe.webp
 - workspace/scifi-book/bilder/referenz/aisha-adeyemi.webp
-- workspace/scifi-book/bilder/referenz/akari-tanabe.webp
+- workspace/scifi-book/bilder/referenz/akari-shimada.webp
 - workspace/scifi-book/bilder/referenz/aleph-audit.webp
 - workspace/scifi-book/bilder/referenz/ana-almeida.webp
-- workspace/scifi-book/bilder/referenz/anselm-vogt.webp
+- workspace/scifi-book/bilder/referenz/benedikt-vogt.webp
 - workspace/scifi-book/bilder/referenz/ariaden-verbindung.webp
 - workspace/scifi-book/bilder/referenz/bruno-salas.webp
 - workspace/scifi-book/bilder/referenz/carla.webp
@@ -33,16 +33,16 @@ Commit: `Quellbilder referenz Buendel 1`
 - workspace/scifi-book/bilder/referenz/ibarra.webp
 - workspace/scifi-book/bilder/referenz/ilya-sorokin.webp
 - workspace/scifi-book/bilder/referenz/ines-duarte.webp
-- workspace/scifi-book/bilder/referenz/ines-rocha.webp
+- workspace/scifi-book/bilder/referenz/vanda-rocha.webp
 - workspace/scifi-book/bilder/referenz/ithil.webp
 - workspace/scifi-book/bilder/referenz/jonas-feld.webp
-- workspace/scifi-book/bilder/referenz/jorge-santos.webp
+- workspace/scifi-book/bilder/referenz/baltasar-coelho.webp
 - workspace/scifi-book/bilder/referenz/june.webp
 - workspace/scifi-book/bilder/referenz/kenjiro-sato.webp
 - workspace/scifi-book/bilder/referenz/kliniknetz-leitung.webp
 - workspace/scifi-book/bilder/referenz/lina-park.webp
 - workspace/scifi-book/bilder/referenz/lucia-ferrer.webp
-- workspace/scifi-book/bilder/referenz/lucia-prado.webp
+- workspace/scifi-book/bilder/referenz/graciela-prado.webp
 - workspace/scifi-book/bilder/referenz/mara-voss.webp
 - workspace/scifi-book/bilder/referenz/mario-quintana.webp
 - workspace/scifi-book/bilder/referenz/marta-ilves.webp
@@ -82,7 +82,7 @@ Commit: `Quellbilder referenz Buendel 2`
 - workspace/scifi-book/bilder/referenz/pablo-reyes.webp
 - workspace/scifi-book/bilder/referenz/paulo-serra.webp
 - workspace/scifi-book/bilder/referenz/petra-lind.webp
-- workspace/scifi-book/bilder/referenz/rafael-nulo.webp
+- workspace/scifi-book/bilder/referenz/joaquin-nulo.webp
 - workspace/scifi-book/bilder/referenz/reiko-amamiya.webp
 - workspace/scifi-book/bilder/referenz/rin-hoshino.webp
 - workspace/scifi-book/bilder/referenz/rui-almeida.webp
@@ -209,7 +209,7 @@ Commit: `Quellbilder referenz Buendel 5`
 - workspace/scifi-book/bilder/referenz/sshae.webp
 - workspace/scifi-book/bilder/referenz/tobias-rehn.webp
 - workspace/scifi-book/bilder/referenz/tohaa-verbuendete.webp
-- workspace/scifi-book/bilder/referenz/tomas-ribeiro.webp
+- workspace/scifi-book/bilder/referenz/vasco-ribeiro.webp
 - workspace/scifi-book/bilder/referenz/tomas-voss.webp
 - workspace/scifi-book/bilder/referenz/vera-antonova.webp
 - workspace/scifi-book/bilder/referenz/vivian-cross.webp
@@ -223,9 +223,9 @@ Commit: `Quellbilder referenz Buendel 5`
 
 Commit: `Quellbilder stimmung Buendel 1`
 
-- workspace/scifi-book/bilder/stimmung/akari-tanabe.webp
+- workspace/scifi-book/bilder/stimmung/akari-shimada.webp
 - workspace/scifi-book/bilder/stimmung/aleph-audit-stimmung.webp
-- workspace/scifi-book/bilder/stimmung/anselm-vogt.webp
+- workspace/scifi-book/bilder/stimmung/benedikt-vogt.webp
 - workspace/scifi-book/bilder/stimmung/ariaden-verbindung-stimmung.webp
 - workspace/scifi-book/bilder/stimmung/bruno-salas.webp
 - workspace/scifi-book/bilder/stimmung/carla-mendes.webp
@@ -243,14 +243,14 @@ Commit: `Quellbilder stimmung Buendel 1`
 - workspace/scifi-book/bilder/stimmung/ibarra.webp
 - workspace/scifi-book/bilder/stimmung/ilya-sorokin.webp
 - workspace/scifi-book/bilder/stimmung/ines-duarte.webp
-- workspace/scifi-book/bilder/stimmung/ines-rocha-stimmung.webp
+- workspace/scifi-book/bilder/stimmung/vanda-rocha-stimmung.webp
 - workspace/scifi-book/bilder/stimmung/ithil.webp
 - workspace/scifi-book/bilder/stimmung/jonas-feld.webp
-- workspace/scifi-book/bilder/stimmung/jorge-santos-stimmung.webp
+- workspace/scifi-book/bilder/stimmung/baltasar-coelho-stimmung.webp
 - workspace/scifi-book/bilder/stimmung/kenjiro-sato.webp
 - workspace/scifi-book/bilder/stimmung/kliniknetz-leitung-stimmung.webp
 - workspace/scifi-book/bilder/stimmung/lucia-ferrer.webp
-- workspace/scifi-book/bilder/stimmung/lucia-prado-stimmung.webp
+- workspace/scifi-book/bilder/stimmung/graciela-prado-stimmung.webp
 - workspace/scifi-book/bilder/stimmung/mara-voss.webp
 - workspace/scifi-book/bilder/stimmung/mario-quintana.webp
 - workspace/scifi-book/bilder/stimmung/media-generation-colorful-anime-sci-fi-mood-ill-0-00672f49-783e-4793-9287-843911344f54.webp
@@ -284,7 +284,7 @@ Commit: `Quellbilder stimmung Buendel 2`
 - workspace/scifi-book/bilder/stimmung/pablo-reyes.webp
 - workspace/scifi-book/bilder/stimmung/petra-lind.webp
 - workspace/scifi-book/bilder/stimmung/rafael-couto.webp
-- workspace/scifi-book/bilder/stimmung/rafael-nulo.webp
+- workspace/scifi-book/bilder/stimmung/joaquin-nulo.webp
 - workspace/scifi-book/bilder/stimmung/reiko-amamiya.webp
 - workspace/scifi-book/bilder/stimmung/rin-hoshino.webp
 - workspace/scifi-book/bilder/stimmung/ruth-kaminski.webp
@@ -422,10 +422,10 @@ Commit: `Quellbilder freizeit Buendel 1`
 
 - workspace/scifi-book/bilder/freizeit/aiko-tanabe-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/aisha-adeyemi-freizeit.webp
-- workspace/scifi-book/bilder/freizeit/akari-tanabe-freizeit.webp
+- workspace/scifi-book/bilder/freizeit/akari-shimada-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/aleph-audit-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/ana-almeida-freizeit.webp
-- workspace/scifi-book/bilder/freizeit/anselm-vogt-freizeit.webp
+- workspace/scifi-book/bilder/freizeit/benedikt-vogt-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/ariaden-verbindung-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/ariadnen-verbindung-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/bruno-salas-freizeit.webp
@@ -446,16 +446,16 @@ Commit: `Quellbilder freizeit Buendel 1`
 - workspace/scifi-book/bilder/freizeit/ibarra-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/ilya-sorokin-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/ines-duarte-freizeit.webp
-- workspace/scifi-book/bilder/freizeit/ines-rocha-freizeit.webp
+- workspace/scifi-book/bilder/freizeit/vanda-rocha-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/ithil-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/jonas-feld-freizeit.webp
-- workspace/scifi-book/bilder/freizeit/jorge-santos-freizeit.webp
+- workspace/scifi-book/bilder/freizeit/baltasar-coelho-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/june-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/kenjiro-sato-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/kliniknetz-leitung-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/lina-park-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/lucia-ferrer-freizeit.webp
-- workspace/scifi-book/bilder/freizeit/lucia-prado-freizeit.webp
+- workspace/scifi-book/bilder/freizeit/graciela-prado-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/mara-voss-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/mario-quintana-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/marta-ilves-freizeit.webp
@@ -475,7 +475,7 @@ Commit: `Quellbilder freizeit Buendel 2`
 - workspace/scifi-book/bilder/freizeit/pablo-reyes-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/paulo-serra-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/petra-lind-freizeit.webp
-- workspace/scifi-book/bilder/freizeit/rafael-nulo-freizeit.webp
+- workspace/scifi-book/bilder/freizeit/joaquin-nulo-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/reiko-amamiya-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/rin-hoshino-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/rui-almeida-freizeit.webp
@@ -602,7 +602,7 @@ Commit: `Quellbilder freizeit Buendel 5`
 
 - workspace/scifi-book/bilder/freizeit/tobias-rehn-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/tohaa-verbuendete-freizeit.webp
-- workspace/scifi-book/bilder/freizeit/tomas-ribeiro-freizeit.webp
+- workspace/scifi-book/bilder/freizeit/vasco-ribeiro-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/tomas-voss-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/vera-antonova-freizeit.webp
 - workspace/scifi-book/bilder/freizeit/vivian-cross-freizeit.webp

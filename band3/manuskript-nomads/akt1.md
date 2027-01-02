@@ -118,7 +118,7 @@ Der Becher auf dem Tisch war kalt. Natürlich war er kalt; Tage waren vergangen.
 
 „Du hast dich nicht vergessen, du alter Idiot“, flüsterte sie. „Du hast dich gestrichen.“
 
-Sie blätterte zurück. Eine Seite war herausgerissen. Dahinter stand, was Mario bezahlt hatte: Vorschüsse für alle vierzehn, jeder Betrag mit Datum. Carmen: Kniebehandlung. Rafael: Zinsen. Nadia: Überführung. Lucia fand ihren Namen und las die Summe zweimal.
+Sie blätterte zurück. Eine Seite war herausgerissen. Dahinter stand, was Mario bezahlt hatte: Vorschüsse für alle vierzehn, jeder Betrag mit Datum. Carmen: Kniebehandlung. Joaquín: Zinsen. Nadia: Überführung. Lucia fand ihren Namen und las die Summe zweimal.
 
 „Lucia?“ Elena stand in der Tür, das Comlog in der Hand, noch nicht gesendet. „Du solltest nicht —“
 
@@ -164,7 +164,7 @@ Lucia legte die Hand auf Elenas Hand, nicht fest, nur so, dass Senden eine gemei
 
 „Einen Namen“, sagte Lucia. „Nenn mir einen von den vierzehn, den du nicht preisgeben willst. Einen, bei dem du zögerst. Wenn du keinen hast, hast du uns schon verkauft und nennst es nur anders.“
 
-Elena zog die Hand nicht weg. Das war schlimmer, als wenn sie es getan hätte. „Nadia“, sagte sie. „Weil ihre Mutter in einer Akte steht und in einer Sprachnachricht, die sie nicht hören kann. Carmen, weil Alba zehn ist. Rafael, weil er Tunguska Geld schuldet und es für einen Scherz hält. Dich, weil Nina fragt, warum ihre Mutter nachts in der Küche steht.“ Sie atmete aus. „Ich zögere bei allen, Lucia. Darum sende ich. Wer wartet, bis es nicht mehr wehtut, wartet, bis Tunguska den Preis festgesetzt hat.“
+Elena zog die Hand nicht weg. Das war schlimmer, als wenn sie es getan hätte. „Nadia“, sagte sie. „Weil ihre Mutter in einer Akte steht und in einer Sprachnachricht, die sie nicht hören kann. Carmen, weil Alba zehn ist. Joaquín, weil er Tunguska Geld schuldet und es für einen Scherz hält. Dich, weil Nina fragt, warum ihre Mutter nachts in der Küche steht.“ Sie atmete aus. „Ich zögere bei allen, Lucia. Darum sende ich. Wer wartet, bis es nicht mehr wehtut, wartet, bis Tunguska den Preis festgesetzt hat.“
 
 „Und Mario? Steht er auf deiner Liste der Leute, die du preisgibst?“
 
@@ -200,7 +200,7 @@ Lucia stellte Kaffee vor Tobias hin. „Elena hat gesendet. Mara kommt. Heute Ab
 **[2]** Miriam in der Krankenstation aufsuchen und ihr sagen, was Mario unter seinen Namen geschrieben hat. [Herz/Beziehung: Miriam +1; Befehl: Tobias offen] → 9
 **[3]** Inés helfen, ihre Mutter zum Frühstück zu bringen, statt über Befehle zu reden. [Herz/Beziehung: Inés +1; Zeit: −1] → 10
 **[4]** In der Kapelle mit Anselm und Céleste beten, ohne zu sagen, wofür. [Herz/Beziehung: Anselm/Céleste; Befehl: Tobias +1] → 11
-**[5]** Rafael und Vera prüfen lassen, ob die Liste schon irgendwo anders gelandet ist. [Vorschrift/Information: Daten; Preis/Schulden: Rafael] → 12
+**[5]** Joaquín und Vera prüfen lassen, ob die Liste schon irgendwo anders gelandet ist. [Vorschrift/Information: Daten; Preis/Schulden: Joaquín] → 12
 
 ## 8
 
@@ -286,7 +286,7 @@ In der Kapelle roch es nach Kerzenwachs und altem Stoff. Anselm Vogt saß in sei
 
 „Feigling.“ Sie lächelte dabei. „Setz dich. Anselm betet für Leute, die er nicht erschossen hat. Ich bete gegen Lügen, auch meine eigenen. Du kannst für den Rest beten.“
 
-Ein **Sin-Eater** wie Anselm war ein Schütze, der sich offen hinstellte, alles sah und erst schoss, wenn ein anderer den ersten Fehler machte. Er nahm die Sünden des Schusses auf sich, damit andere es nicht mussten. Das klang nach Geduld und war eine Lebensweise, bei der man den eigenen Körper als Warnung in den Raum stellte. Anselm hatte früher einmal zu schnell geschossen. Pavel Orlov war gestorben. Dessen Tochter Mila lebte. Das stand in keiner Liste und in jedem Gebet, das Anselm sprach.
+Ein **Sin-Eater** wie Anselm war ein Schütze, der sich offen hinstellte, alles sah und erst schoss, wenn ein anderer den ersten Fehler machte. Er nahm die Sünden des Schusses auf sich, damit andere es nicht mussten. Das klang nach Geduld und war eine Lebensweise, bei der man den eigenen Körper als Warnung in den Raum stellte. Anselm hatte früher einmal zu schnell geschossen. Fjodor Lenkov war gestorben. Dessen Tochter Mila lebte. Das stand in keiner Liste und in jedem Gebet, das Anselm sprach.
 
 „Mario hat mir den Abbruch gegeben“, sagte Tobias in die Stille, obwohl er nicht hatte beichten wollen.
 
@@ -302,17 +302,17 @@ Sie saßen zu dritt, bis die Frühschicht vorbeiging. Tobias stand auf. Der Befe
 
 ## 12
 
-Rafael Ibáñez saß vor drei Bildschirmen und aß langsam, als könnte er Daten dadurch überlisten. Vera Antonova stand hinter ihm, einen fremden Knopf in der Hand, den sie irgendwo gefunden und behalten hatte, wie sie alles behielt, was andere verloren.
+Joaquín Ibáñez saß vor drei Bildschirmen und aß langsam, als könnte er Daten dadurch überlisten. Vera Antonova stand hinter ihm, einen fremden Knopf in der Hand, den sie irgendwo gefunden und behalten hatte, wie sie alles behielt, was andere verloren.
 
 „Prüf, ob die Liste schon draußen ist“, sagte Tobias. „Außer bei Yara und Mara. Tunguska, O-12, Hafenbehörde, irgendwen.“
 
-„Schon geprüft. Zweimal. Einmal, als Elena gesendet hat, und einmal, als Lucia Kaffee geholt hat und so tat, als wäre alles normal.“ Rafael drehte einen Schirm. „Nichts. Keine Kopie, kein Echo, kein Preis. Nur ein Rauschen über der Küche, seit Tagen. Wartungsschacht, wahrscheinlich ein Lüfter, der stirbt. Ich habe es auf die Liste gesetzt. Unter Marios Liste. Die andere.“
+„Schon geprüft. Zweimal. Einmal, als Elena gesendet hat, und einmal, als Lucia Kaffee geholt hat und so tat, als wäre alles normal.“ Joaquín drehte einen Schirm. „Nichts. Keine Kopie, kein Echo, kein Preis. Nur ein Rauschen über der Küche, seit Tagen. Wartungsschacht, wahrscheinlich ein Lüfter, der stirbt. Ich habe es auf die Liste gesetzt. Unter Marios Liste. Die andere.“
 
 „Du hast eine Liste für kaputte Lüfter?“
 
-„Ich habe Listen für alles, was ich nicht laut sagen will.“ Rafael sah Vera an und wurde ehrlich, was bei ihm selten und darum wertvoll war. „Ich schulde Tunguska Geld, Tobias. Zinsen, die wachsen, während ich schlafe. Wenn Kholod die vierzehn liest, liest er mich als Ersten, weil ich schon eine Zahl bei ihm habe.“
+„Ich habe Listen für alles, was ich nicht laut sagen will.“ Joaquín sah Vera an und wurde ehrlich, was bei ihm selten und darum wertvoll war. „Ich schulde Tunguska Geld, Tobias. Zinsen, die wachsen, während ich schlafe. Wenn Kholod die vierzehn liest, liest er mich als Ersten, weil ich schon eine Zahl bei ihm habe.“
 
-Vera legte den Knopf auf den Tisch, zwischen Tobias und die Bildschirme. „Ich sammle, was andere verlieren. Knöpfe. Namen. Rafael, wenn er sich verliert. Tunguska sammelt, was andere schulden. Das ist der Unterschied. Merken Sie sich den, wenn die Gäste fragen, warum wir Angst haben.“
+Vera legte den Knopf auf den Tisch, zwischen Tobias und die Bildschirme. „Ich sammle, was andere verlieren. Knöpfe. Namen. Joaquín, wenn er sich verliert. Tunguska sammelt, was andere schulden. Das ist der Unterschied. Merken Sie sich den, wenn die Gäste fragen, warum wir Angst haben.“
 
 „Die Gäste sind PanO, Vera. Nicht Tunguska.“
 
@@ -324,7 +324,7 @@ Die Liste war noch nicht draußen. Aber jeder an Bord wusste schon, was er Tungu
 
 ## 13
 
-Lucia zählte ihre Gruppe beim Frühstück wie Gesichter. Bruno flocht Nina die Haare. Nadia lachte zu laut über einen Witz, den keiner gemacht hatte. Ilya hörte auf die Schiffsgeräusche. Carmen verlagerte ihr Gewicht vom kaputten Knie. Rafael war nirgends zu sehen, was hieß, dass er alles sah.
+Lucia zählte ihre Gruppe beim Frühstück wie Gesichter. Bruno flocht Nina die Haare. Nadia lachte zu laut über einen Witz, den keiner gemacht hatte. Ilya hörte auf die Schiffsgeräusche. Carmen verlagerte ihr Gewicht vom kaputten Knie. Joaquín war nirgends zu sehen, was hieß, dass er alles sah.
 
 „Heute Abend kommen Gäste“, sagte Lucia. „Mara Voss, Denis Adeyemi, Lina Park. PanO. Elena hat sie gerufen, Solana hat zugestimmt, Waffen kommen in den Schrank.“
 
@@ -343,7 +343,7 @@ Nadia berührte die Tasche, in der das Comlog ihrer toten Mutter lag. „Und wen
 **[1]** Bruno vor allen antworten und die Gruppe auf den Abend einschwören. [Befehl: Lucia +1; Herz/Beziehung: Bruno −1] → 14
 **[2]** Nadia und Ilya beiseitenehmen, wo Lachen und Psalmen die Angst verdecken. [Herz/Beziehung: Nadia/Ilya +1] → 15
 **[3]** Carmen und Alba in der Krankenstation besuchen, Knie vor Stolz. [Herz/Beziehung: Carmen +1; Verletzung: Carmen, Bein] → 16
-**[4]** Rafael in seinem Bildschirmeck aufsuchen und seine Schulden beim Namen nennen. [Preis/Schulden: Rafael offen; Vorschrift/Information: Daten] → 17
+**[4]** Joaquín in seinem Bildschirmeck aufsuchen und seine Schulden beim Namen nennen. [Preis/Schulden: Joaquín offen; Vorschrift/Information: Daten] → 17
 **[5]** Mit Bruno und Nina allein reden, Familie vor Gruppe. [Herz/Beziehung: Bruno/Nina +1; Zeit: −1] → 18
 
 ## 14
@@ -420,23 +420,23 @@ Alba malte später Flügel an Carmens Rüstung, mit Kreide von Elena.
 
 ## 17
 
-Rafael aß vor seinen Bildschirmen und sah Vera an, die ihm gegenüber saß und Nähe lernte wie eine Sprache, in der sie früher nur Befehle gekannt hatte. Lucia stellte sich so, dass beide sie sehen mussten.
+Joaquín aß vor seinen Bildschirmen und sah Vera an, die ihm gegenüber saß und Nähe lernte wie eine Sprache, in der sie früher nur Befehle gekannt hatte. Lucia stellte sich so, dass beide sie sehen mussten.
 
-„Deine Schulden“, sagte sie. „Sprich sie aus, Rafael. Vor mir, nicht vor Tunguska.“
+„Deine Schulden“, sagte sie. „Sprich sie aus, Joaquín. Vor mir, nicht vor Tunguska.“
 
 „Zinsen“, sagte er. „Gestundet, sagt Mario. Gewachsen, sagt die Bank. Ich bin Spektr, ich sehe alles und sage nichts, das ist mein Beruf. Aber meine Akte bei Tunguska sagt alles und sieht nichts. Name, Betrag, Fälligkeit. Wenn Kholod kommt, muss er mich nicht verhören. Er muss nur vorlesen.“
 
-Vera legte einen Knopf auf den Tisch. „Ich sammle, was andere verlieren. Rafael verliert sich in Zahlen. Ich behalte ihn, wenn es geht.“
+Vera legte einen Knopf auf den Tisch. „Ich sammle, was andere verlieren. Joaquín verliert sich in Zahlen. Ich behalte ihn, wenn es geht.“
 
 „Verliebt und verschuldet“, sagte Lucia. „Mario hat dich trotzdem bezahlt.“
 
-„Mario hat alle bezahlt. Das ist das Problem. Jetzt schulden wir einem Verschwundenen, und Verschwundene kann man nicht zurückzahlen. Man kann sie nur vermissen oder verkaufen.“ Rafael drehte einen Schirm weg, auf dem ein Betrag blinkte, den Lucia nicht lesen wollte. „Heute Abend prüfe ich die Gäste. Keine Aufzeichnungen, hat Solana gesagt. Ich prüfe trotzdem, ob ihre Comlogs sauber sind. Nicht aus Misstrauen. Aus Beruf.“
+„Mario hat alle bezahlt. Das ist das Problem. Jetzt schulden wir einem Verschwundenen, und Verschwundene kann man nicht zurückzahlen. Man kann sie nur vermissen oder verkaufen.“ Joaquín drehte einen Schirm weg, auf dem ein Betrag blinkte, den Lucia nicht lesen wollte. „Heute Abend prüfe ich die Gäste. Keine Aufzeichnungen, hat Solana gesagt. Ich prüfe trotzdem, ob ihre Comlogs sauber sind. Nicht aus Misstrauen. Aus Beruf.“
 
 „Und wenn sie sauber sind?“
 
-„Dann esse ich mit PanO und Vera sammelt einen Knopf von Maras Uniform, wenn sie einen verliert.“ Vera lächelte nicht, aber ihre Hand blieb auf dem Tisch, nahe bei Rafaels, und das war bei ihr ein Satz mit Ausrufezeichen.
+„Dann esse ich mit PanO und Vera sammelt einen Knopf von Maras Uniform, wenn sie einen verliert.“ Vera lächelte nicht, aber ihre Hand blieb auf dem Tisch, nahe bei Joaquíns, und das war bei ihr ein Satz mit Ausrufezeichen.
 
-Rafael schuldete Tunguska mehr, als er in einem Jahr verdiente. Freigekauft war nicht frei.
+Joaquín schuldete Tunguska mehr, als er in einem Jahr verdiente. Freigekauft war nicht frei.
 
 **[Weiter → 19]**
 
@@ -609,7 +609,7 @@ Anselm saß in der Nische vor der Kapelle, die Hände leer und sichtbar, und war
 
 „Du wartest beruflich“, sagte Tobias schließlich. „Ich warte, weil ich nicht weiß, wann ich Nein sagen muss.“
 
-„Das ist derselbe Beruf, nur umgekehrt.“ Anselm faltete ein Stück Papier zu einem kleinen Vogel, langsam, mit Fingern, die eine Mk12 halten konnten und es heute nicht taten. „Ich habe einmal zu schnell geschossen. Pavel Orlov. Seine Tochter Mila lebt. Ich schreibe ihr nicht. Ich bete für sie. Das ist feige und ehrlich zugleich.“
+„Das ist derselbe Beruf, nur umgekehrt.“ Anselm faltete ein Stück Papier zu einem kleinen Vogel, langsam, mit Fingern, die eine Mk12 halten konnten und es heute nicht taten. „Ich habe einmal zu schnell geschossen. Fjodor Lenkov. Seine Tochter Mila lebt. Ich schreibe ihr nicht. Ich bete für sie. Das ist feige und ehrlich zugleich.“
 
 „Mario wusste das, als er dich setzte.“
 
@@ -659,7 +659,7 @@ Nur der Name. Bruno senkte die Schultern, einen Millimeter. Diese Frau las Namen
 
 ## 26
 
-Lucia führte die Gäste in die Messe und stellte jeden vor, langsam, wie Elena es verlangt hatte, ohne es zu verlangen. „Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz, Alba ist ihre Tochter. Rafael Ibáñez, er sieht alles und sagt nichts. Tobias Rehn. Pablo Reyes. Inés Duarte, ihre Mutter sitzt dort. Vera Antonova. Anselm Vogt. Céleste Arnaud. Miriam Kade. Ruth Kaminski ist nicht hier, sie sieht zu.“
+Lucia führte die Gäste in die Messe und stellte jeden vor, langsam, wie Elena es verlangt hatte, ohne es zu verlangen. „Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz, Alba ist ihre Tochter. Joaquín Ibáñez, er sieht alles und sagt nichts. Tobias Rehn. Pablo Reyes. Inés Duarte, ihre Mutter sitzt dort. Vera Antonova. Anselm Vogt. Céleste Arnaud. Miriam Kade. Ruth Kaminski ist nicht hier, sie sieht zu.“
 
 Denis schrieb jeden Namen auf, mit Familien dahinter, wo Lucia sie nannte. Mara wiederholte keinen, aber Lucia sah, wie sie jeden hörte, als legte sie ihn an einen Platz, an dem er nicht verloren ging.
 
@@ -689,7 +689,7 @@ Bruno starrte sie an. „Das ist deine Strafe fürs Schreien?“
 
 Er führte Mara, Denis und Lina durch Werkstatt und Korridore, zeigte Pumpen, Türen, den versiegelten Waffenschrank, die Kapelle von außen und die Küche nur durch die Tür, weil Elena ihn mit einem Löffel bedrohte, halb im Scherz.
 
-„Hier schlafen Kinder“, sagte Bruno vor Sektion C. „Nina, Alba, Familien. Frau Alvarez mit den Zwillingen wohnt dort. Wenn Tunguska kommt und Akten liest, liest es diese Türen als Schulden. Merken Sie sich das, Leutnantin, wenn Sie Berichte schreiben.“
+„Hier schlafen Kinder“, sagte Bruno vor Sektion C. „Nina, Alba, Familien. Frau Medina mit den Zwillingen wohnt dort. Wenn Tunguska kommt und Akten liest, liest es diese Türen als Schulden. Merken Sie sich das, Leutnantin, wenn Sie Berichte schreiben.“
 
 „Ich schreibe Namen“, sagte Mara.
 
@@ -717,7 +717,7 @@ Elena empfing die Gäste in der Küche, mit einem Topf, der nie ganz leer wurde,
 
 Lucia sah zu, wie Elena die Gäste in Menschen verwandelte, indem sie ihnen Aufgaben gab: Brot schneiden, Wasser tragen, Alba einen Stuhl für Carmens Knie bringen. Wer half, konnte nicht gleichzeitig verhören. Das war Elenas Ordnung, älter als jede Liste.
 
-„Du lernst“, sagte Elena zu Mara, die Schüsseln trug und inzwischen wusste, dass Inés extra Brot für ihre Mutter bekam und Rafael seine Bildschirme erst zurück, wenn er gegessen hatte.
+„Du lernst“, sagte Elena zu Mara, die Schüsseln trug und inzwischen wusste, dass Inés extra Brot für ihre Mutter bekam und Joaquín seine Bildschirme erst zurück, wenn er gegessen hatte.
 
 „Ich esse und höre zu.“
 
@@ -801,7 +801,7 @@ Tobias stand auf, ruhig, die Hände leer. „Esst. Elena hat gekocht. Das ist de
 
 ## 32
 
-Tobias blieb stehen, bis auch Rafael die Bildschirme weglegte. „Mario hat mich gesetzt, damit jemand den Abbruch befehlen darf. Nicht aus Feigheit. Aus Liebe. Lucia führt die Menschen, weil sie sie kennt. Ich bremse, weil ich weiß, wohin Führen ohne Bremse geht: in einen Korridor, in dem Kinder schlafen und Schüsse fallen, die man nicht zurücknehmen kann.“
+Tobias blieb stehen, bis auch Joaquín die Bildschirme weglegte. „Mario hat mich gesetzt, damit jemand den Abbruch befehlen darf. Nicht aus Feigheit. Aus Liebe. Lucia führt die Menschen, weil sie sie kennt. Ich bremse, weil ich weiß, wohin Führen ohne Bremse geht: in einen Korridor, in dem Kinder schlafen und Schüsse fallen, die man nicht zurücknehmen kann.“
 
 Miriam sah ihn an. Céleste nickte, stolz und müde. Anselm saß still und wartete, wie immer.
 
@@ -897,7 +897,7 @@ Elena servierte, und Tobias folgte ihr mit Schüsseln, weil Helfen leichter war 
 
 „Du hast ihn nicht weggeräumt“, sagte Tobias leise.
 
-„Mario sitzt dort, seit wir auf diesem Schiff sind. Wenn ich den Stuhl wegräume, erkläre ich ihn für tot. Das tue ich nicht ohne Körper, ohne Cube, ohne Nachricht.“ Elena füllte Carmens Teller und stellte einen Stuhl für ihr Knie zurecht. „Inés bekommt extra Brot für ihre Mutter. Rafael bekommt seine Bildschirme zurück, wenn er gegessen hat. Nina und Alba zuerst. Das ist meine Liste, Tobias. Sie hat keine Punkte und keine SWC. Sie hat Hunger und Namen.“
+„Mario sitzt dort, seit wir auf diesem Schiff sind. Wenn ich den Stuhl wegräume, erkläre ich ihn für tot. Das tue ich nicht ohne Körper, ohne Cube, ohne Nachricht.“ Elena füllte Carmens Teller und stellte einen Stuhl für ihr Knie zurecht. „Inés bekommt extra Brot für ihre Mutter. Joaquín bekommt seine Bildschirme zurück, wenn er gegessen hat. Nina und Alba zuerst. Das ist meine Liste, Tobias. Sie hat keine Punkte und keine SWC. Sie hat Hunger und Namen.“
 
 „Und Mara?“
 
@@ -921,7 +921,7 @@ Nach dem Essen legte Elena die Liste auf Papier auf den Küchentisch, von Hand a
 
 Alle standen in Küche und Tür. Ruth fehlte und sah zu, von irgendwo.
 
-Mara las: „Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz. Rafael Ibáñez. Tobias Rehn. Pablo Reyes. Inés Duarte. Vera Antonova. Anselm Vogt. Céleste Arnaud. Miriam Kade. Ruth Kaminski.“
+Mara las: „Lucia Ferrer. Bruno Salas. Nadia Okafor. Ilya Sorokin. Carmen Ruiz. Joaquín Ibáñez. Tobias Rehn. Pablo Reyes. Inés Duarte. Vera Antonova. Anselm Vogt. Céleste Arnaud. Miriam Kade. Ruth Kaminski.“
 
 Bei jedem Namen nickte jemand. Denis schrieb mit. Lina sagte Funmis Namen mit, als Nadia ihn flüsterte.
 
@@ -935,13 +935,13 @@ An der Wand stand Kreide: *PanO raus. Tunguska raus. Mario wo?* Darunter: *Elena
 
 **[1]** Lucia selbst die Namen noch einmal sprechen lassen, mit Familien dahinter. [Befehl: Lucia +1; Herz/Beziehung: Besatzung +1] → 38
 **[2]** Nadia Funmis Namen in die Küche sprechen lassen, bis er kein Aktenzeichen ist. [Herz/Beziehung: Nadia +1; Gedenkliste: Funmi] → 39
-**[3]** Rafael und Vera die Papierliste gegen die Daten prüfen lassen. [Vorschrift/Information: Liste; Preis/Schulden: Rafael] → 40
+**[3]** Joaquín und Vera die Papierliste gegen die Daten prüfen lassen. [Vorschrift/Information: Liste; Preis/Schulden: Joaquín] → 40
 **[4]** Carmen und Bruno an den Küchentisch holen, Knie und Stolz vor Liste. [Herz/Beziehung: Carmen/Bruno +1] → 41
 **[5]** Ruth die Liste ans Fenster bringen, Gruppe drei liest allein. [Herz/Beziehung: Ruth +1; Vorschrift/Information: Gruppe 3] → 42
 
 ## 38
 
-Lucia nahm das Papier, obwohl Mara es gelesen hatte, und las es noch einmal, anders. „Lucia Ferrer, Ninas Mutter. Bruno Salas, Ninas Vater, schlechter Verlierer. Nadia Okafor, Funmis Tochter. Ilya Sorokin, Grenzer, zitiert Psalmen falsch. Carmen Ruiz, Albas Mutter, Knie kaputt, flucht liebevoll. Rafael Ibáñez, sieht alles, sagt nichts, schuldet Tunguska Zinsen. Tobias Rehn, trägt den Abbruch. Pablo Reyes, Solanas Neffe, trägt Wasser. Inés Duarte, pflegt ihre Mutter, die Namen vergisst. Vera Antonova, sammelt Knöpfe, Angst vor Nähe. Anselm Vogt, wartet. Céleste Arnaud, hasst Lügen, auch eigene. Miriam Kade, heilt und schweigt. Ruth Kaminski, allein, sieht Menschen durchs Zielfernrohr.“
+Lucia nahm das Papier, obwohl Mara es gelesen hatte, und las es noch einmal, anders. „Lucia Ferrer, Ninas Mutter. Bruno Salas, Ninas Vater, schlechter Verlierer. Nadia Okafor, Funmis Tochter. Ilya Sorokin, Grenzer, zitiert Psalmen falsch. Carmen Ruiz, Albas Mutter, Knie kaputt, flucht liebevoll. Joaquín Ibáñez, sieht alles, sagt nichts, schuldet Tunguska Zinsen. Tobias Rehn, trägt den Abbruch. Pablo Reyes, Solanas Neffe, trägt Wasser. Inés Duarte, pflegt ihre Mutter, die Namen vergisst. Vera Antonova, sammelt Knöpfe, Angst vor Nähe. Anselm Vogt, wartet. Céleste Arnaud, hasst Lügen, auch eigene. Miriam Kade, heilt und schweigt. Ruth Kaminski, allein, sieht Menschen durchs Zielfernrohr.“
 
 Denis schrieb alles auf, Seite um Seite. „So“, sagte er. „Jetzt sind sie Menschen in meinem Buch. Mit Familien dahinter.“
 
@@ -983,23 +983,23 @@ Lucia schrieb Funmis Namen mit Kreide an die Wand. Kein Aktenzeichen.
 
 ## 40
 
-Rafael legte die Papierliste neben seine Bildschirme und prüfte Zeile für Zeile, Vera hinter ihm wie ein Schatten, der Knöpfe sammelte und trotzdem blieb.
+Joaquín legte die Papierliste neben seine Bildschirme und prüfte Zeile für Zeile, Vera hinter ihm wie ein Schatten, der Knöpfe sammelte und trotzdem blieb.
 
 „Papier stimmt“, sagte er. „293 Punkte, 6,5 SWC, drei Gruppen, zwei Lieutenants, Ruth allein. Keine Kopie draußen, kein Echo bei Tunguska, kein Preis. Nur das Rauschen über der Küche. Lüfter, wahrscheinlich. Ich setze es auf die Wartungsliste.“
 
 „Du hast eine Liste für alles, was du nicht laut sagen willst“, sagte Lucia.
 
-„Ich habe Schulden, die ich nicht laut sagen will. Das ist schlimmer.“ Rafael sah Vera an und wurde ehrlich. „Wenn Kholod kommt, liest er mich als Ersten. Zinsen, Fälligkeit, Betrag. Mario hat gestundet, nicht gelöscht. Freigekauft ist nicht frei, Lucia. Das gilt für uns alle, nur bei mir steht es in Zahlen.“
+„Ich habe Schulden, die ich nicht laut sagen will. Das ist schlimmer.“ Joaquín sah Vera an und wurde ehrlich. „Wenn Kholod kommt, liest er mich als Ersten. Zinsen, Fälligkeit, Betrag. Mario hat gestundet, nicht gelöscht. Freigekauft ist nicht frei, Lucia. Das gilt für uns alle, nur bei mir steht es in Zahlen.“
 
-Vera legte einen Knopf auf die Papierliste, auf Rafaels Namen. „Ich sammle, was andere verlieren. Rafael verliert sich in Zahlen. Ich behalte ihn, wenn es geht. Tunguska sammelt, was andere schulden. Das ist der Unterschied. Merken Sie sich den, Mara, wenn die Papiere kommen.“
+Vera legte einen Knopf auf die Papierliste, auf Joaquíns Namen. „Ich sammle, was andere verlieren. Joaquín verliert sich in Zahlen. Ich behalte ihn, wenn es geht. Tunguska sammelt, was andere schulden. Das ist der Unterschied. Merken Sie sich den, Mara, wenn die Papiere kommen.“
 
-Mara stand in der Tür, von außen, wie Gäste standen, und hörte zu, ohne zu schreiben. Denis schrieb für sie. „Rafael Ibáñez“, las er vor. „Sieht alles, sagt nichts, verliebt in Vera, schuldet Tunguska Zinsen. Ist das richtig so?“
+Mara stand in der Tür, von außen, wie Gäste standen, und hörte zu, ohne zu schreiben. Denis schrieb für sie. „Joaquín Ibáñez“, las er vor. „Sieht alles, sagt nichts, verliebt in Vera, schuldet Tunguska Zinsen. Ist das richtig so?“
 
-Rafael lachte ohne Freude. „Schreib auch: Er bleibt. Trotz Zinsen. Mario hat ihn bezahlt, Vera hält ihn, Elena füttert ihn. Das ist seine Akte, die wahre.“
+Joaquín lachte ohne Freude. „Schreib auch: Er bleibt. Trotz Zinsen. Mario hat ihn bezahlt, Vera hält ihn, Elena füttert ihn. Das ist seine Akte, die wahre.“
 
 Lucia nahm das Papier zurück, bevor ein Bildschirm es kopieren konnte. „Die Liste bleibt auf Papier, in der Küche. Daten können gelöscht werden. Papier kann verbrennen. Menschen können bleiben, wenn jemand sie liest.“
 
-Rafael aß endlich. Das Rauschen über der Küche blieb.
+Joaquín aß endlich. Das Rauschen über der Küche blieb.
 
 **[Weiter → 43]**
 
@@ -1035,7 +1035,7 @@ Lucia brachte die Papierliste ans Fenster, wo Ruth stand, den Koffer mit dem zer
 
 „Lies sie“, sagte Lucia. „Gruppe drei liest allein, aber sie liest.“
 
-Ruth las langsam, ohne die Lippen zu bewegen. „Lucia. Bruno. Nadia. Ilya. Carmen. Rafael. Tobias. Pablo. Inés. Vera. Anselm. Céleste. Miriam. Ruth.“ Sie sah auf. „Vierzehn. Einer fehlt. Sieben Punkte. Ein Quartiermeister ohne Waffe, der nur zählt, weil er da ist.“
+Ruth las langsam, ohne die Lippen zu bewegen. „Lucia. Bruno. Nadia. Ilya. Carmen. Joaquín. Tobias. Pablo. Inés. Vera. Anselm. Céleste. Miriam. Ruth.“ Sie sah auf. „Vierzehn. Einer fehlt. Sieben Punkte. Ein Quartiermeister ohne Waffe, der nur zählt, weil er da ist.“
 
 „Du glaubst auch, dass Mario sich gestrichen hat.“
 
@@ -1121,7 +1121,7 @@ Tobias schwieg. Dann: „Und wenn ich abbreche und du recht hast?“
 
 Wie aufs Stichwort rief Elena aus der Küche. Sie gingen hinein, und Mara stand am Becken, das Wasser kalt, und blieb. Denis schrieb: *Lucia führt. Tobias bremst. Elena kocht. Ruth sieht. Solana fährt.* Dann sah er Lucia an, ob er es stehen lassen durfte.
 
-„Schreib auch: Bruno schreit und isst trotzdem. Nadia lacht zu laut. Carmen trägt Knie und Tür. Rafael schuldet Zinsen und bleibt.“ Lucia nahm ein Tuch. „Papier, Denis. Mit Familien dahinter. Wenn Tunguska kommt, liest es Akten. Wir lesen dein Buch.“
+„Schreib auch: Bruno schreit und isst trotzdem. Nadia lacht zu laut. Carmen trägt Knie und Tür. Joaquín schuldet Zinsen und bleibt.“ Lucia nahm ein Tuch. „Papier, Denis. Mit Familien dahinter. Wenn Tunguska kommt, liest es Akten. Wir lesen dein Buch.“
 
 Tobias wusch Teller. Ein Befehl, den man geschenkt bekam, wog schwerer als einer, den man sich nahm.
 
@@ -1199,13 +1199,13 @@ Draußen schrieb Tunguska eine Nachricht mit Siegel.
 
 ## 49
 
-Rafael kam in die Messe, Gesicht hell vor Angst, Vera hinter ihm. Lucia stand auf. Tobias auch. Elena stellte einen Topf auf den Tisch.
+Joaquín kam in die Messe, Gesicht hell vor Angst, Vera hinter ihm. Lucia stand auf. Tobias auch. Elena stellte einen Topf auf den Tisch.
 
-„Nachricht von Tunguska“, sagte Rafael. „Offiziell. Mit Siegel.“
+„Nachricht von Tunguska“, sagte Joaquín. „Offiziell. Mit Siegel.“
 
 „Lies sie laut“, sagte Elena. „Papiere muss man laut lesen, damit sie nicht im Dunkeln wachsen.“
 
-Rafael las: „*Tunguska-Audit angekündigt. Datenkern zu sichern und zu prüfen. Schulden- und Cube-Akten von Nomadenfamilien. Liste mit vierzehn Namen als Beweisstück. Anwesenheit Mara Voss vermerkt. Dmitri Kholod, Auditor.*“
+Joaquín las: „*Tunguska-Audit angekündigt. Datenkern zu sichern und zu prüfen. Schulden- und Cube-Akten von Nomadenfamilien. Liste mit vierzehn Namen als Beweisstück. Anwesenheit Mara Voss vermerkt. Dmitri Kholod, Auditor.*“
 
 „Frist?“, fragte Solana.
 
@@ -1229,7 +1229,7 @@ Eintrag geschafft: Bez:Besatzung+1
 **[1]** Lucia bleibt stehen und hält die Messe mit Namen, nicht mit Befehlen. [Befehl: Lucia +1; Herz/Beziehung: Besatzung +1] → 50
 **[2]** Tobias tritt neben Lucia und sagt den Abbruch noch einmal, diesmal als Schutz. [Befehl: beide +1; Ruf Besatzung: +1] → 51
 **[3]** Solana auf die Brücke folgen und die Frist als Kurs lesen. [Vorschrift/Information: Audit; Zeit: +1] → 52
-**[4]** Rafael und Vera die Nachricht prüfen lassen, Daten gegen Angst. [Vorschrift/Information: Kholod; Preis/Schulden: Rafael] → 53
+**[4]** Joaquín und Vera die Nachricht prüfen lassen, Daten gegen Angst. [Vorschrift/Information: Kholod; Preis/Schulden: Joaquín] → 53
 **[5]** Carmen und Bruno die Kinder in ihre Kabinen bringen lassen, Hände statt Papiere. [Herz/Beziehung: Carmen/Bruno +1; Ruf Besatzung: +1] → 54
 
 ## 50
@@ -1292,21 +1292,21 @@ Lucia ging zurück in die Messe. Elena entschied in der Küche, nicht in der Mes
 
 ## 53
 
-Rafael zeigte die Nachricht auf drei Bildschirmen, als würde Wiederholung sie weniger wahr machen. Vera stand hinter ihm, ein Knopf in der Hand, Angst vor Nähe und trotzdem nah.
+Joaquín zeigte die Nachricht auf drei Bildschirmen, als würde Wiederholung sie weniger wahr machen. Vera stand hinter ihm, ein Knopf in der Hand, Angst vor Nähe und trotzdem nah.
 
-„Kholod weiß alles“, sagte Rafael. „Liste, Punkte, SWC, zwei Lieutenants, Mario weg, Elena Köchin, Mara an Bord. Er weiß, dass ich Tunguska Geld schulde. Er weiß, dass Vera Knöpfe sammelt, wahrscheinlich weiß er die Farbe. Daten sind seine Küche, Lucia. Er kocht Preise.“
+„Kholod weiß alles“, sagte Joaquín. „Liste, Punkte, SWC, zwei Lieutenants, Mario weg, Elena Köchin, Mara an Bord. Er weiß, dass ich Tunguska Geld schulde. Er weiß, dass Vera Knöpfe sammelt, wahrscheinlich weiß er die Farbe. Daten sind seine Küche, Lucia. Er kocht Preise.“
 
 „Kannst du den Datenkern löschen?“, fragte Lucia.
 
-„Kann ich? Ja. Darf ich? Das ist Tobias' Frage. Soll ich? Das ist deine. Werde ich erwischt? Das ist meine.“ Rafael lachte ohne Freude. „Mario hat mich bezahlt, obwohl ich Tunguska schulde. Er hat Vera bezahlt, obwohl sie Angst vor Nähe hat. Er hat uns alle bezahlt, um Akten zu löschen, die unsere Familien verkaufen. Wenn Kholod kommt, wird er sagen, wir seien Diebe. Er hat recht, auf Papier. Auf Papier sind wir alle schuldig.“
+„Kann ich? Ja. Darf ich? Das ist Tobias' Frage. Soll ich? Das ist deine. Werde ich erwischt? Das ist meine.“ Joaquín lachte ohne Freude. „Mario hat mich bezahlt, obwohl ich Tunguska schulde. Er hat Vera bezahlt, obwohl sie Angst vor Nähe hat. Er hat uns alle bezahlt, um Akten zu löschen, die unsere Familien verkaufen. Wenn Kholod kommt, wird er sagen, wir seien Diebe. Er hat recht, auf Papier. Auf Papier sind wir alle schuldig.“
 
-Vera legte den Knopf auf den Tisch. „Ich sammle, was andere verlieren. Knöpfe, Namen, Rafael, wenn er sich verliert. Tunguska sammelt, was andere schulden. Das ist der Unterschied. Merken Sie sich den, Lucia, wenn die Papiere kommen.“
+Vera legte den Knopf auf den Tisch. „Ich sammle, was andere verlieren. Knöpfe, Namen, Joaquín, wenn er sich verliert. Tunguska sammelt, was andere schulden. Das ist der Unterschied. Merken Sie sich den, Lucia, wenn die Papiere kommen.“
 
 Lucia sah auf die Bildschirme: Namen, Preise, Fristen.
 
 „Prüf weiter“, sagte sie. „Und iss. Elena hat Suppe für danach.“
 
-Rafael aß langsam, Vera blieb nah, und das Rauschen über der Küche war für einen Moment weg, als hielte jemand den Atem an. Lucia ging zurück in die Messe, wo die Frist lief und Elena einen Teller in der Hand hielt, den sie noch nicht abgestellt hatte.
+Joaquín aß langsam, Vera blieb nah, und das Rauschen über der Küche war für einen Moment weg, als hielte jemand den Atem an. Lucia ging zurück in die Messe, wo die Frist lief und Elena einen Teller in der Hand hielt, den sie noch nicht abgestellt hatte.
 
 **[Weiter → 55]**
 
@@ -1360,7 +1360,7 @@ Elena setzte sich gegenüber, müde und stark, eine Frau, die einen Mann geliebt
 
 Lucia las es als Verrat, einen Herzschlag lang: Elena gab einer PanO-Offizierin den Stuhl des verschwundenen Mannes, vor vierzehn Menschen, die Mario bezahlt und Elena verschickt hatte. Tobias las es als Befehl: Abbrechen, Führen, Essen, Bleiben — ein Satz, der alle Befehle ersetzte. Beide irrten sich. Elena fütterte einen Menschen, der da war, an einem Platz, der leer stand, weil Plätze den Lebenden gehörten, bis die Toten zurückkamen und sich beschwerten.
 
-Mara aß. Denis schrieb nebenan ins Papierbuch: *Fünfzehnter Teller. Elena entscheidet in der Küche.* Lina schrieb June: *Ich habe Angst, ich habe gegessen, und Funmi heißt Funmi.* Nina lehnte sich an Bruno, Alba an Carmen. Nadia lachte nicht, aber sie aß. Ilya zitierte einen Psalm, falsch und leise. Rafael legte die Bildschirme weg. Vera behielt einen Knopf. Anselm wartete, Hände sichtbar. Céleste und Miriam schwiegen, was Einigkeit bedeutete. Inés fütterte ihre Mutter, die Mara Schwester nannte. Pablo trug Wasser. Ruth stand am Fenster und sah Menschen statt Ziele. Solana fuhr das Schiff durch Sterne, die keine Preise kannten.
+Mara aß. Denis schrieb nebenan ins Papierbuch: *Fünfzehnter Teller. Elena entscheidet in der Küche.* Lina schrieb June: *Ich habe Angst, ich habe gegessen, und Funmi heißt Funmi.* Nina lehnte sich an Bruno, Alba an Carmen. Nadia lachte nicht, aber sie aß. Ilya zitierte einen Psalm, falsch und leise. Joaquín legte die Bildschirme weg. Vera behielt einen Knopf. Anselm wartete, Hände sichtbar. Céleste und Miriam schwiegen, was Einigkeit bedeutete. Inés fütterte ihre Mutter, die Mara Schwester nannte. Pablo trug Wasser. Ruth stand am Fenster und sah Menschen statt Ziele. Solana fuhr das Schiff durch Sterne, die keine Preise kannten.
 
 „Morgen suchen wir Mario“, sagte Mara schließlich und legte den Löffel hin. „Oder seine Spur. Oder die Wahrheit, warum er sich gestrichen hat.“
 

@@ -136,7 +136,7 @@ Gegenwart: NC 72. Alter wie im Charakterbuch.
 | Mara Voss | 34 |
 | Denis Adeyemi | 41 |
 | Lina Park | 19 |
-| Akari Tanabe | 47 |
+| Akari Shimada | 47 |
 | Daichi Mori | 38 |
 | Yuna Kisaragi | 41 |
 | Shohei Iwata | 52 |
@@ -166,7 +166,7 @@ Gleichzeitig mit Band 1, nicht danach. [Sshae](charaktere.html#figur-6), [Vorn](
 
 ### Band 2 · Paper Flag — Shinju, Shindenbutai und Kestrel | titel-paper-flag
 
-Nach Band 1, auf Shinju. Mara wird befohlen, nicht eingeladen, und bringt Porto Azul mit. [Akari Tanabe](charaktere.html#figur-47), [Daichi Mori](charaktere.html#figur-48) und [Yuna Kisaragi](charaktere.html#figur-49) haben den Uprising selbst erlebt, jeder anders; für [Shohei Iwata](charaktere.html#figur-50), [Rin Hoshino](charaktere.html#figur-51) und [Kenjiro Sato](charaktere.html#figur-52) ist er Familie, Schule und Hof. [Vivian Cross](charaktere.html#figur-55) führt Kestrel über Mara, [Noah Bennett](charaktere.html#figur-56) klärt für sie auf.
+Nach Band 1, auf Shinju. Mara wird befohlen, nicht eingeladen, und bringt Porto Azul mit. [Akari Shimada](charaktere.html#figur-47), [Daichi Mori](charaktere.html#figur-48) und [Yuna Kisaragi](charaktere.html#figur-49) haben den Uprising selbst erlebt, jeder anders; für [Shohei Iwata](charaktere.html#figur-50), [Rin Hoshino](charaktere.html#figur-51) und [Kenjiro Sato](charaktere.html#figur-52) ist er Familie, Schule und Hof. [Vivian Cross](charaktere.html#figur-55) führt Kestrel über Mara, [Noah Bennett](charaktere.html#figur-56) klärt für sie auf.
 
 [Roman lesen](roman2.html)
 
@@ -194,9 +194,9 @@ Mara Voss steht vor einer Entscheidung, deren Preis andere mitbezahlen könnten.
 |---|---|---|
 | [Mara Voss](charaktere.html#figur-1) · [Denis Adeyemi](charaktere.html#figur-2) · [Lina Park](charaktere.html#figur-3) | Paradiso-Krieg als Ausbildung und Dienstgerücht, Uprising aus den Nachrichten | Befehlskette, ALEPH-Audit, Cube-Frage bei jedem Toten |
 | [Sshae](charaktere.html#figur-6) · [Vorn](charaktere.html#figur-7) · [Ithil](charaktere.html#figur-8) · [Othae](charaktere.html#figur-9) | Krieg als Alltag, Infiltration als Beruf | Samen vor Menschen verstecken; Ithil kennt nur Tarnung als Kindheit |
-| [Akari Tanabe](charaktere.html#figur-47) · [Daichi Mori](charaktere.html#figur-48) · [Yuna Kisaragi](charaktere.html#figur-49) | Uprising selbst erlebt, jeder anders | Papierflagge als Eid und als Falle |
+| [Akari Shimada](charaktere.html#figur-47) · [Daichi Mori](charaktere.html#figur-48) · [Yuna Kisaragi](charaktere.html#figur-49) | Uprising selbst erlebt, jeder anders | Papierflagge als Eid und als Falle |
 | [Shohei Iwata](charaktere.html#figur-50) · [Rin Hoshino](charaktere.html#figur-51) · [Kenjiro Sato](charaktere.html#figur-52) | Uprising als Familie, Schule, Hof | Shinju als Zuhause, nicht als Posten |
 | [Vivian Cross](charaktere.html#figur-55) · [Noah Bennett](charaktere.html#figur-56) | Neue Sektor-Armee Kestrel auf Shinju | Mara als Werkzeug, das man benutzt und ablegt |
 | [Mario Quintana](charaktere.html#figur-57) · [Elena Quintana](charaktere.html#figur-58) · [Lucia Ferrer](charaktere.html#figur-59) · [Tobias Rehn](charaktere.html#figur-66) · [Ruth Kaminski](charaktere.html#figur-72) | Wotan und B4ckd00r: Tore und Daten | Liste mit zwei Befehlen, Schiff als Familie und Firma |
 | [Claire Vasseur](charaktere.html#figur-14) · [ALEPH-Auditinstanz A-12](charaktere.html#figur-46) | O-12-Ordnung über den Blöcken, Audit als Waffe | Niemand ist unbeobachtet, auch nicht die Guten |
-| [Sela Armitage · Kian Osei · Prisha Nair](charaktere4.html) | Special Situations Section: die Abteilung, der die Nomaden die Nacht auf der Bakunin zuschreiben | Zwei Seiten, zwei Wahrheiten über dieselbe Nacht |
+| [Sela Armitage · Kian Boateng · Prisha Nair](charaktere4.html) | Special Situations Section: die Abteilung, der die Nomaden die Nacht auf der Bakunin zuschreiben | Zwei Seiten, zwei Wahrheiten über dieselbe Nacht |

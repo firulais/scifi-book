@@ -8,7 +8,7 @@
 
 Dieses Missionsbuch gehört zum Roman *Paper Flag*. Mara Voss wurde nicht gefragt. Sie wurde befohlen: weg aus Porto Azul, hinauf nach Shinju, einem Wüstenplaneten, auf dem die Shindenbutai — die neue Sektor-Armee der Japanese Secessionist Army — die Autorität des Greater Independent Japan und seines Kaisers behauptet, während die Kestrel Colonial Force von PanOceania denselben Boden als Kolonie sichern will. Eine Flagge aus Papier: Anerkennung, die man zerreißen kann. Der Roman erzählt, was ein Name kostet, wenn ein Staat dafür sterben soll. Dieses Buch macht aus jedem der fünf Akte eine Mission für zwei Spieler: PanOceania/Kestrel gegen die Shindenbutai, immer mit Briefing beider Seiten und immer mit einer dritten Kraft, dem Auto-Player, der seine eigenen Ziele verfolgt.
 
-Ohne Roman spielbar; mit Roman weißt du, warum Mara beide Namen ausspricht, Denis Papier führt, Lina einen Brief nicht öffnet und Tanabe fehlerhafte Kalligrafie verbrennt.
+Ohne Roman spielbar; mit Roman weißt du, warum Mara beide Namen ausspricht, Denis Papier führt, Lina einen Brief nicht öffnet und Shimada fehlerhafte Kalligrafie verbrennt.
 
 **Ehrlich vorweg: Dieses Missionsbuch ist nicht playgetestet und nicht balanciert.** Kein Playtest heißt: Vorteile, Alarmstufen, Punktwerte und Auto-Player-Züge sind gesetzt, nicht geprüft. Wenn eine Mission an eurem Tisch kippt, ist das kein Regelbruch, sondern der erwartete Fall. Passt sie an euren Tisch an, notiert es auf dem Spielstand und spielt weiter. Wer Balance verspricht, ohne gespielt zu haben, verkauft euch eine Flagge aus Papier.
 
@@ -72,7 +72,7 @@ Am Tisch gilt: Der Ausgang verändert den Roman, kein Wurf löscht eine Figur. M
 An Kipppunkten würfelt der Spezialist wie in Infinity: **W20 ≤ WIP der Figur**. Es gibt keine festen Erschwernisse oder Erleichterungen an einzelnen Zielen. Jeder passende Vorteil gibt **+3 auf den WIP-Wert, höchstens +6**; je Alarmstufe über 1 gilt **−3**. **Jede Mission startet mit dem Alarm aus dem Roman (ohne Roman: 1), Maximum ist 3** (Alarm 2 = −3, Alarm 3 = −6); Ein gelungener Wurf senkt den Alarm um 1, nicht unter 1. Misslungen: Alarm +1, Zeitverlust oder neue Schuld. Ohne Würfel: einigen und Preis eintragen; er steht bei jeder Mission.
 
 ### Zustandstransfer
-Nach jeder Mission eintragen: **Alarmstufe 1–3** (Endstand notieren; die nächste Mission beginnt mit diesem Stand), **Ruf je Fraktion**, **Schulden/Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Tanabe–Kaiserhof, Yuna–tote Kameradin, Reiko–Akte über Mara), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
+Nach jeder Mission eintragen: **Alarmstufe 1–3** (Endstand notieren; die nächste Mission beginnt mit diesem Stand), **Ruf je Fraktion**, **Schulden/Verrat mit Namen**, **Beziehungen** (Mara–Tomas, Denis–Aisha, Lina–June, Shimada–Kaiserhof, Yuna–tote Kameradin, Reiko–Akte über Mara), **psychische Belastung**, **Andenken und Gedenkliste**. Kein Tod ohne Namen.
 
 ### Briefing beider Seiten und Intrigen
 Jede Mission beginnt mit zwei Briefings: PanOceania / Kestrel und die Shindenbutai (JSA) sagen jeweils aus eigener Sicht, was ihr Auftrag ist, was sie gewinnen können und welchen Preis sie fürchten. Lest beide, bevor ihr aufstellt — wer nur das eigene liest, kennt den Befehl, aber nicht den Krieg. Dazu kommen zwei Teams plus Auto-Player als echte Figuren mit eigenem Ziel, Information und Preis — Yu Jing über Mei-Lin Zhao, O-12 über Claire Vasseur, ALEPH-Audit A-12, ein Nomad-Händler, die Siedler und in Mission 3 und 5 Reiko Amamiya, die dann **nicht** im Shindenbutai-Team steht, sondern als dritte Kraft auf dem Tisch. Jede Auto-Player-Figur handelt am Ende von Runde 1 und 2 nach der Tabelle unten. Niemand steuert sie. Konflikt ist Anspruch gegen Anspruch: Anerkennung als Waffe, Flaggen als Verträge, Veteranen als Kapital, Ehre als Währung, die andere ausgeben.
@@ -114,9 +114,9 @@ Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstär
 
 **PanOceania / Kestrel:** Mara Voss (Anführerin), Denis Adeyemi (Hacker, Papierbuch), Lina Park (Fusilierin), Oberstin Vivian Cross (Vorgesetzte vor Ort), Noah Bennett (Scarecrow-Aufklärer). Ibarra bleibt ferne Unterschrift; Tomas, June, Aisha sind Briefe und Rechnungen, nie Zielscheiben.
 
-**Shindenbutai:** Kommandantin Akari Tanabe, Senku-Sergeant Daichi Mori, Raiden-Veteranin Yuna Kisaragi, Jizamurai-Reservist Shohei Iwata (nur bis Akt 4, siehe Mission 4/5), Nokizaru-Aufklärerin Rin Hoshino, Hatamoto-Gardist Kenjiro Sato, Tokusetsu-Ärztin Dr. Hana Fujiwara. **Kempeitai-Beobachterin Reiko Amamiya gehört nicht zum Team und in keine Liste** — sie steht in Mission 3 und 5 als Auto-Player-Figur auf dem Tisch (siehe oben), sonst beobachtet sie über Berichte. **In den Listen vermerkt (benannte Verstärkung, 150 wie 300 Punkte): Sota Nakamura und Ren Takahashi** — sie füllen die Shindenbutai-Listen auf, sind keine Briefing-Figuren und ersetzen keine Kernfigur. **Ab Mission 5 steht Akiko Iwata statt des toten Shohei im Team** (Siedlerin/Zeugin, keine Soldatin). Keine Zielscheibe mit Flagge: Familien, Felder, Tote, ein Kaiser, an den manche glauben und an dessen Sprecher andere zweifeln.
+**Shindenbutai:** Kommandantin Akari Shimada, Senku-Sergeant Daichi Mori, Raiden-Veteranin Yuna Kisaragi, Jizamurai-Reservist Shohei Iwata (nur bis Akt 4, siehe Mission 4/5), Nokizaru-Aufklärerin Rin Hoshino, Hatamoto-Gardist Kenjiro Sato, Tokusetsu-Ärztin Dr. Hana Fujiwara. **Kempeitai-Beobachterin Reiko Amamiya gehört nicht zum Team und in keine Liste** — sie steht in Mission 3 und 5 als Auto-Player-Figur auf dem Tisch (siehe oben), sonst beobachtet sie über Berichte. **In den Listen vermerkt (benannte Verstärkung, 150 wie 300 Punkte): Sota Nakamura und Ren Takahashi** — sie füllen die Shindenbutai-Listen auf, sind keine Briefing-Figuren und ersetzen keine Kernfigur. **Ab Mission 5 steht Akiko Iwata statt des toten Shohei im Team** (Siedlerin/Zeugin, keine Soldatin). Keine Zielscheibe mit Flagge: Familien, Felder, Tote, ein Kaiser, an den manche glauben und an dessen Sprecher andere zweifeln.
 
-**Auto-Player/Zivilisten (echte Figuren, keine Listenfiguren):** Mei-Lin Zhao, Claire Vasseur, A-12, Nomad-Händler, Shinju-Siedler — mit Namen Akiko und Sora Iwata, Goro und Marta Brenner, das kranke Kind Emre — und in Mission 3/5 Reiko Amamiya. Benannte Verstärkung der Shindenbutai sind außerdem Haru Ishida (Senku-Fahrer) und Kenji Aoyama (junger Senku). Aiko Serizawa, Jiro Takamine und Genji Arai sind keine Figuren auf dem Tisch, sondern Namen der Gedenkliste; Satoshi Endo ist die Spur in Mission 3, Viktor Orlov und Silas Vane die Rechnung in Mission 4 — keine Listenfiguren, keine Punkte fürs Ausschalten. Alle stehen mit Blatt im Charakterbuch (Nr. 179–191). Sshae, Vorn, Ithil, Othae nur Hintergrund/offene Rechnung aus Band 1.
+**Auto-Player/Zivilisten (echte Figuren, keine Listenfiguren):** Mei-Lin Zhao, Claire Vasseur, A-12, Nomad-Händler, Shinju-Siedler — mit Namen Akiko und Sora Iwata, Goro und Greta Brenner, das kranke Kind Emre — und in Mission 3/5 Reiko Amamiya. Benannte Verstärkung der Shindenbutai sind außerdem Haru Ishida (Senku-Fahrer) und Kenji Aoyama (junger Senku). Sayuri Serizawa, Jiro Takamine und Genji Arai sind keine Figuren auf dem Tisch, sondern Namen der Gedenkliste; Satoshi Endo ist die Spur in Mission 3, Viktor Orlov und Silas Vane die Rechnung in Mission 4 — keine Listenfiguren, keine Punkte fürs Ausschalten. Alle stehen mit Blatt im Charakterbuch (Nr. 179–191). Sshae, Vorn, Ithil, Othae nur Hintergrund/offene Rechnung aus Band 1.
 
 ## Übersicht der fünf Missionen
 
@@ -148,13 +148,13 @@ Die benannten Figuren sind die Menschen aus dem Roman. Alles andere ist Verstär
 
 Oberstin Vivian Cross braucht ein Bild: PanOceania und die Shindenbutai, Seite an Seite auf derselben Straße, Wasser und Medizin für Shinju-Stadt. Mara Voss weiß, was Bilder kosten, wenn man sie mit Menschen stellt. Erster gemeinsamer Konvoi, drei Wagen, eine Straße, Siedler, die seit Tagen auf Wasser warten — und Yu Jing, das will, dass die Fahrt scheitert, bevor sie Präzedenzfall wird. Cross spricht von Stabilität. Die Siedler wollen nur, dass jemand anhält. Mara hat beides gehört und weiß, welcher Satz am Rastplatz zählt.
 
-Ihr Auftrag: mindestens zwei Wagen am Ende kontrollieren und durchbringen, den Medizinwagen sichern und seine Ladung an die Wasserstation übergeben, die Siedler mit Wasser versorgen oder in Sicherheit bringen und den Funkmast am Ende von Runde 3 funktionsfähig halten. Der Preis steht schon fest, bevor der erste Schuss fällt: Durchfahren gibt Tempo und kostet Ruf; Anhalten kostet Zeit und gibt ihn. Wenn jemand fällt, spricht Mara am Ende beide Namen aus — japanische und pan-ozeanische. Gelingt nur die Vorschrift, bekommt Cross ihr Bild und Tanabe eine Fußnote. Brennen die Wagen, bleibt eine Gedenkliste, auf der beide Seiten nebeneinanderstehen.
+Ihr Auftrag: mindestens zwei Wagen am Ende kontrollieren und durchbringen, den Medizinwagen sichern und seine Ladung an die Wasserstation übergeben, die Siedler mit Wasser versorgen oder in Sicherheit bringen und den Funkmast am Ende von Runde 3 funktionsfähig halten. Der Preis steht schon fest, bevor der erste Schuss fällt: Durchfahren gibt Tempo und kostet Ruf; Anhalten kostet Zeit und gibt ihn. Wenn jemand fällt, spricht Mara am Ende beide Namen aus — japanische und pan-ozeanische. Gelingt nur die Vorschrift, bekommt Cross ihr Bild und Shimada eine Fußnote. Brennen die Wagen, bleibt eine Gedenkliste, auf der beide Seiten nebeneinanderstehen.
 
 ## Briefing Shindenbutai (JSA)
 
-Rin Hoshino konnte die Karte auswendig und die Wüste nicht. Im Feldpostsack auf ihrem Rücken lagen Briefe eines Staates, den niemand anerkennt, Marken, die nirgends gelten — und ein Brief ohne Namen, älter als der Sack. Sie trug aus, zu Fuß, zu Lebenden und zu Gräbern, während die Gäste aus PanOceania ankamen. Die PanO-Frau mit der ruhigen Stimme sprach die Namen der Siedler aus, als wären sie Befehle, die man nicht falsch aussprechen durfte. Daichi Mori prüfte zum dritten Mal das Wasser. Kommandantin Tanabe sagte: „Wir fahren gemeinsam. Wer zuerst schießt, hat schon verloren, was er verteidigt.“ Reiko Amamiya schrieb etwas in ihr Notizbuch. Es war kein Lob.
+Rin Hoshino konnte die Karte auswendig und die Wüste nicht. Im Feldpostsack auf ihrem Rücken lagen Briefe eines Staates, den niemand anerkennt, Marken, die nirgends gelten — und ein Brief ohne Namen, älter als der Sack. Sie trug aus, zu Fuß, zu Lebenden und zu Gräbern, während die Gäste aus PanOceania ankamen. Die PanO-Frau mit der ruhigen Stimme sprach die Namen der Siedler aus, als wären sie Befehle, die man nicht falsch aussprechen durfte. Daichi Mori prüfte zum dritten Mal das Wasser. Kommandantin Shimada sagte: „Wir fahren gemeinsam. Wer zuerst schießt, hat schon verloren, was er verteidigt.“ Reiko Amamiya schrieb etwas in ihr Notizbuch. Es war kein Lob.
 
-Tanabes Auftrag ist enger, als er aussieht: gemeinsam fahren, ohne sich unterzuordnen. Mindestens zwei Wagen müssen ankommen, Hana Fujiwara bringt die Medizin an die Wasserstation, Shohei Iwata nutzt die Namen, die er bei den Siedlern kennt, und kein Wagen bleibt zurück, auf dem ein japanischer Name steht. Das Ziel ist nicht der Konvoi allein, sondern der Beweis, dass die Shindenbutai diese Straße als Staat sichern kann, nicht als geduldete Eskorte. Der Preis: Wer denselben Wagen rettet und den Punkt dem anderen lässt, gilt bei Rin als stark und bei Reiko als schwach. Tanabe muss entscheiden, wessen Urteil sie fürchtet — und ob Anerkennung, die man sich von PanOceania bescheinigen lassen muss, überhaupt welche ist.
+Shimadas Auftrag ist enger, als er aussieht: gemeinsam fahren, ohne sich unterzuordnen. Mindestens zwei Wagen müssen ankommen, Hana Fujiwara bringt die Medizin an die Wasserstation, Shohei Iwata nutzt die Namen, die er bei den Siedlern kennt, und kein Wagen bleibt zurück, auf dem ein japanischer Name steht. Das Ziel ist nicht der Konvoi allein, sondern der Beweis, dass die Shindenbutai diese Straße als Staat sichern kann, nicht als geduldete Eskorte. Der Preis: Wer denselben Wagen rettet und den Punkt dem anderen lässt, gilt bei Rin als stark und bei Reiko als schwach. Shimada muss entscheiden, wessen Urteil sie fürchtet — und ob Anerkennung, die man sich von PanOceania bescheinigen lassen muss, überhaupt welche ist.
 
 ## Schauplatz und Aufstellung
 
@@ -172,7 +172,7 @@ Tanabes Auftrag ist enger, als er aussieht: gemeinsam fahren, ohne sich unterzuo
 
 ## Teams
 
-Vor dem Spiel bekommt ein Wagen den Namensmarker „japanischer Name“ (für das Shindenbutai-Classified). **PanO/Kestrel:** Mara Voss, Denis Adeyemi (Hacker/Funk), Lina Park, Noah Bennett (Nordhügel), Vivian Cross (Funk). **Shindenbutai:** Akari Tanabe, Daichi Mori, Yuna Kisaragi, Shohei Iwata (kennt Siedler), Rin Hoshino, Hana Fujiwara (Medizinwagen); Kenjiro Sato als Beobachter. Reiko Amamiya ist hier keine Figur — sie liest nur den Bericht. **Auto-Player-Figuren:** Siedler-Ältester mit 3 Siedlern am Rastplatz, Mei-Lin Zhao im Flussbett.
+Vor dem Spiel bekommt ein Wagen den Namensmarker „japanischer Name“ (für das Shindenbutai-Classified). **PanO/Kestrel:** Mara Voss, Denis Adeyemi (Hacker/Funk), Lina Park, Noah Bennett (Nordhügel), Vivian Cross (Funk). **Shindenbutai:** Akari Shimada, Daichi Mori, Yuna Kisaragi, Shohei Iwata (kennt Siedler), Rin Hoshino, Hana Fujiwara (Medizinwagen); Kenjiro Sato als Beobachter. Reiko Amamiya ist hier keine Figur — sie liest nur den Bericht. **Auto-Player-Figuren:** Siedler-Ältester mit 3 Siedlern am Rastplatz, Mei-Lin Zhao im Flussbett.
 
 ## Ziele und Zielpunkte
 
@@ -189,7 +189,7 @@ Vor dem Spiel bekommt ein Wagen den Namensmarker „japanischer Name“ (für da
 | Seite | Classified | Prüfbar erfüllt, wenn |
 |---|---|---|
 | PanO/Kestrel | Mara spricht am Ende beide Namen der Gefallenen aus — oder, wenn niemand fiel, den Namen des ersten Siedlers, der Wasser bekam. | Nach Runde 3, vor der Zählung, liest der PanO-Spieler die Namen laut vor und trägt sie in den Spielstand ein. Kein Wurf. |
-| Shindenbutai | Tanabe lässt keinen Wagen zurück, auf dem ein japanischer Name steht. | Der vor dem Spiel mit Namensmarker versehene Wagen ist am Ende von Runde 3 in der östlichen Zielzone oder von der Shindenbutai kontrolliert. Sonst nicht erfüllt. |
+| Shindenbutai | Shimada lässt keinen Wagen zurück, auf dem ein japanischer Name steht. | Der vor dem Spiel mit Namensmarker versehene Wagen ist am Ende von Runde 3 in der östlichen Zielzone oder von der Shindenbutai kontrolliert. Sonst nicht erfüllt. |
 | Alternativ (beide) | Niemand stirbt in dieser Mission. | Am Ende ist keine Figur und kein Zivilist tot (bewusstlos ist erlaubt). Gilt für die Seite, die es gewählt hat. |
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
@@ -222,7 +222,7 @@ Denis/Hacker an Funk und Wagen, Hana/Arzt am Medizinwagen, Iwata zählt als Vort
 
 ## Ausgangsstufen
 
-- **Vorschrift:** Konvoi gemeldet, Wagen gezählt, Siedler vertröstet. Cross bekommt ihr Bild, Tanabe eine Fußnote.
+- **Vorschrift:** Konvoi gemeldet, Wagen gezählt, Siedler vertröstet. Cross bekommt ihr Bild, Shimada eine Fußnote.
 - **Preis:** Wagen und Menschen durch, Wasser verteilt; mögliche Tote beider Seiten werden beide ausgesprochen. Denis trägt es ein.
 - **Samen:** Beide retten denselben Wagen und lassen den Punkt dem anderen. Rin: Stärke. Reiko: Schwäche.
 - **Asche:** Wagen brennen, Wasser im Sand. Gedenkliste, japanische und pan-ozeanische Namen nebeneinander.
@@ -243,7 +243,7 @@ Ihr Auftrag: die Gästeliste sichern, kopieren oder korrigieren, die Zeremonie o
 
 Die Gästeliste war über Nacht von 214 auf 219 Namen gewachsen; fünf neue Namen standen in Reihe drei, und wer fotografiert wird, existiert. Mei-Lin Zhaos Nachricht war in der Nacht vor der Zeremonie gekommen: Yu Jing bat um ein Gespräch nach der Zeremonie, keine Bedingung an morgen; Mara antwortete: nach der Zeremonie, Ort und Tisch gemeinsam. Zwei Fahnen hingen gleich hoch, ein Satz der Anerkennung wurde gestrichen, Siedlernamen standen im Text. Kenjiro Sato sah alles und sagte fast nichts. Er sah, welcher Gast zu spät kam, welcher zu früh ging, welche Hand beim Kaisergruß zitterte. Er sah die PanO-Frau, die den Gruß nicht falsch machte, sondern langsam, als müsse sie jeden Namen darin erst prüfen. Er sah Reiko, die dieselbe Szene ansah und etwas anderes notierte. Eine Zeremonie ist ein Schlachtfeld, auf dem niemand schießen darf. Deshalb wird dort am genauesten gezielt.
 
-Kommandantin Tanabe richtet aus, und Gastgeberin zu sein heißt: Jeder Zwischenfall gehört ihr. Ihr Auftrag ist die Gästeliste an der Konsole — gesichert oder korrigiert, nicht gefälscht —, eine Zeremonie ohne verletzten Gast, die Flagge am Mast und die Rechnung hinter Mei-Lins Angebot, bevor sie verschwindet. Kenjiros Gesichtsgedächtnis ist dabei eine Waffe, die niemanden demütigen darf; einmal darf er einen Scherz nicht als Verrat melden, und er trägt es ein. Der Preis: Fällt die Flagge vor Kameras, wird Anerkennung zum Yu-Jing-Witz. Steht sie, schuldet jemand Wahrheit — und Reiko hat längst notiert, wer die Liste zuletzt in der Hand hatte.
+Kommandantin Shimada richtet aus, und Gastgeberin zu sein heißt: Jeder Zwischenfall gehört ihr. Ihr Auftrag ist die Gästeliste an der Konsole — gesichert oder korrigiert, nicht gefälscht —, eine Zeremonie ohne verletzten Gast, die Flagge am Mast und die Rechnung hinter Mei-Lins Angebot, bevor sie verschwindet. Kenjiros Gesichtsgedächtnis ist dabei eine Waffe, die niemanden demütigen darf; einmal darf er einen Scherz nicht als Verrat melden, und er trägt es ein. Der Preis: Fällt die Flagge vor Kameras, wird Anerkennung zum Yu-Jing-Witz. Steht sie, schuldet jemand Wahrheit — und Reiko hat längst notiert, wer die Liste zuletzt in der Hand hatte.
 
 ## Schauplatz und Aufstellung
 
@@ -261,7 +261,7 @@ Festplatz: Bühne/Flaggenmast Mitte, Tribüne Nord, Empfangszelt mit Gästeliste
 
 ## Teams
 
-**PanO/Kestrel:** Mara Voss (Gast/Anführerin), Denis Adeyemi (Konsole), Lina Park, Noah Bennett, Vivian Cross (Tribüne, Designated Target). **Shindenbutai:** Akari Tanabe (Gastgeberin), Kenjiro Sato (Spezialist: Gesichter), Daichi Mori, Rin Hoshino, Hana Fujiwara; Yuna Kisaragi und Shohei Iwata Außenring. Reiko Amamiya ist hier keine Figur und kein Listeneintrag — sie notiert aus den Berichten. **Auto-Player-Figuren:** Mei-Lin Zhao am Empfangszelt, Claire Vasseur auf der Tribüne.
+**PanO/Kestrel:** Mara Voss (Gast/Anführerin), Denis Adeyemi (Konsole), Lina Park, Noah Bennett, Vivian Cross (Tribüne, Designated Target). **Shindenbutai:** Akari Shimada (Gastgeberin), Kenjiro Sato (Spezialist: Gesichter), Daichi Mori, Rin Hoshino, Hana Fujiwara; Yuna Kisaragi und Shohei Iwata Außenring. Reiko Amamiya ist hier keine Figur und kein Listeneintrag — sie notiert aus den Berichten. **Auto-Player-Figuren:** Mei-Lin Zhao am Empfangszelt, Claire Vasseur auf der Tribüne.
 
 ## Ziele und Zielpunkte
 
@@ -312,7 +312,7 @@ Kenjiro identifiziert Gäste sicher ohne Demütigung — Spezialist der Mission.
 
 ## Ausgangsstufen
 
-- **Vorschrift:** Protokolliert, archiviert, Angebot ungelesen entschieden. Cross lächelt für Kameras, Tanabe nicht.
+- **Vorschrift:** Protokolliert, archiviert, Angebot ungelesen entschieden. Cross lächelt für Kameras, Shimada nicht.
 - **Preis:** Liste korrigiert, Rechnung gefunden, kein Gast verletzt. Jemand schuldet Wahrheit; Denis und Reiko tragen es ein.
 - **Samen:** Fehlender Name ausgesprochen, Zeremonie geht weiter. Lina und Rin verstehen dieselbe Sache in zwei Sprachen.
 - **Asche:** Zwischenfall vor Kameras, Flagge am Boden, Panik. Anerkennung wird Yu-Jing-Witz; Gedenkliste mit Titeln/Namen.
@@ -331,9 +331,9 @@ Ihr Auftrag ist ein Entweder-oder, das Cross nicht hören will: Beweise im Akten
 
 ## Briefing Shindenbutai (JSA)
 
-Yuna Kisaragi trank und log darüber, auch vor sich selbst. Die jungen Raiden sahen sie an wie eine Tafel mit Namen. Sie war keine Tafel. Sie war die, die einmal nicht gelaufen war, als Aiko Serizawa lief und starb. Reiko Amamiya wollte Shohei Iwata festnehmen — angeblicher Wasserverkauf, verratene Pumpzeiten — und brauchte Mara als pan-ozeanische Zeugin; Shohei war nicht der Verräter, tote Drohne und Wartungswagen ohne Kennung waren die Decke, und der Techniker Satoshi Endo hatte verkauft, was Shohei verschenkt hatte. Am Feuer fragte ein Veteran die PanO-Frau: „Und du? Wen hast du nicht gerettet?“ Mara antwortete nicht schnell genug. Das war die ehrlichste Antwort des Abends.
+Yuna Kisaragi trank und log darüber, auch vor sich selbst. Die jungen Raiden sahen sie an wie eine Tafel mit Namen. Sie war keine Tafel. Sie war die, die einmal nicht gelaufen war, als Sayuri Serizawa lief und starb. Reiko Amamiya wollte Shohei Iwata festnehmen — angeblicher Wasserverkauf, verratene Pumpzeiten — und brauchte Mara als pan-ozeanische Zeugin; Shohei war nicht der Verräter, tote Drohne und Wartungswagen ohne Kennung waren die Decke, und der Techniker Satoshi Endo hatte verkauft, was Shohei verschenkt hatte. Am Feuer fragte ein Veteran die PanO-Frau: „Und du? Wen hast du nicht gerettet?“ Mara antwortete nicht schnell genug. Das war die ehrlichste Antwort des Abends.
 
-Die Shindenbutai schützt dieses Lager — auch vor der eigenen Beobachterin. Tanabes Auftrag: die Beweise im Aktencontainer sichern oder den gesuchten Namen schützen, Wasser und Lazarett funktionsfähig halten und die Veteranen bei Alarm in Sicherheit bringen, ohne einen von ihnen preiszugeben. Reiko ist dritte Kraft in eigener Uniform; Tanabe kann sie nicht offen stoppen, ohne selbst verdächtig zu werden. Yuna kann Aiko Serizawas Namen aussprechen, öffentlich sagen, dass sie einmal nicht lief und dass sie trinkt und darüber lügt, und danach nicht trinken — kleiner, als jeder Befehl, und schwerer. Der Preis: Gibt Tanabe die Akte, fallen die Beweispunkte; gibt sie die Person, verliert das Lager seinen Ruf; verweigert sie beides, wird sie als Behinderung markiert. Wer hier nur schießt, begeht den Verrat, den er verhindern wollte.
+Die Shindenbutai schützt dieses Lager — auch vor der eigenen Beobachterin. Shimadas Auftrag: die Beweise im Aktencontainer sichern oder den gesuchten Namen schützen, Wasser und Lazarett funktionsfähig halten und die Veteranen bei Alarm in Sicherheit bringen, ohne einen von ihnen preiszugeben. Reiko ist dritte Kraft in eigener Uniform; Shimada kann sie nicht offen stoppen, ohne selbst verdächtig zu werden. Yuna kann Sayuri Serizawas Namen aussprechen, öffentlich sagen, dass sie einmal nicht lief und dass sie trinkt und darüber lügt, und danach nicht trinken — kleiner, als jeder Befehl, und schwerer. Der Preis: Gibt Shimada die Akte, fallen die Beweispunkte; gibt sie die Person, verliert das Lager seinen Ruf; verweigert sie beides, wird sie als Behinderung markiert. Wer hier nur schießt, begeht den Verrat, den er verhindern wollte.
 
 ## Schauplatz und Aufstellung
 
@@ -351,7 +351,7 @@ Lager am Felsfuß: Unterkünfte Nord, Lazarett Ost, Wasserstation/Iwatas Feld S�
 
 ## Teams
 
-**PanO/Kestrel:** Mara Voss, Denis Adeyemi (Papierbuch), Lina Park, Noah Bennett, Vivian Cross (Funk). **Shindenbutai:** Akari Tanabe, Yuna Kisaragi, Daichi Mori, Rin Hoshino, Hana Fujiwara, Kenjiro Sato (Verstärkung: Sota Nakamura, Ren Takahashi); **Shohei Iwata steht in dieser Mission als benannte Person (Designated Target) am Lagerfeuer, nicht als steuerbare Spielfigur**; **Reiko Amamiya steht als Auto-Player-Figur am Kempeitai-Zelt auf dem Tisch — nicht im Shindenbutai-Team, in keiner Liste, nicht steuerbar**, aber beweglich, mit ARO und angreifbar (Profil und Verhalten in der Auto-Player-Tabelle).
+**PanO/Kestrel:** Mara Voss, Denis Adeyemi (Papierbuch), Lina Park, Noah Bennett, Vivian Cross (Funk). **Shindenbutai:** Akari Shimada, Yuna Kisaragi, Daichi Mori, Rin Hoshino, Hana Fujiwara, Kenjiro Sato (Verstärkung: Sota Nakamura, Ren Takahashi); **Shohei Iwata steht in dieser Mission als benannte Person (Designated Target) am Lagerfeuer, nicht als steuerbare Spielfigur**; **Reiko Amamiya steht als Auto-Player-Figur am Kempeitai-Zelt auf dem Tisch — nicht im Shindenbutai-Team, in keiner Liste, nicht steuerbar**, aber beweglich, mit ARO und angreifbar (Profil und Verhalten in der Auto-Player-Tabelle).
 
 ## Ziele und Zielpunkte
 
@@ -390,10 +390,10 @@ Drei Runden. 1: Feuer, Zuhören zählt als Vorteil bei passenden WIP-Würfen. 2:
 
 ## Auto-Player: Reiko Amamiya, dritte Kraft in eigener Uniform
 
-Reiko steht als echte Figur im Lager, aber sie ist **nicht** Teil des Shindenbutai-Teams und steht in keiner Army-Liste: Ziel ein Aktenname, Information echt und erfunden, Tanabe kann sie nicht offen stoppen, ohne verdächtig zu werden. Sie bewegt sich nach der Tabelle, kann ARO geben und ist angreifbar — sie zu erschießen ist möglich und kostet Alarm, Ruf und einen Namen auf der Gedenkliste, bringt aber keine Punkte.
+Reiko steht als echte Figur im Lager, aber sie ist **nicht** Teil des Shindenbutai-Teams und steht in keiner Army-Liste: Ziel ein Aktenname, Information echt und erfunden, Shimada kann sie nicht offen stoppen, ohne verdächtig zu werden. Sie bewegt sich nach der Tabelle, kann ARO geben und ist angreifbar — sie zu erschießen ist möglich und kostet Alarm, Ruf und einen Namen auf der Gedenkliste, bringt aber keine Punkte.
 
 - **Ende Runde 1:** Reiko tritt vom Kempeitai-Zelt an den Feuerplatz und nennt den Verdächtigen: **Shohei Iwata**. Alarm +1 (Maximum 3). Zugleich lässt sie die Wasserstation sperren (Marker auf „defekt“ drehen), bis ein Spezialist sie repariert (S1). Zuhören am Feuer verrät, ob der Verdacht einen Kern hat.
-- **Ende Runde 2:** Reiko geht zum Aktencontainer und verlangt Akte oder Person. Akte geben: Beweispunkte weg, kein Name fällt. Person geben: Reiko gewinnt, Lager verliert Ruf. Beides verweigern: Tanabe als Behinderung markiert, Alarm +1, Mission 4 mit Akte über Mara/Tanabe. Liegt Reiko zu diesem Zeitpunkt bewusstlos oder tot, entfällt die Forderung — Alarm und Rufverlust für ihren Ausfall stehen trotzdem im Spielstand.
+- **Ende Runde 2:** Reiko geht zum Aktencontainer und verlangt Akte oder Person. Akte geben: Beweispunkte weg, kein Name fällt. Person geben: Reiko gewinnt, Lager verliert Ruf. Beides verweigern: Shimada als Behinderung markiert, Alarm +1, Mission 4 mit Akte über Mara/Shimada. Liegt Reiko zu diesem Zeitpunkt bewusstlos oder tot, entfällt die Forderung — Alarm und Rufverlust für ihren Ausfall stehen trotzdem im Spielstand.
 - **Verrat:** Falscher Name schützt echten heute und schafft Papier-Verräter morgen; er steht in Mission 5 auf der Liste. Eintragen, wer ihn schrieb.
 
 ## Spezialisten und Zivilisten
@@ -402,7 +402,7 @@ Denis Akten/Papier, Hana Lazarett, Iwata Wasser/Feld, Kenjiro Container. Veteran
 
 ## Ausgangsstufen
 
-- **Vorschrift:** Akte zu, Name gemeldet, Lager still. Reiko zufrieden, Tanabe nicht, Yuna trinkt und lügt.
+- **Vorschrift:** Akte zu, Name gemeldet, Lager still. Reiko zufrieden, Shimada nicht, Yuna trinkt und lügt.
 - **Preis:** Beweise kopiert, Name geschützt, Schuld getragen. Mara weiß, wem sie glaubt.
 - **Samen:** Lager schützt Namen gemeinsam, PanO und JSA am selben Feuer. Verrat scheitert an Menschen.
 - **Asche:** Erfundener Verräter bestraft und/oder Lager brennt. Gedenkliste inklusive erfundenem Namen.
@@ -421,9 +421,9 @@ Ihr Auftrag ist eine Wahl, keine Liste: Eines der drei Dinge vollständig retten
 
 ## Briefing Shindenbutai (JSA)
 
-Daichi Mori dachte an sein Gemüsebeet hinter der Kaserne und an seine Kinder per Video, die fragten, ob der Sand auch bei ihnen so laut sei. Er sagte nein und log wie ein Vater. Rin Hoshino hatte die Karte auswendig und sah zum ersten Mal, dass Karten lügen können, wenn jemand die Straße verlegt hat. Tanabe sagte: „Alle haben einen Plan. Wir sind der Teil, den keiner eingeplant hat.“ Dann kam der Wind und nahm die Hälfte des Satzes mit.
+Daichi Mori dachte an sein Gemüsebeet hinter der Kaserne und an seine Kinder per Video, die fragten, ob der Sand auch bei ihnen so laut sei. Er sagte nein und log wie ein Vater. Rin Hoshino hatte die Karte auswendig und sah zum ersten Mal, dass Karten lügen können, wenn jemand die Straße verlegt hat. Shimada sagte: „Alle haben einen Plan. Wir sind der Teil, den keiner eingeplant hat.“ Dann kam der Wind und nahm die Hälfte des Satzes mit.
 
-Tanabes Auftrag ist derselbe Zwang in anderer Uniform: Konvoi, Delegation oder Siedler — zwei vollständig gerettete Dinge sind erreichbar, alles ist es nicht. Kenjiro Sato bleibt bei der Delegation, Shohei Iwata kennt den Siedlerweg und geht ihn zum letzten Mal — zwischen einem falschen Konvoi mit JSA-Markierungen und Siedlern wie Marta Brenner, die Wasser wollen, während eine Kamera auf eine Reaktion wartet und der Söldner Viktor Orlov, bezahlt über Silas Vane, den Befehl hat, eine Aufnahme zu erzeugen. Hana Fujiwara ist mit dem kranken Emre unterwegs; der Sanitätswagen kann das Kind retten statt Shohei. Akiko Iwata und Sora warten am Brunnen, und das Funkrelais muss einen Hilferuf oder den Beweis eines Plans hinausbringen, bevor der Sturm ab Runde 3 alles andere abschneidet. Daichi kann sich bei seinen Kindern melden, bevor das Relais fällt — oder den Ruf einem Verwundeten lassen. Der Preis: Wer einen Plan gegen den anderen benutzt, die Delegation als Schild oder die Siedler als Ablenkung, kann Punkte holen und verliert Ruf überall; Reiko, Claire und die Siedler melden es, und alle Berichte sind wahr.
+Shimadas Auftrag ist derselbe Zwang in anderer Uniform: Konvoi, Delegation oder Siedler — zwei vollständig gerettete Dinge sind erreichbar, alles ist es nicht. Kenjiro Sato bleibt bei der Delegation, Shohei Iwata kennt den Siedlerweg und geht ihn zum letzten Mal — zwischen einem falschen Konvoi mit JSA-Markierungen und Siedlern wie Greta Brenner, die Wasser wollen, während eine Kamera auf eine Reaktion wartet und der Söldner Viktor Orlov, bezahlt über Silas Vane, den Befehl hat, eine Aufnahme zu erzeugen. Hana Fujiwara ist mit dem kranken Emre unterwegs; der Sanitätswagen kann das Kind retten statt Shohei. Akiko Iwata und Sora warten am Brunnen, und das Funkrelais muss einen Hilferuf oder den Beweis eines Plans hinausbringen, bevor der Sturm ab Runde 3 alles andere abschneidet. Daichi kann sich bei seinen Kindern melden, bevor das Relais fällt — oder den Ruf einem Verwundeten lassen. Der Preis: Wer einen Plan gegen den anderen benutzt, die Delegation als Schild oder die Siedler als Ablenkung, kann Punkte holen und verliert Ruf überall; Reiko, Claire und die Siedler melden es, und alle Berichte sind wahr.
 
 ## Schauplatz und Aufstellung
 
@@ -441,7 +441,7 @@ Schlucht Nord–Süd, Salzpfanne Mitte, Felsbrücke Ost, Außenposten West, Wass
 
 ## Teams
 
-**PanO/Kestrel:** Mara Voss, Denis Adeyemi (Funkrelais), Lina Park, Noah Bennett, Vivian Cross (Funk, bis Sturm). **Shindenbutai:** Akari Tanabe, Daichi Mori, Yuna Kisaragi, Shohei Iwata (letzter Einsatz: **Shohei stirbt in Akt 4 und ist ab Mission 5 tot**), Rin Hoshino, Kenjiro Sato (Delegation), Hana Fujiwara (Verstärkung: Sota Nakamura, Ren Takahashi). Reiko Amamiya ist hier keine Figur — sie meldet aus den Berichten. **Auto-Player-Figuren:** Mei-Lin, Claire, Nomad-Händler und A-12 nach der Tabelle.
+**PanO/Kestrel:** Mara Voss, Denis Adeyemi (Funkrelais), Lina Park, Noah Bennett, Vivian Cross (Funk, bis Sturm). **Shindenbutai:** Akari Shimada, Daichi Mori, Yuna Kisaragi, Shohei Iwata (letzter Einsatz: **Shohei stirbt in Akt 4 und ist ab Mission 5 tot**), Rin Hoshino, Kenjiro Sato (Delegation), Hana Fujiwara (Verstärkung: Sota Nakamura, Ren Takahashi). Reiko Amamiya ist hier keine Figur — sie meldet aus den Berichten. **Auto-Player-Figuren:** Mei-Lin, Claire, Nomad-Händler und A-12 nach der Tabelle.
 
 ## Ziele und Zielpunkte
 
@@ -511,9 +511,9 @@ Ihr Auftrag: die Liste an Konsole und Tafel sichern und veröffentlichen, mindes
 
 ## Briefing Shindenbutai (JSA)
 
-Akari Tanabe schrieb den letzten Namen mit echtem Pinsel und sah, dass ein Zeichen fehlte. Früher hätte sie das Blatt verbrannt. Heute ließ sie es liegen und schrieb daneben, kleiner: *fehlt, wird nachgetragen.* Kenjiro servierte Tee, exakt, für Gäste, die er sich ausgesucht hatte. Mara Voss stand am Platz und las die Liste, wie man eine Gedenkliste liest: langsam, weil jeder Name ein Preis war, den jemand schon bezahlt hatte.
+Akari Shimada schrieb den letzten Namen mit echtem Pinsel und sah, dass ein Zeichen fehlte. Früher hätte sie das Blatt verbrannt. Heute ließ sie es liegen und schrieb daneben, kleiner: *fehlt, wird nachgetragen.* Kenjiro servierte Tee, exakt, für Gäste, die er sich ausgesucht hatte. Mara Voss stand am Platz und las die Liste, wie man eine Gedenkliste liest: langsam, weil jeder Name ein Preis war, den jemand schon bezahlt hatte.
 
-Die Shindenbutai will keinen Vertrag, sie will einen Staat — und ein Staat ist diese Liste, veröffentlicht an Konsole und Tafel, mit mindestens drei geretteten, geschützten oder ausgesprochenen Namen, die laut vorgelesen werden. Das Anerkennungsprotokoll nennt Tanabe, Cross, Kenjiro Sato, Daichi Mori und Hana Fujiwara — und lässt Yuna, Rin, Akiko, Denis, Lina, Reiko und alle Toten aus; Tote seien „für die Anerkennung nicht erforderlich“. Akiko Iwata übernimmt Feld, Brunnen, Wasserwagen und Unterschrift und gibt Wasser ohne Liste; Shohei steht in jeder Ausgangsstufe auf der Tafel der Genannten, Sora buchstabiert ihn. Tanabe gelang außerdem ein vollkommenes Blatt: Rins. Sie verbrannte es — das ist ein anderes Blatt als diese Liste, und Rin weiß es. Tanabes Auftrag: Siedler und Veteranen bleiben anwesend und unverletzt, Wasser und Lazarett laufen, und das fehlerhafte Zeichen bleibt stehen, mit *wird nachgetragen* daneben, vor Zeugen. Der Kaiserhof verlangt über Kenjiro eine Streichung; er überbringt sie exakt und sagt fast nichts. Der Preis: Wird die Liste verkauft, gefälscht oder ein Name für Punkte gestrichen, ist die Mission vielleicht gewonnen und Band 3 verloren — Reikos Akte über Mara geht dann korrekt dokumentiert nach oben. Punkte gibt es für Namen statt nur für Boden.
+Die Shindenbutai will keinen Vertrag, sie will einen Staat — und ein Staat ist diese Liste, veröffentlicht an Konsole und Tafel, mit mindestens drei geretteten, geschützten oder ausgesprochenen Namen, die laut vorgelesen werden. Das Anerkennungsprotokoll nennt Shimada, Cross, Kenjiro Sato, Daichi Mori und Hana Fujiwara — und lässt Yuna, Rin, Akiko, Denis, Lina, Reiko und alle Toten aus; Tote seien „für die Anerkennung nicht erforderlich“. Akiko Iwata übernimmt Feld, Brunnen, Wasserwagen und Unterschrift und gibt Wasser ohne Liste; Shohei steht in jeder Ausgangsstufe auf der Tafel der Genannten, Sora buchstabiert ihn. Shimada gelang außerdem ein vollkommenes Blatt: Rins. Sie verbrannte es — das ist ein anderes Blatt als diese Liste, und Rin weiß es. Shimadas Auftrag: Siedler und Veteranen bleiben anwesend und unverletzt, Wasser und Lazarett laufen, und das fehlerhafte Zeichen bleibt stehen, mit *wird nachgetragen* daneben, vor Zeugen. Der Kaiserhof verlangt über Kenjiro eine Streichung; er überbringt sie exakt und sagt fast nichts. Der Preis: Wird die Liste verkauft, gefälscht oder ein Name für Punkte gestrichen, ist die Mission vielleicht gewonnen und Band 3 verloren — Reikos Akte über Mara geht dann korrekt dokumentiert nach oben. Punkte gibt es für Namen statt nur für Boden.
 
 ## Schauplatz und Aufstellung
 
@@ -531,12 +531,12 @@ Rathausplatz: Listentafel/Konsole Mitte, Rathaus Nord, Teehaus Ost, Lazarett/Was
 
 ## Teams
 
-**PanO/Kestrel:** Mara Voss (Zeugin), Denis Adeyemi (Konsole), Lina Park, Noah Bennett, Vivian Cross (Unterschrift, Designated Target). **Shindenbutai:** Akari Tanabe, Daichi Mori, Yuna Kisaragi, **Akiko Iwata (statt Shohei: Shohei ist seit Akt 4 tot; Akiko steht als Siedlerin/Zeugin und Namensträgerin im Team, keine Soldatin)**, Rin Hoshino, Kenjiro Sato, Hana Fujiwara (Verstärkung: Sota Nakamura, Ren Takahashi). **Reiko Amamiya steht nicht im Shindenbutai-Team und in keiner Liste, sondern als Auto-Player-Figur am Rathaus**; dazu Claire Vasseur an der Presse und A-12 an der Konsole.
+**PanO/Kestrel:** Mara Voss (Zeugin), Denis Adeyemi (Konsole), Lina Park, Noah Bennett, Vivian Cross (Unterschrift, Designated Target). **Shindenbutai:** Akari Shimada, Daichi Mori, Yuna Kisaragi, **Akiko Iwata (statt Shohei: Shohei ist seit Akt 4 tot; Akiko steht als Siedlerin/Zeugin und Namensträgerin im Team, keine Soldatin)**, Rin Hoshino, Kenjiro Sato, Hana Fujiwara (Verstärkung: Sota Nakamura, Ren Takahashi). **Reiko Amamiya steht nicht im Shindenbutai-Team und in keiner Liste, sondern als Auto-Player-Figur am Rathaus**; dazu Claire Vasseur an der Presse und A-12 an der Konsole.
 
 ## Ziele und Zielpunkte
 
 **Primärziele (P1/P2, je 3 Punkte, zusammen maximal 6):**
-- ☐ **P1:** Die Namensliste an Konsole und **Tafel** mit einem Spezialisten sichern und veröffentlichen, WIP-Wurf (Vorteile: die Gästeliste aus Mission 2, Zeugen aus Mission 4, Denis' Papierbuch, Tanabes Pinsel). — 3 Punkte
+- ☐ **P1:** Die Namensliste an Konsole und **Tafel** mit einem Spezialisten sichern und veröffentlichen, WIP-Wurf (Vorteile: die Gästeliste aus Mission 2, Zeugen aus Mission 4, Denis' Papierbuch, Shimadas Pinsel). — 3 Punkte
 - ☐ **P2:** Mindestens drei der **6 Namensmarker** — Namen, die in früheren Missionen gerettet, geschützt oder ausgesprochen wurden — stehen am Ende auf der Tafel und werden laut vorgelesen (3 Marker = 3 Punkte, 2 = 2, 1 = 1, 0 = 0; beide möglich, wenn die Namen stehen und vorgelesen wurden). — 3 Punkte
 
 **Sekundärziele (S1/S2, je 2 Punkte, zusammen maximal 4):**
@@ -548,7 +548,7 @@ Rathausplatz: Listentafel/Konsole Mitte, Rathaus Nord, Teehaus Ost, Lazarett/Was
 | Seite | Classified | Prüfbar erfüllt, wenn |
 |---|---|---|
 | PanO/Kestrel | Mara trägt einen Namen ein, den Cross nicht genehmigt hat — oder sie lässt es und trägt den Grund in Denis' Buch ein. | Mara macht an Tafel/Konsole die kurze Aktion „eintragen oder Grund eintragen“, kein Wurf; entweder liegt ein zusätzlicher, nicht genehmigter Namensmarker an der Tafel oder der Grund steht im Spielstand (Denis' Buch). Nur eines von beiden. |
-| Shindenbutai | Tanabe lässt das fehlerhafte Zeichen stehen und schreibt *wird nachgetragen* daneben, vor Zeugen. | Tanabe macht an der Tafel die kurze Aktion „wird nachgetragen“, kein Wurf, Marker an der Tafel; mindestens ein Namensmarker ist innerhalb von 8 Zoll als Zeuge, und der Marker liegt am Ende noch an der Tafel. |
+| Shindenbutai | Shimada lässt das fehlerhafte Zeichen stehen und schreibt *wird nachgetragen* daneben, vor Zeugen. | Shimada macht an der Tafel die kurze Aktion „wird nachgetragen“, kein Wurf, Marker an der Tafel; mindestens ein Namensmarker ist innerhalb von 8 Zoll als Zeuge, und der Marker liegt am Ende noch an der Tafel. |
 | Alternativ (beide) | Der fehlende Name wird gefunden und ausgesprochen, auch wenn er nicht eingetragen werden kann. | Eine eigene Figur macht an Tafel, Konsole oder Presse die kurze Aktion „fehlenden Namen aussprechen“, kein Wurf; der Name wird laut vorgelesen und eingetragen, auch wenn kein Namensmarker an die Tafel kommt. |
 
 **Gesamt:** maximal 11 Zielpunkte je Seite (6 + 4 + 1 Classified).
@@ -556,7 +556,7 @@ Rathausplatz: Listentafel/Konsole Mitte, Rathaus Nord, Teehaus Ost, Lazarett/Was
 
 | Ziel | Wer | Aktion | Wurf | Erfüllt, wann |
 |---|---|---|---|---|
-| P1 (3) | Spezialist an Konsole/Tafel (Denis, Tanabe/Rin oder gleichwertig) | kurze Aktion „Liste sichern/veröffentlichen“ an der Tafel auf der Mittellinie | WIP (Vorteile je +3, max. +6) | Die Seite, deren Spezialist zuletzt erfolgreich war, hält den Veröffentlichungs-Marker an der Tafel am Ende von Runde 3. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
+| P1 (3) | Spezialist an Konsole/Tafel (Denis, Shimada/Rin oder gleichwertig) | kurze Aktion „Liste sichern/veröffentlichen“ an der Tafel auf der Mittellinie | WIP (Vorteile je +3, max. +6) | Die Seite, deren Spezialist zuletzt erfolgreich war, hält den Veröffentlichungs-Marker an der Tafel am Ende von Runde 3. Misslungen: wiederholbar; Fehlschlag Alarm +1, Erfolg −1 (1 bis 3). |
 | P2 (3) | jede Figur bei einem Namensmarker; Akiko darf Namensmarker begleiten | Namensmarker an die Tafel bringen (kurze Aktion „Name eintragen“ in Basenkontakt mit Marker und Tafel) und am Ende laut vorlesen | keiner | Mindestens 3 der 6 Namensmarker liegen an der Tafel und wurden vorgelesen = 3 Punkte (2 = 2, 1 = 1, 0 = 0; beide möglich). Vor dem Spiel werden die 6 Marker mit Namen aus der Kampagne beschriftet; ohne Kampagne mit sechs Namen aus den Briefings, Shoheis Name darf als Gedenkname dabei sein. |
 | S1 (2) | jede Figur bei den Namensmarkern | Anwesenheit schützen; CivEvac nur auf Wunsch des Markers (vor dem Spiel oder durch Ereignis markiert) | keiner | Alle 6 Namensmarker sind am Ende von Runde 3 auf dem Platz anwesend und unverletzt (beide möglich). |
 | S2 (2) | Spezialist an Wasserstation bzw. Lazarett (Hana oder gleichwertig) | kurze Aktion „prüfen/reparieren“ je Marker | WIP je Reparatur | Beide Marker zeigen am Ende von Runde 3 „funktioniert“ (beide möglich). |
@@ -578,7 +578,7 @@ Claire will die Ruhe-Liste, A-12 die stimmende Liste, der Kaiserhof die gehorche
 
 ## Spezialisten und Zivilisten
 
-Denis Konsole, Tanabe/Rin Tafel, Hana Lazarett/Wasser, Kenjiro Gäste, Akiko Iwata/Yuna Siedler/Veteranen und Namensmarker. Shohei ist tot; sein Name gehört auf die Gedenkliste, nicht als Figur auf den Platz. Zivilisten sind die Liste: jeden eingetragenen/gestrichenen Namen laut vorlesen. Hausregel und Kern des Buchs.
+Denis Konsole, Shimada/Rin Tafel, Hana Lazarett/Wasser, Kenjiro Gäste, Akiko Iwata/Yuna Siedler/Veteranen und Namensmarker. Shohei ist tot; sein Name gehört auf die Gedenkliste, nicht als Figur auf den Platz. Zivilisten sind die Liste: jeden eingetragenen/gestrichenen Namen laut vorlesen. Hausregel und Kern des Buchs.
 
 ## Ausgangsstufen
 
@@ -609,7 +609,7 @@ Und noch einmal ehrlich: **Kein Playtest, nicht balanciert.** Wenn eure Kampagne
 
 ## Schlusswort
 
-Schön ist Shinju am Morgen, die Flagge im Wind, Tee in staubigen Händen, ein Beet hinter der Kaserne, eine junge Aufklärerin, die heimlich tanzt, ein Gardist, der fast nichts sagt. Aber jede Schönheit hier hat einen Preis, und jemand führt Buch darüber — Denis in Papier, Reiko in Akten, Tanabe mit Pinsel.
+Schön ist Shinju am Morgen, die Flagge im Wind, Tee in staubigen Händen, ein Beet hinter der Kaserne, eine junge Aufklärerin, die heimlich tanzt, ein Gardist, der fast nichts sagt. Aber jede Schönheit hier hat einen Preis, und jemand führt Buch darüber — Denis in Papier, Reiko in Akten, Shimada mit Pinsel.
 
 Führt euer Buch ehrlicher. Sprecht die Namen aus.
 

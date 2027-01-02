@@ -42,7 +42,7 @@ Die anderen waren auch da, irgendwo zwischen den Reihen, und Mara kannte sie kau
 **[2]** Lina soll die Verwundeten aus der Schusslinie ziehen, Mara gibt Deckung. [Beziehung: Lina +1; Schuld: offen] → 3
 **[3]** Mara hält selbst die Mitte und zwingt die Schützen, auf sie zu zielen statt auf Zivilisten. [Verletzung: Mara; Ruf +1] → 4
 **[4]** Rui Almeida bergen und seinen Namen laut sagen, damit niemand ihn als Zahl liegen lässt. [Gedenkliste: Rui Almeida; Zeit −1] → 5
-**[5]** Die Evakuierungslinie ordnen: Dona Inês, ihr Orangenkorb und alle, die nicht wissen, wohin. [Beziehung: Zivilisten +1; Zeit +1] → 6
+**[5]** Die Evakuierungslinie ordnen: Dona Filipa, ihr Orangenkorb und alle, die nicht wissen, wohin. [Beziehung: Zivilisten +1; Zeit +1] → 6
 
 ## 2
 
@@ -66,7 +66,7 @@ Das Tor bewegte sich. Langsam, schief, mit einem Geräusch wie ein Tier, das sic
 
 Die Frau stand im Rauch, als hätte der Rauch beschlossen, ihr auszuweichen. Keine PanO-Uniform, keine Waffe im Anschlag, nur ein Blick, der alles registrierte und nichts verriet. „Sela Armitage“, sagte sie. „Special Situations Section.“
 
-**ALEPH** war die künstliche Intelligenz, die für die Menschheit rechnete, plante, warnte und manchmal entschied, was Menschen nicht wissen durften: kein Roboter mit roten Augen, sondern ein Netz aus Rechenzentren, Drohnen, Beratern und sehr höflichen Stimmen, das Schiffe lenkte, Seuchen vorhersagte und Regierungen daran erinnerte, was sie gestern versprochen hatten. Die **Special Situations Section**, kurz **SSS**, war ihre Hand für Lagen, die in keiner Pressemitteilung gut aussahen: Aufstände, Zeugen, die zu viel gesehen hatten, Verbündete, die zu laut schossen. Selas Team bestand aus Kian Osei, einem **Naga** — ALEPHs Kundschafter und Saboteur, leise und getarnt; Prisha Nair, einer **Sophotect**, Feldingenieurin und Sanitäterin in einer Person; Milo Ferreira, einem **Deva**, Verbindungsoffizier zu Menschen, der Sätze trug wie Waffen; und DAK-7, einem **Dakini Remote**, ALEPHs humanoider Kampfmaschine, schlank, schnell, ohne Angst. Sela war keine Maschine mit Frauengesicht und keine Heilige. Sie war eine Offizierin eines Verbündeten, der PanO half — und PanO zugleich beobachtete. Das machte sie gefährlicher als einen Feind. Ein Feind durfte man erschießen. Einen Verbündeten musste man erklären.
+**ALEPH** war die künstliche Intelligenz, die für die Menschheit rechnete, plante, warnte und manchmal entschied, was Menschen nicht wissen durften: kein Roboter mit roten Augen, sondern ein Netz aus Rechenzentren, Drohnen, Beratern und sehr höflichen Stimmen, das Schiffe lenkte, Seuchen vorhersagte und Regierungen daran erinnerte, was sie gestern versprochen hatten. Die **Special Situations Section**, kurz **SSS**, war ihre Hand für Lagen, die in keiner Pressemitteilung gut aussahen: Aufstände, Zeugen, die zu viel gesehen hatten, Verbündete, die zu laut schossen. Selas Team bestand aus Kian Boateng, einem **Naga** — ALEPHs Kundschafter und Saboteur, leise und getarnt; Prisha Nair, einer **Sophotect**, Feldingenieurin und Sanitäterin in einer Person; Milo Ferreira, einem **Deva**, Verbindungsoffizier zu Menschen, der Sätze trug wie Waffen; und DAK-7, einem **Dakini Remote**, ALEPHs humanoider Kampfmaschine, schlank, schnell, ohne Angst. Sela war keine Maschine mit Frauengesicht und keine Heilige. Sie war eine Offizierin eines Verbündeten, der PanO half — und PanO zugleich beobachtete. Das machte sie gefährlicher als einen Feind. Ein Feind durfte man erschießen. Einen Verbündeten musste man erklären.
 
 „Audit A-12“, sagte Mara. „Sie sichern Daten, während meine Leute bluten.“
 
@@ -81,12 +81,12 @@ Mara glaubte ihr kein Wort. Aber die Linie brach, die Fähren waren halb voll, u
 **[1]** Sela flankiert mit ihrem Team, Mara hält die Mitte. [Beziehung: Sela +1; Information: Flanke] → 8
 **[2]** Selas Leute retten zuerst Verwundete, Daten später. [Beziehung: Prisha +1; Zeit +1] → 9
 **[3]** Mara nimmt die Hilfe, verweigert aber die Aufzeichnungen und sagt es Sela ins Gesicht. [Ruf +1; Schuld: Sela] → 10
-**[4]** Kian Osei soll das Silo und die Dächer säubern, bevor die Fähre ein Ziel wird. [Alarmstufe möglich; Information: Dächer] → 11
+**[4]** Kian Boateng soll das Silo und die Dächer säubern, bevor die Fähre ein Ziel wird. [Alarmstufe möglich; Information: Dächer] → 11
 **[5]** DAK-7 vor die Verwundeten stellen und Milo die Zivilisten beruhigen lassen. [Beziehung: Milo +1; Ruf: ALEPH] → 12
 
 ## 8
 
-Kian Osei kam aus dem Schatten der Container wie ein Gerücht. Er nickte Mara zu, als wären sie Kollegen bei einer schlechten Schicht, und verschwand wieder. Sekunden später verstummte ein Schützennest auf dem Dach. Kein Schrei. Nur Stille, die teurer war als Lärm.
+Kian Boateng kam aus dem Schatten der Container wie ein Gerücht. Er nickte Mara zu, als wären sie Kollegen bei einer schlechten Schicht, und verschwand wieder. Sekunden später verstummte ein Schützennest auf dem Dach. Kein Schrei. Nur Stille, die teurer war als Lärm.
 
 Sela bewegte sich neben Mara, ohne Deckung zu suchen, weil sie wusste, wo die Schüsse herkamen, bevor sie fielen. Das war kein Mut. Das war Rechnung. Mara hasste, wie beruhigend es war.
 
@@ -122,7 +122,7 @@ Als das Feuer endete, war es nicht still. Es war nur anders laut: Sirenen, Wasse
 
 ## 14
 
-Denis saß mit dem Rücken am Container, Papierbuch auf den Knien, und schrieb Namen, während seine Hände zitterten. Rui Almeida. Beatriz Costa. Der Junge: Miguel Santos, sechzehn. Die alte Frau: Dona Inês, Orangen. „So“, sagte er. „Jetzt sind sie nicht weg, nur weil ein Server es sagt.“
+Denis saß mit dem Rücken am Container, Papierbuch auf den Knien, und schrieb Namen, während seine Hände zitterten. Rui Almeida. Matilde Neves. Der Junge: Miguel Santos, sechzehn. Die alte Frau: Dona Filipa, Orangen. „So“, sagte er. „Jetzt sind sie nicht weg, nur weil ein Server es sagt.“
 
 „Was hat ALEPH?“, fragte Mara.
 
@@ -242,7 +242,7 @@ Er schrieb es auf, in Papier, mit Datum und Uhrzeit, und darunter: *Vierzig Seku
 
 ## 37
 
-Am nächsten Morgen war der Kai ein Ort, an dem man wieder gehen konnte, wenn man wusste, wohin man nicht treten durfte. Die Toten hatten Namen, soweit Denis und Sela sie geben konnten: Rui Almeida. Duarte vom Silo. Unbekannt, Silo, Porto Azul, bis jemand kam, der ihn kannte. Manuel Ribeiro, der die Fähren vertäut hatte, seit er vierzehn war. Ana Beatriz Lima, die im Zollbüro gearbeitet und an diesem Morgen früher gekommen war, weil sie ihrer Schwester versprochen hatte, die Schicht zu tauschen.
+Am nächsten Morgen war der Kai ein Ort, an dem man wieder gehen konnte, wenn man wusste, wohin man nicht treten durfte. Die Toten hatten Namen, soweit Denis und Sela sie geben konnten: Rui Almeida. Duarte vom Silo. Unbekannt, Silo, Porto Azul, bis jemand kam, der ihn kannte. Manuel Serôdio, der die Fähren vertäut hatte, seit er vierzehn war. Filomena Lima, die im Zollbüro gearbeitet und an diesem Morgen früher gekommen war, weil sie ihrer Schwester versprochen hatte, die Schicht zu tauschen.
 
 Mara stand in der Rüstung am Kai und sah auf ihre gepanzerten Hände. Sie hatte versucht, einem Verwundeten zu helfen, und ihn fast fallen lassen, weil die Servos seine Leichtigkeit als Fehler lasen. Lina hatte ihn aufgefangen. Mara hatte sich entschuldigt, durch den Lautsprecher, flach und ehrlich.
 
@@ -252,15 +252,15 @@ Mara stand in der Rüstung am Kai und sah auf ihre gepanzerten Hände. Sie hatte
 
 Der Befehl für den Tag kam, während sie noch sprachen: Klinik, Evakuierung, enge Räume, Zivilisten, Wasser im Keller. Aber zuerst war hier noch ein Morgen zu beenden, mit Namen, die ausgesprochen werden mussten, bevor der nächste Einsatz sie überschrieb.
 
-**[1]** Beatriz Costa in der Klinik besuchen und ihr versprechen, was PanO nicht verspricht. [Beziehung: Beatriz; Gedenkliste] → 38
+**[1]** Matilde Neves in der Klinik besuchen und ihr versprechen, was PanO nicht verspricht. [Beziehung: Beatriz; Gedenkliste] → 38
 **[2]** Miguel Santos, sechzehn, und die Frage, ob er den Arm behält. [Beziehung: Miguel; Schuld: offen] → 39
-**[3]** Dona Inês und die Orangen: die Enkel, die Fähre, die Ordnung der Dinge. [Beziehung: Dona Inês +1] → 40
+**[3]** Dona Filipa und die Orangen: die Enkel, die Fähre, die Ordnung der Dinge. [Beziehung: Dona Filipa +1] → 40
 **[4]** Rui Almeidas Familie am Kai treffen, wo er gefallen ist. [Gedenkliste: Rui Almeida; Beziehung: Familie] → 41
 **[5]** Mit Denis das Buch durchgehen, Name für Name, bevor der Bericht kommt. [Information: Namen; Beziehung: Denis +1] → 42
 
 ## 38
 
-Beatriz Costa lag in Zimmer drei der Klinik, das Bein hochgelagert, das Gesicht grau vor Schmerz und Wut, und als Mara ohne Rüstung hereinkam, sagte sie: „Die Heldin vom Kai. Setzen Sie sich, Heldin, und sagen Sie mir, ob Rui Almeida in Ihrem Bericht steht oder nur in den Nachrichten als Hintergrund.“
+Matilde Neves lag in Zimmer drei der Klinik, das Bein hochgelagert, das Gesicht grau vor Schmerz und Wut, und als Mara ohne Rüstung hereinkam, sagte sie: „Die Heldin vom Kai. Setzen Sie sich, Heldin, und sagen Sie mir, ob Rui Almeida in Ihrem Bericht steht oder nur in den Nachrichten als Hintergrund.“
 
 „Er steht drin“, sagte Mara. „Rui Almeida, zweiundfünfzig, Hafenarbeiter, drei Kinder. Er hat Sie gezogen, als es ihn traf. Das steht drin, mit Ihrem Namen als Zeugin, wenn Sie erlauben.“
 
@@ -402,7 +402,7 @@ Die Leute lachten, kurz, erschrocken, menschlich. Lachen in einer Klinik war kei
 
 ## 63
 
-Oben sortierte Selin die Welt in drei Farben, und die SSS rettete dieselben Zivilisten aus einem anderen Grund. Prisha stabilisierte einen Verwundeten, den PanO schon abgeschrieben hatte. Milo redete einen Wachmann herunter, der seine Waffe auf Schatten richtete. Kian Osei war nirgends und überall, ein Naga im Klinikflur, der eine Sprengladung am Generator fand und sie entschärfte, ohne dass jemand klatschte. DAK-7 stand draußen im Regen und nahm Treffer, die für Fenster bestimmt waren.
+Oben sortierte Selin die Welt in drei Farben, und die SSS rettete dieselben Zivilisten aus einem anderen Grund. Prisha stabilisierte einen Verwundeten, den PanO schon abgeschrieben hatte. Milo redete einen Wachmann herunter, der seine Waffe auf Schatten richtete. Kian Boateng war nirgends und überall, ein Naga im Klinikflur, der eine Sprengladung am Generator fand und sie entschärfte, ohne dass jemand klatschte. DAK-7 stand draußen im Regen und nahm Treffer, die für Fenster bestimmt waren.
 
 „Sie löschen Beweise“, sagte Denis leise zu Mara. Auf seinem Schirm fehlten Kameraminuten, sauber geschnitten. „ALEPH rettet Menschen und nimmt die Aufzeichnungen mit. Beides. Gleichzeitig.“
 
@@ -458,7 +458,7 @@ Mara hatte sich entschuldigt, als sie einen Rahmen zerbrochen hatte. Sie erinner
 
 ## 70
 
-Die letzte Gruppe ging durch den Nebenausgang in den Regen: Beatriz auf der Trage, Miguel Santos mit verbundenem Arm, Dona Inês ohne Orangen, aber mit Marta an der Hand, weil alte Frauen und Kinder einander fanden, wenn die Welt es nicht tat. Lina ging als Letzte, zählte Köpfe, zählte Namen, zählte noch einmal, weil Zählen ihre Art zu beten war.
+Die letzte Gruppe ging durch den Nebenausgang in den Regen: Beatriz auf der Trage, Miguel Santos mit verbundenem Arm, Dona Filipa ohne Orangen, aber mit Marta an der Hand, weil alte Frauen und Kinder einander fanden, wenn die Welt es nicht tat. Lina ging als Letzte, zählte Köpfe, zählte Namen, zählte noch einmal, weil Zählen ihre Art zu beten war.
 
 Dann stand sie unter einem Vordach, nass, zitternd, und schrieb June. Nicht den Grabstein-Satz. Nicht die gelöschte Übung. Die Wahrheit: *June, ich will dich heiraten. Richtig, mit Papier und Kuchen und Tomas, der weint. Ich schreibe das aus einer Klinik, die wir gerade leer bekommen haben, weil ich nicht will, dass Angst meine Nachrichten formuliert. Antworte, wenn du kannst. Ich komme nach Hause. Das ist kein Versprechen an den Krieg. Es ist eins an dich.*
 
@@ -506,7 +506,7 @@ Braga nickte traurig. „Das wissen sie. Deshalb ist Halten der Test.“
 
 ## 81
 
-In der Nacht saßen sie in Selins Klinikbüro, ohne Rüstung, mit Tee, der kalt wurde, und einer Liste von Namen, die Denis vorlas, damit keiner nur Bericht war. Rui Almeida. Beatriz Costa. Miguel Santos. Dona Inês. Marta und Bento. Paulo. Tomás Ribeiro. Elias Rocha. Jorge Almeida. Die Toten und die Lebenden in derselben ruhigen Stimme, weil Trennung später kam und Papier sie nicht vorwegnehmen sollte.
+In der Nacht saßen sie in Selins Klinikbüro, ohne Rüstung, mit Tee, der kalt wurde, und einer Liste von Namen, die Denis vorlas, damit keiner nur Bericht war. Rui Almeida. Matilde Neves. Miguel Santos. Dona Filipa. Marta und Bento. Paulo. Tomás Ribeiro. Joel Moura. Jorge Falcão. Die Toten und die Lebenden in derselben ruhigen Stimme, weil Trennung später kam und Papier sie nicht vorwegnehmen sollte.
 
 Tomas rief an, Stimme dünn, Witz intakt. „Termin steht, Schwester. Sie behandeln mich wie einen ORC-Angehörigen. Soll ich salutieren, wenn die Dosis kommt?“
 
@@ -576,7 +576,7 @@ Lina nickte langsam. „Und wenn es schiefgeht? Wenn der Transport eine Liste is
 
 Vor der Abfahrt stand die Rüstung im Morgenlicht, schön wie ein Sarg, der gut sitzt, wie Lina gesagt hatte, und Mara berührte die Brustplatte, dann ihre Dienstmarke, klein und hell über dem Herzen. Die Straße nach Norden lag nass und grau vor Porto Azul, die Evakuierungslinie war verschoben, die Klinik leer, der Kai fern und doch in allem.
 
-Denis las die Liste des Transports laut vor, Name für Name, damit kein Mensch als Zahl fuhr. Manuel Ribeiro. Ana Beatriz Lima. Duarte. F. Almeida. Unbekannt, Silo, Porto Azul, wartet auf seinen Namen. Und Lebende, die begleiteten: Mara Voss, ORC, Linie. Lina Park, Fusilierin, enge Stellen, verlobt. Denis Adeyemi, Hacker, Papierbuch. Sela Armitage, SSS, linke Seite.
+Denis las die Liste des Transports laut vor, Name für Name, damit kein Mensch als Zahl fuhr. Manuel Serôdio. Filomena Lima. Duarte. F. Almeida. Unbekannt, Silo, Porto Azul, wartet auf seinen Namen. Und Lebende, die begleiteten: Mara Voss, ORC, Linie. Lina Park, Fusilierin, enge Stellen, verlobt. Denis Adeyemi, Hacker, Papierbuch. Sela Armitage, SSS, linke Seite.
 
 „Kein Tod ohne Namen“, sagte Lina leise. „Und kein Transport ohne Zeugen.“
 
@@ -660,7 +660,7 @@ Mara führte den Konvoi in die Nacht, sichtbar für jeden, der einen Grund sucht
 
 „Vorne“, sagte sie, und ihre Stimme kam verstärkt aus dem Helm, fremd und klar. „Denis hinter mir. Lina links, Schatten. Sela an meiner linken Seite. Niemand stirbt für Fracht. Niemand fährt als Zahl.“
 
-Die Behälter fuhren hinter ihr, versiegelt und wartend, mit Namen beschriftet, die Denis vorgelesen hatte. Manuel Ribeiro. Ana Beatriz Lima. Duarte. Unbekannt, Silo. Rui Almeida, drei Kinder.
+Die Behälter fuhren hinter ihr, versiegelt und wartend, mit Namen beschriftet, die Denis vorgelesen hatte. Manuel Serôdio. Filomena Lima. Duarte. Unbekannt, Silo. Rui Almeida, drei Kinder.
 
 Ibarra würde die Bilder lieben. ALEPH würde sie speichern. Sela würde sie verstehen. Und Mara fuhr vorne und hielt, weil Halten das war, was sie konnte, und weil hinter ihr Menschen gespeichert warteten, die keine Stimme hatten außer den Namen.
 
@@ -878,7 +878,7 @@ Sie wickelte den Cube in Linas Halstuch. Es roch nach Rauch und nach dem billige
 
 ## 143
 
-Sela Armitage stand im Schatten des Zollhauses, keine Waffe in der Hand. Hinter ihr, draußen, sicherte ihr Team die Linie: Kian Osei fast unsichtbar an der Mauer, Prisha Nair bei einem verwundeten Zivilisten, die Dakini-Remote DAK-7 reglos wie ein Gedanke aus Metall, Milo Ferreira mit dem Gesicht eines Mannes, der schon den Bericht schrieb und ihn nicht mochte.
+Sela Armitage stand im Schatten des Zollhauses, keine Waffe in der Hand. Hinter ihr, draußen, sicherte ihr Team die Linie: Kian Boateng fast unsichtbar an der Mauer, Prisha Nair bei einem verwundeten Zivilisten, die Dakini-Remote DAK-7 reglos wie ein Gedanke aus Metall, Milo Ferreira mit dem Gesicht eines Mannes, der schon den Bericht schrieb und ihn nicht mochte.
 
 „Du hast getan, was ich dir in Akt 1 gesagt habe, dass sie von dir verlangen würden“, sagte Sela. Kein Triumph. Das machte es schlimmer. „Erst die Person nachrangig. Dann deine Unterschrift darunter.“
 
@@ -1208,7 +1208,7 @@ Denis hörte es und gab den Befehl, den sie gegeben hätte, nur mit seiner eigen
 
 ## 193
 
-Das Zollhaus brannte an einer Ecke. Die enge Tür, durch die Mara in Rüstung kaum gepasst hatte, wurde jetzt zum Flaschenhals für Zivilisten, Verwundete und Panik. Selin zog eine Frau mit Kind aus dem Rauch. Prisha Nair von der SSS stabilisierte einen Mann, dessen Bein falsch abstand. Kian Osei bewegte sich über die Dächer, DAK-7 deckte die Straße, und Sela Armitage gab kurze, kalte Anweisungen an ihr eigenes Team, nicht an Denis' Leute. Verbündete. Keine Retter mit Heiligenschein.
+Das Zollhaus brannte an einer Ecke. Die enge Tür, durch die Mara in Rüstung kaum gepasst hatte, wurde jetzt zum Flaschenhals für Zivilisten, Verwundete und Panik. Selin zog eine Frau mit Kind aus dem Rauch. Prisha Nair von der SSS stabilisierte einen Mann, dessen Bein falsch abstand. Kian Boateng bewegte sich über die Dächer, DAK-7 deckte die Straße, und Sela Armitage gab kurze, kalte Anweisungen an ihr eigenes Team, nicht an Denis' Leute. Verbündete. Keine Retter mit Heiligenschein.
 
 Mara stand in Zivilkleidung im Rauch und hatte keine Waffe, keine Rüstung, keinen Rang. Nur Hände, eine Stimme und das Wissen, wo die Tür klemmte.
 
@@ -1400,7 +1400,7 @@ Der letzte Morgen in Porto Azul begann ohne Sirene. Das war schlimmer. Die Evaku
 
 **Zählmarken prüfen:** Du solltest notiert haben, ob Mara Junes vollständige Nachricht aufnahm, Linas Cube für die Familie rettete, offen kündigte und Zivilisten rettete. In diesem Akt kommen noch zwei mögliche Punkte dazu: Rui lebend herausreden und Sela Armitages Angebot prüfen. Am Ende werden die Ausgangsstufen gezählt, höchstens sechs Punkte, jeder nur einmal.
 
-Sela Armitage stand mit ihrer Special Situations Section an der Hafenseite: Kian Osei auf einem Dach, Prisha Nair bei der Klinik, DAK-7 an der Straße, Milo Ferreira im Gespräch mit Braga. Verbündete Gegner, politische Folgen inklusive. Denis sah Mara an.
+Sela Armitage stand mit ihrer Special Situations Section an der Hafenseite: Kian Boateng auf einem Dach, Prisha Nair bei der Klinik, DAK-7 an der Straße, Milo Ferreira im Gespräch mit Braga. Verbündete Gegner, politische Folgen inklusive. Denis sah Mara an.
 
 „Du bleibst Zivilistin“, sagte er. „Kein Befehl. Kein Schatten-Lieutenant.“
 
@@ -1434,7 +1434,7 @@ Der Endkampf kam von drei Seiten zugleich: Schüsse am Zollhaus, Rauch an den Ge
 
 „Linie halten! Verwundete zur Klinik! Niemand schießt in die Menge!“
 
-Kian Osei markierte Ziele von oben, Prisha Nair zog Verwundete aus der Straße, DAK-7 stellte sich vor einen Bus voller Kinder und nahm Treffer, die für Fleisch gedacht waren. Sela gab ihrem Team knappe Anweisungen und ließ Denis seinen Kampf, auch wenn ALEPH später den Bericht schreiben würde.
+Kian Boateng markierte Ziele von oben, Prisha Nair zog Verwundete aus der Straße, DAK-7 stellte sich vor einen Bus voller Kinder und nahm Treffer, die für Fleisch gedacht waren. Sela gab ihrem Team knappe Anweisungen und ließ Denis seinen Kampf, auch wenn ALEPH später den Bericht schreiben würde.
 
 Mara stand zwischen Klinik und Linie, ohne Waffe, ohne Rang, mit einem Herzen, das Befehle schreien wollte. Sie presste die Lippen zusammen, bis es weh tat.
 

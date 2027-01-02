@@ -75,7 +75,7 @@ Stand: 2027-01-01. Alle drei Figuren gefallen, „Kein Porträt“: in keinem Bi
 
 Hinweis: Die ersten Referenzversuche 183/184 waren landschaftlich statt neutral und wurden verworfen; unten stehen die Prompts der verwendeten (zweiten) Referenzbilder wörtlich.
 
-## 182. Aiko Serizawa — Raiden, gefallen, Name auf der Tafel
+## 182. Sayuri Serizawa — Raiden, gefallen, Name auf der Tafel
 
 Prompt-Profil: Kein Porträt als Lebende; nur Namensschild und Tafel der Genannten im Wüstenlicht, Raiden-Farben am Rand.
 
@@ -222,7 +222,7 @@ Prüfung: sichtbar andere Szene/Pose (hockend zu Hause, Motorrad-Reparatur,
 zivil, Abendlicht), Skizzenblatt und Motor-Schrift entfernt, keine Schrift/Logos.
 Restfehler: keine wesentlichen; Werkstatt-Ecke ist Ausgestaltung von „zu Hause“.
 
-## 187. Marta Brenner — Shinju · Siedlerin, Familie Brenner
+## 187. Greta Brenner — Shinju · Siedlerin, Familie Brenner
 
 Eintrag: ältere Siedlerin im Amami-Tal (Alter nicht gesetzt, sichtbar alt
 dargestellt, ca. siebzig), hält ihre Tasche selbst (Brot, Tuch, Foto in Plastik,
@@ -585,7 +585,7 @@ Korrektur-Prompt wörtlich (winzige Pseudo-Marken am Rohr entfernt, danach erneu
 
 Prüfung: Nahdetail im Schacht, Wanze zentral, gelöste Schraube/Kratzer, Küche nur unscharf unten, keine Person/Hände, keine Schrift/Logos. Restfehler: keine bekannten.
 
-## 195 Frau Alvarez — erwachsene Mutter mit Zwillingen
+## 195 Frau Medina — erwachsene Mutter mit Zwillingen
 
 Prompt-Profil Charakterbuch: „Mutter mit Zwillingen in Sektion C der *La Vuelta*, Türrahmen, ruhiger Blick, warmes Schiffslicht.“ Zwillinge 4 Jahre, altersgerecht Alltag, sparsam, nie Gefahr; Alter/Geschlecht in jedem Prompt (erwachsene Frau in ihren Dreißigern — Alter im Eintrag nicht gesetzt, als erwachsene Mutter festgelegt).
 
@@ -660,9 +660,9 @@ Prüfung: sichtbar anders (Nahdetail von oben: Cube, Comlog, Blumen, Stein), nur
 
 Stand: 2027-01-01. Methode: `bilder/METHODE-BILDER.md`, warm farbig lebendig gezeichnet, Licht zur Figur. Nicht committet, nicht hochgeladen. Alle Enddateien per PIL exakt 900×1600 WebP, Hochformat. Jedes Bild mit `muse.read` angesehen.
 
-Hinweis Alter: Im Charakterbuch ist für 198/199 kein Alter gesetzt. Für die Bilder wurde ein erwachsenes Bildalter festgelegt und in jeden Prompt geschrieben (198: Frau, 42; 199: Mann, 36) — keine neue Kanon-Angabe. 197 Pavel Orlov ist gefallen: kein Porträt als Lebender, in allen drei Bildern keine Person, keine Hände, nur Kapelle/Kerzen/Mk12 gesenkt als Gegenstand, stilles Licht; keine erfundene Freizeit.
+Hinweis Alter: Im Charakterbuch ist für 198/199 kein Alter gesetzt. Für die Bilder wurde ein erwachsenes Bildalter festgelegt und in jeden Prompt geschrieben (198: Frau, 42; 199: Mann, 36) — keine neue Kanon-Angabe. 197 Fjodor Lenkov ist gefallen: kein Porträt als Lebender, in allen drei Bildern keine Person, keine Hände, nur Kapelle/Kerzen/Mk12 gesenkt als Gegenstand, stilles Licht; keine erfundene Freizeit.
 
-## 197. Pavel Orlov — gefallen, kein Porträt
+## 197. Fjodor Lenkov — gefallen, kein Porträt
 
 ### 197 Referenz — `bilder/referenz/sheet-197.webp` (900×1600)
 
@@ -724,7 +724,7 @@ Prompt wörtlich:
 
 Prüfung: Sitzend, Suppe essend, Mantel über der Stuhllehne, Mappe geschlossen daneben — sichtbar anders als Referenz/Stimmung, kein Hobby. Keine Schrift/Logos/Abzeichen. Restfehler klein: ein zweiter Löffel liegt zusätzlich in der Schale. Sonst bestanden.
 
-## 199. Jonas Reber — Tunguska-Audit-Team, Sicherheit
+## 199. Florian Reber — Tunguska-Audit-Team, Sicherheit
 
 Bildalter: erwachsener Mann, 36 (im Buch kein Alter gesetzt).
 

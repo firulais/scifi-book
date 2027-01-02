@@ -390,10 +390,10 @@ keine Prompt- oder Produktionsnotizen.
 - Aisha Adeyemi im Roman, Abschnitt 65 — Aisha legte Denis den Dienstplan auf den Küchentisch, zwischen Brotdose und Schulheft, und sagte: Die Klinik ohne …
 - Aisha Adeyemi in der Freizeit — Aisha Adeyemis Freizeit ist Schlaf und Familie im Wechsel: Frühstück mit den …
 
-### June Alvarez
-- June Alvarez — Zivil · Linas Freundin.
-- June Alvarez im Roman, Abschnitt 123 — Die Wasseranlage des Hafens war kein Ort für Heldentaten: Rohre, Ventile, ein Becken, das nach Chlor und Stein roch …
-- June Alvarez in der Freizeit — June Alvarez lebt Freizeit für zwei: Sie geht mit Freundinnen aus …
+### June Park
+- June Park — Zivil · Linas Freundin.
+- June Park im Roman, Abschnitt 123 — Die Wasseranlage des Hafens war kein Ort für Heldentaten: Rohre, Ventile, ein Becken, das nach Chlor und Stein roch …
+- June Park in der Freizeit — June Park lebt Freizeit für zwei: Sie geht mit Freundinnen aus …
 
 ### Carla Mendes
 - Carla Mendes — Zivil · Physiotherapeutin.
@@ -420,10 +420,10 @@ keine Prompt- oder Produktionsnotizen.
 - Jonas Feld — Hafen · junger Arbeiter, Zeuge, eine Szene aus Porto Azul.
 - Jonas Feld in der Freizeit — Jonas Feld hat Freizeit wie ein junger Arbeiter: Fußball mit Freunden, Musik …
 
-### Tomas Ribeiro
-- Tomas Ribeiro — Hafen · Arbeiter.
-- Tomas Ribeiro im Roman, Abschnitt 132 — Sie verteidigten die Wasseranlage wie einen Krankenraum: keine lauten Befehle, keine unnötigen Lichter, jeder …
-- Tomas Ribeiro in der Freizeit — Tomas Ribeiro verbringt Freizeit mit Hafenfamilie: Grillen, Karten …
+### Vasco Ribeiro
+- Vasco Ribeiro — Hafen · Arbeiter.
+- Vasco Ribeiro im Roman, Abschnitt 132 — Sie verteidigten die Wasseranlage wie einen Krankenraum: keine lauten Befehle, keine unnötigen Lichter, jeder …
+- Vasco Ribeiro in der Freizeit — Vasco Ribeiro verbringt Freizeit mit Hafenfamilie: Grillen, Karten …
 
 ### Emil Kovac
 - Emil Kovac — Hafen · Mittelsmann wider Willen.
@@ -490,20 +490,20 @@ keine Prompt- oder Produktionsnotizen.
 - Solana Reyes, Nomaden-Kapitänin — Nomads · Kapitänin, eine Szene aus Porto Azul.
 - Solana Reyes, Nomaden-Kapitänin in der Freizeit — Solana Reyes lebt Freizeit auf der Brücke und in der Messe: Karten mit der …
 
-### Lucia Prado
-- Lucia Prado — Porto Azul · Bürgermeisterin.
-- Lucia Prado — Porto Azul · Bürgermeisterin, eine Szene aus Porto Azul.
-- Lucia Prado in der Freizeit — Lucia Prado hat Freizeit als Wahlkampf ohne Plakate: Marktbesuche, Feste im …
+### Graciela Prado
+- Graciela Prado — Porto Azul · Bürgermeisterin.
+- Graciela Prado — Porto Azul · Bürgermeisterin, eine Szene aus Porto Azul.
+- Graciela Prado in der Freizeit — Graciela Prado hat Freizeit als Wahlkampf ohne Plakate: Marktbesuche, Feste im …
 
-### Jorge Santos
-- Jorge Santos — Porto Azul · Hafenmeister.
-- Jorge Santos — Porto Azul · Hafenmeister, eine Szene aus Porto Azul.
-- Jorge Santos in der Freizeit — Jorge Santos verbringt Freizeit im Hafen, auch ohne Dienst: Kräne beobachten …
+### Baltasar Coelho
+- Baltasar Coelho — Porto Azul · Hafenmeister.
+- Baltasar Coelho — Porto Azul · Hafenmeister, eine Szene aus Porto Azul.
+- Baltasar Coelho in der Freizeit — Baltasar Coelho verbringt Freizeit im Hafen, auch ohne Dienst: Kräne beobachten …
 
-### Dr. Ines Rocha
-- Dr. Ines Rocha — Porto Azul · Klinikleitung.
-- Dr. Ines Rocha — Porto Azul · Klinikleitung, eine Szene aus Porto Azul.
-- Dr. Ines Rocha in der Freizeit — Ines Rocha hat Freizeit als Mutter und Ärztin im Wechsel: Kochen, Garten …
+### Dr. Vanda Rocha
+- Dr. Vanda Rocha — Porto Azul · Klinikleitung.
+- Dr. Vanda Rocha — Porto Azul · Klinikleitung, eine Szene aus Porto Azul.
+- Dr. Vanda Rocha in der Freizeit — Vanda Rocha hat Freizeit als Mutter und Ärztin im Wechsel: Kochen, Garten …
 
 ### Fiona MacAllister, Ariadna-Verbindung
 - Fiona MacAllister, Ariadna-Verbindung — Ariadna · Verbindung.
@@ -530,10 +530,10 @@ keine Prompt- oder Produktionsnotizen.
 - ALEPH-Auditinstanz A-12 — ALEPH · Audit-Avatar, eine Szene aus Porto Azul.
 - ALEPH-Auditinstanz A-12 in der Freizeit — ALEPH-Auditinstanz A-12 hat keine Freizeit; zwischen Verfahren sortiert sie …
 
-### Akari Tanabe
-- Akari Tanabe — JSA/Shindenbutai · Kommandantin.
-- Akari Tanabe — JSA/Shindenbutai · Kommandantin, eine Szene aus Shinju.
-- Akari Tanabe in der Freizeit — Kalligrafie mit echtem Pinsel, allein, nachts, wenn die Kaserne schläft.
+### Akari Shimada
+- Akari Shimada — JSA/Shindenbutai · Kommandantin.
+- Akari Shimada — JSA/Shindenbutai · Kommandantin, eine Szene aus Shinju.
+- Akari Shimada in der Freizeit — Kalligrafie mit echtem Pinsel, allein, nachts, wenn die Kaserne schläft.
 
 ### Daichi Mori
 - Daichi Mori — JSA/Shindenbutai · Senku-Sergeant.
@@ -615,10 +615,10 @@ keine Prompt- oder Produktionsnotizen.
 - Carmen Ruiz — Nomads/Corregidor · Mobile Brigada, Gruppe 1, eine Szene aus Porto Azul.
 - Carmen Ruiz in der Freizeit — Sitzt in der Messe mit Alba und deren Freunden, repariert Spielzeug mit …
 
-### Rafael „Nulo“ Ibáñez
-- Rafael „Nulo“ Ibáñez — Nomads/Tunguska · Spektr Hacker, Gruppe 1.
-- Rafael „Nulo“ Ibáñez — Nomads/Tunguska · Spektr Hacker, Gruppe 1, eine Szene aus Porto Azul.
-- Rafael „Nulo“ Ibáñez in der Freizeit — Sitzt in der Werkstatt-Ecke mit kaputten Geräten, die er repariert, ohne sie …
+### Joaquín „Nulo“ Ibáñez
+- Joaquín „Nulo“ Ibáñez — Nomads/Tunguska · Spektr Hacker, Gruppe 1.
+- Joaquín „Nulo“ Ibáñez — Nomads/Tunguska · Spektr Hacker, Gruppe 1, eine Szene aus Porto Azul.
+- Joaquín „Nulo“ Ibáñez in der Freizeit — Sitzt in der Werkstatt-Ecke mit kaputten Geräten, die er repariert, ohne sie …
 
 ### Miriam Kade
 - Miriam Kade — Nomads/Bakunin · Reverend Healer, Gruppe 2.
@@ -660,10 +660,10 @@ keine Prompt- oder Produktionsnotizen.
 - Ruth Kaminski — Nomads/Bakunin · Moderatorin, MULTI Sniper, Gruppe 3 allein, eine Szene aus Porto Azul.
 - Ruth Kaminski in der Freizeit — Tee mit Elena und Inés, Karten mit Mario und den Maschinisten, Katze auf dem …
 
-### Inês Carvalho
-- Inês Carvalho — PanOceania · Aquila Guard, Listen-Verstärkung.
-- Inês Carvalho — PanOceania · Aquila Guard, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Inês Carvalho in der Freizeit — In der Freizeit trägt Inês weite Leinenhemden, dunkle Hosen und flache …
+### Raquel Sá
+- Raquel Sá — PanOceania · Aquila Guard, Listen-Verstärkung.
+- Raquel Sá — PanOceania · Aquila Guard, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Raquel Sá in der Freizeit — In der Freizeit trägt Inês weite Leinenhemden, dunkle Hosen und flache …
 
 ### Pip (Fugazi Dronbot)
 - Pip (Fugazi Dronbot) — PanOceania · Fugazi Dronbot, Listen-Verstärkung.
@@ -695,15 +695,15 @@ keine Prompt- oder Produktionsnotizen.
 - Sshaelith — Shasvastii · 'The Shrouded' Shasvastii Pioneer Corps, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Sshaelith in der Freizeit — Freizeit kennt Sshaelith nur in den kurzen Ruhephasen an Bord oder in …
 
-### Mateo Ferreira
-- Mateo Ferreira — PanOceania · Bca Magistrates, Listen-Verstärkung.
-- Mateo Ferreira — PanOceania · Bca Magistrates, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Mateo Ferreira in der Freizeit — In der Freizeit ist Mateo ein anderer Mensch: Er trägt dann ausgewaschene …
+### Valter Lobo
+- Valter Lobo — PanOceania · Bca Magistrates, Listen-Verstärkung.
+- Valter Lobo — PanOceania · Bca Magistrates, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Valter Lobo in der Freizeit — In der Freizeit ist Mateo ein anderer Mensch: Er trägt dann ausgewaschene …
 
-### Sofia Lindqvist
-- Sofia Lindqvist — PanOceania · Black A.I.R., Listen-Verstärkung.
-- Sofia Lindqvist — PanOceania · Black A.I.R., Listen-Verstärkung, eine Szene aus Porto Azul.
-- Sofia Lindqvist in der Freizeit — In der Freizeit kocht Sofia mit Elin zu aufwendige Gerichte aus wenigen …
+### Tuva Sjöberg
+- Tuva Sjöberg — PanOceania · Black A.I.R., Listen-Verstärkung.
+- Tuva Sjöberg — PanOceania · Black A.I.R., Listen-Verstärkung, eine Szene aus Porto Azul.
+- Tuva Sjöberg in der Freizeit — In der Freizeit kocht Sofia mit Elin zu aufwendige Gerichte aus wenigen …
 
 ### Anders Björk
 - Anders Björk — PanOceania · Drummers, Mobile Support Section, Listen-Verstärkung.
@@ -715,55 +715,55 @@ keine Prompt- oder Produktionsnotizen.
 - Tango (E-Drones) — Shasvastii · E-Drones, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Tango (E-Drones) in der Freizeit — Freizeit bedeutet für Tango Wartungsrituale mit der Crew: Ssael prüft ihre …
 
-### Beatriz Rocha
-- Beatriz Rocha — PanOceania · Fennec Fusiliers, Listen-Verstärkung.
-- Beatriz Rocha — PanOceania · Fennec Fusiliers, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Beatriz Rocha in der Freizeit — In der Freizeit tanzt Beatriz mit Inês in kleinen Bars, kocht mit Teresa zu …
+### Susana Lopes
+- Susana Lopes — PanOceania · Fennec Fusiliers, Listen-Verstärkung.
+- Susana Lopes — PanOceania · Fennec Fusiliers, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Susana Lopes in der Freizeit — In der Freizeit tanzt Beatriz mit Inês in kleinen Bars, kocht mit Teresa zu …
 
-### Tomás Almeida
-- Tomás Almeida — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung.
-- Tomás Almeida — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Tomás Almeida in der Freizeit — In der Freizeit kocht Tomás für andere, am liebsten Bacalhau nach dem Rezept …
+### Gil Pacheco
+- Gil Pacheco — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung.
+- Gil Pacheco — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Gil Pacheco in der Freizeit — In der Freizeit kocht Tomás für andere, am liebsten Bacalhau nach dem Rezept …
 
 ### Freya Nilsen
 - Freya Nilsen — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung.
 - Freya Nilsen — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Freya Nilsen in der Freizeit — Freya klettert in der Freizeit an künstlichen Wänden und, wenn es die Station …
 
-### Rafael Costa
-- Rafael Costa — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung.
-- Rafael Costa — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Rafael Costa in der Freizeit — Rafael kocht in der Freizeit selten, isst aber leidenschaftlich, am liebsten …
+### Xavier Serpa
+- Xavier Serpa — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung.
+- Xavier Serpa — PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Xavier Serpa in der Freizeit — Rafael kocht in der Freizeit selten, isst aber leidenschaftlich, am liebsten …
 
-### Clara Mendes
-- Clara Mendes — PanOceania · Fusiliers, Listen-Verstärkung.
-- Clara Mendes — PanOceania · Fusiliers, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Clara Mendes in der Freizeit — In der Freizeit schwimmt Clara, wo immer es Wasser gibt, am liebsten früh …
+### Benedita Faria
+- Benedita Faria — PanOceania · Fusiliers, Listen-Verstärkung.
+- Benedita Faria — PanOceania · Fusiliers, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Benedita Faria in der Freizeit — In der Freizeit schwimmt Clara, wo immer es Wasser gibt, am liebsten früh …
 
-### Jonas Lindberg
-- Jonas Lindberg — PanOceania · Fusiliers, Listen-Verstärkung.
-- Jonas Lindberg — PanOceania · Fusiliers, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Jonas Lindberg in der Freizeit — In seiner Freizeit trägt Jonas ausgewaschene Jeans, schlichte Hemden und eine …
+### Oskar Lindberg
+- Oskar Lindberg — PanOceania · Fusiliers, Listen-Verstärkung.
+- Oskar Lindberg — PanOceania · Fusiliers, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Oskar Lindberg in der Freizeit — In seiner Freizeit trägt Jonas ausgewaschene Jeans, schlichte Hemden und eine …
 
-### Marta Vieira
-- Marta Vieira — PanOceania · Helot Militia, Listen-Verstärkung.
-- Marta Vieira — PanOceania · Helot Militia, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Marta Vieira in der Freizeit — In ihrer Freizeit trägt Marta weite Leinenhosen, bunte Blusen, Sandalen oder …
+### Olívia Barros
+- Olívia Barros — PanOceania · Helot Militia, Listen-Verstärkung.
+- Olívia Barros — PanOceania · Helot Militia, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Olívia Barros in der Freizeit — In ihrer Freizeit trägt Marta weite Leinenhosen, bunte Blusen, Sandalen oder …
 
 ### Vornath
 - Vornath — Shasvastii · Jayth Cutthroats, Shasvastii Independent Assault Group, Listen-Verstärkung.
 - Vornath — Shasvastii · Jayth Cutthroats, Shasvastii Independent Assault Group, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Vornath in der Freizeit — Freizeit bedeutet bei Vornath keine Feste, sondern geschützte Ruhe in den …
 
-### Elias Norberg
-- Elias Norberg — PanOceania · Karhu Special Group, Listen-Verstärkung.
-- Elias Norberg — PanOceania · Karhu Special Group, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Elias Norberg in der Freizeit — In seiner Freizeit trägt Elias Flanellhemden, schwere Stiefel, Wollpullover …
+### Axel Norberg
+- Axel Norberg — PanOceania · Karhu Special Group, Listen-Verstärkung.
+- Axel Norberg — PanOceania · Karhu Special Group, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Axel Norberg in der Freizeit — In seiner Freizeit trägt Elias Flanellhemden, schwere Stiefel, Wollpullover …
 
-### Luciana Prado
-- Luciana Prado — PanOceania · Locust, Clandestine Action Team, Listen-Verstärkung.
-- Luciana Prado — PanOceania · Locust, Clandestine Action Team, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Luciana Prado in der Freizeit — In ihrer freien Zeit kocht Luciana für andere, am liebsten langsam und zu …
+### Luciana Amorim
+- Luciana Amorim — PanOceania · Locust, Clandestine Action Team, Listen-Verstärkung.
+- Luciana Amorim — PanOceania · Locust, Clandestine Action Team, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Luciana Amorim in der Freizeit — In ihrer freien Zeit kocht Luciana für andere, am liebsten langsam und zu …
 
 ### Miso (M-Drones)
 - Miso (M-Drones) — Shasvastii · M-Drones, Listen-Verstärkung.
@@ -775,20 +775,20 @@ keine Prompt- oder Produktionsnotizen.
 - Ithae — Shasvastii · Malignos Shasvastii Deep Incursion Corps, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Ithae in der Freizeit — Ithaes Freizeit ist still: Er sitzt mit Vaelith, Nimae und Othae in einem …
 
-### Vera Lindt
-- Vera Lindt — Nomaden · Motorized Bounty Hunters, Listen-Verstärkung.
-- Vera Lindt — Nomaden · Motorized Bounty Hunters, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Vera Lindt in der Freizeit — In ihrer Freizeit schraubt Vera mit Petra Voss und Jonas Feld an Motorrädern …
+### Gudrun Lindt
+- Gudrun Lindt — Nomaden · Motorized Bounty Hunters, Listen-Verstärkung.
+- Gudrun Lindt — Nomaden · Motorized Bounty Hunters, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Gudrun Lindt in der Freizeit — In ihrer Freizeit schraubt Vera mit Petra Voss und Jonas Feld an Motorrädern …
 
-### Henrik Dahl
-- Henrik Dahl — PanOceania · Neoterra Bolts, Listen-Verstärkung.
-- Henrik Dahl — PanOceania · Neoterra Bolts, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Henrik Dahl in der Freizeit — In seiner Freizeit repariert Henrik alte Fahrräder und mechanische Uhren in …
+### Torben Dahl
+- Torben Dahl — PanOceania · Neoterra Bolts, Listen-Verstärkung.
+- Torben Dahl — PanOceania · Neoterra Bolts, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Torben Dahl in der Freizeit — In seiner Freizeit repariert Henrik alte Fahrräder und mechanische Uhren in …
 
-### Ana Beatriz Sousa
-- Ana Beatriz Sousa — PanOceania · Nøkken, Special Intervention And Recon Team, Listen-Verstärkung.
-- Ana Beatriz Sousa — PanOceania · Nøkken, Special Intervention And Recon Team, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Ana Beatriz Sousa in der Freizeit — In ihrer Freizeit schwimmt Ana im offenen Wasser, morgens, wenn die Küste …
+### Inácia Sousa
+- Inácia Sousa — PanOceania · Nøkken, Special Intervention And Recon Team, Listen-Verstärkung.
+- Inácia Sousa — PanOceania · Nøkken, Special Intervention And Recon Team, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Inácia Sousa in der Freizeit — In ihrer Freizeit schwimmt Ana im offenen Wasser, morgens, wenn die Küste …
 
 ### Miguel Santos
 - Miguel Santos — PanOceania · Nøkken, Special Intervention And Recon Team, Listen-Verstärkung.
@@ -840,15 +840,15 @@ keine Prompt- oder Produktionsnotizen.
 - Rook (Racerbots) — PanOceania · Racerbots, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Rook (Racerbots) in der Freizeit — Freizeit heißt für Rook Rennen: Mia steckt mit Kreide einen Parcours durch …
 
-### Ingrid Halvorsen
-- Ingrid Halvorsen — PanO · Redeye Close Air Support Squad, Listen-Verstärkung.
-- Ingrid Halvorsen — PanO · Redeye Close Air Support Squad, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Ingrid Halvorsen in der Freizeit — Abseits des Dienstes trägt Ingrid ausgewaschene Wollpullover, dunkle Jeans …
+### Ingrid Moen
+- Ingrid Moen — PanO · Redeye Close Air Support Squad, Listen-Verstärkung.
+- Ingrid Moen — PanO · Redeye Close Air Support Squad, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Ingrid Moen in der Freizeit — Abseits des Dienstes trägt Ingrid ausgewaschene Wollpullover, dunkle Jeans …
 
-### Tiago Ribeiro
-- Tiago Ribeiro — PanO · Scarecrows Active Recon Group, Listen-Verstärkung.
-- Tiago Ribeiro — PanO · Scarecrows Active Recon Group, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Tiago Ribeiro in der Freizeit — In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke …
+### Hélder Antunes
+- Hélder Antunes — PanO · Scarecrows Active Recon Group, Listen-Verstärkung.
+- Hélder Antunes — PanO · Scarecrows Active Recon Group, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Hélder Antunes in der Freizeit — In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke …
 
 ### Othun
 - Othun — Shasvastii · Shasvastii Airborne Infiltration Group Cadmus, Listen-Verstärkung.
@@ -895,10 +895,10 @@ keine Prompt- oder Produktionsnotizen.
 - Aino Korhonen — PanOceania · Squalos Mk-Ii, Panoceanian Armored Cavalry Heavy Lancers, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Aino Korhonen in der Freizeit — In der Freizeit trägt Aino dicke Wollpullover, abgewetzte Stiefel und eine …
 
-### Bruno Carvalho
-- Bruno Carvalho — PanOceania · Svalarheima Nisses, Listen-Verstärkung.
-- Bruno Carvalho — PanOceania · Svalarheima Nisses, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Bruno Carvalho in der Freizeit — In der Freizeit trägt Bruno Jeans, einen dicken, von seiner Mutter …
+### Renato Brito
+- Renato Brito — PanOceania · Svalarheima Nisses, Listen-Verstärkung.
+- Renato Brito — PanOceania · Svalarheima Nisses, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Renato Brito in der Freizeit — In der Freizeit trägt Bruno Jeans, einen dicken, von seiner Mutter …
 
 ### Linnea Strand
 - Linnea Strand — PanOceania · Svalarheima Nisses, Listen-Verstärkung.
@@ -945,10 +945,10 @@ keine Prompt- oder Produktionsnotizen.
 - Nhaevor — Shasvastii · Nox, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Nhaevor in der Freizeit — Freizeit bedeutet für Nhaevor keine Zerstreuung, sondern Rückkehr in einen …
 
-### Ricardo Tavares
-- Ricardo Tavares — PanO · Machinist, Listen-Verstärkung.
-- Ricardo Tavares — PanO · Machinist, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Ricardo Tavares in der Freizeit — In seiner Freizeit kocht Ricardo für andere, laut, großzügig und mit zu viel …
+### Ricardo Bastos
+- Ricardo Bastos — PanO · Machinist, Listen-Verstärkung.
+- Ricardo Bastos — PanO · Machinist, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Ricardo Bastos in der Freizeit — In seiner Freizeit kocht Ricardo für andere, laut, großzügig und mit zu viel …
 
 ### Noora Salmi
 - Noora Salmi — PanO · Fusilier, Listen-Verstärkung.
@@ -1000,20 +1000,20 @@ keine Prompt- oder Produktionsnotizen.
 - Pepper (Bulleteer Armbots) — Kestrel · Bulleteer Armbots, Listen-Verstärkung, eine Szene aus Shinju.
 - Pepper (Bulleteer Armbots) in der Freizeit — In der Freizeit, ohne Waffenmodule und ohne Auftrag, ist Pepper am liebsten …
 
-### Camila Duarte
-- Camila Duarte — PanOceania · Griffin Troops, Listen-Verstärkung.
-- Camila Duarte — PanOceania · Griffin Troops, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Camila Duarte in der Freizeit — In der Freizeit trägt Camila weite Leinenhemden, abgetragene Jeans und …
+### Camila Telles
+- Camila Telles — PanOceania · Griffin Troops, Listen-Verstärkung.
+- Camila Telles — PanOceania · Griffin Troops, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Camila Telles in der Freizeit — In der Freizeit trägt Camila weite Leinenhemden, abgetragene Jeans und …
 
-### Viktor Aas
-- Viktor Aas — PanOceania · Griffin Troops, Listen-Verstärkung.
-- Viktor Aas — PanOceania · Griffin Troops, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Viktor Aas in der Freizeit — In der Freizeit trägt Viktor dicke Wollpullover, dunkle Hosen und Stiefel …
+### Sindre Aas
+- Sindre Aas — PanOceania · Griffin Troops, Listen-Verstärkung.
+- Sindre Aas — PanOceania · Griffin Troops, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Sindre Aas in der Freizeit — In der Freizeit trägt Viktor dicke Wollpullover, dunkle Hosen und Stiefel …
 
-### Haruka Ishida
-- Haruka Ishida — JSA · Hatamoto Imperial Guard, Listen-Verstärkung.
-- Haruka Ishida — JSA · Hatamoto Imperial Guard, Listen-Verstärkung, eine Szene aus Shinju.
-- Haruka Ishida in der Freizeit — In der Freizeit trägt Haruka schlichte, dunkle Kleider oder weite Hosen mit …
+### Misaki Ueda
+- Misaki Ueda — JSA · Hatamoto Imperial Guard, Listen-Verstärkung.
+- Misaki Ueda — JSA · Hatamoto Imperial Guard, Listen-Verstärkung, eine Szene aus Shinju.
+- Misaki Ueda in der Freizeit — In der Freizeit trägt Haruka schlichte, dunkle Kleider oder weite Hosen mit …
 
 ### Rita Monteiro
 - Rita Monteiro — PanOceania · Hetkari Shooters, Listen-Verstärkung.
@@ -1025,10 +1025,10 @@ keine Prompt- oder Produktionsnotizen.
 - Ken Watanabe — Shindenbutai · Jizamurai Hanryodan, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Ken Watanabe in der Freizeit — Ohne Rüstung trägt Ken ausgewaschene Arbeitshemden, Jeans und eine Schürze …
 
-### Yuki Mori
-- Yuki Mori — Shindenbutai · Ninjas, Listen-Verstärkung.
-- Yuki Mori — Shindenbutai · Ninjas, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Yuki Mori in der Freizeit — Zivil trägt Yuki weite Pullover, dunkle Hosen und Turnschuhe, bindet den Zopf …
+### Yuki Kondo
+- Yuki Kondo — Shindenbutai · Ninjas, Listen-Verstärkung.
+- Yuki Kondo — Shindenbutai · Ninjas, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Yuki Kondo in der Freizeit — Zivil trägt Yuki weite Pullover, dunkle Hosen und Turnschuhe, bindet den Zopf …
 
 ### Sota Nakamura
 - Sota Nakamura — Shindenbutai · Nokizaru Unit, Listen-Verstärkung.
@@ -1100,30 +1100,30 @@ keine Prompt- oder Produktionsnotizen.
 - Sakura Hayashi — JSA/Shindenbutai · Senku, Listen-Verstärkung, eine Szene aus Shinju.
 - Sakura Hayashi in der Freizeit — Sakuras Freizeit ist laut und voller Leute: Sie kocht mit Mio Takeda und Haru …
 
-### Emil Strandberg
-- Emil Strandberg — PanOceania (Kestrel) · Firefly, Listen-Verstärkung.
-- Emil Strandberg — PanOceania (Kestrel) · Firefly, Listen-Verstärkung, eine Szene aus Shinju.
-- Emil Strandberg in der Freizeit — In der Freizeit trägt Emil verwaschene Jeans, einen dunkelblauen Wollpullover …
+### Albin Strandberg
+- Albin Strandberg — PanOceania (Kestrel) · Firefly, Listen-Verstärkung.
+- Albin Strandberg — PanOceania (Kestrel) · Firefly, Listen-Verstärkung, eine Szene aus Shinju.
+- Albin Strandberg in der Freizeit — In der Freizeit trägt Emil verwaschene Jeans, einen dunkelblauen Wollpullover …
 
 ### Ryo Fujita
 - Ryo Fujita — Shindenbutai · Tanuki (Keisotsu-Ersatz), Listen-Verstärkung.
 - Ryo Fujita — Shindenbutai · Tanuki (Keisotsu-Ersatz), Listen-Verstärkung, eine Szene aus Porto Azul.
 - Ryo Fujita in der Freizeit — In der Freizeit trägt Ryo dunkle Jeans, ein einfaches Hemd mit …
 
-### Teresa Almeida
-- Teresa Almeida — PanOceania (Kestrel) · Griffin, Listen-Verstärkung.
-- Teresa Almeida — PanOceania (Kestrel) · Griffin, Listen-Verstärkung, eine Szene aus Shinju.
-- Teresa Almeida in der Freizeit — In der Freizeit trägt Teresa helle Blusen, dunkle Hosen oder ein Sommerkleid …
+### Teresa Guerra
+- Teresa Guerra — PanOceania (Kestrel) · Griffin, Listen-Verstärkung.
+- Teresa Guerra — PanOceania (Kestrel) · Griffin, Listen-Verstärkung, eine Szene aus Shinju.
+- Teresa Guerra in der Freizeit — In der Freizeit trägt Teresa helle Blusen, dunkle Hosen oder ein Sommerkleid …
 
 ### Nils Bergström
 - Nils Bergström — PanOceania · Blade-Ops (Neoterran Unified Commando Regiment), Listen-Verstärkung.
 - Nils Bergström — PanOceania · Blade-Ops (Neoterran Unified Commando Regiment), Listen-Verstärkung, eine Szene aus Porto Azul.
 - Nils Bergström in der Freizeit — In der Freizeit trägt Nils dunkle Jeans, einen grauen Pullover und eine …
 
-### Marco Reyes
-- Marco Reyes — Nomads · Coyotes, Recon And Maneuver Team, Listen-Verstärkung.
-- Marco Reyes — Nomads · Coyotes, Recon And Maneuver Team, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Marco Reyes in der Freizeit — In der Freizeit spielt Marco Straßenfußball in einer umgebauten Frachtbucht …
+### Marco Villalba
+- Marco Villalba — Nomads · Coyotes, Recon And Maneuver Team, Listen-Verstärkung.
+- Marco Villalba — Nomads · Coyotes, Recon And Maneuver Team, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Marco Villalba in der Freizeit — In der Freizeit spielt Marco Straßenfußball in einer umgebauten Frachtbucht …
 
 ### Zoe Ferreira
 - Zoe Ferreira — Nomads · Mobile Brigada, Listen-Verstärkung.
@@ -1135,17 +1135,17 @@ keine Prompt- oder Produktionsnotizen.
 - Ivan Petrov — Nomads · Moderators From Bakunin, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Ivan Petrov in der Freizeit — In der Freizeit spielt Ivan Schach mit Masha und mit alten Kollegen in einem …
 
-### Beatriz Lima
-- Beatriz Lima — PanO · Zulú-Cobra, Recon And Special Intervention Group, Listen-Verstärkung.
-- Beatriz Lima — PanO · Zulú-Cobra, Recon And Special Intervention Group, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Beatriz Lima in der Freizeit — In der Freizeit schwimmt Beatriz im Meer oder in Trainingsbecken, tanzt mit …
+### Filomena Lima
+- Filomena Lima — PanO · Zulú-Cobra, Recon And Special Intervention Group, Listen-Verstärkung.
+- Filomena Lima — PanO · Zulú-Cobra, Recon And Special Intervention Group, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Filomena Lima in der Freizeit — In der Freizeit schwimmt Beatriz im Meer oder in Trainingsbecken, tanzt mit …
 
 ### Sven Holm
 - Sven Holm — PanOceania · Fusilier, Paramedic, Listen-Verstärkung.
 - Sven Holm — PanOceania · Fusilier, Paramedic, Listen-Verstärkung, eine Szene aus Porto Azul.
 - Sven Holm in der Freizeit — Ohne Waffe und Rüstung trägt Sven verwaschene Hemden, eine alte Segeljacke …
 
-### Mariana Rocha
-- Mariana Rocha — PanOceania · ORC, Listen-Verstärkung.
-- Mariana Rocha — PanOceania · ORC, Listen-Verstärkung, eine Szene aus Porto Azul.
-- Mariana Rocha in der Freizeit — Ohne Rüstung und Waffe trägt Mariana bunte Kleider, schwere Stiefel, die zu …
+### Mariana Seabra
+- Mariana Seabra — PanOceania · ORC, Listen-Verstärkung.
+- Mariana Seabra — PanOceania · ORC, Listen-Verstärkung, eine Szene aus Porto Azul.
+- Mariana Seabra in der Freizeit — Ohne Rüstung und Waffe trägt Mariana bunte Kleider, schwere Stiefel, die zu …

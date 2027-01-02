@@ -2,7 +2,7 @@
 
 Eigene Werte: Datenkern (geschlossen/offen/gelöscht/verkauft), Liste (Original und Kopien), Zeit bis zum Tunguska-Audit.
 Ruf-Seiten: PanOceania, Nomads/Corregidor, Bakunin, Tunguska, O-12, Besatzung.
-Figuren-Karten: Mara Voss, Lucia Ferrer, Tobias Rehn, Miriam Kade, Rafael „Nulo“ Ibáñez, Elena Quintana, Mario Quintana, Noa Solano, Yara Solano, Tomas Voss.
+Figuren-Karten: Mara Voss, Lucia Ferrer, Tobias Rehn, Miriam Kade, Joaquín „Nulo“ Ibáñez, Elena Quintana, Mario Quintana, Noa Solano, Yara Solano, Tomas Voss.
 Ausgangsstufen: Vorschrift / Preis / Befehl / Namen.
 
 ## Ein Blatt, ein Stand (ZB-01 bis ZB-10, 2026-12-28)

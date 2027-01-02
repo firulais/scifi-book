@@ -10,7 +10,7 @@ Wie man liest und würfelt, steht am Anfang von Akt 1.
 
 Die Anhörung fand in einem Raum statt, der für Reue gebaut war und für Bürokratie benutzt wurde. Kein Fenster, ein Tisch aus hellem Holz, an der Wand ein Kreuz, das so schlicht war, dass es teuer gewesen sein musste. Auf dem Tisch stand Lina Parks Cube in einer durchsichtigen Halterung, beschriftet, versiegelt, mit einer Nummer, die Mara auswendig kannte und nie wieder hören wollte.
 
-June saß links von ihr, die Hände so fest ineinander verschränkt, dass die Knöchel weiß wurden. Denis Adeyemi saß rechts, sein Papierbuch geschlossen vor sich, als wäre Papier das Einzige im Raum, das nicht heimlich mitschrieb. Pater Anselm Riva stand an der Tür, Arzt und Kirchenbeobachter in einer Person, und Hauptmannin Vera Lindqvist stand hinter Mara, wie Ausbilderinnen stehen: bereit, einen Fehler zu korrigieren, bevor er laut wird.
+June saß links von ihr, die Hände so fest ineinander verschränkt, dass die Knöchel weiß wurden. Denis Adeyemi saß rechts, sein Papierbuch geschlossen vor sich, als wäre Papier das Einzige im Raum, das nicht heimlich mitschrieb. Pater Benedikt Riva stand an der Tür, Arzt und Kirchenbeobachter in einer Person, und Hauptmannin Hedda Lindqvist stand hinter Mara, wie Ausbilderinnen stehen: bereit, einen Fehler zu korrigieren, bevor er laut wird.
 
 Die **Cube-Anhörung** war kein Prozess. Die Kirche prüfte nur, ob eine Wiederbelebungslizenz erteilt werden durfte: ob der gespeicherte Mensch eine Person mit Namen und Angehörigen war — oder ein Datensatz, über den man verfügen konnte wie über eine Akte.
 
@@ -20,8 +20,8 @@ June atmete ein. Mara spürte, wie ihr eigener Puls in der schweren Rüstung wid
 
 **[1]** June sprechen lassen, auch wenn es weh tut. [Beziehung: June +1] → 114
 **[2]** Denis bitten, die technischen Daten des Cubes vorzulegen. [Information: Cube] → 115
-**[3]** Anselm ansehen: Er soll die Kirche an ihre eigenen Worte erinnern. [Beziehung: Anselm +1] → 116
-**[4]** Vera fragen, was die Garde hier eigentlich verteidigt. [Beziehung: Vera +1] → 117
+**[3]** Benedikt ansehen: Er soll die Kirche an ihre eigenen Worte erinnern. [Beziehung: Benedikt +1] → 116
+**[4]** Hedda fragen, was die Garde hier eigentlich verteidigt. [Beziehung: Hedda +1] → 117
 **[5]** Linas grüne Jacke auf den Tisch legen, neben den Cube. [Beziehung: June +1; Namen: Lina] → 118
 
 ## 114
@@ -46,7 +46,7 @@ Denis öffnete sein Papierbuch, und Mara verstand wieder, warum er Papier liebte
 
 „Verzeihen Sie“, sagte Denis, ohne es zu meinen. „Berufskrankheit. Ich bin Hacker. Ich sehe Türen, auch in Wänden, die angeblich keine haben.“ Er blätterte um. „Hier: drei Abfragen an die Lizenzdatenbank, alle nach Mitternacht, alle mit kirchlichen Zugangscodes, alle gelöscht. Gelöscht heißt bei mir: jemand hat sich Mühe gegeben.“
 
-Vera hinter Mara wurde sehr still. Anselm an der Tür senkte den Blick, und das war schlimmer als jedes Dementi. Mara sah auf den Cube in seiner Halterung. Achtundneunzig Komma vier Prozent Lina. Die fehlenden eins Komma sechs waren vermutlich das, was beim Sterben immer fehlte: der letzte Atemzug, der nicht mehr gespeichert wurde.
+Hedda hinter Mara wurde sehr still. Benedikt an der Tür senkte den Blick, und das war schlimmer als jedes Dementi. Mara sah auf den Cube in seiner Halterung. Achtundneunzig Komma vier Prozent Lina. Die fehlenden eins Komma sechs waren vermutlich das, was beim Sterben immer fehlte: der letzte Atemzug, der nicht mehr gespeichert wurde.
 
 „Die Abfragen werden geprüft“, sagte die Vorsitzende. Es klang wie ein Satz, den sie selbst nicht glaubte und trotzdem brauchte, um weiteratmen zu können.
 
@@ -54,11 +54,11 @@ Vera hinter Mara wurde sehr still. Anselm an der Tür senkte den Blick, und das 
 
 ## 116
 
-Anselm trat von der Tür weg, nur einen Schritt, aber in diesem Raum war ein Schritt eine Predigt. „Die Kirche lehrt, dass der Name nicht veräußert wird“, sagte er. „Ein Mensch ist kein Gut. Eine Lizenz ist eine Erlaubnis, kein Eigentum. Wenn wir hier verhandeln, als ginge es um eine Ware, dann haben wir die Anhörung schon verloren, bevor sie begonnen hat.“
+Benedikt trat von der Tür weg, nur einen Schritt, aber in diesem Raum war ein Schritt eine Predigt. „Die Kirche lehrt, dass der Name nicht veräußert wird“, sagte er. „Ein Mensch ist kein Gut. Eine Lizenz ist eine Erlaubnis, kein Eigentum. Wenn wir hier verhandeln, als ginge es um eine Ware, dann haben wir die Anhörung schon verloren, bevor sie begonnen hat.“
 
 „Pater Riva“, sagte die Vorsitzende, „Sie sind Beobachter.“
 
-„Ja“, sagte Anselm. „Ich beobachte. Und als Arzt beobachte ich außerdem, dass die Angehörige seit Wochen nicht richtig schläft und dass Leutnantin Voss ihre Hand so fest auf den Tisch presst, dass sie morgen einen Bluterguss haben wird. Das ist keine Verhandlung. Das ist eine Wunde mit Tagesordnung.“
+„Ja“, sagte Benedikt. „Ich beobachte. Und als Arzt beobachte ich außerdem, dass die Angehörige seit Wochen nicht richtig schläft und dass Leutnantin Voss ihre Hand so fest auf den Tisch presst, dass sie morgen einen Bluterguss haben wird. Das ist keine Verhandlung. Das ist eine Wunde mit Tagesordnung.“
 
 June lachte kurz und erschrocken, als hätte sie vergessen, dass ihr Körper das noch konnte. Mara lockerte die Hand. Der Abdruck ihrer Finger blieb auf dem hellen Holz zurück, einen Moment lang, dann verblasste er. So einfach war das mit Spuren, wenn man nicht aufpasste.
 
@@ -70,13 +70,13 @@ June lachte kurz und erschrocken, als hätte sie vergessen, dass ihr Körper das
 
 „Hauptmannin“, sagte Mara leise, ohne sich umzudrehen, „was verteidigt die Garde hier? Den Cube, die Lizenz oder den Raum?“
 
-Vera antwortete ebenso leise. Ausbilderinnen konnten flüstern wie andere Leute schreien. „Die Garde verteidigt Personen und Orte, Leutnantin. In dieser Reihenfolge, auch wenn es in den Vorschriften umgekehrt steht. Merken Sie sich das. Es wird noch wichtig.“
+Hedda antwortete ebenso leise. Ausbilderinnen konnten flüstern wie andere Leute schreien. „Die Garde verteidigt Personen und Orte, Leutnantin. In dieser Reihenfolge, auch wenn es in den Vorschriften umgekehrt steht. Merken Sie sich das. Es wird noch wichtig.“
 
 „Und wenn ein Befehl die Reihenfolge umdreht?“
 
-„Dann haben Sie ein Problem, das kein Drill löst.“ Vera legte kurz zwei Finger an Maras Schulterpanzer, kein Trost, eine Korrektur der Haltung. „Gerade stehen. Nicht starr. Starr bricht. Gerade trägt.“
+„Dann haben Sie ein Problem, das kein Drill löst.“ Hedda legte kurz zwei Finger an Maras Schulterpanzer, kein Trost, eine Korrektur der Haltung. „Gerade stehen. Nicht starr. Starr bricht. Gerade trägt.“
 
-Mara richtete sich auf. June sah sie an, Denis sah Vera an, Anselm sah auf den Cube, als könnte er durch Hinsehen allein verhindern, dass jemand ihn als Sache behandelte. Die Vorsitzende räusperte sich und blätterte in einer Akte, die plötzlich dünner wirkte als der Satz in Denis' Papierbuch.
+Mara richtete sich auf. June sah sie an, Denis sah Hedda an, Benedikt sah auf den Cube, als könnte er durch Hinsehen allein verhindern, dass jemand ihn als Sache behandelte. Die Vorsitzende räusperte sich und blätterte in einer Akte, die plötzlich dünner wirkte als der Satz in Denis' Papierbuch.
 
 „Wir kommen zur Zeugenaussage von Leutnantin Voss“, sagte sie. „Zum Tod von Lina Park. Und zu den Umständen, unter denen ihr Cube gerettet wurde.“
 
@@ -88,7 +88,7 @@ Mara hatte gewusst, dass dieser Satz kommen würde. Er kam trotzdem wie ein Schu
 
 Mara legte Linas grüne Jacke auf den Tisch, neben die durchsichtige Halterung, nicht als Beweis, als Platz. „Wer für sie spricht?“, sagte sie. „Zuerst sie selbst, durch das, was sie hinterlassen hat. Eine Jacke, die June gewaschen hat. Ein Buch mit Eselsohren. Ein Name, den sie gesagt hat, als sie noch einen Mund hatte: Lina Park.“
 
-June sah die Jacke an und atmete zum ersten Mal seit Betreten des Raums richtig. Denis schrieb: *Jacke auf dem Tisch. Kein Stempel. Ein Platz.* Anselm nickte, Vera korrigierte Maras Haltung mit zwei Fingern an der Schulter, kein Trost, eine Anerkennung.
+June sah die Jacke an und atmete zum ersten Mal seit Betreten des Raums richtig. Denis schrieb: *Jacke auf dem Tisch. Kein Stempel. Ein Platz.* Benedikt nickte, Hedda korrigierte Maras Haltung mit zwei Fingern an der Schulter, kein Trost, eine Anerkennung.
 
 Die Vorsitzende sah von der Nummer auf der Halterung zur Jacke und zurück. „Das ist ungewöhnlich, Leutnantin.“
 
@@ -100,18 +100,18 @@ June legte die Hand auf die Jacke. „Sie heißt Lina Park“, sagte sie. „Und
 
 ## 119
 
-Die Vorsitzende gewährte eine Pause, bevor Mara zum Tod von Lina Park aussagen musste, und der Korridor vor dem Anhörungsraum fühlte sich an wie ein Raum zwischen zwei Leben. June hielt Linas Jacke, Denis sein Papierbuch, Anselm eine Tasse Wasser, Vera ihre Haltung. Durch die Tür hörte man das Summen der Cube-Halterung, leise, technisch, als atme jemand durch eine Maschine.
+Die Vorsitzende gewährte eine Pause, bevor Mara zum Tod von Lina Park aussagen musste, und der Korridor vor dem Anhörungsraum fühlte sich an wie ein Raum zwischen zwei Leben. June hielt Linas Jacke, Denis sein Papierbuch, Benedikt eine Tasse Wasser, Hedda ihre Haltung. Durch die Tür hörte man das Summen der Cube-Halterung, leise, technisch, als atme jemand durch eine Maschine.
 
-Mara wusste, was gleich kommen würde: der finale Schuss, das Nicken, die Evakuierung, die zusammengebrochen war, ihre Entscheidung, ihre Schuld, ihr Dienst gegen eine Lizenz, die vielleicht schon verkauft war. Sie hatte es in Nächten geübt, in Kapellen, in Archiven, vor June, vor Denis, vor sich selbst. Trotzdem zitterten ihre Hände in der Rüstung, nur ein wenig, genug, dass Vera es sah.
+Mara wusste, was gleich kommen würde: der finale Schuss, das Nicken, die Evakuierung, die zusammengebrochen war, ihre Entscheidung, ihre Schuld, ihr Dienst gegen eine Lizenz, die vielleicht schon verkauft war. Sie hatte es in Nächten geübt, in Kapellen, in Archiven, vor June, vor Denis, vor sich selbst. Trotzdem zitterten ihre Hände in der Rüstung, nur ein wenig, genug, dass Hedda es sah.
 
-„Zehn Minuten, Leutnantin“, sagte Vera. „Nutzen Sie sie wie eine Gardistin: Namen, Zeugen, Haltung. Nicht wie eine Angeklagte.“
+„Zehn Minuten, Leutnantin“, sagte Hedda. „Nutzen Sie sie wie eine Gardistin: Namen, Zeugen, Haltung. Nicht wie eine Angeklagte.“
 
 Mara musste wählen, wem diese zehn Minuten gehörten, bevor sie den Satz aussprach, der alles veränderte.
 
 **[1]** June Wasser bringen und mit ihr Linas Jacke halten. [Beziehung: June +1; Schuld: offen] → 120
 **[2]** Mit Denis die Reihenfolge der Aussage auf Papier bringen. [Information: Aussage; Beziehung: Denis] → 121
-**[3]** Anselm fragen, wie man Wahrheit sagt, ohne sie zu verkaufen. [Beziehung: Anselm; Glaube] → 122
-**[4]** Vera fragen, wie eine Gardistin aussagt, ohne zu brechen. [Beziehung: Vera; Ruf: Haltung] → 123
+**[3]** Benedikt fragen, wie man Wahrheit sagt, ohne sie zu verkaufen. [Beziehung: Benedikt; Glaube] → 122
+**[4]** Hedda fragen, wie eine Gardistin aussagt, ohne zu brechen. [Beziehung: Hedda; Ruf: Haltung] → 123
 **[5]** Selas Warnung noch einmal lesen und Denis zeigen. [Information: ALEPH; Schuld: Sela] → 124
 
 ## 120
@@ -136,7 +136,7 @@ Mara las die Worte und spürte, wie der Raum kleiner wurde. „Und June? Ihr Nam
 
 Denis schrieb darüber, groß: *Lina Park wollte zurück. June wartet. Adresse, nicht Nummer.* „Anfang“, sagte er. „Alles andere ist Verwaltung.“
 
-Anselm sah über ihre Schultern und nickte. Vera korrigierte Maras Haltung, zwei Finger an der Schulter. „Gerade, nicht starr. Sprechen Sie als Leutnantin, nicht als Flüchtige und nicht als Heilige. Die Garde braucht Haltung, die Kirche braucht Wahrheit, June braucht Lina.“
+Benedikt sah über ihre Schultern und nickte. Hedda korrigierte Maras Haltung, zwei Finger an der Schulter. „Gerade, nicht starr. Sprechen Sie als Leutnantin, nicht als Flüchtige und nicht als Heilige. Die Garde braucht Haltung, die Kirche braucht Wahrheit, June braucht Lina.“
 
 Mara schloss das Buch vorsichtig, als wäre Papier ein Cube. „Bereit“, sagte sie. „Schreib alles auf, Denis. Auch die Pausen.“
 
@@ -146,9 +146,9 @@ Mara schloss das Buch vorsichtig, als wäre Papier ein Cube. „Bereit“, sagte
 
 ## 122
 
-„Pater“, sagte Mara im Korridor, leise genug, dass nur Anselm es hörte, „wie sage ich die Wahrheit, ohne dass sie zur Ware wird? Dienst gegen Lizenz, Schuss gegen Rettung, Schuld gegen Anhörung. Alles klingt wie Handel.“
+„Pater“, sagte Mara im Korridor, leise genug, dass nur Benedikt es hörte, „wie sage ich die Wahrheit, ohne dass sie zur Ware wird? Dienst gegen Lizenz, Schuss gegen Rettung, Schuld gegen Anhörung. Alles klingt wie Handel.“
 
-Anselm sah auf seine Hände, Arzt und Kirchenmann, müde von Körpern und Akten. „Indem Sie den Namen zuerst sagen und den Preis zuletzt. Indem Sie nicht um Vergebung bitten, die Lina Ihnen geben muss, und nicht um eine Lizenz, die ein Gremium vergeben muss. Sie bezeugen. Das ist alles. Und das ist mehr, als Händler ertragen.“
+Benedikt sah auf seine Hände, Arzt und Kirchenmann, müde von Körpern und Akten. „Indem Sie den Namen zuerst sagen und den Preis zuletzt. Indem Sie nicht um Vergebung bitten, die Lina Ihnen geben muss, und nicht um eine Lizenz, die ein Gremium vergeben muss. Sie bezeugen. Das ist alles. Und das ist mehr, als Händler ertragen.“
 
 „Und wenn die Kirche ihre eigenen Worte nicht ernst nimmt?“
 
@@ -160,13 +160,13 @@ Mara nickte und richtete sich auf, gerade, nicht starr. June stand schon an der 
 
 ## 123
 
-Vera stand im Korridor wie eine Mauer, die sich entschieden hatte, auf welcher Seite sie stand. Mara fragte: „Wie sage ich aus, ohne zu brechen und ohne hart zu werden?“
+Hedda stand im Korridor wie eine Mauer, die sich entschieden hatte, auf welcher Seite sie stand. Mara fragte: „Wie sage ich aus, ohne zu brechen und ohne hart zu werden?“
 
-„Gerade, nicht starr“, sagte Vera. „Starr bricht, gerade trägt. Sagen Sie den Namen, sagen Sie die Entscheidung, sagen Sie den Preis. Weinen Sie nicht für die Akte und lächeln Sie nicht für die Kirche. Sehen Sie June an, wenn Sie von Lina sprechen. Sehen Sie die Vorsitzende an, wenn Sie vom Befehl sprechen. Und wenn Ihre Hände zittern, legen Sie sie flach auf den Tisch, offen, damit alle sehen, dass Sie nichts verstecken.“
+„Gerade, nicht starr“, sagte Hedda. „Starr bricht, gerade trägt. Sagen Sie den Namen, sagen Sie die Entscheidung, sagen Sie den Preis. Weinen Sie nicht für die Akte und lächeln Sie nicht für die Kirche. Sehen Sie June an, wenn Sie von Lina sprechen. Sehen Sie die Vorsitzende an, wenn Sie vom Befehl sprechen. Und wenn Ihre Hände zittern, legen Sie sie flach auf den Tisch, offen, damit alle sehen, dass Sie nichts verstecken.“
 
 „Haben Sie je so ausgesagt, Hauptmannin?“
 
-„Zweimal. Einmal bereue ich, einmal nicht. Der Unterschied war ein Name.“ Vera legte zwei Finger an Maras Schulterpanzer. „Hier steht ein Name, Leutnantin. Darum stehe ich noch hier und nicht an der Tür.“
+„Zweimal. Einmal bereue ich, einmal nicht. Der Unterschied war ein Name.“ Hedda legte zwei Finger an Maras Schulterpanzer. „Hier steht ein Name, Leutnantin. Darum stehe ich noch hier und nicht an der Tür.“
 
 Mara atmete aus. Ihre Hände zitterten nicht mehr. Zorn, richtig dosiert, war eine Form von Ruhe, und Haltung war eine Form von Liebe zu Namen.
 
@@ -176,7 +176,7 @@ Mara atmete aus. Ihre Hände zitterten nicht mehr. Zorn, richtig dosiert, war ei
 
 Auf Maras Comlog lag Selas alte Nachricht, knapp wie ein Messer auf dem Tisch: *Die Kirche verkauft, was sie nicht besitzt, Mara. Prüfen Sie den Preis, bevor Sie ihn zahlen. Kein Name sollte Ware sein.* Mara zeigte sie Denis, der sie abschrieb, Wort für Wort, mit Datum und ohne Absender, als wäre Papier ein Zeuge, der nicht blinkte.
 
-„Sie hat recht gehabt, oder?“, sagte Denis. „Die Abfragen nach Mitternacht, die glatten Stempel, Emil Rahn, Caspar Vane. Alles riecht nach Markt.“
+„Sie hat recht gehabt, oder?“, sagte Denis. „Die Abfragen nach Mitternacht, die glatten Stempel, Gregor Rahn, Caspar Roux. Alles riecht nach Markt.“
 
 „Noch wissen wir es nicht“, sagte Mara. „Aber wir hören früher zu, diesmal.“
 
@@ -209,14 +209,14 @@ Die Vorsitzende schrieb. June griff nach Maras Hand und hielt sie fest, als wär
 **[1]** Den Preis nennen: Dienst gegen Lizenz, offen vor allen. [Ruf: ehrlich +1] → 126
 **[2]** Nur die Fakten geben, keine Gefühle für die Akte. [Information: Akte] → 127
 **[3]** June direkt ansprechen statt der Vorsitzenden. [Beziehung: June +1] → 128
-**[4]** Vera ansehen und Haltung zeigen, statt um Gnade zu bitten. [Beziehung: Vera; Ruf: Haltung] → 129
+**[4]** Hedda ansehen und Haltung zeigen, statt um Gnade zu bitten. [Beziehung: Hedda; Ruf: Haltung] → 129
 **[5]** Die Vorsitzende bitten, Linas Namen ins Protokoll zu schreiben, nicht die Nummer. [Namen: Protokoll; Ruf: ehrlich] → 130
 
 ## 126
 
 „Ich will, dass eines im Protokoll steht“, sagte Mara. „Mir wurde diese Lizenz angeboten. Nicht geschenkt. Angeboten, gegen Dienst. Ich trage diese Rüstung, weil Lina zurückkommen soll. Wenn das ein Handel ist, dann steht mein Name auf dem Vertrag, nicht ihrer. Sie hat nichts unterschrieben. Sie hat nur genickt, als Sterbende. Das ist keine Zustimmung zu einem Geschäft.“
 
-Vera hinter ihr atmete hörbar aus. Anselm schloss kurz die Augen, wie ein Mann, der ein Gebet hört, das er selbst nicht zu sprechen gewagt hätte.
+Hedda hinter ihr atmete hörbar aus. Benedikt schloss kurz die Augen, wie ein Mann, der ein Gebet hört, das er selbst nicht zu sprechen gewagt hätte.
 
 Die Vorsitzende legte den Stift weg. „Sie wissen, dass diese Aussage Ihrer eigenen Lizenz schaden kann?“
 
@@ -224,7 +224,7 @@ Die Vorsitzende legte den Stift weg. „Sie wissen, dass diese Aussage Ihrer eig
 
 Denis schrieb alles auf, Wort für Wort, in seiner kleinen, ordentlichen Schrift. Papier vergaß nichts und ließ sich nicht nachträglich höflicher machen. June hielt Maras Hand noch immer fest, und ihre Finger waren kalt und lebendig und das Gegenteil einer Nummer.
 
-In der Pause, als die Vorsitzende den Raum verließ, sagte Vera nur: „Gut. Dumm, aber gut. Die Garde braucht beides, in dieser Reihenfolge, und zwar öfter, als sie zugibt.“ Mara nickte nur.
+In der Pause, als die Vorsitzende den Raum verließ, sagte Hedda nur: „Gut. Dumm, aber gut. Die Garde braucht beides, in dieser Reihenfolge, und zwar öfter, als sie zugibt.“ Mara nickte nur.
 
 **[Weiter → 131]**
 
@@ -242,7 +242,7 @@ Aber Fakten hatten Ränder, und an den Rändern stand alles, was sie nicht sagte
 
 Mara sah auf ihre Rüstung, auf die Farben der Garde, auf das Gewicht, das sie freiwillig trug und das trotzdem ein Preis war. „Ich gehorche Personen“, sagte sie. „Orten weniger. Papieren gar nicht.“
 
-Vera hustete hinter ihr, ein Geräusch, das bei anderen Leuten ein Lachen gewesen wäre. Die Vorsitzende machte eine Notiz, die Mara nicht lesen konnte. Manche Notizen waren wie Minen: Man erfuhr erst später, wo sie gelegen hatten.
+Hedda hustete hinter ihr, ein Geräusch, das bei anderen Leuten ein Lachen gewesen wäre. Die Vorsitzende machte eine Notiz, die Mara nicht lesen konnte. Manche Notizen waren wie Minen: Man erfuhr erst später, wo sie gelegen hatten.
 
 **[Weiter → 131]**
 
@@ -264,9 +264,9 @@ Denis schrieb den Satz schon auf. *Adresse, nicht Nummer.* Unterstrichen, zweima
 
 ## 129
 
-Mara sah Vera an, nicht die Vorsitzende, nicht den Cube, und fand in der Haltung ihrer Ausbilderin das, was sie brauchte: gerade, nicht starr. „Ich bitte nicht um Gnade“, sagte sie in den Raum. „Ich bitte um ein Verfahren, in dem Lina Park als Person gehört wird. Ich habe geschossen. Sie hat genickt. June wartet. Denis schreibt. Die Garde steht hier, weil ein Name bewacht werden muss, nicht weil eine Lizenz mich gekauft hätte.“
+Mara sah Hedda an, nicht die Vorsitzende, nicht den Cube, und fand in der Haltung ihrer Ausbilderin das, was sie brauchte: gerade, nicht starr. „Ich bitte nicht um Gnade“, sagte sie in den Raum. „Ich bitte um ein Verfahren, in dem Lina Park als Person gehört wird. Ich habe geschossen. Sie hat genickt. June wartet. Denis schreibt. Die Garde steht hier, weil ein Name bewacht werden muss, nicht weil eine Lizenz mich gekauft hätte.“
 
-Vera nickte einmal, kaum sichtbar, und das war Lob genug. Anselm schloss kurz die Augen. June hielt Maras Hand fest, kalt und lebendig, das Gegenteil einer Nummer.
+Hedda nickte einmal, kaum sichtbar, und das war Lob genug. Benedikt schloss kurz die Augen. June hielt Maras Hand fest, kalt und lebendig, das Gegenteil einer Nummer.
 
 Die Vorsitzende schrieb. „Sie wissen, dass Ihre Aussage Ihrer eigenen Lizenz schaden kann?“
 
@@ -282,7 +282,7 @@ Denis schrieb alles auf. Papier vergaß nichts und ließ sich nicht höflicher m
 
 Die Vorsitzende sah auf ihre Akte, auf die Nummer, auf June, auf die grüne Jacke auf dem Tisch. Dann strich sie etwas durch und schrieb langsam, leserlich, als wäre Tinte eine Entscheidung. „Lina Park“, las sie vor. „Angehörige: June Park. Zeugin: Leutnantin Mara Voss, Swiss Guard. Cube-Integrität achtundneunzig Komma vier Prozent. Anhörung zur Wiederbelebungslizenz.“
 
-June atmete aus, als hätte jemand eine Tür geöffnet. Denis schrieb den Satz in sein Buch und unterstrich ihn zweimal. Anselm sagte leise: „Ein Name im Protokoll. Manchmal ist das der Anfang von Glauben.“
+June atmete aus, als hätte jemand eine Tür geöffnet. Denis schrieb den Satz in sein Buch und unterstrich ihn zweimal. Benedikt sagte leise: „Ein Name im Protokoll. Manchmal ist das der Anfang von Glauben.“
 
 „Und der Preis?“, fragte die Vorsitzende.
 
@@ -294,7 +294,7 @@ Die Vorsitzende schrieb. Es klang wie ein Stift, der eine Mauer kratzte.
 
 ## 131
 
-Nach Maras Aussage war die Pause länger als elf Minuten und kürzer als ein Leben. June saß mit Linas Jacke im Korridor, Denis blätterte in seinem Buch, Anselm brachte Wasser, Vera stand an der Tür wie eine Mauer mit Meinung. Durch die Wände hörte man Telefone, Schritte, die Bürokratie, die sich neu sortierte, nachdem ein Name in ein Protokoll geschrieben worden war.
+Nach Maras Aussage war die Pause länger als elf Minuten und kürzer als ein Leben. June saß mit Linas Jacke im Korridor, Denis blätterte in seinem Buch, Benedikt brachte Wasser, Hedda stand an der Tür wie eine Mauer mit Meinung. Durch die Wände hörte man Telefone, Schritte, die Bürokratie, die sich neu sortierte, nachdem ein Name in ein Protokoll geschrieben worden war.
 
 Mara spürte die Rüstung schwerer werden, obwohl die Servos nichts änderten. Sie hatte den Schuss ausgesprochen, das Nicken, den Dienst, den Preis. Jetzt wartete alles auf eine Vorsitzende mit Stift, auf Abfragen nach Mitternacht, auf Stempel, die zu glatt waren, auf einen Markt, der Rückkehr verkaufte, während June wartete.
 
@@ -308,9 +308,9 @@ Mara musste wählen, wie sie die Pause nutzte, bevor der Verrat durch die Tür k
 
 **[1]** June in den Arm nehmen und Linas Jacke zwischen ihnen halten. [Beziehung: June +1; Schuld: offen] → 132
 **[2]** Mit Denis die nächtlichen Abfragen und Stempel prüfen. [Mission: Abfragen; Information: Handel] → 133
-**[3]** Anselm nach der Kirche fragen, die ihre eigenen Worte bricht. [Beziehung: Anselm; Glaube] → 134
+**[3]** Benedikt nach der Kirche fragen, die ihre eigenen Worte bricht. [Beziehung: Benedikt; Glaube] → 134
 **[4]** Noemi Sartor anrufen und Linas Akte sichern lassen. [Information: Akte; Beziehung: Noemi] → 135
-**[5]** Vera nach Schutz für June und Denis fragen, bevor es weitergeht. [Ruf: Garde; Beziehung: Vera] → 136
+**[5]** Hedda nach Schutz für June und Denis fragen, bevor es weitergeht. [Ruf: Garde; Beziehung: Hedda] → 136
 
 ## 132
 
@@ -322,7 +322,7 @@ June stand auf, als Mara in den Korridor kam, und Mara nahm sie in den Arm, Rüs
 
 „Gut“, sagte Mara. „Regel du nur, dass sie gefragt wird.“
 
-Denis schrieb den Satz auf, Anselm brachte Wasser, Vera sah weg, was bei ihr Respekt war. Draußen näherten sich Schritte, höflich, zu höflich, und Mara spürte, dass die Pause zu Ende ging und der Preis näher kam.
+Denis schrieb den Satz auf, Benedikt brachte Wasser, Hedda sah weg, was bei ihr Respekt war. Draußen näherten sich Schritte, höflich, zu höflich, und Mara spürte, dass die Pause zu Ende ging und der Preis näher kam.
 
 **[Weiter → 137]**
 
@@ -351,11 +351,11 @@ Mara sah zur Tür des Anhörungsraums. Drinnen summte Linas Cube. Draußen kam d
 
 „Pater“, sagte Mara, „was tut man mit einer Kirche, die lehrt, der Name werde nicht veräußert, und dann Lizenzen verkauft, als wären Namen Grundstücke?“
 
-Anselm sah auf seine Hände, Arzt und Kirchenmann, müde von Wunden mit Tagesordnung. „Man erinnert sie an ihre eigenen Worte, vor Zeugen, mit Vermerk, mit Denis' Papier und Junes Satz. Und wenn sie nicht hört, verweigert man den Befehl, der einen Namen zur Ware macht, und zahlt den Preis dafür. Das ist kein Ungehorsam gegen den Glauben, Lieutenant. Das ist Gehorsam gegen den Namen.“
+Benedikt sah auf seine Hände, Arzt und Kirchenmann, müde von Wunden mit Tagesordnung. „Man erinnert sie an ihre eigenen Worte, vor Zeugen, mit Vermerk, mit Denis' Papier und Junes Satz. Und wenn sie nicht hört, verweigert man den Befehl, der einen Namen zur Ware macht, und zahlt den Preis dafür. Das ist kein Ungehorsam gegen den Glauben, Lieutenant. Das ist Gehorsam gegen den Namen.“
 
 June hörte zu, Jacke im Schoß. „Und wenn die Lizenz schon verkauft ist?“
 
-„Dann frieren wir sie ein, prüfen den Handel und bringen Lina nicht an einen Träger, sondern an eine Anhörung, in der sie als Person steht.“ Anselm lächelte traurig. „Bürokratische Sünde ist feige. Aber sie hinterlässt Papier. Und Papier, das hat Denis uns gelehrt, vergisst nicht.“
+„Dann frieren wir sie ein, prüfen den Handel und bringen Lina nicht an einen Träger, sondern an eine Anhörung, in der sie als Person steht.“ Benedikt lächelte traurig. „Bürokratische Sünde ist feige. Aber sie hinterlässt Papier. Und Papier, das hat Denis uns gelehrt, vergisst nicht.“
 
 Draußen kamen höfliche Schritte näher. Mara stand auf, gerade, nicht starr.
 
@@ -367,7 +367,7 @@ Noemi Sartor nahm ab, bevor das Comlog zweimal vibriert hatte, als hätte sie ne
 
 „Pause. Aussage gemacht. Name im Protokoll. Jetzt brauche ich die Akte gesichert, Noemi. Stempel, Abfragen, Warteliste, alles. Jemand hat nach Mitternacht in der Lizenzdatenbank gelesen und gelöscht.“
 
-Stille, dann Papierrascheln. „Ich kopiere auf Papier, spiegle auf einen Kanal, den Denis kennt, und lege das Original in den Schrank, den nur Vera und ich öffnen. Lina Park, Angehörige June Park, Anhörung laufend, Lizenz nicht vergeben. Wenn jemand etwas anderes behauptet, Lieutenant, dann lügt er mit Siegel.“
+Stille, dann Papierrascheln. „Ich kopiere auf Papier, spiegle auf einen Kanal, den Denis kennt, und lege das Original in den Schrank, den nur Hedda und ich öffnen. Lina Park, Angehörige June Park, Anhörung laufend, Lizenz nicht vergeben. Wenn jemand etwas anderes behauptet, Lieutenant, dann lügt er mit Siegel.“
 
 „Danke.“
 
@@ -379,13 +379,13 @@ Mara legte auf und sah June und Denis an. „Akte gesichert.“ Denis schrieb es
 
 ## 136
 
-„Hauptmannin“, sagte Mara, „June und Denis brauchen Schutz, jetzt, nicht nach der Anhörung. Zeugen werden gekauft, geängstigt, zum Schweigen gebracht. Wenn der Handel hier durch die Tür kommt, will ich Sara und Noah an Junes Seite und Denis' Buch in einer versiegelten Tasche, die nur er öffnet.“
+„Hauptmannin“, sagte Mara, „June und Denis brauchen Schutz, jetzt, nicht nach der Anhörung. Zeugen werden gekauft, geängstigt, zum Schweigen gebracht. Wenn der Handel hier durch die Tür kommt, will ich Sara und Timo an Junes Seite und Denis' Buch in einer versiegelten Tasche, die nur er öffnet.“
 
-Vera sah sie an, Ausbilderin und Mauer. „Sie fordern wieder, Leutnantin.“
+Hedda sah sie an, Ausbilderin und Mauer. „Sie fordern wieder, Leutnantin.“
 
 „Ich melde, mit Namen.“
 
-„Gut.“ Vera gab Befehle, kurz, präzise: Sara Conti zu June, Noah Frei an die Tür, Anselm bei der Halterung, Denis' Buch als Zeugnis vermerkt. „Die Garde verteidigt Personen und Orte, in dieser Reihenfolge. Sie haben es gelernt, Mara. Jetzt beweisen Sie es, wenn der Befehl die Reihenfolge umdrehen will.“
+„Gut.“ Hedda gab Befehle, kurz, präzise: Sara Conti zu June, Timo Frei an die Tür, Benedikt bei der Halterung, Denis' Buch als Zeugnis vermerkt. „Die Garde verteidigt Personen und Orte, in dieser Reihenfolge. Sie haben es gelernt, Mara. Jetzt beweisen Sie es, wenn der Befehl die Reihenfolge umdrehen will.“
 
 Mara nickte und spürte, wie Haltung zu Schutz wurde. June stand auf, Jacke im Arm. Denis hob den Stift. Draußen kamen höfliche Schritte näher, und alle wussten, dass die Pause vorbei war.
 
@@ -399,11 +399,11 @@ Die Pause dauerte elf Minuten. In der zwölften kam der Verrat durch die Tür, i
 
 June stand so schnell auf, dass ihr Stuhl umfiel. Denis war schon am Tablet, ohne es zu berühren, nur mit den Augen, wie ein Hacker eine Tür ansah. „Vergeben“, sagte er. „Interessant. Dieselbe Lizenz, zweimal. Einmal an die Kirche, gegen Maras Dienst. Einmal an einen Träger, gegen Geld. Das nennt man **Lizenzhandel**: Man verkauft eine Erlaubnis, die man nicht besitzt, an zwei Käufer, und hofft, dass nur einer von ihnen einen Namen hat.“
 
-„Wer?“, fragte Mara. Ihre Stimme war ruhig. Das war kein gutes Zeichen, und Vera wusste es.
+„Wer?“, fragte Mara. Ihre Stimme war ruhig. Das war kein gutes Zeichen, und Hedda wusste es.
 
-„Ein Konsortium“, sagte der Mann. „Mit Verbindungen zu Ibarra und Braga. Sie sammeln Lizenzen wie andere Leute Schulden. Eine gespeicherte Person mit Angehörigen, die warten, ist Druckmittel. Eine gespeicherte Person ohne Angehörige ist Ware.“
+„Ein Konsortium“, sagte der Mann. „Mit Verbindungen zu Ibarra und Seixas. Sie sammeln Lizenzen wie andere Leute Schulden. Eine gespeicherte Person mit Angehörigen, die warten, ist Druckmittel. Eine gespeicherte Person ohne Angehörige ist Ware.“
 
-Anselm trat vor den Tisch, zwischen den Mann und den Cube. Ein Arzt, ein Priester, ein Schild aus Fleisch und Überzeugung. „Dann hat Sela Armitage recht gehabt“, sagte er leise. „Die ALEPH-Frau. Sie hat uns gewarnt, dass diese Lizenz längst auf einem Markt steht. Wir haben es Diplomatie genannt und weggehört.“
+Benedikt trat vor den Tisch, zwischen den Mann und den Cube. Ein Arzt, ein Priester, ein Schild aus Fleisch und Überzeugung. „Dann hat Sela Armitage recht gehabt“, sagte er leise. „Die ALEPH-Frau. Sie hat uns gewarnt, dass diese Lizenz längst auf einem Markt steht. Wir haben es Diplomatie genannt und weggehört.“
 
 Mara sah auf Linas Cube. Achtundneunzig Komma vier Prozent. Und irgendwo ein Preisschild, das jemand daran gehängt hatte, während June wartete.
 
@@ -429,7 +429,7 @@ Nicht geschafft: Eine Zeile fehlt.
 Eintrag geschafft: Info+1
 ```
 
-„Das Konto gehört einer Stiftung“, sagte Denis. „Stiftungen sind wie Beichtstühle für Geld: Man hört die Stimme, aber man sieht das Gesicht nicht. Ibarra und Braga stehen nicht drauf. Sie stehen dahinter, das ist ihr Stil. Druck von hinten, Lächeln von vorne.“
+„Das Konto gehört einer Stiftung“, sagte Denis. „Stiftungen sind wie Beichtstühle für Geld: Man hört die Stimme, aber man sieht das Gesicht nicht. Ibarra und Seixas stehen nicht drauf. Sie stehen dahinter, das ist ihr Stil. Druck von hinten, Lächeln von vorne.“
 
 Die Vorsitzende war zurückgekommen und las über Denis' Schulter. Ihr Gesicht veränderte sich langsam, wie Eis, das Risse bekommt. „Das geht in die Akte“, sagte sie. „Alles davon.“
 
@@ -445,9 +445,9 @@ Mara packte den höflichen Mann am Handgelenk, nicht fest, nur endgültig. Ihre 
 
 „Ich schlage niemanden. Ich halte Sie fest, bis die Wahrheit aufhört, höflich zu sein.“
 
-Vera trat neben sie, Hauptmannin, Ausbilderin, und sagte in dem Ton, mit dem man Rekruten und Katastrophen gleichermaßen ordnete: „Leutnantin. Loslassen. Nicht, weil er es verdient. Weil wir Zeugen haben und weil die Garde keine Handgelenke braucht, um recht zu haben.“
+Hedda trat neben sie, Hauptmannin, Ausbilderin, und sagte in dem Ton, mit dem man Rekruten und Katastrophen gleichermaßen ordnete: „Leutnantin. Loslassen. Nicht, weil er es verdient. Weil wir Zeugen haben und weil die Garde keine Handgelenke braucht, um recht zu haben.“
 
-Mara ließ los. Der Mann rieb sich das Handgelenk und verlor dabei sein Tablet aus dem Blick, nur für einen Herzschlag. Denis lächelte in sein Papierbuch. „Danke“, sagte er. „Das hat gereicht. Lizenznummer, Summe, Datum. Verkauft vor drei Wochen, an eine Stiftung, die Ibarra und Braga nur zufällig immer dann finanziert, wenn jemand Druck braucht.“
+Mara ließ los. Der Mann rieb sich das Handgelenk und verlor dabei sein Tablet aus dem Blick, nur für einen Herzschlag. Denis lächelte in sein Papierbuch. „Danke“, sagte er. „Das hat gereicht. Lizenznummer, Summe, Datum. Verkauft vor drei Wochen, an eine Stiftung, die Ibarra und Seixas nur zufällig immer dann finanziert, wenn jemand Druck braucht.“
 
 Die Vorsitzende sah den Boten an wie eine Akte, die sich selbst widersprach. „Sie bleiben hier“, sagte sie. „Und Sie werden Namen nennen. Höflich, wenn Sie können.“
 
@@ -459,11 +459,11 @@ Mara stellte sich vor den Tisch. Nicht dramatisch, nur so, wie man sich vor eine
 
 „Niemand überführt hier irgendwen“, sagte June. „Sie ist kein Paket.“
 
-Anselm legte eine Hand auf die Cube-Halterung, vorsichtig, wie auf eine Schulter. „Als Arzt stelle ich fest: Diese Patientin ist nicht transportfähig, solange ihre Identität bestritten wird. Als Kirchenmann stelle ich fest: Wer sie anfasst, fasst einen Namen an. Beides schreibe ich gern auf.“
+Benedikt legte eine Hand auf die Cube-Halterung, vorsichtig, wie auf eine Schulter. „Als Arzt stelle ich fest: Diese Patientin ist nicht transportfähig, solange ihre Identität bestritten wird. Als Kirchenmann stelle ich fest: Wer sie anfasst, fasst einen Namen an. Beides schreibe ich gern auf.“
 
-Denis schrieb schon. „Verkauft vor drei Wochen“, murmelte er, während er die Daten von einem Tablet abschrieb, das der höfliche Mann zu spät wegzog. „An eine Stiftung. Ibarra und Braga dahinter, wie immer, wenn es nach Druck riecht und nach Parfüm aussieht. Mara, man hat dir eine verkaufte Lizenz versprochen. Dein Dienst war die Dekoration auf einem Handel.“
+Denis schrieb schon. „Verkauft vor drei Wochen“, murmelte er, während er die Daten von einem Tablet abschrieb, das der höfliche Mann zu spät wegzog. „An eine Stiftung. Ibarra und Seixas dahinter, wie immer, wenn es nach Druck riecht und nach Parfüm aussieht. Mara, man hat dir eine verkaufte Lizenz versprochen. Dein Dienst war die Dekoration auf einem Handel.“
 
-Der höfliche Mann lächelte nicht mehr. Die Vorsitzende sah auf den Cube, auf June, auf Anselms Hand. „Die Überführung ist ausgesetzt“, sagte sie. „Bis zur Klärung. Das ist mein Wort, und es steht im Protokoll.“
+Der höfliche Mann lächelte nicht mehr. Die Vorsitzende sah auf den Cube, auf June, auf Benedikts Hand. „Die Überführung ist ausgesetzt“, sagte sie. „Bis zur Klärung. Das ist mein Wort, und es steht im Protokoll.“
 
 Mara nickte. Ausgesetzt war nicht gerettet. Aber es war ein Anfang, und Anfänge waren in ihrem Leben selten und kostbar.
 
@@ -473,9 +473,9 @@ Mara nickte. Ausgesetzt war nicht gerettet. Aber es war ein Anfang, und Anfänge
 
 Mara ließ die Vorsitzende rufen, bevor der höfliche Mann sein Tablet wegziehen konnte. „Frau Vorsitzende, hier wird behauptet, Linas Lizenz sei bereits an einen privaten Träger vergeben, verkauft vor dieser Anhörung, gegen Geld, während mir dieselbe Lizenz gegen Dienst versprochen wurde. Ich fordere einen Vermerk, mit Datum, Namen und Zeugen. Lina Park ist keine Ware, June Park ist ihre Angehörige, Denis Adeyemi hat die Daten abgeschrieben.“
 
-Die Vorsitzende sah auf das Tablet, auf Denis' Buch, auf June, auf Anselms Hand an der Halterung. Ihr Gesicht veränderte sich langsam, wie Eis, das Risse bekommt. „Das geht in die Akte“, sagte sie. „Alles davon. Die Überführung ist ausgesetzt, die Lizenz eingefroren, bis der Handel geprüft ist.“
+Die Vorsitzende sah auf das Tablet, auf Denis' Buch, auf June, auf Benedikts Hand an der Halterung. Ihr Gesicht veränderte sich langsam, wie Eis, das Risse bekommt. „Das geht in die Akte“, sagte sie. „Alles davon. Die Überführung ist ausgesetzt, die Lizenz eingefroren, bis der Handel geprüft ist.“
 
-Der höfliche Mann lächelte nicht mehr. Vera stand hinter Mara wie eine Mauer, die sich entschieden hatte. Anselm faltete die Hände, damit man nicht sah, dass sie zitterten.
+Der höfliche Mann lächelte nicht mehr. Hedda stand hinter Mara wie eine Mauer, die sich entschieden hatte. Benedikt faltete die Hände, damit man nicht sah, dass sie zitterten.
 
 „Gut“, sagte Mara. „Dann steht da endlich etwas Wahres. Und Lina bleibt, wo ihr Name gehört: in einer Anhörung, nicht auf einem Markt.“
 
@@ -489,7 +489,7 @@ Der höfliche Mann zuckte zusammen. Die Vorsitzende sah Mara an. „Sie benennen
 
 „Ich benenne eine Frau, die recht hatte, bevor wir zuhören wollten. Sie hat mir ein faires Angebot gemacht, als alle anderen mir einen Preis nannten. Sie hat gewarnt, dass diese Lizenz auf einem Markt steht. Jetzt steht der Markt in unserer Tür, mit Tablet und Lächeln.“
 
-Anselm nickte langsam. „Dann hat Sela Armitage recht gehabt. Wir haben es Diplomatie genannt und weggehört.“
+Benedikt nickte langsam. „Dann hat Sela Armitage recht gehabt. Wir haben es Diplomatie genannt und weggehört.“
 
 Denis schrieb alles auf. June hielt Linas Jacke und sagte: „Lina Park. Adresse, nicht Nummer. Auch nicht für ALEPH, auch nicht für die Kirche, auch nicht für einen Träger.“
 
@@ -499,23 +499,23 @@ Die Vorsitzende schrieb. Der Vermerk begann.
 
 ## 143
 
-Die Stunde bis zum Befehl war die längste Ausbildung, die Mara je durchgestanden hatte. Der höfliche Bote saß unter Bewachung, sein Tablet versiegelt, Denis' Abschrift in Papier und Spiegelung gesichert. June hielt Linas Jacke, Anselm stand bei der Halterung, Vera an der Tür, Noemi Sartor am Comlog mit der Akte, Sara und Noah als Schutz, den Vera befohlen hatte, bevor jemand ihn fordern musste.
+Die Stunde bis zum Befehl war die längste Ausbildung, die Mara je durchgestanden hatte. Der höfliche Bote saß unter Bewachung, sein Tablet versiegelt, Denis' Abschrift in Papier und Spiegelung gesichert. June hielt Linas Jacke, Benedikt stand bei der Halterung, Hedda an der Tür, Noemi Sartor am Comlog mit der Akte, Sara und Timo als Schutz, den Hedda befohlen hatte, bevor jemand ihn fordern musste.
 
 Alle wussten, was kommen würde: ein schriftlicher Befehl, gesiegelt, formal korrekt, inhaltlich ein Verkauf mit Uniform. Cube übergeben, Anhörung beenden, June entfernen, notfalls mit Zwang. Die Garde diene der Ordnung. Die Ordnung sei entschieden.
 
 Mara sah auf Linas Cube, achtundneunzig Komma vier Prozent, ein Name mit Preisschild, das jemand daran gehängt hatte, während June wartete. Sie musste die Stunde nutzen, bevor sie verweigern musste — Beweise, Zeugen, Kirche, Garde, Familie, Sela. Alles, was einen Namen schwerer zu stehlen machte.
 
-„Eine Stunde, Leutnantin“, sagte Vera. „Nutzen Sie sie wie Garde.“
+„Eine Stunde, Leutnantin“, sagte Hedda. „Nutzen Sie sie wie Garde.“
 
 **[1]** Mit Denis und Noemi die Beweise auf Papier und Spiegelung sichern. [Mission: Beweise; Information: Handel] → 144
 **[2]** June Schutz und einen Platz geben, statt sie zu entfernen. [Beziehung: June +1; Namen: Angehörige] → 145
-**[3]** Anselm bitten, die Kirche an ihre eigenen Worte zu erinnern — schriftlich. [Beziehung: Anselm; Glaube] → 146
-**[4]** Vera fragen, ob die Garde hinter einer Verweigerung steht. [Beziehung: Vera; Ruf: Garde] → 147
+**[3]** Benedikt bitten, die Kirche an ihre eigenen Worte zu erinnern — schriftlich. [Beziehung: Benedikt; Glaube] → 146
+**[4]** Hedda fragen, ob die Garde hinter einer Verweigerung steht. [Beziehung: Hedda; Ruf: Garde] → 147
 **[5]** Tomas und Selin warnen, dass Porto Azul in den Handel gezogen werden kann. [Beziehung: Familie; Information: Porto Azul] → 148
 
 ## 144
 
-Denis und Noemi arbeiteten wie zwei Priester verschiedener Religionen am selben Altar: Papierbuch, Akte, Stempel, Spiegelung, Zeitstempel. Lizenznummer, Träger, Summe, Datum, Konto einer Stiftung, hinter der Ibarra und Braga standen wie Druck von hinten und Lächeln von vorne.
+Denis und Noemi arbeiteten wie zwei Priester verschiedener Religionen am selben Altar: Papierbuch, Akte, Stempel, Spiegelung, Zeitstempel. Lizenznummer, Träger, Summe, Datum, Konto einer Stiftung, hinter der Ibarra und Seixas standen wie Druck von hinten und Lächeln von vorne.
 
 **Stiftung** klang nach Wohltat und war oft ein Beichtstuhl für Geld: Man hörte die Stimme, aber man sah das Gesicht nicht. Genau darum brauchte es Papier, Zeugen und Namen, die laut ausgesprochen wurden, bis das Gesicht erscheinen musste.
 
@@ -544,7 +544,7 @@ June sah auf den Stuhl, auf Sara, auf den Cube. „Sie werden einen Befehl schic
 
 „Dann verweigere ich ihn schriftlich, gesiegelt von Zeugen, mit Vermerk. Die Garde verteidigt Personen und Orte, in dieser Reihenfolge. Du bist eine Person. Lina ist eine Person. Der Raum ist nur ein Raum.“
 
-Sara nickte. „June Park, ich bleibe bei Ihnen. Mein Bruder Matteo wartet auch auf einer Liste. Niemand kauft uns.“
+Sara nickte. „June Park, ich bleibe bei Ihnen. Mein Bruder Davide wartet auch auf einer Liste. Niemand kauft uns.“
 
 June setzte sich, Jacke im Schoß, Kinn fest. Denis schrieb: *Angehörige bleibt. Adresse, nicht Nummer.* Draußen kamen Schritte näher, aber June blieb sitzen, und das war schon Verweigerung.
 
@@ -552,13 +552,13 @@ June setzte sich, Jacke im Schoß, Kinn fest. Denis schrieb: *Angehörige bleibt
 
 ## 146
 
-Anselm schrieb, langsam, leserlich, als Arzt und Kirchenmann: *Die Kirche lehrt, der Name wird nicht veräußert. Ein Mensch ist kein Gut. Eine Lizenz ist Erlaubnis, kein Eigentum. Die Überführung von Lina Park an einen privaten Träger, der ihre Lizenz vor der Anhörung gekauft hat, ist Handel, nicht Dienst. Als Beobachter und Arzt widerspreche ich.*
+Benedikt schrieb, langsam, leserlich, als Arzt und Kirchenmann: *Die Kirche lehrt, der Name wird nicht veräußert. Ein Mensch ist kein Gut. Eine Lizenz ist Erlaubnis, kein Eigentum. Die Überführung von Lina Park an einen privaten Träger, der ihre Lizenz vor der Anhörung gekauft hat, ist Handel, nicht Dienst. Als Beobachter und Arzt widerspreche ich.*
 
 „Unterschreiben Sie das, Pater?“, fragte Mara.
 
 „Ich habe es geschrieben, Lieutenant. Unterschreiben ist der leichtere Teil.“ Er unterschrieb, gab Denis eine Kopie, Noemi eine Spiegelung, der Vorsitzenden das Original. „Wenn der Befehl kommt, steht hier schon ein Nein mit Namen. Ihres wird das zweite sein. Vielleicht reicht das, damit die Kirche sich erinnert, wer sie sein wollte.“
 
-June legte die Hand auf Anselms Arm, kurz, dankbar. Vera stand an der Tür und sagte nichts, was bei ihr Zustimmung war.
+June legte die Hand auf Benedikts Arm, kurz, dankbar. Hedda stand an der Tür und sagte nichts, was bei ihr Zustimmung war.
 
 Mara sah auf den Cube. Handel mit Weihrauch darüber, hatte Denis geschrieben. Jetzt stand darunter ein Widerspruch mit Siegel der Wahrheit.
 
@@ -568,11 +568,11 @@ Mara sah auf den Cube. Handel mit Weihrauch darüber, hatte Denis geschrieben. J
 
 „Hauptmannin“, sagte Mara, „wenn der Befehl kommt und ich verweigere, steht die Garde hinter mir oder nur Sie?“
 
-Vera sah sie an, Ausbilderin und Mauer. „Die Garde ist keine Person, Leutnantin. Sie ist ein Eid, den Personen tragen oder fallen lassen. Ich habe zwei Befehle in meinem Leben verweigert. Einen bereue ich, einen nicht. Der Unterschied war ein Name. Hier steht ein Name. Darum stehe ich an dieser Tür und nicht draußen.“
+Hedda sah sie an, Ausbilderin und Mauer. „Die Garde ist keine Person, Leutnantin. Sie ist ein Eid, den Personen tragen oder fallen lassen. Ich habe zwei Befehle in meinem Leben verweigert. Einen bereue ich, einen nicht. Der Unterschied war ein Name. Hier steht ein Name. Darum stehe ich an dieser Tür und nicht draußen.“
 
-„Und Sara? Noah?“
+„Und Sara? Timo?“
 
-„Haben June und Denis als Schutz, nicht als Gefangene. Sie lernen, was Garde heißt, wenn es teuer wird.“ Vera legte zwei Finger an Maras Schulterpanzer. „Gerade, nicht starr. Sprechen Sie es aus, lassen Sie es aufschreiben, zahlen Sie den Preis als Leutnantin, nicht als Flüchtige. Dann respektiert die Garde Haltung, selbst wenn sie sie bestraft.“
+„Haben June und Denis als Schutz, nicht als Gefangene. Sie lernen, was Garde heißt, wenn es teuer wird.“ Hedda legte zwei Finger an Maras Schulterpanzer. „Gerade, nicht starr. Sprechen Sie es aus, lassen Sie es aufschreiben, zahlen Sie den Preis als Leutnantin, nicht als Flüchtige. Dann respektiert die Garde Haltung, selbst wenn sie sie bestraft.“
 
 Mara atmete aus. Ihre Hände zitterten nicht. Zorn, richtig dosiert, war Ruhe, und Haltung war Schutz für Namen.
 
@@ -580,7 +580,7 @@ Mara atmete aus. Ihre Hände zitterten nicht. Zorn, richtig dosiert, war Ruhe, u
 
 ## 148
 
-Mara rief Tomas und Selin an, kurz, ehrlich, ohne Akte. „Die Lizenz wurde verkauft, vor der Anhörung, an einen Träger hinter Ibarra und Braga. Ein Befehl wird kommen, Lina zu überführen und June zu entfernen. Ich werde verweigern. Das kann mich Rang, Garde und Lizenz kosten. Und es kann Porto Azul in den Handel ziehen, weil ihr meine Familie seid und Selin Ärztin, Tomas Zeuge meines Lebens.“
+Mara rief Tomas und Selin an, kurz, ehrlich, ohne Akte. „Die Lizenz wurde verkauft, vor der Anhörung, an einen Träger hinter Ibarra und Seixas. Ein Befehl wird kommen, Lina zu überführen und June zu entfernen. Ich werde verweigern. Das kann mich Rang, Garde und Lizenz kosten. Und es kann Porto Azul in den Handel ziehen, weil ihr meine Familie seid und Selin Ärztin, Tomas Zeuge meines Lebens.“
 
 Tomas schwieg, dann sagte er: „Dann iss was, Schwester, und verweigere gerade, nicht starr. Selin sagt, dein Puls ist zu hoch, aber dein Grund ist richtig.“
 
@@ -596,18 +596,18 @@ Der Befehl kam eine Stunde später, schriftlich, gesiegelt, in der Sprache von M
 
 Leutnantin Voss habe den Cube Park, Lina, unverzüglich an die private Trägereinrichtung zu übergeben, die Anhörung sei beendet, die Angehörige June sei aus dem Archivbereich zu entfernen, notfalls mit Zwang. Die Garde diene der Ordnung. Die Ordnung sei entschieden.
 
-Vera las den Befehl zweimal. Dann legte sie ihn auf den Tisch, genau neben Denis' Papierbuch, als wollte sie sehen, welches der beiden Dokumente schwerer wog. „Das ist ein Befehl“, sagte sie. „Formal korrekt. Siegel, Kette, Unterschrift.“
+Hedda las den Befehl zweimal. Dann legte sie ihn auf den Tisch, genau neben Denis' Papierbuch, als wollte sie sehen, welches der beiden Dokumente schwerer wog. „Das ist ein Befehl“, sagte sie. „Formal korrekt. Siegel, Kette, Unterschrift.“
 
 „Und inhaltlich?“, fragte Mara.
 
-„Inhaltlich ist es ein Verkauf mit Uniform.“ Vera sah sie an, Ausbilderin und etwas anderes, Älteres. „Ich habe Ihnen beigebracht, gerade zu stehen, Leutnantin. Nicht starr. Starr bricht. Gerade trägt. Jetzt entscheiden Sie, was Sie tragen.“
+„Inhaltlich ist es ein Verkauf mit Uniform.“ Hedda sah sie an, Ausbilderin und etwas anderes, Älteres. „Ich habe Ihnen beigebracht, gerade zu stehen, Leutnantin. Nicht starr. Starr bricht. Gerade trägt. Jetzt entscheiden Sie, was Sie tragen.“
 
-Anselm sagte nichts. June sagte auch nichts, und ihr Schweigen war lauter als jede Bitte. Denis hielt den Stift bereit. Was immer Mara tat, es würde auf Papier stehen, in einer Schrift, die sich nicht nachträglich höflicher machen ließ.
+Benedikt sagte nichts. June sagte auch nichts, und ihr Schweigen war lauter als jede Bitte. Denis hielt den Stift bereit. Was immer Mara tat, es würde auf Papier stehen, in einer Schrift, die sich nicht nachträglich höflicher machen ließ.
 
 Mara sah auf den Cube. Adresse, nicht Nummer. Sie dachte an Sela Armitage, die Posthumane von der SSS, die ihr ein faires Angebot gemacht und sie gewarnt hatte: *Die Kirche verkauft, was sie nicht besitzt, Mara. Prüfen Sie den Preis, bevor Sie ihn zahlen.* Mara hatte es für ALEPH-Propaganda gehalten. Sela hatte recht gehabt. Das tat weh, auf eine saubere Art.
 
-**[1]** Vera fragen, was die Garde mit Verweigerern macht. [Information: Garde] → 150
-**[2]** Anselm um seinen Segen bitten — oder um seine ehrliche Meinung. [Beziehung: Anselm +1] → 151
+**[1]** Hedda fragen, was die Garde mit Verweigerern macht. [Information: Garde] → 150
+**[2]** Benedikt um seinen Segen bitten — oder um seine ehrliche Meinung. [Beziehung: Benedikt +1] → 151
 **[3]** June und Denis sagen, was sie vorhat, bevor sie es tut. [Beziehung: June +1, Denis +1] → 152
 **[4]** Die Vorsitzende um einen Vermerk bitten, bevor der Befehl wirkt. [Vorschrift; Information: Vermerk] → 153
 **[5]** Sela anrufen und ihr faires Angebot als Zeugenlinie sichern. [Information: ALEPH; Beziehung: Sela] → 154
@@ -616,15 +616,15 @@ Mara sah auf den Cube. Adresse, nicht Nummer. Sie dachte an Sela Armitage, die P
 
 „Was macht die Garde mit Verweigerern?“, fragte Mara.
 
-Vera antwortete ohne Zögern, wie man eine Dienstvorschrift aufsagt, die man auswendig kennt, weil man sie einmal selbst gebraucht hat. „Verfahren. Degradierung. Ausschluss. In schweren Fällen Haft. Die Garde vergisst langsam und verzeiht schriftlich.“
+Hedda antwortete ohne Zögern, wie man eine Dienstvorschrift aufsagt, die man auswendig kennt, weil man sie einmal selbst gebraucht hat. „Verfahren. Degradierung. Ausschluss. In schweren Fällen Haft. Die Garde vergisst langsam und verzeiht schriftlich.“
 
 „Und in nicht schweren Fällen?“
 
-„Dann war der Befehl falsch, und alle tun so, als hätten sie es immer gewusst.“ Vera trat näher, senkte die Stimme. „Hören Sie mir zu, Mara. Ich habe in meinem Leben zwei Befehle verweigert. Einen bereue ich. Einen nicht. Der Unterschied war nicht der Mut. Der Unterschied war, ob ein Name auf dem Spiel stand oder nur mein Stolz.“
+„Dann war der Befehl falsch, und alle tun so, als hätten sie es immer gewusst.“ Hedda trat näher, senkte die Stimme. „Hören Sie mir zu, Mara. Ich habe in meinem Leben zwei Befehle verweigert. Einen bereue ich. Einen nicht. Der Unterschied war nicht der Mut. Der Unterschied war, ob ein Name auf dem Spiel stand oder nur mein Stolz.“
 
 „Hier steht ein Name.“
 
-„Ja.“ Vera nickte zum Cube hinüber. „Darum stehe ich noch hier und nicht an der Tür. Was Sie auch tun: Tun Sie es als Leutnantin, nicht als Flüchtige. Sprechen Sie es aus. Lassen Sie es aufschreiben. Die Garde respektiert Haltung, selbst wenn sie sie bestraft.“
+„Ja.“ Hedda nickte zum Cube hinüber. „Darum stehe ich noch hier und nicht an der Tür. Was Sie auch tun: Tun Sie es als Leutnantin, nicht als Flüchtige. Sprechen Sie es aus. Lassen Sie es aufschreiben. Die Garde respektiert Haltung, selbst wenn sie sie bestraft.“
 
 Mara atmete aus. Ihre Hände zitterten nicht. Das überraschte sie mehr als alles andere an diesem Tag. Vielleicht war Zorn, richtig dosiert, eine Form von Ruhe.
 
@@ -636,13 +636,13 @@ Mara atmete aus. Ihre Hände zitterten nicht. Das überraschte sie mehr als alle
 
 „Pater“, sagte Mara, „ich brauche keinen Segen für etwas, das ich schon entschieden habe. Ich brauche Ihre ehrliche Meinung. Als Arzt. Als Kirchenmann. Als der Mann, der eben seine Hand auf Linas Halterung gelegt hat.“
 
-Anselm sah auf seine Hand, als gehörte sie jemand anderem. „Meine ehrliche Meinung“, sagte er langsam, „ist, dass die Kirche hier sündigt, und zwar bürokratisch, was die feigste Art ist. Eine Lizenz zu verkaufen, die man nicht besitzt, einen Namen zu überführen wie ein Paket, eine Wartende mit Zwang zu entfernen — das ist kein Dienst. Das ist Handel mit Weihrauch darüber.“
+Benedikt sah auf seine Hand, als gehörte sie jemand anderem. „Meine ehrliche Meinung“, sagte er langsam, „ist, dass die Kirche hier sündigt, und zwar bürokratisch, was die feigste Art ist. Eine Lizenz zu verkaufen, die man nicht besitzt, einen Namen zu überführen wie ein Paket, eine Wartende mit Zwang zu entfernen — das ist kein Dienst. Das ist Handel mit Weihrauch darüber.“
 
 „Und wenn ich verweigere?“
 
 „Dann verlieren Sie vielleicht die Lizenz, die man Ihnen versprochen hat. Die verkaufte, wohlgemerkt.“ Er lächelte traurig. „Aber Sie behalten den Grund, aus dem Sie diese Rüstung angezogen haben. Ich bin Arzt, Mara. Ich weiß, was Menschen überleben lässt. Es ist selten die Vorschrift. Es ist der Grund.“
 
-June legte ihre Hand auf Anselms Arm, kurz, dankbar. Denis schrieb: *Handel mit Weihrauch darüber.* Dann, nach einem Moment, unterstrich er es.
+June legte ihre Hand auf Benedikts Arm, kurz, dankbar. Denis schrieb: *Handel mit Weihrauch darüber.* Dann, nach einem Moment, unterstrich er es.
 
 „Gut“, sagte Mara. „Dann verweigere ich als Leutnantin, nicht als Gläubige und nicht als Zivilistin. Als die Frau, die geschossen hat und dafür geradesteht.“
 
@@ -668,13 +668,13 @@ Denis klappte sein Buch auf eine neue Seite und schrieb das Datum darüber, orde
 
 ## 153
 
-Mara ging zur Vorsitzenden, bevor der Befehl seine Wirkung entfalten konnte, und bat nicht um Gnade, sondern um Papier. „Frau Vorsitzende, vermerken Sie: Lizenz vor Anhörung verkauft, Träger, Summe, Datum, Denis' Abschrift, Noemis Akte, Anselms Widerspruch, June als Angehörige anwesend. Wenn ich verweigere, soll die Akte zeigen, warum. Nicht Stolz. Ein Name.“
+Mara ging zur Vorsitzenden, bevor der Befehl seine Wirkung entfalten konnte, und bat nicht um Gnade, sondern um Papier. „Frau Vorsitzende, vermerken Sie: Lizenz vor Anhörung verkauft, Träger, Summe, Datum, Denis' Abschrift, Noemis Akte, Benedikts Widerspruch, June als Angehörige anwesend. Wenn ich verweigere, soll die Akte zeigen, warum. Nicht Stolz. Ein Name.“
 
 Die Vorsitzende sah auf den Befehl, auf Denis' Buch, auf Linas Jacke, auf June, die sitzen blieb. Dann nahm sie ihren Stift und schrieb, langsam, leserlich, mit Datum und Unterschrift. „Verkauf zur Kenntnis genommen. Anhörung fortgesetzt, Lizenz eingefroren, Überführung ausgesetzt bis zur Prüfung. Verweigerung der Leutnantin Voss wird begründet zu den Akten genommen, sobald sie ausgesprochen ist.“
 
 „Sie wird ausgesprochen“, sagte Mara.
 
-Vera stand hinter ihr wie eine Mauer. Anselm faltete die Hände. Denis schrieb alles auf. June sagte leise: „Adresse, nicht Nummer.“
+Hedda stand hinter ihr wie eine Mauer. Benedikt faltete die Hände. Denis schrieb alles auf. June sagte leise: „Adresse, nicht Nummer.“
 
 Mara drehte sich zum Tisch, zum Cube, zu allen Zeugen. Gerade, nicht starr.
 
@@ -682,11 +682,11 @@ Mara drehte sich zum Tisch, zum Cube, zu allen Zeugen. Gerade, nicht starr.
 
 ## 154
 
-Mara rief Sela an, offen, vor Vera und Anselm, damit niemand später von Geheimnissen sprach. „Sela Armitage, hier ist Leutnantin Mara Voss, Swiss Guard. Die Lizenz wurde verkauft, der Befehl zur Überführung kommt, ich werde verweigern. Ihr Angebot war fair, Ihre Warnung war richtig. Ich brauche keine Rettung. Ich brauche einen Zeugen außerhalb der Mauer, der Namen speichert, die andere löschen würden.“
+Mara rief Sela an, offen, vor Hedda und Benedikt, damit niemand später von Geheimnissen sprach. „Sela Armitage, hier ist Leutnantin Mara Voss, Swiss Guard. Die Lizenz wurde verkauft, der Befehl zur Überführung kommt, ich werde verweigern. Ihr Angebot war fair, Ihre Warnung war richtig. Ich brauche keine Rettung. Ich brauche einen Zeugen außerhalb der Mauer, der Namen speichert, die andere löschen würden.“
 
-Selas Stimme kam klar und ruhig. „Gespeichert, Mara Voss. Lina Park, June Park, Denis Adeyemi, Anselm Riva, Vera Lindqvist, Noemi Sartor. Verkauf vor Anhörung, Träger, Stiftung, Ibarra und Braga als Druck dahinter. Wenn die Kirche Sie fallen lässt, erinnert sich ALEPH an den Namen. Kein Besitz. Zeuge.“
+Selas Stimme kam klar und ruhig. „Gespeichert, Mara Voss. Lina Park, June Park, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, Noemi Sartor. Verkauf vor Anhörung, Träger, Stiftung, Ibarra und Seixas als Druck dahinter. Wenn die Kirche Sie fallen lässt, erinnert sich ALEPH an den Namen. Kein Besitz. Zeuge.“
 
-Vera hörte zu und sagte nichts, was bei ihr Respekt war. Anselm nickte. June hielt Linas Jacke und sagte: „Auch nicht für ALEPH. Adresse, nicht Nummer.“
+Hedda hörte zu und sagte nichts, was bei ihr Respekt war. Benedikt nickte. June hielt Linas Jacke und sagte: „Auch nicht für ALEPH. Adresse, nicht Nummer.“
 
 „Adresse“, sagte Sela. „Verstanden, June Park.“
 
@@ -696,7 +696,7 @@ Mara legte auf und stellte sich vor den Tisch. Verweigerung brauchte Zeugen, und
 
 ## 155
 
-Mara stellte sich vor den Tisch, vor den Cube, vor die Vorsitzende, den Boten, Vera, Anselm, June und Denis. Sie nahm die Haltung ein, die Vera ihr beigebracht hatte: gerade, nicht starr.
+Mara stellte sich vor den Tisch, vor den Cube, vor die Vorsitzende, den Boten, Hedda, Benedikt, June und Denis. Sie nahm die Haltung ein, die Hedda ihr beigebracht hatte: gerade, nicht starr.
 
 „Ich, Leutnantin Mara Voss von der Swiss Guard, verweigere den Befehl zur Überführung des Cubes von Lina Park“, sagte sie. „Begründung: Die Lizenz wurde nachweislich vor dieser Anhörung an einen privaten Träger verkauft. Der Befehl dient keinem Schutz, keiner Ordnung und keiner Person. Er dient einem Handel. Die Garde verteidigt Personen und Orte, in dieser Reihenfolge. Lina Park ist eine Person. June ist ihre Angehörige. Niemand wird hier mit Zwang entfernt.“
 
@@ -704,7 +704,7 @@ Mara stellte sich vor den Tisch, vor den Cube, vor die Vorsitzende, den Boten, V
 
 Die Vorsitzende sah sie lange an. Dann nahm sie ihren Stift und schrieb. Nicht eine Notiz. Einen Vermerk, mit Datum und Unterschrift. „Verweigerung zur Kenntnis genommen“, sagte sie. „Begründung zu den Akten. Die Anhörung wird fortgesetzt, die Lizenz eingefroren, bis der Handel geprüft ist.“
 
-Der höfliche Mann griff nach seinem Tablet und fand Denis' Blick darauf, ruhig und endgültig. Vera stand hinter Mara wie eine Mauer, die sich entschieden hatte, auf welcher Seite sie stand. Anselm faltete die Hände, nicht zum Gebet, sondern damit man nicht sah, dass sie zitterten.
+Der höfliche Mann griff nach seinem Tablet und fand Denis' Blick darauf, ruhig und endgültig. Hedda stand hinter Mara wie eine Mauer, die sich entschieden hatte, auf welcher Seite sie stand. Benedikt faltete die Hände, nicht zum Gebet, sondern damit man nicht sah, dass sie zitterten.
 
 June legte ihre Stirn kurz an Maras Schulterpanzer. Das Metall war kalt, die Geste war es nicht. „Adresse“, flüsterte sie. „Nicht Nummer.“
 
@@ -720,9 +720,9 @@ Geschafft: Mara bleibt vorerst frei.
 Nicht geschafft: Mara wird unter Arrest gestellt, aber der Vermerk bleibt.
 ```
 
-Dann hörte man Stiefel im Archivkorridor, zu viele, zu zivil, zu sicher. Der höfliche Bote griff nach seinem Tablet und fand Denis' Blick darauf. Vera trat an die Tür, Anselm blieb bei der Halterung, June stand neben Mara, ohne Rüstung, ohne Waffe, mit einem Satz in Denis' Buch. Mara hatte verweigert. Jetzt musste sie den Raum so vorbereiten, dass Verweigerung nicht nur ein Satz blieb, sondern eine Stellung, die hielt, wenn der Handel seine zweite Seite schickte.
+Dann hörte man Stiefel im Archivkorridor, zu viele, zu zivil, zu sicher. Der höfliche Bote griff nach seinem Tablet und fand Denis' Blick darauf. Hedda trat an die Tür, Benedikt blieb bei der Halterung, June stand neben Mara, ohne Rüstung, ohne Waffe, mit einem Satz in Denis' Buch. Mara hatte verweigert. Jetzt musste sie den Raum so vorbereiten, dass Verweigerung nicht nur ein Satz blieb, sondern eine Stellung, die hielt, wenn der Handel seine zweite Seite schickte.
 
-**[1]** Den Korridor als Stellung vorbereiten: Vera Tür, Anselm Cube, Denis June. [Mission: Stellung; Ruf: Garde] → 156
+**[1]** Den Korridor als Stellung vorbereiten: Hedda Tür, Benedikt Cube, Denis June. [Mission: Stellung; Ruf: Garde] → 156
 **[2]** Den höflichen Boten als Zeugen festhalten, statt ihn laufen zu lassen. [Information: Bote; Alarm +1] → 157
 **[3]** June und Denis hinter den Tisch bringen und Linas Jacke sichtbar lassen. [Beziehung: June/Denis; Namen: Zeugen] → 158
 **[4]** Die Kameras und Zeugen laut benennen, damit Gewalt teuer wird. [Ruf: Zeugen; Alarm: steigt] → 159
@@ -730,7 +730,7 @@ Dann hörte man Stiefel im Archivkorridor, zu viele, zu zivil, zu sicher. Der h�
 
 ## 156
 
-Mara ordnete den Raum wie einen Korridor, den ein Name durchqueren musste: Vera an der Tür, Sara bei June, Noah am Dienstgang, Anselm bei der Halterung, Denis mit Buch und Spiegelung hinter dem Tisch, Noemi am Comlog, die Vorsitzende mit Vermerk. Sie selbst in der Mitte, Rüstung schwer, Mantel gerade, Hellebarde gesenkt, damit niemand sagen konnte, sie habe gedroht, bevor sie geschützt hatte.
+Mara ordnete den Raum wie einen Korridor, den ein Name durchqueren musste: Hedda an der Tür, Sara bei June, Timo am Dienstgang, Benedikt bei der Halterung, Denis mit Buch und Spiegelung hinter dem Tisch, Noemi am Comlog, die Vorsitzende mit Vermerk. Sie selbst in der Mitte, Rüstung schwer, Mantel gerade, Hellebarde gesenkt, damit niemand sagen konnte, sie habe gedroht, bevor sie geschützt hatte.
 
 „Personen und Orte, in dieser Reihenfolge“, sagte sie. „Lina, June, Denis, Zeugen. Dann der Raum. Dann die Akte.“
 
@@ -739,7 +739,7 @@ Frage: Finden die Söldner keine Lücke?
 Wer: Mara
 Zahl: 12
 Vorteil: Es gibt Zeugen und den Vermerk.
-Vorteil: Vera führt ihre Leute geschickt.
+Vorteil: Hedda führt ihre Leute geschickt.
 Geschafft: Deine Leute stehen fest.
 Nicht geschafft: Mara wird am Rumpf verletzt.
 Eintrag nicht geschafft: Verl:Mara,Rumpf
@@ -757,9 +757,9 @@ Der höfliche Bote griff nach seinem Tablet und fand Mara davor, ruhig, endgült
 
 „Boten haben Namen“, sagte Denis und schlug eine neue Seite auf. „Ihrer steht jetzt hier, mit Zeit, Ort und Zeugen. Papier ist höflicher als Sie und vergisst weniger.“
 
-Vera trat neben Mara. „Die Garde braucht keine Handgelenke, um recht zu haben. Aber sie braucht Zeugen, die nicht verschwinden, wenn Söldner durch den Korridor kommen.“
+Hedda trat neben Mara. „Die Garde braucht keine Handgelenke, um recht zu haben. Aber sie braucht Zeugen, die nicht verschwinden, wenn Söldner durch den Korridor kommen.“
 
-Der Bote sah zur Tür, hörte Stiefel, verstand, dass sein Auftraggeber ihn als Dekoration geschickt hatte. „Caspar Vane“, flüsterte er. „Und ein Siegel, staatlich, beschädigt. Mehr weiß ich nicht. Aber ich weiß, dass San Pietro die nächste Verladung ist.“
+Der Bote sah zur Tür, hörte Stiefel, verstand, dass sein Auftraggeber ihn als Dekoration geschickt hatte. „Caspar Roux“, flüsterte er. „Und ein Siegel, staatlich, beschädigt. Mehr weiß ich nicht. Aber ich weiß, dass San Pietro die nächste Verladung ist.“
 
 Mara nickte. Ein Name, ein Ort, ein Preis. Jetzt kam die zweite Seite des Handels.
 
@@ -767,11 +767,11 @@ Mara nickte. Ein Name, ein Ort, ein Preis. Jetzt kam die zweite Seite des Handel
 
 ## 158
 
-Mara brachte June und Denis hinter den Tisch, nicht als Versteck, als Stellung: June mit Linas Jacke sichtbar, Denis mit Buch offen, Sara an ihrer Seite, Anselm bei der Halterung, Vera an der Tür. „Ihr seid keine Geiseln und kein Material“, sagte Mara. „Ihr seid Zeugen. Wenn Söldner kommen, sehen sie zuerst einen Namen, eine Angehörige, ein Papierbuch und eine Gardistin, die verweigert hat.“
+Mara brachte June und Denis hinter den Tisch, nicht als Versteck, als Stellung: June mit Linas Jacke sichtbar, Denis mit Buch offen, Sara an ihrer Seite, Benedikt bei der Halterung, Hedda an der Tür. „Ihr seid keine Geiseln und kein Material“, sagte Mara. „Ihr seid Zeugen. Wenn Söldner kommen, sehen sie zuerst einen Namen, eine Angehörige, ein Papierbuch und eine Gardistin, die verweigert hat.“
 
 June stand aufrecht, obwohl ihre Knie zitterten. „Lina Park“, sagte sie laut, für Kameras, Korridor und alle, die zuhörten. „Adresse, nicht Nummer. June Park, Angehörige. Niemand entfernt mich mit Zwang.“
 
-Denis schrieb den Satz auf und las ihn zurück, wie ein Protokoll mit Herzschlag. Anselm legte die Hand an die Halterung, vorsichtig wie auf eine Schulter. Vera nickte Mara zu. „Gut, Leutnantin. Haltung ist Schutz, wenn sie Namen trägt.“
+Denis schrieb den Satz auf und las ihn zurück, wie ein Protokoll mit Herzschlag. Benedikt legte die Hand an die Halterung, vorsichtig wie auf eine Schulter. Hedda nickte Mara zu. „Gut, Leutnantin. Haltung ist Schutz, wenn sie Namen trägt.“
 
 Draußen kamen Stiefel näher. Mara stellte sich vor den Tisch, gerade, nicht starr, und wartete auf den Handel in ziviler Kleidung.
 
@@ -779,11 +779,11 @@ Draußen kamen Stiefel näher. Mara stellte sich vor den Tisch, gerade, nicht st
 
 ## 159
 
-Mara sprach laut, für Kameras, Korridor und alle, die später so tun wollten, als hätten sie nichts gesehen: „Hier sind Leutnantin Mara Voss, Swiss Guard, Hauptmannin Vera Lindqvist, Pater Anselm Riva, June Park, Angehörige von Lina Park, Denis Adeyemi, Zeuge mit Papierbuch, Noemi Sartor, Archivarin, Sara Conti und Noah Frei, Garde-Schutz. Der Cube von Lina Park steht in einer Anhörung, Lizenz eingefroren, Verkauf vermerkt, Verweigerung begründet. Wer hier Gewalt anwendet, wendet sie vor Zeugen an, mit Namen.“
+Mara sprach laut, für Kameras, Korridor und alle, die später so tun wollten, als hätten sie nichts gesehen: „Hier sind Leutnantin Mara Voss, Swiss Guard, Hauptmannin Hedda Lindqvist, Pater Benedikt Riva, June Park, Angehörige von Lina Park, Denis Adeyemi, Zeuge mit Papierbuch, Noemi Sartor, Archivarin, Sara Conti und Timo Frei, Garde-Schutz. Der Cube von Lina Park steht in einer Anhörung, Lizenz eingefroren, Verkauf vermerkt, Verweigerung begründet. Wer hier Gewalt anwendet, wendet sie vor Zeugen an, mit Namen.“
 
-Denis schrieb mit, Sela speicherte von außen, Noemi spiegelte die Akte, die Vorsitzende hielt ihren Vermerk fest wie einen Schild aus Papier. June sagte: „Adresse, nicht Nummer.“ Anselm sagte: „Wer schießt, schießt auf einen Priester vor einem Kreuz. Überlegen Sie sich die Schlagzeile.“
+Denis schrieb mit, Sela speicherte von außen, Noemi spiegelte die Akte, die Vorsitzende hielt ihren Vermerk fest wie einen Schild aus Papier. June sagte: „Adresse, nicht Nummer.“ Benedikt sagte: „Wer schießt, schießt auf einen Priester vor einem Kreuz. Überlegen Sie sich die Schlagzeile.“
 
-Vera trat an die Tür, Waffe gesenkt, Haltung wie aus dem Lehrbuch und Zorn wie aus dem Leben. „Gut, Leutnantin. Öffentlichkeit ist auch eine Rüstung.“
+Hedda trat an die Tür, Waffe gesenkt, Haltung wie aus dem Lehrbuch und Zorn wie aus dem Leben. „Gut, Leutnantin. Öffentlichkeit ist auch eine Rüstung.“
 
 Draußen zögerten die Stiefel einen Herzschlag. Dann kamen sie weiter, aber teurer.
 
@@ -791,11 +791,11 @@ Draußen zögerten die Stiefel einen Herzschlag. Dann kamen sie weiter, aber teu
 
 ## 160
 
-Mara meldete Sela die Lage, offen, vor Vera und Anselm: „Söldner im Archivkorridor, zivile Kleidung, Waffen, Überführungsauftrag. Cube Lina Park in Anhörung, Lizenz eingefroren, Verweigerung vermerkt, June und Denis als Zeugen im Raum. Wenn hier etwas gelöscht wird, speichern Sie Namen, Zeiten, Gesichter.“
+Mara meldete Sela die Lage, offen, vor Hedda und Benedikt: „Söldner im Archivkorridor, zivile Kleidung, Waffen, Überführungsauftrag. Cube Lina Park in Anhörung, Lizenz eingefroren, Verweigerung vermerkt, June und Denis als Zeugen im Raum. Wenn hier etwas gelöscht wird, speichern Sie Namen, Zeiten, Gesichter.“
 
 Selas Antwort kam klar: „Gespeichert, Mara Voss. Kian markiert den Korridor von außen, Milo hält die diplomatische Tür, Prisha ist bereit für Verwundete, DAK-7 wartet auf mein Wort und wird es nicht brauchen, wenn Ihre Garde hält. Kein Besitz. Zeuge.“
 
-Vera hörte zu und nickte knapp. „Unbequem, Leutnantin. Aber nützlich. Schreiben Sie es in den Bericht.“
+Hedda hörte zu und nickte knapp. „Unbequem, Leutnantin. Aber nützlich. Schreiben Sie es in den Bericht.“
 
 June hielt Linas Jacke und sagte: „Auch für ALEPH: Adresse, nicht Nummer.“
 
@@ -813,7 +813,7 @@ Der Handel hatte noch eine zweite Seite, und sie kam durch den Archivkorridor, i
 
 „Nein“, sagte Mara zum zweiten Mal an diesem Tag, und diesmal zog sie ihre Waffe. „Das ist Lina Park. Und Sie stehen in Vatikanstadt-Neu, im Lizenzarchiv, vor Zeugen, Kameras und einer Hauptmannin der Swiss Guard, die gerade sehr schlechte Laune hat.“
 
-Vera trat neben sie, Waffe in der Hand, Haltung wie aus dem Lehrbuch und Zorn wie aus dem Leben. Denis zog June hinter den Tisch und deckte sie mit seinem Körper und seinem Buch, in dieser Reihenfolge. Anselm blieb bei der Cube-Halterung stehen, ein Arzt als Schild, und sagte ruhig: „Wer schießt, schießt auf einen Priester vor einem Kreuz. Überlegen Sie sich die Schlagzeile.“
+Hedda trat neben sie, Waffe in der Hand, Haltung wie aus dem Lehrbuch und Zorn wie aus dem Leben. Denis zog June hinter den Tisch und deckte sie mit seinem Körper und seinem Buch, in dieser Reihenfolge. Benedikt blieb bei der Cube-Halterung stehen, ein Arzt als Schild, und sagte ruhig: „Wer schießt, schießt auf einen Priester vor einem Kreuz. Überlegen Sie sich die Schlagzeile.“
 
 Es wurde nicht geschossen. Es wurde gerungen, kurz und hässlich, im Korridor, wo Maras schwere Rüstung endlich das tat, wofür sie gebaut war: Sie stand zwischen einem Namen und denen, die ihn verkaufen wollten. Ein Söldner ging zu Boden, die Frau ergab sich mit erhobenen Händen und einem Blick, der sagte, dass ihr Auftraggeber ihr diesen Teil verschwiegen hatte.
 
@@ -823,27 +823,27 @@ Wer: Mara
 Zahl: 12
 Vorteil: Du trägst die Rüstung.
 Geschafft: Niemand wird verletzt.
-Nicht geschafft: Mara wird am Rumpf verletzt, Vera am Arm.
-Eintrag nicht geschafft: Verl:Mara,Rumpf; Verl:Vera,Arm
+Nicht geschafft: Mara wird am Rumpf verletzt, Hedda am Arm.
+Eintrag nicht geschafft: Verl:Mara,Rumpf; Verl:Hedda,Arm
 ```
 
-Die Söldnerin stand mit erhobenen Händen im Korridor und sah aus, als hätte ihr Auftraggeber ihr den wichtigsten Teil verschwiegen: dass hier Zeugen, Kameras, ein Priester und eine Gardistin standen, die einen Namen verteidigte. Ein Söldner lag am Boden, Vera blutete aus der Hand, Mara spürte die Prellung unter der Rüstung, June hielt Denis' Buch wie einen Schild. Der Kampf war vorbei, aber der Handel nicht. Mara musste entscheiden, was aus den Menschen wurde, die gerade noch Lina hatten stehlen sollen.
+Die Söldnerin stand mit erhobenen Händen im Korridor und sah aus, als hätte ihr Auftraggeber ihr den wichtigsten Teil verschwiegen: dass hier Zeugen, Kameras, ein Priester und eine Gardistin standen, die einen Namen verteidigte. Ein Söldner lag am Boden, Hedda blutete aus der Hand, Mara spürte die Prellung unter der Rüstung, June hielt Denis' Buch wie einen Schild. Der Kampf war vorbei, aber der Handel nicht. Mara musste entscheiden, was aus den Menschen wurde, die gerade noch Lina hatten stehlen sollen.
 
 **[1]** Die Söldnerin beim Namen fragen und ihre Aussage sichern. [Information: Söldnerin; Beziehung: Zeugin] → 162
 **[2]** Verwundete versorgen, auch Söldner, und Namen statt Zahlen melden. [Menschen zuerst; Ruf: Garde] → 163
-**[3]** Den Cube mit June, Anselm und Noemi in den gesicherten Schrank bringen. [Namen: Lina; Beziehung: June] → 164
-**[4]** Den Boten und Ines Duarte als Zeugen vor die Vorsitzende bringen. [Vorschrift; Information: Zeugen] → 165
+**[3]** Den Cube mit June, Benedikt und Noemi in den gesicherten Schrank bringen. [Namen: Lina; Beziehung: June] → 164
+**[4]** Den Boten und Solveig Moniz als Zeugen vor die Vorsitzende bringen. [Vorschrift; Information: Zeugen] → 165
 **[5]** Sela den Ausgang melden und San Pietro als nächste Verladung markieren. [Information: San Pietro; Beziehung: Sela] → 166
 
 ## 162
 
-„Name“, sagte Mara zu der Söldnerin mit erhobenen Händen, ruhig, wie bei Enzo Marek am Brunnen, wie bei Luca Bianchi in der Übung. „Nicht Auftraggeber. Ihrer.“
+„Name“, sagte Mara zu der Söldnerin mit erhobenen Händen, ruhig, wie bei Enzo Sorel am Brunnen, wie bei Luca Bianchi in der Übung. „Nicht Auftraggeber. Ihrer.“
 
-„Ines Duarte“, sagte die Frau. „Träger-Sicherheit, angeblich. Man sagte uns, administrative Maßnahme, Cube überführen, Angehörige entfernen, keine Zeugen mit Rang. Man sagte uns nicht: Anhörung, Priester, Garde-Hauptmannin, eine Frau mit Jacke, die Lina Park heißt und nicht Nummer.“
+„Solveig Moniz“, sagte die Frau. „Träger-Sicherheit, angeblich. Man sagte uns, administrative Maßnahme, Cube überführen, Angehörige entfernen, keine Zeugen mit Rang. Man sagte uns nicht: Anhörung, Priester, Garde-Hauptmannin, eine Frau mit Jacke, die Lina Park heißt und nicht Nummer.“
 
-Denis schrieb alles auf. Vera ließ Ines fesseln, mit Namen, Grund, Zeugen, Verband für ihre Hand. Anselm prüfte die Verwundeten. June stand neben dem Tisch und sagte: „Lina Park. Adresse. Merken Sie sich das, Ines Duarte, wenn Ihr Auftraggeber Sie als Zahl behandelt.“
+Denis schrieb alles auf. Hedda ließ Solveig fesseln, mit Namen, Grund, Zeugen, Verband für ihre Hand. Benedikt prüfte die Verwundeten. June stand neben dem Tisch und sagte: „Lina Park. Adresse. Merken Sie sich das, Solveig Moniz, wenn Ihr Auftraggeber Sie als Zahl behandelt.“
 
-Ines nickte langsam. „Caspar Vane verkauft die Plätze. Der Träger verlädt auf San Pietro. Und ein Siegel, staatlich, beschädigt, steht dahinter wie ein größerer Kaufmann.“
+Solveig nickte langsam. „Caspar Roux verkauft die Plätze. Der Träger verlädt auf San Pietro. Und ein Siegel, staatlich, beschädigt, steht dahinter wie ein größerer Kaufmann.“
 
 Mara nickte. Ein Name, ein Ort, ein Siegel. Der Handel hatte Gesichter bekommen, und Gesichter konnte man vor Gericht stellen.
 
@@ -851,13 +851,13 @@ Mara nickte. Ein Name, ein Ort, ein Siegel. Der Handel hatte Gesichter bekommen,
 
 ## 163
 
-Mara versorgte zuerst die Verwundeten, auch die Söldner, weil der Eid Personen verteidigte, nicht Seiten. Ein Mann mit gebrochener Hand, Ines Duarte mit Schnitt, Vera mit blutender Hand, Mara mit Prellung unter der Rüstung. Anselm arbeitete wie ein Arzt, der keine Akten sah, nur Körper mit Namen. Denis schrieb jeden Namen auf, auch die der Angreifer, mit Zeit, Wunde, Zeuge.
+Mara versorgte zuerst die Verwundeten, auch die Söldner, weil der Eid Personen verteidigte, nicht Seiten. Ein Mann mit gebrochener Hand, Solveig Moniz mit Schnitt, Hedda mit blutender Hand, Mara mit Prellung unter der Rüstung. Benedikt arbeitete wie ein Arzt, der keine Akten sah, nur Körper mit Namen. Denis schrieb jeden Namen auf, auch die der Angreifer, mit Zeit, Wunde, Zeuge.
 
-„Kein Tod ohne Namen“, sagte Mara zu Vera, während sie einen Verband festzog. „Und keine Verwundeten ohne Versorgung, auch wenn sie Lina stehlen sollten.“
+„Kein Tod ohne Namen“, sagte Mara zu Hedda, während sie einen Verband festzog. „Und keine Verwundeten ohne Versorgung, auch wenn sie Lina stehlen sollten.“
 
-Vera flexte ihre verbundene Hand und verzog keine Miene. „Das ist Garde, Leutnantin. Schwerer und besser als Rache.“
+Hedda flexte ihre verbundene Hand und verzog keine Miene. „Das ist Garde, Leutnantin. Schwerer und besser als Rache.“
 
-June brachte Wasser, Sara hielt die Tür, Noah zählte Kameras und Zeugen. Die Vorsitzende vermerkte: Angriff im Korridor, Cube gesichert, Angehörige nicht entfernt, Verweigerung begründet, Verwundete versorgt.
+June brachte Wasser, Sara hielt die Tür, Timo zählte Kameras und Zeugen. Die Vorsitzende vermerkte: Angriff im Korridor, Cube gesichert, Angehörige nicht entfernt, Verweigerung begründet, Verwundete versorgt.
 
 Mara sah auf Linas Halterung. Achtundneunzig Komma vier Prozent, ein Name, der nicht verkauft worden war, weil Menschen dazwischen gestanden hatten.
 
@@ -865,11 +865,11 @@ Mara sah auf Linas Halterung. Achtundneunzig Komma vier Prozent, ein Name, der n
 
 ## 164
 
-Mara trug Linas Cube nicht allein. June ging links, Anselm rechts, Noemi mit der Akte voraus, Vera und Sara als Schutz, Denis mit Buch und Spiegelung dahinter. Eine Prozession ohne Weihrauch, nur Namen, Papier und Haltung. Der gesicherte Schrank öffnete sich mit zwei Schlüsseln, Veras und Noemis, und Mara stellte die Halterung hinein, vorsichtig, als legte sie eine Person schlafen, nicht eine Akte ab.
+Mara trug Linas Cube nicht allein. June ging links, Benedikt rechts, Noemi mit der Akte voraus, Hedda und Sara als Schutz, Denis mit Buch und Spiegelung dahinter. Eine Prozession ohne Weihrauch, nur Namen, Papier und Haltung. Der gesicherte Schrank öffnete sich mit zwei Schlüsseln, Heddas und Noemis, und Mara stellte die Halterung hinein, vorsichtig, als legte sie eine Person schlafen, nicht eine Akte ab.
 
 „Lina Park“, sagte June laut. „Angehörige June Park. Anhörung fortgesetzt, Lizenz eingefroren, Verkauf vermerkt. Niemand überführt sie an einen Träger.“
 
-Noemi schrieb es auf, Denis spiegelte es, Anselm segnete nicht den Schrank, sondern Junes Hände. Vera schloss die Tür und gab Mara den zweiten Schlüssel nicht, sondern behielt ihn als Hauptmannin, was ehrlich war: Vertrauen mit Verfahren.
+Noemi schrieb es auf, Denis spiegelte es, Benedikt segnete nicht den Schrank, sondern Junes Hände. Hedda schloss die Tür und gab Mara den zweiten Schlüssel nicht, sondern behielt ihn als Hauptmannin, was ehrlich war: Vertrauen mit Verfahren.
 
 „Eingefroren ist nicht frei“, sagte Mara.
 
@@ -879,11 +879,11 @@ Noemi schrieb es auf, Denis spiegelte es, Anselm segnete nicht den Schrank, sond
 
 ## 165
 
-Mara brachte den höflichen Boten und Ines Duarte vor die Vorsitzende, gefesselt, versorgt, mit Namen, Grund und Zeugen, wie Vera es gelehrt hatte. „Hier sind die Menschen, die den Handel ausführen sollten“, sagte sie. „Ein Bote mit Tablet, eine Söldnerin mit Überführungsauftrag. Sie nennen Caspar Vane, einen Träger, eine Verladung auf San Pietro und ein staatliches, beschädigtes Siegel. Ich fordere Vermerk, Schutz für Zeugen und Fortsetzung der Anhörung für Lina Park.“
+Mara brachte den höflichen Boten und Solveig Moniz vor die Vorsitzende, gefesselt, versorgt, mit Namen, Grund und Zeugen, wie Hedda es gelehrt hatte. „Hier sind die Menschen, die den Handel ausführen sollten“, sagte sie. „Ein Bote mit Tablet, eine Söldnerin mit Überführungsauftrag. Sie nennen Caspar Roux, einen Träger, eine Verladung auf San Pietro und ein staatliches, beschädigtes Siegel. Ich fordere Vermerk, Schutz für Zeugen und Fortsetzung der Anhörung für Lina Park.“
 
-Die Vorsitzende sah auf ihre Akte, auf Denis' Buch, auf Junes Jacke, auf Anselms Widerspruch. Dann schrieb sie, langsam, leserlich, mit Datum und Unterschrift. „Angriff vermerkt. Zeugen gesichert. Lizenz eingefroren. Anhörung fortgesetzt. Verweigerung begründet.“
+Die Vorsitzende sah auf ihre Akte, auf Denis' Buch, auf Junes Jacke, auf Benedikts Widerspruch. Dann schrieb sie, langsam, leserlich, mit Datum und Unterschrift. „Angriff vermerkt. Zeugen gesichert. Lizenz eingefroren. Anhörung fortgesetzt. Verweigerung begründet.“
 
-Der Bote senkte den Blick. Ines Duarte sagte leise: „Man sagte uns, keine Zeugen mit Rang. Man vergaß die Zeugen mit Namen.“
+Der Bote senkte den Blick. Solveig Moniz sagte leise: „Man sagte uns, keine Zeugen mit Rang. Man vergaß die Zeugen mit Namen.“
 
 Denis schrieb den Satz auf und unterstrich ihn zweimal. Mara stand gerade, nicht starr, und spürte, dass Papier manchmal eine Mauer war.
 
@@ -891,13 +891,13 @@ Denis schrieb den Satz auf und unterstrich ihn zweimal. Mara stand gerade, nicht
 
 ## 166
 
-Mara meldete Sela den Ausgang, offen, vor Vera und Anselm: „Korridor gehalten, Cube gesichert, June nicht entfernt, Denis' Buch vollständig, Ines Duarte und der Bote als Zeugen, Caspar Vane genannt, Verladung auf San Pietro markiert. Verweigerung vermerkt, Lizenz eingefroren, Anhörung fortgesetzt.“
+Mara meldete Sela den Ausgang, offen, vor Hedda und Benedikt: „Korridor gehalten, Cube gesichert, June nicht entfernt, Denis' Buch vollständig, Solveig Moniz und der Bote als Zeugen, Caspar Roux genannt, Verladung auf San Pietro markiert. Verweigerung vermerkt, Lizenz eingefroren, Anhörung fortgesetzt.“
 
 Selas Antwort kam klar und knapp: „Gespeichert, Mara Voss. San Pietro ist der nächste Preis. Passen Sie auf Ihren Hacker auf. Denis Adeyemi wird dort gebraucht werden, und Händler wissen das. Mein Angebot steht, fair, schriftlich, mit June. Aber ich sehe, warum Sie den Eid gewählt haben.“
 
-Vera hörte zu und sagte: „Unbequem. Nützlich. In den Bericht, Leutnantin.“
+Hedda hörte zu und sagte: „Unbequem. Nützlich. In den Bericht, Leutnantin.“
 
-Anselm nickte. June hielt Linas Jacke und sagte: „Adresse, nicht Nummer. Auch auf San Pietro.“
+Benedikt nickte. June hielt Linas Jacke und sagte: „Adresse, nicht Nummer. Auch auf San Pietro.“
 
 Mara schrieb zurück: *Sie hatten recht. Das nächste Mal höre ich früher zu.*
 
@@ -907,7 +907,7 @@ Dann ging sie in die kleine Küche der Garde, wo Wahrheiten serviert wurden und 
 
 ## 167
 
-Am Abend saßen sie in einer kleinen Küche der Garde, weil Küchen in Maras Leben die Orte waren, an denen Wahrheiten serviert wurden. June schlief auf einer Bank, den Kopf auf Denis' gefalteter Jacke. Anselm verband Veras Hand und sagte dabei Dinge über Geduld, die Vera geflissentlich überhörte. Der Cube ruhte in einem gesicherten Schrank, eingefroren, geprüft, noch immer nicht frei.
+Am Abend saßen sie in einer kleinen Küche der Garde, weil Küchen in Maras Leben die Orte waren, an denen Wahrheiten serviert wurden. June schlief auf einer Bank, den Kopf auf Denis' gefalteter Jacke. Benedikt verband Heddas Hand und sagte dabei Dinge über Geduld, die Hedda geflissentlich überhörte. Der Cube ruhte in einem gesicherten Schrank, eingefroren, geprüft, noch immer nicht frei.
 
 Auf Maras Comlog erschien eine Nachricht ohne Absender, in der knappen Sprache der SSS. *Sie haben verweigert. Gut. Der Handel ist größer als ein Cube. Die nächste Lizenz wird auf San Pietro verladen. Passen Sie auf Ihren Hacker auf. — S.*
 
@@ -915,7 +915,7 @@ Sela Armitage. Die Posthumane, die ihr ein faires Angebot gemacht hatte, als all
 
 „San Pietro“, sagte Denis, der über ihre Schulter gelesen hatte, weil Hacker und Freunde das durften. „Die Orbitalstation. Da oben wird verladen, was unten nicht verkauft werden darf. Wenn die Lizenz da hochgeht, Mara, dann ist sie weg. Eingefroren hin oder her.“
 
-Vera flexte ihre verbundene Hand und verzog keine Miene. „Dann gehen wir hoch“, sagte sie. „Als Garde. Mit Vermerk, mit Zeugen, mit Haltung. Gerade, nicht starr.“
+Hedda flexte ihre verbundene Hand und verzog keine Miene. „Dann gehen wir hoch“, sagte sie. „Als Garde. Mit Vermerk, mit Zeugen, mit Haltung. Gerade, nicht starr.“
 
 Mara sah auf June, die im Schlaf Linas Namen murmelte, und auf den Schrank, in dem achtundneunzig Komma vier Prozent einer Frau warteten. Der Preis war gestiegen. Der Grund war derselbe geblieben.
 
@@ -925,15 +925,15 @@ Mara sah auf June, die im Schlaf Linas Namen murmelte, und auf den Schrank, in d
 
 ## 168
 
-In der Nacht vor San Pietro schlief Mara nicht in der Kaserne, sondern auf einer Bank in der kleinen Küche der Garde, Uniform über einem Stuhl, Rüstung versiegelt, Linas grüne Jacke gefaltet neben June, die im Schlaf Linas Namen murmelte. Denis schrieb bis spät, Papier gegen Löschung, Aisha am Comlog, Kinder im Hintergrund, ein Leben, das er riskierte, weil er Namen festhielt. Anselm verband Veras Hand neu und sagte Dinge über Geduld, die Vera überhörte. Noemi schickte die Akte als Spiegelung, Sara und Noah meldeten Schutz für June, Sela speicherte von außen, was andere löschen würden.
+In der Nacht vor San Pietro schlief Mara nicht in der Kaserne, sondern auf einer Bank in der kleinen Küche der Garde, Uniform über einem Stuhl, Rüstung versiegelt, Linas grüne Jacke gefaltet neben June, die im Schlaf Linas Namen murmelte. Denis schrieb bis spät, Papier gegen Löschung, Aisha am Comlog, Kinder im Hintergrund, ein Leben, das er riskierte, weil er Namen festhielt. Benedikt verband Heddas Hand neu und sagte Dinge über Geduld, die Hedda überhörte. Noemi schickte die Akte als Spiegelung, Sara und Timo meldeten Schutz für June, Sela speicherte von außen, was andere löschen würden.
 
 Mara sah auf den gesicherten Schrank in ihrem Kopf: Lina Park, achtundneunzig Komma vier Prozent, eingefroren, geprüft, noch nicht frei. Morgen ging es hoch zur Orbitalstation San Pietro, wo Lizenzen verladen wurden, die unten nicht verkauft werden durften. Dort würde der Handel größer sein, der Preis höher, Denis verwundbarer, June ferner, der Eid schwerer.
 
-„Bereit?“, fragte Vera in der Tür.
+„Bereit?“, fragte Hedda in der Tür.
 
 Mara stand auf, gerade, nicht starr. „Bereit, stehen zu bleiben. Bereit, zu sprechen, wenn es zählt. Bereit, niemanden zu verkaufen, auch mich nicht.“
 
-Anselm lächelte müde. „Schön.“ Vera schloss die Dienstliste. „Aber mit Preis.“
+Benedikt lächelte müde. „Schön.“ Hedda schloss die Dienstliste. „Aber mit Preis.“
 
 Mara nahm die Uniform vom Haken. Akt vier wartete oben, über Neoterra, mit Namen, die nicht Ware werden durften.
 

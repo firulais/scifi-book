@@ -21,7 +21,7 @@ Vier Figuren aus Porto Azul. Noch nicht im Charakterbuch, noch nicht auf der Web
 **Team:** —
 **Verbindungen:**
 - Esteban Ibarra — Sie kennt ihn seit vielen Jahren, schützt ihn und benutzt ihn zugleich. [1]
-- Lucia Prado — Prado bittet sie, ihre Stadt aus den Berichten herauszuhalten. [1]
+- Graciela Prado — Prado bittet sie, ihre Stadt aus den Berichten herauszuhalten. [1]
 
 **Im großen Ganzen:** Braga sitzt zwischen der Zentrale und dem Hafen. Sie gibt den Druck von oben weiter und entscheidet, wie viel Wahrheit in einen Bericht kommt.
 
@@ -32,7 +32,7 @@ Vier Figuren aus Porto Azul. Noch nicht im Charakterbuch, noch nicht auf der Web
 **Team:** —
 **Verbindungen:**
 - Mara Voss — Er schützt sie und verschweigt ihr dafür die Wahrheit. [1]
-- Jorge Santos — Santos schuldet ihm noch einen Gefallen, und Ibarra fordert ihn ein. [1]
+- Baltasar Coelho — Santos schuldet ihm noch einen Gefallen, und Ibarra fordert ihn ein. [1]
 
 **Im großen Ganzen:** Ibarra ist der Chef vor Ort. Er schickt Mara los und weiß dabei mehr, als er ihr sagt. Die Namen der Toten, die in keinem Bericht stehen, bewahrt er in seiner Schublade auf.
 
@@ -52,7 +52,7 @@ Vier Figuren aus Porto Azul. Noch nicht im Charakterbuch, noch nicht auf der Web
 
 - Mara, ab Band 2: Sie wird an Oberstin Vivian Cross ausgeliehen.
 - Mara, ab Band 4: Sie kündigt. Denis übernimmt das Team.
-- Mara, ab Band 5: Ihre neue Vorgesetzte ist Hauptmannin Vera Lindqvist.
+- Mara, ab Band 5: Ihre neue Vorgesetzte ist Hauptmannin Hedda Lindqvist.
 
 ## Muster Hierarchie bis zur Spitze (Übersichtsseite, CK-08)
 
@@ -65,13 +65,13 @@ Befehlskette Porto Azul, am Handy von oben nach unten. Ämter ohne Figur haben e
    - Quer: Sie lässt alle Beteiligten von ALEPH überprüfen, auch ihre eigenen Befehle.
 5. Oberst Helena Braga: Sie gibt den Druck weiter und bestimmt, was in die Berichte kommt.
 6. Hauptmann Esteban Ibarra: Er ist der Chef vor Ort und weiß mehr, als er sagt.
-   - Quer: Jorge Santos schuldet ihm einen Gefallen.
+   - Quer: Baltasar Coelho schuldet ihm einen Gefallen.
 7. Leutnantin Mara Voss: Sie führt das Team im Einsatz.
    - Quer: Tomas ist ihr kranker Bruder. Selin, die Ärztin, stand ihr nahe.
 8. Denis Adeyemi: Er ist der Hacker und schreibt mit, was geschieht.
 9. Lina Park: Sie ist die Jüngste und will dazugehören.
 
-Zugeklappt: Änderungen ab Band 2 (Oberstin Cross), Band 4 (Maras Kündigung), Band 5 (Vera Lindqvist).
+Zugeklappt: Änderungen ab Band 2 (Oberstin Cross), Band 4 (Maras Kündigung), Band 5 (Hedda Lindqvist).
 
 **Vor dem Ausfüllen zu bereinigen:** Bei Braga steht das Oberkommando im Charakterbuch unter Andrade,
 bei Andrade über ihr. Das Muster setzt es über Andrade.

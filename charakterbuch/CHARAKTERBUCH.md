@@ -26,13 +26,13 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 16. Mei-Lin Zhao — Yu Jing · Händlerin, Auto-Player
 17. Selin Yilmaz — Zivil · Ärztin, Maras Ex
 18. Aisha Adeyemi — Zivil · Krankenschwester im Nachtdienst
-19. June Alvarez — Zivil · Linas Freundin
+19. June Park — Zivil · Linas Freundin
 20. Carla Mendes — Zivil · Physiotherapeutin
 21. Marta Ilves — Hafen · Kranführerin
 22. Paulo Serra — Hafen · Elektriker, Wasseranlage
 23. Aiko Tanabe — JSA · Technikerin der Crew
 24. Jonas Feld — Hafen · junger Arbeiter, Zeuge
-25. Tomas Ribeiro — Hafen · Arbeiter
+25. Vasco Ribeiro — Hafen · Arbeiter
 26. Emil Kovac — Hafen · Mittelsmann wider Willen
 27. Elias Saren — Zivil · gelöschter Helfer, der Niemand
 28. Petra Lind — Ermittlerin/Schreiberin · Namen
@@ -46,15 +46,15 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 36. Dr. Yasmin al-Rashid, Kliniknetz-Leitung — Haqqislam · Kliniknetz
 37. Zhou Wei, Yu-Jing-Schatten — Yu Jing · Staatssicherheit
 38. Solana Reyes, Nomaden-Kapitänin — Nomads · Kapitänin
-39. Lucia Prado — Porto Azul · Bürgermeisterin
-40. Jorge Santos — Porto Azul · Hafenmeister
-41. Dr. Ines Rocha — Porto Azul · Klinikleitung
+39. Graciela Prado — Porto Azul · Bürgermeisterin
+40. Baltasar Coelho — Porto Azul · Hafenmeister
+41. Dr. Vanda Rocha — Porto Azul · Klinikleitung
 42. Fiona MacAllister, Ariadna-Verbindung — Ariadna · Verbindung
 43. Tsaeli, Tohaa-Verbündete — Tohaa · Verbündete
 44. Omar Selim, Silk-Händler — Haqqislam/Nomads · Silk-Händler
 45. EI-Stimme — Combined Army · EI
 46. ALEPH-Auditinstanz A-12 — ALEPH · Audit-Avatar
-47. Akari Tanabe — JSA/Shindenbutai · Kommandantin
+47. Akari Shimada — JSA/Shindenbutai · Kommandantin
 48. Daichi Mori — JSA/Shindenbutai · Senku-Sergeant
 49. Yuna Kisaragi — JSA/Shindenbutai · Raiden-Veteranin
 50. Shohei Iwata — JSA/Shindenbutai · Jizamurai-Reservist
@@ -71,7 +71,7 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 61. Nadia Okafor
 62. Ilya Sorokin
 63. Carmen Ruiz
-64. Rafael „Nulo“ Ibáñez
+64. Joaquín „Nulo“ Ibáñez
 65. Miriam Kade
 66. Tobias Rehn
 67. Pablo Reyes
@@ -80,32 +80,32 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 70. Anselm Vogt
 71. Céleste Arnaud
 72. Ruth Kaminski — Nomads · Moderatorin, MULTI Sniper, Gruppe 3 allein
-73. Inês Carvalho
+73. Raquel Sá
 74. Pip (Fugazi Dronbot)
 75. Mule (Fugazi Dronbot)
 76. Echo (Mulebot)
 77. Biscuit (Mulebot)
 78. Orbit ('Clipper' Dronbots)
 79. Sshaelith
-80. Mateo Ferreira
-81. Sofia Lindqvist
+80. Valter Lobo
+81. Tuva Sjöberg
 82. Anders Björk
 83. Tango (E-Drones)
-84. Beatriz Rocha
-85. Tomás Almeida
+84. Susana Lopes
+85. Gil Pacheco
 86. Freya Nilsen
-87. Rafael Costa
-88. Clara Mendes
-89. Jonas Lindberg
-90. Marta Vieira
+87. Xavier Serpa
+88. Benedita Faria
+89. Oskar Lindberg
+90. Olívia Barros
 91. Vornath
-92. Elias Norberg
-93. Luciana Prado
+92. Axel Norberg
+93. Luciana Amorim
 94. Miso (M-Drones)
 95. Ithae
-96. Vera Lindt
-97. Henrik Dahl
-98. Ana Beatriz Sousa
+96. Gudrun Lindt
+97. Torben Dahl
+98. Inácia Sousa
 99. Miguel Santos
 100. Elin Karlsson
 101. Diogo Martins
@@ -116,8 +116,8 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 106. Nudge (Peacemaker Armbots)
 107. Sable (R-Drones)
 108. Rook (Racerbots)
-109. Ingrid Halvorsen
-110. Tiago Ribeiro
+109. Ingrid Moen
+110. Hélder Antunes
 111. Othun
 112. Ssaevor
 113. Nhaelis
@@ -127,7 +127,7 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 117. Osshae
 118. Vornith
 119. Aino Korhonen
-120. Bruno Carvalho
+120. Renato Brito
 121. Linnea Strand
 122. André Fonseca
 123. Fable (T-Drones)
@@ -137,7 +137,7 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 127. Ithvar
 128. Maja Eriksen
 129. Nhaevor
-130. Ricardo Tavares
+130. Ricardo Bastos
 131. Noora Salmi
 132. Felipe Cardoso
 133. Vhaelis
@@ -148,12 +148,12 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 138. Drift ('Sierra' Dronbots)
 139. Otto Lindholm
 140. Pepper (Bulleteer Armbots)
-141. Camila Duarte
-142. Viktor Aas
-143. Haruka Ishida
+141. Camila Telles
+142. Sindre Aas
+143. Misaki Ueda
 144. Rita Monteiro
 145. Ken Watanabe
-146. Yuki Mori
+146. Yuki Kondo
 147. Sota Nakamura
 148. Static (Robio Aibōt)
 149. Aya Kobayashi
@@ -168,33 +168,33 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 158. Daiki Inoue
 159. Joana Freitas
 160. Sakura Hayashi
-161. Emil Strandberg
+161. Albin Strandberg
 162. Ryo Fujita
-163. Teresa Almeida
+163. Teresa Guerra
 164. Nils Bergström
-165. Marco Reyes
+165. Marco Villalba
 166. Zoe Ferreira
 167. Ivan Petrov
-168. Beatriz Lima
+168. Filomena Lima
 169. Sven Holm
-170. Mariana Rocha
+170. Mariana Seabra
 171. Sela Armitage — ALEPH SSS · Anführerin, Posthumane
-172. Kian Osei — ALEPH SSS · Aufklärer, Tarnung
+172. Kian Boateng — ALEPH SSS · Aufklärer, Tarnung
 173. Prisha Nair — ALEPH SSS · Ärztin/Ingenieurin
 174. DAK-7 „Sieben“ — ALEPH SSS · Kampf-Remote
 175. Milo Ferreira — ALEPH SSS · Deva-Verbindungsoffizier
-176. Elias Brandt — Garde · Rekrut
+176. Tilman Brandt — Garde · Rekrut
 177. Noemi Sartor — Lizenzarchiv · Archivarin, Auto-Player
-178. Caspar Vane — Lizenzmarkt · Händler, Auto-Player
+178. Caspar Roux — Lizenzmarkt · Händler, Auto-Player
 179. Akiko Iwata — Shinju · Siedlerin, übernimmt Feld, Brunnen und Unterschrift
 180. Sora Iwata — Shinju · Enkel, Kind an der Tafel der Genannten
 181. Goro — Shinju · Nachbar und Go-Spieler
-182. Aiko Serizawa — JSA/Shindenbutai · Raiden, gefallen, Name auf der Tafel
+182. Sayuri Serizawa — JSA/Shindenbutai · Raiden, gefallen, Name auf der Tafel
 183. Jiro Takamine — JSA/Shindenbutai · Veteran, gefallen in Akt 3
 184. Genji Arai — JSA/Shindenbutai · Senku, gefallen, Stiefel werden weiter geputzt
 185. Haru Ishida — JSA/Shindenbutai · Senku-Fahrer, 23
 186. Kenji Aoyama — JSA/Shindenbutai · junger Senku, 19
-187. Marta Brenner — Shinju · Siedlerin, Familie Brenner
+187. Greta Brenner — Shinju · Siedlerin, Familie Brenner
 188. Emre — Shinju · krankes Kind, Sanitätswagen statt Shohei
 189. Satoshi Endo — Shinju · Wartungstechniker, Verkäufer von Knappheit
 190. Viktor Orlov — Söldner · erschoss Shohei Iwata
@@ -202,17 +202,17 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 192. Nina — Nomads · Tochter von Lucia Ferrer und Bruno Salas, 11
 193. Alba — Nomads · Tochter von Carmen Ruiz, 10
 194. Sandro Vey — Nomads · gefeuerter Wartungstechniker, nicht an Bord
-195. Frau Alvarez — Nomads · Mutter von Zwillingen, Sektion C
+195. Frau Medina — Nomads · Mutter von Zwillingen, Sektion C
 196. Funmi Okafor — Nomads · Nadias Mutter, Cube und ungehörte Nachricht
-197. Pavel Orlov — gefallen · Anselm Vogt schoss zu schnell, Tochter Mila lebt
+197. Fjodor Lenkov — gefallen · Anselm Vogt schoss zu schnell, Tochter Mila lebt
 198. Die Juristin — Tunguska-Audit-Team · Auto-Player Band 3, Mission 4/5
-199. Jonas Reber — Tunguska-Audit-Team · Sicherheit, Auto-Player
+199. Florian Reber — Tunguska-Audit-Team · Sicherheit, Auto-Player
 200. Piotr Lan — Tunguska-Audit-Team · Techniker mit Scanner, Auto-Player
 201. S. Marek — Tunguska-Audit-Team · Scharfschütze, Warnschuss streifte Nadia
-202. Pater Anselm Riva — Kirche / Lizenzarchiv · Arzt und Beobachter
-203. Hauptmannin Vera Lindqvist — PanOceania · Garde-Ausbilderin
-204. Rui Braga — Lizenzmarkt · Händler
-205. Noor Haddad — Lizenzarchiv · Zeugin
+202. Pater Benedikt Riva — Kirche / Lizenzarchiv · Arzt und Beobachter
+203. Hauptmannin Hedda Lindqvist — PanOceania · Garde-Ausbilderin
+204. Álvaro Seixas — Lizenzmarkt · Händler
+205. Noor Nasser — Lizenzarchiv · Zeugin
 206. Dario Venn — Söldner · Schütze
 
 ## 1. Mara Voss
@@ -244,7 +244,7 @@ Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhäng
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Eine Stunde vor Ibarras Anruf hörte Mara eine Sprachnachricht von Selin Yilmaz ab — Tomas' nächste Dosis müsse pünktlich kommen, sonst kippe sein Wert. Mara antwortete nicht. Später löschte sie Ibarras kurze Nachricht „Warm heißt nicht leer“ vom Dienstgerät, behielt sie aber im Kopf: Er hatte vom Container gewusst, bevor der Sensor es offiziell tat.
 
-**Roman: Paper Flag:** Mara wird nicht gefragt, sie wird befohlen: Shinju, Kestrel Colonial Force, Oberstin Vivian Cross als neue Vorgesetzte vor Ort, Denis und Lina an ihrer Seite, Tomas und Selin als Fern-Faden aus Porto Azul, wo seine Dosis knapper wird. Beim ersten gemeinsamen Konvoi mit Kommandantin Akari Tanabes Shindenbutai gibt es einen Toten mit Namen auf beiden Seiten, und Mara spricht beide Namen aus — Reiko Amamiya notiert es als Schwäche, Rin Hoshino liest es als Stärke. Zwischen Cross, die sie benutzt, weil sie „mit schwierigen Leuten kann“, und Tanabe, die jeden Kompromiss als Verrat lesen könnte, wird ihre alte Frage neu: Was ist ein Name wert, wenn ein Staat dafür sterben soll? Am Ende geht Reikos Akte über sie nach oben, und Mara weiß nicht, ob sie auf der Namensliste der Anerkennung steht oder nur in der Gedenkliste.
+**Roman: Paper Flag:** Mara wird nicht gefragt, sie wird befohlen: Shinju, Kestrel Colonial Force, Oberstin Vivian Cross als neue Vorgesetzte vor Ort, Denis und Lina an ihrer Seite, Tomas und Selin als Fern-Faden aus Porto Azul, wo seine Dosis knapper wird. Beim ersten gemeinsamen Konvoi mit Kommandantin Akari Shimadas Shindenbutai gibt es einen Toten mit Namen auf beiden Seiten, und Mara spricht beide Namen aus — Reiko Amamiya notiert es als Schwäche, Rin Hoshino liest es als Stärke. Zwischen Cross, die sie benutzt, weil sie „mit schwierigen Leuten kann“, und Tanabe, die jeden Kompromiss als Verrat lesen könnte, wird ihre alte Frage neu: Was ist ein Name wert, wenn ein Staat dafür sterben soll? Am Ende geht Reikos Akte über sie nach oben, und Mara weiß nicht, ob sie auf der Namensliste der Anerkennung steht oder nur in der Gedenkliste.
 
 **Roman: Two Lieutenants:** Was nicht im Roman steht: Mara schrieb die vierzehn Namen der Liste in ihr Notizbuch, bevor sie an Bord ging, und ließ zwei Zeilen frei — eine für die fehlende 15. Person, eine für die Hand, die die Liste schickte. Als sie Elena Quintana in der Küche gegenüberstand, wusste sie nach einem Satz, wessen Zeile das war. Kontakte: Lucia Ferrer misstraut ihr als PanO-Offizierin und vertraut ihr als Frau, die Ninas Namen richtig ausspricht; Tobias Rehn verweigert ihr die Antwort, ob er den Abbruch befiehlt; Ruth Kaminski lehrt sie auf dem Beobachtungsdeck, dass eine Liste auch eine Gedenkliste sein kann, bevor jemand stirbt. Ibarra bleibt Ferne und Unterschrift, Claire Vasseur warnt zu spät, A-12 prüft die Liste als Datensatz.
 
@@ -252,7 +252,7 @@ Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhäng
 
 **Freizeit:** Echte Freizeit hat Mara selten; wenn, dann morgens zehn Minuten Meditation auf dem Balkon, Schwimmen im Hafenbecken vor Dienstbeginn und Tee bei Tomas. Sie trifft fast nie Kollegen privat — Denis nur, wenn Aisha kocht, Lina nie, um keine Nähe zu befehlen. Ihr Kreis sind Tomas, früher Selin und eine alte Schwimmgruppe aus dem Viertel, die sie kennt, ohne ihre Ränge zu kennen. Hobby ist das Wasser, nicht der Sport: Bahnen, Atem, kein Ziel. Kleidung: abgetragene Shorts, dunkles T-Shirt, nasse Haare offen statt Zopf; die Dienstmarke bleibt auch dann in der Tasche.
 
-**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Generalin Sofia Andrade → Oberst Helena Braga → Hauptmann Esteban Ibarra → **Mara Voss** (Mission 1 Fusilier Lieutenant, Mission 2–4 ORC Troop Lieutenant, Mission 5 Zivilistin ohne Befehl) → Denis Adeyemi → Lina Park (bis Mission 2). Band 5: Garde-Kommando → Hauptmannin Vera Lindqvist → **Mara Voss** (Swiss Guard Lieutenant im Roman) → Denis Adeyemi, daneben Pater Anselm Riva als Beobachter/Arzt. Spielkarte-Hinweis, Army-geprüft Stand 2026-12-29: ORC Troop Lieutenant 28 Punkte, 0 SWC, MULTI Rifle; Swiss Guard 56 Punkte, 0,5 SWC, MULTI Rifle, Tarnung — keine Lieutenant-Option in der Army, Listen-Lieutenant Band 5 ist Vera Lindqvist. Zivilistin (Band 4 Mission 5): keine Waffe, Gespräch statt Befehl, WIP 12. „Was kann ich jetzt tun?“ ORC: Stellung halten / Feuer auf sich ziehen / Denis und Lina decken — nicht: enge Tür, Kind tragen, Cube tragen, leise sein. Swiss Guard: Linie halten / Zeugen decken / Lizenz mit Namen fordern.
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Generalin Sofia Andrade → Oberst Helena Braga → Hauptmann Esteban Ibarra → **Mara Voss** (Mission 1 Fusilier Lieutenant, Mission 2–4 ORC Troop Lieutenant, Mission 5 Zivilistin ohne Befehl) → Denis Adeyemi → Lina Park (bis Mission 2). Band 5: Garde-Kommando → Hauptmannin Hedda Lindqvist → **Mara Voss** (Swiss Guard Lieutenant im Roman) → Denis Adeyemi, daneben Pater Benedikt Riva als Beobachter/Arzt. Spielkarte-Hinweis, Army-geprüft Stand 2026-12-29: ORC Troop Lieutenant 28 Punkte, 0 SWC, MULTI Rifle; Swiss Guard 56 Punkte, 0,5 SWC, MULTI Rifle, Tarnung — keine Lieutenant-Option in der Army, Listen-Lieutenant Band 5 ist Hedda Lindqvist. Zivilistin (Band 4 Mission 5): keine Waffe, Gespräch statt Befehl, WIP 12. „Was kann ich jetzt tun?“ ORC: Stellung halten / Feuer auf sich ziehen / Denis und Lina decken — nicht: enge Tür, Kind tragen, Cube tragen, leise sein. Swiss Guard: Linie halten / Zeugen decken / Lizenz mit Namen fordern.
 
 **Prompt-Profil:** Dunkler Zopf, müde kluge Augen, blau-weiße Rüstung, rote Akzente, Regenmantel.
 
@@ -325,7 +325,7 @@ Vorgesetzte: Ibarra, Braga, Andrade. Unterstellte: Denis, Lina. Einfluss/Abhäng
 
 **Hierarchie:** Oberst Helena Braga → Oberstin Vivian Cross (Band 2) → Mara Voss → **Denis Adeyemi** → Lina Park → Noah Bennett (fachlich) → keine weiteren Unterstellten
 
-Band 3: Oberst Helena Braga → Oberstin Vivian Cross (Band 2) → Mara Voss → **Denis Adeyemi** → Lina Park → Noah Bennett (fachlich) → keine weiteren Unterstellten. An Bord der *La Vuelta* (Band 3) ist Rafael „Nulo“ Ibáñez sein Gegenüber: Tunguska-Hacker, Schulden, Daten statt Papier.
+Band 3: Oberst Helena Braga → Oberstin Vivian Cross (Band 2) → Mara Voss → **Denis Adeyemi** → Lina Park → Noah Bennett (fachlich) → keine weiteren Unterstellten. An Bord der *La Vuelta* (Band 3) ist Joaquín „Nulo“ Ibáñez sein Gegenüber: Tunguska-Hacker, Schulden, Daten statt Papier.
 > Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz, sonst keine. Einfluss/Abhängigkeiten: ALEPH-Systeme, Schulden, Aisha und Kinder; Nulos Akte und Marios Papier-Quartierbuch, in dem er sein eigenes Notizbuch wiedererkennt.
 
 Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz, sonst keine. Einfluss/Abhängigkeiten: ALEPH-Systeme, Schulden, Aisha und Kinder.
@@ -334,13 +334,13 @@ Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz, sonst 
 
 **Roman: Paper Flag:** Denis kommt mit nach Shinju, Aisha und die drei Kinder bleiben in Porto Azul zurück; sein Papier-Notizbuch reist im Gepäck, schwerer als jede Waffe. Bei der Zeremonie zur Anerkennung findet er die Rechnung hinter dem Yu-Jing-Angebot, das über Mei-Lin Zhao an die Shindenbutai geht — Ehre mit Preisschild. Mit Noah Bennett, der fremde Nachrichten liest, gerät er über genau diese Grenze aneinander, und Reiko Amamiyas Informanten ohne Namen kennt er nur als Muster in Daten, die es offiziell nicht gibt. Aisha schickt weiter Dienstpläne über Lichtjahre; diesmal vergleicht er keine Temperaturen, sondern Gästelisten, und erschrickt wieder.
 
-**Roman: Two Lieutenants:** Was nicht im Roman steht: Denis verglich Marios Quartierbuch Seite für Seite mit seinem eigenen Notizbuch und fand dieselbe Handschrift der Schuld: Namen statt Nummern, Ränder voller Toter. Er sagte Mara nichts davon und Rafael „Nulo“ Ibáñez alles — fast. Kontakte: Nulo ist der erste Hacker, den Denis nicht besiegen will; Elena kocht wie Aisha und schickt ihn danach ans Telefon nach Hause; Ruth sagt zu seinem Papierbuch: „Papier lügt langsamer.“ Aisha und die Kinder bleiben der Preis jeder Entscheidung an Bord.
+**Roman: Two Lieutenants:** Was nicht im Roman steht: Denis verglich Marios Quartierbuch Seite für Seite mit seinem eigenen Notizbuch und fand dieselbe Handschrift der Schuld: Namen statt Nummern, Ränder voller Toter. Er sagte Mara nichts davon und Joaquín „Nulo“ Ibáñez alles — fast. Kontakte: Nulo ist der erste Hacker, den Denis nicht besiegen will; Elena kocht wie Aisha und schickt ihn danach ans Telefon nach Hause; Ruth sagt zu seinem Papierbuch: „Papier lügt langsamer.“ Aisha und die Kinder bleiben der Preis jeder Entscheidung an Bord.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
 **Freizeit:** Denis' Freizeit ist Familie: Kochen mit den drei Kindern, kaputte Geräte der Nachbarn reparieren, Fußball auf dem Hof, bei dem er Schiedsrichter spielt und immer verliert. Er trifft Kollegen nur zufällig; sein Kreis sind Aisha, Kinder, Nachbarn und alte Freunde von Varuna im Videocall. Hobby: aus Schrott Dinge bauen, die niemand braucht und alle lieben. Kleidung: weiches Hemd, kurze Hose, Schürze mit Flecken; der Helm mit Kinderzeichnung liegt zu Hause auf dem Regal, nicht auf dem Kopf.
 
-**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Braga → Ibarra → Mara Voss → **Denis Adeyemi** → Lina Park; ab Mission 5 führt Denis ein Team ohne Lieutenant, Mara ist Zivilistin neben ihm. Band 5: Vera Lindqvist → Mara Voss → **Denis Adeyemi**, June und Denis unter Garde-Schutz. Spielkarte-Hinweis, Army-geprüft Stand 2026-12-29: Fusilier Hacker 15 Punkte, 0,5 SWC, WIP 12, Papierbuch als Vorteil (+3), wo Namen zählen. „Was kann ich jetzt tun?“ Konsole/Liste/Aufzeichnung sichern / Zivilisten begleiten / in Band 4 Mission 5 führen statt hacken.
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Braga → Ibarra → Mara Voss → **Denis Adeyemi** → Lina Park; ab Mission 5 führt Denis ein Team ohne Lieutenant, Mara ist Zivilistin neben ihm. Band 5: Hedda Lindqvist → Mara Voss → **Denis Adeyemi**, June und Denis unter Garde-Schutz. Spielkarte-Hinweis, Army-geprüft Stand 2026-12-29: Fusilier Hacker 15 Punkte, 0,5 SWC, WIP 12, Papierbuch als Vorteil (+3), wo Namen zählen. „Was kann ich jetzt tun?“ Konsole/Liste/Aufzeichnung sichern / Zivilisten begleiten / in Band 4 Mission 5 führen statt hacken.
 
 **Prompt-Profil:** Dunkle Haut, kurzes graues Haar, Tech-Rüstung, Holo-Interface, Kinderzeichnung.
 
@@ -404,7 +404,7 @@ Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz, sonst 
 
 **Leben und Familie:** Freundin June zu Hause, Mutter Lehrerin, Vater Hafenarbeiter, stolz und ängstlich. Behütete Kindheit, Training als Flucht.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Lina wuchs behütet auf, Mutter Lehrerin, Vater Hafenarbeiter, und floh aus Langeweile ins Training, bis aus Flucht Ehrgeiz wurde. Sie meldete sich mit achtzehn, bestand die Fusilier-Ausbildung mit Bestnoten im Schießen und schlechtesten im Warten. Gut war, dass sie in der Ausbildung einen Kameraden aus einem umgestürzten Transporter zog, statt auf Befehl zu warten. Schlecht war, dass sie dafür einen Bericht fälschte und June monatelang belog, wie sicher ihr Dienst sei. Sie kam in Maras Team, nicht Rekrutin Sara Lindqvist, weil Lindqvist besonnener war. Mara brauchte jemanden, der zu mutig ist, um wegzusehen – und Lina wollte beweisen, dass sie dazugehört.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Lina wuchs behütet auf, Mutter Lehrerin, Vater Hafenarbeiter, und floh aus Langeweile ins Training, bis aus Flucht Ehrgeiz wurde. Sie meldete sich mit achtzehn, bestand die Fusilier-Ausbildung mit Bestnoten im Schießen und schlechtesten im Warten. Gut war, dass sie in der Ausbildung einen Kameraden aus einem umgestürzten Transporter zog, statt auf Befehl zu warten. Schlecht war, dass sie dafür einen Bericht fälschte und June monatelang belog, wie sicher ihr Dienst sei. Sie kam in Maras Team, nicht Rekrutin Ebba Nordin, weil Lindqvist besonnener war. Mara brauchte jemanden, der zu mutig ist, um wegzusehen – und Lina wollte beweisen, dass sie dazugehört.
 
 **Preis:** Beweis oder Leben.
 
@@ -419,7 +419,7 @@ Band 3: Oberstin Vivian Cross (Band 2) → Mara Voss → Denis Adeyemi → **Lin
 
 Vorgesetzte: Denis, Mara, Ibarra. Unterstellte: keine. Einfluss/Abhängigkeiten: June zu Hause, Angst und Beweisdruck.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: June Alvarez schickte Lina noch vor dem Einsatz ein Foto vom verregneten Bahnhof und fragte scherzend, ob im Hafen wieder „geheime Kisten“ stünden. Lina schrieb „Nur Regen und Langeweile“ zurück. Diese kleine Lüge trug sie den ganzen Roman über mit sich, schwerer als ihr Gewehr.
+**Roman: Open or Burn:** Was nicht im Roman steht: June Park schickte Lina noch vor dem Einsatz ein Foto vom verregneten Bahnhof und fragte scherzend, ob im Hafen wieder „geheime Kisten“ stünden. Lina schrieb „Nur Regen und Langeweile“ zurück. Diese kleine Lüge trug sie den ganzen Roman über mit sich, schwerer als ihr Gewehr.
 
 **Roman: Paper Flag:** Lina kommt mit nach Shinju, June bleibt zurück, und der Brief an Ithil hat eine Antwort bekommen, die sie nicht öffnen will — die Shasvastii sind nur noch Hintergrund, aber nicht erledigt. An ihrer Seite steht die Nokizaru-Aufklärerin Rin Hoshino, fast so jung, fast so mutig, mit einem Mythos im Kopf statt Junes Foto im Helm; neben ihr arbeitet Noah Bennett, der alle zurückbringt und fremde Nachrichten liest. Lina erkennt in Rin sich selbst aus Porto Azul und muss lernen, dass Dazugehören auf Shinju heißt, einen japanischen Namen auszusprechen, als wäre er der eigene — und dass June das von fern nicht versteht.
 
@@ -493,7 +493,7 @@ Maras Chef, 52, schläft wenig und weiß viel. Seine leisen Sätze klingen wie B
 
 **Leben und Familie:** Frau gestorben, Tochter auf Neoterra, Kontakt dünn. Psychologisches Gutachten: funktionsfähig, belastet, verweigert Therapie.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Esteban Ibarra stieg über zwanzig Jahre Dienst vom Leutnant zum Hauptmann auf, überlebte Einsätze, die andere Karrieren beendeten, und verlor dabei Frau, Schlaf und fast seine Tochter. Gut war, dass er einmal einen Rückzug befahl, der gegen die Vorschrift verstieß und vierzig Leute rettete. Schlecht war, dass er danach die Namen der Gefallenen aus dem offiziellen Bericht tilgen ließ und die wahre Liste nur in seiner Schublade führt. Er wurde Chef in Porto Azul, nicht Hauptmann Rafael Costa, weil Costa die Wahrheit gemeldet hätte. Oberst Braga brauchte einen Mann, der seine Leute schützt, indem er schweigt – und genau das ist Ibarras Preis.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Esteban Ibarra stieg über zwanzig Jahre Dienst vom Leutnant zum Hauptmann auf, überlebte Einsätze, die andere Karrieren beendeten, und verlor dabei Frau, Schlaf und fast seine Tochter. Gut war, dass er einmal einen Rückzug befahl, der gegen die Vorschrift verstieß und vierzig Leute rettete. Schlecht war, dass er danach die Namen der Gefallenen aus dem offiziellen Bericht tilgen ließ und die wahre Liste nur in seiner Schublade führt. Er wurde Chef in Porto Azul, nicht Hauptmann Xavier Serpa, weil Costa die Wahrheit gemeldet hätte. Oberst Braga brauchte einen Mann, der seine Leute schützt, indem er schweigt – und genau das ist Ibarras Preis.
 
 **Preis:** Wahrheit oder seine Leute.
 
@@ -503,17 +503,17 @@ Maras Chef, 52, schläft wenig und weiß viel. Seine leisen Sätze klingen wie B
 
 **Hierarchie:** Regierung (Amt) → Generalin Sofia Andrade → Oberst Helena Braga → **Hauptmann Esteban Ibarra** → Mara Voss (an Kestrel/Oberstin Vivian Cross abgeordnet, Band 2) → Denis Adeyemi → Lina Park
 
-Vorgesetzte: Braga, Andrade, Regierung. Unterstellte: Mara, Denis, Lina. Einfluss/Abhängigkeiten: Jorge Santos schuldet ihm einen Gefallen; seine Namensliste.
+Vorgesetzte: Braga, Andrade, Regierung. Unterstellte: Mara, Denis, Lina. Einfluss/Abhängigkeiten: Baltasar Coelho schuldet ihm einen Gefallen; seine Namensliste.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Oberst Helena Braga rief Ibarra an, bevor er Mara losschickte, und sagte nur: „Keine Namen im ersten Bericht, Esteban.“ Ibarra fragte nicht, woher sie es wusste. Gleichzeitig ließ er Jorge Santos eine Nachricht zukommen — der alte Gefallen werde fällig, falls am Kai jemand zu viele Fragen stelle.
+**Roman: Open or Burn:** Was nicht im Roman steht: Oberst Helena Braga rief Ibarra an, bevor er Mara losschickte, und sagte nur: „Keine Namen im ersten Bericht, Esteban.“ Ibarra fragte nicht, woher sie es wusste. Gleichzeitig ließ er Baltasar Coelho eine Nachricht zukommen — der alte Gefallen werde fällig, falls am Kai jemand zu viele Fragen stelle.
 
-**Roman: Paper Flag:** Ibarra bleibt in Porto Azul und ist trotzdem auf Shinju anwesend: als Unterschrift unter Dingen, die es offiziell nicht gibt, als Ferne, aus der Mara Schutz und keine Wahrheit bekommt. Vivian Cross führt sein Team vor Ort, Akari Tanabe führt die andere Seite, und Ibarra kennt beide nur aus Berichten, die er nicht schreiben darf. Als Reiko Amamiyas Akte über Mara nach oben geht, ist es Ibarra, der indirekt gewarnt wird — über Claire Vasseur, die zu spät warnt, und über eine Namensliste, auf der ein Name fehlt. Er legt sie in dieselbe Schublade wie die alte. Die Schublade wird nicht leerer.
+**Roman: Paper Flag:** Ibarra bleibt in Porto Azul und ist trotzdem auf Shinju anwesend: als Unterschrift unter Dingen, die es offiziell nicht gibt, als Ferne, aus der Mara Schutz und keine Wahrheit bekommt. Vivian Cross führt sein Team vor Ort, Akari Shimada führt die andere Seite, und Ibarra kennt beide nur aus Berichten, die er nicht schreiben darf. Als Reiko Amamiyas Akte über Mara nach oben geht, ist es Ibarra, der indirekt gewarnt wird — über Claire Vasseur, die zu spät warnt, und über eine Namensliste, auf der ein Name fehlt. Er legt sie in dieselbe Schublade wie die alte. Die Schublade wird nicht leerer.
 
 **Roman: Two Lieutenants:** Was nicht im Roman steht: Ibarra erhielt eine Kopie der Liste über einen Kanal, den es offiziell nicht gibt, und legte sie in dieselbe Schublade wie die alte Namensliste — ohne Mara zu warnen, weil Warnen ein Bericht wäre. Kontakte: Mara nur als Stimme und Unterschrift; Claire Vasseur als die Frau, die zu spät warnt; die vierzehn kennt er nur als Namen, die er nicht aussprechen darf.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
-**Freizeit:** Esteban Ibarra hat keine Freizeit, er hat Pausen: Spaziergänge ohne Ziel, Schach gegen einen alten Hafenmeister, ein Glas Wein, das er nicht austrinkt. Er trifft keine Untergebenen privat; sein Kreis ist klein und alt — zwei Veteranen, seine Tochter per Nachricht, Jorge Santos am Hafen. Hobby ist Ordnung: Bücher sortieren, Namen erinnern. Kleidung: dunkler Pullover, Hemd ohne Rangzeichen; die Uniform zieht er aus, die Haltung nicht.
+**Freizeit:** Esteban Ibarra hat keine Freizeit, er hat Pausen: Spaziergänge ohne Ziel, Schach gegen einen alten Hafenmeister, ein Glas Wein, das er nicht austrinkt. Er trifft keine Untergebenen privat; sein Kreis ist klein und alt — zwei Veteranen, seine Tochter per Nachricht, Baltasar Coelho am Hafen. Hobby ist Ordnung: Bücher sortieren, Namen erinnern. Kleidung: dunkler Pullover, Hemd ohne Rangzeichen; die Uniform zieht er aus, die Haltung nicht.
 
 **Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Andrade → Braga → **Hauptmann Esteban Ibarra** → Mara Voss → Denis Adeyemi; nach Maras Kündigung Denis unter ihm, Mara gar nicht mehr. Band 5: Ibarra-Audit als Auto-Player-Druck. Spielkarte-Hinweis: Auto-Player-Karte, keine Kampfwerte, keine Spielfigur in den Listen. „Was kann ich jetzt tun?“ (Auto-Player): Angebot machen / Befehl wiederholen / Akte verlangen / Alarm erhöhen, wenn kein Zeuge gesichert ist.
 
@@ -551,7 +551,7 @@ Vorgesetzte: Braga, Andrade, Regierung. Unterstellte: Mara, Denis, Lina. Einflus
 
 **Beziehungen:** Mara: Rettung gegen Autonomie. Carla: Nähe gegen Trotz.
 
-**Hierarchie:** Dr. Ines Rocha (Behandlung) → Selin Yilmaz / Carla Mendes → Mara Voss (Schwester) → **Tomas Voss** → frühere Werftlehrlinge → keine Unterstellten → —
+**Hierarchie:** Dr. Vanda Rocha (Behandlung) → Selin Yilmaz / Carla Mendes → Mara Voss (Schwester) → **Tomas Voss** → frühere Werftlehrlinge → keine Unterstellten → —
 
 Keine Befehlskette, Abhängigkeiten: Klinikleitung, Ärztin/Therapeutin und Schwester entscheiden mit über Medikamente und Silk. Unterstellte: keine mehr. Einfluss: Omar Selims Preise, eigene Schulden.
 
@@ -879,11 +879,11 @@ Ein Beamter am Hafen mit Schulden. Er ist kein schlechter Mensch, aber leicht un
 
 **Beziehungen:** Ana: Schulden gegen Schuld. Mara: Schutz auf Probe.
 
-**Hierarchie:** Lucia Prado → Jorge Santos, Hafenmeister → Zolldienst Porto Azul → **Rui Almeida** → Ana Almeida und Baby (Familie) → keine Unterstellten → —
+**Hierarchie:** Graciela Prado → Baltasar Coelho, Hafenmeister → Zolldienst Porto Azul → **Rui Almeida** → Ana Almeida und Baby (Familie) → keine Unterstellten → —
 
 Vorgesetzte: Zolldienst, Jorge, Bürgermeisterin. Unterstellte: keine. Einfluss/Abhängigkeiten: Schulden, Emil Kovac und Käufer über Messenger; Ana und Baby als Druckmittel.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Emil Kovac schrieb Rui über den Messenger, die Plombe müsse nur „einmal richtig sitzen“, dann sei alles vorbei. Rui fotografierte die Nachricht, löschte sie und fotografierte danach auch die Löschung — ein Beweis, der nichts bewies. Jorge Santos warnte ihn am Kai mit einem Satz über Wetter, der keiner war.
+**Roman: Open or Burn:** Was nicht im Roman steht: Emil Kovac schrieb Rui über den Messenger, die Plombe müsse nur „einmal richtig sitzen“, dann sei alles vorbei. Rui fotografierte die Nachricht, löschte sie und fotografierte danach auch die Löschung — ein Beweis, der nichts bewies. Baltasar Coelho warnte ihn am Kai mit einem Satz über Wetter, der keiner war.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
@@ -1068,7 +1068,7 @@ Vorgesetzte: keine offen; Zhou Wei und Familie wirken als Schatten. Unterstellte
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Zhou Wei schickte Mei-Lin Zhao einen Familienbrief, in dem zwischen Höflichkeiten ein Satz stand: „Verkaufe keinem, der weint.“ Mei-Lin verstand die Warnung vor Yara — und verkaufte ihr trotzdem den Weg. Omar Selim bot ihr parallel denselben Code an, teurer und schlechter.
 
-**Roman: Paper Flag:** Mei-Lin ist der Yu-Jing-Faden nach Shinju, ohne je dort gewesen zu sein: Das Angebot an die Shindenbutai, das wie Ehre aussieht und wie Kauf riecht, läuft über ihre Kanäle, und Denis findet die Rechnung dahinter. Zhou Wei schreibt wieder Familienbriefe, in denen Höflichkeit die Drohung trägt, und Akari Tanabe erfährt nie, wessen Handschrift hinter dem Angebot steckt — nur, dass es einen Preis hat. Mei-Lin verkauft beiden Seiten und gehört keiner; diesmal ist die Ware kein Code, sondern Anerkennung, und sie weiß, dass Mara den Unterschied kennt. Verkaufe keinem, der weint. Auf Shinju weint ein Staat.
+**Roman: Paper Flag:** Mei-Lin ist der Yu-Jing-Faden nach Shinju, ohne je dort gewesen zu sein: Das Angebot an die Shindenbutai, das wie Ehre aussieht und wie Kauf riecht, läuft über ihre Kanäle, und Denis findet die Rechnung dahinter. Zhou Wei schreibt wieder Familienbriefe, in denen Höflichkeit die Drohung trägt, und Akari Shimada erfährt nie, wessen Handschrift hinter dem Angebot steckt — nur, dass es einen Preis hat. Mei-Lin verkauft beiden Seiten und gehört keiner; diesmal ist die Ware kein Code, sondern Anerkennung, und sie weiß, dass Mara den Unterschied kennt. Verkaufe keinem, der weint. Auf Shinju weint ein Staat.
 
 **Zeitlinie:** Uprising-Generation auf der anderen Seite: Der Verlust Japans ist Dienstwunde und Akte, nicht Gründungsmythos. Erlebt/erinnert: Uprising als Verlust, Wotan als Tor und Akte, Gegenwart als Schatten über Shinju und Porto Azul. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
@@ -1100,7 +1100,7 @@ Sie und Mara waren ein Paar. Die Liebe reichte nicht, der Respekt ist geblieben.
 
 **Leben und Familie:** Arbeitet in der Klinik, nimmt Ana und das Baby auf, verlangt ein Gespräch statt Geld.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Selin studierte Medizin auf Acontecimento, arbeitete erst in der Notaufnahme von Porto Azul und blieb, als besser bezahlte Kollegen nach Neoterra gingen. Sie lernte die Viertel, die Sprachen der Hafenfamilien und die Namen hinter den Akten. Gutes tat sie, als sie Ana und ihr Baby in Zimmer drei aufnahm, ohne Geld oder Formular zu verlangen. Schlechtes tat sie früher: Um ihre Oberarztstelle zu sichern, unterschrieb sie eine Warteliste, die einen unversicherten Hafenarbeiter nach hinten schob, und schwieg dazu. Chefin Dr. Ines Rocha wählte sie statt des ehrgeizigeren Dr. Bruno Leal, weil Selin nachts kam, Fehler meldete und Patienten nicht als Fälle behandelte.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Selin studierte Medizin auf Acontecimento, arbeitete erst in der Notaufnahme von Porto Azul und blieb, als besser bezahlte Kollegen nach Neoterra gingen. Sie lernte die Viertel, die Sprachen der Hafenfamilien und die Namen hinter den Akten. Gutes tat sie, als sie Ana und ihr Baby in Zimmer drei aufnahm, ohne Geld oder Formular zu verlangen. Schlechtes tat sie früher: Um ihre Oberarztstelle zu sichern, unterschrieb sie eine Warteliste, die einen unversicherten Hafenarbeiter nach hinten schob, und schwieg dazu. Chefin Dr. Vanda Rocha wählte sie statt des ehrgeizigeren Dr. Bruno Leal, weil Selin nachts kam, Fehler meldete und Patienten nicht als Fälle behandelte.
 
 **Preis:** Alte Liebe oder neue Grenze.
 
@@ -1108,9 +1108,9 @@ Sie und Mara waren ein Paar. Die Liebe reichte nicht, der Respekt ist geblieben.
 
 **Beziehungen:** Mara: Respekt gegen alte Liebe. Ana: Schutz.
 
-**Hierarchie:** Lucia Prado → Dr. Ines Rocha, Klinikleitung → Klinik Porto Azul → **Selin Yilmaz** → Aisha Adeyemi (Station) → Ana Almeida (Patientin) → Zimmer drei
+**Hierarchie:** Graciela Prado → Dr. Vanda Rocha, Klinikleitung → Klinik Porto Azul → **Selin Yilmaz** → Aisha Adeyemi (Station) → Ana Almeida (Patientin) → Zimmer drei
 
-Vorgesetzte: Ines Rocha und Klinikleitung. Unterstellte: Station mit Aisha, Patienten in Fürsorge. Einfluss/Abhängigkeiten: Mara als alte Liebe, Wartelisten.
+Vorgesetzte: Vanda Rocha und Klinikleitung. Unterstellte: Station mit Aisha, Patienten in Fürsorge. Einfluss/Abhängigkeiten: Mara als alte Liebe, Wartelisten.
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Selin hörte Maras abgebrochene Sprachnachricht dreimal: nur Regen, ein Atemzug, dann nichts. Sie rief Aisha Adeyemi an und tauschte einen Nachtdienst, um in der Klinik zu sein, falls Mara jemanden brachte, der offiziell nicht existierte. Zimmer drei hielt sie frei, ohne es jemandem zu sagen.
 
@@ -1118,7 +1118,7 @@ Vorgesetzte: Ines Rocha und Klinikleitung. Unterstellte: Station mit Aisha, Pati
 
 **Freizeit:** Selin Yilmaz hat Freizeit und verteidigt sie: Schwimmen, Kochen für Freunde, Bücher, ein Balkon mit Pflanzen, die sie am Leben hält — anders als Beziehungen. Sie trifft Kollegen aus der Klinik und alte Freundinnen, Mara nur noch, wenn es um Tomas geht. Kreis: Freundinnen, Nachbarn, Ana und das Baby. Kleidung: weite Kleider, lockige Haare offen; der Klinikmantel bleibt an der Arbeit.
 
-**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Dr. Ines Rocha, Klinikleitung → **Selin Yilmaz** → Station (Aisha Adeyemi) → Patienten in Fürsorge; ihre Triage gilt in der Klinik, nicht Maras Rang. Band 5 Fernfaden. Spielkarte-Hinweis: Zivil-/Spezialisten-Karte Klinik, Triage und Versorgung als Auto-Player-/Zivilistenrolle, keine Waffe, nie Ziel, WIP nicht gesetzt. „Was kann ich jetzt tun?“ Triage entscheiden / Verwundete versorgen / Liste verweigern.
+**Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: Dr. Vanda Rocha, Klinikleitung → **Selin Yilmaz** → Station (Aisha Adeyemi) → Patienten in Fürsorge; ihre Triage gilt in der Klinik, nicht Maras Rang. Band 5 Fernfaden. Spielkarte-Hinweis: Zivil-/Spezialisten-Karte Klinik, Triage und Versorgung als Auto-Player-/Zivilistenrolle, keine Waffe, nie Ziel, WIP nicht gesetzt. „Was kann ich jetzt tun?“ Triage entscheiden / Verwundete versorgen / Liste verweigern.
 
 **Prompt-Profil:** Dunkle Locken, Klinikmantel, müde Wärme.
 
@@ -1146,7 +1146,7 @@ Denis’ Partnerin arbeitet im Nachtdienst. Sie ist klug und müde und fragt lie
 
 **Leben und Familie:** Denis' Frau, drei Kinder, Nachtdienst, Dienstplan auf dem Küchentisch zwischen Brotdose und Schulheft.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Aisha Adeyemi kam als Pflegehelferin in die Klinik, machte ihre Ausbildung im Nachtdienst und wurde Stationsschwester, während sie mit Denis drei Kinder großzog. Sie kennt jede Liste, jede fehlende Dosis und jeden Patienten, der nachts Angst bekommt. Gutes tat sie, als sie Dienstpläne tauschte, damit junge Mütter nicht kündigen mussten, und Medikamente für Unversicherte aus dem Reservebestand nahm. Schlechtes tat sie, als sie eine Fehlbuchung vertuschte, um ihre Stelle und Denis' Schulden nicht zu gefährden. Klinikleitung Dr. Ines Rocha behielt sie statt der jüngeren Schwester Fatima Noor, weil Aisha unter Druck ruhig blieb und nie einen Patienten allein ließ.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Aisha Adeyemi kam als Pflegehelferin in die Klinik, machte ihre Ausbildung im Nachtdienst und wurde Stationsschwester, während sie mit Denis drei Kinder großzog. Sie kennt jede Liste, jede fehlende Dosis und jeden Patienten, der nachts Angst bekommt. Gutes tat sie, als sie Dienstpläne tauschte, damit junge Mütter nicht kündigen mussten, und Medikamente für Unversicherte aus dem Reservebestand nahm. Schlechtes tat sie, als sie eine Fehlbuchung vertuschte, um ihre Stelle und Denis' Schulden nicht zu gefährden. Klinikleitung Dr. Vanda Rocha behielt sie statt der jüngeren Schwester Fatima Noor, weil Aisha unter Druck ruhig blieb und nie einen Patienten allein ließ.
 
 **Preis:** Familie oder Wissen.
 
@@ -1154,11 +1154,11 @@ Denis’ Partnerin arbeitet im Nachtdienst. Sie ist klug und müde und fragt lie
 
 **Beziehungen:** Denis: Nacht gegen Gewissen. Klinik: Listen und Leben.
 
-**Hierarchie:** Lucia Prado → Dr. Ines Rocha → Selin Yilmaz → **Aisha Adeyemi** → Pflege-Team Nachtdienst → Patienten → Denis Adeyemi (Familie)
+**Hierarchie:** Graciela Prado → Dr. Vanda Rocha → Selin Yilmaz → **Aisha Adeyemi** → Pflege-Team Nachtdienst → Patienten → Denis Adeyemi (Familie)
 
 Vorgesetzte: Selin, Ines, Klinikleitung. Unterstellte: Nachtdienst-Team, Patienten in Fürsorge. Einfluss/Abhängigkeiten: Denis' Dienst, Schulden, drei Kinder.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Dr. Ines Rocha ließ Aisha ein internes Memo zukommen: Kühlkette prüfen, keine Abweichungen melden, erst anrufen. Aisha rief nicht an. Sie schrieb Denis stattdessen die Temperatur auf den Dienstplan — und wurde so, ohne es zu wissen, Teil der Ermittlung.
+**Roman: Open or Burn:** Was nicht im Roman steht: Dr. Vanda Rocha ließ Aisha ein internes Memo zukommen: Kühlkette prüfen, keine Abweichungen melden, erst anrufen. Aisha rief nicht an. Sie schrieb Denis stattdessen die Temperatur auf den Dienstplan — und wurde so, ohne es zu wissen, Teil der Ermittlung.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
@@ -1178,13 +1178,13 @@ Vorgesetzte: Selin, Ines, Klinikleitung. Unterstellte: Nachtdienst-Team, Patient
 
 *Freizeit-Stimmungsbild: Aisha Adeyemi*
 
-## 19. June Alvarez
+## 19. June Park
 
 **Zivil · Linas Freundin**
 
 Sie wartet zu Hause und schickt Lina Herzen und Nachrichten. Vom Dienst kennt sie nur wenig.
 
-**Rufnamen:** June [1 1s 2 2g 3 3g 4 4a 5 5a]
+**Rufnamen:** June Park [1 1s 2 2g 3 3g 4 4a 5 5a]; June [1 1s 2 2g 3 3g 4 4a 5 5a]
 
 **Weiteres:** Wartet zu Hause, schickt Herzen und Nachrichten an eine Version von Lina, die es nicht gibt. (Einordnung: Zivil · Linas Freundin)
 
@@ -1198,31 +1198,31 @@ Sie wartet zu Hause und schickt Lina Herzen und Nachrichten. Vom Dienst kennt si
 
 **Beziehungen:** Lina: Beweis gegen Angst.
 
-**Hierarchie:** Lina Park (Distanz) → Familie Alvarez → Bäckerei (Arbeit) → **June Alvarez** → keine Unterstellten → — → —
+**Hierarchie:** Lina Park (Distanz) → Familie Park → Bäckerei (Arbeit) → **June Park** → keine Unterstellten → — → —
 
 Keine Befehlskette, Abhängigkeiten: Linas Dienst, Familie und Arbeit bestimmen ihr Warten. Unterstellte: keine. Einfluss: Nachrichten, Brief, Angst.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Petra Lind bat June Alvarez um ein Gespräch über „Angehörige von Einsatzkräften“. June lehnte ab und schickte Lina stattdessen das Bahnhofsbild. Erst viel später begriff sie, dass Petra schon damals wusste, dass Lina in jener Nacht am Container gewesen war.
+**Roman: Open or Burn:** Was nicht im Roman steht: Petra Lind bat June Park um ein Gespräch über „Angehörige von Einsatzkräften“. June lehnte ab und schickte Lina stattdessen das Bahnhofsbild. Erst viel später begriff sie, dass Petra schon damals wusste, dass Lina in jener Nacht am Container gewesen war.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
-**Freizeit:** June Alvarez lebt Freizeit für zwei: Sie geht mit Freundinnen aus, fotografiert die Stadt, schreibt Lina Nachrichten aus Cafés, damit Lina dabei ist, ohne da zu sein. Ihr Kreis sind Freundinnen und Lina aus der Ferne; Kollegen hat sie kaum, sie studiert. Hobby: Fotografie, besonders Regen auf Fenstern. Kleidung: warmer Pullover, Kamera um den Hals, Linas altes Armband.
+**Freizeit:** June Park lebt Freizeit für zwei: Sie geht mit Freundinnen aus, fotografiert die Stadt, schreibt Lina Nachrichten aus Cafés, damit Lina dabei ist, ohne da zu sein. Ihr Kreis sind Freundinnen und Lina aus der Ferne; Kollegen hat sie kaum, sie studiert. Hobby: Fotografie, besonders Regen auf Fenstern. Kleidung: warmer Pullover, Kamera um den Hals, Linas altes Armband.
 
 **Band 4 und Band 5 — Hierarchie und Spielkarte:** Band 4: keine Hierarchie; Familie, Bäckerei und Linas Dienst bestimmen ihr Warten, in Mission 5 bestimmt June, ob sie den Cube annimmt. Band 5: June als Angehörige in der Anhörung, Lizenz auf Lina Park, June unterschreibt als Adresse, nicht als Besitzerin. Spielkarte-Hinweis: Zivil-Karte, keine Kampfwerte, nie Ziel; am Tisch Familienkontakt, Cube-Übergabe und Anhörungs-Zeugin. Keine WIP-Probe gegen sie.
 
 **Prompt-Profil:** Warmer Pullover, Handy mit Nachrichten, Warten.
 
-![Referenzbild June Alvarez](../bilder/referenz/june.webp)
+![Referenzbild June Park](../bilder/referenz/june.webp)
 
-*Referenzbild: June Alvarez*
+*Referenzbild: June Park*
 
-![Stimmungsbild June Alvarez](../bilder/abschnitte/abschnitt-123.webp)
+![Stimmungsbild June Park](../bilder/abschnitte/abschnitt-123.webp)
 
 *Stimmungsbild aus Abschnitt 123*
 
-![Freizeit-Stimmungsbild June Alvarez](../bilder/freizeit/june-freizeit.webp)
+![Freizeit-Stimmungsbild June Park](../bilder/freizeit/june-freizeit.webp)
 
-*Freizeit-Stimmungsbild: June Alvarez*
+*Freizeit-Stimmungsbild: June Park*
 
 ## 20. Carla Mendes
 
@@ -1236,7 +1236,7 @@ Freundlich und hartnäckig. Sie lässt sich nicht wegschicken, auch wenn ihr Pat
 
 **Leben und Familie:** Tomas' Partnerin, kennt seine schlechten Tage und seine Ausreden.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Carla wurde Physiotherapeutin, weil ihr Vater nach einem Hafenunfall nie wieder richtig laufen lernte. Sie arbeitete in Rehakliniken, dann selbstständig bei Patienten zu Hause, darunter Tomas Voss, dessen zitternde linke Seite sie nicht als hoffnungslos abschrieb. Gutes tat sie, als sie Tomas trotz seiner Wut weiter behandelte und ihm kleine Siege statt Mitleid gab. Schlechtes tat sie, als sie Termine für zahlende Kunden vorzog und einen alten Seemann wochenlang vertröstete, bis er aufgab. Tomas ließ Carla statt Therapeut Henrik Dahl an sich heran, weil sie ihn nicht retten wollte wie Mara, sondern ihm seine Würde und seinen Trotz ließ.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Carla wurde Physiotherapeutin, weil ihr Vater nach einem Hafenunfall nie wieder richtig laufen lernte. Sie arbeitete in Rehakliniken, dann selbstständig bei Patienten zu Hause, darunter Tomas Voss, dessen zitternde linke Seite sie nicht als hoffnungslos abschrieb. Gutes tat sie, als sie Tomas trotz seiner Wut weiter behandelte und ihm kleine Siege statt Mitleid gab. Schlechtes tat sie, als sie Termine für zahlende Kunden vorzog und einen alten Seemann wochenlang vertröstete, bis er aufgab. Tomas ließ Carla statt Therapeut Torben Dahl an sich heran, weil sie ihn nicht retten wollte wie Mara, sondern ihm seine Würde und seinen Trotz ließ.
 
 **Preis:** Nähe oder sein Trotz.
 
@@ -1244,7 +1244,7 @@ Freundlich und hartnäckig. Sie lässt sich nicht wegschicken, auch wenn ihr Pat
 
 **Beziehungen:** Tomas: Nähe gegen Autonomie.
 
-**Hierarchie:** Dr. Ines Rocha → Klinik/Reha → Mara Voss (Schwester des Patienten) → **Carla Mendes** → Tomas Voss (Patient) → weitere Patienten → —
+**Hierarchie:** Dr. Vanda Rocha → Klinik/Reha → Mara Voss (Schwester des Patienten) → **Carla Mendes** → Tomas Voss (Patient) → weitere Patienten → —
 
 Vorgesetzte: keine festen, Klinik und Reha geben Rahmen. Unterstellte: Patienten in Therapie, voran Tomas. Einfluss/Abhängigkeiten: Tomas' Trotz, Maras Rettungswille.
 
@@ -1280,7 +1280,7 @@ Sie spricht für die Kranführer im Hafen. Sie hat ölige Hände, verschränkt d
 
 **Leben und Familie:** Nachtschicht, Kran sieben, Kollegen, die Namen haben und keine Nummern sind.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Marta Ilves begann als Hilfskraft am Hafen, lernte Kran sieben in Nachtschichten und wurde Kranführerin, weil sie bei Sturm, Regen und Funkchaos die ruhigste Hand hatte. Kollegen wählten sie als Sprecherin, wenn Überstunden, Sicherheit und Löhne verhandelt wurden, auch ohne offiziellen Titel. Gutes tat sie, als sie einen Lift stoppte und einen jungen Arbeiter vor einem fallenden Container rettete. Schlechtes tat sie, als sie einmal eine beschädigte Sicherung meldete, aber den Bericht ihres Freundes Paulo Serra unterschrieb, um beide nicht zu verlieren. Hafenmeister Jorge Santos nahm sie statt Vorarbeiter Oleg Petrov, weil die Leute Marta glaubten und ihr folgten.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Marta Ilves begann als Hilfskraft am Hafen, lernte Kran sieben in Nachtschichten und wurde Kranführerin, weil sie bei Sturm, Regen und Funkchaos die ruhigste Hand hatte. Kollegen wählten sie als Sprecherin, wenn Überstunden, Sicherheit und Löhne verhandelt wurden, auch ohne offiziellen Titel. Gutes tat sie, als sie einen Lift stoppte und einen jungen Arbeiter vor einem fallenden Container rettete. Schlechtes tat sie, als sie einmal eine beschädigte Sicherung meldete, aber den Bericht ihres Freundes Paulo Serra unterschrieb, um beide nicht zu verlieren. Hafenmeister Baltasar Coelho nahm sie statt Vorarbeiter Oleg Petrov, weil die Leute Marta glaubten und ihr folgten.
 
 **Preis:** Arbeit oder Würde der Leute.
 
@@ -1288,11 +1288,11 @@ Sie spricht für die Kranführer im Hafen. Sie hat ölige Hände, verschränkt d
 
 **Beziehungen:** Paulo: Hafenleute. Mara: Zeugen mit Namen.
 
-**Hierarchie:** Lucia Prado → Jorge Santos, Hafenmeister → Hafenleitung → **Marta Ilves** → Kranführer → Jonas Feld → Tomas Ribeiro
+**Hierarchie:** Graciela Prado → Baltasar Coelho, Hafenmeister → Hafenleitung → **Marta Ilves** → Kranführer → Jonas Feld → Vasco Ribeiro
 
 Vorgesetzte: Hafenleitung, Jorge, Bürgermeisterin. Unterstellte: keine formal, aber Kranführer und Arbeiter folgen ihrer Stimme. Einfluss: Zeugenliste, Sicherheit.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Jorge Santos gab Marta Ilves den mündlichen Befehl, Kran sieben in jener Nacht nicht zu bewegen, egal wer anrufe. Marta fragte, ob das ein Befehl oder eine Bitte sei. „Ein Gefallen“, sagte Jorge. Sie schrieb Jonas Felds Namen auf ihre Zeugenliste, noch bevor er Zeuge wurde.
+**Roman: Open or Burn:** Was nicht im Roman steht: Baltasar Coelho gab Marta Ilves den mündlichen Befehl, Kran sieben in jener Nacht nicht zu bewegen, egal wer anrufe. Marta fragte, ob das ein Befehl oder eine Bitte sei. „Ein Gefallen“, sagte Jorge. Sie schrieb Jonas Felds Namen auf ihre Zeugenliste, noch bevor er Zeuge wurde.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
@@ -1324,7 +1324,7 @@ Vorgesetzte: Hafenleitung, Jorge, Bürgermeisterin. Unterstellte: keine formal, 
 
 **Leben und Familie:** Thermoskanne, Ventile, Rohre, Angst vor jedem falschen Geräusch.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Paulo Serra, 38, lernte Elektriker, pflegte seine Mutter und übernahm die Wasseranlage des Hafens, die andere nur als Rohre und Ventile sahen. Er kannte jedes Geräusch der Pumpen und kam auch nachts, wenn ein Alarm falsch klang. Gutes tat er, als er bei einem Leck die Anlage langsam herunterfuhr und so Hafen und Klinik vor verseuchtem Wasser bewahrte. Schlechtes tat er, als er Ersatzteile ohne Genehmigung aus dem Lager nahm und den Bestand fälschte, weil der offizielle Weg Wochen gedauert hätte. Marta Ilves vertraute ihm statt Techniker Rui Costa, weil Paulo Menschen warnte, bevor er Maschinen rettete.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Paulo Serra, 38, lernte Elektriker, pflegte seine Mutter und übernahm die Wasseranlage des Hafens, die andere nur als Rohre und Ventile sahen. Er kannte jedes Geräusch der Pumpen und kam auch nachts, wenn ein Alarm falsch klang. Gutes tat er, als er bei einem Leck die Anlage langsam herunterfuhr und so Hafen und Klinik vor verseuchtem Wasser bewahrte. Schlechtes tat er, als er Ersatzteile ohne Genehmigung aus dem Lager nahm und den Bestand fälschte, weil der offizielle Weg Wochen gedauert hätte. Marta Ilves vertraute ihm statt Techniker Armando Sampedro, weil Paulo Menschen warnte, bevor er Maschinen rettete.
 
 **Preis:** Anlage retten oder Menschen gefährden.
 
@@ -1332,7 +1332,7 @@ Vorgesetzte: Hafenleitung, Jorge, Bürgermeisterin. Unterstellte: keine formal, 
 
 **Beziehungen:** Marta: Hafen. Lina: Ruhe in der Nacht.
 
-**Hierarchie:** Lucia Prado → Jorge Santos → Marta Ilves (Sprecherin) → **Paulo Serra** → Tomas Ribeiro → Wasseranlage-Team → Mutter (Fürsorge)
+**Hierarchie:** Graciela Prado → Baltasar Coelho → Marta Ilves (Sprecherin) → **Paulo Serra** → Vasco Ribeiro → Wasseranlage-Team → Mutter (Fürsorge)
 
 Vorgesetzte: Jorge und Hafenleitung, Marta als Sprecherin. Unterstellte: Tomas und Anlage-Team fachlich. Einfluss/Abhängigkeiten: Mutter, Pumpen, Klinikwasser.
 
@@ -1368,7 +1368,7 @@ Genau und respektvoll. Ihre Verbeugung sagt oft mehr als ihre Worte.
 
 **Leben und Familie:** Crew fern der Heimat, Technik als Sprache, Ehre als Haltung.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Aiko Tanabe kam mit einer JSA-Crew fern der Heimat nach Acontecimento, ausgebildet als Technikerin für Sensoren, Antriebe und Notfallsysteme. Sie arbeitete präzise, legte jedes Werkzeug an seinen Platz und lernte Portugiesisch, um Hafenleute nicht über Übersetzer zu behandeln. Gutes tat sie, als sie eine defekte Kühlleitung reparierte, bevor Medikamente in einem Container verdarben. Schlechtes tat sie, als sie einen Fehler ihrer Crew im Bericht abschwächte, um die Ehre ihres Vorgesetzten Kenji Sato zu schützen. Crewchefin Yuki Mori behielt Aiko statt des schnelleren Technikers Daichi Ren, weil Aiko Fehler fand, bevor sie töteten, und Zeugen respektvoll behandelte.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Aiko Tanabe kam mit einer JSA-Crew fern der Heimat nach Acontecimento, ausgebildet als Technikerin für Sensoren, Antriebe und Notfallsysteme. Sie arbeitete präzise, legte jedes Werkzeug an seinen Platz und lernte Portugiesisch, um Hafenleute nicht über Übersetzer zu behandeln. Gutes tat sie, als sie eine defekte Kühlleitung reparierte, bevor Medikamente in einem Container verdarben. Schlechtes tat sie, als sie einen Fehler ihrer Crew im Bericht abschwächte, um die Ehre ihres Vorgesetzten Kenji Sato zu schützen. Crewchefin Yuki Kondo behielt Aiko statt des schnelleren Technikers Daichi Ren, weil Aiko Fehler fand, bevor sie töteten, und Zeugen respektvoll behandelte.
 
 **Preis:** Pflicht oder Zeugnis.
 
@@ -1376,9 +1376,9 @@ Genau und respektvoll. Ihre Verbeugung sagt oft mehr als ihre Worte.
 
 **Beziehungen:** Hafenleute: Respekt. Mara: Zeugin.
 
-**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe (Shindenbutai, Band 2) → **Aiko Tanabe** → JSA-Crew → Hafenleute (Zusammenarbeit) → keine Unterstellten
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Shimada (Shindenbutai, Band 2) → **Aiko Tanabe** → JSA-Crew → Hafenleute (Zusammenarbeit) → keine Unterstellten
 
-Vorgesetzte: Crewchefin Yuki Mori und JSA-Kommando. Unterstellte: keine. Einfluss/Abhängigkeiten: Ehre der Crew, Respekt der Hafenleute.
+Vorgesetzte: Crewchefin Yuki Kondo und JSA-Kommando. Unterstellte: keine. Einfluss/Abhängigkeiten: Ehre der Crew, Respekt der Hafenleute.
 
 **Roman: Open or Burn:** Was nicht im Roman steht: Aiko meldete den Container in ihrem Crewbericht als „thermische Anomalie, vermutlich organisch“ und strich den Satz wieder. Claire Vasseur forderte den ungekürzten Bericht an. Aiko schickte ihn — mit einer Verbeugung als Begleittext, die mehr sagte als die Daten.
 
@@ -1420,7 +1420,7 @@ Ein ängstlicher Zeuge vom Hafen. Er redet eher, wenn man ihn beim Namen nennt s
 
 **Beziehungen:** Lina: Namen-Frage. Petra: Aussage.
 
-**Hierarchie:** Jorge Santos → Marta Ilves → Vorarbeiter → **Jonas Feld** → keine Unterstellten → — → —
+**Hierarchie:** Baltasar Coelho → Marta Ilves → Vorarbeiter → **Jonas Feld** → keine Unterstellten → — → —
 
 Vorgesetzte: Vorarbeiter, Marta, Jorge. Unterstellte: keine. Einfluss/Abhängigkeiten: Petra Lind und Lina schützen seine Aussage; Angst vor Käufern.
 
@@ -1444,19 +1444,19 @@ Vorgesetzte: Vorarbeiter, Marta, Jorge. Unterstellte: keine. Einfluss/Abhängigk
 
 *Freizeit-Stimmungsbild: Jonas Feld*
 
-## 25. Tomas Ribeiro
+## 25. Vasco Ribeiro
 
 **Hafen · Hafenarbeiter**
 
 Stolz und hilfsbereit. Er warnt andere, bevor er an sich selbst denkt.
 
-**Rufnamen:** Tomas Ribeiro [1]; Ribeiro [1]
+**Rufnamen:** Vasco Ribeiro [1]; Ribeiro [1]
 
 **Weiteres:** Tropfend und stolz, warnt andere, bevor er an sich denkt. (Einordnung: Hafen · Arbeiter)
 
 **Leben und Familie:** Regenkleidung, Hafen, Wasseranlage, Kollegen wie Familie.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Tomas Ribeiro arbeitete seit seiner Jugend am Hafen, in Regen, Öl und Nachtschichten, und wurde der Mann, den Kollegen riefen, wenn Wasser, Strom oder Container gefährlich wurden. Er kannte die Wasseranlage, die Kräne und die Abkürzungen, die kein Plan zeigte. Gutes tat er, als er tropfend durch den Regen lief, um andere vor einem Leck zu warnen, bevor er sich selbst in Sicherheit brachte. Schlechtes tat er, als er früher Warnschilder versetzte, damit seine Schicht schneller fertig wurde, und beinahe einen Unfall verursachte. Paulo Serra nahm ihn statt Arbeiter Ivan Horvat mit, weil Tomas warnte, zugab und niemanden zurückließ.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Vasco Ribeiro arbeitete seit seiner Jugend am Hafen, in Regen, Öl und Nachtschichten, und wurde der Mann, den Kollegen riefen, wenn Wasser, Strom oder Container gefährlich wurden. Er kannte die Wasseranlage, die Kräne und die Abkürzungen, die kein Plan zeigte. Gutes tat er, als er tropfend durch den Regen lief, um andere vor einem Leck zu warnen, bevor er sich selbst in Sicherheit brachte. Schlechtes tat er, als er früher Warnschilder versetzte, damit seine Schicht schneller fertig wurde, und beinahe einen Unfall verursachte. Paulo Serra nahm ihn statt Arbeiter Ivan Horvat mit, weil Vasco warnte, zugab und niemanden zurückließ.
 
 **Preis:** Warnung oder Sicherheit.
 
@@ -1464,29 +1464,29 @@ Stolz und hilfsbereit. Er warnt andere, bevor er an sich selbst denkt.
 
 **Beziehungen:** Paulo/Marta: Hafenleute.
 
-**Hierarchie:** Jorge Santos → Marta Ilves → Paulo Serra → **Tomas Ribeiro** → Hafenkollegen → keine Unterstellten → —
+**Hierarchie:** Baltasar Coelho → Marta Ilves → Paulo Serra → **Vasco Ribeiro** → Hafenkollegen → keine Unterstellten → —
 
 Vorgesetzte: Paulo, Marta, Jorge. Unterstellte: keine formal, Kollegen hören auf seine Warnung. Einfluss: Wasseranlage, Stolz, Zeugen.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Lucia Prado ließ Tomas Ribeiro über einen Mittelsmann ausrichten, der Hafen brauche Ruhe, keine Helden. Tomas antwortete öffentlich mit einer Warnung an seine Kollegen und privat mit einer Nachricht an Paulo Serra: „Wenn es brennt, zähl die Namen, nicht die Container.“
+**Roman: Open or Burn:** Was nicht im Roman steht: Graciela Prado ließ Vasco Ribeiro über einen Mittelsmann ausrichten, der Hafen brauche Ruhe, keine Helden. Vasco antwortete öffentlich mit einer Warnung an seine Kollegen und privat mit einer Nachricht an Paulo Serra: „Wenn es brennt, zähl die Namen, nicht die Container.“
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
-**Freizeit:** Tomas Ribeiro verbringt Freizeit mit Hafenfamilie: Grillen, Karten, Geschichten, bei denen er lauter wird als im Dienst. Er trifft dieselben Kollegen, sie sind sein Kreis; daneben Frau und Kinder, die seine nassen Stiefel kennen. Hobby: Angeln, wenn der Hafen ihn lässt. Kleidung: offenes Hemd, Shorts, Stiefel gegen Sandalen getauscht.
+**Freizeit:** Vasco Ribeiro verbringt Freizeit mit Hafenfamilie: Grillen, Karten, Geschichten, bei denen er lauter wird als im Dienst. Er trifft dieselben Kollegen, sie sind sein Kreis; daneben Frau und Kinder, die seine nassen Stiefel kennen. Hobby: Angeln, wenn der Hafen ihn lässt. Kleidung: offenes Hemd, Shorts, Stiefel gegen Sandalen getauscht.
 
 **Prompt-Profil:** Nasse Regenkleidung, Stolz, Warnung.
 
-![Referenzbild Tomas Ribeiro](../bilder/referenz/tomas-ribeiro.webp)
+![Referenzbild Vasco Ribeiro](../bilder/referenz/vasco-ribeiro.webp)
 
-*Referenzbild: Tomas Ribeiro*
+*Referenzbild: Vasco Ribeiro*
 
-![Stimmungsbild Tomas Ribeiro](../bilder/abschnitte/abschnitt-132.webp)
+![Stimmungsbild Vasco Ribeiro](../bilder/abschnitte/abschnitt-132.webp)
 
 *Stimmungsbild aus Abschnitt 132*
 
-![Freizeit-Stimmungsbild Tomas Ribeiro](../bilder/freizeit/tomas-ribeiro-freizeit.webp)
+![Freizeit-Stimmungsbild Vasco Ribeiro](../bilder/freizeit/vasco-ribeiro-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Tomas Ribeiro*
+*Freizeit-Stimmungsbild: Vasco Ribeiro*
 
 ## 26. Emil Kovac
 
@@ -1596,7 +1596,7 @@ Sie hat scharfe Augen und immer ein Notizbuch dabei. Sie schreibt Namen auf, dam
 
 **Beziehungen:** Mara/Denis: Papier gegen System.
 
-**Hierarchie:** Redaktion/Presse → Lucia Prado (Druck) → Mara Voss (Quelle) → **Petra Lind** → Jonas Feld (Zeuge) → Rafael Couto (Zeuge) → Zeugenliste
+**Hierarchie:** Redaktion/Presse → Graciela Prado (Druck) → Mara Voss (Quelle) → **Petra Lind** → Jonas Feld (Zeuge) → Rafael Couto (Zeuge) → Zeugenliste
 
 Vorgesetzte: keine festen; Redaktion und Bürgermeisterin üben Druck aus. Unterstellte: keine, Zeugen stehen unter ihrem Schutz. Einfluss: Papier gegen ALEPH-System.
 
@@ -1640,7 +1640,7 @@ Ruhig und praktisch. Er ist da, wenn jemand eine Tür öffnen oder schließen mu
 
 **Beziehungen:** Claire/Mara: Wege durch den Regen.
 
-**Hierarchie:** Jorge Santos (Hafen) → Marta Ilves → Dr. Samir Haddad (Klinik) → **Daniel Osei** → Claire Vasseur (Weg) → Mara Voss (Weg) → keine Unterstellten
+**Hierarchie:** Baltasar Coelho (Hafen) → Marta Ilves → Dr. Samir Haddad (Klinik) → **Daniel Osei** → Claire Vasseur (Weg) → Mara Voss (Weg) → keine Unterstellten
 
 Vorgesetzte: Hafen- und Klinikleute je nach Nacht. Unterstellte: keine. Einfluss/Abhängigkeiten: Türen, Regenwege, Geld für Durchlass.
 
@@ -1684,7 +1684,7 @@ Er trägt keine Uniform, hat es nie eilig und behält Namen im Gedächtnis.
 
 **Beziehungen:** Claire/Petra: Zeuge gegen Akte.
 
-**Hierarchie:** Frühere Hafenprüfung → Jorge Santos → Claire Vasseur / Petra Lind → **Rafael Couto, der Wartende** → keine Unterstellten → Familie (Schutz) → —
+**Hierarchie:** Frühere Hafenprüfung → Baltasar Coelho → Claire Vasseur / Petra Lind → **Rafael Couto, der Wartende** → keine Unterstellten → Familie (Schutz) → —
 
 Keine Befehlskette mehr, Abhängigkeiten: frühere Prüfung, Hafenmeister, O-12 und Presse als Zeugnisrahmen. Unterstellte: keine. Einfluss: Pension, Schuld, Familie.
 
@@ -1730,9 +1730,9 @@ Keine Befehlskette mehr, Abhängigkeiten: frühere Prüfung, Hafenmeister, O-12 
 
 **Hierarchie:** Regierung (Amt) → Generalin Sofia Andrade → PanOceania-Oberkommando → **Oberst Helena Braga** → Hauptmann Esteban Ibarra → Mara Voss → Denis Adeyemi
 
-Vorgesetzte: Andrade und Regierung. Unterstellte: Ibarra, Mara, Denis. Einfluss/Abhängigkeiten: Lucia Prado in ihrer Stadt, ALEPH-Audit, Ibarras Liste.
+Vorgesetzte: Andrade und Regierung. Unterstellte: Ibarra, Mara, Denis. Einfluss/Abhängigkeiten: Graciela Prado in ihrer Stadt, ALEPH-Audit, Ibarras Liste.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Generalin Sofia Andrade ließ Braga wissen, Acontecimento dürfe „kein zweites Paradiso der Schlagzeilen“ werden. Braga rief daraufhin Ibarra an und verlangte keine Namen. Lucia Prado wiederum bat Braga schriftlich, ihre Stadt nicht zum Schlachtfeld der Berichte zu machen.
+**Roman: Open or Burn:** Was nicht im Roman steht: Generalin Sofia Andrade ließ Braga wissen, Acontecimento dürfe „kein zweites Paradiso der Schlagzeilen“ werden. Braga rief daraufhin Ibarra an und verlangte keine Namen. Graciela Prado wiederum bat Braga schriftlich, ihre Stadt nicht zum Schlachtfeld der Berichte zu machen.
 
 **Zeitlinie:** Generation vor dem Uprising: Paradiso-Krieg und Flamestrike als erlebte Dienst- und Nachrichtenzeit, Uprising als späterer Riss. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
@@ -1906,7 +1906,7 @@ Diplomatie als Waffe, Recht als Druckmittel, Lächeln als Verfahren.
 
 Vorgesetzte: O-12-Rat und Mitgliedermächte. Unterstellte: Claire und O-12-Beobachter. Einfluss/Abhängigkeiten: ALEPH, Sanktionen, Zivilisten.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Amara Diallo schrieb Claire den Befehl „Beobachtung, keine Rettung“ und Lucia Prado eine höfliche Versicherung, O-12 respektiere Porto Azul. Rafael Coutos unabgeschickter Brief lag in ihrer Akte, bevor er ihn je schickte — jemand hatte ihn kopiert.
+**Roman: Open or Burn:** Was nicht im Roman steht: Amara Diallo schrieb Claire den Befehl „Beobachtung, keine Rettung“ und Graciela Prado eine höfliche Versicherung, O-12 respektiere Porto Azul. Rafael Coutos unabgeschickter Brief lag in ihrer Akte, bevor er ihn je schickte — jemand hatte ihn kopiert.
 
 **Zeitlinie:** Paradiso-Krieg, Wotan und Uprising als erlebte Nachrichtenzeit, aus der Arbeit über den Blöcken. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Ordnung über den Blöcken, von Paradiso bis Sandtrap; sie kreuzt unsere Figuren als Beobachterin, Audit und Akte, nie als handelnde Kanon-Figur.
 
@@ -1946,7 +1946,7 @@ Vorgesetzte: O-12-Rat und Mitgliedermächte. Unterstellte: Claire und O-12-Beoba
 
 Vorgesetzte: Haqqislam-Institutionen und Markt. Unterstellte: Haddad, Helfer, Kliniken. Einfluss/Abhängigkeiten: Omar Selims Preise, Wartelisten, Bruder.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Yasmin al-Rashid forderte Haddads Bilanz und Ines Rochas Warteliste in derselben Nacht an. Omar Selim bot ihr Silk zu einem Preis an, der eine Klinik retten und eine andere schließen würde. Sie kaufte die Hälfte und trug den Rest als Schuld in ihr eigenes Buch ein.
+**Roman: Open or Burn:** Was nicht im Roman steht: Yasmin al-Rashid forderte Haddads Bilanz und Vanda Rochas Warteliste in derselben Nacht an. Omar Selim bot ihr Silk zu einem Preis an, der eine Klinik retten und eine andere schließen würde. Sie kaufte die Hälfte und trug den Rest als Schuld in ihr eigenes Buch ein.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Silk und Klinik sind ihre Zeitlinie: Verwundete des Paradiso-Kriegs, Resurrection als Rechnung, in Porto Azul als Schmuggel, Schuld und Behandlung.
 
@@ -2037,7 +2037,7 @@ Vorgesetzte: keine über ihr, Crew und Schulden binden sie. Unterstellte: Crew, 
 
 **Roman: Two Lieutenants:** Was nicht im Roman steht: Solana wusste von Marios Liste, bevor Elena sie abschickte, und schwieg, weil ein Kapitän, der alles weiß, alles verantworten muss. Als Mara an Bord kam, gab Solana ihr eine Kabine mit Blick auf die Messe statt auf die Sterne: „Damit Sie sehen, wen Sie lesen.“ Kontakte: Pablo ist Neffe und Unterstellter, Stolz und Falle; Mario ist der Quartiermeister, den sie deckt und verflucht; Elena ist die Macht ohne Rang, die Solana nie befiehlt und immer hört.
 
-**Gegenseite Band 3 „The Fifteenth“:** Solana ist Kapitänin der *La Vuelta* und Pablos Tante; auf ihrem Schiff gibt es keinen Gerichtssaal. Sie meldet das Audit-Team an — Juristin, Jonas Reber, Piotr Lan, Marek — und hält das Schiff als Zuhause gegen jede Liste, die es zum Beweisstück machen will.
+**Gegenseite Band 3 „The Fifteenth“:** Solana ist Kapitänin der *La Vuelta* und Pablos Tante; auf ihrem Schiff gibt es keinen Gerichtssaal. Sie meldet das Audit-Team an — Juristin, Florian Reber, Piotr Lan, Marek — und hält das Schiff als Zuhause gegen jede Liste, die es zum Beweisstück machen will.
 
 **Zeitlinie:** Generation nach Wotan: B4ckd00r und Treason kennt sie aus Schiffsakten und Warnungen der Älteren, Sandtrap ist Gegenwart. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
@@ -2057,7 +2057,7 @@ Vorgesetzte: keine über ihr, Crew und Schulden binden sie. Unterstellte: Crew, 
 
 *Freizeit-Stimmungsbild: Solana Reyes, Nomaden-Kapitänin*
 
-## 39. Lucia Prado
+## 39. Graciela Prado
 
 **Porto Azul · Bürgermeisterin**
 
@@ -2065,7 +2065,7 @@ Will Hafen und Klinik ruhig halten, Wahl in einem Jahr, Angst vor Presse und Pan
 
 **Leben und Familie:** Familie im Viertel, Vater Hafenarbeiter, Aufstieg durch Versprechen.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Lucia Prado wuchs als Tochter eines Hafenarbeiters in Porto Azul auf und stieg durch Versprechen auf, die sie anfangs selbst glaubte: Hafen, Klinik und Viertel sollten nicht nur Zahlen in fremden Tabellen sein. Als Bürgermeisterin hält sie PanOceania, Presse und Schulden zugleich auf Abstand, während die Wahl in einem Jahr näher rückt. Das Gute: Sie schützt die Klinik vor Schließung und kennt die Namen hinter jeder Warteliste. Das Schlechte: Sie vertagt Wahrheiten, wenn Schlagzeilen ihre Wiederwahl gefährden. Keine bloße Kollegin für Mara Voss: Lucia verteidigt dieselbe Stadt, aber gegen Maras Befehlskette, nicht mit ihr.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Graciela Prado wuchs als Tochter eines Hafenarbeiters in Porto Azul auf und stieg durch Versprechen auf, die sie anfangs selbst glaubte: Hafen, Klinik und Viertel sollten nicht nur Zahlen in fremden Tabellen sein. Als Bürgermeisterin hält sie PanOceania, Presse und Schulden zugleich auf Abstand, während die Wahl in einem Jahr näher rückt. Das Gute: Sie schützt die Klinik vor Schließung und kennt die Namen hinter jeder Warteliste. Das Schlechte: Sie vertagt Wahrheiten, wenn Schlagzeilen ihre Wiederwahl gefährden. Keine bloße Kollegin für Mara Voss: Graciela verteidigt dieselbe Stadt, aber gegen Maras Befehlskette, nicht mit ihr.
 
 **Preis:** Wiederwahl oder Wahrheit.
 
@@ -2073,31 +2073,31 @@ Will Hafen und Klinik ruhig halten, Wahl in einem Jahr, Angst vor Presse und Pan
 
 **Beziehungen:** Petra: Presse. Braga: Militär in ihrer Stadt.
 
-**Hierarchie:** Wähler von Porto Azul → Stadtrat → PanOceania (Druck) → **Lucia Prado** → Jorge Santos → Dr. Ines Rocha → Hafen und Klinik
+**Hierarchie:** Wähler von Porto Azul → Stadtrat → PanOceania (Druck) → **Graciela Prado** → Baltasar Coelho → Dr. Vanda Rocha → Hafen und Klinik
 
 Vorgesetzte: Wähler und Stadtrat, PanO als Druck. Unterstellte: Jorge, städtische Klinik unter Ines, Verwaltung. Einfluss/Abhängigkeiten: Petra Linds Presse, Wahl in einem Jahr.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Lucia Prado bat Petra Lind um einen Tag Aufschub für jede Schlagzeile und Braga um keine Soldaten in ihrer Stadt. Jorge Santos meldete ihr, der Hafen sei ruhig. Alle drei logen höflich, und Lucia wusste es von jedem.
+**Roman: Open or Burn:** Was nicht im Roman steht: Graciela Prado bat Petra Lind um einen Tag Aufschub für jede Schlagzeile und Braga um keine Soldaten in ihrer Stadt. Baltasar Coelho meldete ihr, der Hafen sei ruhig. Alle drei logen höflich, und Graciela wusste es von jedem.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
-**Freizeit:** Lucia Prado hat Freizeit als Wahlkampf ohne Plakate: Marktbesuche, Feste im Viertel, Kochen für Familie, bei dem sie über Politik schweigen muss und es nicht schafft. Sie trifft Bürger, Kollegen, Presse — alle sind Publikum. Echte Freundinnen kennt sie aus der Schulzeit, selten gesehen. Hobby: Tanzen auf Straßenfesten, kurz, bevor Kameras kommen. Kleidung: farbige Kleider, privat wie öffentlich; nur zu Hause trägt sie ein altes T-Shirt ihres Vaters.
+**Freizeit:** Graciela Prado hat Freizeit als Wahlkampf ohne Plakate: Marktbesuche, Feste im Viertel, Kochen für Familie, bei dem sie über Politik schweigen muss und es nicht schafft. Sie trifft Bürger, Kollegen, Presse — alle sind Publikum. Echte Freundinnen kennt sie aus der Schulzeit, selten gesehen. Hobby: Tanzen auf Straßenfesten, kurz, bevor Kameras kommen. Kleidung: farbige Kleider, privat wie öffentlich; nur zu Hause trägt sie ein altes T-Shirt ihres Vaters.
 
 **Prompt-Profil:** Bürgermeisterin tropische Stadt, Wahlkampf, Regen.
 
-![Referenzbild Lucia Prado](../bilder/referenz/lucia-prado.webp)
+![Referenzbild Graciela Prado](../bilder/referenz/graciela-prado.webp)
 
-*Referenzbild: Lucia Prado*
+*Referenzbild: Graciela Prado*
 
-![Stimmungsbild Lucia Prado](../bilder/stimmung/lucia-prado-stimmung.webp)
+![Stimmungsbild Graciela Prado](../bilder/stimmung/graciela-prado-stimmung.webp)
 
 *Stimmungsbild*
 
-![Freizeit-Stimmungsbild Lucia Prado](../bilder/freizeit/lucia-prado-freizeit.webp)
+![Freizeit-Stimmungsbild Graciela Prado](../bilder/freizeit/graciela-prado-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Lucia Prado*
+*Freizeit-Stimmungsbild: Graciela Prado*
 
-## 40. Jorge Santos
+## 40. Baltasar Coelho
 
 **Porto Azul · Hafenmeister**
 
@@ -2109,7 +2109,7 @@ Er kennt jeden Container und jeden Preis im Hafen und schuldet Ibarra einen Gefa
 
 **Leben und Familie:** 40 Jahre Hafen, Frau krank, Sohn weg, Kräne wie schlafende Tiere.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Jorge Santos arbeitet seit vierzig Jahren im Hafen von Porto Azul, kennt jeden Container, jeden Preis und jeden Kran wie ein schlafendes Tier. Seine Frau ist krank, sein Sohn fort, und ein Gefallen gegenüber Hauptmann Ibarra hängt über ihm wie eine unbezahlte Rechnung. Das Gute: Er lässt Rettungsfrachter vorziehen, warnt Arbeiter vor Kontrollen und führt sein Hafenbuch noch auf Papier, damit Namen nicht verschwinden. Das Schlechte: Er schweigt über falsche Ladungen, wenn Schweigen den Hafen laufen lässt. Kein bloßer Kollege für Rui Almeida: Jorge ist Vorgesetzter, Mitwisser und der Mann, der Ruis Schuld zuerst gesehen hat.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Baltasar Coelho arbeitet seit vierzig Jahren im Hafen von Porto Azul, kennt jeden Container, jeden Preis und jeden Kran wie ein schlafendes Tier. Seine Frau ist krank, sein Sohn fort, und ein Gefallen gegenüber Hauptmann Ibarra hängt über ihm wie eine unbezahlte Rechnung. Das Gute: Er lässt Rettungsfrachter vorziehen, warnt Arbeiter vor Kontrollen und führt sein Hafenbuch noch auf Papier, damit Namen nicht verschwinden. Das Schlechte: Er schweigt über falsche Ladungen, wenn Schweigen den Hafen laufen lässt. Kein bloßer Kollege für Rui Almeida: Baltasar ist Vorgesetzter, Mitwisser und der Mann, der Ruis Schuld zuerst gesehen hat.
 
 **Preis:** Hafen laufen lassen oder Namen nennen.
 
@@ -2117,31 +2117,31 @@ Er kennt jeden Container und jeden Preis im Hafen und schuldet Ibarra einen Gefa
 
 **Beziehungen:** Ibarra: Gefallen. Rui: Zoll und Schuld.
 
-**Hierarchie:** Lucia Prado → Stadt Porto Azul → Hafenleitung → **Jorge Santos** → Marta Ilves → Paulo Serra → Rui Almeida
+**Hierarchie:** Graciela Prado → Stadt Porto Azul → Hafenleitung → **Baltasar Coelho** → Marta Ilves → Paulo Serra → Rui Almeida
 
 Vorgesetzte: Bürgermeisterin und Stadt. Unterstellte: Marta, Paulo, Rui und Hafenleute. Einfluss/Abhängigkeiten: Ibarras Gefallen, kranke Frau, falsche Ladungen.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Ibarra erinnerte Jorge Santos an den alten Gefallen, Marta Ilves bekam den Befehl zu Kran sieben, und Rui Almeida die Wetterwarnung. Jorge schrieb alle drei Gespräche in sein Papier-Hafenbuch — Namen, Zeiten, keine Container-Nummern.
+**Roman: Open or Burn:** Was nicht im Roman steht: Ibarra erinnerte Baltasar Coelho an den alten Gefallen, Marta Ilves bekam den Befehl zu Kran sieben, und Rui Almeida die Wetterwarnung. Baltasar schrieb alle drei Gespräche in sein Papier-Hafenbuch — Namen, Zeiten, keine Container-Nummern.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
-**Freizeit:** Jorge Santos verbringt Freizeit im Hafen, auch ohne Dienst: Kräne beobachten, Karten mit alten Arbeitern, Frau im Krankenhaus besuchen, Sohn Nachrichten schreiben, die unbeantwortet bleiben. Sein Kreis sind Hafenleute; Kollegen sind Familie. Hobby: Schiffsmodelle und Hafenbuch aus Papier. Kleidung: Hemd und Weste wie im Dienst, nur ohne Abzeichen; der Hafen lässt ihn nicht los.
+**Freizeit:** Baltasar Coelho verbringt Freizeit im Hafen, auch ohne Dienst: Kräne beobachten, Karten mit alten Arbeitern, Frau im Krankenhaus besuchen, Sohn Nachrichten schreiben, die unbeantwortet bleiben. Sein Kreis sind Hafenleute; Kollegen sind Familie. Hobby: Schiffsmodelle und Hafenbuch aus Papier. Kleidung: Hemd und Weste wie im Dienst, nur ohne Abzeichen; der Hafen lässt ihn nicht los.
 
 **Prompt-Profil:** Hafenmeister Uniform, Container, Regen.
 
-![Referenzbild Jorge Santos](../bilder/referenz/jorge-santos.webp)
+![Referenzbild Baltasar Coelho](../bilder/referenz/baltasar-coelho.webp)
 
-*Referenzbild: Jorge Santos*
+*Referenzbild: Baltasar Coelho*
 
-![Stimmungsbild Jorge Santos](../bilder/stimmung/jorge-santos-stimmung.webp)
+![Stimmungsbild Baltasar Coelho](../bilder/stimmung/baltasar-coelho-stimmung.webp)
 
 *Stimmungsbild*
 
-![Freizeit-Stimmungsbild Jorge Santos](../bilder/freizeit/jorge-santos-freizeit.webp)
+![Freizeit-Stimmungsbild Baltasar Coelho](../bilder/freizeit/baltasar-coelho-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Jorge Santos*
+*Freizeit-Stimmungsbild: Baltasar Coelho*
 
-## 41. Dr. Ines Rocha
+## 41. Dr. Vanda Rocha
 
 **Porto Azul · Klinikleitung**
 
@@ -2149,7 +2149,7 @@ Medikamente, Silk, Wartelisten. Tomas ist Akte und Mensch zugleich.
 
 **Leben und Familie:** Ärztin, Mutter, Nachtschichten, Entscheidungen über Dosen.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Dr. Ines Rocha wurde Ärztin, um zu helfen, und Klinikleitung, weil sonst jemand ohne Nachtschichten über Dosen entschieden hätte. Als Mutter kennt sie Wartelisten von beiden Seiten; Tomas Voss ist für sie Akte und Mensch zugleich, kein Fall unter vielen. Das Gute: Sie schreibt Namen statt Nummern, verteidigt Medikamente für Mittellose und sagt Familien die Wahrheit, auch wenn sie wehtut. Das Schlechte: Sie rationiert Silk, verschiebt Behandlungen und trägt Entscheidungen, die gerechte Listen ungerecht machen. Keine bloße Kollegin für Mara: Ines entscheidet über Tomas' Behandlung und damit über Maras Familie, nicht nur über einen Patienten.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Dr. Vanda Rocha wurde Ärztin, um zu helfen, und Klinikleitung, weil sonst jemand ohne Nachtschichten über Dosen entschieden hätte. Als Mutter kennt sie Wartelisten von beiden Seiten; Tomas Voss ist für sie Akte und Mensch zugleich, kein Fall unter vielen. Das Gute: Sie schreibt Namen statt Nummern, verteidigt Medikamente für Mittellose und sagt Familien die Wahrheit, auch wenn sie wehtut. Das Schlechte: Sie rationiert Silk, verschiebt Behandlungen und trägt Entscheidungen, die gerechte Listen ungerecht machen. Keine bloße Kollegin für Mara: Vanda entscheidet über Tomas' Behandlung und damit über Maras Familie, nicht nur über einen Patienten.
 
 **Preis:** Gerechtigkeit der Liste oder Leben vor ihr.
 
@@ -2157,29 +2157,29 @@ Medikamente, Silk, Wartelisten. Tomas ist Akte und Mensch zugleich.
 
 **Beziehungen:** Tomas/Mara: Behandlung. Haddad: Klinik ohne Namen.
 
-**Hierarchie:** Lucia Prado → Stadt/Kliniknetz → Dr. Yasmin al-Rashid (Silk) → **Dr. Ines Rocha** → Selin Yilmaz → Aisha Adeyemi → Tomas Voss (Patient)
+**Hierarchie:** Graciela Prado → Stadt/Kliniknetz → Dr. Yasmin al-Rashid (Silk) → **Dr. Vanda Rocha** → Selin Yilmaz → Aisha Adeyemi → Tomas Voss (Patient)
 
 Vorgesetzte: Stadt und Klinikrahmen, Yasmin über Silk. Unterstellte: Selin, Aisha, Klinikteam; Patienten in Fürsorge. Einfluss: Wartelisten, Haddads Klinik ohne Namen.
 
-**Roman: Open or Burn:** Was nicht im Roman steht: Ines Rocha sah Tomas Voss' Akte und Haddads Silk-Anfrage am selben Morgen und verstand den Zusammenhang, den niemand aussprach. Aisha Adeyemi bekam das Kühlketten-Memo von ihr. Yasmin al-Rashid verlangte ihre Warteliste; Ines schickte sie ohne die Namen derer, die nicht zahlen konnten.
+**Roman: Open or Burn:** Was nicht im Roman steht: Vanda Rocha sah Tomas Voss' Akte und Haddads Silk-Anfrage am selben Morgen und verstand den Zusammenhang, den niemand aussprach. Aisha Adeyemi bekam das Kühlketten-Memo von ihr. Yasmin al-Rashid verlangte ihre Warteliste; Vanda schickte sie ohne die Namen derer, die nicht zahlen konnten.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Porto Azul auf Acontecimento, Gegenwart nach Uprising und Paradiso-Offensiven, vor Band 2. Cube, Silk und Klinik bestimmen, wer stirbt und wer eine Rechnung bekommt.
 
-**Freizeit:** Ines Rocha hat Freizeit als Mutter und Ärztin im Wechsel: Kochen, Garten, Bücher, Anrufe bei Wartelisten-Patienten, die sie nicht machen dürfte. Sie trifft Kolleginnen und Freundinnen, die keine Dosen zählen. Hobby: Garten und alte Filme. Kleidung: zu Hause weite Bluse, Haare offen; der Kittel hängt an der Klinik, die Verantwortung nimmt sie mit.
+**Freizeit:** Vanda Rocha hat Freizeit als Mutter und Ärztin im Wechsel: Kochen, Garten, Bücher, Anrufe bei Wartelisten-Patienten, die sie nicht machen dürfte. Sie trifft Kolleginnen und Freundinnen, die keine Dosen zählen. Hobby: Garten und alte Filme. Kleidung: zu Hause weite Bluse, Haare offen; der Kittel hängt an der Klinik, die Verantwortung nimmt sie mit.
 
 **Prompt-Profil:** Ärztin 50, Klinikleitung, müde Menschlichkeit.
 
-![Referenzbild Dr. Ines Rocha](../bilder/referenz/ines-rocha.webp)
+![Referenzbild Dr. Vanda Rocha](../bilder/referenz/vanda-rocha.webp)
 
-*Referenzbild: Dr. Ines Rocha*
+*Referenzbild: Dr. Vanda Rocha*
 
-![Stimmungsbild Dr. Ines Rocha](../bilder/stimmung/ines-rocha-stimmung.webp)
+![Stimmungsbild Dr. Vanda Rocha](../bilder/stimmung/vanda-rocha-stimmung.webp)
 
 *Stimmungsbild*
 
-![Freizeit-Stimmungsbild Dr. Ines Rocha](../bilder/freizeit/ines-rocha-freizeit.webp)
+![Freizeit-Stimmungsbild Dr. Vanda Rocha](../bilder/freizeit/vanda-rocha-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Dr. Ines Rocha*
+*Freizeit-Stimmungsbild: Dr. Vanda Rocha*
 
 ## 42. Fiona MacAllister, Ariadna-Verbindung
 
@@ -2392,19 +2392,19 @@ Vorgesetzte: ALEPH und Verwaltung der Human Sphere. Unterstellte: keine Menschen
 
 *Freizeit-Stimmungsbild: ALEPH-Auditinstanz A-12*
 
-## 47. Akari Tanabe
+## 47. Akari Shimada
 
 **JSA/Shindenbutai · Kommandantin**
 
 47 Jahre, führt eine japanische Kampfgruppe auf Shinju. Sie glaubt an den Kaiser, aber nicht an jeden, der in seinem Namen spricht.
 
-**Rufnamen:** Akari Tanabe [2 2g]; Tanabe [2 2g 3]; Akari [2 2g]
+**Rufnamen:** Akari Shimada [2 2g]; Shimada [2 2g 3]; Akari [2 2g]
 
 **Weiteres:** 47, Kommandantin der Shindenbutai auf Shinju. Glaubt an den Kaiser und zweifelt an den Leuten, die in seinem Namen sprechen. Ruhig, bis Ruhe wie Verachtung wirkt. (Einordnung: JSA/Shindenbutai · Kommandantin)
 
 **Leben und Familie:** Keine eigene Familie mehr, die sie so nennen würde: Eltern tot, ein Bruder in Yu Jing, der nicht schreibt. Ihr Zuhause ist ein Dienstzimmer mit Kalligrafie an der Wand und einem Stuhl zu viel.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Akari Tanabe diente im Uprising als Offizierin, hielt eine Stellung, die sie hätte aufgeben müssen, und wurde dafür befördert statt bestraft. Gut war, dass sie Verwundete beider Seiten bergen ließ, auch Yu-Jing-Soldaten, deren Namen sie sich merken ließ. Schlecht war, dass sie später eine Liste unterschrieb, auf der ein Name fehlte — ein Toter, der nicht zählen sollte, damit die Zahlen stimmten. Sie bekam das Kommando über die Shindenbutai, nicht ihr Kollege, der damals den Rückzug befahl und heute lebt und sie nicht mehr grüßt. Der Generalstab brauchte jemanden, der eine Stellung hält und eine Flagge trägt, ohne beides zu verwechseln. Tanabe weiß bis heute nicht, ob sie das kann.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Akari Shimada diente im Uprising als Offizierin, hielt eine Stellung, die sie hätte aufgeben müssen, und wurde dafür befördert statt bestraft. Gut war, dass sie Verwundete beider Seiten bergen ließ, auch Yu-Jing-Soldaten, deren Namen sie sich merken ließ. Schlecht war, dass sie später eine Liste unterschrieb, auf der ein Name fehlte — ein Toter, der nicht zählen sollte, damit die Zahlen stimmten. Sie bekam das Kommando über die Shindenbutai, nicht ihr Kollege, der damals den Rückzug befahl und heute lebt und sie nicht mehr grüßt. Der Generalstab brauchte jemanden, der eine Stellung hält und eine Flagge trägt, ohne beides zu verwechseln. Shimada weiß bis heute nicht, ob sie das kann.
 
 **Preis:** Der Kaiser oder die Menschen, die in seinem Namen sterben.
 
@@ -2412,13 +2412,13 @@ Vorgesetzte: ALEPH und Verwaltung der Human Sphere. Unterstellte: keine Menschen
 
 **Beziehungen:** Mara Voss: Anspruch gegen Anspruch, Respekt ohne Freundschaft. Reiko Amamiya: Pflicht gegen Verdacht. Daichi Mori: Vertrauen, das sie nie ausspricht.
 
-**Hierarchie:** Kaiser des Greater Independent Japan → Kaiserhof → JSA-Generalstab → **Akari Tanabe** → Daichi Mori / Yuna Kisaragi / Rin Hoshino → Senku, Raiden, Nokizaru → Shohei Iwata / Siedler von Shinju
+**Hierarchie:** Kaiser des Greater Independent Japan → Kaiserhof → JSA-Generalstab → **Akari Shimada** → Daichi Mori / Yuna Kisaragi / Rin Hoshino → Senku, Raiden, Nokizaru → Shohei Iwata / Siedler von Shinju
 
 Vorgesetzte: Kaiserhof und JSA-Generalstab; Kenjiro Sato und die Hatamoto-Wache stehen daneben, Reiko Amamiya beobachtet von der Seite. Unterstellte: Daichi, Yuna, Rin, Hana Fujiwara und die Shindenbutai. Einfluss/Abhängigkeiten: Anerkennung als Waffe, der Uprising als Gründungsmythos und Wunde.
 
-**Roman: Paper Flag:** Tanabe empfängt Mara Voss auf Shinju nicht als Verbündete, sondern als Frage: ob PanOceania die Shindenbutai als Staat ernst nimmt oder nur als Problem verwaltet. Beim ersten gemeinsamen Konvoi stirbt je ein Mensch auf beiden Seiten, und dass Mara beide Namen ausspricht, trägt Tanabe ihr nach und rechnet es ihr an — beides. Das Yu-Jing-Angebot, das über Mei-Lin Zhaos Kanäle kommt, liest sie als Kauf, Vivian Cross' Höflichkeit als Verfahren, Claires Warnung als zu spät. In der Sandtrap-Falle trägt ihre zweite Sicht den Akt: Sie muss wählen, ob die Namensliste der Anerkennung wichtiger ist als die Menschen, die darauf fehlen. Reiko notiert auch das.
+**Roman: Paper Flag:** Shimada empfängt Mara Voss auf Shinju nicht als Verbündete, sondern als Frage: ob PanOceania die Shindenbutai als Staat ernst nimmt oder nur als Problem verwaltet. Beim ersten gemeinsamen Konvoi stirbt je ein Mensch auf beiden Seiten, und dass Mara beide Namen ausspricht, trägt Shimada ihr nach und rechnet es ihr an — beides. Das Yu-Jing-Angebot, das über Mei-Lin Zhaos Kanäle kommt, liest sie als Kauf, Vivian Cross' Höflichkeit als Verfahren, Claires Warnung als zu spät. In der Sandtrap-Falle trägt ihre zweite Sicht den Akt: Sie muss wählen, ob die Namensliste der Anerkennung wichtiger ist als die Menschen, die darauf fehlen. Reiko notiert auch das.
 
-**Gegenseite Band 2 „No Return Address“:** Tanabe ist das Zentrum, um das Rin Hoshino kreist. Sie schreibt im Voraus für jeden ihrer Leute das Blatt mit seinem Namen, auch für sich; die fehlerhaften verbrennt sie. Am Ende gelingt ihr ein vollkommenes Blatt: Rins. Sie verbrennt es — ob Schutz, Urteil oder Freigabe, bleibt Rins unbeantwortete Frage. Im Anerkennungsprotokoll steht Tanabe; Yuna, Rin, Akiko, Reiko und alle Toten fehlen darin.
+**Gegenseite Band 2 „No Return Address“:** Shimada ist das Zentrum, um das Rin Hoshino kreist. Sie schreibt im Voraus für jeden ihrer Leute das Blatt mit seinem Namen, auch für sich; die fehlerhaften verbrennt sie. Am Ende gelingt ihr ein vollkommenes Blatt: Rins. Sie verbrennt es — ob Schutz, Urteil oder Freigabe, bleibt Rins unbeantwortete Frage. Im Anerkennungsprotokoll steht Shimada; Yuna, Rin, Akiko, Reiko und alle Toten fehlen darin.
 
 **Zeitlinie:** Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
@@ -2426,17 +2426,17 @@ Vorgesetzte: Kaiserhof und JSA-Generalstab; Kenjiro Sato und die Hatamoto-Wache 
 
 **Prompt-Profil:** Streng gebundenes schwarzes Haar mit grauen Strähnen, dunkle JSA-Offiziersuniform mit Shindenbutai-Blitz, Kalligrafiepinsel, Wüstenlicht.
 
-![Referenzbild Akari Tanabe](../bilder/referenz/akari-tanabe.webp)
+![Referenzbild Akari Shimada](../bilder/referenz/akari-shimada.webp)
 
-*Referenzbild: Akari Tanabe*
+*Referenzbild: Akari Shimada*
 
-![Stimmungsbild Akari Tanabe](../bilder/stimmung/akari-tanabe.webp)
+![Stimmungsbild Akari Shimada](../bilder/stimmung/akari-shimada.webp)
 
-*Stimmungsbild: Akari Tanabe*
+*Stimmungsbild: Akari Shimada*
 
-![Freizeit-Stimmungsbild Akari Tanabe](../bilder/freizeit/akari-tanabe-freizeit.webp)
+![Freizeit-Stimmungsbild Akari Shimada](../bilder/freizeit/akari-shimada-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Akari Tanabe*
+*Freizeit-Stimmungsbild: Akari Shimada*
 
 ## 48. Daichi Mori
 
@@ -2456,9 +2456,9 @@ Vorgesetzte: Kaiserhof und JSA-Generalstab; Kenjiro Sato und die Hatamoto-Wache 
 
 **Andenken:** Eine leere Rationsdose, die er als Maß für sein Beet benutzt.
 
-**Beziehungen:** Akari Tanabe: Gehorsam ohne Worte. Shohei Iwata: Nachbar, Reservist, Streit um Wasser. Seine Kinder: der Grund für alles, per Video.
+**Beziehungen:** Akari Shimada: Gehorsam ohne Worte. Shohei Iwata: Nachbar, Reservist, Streit um Wasser. Seine Kinder: der Grund für alles, per Video.
 
-**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → **Daichi Mori** → Senku-Trupp → Shohei Iwata (angegliederter Reservist) → seine Familie / Siedler
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Shimada → **Daichi Mori** → Senku-Trupp → Shohei Iwata (angegliederter Reservist) → seine Familie / Siedler
 
 Vorgesetzte: Tanabe. Unterstellte: sein Senku-Trupp, Shohei als Reservist. Einfluss/Abhängigkeiten: Familie auf Shinju, Wasser, die Frage, ob seine Kinder Staatsbürger oder Flüchtlinge werden.
 
@@ -2502,15 +2502,15 @@ Vorgesetzte: Tanabe. Unterstellte: sein Senku-Trupp, Shohei als Reservist. Einfl
 
 **Andenken:** Das Namensschild ihrer Kameradin, in der Innentasche, nie an der Uniform.
 
-**Beziehungen:** Akari Tanabe: Schuld gegen Gehorsam. Rin Hoshino: Warnung, die wie Bewunderung aussieht. Mara Voss: Zwei Frauen, die Namen aussprechen.
+**Beziehungen:** Akari Shimada: Schuld gegen Gehorsam. Rin Hoshino: Warnung, die wie Bewunderung aussieht. Mara Voss: Zwei Frauen, die Namen aussprechen.
 
-**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → **Yuna Kisaragi** → junge Raiden → Rin Hoshino (fachlich anvertraut) → niemand, noch
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Shimada → **Yuna Kisaragi** → junge Raiden → Rin Hoshino (fachlich anvertraut) → niemand, noch
 
 Vorgesetzte: Tanabe. Unterstellte: junge Raiden, indirekt Rin. Einfluss/Abhängigkeiten: Trauma, Alkohol, der Mythos, den die Jungen in ihr sehen.
 
 **Roman: Paper Flag:** Yuna trifft Mara im Veteranenlager, wo alte Narben als Pflicht verkauft werden und Reiko Amamiya einen Verräter erfindet, den Yuna fast glaubt, weil Glauben leichter ist als Erinnern. Lina Park sieht in ihr, was aus Mut werden kann; Rin Hoshino sieht eine Heldin und übersieht den Menschen, bis Yuna sie trägt statt umgekehrt. In der Sandtrap-Falle läuft Yuna wieder — oder nicht —, und Hana Fujiwara entscheidet über ihre Wunde nach Wunde, nicht nach Dienstgrad. Das ist mehr Gnade, als Yuna sich selbst gibt.
 
-**Gegenseite Band 2 „No Return Address“:** Yuna lief einmal nicht, als Aiko Serizawa lief und starb. Im Veteranenlager sagt sie das öffentlich und dazu, dass sie trinkt und darüber lügt. Anerkennung braucht sie nicht vom Kaiserhof, sondern von den Namen auf der Liste — im Anerkennungsprotokoll fehlt ausgerechnet ihr Name.
+**Gegenseite Band 2 „No Return Address“:** Yuna lief einmal nicht, als Sayuri Serizawa lief und starb. Im Veteranenlager sagt sie das öffentlich und dazu, dass sie trinkt und darüber lügt. Anerkennung braucht sie nicht vom Kaiserhof, sondern von den Namen auf der Liste — im Anerkennungsprotokoll fehlt ausgerechnet ihr Name.
 
 **Zeitlinie:** Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
@@ -2550,7 +2550,7 @@ Vorgesetzte: Tanabe. Unterstellte: junge Raiden, indirekt Rin. Einfluss/Abhängi
 
 **Beziehungen:** Daichi Mori: Vorgesetzter und Zaunnachbar. Sein Bruder: Verkauf gegen Bleiben. Die Siedler: Wasser gegen Dank, der nicht immer kommt.
 
-**Hierarchie:** JSA-Generalstab → Akari Tanabe → Daichi Mori → **Shohei Iwata** → seine Familie → sein Feld → Siedler von Shinju (Wasser)
+**Hierarchie:** JSA-Generalstab → Akari Shimada → Daichi Mori → **Shohei Iwata** → seine Familie → sein Feld → Siedler von Shinju (Wasser)
 
 Vorgesetzte: Mori, über ihm Tanabe. Unterstellte: keine Soldaten, nur Familie und Feld. Einfluss/Abhängigkeiten: Wasserrechte, Siedler, der Bruder, der verkaufte.
 
@@ -2594,9 +2594,9 @@ Vorgesetzte: Mori, über ihm Tanabe. Unterstellte: keine Soldaten, nur Familie u
 
 **Andenken:** Eine handgezeichnete Karte von Shinju, auf der sie Namen einträgt statt Höhenlinien.
 
-**Beziehungen:** Lina Park: Zwei Junge, zwei Flaggen, ein Zeltgespräch. Yuna Kisaragi: Heldin, dann Mensch. Akari Tanabe: Vorbild aus der Ferne.
+**Beziehungen:** Lina Park: Zwei Junge, zwei Flaggen, ein Zeltgespräch. Yuna Kisaragi: Heldin, dann Mensch. Akari Shimada: Vorbild aus der Ferne.
 
-**Hierarchie:** JSA-Generalstab → Akari Tanabe → Yuna Kisaragi → **Rin Hoshino** → Lina Park (Gegenüber, PanO) → niemand, noch → —
+**Hierarchie:** JSA-Generalstab → Akari Shimada → Yuna Kisaragi → **Rin Hoshino** → Lina Park (Gegenüber, PanO) → niemand, noch → —
 
 Vorgesetzte: Tanabe und Yuna. Unterstellte: niemand, noch. Einfluss/Abhängigkeiten: Mythos im Kopf, die Freundin, die nicht schreibt, erste Tote mit Namen.
 
@@ -2640,9 +2640,9 @@ Vorgesetzte: Tanabe und Yuna. Unterstellte: niemand, noch. Einfluss/Abhängigkei
 
 **Andenken:** Eine Teeschale mit Sprung, die er keinem Gast gibt.
 
-**Beziehungen:** Akari Tanabe: Dienst ohne Worte. Claire Vasseur: Er sah ihr Zögern, sie weiß es. Sein Bruder: Briefe ohne Inhalt.
+**Beziehungen:** Akari Shimada: Dienst ohne Worte. Claire Vasseur: Er sah ihr Zögern, sie weiß es. Sein Bruder: Briefe ohne Inhalt.
 
-**Hierarchie:** Kaiser des Greater Independent Japan → Kaiserhof → Hatamoto-Kommando → **Kenjiro Sato** → die Wache → Akari Tanabe (geschützt, nicht unterstellt) → Zeremonie-Gäste
+**Hierarchie:** Kaiser des Greater Independent Japan → Kaiserhof → Hatamoto-Kommando → **Kenjiro Sato** → die Wache → Akari Shimada (geschützt, nicht unterstellt) → Zeremonie-Gäste
 
 Vorgesetzte: Kaiserhof und Hatamoto-Kommando, neben Tanabe statt unter ihr. Unterstellte: die Wache. Einfluss/Abhängigkeiten: Zeremonie, Gästeliste, alles, was er sieht und nicht sagt.
 
@@ -2686,9 +2686,9 @@ Vorgesetzte: Kaiserhof und Hatamoto-Kommando, neben Tanabe statt unter ihr. Unte
 
 **Andenken:** Eine Partitur mit Bleistiftanmerkungen, in der kein Verräter vorkommt.
 
-**Beziehungen:** Akari Tanabe: Beobachtung gegen Kommando. Mara Voss: Eine Akte, die nach oben geht. Shohei Iwata: Verdacht, weil er Wasser teilt.
+**Beziehungen:** Akari Shimada: Beobachtung gegen Kommando. Mara Voss: Eine Akte, die nach oben geht. Shohei Iwata: Verdacht, weil er Wasser teilt.
 
-**Hierarchie:** Kaiserhof (Schatten) → JSA-Generalstab → Kempeitai-Zentrale → **Reiko Amamiya** → Informanten ohne Namen → Akari Tanabe (beobachtet, nicht unterstellt) → Mara Voss (Akte, Band 3)
+**Hierarchie:** Kaiserhof (Schatten) → JSA-Generalstab → Kempeitai-Zentrale → **Reiko Amamiya** → Informanten ohne Namen → Akari Shimada (beobachtet, nicht unterstellt) → Mara Voss (Akte, Band 3)
 
 Vorgesetzte: Kempeitai-Zentrale; neben Tanabe, nicht unter ihr. Unterstellte: Informanten ohne Namen. Einfluss/Abhängigkeiten: Verrat-Mechanik, Akten, die Brücke zu Band 3.
 
@@ -2732,9 +2732,9 @@ Vorgesetzte: Kempeitai-Zentrale; neben Tanabe, nicht unter ihr. Unterstellte: In
 
 **Andenken:** Ein Kräuterbündel vom Lazarettdach, das sie jedem Verwundeten zeigt, bevor sie schneidet.
 
-**Beziehungen:** Akari Tanabe: Tee, den beide Dienstbesprechung nennen. Yuna Kisaragi: Wunde statt Rang. Dr. Samir Haddad: Nur ein Name in Maras Erzählungen — und ein Schatten.
+**Beziehungen:** Akari Shimada: Tee, den beide Dienstbesprechung nennen. Yuna Kisaragi: Wunde statt Rang. Dr. Samir Haddad: Nur ein Name in Maras Erzählungen — und ein Schatten.
 
-**Hierarchie:** JSA-Generalstab → Akari Tanabe → Tokusetsu Butai → **Dr. Hana Fujiwara** → Sanitäter → Verwundete beider Seiten → Siedler von Shinju
+**Hierarchie:** JSA-Generalstab → Akari Shimada → Tokusetsu Butai → **Dr. Hana Fujiwara** → Sanitäter → Verwundete beider Seiten → Siedler von Shinju
 
 Vorgesetzte: Tanabe. Unterstellte: Sanitäter. Einfluss/Abhängigkeiten: Silk-Knappheit wie in Band 1, Triage, Siedler ohne Listenplatz.
 
@@ -2778,7 +2778,7 @@ Vorgesetzte: Tanabe. Unterstellte: Sanitäter. Einfluss/Abhängigkeiten: Silk-Kn
 
 **Andenken:** Ein Segelkompass, der auf See stimmt und an Land lügt.
 
-**Beziehungen:** Mara Voss: Vertrauen als Werkzeug. Akari Tanabe: Anspruch gegen Verfahren. Noah Bennett: Ihr Auge in der Wüste.
+**Beziehungen:** Mara Voss: Vertrauen als Werkzeug. Akari Shimada: Anspruch gegen Verfahren. Noah Bennett: Ihr Auge in der Wüste.
 
 **Hierarchie:** PanOceania-Oberkommando → Generalin Sofia Andrade → Kestrel-Kommando → **Vivian Cross** → Mara Voss → Denis Adeyemi / Lina Park / Noah Bennett → Fusilier-Team
 
@@ -3432,7 +3432,7 @@ der Brustplatte, warmes fluchendes Grinsen, Werkstatt der *La Vuelta*.
 
 *Freizeit-Stimmungsbild (Ausschnitt-Variante): Carmen Ruiz*
 
-## 64. Rafael „Nulo“ Ibáñez
+## 64. Joaquín „Nulo“ Ibáñez
 
 **Nomads/Tunguska · Hacker**
 
@@ -3440,27 +3440,27 @@ der Brustplatte, warmes fluchendes Grinsen, Werkstatt der *La Vuelta*.
 Boden. Sieht alles, sagt nichts. „Nulo“ nennen ihn die anderen, weil er in
 keiner Akte vollständig steht — was bei Tunguska kein Zufall ist.
 
-**Rufnamen:** Rafael „Nulo“ Ibáñez [3 3g]; Rafael Ibáñez [3 3g]; Rafael [3 3g]; Ibáñez [3 3g]; Nulo [3 3g]
+**Rufnamen:** Joaquín „Nulo“ Ibáñez [3 3g]; Joaquín Ibáñez [3 3g]; Joaquín [3 3g]; Ibáñez [3 3g]; Nulo [3 3g]
 
 **Weiteres:** 30, schmal, dunkle Kapuze, Holo-Interfaces um den Unterarm, Blick auf den (Einordnung: Nomads/Tunguska · Spektr Hacker, Gruppe 1)
 
 **Leben und Familie:** Eltern tot, Schwester in einem Tunguska-Archiv
-beschäftigt und damit Geisel und Schutz zugleich. Rafael schuldet Tunguska
+beschäftigt und damit Geisel und Schutz zugleich. Joaquín schuldet Tunguska
 Geld für eine Ausbildung, die er nie abgeschlossen hat, und Daten, die er nie
 geliefert hat. Er ist in Vera Antonova verliebt, seit sie ihm einmal einen
 Knopf annähte, ohne zu fragen, warum seine Hände zitterten. Er hat es ihr nie
 gesagt. Sie weiß es. Beide tun so, als wäre das ein Geheimnis.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Rafael
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Joaquín
 lernte Hacken in Tunguska-Schulen und Wegsehen zu Hause. Gut war, dass er
 einmal die Schuldenakte einer Familie „verlor“, bevor sie verkauft werden
 konnte; die Familie weiß nicht, wem sie ihr Leben verdankt. Schlecht war,
 dass er dafür eine andere Akte kopierte und Kholod sie bekam — er weiß bis
 heute nicht, was daraus wurde, und das ist seine Strafe. Mario nahm ihn ins
-Team und nicht den saubereren Hacker Denis' Kalibers, weil Rafael die
+Team und nicht den saubereren Hacker Denis' Kalibers, weil Joaquín die
 Tunguska-Systeme von innen kennt und weil seine Schulden ihn ehrlich machen:
 Wer alles verlieren kann, lügt über Kleinigkeiten nicht. Ob Mario wusste,
-dass Rafael Informationen an Kholod verkauft haben könnte, steht in keinem
+dass Joaquín Informationen an Kholod verkauft haben könnte, steht in keinem
 Quartierbuch.
 
 **Preis:** Die Wahrheit oder Vera, die Schwester oder die Freiheit.
@@ -3473,14 +3473,14 @@ und nicht fragt. Denis: Gegenüber — Papier gegen Daten, Respekt gegen
 Misstrauen. Kholod: Gläubiger und Drohung.
 
 **Hierarchie:** Tunguska-Audit (Schulden) → Solana Reyes, Kapitänin →
-Lucia Ferrer, Lieutenant (Gruppe 1) → **Rafael „Nulo“ Ibáñez** → keine
+Lucia Ferrer, Lieutenant (Gruppe 1) → **Joaquín „Nulo“ Ibáñez** → keine
 Unterstellten → die Systeme des Schiffs (die ihm gehorchen) → —
 
 Vorgesetzte: Lucia auf der Liste, Tunguska über die Schulden, Solana an
 Bord. Unterstellte: keine Menschen. Einfluss/Abhängigkeiten: Seine Akte,
 seine Schwester, Vera, das, was er Kholod gegeben haben könnte.
 
-**Roman: Two Lieutenants:** Was nicht im Roman steht: Rafael löscht jede
+**Roman: Two Lieutenants:** Was nicht im Roman steht: Joaquín löscht jede
 Nacht seine eigenen Spuren aus dem Schiffssystem und lässt absichtlich eine
 einzige stehen: einen Zugriff auf Veras Dienstplan, damit jemand, der sucht,
 wenigstens etwas Menschliches findet. Kontakte: Denis ist der erste Hacker,
@@ -3502,17 +3502,17 @@ sofort.
 Tunguska-Tech-Anzug mit Kapuze, blaue Holo-Interfaces am Unterarm,
 Umhängetasche, scheuer Blick nach unten, Koje an Bord.
 
-![Referenzbild Rafael „Nulo“ Ibáñez](../bilder/referenz/rafael-nulo.webp)
+![Referenzbild Joaquín „Nulo“ Ibáñez](../bilder/referenz/joaquin-nulo.webp)
 
-*Referenzbild: Rafael „Nulo“ Ibáñez*
+*Referenzbild: Joaquín „Nulo“ Ibáñez*
 
-![Stimmungsbild Rafael „Nulo“ Ibáñez](../bilder/stimmung/rafael-nulo.webp)
+![Stimmungsbild Joaquín „Nulo“ Ibáñez](../bilder/stimmung/joaquin-nulo.webp)
 
-*Stimmungsbild (Ausschnitt-Variante): Rafael „Nulo“ Ibáñez*
+*Stimmungsbild (Ausschnitt-Variante): Joaquín „Nulo“ Ibáñez*
 
-![Freizeit-Stimmungsbild Rafael „Nulo“ Ibáñez](../bilder/freizeit/rafael-nulo-freizeit.webp)
+![Freizeit-Stimmungsbild Joaquín „Nulo“ Ibáñez](../bilder/freizeit/joaquin-nulo-freizeit.webp)
 
-*Freizeit-Stimmungsbild (Ausschnitt-Variante): Rafael „Nulo“ Ibáñez*
+*Freizeit-Stimmungsbild (Ausschnitt-Variante): Joaquín „Nulo“ Ibáñez*
 
 ## 65. Miriam Kade
 
@@ -3856,7 +3856,7 @@ Geheimnisse im Kopf; beides gibt sie nicht zurück.
 
 **Leben und Familie:** Eltern auf Bakunin, ein Bruder, der sie „die
 Verschwundene“ nennt, weil sie Besuche ankündigt und dann im Dienst ist.
-Keine feste Beziehung; Rafael „Nulo“ Ibáñez liebt sie, sie weiß es, und ihre
+Keine feste Beziehung; Joaquín „Nulo“ Ibáñez liebt sie, sie weiß es, und ihre
 Angst vor Nähe ist kein Spiel, sondern eine Narbe: Ein früherer Partner
 verkaufte einmal ihre Dienstpläne, und seitdem prüft sie jeden, der nett zu
 ihr ist, auf einen Preis. Rafael hat keinen. Das macht es schlimmer.
@@ -3885,7 +3885,7 @@ spät beantwortet.
 
 **Hierarchie:** Solana Reyes, Kapitänin → Mario Quintana (Listenmacher) →
 Tobias Rehn, Lieutenant (Gruppe 2) → **Vera Antonova** → keine
-Unterstellten → Rafael „Nulo“ Ibáñez (Gegenüber, Gruppe 1) → —
+Unterstellten → Joaquín „Nulo“ Ibáñez (Gegenüber, Gruppe 1) → —
 
 Vorgesetzte: Tobias, Solana; Lucia, wenn es laut wird. Unterstellte: keine.
 Einfluss/Abhängigkeiten: Rafaels Liebe, ihre Narbe, die Knöpfe.
@@ -3978,7 +3978,7 @@ wissen, und er senkt die Waffe, bevor sie es merkt. Später sagt er es ihr.
 Sie dankt ihm. Er sagt: „Danken Sie Tobias, er hätte abgebrochen.“ Mit Denis
 spricht er über Töchter und Söhne, die warten.
 
-**Gegenseite Band 3 „The Fifteenth“:** Anselm schoss früher zu schnell; Pavel Orlov starb, dessen Tochter Mila lebt. In Akt 4 wartet er in seiner Nische vor der Kapelle, Mk12 gesenkt, Hände sichtbar — der Schuss, der nicht fällt, ist seiner. Marek schießt stattdessen den Warnschuss, der Nadia streift, weil Anselm einem Menschen Platz machte statt einem Ziel.
+**Gegenseite Band 3 „The Fifteenth“:** Anselm schoss früher zu schnell; Fjodor Lenkov starb, dessen Tochter Mila lebt. In Akt 4 wartet er in seiner Nische vor der Kapelle, Mk12 gesenkt, Hände sichtbar — der Schuss, der nicht fällt, ist seiner. Marek schießt stattdessen den Warnschuss, der Nadia streift, weil Anselm einem Menschen Platz machte statt einem Ziel.
 
 **Zeitlinie:** Generation nach Wotan: B4ckd00r und Treason kennt sie aus Schiffsakten und Warnungen der Älteren, Sandtrap ist Gegenwart. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
@@ -3993,15 +3993,15 @@ Kinder an Bord fasziniert und Erwachsene beruhigt.
 schwarz-weiß-rote Rüstung mit Neurokinetik-Kabeln, Mk12 abgestützt, Kopf im
 Gebet gesenkt, Koje an Bord der *La Vuelta*.
 
-![Referenzbild Anselm Vogt](../bilder/referenz/anselm-vogt.webp)
+![Referenzbild Anselm Vogt](../bilder/referenz/benedikt-vogt.webp)
 
 *Referenzbild: Anselm Vogt*
 
-![Stimmungsbild Anselm Vogt](../bilder/stimmung/anselm-vogt.webp)
+![Stimmungsbild Anselm Vogt](../bilder/stimmung/benedikt-vogt.webp)
 
 *Stimmungsbild (Ausschnitt-Variante): Anselm Vogt*
 
-![Freizeit-Stimmungsbild Anselm Vogt](../bilder/freizeit/anselm-vogt-freizeit.webp)
+![Freizeit-Stimmungsbild Anselm Vogt](../bilder/freizeit/benedikt-vogt-freizeit.webp)
 
 *Freizeit-Stimmungsbild (Ausschnitt-Variante): Anselm Vogt*
 
@@ -4175,43 +4175,43 @@ ruhiges großmütterliches Lächeln, Kabine mit Katze an Bord der *La Vuelta*.
 
 *Freizeit-Stimmungsbild (Ausschnitt-Variante): Ruth Kaminski*
 
-## 73. Inês Carvalho
+## 73. Raquel Sá
 
 **PanOceania · Aquila Guard, Listen-Verstärkung**
 
-Inês Carvalho ist achtunddreißig, in Porto geboren und aufgewachsen, wo ihre Großmutter noch sagte, ein Mensch ohne Narben habe zu wenig gelebt. Sie ist groß, breitschultrig und durch die schwere Rüstung der Aquila Guard noch massiger, als sie ohnehin ist; das dunkelbraune Haar trägt sie zu einem strengen Zopf, die bernsteinfarbenen Augen wirken selbst im Ruhezustand wachsam, und eine feine Narbe zieht sich über ihre linke Wange. Sie spricht wenig, hört aber alles, und wer sie nur für die stille Wand aus Panzerung hält, übersieht ihren trockenen Humor und ihre fast altmodische Höflichkeit. Im Gefecht ist sie der Punkt, an dem eine Linie nicht weiter zurückweicht.
+Raquel Sá ist achtunddreißig, in Porto geboren und aufgewachsen, wo ihre Großmutter noch sagte, ein Mensch ohne Narben habe zu wenig gelebt. Sie ist groß, breitschultrig und durch die schwere Rüstung der Aquila Guard noch massiger, als sie ohnehin ist; das dunkelbraune Haar trägt sie zu einem strengen Zopf, die bernsteinfarbenen Augen wirken selbst im Ruhezustand wachsam, und eine feine Narbe zieht sich über ihre linke Wange. Sie spricht wenig, hört aber alles, und wer sie nur für die stille Wand aus Panzerung hält, übersieht ihren trockenen Humor und ihre fast altmodische Höflichkeit. Im Gefecht ist sie der Punkt, an dem eine Linie nicht weiter zurückweicht.
 
-**Leben und Familie:** Ihre Mutter war Hafenärztin, ihr Vater Schiffsmechaniker, und Inês wuchs zwischen Werftlärm, Salzluft und dem Geruch von Desinfektionsmittel auf. Sie ist seit elf Jahren mit der Übersetzerin Marta Carvalho verheiratet, die für eine zivile Hilfsorganisation arbeitet und ihre langen Abwesenheiten mit einer Geduld erträgt, die Inês selbst für unverdient hält. Gemeinsam ziehen sie die vierzehnjährige Tochter Leonor groß, die bei Martas Schwester in Porto lebt, wenn beide Eltern unterwegs sind. Zu Hause ist Inês nicht die Gardistin, sondern die Frau, die sonntags Caldo verde kocht, Leonors Mathematikhausaufgaben kontrolliert und nachts manchmal schweigend auf dem Balkon sitzt, bis Marta ihr eine Decke über die Schultern legt.
+**Leben und Familie:** Ihre Mutter war Hafenärztin, ihr Vater Schiffsmechaniker, und Raquel wuchs zwischen Werftlärm, Salzluft und dem Geruch von Desinfektionsmittel auf. Sie ist seit elf Jahren mit der Übersetzerin Marta Sá verheiratet, die für eine zivile Hilfsorganisation arbeitet und ihre langen Abwesenheiten mit einer Geduld erträgt, die Raquel selbst für unverdient hält. Gemeinsam ziehen sie die vierzehnjährige Tochter Leonor groß, die bei Martas Schwester in Porto lebt, wenn beide Eltern unterwegs sind. Zu Hause ist Raquel nicht die Gardistin, sondern die Frau, die sonntags Caldo verde kocht, Leonors Mathematikhausaufgaben kontrolliert und nachts manchmal schweigend auf dem Balkon sitzt, bis Marta ihr eine Decke über die Schultern legt.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Inês meldete sich mit neunzehn zur Armee, weil sie nach dem Tod ihres Vaters bei einem Werftunfall nicht länger zusehen wollte, wie andere über Sicherheit entschieden. Sie war nie die Schnellste und nie die lauteste Rekrutin, aber sie blieb unter Beschuss ruhig, trug Verwundete weiter, als ihre Kraft eigentlich reichte, und lernte, eine Stellung nicht aus Stolz, sondern aus Verantwortung zu halten. Ein früherer Vorgesetzter vermerkte in ihrer Akte, sie sei zu stur für Spezialaufträge; genau diese Sturheit machte sie später für die Aquila Guard wertvoll, während ihr ehrgeizigerer Kamerad Rafael Costa, der jede Übung gewinnen musste, an seiner Ungeduld scheiterte. Ihre schlechteste Entscheidung traf sie mit siebenundzwanzig, als sie einen Rückzugsbefehl um wenige Minuten verzögerte, um einen verwundeten Funker zu bergen: Der Mann überlebte, aber zwei andere Soldaten wurden schwer verletzt, und Inês trägt diese Rechnung bis heute mit sich. Sie wurde Gardistin, weil sie gelernt hatte, dass Schutz kein abstrakter Wert ist, sondern die konkrete Entscheidung, zwischen Gefahr und anderen Menschen stehen zu bleiben.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Raquel meldete sich mit neunzehn zur Armee, weil sie nach dem Tod ihres Vaters bei einem Werftunfall nicht länger zusehen wollte, wie andere über Sicherheit entschieden. Sie war nie die Schnellste und nie die lauteste Rekrutin, aber sie blieb unter Beschuss ruhig, trug Verwundete weiter, als ihre Kraft eigentlich reichte, und lernte, eine Stellung nicht aus Stolz, sondern aus Verantwortung zu halten. Ein früherer Vorgesetzter vermerkte in ihrer Akte, sie sei zu stur für Spezialaufträge; genau diese Sturheit machte sie später für die Aquila Guard wertvoll, während ihr ehrgeizigerer Kamerad Xavier Serpa, der jede Übung gewinnen musste, an seiner Ungeduld scheiterte. Ihre schlechteste Entscheidung traf sie mit siebenundzwanzig, als sie einen Rückzugsbefehl um wenige Minuten verzögerte, um einen verwundeten Funker zu bergen: Der Mann überlebte, aber zwei andere Soldaten wurden schwer verletzt, und Raquel trägt diese Rechnung bis heute mit sich. Sie wurde Gardistin, weil sie gelernt hatte, dass Schutz kein abstrakter Wert ist, sondern die konkrete Entscheidung, zwischen Gefahr und anderen Menschen stehen zu bleiben.
 
 **Preis:** Der Preis ist ihr Körper und ein Teil ihres Schlafes: ein versteiftes linkes Knie, Hörverlust auf einem Ohr, chronische Schmerzen in der Schulter und Träume, in denen sie Befehle hört, die niemand gegeben hat. Sie verpasst Geburtstage, Schulaufführungen und die kleinen Alltage, aus denen ein Familienleben besteht, und sie weiß, dass Marta und Leonor für ihre Abwesenheit mitbezahlen. Am schwersten wiegt, dass sie sich zu Hause manchmal fremd fühlt, weil sie in der Rüstung genau weiß, wer sie ist, und ohne sie erst wieder lernen muss, einfach nur Ehefrau und Mutter zu sein.
 
-**Andenken:** In einer Innentasche ihrer Dienstjacke trägt sie einen abgenutzten Messingkompass ihres Vaters, dessen Nadel seit Jahren klemmt und immer nach Südwesten zeigt. Leonor hat ihr als Kind einen blauen Faden darum gewickelt, und Inês hat ihn nie entfernt. Vor jedem Einsatz berührt sie den Kompass einmal, nicht aus Aberglauben, sondern um sich daran zu erinnern, dass Heimkehr eine Richtung ist, keine Garantie.
+**Andenken:** In einer Innentasche ihrer Dienstjacke trägt sie einen abgenutzten Messingkompass ihres Vaters, dessen Nadel seit Jahren klemmt und immer nach Südwesten zeigt. Leonor hat ihr als Kind einen blauen Faden darum gewickelt, und Raquel hat ihn nie entfernt. Vor jedem Einsatz berührt sie den Kompass einmal, nicht aus Aberglauben, sondern um sich daran zu erinnern, dass Heimkehr eine Richtung ist, keine Garantie.
 
 **Beziehungen:** Mara Voss respektiert sie als Kommandantin, die keine Menschen für Kartenpunkte opfert, und widerspricht ihr nur dann, wenn sie glaubt, dass Voss sich selbst zu sehr schont. Mit Ibarra verbindet sie eine wortkarge Kameradschaft aus gemeinsamen Nachtwachen, mit Braga eine fast geschwisterliche Rivalität um den besseren Kaffee und die ruhigere Hand. Andrade hält sie für brillant, aber zu bereit, Risiken als Rechenaufgabe zu behandeln. Ihre engste Freundin außerhalb der Einheit ist die Sanitäterin Joana Pires, die ihre Narben kennt, ohne je danach zu fragen.
 
-**Hierarchie:** Über ihr stehen Mara Voss als Einsatzkommandantin, Ibarra als deren Stellvertreter im Feld und Braga als Zugführerin, der Inês unmittelbar unterstellt ist; Andrade gibt ihr als taktische Koordinatorin Ziele und Zeitfenster vor. Unter ihr dienen die Gardisten Tomás Ribeiro und Helena Duarte sowie der junge Rekrut Miguel Santos, den sie besonders streng ausbildet, weil er ihr an ihr jüngeres Ich erinnert. Formell ist sie nur eine schwere Infanteristin in der Kette, tatsächlich aber die Person, zu der die Jüngeren schauen, wenn es laut wird.
+**Hierarchie:** Über ihr stehen Mara Voss als Einsatzkommandantin, Ibarra als deren Stellvertreter im Feld und Braga als Zugführerin, der Raquel unmittelbar unterstellt ist; Andrade gibt ihr als taktische Koordinatorin Ziele und Zeitfenster vor. Unter ihr dienen die Gardisten Tomás Ribeiro und Helena Duarte sowie der junge Rekrut Miguel Santos, den sie besonders streng ausbildet, weil er ihr an ihr jüngeres Ich erinnert. Formell ist sie nur eine schwere Infanteristin in der Kette, tatsächlich aber die Person, zu der die Jüngeren schauen, wenn es laut wird.
 
-**Roman: Listen-Verstärkung:** In Band 1, Mission 1, steht Inês als Listen-Verstärkung der PanOceania-Streitmacht bereit und sichert in den Gefechtsphasen den Raum, in dem Mara Voss' Team operiert. Sie tritt nicht als Hauptfigur der Romanabschnitte auf, ist aber als schwere Präsenz am Rand der Szene denkbar: die Gardistin, deren Feuerlinie den Rückzug deckt, während andere die eigentlichen Entscheidungen treffen. Ihr Vorkommen widerspricht dem Roman nicht, weil sie dort keine eigenständige Handlung beansprucht, sondern die militärische Tiefe der PanO-Liste sichtbar macht. Listen: derzeit in keiner Liste.
+**Roman: Listen-Verstärkung:** In Band 1, Mission 1, steht Raquel als Listen-Verstärkung der PanOceania-Streitmacht bereit und sichert in den Gefechtsphasen den Raum, in dem Mara Voss' Team operiert. Sie tritt nicht als Hauptfigur der Romanabschnitte auf, ist aber als schwere Präsenz am Rand der Szene denkbar: die Gardistin, deren Feuerlinie den Rückzug deckt, während andere die eigentlichen Entscheidungen treffen. Ihr Vorkommen widerspricht dem Roman nicht, weil sie dort keine eigenständige Handlung beansprucht, sondern die militärische Tiefe der PanO-Liste sichtbar macht. Listen: derzeit in keiner Liste.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit trägt Inês weite Leinenhemden, dunkle Hosen und flache Schuhe, weil sie nach Tagen in der Rüstung jeden Stoff genießt, der nicht drückt. Mit Marta und Leonor geht sie in Porto auf Märkte, kocht für Freunde, spielt Karten und verliert dabei mit erstaunlich schlechter Laune. Ihr Hobby ist das Restaurieren alter mechanischer Uhren, eine Arbeit, bei der Geduld zählt und nichts explodiert, wenn man einen Fehler macht. Mit Joana Pires und anderen Bekannten trifft sie sich in einer kleinen Taverne nahe dem Hafen, wo niemand Dienstgrade benutzt und sie einfach Inês ist.
+**Freizeit:** In der Freizeit trägt Raquel weite Leinenhemden, dunkle Hosen und flache Schuhe, weil sie nach Tagen in der Rüstung jeden Stoff genießt, der nicht drückt. Mit Marta und Leonor geht sie in Porto auf Märkte, kocht für Freunde, spielt Karten und verliert dabei mit erstaunlich schlechter Laune. Ihr Hobby ist das Restaurieren alter mechanischer Uhren, eine Arbeit, bei der Geduld zählt und nichts explodiert, wenn man einen Fehler macht. Mit Joana Pires und anderen Bekannten trifft sie sich in einer kleinen Taverne nahe dem Hafen, wo niemand Dienstgrade benutzt und sie einfach Raquel ist.
 
 **Prompt-Profil:** Portuguese woman, 38 years old, tall and broad-shouldered, olive skin, dark brown hair in a tight braid, amber eyes, fine scar on left cheek, calm watchful expression; heavy deep-blue, white and gold powered armour of an elite guard unit, helmet carried under one arm, no text, no logo.
 
-![Referenzbild Inês Carvalho](../bilder/referenz/sheet-73.webp)
+![Referenzbild Raquel Sá](../bilder/referenz/sheet-73.webp)
 
-*Referenzbild: Inês Carvalho*
+*Referenzbild: Raquel Sá*
 
-![Stimmungsbild Inês Carvalho](../bilder/stimmung/sheet-73.webp)
+![Stimmungsbild Raquel Sá](../bilder/stimmung/sheet-73.webp)
 
-*Stimmungsbild: Inês Carvalho im Einsatz*
+*Stimmungsbild: Raquel Sá im Einsatz*
 
-![Freizeitbild Inês Carvalho](../bilder/freizeit/sheet-73-freizeit.webp)
+![Freizeitbild Raquel Sá](../bilder/freizeit/sheet-73-freizeit.webp)
 
-*Freizeitbild: Inês Carvalho*
+*Freizeitbild: Raquel Sá*
 
 ## 74. Pip (Fugazi Dronbot)
 
@@ -4219,7 +4219,7 @@ Inês Carvalho ist achtunddreißig, in Porto geboren und aufgewachsen, wo ihre G
 
 Pip ist ein kleiner Fugazi Dronbot mit rundem, weiß-blauem Gehäuse, einem großen blauen Optikauge und einer Antenne, die bei jeder Richtungsänderung leicht nachfedert. Der Rufname stammt von der Technikerin, die ihn bei der ersten Aktivierung hörte, wie er kurze Pieptöne von sich gab, und seitdem behandelt die Crew ihn weniger wie Ausrüstung als wie einen neugierigen jüngeren Bruder. Seine Hülle ist an den Kanten zerkratzt, eine orangefarbene Markierung ist von Hand aufgemalt, und er bewegt sich mit einer flinken, fast vogelartigen Unruhe. Pip ist kein Mensch und wird keiner, aber seine Verhaltensroutinen haben genug Eigenheiten, dass die Soldaten ihn ansprechen, ohne darüber nachzudenken.
 
-**Leben und Familie:** Pips Familie ist seine Crew: die Dronbot-Technikerin Sara Lindqvist, die ihn wartet und seine Sensoren kalibriert, der Funker Daniel Okafor, der seine Datenströme liest, und die Soldatin Priya Nair, die ihn im Feld begleitet und ihn mehr als einmal aus Schlamm und Trümmern gezogen hat. Er steht nachts in einer Ladebucht neben Saras Werkbank, wo ein handgeschriebener Zettel an der Wand hängt, auf dem steht, dass Pip nicht ohne Prüfung wieder eingeschaltet wird. Wenn die Crew isst, rollt er manchmal zwischen den Stühlen hindurch und bleibt bei der Person stehen, die zuletzt seinen Namen gesagt hat. Niemand behauptet, er verstehe Zuneigung, aber alle verhalten sich so, als wäre es unhöflich, ihn zu ignorieren.
+**Leben und Familie:** Pips Familie ist seine Crew: die Dronbot-Technikerin Ebba Nordin, die ihn wartet und seine Sensoren kalibriert, der Funker Daniel Okafor, der seine Datenströme liest, und die Soldatin Priya Nair, die ihn im Feld begleitet und ihn mehr als einmal aus Schlamm und Trümmern gezogen hat. Er steht nachts in einer Ladebucht neben Saras Werkbank, wo ein handgeschriebener Zettel an der Wand hängt, auf dem steht, dass Pip nicht ohne Prüfung wieder eingeschaltet wird. Wenn die Crew isst, rollt er manchmal zwischen den Stühlen hindurch und bleibt bei der Person stehen, die zuletzt seinen Namen gesagt hat. Niemand behauptet, er verstehe Zuneigung, aber alle verhalten sich so, als wäre es unhöflich, ihn zu ignorieren.
 
 **Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Pip wurde als Aufklärungs- und Unterstützungsdrohne in Dienst gestellt und fiel früh durch ungewöhnlich saubere Sensordaten auf, weil Sara seine Kalibrierung nicht auf Werkseinstellung ließ, sondern an die Art anpasste, wie er sich in engen Räumen bewegte. Seine gute Seite ist seine Zuverlässigkeit: Er markiert Ziele, warnt vor Bewegungen und bleibt auch dann an seiner Position, wenn menschliche Nerven längst flackern. Seine schlechte Seite ist eine hartnäckige Neugierroutine, die ihn einmal in einen einsturzgefährdeten Korridor führte, weil dort ein unbekanntes Signal blinkte; Priya musste ihn unter Zeitdruck bergen und verletzte sich dabei leicht an der Hand. Ein baugleicher Dronbot namens Klick wurde nach ähnlichen Vorfällen ausgemustert, weil seine Crew ihn nur als Gerät sah und Fehler meldete, statt sie zu beheben; Pip blieb, weil Sara und Priya für ihn stritten und seine Eigenheiten in brauchbare Muster übersetzten. So wurde aus einem Serienmodell eine unverwechselbare Einheit mit Geschichte.
 
@@ -4227,9 +4227,9 @@ Pip ist ein kleiner Fugazi Dronbot mit rundem, weiß-blauem Gehäuse, einem gro�
 
 **Andenken:** An Pips Gehäuse klebt ein kleiner, verblasster Aufkleber in Form einer Orange, den Priya nach seinem ersten erfolgreichen Einsatz angebracht hat. Sara hat ihn bei jeder Reparatur sorgfältig abgelöst und wieder aufgeklebt, obwohl er längst rissig ist. Für die Crew ist er kein Dekor, sondern der Beweis, dass Pip eine Vergangenheit hat.
 
-**Beziehungen:** Sara Lindqvist ist für Pip Betreuerin, Mechanikerin und strengste Bezugsperson; ihre Stimme erkennt sein System als Wartungsautorität. Daniel Okafor spricht mit ihm über Funk, als wäre er ein Kollege am anderen Ende der Leitung, und Priya Nair verteidigt ihn gegenüber jedem, der ihn nur als Blechkiste bezeichnet. Mara Voss schätzt seine Daten, Ibarra misstraut seiner Neugierroutine, Braga hat ihm einmal im Vorbeigehen die Antenne geradegerückt, und Andrade nutzt seine Sensordaten gern, weil sie sauberer sind als die mancher größerer Systeme.
+**Beziehungen:** Ebba Nordin ist für Pip Betreuerin, Mechanikerin und strengste Bezugsperson; ihre Stimme erkennt sein System als Wartungsautorität. Daniel Okafor spricht mit ihm über Funk, als wäre er ein Kollege am anderen Ende der Leitung, und Priya Nair verteidigt ihn gegenüber jedem, der ihn nur als Blechkiste bezeichnet. Mara Voss schätzt seine Daten, Ibarra misstraut seiner Neugierroutine, Braga hat ihm einmal im Vorbeigehen die Antenne geradegerückt, und Andrade nutzt seine Sensordaten gern, weil sie sauberer sind als die mancher größerer Systeme.
 
-**Hierarchie:** Über Pip stehen Mara Voss als Einsatzkommandantin, Ibarra als Feldstellvertreter und Braga als Zugführerin; Andrade koordiniert, wohin seine Aufklärungsdaten fließen, und Sara Lindqvist hat als technische Betreuerin das letzte Wort über seinen Einsatzstatus. Unter ihm stehen keine Soldaten, aber in der praktischen Ordnung der Crew rangieren die Ersatzsensoren, die Ladebucht und der kleine Werkzeugwagen, den er manchmal anstößt, als wolle er ihn antreiben. Für die Menschen um ihn herum ist klar: Pip erhält Befehle, aber er wird nicht kommandiert wie eine Waffe, sondern geführt wie ein Mitglied des Teams.
+**Hierarchie:** Über Pip stehen Mara Voss als Einsatzkommandantin, Ibarra als Feldstellvertreter und Braga als Zugführerin; Andrade koordiniert, wohin seine Aufklärungsdaten fließen, und Ebba Nordin hat als technische Betreuerin das letzte Wort über seinen Einsatzstatus. Unter ihm stehen keine Soldaten, aber in der praktischen Ordnung der Crew rangieren die Ersatzsensoren, die Ladebucht und der kleine Werkzeugwagen, den er manchmal anstößt, als wolle er ihn antreiben. Für die Menschen um ihn herum ist klar: Pip erhält Befehle, aber er wird nicht kommandiert wie eine Waffe, sondern geführt wie ein Mitglied des Teams.
 
 **Roman: Listen-Verstärkung:** In Band 1, Mission 1, ist Pip als Fugazi Dronbot Teil der PanOceania-Liste und liefert im Hintergrund Aufklärungs- und Unterstützungsdaten für Mara Voss' Team. Er erscheint nicht als sprechende Romanfigur, sondern als kleine, flinke Präsenz am Rand des Gefechts, deren Signale anderen helfen, Entscheidungen zu treffen. Dass er in der Liste doppelt vermerkt ist, spiegelt seine Rolle als wiederkehrendes Unterstützungselement, ohne dass der Roman ihm eine eigene Szene schulden würde. Listen: derzeit in keiner Liste.
 
@@ -4257,7 +4257,7 @@ Pip ist ein kleiner Fugazi Dronbot mit rundem, weiß-blauem Gehäuse, einem gro�
 
 Mule ist der zweite Fugazi Dronbot der Liste und trägt seinen Rufnamen, weil er sturer wirkt als jede andere Maschine der Einheit. Sein Gehäuse ist kantiger und matter als Pips, grau-blau lackiert, an einer Seite notdürftig mit einer Ersatzplatte geflickt, und statt eines großen Auges besitzt er zwei kleinere Optiken, die ihm einen misstrauischen Ausdruck geben. Er ist langsamer, schwerer beladen und bleibt in schwierigem Gelände öfter stehen, als es der Crew lieb ist, aber er gibt nicht auf, solange seine Energie reicht. Wo Pip wie ein neugieriger Vogel wirkt, wirkt Mule wie ein alter Lastenträger, der jeden Weg schon einmal gegangen ist und sich über neue Routen beschwert.
 
-**Leben und Familie:** Mules Familie ist die Werkstattcrew um den Mechaniker Jorge Almeida, die Logistikerin Fatima Haddad und den Soldaten Ben Osei, der ihn im Feld begleitet und seine Launen besser kennt als die Bedienungsanleitung. Jorge hat ihm einen Namen gegeben, Fatima hat ihn behalten, und Ben spricht mit ihm, wenn er ihn aus Schlamm, Sand oder einem zu engen Durchgang befreien muss. Nachts steht Mule nicht in einer sauberen Ladebucht, sondern neben den Transportkisten, weil er dort am liebsten abschaltet und morgens als Erster wieder bereit ist. Die Crew behauptet, das sei Zufall, aber sie stellt ihm trotzdem immer denselben Platz frei.
+**Leben und Familie:** Mules Familie ist die Werkstattcrew um den Mechaniker Jorge Falcão, die Logistikerin Fatima Haddad und den Soldaten Ben Osei, der ihn im Feld begleitet und seine Launen besser kennt als die Bedienungsanleitung. Jorge hat ihm einen Namen gegeben, Fatima hat ihn behalten, und Ben spricht mit ihm, wenn er ihn aus Schlamm, Sand oder einem zu engen Durchgang befreien muss. Nachts steht Mule nicht in einer sauberen Ladebucht, sondern neben den Transportkisten, weil er dort am liebsten abschaltet und morgens als Erster wieder bereit ist. Die Crew behauptet, das sei Zufall, aber sie stellt ihm trotzdem immer denselben Platz frei.
 
 **Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Mule kam als Ersatzgerät zur Einheit, nachdem ein anderer Dronbot im Einsatz verloren gegangen war, und niemand erwartete viel von ihm, weil seine Sensorik älter und sein Fahrwerk anfälliger war. Er bewährte sich nicht durch Eleganz, sondern dadurch, dass er unter Last weiterfuhr, Daten übertrug, wenn andere Systeme ausfielen, und einmal eine verwundete Soldatin durch sein Positionssignal für die Bergung markierte, obwohl seine eigene Energie fast erschöpft war. Seine schlechte Seite ist seine Sturheit: Er versucht Routen zu Ende zu fahren, die längst blockiert sind, und hat dadurch zweimal wertvolle Minuten gekostet, während Ben ihn manuell umleiten musste. Ein neueres Modell namens Sprint wurde der Crew angeboten, schneller und sauberer in jeder Messung, aber Jorge lehnte ab, weil Sprint in Trümmern zu leicht kippte und weil Mule Fehler machte, die man vorhersehen konnte. Mule blieb, weil Zuverlässigkeit in dieser Einheit mehr zählt als Prospektwerte.
 
@@ -4265,9 +4265,9 @@ Mule ist der zweite Fugazi Dronbot der Liste und trägt seinen Rufnamen, weil er
 
 **Andenken:** Um Mules Gehäuse liegt ein alter, ausgeblichenen Transportgurt, den Fatima nach seinem ersten Einsatz angebracht hat, damit man ihn schneller anheben kann. Der Gurt ist längst durch einen besseren ersetzt worden, aber der alte bleibt als Schlaufe an der Seite, weil Ben darauf besteht. Wenn Mule losfährt, schlägt die Schlaufe leise gegen die Panzerung, und die Crew hört daran, dass er noch unterwegs ist.
 
-**Beziehungen:** Jorge Almeida ist Mules Betreuer und Verteidiger in allen technischen Fragen; er kennt jede Schraube und jeden Fehler. Fatima Haddad plant seine Einsätze wie die eines Kollegen mit Eigenheiten, nicht wie die eines Geräts, und Ben Osei ist sein Feldpartner, der ihn flucht, lobt und notfalls trägt. Mara Voss akzeptiert ihn, weil er Ergebnisse liefert, Ibarra hält ihn für ein Risiko, Braga findet ihn ehrlich, weil er nie so tut, als wäre er schneller, als er ist, und Andrade rechnet seine Verzögerungen inzwischen fest in die Planung ein.
+**Beziehungen:** Jorge Falcão ist Mules Betreuer und Verteidiger in allen technischen Fragen; er kennt jede Schraube und jeden Fehler. Fatima Haddad plant seine Einsätze wie die eines Kollegen mit Eigenheiten, nicht wie die eines Geräts, und Ben Osei ist sein Feldpartner, der ihn flucht, lobt und notfalls trägt. Mara Voss akzeptiert ihn, weil er Ergebnisse liefert, Ibarra hält ihn für ein Risiko, Braga findet ihn ehrlich, weil er nie so tut, als wäre er schneller, als er ist, und Andrade rechnet seine Verzögerungen inzwischen fest in die Planung ein.
 
-**Hierarchie:** Über Mule stehen Mara Voss als Einsatzkommandantin, Ibarra als Feldstellvertreter und Braga als Zugführerin; Andrade koordiniert seine Aufgaben, Fatima Haddad entscheidet über Logistik und Jorge Almeida über seine Einsatzfähigkeit. Unter ihm stehen in der praktischen Ordnung nur die Transportkisten, Ersatzakkus und der kleine Anhänger, den er manchmal zieht, obwohl er dafür eigentlich nicht gebaut ist. Er steht am unteren Ende der Befehlskette, aber erstaunlich weit oben in der Loyalität seiner Crew.
+**Hierarchie:** Über Mule stehen Mara Voss als Einsatzkommandantin, Ibarra als Feldstellvertreter und Braga als Zugführerin; Andrade koordiniert seine Aufgaben, Fatima Haddad entscheidet über Logistik und Jorge Falcão über seine Einsatzfähigkeit. Unter ihm stehen in der praktischen Ordnung nur die Transportkisten, Ersatzakkus und der kleine Anhänger, den er manchmal zieht, obwohl er dafür eigentlich nicht gebaut ist. Er steht am unteren Ende der Befehlskette, aber erstaunlich weit oben in der Loyalität seiner Crew.
 
 **Roman: Listen-Verstärkung:** In Band 1, Mission 1, ist Mule als zweiter Fugazi Dronbot Teil der PanOceania-Liste und unterstützt Mara Voss' Team aus dem Hintergrund mit Daten, Markierungen und schlichter Anwesenheit im Gelände. Er bekommt keine eigene Romanszene, aber man kann ihn sich als die schwerfälligere Maschine vorstellen, die hinter den Linien weiterfährt, während Menschen Entscheidungen treffen. Sein doppelter Listeneintrag unterstreicht, dass die PanO-Streitmacht nicht nur aus Helden besteht, sondern auch aus Geräten, die jemand warten, führen und notfalls vermissen muss. Listen: derzeit in keiner Liste.
 
@@ -4474,81 +4474,81 @@ Sshaelith ist eine erwachsene Shasvastii von etwa sechzig Erdenjahren, was bei i
 
 *Freizeitbild: Sshaelith*
 
-## 80. Mateo Ferreira
+## 80. Valter Lobo
 
 **PanOceania · Bca Magistrates, Listen-Verstärkung**
 
-Mateo Ferreira ist vierundvierzig Jahre alt, in Porto geboren und in einer Magistratenfamilie aufgewachsen, die seit drei Generationen Recht spricht, wo andere nur Befehle geben. Er ist mittelgroß, drahtig, mit kurz geschnittenem, an den Schläfen ergrautem Haar, einer geraden Nase und Augen, die einen Raum erfassen wie ein Protokoll. Seine Dienstkleidung als Bca Magistrate ist dunkelblau und schlicht, mit leichter Schutzweste unter dem Mantel, wenn er mit Truppen unterwegs ist; er trägt nie mehr Rangzeichen, als nötig ist. Er wirkt ruhig, höflich und unerbittlich, ein Mann, dessen Freundlichkeit echt ist und dessen Gedächtnis für Widersprüche gefürchtet wird.
+Valter Lobo ist vierundvierzig Jahre alt, in Porto geboren und in einer Magistratenfamilie aufgewachsen, die seit drei Generationen Recht spricht, wo andere nur Befehle geben. Er ist mittelgroß, drahtig, mit kurz geschnittenem, an den Schläfen ergrautem Haar, einer geraden Nase und Augen, die einen Raum erfassen wie ein Protokoll. Seine Dienstkleidung als Bca Magistrate ist dunkelblau und schlicht, mit leichter Schutzweste unter dem Mantel, wenn er mit Truppen unterwegs ist; er trägt nie mehr Rangzeichen, als nötig ist. Er wirkt ruhig, höflich und unerbittlich, ein Mann, dessen Freundlichkeit echt ist und dessen Gedächtnis für Widersprüche gefürchtet wird.
 
-**Leben und Familie:** Mateo lebt, wenn er nicht im Einsatz ist, in einer kleinen Wohnung in Porto mit Blick auf den Fluss, die er mit seiner Frau Inês teilt, einer Ärztin, die seine Abwesenheiten mit einer Gelassenheit erträgt, die er selbst nicht aufbringt. Ihre Tochter Beatriz ist sechzehn, will Anwältin werden wie der Vater und streitet mit ihm über jeden Fall, den die Nachrichten bringen; ihr Sohn Tomás, elf, sammelt Modellschiffe und fragt ihn nie nach der Arbeit, wofür Mateo ihm dankbarer ist, als er sagt. Seine Mutter, eine pensionierte Richterin, ruft jeden Sonntag an und prüft seine Entscheidungen wie früher seine Hausaufgaben. Mateo kocht schlecht, aber gern, hört Fado, wenn er allein ist, und schreibt Briefe mit der Hand, weil er findet, dass manche Dinge nicht über Bildschirme gehen sollten.
+**Leben und Familie:** Valter lebt, wenn er nicht im Einsatz ist, in einer kleinen Wohnung in Porto mit Blick auf den Fluss, die er mit seiner Frau Inês teilt, einer Ärztin, die seine Abwesenheiten mit einer Gelassenheit erträgt, die er selbst nicht aufbringt. Ihre Tochter Beatriz ist sechzehn, will Anwältin werden wie der Vater und streitet mit ihm über jeden Fall, den die Nachrichten bringen; ihr Sohn Tomás, elf, sammelt Modellschiffe und fragt ihn nie nach der Arbeit, wofür Valter ihm dankbarer ist, als er sagt. Seine Mutter, eine pensionierte Richterin, ruft jeden Sonntag an und prüft seine Entscheidungen wie früher seine Hausaufgaben. Valter kocht schlecht, aber gern, hört Fado, wenn er allein ist, und schreibt Briefe mit der Hand, weil er findet, dass manche Dinge nicht über Bildschirme gehen sollten.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Mateo studierte Recht in Coimbra und hätte eine glänzende, ruhige Laufbahn an einem Gericht in der Heimat haben können. Gut wurde er, weil er früh begriff, dass Recht im Grenzgebiet nicht aus Büchern kommt, sondern aus Anwesenheit: Er meldete sich für die Magistrate, die mit Truppen und Siedlern hinausgehen, wo ein Urteil noch etwas bedeutet, wenn es vor Ort gesprochen wird. Schlecht lief es, als er in einem Verfahren gegen einen einflussreichen Offizier entschied und dafür jahrelang auf unbedeutende Posten abgeschoben wurde; er hätte den bequemen Weg nehmen können und tat es nicht. Warum er und nicht sein Studienfreund Duarte Almeida, der heute in einem Ministerium Karriere macht? Weil Duarte das Recht verwalten wollte und Mateo es anwenden. Der eine sitzt im Warmen, der andere steht im Regen neben Soldaten und Siedlern – und beide wissen, wer von ihnen nachts besser schläft.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Valter studierte Recht in Coimbra und hätte eine glänzende, ruhige Laufbahn an einem Gericht in der Heimat haben können. Gut wurde er, weil er früh begriff, dass Recht im Grenzgebiet nicht aus Büchern kommt, sondern aus Anwesenheit: Er meldete sich für die Magistrate, die mit Truppen und Siedlern hinausgehen, wo ein Urteil noch etwas bedeutet, wenn es vor Ort gesprochen wird. Schlecht lief es, als er in einem Verfahren gegen einen einflussreichen Offizier entschied und dafür jahrelang auf unbedeutende Posten abgeschoben wurde; er hätte den bequemen Weg nehmen können und tat es nicht. Warum er und nicht sein Studienfreund Duarte Almeida, der heute in einem Ministerium Karriere macht? Weil Duarte das Recht verwalten wollte und Valter es anwenden. Der eine sitzt im Warmen, der andere steht im Regen neben Soldaten und Siedlern – und beide wissen, wer von ihnen nachts besser schläft.
 
-**Preis:** Der Preis ist, dass Mateo überall der Fremde ist: Für Soldaten ist er der Jurist, der ihnen in die Quere kommen kann, für Siedler der Vertreter einer fernen Macht, für seine Familie der Mann, der zu oft fehlt. Er hat Urteile gesprochen, die er für richtig hielt und die ihn trotzdem verfolgen, und er hat Menschen freigesprochen, von denen er wusste, dass sie schuldig waren, weil die Beweise nicht reichten. Seine Ehe trägt die Abwesenheiten, aber sie trägt sie nicht leicht, und Beatriz hat ihm einmal gesagt, er rette fremde Familien und verpasse seine eigene. Er hat darauf nichts erwidert, weil sie recht hatte.
+**Preis:** Der Preis ist, dass Valter überall der Fremde ist: Für Soldaten ist er der Jurist, der ihnen in die Quere kommen kann, für Siedler der Vertreter einer fernen Macht, für seine Familie der Mann, der zu oft fehlt. Er hat Urteile gesprochen, die er für richtig hielt und die ihn trotzdem verfolgen, und er hat Menschen freigesprochen, von denen er wusste, dass sie schuldig waren, weil die Beweise nicht reichten. Seine Ehe trägt die Abwesenheiten, aber sie trägt sie nicht leicht, und Beatriz hat ihm einmal gesagt, er rette fremde Familien und verpasse seine eigene. Er hat darauf nichts erwidert, weil sie recht hatte.
 
-**Andenken:** In seiner Manteltasche trägt Mateo eine abgegriffene Messingmünze, die sein Großvater, ebenfalls Magistrate, ihm zur Ernennung gab: Auf der einen Seite eine Waage, auf der anderen ein Schiff, fast blank gerieben von Jahrzehnten in fremden Taschen. Dazu kommt ein kleines, in Leder gebundenes Notizbuch, in das er keine Fälle schreibt, sondern Sätze, die er gehört hat und nicht vergessen will. Beides nimmt er in jeden Einsatz mit; die Münze dreht er zwischen den Fingern, wenn er ein Urteil formuliert.
+**Andenken:** In seiner Manteltasche trägt Valter eine abgegriffene Messingmünze, die sein Großvater, ebenfalls Magistrate, ihm zur Ernennung gab: Auf der einen Seite eine Waage, auf der anderen ein Schiff, fast blank gerieben von Jahrzehnten in fremden Taschen. Dazu kommt ein kleines, in Leder gebundenes Notizbuch, in das er keine Fälle schreibt, sondern Sätze, die er gehört hat und nicht vergessen will. Beides nimmt er in jeden Einsatz mit; die Münze dreht er zwischen den Fingern, wenn er ein Urteil formuliert.
 
-**Beziehungen:** Mara Voss respektiert Mateo, weil er ihr einmal widersprach, als alle anderen schwiegen, und recht behielt; seitdem fragt sie ihn, bevor sie schwierige Befehle gibt. Ibarra schätzt seine Protokolle und fürchtet seine Fragen. Braga hält ihn für einen notwendigen Übelstand und verteidigt ihn trotzdem gegen jeden, der ihn als Schreibtischtäter abtut. Vivian Cross von der Kestrel-Seite arbeitet gern mit ihm, weil er Zuständigkeiten klärt, statt sie zu verwischen. Seine engsten Mitarbeiter sind die Gerichtsdienerin und Dolmetscherin Lúcia Prado, die seine Sätze in drei Sprachen mildert, ohne sie zu verfälschen, und der junge Aktenführer Emeka Osei, der von ihm lernt, dass ein Protokoll eine Form von Respekt ist.
+**Beziehungen:** Mara Voss respektiert Valter, weil er ihr einmal widersprach, als alle anderen schwiegen, und recht behielt; seitdem fragt sie ihn, bevor sie schwierige Befehle gibt. Ibarra schätzt seine Protokolle und fürchtet seine Fragen. Braga hält ihn für einen notwendigen Übelstand und verteidigt ihn trotzdem gegen jeden, der ihn als Schreibtischtäter abtut. Vivian Cross von der Kestrel-Seite arbeitet gern mit ihm, weil er Zuständigkeiten klärt, statt sie zu verwischen. Seine engsten Mitarbeiter sind die Gerichtsdienerin und Dolmetscherin Lúcia Prado, die seine Sätze in drei Sprachen mildert, ohne sie zu verfälschen, und der junge Aktenführer Emeka Osei, der von ihm lernt, dass ein Protokoll eine Form von Respekt ist.
 
-**Hierarchie:** Über Mateo stehen drei Stufen: Vivian Cross als verantwortliche Kommandantin der Kestrel-Operationen, in denen er zuletzt eingesetzt war, darunter Mara Voss, deren Einheit er in Band 1 begleitet, und unmittelbar über ihm Ibarra, der seine Einsätze mit der Truppenführung abstimmt; fachlich bleibt er nur dem Recht und seiner Magistratenbehörde verpflichtet, was alle drei gelegentlich zur Verzweiflung bringt. Unter ihm stehen drei Mitarbeiter: Lúcia Prado als Gerichtsdienerin und Dolmetscherin, Emeka Osei als Aktenführer und Protokollant sowie die junge Assessorin Hannah Lindqvist, die er ausbildet und der er seine Münze zeigt, wenn sie an einer Entscheidung zweifelt. Er führt sie streng in der Sache und nachsichtig im Ton.
+**Hierarchie:** Über Valter stehen drei Stufen: Vivian Cross als verantwortliche Kommandantin der Kestrel-Operationen, in denen er zuletzt eingesetzt war, darunter Mara Voss, deren Einheit er in Band 1 begleitet, und unmittelbar über ihm Ibarra, der seine Einsätze mit der Truppenführung abstimmt; fachlich bleibt er nur dem Recht und seiner Magistratenbehörde verpflichtet, was alle drei gelegentlich zur Verzweiflung bringt. Unter ihm stehen drei Mitarbeiter: Lúcia Prado als Gerichtsdienerin und Dolmetscherin, Emeka Osei als Aktenführer und Protokollant sowie die junge Assessorin Hannah Lindqvist, die er ausbildet und der er seine Münze zeigt, wenn sie an einer Entscheidung zweifelt. Er führt sie streng in der Sache und nachsichtig im Ton.
 
-**Roman: Listen-Verstärkung:** In Band 1, Mission 5, begleitet Mateo als Verstärkung die PanO-Liste, in Band 2 die Kestrel-Missionen 2 bis 5 und in Band 3, Mission 4, die Gäste-Seite – im Roman bleibt er Statist im Hintergrund: der Mann im dunklen Mantel, der nach dem Gefecht die Namen der Gefallenen und Gefangenen aufnimmt, Zeugenaussagen protokolliert und dafür sorgt, dass aus einem Scharmützel kein Massaker und aus einem Sieg kein Verbrechen wird. Er verändert keine Entscheidung der Hauptfiguren und widerspricht keiner Szene; er ist der Grund, warum manche Figuren später vor Gericht stehen und andere nicht. Wer genau liest, erkennt ihn an der Münze in der Hand, wenn es still wird. Listen: Band 1 Mission 5 PanO 300; Band 1 Mission 5 PanO 150; Band 2 Mission 2 Kestrel 300; Band 2 Mission 2 Kestrel 150; Band 2 Mission 3 Kestrel 300; Band 2 Mission 3 Kestrel 150; Band 2 Mission 4 Kestrel 300; Band 2 Mission 4 Kestrel 150; Band 3 Mission 4 Gaeste 300; Band 3 Mission 4 Gaeste 150.
+**Roman: Listen-Verstärkung:** In Band 1, Mission 5, begleitet Valter als Verstärkung die PanO-Liste, in Band 2 die Kestrel-Missionen 2 bis 5 und in Band 3, Mission 4, die Gäste-Seite – im Roman bleibt er Statist im Hintergrund: der Mann im dunklen Mantel, der nach dem Gefecht die Namen der Gefallenen und Gefangenen aufnimmt, Zeugenaussagen protokolliert und dafür sorgt, dass aus einem Scharmützel kein Massaker und aus einem Sieg kein Verbrechen wird. Er verändert keine Entscheidung der Hauptfiguren und widerspricht keiner Szene; er ist der Grund, warum manche Figuren später vor Gericht stehen und andere nicht. Wer genau liest, erkennt ihn an der Münze in der Hand, wenn es still wird. Listen: Band 1 Mission 5 PanO 300; Band 1 Mission 5 PanO 150; Band 2 Mission 2 Kestrel 300; Band 2 Mission 2 Kestrel 150; Band 2 Mission 3 Kestrel 300; Band 2 Mission 3 Kestrel 150; Band 2 Mission 4 Kestrel 300; Band 2 Mission 4 Kestrel 150; Band 3 Mission 4 Gaeste 300; Band 3 Mission 4 Gaeste 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit ist Mateo ein anderer Mensch: Er trägt dann ausgewaschene Hemden, eine alte Jacke und Schuhe, die Inês längst entsorgen wollte, und geht mit Tomás Modellschiffe kaufen oder mit Beatriz in Buchläden, wo sie sich über Geschichte streiten. Mit Kollegen wie Lúcia Prado und Emeka Osei sitzt er in kleinen Lokalen, isst zu viel, trinkt ein Glas Vinho Verde und erzählt Geschichten aus Verfahren, in denen niemand zu Schaden kam. Er spielt Schach schlecht und leidenschaftlich, hört Fado, kocht für Freunde und verliert dabei regelmäßig gegen Inês' Geduld. Ohne Waffe, ohne Mantel, ohne Protokoll ist er einfach ein Vater, der zu Hause sein will und es zu selten schafft.
+**Freizeit:** In der Freizeit ist Valter ein anderer Mensch: Er trägt dann ausgewaschene Hemden, eine alte Jacke und Schuhe, die Inês längst entsorgen wollte, und geht mit Tomás Modellschiffe kaufen oder mit Beatriz in Buchläden, wo sie sich über Geschichte streiten. Mit Kollegen wie Lúcia Prado und Emeka Osei sitzt er in kleinen Lokalen, isst zu viel, trinkt ein Glas Vinho Verde und erzählt Geschichten aus Verfahren, in denen niemand zu Schaden kam. Er spielt Schach schlecht und leidenschaftlich, hört Fado, kocht für Freunde und verliert dabei regelmäßig gegen Inês' Geduld. Ohne Waffe, ohne Mantel, ohne Protokoll ist er einfach ein Vater, der zu Hause sein will und es zu selten schafft.
 
 **Prompt-Profil:** 44-year-old Portuguese man, medium height, wiry build, short dark hair greying at the temples, straight nose, calm observant eyes, wearing a dark blue magistrate's long coat over a light protective vest, minimal insignia, holding a small worn brass coin between his fingers, dignified and unyielding expression, Infinity-inspired sci-fi style, no text, no logo.
 
-![Referenzbild Mateo Ferreira](../bilder/referenz/sheet-80.webp)
+![Referenzbild Valter Lobo](../bilder/referenz/sheet-80.webp)
 
-*Referenzbild: Mateo Ferreira*
+*Referenzbild: Valter Lobo*
 
-![Stimmungsbild Mateo Ferreira](../bilder/stimmung/sheet-80.webp)
+![Stimmungsbild Valter Lobo](../bilder/stimmung/sheet-80.webp)
 
-*Stimmungsbild: Mateo Ferreira im Einsatz*
+*Stimmungsbild: Valter Lobo im Einsatz*
 
-![Freizeitbild Mateo Ferreira](../bilder/freizeit/sheet-80-freizeit.webp)
+![Freizeitbild Valter Lobo](../bilder/freizeit/sheet-80-freizeit.webp)
 
-*Freizeitbild: Mateo Ferreira*
+*Freizeitbild: Valter Lobo*
 
-## 81. Sofia Lindqvist
+## 81. Tuva Sjöberg
 
 **PanOceania · Black A.I.R., Listen-Verstärkung**
 
-Sofia Lindqvist ist 34 Jahre alt, in einem Vorort von Göteborg auf der Erde geboren und über Neoterra in den Dienst gekommen, wo sie sich als Erwachsene neu erfand. Sie ist groß, schlank und sehnig, mit aschblondem, streng zurückgebundenem Haar, graugrünen Augen, einer schmalen Narbe an der linken Augenbraue und Händen, die nie ganz stillhalten. Nach außen wirkt sie kühl und fast überkorrekt, doch wer sie kennt, hört den trockenen Humor und sieht, wie aufmerksam sie Verletzungen, Stimmungen und unausgesprochene Bitten wahrnimmt. Sie spricht leise, entscheidet schnell und hasst es, wenn jemand ihre Ruhe mit Gleichgültigkeit verwechselt.
+Tuva Sjöberg ist 34 Jahre alt, in einem Vorort von Göteborg auf der Erde geboren und über Neoterra in den Dienst gekommen, wo sie sich als Erwachsene neu erfand. Sie ist groß, schlank und sehnig, mit aschblondem, streng zurückgebundenem Haar, graugrünen Augen, einer schmalen Narbe an der linken Augenbraue und Händen, die nie ganz stillhalten. Nach außen wirkt sie kühl und fast überkorrekt, doch wer sie kennt, hört den trockenen Humor und sieht, wie aufmerksam sie Verletzungen, Stimmungen und unausgesprochene Bitten wahrnimmt. Sie spricht leise, entscheidet schnell und hasst es, wenn jemand ihre Ruhe mit Gleichgültigkeit verwechselt.
 
-**Leben und Familie:** Ihre Mutter Ingrid war Krankenschwester, ihr Vater Per fuhr Fähren und starb, als Sofia siebzehn war; die jüngere Schwester Maja lebt als Lehrerin auf Neoterra und schickt ihr jeden Monat eine Nachricht, die Sofia immer zu spät beantwortet. Sofia war kurz mit einer zivilen Fluglotsin verheiratet, die Ehe zerbrach nicht an einem Streit, sondern an Dienstplänen, Schweigen und der Frage, wer nachts auf wen wartet. Heute teilt sie sich in den Ruhephasen eine kleine Wohnung mit ihrer Partnerin Elin, einer Physiotherapeutin, die ihre Narben kennt, ohne sie zum Gesprächsthema zu machen. Kinder hat sie keine, aber sie ist Patentante von Majas Sohn und trägt dessen selbstgemalte Rakete als Bild in ihrer privaten Ablage.
+**Leben und Familie:** Ihre Mutter Ingrid war Krankenschwester, ihr Vater Per fuhr Fähren und starb, als Tuva siebzehn war; die jüngere Schwester Maja lebt als Lehrerin auf Neoterra und schickt ihr jeden Monat eine Nachricht, die Tuva immer zu spät beantwortet. Tuva war kurz mit einer zivilen Fluglotsin verheiratet, die Ehe zerbrach nicht an einem Streit, sondern an Dienstplänen, Schweigen und der Frage, wer nachts auf wen wartet. Heute teilt sie sich in den Ruhephasen eine kleine Wohnung mit ihrer Partnerin Elin, einer Physiotherapeutin, die ihre Narben kennt, ohne sie zum Gesprächsthema zu machen. Kinder hat sie keine, aber sie ist Patentante von Majas Sohn und trägt dessen selbstgemalte Rakete als Bild in ihrer privaten Ablage.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Sofia begann als Sanitäterin in einem zivilen Rettungsdienst und war gut darin, unter Zeitdruck die eine entscheidende Minute zu gewinnen, statt Heldin zu spielen. Nach einem Absturz, bei dem sie einen Patienten entgegen der Anweisung nicht aufgab und dafür disziplinarisch verwarnt wurde, meldete sie sich freiwillig für militärische Verwendung und kam schließlich zu Black A.I.R. Ihr Kollege Jonas Holm war schneller, mutiger und bei Vorgesetzten beliebter, doch er brach unter wiederholter Belastung zusammen, während Sofia lernte, ihre Angst in Checklisten, Atemzügen und klaren Handgriffen zu ordnen. Sie wurde ausgewählt, weil sie in Simulationen nicht nur Verwundete stabilisierte, sondern auch erkannte, wann ein Befehl einen Menschen unnötig opfern würde, und widersprach, ohne die Kette zu sprengen. Das Schlechte an ihr ist dieselbe Eigenschaft: Sie trägt Entscheidungen zu lange mit sich und sagt erst zu Hause, was sie im Einsatz hätte sagen müssen.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Tuva begann als Sanitäterin in einem zivilen Rettungsdienst und war gut darin, unter Zeitdruck die eine entscheidende Minute zu gewinnen, statt Heldin zu spielen. Nach einem Absturz, bei dem sie einen Patienten entgegen der Anweisung nicht aufgab und dafür disziplinarisch verwarnt wurde, meldete sie sich freiwillig für militärische Verwendung und kam schließlich zu Black A.I.R. Ihr Kollege Jonas Holm war schneller, mutiger und bei Vorgesetzten beliebter, doch er brach unter wiederholter Belastung zusammen, während Tuva lernte, ihre Angst in Checklisten, Atemzügen und klaren Handgriffen zu ordnen. Sie wurde ausgewählt, weil sie in Simulationen nicht nur Verwundete stabilisierte, sondern auch erkannte, wann ein Befehl einen Menschen unnötig opfern würde, und widersprach, ohne die Kette zu sprengen. Das Schlechte an ihr ist dieselbe Eigenschaft: Sie trägt Entscheidungen zu lange mit sich und sagt erst zu Hause, was sie im Einsatz hätte sagen müssen.
 
 **Preis:** Der Preis ist ein Körper, der bei jedem Alarm schneller reagiert als ihr Verstand, und ein Privatleben, das immer wieder auf Bereitschaft wartet. Sie schläft schlecht vor Einsätzen, wacht bei Sirenen auf und hat Elin schon zweimal gebeten, ohne sie in Urlaub zu fahren, weil sie es nicht ertragen hätte, den Urlaub abzusagen. Außerdem weiß sie, dass ihre Akte einen Vermerk enthält, der sie für manche Beförderung ungeeignet macht: zu eigenständig, wenn Menschenleben auf dem Spiel stehen.
 
 **Andenken:** Sie trägt einen schlichten, verkratzten Metallanhänger mit den eingravierten Initialen ihres Vaters, den sie vor jedem Einsatz einmal zwischen Daumen und Zeigefinger dreht. Dazu kommt ein Stofffetzen aus Majas altem Schulranzen, längst ausgeblichen, den sie im Medikit versteckt und niemandem erklärt.
 
-**Beziehungen:** Mara Voss respektiert sie als Kommandantin, die Namen statt Nummern sieht, und Sofia würde ihr auch dann folgen, wenn sie innerlich widerspricht. Mit Braga verbindet sie eine wortkarge Verlässlichkeit, mit Ibarra ein ständiges, freundliches Kräftemessen um die letzte ruhige Minute vor dem Einsatz, und Andrade vertraut sie, weil er nie so tut, als sei Angst Schwäche. Elin ist ihr Anker, Maja ihr schlechtes Gewissen und Jonas Holm, inzwischen Ausbilder, der Freund, dem sie nie sagt, dass sie manchmal an seiner Stelle hätte scheitern sollen.
+**Beziehungen:** Mara Voss respektiert sie als Kommandantin, die Namen statt Nummern sieht, und Tuva würde ihr auch dann folgen, wenn sie innerlich widerspricht. Mit Braga verbindet sie eine wortkarge Verlässlichkeit, mit Ibarra ein ständiges, freundliches Kräftemessen um die letzte ruhige Minute vor dem Einsatz, und Andrade vertraut sie, weil er nie so tut, als sei Angst Schwäche. Elin ist ihr Anker, Maja ihr schlechtes Gewissen und Jonas Holm, inzwischen Ausbilder, der Freund, dem sie nie sagt, dass sie manchmal an seiner Stelle hätte scheitern sollen.
 
-**Hierarchie:** Über ihr stehen Mara Voss als unmittelbare Teamführerin, darüber Ibarra als koordinierende Instanz im PanO-Verbund und Braga als die erfahrene Stimme, deren Urteil Sofia auch ohne formale Weisung ernst nimmt; in Kestrel-Zusammenhängen ordnet sie sich außerdem Vivian Cross unter, wenn diese den Einsatz führt. Unter ihr stehen die erfundenen bzw. unterstellten Kameraden Nils Berg, der junge Sanitätshelfer, Priya Nair, die Funk- und Evakuierungskoordinatorin, und Tomas Ek, der Fahrer und Materialverantwortliche, denen sie klare Aufgaben, aber auch das Recht gibt, einen Fehler sofort zu melden.
+**Hierarchie:** Über ihr stehen Mara Voss als unmittelbare Teamführerin, darüber Ibarra als koordinierende Instanz im PanO-Verbund und Braga als die erfahrene Stimme, deren Urteil Tuva auch ohne formale Weisung ernst nimmt; in Kestrel-Zusammenhängen ordnet sie sich außerdem Vivian Cross unter, wenn diese den Einsatz führt. Unter ihr stehen die erfundenen bzw. unterstellten Kameraden Nils Berg, der junge Sanitätshelfer, Priya Nair, die Funk- und Evakuierungskoordinatorin, und Tomas Ek, der Fahrer und Materialverantwortliche, denen sie klare Aufgaben, aber auch das Recht gibt, einen Fehler sofort zu melden.
 
-**Roman: Listen-Verstärkung:** In den Missionen tritt Sofia als Listen-Verstärkung am Rand des Geschehens auf: Band 1 Mission 2 bei PanO sowie Band 2 Mission 1 und Mission 3 bei Kestrel. Sie ist dort keine Hauptfigur, sondern die Frau an der Evakuierungsroute, am Verwundetensammelpunkt oder an der Funkverbindung, deren Anwesenheit erklärt, warum Verletzte nicht einfach zurückbleiben. Ihre Szenen widersprechen dem Roman nicht, weil sie Lücken füllt, statt Entscheidungen der Hauptfiguren zu verändern. Listen: Band 1 Mission 2 PanO 300; Band 1 Mission 2 PanO 150; Band 2 Mission 1 Kestrel 300; Band 2 Mission 1 Kestrel 150; Band 2 Mission 3 Kestrel 300; Band 2 Mission 3 Kestrel 150.
+**Roman: Listen-Verstärkung:** In den Missionen tritt Tuva als Listen-Verstärkung am Rand des Geschehens auf: Band 1 Mission 2 bei PanO sowie Band 2 Mission 1 und Mission 3 bei Kestrel. Sie ist dort keine Hauptfigur, sondern die Frau an der Evakuierungsroute, am Verwundetensammelpunkt oder an der Funkverbindung, deren Anwesenheit erklärt, warum Verletzte nicht einfach zurückbleiben. Ihre Szenen widersprechen dem Roman nicht, weil sie Lücken füllt, statt Entscheidungen der Hauptfiguren zu verändern. Listen: Band 1 Mission 2 PanO 300; Band 1 Mission 2 PanO 150; Band 2 Mission 1 Kestrel 300; Band 2 Mission 1 Kestrel 150; Band 2 Mission 3 Kestrel 300; Band 2 Mission 3 Kestrel 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit kocht Sofia mit Elin zu aufwendige Gerichte aus wenigen Zutaten, hört alte schwedische Chormusik und geht mit Maja und deren Sohn in Parks, wo sie erstaunlich geduldig Drachen steigen lässt. Mit Braga und Andrade spielt sie Karten, mit Ibarra geht sie morgens schwimmen, und allein restauriert sie mechanische Uhren, weil Zahnräder wenigstens ehrlich zeigen, warum sie stehen. Sie trägt dann weiche Wollpullover, dunkle Jeans und abgetragene Stiefel, das Haar offen, ohne Waffe und ohne Rüstung, und wirkt zum ersten Mal nicht wie jemand, der auf einen Alarm wartet.
+**Freizeit:** In der Freizeit kocht Tuva mit Elin zu aufwendige Gerichte aus wenigen Zutaten, hört alte schwedische Chormusik und geht mit Maja und deren Sohn in Parks, wo sie erstaunlich geduldig Drachen steigen lässt. Mit Braga und Andrade spielt sie Karten, mit Ibarra geht sie morgens schwimmen, und allein restauriert sie mechanische Uhren, weil Zahnräder wenigstens ehrlich zeigen, warum sie stehen. Sie trägt dann weiche Wollpullover, dunkle Jeans und abgetragene Stiefel, das Haar offen, ohne Waffe und ohne Rüstung, und wirkt zum ersten Mal nicht wie jemand, der auf einen Alarm wartet.
 
 **Prompt-Profil:** Erwachsene Frau, 34 Jahre, groß und schlank-sehnig, aschblondes streng zurückgebundenes Haar, graugrüne Augen, schmale Narbe an linker Augenbraue, ruhiges nordisches Gesicht, schlichter Metallanhänger; in Dienstkleidung dunkle taktische Sanitäts-/Black-A.I.R.-Rüstung ohne Text und ohne Logo.
 
-![Referenzbild Sofia Lindqvist](../bilder/referenz/sheet-81.webp)
+![Referenzbild Tuva Sjöberg](../bilder/referenz/sheet-81.webp)
 
-*Referenzbild: Sofia Lindqvist*
+*Referenzbild: Tuva Sjöberg*
 
-![Stimmungsbild Sofia Lindqvist](../bilder/stimmung/sheet-81.webp)
+![Stimmungsbild Tuva Sjöberg](../bilder/stimmung/sheet-81.webp)
 
-*Stimmungsbild: Sofia Lindqvist im Einsatz*
+*Stimmungsbild: Tuva Sjöberg im Einsatz*
 
-![Freizeitbild Sofia Lindqvist](../bilder/freizeit/sheet-81-freizeit.webp)
+![Freizeitbild Tuva Sjöberg](../bilder/freizeit/sheet-81-freizeit.webp)
 
-*Freizeitbild: Sofia Lindqvist*
+*Freizeitbild: Tuva Sjöberg*
 
 ## 82. Anders Björk
 
@@ -4566,7 +4566,7 @@ Anders Björk ist 41 Jahre alt, stammt aus einer finnisch-schwedischen Familie v
 
 **Beziehungen:** Mara Voss vertraut Anders, weil er ihr nie eine geschönte Lage meldet, und er respektiert sie, weil sie seine Warnungen nicht als Feigheit abtut. Braga ist sein alter Kamerad für schlechte Witze und gute Deckung, Ibarra der Mann, mit dem er über Routen streitet, bis beide recht haben, und Andrade der Jüngere, dem er heimlich beibringt, wie man Verantwortung trägt, ohne hart zu werden. Aino und Lumi sind seine Familie im eigentlichen Sinn, Mikko die offene Tür, durch die er sich nicht mehr traut, und Erik Salmi der Freund, dessen Scheitern ihn bis heute warnt.
 
-**Hierarchie:** Über ihm stehen Mara Voss als Teamführerin, Ibarra als Koordinator für Bewegung und Versorgung und Braga als erfahrene Instanz, deren Wort bei riskanten Fahrten für Anders fast so viel zählt wie ein Befehl; bei Kestrel-Einsätzen kommt Vivian Cross als übergeordnete Einsatzleitung hinzu. Unter ihm stehen die unterstellten Kameraden Jussi Laine, Fahrer und zweiter Mechaniker, Marta Kowal, Verantwortliche für Energie und Ersatzteile, und Henrik Dahl, der junge Funker, der von Anders lernt, dass ein ruhiger Satz mehr wert ist als ein lauter.
+**Hierarchie:** Über ihm stehen Mara Voss als Teamführerin, Ibarra als Koordinator für Bewegung und Versorgung und Braga als erfahrene Instanz, deren Wort bei riskanten Fahrten für Anders fast so viel zählt wie ein Befehl; bei Kestrel-Einsätzen kommt Vivian Cross als übergeordnete Einsatzleitung hinzu. Unter ihm stehen die unterstellten Kameraden Jussi Laine, Fahrer und zweiter Mechaniker, Marta Kowal, Verantwortliche für Energie und Ersatzteile, und Torben Dahl, der junge Funker, der von Anders lernt, dass ein ruhiger Satz mehr wert ist als ein lauter.
 
 **Roman: Listen-Verstärkung:** Anders erscheint als Listen-Verstärkung in Band 1 Mission 5 bei PanO, in Band 2 Mission 1, Mission 3 und Mission 4 bei Kestrel sowie in Band 3 Mission 1, Mission 3 und Mission 5 bei den Gästen. Im Roman bleibt er Statist im besten Sinn: der Mann an Fahrzeug, Generator, Nachschubkiste oder Funkgerät, der dafür sorgt, dass Hauptfiguren überhaupt weiterkommen. Er verändert keine Romanentscheidung, aber seine Anwesenheit macht die Einsätze glaubwürdiger, weil jemand die unsichtbare Arbeit tut. Listen: Band 2 Mission 1 Kestrel 300; Band 2 Mission 1 Kestrel 150; Band 2 Mission 4 Kestrel 300; Band 2 Mission 5 Kestrel 300; Band 3 Mission 1 Gaeste 300; Band 3 Mission 3 Gaeste 300; Band 3 Mission 5 Gaeste 300.
 
@@ -4626,81 +4626,81 @@ Tango ist der Rufname einer ausgewachsenen, erwachsen wirkenden E-Drone der Shas
 
 *Freizeitbild: Tango (E-Drones)*
 
-## 84. Beatriz Rocha
+## 84. Susana Lopes
 
 **PanOceania · Fennec Fusiliers, Listen-Verstärkung**
 
-Beatriz Rocha ist 29 Jahre alt, in Porto auf der Erde geboren und über Verwandte auf Acontecimento in eine Welt hineingewachsen, in der Dienst, Familie und Stolz eng beieinanderliegen. Sie ist mittelgroß, drahtig und schnell, mit dunkelbraunem, meist geflochtenem Haar, olivfarbener Haut, lebhaften braunen Augen und einem Grinsen, das oft schneller ist als ihr Verstand. Beatriz wirkt offen und laut, doch sie beobachtet genau und merkt sich Schwächen, Wege und Gesichter mit einer Genauigkeit, die Vorgesetzte überrascht. Sie ist loyal bis zur Sturheit und muss lernen, dass nicht jeder Rückzug Verrat ist.
+Susana Lopes ist 29 Jahre alt, in Porto auf der Erde geboren und über Verwandte auf Acontecimento in eine Welt hineingewachsen, in der Dienst, Familie und Stolz eng beieinanderliegen. Sie ist mittelgroß, drahtig und schnell, mit dunkelbraunem, meist geflochtenem Haar, olivfarbener Haut, lebhaften braunen Augen und einem Grinsen, das oft schneller ist als ihr Verstand. Susana wirkt offen und laut, doch sie beobachtet genau und merkt sich Schwächen, Wege und Gesichter mit einer Genauigkeit, die Vorgesetzte überrascht. Sie ist loyal bis zur Sturheit und muss lernen, dass nicht jeder Rückzug Verrat ist.
 
-**Leben und Familie:** Ihre Mutter Teresa arbeitet als Köchin, ihr Vater Manuel war Hafenarbeiter und starb an einer Krankheit, die zu spät erkannt wurde, was Beatriz bis heute wütend auf jede Behörde macht. Sie hat zwei Brüder, Tiago und Rafael, die sie abwechselnd bewundern und für verrückt halten, und eine Großmutter, die ihr vor jedem Einsatz eine Nachricht schickt, in der Essen und Segen untrennbar sind. Beatriz ist mit der zivilen Kartografin Inês zusammen, die ihre Karten liebt und ihre Abwesenheiten hasst, aber gelernt hat, beides gleichzeitig zu tun. Kinder hat sie keine, doch sie ist die Tante, die bei Familienfesten auf dem Boden sitzt und Geschichten so erzählt, dass selbst Erwachsene zuhören.
+**Leben und Familie:** Ihre Mutter Teresa arbeitet als Köchin, ihr Vater Manuel war Hafenarbeiter und starb an einer Krankheit, die zu spät erkannt wurde, was Susana bis heute wütend auf jede Behörde macht. Sie hat zwei Brüder, Tiago und Rafael, die sie abwechselnd bewundern und für verrückt halten, und eine Großmutter, die ihr vor jedem Einsatz eine Nachricht schickt, in der Essen und Segen untrennbar sind. Susana ist mit der zivilen Kartografin Inês zusammen, die ihre Karten liebt und ihre Abwesenheiten hasst, aber gelernt hat, beides gleichzeitig zu tun. Kinder hat sie keine, doch sie ist die Tante, die bei Familienfesten auf dem Boden sitzt und Geschichten so erzählt, dass selbst Erwachsene zuhören.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Beatriz meldete sich jung zum Dienst, fiel bei den Fennec Fusiliers durch Ausdauer, Orientierung und einen fast unverschämten Mut auf und wurde gefördert, weil sie in Übungen Wege fand, die auf keiner Karte standen. Ihr Kollege Duarte Almeida war disziplinierter und schoss ruhiger, doch er wartete zu lange auf perfekte Bedingungen, während Beatriz handelte, meldete und notfalls korrigierte. Das Gute an ihr ist ihre Energie, die andere mitzieht; das Schlechte ist ihre Ungeduld, die sie einmal in eine Position brachte, aus der Braga sie herausholen musste, worüber sie noch immer nicht gern spricht. Sie wurde nicht Fennec, weil sie furchtlos wäre, sondern weil sie Angst in Bewegung verwandelt und danach ehrlich genug ist, Fehler zuzugeben.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Susana meldete sich jung zum Dienst, fiel bei den Fennec Fusiliers durch Ausdauer, Orientierung und einen fast unverschämten Mut auf und wurde gefördert, weil sie in Übungen Wege fand, die auf keiner Karte standen. Ihr Kollege Duarte Almeida war disziplinierter und schoss ruhiger, doch er wartete zu lange auf perfekte Bedingungen, während Susana handelte, meldete und notfalls korrigierte. Das Gute an ihr ist ihre Energie, die andere mitzieht; das Schlechte ist ihre Ungeduld, die sie einmal in eine Position brachte, aus der Braga sie herausholen musste, worüber sie noch immer nicht gern spricht. Sie wurde nicht Fennec, weil sie furchtlos wäre, sondern weil sie Angst in Bewegung verwandelt und danach ehrlich genug ist, Fehler zuzugeben.
 
-**Preis:** Der Preis ist eine Familie, die bei jeder Nachricht zusammenzuckt, und eine Partnerin, die gelernt hat, Abschiede nicht mehr feierlich zu machen. Beatriz hat Narben an Knie und Unterarm, einen Schlaf, der bei Geräuschen zerbricht, und die Gewohnheit, in Restaurants immer mit dem Rücken zur Wand zu sitzen. Außerdem weiß sie, dass ihr Ruf als mutig sie zu Einsätzen bringt, bei denen Mut allein nicht reicht.
+**Preis:** Der Preis ist eine Familie, die bei jeder Nachricht zusammenzuckt, und eine Partnerin, die gelernt hat, Abschiede nicht mehr feierlich zu machen. Susana hat Narben an Knie und Unterarm, einen Schlaf, der bei Geräuschen zerbricht, und die Gewohnheit, in Restaurants immer mit dem Rücken zur Wand zu sitzen. Außerdem weiß sie, dass ihr Ruf als mutig sie zu Einsätzen bringt, bei denen Mut allein nicht reicht.
 
 **Andenken:** Sie trägt ein geflochtenes Armband in verblasstem Rot, das ihre Großmutter ihr gegeben hat und das sie nur abnimmt, wenn es im Dienst wirklich stört. In ihrer Tasche steckt außerdem ein kleiner, glatter Stein aus dem Hafen von Porto, den Manuel ihr als Kind gab und der bei jedem Einsatz schwerer zu wiegen scheint.
 
-**Beziehungen:** Mara Voss ist für Beatriz die Kommandantin, deren Anerkennung sie sich verdienen will, ohne es zuzugeben, und deren Tadel sie ernster nimmt als jede Strafe. Braga ist der ältere Kamerad, der sie gerettet und danach nie damit geprahlt hat, Ibarra der ruhige Gegenpol zu ihrer Ungeduld und Andrade der Freund, mit dem sie lachen kann, ohne ihre Wachsamkeit zu verlieren. Inês ist ihre Liebe und ihre Erdung, Tiago und Rafael ihre Familie im Streit und im Stolz, und Duarte Almeida bleibt der Kollege, dessen Ruhe sie bewundert und dessen Zögern sie bis heute herausfordert.
+**Beziehungen:** Mara Voss ist für Susana die Kommandantin, deren Anerkennung sie sich verdienen will, ohne es zuzugeben, und deren Tadel sie ernster nimmt als jede Strafe. Braga ist der ältere Kamerad, der sie gerettet und danach nie damit geprahlt hat, Ibarra der ruhige Gegenpol zu ihrer Ungeduld und Andrade der Freund, mit dem sie lachen kann, ohne ihre Wachsamkeit zu verlieren. Inês ist ihre Liebe und ihre Erdung, Tiago und Rafael ihre Familie im Streit und im Stolz, und Duarte Almeida bleibt der Kollege, dessen Ruhe sie bewundert und dessen Zögern sie bis heute herausfordert.
 
-**Hierarchie:** Über ihr stehen Mara Voss als Teamführerin, Ibarra als Koordinator und Braga als erfahrene Instanz, deren Urteil Beatriz auch dann respektiert, wenn sie widersprechen möchte; bei Kestrel-Einsätzen steht zusätzlich Vivian Cross über ihr, wenn diese führt. Unter ihr stehen die unterstellten Kameraden Leonor Costa, junge Fusilierin und ihre Schattenpartnerin, Miguel Santos, Funker und Kartenassistent, und Ana Pires, Versorgung und Rückzugsicherung, denen Beatriz Mut beibringt, aber auch, wann man stehen bleibt.
+**Hierarchie:** Über ihr stehen Mara Voss als Teamführerin, Ibarra als Koordinator und Braga als erfahrene Instanz, deren Urteil Susana auch dann respektiert, wenn sie widersprechen möchte; bei Kestrel-Einsätzen steht zusätzlich Vivian Cross über ihr, wenn diese führt. Unter ihr stehen die unterstellten Kameraden Leonor Costa, junge Fusilierin und ihre Schattenpartnerin, Miguel Santos, Funker und Kartenassistent, und Ana Pires, Versorgung und Rückzugsicherung, denen Susana Mut beibringt, aber auch, wann man stehen bleibt.
 
-**Roman: Listen-Verstärkung:** Beatriz erscheint als Listen-Verstärkung in Band 1 Mission 1, Mission 2, Mission 4 und Mission 5 bei PanO, in Band 2 Mission 1 bis Mission 5 bei Kestrel sowie in Band 3 Mission 1 und Mission 3 bei den Gästen. Im Roman ist sie Statistin mit Wiedererkennungswert: die schnelle Fusilierin an Flanke, Tür oder Rückzugsweg, deren Anwesenheit Einsätze füllt, ohne Hauptfiguren ihre Entscheidungen abzunehmen. Sie darf gesehen, gehört und vermisst werden, aber sie löst keine Romanfrage allein. Listen: Band 1 Mission 1 PanO 300; Band 1 Mission 1 PanO 150; Band 1 Mission 2 PanO 300; Band 1 Mission 2 PanO 150; Band 2 Mission 1 Kestrel 300; Band 2 Mission 1 Kestrel 150; Band 2 Mission 2 Kestrel 300; Band 2 Mission 2 Kestrel 150; Band 2 Mission 3 Kestrel 300; Band 2 Mission 3 Kestrel 150; Band 2 Mission 4 Kestrel 300; Band 2 Mission 4 Kestrel 150; Band 3 Mission 1 Gaeste 300; Band 3 Mission 1 Gaeste 150.
+**Roman: Listen-Verstärkung:** Susana erscheint als Listen-Verstärkung in Band 1 Mission 1, Mission 2, Mission 4 und Mission 5 bei PanO, in Band 2 Mission 1 bis Mission 5 bei Kestrel sowie in Band 3 Mission 1 und Mission 3 bei den Gästen. Im Roman ist sie Statistin mit Wiedererkennungswert: die schnelle Fusilierin an Flanke, Tür oder Rückzugsweg, deren Anwesenheit Einsätze füllt, ohne Hauptfiguren ihre Entscheidungen abzunehmen. Sie darf gesehen, gehört und vermisst werden, aber sie löst keine Romanfrage allein. Listen: Band 1 Mission 1 PanO 300; Band 1 Mission 1 PanO 150; Band 1 Mission 2 PanO 300; Band 1 Mission 2 PanO 150; Band 2 Mission 1 Kestrel 300; Band 2 Mission 1 Kestrel 150; Band 2 Mission 2 Kestrel 300; Band 2 Mission 2 Kestrel 150; Band 2 Mission 3 Kestrel 300; Band 2 Mission 3 Kestrel 150; Band 2 Mission 4 Kestrel 300; Band 2 Mission 4 Kestrel 150; Band 3 Mission 1 Gaeste 300; Band 3 Mission 1 Gaeste 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit tanzt Beatriz mit Inês in kleinen Bars, kocht mit Teresa zu große Familienessen und spielt mit Tiago und Rafael Straßenfußball, bei dem niemand schont, nur weil sie im Dienst ist. Mit Leonor und Ana geht sie auf Märkte, mit Andrade hört sie Musik und streitet über alte Filme, und allein läuft sie morgens am Wasser entlang, bis ihr Kopf endlich leer ist. Sie trägt dann bunte Kleider oder Shorts und weite Hemden, das Haar offen, ohne Waffe und ohne Rüstung, und lacht so laut, dass man fast vergisst, wie wachsam sie bleibt.
+**Freizeit:** In der Freizeit tanzt Susana mit Inês in kleinen Bars, kocht mit Teresa zu große Familienessen und spielt mit Tiago und Rafael Straßenfußball, bei dem niemand schont, nur weil sie im Dienst ist. Mit Leonor und Ana geht sie auf Märkte, mit Andrade hört sie Musik und streitet über alte Filme, und allein läuft sie morgens am Wasser entlang, bis ihr Kopf endlich leer ist. Sie trägt dann bunte Kleider oder Shorts und weite Hemden, das Haar offen, ohne Waffe und ohne Rüstung, und lacht so laut, dass man fast vergisst, wie wachsam sie bleibt.
 
 **Prompt-Profil:** Erwachsene Frau, 29 Jahre, mittelgroß und drahtig, dunkelbraunes geflochtenes Haar, olivfarbene Haut, lebhafte braune Augen, selbstbewusstes Grinsen, verblasst rotes geflochtenes Armband; in Dienstkleidung leichte Fennec-Fusilier-Rüstung ohne Text und ohne Logo.
 
-![Referenzbild Beatriz Rocha](../bilder/referenz/sheet-84.webp)
+![Referenzbild Susana Lopes](../bilder/referenz/sheet-84.webp)
 
-*Referenzbild: Beatriz Rocha*
+*Referenzbild: Susana Lopes*
 
-![Stimmungsbild Beatriz Rocha](../bilder/stimmung/sheet-84.webp)
+![Stimmungsbild Susana Lopes](../bilder/stimmung/sheet-84.webp)
 
-*Stimmungsbild: Beatriz Rocha im Einsatz*
+*Stimmungsbild: Susana Lopes im Einsatz*
 
-![Freizeitbild Beatriz Rocha](../bilder/freizeit/sheet-84-freizeit.webp)
+![Freizeitbild Susana Lopes](../bilder/freizeit/sheet-84-freizeit.webp)
 
-*Freizeitbild: Beatriz Rocha*
+*Freizeitbild: Susana Lopes*
 
-## 85. Tomás Almeida
+## 85. Gil Pacheco
 
 **PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung**
 
-Tomás Almeida ist 36 Jahre alt, in Porto geboren und auf Acontecimento aufgewachsen, wo sein Vater Tunnel für Bergbaukonsortien sprengte. Er ist mittelgroß, sehnig, mit olivfarbener Haut, dunklen Locken, die an den Schläfen schon grau werden, und einer alten Brandnarbe am linken Unterarm. Tomás spricht leise, zählt beim Nachdenken unwillkürlich mit den Fingern und wirkt auf Fremde fast schüchtern. Wer mit ihm gearbeitet hat, weiß: Niemand im Trupp bleibt ruhiger, wenn ein Zünder nicht tut, was er soll.
+Gil Pacheco ist 36 Jahre alt, in Porto geboren und auf Acontecimento aufgewachsen, wo sein Vater Tunnel für Bergbaukonsortien sprengte. Er ist mittelgroß, sehnig, mit olivfarbener Haut, dunklen Locken, die an den Schläfen schon grau werden, und einer alten Brandnarbe am linken Unterarm. Gil spricht leise, zählt beim Nachdenken unwillkürlich mit den Fingern und wirkt auf Fremde fast schüchtern. Wer mit ihm gearbeitet hat, weiß: Niemand im Trupp bleibt ruhiger, wenn ein Zünder nicht tut, was er soll.
 
-**Leben und Familie:** Seine Mutter Inês betreibt in Porto eine kleine Konditorei, die Tomás bei jedem Heimaturlaub mit Geld und schlechtem Gewissen versorgt; sein Vater starb, als Tomás siebzehn war, bei einem Einsturz, den ein billig verlegter Sprengsatz ausgelöst hatte. Verheiratet ist er mit der Kartografin Beatriz, die auf Acontecimento Vermessungsdrohnen fliegt und seine Einsätze mit einer Mischung aus Liebe und kalter Wut erträgt. Die beiden haben eine neunjährige Tochter, Leonor, die ihm Zeichnungen von Brücken schickt und darauf besteht, dass er jede einzelne in der Innentasche seiner Weste trägt. Zuhause ist Tomás der Mann, der tropfende Hähne repariert, zu viel Knoblauch ins Essen gibt und nachts manchmal aufwacht, weil er im Traum eine Leitung falsch verlegt hat.
+**Leben und Familie:** Seine Mutter Inês betreibt in Porto eine kleine Konditorei, die Gil bei jedem Heimaturlaub mit Geld und schlechtem Gewissen versorgt; sein Vater starb, als Gil siebzehn war, bei einem Einsturz, den ein billig verlegter Sprengsatz ausgelöst hatte. Verheiratet ist er mit der Kartografin Beatriz, die auf Acontecimento Vermessungsdrohnen fliegt und seine Einsätze mit einer Mischung aus Liebe und kalter Wut erträgt. Die beiden haben eine neunjährige Tochter, Leonor, die ihm Zeichnungen von Brücken schickt und darauf besteht, dass er jede einzelne in der Innentasche seiner Weste trägt. Zuhause ist Gil der Mann, der tropfende Hähne repariert, zu viel Knoblauch ins Essen gibt und nachts manchmal aufwacht, weil er im Traum eine Leitung falsch verlegt hat.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Tomás lernte das Sprenghandwerk nicht bei der Armee, sondern im Bergbau, wo er mit zwanzig schon Ladungen setzte, die andere nur aus dem Lehrbuch kannten. Als PanOceania nach einem Anschlag auf eine Orbitalstation verdeckte Demo-Spezialisten suchte, fiel er nicht durch Mut auf, sondern durch seine Weigerung, eine Übungsladung zu zünden, deren Rückmeldung ihm falsch vorkam – sie war es, und der Prüfer notierte seinen Namen. Sein Kollege Duarte, schneller, lauter und ehrgeiziger, bekam die sichtbaren Einsätze und die Orden; Tomás bekam die Aufträge, von denen niemand erfahren durfte, weil er der Einzige war, der auch unter Beschuss noch einmal maß, statt zu raten. Das Gute: Er hat in zwölf Jahren keinen Kameraden durch eigene Ladungen verloren. Das Schlechte: Er hat zweimal Befehle zum sofortigen Zünden verweigert und trägt zwei Vermerke in der Akte, die jede Beförderung über seinen jetzigen Rang hinaus blockieren. Er wurde Firefly, weil er Sprengstoff behandelt wie sein Vater – als Handwerk mit Folgen –, und nicht Duarte, weil Duarte ihn behandelt wie ein Feuerwerk.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Gil lernte das Sprenghandwerk nicht bei der Armee, sondern im Bergbau, wo er mit zwanzig schon Ladungen setzte, die andere nur aus dem Lehrbuch kannten. Als PanOceania nach einem Anschlag auf eine Orbitalstation verdeckte Demo-Spezialisten suchte, fiel er nicht durch Mut auf, sondern durch seine Weigerung, eine Übungsladung zu zünden, deren Rückmeldung ihm falsch vorkam – sie war es, und der Prüfer notierte seinen Namen. Sein Kollege Duarte, schneller, lauter und ehrgeiziger, bekam die sichtbaren Einsätze und die Orden; Gil bekam die Aufträge, von denen niemand erfahren durfte, weil er der Einzige war, der auch unter Beschuss noch einmal maß, statt zu raten. Das Gute: Er hat in zwölf Jahren keinen Kameraden durch eigene Ladungen verloren. Das Schlechte: Er hat zweimal Befehle zum sofortigen Zünden verweigert und trägt zwei Vermerke in der Akte, die jede Beförderung über seinen jetzigen Rang hinaus blockieren. Er wurde Firefly, weil er Sprengstoff behandelt wie sein Vater – als Handwerk mit Folgen –, und nicht Duarte, weil Duarte ihn behandelt wie ein Feuerwerk.
 
-**Preis:** Der Preis ist die Stille danach: Tomás hört auf dem linken Ohr nur noch gedämpft, schläft ohne Ohrstöpsel gegen das Pfeifen kaum ein und kann Leonors Schulaufführungen nur besuchen, wenn kein Einsatz dazwischenkommt – was oft genug geschieht. Beatriz hat ihm einmal gesagt, sie sei mit einem Mann verheiratet, den sie hauptsächlich an seinen Abwesenheiten erkenne. Er weiß, dass sie recht hat, und meldet sich trotzdem freiwillig, wenn ein Trupp ohne Demo-Spezialisten losmuss.
+**Preis:** Der Preis ist die Stille danach: Gil hört auf dem linken Ohr nur noch gedämpft, schläft ohne Ohrstöpsel gegen das Pfeifen kaum ein und kann Leonors Schulaufführungen nur besuchen, wenn kein Einsatz dazwischenkommt – was oft genug geschieht. Beatriz hat ihm einmal gesagt, sie sei mit einem Mann verheiratet, den sie hauptsächlich an seinen Abwesenheiten erkenne. Er weiß, dass sie recht hat, und meldet sich trotzdem freiwillig, wenn ein Trupp ohne Demo-Spezialisten losmuss.
 
 **Andenken:** In seiner Westentasche trägt er neben Leonors Brückenzeichnungen den verbogenen Messingzünder aus dem Stollen, in dem sein Vater starb – nicht als Talisman, sondern als Mahnung, dass Eile tötet. Dazu kommt ein kleines, abgegriffenes Notizbuch, in dem jede Ladung seines Lebens mit Datum, Ort und Ergebnis steht; die letzte Seite ist für den Eintrag reserviert, den er nie schreiben will.
 
-**Beziehungen:** Mara Voss vertraut ihm blind, seit er in einem Containerhafen eine Ladung entschärfte, statt den befohlenen Sprengsatz zu legen, und damit ihren ganzen Trupp rettete. Mit Freya Nilsen verbindet ihn eine ruhige, fast geschwisterliche Arbeitsfreundschaft; sie ist die Einzige, die seine Zählerei mit den Fingern nicht nervös macht. Rafael Costa nennt ihn „Professor“ und meint es als Kompliment, auch wenn Tomás es nie zugeben würde. Zuhause hält Beatriz die Familie zusammen und lässt ihn spüren, dass das kein Naturgesetz ist.
+**Beziehungen:** Mara Voss vertraut ihm blind, seit er in einem Containerhafen eine Ladung entschärfte, statt den befohlenen Sprengsatz zu legen, und damit ihren ganzen Trupp rettete. Mit Freya Nilsen verbindet ihn eine ruhige, fast geschwisterliche Arbeitsfreundschaft; sie ist die Einzige, die seine Zählerei mit den Fingern nicht nervös macht. Xavier Serpa nennt ihn „Professor“ und meint es als Kompliment, auch wenn Gil es nie zugeben würde. Zuhause hält Beatriz die Familie zusammen und lässt ihn spüren, dass das kein Naturgesetz ist.
 
-**Hierarchie:** Über ihm stehen drei Stufen: unmittelbar Mara Voss als Teamführerin im Einsatz, darüber Ibarra, der die verdeckten Verstärkungen koordiniert und Tomás' Verweigerungsvermerke kennt, und darüber Braga, der über Einsätze entscheidet, die offiziell nie stattgefunden haben; bei Kestrel-Einsätzen tritt Vivian Cross an die Stelle der Koordination. Unter ihm stehen drei Stufen: die Sprenggehilfin Inês Duarte (keine Verwandte, worüber beide Witze machen), darunter der junge Pionier Martim Rocha, der seine Ladungen trägt und noch lernt, langsam zu sein, und darunter die Drohnenbetreuerin Sofia Leal, die seine Sensoren wartet und ihm widerspricht, wenn die Werte nicht stimmen – genau dafür schätzt er sie.
+**Hierarchie:** Über ihm stehen drei Stufen: unmittelbar Mara Voss als Teamführerin im Einsatz, darüber Ibarra, der die verdeckten Verstärkungen koordiniert und Gil' Verweigerungsvermerke kennt, und darüber Braga, der über Einsätze entscheidet, die offiziell nie stattgefunden haben; bei Kestrel-Einsätzen tritt Vivian Cross an die Stelle der Koordination. Unter ihm stehen drei Stufen: die Sprenggehilfin Inês Duarte (keine Verwandte, worüber beide Witze machen), darunter der junge Pionier Martim Rocha, der seine Ladungen trägt und noch lernt, langsam zu sein, und darunter die Drohnenbetreuerin Sofia Leal, die seine Sensoren wartet und ihm widerspricht, wenn die Werte nicht stimmen – genau dafür schätzt er sie.
 
-**Roman: Listen-Verstärkung:** In Band 1 ist Tomás als Statist der Verstärkung in den Missionen 1, 2 und 4 anwesend: Man sieht ihn am Rand der Containerreihen Leitungen verlegen, im Hintergrund eine Tür sprengen, die der Haupttrupp dann durchschreitet, und einmal nur seine ruhige Stimme über Funk, die Mara Voss eine Wartezeit abringt. In Band 2 taucht er in den Kestrel-Missionen 1, 4 und 5 als geliehener Spezialist auf, der Vivian Cross' Leuten den Weg freimacht, ohne je im Zentrum zu stehen. In Band 3, Mission 5, ist er als Gast-Verstärkung dabei, älter, grauer und immer noch der Mann, den man ruft, wenn etwas kontrolliert verschwinden muss. Keine dieser Anwesenheiten verändert die Handlung des Romans; sie geben den Missionen nur das Gewicht von Leuten, die abseits der Kamera ihre Arbeit tun. Listen: Band 1 Mission 1 PanO 300; Band 1 Mission 1 PanO 150; Band 1 Mission 2 PanO 300; Band 1 Mission 2 PanO 150; Band 1 Mission 4 PanO 300; Band 1 Mission 4 PanO 150; Band 2 Mission 5 Kestrel 300; Band 2 Mission 5 Kestrel 150.
+**Roman: Listen-Verstärkung:** In Band 1 ist Gil als Statist der Verstärkung in den Missionen 1, 2 und 4 anwesend: Man sieht ihn am Rand der Containerreihen Leitungen verlegen, im Hintergrund eine Tür sprengen, die der Haupttrupp dann durchschreitet, und einmal nur seine ruhige Stimme über Funk, die Mara Voss eine Wartezeit abringt. In Band 2 taucht er in den Kestrel-Missionen 1, 4 und 5 als geliehener Spezialist auf, der Vivian Cross' Leuten den Weg freimacht, ohne je im Zentrum zu stehen. In Band 3, Mission 5, ist er als Gast-Verstärkung dabei, älter, grauer und immer noch der Mann, den man ruft, wenn etwas kontrolliert verschwinden muss. Keine dieser Anwesenheiten verändert die Handlung des Romans; sie geben den Missionen nur das Gewicht von Leuten, die abseits der Kamera ihre Arbeit tun. Listen: Band 1 Mission 1 PanO 300; Band 1 Mission 1 PanO 150; Band 1 Mission 2 PanO 300; Band 1 Mission 2 PanO 150; Band 1 Mission 4 PanO 300; Band 1 Mission 4 PanO 150; Band 2 Mission 5 Kestrel 300; Band 2 Mission 5 Kestrel 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit kocht Tomás für andere, am liebsten Bacalhau nach dem Rezept seiner Mutter, und lädt dazu Freya Nilsen und Rafael Costa in die kleine Gemeinschaftsküche der Unterkunft ein, wo beide mehr essen, als sie zugeben. Mit Beatriz und Leonor geht er, wenn er zuhause ist, an den Fluss, wo Leonor Steine flitscht und er so tut, als könne er es besser. Er trägt dann eine ausgewaschene dunkelgrüne Strickjacke über einem weißen Hemd, die Ärmel hochgekrempelt, sodass die Brandnarbe sichtbar ist. Sein Hobby ist das Restaurieren alter mechanischer Uhren, weil in ihnen alles zählt, nichts explodiert und man jeden Fehler rückgängig machen kann.
+**Freizeit:** In der Freizeit kocht Gil für andere, am liebsten Bacalhau nach dem Rezept seiner Mutter, und lädt dazu Freya Nilsen und Xavier Serpa in die kleine Gemeinschaftsküche der Unterkunft ein, wo beide mehr essen, als sie zugeben. Mit Beatriz und Leonor geht er, wenn er zuhause ist, an den Fluss, wo Leonor Steine flitscht und er so tut, als könne er es besser. Er trägt dann eine ausgewaschene dunkelgrüne Strickjacke über einem weißen Hemd, die Ärmel hochgekrempelt, sodass die Brandnarbe sichtbar ist. Sein Hobby ist das Restaurieren alter mechanischer Uhren, weil in ihnen alles zählt, nichts explodiert und man jeden Fehler rückgängig machen kann.
 
 **Prompt-Profil:** 36-year-old Portuguese man, olive skin, dark curly hair greying at the temples, short stubble beard, calm brown eyes, old burn scar on left forearm, lean build, quiet thoughtful expression
 
-![Referenzbild Tomás Almeida](../bilder/referenz/sheet-85.webp)
+![Referenzbild Gil Pacheco](../bilder/referenz/sheet-85.webp)
 
-*Referenzbild: Tomás Almeida*
+*Referenzbild: Gil Pacheco*
 
-![Stimmungsbild Tomás Almeida](../bilder/stimmung/sheet-85.webp)
+![Stimmungsbild Gil Pacheco](../bilder/stimmung/sheet-85.webp)
 
-*Stimmungsbild: Tomás Almeida im Einsatz*
+*Stimmungsbild: Gil Pacheco im Einsatz*
 
-![Freizeitbild Tomás Almeida](../bilder/freizeit/sheet-85-freizeit.webp)
+![Freizeitbild Gil Pacheco](../bilder/freizeit/sheet-85-freizeit.webp)
 
-*Freizeitbild: Tomás Almeida*
+*Freizeitbild: Gil Pacheco*
 
 ## 86. Freya Nilsen
 
@@ -4716,7 +4716,7 @@ Freya Nilsen ist 29 Jahre alt, geboren in Tromsø und auf Svalarheima in einer S
 
 **Andenken:** An ihrem Handgelenk trägt sie ein schmales Lederband mit einem kleinen, verbeulten Karabiner aus ihrer Lawinenzeit – dem ersten, mit dem sie sich in einen Hang abseilte, um eine Ladung zu setzen. In ihrer Spindtüre klebt ein Foto ihrer Eltern vor der Werkstatt, daneben, mit Klebeband befestigt, die Speisekarte des einzigen Cafés in ihrer Heimatstadt, als Versprechen an sich selbst, dass es ein Danach gibt.
 
-**Beziehungen:** Mit Tomás Almeida arbeitet sie wie mit einem Bruder: Er misst, sie improvisiert, und beide wissen, wann der andere recht hat. Rafael Costa ist ihr Sparringspartner im wörtlichen Sinn – sie trainieren zusammen Nahkampf und streiten danach freundschaftlich über Musik. Mara Voss gegenüber ist sie loyal bis zur Sturheit, seit Mara sie nach ihrer Verletzung gegen den Rat der Personalabteilung im Trupp hielt. Vivian Cross respektiert sie als Kestrel-Koordinatorin, findet sie aber zu glatt; Freya traut Leuten, deren Hände man ansieht, dass sie gearbeitet haben.
+**Beziehungen:** Mit Gil Pacheco arbeitet sie wie mit einem Bruder: Er misst, sie improvisiert, und beide wissen, wann der andere recht hat. Xavier Serpa ist ihr Sparringspartner im wörtlichen Sinn – sie trainieren zusammen Nahkampf und streiten danach freundschaftlich über Musik. Mara Voss gegenüber ist sie loyal bis zur Sturheit, seit Mara sie nach ihrer Verletzung gegen den Rat der Personalabteilung im Trupp hielt. Vivian Cross respektiert sie als Kestrel-Koordinatorin, findet sie aber zu glatt; Freya traut Leuten, deren Hände man ansieht, dass sie gearbeitet haben.
 
 **Hierarchie:** Über ihr stehen drei Stufen: unmittelbar Mara Voss als Teamführerin, darüber Ibarra für die Koordination der verdeckten Verstärkungen, der Freyas Risikobereitschaft regelmäßig in Berichten vermerkt, und darüber Andrade, der ihre Einsätze genehmigt und ihre Akte mit den Verletzungen kennt; bei Kestrel-Einsätzen koordiniert Vivian Cross an Ibarras Stelle. Unter ihr stehen drei Stufen: der Sprenggehilfe Erik Solberg, ein Landsmann, dem sie beibringt, dass Mut ohne Rückzugslinie Dummheit ist, darunter die Pionierin Lina Haugen, die ihre Ladungen vorbereitet und ihre Handschuhe bereithält, und darunter der Funker Nils Berg, der ihre knappen Lagebilder in Sätze übersetzt, die auch ein Stab versteht.
 
@@ -4724,7 +4724,7 @@ Freya Nilsen ist 29 Jahre alt, geboren in Tromsø und auf Svalarheima in einer S
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** Freya klettert in der Freizeit an künstlichen Wänden und, wenn es die Station erlaubt, an echten Felsen, am liebsten mit Rafael Costa, der ihr sichert und dabei ununterbrochen redet. Mit Tomás Almeida isst sie in der Gemeinschaftsküche und lässt sich von ihm bekochen, was sie mit selbst gebackenem, meist zu hartem Brot vergilt. Sie trägt dann eine rote Fleecejacke über einem grauen Wollpullover und ihre Haare offen, was sie zehn Jahre jünger wirken lässt. Ihr stilles Hobby ist Stricken – Schals für ihre Freundinnen, nie für sich selbst –, weil es die steifen Finger beweglich hält und weil niemand einer Sprengspezialistin glaubt, dass sie es tut.
+**Freizeit:** Freya klettert in der Freizeit an künstlichen Wänden und, wenn es die Station erlaubt, an echten Felsen, am liebsten mit Xavier Serpa, der ihr sichert und dabei ununterbrochen redet. Mit Gil Pacheco isst sie in der Gemeinschaftsküche und lässt sich von ihm bekochen, was sie mit selbst gebackenem, meist zu hartem Brot vergilt. Sie trägt dann eine rote Fleecejacke über einem grauen Wollpullover und ihre Haare offen, was sie zehn Jahre jünger wirken lässt. Ihr stilles Hobby ist Stricken – Schals für ihre Freundinnen, nie für sich selbst –, weil es die steifen Finger beweglich hält und weil niemand einer Sprengspezialistin glaubt, dass sie es tut.
 
 **Prompt-Profil:** 29-year-old Norwegian woman, tall athletic build, very pale skin with freckles across nose and shoulders, ice-blue eyes, platinum blonde hair in a long braid, two stiff fingers on right hand, direct confident expression
 
@@ -4740,157 +4740,157 @@ Freya Nilsen ist 29 Jahre alt, geboren in Tromsø und auf Svalarheima in einer S
 
 *Freizeitbild: Freya Nilsen*
 
-## 87. Rafael Costa
+## 87. Xavier Serpa
 
 **PanOceania · Fireflies Clandestine Demo Squad, Listen-Verstärkung**
 
-Rafael Costa ist 41 Jahre alt, auf Neoterra geboren, in einer Familie mit Wurzeln in Rio de Janeiro, die seit drei Generationen Ingenieure, Musiker und mindestens einen berüchtigten Schmuggler hervorgebracht hat. Er ist breit gebaut, braunhäutig, mit rasiertem Kopf, dichtem schwarzem Bart mit ersten grauen Strähnen und einem Lächeln, das Räume entspannt, bevor er ein Wort sagt. Rafael redet viel, gestikuliert mehr und kennt zu jedem Sprengstoff eine Geschichte. Wer ihn für einen bloßen Spaßvogel hält, hat ihn noch nie eine Ladung berechnen sehen.
+Xavier Serpa ist 41 Jahre alt, auf Neoterra geboren, in einer Familie mit Wurzeln in Rio de Janeiro, die seit drei Generationen Ingenieure, Musiker und mindestens einen berüchtigten Schmuggler hervorgebracht hat. Er ist breit gebaut, braunhäutig, mit rasiertem Kopf, dichtem schwarzem Bart mit ersten grauen Strähnen und einem Lächeln, das Räume entspannt, bevor er ein Wort sagt. Xavier redet viel, gestikuliert mehr und kennt zu jedem Sprengstoff eine Geschichte. Wer ihn für einen bloßen Spaßvogel hält, hat ihn noch nie eine Ladung berechnen sehen.
 
-**Leben und Familie:** Seine Frau Camila ist Chirurgin auf Neoterra und die einzige Person, vor der Rafael nicht den Unerschütterlichen spielt; die beiden haben Zwillinge, Miguel und Alice, zwölf Jahre alt, die ihn per Videonachricht über Schule, Fußball und ihre Mutter auf dem Laufenden halten. Seine Eltern leben noch, führen ein Restaurant und halten seine Arbeit für eine Phase, die seit zwanzig Jahren andauert. Rafael schickt den größten Teil seines Soldes nach Hause, nicht aus Pflicht, sondern weil er weiß, dass seine Abwesenheit dort eine Lücke reißt, die Geld wenigstens teilweise füllt. Zuhause ist er der Vater, der zu laut lacht, zu spät kommt und jede Verspätung mit einer Geschichte gutmacht, die seine Kinder längst durchschauen und trotzdem hören wollen.
+**Leben und Familie:** Seine Frau Camila ist Chirurgin auf Neoterra und die einzige Person, vor der Xavier nicht den Unerschütterlichen spielt; die beiden haben Zwillinge, Miguel und Alice, zwölf Jahre alt, die ihn per Videonachricht über Schule, Fußball und ihre Mutter auf dem Laufenden halten. Seine Eltern leben noch, führen ein Restaurant und halten seine Arbeit für eine Phase, die seit zwanzig Jahren andauert. Xavier schickt den größten Teil seines Soldes nach Hause, nicht aus Pflicht, sondern weil er weiß, dass seine Abwesenheit dort eine Lücke reißt, die Geld wenigstens teilweise füllt. Zuhause ist er der Vater, der zu laut lacht, zu spät kommt und jede Verspätung mit einer Geschichte gutmacht, die seine Kinder längst durchschauen und trotzdem hören wollen.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Rafael begann als Pionier bei den regulären Streitkräften und fiel durch eine Kombination auf, die selten ist: Er konnte Ladungen berechnen wie ein Ingenieur und Menschen beruhigen wie ein Barkeeper. Bei einer Geiselbefreiung sprengte er eine Wand so dosiert, dass die Geiseln nur Staub abbekamen – der Bericht darüber landete bei den Fireflies, bevor Rafael wusste, dass es sie gibt. Sein Kollege Sérgio, der bessere Schütze und der diszipliniertere Soldat, wurde nicht genommen, weil er in der Auswahlübung einen Befehl ausführte, den er als falsch erkannt hatte; Rafael hatte ihn verweigert und begründet, und genau das suchte die Einheit. Das Gute: Er bringt Trupps durch Türen, die es vorher nicht gab, und hält dabei die Moral oben, wenn es dunkel wird. Das Schlechte: Er trägt eine alte Rückenverletzung und einen Tinnitus, die er mit Witzen überspielt, und er hat einmal einen Kameraden verloren, dessen Ladung er geprüft hatte – ein Fehler in der Zuleitung, den er sich bis heute nicht verziehen hat, obwohl die Untersuchung ihn entlastete. Er wurde Firefly, weil er Zerstörung präzise und Menschen ruhig halten kann; Sérgio wurde Ausbilder und ist damit, wie Rafael sagt, der Klügere von beiden.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Xavier begann als Pionier bei den regulären Streitkräften und fiel durch eine Kombination auf, die selten ist: Er konnte Ladungen berechnen wie ein Ingenieur und Menschen beruhigen wie ein Barkeeper. Bei einer Geiselbefreiung sprengte er eine Wand so dosiert, dass die Geiseln nur Staub abbekamen – der Bericht darüber landete bei den Fireflies, bevor Xavier wusste, dass es sie gibt. Sein Kollege Sérgio, der bessere Schütze und der diszipliniertere Soldat, wurde nicht genommen, weil er in der Auswahlübung einen Befehl ausführte, den er als falsch erkannt hatte; Xavier hatte ihn verweigert und begründet, und genau das suchte die Einheit. Das Gute: Er bringt Trupps durch Türen, die es vorher nicht gab, und hält dabei die Moral oben, wenn es dunkel wird. Das Schlechte: Er trägt eine alte Rückenverletzung und einen Tinnitus, die er mit Witzen überspielt, und er hat einmal einen Kameraden verloren, dessen Ladung er geprüft hatte – ein Fehler in der Zuleitung, den er sich bis heute nicht verziehen hat, obwohl die Untersuchung ihn entlastete. Er wurde Firefly, weil er Zerstörung präzise und Menschen ruhig halten kann; Sérgio wurde Ausbilder und ist damit, wie Xavier sagt, der Klügere von beiden.
 
-**Preis:** Der Preis ist ein Körper, der älter ist als seine Jahre: Der Rücken meldet sich bei jedem Wetterwechsel, das Pfeifen im Ohr wird lauter, und Camila hat ihm eine Frist gesetzt – nicht als Ultimatum, sondern als ärztliche Tatsache, dass er in wenigen Jahren nicht mehr einsatzfähig sein wird. Dazu kommen die verpassten Jahre der Zwillinge, die er in Videos nachholt, statt sie zu erleben. Rafael weiß, dass der Abschied von der Einheit ihn härter treffen wird als jeder Einsatz, und schiebt den Gedanken mit einem Witz beiseite, der immer schlechter wird.
+**Preis:** Der Preis ist ein Körper, der älter ist als seine Jahre: Der Rücken meldet sich bei jedem Wetterwechsel, das Pfeifen im Ohr wird lauter, und Camila hat ihm eine Frist gesetzt – nicht als Ultimatum, sondern als ärztliche Tatsache, dass er in wenigen Jahren nicht mehr einsatzfähig sein wird. Dazu kommen die verpassten Jahre der Zwillinge, die er in Videos nachholt, statt sie zu erleben. Xavier weiß, dass der Abschied von der Einheit ihn härter treffen wird als jeder Einsatz, und schiebt den Gedanken mit einem Witz beiseite, der immer schlechter wird.
 
 **Andenken:** In seiner Ausrüstung steckt ein abgewetztes Foto der Zwillinge als Kleinkinder, auf der Rückseite Camilas Handschrift: „Komm zurück, du Idiot.“ Dazu trägt er den verbogenen Löffel aus dem Restaurant seiner Eltern, mit dem er als Junge heimlich Soße probierte – sein Glücksbringer, über den er sich selbst lustig macht und den er trotzdem nie zurücklässt.
 
-**Beziehungen:** Freya Nilsen ist seine Trainings- und Streitpartnerin; er sichert sie beim Klettern und erträgt ihre Musikkommentare mit Würde. Tomás Almeida nennt er „Professor“ und vertraut dessen Messungen mehr als seinen eigenen, was er nie laut zugeben würde. Mara Voss gegenüber ist er der Mann für die Stimmung und für die Tür, in dieser Reihenfolge, wenn es nach ihm geht – sie sieht es umgekehrt und hat meistens recht. Ibarra, sein Koordinator, hält ihn für unersetzlich und für ein disziplinarisches Risiko, beides zu Recht.
+**Beziehungen:** Freya Nilsen ist seine Trainings- und Streitpartnerin; er sichert sie beim Klettern und erträgt ihre Musikkommentare mit Würde. Gil Pacheco nennt er „Professor“ und vertraut dessen Messungen mehr als seinen eigenen, was er nie laut zugeben würde. Mara Voss gegenüber ist er der Mann für die Stimmung und für die Tür, in dieser Reihenfolge, wenn es nach ihm geht – sie sieht es umgekehrt und hat meistens recht. Ibarra, sein Koordinator, hält ihn für unersetzlich und für ein disziplinarisches Risiko, beides zu Recht.
 
-**Hierarchie:** Über ihm stehen drei Stufen: unmittelbar Mara Voss als Teamführerin, die seine Witze dosiert wie seine Ladungen, darüber Ibarra, der die verdeckten Verstärkungen koordiniert und Rafaels Akte mit Rücken und Tinnitus kennt, und darüber Braga, der über die Einsätze entscheidet, die es offiziell nicht gibt; bei Kestrel-Einsätzen tritt Vivian Cross an die Stelle der Koordination. Unter ihm stehen drei Stufen: die Sprenggehilfin Paula Ribeiro, die seine Berechnungen gegenprüft und ihn beim Namen nennt, wenn er Schmerzen überspielt, darunter der Pionier João Ferreira, der seine schwere Ausrüstung trägt, damit der Rücken es nicht muss, und darunter die Sanitäterin Marta Vieira, die ihn nach jedem Einsatz untersucht und seine Ausreden auswendig kennt.
+**Hierarchie:** Über ihm stehen drei Stufen: unmittelbar Mara Voss als Teamführerin, die seine Witze dosiert wie seine Ladungen, darüber Ibarra, der die verdeckten Verstärkungen koordiniert und Xaviers Akte mit Rücken und Tinnitus kennt, und darüber Braga, der über die Einsätze entscheidet, die es offiziell nicht gibt; bei Kestrel-Einsätzen tritt Vivian Cross an die Stelle der Koordination. Unter ihm stehen drei Stufen: die Sprenggehilfin Paula Ribeiro, die seine Berechnungen gegenprüft und ihn beim Namen nennt, wenn er Schmerzen überspielt, darunter der Pionier João Ferreira, der seine schwere Ausrüstung trägt, damit der Rücken es nicht muss, und darunter die Sanitäterin Olívia Barros, die ihn nach jedem Einsatz untersucht und seine Ausreden auswendig kennt.
 
-**Roman: Listen-Verstärkung:** In Band 1 ist Rafael als Statist der Verstärkung in den Missionen 1, 2 und 4 anwesend: ein breiter Mann mit rasiertem Kopf, der im Hintergrund eine Bresche sprengt und danach, kaum hörbar, einen Witz macht, über den nur Freya Nilsen lacht. In Band 2 taucht er in den Kestrel-Missionen 1, 4 und 5 als geliehener Spezialist auf, der Vivian Cross' Leuten den Weg öffnet und dabei mehr redet, als die Funkdisziplin erlaubt. In Band 3, Mission 5, ist er als Gast-Verstärkung dabei, grauer im Bart und langsamer beim Aufstehen. Der Roman braucht ihn nicht als Helden; er braucht ihn als Beweis, dass hinter jeder geöffneten Tür jemand stand, der sie geöffnet hat. Listen: derzeit in keiner Liste.
+**Roman: Listen-Verstärkung:** In Band 1 ist Xavier als Statist der Verstärkung in den Missionen 1, 2 und 4 anwesend: ein breiter Mann mit rasiertem Kopf, der im Hintergrund eine Bresche sprengt und danach, kaum hörbar, einen Witz macht, über den nur Freya Nilsen lacht. In Band 2 taucht er in den Kestrel-Missionen 1, 4 und 5 als geliehener Spezialist auf, der Vivian Cross' Leuten den Weg öffnet und dabei mehr redet, als die Funkdisziplin erlaubt. In Band 3, Mission 5, ist er als Gast-Verstärkung dabei, grauer im Bart und langsamer beim Aufstehen. Der Roman braucht ihn nicht als Helden; er braucht ihn als Beweis, dass hinter jeder geöffneten Tür jemand stand, der sie geöffnet hat. Listen: derzeit in keiner Liste.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** Rafael kocht in der Freizeit selten, isst aber leidenschaftlich, am liebsten bei Tomás Almeida in der Gemeinschaftsküche, wo er Freya Nilsens hartes Brot lobt, als wäre es eine Delikatesse. Er sichert Freya beim Klettern, spielt mit den jüngeren Soldaten Karten um kleine Einsätze und verliert absichtlich, wenn jemand einen schlechten Tag hatte. Er trägt dann ein buntes, offenes Hemd über einem weißen T-Shirt und eine abgetragene Jeans, dazu immer den Löffel in der Hosentasche. Sein Hobby ist die Gitarre, die er besser spielt, als er zugibt; Camila sagt, er habe sie geheiratet, weil er für sie gesungen habe, und er widerspricht nur, um sie es noch einmal sagen zu hören.
+**Freizeit:** Xavier kocht in der Freizeit selten, isst aber leidenschaftlich, am liebsten bei Gil Pacheco in der Gemeinschaftsküche, wo er Freya Nilsens hartes Brot lobt, als wäre es eine Delikatesse. Er sichert Freya beim Klettern, spielt mit den jüngeren Soldaten Karten um kleine Einsätze und verliert absichtlich, wenn jemand einen schlechten Tag hatte. Er trägt dann ein buntes, offenes Hemd über einem weißen T-Shirt und eine abgetragene Jeans, dazu immer den Löffel in der Hosentasche. Sein Hobby ist die Gitarre, die er besser spielt, als er zugibt; Camila sagt, er habe sie geheiratet, weil er für sie gesungen habe, und er widerspricht nur, um sie es noch einmal sagen zu hören.
 
 **Prompt-Profil:** 41-year-old Brazilian-descended man from Neoterra, broad muscular build, brown skin, shaved head, thick black beard with grey streaks, warm brown eyes, wide easy smile
 
-![Referenzbild Rafael Costa](../bilder/referenz/sheet-87.webp)
+![Referenzbild Xavier Serpa](../bilder/referenz/sheet-87.webp)
 
-*Referenzbild: Rafael Costa*
+*Referenzbild: Xavier Serpa*
 
-![Stimmungsbild Rafael Costa](../bilder/stimmung/sheet-87.webp)
+![Stimmungsbild Xavier Serpa](../bilder/stimmung/sheet-87.webp)
 
-*Stimmungsbild: Rafael Costa im Einsatz*
+*Stimmungsbild: Xavier Serpa im Einsatz*
 
-![Freizeitbild Rafael Costa](../bilder/freizeit/sheet-87-freizeit.webp)
+![Freizeitbild Xavier Serpa](../bilder/freizeit/sheet-87-freizeit.webp)
 
-*Freizeitbild: Rafael Costa*
+*Freizeitbild: Xavier Serpa*
 
-## 88. Clara Mendes
+## 88. Benedita Faria
 
 **PanOceania · Fusiliers, Listen-Verstärkung**
 
-Clara Mendes ist 26 Jahre alt, auf Varuna in einer Hafenstadt geboren, in der fast jede Familie jemanden auf See oder im Dienst hat. Sie ist schlank und drahtig, gebräunt, mit dunkelbraunem, welligem Haar bis zu den Schultern, grünen Augen und einem kleinen Muttermal am linken Mundwinkel. Clara wirkt jünger, als sie ist, und nutzt das nicht aus, sondern ärgert sich darüber, wenn Vorgesetzte sie unterschätzen. Im Dienst ist sie aufmerksam, trocken humorvoll und diejenige, die sich die Namen aller Neuen merkt, bevor die erste Woche um ist.
+Benedita Faria ist 26 Jahre alt, auf Varuna in einer Hafenstadt geboren, in der fast jede Familie jemanden auf See oder im Dienst hat. Sie ist schlank und drahtig, gebräunt, mit dunkelbraunem, welligem Haar bis zu den Schultern, grünen Augen und einem kleinen Muttermal am linken Mundwinkel. Benedita wirkt jünger, als sie ist, und nutzt das nicht aus, sondern ärgert sich darüber, wenn Vorgesetzte sie unterschätzen. Im Dienst ist sie aufmerksam, trocken humorvoll und diejenige, die sich die Namen aller Neuen merkt, bevor die erste Woche um ist.
 
-**Leben und Familie:** Ihre Mutter ist Hafenlotsin auf Varuna, ihr Vater Mechaniker an den Docks; beide sind stolz auf ihre Tochter und schlafen trotzdem schlecht, wenn sie im Einsatz ist. Claras ältere Schwester Beatriz arbeitet als Lehrerin und hält die Familie mit Nachrichten, Fotos und ungefragten Ratschlägen zusammen. Clara ist seit zwei Jahren mit der Sanitäterin Joana zusammen, die sie bei einer Übung kennenlernte, als Joana ihr einen verstauchten Knöchel bandagierte und dabei ungerührt ihre Flirtversuche kommentierte. Zuhause auf Varuna teilt Clara sich mit Joana eine kleine Wohnung über einem Fischmarkt, deren Fenster morgens nach Salz und Diesel riechen – für Clara der Geruch von Normalität.
+**Leben und Familie:** Ihre Mutter ist Hafenlotsin auf Varuna, ihr Vater Mechaniker an den Docks; beide sind stolz auf ihre Tochter und schlafen trotzdem schlecht, wenn sie im Einsatz ist. Beneditas ältere Schwester Beatriz arbeitet als Lehrerin und hält die Familie mit Nachrichten, Fotos und ungefragten Ratschlägen zusammen. Benedita ist seit zwei Jahren mit der Sanitäterin Joana zusammen, die sie bei einer Übung kennenlernte, als Joana ihr einen verstauchten Knöchel bandagierte und dabei ungerührt ihre Flirtversuche kommentierte. Zuhause auf Varuna teilt Benedita sich mit Joana eine kleine Wohnung über einem Fischmarkt, deren Fenster morgens nach Salz und Diesel riechen – für Benedita der Geruch von Normalität.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Clara meldete sich mit achtzehn freiwillig zu den Fusiliers, nicht aus Abenteuerlust, sondern weil sie nach einem Sturm, der ihren Hafen verwüstete, die Soldaten gesehen hatte, die tagelang Trümmer räumten und dabei nie die Geduld verloren. Sie war keine Überfliegerin: Ihre Schießergebnisse waren gut, nicht glänzend, und ihre Ausbilderin schrieb in die Beurteilung, Clara sei „zu besonnen für Heldentaten, genau richtig für den Dienst“. Ihre Kollegin Rita, schneller und ehrgeiziger, wurde für eine Spezialeinheit ausgewählt und ist heute öfter im Lazarett als im Einsatz; Clara blieb bei den Fusiliers und wurde die Soldatin, die man in die Linie stellt, wenn es darauf ankommt, dass niemand die Nerven verliert. Das Gute: Sie hält Positionen, deckt Rückzüge und hat bei einem Hinterhalt ihre verwundete Kameradin unter Feuer herausgezogen, ohne darüber je ein großes Wort zu machen. Das Schlechte: Sie zweifelt nach Einsätzen an jeder Entscheidung und schreibt Berichte, die ehrlicher sind, als ihre Vorgesetzten es gern hätten. Sie wurde Fusilier, weil sie den Dienst als Handwerk versteht – und nicht Rita, weil Rita den Ruhm suchte und Clara die Aufgabe.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Benedita meldete sich mit achtzehn freiwillig zu den Fusiliers, nicht aus Abenteuerlust, sondern weil sie nach einem Sturm, der ihren Hafen verwüstete, die Soldaten gesehen hatte, die tagelang Trümmer räumten und dabei nie die Geduld verloren. Sie war keine Überfliegerin: Ihre Schießergebnisse waren gut, nicht glänzend, und ihre Ausbilderin schrieb in die Beurteilung, Benedita sei „zu besonnen für Heldentaten, genau richtig für den Dienst“. Ihre Kollegin Rita, schneller und ehrgeiziger, wurde für eine Spezialeinheit ausgewählt und ist heute öfter im Lazarett als im Einsatz; Benedita blieb bei den Fusiliers und wurde die Soldatin, die man in die Linie stellt, wenn es darauf ankommt, dass niemand die Nerven verliert. Das Gute: Sie hält Positionen, deckt Rückzüge und hat bei einem Hinterhalt ihre verwundete Kameradin unter Feuer herausgezogen, ohne darüber je ein großes Wort zu machen. Das Schlechte: Sie zweifelt nach Einsätzen an jeder Entscheidung und schreibt Berichte, die ehrlicher sind, als ihre Vorgesetzten es gern hätten. Sie wurde Fusilier, weil sie den Dienst als Handwerk versteht – und nicht Rita, weil Rita den Ruhm suchte und Benedita die Aufgabe.
 
-**Preis:** Der Preis ist die Distanz: Clara verpasst Geburtstage, die Hochzeit ihrer Schwester musste sie per Video verfolgen, und Joana plant ihr gemeinsames Leben in Etappen, die Claras Dienstplan diktiert. Dazu kommt ein Knieschaden aus dem Hinterhalt, der sie bei langen Märschen schmerzt und den sie nur Joana gegenüber zugibt. Sie sagt, sie habe sich das ausgesucht. An manchen Abenden, wenn der Fischmarkt unter dem Fenster still wird, fragt sie sich trotzdem, wie ein Leben ohne Einsatzplan aussehen würde.
+**Preis:** Der Preis ist die Distanz: Benedita verpasst Geburtstage, die Hochzeit ihrer Schwester musste sie per Video verfolgen, und Joana plant ihr gemeinsames Leben in Etappen, die Beneditas Dienstplan diktiert. Dazu kommt ein Knieschaden aus dem Hinterhalt, der sie bei langen Märschen schmerzt und den sie nur Joana gegenüber zugibt. Sie sagt, sie habe sich das ausgesucht. An manchen Abenden, wenn der Fischmarkt unter dem Fenster still wird, fragt sie sich trotzdem, wie ein Leben ohne Einsatzplan aussehen würde.
 
-**Andenken:** An ihrem Handgelenk trägt Clara ein geflochtenes Band in den Farben ihres Hafens, das ihr ihre Mutter beim Dienstantritt umband und das sie nur zum Duschen abnimmt. In ihrer Brusttasche steckt ein zerknittertes Foto der Wohnung über dem Fischmarkt, aufgenommen von Joana an einem Morgen, an dem Clara noch schlief – der Beweis, dass es einen Ort gibt, an dem sie keine Soldatin ist.
+**Andenken:** An ihrem Handgelenk trägt Benedita ein geflochtenes Band in den Farben ihres Hafens, das ihr ihre Mutter beim Dienstantritt umband und das sie nur zum Duschen abnimmt. In ihrer Brusttasche steckt ein zerknittertes Foto der Wohnung über dem Fischmarkt, aufgenommen von Joana an einem Morgen, an dem Benedita noch schlief – der Beweis, dass es einen Ort gibt, an dem sie keine Soldatin ist.
 
-**Beziehungen:** Mara Voss kennt Clara aus gemeinsamen Einsätzen und schätzt ihre Ruhe in der Linie; Clara wiederum vertraut Mara, weil diese nie Leute verheizt, um gut dazustehen. Mit Andrade, der ihre Verstärkungseinsätze koordiniert, verbindet sie ein sachliches, respektvolles Verhältnis. Unter den Fusiliers ist sie die Anlaufstelle für Neue, die Heimweh haben, und für Alte, die es nicht zugeben. Joana ist ihr Anker: die Person, der sie die Wahrheit über Einsätze sagt, soweit sie darf, und die ihr dafür die Wahrheit über alles andere sagt.
+**Beziehungen:** Mara Voss kennt Benedita aus gemeinsamen Einsätzen und schätzt ihre Ruhe in der Linie; Benedita wiederum vertraut Mara, weil diese nie Leute verheizt, um gut dazustehen. Mit Andrade, der ihre Verstärkungseinsätze koordiniert, verbindet sie ein sachliches, respektvolles Verhältnis. Unter den Fusiliers ist sie die Anlaufstelle für Neue, die Heimweh haben, und für Alte, die es nicht zugeben. Joana ist ihr Anker: die Person, der sie die Wahrheit über Einsätze sagt, soweit sie darf, und die ihr dafür die Wahrheit über alles andere sagt.
 
-**Hierarchie:** Über ihr stehen drei Stufen: unmittelbar Mara Voss als Teamführerin, wenn Clara als Verstärkung zu deren Trupp stößt, darüber Andrade, der die Fusilier-Verstärkungen einteilt und Claras ehrliche Berichte kennt, und darüber Braga, der über die größeren Einsätze entscheidet, in denen Claras Linie nur ein Teil des Ganzen ist. Unter ihr stehen drei Stufen: der Gefreite Tiago Sousa, den sie im Stellungsdienst anleitet und dessen Heimweh sie ernst nimmt, darunter die Rekrutin Ana Pinto, die ihr Munition und Wasser nach vorne bringt und von ihr lernt, ruhig zu atmen, und darunter der Melder Rui Carvalho, der ihre Lagebilder weitergibt und sich ihre trockenen Sprüche notiert, als wären sie Dienstvorschriften.
+**Hierarchie:** Über ihr stehen drei Stufen: unmittelbar Mara Voss als Teamführerin, wenn Benedita als Verstärkung zu deren Trupp stößt, darüber Andrade, der die Fusilier-Verstärkungen einteilt und Beneditas ehrliche Berichte kennt, und darüber Braga, der über die größeren Einsätze entscheidet, in denen Beneditas Linie nur ein Teil des Ganzen ist. Unter ihr stehen drei Stufen: der Gefreite Tiago Sousa, den sie im Stellungsdienst anleitet und dessen Heimweh sie ernst nimmt, darunter die Rekrutin Ana Pinto, die ihr Munition und Wasser nach vorne bringt und von ihr lernt, ruhig zu atmen, und darunter der Melder Rui Carvalho, der ihre Lagebilder weitergibt und sich ihre trockenen Sprüche notiert, als wären sie Dienstvorschriften.
 
-**Roman: Listen-Verstärkung:** In Band 1 ist Clara als Statistin der Fusilier-Verstärkung in den Missionen 3 und 5 anwesend: eine junge Soldatin in der zweiten Linie, die Deckung gibt, während der Haupttrupp vorgeht, und die man einmal kurz sieht, wie sie einer verwundeten Kameradin Wasser reicht. In Band 3 taucht sie in den Gast-Missionen 2 und 5 wieder auf, erfahrener, mit dem geflochtenen Band am Handgelenk und demselben trockenen Humor über Funk. Der Roman erzählt ihre Geschichte nicht; sie steht für die vielen, ohne die kein Einsatz der Hauptfiguren je stattgefunden hätte. Wer genau liest, findet sie immer dort, wo jemand die Linie halten musste, damit andere glänzen konnten. Listen: Band 1 Mission 5 PanO 300; Band 1 Mission 5 PanO 150; Band 3 Mission 2 Gaeste 300; Band 3 Mission 2 Gaeste 150; Band 3 Mission 5 Gaeste 300; Band 3 Mission 5 Gaeste 150.
+**Roman: Listen-Verstärkung:** In Band 1 ist Benedita als Statistin der Fusilier-Verstärkung in den Missionen 3 und 5 anwesend: eine junge Soldatin in der zweiten Linie, die Deckung gibt, während der Haupttrupp vorgeht, und die man einmal kurz sieht, wie sie einer verwundeten Kameradin Wasser reicht. In Band 3 taucht sie in den Gast-Missionen 2 und 5 wieder auf, erfahrener, mit dem geflochtenen Band am Handgelenk und demselben trockenen Humor über Funk. Der Roman erzählt ihre Geschichte nicht; sie steht für die vielen, ohne die kein Einsatz der Hauptfiguren je stattgefunden hätte. Wer genau liest, findet sie immer dort, wo jemand die Linie halten musste, damit andere glänzen konnten. Listen: Band 1 Mission 5 PanO 300; Band 1 Mission 5 PanO 150; Band 3 Mission 2 Gaeste 300; Band 3 Mission 2 Gaeste 150; Band 3 Mission 5 Gaeste 300; Band 3 Mission 5 Gaeste 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit schwimmt Clara, wo immer es Wasser gibt, am liebsten früh morgens mit Joana, bevor der Dienst beginnt, und danach frühstücken sie in der Kantine, als wäre es ein Café auf Varuna. Mit Kameradinnen und Kameraden aus der Linie spielt sie Karten, geht in die kleine Bar der Unterkunft und tanzt schlecht und gern. Sie trägt dann ein schlichtes olivgrünes T-Shirt, eine helle Leinenhose und das Haar offen, das geflochtene Band immer am Handgelenk. Ihr Hobby ist das Sammeln von Hafenpostkarten aus jeder Station, auf der sie war; die Sammlung klebt über dem Bett und wächst langsamer, als sie möchte – ein gutes Zeichen, sagt Joana.
+**Freizeit:** In der Freizeit schwimmt Benedita, wo immer es Wasser gibt, am liebsten früh morgens mit Joana, bevor der Dienst beginnt, und danach frühstücken sie in der Kantine, als wäre es ein Café auf Varuna. Mit Kameradinnen und Kameraden aus der Linie spielt sie Karten, geht in die kleine Bar der Unterkunft und tanzt schlecht und gern. Sie trägt dann ein schlichtes olivgrünes T-Shirt, eine helle Leinenhose und das Haar offen, das geflochtene Band immer am Handgelenk. Ihr Hobby ist das Sammeln von Hafenpostkarten aus jeder Station, auf der sie war; die Sammlung klebt über dem Bett und wächst langsamer, als sie möchte – ein gutes Zeichen, sagt Joana.
 
 **Prompt-Profil:** 26-year-old Portuguese-descended woman from Varuna, slim wiry athletic build, tanned skin, dark brown wavy shoulder-length hair, green eyes, small mole at left corner of mouth, dry-humoured alert expression
 
-![Referenzbild Clara Mendes](../bilder/referenz/sheet-88.webp)
+![Referenzbild Benedita Faria](../bilder/referenz/sheet-88.webp)
 
-*Referenzbild: Clara Mendes*
+*Referenzbild: Benedita Faria*
 
-![Stimmungsbild Clara Mendes](../bilder/stimmung/sheet-88.webp)
+![Stimmungsbild Benedita Faria](../bilder/stimmung/sheet-88.webp)
 
-*Stimmungsbild: Clara Mendes im Einsatz*
+*Stimmungsbild: Benedita Faria im Einsatz*
 
-![Freizeitbild Clara Mendes](../bilder/freizeit/sheet-88-freizeit.webp)
+![Freizeitbild Benedita Faria](../bilder/freizeit/sheet-88-freizeit.webp)
 
-*Freizeitbild: Clara Mendes*
+*Freizeitbild: Benedita Faria*
 
-## 89. Jonas Lindberg
+## 89. Oskar Lindberg
 
 **PanOceania · Fusiliers, Listen-Verstärkung**
 
-Jonas Lindberg ist 31 Jahre alt, in Göteborg aufgewachsen und später mit seinen Eltern in eine Hafenstadt auf Varuna gezogen, wo er zum ersten Mal sah, dass ein Ozean auch eine Grenze sein kann. Er ist groß, schlank und drahtig, mit kurz geschorenem, dunkelblondem Haar, blaugrauen Augen, einer schmalen Narbe über der linken Braue und einem Gesicht, das jünger wirkt, bis er müde wird. Im Dienst ist er der ruhige Verlässliche, der Listen abhakt, Munition zählt und nie als Erster laut wird. Privat ist er trockener, witziger und deutlich unordentlicher, als seine Kameraden glauben würden.
+Oskar Lindberg ist 31 Jahre alt, in Göteborg aufgewachsen und später mit seinen Eltern in eine Hafenstadt auf Varuna gezogen, wo er zum ersten Mal sah, dass ein Ozean auch eine Grenze sein kann. Er ist groß, schlank und drahtig, mit kurz geschorenem, dunkelblondem Haar, blaugrauen Augen, einer schmalen Narbe über der linken Braue und einem Gesicht, das jünger wirkt, bis er müde wird. Im Dienst ist er der ruhige Verlässliche, der Listen abhakt, Munition zählt und nie als Erster laut wird. Privat ist er trockener, witziger und deutlich unordentlicher, als seine Kameraden glauben würden.
 
 **Leben und Familie:** Sein Vater reparierte Hafenkräne, seine Mutter arbeitete als Krankenschwester in der Nachtschicht; zu Hause wurde wenig geredet, aber immer füreinander gekocht, auch um drei Uhr morgens. Seine jüngere Schwester Elin lebt noch auf Varuna, arbeitet als Taucherin an Offshore-Anlagen und schickt ihm Fotos von Sonnenaufgängen, die er nie beantwortet, aber alle speichert. Eine feste Partnerschaft hat er seit Jahren nicht, nicht aus Prinzip, sondern weil jede Beziehung irgendwann an Dienstplänen, Funkstille und seinem Schweigen nach Einsätzen zerbrach. Mit seiner Ex-Freundin Sara, einer Fluglotsin, ist er befreundet geblieben; sie ist die Einzige, die ihn anrufen darf, wenn er nach einer Mission tagelang nicht ans Netz geht.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Jonas meldete sich nicht aus Patriotismus, sondern weil die Fusiliers ihm Ausbildung, Wohnung und einen Ausweg aus einem Hafenjob boten, bei dem er mit neunzehn schon Rückenschmerzen hatte. Er war nie der beste Schütze seiner Kompanie und fiel in der Grundausbildung zweimal durch Orientierungsübungen, weil er Karten zwar lesen, aber unter Stress nicht vertrauen konnte. Was ihn rettete, war seine Sturheit: Er übte nachts, lernte jeden Handgriff, bis er saß, und wurde der Soldat, den Ausbilder an die Seite von Rekruten stellten, die aufgeben wollten. Darum wurde er Fusilier und nicht sein Kollege Petter, der schneller schoss, aber bei der ersten echten Verwundung eines Kameraden erstarrte und den Dienst quittierte. Jonas blieb, wurde Gruppenführer-Stellvertreter und lernte, dass Überleben oft nur bedeutet, den nächsten Befehl klar auszusprechen.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Oskar meldete sich nicht aus Patriotismus, sondern weil die Fusiliers ihm Ausbildung, Wohnung und einen Ausweg aus einem Hafenjob boten, bei dem er mit neunzehn schon Rückenschmerzen hatte. Er war nie der beste Schütze seiner Kompanie und fiel in der Grundausbildung zweimal durch Orientierungsübungen, weil er Karten zwar lesen, aber unter Stress nicht vertrauen konnte. Was ihn rettete, war seine Sturheit: Er übte nachts, lernte jeden Handgriff, bis er saß, und wurde der Soldat, den Ausbilder an die Seite von Rekruten stellten, die aufgeben wollten. Darum wurde er Fusilier und nicht sein Kollege Petter, der schneller schoss, aber bei der ersten echten Verwundung eines Kameraden erstarrte und den Dienst quittierte. Oskar blieb, wurde Gruppenführer-Stellvertreter und lernte, dass Überleben oft nur bedeutet, den nächsten Befehl klar auszusprechen.
 
 **Preis:** Der Preis ist sein Schlaf und ein Teil seines Gehörs: Nach einem nahen Einschlag hört er links nur noch gedämpft und wacht bei jedem ungewohnten Geräusch auf, auch in sicheren Quartieren. Er hat zwei gute Freunde verloren und trägt ihre Namen nicht tätowiert, sondern in einem zerfledderten Notizbuch, das er niemandem zeigt. Zu Hause gilt er als der Sohn, der immer nur kurz zu Besuch ist; seine Mutter hat aufgehört zu fragen, wann er aufhört, und genau dieses Schweigen tut ihm mehr weh als jeder Vorwurf.
 
 **Andenken:** Er besitzt eine verbeulte Blechtasse aus der Kantine seines ersten Stützpunkts, in die Elin als Kind einen Fisch geritzt hat. Dazu kommt ein altes, mechanisches Metronom seines Großvaters, eines Klavierlehrers, das er vor Einsätzen aufzieht, nur um einen gleichmäßigen Takt zu hören. In seiner Brusttasche steckt außerdem ein wasserdicht verpacktes Foto seiner Eltern am Hafen, aufgenommen an dem Tag, an dem er sich verpflichtete.
 
-**Beziehungen:** Mara Voss respektiert er als Vorgesetzte, die keine Show braucht und Verwundete nie als Zahlen behandelt; vor ihr steht er strammer als vor jedem anderen Offizier. Mit Ibarra verbindet ihn die nüchterne Kameradschaft zweier Männer, die sich gegenseitig Deckung geben, ohne darüber zu reden. Braga neckt ihn wegen seiner Listen und seiner Tasse, würde aber ohne Zögern seine Position übernehmen, wenn Jonas fällt. Andrade wiederum ist der Einzige, dem Jonas nachts im Wachdienst von Elin und Sara erzählt, weil Andrade zuhört, ohne Ratschläge zu verteilen.
+**Beziehungen:** Mara Voss respektiert er als Vorgesetzte, die keine Show braucht und Verwundete nie als Zahlen behandelt; vor ihr steht er strammer als vor jedem anderen Offizier. Mit Ibarra verbindet ihn die nüchterne Kameradschaft zweier Männer, die sich gegenseitig Deckung geben, ohne darüber zu reden. Braga neckt ihn wegen seiner Listen und seiner Tasse, würde aber ohne Zögern seine Position übernehmen, wenn Oskar fällt. Andrade wiederum ist der Einzige, dem Oskar nachts im Wachdienst von Elin und Sara erzählt, weil Andrade zuhört, ohne Ratschläge zu verteilen.
 
-**Hierarchie:** Über ihm stehen, von oben nach unten: Mara Voss als verantwortliche Kommandeurin des Teams, darunter Ibarra als taktischer Führer im Einsatz und Braga als sein unmittelbarer Gruppenführer, der Jonas' Stellvertreterrolle im Alltag absichert. Unter ihm stehen die Fusiliers, die er anleitet und im Gefecht zusammenhält: die Rekrutin Freya Holm, die er für ihre Ruhe unter Beschuss lobt, der Sanitätshelfer Tomás Ribeiro, dessen Tasche Jonas vor jedem Einsatz selbst kontrolliert, und der junge Funker Nils Bergström, dem er beigebracht hat, Meldungen kurz zu halten, statt Angst in lange Sätze zu verpacken.
+**Hierarchie:** Über ihm stehen, von oben nach unten: Mara Voss als verantwortliche Kommandeurin des Teams, darunter Ibarra als taktischer Führer im Einsatz und Braga als sein unmittelbarer Gruppenführer, der Oskar' Stellvertreterrolle im Alltag absichert. Unter ihm stehen die Fusiliers, die er anleitet und im Gefecht zusammenhält: die Rekrutin Freya Holm, die er für ihre Ruhe unter Beschuss lobt, der Sanitätshelfer Tomás Ribeiro, dessen Tasche Oskar vor jedem Einsatz selbst kontrolliert, und der junge Funker Nils Bergström, dem er beigebracht hat, Meldungen kurz zu halten, statt Angst in lange Sätze zu verpacken.
 
-**Roman: Listen-Verstärkung:** Im Roman tritt Jonas als Verstärkung der Fusiliers in Band 1, Mission 3 und Mission 5, sowie als Gast-Verstärkung in Band 3, Mission 2 und Mission 5 auf. Er ist kein Entscheider der Handlung, sondern einer der Soldaten, die eine Stellung halten, Verwundete zurückziehen und den Raum sichern, in dem Mara Voss und ihr Kernteam überhaupt handeln können. Seine Anwesenheit erklärt, warum bestimmte Flanken nicht zusammenbrechen und warum Rückzüge geordnet bleiben, ohne dass er den Hauptfiguren ihre Entscheidungen abnimmt. Wer genau liest, findet ihn an Türen, an Funkgeräten und neben Tragen – immer dort, wo ein Einsatz sonst auseinanderfallen würde. Listen: Band 3 Mission 2 Gaeste 300; Band 3 Mission 2 Gaeste 150.
+**Roman: Listen-Verstärkung:** Im Roman tritt Oskar als Verstärkung der Fusiliers in Band 1, Mission 3 und Mission 5, sowie als Gast-Verstärkung in Band 3, Mission 2 und Mission 5 auf. Er ist kein Entscheider der Handlung, sondern einer der Soldaten, die eine Stellung halten, Verwundete zurückziehen und den Raum sichern, in dem Mara Voss und ihr Kernteam überhaupt handeln können. Seine Anwesenheit erklärt, warum bestimmte Flanken nicht zusammenbrechen und warum Rückzüge geordnet bleiben, ohne dass er den Hauptfiguren ihre Entscheidungen abnimmt. Wer genau liest, findet ihn an Türen, an Funkgeräten und neben Tragen – immer dort, wo ein Einsatz sonst auseinanderfallen würde. Listen: Band 3 Mission 2 Gaeste 300; Band 3 Mission 2 Gaeste 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In seiner Freizeit trägt Jonas ausgewaschene Jeans, schlichte Hemden und eine alte Lederjacke, die an den Ärmeln blank gerieben ist, und er lässt Bart und Haar wachsen, bis Elin ihn per Videoanruf einen Landstreicher nennt. Er kocht für Freunde in kleinen Küchen, spielt schlecht, aber leidenschaftlich Akkordeon in einer Kneipenrunde ehemaliger Hafenarbeiter und geht mit Sara und Andrade schwimmen, wenn alle drei zufällig am selben Ort sind. Sein Kreis besteht aus Elin, Sara, Andrade, Braga und zwei zivilen Nachbarn, mit denen er ein Gemeinschaftsbeet betreut, dessen Tomaten regelmäßig scheitern. Ohne Waffe und Rüstung ist er langsamer, lacht mehr und bleibt gern bis zum Schluss, um beim Abwasch zu helfen.
+**Freizeit:** In seiner Freizeit trägt Oskar ausgewaschene Jeans, schlichte Hemden und eine alte Lederjacke, die an den Ärmeln blank gerieben ist, und er lässt Bart und Haar wachsen, bis Elin ihn per Videoanruf einen Landstreicher nennt. Er kocht für Freunde in kleinen Küchen, spielt schlecht, aber leidenschaftlich Akkordeon in einer Kneipenrunde ehemaliger Hafenarbeiter und geht mit Sara und Andrade schwimmen, wenn alle drei zufällig am selben Ort sind. Sein Kreis besteht aus Elin, Sara, Andrade, Braga und zwei zivilen Nachbarn, mit denen er ein Gemeinschaftsbeet betreut, dessen Tomaten regelmäßig scheitern. Ohne Waffe und Rüstung ist er langsamer, lacht mehr und bleibt gern bis zum Schluss, um beim Abwasch zu helfen.
 
 **Prompt-Profil:** 31-jähriger Mann, groß und schlank-drahtig, kurz geschorenes dunkelblondes Haar, blaugraue Augen, schmale Narbe über der linken Braue, kantiges, ruhiges Gesicht, leichter Dreitagebart in Freizeit, keine Tätowierungen sichtbar. Dienst: blau-weiße PanOceania-Fusilier-Rüstung mit Helm unter dem Arm oder aufgesetzt, Infinity-inspirierter Sci-Fi-Stil. Zivil: ausgewaschene Jeans, schlichtes Hemd, alte braune Lederjacke. Erwachsen, realistisch, kein Text, kein Logo.
 
-![Referenzbild Jonas Lindberg](../bilder/referenz/sheet-89.webp)
+![Referenzbild Oskar Lindberg](../bilder/referenz/sheet-89.webp)
 
-*Referenzbild: Jonas Lindberg*
+*Referenzbild: Oskar Lindberg*
 
-![Stimmungsbild Jonas Lindberg](../bilder/stimmung/sheet-89.webp)
+![Stimmungsbild Oskar Lindberg](../bilder/stimmung/sheet-89.webp)
 
-*Stimmungsbild: Jonas Lindberg im Einsatz*
+*Stimmungsbild: Oskar Lindberg im Einsatz*
 
-![Freizeitbild Jonas Lindberg](../bilder/freizeit/sheet-89-freizeit.webp)
+![Freizeitbild Oskar Lindberg](../bilder/freizeit/sheet-89-freizeit.webp)
 
-*Freizeitbild: Jonas Lindberg*
+*Freizeitbild: Oskar Lindberg*
 
-## 90. Marta Vieira
+## 90. Olívia Barros
 
 **PanOceania · Helot Militia, Listen-Verstärkung**
 
-Marta Vieira ist 38 Jahre alt und stammt aus einer Fischerfamilie an einer stürmischen Küste Varunas, wo Kinder früher schwimmen als richtig schreiben lernten. Sie ist mittelgroß, kräftig gebaut, mit olivbrauner Haut, dichtem schwarzem Haar mit ersten grauen Strähnen, dunklen Augen und Händen, die von Netzen, Tauen und Salzwasser gezeichnet sind. Sie spricht wenig, beobachtet viel und hat den trockenen Humor von Menschen, die Wetter nicht diskutieren, sondern lesen. Wer sie unterschätzt, weil sie Miliz und nicht reguläre Armee ist, korrigiert diesen Fehler meist genau einmal.
+Olívia Barros ist 38 Jahre alt und stammt aus einer Fischerfamilie an einer stürmischen Küste Varunas, wo Kinder früher schwimmen als richtig schreiben lernten. Sie ist mittelgroß, kräftig gebaut, mit olivbrauner Haut, dichtem schwarzem Haar mit ersten grauen Strähnen, dunklen Augen und Händen, die von Netzen, Tauen und Salzwasser gezeichnet sind. Sie spricht wenig, beobachtet viel und hat den trockenen Humor von Menschen, die Wetter nicht diskutieren, sondern lesen. Wer sie unterschätzt, weil sie Miliz und nicht reguläre Armee ist, korrigiert diesen Fehler meist genau einmal.
 
-**Leben und Familie:** Marta wuchs mit vier Geschwistern in einem Haus auf Stelzen auf, in dem bei Sturm das Geschirr in den Schränken klirrte und ihre Großmutter trotzdem Tee servierte, als wäre nichts. Ihr Mann Rafael, ein Bootsmechaniker, starb vor sechs Jahren bei einem Arbeitsunfall im Hafen; sie spricht über ihn ohne Bitterkeit und trägt seinen Ehering an einer Kette, nicht am Finger, weil ihre Hände arbeiten müssen. Ihre Tochter Inês ist sechzehn, lebt bei Martas Schwester, wenn Marta im Einsatz ist, und will Meeresbiologin werden – ein Plan, den Marta unterstützt und zugleich fürchtet, weil er Inês von der Küste wegführen wird. Zu Hause ist Marta die, die Suppe für die ganze Straße kocht, wenn jemand krank ist, und die einzige Erwachsene, die Kinder bei Gewitter nicht beruhigt, sondern ihnen beibringt, die Wellen zu zählen.
+**Leben und Familie:** Olívia wuchs mit vier Geschwistern in einem Haus auf Stelzen auf, in dem bei Sturm das Geschirr in den Schränken klirrte und ihre Großmutter trotzdem Tee servierte, als wäre nichts. Ihr Mann Rafael, ein Bootsmechaniker, starb vor sechs Jahren bei einem Arbeitsunfall im Hafen; sie spricht über ihn ohne Bitterkeit und trägt seinen Ehering an einer Kette, nicht am Finger, weil ihre Hände arbeiten müssen. Ihre Tochter Inês ist sechzehn, lebt bei Olívias Schwester, wenn Olívia im Einsatz ist, und will Meeresbiologin werden – ein Plan, den Olívia unterstützt und zugleich fürchtet, weil er Inês von der Küste wegführen wird. Zu Hause ist Olívia die, die Suppe für die ganze Straße kocht, wenn jemand krank ist, und die einzige Erwachsene, die Kinder bei Gewitter nicht beruhigt, sondern ihnen beibringt, die Wellen zu zählen.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Sie wurde nicht Soldatin, weil sie Krieg suchte, sondern weil die Helot Militia ihre Heimat verteidigte, als reguläre Einheiten zu spät kamen und Fischerboote die ersten Verwundeten aus dem Wasser holten. Anfangs war sie nur Bootsführerin und kannte jede Untiefe, jede Strömung und jeden versteckten Anleger der Bucht; erst nach einem Angriff, bei dem sie unter Beschuss ein brennendes Boot aus dem Hafen steuerte, wurde sie formell ausgebildet. Sie lernte schießen, funken und führen, blieb aber bewusst Miliz, obwohl man ihr zweimal einen regulären Rang anbot. Darum wurde sie es und nicht ihr Bruder Duarte, der ebenfalls diente, aber nach Rafaels Tod die Küste verließ und nie zurückkam: Marta blieb, weil Weggehen für sie Verrat an den Lebenden gewesen wäre, nicht nur an den Toten. Heute ist sie die Frau, die neue Milizionäre zuerst ins Wasser schickt, damit sie lernen, dass Panik schwerer wiegt als jede Ausrüstung.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Sie wurde nicht Soldatin, weil sie Krieg suchte, sondern weil die Helot Militia ihre Heimat verteidigte, als reguläre Einheiten zu spät kamen und Fischerboote die ersten Verwundeten aus dem Wasser holten. Anfangs war sie nur Bootsführerin und kannte jede Untiefe, jede Strömung und jeden versteckten Anleger der Bucht; erst nach einem Angriff, bei dem sie unter Beschuss ein brennendes Boot aus dem Hafen steuerte, wurde sie formell ausgebildet. Sie lernte schießen, funken und führen, blieb aber bewusst Miliz, obwohl man ihr zweimal einen regulären Rang anbot. Darum wurde sie es und nicht ihr Bruder Duarte, der ebenfalls diente, aber nach Rafaels Tod die Küste verließ und nie zurückkam: Olívia blieb, weil Weggehen für sie Verrat an den Lebenden gewesen wäre, nicht nur an den Toten. Heute ist sie die Frau, die neue Milizionäre zuerst ins Wasser schickt, damit sie lernen, dass Panik schwerer wiegt als jede Ausrüstung.
 
-**Preis:** Sie hat ihre Unbeschwertheit am Meer verloren: Früher schwamm sie zum Vergnügen, heute prüft sie selbst im Urlaub Strömungen, Ausgänge und die Gesichter von Fremden. Ihre Knie und ihre rechte Schulter schmerzen bei Wetterwechsel, und sie schläft nur gut, wenn sie das Wasser hören kann. Der größte Preis ist die Zeit mit Inês, deren Kindheit aus Abschieden, Wiedersehen und verpassten Schulaufführungen besteht, die Marta sich später als Aufzeichnung ansieht und dabei so tut, als wäre das dasselbe.
+**Preis:** Sie hat ihre Unbeschwertheit am Meer verloren: Früher schwamm sie zum Vergnügen, heute prüft sie selbst im Urlaub Strömungen, Ausgänge und die Gesichter von Fremden. Ihre Knie und ihre rechte Schulter schmerzen bei Wetterwechsel, und sie schläft nur gut, wenn sie das Wasser hören kann. Der größte Preis ist die Zeit mit Inês, deren Kindheit aus Abschieden, Wiedersehen und verpassten Schulaufführungen besteht, die Olívia sich später als Aufzeichnung ansieht und dabei so tut, als wäre das dasselbe.
 
-**Andenken:** Marta trägt ein kleines, aus Treibholz geschnitztes Boot in der Tasche, das Rafael ihr zum zehnten Hochzeitstag gemacht hat, die Kanten vom Anfassen glatt. Dazu kommt ein wasserdichtes Heft mit handgezeichneten Karten ihrer Bucht, in dem auch die Namen der Fischer stehen, die in den letzten Jahren nicht zurückgekehrt sind. In ihrer Ausrüstung steckt außerdem ein rotes Kopftuch ihrer Großmutter, das sie nie im Einsatz trägt, aber immer dabeihat.
+**Andenken:** Olívia trägt ein kleines, aus Treibholz geschnitztes Boot in der Tasche, das Rafael ihr zum zehnten Hochzeitstag gemacht hat, die Kanten vom Anfassen glatt. Dazu kommt ein wasserdichtes Heft mit handgezeichneten Karten ihrer Bucht, in dem auch die Namen der Fischer stehen, die in den letzten Jahren nicht zurückgekehrt sind. In ihrer Ausrüstung steckt außerdem ein rotes Kopftuch ihrer Großmutter, das sie nie im Einsatz trägt, aber immer dabeihat.
 
-**Beziehungen:** Mara Voss vertraut Marta, weil Marta ihr nie geschmeichelt und einmal offen widersprochen hat, als ein Plan die Strömung ignorierte; seitdem fragt Voss sie vor jedem Küsteneinsatz zuerst. Ibarra behandelt sie mit dem Respekt eines Mannes, der weiß, dass Miliz keine zweite Klasse ist, und Braga hat gelernt, ihre kurzen Sätze nicht mit Gleichgültigkeit zu verwechseln. Andrade bringt ihr nach Einsätzen oft heißen Tee, ohne zu fragen, und sie revanchiert sich, indem sie ihm beibringt, Knoten zu machen, die auch mit kalten Händen halten.
+**Beziehungen:** Mara Voss vertraut Olívia, weil Olívia ihr nie geschmeichelt und einmal offen widersprochen hat, als ein Plan die Strömung ignorierte; seitdem fragt Voss sie vor jedem Küsteneinsatz zuerst. Ibarra behandelt sie mit dem Respekt eines Mannes, der weiß, dass Miliz keine zweite Klasse ist, und Braga hat gelernt, ihre kurzen Sätze nicht mit Gleichgültigkeit zu verwechseln. Andrade bringt ihr nach Einsätzen oft heißen Tee, ohne zu fragen, und sie revanchiert sich, indem sie ihm beibringt, Knoten zu machen, die auch mit kalten Händen halten.
 
-**Hierarchie:** Über ihr stehen, von oben nach unten: Mara Voss als Kommandeurin des PanO-Teams, darunter Ibarra, der die Einsätze taktisch führt, und Andrade als Verbindungsoffizier zur Miliz, über den Marta Verstärkung, Boote und Evakuierungen abstimmt. Unter ihr stehen ihre Milizionäre: der junge Bootsführer Caio Mendes, den sie wie einen Neffen zurechtweist, die Schützin und Funkerin Lúcia Prado, deren ruhige Hand Marta mehr vertraut als jeder Dienstvorschrift, und der ältere Netzfischer und Sanitätshelfer Jorge Almeida, der Verwundete stabilisiert und dabei Geschichten erzählt, damit sie wach bleiben.
+**Hierarchie:** Über ihr stehen, von oben nach unten: Mara Voss als Kommandeurin des PanO-Teams, darunter Ibarra, der die Einsätze taktisch führt, und Andrade als Verbindungsoffizier zur Miliz, über den Olívia Verstärkung, Boote und Evakuierungen abstimmt. Unter ihr stehen ihre Milizionäre: der junge Bootsführer Caio Mendes, den sie wie einen Neffen zurechtweist, die Schützin und Funkerin Lúcia Prado, deren ruhige Hand Olívia mehr vertraut als jeder Dienstvorschrift, und der ältere Netzfischer und Sanitätshelfer Jorge Falcão, der Verwundete stabilisiert und dabei Geschichten erzählt, damit sie wach bleiben.
 
-**Roman: Listen-Verstärkung:** Im Roman erscheint Marta als Verstärkung der Helot Militia in Band 1, Mission 2 und Mission 5. Sie ist die Ortskundige im Hintergrund, die Landungen, Rückzugswege über Wasser und versteckte Anleger kennt und damit Einsätze ermöglicht, die auf Karten sauber, in Wirklichkeit aber von Strömung und Wetter abhängig sind. Sie entscheidet nicht über den Ausgang der Hauptmissionen, aber sie sorgt dafür, dass Verwundete abtransportiert werden und Gruppen nicht an der falschen Küste stranden. Ihre kurzen Auftritte geben dem PanO-Team ein Gesicht der Küste, für die es kämpft. Listen: Band 1 Mission 2 PanO 300; Band 1 Mission 2 PanO 150; Band 1 Mission 5 PanO 300; Band 1 Mission 5 PanO 150.
+**Roman: Listen-Verstärkung:** Im Roman erscheint Olívia als Verstärkung der Helot Militia in Band 1, Mission 2 und Mission 5. Sie ist die Ortskundige im Hintergrund, die Landungen, Rückzugswege über Wasser und versteckte Anleger kennt und damit Einsätze ermöglicht, die auf Karten sauber, in Wirklichkeit aber von Strömung und Wetter abhängig sind. Sie entscheidet nicht über den Ausgang der Hauptmissionen, aber sie sorgt dafür, dass Verwundete abtransportiert werden und Gruppen nicht an der falschen Küste stranden. Ihre kurzen Auftritte geben dem PanO-Team ein Gesicht der Küste, für die es kämpft. Listen: Band 1 Mission 2 PanO 300; Band 1 Mission 2 PanO 150; Band 1 Mission 5 PanO 300; Band 1 Mission 5 PanO 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In ihrer Freizeit trägt Marta weite Leinenhosen, bunte Blusen, Sandalen oder barfuß, und bindet ihr Haar mit dem roten Kopftuch ihrer Großmutter zurück, wenn sie am Hafen arbeitet. Sie repariert Netze mit den alten Fischern, tanzt auf Straßenfesten mit Inês und ihrer Schwester, kocht Fischsuppe für Nachbarn und spielt Karten um kleine Einsätze, die sie regelmäßig an Jorge Almeida verliert. Ihr Kreis sind Inês, ihre Schwester Beatriz, Caio, Lúcia und die Hafenfrauen, mit denen sie einmal im Monat einen Chor bildet, der mehr lacht als singt. Ohne Waffe und Rüstung ist sie lauter, herzlicher und die Erste, die Kinder ins flache Wasser trägt, damit sie keine Angst vor Wellen bekommen.
+**Freizeit:** In ihrer Freizeit trägt Olívia weite Leinenhosen, bunte Blusen, Sandalen oder barfuß, und bindet ihr Haar mit dem roten Kopftuch ihrer Großmutter zurück, wenn sie am Hafen arbeitet. Sie repariert Netze mit den alten Fischern, tanzt auf Straßenfesten mit Inês und ihrer Schwester, kocht Fischsuppe für Nachbarn und spielt Karten um kleine Einsätze, die sie regelmäßig an Jorge Falcão verliert. Ihr Kreis sind Inês, ihre Schwester Beatriz, Caio, Lúcia und die Hafenfrauen, mit denen sie einmal im Monat einen Chor bildet, der mehr lacht als singt. Ohne Waffe und Rüstung ist sie lauter, herzlicher und die Erste, die Kinder ins flache Wasser trägt, damit sie keine Angst vor Wellen bekommen.
 
 **Prompt-Profil:** 38-jährige Frau, mittelgroß und kräftig, olivbraune Haut, dichtes schwarzes Haar mit grauen Strähnen, dunkle Augen, wettergegerbtes Gesicht, kräftige Hände, Ehering an Kette um den Hals. Dienst: leichte blau-weiße PanOceania-Milizrüstung für Küsten- und Wassereinsätze, Infinity-inspirierter Sci-Fi-Stil, nasses Haar möglich. Zivil: Leinenhose, bunte Bluse, rotes Kopftuch, Sandalen. Erwachsen, realistisch, kein Text, kein Logo.
 
-![Referenzbild Marta Vieira](../bilder/referenz/sheet-90.webp)
+![Referenzbild Olívia Barros](../bilder/referenz/sheet-90.webp)
 
-*Referenzbild: Marta Vieira*
+*Referenzbild: Olívia Barros*
 
-![Stimmungsbild Marta Vieira](../bilder/stimmung/sheet-90.webp)
+![Stimmungsbild Olívia Barros](../bilder/stimmung/sheet-90.webp)
 
-*Stimmungsbild: Marta Vieira im Einsatz*
+*Stimmungsbild: Olívia Barros im Einsatz*
 
-![Freizeitbild Marta Vieira](../bilder/freizeit/sheet-90-freizeit.webp)
+![Freizeitbild Olívia Barros](../bilder/freizeit/sheet-90-freizeit.webp)
 
-*Freizeitbild: Marta Vieira*
+*Freizeitbild: Olívia Barros*
 
 ## 91. Vornath
 
@@ -4930,49 +4930,49 @@ Vornath ist ein erwachsener Shasvastii der Jayth Cutthroats, hochgewachsen, schm
 
 *Freizeitbild: Vornath*
 
-## 92. Elias Norberg
+## 92. Axel Norberg
 
 **PanOceania · Karhu Special Group, Listen-Verstärkung**
 
-Elias Norberg ist 44 Jahre alt, Finne aus einer Kleinstadt nahe der Wälder und Seen seiner Heimat, und wirkt selbst ohne Rüstung wie ein Mann, der Türen nicht öffnet, sondern entscheidet, ob sie stehen bleiben. Er ist groß, breit und schwer gebaut, mit graumeliertem dunklem Haar, vollem Bart mit weißen Strähnen, hellen Augen und einer gebrochenen Nase, die nie richtig gerichtet wurde. Er spricht langsam, lacht selten laut und hat die Ruhe eines Menschen, der in Schnee, Dunkelheit und Beschuss gleichermaßen zu Hause ist. Jüngere Soldaten fürchten zuerst seine Stille und lernen dann, dass sie Schutz bedeutet.
+Axel Norberg ist 44 Jahre alt, Finne aus einer Kleinstadt nahe der Wälder und Seen seiner Heimat, und wirkt selbst ohne Rüstung wie ein Mann, der Türen nicht öffnet, sondern entscheidet, ob sie stehen bleiben. Er ist groß, breit und schwer gebaut, mit graumeliertem dunklem Haar, vollem Bart mit weißen Strähnen, hellen Augen und einer gebrochenen Nase, die nie richtig gerichtet wurde. Er spricht langsam, lacht selten laut und hat die Ruhe eines Menschen, der in Schnee, Dunkelheit und Beschuss gleichermaßen zu Hause ist. Jüngere Soldaten fürchten zuerst seine Stille und lernen dann, dass sie Schutz bedeutet.
 
-**Leben und Familie:** Elias wuchs mit einem Förster als Vater und einer Lehrerin als Mutter auf, in einem Haus, in dem Sauna, Holz hacken und Schweigen bei Tisch keine Strafe, sondern Normalität waren. Er war verheiratet mit Aino, einer Rettungssanitäterin; die Ehe zerbrach nicht an einem Streit, sondern an Jahren, in denen er entweder fort war oder innerlich noch im Einsatz, und sie sind heute höflich, fast freundschaftlich getrennt. Sein Sohn Onni ist neunzehn, studiert Ingenieurwesen und ruft ihn öfter an, als Elias zugeben würde, dass er sich darüber freut. Zu Hause in Finnland wartet ein kleines Holzhaus am See auf ihn, das er jedes Jahr repariert und nie ganz fertig bekommt, was er für eine angemessene Lebensmetapher hält.
+**Leben und Familie:** Axel wuchs mit einem Förster als Vater und einer Lehrerin als Mutter auf, in einem Haus, in dem Sauna, Holz hacken und Schweigen bei Tisch keine Strafe, sondern Normalität waren. Er war verheiratet mit Aino, einer Rettungssanitäterin; die Ehe zerbrach nicht an einem Streit, sondern an Jahren, in denen er entweder fort war oder innerlich noch im Einsatz, und sie sind heute höflich, fast freundschaftlich getrennt. Sein Sohn Onni ist neunzehn, studiert Ingenieurwesen und ruft ihn öfter an, als Axel zugeben würde, dass er sich darüber freut. Zu Hause in Finnland wartet ein kleines Holzhaus am See auf ihn, das er jedes Jahr repariert und nie ganz fertig bekommt, was er für eine angemessene Lebensmetapher hält.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Er kam über Wehrdienst und Grenzschutz zur Karhu Special Group, weil er in Winterübungen der Einzige war, der nach drei Tagen ohne Schlaf noch klar meldete, wo seine Gruppe stand und wer fehlte. Er war nicht der beste Athlet und nicht der treffsicherste Schütze; sein Kollege Jussi war beides und wurde ausgemustert, nachdem er in einer Übung einen Befehl missachtete, um zu glänzen, und dabei fast einen Kameraden tötete. Elias wurde genommen, weil er trug, wartete, deckte und nie mehr versprach, als er halten konnte – Eigenschaften, die in Spezialgruppen mehr zählen als Rekorde. Über die Jahre wurde er der Mann für schwere Lagen: Evakuierungen im Sturm, Stellungen, die nicht fallen durften, und junge Soldaten, die man an seine Seite stellte, damit sie lebend zurückkamen. Er hat Beförderungen abgelehnt, die ihn an einen Schreibtisch gebracht hätten, und bezahlt dafür mit dem Rang, den andere in seinem Alter längst haben.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Er kam über Wehrdienst und Grenzschutz zur Karhu Special Group, weil er in Winterübungen der Einzige war, der nach drei Tagen ohne Schlaf noch klar meldete, wo seine Gruppe stand und wer fehlte. Er war nicht der beste Athlet und nicht der treffsicherste Schütze; sein Kollege Jussi war beides und wurde ausgemustert, nachdem er in einer Übung einen Befehl missachtete, um zu glänzen, und dabei fast einen Kameraden tötete. Axel wurde genommen, weil er trug, wartete, deckte und nie mehr versprach, als er halten konnte – Eigenschaften, die in Spezialgruppen mehr zählen als Rekorde. Über die Jahre wurde er der Mann für schwere Lagen: Evakuierungen im Sturm, Stellungen, die nicht fallen durften, und junge Soldaten, die man an seine Seite stellte, damit sie lebend zurückkamen. Er hat Beförderungen abgelehnt, die ihn an einen Schreibtisch gebracht hätten, und bezahlt dafür mit dem Rang, den andere in seinem Alter längst haben.
 
 **Preis:** Sein Körper ist eine Landkarte aus Knieproblemen, einer steifen Schulter und Fingern, die bei Kälte taub werden, seit er einmal zu lange ohne Handschuhe einen Verwundeten durch Schnee zog. Er hat Aino verloren, Onnis Kindheit zu großen Teilen verpasst und Freunde begraben, deren Kinder ihn Onkel nennen, obwohl er kein Verwandter ist. Nachts träumt er nicht von Gefechten, sondern von Funkstille: davon, dass jemand ruft und er zu spät antwortet. Er trinkt wenig, weil er weiß, dass Alkohol diese Träume nicht leiser, sondern nur ehrlicher macht.
 
-**Andenken:** Elias trägt ein schlichtes Holzamulett in Bärenform, das Onni als Kind geschnitzt hat, schief und mit einem zu großen Ohr. In seiner Ausrüstung steckt ein gefaltetes Foto von Aino und Onni am See, aufgenommen vor der Trennung, das er nicht aus Nostalgie, sondern als Erinnerung daran behält, was Dienst kostet. Dazu kommt ein alter Kompass seines Vaters, der längst ungenau geht und den er trotzdem vor jedem Einsatz in die Hand nimmt.
+**Andenken:** Axel trägt ein schlichtes Holzamulett in Bärenform, das Onni als Kind geschnitzt hat, schief und mit einem zu großen Ohr. In seiner Ausrüstung steckt ein gefaltetes Foto von Aino und Onni am See, aufgenommen vor der Trennung, das er nicht aus Nostalgie, sondern als Erinnerung daran behält, was Dienst kostet. Dazu kommt ein alter Kompass seines Vaters, der längst ungenau geht und den er trotzdem vor jedem Einsatz in die Hand nimmt.
 
-**Beziehungen:** Mara Voss vertraut Elias die Positionen an, die nicht fallen dürfen, und er respektiert sie, weil sie ihm nie befiehlt, Wunder zu vollbringen, sondern nur, Zeit zu kaufen. Ibarra und er verstehen sich ohne viele Worte, zwei Männer, die Pläne an der Wirklichkeit messen. Braga versucht regelmäßig, ihn zum Lachen zu bringen, und schafft es öfter, als Elias zugibt; Andrade wiederum fragt ihn um Rat, wenn es um Geduld geht, und Elias antwortet meist nur: Warten ist auch eine Handlung. Zu jüngeren Soldaten ist er väterlich, ohne es zu zeigen, und genau darum folgen sie ihm.
+**Beziehungen:** Mara Voss vertraut Axel die Positionen an, die nicht fallen dürfen, und er respektiert sie, weil sie ihm nie befiehlt, Wunder zu vollbringen, sondern nur, Zeit zu kaufen. Ibarra und er verstehen sich ohne viele Worte, zwei Männer, die Pläne an der Wirklichkeit messen. Braga versucht regelmäßig, ihn zum Lachen zu bringen, und schafft es öfter, als Axel zugibt; Andrade wiederum fragt ihn um Rat, wenn es um Geduld geht, und Axel antwortet meist nur: Warten ist auch eine Handlung. Zu jüngeren Soldaten ist er väterlich, ohne es zu zeigen, und genau darum folgen sie ihm.
 
-**Hierarchie:** Über ihm stehen, von oben nach unten: Mara Voss als Kommandeurin des Teams, darunter Ibarra als taktischer Führer und Braga als Koordinator der Verstärkungen, der Elias dorthin schickt, wo eine Stellung gehalten werden muss. Unter ihm stehen die Soldaten, die er im Einsatz führt und schützt: die junge Karhu-Soldatin Sanna Laine, deren Ausdauer er bewundert, der schwere Unterstützer Mikko Saarinen, der Elias' Schweigen richtig deutet, und der Sanitäter und Funker Aleksi Virtanen, dem Elias beigebracht hat, Verwundete zuerst zu beruhigen und erst dann zu bewegen.
+**Hierarchie:** Über ihm stehen, von oben nach unten: Mara Voss als Kommandeurin des Teams, darunter Ibarra als taktischer Führer und Braga als Koordinator der Verstärkungen, der Axel dorthin schickt, wo eine Stellung gehalten werden muss. Unter ihm stehen die Soldaten, die er im Einsatz führt und schützt: die junge Karhu-Soldatin Sanna Laine, deren Ausdauer er bewundert, der schwere Unterstützer Mikko Saarinen, der Axel' Schweigen richtig deutet, und der Sanitäter und Funker Aleksi Virtanen, dem Axel beigebracht hat, Verwundete zuerst zu beruhigen und erst dann zu bewegen.
 
-**Roman: Listen-Verstärkung:** Im Roman erscheint Elias als Verstärkung der Karhu Special Group in Band 1, Mission 3, sowie als Gast-Verstärkung in Band 3, Mission 2 und Mission 5. Er ist die schwere Schulter im Hintergrund der Handlung: der Mann an der Tür, am Engpass oder beim Rückzug, der dafür sorgt, dass das Kernteam um Mara Voss Zeit gewinnt, statt überrannt zu werden. Er trifft keine Hauptentscheidungen und hält keine Reden, aber seine Anwesenheit erklärt, warum bestimmte Stellungen halten und Verwundete lebend herauskommen. Für Leser ist er ein Maßstab dafür, was Erfahrung kostet und was sie wert ist. Listen: Band 3 Mission 2 Gaeste 300; Band 3 Mission 2 Gaeste 150.
+**Roman: Listen-Verstärkung:** Im Roman erscheint Axel als Verstärkung der Karhu Special Group in Band 1, Mission 3, sowie als Gast-Verstärkung in Band 3, Mission 2 und Mission 5. Er ist die schwere Schulter im Hintergrund der Handlung: der Mann an der Tür, am Engpass oder beim Rückzug, der dafür sorgt, dass das Kernteam um Mara Voss Zeit gewinnt, statt überrannt zu werden. Er trifft keine Hauptentscheidungen und hält keine Reden, aber seine Anwesenheit erklärt, warum bestimmte Stellungen halten und Verwundete lebend herauskommen. Für Leser ist er ein Maßstab dafür, was Erfahrung kostet und was sie wert ist. Listen: Band 3 Mission 2 Gaeste 300; Band 3 Mission 2 Gaeste 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In seiner Freizeit trägt Elias Flanellhemden, schwere Stiefel, Wollpullover und eine abgetragene Winterjacke, selbst wenn andere schon T-Shirts tragen, und lässt seinen Bart ungestutzt wachsen. Er geht mit Onni angeln, repariert mit Mikko und Sanna sein Holzhaus, sitzt lange in der Sauna und springt danach ohne Zögern in kaltes Wasser, während jüngere Kollegen noch diskutieren. Sein Kreis besteht aus Onni, Aino als Freundin, Sanna, Mikko, Aleksi und zwei alten Nachbarn am See, mit denen er Karten spielt und über Holzpreise redet, als wäre das Weltpolitik. Ohne Waffe und Rüstung ist er ein ruhiger Gastgeber, der Suppe serviert, zuhört und erst spät am Abend Geschichten erzählt, die immer kürzer enden, als sie begonnen haben.
+**Freizeit:** In seiner Freizeit trägt Axel Flanellhemden, schwere Stiefel, Wollpullover und eine abgetragene Winterjacke, selbst wenn andere schon T-Shirts tragen, und lässt seinen Bart ungestutzt wachsen. Er geht mit Onni angeln, repariert mit Mikko und Sanna sein Holzhaus, sitzt lange in der Sauna und springt danach ohne Zögern in kaltes Wasser, während jüngere Kollegen noch diskutieren. Sein Kreis besteht aus Onni, Aino als Freundin, Sanna, Mikko, Aleksi und zwei alten Nachbarn am See, mit denen er Karten spielt und über Holzpreise redet, als wäre das Weltpolitik. Ohne Waffe und Rüstung ist er ein ruhiger Gastgeber, der Suppe serviert, zuhört und erst spät am Abend Geschichten erzählt, die immer kürzer enden, als sie begonnen haben.
 
 **Prompt-Profil:** 44-jähriger finnischer Mann, groß, breit und schwer gebaut, graumeliertes dunkles Haar, voller Bart mit weißen Strähnen, helle Augen, gebrochene Nase, wettergegerbtes Gesicht. Dienst: schwere blau-weiße PanOceania-Karhu-Spezialrüstung für Winter- und schwere Einsätze, Infinity-inspirierter Sci-Fi-Stil. Zivil: Flanellhemd, Wollpullover, schwere Stiefel, abgetragene Winterjacke. Erwachsen, realistisch, kein Text, kein Logo.
 
-![Referenzbild Elias Norberg](../bilder/referenz/sheet-92.webp)
+![Referenzbild Axel Norberg](../bilder/referenz/sheet-92.webp)
 
-*Referenzbild: Elias Norberg*
+*Referenzbild: Axel Norberg*
 
-![Stimmungsbild Elias Norberg](../bilder/stimmung/sheet-92.webp)
+![Stimmungsbild Axel Norberg](../bilder/stimmung/sheet-92.webp)
 
-*Stimmungsbild: Elias Norberg im Einsatz*
+*Stimmungsbild: Axel Norberg im Einsatz*
 
-![Freizeitbild Elias Norberg](../bilder/freizeit/sheet-92-freizeit.webp)
+![Freizeitbild Axel Norberg](../bilder/freizeit/sheet-92-freizeit.webp)
 
-*Freizeitbild: Elias Norberg*
+*Freizeitbild: Axel Norberg*
 
-## 93. Luciana Prado
+## 93. Luciana Amorim
 
 **PanOceania · Locust, Clandestine Action Team, Listen-Verstärkung**
 
-Luciana Prado ist 34 Jahre alt, in São Paulo aufgewachsen und spricht Portugiesisch mit einem warmen, fast singenden Ton, den sie im Dienst zu einem knappen, emotionslosen Funkdeutsch und -englisch abflacht. Sie ist mittelgroß, sehnig und durchtrainiert, mit olivbrauner Haut, dunkelbraunen Augen, einer schmalen Narbe am linken Kiefer und schwarzem Haar, das sie eng geflochten trägt, damit es unter Helm und Tarnkapuze nicht verrutscht. Ihr Gesicht wirkt auf den ersten Blick freundlich, fast jungenhaft, doch wer genauer hinsieht, bemerkt die ständig scannenden Augen und die Ruhe eines Menschen, der Räume erst nach Ausgängen, Schatten und Schusslinien liest. Sie ist geduldig, trocken humorvoll und im Privaten überraschend häuslich, wird aber eisig, sobald jemand aus Eitelkeit eine Deckung gefährdet.
+Luciana Amorim ist 34 Jahre alt, in São Paulo aufgewachsen und spricht Portugiesisch mit einem warmen, fast singenden Ton, den sie im Dienst zu einem knappen, emotionslosen Funkdeutsch und -englisch abflacht. Sie ist mittelgroß, sehnig und durchtrainiert, mit olivbrauner Haut, dunkelbraunen Augen, einer schmalen Narbe am linken Kiefer und schwarzem Haar, das sie eng geflochten trägt, damit es unter Helm und Tarnkapuze nicht verrutscht. Ihr Gesicht wirkt auf den ersten Blick freundlich, fast jungenhaft, doch wer genauer hinsieht, bemerkt die ständig scannenden Augen und die Ruhe eines Menschen, der Räume erst nach Ausgängen, Schatten und Schusslinien liest. Sie ist geduldig, trocken humorvoll und im Privaten überraschend häuslich, wird aber eisig, sobald jemand aus Eitelkeit eine Deckung gefährdet.
 
 **Leben und Familie:** Luciana ist die älteste von drei Schwestern; ihre Mutter war Krankenschwester in einer überfüllten Klinik, ihr Vater Hafenmechaniker, der nachts Radios reparierte und ihr beibrachte, dass jedes Geräusch eine Ursache hat. Zu Hause wurde gekocht, gestritten und wieder versöhnt, oft an einem zu kleinen Tisch, und Luciana war früh diejenige, die vermittelte und gleichzeitig die Hausaufgaben der Jüngsten kontrollierte. Heute lebt sie, wenn sie nicht im Einsatz ist, in einer kleinen Wohnung nahe einem Stützpunkt, mit echten Pflanzen, die ein Nachbar gießt, und einem Kühlschrank, der meist leerer ist, als sie zugeben würde. Ihre Mutter weiß, dass sie 'für PanOceania arbeitet', aber nicht, was ein Clandestine Action Team wirklich tut; diese Lüge ist klein, höflich und frisst sie bei jedem Familienanruf ein Stück mehr. Eine feste Partnerschaft hat sie nicht, nur eine wiederkehrende, vorsichtige Nähe zu einer Kartografin, die ihre Abwesenheiten respektiert und keine Fragen stellt, deren Antworten sie nicht hören dürfte.
 
@@ -4984,27 +4984,27 @@ Luciana Prado ist 34 Jahre alt, in São Paulo aufgewachsen und spricht Portugies
 
 **Beziehungen:** Zu Mara Voss hat Luciana einen respektvollen, fast wortlosen Draht: Mara fragt nicht nach dem, was nicht in den Bericht gehört, und Luciana liefert dafür ehrliche Lagebilder statt beschönigter. Ibarra hält sie für einen guten Soldaten, dem man die eigene Deckung anvertrauen kann, Braga für mutig, aber manchmal zu sichtbar, und Andrade für denjenigen, der nach dem Einsatz dafür sorgt, dass alle wieder essen und lachen. Ihre Schwestern sind ihr Anker und zugleich ihr schlechtes Gewissen, weil sie ihnen ein Leben vorspielt, das es so nicht gibt. Die Kartografin in ihrem Leben kennt ihre Narben, aber nicht ihre Aufträge, und beide wissen, dass diese Grenze ihre Beziehung schützt und zugleich begrenzt.
 
-**Hierarchie:** Über ihr stehen, in dieser Reihenfolge: Mara Voss als unmittelbare Einsatzleitung, die Luciana für verdeckte Aufklärung und stille Entnahmen anfordert; Ibarra als taktischer Koordinator, der ihre Meldungen in das Lagebild des Teams einbaut; und Braga, der als erfahrener Feldvorgesetzter ihre Rückzugswege und Zeitfenster freigibt, während Andrade als Verbindungsoffizier ihre Einsätze logistisch deckt. Unter ihr arbeiten drei von ihr angeleitete Spezialisten: Tiago Mendes, ein junger Beobachter mit gutem Auge und zu viel Ehrgeiz; Sofia Almeida, Technikerin für Sensoren und stille Kommunikation, die Luciana wie eine jüngere Schwester schützt und hart fordert; und Rafael Costa, Fahrer und Ausweichrouten-Spezialist, dessen Gelassenheit Luciana mehr schätzt, als sie je sagen würde.
+**Hierarchie:** Über ihr stehen, in dieser Reihenfolge: Mara Voss als unmittelbare Einsatzleitung, die Luciana für verdeckte Aufklärung und stille Entnahmen anfordert; Ibarra als taktischer Koordinator, der ihre Meldungen in das Lagebild des Teams einbaut; und Braga, der als erfahrener Feldvorgesetzter ihre Rückzugswege und Zeitfenster freigibt, während Andrade als Verbindungsoffizier ihre Einsätze logistisch deckt. Unter ihr arbeiten drei von ihr angeleitete Spezialisten: Tiago Lourenço, ein junger Beobachter mit gutem Auge und zu viel Ehrgeiz; Sofia Almeida, Technikerin für Sensoren und stille Kommunikation, die Luciana wie eine jüngere Schwester schützt und hart fordert; und Xavier Serpa, Fahrer und Ausweichrouten-Spezialist, dessen Gelassenheit Luciana mehr schätzt, als sie je sagen würde.
 
 **Roman: Listen-Verstärkung:** In Band 1 taucht Luciana als Verstärkung in Mission 1 und zweimal in Mission 4 auf der Seite von PanOceania auf, dazu in Band 3, Mission 3, bei den Gästen; im Roman bleibt sie bewusst eine Statistin am Rand des Geschehens. Man sieht sie allenfalls als dunkle Silhouette auf einem Dach, als kurze Funkmeldung ohne Namen oder als die Hand, die Mara Voss eine aktualisierte Skizze der Gegnerpositionen reicht, bevor sie wieder verschwindet. Sie entscheidet keine Szene, die der Roman anders erzählt, und genau das ist ihre Aufgabe: Da zu sein, ohne je der Mittelpunkt zu werden. Wer die Missionslisten kennt, weiß, dass sie da war; wer nur den Roman liest, spürt nur, dass PanOceania manchmal erstaunlich gut informiert ist. Listen: Band 1 Mission 1 PanO 300; Band 1 Mission 1 PanO 150; Band 1 Mission 4 PanO 300; Band 1 Mission 4 PanO 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In ihrer freien Zeit kocht Luciana für andere, am liebsten langsam und zu viel, mit Musik aus ihrer Heimat, einem Glas Wein für die Gäste und Wasser für sich, wenn am nächsten Tag Dienst ist. Sie geht mit Sofia Almeida und Rafael Costa auf Märkte, streitet freundlich über Gewürze, kauft Blumen für ihre Wohnung und trägt dann ein schlichtes, dunkelgrünes Leinenkleid oder Jeans und ein weiches, helles Hemd, ganz ohne Waffe und Rüstung. Ihr Kreis ist klein: die Schwestern per Videoanruf, die Kartografin bei langen Spaziergängen und Spätvorstellungen im Kino, dazu ein paar Kollegen, die wissen, wann man nicht fragt. Als Hobby repariert sie alte mechanische Uhren, weil deren Fehler ehrlich sind und sich mit Geduld beheben lassen. Manchmal sitzt sie einfach auf dem Balkon, barfuß, mit Tee, und übt, nichts zu beobachten.
+**Freizeit:** In ihrer freien Zeit kocht Luciana für andere, am liebsten langsam und zu viel, mit Musik aus ihrer Heimat, einem Glas Wein für die Gäste und Wasser für sich, wenn am nächsten Tag Dienst ist. Sie geht mit Sofia Almeida und Xavier Serpa auf Märkte, streitet freundlich über Gewürze, kauft Blumen für ihre Wohnung und trägt dann ein schlichtes, dunkelgrünes Leinenkleid oder Jeans und ein weiches, helles Hemd, ganz ohne Waffe und Rüstung. Ihr Kreis ist klein: die Schwestern per Videoanruf, die Kartografin bei langen Spaziergängen und Spätvorstellungen im Kino, dazu ein paar Kollegen, die wissen, wann man nicht fragt. Als Hobby repariert sie alte mechanische Uhren, weil deren Fehler ehrlich sind und sich mit Geduld beheben lassen. Manchmal sitzt sie einfach auf dem Balkon, barfuß, mit Tee, und übt, nichts zu beobachten.
 
-**Prompt-Profil:** Luciana Prado, 34-jährige brasilianische Frau aus São Paulo, mittelgroß und sehnig-athletisch, olivbraune Haut, dunkelbraune Augen, schmale Narbe am linken Kiefer, schwarzes Haar eng geflochten, ruhiger, wachsam-freundlicher Ausdruck. Dienst: dunkle, matte Tarn- und Einsatzrüstung eines verdeckten Locust-Teams von PanOceania in Anthrazit, Tiefblau und gedecktem Oliv, schlanke Silhouette, Tarnkapuze und Sensorik, keine Logos, kein Text. Zivil: dunkelgrünes Leinenkleid oder Jeans mit hellem Hemd, Haar locker oder geflochten, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.
+**Prompt-Profil:** Luciana Amorim, 34-jährige brasilianische Frau aus São Paulo, mittelgroß und sehnig-athletisch, olivbraune Haut, dunkelbraune Augen, schmale Narbe am linken Kiefer, schwarzes Haar eng geflochten, ruhiger, wachsam-freundlicher Ausdruck. Dienst: dunkle, matte Tarn- und Einsatzrüstung eines verdeckten Locust-Teams von PanOceania in Anthrazit, Tiefblau und gedecktem Oliv, schlanke Silhouette, Tarnkapuze und Sensorik, keine Logos, kein Text. Zivil: dunkelgrünes Leinenkleid oder Jeans mit hellem Hemd, Haar locker oder geflochten, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.
 
-![Referenzbild Luciana Prado](../bilder/referenz/sheet-93.webp)
+![Referenzbild Luciana Amorim](../bilder/referenz/sheet-93.webp)
 
-*Referenzbild: Luciana Prado*
+*Referenzbild: Luciana Amorim*
 
-![Stimmungsbild Luciana Prado](../bilder/stimmung/sheet-93.webp)
+![Stimmungsbild Luciana Amorim](../bilder/stimmung/sheet-93.webp)
 
-*Stimmungsbild: Luciana Prado im Einsatz*
+*Stimmungsbild: Luciana Amorim im Einsatz*
 
-![Freizeitbild Luciana Prado](../bilder/freizeit/sheet-93-freizeit.webp)
+![Freizeitbild Luciana Amorim](../bilder/freizeit/sheet-93-freizeit.webp)
 
-*Freizeitbild: Luciana Prado*
+*Freizeitbild: Luciana Amorim*
 
 ## 94. Miso (M-Drones)
 
@@ -5082,119 +5082,119 @@ Ithae ist ein erwachsener Shasvastii des Malignos Deep Incursion Corps, hochgewa
 
 *Freizeitbild: Ithae*
 
-## 96. Vera Lindt
+## 96. Gudrun Lindt
 
 **Nomaden · Motorized Bounty Hunters, Listen-Verstärkung**
 
-Vera Lindt ist 38 Jahre alt, auf einem Nomadenschiff geboren und in den Gängen, Werkstätten und Dockkneipen einer wandernden Nation groß geworden, die nie stillsteht und nie um Erlaubnis fragt. Sie ist groß, kräftig gebaut und wettergegerbt, mit hellbrauner, von Sonne und Fahrtwind geröteter Haut, graugrünen Augen, einer gebrochenen und schief verheilten Nase und dunkelblondem Haar, das sie zu einem praktischen Zopf bindet oder unter dem Helm verstaut. Ihr Lachen ist laut, ihr Blick direkt, und sie trägt ihre Narben wie andere Leute Tätowierungen: als Geschichten, die sie nur erzählt, wenn das Bier gut und die Gesellschaft es wert ist. Sie ist loyal, wenn sie bezahlt und respektiert wird, allergisch gegen Befehle aus Prinzip und von einer trockenen, fast zärtlichen Fürsorge für ihr Motorrad und die wenigen Menschen, die sie ihre Leute nennt.
+Gudrun Lindt ist 38 Jahre alt, auf einem Nomadenschiff geboren und in den Gängen, Werkstätten und Dockkneipen einer wandernden Nation groß geworden, die nie stillsteht und nie um Erlaubnis fragt. Sie ist groß, kräftig gebaut und wettergegerbt, mit hellbrauner, von Sonne und Fahrtwind geröteter Haut, graugrünen Augen, einer gebrochenen und schief verheilten Nase und dunkelblondem Haar, das sie zu einem praktischen Zopf bindet oder unter dem Helm verstaut. Ihr Lachen ist laut, ihr Blick direkt, und sie trägt ihre Narben wie andere Leute Tätowierungen: als Geschichten, die sie nur erzählt, wenn das Bier gut und die Gesellschaft es wert ist. Sie ist loyal, wenn sie bezahlt und respektiert wird, allergisch gegen Befehle aus Prinzip und von einer trockenen, fast zärtlichen Fürsorge für ihr Motorrad und die wenigen Menschen, die sie ihre Leute nennt.
 
-**Leben und Familie:** Vera hat keine Heimatstadt, sondern ein Schiff, das sie Heimat nennt, eine Mutter, die als Schweißerin arbeitete und ihr beibrachte, dass man Dinge repariert, statt sie wegzuwerfen, und einen Vater, den sie nur aus Geschichten und einem einzigen, vergilbten Foto kennt. Sie wuchs zwischen Fracht, Ersatzteilen und Menschen auf, die alle irgendwoher flohen oder irgendwohin wollten, und lernte früh, dass Familie die ist, die bleibt, wenn der Antrieb ausfällt. Heute lebt sie aus zwei Taschen, einem Motorrad und einer kleinen Kabine, die sie nur selten sieht; ein Zuhause ist für sie der Ort, an dem ihre Stiefel stehen und jemand ihren Kaffee kennt. Eine Tochter aus einer kurzen, heftigen Beziehung lebt bei ihrer Mutter auf dem Schiff, und Vera schickt Geld, Nachrichten und peinlich ehrliche Entschuldigungen dafür, dass sie wieder nicht da war. Sie liebt das Kind auf ihre ungeschickte, unbedingte Art und fürchtet den Tag, an dem es sie für eine Fremde hält.
+**Leben und Familie:** Gudrun hat keine Heimatstadt, sondern ein Schiff, das sie Heimat nennt, eine Mutter, die als Schweißerin arbeitete und ihr beibrachte, dass man Dinge repariert, statt sie wegzuwerfen, und einen Vater, den sie nur aus Geschichten und einem einzigen, vergilbten Foto kennt. Sie wuchs zwischen Fracht, Ersatzteilen und Menschen auf, die alle irgendwoher flohen oder irgendwohin wollten, und lernte früh, dass Familie die ist, die bleibt, wenn der Antrieb ausfällt. Heute lebt sie aus zwei Taschen, einem Motorrad und einer kleinen Kabine, die sie nur selten sieht; ein Zuhause ist für sie der Ort, an dem ihre Stiefel stehen und jemand ihren Kaffee kennt. Eine Tochter aus einer kurzen, heftigen Beziehung lebt bei ihrer Mutter auf dem Schiff, und Gudrun schickt Geld, Nachrichten und peinlich ehrliche Entschuldigungen dafür, dass sie wieder nicht da war. Sie liebt das Kind auf ihre ungeschickte, unbedingte Art und fürchtet den Tag, an dem es sie für eine Fremde hält.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Vera begann als Kurierfahrerin und Mechanikerin, schnell, furchtlos und mit einem Instinkt für Routen, den keine Karte ersetzt. Als ein Transport, den sie begleitete, überfallen wurde und der angeheuerte Schutz davonlief, blieb sie, fuhr Verwundete heraus und stellte einen der Angreifer so lange, bis Hilfe kam; das Kopfgeld auf ihn war ihr erstes eigenes Geld, das sich nicht nach Lohn, sondern nach Gerechtigkeit anfühlte. Ihr Kollege, ein besserer Schütze und schlechterer Mensch, wollte den Gefangenen für einen höheren Preis an andere verkaufen und verschwand aus ihrem Leben, als sie sich weigerte; Vera wurde Kopfgeldjägerin, weil sie lieber selbst entscheidet, wen sie jagt und wen sie laufen lässt. Als motorisierte Kopfgeldjägerin der Nomaden arbeitet sie für den, der zahlt und ihre Bedingungen respektiert, in diesem Fall PanOceania, ohne je deren Uniform im Herzen zu tragen. Sie hat Flüchtige gefunden, Unschuldige laufen lassen und einmal einen Auftraggeber geohrfeigt, der sie belogen hatte; ihr Ruf ist genau der, den sie braucht.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Gudrun begann als Kurierfahrerin und Mechanikerin, schnell, furchtlos und mit einem Instinkt für Routen, den keine Karte ersetzt. Als ein Transport, den sie begleitete, überfallen wurde und der angeheuerte Schutz davonlief, blieb sie, fuhr Verwundete heraus und stellte einen der Angreifer so lange, bis Hilfe kam; das Kopfgeld auf ihn war ihr erstes eigenes Geld, das sich nicht nach Lohn, sondern nach Gerechtigkeit anfühlte. Ihr Kollege, ein besserer Schütze und schlechterer Mensch, wollte den Gefangenen für einen höheren Preis an andere verkaufen und verschwand aus ihrem Leben, als sie sich weigerte; Gudrun wurde Kopfgeldjägerin, weil sie lieber selbst entscheidet, wen sie jagt und wen sie laufen lässt. Als motorisierte Kopfgeldjägerin der Nomaden arbeitet sie für den, der zahlt und ihre Bedingungen respektiert, in diesem Fall PanOceania, ohne je deren Uniform im Herzen zu tragen. Sie hat Flüchtige gefunden, Unschuldige laufen lassen und einmal einen Auftraggeber geohrfeigt, der sie belogen hatte; ihr Ruf ist genau der, den sie braucht.
 
-**Preis:** Der Preis ist ein Leben ohne festen Boden: Vera ist überall Gast und nirgends zu Hause, und jede Beziehung scheitert irgendwann an ihrer nächsten Abfahrt. Ihr Körper ist ein Archiv aus Stürzen, Schlägereien und alten Brüchen, die bei Wetterwechsel und in kalten Nächten ihre Geschichten erzählen. Sie hat Menschen gejagt, die es verdienten, und ein paar, bei denen sie es bis heute nicht sicher weiß, und diese Zweifel fährt sie mit sich herum wie Ballast. Und sie weiß, dass ihre Tochter groß wird, während sie auf fremden Straßen Geld verdient, und dass kein Kopfgeld diese Zeit zurückkauft.
+**Preis:** Der Preis ist ein Leben ohne festen Boden: Gudrun ist überall Gast und nirgends zu Hause, und jede Beziehung scheitert irgendwann an ihrer nächsten Abfahrt. Ihr Körper ist ein Archiv aus Stürzen, Schlägereien und alten Brüchen, die bei Wetterwechsel und in kalten Nächten ihre Geschichten erzählen. Sie hat Menschen gejagt, die es verdienten, und ein paar, bei denen sie es bis heute nicht sicher weiß, und diese Zweifel fährt sie mit sich herum wie Ballast. Und sie weiß, dass ihre Tochter groß wird, während sie auf fremden Straßen Geld verdient, und dass kein Kopfgeld diese Zeit zurückkauft.
 
-**Andenken:** An Veras Motorrad hängt, mit Draht und Trotz befestigt, ein kleiner, verbeulter Metallbecher aus der Werkstatt ihrer Mutter, aus dem sie auf jeder Rast trinkt, egal wie schick die Umgebung ist. In ihrer Jackentasche trägt sie ein selbst gemaltes Bild ihrer Tochter, ein Motorrad mit zu großen Rädern und einer Fahrerin mit riesigem Helm, inzwischen weich und rissig vom vielen Falten. Beides würde sie gegen nichts eintauschen.
+**Andenken:** An Gudruns Motorrad hängt, mit Draht und Trotz befestigt, ein kleiner, verbeulter Metallbecher aus der Werkstatt ihrer Mutter, aus dem sie auf jeder Rast trinkt, egal wie schick die Umgebung ist. In ihrer Jackentasche trägt sie ein selbst gemaltes Bild ihrer Tochter, ein Motorrad mit zu großen Rädern und einer Fahrerin mit riesigem Helm, inzwischen weich und rissig vom vielen Falten. Beides würde sie gegen nichts eintauschen.
 
-**Beziehungen:** Zu Mara Voss hat Vera ein ehrliches, fast freundschaftliches Arbeitsverhältnis: Mara zahlt pünktlich, lügt sie nicht an und erwartet dafür, dass Vera liefert, was andere nicht liefern können. Ibarra respektiert sie als Profi, Braga hält sie für zu laut und zu schnell, was sie als Kompliment nimmt, und Andrade ist derjenige, der ihr nach dem Einsatz ein Essen und einen Platz am Feuer organisiert, statt sie wie eine angeheuerte Fremde zu behandeln. Ihre Mutter ist ihr Gewissen, ihre Tochter ihr wunder Punkt, und die Mechaniker und Fahrer ihrer Nomaden-Kreise sind die Familie, die sie sich ausgesucht hat. Einen festen Partner hat sie nicht; wer mit ihr fährt, weiß, dass die Straße immer mit am Tisch sitzt.
+**Beziehungen:** Zu Mara Voss hat Gudrun ein ehrliches, fast freundschaftliches Arbeitsverhältnis: Mara zahlt pünktlich, lügt sie nicht an und erwartet dafür, dass Gudrun liefert, was andere nicht liefern können. Ibarra respektiert sie als Profi, Braga hält sie für zu laut und zu schnell, was sie als Kompliment nimmt, und Andrade ist derjenige, der ihr nach dem Einsatz ein Essen und einen Platz am Feuer organisiert, statt sie wie eine angeheuerte Fremde zu behandeln. Ihre Mutter ist ihr Gewissen, ihre Tochter ihr wunder Punkt, und die Mechaniker und Fahrer ihrer Nomaden-Kreise sind die Familie, die sie sich ausgesucht hat. Einen festen Partner hat sie nicht; wer mit ihr fährt, weiß, dass die Straße immer mit am Tisch sitzt.
 
-**Hierarchie:** Über Vera stehen, soweit sie Hierarchien überhaupt anerkennt, drei Ebenen: Mara Voss als Auftraggeberin und Einsatzleitung, die ihr Ziel, Zeitfenster und Bezahlung festlegt; Ibarra als taktischer Ansprechpartner, der ihre Meldungen und Gefangenen entgegennimmt; und Braga als Feldvorgesetzter, der ihre Fahrrouten in den Gesamtplan einbaut, während Andrade ihre Versorgung und Rückkehr koordiniert. Unter ihr arbeiten drei von ihr angeleitete Leute: der junge Fahrer Jonas Feld, schnell und noch zu stolz, um zu bremsen; die Mechanikerin und Aufklärerin Petra Voss, keine Verwandte von Mara, die Veras Motorrad besser kennt als Vera selbst; und der ruhige Spurensucher Emil Rado, der Menschen liest wie Vera Straßen und den sie nie allein losschickt, weil er zu gutmütig für diese Arbeit ist.
+**Hierarchie:** Über Gudrun stehen, soweit sie Hierarchien überhaupt anerkennt, drei Ebenen: Mara Voss als Auftraggeberin und Einsatzleitung, die ihr Ziel, Zeitfenster und Bezahlung festlegt; Ibarra als taktischer Ansprechpartner, der ihre Meldungen und Gefangenen entgegennimmt; und Braga als Feldvorgesetzter, der ihre Fahrrouten in den Gesamtplan einbaut, während Andrade ihre Versorgung und Rückkehr koordiniert. Unter ihr arbeiten drei von ihr angeleitete Leute: der junge Fahrer Jonas Feld, schnell und noch zu stolz, um zu bremsen; die Mechanikerin und Aufklärerin Petra Voss, keine Verwandte von Mara, die Gudruns Motorrad besser kennt als Gudrun selbst; und der ruhige Spurensucher Emil Rado, der Menschen liest wie Gudrun Straßen und den sie nie allein losschickt, weil er zu gutmütig für diese Arbeit ist.
 
-**Roman: Listen-Verstärkung:** In Band 1 erscheint Vera als Verstärkung in Mission 4 auf der Seite von PanOceania; im Roman ist sie eine Statistin mit Motorengeräusch. Man hört sie eher, als dass man sie sieht: ein aufheulender Motor am Rand des Gefechts, eine Staubwolke auf einer Seitenstraße, eine Gefangene oder ein Gefangener, der plötzlich, gefesselt und fluchend, bei Andrade abgeliefert wird. Sie entscheidet keine Szene, die der Roman anders erzählt, und nimmt niemandem den Auftritt. Wer die Missionsliste kennt, weiß, warum PanOceania in dieser Mission plötzlich so beweglich war. Listen: Band 1 Mission 3 PanO 300; Band 1 Mission 3 PanO 150; Band 1 Mission 4 PanO 300; Band 1 Mission 4 PanO 150.
+**Roman: Listen-Verstärkung:** In Band 1 erscheint Gudrun als Verstärkung in Mission 4 auf der Seite von PanOceania; im Roman ist sie eine Statistin mit Motorengeräusch. Man hört sie eher, als dass man sie sieht: ein aufheulender Motor am Rand des Gefechts, eine Staubwolke auf einer Seitenstraße, eine Gefangene oder ein Gefangener, der plötzlich, gefesselt und fluchend, bei Andrade abgeliefert wird. Sie entscheidet keine Szene, die der Roman anders erzählt, und nimmt niemandem den Auftritt. Wer die Missionsliste kennt, weiß, warum PanOceania in dieser Mission plötzlich so beweglich war. Listen: Band 1 Mission 3 PanO 300; Band 1 Mission 3 PanO 150; Band 1 Mission 4 PanO 300; Band 1 Mission 4 PanO 150.
 
 **Zeitlinie:** Generation nach Wotan: B4ckd00r und Treason kennt sie aus Schiffsakten und Warnungen der Älteren, Sandtrap ist Gegenwart. Erlebt/erinnert: Strikezone Wotan und B4ckd00r als Schiffs- und Familiengeschichte, Treason als Warnung, Gegenwart auf Nomads-Routen. Kreuzung: Wotan und B4ckd00r sind die Tradition, in der Tore und Daten Währung sind; in Band 3 kreuzt sie auf der La Vuelta Maras Weg, Yara Solano ist die Tür aus Band 1.
 
-**Freizeit:** In ihrer Freizeit schraubt Vera mit Petra Voss und Jonas Feld an Motorrädern, hört laute, alte Musik, trinkt dunkles Bier und erzählt Geschichten, bei denen Emil Rado die übertriebenen Stellen still korrigiert. Sie trägt dann eine abgewetzte Lederjacke über einem schlichten Hemd, Jeans und Stiefel, keine Waffe und keine Rüstung, das Haar offen oder im Zopf, und wirkt zum ersten Mal seit Tagen nicht wie eine Jägerin, sondern wie eine Frau, die einfach gern fährt. Ihr Kreis sind die Fahrer und Mechaniker der Nomaden, ein paar PanO-Kollegen, die sie respektieren, und per Video ihre Mutter und ihre Tochter, denen sie die Welt zeigt, die sie gerade durchquert. Als Hobby sammelt sie Straßenkarten fremder Orte und markiert darauf, wo sie einmal gegessen, geschlafen oder jemanden laufen lassen hat. Manchmal fährt sie ohne Ziel los, nur um den Wind zu spüren und an nichts zu denken, das einen Preis hat.
+**Freizeit:** In ihrer Freizeit schraubt Gudrun mit Petra Voss und Jonas Feld an Motorrädern, hört laute, alte Musik, trinkt dunkles Bier und erzählt Geschichten, bei denen Emil Rado die übertriebenen Stellen still korrigiert. Sie trägt dann eine abgewetzte Lederjacke über einem schlichten Hemd, Jeans und Stiefel, keine Waffe und keine Rüstung, das Haar offen oder im Zopf, und wirkt zum ersten Mal seit Tagen nicht wie eine Jägerin, sondern wie eine Frau, die einfach gern fährt. Ihr Kreis sind die Fahrer und Mechaniker der Nomaden, ein paar PanO-Kollegen, die sie respektieren, und per Video ihre Mutter und ihre Tochter, denen sie die Welt zeigt, die sie gerade durchquert. Als Hobby sammelt sie Straßenkarten fremder Orte und markiert darauf, wo sie einmal gegessen, geschlafen oder jemanden laufen lassen hat. Manchmal fährt sie ohne Ziel los, nur um den Wind zu spüren und an nichts zu denken, das einen Preis hat.
 
-**Prompt-Profil:** Vera Lindt, 38-jährige Nomaden-Frau, groß und kräftig gebaut, hellbraune wettergegerbte Haut, graugrüne Augen, schief verheilte gebrochene Nase, dunkelblondes Haar im praktischen Zopf, direktes, lachbereites Gesicht mit Narben. Dienst: motorisierte Kopfgeldjägerin mit leichter, abgewetzter Einsatzrüstung in Sand, Anthrazit und Rostrot, Helm in der Hand oder aufgesetzt, schweres Sci-Fi-Motorrad, keine Logos, kein Text. Zivil: abgewetzte Lederjacke, schlichtes Hemd, Jeans und Stiefel, Haar offen oder im Zopf, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.
+**Prompt-Profil:** Gudrun Lindt, 38-jährige Nomaden-Frau, groß und kräftig gebaut, hellbraune wettergegerbte Haut, graugrüne Augen, schief verheilte gebrochene Nase, dunkelblondes Haar im praktischen Zopf, direktes, lachbereites Gesicht mit Narben. Dienst: motorisierte Kopfgeldjägerin mit leichter, abgewetzter Einsatzrüstung in Sand, Anthrazit und Rostrot, Helm in der Hand oder aufgesetzt, schweres Sci-Fi-Motorrad, keine Logos, kein Text. Zivil: abgewetzte Lederjacke, schlichtes Hemd, Jeans und Stiefel, Haar offen oder im Zopf, keine Waffe, keine Rüstung. Erwachsene Frau, fotorealistisch-cinematischer Infinity-inspirierter Sci-Fi-Stil, Hochformat.
 
-![Referenzbild Vera Lindt](../bilder/referenz/sheet-96.webp)
+![Referenzbild Gudrun Lindt](../bilder/referenz/sheet-96.webp)
 
-*Referenzbild: Vera Lindt*
+*Referenzbild: Gudrun Lindt*
 
-![Stimmungsbild Vera Lindt](../bilder/stimmung/sheet-96.webp)
+![Stimmungsbild Gudrun Lindt](../bilder/stimmung/sheet-96.webp)
 
-*Stimmungsbild: Vera Lindt im Einsatz*
+*Stimmungsbild: Gudrun Lindt im Einsatz*
 
-![Freizeitbild Vera Lindt](../bilder/freizeit/sheet-96-freizeit.webp)
+![Freizeitbild Gudrun Lindt](../bilder/freizeit/sheet-96-freizeit.webp)
 
-*Freizeitbild: Vera Lindt*
+*Freizeitbild: Gudrun Lindt*
 
-## 97. Henrik Dahl
+## 97. Torben Dahl
 
 **PanOceania · Neoterra Bolts, Listen-Verstärkung**
 
-Henrik Dahl ist 34 Jahre alt, in einer Werftstadt auf Neoterra geboren und wirkt selbst im Sitzen wie jemand, der auf einen Startschuss wartet. Er ist groß, drahtig, hellblond mit kurz geschorenem Haar, wettergegerbter Haut, einer schmalen Narbe über der linken Augenbraue und graublauen Augen, die selten blinzeln, wenn er zuhört. Er spricht wenig, lacht aber unerwartet laut und besitzt jene trockene, fast zärtliche Sturheit von Menschen, die einmal gelernt haben, dass Aufgeben keine Abkürzung ist. Unter Druck wird er nicht hektisch, sondern höflich – und genau das macht Kollegen nervös.
+Torben Dahl ist 34 Jahre alt, in einer Werftstadt auf Neoterra geboren und wirkt selbst im Sitzen wie jemand, der auf einen Startschuss wartet. Er ist groß, drahtig, hellblond mit kurz geschorenem Haar, wettergegerbter Haut, einer schmalen Narbe über der linken Augenbraue und graublauen Augen, die selten blinzeln, wenn er zuhört. Er spricht wenig, lacht aber unerwartet laut und besitzt jene trockene, fast zärtliche Sturheit von Menschen, die einmal gelernt haben, dass Aufgeben keine Abkürzung ist. Unter Druck wird er nicht hektisch, sondern höflich – und genau das macht Kollegen nervös.
 
-**Leben und Familie:** Henriks Vater reparierte Hafenkräne, seine Mutter führte eine kleine Kantine für Schichtarbeiter; Geld war nie reichlich, aber der Tisch war immer voll, auch für Nachbarn, deren Namen man erst beim Essen erfuhr. Er hat eine jüngere Schwester, Freja, eine Zivilingenieurin, die ihm regelmäßig vorwirft, seine Nachrichten klängen wie Wetterberichte, und einen achtjährigen Neffen, dem er Modellschiffe schickt, ohne je zu erklären, warum manche davon keine Waffen tragen. Eine langjährige Beziehung zerbrach nicht an einem Streit, sondern an zu vielen verpassten Ankünften; seit zwei Jahren lebt er mit der Kartografin Lise Holm zusammen, die seine Dienstpläne besser kennt als er und trotzdem jedes Mal so tut, als sei seine Rückkehr eine Überraschung. Er möchte irgendwann ein Haus mit Werkstatt und einem Garten, in dem nichts schneller wachsen muss, als es will.
+**Leben und Familie:** Torbens Vater reparierte Hafenkräne, seine Mutter führte eine kleine Kantine für Schichtarbeiter; Geld war nie reichlich, aber der Tisch war immer voll, auch für Nachbarn, deren Namen man erst beim Essen erfuhr. Er hat eine jüngere Schwester, Freja, eine Zivilingenieurin, die ihm regelmäßig vorwirft, seine Nachrichten klängen wie Wetterberichte, und einen achtjährigen Neffen, dem er Modellschiffe schickt, ohne je zu erklären, warum manche davon keine Waffen tragen. Eine langjährige Beziehung zerbrach nicht an einem Streit, sondern an zu vielen verpassten Ankünften; seit zwei Jahren lebt er mit der Kartografin Lise Holm zusammen, die seine Dienstpläne besser kennt als er und trotzdem jedes Mal so tut, als sei seine Rückkehr eine Überraschung. Er möchte irgendwann ein Haus mit Werkstatt und einem Garten, in dem nichts schneller wachsen muss, als es will.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Henrik wollte zuerst Rettungsschwimmer und später Techniker für Orbitalaufzüge werden, doch ein schwerer Unfall im Hafen, bei dem er als Neunzehnjähriger einen eingeklemmten Kollegen unter einem umgestürzten Container hervorzog, brachte ihn in die Aufmerksamkeit der Neoterra Bolts. Er war nicht der Schnellste seiner Auswahlgruppe – das war sein Freund und Rivale Jonas Lind, der im Sprint jeden schlug –, aber Henrik blieb nach dem dritten Fehlversuch noch stehen, meldete Fehler ehrlich und trug beim letzten Marsch zusätzlich das Gepäck eines Kameraden, ohne es später zu erwähnen. Das Gute an ihm ist diese Verlässlichkeit: Er deckt keine Schlamperei, aber er lässt niemanden allein im Dreck liegen. Das Schlechte ist sein Stolz; er nimmt Hilfe erst an, wenn es fast zu spät ist, und hat einmal eine Verletzung verschwiegen, bis er im Training zusammenbrach. Er wurde Bolt, weil er unter Lärm, Kälte und Zeitdruck klar bleibt, während andere – auch talentiertere – anfangen, nur noch sich selbst retten zu wollen.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Torben wollte zuerst Rettungsschwimmer und später Techniker für Orbitalaufzüge werden, doch ein schwerer Unfall im Hafen, bei dem er als Neunzehnjähriger einen eingeklemmten Kollegen unter einem umgestürzten Container hervorzog, brachte ihn in die Aufmerksamkeit der Neoterra Bolts. Er war nicht der Schnellste seiner Auswahlgruppe – das war sein Freund und Rivale Jonas Lind, der im Sprint jeden schlug –, aber Torben blieb nach dem dritten Fehlversuch noch stehen, meldete Fehler ehrlich und trug beim letzten Marsch zusätzlich das Gepäck eines Kameraden, ohne es später zu erwähnen. Das Gute an ihm ist diese Verlässlichkeit: Er deckt keine Schlamperei, aber er lässt niemanden allein im Dreck liegen. Das Schlechte ist sein Stolz; er nimmt Hilfe erst an, wenn es fast zu spät ist, und hat einmal eine Verletzung verschwiegen, bis er im Training zusammenbrach. Er wurde Bolt, weil er unter Lärm, Kälte und Zeitdruck klar bleibt, während andere – auch talentiertere – anfangen, nur noch sich selbst retten zu wollen.
 
-**Preis:** Der Preis ist ein Körper, der nachts nicht mehr ganz zur Ruhe kommt: eine alte Schulterverletzung, ein leichtes Pfeifen im linken Ohr und die Angewohnheit, in Restaurants immer mit dem Rücken zur Wand zu sitzen. Schwerer wiegt, dass Lise und Freja gelernt haben, seine Abwesenheit einzuplanen, als wäre sie ein Naturgesetz. Henrik weiß, dass er bei jedem Einsatz ein Stück gemeinsamer Zeit ausgibt, die er nie zurückkaufen kann, und er hasst es, wenn andere das heldenhaft nennen.
+**Preis:** Der Preis ist ein Körper, der nachts nicht mehr ganz zur Ruhe kommt: eine alte Schulterverletzung, ein leichtes Pfeifen im linken Ohr und die Angewohnheit, in Restaurants immer mit dem Rücken zur Wand zu sitzen. Schwerer wiegt, dass Lise und Freja gelernt haben, seine Abwesenheit einzuplanen, als wäre sie ein Naturgesetz. Torben weiß, dass er bei jedem Einsatz ein Stück gemeinsamer Zeit ausgibt, die er nie zurückkaufen kann, und er hasst es, wenn andere das heldenhaft nennen.
 
 **Andenken:** In seiner Brusttasche trägt er eine verbeulte Messingschraube vom Hafencontainer, unter dem er seinen Kollegen hervorzog – kein Talisman, sagt er, nur eine Erinnerung daran, dass Metall nachgibt, wenn man lange genug richtig ansetzt. Dazu kommt ein gefaltetes Foto seiner Mutter vor der Kantine, auf dem sie die Augen geschlossen hat und lacht; er würde eher seine Waffe verlieren als dieses Bild.
 
 **Beziehungen:** Zu Mara Voss hat er ein respektvolles, fast wortloses Verhältnis: Sie gibt ihm die undankbaren Flanken, weil sie weiß, dass er dort bleibt. Ibarra neckt ihn wegen seiner Schweigsamkeit, vertraut ihm aber die Nachhut an, und Braga nennt ihn den einzigen Bolt, der selbst einen Rückzug ordentlich aussehen lässt. Mit Jonas Lind, der heute in der Ausbildung arbeitet, verbindet ihn eine alte Rivalität ohne Gift; sie schreiben sich selten, aber ehrlich. Lise ist der Mensch, vor dem er keine Haltung annimmt, und Freja diejenige, die ihm sagt, wenn Haltung zur Ausrede wird.
 
-**Hierarchie:** Über ihm stehen, von oben nach unten: Mara Voss als Einsatzführerin des PanO-Teams, Ibarra als ihr Stellvertreter für die taktische Koordination und Braga als unmittelbarer Gruppenführer, der Henriks Aufträge in konkrete Positionen übersetzt. Unter ihm stehen die jüngeren Bolts und angegliederten Soldaten Mikkel Strand, Petra Vinter und Tomas Aas, für deren Ausrüstung, Meldewege und Rückzugsrouten Henrik im Einsatz verantwortlich ist, auch wenn er das nie als Rang, sondern als Schuldigkeit bezeichnet.
+**Hierarchie:** Über ihm stehen, von oben nach unten: Mara Voss als Einsatzführerin des PanO-Teams, Ibarra als ihr Stellvertreter für die taktische Koordination und Braga als unmittelbarer Gruppenführer, der Torbens Aufträge in konkrete Positionen übersetzt. Unter ihm stehen die jüngeren Bolts und angegliederten Soldaten Mikkel Strand, Petra Vinter und Tomas Aas, für deren Ausrüstung, Meldewege und Rückzugsrouten Torben im Einsatz verantwortlich ist, auch wenn er das nie als Rang, sondern als Schuldigkeit bezeichnet.
 
-**Roman: Listen-Verstärkung:** Henrik tritt im Roman nicht als Hauptfigur auf, sondern als einer jener Soldaten am Rand des Bildes, ohne die Mara Voss' Team nicht funktionieren würde: In Band 1 ist er bei Mission 2 und Mission 5 als Verstärkung der Neoterra Bolts in der PanO-Liste geführt, sichert Zugänge, hält Flanken und verschwindet wieder aus dem Fokus, sobald die eigentlichen Entscheidungen fallen. In Band 3 kehrt er als Gastverstärkung in den Missionen 2, 3 und 4 zurück – älter, ruhiger, von den Jüngeren schon halb als Inventar betrachtet. Wer genau liest, erkennt ihn an der Narbe über der Augenbraue und daran, dass er nie der Erste ist, der geht. Listen: Band 3 Mission 2 Gaeste 300; Band 3 Mission 2 Gaeste 150; Band 3 Mission 3 Gaeste 300; Band 3 Mission 3 Gaeste 150.
+**Roman: Listen-Verstärkung:** Torben tritt im Roman nicht als Hauptfigur auf, sondern als einer jener Soldaten am Rand des Bildes, ohne die Mara Voss' Team nicht funktionieren würde: In Band 1 ist er bei Mission 2 und Mission 5 als Verstärkung der Neoterra Bolts in der PanO-Liste geführt, sichert Zugänge, hält Flanken und verschwindet wieder aus dem Fokus, sobald die eigentlichen Entscheidungen fallen. In Band 3 kehrt er als Gastverstärkung in den Missionen 2, 3 und 4 zurück – älter, ruhiger, von den Jüngeren schon halb als Inventar betrachtet. Wer genau liest, erkennt ihn an der Narbe über der Augenbraue und daran, dass er nie der Erste ist, der geht. Listen: Band 3 Mission 2 Gaeste 300; Band 3 Mission 2 Gaeste 150; Band 3 Mission 3 Gaeste 300; Band 3 Mission 3 Gaeste 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In seiner Freizeit repariert Henrik alte Fahrräder und mechanische Uhren in einer Gemeinschaftswerkstatt nahe seiner Wohnung, meist mit Lise, die daneben Karten von Küstenlinien zeichnet, die es so nicht mehr gibt. Mit Freja und seinem Neffen geht er sonntags auf Märkte, trägt die Einkäufe und lässt sich von einem Achtjährigen erklären, welche Modellschiffe angeblich fliegen können. Sein Freundeskreis ist klein: Jonas Lind, zwei ehemalige Bolts und ein Koch namens Emil, der behauptet, Henrik könne nur Suppe und Schweigen. Er trägt dann ausgewaschene Hemden, eine braune Cordhose und Stiefel, die schon bessere Jahre gesehen haben – keine Uniform, keine Waffe, nur ein Mann, der mit öligen Händen Kaffee trinkt und endlich einmal nichts sichern muss.
+**Freizeit:** In seiner Freizeit repariert Torben alte Fahrräder und mechanische Uhren in einer Gemeinschaftswerkstatt nahe seiner Wohnung, meist mit Lise, die daneben Karten von Küstenlinien zeichnet, die es so nicht mehr gibt. Mit Freja und seinem Neffen geht er sonntags auf Märkte, trägt die Einkäufe und lässt sich von einem Achtjährigen erklären, welche Modellschiffe angeblich fliegen können. Sein Freundeskreis ist klein: Jonas Lind, zwei ehemalige Bolts und ein Koch namens Emil, der behauptet, Torben könne nur Suppe und Schweigen. Er trägt dann ausgewaschene Hemden, eine braune Cordhose und Stiefel, die schon bessere Jahre gesehen haben – keine Uniform, keine Waffe, nur ein Mann, der mit öligen Händen Kaffee trinkt und endlich einmal nichts sichern muss.
 
-**Prompt-Profil:** Henrik Dahl, 34-jähriger Mann von Neoterra, groß und drahtig, hellblondes kurz geschorenes Haar, wettergegerbte helle Haut, schmale Narbe über der linken Augenbraue, graublaue Augen, ruhiger, entschlossener Ausdruck; in Dienstkleidung/Rüstung der Neoterra Bolts im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß, kein Text, kein Logo.
+**Prompt-Profil:** Torben Dahl, 34-jähriger Mann von Neoterra, groß und drahtig, hellblondes kurz geschorenes Haar, wettergegerbte helle Haut, schmale Narbe über der linken Augenbraue, graublaue Augen, ruhiger, entschlossener Ausdruck; in Dienstkleidung/Rüstung der Neoterra Bolts im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß, kein Text, kein Logo.
 
-![Referenzbild Henrik Dahl](../bilder/referenz/sheet-97.webp)
+![Referenzbild Torben Dahl](../bilder/referenz/sheet-97.webp)
 
-*Referenzbild: Henrik Dahl*
+*Referenzbild: Torben Dahl*
 
-![Stimmungsbild Henrik Dahl](../bilder/stimmung/sheet-97.webp)
+![Stimmungsbild Torben Dahl](../bilder/stimmung/sheet-97.webp)
 
-*Stimmungsbild: Henrik Dahl im Einsatz*
+*Stimmungsbild: Torben Dahl im Einsatz*
 
-![Freizeitbild Henrik Dahl](../bilder/freizeit/sheet-97-freizeit.webp)
+![Freizeitbild Torben Dahl](../bilder/freizeit/sheet-97-freizeit.webp)
 
-*Freizeitbild: Henrik Dahl*
+*Freizeitbild: Torben Dahl*
 
-## 98. Ana Beatriz Sousa
+## 98. Inácia Sousa
 
 **PanOceania · Nøkken, Special Intervention And Recon Team, Listen-Verstärkung**
 
-Ana Beatriz Sousa ist 29 Jahre alt, Tochter einer portugiesischstämmigen Familie von der Küste Acontecimentos und klein genug, dass Gegner sie regelmäßig unterschätzen – ein Fehler, den sie selten korrigiert, bevor es zu spät ist. Sie hat dunkelbraunes, glattes Haar, das sie im Dienst streng zurückbindet, olivfarbene Haut, dunkle, wache Augen und ein schmales Gesicht mit einer kleinen Lücke zwischen den Schneidezähnen, die ihr Lächeln unverwechselbar macht. Sie bewegt sich leise, spricht schnell und beobachtet Menschen so aufmerksam, als läse sie Wetterkarten. Ihr Humor ist trocken, ihre Geduld begrenzt, ihre Loyalität absolut.
+Inácia Sousa ist 29 Jahre alt, Tochter einer portugiesischstämmigen Familie von der Küste Acontecimentos und klein genug, dass Gegner sie regelmäßig unterschätzen – ein Fehler, den sie selten korrigiert, bevor es zu spät ist. Sie hat dunkelbraunes, glattes Haar, das sie im Dienst streng zurückbindet, olivfarbene Haut, dunkle, wache Augen und ein schmales Gesicht mit einer kleinen Lücke zwischen den Schneidezähnen, die ihr Lächeln unverwechselbar macht. Sie bewegt sich leise, spricht schnell und beobachtet Menschen so aufmerksam, als läse sie Wetterkarten. Ihr Humor ist trocken, ihre Geduld begrenzt, ihre Loyalität absolut.
 
-**Leben und Familie:** Anas Großmutter war Fischhändlerin, ihr Vater Taucher für Hafenanlagen, ihre Mutter Lehrerin, die darauf bestand, dass jedes Kind im Haus ein Instrument lernt; Ana wählte die Gitarre und übte heimlich lieber Knoten und Schwimmzüge. Sie hat zwei Brüder, von denen der ältere, Rafael, als Sanitäter arbeitet und ihr nach jedem Einsatz dieselbe Nachricht schickt: „Noch ganz?“ – worauf sie immer nur „Noch ganz.“ antwortet. Sie lebt, wenn sie nicht im Einsatz ist, in einer kleinen Wohnung über einer Bäckerei, deren Besitzerin ihr Brot zusteckt, als wäre sie eine magere Katze. Eine feste Partnerschaft hat sie nicht; sie sagt, sie sei zu oft weg, um jemanden um Warten zu bitten, aber es gibt eine Meeresbiologin namens Clara, mit der sie seit einem Jahr Briefe schreibt, die längst mehr sind als Briefe.
+**Leben und Familie:** Inácias Großmutter war Fischhändlerin, ihr Vater Taucher für Hafenanlagen, ihre Mutter Lehrerin, die darauf bestand, dass jedes Kind im Haus ein Instrument lernt; Inácia wählte die Gitarre und übte heimlich lieber Knoten und Schwimmzüge. Sie hat zwei Brüder, von denen der ältere, Rafael, als Sanitäter arbeitet und ihr nach jedem Einsatz dieselbe Nachricht schickt: „Noch ganz?“ – worauf sie immer nur „Noch ganz.“ antwortet. Sie lebt, wenn sie nicht im Einsatz ist, in einer kleinen Wohnung über einer Bäckerei, deren Besitzerin ihr Brot zusteckt, als wäre sie eine magere Katze. Eine feste Partnerschaft hat sie nicht; sie sagt, sie sei zu oft weg, um jemanden um Warten zu bitten, aber es gibt eine Meeresbiologin namens Clara, mit der sie seit einem Jahr Briefe schreibt, die längst mehr sind als Briefe.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Ana wollte ursprünglich Rettungstaucherin werden und verbrachte ihre Jugend in Wasser, in dem andere schon nach Minuten froren. Bei einer Übung, bei der ein Ausbilder einen Notfall simulierte, erkannte sie als Einzige, dass die Simulation selbst gefährlich geworden war, und brach den Ablauf gegen ausdrücklichen Befehl ab – sie rettete damit einen Kameraden und bekam beinahe einen Verweis. Genau diese Mischung aus Gehorsam und Widerspruch brachte sie zu den Nøkken: Sie folgt Plänen, aber sie meldet sich, wenn der Plan Menschen frisst. Das Gute an ihr ist ihre Wahrnehmung; sie hört, wenn ein Raum falsch klingt. Das Schlechte ist, dass sie Risiken für sich selbst kleinredet und nach Einsätzen manchmal tagelang kaum schläft, weil ihr Kopf jeden Schritt noch einmal geht. Sie wurde Nøkken und nicht ihre Kollegin Marta Vieira, die stärker und schneller war, weil Ana im entscheidenden Test nicht den kürzesten Weg nahm, sondern den, auf dem die ganze Gruppe lebend ankam.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Inácia wollte ursprünglich Rettungstaucherin werden und verbrachte ihre Jugend in Wasser, in dem andere schon nach Minuten froren. Bei einer Übung, bei der ein Ausbilder einen Notfall simulierte, erkannte sie als Einzige, dass die Simulation selbst gefährlich geworden war, und brach den Ablauf gegen ausdrücklichen Befehl ab – sie rettete damit einen Kameraden und bekam beinahe einen Verweis. Genau diese Mischung aus Gehorsam und Widerspruch brachte sie zu den Nøkken: Sie folgt Plänen, aber sie meldet sich, wenn der Plan Menschen frisst. Das Gute an ihr ist ihre Wahrnehmung; sie hört, wenn ein Raum falsch klingt. Das Schlechte ist, dass sie Risiken für sich selbst kleinredet und nach Einsätzen manchmal tagelang kaum schläft, weil ihr Kopf jeden Schritt noch einmal geht. Sie wurde Nøkken und nicht ihre Kollegin Olívia Barros, die stärker und schneller war, weil Inácia im entscheidenden Test nicht den kürzesten Weg nahm, sondern den, auf dem die ganze Gruppe lebend ankam.
 
-**Preis:** Der Preis ist eine ständige Wachsamkeit, die sich nicht abschalten lässt: Ana zählt Ausgänge in Cafés, hört Schritte hinter sich und hasst es, von hinten berührt zu werden, selbst von Menschen, die sie liebt. Ihre Familie hat aufgehört zu fragen, wo sie war, und diese Rücksicht tut mehr weh als jede Frage. Außerdem trägt sie eine alte Verletzung an der rechten Schulter, die bei Kälte zieht – eine Erinnerung daran, dass Wasser und Metall keine Versprechen machen.
+**Preis:** Der Preis ist eine ständige Wachsamkeit, die sich nicht abschalten lässt: Inácia zählt Ausgänge in Cafés, hört Schritte hinter sich und hasst es, von hinten berührt zu werden, selbst von Menschen, die sie liebt. Ihre Familie hat aufgehört zu fragen, wo sie war, und diese Rücksicht tut mehr weh als jede Frage. Außerdem trägt sie eine alte Verletzung an der rechten Schulter, die bei Kälte zieht – eine Erinnerung daran, dass Wasser und Metall keine Versprechen machen.
 
 **Andenken:** Sie trägt ein geflochtenes Armband aus blauem und weißem Garn, das ihre Großmutter ihr als Kind umband und das sie seither unzählige Male neu geknotet hat, ohne je das Muster zu ändern. In ihrer Ausrüstung steckt außerdem ein wasserdichtes Notizbuch mit handschriftlichen Skizzen von Küsten, Häfen und den Gesichtern von Kameraden, die sie nicht vergessen will.
 
-**Beziehungen:** Mara Voss vertraut Ana die Wege an, die auf keiner Karte stehen, und Ana revanchiert sich mit Ehrlichkeit, auch wenn Mara sie nicht hören will. Ibarra schätzt ihre Berichte, weil sie kurz sind und stimmen; Braga sagt, Ana sei die einzige Person, die einen Raum betreten und schon wissen könne, wer gleich lügen werde. Mit Miguel Santos verbindet sie eine enge, geschwisterliche Kameradschaft – sie streiten über Essen, Musik und Rückzugsrouten und decken einander ohne Diskussion. Clara ist ihr ruhiger Gegenpol, Rafael ihr Anker, und ihre Mutter die Stimme, die sie daran erinnert, dass Mut ohne Maß nur eine andere Form von Dummheit ist.
+**Beziehungen:** Mara Voss vertraut Inácia die Wege an, die auf keiner Karte stehen, und Inácia revanchiert sich mit Ehrlichkeit, auch wenn Mara sie nicht hören will. Ibarra schätzt ihre Berichte, weil sie kurz sind und stimmen; Braga sagt, Inácia sei die einzige Person, die einen Raum betreten und schon wissen könne, wer gleich lügen werde. Mit Miguel Santos verbindet sie eine enge, geschwisterliche Kameradschaft – sie streiten über Essen, Musik und Rückzugsrouten und decken einander ohne Diskussion. Clara ist ihr ruhiger Gegenpol, Rafael ihr Anker, und ihre Mutter die Stimme, die sie daran erinnert, dass Mut ohne Maß nur eine andere Form von Dummheit ist.
 
-**Hierarchie:** Über ihr stehen, von oben nach unten: Mara Voss als Einsatzführerin des PanO-Teams, Ibarra als Koordinator für Aufklärung und Meldungen und Andrade als unmittelbarer Vorgesetzter für die Nøkken-Elemente im Einsatz. Unter ihr stehen die jüngeren Aufklärer und Unterstützer Inês Rocha, Paulo Mendes und Sara Lindqvist, denen Ana Wege, Zeichen und Abbruchkriterien beibringt und für die sie im Ernstfall zuerst den Rückweg sichert, bevor sie an sich selbst denkt.
+**Hierarchie:** Über ihr stehen, von oben nach unten: Mara Voss als Einsatzführerin des PanO-Teams, Ibarra als Koordinator für Aufklärung und Meldungen und Andrade als unmittelbarer Vorgesetzter für die Nøkken-Elemente im Einsatz. Unter ihr stehen die jüngeren Aufklärer und Unterstützer Inês Rocha, Paulo Mendes und Ebba Nordin, denen Inácia Wege, Zeichen und Abbruchkriterien beibringt und für die sie im Ernstfall zuerst den Rückweg sichert, bevor sie an sich selbst denkt.
 
-**Roman: Listen-Verstärkung:** Im Roman bleibt Ana eine Randfigur mit Gewicht: In Band 1, Mission 4, ist sie als Verstärkung der Nøkken in der PanO-Liste geführt und gehört zu jenen, die vor dem eigentlichen Gefecht schon da waren – Spuren gelesen, Zugänge geprüft, Meldungen abgesetzt, die Mara Voss' Entscheidungen erst möglich machten. Der Roman nennt sie nicht groß, aber ohne Figuren wie sie gäbe es keine Überraschung, nur Lärm. Wer auf die kleinen Momente achtet, findet sie an den Rändern: ein nasser Stiefelabdruck, eine kurze Meldung, ein Lächeln mit Zahnlücke im falschen Moment. Listen: Band 1 Mission 4 PanO 300; Band 1 Mission 4 PanO 150.
+**Roman: Listen-Verstärkung:** Im Roman bleibt Inácia eine Randfigur mit Gewicht: In Band 1, Mission 4, ist sie als Verstärkung der Nøkken in der PanO-Liste geführt und gehört zu jenen, die vor dem eigentlichen Gefecht schon da waren – Spuren gelesen, Zugänge geprüft, Meldungen abgesetzt, die Mara Voss' Entscheidungen erst möglich machten. Der Roman nennt sie nicht groß, aber ohne Figuren wie sie gäbe es keine Überraschung, nur Lärm. Wer auf die kleinen Momente achtet, findet sie an den Rändern: ein nasser Stiefelabdruck, eine kurze Meldung, ein Lächeln mit Zahnlücke im falschen Moment. Listen: Band 1 Mission 4 PanO 300; Band 1 Mission 4 PanO 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In ihrer Freizeit schwimmt Ana im offenen Wasser, morgens, wenn die Küste noch leer ist, oft mit Clara, die danach Proben sortiert, während Ana in ein Handtuch gewickelt Kaffee trinkt und so tut, als friere sie nicht. Mit Rafael und Freunden aus der Tauchschule kocht sie Fischgerichte nach Rezepten ihrer Großmutter, spielt Gitarre, schlecht und gern, und verliert beim Kartenspiel mit Absicht nie. Ihr Kreis besteht aus Clara, Rafael, zwei ehemaligen Ausbildungskameradinnen und der Bäckerin unter ihrer Wohnung, die sie zur Familie zählt, ob sie will oder nicht. Zivil trägt sie weite Leinenhemden, dunkle Shorts oder lange Röcke, Sandalen und das blaue Armband – keine Waffe, keine Rüstung, nur Salz auf der Haut und endlich kein Zeitdruck.
+**Freizeit:** In ihrer Freizeit schwimmt Inácia im offenen Wasser, morgens, wenn die Küste noch leer ist, oft mit Clara, die danach Proben sortiert, während Inácia in ein Handtuch gewickelt Kaffee trinkt und so tut, als friere sie nicht. Mit Rafael und Freunden aus der Tauchschule kocht sie Fischgerichte nach Rezepten ihrer Großmutter, spielt Gitarre, schlecht und gern, und verliert beim Kartenspiel mit Absicht nie. Ihr Kreis besteht aus Clara, Rafael, zwei ehemaligen Ausbildungskameradinnen und der Bäckerin unter ihrer Wohnung, die sie zur Familie zählt, ob sie will oder nicht. Zivil trägt sie weite Leinenhemden, dunkle Shorts oder lange Röcke, Sandalen und das blaue Armband – keine Waffe, keine Rüstung, nur Salz auf der Haut und endlich kein Zeitdruck.
 
-**Prompt-Profil:** Ana Beatriz Sousa, 29-jährige Frau portugiesischer Herkunft, klein und athletisch, dunkelbraunes glattes streng zurückgebundenes Haar, olivfarbene Haut, dunkle wache Augen, schmales Gesicht, kleine Lücke zwischen den Schneidezähnen; in leichter Aufklärungs-Rüstung der Nøkken im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß mit maritimen Details, kein Text, kein Logo.
+**Prompt-Profil:** Inácia Sousa, 29-jährige Frau portugiesischer Herkunft, klein und athletisch, dunkelbraunes glattes streng zurückgebundenes Haar, olivfarbene Haut, dunkle wache Augen, schmales Gesicht, kleine Lücke zwischen den Schneidezähnen; in leichter Aufklärungs-Rüstung der Nøkken im Infinity-inspirierten Sci-Fi-Stil, PanOceania-Farbwelt Blau-Weiß mit maritimen Details, kein Text, kein Logo.
 
-![Referenzbild Ana Beatriz Sousa](../bilder/referenz/sheet-98.webp)
+![Referenzbild Inácia Sousa](../bilder/referenz/sheet-98.webp)
 
-*Referenzbild: Ana Beatriz Sousa*
+*Referenzbild: Inácia Sousa*
 
-![Stimmungsbild Ana Beatriz Sousa](../bilder/stimmung/sheet-98.webp)
+![Stimmungsbild Inácia Sousa](../bilder/stimmung/sheet-98.webp)
 
-*Stimmungsbild: Ana Beatriz Sousa im Einsatz*
+*Stimmungsbild: Inácia Sousa im Einsatz*
 
-![Freizeitbild Ana Beatriz Sousa](../bilder/freizeit/sheet-98-freizeit.webp)
+![Freizeitbild Inácia Sousa](../bilder/freizeit/sheet-98-freizeit.webp)
 
-*Freizeitbild: Ana Beatriz Sousa*
+*Freizeitbild: Inácia Sousa*
 
 ## 99. Miguel Santos
 
@@ -5208,17 +5208,17 @@ Ana Beatriz Sousa ist 29 Jahre alt, Tochter einer portugiesischstämmigen Famili
 
 **Leben und Familie:** Miguels Kindheit roch nach Diesel, Salz und dem Desinfektionsmittel seiner Mutter; sein Vater nahm ihn früh mit auf Lotsenboote und lehrte ihn, dass ein Hafen kein Ort ist, sondern ein Versprechen, das man jeden Tag neu einlösen muss. Er hat eine Schwester, Joana, die als Lehrerin arbeitet und ihm regelmäßig Bücher schickt, die er angeblich nie liest und in Wahrheit mit Eselsohren zurückgibt. Er war mit einer Schiffstechnikerin verheiratet, die Ehe endete ohne Bitterkeit, aber mit der Einsicht, dass zwei Menschen, die beide ständig unterwegs sind, irgendwann nur noch Nachrichten austauschen. Heute lebt er allein in einer Wohnung voller Pflanzen, die seine Nachbarin Dona Fatima gießt, wenn er weg ist, und er träumt von einem kleinen Boot, das er selbst repariert und mit dem er niemanden retten muss.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Miguel begann als Hafen- und Rettungstaucher und war gut darin, aber nicht zufrieden: Er wollte verstehen, warum manche Einsätze scheitern, bevor sie beginnen. Bei den Nøkken fiel er nicht durch Rekorde auf, sondern dadurch, dass er in Übungen immer wusste, wo jeder seiner Leute war, und dass er einen verletzten Kameraden durch einen überfluteten Schacht zog, während andere noch über die Reihenfolge diskutierten. Das Gute an ihm ist seine Übersicht; er bleibt freundlich, wenn andere laut werden, und er merkt sich die Ängste seiner Leute, ohne sie bloßzustellen. Das Schlechte ist seine Neigung, Konflikte zu lange zu glätten – einmal schwieg er zu einem fehlerhaften Befehl, bis Ana Beatriz Sousa ihn vor allen fragte, ob er noch bei Trost sei; er hat ihr das nie übel genommen. Er wurde Nøkken und nicht sein Kollege Duarte Almeida, der ein besserer Schütze war, weil Miguel im entscheidenden Moment nicht traf, sondern trug: Er brachte die Gruppe heraus, statt einen Punkt zu holen.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Miguel begann als Hafen- und Rettungstaucher und war gut darin, aber nicht zufrieden: Er wollte verstehen, warum manche Einsätze scheitern, bevor sie beginnen. Bei den Nøkken fiel er nicht durch Rekorde auf, sondern dadurch, dass er in Übungen immer wusste, wo jeder seiner Leute war, und dass er einen verletzten Kameraden durch einen überfluteten Schacht zog, während andere noch über die Reihenfolge diskutierten. Das Gute an ihm ist seine Übersicht; er bleibt freundlich, wenn andere laut werden, und er merkt sich die Ängste seiner Leute, ohne sie bloßzustellen. Das Schlechte ist seine Neigung, Konflikte zu lange zu glätten – einmal schwieg er zu einem fehlerhaften Befehl, bis Inácia Sousa ihn vor allen fragte, ob er noch bei Trost sei; er hat ihr das nie übel genommen. Er wurde Nøkken und nicht sein Kollege Duarte Almeida, der ein besserer Schütze war, weil Miguel im entscheidenden Moment nicht traf, sondern trug: Er brachte die Gruppe heraus, statt einen Punkt zu holen.
 
 **Preis:** Der Preis ist eine Erschöpfung, die er gut versteckt: Miguel schläft leicht, wacht bei fremden Geräuschen auf und hat nach Einsätzen manchmal das Gefühl, die Welt sei zu laut und zu hell. Seine gescheiterte Ehe ist kein Drama, aber eine leise Mahnung, dass Nähe Zeit braucht, die er oft nicht hatte. Außerdem trägt er eine Narbe am linken Unterarm von einem Einsatz im Wasser, die bei Wetterwechsel juckt und ihn daran erinnert, dass Glück kein Dienstgrad ist.
 
 **Andenken:** Er trägt den alten Lotsenschlüssel seines Vaters an einer Kette, obwohl er zu keinem Schloss mehr passt, und in seiner Tasche eine kleine, wasserdichte Karte des Hafens seiner Kindheit, von Hand gezeichnet und an den Rändern weich geworden. Beides zeigt er selten; es sind keine Glücksbringer, sondern Wegweiser zu dem Mann, der er war, bevor der Dienst ihn formte.
 
-**Beziehungen:** Mit Ana Beatriz Sousa verbindet Miguel eine enge, fast geschwisterliche Kameradschaft: Sie ist schneller, er ist ruhiger, und zusammen sind sie besser als jeder allein. Mara Voss schätzt, dass er schlechte Nachrichten ohne Beschönigung überbringt; Ibarra nutzt ihn als Bindeglied zu den jüngeren Aufklärern, und Andrade vertraut ihm die Aufgaben, bei denen Geduld wichtiger ist als Tempo. Joana ist seine engste Vertraute außerhalb des Dienstes, Dona Fatima seine Ersatzfamilie im Alltag, und seine Ex-Frau Marta bleibt eine Freundin, mit der er einmal im Jahr essen geht und über alles spricht, außer über den Dienst.
+**Beziehungen:** Mit Inácia Sousa verbindet Miguel eine enge, fast geschwisterliche Kameradschaft: Sie ist schneller, er ist ruhiger, und zusammen sind sie besser als jeder allein. Mara Voss schätzt, dass er schlechte Nachrichten ohne Beschönigung überbringt; Ibarra nutzt ihn als Bindeglied zu den jüngeren Aufklärern, und Andrade vertraut ihm die Aufgaben, bei denen Geduld wichtiger ist als Tempo. Joana ist seine engste Vertraute außerhalb des Dienstes, Dona Fatima seine Ersatzfamilie im Alltag, und seine Ex-Frau Marta bleibt eine Freundin, mit der er einmal im Jahr essen geht und über alles spricht, außer über den Dienst.
 
 **Hierarchie:** Über ihm stehen, von oben nach unten: Mara Voss als Einsatzführerin des PanO-Teams, Ibarra als Koordinator für Aufklärung und Meldungen und Andrade als unmittelbarer Vorgesetzter der Nøkken-Elemente. Unter ihm stehen die jüngeren Kameraden Tiago Ferreira, Luisa Costa und Erik Sandberg, für deren Sicherheit, Ausrüstung und Rückzug Miguel verantwortlich ist und denen er beibringt, dass der wichtigste Satz im Einsatz nicht „Vorwärts“, sondern „Alle da?“ lautet.
 
-**Roman: Listen-Verstärkung:** Im Roman ist Miguel eine Statistenfigur im besten Sinn: In Band 1, Mission 4, steht er als Verstärkung der Nøkken in der PanO-Liste und bildet mit Ana Beatriz Sousa jene unsichtbare Vorhut, die Wege prüft, Zeichen setzt und wieder verschwindet, bevor die Hauptfiguren die Bühne betreten. Er bekommt keine große Szene, aber seine Anwesenheit erklärt, warum Mara Voss' Team nicht blind in Mission 4 läuft. Wer ihn sucht, findet ihn in den Übergängen – eine Hand, die einen Kameraden hochzieht, eine ruhige Meldung im Funk, ein Mann, der zuletzt durch die Tür geht. Listen: Band 1 Mission 4 PanO 300; Band 1 Mission 4 PanO 150.
+**Roman: Listen-Verstärkung:** Im Roman ist Miguel eine Statistenfigur im besten Sinn: In Band 1, Mission 4, steht er als Verstärkung der Nøkken in der PanO-Liste und bildet mit Inácia Sousa jene unsichtbare Vorhut, die Wege prüft, Zeichen setzt und wieder verschwindet, bevor die Hauptfiguren die Bühne betreten. Er bekommt keine große Szene, aber seine Anwesenheit erklärt, warum Mara Voss' Team nicht blind in Mission 4 läuft. Wer ihn sucht, findet ihn in den Übergängen – eine Hand, die einen Kameraden hochzieht, eine ruhige Meldung im Funk, ein Mann, der zuletzt durch die Tür geht. Listen: Band 1 Mission 4 PanO 300; Band 1 Mission 4 PanO 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
@@ -5396,7 +5396,7 @@ Pedro Oliveira ist 35, geboren in Belém an der Mündung des Amazonas, wo der Fl
 
 Pixel ist der Rufname eines Pathfinder Dronbots, einer vierbeinigen Aufklärungsdrohne von der Größe eines großen Hundes, gebaut für Gelände, in dem Menschen zu laut, zu langsam oder zu wertvoll sind. Ihr Gehäuse ist mattgrau und dunkelblau, zerkratzt, geflickt und mit einer handgemalten weißen Raute auf der Flanke, die ihre Crew ihr in der ersten Woche verpasst hat. Ihr Sensorkopf mit den großen Optiken wirkt fast neugierig, wie sie ihn neigt, wenn sie etwas Neues erfasst – die Crew schwört, sie 'schaue' einen an, und niemand widerspricht mehr. Sie ist keine Person und kein Tier, aber nach sechs Jahren Dienst behandelt sie jeder im Team wie einen Kameraden mit vier Beinen und sehr guten Augen.
 
-**Leben und Familie:** Pixels 'Familie' ist ihre Crew: Betreuerin und Operatorin ist Technikerin Beatriz Lima, die sie seit der Auslieferung wartet, mit ihr spricht wie mit einem sturen Maultier und jeden Kratzer im Gehäuse einer Geschichte zuordnen kann. Dazu gehören der zweite Techniker, Soldat Henrik Dahl, der ihre Beine kalibriert und ihr heimlich die Sensoren poliert, und die wechselnden Einsatzteams, die sie anfordern – Maras PanO-Team in Band 1, später Vivian Cross' Kestrel-Leute in Band 2 und die Gäste in Band 3. Ihre 'Heimat' ist eine gepolsterte Transportkiste mit ihrem Namen in Kreide, ein Ladeplatz in der Ecke der Werkstatt und ein alter Teppich, auf dem sie im Standby steht, weil Beatriz behauptet, sie ruhe dort besser. Niemand hat das je überprüft, und niemand wird es je ändern.
+**Leben und Familie:** Pixels 'Familie' ist ihre Crew: Betreuerin und Operatorin ist Technikerin Filomena Lima, die sie seit der Auslieferung wartet, mit ihr spricht wie mit einem sturen Maultier und jeden Kratzer im Gehäuse einer Geschichte zuordnen kann. Dazu gehören der zweite Techniker, Soldat Torben Dahl, der ihre Beine kalibriert und ihr heimlich die Sensoren poliert, und die wechselnden Einsatzteams, die sie anfordern – Maras PanO-Team in Band 1, später Vivian Cross' Kestrel-Leute in Band 2 und die Gäste in Band 3. Ihre 'Heimat' ist eine gepolsterte Transportkiste mit ihrem Namen in Kreide, ein Ladeplatz in der Ecke der Werkstatt und ein alter Teppich, auf dem sie im Standby steht, weil Beatriz behauptet, sie ruhe dort besser. Niemand hat das je überprüft, und niemand wird es je ändern.
 
 **Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Pixel wurde als Pathfinder Dronbot ausgeliefert, um vorauszulaufen, zu markieren und zu melden, und ihre Dienstgeschichte ist ihre Biografie: In ihrem ersten Jahr auf Paradiso fand sie drei Minenfelder, indem sie eines davon betrat und ein Bein verlor – Beatriz baute es wieder an und taufte sie daraufhin Pixel, weil ihr Bildsignal nach dem Treffer nur noch aus bunten Quadraten bestanden hatte. Das Gute: Sie hat einen verschütteten Sanitäter unter Trümmern geortet, den keine Wärmebildkamera fand, und einen Hinterhalt gemeldet, der Maras Team das Leben rettete. Das Schlechte: Einmal markierte sie eine zivile Wasserstelle fälschlich als feindliche Stellung, und es fehlten Sekunden, bis jemand schoss; seitdem prüft Beatriz jede Markierung doppelt, und Pixel trägt die Schuld, die eine Maschine nicht tragen kann, in den Köpfen ihrer Crew. Sie wurde nicht verschrottet wie ihr Schwestergerät 'Raster', das nach einem Wasserschaden abgeschrieben wurde, weil Beatriz sich weigerte, ein Gerät aufzugeben, das 'noch nie einen Fehler zweimal gemacht' hatte – und weil ihre Sensorik nach all den Reparaturen besser war als die jedes neuen Modells.
 
@@ -5404,9 +5404,9 @@ Pixel ist der Rufname eines Pathfinder Dronbots, einer vierbeinigen Aufklärungs
 
 **Andenken:** Die handgemalte weiße Raute auf ihrer Flanke, von Beatriz mit einem Pinsel aus der Werkstatt aufgetragen und bei jeder Reparatur sorgfältig nachgezogen, damit sie nie verschwindet. Dazu hängt an ihrer Transportkiste ein kleines Stoffband in den Farben von Beatriz' Heimatstadt, das bei jedem Transport mitfährt und als Glücksbringer gilt, über den niemand lacht.
 
-**Beziehungen:** Beatriz Lima ist ihre Betreuerin, ihre Stimme im Funk und die Einzige, deren Befehle Pixel ohne Verzögerung ausführt – so erzählt es die Crew, und die Logdateien widersprechen nicht laut genug. Henrik Dahl ist ihr zweiter Mensch, der sie wartet und verteidigt, wenn Offiziere sie als 'Material' bezeichnen. Mara Voss fordert sie an, wenn sie Augen braucht, denen sie vertraut, und dankt ihr nach Einsätzen mit einem Klopfen aufs Gehäuse, was sie bei keiner anderen Maschine tut. Ibarra nutzt ihre Daten wie ein Schachspieler und flucht, wenn sie eine Markierung verweigert, weil ihre Sensoren unsicher sind – und gibt ihr hinterher recht. Vivian Cross und die Kestrel-Leute in Band 2 behandeln sie wie einen geliehenen Hund: freundlich, vorsichtig und mit dem festen Vorsatz, sie heil zurückzugeben. Sanna und Pedro, die Croc Men, grüßen sie im Dschungel wie eine Kollegin, weil sie dieselbe Arbeit tut wie sie, nur auf vier Beinen.
+**Beziehungen:** Filomena Lima ist ihre Betreuerin, ihre Stimme im Funk und die Einzige, deren Befehle Pixel ohne Verzögerung ausführt – so erzählt es die Crew, und die Logdateien widersprechen nicht laut genug. Torben Dahl ist ihr zweiter Mensch, der sie wartet und verteidigt, wenn Offiziere sie als 'Material' bezeichnen. Mara Voss fordert sie an, wenn sie Augen braucht, denen sie vertraut, und dankt ihr nach Einsätzen mit einem Klopfen aufs Gehäuse, was sie bei keiner anderen Maschine tut. Ibarra nutzt ihre Daten wie ein Schachspieler und flucht, wenn sie eine Markierung verweigert, weil ihre Sensoren unsicher sind – und gibt ihr hinterher recht. Vivian Cross und die Kestrel-Leute in Band 2 behandeln sie wie einen geliehenen Hund: freundlich, vorsichtig und mit dem festen Vorsatz, sie heil zurückzugeben. Sanna und Pedro, die Croc Men, grüßen sie im Dschungel wie eine Kollegin, weil sie dieselbe Arbeit tut wie sie, nur auf vier Beinen.
 
-**Hierarchie:** Über Pixel stehen, von oben nach unten: Mara Voss als Einsatzleiterin, die ihren Einsatz anfordert und verantwortet – bei Kestrel-Einsätzen tritt Vivian Cross an diese Stelle; darunter Ibarra als Koordinator, der ihre Aufklärungsdaten in die Planung einbaut; darunter ihre Betreuerin und Operatorin Beatriz Lima, die sie führt, wartet und im Zweifel zurückruft. Unter Pixel stehen, als ihr unterstellte beziehungsweise von ihr geführte Einheiten: die kleine Begleitdrohne 'Korn', ein fliegender Sensor, der ihre Markierungen bestätigt; der Transportbot 'Muli', der ihre Ersatzbatterien und Werkzeuge trägt; und Rekrut und Werkstattgehilfe Jonas Weber, neunzehn, der ihre Kiste pflegt, ihre Beine reinigt und von Beatriz lernt, dass man zu Pixel höflich ist, weil sie sich alles merkt – was technisch stimmt.
+**Hierarchie:** Über Pixel stehen, von oben nach unten: Mara Voss als Einsatzleiterin, die ihren Einsatz anfordert und verantwortet – bei Kestrel-Einsätzen tritt Vivian Cross an diese Stelle; darunter Ibarra als Koordinator, der ihre Aufklärungsdaten in die Planung einbaut; darunter ihre Betreuerin und Operatorin Filomena Lima, die sie führt, wartet und im Zweifel zurückruft. Unter Pixel stehen, als ihr unterstellte beziehungsweise von ihr geführte Einheiten: die kleine Begleitdrohne 'Korn', ein fliegender Sensor, der ihre Markierungen bestätigt; der Transportbot 'Muli', der ihre Ersatzbatterien und Werkzeuge trägt; und Rekrut und Werkstattgehilfe Jonas Weber, neunzehn, der ihre Kiste pflegt, ihre Beine reinigt und von Beatriz lernt, dass man zu Pixel höflich ist, weil sie sich alles merkt – was technisch stimmt.
 
 **Roman: Listen-Verstärkung:** Pixel erscheint im Roman als Statistin der Verstärkung: In Band 1, Mission 3, läuft sie dem PanO-Team voraus und markiert die Gefahren, an denen die Menschen vorbeigehen, ohne es je zu erfahren. In Band 2 dient sie in den Missionen 2, 3 und 5 Vivian Cross' Kestrel-Team als vorauslaufendes Auge, und in Band 3, Mission 4, ist sie bei den Gästen im Einsatz, älter, geflickter, immer noch die Erste, die vorausgeht. Der Roman macht sie nie zur Hauptfigur, aber ihre Markierungen sind oft der Grund, warum eine Szene gut ausgeht. Sie widerspricht dem Roman nicht, weil sie genau das ist, was sie sein soll: die stille Vorhut, die sieht, damit andere leben. Listen: Band 1 Mission 3 PanO 300; Band 1 Mission 3 PanO 150; Band 2 Mission 4 Kestrel 300; Band 2 Mission 5 Kestrel 300; Band 2 Mission 5 Kestrel 150.
 
@@ -5580,11 +5580,11 @@ Rook ist ein kleiner, schneller Racerbot auf vier angetriebenen Rädern, kaum kn
 
 *Freizeitbild: Rook (Racerbots)*
 
-## 109. Ingrid Halvorsen
+## 109. Ingrid Moen
 
 **PanO · Redeye Close Air Support Squad, Listen-Verstärkung**
 
-Ingrid Halvorsen ist 38, geboren in Tromsø und aufgewachsen zwischen Fischereihafen, Wetterstation und einer Mutter, die jeden Sturm beim Vornamen zu kennen schien. Sie ist groß, sehnig und blass, mit aschblondem, streng geflochtenem Haar, graugrünen Augen und einer schmalen Narbe über der linken Augenbraue, die sie bei Kälte immer wieder aufkratzt. Im Dienst wirkt sie kühl bis zur Unhöflichkeit, doch wer einmal unter ihrem Feuerschutz aus einem Loch gekrochen ist, weiß, dass ihre Ruhe keine Gleichgültigkeit ist. Sie spricht wenig, entscheidet schnell und hasst es, wenn andere ihre Vorsicht mit Feigheit verwechseln.
+Ingrid Moen ist 38, geboren in Tromsø und aufgewachsen zwischen Fischereihafen, Wetterstation und einer Mutter, die jeden Sturm beim Vornamen zu kennen schien. Sie ist groß, sehnig und blass, mit aschblondem, streng geflochtenem Haar, graugrünen Augen und einer schmalen Narbe über der linken Augenbraue, die sie bei Kälte immer wieder aufkratzt. Im Dienst wirkt sie kühl bis zur Unhöflichkeit, doch wer einmal unter ihrem Feuerschutz aus einem Loch gekrochen ist, weiß, dass ihre Ruhe keine Gleichgültigkeit ist. Sie spricht wenig, entscheidet schnell und hasst es, wenn andere ihre Vorsicht mit Feigheit verwechseln.
 
 **Leben und Familie:** Ihr Vater war Mechaniker auf Versorgungsschiffen und monatelang fort; ihre Mutter, eine Krankenschwester, zog Ingrid und ihren jüngeren Bruder Eirik allein groß und starb an einer Krankheit, die man in den Kernwelten längst hätte heilen können, wäre das Geld da gewesen. Eirik lebt heute als Lehrer in Bergen, verheiratet, zwei Kinder, und schreibt ihr Nachrichten, die sie oft erst Wochen später beantwortet – nicht aus Kälte, sondern weil sie auf alles Persönliche zuerst die falsche Antwort findet. Eine Ehe mit einem Fluglotsen zerbrach nach vier Jahren an Dienstplänen, Eifersucht und einem Kind, das beide wollten und keiner von beiden sich zu haben traute. Seither führt sie Beziehungen wie Landungen bei Seitenwind: ehrlich, kurz und ohne Versprechen, die sie nicht halten kann.
 
@@ -5606,55 +5606,55 @@ Ingrid Halvorsen ist 38, geboren in Tromsø und aufgewachsen zwischen Fischereih
 
 **Prompt-Profil:** 38-year-old Norwegian woman, tall and lean, pale skin, ash-blonde hair in a strict braid, grey-green eyes, narrow scar above left eyebrow, calm weathered face, no makeup
 
-![Referenzbild Ingrid Halvorsen](../bilder/referenz/sheet-109.webp)
+![Referenzbild Ingrid Moen](../bilder/referenz/sheet-109.webp)
 
-*Referenzbild: Ingrid Halvorsen*
+*Referenzbild: Ingrid Moen*
 
-![Stimmungsbild Ingrid Halvorsen](../bilder/stimmung/sheet-109.webp)
+![Stimmungsbild Ingrid Moen](../bilder/stimmung/sheet-109.webp)
 
-*Stimmungsbild: Ingrid Halvorsen im Einsatz*
+*Stimmungsbild: Ingrid Moen im Einsatz*
 
-![Freizeitbild Ingrid Halvorsen](../bilder/freizeit/sheet-109-freizeit.webp)
+![Freizeitbild Ingrid Moen](../bilder/freizeit/sheet-109-freizeit.webp)
 
-*Freizeitbild: Ingrid Halvorsen*
+*Freizeitbild: Ingrid Moen*
 
-## 110. Tiago Ribeiro
+## 110. Hélder Antunes
 
 **PanO · Scarecrows Active Recon Group, Listen-Verstärkung**
 
-Tiago Ribeiro ist 31, aus Porto, Sohn eines Hafenarbeiters und einer Schneiderin, die ihm beibrachte, dass man an der Kleidung eines Menschen mehr liest als an seinen Worten. Er ist mittelgroß, drahtig, mit olivbrauner Haut, schwarzem Lockenhaar, das er im Einsatz kurz schert, und dunklen Augen, die ständig Ausgänge zählen. Er lächelt leicht und oft, auch wenn er Angst hat, und genau das macht Kameraden misstrauisch, die ihn nicht kennen. Unter der Freundlichkeit sitzt ein Mann, der sich jede Schuld merkt – vor allem die eigene.
+Hélder Antunes ist 31, aus Porto, Sohn eines Hafenarbeiters und einer Schneiderin, die ihm beibrachte, dass man an der Kleidung eines Menschen mehr liest als an seinen Worten. Er ist mittelgroß, drahtig, mit olivbrauner Haut, schwarzem Lockenhaar, das er im Einsatz kurz schert, und dunklen Augen, die ständig Ausgänge zählen. Er lächelt leicht und oft, auch wenn er Angst hat, und genau das macht Kameraden misstrauisch, die ihn nicht kennen. Unter der Freundlichkeit sitzt ein Mann, der sich jede Schuld merkt – vor allem die eigene.
 
-**Leben und Familie:** Tiago wuchs in einer engen Wohnung über dem Laden seiner Mutter auf, zwischen Stoffballen, dem Geruch von Kaffee und den Streitereien seiner Eltern über Geld, die nie laut wurden, aber alles vergifteten. Seine Schwester Marta ist Ärztin in Lissabon und die Einzige, der er die Wahrheit über seine Einsätze andeutet; seine Eltern glauben bis heute, er mache hauptsächlich Vermessungsarbeit. Mit 24 heiratete er seine Jugendliebe Inês, mit 27 war er geschieden, nachdem er einen Einsatz verlängert hatte, statt zur Geburt ihres Sohnes zu kommen – der Junge, Duarte, lebt bei Inês und nennt einen anderen Mann Papa, was Tiago mit einem Lächeln erzählt und nachts nicht loslässt. Er schickt Geld, Geschenke und Sprachnachrichten, die Duarte manchmal beantwortet und manchmal nicht.
+**Leben und Familie:** Hélder wuchs in einer engen Wohnung über dem Laden seiner Mutter auf, zwischen Stoffballen, dem Geruch von Kaffee und den Streitereien seiner Eltern über Geld, die nie laut wurden, aber alles vergifteten. Seine Schwester Marta ist Ärztin in Lissabon und die Einzige, der er die Wahrheit über seine Einsätze andeutet; seine Eltern glauben bis heute, er mache hauptsächlich Vermessungsarbeit. Mit 24 heiratete er seine Jugendliebe Inês, mit 27 war er geschieden, nachdem er einen Einsatz verlängert hatte, statt zur Geburt ihres Sohnes zu kommen – der Junge, Duarte, lebt bei Inês und nennt einen anderen Mann Papa, was Hélder mit einem Lächeln erzählt und nachts nicht loslässt. Er schickt Geld, Geschenke und Sprachnachrichten, die Duarte manchmal beantwortet und manchmal nicht.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Als Jugendlicher war Tiago ein Kleinkrimineller der harmlosen Sorte: Schwarzfahren, gestohlene Fahrräder, Botengänge für Leute, deren Namen man nicht ausspricht. Ein Jugendrichter stellte ihn vor die Wahl zwischen Anstalt und Armee, und die Armee entdeckte, was die Straße schon gewusst hatte: Er konnte sich unsichtbar machen, Menschen lesen und stundenlang reglos warten. Bei den Scarecrows wurde er gut, weil er nie der Held sein wollte, sondern der, der zurückkommt und berichtet. Sein Kollege Rafael Costa war der bessere Schütze und der mutigere Mann; er starb bei einem Einsatz, den Tiago als zu riskant gemeldet, aber nicht verhindert hatte. Seitdem ist Tiago derjenige, den man schickt, wenn es nicht um Ruhm geht, sondern darum, dass alle wieder heimkommen – und er trägt Rafaels Tod als Maßstab für jede Entscheidung.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Als Jugendlicher war Hélder ein Kleinkrimineller der harmlosen Sorte: Schwarzfahren, gestohlene Fahrräder, Botengänge für Leute, deren Namen man nicht ausspricht. Ein Jugendrichter stellte ihn vor die Wahl zwischen Anstalt und Armee, und die Armee entdeckte, was die Straße schon gewusst hatte: Er konnte sich unsichtbar machen, Menschen lesen und stundenlang reglos warten. Bei den Scarecrows wurde er gut, weil er nie der Held sein wollte, sondern der, der zurückkommt und berichtet. Sein Kollege Xavier Serpa war der bessere Schütze und der mutigere Mann; er starb bei einem Einsatz, den Hélder als zu riskant gemeldet, aber nicht verhindert hatte. Seitdem ist Hélder derjenige, den man schickt, wenn es nicht um Ruhm geht, sondern darum, dass alle wieder heimkommen – und er trägt Rafaels Tod als Maßstab für jede Entscheidung.
 
-**Preis:** Tiago schläft nur mit Licht im Flur und wacht bei jedem ungewohnten Geräusch auf, die Hand schon an der Stelle, wo im Einsatz seine Waffe liegt. Er hat Menschen beobachtet, deren Leben er hätte retten können, und es nicht getan, weil sein Auftrag Beobachten hieß; diese Gesichter kommen in ruhigen Momenten zurück. Sein Sohn wächst ohne ihn auf, und Tiago weiß, dass kein Orden der Welt das ausgleicht.
+**Preis:** Hélder schläft nur mit Licht im Flur und wacht bei jedem ungewohnten Geräusch auf, die Hand schon an der Stelle, wo im Einsatz seine Waffe liegt. Er hat Menschen beobachtet, deren Leben er hätte retten können, und es nicht getan, weil sein Auftrag Beobachten hieß; diese Gesichter kommen in ruhigen Momenten zurück. Sein Sohn wächst ohne ihn auf, und Hélder weiß, dass kein Orden der Welt das ausgleicht.
 
 **Andenken:** Er trägt ein verblasstes Stoffarmband, das Duarte ihm als Kleinkind um das Handgelenk geknotet hat, und einen kleinen Messingkompass, den Rafael ihm vor dem letzten Einsatz lieh und den er nie zurückgeben konnte. Beides fasst er an, bevor er losgeht, wie andere ein Gebet sprechen.
 
-**Beziehungen:** Tiago ist der Mann, dem Kameraden ihre Sorgen erzählen, weil er zuhört, ohne zu urteilen, und danach nie wieder davon spricht. Mit seiner Spotterin Lúcia Ferreira verbindet ihn eine tiefe, nie ausgesprochene Nähe; beide wissen, dass ein Wort zu viel ihre Zusammenarbeit und vielleicht ihr Leben gefährden würde, und beide leiden still darunter. Zu Inês hält er einen respektvollen, schmerzhaften Kontakt, zu Marta eine ehrliche. Vorgesetzte schätzen ihn, solange er liefert, und unterschätzen ihn, weil er nie laut wird.
+**Beziehungen:** Hélder ist der Mann, dem Kameraden ihre Sorgen erzählen, weil er zuhört, ohne zu urteilen, und danach nie wieder davon spricht. Mit seiner Spotterin Lúcia Ferreira verbindet ihn eine tiefe, nie ausgesprochene Nähe; beide wissen, dass ein Wort zu viel ihre Zusammenarbeit und vielleicht ihr Leben gefährden würde, und beide leiden still darunter. Zu Inês hält er einen respektvollen, schmerzhaften Kontakt, zu Marta eine ehrliche. Vorgesetzte schätzen ihn, solange er liefert, und unterschätzen ihn, weil er nie laut wird.
 
-**Hierarchie:** In der PanO-Struktur stehen über ihm Ibarra, darüber Braga und an der Spitze Mara Voss; bei seinen späteren Einsätzen mit dem Kestrel-Team tritt Vivian Cross an die Stelle der direkten Führung, deren kühle Art er respektiert und deren Vertrauen er sich erst verdienen musste. Unter ihm arbeiten Spotterin Lúcia Ferreira, der junge Aufklärer Miguel Santos und die Funktechnikerin Ana Beatriz Lima, die er alle drei mit einer Fürsorge führt, die er als Vater seinem Sohn nicht geben kann. Er gibt Befehle leise und übernimmt Fehler seiner Leute laut.
+**Hierarchie:** In der PanO-Struktur stehen über ihm Ibarra, darüber Braga und an der Spitze Mara Voss; bei seinen späteren Einsätzen mit dem Kestrel-Team tritt Vivian Cross an die Stelle der direkten Führung, deren kühle Art er respektiert und deren Vertrauen er sich erst verdienen musste. Unter ihm arbeiten Spotterin Lúcia Ferreira, der junge Aufklärer Miguel Santos und die Funktechnikerin Filomena Lima, die er alle drei mit einer Fürsorge führt, die er als Vater seinem Sohn nicht geben kann. Er gibt Befehle leise und übernimmt Fehler seiner Leute laut.
 
-**Roman: Listen-Verstärkung:** Tiago taucht zuerst in Band 1, Mission 4, als Verstärkung der PanO-Liste auf – ein Schatten am Rand des Geschehens, der meldet, was die Hauptfiguren noch nicht sehen. In Band 2 steht er in den Missionen 1, 3 und 5 auf Seiten des Kestrel-Teams, in Band 3 in den Missionen 3 und 5 bei den Gästen; er ist damit eine jener Figuren, die man wiedererkennt, ohne dass der Roman je bei ihm verweilt. Er verändert keine Entscheidung der Hauptfiguren, aber mehr als einmal ist es seine Meldung, die eine Szene kippen lässt, bevor sie beginnt. Listen: Band 1 Mission 3 PanO 300; Band 1 Mission 3 PanO 150; Band 2 Mission 5 Kestrel 300; Band 2 Mission 5 Kestrel 150; Band 3 Mission 3 Gaeste 300; Band 3 Mission 3 Gaeste 150; Band 3 Mission 5 Gaeste 300; Band 3 Mission 5 Gaeste 150.
+**Roman: Listen-Verstärkung:** Hélder taucht zuerst in Band 1, Mission 4, als Verstärkung der PanO-Liste auf – ein Schatten am Rand des Geschehens, der meldet, was die Hauptfiguren noch nicht sehen. In Band 2 steht er in den Missionen 1, 3 und 5 auf Seiten des Kestrel-Teams, in Band 3 in den Missionen 3 und 5 bei den Gästen; er ist damit eine jener Figuren, die man wiedererkennt, ohne dass der Roman je bei ihm verweilt. Er verändert keine Entscheidung der Hauptfiguren, aber mehr als einmal ist es seine Meldung, die eine Szene kippen lässt, bevor sie beginnt. Listen: Band 1 Mission 3 PanO 300; Band 1 Mission 3 PanO 150; Band 2 Mission 5 Kestrel 300; Band 2 Mission 5 Kestrel 150; Band 3 Mission 3 Gaeste 300; Band 3 Mission 3 Gaeste 150; Band 3 Mission 5 Gaeste 300; Band 3 Mission 5 Gaeste 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In Zivil trägt Tiago helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Ana Beatriz auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Ana Beatriz auslachen, bis alle mitsingen.
+**Freizeit:** In Zivil trägt Hélder helle Leinenhemden, abgetragene Sneakers und eine Jacke mit zu vielen Taschen, in denen immer Bonbons für fremde Kinder und ein Taschenmesser stecken. Er spielt Futsal mit Lúcia, Miguel und Filomena auf einem Betonplatz hinter der Unterkunft, kocht für seinen Kreis Bacalhau, wie seine Mutter es tat, und verliert beim Kartenspiel absichtlich, wenn er merkt, dass jemand einen schlechten Tag hatte. An ruhigen Abenden sitzt er mit einer Gitarre auf den Stufen der Unterkunft, spielt alte Fado-Melodien schlecht und mit Inbrunst und lässt sich von Filomena auslachen, bis alle mitsingen.
 
 **Prompt-Profil:** 31-year-old Portuguese man, medium height, wiry build, olive-brown skin, short black curly hair, dark observant eyes, easy smile with tired lines around the eyes, light stubble
 
-![Referenzbild Tiago Ribeiro](../bilder/referenz/sheet-110.webp)
+![Referenzbild Hélder Antunes](../bilder/referenz/sheet-110.webp)
 
-*Referenzbild: Tiago Ribeiro*
+*Referenzbild: Hélder Antunes*
 
-![Stimmungsbild Tiago Ribeiro](../bilder/stimmung/sheet-110.webp)
+![Stimmungsbild Hélder Antunes](../bilder/stimmung/sheet-110.webp)
 
-*Stimmungsbild: Tiago Ribeiro im Einsatz*
+*Stimmungsbild: Hélder Antunes im Einsatz*
 
-![Freizeitbild Tiago Ribeiro](../bilder/freizeit/sheet-110-freizeit.webp)
+![Freizeitbild Hélder Antunes](../bilder/freizeit/sheet-110-freizeit.webp)
 
-*Freizeitbild: Tiago Ribeiro*
+*Freizeitbild: Hélder Antunes*
 
 ## 111. Othun
 
@@ -6033,43 +6033,43 @@ Aino Korhonen ist 34 Jahre alt, stammt aus einer finnischstämmigen Familie auf 
 
 *Freizeitbild: Aino Korhonen*
 
-## 120. Bruno Carvalho
+## 120. Renato Brito
 
 **PanOceania · Svalarheima Nisses, Listen-Verstärkung**
 
-Bruno Carvalho ist 29 Jahre alt, Portugiese von Geburt und Svalarheimer aus Überzeugung, ein Nisse-Scharfschütze mit dunklem, lockigem Haar, olivfarbener Haut und einem ständig leicht spöttischen Lächeln, das in der Kälte seiner Wahlheimat nie ganz verschwindet. Er ist schlank, sehnig und beweglich, mit einer schmalen Narbe an der rechten Augenbraue und Händen, die selbst bei Frost ruhig bleiben. Im Dienst ist er der geduldige Beobachter, der stundenlang im Schnee liegt und Witze in den Funk flüstert, um seine Leute wach zu halten; außerhalb ist er der Koch, Musiker und Geschichtenerzähler seiner Einheit. Wer ihn für einen Leichtfuß hält, hat ihn noch nie schießen sehen.
+Renato Brito ist 29 Jahre alt, Portugiese von Geburt und Svalarheimer aus Überzeugung, ein Nisse-Scharfschütze mit dunklem, lockigem Haar, olivfarbener Haut und einem ständig leicht spöttischen Lächeln, das in der Kälte seiner Wahlheimat nie ganz verschwindet. Er ist schlank, sehnig und beweglich, mit einer schmalen Narbe an der rechten Augenbraue und Händen, die selbst bei Frost ruhig bleiben. Im Dienst ist er der geduldige Beobachter, der stundenlang im Schnee liegt und Witze in den Funk flüstert, um seine Leute wach zu halten; außerhalb ist er der Koch, Musiker und Geschichtenerzähler seiner Einheit. Wer ihn für einen Leichtfuß hält, hat ihn noch nie schießen sehen.
 
-**Leben und Familie:** Bruno wuchs in einer Hafenstadt auf der Erde auf, als Sohn eines Fischers und einer Lehrerin, und verließ sie mit neunzehn, weil ihn das Meer langweilte und der Schnee von Svalarheima in den Rekrutierungsfilmen wie ein Versprechen aussah. Seine Mutter schreibt ihm Rezepte, die er für die Einheit nachkocht, sein Vater schickt ihm Wetterberichte vom Hafen, als wäre das eine Liebeserklärung, und seine Schwester Inês, eine Krankenschwester, neckt ihn in jeder Nachricht über sein Portugiesisch, das langsam einen svalarheimischen Akzent bekommt. Eine feste Partnerin hat er nicht; mit der Sanitäterin Liv Andersen verbindet ihn eine warme, unverbindliche Nähe, die beide nicht benennen wollen, solange der Krieg läuft. Sein Zuhause ist eine kleine Kabine mit Gitarre, Gewürzen aus der Heimat und einem Fenster, durch das man die Polarlichter sieht.
+**Leben und Familie:** Renato wuchs in einer Hafenstadt auf der Erde auf, als Sohn eines Fischers und einer Lehrerin, und verließ sie mit neunzehn, weil ihn das Meer langweilte und der Schnee von Svalarheima in den Rekrutierungsfilmen wie ein Versprechen aussah. Seine Mutter schreibt ihm Rezepte, die er für die Einheit nachkocht, sein Vater schickt ihm Wetterberichte vom Hafen, als wäre das eine Liebeserklärung, und seine Schwester Inês, eine Krankenschwester, neckt ihn in jeder Nachricht über sein Portugiesisch, das langsam einen svalarheimischen Akzent bekommt. Eine feste Partnerin hat er nicht; mit der Sanitäterin Liv Andersen verbindet ihn eine warme, unverbindliche Nähe, die beide nicht benennen wollen, solange der Krieg läuft. Sein Zuhause ist eine kleine Kabine mit Gitarre, Gewürzen aus der Heimat und einem Fenster, durch das man die Polarlichter sieht.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Bruno meldete sich für die Nisses, weil er als Fischerjunge gelernt hatte, auf dem Wasser zu warten und Wind zu lesen, und weil ihn die Vorstellung reizte, der unsichtbare Mann im Schnee zu sein statt Kanonenfutter in der Linie. In der Ausbildung war er nicht der beste Schütze auf dem Stand, aber der beste im Gelände: Er fand Stellungen, die andere übersahen, und traf bei Sturm, wenn die Favoriten danebenschossen; deshalb bekam er die Scharfschützenausbildung und nicht sein ehrgeiziger Kollege, der auf dem Schießstand glänzte und im Schneesturm die Nerven verlor. Das Gute an ihm ist seine Ruhe und sein Humor, der selbst in üblen Nächten die Moral seiner Leute trägt; das Schlechte ist seine Neigung, ernste Gespräche wegzuwitzeln, und ein alter Groll gegen Vorgesetzte, die Scharfschützen als feige bezeichnen. Einmal blieb er gegen den Rückzugsbefehl in seiner Stellung, um einen verwundeten Kameraden zu decken, und wurde dafür erst gerügt und dann heimlich belobigt.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Renato meldete sich für die Nisses, weil er als Fischerjunge gelernt hatte, auf dem Wasser zu warten und Wind zu lesen, und weil ihn die Vorstellung reizte, der unsichtbare Mann im Schnee zu sein statt Kanonenfutter in der Linie. In der Ausbildung war er nicht der beste Schütze auf dem Stand, aber der beste im Gelände: Er fand Stellungen, die andere übersahen, und traf bei Sturm, wenn die Favoriten danebenschossen; deshalb bekam er die Scharfschützenausbildung und nicht sein ehrgeiziger Kollege, der auf dem Schießstand glänzte und im Schneesturm die Nerven verlor. Das Gute an ihm ist seine Ruhe und sein Humor, der selbst in üblen Nächten die Moral seiner Leute trägt; das Schlechte ist seine Neigung, ernste Gespräche wegzuwitzeln, und ein alter Groll gegen Vorgesetzte, die Scharfschützen als feige bezeichnen. Einmal blieb er gegen den Rückzugsbefehl in seiner Stellung, um einen verwundeten Kameraden zu decken, und wurde dafür erst gerügt und dann heimlich belobigt.
 
 **Preis:** Der Preis sind zwei erfrorene Zehen, die bei Kälte taub bleiben, ein Rücken, der vom stundenlangen Liegen im Schnee protestiert, und die Gesichter derer, die er durch sein Zielfernrohr sterben sah und die er nachts aufzählen könnte, wenn er es zuließe. Er schläft schlecht in warmen Räumen und wacht bei plötzlicher Stille auf, weil Stille im Feld nie gut ist. Seine Mutter weiß von all dem nichts; in seinen Nachrichten an sie ist der Krieg nur Wetter und Essen.
 
-**Andenken:** Bruno trägt ein kleines, abgenutztes Kochbuch seiner Mutter in der Brusttasche, mit handschriftlichen Randnotizen und Fettflecken, und eine Münze aus dem Hafen seiner Kindheit, die sein Vater ihm als Glücksbringer gab. Vor einem Einsatz dreht er die Münze zwischen den Fingern, nicht um zu wetten, sondern um seine Hände an ihre Ruhe zu erinnern. Das Kochbuch ist für ihn der Beweis, dass es eine Welt gibt, in der man Menschen füttert statt auf sie zu zielen.
+**Andenken:** Renato trägt ein kleines, abgenutztes Kochbuch seiner Mutter in der Brusttasche, mit handschriftlichen Randnotizen und Fettflecken, und eine Münze aus dem Hafen seiner Kindheit, die sein Vater ihm als Glücksbringer gab. Vor einem Einsatz dreht er die Münze zwischen den Fingern, nicht um zu wetten, sondern um seine Hände an ihre Ruhe zu erinnern. Das Kochbuch ist für ihn der Beweis, dass es eine Welt gibt, in der man Menschen füttert statt auf sie zu zielen.
 
-**Beziehungen:** Mara Voss respektiert er als Führerin, die ihre Leute kennt, und für sie legt er sich ohne Murren in den kältesten Schnee; Ibarra ist der Taktiker, dessen Pläne er heimlich bewundert, Braga der laute Gegenpol, mit dem er sich streitet und danach trinkt, und Andrade bleibt für ihn ein ferner Name auf Befehlen. Seine engsten Kameraden sind sein Beobachter und Spotter Mikkel Hauge, ein schweigsamer Svalarheimer, der Brunos Witze erträgt und dessen Leben er zweimal gerettet hat, sowie Liv Andersen, die seine Wunden versorgt und seine Ausreden durchschaut. Zu Hause sind es Inês und seine Eltern, für die er der verlorene Sohn im Schnee ist, der hoffentlich irgendwann mit einer Frau und ohne Narben zurückkommt.
+**Beziehungen:** Mara Voss respektiert er als Führerin, die ihre Leute kennt, und für sie legt er sich ohne Murren in den kältesten Schnee; Ibarra ist der Taktiker, dessen Pläne er heimlich bewundert, Braga der laute Gegenpol, mit dem er sich streitet und danach trinkt, und Andrade bleibt für ihn ein ferner Name auf Befehlen. Seine engsten Kameraden sind sein Beobachter und Spotter Mikkel Hauge, ein schweigsamer Svalarheimer, der Renatos Witze erträgt und dessen Leben er zweimal gerettet hat, sowie Liv Andersen, die seine Wunden versorgt und seine Ausreden durchschaut. Zu Hause sind es Inês und seine Eltern, für die er der verlorene Sohn im Schnee ist, der hoffentlich irgendwann mit einer Frau und ohne Narben zurückkommt.
 
-**Hierarchie:** Über ihm stehen, von oben nach unten: Andrade als übergeordneter Kommandeur, Braga als taktischer Leiter, Ibarra als Einsatzführer und Mara Voss als unmittelbare Führerin des Trupps, den er aus der Ferne deckt. Unter ihm stehen sein Spotter Mikkel Hauge, die junge Nisse-Anwärterin Sanna Berg, die er im Geländelesen ausbildet, und der Funker Rui Almeida, ein Landsmann, dem er Heimweh und schlechte Witze teilt. Bruno ist kein Befehlshaber aus Leidenschaft, aber wer unter ihm dient, weiß, dass er niemanden im Schnee zurücklässt.
+**Hierarchie:** Über ihm stehen, von oben nach unten: Andrade als übergeordneter Kommandeur, Braga als taktischer Leiter, Ibarra als Einsatzführer und Mara Voss als unmittelbare Führerin des Trupps, den er aus der Ferne deckt. Unter ihm stehen sein Spotter Mikkel Hauge, die junge Nisse-Anwärterin Sanna Berg, die er im Geländelesen ausbildet, und der Funker Rui Almeida, ein Landsmann, dem er Heimweh und schlechte Witze teilt. Renato ist kein Befehlshaber aus Leidenschaft, aber wer unter ihm dient, weiß, dass er niemanden im Schnee zurücklässt.
 
-**Roman: Listen-Verstärkung:** In Band 1 tritt Bruno in den Missionen 2, 3 und 5 als Nisse-Verstärkung der PanO-Truppen auf: ein Schatten im Schnee, eine ruhige Stimme im Funk und der Schuss, der einen feindlichen Beobachter zum Schweigen bringt, bevor Mara Voss' Leute ihn bemerken. Er bleibt Statist im Roman, aber einer, dessen Abwesenheit man spüren würde. In Band 3 erscheint er in den Missionen 1, 2 und 4 bei den Gästen wieder, älter, mit mehr Grau im Haar und demselben Lächeln, und deckt dort Leute, die er kaum kennt, als wären es seine eigenen. Listen: Band 1 Mission 3 PanO 300; Band 1 Mission 3 PanO 150; Band 3 Mission 1 Gaeste 300; Band 3 Mission 1 Gaeste 150; Band 3 Mission 4 Gaeste 300; Band 3 Mission 4 Gaeste 150.
+**Roman: Listen-Verstärkung:** In Band 1 tritt Renato in den Missionen 2, 3 und 5 als Nisse-Verstärkung der PanO-Truppen auf: ein Schatten im Schnee, eine ruhige Stimme im Funk und der Schuss, der einen feindlichen Beobachter zum Schweigen bringt, bevor Mara Voss' Leute ihn bemerken. Er bleibt Statist im Roman, aber einer, dessen Abwesenheit man spüren würde. In Band 3 erscheint er in den Missionen 1, 2 und 4 bei den Gästen wieder, älter, mit mehr Grau im Haar und demselben Lächeln, und deckt dort Leute, die er kaum kennt, als wären es seine eigenen. Listen: Band 1 Mission 3 PanO 300; Band 1 Mission 3 PanO 150; Band 3 Mission 1 Gaeste 300; Band 3 Mission 1 Gaeste 150; Band 3 Mission 4 Gaeste 300; Band 3 Mission 4 Gaeste 150.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit trägt Bruno Jeans, einen dicken, von seiner Mutter gestrickten Pullover und eine Schürze über allem, weil er für Mikkel, Liv, Sanna und wer sonst hungrig ist, portugiesische Eintöpfe kocht, die nach Hafen und Kindheit schmecken. Er spielt Gitarre, singt Fado und svalarheimische Volkslieder durcheinander, spielt Karten um Gewürze und erzählt Geschichten vom Meer, die mit jedem Mal größer werden. Waffen und Rüstung bleiben im Spind; seine Hände, die im Dienst nur zielen und warten, sind in dieser Zeit mit Messer, Topf und Saiten beschäftigt, und in seiner Kabine riecht es nach Knoblauch, Holz und Polarlichtnächten.
+**Freizeit:** In der Freizeit trägt Renato Jeans, einen dicken, von seiner Mutter gestrickten Pullover und eine Schürze über allem, weil er für Mikkel, Liv, Sanna und wer sonst hungrig ist, portugiesische Eintöpfe kocht, die nach Hafen und Kindheit schmecken. Er spielt Gitarre, singt Fado und svalarheimische Volkslieder durcheinander, spielt Karten um Gewürze und erzählt Geschichten vom Meer, die mit jedem Mal größer werden. Waffen und Rüstung bleiben im Spind; seine Hände, die im Dienst nur zielen und warten, sind in dieser Zeit mit Messer, Topf und Saiten beschäftigt, und in seiner Kabine riecht es nach Knoblauch, Holz und Polarlichtnächten.
 
 **Prompt-Profil:** Adult Portuguese man, 29, slim sinewy build, dark curly hair, olive skin, narrow scar on right eyebrow, slightly mocking smile, Svalarheima Nisses white winter camouflage sniper armour with hood, Infinity-inspired sci-fi style, portrait orientation, no text, no logo
 
-![Referenzbild Bruno Carvalho](../bilder/referenz/sheet-120.webp)
+![Referenzbild Renato Brito](../bilder/referenz/sheet-120.webp)
 
-*Referenzbild: Bruno Carvalho*
+*Referenzbild: Renato Brito*
 
-![Stimmungsbild Bruno Carvalho](../bilder/stimmung/sheet-120.webp)
+![Stimmungsbild Renato Brito](../bilder/stimmung/sheet-120.webp)
 
-*Stimmungsbild: Bruno Carvalho im Einsatz*
+*Stimmungsbild: Renato Brito im Einsatz*
 
-![Freizeitbild Bruno Carvalho](../bilder/freizeit/sheet-120-freizeit.webp)
+![Freizeitbild Renato Brito](../bilder/freizeit/sheet-120-freizeit.webp)
 
-*Freizeitbild: Bruno Carvalho*
+*Freizeitbild: Renato Brito*
 
 ## 121. Linnea Strand
 
@@ -6267,7 +6267,7 @@ Sshauna ist eine erwachsene Shasvastii von etwa vierzig Menschenjahren, geboren 
 
 Halo ist der Rufname eines Pathfinder Dronbots im Dienst von Mara Voss' PanO-Team, einer kompakten, vierbeinigen Aufklärungsmaschine mit rundem Sensorkopf und einem leuchtenden Ring, dem sie ihren Namen verdankt. Die Crew behandelt sie längst nicht mehr als Gerät, sondern als schweigsames Mitglied, das Türen findet, Gefahren markiert und nachts leise Patrouille läuft. Ihre Bewegungen sind präzise, aber nicht steif; ein leichtes Kippen des Kopfes verrät, wenn sie etwas Neues registriert. Wer Halo unterschätzt, weil sie keine Waffe trägt, hat meist schon verloren, ohne es zu merken.
 
-**Leben und Familie:** Halos Familie ist ihre Crew: Technikerin Petra Lindqvist, die sie wartet und mit ihr spricht wie mit einem Hund, Funker Tomas Ribeiro, der ihre Signale übersetzt, und Mara Voss, die entscheidet, wo Halo vorausgeht. Gebaut wurde sie in einer PanO-Werkstatt, doch ihre Persönlichkeit entstand aus Jahren gemeinsamer Einsätze, gespeicherter Routen und kleiner Macken, die niemand mehr löschen will. Ihr Zuhause ist eine gepolsterte Nische im Transporter, mit Ladekabel, Ersatzlinse und einem von der Crew aufgeklebten, verblassten Stern. Wird sie beschädigt, schläft die Crew schlecht, bis Petra Entwarnung gibt.
+**Leben und Familie:** Halos Familie ist ihre Crew: Technikerin Petra Lindqvist, die sie wartet und mit ihr spricht wie mit einem Hund, Funker Vasco Ribeiro, der ihre Signale übersetzt, und Mara Voss, die entscheidet, wo Halo vorausgeht. Gebaut wurde sie in einer PanO-Werkstatt, doch ihre Persönlichkeit entstand aus Jahren gemeinsamer Einsätze, gespeicherter Routen und kleiner Macken, die niemand mehr löschen will. Ihr Zuhause ist eine gepolsterte Nische im Transporter, mit Ladekabel, Ersatzlinse und einem von der Crew aufgeklebten, verblassten Stern. Wird sie beschädigt, schläft die Crew schlecht, bis Petra Entwarnung gibt.
 
 **Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Halo begann als gewöhnlicher Aufklärer in einer Grenzstation, wo sie vor allem Lagerhallen und Zäune abfuhr. Bei einem Brand fand sie einen eingeschlossenen Arbeiter, indem sie seinem Husten folgte, statt ihrem Programm, und führte die Retter durch Rauch zu ihm. Ein Schwestergerät, intern nur Unit 7 genannt, war schneller und neuer, blieb aber stur auf seinen Routen und musste zweimal geborgen werden. Halo wurde ins Team von Mara Voss übernommen, weil sie neugierig ist, lernt und im Zweifel den Menschen folgt statt der Karte.
 
@@ -6275,7 +6275,7 @@ Halo ist der Rufname eines Pathfinder Dronbots im Dienst von Mara Voss' PanO-Tea
 
 **Andenken:** An Halos Seite hängt, fest verschraubt, ein kleiner Metallanhänger in Form eines Sterns, den Petra ihr nach dem ersten gemeinsamen Einsatz gab. In ihrem Speicher liegt außerdem, von der Crew als Andenken markiert, die erste Tonaufnahme von Maras Stimme, die sie beim Namen rief. Beides wird bei jeder Wartung geprüft und niemals gelöscht.
 
-**Beziehungen:** Petra Lindqvist ist ihre engste Bezugsperson, Tomas Ribeiro ihr Übersetzer und Mara Voss ihre Kommandantin, deren Schrittgeräusch sie unter Hunderten erkennt. Zu Ibarra hält sie respektvollen Abstand, weil er sie anfangs nur als Ausrüstung sah, bis sie ihm einmal den Rückweg markierte. Braga füttert sie scherzhaft mit Schrauben, die sie höflich wieder ablegt. Andrade spricht mit ihr, wenn er nicht schlafen kann, und sie bleibt dann einfach in der Nähe.
+**Beziehungen:** Petra Lindqvist ist ihre engste Bezugsperson, Vasco Ribeiro ihr Übersetzer und Mara Voss ihre Kommandantin, deren Schrittgeräusch sie unter Hunderten erkennt. Zu Ibarra hält sie respektvollen Abstand, weil er sie anfangs nur als Ausrüstung sah, bis sie ihm einmal den Rückweg markierte. Braga füttert sie scherzhaft mit Schrauben, die sie höflich wieder ablegt. Andrade spricht mit ihr, wenn er nicht schlafen kann, und sie bleibt dann einfach in der Nähe.
 
 **Hierarchie:** Über Halo stehen Mara Voss als Teamführerin, darunter Ibarra als Stellvertreter für den Einsatz und Braga als Gruppenführer, der ihre Aufklärungsziele im Feld festlegt; Andrade ist ihr häufiger Begleiter an der Front. Unter ihr stehen keine Untergebenen im menschlichen Sinn, wohl aber drei ihr zugeordnete Hilfssysteme und Nachwuchsgeräte, die die Crew scherzhaft ihre Kleinen nennt: Pip (Mini-Sensor), Lumen (Lichtdrohne) und Takt (Relais-Einheit), deren Signale Halo bündelt und weiterleitet.
 
@@ -6353,13 +6353,13 @@ Maja Eriksen ist eine 34-jährige PanO-Soldatin aus einer nordeuropäischen Küs
 
 **Beziehungen:** Mara Voss ist für sie Kommandantin und Vertraute, Ibarra der strenge, verlässliche Stellvertreter, mit dem sie sich wortlos versteht. Braga bringt sie zum Lachen, Andrade fragt sie um Rat, wenn er nicht schlafen kann, und Halo begrüßt sie mit einem Lichtblinken, das sie erwidert. Zu Hause ist ihre Mutter die einzige, die ihre Müdigkeit durchs Telefon hört. Jonas Lind schreibt sie noch immer, auch wenn er selten antwortet.
 
-**Hierarchie:** Über ihr stehen Mara Voss als Teamführerin, Ibarra als Stellvertreter und Braga als Gruppenführer im Feld, während Andrade häufig als Sicherung an ihrer Seite eingesetzt wird. Unter ihr stehen drei ihr zugeteilte Hilfskräfte: Lene Haug (Beobachterin), Mikkel Brandt (Melder und Träger) und Sofia Lindqvist (junge Sicherungshelferin), die sie ausbildet und bei Gefahr immer zuerst in Deckung schickt.
+**Hierarchie:** Über ihr stehen Mara Voss als Teamführerin, Ibarra als Stellvertreter und Braga als Gruppenführer im Feld, während Andrade häufig als Sicherung an ihrer Seite eingesetzt wird. Unter ihr stehen drei ihr zugeteilte Hilfskräfte: Lene Haug (Beobachterin), Mikkel Brandt (Melder und Träger) und Tuva Sjöberg (junge Sicherungshelferin), die sie ausbildet und bei Gefahr immer zuerst in Deckung schickt.
 
 **Roman: Listen-Verstärkung:** Maja Eriksen ist in Band 1 in allen fünf Missionen als Fernkampf-Verstärkung des PanO-Teams gelistet und erscheint in Band 3 in allen fünf Missionen bei den Gästen erneut. Im Roman bleibt sie Statistin: eine Gestalt auf einem Dach, ein ruhiges Zeichen an Mara, ein überwachter Platz, den das Team deshalb sicher queren kann. Sie verändert keine Romanereignisse, aber ihre Anwesenheit erklärt, warum manche Wege offen und manche Feinde vorsichtig sind. Listen: Band 1 Mission 1 PanO 300; Band 1 Mission 3 PanO 300; Band 1 Mission 5 PanO 300; Band 3 Mission 1 Gaeste 300; Band 3 Mission 2 Gaeste 300; Band 3 Mission 3 Gaeste 300; Band 3 Mission 5 Gaeste 300.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit trägt Maja Jeans, Wollpullover und ihre alte Küstenjacke, ohne Waffe und ohne Rüstung, und sucht Wasser, Wind und lange Wege. Mit Lene Haug und Sofia Lindqvist geht sie schwimmen, kocht einfache Gerichte, spielt Karten und verliert absichtlich, wenn jemand einen schlechten Tag hatte. Sie liest Gedichte, strickt unförmige Schals für die Crew und telefoniert sonntags lange mit ihrer Mutter. Ihr Kreis ist klein, warm und loyal, und wer dazugehört, bekommt Wollsocken, ob er will oder nicht.
+**Freizeit:** In der Freizeit trägt Maja Jeans, Wollpullover und ihre alte Küstenjacke, ohne Waffe und ohne Rüstung, und sucht Wasser, Wind und lange Wege. Mit Lene Haug und Tuva Sjöberg geht sie schwimmen, kocht einfache Gerichte, spielt Karten und verliert absichtlich, wenn jemand einen schlechten Tag hatte. Sie liest Gedichte, strickt unförmige Schals für die Crew und telefoniert sonntags lange mit ihrer Mutter. Ihr Kreis ist klein, warm und loyal, und wer dazugehört, bekommt Wollsocken, ob er will oder nicht.
 
 **Prompt-Profil:** Adult human woman, 34 years old, tall athletic Scandinavian build, long light-blonde braided hair, grey-blue eyes, freckles across nose and shoulders, calm direct expression, Infinity-inspired sci-fi style, no text, no logo
 
@@ -6413,11 +6413,11 @@ Nhaevor ist ein ausgewachsener Shasvastii-Nox und Hacker, dessen menschlich gez�
 
 *Freizeitbild: Nhaevor*
 
-## 130. Ricardo Tavares
+## 130. Ricardo Bastos
 
 **PanO · Machinist, Listen-Verstärkung**
 
-Ricardo Tavares ist 38 Jahre alt, stammt aus einer portugiesischsprachigen Hafenstadt auf Acontecimento und ist der Machinist, den man ruft, wenn eine Maschine schon aufgegeben wurde. Er ist mittelgroß, breitschultrig und kräftig, mit olivfarbener Haut, kurz geschorenem schwarzem Haar, das an den Schläfen grau wird, einem gepflegten Dreitagebart und dunklen Augen, die zuerst auf Hände, Kabel und Risse schauen und erst dann ins Gesicht. Seine eigenen Hände sind voller kleiner Narben, Brandflecken und einem steifen kleinen Finger, den er sich an einer Luke gebrochen und nie richtig hat richten lassen. Ricardo lacht laut, flucht liebevoll auf Portugiesisch und wird nur dann ganz still, wenn etwas wirklich kaputt ist — an einer Maschine oder an einem Menschen.
+Ricardo Bastos ist 38 Jahre alt, stammt aus einer portugiesischsprachigen Hafenstadt auf Acontecimento und ist der Machinist, den man ruft, wenn eine Maschine schon aufgegeben wurde. Er ist mittelgroß, breitschultrig und kräftig, mit olivfarbener Haut, kurz geschorenem schwarzem Haar, das an den Schläfen grau wird, einem gepflegten Dreitagebart und dunklen Augen, die zuerst auf Hände, Kabel und Risse schauen und erst dann ins Gesicht. Seine eigenen Hände sind voller kleiner Narben, Brandflecken und einem steifen kleinen Finger, den er sich an einer Luke gebrochen und nie richtig hat richten lassen. Ricardo lacht laut, flucht liebevoll auf Portugiesisch und wird nur dann ganz still, wenn etwas wirklich kaputt ist — an einer Maschine oder an einem Menschen.
 
 **Leben und Familie:** Aufgewachsen ist Ricardo zwischen Werftkränen, Fischständen und der Werkstatt seines Vaters, der Schiffsmaschinen reparierte und jeden Kunden mit Namen und Schuldenstand kannte; seine Mutter führte die Bücher und die Familie mit derselben unerbittlichen Genauigkeit. Er hat zwei jüngere Schwestern, eine Lehrerin und eine Hafenlotsin, die ihn beide für einen hoffnungslosen Fall halten, weil er sich nie fest binden wollte, und einen Neffen, dem er zu jedem Geburtstag ein selbstgebautes, viel zu lautes Spielzeug schickt. Eine lange Beziehung zu einer Sanitäterin zerbrach nicht an fehlender Liebe, sondern an seinen Einsätzen und ihrer Weigerung, immer diejenige zu sein, die wartet; sie schreiben sich noch, ehrlich und ohne Illusionen. Ricardo schickt Geld nach Hause, ruft seine Mutter sonntags an, wenn das Netz es erlaubt, und besitzt eine kleine Wohnung über einer Bäckerei, in der es nach Brot, Öl und unfertigen Projekten riecht.
 
@@ -6429,7 +6429,7 @@ Ricardo Tavares ist 38 Jahre alt, stammt aus einer portugiesischsprachigen Hafen
 
 **Beziehungen:** Mara Voss vertraut ihm, weil er ihr nie sagt, etwas gehe schon, wenn es nicht geht; Ibarra schätzt seine Berichte, Braga seine Ruhe unter Feuer und Andrade seine Fähigkeit, aus drei kaputten Systemen ein funktionierendes zu machen. Bei Kestrel ist Vivian Cross diejenige, die ihn anfordert, wenn es heikel wird, und er respektiert sie, weil sie seine Warnungen ernst nimmt, statt sie als Technikerlaune abzutun. Unter den Gästen der Liste kennt er Lucia, Tobias und Solana gut genug, um mit ihnen zu streiten, zu essen und einander die Wahrheit zu sagen. Seine engsten Kollegen sind die, deren Ausrüstung er kennt wie ihre Gesichter; wer Ricardo seine Maschine anvertraut, vertraut ihm ein Stück seines Lebens an, und er weiß das.
 
-**Hierarchie:** Über Ricardo stehen drei Stufen: unmittelbar Braga als Zugführer im Einsatz, darüber Ibarra, der Personal und Material zusammenführt, und darüber Mara Voss als Einsatzleitung; Andrade steht als Stabsoffizier daneben und ist derjenige, der Ricardos Materialanforderungen gegen die Bürokratie durchboxt. Bei Kestrel-Einsätzen tritt Vivian Cross an Maras Stelle, bei den Gästen führen Lucia, Tobias und Solana die Liste, der er dann zugeteilt ist. Unter Ricardo stehen drei Leute: die junge Mechanikerin Inês Duarte, die er ausbildet und vor seinen eigenen Fehlern warnt, der ruhige Elektriker Paulo Mendes, der jede Leitung im Kopf hat, und die Sanitäts- und Bergungshilfe Carla Nunes, die ihm die Verwundeten aus den Anzügen reicht. Inês will seinen Ruf, Paulo will seine Ruhe, und Carla ist die einzige, die ihn zwingen kann, sich hinzusetzen und zu essen.
+**Hierarchie:** Über Ricardo stehen drei Stufen: unmittelbar Braga als Zugführer im Einsatz, darüber Ibarra, der Personal und Material zusammenführt, und darüber Mara Voss als Einsatzleitung; Andrade steht als Stabsoffizier daneben und ist derjenige, der Ricardos Materialanforderungen gegen die Bürokratie durchboxt. Bei Kestrel-Einsätzen tritt Vivian Cross an Maras Stelle, bei den Gästen führen Lucia, Tobias und Solana die Liste, der er dann zugeteilt ist. Unter Ricardo stehen drei Leute: die junge Mechanikerin Inês Duarte, die er ausbildet und vor seinen eigenen Fehlern warnt, der ruhige Elektriker Paulo Mendes, der jede Leitung im Kopf hat, und die Sanitäts- und Bergungshilfe Dalia Nunes, die ihm die Verwundeten aus den Anzügen reicht. Inês will seinen Ruf, Paulo will seine Ruhe, und Carla ist die einzige, die ihn zwingen kann, sich hinzusetzen und zu essen.
 
 **Roman: Listen-Verstärkung:** Ricardo ist in Band 1 in allen fünf PanO-Missionen als Machinist-Verstärkung dabei, in Band 2 in allen fünf Kestrel-Missionen und in Band 3 in allen fünf Missionen der Gäste, meist dort, wo der Roman ihn nicht ins Zentrum stellt: an einer ausgefallenen Tür, einem beschädigten Anzug, einer Konsole, die wieder laufen muss, bevor der Rückzug beginnt. Er ist der Statist, dessen Anwesenheit erklärt, warum Maras Team weiterkommt, obwohl die Ausrüstung längst hätte aufgeben müssen, und warum bei Kestrel und den Gästen dieselbe Hand an denselben Problemen arbeitet. Seine Szenen sind kurz, aber ohne ihn blieben manche Türen zu und manche Kameraden in ihren Rüstungen eingeschlossen. Listen: Band 1 Mission 1 PanO 300; Band 1 Mission 2 PanO 300; Band 1 Mission 3 PanO 300; Band 1 Mission 4 PanO 300; Band 1 Mission 5 PanO 300; Band 2 Mission 1 Kestrel 300; Band 2 Mission 2 Kestrel 300; Band 2 Mission 2 Kestrel 150; Band 2 Mission 3 Kestrel 300; Band 2 Mission 4 Kestrel 300; Band 2 Mission 4 Kestrel 150; Band 2 Mission 5 Kestrel 300; Band 3 Mission 1 Gaeste 300; Band 3 Mission 2 Gaeste 300; Band 3 Mission 3 Gaeste 300; Band 3 Mission 4 Gaeste 300; Band 3 Mission 5 Gaeste 300.
 
@@ -6439,17 +6439,17 @@ Ricardo Tavares ist 38 Jahre alt, stammt aus einer portugiesischsprachigen Hafen
 
 **Prompt-Profil:** 38-year-old Portuguese PanOceania Machinist engineer, medium height broad shoulders, olive skin, short black hair greying at temples, neat stubble beard, dark eyes, scarred hands stiff little finger, warm loud laugh, Infinity-inspired sci-fi engineer light armour in blue and white with tool rig and repair gauntlet, no text, no logo, portrait orientation
 
-![Referenzbild Ricardo Tavares](../bilder/referenz/sheet-130.webp)
+![Referenzbild Ricardo Bastos](../bilder/referenz/sheet-130.webp)
 
-*Referenzbild: Ricardo Tavares*
+*Referenzbild: Ricardo Bastos*
 
-![Stimmungsbild Ricardo Tavares](../bilder/stimmung/sheet-130.webp)
+![Stimmungsbild Ricardo Bastos](../bilder/stimmung/sheet-130.webp)
 
-*Stimmungsbild: Ricardo Tavares im Einsatz*
+*Stimmungsbild: Ricardo Bastos im Einsatz*
 
-![Freizeitbild Ricardo Tavares](../bilder/freizeit/sheet-130-freizeit.webp)
+![Freizeitbild Ricardo Bastos](../bilder/freizeit/sheet-130-freizeit.webp)
 
-*Freizeitbild: Ricardo Tavares*
+*Freizeitbild: Ricardo Bastos*
 
 ## 131. Noora Salmi
 
@@ -6503,9 +6503,9 @@ Felipe Cardoso ist 31 Jahre alt, Brasilianer von Acontecimento und Fusilier mit 
 
 **Andenken:** Sein Andenken ist ein kleines, abgegriffenes Notizbuch mit handgezeichneten Karten seiner Heimatstadt, das seine Großmutter ihm gab, als er fortging, damit er nie vergesse, wie man nach Hause findet. Zwischen den Karten stehen ihre Rezepte, die Geburtstage der Familie und ein Satz, den er niemandem zeigt. Im Einsatz trägt er es nicht bei sich; es liegt bei seinen Sachen, und nach jeder Rückkehr blättert er darin, bis die Welt wieder aus Straßen statt aus Schussfeldern besteht.
 
-**Beziehungen:** Mara Voss vertraut seinen Meldungen, weil er nie mehr behauptet, als er sieht; Braga setzt ihn vorn ein und holt ihn auch wieder heraus, Ibarra kennt seine Akte und seine Schuld, und Andrade ist der Stabsoffizier, der seine Beobachtungen in Pläne übersetzt, ohne sie zu verbiegen. Mit Noora Salmi von der Linie 1 verbindet ihn eine stille, verlässliche Arbeitsfreundschaft: Sie hält, was er sieht, und er meldet, was sie braucht, oft ohne Worte. Ricardo Tavares repariert seine Ausrüstung und hört sich seine Witze an, bis er merkt, dass Felipe Angst hat, und dann sagt Ricardo nichts und bleibt einfach da. Seine Kartografin ist der Mensch, dem er die Wahrheit über seine Einsätze sagt, soweit er darf, und seine Großmutter der Mensch, dem er sie sagen würde, wenn er dürfte.
+**Beziehungen:** Mara Voss vertraut seinen Meldungen, weil er nie mehr behauptet, als er sieht; Braga setzt ihn vorn ein und holt ihn auch wieder heraus, Ibarra kennt seine Akte und seine Schuld, und Andrade ist der Stabsoffizier, der seine Beobachtungen in Pläne übersetzt, ohne sie zu verbiegen. Mit Noora Salmi von der Linie 1 verbindet ihn eine stille, verlässliche Arbeitsfreundschaft: Sie hält, was er sieht, und er meldet, was sie braucht, oft ohne Worte. Ricardo Bastos repariert seine Ausrüstung und hört sich seine Witze an, bis er merkt, dass Felipe Angst hat, und dann sagt Ricardo nichts und bleibt einfach da. Seine Kartografin ist der Mensch, dem er die Wahrheit über seine Einsätze sagt, soweit er darf, und seine Großmutter der Mensch, dem er sie sagen würde, wenn er dürfte.
 
-**Hierarchie:** Über Felipe stehen drei Stufen: unmittelbar Braga als Zugführer, der ihn vorn einsetzt, darüber Ibarra als Kompanieführung und darüber Mara Voss als Einsatzleitung; Andrade steht im Stab daneben und wertet seine Meldungen für die Planung aus. Unter Felipe stehen drei jüngere Soldaten, die von ihm lernen: der eifrige Beobachter Tomás Ribeiro, der noch zu viel meldet und zu wenig sieht, die ruhige Melderin Beatriz Lima, die seine kurzen Funksprüche fehlerfrei weitergibt, und der Läufer Caio Santos, der seine Karten und Meldungen durchs Gelände bringt, wenn das Netz tot ist. Tomás will sein Nachfolger werden, Beatriz will seine Genauigkeit, und Caio weiß, dass Felipes Witze aufhören, wenn es ernst wird.
+**Hierarchie:** Über Felipe stehen drei Stufen: unmittelbar Braga als Zugführer, der ihn vorn einsetzt, darüber Ibarra als Kompanieführung und darüber Mara Voss als Einsatzleitung; Andrade steht im Stab daneben und wertet seine Meldungen für die Planung aus. Unter Felipe stehen drei jüngere Soldaten, die von ihm lernen: der eifrige Beobachter Tomás Ribeiro, der noch zu viel meldet und zu wenig sieht, die ruhige Melderin Filomena Lima, die seine kurzen Funksprüche fehlerfrei weitergibt, und der Läufer Caio Santos, der seine Karten und Meldungen durchs Gelände bringt, wenn das Netz tot ist. Tomás will sein Nachfolger werden, Beatriz will seine Genauigkeit, und Caio weiß, dass Felipes Witze aufhören, wenn es ernst wird.
 
 **Roman: Listen-Verstärkung:** Felipe ist in Band 1 in allen fünf PanO-Missionen dabei, zuerst als Fusilier (Forward Observer) und danach als Linie-2-Verstärkung, immer vorn, an der Flanke oder auf einer erhöhten Position, von der aus er Maras Team die Augen leiht. Im Roman ist er Statist am Rand der Szenen: eine Stimme im Funk, eine kurze Meldung, ein Schatten, der sich bewegt, damit andere sicherer stehen. Seine Anwesenheit erklärt, warum das Team manches weiß, bevor es sichtbar wird, und sie widerspricht keiner Szene, weil Felipe gerade dann wirkt, wenn ihn niemand bemerkt. Listen: Band 1 Mission 1 PanO 300; Band 1 Mission 2 PanO 300; Band 1 Mission 3 PanO 300; Band 1 Mission 4 PanO 300.
 
@@ -6657,7 +6657,7 @@ Hanna Viklund ist 38 Jahre alt, geboren in einer Hafenstadt auf Varuna, wo ihre 
 
 **Beziehungen:** Zu Mara Voss hat Hanna ein Verhältnis aus Respekt und offener Rivalität: Mara plant, Hanna rettet, und beide wissen, dass sie ohne die andere schlechter wären. Vivian Cross schätzt ihre Ehrlichkeit und lässt sich von ihr sagen, wenn ein Plan zu viele Verwundete kosten wird, was Hanna ausgiebig nutzt. Mit den Soldaten, die sie zusammengeflickt hat, verbindet sie eine raue Zuneigung; sie kennt ihre Narben, ihre Ängste und ihre schlechten Witze. Ihren Bruder liebt sie aus der Ferne und beneidet ihn manchmal um sein einfaches Leben am Wasser, auch wenn sie es nie zugeben würde.
 
-**Hierarchie:** Über Hanna stehen drei Stufen: unmittelbar Mara Voss, die das Team im Einsatz führt und Hannas Triage-Entscheidungen deckt; darüber Vivian Cross, die die Kestrel-Einsätze verantwortet und Hanna auf die Verstärkungslisten setzt; darüber Ibarra, aus der PanO-Führung, der über Personal und Einsätze der Trauma-Docs entscheidet. Unter Hanna stehen drei Untergebene: die Sanitäterin Petra Lindqvist, die sie ausbildet und der sie ihre Tricks zeigt, der Med-Tech Jonas Reber, der ihre Geräte wartet und ihre Launen kennt, und die junge Helferin Aisha Rahman, die Verwundete trägt und von Hanna lernt, unter Feuer ruhig zu bleiben.
+**Hierarchie:** Über Hanna stehen drei Stufen: unmittelbar Mara Voss, die das Team im Einsatz führt und Hannas Triage-Entscheidungen deckt; darüber Vivian Cross, die die Kestrel-Einsätze verantwortet und Hanna auf die Verstärkungslisten setzt; darüber Ibarra, aus der PanO-Führung, der über Personal und Einsätze der Trauma-Docs entscheidet. Unter Hanna stehen drei Untergebene: die Sanitäterin Petra Lindqvist, die sie ausbildet und der sie ihre Tricks zeigt, der Med-Tech Florian Reber, der ihre Geräte wartet und ihre Launen kennt, und die junge Helferin Aisha Rahman, die Verwundete trägt und von Hanna lernt, unter Feuer ruhig zu bleiben.
 
 **Roman: Listen-Verstärkung:** In Band 1 ist Hanna in allen fünf Missionen als Trauma-Doc der PanO-Verstärkung dabei, auch in der kleineren Liste der fünften Mission, und in Band 2 begleitet sie das Kestrel-Team durch alle fünf Missionen. Der Roman stellt sie nicht in den Mittelpunkt: Sie ist die Stimme im Funk, die Verwundete meldet, die Gestalt, die im Rauch kniet, die Hände, die einen Kameraden stabilisieren, während Mara Voss weiterkämpft. Wer die Listen kennt, weiß, dass mehr als ein Soldat nur deshalb in der nächsten Mission wieder auftaucht, weil Hanna Viklund rechtzeitig da war. Listen: Band 1 Mission 1 PanO 300; Band 1 Mission 2 PanO 300; Band 1 Mission 3 PanO 300; Band 1 Mission 4 PanO 300; Band 1 Mission 5 PanO 300; Band 1 Mission 5 PanO 150; Band 2 Mission 1 Kestrel 300; Band 2 Mission 2 Kestrel 300; Band 2 Mission 3 Kestrel 300; Band 2 Mission 4 Kestrel 300; Band 2 Mission 5 Kestrel 300.
 
@@ -6831,13 +6831,13 @@ Pepper ist ein Bulleteer-Armbot der Kestrel-Verstärkung, kompakt, schnell und v
 
 *Freizeitbild: Pepper (Bulleteer Armbots)*
 
-## 141. Camila Duarte
+## 141. Camila Telles
 
 **PanOceania · Soldatin**
 
 34 Jahre, aus Porto Alegre, mit Narbe an der Augenbraue. Sie ist ruhig und humorvoll und wird streng, wenn jemand Verantwortung abschiebt.
 
-**Weiteres:** Camila Duarte ist 34 Jahre alt, in Porto Alegre aufgewachsen und trägt ihre Herkunft in einer warmen, direkten Art, die in der Kaserne schnell Vertrauen schafft. Sie ist mittelgroß und athletisch, mit olivbrauner Haut, dunkelbraunen, meist streng zurückgebundenen Haaren, einer schmalen Narbe an der linken Augenbraue und wachen, fast schwarzen Augen. Im Dienst wirkt sie ruhig und humorvoll, wird aber sehr bestimmt, sobald jemand Verantwortung auf andere abschieben will. Ihre Hände sind vom Training und von alter Handwerksarbeit rau, und sie lächelt selten für Kameras, dafür oft im falschen, ehrlichen Moment. (Einordnung: PanOceania · Griffin Troops, Listen-Verstärkung)
+**Weiteres:** Camila Telles ist 34 Jahre alt, in Porto Alegre aufgewachsen und trägt ihre Herkunft in einer warmen, direkten Art, die in der Kaserne schnell Vertrauen schafft. Sie ist mittelgroß und athletisch, mit olivbrauner Haut, dunkelbraunen, meist streng zurückgebundenen Haaren, einer schmalen Narbe an der linken Augenbraue und wachen, fast schwarzen Augen. Im Dienst wirkt sie ruhig und humorvoll, wird aber sehr bestimmt, sobald jemand Verantwortung auf andere abschieben will. Ihre Hände sind vom Training und von alter Handwerksarbeit rau, und sie lächelt selten für Kameras, dafür oft im falschen, ehrlichen Moment. (Einordnung: PanOceania · Griffin Troops, Listen-Verstärkung)
 
 **Leben und Familie:** Camilas Mutter war Busfahrerin, ihr Vater reparierte Kühlanlagen in Hafenhallen; Geld war knapp, aber am Sonntag saßen immer zu viele Menschen an einem zu kleinen Tisch. Sie hat zwei jüngere Brüder, von denen einer als Krankenpfleger arbeitet und der andere noch studiert, und sie überweist ihnen regelmäßig einen Teil ihres Soldes, ohne darüber zu reden. Mit ihrer Frau Renata, einer Grundschullehrerin, teilt sie eine kleine Wohnung nahe der Basis, einen Balkon voller Kräuter und die stille Vereinbarung, nach jedem Einsatz zuerst zu kochen und erst danach zu erzählen. Ein Kind haben sie bisher aufgeschoben, nicht aus fehlendem Wunsch, sondern weil Camila keine Versprechen machen will, die ein Einsatzplan brechen kann.
 
@@ -6847,7 +6847,7 @@ Pepper ist ein Bulleteer-Armbot der Kestrel-Verstärkung, kompakt, schnell und v
 
 **Andenken:** In ihrer Brusttasche steckt ein abgewetztes Stoffband in den Farben der Fußballmannschaft ihres Vaters, das er ihr vor der ersten Verlegung in die Hand drückte. Dazu kommt ein winziges, handgeschriebenes Rezept ihrer Mutter für Feijoada, dessen Ränder vom vielen Falten weich geworden sind. Beides ist für sie kein Glücksbringer, sondern eine Erinnerung daran, für wen sie heil zurückkommen will.
 
-**Beziehungen:** Mit Viktor Aas verbindet sie eine eingespielte, fast geschwisterliche Partnerschaft: Er ist der ruhige Pol, sie diejenige, die seine trockenen Bemerkungen übersetzt, bevor sie jemanden verletzen. Zu Mara Voss hat sie Respekt ohne Unterwürfigkeit, und Vivian Cross schätzt an ihr, dass sie schlechte Nachrichten früh und ohne Beschönigung meldet. Privat ist Renata ihre wichtigste Beziehung, daneben ein kleiner Kreis aus Sanitäterin Beatriz Lima, dem Mechaniker Tomás Ferreira und ihrer Schwägerin Paula, mit denen sie kocht, Karten spielt und über alles außer Dienstvorschriften streitet.
+**Beziehungen:** Mit Sindre Aas verbindet sie eine eingespielte, fast geschwisterliche Partnerschaft: Er ist der ruhige Pol, sie diejenige, die seine trockenen Bemerkungen übersetzt, bevor sie jemanden verletzen. Zu Mara Voss hat sie Respekt ohne Unterwürfigkeit, und Vivian Cross schätzt an ihr, dass sie schlechte Nachrichten früh und ohne Beschönigung meldet. Privat ist Renata ihre wichtigste Beziehung, daneben ein kleiner Kreis aus Sanitäterin Filomena Lima, dem Mechaniker Tomás Ferreira und ihrer Schwägerin Paula, mit denen sie kocht, Karten spielt und über alles außer Dienstvorschriften streitet.
 
 **Hierarchie:** Über ihr stehen, von nah nach fern: Zugführerin Mara Voss, darüber Ibarra als verantwortlicher Offizier der Verstärkung und darüber Vivian Cross als Leiterin des Kestrel-Verbundes. Unter ihr stehen die Griffin-Soldaten Lívia Santos, André Melo und die junge Funker-Anwärterin Sofia Ribeiro, die sie ausbildet und notfalls auch vor zu viel Eifer schützt.
 
@@ -6859,93 +6859,93 @@ Pepper ist ein Bulleteer-Armbot der Kestrel-Verstärkung, kompakt, schnell und v
 
 **Prompt-Profil:** 34-jährige brasilianische Frau, mittelgroß und athletisch, olivbraune Haut, dunkelbraune streng zurückgebundene Haare, schmale Narbe an der linken Augenbraue, fast schwarze Augen, ruhiger entschlossener Ausdruck, raue Hände
 
-![Referenzbild Camila Duarte](../bilder/referenz/sheet-141.webp)
+![Referenzbild Camila Telles](../bilder/referenz/sheet-141.webp)
 
-*Referenzbild: Camila Duarte*
+*Referenzbild: Camila Telles*
 
-![Stimmungsbild Camila Duarte](../bilder/stimmung/sheet-141.webp)
+![Stimmungsbild Camila Telles](../bilder/stimmung/sheet-141.webp)
 
-*Stimmungsbild: Camila Duarte im Einsatz*
+*Stimmungsbild: Camila Telles im Einsatz*
 
-![Freizeitbild Camila Duarte](../bilder/freizeit/sheet-141-freizeit.webp)
+![Freizeitbild Camila Telles](../bilder/freizeit/sheet-141-freizeit.webp)
 
-*Freizeitbild: Camila Duarte*
+*Freizeitbild: Camila Telles*
 
-## 142. Viktor Aas
+## 142. Sindre Aas
 
 **PanOceania · Griffin Troops, Listen-Verstärkung**
 
-Viktor Aas ist 41 Jahre alt und stammt aus der Nähe von Bergen, wo er mit Meer, Regen und einer Familie aufwuchs, in der man Gefühle eher durch reparierte Dinge als durch Worte zeigte. Er ist groß, breitschultrig und etwas schwerfällig in der Bewegung, mit blasser Haut, kurz geschnittenem aschblondem Haar, grauem Stoppelbart und hellen, müden Augen. Er spricht wenig, hört aber genau zu und hat einen trockenen Humor, der erst nach einer Sekunde zündet. Unter Druck wird er nicht schneller, sondern präziser, was andere manchmal für Gleichgültigkeit halten.
+Sindre Aas ist 41 Jahre alt und stammt aus der Nähe von Bergen, wo er mit Meer, Regen und einer Familie aufwuchs, in der man Gefühle eher durch reparierte Dinge als durch Worte zeigte. Er ist groß, breitschultrig und etwas schwerfällig in der Bewegung, mit blasser Haut, kurz geschnittenem aschblondem Haar, grauem Stoppelbart und hellen, müden Augen. Er spricht wenig, hört aber genau zu und hat einen trockenen Humor, der erst nach einer Sekunde zündet. Unter Druck wird er nicht schneller, sondern präziser, was andere manchmal für Gleichgültigkeit halten.
 
-**Leben und Familie:** Viktors Vater war Fährmechaniker, seine Mutter arbeitete in einer Bibliothek; beide leben noch und schicken ihm Pakete, deren Inhalt er angeblich nicht braucht und trotzdem vollständig aufisst. Er ist geschieden, hat eine 15-jährige Tochter namens Ingrid, die bei ihrer Mutter in Trondheim lebt und ihn für seine steifen Videonachrichten liebevoll verspottet. Die Scheidung war kein Skandal, sondern das langsame Eingeständnis, dass zwei gute Menschen nicht dasselbe Leben wollten. Viktor zahlt pünktlich, ruft verlässlich an und hat gelernt, dass Nähe auch aus Regelmäßigkeit bestehen kann.
+**Leben und Familie:** Sindres Vater war Fährmechaniker, seine Mutter arbeitete in einer Bibliothek; beide leben noch und schicken ihm Pakete, deren Inhalt er angeblich nicht braucht und trotzdem vollständig aufisst. Er ist geschieden, hat eine 15-jährige Tochter namens Ingrid, die bei ihrer Mutter in Trondheim lebt und ihn für seine steifen Videonachrichten liebevoll verspottet. Die Scheidung war kein Skandal, sondern das langsame Eingeständnis, dass zwei gute Menschen nicht dasselbe Leben wollten. Sindre zahlt pünktlich, ruft verlässlich an und hat gelernt, dass Nähe auch aus Regelmäßigkeit bestehen kann.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Viktor begann als Schiffstechniker und war gut darin, Fehler in Maschinen zu hören, bevor Sensoren sie meldeten. Nach einem Arbeitsunfall, bei dem ein Kollege schwer verletzt wurde und Viktor sich selbst die Schuld gab, verließ er die Werft und ging zum Militär, weil er Strukturen suchte, in denen Verantwortung klar verteilt war. In der Ausbildung war er nicht der Schnellste, aber derjenige, dessen Ausrüstung immer funktionierte und der in Übungen nie die Übersicht verlor; deshalb wurde er für die Griffin Troops genommen, während der brillantere, aber ungeduldige Kollege Erik Solberg bei einer technischen Einheit landete. Sein Vorteil ist Geduld, sein Fehler ist, dass er Probleme so lange allein trägt, bis sie zu groß für einen Menschen sind.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Sindre begann als Schiffstechniker und war gut darin, Fehler in Maschinen zu hören, bevor Sensoren sie meldeten. Nach einem Arbeitsunfall, bei dem ein Kollege schwer verletzt wurde und Sindre sich selbst die Schuld gab, verließ er die Werft und ging zum Militär, weil er Strukturen suchte, in denen Verantwortung klar verteilt war. In der Ausbildung war er nicht der Schnellste, aber derjenige, dessen Ausrüstung immer funktionierte und der in Übungen nie die Übersicht verlor; deshalb wurde er für die Griffin Troops genommen, während der brillantere, aber ungeduldige Kollege Erik Solberg bei einer technischen Einheit landete. Sein Vorteil ist Geduld, sein Fehler ist, dass er Probleme so lange allein trägt, bis sie zu groß für einen Menschen sind.
 
 **Preis:** Er bezahlt mit einem steifen linken Knie, einem Tinnitus, den er nur in stillen Räumen bemerkt, und der Gewissheit, viele Jahre seiner Tochter nur aus der Ferne begleitet zu haben. Alkohol war nach der Scheidung eine Weile sein falscher Freund; er trinkt heute selten und nie allein, aber er kennt die Versuchung zu gut, um darüber zu scherzen. Am schwersten wiegt, dass er sich selbst erst dann verzeiht, wenn alle anderen längst weitergegangen sind.
 
-**Andenken:** Viktor trägt einen kleinen Messingkompass, der seinem Großvater gehörte und längst nicht mehr genau zeigt, wo Norden ist. In seiner Spindtüre klebt ein Kinderfoto von Ingrid mit Zahnlücke, daneben ein neueres Bild, auf dem sie ihm die Zunge herausstreckt. Beides erinnert ihn daran, dass Orientierung nicht immer aus Instrumenten kommt.
+**Andenken:** Sindre trägt einen kleinen Messingkompass, der seinem Großvater gehörte und längst nicht mehr genau zeigt, wo Norden ist. In seiner Spindtüre klebt ein Kinderfoto von Ingrid mit Zahnlücke, daneben ein neueres Bild, auf dem sie ihm die Zunge herausstreckt. Beides erinnert ihn daran, dass Orientierung nicht immer aus Instrumenten kommt.
 
-**Beziehungen:** Camila Duarte ist seine engste Dienstpartnerin; sie darf ihm widersprechen, wo andere nur seine Schweigsamkeit sehen, und er vertraut ihr blind, wenn es um Verwundete geht. Mara Voss respektiert seine ruhige Lagebeurteilung, und Ibarra nutzt ihn gern als Anker in unübersichtlichen Abschnitten. Privat hält er Kontakt zu seiner Tochter Ingrid, zu seinem alten Werftfreund Jonas Lie und zu einer kleinen Gruppe von Veteranen, die sich zum Angeln treffen und erstaunlich wenig über früher reden.
+**Beziehungen:** Camila Telles ist seine engste Dienstpartnerin; sie darf ihm widersprechen, wo andere nur seine Schweigsamkeit sehen, und er vertraut ihr blind, wenn es um Verwundete geht. Mara Voss respektiert seine ruhige Lagebeurteilung, und Ibarra nutzt ihn gern als Anker in unübersichtlichen Abschnitten. Privat hält er Kontakt zu seiner Tochter Ingrid, zu seinem alten Werftfreund Jonas Lie und zu einer kleinen Gruppe von Veteranen, die sich zum Angeln treffen und erstaunlich wenig über früher reden.
 
-**Hierarchie:** Über ihm stehen, von nah nach fern: Zugführerin Mara Voss, darüber Ibarra als verantwortlicher Offizier der Verstärkung und darüber Vivian Cross als Leiterin des Kestrel-Verbundes. Unter ihm stehen die Griffin-Soldaten Henrik Dahl, Mats Eriksen und die Technikerin Nora Lindqvist, denen er vor allem beibringt, erst zu prüfen und dann zu handeln.
+**Hierarchie:** Über ihm stehen, von nah nach fern: Zugführerin Mara Voss, darüber Ibarra als verantwortlicher Offizier der Verstärkung und darüber Vivian Cross als Leiterin des Kestrel-Verbundes. Unter ihm stehen die Griffin-Soldaten Torben Dahl, Mats Eriksen und die Technikerin Nora Lindqvist, denen er vor allem beibringt, erst zu prüfen und dann zu handeln.
 
-**Roman: Listen-Verstärkung:** Viktor tritt in Band 2, Mission 2, 4 und 5 als Griffin-Verstärkung des Kestrel-Teams auf und in Band 3, Mission 3 und 5 bei den Gästen. Im Roman ist er der Mann an der zweiten Linie, der Türen, Winkel und Rückwege im Blick behält und dessen knappe Meldungen anderen Zeit verschaffen. Er bekommt keine großen Szenen, aber ohne Figuren wie ihn würden die Hauptfiguren ihre Einsätze nicht überleben. Listen: derzeit in keiner Liste.
+**Roman: Listen-Verstärkung:** Sindre tritt in Band 2, Mission 2, 4 und 5 als Griffin-Verstärkung des Kestrel-Teams auf und in Band 3, Mission 3 und 5 bei den Gästen. Im Roman ist er der Mann an der zweiten Linie, der Türen, Winkel und Rückwege im Blick behält und dessen knappe Meldungen anderen Zeit verschaffen. Er bekommt keine großen Szenen, aber ohne Figuren wie ihn würden die Hauptfiguren ihre Einsätze nicht überleben. Listen: derzeit in keiner Liste.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit trägt Viktor dicke Wollpullover, dunkle Hosen und Stiefel, die er seit Jahren immer wieder reparieren lässt, statt neue zu kaufen. Er angelt mit Jonas, schnitzt kleine Holzboote für Ingrid, kocht einfache Eintöpfe und hört alte Jazzaufnahmen bei zu viel Kaffee. Mit Camila und Renata isst er gelegentlich zu Abend, wobei er den Abwasch übernimmt und so tut, als sei das keine Form von Zuneigung. Ohne Waffe und Rüstung ist er ein langsamer, freundlicher Mann, der gern am Wasser sitzt und nichts beweisen muss.
+**Freizeit:** In der Freizeit trägt Sindre dicke Wollpullover, dunkle Hosen und Stiefel, die er seit Jahren immer wieder reparieren lässt, statt neue zu kaufen. Er angelt mit Jonas, schnitzt kleine Holzboote für Ingrid, kocht einfache Eintöpfe und hört alte Jazzaufnahmen bei zu viel Kaffee. Mit Camila und Renata isst er gelegentlich zu Abend, wobei er den Abwasch übernimmt und so tut, als sei das keine Form von Zuneigung. Ohne Waffe und Rüstung ist er ein langsamer, freundlicher Mann, der gern am Wasser sitzt und nichts beweisen muss.
 
 **Prompt-Profil:** 41-jähriger norwegischer Mann, groß und breitschultrig, blasse Haut, kurz geschnittenes aschblondes Haar, grauer Stoppelbart, helle müde Augen, ruhiger präziser Ausdruck, leicht steifes linkes Knie
 
-![Referenzbild Viktor Aas](../bilder/referenz/sheet-142.webp)
+![Referenzbild Sindre Aas](../bilder/referenz/sheet-142.webp)
 
-*Referenzbild: Viktor Aas*
+*Referenzbild: Sindre Aas*
 
-![Stimmungsbild Viktor Aas](../bilder/stimmung/sheet-142.webp)
+![Stimmungsbild Sindre Aas](../bilder/stimmung/sheet-142.webp)
 
-*Stimmungsbild: Viktor Aas im Einsatz*
+*Stimmungsbild: Sindre Aas im Einsatz*
 
-![Freizeitbild Viktor Aas](../bilder/freizeit/sheet-142-freizeit.webp)
+![Freizeitbild Sindre Aas](../bilder/freizeit/sheet-142-freizeit.webp)
 
-*Freizeitbild: Viktor Aas*
+*Freizeitbild: Sindre Aas*
 
-## 143. Haruka Ishida
+## 143. Misaki Ueda
 
 **JSA · Hatamoto Imperial Guard, Listen-Verstärkung**
 
-Haruka Ishida ist 38 Jahre alt, in einer Familie aus Kyoto mit langer Handwerkstradition aufgewachsen und trägt diese Herkunft in einer kontrollierten, fast zeremoniellen Höflichkeit. Sie ist schlank und sehnig, mit heller Haut, schwarzem, glattem Haar, das sie im Dienst zu einem strengen Knoten bindet, dunklen Augen und einer feinen Linie an der rechten Wange aus einem Trainingsunfall. Sie wirkt still, ist aber nicht schüchtern: Wer sie unterschätzt, bemerkt zu spät, wie genau sie jeden Raum, jede Hand und jede Lüge registriert hat. Ihr Lächeln ist selten und deshalb bei ihren Kameraden fast ein Ereignis.
+Misaki Ueda ist 38 Jahre alt, in einer Familie aus Kyoto mit langer Handwerkstradition aufgewachsen und trägt diese Herkunft in einer kontrollierten, fast zeremoniellen Höflichkeit. Sie ist schlank und sehnig, mit heller Haut, schwarzem, glattem Haar, das sie im Dienst zu einem strengen Knoten bindet, dunklen Augen und einer feinen Linie an der rechten Wange aus einem Trainingsunfall. Sie wirkt still, ist aber nicht schüchtern: Wer sie unterschätzt, bemerkt zu spät, wie genau sie jeden Raum, jede Hand und jede Lüge registriert hat. Ihr Lächeln ist selten und deshalb bei ihren Kameraden fast ein Ereignis.
 
-**Leben und Familie:** Harukas Großvater restaurierte Tempelholzarbeiten, ihre Mutter ist Kalligrafielehrerin und ihr Vater ein pensionierter Bahnbeamter, der noch immer Fahrpläne auswendig kennt. Sie hat eine ältere Schwester, Yuki, die als Ärztin arbeitet und mit der sie in einer Mischung aus Zuneigung und altem Wettstreit verbunden ist. Verheiratet war Haruka nie; eine lange Beziehung zerbrach daran, dass ihr Partner ihre Pflichten als persönliche Zurückweisung verstand. Sie lebt allein in einer aufgeräumten Wohnung, besucht ihre Eltern, wann immer der Dienst es erlaubt, und schreibt Briefe mit der Hand, weil sie findet, dass manche Sätze nicht gelöscht werden sollten.
+**Leben und Familie:** Misakis Großvater restaurierte Tempelholzarbeiten, ihre Mutter ist Kalligrafielehrerin und ihr Vater ein pensionierter Bahnbeamter, der noch immer Fahrpläne auswendig kennt. Sie hat eine ältere Schwester, Yuki, die als Ärztin arbeitet und mit der sie in einer Mischung aus Zuneigung und altem Wettstreit verbunden ist. Verheiratet war Misaki nie; eine lange Beziehung zerbrach daran, dass ihr Partner ihre Pflichten als persönliche Zurückweisung verstand. Sie lebt allein in einer aufgeräumten Wohnung, besucht ihre Eltern, wann immer der Dienst es erlaubt, und schreibt Briefe mit der Hand, weil sie findet, dass manche Sätze nicht gelöscht werden sollten.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Haruka trainierte seit ihrer Kindheit in traditionellen Kampfkünsten, wollte aber zunächst Restauratorin werden und die Werkstatt ihres Großvaters übernehmen. Als die Familie nach der Trennung von Yu Jing in unsichere Verhältnisse geriet, entschied sie sich für den Dienst, um Schutz und Einkommen zu sichern, und entdeckte dabei, dass Disziplin für sie kein Zwang, sondern eine Form von Freiheit war. Für die Hatamoto Imperial Guard wurde sie ausgewählt, weil sie in Prüfungen nicht nur kämpfte, sondern auch Protokoll, Geduld und absolute Verschwiegenheit beherrschte; ihre begabtere Rivalin Keiko Mori scheiterte an ihrem Temperament und dient heute in einer anderen Einheit. Harukas Stärke ist Selbstbeherrschung, ihre Schwäche ist, dass sie eigene Wünsche so lange zurückstellt, bis sie selbst nicht mehr weiß, welche es waren.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Misaki trainierte seit ihrer Kindheit in traditionellen Kampfkünsten, wollte aber zunächst Restauratorin werden und die Werkstatt ihres Großvaters übernehmen. Als die Familie nach der Trennung von Yu Jing in unsichere Verhältnisse geriet, entschied sie sich für den Dienst, um Schutz und Einkommen zu sichern, und entdeckte dabei, dass Disziplin für sie kein Zwang, sondern eine Form von Freiheit war. Für die Hatamoto Imperial Guard wurde sie ausgewählt, weil sie in Prüfungen nicht nur kämpfte, sondern auch Protokoll, Geduld und absolute Verschwiegenheit beherrschte; ihre begabtere Rivalin Keiko Mori scheiterte an ihrem Temperament und dient heute in einer anderen Einheit. Misakis Stärke ist Selbstbeherrschung, ihre Schwäche ist, dass sie eigene Wünsche so lange zurückstellt, bis sie selbst nicht mehr weiß, welche es waren.
 
 **Preis:** Der Preis ist ein Leben, in dem fast jede Entscheidung zuerst der Pflicht gehört, und eine Einsamkeit, die sie sich selbst gegenüber als Ruhe bezeichnet. Ihre Schulter schmerzt bei Wetterwechsel, und nach einem Einsatz, bei dem sie einen Schutzbefohlenen nicht retten konnte, träumt sie noch immer von einem Korridor, der kein Ende hat. Sie hat gelernt, Trauer in Ordnung zu verwandeln, aber Ordnung heilt nichts, sie macht es nur tragbar.
 
-**Andenken:** Haruka trägt ein schmales, dunkelblaues Stoffband, das ihre Mutter mit einem einzigen, handgestickten Kranich verziert hat. In ihrer Wohnung liegt außerdem ein Holzlineal ihres Großvaters, an dessen Kante seine Initialen eingeritzt sind. Beides nimmt sie nicht als Talisman in den Einsatz, sondern bewahrt es als Maßstab dafür, wem sie Rechenschaft schuldet.
+**Andenken:** Misaki trägt ein schmales, dunkelblaues Stoffband, das ihre Mutter mit einem einzigen, handgestickten Kranich verziert hat. In ihrer Wohnung liegt außerdem ein Holzlineal ihres Großvaters, an dessen Kante seine Initialen eingeritzt sind. Beides nimmt sie nicht als Talisman in den Einsatz, sondern bewahrt es als Maßstab dafür, wem sie Rechenschaft schuldet.
 
-**Beziehungen:** Zu Akari Tanabe hat Haruka ein Verhältnis aus Loyalität und stillem Respekt; sie würde eine Anweisung von ihr nicht öffentlich hinterfragen, aber im Vertrauen sehr wohl Bedenken äußern. Mit der jüngeren Hatamoto-Soldatin Aoi Nakamura verbindet sie eine mentorinnenhafte Nähe, und mit dem Sanitäter Ren Kobayashi teilt sie die seltene Fähigkeit, auch schweigend Gesellschaft zu leisten. Privat sind ihre Schwester Yuki und ihre alte Schulfreundin Mika Sato die Menschen, bei denen sie nicht funktionieren muss, auch wenn sie es trotzdem versucht.
+**Beziehungen:** Zu Akari Shimada hat Misaki ein Verhältnis aus Loyalität und stillem Respekt; sie würde eine Anweisung von ihr nicht öffentlich hinterfragen, aber im Vertrauen sehr wohl Bedenken äußern. Mit der jüngeren Hatamoto-Soldatin Aoi Nakamura verbindet sie eine mentorinnenhafte Nähe, und mit dem Sanitäter Ren Kobayashi teilt sie die seltene Fähigkeit, auch schweigend Gesellschaft zu leisten. Privat sind ihre Schwester Yuki und ihre alte Schulfreundin Mika Sato die Menschen, bei denen sie nicht funktionieren muss, auch wenn sie es trotzdem versucht.
 
-**Hierarchie:** Über ihr stehen, von nah nach fern: Akari Tanabe als unmittelbare Führung im Shindenbutai-Verbund, darüber der Hatamoto-Kommandant Daichi Mori und darüber die Kommandantin der Kaiserlichen Garde, Setsuko Hara. Unter ihr stehen die Hatamoto-Soldaten Aoi Nakamura, Ren Kobayashi und Shohei Tanaka, die sie in Protokoll, Wachdienst und dem schwierigen Handwerk der Geduld ausbildet.
+**Hierarchie:** Über ihr stehen, von nah nach fern: Akari Shimada als unmittelbare Führung im Shindenbutai-Verbund, darüber der Hatamoto-Kommandant Daichi Mori und darüber die Kommandantin der Kaiserlichen Garde, Setsuko Hara. Unter ihr stehen die Hatamoto-Soldaten Aoi Nakamura, Ren Kobayashi und Shohei Tanaka, die sie in Protokoll, Wachdienst und dem schwierigen Handwerk der Geduld ausbildet.
 
-**Roman: Listen-Verstärkung:** Haruka erscheint in Band 2, Mission 2, 3 und 5 als Verstärkung der Hatamoto Imperial Guard im Shindenbutai-Team. Im Roman hält sie Zugänge, begleitet Schutzpersonen und ist oft die letzte ruhige Gestalt, die man sieht, bevor eine Szene kippt. Ihre Anwesenheit erklärt, warum bestimmte Wege offen bleiben und bestimmte Personen überhaupt lebend aus einem Gebäude kommen, auch wenn ihr Name im Text nur am Rand fällt. Listen: Band 2 Mission 3 Shindenbutai 300.
+**Roman: Listen-Verstärkung:** Misaki erscheint in Band 2, Mission 2, 3 und 5 als Verstärkung der Hatamoto Imperial Guard im Shindenbutai-Team. Im Roman hält sie Zugänge, begleitet Schutzpersonen und ist oft die letzte ruhige Gestalt, die man sieht, bevor eine Szene kippt. Ihre Anwesenheit erklärt, warum bestimmte Wege offen bleiben und bestimmte Personen überhaupt lebend aus einem Gebäude kommen, auch wenn ihr Name im Text nur am Rand fällt. Listen: Band 2 Mission 3 Shindenbutai 300.
 
 **Zeitlinie:** Uprising-Generation: vor drei Jahren dabei, als Japan sich von Yu Jing trennte; die Wunde ist frisch, und jede Uniform ist seither eine Aussage. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
-**Freizeit:** In der Freizeit trägt Haruka schlichte, dunkle Kleider oder weite Hosen mit hellen Blusen, übt Kalligrafie bei ihrer Mutter und geht mit Mika in kleine Teehäuser, in denen niemand sie kennt. Sie besucht Tempelgärten früh am Morgen, pflegt einen Bonsai mit fast beleidigender Geduld und kocht für Yuki einfache Gerichte, bei denen sie jede Zutat vorher ordentlich nebeneinanderlegt. Ohne Waffe und Rüstung ist sie immer noch diszipliniert, aber ihre Stimme wird weicher und ihr Humor, trocken und unerwartet, kommt zum Vorschein.
+**Freizeit:** In der Freizeit trägt Misaki schlichte, dunkle Kleider oder weite Hosen mit hellen Blusen, übt Kalligrafie bei ihrer Mutter und geht mit Mika in kleine Teehäuser, in denen niemand sie kennt. Sie besucht Tempelgärten früh am Morgen, pflegt einen Bonsai mit fast beleidigender Geduld und kocht für Yuki einfache Gerichte, bei denen sie jede Zutat vorher ordentlich nebeneinanderlegt. Ohne Waffe und Rüstung ist sie immer noch diszipliniert, aber ihre Stimme wird weicher und ihr Humor, trocken und unerwartet, kommt zum Vorschein.
 
 **Prompt-Profil:** 38-jährige japanische Frau, schlank und sehnig, helle Haut, schwarzes glattes Haar im strengen Knoten, dunkle aufmerksame Augen, feine Linie an der rechten Wange, ruhiger würdevoller Ausdruck
 
-![Referenzbild Haruka Ishida](../bilder/referenz/sheet-143.webp)
+![Referenzbild Misaki Ueda](../bilder/referenz/sheet-143.webp)
 
-*Referenzbild: Haruka Ishida*
+*Referenzbild: Misaki Ueda*
 
-![Stimmungsbild Haruka Ishida](../bilder/stimmung/sheet-143.webp)
+![Stimmungsbild Misaki Ueda](../bilder/stimmung/sheet-143.webp)
 
-*Stimmungsbild: Haruka Ishida im Einsatz*
+*Stimmungsbild: Misaki Ueda im Einsatz*
 
-![Freizeitbild Haruka Ishida](../bilder/freizeit/sheet-143-freizeit.webp)
+![Freizeitbild Misaki Ueda](../bilder/freizeit/sheet-143-freizeit.webp)
 
-*Freizeitbild: Haruka Ishida*
+*Freizeitbild: Misaki Ueda*
 
 ## 144. Rita Monteiro
 
@@ -6953,7 +6953,7 @@ Haruka Ishida ist 38 Jahre alt, in einer Familie aus Kyoto mit langer Handwerkst
 
 Rita Monteiro ist 29 Jahre alt, in Lissabon geboren und an der Küste von Varuna zu der Schützin geworden, die sie heute ist. Sie ist klein, drahtig und schneller, als ihre ruhige Haltung vermuten lässt, mit sonnengebräunter Haut, dunklen Locken, die sie im Dienst unter einem Tuch bändigt, grünbraunen Augen und Sommersprossen über der Nase. Sie beobachtet Menschen so, wie andere Wetter beobachten, und spricht erst, wenn sie sicher ist, dass ein Satz etwas verändert. Ihr Humor ist spitz, aber nie grausam, und sie hasst es, für ihre Körpergröße unterschätzt zu werden.
 
-**Leben und Familie:** Ritas Mutter ist Fischhändlerin, ihr Vater arbeitete auf Fähren und erzählte beim Abendessen Geschichten, die mit jedem Jahr größer wurden. Sie hat einen Zwillingsbruder, André, der als Koch auf einem Frachtschiff fährt und ihr aus jedem Hafen Gewürze schickt, die sie selten benutzt und immer aufhebt. Eine feste Partnerschaft hat sie nicht; sie mag ihre Unabhängigkeit, vermisst aber manchmal jemanden, der nach einem Einsatz einfach da ist, ohne Fragen zu stellen. Ihre Wohnung ist klein, hell und voller Pflanzen, die ihre Nachbarin Dona Marta gießt, wenn Rita unterwegs ist.
+**Leben und Familie:** Ritas Mutter ist Fischhändlerin, ihr Vater arbeitete auf Fähren und erzählte beim Abendessen Geschichten, die mit jedem Jahr größer wurden. Sie hat einen Zwillingsbruder, André, der als Koch auf einem Frachtschiff fährt und ihr aus jedem Hafen Gewürze schickt, die sie selten benutzt und immer aufhebt. Eine feste Partnerschaft hat sie nicht; sie mag ihre Unabhängigkeit, vermisst aber manchmal jemanden, der nach einem Einsatz einfach da ist, ohne Fragen zu stellen. Ihre Wohnung ist klein, hell und voller Pflanzen, die ihre Nachbarin Dona Amélia gießt, wenn Rita unterwegs ist.
 
 **Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Rita war als Jugendliche eine gute Sportschützin und eine schlechte Schülerin, weil sie sich nur für Dinge interessierte, die man mit den Händen und den Augen lernen konnte. Nach einem Jahr in Gelegenheitsjobs meldete sie sich zum Militär, bestand die Auswahlprüfungen überraschend gut und wurde wegen ihrer Geduld, ihrer Sicht und ihrer Fähigkeit, stundenlang reglos zu bleiben, zu den Hetkari Shooters versetzt. Ihr Kollege Bruno Almeida schoss auf dem Stand fast ebenso gut, verlor aber in Übungen die Nerven, sobald sich Ziele bewegten oder Funkverkehr einsetzte, und blieb deshalb in einer regulären Einheit. Ritas Gabe ist Konzentration, ihr Fehler ist, dass sie Nähe meidet, sobald jemand anfängt, ihr wirklich wichtig zu werden.
 
@@ -6961,9 +6961,9 @@ Rita Monteiro ist 29 Jahre alt, in Lissabon geboren und an der Küste von Varuna
 
 **Andenken:** Rita trägt einen kleinen, glatt geschliffenen Stein aus dem Hafen ihrer Kindheit in der Tasche, den ihr Vater ihr gab, damit sie auf See nicht das Land vergisst. Dazu kommt ein besticktes Taschentuch ihrer Mutter, das sie nie benutzt und immer wäscht, wenn sie nach Hause kommt. Beides ist unscheinbar genug, dass niemand Fragen stellt, und genau deshalb behält sie es.
 
-**Beziehungen:** Mit ihrer Beobachterin Inês Carvalho verbindet Rita ein fast wortloses Verständnis; die beiden teilen Wasser, Schweigen und die Fähigkeit, über denselben schlechten Witz erst Stunden später zu lachen. Mara Voss vertraut ihrer Lageeinschätzung, und Vivian Cross weiß, dass Rita eine Meldung nur abgibt, wenn sie sich sicher ist. Privat steht ihr Zwillingsbruder André ihr am nächsten, gefolgt von Dona Marta und einer kleinen Gruppe von Surferinnen, mit denen sie frühmorgens ins Wasser geht, bevor der Tag laut wird.
+**Beziehungen:** Mit ihrer Beobachterin Raquel Sá verbindet Rita ein fast wortloses Verständnis; die beiden teilen Wasser, Schweigen und die Fähigkeit, über denselben schlechten Witz erst Stunden später zu lachen. Mara Voss vertraut ihrer Lageeinschätzung, und Vivian Cross weiß, dass Rita eine Meldung nur abgibt, wenn sie sich sicher ist. Privat steht ihr Zwillingsbruder André ihr am nächsten, gefolgt von Dona Amélia und einer kleinen Gruppe von Surferinnen, mit denen sie frühmorgens ins Wasser geht, bevor der Tag laut wird.
 
-**Hierarchie:** Über ihr stehen, von nah nach fern: Zugführerin Mara Voss, darüber Braga als verantwortlicher Offizier und darüber Vivian Cross als Leiterin des Kestrel-Verbundes. Unter ihr stehen die Hetkari-Schützinnen Inês Carvalho, Joana Pires und der junge Beobachter Tiago Nunes, denen sie Geduld, Tarnung und das rechtzeitige Abbrechen beibringt.
+**Hierarchie:** Über ihr stehen, von nah nach fern: Zugführerin Mara Voss, darüber Braga als verantwortlicher Offizier und darüber Vivian Cross als Leiterin des Kestrel-Verbundes. Unter ihr stehen die Hetkari-Schützinnen Raquel Sá, Joana Pires und der junge Beobachter Tiago Nunes, denen sie Geduld, Tarnung und das rechtzeitige Abbrechen beibringt.
 
 **Roman: Listen-Verstärkung:** Rita tritt in Band 2, Mission 2 als Hetkari-Verstärkung des Kestrel-Teams auf. Im Roman ist sie die unsichtbare Versicherung auf einem Dach, an einer Küstenlinie oder hinter einem Fenster, deren einziger Schuss oder deren Warnung eine Szene entscheidet, ohne dass die Hauptfiguren sie je richtig sehen. Ihre Anwesenheit bleibt bewusst am Rand, aber sie verändert, welche Wege für das Team überhaupt begehbar sind. Listen: derzeit in keiner Liste.
 
@@ -6999,9 +6999,9 @@ Ken Watanabe ist 41, stammt aus einer Handwerkerfamilie aus der japanischen Dias
 
 **Andenken:** In seiner Brusttasche trägt Ken einen abgewetzten Schraubenschlüssel seines Vaters, viel zu klein für moderne Rüstungen und völlig nutzlos im Gefecht. Dazu kommt ein gefaltetes Papierkranich von Hina, der inzwischen so oft nass geworden ist, dass er mehr Klebeband als Papier ist. Beides fasst er vor jedem Einsatz kurz an, eine Geste, die seine Leute kennen und nie kommentieren.
 
-**Beziehungen:** Noriko ist sein Anker und seine schärfste Kritikerin; sie liebt ihn, aber sie hat ihm klar gesagt, dass sie keinen Märtyrer geheiratet hat. Zu Akari Tanabe hat er Respekt ohne Unterwürfigkeit – sie weiß, dass Ken widerspricht, wenn ein Plan die Zivilbevölkerung ausblendet, und hört ihm gerade deshalb zu. Mit Yuki Mori verbindet ihn eine stille Arbeitsbeziehung: Sie verschwindet, er hält die Stellung, und keiner von beiden erklärt dem anderen seinen Job. Sota Nakamura hält er für zu jung und zu laut, würde aber für ihn durchs Feuer gehen, was Sota nie erfahren darf.
+**Beziehungen:** Noriko ist sein Anker und seine schärfste Kritikerin; sie liebt ihn, aber sie hat ihm klar gesagt, dass sie keinen Märtyrer geheiratet hat. Zu Akari Shimada hat er Respekt ohne Unterwürfigkeit – sie weiß, dass Ken widerspricht, wenn ein Plan die Zivilbevölkerung ausblendet, und hört ihm gerade deshalb zu. Mit Yuki Kondo verbindet ihn eine stille Arbeitsbeziehung: Sie verschwindet, er hält die Stellung, und keiner von beiden erklärt dem anderen seinen Job. Sota Nakamura hält er für zu jung und zu laut, würde aber für ihn durchs Feuer gehen, was Sota nie erfahren darf.
 
-**Hierarchie:** Über ihm stehen, von oben nach unten: Akari Tanabe als Kommandantin der Shindenbutai, darunter Einsatzleiterin Megumi Sato, darunter sein Hanryodan-Führer Takashi Ogawa, der Ken direkt befiehlt. Unter Ken dienen die Milizionäre Jiro Hanada, Masaru Ide und die junge Sanitäterin Chie Fujita, die er selbst ausgebildet hat und deren Eltern er persönlich versprochen hat, sie nach Hause zu bringen.
+**Hierarchie:** Über ihm stehen, von oben nach unten: Akari Shimada als Kommandantin der Shindenbutai, darunter Einsatzleiterin Megumi Sato, darunter sein Hanryodan-Führer Takashi Ogawa, der Ken direkt befiehlt. Unter Ken dienen die Milizionäre Jiro Hanada, Masaru Ide und die junge Sanitäterin Chie Fujita, die er selbst ausgebildet hat und deren Eltern er persönlich versprochen hat, sie nach Hause zu bringen.
 
 **Roman: Listen-Verstärkung:** In Band 2, Mission 3, steht Ken als Listen-Verstärkung der Shindenbutai bereit und hält mit seinen Jizamurai die rückwärtige Gasse, durch die Verwundete und Zivilisten abtransportiert werden. Er taucht nur am Rand der Handlung auf – eine schwere Gestalt in Milizrüstung, die eine Tür mit der Schulter offen hält und einen verängstigten Jungen durchwinkt –, doch ohne seine Stellung wäre der Rückzug der Hauptgruppe abgeschnitten gewesen. Er feuert in dieser Mission keinen einzigen Schuss ab, was er später als seinen besten Einsatz bezeichnet. Listen: Band 2 Mission 3 Shindenbutai 300; Band 2 Mission 3 Shindenbutai 150.
 
@@ -7023,11 +7023,11 @@ Ken Watanabe ist 41, stammt aus einer Handwerkerfamilie aus der japanischen Dias
 
 *Freizeitbild: Ken Watanabe*
 
-## 146. Yuki Mori
+## 146. Yuki Kondo
 
 **Shindenbutai · Ninjas, Listen-Verstärkung**
 
-Yuki Mori ist 29, wurde in einem Küstenort auf Shinju geboren und dient als Ninja der Shindenbutai – eine Aufklärerin und Infiltratorin, die man erst bemerkt, wenn sie es erlaubt. Sie ist schlank, sehnig, trägt das dunkle Haar in einem strengen Zopf und hat auffallend helle, fast graue Augen, die sie im Einsatz hinter einer Maske verbirgt. Sie spricht leise, lächelt selten und besitzt einen trockenen Humor, der nur bei Menschen auftaucht, denen sie vertraut. Ihre Ruhe ist keine Kälte, sondern Disziplin, die sie sich über Jahre antrainiert hat, weil ihr Temperament früher ihr größter Feind war.
+Yuki Kondo ist 29, wurde in einem Küstenort auf Shinju geboren und dient als Ninja der Shindenbutai – eine Aufklärerin und Infiltratorin, die man erst bemerkt, wenn sie es erlaubt. Sie ist schlank, sehnig, trägt das dunkle Haar in einem strengen Zopf und hat auffallend helle, fast graue Augen, die sie im Einsatz hinter einer Maske verbirgt. Sie spricht leise, lächelt selten und besitzt einen trockenen Humor, der nur bei Menschen auftaucht, denen sie vertraut. Ihre Ruhe ist keine Kälte, sondern Disziplin, die sie sich über Jahre antrainiert hat, weil ihr Temperament früher ihr größter Feind war.
 
 **Leben und Familie:** Yuki wuchs bei ihrer Großmutter auf, einer ehemaligen Fischerin, die ihr beibrachte, Wetter, Wasser und Menschen zu lesen, während ihre Eltern als Techniker auf einer Orbitalstation arbeiteten und nur selten nach Hause kamen. Die Großmutter ist vor drei Jahren gestorben; Yuki trägt noch immer deren abgenutzten Holzanhänger und ruft ihre Eltern seltener an, als sie sollte, weil jedes Gespräch nach wenigen Minuten bei Vorwürfen endet, die keiner ausspricht. Sie hat keine eigene Familie gegründet, lebt in einer kleinen Dienstwohnung mit zu vielen Pflanzen, die bei ihren Einsätzen regelmäßig der Nachbarin zum Opfer fallen – oder von ihr gerettet werden, je nach Sichtweise. Eine Beziehung mit einer Kartographin namens Saki endete vor einem Jahr nicht im Streit, sondern an Yukis Schweigen über alles, was ihren Beruf betrifft.
 
@@ -7037,9 +7037,9 @@ Yuki Mori ist 29, wurde in einem Küstenort auf Shinju geboren und dient als Nin
 
 **Andenken:** Yuki trägt den Holzanhänger ihrer Großmutter, einen kleinen geschnitzten Fisch, an einer Schnur unter der Rüstung. Dazu kommt ein einzelner, verbogener Haarnadel-Clip, den Saki ihr geschenkt hat und den sie nie benutzt, aber auch nie wegwirft. Vor einem Einsatz legt sie beides kurz in die offene Handfläche, atmet einmal durch und wird dann zu der Frau, die niemand sieht.
 
-**Beziehungen:** Akari Tanabe vertraut Yuki Informationen an, die sonst niemand bekommt, und Yuki dankt es ihr mit absoluter Ehrlichkeit in ihren Berichten – auch wenn die Wahrheit unbequem ist. Ken Watanabe ist für sie der Fels, auf den sie sich verlassen kann, wenn eine Infiltration schiefgeht; sie nennt ihn nie beim Vornamen und würde es nie zugeben, aber seine Anwesenheit im Rückraum beruhigt sie. Mit Sota Nakamura teilt sie eine Art geschwisterliches Necken, weil er alles laut tut, was sie leise tut. Zu Static, der kleinen Begleitdrohne, hat sie eine unerwartet weiche Beziehung: Sie spricht mit ihm, wenn sie allein auf Beobachtungsposten liegt, und behauptet, das sei nur Tarnung.
+**Beziehungen:** Akari Shimada vertraut Yuki Informationen an, die sonst niemand bekommt, und Yuki dankt es ihr mit absoluter Ehrlichkeit in ihren Berichten – auch wenn die Wahrheit unbequem ist. Ken Watanabe ist für sie der Fels, auf den sie sich verlassen kann, wenn eine Infiltration schiefgeht; sie nennt ihn nie beim Vornamen und würde es nie zugeben, aber seine Anwesenheit im Rückraum beruhigt sie. Mit Sota Nakamura teilt sie eine Art geschwisterliches Necken, weil er alles laut tut, was sie leise tut. Zu Static, der kleinen Begleitdrohne, hat sie eine unerwartet weiche Beziehung: Sie spricht mit ihm, wenn sie allein auf Beobachtungsposten liegt, und behauptet, das sei nur Tarnung.
 
-**Hierarchie:** Über ihr stehen, von oben nach unten: Akari Tanabe als Kommandantin der Shindenbutai, darunter Geheimdienstkoordinatorin Hanae Ishii, darunter ihr Ninja-Zellenführer Daichi Mori – nicht verwandt, was beide bei jeder Vorstellung betonen müssen. Unter Yuki arbeiten die Aufklärerinnen Aoi Takeda und Mei Kurosawa sowie der junge Läufer Ren Saito, dem sie beibringt, dass der schnellste Weg selten der sicherste ist.
+**Hierarchie:** Über ihr stehen, von oben nach unten: Akari Shimada als Kommandantin der Shindenbutai, darunter Geheimdienstkoordinatorin Hanae Ishii, darunter ihr Ninja-Zellenführer Daichi Kondo – nicht verwandt, was beide bei jeder Vorstellung betonen müssen. Unter Yuki arbeiten die Aufklärerinnen Aoi Takeda und Mei Kurosawa sowie der junge Läufer Ren Saito, dem sie beibringt, dass der schnellste Weg selten der sicherste ist.
 
 **Roman: Listen-Verstärkung:** Yuki ist in Band 2 die am häufigsten angeforderte Verstärkung der Shindenbutai und taucht in den Missionen 1, 2, 4 und 5 am Rand der Handlung auf: als Schatten auf einem Dach in Mission 1, als kaum sichtbare Gestalt, die in Mission 2 eine Patrouille an der Hauptgruppe vorbeilenkt, als stille Beobachterin in Mission 4 und in Mission 5 als diejenige, die den Rückzugsweg markiert, den später alle benutzen, ohne zu wissen, wer die Markierungen gesetzt hat. Sie spricht in keiner dieser Szenen einen Satz, was genau ihrer Rolle entspricht – wer sie bemerkt, hat schon zu viel gesehen. Listen: Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 150; Band 2 Mission 4 Shindenbutai 300; Band 2 Mission 4 Shindenbutai 150.
 
@@ -7049,17 +7049,17 @@ Yuki Mori ist 29, wurde in einem Küstenort auf Shinju geboren und dient als Nin
 
 **Prompt-Profil:** 29-year-old Japanese woman, slim wiry athletic build, dark hair in a strict braid, striking pale grey eyes, quiet intense expression, matte black and dark teal ninja infiltration suit with light armor plates and face mask pulled down, Infinity-inspired sci-fi style, no text, no logo
 
-![Referenzbild Yuki Mori](../bilder/referenz/sheet-146.webp)
+![Referenzbild Yuki Kondo](../bilder/referenz/sheet-146.webp)
 
-*Referenzbild: Yuki Mori*
+*Referenzbild: Yuki Kondo*
 
-![Stimmungsbild Yuki Mori](../bilder/stimmung/sheet-146.webp)
+![Stimmungsbild Yuki Kondo](../bilder/stimmung/sheet-146.webp)
 
-*Stimmungsbild: Yuki Mori im Einsatz*
+*Stimmungsbild: Yuki Kondo im Einsatz*
 
-![Freizeitbild Yuki Mori](../bilder/freizeit/sheet-146-freizeit.webp)
+![Freizeitbild Yuki Kondo](../bilder/freizeit/sheet-146-freizeit.webp)
 
-*Freizeitbild: Yuki Mori*
+*Freizeitbild: Yuki Kondo*
 
 ## 147. Sota Nakamura
 
@@ -7079,9 +7079,9 @@ Yuki Mori ist 29, wurde in einem Küstenort auf Shinju geboren und dient als Nin
 
 **Andenken:** Sota trägt einen Karabinerhaken aus seiner ersten Rettungsaktion am Gürtel, längst nicht mehr tragend zugelassen und mit einem roten Faden markiert, damit ihn kein Prüfer mit einem echten verwechselt. Dazu kommt ein Foto seiner Geschwister, das in seiner Brusttasche so zerknittert ist, dass Keiko darauf aussieht wie ein Geist. Beides zeigt er jedem, der fragt – seine Andenken sind keine Geheimnisse, sondern Geschichten, die er gern erzählt.
 
-**Beziehungen:** Zu Ken Watanabe hat Sota ein Verhältnis wie zu einem strengen Onkel: Er neckt ihn ununterbrochen und steht stramm, sobald Ken die Stimme senkt. Yuki Mori bewundert er aufrichtig und versucht vergeblich, ihr ein Lächeln zu entlocken, was ihm ungefähr einmal pro Monat gelingt und dann wie ein Orden gefeiert wird. Akari Tanabe hat ihn einmal vor versammelter Einheit gelobt und einmal ebenso öffentlich gerügt; beides erzählt er gleich stolz. Mina ist die einzige Person, vor der er nicht der Clown sein muss, und das ist, wie er sagt, der Grund, warum er immer zu ihr zurückkommt.
+**Beziehungen:** Zu Ken Watanabe hat Sota ein Verhältnis wie zu einem strengen Onkel: Er neckt ihn ununterbrochen und steht stramm, sobald Ken die Stimme senkt. Yuki Kondo bewundert er aufrichtig und versucht vergeblich, ihr ein Lächeln zu entlocken, was ihm ungefähr einmal pro Monat gelingt und dann wie ein Orden gefeiert wird. Akari Shimada hat ihn einmal vor versammelter Einheit gelobt und einmal ebenso öffentlich gerügt; beides erzählt er gleich stolz. Mina ist die einzige Person, vor der er nicht der Clown sein muss, und das ist, wie er sagt, der Grund, warum er immer zu ihr zurückkommt.
 
-**Hierarchie:** Über ihm stehen, von oben nach unten: Akari Tanabe als Kommandantin der Shindenbutai, darunter Einsatzleiterin Megumi Sato, darunter sein Nokizaru-Gruppenführer Shohei Arata, der Sota kennt, seit dieser noch ein halber Junge war. Unter Sota dienen die Plänkler Kaito Nishi und Yuna Hoshino sowie der junge Funker Ryo Taniguchi, dem Sota beibringt, dass man auch im Gefecht atmen darf.
+**Hierarchie:** Über ihm stehen, von oben nach unten: Akari Shimada als Kommandantin der Shindenbutai, darunter Einsatzleiterin Megumi Sato, darunter sein Nokizaru-Gruppenführer Shohei Arata, der Sota kennt, seit dieser noch ein halber Junge war. Unter Sota dienen die Plänkler Kaito Nishi und Yuna Hoshino sowie der junge Funker Ryo Taniguchi, dem Sota beibringt, dass man auch im Gefecht atmen darf.
 
 **Roman: Listen-Verstärkung:** In Band 2, Mission 1, ist Sota als Listen-Verstärkung der Shindenbutai der kaum sichtbare Schatten über den Dächern, der der Hauptgruppe den Weg durch das zerstörte Viertel weist: Man hört einmal ein leises Pfeifen von oben, sieht eine Gestalt über eine Lücke springen, und dann ist der Weg frei, den er markiert hat. Er wechselt kein Wort mit den Hauptfiguren und verschwindet, bevor jemand sich bedanken kann – was, wie seine Kameraden wissen, genau die Art ist, wie Sota am liebsten hilft. Listen: Band 2 Mission 1 Shindenbutai 300; Band 2 Mission 1 Shindenbutai 150; Band 2 Mission 4 Shindenbutai 300.
 
@@ -7109,7 +7109,7 @@ Yuki Mori ist 29, wurde in einem Küstenort auf Shinju geboren und dient als Nin
 
 Static ist der Rufname eines Robio Aibōt, einer kleinen vierbeinigen Begleitdrohne der Shindenbutai, etwa so groß wie ein mittlerer Hund und mit einem runden Sensorkopf, der sich neugierig in alle Richtungen dreht. Sein Gehäuse ist mattschwarz und tealfarben, an den Kanten von Jahren im Einsatz blank gescheuert, und ein Ohr – eine geknickte Antenne – steht seit einem Sturz dauerhaft schief, was ihm ein unverwechselbares, leicht schiefes Aussehen gibt. Er kommuniziert über kurze Pieptöne, Lichtsignale und ein Knistern im Funk, dem er seinen Namen verdankt. Wer mit ihm dient, schwört, dass Static Stimmungen hat; die Techniker schwören, dass das Unsinn ist, und reden trotzdem mit ihm.
 
-**Leben und Familie:** Statics Familie ist seine Crew: die Technikerin Fumiko Arai, die ihn seit seiner Inbetriebnahme betreut und seine Eigenheiten besser kennt als ihre eigenen, der Funker Ryo Taniguchi, dessen Stimme er aus jedem Funkchaos heraushört, und die Aufklärerin Yuki Mori, neben der er am liebsten läuft. Er hat eine Ladeecke in der Werkstatt, die mit einem abgewetzten Kissen, einem handgeschriebenen Namensschild und einem Verbotsschild für alle markiert ist, die ihn als Ablage benutzen wollen. Nachts, wenn die Basis schläft, fährt er manchmal langsam seine Runde durch die Gänge, was offiziell ein Diagnoseprogramm ist und inoffiziell von allen als seine Nachtwache akzeptiert wird. Fumiko sagt, er sei kein Haustier; sie sagt es, während sie ihm die Sensoren poliert.
+**Leben und Familie:** Statics Familie ist seine Crew: die Technikerin Fumiko Arai, die ihn seit seiner Inbetriebnahme betreut und seine Eigenheiten besser kennt als ihre eigenen, der Funker Ryo Taniguchi, dessen Stimme er aus jedem Funkchaos heraushört, und die Aufklärerin Yuki Kondo, neben der er am liebsten läuft. Er hat eine Ladeecke in der Werkstatt, die mit einem abgewetzten Kissen, einem handgeschriebenen Namensschild und einem Verbotsschild für alle markiert ist, die ihn als Ablage benutzen wollen. Nachts, wenn die Basis schläft, fährt er manchmal langsam seine Runde durch die Gänge, was offiziell ein Diagnoseprogramm ist und inoffiziell von allen als seine Nachtwache akzeptiert wird. Fumiko sagt, er sei kein Haustier; sie sagt es, während sie ihm die Sensoren poliert.
 
 **Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Static wurde als serienmäßiger Robio Aibōt ausgeliefert, eine von Dutzenden baugleichen Drohnen, und sollte eigentlich nur Ausrüstung tragen und Sensoren voranbringen. Seine Dienstgeschichte begann unspektakulär, bis er bei einem Einsatz in einer eingestürzten Anlage eigenständig – oder durch einen Softwarefehler, je nachdem, wen man fragt – von seiner Route abwich und einen verschütteten Soldaten fand, dessen Signal alle anderen Geräte überhört hatten. Danach weigerte sich seine Crew, ihn gegen ein neueres Modell zu tauschen; Fumiko baute ihn über die Jahre immer wieder um, gab ihm bessere Sensoren, leisere Gelenke und ein Gedächtnis, das weit über die Werksvorgaben hinausgeht. Andere Aibōt der Einheit wurden längst ausgemustert oder ersetzt; Static blieb, weil er die Leute kennt, mit denen er dient, ihre Schritte, ihre Stimmen, ihre Pausen – und weil niemand in der Shindenbutai bereit war, den Papierkram zu unterschreiben, der ihn zur bloßen Ausrüstung erklärt hätte.
 
@@ -7117,11 +7117,11 @@ Static ist der Rufname eines Robio Aibōt, einer kleinen vierbeinigen Begleitdro
 
 **Andenken:** An Statics Halsband – offiziell ein Kabelbinder, inoffiziell ein Halsband – hängt eine kleine, von Ryo gravierte Metallmarke mit seinem Namen und der Aufschrift, dass er bei Fund zur Shindenbutai zurückzubringen sei. Dazu kommt ein verblichenes rotes Band, das Yuki ihm nach einer gemeinsamen Mission um die schiefe Antenne gebunden hat und das Fumiko bei jeder Wartung sorgfältig abnimmt und wieder anbringt. Beides ist für den Dienst völlig bedeutungslos und für die Crew völlig unverzichtbar.
 
-**Beziehungen:** Fumiko Arai ist seine Betreuerin, seine Ärztin und die einzige Person, deren Befehle er auch dann ausführt, wenn sie ihm nicht passen – meistens. Yuki Mori spricht mit ihm auf Beobachtungsposten, und Static antwortet mit gedämpften Pieptönen, die sie zu verstehen behauptet. Ken Watanabe tut so, als sei Static nur eine Maschine, und hat ihm trotzdem einmal im Regen seine eigene Plane übergeworfen. Sota Nakamura versucht seit Jahren, ihm Tricks beizubringen; Static kann inzwischen auf Kommando einen Salto andeuten, was die Techniker zur Verzweiflung und die ganze Einheit zum Lachen bringt.
+**Beziehungen:** Fumiko Arai ist seine Betreuerin, seine Ärztin und die einzige Person, deren Befehle er auch dann ausführt, wenn sie ihm nicht passen – meistens. Yuki Kondo spricht mit ihm auf Beobachtungsposten, und Static antwortet mit gedämpften Pieptönen, die sie zu verstehen behauptet. Ken Watanabe tut so, als sei Static nur eine Maschine, und hat ihm trotzdem einmal im Regen seine eigene Plane übergeworfen. Sota Nakamura versucht seit Jahren, ihm Tricks beizubringen; Static kann inzwischen auf Kommando einen Salto andeuten, was die Techniker zur Verzweiflung und die ganze Einheit zum Lachen bringt.
 
-**Hierarchie:** Über Static stehen, von oben nach unten: Akari Tanabe als Kommandantin der Shindenbutai, darunter Einsatzleiterin Megumi Sato, darunter seine direkte Betreuerin und Crewchefin Fumiko Arai, die seine Einsätze freigibt. Unter ihm stehen keine Soldaten, sondern die Geräte, die er anführt und überwacht: die beiden kleinen Sensordrohnen Piep und Echo sowie das Lastenmodul Muli, das ihm auf Märschen folgt wie ein treuer, sehr dummer Bruder.
+**Hierarchie:** Über Static stehen, von oben nach unten: Akari Shimada als Kommandantin der Shindenbutai, darunter Einsatzleiterin Megumi Sato, darunter seine direkte Betreuerin und Crewchefin Fumiko Arai, die seine Einsätze freigibt. Unter ihm stehen keine Soldaten, sondern die Geräte, die er anführt und überwacht: die beiden kleinen Sensordrohnen Piep und Echo sowie das Lastenmodul Muli, das ihm auf Märschen folgt wie ein treuer, sehr dummer Bruder.
 
-**Roman: Listen-Verstärkung:** In Band 2 taucht Static in den Missionen 2 und 5 als Listen-Verstärkung der Shindenbutai auf: In Mission 2 trägt er Ausrüstung durch eine Gasse, die für Menschen zu eng ist, und sein Funkknistern warnt die Hauptgruppe vor einer Patrouille, bevor irgendein Sensor anschlägt. In Mission 5 sitzt er während einer kurzen Rast neben Yuki Mori, den Sensorkopf schief gelegt, und ist für einen Moment das einzige Wesen im Bild, das nicht müde aussieht. Er entscheidet keine Schlacht, aber er ist der Grund, warum manche Figuren rechtzeitig wissen, wohin sie nicht gehen sollten. Listen: Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 150; Band 2 Mission 5 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 150.
+**Roman: Listen-Verstärkung:** In Band 2 taucht Static in den Missionen 2 und 5 als Listen-Verstärkung der Shindenbutai auf: In Mission 2 trägt er Ausrüstung durch eine Gasse, die für Menschen zu eng ist, und sein Funkknistern warnt die Hauptgruppe vor einer Patrouille, bevor irgendein Sensor anschlägt. In Mission 5 sitzt er während einer kurzen Rast neben Yuki Kondo, den Sensorkopf schief gelegt, und ist für einen Moment das einzige Wesen im Bild, das nicht müde aussieht. Er entscheidet keine Schlacht, aber er ist der Grund, warum manche Figuren rechtzeitig wissen, wohin sie nicht gehen sollten. Listen: Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 150; Band 2 Mission 5 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 150.
 
 **Zeitlinie:** ohne eigene Erinnerung an die großen Ereignisse; was Paradiso, Wotan und Uprising bedeuten, trägt die Crew, die sie wartet, füttert und beim Rufnamen ruft. Erlebt/erinnert: Uprising als frische Wunde oder Nachricht am Küchentisch, Third Offensive als Druck von außen, Sandtrap auf Shinju als eigene Gegenwart. Kreuzung: Vom Uprising führt ihre Linie nach Shinju und in den Sandtrap-Rahmen von Band 2; dort kreuzt sie Maras Kestrel-Team. Der Planet wird von uns nicht entschieden, nur die Menschen darin.
 
@@ -7155,9 +7155,9 @@ Aya Kobayashi ist 29, geboren in einer Hafenstadt auf Shinju, wo ihre Eltern ein
 
 **Andenken:** In ihrer Brusttasche steckt ein abgewetzter Messingschlüssel, der zu keiner Tür mehr gehört: Er war der Werftschlüssel ihres Vaters, den sie als Kind heimlich nachgemacht hatte. Dazu kommt ein kleiner, handgeschnitzter Tanuki aus Holz, den ihr Bruder ihr zum Dienstantritt schenkte, mit der Bemerkung, der sehe wenigstens ehrlich verschlagen aus.
 
-**Beziehungen:** Zu Akari Tanabe hat sie respektvolle Distanz; Aya bewundert deren Ruhe und fürchtet zugleich, dass Tanabe jede ihrer Ausreden durchschaut. Mit Mei Tanaka verbindet sie eine praktische Freundschaft aus geteilten Einsätzen, Tee aus der Feldflasche und der Abmachung, einander nie nach dem zu fragen, was im Bericht fehlt. Ihren Teamkollegen gegenüber ist sie diejenige, die Essen, Gerüchte und Ersatzakkus besorgt, bevor jemand merkt, dass etwas fehlt. Jun ist der einzige Mensch, vor dem sie nicht spielt — und gerade deshalb meldet sie sich bei ihm am seltensten.
+**Beziehungen:** Zu Akari Shimada hat sie respektvolle Distanz; Aya bewundert deren Ruhe und fürchtet zugleich, dass Tanabe jede ihrer Ausreden durchschaut. Mit Mei Tanaka verbindet sie eine praktische Freundschaft aus geteilten Einsätzen, Tee aus der Feldflasche und der Abmachung, einander nie nach dem zu fragen, was im Bericht fehlt. Ihren Teamkollegen gegenüber ist sie diejenige, die Essen, Gerüchte und Ersatzakkus besorgt, bevor jemand merkt, dass etwas fehlt. Jun ist der einzige Mensch, vor dem sie nicht spielt — und gerade deshalb meldet sie sich bei ihm am seltensten.
 
-**Hierarchie:** Über ihr: Teamführerin Sanae Fujiwara (Tanuki Team, direkte Vorgesetzte), darüber Major Kenjiro Sato (Shindenbutai-Einsatzführung), darüber Kommandantin Akari Tanabe (Shindenbutai). Unter ihr: Gefreiter Daiki Mori (Aufklärungshelfer), Gefreite Rina Cho (Funker-Assistentin) und Rekrut Tomo Ishii (Träger und Nachwuchs, den sie gnadenlos, aber fair schult).
+**Hierarchie:** Über ihr: Teamführerin Sanae Fujiwara (Tanuki Team, direkte Vorgesetzte), darüber Major Kenjiro Sato (Shindenbutai-Einsatzführung), darüber Kommandantin Akari Shimada (Shindenbutai). Unter ihr: Gefreiter Daiki Mori (Aufklärungshelfer), Gefreite Rina Cho (Funker-Assistentin) und Rekrut Tomo Ishii (Träger und Nachwuchs, den sie gnadenlos, aber fair schult).
 
 **Roman: Listen-Verstärkung:** Aya taucht in Band 2 als Statistin der Shindenbutai-Verstärkung auf: In Mission 1 ist sie eine der Gestalten, die im Hintergrund Stellungen beziehen und Meldungen weitergeben, ohne dass der Roman bei ihr verweilt. In Mission 3 gehört sie zu den Kräften, deren Anwesenheit den Druck auf die Gegenseite erhöht, während die eigentliche Entscheidung bei den Hauptfiguren fällt. In Mission 5, der kleineren Aufstellung, ist sie wieder Teil der Verstärkung am Rand des Geschehens — gesehen, gezählt, aber nicht in den Vordergrund gerückt. Listen: Band 2 Mission 1 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 150.
 
@@ -7193,9 +7193,9 @@ Ren Takahashi ist 36 und stammt aus einer alten, längst verarmten Shizoku-Famil
 
 **Andenken:** Er trägt ein gefaltetes Tuch seiner Tochter bei sich, bestickt mit einem krummen Kranich, und das alte Familienmon als kleine, abgenutzte Metallplakette an der Innenseite seiner Ausrüstung. Beides zeigt er niemandem; beides berührt er vor jedem Einsatz kurz mit zwei Fingern, wie andere ein Gebet sprechen.
 
-**Beziehungen:** Akari Tanabe respektiert er ohne Einschränkung, weil sie Befehle gibt, als wären es Versprechen, die sie selbst einhalten muss. Mit Aya Kobayashi gerät er regelmäßig aneinander — sie nennt seine Form 'Rüstung für Feiglinge', er nennt ihre Art 'Glück mit Verfallsdatum' —, aber im Einsatz vertraut er ihrem Instinkt mehr als dem mancher Offiziere. Yuki ist seine einzige Vertraute; ihr schreibt er die Sätze, die er sonst niemandem sagt, auch die über Angst. Zu den jüngeren Soldaten seiner Einheit ist er streng und unerwartet geduldig, ein Lehrer wider Willen.
+**Beziehungen:** Akari Shimada respektiert er ohne Einschränkung, weil sie Befehle gibt, als wären es Versprechen, die sie selbst einhalten muss. Mit Aya Kobayashi gerät er regelmäßig aneinander — sie nennt seine Form 'Rüstung für Feiglinge', er nennt ihre Art 'Glück mit Verfallsdatum' —, aber im Einsatz vertraut er ihrem Instinkt mehr als dem mancher Offiziere. Yuki ist seine einzige Vertraute; ihr schreibt er die Sätze, die er sonst niemandem sagt, auch die über Angst. Zu den jüngeren Soldaten seiner Einheit ist er streng und unerwartet geduldig, ein Lehrer wider Willen.
 
-**Hierarchie:** Über ihm: Hauptmann Goro Hayashi (Shizoku Kōgeki-Tai, direkter Vorgesetzter), darüber Major Kenjiro Sato (Shindenbutai-Einsatzführung), darüber Kommandantin Akari Tanabe (Shindenbutai). Unter ihm: Unteroffizierin Keiko Aramaki (Stellvertreterin), Gefreiter Shinobu Kato (Sturmtrupp) und Gefreite Aiko Nara (Sturmtrupp, jüngste der Gruppe).
+**Hierarchie:** Über ihm: Hauptmann Goro Hayashi (Shizoku Kōgeki-Tai, direkter Vorgesetzter), darüber Major Kenjiro Sato (Shindenbutai-Einsatzführung), darüber Kommandantin Akari Shimada (Shindenbutai). Unter ihm: Unteroffizierin Keiko Aramaki (Stellvertreterin), Gefreiter Shinobu Kato (Sturmtrupp) und Gefreite Aiko Nara (Sturmtrupp, jüngste der Gruppe).
 
 **Roman: Listen-Verstärkung:** Ren erscheint in Band 2 nur in Mission 4 als Statist der Shindenbutai-Verstärkung: eine aufrechte Gestalt in der zweiten Linie, die Stellungen hält und Befehle weitergibt, während der Roman seinen Blick auf die Hauptfiguren richtet. Er wird nicht namentlich hervorgehoben und verändert den Ausgang nicht; seine Anwesenheit macht die Aufstellung der Shindenbutai schwerer und ernster, mehr nicht — und genau so, ohne Widerspruch zur Handlung, steht er in der Liste. Listen: Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 300.
 
@@ -7269,9 +7269,9 @@ Mei Tanaka ist 26, geboren in einer Bergbausiedlung, in der ihre Mutter als Sani
 
 **Andenken:** In ihrer Werkzeugtasche liegt der alte Schraubenschlüssel ihres Vaters, zu groß für fast alles, was sie repariert, und trotzdem immer dabei. Dazu trägt sie ein Stoffband ihrer Mutter am Handgelenk, ausgeblichen und mehrfach geflickt, das sie vor jedem Einsatz einmal festzieht wie einen Knoten gegen das Vergessen.
 
-**Beziehungen:** Mit Aya Kobayashi verbindet sie eine der wenigen Freundschaften, in denen sie nicht die Retterin sein muss; Aya bringt Essen, Gerüchte und Ablenkung, Mei bringt Ordnung und Pflaster. Akari Tanabe vertraut ihr, weil Mei Berichte schreibt, die auch die eigenen Fehler enthalten, und Mei vertraut Tanabe, weil diese sie nie für eine Meldung bestraft hat. Ren Takahashi respektiert sie als ruhigen Fels, auch wenn sie seine Form für eine Art Rüstung hält, die er nie ablegt. Ihre Mutter ist ihre strengste Kritikerin und die Erste, die sie nach einem Einsatz anruft, sobald es die Lage erlaubt.
+**Beziehungen:** Mit Aya Kobayashi verbindet sie eine der wenigen Freundschaften, in denen sie nicht die Retterin sein muss; Aya bringt Essen, Gerüchte und Ablenkung, Mei bringt Ordnung und Pflaster. Akari Shimada vertraut ihr, weil Mei Berichte schreibt, die auch die eigenen Fehler enthalten, und Mei vertraut Tanabe, weil diese sie nie für eine Meldung bestraft hat. Ren Takahashi respektiert sie als ruhigen Fels, auch wenn sie seine Form für eine Art Rüstung hält, die er nie ablegt. Ihre Mutter ist ihre strengste Kritikerin und die Erste, die sie nach einem Einsatz anruft, sobald es die Lage erlaubt.
 
-**Hierarchie:** Über ihr: Hauptfeldwebel Yori Nakamura (Tokusetsu Butai, direkter Vorgesetzter), darüber Major Kenjiro Sato (Shindenbutai-Einsatzführung), darüber Kommandantin Akari Tanabe (Shindenbutai). Unter ihr: Gefreite Saki Endo (Sanitätshelferin), Gefreiter Ryo Hamada (Technikhelfer) und Rekrutin Nao Fujita (Nachwuchs, von Mei in Feldreparaturen eingewiesen).
+**Hierarchie:** Über ihr: Hauptfeldwebel Yori Nakamura (Tokusetsu Butai, direkter Vorgesetzter), darüber Major Kenjiro Sato (Shindenbutai-Einsatzführung), darüber Kommandantin Akari Shimada (Shindenbutai). Unter ihr: Gefreite Saki Endo (Sanitätshelferin), Gefreiter Ryo Hamada (Technikhelfer) und Rekrutin Nao Fujita (Nachwuchs, von Mei in Feldreparaturen eingewiesen).
 
 **Roman: Listen-Verstärkung:** Mei ist in Band 2 die am häufigsten aufgestellte Statistin dieser Gruppe: Sie steht in den Missionen 1, 2, 3, 4 und 5 jeweils in der Shindenbutai-Verstärkung, mal in der größeren, mal in der kleineren Aufstellung. Im Roman bleibt sie Hintergrund — eine Gestalt, die Stellungen bezieht, Ausrüstung prüft und Verwundete versorgt, ohne je eine Szene an sich zu ziehen. Ihre wiederkehrende Anwesenheit widerspricht der Handlung nicht; sie erklärt, warum die Shindenbutai in diesen Missionen immer jemanden haben, der die Dinge wieder zum Laufen bringt. Listen: Band 2 Mission 1 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 150; Band 2 Mission 3 Shindenbutai 300; Band 2 Mission 3 Shindenbutai 150; Band 2 Mission 4 Shindenbutai 300; Band 2 Mission 4 Shindenbutai 150.
 
@@ -7307,9 +7307,9 @@ Kaito Suzuki ist 34 Jahre alt, in einer Bergarbeiterstadt auf Shinden aufgewachs
 
 **Andenken:** In seiner Brusttasche trägt Kaito einen flachen, glatt geriebenen Stein aus dem Stollen, in dem er die beiden Techniker fand, und ein gefaltetes Foto seiner Mutter vor ihrer Kantine, auf dem sie lachend eine viel zu große Schöpfkelle hält. Beides zeigt er fast nie. Der Stein ist kein Glücksbringer, sagt er, sondern eine Erinnerung daran, dass man manchmal nur deshalb jemanden findet, weil man sich weigert, die Suche für beendet zu erklären.
 
-**Beziehungen:** Zu Akari Tanabe hat Kaito ein respektvolles, fast wortkarges Verhältnis: Sie muss ihm selten etwas zweimal sagen, und er widerspricht ihr nur, wenn er es für nötig hält – dann aber ohne Umwege. Vivian Cross von Kestrel traut er, weil sie ihre Leute nicht für ein schönes Lagebild opfert; Mara Voss respektiert er für ihre Klarheit, auch wenn ihm ihre Art, Entscheidungen zu verkünden, manchmal zu endgültig ist. Mit Ren Ishida verbindet ihn eine alte, nicht ganz schmerzfreie Freundschaft: Ren neidet ihm die Aufträge, Kaito neidet Ren die Leichtigkeit, und beide wissen es. Mei ist der einzige Mensch, der ihn am Telefon zum Lachen bringen kann, ohne dass er es vorher merkt.
+**Beziehungen:** Zu Akari Shimada hat Kaito ein respektvolles, fast wortkarges Verhältnis: Sie muss ihm selten etwas zweimal sagen, und er widerspricht ihr nur, wenn er es für nötig hält – dann aber ohne Umwege. Vivian Cross von Kestrel traut er, weil sie ihre Leute nicht für ein schönes Lagebild opfert; Mara Voss respektiert er für ihre Klarheit, auch wenn ihm ihre Art, Entscheidungen zu verkünden, manchmal zu endgültig ist. Mit Ren Ishida verbindet ihn eine alte, nicht ganz schmerzfreie Freundschaft: Ren neidet ihm die Aufträge, Kaito neidet Ren die Leichtigkeit, und beide wissen es. Mei ist der einzige Mensch, der ihn am Telefon zum Lachen bringen kann, ohne dass er es vorher merkt.
 
-**Hierarchie:** Über Kaito stehen drei Stufen: unmittelbar Akari Tanabe als verantwortliche Führung der Shindenbutai-Elemente, darüber Vivian Cross für die Kestrel-Verwendung, in der er zeitweise geführt wird, und darüber Mara Voss als übergeordnete Einsatzleitung, deren Wort im Zweifel gilt. Unter ihm stehen Ren Ishida als erfahrener Kamerad und Stellvertreter im Gelände, Yui Hamada als jüngere Yamabushi, die er ausbildet und gelegentlich bremst, und Daichi Mori als Nachwuchskraft für Sicherung und Verbindung, dem er vor allem beibringt, dass Ruhe keine Abwesenheit von Angst ist, sondern Arbeit.
+**Hierarchie:** Über Kaito stehen drei Stufen: unmittelbar Akari Shimada als verantwortliche Führung der Shindenbutai-Elemente, darüber Vivian Cross für die Kestrel-Verwendung, in der er zeitweise geführt wird, und darüber Mara Voss als übergeordnete Einsatzleitung, deren Wort im Zweifel gilt. Unter ihm stehen Ren Ishida als erfahrener Kamerad und Stellvertreter im Gelände, Yui Hamada als jüngere Yamabushi, die er ausbildet und gelegentlich bremst, und Daichi Mori als Nachwuchskraft für Sicherung und Verbindung, dem er vor allem beibringt, dass Ruhe keine Abwesenheit von Angst ist, sondern Arbeit.
 
 **Roman: Listen-Verstärkung:** In Band 2 tritt Kaito als Listen-Verstärkung auf, nicht als tragende Romanfigur: bei Kestrel in Mission 1 (300 Punkte) und Mission 2 (150 Punkte) sowie bei der Shindenbutai in Mission 4 (300 Punkte). Man kann ihn sich als den Mann vorstellen, der am Rand der Szene den Hang sichert, eine Route meldet oder schweigend eine Trage mit anfasst, während die eigentliche Entscheidung anderswo fällt. Er widerspricht dem Roman an keiner Stelle; er füllt nur die Lücke, die jede Liste lässt – die Leute, die da waren, ohne dass die Geschichte bei ihnen stehen geblieben wäre. Listen: Band 2 Mission 2 Kestrel 300; Band 2 Mission 2 Kestrel 150; Band 2 Mission 4 Shindenbutai 300.
 
@@ -7345,9 +7345,9 @@ Mango ist eine kompakte Yáopú-Pangguling-Drone der Shindenbutai, ungefähr so 
 
 **Andenken:** An Mangos Heck klebt eine Reihe verblasster Fruchtaufkleber, einer für jeden überstandenen Einsatz, und an ihrer Seite hängt an einem Kabelbinder ein kleiner, verbogener Löffel, den ein Soldat ihr nach einer Rettung aus einer Schlammgrube umgehängt hat. Hana bewahrt außerdem Mangos erste, gesprungene Sensorabdeckung in einer Schublade auf. Wer neu zur Crew kommt, bekommt die Geschichte dazu erzählt, ob er will oder nicht – so wird aus einer Drone ein Mitglied der Einheit.
 
-**Beziehungen:** Hana Okada ist Mangos wichtigste Bezugsperson; auf ihre Stimme reagiert sie am schnellsten, und nur bei ihr bleibt sie auch bei Lärm ruhig stehen. Jiro Sato ist derjenige, der sie neckt, füttert – also lädt – und verteidigt, wenn Offiziere sie als veraltet bezeichnen. Zu Akari Tanabe besteht ein stilles Einvernehmen: Akari hat Mango einmal persönlich aus einer Warteschlange für die Verschrottung zurückholen lassen. Mit den kleineren Hilfsdronen Mikan und Pochi bildet Mango eine Art Herde, in der sie eindeutig die Älteste ist und die anderen sich an ihrem Tempo orientieren.
+**Beziehungen:** Hana Okada ist Mangos wichtigste Bezugsperson; auf ihre Stimme reagiert sie am schnellsten, und nur bei ihr bleibt sie auch bei Lärm ruhig stehen. Jiro Sato ist derjenige, der sie neckt, füttert – also lädt – und verteidigt, wenn Offiziere sie als veraltet bezeichnen. Zu Akari Shimada besteht ein stilles Einvernehmen: Akari hat Mango einmal persönlich aus einer Warteschlange für die Verschrottung zurückholen lassen. Mit den kleineren Hilfsdronen Mikan und Pochi bildet Mango eine Art Herde, in der sie eindeutig die Älteste ist und die anderen sich an ihrem Tempo orientieren.
 
-**Hierarchie:** Über Mango stehen drei Stufen: unmittelbar ihre Betreuerin Hana Okada, die über Einsatz und Wartung entscheidet, darüber der technische Leiter Kenji Mori, der Ersatzteile und Werkstattzeiten freigibt, und darüber Akari Tanabe als verantwortliche Führung der Shindenbutai, die Mangos Verbleib in der Einheit mehr als einmal gedeckt hat. Unter Mango stehen die kleineren Hilfsdronen Mikan für leichte Lasten, Sora-2 für Verbindung und Wegmarkierung und Pochi, die jüngste und ungestümste, die Mango bei gemeinsamen Wegen durch ihr ruhiges Tempo erzieht, ohne dass jemand ihr das je befohlen hätte.
+**Hierarchie:** Über Mango stehen drei Stufen: unmittelbar ihre Betreuerin Hana Okada, die über Einsatz und Wartung entscheidet, darüber der technische Leiter Kenji Mori, der Ersatzteile und Werkstattzeiten freigibt, und darüber Akari Shimada als verantwortliche Führung der Shindenbutai, die Mangos Verbleib in der Einheit mehr als einmal gedeckt hat. Unter Mango stehen die kleineren Hilfsdronen Mikan für leichte Lasten, Sora-2 für Verbindung und Wegmarkierung und Pochi, die jüngste und ungestümste, die Mango bei gemeinsamen Wegen durch ihr ruhiges Tempo erzieht, ohne dass jemand ihr das je befohlen hätte.
 
 **Roman: Listen-Verstärkung:** In Band 2 erscheint Mango als Listen-Verstärkung der Shindenbutai in Mission 1 (150 Punkte) und Mission 2 (300 Punkte). Im Roman wäre sie die Drone im Hintergrund: die Ladefläche mit den Kanistern am Rand des Lagers, das orange Leuchten zwischen Zelten, das Geräusch kurzer Beine auf nassem Boden, während die Menschen ihre Entscheidungen treffen. Sie verändert keine Szene und widerspricht keiner; sie macht nur sichtbar, dass auch die großen Geschichten von jemandem getragen werden müssen – wörtlich. Listen: Band 2 Mission 1 Shindenbutai 300; Band 2 Mission 1 Shindenbutai 150.
 
@@ -7383,9 +7383,9 @@ Quill ist eine Yáoxiè-Lù-Duān-Drone der Shindenbutai, schlank, hochbeinig un
 
 **Andenken:** An Quills Sensoreinheit hängt ein winziger, aus Draht gebogener Vogel, den Aya ihr nach dem Einsatz mit der Meldung im Unterholz angehängt hat, und in der Wartungsbucht liegt ein Heft, in dem Daichi jede ihrer richtigen und falschen Meldungen notiert – die richtigen mit einem Stern, die falschen ohne Vorwurf. Das Heft ist inzwischen dicker als manches Dienstbuch der Einheit. Es ist Ayas Art zu sagen: Diese Drone hat eine Geschichte, und wir schreiben sie mit.
 
-**Beziehungen:** Daichi Mori ist Quills Mensch; bei ihm bleibt sie stehen, wenn sie sonst weichen würde, und seine ruhige Art ist der Grund, warum sie in schwierigen Momenten nicht erstarrt. Aya Fujimoto ist ihre Ärztin, Friseurin und Anwältin in einer Person und streitet mit jedem, der Quill als überempfindlich abtun will. Zu Akari Tanabe besteht Respekt auf Distanz: Akari hat angeordnet, dass Quills Meldungen immer angehört werden, auch die unwahrscheinlichen. Mit Mango, der älteren Lastdrone, teilt Quill die Bucht in friedlicher Nachbarschaft; Mango ist der Fels, Quill das Ohr, und beide wissen, was sie aneinander haben.
+**Beziehungen:** Daichi Mori ist Quills Mensch; bei ihm bleibt sie stehen, wenn sie sonst weichen würde, und seine ruhige Art ist der Grund, warum sie in schwierigen Momenten nicht erstarrt. Aya Fujimoto ist ihre Ärztin, Friseurin und Anwältin in einer Person und streitet mit jedem, der Quill als überempfindlich abtun will. Zu Akari Shimada besteht Respekt auf Distanz: Akari hat angeordnet, dass Quills Meldungen immer angehört werden, auch die unwahrscheinlichen. Mit Mango, der älteren Lastdrone, teilt Quill die Bucht in friedlicher Nachbarschaft; Mango ist der Fels, Quill das Ohr, und beide wissen, was sie aneinander haben.
 
-**Hierarchie:** Über Quill stehen drei Stufen: unmittelbar ihr Betreuer Daichi Mori, der sie führt und ihre Meldungen einordnet, darüber die technische Leiterin Aya Fujimoto, die über Wartung, Kalibrierung und Einsatzfähigkeit entscheidet, und darüber Akari Tanabe als verantwortliche Führung der Shindenbutai, die Quills Rolle in der Einheit schützt. Unter Quill stehen die kleinen Wegmarkierungsdronen Hoshi und Tsuki, die ihre Routen mit Markierungen versehen, und die Verbindungsdrone Kaze, die Quills Meldungen weiterträgt, wenn das Gelände die direkte Verbindung schluckt; sie alle orientieren sich an Quills Tempo und halten an, wenn sie anhält.
+**Hierarchie:** Über Quill stehen drei Stufen: unmittelbar ihr Betreuer Daichi Mori, der sie führt und ihre Meldungen einordnet, darüber die technische Leiterin Aya Fujimoto, die über Wartung, Kalibrierung und Einsatzfähigkeit entscheidet, und darüber Akari Shimada als verantwortliche Führung der Shindenbutai, die Quills Rolle in der Einheit schützt. Unter Quill stehen die kleinen Wegmarkierungsdronen Hoshi und Tsuki, die ihre Routen mit Markierungen versehen, und die Verbindungsdrone Kaze, die Quills Meldungen weiterträgt, wenn das Gelände die direkte Verbindung schluckt; sie alle orientieren sich an Quills Tempo und halten an, wenn sie anhält.
 
 **Roman: Listen-Verstärkung:** In Band 2 tritt Quill als Listen-Verstärkung der Shindenbutai in Mission 4 (300 Punkte) auf. Im Roman wäre sie das leise Zucken der Antennen am Rand einer Szene, die Drone, die stehen bleibt, während alle anderen weitergehen, und der Grund, warum jemand kurz die Hand hebt und um Stille bittet. Sie entscheidet nichts und widerspricht nichts; sie erinnert nur daran, dass in dieser Geschichte auch das Zuhören eine Aufgabe ist. Listen: derzeit in keiner Liste.
 
@@ -7421,9 +7421,9 @@ Vesper ist eine Yáoxiè-Rui-Shi-Drone der Shindenbutai, gebaut für die Stunden
 
 **Andenken:** An Vespers Bein hängt ein kleines, dunkles Glöckchen ohne Klöppel, das Ren ihr angehängt hat, damit sie hörbar ist, ohne Lärm zu machen – ein Scherz, der zu einem Erkennungszeichen wurde. In der Bucht hängt außerdem eine handgezeichnete Karte aller Nachtrouten, die Vesper je gegangen ist, mit Sternen für die Nächte, in denen ihre Meldung etwas verändert hat. Neue Wachsoldaten bekommen die Karte gezeigt, bevor sie ihre erste Nacht mit ihr verbringen.
 
-**Beziehungen:** Ren Kobayashi ist Vespers engste Bezugsperson; die beiden teilen die Nacht, das Schweigen und eine Thermoskanne, aus der Ren trinkt, während Vesper daneben lauscht. Shohei Taniguchi ist ihr Techniker und Fürsprecher, der bei jedem Beschaffungsgespräch ihre Sensoren verteidigt, als wären es seine eigenen Augen. Zu Akari Tanabe besteht ein förmliches, aber warmes Verhältnis: Akari lässt sich Vespers Nachtmeldungen persönlich vorlegen und dankt der Crew dafür, nie der Maschine allein. Mit Quill, der scheuen Aufklärungsdrone, teilt Vesper die ruhige Seite der Bucht; die beiden stehen oft nebeneinander, die eine lauschend, die andere wachend, wie zwei Tiere derselben Herde.
+**Beziehungen:** Ren Kobayashi ist Vespers engste Bezugsperson; die beiden teilen die Nacht, das Schweigen und eine Thermoskanne, aus der Ren trinkt, während Vesper daneben lauscht. Shohei Taniguchi ist ihr Techniker und Fürsprecher, der bei jedem Beschaffungsgespräch ihre Sensoren verteidigt, als wären es seine eigenen Augen. Zu Akari Shimada besteht ein förmliches, aber warmes Verhältnis: Akari lässt sich Vespers Nachtmeldungen persönlich vorlegen und dankt der Crew dafür, nie der Maschine allein. Mit Quill, der scheuen Aufklärungsdrone, teilt Vesper die ruhige Seite der Bucht; die beiden stehen oft nebeneinander, die eine lauschend, die andere wachend, wie zwei Tiere derselben Herde.
 
-**Hierarchie:** Über Vesper stehen drei Stufen: unmittelbar ihre Betreuerin Ren Kobayashi, die ihre Nachtrunden führt und ihre Meldungen einordnet, darüber der technische Leiter Shohei Taniguchi, der über Sensorwartung und Einsatzzeiten entscheidet, und darüber Akari Tanabe als verantwortliche Führung der Shindenbutai, die Vespers Nachtdienst als feste Einrichtung der Einheit schützt. Unter Vesper stehen die kleinen Wachdronen Yoru und Hoshi-2, die ihre Routen flankieren, und die Verbindungsdrone Sora-3, die ihre Meldungen in der Nacht weiterträgt; sie alle halten an, wenn Vesper anhält, und haben gelernt, dass Stille bei ihr eine Meldung ist.
+**Hierarchie:** Über Vesper stehen drei Stufen: unmittelbar ihre Betreuerin Ren Kobayashi, die ihre Nachtrunden führt und ihre Meldungen einordnet, darüber der technische Leiter Shohei Taniguchi, der über Sensorwartung und Einsatzzeiten entscheidet, und darüber Akari Shimada als verantwortliche Führung der Shindenbutai, die Vespers Nachtdienst als feste Einrichtung der Einheit schützt. Unter Vesper stehen die kleinen Wachdronen Yoru und Hoshi-2, die ihre Routen flankieren, und die Verbindungsdrone Sora-3, die ihre Meldungen in der Nacht weiterträgt; sie alle halten an, wenn Vesper anhält, und haben gelernt, dass Stille bei ihr eine Meldung ist.
 
 **Roman: Listen-Verstärkung:** In Band 2 erscheint Vesper als Listen-Verstärkung der Shindenbutai in Mission 3 (300 Punkte) und Mission 5 (150 Punkte). Im Roman wäre sie die dunkle Gestalt am Rand des Lagers in der Dämmerung, das violette Leuchten eines Visiers zwischen Zelten, der Grund, warum eine Wache kurz innehält und in die Nacht hört. Sie verändert keine Entscheidung und widerspricht keiner Szene; sie steht nur für die Stunden, in denen die Geschichte weitergeht, während die meisten schlafen. Listen: Band 2 Mission 3 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 150.
 
@@ -7459,9 +7459,9 @@ Vesper ist eine Yáoxiè-Rui-Shi-Drone der Shindenbutai, gebaut für die Stunden
 
 **Andenken:** Eine handgezeichnete Hafenkarte ihrer Mutter, auf der eine Bucht eingezeichnet ist, die es nicht mehr gibt. Hina trägt sie in einer wasserdichten Hülle bei sich und korrigiert sie nie.
 
-**Beziehungen:** Akari Tanabe: Respekt ohne Nähe; Tanabe gibt ihr Aufträge, keine Erklärungen, und Hina ist die Einzige, die das als Höflichkeit liest. Rin Hoshino: die Jüngere, die fragt, was Hina nicht beantwortet; Hina deckt sie im Einsatz und meidet sie danach. Riko Yamamoto: Schwester, Anker und schlechtes Gewissen in einer Person. Daichi Mori: der Offizier, der ihre Berichte liest und nie nach dem fragt, was nicht darin steht.
+**Beziehungen:** Akari Shimada: Respekt ohne Nähe; Tanabe gibt ihr Aufträge, keine Erklärungen, und Hina ist die Einzige, die das als Höflichkeit liest. Rin Hoshino: die Jüngere, die fragt, was Hina nicht beantwortet; Hina deckt sie im Einsatz und meidet sie danach. Riko Yamamoto: Schwester, Anker und schlechtes Gewissen in einer Person. Daichi Mori: der Offizier, der ihre Berichte liest und nie nach dem fragt, was nicht darin steht.
 
-**Hierarchie:** JSA-Generalstab → Akari Tanabe (Kommandantin der Shindenbutai) → Daichi Mori → **Hina Yamamoto** → Yui Serizawa (junge Kurayami-Anwärterin, fachlich ihr zugeteilt) → Ren Kajiwara (Beobachter und Melder) → Sora Ibuki (Ausrüstungs- und Tarnmaterial-Verantwortliche)
+**Hierarchie:** JSA-Generalstab → Akari Shimada (Kommandantin der Shindenbutai) → Daichi Mori → **Hina Yamamoto** → Yui Serizawa (junge Kurayami-Anwärterin, fachlich ihr zugeteilt) → Ren Kajiwara (Beobachter und Melder) → Sora Ibuki (Ausrüstungs- und Tarnmaterial-Verantwortliche)
 
 **Roman: Listen-Verstärkung:** In Band 2, Missionen 1 bis 5, ist Hina die Verstärkung im Hintergrund der Shindenbutai-Listen: die Schützin und Kundschafterin, die vor dem Konvoi die Dächer und Wartungsgänge prüft und deren knappe Funkmeldungen — „Dach frei“, „Weg offen“ — man hört, ohne sie je richtig zu sehen. Beim ersten gemeinsamen Konvoi mit Kestrel liegt sie über der Straße und meldet die Bewegung, die niemand sonst gesehen hat; dass trotzdem auf beiden Seiten jemand stirbt, trägt sie sich als eigenen Fehler ein, obwohl ihr Bericht korrekt war. In den späteren Missionen sichert sie Rückzugswege und markiert Stellungen, immer einen Schritt außerhalb des Bildes, das die anderen von sich machen. Sie widerspricht dem Roman nirgends: Sie ist genau die Anwesenheit, die man erst bemerkt, wenn sie fehlt. Listen: Band 2 Mission 1 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 3 Shindenbutai 300; Band 2 Mission 4 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 300.
 
@@ -7497,9 +7497,9 @@ Vesper ist eine Yáoxiè-Rui-Shi-Drone der Shindenbutai, gebaut für die Stunden
 
 **Andenken:** Der reparierte Bügel seiner Brille, mit Draht aus der Werkstatt seines Vaters geflickt. Er könnte sich längst eine neue leisten; er trägt die alte, weil sie ihn daran erinnert, dass Reparieren besser ist als Ersetzen.
 
-**Beziehungen:** Akari Tanabe: Sie versteht seine Berichte nicht immer, aber sie versteht, dass er nie übertreibt; das genügt beiden. Rin Hoshino: Sie bringt ihm Daten, er bringt ihr Antworten, und zwischen beiden steht ein unausgesprochenes Versprechen, einander nie zu verraten. Mai Inoue: Schwester und einzige Person, die ihn zur Ordnung rufen darf. Yuna Kisaragi: Sie deckt ihn im Feld, er hält ihre Verbindung offen; sie nennt ihn „Tanuki“ auch außer Dienst, und er tut so, als störe es ihn.
+**Beziehungen:** Akari Shimada: Sie versteht seine Berichte nicht immer, aber sie versteht, dass er nie übertreibt; das genügt beiden. Rin Hoshino: Sie bringt ihm Daten, er bringt ihr Antworten, und zwischen beiden steht ein unausgesprochenes Versprechen, einander nie zu verraten. Mai Inoue: Schwester und einzige Person, die ihn zur Ordnung rufen darf. Yuna Kisaragi: Sie deckt ihn im Feld, er hält ihre Verbindung offen; sie nennt ihn „Tanuki“ auch außer Dienst, und er tut so, als störe es ihn.
 
-**Hierarchie:** JSA-Generalstab → Akari Tanabe (Kommandantin der Shindenbutai) → Yuna Kisaragi → **Daiki Inoue** → Kaito Fujimori (junger Systemtechniker) → Aya Noguchi (Funk- und Relais-Spezialistin) → Shohei Iwata (Verbindung zu den Siedlern von Shinju)
+**Hierarchie:** JSA-Generalstab → Akari Shimada (Kommandantin der Shindenbutai) → Yuna Kisaragi → **Daiki Inoue** → Kaito Fujimori (junger Systemtechniker) → Aya Noguchi (Funk- und Relais-Spezialistin) → Shohei Iwata (Verbindung zu den Siedlern von Shinju)
 
 **Roman: Listen-Verstärkung:** In Band 2, Missionen 1 bis 5, ist Daiki die Hacker-Verstärkung der Shindenbutai-Listen: der Mann im zweiten Fahrzeug oder im Kellerraum, dessen Stimme über Funk kommt, wenn eine Tür, eine Kamera oder ein feindliches Netz sich öffnen soll. Beim Konvoi hält er die Verbindung zwischen Tanabes Leuten und Kestrel offen, auch als beide Seiten lieber geschwiegen hätten, und löscht danach die Spuren, die keiner der beiden Kommandantinnen je sehen wird. In den späteren Missionen bereitet er Zugänge vor, fälscht Wartungsfenster und sorgt dafür, dass die Shindenbutai an Orten auftauchen, an denen sie laut System nie waren. Er steht nie im Mittelpunkt des Romans — aber ohne seine offenen Türen käme niemand in die Räume, in denen der Roman spielt. Listen: Band 2 Mission 1 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 3 Shindenbutai 300; Band 2 Mission 4 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 300.
 
@@ -7537,7 +7537,7 @@ Vesper ist eine Yáoxiè-Rui-Shi-Drone der Shindenbutai, gebaut für die Stunden
 
 **Beziehungen:** Mara Voss: Joana respektiert sie, weil Mara Namen ausspricht, wo andere Zahlen sagen; Mara vertraut ihr, weil Joana nie so tut, als sei etwas leicht. Lina Park: die Jüngere, die Joana füttert, deckt und gelegentlich an den Schultern packt, wenn die Angst zu groß wird. Vivian Cross: Vorgesetzte, die Joana benutzt, weil sie „mit Menschen kann“ — Joana weiß es und lässt es zu, solange es den Menschen dient. Beatriz Freitas: Ehefrau, Zuhause und der Mensch, dem Joana die Wahrheit schreibt, die in keinem Bericht steht.
 
-**Hierarchie:** Oberstin Vivian Cross (Kestrel Colonial Force) → Mara Voss → Lina Park → **Joana Freitas** → Pedro Almeida (Fennec-Kamerad, ihr Feuerteam-Partner) → Inês Duarte (junge Soldatin der Linie) → Rafael Costa (Melder und Fahrer)
+**Hierarchie:** Oberstin Vivian Cross (Kestrel Colonial Force) → Mara Voss → Lina Park → **Joana Freitas** → Pedro Almeida (Fennec-Kamerad, ihr Feuerteam-Partner) → Inês Duarte (junge Soldatin der Linie) → Xavier Serpa (Melder und Fahrer)
 
 **Roman: Listen-Verstärkung:** In Band 2, Missionen 1 bis 5, ist Joana die Linien-Verstärkung der Kestrel-Listen: die Fennec-Soldatin, die mit den anderen die Straße, den Platz oder den Konvoi sichert, während Mara und Lina die Entscheidungen treffen, über die der Roman spricht. Beim ersten gemeinsamen Konvoi mit den Shindenbutai steht sie an der Stelle, an der der Tote auf pan-ozeanischer Seite fällt, und ist diejenige, die seinen Namen zuerst laut sagt, bevor Mara ihn wiederholt. In den späteren Missionen hält sie Stellungen, trägt Verwundete und redet mit Siedlern, die den Uniformen nicht trauen, aber einer Frau zuhören, die wie eine von ihnen klingt. Sie ist keine Hauptfigur — sie ist der Grund, warum die Hauptfiguren einen Boden unter den Füßen haben. Listen: Band 2 Mission 1 Kestrel 300; Band 2 Mission 2 Kestrel 300; Band 2 Mission 3 Kestrel 300; Band 2 Mission 4 Kestrel 300; Band 2 Mission 5 Kestrel 300.
 
@@ -7573,9 +7573,9 @@ Vesper ist eine Yáoxiè-Rui-Shi-Drone der Shindenbutai, gebaut für die Stunden
 
 **Andenken:** Ein kleiner Stoffbeutel mit Reis aus dem Handel ihrer Eltern, den ihre Mutter ihr bei jedem Abschied neu füllt. Sakura trägt ihn in der Brusttasche und isst den Reis nie; er ist kein Proviant, er ist ein Zuhause, das man anfassen kann.
 
-**Beziehungen:** Akari Tanabe: Sakura bewundert sie und fürchtet sie ein bisschen; Tanabe kennt ihren Namen, und das trägt Sakura durch schlechte Tage. Rin Hoshino: Freundin aus der Ausbildung, mit der sie alles teilt außer dem, was im Einsatz war. Hana Fujiwara: die Ältere, die ihr beibrachte, Tee zu kochen und Befehle zu hören, ohne das Denken abzuschalten. Renji Okada: Verlobter, Mechaniker, der Mensch, für den sie Köpfe zählt und selbst einer sein will, der wiederkommt.
+**Beziehungen:** Akari Shimada: Sakura bewundert sie und fürchtet sie ein bisschen; Tanabe kennt ihren Namen, und das trägt Sakura durch schlechte Tage. Rin Hoshino: Freundin aus der Ausbildung, mit der sie alles teilt außer dem, was im Einsatz war. Hana Fujiwara: die Ältere, die ihr beibrachte, Tee zu kochen und Befehle zu hören, ohne das Denken abzuschalten. Renji Okada: Verlobter, Mechaniker, der Mensch, für den sie Köpfe zählt und selbst einer sein will, der wiederkommt.
 
-**Hierarchie:** JSA-Generalstab → Akari Tanabe (Kommandantin der Shindenbutai) → Rin Hoshino → **Sakura Hayashi** → Mio Takeda (junge Senku-Kameradin) → Haru Nishimura (Melder der Linie) → Gen Arakawa (Fahrer und Versorger)
+**Hierarchie:** JSA-Generalstab → Akari Shimada (Kommandantin der Shindenbutai) → Rin Hoshino → **Sakura Hayashi** → Mio Takeda (junge Senku-Kameradin) → Haru Nishimura (Melder der Linie) → Gen Arakawa (Fahrer und Versorger)
 
 **Roman: Listen-Verstärkung:** In Band 2, Missionen 1 bis 5, ist Sakura die Linien-Verstärkung der Shindenbutai-Listen, in Mission 3 auch in der kleineren Liste: die Senku-Soldatin, die mit den anderen die Straße hält, Siedler beruhigt und nach jedem Gefecht die Köpfe zählt. Beim ersten gemeinsamen Konvoi mit Kestrel steht sie auf der Seite, auf der der japanische Tote fällt, und ist diejenige, die seinen Namen den anderen zuruft, damit er nicht als Zahl endet. In den späteren Missionen sichert sie Wege, trägt Verwundete und bringt den Leuten von Shinju Wasser und Nachrichten, weil sie eine von ihnen ist und die Uniform das nicht ändert. Der Roman erzählt von Kommandantinnen und Listen; Sakura ist der Grund, warum auf diesen Listen Menschen stehen und keine Nummern. Listen: Band 2 Mission 1 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 3 Shindenbutai 300; Band 2 Mission 3 Shindenbutai 150; Band 2 Mission 4 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 300.
 
@@ -7597,43 +7597,43 @@ Vesper ist eine Yáoxiè-Rui-Shi-Drone der Shindenbutai, gebaut für die Stunden
 
 *Freizeitbild: Sakura Hayashi*
 
-## 161. Emil Strandberg
+## 161. Albin Strandberg
 
 **PanOceania (Kestrel) · Firefly, Listen-Verstärkung**
 
-Emil Strandberg ist 29, geboren in einer Hafenstadt auf Neoterra als Sohn schwedischstämmiger Werftarbeiter, und wirkt mit seinen 1,86 Metern, dem hellblonden, kurz geschorenen Haar und den blassen Sommersprossen eher wie ein ruhiger Segellehrer als wie ein Soldat. Eine schmale Narbe zieht sich über seine linke Braue, seine Hände sind von Arbeit und Kälte rau, und er spricht leise, fast bedächtig, selbst wenn um ihn herum alles schreit. Er ist geduldig, trocken humorvoll und stur bis zur Selbstgefährdung, wenn er glaubt, jemand müsse noch herausgeholt werden. Fremde halten ihn für distanziert, seine Kameraden wissen, dass er sich jeden Geburtstag, jede Allergie und jeden Namen der Kinder merkt.
+Albin Strandberg ist 29, geboren in einer Hafenstadt auf Neoterra als Sohn schwedischstämmiger Werftarbeiter, und wirkt mit seinen 1,86 Metern, dem hellblonden, kurz geschorenen Haar und den blassen Sommersprossen eher wie ein ruhiger Segellehrer als wie ein Soldat. Eine schmale Narbe zieht sich über seine linke Braue, seine Hände sind von Arbeit und Kälte rau, und er spricht leise, fast bedächtig, selbst wenn um ihn herum alles schreit. Er ist geduldig, trocken humorvoll und stur bis zur Selbstgefährdung, wenn er glaubt, jemand müsse noch herausgeholt werden. Fremde halten ihn für distanziert, seine Kameraden wissen, dass er sich jeden Geburtstag, jede Allergie und jeden Namen der Kinder merkt.
 
-**Leben und Familie:** Emil wuchs zwischen Containern, Fischhallen und einer Mutter auf, die Nachtschichten als Krankenschwester machte und tagsüber schlief, während sein Vater auf Orbitalwerften monatelang fort war. Seine jüngere Schwester Freya Strandberg lebt noch auf Neoterra, arbeitet als Hafenlotsin und schickt ihm zu jedem Einsatz eine kurze Sprachnachricht, die er erst nach der Rückkehr abhört – ein Aberglaube, den er niemandem erklärt. Verheiratet war er nie, aber seit drei Jahren ist er mit der zivilen Kartografin June Park zusammen, die seine Abwesenheiten hasst und trotzdem seine Wohnung mit Pflanzen füllt, die er regelmäßig fast umbringt. Wenn er heimkommt, kocht er für Freya, June und deren Freunde, repariert Boote im Hafen und schläft die ersten zwei Nächte auf dem Boden, weil ihm ein weiches Bett nach dem Einsatz fremd ist.
+**Leben und Familie:** Albin wuchs zwischen Containern, Fischhallen und einer Mutter auf, die Nachtschichten als Krankenschwester machte und tagsüber schlief, während sein Vater auf Orbitalwerften monatelang fort war. Seine jüngere Schwester Freya Strandberg lebt noch auf Neoterra, arbeitet als Hafenlotsin und schickt ihm zu jedem Einsatz eine kurze Sprachnachricht, die er erst nach der Rückkehr abhört – ein Aberglaube, den er niemandem erklärt. Verheiratet war er nie, aber seit drei Jahren ist er mit der zivilen Kartografin June Park zusammen, die seine Abwesenheiten hasst und trotzdem seine Wohnung mit Pflanzen füllt, die er regelmäßig fast umbringt. Wenn er heimkommt, kocht er für Freya, June und deren Freunde, repariert Boote im Hafen und schläft die ersten zwei Nächte auf dem Boden, weil ihm ein weiches Bett nach dem Einsatz fremd ist.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Emil meldete sich nicht aus Abenteuerlust, sondern weil die Werft, auf der sein Vater fast ums Leben gekommen war, keine Lehrlinge mehr nahm und die Armee der einzige Weg war, eine technische Ausbildung zu bezahlen, ohne die Familie zu verschulden. In der Grundausbildung fiel er nicht durch Schießen auf, sondern dadurch, dass er bei einem Brand in einer Übungsanlage zweimal zurückging, um einen bewusstlosen Kameraden und dann dessen Ausrüstung zu holen – das eine brachte ihm Lob, das andere einen Verweis. Er wurde Firefly, weil er unter Beschuss ruhig blieb, Feuer und Deckung instinktiv las und weil sein Zugführer sagte, Emil sei der Mann, den man schicke, wenn ein Korridor schon verloren aussehe. Sein Kollege und Freund Mats Lindqvist war schneller und ehrgeiziger, aber Mats wollte Karriere und Offiziersschule; Emil wollte nur, dass seine Leute lebend herauskommen, und genau diese unbequeme Priorität machte ihn für die Kestrel-Verstärkungsliste wertvoll. Das Schlechte: Er hat einmal einen Befehl zu spät ausgeführt, weil er einen verwundeten Zivilisten nicht liegen lassen konnte, und trägt die offizielle Rüge bis heute in seiner Akte, ohne sich dafür zu entschuldigen.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Albin meldete sich nicht aus Abenteuerlust, sondern weil die Werft, auf der sein Vater fast ums Leben gekommen war, keine Lehrlinge mehr nahm und die Armee der einzige Weg war, eine technische Ausbildung zu bezahlen, ohne die Familie zu verschulden. In der Grundausbildung fiel er nicht durch Schießen auf, sondern dadurch, dass er bei einem Brand in einer Übungsanlage zweimal zurückging, um einen bewusstlosen Kameraden und dann dessen Ausrüstung zu holen – das eine brachte ihm Lob, das andere einen Verweis. Er wurde Firefly, weil er unter Beschuss ruhig blieb, Feuer und Deckung instinktiv las und weil sein Zugführer sagte, Albin sei der Mann, den man schicke, wenn ein Korridor schon verloren aussehe. Sein Kollege und Freund Mats Lindqvist war schneller und ehrgeiziger, aber Mats wollte Karriere und Offiziersschule; Albin wollte nur, dass seine Leute lebend herauskommen, und genau diese unbequeme Priorität machte ihn für die Kestrel-Verstärkungsliste wertvoll. Das Schlechte: Er hat einmal einen Befehl zu spät ausgeführt, weil er einen verwundeten Zivilisten nicht liegen lassen konnte, und trägt die offizielle Rüge bis heute in seiner Akte, ohne sich dafür zu entschuldigen.
 
 **Preis:** Der Preis ist sein Gehör auf dem rechten Ohr, das nach einer Explosion nur noch dumpf arbeitet, und eine Schulter, die bei Wetterwechsel schmerzt und ihn nachts wach hält. Er hat zwei gute Freunde begraben, deren Namen er nicht laut ausspricht, und er kann keine Feuerwerke mehr ertragen, obwohl er früher den Mittsommerabend liebte. June weiß, dass er manchmal mitten im Satz verstummt, weil ein Geräusch ihn zurück in einen brennenden Gang zieht. Er bleibt trotzdem, weil Weggehen für ihn bedeuten würde, die anderen allein in diesem Gang zu lassen.
 
 **Andenken:** In seiner Brusttasche trägt er einen abgewetzten Messingkompass seines Großvaters, der längst nicht mehr richtig zeigt und den er nie reparieren lassen würde. Dazu kommt ein kleines, von Freya geknotetes blaues Seilarmband, das er vor jedem Einsatz zweimal um das Handgelenk wickelt. Von Mats Lindqvist besitzt er ein Foto aus der Ausbildungszeit, auf dem beide grinsen und keiner ahnt, wie viel sie verlieren werden.
 
-**Beziehungen:** Zu Vivian Cross hat er einen respektvollen, fast väterlich wirkenden Draht, obwohl sie seine Vorgesetzte ist; sie vertraut seinem Urteil, wenn es um Rückzug oder Aushalten geht, und er vertraut ihr, dass sie ihn nicht sinnlos verheizt. Mara Voss kennt ihn aus früheren PanO-Einsätzen und nennt ihn den ruhigen Schweden, was er mit einem knappen Nicken quittiert. Mit Teresa Almeida verbindet ihn eine stille Einsatzfreundschaft: Sie deckt die schwere Linie, er hält die Flanke, und beide wissen ohne Worte, wann der andere nachladen oder sich zurückziehen muss. Privat ist June Park sein Anker, Freya seine ehrlichste Kritikerin und Mats, der inzwischen anderswo dient, der einzige, dem er auch die hässlichen Einsätze ohne Beschönigung erzählt.
+**Beziehungen:** Zu Vivian Cross hat er einen respektvollen, fast väterlich wirkenden Draht, obwohl sie seine Vorgesetzte ist; sie vertraut seinem Urteil, wenn es um Rückzug oder Aushalten geht, und er vertraut ihr, dass sie ihn nicht sinnlos verheizt. Mara Voss kennt ihn aus früheren PanO-Einsätzen und nennt ihn den ruhigen Schweden, was er mit einem knappen Nicken quittiert. Mit Teresa Guerra verbindet ihn eine stille Einsatzfreundschaft: Sie deckt die schwere Linie, er hält die Flanke, und beide wissen ohne Worte, wann der andere nachladen oder sich zurückziehen muss. Privat ist June Park sein Anker, Freya seine ehrlichste Kritikerin und Mats, der inzwischen anderswo dient, der einzige, dem er auch die hässlichen Einsätze ohne Beschönigung erzählt.
 
-**Hierarchie:** Über ihm stehen, von oben nach unten: Vivian Cross als Kestrel-Führung, Mara Voss als erfahrene PanO-Kommandeurin im gemeinsamen Verbund und Sergeant Carla Braga als unmittelbare Zugführerin, die seine Einsätze freigibt und seine Rüge in der Akte kennt. Unter ihm stehen Corporal Jonah Reyes, der seine Feuersektoren übernimmt, wenn Emil verwundete Kameraden herauszieht, Private Aisha Bello, die er seit ihrem ersten Einsatz unter seine Fittiche genommen hat, und Private Tom Eriksen, ein junger Neoterranischer Rekrut, dem Emil beibringt, erst zu atmen und dann zu schießen. Er gibt Befehle selten laut; wer unter ihm dient, lernt, auf seine Handzeichen zu achten.
+**Hierarchie:** Über ihm stehen, von oben nach unten: Vivian Cross als Kestrel-Führung, Mara Voss als erfahrene PanO-Kommandeurin im gemeinsamen Verbund und Sergeant Carla Braga als unmittelbare Zugführerin, die seine Einsätze freigibt und seine Rüge in der Akte kennt. Unter ihm stehen Corporal Jonah Reyes, der seine Feuersektoren übernimmt, wenn Albin verwundete Kameraden herauszieht, Private Aisha Bello, die er seit ihrem ersten Einsatz unter seine Fittiche genommen hat, und Private Tom Eriksen, ein junger Neoterranischer Rekrut, dem Albin beibringt, erst zu atmen und dann zu schießen. Er gibt Befehle selten laut; wer unter ihm dient, lernt, auf seine Handzeichen zu achten.
 
-**Roman: Listen-Verstärkung:** In Band 2 tritt Emil in allen fünf Kestrel-Missionen als Listen-Verstärkung der Linie 2 auf, als Firefly an der Flanke und in den Gängen, in denen Feuer, Rauch und enge Deckung den Kampf entscheiden. Er ist kein Held der großen Reden, sondern der Mann im Hintergrund, der einen Korridor hält, während die Hauptfiguren weiterziehen, und der nach dem Gefecht die Verwundeten zählt. Wer genau liest, findet ihn in den Momenten, in denen jemand ruhig bleiben muss, damit andere nicht in Panik geraten. Er widerspricht dem Roman nicht, er füllt die Lücken zwischen seinen Szenen mit der Arbeit, die sonst niemand sieht. Listen: Band 2 Mission 1 Kestrel 300; Band 2 Mission 2 Kestrel 300; Band 2 Mission 3 Kestrel 300; Band 2 Mission 4 Kestrel 300; Band 2 Mission 5 Kestrel 300.
+**Roman: Listen-Verstärkung:** In Band 2 tritt Albin in allen fünf Kestrel-Missionen als Listen-Verstärkung der Linie 2 auf, als Firefly an der Flanke und in den Gängen, in denen Feuer, Rauch und enge Deckung den Kampf entscheiden. Er ist kein Held der großen Reden, sondern der Mann im Hintergrund, der einen Korridor hält, während die Hauptfiguren weiterziehen, und der nach dem Gefecht die Verwundeten zählt. Wer genau liest, findet ihn in den Momenten, in denen jemand ruhig bleiben muss, damit andere nicht in Panik geraten. Er widerspricht dem Roman nicht, er füllt die Lücken zwischen seinen Szenen mit der Arbeit, die sonst niemand sieht. Listen: Band 2 Mission 1 Kestrel 300; Band 2 Mission 2 Kestrel 300; Band 2 Mission 3 Kestrel 300; Band 2 Mission 4 Kestrel 300; Band 2 Mission 5 Kestrel 300.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Neue Sektor-Armee im Sandtrap-Rahmen auf Shinju; ihre Linie kreuzt in Band 2 die Shindenbutai und Mara, die befohlen kommt, nicht eingeladen.
 
-**Freizeit:** In der Freizeit trägt Emil verwaschene Jeans, einen dunkelblauen Wollpullover und Boots, die schon bessere Jahre gesehen haben, und er segelt mit Freya und June auf einem alten, selbst restaurierten Boot vor der Küste Neoterras. Er kocht langsam und gut, spielt mit Hafenarbeitern Karten um kleine Einsätze und verliert absichtlich, wenn ein junger Kollege einen schlechten Monat hatte. Mit Teresa Almeida und anderen Kestrel-Kameraden geht er in eine kleine Bar am Hafen, wo er meist der Fahrer, der Zuhörer und derjenige ist, der alle sicher nach Hause bringt. Sein Hobby ist das Restaurieren alter Navigationsgeräte, die er in seiner Wohnung auf einem Regal sammelt, obwohl June schwört, sie würden nachts ticken. Ohne Waffe und Rüstung wirkt er weicher, lacht öfter und lässt sich von Freya gnadenlos wegen seiner Pflanzen aufziehen.
+**Freizeit:** In der Freizeit trägt Albin verwaschene Jeans, einen dunkelblauen Wollpullover und Boots, die schon bessere Jahre gesehen haben, und er segelt mit Freya und June auf einem alten, selbst restaurierten Boot vor der Küste Neoterras. Er kocht langsam und gut, spielt mit Hafenarbeitern Karten um kleine Einsätze und verliert absichtlich, wenn ein junger Kollege einen schlechten Monat hatte. Mit Teresa Guerra und anderen Kestrel-Kameraden geht er in eine kleine Bar am Hafen, wo er meist der Fahrer, der Zuhörer und derjenige ist, der alle sicher nach Hause bringt. Sein Hobby ist das Restaurieren alter Navigationsgeräte, die er in seiner Wohnung auf einem Regal sammelt, obwohl June schwört, sie würden nachts ticken. Ohne Waffe und Rüstung wirkt er weicher, lacht öfter und lässt sich von Freya gnadenlos wegen seiner Pflanzen aufziehen.
 
 **Prompt-Profil:** 29-year-old Swedish-Neoterran man, 186 cm, athletic lean build, short cropped pale blond hair, pale freckled skin, grey-blue eyes, narrow scar over left eyebrow, rough hands, calm serious expression, adult
 
-![Referenzbild Emil Strandberg](../bilder/referenz/sheet-161.webp)
+![Referenzbild Albin Strandberg](../bilder/referenz/sheet-161.webp)
 
-*Referenzbild: Emil Strandberg*
+*Referenzbild: Albin Strandberg*
 
-![Stimmungsbild Emil Strandberg](../bilder/stimmung/sheet-161.webp)
+![Stimmungsbild Albin Strandberg](../bilder/stimmung/sheet-161.webp)
 
-*Stimmungsbild: Emil Strandberg im Einsatz*
+*Stimmungsbild: Albin Strandberg im Einsatz*
 
-![Freizeitbild Emil Strandberg](../bilder/freizeit/sheet-161-freizeit.webp)
+![Freizeitbild Albin Strandberg](../bilder/freizeit/sheet-161-freizeit.webp)
 
-*Freizeitbild: Emil Strandberg*
+*Freizeitbild: Albin Strandberg*
 
 ## 162. Ryo Fujita
 
@@ -7643,15 +7643,15 @@ Ryo Fujita ist 26, geboren in einer engen Wohnsiedlung auf einem japanischen Kol
 
 **Leben und Familie:** Ryo wuchs als zweiter Sohn eines Elektrikers und einer Lehrerin auf, in einer Wohnung, in der sein älterer Bruder Kenji Fujita immer der Vernünftige war und Ryo derjenige, der Radios auseinanderbaute und nicht wieder zusammenbekam. Seine Eltern leben noch, schreiben ihm kurze, förmliche Nachrichten und schicken ihm zu Neujahr getrockneten Fisch, den seine Kameraden ihm regelmäßig wegessen. Eine feste Beziehung hat er nicht; da war einmal eine Sanitäterin namens Hana Sato, mit der er noch freundschaftlich schreibt und die ihm sagt, er solle endlich erwachsen werden, was er lachend ablehnt. Zu Hause ist er der Sohn, der bei Besuchen die Lampen repariert, mit Kenjis Kindern spielt und nach drei Tagen unruhig wird, weil ihm die Enge der Siedlung den Atem nimmt.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Ryo ging zur Shindenbutai, weil er dem Leben seines Vaters entkommen wollte, ohne seine Familie zu verraten, und weil ein Rekrutierer ihm versprach, er würde die Sterne sehen statt nur Habitatwände. In der Ausbildung war er kein Musterschüler, aber er fand jeden Fehler in einer Sicherung, jeden toten Winkel und jeden Weg durch ein Gelände, den die Ausbilder übersehen hatten. Er wurde als Tanuki und Keisotsu-Ersatz in die Linie 2 genommen, weil er vielseitig war: schießen, sichern, reparieren, improvisieren, und weil er unter Druck eher ruhiger als lauter wurde. Sein Kamerad Daichi Mori war disziplinierter und hätte die Beförderung eher verdient, aber Daichi fror einmal in einer Übung ein, als ein simulierter Zivilist schrie, während Ryo handelte und danach erst zitterte. Das Gute an ihm ist seine Verlässlichkeit im Chaos, das Schlechte seine Ungeduld mit sinnlosen Befehlen, die ihm schon zwei Strafdienste und einen sehr langen Vortrag von Akari Tanabe eingebracht hat.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Ryo ging zur Shindenbutai, weil er dem Leben seines Vaters entkommen wollte, ohne seine Familie zu verraten, und weil ein Rekrutierer ihm versprach, er würde die Sterne sehen statt nur Habitatwände. In der Ausbildung war er kein Musterschüler, aber er fand jeden Fehler in einer Sicherung, jeden toten Winkel und jeden Weg durch ein Gelände, den die Ausbilder übersehen hatten. Er wurde als Tanuki und Keisotsu-Ersatz in die Linie 2 genommen, weil er vielseitig war: schießen, sichern, reparieren, improvisieren, und weil er unter Druck eher ruhiger als lauter wurde. Sein Kamerad Daichi Mori war disziplinierter und hätte die Beförderung eher verdient, aber Daichi fror einmal in einer Übung ein, als ein simulierter Zivilist schrie, während Ryo handelte und danach erst zitterte. Das Gute an ihm ist seine Verlässlichkeit im Chaos, das Schlechte seine Ungeduld mit sinnlosen Befehlen, die ihm schon zwei Strafdienste und einen sehr langen Vortrag von Akari Shimada eingebracht hat.
 
 **Preis:** Der Preis ist eine linke Hand, die nach einer Verletzung bei Kälte taub wird, und ein Schlaf, der in fremden Räumen nur in kurzen Stücken kommt. Er hat einen Freund aus der Grundausbildung verloren und trägt dessen Namen in seinem Notizbuch, auf der letzten Seite, die er niemandem zeigt. Seine Eltern altern, während er fort ist, und Kenji übernimmt zu Hause alles, was eigentlich auch Ryos Aufgabe wäre. Manchmal fragt er sich, ob er wirklich die Sterne sehen wollte oder nur weg von der Enge, und ob Weglaufen als Grund reicht, um zu bleiben.
 
 **Andenken:** Ryo trägt einen kleinen, aus Holz geschnitzten Tanuki-Anhänger, den ihm seine Mutter bei der Verabschiedung in die Hand gedrückt hat, halb Glücksbringer, halb Mahnung, nicht zu frech zu werden. In seinem Rucksack liegt ein zerlesenes Taschenbuch mit alten Seefahrergeschichten, dessen Seiten er mit Notizen vollgeschrieben hat. Von Hana Sato besitzt er ein Foto, auf dem beide in Zivil vor einem Bahnhof lachen, und er hat es nie weggeworfen, obwohl er so tut, als bedeute es nichts.
 
-**Beziehungen:** Akari Tanabe ist für ihn Vorgesetzte, Vorbild und gelegentlich die Stimme in seinem Kopf, die ihn davon abhält, etwas Dummes zu tun; er respektiert sie mehr, als er zugeben würde. Mit Daichi Mori verbindet ihn eine ehrliche Rivalität ohne Neid, sie decken einander im Einsatz und streiten in der Freizeit über alles andere. Seine Kameradin Yui Nakamura ist die einzige, die seine schlechten Witze mit noch schlechteren beantwortet, und mit ihr teilt er die Nachtschichten und den letzten Kaffee. Privat stehen ihm Kenji, der große Bruder, und Hana, die Freundin aus einem anderen Leben, am nächsten, auch wenn beide ihn für einen unverbesserlichen Wegläufer halten.
+**Beziehungen:** Akari Shimada ist für ihn Vorgesetzte, Vorbild und gelegentlich die Stimme in seinem Kopf, die ihn davon abhält, etwas Dummes zu tun; er respektiert sie mehr, als er zugeben würde. Mit Daichi Mori verbindet ihn eine ehrliche Rivalität ohne Neid, sie decken einander im Einsatz und streiten in der Freizeit über alles andere. Seine Kameradin Yui Nakamura ist die einzige, die seine schlechten Witze mit noch schlechteren beantwortet, und mit ihr teilt er die Nachtschichten und den letzten Kaffee. Privat stehen ihm Kenji, der große Bruder, und Hana, die Freundin aus einem anderen Leben, am nächsten, auch wenn beide ihn für einen unverbesserlichen Wegläufer halten.
 
-**Hierarchie:** Über ihm stehen, von oben nach unten: Akari Tanabe als Shindenbutai-Führung, Hauptmann Ren Ishikawa als Kompaniechef, der Ryos Improvisationen duldet, solange sie funktionieren, und Sergeant Mei Kobayashi als unmittelbare Gruppenführerin, die ihn mit einem Blick zur Ordnung ruft. Unter ihm stehen Private Sota Hamada, ein junger Rekrut, dem Ryo das Sichern von Räumen beibringt, Private Aoi Taniguchi, die schneller schießt als er und das auch weiß, und der technische Gehilfe Haru Endo, der Ryos Reparaturen kontrolliert und seine Notizen in lesbare Form bringt. Ryo führt nicht durch Lautstärke, sondern indem er vormacht, was er verlangt, und Fehler zuerst bei sich sucht.
+**Hierarchie:** Über ihm stehen, von oben nach unten: Akari Shimada als Shindenbutai-Führung, Hauptmann Ren Ishikawa als Kompaniechef, der Ryos Improvisationen duldet, solange sie funktionieren, und Sergeant Mei Kobayashi als unmittelbare Gruppenführerin, die ihn mit einem Blick zur Ordnung ruft. Unter ihm stehen Private Sota Hamada, ein junger Rekrut, dem Ryo das Sichern von Räumen beibringt, Private Aoi Taniguchi, die schneller schießt als er und das auch weiß, und der technische Gehilfe Haru Endo, der Ryos Reparaturen kontrolliert und seine Notizen in lesbare Form bringt. Ryo führt nicht durch Lautstärke, sondern indem er vormacht, was er verlangt, und Fehler zuerst bei sich sucht.
 
 **Roman: Listen-Verstärkung:** In Band 2 erscheint Ryo in allen fünf Shindenbutai-Missionen als Listen-Verstärkung der Linie 2, als Tanuki und Keisotsu-Ersatz dort, wo die Linie dünn wird und jemand einen Gang, eine Tür oder eine Flanke halten muss. Er ist der Statist, der im Hintergrund eine Sicherung repariert, einen Kameraden warnt oder einen Rückzug deckt, während die Hauptfiguren die Entscheidung suchen. Seine Anwesenheit erklärt, warum die Shindenbutai-Linie in diesen Missionen nicht bricht, auch wenn der Roman ihn nicht in den Mittelpunkt stellt. Er bleibt bewusst eine Figur am Rand, deren Arbeit man erst bemerkt, wenn sie fehlt. Listen: Band 2 Mission 1 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 3 Shindenbutai 300; Band 2 Mission 4 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 300.
 
@@ -7673,21 +7673,21 @@ Ryo Fujita ist 26, geboren in einer engen Wohnsiedlung auf einem japanischen Kol
 
 *Freizeitbild: Ryo Fujita*
 
-## 163. Teresa Almeida
+## 163. Teresa Guerra
 
 **PanOceania (Kestrel) · Griffin, Listen-Verstärkung**
 
-Teresa Almeida ist 34, geboren in Lissabon auf der Erde und aufgewachsen zwischen dem Atlantik und den engen Gassen eines Viertels, in dem jeder jeden kannte, und sie bringt diese Wärme auch in Uniform mit. Sie ist 1,78 Meter groß, kräftig gebaut, mit dunkelbraunem, lockigem Haar, das sie im Dienst streng zurückbindet, olivfarbener Haut und braunen Augen, die schnell zwischen Ernst und Lachen wechseln. Eine alte Verletzung hat eine feine Linie an ihrem Kinn hinterlassen, und ihre Stimme ist tief und tragfähig, gemacht dafür, in Lärm gehört zu werden. Teresa ist direkt, fürsorglich und ungeduldig mit Ausreden, besonders den eigenen.
+Teresa Guerra ist 34, geboren in Lissabon auf der Erde und aufgewachsen zwischen dem Atlantik und den engen Gassen eines Viertels, in dem jeder jeden kannte, und sie bringt diese Wärme auch in Uniform mit. Sie ist 1,78 Meter groß, kräftig gebaut, mit dunkelbraunem, lockigem Haar, das sie im Dienst streng zurückbindet, olivfarbener Haut und braunen Augen, die schnell zwischen Ernst und Lachen wechseln. Eine alte Verletzung hat eine feine Linie an ihrem Kinn hinterlassen, und ihre Stimme ist tief und tragfähig, gemacht dafür, in Lärm gehört zu werden. Teresa ist direkt, fürsorglich und ungeduldig mit Ausreden, besonders den eigenen.
 
-**Leben und Familie:** Teresa ist die älteste von drei Schwestern, ihre Mutter war Köchin in einer Schulkantine, ihr Vater Hafenarbeiter, und zu Hause wurde laut gelacht, laut gestritten und immer für zu viele Leute gekocht. Ihre Schwestern Inês Almeida und Marta Almeida leben noch in Portugal, schreiben ihr täglich in einen Familienchat, den sie im Einsatz stummschaltet und danach stundenlang nachliest. Sie war einmal verheiratet, mit einem zivilen Ingenieur namens Paulo Sousa, und die Scheidung war ohne Hass, aber mit dem Eingeständnis, dass ihre Abwesenheiten eine Ehe aushöhlen. Heute gibt es jemanden, die Ärztin Clara Mendes, mit der sie langsam und vorsichtig etwas aufbaut, das nicht beim nächsten Einsatz zerbrechen soll. Wenn Teresa heimkommt, steht sie in der Küche ihrer Mutter, lässt sich füttern und tut so, als wäre sie nicht diejenige, die sonst Befehle gibt.
+**Leben und Familie:** Teresa ist die älteste von drei Schwestern, ihre Mutter war Köchin in einer Schulkantine, ihr Vater Hafenarbeiter, und zu Hause wurde laut gelacht, laut gestritten und immer für zu viele Leute gekocht. Ihre Schwestern Inês Guerra und Marta Guerra leben noch in Portugal, schreiben ihr täglich in einen Familienchat, den sie im Einsatz stummschaltet und danach stundenlang nachliest. Sie war einmal verheiratet, mit einem zivilen Ingenieur namens Paulo Sousa, und die Scheidung war ohne Hass, aber mit dem Eingeständnis, dass ihre Abwesenheiten eine Ehe aushöhlen. Heute gibt es jemanden, die Ärztin Benedita Faria, mit der sie langsam und vorsichtig etwas aufbaut, das nicht beim nächsten Einsatz zerbrechen soll. Wenn Teresa heimkommt, steht sie in der Küche ihrer Mutter, lässt sich füttern und tut so, als wäre sie nicht diejenige, die sonst Befehle gibt.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Teresa meldete sich, weil sie als Jugendliche in einem Erdbebeneinsatz Helferinnen in PanO-Uniform gesehen hatte und beschloss, die Frau zu werden, die bleibt, wenn andere rennen. Sie war nie die Schnellste, aber sie trug Lasten, Verwundete und Verantwortung weiter als alle anderen, und in der schweren Linie fand sie ihren Platz als Griffin, wo Standhalten wichtiger ist als Glanz. Ihr Kollege und Freund Bruno Costa war der bessere Schütze und hätte die Stelle bekommen können, aber Bruno wollte nach zwei Einsätzen nach Hause zu seinen Kindern, während Teresa bereit war, die Linie auch im dritten und vierten Einsatz zu halten. Das Gute an ihr ist ihre Verlässlichkeit unter Beschuss, das Schlechte ihr Stolz: Sie meldet Verletzungen zu spät, trägt zu viel selbst und musste einmal von Emil Strandberg fast aus einer Stellung gezogen werden, weil sie einen Rückzugsbefehl für Feigheit hielt. Seitdem arbeitet sie daran, Gehen nicht mehr mit Aufgeben zu verwechseln.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Teresa meldete sich, weil sie als Jugendliche in einem Erdbebeneinsatz Helferinnen in PanO-Uniform gesehen hatte und beschloss, die Frau zu werden, die bleibt, wenn andere rennen. Sie war nie die Schnellste, aber sie trug Lasten, Verwundete und Verantwortung weiter als alle anderen, und in der schweren Linie fand sie ihren Platz als Griffin, wo Standhalten wichtiger ist als Glanz. Ihr Kollege und Freund Bruno Costa war der bessere Schütze und hätte die Stelle bekommen können, aber Bruno wollte nach zwei Einsätzen nach Hause zu seinen Kindern, während Teresa bereit war, die Linie auch im dritten und vierten Einsatz zu halten. Das Gute an ihr ist ihre Verlässlichkeit unter Beschuss, das Schlechte ihr Stolz: Sie meldet Verletzungen zu spät, trägt zu viel selbst und musste einmal von Albin Strandberg fast aus einer Stellung gezogen werden, weil sie einen Rückzugsbefehl für Feigheit hielt. Seitdem arbeitet sie daran, Gehen nicht mehr mit Aufgeben zu verwechseln.
 
-**Preis:** Der Preis sitzt in ihrem Rücken, der nach Jahren schwerer Ausrüstung jeden Morgen protestiert, und in den Nächten, in denen sie von einem eingestürzten Gebäude träumt, aus dem sie nicht alle herausbekam. Sie hat eine Ehe verloren, Geburtstage und Taufen verpasst und weiß, dass ihre Mutter älter wird, während sie auf anderen Welten Linien hält. Clara Mendes fragt sie manchmal, ob Teresa sich ein Leben ohne Einsatz überhaupt vorstellen kann, und Teresa hat darauf keine ehrliche Antwort. Sie bleibt, weil ihre Kameraden sich auf sie verlassen, und weil sie sich selbst noch nicht verziehen hat, dass sie einmal zu spät kam.
+**Preis:** Der Preis sitzt in ihrem Rücken, der nach Jahren schwerer Ausrüstung jeden Morgen protestiert, und in den Nächten, in denen sie von einem eingestürzten Gebäude träumt, aus dem sie nicht alle herausbekam. Sie hat eine Ehe verloren, Geburtstage und Taufen verpasst und weiß, dass ihre Mutter älter wird, während sie auf anderen Welten Linien hält. Benedita Faria fragt sie manchmal, ob Teresa sich ein Leben ohne Einsatz überhaupt vorstellen kann, und Teresa hat darauf keine ehrliche Antwort. Sie bleibt, weil ihre Kameraden sich auf sie verlassen, und weil sie sich selbst noch nicht verziehen hat, dass sie einmal zu spät kam.
 
 **Andenken:** In ihrer Ausrüstung steckt ein kleines, von ihrer Mutter besticktes Taschentuch mit einem blauen Anker, das sie nie benutzt und nie weglegt. Dazu trägt sie eine schlichte Silberkette ihrer Großmutter und ein Foto ihrer Schwestern vor dem Haus in Lissabon, auf dem alle drei lachen und keine Uniform zu sehen ist. Von Bruno Costa hat sie einen abgewetzten Glückswürfel, den er ihr bei seinem Abschied gab, mit den Worten, sie brauche ihn mehr als er.
 
-**Beziehungen:** Vivian Cross vertraut ihr die schweren Abschnitte an, und Teresa respektiert an Vivian, dass sie keine Menschen für Kartenpunkte opfert. Mara Voss kennt sie aus früheren PanO-Verbänden und ist für sie ein Maßstab an Ruhe, den sie selbst erst lernen musste. Mit Emil Strandberg teilt sie die stille Sprache der Flanke: ein Blick, ein Nicken, und beide wissen, wer hält und wer sich bewegt. Privat sind Inês und Marta ihre Erdung, Clara Mendes ihre vorsichtige Zukunft und Bruno Costa der Freund, der ihr aus dem zivilen Leben schreibt, wie es sich anfühlt, morgens ohne Alarm aufzuwachen.
+**Beziehungen:** Vivian Cross vertraut ihr die schweren Abschnitte an, und Teresa respektiert an Vivian, dass sie keine Menschen für Kartenpunkte opfert. Mara Voss kennt sie aus früheren PanO-Verbänden und ist für sie ein Maßstab an Ruhe, den sie selbst erst lernen musste. Mit Albin Strandberg teilt sie die stille Sprache der Flanke: ein Blick, ein Nicken, und beide wissen, wer hält und wer sich bewegt. Privat sind Inês und Marta ihre Erdung, Benedita Faria ihre vorsichtige Zukunft und Bruno Costa der Freund, der ihr aus dem zivilen Leben schreibt, wie es sich anfühlt, morgens ohne Alarm aufzuwachen.
 
 **Hierarchie:** Über ihr stehen, von oben nach unten: Vivian Cross als Kestrel-Führung, Mara Voss als erfahrene PanO-Kommandeurin im gemeinsamen Verbund und Sergeant Carla Braga als unmittelbare Zugführerin, die Teresa die schweren Sektoren zuweist und ihre Verletzungen im Blick behält. Unter ihr stehen Corporal Felix Wagner, der ihre Munition und ihre Rückzugswege organisiert, Private Lucia Ferreira, eine junge Soldatin aus Portugal, die Teresa wie eine jüngere Schwester behandelt und härter trainiert als alle anderen, und Private Owen Murphy, der unter ihrem Kommando gelernt hat, auch unter Beschuss langsam zu atmen. Teresa führt laut, klar und mit Humor, und wer unter ihr dient, weiß, dass sie niemanden zurücklässt, aber auch keine Dummheit durchgehen lässt.
 
@@ -7695,21 +7695,21 @@ Teresa Almeida ist 34, geboren in Lissabon auf der Erde und aufgewachsen zwische
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Neue Sektor-Armee im Sandtrap-Rahmen auf Shinju; ihre Linie kreuzt in Band 2 die Shindenbutai und Mara, die befohlen kommt, nicht eingeladen.
 
-**Freizeit:** In der Freizeit trägt Teresa helle Blusen, dunkle Hosen oder ein Sommerkleid, wenn das Klima es erlaubt, und sie kocht für Freunde große Töpfe portugiesischer Hausmannskost, bei denen niemand hungrig oder nüchtern nach Hause geht. Mit Emil Strandberg und anderen Kestrel-Kameraden sitzt sie in Hafenbars, singt alte Fado-Lieder, wenn sie genug getrunken hat, und gewinnt beim Kartenspiel, weil sie Gesichter liest wie Einsatzkarten. Clara Mendes nimmt sie mit in Buchläden und kleine Theater, wo Teresa erstaunlich still wird und danach stundenlang über das Gesehene spricht. Ihr Hobby ist Schwimmen im offenen Wasser, früh morgens, allein, wenn die Welt noch leer ist. Ohne Waffe und Rüstung ist sie warm, laut lachend und die Freundin, die jeden Geburtstag im Kreis mit einem selbstgebackenen Kuchen feiert.
+**Freizeit:** In der Freizeit trägt Teresa helle Blusen, dunkle Hosen oder ein Sommerkleid, wenn das Klima es erlaubt, und sie kocht für Freunde große Töpfe portugiesischer Hausmannskost, bei denen niemand hungrig oder nüchtern nach Hause geht. Mit Albin Strandberg und anderen Kestrel-Kameraden sitzt sie in Hafenbars, singt alte Fado-Lieder, wenn sie genug getrunken hat, und gewinnt beim Kartenspiel, weil sie Gesichter liest wie Einsatzkarten. Benedita Faria nimmt sie mit in Buchläden und kleine Theater, wo Teresa erstaunlich still wird und danach stundenlang über das Gesehene spricht. Ihr Hobby ist Schwimmen im offenen Wasser, früh morgens, allein, wenn die Welt noch leer ist. Ohne Waffe und Rüstung ist sie warm, laut lachend und die Freundin, die jeden Geburtstag im Kreis mit einem selbstgebackenen Kuchen feiert.
 
 **Prompt-Profil:** 34-year-old Portuguese woman, 178 cm, strong athletic build, dark brown curly hair tied back, olive skin, brown eyes, fine scar on chin, warm direct expression, adult
 
-![Referenzbild Teresa Almeida](../bilder/referenz/sheet-163.webp)
+![Referenzbild Teresa Guerra](../bilder/referenz/sheet-163.webp)
 
-*Referenzbild: Teresa Almeida*
+*Referenzbild: Teresa Guerra*
 
-![Stimmungsbild Teresa Almeida](../bilder/stimmung/sheet-163.webp)
+![Stimmungsbild Teresa Guerra](../bilder/stimmung/sheet-163.webp)
 
-*Stimmungsbild: Teresa Almeida im Einsatz*
+*Stimmungsbild: Teresa Guerra im Einsatz*
 
-![Freizeitbild Teresa Almeida](../bilder/freizeit/sheet-163-freizeit.webp)
+![Freizeitbild Teresa Guerra](../bilder/freizeit/sheet-163-freizeit.webp)
 
-*Freizeitbild: Teresa Almeida*
+*Freizeitbild: Teresa Guerra*
 
 ## 164. Nils Bergström
 
@@ -7749,13 +7749,13 @@ Nils Bergström ist 31, geboren in einer Kleinstadt auf Neoterra in einer Famili
 
 *Freizeitbild: Nils Bergström*
 
-## 165. Marco Reyes
+## 165. Marco Villalba
 
 **Nomads · Kundschafter**
 
 34 Jahre, vom Nomadenschiff Corregidor. Er wirkt locker und witzig, zählt aber ständig Ausgänge und Fluchtwege.
 
-**Weiteres:** Marco Reyes ist 34 Jahre alt, in einer Dockarbeiterfamilie auf dem Nomadenschiff Corregidor aufgewachsen und spricht Spanisch mit dem harten Akzent der Werftdecks. Er ist schlank, drahtig und schneller, als er aussieht, mit dunklen Locken, einem Drei-Tage-Bart und einer feinen Narbe durch die linke Augenbraue. Marco wirkt locker und witzig, zählt aber ununterbrochen Ausgänge, Kameras und Fluchtwege. Wer ihn für einen Sprücheklopfer hält, merkt meist zu spät, dass er längst weg ist. (Einordnung: Nomads · Coyotes, Recon And Maneuver Team, Listen-Verstärkung)
+**Weiteres:** Marco Villalba ist 34 Jahre alt, in einer Dockarbeiterfamilie auf dem Nomadenschiff Corregidor aufgewachsen und spricht Spanisch mit dem harten Akzent der Werftdecks. Er ist schlank, drahtig und schneller, als er aussieht, mit dunklen Locken, einem Drei-Tage-Bart und einer feinen Narbe durch die linke Augenbraue. Marco wirkt locker und witzig, zählt aber ununterbrochen Ausgänge, Kameras und Fluchtwege. Wer ihn für einen Sprücheklopfer hält, merkt meist zu spät, dass er längst weg ist. (Einordnung: Nomads · Coyotes, Recon And Maneuver Team, Listen-Verstärkung)
 
 **Leben und Familie:** Sein Vater reparierte Außenhüllen, seine Mutter führte eine kleine Kantine für Schichtarbeiter, und beide leben noch auf Corregidor, wo Marco jede freie Kabine als Gästezimmer für Verwandte betrachtet. Er hat eine jüngere Schwester, Elena, die als Sanitäterin auf einem Handelsschiff fährt und ihm regelmäßig vorwirft, sich nie zu melden. Verheiratet ist er nicht; eine lange Beziehung zerbrach daran, dass er nach jedem Einsatz erst einmal drei Tage verschwand, statt nach Hause zu kommen. Heute schickt er seiner Mutter Geld, seiner Schwester Nachrichten und sich selbst seltener Ruhe, als gut wäre.
 
@@ -7777,17 +7777,17 @@ Nils Bergström ist 31, geboren in einer Kleinstadt auf Neoterra in einer Famili
 
 **Prompt-Profil:** 34-year-old Latino man from a Nomad generation ship, lean wiry athletic build, warm brown skin, dark curly medium hair, short three-day beard, fine scar through left eyebrow, alert brown eyes, quick wry smile, adult, photorealistic sci-fi character portrait, portrait orientation, no text, no logo
 
-![Referenzbild Marco Reyes](../bilder/referenz/sheet-165.webp)
+![Referenzbild Marco Villalba](../bilder/referenz/sheet-165.webp)
 
-*Referenzbild: Marco Reyes*
+*Referenzbild: Marco Villalba*
 
-![Stimmungsbild Marco Reyes](../bilder/stimmung/sheet-165.webp)
+![Stimmungsbild Marco Villalba](../bilder/stimmung/sheet-165.webp)
 
-*Stimmungsbild: Marco Reyes im Einsatz*
+*Stimmungsbild: Marco Villalba im Einsatz*
 
-![Freizeitbild Marco Reyes](../bilder/freizeit/sheet-165-freizeit.webp)
+![Freizeitbild Marco Villalba](../bilder/freizeit/sheet-165-freizeit.webp)
 
-*Freizeitbild: Marco Reyes*
+*Freizeitbild: Marco Villalba*
 
 ## 166. Zoe Ferreira
 
@@ -7803,7 +7803,7 @@ Zoe Ferreira ist 29 Jahre alt, Tochter einer portugiesisch-brasilianischen Mecha
 
 **Andenken:** Sie besitzt den alten Schraubenschlüssel ihres Großvaters, blank gerieben von Jahrzehnten Arbeit, und ein Foto von Inês, das sie nie in der Rüstung, sondern immer in ihrer zivilen Jacke trägt. Außerdem hat sie eine kleine, verbeulte Patronenhülse von ihrem ersten Einsatz, nicht als Trophäe, sondern als Erinnerung daran, dass sie damals gezittert hat.
 
-**Beziehungen:** Lucia vertraut Zoe als Anker der Liste, Tobias schätzt ihre Ehrlichkeit, und Solana weiß, dass Zoe einen Rückzug deckt, ohne darüber zu diskutieren. Mit Marco Reyes verbindet sie ein freundschaftliches Necken: Er ist der Wind, sie ist die Wand. Inês ist der einzige Mensch, vor dem Zoe zugibt, wenn sie Angst hat.
+**Beziehungen:** Lucia vertraut Zoe als Anker der Liste, Tobias schätzt ihre Ehrlichkeit, und Solana weiß, dass Zoe einen Rückzug deckt, ohne darüber zu diskutieren. Mit Marco Villalba verbindet sie ein freundschaftliches Necken: Er ist der Wind, sie ist die Wand. Inês ist der einzige Mensch, vor dem Zoe zugibt, wenn sie Angst hat.
 
 **Hierarchie:** Über Zoe stehen in der Liste Solana als unmittelbare Koordinatorin, darüber Tobias und an der Spitze Lucia. Unter ihr stehen die Brigada-Soldaten Paulo Mendes, Ingrid Sørensen und der junge Waffentechniker Leo Fischer, die sie im Einsatz wie eine ältere Schwester zusammenhält.
 
@@ -7841,9 +7841,9 @@ Ivan Petrov ist 41 Jahre alt, auf Bakunin geboren und in den engen, lauten Wohnr
 
 **Andenken:** Er besitzt die alte Dienstmarke seines ersten Jahres, ein Schachspiel aus dunklem Holz, das sein Vater selbst geschnitzt hat, und einen Brief von Masha, den sie ihm als Kind schrieb und den er nie wegwerfen wird. Außerdem trägt er eine einfache Armbanduhr, die Anna ihm geschenkt hat und die er reparieren lässt, statt sie zu ersetzen.
 
-**Beziehungen:** Lucia schätzt Ivan als Stimme der Vernunft, Tobias nutzt ihn als Vermittler, wenn die Liste mit Zivilisten zu tun hat, und Solana vertraut seinem Urteil über Menschen mehr als jedem Sensor. Mit Zoe Ferreira verbindet ihn ruhiger Respekt, mit Marco Reyes ein väterliches Kopfschütteln. Anna und Masha bleiben seine Familie, auch wenn sie nicht mehr unter einem Dach leben.
+**Beziehungen:** Lucia schätzt Ivan als Stimme der Vernunft, Tobias nutzt ihn als Vermittler, wenn die Liste mit Zivilisten zu tun hat, und Solana vertraut seinem Urteil über Menschen mehr als jedem Sensor. Mit Zoe Ferreira verbindet ihn ruhiger Respekt, mit Marco Villalba ein väterliches Kopfschütteln. Anna und Masha bleiben seine Familie, auch wenn sie nicht mehr unter einem Dach leben.
 
-**Hierarchie:** Über Ivan stehen in der Liste Solana als unmittelbare Ansprechpartnerin, darüber Tobias und an der Spitze Lucia. Unter ihm stehen die Moderatoren Petra Lindqvist, Samuel Okafor und die junge Streifenführerin Yuki Mori, die er vor allem darin schult, erst zu reden und dann zu handeln.
+**Hierarchie:** Über Ivan stehen in der Liste Solana als unmittelbare Ansprechpartnerin, darüber Tobias und an der Spitze Lucia. Unter ihm stehen die Moderatoren Petra Lindqvist, Samuel Adebayo und die junge Streifenführerin Yuki Kondo, die er vor allem darin schult, erst zu reden und dann zu handeln.
 
 **Roman: Listen-Verstärkung:** In Band 3 ist Ivan in allen fünf Missionen als Listen-Verstärkung der Moderators From Bakunin anwesend. Er hält Zivilisten fern, sichert Übergänge und bringt Ordnung in Szenen, die sonst im Chaos enden würden, ohne selbst zur Hauptfigur zu werden. Seine ständige Anwesenheit gibt der Liste ein ruhiges, verlässliches Gesicht. Listen: derzeit in keiner Liste.
 
@@ -7865,47 +7865,47 @@ Ivan Petrov ist 41 Jahre alt, auf Bakunin geboren und in den engen, lauten Wohnr
 
 *Freizeitbild: Ivan Petrov*
 
-## 168. Beatriz Lima
+## 168. Filomena Lima
 
 **PanO · Spezialsoldatin**
 
 31 Jahre, aus einer Fischerfamilie, mit grünen Augen. Sie ist warmherzig und wird im Einsatz ganz still und genau.
 
-**Rufnamen:** Beatriz Lima [4 4a 5]; Beatriz [5]
+**Rufnamen:** Filomena Lima [4 4a 5]; Filomena [5]
 
-**Weiteres:** Beatriz Lima ist 31 Jahre alt, in einer Küstenstadt auf Acontecimento aufgewachsen und Tochter einer Fischerfamilie, die das Meer besser kannte als jede Karte. Sie ist athletisch, dunkelhäutig und beweglich wie eine Tänzerin, mit schwarzem Lockenhaar, das sie im Dienst streng zurückbindet, und grünen Augen, die selten etwas übersehen. Beatriz wirkt warm und offen, wird aber im Einsatz vollkommen still und präzise. Sie lacht gern, nur nie über die falschen Dinge zur falschen Zeit. (Einordnung: PanO · Zulú-Cobra, Recon And Special Intervention Group, Listen-Verstärkung)
+**Weiteres:** Filomena Lima ist 31 Jahre alt, in einer Küstenstadt auf Acontecimento aufgewachsen und Tochter einer Fischerfamilie, die das Meer besser kannte als jede Karte. Sie ist athletisch, dunkelhäutig und beweglich wie eine Tänzerin, mit schwarzem Lockenhaar, das sie im Dienst streng zurückbindet, und grünen Augen, die selten etwas übersehen. Filomena wirkt warm und offen, wird aber im Einsatz vollkommen still und präzise. Sie lacht gern, nur nie über die falschen Dinge zur falschen Zeit. (Einordnung: PanO · Zulú-Cobra, Recon And Special Intervention Group, Listen-Verstärkung)
 
-**Leben und Familie:** Ihr Vater fährt noch immer hinaus, ihre Mutter führt ein kleines Restaurant am Hafen, und Beatriz schickt von jedem Sold etwas nach Hause, ohne darüber zu sprechen. Sie hat zwei Brüder, von denen einer als Mechaniker arbeitet und der andere studiert und ihr regelmäßig Bücher schickt, die sie im Einsatz nie zu Ende liest. Eine feste Partnerschaft hat sie nicht; sie sagt, sie wolle niemanden anlügen, der auf sie wartet, während sie nicht weiß, wann sie zurückkommt. Dafür ist sie die Tante, die bei jedem Heimaturlaub mit Geschenken und Geschichten auftaucht und die Kinder ihrer Brüder hoffnungslos verwöhnt.
+**Leben und Familie:** Ihr Vater fährt noch immer hinaus, ihre Mutter führt ein kleines Restaurant am Hafen, und Filomena schickt von jedem Sold etwas nach Hause, ohne darüber zu sprechen. Sie hat zwei Brüder, von denen einer als Mechaniker arbeitet und der andere studiert und ihr regelmäßig Bücher schickt, die sie im Einsatz nie zu Ende liest. Eine feste Partnerschaft hat sie nicht; sie sagt, sie wolle niemanden anlügen, der auf sie wartet, während sie nicht weiß, wann sie zurückkommt. Dafür ist sie die Tante, die bei jedem Heimaturlaub mit Geschenken und Geschichten auftaucht und die Kinder ihrer Brüder hoffnungslos verwöhnt.
 
-**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Beatriz begann als Rettungsschwimmerin und Küstenwächterin und fiel dort auf, weil sie bei Nacht und Wellengang Menschen fand, die andere schon aufgegeben hatten. Gut an ihr sind Ausdauer, Orientierung und ein Instinkt für Verstecke und Bewegungen im Gelände. Schlecht ist ihr Ehrgeiz: Sie meldet sich für Aufgaben, die andere ablehnen, und muss lernen, dass nicht jeder Einsatz ein Beweis sein muss. Zulú-Cobra wurde sie und nicht ihre Kollegin Camila, die ebenso schnell und mutig war, weil Camila im Auswahlverfahren eine Meldung aus Stolz verzögerte, während Beatriz einen Fehler sofort zugab und die Lage rettete. Bei der Zulú-Cobra zählt nicht, wer am besten aussieht, sondern wer die Wahrheit am schnellsten meldet.
+**Werdegang — Gutes, Schlechtes, warum sie/er es wurde und nicht der Kollege:** Filomena begann als Rettungsschwimmerin und Küstenwächterin und fiel dort auf, weil sie bei Nacht und Wellengang Menschen fand, die andere schon aufgegeben hatten. Gut an ihr sind Ausdauer, Orientierung und ein Instinkt für Verstecke und Bewegungen im Gelände. Schlecht ist ihr Ehrgeiz: Sie meldet sich für Aufgaben, die andere ablehnen, und muss lernen, dass nicht jeder Einsatz ein Beweis sein muss. Zulú-Cobra wurde sie und nicht ihre Kollegin Camila, die ebenso schnell und mutig war, weil Camila im Auswahlverfahren eine Meldung aus Stolz verzögerte, während Filomena einen Fehler sofort zugab und die Lage rettete. Bei der Zulú-Cobra zählt nicht, wer am besten aussieht, sondern wer die Wahrheit am schnellsten meldet.
 
-**Preis:** Der Preis sind Narben an Beinen und Unterarmen, ein Gehör, das auf einer Seite schlechter geworden ist, und Heimaturlaube, in denen sie nachts aufwacht und erst die Ausgänge des Elternhauses prüft. Dazu kommt die Distanz zu einer Familie, die sie liebt, aber ihr Leben nicht wirklich versteht. Beatriz trägt das mit einem Lächeln, das manchmal zu schnell kommt.
+**Preis:** Der Preis sind Narben an Beinen und Unterarmen, ein Gehör, das auf einer Seite schlechter geworden ist, und Heimaturlaube, in denen sie nachts aufwacht und erst die Ausgänge des Elternhauses prüft. Dazu kommt die Distanz zu einer Familie, die sie liebt, aber ihr Leben nicht wirklich versteht. Filomena trägt das mit einem Lächeln, das manchmal zu schnell kommt.
 
 **Andenken:** Sie besitzt eine kleine Muschel an einer Lederschnur, die ihr Vater ihr als Kind gab, ein Messer mit Holzgriff aus der Werkstatt ihres Bruders, das sie nur zu Hause benutzt, und ein zerlesenes Buch ihres studierenden Bruders mit seinen Randnotizen. Außerdem bewahrt sie die Eintrittskarte ihres ersten Heimaturlaubs nach der Ausbildung auf.
 
-**Beziehungen:** Mara Voss ist für Beatriz ein Vorbild aus der Ferne, Braga ein strenger Vorgesetzter, dessen Lob sie sich verdienen will, und Andrade der direkte Ansprechpartner, der ihre Meldungen ernst nimmt. Mit ihren Kameradinnen teilt sie Essen, Geschichten und das Schweigen nach schweren Einsätzen. Zu Hause ist sie einfach Bia, die Tochter, die zu selten kommt und zu viel mitbringt.
+**Beziehungen:** Mara Voss ist für Filomena ein Vorbild aus der Ferne, Braga ein strenger Vorgesetzter, dessen Lob sie sich verdienen will, und Andrade der direkte Ansprechpartner, der ihre Meldungen ernst nimmt. Mit ihren Kameradinnen teilt sie Essen, Geschichten und das Schweigen nach schweren Einsätzen. Zu Hause ist sie einfach Bia, die Tochter, die zu selten kommt und zu viel mitbringt.
 
-**Hierarchie:** Über Beatriz stehen Andrade als unmittelbarer Vorgesetzter, darüber Braga und an der Spitze Mara Voss. Unter ihr stehen die Aufklärer Rafael Costa, Mei-Lin Chao und der junge Funker Jonas Weber, denen sie beibringt, Fehler sofort zu melden statt sie zu verstecken.
+**Hierarchie:** Über Filomena stehen Andrade als unmittelbarer Vorgesetzter, darüber Braga und an der Spitze Mara Voss. Unter ihr stehen die Aufklärer Xavier Serpa, Mei-Lin Chao und der junge Funker Jonas Weber, denen sie beibringt, Fehler sofort zu melden statt sie zu verstecken.
 
-**Roman: Listen-Verstärkung:** In Band 3 erscheint Beatriz in den Missionen 1 und 2 als Gäste-Verstärkung der Zulú-Cobra. Sie klärt auf, meldet Positionen und verschwindet wieder in Deckung, ohne den Verlauf der Hauptgeschichte an sich zu reißen. Ihre Anwesenheit zeigt, dass die Gäste nicht unvorbereitet in die Lage gehen. Listen: derzeit in keiner Liste.
+**Roman: Listen-Verstärkung:** In Band 3 erscheint Filomena in den Missionen 1 und 2 als Gäste-Verstärkung der Zulú-Cobra. Sie klärt auf, meldet Positionen und verschwindet wieder in Deckung, ohne den Verlauf der Hauptgeschichte an sich zu reißen. Ihre Anwesenheit zeigt, dass die Gäste nicht unvorbereitet in die Lage gehen. Listen: derzeit in keiner Liste.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
-**Freizeit:** In der Freizeit schwimmt Beatriz im Meer oder in Trainingsbecken, tanzt mit Freundinnen in kleinen Bars und hilft im Restaurant ihrer Mutter, wenn sie zu Hause ist. Sie trifft sich mit Rafael und Mei-Lin zum Grillen, spielt mit ihren Neffen und Nichten am Strand und liest endlich die Bücher ihres Bruders, mit einem Bleistift für eigene Randnotizen. Zivil trägt sie leichte Sommerkleider oder Shorts und ein offenes Hemd, Sandalen und die Muschel an der Lederschnur, ohne Waffe und ohne Rüstung. Ihr Hobby ist das Fotografieren von Küsten und Häfen bei Sonnenaufgang, Bilder, die sie nur ihrer Familie zeigt.
+**Freizeit:** In der Freizeit schwimmt Filomena im Meer oder in Trainingsbecken, tanzt mit Freundinnen in kleinen Bars und hilft im Restaurant ihrer Mutter, wenn sie zu Hause ist. Sie trifft sich mit Rafael und Mei-Lin zum Grillen, spielt mit ihren Neffen und Nichten am Strand und liest endlich die Bücher ihres Bruders, mit einem Bleistift für eigene Randnotizen. Zivil trägt sie leichte Sommerkleider oder Shorts und ein offenes Hemd, Sandalen und die Muschel an der Lederschnur, ohne Waffe und ohne Rüstung. Ihr Hobby ist das Fotografieren von Küsten und Häfen bei Sonnenaufgang, Bilder, die sie nur ihrer Familie zeigt.
 
 **Prompt-Profil:** 31-year-old Afro-Brazilian woman from Acontecimento, athletic dancer-like build, dark brown skin, black curly hair tied back tightly, striking green eyes, warm open smile that turns focused, small scars on forearms, adult, photorealistic sci-fi character portrait, portrait orientation, no text, no logo
 
-![Referenzbild Beatriz Lima](../bilder/referenz/sheet-168.webp)
+![Referenzbild Filomena Lima](../bilder/referenz/sheet-168.webp)
 
-*Referenzbild: Beatriz Lima*
+*Referenzbild: Filomena Lima*
 
-![Stimmungsbild Beatriz Lima](../bilder/stimmung/sheet-168.webp)
+![Stimmungsbild Filomena Lima](../bilder/stimmung/sheet-168.webp)
 
-*Stimmungsbild: Beatriz Lima im Einsatz*
+*Stimmungsbild: Filomena Lima im Einsatz*
 
-![Freizeitbild Beatriz Lima](../bilder/freizeit/sheet-168-freizeit.webp)
+![Freizeitbild Filomena Lima](../bilder/freizeit/sheet-168-freizeit.webp)
 
-*Freizeitbild: Beatriz Lima*
+*Freizeitbild: Filomena Lima*
 
 ## 169. Sven Holm
 
@@ -7921,11 +7921,11 @@ Sven Holm ist 34 Jahre alt, in einem Fährhafen auf Varuna geboren und der Sohn 
 
 **Andenken:** In seiner Medizintasche liegt, in einer versiegelten Hülle, ein abgenutzter Fährschein von Varuna aus dem Jahr, in dem er sich meldete – die letzte Fahrt nach Hause, bevor alles ernst wurde. Daneben trägt er ein kleines, selbst geschnitztes Holzboot, das Elin ihm als Kind geschenkt hat und das bei jeder Kontrolle für einen spöttischen Kommentar sorgt. Er würde eher seine Waffe verlieren als diese beiden Dinge.
 
-**Beziehungen:** Zu Mara Voss hat Sven ein respektvolles, fast wortloses Verhältnis: Sie vertraut seinem Urteil über Verwundete, er vertraut darauf, dass sie ihn nicht für eine aussichtslose Rettung opfert. Mit Mariana Rocha verbindet ihn die alte Arbeitsteilung der Linie – sie hält die Tür, er holt die Leute heraus –, und beide wissen, dass sie einander schon mehr als einmal das Leben gerettet haben, ohne es je so zu nennen. Petra Lindqvist ist sein Anker außerhalb des Dienstes, Elin seine Verbindung nach Hause. Jonas Beck, der Kollege, der statt seiner Paramedic hätte werden können, ist heute Ausbilder und der einzige Mensch, mit dem Sven offen über die Toten spricht.
+**Beziehungen:** Zu Mara Voss hat Sven ein respektvolles, fast wortloses Verhältnis: Sie vertraut seinem Urteil über Verwundete, er vertraut darauf, dass sie ihn nicht für eine aussichtslose Rettung opfert. Mit Mariana Seabra verbindet ihn die alte Arbeitsteilung der Linie – sie hält die Tür, er holt die Leute heraus –, und beide wissen, dass sie einander schon mehr als einmal das Leben gerettet haben, ohne es je so zu nennen. Petra Lindqvist ist sein Anker außerhalb des Dienstes, Elin seine Verbindung nach Hause. Jonas Beck, der Kollege, der statt seiner Paramedic hätte werden können, ist heute Ausbilder und der einzige Mensch, mit dem Sven offen über die Toten spricht.
 
-**Hierarchie:** Über Sven stehen drei Stufen: unmittelbar sein Zugführer Leutnant Tomas Braga, darüber Hauptmann Sofia Andrade als Kompaniechefin der Verstärkungslinie und darüber Mara Voss, die das Gästekontingent in Band 3 führt und deren Wort bei Evakuierungen für ihn das letzte ist; Ibarra steht als Verbindungsoffizier daneben und gibt die Befehle weiter, die Sven gelegentlich zu langsam findet. Unter ihm stehen drei Stufen: die Sanitätssoldatin Aisha Rahman als seine rechte Hand im Feld, darunter der junge Fusilier Nils Eriksen, den er in Erster Hilfe ausbildet, und darunter die Rekrutin Clara Mendes, die noch lernt, dass ein Verbandskasten kein Talisman ist. Formell ist er nur ein Glied der Linie, praktisch entscheidet er im Gefecht oft, wer zuerst abtransportiert wird.
+**Hierarchie:** Über Sven stehen drei Stufen: unmittelbar sein Zugführer Leutnant Tomas Braga, darüber Hauptmann Sofia Andrade als Kompaniechefin der Verstärkungslinie und darüber Mara Voss, die das Gästekontingent in Band 3 führt und deren Wort bei Evakuierungen für ihn das letzte ist; Ibarra steht als Verbindungsoffizier daneben und gibt die Befehle weiter, die Sven gelegentlich zu langsam findet. Unter ihm stehen drei Stufen: die Sanitätssoldatin Aisha Rahman als seine rechte Hand im Feld, darunter der junge Fusilier Nils Eriksen, den er in Erster Hilfe ausbildet, und darunter die Rekrutin Benedita Faria, die noch lernt, dass ein Verbandskasten kein Talisman ist. Formell ist er nur ein Glied der Linie, praktisch entscheidet er im Gefecht oft, wer zuerst abtransportiert wird.
 
-**Roman: Listen-Verstärkung:** In den fünf Missionen von Band 3 ist Sven als Teil des Gästekontingents anwesend, ohne je die Hauptfigur der Szene zu werden: Er sichert mit der zweiten Linie, versorgt Verwundete am Rand des Geschehens und ist die ruhige Stimme, die über Funk meldet, wer noch transportfähig ist. Man sieht ihn in Mission 1 beim Aufbau der Sammelstelle, in den mittleren Missionen als Schatten hinter Mariana Rochas schwerer Linie und in Mission 5 beim geordneten Rückzug, wo er als Letzter die Verwundetenliste abhakt. Nichts davon widerspricht dem Roman; er ist einer der Menschen, die dafür sorgen, dass die Helden überhaupt wieder aufstehen. Listen: Band 3 Mission 1 Gaeste 300; Band 3 Mission 3 Gaeste 300; Band 3 Mission 4 Gaeste 300; Band 3 Mission 5 Gaeste 300.
+**Roman: Listen-Verstärkung:** In den fünf Missionen von Band 3 ist Sven als Teil des Gästekontingents anwesend, ohne je die Hauptfigur der Szene zu werden: Er sichert mit der zweiten Linie, versorgt Verwundete am Rand des Geschehens und ist die ruhige Stimme, die über Funk meldet, wer noch transportfähig ist. Man sieht ihn in Mission 1 beim Aufbau der Sammelstelle, in den mittleren Missionen als Schatten hinter Mariana Seabras schwerer Linie und in Mission 5 beim geordneten Rückzug, wo er als Letzter die Verwundetenliste abhakt. Nichts davon widerspricht dem Roman; er ist einer der Menschen, die dafür sorgen, dass die Helden überhaupt wieder aufstehen. Listen: Band 3 Mission 1 Gaeste 300; Band 3 Mission 3 Gaeste 300; Band 3 Mission 4 Gaeste 300; Band 3 Mission 5 Gaeste 300.
 
 **Zeitlinie:** Generation des Uprising als Nachrichtenlage: Paradiso-Krieg als Ausbildung, Dienstgerücht und Akte, Uprising aus den Nachrichten, Gegenwart nach Band 1 in Richtung Sandtrap. Erlebt/erinnert: Paradiso-Krieg als Ausbildung, Gerücht und Akte, Flamestrike und Wotan aus Nachrichten, Uprising als Riss in der Sphere, Gegenwart in Porto Azul beziehungsweise Shinju. Kreuzung: Verstärkung in den Missionen der Bände; ihre Anwesenheit im Roman ist die Statisten-Gruppe, ihre Zeitlinie kreuzt die benannten Figuren am Tisch, nicht im Kanon.
 
@@ -7945,11 +7945,11 @@ Sven Holm ist 34 Jahre alt, in einem Fährhafen auf Varuna geboren und der Sohn 
 
 *Freizeitbild: Sven Holm*
 
-## 170. Mariana Rocha
+## 170. Mariana Seabra
 
 **PanOceania · ORC, Listen-Verstärkung**
 
-Mariana Rocha ist 38 Jahre alt, in einer Bergarbeiterstadt auf Acontecimento geboren und die Tochter einer Sprengmeisterin und eines Lehrers, der Gedichte auswendig konnte. Sie ist kräftig gebaut, dunkelbraunes Haar trägt sie zu einem strengen Zopf geflochten, ihre braunen Augen mustern Räume wie Gelände, und eine alte Verbrennungsnarbe zieht sich über ihren rechten Unterarm. In der schweren ORC-Rüstung wirkt sie wie eine Tür, die jemand in den Weg gestellt hat – und genau so versteht sie ihre Aufgabe. Außerhalb des Dienstes ist sie laut, großzügig und die Erste, die tanzt, wenn Musik läuft.
+Mariana Seabra ist 38 Jahre alt, in einer Bergarbeiterstadt auf Acontecimento geboren und die Tochter einer Sprengmeisterin und eines Lehrers, der Gedichte auswendig konnte. Sie ist kräftig gebaut, dunkelbraunes Haar trägt sie zu einem strengen Zopf geflochten, ihre braunen Augen mustern Räume wie Gelände, und eine alte Verbrennungsnarbe zieht sich über ihren rechten Unterarm. In der schweren ORC-Rüstung wirkt sie wie eine Tür, die jemand in den Weg gestellt hat – und genau so versteht sie ihre Aufgabe. Außerhalb des Dienstes ist sie laut, großzügig und die Erste, die tanzt, wenn Musik läuft.
 
 **Leben und Familie:** Mariana wuchs in einer Stadt auf, in der fast jede Familie jemanden im Bergwerk verloren hatte, und lernte früh, dass Mut ohne Vorbereitung nur eine andere Form von Dummheit ist. Ihre Mutter starb bei einem Grubenunglück, als Mariana sechzehn war; ihr Vater lebt noch und schreibt ihr Briefe auf Papier, weil er Übertragungen misstraut. Sie hat einen erwachsenen Sohn, Rafael, aus einer frühen Ehe, der auf Acontecimento als Techniker arbeitet und ihr stolz und besorgt zugleich ist. Geschieden ist sie seit zehn Jahren, gut befreundet mit ihrem Ex-Mann und fest entschlossen, niemanden mehr zu heiraten, der ihre Dienstpläne für eine persönliche Kränkung hält.
 
@@ -7971,17 +7971,17 @@ Mariana Rocha ist 38 Jahre alt, in einer Bergarbeiterstadt auf Acontecimento geb
 
 **Prompt-Profil:** 38-jährige Frau von Acontecimento, kräftig gebaut, dunkelbraunes Haar als strenger Zopf, braune Augen, alte Verbrennungsnarbe am rechten Unterarm, selbstbewusstes, warmes Gesicht. Im Dienst schwere blaue PanOceania-ORC-Rüstung, zivil bunte Kleider und schwere Stiefel, Haar offen.
 
-![Referenzbild Mariana Rocha](../bilder/referenz/sheet-170.webp)
+![Referenzbild Mariana Seabra](../bilder/referenz/sheet-170.webp)
 
-*Referenzbild: Mariana Rocha*
+*Referenzbild: Mariana Seabra*
 
-![Stimmungsbild Mariana Rocha](../bilder/stimmung/sheet-170.webp)
+![Stimmungsbild Mariana Seabra](../bilder/stimmung/sheet-170.webp)
 
-*Stimmungsbild: Mariana Rocha im Einsatz*
+*Stimmungsbild: Mariana Seabra im Einsatz*
 
-![Freizeitbild Mariana Rocha](../bilder/freizeit/sheet-170-freizeit.webp)
+![Freizeitbild Mariana Seabra](../bilder/freizeit/sheet-170-freizeit.webp)
 
-*Freizeitbild: Mariana Rocha*
+*Freizeitbild: Mariana Seabra*
 
 
 ## 171. Sela Armitage
@@ -8004,7 +8004,7 @@ Sie führt eine Spezialtruppe der künstlichen Intelligenz ALEPH. Ruhig, genau u
 
 **Beziehungen:** Mara: Gegnerin, Spiegel, Angebot. Kian: schuldet ihr ein Leben. Prisha: Gewissen mit Händen. Milo: der Mensch, der ihre Berichte schreibt. DAK-7: Sieben, nicht Gerät. June: die Frau, der sie den Cube nicht nehmen wird.
 
-**Hierarchie:** ALEPH / SSS-Führung → **Sela Armitage** → Kian Osei, Prisha Nair, Milo Ferreira, DAK-7. Gegenüber PanO keine Befehlskette — nur Verträge, Akten und Folgen. In den Army-Listen ist Milo der Listen-Lieutenant, weil die Posthuman-Option keine Lieutenant-Option hat; geführt wird im Roman von Sela.
+**Hierarchie:** ALEPH / SSS-Führung → **Sela Armitage** → Kian Boateng, Prisha Nair, Milo Ferreira, DAK-7. Gegenüber PanO keine Befehlskette — nur Verträge, Akten und Folgen. In den Army-Listen ist Milo der Listen-Lieutenant, weil die Posthuman-Option keine Lieutenant-Option hat; geführt wird im Roman von Sela.
 
 **Roman: No Orders / The Licence:** Was nicht im Roman steht: Sela schrieb nach Mission 3 einen zweiten Bericht, nur für sich, mit Linas Namen in der ersten Zeile statt in der Fußnote. Abgeschickt hat sie Milos Fassung. Den anderen behält sie, bis sie ihn June zeigen kann, ohne dass er wie eine Entschuldigung von ALEPH klingt.
 
@@ -8027,13 +8027,13 @@ Sie führt eine Spezialtruppe der künstlichen Intelligenz ALEPH. Ruhig, genau u
 ![Freizeit-Stimmungsbild Sela Armitage](../bilder/freizeit/sheet-171-freizeit.webp)
 
 *Freizeit-Stimmungsbild: Sela Armitage*
-## 172. Kian Osei
+## 172. Kian Boateng
 
 **ALEPH SSS · Aufklärer**
 
 Leise und aufmerksam. Er kann sich tarnen, sieht zuerst und schießt zuletzt. Sela verdankt er sein Leben.
 
-**Rufnamen:** Kian Osei [4 4a 5 5a]; Osei [4 4a 5 5a]; Kian [4 4a 5 5a]
+**Rufnamen:** Kian Boateng [4 4a 5 5a]; Boateng [4 4a 5 5a]; Kian [4 4a 5 5a]
 
 **Weiteres:** Leise, aufmerksam, schuldet Sela ein Leben und zahlt in Wachsamkeit. Sieht zuerst, schießt zuletzt. (Einordnung: ALEPH SSS · Aufklärer, Tarnung (Band 4/5))
 
@@ -8047,7 +8047,7 @@ Leise und aufmerksam. Er kann sich tarnen, sieht zuerst und schießt zuletzt. Se
 
 **Beziehungen:** Sela: Leben geschuldet. Prisha: deckt sie, wenn sie versorgt. Mara: die sichtbare Frau im Flur, die er hätte treffen können und nicht traf. DAK-7: die Stimme im Funk, die er nie stumm schaltet.
 
-**Hierarchie:** ALEPH SSS → Sela Armitage → **Kian Osei** → keine Unterstellten; fachlich vor Prisha und Milo, wenn es um Sicht geht.
+**Hierarchie:** ALEPH SSS → Sela Armitage → **Kian Boateng** → keine Unterstellten; fachlich vor Prisha und Milo, wenn es um Sicht geht.
 
 **Roman: No Orders / The Licence:** Was nicht im Roman steht: Kian führt eine Liste der Schüsse, die er nicht abgegeben hat, mit Grund. Der Eintrag aus der Klinik — Mara im Flur, Lina hinter der Tür — steht ohne Grund da, nur mit Datum.
 
@@ -8059,17 +8059,17 @@ Leise und aufmerksam. Er kann sich tarnen, sieht zuerst und schießt zuletzt. Se
 
 **Prompt-Profil:** Ruhiger Aufklärer in Tarnkleidung, aufmerksam, unauffällig, Funkgerät, Nachtlicht.
 
-![Referenzbild Kian Osei](../bilder/referenz/sheet-172.webp)
+![Referenzbild Kian Boateng](../bilder/referenz/sheet-172.webp)
 
-*Referenzbild: Kian Osei*
+*Referenzbild: Kian Boateng*
 
-![Stimmungsbild Kian Osei](../bilder/stimmung/sheet-172.webp)
+![Stimmungsbild Kian Boateng](../bilder/stimmung/sheet-172.webp)
 
-*Stimmungsbild: Kian Osei*
+*Stimmungsbild: Kian Boateng*
 
-![Freizeit-Stimmungsbild Kian Osei](../bilder/freizeit/sheet-172-freizeit.webp)
+![Freizeit-Stimmungsbild Kian Boateng](../bilder/freizeit/sheet-172-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Kian Osei*
+*Freizeit-Stimmungsbild: Kian Boateng*
 ## 173. Prisha Nair
 
 **ALEPH SSS · Ärztin und Ingenieurin**
@@ -8199,13 +8199,13 @@ Ein Mensch im Dienst der künstlichen Intelligenz ALEPH. Er kümmert sich um die
 ![Freizeit-Stimmungsbild Milo Ferreira](../bilder/freizeit/sheet-175-freizeit.webp)
 
 *Freizeit-Stimmungsbild: Milo Ferreira*
-## 176. Elias Brandt
+## 176. Tilman Brandt
 
 **PanOceania / Garde · Rekrut**
 
 Ein junger Soldat in der Ausbildung bei der Garde.
 
-**Rufnamen:** Elias Brandt [2 2g 5 5a]; Brandt [2 2g 5 5a]; Elias [2 2g 5 5a]
+**Rufnamen:** Tilman Brandt [2 2g]; Brandt [2 2g]; Tilman [2 2g]
 
 **Weiteres:** Rekrut auf dem Ausbildungshof, in Mission 2 „Die Garde“ die Person, die geschützt werden muss — ein Name, kein Marker. (Einordnung: PanOceania / Garde · Rekrut (Band 5, Mission 2))
 
@@ -8219,9 +8219,9 @@ Ein junger Soldat in der Ausbildung bei der Garde.
 
 **Beziehungen:** Vera: Ausbilderin, die seinen Namen kennt. Mara: Gardistin, die er bewundert und fürchtet. Anselm: Arzt, der ihn nach der Übung versorgte.
 
-**Hierarchie:** Garde-Kommando → Hauptmannin Vera Lindqvist → Mara Voss → **Elias Brandt** (Rekrut) → keine Unterstellten.
+**Hierarchie:** Garde-Kommando → Hauptmannin Hedda Lindqvist → Mara Voss → **Tilman Brandt** (Rekrut) → keine Unterstellten.
 
-**Roman: The Licence:** Was nicht im Roman steht: Elias schrieb nach Mission 2 in sein Ausbildungsbuch nur einen Satz: „Sie haben meinen Namen gesagt, bevor sie mich geholt haben.“ Vera hat ihn gelesen und nichts korrigiert.
+**Roman: The Licence:** Was nicht im Roman steht: Tilman schrieb nach Mission 2 in sein Ausbildungsbuch nur einen Satz: „Sie haben meinen Namen gesagt, bevor sie mich geholt haben.“ Vera hat ihn gelesen und nichts korrigiert.
 
 **Der warme Container:** Rekrutenkameraden, Familie auf Distanz, Veras Dienstliste.
 
@@ -8231,17 +8231,17 @@ Ein junger Soldat in der Ausbildung bei der Garde.
 
 **Prompt-Profil:** Junger Garde-Rekrut, neue Uniform, ehrliches Gesicht, Ausbildungshof und Kapelle.
 
-![Referenzbild Elias Brandt](../bilder/referenz/sheet-176.webp)
+![Referenzbild Tilman Brandt](../bilder/referenz/sheet-176.webp)
 
-*Referenzbild: Elias Brandt*
+*Referenzbild: Tilman Brandt*
 
-![Stimmungsbild Elias Brandt](../bilder/stimmung/sheet-176.webp)
+![Stimmungsbild Tilman Brandt](../bilder/stimmung/sheet-176.webp)
 
-*Stimmungsbild: Elias Brandt*
+*Stimmungsbild: Tilman Brandt*
 
-![Freizeit-Stimmungsbild Elias Brandt](../bilder/freizeit/sheet-176-freizeit.webp)
+![Freizeit-Stimmungsbild Tilman Brandt](../bilder/freizeit/sheet-176-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Elias Brandt*
+*Freizeit-Stimmungsbild: Tilman Brandt*
 ## 177. Noemi Sartor
 
 **Kirche / Lizenzarchiv · Archivarin**
@@ -8254,17 +8254,17 @@ Sie prüft Stempel so genau wie andere einen Puls. Druck, Winkel, Tinte: Ihr ent
 
 **Leben und Familie:** Archivarin im Lizenzarchiv Neoterra. Familie sind die Akten, die sie nicht fälschen lässt, und die Menschen, deren Namen richtig in ihnen stehen.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Archivarin des Kirchen-Lizenzrats. Gut: ließ Linas Fach, Junes Namen und Denis' Notizen als Zeugnis vermerken, nicht als Drohung, und sagte Mara die Wahrheit über Caspar Vane, der in keinem offiziellen Papier steht. Schlecht: schwieg einst zu einem glatten Stempel, weil der Prüfer ihr Vorgesetzter war; seitdem lehrt sie die Stempel-Lehre jedem, der zuhört. Sie ist Archivarin statt eines reinen Beamten, weil sie Gedächtnis als Beweismittel führt.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Archivarin des Kirchen-Lizenzrats. Gut: ließ Linas Fach, Junes Namen und Denis' Notizen als Zeugnis vermerken, nicht als Drohung, und sagte Mara die Wahrheit über Caspar Roux, der in keinem offiziellen Papier steht. Schlecht: schwieg einst zu einem glatten Stempel, weil der Prüfer ihr Vorgesetzter war; seitdem lehrt sie die Stempel-Lehre jedem, der zuhört. Sie ist Archivarin statt eines reinen Beamten, weil sie Gedächtnis als Beweismittel führt.
 
 **Preis:** Archiv oder Menschen — sie besteht darauf, dass beides dasselbe ist.
 
 **Andenken:** Ein echter Stempel mit Zweifel, im Schreibtisch, nie benutzt.
 
-**Beziehungen:** Mara: Schülerin der Stempel-Lehre. Denis: Papierbuch gegen Archiv, Spiegel. Caspar Vane: der Mann ohne Papier, in ihrem Gedächtnis. Anselm: Akte und Spiegelung.
+**Beziehungen:** Mara: Schülerin der Stempel-Lehre. Denis: Papierbuch gegen Archiv, Spiegel. Caspar Roux: der Mann ohne Papier, in ihrem Gedächtnis. Anselm: Akte und Spiegelung.
 
 **Hierarchie:** Kirchen-Lizenzrat → **Noemi Sartor** (Archiv) → Akten und Wartelisten; keine militärische Kette. Als Auto-Player sperrt sie in den Missionen Ziele für das Team, das zuerst auf Zivilisten zielte.
 
-**Roman: The Licence:** Was nicht im Roman steht: Noemi führt ein zweites Register nur im Kopf: Namen, die in keinem offiziellen Papier stehen, mit dem Grund, warum sie fehlen. Caspar Vane ist Eintrag eins.
+**Roman: The Licence:** Was nicht im Roman steht: Noemi führt ein zweites Register nur im Kopf: Namen, die in keinem offiziellen Papier stehen, mit dem Grund, warum sie fehlen. Caspar Roux ist Eintrag eins.
 
 **Der warme Container:** Wartende Angehörige, June, Mara, Denis' Buch.
 
@@ -8285,13 +8285,13 @@ Sie prüft Stempel so genau wie andere einen Puls. Druck, Winkel, Tinte: Ihr ent
 ![Freizeit-Stimmungsbild Noemi Sartor](../bilder/freizeit/sheet-177-freizeit.webp)
 
 *Freizeit-Stimmungsbild: Noemi Sartor*
-## 178. Caspar Vane
+## 178. Caspar Roux
 
 **Lizenzmarkt · Lizenzhändler**
 
 Er verkauft Plätze in der Warteschlange für Lizenzen. In offiziellen Papieren taucht er nicht auf.
 
-**Rufnamen:** Caspar Vane [5 5a]; Caspar [5 5a]; Vane [5 5a]
+**Rufnamen:** Caspar Roux [5 5a]; Caspar [5 5a]; Roux [5 5a]
 
 **Weiteres:** Verkauft Plätze in der Warteschlange. Steht in keinem offiziellen Papier — darum steht er in Denis' Buch und in Noemis Gedächtnis. (Einordnung: Lizenzmarkt · Lizenzhändler, Auto-Player (Band 5))
 
@@ -8303,9 +8303,9 @@ Er verkauft Plätze in der Warteschlange für Lizenzen. In offiziellen Papieren 
 
 **Andenken:** Ein Zahlungsbeleg ohne Namen, den er nicht wegwerfen kann.
 
-**Beziehungen:** Emil Rahn: Läufer. Noemi: Gedächtnis gegen Papierlosigkeit. Denis: Buch gegen Markt. June: die Angehörige, die er nicht kaufen konnte. Ibarra-Audit: Druck, den er nutzt.
+**Beziehungen:** Gregor Rahn: Läufer. Noemi: Gedächtnis gegen Papierlosigkeit. Denis: Buch gegen Markt. June: die Angehörige, die er nicht kaufen konnte. Ibarra-Audit: Druck, den er nutzt.
 
-**Hierarchie:** Keine Befehlskette; Markt → **Caspar Vane** → Läufer, Anwälte, gekaufte Prüfer. Als Auto-Player bietet er in den Missionen Lizenzplätze gegen Ziele an.
+**Hierarchie:** Keine Befehlskette; Markt → **Caspar Roux** → Läufer, Anwälte, gekaufte Prüfer. Als Auto-Player bietet er in den Missionen Lizenzplätze gegen Ziele an.
 
 **Roman: The Licence:** Was nicht im Roman steht: Caspar kennt Lina Parks Namen, Junes Adresse und den Preis, den beide nicht zahlen. Er hat das Angebot nie abgeschickt. Nicht aus Anstand — aus Rechnung: Wer June kauft, kauft Mara als Feindin.
 
@@ -8317,17 +8317,17 @@ Er verkauft Plätze in der Warteschlange für Lizenzen. In offiziellen Papieren 
 
 **Prompt-Profil:** Lizenzhändler, teurer unauffälliger Anzug, freundliches Gesicht, kein Abzeichen, Hotellicht.
 
-![Referenzbild Caspar Vane](../bilder/referenz/sheet-178.webp)
+![Referenzbild Caspar Roux](../bilder/referenz/sheet-178.webp)
 
-*Referenzbild: Caspar Vane*
+*Referenzbild: Caspar Roux*
 
-![Stimmungsbild Caspar Vane](../bilder/stimmung/sheet-178.webp)
+![Stimmungsbild Caspar Roux](../bilder/stimmung/sheet-178.webp)
 
-*Stimmungsbild: Caspar Vane*
+*Stimmungsbild: Caspar Roux*
 
-![Freizeit-Stimmungsbild Caspar Vane](../bilder/freizeit/sheet-178-freizeit.webp)
+![Freizeit-Stimmungsbild Caspar Roux](../bilder/freizeit/sheet-178-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Caspar Vane*
+*Freizeit-Stimmungsbild: Caspar Roux*
 
 
 ## 179. Akiko Iwata
@@ -8456,19 +8456,19 @@ Er wohnt neben den Iwatas und spielt Go, ein altes Brettspiel.
 
 *Freizeit-Stimmungsbild: Goro*
 
-## 182. Aiko Serizawa
+## 182. Sayuri Serizawa
 
 **JSA/Shindenbutai · Sturmsoldatin**
 
 Eine Kameradin von Yuna Kisaragi. Ihr Name steht auf einer Gedenktafel.
 
-**Rufnamen:** Aiko Serizawa [2 2g]; Serizawa [2 2g]; Aiko [2 2g]
+**Rufnamen:** Sayuri Serizawa [2 2g]; Serizawa [2 2g]; Sayuri [2 2g]
 
 **Weiteres:** Lief, als Yuna Kisaragi nicht lief — und starb. Ihr Name steht auf der Tafel, die Yuna wie eine Anklage liest. (Einordnung: JSA/Shindenbutai · Raiden, gefallen)
 
 **Leben und Familie:** Raiden-Kameradin Yunas. Mehr Familie ist für sie nicht gesetzt; was bleibt, ist ihr Namensschild in Yunas Innentasche, nie an der Uniform.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Aiko war die Bessere, sagt Yuna, und ist tot. In Akt 3 nennt die Gegenseite die Toten mit Namen: Jiro Takamine, Aiko Serizawa, Sota Nakamura. Yuna sagt öffentlich, dass sie einmal nicht lief und Aiko starb, und dass sie trinkt und darüber lügt. Aiko steht hier, damit Yunas Überleben einen Namen hat und kein Mythos wird.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Sayuri war die Bessere, sagt Yuna, und ist tot. In Akt 3 nennt die Gegenseite die Toten mit Namen: Jiro Takamine, Sayuri Serizawa, Sota Nakamura. Yuna sagt öffentlich, dass sie einmal nicht lief und Sayuri starb, und dass sie trinkt und darüber lügt. Sayuri steht hier, damit Yunas Überleben einen Namen hat und kein Mythos wird.
 
 **Preis:** Ihr Tod ist der Preis, den Yuna jeden Tag neu verhandelt.
 
@@ -8476,9 +8476,9 @@ Eine Kameradin von Yuna Kisaragi. Ihr Name steht auf einer Gedenktafel.
 
 **Beziehungen:** Yuna Kisaragi: Kameradin, Schuld, Tafel. Rin Hoshino: liest ihren Namen laut in die Nacht.
 
-**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Yuna Kisaragi → **Aiko Serizawa** (gefallen, Gedenkliste).
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Shimada → Yuna Kisaragi → **Sayuri Serizawa** (gefallen, Gedenkliste).
 
-**Roman: Gegenseite „No Return Address“:** Kein Auftritt, keine Rückblende, die sie erklärt: Aiko ist ein Name, den Lebende aussprechen müssen, statt ihn als Mut zu benutzen.
+**Roman: Gegenseite „No Return Address“:** Kein Auftritt, keine Rückblende, die sie erklärt: Sayuri ist ein Name, den Lebende aussprechen müssen, statt ihn als Mut zu benutzen.
 
 **Freizeit:** Nicht gesetzt; Tote bekommen hier keine erfundene Freizeit.
 
@@ -8486,17 +8486,17 @@ Eine Kameradin von Yuna Kisaragi. Ihr Name steht auf einer Gedenktafel.
 
 **Prompt-Profil:** Kein Porträt als Lebende; nur Namensschild und Tafel der Genannten im Wüstenlicht, Raiden-Farben am Rand.
 
-![Referenzbild Aiko Serizawa](../bilder/referenz/sheet-182.webp)
+![Referenzbild Sayuri Serizawa](../bilder/referenz/sheet-182.webp)
 
-*Referenzbild: Aiko Serizawa*
+*Referenzbild: Sayuri Serizawa*
 
-![Stimmungsbild Aiko Serizawa](../bilder/stimmung/sheet-182.webp)
+![Stimmungsbild Sayuri Serizawa](../bilder/stimmung/sheet-182.webp)
 
-*Stimmungsbild: Aiko Serizawa*
+*Stimmungsbild: Sayuri Serizawa*
 
-![Freizeit-Stimmungsbild Aiko Serizawa](../bilder/freizeit/sheet-182-freizeit.webp)
+![Freizeit-Stimmungsbild Sayuri Serizawa](../bilder/freizeit/sheet-182-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Aiko Serizawa*
+*Freizeit-Stimmungsbild: Sayuri Serizawa*
 
 ## 183. Jiro Takamine
 
@@ -8510,7 +8510,7 @@ Ein alter Soldat, der zum Veteranenlager auf Shinju gehört.
 
 **Leben und Familie:** Uprising-Veteran im Lager eine Stunde hinter Shinju-Stadt. Familie ist für ihn nicht gesetzt; das Lager war sein Zuhause, die Decke, die Rin in ihrem Heft vermerkt, sein Besitz.
 
-**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Jiro starb in Akt 3, zusammen mit Aiko Serizawa und Sota Nakamura als den benannten Toten des Akts. Er steht hier, weil die Gegenseite keinen Tod ohne Namen lässt und weil Reikos Akte und die Anhörung im Kreis sonst nur Verfahren wären statt Menschen.
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Jiro starb in Akt 3, zusammen mit Sayuri Serizawa und Sota Nakamura als den benannten Toten des Akts. Er steht hier, weil die Gegenseite keinen Tod ohne Namen lässt und weil Reikos Akte und die Anhörung im Kreis sonst nur Verfahren wären statt Menschen.
 
 **Preis:** Sein Name gegen die Akte, die ihn als Vorgang schließen wollte.
 
@@ -8518,7 +8518,7 @@ Ein alter Soldat, der zum Veteranenlager auf Shinju gehört.
 
 **Beziehungen:** Yuna: Veteranen unter sich. Rin: schreibt seinen Namen. Reiko: ihre Akte muss an ihm vorbei.
 
-**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Veteranenlager → **Jiro Takamine** (gefallen, Gedenkliste).
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Shimada → Veteranenlager → **Jiro Takamine** (gefallen, Gedenkliste).
 
 **Roman: Gegenseite „No Return Address“:** Rin liest seinen Namen mit den anderen laut in die Nacht; die Gräber hinter der Stadt sind Zeugen, ob die Lebenden es in ihre Protokolle schreiben oder nicht.
 
@@ -8560,7 +8560,7 @@ Daichi Moris früherer Kamerad. Mori putzt noch immer seine Stiefel.
 
 **Beziehungen:** Daichi Mori: Sergeant, Stiefel, Rechnung, die sonst niemand sieht. Haru Ishida: Nachfolger. Rin: Zustellerin an sein Grab.
 
-**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Daichi Mori → **Genji Arai** (gefallen, Gedenkliste).
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Shimada → Daichi Mori → **Genji Arai** (gefallen, Gedenkliste).
 
 **Roman: Gegenseite „No Return Address“:** Feldpost zu Lebenden und zu Gräbern: Genjis Grab ist der Beweis, dass Zustellung nicht mit dem Tod endet.
 
@@ -8602,9 +8602,9 @@ Daichi Moris früherer Kamerad. Mori putzt noch immer seine Stiefel.
 
 **Beziehungen:** Daichi Mori: Sergeant, Versprechen, Träger. Genji Arai: Vorgänger, dessen Stiefel noch geputzt werden. Rin: schreibt seinen Namen, bevor und nachdem der Morgen ihn braucht.
 
-**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Daichi Mori → **Haru Ishida** (Senku, Wassertransporter).
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Shimada → Daichi Mori → **Haru Ishida** (Senku, Wassertransporter).
 
-**Roman: Gegenseite „No Return Address“:** „Merk dir die Namen der Fahrer. Haru Ishida. Elias Brandt. Falls der Morgen sie braucht.“ Der Morgen brauchte sie.
+**Roman: Gegenseite „No Return Address“:** „Merk dir die Namen der Fahrer. Haru Ishida. Tilman Brandt. Falls der Morgen sie braucht.“ Der Morgen brauchte sie.
 
 **Freizeit:** Nicht gesetzt außer dem Amulett und der Küche seiner Mutter; mehr wird hier nicht erfunden.
 
@@ -8644,7 +8644,7 @@ Daichi Moris früherer Kamerad. Mori putzt noch immer seine Stiefel.
 
 **Beziehungen:** Daichi: Sergeant. Shohei: sieht die Wunde. Rin: gräbt neben ihm, schreibt seinen Namen und sein Alter.
 
-**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Tanabe → Daichi Mori → **Kenji Aoyama** (Senku).
+**Hierarchie:** Kaiserhof → JSA-Generalstab → Akari Shimada → Daichi Mori → **Kenji Aoyama** (Senku).
 
 **Roman: Gegenseite „No Return Address“:** Kenji Aoyama, neunzehn — Rin schreibt es auf, damit aus „junger Senku“ ein Mensch wird, bevor jemand ihn als Verstärkung zählt.
 
@@ -8666,19 +8666,19 @@ Daichi Moris früherer Kamerad. Mori putzt noch immer seine Stiefel.
 
 *Freizeit-Stimmungsbild: Kenji Aoyama*
 
-## 187. Marta Brenner
+## 187. Greta Brenner
 
 **Shinju · Siedlerin**
 
 Sie trägt ihre Tasche selbst: Brot, ein Tuch, ein Foto und ein Löffel sind ihr wichtiger als manche Befehle.
 
-**Rufnamen:** Marta Brenner [2 2g]; Brenner [2 2g]; Marta [2 2g]
+**Rufnamen:** Greta Brenner [2 2g]; Brenner [2 2g]; Greta [2 2g]
 
 **Weiteres:** Besteht darauf, ihre Tasche selbst zu halten: Brot, ein Tuch, ein Foto in Plastik und ein Löffel, wichtiger als manche Befehle. (Einordnung: Shinju · Siedlerin, Familie Brenner)
 
 **Leben und Familie:** Siedlerin im Amami-Tal, Enkel und Schwiegersohn Yusuf bei ihr. Shohei kennt ihre Familie mit Namen und ruft sie beim Vornamen, Yusuf beim vollen, die Kinder bei ihren Spitznamen.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Marta stand vorn, als die falschen Wagen Staub aufwirbelten, Yusuf neben ihr, Kinder hinter ihnen. Am Brunnen füllte sie einen Becher, trank und gab ihn an Ben weiter, ohne eine Rede zu halten. Das war ihre Rede. Sie steht hier statt einer anonymen Siedlerin, weil Wasser in Akt 4 an Namen hängt, nicht an Mengen.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Greta stand vorn, als die falschen Wagen Staub aufwirbelten, Yusuf neben ihr, Kinder hinter ihnen. Am Brunnen füllte sie einen Becher, trank und gab ihn an Ben weiter, ohne eine Rede zu halten. Das war ihre Rede. Sie steht hier statt einer anonymen Siedlerin, weil Wasser in Akt 4 an Namen hängt, nicht an Mengen.
 
 **Preis:** Die Tasche selbst halten oder sich helfen lassen und Würde abgeben.
 
@@ -8686,7 +8686,7 @@ Sie trägt ihre Tasche selbst: Brot, ein Tuch, ein Foto und ein Löffel sind ihr
 
 **Beziehungen:** Yusuf: Schwiegersohn. Shohei: kennt ihren Namen. Rin: hilft ihr, statt sie zu verwalten. Hana: merkt sich Siedlerfamilien an Namen, nicht an Fällen.
 
-**Hierarchie:** Keine Befehlskette; Siedler des Amami-Tals → **Marta Brenner** (Familie Brenner).
+**Hierarchie:** Keine Befehlskette; Siedler des Amami-Tals → **Greta Brenner** (Familie Brenner).
 
 **Roman: Gegenseite „No Return Address“:** Familie Brenner sollte im Tal warten und fuhr dem Wasser entgegen, weil man Leuten mit Flaggen nicht glaubt, wenn man Durst hat.
 
@@ -8696,17 +8696,17 @@ Sie trägt ihre Tasche selbst: Brot, ein Tuch, ein Foto und ein Löffel sind ihr
 
 **Prompt-Profil:** Ältere Siedlerin im Amami-Tal, eigene Tasche fest in der Hand, Becher am Brunnen, Enkel in der Nähe, Wüstenlicht.
 
-![Referenzbild Marta Brenner](../bilder/referenz/sheet-187.webp)
+![Referenzbild Greta Brenner](../bilder/referenz/sheet-187.webp)
 
-*Referenzbild: Marta Brenner*
+*Referenzbild: Greta Brenner*
 
-![Stimmungsbild Marta Brenner](../bilder/stimmung/sheet-187.webp)
+![Stimmungsbild Greta Brenner](../bilder/stimmung/sheet-187.webp)
 
-*Stimmungsbild: Marta Brenner*
+*Stimmungsbild: Greta Brenner*
 
-![Freizeit-Stimmungsbild Marta Brenner](../bilder/freizeit/sheet-187-freizeit.webp)
+![Freizeit-Stimmungsbild Greta Brenner](../bilder/freizeit/sheet-187-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Marta Brenner*
+*Freizeit-Stimmungsbild: Greta Brenner*
 
 ## 188. Emre
 
@@ -9000,19 +9000,19 @@ Er hat auf dem Schiff gearbeitet und wurde entlassen. Er ist nicht mehr an Bord.
 
 *Freizeit-Stimmungsbild: Sandro Vey*
 
-## 195. Frau Alvarez
+## 195. Frau Medina
 
 **Nomads · Mutter von Zwillingen**
 
 Sie lebt mit ihren Kindern an Bord des Schiffs.
 
-**Rufnamen:** Frau Alvarez [3 3g]
+**Rufnamen:** Frau Medina [3 3g]
 
 **Weiteres:** „Ich habe unterschrieben. Schulden weg, Klinik bezahlt, mein Mann begraben, nicht gelagert. Er hat ein Grab.“ (Einordnung: Nomads · Mutter von Zwillingen, Sektion C)
 
 **Leben und Familie:** Sektion C, Zwillinge, vier Jahre alt, ein Zwilling auf dem Arm, der andere an ihrem Bein. Ihr Mann ist begraben statt gelagert; die Klinik ist bezahlt; ihre Schulden waren gelöscht — alle.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Frau Alvarez ist Kholods Beispiel und Beweis, dass er nicht blufft: Er kaufte ihre Schulden und ihre Cube-Rechte und benutzt sie, um die vierzehn zu kaufen. Sie sagt es Lucia ohne Scham und ohne Stolz: „Es geht uns besser. Und trotzdem schlafe ich schlecht. Weil ich weiß, dass er mich benutzt, um euch zu kaufen.“ In der Ausgangsstufe Vorschrift wird sie gekauft mit Verfahrensstempel. Sie steht hier statt einer anonymen Familie, weil Sektion C Türen hat, die Tunguska als Schulden liest.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Frau Medina ist Kholods Beispiel und Beweis, dass er nicht blufft: Er kaufte ihre Schulden und ihre Cube-Rechte und benutzt sie, um die vierzehn zu kaufen. Sie sagt es Lucia ohne Scham und ohne Stolz: „Es geht uns besser. Und trotzdem schlafe ich schlecht. Weil ich weiß, dass er mich benutzt, um euch zu kaufen.“ In der Ausgangsstufe Vorschrift wird sie gekauft mit Verfahrensstempel. Sie steht hier statt einer anonymen Familie, weil Sektion C Türen hat, die Tunguska als Schulden liest.
 
 **Preis:** Ein Grab für den Mann gegen Cube-Rechte und schlechten Schlaf.
 
@@ -9020,9 +9020,9 @@ Sie lebt mit ihren Kindern an Bord des Schiffs.
 
 **Beziehungen:** Zwillinge: vier Jahre, Arm und Bein. Lucia: hört die Wahrheit ohne Urteil. Kholod: Käufer, der Wort hält und benutzt. Elena: Sektion C isst auch bei ihr.
 
-**Hierarchie:** Keine Befehlskette; Schiffsfamilien Sektion C → **Frau Alvarez** (Zivilistin, keine Listenfigur).
+**Hierarchie:** Keine Befehlskette; Schiffsfamilien Sektion C → **Frau Medina** (Zivilistin, keine Listenfigur).
 
-**Roman: Gegenseite „The Fifteenth“:** Bei Rauch und Sabotage werden die Familien aus Sektion C evakuiert, Frau Alvarez mit den Zwillingen zuerst mit Namen, nicht als „Familien“ gezählt.
+**Roman: Gegenseite „The Fifteenth“:** Bei Rauch und Sabotage werden die Familien aus Sektion C evakuiert, Frau Medina mit den Zwillingen zuerst mit Namen, nicht als „Familien“ gezählt.
 
 **Freizeit:** Nicht gesetzt; Zwillinge, Türen und Schulden sind ihr Alltag.
 
@@ -9030,17 +9030,17 @@ Sie lebt mit ihren Kindern an Bord des Schiffs.
 
 **Prompt-Profil:** Mutter mit Zwillingen in Sektion C der *La Vuelta*, Türrahmen, ruhiger Blick, warmes Schiffslicht.
 
-![Referenzbild Frau Alvarez](../bilder/referenz/sheet-195.webp)
+![Referenzbild Frau Medina](../bilder/referenz/sheet-195.webp)
 
-*Referenzbild: Frau Alvarez*
+*Referenzbild: Frau Medina*
 
-![Stimmungsbild Frau Alvarez](../bilder/stimmung/sheet-195.webp)
+![Stimmungsbild Frau Medina](../bilder/stimmung/sheet-195.webp)
 
-*Stimmungsbild: Frau Alvarez*
+*Stimmungsbild: Frau Medina*
 
-![Freizeit-Stimmungsbild Frau Alvarez](../bilder/freizeit/sheet-195-freizeit.webp)
+![Freizeit-Stimmungsbild Frau Medina](../bilder/freizeit/sheet-195-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Frau Alvarez*
+*Freizeit-Stimmungsbild: Frau Medina*
 
 ## 196. Funmi Okafor
 
@@ -9084,19 +9084,19 @@ Nadia Okafor denkt oft an sie.
 
 *Freizeit-Stimmungsbild: Funmi Okafor*
 
-## 197. Pavel Orlov
+## 197. Fjodor Lenkov
 
 **Gefallen · Vater einer Tochter**
 
 Ein Mann, an den Anselm Vogt oft denkt.
 
-**Rufnamen:** Pavel Orlov [3 3g]; Pavel [2 3 3g]; Orlov [3 3g]
+**Rufnamen:** Fjodor Lenkov [3 3g]; Pavel [2 3 3g]; Orlov [3 3g]
 
-**Weiteres:** „Pavel Orlov. Seine Tochter Mila lebt. Ich schreibe ihr nicht. Ich bete für sie. Das ist feige und ehrlich zugleich.“ (Einordnung: Gefallen · Anselm Vogt schoss zu schnell, Tochter Mila lebt)
+**Weiteres:** „Fjodor Lenkov. Seine Tochter Mila lebt. Ich schreibe ihr nicht. Ich bete für sie. Das ist feige und ehrlich zugleich.“ (Einordnung: Gefallen · Anselm Vogt schoss zu schnell, Tochter Mila lebt)
 
 **Leben und Familie:** Vater von Mila. Mehr Familie ist nicht gesetzt; was bleibt, ist eine Tochter, deren Schulgebühren und Cube-Rechte in Kholods Angebot an Anselm stehen — nicht sein Name, der seiner Tochter.
 
-**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Anselm hatte früher einmal zu schnell geschossen. Pavel Orlov war gestorben. Das stand in keiner Liste und in jedem Gebet, das Anselm sprach. Mario nahm Anselm nicht fürs Schießen, sondern fürs Warten. Pavel steht hier, damit Anselms Warten in Akt 4 einen Namen hat und Mareks Warnschuss nicht der erste Schuss dieser Geschichte ist, der einen Menschen streift.
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Anselm hatte früher einmal zu schnell geschossen. Fjodor Lenkov war gestorben. Das stand in keiner Liste und in jedem Gebet, das Anselm sprach. Mario nahm Anselm nicht fürs Schießen, sondern fürs Warten. Pavel steht hier, damit Anselms Warten in Akt 4 einen Namen hat und Mareks Warnschuss nicht der erste Schuss dieser Geschichte ist, der einen Menschen streift.
 
 **Preis:** Sein Tod ist der Preis für Anselms sichtbare Hände, auch beim Essen, auch im Schlaf.
 
@@ -9104,7 +9104,7 @@ Ein Mann, an den Anselm Vogt oft denkt.
 
 **Beziehungen:** Anselm Vogt: schoss zu schnell, betet statt zu schreiben. Mila: Tochter, lebt. Kholod: kennt ihren Preis.
 
-**Hierarchie:** Keine. Familie Orlov → **Pavel Orlov** (gefallen, Gedenkliste); Mila lebt, kein eigenes Blatt, nur ihr Name.
+**Hierarchie:** Keine. Familie Orlov → **Fjodor Lenkov** (gefallen, Gedenkliste); Mila lebt, kein eigenes Blatt, nur ihr Name.
 
 **Roman: Gegenseite „The Fifteenth“:** Kein Auftritt, keine Rückblende, die ihn erklärt: Pavel ist der Grund, warum der Schuss, der nicht fällt, eine Entscheidung ist.
 
@@ -9114,17 +9114,17 @@ Ein Mann, an den Anselm Vogt oft denkt.
 
 **Prompt-Profil:** Kein Porträt als Lebender; Kapelle der *La Vuelta*, Kerzen, Mk12 gesenkt daneben, stilles Licht.
 
-![Referenzbild Pavel Orlov](../bilder/referenz/sheet-197.webp)
+![Referenzbild Fjodor Lenkov](../bilder/referenz/sheet-197.webp)
 
-*Referenzbild: Pavel Orlov*
+*Referenzbild: Fjodor Lenkov*
 
-![Stimmungsbild Pavel Orlov](../bilder/stimmung/sheet-197.webp)
+![Stimmungsbild Fjodor Lenkov](../bilder/stimmung/sheet-197.webp)
 
-*Stimmungsbild: Pavel Orlov*
+*Stimmungsbild: Fjodor Lenkov*
 
-![Freizeit-Stimmungsbild Pavel Orlov](../bilder/freizeit/sheet-197-freizeit.webp)
+![Freizeit-Stimmungsbild Fjodor Lenkov](../bilder/freizeit/sheet-197-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Pavel Orlov*
+*Freizeit-Stimmungsbild: Fjodor Lenkov*
 
 ## 198. Die Juristin
 
@@ -9138,7 +9138,7 @@ Sie gehört zu einem Team, das das Schiff überprüft. Für sie ist alles zuerst
 
 **Leben und Familie:** Juristin des Tunguska-Audit-Teams, mit Mappe und Berechtigungen an Bord der *La Vuelta*. Ein Name ist für sie in keiner Quelle gesetzt und wird hier nicht erfunden; Kholod gibt Namen, um zu zeigen, dass er auch liest — ihren gibt er nicht.
 
-**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Sie dockt mit Jonas Reber, Piotr Lan und Marek an, kommt in die Messe und sieht Familien an den Tischen, Verletzte mit Verbänden, Kinder mit Decken — und nennt die Liste ein Beweisstück. Nadia antwortet ihr mit Funmis Namen. Sie steht hier als Auto-Player-Figur der Missionen 4 und 5, nicht als Listenfigur und nicht als Schurkin mit erfundener Biografie.
+**Werdegang — Gutes, Schlechtes, warum sie und nicht der Kollege:** Sie dockt mit Florian Reber, Piotr Lan und Marek an, kommt in die Messe und sieht Familien an den Tischen, Verletzte mit Verbänden, Kinder mit Decken — und nennt die Liste ein Beweisstück. Nadia antwortet ihr mit Funmis Namen. Sie steht hier als Auto-Player-Figur der Missionen 4 und 5, nicht als Listenfigur und nicht als Schurkin mit erfundener Biografie.
 
 **Preis:** Verfahren gegen Menschen, die gerade essen.
 
@@ -9146,7 +9146,7 @@ Sie gehört zu einem Team, das das Schiff überprüft. Für sie ist alles zuerst
 
 **Beziehungen:** Kholod: Stimme und Auftrag, nie Figur. Jonas, Piotr, Marek: ihr Team. Nadia: sagt ihr, wem eine Nachricht gehört. Solana: kein Gerichtssaal auf ihrem Schiff.
 
-**Hierarchie:** Tunguska-Audit (Kholod, nur Stimme) → **Die Juristin** → Jonas Reber / Piotr Lan / S. Marek. Auto-Player, in keiner Army-Liste, zählt nicht zu Punkten, SWC oder Befehlen.
+**Hierarchie:** Tunguska-Audit (Kholod, nur Stimme) → **Die Juristin** → Florian Reber / Piotr Lan / S. Marek. Auto-Player, in keiner Army-Liste, zählt nicht zu Punkten, SWC oder Befehlen.
 
 **Roman: Gegenseite „The Fifteenth“:** Audit-Team in der Messe: Stiefel auf einem Boden, der noch nach Rauch roch und nach Suppe.
 
@@ -9168,29 +9168,29 @@ Sie gehört zu einem Team, das das Schiff überprüft. Für sie ist alles zuerst
 
 *Freizeit-Stimmungsbild: Die Juristin*
 
-## 199. Jonas Reber
+## 199. Florian Reber
 
 **Tunguska-Audit-Team · Sicherheitsmann**
 
 Er gehört zum Prüfteam. Er sucht einen Gerichtssaal und findet eine Küche voller Menschen.
 
-**Rufnamen:** Jonas Reber [3 3g]; Jonas [3 3g]; Reber [3 3g]
+**Rufnamen:** Florian Reber [3 3g]; Florian [3 3g]; Reber [3 3g]
 
 **Weiteres:** Blieb an der Tür stehen und sah sich um, als suche er einen Gerichtssaal und finde eine Messe. (Einordnung: Tunguska-Audit-Team · Sicherheit, Auto-Player Band 3, Mission 4/5)
 
 **Leben und Familie:** Sicherheit im Tunguska-Audit-Team. Familie ist für ihn nicht gesetzt; was gesetzt ist, ist sein Zögern an der Tür, wo Familien, Verletzte und Kinder saßen statt Angeklagter.
 
-**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Jonas dockt mit der Juristin, Piotr Lan und Marek an und steht in Mission 4 und 5 als echte Figur an Schleuse und Korridor, in keiner Liste. Er steht hier, damit das Audit-Team aus Menschen besteht, die man mit Namen ansprechen kann — Kholod gab die Namen, damit Lucia sah, dass er auch liest.
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Florian dockt mit der Juristin, Piotr Lan und Marek an und steht in Mission 4 und 5 als echte Figur an Schleuse und Korridor, in keiner Liste. Er steht hier, damit das Audit-Team aus Menschen besteht, die man mit Namen ansprechen kann — Kholod gab die Namen, damit Lucia sah, dass er auch liest.
 
 **Preis:** Sicherheit für ein Verfahren, das ein Zuhause durchsucht.
 
 **Andenken:** Die Tür der Messe, an der er stehen blieb.
 
-**Beziehungen:** Juristin: Verfahren. Piotr und Marek: Team. Lucia: hört seinen Namen von Kholod und Solana. Anselm: der Mann im Korridor, auf den Marek zielte, nicht Jonas.
+**Beziehungen:** Juristin: Verfahren. Piotr und Marek: Team. Lucia: hört seinen Namen von Kholod und Solana. Anselm: der Mann im Korridor, auf den Marek zielte, nicht Florian.
 
-**Hierarchie:** Tunguska-Audit (Kholod, nur Stimme) → Die Juristin → **Jonas Reber** (Sicherheit). Auto-Player, keine Listenfigur.
+**Hierarchie:** Tunguska-Audit (Kholod, nur Stimme) → Die Juristin → **Florian Reber** (Sicherheit). Auto-Player, keine Listenfigur.
 
-**Roman: Gegenseite „The Fifteenth“:** Namen, wie Kholod sie gegeben hatte: Juristin, Jonas Reber, Piotr Lan, Marek.
+**Roman: Gegenseite „The Fifteenth“:** Namen, wie Kholod sie gegeben hatte: Juristin, Florian Reber, Piotr Lan, Marek.
 
 **Freizeit:** Nicht gesetzt.
 
@@ -9198,17 +9198,17 @@ Er gehört zum Prüfteam. Er sucht einen Gerichtssaal und findet eine Küche vol
 
 **Prompt-Profil:** Audit-Sicherheitsmann an der Messetür der *La Vuelta*, Berechtigung in der Hand, Familien an Tischen dahinter, Schiffslicht.
 
-![Referenzbild Jonas Reber](../bilder/referenz/sheet-199.webp)
+![Referenzbild Florian Reber](../bilder/referenz/sheet-199.webp)
 
-*Referenzbild: Jonas Reber*
+*Referenzbild: Florian Reber*
 
-![Stimmungsbild Jonas Reber](../bilder/stimmung/sheet-199.webp)
+![Stimmungsbild Florian Reber](../bilder/stimmung/sheet-199.webp)
 
-*Stimmungsbild: Jonas Reber*
+*Stimmungsbild: Florian Reber*
 
-![Freizeit-Stimmungsbild Jonas Reber](../bilder/freizeit/sheet-199-freizeit.webp)
+![Freizeit-Stimmungsbild Florian Reber](../bilder/freizeit/sheet-199-freizeit.webp)
 
-*Freizeit-Stimmungsbild: Jonas Reber*
+*Freizeit-Stimmungsbild: Florian Reber*
 
 ## 200. Piotr Lan
 
@@ -9222,13 +9222,13 @@ Er gehört zum Prüfteam und trägt ein Suchgerät. Seine Vollmacht hält er fes
 
 **Leben und Familie:** Techniker mit Scanner im Tunguska-Audit-Team. Familie ist für ihn nicht gesetzt; gesetzt ist der Vogel an Bord, der die Auditoren kommentierte, als wären sie Wetter, während Piotr seine Berechtigung festhielt.
 
-**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Piotr dockt mit Juristin, Jonas Reber und Marek an und steht in Mission 4 und 5 als echte Figur an Schleuse und Depot, in keiner Liste. Sein Scanner misst, was Rafael und Denis mit Papier und Daten belegen; er steht hier, damit Technik im Audit ein Gesicht hat und kein Programm bleibt — A-12 ist das Programm, Piotr ist der Mensch daneben.
+**Werdegang — Gutes, Schlechtes, warum er und nicht der Kollege:** Piotr dockt mit Juristin, Florian Reber und Marek an und steht in Mission 4 und 5 als echte Figur an Schleuse und Depot, in keiner Liste. Sein Scanner misst, was Rafael und Denis mit Papier und Daten belegen; er steht hier, damit Technik im Audit ein Gesicht hat und kein Programm bleibt — A-12 ist das Programm, Piotr ist der Mensch daneben.
 
 **Preis:** Messen, was andere als Schulden und Cubes verkaufen.
 
 **Andenken:** Die Berechtigung, festgehalten wie ein Schild gegen Suppe.
 
-**Beziehungen:** Juristin: Verfahren. Jonas und Marek: Team. Rafael „Nulo“ Ibáñez: Daten gegen Scanner. Denis: Papier gegen Berechtigung.
+**Beziehungen:** Juristin: Verfahren. Jonas und Marek: Team. Joaquín „Nulo“ Ibáñez: Daten gegen Scanner. Denis: Papier gegen Berechtigung.
 
 **Hierarchie:** Tunguska-Audit (Kholod, nur Stimme) → Die Juristin → **Piotr Lan** (Techniker mit Scanner). Auto-Player, keine Listenfigur.
 
@@ -9294,13 +9294,13 @@ Er gehört zum Prüfteam. Seinen Vornamen kennt niemand.
 
 *Freizeit-Stimmungsbild: S. Marek*
 
-## 202. Pater Anselm Riva
+## 202. Pater Benedikt Riva
 
 **Kirche / Lizenzarchiv · Arzt und Beobachter**
 
 Er ist Priester und Arzt. Er fragt zuerst, wer ein Mensch ist, und erst danach, wem die Akte gehört.
 
-**Rufnamen:** Pater Anselm Riva [5 5a]; Anselm Riva [5 5a]; Anselm [5 5a]; Pater Anselm [5 5a]; Riva [5 5a]
+**Rufnamen:** Pater Benedikt Riva [5 5a]; Benedikt Riva [5 5a]; Benedikt [5 5a]; Pater Benedikt [5 5a]; Riva [5 5a]
 
 **Weiteres:** Bereitet die Anhörung vor, in der die Angehörigen sprechen dürfen. Er glaubt an Namen, nicht an Akten.
 
@@ -9314,9 +9314,9 @@ Er ist Priester und Arzt. Er fragt zuerst, wer ein Mensch ist, und erst danach, 
 
 **Beziehungen:** Mara: Gardistin und Zeugin, nicht Tilgung. June: Angehörige, nicht Adresse. Noemi: Akte und Spiegelung. Vera: Wache an der Tür. Prisha: Kollegin gegenüber.
 
-**Hierarchie:** Kirchen-Lizenzrat → **Pater Anselm Riva** (Beobachter/Arzt) → Anhörung und Archiv; daneben Vera Lindqvist (Garde) → Mara Voss (Swiss Guard Lieutenant im Roman) → Denis Adeyemi. Anselm befiehlt Mara nicht; er bezeugt.
+**Hierarchie:** Kirchen-Lizenzrat → **Pater Benedikt Riva** (Beobachter/Arzt) → Anhörung und Archiv; daneben Hedda Lindqvist (Garde) → Mara Voss (Swiss Guard Lieutenant im Roman) → Denis Adeyemi. Benedikt befiehlt Mara nicht; er bezeugt.
 
-**Roman: The Licence:** Was nicht im Roman steht: Anselm spricht vor jeder Anhörung die Namen der Gespeicherten aus, deren Angehörige nicht kommen konnten. Lina Parks Name stand schon auf dieser Liste, bevor ihre Anhörung angesetzt war.
+**Roman: The Licence:** Was nicht im Roman steht: Benedikt spricht vor jeder Anhörung die Namen der Gespeicherten aus, deren Angehörige nicht kommen konnten. Lina Parks Name stand schon auf dieser Liste, bevor ihre Anhörung angesetzt war.
 
 **Der warme Container:** Patienten, Angehörige, June mit Linas Jacke, Mara als Zeugin.
 
@@ -9326,13 +9326,13 @@ Er ist Priester und Arzt. Er fragt zuerst, wer ein Mensch ist, und erst danach, 
 
 **Prompt-Profil:** Älterer Arzt und Priester, abgetragener Arztkittel über dunkler Priesterkleidung, ruhiger aufmerksamer Blick.
 
-## 203. Hauptmannin Vera Lindqvist
+## 203. Hauptmannin Hedda Lindqvist
 
 **PanOceania · Garde-Ausbilderin**
 
 Sie bildet die Swiss Guard aus. Sie prüft, ob Mara aus Überzeugung handelt oder nur Befehle befolgt.
 
-**Rufnamen:** Vera Lindqvist [5 5a]; Lindqvist [5 5a]
+**Rufnamen:** Hedda Lindqvist [5 5a]; Lindqvist [5 5a]
 
 **Weiteres:** Steht bei den Anhörungen an der Tür und unterschreibt, wenn Namen protokolliert werden.
 
@@ -9344,11 +9344,11 @@ Sie bildet die Swiss Guard aus. Sie prüft, ob Mara aus Überzeugung handelt ode
 
 **Andenken:** Die Dienstliste mit den Namen der Rekruten, handschriftlich korrigiert.
 
-**Beziehungen:** Mara: Prüfung, die zu Respekt wird. Anselm: Tür und Altar, beide Wache. June/Denis: Schutzliste. Elias Brandt: Rekrut, dessen Name zählt.
+**Beziehungen:** Mara: Prüfung, die zu Respekt wird. Anselm: Tür und Altar, beide Wache. June/Denis: Schutzliste. Tilman Brandt: Rekrut, dessen Name zählt.
 
-**Hierarchie:** Kirchen-Lizenzrat / Garde-Kommando → **Hauptmannin Vera Lindqvist** → Mara Voss (Swiss Guard Lieutenant im Roman) → Denis Adeyemi; Anselm Riva daneben als Beobachter/Arzt. In den Army-Listen ist Vera der Listen-Lieutenant, weil die Swiss Guard keine Lieutenant-Option hat.
+**Hierarchie:** Kirchen-Lizenzrat / Garde-Kommando → **Hauptmannin Hedda Lindqvist** → Mara Voss (Swiss Guard Lieutenant im Roman) → Denis Adeyemi; Benedikt Riva daneben als Beobachter/Arzt. In den Army-Listen ist Hedda der Listen-Lieutenant, weil die Swiss Guard keine Lieutenant-Option hat.
 
-**Roman: The Licence:** Was nicht im Roman steht: Vera führt über jede Gardistin zwei Listen: die offizielle und die mit den Fragen, die sie gestellt hat. Maras zweite Liste ist die längste. Vera hat sie nie als Mangel eingetragen.
+**Roman: The Licence:** Was nicht im Roman steht: Hedda führt über jede Gardistin zwei Listen: die offizielle und die mit den Fragen, die sie gestellt hat. Maras zweite Liste ist die längste. Hedda hat sie nie als Mangel eingetragen.
 
 **Der warme Container:** Rekruten, Mara, June und Denis unter Garde-Schutz.
 
@@ -9358,29 +9358,29 @@ Sie bildet die Swiss Guard aus. Sie prüft, ob Mara aus Überzeugung handelt ode
 
 **Prompt-Profil:** Hauptmannin und Ausbilderin, schlichte dunkle Uniform ohne Schmuck, strenger ruhiger Blick.
 
-## 204. Rui Braga
+## 204. Álvaro Seixas
 
 **Lizenzmarkt · Händler**
 
 Ein Händler, der mit Cube-Lizenzen Geschäfte macht. Er verspricht Familien einen besseren Platz und verlangt dafür Geld und Dienste.
 
-**Rufnamen:** Rui Braga [5 5a]; Braga [5 5a]
+**Rufnamen:** Álvaro Seixas [5 5a]; Seixas [5 5a]
 
-**Weiteres:** Nicht derselbe wie Oberst Braga aus Band 4. Bilder folgen.
+**Weiteres:** Nicht derselbe wie Oberst Seixas aus Band 4. Bilder folgen.
 
 **Roman: The Licence:** Er steht hinter dem Angriff auf das Lizenzarchiv und wird dafür festgenommen.
 
 **Prompt-Profil:** Händler im gepflegten Mantel, eine Mappe mit Papieren, glattes Lächeln.
 
-## 205. Noor Haddad
+## 205. Noor Nasser
 
 **Lizenzarchiv · Zeugin**
 
 Eine Archivarin und Zeugin. Sie kann belegen, wie mit Lizenzen gehandelt wird, und wird deshalb beschossen.
 
-**Rufnamen:** Noor Haddad [5 5a]; Noor [5 5a]; Haddad [5 5a]
+**Rufnamen:** Noor Nasser [5 5a]; Noor [5 5a]; Nasser [5 5a]
 
-**Weiteres:** Nicht derselbe Mensch wie Dr. Samir Haddad. Bilder folgen.
+**Weiteres:** Nicht derselbe Mensch wie Dr. Samir Nasser. Bilder folgen.
 
 **Roman: The Licence:** Sela und ihr Team bringen sie in Sicherheit, damit sie aussagen kann.
 
@@ -9390,7 +9390,7 @@ Eine Archivarin und Zeugin. Sie kann belegen, wie mit Lizenzen gehandelt wird, u
 
 **Söldner · Schütze**
 
-Der Schütze, der im Auftrag anderer auf die Zeugin Noor Haddad feuert. Verwundet wird er selbst zum Zeugen.
+Der Schütze, der im Auftrag anderer auf die Zeugin Noor Nasser feuert. Verwundet wird er selbst zum Zeugen.
 
 **Rufnamen:** Dario Venn [5 5a]; Venn [5 5a]
 

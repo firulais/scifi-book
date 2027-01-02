@@ -76,7 +76,7 @@ Stille. Miriam lachte kurz, verletzt und ehrlich. „Tobias hat mich verlassen, 
 
 ## 172
 
-Rafael „Nulo“ Ibáñez saß vor einem Terminal, das nicht ihm gehörte, in einem Raum, der offiziell eine Abstellkammer war und inoffiziell das Herz des Schiffes. Denis stand hinter ihm, Papierbuch offen, Bleistift bereit, wie ein Mann, der dem digitalen Zeitalter nicht traute und es trotzdem fütterte.
+Joaquín „Nulo“ Ibáñez saß vor einem Terminal, das nicht ihm gehörte, in einem Raum, der offiziell eine Abstellkammer war und inoffiziell das Herz des Schiffes. Denis stand hinter ihm, Papierbuch offen, Bleistift bereit, wie ein Mann, der dem digitalen Zeitalter nicht traute und es trotzdem fütterte.
 
 „Erklär es mir wie einem Vater“, sagte Denis. „Langsam und ohne Stolz.“
 
@@ -304,13 +304,13 @@ Der Schuss fiel nicht.
 
 ## 182
 
-„Jonas Reber!“ Ruths Stimme kam von oben, klar wie ein Schuss, der nicht tötete. „Der junge Mann heißt Jonas Reber. Steht auf seiner Weste, Anselm. Jonas. Feld. Mutter vermutlich. Frühstück vermutlich schlecht. Kein Ziel. Ein Jonas.“
+„Florian Reber!“ Ruths Stimme kam von oben, klar wie ein Schuss, der nicht tötete. „Der junge Mann heißt Florian Reber. Steht auf seiner Weste, Anselm. Jonas. Feld. Mutter vermutlich. Frühstück vermutlich schlecht. Kein Ziel. Ein Jonas.“
 
 Anselms Finger blieb, wo er war. Sein ganzes System, Neurokinetik, Training, Bakunin, Sünde und Warten, hing an diesem einen Namen wie an einem Nagel.
 
-„Jonas Reber“, sagte Anselm laut. „Hände, wo ich sie sehen kann. Nicht, weil ich dich töten will. Weil ich es nicht will und mein Finger das noch lernen muss.“
+„Florian Reber“, sagte Anselm laut. „Hände, wo ich sie sehen kann. Nicht, weil ich dich töten will. Weil ich es nicht will und mein Finger das noch lernen muss.“
 
-Der Sicherheitsmann, Jonas Reber, dreiundzwanzig vielleicht, mit einem Gesicht, das noch nicht entschieden hatte, ob es hart werden wollte, hob die Hände. „Ich wollte nur — mein Funkgerät — ich habe eine Tochter, sie heißt —“
+Der Sicherheitsmann, Florian Reber, dreiundzwanzig vielleicht, mit einem Gesicht, das noch nicht entschieden hatte, ob es hart werden wollte, hob die Hände. „Ich wollte nur — mein Funkgerät — ich habe eine Tochter, sie heißt —“
 
 „Sag ihren Namen nicht mir“, sagte Anselm sanft. „Sag ihn dir selbst. Und dann geh einen Schritt zurück. Langsam. Wie ein Mann, der nach Hause will.“
 
@@ -334,9 +334,9 @@ Kholods Stimme aus dem Lautsprecher, kühler als zuvor: „Frau Arnaud, Sie sind
 
 Miriam stand in der Kapellentür, eine Hand an der Wand, als hielte sie das Schiff und ihre Freundin gleichzeitig fest. „Céleste. Komm zurück. Du bist kein Schild, du bist eine Person mit schlechtem Stolz und gutem Herzen, und ich habe keine Lust, beides zu beerdigen.“
 
-„Siehst du“, sagte Céleste zu Jonas Reber, der immer noch die Hände oben hatte. „Sie liebt mich. Auf ihre Art. Mit Beleidigungen. Das ist Bakunin. Wir beten und fluchen im selben Satz, weil Gott beides versteht.“
+„Siehst du“, sagte Céleste zu Florian Reber, der immer noch die Hände oben hatte. „Sie liebt mich. Auf ihre Art. Mit Beleidigungen. Das ist Bakunin. Wir beten und fluchen im selben Satz, weil Gott beides versteht.“
 
-Jonas Reber lachte, nervös, menschlich, und senkte die Hände ein Stück. Nicht ganz. Ein Stück. In einem Korridor voller Waffen war ein Stück manchmal der Anfang von Frieden oder der Anfang vom Ende, und niemand wusste es vorher. Das war der Preis des Wartens, den Anselm jeden Tag zahlte.
+Florian Reber lachte, nervös, menschlich, und senkte die Hände ein Stück. Nicht ganz. Ein Stück. In einem Korridor voller Waffen war ein Stück manchmal der Anfang von Frieden oder der Anfang vom Ende, und niemand wusste es vorher. Das war der Preis des Wartens, den Anselm jeden Tag zahlte.
 
 **[Weiter → 187]**
 
@@ -348,7 +348,7 @@ Jonas Reber lachte, nervös, menschlich, und senkte die Hände ein Stück. Nicht
 
 „Lucia. Ex-Frau. Lieutenant. Liebe meines Lebens, die mich nicht mehr liebt, was ich respektiere und jeden Tag neu verliere.“ Er sah die Sicherheitsleute an. „Ich bin Bruno Salas, Alguacil, guter Schütze, schlechter Verlierer. Ich will Versöhnung, sie will sie nicht, oder doch, das ist unser privater Krieg. Euer Krieg ist hier fehl am Platz. Ihr wollt Akten. Wir wollen Kinder. Beides passt nicht in denselben Korridor, also machen wir Platz: Ihr einen Schritt zurück, wir einen Schritt zur Seite, die Juristin schreibt auf, dass niemand geschossen hat, und Kholod bekommt eine Rechnung ohne Leichen. Leichen sind teuer, Jonas. Frag deine Tochter, wenn sie alt genug ist, was ein Vater wert ist, der nach Hause kommt.“
 
-Jonas Reber sah zu Boden. Die Juristin schrieb tatsächlich etwas auf. Lucia sah Bruno an, und in ihrem Gesicht war Wut und etwas Älteres, das sie nicht zeigen wollte.
+Florian Reber sah zu Boden. Die Juristin schrieb tatsächlich etwas auf. Lucia sah Bruno an, und in ihrem Gesicht war Wut und etwas Älteres, das sie nicht zeigen wollte.
 
 „Du hast dich nicht verändert“, sagte sie leise.
 
@@ -386,7 +386,7 @@ Dmitri Kholod hörte zu, von einem Büro aus, das kein Büro war, sondern ein Ra
 
 Er war kein Monster. Das war das Problem mit Auditoren: Sie waren Menschen mit Terminen. Kholod hatte eine Mutter auf Tunguska, deren Cube-Versicherung jeden Monat teurer wurde. Er hatte einen Vorgesetzten, der Ergebnisse in Zahlen las und Menschen in Fußnoten. Er hatte Mario Quintana einmal gekannt, als Quartiermeister, der Routen verkaufte und Suppe aß und lachte, und er hatte ihn für einen kleinen Fisch gehalten, bis der kleine Fisch vierzehn Leute bezahlte und verschwand.
 
-„Jonas Reber hat die Hände oben“, meldete die Juristin. „Die Reverendinnen stehen vor Kindern. Die Köchin hat einen Schlüssel. Die beiden Lieutenants entscheiden zusammen. Herr Kholod, das ist kein Audit mehr. Das ist eine Familie mit Waffen.“
+„Florian Reber hat die Hände oben“, meldete die Juristin. „Die Reverendinnen stehen vor Kindern. Die Köchin hat einen Schlüssel. Die beiden Lieutenants entscheiden zusammen. Herr Kholod, das ist kein Audit mehr. Das ist eine Familie mit Waffen.“
 
 „Familien sind die teuersten Akten“, sagte Kholod leise. „Man kann sie nicht versiegeln, ohne dass jemand schreit. Und Schreie verkaufen sich schlecht an PanO.“
 
@@ -614,7 +614,7 @@ Mara setzte sich neben sie, auf den kalten Boden, zwischen Tank und Wand. „Atm
 
 „Wer hat geschossen, Nadia?“
 
-„Ich weiß nicht. Vielleicht Jonas Reber aus Angst. Vielleicht ein anderer aus Befehl. Vielleicht das Schiff selbst, weil es müde ist.“ Sie griff Maras Hand. „Sag meiner Mutter — nein. Sag ihr nichts. Ihr Cube ist in dem Kern, Mara. Wenn wir ihn löschen, lösche ich sie. Wenn wir ihn verkaufen, verkaufe ich sie. Also müssen wir ihn lesen und zurückgeben. Den Familien. Mir. Verstehst du? Ich will meine Mutter zurück, nicht ihre Akte.“
+„Ich weiß nicht. Vielleicht Florian Reber aus Angst. Vielleicht ein anderer aus Befehl. Vielleicht das Schiff selbst, weil es müde ist.“ Sie griff Maras Hand. „Sag meiner Mutter — nein. Sag ihr nichts. Ihr Cube ist in dem Kern, Mara. Wenn wir ihn löschen, lösche ich sie. Wenn wir ihn verkaufen, verkaufe ich sie. Also müssen wir ihn lesen und zurückgeben. Den Familien. Mir. Verstehst du? Ich will meine Mutter zurück, nicht ihre Akte.“
 
 „Ich verstehe“, sagte Mara. Und sie verstand mehr, als ihr lieb war.
 
@@ -668,13 +668,13 @@ Kein Schuss. Das Duell war gewonnen, weil niemand es gewonnen hatte.
 
 Der Schuss, der Nadia gestreift hatte, war zu spät gefallen und zu früh, und Anselm Vogt stand in seiner Nische und sah seine Hände an, als gehörten sie einem Fremden, der ihn verraten hatte.
 
-„Ich habe gewartet“, sagte er. „Ich habe den Namen gesagt. Jonas Reber. Ich habe nicht geschossen. Und dann hat jemand geschossen, und Nadia blutet, und mein Warten war — was? Heiligkeit oder Feigheit?“
+„Ich habe gewartet“, sagte er. „Ich habe den Namen gesagt. Florian Reber. Ich habe nicht geschossen. Und dann hat jemand geschossen, und Nadia blutet, und mein Warten war — was? Heiligkeit oder Feigheit?“
 
 Mara stand vor ihm, Blut an ihrem Ärmel, das nicht ihres war. „Es war Warten, Anselm. Manchmal rettet es. Manchmal kommt es zu spät. Beides ist wahr. Das ist der Preis, den du zahlst, damit andere nicht zahlen müssen.“
 
 „Inès' Narbe. Nadias Arm. Mein Gewissen ist ein Korridor, in dem alle bluten, außer mir.“
 
-Dann bewegte sich Jonas Reber am Ende des Korridors, Waffe wieder in der Hand, weil ein Befehl in seinem Ohr schrie und Angst in seinem Körper. Er hob sie, nicht auf Kinder, auf Anselm, auf den Sin-Eater, der ihn beim Namen genannt hatte. Anselms Neurokinetik griff. Diesmal fiel der Schuss.
+Dann bewegte sich Florian Reber am Ende des Korridors, Waffe wieder in der Hand, weil ein Befehl in seinem Ohr schrie und Angst in seinem Körper. Er hob sie, nicht auf Kinder, auf Anselm, auf den Sin-Eater, der ihn beim Namen genannt hatte. Anselms Neurokinetik griff. Diesmal fiel der Schuss.
 
 Er traf Jonas' Waffe. Nicht Jonas. Die Mk12 bellte einmal, präzise wie ein Gebet, das endlich erhört wurde, und Jonas' Gewehr sprang ihm aus den Händen und klapperte über den Boden. Jonas stand da, Hände oben, lebendig, weinend vor Erleichterung und Scham.
 
@@ -690,7 +690,7 @@ Kholods Stimme, dünn jetzt: „Datenkern-Zugriff läuft. Zweite Schicht durchbr
 **[2]** Miriam Nadia in Elenas Küche operieren lassen. [Heilung; Beziehung: Miriam] → 201
 **[3]** Céleste den Korridor halten lassen, sichtbar, ohne ODD. [Risiko: Céleste; Ruf] → 202
 **[4]** Lucia und Tobias den gemeinsamen Befehl laut wiederholen lassen. [Bündnis: zwei Lieutenants] → 203
-**[5]** Zweite Sicht: Ruth sieht Jonas Reber durchs Glas und lässt ihn leben. [Zweite Sicht: Ruth] → 204
+**[5]** Zweite Sicht: Ruth sieht Florian Reber durchs Glas und lässt ihn leben. [Zweite Sicht: Ruth] → 204
 
 ## 200
 
@@ -732,7 +732,7 @@ Nadia lachte, diesmal nicht zu laut. „Dann bin ich gern verwundet in einer ehr
 
 Céleste Arnaud hielt den Korridor, sichtbar, ohne ODD, und das war ihr Opfer: keine Flimmern, keine Tarnung, nur eine Frau in Weiß vor einer Tür, hinter der Kinder Suppe aßen und eine Verwundete genäht wurde.
 
-„Sie können durch mich hindurch“, sagte sie zu den Sicherheitsleuten, zu Jonas Reber ohne Waffe, zu Piotr Lan mit verbundenem Handgelenk, zu der Juristin mit der Mappe. „Aber Sie müssen mich ansehen, während Sie es tun. Und ich werde Ihre Namen sagen, die ich kenne, und die, die ich nicht kenne, werde ich erfinden, bis Sie sie korrigieren. Das ist eine Reverend Moira. Wir sind stolz, wir lieben Frauen, wir hassen Lügen, und wir stehen im Weg, wenn der Weg falsch ist.“
+„Sie können durch mich hindurch“, sagte sie zu den Sicherheitsleuten, zu Florian Reber ohne Waffe, zu Piotr Lan mit verbundenem Handgelenk, zu der Juristin mit der Mappe. „Aber Sie müssen mich ansehen, während Sie es tun. Und ich werde Ihre Namen sagen, die ich kenne, und die, die ich nicht kenne, werde ich erfinden, bis Sie sie korrigieren. Das ist eine Reverend Moira. Wir sind stolz, wir lieben Frauen, wir hassen Lügen, und wir stehen im Weg, wenn der Weg falsch ist.“
 
 Die Juristin sah auf ihre Mappe, dann auf Céleste. „Frau Arnaud, ich habe eine Tochter. Sie ist zwölf. Sie fragt mich, was ich arbeite. Ich sage: Audit. Sie fragt: Ist das gut? Ich sage: Es ist nötig. Heute weiß ich nicht, ob nötig und gut noch dieselbe Straße sind.“
 
@@ -770,7 +770,7 @@ Bruno, hinter ihnen, murmelte: „Zwei Lieutenants, ein Befehl. Ich habe eine Ex
 
 ## 204
 
-Durch ihr Zielfernrohr sah Ruth Kaminski Jonas Reber, wie er ohne Waffe im Korridor stand, Hände oben, Gesicht nass, und sie ließ ihn leben, was für eine Scharfschützin keine Selbstverständlichkeit war, sondern eine Entscheidung, die man jedes Mal neu traf.
+Durch ihr Zielfernrohr sah Ruth Kaminski Florian Reber, wie er ohne Waffe im Korridor stand, Hände oben, Gesicht nass, und sie ließ ihn leben, was für eine Scharfschützin keine Selbstverständlichkeit war, sondern eine Entscheidung, die man jedes Mal neu traf.
 
 Sie sah auch Piotr Lan mit Elenas Verband. Die Juristin mit der Mappe, die jetzt schrieb, was wirklich geschah, nicht, was Kholod hören wollte. Marek auf dem anderen Steg, Gewehr quer. Ilya, der einen Psalm falsch zitierte, um nicht zu zitieren, was er fühlte. Anselm in der Küche, Suppe essend. Carmen sitzend in der Werkstatt-Tür, Tochter an ihrer Seite. Nadia genäht. Noa in Yaras Armen. Sibila mit der Stoffkatze.
 
@@ -848,7 +848,7 @@ Rafael lachte, nassäugig. „Nulo, der nichts sagt, hat alles gesagt. Vera, Kaf
 
 Vera Antonova legte ihre Knöpfe auf den Tisch neben dem Terminal, einen nach dem anderen, wie eine Beichte in kleinen, runden Stücken.
 
-„Dieser von einer Uniform auf Bakunin. Dieser von einem Mann, der ging, bevor ich aufwachte. Dieser von Marios Jacke, als er noch Quartiermeister war und Suppe aß und lachte. Dieser von Jonas Rebers Weste, heute, als er die Hände oben hatte und lebte. Ich sammle Knöpfe, weil Menschen gehen und Knöpfe bleiben. Das ist meine Angst vor Nähe, in Metall und Plastik.“
+„Dieser von einer Uniform auf Bakunin. Dieser von einem Mann, der ging, bevor ich aufwachte. Dieser von Marios Jacke, als er noch Quartiermeister war und Suppe aß und lachte. Dieser von Florian Rebers Weste, heute, als er die Hände oben hatte und lebte. Ich sammle Knöpfe, weil Menschen gehen und Knöpfe bleiben. Das ist meine Angst vor Nähe, in Metall und Plastik.“
 
 Rafael sah die Knöpfe an, dann Vera. „Du hast Marios Knopf in den Leser gesteckt. Du hast uns geöffnet.“
 
@@ -884,7 +884,7 @@ Denis schrieb: *Mara zahlt mit Akte. Nicht verkaufen. Lesen.* „Aisha wird sage
 
 ## 210
 
-Ilya Sorokin lag auf dem Steg und zitterte, obwohl er nicht geschossen hatte. Das war neu. Früher zitterte er nur nach dem Schuss, wie ein Körper, der erst hinterher begriff, was die Hand getan hatte. Heute zitterte er nach dem Nicht-Schuss, nach Marek, nach Ruth, nach Jonas Rebers Händen.
+Ilya Sorokin lag auf dem Steg und zitterte, obwohl er nicht geschossen hatte. Das war neu. Früher zitterte er nur nach dem Schuss, wie ein Körper, der erst hinterher begriff, was die Hand getan hatte. Heute zitterte er nach dem Nicht-Schuss, nach Marek, nach Ruth, nach Florian Rebers Händen.
 
 „Der Herr ist mein Hirte“, murmelte er. „Mir wird nichts mangeln, außer einem Schuss, den ich nicht abgegeben habe, und einer Frau, die meine Stille aushält, und Schlaf, und Geld, und einer Kapelle, die nicht versiegelt ist.“
 
@@ -930,7 +930,7 @@ Lucia Ferrer lehnte Kholods Angebot laut ab, vor allen, und ihre Stimme trug dur
 
 „Mein Gewissen sagt: Niemand stirbt für diesen Befehl. Auch nicht vor Scham, auch nicht vor Schulden. Wir passen aufeinander auf, während wir zahlen. Das ist Bakunin, wie ich es gelernt habe, ohne Kirche.“
 
-Elena hob die Kelle. „Und mein Befehl lautet: Essen. Wer Nein zu Kholod sagt, braucht Kraft. Suppe für alle, auch für Jonas Reber und Piotr Lan und die Juristin, wenn sie ihre Tochter anruft und ihr die Wahrheit sagt.“
+Elena hob die Kelle. „Und mein Befehl lautet: Essen. Wer Nein zu Kholod sagt, braucht Kraft. Suppe für alle, auch für Florian Reber und Piotr Lan und die Juristin, wenn sie ihre Tochter anruft und ihr die Wahrheit sagt.“
 
 Die Juristin, Mappe in der Hand, sagte leise: „Ich rufe sie an. Nach der Suppe. Mit Namen.“
 
@@ -1034,13 +1034,13 @@ Anselm Vogt legte die Mk12 ab. Nicht auf den Boden wie eine Kapitulation, sonder
 
 „Ein Sin-Eater ohne Waffe“, sagte Bruno. „Das ist wie ein Koch ohne Kelle. Elena, pass auf, er will deinen Job.“
 
-„Ich will Suppe“, sagte Anselm. „Und lesen. Und Nadia tragen, wenn sie laufen muss. Und Jonas Reber sagen, dass er nach Hause gehen soll zu seiner Tochter und ihr erzählen, dass ein Mann ihn beim Namen genannt hat, statt ihn zu erschießen. Das ist meine Predigt heute. Kurz, ohne Kirche, mit Suppe.“
+„Ich will Suppe“, sagte Anselm. „Und lesen. Und Nadia tragen, wenn sie laufen muss. Und Florian Reber sagen, dass er nach Hause gehen soll zu seiner Tochter und ihr erzählen, dass ein Mann ihn beim Namen genannt hat, statt ihn zu erschießen. Das ist meine Predigt heute. Kurz, ohne Kirche, mit Suppe.“
 
-Jonas Reber, der immer noch im Korridor stand, weil niemand ihm gesagt hatte, er dürfe gehen, und Kholod schwieg, nickte weinend. „Ich gehe. Ich sage Kholod, dass ich nicht schieße. Ich sage meiner Tochter, dass ich lebe. Ich sage —“ Er sah Anselm an. „Danke für den Namen.“
+Florian Reber, der immer noch im Korridor stand, weil niemand ihm gesagt hatte, er dürfe gehen, und Kholod schwieg, nickte weinend. „Ich gehe. Ich sage Kholod, dass ich nicht schieße. Ich sage meiner Tochter, dass ich lebe. Ich sage —“ Er sah Anselm an. „Danke für den Namen.“
 
 „Danke für die Hände oben“, sagte Anselm. „Wir haben uns gegenseitig gerettet, Jonas. Das steht in keiner Akte, aber Denis schreibt es auf Papier, wenn du willst.“
 
-Denis schrieb: *Jonas Reber lebt. Anselm wartete. Nadia trägt Narbe. Alle Namen.*
+Denis schrieb: *Florian Reber lebt. Anselm wartete. Nadia trägt Narbe. Alle Namen.*
 
 Anselm aß Suppe und las die erste Akte mit, Nadia Mutter, und betete leise für eine Frau in einem Cube, die er nie gesehen hatte, weil Beten für Fremde die ehrlichste Form von Warten war.
 
@@ -1072,7 +1072,7 @@ Sie hielten sich nicht an den Händen. Sie standen nebeneinander, was für sie d
 
 Elena Quintana sicherte Kinder und Messe endgültig, indem sie die Messe wieder öffnete, als wäre Öffnen die stärkste Versiegelung.
 
-„Tische zurück. Stühle hin. Kinder an den Tisch, Alte an den Tisch, Verwundete an den Tisch, Sicherheitsleute an den Rand, wenn sie ihre Waffen ablegen und ihre Namen sagen. Juristin, rufen Sie Ihre Tochter an, dann essen Sie. Piotr Lan, Verband prüfen, Suppe essen. Jonas Reber, nach Hause gehen, aber erst Suppe, damit Ihre Tochter einen Vater bekommt, der nicht vor Hunger umfällt.“
+„Tische zurück. Stühle hin. Kinder an den Tisch, Alte an den Tisch, Verwundete an den Tisch, Sicherheitsleute an den Rand, wenn sie ihre Waffen ablegen und ihre Namen sagen. Juristin, rufen Sie Ihre Tochter an, dann essen Sie. Piotr Lan, Verband prüfen, Suppe essen. Florian Reber, nach Hause gehen, aber erst Suppe, damit Ihre Tochter einen Vater bekommt, der nicht vor Hunger umfällt.“
 
 Die Messe füllte sich wieder, nicht wie vor dem Audit, sondern anders: müder, ehrlicher, mit Akten auf dem Tisch neben den Tellern, als gehörten Schulden und Suppe zusammen, weil sie es auf diesem Schiff immer getan hatten.
 

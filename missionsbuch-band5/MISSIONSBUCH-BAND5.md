@@ -31,7 +31,7 @@ Je Figur gilt höchstens ein Abzug, je Team höchstens zwei. Alles gilt nur für
 W20 ≤ WIP der Figur; Vorteil +3, höchstens +6; Alarm −3 je Stufe über 1; keine festen Erschwernisse. Aktion = kurze Aktion im Basenkontakt, wenn nichts anderes steht. Kontrolliert = nur dein Team hat handlungsfähige Figur innerhalb 4″/10 cm. In Sicherheit = eigene Aufstellungszone. Getragenes fällt mit Träger. Fehlschlag: neuer Befehl, jeder Fehlschlag Alarm +1, jeder Erfolg −1. Einzelspiel ohne Kampagne: Alarm 1, keine Vorteile/Schulden. Punkte/Mission/Seite: Primär 6 + Sekundär 4 + Classified 1 = max 11; Kampagne 55. Ziele abhaken, Classified verdeckt bis Aufdecken.
 
 ## Teams
-PanO: Mara (Swiss Guard Lt), Denis (Hacker/Spezialist), Anselm Riva (Arzt), Vera Lindqvist, June/Lina-Cube Zivil. ALEPH SSS: Sela Armitage, Kian Osei, Prisha Nair (Spezialistin), DAK-7, Milo Ferreira. Auto-Player: Lizenzrat Noemi Sartor, Caspar Vane, Ibarra-Audit.
+PanO: Mara (Swiss Guard Lt), Denis (Hacker/Spezialist), Benedikt Riva (Arzt), Hedda Lindqvist, June/Lina-Cube Zivil. ALEPH SSS: Sela Armitage, Kian Boateng, Prisha Nair (Spezialistin), DAK-7, Milo Ferreira. Auto-Player: Lizenzrat Noemi Sartor, Caspar Roux, Ibarra-Audit.
 
 
 ---
@@ -56,7 +56,7 @@ Sela: Dieselben Ziele, anderer Grund — Beweise und Menschen vor Lizenzhandel u
 | Classified PanO | Mara | kurze Aktion bei Zeugin Noemi Sartor oder P2, nicht schießen in dieser Runde | WIP | bei Erfolg, verdeckt bis Ende |
 | Classified ALEPH | Sela/Prisha | kurze Aktion an S1, Aufzeichnung sichern | WIP | bei Erfolg, verdeckt bis Ende |
 
-Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.
+Auto-Player Ende Runde 1/2: Caspar Roux bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.
 
 
 ---
@@ -64,12 +64,12 @@ Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sarto
 *Ausbildungshof / Kapelle. Karte bei dieser Mission — alle Ziele Mittellinie, 12″/30 cm von beiden Zonen, keines in einer Zone.*
 
 ## Briefing PanO
-Mara: Gardebanner und Ausbildungsdaten sichern, Rekrut Elias Brandt schützen. Die Lizenz ist kein Preis für Gehorsam, sondern ein Name, der zurück darf. Preis: Wer zuerst schießt, verliert Ruf bei Kirche und ALEPH.
+Mara: Gardebanner und Ausbildungsdaten sichern, Rekrut Tilman Wendt schützen. Die Lizenz ist kein Preis für Gehorsam, sondern ein Name, der zurück darf. Preis: Wer zuerst schießt, verliert Ruf bei Kirche und ALEPH.
 ## Briefing ALEPH SSS
 Sela: Dieselben Ziele, anderer Grund — Beweise und Menschen vor Lizenzhandel und PanO-Audit schützen. Mara ist kein Feind, sie ist ein Risiko mit Namen. Preis: Politische Folgen, wenn SSS auf Verbündete schießt.
 
 ## Ziele und Zielpunkte
-- P1 Gardebanner: 3 Punkte. P2 Ausbildungsdaten: 3 Punkte. S1 Tarnfeld-Generator: 2 Punkte. S2 Rekrut Elias Brandt in Sicherheit: 2 Punkte. Classified: 1 Punkt.
+- P1 Gardebanner: 3 Punkte. P2 Ausbildungsdaten: 3 Punkte. S1 Tarnfeld-Generator: 2 Punkte. S2 Rekrut Tilman Wendt in Sicherheit: 2 Punkte. Classified: 1 Punkt.
 
 ## Mission 2 am Tisch
 | Ziel | Wer | Aktion | Wurf | Erfüllt wann |
@@ -77,11 +77,11 @@ Sela: Dieselben Ziele, anderer Grund — Beweise und Menschen vor Lizenzhandel u
 | P1 Gardebanner | Spezialist | kurze Aktion Basenkontakt | WIP (Vorteile: Gespräch, Information, zusätzliche Figur) | Ende Runde 3: dein Team kontrolliert Marker |
 | P2 Ausbildungsdaten | jede Figur | aufnehmen/tragen | keiner | Ende Runde 3: Träger in deiner Zone |
 | S1 Tarnfeld-Generator | Spezialist | kurze Aktion Basenkontakt | WIP | sofort bei Erfolg, nur erstes Team |
-| S2 Rekrut Elias Brandt | jede Figur | mitnehmen (CivEvac, max 2 Zivilisten) | keiner | Ende Runde 3: Zivilist mit deiner Figur in deiner Zone |
-| Classified PanO | Mara | kurze Aktion bei Rekrut Elias Brandt oder P2, nicht schießen in dieser Runde | WIP | bei Erfolg, verdeckt bis Ende |
+| S2 Rekrut Tilman Wendt | jede Figur | mitnehmen (CivEvac, max 2 Zivilisten) | keiner | Ende Runde 3: Zivilist mit deiner Figur in deiner Zone |
+| Classified PanO | Mara | kurze Aktion bei Rekrut Tilman Wendt oder P2, nicht schießen in dieser Runde | WIP | bei Erfolg, verdeckt bis Ende |
 | Classified ALEPH | Sela/Prisha | kurze Aktion an S1, Aufzeichnung sichern | WIP | bei Erfolg, verdeckt bis Ende |
 
-Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.
+Auto-Player Ende Runde 1/2: Caspar Roux bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.
 
 
 ---
@@ -106,7 +106,7 @@ Sela: Dieselben Ziele, anderer Grund — Beweise und Menschen vor Lizenzhandel u
 | Classified PanO | Mara | kurze Aktion bei June oder P2, nicht schießen in dieser Runde | WIP | bei Erfolg, verdeckt bis Ende |
 | Classified ALEPH | Sela/Prisha | kurze Aktion an S1, Aufzeichnung sichern | WIP | bei Erfolg, verdeckt bis Ende |
 
-Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.
+Auto-Player Ende Runde 1/2: Caspar Roux bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.
 
 
 ---
@@ -131,7 +131,7 @@ Sela: Dieselben Ziele, anderer Grund — Beweise und Menschen vor Lizenzhandel u
 | Classified PanO | Mara | kurze Aktion bei Verwundeter Milo Ferreira oder P2, nicht schießen in dieser Runde | WIP | bei Erfolg, verdeckt bis Ende |
 | Classified ALEPH | Sela/Prisha | kurze Aktion an S1, Aufzeichnung sichern | WIP | bei Erfolg, verdeckt bis Ende |
 
-Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.
+Auto-Player Ende Runde 1/2: Caspar Roux bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.
 
 
 ---
@@ -156,4 +156,4 @@ Sela: Dieselben Ziele, anderer Grund — Beweise und Menschen vor Lizenzhandel u
 | Classified PanO | Mara | kurze Aktion bei June und Noa oder P2, nicht schießen in dieser Runde | WIP | bei Erfolg, verdeckt bis Ende |
 | Classified ALEPH | Sela/Prisha | kurze Aktion an S1, Aufzeichnung sichern | WIP | bei Erfolg, verdeckt bis Ende |
 
-Auto-Player Ende Runde 1/2: Caspar Vane bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.
+Auto-Player Ende Runde 1/2: Caspar Roux bietet Lizenzplatz gegen S1; Noemi Sartor sperrt P1 für das Team, das zuerst auf Zivilisten zielte; Ibarra-Audit erhöht Alarm +1, wenn kein Zeuge (S2) gesichert ist. Ausgang eintragen: Alarm, Ruf PanO/ALEPH/Kirche, Schuld, Beziehung Mara–Sela, Lizenzstand, Gedenkliste. Kein Tod ohne Namen.

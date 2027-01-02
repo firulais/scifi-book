@@ -36,7 +36,7 @@ Unten, zwischen einem umgekippten Lastenheber und einer Reihe blauer Kühlcontai
 
 „Die Lage“, sagte Sela, „ist, dass da unten Menschen sterben, während wir die Grammatik dafür suchen.“
 
-**ALEPH** — für alle, die es noch nie erklärt bekommen hatten — war die große künstliche Intelligenz der Menschlichen Sphäre: kein Roboter mit roten Augen, sondern ein Netz aus Rechenzentren, Drohnen, Beratern und sehr höflichen Stimmen, das Schiffe lenkte, Seuchen vorhersagte und Regierungen daran erinnerte, was sie gestern versprochen hatten. ALEPH gehörte niemandem und wurde von allen benutzt, was ungefähr die gefährlichste Kombination war, die es gab. Die **Special Situations Section**, kurz **SSS**, war der Teil von ALEPH, den man schickte, wenn die höfliche Stimme nicht mehr reichte: kleine Teams, große Befugnisse, keine Uniform, die man auf einem Plakat zeigen konnte. Sela führte so ein Team — Kian Osei, einen **Naga**, ALEPHs Kundschafter und Saboteur, leise und getarnt; Prisha Nair, eine **Sophotect**, Feldingenieurin und Sanitäterin in einer Person; Milo, den Deva; und DAK-7, einen **Dakini Remote**, ALEPHs humanoide Kampfmaschine. Das hieß, Sela durfte fast alles — und musste hinterher fast alles erklären.
+**ALEPH** — für alle, die es noch nie erklärt bekommen hatten — war die große künstliche Intelligenz der Menschlichen Sphäre: kein Roboter mit roten Augen, sondern ein Netz aus Rechenzentren, Drohnen, Beratern und sehr höflichen Stimmen, das Schiffe lenkte, Seuchen vorhersagte und Regierungen daran erinnerte, was sie gestern versprochen hatten. ALEPH gehörte niemandem und wurde von allen benutzt, was ungefähr die gefährlichste Kombination war, die es gab. Die **Special Situations Section**, kurz **SSS**, war der Teil von ALEPH, den man schickte, wenn die höfliche Stimme nicht mehr reichte: kleine Teams, große Befugnisse, keine Uniform, die man auf einem Plakat zeigen konnte. Sela führte so ein Team — Kian Boateng, einen **Naga**, ALEPHs Kundschafter und Saboteur, leise und getarnt; Prisha Nair, eine **Sophotect**, Feldingenieurin und Sanitäterin in einer Person; Milo, den Deva; und DAK-7, einen **Dakini Remote**, ALEPHs humanoide Kampfmaschine. Das hieß, Sela durfte fast alles — und musste hinterher fast alles erklären.
 
 „Sela.“ Kian meldete sich aus dem Schatten der Kranbahn, wo er seit zwanzig Minuten lag, ohne dass die Angreifer ihn gesehen hätten. „Die Schützen auf dem Silo haben die Evakuierungsfähre im Visier. Wenn die Fähre brennt, rennt die halbe Stadt in die falsche Richtung.“
 
@@ -62,13 +62,13 @@ Sie sah auf die Fähre, auf die Container, auf Maras Hand auf dem Rücken des Ha
 
 ## 2
 
-Kian Osei bewegte sich, wie andere Leute an etwas dachten: ohne sichtbaren Anfang.
+Kian Boateng bewegte sich, wie andere Leute an etwas dachten: ohne sichtbaren Anfang.
 
 Ein Naga war in den Listen der SSS ein Aufklärer mit Tarnung, Minen und der Geduld eines Mannes, der gelernt hatte, dass die meisten Probleme von selbst näher kamen, wenn man nur still genug lag. Kian war außerdem der einzige Mensch in Selas Team, der vor einem Einsatz seine Stiefel putzte. Nicht aus Eitelkeit. „Wer seine Stiefel nicht kennt“, sagte er, „kennt den Boden nicht.“
 
 Er stieg die Kranbahn hinauf, während unter ihm der Kai schrie. Sela sah ihn nur zweimal: einmal als Schatten an einer Strebe, einmal gar nicht. Dann verstummte das Feuer vom Silo mitten in einer Salve, und die Evakuierungsfähre, die schon Rauch aus dem Heck spuckte, legte mit einem Satz ab, der nicht im Fahrplan stand und genau deshalb Leben rettete.
 
-„Silo frei“, sagte Kian. „Zwei Schützen. Einer heißt —“ Er hielt inne. Man hörte, wie er eine Marke umdrehte. „Einer hieß Duarte. Der andere hat keinen Namen bei sich. Ich schreibe Duarte auf. Den anderen schreibe ich als unbekannt, bis wir es besser wissen.“
+„Silo frei“, sagte Kian. „Zwei Schützen. Einer heißt —“ Er hielt inne. Man hörte, wie er eine Marke umdrehte. „Einer hieß Moniz. Der andere hat keinen Namen bei sich. Ich schreibe Moniz auf. Den anderen schreibe ich als unbekannt, bis wir es besser wissen.“
 
 „Gut“, sagte Sela. Kein Tod ohne Namen. Das war keine Vorschrift der SSS. Das war ihre.
 
@@ -96,9 +96,9 @@ DAK-7 stand neben ihr, schlank, hell, mit einem Gesicht, das kein Gesicht war un
 
 „Straße ist frei bis zur Kreuzung“, sagte Sela und feuerte zweimal in die Gasse, wo Mündungsfeuer aufgeblitzt war. „Danach ist sie es nicht mehr. Also schnell und nicht heldenhaft.“
 
-„Heldentum ist nur schlechte Planung mit Publikum“, sagte Prisha und zog den nächsten Verwundeten in den Wagen. Es war der Mann, den Lina Park über den Beton gezogen hatte. Er lebte. Er hieß, wie Lina keuchend sagte, als sie am Wagen ankam, „Rafael. Rafael Souza. Er hat eine Tochter in der Klinikschule, also stirb nicht, Rafael, hörst du?“
+„Heldentum ist nur schlechte Planung mit Publikum“, sagte Prisha und zog den nächsten Verwundeten in den Wagen. Es war der Mann, den Lina Park über den Beton gezogen hatte. Er lebte. Er hieß, wie Lina keuchend sagte, als sie am Wagen ankam, „Edson. Edson Souza. Er hat eine Tochter in der Klinikschule, also stirb nicht, Edson, hörst du?“
 
-„Ich höre“, flüsterte Rafael. „Du bist sehr laut für einen Engel.“
+„Ich höre“, flüsterte Edson. „Du bist sehr laut für einen Engel.“
 
 „Bin kein Engel. Bin PanO. Wir sind lauter.“
 
@@ -116,7 +116,7 @@ Milo Ferreira war ein Deva: ein Verbindungsoffizier von ALEPH, gebaut und erzoge
 
 „Also gut“, sagte er, und Sela hörte, wie er sich innerlich die Ärmel richtete. „Offizielle Version: ALEPH sichert auf Ersuchen der Hafenbehörde die Evakuierungslinie von Porto Azul. Keine Parteinahme. Kein Bündnis. Schutz von Zivilisten.“ Er schaltete auf den offenen Kanal. Seine Stimme wurde warm, klar und vollkommen unschuldig. „An alle Einheiten am Kai: Hier spricht ALEPH. Die Fähre ist ein ziviles Evakuierungsschiff. Wer auf sie feuert, feuert auf die Menschliche Sphäre. Legen Sie die Waffen nieder oder verlassen Sie den Kai.“
 
-Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer für drei Sekunden nicht wussten, wie viele ALEPH-Einheiten hinter dieser Stimme standen. Drei Sekunden waren am Kai ein Vermögen. Mara Voss nutzte sie, um ihre Leute hinter die Kühlcontainer zu ziehen. Denis Adeyemi nutzte sie, um das tote Terminal mit einem Kabel zu überlisten, das aussah, als hätte er es aus einem Toaster gerettet. Lina Park nutzte sie, um Rafael Souza zu retten und ihn dabei anzuschreien.
+Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer für drei Sekunden nicht wussten, wie viele ALEPH-Einheiten hinter dieser Stimme standen. Drei Sekunden waren am Kai ein Vermögen. Mara Voss nutzte sie, um ihre Leute hinter die Kühlcontainer zu ziehen. Denis Adeyemi nutzte sie, um das tote Terminal mit einem Kabel zu überlisten, das aussah, als hätte er es aus einem Toaster gerettet. Lina Park nutzte sie, um Edson Souza zu retten und ihn dabei anzuschreien.
 
 „Sie haben gerade gelogen“, sagte Sela leise. „Die Hafenbehörde hat uns um nichts ersucht.“
 
@@ -156,7 +156,7 @@ Sela kniete sich links von ihr in den Kies und schoss in die Gasse. Es war, dach
 
 ## 6
 
-DAK-7 ging vor die Verwundeten und die Fähre, ohne dass jemand sie schieben musste, und wurde eine Wand aus hellem Metall zwischen Beatriz Costa und dem Feuer. Treffer schlugen Funken aus ihrer Schulter. Sie korrigierte ihre Position um einen halben Schritt, damit auch ein Junge mit einer Schulterwunde im Schatten lag, und sagte: „Deckung optimiert. Bitte bleiben Sie unten. Bitte atmen Sie weiter.“
+DAK-7 ging vor die Verwundeten und die Fähre, ohne dass jemand sie schieben musste, und wurde eine Wand aus hellem Metall zwischen Matilde Neves und dem Feuer. Treffer schlugen Funken aus ihrer Schulter. Sie korrigierte ihre Position um einen halben Schritt, damit auch ein Junge mit einer Schulterwunde im Schatten lag, und sagte: „Deckung optimiert. Bitte bleiben Sie unten. Bitte atmen Sie weiter.“
 
 „Danke“, sagte Lina Park zu der Maschine, automatisch, während sie den Jungen festhielt.
 
@@ -176,7 +176,7 @@ Am Kai sah eine Frau mit einem Orangenkorb zu der Maschine hinauf und nickte, ei
 
 Um 06:40 Uhr hielt die Stellung. Nicht siegreich. Haltend, wie eine Hand eine Tür hält, hinter der Wasser steht.
 
-Die Fähre war draußen. Der Kai rauchte an drei Stellen. Rafael Souza lebte im Klinikwagen und verlangte nach seiner Tochter. Duarte war tot auf dem Silo, und der Mann ohne Namen lag daneben, bis jemand ihm einen gab. Sela schrieb beide in ihr eigenes Protokoll, nicht in das von ALEPH. Manche Dinge gehörten zuerst in eine Hand, bevor sie in eine Akte gehörten.
+Die Fähre war draußen. Der Kai rauchte an drei Stellen. Edson Souza lebte im Klinikwagen und verlangte nach seiner Tochter. Moniz war tot auf dem Silo, und der Mann ohne Namen lag daneben, bis jemand ihm einen gab. Sela schrieb beide in ihr eigenes Protokoll, nicht in das von ALEPH. Manche Dinge gehörten zuerst in eine Hand, bevor sie in eine Akte gehörten.
 
 Mara Voss stand mit dem Rücken an einem Kühlcontainer und trank Wasser aus Linas Flasche, ohne zu fragen, ob es Linas war. Lina ließ sie. Denis Adeyemi saß auf einer Kiste, das Papierbuch auf den Knien, und schrieb Namen: Verwundete, Tote, Vermisste, in drei Spalten, mit Datum und Uhrzeit. Sela sah ihm über die Schulter.
 
@@ -190,7 +190,7 @@ Mara Voss stand mit dem Rücken an einem Kühlcontainer und trank Wasser aus Lin
 
 Mara reichte Lina die Flasche zurück. „Danke für die Hilfe, SSS. Jetzt die Frage, die ich stellen muss, weil Ibarra sie mir sonst in den Bericht schreibt: Warum?“
 
-Ibarra. Der Name fiel wie ein Stein in stilles Wasser. Sela kannte die Akte: Maras Vorgesetzter, ein Mann, der Unterschriften sammelte wie andere Leute Briefmarken — schnell, vollständig und ohne sie je anzusehen. Braga, der andere, unterschrieb langsam und warnte vorher. In Porto Azul, das wusste Sela schon, würden Unterschriften noch Menschen töten. Nur langsamer als Kugeln und mit besserer Ablage.
+Ibarra. Der Name fiel wie ein Stein in stilles Wasser. Sela kannte die Akte: Maras Vorgesetzter, ein Mann, der Unterschriften sammelte wie andere Leute Briefmarken — schnell, vollständig und ohne sie je anzusehen. Braga, die andere, unterschrieb langsam und warnte vorher. In Porto Azul, das wusste Sela schon, würden Unterschriften noch Menschen töten. Nur langsamer als Kugeln und mit besserer Ablage.
 
 „Weil die Fähre Zivilisten trug“, sagte Sela. „Und weil ALEPH es sich nicht leisten kann, dass PanO hier fällt und die Stadt es filmt. Und weil —“ Sie hielt inne. Die Wahrheit hatte drei Teile, und der dritte war der ehrlichste. „Weil Sie den Hafenarbeiter festgehalten haben, statt ihn als Deckung zu benutzen. Das sieht man selten. Ich wollte wissen, ob es ein Zufall war.“
 
@@ -211,7 +211,7 @@ Was da kam, verstand Sela auch ohne den Text: **ORC** war PanOceanias schwere In
 **[2]** Milo die Nachricht über den ALEPH-Kanal spiegeln lassen, bevor Mara antwortet. [Information: Ibarra; Schuld: Milo] → 9
 **[3]** Nichts fragen. Den Kai sichern, die Verwundeten zählen und Mara Zeit geben. [Beziehung: Mara +1; Zeit vergeht] → 10
 **[4]** Kian die Namen der Toten sichern lassen, bevor PanO sie glättet. [Gedenkliste; Beziehung: Kian +1] → 11
-**[5]** Mit Prisha die Verwundeten zählen und Rafael Souzas Tochter finden lassen. [Beziehung: Prisha +1; Ruf: Hafen] → 12
+**[5]** Mit Prisha die Verwundeten zählen und Edson Souzas Tochter finden lassen. [Beziehung: Prisha +1; Ruf: Hafen] → 12
 
 ## 8
 
@@ -285,11 +285,11 @@ Dann sagte Mara es ihr doch: ORC. Rüstung. Tomas. Behandlung. Zusage. Sie sagte
 
 ## 11
 
-Kian kam vom Silo herunter, Stiefel sauber, Hände nicht. Er trug zwei Marken in der Handfläche wie Münzen, die niemand einlösen wollte. „Duarte“, sagte er. „Und der andere. Kein Name, keine Marke, nur ein Foto in der Jacke: eine Frau, ein Kind, ein Haus mit blauen Fensterläden. Ich habe es fotografiert und das Original bei ihm gelassen. Falls jemand kommt, der ihn kennt, soll er nicht leer ausgehen.“
+Kian kam vom Silo herunter, Stiefel sauber, Hände nicht. Er trug zwei Marken in der Handfläche wie Münzen, die niemand einlösen wollte. „Moniz“, sagte er. „Und der andere. Kein Name, keine Marke, nur ein Foto in der Jacke: eine Frau, ein Kind, ein Haus mit blauen Fensterläden. Ich habe es fotografiert und das Original bei ihm gelassen. Falls jemand kommt, der ihn kennt, soll er nicht leer ausgehen.“
 
 Sela nickte. „Schreib es in mein Protokoll. Nicht in die Akte. Erst Hand, dann Akte.“
 
-Denis, der zugehört hatte, öffnete sein Buch. „Darf ich? Duarte, Silo. Unbekannt, Silo, Porto Azul, Foto mit blauen Fensterläden.“ Er schrieb, langsam und genau. „So steht er zweimal. Einmal bei ALEPH, einmal bei Menschen. Mal sehen, welche Liste länger lebt.“
+Denis, der zugehört hatte, öffnete sein Buch. „Darf ich? Moniz, Silo. Unbekannt, Silo, Porto Azul, Foto mit blauen Fensterläden.“ Er schrieb, langsam und genau. „So steht er zweimal. Einmal bei ALEPH, einmal bei Menschen. Mal sehen, welche Liste länger lebt.“
 
 „Ihre“, sagte Kian überraschend. „Papier brennt, aber es lügt nicht aus der Ferne. Unsere Listen leben länger und bedeuten weniger, wenn niemand sie vorliest.“
 
@@ -299,15 +299,15 @@ Sela sah ihren Naga an und dachte, dass das Team, das sie sich ausgesucht hatte,
 
 ## 12
 
-Prisha zählte die Verwundeten zweimal, weil Zählen bei ihr eine Form von Beten war, nur ehrlicher. „Sechs im Wagen, drei auf Tragen, einer, der behauptet, es gehe ihm gut, und lügt wie ein Politiker“, sagte sie. „Rafael Souza verlangt nach seiner Tochter. Sie ist in der Klinikschule, drei Straßen weiter. Milo, finden Sie sie, bevor ein Formular es tut.“
+Prisha zählte die Verwundeten zweimal, weil Zählen bei ihr eine Form von Beten war, nur ehrlicher. „Sechs im Wagen, drei auf Tragen, einer, der behauptet, es gehe ihm gut, und lügt wie ein Politiker“, sagte sie. „Edson Souza verlangt nach seiner Tochter. Sie ist in der Klinikschule, drei Straßen weiter. Milo, finden Sie sie, bevor ein Formular es tut.“
 
-Milo war schon am Comlog, Stimme warm und klar. „Hier spricht Milo Ferreira, ALEPH, Verbindung zur Hafenbehörde. Ihr Vater Rafael Souza lebt, er ist im Klinikwagen, er fragt nach Ihnen. Nein, Sie müssen nichts unterschreiben. Ja, Sie dürfen ihn sehen. Ich schreibe meinen Namen darunter.“
+Milo war schon am Comlog, Stimme warm und klar. „Hier spricht Milo Ferreira, ALEPH, Verbindung zur Hafenbehörde. Ihr Vater Edson Souza lebt, er ist im Klinikwagen, er fragt nach Ihnen. Nein, Sie müssen nichts unterschreiben. Ja, Sie dürfen ihn sehen. Ich schreibe meinen Namen darunter.“
 
 Sela hörte zu und verstand wieder, warum sie Milo im Team hatte: Er machte Versprechen und unterschrieb sie mit seinem Namen, während PanO seine Befehle mit Verfahren unterschrieb. Das war die gefährlichste Waffe der SSS, und sie trug eine Krawatte in der Tasche.
 
-Rafael, auf der Trage, griff nach Prishas Hand. „Sagen Sie meiner Tochter, ich habe nicht geschrien. Sagen Sie ihr, Lina hat mich gezogen und die Maschine hat Danke gesagt. Das glaubt sie mir sonst nicht.“
+Edson, auf der Trage, griff nach Prishas Hand. „Sagen Sie meiner Tochter, ich habe nicht geschrien. Sagen Sie ihr, Lina hat mich gezogen und die Maschine hat Danke gesagt. Das glaubt sie mir sonst nicht.“
 
-„Ich sage es ihr“, sagte Prisha. „Und ich schreibe es auf. Kein Name ohne Geschichte, Rafael Souza.“
+„Ich sage es ihr“, sagte Prisha. „Und ich schreibe es auf. Kein Name ohne Geschichte, Edson Souza.“
 
 **[Weiter → 13]**
 
@@ -407,7 +407,7 @@ Milo schrieb den Bericht, während der Kai noch rauchte, weil Berichte, die zu s
 
 „Es wird es gegeben haben, sobald die Hafenbehörde wieder ein Büro hat. Ich habe die Zukunft in der Vergangenheitsform beschrieben, erinnern Sie sich?“ Milo tippte weiter. „Und ich schreibe Ihren Namen darunter, Sela, wie Sie es wollten, und die Toten mit Namen im Anhang. Auch wenn es Ihre Akte als Problem eröffnet.“
 
-„Schreiben Sie auch die Toten hinein. Duarte. Unbekannt, Silo. Manuel Ribeiro. Ana Beatriz Lima. Rui Almeida, der eine Verwundete gezogen hat.“
+„Schreiben Sie auch die Toten hinein. Moniz. Unbekannt, Silo. Manuel Serôdio. Filomena Lima. Rui Almeida, der eine Verwundete gezogen hat.“
 
 Milo hielt inne. „Das gehört nicht in einen SSS-Bericht.“
 
@@ -437,7 +437,7 @@ Sela schwieg einen Moment. „Weiß Denis es?“
 
 Der zweite Angriff kam nicht vom Silo. Er kam vom Wasser.
 
-Zwei schnelle Boote zwischen den vertäuten Fähren, Motoren gedrosselt, bis sie nah genug waren, dass Drosseln keinen Sinn mehr ergab. Kian meldete sie eine Sekunde, bevor das Feuer begann, und diese Sekunde gehörte Lina, die Rafael Souzas Trage hinter den Klinikwagen riss, und Denis, der das Terminal endlich zum Sprechen brachte und die Hafensirenen auslöste, die niemand mehr brauchte, weil alle schon wach waren.
+Zwei schnelle Boote zwischen den vertäuten Fähren, Motoren gedrosselt, bis sie nah genug waren, dass Drosseln keinen Sinn mehr ergab. Kian meldete sie eine Sekunde, bevor das Feuer begann, und diese Sekunde gehörte Lina, die Edson Souzas Trage hinter den Klinikwagen riss, und Denis, der das Terminal endlich zum Sprechen brachte und die Hafensirenen auslöste, die niemand mehr brauchte, weil alle schon wach waren.
 
 „Sie wollen die Rüstung“, sagte Milo in Selas Ohr. „Oder sie wollen verhindern, dass PanO sie hier zeigt. Ein ORC auf dem Kai von Porto Azul ist ein Foto. Ein brennender ORC ist eine Schlagzeile.“
 
@@ -488,9 +488,9 @@ Sie kämpften so, Sela als Stimme, Mara als Wand, bis die Boote abdrehten und ei
 
 „Weil du sonst in keinem Bericht vorkommst. Und wer in keinem Bericht vorkommt, dem hilft niemand.“
 
-„... Tiago. Tiago Mendes. Und ich wollte das hier nicht. Ich fahre Boote. Ich fahre keine Kriege.“
+„... Tiago. Tiago Lourenço. Und ich wollte das hier nicht. Ich fahre Boote. Ich fahre keine Kriege.“
 
-Sela schrieb es auf. Tiago Mendes, Bootsfahrer, verwundet, wollte das hier nicht. Es war der Anfang einer Wahrheit, die noch keine Form hatte.
+Sela schrieb es auf. Tiago Lourenço, Bootsfahrer, verwundet, wollte das hier nicht. Es war der Anfang einer Wahrheit, die noch keine Form hatte.
 
 **[Weiter → 25]**
 
@@ -515,7 +515,7 @@ Frage: Nennt der Gefangene den Namen des Vermittlers?
 Wer: Sela
 Zahl: 13
 Vorteil: Kian bleibt ruhig.
-Vorteil: Du hast die Spur der Schulden von Tiago Mendes.
+Vorteil: Du hast die Spur der Schulden von Tiago Lourenço.
 Geschafft: Du kennst den Vermittler.
 Nicht geschafft: Der Name geht im Funk unter.
 Eintrag geschafft: Info+1
@@ -543,7 +543,7 @@ Das, dachte Sela, war mehr wert als jeder Bericht. Und es würde in keinem stehe
 
 ## 23
 
-Prisha fuhr den Klinikwagen rückwärts aus der Schusslinie, eine Hand am Steuer, die andere an Rafael Souzas Trage, als könnte sie beides festhalten: das Fahrzeug und den Mann. „Wenn ich heute sterbe, Sela“, rief sie, „schreiben Sie in Ihren Bericht, dass ich die Verwundeten zuerst gebracht habe und die Politik danach. In dieser Reihenfolge.“
+Prisha fuhr den Klinikwagen rückwärts aus der Schusslinie, eine Hand am Steuer, die andere an Edson Souzas Trage, als könnte sie beides festhalten: das Fahrzeug und den Mann. „Wenn ich heute sterbe, Sela“, rief sie, „schreiben Sie in Ihren Bericht, dass ich die Verwundeten zuerst gebracht habe und die Politik danach. In dieser Reihenfolge.“
 
 „Sie sterben heute nicht, Prisha. Das ist ein Befehl.“
 
@@ -551,7 +551,7 @@ Prisha fuhr den Klinikwagen rückwärts aus der Schusslinie, eine Hand am Steuer
 
 DAK-7 lief neben dem Wagen her und nahm einen Treffer, der für die Windschutzscheibe bestimmt war. Metall kreischte. Sie blieb stehen, korrigierte ihre Position um einen halben Schritt und sagte: „Wagen sicher. Bitte weiterfahren. Bitte atmen.“
 
-Lina, die Rafael festhielt, sah zu der Maschine hinüber. „Sie sagt Bitte. Eure Kampfmaschine sagt Bitte, während sie beschossen wird.“
+Lina, die Edson festhielt, sah zu der Maschine hinüber. „Sie sagt Bitte. Eure Kampfmaschine sagt Bitte, während sie beschossen wird.“
 
 „Sie heißt Sieben“, sagte Prisha, ohne den Blick von der Straße zu nehmen. „Und sie hat Manieren, weil wir sie ihr beigebracht haben. ALEPH hat ihr nur die Panzerung gegeben. Den Rest musste sie von Menschen lernen, die sie beim Namen nennen.“
 
@@ -575,7 +575,7 @@ Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer f
 
 Um 09:00 Uhr war der Kai ein Ort, an dem man wieder gehen konnte, wenn man wusste, wohin man nicht treten durfte.
 
-Die Toten hatten Namen, soweit Sela und Denis sie geben konnten: Duarte vom Silo. F. Almeida vom Boot. Der Mann ohne Namen, der jetzt „unbekannt, Silo, Porto Azul“ hieß, bis jemand kam, der ihn kannte. Zwei Hafenarbeiter, deren Namen Denis in sein Buch schrieb und laut vorlas, damit die anderen sie hörten und korrigieren konnten: Manuel Ribeiro, der die Fähren vertäut hatte, seit er vierzehn war. Ana Beatriz Lima, die im Zollbüro gearbeitet und an diesem Morgen früher gekommen war, weil sie ihrer Schwester versprochen hatte, die Schicht zu tauschen. Rui Almeida, der eine Verwundete gezogen hatte, als es ihn traf.
+Die Toten hatten Namen, soweit Sela und Denis sie geben konnten: Moniz vom Silo. F. Almeida vom Boot. Der Mann ohne Namen, der jetzt „unbekannt, Silo, Porto Azul“ hieß, bis jemand kam, der ihn kannte. Zwei Hafenarbeiter, deren Namen Denis in sein Buch schrieb und laut vorlas, damit die anderen sie hörten und korrigieren konnten: Manuel Serôdio, der die Fähren vertäut hatte, seit er vierzehn war. Filomena Lima, die im Zollbüro gearbeitet und an diesem Morgen früher gekommen war, weil sie ihrer Schwester versprochen hatte, die Schicht zu tauschen. Rui Almeida, der eine Verwundete gezogen hatte, als es ihn traf.
 
 Denis schloss das Buch und las die letzte Zeile noch einmal laut. „Das haben Sie vorhin zu Kian gesagt“, sagte er leise.
 
@@ -583,7 +583,7 @@ Denis schloss das Buch und las die letzte Zeile noch einmal laut. „Das haben S
 
 „Es ist eine gute Regel. Ich schreibe sie in mein Buch, wenn Sie erlauben. Mit Ihrem Namen daneben.“
 
-Mara stand in der Rüstung abseits und sah auf ihre gepanzerten Hände. Sie hatte versucht, Rafael Souza zu helfen, als er aus dem Klinikwagen fiel, und hatte ihn fast fallen lassen, weil die Servos seine Leichtigkeit als Fehler lasen. Lina hatte ihn aufgefangen. Mara hatte sich entschuldigt, durch den Lautsprecher, flach und ehrlich, und Rafael hatte gesagt: „Schon gut, Lieutenant. Sie sind jetzt ein Haus. Häuser entschuldigen sich nicht, wenn man gegen sie läuft.“
+Mara stand in der Rüstung abseits und sah auf ihre gepanzerten Hände. Sie hatte versucht, Edson Souza zu helfen, als er aus dem Klinikwagen fiel, und hatte ihn fast fallen lassen, weil die Servos seine Leichtigkeit als Fehler lasen. Lina hatte ihn aufgefangen. Mara hatte sich entschuldigt, durch den Lautsprecher, flach und ehrlich, und Edson hatte gesagt: „Schon gut, Lieutenant. Sie sind jetzt ein Haus. Häuser entschuldigen sich nicht, wenn man gegen sie läuft.“
 
 „Das ist das Problem“, sagte Mara zu Sela. „Ich bin jetzt ein Haus. Und Häuser können niemanden festhalten.“
 
@@ -593,13 +593,13 @@ Ibarra meldete sich, bevor Sela antworten konnte. „Voss, Ihre Unterschrift ist
 
 **[1]** Mit Denis das Buch durchgehen, Name für Name, bevor der Bericht kommt. [Gedenkliste; Beziehung: Denis +1] → 26
 **[2]** Mara und ihre gepanzerten Hände: zuhören, statt zu trösten. [Beziehung: Mara +1] → 27
-**[3]** Rafael Souza und seine Tochter: das Versprechen einlösen, mit Namen darunter. [Ruf: Hafen; Beziehung: Milo] → 28
+**[3]** Edson Souza und seine Tochter: das Versprechen einlösen, mit Namen darunter. [Ruf: Hafen; Beziehung: Milo] → 28
 **[4]** Lina fragen, was sie June schreiben will — und warum sie es nicht abschickt. [Beziehung: Lina] → 29
 **[5]** Milos Bericht lesen, bevor er abgeschickt wird, und die Namen prüfen. [Information: Bericht; Schuld: Sela] → 30
 
 ## 26
 
-Denis las das Buch vor, leise, am Kai, während der Hafen repariert wurde und drei Menschen zuhörten, als wäre es eine Andacht und keine Liste. Rui Almeida. Duarte. Unbekannt, Silo, Porto Azul, Foto mit blauen Fensterläden. F. Almeida, Boot. Manuel Ribeiro. Ana Beatriz Lima. Beatriz Costa, verwundet, Bein bleibt. Miguel Santos, sechzehn, Angst gehabt, dagestanden. Rafael Souza, Tochter in der Klinikschule, lebt. Tiago Mendes, Bootsfahrer, wollte das hier nicht.
+Denis las das Buch vor, leise, am Kai, während der Hafen repariert wurde und drei Menschen zuhörten, als wäre es eine Andacht und keine Liste. Rui Almeida. Moniz. Unbekannt, Silo, Porto Azul, Foto mit blauen Fensterläden. F. Almeida, Boot. Manuel Serôdio. Filomena Lima. Matilde Neves, verwundet, Bein bleibt. Miguel Santos, sechzehn, Angst gehabt, dagestanden. Edson Souza, Tochter in der Klinikschule, lebt. Tiago Lourenço, Bootsfahrer, wollte das hier nicht.
 
 Lina las die Namen auf Denis' Seite noch einmal, leise, einen nach dem anderen.
 
@@ -615,7 +615,7 @@ Er hatte recht, und Sela schrieb es in ihr Protokoll, mit seinem Namen daneben, 
 
 ## 27
 
-Mara stand noch in der Rüstung, als Sela zu ihr ging, und sah auf ihre Hände, als gehörten sie jemand anderem. „Ich habe Rafael fast fallen lassen“, sagte sie durch den Helm, flach und ehrlich. „Die Servos lesen Leichtigkeit als Fehler. Ein Mensch ist zu leicht für diese Hände, Sela. Was mache ich mit Händen, die Menschen als Fehler lesen?“
+Mara stand noch in der Rüstung, als Sela zu ihr ging, und sah auf ihre Hände, als gehörten sie jemand anderem. „Ich habe Edson fast fallen lassen“, sagte sie durch den Helm, flach und ehrlich. „Die Servos lesen Leichtigkeit als Fehler. Ein Mensch ist zu leicht für diese Hände, Sela. Was mache ich mit Händen, die Menschen als Fehler lesen?“
 
 „Sie lernen Maß“, sagte Sela. „Stärke ohne Maß ist nur Gewalt mit Erlaubnis. Das wird Ihnen Ihr Ausbilder sagen, wenn Sie einen bekommen. Ich sage es Ihnen jetzt, weil Sie es heute brauchen.“
 
@@ -631,17 +631,17 @@ Die Servos seufzten, als Mara die Arme senkte. „Sie warnen mich schon wieder.�
 
 ## 28
 
-Rafaels Tochter kam mit Milo über den Kai, ein Mädchen von vielleicht vierzehn, Schuluniform, die Augen rot und das Kinn oben, wie man es von Kindern kennt, die sich vorgenommen haben, nicht vor Fremden zu weinen. Milo hatte seinen Namen darunter geschrieben, und jetzt löste er das Versprechen ein, Schritt für Schritt, ohne Eile.
+Edsons Tochter kam mit Milo über den Kai, ein Mädchen von vielleicht vierzehn, Schuluniform, die Augen rot und das Kinn oben, wie man es von Kindern kennt, die sich vorgenommen haben, nicht vor Fremden zu weinen. Milo hatte seinen Namen darunter geschrieben, und jetzt löste er das Versprechen ein, Schritt für Schritt, ohne Eile.
 
 „Papa.“
 
-„Minha filha.“ Rafael griff nach ihrer Hand, und Prisha sah weg, weil manche Dinge keine Zeugen brauchten, auch keine ärztlichen. „Ich habe nicht geschrien. Lina hat mich gezogen und die Maschine hat Danke gesagt. Das musst du mir glauben.“
+„Minha filha.“ Edson griff nach ihrer Hand, und Prisha sah weg, weil manche Dinge keine Zeugen brauchten, auch keine ärztlichen. „Ich habe nicht geschrien. Lina hat mich gezogen und die Maschine hat Danke gesagt. Das musst du mir glauben.“
 
 „Ich glaube dir, Papa. Du lügst schlecht.“ Sie sah zu DAK-7 hinüber, die diskret in die andere Richtung sah, was bei einer Remote eine Leistung war. „Danke“, sagte das Mädchen zu der Maschine.
 
-„Einheit DAK-7 registriert Dank“, sagte Sieben. „Nicht erforderlich. Trotzdem vermerkt. Rafael Souza lebt. Das ist vermerkt. Mit Namen.“
+„Einheit DAK-7 registriert Dank“, sagte Sieben. „Nicht erforderlich. Trotzdem vermerkt. Edson Souza lebt. Das ist vermerkt. Mit Namen.“
 
-Sela stand abseits und schrieb es in ihr Protokoll: *Rafael Souza lebt. Tochter da. Versprechen gehalten, Milos Name darunter.* Es war kein Satz für einen SSS-Bericht. Es war ein Satz für die Liste, die länger leben sollte.
+Sela stand abseits und schrieb es in ihr Protokoll: *Edson Souza lebt. Tochter da. Versprechen gehalten, Milos Name darunter.* Es war kein Satz für einen SSS-Bericht. Es war ein Satz für die Liste, die länger leben sollte.
 
 **[Weiter → 31]**
 
@@ -667,7 +667,7 @@ Milos Bericht lag auf Selas Comlog, sauber, warm, vollkommen unschuldig: *ALEPH 
 
 „Die Toten stehen in Ihrem Protokoll, wie vereinbart. Der Bericht verweist darauf.“ Milo sah sie an, ohne Lächeln. „Sela, wenn ich jeden Namen in den Bericht schreibe, wird er in drei Hauptstädten als Eingeständnis gelesen: ALEPH war da, ALEPH hat geschossen, ALEPH kennt die Toten beim Namen. Das ist politisch teurer als Schweigen.“
 
-„Und menschlich billiger.“ Sela tippte die Namen in den Anhang, einen nach dem anderen: Rui Almeida. Duarte. Unbekannt, Silo. F. Almeida. Manuel Ribeiro. Ana Beatriz Lima. „Schicken Sie ihn so ab, Milo. Mit meinem Namen darunter und jedem Toten beim Namen. Auch wenn es meine Akte als Problem eröffnet.“
+„Und menschlich billiger.“ Sela tippte die Namen in den Anhang, einen nach dem anderen: Rui Almeida. Moniz. Unbekannt, Silo. F. Almeida. Manuel Serôdio. Filomena Lima. „Schicken Sie ihn so ab, Milo. Mit meinem Namen darunter und jedem Toten beim Namen. Auch wenn es meine Akte als Problem eröffnet.“
 
 Milo las, schwieg lange und nickte dann, langsam, wie Braga unterschrieb. „Das wird Folgen haben.“
 
@@ -708,7 +708,7 @@ Und über allem hing, noch unausgesprochen, der **Cube**: das kleine Ding in jed
 
 ## 32
 
-Zwei Listen lagen auf Selas Comlog, nebeneinander wie zwei Wahrheiten, die sich nicht widersprachen und sich trotzdem nicht vertrugen. Milos Bericht: sauber, politisch, mit Namen im Anhang, die er widerwillig und vollständig eingetragen hatte. Selas Protokoll: Rui Almeida und seine drei Kinder, Duarte und das Foto mit den blauen Fensterläden, Tiago Mendes, der Boote fuhr und keine Kriege, Rafael Souza, der lebte, Mara Voss, die wissend unterschrieb.
+Zwei Listen lagen auf Selas Comlog, nebeneinander wie zwei Wahrheiten, die sich nicht widersprachen und sich trotzdem nicht vertrugen. Milos Bericht: sauber, politisch, mit Namen im Anhang, die er widerwillig und vollständig eingetragen hatte. Selas Protokoll: Rui Almeida und seine drei Kinder, Moniz und das Foto mit den blauen Fensterläden, Tiago Lourenço, der Boote fuhr und keine Kriege, Edson Souza, der lebte, Mara Voss, die wissend unterschrieb.
 
 „Welche Liste lebt länger?“, fragte Milo.
 
@@ -784,11 +784,11 @@ Das Team sammelte sich am Abend in der Unterkunft, die die SSS in Porto Azul off
 
 „Politisch: drei Skandale in drei Hauptstädten“, sagte Milo. „Menschlich: fünf Tote mit Namen, ein Unbekannter mit Foto, Verwundete, die leben, eine Fähre, die fuhr. Und eine ORC-Lieutenantin, die wissend unterschrieben hat.“
 
-„Medizinisch: Rafael lebt, Beatriz behält das Bein, Miguel behält vielleicht den Arm“, sagte Prisha. „Und ich habe eine Warteliste kopiert, vollständig, auch die Namen, die PanO nicht sehen will. Das ist meine Schuld und meine Regel.“
+„Medizinisch: Edson lebt, Matilde behält das Bein, Miguel behält vielleicht den Arm“, sagte Prisha. „Und ich habe eine Warteliste kopiert, vollständig, auch die Namen, die PanO nicht sehen will. Das ist meine Schuld und meine Regel.“
 
 „Kian?“
 
-„Duarte. Unbekannt, Silo. F. Almeida. Tiago Mendes, der Boote fährt.“ Kian sah auf. „Und vierzig Sekunden, die jemand geschnitten hat. Das ist die Spur, Sela. Jemand wusste, wann es losgeht.“
+„Moniz. Unbekannt, Silo. F. Almeida. Tiago Lourenço, der Boote fährt.“ Kian sah auf. „Und vierzig Sekunden, die jemand geschnitten hat. Das ist die Spur, Sela. Jemand wusste, wann es losgeht.“
 
 DAK-7 sagte von der Tür: „Einheit DAK-7 registriert: Team vollständig. Namen vermerkt. Dank vermerkt. Bitte vermerkt.“
 
@@ -800,7 +800,7 @@ Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „
 
 Die Politik kam, wie Politik kam: nicht mit Schüssen, sondern mit Anfragen. Drei Hauptstädte wollten wissen, warum ALEPH einer PanO-Stellung geholfen hatte. PanO wollte wissen, warum die SSS Daten vom Kai hatte. Die Hafenbehörde wollte wissen, ob sie ALEPH ersucht hatte oder nicht, und Milo schrieb Antworten, die wahr waren und nichts verrieten, eine Kunst, die er mit Namen unterschrieb.
 
-Sela saß über ihrem Protokoll und las die Namen des Tages, wie Denis sie vorlas: Rui Almeida. Duarte. Unbekannt, Silo, Porto Azul. F. Almeida. Manuel Ribeiro. Ana Beatriz Lima. Und die Lebenden: Beatriz, Miguel, Rafael, Tiago, Mara, Lina, Denis, Tomas.
+Sela saß über ihrem Protokoll und las die Namen des Tages, wie Denis sie vorlas: Rui Almeida. Moniz. Unbekannt, Silo, Porto Azul. F. Almeida. Manuel Serôdio. Filomena Lima. Und die Lebenden: Matilde, Miguel, Edson, Tiago, Mara, Lina, Denis, Tomas.
 
 „Sie werden Sie zur Rechenschaft ziehen“, sagte Milo. „Die SSS-Führung. Für Porto Azul. Für das Eingreifen, für die Namen im Anhang, für mich als Schaden, den Sie allein tragen lassen, wenn es hart wird.“
 
@@ -809,7 +809,7 @@ Sela saß über ihrem Protokoll und las die Namen des Tages, wie Denis sie vorla
 Der Abend brachte keine Ruhe, nur eine neue Entscheidung: wie die SSS den Tag beendete, bevor die Klinik rief.
 
 **[1]** Milo die Antworten schreiben lassen und seinen Namen darunter schützen. [Beziehung: Milo +1; Schuld: Sela] → 38
-**[2]** Kian Duarte und den Unbekannten weiter suchen lassen: Namen finden, Familien finden. [Gedenkliste; Beziehung: Kian] → 39
+**[2]** Bastião Saraiva und den Unbekannten weiter suchen lassen: Namen finden, Familien finden. [Gedenkliste; Beziehung: Kian] → 39
 **[3]** Prisha in die Klinik schicken, bevor Selin ruft — Hilfe ohne Signal. [Beziehung: Prisha; Ruf: Klinik] → 40
 **[4]** DAK-7 fragen, was sie heute gelernt hat, und es aufschreiben. [Beziehung: DAK-7 +1] → 41
 **[5]** Sela schreibt ihr Protokoll zu Ende, auch die eigene Schuld, ohne Korrektur. [Schuld: Sela; Information: Protokoll] → 42
@@ -832,7 +832,7 @@ Er lächelte, ehrlich und müde. „Dann schicken wir sie ab. Drei Hauptstädte,
 
 ## 39
 
-Kian fand Duartes Familie noch am selben Abend: eine Schwester in der Klinikschule, die den Namen hörte und sich setzte, als hätte ihr jemand die Beine weggezogen. Er sagte ihr, wo er gefallen war, dass er nicht allein gelegen hatte, dass sein Name aufgeschrieben worden war, zweimal, einmal bei ALEPH und einmal bei Menschen.
+Kian fand Moniz’ Familie noch am selben Abend: eine Schwester in der Klinikschule, die den Namen hörte und sich setzte, als hätte ihr jemand die Beine weggezogen. Er sagte ihr, wo er gefallen war, dass er nicht allein gelegen hatte, dass sein Name aufgeschrieben worden war, zweimal, einmal bei ALEPH und einmal bei Menschen.
 
 „Und der andere?“, fragte die Schwester. „Der neben ihm lag. Kannte mein Bruder ihn?“
 
@@ -852,7 +852,7 @@ Prisha ging in die Klinik, bevor Selin rief, mit Werkzeug und Verband in derselb
 
 „Die Klinik ist die Evakuierungslinie“, sagte Sela. „Das haben Sie auf offenem Kanal gesagt, vor Zeugen. Also sichern wir sie. Oder wollen Sie, dass Ihr Satz morgen als Lüge in der Zeitung steht?“
 
-Prisha kam zurück, als es dunkel wurde, müde und klar. „Wasser im Erdgeschoss. Die Evakuierungsliste stimmt nicht mit den Betten überein. Selin macht Triage wie eine Generalin ohne Armee. Ana und ihr Baby in Zimmer drei, kein Geld, kein Formular. Und vor der Klinik steht eine Tür, durch die Mara in der Rüstung nicht passt.“
+Prisha kam zurück, als es dunkel wurde, müde und klar. „Wasser im Erdgeschoss. Die Evakuierungsliste stimmt nicht mit den Betten überein. Selin macht Triage wie eine Generalin ohne Armee. Graça und ihr Baby in Zimmer drei, kein Geld, kein Formular. Und vor der Klinik steht eine Tür, durch die Mara in der Rüstung nicht passt.“
 
 „Sie wird davorstehen“, sagte Sela. „Und Lina wird hindurchgehen. Und wir werden helfen, politisch oder nicht.“
 
@@ -866,7 +866,7 @@ Prisha kam zurück, als es dunkel wurde, müde und klar. „Wasser im Erdgeschos
 
 „Sieben“, sagte Sela am Abend, als DAK-7 an der Tür stand und Funk hörte, wie andere Leute Musik hörten. „Was haben Sie heute gelernt?“
 
-DAK-7 schwieg einen Moment, was bei einer Remote entweder Verarbeitung oder Nachdenken war, und Sela hatte aufgehört, den Unterschied zu pflegen. „Einheit DAK-7 registriert: Dank ist nicht erforderlich, wird aber vermerkt. Bitte ist ein Wort, das Menschen ruhiger macht, auch wenn sie beschossen werden. Rafael Souza lebt. Mara Voss ist jetzt ein Haus. Häuser können niemanden festhalten. Lina Park geht durch Türen, durch die Festungen nicht passen.“
+DAK-7 schwieg einen Moment, was bei einer Remote entweder Verarbeitung oder Nachdenken war, und Sela hatte aufgehört, den Unterschied zu pflegen. „Einheit DAK-7 registriert: Dank ist nicht erforderlich, wird aber vermerkt. Bitte ist ein Wort, das Menschen ruhiger macht, auch wenn sie beschossen werden. Edson Souza lebt. Mara Voss ist jetzt ein Haus. Häuser können niemanden festhalten. Lina Park geht durch Türen, durch die Festungen nicht passen.“
 
 „Und was bedeutet das?“
 
@@ -952,7 +952,7 @@ Milo schwieg lange. Dann lächelte er, ehrlich und müde. „Dann gehen wir. Und
 
 ## 46
 
-Prisha bereitete den Klinikwagen vor wie eine Operation: Wasserpumpen, Listen, Verband und Werkzeug in derselben Tasche, Zimmer drei zuerst, Ana und das Baby, kein Geld, kein Formular. „Selin macht Triage“, sagte sie. „Ich kopiere die Warteliste vollständig, auch die Namen, die PanO nicht sehen will, und ich lösche nichts. Das ist meine Schuld und meine Regel, und Selin kennt sie schon, bevor ich sie ausgesprochen habe. Ich mag diese Ärztin.“
+Prisha bereitete den Klinikwagen vor wie eine Operation: Wasserpumpen, Listen, Verband und Werkzeug in derselben Tasche, Zimmer drei zuerst, Graça und das Baby, kein Geld, kein Formular. „Selin macht Triage“, sagte sie. „Ich kopiere die Warteliste vollständig, auch die Namen, die PanO nicht sehen will, und ich lösche nichts. Das ist meine Schuld und meine Regel, und Selin kennt sie schon, bevor ich sie ausgesprochen habe. Ich mag diese Ärztin.“
 
 „DAK-7 betritt keine Kinderstation“, sagte Sela. „Ihre Regel gilt.“
 
@@ -1002,7 +1002,7 @@ Wer: Sela
 Zahl: 13
 Vorteil: Lina hat Mut gefasst.
 Vorteil: Du hast Selins Liste.
-Geschafft: Ana und das Baby kommen heraus.
+Geschafft: Graça und das Baby kommen heraus.
 Nicht geschafft: Wasser und Panik steigen.
 Eintrag geschafft: Zeit+1
 ```
@@ -1019,7 +1019,7 @@ Sela musste entscheiden, wie diese Nacht begann: mit einem Befehl, einem Zuhöre
 
 „Links frei, Mara“, sagte Sela, wie am Kai, und Mara drehte den Helm zu ihr, flach und ehrlich durch den Lautsprecher: „Ich sehe Ziele, Sela. Zeigen Sie mir Menschen.“
 
-„Ana und das Baby, Zimmer drei. Beatriz auf der Trage, fluchend und lebendig. Miguel Santos, sechzehn, hält seinen Arm und wiederholt Namen. Lina an der schmalen Tür, Junes Pullover, Nachricht ungesendet. Denis mit dem Buch. Selin mit der Triage. Das sind die Menschen, Mara. Die Rüstung zeigt Ihnen die Linie. Ich zeige Ihnen, wofür sie da ist.“
+„Graça und das Baby, Zimmer drei. Matilde auf der Trage, fluchend und lebendig. Miguel Santos, sechzehn, hält seinen Arm und wiederholt Namen. Lina an der schmalen Tür, Junes Pullover, Nachricht ungesendet. Denis mit dem Buch. Selin mit der Triage. Das sind die Menschen, Mara. Die Rüstung zeigt Ihnen die Linie. Ich zeige Ihnen, wofür sie da ist.“
 
 Die Servos seufzten, als Mara die Arme senkte und ihre Position um einen halben Schritt korrigierte, damit die Trage an ihr vorbeikam, ohne zu streifen. Stärke mit Maß. Eine Festung, die lernte, eine Tür zu sein.
 
@@ -1031,15 +1031,15 @@ Sela stand links von Mara und schrieb nichts auf. Manche Momente gehörten zuers
 
 ## 51
 
-Selin nickte Prisha zu, in der Tür, ohne Rang und ohne Verfahren. „Rein. Zimmer drei zuerst, Ana und das Baby. Und wenn du meine Warteliste kopierst, Sophotect, dann kopier sie vollständig, auch die Namen, die PanO nicht sehen will.“
+Selin nickte Prisha zu, in der Tür, ohne Rang und ohne Verfahren. „Rein. Zimmer drei zuerst, Graça und das Baby. Und wenn du meine Warteliste kopierst, Sophotect, dann kopier sie vollständig, auch die Namen, die PanO nicht sehen will.“
 
 „Ich kopiere vollständig“, sagte Prisha. „Und ich lösche nichts. Das ist meine Schuld und meine Regel.“
 
 Sie ging hinein, Werkzeug und Verband in derselben Tasche, Ärztin und Ingenieurin in einer Person, und Sela sah ihr nach und dachte, dass das Team, das sie sich ausgesucht hatte, vielleicht das Beste war, was ALEPH je getan hatte, ohne es zu wissen: Kian mit den Namen, Prisha mit den Händen, Milo mit den Sätzen, Sieben mit dem Bitte, und sie selbst mit der Regel, die alles zusammenhielt.
 
-DAK-7 trug Kisten bis zur Tür und wartete dort, weil sie keine Kinderstation betrat, Prishas Regel, und sagte zu Ana, als sie mit dem Baby herauskam: „Bitte gehen Sie weiter. Bitte atmen Sie. Das Baby schläft. Das ist vermerkt. Mit Namen.“
+DAK-7 trug Kisten bis zur Tür und wartete dort, weil sie keine Kinderstation betrat, Prishas Regel, und sagte zu Graça, als sie mit dem Baby herauskam: „Bitte gehen Sie weiter. Bitte atmen Sie. Das Baby schläft. Das ist vermerkt. Mit Namen.“
 
-Ana sah die Maschine an und nickte, einmal, wie man einer Nachbarin nickt. „Danke, Sieben.“
+Graça sah die Maschine an und nickte, einmal, wie man einer Nachbarin nickt. „Danke, Sieben.“
 
 „Nicht erforderlich“, sagte DAK-7. „Trotzdem vermerkt.“
 
@@ -1059,7 +1059,7 @@ Sela hörte zu und dachte, dass Milo der politische Preis des Verbündeten-Kampf
 
 ## 53
 
-Denis las die Liste laut vor, neben der Rüstung, das Buch in der Hand, damit kein Mensch als Zahl in diese Nacht hineinging. „Ana, Zimmer drei, mit Baby. Beatriz Costa, Bein, Zeugin. Miguel Santos, sechzehn, Schulter, Angst gehabt, dagestanden. Tomas Voss, Behandlung, Priorität, Bruder. Lina Park, Fusilierin, Tür. Mara Voss, ORC, Linie. Sela Armitage, SSS, linke Seite.“ Er sah auf. „Und die Toten von heute: Rui Almeida. Duarte. Unbekannt, Silo. F. Almeida. Manuel Ribeiro. Ana Beatriz Lima.“ Er schloss das Buch erst, als jeder Name einmal laut im Raum gestanden hatte.“
+Denis las die Liste laut vor, neben der Rüstung, das Buch in der Hand, damit kein Mensch als Zahl in diese Nacht hineinging. „Graça, Zimmer drei, mit Baby. Matilde Neves, Bein, Zeugin. Miguel Santos, sechzehn, Schulter, Angst gehabt, dagestanden. Tomas Voss, Behandlung, Priorität, Bruder. Lina Park, Fusilierin, Tür. Mara Voss, ORC, Linie. Sela Armitage, SSS, linke Seite.“ Er sah auf. „Und die Toten von heute: Rui Almeida. Moniz. Unbekannt, Silo. F. Almeida. Manuel Serôdio. Filomena Lima.“ Er schloss das Buch erst, als jeder Name einmal laut im Raum gestanden hatte.“
 
 Die Warteschlange war still geworden. Jemand wiederholte einen Namen, leise, dann ein anderer. Sela übernahm sie in ihr Protokoll, einen nach dem anderen, wie sie es am Kai getan hatte, erst Hand, dann Akte.
 
@@ -1085,7 +1085,7 @@ Selin sah sie lange an. „Dann fangen wir an. Mit Namen. Dann Triage. Dann Wass
 
 ## 55
 
-Die erste Runde durch den alten Trakt gelang, wie erste Runden gelangen: nicht sauber, nicht vollständig, aber mit Menschen, die herauskamen, statt Zahlen, die blieben. Ana und ihr Baby, schlafend. Beatriz auf einer Trage, fluchend und lebendig. Miguel Santos, der seinen Arm festhielt und jeden Namen wiederholte, den Denis vorlas, als wäre Wiederholen eine Form von Tragen.
+Die erste Runde durch den alten Trakt gelang, wie erste Runden gelangen: nicht sauber, nicht vollständig, aber mit Menschen, die herauskamen, statt Zahlen, die blieben. Graça und ihr Baby, schlafend. Matilde auf einer Trage, fluchend und lebendig. Miguel Santos, der seinen Arm festhielt und jeden Namen wiederholte, den Denis vorlas, als wäre Wiederholen eine Form von Tragen.
 
 Lina kam als Letzte durch die schmale Tür, nass bis zu den Knien, Junes Pullover dunkel vom Wasser, und grinste Mara an, die als Festung davorstand. „Deine Tür ist zu eng, Haus. Meine nicht. Gewöhn dich dran.“
 
@@ -1099,7 +1099,7 @@ Sela stand links von ihr und schrieb etwas in ihr Protokoll, nicht in die Akte. 
 
 Am Abend am Kai wusste Sela Armitage drei Dinge, die sie am Morgen noch nicht gewusst hatte. Erstens: Mara Voss war kein Plakat und keine Variable, sondern eine Schwester, die wissend unterschrieben hatte, für Tomas, für das Team, für die Linie — und die Dienstmarke ihres Vaters lag in ihrer Tasche unter der Rüstung, unerreichbar, solange sie die Stellung trug, die sie jetzt selbst war. Zweitens: Helfen war ein politisches Signal, und sie hatte es trotzdem getan, mit ihrem Namen darunter, und die Folgen würden in drei Hauptstädten drei verschiedene Skandale geben und in Porto Azul vielleicht einen Grund, der SSS zu glauben. Drittens: Es gab Türen, durch die Festungen nicht passten, und Menschen, die hindurchgingen, wenn man ihnen vertraute statt zu befehlen — Lina durch die Tür, Prisha in die Klinik, Milo in die Verhandlungen, Kian auf die Dächer, Sieben bis zur Kinderstation und nicht weiter.
 
-Hinter ihr lag der Kai mit seinen Namen: Rui Almeida, Duarte, Unbekannt, F. Almeida, Manuel Ribeiro, Ana Beatriz Lima. Vor ihr lag die Klinik, das Wasser, die Liste, die nicht stimmte, die Nacht.
+Hinter ihr lag der Kai mit seinen Namen: Rui Almeida, Moniz, Unbekannt, F. Almeida, Manuel Serôdio, Filomena Lima. Vor ihr lag die Klinik, das Wasser, die Liste, die nicht stimmte, die Nacht.
 
 Sela ging zur Linie zurück, links von Mara, wo sie hingehörte, solange Verbündete Gegner waren und Gegner einander halfen. Schön, aber mit Preis.
 

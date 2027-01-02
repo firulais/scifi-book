@@ -595,7 +595,7 @@ Das war der Moment, in dem Mara wirklich Zivilistin wurde: nicht beim Abgeben de
 
 ## 204
 
-Sela las ihren Bericht laut, mit Namen statt Fracht: Lina Park, Mara Voss, Denis Adeyemi, June Park, Ibarra, Braga, Tomas Voss, Selin, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira. Sie war nicht zweitrangig. Kein *akzeptabler Verlust*. Nur Menschen, Entscheidungen, Preise.
+Sela las ihren Bericht laut, mit Namen statt Fracht: Lina Park, Mara Voss, Denis Adeyemi, June Park, Ibarra, Braga, Tomas Voss, Selin, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira. Sie war nicht zweitrangig. Kein *akzeptabler Verlust*. Nur Menschen, Entscheidungen, Preise.
 
 „Das wird Fragen geben“, sagte Milo.
 

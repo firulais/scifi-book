@@ -1,38 +1,40 @@
-# Bruno Carvalho: Spielkarten
+# Anselm Vogt: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Bruno Carvalho
-Nr: 120
-Listen: Band 1 Mission 3 PanO 150; Band 1 Mission 3 PanO 300
-Unterzeile: PanOceania · Svalarheima Nisses
-Ausweis: bruno-carvalho-ausweis
-Rolle: Scharfschütze | Bruno ist geduldiger Scharfschütze.
-Rolle: Waffen-Tipp | Schwere Waffe fern, Pistole/Klinge nah. | shield
+Name: Anselm Vogt
+Nr: 70
+Listen: Band 3 Mission 1 Liste 150; Band 3 Mission 1 Liste 300; Band 3 Mission 2 Liste 150; Band 3 Mission 2 Liste 300; Band 3 Mission 3 Liste 150; Band 3 Mission 3 Liste 300; Band 3 Mission 4 Liste 150; Band 3 Mission 4 Liste 300; Band 3 Mission 5 Liste 150; Band 3 Mission 5 Liste 300
+Unterzeile: Nomads · Sin-Eater Observants
+Ausweis: benedikt-vogt-ausweis
+Rolle: Der Wartende | Er wartet und betet, bis er schießt.
+Rolle: Gewehr stützen | Mit dem Gewehr stützen und warten. | shield
 Rolle: Befehl | Deiner geht in den Team-Topf.
-Wert: MOV | 6-2 | Inch
+Wert: MOV | 4-4 | Inch
 Wert: BS | 13 | Schuss
-Wert: PH | 12 | Körper
+Wert: PH | 11 | Körper
 Wert: WIP | 13 | Kopf
 Wert: ARM | 3 | Panzer
-Klein: CC 14 · BTS 0 · VITA 1 · S 2 · 31 Pkt · 1,5 SWC
-Waffe: - | Heavy Machine Gun · 4 Würfel | y 1 10 0–8″ ; g 1 13 8–16″ ; g 1 16 16–32″ ; y 1 10 32–48″ ; x 1 ✕ weiter
-Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Heavy Machine Gun ≤ 5 + ARM
+Klein: CC 14 · BTS 0 · VITA 1 · S 2 · 25 Pkt · 0 SWC
+Waffe: - | Mk12 · 3 Würfel | g 1 13 0–8″ ; g 1 16 8–24″ ; y 1 10 24–32″ ; o 1 7 32–48″ ; x 1 ✕ weiter
+Waffe: waffe-pistole | Pistol · 2 Würfel | g 1 16 0–8″ ; g 1 13 8–16″ ; o 1 7 16–24″ ; x 1 ✕ weiter
+Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Mk12 ≤ 5 + ARM · Pistol ≤ 9 + ARM
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Bruno Carvalho · 2 kurze oder 1 lange Aktion
-Kachel: move | Bewegen | Move | grün | 6″ | 2 × Move: 6″ + 2″ | MOV 6-2
+Unterzeile: Anselm Vogt · 2 kurze oder 1 lange Aktion
+Kachel: move | Bewegen | Move | grün | 4″ | 2 × Move: 4″ + 4″ | MOV 4-4
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
-Kachel: shoot | Heavy Machine Gun | BS Attack | rot | ≤16 | 16–32″ · 4 Würfel | BS 13 | -
+Kachel: shoot | Mk12 | BS Attack | rot | ≤16 | 8–24″ · 1 Würfel | BS 13 | -
+Kachel: shoot | Pistol | BS Attack | rot | ≤16 | 0–8″ · 1 Würfel | BS 13 | waffe-pistole
 Kachel: cc | Nahkampf | CC Attack | orange | ≤14 | nur Base an Base | CC 14
-Kachel: dodge | Ausweichen | Dodge | violett | ≤12 | dann 2″ weg | PH 12
+Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
 Kachel: reset | Reset | Reset | blau | ≤13 | gegen Hacker | WIP 13
 Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -
-Lang: move | Vorsichtig | Cautious Move | blau | 6″ | ungesehen
-Lang: jump | Springen | Jump | grün | 8″ | über Lücken
-Lang: climb | Klettern | Climb | grün | 9″ | Wände hoch
+Lang: move | Vorsichtig | Cautious Move | blau | 4″ | ungesehen
+Lang: jump | Springen | Jump | grün | 6″ | über Lücken
+Lang: climb | Klettern | Climb | grün | 6″ | Wände hoch
 Lang: supp | Sperrfeuer | Suppressive Fire | rot | 3 W | bis 24″
 Fuß: Nur eines pro Befehl: Schießen · Nahkampf · Ausweichen · Reset
 
@@ -41,8 +43,9 @@ Titel: Reaktion!
 Unterzeile: Feind handelt · du wählst 1 · kostet nichts
 Schritte: Siehst du ihn? ; Wähle 1 ; Würfeln
 Kachel: idle | Nichts | Idle | grau | — | nicht auffallen | -
-Kachel: dodge | Ausweichen | Dodge | violett | ≤12 | dann 2″ weg | PH 12
-Kachel: shoot | Heavy Machine Gun | BS Attack | rot | ≤16 | 16–32″ · 1 Würfel | BS 13 | -
+Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
+Kachel: shoot | Mk12 | BS Attack | rot | ≤16 | 8–24″ · 3 Würfel | BS 13 | -
+Kachel: shoot | Pistol | BS Attack | rot | ≤16 | 0–8″ · 2 Würfel | BS 13 | waffe-pistole
 Kachel: cc | Nahkampf | CC Attack | orange | ≤14 | nur Base an Base | CC 14
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
 Kachel: reset | Reset | Reset | blau | ≤13 | gegen Hacker | WIP 13
@@ -53,7 +56,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Bruno Carvalho.
+1. Nimm **1 Befehl** und aktiviere Anselm Vogt.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -66,53 +69,51 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 | Bewegen, Entdecken, Nichts | Schießen, Nahkampf, Ausweichen, Reset |
 | **oder 1 lange Aktion** | Springen, Klettern, Vorsichtig bewegen, Unterdrückungsfeuer |
 
-## Ich bin dran | Laufen | Move | move | grün | 6″ | kurz · kein Wurf | Ich will wohin | MOV:6-2 | KURZ | -
+## Ich bin dran | Laufen | Move | move | grün | 4″ | kurz · kein Wurf | Ich will wohin | MOV:4-4 | KURZ | -
 
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Bruno Carvalho ans Ziel.
+3. Stell Anselm Vogt ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
-| 1 × Bewegen | bis 6″ |
-| 2 × Bewegen | bis 6″ + 2″ |
-| 1 × Bewegen, liegend | bis 3″ |
-
-In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
+| 1 × Bewegen | bis 4″ |
+| 2 × Bewegen | bis 4″ + 4″ |
+| 1 × Bewegen, liegend | bis 2″ |
 
 ## Ich bin dran | Hindernis | Move / Jump / Climb | jump | grün | ? | erst die Höhe prüfen | Da ist etwas im Weg | - | - | -
 
 | Was ist da? | Was ich tue | Wie weit |
 |---|---|---|
-| **Niedrig:** nicht höher als deine Silhouette (S 2) | **Bewegen** | 6″ |
-| **Höher**, oder eine Lücke | **Springen** | 8″ |
-| **Senkrechte Wand** | **Klettern** | 9″ |
+| **Niedrig:** nicht höher als deine Silhouette (S 2) | **Bewegen** | 4″ |
+| **Höher**, oder eine Lücke | **Springen** | 6″ |
+| **Senkrechte Wand** | **Klettern** | 6″ |
 
-## Ich bin dran | Springen | Jump | jump | grün | 8″ | lang · kein Wurf | Ich will springen | - | LANG | -
+## Ich bin dran | Springen | Jump | jump | grün | 6″ | lang · kein Wurf | Ich will springen | - | LANG | -
 
 ### So geht's
 1. „Springen“ ansagen.
-2. Miss höchstens **8″**: weit, hinauf, hinunter oder im Bogen.
+2. Miss höchstens **6″**: weit, hinauf, hinunter oder im Bogen.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Bruno Carvalho bleibt stehen.
+- Passt die Weite nicht: Anselm Vogt bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
-## Ich bin dran | Klettern | Climb | climb | grün | 9″ | lang · kein Wurf | Ich will hinauf oder hinunter | - | LANG | -
+## Ich bin dran | Klettern | Climb | climb | grün | 6″ | lang · kein Wurf | Ich will hinauf oder hinunter | - | LANG | -
 
 ### So geht's
 1. Deine Base **berührt** die Wand schon.
-2. Miss die Höhe, bis **9″**.
+2. Miss die Höhe, bis **6″**.
 3. Ist oben Platz für die ganze Base, endet die Bewegung dort.
 
 ### Achtung
 - Reicht ein Befehl nicht, bleibst du an der Wand hängen. Dort keine Deckung.
 - An der Wand kannst du **nur weiterklettern** und nicht reagieren.
 
-## Ich bin dran | Vorsichtig bewegen | Cautious Movement | move | blau | 6″ | lang · keine Reaktion | Ich will ungesehen weiter | MOV:6-2 | LANG | -
+## Ich bin dran | Vorsichtig bewegen | Cautious Movement | move | blau | 4″ | lang · keine Reaktion | Ich will ungesehen weiter | MOV:4-4 | LANG | -
 
 ### Darf ich?
 - **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker und ihrer Kontrollzone (8″).
@@ -120,29 +121,44 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 
 
 ### Wirkung
-Bis 6″ bewegen, und **niemand darf reagieren**.
+Bis 4″ bewegen, und **niemand darf reagieren**.
 
-## Ich bin dran | Schießen: Heavy Machine Gun | BS Attack | shoot | rot | ≤16 | 4 Würfel | Ich will mit Heavy Machine Gun schießen | BS:13 | KURZ | -
+## Ich bin dran | Schießen: Mk12 | BS Attack | shoot | rot | ≤16 | 1 Würfel | Ich will mit Mk12 schießen | BS:13 | KURZ | -
 
 ### Darf ich?
-- Bruno Carvalho **sieht** das Ziel und ist nicht im Nahkampf.
+- Anselm Vogt **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–8″ | **10** | 7 |
-| 8–16″ | **13** | 10 |
-| 16–32″ | **16** | 13 |
-| 32–48″ | **10** | 7 |
+| 0–8″ | **13** | 10 |
+| 8–24″ | **16** | 13 |
+| 24–32″ | **10** | 7 |
+| 32–48″ | **7** | 4 |
 
 ### Nach dem Treffer
 - Je Treffer rettet das Ziel: W20 **≤ 5 + ARM**, in Deckung +3.
 
+## Ich bin dran | Schießen: Pistol | BS Attack | shoot | rot | ≤16 | 1 Würfel | Ich will mit Pistol schießen | BS:13 | KURZ | waffe-pistole
+
+### Darf ich?
+- Anselm Vogt **sieht** das Ziel und ist nicht im Nahkampf.
+
+### Meine Zahl
+| Entfernung | Ziel offen | in Deckung |
+|---|---|---|
+| 0–8″ | **16** | 13 |
+| 8–16″ | **13** | 10 |
+| 16–24″ | **7** | 4 |
+
+### Nach dem Treffer
+- Je Treffer rettet das Ziel: W20 **≤ 9 + ARM**, in Deckung +3.
+
 ## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤13 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:13 | LANG | -
 
 ### So geht's
-1. „Unterdrückungsfeuer“ mit **Heavy Machine Gun** ansagen. Kein Wurf.
-2. Marker neben Bruno Carvalho legen.
+1. „Unterdrückungsfeuer“ mit **Mk12** ansagen. Kein Wurf.
+2. Marker neben Anselm Vogt legen.
 3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
 
 | Entfernung | Ziel offen | in Deckung |
@@ -153,7 +169,7 @@ Bis 6″ bewegen, und **niemand darf reagieren**.
 Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 
 ### Wann ist es vorbei?
-- Du gibst Bruno Carvalho wieder einen Befehl oder reagierst anders.
+- Du gibst Anselm Vogt wieder einen Befehl oder reagierst anders.
 - Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤16 | kurz · WIP-Wurf | Da ist ein getarnter Marker | WIP:13 | KURZ | -
@@ -183,26 +199,26 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 ### Hinlegen und Aufstehen
 - Nur am Anfang oder Ende einer Bewegung.
-- Liegend läufst du halb so weit (3″).
+- Liegend läufst du halb so weit (2″).
 
 ## Der Feind handelt | Reagieren | ARO | shoot | rot | 1 | Reaktion, kostet nichts | Der Feind tut etwas. Was darf ich? | - | - | -
 
 | Lage | Was geht |
 |---|---|
-| Bruno Carvalho **sieht** ihn | alles auf der Reaktionskarte |
+| Anselm Vogt **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 
 Eine Reaktion pro feindlichem Befehl. Wer sie nicht ansagt, verliert sie.
 
-## Der Feind handelt | Ausweichen | Dodge | dodge | violett | ≤12 | PH-Wurf · dann 2″ | Ich will ausweichen | PH:12 | KURZ | -
+## Der Feind handelt | Ausweichen | Dodge | dodge | violett | ≤11 | PH-Wurf · dann 2″ | Ich will ausweichen | PH:11 | KURZ | -
 
 ### So geht's
-1. W20 ≤ **12**.
+1. W20 ≤ **11**.
 2. Ein Wurf gilt gegen **alle** Angriffe dieses Befehls.
 3. Erfolg: nicht getroffen und bis **2″** bewegen.
 
-### Meine Zahl ist nur 9, wenn
+### Meine Zahl ist nur 8, wenn
 - der Feind näher als 8″ ist, ich ihn aber **nicht sehe**, oder
 - ich einer Schablone ohne Sicht auf den Schützen ausweiche, oder
 - die Schablone von einer Mine oder anderen Falle kommt.
@@ -248,7 +264,9 @@ Bewusstlos: Nur ein Arzt an deiner Base oder eine Sonderregel holt dich zurück.
 ### Wann?
 Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
 
-WIP-Wurf ≤ **13**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** scheitern.
+Du **bestehst immer**, ohne Wurf, und bleibst stehen.
+
+Willst du trotzdem weg: WIP-Wurf (≤ **13**). Bei Erfolg machst du, was unten steht.
 
 ### Bei Misserfolg: das Erste, was geht
 | Wahl | Was du tust |
@@ -257,57 +275,28 @@ WIP-Wurf ≤ **13**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** s
 | 2. | sonst bis 2″ in Deckung |
 | 3. | sonst hinlegen |
 
-## Ich bin dran | Fireteam bilden | Fireteam | move | orange | 3 | Figuren höchstens | Mit wem gehe ich als Team? | - | - | -
+## Ich bin dran | Neurocinetics | Neurocinetics | shoot | rot | 1 | Würfel in meinem Zug | Wie viele Würfel habe ich? | - | - | -
 
-**PanOceania Fireteams II** (Duo (2), Haris (3)): Bolt, Blade, Orc, Helot Militiaman, Bulleteer, Nisse, Patsy Garnett, Joan Of Arc, Joan Of Arc V2.
-
-### So geht's
-- Beim Aufstellen einen **Anführer** markieren. Später kostet ein neues Team 1 Command-Token.
-- **1 regulärer Befehl** aktiviert das ganze Team.
-- Alle bleiben in der Kontrollzone (8″) des Anführers.
-- Bewegen, Ausweichen und Reset machen alle. Alles andere macht nur der Anführer.
-
-## Ich bin dran | Fireteam Boni | Fireteam Bonuses | shield | orange | + | gelten zusammen | Was bringt mir das Team? | - | - | -
-
-| Stufe | Dafür nötig | Bonus für alle |
-|---|---|---|
-| 1 | verschiedene Einheiten | ein Befehl für alle |
-| 2 | 2 aus derselben Einheit | Schießen: 1 Würfel mehr, 1 streichen |
-| 3 | 3 aus derselben Einheit | +3 Entdecken, +1 Ausweichen |
-
-### Das Team endet oder du fliegst raus
-- Anführer bewusstlos, tot oder abgeschnitten: Team aufgelöst.
-- Du bist weiter als 8″ vom Anführer weg.
-- Du gehst in Unterdrückungsfeuer oder wirst zum Marker.
-- Du sagst eine andere Reaktion an als das Team.
-
-Zurück kannst du am Ende der nächsten Statusphase, wenn du wieder nah genug bist.
-
-## Ich bin dran | Spezialvisier | Multispectral Visor L2 | eye | blau | 0 | gegen Tarnung und Rauch | Das Ziel ist getarnt oder im Rauch | - | - | -
-
-| Gegen | Dein Abzug |
-|---|---|
-| Mimetism (−3) | 0 |
-| Mimetism (−6) | 0 |
-
-Du kannst auch **durch Rauch** sehen ohne Abzug.
+- In deinem Zug schießt du immer nur mit **1 Würfel**.
+- Beim Reagieren nutzt du die **volle** Salve gegen ein Ziel.
 
 ## Der Feind handelt | Tarnanzug | Mimetism | eye | grün | −3 | für den Schützen | Wie schwer bin ich zu treffen? | - | - | -
 
 Wer auf dich schießt oder dich entdecken will, hat **−3**. Im Nahkampf hilft das nicht.
 
+## Mir passiert etwas | Immunität | Immunity | shield | grün | ✓ | Shock | Wirkt die Spezialmunition? | - | - | -
+
+Gegen **Shock** gilt: Der Treffer zählt wie normale Munition, ohne Sonderwirkung. Bei einem Kritischen machst du den Zusatzwurf trotzdem. Nicht gegen Hackerangriffe.
+
 ## Mir passiert etwas | Was kann ich noch? | Skills | idle | blau | + | steht so in der Army | Habe ich Besonderes? | - | - | -
 
 ### Fähigkeiten
 - Mimetism (-3)
-- Terrain (Total)
-- Climb (3″)
-
-### Ausrüstung
-- Multispectral Visor L2
+- Neurocinetics
+- Religious Troop
+- Immunity (Shock)
 
 ### Weitere Waffen
-- Boarding Pistol
 - CC Weapon
 
 Zu Waffen ohne eigene Karte stehen die Regeln im Infinity-Wiki.

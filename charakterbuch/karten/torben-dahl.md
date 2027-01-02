@@ -1,35 +1,35 @@
-# Akari Tanabe: Spielkarten
+# Torben Dahl: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Akari Tanabe
-Nr: 47
-Listen: Band 2 Mission 1 Shindenbutai 150; Band 2 Mission 1 Shindenbutai 300; Band 2 Mission 2 Shindenbutai 150; Band 2 Mission 2 Shindenbutai 300; Band 2 Mission 3 Shindenbutai 150; Band 2 Mission 3 Shindenbutai 300; Band 2 Mission 4 Shindenbutai 150; Band 2 Mission 4 Shindenbutai 300; Band 2 Mission 5 Shindenbutai 150; Band 2 Mission 5 Shindenbutai 300
-Unterzeile: Shindenbutai · Senku Troops · Lieutenant
-Ausweis: akari-tanabe-ausweis
-Rolle: Kommandantin | Führt die Shindenbutai auf Shinju.
-Rolle: Waffentipp | Combi Rifle fern, Pistole/Klinge nah. | shield
-Rolle: ★ Lieutenant | +1 eigener Befehl.
+Name: Torben Dahl
+Nr: 97
+Listen: Band 3 Mission 2 Gaeste 150; Band 3 Mission 2 Gaeste 300
+Unterzeile: PanOceania · Neoterra Bolts
+Ausweis: torben-dahl-ausweis
+Rolle: Torben Dahl | Neoterra-Bolt aus PanOceania.
+Rolle: Waffen-Tipp | Combi Rifle für Fern, Shotgun für Nah. | shield
+Rolle: Befehl | Deiner geht in den Team-Topf.
 Wert: MOV | 4-4 | Inch
-Wert: BS | 11 | Schuss
-Wert: PH | 10 | Körper
+Wert: BS | 13 | Schuss
+Wert: PH | 11 | Körper
 Wert: WIP | 12 | Kopf
-Wert: ARM | 0 | Panzer
-Klein: CC 15 · BTS 3 · VITA 1 · S 2 · 9 Pkt · 0,5 SWC
-Waffe: waffe-combi-rifle | Combi Rifle · 3 Würfel | g 1 14 0–16″ ; o 1 8 16–32″ ; o 1 5 32–48″ ; x 1 ✕ weiter
-Waffe: waffe-pistole | Pistol · 2 Würfel | g 1 14 0–8″ ; y 1 11 8–16″ ; o 1 5 16–24″ ; x 1 ✕ weiter
-Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Combi Rifle ≤ 7 + ARM · Pistol ≤ 9 + ARM
+Wert: ARM | 2 | Panzer
+Klein: CC 16 · BTS 6 · VITA 1 · S 2 · 26 Pkt · 0 SWC
+Waffe: waffe-combi-rifle | Combi Rifle · 3 Würfel | g 1 16 0–16″ ; y 1 10 16–32″ ; o 1 7 32–48″ ; x 1 ✕ weiter
+Waffe: - | Light Shotgun · 2 Würfel | g 1 19 0–8″ ; g 1 13 8–16″ ; y 1 10 16–24″ ; x 1 ✕ weiter
+Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Combi Rifle ≤ 7 + ARM · Light Shotgun ≤ 7 + ARM
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Akari Tanabe · 2 kurze oder 1 lange Aktion
+Unterzeile: Torben Dahl · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 4″ | 2 × Move: 4″ + 4″ | MOV 4-4
 Kachel: eye | Entdecken | Discover | blau | ≤15 | bis 8″ | WIP 12
-Kachel: shoot | Combi Rifle | BS Attack | rot | ≤14 | 0–16″ · 3 Würfel | BS 11 | waffe-combi-rifle
-Kachel: shoot | Pistol | BS Attack | rot | ≤14 | 0–8″ · 2 Würfel | BS 11 | waffe-pistole
-Kachel: cc | Nahkampf | CC Attack | orange | ≤15 | nur Base an Base | CC 15
-Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
+Kachel: shoot | Combi Rifle | BS Attack | rot | ≤16 | 0–16″ · 3 Würfel | BS 13 | waffe-combi-rifle
+Kachel: shoot | Light Shotgun | BS Attack | rot | ≤19 | 0–8″ · 2 Würfel | BS 13 | -
+Kachel: cc | Nahkampf | CC Attack | orange | ≤16 | nur Base an Base | CC 16
+Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
 Kachel: reset | Reset | Reset | blau | ≤12 | gegen Hacker | WIP 12
 Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -
 Lang: move | Vorsichtig | Cautious Move | blau | 4″ | ungesehen
@@ -43,20 +43,20 @@ Titel: Reaktion!
 Unterzeile: Feind handelt · du wählst 1 · kostet nichts
 Schritte: Siehst du ihn? ; Wähle 1 ; Würfeln
 Kachel: idle | Nichts | Idle | grau | — | nicht auffallen | -
-Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
-Kachel: shoot | Combi Rifle | BS Attack | rot | ≤14 | 0–16″ · 1 Würfel | BS 11 | waffe-combi-rifle
-Kachel: shoot | Pistol | BS Attack | rot | ≤14 | 0–8″ · 1 Würfel | BS 11 | waffe-pistole
-Kachel: cc | Nahkampf | CC Attack | orange | ≤15 | nur Base an Base | CC 15
+Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
+Kachel: shoot | Combi Rifle | BS Attack | rot | ≤16 | 0–16″ · 1 Würfel | BS 13 | waffe-combi-rifle
+Kachel: shoot | Light Shotgun | BS Attack | rot | ≤19 | 0–8″ · 1 Würfel | BS 13 | -
+Kachel: cc | Nahkampf | CC Attack | orange | ≤16 | nur Base an Base | CC 16
 Kachel: eye | Entdecken | Discover | blau | ≤15 | bis 8″ | WIP 12
 Kachel: reset | Reset | Reset | blau | ≤12 | gegen Hacker | WIP 12
-Kachel: shield | Getroffen | Saving Roll | blau | ≤7 | gegen Gewehr, Deckung 10 | ARM 0
-Band: Akari Tanabe fällt?
-Warnung: Nächster Zug: kein gemeinsamer Befehlspool. Am Zugende neuer Lieutenant.
+Kachel: shield | Getroffen | Saving Roll | blau | ≤9 | gegen Gewehr, Deckung 12 | ARM 2
+Band: Nicht vergessen
+Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Akari Tanabe.
+1. Nimm **1 Befehl** und aktiviere Torben Dahl.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -74,13 +74,15 @@ Warnung: Nächster Zug: kein gemeinsamer Befehlspool. Am Zugende neuer Lieutenan
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Akari Tanabe ans Ziel.
+3. Stell Torben Dahl ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
 | 1 × Bewegen | bis 4″ |
 | 2 × Bewegen | bis 4″ + 4″ |
 | 1 × Bewegen, liegend | bis 2″ |
+
+In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 
 ## Ich bin dran | Hindernis | Move / Jump / Climb | jump | grün | ? | erst die Höhe prüfen | Da ist etwas im Weg | - | - | -
 
@@ -98,7 +100,7 @@ Warnung: Nächster Zug: kein gemeinsamer Befehlspool. Am Zugende neuer Lieutenan
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Akari Tanabe bleibt stehen.
+- Passt die Weite nicht: Torben Dahl bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -123,52 +125,52 @@ Warnung: Nächster Zug: kein gemeinsamer Befehlspool. Am Zugende neuer Lieutenan
 ### Wirkung
 Bis 4″ bewegen, und **niemand darf reagieren**.
 
-## Ich bin dran | Schießen: Combi Rifle | BS Attack | shoot | rot | ≤14 | 3 Würfel | Ich will mit Combi Rifle schießen | BS:11 | KURZ | waffe-combi-rifle
+## Ich bin dran | Schießen: Combi Rifle | BS Attack | shoot | rot | ≤16 | 3 Würfel | Ich will mit Combi Rifle schießen | BS:13 | KURZ | waffe-combi-rifle
 
 ### Darf ich?
-- Akari Tanabe **sieht** das Ziel und ist nicht im Nahkampf.
+- Torben Dahl **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–16″ | **14** | 11 |
-| 16–32″ | **8** | 5 |
-| 32–48″ | **5** | 2 |
+| 0–16″ | **16** | 16 |
+| 16–32″ | **10** | 10 |
+| 32–48″ | **7** | 7 |
 
 ### Nach dem Treffer
 - Je Treffer rettet das Ziel: W20 **≤ 7 + ARM**, in Deckung +3.
 
-## Ich bin dran | Schießen: Pistol | BS Attack | shoot | rot | ≤14 | 2 Würfel | Ich will mit Pistol schießen | BS:11 | KURZ | waffe-pistole
+## Ich bin dran | Schießen: Light Shotgun | BS Attack | shoot | rot | ≤19 | 2 Würfel | Ich will mit Light Shotgun schießen | BS:13 | KURZ | -
 
 ### Darf ich?
-- Akari Tanabe **sieht** das Ziel und ist nicht im Nahkampf.
+- Torben Dahl **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–8″ | **14** | 11 |
-| 8–16″ | **11** | 8 |
-| 16–24″ | **5** | 2 |
+| 0–8″ | **19** | 19 |
+| 8–16″ | **13** | 13 |
+| 16–24″ | **10** | 10 |
 
 ### Nach dem Treffer
-- Je Treffer rettet das Ziel: W20 **≤ 9 + ARM**, in Deckung +3.
+- Je Treffer rettet das Ziel: W20 **≤ 7 + ARM**, in Deckung +3.
 
-## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤11 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:11 | LANG | -
+## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤13 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:13 | LANG | -
 
 ### So geht's
 1. „Unterdrückungsfeuer“ mit **Combi Rifle** ansagen. Kein Wurf.
-2. Marker neben Akari Tanabe legen.
+2. Marker neben Torben Dahl legen.
 3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
 
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| bis 16″ | **11** | 8 |
-| 16–24″ | **8** | 5 |
+| bis 16″ | **13** | 13 |
+| 16–24″ | **10** | 10 |
 
 Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 
 ### Wann ist es vorbei?
-- Du gibst Akari Tanabe wieder einen Befehl oder reagierst anders.
+- Du gibst Torben Dahl wieder einen Befehl oder reagierst anders.
 - Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤15 | kurz · WIP-Wurf | Da ist ein getarnter Marker | WIP:12 | KURZ | -
@@ -180,11 +182,11 @@ Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 | 32–48″ | **9** | **6** |
 | 48–96″ | **6** | **3** |
 
-## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤15 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:15 | KURZ | -
+## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤16 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:16 | KURZ | -
 
 ### So geht's
 1. Die Bases **berühren** sich.
-2. W20 ≤ **15** ist ein Treffer.
+2. W20 ≤ **16** ist ein Treffer.
 3. Das Ziel rettet: W20 **≤ 8 + ARM** (CC Weapon).
 
 ## Ich bin dran | Hinlegen und Deckung | Prone / Partial Cover | shield | blau | −3 | für den Schützen | Ich will mich schützen | - | - | -
@@ -202,20 +204,20 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 | Lage | Was geht |
 |---|---|
-| Akari Tanabe **sieht** ihn | alles auf der Reaktionskarte |
+| Torben Dahl **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 
 Eine Reaktion pro feindlichem Befehl. Wer sie nicht ansagt, verliert sie.
 
-## Der Feind handelt | Ausweichen | Dodge | dodge | violett | ≤10 | PH-Wurf · dann 2″ | Ich will ausweichen | PH:10 | KURZ | -
+## Der Feind handelt | Ausweichen | Dodge | dodge | violett | ≤11 | PH-Wurf · dann 2″ | Ich will ausweichen | PH:11 | KURZ | -
 
 ### So geht's
-1. W20 ≤ **10**.
+1. W20 ≤ **11**.
 2. Ein Wurf gilt gegen **alle** Angriffe dieses Befehls.
 3. Erfolg: nicht getroffen und bis **2″** bewegen.
 
-### Meine Zahl ist nur 7, wenn
+### Meine Zahl ist nur 8, wenn
 - der Feind näher als 8″ ist, ich ihn aber **nicht sehe**, oder
 - ich einer Schablone ohne Sicht auf den Schützen ausweiche, oder
 - die Schablone von einer Mine oder anderen Falle kommt.
@@ -243,10 +245,10 @@ Niemand hält dagegen: **gleich oder kleiner** als deine Zahl = Erfolg.
 ### Kritisch
 Genau deine Zahl: schlägt jeden normalen Wurf. Haben beide einen Kritischen, scheitern beide.
 
-## Mir passiert etwas | Getroffen | Saving Roll | shield | rot | ≤7 | Rettungswurf gegen ein Gewehr | Ich werde getroffen | ARM:0 | - | -
+## Mir passiert etwas | Getroffen | Saving Roll | shield | rot | ≤9 | Rettungswurf gegen ein Gewehr | Ich werde getroffen | ARM:2 | - | -
 
 ### Retten: 1 W20 je Treffer
-Zahl = **Stärke der feindlichen Waffe + ARM 0** (oder BTS 3, wenn die Waffe das verlangt). In Deckung +3.
+Zahl = **Stärke der feindlichen Waffe + ARM 2** (oder BTS 6, wenn die Waffe das verlangt). In Deckung +3.
 
 ### Aushalten
 | Wunden | Zustand |
@@ -261,7 +263,7 @@ Bewusstlos: Nur ein Arzt an deiner Base oder eine Sonderregel holt dich zurück.
 ### Wann?
 Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
 
-**Courage:** Du darfst ohne Wurf bestehen und stehen bleiben. Sonst WIP-Wurf ≤ **12**.
+WIP-Wurf ≤ **12**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** scheitern.
 
 ### Bei Misserfolg: das Erste, was geht
 | Wahl | Was du tust |
@@ -270,18 +272,11 @@ Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
 | 2. | sonst bis 2″ in Deckung |
 | 3. | sonst hinlegen |
 
-## Mir passiert etwas | Akari Tanabe als Lieutenant | Lieutenant | idle | orange | +1 | eigener Befehl | Was, wenn Akari Tanabe fällt? | - | - | -
+## Ich bin dran | Fireteam bilden | Fireteam | move | orange | 3 | Figuren höchstens | Mit wem gehe ich als Team? | - | - | -
 
-### Solange du stehst
-1 zusätzlicher Befehl, nur für Akari Tanabe.
+**PanOceania Fireteams I** (Duo (2)): Bolt, Karhu, Blade, Tikbalang, Squalo Mk-II, Bulleteer, Orc, Griffin, Aquila, Patsy Garnett, Maximus Optimate, Maximus Agent.
 
-### Wenn du fällst
-- Im nächsten Zug sind alle Figuren **irregulär**: kein gemeinsamer Befehlstopf.
-- Am Ende dieses Zuges bestimmst du einen neuen Lieutenant.
-
-## Ich bin dran | Fireteam bilden | Fireteam | move | orange | 5 | Figuren höchstens | Mit wem gehe ich als Team? | - | - | -
-
-**Senku Fireteams** (Haris (3), Core (3 bis 5)): Senku, Jizamurai, Hatamoto, Taguraidā, Kaizoku.
+**PanOceania Fireteams II** (Duo (2), Haris (3)): Bolt, Blade, Orc, Helot Militiaman, Bulleteer, Nisse, Patsy Garnett, Joan Of Arc, Joan Of Arc V2.
 
 ### So geht's
 - Beim Aufstellen einen **Anführer** markieren. Später kostet ein neues Team 1 Command-Token.
@@ -296,8 +291,6 @@ Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
 | 1 | verschiedene Einheiten | ein Befehl für alle |
 | 2 | 2 aus derselben Einheit | Schießen: 1 Würfel mehr, 1 streichen |
 | 3 | 3 aus derselben Einheit | +3 Entdecken, +1 Ausweichen |
-| 4 | 4 aus derselben Einheit | +1 BS |
-| 5 | 5 aus derselben Einheit | Sixth Sense |
 
 ### Das Team endet oder du fliegst raus
 - Anführer bewusstlos, tot oder abgeschnitten: Team aufgelöst.
@@ -307,12 +300,36 @@ Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
 
 Zurück kannst du am Ende der nächsten Statusphase, wenn du wieder nah genug bist.
 
+## Ich bin dran | Scharfschütze | Marksmanship | shoot | rot | 0 | Abzug für Deckung | Stört mich Deckung? | - | - | -
+
+Beim Schießen ignorierst du den Abzug für **Deckung** und Nanoscreen. Gegen Albedo und weißes Rauschen hilft das nicht.
+
+## Mir passiert etwas | Nachfolge | Chain of Command | idle | blau | ✓ | du übernimmst | Der Lieutenant fällt aus | - | - | -
+
+Fällt der Lieutenant aus und du stehst noch, wirst **du** sofort Lieutenant. Die Armee bleibt regulär.
+
+## Mir passiert etwas | Immunität | Immunity | shield | grün | ✓ | Shock | Wirkt die Spezialmunition? | - | - | -
+
+Gegen **Shock** gilt: Der Treffer zählt wie normale Munition, ohne Sonderwirkung. Bei einem Kritischen machst du den Zusatzwurf trotzdem. Nicht gegen Hackerangriffe.
+
+## Mir passiert etwas | Alter Haudegen | Warhorse | shield | blau | ✓ | bleibt einsatzbereit | Der Lieutenant ist weg | - | - | -
+
+- Du bleibst **regulär**, auch ohne Lieutenant und beim Rückzug.
+- Du kannst nicht abgeschnitten (Isolated) werden.
+- Schuss-Abzüge von Gegnern (BS Attack −X) wirken nicht.
+
 ## Mir passiert etwas | Was kann ich noch? | Skills | idle | blau | + | steht so in der Army | Habe ich Besonderes? | - | - | -
 
 ### Fähigkeiten
-- Courage
+- Warhorse
+- Immunity (Shock)
+- Marksmanship
+- Terrain (Total)
+- Chain of Command
 
 ### Weitere Waffen
+- Pistol
 - CC Weapon
+- Drop Bears
 
 Zu Waffen ohne eigene Karte stehen die Regeln im Infinity-Wiki.

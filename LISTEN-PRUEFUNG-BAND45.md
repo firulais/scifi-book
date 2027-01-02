@@ -8,8 +8,8 @@ Stand: 2027-01-01. Erzeugt mit `tools/army/listen_design_band45.py` aus den offi
 - Sela Armitage (Post-Humans, Proxy Mk.2) hat in der Army keine Lieutenant-Option: Listen-Lieutenant ist Milo Ferreira (Deva, Lieutenant-Option), Sela führt im Roman.
 - DAK-7: keine Dakini in der aktuellen SSS-Armee, als Dikpala Tacbot (leichte Kampf-Remote mit Combi Rifle) geführt.
 - Band 4 PanO: Mara Mission 1 Fusilier Lieutenant, Mission 2-4 ORC Troop Lieutenant, Mission 5 Zivilistin (keine Spielfigur, kein Lieutenant-Befehl; Listen-Lieutenant ist eine unbenannte Verstärkung, Denis führt im Roman). Lina Park nur Mission 1-2, ab Mission 3 Verwundete/Cube-Marker, keine Spielfigur.
-- Band 5 PanO: Swiss Guard hat in der Army keine Lieutenant-Option: Mara Voss als Swiss Guard ohne Lieutenant-Option, Listen-Lieutenant ist Vera Lindqvist (ORC Troop, Lieutenant-Option).
-- Pater Anselm Riva als Trauma-Doc (Arzt), June/Lina-Cube, Tomas, Selin, Noemi Sartor, Caspar Vane, Elias Brandt und Ibarra/Braga sind Zivilisten/Auto-Player, keine eigenen Listenfiguren.
+- Band 5 PanO: Swiss Guard hat in der Army keine Lieutenant-Option: Mara Voss als Swiss Guard ohne Lieutenant-Option, Listen-Lieutenant ist Hedda Lindqvist (ORC Troop, Lieutenant-Option).
+- Pater Benedikt Riva als Trauma-Doc (Arzt), June/Lina-Cube, Tomas, Selin, Noemi Sartor, Caspar Roux, Tilman Brandt und Ibarra/Braga sind Zivilisten/Auto-Player, keine eigenen Listenfiguren.
 
 ## Alle 40 Listen
 

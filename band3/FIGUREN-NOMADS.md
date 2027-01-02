@@ -23,7 +23,7 @@ ungehörte Sprachnachricht), Ilya Sorokin, Carmen Ruiz (Tochter
 Alba, 10, Knie), Rafael Ibáñez.
 Gruppe 2: Tobias Rehn (Moderator Lieutenant), Pablo Reyes, Inés
 Duarte (Mutter vergisst Namen, keine Lieder), Vera Antonova,
-Anselm Vogt (Sin-Eater; schoss früher zu schnell, Pavel Orlov starb,
+Anselm Vogt (Sin-Eater; schoss früher zu schnell, Fjodor Lenkov starb,
 dessen Tochter Mila lebt), Céleste Arnaud, Miriam Kade.
 Gruppe 3: Ruth Kaminski, allein, MULTI Sniper.
 
@@ -44,9 +44,9 @@ Regeln, damit Menschen eine Chance bekommen.
 ## Andere Seiten (nur von außen)
 
 - Mara Voss, Denis Adeyemi, Lina Park — Gäste, Waffen im Schrank.
-- Kholod — Tunguska, kauft Schulden und Familien (Frau Alvarez).
+- Kholod — Tunguska, kauft Schulden und Familien (Frau Medina).
 - Claire Vasseur — O-12.
-- Audit-Team: Juristin, Jonas Reber, Piotr Lan, Marek
+- Audit-Team: Juristin, Florian Reber, Piotr Lan, Marek
   (Scharfschütze; sein Warnschuss streifte Nadia). Auto-Player
   Mission 4/5, nicht in den Spielerlisten.
 - Yara Solano und Noa — der Grund, warum Elena die Liste schickte.

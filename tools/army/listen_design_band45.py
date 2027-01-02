@@ -46,9 +46,9 @@ ABWEICHUNGEN = [
     "ab Mission 3 Verwundete/Cube-Marker, keine Spielfigur.",
     "Band 5 PanO: Swiss Guard hat in der Army keine Lieutenant-Option: "
     "Mara Voss als Swiss Guard ohne Lieutenant-Option, Listen-Lieutenant "
-    "ist Vera Lindqvist (ORC Troop, Lieutenant-Option).",
-    "Pater Anselm Riva als Trauma-Doc (Arzt), June/Lina-Cube, Tomas, "
-    "Selin, Noemi Sartor, Caspar Vane, Elias Brandt und Ibarra/Braga "
+    "ist Hedda Lindqvist (ORC Troop, Lieutenant-Option).",
+    "Pater Benedikt Riva als Trauma-Doc (Arzt), June/Lina-Cube, Tomas, "
+    "Selin, Noemi Sartor, Caspar Roux, Tilman Brandt und Ibarra/Braga "
     "sind Zivilisten/Auto-Player, keine eigenen Listenfiguren.",
 ]
 
@@ -56,7 +56,7 @@ ABWEICHUNGEN = [
 # (unit, option, Rolle[, profileGroup])
 def aleph_kern():
     return [(597, 2, "Sela Armitage (Posthuman, Proxy Mk.2)", 2),
-            (59, 7, "Kian Osei (Naga, Forward Observer)"),
+            (59, 7, "Kian Boateng (Naga, Forward Observer)"),
             (185, 1, "Prisha Nair (Sophotect, Ärztin/Ingenieurin)"),
             (1898, 1, "DAK-7 „Sieben“ (Dikpala Tacbot, Dakini-Ersatz)"),
             (109, 10, "Milo Ferreira (Deva, Lieutenant)")]
@@ -89,8 +89,8 @@ def pano4(mission):
 def pano5():
     kern = [(9, 4, "Mara Voss (Swiss Guard)"),
             (1, 6, "Denis Adeyemi (Fusilier, Hacker)"),
-            (14, 1, "Pater Anselm Riva (Trauma-Doc, Arzt)"),
-            (5, 7, "Vera Lindqvist (ORC Troop, Lieutenant)")]
+            (14, 1, "Pater Benedikt Riva (Trauma-Doc, Arzt)"),
+            (5, 7, "Hedda Lindqvist (ORC Troop, Lieutenant)")]
     zusatz = [(15, 1, "Verstärkung: Ingenieur (Machinist)"),
               (16, 1, "Verstärkung: Beobachter (Pathfinder Dronbot)"),
               (1, 1, "Verstärkung: Linie 1 (Fusilier)"),

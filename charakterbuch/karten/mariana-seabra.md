@@ -1,13 +1,13 @@
-# Mariana Rocha: Spielkarten
+# Mariana Seabra: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Mariana Rocha
+Name: Mariana Seabra
 Nr: 170
 Listen: Band 3 Mission 1 Gaeste 300; Band 3 Mission 2 Gaeste 300; Band 3 Mission 3 Gaeste 300; Band 3 Mission 4 Gaeste 300; Band 3 Mission 5 Gaeste 300
 Unterzeile: PanOceania · Orc Troops
-Ausweis: mariana-rocha-ausweis
+Ausweis: mariana-seabra-ausweis
 Rolle: ORC-Soldatin | Schwere ORC-Soldatin aus Acontecimento.
 Rolle: Waffenmix | MULTI Rifle für Ferne, Pistole für Nähe. | shield
 Rolle: Befehl | Deiner geht in den Team-Topf.
@@ -23,7 +23,7 @@ Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: MULTI Rifle ≤ 7 + ARM/2 
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Mariana Rocha · 2 kurze oder 1 lange Aktion
+Unterzeile: Mariana Seabra · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 6″ | 2 × Move: 6″ + 2″ | MOV 6-2
 Kachel: eye | Entdecken | Discover | blau | ≤15 | bis 8″ | WIP 12
 Kachel: shoot | MULTI Rifle | BS Attack | rot | ≤17 | 0–16″ · 3 Würfel | BS 14 | -
@@ -56,7 +56,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Mariana Rocha.
+1. Nimm **1 Befehl** und aktiviere Mariana Seabra.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -74,7 +74,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Mariana Rocha ans Ziel.
+3. Stell Mariana Seabra ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
@@ -98,7 +98,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Mariana Rocha bleibt stehen.
+- Passt die Weite nicht: Mariana Seabra bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -127,7 +127,7 @@ Bis 6″ bewegen, und **niemand darf reagieren**.
 ## Ich bin dran | Schießen: MULTI Rifle | BS Attack | shoot | rot | ≤17 | 3 Würfel | Ich will mit MULTI Rifle schießen | BS:14 | KURZ | -
 
 ### Darf ich?
-- Mariana Rocha **sieht** das Ziel und ist nicht im Nahkampf.
+- Mariana Seabra **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
@@ -142,7 +142,7 @@ Bis 6″ bewegen, und **niemand darf reagieren**.
 ## Ich bin dran | Schießen: Pistol | BS Attack | shoot | rot | ≤17 | 2 Würfel | Ich will mit Pistol schießen | BS:14 | KURZ | waffe-pistole
 
 ### Darf ich?
-- Mariana Rocha **sieht** das Ziel und ist nicht im Nahkampf.
+- Mariana Seabra **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
@@ -158,7 +158,7 @@ Bis 6″ bewegen, und **niemand darf reagieren**.
 
 ### So geht's
 1. „Unterdrückungsfeuer“ mit **MULTI Rifle** ansagen. Kein Wurf.
-2. Marker neben Mariana Rocha legen.
+2. Marker neben Mariana Seabra legen.
 3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
 
 | Entfernung | Ziel offen | in Deckung |
@@ -169,7 +169,7 @@ Bis 6″ bewegen, und **niemand darf reagieren**.
 Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 
 ### Wann ist es vorbei?
-- Du gibst Mariana Rocha wieder einen Befehl oder reagierst anders.
+- Du gibst Mariana Seabra wieder einen Befehl oder reagierst anders.
 - Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤15 | kurz · WIP-Wurf | Da ist ein getarnter Marker | WIP:12 | KURZ | -
@@ -203,7 +203,7 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 | Lage | Was geht |
 |---|---|
-| Mariana Rocha **sieht** ihn | alles auf der Reaktionskarte |
+| Mariana Seabra **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 

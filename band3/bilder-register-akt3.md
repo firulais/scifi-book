@@ -1,6 +1,6 @@
 # Bilder-Register Band 3 „Two Lieutenants“ — Akt 3 (Abschnitte 113–168)
 
-56 Stimmungsbilder aus 14 2×2-Tafeln (je 4 Abschnitte), Infinity-Stil, Schiff La Vuelta, Nomads-Farben (Bakunin schwarz/weiß/rot, Corregidor orange/grau, Tunguska dunkel), kein Text/keine Logos angestrebt, nur Erwachsene im Bild. Referenzbilder aus `bilder/referenz/` mitgegeben, wo möglich (alle 16 genannten Slugs vorhanden: mario-quintana, elena-quintana, lucia-ferrer, bruno-salas, nadia-okafor, ilya-sorokin, carmen-ruiz, rafael-nulo, miriam-kade, tobias-rehn, pablo-reyes, ines-duarte, vera-antonova, anselm-vogt, celeste-arnaud, ruth-kaminski). Roh-Tafeln: `band3/bilder-roh-akt3/`. Einzelbilder: `bilder/abschnitte-band3/abschnitt-N.webp`, WebP, max. 1000 px (tatsächlich 788×788).
+56 Stimmungsbilder aus 14 2×2-Tafeln (je 4 Abschnitte), Infinity-Stil, Schiff La Vuelta, Nomads-Farben (Bakunin schwarz/weiß/rot, Corregidor orange/grau, Tunguska dunkel), kein Text/keine Logos angestrebt, nur Erwachsene im Bild. Referenzbilder aus `bilder/referenz/` mitgegeben, wo möglich (alle 16 genannten Slugs vorhanden: mario-quintana, elena-quintana, lucia-ferrer, bruno-salas, nadia-okafor, ilya-sorokin, carmen-ruiz, joaquin-nulo, miriam-kade, tobias-rehn, pablo-reyes, ines-duarte, vera-antonova, benedikt-vogt, celeste-arnaud, ruth-kaminski). Roh-Tafeln: `band3/bilder-roh-akt3/`. Einzelbilder: `bilder/abschnitte-band3/abschnitt-N.webp`, WebP, max. 1000 px (tatsächlich 788×788).
 
 Abweichungen ehrlich: Kinder (Noa, Tochter von Lucia/Bruno, Kinder in Evakuierung/Triage) wegen „nur Erwachsene“ nicht abgebildet — ersetzt durch Zeichnung, Bildschirmlicht, Decken/Erwachsene (Abschnitte 124, 125, 142, 154, 159, 161). Kholod in 149 nur als Stimme/Hologramm ohne Gesicht, in 168 als stehende Auditorenfigur. Mario Quintana tritt in Akt 3 nicht leiblich auf (nur Quartierbuch/Liste, 148/162), daher kein Mario-Motiv. Figurenähnlichkeit zu Referenzen ist modellbedingt annähernd, nicht garantiert; bei Gruppenbildern können Nebenfiguren generisch wirken. Kein Rate-Limit aufgetreten, keine Nachholung nötig. Sichtprüfung der Kontaktbögen: Szenenfolge stimmig; vereinzelt modellbedingte unleserliche Pseudo-Schrift/Schilder (u. a. 125, 126, 162) trotz Kein-Text-Vorgabe, keine lesbaren Logos. Identitätsdrift v. a. 150 (Mara mit Zöpfen) und 163 (Figur wirkt wie Lucia statt Mara).
 
@@ -37,7 +37,7 @@ Abweichungen ehrlich: Kinder (Noa, Tochter von Lucia/Bruno, Kinder in Evakuierun
 ## Abschnitt 118
 - Datei: `bilder/abschnitte-band3/abschnitt-118.webp`
 - Motiv: Nische hinter Wasserleitungen, fremder Knopf
-- Figuren: Rafael „Nulo“ Ibáñez, Vera Antonova
+- Figuren: Joaquín „Nulo“ Ibáñez, Vera Antonova
 - Abschnitt 118 — Blicke statt Worte.
 
 ## Abschnitt 119
@@ -109,7 +109,7 @@ Abweichungen ehrlich: Kinder (Noa, Tochter von Lucia/Bruno, Kinder in Evakuierun
 ## Abschnitt 130
 - Datei: `bilder/abschnitte-band3/abschnitt-130.webp`
 - Motiv: Datenspur, Tarnungsflimmern im Korridor
-- Figuren: Rafael „Nulo“ Ibáñez, Vera Antonova, Mara Voss
+- Figuren: Joaquín „Nulo“ Ibáñez, Vera Antonova, Mara Voss
 - Abschnitt 130 — Marios Code in den Wänden.
 
 ## Abschnitt 131
@@ -139,7 +139,7 @@ Abweichungen ehrlich: Kinder (Noa, Tochter von Lucia/Bruno, Kinder in Evakuierun
 ## Abschnitt 135
 - Datei: `bilder/abschnitte-band3/abschnitt-135.webp`
 - Motiv: Sabotageort, Lampe, Schnitt am Unterarm
-- Figuren: Vera Antonova, Rafael „Nulo“ Ibáñez
+- Figuren: Vera Antonova, Joaquín „Nulo“ Ibáñez
 - Abschnitt 135 — Verbranntes Kabel, kaltes Metall.
 
 ## Abschnitt 136
@@ -163,7 +163,7 @@ Abweichungen ehrlich: Kinder (Noa, Tochter von Lucia/Bruno, Kinder in Evakuierun
 ## Abschnitt 139
 - Datei: `bilder/abschnitte-band3/abschnitt-139.webp`
 - Motiv: Geständnis vor Schutz
-- Figuren: Rafael „Nulo“ Ibáñez, Vera Antonova
+- Figuren: Joaquín „Nulo“ Ibáñez, Vera Antonova
 - Abschnitt 139 — Mut heißt, sich nicht zu verstecken.
 
 ## Abschnitt 140
@@ -193,7 +193,7 @@ Abweichungen ehrlich: Kinder (Noa, Tochter von Lucia/Bruno, Kinder in Evakuierun
 ## Abschnitt 144
 - Datei: `bilder/abschnitte-band3/abschnitt-144.webp`
 - Motiv: Zugriff vorbereitet wie ein unserviertes Essen
-- Figuren: Carmen Ruiz, Rafael „Nulo“ Ibáñez, Vera Antonova, Lucia Ferrer
+- Figuren: Carmen Ruiz, Joaquín „Nulo“ Ibáñez, Vera Antonova, Lucia Ferrer
 - Abschnitt 144 — Alles bereit, nichts verschwendet.
 
 ## Abschnitt 145
@@ -247,7 +247,7 @@ Abweichungen ehrlich: Kinder (Noa, Tochter von Lucia/Bruno, Kinder in Evakuierun
 ## Abschnitt 153
 - Datei: `bilder/abschnitte-band3/abschnitt-153.webp`
 - Motiv: Papierbuch neben Hacker-Deck
-- Figuren: Denis Adeyemi, Rafael „Nulo“ Ibáñez
+- Figuren: Denis Adeyemi, Joaquín „Nulo“ Ibáñez
 - Abschnitt 153 — Zwei Jahrhunderte, dieselbe Rechnung.
 
 ## Abschnitt 154
@@ -277,7 +277,7 @@ Abweichungen ehrlich: Kinder (Noa, Tochter von Lucia/Bruno, Kinder in Evakuierun
 ## Abschnitt 158
 - Datei: `bilder/abschnitte-band3/abschnitt-158.webp`
 - Motiv: Hinter den Wasserleitungen, Hand und Knopf
-- Figuren: Rafael „Nulo“ Ibáñez, Vera Antonova
+- Figuren: Joaquín „Nulo“ Ibáñez, Vera Antonova
 - Abschnitt 158 — Nähe ist kein Schloss.
 
 ## Abschnitt 159

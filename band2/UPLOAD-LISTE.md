@@ -11,7 +11,7 @@ Repository firulais/scifi-book, Branch main. Lokal vorbereitet unter
 - missionsbuch-band2/MISSIONSBUCH-BAND2.md
 - missionsbuch-band2/svg/*.svg (7)
 - charakterbuch/svg/befehlskette-band2.svg
-- bilder/referenz/{akari-tanabe,daichi-mori,yuna-kisaragi,shohei-iwata,rin-hoshino,kenjiro-sato,reiko-amamiya,hana-fujiwara,vivian-cross,noah-bennett}.webp
+- bilder/referenz/{akari-shimada,daichi-mori,yuna-kisaragi,shohei-iwata,rin-hoshino,kenjiro-sato,reiko-amamiya,hana-fujiwara,vivian-cross,noah-bennett}.webp
 - bilder/stimmung/<slug>.webp, bilder/freizeit/<slug>-freizeit.webp (10+10)
 - bilder/titel/titel-paper-flag.webp, titel-paper-flag-missionen.webp
 - docs/roman2.html, docs/missionen2.html (aus pages-upload/docs/)

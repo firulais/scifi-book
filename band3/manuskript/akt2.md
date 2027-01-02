@@ -14,7 +14,7 @@ Auf dem Tisch lag die Liste: vierzehn Zeilen, zwei Lieutenants, 6,5 SWC, 293 von
 
 Yara Solano und Noa waren in der Nacht nachgekommen. Nach Elenas Anruf hatte Solana Reyes ihr Shuttle andocken lassen, leise, ohne Eintrag in irgendein Manifest: Yara mit einer Tasche, Noa, neun Jahre alt, schlafend an ihrer Schulter, die Decke fest in beiden Händen. „Sie bleiben, bis das Audit vorbei ist“, hatte Solana gesagt. „Wer Noas Akte verkaufen will, soll vorher an meiner Tür vorbei.“ Jetzt schlief Noa in der Kabine neben der Küche, und Yara saß schon wieder wach am Tisch, als hätte sie die Nacht nur ausgeliehen.
 
-Mara las die Liste, wie Mario sie gesetzt hatte, in Gruppen. Gruppe 1, Corregidor: Lucia Ferrer, Lieutenant; Bruno Salas; Nadia Okafor; Carmen Ruiz; Ilya Sorokin; Rafael „Nulo“ Ibáñez. Gruppe 2, Bakunin: Tobias Rehn, Lieutenant; Pablo Reyes; Inés Duarte; Miriam Kade; Anselm Vogt; Céleste Arnaud; Vera Antonova. Gruppe 3: Ruth Kaminski, allein. Vierzehn Menschen, drei Gruppen, zwei Befehle — und keiner von ihnen sah aus wie eine Zeile.
+Mara las die Liste, wie Mario sie gesetzt hatte, in Gruppen. Gruppe 1, Corregidor: Lucia Ferrer, Lieutenant; Bruno Salas; Nadia Okafor; Carmen Ruiz; Ilya Sorokin; Joaquín „Nulo“ Ibáñez. Gruppe 2, Bakunin: Tobias Rehn, Lieutenant; Pablo Reyes; Inés Duarte; Miriam Kade; Anselm Vogt; Céleste Arnaud; Vera Antonova. Gruppe 3: Ruth Kaminski, allein. Vierzehn Menschen, drei Gruppen, zwei Befehle — und keiner von ihnen sah aus wie eine Zeile.
 
 An der Tür stand Inés Duarte mit einer Einkaufstasche in der einen Hand und dem Gewehr in der anderen, in dieser Reihenfolge wichtig, und brachte ihrer Mutter, die zwei Decks tiefer schlief, das Frühstück hinunter, bevor sie selbst aß. Lucias Tochter Nina, elf, korrigierte ihre Mutter in drei Sprachen, weil Lucia „Audit“ falsch betont hatte, und Carmens Tochter Alba, zehn, malte der Rüstung ihrer Mutter Flügel auf ein Stück Verpackung. Kinder an Bord. Das war der Unterschied zwischen einer Liste und einem Schiff.
 
@@ -38,7 +38,7 @@ Elena stellte einen Becher vor Mara, ohne zu fragen, ob sie Kaffee wollte. Er wa
 **[2]** Mit Lucia in der Corregidor-Messe die vierzehn Namen laut lesen. [Beziehung: Lucia; Ruf an Bord] → 59
 **[3]** Tobias in die Bakunin-Kapelle folgen und seinen Abbruch-Befehl hören. [Beziehung: Tobias; Information: Glaube] → 60
 **[4]** Ruth Kaminski aufsuchen, die allein in Gruppe 3 steht. [Information: Mario; Beziehung: Ruth] → 61
-**[5]** Denis und Rafael „Nulo“ Ibáñez die Tunguska-Konten nebeneinanderlegen lassen. [Information: Schulden] → 62
+**[5]** Denis und Joaquín „Nulo“ Ibáñez die Tunguska-Konten nebeneinanderlegen lassen. [Information: Schulden] → 62
 
 ## 58
 
@@ -121,7 +121,7 @@ Ruth Kaminski stand in der Beobachtungsnische über der Andockschleuse, allein, 
 
 ## 62
 
-Denis hatte sein Papierbuch aufgeschlagen. Rafael „Nulo“ Ibáñez hatte drei Bildschirme offen und die Haltung eines Mannes, der lieber unsichtbar wäre und es aus Höflichkeit nicht war.
+Denis hatte sein Papierbuch aufgeschlagen. Joaquín „Nulo“ Ibáñez hatte drei Bildschirme offen und die Haltung eines Mannes, der lieber unsichtbar wäre und es aus Höflichkeit nicht war.
 
 **Spektr** waren Tunguskas stille Hacker und Aufklärer, Leute, die in Systeme gingen wie in fremde Wohnungen: ohne Lärm, ohne Spuren, mit dem Wissen, wo die Leichen in den Akten lagen. Nulo war einer von ihnen, und er sah alles und sagte nichts, was auf einem Schiff voller Redner eine Art von Religion war.
 
@@ -356,7 +356,7 @@ Denis schrieb in sein Buch: *Nulos Signatur. Kopiert? Er hat Angst, Vera zu verl
 
 ```wurf
 Frage: Liest Nulo die Konten, ohne seine kopierte Signatur zu berühren?
-Wer: Rafael
+Wer: Joaquín
 Zahl: 13
 Geschafft: Ihr erfahrt die Zugriffszeiten.
 Nicht geschafft: Ein Protokoll schlägt an.
@@ -471,7 +471,7 @@ Er schwieg lange genug, dass die Kerzen zu hören waren. Siebenunddreißig Kerze
 
 „Und dann?“
 
-„Dann kam die Sekunde, die gefehlt hatte. Sie kommt seitdem jeden Tag. Ich erfuhr ihre Namen aus der Akte, und ich habe sie nie wieder abgelegt: Pavel Orlov, der Mann mit der Waffe. Mila Orlova, seine Tochter, die Hand am Gürtel. Beide Namen, Mara. Nicht ‚der Feind‘ und nicht ‚das Kind‘. Pavel und Mila. Wer nur einen Namen behält, lügt sich die Geschichte zurecht.“
+„Dann kam die Sekunde, die gefehlt hatte. Sie kommt seitdem jeden Tag. Ich erfuhr ihre Namen aus der Akte, und ich habe sie nie wieder abgelegt: Fjodor Lenkov, der Mann mit der Waffe. Mila Lenkova, seine Tochter, die Hand am Gürtel. Beide Namen, Mara. Nicht ‚der Feind‘ und nicht ‚das Kind‘. Fjodor und Mila. Wer nur einen Namen behält, lügt sich die Geschichte zurecht.“
 
 Anselm sah auf seine Hände. „Mario wusste es. Er sagte: Anselm, du wartest. Das ist deine Gabe und deine Sünde. Ich brauche einen, dessen Nicht-Schuss eine Entscheidung ist und kein Fehler. Lucia braucht einen, der schießt, bevor andere sterben. Tobias braucht einen, der abbricht. Ich bin alle drei, wenn ich ehrlich bin, und keiner, wenn ich Angst habe. Falk, der andere Sin-Eater, trifft schneller. Mario nahm mich. Das ist entweder Vertrauen oder eine Strafe mit Dienstplan.“
 
@@ -479,7 +479,7 @@ Anselm sah auf seine Hände. „Mario wusste es. Er sagte: Anselm, du wartest. D
 
 „Er sagte: Es fehlt einer, der nicht schießt, nicht führt, nicht heilt. Einer, der nur da ist und die Betten macht. Ich dachte, er meinte einen Zeugen. Jetzt denke ich, er meinte sich. Ein Quartiermeister. Unbewaffnet. Sieben Punkte wert, wenn man Menschen in Punkte teilt. Lächerlich. Wahr.“
 
-Er legte die Hände wieder zusammen, langsam, als müsse er ihnen das Warten erst beibringen. „Wenn Kholod kommt, werde ich warten. Das ist mein Befehl an mich selbst. Wenn Lucia schießen sagt und Tobias Stopp sagt, warte ich dazwischen und entscheide als Mensch, nicht als Kabel. Pavel Orlov hatte eine Waffe. Mila Orlova hatte eine Hand am Gürtel. Beides war wahr. Ich will nie wieder nur das Erste sehen.“
+Er legte die Hände wieder zusammen, langsam, als müsse er ihnen das Warten erst beibringen. „Wenn Kholod kommt, werde ich warten. Das ist mein Befehl an mich selbst. Wenn Lucia schießen sagt und Tobias Stopp sagt, warte ich dazwischen und entscheide als Mensch, nicht als Kabel. Fjodor Lenkov hatte eine Waffe. Mila Lenkova hatte eine Hand am Gürtel. Beides war wahr. Ich will nie wieder nur das Erste sehen.“
 
 **[Weiter → 81]**
 
@@ -497,7 +497,7 @@ Vera Antonova war da, bevor Mara sie sah. Das war ihre Kunst und ihre Angst.
 
 „Was tat er dort?“
 
-„Er schrieb. In sein Buch. Dann riss er eine Seite heraus. Ich hörte Papier. Papier lügt langsamer, sagt Denis. Papier reißt auch lauter.“ Vera sah weg. „Rafael liebt mich. Ich weiß es. Er weiß, dass ich es weiß. Wir tun so, als wäre das ein Geheimnis, weil Geheimnisse sicherer sind als Nähe. Wenn Kholod seine Schuld löscht, wird er frei und ich werde gehen, weil Freiheit mich ängstigt. Das ist meine Akte, Mara. Schreib sie nicht auf.“
+„Er schrieb. In sein Buch. Dann riss er eine Seite heraus. Ich hörte Papier. Papier lügt langsamer, sagt Denis. Papier reißt auch lauter.“ Vera sah weg. „Joaquín liebt mich. Ich weiß es. Er weiß, dass ich es weiß. Wir tun so, als wäre das ein Geheimnis, weil Geheimnisse sicherer sind als Nähe. Wenn Kholod seine Schuld löscht, wird er frei und ich werde gehen, weil Freiheit mich ängstigt. Das ist meine Akte, Mara. Schreib sie nicht auf.“
 
 Mara schloss die Hand um den Knopf. „Eine herausgerissene Seite. Eine leere Linie. Ein Knopf in der Kapelle.“
 
@@ -636,7 +636,7 @@ Auf einem Bildschirm erschien eine Nachricht ohne Absender, kurz, in Marios Art,
 
 ```wurf
 Frage: Liest Nulo die Zugriffe, ohne eine neue Spur zu legen?
-Wer: Rafael
+Wer: Joaquín
 Zahl: 13
 Geschafft: Ihr wisst, dass nur die Ränder der Akten gelesen wurden.
 Nicht geschafft: Der Verkäufer weiß, dass ihr in den Protokollen wart.
@@ -723,7 +723,7 @@ Niemand sprach. Lucia las die Seite zweimal, Tobias einmal. Elena legte die Hand
 
 Ruth stand an der Tür. „Er wollte nie Trooper sein. Er wollte Betten machen. Sieben Punkte für einen Menschen, der Suppe bringt. Die Liste lügt nicht. Wir taten es, als wir ihn vermissten und ihn gleichzeitig als Verräter lasen.“
 
-Elena nahm die Seite und faltete sie, einmal, exakt, wie Tanabe eine Rede gefaltet hatte in einem anderen Leben. „Er kommt nach Hause, um sich zu erklären. Oder er bleibt weg und ich erkläre ihn. Beides wird wehtun.“
+Elena nahm die Seite und faltete sie, einmal, exakt, wie Shimada eine Rede gefaltet hatte in einem anderen Leben. „Er kommt nach Hause, um sich zu erklären. Oder er bleibt weg und ich erkläre ihn. Beides wird wehtun.“
 
 **[1]** Beatriz die Seite zeigen und ihre Antwort hören. [Beziehung: Tochter; Information: Mario] → 88
 **[2]** Denis' Papier gegen Nulos Daten stellen: Wer kannte die Seite? [Information: Leck] → 89
@@ -848,7 +848,7 @@ Mara wusste, dass jemand bereits geantwortet hatte. Einer verkaufte Sätze aus K
 Stille. Dann legte Nadia ihr Comlog auf den Tisch. Carmen folgte. Inés. Pablo, zitternd. Nulo zuletzt, als wäre sein Angebot schwerer als alle anderen.
 
 **[1]** Nadia ihr Angebot laut lesen lassen: die Mutter im Cube. [Beziehung: Nadia; Schuld] → 94
-**[2]** Rafael und Vera zusammen anhören, Schuld und Nähe. [Beziehung: Rafael, Vera; Information: Leck] → 95
+**[2]** Joaquín und Vera zusammen anhören, Schuld und Nähe. [Beziehung: Joaquín, Vera; Information: Leck] → 95
 **[3]** Pablo Reyes fragen, ob Ruhm ein Preis ist, den er zahlen will. [Beziehung: Pablo; Ruf] → 96
 **[4]** Bruno und Lucia ihre Angebote nebeneinanderlegen lassen. [Beziehung: Bruno, Lucia] → 97
 **[5]** Anselm Vogt seine Vergebung laut aussprechen lassen. [Beziehung: Anselm; Glaube] → 98
@@ -869,9 +869,9 @@ Sie lachte dann doch, kurz, gebrochen, und niemand lachte mit, aber alle blieben
 
 ## 95
 
-Rafael „Nulo“ Ibáñez las sein Angebot nicht laut. Vera las es für ihn, aus dem Schatten, mit einer Stimme, die näher war, als sie sein wollte.
+Joaquín „Nulo“ Ibáñez las sein Angebot nicht laut. Vera las es für ihn, aus dem Schatten, mit einer Stimme, die näher war, als sie sein wollte.
 
-„Löschung Ihrer Tunguska-Schuld. Neue Signatur. Freier Abgang. Im Gegenzug: Zugriffe, Protokolle, Name des Verkäufers an Bord.“ Vera legte einen Knopf neben das Comlog, klein, dunkel, Tunguska. „Er bietet dir Freiheit an, Rafael. Und mir bietet er —“ Sie brach ab.
+„Löschung Ihrer Tunguska-Schuld. Neue Signatur. Freier Abgang. Im Gegenzug: Zugriffe, Protokolle, Name des Verkäufers an Bord.“ Vera legte einen Knopf neben das Comlog, klein, dunkel, Tunguska. „Er bietet dir Freiheit an, Joaquín. Und mir bietet er —“ Sie brach ab.
 
 „Was?“, fragte Mara.
 
@@ -927,13 +927,13 @@ Bruno sah sie an, wie früher, und sie sah weg, wie jetzt, und dazwischen war ei
 
 Anselm Vogt las sein Angebot in der Kapelle, nicht in der Messe, weil Vergebung für ihn ein Ort war und kein Satz am Tisch. Miriam und Céleste waren da, Rivalinnen und Freundinnen, und Tobias stand an der Wand, Glaube ohne Kirche, und hörte zu.
 
-„Löschung der Akte über den Korridor-Schuss. Die Namen Pavel Orlov und Mila Orlova aus den Berichten entfernt. Ruhe. Im Gegenzug: Stellung, Korridor, Zeitpunkt des Zugriffs.“ Anselm legte das Comlog auf den Boden, als wäre es eine Waffe, die er ablegte. „Er bietet mir Vergessen an — beide Namen, den Mann mit der Waffe und seine Tochter mit der Hand am Gürtel. Mario bot mir Warten an. Warten ist ehrlicher. Vergessen ist eine Lüge mit Stempel.“
+„Löschung der Akte über den Korridor-Schuss. Die Namen Fjodor Lenkov und Mila Lenkova aus den Berichten entfernt. Ruhe. Im Gegenzug: Stellung, Korridor, Zeitpunkt des Zugriffs.“ Anselm legte das Comlog auf den Boden, als wäre es eine Waffe, die er ablegte. „Er bietet mir Vergessen an — beide Namen, den Mann mit der Waffe und seine Tochter mit der Hand am Gürtel. Mario bot mir Warten an. Warten ist ehrlicher. Vergessen ist eine Lüge mit Stempel.“
 
-Miriam sagte: „Vergebung ist nicht Löschung, Anselm. Vergebung ist, dass du beide Namen aussprichst — Pavel und Mila — und trotzdem isst, schläfst, lebst.“
+Miriam sagte: „Vergebung ist nicht Löschung, Anselm. Vergebung ist, dass du beide Namen aussprichst — Fjodor und Mila — und trotzdem isst, schläfst, lebst.“
 
 Céleste sagte: „Und dass du Nein sagst, wenn Kholod dir Ruhe verkauft. Ruhe ist kein Preis. Ruhe ist, was bleibt, wenn man nicht verkauft.“
 
-Anselm sprach beide Namen aus, leise, exakt, wie Mara Namen las: „Pavel Orlov. Mila Orlova.“ Dann weinte er nicht. Er atmete, als hätte er eine Stellung verlassen, die er Jahre gehalten hatte. Tobias legte ihm eine Hand auf die Schulter, ohne Gebet, nur Nähe.
+Anselm sprach beide Namen aus, leise, exakt, wie Mara Namen las: „Fjodor Lenkov. Mila Lenkova.“ Dann weinte er nicht. Er atmete, als hätte er eine Stellung verlassen, die er Jahre gehalten hatte. Tobias legte ihm eine Hand auf die Schulter, ohne Gebet, nur Nähe.
 
 „Mario strich sich“, sagte Anselm. „Er wollte uns nicht für seine Schuld opfern. Ich streiche mich nicht. Ich warte. Wenn Lucia zugreift und Tobias abbricht, warte ich dazwischen und schieße nicht, bis ein Mensch entscheidet, nicht eine Akte.“
 
@@ -1041,7 +1041,7 @@ Nulo löschte nichts. Das war neu. „Papier“, sagte er, „lügt langsamer. D
 
 ```wurf
 Frage: Rettet Nulo die Protokolle vor der Löschung?
-Wer: Rafael
+Wer: Joaquín
 Zahl: 13
 Geschafft: Alles bleibt lesbar.
 Nicht geschafft: Die älteste Zugriffszeit ist gelöscht.
@@ -1112,7 +1112,7 @@ Mara nickte und trug Teller, als wäre das ein Befehl, den sie gern befolgte. Ma
 
 ## 107
 
-Denis und Nulo verbanden Papier und Daten zu einer Liste der Sätze, die Kholod gewusst hatte, und die Liste las sich wie ein Verrat am Tisch: Noas Preis exakt, die Akte von Nadias toter Mutter, Albas Schule, Inés' Mutter Medizin, Ninas Weihnachten, Pavel und Mila Orlov. Alles Dinge, die nur gesagt worden waren, wo Menschen aßen, heilten oder trauerten.
+Denis und Nulo verbanden Papier und Daten zu einer Liste der Sätze, die Kholod gewusst hatte, und die Liste las sich wie ein Verrat am Tisch: Noas Preis exakt, die Akte von Nadias toter Mutter, Albas Schule, Inés' Mutter Medizin, Ninas Weihnachten, Fjodor und Mila Lenkov. Alles Dinge, die nur gesagt worden waren, wo Menschen aßen, heilten oder trauerten.
 
 „Alles, was wir laut gelesen haben, kann er nicht mehr heimlich benutzen“, sagte Denis. „Alles, was wir noch flüstern, kann er kaufen. Also flüstern wir nicht mehr. Wir sprechen am Tisch oder wir schweigen aus Liebe, nicht aus Angst.“
 

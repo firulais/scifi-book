@@ -30,7 +30,7 @@ Elena stellte einen Becher vor Mara, ohne zu fragen, ob sie Kaffee wollte. Er wa
 **[2]** Mit Lucia in der Corregidor-Messe die vierzehn Namen laut lesen. [Beziehung: Lucia; Ruf an Bord] → 59
 **[3]** Tobias in die Bakunin-Kapelle folgen und seinen Abbruch-Befehl hören. [Beziehung: Tobias; Information: Glaube] → 60
 **[4]** Ruth Kaminski aufsuchen, die allein in Gruppe 3 steht. [Information: Mario; Beziehung: Ruth] → 61
-**[5]** Denis und Rafael „Nulo“ Ibáñez die Tunguska-Konten nebeneinanderlegen lassen. [Mission: Mario finden, WIP-Wurf; Information: Schulden] → 62
+**[5]** Denis und Joaquín „Nulo“ Ibáñez die Tunguska-Konten nebeneinanderlegen lassen. [Mission: Mario finden, WIP-Wurf; Information: Schulden] → 62
 
 ## 58
 
@@ -112,7 +112,7 @@ Ruth Kaminski stand in der Beobachtungsnische über der Andockschleuse, allein, 
 
 ## 62
 
-Denis hatte sein Papierbuch aufgeschlagen. Rafael „Nulo“ Ibáñez hatte drei Bildschirme offen und die Haltung eines Mannes, der lieber unsichtbar wäre und es aus Höflichkeit nicht war.
+Denis hatte sein Papierbuch aufgeschlagen. Joaquín „Nulo“ Ibáñez hatte drei Bildschirme offen und die Haltung eines Mannes, der lieber unsichtbar wäre und es aus Höflichkeit nicht war.
 
 **Spektr** waren Tunguskas stille Hacker und Aufklärer, Leute, die in Systeme gingen wie in fremde Wohnungen: ohne Lärm, ohne Spuren, mit dem Wissen, wo die Leichen in den Akten lagen. Nulo war einer von ihnen, und er sah alles und sagte nichts, was auf einem Schiff voller Redner eine Art von Religion war.
 
@@ -800,7 +800,7 @@ Sie lachte dann doch, kurz, gebrochen, und niemand lachte mit, aber alle blieben
 
 ## 95
 
-Rafael „Nulo“ Ibáñez las sein Angebot nicht laut. Vera las es für ihn, aus dem Schatten, mit einer Stimme, die näher war, als sie sein wollte.
+Joaquín „Nulo“ Ibáñez las sein Angebot nicht laut. Vera las es für ihn, aus dem Schatten, mit einer Stimme, die näher war, als sie sein wollte.
 
 „Löschung Ihrer Tunguska-Schuld. Neue Signatur. Freier Abgang. Im Gegenzug: Zugriffe, Protokolle, Name des Verkäufers an Bord.“ Vera legte einen Knopf neben das Comlog, klein, dunkel, Tunguska. „Er bietet dir Freiheit an, Rafael. Und mir bietet er —“ Sie brach ab.
 

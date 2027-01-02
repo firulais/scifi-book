@@ -10,22 +10,22 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 4 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Rui Almeida | Porto Azul | `band4/bilder/titel-mara-orc.webp` | `bilder/abschnitte-band4-pano/abschnitt-004.webp` |
 | 5 | 1 | Mara Voss, Denis Adeyemi, Rui Almeida | Porto Azul | `bilder/stimmung/mara-voss.webp` | `bilder/abschnitte-band4-pano/abschnitt-005.webp` |
 | 6 | 1 | Mara Voss, Lina Park, Rui Almeida | Porto Azul | `bilder/referenz/mara-voss.webp` | `bilder/abschnitte-band4-pano/abschnitt-006.webp` |
-| 7 | 1 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/referenz/rui-almeida.webp` | `bilder/abschnitte-band4-pano/abschnitt-007.webp` |
-| 8 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Osei | Porto Azul | `bilder/freizeit/lina-park-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-008.webp` |
+| 7 | 1 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/referenz/rui-almeida.webp` | `bilder/abschnitte-band4-pano/abschnitt-007.webp` |
+| 8 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Boateng | Porto Azul | `bilder/freizeit/lina-park-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-008.webp` |
 | 9 | 1 | Mara Voss, Lina Park, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/freizeit/mara-voss-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-009.webp` |
 | 10 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Sela Armitage | Klinik | `bilder/freizeit/tomas-voss-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-010.webp` |
-| 11 | 1 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Osei | Porto Azul | `bilder/referenz/denis-adeyemi.webp` | `bilder/abschnitte-band4-pano/abschnitt-011.webp` |
+| 11 | 1 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Boateng | Porto Azul | `bilder/referenz/denis-adeyemi.webp` | `bilder/abschnitte-band4-pano/abschnitt-011.webp` |
 | 12 | 1 | Mara Voss, Lina Park, DAK-7, Milo Ferreira | Porto Azul | `band4/bilder/mara-zivilistin-june-cube.webp` | `bilder/abschnitte-band4-pano/abschnitt-012.webp` |
-| 13 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/rui-almeida-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-013.webp` |
+| 13 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/rui-almeida-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-013.webp` |
 | 14 | 1 | Mara Voss, Denis Adeyemi, Rui Almeida | Porto Azul | `bilder/freizeit/denis-adeyemi-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-014.webp` |
 | 15 | 1 | Mara Voss, Lina Park, Tomas Voss, June Park, Prisha Nair | Porto Azul | `bilder/stimmung/tomas-voss.webp` | `bilder/abschnitte-band4-pano/abschnitt-015.webp` |
 | 16 | 1 | Mara Voss, Sela Armitage | Porto Azul | `band4/bilder/sela-aleph.webp` | `bilder/abschnitte-band4-pano/abschnitt-016.webp` |
 | 17 | 1 | Mara Voss, Denis Adeyemi, Rui Almeida | Porto Azul | `band5/bilder/titel-mara-swiss-guard.webp` | `bilder/abschnitte-band4-pano/abschnitt-017.webp` |
 | 18 | 1 | Mara Voss, Selin Yilmaz, Prisha Nair, Rui Almeida | Klinik | `bilder/freizeit/selin-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-018.webp` |
 | 19 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/referenz/tomas-voss.webp` | `bilder/abschnitte-band4-pano/abschnitt-019.webp` |
-| 20 | 1 | Mara Voss, Tomas Voss, Selin Yilmaz | Klinik | `bilder/freizeit/tomas-ribeiro-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-020.webp` |
+| 20 | 1 | Mara Voss, Tomas Voss, Selin Yilmaz | Klinik | `bilder/freizeit/vasco-ribeiro-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-020.webp` |
 | 21 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Porto Azul | `band5/bilder/june-lina-cube.webp` | `bilder/abschnitte-band4-pano/abschnitt-021.webp` |
-| 22 | 1 | Mara Voss, Tomas Voss | Porto Azul | `bilder/referenz/tomas-ribeiro.webp` | `bilder/abschnitte-band4-pano/abschnitt-022.webp` |
+| 22 | 1 | Mara Voss, Tomas Voss | Porto Azul | `bilder/referenz/vasco-ribeiro.webp` | `bilder/abschnitte-band4-pano/abschnitt-022.webp` |
 | 23 | 1 | Mara Voss, Tomas Voss, Sela Armitage | Büro | `band5/bilder/sela-aleph.webp` | `bilder/abschnitte-band4-pano/abschnitt-023.webp` |
 | 24 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/referenz/selin.webp` | `bilder/abschnitte-band4-pano/abschnitt-024.webp` |
 | 25 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Porto Azul | `bilder/freizeit/june-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-025.webp` |
@@ -48,32 +48,32 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 42 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Sela Armitage, Rui Almeida, Aisha Adeyemi | Porto Azul | `bilder/freizeit/aisha-adeyemi-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-042.webp` |
 | 43 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/referenz/tomas-voss.webp` | `bilder/abschnitte-band4-pano/abschnitt-043.webp` |
 | 44 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Prisha Nair | Porto Azul | `bilder/stimmung/kliniknetz-leitung-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-044.webp` |
-| 45 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/stimmung/daniel-osei.webp` | `bilder/abschnitte-band4-pano/abschnitt-045.webp` |
-| 46 | 1 | Mara Voss, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/referenz/daniel-osei.webp` | `bilder/abschnitte-band4-pano/abschnitt-046.webp` |
+| 45 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/stimmung/daniel-osei.webp` | `bilder/abschnitte-band4-pano/abschnitt-045.webp` |
+| 46 | 1 | Mara Voss, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/referenz/daniel-osei.webp` | `bilder/abschnitte-band4-pano/abschnitt-046.webp` |
 | 47 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz | Porto Azul | `bilder/freizeit/kliniknetz-leitung-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-047.webp` |
 | 48 | 1 | Mara Voss, Lina Park, Selin Yilmaz | Klinik | `bilder/referenz/kliniknetz-leitung.webp` | `bilder/abschnitte-band4-pano/abschnitt-048.webp` |
-| 49 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/freizeit/daniel-osei-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-049.webp` |
+| 49 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/freizeit/daniel-osei-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-049.webp` |
 | 50 | 1 | Mara Voss, Lina Park, June Park | Klinik | `bilder/freizeit/lina-park-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-050.webp` |
 | 51 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/freizeit/aleph-audit-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-051.webp` |
-| 52 | 1 | Mara Voss, Lina Park, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair | Klinik | `bilder/stimmung-band45/band4-pano-akt3.webp` | `bilder/abschnitte-band4-pano/abschnitt-052.webp` |
+| 52 | 1 | Mara Voss, Lina Park, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair | Klinik | `bilder/stimmung-band45/band4-pano-akt3.webp` | `bilder/abschnitte-band4-pano/abschnitt-052.webp` |
 | 53 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, Rui Almeida | Klinik | `bilder/referenz/ana-almeida.webp` | `bilder/abschnitte-band4-pano/abschnitt-053.webp` |
-| 54 | 1 | Mara Voss, Lina Park, Selin Yilmaz | Büro | `bilder/stimmung/jorge-santos-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-054.webp` |
+| 54 | 1 | Mara Voss, Lina Park, Selin Yilmaz | Büro | `bilder/stimmung/baltasar-coelho-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-054.webp` |
 | 55 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/stimmung/der-wartende-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-055.webp` |
 | 56 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Sela Armitage | Porto Azul | `bilder/stimmung/o12-botschafterin-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-056.webp` |
 | 57 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/stimmung-band45/band4-pano-akt2.webp` | `bilder/abschnitte-band4-pano/abschnitt-057.webp` |
 | 58 | 2 | Denis Adeyemi, Selin Yilmaz, Aisha Adeyemi | Porto Azul | `bilder/stimmung-band45/band4-pano-akt2.webp` | `bilder/abschnitte-band4-pano/abschnitt-058.webp` |
 | 59 | 2 | Denis Adeyemi, Lina Park, Selin Yilmaz, June Park | Regen | `band5/bilder/june-lina-cube.webp` | `bilder/abschnitte-band4-pano/abschnitt-059.webp` |
-| 60 | 2 | Mara Voss, Tomas Voss, Selin Yilmaz | Dach | `bilder/stimmung/ines-rocha-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-060.webp` |
-| 61 | 2 | Mara Voss, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/stimmung/zellensprecher-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-061.webp` |
+| 60 | 2 | Mara Voss, Tomas Voss, Selin Yilmaz | Dach | `bilder/stimmung/vanda-rocha-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-060.webp` |
+| 61 | 2 | Mara Voss, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/stimmung/zellensprecher-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-061.webp` |
 | 62 | 2 | Mara Voss, Selin Yilmaz | Porto Azul | `bilder/stimmung/elias-saren-neu-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-062.webp` |
-| 63 | 2 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/stimmung/morat-verbindung-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-063.webp` |
+| 63 | 2 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/stimmung/morat-verbindung-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-063.webp` |
 | 64 | 2 | Mara Voss, Sela Armitage | Porto Azul | `bilder/stimmung/ariaden-verbindung-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-064.webp` |
 | 65 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, Sela Armitage | Klinik | `bilder/stimmung-band45/band4-pano-akt4.webp` | `bilder/abschnitte-band4-pano/abschnitt-065.webp` |
 | 66 | 2 | Mara Voss, Denis Adeyemi, Selin Yilmaz | Klinik | `bilder/stimmung/tohaa-verbuendete-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-066.webp` |
 | 67 | 2 | Mara Voss, Selin Yilmaz, Prisha Nair | Porto Azul | `bilder/stimmung/helena-braga-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-067.webp` |
-| 68 | 2 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Osei | Klinik | `bilder/stimmung/silk-haendler-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-068.webp` |
+| 68 | 2 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Boateng | Klinik | `bilder/stimmung/silk-haendler-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-068.webp` |
 | 69 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `band4/bilder/mara-zivilistin-june-cube.webp` | `bilder/abschnitte-band4-pano/abschnitt-069.webp` |
-| 70 | 2 | Lina Park, Tomas Voss, June Park | Klinik | `bilder/stimmung/lucia-prado-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-070.webp` |
+| 70 | 2 | Lina Park, Tomas Voss, June Park | Klinik | `bilder/stimmung/graciela-prado-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-070.webp` |
 | 71 | 2 | Mara Voss, Denis Adeyemi, Lina Park, June Park | Klinik | `bilder/stimmung/sofia-andrade-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-071.webp` |
 | 72 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Prisha Nair, DAK-7, Milo Ferreira | Regen | `bilder/referenz/denis-adeyemi.webp` | `bilder/abschnitte-band4-pano/abschnitt-072.webp` |
 | 73 | 2 | Mara Voss, Lina Park, June Park, Prisha Nair, DAK-7 | Klinik | `bilder/stimmung/shohei-iwata.webp` | `bilder/abschnitte-band4-pano/abschnitt-073.webp` |
@@ -91,7 +91,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 85 | 2 | Mara Voss, Lina Park, Tomas Voss, June Park | Klinik | `bilder/freizeit/o12-botschafterin-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-085.webp` |
 | 86 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Porto Azul | `bilder/freizeit/miriam-kade-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-086.webp` |
 | 87 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/stimmung/reiko-amamiya.webp` | `bilder/abschnitte-band4-pano/abschnitt-087.webp` |
-| 88 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/referenz/reiko-amamiya.webp` | `bilder/abschnitte-band4-pano/abschnitt-088.webp` |
+| 88 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/referenz/reiko-amamiya.webp` | `bilder/abschnitte-band4-pano/abschnitt-088.webp` |
 | 89 | 2 | Mara Voss, Denis Adeyemi, Sela Armitage | Porto Azul | `bilder/freizeit/ruth-kaminski-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-089.webp` |
 | 90 | 2 | Mara Voss, Lina Park, Tomas Voss, Selin Yilmaz, June Park | Klinik | `bilder/stimmung/bruno-salas.webp` | `bilder/abschnitte-band4-pano/abschnitt-090.webp` |
 | 91 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Porto Azul | `bilder/referenz/bruno-salas.webp` | `bilder/abschnitte-band4-pano/abschnitt-091.webp` |
@@ -102,7 +102,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 96 | 2 | Mara Voss, Denis Adeyemi, Aisha Adeyemi | Porto Azul | `bilder/stimmung/claire-vasseur.webp` | `bilder/abschnitte-band4-pano/abschnitt-096.webp` |
 | 97 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/referenz/claire-vasseur.webp` | `bilder/abschnitte-band4-pano/abschnitt-097.webp` |
 | 98 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage | Klinik | `bilder/freizeit/ariaden-verbindung-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-098.webp` |
-| 99 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/stimmung/vivian-cross.webp` | `bilder/abschnitte-band4-pano/abschnitt-099.webp` |
+| 99 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/stimmung/vivian-cross.webp` | `bilder/abschnitte-band4-pano/abschnitt-099.webp` |
 | 100 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Klinik | `bilder/referenz/vivian-cross.webp` | `bilder/abschnitte-band4-pano/abschnitt-100.webp` |
 | 101 | 2 | Mara Voss, Denis Adeyemi, Lina Park | Porto Azul | `band4/bilder/pano-team.webp` | `bilder/abschnitte-band4-pano/abschnitt-101.webp` |
 | 102 | 2 | Denis Adeyemi, Sela Armitage, Rui Almeida | Porto Azul | `bilder/referenz/rui-almeida.webp` | `bilder/abschnitte-band4-pano/abschnitt-102.webp` |
@@ -110,7 +110,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 104 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Porto Azul | `bilder/stimmung/jonas-feld.webp` | `bilder/abschnitte-band4-pano/abschnitt-104.webp` |
 | 105 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/referenz/jonas-feld.webp` | `bilder/abschnitte-band4-pano/abschnitt-105.webp` |
 | 106 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Rui Almeida | Porto Azul | `bilder/freizeit/rui-almeida-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-106.webp` |
-| 107 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Dach | `bilder/referenz/lucia-prado.webp` | `bilder/abschnitte-band4-pano/abschnitt-107.webp` |
+| 107 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Dach | `bilder/referenz/graciela-prado.webp` | `bilder/abschnitte-band4-pano/abschnitt-107.webp` |
 | 108 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Sela Armitage, Aisha Adeyemi | Porto Azul | `bilder/referenz/silk-haendler.webp` | `bilder/abschnitte-band4-pano/abschnitt-108.webp` |
 | 109 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Porto Azul | `bilder/freizeit/ei-stimme-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-109.webp` |
 | 110 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Dach | `bilder/freizeit/vera-antonova-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-110.webp` |
@@ -127,7 +127,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 121 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park | Dach | `bilder/stimmung/miriam-kade.webp` | `bilder/abschnitte-band4-pano/abschnitt-121.webp` |
 | 122 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park | Büro | `bilder/referenz/miriam-kade.webp` | `bilder/abschnitte-band4-pano/abschnitt-122.webp` |
 | 123 | 3 | Mara Voss, Denis Adeyemi, Lina Park, June Park, Aisha Adeyemi | Büro | `bilder/stimmung/vera-antonova.webp` | `bilder/abschnitte-band4-pano/abschnitt-123.webp` |
-| 124 | 3 | Mara Voss, Lina Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7 | Schiff | `bilder/referenz/vera-antonova.webp` | `bilder/abschnitte-band4-pano/abschnitt-124.webp` |
+| 124 | 3 | Mara Voss, Lina Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7 | Schiff | `bilder/referenz/vera-antonova.webp` | `bilder/abschnitte-band4-pano/abschnitt-124.webp` |
 | 125 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/referenz/emil-kovac.webp` | `bilder/abschnitte-band4-pano/abschnitt-125.webp` |
 | 126 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Dach | `bilder/referenz/paulo-serra.webp` | `bilder/abschnitte-band4-pano/abschnitt-126.webp` |
 | 127 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/stimmung/elena-quintana.webp` | `bilder/abschnitte-band4-pano/abschnitt-127.webp` |
@@ -140,26 +140,26 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 134 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/tobias-rehn-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-134.webp` |
 | 135 | 3 | Mara Voss, Denis Adeyemi, Lina Park, June Park | Büro | `bilder/freizeit/mei-lin-zhao-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-135.webp` |
 | 136 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park | Regen | `bilder/freizeit/shohei-iwata-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-136.webp` |
-| 137 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage | Büro | `bilder/freizeit/anselm-vogt-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-137.webp` |
-| 138 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park | Büro | `bilder/referenz/jorge-santos.webp` | `bilder/abschnitte-band4-pano/abschnitt-138.webp` |
+| 137 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage | Büro | `bilder/freizeit/benedikt-vogt-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-137.webp` |
+| 138 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park | Büro | `bilder/referenz/baltasar-coelho.webp` | `bilder/abschnitte-band4-pano/abschnitt-138.webp` |
 | 139 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park | Porto Azul | `bilder/freizeit/pablo-reyes-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-139.webp` |
 | 140 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park | Porto Azul | `bilder/freizeit/zellensprecher-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-140.webp` |
 | 141 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage, Milo Ferreira | Porto Azul | `bilder/freizeit/bruno-salas-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-141.webp` |
 | 142 | 3 | Mara Voss, Denis Adeyemi, Selin Yilmaz, June Park, Sela Armitage, Milo Ferreira | Porto Azul | `bilder/freizeit/samenwaechter-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-142.webp` |
-| 143 | 3 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/freizeit/celeste-arnaud-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-143.webp` |
+| 143 | 3 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/freizeit/celeste-arnaud-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-143.webp` |
 | 144 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Sela Armitage | Porto Azul | `bilder/stimmung/yuna-kisaragi.webp` | `bilder/abschnitte-band4-pano/abschnitt-144.webp` |
-| 145 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair, DAK-7 | Porto Azul | `bilder/referenz/yuna-kisaragi.webp` | `bilder/abschnitte-band4-pano/abschnitt-145.webp` |
+| 145 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7 | Porto Azul | `bilder/referenz/yuna-kisaragi.webp` | `bilder/abschnitte-band4-pano/abschnitt-145.webp` |
 | 146 | 3 | Mara Voss, Denis Adeyemi, Sela Armitage, Aisha Adeyemi | Büro | `bilder/stimmung/rin-hoshino.webp` | `bilder/abschnitte-band4-pano/abschnitt-146.webp` |
 | 147 | 3 | Mara Voss, Lina Park, June Park | Porto Azul | `bilder/referenz/rin-hoshino.webp` | `bilder/abschnitte-band4-pano/abschnitt-147.webp` |
 | 148 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage, Prisha Nair | Büro | `bilder/freizeit/paulo-serra-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-148.webp` |
 | 149 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Büro | `bilder/stimmung/noa-solano.webp` | `bilder/abschnitte-band4-pano/abschnitt-149.webp` |
-| 150 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz | Porto Azul | `bilder/stimmung/rafael-nulo.webp` | `bilder/abschnitte-band4-pano/abschnitt-150.webp` |
-| 151 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/referenz/rafael-nulo.webp` | `bilder/abschnitte-band4-pano/abschnitt-151.webp` |
+| 150 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz | Porto Azul | `bilder/stimmung/joaquin-nulo.webp` | `bilder/abschnitte-band4-pano/abschnitt-150.webp` |
+| 151 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/referenz/joaquin-nulo.webp` | `bilder/abschnitte-band4-pano/abschnitt-151.webp` |
 | 152 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Dach | `bilder/freizeit/marta-ilves-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-152.webp` |
 | 153 | 3 | Mara Voss, Lina Park, Tomas Voss | Porto Azul | `bilder/stimmung/nadia-okafor.webp` | `bilder/abschnitte-band4-pano/abschnitt-153.webp` |
 | 154 | 3 | Mara Voss, Denis Adeyemi, Aisha Adeyemi | Büro | `bilder/referenz/nadia-okafor.webp` | `bilder/abschnitte-band4-pano/abschnitt-154.webp` |
-| 155 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7 | Porto Azul | `bilder/stimmung/tobias-rehn.webp` | `bilder/abschnitte-band4-pano/abschnitt-155.webp` |
-| 156 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Kian Osei, Prisha Nair, DAK-7 | Klinik | `bilder/referenz/tobias-rehn.webp` | `bilder/abschnitte-band4-pano/abschnitt-156.webp` |
+| 155 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7 | Porto Azul | `bilder/stimmung/tobias-rehn.webp` | `bilder/abschnitte-band4-pano/abschnitt-155.webp` |
+| 156 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Kian Boateng, Prisha Nair, DAK-7 | Klinik | `bilder/referenz/tobias-rehn.webp` | `bilder/abschnitte-band4-pano/abschnitt-156.webp` |
 | 157 | 3 | Mara Voss, Denis Adeyemi, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/referenz/sofia-andrade.webp` | `bilder/abschnitte-band4-pano/abschnitt-157.webp` |
 | 158 | 3 | Mara Voss, Lina Park, Tomas Voss, June Park | Büro | `bilder/referenz/ariaden-verbindung.webp` | `bilder/abschnitte-band4-pano/abschnitt-158.webp` |
 | 159 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Aisha Adeyemi | Büro | `bilder/freizeit/helena-braga-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-159.webp` |
@@ -170,15 +170,15 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 164 | 3 | Mara Voss, Denis Adeyemi, Aisha Adeyemi | Büro | `bilder/freizeit/silk-haendler-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-164.webp` |
 | 165 | 3 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage | Büro | `bilder/freizeit/der-wartende-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-165.webp` |
 | 166 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Büro | `bilder/freizeit/ines-duarte-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-166.webp` |
-| 167 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/lucia-prado-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-167.webp` |
-| 168 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Büro | `bilder/stimmung/anselm-vogt.webp` | `bilder/abschnitte-band4-pano/abschnitt-168.webp` |
+| 167 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/graciela-prado-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-167.webp` |
+| 168 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Büro | `bilder/stimmung/benedikt-vogt.webp` | `bilder/abschnitte-band4-pano/abschnitt-168.webp` |
 | 169 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Porto Azul | `bilder/stimmung-band45/band4-pano-akt4.webp` | `bilder/abschnitte-band4-pano/abschnitt-169.webp` |
-| 170 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park | Porto Azul | `bilder/referenz/anselm-vogt.webp` | `bilder/abschnitte-band4-pano/abschnitt-170.webp` |
+| 170 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park | Porto Azul | `bilder/referenz/benedikt-vogt.webp` | `bilder/abschnitte-band4-pano/abschnitt-170.webp` |
 | 171 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss | Porto Azul | `bilder/freizeit/samir-haddad-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-171.webp` |
 | 172 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage, Aisha Adeyemi | Büro | `bilder/freizeit/ilya-sorokin-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-172.webp` |
 | 173 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Dach | `bilder/stimmung/petra-lind.webp` | `bilder/abschnitte-band4-pano/abschnitt-173.webp` |
 | 174 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz | Büro | `bilder/referenz/petra-lind.webp` | `bilder/abschnitte-band4-pano/abschnitt-174.webp` |
-| 175 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage | Dach | `bilder/freizeit/rafael-nulo-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-175.webp` |
+| 175 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage | Dach | `bilder/freizeit/joaquin-nulo-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-175.webp` |
 | 176 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss | Porto Azul | `bilder/freizeit/yuna-kisaragi-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-176.webp` |
 | 177 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss | Porto Azul | `bilder/freizeit/lucia-ferrer-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-177.webp` |
 | 178 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz | Büro | `bilder/referenz/ei-stimme.webp` | `bilder/abschnitte-band4-pano/abschnitt-178.webp` |
@@ -191,13 +191,13 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 185 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Porto Azul | `bilder/stimmung/ilya-sorokin.webp` | `bilder/abschnitte-band4-pano/abschnitt-185.webp` |
 | 186 | 4 | Mara Voss, Denis Adeyemi, June Park, Aisha Adeyemi | Porto Azul | `bilder/referenz/ilya-sorokin.webp` | `bilder/abschnitte-band4-pano/abschnitt-186.webp` |
 | 187 | 4 | Mara Voss, Denis Adeyemi, Selin Yilmaz, June Park | Porto Azul | `bilder/freizeit/rin-hoshino-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-187.webp` |
-| 188 | 4 | Mara Voss, Denis Adeyemi, Kian Osei, Prisha Nair, DAK-7 | Klinik | `bilder/referenz/ines-rocha.webp` | `bilder/abschnitte-band4-pano/abschnitt-188.webp` |
+| 188 | 4 | Mara Voss, Denis Adeyemi, Kian Boateng, Prisha Nair, DAK-7 | Klinik | `bilder/referenz/vanda-rocha.webp` | `bilder/abschnitte-band4-pano/abschnitt-188.webp` |
 | 189 | 4 | Mara Voss, Denis Adeyemi, Sela Armitage | Porto Azul | `bilder/referenz/yara.webp` | `bilder/abschnitte-band4-pano/abschnitt-189.webp` |
 | 190 | 4 | Mara Voss, Selin Yilmaz, Prisha Nair | Porto Azul | `bilder/stimmung/ibarra.webp` | `bilder/abschnitte-band4-pano/abschnitt-190.webp` |
 | 191 | 4 | Mara Voss, Denis Adeyemi | Porto Azul | `bilder/referenz/ibarra.webp` | `bilder/abschnitte-band4-pano/abschnitt-191.webp` |
 | 192 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/carla-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-192.webp` |
-| 193 | 4 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair, DAK-7 | Klinik | `bilder/referenz/mei-lin-zhao.webp` | `bilder/abschnitte-band4-pano/abschnitt-193.webp` |
-| 194 | 4 | Mara Voss, Denis Adeyemi, Sela Armitage | Porto Azul | `bilder/freizeit/jorge-santos-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-194.webp` |
+| 193 | 4 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7 | Klinik | `bilder/referenz/mei-lin-zhao.webp` | `bilder/abschnitte-band4-pano/abschnitt-193.webp` |
+| 194 | 4 | Mara Voss, Denis Adeyemi, Sela Armitage | Porto Azul | `bilder/freizeit/baltasar-coelho-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-194.webp` |
 | 195 | 4 | Mara Voss, Selin Yilmaz, Prisha Nair | Porto Azul | `bilder/stimmung/ines-duarte.webp` | `bilder/abschnitte-band4-pano/abschnitt-195.webp` |
 | 196 | 4 | Mara Voss, Denis Adeyemi | Porto Azul | `bilder/referenz/der-wartende.webp` | `bilder/abschnitte-band4-pano/abschnitt-196.webp` |
 | 197 | 4 | Mara Voss, Denis Adeyemi, Sela Armitage, Prisha Nair | Porto Azul | `bilder/referenz/ines-duarte.webp` | `bilder/abschnitte-band4-pano/abschnitt-197.webp` |
@@ -207,7 +207,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 201 | 4 | Mara Voss, Denis Adeyemi, Sela Armitage | Porto Azul | `bilder/stimmung/samenwaechter.webp` | `bilder/abschnitte-band4-pano/abschnitt-201.webp` |
 | 202 | 4 | Mara Voss, June Park, Milo Ferreira | Porto Azul | `bilder/referenz/samenwaechter.webp` | `bilder/abschnitte-band4-pano/abschnitt-202.webp` |
 | 203 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz | Büro | `bilder/freizeit/noah-bennett-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-203.webp` |
-| 204 | 4 | Mara Voss, Lina Park, June Park | Büro | `bilder/freizeit/ines-rocha-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-204.webp` |
+| 204 | 4 | Mara Voss, Lina Park, June Park | Büro | `bilder/freizeit/vanda-rocha-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-204.webp` |
 | 205 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/yara-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-205.webp` |
 | 206 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, June Park | Porto Azul | `bilder/referenz/elias-saren-neu.webp` | `bilder/abschnitte-band4-pano/abschnitt-206.webp` |
 | 207 | 4 | Mara Voss, Denis Adeyemi, Lina Park, June Park | Büro | `band4/bilder/mara-zivilistin-june-cube.webp` | `bilder/abschnitte-band4-pano/abschnitt-207.webp` |
@@ -218,8 +218,8 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 212 | 4 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/referenz/selin.webp` | `bilder/abschnitte-band4-pano/abschnitt-212.webp` |
 | 213 | 4 | Mara Voss, Denis Adeyemi | Porto Azul | `band4/bilder/titel-mara-orc.webp` | `bilder/abschnitte-band4-pano/abschnitt-213.webp` |
 | 214 | 4 | Mara Voss, June Park | Büro | `bilder/freizeit/june-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-214.webp` |
-| 215 | 4 | Mara Voss, Lina Park, Tomas Voss | Porto Azul | `bilder/freizeit/tomas-ribeiro-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-215.webp` |
-| 216 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage | Porto Azul | `bilder/referenz/tomas-ribeiro.webp` | `bilder/abschnitte-band4-pano/abschnitt-216.webp` |
+| 215 | 4 | Mara Voss, Lina Park, Tomas Voss | Porto Azul | `bilder/freizeit/vasco-ribeiro-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-215.webp` |
+| 216 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage | Porto Azul | `bilder/referenz/vasco-ribeiro.webp` | `bilder/abschnitte-band4-pano/abschnitt-216.webp` |
 | 217 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/referenz/june.webp` | `bilder/abschnitte-band4-pano/abschnitt-217.webp` |
 | 218 | 4 | Mara Voss, Denis Adeyemi | Büro | `bilder/stimmung/ei-stimme-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-218.webp` |
 | 219 | 4 | Mara Voss, Denis Adeyemi, Lina Park, June Park | Porto Azul | `bilder/referenz/lina-park.webp` | `bilder/abschnitte-band4-pano/abschnitt-219.webp` |
@@ -228,26 +228,26 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 222 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/lina-park-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-222.webp` |
 | 223 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/mara-voss-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-223.webp` |
 | 224 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/tomas-voss-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-224.webp` |
-| 225 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/carmen-ruiz-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-225.webp` |
+| 225 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/carmen-ruiz-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-225.webp` |
 | 226 | 5 | Mara Voss, Denis Adeyemi | Klinik | `bilder/stimmung/kliniknetz-leitung-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-226.webp` |
-| 227 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/stimmung/aleph-audit-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-227.webp` |
+| 227 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/stimmung/aleph-audit-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-227.webp` |
 | 228 | 5 | Mara Voss, Lina Park, June Park | Porto Azul | `bilder/referenz/aleph-audit.webp` | `bilder/abschnitte-band4-pano/abschnitt-228.webp` |
 | 229 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Klinik | `bilder/stimmung/tomas-voss.webp` | `bilder/abschnitte-band4-pano/abschnitt-229.webp` |
 | 230 | 5 | Mara Voss, Denis Adeyemi, Lina Park | Klinik | `bilder/freizeit/kliniknetz-leitung-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-230.webp` |
-| 231 | 5 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair, DAK-7 | Porto Azul | `bilder/stimmung/daniel-osei.webp` | `bilder/abschnitte-band4-pano/abschnitt-231.webp` |
+| 231 | 5 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7 | Porto Azul | `bilder/stimmung/daniel-osei.webp` | `bilder/abschnitte-band4-pano/abschnitt-231.webp` |
 | 232 | 5 | Mara Voss, Selin Yilmaz, Prisha Nair | Klinik | `bilder/referenz/kliniknetz-leitung.webp` | `bilder/abschnitte-band4-pano/abschnitt-232.webp` |
-| 233 | 5 | Mara Voss, Denis Adeyemi | Klinik | `bilder/stimmung/jorge-santos-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-233.webp` |
-| 234 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Osei, Prisha Nair, DAK-7 | Porto Azul | `bilder/referenz/daniel-osei.webp` | `bilder/abschnitte-band4-pano/abschnitt-234.webp` |
-| 235 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/freizeit/daniel-osei-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-235.webp` |
-| 236 | 5 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Dach | `bilder/freizeit/aleph-audit-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-236.webp` |
-| 237 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Osei, DAK-7, Rui Almeida | Porto Azul | `bilder/stimmung/carmen-ruiz.webp` | `bilder/abschnitte-band4-pano/abschnitt-237.webp` |
+| 233 | 5 | Mara Voss, Denis Adeyemi | Klinik | `bilder/stimmung/baltasar-coelho-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-233.webp` |
+| 234 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7 | Porto Azul | `bilder/referenz/daniel-osei.webp` | `bilder/abschnitte-band4-pano/abschnitt-234.webp` |
+| 235 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/freizeit/daniel-osei-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-235.webp` |
+| 236 | 5 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Dach | `bilder/freizeit/aleph-audit-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-236.webp` |
+| 237 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Boateng, DAK-7, Rui Almeida | Porto Azul | `bilder/stimmung/carmen-ruiz.webp` | `bilder/abschnitte-band4-pano/abschnitt-237.webp` |
 | 238 | 5 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Rui Almeida | Porto Azul | `bilder/referenz/carmen-ruiz.webp` | `bilder/abschnitte-band4-pano/abschnitt-238.webp` |
 | 239 | 5 | Mara Voss, Lina Park, Tomas Voss, Selin Yilmaz, Prisha Nair, Rui Almeida | Klinik | `bilder/referenz/tomas-voss.webp` | `bilder/abschnitte-band4-pano/abschnitt-239.webp` |
 | 240 | 5 | Mara Voss, Sela Armitage, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/referenz/ana-almeida.webp` | `bilder/abschnitte-band4-pano/abschnitt-240.webp` |
 | 241 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Sela Armitage, Rui Almeida | Porto Azul | `bilder/freizeit/ana-almeida-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-241.webp` |
 | 242 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Rui Almeida | Porto Azul | `bilder/stimmung/der-wartende-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-242.webp` |
 | 243 | 5 | Mara Voss, Rui Almeida | Porto Azul | `bilder/stimmung/o12-botschafterin-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-243.webp` |
-| 244 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, DAK-7, Rui Almeida | Klinik | `bilder/stimmung/ines-rocha-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-244.webp` |
+| 244 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, DAK-7, Rui Almeida | Klinik | `bilder/stimmung/vanda-rocha-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-244.webp` |
 | 245 | 5 | Mara Voss, Denis Adeyemi, Prisha Nair, Rui Almeida | Klinik | `bilder/stimmung/zellensprecher-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-245.webp` |
 | 246 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, DAK-7, Rui Almeida | Porto Azul | `bilder/stimmung/elias-saren-neu-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-246.webp` |
 | 247 | 5 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Rui Almeida | Porto Azul | `bilder/stimmung/morat-verbindung-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-247.webp` |
@@ -255,7 +255,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 249 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage, Rui Almeida | Porto Azul | `bilder/stimmung/tohaa-verbuendete-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-249.webp` |
 | 250 | 5 | Mara Voss, Lina Park, June Park, Rui Almeida | Porto Azul | `bilder/stimmung/helena-braga-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-250.webp` |
 | 251 | 5 | Mara Voss, Denis Adeyemi, Lina Park | Porto Azul | `bilder/stimmung/silk-haendler-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-251.webp` |
-| 252 | 5 | Mara Voss, Selin Yilmaz, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/stimmung/lucia-prado-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-252.webp` |
+| 252 | 5 | Mara Voss, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/stimmung/graciela-prado-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-252.webp` |
 | 253 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, June Park, Rui Almeida | Klinik | `bilder/stimmung/sofia-andrade-stimmung.webp` | `bilder/abschnitte-band4-pano/abschnitt-253.webp` |
 | 254 | 5 | Mara Voss, Denis Adeyemi | Porto Azul | `bilder/referenz/denis-adeyemi.webp` | `bilder/abschnitte-band4-pano/abschnitt-254.webp` |
 | 255 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/denis-adeyemi-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-255.webp` |
@@ -265,7 +265,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 259 | 5 | Mara Voss, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Rui Almeida | Porto Azul | `bilder/referenz/rui-almeida.webp` | `bilder/abschnitte-band4-pano/abschnitt-259.webp` |
 | 260 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage | Porto Azul | `band4/bilder/sela-aleph.webp` | `bilder/abschnitte-band4-pano/abschnitt-260.webp` |
 | 261 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Prisha Nair, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/rui-almeida-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-261.webp` |
-| 262 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira | Büro | `band5/bilder/sela-aleph.webp` | `bilder/abschnitte-band4-pano/abschnitt-262.webp` |
+| 262 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Büro | `band5/bilder/sela-aleph.webp` | `bilder/abschnitte-band4-pano/abschnitt-262.webp` |
 | 263 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/emil-kovac-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-263.webp` |
 | 264 | 5 | Mara Voss, Sela Armitage | Porto Azul | `bilder/referenz/zellensprecher.webp` | `bilder/abschnitte-band4-pano/abschnitt-264.webp` |
 | 265 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Milo Ferreira, Rui Almeida | Büro | `bilder/stimmung/lucia-ferrer.webp` | `bilder/abschnitte-band4-pano/abschnitt-265.webp` |
@@ -280,7 +280,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 274 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Rui Almeida | Büro | `bilder/stimmung/ruth-kaminski.webp` | `bilder/abschnitte-band4-pano/abschnitt-274.webp` |
 | 275 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Rui Almeida | Porto Azul | `bilder/referenz/ruth-kaminski.webp` | `bilder/abschnitte-band4-pano/abschnitt-275.webp` |
 | 276 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Rui Almeida | Porto Azul | `bilder/freizeit/reiko-amamiya-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-276.webp` |
-| 277 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage, Kian Osei, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/elias-saren-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-277.webp` |
+| 277 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/elias-saren-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-277.webp` |
 | 278 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage | Porto Azul | `bilder/stimmung/claire-vasseur.webp` | `bilder/abschnitte-band4-pano/abschnitt-278.webp` |
 | 279 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage | Porto Azul | `bilder/referenz/claire-vasseur.webp` | `bilder/abschnitte-band4-pano/abschnitt-279.webp` |
 | 280 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/ariaden-verbindung-freizeit.webp` | `bilder/abschnitte-band4-pano/abschnitt-280.webp` |
@@ -341,24 +341,24 @@ Quelle je Bild: `abschnitt-NNN.webp` exakt 1600×760; Web: `web/band4-pano-absch
 - Prüfung: Ort ja, Personen/Geschlecht/Alter ja, Kleidung ja, Handlung ja, Köpfe ganz (Ruis Gesicht halb von Jacke bedeckt, wie im Text), kein Text/Logo.
 - Restfehler: Rui wirkt älter/graubärtig; Kranhaken ohne schwingende Kette, dafür Traverse.
 
-## §6 — Dona Inês und der Orangenkorb
+## §6 — Dona Filipa und der Orangenkorb
 - Ort/Tageszeit: Kai Porto Azul an der Evakuierungslinie, sonniger Vormittag, Fähre/Container/gelber Kran/Sandsäcke, Rauch fern.
-- Wer/Kleidung: Dona Inês (alte Frau, grauer Dutt, buntes Kleid) sitzt aufrecht hinter Sandsäcken, Orangenkorb auf dem Schoß; Lina (19, leichte blau-weiße Rüstung) stützt sie; Mara (leichte Rüstung, Zopf) winkt die Linie zur Fähre; zwei erwachsene Hafenarbeiter tragen einen zweiten Orangenkorb.
+- Wer/Kleidung: Dona Filipa (alte Frau, grauer Dutt, buntes Kleid) sitzt aufrecht hinter Sandsäcken, Orangenkorb auf dem Schoß; Lina (19, leichte blau-weiße Rüstung) stützt sie; Mara (leichte Rüstung, Zopf) winkt die Linie zur Fähre; zwei erwachsene Hafenarbeiter tragen einen zweiten Orangenkorb.
 - Tut: Linie ordnet sich; Korb bleibt unversehrt; Mara dirigiert Richtung Fähre.
 - Muss sichtbar: Orangenkorb auf dem Schoß, Stützen am Arm, Fähre, Sandsäcke, wartende Zivilisten.
 - Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Ein einziger Handlungsmoment, keine Pose, warme Farben: sonniger Vormittag am Kai von Porto Azul, blaues Meer, weiße Fähre, bunte Container, gelber Kran, Sandsäcke, Evakuierungslinie mit Zivilisten, leichter Rauch fern im Hintergrund, goldenes Licht. Mitte: eine stolze alte Frau mit grauem Dutt und buntem Kleid sitzt aufrecht wie eine Königin hinter Sandsäcken, einen großen Korb voller leuchtender Orangen unversehrt auf dem Schoß, zufrieden lächelnd. Lina, 19-jährige erwachsene Frau aus dem ersten Referenzbild (Identität/Gesicht übernehmen), in geschlossener leichter blau-weißer PanO-Fusilier-Rüstung mit Hose, stützt sie gerade am Arm beim Hinsetzen; zwei erwachsene Hafenarbeiter tragen behutsam einen zweiten Orangenkorb wie eine Reliquie. Daneben Mara, erwachsene Frau aus dem zweiten Referenzbild (nur Gesicht/Identität, NICHT Zivilkleidung), leichte blau-weiße Fusilier-Rüstung, dunkler Zopf, winkt die Linie weiter und schaut zur Fähre. Ganze Köpfe sichtbar, alle Erwachsene, keine Logos, kein lesbarer Text, keine Schriftzeichen.“
 - Edit-Prompt wörtlich (nur ein Punkt, Kind im Hintergrund entfernt): „Bearbeite das erste Bild, ändere nur einen Punkt: Entferne das kleine Kind links im Hintergrund bei den wartenden Zivilisten, dort stehen nur erwachsene Menschen. Alles andere unverändert lassen: alte Frau mit Orangenkorb, Lina stützt sie, Mara winkt zur Fähre, Hafenarbeiter mit Korb, sonniger Hafen, Farben und Stil. Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Keine Logos, kein lesbarer Text.“
-- Referenzen: `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/referenzen-band45/mara-zivil.webp` (nur Gesicht); Dona Inês/Hafenarbeiter im Prompt beschrieben.
+- Referenzen: `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/referenzen-band45/mara-zivil.webp` (nur Gesicht); Dona Filipa/Hafenarbeiter im Prompt beschrieben.
 - Prüfung: Ort ja, Personen ja (nach Edit nur Erwachsene), Kleidung ja, Handlung ja, Köpfe ganz, kein lesbarer Text.
 - Restfehler: kleines blattartiges Emblem auf Lina/Mara-Brust; zweiter Korb wird von Mann+Frau getragen statt zwei Hafenarbeitern; Stimmung friedlicher als im Beschuss.
 
 ## §8 — Sela flankiert, Kian verschwindet, Linie funktioniert
 - Ort/Tageszeit: Kai Porto Azul, sonniger Vormittag, Container/gelber Kran/Fähre/Sandsäcke, Rauch/Feuer fern rechts.
-- Wer/Kleidung: Mara (erwachsene Frau, leichte Fusilier-Rüstung, Zopf) und Sela (erwachsene Frau, geschlossener hellgrau-türkiser ALEPH-Einsatzanzug, keine PanO-Uniform) gehen nebeneinander und zeigen zum Kranhaus; Kian Osei (erwachsener Mann, dunkle Tarnrüstung) verschwindet zwischen Containern; Hintergrund Lina (19, leichte Rüstung) zieht alte Frau mit Orangenkorb hinter Sandsäcke, Denis (erwachsener Mann, blau-weiße Kleidung/Rüstung) markiert Ziele am Holo-Terminal.
+- Wer/Kleidung: Mara (erwachsene Frau, leichte Fusilier-Rüstung, Zopf) und Sela (erwachsene Frau, geschlossener hellgrau-türkiser ALEPH-Einsatzanzug, keine PanO-Uniform) gehen nebeneinander und zeigen zum Kranhaus; Kian Boateng (erwachsener Mann, dunkle Tarnrüstung) verschwindet zwischen Containern; Hintergrund Lina (19, leichte Rüstung) zieht alte Frau mit Orangenkorb hinter Sandsäcke, Denis (erwachsener Mann, blau-weiße Kleidung/Rüstung) markiert Ziele am Holo-Terminal.
 - Tut: Mara befiehlt laufend, Sela nennt Richtung, Kian tarnt sich weg, Lina/Denis arbeiten an der Linie.
 - Muss sichtbar: Mara+Sela in Bewegung mit Zeigegesten, Kian im Container-Schatten, Orangenkorb, Terminal.
 - Prompt wörtlich (zweite Erzeugung; erste verworfen: Sela im Fantasie-Kleid, Denis zivil): „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Ein einziger Handlungsmoment, keine Pose, warme Farben: sonniger Vormittag am Kai von Porto Azul, blaues Meer, bunte Container, gelber Kran, Sandsäcke, Fähre, Rauch im goldenen Licht. Alle tragen praktische geschlossene Einsatzkleidung, keine Kleider, keine Röcke, keine Zivilkleidung. Vordergrund in Bewegung: Mara, erwachsene Frau aus dem ersten Referenzbild (nur Gesicht/Identität), leichte blau-weiße PanO-Fusilier-Rüstung mit Hose, dunkler Zopf, gibt laufend einen Befehl und zeigt nach links zum Kranhaus; neben ihr geht Sela, erwachsene Frau aus dem zweiten Referenzbild (Identität übernehmen), in geschlossenem hellgrau-türkisem ALEPH-Einsatzanzug mit Hose und kurzem Mantel, ruhig ohne Deckung, deutet präzise in dieselbe Richtung. Im Schatten zwischen Containern verschwindet Kian, erwachsener Mann aus dem dritten Referenzbild (Identität übernehmen), in dunkler Tarnrüstung. Hintergrund: Lina, 19-jährige erwachsene Frau aus dem vierten Referenzbild, in leichter blau-weißer Rüstung mit Hose zieht eine alte Frau mit Orangenkorb hinter Sandsäcke; Denis, erwachsener Mann aus dem fünften Referenzbild, in blau-weißer Fusilier-Rüstung markiert Ziele an einem leuchtenden Terminal. Ganze Köpfe sichtbar, alle Erwachsene, keine Logos, kein lesbarer Text, keine Schriftzeichen.“
-- Referenzen: `bilder/referenzen-band45/mara-zivil.webp` (nur Gesicht), `bilder/referenzen-band45/sela-sss.webp`, `html/assets/img/figur-172-1.webp` (Kian Osei, Charakterbuch Nr. 172, Mann), `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/referenzen-band45/denis.webp`.
+- Referenzen: `bilder/referenzen-band45/mara-zivil.webp` (nur Gesicht), `bilder/referenzen-band45/sela-sss.webp`, `html/assets/img/figur-172-1.webp` (Kian Boateng, Charakterbuch Nr. 172, Mann), `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`, `bilder/referenzen-band45/denis.webp`.
 - Prüfung: Ort ja, Personen/Geschlecht/Alter ja, Kleidung ja, Handlung ja, Köpfe ganz, kein lesbarer Text.
 - Restfehler: Maras Rüstung heller/weniger blau als Maßstab; Denis' Oberteil jackenartig; blau-weiße Fahne rechts oben (kein lesbares Logo); Kians Tarnung pixelig aufgelöst; Selas Mantel lang.
 
@@ -373,7 +373,7 @@ Hinweis Miguel Santos: Im Text §12/§14/§15 sechzehnjähriger Junge in zu gro�
 ## §9 — abschnitt-009.webp
 
 - Ort/Tageszeit: Kai Porto Azul, sonniger Tag, Rauch/Funken, Container, Kran, Fähre.
-- Wer/Kleidung: Prisha Nair (medizinische Einsatzkleidung Weiß-Türkis), Beatriz Costa (Zivilkleidung), DAK-7 (schlanke weiße Remote), Milo Ferreira (Anzug unter Einsatzweste), Lina Park (leichte weiß-blaue Rüstung).
+- Wer/Kleidung: Prisha Nair (medizinische Einsatzkleidung Weiß-Türkis), Matilde Neves (Zivilkleidung), DAK-7 (schlanke weiße Remote), Milo Ferreira (Anzug unter Einsatzweste), Lina Park (leichte weiß-blaue Rüstung).
 - Tut: Prisha verbindet Beatriz' Bein; DAK-7 nimmt als Schild Funken an der Schulter; Milo verteilt Wasser; Lina schaut überrascht zur Maschine.
 - Muss sichtbar: Beinverband, DAK-7 als Schild mit Funkenschlag, Wasserflaschen, Fähre.
 - Referenzen: `html/assets/img/figur-173-1.webp` (Prisha), `referenzen-band45/dak-7.webp`, `referenzen-band45/lina-lebend-vor-akt3.webp`. Milo/Beatriz beschrieben.
@@ -396,7 +396,7 @@ Hinweis Miguel Santos: Im Text §12/§14/§15 sechzehnjähriger Junge in zu gro�
 ## §11 — abschnitt-011.webp
 
 - Ort/Tageszeit: Kai Porto Azul mit Silo und Kranbahn, sonniger Tag, Rauch.
-- Wer/Kleidung: Kian Osei (dunkle Tarnkleidung), Mara Voss (leichte Rüstung, Mantel, Zopf), Sela Armitage (weiß-türkiser Mantel), Denis (leichte Rüstung, Papierbuch).
+- Wer/Kleidung: Kian Boateng (dunkle Tarnkleidung), Mara Voss (leichte Rüstung, Mantel, Zopf), Sela Armitage (weiß-türkiser Mantel), Denis (leichte Rüstung, Papierbuch).
 - Tut: Kian klettert die Kranbahn zum Silo hinauf; Fähre mit rauchendem Heck legt ab; Mara/Sela schauen hinauf; Denis schreibt Namen ins Buch.
 - Muss sichtbar: Klettern an Stahlstreben, Silo, ablegende rauchende Fähre, Denis' Papierbuch.
 - Referenzen: `html/assets/img/figur-172-1.webp` (Kian), `mara-zivil.webp` (nur Gesicht), `sela-sss.webp`, `denis.webp`.
@@ -407,7 +407,7 @@ Hinweis Miguel Santos: Im Text §12/§14/§15 sechzehnjähriger Junge in zu gro�
 ## §12 — abschnitt-012.webp
 
 - Ort/Tageszeit: Kai Porto Azul, sonniger Tag, Rauch, Container, Fähre.
-- Wer/Kleidung: DAK-7 (schlanke weiße Remote), Beatriz Costa (Zivil, Beinverband), Miguel Santos (junger Erwachsener, zu große Hafenuniform, Schulterverband), Milo Ferreira (Hemd/Krawatte unter Einsatzweste, Notizbuch), Frau mit Koffer (Zivil).
+- Wer/Kleidung: DAK-7 (schlanke weiße Remote), Matilde Neves (Zivil, Beinverband), Miguel Santos (junger Erwachsener, zu große Hafenuniform, Schulterverband), Milo Ferreira (Hemd/Krawatte unter Einsatzweste, Notizbuch), Frau mit Koffer (Zivil).
 - Tut: DAK-7 steht als Wand vor den Verwundeten, Funken an der Schulter; Milo kniet und beruhigt die Frau mit Koffer.
 - Muss sichtbar: DAK-7 als Schild, beide Verwundeten in ihrem Schatten, Milo kniend mit Notizbuch, Koffer.
 - Referenzen: `referenzen-band45/dak-7.webp`. Übrige beschrieben (Miguel nicht Nr. 99, siehe Hinweis oben).
@@ -466,7 +466,7 @@ Mara vor §19 in leichter Rüstung, nicht ORC; §20/21 zivil, §22 leichte Rüst
 - Restfehler: keine wesentlichen; Rauch eher über dem Hafen als direkt um Mara.
 
 ## §18 — Vor der Klinik, Abenddämmerung, warmes Kliniklicht
-- Wer/Kleidung: Beatriz Costa (erwachsene Frau, dunkles Haar, Bein bandagiert/geschient) auf der Trage; Mara daneben (leichte Rüstung, offener Mantel); Selin (Ärztin, Arztkittel) im Klinikeingang; zwei Sanitäter tragen die Trage.
+- Wer/Kleidung: Matilde Neves (erwachsene Frau, dunkles Haar, Bein bandagiert/geschient) auf der Trage; Mara daneben (leichte Rüstung, offener Mantel); Selin (Ärztin, Arztkittel) im Klinikeingang; zwei Sanitäter tragen die Trage.
 - Tut: Trage wird zum Eingang bewegt; Beatriz greift nach Maras Ärmel und spricht heftig; Mara Hand an der Trage, Blick zu Beatriz; Selin triagiert mit dem Blick.
 - Muss sichtbar: bandagiertes Bein, Griff an Maras Ärmel, Selin im Eingang, Wartende im Hintergrund, warmes Licht. ✓ alles sichtbar.
 - Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp`.
@@ -646,12 +646,12 @@ Restfehler: Lina wirkt anime-typisch jünger als 19; Pullover wirkt eher wie ein
 
 Stand: 2026-12-30. Erzeugt mit media.image_gen, 1600×760, gespeichert als `abschnitt-NNN.webp` plus `web/abschnitt-NNN.webp` (800×380). Maßstab angesehen: `bilder/knoten-band4-pano/abschnitt-037.webp`, `abschnitt-043.webp`, `abschnitt-049.webp`. Abschnitte und Nachbarn gelesen aus `/tmp/band45/sections/037.md`–`046.md`. Nicht hochgeladen, kein Kontaktbogen.
 
-## Abschnitt 038 — Beatriz Costa in der Klinik
+## Abschnitt 038 — Matilde Neves in der Klinik
 
 Referenzen: `bilder/referenzen-band45/mara-zivil.webp` (Identität Mara, ohne Rüstung).
 
 Prompt wörtlich:
-> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Morgenlicht, lebendige Handlung, breites Querformat. Erste Referenz nur für Maras Identität: erwachsene Frau mit langem dunklem Zopf, ohne Rüstung, dunkelblaue Jacke über hellem Hemd. Szene in einem hellen Klinik-Zimmer in Porto Azul: Mara sitzt am Krankenbett und reicht der Patientin Beatriz Costa vorsichtig ein Wasserglas mit ihrer bloßen menschlichen Hand. Beatriz ist eine erwachsene Frau um die vierzig mit dunklem Haar, schmerzverzerrt aber wütend und wach, ihr verletztes Bein liegt hochgelagert und verbunden auf Kissen. Blickkontakt, ernste aber warme Stimmung, durchs Fenster sonniger Hafen mit Kränen und blauem Wasser, Pflanzen und orangefarbene Decke als Farbakzente. Beide Köpfe vollständig im Bild, keine abgeschnittenen Köpfe, kein Text, keine Schrift, kein Logo, keine Abzeichen.
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Warmes Morgenlicht, lebendige Handlung, breites Querformat. Erste Referenz nur für Maras Identität: erwachsene Frau mit langem dunklem Zopf, ohne Rüstung, dunkelblaue Jacke über hellem Hemd. Szene in einem hellen Klinik-Zimmer in Porto Azul: Mara sitzt am Krankenbett und reicht der Patientin Matilde Neves vorsichtig ein Wasserglas mit ihrer bloßen menschlichen Hand. Beatriz ist eine erwachsene Frau um die vierzig mit dunklem Haar, schmerzverzerrt aber wütend und wach, ihr verletztes Bein liegt hochgelagert und verbunden auf Kissen. Blickkontakt, ernste aber warme Stimmung, durchs Fenster sonniger Hafen mit Kränen und blauem Wasser, Pflanzen und orangefarbene Decke als Farbakzente. Beide Köpfe vollständig im Bild, keine abgeschnittenen Köpfe, kein Text, keine Schrift, kein Logo, keine Abzeichen.
 
 Sichtprüfung: Ja. Mara ohne Rüstung, reicht Wasserglas, Beatriz mit hochgelagertem verbundenem Bein, Hafenfenster, ganze Köpfe, kein Text/Logo.
 Restfehler: Beatriz wirkt eher Anfang/Mitte dreißig als um die vierzig; Bein eher eingegipst als nur verbunden. Sonst keine.
@@ -865,7 +865,7 @@ Verbindliche Korrekturen in jedem Prompt: Lina deutlich erwachsen (19, erwachsen
 ## §59 — Lina trägt Marta durch den Klinikflur
 
 - **Ort/Tageszeit:** Heller Klinikflur, Regen am Nebenausgang, Evakuierung.
-- **Wer/Kleidung:** Lina (19, erwachsene Frau, ohne Rüstung, pfirsichfarbener Pullover unter offener Weste, lange Hose), Marta (7) auf dem Arm, Hund Bento in der Einkaufstasche; dahinter schwangere Frau, alter Mann mit Gehstock, Beatriz Costa auf Trage.
+- **Wer/Kleidung:** Lina (19, erwachsene Frau, ohne Rüstung, pfirsichfarbener Pullover unter offener Weste, lange Hose), Marta (7) auf dem Arm, Hund Bento in der Einkaufstasche; dahinter schwangere Frau, alter Mann mit Gehstock, Matilde Neves auf Trage.
 - **Tut:** Lina geht tragend und redend voran; Beatriz hebt die Hand.
 - **Muss sichtbar:** Marta auf Linas Arm, Bento in der Tasche zwischen ihnen, Gruppe dahinter, Regenlicht am Ausgang.
 - **Referenzen:** `referenzen-band45/lina-lebend-vor-akt3.webp` (nur Identität).
@@ -998,7 +998,7 @@ Dateien je Abschnitt: `abschnitte-band4-pano-neu/abschnitt-NNN.webp`
 ## Abschnitt 067
 
 - Ort: Behandlungsraum der Klinik, warmes Licht, Regen- und Hafenfenster.
-- Wer/Kleidung: Jorge Almeida (erwachsener Hafenarbeiter, Verband, lebend
+- Wer/Kleidung: Jorge Falcão (erwachsener Hafenarbeiter, Verband, lebend
   auf Trage/Bett), Prisha (erwachsene Ärztin, schwarzer Zopf,
   weiß-türkisfarbene medizinische Einsatzkleidung), Mara (schwarze
   ORC-Rüstung, kniend), Selin (Ärztin, Locken, Hibiskus, weißer Kittel).
@@ -1026,7 +1026,7 @@ Dateien je Abschnitt: `abschnitte-band4-pano-neu/abschnitt-NNN.webp`
 
 - Ort: Klinikflur, warmes Licht, Regenfenster, offener Technikschrank/
   Generator mit Kabeln im Hintergrund.
-- Wer/Kleidung: Kian Osei (erwachsener Aufklärer, dunkle Tarnkleidung mit
+- Wer/Kleidung: Kian Boateng (erwachsener Aufklärer, dunkle Tarnkleidung mit
   Türkis, saubere Stiefel, schmutzige Hände), Mara (schwarze ORC-Rüstung),
   Denis (blau-weiße Jacke, Papierbuch), Sela (silberhaarig,
   weiß-türkisfarbene Rüstung mit Cape).
@@ -1057,7 +1057,7 @@ Dateien je Abschnitt: `abschnitte-band4-pano-neu/abschnitt-NNN.webp`
   warmes Licht aus der Tür, nasser Boden.
 - Wer/Kleidung: Lina (deutlich erwachsen, 19, nasse blau-weiße
   Fusilier-Uniform/Rüstung, kurzes dunkles Haar), hinten Beatriz auf
-  Trage, Miguel Santos mit Armschlinge, alte Dona Inês mit kleiner
+  Trage, Miguel Santos mit Armschlinge, alte Dona Filipa mit kleiner
   Marta an der Hand. June nur Empfängerin, nicht im Bild.
 - Tut: Lina steht als Letzte unter dem Vordach und sendet die Nachricht
   an June auf dem Comlog, lächelt erleichtert in den Regen; letzte
@@ -1068,7 +1068,7 @@ Dateien je Abschnitt: `abschnitte-band4-pano-neu/abschnitt-NNN.webp`
 - Referenzen: `bilder/referenzen-band45/lina-lebend-vor-akt3.webp`.
 - Prompt wörtlich:
 
-> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weiter Bildausschnitt, ein einziger erzählter Moment, keine Pose: Nebenausgang der Klinik Porto Azul im strömenden Regen, graues Wetter, warmes Licht aus der Tür. Rechts im Vordergrund steht Lina aus dem ersten Bild unter einem schmalen Vordach, deutlich erwachsene 19-jährige Frau mit erwachsenem Gesicht und erwachsener Statur, nasse Fusilier-Uniform, zitternd und erschöpft, und sendet gerade eine Nachricht auf einem kleinen Comlog in beiden Händen; das Display ist nur eine leere leuchtende Fläche ohne Zeichen. Sie lächelt erleichtert und mutig in den Regen, als hätte sie eine Stellung gehalten. Links im Hintergrund geht die letzte Gruppe durch den Nebenausgang in den Regen: Beatriz liegend auf einer Trage, Miguel Santos gehend mit verbundenem Arm, die alte Dona Inês hält die kleine Marta an der Hand. Korrekturen: Lina deutlich erwachsen, 19 Jahre, kein Kind und keine Jugendliche; kein buntes Tuch in Maras Hand, Mara nicht im Bild; keine Pseudo-Schriftzeichen, alle Flächen, Bildschirme und Schilder leer oder nur Formen und Farben, keine Logos, kein Text; Figuren nicht an den Beinen abschneiden, ganze Köpfe mit Abstand zum Bildrand, Lina vollständig bis zu den Stiefeln sichtbar, nasser Boden unter ihren Füßen.
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weiter Bildausschnitt, ein einziger erzählter Moment, keine Pose: Nebenausgang der Klinik Porto Azul im strömenden Regen, graues Wetter, warmes Licht aus der Tür. Rechts im Vordergrund steht Lina aus dem ersten Bild unter einem schmalen Vordach, deutlich erwachsene 19-jährige Frau mit erwachsenem Gesicht und erwachsener Statur, nasse Fusilier-Uniform, zitternd und erschöpft, und sendet gerade eine Nachricht auf einem kleinen Comlog in beiden Händen; das Display ist nur eine leere leuchtende Fläche ohne Zeichen. Sie lächelt erleichtert und mutig in den Regen, als hätte sie eine Stellung gehalten. Links im Hintergrund geht die letzte Gruppe durch den Nebenausgang in den Regen: Beatriz liegend auf einer Trage, Miguel Santos gehend mit verbundenem Arm, die alte Dona Filipa hält die kleine Nura an der Hand. Korrekturen: Lina deutlich erwachsen, 19 Jahre, kein Kind und keine Jugendliche; kein buntes Tuch in Maras Hand, Mara nicht im Bild; keine Pseudo-Schriftzeichen, alle Flächen, Bildschirme und Schilder leer oder nur Formen und Farben, keine Logos, kein Text; Figuren nicht an den Beinen abschneiden, ganze Köpfe mit Abstand zum Bildrand, Lina vollständig bis zu den Stiefeln sichtbar, nasser Boden unter ihren Füßen.
 
 - Prüfung: Ja mit Restfehlern, erster Versuch, Bild angesehen. Lina
   erwachsene Statur, ganz inkl. Stiefel, Comlog leer leuchtend, Regen
@@ -1113,7 +1113,7 @@ Dateien je Abschnitt: `abschnitte-band4-pano-neu/abschnitt-NNN.webp`
 
 - Ort: Enge Tür im Erdgeschoss der Klinik, innen warmes Licht und
   Wasser auf dem Boden, draußen Regen, Trage bereit.
-- Wer/Kleidung: Mara (schwarze ORC-Rüstung, Zopf), Elias Rocha
+- Wer/Kleidung: Mara (schwarze ORC-Rüstung, Zopf), Joel Moura
   (erwachsener Wachmann, Verband am Bauch, lebend), Lina (deutlich
   erwachsen, 19, Fusilier-Uniform), Denis (blau-weiße Jacke), Prisha
   (erwachsene Ärztin, schwarzer Zopf, weiß-türkise Einsatzkleidung),
@@ -1132,7 +1132,7 @@ Dateien je Abschnitt: `abschnitte-band4-pano-neu/abschnitt-NNN.webp`
   `bilder/referenzen-band45/dak-7.webp`.
 - Prompt wörtlich:
 
-> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weiter Bildausschnitt, ein einziger erzählter Moment, keine Pose: enge Tür im Erdgeschoss der Klinik Porto Azul, links warmes Innenlicht und Wasserpfützen auf dem Boden, rechts draußen strömender Regen. In der Mitte trägt Mara aus dem ersten Bild, erwachsene Frau mit dunklem Zopf in riesiger schwerer schwarzer ORC-Rüstung, Gesicht sichtbar, den lebenden verwundeten Wachmann Elias Rocha behutsam schräg und seitlich durch die zu enge Tür; Elias ist ein erwachsener Mann in Wachmann-Uniform mit Verband am Bauch, Augen offen, stöhnend aber lebend, Putz kratzt am Türrahmen. Links innen stützt Lina aus dem zweiten Bild, deutlich erwachsene 19-jährige Frau mit erwachsenem Gesicht und erwachsener Statur in nasser Fusilier-Uniform, Elias' Kopf mit beiden Händen. Neben der Tür markiert Denis aus dem dritten Bild, erwachsener Mann mit graumeliertem Haar und Bart in blau-weißer Jacke, den Türrahmen mit einem hellen Klebestreifen. Rechts draußen nimmt Prisha aus dem vierten Bild, erwachsene Ärztin mit langem schwarzem Zopf in weiß-türkisfarbener medizinischer Einsatzkleidung, Elias mit ausgestreckten Armen entgegen, eine Trage bereit. Ganz rechts steht DAK-7 aus dem fünften Bild im Regen, schlanker Kampf-Remote, nur menschengroß, etwa 1,8 Meter hoch, nicht riesig, und hält die Sichtlinie. Korrekturen: Lina deutlich erwachsen, 19 Jahre, kein Kind und keine Jugendliche; kein buntes Tuch in Maras Hand; keine Pseudo-Schriftzeichen, alle Flächen, Bildschirme und Schilder leer oder nur Formen und Farben, keine Logos, kein Text; Figuren nicht an den Beinen abschneiden, ganze Köpfe mit Abstand zum Bildrand, Beine und Füße beziehungsweise Stiefel aller stehenden Figuren vollständig sichtbar, nasser Boden unter ihren Füßen.
+> Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breites Querformat, weiter Bildausschnitt, ein einziger erzählter Moment, keine Pose: enge Tür im Erdgeschoss der Klinik Porto Azul, links warmes Innenlicht und Wasserpfützen auf dem Boden, rechts draußen strömender Regen. In der Mitte trägt Mara aus dem ersten Bild, erwachsene Frau mit dunklem Zopf in riesiger schwerer schwarzer ORC-Rüstung, Gesicht sichtbar, den lebenden verwundeten Wachmann Joel Moura behutsam schräg und seitlich durch die zu enge Tür; Elias ist ein erwachsener Mann in Wachmann-Uniform mit Verband am Bauch, Augen offen, stöhnend aber lebend, Putz kratzt am Türrahmen. Links innen stützt Lina aus dem zweiten Bild, deutlich erwachsene 19-jährige Frau mit erwachsenem Gesicht und erwachsener Statur in nasser Fusilier-Uniform, Elias' Kopf mit beiden Händen. Neben der Tür markiert Denis aus dem dritten Bild, erwachsener Mann mit graumeliertem Haar und Bart in blau-weißer Jacke, den Türrahmen mit einem hellen Klebestreifen. Rechts draußen nimmt Prisha aus dem vierten Bild, erwachsene Ärztin mit langem schwarzem Zopf in weiß-türkisfarbener medizinischer Einsatzkleidung, Elias mit ausgestreckten Armen entgegen, eine Trage bereit. Ganz rechts steht DAK-7 aus dem fünften Bild im Regen, schlanker Kampf-Remote, nur menschengroß, etwa 1,8 Meter hoch, nicht riesig, und hält die Sichtlinie. Korrekturen: Lina deutlich erwachsen, 19 Jahre, kein Kind und keine Jugendliche; kein buntes Tuch in Maras Hand; keine Pseudo-Schriftzeichen, alle Flächen, Bildschirme und Schilder leer oder nur Formen und Farben, keine Logos, kein Text; Figuren nicht an den Beinen abschneiden, ganze Köpfe mit Abstand zum Bildrand, Beine und Füße beziehungsweise Stiefel aller stehenden Figuren vollständig sichtbar, nasser Boden unter ihren Füßen.
 
 - Vorgänger (erster Versuch) verworfen und ersetzt 2026-12-30:
   großes türkisfarbenes Logo-Graffiti an der Wand, Maras/Prishas Füße
@@ -1197,7 +1197,7 @@ Linas Gewehr auf dem Rücken ist im Abschnitt nicht erwähnt.
 ## Abschnitt 074 — Milo redet Elias herunter
 
 Ort: nasser Klinikflur, warmes Notlicht, Regen an den Fenstern.
-Wer/Kleidung: Milo (Anzug unter Einsatzweste) kniet, Elias Rocha (Wachmann, Bauchverband) sitzt an der Wand,
+Wer/Kleidung: Milo (Anzug unter Einsatzweste) kniet, Joel Moura (Wachmann, Bauchverband) sitzt an der Wand,
 Lina (19, deutlich erwachsene Frau, weiß-blaue leichte Rüstung) stützt ihn, Prisha (Ärztin, medizinische
 Einsatzkleidung) prüft den Verband, Mara in schwarzer ORC-Rüstung mit Helm im Hintergrund.
 Tut: Milo redet Elias mit offener Hand herunter, Waffe abgelegt am Boden, Elias' Hand auf dem Verband.
@@ -3479,7 +3479,7 @@ Regeln: Lina nie lebend (nur Halstuch/Kapsel als Gegenstand bei June, wie im Tex
 
 ## §204
 - Ort/Tageszeit: Klinik-Warteraum, Morgen, Hafen durchs Fenster.
-- Wer/Kleidung: June Alvarez, erwachsene Frau, lange wellige braune Haare, orange Hibiskusblüte, helle creme-orange-türkise Kleidung; Mara Voss 34, Zivil (Petroljacke, helles Hemd, dunkle Hose), keine Rüstung/Waffe.
+- Wer/Kleidung: June Park, erwachsene Frau, lange wellige braune Haare, orange Hibiskusblüte, helle creme-orange-türkise Kleidung; Mara Voss 34, Zivil (Petroljacke, helles Hemd, dunkle Hose), keine Rüstung/Waffe.
 - Handlung: June hält Linas gefaltetes Halstuch wie einen ungeöffneten Brief an der Brust und fragt, was sie hoffen darf; Mara antwortet ehrlich mit leeren offenen Händen.
 - Muss sichtbar: gefaltetes buntes Halstuch bei June, Maras leere Hände, Abstand zwischen beiden.
 - Referenzen (nur Identität): `bilder/referenzen-band45/june.webp`, `bilder/referenzen-band45/mara-zivil.webp`.
@@ -3501,7 +3501,7 @@ Regeln: Lina nie lebend (nur Halstuch/Kapsel als Gegenstand bei June, wie im Tex
 
 ## §207
 - Ort/Tageszeit: Klinik-Wartebereich, Abend, lange Bank, Amber-Licht.
-- Wer/Kleidung: June Alvarez, erwachsene Frau, Hibiskusblüte, helle creme-orange-türkise Kleidung; Mara Voss 34, Zivil.
+- Wer/Kleidung: June Park, erwachsene Frau, Hibiskusblüte, helle creme-orange-türkise Kleidung; Mara Voss 34, Zivil.
 - Handlung: June hält die versiegelte Kapsel in beiden Händen, gefaltetes Halstuch auf dem Schoß; Mara bleibt dicht neben ihr sitzen, Hand stützend unter Junes Händen.
 - Muss sichtbar: silberne Kapsel, gefaltetes Halstuch bei June, Maras stützende Hand, Sitzen Seite an Seite.
 - Referenzen (nur Identität): `bilder/referenzen-band45/june.webp`, `bilder/referenzen-band45/mara-zivil.webp`.
@@ -3877,7 +3877,7 @@ Nichts hochgeladen, kein Kontaktbogen.
 
 ## §240
 - Ort: Porto Azul, vor der geschlossenen Tür des Generator-Kontrollraums am Hafen, Rauch, Evakuierungslinie/Klinik im Hintergrund.
-- Wer/Kleidung: Mara Voss Zivil (dunkelblaue Jacke, helles Hemd, dunkle Hose, lange dunkle Flechte, Funkgerät, leere offene Hand, kein buntes Tuch); Sela Armitage SSS (kurze silberweiße Haare, weiße Rüstung, türkiser Umhang); Rui Correia (19) nur im Türfenster angedeutet.
+- Wer/Kleidung: Mara Voss Zivil (dunkelblaue Jacke, helles Hemd, dunkle Hose, lange dunkle Flechte, Funkgerät, leere offene Hand, kein buntes Tuch); Sela Armitage SSS (kurze silberweiße Haare, weiße Rüstung, türkiser Umhang); Vítor Correia (19) nur im Türfenster angedeutet.
 - Handlung: Sela öffnet den Kanal zu Ruis Schwester und übergibt Mara die Leitung („Dein Gespräch, Zivilistin“); Mara spricht: „Deine Schwester wartet. Ich warte auch. Keine Waffe. Keine Lüge.“
 - Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Breitbild-Szene in Porto Azul vor der geschlossenen Tür eines Generator-Kontrollraums am Hafen, Rauch und warmes Generatorlicht: Mara Voss (Identität aus dem ersten Referenzbild, lange dunkle Flechte, Zivilkleidung: zu weite dunkelblaue Jacke, helles Hemd, dunkle Hose, leere sichtbare Hände, KEIN buntes Tuch in der Hand, keine Waffe, keine Rüstung) spricht ruhig in eine offene Funkleitung, die Sela Armitage (Identität aus dem zweiten Referenzbild, kurze silberweiße Haare, weiße SSS-Rüstung mit türkisem Umhang) ihr mit kleiner Geste übergibt; durch ein schmales Türfenster ist der junge Hafenarbeiter Rui, 19, verweint, nur angedeutet sichtbar, als höre er die Stimme seiner Schwester. Auf dem Spiel: ein Sprengsatz am Generator, Klinik und Evakuierungslinie dahinter. Bewegung/Blickfang: Maras offene Hand zur Tür, Selas übergebende Geste, Lichtstrahl durch Rauch. Ganze Figuren mit Köpfen und Füßen vollständig im Bild, nichts abgeschnitten. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbarer Text.“
 - 1-Punkt-Edit wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Ändere nur einen Punkt an diesem Bild: entferne die kleine beschriftete Tafel am Gerät unten rechts vollständig, ersetze sie durch eine blanke dunkle Metallfläche ohne jede Schrift, Pseudo-Schrift, Symbole oder Linien, die wie Text wirken. Alles andere unverändert: gleiche Figuren, ganze Figuren mit Köpfen und Füßen, Mara Zivil ohne buntes Tuch, Sela in weiß-türkiser SSS-Rüstung, Rui im Türfenster.“
@@ -3924,10 +3924,10 @@ Manuskript: `bilder/akt5-pano-main.md`, Abschnitte 245–248 samt Nachbarn 243, 
 
 - Datei: `bilder/abschnitte-band4-pano-neu/abschnitt-245.webp` (1600×760), `bilder/abschnitte-band4-pano-neu/web/band4-pano-abschnitt-245.webp` (800×380)
 - Ort: enge Tür des Generator-Kontrollraums, Porto Azul, Feuerlinie auf ausgelaufenem Treibstoff.
-- Wer/Kleidung: Mara Voss als Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, lange dunkle Flechte, kein Tuch in der Hand; Rui Correia, 19, Hafenarbeiter in dunkler Arbeitskleidung, Ärmel brennt; Prisha Nair, erwachsene Sanitäterin in Türkis mit grauer Löschdecke; Denis Adeyemi in blau-weißer Jacke mit rotem Feuerlöscher.
+- Wer/Kleidung: Mara Voss als Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, lange dunkle Flechte, kein Tuch in der Hand; Vítor Correia, 19, Hafenarbeiter in dunkler Arbeitskleidung, Ärmel brennt; Prisha Nair, erwachsene Sanitäterin in Türkis mit grauer Löschdecke; Denis Adeyemi in blau-weißer Jacke mit rotem Feuerlöscher.
 - Handlung: Mara zieht Rui an der unverbrannten Hand durch die Tür aus dem Feuer, Prisha wirft die Decke über beide, Denis eilt rufend mit Löscher heran.
 - Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `bilder/referenzen-band45/denis.webp`
-- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weites Panorama, alle Figuren ganz mit Köpfen und Füßen im Bild, viel Abstand zu den Rändern. Vor der engen Tür eines Generator-Kontrollraums in Porto Azul läuft eine Feuerlinie über ausgelaufenen Treibstoff; Mara Voss (Identität der ersten Referenz, lange dunkle Flechte, Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, leere Hände, kein Tuch in der Hand, keine Waffe) zieht den neunzehnjährigen Hafenarbeiter Rui Correia (kurzes dunkles Haar, Arbeitskleidung, ein Ärmel brennt klein, weinend, eine Hand verbrannt) durch die Tür heraus und hält seine unverbrannte Hand. Rechts wirft die erwachsene Sanitäterin Prisha Nair (dunkler Pferdeschwanz, türkise Einsatzkleidung) eine graue Löschdecke über beide; links eilt Denis Adeyemi (Identität der zweiten Referenz, blau-weiße Jacke) mit rotem Feuerlöscher heran und ruft. Rauch, Funken, orange Flammen gegen kühles Morgenlicht, dynamische Diagonale, auf dem Spiel steht Ruis Leben. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen.“
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weites Panorama, alle Figuren ganz mit Köpfen und Füßen im Bild, viel Abstand zu den Rändern. Vor der engen Tür eines Generator-Kontrollraums in Porto Azul läuft eine Feuerlinie über ausgelaufenen Treibstoff; Mara Voss (Identität der ersten Referenz, lange dunkle Flechte, Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, leere Hände, kein Tuch in der Hand, keine Waffe) zieht den neunzehnjährigen Hafenarbeiter Vítor Correia (kurzes dunkles Haar, Arbeitskleidung, ein Ärmel brennt klein, weinend, eine Hand verbrannt) durch die Tür heraus und hält seine unverbrannte Hand. Rechts wirft die erwachsene Sanitäterin Prisha Nair (dunkler Pferdeschwanz, türkise Einsatzkleidung) eine graue Löschdecke über beide; links eilt Denis Adeyemi (Identität der zweiten Referenz, blau-weiße Jacke) mit rotem Feuerlöscher heran und ruft. Rauch, Funken, orange Flammen gegen kühles Morgenlicht, dynamische Diagonale, auf dem Spiel steht Ruis Leben. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen.“
 - Edit 1 wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Ändere nur einen Punkt an diesem Bild: Zoome die Kamera etwas heraus und rücke alle Figuren von den Rändern weg, sodass jede Figur vollständig mit Kopf, beiden Beinen und beiden Füßen innerhalb des Bildes ist, besonders die Frau in Türkis rechts und der Mann links; Szene, Gesichter, Kleidung, Feuer, Decke und Handlung sonst unverändert. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen, kein Tuch in Maras Hand.“
 - Edit 2 wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Ändere nur einen Punkt an diesem Bild: Die Frau in Türkis rechts macht einen kürzeren Schritt und steht weiter links, sodass beide Beine und beide Stiefel vollständig und mit deutlichem Abstand zum rechten Bildrand zu sehen sind; alle anderen Figuren, Gesichter, Kleidung, Feuer, graue Decke und Handlung sonst unverändert, alle Köpfe und Füße vollständig im Bild. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen, kein Tuch in Maras Hand.“
 - Prüfung: selbst angesehen. Erste Fassung Nein (Prishas rechter Fuß abgeschnitten), nach Edit 1 weiter Nein, nach Edit 2 Ja: alle Köpfe/Füße im Bild, Mara Zivil ohne Tuch/Waffe, keine Lina, keine lesbare Schrift/Logos/Banner.
@@ -3940,7 +3940,7 @@ Manuskript: `bilder/akt5-pano-main.md`, Abschnitte 245–248 samt Nachbarn 243, 
 - Wer/Kleidung: Mara Zivilistin ohne Jacke, weißes Hemd, dunkle Hose; Rui in Arbeitskleidung mit orangefarbener Warnweste, tränennass; seine erwachsene Schwester in Hafen-Arbeitskleidung mit Warnweste; Denis in blau-weißer Jacke, Waffe gesenkt; Sela Armitage, silbernes Haar, weiß-türkise Rüstung mit Cape; DAK-7 schlanker menschengroßer humanoider Roboter, weiß-türkis, kein Mech.
 - Handlung: Mara führt Rui behutsam am Arm heraus, die Schwester umarmt ihn und schlägt ihm erleichtert auf die Schulter, Denis senkt als Erster die Waffe, Sela gibt ein Zeichen, DAK-7 tritt zurück.
 - Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `bilder/referenzen-band45/denis.webp`, `bilder/referenzen-band45/sela-sss.webp`, `bilder/referenzen-band45/dak-7.webp`
-- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weites Panorama, alle Figuren ganz mit Köpfen und Füßen im Bild, viel Abstand zu den Rändern. Draußen vor der engen Tür des Generator-Kontrollraums in Porto Azul führt Mara Voss (Identität der ersten Referenz, lange dunkle Flechte, Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, kein Tuch in der Hand, keine Waffe) den neunzehnjährigen Hafenarbeiter Rui Correia (kurzes dunkles Haar, Arbeitskleidung, tränennasses Gesicht, beide Hände erhoben) behutsam am Arm heraus, als könne er fallen; seine erwachsene Schwester in Hafen-Arbeitskleidung umarmt ihn von rechts und schlägt ihm erleichtert auf die Schulter. Links senkt Denis Adeyemi (Identität der zweiten Referenz, blau-weiße Jacke) als Erster seine Waffe nach unten, daneben gibt Sela Armitage (Identität der dritten Referenz, silbernes Haar, weiß-türkise Rüstung mit Cape) ein ruhiges Handzeichen; ganz rechts tritt DAK-7 zurück, ein schlanker menschengroßer humanoider Roboter von etwa 1,8 m, kein Mech, weiß-türkis. Rauch lichtet sich, warmes Morgenlicht, Erleichterung nach dem Zählen eins-zwei-drei, Rui lebt. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen.“
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weites Panorama, alle Figuren ganz mit Köpfen und Füßen im Bild, viel Abstand zu den Rändern. Draußen vor der engen Tür des Generator-Kontrollraums in Porto Azul führt Mara Voss (Identität der ersten Referenz, lange dunkle Flechte, Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, kein Tuch in der Hand, keine Waffe) den neunzehnjährigen Hafenarbeiter Vítor Correia (kurzes dunkles Haar, Arbeitskleidung, tränennasses Gesicht, beide Hände erhoben) behutsam am Arm heraus, als könne er fallen; seine erwachsene Schwester in Hafen-Arbeitskleidung umarmt ihn von rechts und schlägt ihm erleichtert auf die Schulter. Links senkt Denis Adeyemi (Identität der zweiten Referenz, blau-weiße Jacke) als Erster seine Waffe nach unten, daneben gibt Sela Armitage (Identität der dritten Referenz, silbernes Haar, weiß-türkise Rüstung mit Cape) ein ruhiges Handzeichen; ganz rechts tritt DAK-7 zurück, ein schlanker menschengroßer humanoider Roboter von etwa 1,8 m, kein Mech, weiß-türkis. Rauch lichtet sich, warmes Morgenlicht, Erleichterung nach dem Zählen eins-zwei-drei, Rui lebt. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen.“
 - Edit 1 wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Ändere nur einen Punkt an diesem Bild: Zoome die Kamera etwas heraus, sodass jede Figur vollständig mit Kopf, beiden Beinen und beiden Füßen innerhalb des Bildes ist, besonders die Stiefel des Mannes links unten und die Füße der beiden Frauen in der Mitte; Szene, Gesichter, Kleidung, Umarmung, schlanker menschengroßer Roboter rechts und Handlung sonst unverändert. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen, kein Tuch in Maras Hand.“
 - Edit 2 wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Ändere nur einen Punkt an diesem Bild: Zeige mehr Boden unter allen Figuren, sodass sämtliche Stiefel und Füße vollständig oberhalb des unteren Bildrands mit deutlichem Abstand zu sehen sind, besonders links und in der Mitte; Figuren, Gesichter, Kleidung, Umarmung, schlanker menschengroßer Roboter rechts und Handlung sonst unverändert, alle Köpfe vollständig im Bild. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen, kein Tuch in Maras Hand.“
 - Prüfung: selbst angesehen. Erste Fassung Nein (Denis' Stiefel unten angeschnitten), nach Edit 1 weiter Nein, nach Edit 2 Ja: alle Köpfe/Füße im Bild, DAK-7 schlank menschengroß, Mara Zivil ohne Tuch, keine Lina, keine lesbare Schrift/Logos/Banner.
@@ -3953,7 +3953,7 @@ Manuskript: `bilder/akt5-pano-main.md`, Abschnitte 245–248 samt Nachbarn 243, 
 - Wer/Kleidung: Mara Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, im Profil rufend; Rui in Arbeitskleidung mit blauer Weste, kniend, schluchzend; Denis in blau-weißer Jacke; Sela silbernes Haar, weiß-türkise Rüstung mit Cape; Selin, erwachsene Frau mit langem lockigem dunklem Haar, weißer Arztkittel; Ruis Schwester in orangefarbener Jacke rennend.
 - Handlung: Mara ruft Mateus Correias Namen laut zur Linie, damit Denis, Sela und Selin ihn hören; Rui legt den Totmannschalter ab und hebt eine Hand, die Schwester rennt auf ihn zu.
 - Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `bilder/referenzen-band45/denis.webp`, `bilder/referenzen-band45/sela-sss.webp`, `bilder/korrektur-selin-warm/selin-referenz-warm.webp`
-- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weites Panorama, alle Figuren ganz mit Köpfen und Füßen im Bild, viel Abstand zu den Rändern. In der engen Tür des Generator-Kontrollraums in Porto Azul steht Mara Voss (Identität der ersten Referenz, lange dunkle Flechte, Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, leere sichtbare Hände, kein Tuch in der Hand, keine Waffe) im Profil und ruft laut einen Namen zur Evakuierungslinie links, damit alle ihn hören; rechts hinter ihr legt der neunzehnjährige Hafenarbeiter Rui Correia (kurzes dunkles Haar, Arbeitskleidung, schluchzend) einen kleinen Totmannschalter langsam auf den Boden und hebt die Hände. Links hören Denis Adeyemi (Identität der zweiten Referenz, blau-weiße Jacke, Waffe gesenkt), Sela Armitage (Identität der dritten Referenz, silbernes Haar, weiß-türkise Rüstung mit Cape) und die Ärztin Selin (Identität der vierten Referenz, erwachsene Frau, langes lockiges dunkles Haar, weißer Arztkittel) ernst zu; Ruis erwachsene Schwester rennt von links außen auf ihn zu. Rauch und goldenes Generatorlicht, der Name eines toten Bruders wird öffentlich ausgesprochen statt ihn zu vergessen. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen.“
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weites Panorama, alle Figuren ganz mit Köpfen und Füßen im Bild, viel Abstand zu den Rändern. In der engen Tür des Generator-Kontrollraums in Porto Azul steht Mara Voss (Identität der ersten Referenz, lange dunkle Flechte, Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, leere sichtbare Hände, kein Tuch in der Hand, keine Waffe) im Profil und ruft laut einen Namen zur Evakuierungslinie links, damit alle ihn hören; rechts hinter ihr legt der neunzehnjährige Hafenarbeiter Vítor Correia (kurzes dunkles Haar, Arbeitskleidung, schluchzend) einen kleinen Totmannschalter langsam auf den Boden und hebt die Hände. Links hören Denis Adeyemi (Identität der zweiten Referenz, blau-weiße Jacke, Waffe gesenkt), Sela Armitage (Identität der dritten Referenz, silbernes Haar, weiß-türkise Rüstung mit Cape) und die Ärztin Selin (Identität der vierten Referenz, erwachsene Frau, langes lockiges dunkles Haar, weißer Arztkittel) ernst zu; Ruis erwachsene Schwester rennt von links außen auf ihn zu. Rauch und goldenes Generatorlicht, der Name eines toten Bruders wird öffentlich ausgesprochen statt ihn zu vergessen. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen.“
 - Edit 1 wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Ändere nur einen Punkt an diesem Bild: Zoome die Kamera etwas heraus und rücke die rennende Frau links ganz ins Bild, sodass jede Figur vollständig mit Kopf, Armen, beiden Beinen und beiden Füßen innerhalb des Bildes ist, besonders Maras Fuß unten in der Mitte; Szene, Gesichter, Kleidung, Ruf, kniender Rui mit Schalter und Handlung sonst unverändert. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen, kein Tuch in Maras Hand.“
 - Prüfung: selbst angesehen. Erste Fassung Nein (Arm der Schwester links und Maras Fuß unten angeschnitten), nach Edit Ja: alle Köpfe/Füße im Bild, Selin Frau im Arztkittel, Mara Zivil ohne Tuch, keine Lina, keine lesbare Schrift/Logos/Banner.
 - Restfehler: Rui berührt den Schalter noch mit einer Hand (Moment des Ablegens, nur eine Hand erhoben); Selins Dienstausweis ist als winzige Fläche ohne lesbare Schrift sichtbar; Denis' gesenkte Waffe ist teilweise von der Schwester verdeckt.
@@ -3965,7 +3965,7 @@ Manuskript: `bilder/akt5-pano-main.md`, Abschnitte 245–248 samt Nachbarn 243, 
 - Wer/Kleidung: Mara Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, beide leeren Hände sichtbar erhoben; Rui in blauer Arbeitskleidung, am Boden sitzend, tränennass; Denis in blau-weißer Jacke, Pistole gesenkt; Sela silbernes Haar, weiß-türkise Rüstung mit Cape, Handzeichen; Ruis Schwester in Arbeitskleidung mit ausgestreckten Armen.
 - Handlung: Mara wartet ruhig in der Tür und befiehlt nicht, Rui lässt den Totmannschalter los (Gerät mit rotem Knopf am Boden) und hebt die Hände.
 - Referenzen (nur Identität): `bilder/referenzen-band45/mara-zivil.webp`, `bilder/referenzen-band45/denis.webp`, `bilder/referenzen-band45/sela-sss.webp`
-- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weites Panorama, alle Figuren ganz mit Köpfen und Füßen im Bild, viel Abstand zu den Rändern. Mara Voss (Identität der ersten Referenz, lange dunkle Flechte, Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, beide leeren Hände sichtbar erhoben, kein Tuch in der Hand, keine Waffe) steht ruhig wartend mitten in der engen Tür des Generator-Kontrollraums in Porto Azul, halb im Rauch, halb im goldenen Generatorlicht, und befiehlt nicht; vor ihr im Raum sitzt der neunzehnjährige Hafenarbeiter Rui Correia (kurzes dunkles Haar, Arbeitskleidung, müdes tränennasses Gesicht) am Boden, lässt einen kleinen Totmannschalter los und hebt langsam die Hände. Links draußen senkt Denis Adeyemi (Identität der zweiten Referenz, blau-weiße Jacke) die Waffe, rechts gibt Sela Armitage (Identität der dritten Referenz, silbernes Haar, weiß-türkise Rüstung mit Cape) ein Zeichen und Ruis erwachsene Schwester wartet mit ausgestreckten Armen. Stille Spannung, Rauchschwaden und warmes Licht als Blickfang, ein junger Mann entscheidet sich gegen ein weiteres Grab. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen.“
+- Prompt wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Weites Panorama, alle Figuren ganz mit Köpfen und Füßen im Bild, viel Abstand zu den Rändern. Mara Voss (Identität der ersten Referenz, lange dunkle Flechte, Zivilistin ohne Jacke, weißes Hemd, dunkle Hose, beide leeren Hände sichtbar erhoben, kein Tuch in der Hand, keine Waffe) steht ruhig wartend mitten in der engen Tür des Generator-Kontrollraums in Porto Azul, halb im Rauch, halb im goldenen Generatorlicht, und befiehlt nicht; vor ihr im Raum sitzt der neunzehnjährige Hafenarbeiter Vítor Correia (kurzes dunkles Haar, Arbeitskleidung, müdes tränennasses Gesicht) am Boden, lässt einen kleinen Totmannschalter los und hebt langsam die Hände. Links draußen senkt Denis Adeyemi (Identität der zweiten Referenz, blau-weiße Jacke) die Waffe, rechts gibt Sela Armitage (Identität der dritten Referenz, silbernes Haar, weiß-türkise Rüstung mit Cape) ein Zeichen und Ruis erwachsene Schwester wartet mit ausgestreckten Armen. Stille Spannung, Rauchschwaden und warmes Licht als Blickfang, ein junger Mann entscheidet sich gegen ein weiteres Grab. Keine Schrift, keine Pseudo-Schrift, keine Logos, Embleme, Banner oder lesbaren Zeichen.“
 - Edit 1 wörtlich: „Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte Fraktionsfarben, leuchtend und lebendig. Ändere nur einen Punkt an diesem Bild: Entferne jede Schrift und Pseudo-Schrift, besonders das Etikett auf dem roten Feuerlöscher am rechten Rand, ersetze es durch eine leere rote Fläche ohne Zeichen; Szene, Gesichter, Kleidung, Mara mit sichtbaren leeren Händen in der Tür, sitzender Rui mit Schalter am Boden und Handlung sonst unverändert, alle Köpfe und Füße vollständig im Bild. Keine Logos, Embleme, Banner oder lesbaren Zeichen, kein Tuch in Maras Hand.“
 - Prüfung: selbst angesehen. Erste Fassung Nein (Pseudo-Schrift auf Feuerlöscher-Etikett rechts), nach Edit Ja: alle Köpfe im Bild, Füße der Hauptfiguren vollständig, Mara Zivil mit leeren Händen ohne Tuch, keine Lina, keine lesbare Schrift/Logos/Banner mehr.
 - Restfehler: Ruis Schwester steht rechts bereits im Kontrollraum statt draußen zu warten, ihre Füße sind teilweise von einer Kiste verdeckt; Mara wirkt sehr ruhig mit leichtem Lächeln; Denis hält eine Pistole statt eines Gewehrs.

@@ -1,34 +1,32 @@
-# Emil Strandberg: Spielkarten
+# Marco Villalba: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Emil Strandberg
-Nr: 161
-Listen: Band 2 Mission 1 Kestrel 300; Band 2 Mission 2 Kestrel 300; Band 2 Mission 3 Kestrel 300; Band 2 Mission 4 Kestrel 300; Band 2 Mission 5 Kestrel 300
-Unterzeile: Kestrel Colonial Force · Fireflies Clandestine Demo Squad
-Ausweis: emil-strandberg-ausweis
-Rolle: Ruhiger Retter | Ruhiger Firefly, holt Kameraden raus.
-Rolle: Nahkampf-Tipp | MP nah, Panzerfaust und Ladung bereit. | shield
+Name: Marco Villalba
+Nr: 165
+Listen: Band 3 Mission 2 Liste 300
+Unterzeile: Nomads · Coyotes, Recon And Maneuver Team
+Ausweis: marco-villalba-ausweis
+Rolle: Der Kundschafter | Lockerer Späher achtet auf Ausgänge.
+Rolle: Fern und nah | Gewehr fern, Pistole und Sprengung nah. | shield
 Rolle: Befehl | Deiner geht in den Team-Topf.
 Wert: MOV | 4-4 | Inch
 Wert: BS | 13 | Schuss
 Wert: PH | 11 | Körper
 Wert: WIP | 13 | Kopf
 Wert: ARM | 2 | Panzer
-Klein: CC 17 · BTS 6 · VITA 1 · S 2 · 19 Pkt · 0 SWC
-Waffe: - | Submachine Gun · 3 Würfel | g 1 16 0–8″ ; g 1 13 8–16″ ; y 1 10 16–24″ ; o 1 7 24–32″ ; x 1 ✕ weiter
-Waffe: - | Panzerfaust · 1 Würfel | y 1 10 0–8″ ; g 1 13 8–16″ ; g 1 16 16–32″ ; y 1 10 32–48″ ; x 1 ✕ weiter
-Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Submachine Gun ≤ 7 + ARM · Panzerfaust ≤ 6 + ARM/2, 3 Würfe
+Klein: CC 15 · BTS 6 · VITA 1 · S 2 · 33 Pkt · 0 SWC
+Waffe: - | MULTI Marksman Rifle · 3 Würfel | y 1 10 0–8″ ; g 1 16 8–24″ ; y 1 10 24–40″ ; o 1 7 40–48″ ; x 1 ✕ weiter
+Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: MULTI Marksman Rifle ≤ 7 + ARM/2
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Emil Strandberg · 2 kurze oder 1 lange Aktion
+Unterzeile: Marco Villalba · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 4″ | 2 × Move: 4″ + 4″ | MOV 4-4
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
-Kachel: shoot | Submachine Gun | BS Attack | rot | ≤16 | 0–8″ · 3 Würfel | BS 13 | -
-Kachel: shoot | Panzerfaust | BS Attack | rot | ≤16 | 16–32″ · 1 Würfel | BS 13 | -
-Kachel: cc | Nahkampf | CC Attack | orange | ≤17 | nur Base an Base | CC 17
+Kachel: shoot | MULTI Marksman Rifle | BS Attack | rot | ≤16 | 8–24″ · 3 Würfel | BS 13 | -
+Kachel: cc | Nahkampf | CC Attack | orange | ≤15 | nur Base an Base | CC 15
 Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
 Kachel: reset | Reset | Reset | blau | ≤13 | gegen Hacker | WIP 13
 Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -
@@ -44,9 +42,8 @@ Unterzeile: Feind handelt · du wählst 1 · kostet nichts
 Schritte: Siehst du ihn? ; Wähle 1 ; Würfeln
 Kachel: idle | Nichts | Idle | grau | — | nicht auffallen | -
 Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
-Kachel: shoot | Submachine Gun | BS Attack | rot | ≤16 | 0–8″ · 1 Würfel | BS 13 | -
-Kachel: shoot | Panzerfaust | BS Attack | rot | ≤16 | 16–32″ · 1 Würfel | BS 13 | -
-Kachel: cc | Nahkampf | CC Attack | orange | ≤17 | nur Base an Base | CC 17
+Kachel: shoot | MULTI Marksman Rifle | BS Attack | rot | ≤16 | 8–24″ · 1 Würfel | BS 13 | -
+Kachel: cc | Nahkampf | CC Attack | orange | ≤15 | nur Base an Base | CC 15
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
 Kachel: reset | Reset | Reset | blau | ≤13 | gegen Hacker | WIP 13
 Kachel: shield | Getroffen | Saving Roll | blau | ≤9 | gegen Gewehr, Deckung 12 | ARM 2
@@ -56,7 +53,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Emil Strandberg.
+1. Nimm **1 Befehl** und aktiviere Marco Villalba.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -74,7 +71,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Emil Strandberg ans Ziel.
+3. Stell Marco Villalba ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
@@ -100,7 +97,7 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Emil Strandberg bleibt stehen.
+- Passt die Weite nicht: Marco Villalba bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -118,53 +115,35 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 ## Ich bin dran | Vorsichtig bewegen | Cautious Movement | move | blau | 4″ | lang · keine Reaktion | Ich will ungesehen weiter | MOV:4-4 | LANG | -
 
 ### Darf ich?
-- **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker.
+- **Start und Ziel** liegen außerhalb der Sicht aller Feinde und Feindmarker und ihrer Kontrollzone (8″).
 - Du bist nicht markiert (Targeted).
 
-**Stealth:** Kontrollzonen und Hackbereiche der Feinde stören nicht.
 
 ### Wirkung
 Bis 4″ bewegen, und **niemand darf reagieren**.
 
-## Ich bin dran | Schießen: Submachine Gun | BS Attack | shoot | rot | ≤16 | 3 Würfel | Ich will mit Submachine Gun schießen | BS:13 | KURZ | -
+## Ich bin dran | Schießen: MULTI Marksman Rifle | BS Attack | shoot | rot | ≤16 | 3 Würfel | Ich will mit MULTI Marksman Rifle schießen | BS:13 | KURZ | -
 
 ### Darf ich?
-- Emil Strandberg **sieht** das Ziel und ist nicht im Nahkampf.
-
-### Meine Zahl
-| Entfernung | Ziel offen | in Deckung |
-|---|---|---|
-| 0–8″ | **16** | 13 |
-| 8–16″ | **13** | 10 |
-| 16–24″ | **10** | 7 |
-| 24–32″ | **7** | 4 |
-
-### Nach dem Treffer
-- Je Treffer rettet das Ziel: W20 **≤ 7 + ARM**, in Deckung +3.
-- Army-Zusatz: **BS Attack (SR-1)**
-
-## Ich bin dran | Schießen: Panzerfaust | BS Attack | shoot | rot | ≤16 | 1 Würfel | Ich will mit Panzerfaust schießen | BS:13 | KURZ | -
-
-### Darf ich?
-- Emil Strandberg **sieht** das Ziel und ist nicht im Nahkampf.
+- Marco Villalba **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
 | 0–8″ | **10** | 7 |
-| 8–16″ | **13** | 10 |
-| 16–32″ | **16** | 13 |
-| 32–48″ | **10** | 7 |
+| 8–24″ | **16** | 13 |
+| 24–40″ | **10** | 7 |
+| 40–48″ | **7** | 4 |
 
 ### Nach dem Treffer
-- Je Treffer rettet das Ziel: W20 **≤ 6 + ARM/2, 3 Würfe**, in Deckung +3.
-- Army-Zusatz: **BS Attack (SR-1)**
+- Je Treffer rettet das Ziel: W20 **≤ 7 + ARM/2**, in Deckung +3.
+- Army-Zusatz: **BS Attack (+1SD)**
 
 ## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤13 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:13 | LANG | -
 
 ### So geht's
-1. „Unterdrückungsfeuer“ mit **Submachine Gun** ansagen. Kein Wurf.
-2. Marker neben Emil Strandberg legen.
+1. „Unterdrückungsfeuer“ mit **MULTI Marksman Rifle** ansagen. Kein Wurf.
+2. Marker neben Marco Villalba legen.
 3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
 
 | Entfernung | Ziel offen | in Deckung |
@@ -175,7 +154,7 @@ Bis 4″ bewegen, und **niemand darf reagieren**.
 Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 
 ### Wann ist es vorbei?
-- Du gibst Emil Strandberg wieder einen Befehl oder reagierst anders.
+- Du gibst Marco Villalba wieder einen Befehl oder reagierst anders.
 - Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤16 | kurz · WIP-Wurf | Da ist ein getarnter Marker | WIP:13 | KURZ | -
@@ -187,12 +166,21 @@ Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 | 32–48″ | **10** | **7** |
 | 48–96″ | **7** | **4** |
 
-## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤17 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:17 | KURZ | -
+## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤15 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:15 | KURZ | -
 
 ### So geht's
 1. Die Bases **berühren** sich.
-2. W20 ≤ **17** ist ein Treffer.
+2. W20 ≤ **15** ist ein Treffer.
 3. Das Ziel rettet: W20 **≤ 6 + ARM/2, 3 Würfe** (D-Charges).
+
+## Ich bin dran | Ziel markieren | Forward Observer | eye | orange | ≤13 | kurz oder Reaktion | Ich will ein Ziel markieren | WIP:13 | KURZ | -
+
+| Entfernung | Meine Zahl |
+|---|---|
+| bis 24″ | **13** (2 Würfel im eigenen Zug) |
+| 24–48″ | **10** |
+
+Erfolg: Das Ziel ist **markiert** (Targeted). Wer darauf schießt, hat **+3**.
 
 ## Ich bin dran | Hinlegen und Deckung | Prone / Partial Cover | shield | blau | −3 | für den Schützen | Ich will mich schützen | - | - | -
 
@@ -209,7 +197,7 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 | Lage | Was geht |
 |---|---|
-| Emil Strandberg **sieht** ihn | alles auf der Reaktionskarte |
+| Marco Villalba **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 
@@ -277,76 +265,49 @@ WIP-Wurf ≤ **13**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** s
 | 2. | sonst bis 2″ in Deckung |
 | 3. | sonst hinlegen |
 
-## Ich bin dran | Fireteam bilden | Fireteam | move | orange | 3 | Figuren höchstens | Mit wem gehe ich als Team? | - | - | -
+## Ich bin dran | Vorgeschoben starten | Forward Deployment | move | grün | +4″ | über die Aufstellzone hinaus | Wie weit vorne darf ich starten? | - | - | -
 
-**KESTREL Fireteams** (Duo (2), Haris (3)): Griffin, Firefly, Hetkari.
-
-**ARMORED Fireteams** (Duo (2)): Tikbalang, Squalo Mk-II, Maximus Optimate, Firefly, Bulleteer.
-
-### So geht's
-- Beim Aufstellen einen **Anführer** markieren. Später kostet ein neues Team 1 Command-Token.
-- **1 regulärer Befehl** aktiviert das ganze Team.
-- Alle bleiben in der Kontrollzone (8″) des Anführers.
-- Bewegen, Ausweichen und Reset machen alle. Alles andere macht nur der Anführer.
-
-## Ich bin dran | Fireteam Boni | Fireteam Bonuses | shield | orange | + | gelten zusammen | Was bringt mir das Team? | - | - | -
-
-| Stufe | Dafür nötig | Bonus für alle |
-|---|---|---|
-| 1 | verschiedene Einheiten | ein Befehl für alle |
-| 2 | 2 aus derselben Einheit | Schießen: 1 Würfel mehr, 1 streichen |
-| 3 | 3 aus derselben Einheit | +3 Entdecken, +1 Ausweichen |
-
-### Das Team endet oder du fliegst raus
-- Anführer bewusstlos, tot oder abgeschnitten: Team aufgelöst.
-- Du bist weiter als 8″ vom Anführer weg.
-- Du gehst in Unterdrückungsfeuer oder wirst zum Marker.
-- Du sagst eine andere Reaktion an als das Team.
-
-Zurück kannst du am Ende der nächsten Statusphase, wenn du wieder nah genug bist.
+Du darfst **+4″** weiter vorne aufgestellt werden als deine Aufstellzone. Nicht Base an Base mit Feinden oder Missionszielen.
 
 ## Ich bin dran | Schuss-Extra | BS Attack | shoot | rot | + | gilt beim Schießen | Was ist an meinem Schuss besonders? | - | - | -
 
-- **SR−1:** Das Ziel hat beim Retten −1.
+- **+1SD:** Du wirfst 1 Würfel mehr und streichst danach 1. Nicht bei langen Aktionen.
 
-## Ich bin dran | Repeater legen | Deployable Repeater | reset | violett | 3 | Stück im Spiel | Ich lege einen Repeater | - | KURZ | -
+## Ich bin dran | Spezialvisier | Multispectral Visor L1 | eye | blau | +3 | gegen Tarnung und Rauch | Das Ziel ist getarnt oder im Rauch | - | - | -
 
-Kurze Aktion „Gerät ablegen“. Er erweitert den Hackbereich deiner Hacker um **8″** um den Marker. Er hat STR 1.
+| Gegen | Dein Abzug |
+|---|---|
+| Mimetism (−3) | 0 |
+| Mimetism (−6) | −3 |
 
-## Ich bin dran | Unteroffizier | NCO | idle | blau | +1 | Befehl vom Lieutenant | Darf ich den Lt-Befehl nutzen? | - | - | -
+Du kannst auch **durch Rauch** sehen, mit −6.
 
-Du darfst den besonderen Befehl des Lieutenants als taktischen Befehl selbst verwenden.
+## Der Feind handelt | Ausweich-Extra | Dodge | dodge | violett | + | gilt beim Ausweichen | Was kann ich beim Ausweichen extra? | - | - | -
 
-## Ich bin dran | Schleichen | Stealth | move | grün | ✓ | nur in deinem Zug | Ich will unbemerkt näher | - | - | -
+- **ARM +3:** Weichst du aus und wirst trotzdem getroffen, rettest du mit ARM +3.
 
-- Bei Bewegen oder Nichts reagiert nur, wer dich **sieht**.
-- Vorsichtig bewegen geht auch in feindlichen Kontrollzonen und Hackbereichen.
-- Nicht gegen Sixth Sense, Combat Instinct oder Minen. Nicht, wenn du markiert bist.
+## Mir passiert etwas | Alter Haudegen | Warhorse | shield | blau | ✓ | bleibt einsatzbereit | Der Lieutenant ist weg | - | - | -
 
-## Der Feind handelt | Albedo | Albedo | shield | blau | −6 | für Visiere | Jemand zielt mit Spezialvisier | - | - | -
-
-Feinde mit Multispektralvisier oder Marksmanship haben **−6**, wenn sie auf dich schießen oder dich entdecken wollen.
-
-## Mir passiert etwas | Immunität | Immunity | shield | grün | ✓ | Shock | Wirkt die Spezialmunition? | - | - | -
-
-Gegen **Shock** gilt: Der Treffer zählt wie normale Munition, ohne Sonderwirkung. Bei einem Kritischen machst du den Zusatzwurf trotzdem. Nicht gegen Hackerangriffe.
+- Du bleibst **regulär**, auch ohne Lieutenant und beim Rückzug.
+- Du kannst nicht abgeschnitten (Isolated) werden.
+- Schuss-Abzüge von Gegnern (BS Attack −X) wirken nicht.
 
 ## Mir passiert etwas | Was kann ich noch? | Skills | idle | blau | + | steht so in der Army | Habe ich Besonderes? | - | - | -
 
 ### Fähigkeiten
-- BS Attack (SR-1)
-- Immunity (Shock)
-- Stealth
-- NCO
+- BS Attack (+1SD)
+- Dodge (ARM +3)
+- Warhorse
+- Forward Observer
 - Terrain (Total)
+- Forward Deployment (+4″)
 
 ### Ausrüstung
-- Albedo (-6)
-- Deployable Repeater
+- Multispectral Visor L1
 
 ### Weitere Waffen
 - D-Charges
-- Pistol
+- Boarding Pistol
 - CC Weapon
 
 Zu Waffen ohne eigene Karte stehen die Regeln im Infinity-Wiki.

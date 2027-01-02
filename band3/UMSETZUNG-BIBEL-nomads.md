@@ -66,7 +66,7 @@ tot im Cube, ungehörte Sprachnachricht, lacht zu laut, Angst vor
 Stille), **Ilya Sorokin** (Grenzer, MULTI Sniper, Ex-Mönch, zitiert
 Psalmen falsch, Zittern nur nach dem Schuss), **Carmen Ruiz** (Mobile
 Brigada, Tochter Alba, 10, an Bord, Knie kaputt, flucht liebevoll),
-**Rafael „Nulo“ Ibáñez** (Spektr Hacker, sieht alles, sagt nichts,
+**Joaquín „Nulo“ Ibáñez** (Spektr Hacker, sieht alles, sagt nichts,
 verliebt in Vera, Schulden bei Tunguska).
 Gruppe 2 — **Tobias Rehn**, **Pablo Reyes** (jung, idealistisch,
 Solanas Neffe, will Held sein, lernt Preise), **Inés Duarte** (älter,
@@ -98,7 +98,7 @@ Schrank), **Yara Solano und Noa** (der Grund, warum Elena die Liste
 schickte; Noa ist ein Kind, kein Punkt, keine Akte), **Dmitri Kholod**
 (Tunguska, kauft Schulden und Familien, Stimme/Akte/Anrufe, keine eigene
 Charakterbuch-Figur), **Claire Vasseur** (O-12, Vorschrift mit
-Briefkopf), das **Audit-Team**: Juristin, Jonas Reber, Piotr Lan, Marek
+Briefkopf), das **Audit-Team**: Juristin, Florian Reber, Piotr Lan, Marek
 (Scharfschütze; sein Warnschuss streifte Nadia). Audit-Team ist
 Auto-Player in Mission 4/5, nicht in den Spielerlisten. A5-Spielkarten
 entstehen aus `charakterbuch/CHARAKTERBUCH.md`, nicht aus dieser Bibel;
@@ -173,7 +173,7 @@ Haupttrack-Manuskript, auch wo sie unbequem sind.
 - Akt 2: Kholods Stimme ohne Körper — Audit in 48 Stunden, Datenkern
   versiegeln, Liste vorlegen, vierzehn Personen zur Befragung, die
   fünfzehnte interessiert ihn besonders. Persönliche Angebote an jedes
-  Comlog (Schulden kaufen, Familien entlasten; Frau Alvarez mit den
+  Comlog (Schulden kaufen, Familien entlasten; Frau Medina mit den
   Zwillingen, Sektion C, als Beispiel und Beweis, dass Kholod nicht
   blufft). Spur Mario: Quartierbuch, herausgerissene Seite, gefaltete
   Uniform ohne Rang, alte Routen, Elena, Tochter auf Corregidor.
@@ -185,7 +185,7 @@ Haupttrack-Manuskript, auch wo sie unbequem sind.
   vorbereiten vs. Abbruch), das Team zerfällt in die Gruppen der Liste
   und wächst als Haushalt wieder zusammen. Sabotage/Anschlag an Bord
   (Rauch, Korridor B als Engpass, Evakuierung der Familien aus Sektion
-  C, Frau Alvarez mit den Zwillingen): Verletzte mit Namen, **kein
+  C, Frau Medina mit den Zwillingen): Verletzte mit Namen, **kein
   Toter in diesem Akt**, keine Hauptfigur stirbt vor Akt 5. Vera findet
   die Wanze im Wartungsschacht über Elenas Küche; Rafael belegt:
   Sandro Vey, von Mario gefeuert, weil er Routen verkaufte, kannte den
@@ -194,7 +194,7 @@ Haupttrack-Manuskript, auch wo sie unbequem sind.
   ALEPH im Hintergrund, O-12 als Drohung mit Briefkopf. Aktende:
   Audit-Team dockt an / steht in der Messe, die Liste ist Beweisstück
   auf dem Tisch zwischen Suppe und Kerze.
-- Akt 4: Audit-Team an Bord (Juristin, Jonas Reber, Piotr Lan, Marek).
+- Akt 4: Audit-Team an Bord (Juristin, Florian Reber, Piotr Lan, Marek).
   Anselm in seiner Nische vor der Kapelle, Mk12 gesenkt; der Schuss, der
   nicht fällt, ist seiner — **Marek schießt**: Warnschuss in die Wand
   über Anselms Nische, als Anselm sich bewegt, um Nadia Platz zu
@@ -220,7 +220,7 @@ Haupttrack-Manuskript, auch wo sie unbequem sind.
   Zustandsblatt `band3/ZUSTANDSBLATT-NOMADS.md`). Epilog 280 bedingt je
   Stufe: **Vorschrift** (Liste/Akten an O-12, Team festgehalten und
   zerstreut, Funmis Sprachnachricht als Beweismittel versiegelt und
-  ungehört, Frau Alvarez gekauft mit Verfahrensstempel, Noas Akte ein
+  ungehört, Frau Medina gekauft mit Verfahrensstempel, Noas Akte ein
   Vorgang), **Preis** (Kern und Liste an Tunguska, Schulden gelöscht,
   Funmis Nachricht gehört Nadia und bleibt ungehört, Noa aus den
   Registern verschwunden, solange sich Suchen nicht lohnt, Seelen
@@ -265,7 +265,7 @@ niemand öffnet den Waffen-Schrank. Auto-Player: Kholod und A-12 nur
 **Akt 2 — Mario (57–112).** Die vierzehn suchen den Mann, der sie
 bezahlte und sich strich: Quartierbuch, herausgerissene Seite, Uniform
 ohne Rang, Bakunin-Kapelle gegen Corregidor-Messe, Tunguska-Konten,
-Kholods persönliche Angebote an jedes Comlog und Frau Alvarez als
+Kholods persönliche Angebote an jedes Comlog und Frau Medina als
 gekauftes Beispiel. Nadia und Funmis ungehörte Nachricht, Rafael und
 seine Zinsen, Carmen und Alba, Inés und ihre Mutter, die Namen
 vergisst. *Wendepunkt:* Mario wurde nicht genommen, er ist gegangen —
@@ -302,7 +302,7 @@ Lucia und Tobias unterschreiben zum ersten Mal denselben Befehl, ohne
 zu wissen, ob Mario genau das wollte oder genau das verhindern.
 *Mission 4:* Sin-Eater-Stellung (Korridor/Kapelle), Kinder an Bord,
 Evakuierung der Messe, Carmen Knie, Ilya/Ruth ohne Schuss; Auto-Player:
-Audit-Team als Figuren (Juristin, Jonas Reber, Piotr Lan, Marek),
+Audit-Team als Figuren (Juristin, Florian Reber, Piotr Lan, Marek),
 Kholods Angebot, A-12 im Kern.
 
 **Akt 5 — 293 Punkte (225–280).** Was ein Team in Menschen kostet. Kern

@@ -28,7 +28,7 @@ Elena stellte den Reis vom Herd. „Drei Leute wollen denselben Topf“, sagte s
 
 ## 226
 
-Kholod erschien nicht als Bild, nur als Stimme. Tunguska-Leute, hatte Rafael „Nulo“ Ibáñez gesagt, zeigten ihr Gesicht nur, wenn es Teil des Preises war. „Leutnantin Voss“, sagte die Stimme. „Sie lesen Namen. Das ist selten und, verzeihen Sie, ineffizient. Ich biete Ihnen Effizienz an.“
+Kholod erschien nicht als Bild, nur als Stimme. Tunguska-Leute, hatte Joaquín „Nulo“ Ibáñez gesagt, zeigten ihr Gesicht nur, wenn es Teil des Preises war. „Leutnantin Voss“, sagte die Stimme. „Sie lesen Namen. Das ist selten und, verzeihen Sie, ineffizient. Ich biete Ihnen Effizienz an.“
 
 „Sie bieten mir einen Kauf an.“
 
@@ -128,7 +128,7 @@ Kholods Angebot kam schriftlich, als niemand mehr so tun konnte, als wäre es nu
 
 „Nein, Schatz“, sagte Inés Duarte, älter, trockener Humor, die ihre Mutter an Bord pflegte und ungern und gut schoss. „Lösegeld zahlt man für Geiseln. Wir wären die Ware und der Preis zugleich. Das ist effizienter. Kholod würde das Wort mögen.“
 
-Nadia lachte zu laut und hörte abrupt auf. Ihre Mutter stand in der Akte. Rafael „Nulo“ Ibáñez sah auf seine Hände; seine Schulden standen direkt bei Tunguska, und jeder im Raum wusste es, und keiner sagte es, was eine Form von Liebe war. Vera Antonova drehte einen fremden Knopf zwischen den Fingern. Céleste Arnaud, Reverend Moira, sagte: „Ich hasse Lügen. Auch eigene. Also sage ich es laut: Ein Teil von mir will unterschreiben. Schulden weg, Kind sicher, Schiff ruhig. Der andere Teil weiß, was Seelen kosten, wenn man sie versiegelt nennt.“
+Nadia lachte zu laut und hörte abrupt auf. Ihre Mutter stand in der Akte. Joaquín „Nulo“ Ibáñez sah auf seine Hände; seine Schulden standen direkt bei Tunguska, und jeder im Raum wusste es, und keiner sagte es, was eine Form von Liebe war. Vera Antonova drehte einen fremden Knopf zwischen den Fingern. Céleste Arnaud, Reverend Moira, sagte: „Ich hasse Lügen. Auch eigene. Also sage ich es laut: Ein Teil von mir will unterschreiben. Schulden weg, Kind sicher, Schiff ruhig. Der andere Teil weiß, was Seelen kosten, wenn man sie versiegelt nennt.“
 
 Miriam Kade, Ärztin und Priesterin, sah sie an. „Wenigstens bist du ehrlich, Schwester.“ — „Nenn mich nicht Schwester, wenn du mich meinst, Miriam. Nenn mich Schwester, wenn du es meinst.“ Es war Streit und Versöhnung in einem Atemzug, wie immer bei den beiden.
 

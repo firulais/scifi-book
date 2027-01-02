@@ -150,7 +150,7 @@ Missionsbuch). Geändert nur Markdown, nichts hochgeladen, kein HTML/PDF gebaut.
   Namen/Was Menschen heilen; Wegwerfagenten/Wegwerfvolk; Samen/Samen;
   Was rettet und tötet/Was tötet und rettet).
 - Volle Namen im Lesertext: Yara und Noa Solano, Tomas Voss, Selin Yilmaz,
-  Aisha Adeyemi, June Alvarez, Hauptmann Esteban Ibarra, Othae als
+  Aisha Adeyemi, June Park, Hauptmann Esteban Ibarra, Othae als
   Samenwächter (mit Hinweis: PanOceania kennt seinen Namen im Roman nicht).
 - Sprache: „Zusatziel“ → „Zusatzziel“, Zielüberschriften eindeutig
   („zwei Ziele zu je 3/2 Punkten“), Mission 1 „Preis“ verweist auf

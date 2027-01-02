@@ -10,7 +10,7 @@ Wie man liest und würfelt, steht am Anfang von Akt 1.
 
 Porto Azul roch nach Salz, Diesel und nassem Beton. Vom Dach der Klinik sah Sela Armitage, wie Mara Voss in der ORC-Rüstung die Evakuierungslinie abschritt: zu groß für die Türen, zu schwer für den aufgeweichten Boden, und doch der einzige Punkt, an dem die Wartenden nicht in Panik gerieten. Denis Adeyemi saß unter einer Plane an seinem Deck. Lina Park lachte mit einem Kind, dem sie ihren trockenen Ärmel über den Kopf gelegt hatte.
 
-Dann meldete Kian Osei aus dem Hafen: „Bewaffnete am Osttor. Keine Uniformen. Sie gehen nicht auf die Lager zu, Sela. Sie gehen auf die Klinik zu.“
+Dann meldete Kian Boateng aus dem Hafen: „Bewaffnete am Osttor. Keine Uniformen. Sie gehen nicht auf die Lager zu, Sela. Sie gehen auf die Klinik zu.“
 
 Milo Ferreira stand neben ihr, Deva, Verbindungsoffizier, gebaut für Gespräche, nicht für Schlamm und Blut. „SSS-Anweisung lautet beobachten, dokumentieren, keine Partei ergreifen“, sagte er leise. „Wenn wir warnen, stehen wir in ihrem Bericht.“
 
@@ -593,7 +593,7 @@ Mara nickte. „Dann gehen wir. Als Zeugen, nicht als Unterschrift.“
 
 Die Cube-Jäger versuchten es noch einmal, diesmal über die Dächer. Kian meldete sich aus dem Rauch, Prisha ließ DAK-7 die Tür decken, und Sela kämpfte Seite an Seite mit PanO-Soldaten, deren Namen sie nicht kannte.
 
-Ein Angreifer starb an der Ambulanz; Sela las später seinen Namen von seiner Marke: Rui Costa, neunzehn, aus Porto Azul selbst. Kein Tod ohne Namen — auch nicht auf der falschen Seite. DAK-7 verlor einen Arm und blieb stehen, bis Prisha sie abschaltete. Als es still wurde, roch die Straße nach Regen und verbranntem Kunststoff.
+Ein Angreifer starb an der Ambulanz; Sela las später seinen Namen von seiner Marke: Armando Sampedro, neunzehn, aus Porto Azul selbst. Kein Tod ohne Namen — auch nicht auf der falschen Seite. DAK-7 verlor einen Arm und blieb stehen, bis Prisha sie abschaltete. Als es still wurde, roch die Straße nach Regen und verbranntem Kunststoff.
 
 Mara hielt die Linie vorne, sichtbar, wie es der Handel verlangte. Denis hackte hinter ihr, Lina lag auf der Trage mit Namen statt Nummer, June hielt eine Kapsel oder eine Nachricht, Tomas wartete auf Behandlung, Ibarra auf Unterschrift, Braga auf den richtigen Moment zu warnen.
 
@@ -612,7 +612,7 @@ Eintrag geschafft: Zeit+1
 **[2]** Sela lässt Kian die Dächer sichern und Namen der Toten lesen. [Gedenkliste; Beziehung: Kian] → 151
 **[3]** Sela lässt Prisha DAK-7 reparieren und Kinder zählen. [Beziehung: Prisha +1; Beziehung: DAK-7] → 152
 **[4]** Sela lässt Milo Zeugen schaffen: Satz, Namen, Linie. [Ruf: ALEPH; Schuld: Milo] → 153
-**[5]** Sela sichert Rui Costas Namen, auch auf der falschen Seite. [Gedenkliste: Rui Costa] → 154
+**[5]** Sela sichert Armando Sampedros Namen, auch auf der falschen Seite. [Gedenkliste: Armando Sampedro] → 154
 
 ## 150
 
@@ -630,7 +630,7 @@ Mara hasste es und brauchte es. Sichtbarkeit war Preis und Nutzen, und hinter ih
 
 ## 151
 
-Kian sicherte die Dächer und las die Namen der Toten, wie er es am Silo getan hatte: Marke umdrehen, Name aufschreiben, unbekannt, bis jemand ihn kannte. „Rui Costa, neunzehn, Porto Azul. Ein anderer ohne Namen, Foto in der Jacke. Ich schreibe ihn als unbekannt, bis wir es besser wissen.“
+Kian sicherte die Dächer und las die Namen der Toten, wie er es am Silo getan hatte: Marke umdrehen, Name aufschreiben, unbekannt, bis jemand ihn kannte. „Armando Sampedro, neunzehn, Porto Azul. Ein anderer ohne Namen, Foto in der Jacke. Ich schreibe ihn als unbekannt, bis wir es besser wissen.“
 
 Denis schrieb es in Papier. Sela schrieb es in ihr Protokoll. Zwei Listen trugen jetzt auch die falsche Seite, weil kein Tod ohne Namen keine Regel war, die man nur für Freunde anwandte.
 
@@ -646,7 +646,7 @@ Prisha reparierte DAK-7s Arm mit Händen, die nicht zitterten, während die Remo
 
 „Sieben“, sagte Sela. „Was haben Sie heute gezählt?“
 
-„Kinder, die leben. Lina Park, die starb. June, die hört. Mara, die entscheidet. Denis, der sieht. Rui Costa, neunzehn, falsche Seite, Name vermerkt. Dank vermerkt. Bitte vermerkt.“
+„Kinder, die leben. Lina Park, die starb. June, die hört. Mara, die entscheidet. Denis, der sieht. Armando Sampedro, neunzehn, falsche Seite, Name vermerkt. Dank vermerkt. Bitte vermerkt.“
 
 Sela schrieb Siebens Zählung in ihr Protokoll und ließ die Delle am Arm unerwähnt, weil Prisha sie sichtbar gelassen hatte.
 
@@ -666,13 +666,13 @@ Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer r
 
 ## 154
 
-Sela las Rui Costas Namen von seiner Marke: neunzehn, aus Porto Azul selbst, Cube-Jäger, Fahrer mit Schulden vielleicht, Sohn von jemandem sicher. Sie schrieb ihn in ihr Protokoll, auch auf der falschen Seite.
+Sela las Armando Sampedros Namen von seiner Marke: neunzehn, aus Porto Azul selbst, Cube-Jäger, Fahrer mit Schulden vielleicht, Sohn von jemandem sicher. Sie schrieb ihn in ihr Protokoll, auch auf der falschen Seite.
 
 Denis schrieb ihn in Papier. Kian fotografierte die Marke, bevor er sie zurücklegte. Prisha deckte ihn zu, langsam, wie Selin Lina zugedeckt hatte, weil Würde keine Seite kannte.
 
 „Er wollte das hier vielleicht auch nicht“, sagte Kian leise. „Wie Tiago. Wie Nuno Carvalho. Fahrer mit Schulden, Listen mit Unterschriften.“
 
-„Dann schreiben wir das auf“, sagte Sela. „Rui Costa, neunzehn, Porto Azul. Nicht nur Angreifer. Mensch. Mit Namen, mit Zeugen, mit Preis.“
+„Dann schreiben wir das auf“, sagte Sela. „Armando Sampedro, neunzehn, Porto Azul. Nicht nur Angreifer. Mensch. Mit Namen, mit Zeugen, mit Preis.“
 
 Mara stand daneben, bloße Hand leer, die Hand in der Tasche, und nickte. Manche Listen lebten, weil sie vorgelesen wurden, auch für die falsche Seite.
 
@@ -748,7 +748,7 @@ Prisha und Kian sicherten die Linie, während Sela entschied, wie sie es immer t
 
 „Kinder leben, Lina starb, June verwahrt, Mara unterschreibt nicht, Ibarra wartet, Braga warnt langsam“, sagte Prisha.
 
-„Dächer frei, Namen gelesen, Rui Costa neunzehn, Unbekannt wartet auf seinen Namen“, sagte Kian.
+„Dächer frei, Namen gelesen, Armando Sampedro neunzehn, Unbekannt wartet auf seinen Namen“, sagte Kian.
 
 DAK-7 sagte: „Team vollständig. Namen vermerkt. Dank vermerkt. Bitte vermerkt.“
 
@@ -857,7 +857,7 @@ Das Team sammelte sich im Morgengrauen: Kian putzte seine Stiefel, Prisha zählt
 
 „Bilanz“, sagte Sela. „Was hat diese Nacht gekostet?“
 
-„Lina Park“, sagte Prisha. „Und Jorge Almeida vorher, Rui Costa auf der falschen Seite, Namen, die wir gelesen haben, statt sie wegzuschreiben.“
+„Lina Park“, sagte Prisha. „Und Jorge Falcão vorher, Armando Sampedro auf der falschen Seite, Namen, die wir gelesen haben, statt sie wegzuschreiben.“
 
 „Politisch: SSS als Zeugin, PanO als Täter, ALEPH als Beobachterin, die eingegriffen hat“, sagte Milo.
 

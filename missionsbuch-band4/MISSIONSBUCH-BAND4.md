@@ -142,7 +142,7 @@ Zielscheiben. Hauptmann Esteban Ibarra unterschreibt schnell, Oberst
 Helena Braga langsam und warnend — beide sind Auto-Player, keine
 Spielfiguren.
 
-**ALEPH SSS — Selas Team:** Sela Armitage (Anführerin), Kian Osei
+**ALEPH SSS — Selas Team:** Sela Armitage (Anführerin), Kian Boateng
 (Aufklärer), Prisha Nair (Ärztin/Ingenieurin), DAK-7 (Kampf-Remote,
 nennt sich „Sieben“), Milo Ferreira (Deva-Verbindungsoffizier, Mensch in
 ALEPH-Diensten). Alle Figuren findest du im Charakterbuch.
@@ -535,9 +535,9 @@ Mission.
 
 ## Briefing ALEPH SSS
 
-Im ALEPH-Roman heißt der junge Mann an der Linie **Rui Tavares** und
-seine Schwester **Ana**; am Tisch ist es derselbe S1-Marker wie PanOs
-Rui Correia und seine Schwester. Sela macht Mara ein faires Angebot, und sie meint es fair: Schutz,
+Im ALEPH-Roman heißt der junge Mann an der Linie **Nelson Tavares** und
+seine Schwester **Graça**; am Tisch ist es derselbe S1-Marker wie PanOs
+Vítor Correia und seine Schwester. Sela macht Mara ein faires Angebot, und sie meint es fair: Schutz,
 Arbeit, ein Weg zur Cube-Lizenz für Lina — ohne die Lüge, die PanO ihr
 verkauft hat. Ihr Team hält dieselbe Linie, sichert dasselbe Tor,
 denselben Cube, dieselben Zivilisten, weil die Angreifer keine
@@ -554,10 +554,10 @@ noch das andere — sie will, dass Mara geht und leben kann.
   kontrollieren. — **3 Punkte**
 - ☐ PanO / ☐ ALEPH — **P2 Linas Cube an June Park übergeben.** —
   **3 Punkte**
-- ☐ PanO / ☐ ALEPH — **S1 Rui Correia und seine Schwester** an der Linie in Sicherheit
+- ☐ PanO / ☐ ALEPH — **S1 Vítor Correia und seine Schwester** an der Linie in Sicherheit
   bringen (CivEvac). — **2 Punkte**
 - ☐ PanO / ☐ ALEPH — **S2 Kanal zu Ruis Schwester öffnen**
-  (Funkkonsole; ALEPH: zu Ana Tavares). — **2 Punkte**
+  (Funkkonsole; ALEPH: zu Graça Vilar). — **2 Punkte**
 - ☐ **Classified, geheim, 1 Punkt.**
 
 **Gesamt: maximal 11 Zielpunkte je Seite (6 + 4 + 1).**
@@ -568,9 +568,9 @@ noch das andere — sie will, dass Mara geht und leben kann.
 |---|---|---|---|---|
 | P1 Evakuierungstor | jede bewaffnete Figur (nicht Mara) | Stellung halten | keiner | Ende Runde 3: dein Team kontrolliert P1 |
 | P2 Cube an June | jede Figur trägt; Übergabe in Basenkontakt zu June | aufnehmen, tragen, übergeben | keiner | Ende Runde 3: June hat den Cube (Chip bei June) und ist mit der übergebenden Figur in deren Zone — nur das übergebende Team zählt P2 |
-| S1 Rui Correia + Schwester | jede Figur (max. 2 je Kontaktfigur); Mara kann Rui per Gespräch lösen | Gespräch mit Rui (Mara) oder mitnehmen (CivEvac) | W20 ≤ WIP 12 nur für Maras Gespräch, sonst keiner | Ende Runde 3: Rui und seine Schwester mit deiner Figur in deiner Zone; Maras gelungenes Gespräch zählt als Kontakt für beide |
+| S1 Vítor Correia + Schwester | jede Figur (max. 2 je Kontaktfigur); Mara kann Rui per Gespräch lösen | Gespräch mit Rui (Mara) oder mitnehmen (CivEvac) | W20 ≤ WIP 12 nur für Maras Gespräch, sonst keiner | Ende Runde 3: Rui und seine Schwester mit deiner Figur in deiner Zone; Maras gelungenes Gespräch zählt als Kontakt für beide |
 | S2 Kanal zu Ruis Schwester öffnen | Spezialist (Denis / Milo, Prisha) oder Mara (Gespräch) | kurze Aktion an der Funkkonsole, Schwester erreichen und Weg ansagen | W20 ≤ WIP (Mara 12) | Sofort bei Erfolg, nur erstes Team; Chip auf S2. Die Schwester weiß dann, wohin sie laufen muss |
-| Classified PanO: Herausreden statt schießen | Mara | kurze Aktion „Gespräch“ in Basenkontakt zu Rui Correia (S1), und PanO schießt in dieser Runde nicht | W20 ≤ WIP 12 | Aufdecken: Zettel nennt Runde, Mara und Aktion; Gegner bestätigt auch „kein PanO-Schuss“ |
+| Classified PanO: Herausreden statt schießen | Mara | kurze Aktion „Gespräch“ in Basenkontakt zu Vítor Correia (S1), und PanO schießt in dieser Runde nicht | W20 ≤ WIP 12 | Aufdecken: Zettel nennt Runde, Mara und Aktion; Gegner bestätigt auch „kein PanO-Schuss“ |
 | Classified ALEPH: Faires Angebot übergeben | Sela | kurze Aktion in Basenkontakt zu Mara oder June, in dieser Runde nicht schießen | W20 ≤ WIP 13 | Aufdecken: Zettel nennt Runde, Sela, Aktion und Mara/June; Gegner bestätigt am Ende |
 
 **Mara zusätzlich:** Unter **beide PanO-Listen (150 und 300 Punkte)**
@@ -609,7 +609,7 @@ einfordert: die Lizenzfrage.
 Selas faires Angebot, DAK-7 deckt June. Je +3 auf einen passenden
 WIP-Wurf.
 
-**Ausgang eintragen:** Ob Rui Correia (ALEPH: Rui Tavares) lebend herauskam, ob June den
+**Ausgang eintragen:** Ob Vítor Correia (ALEPH: Nelson Tavares) lebend herauskam, ob June den
 Cube hat, ob Mara Selas Angebot geprüft hat und welche Namen auf der
 Gedenkliste stehen. Die Marke ihres Vaters bleibt bei Mara; was June
 als Andenken bekommt, entscheidet der Roman, nicht ein Zielpunkt.
@@ -619,8 +619,8 @@ als Andenken bekommt, entscheidet der Roman, nicht ein Zielpunkt.
 # Anhang: Marker und Spielstand
 
 **Marker je Mission:** P1, P2, S1, S2 auf der Mittellinie (siehe SVG;
-Mission 5 S1 = Rui Correia und seine Schwester, ALEPH: Rui Tavares und
-Ana), dazu Zivilisten-/Verwundeten-Marker mit Namen, Chips für
+Mission 5 S1 = Vítor Correia und seine Schwester, ALEPH: Nelson Tavares und
+Graça), dazu Zivilisten-/Verwundeten-Marker mit Namen, Chips für
 gelungene Würfe und Halteziele, ein verdeckter Zettel je Classified
 mit Runde, Figur und Aktion. Marker mit Namen stellen, nicht als
 Dekoration.

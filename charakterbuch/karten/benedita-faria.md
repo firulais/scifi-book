@@ -1,32 +1,32 @@
-# Jonas Lindberg: Spielkarten
+# Benedita Faria: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Jonas Lindberg
-Nr: 89
-Listen: Band 3 Mission 2 Gaeste 150; Band 3 Mission 2 Gaeste 300
+Name: Benedita Faria
+Nr: 88
+Listen: Band 1 Mission 5 PanO 150; Band 1 Mission 5 PanO 300; Band 3 Mission 2 Gaeste 150; Band 3 Mission 2 Gaeste 300; Band 3 Mission 5 Gaeste 150; Band 3 Mission 5 Gaeste 300
 Unterzeile: PanOceania · Fusiliers
-Ausweis: jonas-lindberg-ausweis
-Rolle: Ruhiger Fusilier | Fusilier, der Listen und Munition zählt.
-Rolle: Fern und nah | Combi Rifle fern, Pistole/Klinge nah. | shield
+Ausweis: benedita-faria-ausweis
+Rolle: Fusilierin | Clara ist Fusilierin bei PanOceania.
+Rolle: Waffenwahl | Nah mit Pistole, fern mit Sniper. | shield
 Rolle: Befehl | Deiner geht in den Team-Topf.
 Wert: MOV | 4-4 | Inch
 Wert: BS | 12 | Schuss
 Wert: PH | 10 | Körper
 Wert: WIP | 12 | Kopf
 Wert: ARM | 1 | Panzer
-Klein: CC 13 · BTS 0 · VITA 1 · S 2 · 12 Pkt · 0 SWC
-Waffe: waffe-combi-rifle | Combi Rifle · 3 Würfel | g 1 15 0–16″ ; y 1 9 16–32″ ; o 1 6 32–48″ ; x 1 ✕ weiter
+Klein: CC 13 · BTS 0 · VITA 1 · S 2 · 16 Pkt · 1 SWC
+Waffe: - | MULTI Sniper Rifle · 2 Würfel | y 1 9 0–8″ ; y 1 12 8–16″ ; g 1 15 16–48″ ; y 1 9 48–96″ ; x 1 ✕ weiter
 Waffe: waffe-pistole | Pistol · 2 Würfel | g 1 15 0–8″ ; y 1 12 8–16″ ; o 1 6 16–24″ ; x 1 ✕ weiter
-Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Combi Rifle ≤ 7 + ARM · Pistol ≤ 9 + ARM
+Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: MULTI Sniper Rifle ≤ 5 + ARM, 2 Würfe · Pistol ≤ 9 + ARM
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Jonas Lindberg · 2 kurze oder 1 lange Aktion
+Unterzeile: Benedita Faria · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 4″ | 2 × Move: 4″ + 4″ | MOV 4-4
 Kachel: eye | Entdecken | Discover | blau | ≤15 | bis 8″ | WIP 12
-Kachel: shoot | Combi Rifle | BS Attack | rot | ≤15 | 0–16″ · 3 Würfel | BS 12 | waffe-combi-rifle
+Kachel: shoot | MULTI Sniper Rifle | BS Attack | rot | ≤15 | 16–48″ · 2 Würfel | BS 12 | -
 Kachel: shoot | Pistol | BS Attack | rot | ≤15 | 0–8″ · 2 Würfel | BS 12 | waffe-pistole
 Kachel: cc | Nahkampf | CC Attack | orange | ≤13 | nur Base an Base | CC 13
 Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
@@ -35,7 +35,6 @@ Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -
 Lang: move | Vorsichtig | Cautious Move | blau | 4″ | ungesehen
 Lang: jump | Springen | Jump | grün | 6″ | über Lücken
 Lang: climb | Klettern | Climb | grün | 6″ | Wände hoch
-Lang: supp | Sperrfeuer | Suppressive Fire | rot | 3 W | bis 24″
 Fuß: Nur eines pro Befehl: Schießen · Nahkampf · Ausweichen · Reset
 
 @Reaktion
@@ -44,7 +43,7 @@ Unterzeile: Feind handelt · du wählst 1 · kostet nichts
 Schritte: Siehst du ihn? ; Wähle 1 ; Würfeln
 Kachel: idle | Nichts | Idle | grau | — | nicht auffallen | -
 Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
-Kachel: shoot | Combi Rifle | BS Attack | rot | ≤15 | 0–16″ · 1 Würfel | BS 12 | waffe-combi-rifle
+Kachel: shoot | MULTI Sniper Rifle | BS Attack | rot | ≤15 | 16–48″ · 1 Würfel | BS 12 | -
 Kachel: shoot | Pistol | BS Attack | rot | ≤15 | 0–8″ · 1 Würfel | BS 12 | waffe-pistole
 Kachel: cc | Nahkampf | CC Attack | orange | ≤13 | nur Base an Base | CC 13
 Kachel: eye | Entdecken | Discover | blau | ≤15 | bis 8″ | WIP 12
@@ -56,7 +55,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Jonas Lindberg.
+1. Nimm **1 Befehl** und aktiviere Benedita Faria.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -67,14 +66,14 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 |---|---|
 | Bewegen, Entdecken, Nichts | Bewegen, Entdecken, Nichts |
 | Bewegen, Entdecken, Nichts | Schießen, Nahkampf, Ausweichen, Reset |
-| **oder 1 lange Aktion** | Springen, Klettern, Vorsichtig bewegen, Unterdrückungsfeuer |
+| **oder 1 lange Aktion** | Springen, Klettern, Vorsichtig bewegen |
 
 ## Ich bin dran | Laufen | Move | move | grün | 4″ | kurz · kein Wurf | Ich will wohin | MOV:4-4 | KURZ | -
 
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Jonas Lindberg ans Ziel.
+3. Stell Benedita Faria ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
@@ -98,7 +97,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Jonas Lindberg bleibt stehen.
+- Passt die Weite nicht: Benedita Faria bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -123,25 +122,26 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ### Wirkung
 Bis 4″ bewegen, und **niemand darf reagieren**.
 
-## Ich bin dran | Schießen: Combi Rifle | BS Attack | shoot | rot | ≤15 | 3 Würfel | Ich will mit Combi Rifle schießen | BS:12 | KURZ | waffe-combi-rifle
+## Ich bin dran | Schießen: MULTI Sniper Rifle | BS Attack | shoot | rot | ≤15 | 2 Würfel | Ich will mit MULTI Sniper Rifle schießen | BS:12 | KURZ | -
 
 ### Darf ich?
-- Jonas Lindberg **sieht** das Ziel und ist nicht im Nahkampf.
+- Benedita Faria **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–16″ | **15** | 12 |
-| 16–32″ | **9** | 6 |
-| 32–48″ | **6** | 3 |
+| 0–8″ | **9** | 6 |
+| 8–16″ | **12** | 9 |
+| 16–48″ | **15** | 12 |
+| 48–96″ | **9** | 6 |
 
 ### Nach dem Treffer
-- Je Treffer rettet das Ziel: W20 **≤ 7 + ARM**, in Deckung +3.
+- Je Treffer rettet das Ziel: W20 **≤ 5 + ARM, 2 Würfe**, in Deckung +3.
 
 ## Ich bin dran | Schießen: Pistol | BS Attack | shoot | rot | ≤15 | 2 Würfel | Ich will mit Pistol schießen | BS:12 | KURZ | waffe-pistole
 
 ### Darf ich?
-- Jonas Lindberg **sieht** das Ziel und ist nicht im Nahkampf.
+- Benedita Faria **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
@@ -152,24 +152,6 @@ Bis 4″ bewegen, und **niemand darf reagieren**.
 
 ### Nach dem Treffer
 - Je Treffer rettet das Ziel: W20 **≤ 9 + ARM**, in Deckung +3.
-
-## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤12 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:12 | LANG | -
-
-### So geht's
-1. „Unterdrückungsfeuer“ mit **Combi Rifle** ansagen. Kein Wurf.
-2. Marker neben Jonas Lindberg legen.
-3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
-
-| Entfernung | Ziel offen | in Deckung |
-|---|---|---|
-| bis 16″ | **12** | 9 |
-| 16–24″ | **9** | 6 |
-
-Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
-
-### Wann ist es vorbei?
-- Du gibst Jonas Lindberg wieder einen Befehl oder reagierst anders.
-- Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤15 | kurz · WIP-Wurf | Da ist ein getarnter Marker | WIP:12 | KURZ | -
 
@@ -202,7 +184,7 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 | Lage | Was geht |
 |---|---|
-| Jonas Lindberg **sieht** ihn | alles auf der Reaktionskarte |
+| Benedita Faria **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 
@@ -270,21 +252,7 @@ WIP-Wurf ≤ **12**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** s
 | 2. | sonst bis 2″ in Deckung |
 | 3. | sonst hinlegen |
 
-## Ich bin dran | MediKit | MediKit | shield | grün | PH | kurz · PH-Wurf des Freundes | Ich verarzte einen Freund | - | KURZ | -
-
-Ziel: eine bewusstlose Figur mit VITA.
-- **Berühren:** kein Wurf von dir.
-- **Aus der Ferne:** Schuss mit BS 12 und den üblichen Abzügen.
-
-Dann würfelt das Ziel auf **sein PH**. Erfolg: wieder wach. Misserfolg: **tot**.
-
 ## Mir passiert etwas | Was kann ich noch? | Skills | idle | blau | + | steht so in der Army | Habe ich Besonderes? | - | - | -
-
-### Fähigkeiten
-- Paramedic
-
-### Ausrüstung
-- MediKit
 
 ### Weitere Waffen
 - CC Weapon

@@ -25,7 +25,7 @@ Der Teeofen knackte. Niemand lachte mehr.
 **[1]** Zuerst alle Briefe zustellen, wie Shohei es verlangt hat. [Erinnerung: Zustellungen; Beziehung: Veteranen +1] → 114
 **[2]** Yuna Kisaragi fragen, was Reiko gegen Shohei in der Hand hat. [Beziehung: Yuna +1; Information: Verdacht] → 115
 **[3]** Sofort zu Shoheis Feld fahren und ihn selbst warnen. [Beziehung: Shohei +1; Zeit −1] → 116
-**[4]** Tanabe anrufen, bevor Reiko eine Frist setzt. [Ruf Shindenbutai +1; Information: Befehl] → 117
+**[4]** Shimada anrufen, bevor Reiko eine Frist setzt. [Ruf Shindenbutai +1; Information: Befehl] → 117
 **[5]** Bei Daichi Mori bleiben und hören, was die Senku wissen. [Beziehung: Daichi +1; Information: Lager] → 118
 
 ## 114
@@ -94,7 +94,7 @@ Akiko band Rin ein Tuch mit getrockneten Kräutern an den Sack, gegen den Staub 
 
 ## 117
 
-Tanabe nahm den Anruf in ihrem Zelt entgegen. Rin hörte Pinsel, Papier und das kleine Schweigen einer Frau, die ein Zeichen vollendete, bevor sie die Welt wieder hereinließ. „Sprich.“
+Shimada nahm den Anruf in ihrem Zelt entgegen. Rin hörte Pinsel, Papier und das kleine Schweigen einer Frau, die ein Zeichen vollendete, bevor sie die Welt wieder hereinließ. „Sprich.“
 
 „Reiko will Shohei festnehmen. Sie holt Mara als Zeugin. Wasserverkauf an Yu Jing, verratene Pumpzeiten.“
 
@@ -102,17 +102,17 @@ Tanabe nahm den Anruf in ihrem Zelt entgegen. Rin hörte Pinsel, Papier und das 
 
 „Vierhundert Liter ohne Liste. Mehr weiß ich nicht.“
 
-Ein Blatt raschelte. Tanabe verbrannte ihre fehlerhaften Blätter, statt sie zu verstecken; Rin fragte sich, ob dieses hier eines wurde. „Dann weißt du zu wenig, um zu warnen, und genug, um zu bleiben. Hör zu, Rin. Die Kempeitai ist nicht mein Feind und nicht mein Werkzeug. Wenn Reiko einen Verräter hat, will ich ihn. Wenn sie einen Bauern hat, will ich das auch wissen, bevor Handschellen es entscheiden.“
+Ein Blatt raschelte. Shimada verbrannte ihre fehlerhaften Blätter, statt sie zu verstecken; Rin fragte sich, ob dieses hier eines wurde. „Dann weißt du zu wenig, um zu warnen, und genug, um zu bleiben. Hör zu, Rin. Die Kempeitai ist nicht mein Feind und nicht mein Werkzeug. Wenn Reiko einen Verräter hat, will ich ihn. Wenn sie einen Bauern hat, will ich das auch wissen, bevor Handschellen es entscheiden.“
 
 „Und Mara?“
 
-„Beobachte sie. Nicht ihre Uniform. Ihre Hände, wenn Namen fallen.“ Tanabe hielt inne. „Du trägst Post für Tote, Hoshino. Das macht dich nicht zur Richterin. Es macht dich zur Zeugin, die nicht wegsehen darf. Unterschied verstanden?“
+„Beobachte sie. Nicht ihre Uniform. Ihre Hände, wenn Namen fallen.“ Shimada hielt inne. „Du trägst Post für Tote, Hoshino. Das macht dich nicht zur Richterin. Es macht dich zur Zeugin, die nicht wegsehen darf. Unterschied verstanden?“
 
 „Ja, Kommandantin.“
 
 „Gut. Dann iss etwas. Zeugen mit leerem Magen glauben Gerüchte.“ Die Verbindung endete, und Rin stand im Staub und fühlte sich belehrt, getröstet und hungrig, in dieser Reihenfolge.
 
-Bevor Rin auflegte, hörte sie noch, wie Tanabe ein Blatt in die Schale legte. „Kommandantin, war das Zeichen fehlerhaft?“ „Jedes Zeichen ist es, bis man entscheidet, wofür es steht.“ Ein Streichholz kratzte. „Morgen entscheidet nicht das Papier, Hoshino. Morgen entscheiden Menschen, die einander ansehen müssen.“
+Bevor Rin auflegte, hörte sie noch, wie Shimada ein Blatt in die Schale legte. „Kommandantin, war das Zeichen fehlerhaft?“ „Jedes Zeichen ist es, bis man entscheidet, wofür es steht.“ Ein Streichholz kratzte. „Morgen entscheidet nicht das Papier, Hoshino. Morgen entscheiden Menschen, die einander ansehen müssen.“
 
 **[Weiter → 119]**
 
@@ -154,7 +154,7 @@ Alle sahen Rin an. „Ich liebe ihn nicht“, sagte sie. „Ich schulde ihm Post
 **[2]** Ins Lazarett zu Hana, wo Shohei in jener Nacht war. [Beziehung: Hana +1; Information: Alibi] → 121
 **[3]** Daichis Übung sichern und seine Leute befragen. [Beziehung: Daichi +1; Information: Senku] → 122
 **[4]** Mit Lina Park die Siedlungen der dritten Wasserlinie abfahren. [Beziehung: Lina +1; Ruf Siedler +1] → 123
-**[5]** Kenjiro Sato an Tanabes Zelt aufsuchen und zuhören. [Beziehung: Kenjiro +1; Information: Wache] → 124
+**[5]** Kenjiro Sato an Shimadas Zelt aufsuchen und zuhören. [Beziehung: Kenjiro +1; Information: Wache] → 124
 
 ## 120
 
@@ -260,9 +260,9 @@ Kenjiro goss die zweite Schale aus, für den Gast, der nicht gekommen war, und s
 
 ## 125
 
-Am Nachmittag kam der Wind und brachte den Geruch der Lazarettkräuter über das Lager. Rin stand vor dem Schrein aus Munitionskisten und legte einen Brief an Aiko Serizawa ab, obwohl Aiko hier eine Holztafel war und keine Adresse. Sie las den Namen laut. Hinter ihr tat Mara dasselbe, leise, ohne Aufforderung, ohne Kamera, und Rin drehte sich nicht um, weil Umdrehen es zu einer Szene gemacht hätte.
+Am Nachmittag kam der Wind und brachte den Geruch der Lazarettkräuter über das Lager. Rin stand vor dem Schrein aus Munitionskisten und legte einen Brief an Sayuri Serizawa ab, obwohl Sayuri hier eine Holztafel war und keine Adresse. Sie las den Namen laut. Hinter ihr tat Mara dasselbe, leise, ohne Aufforderung, ohne Kamera, und Rin drehte sich nicht um, weil Umdrehen es zu einer Szene gemacht hätte.
 
-„Aiko Serizawa“, sagte Mara. „Genji Arai.“ Sie las die Tafeln, eine nach der anderen, manche mit zitternder Hand geschnitzt. „Wer schreibt die neuen?“
+„Sayuri Serizawa“, sagte Mara. „Genji Arai.“ Sie las die Tafeln, eine nach der anderen, manche mit zitternder Hand geschnitzt. „Wer schreibt die neuen?“
 
 „Wer übrig ist“, sagte Rin. „Manchmal Yuna. Manchmal ich. Früher der Briefschreiber, heißt es. Er hat auch für drüben Tafeln geschnitzt, wenn keiner von drüben da war, um es zu tun.“
 
@@ -276,7 +276,7 @@ Reiko kam über den Platz, Akte unter dem Arm, Opernklänge noch im Ohr, die nur
 **[2]** Shoheis Familie warnen, bevor die Militärpolizei kommt. [Beziehung: Akiko +1; Zeit −1] → 127
 **[3]** Kenjiro bitten, seine Beobachtung Reiko selbst zu sagen. [Beziehung: Kenjiro +1; Information: Wagen] → 128
 **[4]** Mit Noah zur Relaisruine und der Drohnenspur folgen. [Information: Relaisruine; Zeit −1] → 129
-**[5]** Bei Yuna am Schrein bleiben und ihr zuhören. [Beziehung: Yuna +1; Erinnerung: Aiko] → 130
+**[5]** Bei Yuna am Schrein bleiben und ihr zuhören. [Beziehung: Yuna +1; Erinnerung: Sayuri] → 130
 
 ## 126
 
@@ -318,7 +318,7 @@ Akiko gab Rin Wasser für den Rückweg und einen Brief an Hana, Kräuterliste un
 
 ## 128
 
-Kenjiro stand noch immer vor Tanabes Zelt, als Rin zurückkam, und das Licht fiel schräg über seine Schultern. Er hatte Tee gemacht, zwei Schalen, eine für Rin, eine für einen Gast, den er sich ausgesucht hatte und der noch nicht da war.
+Kenjiro stand noch immer vor Shimadas Zelt, als Rin zurückkam, und das Licht fiel schräg über seine Schultern. Er hatte Tee gemacht, zwei Schalen, eine für Rin, eine für einen Gast, den er sich ausgesucht hatte und der noch nicht da war.
 
 „Reiko fragt falsch“, sagte Rin. „Du weißt es. Sag ihr vom Wagen, vom Fahrer, der nicht grüßte.“
 
@@ -358,15 +358,15 @@ Beim Abstieg rutschte Rin auf losem Stein, und Noah fing ihren Arm, ohne ein Wor
 
 Der Schrein war kein Tempel, nur Kisten, Räucherstäbchen und Namen. Yuna kniete nicht. Sie stand, wie Raiden stehen, wenn sie nicht laufen: unruhig, als wäre Stillstand eine Übung, die sie nie bestanden hatte. Ihre Feldflasche hing am Gürtel, ungeöffnet, und ihre Hände zitterten ehrlich.
 
-„Ich glaube nicht an den Kaiser“, sagte sie plötzlich. „Nicht so, wie du es tust, mit glänzenden Augen. Ich glaube an Aikos Tafel. An Jiro, der noch Tee kocht und jeden Morgen seinen Namen prüft. An Hanas Buch. Der Kaiser ist eine Flagge, Rin. Aiko war eine Frau, die lief, als ich stehen blieb.“
+„Ich glaube nicht an den Kaiser“, sagte sie plötzlich. „Nicht so, wie du es tust, mit glänzenden Augen. Ich glaube an Sayuris Tafel. An Jiro, der noch Tee kocht und jeden Morgen seinen Namen prüft. An Hanas Buch. Der Kaiser ist eine Flagge, Rin. Sayuri war eine Frau, die lief, als ich stehen blieb.“
 
 „Ich habe keine glänzenden Augen.“
 
-„Doch. Beim Sack. Bei Tanabe. Bei Mara, seit sie Namen liest.“ Yuna lachte ohne Freude. „Pass auf, dass du keine Heldin aus ihr machst. Heldinnen übersieht man am leichtesten, weil man nur das Leuchten sieht und nicht die Frau, die morgen einen Fehler macht.“
+„Doch. Beim Sack. Bei Shimada. Bei Mara, seit sie Namen liest.“ Yuna lachte ohne Freude. „Pass auf, dass du keine Heldin aus ihr machst. Heldinnen übersieht man am leichtesten, weil man nur das Leuchten sieht und nicht die Frau, die morgen einen Fehler macht.“
 
 Rin dachte an ihre Angst, die in keiner Akte stand: einen Menschen zu übersehen, weil sie Helden sehen wollte. „Und wenn sie morgen Shohei rettet?“
 
-„Dann danke ich ihr. Und trinke trotzdem nicht. Oder ich trinke und lüge darüber, wie immer.“ Yuna sah auf Aikos Tafel. „Der Briefschreiber hat ihre Tafel geschnitzt, heißt es. Er kannte ihren Namen, bevor er auf einer Liste stand. Das will ich auch können, bevor ich sterbe. Namen kennen, bevor Listen sie fressen.“
+„Dann danke ich ihr. Und trinke trotzdem nicht. Oder ich trinke und lüge darüber, wie immer.“ Yuna sah auf Sayuris Tafel. „Der Briefschreiber hat ihre Tafel geschnitzt, heißt es. Er kannte ihren Namen, bevor er auf einer Liste stand. Das will ich auch können, bevor ich sterbe. Namen kennen, bevor Listen sie fressen.“
 
 Yuna nahm die Feldflasche vom Gürtel, sah sie an und hängte sie wieder zurück, ungeöffnet. „Für morgen“, sagte sie. „Wenn ich ausgesagt habe, entscheide ich neu. Das ist mein ganzes Programm, Rin. Ein Tag, eine Aussage, ein Name. Mehr schafft eine Raiden nicht, die stehen blieb und trotzdem weiterleben muss.“
 
@@ -430,7 +430,7 @@ Yuna trug Verwundete, wie sie alles tat: zu schnell, zu schwer, ohne Helm gegen 
 
 Beim dritten Gang blieb Yuna stehen, mitten im Staub, und sah auf ihre Hände. Sie zitterten nicht. Die Arbeit hielt sie fest, wie sie es versprochen hatte. „Siehst du, Rin? Nüchtern geht. Es geht nur nicht still.“
 
-„Dann bleib in Bewegung“, sagte Rin und nahm die andere Seite der Trage. „Aiko wäre stolz. Oder wütend, dass du wieder zu viel trägst.“
+„Dann bleib in Bewegung“, sagte Rin und nahm die andere Seite der Trage. „Sayuri wäre stolz. Oder wütend, dass du wieder zu viel trägst.“
 
 „Beides. Das war ihre Art.“ Yuna hob an. „Los. Jiro Takamine liegt schon unter der Decke. Der hier lebt, und er hat einen Namen, und wir bringen ihn zu Hana, bevor Reiko ihn in eine Spalte sortiert.“
 
@@ -468,7 +468,7 @@ Denis saß am Funk, Papierbuch offen, und rationierte mit Hana per Zuruf, was es
 
 Am Funk meldete sich Cross, Kestrel-Kälte in der Stimme, und verlangte einen Bericht. Denis sah Rin an und antwortete: „Bericht folgt, Oberstin. Hier sterben gerade Leute mit Namen, die will ich erst richtig schreiben.“
 
-Rin schrieb Jiro Takamine in ihr Heft, darunter Sota Nakamura, darunter Aiko Serizawa und Genji Arai. Keine Beweise. Nur Leute.
+Rin schrieb Jiro Takamine in ihr Heft, darunter Sota Nakamura, darunter Sayuri Serizawa und Genji Arai. Keine Beweise. Nur Leute.
 
 Denis gab Rin einen Bleistift, weil ihrer im Sturm gebrochen war. „Papier und Bleistift, Hoshino. Die älteste Technik hier und die einzige, die nie sendet, was sie nicht soll.“ Am Funk meldete sich Hana wieder, Zahlen, Namen, Entscheidungen, und Rin schrieb mit, bis ihre Hand schmerzte und die Liste stimmte.
 
@@ -504,7 +504,7 @@ Akiko trat vor, einen Eimer in der Hand wie ein Argument. „Erst Wasser, dann W
 
 **[1]** Mara drängen, eine Anhörung im Kreis zu verlangen. [Ruf Kestrel +1; Erinnerung: Kreis] → 138
 **[2]** Mara bitten, für Shohei zu bürgen statt ihn zu verhaften. [Schuld: Bürgschaft; Beziehung: Mara +1] → 139
-**[3]** Tanabe auf Lautsprecher anrufen, vor allen Zeugen. [Ruf Shindenbutai +1; Information: Befehl] → 140
+**[3]** Shimada auf Lautsprecher anrufen, vor allen Zeugen. [Ruf Shindenbutai +1; Information: Befehl] → 140
 **[4]** Die Beweise laut aussprechen, Name für Name. [Information: Beweise; Ruf Siedler +1] → 141
 **[5]** Reiko ein Gespräch unter vier Augen anbieten. [Beziehung: Reiko +1; Schuld: offen] → 142
 
@@ -520,7 +520,7 @@ Reiko sah sich um: Veteranen, Siedler, Rekruten mit glänzenden Augen, die lernt
 
 Onkel trat vor, den Teeofen noch in der Hand, als gehöre er zur Aussage. „Ich sage aus. Über Wasser, über Briefe, über den Schreiber, wenn es sein muss. Aber ich setze mich dabei. Meine Knie sind älter als Ihre Akte.“
 
-Ein Lachen, kurz, erleichtert, ging durch die Reihen. Reiko sah es und verstand, dass ein Arrest jetzt mehr kosten würde als eine Anhörung. „Morgen früh“, sagte sie. „Im Kreis. Tanabe entscheidet. Iwata bleibt auf seinem Feld, unter Bewachung. Und Hoshino — bringen Sie Ihr Heft mit. Wenn hier Namen fallen, will ich sie alle hören, auch die unbequemen.“
+Ein Lachen, kurz, erleichtert, ging durch die Reihen. Reiko sah es und verstand, dass ein Arrest jetzt mehr kosten würde als eine Anhörung. „Morgen früh“, sagte sie. „Im Kreis. Shimada entscheidet. Iwata bleibt auf seinem Feld, unter Bewachung. Und Hoshino — bringen Sie Ihr Heft mit. Wenn hier Namen fallen, will ich sie alle hören, auch die unbequemen.“
 
 Onkel setzte sich auf seinen mitgebrachten Hocker, mitten im Feldrand, als beginne die Anhörung schon. „Ich bleibe hier sitzen, bis morgen. Wer Shohei holen will, muss an einem alten Mann vorbei, der Tee kocht und Namen kennt.“ Die Veteranen lachten, und selbst Reiko sah für einen Moment aus, als müsse sie ein Lächeln in ihrer Akte verstecken.
 
@@ -548,11 +548,11 @@ Shohei brachte Mara Wasser, in einer Schale, wie einem Gast, nicht wie einer Bü
 
 ## 140
 
-Mara rief Tanabe an, vor allen, auf Lautsprecher, damit niemand später sagen konnte, der Befehl sei anders gewesen. Rin stand so nah, dass sie Tanabes Schweigen hören konnte, das Schweigen einer Frau, die ein Zeichen vollendet, bevor sie entscheidet.
+Mara rief Shimada an, vor allen, auf Lautsprecher, damit niemand später sagen konnte, der Befehl sei anders gewesen. Rin stand so nah, dass sie Shimadas Schweigen hören konnte, das Schweigen einer Frau, die ein Zeichen vollendet, bevor sie entscheidet.
 
 „Kommandantin, entscheiden Sie. Arrest oder Prüfung. Öffentlich.“
 
-Stille in der Leitung. Dann Tanabes Stimme, ruhig wie Kalligrafie: „Prüfung. Anhörung morgen. Iwata bleibt unter Bewachung auf seinem Feld. Reiko, Ihre Akte bleibt offen, aber Ihre Handschellen bleiben zu. Voss, Ihre Bürgschaft nehme ich zur Kenntnis. Hoshino, Sie führen das Heft mit den Namen. Alle Namen, auch die, die uns nicht gefallen.“
+Stille in der Leitung. Dann Shimadas Stimme, ruhig wie Kalligrafie: „Prüfung. Anhörung morgen. Iwata bleibt unter Bewachung auf seinem Feld. Reiko, Ihre Akte bleibt offen, aber Ihre Handschellen bleiben zu. Voss, Ihre Bürgschaft nehme ich zur Kenntnis. Hoshino, Sie führen das Heft mit den Namen. Alle Namen, auch die, die uns nicht gefallen.“
 
 „Ja, Kommandantin“, sagte Rin, und ihre Stimme zitterte nicht, worauf sie stolz war, bis sie merkte, dass ihre Hände es taten.
 
@@ -562,7 +562,7 @@ Shohei sah zum Feld hinüber, wo die Reihen im Abendlicht standen. „Dann gieß
 
 Akiko nahm den zweiten Eimer. „Und ich helfe. Wer morgen über Wasser urteilt, soll heute sehen, wie es aussieht, wenn man es trägt.“
 
-Als die Verbindung endete, blieb es einen Moment still auf dem Feld. Dann sagte Onkel: „Tanabe hat gesprochen. Jetzt gießt Shohei, Akiko hilft, und wir Alten sitzen Wache, ohne Waffen, mit Tee. Das ist unsere Anhörung vor der Anhörung.“ Die Veteranen setzten sich in die Reihenränder, und niemand widersprach.
+Als die Verbindung endete, blieb es einen Moment still auf dem Feld. Dann sagte Onkel: „Shimada hat gesprochen. Jetzt gießt Shohei, Akiko hilft, und wir Alten sitzen Wache, ohne Waffen, mit Tee. Das ist unsere Anhörung vor der Anhörung.“ Die Veteranen setzten sich in die Reihenränder, und niemand widersprach.
 
 **[Weiter → 143]**
 
@@ -576,7 +576,7 @@ Rin sprach es aus, vor Veteranen und Siedlern, wie Mara Namen aussprach: Hanas L
 
 Onkel nickte. Daichi nickte. Kenjiro, am Rand, sagte leise: „Der Fahrer grüßte nicht. Das melde ich jetzt, auch ohne Frage.“
 
-Reiko sah ihn an, lange. „Notiert, Sato. Morgen früh, Anhörung im Kreis. Tanabe entscheidet. Und Hoshino — Ihre Liste war gut. Fast zu gut für Post.“
+Reiko sah ihn an, lange. „Notiert, Sato. Morgen früh, Anhörung im Kreis. Shimada entscheidet. Und Hoshino — Ihre Liste war gut. Fast zu gut für Post.“
 
 „Post ist eine Liste“, sagte Rin. „Nur mit Empfängern statt Verdächtigen.“
 
@@ -610,14 +610,14 @@ Die Nacht vor der Anhörung schlief das Lager schlecht. Veteranen erzählten lei
 
 Der namenlose Brief lag zuunterst im Sack, und Rin nahm ihn heraus, zum ersten Mal seit der Zeremonie, und hielt ihn gegen das Lampenlicht, als könne Papier durchscheinend werden, wenn man es nur lange genug ansah. *An die von drüben, die unsere Namen ausspricht.* Kein Absender. Keine Marke. Eine Hoffnung mit schlechter Handschrift, hatte Shohei gesagt.
 
-„Morgen“, flüsterte Rin zum Schrein, zu Aiko, zu Jiro Takamine, dessen Familie noch nichts wusste. „Morgen sagen alle ihre Namen. Vielleicht höre ich dann, wessen Stück fehlt.“
+„Morgen“, flüsterte Rin zum Schrein, zu Sayuri, zu Jiro Takamine, dessen Familie noch nichts wusste. „Morgen sagen alle ihre Namen. Vielleicht höre ich dann, wessen Stück fehlt.“
 
 Denn das war es, was die Zustellungen sie gelehrt hatten: Jeder Veteran kannte ein Stück vom Schreiber, keiner das Ganze. Onkel die Frage nach drüben. Daichi die getragenen Briefe. Hana das Buch mit Blut dran. Yuna die geschnitzte Tafel. Shohei den Sack. Und Mara, die Fremde, sprach die Namen aus, als hätte sie die Adresse schon immer gekannt.
 
-**[1]** Mit Yuna Tee trinken und ihr Geständnis vorbereiten. [Beziehung: Yuna +1; Erinnerung: Aiko] → 144
+**[1]** Mit Yuna Tee trinken und ihr Geständnis vorbereiten. [Beziehung: Yuna +1; Erinnerung: Sayuri] → 144
 **[2]** Zu Shohei aufs Feld gehen, trotz Bewachung und Nacht. [Beziehung: Shohei +1; Schuld: offen] → 145
 **[3]** Reiko in ihrem Container aufsuchen, Oper und Akte. [Beziehung: Reiko +1; Information: Akte] → 146
-**[4]** Tanabe beim Kalligrafieren stören und fragen, was morgen zählt. [Beziehung: Tanabe +1; Information: Anhörung] → 147
+**[4]** Shimada beim Kalligrafieren stören und fragen, was morgen zählt. [Beziehung: Shimada +1; Information: Anhörung] → 147
 **[5]** Allein bleiben und jeden Namen ins Heft schreiben. [Erinnerung: Namen; Schuld: Heft] → 148
 
 ## 144
@@ -626,15 +626,15 @@ Yuna kam mit zwei Tassen Tee, obwohl Tee nachts hier eine Entscheidung war. „D
 
 „Du auch nicht. Und du trinkst nicht.“
 
-„Versuch es nicht zu loben. Lob macht es zu einer Leistung, und Leistungen muss man wiederholen.“ Sie setzte sich an den Schrein, die Tassen zwischen ihnen, und sah auf Aikos Tafel. „Morgen sage ich aus. Über Aiko. Über das Stehenbleiben. Reiko wird es in ihre Akte schreiben, und es wird stimmen, und es wird wehtun, und Shohei wird trotzdem frei sein, wenn die Götter der Anhörung gnädig sind.“
+„Versuch es nicht zu loben. Lob macht es zu einer Leistung, und Leistungen muss man wiederholen.“ Sie setzte sich an den Schrein, die Tassen zwischen ihnen, und sah auf Sayuris Tafel. „Morgen sage ich aus. Über Sayuri. Über das Stehenbleiben. Reiko wird es in ihre Akte schreiben, und es wird stimmen, und es wird wehtun, und Shohei wird trotzdem frei sein, wenn die Götter der Anhörung gnädig sind.“
 
 „Warum tust du das? Du könntest nur über Shohei sprechen.“
 
-„Weil Reiko sonst meine Lüge benutzt, um seine Wahrheit zu begraben. Ich trinke und lüge darüber, das steht in ihrer Akte. Morgen sage ich es selbst, laut, vor allen. Dann gehört es mir wieder.“ Yuna hob die Teetasse, ihre Hände zitterten, aber sie verschüttete nichts. „Der Schreiber hat Aikos Tafel geschnitzt. Er kannte ihren Namen, bevor er auf einer Liste stand. Morgen kennt ihn der ganze Kreis. Das ist meine Zustellung, Rin. Hilf mir, sie nicht zu versauen.“
+„Weil Reiko sonst meine Lüge benutzt, um seine Wahrheit zu begraben. Ich trinke und lüge darüber, das steht in ihrer Akte. Morgen sage ich es selbst, laut, vor allen. Dann gehört es mir wieder.“ Yuna hob die Teetasse, ihre Hände zitterten, aber sie verschüttete nichts. „Der Schreiber hat Sayuris Tafel geschnitzt. Er kannte ihren Namen, bevor er auf einer Liste stand. Morgen kennt ihn der ganze Kreis. Das ist meine Zustellung, Rin. Hilf mir, sie nicht zu versauen.“
 
 Rin stieß ihre Tasse gegen Yunas, leise, wie ein Siegel. „Ich schreibe jeden Namen auf. Auch deinen. Vollständig.“
 
-Bevor Yuna ging, stellte sie ihre leere Teetasse neben Aikos Tafel, wie eine Gabe. „Für morgen“, sagte sie. „Wenn ich es versaut habe, bringst du mir Tee und schimpfst. Wenn ich es geschafft habe, bringst du mir Tee und schweigst. Abgemacht?“ Rin nickte. „Abgemacht. Vollständig, mit Namen.“
+Bevor Yuna ging, stellte sie ihre leere Teetasse neben Sayuris Tafel, wie eine Gabe. „Für morgen“, sagte sie. „Wenn ich es versaut habe, bringst du mir Tee und schimpfst. Wenn ich es geschafft habe, bringst du mir Tee und schweigst. Abgemacht?“ Rin nickte. „Abgemacht. Vollständig, mit Namen.“
 
 **[Weiter → 149]**
 
@@ -676,11 +676,11 @@ An der Tür gab Reiko Rin die Partitur in die Hand, nur für einen Moment, schwe
 
 ## 147
 
-Tanabe schrieb Kalligrafie bei Lampenlicht, als Rin kam. Ein Zeichen, vollendet, fehlerhaft vielleicht, noch nicht verbrannt. Der Pinsel lag daneben wie eine Waffe, die man abgelegt hat, weil der Kampf woanders stattfindet.
+Shimada schrieb Kalligrafie bei Lampenlicht, als Rin kam. Ein Zeichen, vollendet, fehlerhaft vielleicht, noch nicht verbrannt. Der Pinsel lag daneben wie eine Waffe, die man abgelegt hat, weil der Kampf woanders stattfindet.
 
 „Sie glauben an das System?“, fragte Rin, ohne sich zu setzen.
 
-„Ich glaube, dass man es korrigieren muss. Das ist nicht dasselbe.“ Tanabe sah auf. „Morgen sitze ich in der Mitte eines Kreises und entscheide über einen Mann, der Wasser verschenkt hat, und eine Akte, die Verrat sagt. Wenn ich falsch entscheide, verbrenne ich kein Blatt. Ich verbrenne Vertrauen. Das wächst langsamer nach als Papier.“
+„Ich glaube, dass man es korrigieren muss. Das ist nicht dasselbe.“ Shimada sah auf. „Morgen sitze ich in der Mitte eines Kreises und entscheide über einen Mann, der Wasser verschenkt hat, und eine Akte, die Verrat sagt. Wenn ich falsch entscheide, verbrenne ich kein Blatt. Ich verbrenne Vertrauen. Das wächst langsamer nach als Papier.“
 
 „Was zählt morgen, Kommandantin? Beweise oder Namen?“
 
@@ -688,13 +688,13 @@ Tanabe schrieb Kalligrafie bei Lampenlicht, als Rin kam. Ein Zeichen, vollendet,
 
 Sie nahm das Blatt und hielt es gegen das Licht. „Fehlerhaft“, sagte sie und legte es in die Schale zum Verbrennen. „Morgen mache ich es besser. Oder ich lerne, mit dem Fehler zu leben, wie alle hier.“
 
-Tanabe gab Rin das verbrannte Blatt nicht, aber sie zeigte ihr die Asche in der Schale. „Fehler werden hier nicht versteckt, Hoshino. Sie werden verbrannt und neu geschrieben. Morgen schreibe ich eine Entscheidung. Wenn sie fehlerhaft ist, trage ich sie trotzdem, mit meinem Namen darunter. Das ist der Unterschied zwischen Kalligrafie und Befehl.“
+Shimada gab Rin das verbrannte Blatt nicht, aber sie zeigte ihr die Asche in der Schale. „Fehler werden hier nicht versteckt, Hoshino. Sie werden verbrannt und neu geschrieben. Morgen schreibe ich eine Entscheidung. Wenn sie fehlerhaft ist, trage ich sie trotzdem, mit meinem Namen darunter. Das ist der Unterschied zwischen Kalligrafie und Befehl.“
 
 **[Weiter → 149]**
 
 ## 148
 
-Rin blieb allein und schrieb Namen in ihr Heft, wie Denis, wie Hana, wie alle, die keine Akte führen wollten: Aiko Serizawa, Jiro Takamine, Sota Nakamura, Tetsu, Bao-Yu Chen und ihre Kinder, Akiko Iwata, Shohei Iwata, Daichis Tochter mit der Tomate, Genji Arai, dessen Stiefel noch geputzt wurden. Keine Beweise. Nur Leute, vollständig geschrieben, damit morgen niemand in einer Spalte verschwand.
+Rin blieb allein und schrieb Namen in ihr Heft, wie Denis, wie Hana, wie alle, die keine Akte führen wollten: Sayuri Serizawa, Jiro Takamine, Sota Nakamura, Tetsu, Bao-Yu Chen und ihre Kinder, Akiko Iwata, Shohei Iwata, Daichis Tochter mit der Tomate, Genji Arai, dessen Stiefel noch geputzt wurden. Keine Beweise. Nur Leute, vollständig geschrieben, damit morgen niemand in einer Spalte verschwand.
 
 Sie schrieb auch die Stücke des Schreibers auf, wie man eine Karte zeichnet, deren Mitte fehlt: Onkels Frage nach drüben. Daichis getragene Briefe. Hanas Buch. Yunas Tafel. Shoheis Sack. Kenjiros Schweigen. Reikos Partitur mit einem Namen am Rand.
 
@@ -710,13 +710,13 @@ Bevor sie schlief, las Rin die Namen noch einmal laut, leise, für sich und den 
 
 ## 149
 
-Die Anhörung fand im Kreis statt, ohne Podest, Tanabe in der Mitte wie ein Zeichen, das alle lesen mussten. Veteranen, Siedler, Rekruten, Reiko mit ihrer Akte, Shohei mit Erde unter den Nägeln, Akiko hinter ihm, Sora an der Hand eines Nachbarn, damit er die Buchstaben sehen konnte, die morgen vielleicht über seinen Großvater entschieden. Rin saß mit ihrem Heft, wo sie alle hören konnte, und schrieb jeden Namen auf, bevor jemand sprach, damit die Reihenfolge nicht entschied, wer zählte.
+Die Anhörung fand im Kreis statt, ohne Podest, Shimada in der Mitte wie ein Zeichen, das alle lesen mussten. Veteranen, Siedler, Rekruten, Reiko mit ihrer Akte, Shohei mit Erde unter den Nägeln, Akiko hinter ihm, Sora an der Hand eines Nachbarn, damit er die Buchstaben sehen konnte, die morgen vielleicht über seinen Großvater entschieden. Rin saß mit ihrem Heft, wo sie alle hören konnte, und schrieb jeden Namen auf, bevor jemand sprach, damit die Reihenfolge nicht entschied, wer zählte.
 
-„Wir prüfen“, sagte Tanabe. „Nicht, ob Shohei Iwata ein guter Mann ist. Das wissen die Durstigen. Wir prüfen, ob er ein Verräter ist. Reiko, Ihre Anklage. Dann die Zeugen. Dann entscheide ich, und meine Entscheidung steht mit meinem Namen darunter, nicht mit dem des Kreises.“
+„Wir prüfen“, sagte Shimada. „Nicht, ob Shohei Iwata ein guter Mann ist. Das wissen die Durstigen. Wir prüfen, ob er ein Verräter ist. Reiko, Ihre Anklage. Dann die Zeugen. Dann entscheide ich, und meine Entscheidung steht mit meinem Namen darunter, nicht mit dem des Kreises.“
 
 Reiko stand auf, Akte offen, Stimme klar. „Unerlaubte Wasserverteilung, vierhundert Liter ohne Liste. Pumpzeiten, die ein Yu-Jing-Kontakt kannte. Ein Muster, das zu einem Verkauf passt.“
 
-„Und zu einem Bauern“, sagte Onkel laut, und Tanabe hob nur eine Hand, und der Kreis wurde still, wie Wasser wird, wenn man den Eimer abstellt.
+„Und zu einem Bauern“, sagte Onkel laut, und Shimada hob nur eine Hand, und der Kreis wurde still, wie Wasser wird, wenn man den Eimer abstellt.
 
 Mara stand am Rand, wo sie alle sehen konnte, und Rin sah ihre Hände: offen, leer, bereit. Heute würde sich zeigen, ob Namen aussprechen eine Haltung war oder nur eine schöne Geste für Zeremonien.
 
@@ -734,7 +734,7 @@ Daichi sprach ruhig, wie er seine Kinder per Video gärtnern ließ: in Reihen. �
 
 „Nein. Sie beweist, dass Güte hier ein Muster ist, wie Ihr Verrat. Nur älter. Und mit mehr Zeugen.“ Daichi sah zu seinen Senku hinüber, junge Männer, die Wasser getrunken hatten und jetzt gerade standen. „Fragen Sie meine Jungs nach Pumpzeiten. Sie kennen sie, weil sie Wache stehen. Fragen Sie den Fahrer, der nicht grüßte. Den kennt keiner, und das ist Ihr Verräter, Reiko. Der ohne Namen. Nicht der mit Erde unter den Nägeln.“
 
-Rin schrieb Daichis Aussage auf, Wort für Wort, und darunter, kleiner: Korrekt ist nicht immer richtig. Tanabe nickte einmal, nicht zustimmend, nur hörend, und der Kreis atmete aus, als hätte jemand ein Ventil geöffnet, das lange zu war.
+Rin schrieb Daichis Aussage auf, Wort für Wort, und darunter, kleiner: Korrekt ist nicht immer richtig. Shimada nickte einmal, nicht zustimmend, nur hörend, und der Kreis atmete aus, als hätte jemand ein Ventil geöffnet, das lange zu war.
 
 Als Daichi sich setzte, reichten ihm seine Senku Wasser, ohne dass er darum bat, und er trank wie ein Mann, der eine Aussage nicht als Sieg feiert. „Für die Kinder“, murmelte er. Rin schrieb auch das auf, nicht als Beweis, als Grund, warum hier überhaupt jemand sprach, statt nur Akten zu füllen.
 
@@ -742,13 +742,13 @@ Als Daichi sich setzte, reichten ihm seine Senku Wasser, ohne dass er darum bat,
 
 ## 151
 
-Yuna stand, ohne Helm, ohne Zigarette, Hände leer. „Ich bin Raiden. Ich lief einmal nicht, und Aiko Serizawa lief und starb. Ich trinke und lüge darüber, das steht in Reikos Akte und es stimmt. Aber Shohei ist kein Verräter. Er trägt Wasser, wie ich Verwundete trage: zu schwer, zu oft, ohne gefragt zu werden. Wer Verrat sucht, soll den Wagen suchen, der nicht grüßte, die Drohne, die tot war und trotzdem sendete, den Mann, der Knappheit in Geld verwandelt.“
+Yuna stand, ohne Helm, ohne Zigarette, Hände leer. „Ich bin Raiden. Ich lief einmal nicht, und Sayuri Serizawa lief und starb. Ich trinke und lüge darüber, das steht in Reikos Akte und es stimmt. Aber Shohei ist kein Verräter. Er trägt Wasser, wie ich Verwundete trage: zu schwer, zu oft, ohne gefragt zu werden. Wer Verrat sucht, soll den Wagen suchen, der nicht grüßte, die Drohne, die tot war und trotzdem sendete, den Mann, der Knappheit in Geld verwandelt.“
 
-Stille im Kreis. Rin schrieb Aiko Serizawa vollständig, dann Yuna Kisaragi, dann den Satz, der zählte: Ich lief einmal nicht.
+Stille im Kreis. Rin schrieb Sayuri Serizawa vollständig, dann Yuna Kisaragi, dann den Satz, der zählte: Ich lief einmal nicht.
 
 „Warum sagen Sie das hier, vor allen?“, fragte Reiko, und ihre Stimme war zum ersten Mal nicht klar, sondern menschlich.
 
-„Weil Ihre Akte es sonst sagt, und dann gehört es Ihnen. Jetzt gehört es mir. Und Aiko. Sie lief, ich blieb, und Shohei trug ihre Tafel zum Schrein, als keiner von uns es konnte. Das ist kein Beweis, Reiko. Das ist ein Leben. Zählen Sie es, wie Sie Liter zählen, dann kommen Sie vielleicht auf die richtige Summe.“
+„Weil Ihre Akte es sonst sagt, und dann gehört es Ihnen. Jetzt gehört es mir. Und Sayuri. Sie lief, ich blieb, und Shohei trug ihre Tafel zum Schrein, als keiner von uns es konnte. Das ist kein Beweis, Reiko. Das ist ein Leben. Zählen Sie es, wie Sie Liter zählen, dann kommen Sie vielleicht auf die richtige Summe.“
 
 Yuna setzte sich, Hände zitternd, nüchtern, und Onkel reichte ihr Tee, zu süß, zu heiß, wie einen Orden, den man trinken musste.
 
@@ -758,11 +758,11 @@ Onkel stellte Yuna noch eine Tasse hin und sagte laut genug für den Kreis: „S
 
 ## 152
 
-Hana legte das Lazarettbuch vor Tanabe, offen, ohne Zeremonie. „01:40 bis 03:10. Schnittwunde, Shohei Iwata. Er hielt Tetsu, den Jungen, auf den er einmal geschossen hatte, während ich dessen Arm richtete. Triage ohne Silk heißt, ich entscheide, wer wartet. In dieser Nacht wartete niemand, weil ein Bauer half. Das ist kein Alibi aus Gefälligkeit. Das ist ein Dienstplan mit Blut dran.“
+Hana legte das Lazarettbuch vor Shimada, offen, ohne Zeremonie. „01:40 bis 03:10. Schnittwunde, Shohei Iwata. Er hielt Tetsu, den Jungen, auf den er einmal geschossen hatte, während ich dessen Arm richtete. Triage ohne Silk heißt, ich entscheide, wer wartet. In dieser Nacht wartete niemand, weil ein Bauer half. Das ist kein Alibi aus Gefälligkeit. Das ist ein Dienstplan mit Blut dran.“
 
-Tetsu stand am Rand des Kreises, hinkend, und sah Shohei nicht an, aber er blieb stehen, und Bleiben war hier eine Aussage. „Er hat mich gehalten“, sagte er leise, als Tanabe ihn ansah. „Ich habe geschrien. Er hat nicht losgelassen. Mehr weiß ich nicht. Wasser nehme ich von ihm. Danke sage ich nicht. Noch nicht.“
+Tetsu stand am Rand des Kreises, hinkend, und sah Shohei nicht an, aber er blieb stehen, und Bleiben war hier eine Aussage. „Er hat mich gehalten“, sagte er leise, als Shimada ihn ansah. „Ich habe geschrien. Er hat nicht losgelassen. Mehr weiß ich nicht. Wasser nehme ich von ihm. Danke sage ich nicht. Noch nicht.“
 
-„Das genügt“, sagte Tanabe. „Danke ist keine Pflicht. Wahrheit ist es.“
+„Das genügt“, sagte Shimada. „Danke ist keine Pflicht. Wahrheit ist es.“
 
 Reiko blätterte in ihrer Akte und fand die Nacht, die Stunde, die Lücke, in die ihr Muster nicht passte. Rin sah, wie sie eine Zeile strich, langsam, als tue es weh. „Notiert“, sagte Reiko. „Lazarettbuch, Zeugin Fujiwara, Zeuge Tetsu. Die Anklage verliert eine Nacht. Sie behält die Liter.“
 
@@ -782,7 +782,7 @@ Reiko sah von einem zum anderen, Akte offen, Stift bereit, und Rin merkte, dass 
 
 „Oder ein Spion, der wie ein Händler aussieht“, sagte Noah. „Aber sicher kein Bauer, der kerbt statt malt und Wasser verschenkt statt verkauft.“
 
-Tanabe sah in die Runde. „Dann suchen wir den Händler. Heute noch. Mit Namen, wenn wir ihn finden, und ohne ihn zu erfinden, wenn wir ihn nicht finden.“
+Shimada sah in die Runde. „Dann suchen wir den Händler. Heute noch. Mit Namen, wenn wir ihn finden, und ohne ihn zu erfinden, wenn wir ihn nicht finden.“
 
 Denis klappte sein Papierbuch zu und gab Rin die Zeichnung zurück. „Deine Handschrift, meine Zahlen, Noahs Spuren, Kenjiros Schweigen, das endlich redet. Das ist eine Akte, Hoshino, nur mit Leuten drin.“ Reiko hörte es und schrieb, langsam, als müsse sie eine neue Schrift lernen, Buchstabe für Buchstabe, Name für Name.
 
@@ -790,7 +790,7 @@ Denis klappte sein Papierbuch zu und gab Rin die Zeichnung zurück. „Deine Han
 
 ## 154
 
-Mara sprach selbst und sprach Namen aus: Shohei Iwata, Akiko Iwata, Tetsu, Bao-Yu Chen und ihre Kinder, Aiko Serizawa, Jiro Takamine. Dann sah sie Reiko an. „Und der Funker, der sich nach Ihrer Ermittlung im Arrest erhängte — sprechen Sie seinen Namen aus.“
+Mara sprach selbst und sprach Namen aus: Shohei Iwata, Akiko Iwata, Tetsu, Bao-Yu Chen und ihre Kinder, Sayuri Serizawa, Jiro Takamine. Dann sah sie Reiko an. „Und der Funker, der sich nach Ihrer Ermittlung im Arrest erhängte — sprechen Sie seinen Namen aus.“
 
 Reiko hielt den Blick. Der Kreis hielt den Atem an. Rin hielt den Stift bereit, als könne Papier einen Menschen auffangen.
 
@@ -808,7 +808,7 @@ Als Mara sich setzte, reichte Akiko ihr Wasser, vor allen, wie einem Gast des Ha
 
 ## 155
 
-Tanabe entschied, bevor Reiko antworten konnte, und ihre Stimme trug über den Kreis wie ein Pinselstrich, der nicht verbrannt werden würde. „Shohei Iwata wird nicht festgenommen. Er wird verwarnt wegen unerlaubter Wasserverteilung und verpflichtet, jede Ausgabe zu melden. Die Ermittlung gegen den unbekannten Verräter geht weiter, heute, mit allen Mitteln, die Namen haben. Reiko, Ihre Akte bleibt offen. Korrigieren Sie sie, wie Hana ihr Buch führt: vollständig.“
+Shimada entschied, bevor Reiko antworten konnte, und ihre Stimme trug über den Kreis wie ein Pinselstrich, der nicht verbrannt werden würde. „Shohei Iwata wird nicht festgenommen. Er wird verwarnt wegen unerlaubter Wasserverteilung und verpflichtet, jede Ausgabe zu melden. Die Ermittlung gegen den unbekannten Verräter geht weiter, heute, mit allen Mitteln, die Namen haben. Reiko, Ihre Akte bleibt offen. Korrigieren Sie sie, wie Hana ihr Buch führt: vollständig.“
 
 Akiko legte die Hand auf Shoheis Arm, Sora buchstabierte leise den Anfang seines Namens, und der Kreis löste sich in Stimmen, Tee, Erleichterung und die Arbeit, die wartete. Shohei sah Rin an und nickte zum Sack, einmal, als sage er: Weiter tragen. Noch nicht zustellen. Erst verstehen.
 
@@ -840,7 +840,7 @@ Yuna fuhr das Motorrad ohne Helm, Mara hinter ihr, Rin im Beiwagen der Vorschrif
 
 Rin schrieb Satoshi Endo in ihr Heft, unter Sota Nakamura, und merkte, wie ähnlich die Namen klangen und wie verschieden die Leben waren. „Nicht verwechseln“, murmelte sie. „Nie wieder verwechseln.“
 
-Yuna startete das Motorrad, Hände ruhig, Blick nach vorn. „Heute laufe ich“, sagte sie. „Fahrzeuglich. Aiko hätte gelacht. Dann wäre sie gefahren, schneller als ich, und ich hätte mich festgehalten und geflucht. So war sie.“
+Yuna startete das Motorrad, Hände ruhig, Blick nach vorn. „Heute laufe ich“, sagte sie. „Fahrzeuglich. Sayuri hätte gelacht. Dann wäre sie gefahren, schneller als ich, und ich hätte mich festgehalten und geflucht. So war sie.“
 
 Auf der Rückfahrt hielt Yuna einmal an, stieg ab und sah in die Felsen, wo die Spur sich verlor. „Er läuft zu Fuß, der Händler. Gut. Fußspuren lügen weniger als Funkgeräte.“ Sie stieg wieder auf, nüchtern, wach, und Rin hielt sich fest, das Heft an der Brust, die Namen sicherer als jede Akte.
 
@@ -848,7 +848,7 @@ Auf der Rückfahrt hielt Yuna einmal an, stieg ab und sah in die Felsen, wo die 
 
 ## 157
 
-Shohei führte Rin an der Wasserlinie entlang, zeigte Ventile, Gräben, Stellen, an denen Durstige nachts kamen. Die Fremden waren Siedler mit Kanistern, keine Soldaten, und Rin ließ sie trinken und meldete jede Ausgabe, wie Tanabe befohlen hatte, laut, vor Zeugen, mit Namen und Menge, bis ihre Stimme heiser wurde und Shohei lachen musste.
+Shohei führte Rin an der Wasserlinie entlang, zeigte Ventile, Gräben, Stellen, an denen Durstige nachts kamen. Die Fremden waren Siedler mit Kanistern, keine Soldaten, und Rin ließ sie trinken und meldete jede Ausgabe, wie Shimada befohlen hatte, laut, vor Zeugen, mit Namen und Menge, bis ihre Stimme heiser wurde und Shohei lachen musste.
 
 „Sehen Sie?“, sagte Shohei zu einer alten Siedlerin. „Aufschreiben macht es zu einer Liste. Aber die Liste hat jetzt Namen statt Nummern. Das hat Rin mir beigebracht, und Akiko, und die Anhörung. Man lernt nie aus, nur zu spät.“
 
@@ -904,7 +904,7 @@ Oberstin Vivian Cross hörte zu, ohne zu unterbrechen, Kestrel-Kälte in der Sti
 
 „Berichte sind Werkzeuge, Voss. Benutzen Sie sie, statt sie zu verehren.“
 
-Reiko sah Rin an, kurz, von Akte zu Heft. „Sie schreibt Namen“, flüsterte sie. „Cross schreibt Werkzeuge. Tanabe schreibt Zeichen und verbrennt die fehlerhaften. Und Sie, Hoshino, tragen Post für Tote. Jeder hier hat ein Handwerk gegen das Vergessen. Meines ist nur das unbeliebteste.“
+Reiko sah Rin an, kurz, von Akte zu Heft. „Sie schreibt Namen“, flüsterte sie. „Cross schreibt Werkzeuge. Shimada schreibt Zeichen und verbrennt die fehlerhaften. Und Sie, Hoshino, tragen Post für Tote. Jeder hier hat ein Handwerk gegen das Vergessen. Meines ist nur das unbeliebteste.“
 
 „Ihres hat Sota Nakamura gelöscht“, sagte Rin, bevor sie es zurückhalten konnte. „Bis heute.“
 
@@ -924,19 +924,19 @@ Am Abend war Satoshi Endo, der Wartungstechniker, festgenommen, ohne Theater, mi
 
 Endo sah sie an, müde, gewöhnlich, fast enttäuscht von sich selbst. „Weil Wasser hier Geld ist und ich keins hatte. Weil Shohei es verschenkte und alle ihn liebten, und mich keiner kannte. Jetzt kennt mich jeder. Das ist schlimmer als Geldmangel.“
 
-Reiko schrieb, Tanabe sah zu, Yuna stand nüchtern daneben und sagte nichts, was für Yuna eine Leistung war. Mara sprach Endos Namen einmal aus, vollständig, ohne Hass, und Rin verstand: Namen aussprechen war keine Belohnung für Gute. Es war eine Weigerung, Menschen zu Spalten zu machen, auch die schuldigen.
+Reiko schrieb, Shimada sah zu, Yuna stand nüchtern daneben und sagte nichts, was für Yuna eine Leistung war. Mara sprach Endos Namen einmal aus, vollständig, ohne Hass, und Rin verstand: Namen aussprechen war keine Belohnung für Gute. Es war eine Weigerung, Menschen zu Spalten zu machen, auch die schuldigen.
 
-„Bericht morgen“, sagte Tanabe. „Heute Tee, Essen, Schlaf. In dieser Reihenfolge, Hoshino, Zeugen mit leerem Magen glauben Gerüchte.“
+„Bericht morgen“, sagte Shimada. „Heute Tee, Essen, Schlaf. In dieser Reihenfolge, Hoshino, Zeugen mit leerem Magen glauben Gerüchte.“
 
 **[1]** Den Bericht mit allen Namen schreiben, auch den unbequemen. [Erinnerung: Bericht; Schuld: vollständig] → 162
-**[2]** Reikos Gesicht schützen, wie Tanabe ihre Zeichen verbrennt. [Beziehung: Reiko +1; Schuld: Politik] → 163
+**[2]** Reikos Gesicht schützen, wie Shimada ihre Zeichen verbrennt. [Beziehung: Reiko +1; Schuld: Politik] → 163
 **[3]** Akiko den Bericht zeigen, bevor er nach oben geht. [Beziehung: Akiko +1; Erinnerung: Name] → 164
 **[4]** Reiko nach ihrer Akte über Mara fragen, Oper leise. [Information: Akte; Beziehung: Reiko +1] → 165
-**[5]** Yuna einen Brief an Aikos Familie zustellen helfen. [Beziehung: Yuna +1; Erinnerung: Aiko] → 166
+**[5]** Yuna einen Brief an Sayuris Familie zustellen helfen. [Beziehung: Yuna +1; Erinnerung: Sayuri] → 166
 
 ## 162
 
-Rin schrieb alles: Shoheis Wasser, Reikos Angst, Sotas Namen, Satoshi Endos Rechnungen, Hanas Triage ohne Silk, Yunas Stehenbleiben, Jiro Takamines Decke, Daichis korrekte Meldung, Kenjiros Schweigen und sein Ende. Kein Satz klang sauber. Alle stimmten. Tanabe würde es lesen und einmal nicken, Cross würde es lesen und Mara benutzen, weil sie nützlich war, und Reiko würde ihre Akte korrigieren, vollständig, mit einem Namen, der zu spät kam und trotzdem kam.
+Rin schrieb alles: Shoheis Wasser, Reikos Angst, Sotas Namen, Satoshi Endos Rechnungen, Hanas Triage ohne Silk, Yunas Stehenbleiben, Jiro Takamines Decke, Daichis korrekte Meldung, Kenjiros Schweigen und sein Ende. Kein Satz klang sauber. Alle stimmten. Shimada würde es lesen und einmal nicken, Cross würde es lesen und Mara benutzen, weil sie nützlich war, und Reiko würde ihre Akte korrigieren, vollständig, mit einem Namen, der zu spät kam und trotzdem kam.
 
 „Du schreibst wie Post“, sagte Denis und sah über ihre Schulter, Papierbuch in der Hand. „Jeder Satz hat einen Empfänger.“
 
@@ -952,11 +952,11 @@ Bevor Rin den Bericht abgab, las sie ihn noch einmal laut, leise, jeden Namen, j
 
 ## 163
 
-Rin schrieb Verfahren statt Fehler, Prüfung statt Erfindung, und schützte Reikos Gesicht, wie Tanabe ihre Zeichen verbrannte: ordentlich, nicht mutig. Tanabe las es und nickte einmal. „Sie lernen Politik, Hoshino.“
+Rin schrieb Verfahren statt Fehler, Prüfung statt Erfindung, und schützte Reikos Gesicht, wie Shimada ihre Zeichen verbrannte: ordentlich, nicht mutig. Shimada las es und nickte einmal. „Sie lernen Politik, Hoshino.“
 
 „Ich lerne, dass Ehre manchmal nur ein Name für Schulden ist, die man nicht einzeln ansehen will.“
 
-„Nein. Ehre ist, Schulden einzeln anzusehen und trotzdem weiter zu dienen.“ Tanabe legte den Bericht ab. „Reiko bleibt im Dienst, unter meiner Aufsicht, wenn es je nötig wird. Ihre Akte bleibt offen. Sota Nakamuras Name steht jetzt darin, vollständig. Das ist kein Schutz, Rin. Das ist eine Korrektur. Schutz wäre, ihn zu löschen.“
+„Nein. Ehre ist, Schulden einzeln anzusehen und trotzdem weiter zu dienen.“ Shimada legte den Bericht ab. „Reiko bleibt im Dienst, unter meiner Aufsicht, wenn es je nötig wird. Ihre Akte bleibt offen. Sota Nakamuras Name steht jetzt darin, vollständig. Das ist kein Schutz, Rin. Das ist eine Korrektur. Schutz wäre, ihn zu löschen.“
 
 Rin dachte an die Partitur mit dem Namen am Rand, an die Oper, die Reiko zu Ende hörte, an eine Frau, die Weggehen nicht als Prüfung anerkannte. „Sie wird es hassen, dass ich sie geschützt habe.“
 
@@ -964,7 +964,7 @@ Rin dachte an die Partitur mit dem Namen am Rand, an die Oper, die Reiko zu Ende
 
 Draußen trug Yuna Wasser, nüchtern, zu schnell, und Onkel goss Tee ein, zu süß, zu heiß, für jeden, der einen Namen gesagt hatte und jetzt einen Schluck brauchte, um weiterzumachen.
 
-Reiko kam am Abend vorbei und sah den Bericht auf Tanabes Tisch, ohne ihn anzufassen. „Sie haben mich geschützt, Hoshino.“ „Ich habe Sie korrigiert.“ Reiko nickte langsam. „Das ist hier dasselbe, nur ehrlicher. Schreiben Sie das auch auf. Mit meinem Namen darunter, vollständig, keine Fußnote.“ Rin tat es, vor ihren Augen.
+Reiko kam am Abend vorbei und sah den Bericht auf Shimadas Tisch, ohne ihn anzufassen. „Sie haben mich geschützt, Hoshino.“ „Ich habe Sie korrigiert.“ Reiko nickte langsam. „Das ist hier dasselbe, nur ehrlicher. Schreiben Sie das auch auf. Mit meinem Namen darunter, vollständig, keine Fußnote.“ Rin tat es, vor ihren Augen.
 
 **[Weiter → 167]**
 
@@ -974,7 +974,7 @@ Rin schrieb knapp: Wasserverteilung, Anhörung, Festnahme eines Technikers. Shoh
 
 „Danke“, sagte sie. „Namen sind hier alles, was uns bleibt, wenn Listen lügen. Sie haben seinen richtig geschrieben. Vollständig. Mit Erde unter den Nägeln, sozusagen.“
 
-„Tanabe hat entschieden. Mara hat gebürgt. Yuna hat gestanden. Hana hat ihr Buch geöffnet.“
+„Shimada hat entschieden. Mara hat gebürgt. Yuna hat gestanden. Hana hat ihr Buch geöffnet.“
 
 „Und Sie haben jeden Namen aufgeschrieben, bevor jemand sprach.“ Akiko gab ihr eine Tomate, rot wie ein Siegel. „Für den Weg. Sora lernt Buchstaben an der Tafel der Genannten. Heute hat er S gelernt, für Shohei, und gefragt, ob Großvater jetzt berühmt ist. Ich habe gesagt: Nein, er ist frei. Das ist besser und schwerer.“
 
@@ -1004,23 +1004,23 @@ Draußen wartete Kenjiro mit Tee für Reiko, einer Schale, exakt auf dem Ring fr
 
 ## 166
 
-Yuna hatte einen Brief an Aikos Familie geschrieben, drei Seiten, durchgestrichen, neu begonnen, mit einer Hand, die zitterte, bis die Arbeit sie festhielt. „Stell ihn zu“, sagte sie zu Rin. „Nicht als Post. Als Zeugin. Lies den Namen laut, wenn du ihn ablegst. Aiko Serizawa. Vollständig. Und sag ihrer Mutter, ich lief einmal nicht, und ich laufe jetzt, so gut ich kann, nüchtern an guten Tagen, lügend an schlechten, aber ich laufe.“
+Yuna hatte einen Brief an Sayuris Familie geschrieben, drei Seiten, durchgestrichen, neu begonnen, mit einer Hand, die zitterte, bis die Arbeit sie festhielt. „Stell ihn zu“, sagte sie zu Rin. „Nicht als Post. Als Zeugin. Lies den Namen laut, wenn du ihn ablegst. Sayuri Serizawa. Vollständig. Und sag ihrer Mutter, ich lief einmal nicht, und ich laufe jetzt, so gut ich kann, nüchtern an guten Tagen, lügend an schlechten, aber ich laufe.“
 
 Rin nahm den Brief wie Wasser, vorsichtig, ohne Liste. „Warum nicht selbst?“
 
 „Weil ich sonst trinke, bevor ich klopfe. Oder klopfe und nichts sage. Du sagst Namen, Rin. Das ist dein Handwerk. Meines ist Tragen. Heute trage ich Wasser, du trägst Wahrheit. Arbeitsteilung, wie Daichi sagt, in Reihen.“
 
-Sie gingen gemeinsam bis zum Tor, Yuna mit Kanistern, Rin mit Sack und Brief, und Onkel goss ihnen Tee ein, zu süß, zu heiß, zum Abschied und zur Stärkung. „Für Aiko“, sagte er und hob seine Tasse. „Sie lief. Wir bleiben. Beides gehört gesagt, damit keiner von uns anonym wird.“
+Sie gingen gemeinsam bis zum Tor, Yuna mit Kanistern, Rin mit Sack und Brief, und Onkel goss ihnen Tee ein, zu süß, zu heiß, zum Abschied und zur Stärkung. „Für Sayuri“, sagte er und hob seine Tasse. „Sie lief. Wir bleiben. Beides gehört gesagt, damit keiner von uns anonym wird.“
 
-Rin schrieb Aiko Serizawa in ihr Heft, darunter Yuna Kisaragi, darunter den Satz, der zählte: Ich laufe jetzt.
+Rin schrieb Sayuri Serizawa in ihr Heft, darunter Yuna Kisaragi, darunter den Satz, der zählte: Ich laufe jetzt.
 
-Am Tor blieb Yuna stehen und sah zurück zum Schrein, wo Aikos Tafel im Abendlicht stand. „Sag ihrer Mutter auch, dass ich nüchtern war, als ich den Brief schrieb. Das stimmt. Heute stimmt es.“ Rin nickte und schrieb es ins Heft, unter die Lebenden, wo Yuna hingehörte, mit allen Fehlern und allem Mut.
+Am Tor blieb Yuna stehen und sah zurück zum Schrein, wo Sayuris Tafel im Abendlicht stand. „Sag ihrer Mutter auch, dass ich nüchtern war, als ich den Brief schrieb. Das stimmt. Heute stimmt es.“ Rin nickte und schrieb es ins Heft, unter die Lebenden, wo Yuna hingehörte, mit allen Fehlern und allem Mut.
 
 **[Weiter → 167]**
 
 ## 167
 
-In der Nacht saßen sie am Schrein, ohne Befehl und ohne Zeremonie: Yuna nüchtern, Lina mit einem Brief an June, Denis mit seinem Papierbuch, Rin mit ihrem Heft, Daichi nach dem Videoanruf, Hana mit Kräutern vom Dach, Shohei und Akiko mit Tee. Tanabe kam kurz, sah den Kreis und ging wieder, als wüsste sie, dass manche Dinge ohne Kommandantin heilen mussten, langsam und mit Narben.
+In der Nacht saßen sie am Schrein, ohne Befehl und ohne Zeremonie: Yuna nüchtern, Lina mit einem Brief an June, Denis mit seinem Papierbuch, Rin mit ihrem Heft, Daichi nach dem Videoanruf, Hana mit Kräutern vom Dach, Shohei und Akiko mit Tee. Shimada kam kurz, sah den Kreis und ging wieder, als wüsste sie, dass manche Dinge ohne Kommandantin heilen mussten, langsam und mit Narben.
 
 Onkel erzählte noch einmal vom Schreiber, aber anders als am Mittag. „Er wollte keine Vergebung von drüben. Er wollte, dass jemand die Namen kennt, bevor die Akten sie löschen. Heute hat eine von drüben Sota Nakamura gesagt, und Reiko hat ihn aufgeschrieben. Vielleicht ist das der Anfang einer Zustellung, die Jahrzehnte gewartet hat.“
 
@@ -1038,11 +1038,11 @@ Später, als der Kreis sich auflöste, blieb Onkel noch sitzen und goss den letz
 
 Die Dämmerung kam über Shinju wie eine Hand, die eine Wunde prüft: vorsichtig, ohne Versprechen. Das Lager erwachte, Veteranen kochten Tee, Rekruten übten, Shohei goss seine Reihen und meldete jede Ausgabe laut, wie befohlen, und die Siedler lachten darüber und tranken. Hana öffnete das Lazarett, Daichi gärtnerte per Video mit seinen Kindern, Kenjiro servierte Tee für Gäste, die er sich aussuchte, und Reiko hörte eine Oper zu Ende, leise, vollständig.
 
-Rin schulterte den Sack, leichter um viele Briefe, schwerer um einen einzigen, und ging die Reihe der Tafeln am Schrein entlang. „Aiko Serizawa. Jiro Takamine. Sota Nakamura.“ Sie sagte die Namen laut, wie Shohei es verlangt hatte, und hinter ihr, ohne Aufforderung, tat Mara dasselbe, sorgfältig, wie eine Prüfung, die man bestehen will, ohne zu wissen, dass es eine ist.
+Rin schulterte den Sack, leichter um viele Briefe, schwerer um einen einzigen, und ging die Reihe der Tafeln am Schrein entlang. „Sayuri Serizawa. Jiro Takamine. Sota Nakamura.“ Sie sagte die Namen laut, wie Shohei es verlangt hatte, und hinter ihr, ohne Aufforderung, tat Mara dasselbe, sorgfältig, wie eine Prüfung, die man bestehen will, ohne zu wissen, dass es eine ist.
 
 „Wohin heute, Postbotin?“, fragte Yuna am Tor, nüchtern, Hände leer, bereit.
 
-„Wasser, Medikamente, Filter. Konvoi ins Amami-Tal, sagt Tanabe. Und danach eine Plattform am Salzrand, wo wieder Unterschriften zählen.“ Rin sah zum Feld hinüber, wo Shohei mit Akiko stand und Sora Buchstaben lernte. „Ich trage Post dorthin, wo Leute durstig sind. Das ist mein Weg. Alles andere ist Karte.“
+„Wasser, Medikamente, Filter. Konvoi ins Amami-Tal, sagt Shimada. Und danach eine Plattform am Salzrand, wo wieder Unterschriften zählen.“ Rin sah zum Feld hinüber, wo Shohei mit Akiko stand und Sora Buchstaben lernte. „Ich trage Post dorthin, wo Leute durstig sind. Das ist mein Weg. Alles andere ist Karte.“
 
 Sie ging, den Brief zuunterst im Sack, die Namen im Heft, und Shinju lag vor ihr wie ein Land, das man beweisen musste, nicht mit Papier, sondern mit jedem Namen, den man aussprach, bevor eine Akte ihn löschte.
 

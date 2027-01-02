@@ -82,7 +82,7 @@ Yuna schwang sich auf das Motorrad, startete es aber nicht. „Reiko war im Upri
 
 „Warum erzählst du mir das?“, fragte Mara.
 
-„Weil du Namen aussprichst.“ Yuna sagte es ohne Spott. „Bei der Zeremonie. Bei den Toten. Reiko notiert das als Schwäche. Ich notiere es als den Grund, warum ich dir das hier sage.“ Sie zögerte. „Meine Kameradin hieß Aiko Serizawa. Sie lief. Ich blieb. Alle sagen, ich hätte Verwundete getragen, und das stimmt auch, aber zuerst blieb ich stehen, weil meine Beine nicht wollten. Erst danach wurde es eine Entscheidung. Verstehst du? Die Geschichte macht es sauber. Es war nicht sauber.“
+„Weil du Namen aussprichst.“ Yuna sagte es ohne Spott. „Bei der Zeremonie. Bei den Toten. Reiko notiert das als Schwäche. Ich notiere es als den Grund, warum ich dir das hier sage.“ Sie zögerte. „Meine Kameradin hieß Sayuri Serizawa. Sie lief. Ich blieb. Alle sagen, ich hätte Verwundete getragen, und das stimmt auch, aber zuerst blieb ich stehen, weil meine Beine nicht wollten. Erst danach wurde es eine Entscheidung. Verstehst du? Die Geschichte macht es sauber. Es war nicht sauber.“
 
 Mara verstand. Sie dachte an ihren Vater, an Türen, die er nicht geöffnet hatte, an Tomas' linke Hand. „Was soll ich tun?“
 
@@ -116,7 +116,7 @@ Mara dachte an Tomas, an Silk, an Rechnungen, die nie kleiner wurden, nur anders
 
 ## 117
 
-Kommandantin Akari Tanabe nahm den Anruf in ihrem Zelt entgegen, vor sich ein Blatt mit Kalligrafie, ein Zeichen, das sie gerade vollendet hatte und das sie, wie Mara wusste, verbrennen würde, wenn es fehlerhaft war. Tanabe verbrannte ihre Fehler. Das war ihre Art, mit ihnen zu leben: nicht leugnen, aber auch nicht ausstellen.
+Kommandantin Akari Shimada nahm den Anruf in ihrem Zelt entgegen, vor sich ein Blatt mit Kalligrafie, ein Zeichen, das sie gerade vollendet hatte und das sie, wie Mara wusste, verbrennen würde, wenn es fehlerhaft war. Tanabe verbrannte ihre Fehler. Das war ihre Art, mit ihnen zu leben: nicht leugnen, aber auch nicht ausstellen.
 
 „Reiko will Shohei Iwata festnehmen“, sagte Mara. „Ich bitte um Zeit zur Prüfung.“
 
@@ -291,7 +291,7 @@ Mara erzählte ihm von Shohei, von Wasser, von Reiko, in kurzen Sätzen, wie man
 
 ## 125
 
-Am Nachmittag kam der Wind und brachte den Geruch der Lazarettkräuter über das Lager. Mara stand vor dem Schrein aus Munitionskisten und las die Namen auf den kleinen Holztafeln. Veteranen hatten sie geschnitzt, manche mit zitternder Hand. Aiko Serizawa stand dort. Mara sprach den Namen leise aus, wie sie alle Namen aussprach, und fühlte Yunas Blick im Rücken, bevor sie sie hörte.
+Am Nachmittag kam der Wind und brachte den Geruch der Lazarettkräuter über das Lager. Mara stand vor dem Schrein aus Munitionskisten und las die Namen auf den kleinen Holztafeln. Veteranen hatten sie geschnitzt, manche mit zitternder Hand. Sayuri Serizawa stand dort. Mara sprach den Namen leise aus, wie sie alle Namen aussprach, und fühlte Yunas Blick im Rücken, bevor sie sie hörte.
 
 „Reiko weiß, dass du prüfst“, sagte Yuna. „Sie hat die Militärpolizei schon zum Feld geschickt. Nicht zur Festnahme, sagt sie. Zur Sicherung. Wörter sind bei ihr wie Messer mit Scheiden aus Seide.“
 
@@ -403,7 +403,7 @@ Mara stand neben ihr. „Ich glaube an Tomas. An Denis' Kinder. An Lina, die Bri
 
 „Klein ist gut. Große Glauben fressen Leute.“ Yuna zündete ein Räucherstäbchen an, gegen die Vorschrift, wie alles bei ihr. „Im Uprising beteten wir vor dem Angriff. Manche zum Kaiser, manche zu ihren Müttern, einer zu einem Fußballverein. Alle liefen. Nur ich blieb, und ich hatte am lautesten gebetet. Vielleicht hat Gott mich gehört und entschieden, dass ich genug habe. Oder meine Beine haben entschieden. Ich werde es nie wissen. Das ist die Narbe: nicht dass sie starb. Dass ich nicht weiß, warum ich lebte.“
 
-Mara sprach Aiko Serizawas Namen aus. Dann den Namen des Gefreiten, der bei Hana gestorben war, den sie nicht kannte, und sie sagte „der Gefreite“ und schämte sich, keinen Namen zu haben. Yuna nickte, als wäre Scham auch eine Form von Gebet.
+Mara sprach Sayuri Serizawas Namen aus. Dann den Namen des Gefreiten, der bei Hana gestorben war, den sie nicht kannte, und sie sagte „der Gefreite“ und schämte sich, keinen Namen zu haben. Yuna nickte, als wäre Scham auch eine Form von Gebet.
 
 „Reiko glaubt an die Akte“, sagte Yuna. „Tanabe glaubt an den Kaiser und zweifelt an seinen Sprechern. Shohei glaubt an Wasser. Du musst wählen, wem du glaubst, Mara. Nicht heute Abend. Heute Abend musst du nur entscheiden, wen du nicht opferst, während du noch suchst.“
 
@@ -710,7 +710,7 @@ Mara verneigte sich, nicht tief. Auf dem Weg zurück dachte sie, dass Glauben an
 
 ## 148
 
-Mara blieb allein und schrieb Namen in ihr Notizbuch, wie Denis, wie Hana, wie alle, die keine Akte führen wollten: Tomas, Aiko Serizawa, Jiro Takamine, Ren, Sota, den sie nicht kannte und der trotzdem zählte, Mei-Ling Chen und ihre Kinder, Akiko Iwata, Daichis Tochter mit der Tomate. Keine Beweise. Nur Menschen, in Reihen, wie Pflanzen, die Wasser brauchten.
+Mara blieb allein und schrieb Namen in ihr Notizbuch, wie Denis, wie Hana, wie alle, die keine Akte führen wollten: Tomas, Sayuri Serizawa, Jiro Takamine, Ren, Sota, den sie nicht kannte und der trotzdem zählte, Mei-Ling Chen und ihre Kinder, Akiko Iwata, Daichis Tochter mit der Tomate. Keine Beweise. Nur Menschen, in Reihen, wie Pflanzen, die Wasser brauchten.
 
 Sie glaubte niemandem ganz. Yuna log über das Trinken. Shohei hatte geschossen. Reiko hatte erfunden. Tanabe hatte eine Liste unterschrieben, auf der ein Name fehlte. Hana hatte nach Dienstgrad triagiert. Mara selbst hatte Berichte geschrieben, die Menschen zu Losen machten, in Porto Azul, und trug die Schuld wie eine Dienstmarke.
 
@@ -751,7 +751,7 @@ Tanabe nickte. Der Kreis atmete. Ein Sergeant hatte Befangenheit zugegeben und d
 
 ## 151
 
-Yuna stand, ohne Helm, ohne Zigarette, Hände leer. „Ich bin Raiden. Ich lief einmal nicht, und Aiko Serizawa lief und starb. Ich trinke und lüge darüber, das steht in Reikos Akte und es stimmt. Aber Shohei ist kein Verräter. Er trägt Wasser, wie ich Verwundete trage: zu schwer, zu oft, ohne gefragt zu werden. Wer Verrat sucht, soll bei denen suchen, die nie etwas tragen.“
+Yuna stand, ohne Helm, ohne Zigarette, Hände leer. „Ich bin Raiden. Ich lief einmal nicht, und Sayuri Serizawa lief und starb. Ich trinke und lüge darüber, das steht in Reikos Akte und es stimmt. Aber Shohei ist kein Verräter. Er trägt Wasser, wie ich Verwundete trage: zu schwer, zu oft, ohne gefragt zu werden. Wer Verrat sucht, soll bei denen suchen, die nie etwas tragen.“
 
 Reiko schwieg. Rin weinte, leise, und schrieb weiter. Mara sprach Aikos Namen mit, im Kopf, wie ein Gebet, das niemand hören musste, um zu wirken.
 
@@ -777,7 +777,7 @@ Denis erklärte die tote Drohne, den Wartungswagen, die gemalte Markierung, mit 
 
 ## 154
 
-Mara sprach selbst und sprach Namen aus: Shohei Iwata, Akiko, Ren, Mei-Ling Chen und ihre Kinder, Aiko Serizawa, Jiro Takamine, Sota Nakamura. Bei Sotas Namen sah Reiko auf, als hätte jemand eine Tür geöffnet, die sie verschlossen hielt.
+Mara sprach selbst und sprach Namen aus: Shohei Iwata, Akiko, Ren, Mei-Ling Chen und ihre Kinder, Sayuri Serizawa, Jiro Takamine, Sota Nakamura. Bei Sotas Namen sah Reiko auf, als hätte jemand eine Tür geöffnet, die sie verschlossen hielt.
 
 „Vierhundert Liter gingen an Durstige“, sagte Mara. „Die Nachricht kam von einer toten Drohne. Shohei war im Lazarett. Das ist kein Freispruch aus Gefühl. Es ist eine Akte, die nicht reicht, und ein echter Verräter, der zuhört, während wir den Falschen jagen. Ich bürge nicht für Unschuld. Ich bürge dafür, dass wir prüfen, bevor wir opfern. Das ist der Unterschied zwischen einem Staat und einer Angst mit Flagge.“
 
@@ -935,7 +935,7 @@ Sie lachte im Zelt, allein, und weinte ein bisschen, beides ehrlich. Dann schrie
 
 In der Nacht saßen sie am Schrein, ohne Befehl und ohne Zeremonie: Yuna nüchtern, Lina mit einem Brief an June, Denis mit seinem Papierbuch, Rin mit ihrem Heft, Daichi nach dem Videoanruf, Hana mit Kräutern vom Dach, Shohei und Akiko mit Tee. Tanabe kam kurz, sah den Kreis und ging wieder, als wüsste sie, dass manche Dinge ohne Kommandantin ehrlicher waren. Kenjiro stellte eine Teeschale für niemanden hin, exakt, und sagte nichts. Reiko kam nicht. Ihre Akte über Mara ging nach oben, das wussten alle und niemand sprach es aus, wie man Wetter nicht ausspricht, wenn man es schon spürt.
 
-Mara sprach die Namen aus, die dieser Akt gekostet hatte: Jiro Takamine, Aiko Serizawa, Sota Nakamura. Und die Lebenden, die er verändert hatte: Shohei, Yuna, Reiko, Hana, Daichi. Niemand applaudierte. Der Wind hielt kurz inne. Das war hier eine Form von Glauben: klein, geteilt, tragbar.
+Mara sprach die Namen aus, die dieser Akt gekostet hatte: Jiro Takamine, Sayuri Serizawa, Sota Nakamura. Und die Lebenden, die er verändert hatte: Shohei, Yuna, Reiko, Hana, Daichi. Niemand applaudierte. Der Wind hielt kurz inne. Das war hier eine Form von Glauben: klein, geteilt, tragbar.
 
 „Morgen wird es schlimmer“, sagte Yuna. „Sandtrap, sagen die Aufklärer. Alle Seiten haben einen Plan.“
 

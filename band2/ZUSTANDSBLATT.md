@@ -1,7 +1,7 @@
 # Zustandsblatt — Band 2 Paper Flag
 
 Ruf-Seiten: PanOceania/Kestrel, JSA/Shindenbutai, Yu Jing, O-12, Siedler, Kempeitai. Namensliste Anerkennung: wer steht drauf, wer nicht.
-Figuren-Karten: Mara Voss, Akari Tanabe, Rin Hoshino, Lina Park, Denis Adeyemi, Aisha Adeyemi, Tomas Voss, Vivian Cross, Shohei Iwata.
+Figuren-Karten: Mara Voss, Akari Shimada, Rin Hoshino, Lina Park, Denis Adeyemi, Aisha Adeyemi, Tomas Voss, Vivian Cross, Shohei Iwata.
 Ausgangsstufen: Vorschrift / Preis / Samen / Asche; Ausgangsstufe Band 1 kommt per Übertrag.
 
 ## Ein Blatt, ein Stand (ZB-01 bis ZB-10, 2026-12-28)

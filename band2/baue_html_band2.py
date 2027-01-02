@@ -13,7 +13,7 @@ def figuren56():
     text=H.leserfassung.lese((ROOT/"charakterbuch/CHARAKTERBUCH.md").read_text(encoding="utf-8"))
     secs=re.split(r"\n(?=## \d+\. )",text)[1:]
     out=[]
-    slugs47=["akari-tanabe","daichi-mori","yuna-kisaragi","shohei-iwata","rin-hoshino","kenjiro-sato","reiko-amamiya","hana-fujiwara","vivian-cross","noah-bennett"]
+    slugs47=["akari-shimada","daichi-mori","yuna-kisaragi","shohei-iwata","rin-hoshino","kenjiro-sato","reiko-amamiya","hana-fujiwara","vivian-cross","noah-bennett"]
     for sec in secs:
         m=re.match(r"## (\d+)\. (.+)",sec); nr=int(m.group(1)); name=m.group(2).strip()
         if nr>56: continue  # Band 2 kennt 56 Figuren, Charakterbuch hat inzwischen 72
@@ -100,7 +100,7 @@ def roman2(figuren):
         akte.append(H.details(H.esc(titel)+H.lesezeit_span('band2/manuskript',nr),spotify(nr)+figuren_akt(akt_figuren)+H.md_html(H.vorspann_ohne_rueckblick(teile[0]))+"".join(abschnitte)+H.pseudo_mission(2,nr),offen=(nr==1)))
     erst=H.erst_register_links(H.md_html((ROOT/"band2/ERSTVORKOMMEN-REGISTER.md").read_text(encoding="utf-8")))
     zustand=H.ZUSTAND_PLATZHALTER  # ZB-01, app.js baut das Blatt
-    inhalt=(H.figure("assets/img/titel-paper-flag.webp","Titelbild Paper Flag · Mara Voss und Akari Tanabe auf Shinju.")
+    inhalt=(H.figure("assets/img/titel-paper-flag.webp","Titelbild Paper Flag · Mara Voss und Akari Shimada auf Shinju.")
       +'<div class="lesespalte">'+"".join(akte)+H.details("Dein Spielstand",zustand,id_="zustandsblatt")+H.details("Begriffe nachschlagen",erst)+"</div>"
       +H.FIGUR_SCRIPT.replace("__FIGUREN__",json.dumps(figuren,ensure_ascii=False)))
     html=H.seite("Paper Flag",H.kopftext("Mara Voss und die Shindenbutai, eine japanische Kampfeinheit, auf dem Planeten Shinju."),inhalt,"roman2.html")

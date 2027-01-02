@@ -1,13 +1,13 @@
-# Ingrid Halvorsen: Spielkarten
+# Ingrid Moen: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Ingrid Halvorsen
+Name: Ingrid Moen
 Nr: 109
 Listen: Band 2 Mission 1 Kestrel 300; Band 2 Mission 3 Kestrel 300
 Unterzeile: Kestrel Colonial Force · Redeye Close Air Support Squad
-Ausweis: ingrid-halvorsen-ausweis
+Ausweis: ingrid-moen-ausweis
 Rolle: Redeye-Soldatin | Ingrid dient in der Redeye-Gruppe.
 Rolle: Feuerdeckung | Spitfire und Chain-colt decken den Zug. | shield
 Rolle: Befehl | Deiner geht in den Team-Topf.
@@ -23,7 +23,7 @@ Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Spitfire ≤ 6 + ARM · Gr
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Ingrid Halvorsen · 2 kurze oder 1 lange Aktion
+Unterzeile: Ingrid Moen · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 8″ | 2 × Move: 8″ + 2″ | MOV 8-2
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
 Kachel: shoot | Spitfire | BS Attack | rot | ≤17 | 8–24″ · 4 Würfel | BS 14 | -
@@ -54,7 +54,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Ingrid Halvorsen.
+1. Nimm **1 Befehl** und aktiviere Ingrid Moen.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -72,7 +72,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Ingrid Halvorsen ans Ziel.
+3. Stell Ingrid Moen ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
@@ -97,7 +97,7 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Ingrid Halvorsen bleibt stehen.
+- Passt die Weite nicht: Ingrid Moen bleibt stehen.
 - Keine Deckung während dieses Befehls.
 
 **Super-Jump:** Kurz darfst du dabei auch schießen. Als lange Aktion springst du bis **12″**.
@@ -116,7 +116,7 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 ## Ich bin dran | Schießen: Spitfire | BS Attack | shoot | rot | ≤17 | 4 Würfel | Ich will mit Spitfire schießen | BS:14 | KURZ | -
 
 ### Darf ich?
-- Ingrid Halvorsen **sieht** das Ziel und ist nicht im Nahkampf.
+- Ingrid Moen **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
@@ -132,7 +132,7 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 ## Ich bin dran | Schießen: Grenade Launcher | BS Attack | shoot | rot | ≤14 | 1 Würfel | Ich will mit Grenade Launcher schießen | BS:14 | KURZ | -
 
 ### Darf ich?
-- Ingrid Halvorsen **sieht** das Ziel und ist nicht im Nahkampf.
+- Ingrid Moen **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
@@ -148,7 +148,7 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 
 ### So geht's
 1. „Unterdrückungsfeuer“ mit **Spitfire** ansagen. Kein Wurf.
-2. Marker neben Ingrid Halvorsen legen.
+2. Marker neben Ingrid Moen legen.
 3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
 
 | Entfernung | Ziel offen | in Deckung |
@@ -159,7 +159,7 @@ In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 
 ### Wann ist es vorbei?
-- Du gibst Ingrid Halvorsen wieder einen Befehl oder reagierst anders.
+- Du gibst Ingrid Moen wieder einen Befehl oder reagierst anders.
 - Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤16 | kurz · WIP-Wurf | Da ist ein getarnter Marker | WIP:13 | KURZ | -
@@ -185,7 +185,7 @@ W20 ≤ **19** deckt alle getarnten und versteckten Feinde bis **8″** auf. Du 
 
 | Lage | Was geht |
 |---|---|
-| Ingrid Halvorsen **sieht** ihn | alles auf der Reaktionskarte |
+| Ingrid Moen **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 

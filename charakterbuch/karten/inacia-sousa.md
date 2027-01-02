@@ -1,35 +1,35 @@
-# Anselm Vogt: Spielkarten
+# Inácia Sousa: Spielkarten
 
 Erzeugt mit tools/karten/neue_karte.py aus den Army-Daten. Texte dürfen geändert werden.
 
 @Kopf
-Name: Anselm Vogt
-Nr: 70
-Listen: Band 3 Mission 1 Liste 150; Band 3 Mission 1 Liste 300; Band 3 Mission 2 Liste 150; Band 3 Mission 2 Liste 300; Band 3 Mission 3 Liste 150; Band 3 Mission 3 Liste 300; Band 3 Mission 4 Liste 150; Band 3 Mission 4 Liste 300; Band 3 Mission 5 Liste 150; Band 3 Mission 5 Liste 300
-Unterzeile: Nomads · Sin-Eater Observants
-Ausweis: anselm-vogt-ausweis
-Rolle: Der Wartende | Er wartet und betet, bis er schießt.
-Rolle: Gewehr stützen | Mit dem Gewehr stützen und warten. | shield
+Name: Inácia Sousa
+Nr: 98
+Listen: Band 1 Mission 4 PanO 150; Band 1 Mission 4 PanO 300
+Unterzeile: PanOceania · Nøkken, Special Intervention And Recon Team
+Ausweis: inacia-sousa-ausweis
+Rolle: Kleine Späherin | Ana ist eine leise Nøkken-Späherin.
+Rolle: Minen und Nähe | Setze Schockminen und kurze Distanz ein. | shield
 Rolle: Befehl | Deiner geht in den Team-Topf.
 Wert: MOV | 4-4 | Inch
-Wert: BS | 13 | Schuss
-Wert: PH | 11 | Körper
+Wert: BS | 12 | Schuss
+Wert: PH | 10 | Körper
 Wert: WIP | 13 | Kopf
-Wert: ARM | 3 | Panzer
-Klein: CC 14 · BTS 0 · VITA 1 · S 2 · 25 Pkt · 0 SWC
-Waffe: - | Mk12 · 3 Würfel | g 1 13 0–8″ ; g 1 16 8–24″ ; y 1 10 24–32″ ; o 1 7 32–48″ ; x 1 ✕ weiter
-Waffe: waffe-pistole | Pistol · 2 Würfel | g 1 16 0–8″ ; g 1 13 8–16″ ; o 1 7 16–24″ ; x 1 ✕ weiter
-Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Mk12 ≤ 5 + ARM · Pistol ≤ 9 + ARM
+Wert: ARM | 2 | Panzer
+Klein: CC 13 · BTS 3 · VITA 1 · S 2 · 24 Pkt · 0,5 SWC
+Waffe: waffe-combi-rifle | Combi Rifle · 3 Würfel | g 1 15 0–16″ ; y 1 9 16–32″ ; o 1 6 32–48″ ; x 1 ✕ weiter
+Waffe: - | Light Shotgun · 2 Würfel | g 1 18 0–8″ ; y 1 12 8–16″ ; y 1 9 16–24″ ; x 1 ✕ weiter
+Fuß: Ziel in Deckung: jede Zahl −3 · Ziel rettet: Combi Rifle ≤ 7 + ARM · Light Shotgun ≤ 7 + ARM
 
 @Zug
 Titel: Dein Zug
-Unterzeile: Anselm Vogt · 2 kurze oder 1 lange Aktion
+Unterzeile: Inácia Sousa · 2 kurze oder 1 lange Aktion
 Kachel: move | Bewegen | Move | grün | 4″ | 2 × Move: 4″ + 4″ | MOV 4-4
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
-Kachel: shoot | Mk12 | BS Attack | rot | ≤16 | 8–24″ · 1 Würfel | BS 13 | -
-Kachel: shoot | Pistol | BS Attack | rot | ≤16 | 0–8″ · 1 Würfel | BS 13 | waffe-pistole
-Kachel: cc | Nahkampf | CC Attack | orange | ≤14 | nur Base an Base | CC 14
-Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
+Kachel: shoot | Combi Rifle | BS Attack | rot | ≤15 | 0–16″ · 3 Würfel | BS 12 | waffe-combi-rifle
+Kachel: shoot | Light Shotgun | BS Attack | rot | ≤18 | 0–8″ · 2 Würfel | BS 12 | -
+Kachel: cc | Nahkampf | CC Attack | orange | ≤13 | nur Base an Base | CC 13
+Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
 Kachel: reset | Reset | Reset | blau | ≤13 | gegen Hacker | WIP 13
 Kachel: idle | Nichts | Idle | grau | — | stehen bleiben | -
 Lang: move | Vorsichtig | Cautious Move | blau | 4″ | ungesehen
@@ -43,20 +43,20 @@ Titel: Reaktion!
 Unterzeile: Feind handelt · du wählst 1 · kostet nichts
 Schritte: Siehst du ihn? ; Wähle 1 ; Würfeln
 Kachel: idle | Nichts | Idle | grau | — | nicht auffallen | -
-Kachel: dodge | Ausweichen | Dodge | violett | ≤11 | dann 2″ weg | PH 11
-Kachel: shoot | Mk12 | BS Attack | rot | ≤16 | 8–24″ · 3 Würfel | BS 13 | -
-Kachel: shoot | Pistol | BS Attack | rot | ≤16 | 0–8″ · 2 Würfel | BS 13 | waffe-pistole
-Kachel: cc | Nahkampf | CC Attack | orange | ≤14 | nur Base an Base | CC 14
+Kachel: dodge | Ausweichen | Dodge | violett | ≤10 | dann 2″ weg | PH 10
+Kachel: shoot | Combi Rifle | BS Attack | rot | ≤15 | 0–16″ · 1 Würfel | BS 12 | waffe-combi-rifle
+Kachel: shoot | Light Shotgun | BS Attack | rot | ≤18 | 0–8″ · 1 Würfel | BS 12 | -
+Kachel: cc | Nahkampf | CC Attack | orange | ≤13 | nur Base an Base | CC 13
 Kachel: eye | Entdecken | Discover | blau | ≤16 | bis 8″ | WIP 13
 Kachel: reset | Reset | Reset | blau | ≤13 | gegen Hacker | WIP 13
-Kachel: shield | Getroffen | Saving Roll | blau | ≤10 | gegen Gewehr, Deckung 13 | ARM 3
+Kachel: shield | Getroffen | Saving Roll | blau | ≤9 | gegen Gewehr, Deckung 12 | ARM 2
 Band: Nicht vergessen
 Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 
 ## Ich bin dran | So läuft mein Zug | Order | idle | blau | 2 | kurze Aktionen oder 1 lange | Wie funktioniert mein Zug? | - | - | -
 
 ### Schritt für Schritt
-1. Nimm **1 Befehl** und aktiviere Anselm Vogt.
+1. Nimm **1 Befehl** und aktiviere Inácia Sousa.
 2. Sag die **1. Aktion** an. Bei Bewegung: Figur ans Ziel stellen.
 3. Der Gegner sagt seine **Reaktion (ARO)** an.
 4. Sag die **2. Aktion** an.
@@ -74,13 +74,15 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ### So geht's
 1. Miss den **ganzen Weg**, auch um Ecken.
 2. Miss immer mit derselben Stelle der Base.
-3. Stell Anselm Vogt ans Ziel.
+3. Stell Inácia Sousa ans Ziel.
 
 | Ich sage | Ich komme |
 |---|---|
 | 1 × Bewegen | bis 4″ |
 | 2 × Bewegen | bis 4″ + 4″ |
 | 1 × Bewegen, liegend | bis 2″ |
+
+In passendem Gelände (Terrain) ist dein erster Wert **1″ größer**.
 
 ## Ich bin dran | Hindernis | Move / Jump / Climb | jump | grün | ? | erst die Höhe prüfen | Da ist etwas im Weg | - | - | -
 
@@ -98,7 +100,7 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 3. Am Ziel muss die ganze Base Platz haben.
 
 ### Achtung
-- Passt die Weite nicht: Anselm Vogt bleibt stehen.
+- Passt die Weite nicht: Inácia Sousa bleibt stehen.
 - Keine Deckung während dieses Befehls.
 - Liegst du, stehst du durch den Sprung auf.
 
@@ -123,53 +125,52 @@ Warnung: Eine Reaktion je Befehl des Gegners. Sag sie sofort an.
 ### Wirkung
 Bis 4″ bewegen, und **niemand darf reagieren**.
 
-## Ich bin dran | Schießen: Mk12 | BS Attack | shoot | rot | ≤16 | 1 Würfel | Ich will mit Mk12 schießen | BS:13 | KURZ | -
+## Ich bin dran | Schießen: Combi Rifle | BS Attack | shoot | rot | ≤15 | 3 Würfel | Ich will mit Combi Rifle schießen | BS:12 | KURZ | waffe-combi-rifle
 
 ### Darf ich?
-- Anselm Vogt **sieht** das Ziel und ist nicht im Nahkampf.
+- Inácia Sousa **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–8″ | **13** | 10 |
-| 8–24″ | **16** | 13 |
-| 24–32″ | **10** | 7 |
-| 32–48″ | **7** | 4 |
+| 0–16″ | **15** | 12 |
+| 16–32″ | **9** | 6 |
+| 32–48″ | **6** | 3 |
 
 ### Nach dem Treffer
-- Je Treffer rettet das Ziel: W20 **≤ 5 + ARM**, in Deckung +3.
+- Je Treffer rettet das Ziel: W20 **≤ 7 + ARM**, in Deckung +3.
 
-## Ich bin dran | Schießen: Pistol | BS Attack | shoot | rot | ≤16 | 1 Würfel | Ich will mit Pistol schießen | BS:13 | KURZ | waffe-pistole
+## Ich bin dran | Schießen: Light Shotgun | BS Attack | shoot | rot | ≤18 | 2 Würfel | Ich will mit Light Shotgun schießen | BS:12 | KURZ | -
 
 ### Darf ich?
-- Anselm Vogt **sieht** das Ziel und ist nicht im Nahkampf.
+- Inácia Sousa **sieht** das Ziel und ist nicht im Nahkampf.
 
 ### Meine Zahl
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| 0–8″ | **16** | 13 |
-| 8–16″ | **13** | 10 |
-| 16–24″ | **7** | 4 |
+| 0–8″ | **18** | 15 |
+| 8–16″ | **12** | 9 |
+| 16–24″ | **9** | 6 |
 
 ### Nach dem Treffer
-- Je Treffer rettet das Ziel: W20 **≤ 9 + ARM**, in Deckung +3.
+- Je Treffer rettet das Ziel: W20 **≤ 7 + ARM**, in Deckung +3.
 
-## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤13 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:13 | LANG | -
+## Ich bin dran | Unterdrückungsfeuer | Suppressive Fire | supp | rot | ≤12 | lang · dann 3 Würfel | Ich will einen Weg sperren | BS:12 | LANG | -
 
 ### So geht's
-1. „Unterdrückungsfeuer“ mit **Mk12** ansagen. Kein Wurf.
-2. Marker neben Anselm Vogt legen.
+1. „Unterdrückungsfeuer“ mit **Combi Rifle** ansagen. Kein Wurf.
+2. Marker neben Inácia Sousa legen.
 3. Reagierst du später mit Schießen: **3 Würfel**, alle auf **ein** Ziel.
 
 | Entfernung | Ziel offen | in Deckung |
 |---|---|---|
-| bis 16″ | **13** | 10 |
-| 16–24″ | **10** | 7 |
+| bis 16″ | **12** | 9 |
+| 16–24″ | **9** | 6 |
 
 Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 
 ### Wann ist es vorbei?
-- Du gibst Anselm Vogt wieder einen Befehl oder reagierst anders.
+- Du gibst Inácia Sousa wieder einen Befehl oder reagierst anders.
 - Nervenprobe misslungen, Nahkampf, bewusstlos oder kein Lieutenant mehr.
 
 ## Ich bin dran | Entdecken | Discover | eye | blau | ≤16 | kurz · WIP-Wurf | Da ist ein getarnter Marker | WIP:13 | KURZ | -
@@ -181,11 +182,11 @@ Feinde bis 24″ haben **−3** im Vergleichswurf gegen dich.
 | 32–48″ | **10** | **7** |
 | 48–96″ | **7** | **4** |
 
-## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤14 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:14 | KURZ | -
+## Ich bin dran | Nahkampf | CC Attack | cc | orange | ≤13 | kurz · 1 Würfel | Ich stehe direkt am Feind | CC:13 | KURZ | -
 
 ### So geht's
 1. Die Bases **berühren** sich.
-2. W20 ≤ **14** ist ein Treffer.
+2. W20 ≤ **13** ist ein Treffer.
 3. Das Ziel rettet: W20 **≤ 8 + ARM** (CC Weapon).
 
 ## Ich bin dran | Hinlegen und Deckung | Prone / Partial Cover | shield | blau | −3 | für den Schützen | Ich will mich schützen | - | - | -
@@ -195,7 +196,7 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 - Der Schütze hat **−3**.
 - Du rettest mit **+3**.
 
-**Mimetism:** Wer auf dich schießt oder dich entdecken will, hat **−3**.
+**Mimetism:** Wer auf dich schießt oder dich entdecken will, hat **−6**.
 
 ### Hinlegen und Aufstehen
 - Nur am Anfang oder Ende einer Bewegung.
@@ -205,20 +206,20 @@ Deine Base berührt Gelände, das dich **teilweise** verdeckt:
 
 | Lage | Was geht |
 |---|---|
-| Anselm Vogt **sieht** ihn | alles auf der Reaktionskarte |
+| Inácia Sousa **sieht** ihn | alles auf der Reaktionskarte |
 | Sieht ihn nicht, aber er ist **näher als 8″** | Ausweichen, Reset |
 | Weder noch | nichts (Ausnahme: Schablone oder Hackerangriff) |
 
 Eine Reaktion pro feindlichem Befehl. Wer sie nicht ansagt, verliert sie.
 
-## Der Feind handelt | Ausweichen | Dodge | dodge | violett | ≤11 | PH-Wurf · dann 2″ | Ich will ausweichen | PH:11 | KURZ | -
+## Der Feind handelt | Ausweichen | Dodge | dodge | violett | ≤10 | PH-Wurf · dann 2″ | Ich will ausweichen | PH:10 | KURZ | -
 
 ### So geht's
-1. W20 ≤ **11**.
+1. W20 ≤ **10**.
 2. Ein Wurf gilt gegen **alle** Angriffe dieses Befehls.
 3. Erfolg: nicht getroffen und bis **2″** bewegen.
 
-### Meine Zahl ist nur 8, wenn
+### Meine Zahl ist nur 7, wenn
 - der Feind näher als 8″ ist, ich ihn aber **nicht sehe**, oder
 - ich einer Schablone ohne Sicht auf den Schützen ausweiche, oder
 - die Schablone von einer Mine oder anderen Falle kommt.
@@ -246,10 +247,10 @@ Niemand hält dagegen: **gleich oder kleiner** als deine Zahl = Erfolg.
 ### Kritisch
 Genau deine Zahl: schlägt jeden normalen Wurf. Haben beide einen Kritischen, scheitern beide.
 
-## Mir passiert etwas | Getroffen | Saving Roll | shield | rot | ≤10 | Rettungswurf gegen ein Gewehr | Ich werde getroffen | ARM:3 | - | -
+## Mir passiert etwas | Getroffen | Saving Roll | shield | rot | ≤9 | Rettungswurf gegen ein Gewehr | Ich werde getroffen | ARM:2 | - | -
 
 ### Retten: 1 W20 je Treffer
-Zahl = **Stärke der feindlichen Waffe + ARM 3** (oder BTS 0, wenn die Waffe das verlangt). In Deckung +3.
+Zahl = **Stärke der feindlichen Waffe + ARM 2** (oder BTS 3, wenn die Waffe das verlangt). In Deckung +3.
 
 ### Aushalten
 | Wunden | Zustand |
@@ -264,9 +265,7 @@ Bewusstlos: Nur ein Arzt an deiner Base oder eine Sonderregel holt dich zurück.
 ### Wann?
 Am Ende des Befehls, wenn du retten musstest und noch stehst. Nicht im Nahkampf.
 
-Du **bestehst immer**, ohne Wurf, und bleibst stehen.
-
-Willst du trotzdem weg: WIP-Wurf (≤ **13**). Bei Erfolg machst du, was unten steht.
+WIP-Wurf ≤ **13**. Erfolg: Du bleibst stehen. Du darfst auch **absichtlich** scheitern.
 
 ### Bei Misserfolg: das Erste, was geht
 | Wahl | Was du tust |
@@ -275,28 +274,36 @@ Willst du trotzdem weg: WIP-Wurf (≤ **13**). Bei Erfolg machst du, was unten s
 | 2. | sonst bis 2″ in Deckung |
 | 3. | sonst hinlegen |
 
-## Ich bin dran | Neurocinetics | Neurocinetics | shoot | rot | 1 | Würfel in meinem Zug | Wie viele Würfel habe ich? | - | - | -
+## Ich bin dran | Vorgeschoben starten | Forward Deployment | move | grün | +8″ | über die Aufstellzone hinaus | Wie weit vorne darf ich starten? | - | - | -
 
-- In deinem Zug schießt du immer nur mit **1 Würfel**.
-- Beim Reagieren nutzt du die **volle** Salve gegen ein Ziel.
+Du darfst **+8″** weiter vorne aufgestellt werden als deine Aufstellzone. Nicht Base an Base mit Feinden oder Missionszielen.
 
-## Der Feind handelt | Tarnanzug | Mimetism | eye | grün | −3 | für den Schützen | Wie schwer bin ich zu treffen? | - | - | -
+## Ich bin dran | Minen legen | Minelayer | shield | grün | ✓ | beim Aufstellen | Lege ich vorab eine Mine? | - | - | -
 
-Wer auf dich schießt oder dich entdecken will, hat **−3**. Im Nahkampf hilft das nicht.
+Beim Aufstellen darfst du eine Mine oder ein anderes Gerät in deine Kontrollzone (8″) legen. Im Auslösebereich darf kein Feind sein. Es zählt von deinem Vorrat ab.
 
-## Mir passiert etwas | Immunität | Immunity | shield | grün | ✓ | Shock | Wirkt die Spezialmunition? | - | - | -
+## Der Feind handelt | Tarnanzug | Mimetism | eye | grün | −6 | für den Schützen | Wie schwer bin ich zu treffen? | - | - | -
 
-Gegen **Shock** gilt: Der Treffer zählt wie normale Munition, ohne Sonderwirkung. Bei einem Kritischen machst du den Zusatzwurf trotzdem. Nicht gegen Hackerangriffe.
+Wer auf dich schießt oder dich entdecken will, hat **−6**. Im Nahkampf hilft das nicht.
+
+## Der Feind handelt | Blendbombe | Bangbomb | dodge | violett | +4 | beim Ausweichen | Hilft mir die Bangbomb? | - | - | -
+
+Beim **Ausweichen** hast du **+4** gegen Angreifer, die du siehst oder die in 8″ sind. Nicht gegen Schablonenwaffen.
 
 ## Mir passiert etwas | Was kann ich noch? | Skills | idle | blau | + | steht so in der Army | Habe ich Besonderes? | - | - | -
 
 ### Fähigkeiten
-- Mimetism (-3)
-- Neurocinetics
-- Religious Troop
-- Immunity (Shock)
+- Forward Deployment (+8″)
+- Mimetism (-6)
+- Terrain (Total)
+- Minelayer
+
+### Ausrüstung
+- Bangbomb (+4)
 
 ### Weitere Waffen
+- Shock Mine
+- Pistol
 - CC Weapon
 
 Zu Waffen ohne eigene Karte stehen die Regeln im Infinity-Wiki.

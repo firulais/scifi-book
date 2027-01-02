@@ -55,7 +55,7 @@ Quartierbuch, ein warmer Becher, eine Nachricht ohne Absender) bleibt offen.
 61. **Nadia Okafor** — Alguacilin. Jüngste, Schulden für Mutters Cube, lacht zu laut, Angst vor Stille.
 62. **Ilya Sorokin** — Grenzer, MULTI Sniper (Bakunin). Schweigsam, Ex-Mönch, zitiert Psalmen falsch, Zittern nur nach dem Schuss.
 63. **Carmen Ruiz** — Mobile Brigada. Schwere Rüstung, weiches Herz, Tochter an Bord, Knie kaputt, flucht liebevoll.
-64. **Rafael „Nulo“ Ibáñez** — Spektr Hacker. Sieht alles, sagt nichts, verliebt in Vera (Zero), Schulden bei Tunguska.
+64. **Joaquín „Nulo“ Ibáñez** — Spektr Hacker. Sieht alles, sagt nichts, verliebt in Vera (Zero), Schulden bei Tunguska.
 65. **Miriam Kade** — Reverend Healer. Ärztin und Priesterin, Mira Kades Schwester (Band 1 erwähnt), Zweifel, Hände ruhig, Zunge scharf.
 66. **Tobias Rehn** — Moderator Lieutenant (Gruppe 2, Bakunin). Gewissen des Teams, Abbruch-Befehl, Ex von Miriam, Glaube ohne Kirche.
 67. **Pablo Reyes** — Moderator. Jung, idealistisch, Solana Reyes' Neffe, will Held sein, lernt Preise.

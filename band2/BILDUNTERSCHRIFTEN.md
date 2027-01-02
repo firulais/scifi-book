@@ -41,7 +41,7 @@ Stand: 2026-12-28. 280 Stimmungsbilder, eines je Abschnitt.
 - Abschnitt 35 — Zwei Frauen, zwei Flaggen, ein Wadi: Mara und Tanabe gehen gemeinsam vor, ohne Kameras.
 - Abschnitt 36 — Yuna läuft nicht. Sie trägt — und Mori trägt von der anderen Seite, bis das Wadi still wird.
 - Abschnitt 37 — Hana spricht die Triage aus, während der Konvoi im Wadi steht und die Siedler mit Wasser näher kommen.
-- Abschnitt 38 — Mara spricht die Namen von Elias Brandt und Haru Ishida laut aus, vor beiden Einheiten, richtig ausgesprochen.
+- Abschnitt 38 — Mara spricht die Namen von Tilman Brandt und Haru Ishida laut aus, vor beiden Einheiten, richtig ausgesprochen.
 - Abschnitt 39 — Zuerst die Lebenden: Hana und Mara versorgen die Verwundeten, während Shohei Ren Wasser gibt.
 - Abschnitt 40 — Mara befragt den gefangenen Schützen auf Augenhöhe, bis er die Namen der Getöteten ausspricht.
 - Abschnitt 41 — Mara und Tanabe sprechen den gemeinsamen Bericht, während Denis und Reiko ihn in Papier festhalten.
@@ -57,7 +57,7 @@ Stand: 2026-12-28. 280 Stimmungsbilder, eines je Abschnitt.
 - Abschnitt 51 — Mara lacht mit dem Brief an Tomas in der Hand, als Denis sie zum Essen ruft, bevor sie die Welt rettet.
 - Abschnitt 52 — Am zweiten Brunnen der Siedler trinkt Mara Wasser, das nicht nach Salz und Streit schmeckt.
 - Abschnitt 53 — Im Lazarett von Hana Fujiwara atmen Verwundete beider Seiten im selben Raum, während Mara von Bett zu Bett geht.
-- Abschnitt 54 — Akari Tanabe behält das fehlerhafte Zeichen, statt es zu verbrennen, und Kenjiro Sato sieht alles und sagt nichts.
+- Abschnitt 54 — Akari Shimada behält das fehlerhafte Zeichen, statt es zu verbrennen, und Kenjiro Sato sieht alles und sagt nichts.
 - Abschnitt 55 — Am Abend holen Siedler Wasser aus dem zweiten Brunnen, und Mara, Denis und Lina fragen, was ein Name wert ist.
 - Abschnitt 56 — In der Nacht vor der Zeremonie liest Mara die Namen laut und entscheidet: Kein Name fehlt.
 
@@ -193,10 +193,10 @@ Stand: 2026-12-28. 280 Stimmungsbilder, eines je Abschnitt.
 - Abschnitt 178 — Mara funkt am sandfesten Konvoiwagen; fern am Salzrand die Zeremonienplattform mit blanken Flaggen, Taiko-Trommel und Tanabe.
 - Abschnitt 179 — Denis schreibt den Händlersnamen in sein Papierbuch, abstrakte Signalspur zum Relaismast, Mara daneben; im Hintergrund Wasser an Siedler.
 - Abschnitt 180 — Reiko allein auf der Anhöhe, Gewehr in Deckungsstellung statt Schuss, Blick auf den Konvoi tief im Wadi.
-- Abschnitt 181 — Konvoi hält am Wadi-Ausgang: Siedlerwagen mit gebrochener Achse quer zur Straße, Marta Brenner würdevoll, Yusuf winkt mit beiden Händen, Hana reicht Wasser, Mara vor der Wahl Tal/Plattform.
+- Abschnitt 181 — Konvoi hält am Wadi-Ausgang: Siedlerwagen mit gebrochener Achse quer zur Straße, Greta Brenner würdevoll, Yusuf winkt mit beiden Händen, Hana reicht Wasser, Mara vor der Wahl Tal/Plattform.
 - Abschnitt 182 — Brenners werden langsam geladen, Marta geht selbst die Rampe hinauf, Hana als Feldärztin bei Emres Mutter, Mara hält deren Hand, Sanitätswagen fährt mit Staubfahne ab.
 - Abschnitt 183 — Konvoi teilt sich an der Abzweigung: Wasser/Sanität ins Tal, Filter zur Plattform, zwei Staubfahnen, Mara allein als Scharnier dazwischen, Lina und Rin beim Filterwagen.
-- Abschnitt 184 — Shohei fährt mit Marta Brenner im Wasserwagen zurück ins Tal, Konvoi fährt schneller/leichter zur Plattform weiter, Mara blickt schuldbewusst zurück, Lina schweigt.
+- Abschnitt 184 — Shohei fährt mit Greta Brenner im Wasserwagen zurück ins Tal, Konvoi fährt schneller/leichter zur Plattform weiter, Mara blickt schuldbewusst zurück, Lina schweigt.
 - Abschnitt 185 — Mara spricht im Wadi beim Wasserkonvoi über Headset das Protokoll, Denis daneben mit geschlossenen Augen, Claire in Vignette am Schreibtisch protokollierend.
 - Abschnitt 186 — Yuna wartet mit Gewehr quer auf Anhöhe über dem Wadi, Raiden mit leichten Fahrzeugen hinter ihr, unten Konvoi mit Wasserwagen, Winkender und Wasserkanistern.
 - Abschnitt 187 — Zeremonienplattform am Salzrand: weiße Stühle/Flaggen, Tanabe und staubige Mara im selben Kamerabild, Mei-Lin lächelnd, Kenjiro serviert Tee, Konvoi dahinter.
@@ -216,7 +216,7 @@ Stand: 2026-12-28. 280 Stimmungsbilder, eines je Abschnitt.
 - Abschnitt 201 — Falscher Konvoi gesichert: Daichi mit staubigen Händen und gebrochenem Lächeln im Vordergrund, Mara spricht mit ihm, Lina kippt einen Kanister aus, aus dem nur Sand rinnt.
 - Abschnitt 202 — Noah verhört Viktor Orlov im Schatten eines Wasserwagens, ruhig auf Augenhöhe mit Notizbuch, Orlov mit verbundener gestreifter Hand, Kopf gesenkt; Konvoi in der hellen Wüste dahinter.
 - Abschnitt 203 — Reiko gesteht Tanabe ihren Köder, Gewehr über der Schulter, Staub auf der Uniform, Kopf gesenkt; Tanabe streng gegenüber, Mara als Zeugin daneben, Shohei unter einer Decke im Hintergrund.
-- Abschnitt 204 — Marta Brenner wäscht Shoheis Gesicht mit Tuch und Wasser, Yusuf hält die Schüssel, Daichi kniet gesenkten Kopfes daneben, Lina und Rin am Rand Hand in Hand.
+- Abschnitt 204 — Greta Brenner wäscht Shoheis Gesicht mit Tuch und Wasser, Yusuf hält die Schüssel, Daichi kniet gesenkten Kopfes daneben, Lina und Rin am Rand Hand in Hand.
 - Abschnitt 205 — Abend am Salzrand: Mara und Tanabe staubig vor leerer Zeremonienplattform mit weißen Stühlen und schlaffen leeren Flaggen, Denis mit Papierbuch, Lina/Rin mit Wasserflaschen.
 - Abschnitt 206 — Zeremonie: Tanabe am Pult nennt Shoheis Namen als erstes Wort, Mara staubig neben ihr, Delegation in weißen Stühlen, Claire schreibt, Mei-Lin und Cross stehend am Rand, leere Flaggen.
 - Abschnitt 207 — Keine Zeremonie: Nachtmahl im Siedlertal, Noahs dampfender Topf, Brot/Datteln, Tanabe im Gespräch mit Siedler, alte Siedlerin lacht durch Tränen.

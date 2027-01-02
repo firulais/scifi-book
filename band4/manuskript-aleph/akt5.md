@@ -10,7 +10,7 @@ Wie man liest und würfelt, steht am Anfang von Akt 1.
 
 Der letzte Tag in Porto Azul begann mit Nebel über dem Hafen und einer Schlange von Menschen an der Evakuierungslinie, die nicht länger werden durfte. Mara Voss stand unter ihnen wie eine Zivilistin: kein Rang, keine Rüstung, kein Dienstausweis, nur ein geliehenes Hemd und Hände, die noch nach Desinfektionsmittel rochen. June Park trug Linas Cube-Kapsel in der gepolsterten Tasche. Denis Adeyemi führte die Linie. Sela Armitage und ihr SSS-Team hielten die Dächer, obwohl ALEPH ihren Rückzug längst befohlen hatte. Alle wussten, dass die Cube-Jäger noch einmal kommen würden. Niemand sagte es laut.
 
-**Zählmarken prüfen:** vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten. Der Cube-Punkt zählt nur, wenn Mara selbst ihn für June entschieden hatte, nicht für Denis' Rückholung. Hier kommen noch dazu: Rui Tavares lebend herausreden und Sela Armitages Angebot prüfen. Am Ende werden die Ausgangsstufen gezählt, höchstens sechs Punkte, jeder nur einmal.
+**Zählmarken prüfen:** vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten. Der Cube-Punkt zählt nur, wenn Mara selbst ihn für June entschieden hatte, nicht für Denis' Rückholung. Hier kommen noch dazu: Nelson Tavares lebend herausreden und Sela Armitages Angebot prüfen. Am Ende werden die Ausgangsstufen gezählt, höchstens sechs Punkte, jeder nur einmal.
 
 Mara sah auf ihre leeren Hände: kein Dienstausweis, keine Waffe, kein Rang. Nur eine Stimme, die warnen, tragen, Namen sagen und jemanden herausreden konnte, wo Feuer versagte.
 
@@ -74,11 +74,11 @@ Mara trug Wasser und hielt Türen. „Zivilistin, ja. Nutzlos, nein“, sagte Pr
 
 ## 230
 
-Milo Ferreira verhandelte über einen offenen Kanal mit der Sicherungsfirma, die Ibarra bezahlt hatte, und sammelte Namen, Verträge, Zahlungswege. Kian Osei meldete von den Dächern: „Fahrzeuge an der Oststraße. Und ein Mann mit weißer Fahne, der nicht wie ein Bote aussieht.“
+Milo Ferreira verhandelte über einen offenen Kanal mit der Sicherungsfirma, die Ibarra bezahlt hatte, und sammelte Namen, Verträge, Zahlungswege. Kian Boateng meldete von den Dächern: „Fahrzeuge an der Oststraße. Und ein Mann mit weißer Fahne, der nicht wie ein Bote aussieht.“
 
 Sela hob das Fernglas. Sie kannte dieses Gesicht aus den Akten.
 
-„Capitão Rui Tavares“, sagte sie. „Früher PanO, jetzt Firma. Er glaubt an Verträge, weil er sonst an nichts mehr glauben kann.“
+„Capitão Nelson Tavares“, sagte sie. „Früher PanO, jetzt Firma. Er glaubt an Verträge, weil er sonst an nichts mehr glauben kann.“
 
 Mara sah zur Klinik, wo seine Schwester lag, und zur Linie, die Denis führte, und wusste, dass Feuer versagen würde und eine Zivilistin reden musste.
 
@@ -90,7 +90,7 @@ Der Endkampf um Porto Azul war kein sauberes Gefecht: Er war Rauch zwischen Cont
 
 Denis' Plan hielt oder wich: Klinik als Kern, Tür als Nadelöhr, Hafenstraße als Falle, Dächer für Kian, DAK-7 an der Kreuzung, Selin an der Seitenstraße, June mit der Kapsel, Mara als Zivilistin, die mit Leuten redete, wenn es laut wurde.
 
-Ein Mann mit weißer Fahne stand am Klinikannex und sah nicht wie ein Bote aus. Capitão Rui Tavares verlangte den Cube von Lina Park als „geborgene Firmeneigentum“.
+Ein Mann mit weißer Fahne stand am Klinikannex und sah nicht wie ein Bote aus. Capitão Nelson Tavares verlangte den Cube von Lina Park als „geborgene Firmeneigentum“.
 
 ```wurf
 Frage: Hält Denis die Linie bis zur Tür?
@@ -107,7 +107,7 @@ Eintrag geschafft: Zeit+1
 **[2]** Mara führt Zivilisten durch die Tür, Tatsachen statt Befehle. [Zählmarke: gerettete Zivilisten] → 233
 **[3]** Mara sieht Kian auf den Dächern und Sela an der Tür. [Information: Lage] → 234
 **[4]** Mara sieht DAK-7 an der Kreuzung, Ersatzarm, Kinder im Bus. [Beziehung: SSS] → 235
-**[5]** Mara erkennt Rui Tavares mit weißer Fahne am Annex. [Information: Tavares] → 236
+**[5]** Mara erkennt Nelson Tavares mit weißer Fahne am Annex. [Information: Tavares] → 236
 
 ## 232
 
@@ -143,13 +143,13 @@ Hinter der Linie hielt Denis' Team die Straße. Vor ihr lebten Menschen, weil ei
 
 ## 234
 
-Kian Osei, Naga-Aufklärer der SSS, hielt die Dächer und markierte Ziele, ohne in die Menge zu schießen. Sela kämpfte an der Tür, wo Rüstung nie gepasst hatte und Menschen hindurch mussten, einer nach dem anderen, lebendig.
+Kian Boateng, Naga-Aufklärer der SSS, hielt die Dächer und markierte Ziele, ohne in die Menge zu schießen. Sela kämpfte an der Tür, wo Rüstung nie gepasst hatte und Menschen hindurch mussten, einer nach dem anderen, lebendig.
 
 Denis führte die Linie, ohne Lieutenant, mit Plan, Kameras, Türen und Namen. Milo sammelte Verträge, Prisha nähte, DAK-7 stand an der Kreuzung.
 
 Mara stand in Zivilkleidung im Rauch und lernte, kleiner zu sein, ohne nutzlos zu werden: warnen, tragen, Namen sagen, jemanden herausreden, wo Feuer versagte.
 
-Am Annex wartete Rui Tavares mit weißer Fahne und einer Waffe, die bereit war.
+Am Annex wartete Nelson Tavares mit weißer Fahne und einer Waffe, die bereit war.
 
 **[Weiter → 237]**
 
@@ -167,7 +167,7 @@ Am Klinikannex verlangte Tavares den Cube als Firmeneigentum. Feuer würde Annex
 
 ## 236
 
-Capitão Rui Tavares hatte früher selbst PanO gedient, bevor er seine Einheit an eine private Sicherungsfirma verkaufte. Jetzt hielt er den Klinikannex mit einem Dutzend Bewaffneter und verlangte den Cube von Lina Park als „geborgene Firmeneigentum“.
+Capitão Nelson Tavares hatte früher selbst PanO gedient, bevor er seine Einheit an eine private Sicherungsfirma verkaufte. Jetzt hielt er den Klinikannex mit einem Dutzend Bewaffneter und verlangte den Cube von Lina Park als „geborgene Firmeneigentum“.
 
 Feuer würde den Annex, die Verwundeten darin und die halbe Linie kosten. Denis sah zu Mara. „Du kennst ihn?“
 
@@ -185,7 +185,7 @@ Mara nahm ein weißes Tuch. „Ich gehe reden.“
 
 Die Hardliner der Firma warteten Maras Gespräch nicht ab. Sie griffen die Hafenstraße an, während Tavares noch im Annex stand. Rauch zwischen Containern, Schreie an der Linie, DAK-7 an der Kreuzung, Kian auf den Dächern, Prisha mit Kabel, Denis' Stimme ruhig und klar, Sela an der Tür.
 
-Die Linie hielt oder wich bis zur Klinikwand zurück, aber sie brach nicht. Ein junger Soldat namens Elian Rocha starb an der Kreuzung, und Denis sprach seinen Namen ins Comlog, damit er nicht als Verlustnummer endete. Ein Angreifer starb an der Ambulanz; Milo las später seinen Namen: Paulo Serra, dreiundzwanzig, Schulden bei der Firma. Denis schrieb auch ihn auf.
+Die Linie hielt oder wich bis zur Klinikwand zurück, aber sie brach nicht. Ein junger Soldat namens Elian Sampaio starb an der Kreuzung, und Denis sprach seinen Namen ins Comlog, damit er nicht als Verlustnummer endete. Ein Angreifer starb an der Ambulanz; Milo las später seinen Namen: Paulo Serra, dreiundzwanzig, Schulden bei der Firma. Denis schrieb auch ihn auf.
 
 Durch den Rauch ging Mara mit weißem Tuch auf den Annex zu, ohne Rüstung, ohne Dienstausweis. Sela hätte sie aufhalten müssen. Sie deckte sie stattdessen.
 
@@ -193,7 +193,7 @@ Tavares empfing sie mit gesenkter, aber bereiter Waffe. „Du kommst ohne Rang, 
 
 „Beides“, sagte Mara. „Hör zu.“
 
-**[1]** Mara spricht über Ana Tavares, seine Schwester in der Klinik. [Beziehung: Tavares] → 238
+**[1]** Mara spricht über Graça Vilar, seine Schwester in der Klinik. [Beziehung: Tavares] → 238
 **[2]** Mara zeigt: Ibarra verkaufte einen Transfer, den er nie besaß. [Information: Betrug] → 239
 **[3]** June zeigt Linas Namen und die Verwahrungsurkunde. [Beziehung: June +1] → 240
 **[4]** Mara geht als Zivilistin, weißes Tuch, keine Befehle. [Ruf +1] → 241
@@ -201,13 +201,13 @@ Tavares empfing sie mit gesenkter, aber bereiter Waffe. „Du kommst ohne Rang, 
 
 ## 238
 
-„Deine Schwester heißt Ana“, sagte Mara. „Sie liegt in dieser Klinik. Selin kümmert sich um sie. Frag sie selbst, wenn du mir nicht glaubst.“
+„Deine Schwester heißt Graça“, sagte Mara. „Sie liegt in dieser Klinik. Selin kümmert sich um sie. Frag sie selbst, wenn du mir nicht glaubst.“
 
 Tavares wurde still. Hinter ihm sahen seine Leute einander an. Feuer hätte diese Männer zu Märtyrern gemacht. Die Wahrheit machte sie zu Zeugen.
 
 „Wenn ihr etwas passiert, Voss —“
 
-„Dann war es nicht meine Stimme, Rui. Dann war es dein Vertrag, der auf Betrug beruht und keine Treue verdient. Ibarra hat euch einen Transfer verkauft, den er nie besaß. Er hat mich getestet und euch benutzt.“
+„Dann war es nicht meine Stimme, Nelson. Dann war es dein Vertrag, der auf Betrug beruht und keine Treue verdient. Ibarra hat euch einen Transfer verkauft, den er nie besaß. Er hat mich getestet und euch benutzt.“
 
 Tavares senkte die Waffe ein Stück. Nicht genug. Aber ein Anfang, ehrlich und dünn, wie Selins Wege.
 
@@ -215,7 +215,7 @@ Tavares senkte die Waffe ein Stück. Nicht genug. Aber ein Anfang, ehrlich und d
 
 ## 239
 
-„Der Cube gehört June Park, nicht der Firma“, sagte Mara. „Ibarra hat euch einen Transfer verkauft, den er nie besaß, datiert vor Linas Fall, mit Zahlung an eure Firma. Er hat mich getestet und euch benutzt. Deine Leute sterben für eine Versicherung, Rui. Nicht für Porto Azul. Nicht für deine Schwester, die in dieser Klinik liegt.“
+„Der Cube gehört June Park, nicht der Firma“, sagte Mara. „Ibarra hat euch einen Transfer verkauft, den er nie besaß, datiert vor Linas Fall, mit Zahlung an eure Firma. Er hat mich getestet und euch benutzt. Deine Leute sterben für eine Versicherung, Nelson. Nicht für Porto Azul. Nicht für deine Schwester, die in dieser Klinik liegt.“
 
 Tavares wurde still. Hinter ihm sahen seine Leute einander an.
 
@@ -247,7 +247,7 @@ Mara ging mit weißem Tuch durch den Rauch, ohne Rüstung, ohne Dienstausweis, H
 
 „Du kommst ohne Rang, Voss“, sagte Tavares. „Mutig oder dumm.“
 
-„Beides“, sagte Mara. „Ich bin keine Lieutenant mehr. Ich komme nicht, um dich zu befehlen. Ich komme, um dir zu sagen, dass dein Vertrag eine Lüge ist und deine Schwester Ana in dieser Klinik liegt und Lina Park nicht zweitrangig war.“
+„Beides“, sagte Mara. „Ich bin keine Lieutenant mehr. Ich komme nicht, um dich zu befehlen. Ich komme, um dir zu sagen, dass dein Vertrag eine Lüge ist und deine Schwester Graça in dieser Klinik liegt und Lina Park nicht zweitrangig war.“
 
 Hinter ihm sahen seine Leute einander an. Feuer versagte. Eine Stimme ohne Rang musste reden.
 
@@ -265,15 +265,15 @@ Milo nickte langsam. „Dann schreibe ich, dass die SSS vor Ort eine andere Lage
 
 Durch den Rauch ging Mara mit weißem Tuch auf den Annex zu. Tavares empfing sie mit gesenkter, aber bereiter Waffe.
 
-„Beides“, sagte Mara. „Mutig und dumm. Hör zu, Rui.“
+„Beides“, sagte Mara. „Mutig und dumm. Hör zu, Nelson.“
 
 **[Weiter → 243]**
 
 ## 243
 
-Das Gespräch ging weiter, wo es begonnen hatte: Tavares' Waffe gesenkt, aber bereit, seine Leute hinter ihm, Denis an der Linie, Sela an der Tür, June mit der Kapsel, Selin bei Ana.
+Das Gespräch ging weiter, wo es begonnen hatte: Tavares' Waffe gesenkt, aber bereit, seine Leute hinter ihm, Denis an der Linie, Sela an der Tür, June mit der Kapsel, Selin bei Graça.
 
-„Und jetzt der Rest“, sagte Mara. „Was du schon gehört hast, steht. Dazu kommt: Ibarra hat den Transfer datiert, bevor Lina fiel. Er hat mich getestet und euch als Werkzeug gekauft. Deine Leute sterben für eine Versicherung, Rui — nicht für Porto Azul und nicht für Ana.“
+„Und jetzt der Rest“, sagte Mara. „Was du schon gehört hast, steht. Dazu kommt: Ibarra hat den Transfer datiert, bevor Lina fiel. Er hat mich getestet und euch als Werkzeug gekauft. Deine Leute sterben für eine Versicherung, Nelson — nicht für Porto Azul und nicht für Graça.“
 
 Tavares sah zu seinen Leuten zurück. Einer von ihnen senkte die Waffe zuerst, ohne dass ein Befehl gefallen war.
 
@@ -282,21 +282,21 @@ Frage: Redet Mara Tavares die Waffe aus der Hand?
 Wer: Mara
 Zahl: 12
 Vorteil: June zeigt Linas Namen und Urkunde.
-Vorteil: Ana ist in der Klinik in Sicherheit.
+Vorteil: Graça ist in der Klinik in Sicherheit.
 Geschafft: Tavares senkt die Waffe.
 Nicht geschafft: Er zögert zu lange, und andere schießen.
 Eintrag geschafft: Zeit+1
 ```
 
-**[1]** Tavares senkt die Waffe und befiehlt Rückzug aus dem Annex. [Zählmarke: Rui herausgeredet] → 244
+**[1]** Tavares senkt die Waffe und befiehlt Rückzug aus dem Annex. [Zählmarke: Nelson herausgeredet] → 244
 **[2]** Tavares zögert, Hardliner schießen, seine Leute nicht. [Alarmstufe +1] → 245
 **[3]** June zeigt Linas Namen, Tavares entschuldigt sich, Anfang. [Beziehung: June] → 246
-**[4]** Mara spricht über Ana und Selin, Schwester statt Vertrag. [Beziehung: Tavares] → 247
+**[4]** Mara spricht über Graça und Selin, Schwester statt Vertrag. [Beziehung: Tavares] → 247
 **[5]** Sela erhält SSS-Befehl: Cube und Zeugin sichern — und sagt Nein. [Beziehung: Sela +1] → 248
 
 ## 244
 
-Tavares senkte die Waffe. „Meine Schwester heißt Ana“, sagte er. „Wenn ihr etwas passiert, Voss —“
+Tavares senkte die Waffe. „Meine Schwester heißt Graça“, sagte er. „Wenn ihr etwas passiert, Voss —“
 
 „Selin kümmert sich um sie. Frag sie selbst.“
 
@@ -304,7 +304,7 @@ Er gab den Befehl zum Rückzug aus dem Annex, und die meisten folgten ihm, weil 
 
 June nickte einmal. Vergebung war es nicht. Aber es war ein Anfang.
 
-*Notiere einen Punkt: Rui Tavares lebend herausgeredet.*
+*Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
 Kein Feuer hatte das geschafft. Eine Stimme ohne Rang.
 
@@ -318,7 +318,7 @@ Tavares sah, was Mara ihm gezeigt hatte: Seine Einheit glaubte ihm nicht mehr, w
 
 „Rückzug!“, rief er schließlich. „Annex räumen, Verwundete mitnehmen, keine Schüsse mehr auf die Klinik!“
 
-Es war kein Sieg. Es war ein Mann, der sich entschied, nicht weiter für Ibarra zu sterben. Rui lebte, aber der Ausgang war nicht sauber, kein Punkt für einen reinen Weg, nur ein lebender Mann und Namen, die man laut las.
+Es war kein Sieg. Es war ein Mann, der sich entschied, nicht weiter für Ibarra zu sterben. Nelson lebte, aber der Ausgang war nicht sauber, kein Punkt für einen reinen Weg, nur ein lebender Mann und Namen, die man laut las.
 
 **[Weiter → 249]**
 
@@ -330,7 +330,7 @@ June nickte einmal. Vergebung war es nicht. Aber es war ein Anfang.
 
 Tavares senkte die Waffe und befahl Rückzug aus dem Annex. Die meisten folgten ihm, weil ein Vertrag, der auf Betrug beruht, keine Treue verdient.
 
-*Notiere einen Punkt: Rui Tavares lebend herausgeredet.*
+*Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
 Mara stand daneben, Zivilistin, und ließ June und Tavares sprechen, wo Feuer versagte.
 
@@ -338,15 +338,15 @@ Mara stand daneben, Zivilistin, und ließ June und Tavares sprechen, wo Feuer ve
 
 ## 247
 
-„Ana liegt in dieser Klinik“, sagte Mara. „Selin kümmert sich um sie. Deine Leute sterben für eine Versicherung, Rui, nicht für Porto Azul, nicht für deine Schwester.“
+„Graça liegt in dieser Klinik“, sagte Mara. „Selin kümmert sich um sie. Deine Leute sterben für eine Versicherung, Nelson, nicht für Porto Azul, nicht für deine Schwester.“
 
-Tavares wurde still, senkte die Waffe und befahl Rückzug. „Wenn Ana etwas passiert, Voss —“
+Tavares wurde still, senkte die Waffe und befahl Rückzug. „Wenn Graça etwas passiert, Voss —“
 
 „Frag Selin selbst. Und lies den Transfer Zeile für Zeile. Da stand nur *Person*. Ihr Name war Lina Park.“
 
 June nickte einmal. Vergebung war es nicht. Aber es war ein Anfang.
 
-*Notiere einen Punkt: Rui Tavares lebend herausgeredet.*
+*Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
 **[Weiter → 249]**
 
@@ -362,7 +362,7 @@ Milo sah sie an und nickte langsam. „Dann schreibe ich, dass die SSS vor Ort e
 
 Tavares senkte die Waffe, weil eine Zivilistin ihn herausgeredet hatte, wo Feuer versagte.
 
-*Notiere einen Punkt: Rui Tavares lebend herausgeredet.*
+*Notiere einen Punkt: Nelson Tavares lebend herausgeredet.*
 
 **[Weiter → 249]**
 
@@ -403,7 +403,7 @@ Mara stand daneben, Zivilistin, Zeugin, keine Fracht, und verstand, warum Sela r
 
 ## 251
 
-Milo schrieb die Wahrheit, mit Namen statt Fracht: Lina Park, Mara Voss, Denis Adeyemi, June Park, Rui Tavares, Ana Tavares, Elian Rocha, Paulo Serra, Ibarra, Braga, Tomas Voss, Selin, Kian, Prisha, DAK-7, Sela.
+Milo schrieb die Wahrheit, mit Namen statt Fracht: Lina Park, Mara Voss, Denis Adeyemi, June Park, Nelson Tavares, Graça Vilar, Elian Sampaio, Paulo Serra, Ibarra, Braga, Tomas Voss, Selin, Kian, Prisha, DAK-7, Sela.
 
 „Das wird Fragen geben“, sagte Milo.
 
@@ -421,7 +421,7 @@ Ibarra, unter Bewachung und mit verbundener Schulter, unterschrieb schließlich 
 
 „Damit niemand die Geschichte allein besitzt“, sagte Braga.
 
-Mara sah Braga zu, wie er Ibarras Geständnis kopierte und jede Kopie einzeln ablegte, bevor er die nächste machte.
+Mara sah Braga zu, wie er Ibarras Geständnis kopierte und jede Kopie einzeln ablegte, bevor sie die nächste machte.
 
 **[Weiter → 255]**
 
@@ -459,7 +459,7 @@ Mara trug das Kind durch die Tür, Tatsachen statt Befehle, und sagte Namen laut
 
 Als der letzte Schuss fiel, war es kein Triumph. Es war Stille, und in der Stille begannen die Menschen zu weinen.
 
-Am Abend las Denis die Namen der Toten an der Linie vor, PanO, Firma und Zivilisten, ohne Rang und ohne Seite: Lina Park. Elian Rocha. Rui Costa. Paulo Serra. Ana Tavares lebte. Tomas Voss lebte. June Park hielt einen Cube, der nur gespeichert werden durfte. Mara stand ohne Dienstausweis in der Reihe der Trauernden und wurde von niemandem weggeschickt. Sela stand abseits, SSS-Offizierin mit einem Bericht, der ALEPH nicht gefallen würde.
+Am Abend las Denis die Namen der Toten an der Linie vor, PanO, Firma und Zivilisten, ohne Rang und ohne Seite: Lina Park. Elian Sampaio. Armando Sampedro. Paulo Serra. Graça Vilar lebte. Tomas Voss lebte. June Park hielt einen Cube, der nur gespeichert werden durfte. Mara stand ohne Dienstausweis in der Reihe der Trauernden und wurde von niemandem weggeschickt. Sela stand abseits, SSS-Offizierin mit einem Bericht, der ALEPH nicht gefallen würde.
 
 Schön war Porto Azul im Abendlicht, der Hafen golden, das Meer ruhig. Schön, aber mit Preis. Der Preis hatte Namen.
 
@@ -481,7 +481,7 @@ Mara stand in Zivilkleidung daneben und verstand, dass Verrat manchmal nur ein F
 
 ## 257
 
-Denis las Namen ohne Rang und Seite: Lina Park. Elian Rocha. Rui Costa. Paulo Serra. Jorge Almeida. Ana Tavares lebte. Tomas Voss lebte.
+Denis las Namen ohne Rang und Seite: Lina Park. Elian Sampaio. Armando Sampedro. Paulo Serra. Jorge Falcão. Graça Vilar lebte. Tomas Voss lebte.
 
 „Keine Toten ohne Namen“, sagte Denis.
 
@@ -688,7 +688,7 @@ Mara hörte zu und verstand, dass fair auch hieß, Nein zu respektieren, ohne Pr
 ## 273
 
 
-**Ausgangsstufen zählen.** Zähle nur, was du wirklich notiert hast: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Rui Tavares lebend herausgeredet, Sela Armitages Angebot geprüft. Höchstens sechs Punkte, jeder nur einmal. Was du nicht notiert hast, zählt nicht — auch dann nicht, wenn June die Kapsel am Ende trotzdem trug, weil Denis sie geholt hatte.
+**Ausgangsstufen zählen.** Zähle nur, was du wirklich notiert hast: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Nelson Tavares lebend herausgeredet, Sela Armitages Angebot geprüft. Höchstens sechs Punkte, jeder nur einmal. Was du nicht notiert hast, zählt nicht — auch dann nicht, wenn June die Kapsel am Ende trotzdem trug, weil Denis sie geholt hatte.
 
 June saß daneben, Halstuch und Kapsel bei sich. Denis rief an der Linie Namen auf. Sela las ihre Vorladung, ohne sie zu zerreißen.
 
@@ -701,7 +701,7 @@ June saß daneben, Halstuch und Kapsel bei sich. Denis rief an der Linie Namen a
 
 **Stufe I — Aufbruch (5 bis 6 Punkte).** June trug Linas Halstuch und stellte die Kapsel so hin, dass sie sie sehen konnte, während sie aß. Tomas ging zu seinem Termin und hielt sich am Geländer fest, nicht an Maras Unterschrift. Denis führte die Linie und schrieb zwischen zwei Aufrufen an seiner Aussage. Sela stand daneben und ließ das Nein stehen, das Mara ihr gegeben hatte.
 
-Wenn du *Rui Tavares lebend herausgeredet* notiert hast, verließ er den Annex auf eigenen Beinen. Wenn du *Selas Angebot geprüft* notiert hast, hatte Mara es gelesen und Nein gesagt.
+Wenn du *Nelson Tavares lebend herausgeredet* notiert hast, verließ er den Annex auf eigenen Beinen. Wenn du *Selas Angebot geprüft* notiert hast, hatte Mara es gelesen und Nein gesagt.
 
 Lina Park war hier. Sie wollte June heiraten.
 
@@ -712,7 +712,7 @@ Lina Park war hier. Sie wollte June heiraten.
 
 **Stufe II — Preis (3 bis 4 Punkte).** June hielt die Kapsel mit beiden Händen und ließ niemanden sie ihr abnehmen, auch nicht aus Freundlichkeit. Tomas ging zu seinem Termin, langsam, mit Selins Überweisung in der Tasche. Denis stand vor seinem Tribunal und schrieb trotzdem weiter. Sela steckte ihre Vorladung weg und antwortete auf die nächste Frage mit einem Namen.
 
-Wenn du die Nachricht oder den Cube nicht notiert hast, fehlt June genau das, und Mara weiß es. Wenn du Rui nicht herausgeredet hast, trägt er seinen Preis ohne ihre Stimme.
+Wenn du die Nachricht oder den Cube nicht notiert hast, fehlt June genau das, und Mara weiß es. Wenn du Nelson nicht herausgeredet hast, trägt er seinen Preis ohne ihre Stimme.
 
 Die Namen blieben vorgelesen. Kein Ausgang ohne Preis.
 
@@ -769,11 +769,11 @@ Wenn du die Nachricht an June notiert hast, lag Linas Aufnahme bei June. Wenn du
 ## 280
 
 
-Porto Azul lag im Abendlicht, der Hafen golden, das Meer ruhig. Denis las die Namen noch einmal, langsam: Lina Park. Elian Rocha. Rui Costa. Paulo Serra. Jorge Almeida. Ana Tavares lebte. Tomas Voss lebte.
+Porto Azul lag im Abendlicht, der Hafen golden, das Meer ruhig. Denis las die Namen noch einmal, langsam: Lina Park. Elian Sampaio. Armando Sampedro. Paulo Serra. Jorge Falcão. Graça Vilar lebte. Tomas Voss lebte.
 
 June hielt die Kapsel und Linas Halstuch. Mara Voss ging als Zivilistin, ohne Rüstung und ohne Dienstausweis, die Dienstmarke ihres Vaters in der Tasche. Sie hatte Lina erlöst, wie Lina es verlangt hatte, und offen gekündigt, statt sie akzeptablen Verlust zu nennen. Denis führte seine Linie ohne sie. Sela ging mit ihrem Bericht zur Prüfung.
 
-Wenn du *vollständige Nachricht an June* notiert hast, hörte June Linas letzte Worte noch einmal, bevor sie die Tasche schloss. Wenn du *Cube für Linas Familie* notiert hast, war die Kapsel durch Maras Entscheidung bei ihr; wenn nicht, durch Denis' Rückholung. Wenn du *Rui Tavares lebend herausgeredet* notiert hast, verließ er den Annex lebend. Wenn du *Selas Angebot geprüft* notiert hast, hatte Mara gelesen, Nein gesagt und war gegangen.
+Wenn du *vollständige Nachricht an June* notiert hast, hörte June Linas letzte Worte noch einmal, bevor sie die Tasche schloss. Wenn du *Cube für Linas Familie* notiert hast, war die Kapsel durch Maras Entscheidung bei ihr; wenn nicht, durch Denis' Rückholung. Wenn du *Nelson Tavares lebend herausgeredet* notiert hast, verließ er den Annex lebend. Wenn du *Selas Angebot geprüft* notiert hast, hatte Mara gelesen, Nein gesagt und war gegangen.
 
 Mara ging weiter, Tür für Tür, Name für Name, ohne Orders.
 

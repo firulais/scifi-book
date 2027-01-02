@@ -12,17 +12,17 @@ Der Sand auf Shinju roch nicht nach Regen. Er roch nach heißem Stein, nach Dies
 
 Mara Voss las den Einsatzbefehl zum dritten Mal. Ein Konvoi sollte Wasser, Medikamente und einen tragbaren Wasserfilter zu den Siedlern von Amami-Tal bringen, danach weiter zur Zeremonienplattform am Salzrand, wo am Nachmittag eine Delegation von O-12, der übernationalen Ordnungskommission, die Anerkennung des Greater Independent Japan, des Großen Unabhängigen Japan, auf Shinju prüfen sollte. Wasser für Menschen. Eine Bühne für einen Staat. Dieselbe Straße, dieselben Wagen, dieselben Soldaten als Dekoration und als Ziel.
 
-Die Unabhängigkeitserklärung war vor Ort unterschrieben worden, von Tanabe und den Siedlerräten, mit Datum und Zeugen. Die Prüfung durch O-12 stand noch aus; ohne sie blieb die Unterschrift ein Anspruch, keine Anerkennung. Erst danach sollte Claire Vasseur, die O-12-Beobachterin, das Protokoll schließen und jeden festhalten, der für oder gegen den neuen Staat gesprochen hatte.
+Die Unabhängigkeitserklärung war vor Ort unterschrieben worden, von Shimada und den Siedlerräten, mit Datum und Zeugen. Die Prüfung durch O-12 stand noch aus; ohne sie blieb die Unterschrift ein Anspruch, keine Anerkennung. Erst danach sollte Claire Vasseur, die O-12-Beobachterin, das Protokoll schließen und jeden festhalten, der für oder gegen den neuen Staat gesprochen hatte.
 
 „Das ist keine Route“, sagte Denis Adeyemi und legte sein Papierbuch auf den Kartentisch. „Das ist eine Einladung mit Rückantwort.“
 
-Kommandantin Akari Tanabe stand gegenüber, die Hände flach auf der Karte, als hielte sie Shinju fest, damit es nicht wegwehte. „Die Siedler brauchen das Wasser heute. Die Zeremonie braucht Zeugen heute. Wenn wir eines verschieben, verlieren wir das andere. Das wissen alle, die uns zusehen.“
+Kommandantin Akari Shimada stand gegenüber, die Hände flach auf der Karte, als hielte sie Shinju fest, damit es nicht wegwehte. „Die Siedler brauchen das Wasser heute. Die Zeremonie braucht Zeugen heute. Wenn wir eines verschieben, verlieren wir das andere. Das wissen alle, die uns zusehen.“
 
 „Und wer sieht zu?“, fragte Mara.
 
-Tanabe antwortete nicht sofort. Das war bei ihr keine Schwäche. Es war Buchhaltung.
+Shimada antwortete nicht sofort. Das war bei ihr keine Schwäche. Es war Buchhaltung.
 
-Oberstin Vivian Cross von Kestrel, PanOceanias verdeckter Eingreiftruppe, erschien im Funk, nur Stimme, kühl wie klimatisierte Luft. „Kestrel sichert die Plattform. Voss, Sie fahren mit dem Konvoi. Tanabe, Ihre Leute fahren mit. Wer schießt, schießt vor Kameras. Das ist unsere Sicherheit.“
+Oberstin Vivian Cross von Kestrel, PanOceanias verdeckter Eingreiftruppe, erschien im Funk, nur Stimme, kühl wie klimatisierte Luft. „Kestrel sichert die Plattform. Voss, Sie fahren mit dem Konvoi. Shimada, Ihre Leute fahren mit. Wer schießt, schießt vor Kameras. Das ist unsere Sicherheit.“
 
 „Kameras haben noch nie jemanden aufgehalten“, sagte Lina Park. „Sie haben nur hinterher bessere Bilder gemacht.“
 
@@ -30,7 +30,7 @@ Rin Hoshino, die Nokizaru-Aufklärerin, legte eine handgezeichnete Karte daneben
 
 Mara markierte die Engstelle auf Rins Karte und rief die Fahrer zusammen. Konvoi, Zeremonie, Siedler: Sie musste sich für eine Reihenfolge entscheiden, bevor der Wind sie für alle traf.
 
-**[1]** Mit Tanabe offen über die Falle sprechen, bevor der Konvoi rollt. [Bündnis: Tanabe; Information: drei Pläne] → 170
+**[1]** Mit Shimada offen über die Falle sprechen, bevor der Konvoi rollt. [Bündnis: Shimada; Information: drei Pläne] → 170
 **[2]** Denis die Routen- und Zahlungsdaten noch einmal zerlegen lassen. [Information: Denis' Wahrheit] → 171
 **[3]** Lina und Rin gemeinsam die Wadi-Karte prüfen lassen. [Beziehung: Lina/Rin; Information: Gelände] → 172
 **[4]** Noah Bennett um eine Kestrel-Aufklärung bitten, an Cross vorbei. [Information: Scarecrow; Schuld: Noah] → 173
@@ -40,7 +40,7 @@ Mara markierte die Engstelle auf Rins Karte und rief die Fahrer zusammen. Konvoi
 
 Mara wartete, bis die anderen gegangen waren. Dann sagte sie: „Sie wissen, dass es eine Falle ist.“
 
-Tanabe sah sie an, lange. „Ich weiß, dass drei Leute sie gebaut haben und jeder glaubt, er hätte die anderen eingemauert. Yu Jing will Aufnahmen, auf denen wir Siedler im Stich lassen oder auf sie schießen. Meine eigene Kempeitai, Militärpolizei und Nachrichtendienst der JSA, will einen Verräter fangen und hat dafür Köder ausgelegt, die sie mir nicht gemeldet hat. Und Ihre Oberstin Cross will, dass die Falle zuschnappt, damit Kestrel als Retter auf der Bühne steht.“
+Shimada sah sie an, lange. „Ich weiß, dass drei Leute sie gebaut haben und jeder glaubt, er hätte die anderen eingemauert. Yu Jing will Aufnahmen, auf denen wir Siedler im Stich lassen oder auf sie schießen. Meine eigene Kempeitai, Militärpolizei und Nachrichtendienst der JSA, will einen Verräter fangen und hat dafür Köder ausgelegt, die sie mir nicht gemeldet hat. Und Ihre Oberstin Cross will, dass die Falle zuschnappt, damit Kestrel als Retter auf der Bühne steht.“
 
 „Das haben Sie alles gewusst und fahren trotzdem?“
 
@@ -48,13 +48,13 @@ Tanabe sah sie an, lange. „Ich weiß, dass drei Leute sie gebaut haben und jed
 
 Mara dachte an Tomas und an Silk, das Mittel, das Leben verlängerte und Abhängigkeiten schuf. „Keine. Aber man kann sie offen teilen.“
 
-Zum ersten Mal lächelte Tanabe, müde und ohne Freundlichkeit. „Dann teilen wir. Sie sagen mir, was Cross Ihnen nicht sagt. Ich sage Ihnen, was Reiko mir nicht sagt. Und wenn es schießt, schießen wir nicht aufeinander, nur weil andere es so geplant haben.“
+Zum ersten Mal lächelte Shimada, müde und ohne Freundlichkeit. „Dann teilen wir. Sie sagen mir, was Cross Ihnen nicht sagt. Ich sage Ihnen, was Reiko mir nicht sagt. Und wenn es schießt, schießen wir nicht aufeinander, nur weil andere es so geplant haben.“
 
 „Ein Bündnis“, sagte Mara.
 
-„Eine Abmachung unter Leuten, die ihre Befehle kennen.“ Tanabe reichte ihr die Hand, nicht militärisch, menschlich. „In meiner Sprache ist das mehr.“
+„Eine Abmachung unter Leuten, die ihre Befehle kennen.“ Shimada reichte ihr die Hand, nicht militärisch, menschlich. „In meiner Sprache ist das mehr.“
 
-Mara nahm sie. Draußen rief ein Fahrer nach ihr; Tanabe ließ ihre Hand erst los, als Mara genickt hatte.
+Mara nahm sie. Draußen rief ein Fahrer nach ihr; Shimada ließ ihre Hand erst los, als Mara genickt hatte.
 
 **[Weiter → 175]**
 
@@ -146,7 +146,7 @@ Shohei schwieg. Er war zweiundfünfzig, Bauer, Reservist, weil sein Land auf Shi
 
 Der Konvoi rollte eine Stunde früher als geplant, und das rettete niemanden. Es veränderte nur, wer zuerst überrascht war.
 
-Sechs Wagen: zwei Wassertransporter, ein Sanitätswagen mit Dr. Hana Fujiwara, ein Filterwagen, zwei Sicherungsfahrzeuge, eines mit Senku, leichter JSA-Infanterie, unter Daichi Mori, eines mit Mara, Denis und Lina. Rin fuhr auf einem leichten Aufklärungsfahrzeug voraus, Yuna Kisaragi mit den Raiden, schwerer JSA-Infanterie, in Reserve hinter der letzten Biegung; bei ihr Jun Takeda, zwanzig, der vor der Abfahrt gehört hatte, wie Yuna den Namen ihrer gefallenen Kameradin Aiko Serizawa aussprach — als Bremse gegen schönes Sterben. Shohei Iwata als Ortskundiger im zweiten Wasserwagen, weil er jede Siedlerfamilie in Amami-Tal beim Namen kannte. Noah Bennett war irgendwo im Gelände und nirgendwo im Funk, wie es Scarecrows waren.
+Sechs Wagen: zwei Wassertransporter, ein Sanitätswagen mit Dr. Hana Fujiwara, ein Filterwagen, zwei Sicherungsfahrzeuge, eines mit Senku, leichter JSA-Infanterie, unter Daichi Mori, eines mit Mara, Denis und Lina. Rin fuhr auf einem leichten Aufklärungsfahrzeug voraus, Yuna Kisaragi mit den Raiden, schwerer JSA-Infanterie, in Reserve hinter der letzten Biegung; bei ihr Jun Takeda, zwanzig, der vor der Abfahrt gehört hatte, wie Yuna den Namen ihrer gefallenen Kameradin Sayuri Serizawa aussprach — als Bremse gegen schönes Sterben. Shohei Iwata als Ortskundiger im zweiten Wasserwagen, weil er jede Siedlerfamilie in Amami-Tal beim Namen kannte. Noah Bennett war irgendwo im Gelände und nirgendwo im Funk, wie es Scarecrows waren.
 
 Der Wind hatte die Hauptpiste geschlossen. Das Wadi war der einzige Weg. Seine Wände stiegen links aus Sand und rechts aus Stein, und die Straße darin war so schmal, dass zwei Wagen einander nur mit eingeklappten Spiegeln und angehaltenem Atem passieren konnten.
 
@@ -158,9 +158,9 @@ Der erste Wagen blieb im Sand stecken. Nicht durch einen Schuss. Durch Sand, der
 
 Dann ging die Kamera auf der Anhöhe an. Mara sah ihr rotes Licht blinken, klein und geduldig.
 
-Denis beugte sich über sein Deck. „Sie sendet über einen zivilen Knoten. Die Signatur kenne ich: Silas Vane, Händler der Nomads — der fliegenden Händlernationen — für Treibstoff und Informationen. Er verkauft Routen, Zeiten und Aufnahmen an jeden, der zahlt.“ Mara prägte sich den Namen ein, bevor Tanabe sich meldete.
+Denis beugte sich über sein Deck. „Sie sendet über einen zivilen Knoten. Die Signatur kenne ich: Silas Vane, Händler der Nomads — der fliegenden Händlernationen — für Treibstoff und Informationen. Er verkauft Routen, Zeiten und Aufnahmen an jeden, der zahlt.“ Mara prägte sich den Namen ein, bevor Shimada sich meldete.
 
-„Nicht schießen“, sagte Tanabe über Funk, von der Plattform aus, wo sie die Zeremonie vorbereitete. „Wer jetzt schießt, liefert dem Besitzer der Kamera seine Aufnahme.“
+„Nicht schießen“, sagte Shimada über Funk, von der Plattform aus, wo sie die Zeremonie vorbereitete. „Wer jetzt schießt, liefert dem Besitzer der Kamera seine Aufnahme.“
 
 „Und wer nicht schießt“, sagte Cross auf einem anderen Kanal, „liefert die Leichen. Voss, halten Sie die Stellung, Kestrel kommt.“
 
@@ -179,7 +179,7 @@ Eintrag geschafft: Zeit+1
 
 **[1]** Den festgefahrenen Wagen mit allen Händen freigraben, unter den Kameras. [Zeit −1; Ruf: Siedler] → 176
 **[2]** Noah die Kamera auf der Anhöhe finden und blind machen lassen. [Information: Yu-Jing-Plan; Risiko: Noah] → 177
-**[3]** Tanabe bitten, die Zeremonie zu verzögern und Raiden zu schicken. [Bündnis: Tanabe; Ruf: Zeremonie −1] → 178
+**[3]** Shimada bitten, die Zeremonie zu verzögern und Raiden zu schicken. [Bündnis: Shimada; Ruf: Zeremonie −1] → 178
 **[4]** Denis das Funksignal der Kamera zurückverfolgen lassen. [Information: Empfänger; Alarmstufe +1] → 179
 **[5]** Zweite Sicht: Reiko Amamiya beobachtet ihren eigenen Köder und erkennt den Fehler. [Zweite Sicht: Kempeitai] → 180
 
@@ -209,7 +209,7 @@ Zwanzig Minuten später kam er aus dem Stein, staubig bis in die Augenbrauen, mi
 
 „Und die Kamera jetzt?“, fragte Mara.
 
-„Blind. Aber der Knoten weiß, dass sie blind ist. Irgendjemand bei Yu Jing rechnet jetzt neu.“ Noah sah zum Konvoi. „Ich habe auch Spuren gefunden. Keine Soldaten im Wadi. Nur Beobachter und einen ferngesteuerten Störsender am Ausgang. Sie wollen uns hier festhalten, bis die Zeremonie ohne Wasser, ohne Zeugen und ohne Tanabe stattfindet. Demütigung durch Verspätung.“
+„Blind. Aber der Knoten weiß, dass sie blind ist. Irgendjemand bei Yu Jing rechnet jetzt neu.“ Noah sah zum Konvoi. „Ich habe auch Spuren gefunden. Keine Soldaten im Wadi. Nur Beobachter und einen ferngesteuerten Störsender am Ausgang. Sie wollen uns hier festhalten, bis die Zeremonie ohne Wasser, ohne Zeugen und ohne Shimada stattfindet. Demütigung durch Verspätung.“
 
 „Und Cross?“, fragte Lina.
 
@@ -223,19 +223,19 @@ Mara nahm die Speicherkarte. Sie war warm von seiner Hand. „Dann bringen wir s
 
 „Kommandantin“, sagte Mara über Funk, „ich brauche Yuna. Und ich brauche Zeit bei der Zeremonie.“
 
-Stille. Auf der Plattform am Salzrand standen bereits die Stühle, die Flaggen, die O-12-Delegation mit ihren sauberen Schuhen. Tanabe sollte dort in einer Stunde als Gastgeberin eines Staates auftreten, den die Welt noch nicht anerkannt hatte. Wenn sie die Zeremonie verzögerte, las die Welt: Die JSA kann nicht einmal ihre eigene Bühne halten.
+Stille. Auf der Plattform am Salzrand standen bereits die Stühle, die Flaggen, die O-12-Delegation mit ihren sauberen Schuhen. Shimada sollte dort in einer Stunde als Gastgeberin eines Staates auftreten, den die Welt noch nicht anerkannt hatte. Wenn sie die Zeremonie verzögerte, las die Welt: Die JSA kann nicht einmal ihre eigene Bühne halten.
 
-„Sie verlangen, dass ich meine Ehre gegen Ihren Konvoi tausche“, sagte Tanabe.
+„Sie verlangen, dass ich meine Ehre gegen Ihren Konvoi tausche“, sagte Shimada.
 
 „Ich verlange, dass Sie Ihre Leute gegen eine Bühne tauschen. Daichi steckt im Sand. Shohei kennt die Siedler. Hana hat einen kleinen Patienten im Tal, Emre. Die Bühne kann warten. Die Nieren nicht.“
 
 Eine Pause, in der Mara den Wind hörte und, fern, eine Taiko-Trommel, die für die Zeremonie geübt wurde.
 
-„Yuna fährt“, sagte Tanabe. „Und ich verzögere die Zeremonie mit einer Teezeremonie, die Kenjiro Sato so genau ausführen wird, dass die Delegation es für Tradition hält und nicht für Not. Kenjiro kann schweigen. Heute schweigt er in Zeitlupe.“
+„Yuna fährt“, sagte Shimada. „Und ich verzögere die Zeremonie mit einer Teezeremonie, die Kenjiro Sato so genau ausführen wird, dass die Delegation es für Tradition hält und nicht für Not. Kenjiro kann schweigen. Heute schweigt er in Zeitlupe.“
 
 „Danke“, sagte Mara.
 
-„Danken Sie mir nicht. Merken Sie es sich.“ Tanabes Stimme wurde leiser. „Bringen Sie Daichi zurück. Er hat ein Beet, das seine Kinder per Video gießen. Ich habe keine Lust, einer Tomate zu erklären, warum ihr Sergeant nicht kommt.“
+„Danken Sie mir nicht. Merken Sie es sich.“ Shimadas Stimme wurde leiser. „Bringen Sie Daichi zurück. Er hat ein Beet, das seine Kinder per Video gießen. Ich habe keine Lust, einer Tomate zu erklären, warum ihr Sergeant nicht kommt.“
 
 **[Weiter → 181]**
 
@@ -261,7 +261,7 @@ Der Alarm im System stieg, als der Knoten den Rückweg bemerkte. Denis zog den S
 
 Reiko Amamiya stand auf der Anhöhe gegenüber und sah durch ihr Glas, wie ihr Köder versagte.
 
-Sie hatte einen Informanten ohne Namen in den Konvoi gepflanzt, einen Tracker in einer Wasserflasche, eine falsche Route, die nur der Verräter kennen konnte. Wenn Yu Jing zuschlug, würde sie wissen, wer es war. Das war ihr Plan gewesen: die Kempeitai fängt den Verrat, indem sie ihn füttert. Sie hatte Tanabe nicht informiert, weil Tanabe, wie Reiko es nannte, „zu offen für Sicherheit“ war.
+Sie hatte einen Informanten ohne Namen in den Konvoi gepflanzt, einen Tracker in einer Wasserflasche, eine falsche Route, die nur der Verräter kennen konnte. Wenn Yu Jing zuschlug, würde sie wissen, wer es war. Das war ihr Plan gewesen: die Kempeitai fängt den Verrat, indem sie ihn füttert. Sie hatte Shimada nicht informiert, weil Shimada, wie Reiko es nannte, „zu offen für Sicherheit“ war.
 
 Jetzt grub der Konvoi einen Wagen aus dem Sand, statt zu schießen. Die Kamera ging aus. Der Tracker meldete eine Position, die jeder kannte. Und Reiko verstand, mit der Kälte einer Frau, die Opernpartituren mit Bleistift annotierte: Ihr Köder hatte nicht den Verräter markiert. Er hatte den Konvoi markiert. Für alle. Sie hatte der Falle eine Tür gebaut und sich selbst für die Wächterin gehalten.
 
@@ -277,9 +277,9 @@ Sie legte das Glas weg und griff nach ihrem Gewehr. Nicht um zu schießen. Um de
 
 Der Konvoi kam durch die Engstelle, aber das Wadi ließ ihn nicht los. Am Ausgang, wo die Straße sich zum Amami-Tal öffnete, stand ein Siedlerwagen quer, die Achse gebrochen, beladen mit Kindern, einer alten Frau und einem Mann, der mit beiden Händen winkte, als könnte Winken einen Konvoi anhalten, ohne dass jemand sterben musste. Es konnte. Mara hielt an.
 
-Shohei Iwata stieg aus, bevor der Wagen stand. „Das ist Familie Brenner“, rief er. „Marta Brenner, ihre Enkel, ihr Schwiegersohn Yusuf. Und Emres Mutter mit Emre. Sie sollten nicht hier sein. Sie sollten im Tal warten.“
+Shohei Iwata stieg aus, bevor der Wagen stand. „Das ist Familie Brenner“, rief er. „Greta Brenner, ihre Enkel, ihr Schwiegersohn Yusuf. Und Emres Mutter mit Emre. Sie sollten nicht hier sein. Sie sollten im Tal warten.“
 
-„Wir haben gehört, das Wasser kommt nicht“, sagte Marta Brenner, siebzig, staubig, würdevoll wie eine Königin ohne Land. „Da sind wir dem Wasser entgegengefahren. Und Emre wurde schlechter, also haben wir ihn mitgenommen. Das tut man, wenn man Durst hat und den Leuten mit Flaggen nicht glaubt.“
+„Wir haben gehört, das Wasser kommt nicht“, sagte Greta Brenner, siebzig, staubig, würdevoll wie eine Königin ohne Land. „Da sind wir dem Wasser entgegengefahren. Und Emre wurde schlechter, also haben wir ihn mitgenommen. Das tut man, wenn man Durst hat und den Leuten mit Flaggen nicht glaubt.“
 
 Hana Fujiwara war schon bei Emre, prüfte Puls und Atmung, gab Wasser nur in kleinen Schlucken. „Er braucht das Krankenhaus in Shinju-Stadt“, sagte sie zu Mara. „Jetzt, nicht nach der Zeremonie. Wenn ich mit ihm losfahre, habt ihr keinen Sanitätswagen mehr. Wenn ich bleibe, verliert er Zeit, die seine Nieren nicht haben. Triage ist keine Mathematik, Leutnantin. Sie ist die Kunst, zu sagen, wen man zuerst enttäuscht.“
 
@@ -311,7 +311,7 @@ Mara nahm das Funkgerät. „Sag ihr: Mara Voss. Und Daichi Mori hat gegraben. S
 
 „Sie sagt, sie wird es Emre erzählen, wenn er aufwacht“, meldete Hana. Dann brach die Verbindung im Staub ab.
 
-Marta Brenner drückte Mara eine gefüllte Flasche in die Hand. „Für die Plattform“, sagte sie. „Damit die Delegation sieht, dass es echt ist.“ Mara nahm sie und ging zurück zu den Wagen.
+Greta Brenner drückte Mara eine gefüllte Flasche in die Hand. „Für die Plattform“, sagte sie. „Damit die Delegation sieht, dass es echt ist.“ Mara nahm sie und ging zurück zu den Wagen.
 
 **[Weiter → 187]**
 
@@ -321,7 +321,7 @@ Marta Brenner drückte Mara eine gefüllte Flasche in die Hand. „Für die Plat
 
 Wasser ins Tal. Filter und Sicherung zur Plattform. Hana war mit Emre bereits Richtung Shinju-Stadt unterwegs; keine der beiden Hälften hatte noch einen Sanitätswagen. Daichi mit den Senku beim Wasser, Lina und Rin beim Filter, Mara dazwischen wie ein Scharnier, das bei jedem Schlag quietschte. Denis blieb bei der schwächeren Hälfte, weil er sagte, Hacker gehörten dorthin, wo die Lügen zuerst ankamen.
 
-Tanabe meldete sich über Funk. „Teilen ist, was Armeen tun, wenn sie zwei Versprechen gegeben haben und nur eines halten können.“
+Shimada meldete sich über Funk. „Teilen ist, was Armeen tun, wenn sie zwei Versprechen gegeben haben und nur eines halten können.“
 
 „Oder wenn sie beide halten wollen und den Preis dafür selbst zahlen, statt ihn Siedlern zu schicken.“
 
@@ -345,7 +345,7 @@ Shohei sah sie an, wie ein Bauer einen Himmel ansieht, der Regen verspricht und 
 
 „Ich schicke den Mann, dem die Brenners vertrauen, mit den Brenners. Und ich fahre, damit Yu Jing keine Erklärung verliest, in der Ihr Land kein Staat ist.“
 
-„Mein Land“, sagte Shohei leise. „Ich habe ein Feld, Leutnantin. Das Land gehört Leuten mit Flaggen. Mein Feld gehört mir, weil ich es gieße.“ Er stieg in den Wasserwagen, half Marta Brenner hinauf, setzte ein Kind neben sich. „Wenn Sie sterben, gieße ich Daichis Beet und Ihres dazu. Aber Sie haben kein Beet. Sie haben nur Befehle. Das ist der Unterschied zwischen uns, und er ist nicht zu Ihren Gunsten.“
+„Mein Land“, sagte Shohei leise. „Ich habe ein Feld, Leutnantin. Das Land gehört Leuten mit Flaggen. Mein Feld gehört mir, weil ich es gieße.“ Er stieg in den Wasserwagen, half Greta Brenner hinauf, setzte ein Kind neben sich. „Wenn Sie sterben, gieße ich Daichis Beet und Ihres dazu. Aber Sie haben kein Beet. Sie haben nur Befehle. Das ist der Unterschied zwischen uns, und er ist nicht zu Ihren Gunsten.“
 
 Der Wagen fuhr zurück. Der Konvoi fuhr weiter, schneller, leichter, ärmer um einen Mann, der Namen kannte.
 
@@ -359,13 +359,13 @@ Mara öffnete den O-12-Kanal. „Claire, für das Protokoll. Nicht für die Pres
 
 „Sprich“, sagte Claire Vasseur. Sie war Maras Freundin und O-12s Beobachterin, und beides war an manchen Tagen ein Verrat am anderen.
 
-„Drei Pläne. Yu Jing will Aufnahmen von JSA-Versagen oder JSA-Feuer, automatisch an Agenturen. Die Kempeitai hat einen Köder in den Konvoi gelegt, ohne Tanabes Wissen. Kestrel hält eine Rettungseinheit zurück, bis Kestrels Aufnahmen gut genug sind. Der Nomad Silas Vane verkauft an alle drei. Der Konvoi transportiert Wasser für Siedler und einen Filter für die Zeremonie. Wenn heute jemand stirbt, ist es kein Unfall. Es ist Buchhaltung.“
+„Drei Pläne. Yu Jing will Aufnahmen von JSA-Versagen oder JSA-Feuer, automatisch an Agenturen. Die Kempeitai hat einen Köder in den Konvoi gelegt, ohne Shimadas Wissen. Kestrel hält eine Rettungseinheit zurück, bis Kestrels Aufnahmen gut genug sind. Der Nomad Silas Vane verkauft an alle drei. Der Konvoi transportiert Wasser für Siedler und einen Filter für die Zeremonie. Wenn heute jemand stirbt, ist es kein Unfall. Es ist Buchhaltung.“
 
 Stille im Kanal. Dann Claire, sehr leise: „Mara, wenn ich das protokolliere, kann ich es nicht ungeschehen machen. Cross wird es erfahren. Reiko wird es erfahren. Mei-Lin wird es erfahren.“
 
 „Gut. Dann erfahren sie es von einer Liste mit Namen, nicht von einem Schnitt in einem Video.“
 
-„Du klingst wie Tanabe.“
+„Du klingst wie Shimada.“
 
 „Ich klinge wie jemand, der zu lange in Porto Azul gelernt hat, was passiert, wenn man Namen löscht.“ Mara sah zu Denis, der nickte, einmal. „Protokolliere auch: Denis Adeyemi hat ein Angebot abgelehnt, seine Schulden gegen die Abfahrtszeit zu tauschen, und es heute gemeldet. Mit seinem Namen. Er besteht darauf.“
 
@@ -377,13 +377,13 @@ Denis schloss die Augen. Claire bestätigte den Protokolleintrag mit einer kurze
 
 Yuna Kisaragi wartete nicht auf den Befehl. Raiden warteten nie; das war ihre Taktik und ihr Trauma.
 
-Sie fuhr mit drei leichten Fahrzeugen los, als Rins Meldung über die Engstelle kam, und sie fuhr nicht wie eine Heldin aus den Mythen, die junge Rekruten sich erzählten. Sie fuhr wie eine Frau von einundvierzig, die einmal nicht in einen Banzai-Angriff, einen frontalen Sturmangriff, gelaufen war und überlebt hatte, während ihre Kameradin lief und jetzt ein Name auf einer Tafel war: *Aiko Serizawa*. Yuna sprach den Namen aus, wenn sie losfuhr. Immer. Als Bremse.
+Sie fuhr mit drei leichten Fahrzeugen los, als Rins Meldung über die Engstelle kam, und sie fuhr nicht wie eine Heldin aus den Mythen, die junge Rekruten sich erzählten. Sie fuhr wie eine Frau von einundvierzig, die einmal nicht in einen Banzai-Angriff, einen frontalen Sturmangriff, gelaufen war und überlebt hatte, während ihre Kameradin lief und jetzt ein Name auf einer Tafel war: *Sayuri Serizawa*. Yuna sprach den Namen aus, wenn sie losfuhr. Immer. Als Bremse.
 
 „Wir sind keine Opfergabe“, sagte sie zu den jungen Raiden hinter ihr. „Wer heute stirbt, weil er schön sterben wollte, den trage ich zurück und sage seiner Mutter, dass er dumm war. Wer heute lebt, weil er klug war, den lade ich ein. Ich koche nicht, aber ich zahle.“
 
-Die Jungen lachten, nervös. Einer, Private Jun Takeda, zwanzig, fragte: „Und wenn Tanabe uns bestraft, weil wir ohne Befehl gefahren sind?“
+Die Jungen lachten, nervös. Einer, Private Jun Takeda, zwanzig, fragte: „Und wenn Shimada uns bestraft, weil wir ohne Befehl gefahren sind?“
 
-„Dann bestraft sie uns lebendig. Das ist die beste Art, bestraft zu werden. Fragt Aiko, wenn ihr mir nicht glaubt. Ach nein. Sie antwortet nicht. Deshalb fahren wir so, dass wir antworten können.“
+„Dann bestraft sie uns lebendig. Das ist die beste Art, bestraft zu werden. Fragt Sayuri, wenn ihr mir nicht glaubt. Ach nein. Sie antwortet nicht. Deshalb fahren wir so, dass wir antworten können.“
 
 Sie erreichten die Anhöhe über dem Wadi, als die Kamera ausging. Yuna sah den Konvoi graben, sah Mara winken, sah Shohei Wasser zeigen. Sie legte ihr Gewehr quer und befahl Jun Takeda, die Position zu halten. Nicht laufen. Warten.
 
@@ -391,7 +391,7 @@ Sie erreichten die Anhöhe über dem Wadi, als die Kamera ausging. Yuna sah den 
 
 ## 187
 
-Am Salzrand stand die Zeremonienplattform wie ein Theater, das in die Wüste gestellt worden war, um die Wüste zu überzeugen, sie sei eine Hauptstadt. Weiße Stühle, Flaggen des Greater Independent Japan und von PanOceania, ein Tisch für die O-12-Delegation, Kenjiro Sato in der Uniform der Hatamoto-Garde, der Kaiserwache, der Tee servierte, als wäre Zeit eine Zeremonie und keine Waffe. Tanabe stand daneben, gerade, ruhig, und wartete auf einen Konvoi, der vielleicht nicht kam, und auf eine Anerkennung, die vielleicht nur Papier war.
+Am Salzrand stand die Zeremonienplattform wie ein Theater, das in die Wüste gestellt worden war, um die Wüste zu überzeugen, sie sei eine Hauptstadt. Weiße Stühle, Flaggen des Greater Independent Japan und von PanOceania, ein Tisch für die O-12-Delegation, Kenjiro Sato in der Uniform der Hatamoto-Garde, der Kaiserwache, der Tee servierte, als wäre Zeit eine Zeremonie und keine Waffe. Shimada stand daneben, gerade, ruhig, und wartete auf einen Konvoi, der vielleicht nicht kam, und auf eine Anerkennung, die vielleicht nur Papier war.
 
 Mara erreichte die Plattform mit dem, was vom Konvoi übrig war — Wagen, Staub, Menschen, die zu lange in der Sonne gewesen waren. Die Delegation sah sie an. Die Kameras, die offiziellen diesmal, sahen sie an. Mei-Lin Zhao stand bei den Yu-Jing-Beobachtern, elegant, unbewegt, und lächelte Mara zu wie eine alte Rechnung, die man freundlich präsentiert.
 
@@ -401,17 +401,17 @@ Mara erreichte die Plattform mit dem, was vom Konvoi übrig war — Wagen, Staub
 
 „Wie rührend. Staaten liefern Wasser. Banden liefern Ausreden. Wir werden sehen, was die Delegation heute sieht.“
 
-Cross kam über Funk, scharf: „Voss, lächeln Sie nicht, sprechen Sie nicht, stehen Sie neben Tanabe und lassen Sie Kestrel auf den Aufnahmen gut aussehen. Die Rettungseinheit ist unterwegs, falls es noch einen Zwischenfall gibt.“
+Cross kam über Funk, scharf: „Voss, lächeln Sie nicht, sprechen Sie nicht, stehen Sie neben Shimada und lassen Sie Kestrel auf den Aufnahmen gut aussehen. Die Rettungseinheit ist unterwegs, falls es noch einen Zwischenfall gibt.“
 
 „Falls“, sagte Mara leise. „Sie meinen: wenn Kestrels Aufnahmen es brauchen.“
 
-Tanabe hörte es. Sie sagte nichts. Aber sie trat einen Schritt näher an Mara heran, sodass die offiziellen Kameras sie beide nebeneinander zeigten: die Shindenbutai-Kommandantin und die PanO-Leutnantin, staubig, müde, nebeneinander. Das war eine Aufnahme der offiziellen Kameras, die kein Plan vorgesehen hatte.
+Shimada hörte es. Sie sagte nichts. Aber sie trat einen Schritt näher an Mara heran, sodass die offiziellen Kameras sie beide nebeneinander zeigten: die Shindenbutai-Kommandantin und die PanO-Leutnantin, staubig, müde, nebeneinander. Das war eine Aufnahme der offiziellen Kameras, die kein Plan vorgesehen hatte.
 
 Dann meldete Rin über Funk, atemlos: „Bewegung am Wadi-Ausgang. Störsender aktiv. Und — Leutnantin, da ist ein zweiter Konvoi. Mit unseren Markierungen. Er fährt auf das Tal zu.“
 
 Ein falscher Konvoi. Yu Jings Plan hatte eine zweite Tür.
 
-**[1]** Mit Tanabe gemeinsam vor die Kameras treten und die Wahrheit sagen. [Ruf: Bündnis; Alarmstufe +1] → 188
+**[1]** Mit Shimada gemeinsam vor die Kameras treten und die Wahrheit sagen. [Ruf: Bündnis; Alarmstufe +1] → 188
 **[2]** Sofort zum Tal zurückfahren, Zeremonie sich selbst überlassen. [Menschen zuerst; Ruf: Zeremonie −1] → 189
 **[3]** Mei-Lin direkt konfrontieren, vor der Delegation. [Information: Yu-Jing-Plan; Ruf: Risiko] → 190
 **[4]** Noah und Rin den falschen Konvoi aufklären lassen. [Information: falscher Konvoi; Risiko: Rin/Noah] → 191
@@ -419,17 +419,17 @@ Ein falscher Konvoi. Yu Jings Plan hatte eine zweite Tür.
 
 ## 188
 
-Mara trat vor. Tanabe trat mit ihr vor. Das war der Moment, in dem aus einer Abmachung ein Bündnis wurde, weil die O-12-Kameras Zeugen waren und ihre Aufnahmen sich nicht nachträglich umschreiben ließen.
+Mara trat vor. Shimada trat mit ihr vor. Das war der Moment, in dem aus einer Abmachung ein Bündnis wurde, weil die O-12-Kameras Zeugen waren und ihre Aufnahmen sich nicht nachträglich umschreiben ließen.
 
-„Mein Name ist Mara Voss, Leutnantin, PanOceania, Kestrel angegliedert“, sagte sie. „Das ist Kommandantin Akari Tanabe, Shindenbutai. Unser Konvoi hat heute Wasser ins Amami-Tal gebracht, unter Beobachtung von Kameras, die nicht uns gehörten. Wir wurden aufgehalten, nicht durch Feinde, sondern durch Sand, Hitze und Pläne, die darauf bauten, dass wir aufeinander schießen oder Siedler im Stich lassen. Wir haben beides nicht getan.“
+„Mein Name ist Mara Voss, Leutnantin, PanOceania, Kestrel angegliedert“, sagte sie. „Das ist Kommandantin Akari Shimada, Shindenbutai. Unser Konvoi hat heute Wasser ins Amami-Tal gebracht, unter Beobachtung von Kameras, die nicht uns gehörten. Wir wurden aufgehalten, nicht durch Feinde, sondern durch Sand, Hitze und Pläne, die darauf bauten, dass wir aufeinander schießen oder Siedler im Stich lassen. Wir haben beides nicht getan.“
 
-Tanabe sprach weiter, ruhig, in drei Sprachen, wie eine Frau, die Kalligrafie mit echtem Pinsel schrieb und fehlerhafte Zeichen verbrannte. „Das Greater Independent Japan bittet nicht um Anerkennung als Gefallen. Es zeigt, was es tut: Es liefert Wasser. Es schützt Siedler, die nicht seine Bürger sind. Es steht neben PanOceania, ohne sich zu knien. Wenn das kein Staat ist, dann sagen Sie uns, was einer ist, und wir werden es lernen. Aber sagen Sie es mit Namen, nicht mit Erklärungen, die schon geschrieben waren, bevor wir ankamen.“
+Shimada sprach weiter, ruhig, in drei Sprachen, wie eine Frau, die Kalligrafie mit echtem Pinsel schrieb und fehlerhafte Zeichen verbrannte. „Das Greater Independent Japan bittet nicht um Anerkennung als Gefallen. Es zeigt, was es tut: Es liefert Wasser. Es schützt Siedler, die nicht seine Bürger sind. Es steht neben PanOceania, ohne sich zu knien. Wenn das kein Staat ist, dann sagen Sie uns, was einer ist, und wir werden es lernen. Aber sagen Sie es mit Namen, nicht mit Erklärungen, die schon geschrieben waren, bevor wir ankamen.“
 
 Die Delegation schwieg. Claire schrieb. Mei-Lins Lächeln wurde dünner. Cross schwieg im Funk, was bei ihr ein Sturm war.
 
 Dann meldete Rin wieder: „Falscher Konvoi beschleunigt. Er hat Wasserwagen. Oder was so aussieht.“
 
-Tanabe sah Mara an. „Die Bühne war der leichte Teil.“
+Shimada sah Mara an. „Die Bühne war der leichte Teil.“
 
 „Dann gehen wir jetzt zu den Menschen“, sagte Mara. „Zusammen.“
 
@@ -443,11 +443,11 @@ Mara drehte sich um und ging. Nicht von der Zeremonie weg — zu den Menschen hi
 
 „Ich verlasse eine Bühne, Oberstin. Die Menschen sind im Tal. Wenn Kestrel auf den Aufnahmen gut aussehen will, kann es mir folgen und Wasser tragen.“
 
-Tanabe blieb einen Herzschlag stehen. Dann sagte sie zur Delegation, laut genug für die Kameras: „Die Zeremonie pausiert. Ein Staat, der seine Gäste warten lässt, um seine Siedler zu retten, ist vielleicht unhöflich. Ein Staat, der das Umgekehrte tut, ist keiner.“ Und sie folgte Mara.
+Shimada blieb einen Herzschlag stehen. Dann sagte sie zur Delegation, laut genug für die Kameras: „Die Zeremonie pausiert. Ein Staat, der seine Gäste warten lässt, um seine Siedler zu retten, ist vielleicht unhöflich. Ein Staat, der das Umgekehrte tut, ist keiner.“ Und sie folgte Mara.
 
 Kenjiro Sato stellte die Teekanne ab, genau, und nahm sein Gewehr. Die Hatamoto-Garde folgte ihrer Kommandantin, nicht dem Protokoll. Das sahen die Kameras auch.
 
-Im Fahrzeug sagte Tanabe: „Sie haben mir gerade meine Anerkennung gekostet.“
+Im Fahrzeug sagte Shimada: „Sie haben mir gerade meine Anerkennung gekostet.“
 
 „Oder gerettet. Kommt darauf an, was die Delegation für einen Staat hält.“
 
@@ -469,7 +469,7 @@ Mei-Lin Zhao lächelte nicht mehr. „Sie beschuldigen Yu Jing vor O-12, Leutnan
 
 „Claire hat das Protokoll. Noah hat mir eben die Speicherkarte Ihrer Kamera gegeben. Denis hat mir eben den Namen des Händlers geschickt, der an alle verkauft: Silas Vane. Wollen Sie wirklich, dass wir das hier ausbreiten, vor den Stühlen und Flaggen?“
 
-Eine Stille, in der der Wind an den Flaggen zerrte. Mei-Lin sah zu Tanabe, dann zu Mara. „Sie haben sich verändert, seit Porto Azul. Dort haben Sie Container geöffnet. Hier öffnen Sie Staaten.“
+Eine Stille, in der der Wind an den Flaggen zerrte. Mei-Lin sah zu Shimada, dann zu Mara. „Sie haben sich verändert, seit Porto Azul. Dort haben Sie Container geöffnet. Hier öffnen Sie Staaten.“
 
 „Container waren ehrlicher. Da wusste man, dass jemand drin war.“
 
@@ -491,9 +491,9 @@ Sie fuhren in den Staub, die Nokizaru-Aufklärerin und der Scarecrow, zwei Mensc
 
 Die Meldungen kamen in Stücken: „Falscher Konvoi, vier Wagen, Markierungen frisch, Nummern falsch.“ — „Keine Siedlergesichter, nur Helme.“ — „Ein Wagen hat keine Wasserladung, er sitzt zu hoch.“ — „Noah hier. Der hohe Wagen hat einen Störsender und etwas Schweres unter der Plane. Keine Waffe, die ich sehe. Vielleicht Kameras. Vielleicht Sprengstoff. Ich bringe alle zurück, also sage ich: Niemand nähert sich dem hohen Wagen, bis wir wissen, was er ist.“
 
-Mara sah Tanabe an. „Ein Wagen für Yu Jings Aufnahme.“
+Mara sah Shimada an. „Ein Wagen für Yu Jings Aufnahme.“
 
-„Oder ein Wagen für eine Explosion, die man uns zuschreibt.“ Tanabe griff zum Funk. „Alle Einheiten: Abstand zum falschen Konvoi. Niemand schießt. Wer schießt, schreibt Yu Jings Erklärung für sie.“
+„Oder ein Wagen für eine Explosion, die man uns zuschreibt.“ Shimada griff zum Funk. „Alle Einheiten: Abstand zum falschen Konvoi. Niemand schießt. Wer schießt, schreibt Yu Jings Erklärung für sie.“
 
 Im Tal warteten Siedler auf Wasser und sahen einen zweiten Konvoi kommen, der aussah wie der erste. Mara befahl allen Wagen, Abstand zu halten, bis Rin den hohen Wagen eindeutig beschrieben hatte.
 
@@ -501,25 +501,25 @@ Im Tal warteten Siedler auf Wasser und sahen einen zweiten Konvoi kommen, der au
 
 ## 192
 
-Kenjiro Sato sah alles. Das war sein Dienst: Kaiserwache, Schweigen, Gesichter vergessen nie. Er sah Mei-Lins Hand, die einen Befehl gab, ohne sich zu bewegen. Er sah Cross' Rettungseinheit in der Ferne warten, zu sauber, zu pünktlich für einen Zufall. Er sah Reiko Amamiya auf der Anhöhe, allein, mit einem Gewehr, das sie nicht auf den Konvoi richtete, sondern auf den falschen Konvoi. Er sah Mara und Tanabe nebeneinander stehen, staubig, und verstand, dass die Zeremonie gerade woanders stattfand als auf der Plattform.
+Kenjiro Sato sah alles. Das war sein Dienst: Kaiserwache, Schweigen, Gesichter vergessen nie. Er sah Mei-Lins Hand, die einen Befehl gab, ohne sich zu bewegen. Er sah Cross' Rettungseinheit in der Ferne warten, zu sauber, zu pünktlich für einen Zufall. Er sah Reiko Amamiya auf der Anhöhe, allein, mit einem Gewehr, das sie nicht auf den Konvoi richtete, sondern auf den falschen Konvoi. Er sah Mara und Shimada nebeneinander stehen, staubig, und verstand, dass die Zeremonie gerade woanders stattfand als auf der Plattform.
 
 Sein Bruder hatte einmal zu viel geredet und diente jetzt weit weg. Kenjiro hatte einmal einen Scherz als Verrat gemeldet und trug das wie eine Narbe, die man nicht sah. Schweigen war sein Dienst. Aber Schweigen war auch eine Entscheidung, und Entscheidungen hatten Namen.
 
-Er trat zu Tanabe und sagte, leise, nur für sie: „Kommandantin. Der falsche Konvoi hat einen Wagen, der zu hoch sitzt. Reiko deckt uns von der Anhöhe. Cross wartet auf Kestrel-Aufnahmen. Mei-Lin hat einen Wagen weiterfahren lassen, als die anderen abbremsten. Das ist der Wagen, auf den es ankommt.“
+Er trat zu Shimada und sagte, leise, nur für sie: „Kommandantin. Der falsche Konvoi hat einen Wagen, der zu hoch sitzt. Reiko deckt uns von der Anhöhe. Cross wartet auf Kestrel-Aufnahmen. Mei-Lin hat einen Wagen weiterfahren lassen, als die anderen abbremsten. Das ist der Wagen, auf den es ankommt.“
 
-Tanabe sah ihn an. „Sie melden mir das, Kenjiro. Nicht dem Kaiserhof.“
+Shimada sah ihn an. „Sie melden mir das, Kenjiro. Nicht dem Kaiserhof.“
 
 „Der Kaiserhof ist weit. Die Siedler sind nah. Ich diene dem Kaiser, indem ich seine Leute nicht sterben lasse, während ich auf Anweisungen warte.“
 
 Es war der längste Satz, den er seit Monaten gesprochen hatte.
 
-Tanabe nickte. „Dann decken Sie die Delegation. Und wenn jemand fragt, was Sie gesehen haben, sagen Sie es genau so.“ Kenjiro ging zurück zu den Stühlen.
+Shimada nickte. „Dann decken Sie die Delegation. Und wenn jemand fragt, was Sie gesehen haben, sagen Sie es genau so.“ Kenjiro ging zurück zu den Stühlen.
 
 **[Weiter → 193]**
 
 ## 193
 
-Der falsche Konvoi erreichte das Amami-Tal, als die Sonne ihren höchsten Punkt überschritt und die Hitze jede Entscheidung langsamer und jede Lüge schneller machte. Die Siedler kamen aus ihren Häusern, weil Wasserwagen Wasser bedeuteten, egal, welche Markierung sie trugen. Marta Brenner stand vorne, Yusuf neben ihr, Kinder hinter ihnen, und Shohei Iwata trat vor die Siedler, weil er ihre Gesichter kannte und die Wagen nicht.
+Der falsche Konvoi erreichte das Amami-Tal, als die Sonne ihren höchsten Punkt überschritt und die Hitze jede Entscheidung langsamer und jede Lüge schneller machte. Die Siedler kamen aus ihren Häusern, weil Wasserwagen Wasser bedeuteten, egal, welche Markierung sie trugen. Greta Brenner stand vorne, Yusuf neben ihr, Kinder hinter ihnen, und Shohei Iwata trat vor die Siedler, weil er ihre Gesichter kannte und die Wagen nicht.
 
 „Das sind nicht unsere“, sagte Shohei laut. „Daichi fährt nicht so. Das sind fremde Helme.“
 
@@ -527,19 +527,19 @@ Der hohe Wagen hielt. Unter seiner Plane bewegte sich etwas. Kameras, vielleicht
 
 Dann fiel der erste Schuss. Niemand wusste, von wo. Das war der Plan: ein Schuss ohne Schützen, eine Aufnahme ohne Kontext, deren Besitzer den Schnitt bestimmen würde, eine Erklärung, die schon geschrieben war.
 
-Mara war noch eine Minute vom Tal entfernt, Tanabe neben ihr im Fahrzeug, Lina und Denis hinter ihnen, Yuna mit den Raiden auf der Anhöhe, Reiko auf der anderen, Noah irgendwo im Stein. Alle Pläne waren jetzt an einem Ort, und der Ort hieß Amami-Tal, und in ihm standen Menschen, die nur Wasser wollten.
+Mara war noch eine Minute vom Tal entfernt, Shimada neben ihr im Fahrzeug, Lina und Denis hinter ihnen, Yuna mit den Raiden auf der Anhöhe, Reiko auf der anderen, Noah irgendwo im Stein. Alle Pläne waren jetzt an einem Ort, und der Ort hieß Amami-Tal, und in ihm standen Menschen, die nur Wasser wollten.
 
-„Nicht schießen!“, rief Tanabe über den lokalen Kanal, der noch ging. „Niemand schießt auf Wagen mit unseren Markierungen vor Siedlern! Das ist die Falle!“
+„Nicht schießen!“, rief Shimada über den lokalen Kanal, der noch ging. „Niemand schießt auf Wagen mit unseren Markierungen vor Siedlern! Das ist die Falle!“
 
 „Und wenn sie schießen?“, rief Lina.
 
-Mara sah den Staub, die Häuser, Marta Brenners weiße Haare in der Sonne. „Dann schießen wir auf die, die schießen. Nicht auf Markierungen. Auf Hände. Auf Waffen. Auf Namen, die wir kennen.“
+Mara sah den Staub, die Häuser, Greta Brenners weiße Haare in der Sonne. „Dann schießen wir auf die, die schießen. Nicht auf Markierungen. Auf Hände. Auf Waffen. Auf Namen, die wir kennen.“
 
 Der zweite Schuss fiel. Jemand schrie. Ein Kind, vielleicht. Oder ein Mann, der ein Kind wegzog.
 
 *Spielhinweis: Der Schütze ist noch nicht bekannt. Die folgende Wahl bestimmt, wer handelt und welches Risiko diese Person trägt; sie ändert nicht, dass Hana mit Emre bereits fort ist.*
 
-**[1]** Mit Tanabe gemeinsam ins Tal fahren, offen, ohne Feuer, als Schild. [Bündnis unter Feuer; Risiko: Mara/Tanabe] → 194
+**[1]** Mit Shimada gemeinsam ins Tal fahren, offen, ohne Feuer, als Schild. [Bündnis unter Feuer; Risiko: Mara/Shimada] → 194
 **[2]** Yuna und die Raiden die Anhöhe sichern lassen, gezielt, kein Banzai. [Feuer: kontrolliert; Ruf: Raiden] → 195
 **[3]** Denis den Störsender hacken lassen, um den Schützen zu finden. [Information: Schütze; Zeit −1] → 196
 **[4]** Lina und Rin die Siedler in die Häuser bringen lassen. [Menschen zuerst; Risiko: Lina/Rin] → 197
@@ -547,35 +547,35 @@ Der zweite Schuss fiel. Jemand schrie. Ein Kind, vielleicht. Oder ein Mann, der 
 
 ## 194
 
-Sie fuhren offen ins Tal, Mara und Tanabe nebeneinander im vorderen Fahrzeug, keine Waffe erhoben, die Flaggen beider Seiten am Wagen wie ein Versprechen, das man brechen konnte, aber nicht ungesehen. Es war dumm. Es war das Einzige, das die Besitzer der Aufnahmen nicht in eine Lüge schneiden konnten, ohne die Schere zu zeigen.
+Sie fuhren offen ins Tal, Mara und Shimada nebeneinander im vorderen Fahrzeug, keine Waffe erhoben, die Flaggen beider Seiten am Wagen wie ein Versprechen, das man brechen konnte, aber nicht ungesehen. Es war dumm. Es war das Einzige, das die Besitzer der Aufnahmen nicht in eine Lüge schneiden konnten, ohne die Schere zu zeigen.
 
-Ein Schuss schlug in den Sand vor ihnen. Ein zweiter in die Motorhaube. Tanabe zuckte nicht. Mara auch nicht, obwohl ihr Herz gegen ihre Rippen schlug wie Tomas' Hand gegen eine Tür, die er nicht öffnen wollte.
+Ein Schuss schlug in den Sand vor ihnen. Ein zweiter in die Motorhaube. Shimada zuckte nicht. Mara auch nicht, obwohl ihr Herz gegen ihre Rippen schlug wie Tomas' Hand gegen eine Tür, die er nicht öffnen wollte.
 
-„Sie schießen auf ihre eigenen Markierungen“, sagte Tanabe ruhig. „Oder auf uns. Beides ist ein Geständnis.“
+„Sie schießen auf ihre eigenen Markierungen“, sagte Shimada ruhig. „Oder auf uns. Beides ist ein Geständnis.“
 
 „Weiterfahren“, sagte Mara. „Langsam. Als wären wir Wasser.“
 
-Die Siedler sahen sie kommen und verstanden, was Siedler immer verstehen: Wer langsam kommt und nicht schießt, kommt für sie. Marta Brenner trat zur Seite und zog die Kinder hinter die Mauer. Yusuf öffnete das Tor zum Hof. Shohei stand in der Mitte der Straße und winkte sie durch, mit beiden Armen, wie ein Mann, der einen Fluss lenkt.
+Die Siedler sahen sie kommen und verstanden, was Siedler immer verstehen: Wer langsam kommt und nicht schießt, kommt für sie. Greta Brenner trat zur Seite und zog die Kinder hinter die Mauer. Yusuf öffnete das Tor zum Hof. Shohei stand in der Mitte der Straße und winkte sie durch, mit beiden Armen, wie ein Mann, der einen Fluss lenkt.
 
 Der falsche Konvoi zögerte. Seine Helme drehten sich. Der hohe Wagen versuchte zu wenden und blieb im Sand stecken, genau wie der echte am Morgen. Shinju war gerecht auf seine Art: Es fraß alle Räder gleich.
 
-„Jetzt“, sagte Tanabe. „Jetzt sind sie die Falle, nicht wir.“
+„Jetzt“, sagte Shimada. „Jetzt sind sie die Falle, nicht wir.“
 
-Aber dann fiel der Schuss, der traf. Nicht Mara. Nicht Tanabe. Von der Anhöhe, von Reikos Seite oder von Noahs Stein oder von einem dritten Ort, den kein Plan vorgesehen hatte. Jemand im Tal fiel. Und der Name, der gerufen wurde, war Shohei.
+Aber dann fiel der Schuss, der traf. Nicht Mara. Nicht Shimada. Von der Anhöhe, von Reikos Seite oder von Noahs Stein oder von einem dritten Ort, den kein Plan vorgesehen hatte. Jemand im Tal fiel. Und der Name, der gerufen wurde, war Shohei.
 
 **[Weiter → 199]**
 
 ## 195
 
-„Yuna!“, rief Tanabe. „Anhöhe sichern. Kein Banzai. Kein schönes Sterben. Gezielt, langsam, lebendig.“
+„Yuna!“, rief Shimada. „Anhöhe sichern. Kein Banzai. Kein schönes Sterben. Gezielt, langsam, lebendig.“
 
-Yuna Kisaragi antwortete nicht mit einem Schlachtruf. Sie antwortete mit Koordinaten. Ihre Raiden bewegten sich wie Wasser um Steine, nicht wie eine Welle gegen eine Mauer. Jun Takeda, zwanzig, der gefragt hatte, ob Tanabe sie bestrafen würde, legte sich neben sie und atmete, wie sie es ihm beigebracht hatte: langsam, als wäre Luft eine Ration.
+Yuna Kisaragi antwortete nicht mit einem Schlachtruf. Sie antwortete mit Koordinaten. Ihre Raiden bewegten sich wie Wasser um Steine, nicht wie eine Welle gegen eine Mauer. Jun Takeda, zwanzig, der gefragt hatte, ob Shimada sie bestrafen würde, legte sich neben sie und atmete, wie sie es ihm beigebracht hatte: langsam, als wäre Luft eine Ration.
 
 „Schütze auf der Ostanhöhe“, sagte Yuna. „Nicht Yu Jing. Nicht Kempeitai. Ein Mann allein, mit einem Gewehr, das zu gut ist für einen Siedler und zu alt für eine Armee. Ein Söldner. Silas Vanes Mann, wahrscheinlich. Er schießt, damit alle schießen.“
 
 „Können Sie ihn stoppen, ohne ihn zu töten?“, fragte Mara.
 
-„Ich kann ihn verwunden. Ich kann seine Waffe treffen. Ich kann auch warten, bis er wieder schießt und jemanden trifft, dessen Namen ich kenne.“ Yunas Stimme war flach. „Aiko Serizawa. Das ist der Name, den ich ausspreche, wenn ich losfahre. Heute spreche ich ihn, damit ich nicht laufe. Geben Sie mir den Befehl, Leutnantin. Oder geben Sie ihn nicht. Aber entscheiden Sie wie jemand, der die Namen kennt.“
+„Ich kann ihn verwunden. Ich kann seine Waffe treffen. Ich kann auch warten, bis er wieder schießt und jemanden trifft, dessen Namen ich kenne.“ Yunas Stimme war flach. „Sayuri Serizawa. Das ist der Name, den ich ausspreche, wenn ich losfahre. Heute spreche ich ihn, damit ich nicht laufe. Geben Sie mir den Befehl, Leutnantin. Oder geben Sie ihn nicht. Aber entscheiden Sie wie jemand, der die Namen kennt.“
 
 Mara entschied. Yuna schoss einmal. Die Waffe des Söldners sprang ihm aus den Händen. Er lebte. Er würde einen Namen haben, eine Akte, eine Aussage.
 
@@ -607,7 +607,7 @@ Lina und Rin liefen in das Tal, als andere noch rechneten, ob Laufen klug war. L
 
 „In die Häuser!“, rief Rin auf Japanisch, dann auf Englisch, dann in dem Siedlerdialekt, den Shohei ihr beigebracht hatte. „Weg von den Wagen! Die Wagen sind falsch! Die Menschen sind echt!“
 
-Lina zog Marta Brenner hinter eine Mauer, trug ein Kind, das nicht ihres war und sich an ihren Helm klammerte, und sah Rin, die Yusuf und zwei Enkel durch eine Gasse führte, die auf keiner Karte stand, außer auf ihrer.
+Lina zog Greta Brenner hinter eine Mauer, trug ein Kind, das nicht ihres war und sich an ihren Helm klammerte, und sah Rin, die Yusuf und zwei Enkel durch eine Gasse führte, die auf keiner Karte stand, außer auf ihrer.
 
 „Du kennst hier alles“, keuchte Lina.
 
@@ -617,7 +617,7 @@ Lina zog Marta Brenner hinter eine Mauer, trug ein Kind, das nicht ihres war und
 
 „Ich habe versprochen, die Karte zu kennen.“ Rins Augen waren nass. „Die Karte sagt: Hier ist Deckung. Hier ist ein Brunnen. Hier wohnt Shohei Iwata, wenn er im Tal ist. Hier —“
 
-Dann hörten sie den Schrei. Shoheis Name. Lina übergab das Kind an Marta und lief mit Rin los.
+Dann hörten sie den Schrei. Shoheis Name. Lina übergab das Kind an Greta und lief mit Rin los.
 
 **[Weiter → 199]**
 
@@ -625,7 +625,7 @@ Dann hörten sie den Schrei. Shoheis Name. Lina übergab das Kind an Marta und l
 
 Shohei Iwata stand zwischen den falschen Wagen und den Siedlern und dachte an sein Feld.
 
-Es war kein heldenhafter Gedanke. Er dachte an die Bewässerung, die er morgen prüfen musste, an den Nachbarn, mit dem er Go spielte, immer dieselbe Eröffnung, immer derselbe Streit, an Akiko, die mit ihrem Enkel Sora zu Hause auf ihn wartete, an seinen Bruder, der verkauft hatte und gut lebte, an den Dieb, auf den er einmal geschossen hatte, der nur durstig gewesen war. Er dachte: *Wenn ich heute sterbe, soll es nicht für eine Flagge sein. Es soll für Marta sein, die Wasser wollte, und für Yusuf, der sich für Durst entschuldigt, und für Daichis Tomaten, die ich gießen sollte.*
+Es war kein heldenhafter Gedanke. Er dachte an die Bewässerung, die er morgen prüfen musste, an den Nachbarn, mit dem er Go spielte, immer dieselbe Eröffnung, immer derselbe Streit, an Akiko, die mit ihrem Enkel Sora zu Hause auf ihn wartete, an seinen Bruder, der verkauft hatte und gut lebte, an den Dieb, auf den er einmal geschossen hatte, der nur durstig gewesen war. Er dachte: *Wenn ich heute sterbe, soll es nicht für eine Flagge sein. Es soll für Greta sein, die Wasser wollte, und für Yusuf, der sich für Durst entschuldigt, und für Daichis Tomaten, die ich gießen sollte.*
 
 „Das sind nicht unsere Wagen!“, rief er. „Geht in die Häuser! Das Wasser kommt echt, aber nicht mit diesen Helmen!“
 
@@ -635,7 +635,7 @@ Dann fiel der Schuss von der Anhöhe, von einem dritten Ort, von einem Mann alle
 
 Er fiel in den Staub des Amami-Tals, das er mit Wasser versorgt hatte, und sein letzter klarer Gedanke war, dass Daichis Beet gegossen werden musste und dass er es versprochen hatte und dass Versprechen auf Shinju eine Art von Wasser waren: Man gab sie weiter, oder sie verdunsteten.
 
-Marta Brenner schrie seinen Namen und lief zu ihm, Yusuf dicht hinter ihr.
+Greta Brenner schrie seinen Namen und lief zu ihm, Yusuf dicht hinter ihr.
 
 **[Weiter → 199]**
 
@@ -651,21 +651,21 @@ Daichi Mori hielt Shoheis Kopf, als Akiko Iwata durch den Staub kam, ihren Enkel
 
 Akiko beugte sich zu ihrem Mann. „Wir sind hier“, sagte sie. „Sora ist hier.“ Shohei sah sie an, dann den Jungen, und lächelte, oder der Staub machte es so aussehen. Dann war er still.
 
-Marta Brenner brachte eine Schüssel mit Wasser aus dem echten Konvoi und wollte ihm das Gesicht waschen. Akiko nahm ihr das Tuch behutsam aus der Hand. „Danke, Marta. Aber das tue ich.“ Marta hielt die Schüssel, Sora reichte das zweite Tuch, und Akiko wusch Staub und Blut von Shoheis Gesicht und Händen, langsam, als Familie, nicht als Zeremonie für Kameras.
+Greta Brenner brachte eine Schüssel mit Wasser aus dem echten Konvoi und wollte ihm das Gesicht waschen. Akiko nahm ihr das Tuch behutsam aus der Hand. „Danke, Greta. Aber das tue ich.“ Greta hielt die Schüssel, Sora reichte das zweite Tuch, und Akiko wusch Staub und Blut von Shoheis Gesicht und Händen, langsam, als Familie, nicht als Zeremonie für Kameras.
 
 Der falsche Konvoi ergab sich, als Yuna die Anhöhe hielt und Reiko von der anderen Seite deckte und Noah den Söldner mit der zerschossenen Waffe brachte, lebendig, mit einem Namen, den er erst nicht sagen wollte: *Viktor Orlov*, Söldner, bezahlt von Silas Vane, Befehl: eine Aufnahme erzeugen. Cross' Rettungseinheit kam an, als alles vorbei war, sauber, pünktlich für die Kameras, zu spät für Shohei.
 
-Tanabe stand neben Mara im Staub. „Wir haben den Konvoi gerettet. Die Zeremonie vielleicht. Die Menschen nicht alle.“
+Shimada stand neben Mara im Staub. „Wir haben den Konvoi gerettet. Die Zeremonie vielleicht. Die Menschen nicht alle.“
 
 „Nicht alle“, sagte Mara. „Shohei Iwata. Sagen Sie es mit mir.“
 
-„Shohei Iwata“, sagte Tanabe. Akiko sagte es auch, und Sora flüsterte es, und Daichi, und Lina und Rin, die sich an den Händen hielten, ohne es zu merken.
+„Shohei Iwata“, sagte Shimada. Akiko sagte es auch, und Sora flüsterte es, und Daichi, und Lina und Rin, die sich an den Händen hielten, ohne es zu merken.
 
 **[1]** Shoheis Namen sofort an Claire und die Delegation melden, für das Protokoll. [Gedenkliste: Shohei Iwata; Ruf: Wahrheit] → 200
 **[2]** Daichi bei Shohei lassen und selbst den falschen Konvoi sichern. [Beziehung: Daichi; Zeit −1] → 201
 **[3]** Noah Viktor Orlov verhören lassen, bevor Cross ihn übernimmt. [Information: Vane/Cross-Stab] → 202
-**[4]** Reiko zur Rede stellen, vor Tanabe, über ihren Köder. [Wahrheit: Kempeitai; Bündnis: Risiko] → 203
-**[5]** Zweite Sicht: Akiko Iwata wäscht ihren Mann, Marta hält die Schüssel, Sora das Tuch. [Zweite Sicht: Siedler] → 204
+**[4]** Reiko zur Rede stellen, vor Shimada, über ihren Köder. [Wahrheit: Kempeitai; Bündnis: Risiko] → 203
+**[5]** Zweite Sicht: Akiko Iwata wäscht ihren Mann, Greta hält die Schüssel, Sora das Tuch. [Zweite Sicht: Siedler] → 204
 
 ## 200
 
@@ -675,9 +675,9 @@ Claire schwieg einen Moment. „Ich protokolliere es. Mit Namen.“
 
 „Mit allen Namen. Daichi Mori hat gegraben und gehalten. Hana Fujiwara hat geteilt, was sie hatte. Yuna Kisaragi hat nicht laufen lassen. Reiko Amamiya hat gedeckt, was sie gefährdet hatte. Noah Bennett hat alle zurückgebracht, die er konnte. Denis Adeyemi hat die Wahrheit gesagt, mit seinem Namen darunter. Lina Park und Rin Hoshino haben Siedler in die Häuser gebracht. Kenjiro Sato hat gemeldet, was er sah, statt zu schweigen.“
 
-„Und Mara Voss und Akari Tanabe sind offen ins Tal gefahren“, sagte Claire. „Das protokolliere ich auch.“
+„Und Mara Voss und Akari Shimada sind offen ins Tal gefahren“, sagte Claire. „Das protokolliere ich auch.“
 
-Tanabe hörte zu. „Sie machen aus einem Gefecht eine Liste.“
+Shimada hörte zu. „Sie machen aus einem Gefecht eine Liste.“
 
 „Ich mache aus einer Liste Menschen“, sagte Mara. „Das ist der Unterschied zwischen einer Erklärung und einem Staat.“
 
@@ -723,17 +723,17 @@ Orlov senkte den Kopf. Noah gab ihm Wasser und band seine verletzte Hand neu.
 
 ## 203
 
-Reiko Amamiya kam ins Tal, als alles vorbei war, mit ihrem Gewehr über der Schulter und Staub auf der Uniform, die sonst nie Staub hatte. Tanabe stellte sich ihr entgegen. Mara blieb daneben, weil ein Bündnis unter Feuer auch bedeutete, die unangenehmen Gespräche gemeinsam zu führen.
+Reiko Amamiya kam ins Tal, als alles vorbei war, mit ihrem Gewehr über der Schulter und Staub auf der Uniform, die sonst nie Staub hatte. Shimada stellte sich ihr entgegen. Mara blieb daneben, weil ein Bündnis unter Feuer auch bedeutete, die unangenehmen Gespräche gemeinsam zu führen.
 
-„Ihr Köder“, sagte Tanabe. „Ihr Tracker. Ihre falsche Route. Ohne mein Wissen.“
+„Ihr Köder“, sagte Shimada. „Ihr Tracker. Ihre falsche Route. Ohne mein Wissen.“
 
 „Ja“, sagte Reiko. Keine Ausrede. Das war neu und kostete sie sichtbar. „Ich wollte einen Verräter fangen. Ich habe den Konvoi markiert. Ich habe gedeckt, als ich es erkannte. Das macht es nicht ungeschehen. Ich melde es der Zentrale und Ihnen. In dieser Reihenfolge, wenn Sie erlauben. In umgekehrter, wenn Sie befehlen.“
 
 „Warum?“, fragte Mara.
 
-Reiko sah auf Shoheis Körper, der unter einer Decke lag, die Marta Brenner gebracht hatte; Akiko saß daneben, Sora an ihrer Seite. „Weil ich Verrat rieche, auch wo keiner ist. Weil ich einmal einen echten Spion fand und einen zweiten erfand, damit der erste nicht Zufall war. Weil meine Kollegin mit Skrupeln versetzt wurde und ich geblieben bin und das für einen Beweis hielt, dass ich recht hatte.“ Sie atmete aus. „Shohei Iwata. Ich spreche den Namen aus. Ich werde ihn in meiner Akte führen, nicht als Kollateralschaden. Als meinen Fehler.“
+Reiko sah auf Shoheis Körper, der unter einer Decke lag, die Greta Brenner gebracht hatte; Akiko saß daneben, Sora an ihrer Seite. „Weil ich Verrat rieche, auch wo keiner ist. Weil ich einmal einen echten Spion fand und einen zweiten erfand, damit der erste nicht Zufall war. Weil meine Kollegin mit Skrupeln versetzt wurde und ich geblieben bin und das für einen Beweis hielt, dass ich recht hatte.“ Sie atmete aus. „Shohei Iwata. Ich spreche den Namen aus. Ich werde ihn in meiner Akte führen, nicht als Kollateralschaden. Als meinen Fehler.“
 
-Tanabe schwieg lange. „Sie bleiben im Dienst, Reiko — unter meiner Aufsicht, verpflichtet, Köder, Tracker und jeden Befehl dazu schriftlich offenzulegen. Keine Belohnung und keine Vergebung, sondern eine überprüfbare Aufgabe. Sie werden den Bericht über Vane und den falschen Konvoi mit mir zusammen schreiben, und wenn die Kempeitai Sie dafür versetzt, dann versetzt sie uns beide.“
+Shimada schwieg lange. „Sie bleiben im Dienst, Reiko — unter meiner Aufsicht, verpflichtet, Köder, Tracker und jeden Befehl dazu schriftlich offenzulegen. Keine Belohnung und keine Vergebung, sondern eine überprüfbare Aufgabe. Sie werden den Bericht über Vane und den falschen Konvoi mit mir zusammen schreiben, und wenn die Kempeitai Sie dafür versetzt, dann versetzt sie uns beide.“
 
 Reiko nickte und zog ihr Notizbuch hervor.
 
@@ -741,9 +741,9 @@ Reiko nickte und zog ihr Notizbuch hervor.
 
 ## 204
 
-Akiko Iwata wusch Shohei ein zweites Mal, gründlicher, im Schatten seines Hauses. Marta Brenner hielt die Schüssel mit Wasser aus dem echten Konvoi, Sora stand daneben und reichte seiner Großmutter das Tuch, wenn sie die Hand ausstreckte. Niemand filmte. Niemand sollte es sehen müssen, um es zu glauben.
+Akiko Iwata wusch Shohei ein zweites Mal, gründlicher, im Schatten seines Hauses. Greta Brenner hielt die Schüssel mit Wasser aus dem echten Konvoi, Sora stand daneben und reichte seiner Großmutter das Tuch, wenn sie die Hand ausstreckte. Niemand filmte. Niemand sollte es sehen müssen, um es zu glauben.
 
-„Du hast uns Wasser gebracht, als die Flaggen noch stritten, wem wir gehören“, sagte Marta zu Shohei, während Akiko seine Hände wusch. „Du hast auf einen Dieb geschossen, der durstig war, und es nie vergessen, und deshalb hast du danach jedem Durstigen zuerst Wasser gegeben und dann Fragen gestellt.“
+„Du hast uns Wasser gebracht, als die Flaggen noch stritten, wem wir gehören“, sagte Greta zu Shohei, während Akiko seine Hände wusch. „Du hast auf einen Dieb geschossen, der durstig war, und es nie vergessen, und deshalb hast du danach jedem Durstigen zuerst Wasser gegeben und dann Fragen gestellt.“
 
 Akiko sprach leiser, nur für ihn und für Sora. „Dein Bruder lebt gut, Shohei. Du hast gut gelebt. Das ist nicht dasselbe, aber es ist mehr. Sora wird dein Feld sehen und wissen, warum es gegossen wird.“
 
@@ -767,25 +767,25 @@ Am Abend war die Zeremonie noch immer nicht geschehen, und die Delegation wartet
 
 „Und Cross?“, fragte Mara.
 
-„Cross will, dass du neben ihr stehst, nicht neben Tanabe. Sie sagt, Kestrel habe den Konvoi gerettet.“
+„Cross will, dass du neben ihr stehst, nicht neben Shimada. Sie sagt, Kestrel habe den Konvoi gerettet.“
 
-Tanabe stand neben Mara, staubig, müde, mit Shoheis Name noch in den Ohren. „Wenn ich jetzt auf die Bühne gehe und lächle, als wäre heute ein Erfolg gewesen, verrate ich Shohei. Wenn ich nicht gehe, verrate ich den Staat, für den er stand.“
+Shimada stand neben Mara, staubig, müde, mit Shoheis Name noch in den Ohren. „Wenn ich jetzt auf die Bühne gehe und lächle, als wäre heute ein Erfolg gewesen, verrate ich Shohei. Wenn ich nicht gehe, verrate ich den Staat, für den er stand.“
 
-„Er stand nicht für den Staat“, sagte Mara. „Er stand für Akiko, Sora, Marta, Yusuf und Daichis Beet. Vielleicht ist das der Staat, wenn er echt ist.“
+„Er stand nicht für den Staat“, sagte Mara. „Er stand für Akiko, Sora, Greta, Yusuf und Daichis Beet. Vielleicht ist das der Staat, wenn er echt ist.“
 
 Akiko führte Sora an der Hand zu ihrem Haus; Daichi trug die leere Schüssel hinter ihnen her. Denis kam mit seinem Papierbuch. Lina und Rin kamen mit Wasser für alle. Noah kam aus dem Stein, wie immer, und sagte: „Alle Namen antworten, außer einem. Ich habe sie gezählt. Zweimal.“
 
-Mara sah auf die Plattform und wartete, bis Tanabe sich zu ihr umdrehte.
+Mara sah auf die Plattform und wartete, bis Shimada sich zu ihr umdrehte.
 
 **[1]** Die Zeremonie halten, aber mit Shoheis Namen als erstem Wort. [Ruf: Wahrheit; Zeremonie: echt] → 206
 **[2]** Die Zeremonie absagen und im Tal bei den Siedlern bleiben. [Menschen zuerst; Ruf: Zeremonie −1] → 207
 **[3]** Cross konfrontieren, mit Denis' Buch und Orlovs Aussage. [Wahrheit: Kestrel; Schuld: Cross] → 208
-**[4]** Tanabe entscheiden lassen und neben ihr stehen, egal wie. [Bündnis: Tanabe] → 209
+**[4]** Shimada entscheiden lassen und neben ihr stehen, egal wie. [Bündnis: Shimada] → 209
 **[5]** Zweite Sicht: Daichi Mori gießt sein Beet bei Nacht und ruft seine Kinder an. [Zweite Sicht: Daichi] → 210
 
 ## 206
 
-Tanabe ging auf die Plattform und sprach als erstes Wort einen Namen.
+Shimada ging auf die Plattform und sprach als erstes Wort einen Namen.
 
 „Shohei Iwata.“
 
@@ -795,31 +795,31 @@ Die Delegation sah auf. Die Kameras liefen. Claire schrieb. Mei-Lin stand still.
 
 Mara stand neben ihr, nicht neben Cross. Die O-12-Aufnahme ging um Shinju, was für einen Anfang reichte: die Shindenbutai-Kommandantin und die PanO-Leutnantin, staubig, nebeneinander, mit einem Namen als erstem Wort.
 
-Tanabe sprach weiter über Wasser, über Siedler, über Emre, das im Krankenhaus lag und leben würde, über Daichi Mori und sein Beet, über Hana Fujiwara, die sich in Stücke schnitt, damit jedes reichte. Sie sprach nicht über Ehre als Bühne. Sie sprach über Pflicht als Gießen.
+Shimada sprach weiter über Wasser, über Siedler, über Emre, das im Krankenhaus lag und leben würde, über Daichi Mori und sein Beet, über Hana Fujiwara, die sich in Stücke schnitt, damit jedes reichte. Sie sprach nicht über Ehre als Bühne. Sie sprach über Pflicht als Gießen.
 
 Die Delegation applaudierte nicht. Diplomaten applaudieren selten. Aber Claire schrieb alles auf, und der O-12-Vorsitzende sagte am Ende: „Das Protokoll wird die Namen enthalten.“
 
-Es war keine Anerkennung. Claire schloss ihr Protokoll und nickte Tanabe zu.
+Es war keine Anerkennung. Claire schloss ihr Protokoll und nickte Shimada zu.
 
 **[Weiter → 211]**
 
 ## 207
 
-„Nein“, sagte Tanabe. „Keine Zeremonie heute.“
+„Nein“, sagte Shimada. „Keine Zeremonie heute.“
 
 Cross' Stimme im Funk wurde scharf wie ein Messer, das man zu oft geschliffen hatte. „Kommandantin, Sie werfen Ihre Anerkennung weg.“
 
 „Ich werfe eine Bühne weg. Die Anerkennung, wenn sie kommt, kommt für das, was wir tun, nicht für das, was wir zeigen. Heute haben wir Wasser geliefert und einen Mann verloren. Heute bleiben wir im Tal.“
 
-Sie blieben. Die Soldaten aßen mit den Siedlern, was da war: Brot, Datteln, Noahs zu scharfes Essen, das er aus dem Nichts kochte, wie Scarecrows aus dem Stein kamen. „Immer zu scharf, immer Absicht“, sagte er, und Akiko nahm Sora auf den Schoß, und Marta Brenner lachte zum ersten Mal an diesem Tag und weinte gleich darauf, weil Lachen und Weinen Nachbarn waren.
+Sie blieben. Die Soldaten aßen mit den Siedlern, was da war: Brot, Datteln, Noahs zu scharfes Essen, das er aus dem Nichts kochte, wie Scarecrows aus dem Stein kamen. „Immer zu scharf, immer Absicht“, sagte er, und Akiko nahm Sora auf den Schoß, und Greta Brenner lachte zum ersten Mal an diesem Tag und weinte gleich darauf, weil Lachen und Weinen Nachbarn waren.
 
 Lina saß neben Rin und schrieb June eine Nachricht, echt, nicht offiziell: *Ich lebe. Ein Mann namens Shohei ist tot. Ich habe eine Freundin namens Rin, die Karten auswendig kann und Angst in Kreise malt. Komm nicht hierher. Warte auf mich. Ich komme zurück.*
 
 Rin schrieb ihrer Freundin aus der Ausbildung: *Ich habe deinen Platz genommen und es tut mir leid und ich würde es wieder tun und beides ist wahr. Heute ist ein Mann gestorben, der Wasser brachte. Ich wollte Heldin werden. Jetzt will ich nach Hause kommen und dir das erzählen.*
 
-Mara sah Tanabe an, die mit Yusuf sprach, ernsthaft, über Bewässerung. „Das ist Ihre Zeremonie.“
+Mara sah Shimada an, die mit Yusuf sprach, ernsthaft, über Bewässerung. „Das ist Ihre Zeremonie.“
 
-„Das ist mein Staat“, sagte Tanabe. „Wenn er einer wird.“
+„Das ist mein Staat“, sagte Shimada. „Wenn er einer wird.“
 
 **[Weiter → 211]**
 
@@ -829,7 +829,7 @@ Bevor Mara zu Cross ging, hielt Denis sie am Rand der Plattform an. „Warte. Da
 
 Noah meldete sich im selben Moment über Funk aus dem Tal und spielte eine Tonaufnahme ab. Mara hörte Viktor Orlov selbst, Wort für Wort: „Eine Stimme mit kolonialem Akzent habe gesagt: *Kestrel braucht einen Zwischenfall, den es lösen kann.* Vane habe gelacht und gesagt, er verkaufe nur die Tür, durch die alle gehen.“
 
-Dann vibrierte Denis' Deck erneut. Eine Kopie von Reikos Meldung an Tanabe war eingetroffen, und Mara las ihr Geständnis hier, vor der Konfrontation: Köder, Tracker und falsche Route stammten von Reiko, ohne Tanabes Wissen; sie übernahm die Verantwortung und hatte den Konvoi danach gedeckt. Mara gab Denis das Deck zurück. Jetzt kannte sie Code, Aussage und Geständnis aus den Quellen selbst.
+Dann vibrierte Denis' Deck erneut. Eine Kopie von Reikos Meldung an Shimada war eingetroffen, und Mara las ihr Geständnis hier, vor der Konfrontation: Köder, Tracker und falsche Route stammten von Reiko, ohne Shimadas Wissen; sie übernahm die Verantwortung und hatte den Konvoi danach gedeckt. Mara gab Denis das Deck zurück. Jetzt kannte sie Code, Aussage und Geständnis aus den Quellen selbst.
 
 Sie ging zu Cross, als die Rettungseinheit ihre sauberen Wagen in Reihen stellte für Aufnahmen, die niemand mehr brauchte. Denis ging mit ihr, sein Papierbuch in der Hand.
 
@@ -837,7 +837,7 @@ Sie ging zu Cross, als die Rettungseinheit ihre sauberen Wagen in Reihen stellte
 
 Cross sah sie an, fünfzig Jahre alt, Kolonialoffizierin, eine Frau, die Krisen ohne Schlagzeilen beendete und Menschen als Werkzeug benutzte und es Vertrauen nannte. „Sie beschuldigen mich, Voss.“
 
-„Ich frage Sie, ob Sie es waren oder Ihr Stab oder Vanes Erfindung. Ich frage, weil Shohei Iwata tot ist, weil Akiko und Sora im Tal auf einen Bericht warten, der stimmt, und weil ich neben Tanabe stehe, nicht neben Ihnen.“
+„Ich frage Sie, ob Sie es waren oder Ihr Stab oder Vanes Erfindung. Ich frage, weil Shohei Iwata tot ist, weil Akiko und Sora im Tal auf einen Bericht warten, der stimmt, und weil ich neben Shimada stehe, nicht neben Ihnen.“
 
 Eine lange Pause. Der Wind bewegte die Flaggen. „Es war nicht mein Befehl“, sagte Cross schließlich. „Es war ein Offizier in meinem Stab, der dachte, er helfe. Er wird versetzt. Nicht bestraft, versetzt. Das ist, was Armeen tun, wenn sie sich selbst schützen.“
 
@@ -855,19 +855,19 @@ Cross nickte, einmal, und befahl ihrem Adjutanten, den Namen des Stabsoffiziers 
 
 „Ihre Entscheidung, Kommandantin“, sagte Mara. „Ich stehe neben Ihnen. Egal, ob auf der Bühne oder im Tal.“
 
-Tanabe sah sie an, wie sie am Morgen die Karte angesehen hatte, als hielte sie Shinju fest, damit es nicht wegwehte. „Sie wissen, was das kostet? Cross wird es in Ihre Akte schreiben. Reiko wird es in ihre schreiben. Mei-Lin wird es in ihre Rechnung aufnehmen.“
+Shimada sah sie an, wie sie am Morgen die Karte angesehen hatte, als hielte sie Shinju fest, damit es nicht wegwehte. „Sie wissen, was das kostet? Cross wird es in Ihre Akte schreiben. Reiko wird es in ihre schreiben. Mei-Lin wird es in ihre Rechnung aufnehmen.“
 
 „Meine Akte kennt Namen. Lassen Sie sie einen mehr kennen.“
 
-Tanabe atmete aus. „Dann halten wir die Zeremonie kurz und offen und gehen danach ins Tal. Beides. Nicht alles retten, aber beides versuchen und den Preis selbst zahlen, statt ihn Siedlern zu schicken. Das habe ich von einer Leutnantin gelernt, die Container öffnet und Staaten.“
+Shimada atmete aus. „Dann halten wir die Zeremonie kurz und offen und gehen danach ins Tal. Beides. Nicht alles retten, aber beides versuchen und den Preis selbst zahlen, statt ihn Siedlern zu schicken. Das habe ich von einer Leutnantin gelernt, die Container öffnet und Staaten.“
 
-Sie gingen gemeinsam auf die Plattform, sprachen Shoheis Namen, lieferten keine Erklärung, die schon geschrieben war, und gingen danach ins Tal, wo Marta Brenner und Akiko ihnen Wasser gaben und Sora die Becher reichte, als wären sie Gäste und nicht Soldaten. Kenjiro Sato servierte Tee im Tal, genau, für Gäste, die er sich aussuchte: Marta, Yusuf, Daichi, Mara. Es war die beste Teezeremonie des Tages, weil niemand sie filmte.
+Sie gingen gemeinsam auf die Plattform, sprachen Shoheis Namen, lieferten keine Erklärung, die schon geschrieben war, und gingen danach ins Tal, wo Greta Brenner und Akiko ihnen Wasser gaben und Sora die Becher reichte, als wären sie Gäste und nicht Soldaten. Kenjiro Sato servierte Tee im Tal, genau, für Gäste, die er sich aussuchte: Greta, Yusuf, Daichi, Mara. Es war die beste Teezeremonie des Tages, weil niemand sie filmte.
 
-„Ein Bündnis“, sagte Tanabe leise zu Mara, als die Sterne über Shinju aufgingen, fremd und klar.
+„Ein Bündnis“, sagte Shimada leise zu Mara, als die Sterne über Shinju aufgingen, fremd und klar.
 
 „Eine Abmachung unter Leuten, die ihre Befehle kennen“, sagte Mara. „In meiner Sprache ist das mehr.“
 
-Tanabe lächelte, müde und echt. „Dann lernen wir einander die Sprachen.“
+Shimada lächelte, müde und echt. „Dann lernen wir einander die Sprachen.“
 
 **[Weiter → 211]**
 
@@ -893,9 +893,9 @@ Daichi goss weiter, bis der Eimer leer war. Dann füllte er ihn für Shoheis Fel
 
 In der Nacht nach der Sandtrap lag das Lager wach, obwohl alle schlafen sollten. Der Wind hatte sich gelegt. Die Flagge hing still. Irgendwo kochte Noah etwas zu Scharfes für Leute, die nicht schlafen konnten. Irgendwo schrieb Denis in sein Papierbuch. Irgendwo saßen Lina und Rin auf einem Wasserwagen und sahen Sterne, die auf Shinju anders standen als zu Hause, und sprachen nicht über den Tod, sondern über June und über Idolmusik und über Briefe, die man schrieb, auch wenn keine Antwort kam.
 
-Mara saß mit Tanabe vor dem Hauptquartier. Zwischen ihnen stand Tee, den Kenjiro gebracht hatte, genau, schweigend, als wäre Schweigen auch eine Form von Meldung.
+Mara saß mit Shimada vor dem Hauptquartier. Zwischen ihnen stand Tee, den Kenjiro gebracht hatte, genau, schweigend, als wäre Schweigen auch eine Form von Meldung.
 
-„Morgen kommt die Namensliste“, sagte Tanabe. „Die Anerkennung, wenn sie kommt, kommt mit einer Liste: Wer darauf steht, ist Bürger, Zeuge, Staat. Wer nicht darauf steht, ist —“ Sie brach ab.
+„Morgen kommt die Namensliste“, sagte Shimada. „Die Anerkennung, wenn sie kommt, kommt mit einer Liste: Wer darauf steht, ist Bürger, Zeuge, Staat. Wer nicht darauf steht, ist —“ Sie brach ab.
 
 „Ein Name, den man aussprechen muss, damit er nicht verloren geht“, sagte Mara.
 
@@ -903,13 +903,13 @@ Mara saß mit Tanabe vor dem Hauptquartier. Zwischen ihnen stand Tee, den Kenjir
 
 „Das ist nicht alles“, sagte Mara. „Aber es ist nicht nichts.“
 
-Tanabe sah auf die Flagge. „Papierflagge. So nennen Ihre Leute sie, oder?“
+Shimada sah auf die Flagge. „Papierflagge. So nennen Ihre Leute sie, oder?“
 
 „Papier kann man zerreißen“, sagte Mara. „Man kann auch festhalten, wer hier gelebt hat. Das ist der Unterschied.“
 
 In der Ferne meldete sich Claire: Die Delegation hatte das Protokoll gelesen. Morgen würde sie entscheiden, wessen Namen auf der Liste standen. Und wessen nicht.
 
-**[1]** Mit Tanabe die Gedenkliste durchgehen, Name für Name, vor morgen. [Gedenkliste; Bündnis] → 212
+**[1]** Mit Shimada die Gedenkliste durchgehen, Name für Name, vor morgen. [Gedenkliste; Bündnis] → 212
 **[2]** Denis helfen, seine Wahrheit an Aisha zu schreiben, bevor sie es von anderen hört. [Beziehung: Denis/Aisha] → 213
 **[3]** Lina und Rin ermutigen, ihre Briefe wirklich abzuschicken. [Beziehung: Lina/Rin] → 214
 **[4]** Noah danken und ihn fragen, wen er nicht zurückgebracht hat. [Beziehung: Noah; Erinnerung] → 215
@@ -917,21 +917,21 @@ In der Ferne meldete sich Claire: Die Delegation hatte das Protokoll gelesen. Mo
 
 ## 212
 
-Sie gingen die Gedenkliste durch, Name für Name, wie Tanabe Kalligrafie schrieb: langsam, offen, fehlerhafte Zeichen wurden nicht verbrannt, sondern korrigiert.
+Sie gingen die Gedenkliste durch, Name für Name, wie Shimada Kalligrafie schrieb: langsam, offen, fehlerhafte Zeichen wurden nicht verbrannt, sondern korrigiert.
 
-Shohei Iwata, zweiundfünfzig, Bauer, Reservist, Nachbar. Aiko Serizawa, Raiden, die lief, als Yuna nicht lief. Noahs Partner, dessen Name Noah noch nicht gesagt hatte und den Mara nicht erfragen würde, bis er ihn geben wollte. Tomas' linke Hand, die nicht tot war, aber verloren, was auch eine Art Name war. Die Toten von Porto Azul, deren Namen Mara aussprach, wenn sie Tee trank und an ihren Vater dachte, der gesagt hatte: Angst ist Wetter, du gehst trotzdem ins Wasser.
+Shohei Iwata, zweiundfünfzig, Bauer, Reservist, Nachbar. Sayuri Serizawa, Raiden, die lief, als Yuna nicht lief. Noahs Partner, dessen Name Noah noch nicht gesagt hatte und den Mara nicht erfragen würde, bis er ihn geben wollte. Tomas' linke Hand, die nicht tot war, aber verloren, was auch eine Art Name war. Die Toten von Porto Azul, deren Namen Mara aussprach, wenn sie Tee trank und an ihren Vater dachte, der gesagt hatte: Angst ist Wetter, du gehst trotzdem ins Wasser.
 
-„Sie führen eine Liste der Toten“, sagte Tanabe. „Ich führte eine Liste, auf der ein Name fehlte. Im Uprising, dem Aufstand der JSA gegen Yu Jing, unterschrieb ich sie, weil ein Vorgesetzter sagte, der Name gehöre nicht darauf. Er gehörte darauf. Ich weiß es seit zwanzig Jahren und habe es nie ausgesprochen.“
+„Sie führen eine Liste der Toten“, sagte Shimada. „Ich führte eine Liste, auf der ein Name fehlte. Im Uprising, dem Aufstand der JSA gegen Yu Jing, unterschrieb ich sie, weil ein Vorgesetzter sagte, der Name gehöre nicht darauf. Er gehörte darauf. Ich weiß es seit zwanzig Jahren und habe es nie ausgesprochen.“
 
 „Sprechen Sie ihn jetzt aus“, sagte Mara leise.
 
-Tanabe tat es. Ein Name, japanisch, klar, in der Nacht über Shinju. Mara wiederholte ihn, damit er zwei Zeugen hatte.
+Shimada tat es. Ein Name, japanisch, klar, in der Nacht über Shinju. Mara wiederholte ihn, damit er zwei Zeugen hatte.
 
-„Jetzt steht er auf einer Liste“, sagte Tanabe. „Auf Ihrer.“
+„Jetzt steht er auf einer Liste“, sagte Shimada. „Auf Ihrer.“
 
 „Auf unserer“, sagte Mara. „Das ist der Unterschied zwischen Papier und Staat.“
 
-Sie schrieben weiter, bis der Tee kalt war. Tanabe faltete die Liste und steckte sie in ihre Brusttasche.
+Sie schrieben weiter, bis der Tee kalt war. Shimada faltete die Liste und steckte sie in ihre Brusttasche.
 
 **[Weiter → 217]**
 
@@ -985,7 +985,7 @@ Noah brachte Mara eine Schüssel von dem zu scharfen Essen, das er für Leute ko
 
 „Du hast gesagt, du bringst alle zurück“, sagte sie. „Heute hast du alle zurückgebracht, außer Shohei. Und Viktor Orlov lebendig. Das ist mehr, als die Pläne vorgesehen hatten.“
 
-Noah setzte sich neben sie, den Schnitt am Arm verbunden, Staub noch in den Augenbrauen. „Mein Partner hieß Micah Grant. Er stand zu lange, damit ich wegkam. Ich sage den Namen selten. Scarecrows sollen keine Namen kennen, heißt es. Ich kenne seinen. Ich kenne jetzt auch Shohei Iwata. Und Aiko Serizawa, von Yuna. Und Emre, der lebt. Das ist meine Liste. Sie wird länger, je besser ich werde. Das ist der Preis dafür, alle zurückzubringen: Man merkt sich die, die es nicht geschafft haben.“
+Noah setzte sich neben sie, den Schnitt am Arm verbunden, Staub noch in den Augenbrauen. „Mein Partner hieß Micah Grant. Er stand zu lange, damit ich wegkam. Ich sage den Namen selten. Scarecrows sollen keine Namen kennen, heißt es. Ich kenne seinen. Ich kenne jetzt auch Shohei Iwata. Und Sayuri Serizawa, von Yuna. Und Emre, der lebt. Das ist meine Liste. Sie wird länger, je besser ich werde. Das ist der Preis dafür, alle zurückzubringen: Man merkt sich die, die es nicht geschafft haben.“
 
 „Micah Grant“, sagte Mara. „Ich schreibe ihn auf unsere Liste, wenn du erlaubst.“
 
@@ -999,7 +999,7 @@ Sie aßen schweigend weiter, zu scharf, immer Absicht. Mara schrieb Micah Grant 
 
 Reiko Amamiya schrieb ihre Akte bei Opernmusik, allein, Partitur mit Bleistift daneben, wie immer. Nur schrieb sie diesmal die Wahrheit, und das war neu und kostete sie mehr als jede Lüge.
 
-Sie schrieb über den Köder, den Tracker, die falsche Route. Sie schrieb über den echten Spion, den sie gefunden hatte, und den zweiten, den sie erfunden hatte, mit Namen, damit der erfundene Name endlich als Erfindung in einer Akte stand und nicht als Schuld auf einem Menschen. Sie schrieb über Shohei Iwata, zweiundfünfzig, Bauer, Reservist, gestorben, weil drei Pläne eine Falle bauten und sie eine Tür darin war. Sie schrieb über Mara Voss, die Namen aussprach, und über Tanabe, die neben ihr stand, und über ein Bündnis unter Feuer, das die Kempeitai als Risiko führen würde und das Reiko als Tatsache führte.
+Sie schrieb über den Köder, den Tracker, die falsche Route. Sie schrieb über den echten Spion, den sie gefunden hatte, und den zweiten, den sie erfunden hatte, mit Namen, damit der erfundene Name endlich als Erfindung in einer Akte stand und nicht als Schuld auf einem Menschen. Sie schrieb über Shohei Iwata, zweiundfünfzig, Bauer, Reservist, gestorben, weil drei Pläne eine Falle bauten und sie eine Tür darin war. Sie schrieb über Mara Voss, die Namen aussprach, und über Shimada, die neben ihr stand, und über ein Bündnis unter Feuer, das die Kempeitai als Risiko führen würde und das Reiko als Tatsache führte.
 
 Dann schrieb sie einen zweiten Bericht, den sie nicht abschickte: an ihre Kollegin mit Skrupeln, die versetzt worden war. *Du hattest recht. Ich habe es zu spät gelernt. Ein Mann ist tot. Ich spreche seinen Namen aus, wenn ich schreibe, wie andere beten.*
 
@@ -1011,7 +1011,7 @@ Draußen lag das Lager wach. Drinnen endete die Arie. Reiko speicherte den Beric
 
 ## 217
 
-Am Morgen kam Claire mit dem Protokoll und der Delegation mit einer Entscheidung, die noch keine war. Die Namensliste lag auf dem Tisch im Hauptquartier, weißes Papier, schwarze Schrift, Reihen von Namen, die Bürger, Zeugen, Staat bedeuten sollten. Tanabe stand davor, Mara neben ihr, Cross gegenüber, Mei-Lin an der Tür, Reiko im Schatten, Kenjiro an der Wand, Daichi mit Erde an den Händen vom Beet, Hana müde vom Krankenhaus, wo Emre lebte und schlief, Yuna mit Jun Takeda, Lina und Rin Seite an Seite, Denis mit seinem Papierbuch, Noah unsichtbar in der Ecke, wie Scarecrows waren, bis man sie brauchte.
+Am Morgen kam Claire mit dem Protokoll und der Delegation mit einer Entscheidung, die noch keine war. Die Namensliste lag auf dem Tisch im Hauptquartier, weißes Papier, schwarze Schrift, Reihen von Namen, die Bürger, Zeugen, Staat bedeuten sollten. Shimada stand davor, Mara neben ihr, Cross gegenüber, Mei-Lin an der Tür, Reiko im Schatten, Kenjiro an der Wand, Daichi mit Erde an den Händen vom Beet, Hana müde vom Krankenhaus, wo Emre lebte und schlief, Yuna mit Jun Takeda, Lina und Rin Seite an Seite, Denis mit seinem Papierbuch, Noah unsichtbar in der Ecke, wie Scarecrows waren, bis man sie brauchte.
 
 „Die Delegation wird die Liste prüfen“, sagte Claire. „Heute. Hier. Mit Zeugen. Wer darauf steht und wer nicht, entscheidet, was Anerkennung bedeutet.“
 
@@ -1019,14 +1019,14 @@ Am Morgen kam Claire mit dem Protokoll und der Delegation mit einer Entscheidung
 
 Stille. Die Liste lag da.
 
-Tanabe sah Mara an. Cross sah Mara an. Mei-Lin rechnete. Reiko schrieb schon, im Kopf, ihre nächste Akte.
+Shimada sah Mara an. Cross sah Mara an. Mei-Lin rechnete. Reiko schrieb schon, im Kopf, ihre nächste Akte.
 
 Mara dachte an Porto Azul, an einen warmen Container, an Namen, die zu Losen wurden, an Tomas' Satz: Irgendwer zahlt immer. Sie dachte an Shohei, der zwischen Wagen und Menschen stand, an Daichis Beet, an Noah, der nicht alle zurückbrachte und es trotzdem versuchte, an Denis' Wahrheit und Linas Brief und Rins Kreis auf der Karte.
 
 „Dann prüfen wir die Liste“, sagte sie. „Name für Name. Laut. Damit jeder hört, wer fehlt.“
 
 **[1]** Die Liste laut vorlesen, mit Shohei Iwata als erstem fehlenden Namen. [Gedenkliste; Ruf: Wahrheit] → 218
-**[2]** Tanabe die Liste prüfen lassen und nur Zeugin sein. [Bündnis: Tanabe; Zurückhaltung] → 219
+**[2]** Shimada die Liste prüfen lassen und nur Zeugin sein. [Bündnis: Shimada; Zurückhaltung] → 219
 **[3]** Cross und Mei-Lin zwingen, ihre Einwände mit Namen zu nennen. [Wahrheit: Pläne; Alarmstufe +1] → 220
 **[4]** Die Siedler ins Hauptquartier holen, damit sie ihre Namen selbst sagen. [Menschen zuerst; Ruf: Siedler] → 221
 **[5]** Zweite Sicht: Hana Fujiwara kommt vom Krankenhaus und bringt Emres ersten Satz mit. [Zweite Sicht: Tokusetsu] → 222
@@ -1037,13 +1037,13 @@ Mara las die Liste laut vor. Name für Name, klar, langsam, wie man Wasser verte
 
 Als sie zu den fehlenden Namen kam, las sie zuerst: „Shohei Iwata, zweiundfünfzig, Bauer auf Shinju, Jizamurai-Reservist, gestorben im Amami-Tal, als er Siedler beschützte. Er steht nicht auf der Liste, weil er tot ist. Er gehört darauf, weil er gelebt hat, wie ein Bürger lebt, bevor es Papier dafür gibt.“
 
-Daichi senkte den Kopf. Marta Brenner, die Claire hereingelassen hatte, sagte laut: „Shohei Iwata.“ Yusuf sagte es. Die Kinder sagten es.
+Daichi senkte den Kopf. Greta Brenner, die Claire hereingelassen hatte, sagte laut: „Shohei Iwata.“ Yusuf sagte es. Die Kinder sagten es.
 
-Mara las weiter: die Siedler, die Wasser bekommen hatten, die Soldaten beider Seiten, die gegraben, getragen, gedeckt hatten, Emre, der lebte, Aiko Serizawa, die nicht mehr lebte und trotzdem genannt wurde. Als Mara bei den fehlenden Scarecrows stockte, sagte Noah aus seiner Ecke laut: „Micah Grant. Mein Partner. Er stand zu lange, damit ich wegkam.“ Mara schrieb ihn dazu und las weiter. Sie las, bis die Liste kein Papier mehr war, sondern ein Raum voller Menschen, die einander hörten.
+Mara las weiter: die Siedler, die Wasser bekommen hatten, die Soldaten beider Seiten, die gegraben, getragen, gedeckt hatten, Emre, der lebte, Sayuri Serizawa, die nicht mehr lebte und trotzdem genannt wurde. Als Mara bei den fehlenden Scarecrows stockte, sagte Noah aus seiner Ecke laut: „Micah Grant. Mein Partner. Er stand zu lange, damit ich wegkam.“ Mara schrieb ihn dazu und las weiter. Sie las, bis die Liste kein Papier mehr war, sondern ein Raum voller Menschen, die einander hörten.
 
 Claire schrieb. Die Delegation hörte zu, ohne zu applaudieren, wie Diplomaten zuhören, wenn sie merken, dass ein Protokoll größer wird als ihre Erklärungen.
 
-Tanabe sagte am Ende: „Das ist unsere Liste. Prüfen Sie sie. Aber prüfen Sie sie mit Namen, nicht mit Erklärungen, die schon geschrieben waren.“
+Shimada sagte am Ende: „Das ist unsere Liste. Prüfen Sie sie. Aber prüfen Sie sie mit Namen, nicht mit Erklärungen, die schon geschrieben waren.“
 
 Mei-Lin an der Tür lächelte nicht. Cross schwieg. Reiko schrieb. Daichi wiederholte Shoheis Namen noch einmal, leise, für Akiko und Sora.
 
@@ -1051,15 +1051,15 @@ Mei-Lin an der Tür lächelte nicht. Cross schwieg. Reiko schrieb. Daichi wieder
 
 ## 219
 
-Mara trat zurück und ließ Tanabe prüfen. Das war auch ein Bündnis: nicht immer sprechen, sondern Zeugin sein, wenn die andere sprach, und stehen bleiben, wenn es schwer wurde.
+Mara trat zurück und ließ Shimada prüfen. Das war auch ein Bündnis: nicht immer sprechen, sondern Zeugin sein, wenn die andere sprach, und stehen bleiben, wenn es schwer wurde.
 
-Tanabe ging die Liste durch, Name für Name, mit der Ruhe einer Frau, die Kalligrafie schrieb und fehlerhafte Zeichen nicht mehr verbrannte, sondern korrigierte. Sie strich keinen Namen. Sie fügte hinzu: Shohei Iwata, mit einem Vermerk: *gestorben für Siedler, Bürger vor dem Papier.* Sie fügte die Siedler hinzu, die nicht auf der Liste standen, weil sie keine Bürger des Greater Independent Japan waren, aber Menschen auf Shinju, was Tanabe laut sagte, vor der Delegation, vor Cross, vor Mei-Lin.
+Shimada ging die Liste durch, Name für Name, mit der Ruhe einer Frau, die Kalligrafie schrieb und fehlerhafte Zeichen nicht mehr verbrannte, sondern korrigierte. Sie strich keinen Namen. Sie fügte hinzu: Shohei Iwata, mit einem Vermerk: *gestorben für Siedler, Bürger vor dem Papier.* Sie fügte die Siedler hinzu, die nicht auf der Liste standen, weil sie keine Bürger des Greater Independent Japan waren, aber Menschen auf Shinju, was Shimada laut sagte, vor der Delegation, vor Cross, vor Mei-Lin.
 
 „Ein Staat, der nur seine eigenen Leute zählt, zählt zu wenig“, sagte sie. „Wir zählen die Namen derer, die hier leben und sterben und Wasser brauchen. Wenn das Ihre Anerkennung kostet, dann war sie Papier. Wenn es sie echt macht, dann haben wir heute angefangen.“
 
 Mara stand daneben und sagte nichts und war Zeugin, und das war genug. Denis schrieb. Lina und Rin hielten einander die Hände, ohne es zu merken. Daichi hatte Erde an den Händen und Tränen, die er nicht wegwischte, weil Erde und Tränen zusammen zu etwas wurden, das wuchs.
 
-Claire protokollierte. Tanabe reichte ihr die ergänzte Liste und blieb stehen, bis Claire sie angenommen hatte.
+Claire protokollierte. Shimada reichte ihr die ergänzte Liste und blieb stehen, bis Claire sie angenommen hatte.
 
 **[Weiter → 223]**
 
@@ -1075,9 +1075,9 @@ Mei-Lin trat vor, elegant, unbewegt, und zum ersten Mal ohne Lächeln, das eine 
 
 Stille im Raum. Reiko schrieb, schnell, wie eine Frau, die Opernpartituren annotierte und endlich die richtige Stelle gefunden hatte.
 
-„Und ich“, sagte Reiko aus dem Schatten, „habe einen Köder in den Konvoi gelegt, ohne Tanabes Wissen. Mein Name ist Reiko Amamiya. Shohei Iwata ist tot, und ich war eine Tür in der Falle. Schreiben Sie das, Adeyemi. Mit meinem Namen.“
+„Und ich“, sagte Reiko aus dem Schatten, „habe einen Köder in den Konvoi gelegt, ohne Shimadas Wissen. Mein Name ist Reiko Amamiya. Shohei Iwata ist tot, und ich war eine Tür in der Falle. Schreiben Sie das, Adeyemi. Mit meinem Namen.“
 
-Denis schrieb. Claire schrieb. Tanabe sah Mara an, und in ihrem Blick lag etwas wie Respekt und etwas wie Trauer, weil Wahrheit immer einen Preis hatte und der Preis heute Shohei hieß und morgen vielleicht sie selbst.
+Denis schrieb. Claire schrieb. Shimada sah Mara an, und in ihrem Blick lag etwas wie Respekt und etwas wie Trauer, weil Wahrheit immer einen Preis hatte und der Preis heute Shohei hieß und morgen vielleicht sie selbst.
 
 Denis klappte sein Buch zu. Claire nahm die Liste vom Tisch und legte sie in ihre Mappe.
 
@@ -1085,17 +1085,17 @@ Denis klappte sein Buch zu. Claire nahm die Liste vom Tisch und legte sie in ihr
 
 ## 221
 
-Sie holten die Siedler ins Hauptquartier. Marta Brenner kam mit Yusuf und den Enkeln, andere Familien aus dem Amami-Tal, staubig, würdevoll, mit Wasserflaschen in den Händen, als wären sie Beweise. Kenjiro Sato servierte Tee, genau, für Gäste, die er sich aussuchte, und heute wählte er alle.
+Sie holten die Siedler ins Hauptquartier. Greta Brenner kam mit Yusuf und den Enkeln, andere Familien aus dem Amami-Tal, staubig, würdevoll, mit Wasserflaschen in den Händen, als wären sie Beweise. Kenjiro Sato servierte Tee, genau, für Gäste, die er sich aussuchte, und heute wählte er alle.
 
-„Sagen Sie Ihre Namen“, sagte Tanabe. „Selbst. Damit keine Liste Sie vergisst, weil ein Schreiber Sie nicht kannte.“
+„Sagen Sie Ihre Namen“, sagte Shimada. „Selbst. Damit keine Liste Sie vergisst, weil ein Schreiber Sie nicht kannte.“
 
-Sie sagten sie. Name für Name, Familie für Familie, mit Orten, Feldern, Brunnen, Kindern, Toten. Marta sagte Shohei Iwatas Namen dazu, als wäre er Familie, was er geworden war, indem er zwischen Wagen und Menschen stand. Yusuf sagte Emres Namen, der im Krankenhaus lebte. Daichi sagte die Namen seiner Kinder, die per Video ein Beet gossen, und die Delegation hörte zu, wie Diplomaten zuhören, wenn ein Staat sich nicht als Flagge vorstellt, sondern als Nachbarschaft.
+Sie sagten sie. Name für Name, Familie für Familie, mit Orten, Feldern, Brunnen, Kindern, Toten. Greta sagte Shohei Iwatas Namen dazu, als wäre er Familie, was er geworden war, indem er zwischen Wagen und Menschen stand. Yusuf sagte Emres Namen, der im Krankenhaus lebte. Daichi sagte die Namen seiner Kinder, die per Video ein Beet gossen, und die Delegation hörte zu, wie Diplomaten zuhören, wenn ein Staat sich nicht als Flagge vorstellt, sondern als Nachbarschaft.
 
 Cross stand am Rand und schwieg. Mei-Lin stand an der Tür und rechnete neu, aber langsamer, wie jemand, der merkt, dass die Rechnung Menschen enthält und nicht nur Pläne.
 
 Mara schrieb mit, in Denis' Buch, weil Papier, das Namen trug, geteilt werden musste, damit es nicht verloren ging, wenn eine Akte es löschte.
 
-„Das ist die Liste“, sagte Tanabe am Ende. „Prüfen Sie sie. Sie hat Gesichter.“
+„Das ist die Liste“, sagte Shimada am Ende. „Prüfen Sie sie. Sie hat Gesichter.“
 
 Claire nickte. „Das Protokoll wird die Namen enthalten. Alle.“
 
@@ -1107,27 +1107,27 @@ Hana Fujiwara, Ärztin der Tokusetsu Butai, der medizinischen Spezialeinheit der
 
 „Emre ist aufgewacht“, sagte sie. „Sein erster Satz war: *Hat das Wasser gewonnen?* Seine Mutter hat ihm erzählt, dass Mara Voss angehalten hat und Daichi Mori gegraben hat und Shohei Iwata gestanden hat, wo er stehen musste. Er hat gefragt, ob Shohei auch Wasser bekommen hat. Ich habe gesagt: Shohei hat Wasser gebracht. Das ist die Wahrheit, die ein Neunjähriger tragen kann. Den Rest erzählen wir ihm, wenn er alt genug ist.“
 
-Stille im Hauptquartier. Daichi senkte den Kopf. Marta Brenner, die mit den Siedlern gekommen war, weinte, leise, würdevoll. Lina und Rin hielten einander fest. Noah in seiner Ecke sagte, so leise, dass nur Mara es hörte: „Einer mehr, der antwortet. Emre. Ich zähle ihn zweimal, vor Freude.“
+Stille im Hauptquartier. Daichi senkte den Kopf. Greta Brenner, die mit den Siedlern gekommen war, weinte, leise, würdevoll. Lina und Rin hielten einander fest. Noah in seiner Ecke sagte, so leise, dass nur Mara es hörte: „Einer mehr, der antwortet. Emre. Ich zähle ihn zweimal, vor Freude.“
 
 Hana sah auf die Namensliste. „Schreiben Sie Emre darauf. Nicht als Bürger. Als Zeugen, dass Wasser wichtiger war als eine Zeremonie und dass ein Kind lebt, weil Soldaten angehalten haben, statt pünktlich zu sein. Und schreiben Sie Shohei Iwata darauf, weil er tot ist und trotzdem dazugehört. Triage ist die Kunst, zu sagen, wen man zuerst enttäuscht. Heute enttäuschen wir die Liste, damit die Menschen stimmen.“
 
-Tanabe nahm den Stift und schrieb beide Namen hinzu, in Kalligrafie, die nicht fehlerhaft war. Hana setzte sich endlich und nahm das Wasser, das Lina ihr reichte.
+Shimada nahm den Stift und schrieb beide Namen hinzu, in Kalligrafie, die nicht fehlerhaft war. Hana setzte sich endlich und nahm das Wasser, das Lina ihr reichte.
 
 **[Weiter → 223]**
 
 ## 223
 
-Am Abend des Tages, an dem die Sandtrap zugeschnappt war und nicht alles gerettet werden konnte, saßen sie im Tal, nicht auf der Plattform. Die Delegation war abgereist, mit einem Protokoll voller Namen. Cross war abgereist, mit einer Akte, die sie nicht bestellt hatte. Mei-Lin war abgereist, mit einer Rechnung, die neu gerechnet werden musste. Reiko war geblieben — im Dienst, unter Tanabes Aufsicht, verpflichtet, ihren Köder und jeden Befehl dazu schriftlich offenzulegen; keine Vergebung, sondern eine Aufgabe, die andere prüfen konnten. Silas Vane war verschwunden, aber Denis hatte seine Zahlungsdaten gesichert und an Claire übergeben.
+Am Abend des Tages, an dem die Sandtrap zugeschnappt war und nicht alles gerettet werden konnte, saßen sie im Tal, nicht auf der Plattform. Die Delegation war abgereist, mit einem Protokoll voller Namen. Cross war abgereist, mit einer Akte, die sie nicht bestellt hatte. Mei-Lin war abgereist, mit einer Rechnung, die neu gerechnet werden musste. Reiko war geblieben — im Dienst, unter Shimadas Aufsicht, verpflichtet, ihren Köder und jeden Befehl dazu schriftlich offenzulegen; keine Vergebung, sondern eine Aufgabe, die andere prüfen konnten. Silas Vane war verschwunden, aber Denis hatte seine Zahlungsdaten gesichert und an Claire übergeben.
 
-Daichi goss Shoheis Feld und sein eigenes Beet, mit Akiko, Sora, Marta, Yusuf und Kindern, die Schilder neu malten. Lina schrieb June. Rin schrieb ihrer Freundin. Noah kochte zu scharf, immer Absicht, und zählte die Namen, die antworteten, zweimal, vor Freude und vor Trauer. Yuna trank nicht und log nicht darüber, an diesem Abend, und sprach Aiko Serizawas Namen aus, bevor sie aß. Kenjiro servierte Tee, genau, für Gäste, die er sich aussuchte, und wählte alle. Hana schlief im Schatten eines Wasserwagens, endlich, mit einem Lächeln, das Triage nicht kannte.
+Daichi goss Shoheis Feld und sein eigenes Beet, mit Akiko, Sora, Greta, Yusuf und Kindern, die Schilder neu malten. Lina schrieb June. Rin schrieb ihrer Freundin. Noah kochte zu scharf, immer Absicht, und zählte die Namen, die antworteten, zweimal, vor Freude und vor Trauer. Yuna trank nicht und log nicht darüber, an diesem Abend, und sprach Sayuri Serizawas Namen aus, bevor sie aß. Kenjiro servierte Tee, genau, für Gäste, die er sich aussuchte, und wählte alle. Hana schlief im Schatten eines Wasserwagens, endlich, mit einem Lächeln, das Triage nicht kannte.
 
-Mara und Tanabe saßen nebeneinander und sahen zu, wie die Sterne über Shinju aufgingen, fremd und klar und schön, mit einem Preis, der Shohei Iwata hieß und den sie beide aussprachen, damit er nicht verloren ging.
+Mara und Shimada saßen nebeneinander und sahen zu, wie die Sterne über Shinju aufgingen, fremd und klar und schön, mit einem Preis, der Shohei Iwata hieß und den sie beide aussprachen, damit er nicht verloren ging.
 
-„Morgen“, sagte Tanabe, „kommt die Entscheidung über die Liste. Anerkennung oder Papier. Konvoi oder Menschen. Wir werden wieder nicht alles retten können.“
+„Morgen“, sagte Shimada, „kommt die Entscheidung über die Liste. Anerkennung oder Papier. Konvoi oder Menschen. Wir werden wieder nicht alles retten können.“
 
 „Dann retten wir, was wir können“, sagte Mara. „Und nennen, was wir verlieren. Und stehen nebeneinander, wenn es schießt.“
 
-„Ein Bündnis“, sagte Tanabe.
+„Ein Bündnis“, sagte Shimada.
 
 „Eine Abmachung unter Leuten, die ihre Befehle kennen“, sagte Mara. „Und ihre Namen.“
 
@@ -1143,14 +1143,14 @@ In der Nacht schrieb Mara an Tomas. Nicht über Dosen, die knapper wurden, und n
 
 Sie schickte den Brief ab, bevor sie ihn löschen konnte. Das war ihr Mut, wie Denis' Mut, wie Linas und Rins Mut: nicht das Schreiben, das Abschicken.
 
-Dann ging sie hinaus in die Nacht, wo Tanabe noch saß, und Denis mit seinem Papierbuch, und Lina und Rin mit ihren Comlogs, und Noah mit seinem zu scharfen Essen, und Daichi mit Erde an den Händen. Sie setzte sich dazu, ohne Befehl, ohne Bühne, ohne Kamera.
+Dann ging sie hinaus in die Nacht, wo Shimada noch saß, und Denis mit seinem Papierbuch, und Lina und Rin mit ihren Comlogs, und Noah mit seinem zu scharfen Essen, und Daichi mit Erde an den Händen. Sie setzte sich dazu, ohne Befehl, ohne Bühne, ohne Kamera.
 
-„Morgen“, sagte Tanabe.
+„Morgen“, sagte Shimada.
 
 „Morgen“, sagte Mara. „Name für Name.“
 
 Über ihnen standen die Sterne von Shinju, fremd und klar. Unter ihnen wuchs ein Beet in der Wüste, gegossen von vielen Händen.
 
-*Spielhinweis: Nimm die Gedenkliste, das Bündnis mit Tanabe und Denis' offengelegte Wahrheit mit. Weiter bei Abschnitt 225.*
+*Spielhinweis: Nimm die Gedenkliste, das Bündnis mit Shimada und Denis' offengelegte Wahrheit mit. Weiter bei Abschnitt 225.*
 
 **[Weiter → 225]**

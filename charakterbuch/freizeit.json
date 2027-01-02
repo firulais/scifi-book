@@ -12,7 +12,7 @@
   "bildprompt": "laughing at a tropical night market with friends, colorful jacket and sneakers, holding street food, video call glow"
  },
  "ibarra": {
-  "text": "Esteban Ibarra hat keine Freizeit, er hat Pausen: Spaziergänge ohne Ziel, Schach gegen einen alten Hafenmeister, ein Glas Wein, das er nicht austrinkt. Er trifft keine Untergebenen privat; sein Kreis ist klein und alt — zwei Veteranen, seine Tochter per Nachricht, Jorge Santos am Hafen. Hobby ist Ordnung: Bücher sortieren, Namen erinnern. Kleidung: dunkler Pullover, Hemd ohne Rangzeichen; die Uniform zieht er aus, die Haltung nicht.",
+  "text": "Esteban Ibarra hat keine Freizeit, er hat Pausen: Spaziergänge ohne Ziel, Schach gegen einen alten Hafenmeister, ein Glas Wein, das er nicht austrinkt. Er trifft keine Untergebenen privat; sein Kreis ist klein und alt — zwei Veteranen, seine Tochter per Nachricht, Baltasar Coelho am Hafen. Hobby ist Ordnung: Bücher sortieren, Namen erinnern. Kleidung: dunkler Pullover, Hemd ohne Rangzeichen; die Uniform zieht er aus, die Haltung nicht.",
   "bildprompt": "playing chess alone against an old harbor master at dusk, dark sweater, untouched glass of wine, quiet melancholy"
  },
  "tomas-voss": {
@@ -72,7 +72,7 @@
   "bildprompt": "breakfast with children after night shift, soft dress and loose headscarf, storytelling at table"
  },
  "june": {
-  "text": "June Alvarez lebt Freizeit für zwei: Sie geht mit Freundinnen aus, fotografiert die Stadt, schreibt Lina Nachrichten aus Cafés, damit Lina dabei ist, ohne da zu sein. Ihr Kreis sind Freundinnen und Lina aus der Ferne; Kollegen hat sie kaum, sie studiert. Hobby: Fotografie, besonders Regen auf Fenstern. Kleidung: warmer Pullover, Kamera um den Hals, Linas altes Armband.",
+  "text": "June Park lebt Freizeit für zwei: Sie geht mit Freundinnen aus, fotografiert die Stadt, schreibt Lina Nachrichten aus Cafés, damit Lina dabei ist, ohne da zu sein. Ihr Kreis sind Freundinnen und Lina aus der Ferne; Kollegen hat sie kaum, sie studiert. Hobby: Fotografie, besonders Regen auf Fenstern. Kleidung: warmer Pullover, Kamera um den Hals, Linas altes Armband.",
   "bildprompt": "photographing rain on cafe windows, warm sweater, camera, sending a message, wistful smile"
  },
  "carla": {
@@ -95,8 +95,8 @@
   "text": "Jonas Feld hat Freizeit wie ein junger Arbeiter: Fußball mit Freunden, Musik aus dem Handy, Nachtmarkt, Mädchen, bei denen er stottert. Er trifft Kollegen vom Hafen und Schulfreunde; seit der Aussage meiden ihn manche. Hobby: Skateboard, das er sich kaum leisten kann. Kleidung: gelbe Jacke auch privat, weil sie seine einzige gute ist.",
   "bildprompt": "skateboarding with friends at dusk, yellow jacket, harbor cranes behind, carefree for a moment"
  },
- "tomas-ribeiro": {
-  "text": "Tomas Ribeiro verbringt Freizeit mit Hafenfamilie: Grillen, Karten, Geschichten, bei denen er lauter wird als im Dienst. Er trifft dieselben Kollegen, sie sind sein Kreis; daneben Frau und Kinder, die seine nassen Stiefel kennen. Hobby: Angeln, wenn der Hafen ihn lässt. Kleidung: offenes Hemd, Shorts, Stiefel gegen Sandalen getauscht.",
+ "vasco-ribeiro": {
+  "text": "Vasco Ribeiro verbringt Freizeit mit Hafenfamilie: Grillen, Karten, Geschichten, bei denen er lauter wird als im Dienst. Er trifft dieselben Kollegen, sie sind sein Kreis; daneben Frau und Kinder, die seine nassen Stiefel kennen. Hobby: Angeln, wenn der Hafen ihn lässt. Kleidung: offenes Hemd, Shorts, Stiefel gegen Sandalen getauscht.",
   "bildprompt": "fishing from a pier with his children, open shirt and sandals, laughing, wet boots aside"
  },
  "emil-kovac": {
@@ -151,16 +151,16 @@
   "text": "Solana Reyes lebt Freizeit auf der Brücke und in der Messe: Karten mit der Crew, Musik, Geschichten, Tanzen, wenn ein Hafen sicher ist. Ihr Kreis ist die Crew — Kollegen und Familie in einem. Hobby: alte Sternkarten und Rum, den sie teilt statt hortet. Kleidung: bunter Kapitänsmantel immer, darunter was gerade sauber ist.",
   "bildprompt": "playing cards and laughing with ship crew in a mess hall, colorful captain coat, stars outside"
  },
- "lucia-prado": {
-  "text": "Lucia Prado hat Freizeit als Wahlkampf ohne Plakate: Marktbesuche, Feste im Viertel, Kochen für Familie, bei dem sie über Politik schweigen muss und es nicht schafft. Sie trifft Bürger, Kollegen, Presse — alle sind Publikum. Echte Freundinnen kennt sie aus der Schulzeit, selten gesehen. Hobby: Tanzen auf Straßenfesten, kurz, bevor Kameras kommen. Kleidung: farbige Kleider, privat wie öffentlich; nur zu Hause trägt sie ein altes T-Shirt ihres Vaters.",
+ "graciela-prado": {
+  "text": "Graciela Prado hat Freizeit als Wahlkampf ohne Plakate: Marktbesuche, Feste im Viertel, Kochen für Familie, bei dem sie über Politik schweigen muss und es nicht schafft. Sie trifft Bürger, Kollegen, Presse — alle sind Publikum. Echte Freundinnen kennt sie aus der Schulzeit, selten gesehen. Hobby: Tanzen auf Straßenfesten, kurz, bevor Kameras kommen. Kleidung: farbige Kleider, privat wie öffentlich; nur zu Hause trägt sie ein altes T-Shirt ihres Vaters.",
   "bildprompt": "dancing briefly at a street festival, colorful dress, citizens around, cameras far"
  },
- "jorge-santos": {
-  "text": "Jorge Santos verbringt Freizeit im Hafen, auch ohne Dienst: Kräne beobachten, Karten mit alten Arbeitern, Frau im Krankenhaus besuchen, Sohn Nachrichten schreiben, die unbeantwortet bleiben. Sein Kreis sind Hafenleute; Kollegen sind Familie. Hobby: Schiffsmodelle und Hafenbuch aus Papier. Kleidung: Hemd und Weste wie im Dienst, nur ohne Abzeichen; der Hafen lässt ihn nicht los.",
+ "baltasar-coelho": {
+  "text": "Baltasar Coelho verbringt Freizeit im Hafen, auch ohne Dienst: Kräne beobachten, Karten mit alten Arbeitern, Frau im Krankenhaus besuchen, Sohn Nachrichten schreiben, die unbeantwortet bleiben. Sein Kreis sind Hafenleute; Kollegen sind Familie. Hobby: Schiffsmodelle und Hafenbuch aus Papier. Kleidung: Hemd und Weste wie im Dienst, nur ohne Abzeichen; der Hafen lässt ihn nicht los.",
   "bildprompt": "building a ship model at home, harbor book beside, cranes through window"
  },
- "ines-rocha": {
-  "text": "Ines Rocha hat Freizeit als Mutter und Ärztin im Wechsel: Kochen, Garten, Bücher, Anrufe bei Wartelisten-Patienten, die sie nicht machen dürfte. Sie trifft Kolleginnen und Freundinnen, die keine Dosen zählen. Hobby: Garten und alte Filme. Kleidung: zu Hause weite Bluse, Haare offen; der Kittel hängt an der Klinik, die Verantwortung nimmt sie mit.",
+ "vanda-rocha": {
+  "text": "Vanda Rocha hat Freizeit als Mutter und Ärztin im Wechsel: Kochen, Garten, Bücher, Anrufe bei Wartelisten-Patienten, die sie nicht machen dürfte. Sie trifft Kolleginnen und Freundinnen, die keine Dosen zählen. Hobby: Garten und alte Filme. Kleidung: zu Hause weite Bluse, Haare offen; der Kittel hängt an der Klinik, die Verantwortung nimmt sie mit.",
   "bildprompt": "gardening at home in wide blouse, hair loose, old film paused on screen"
  },
  "ariaden-verbindung": {

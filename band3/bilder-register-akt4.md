@@ -1,6 +1,6 @@
 # Band 3 „Two Lieutenants“ — Bilder-Register Akt 4 (Abschnitte 169–224)
 
-Stil: Infinity-Stil, farbige Anime-Sci-Fi-Illustration, Schiff *La Vuelta* (Kapelle/Korridore/Messe/Küche/Werkstatt), Nomads-Farben (Bakunin schwarz/weiß/rot, Corregidor orange/grau, Tunguska dunkel), kein Text/keine Logos, nur Erwachsene. Erzeugt je 4 Abschnitte als 2×2-Tafel mit Referenzbildern (`bilder/referenz/`, Slugs u. a. anselm-vogt, elena-quintana, lucia-ferrer, bruno-salas, nadia-okafor, ilya-sorokin, carmen-ruiz, rafael-nulo, miriam-kade, tobias-rehn, pablo-reyes, ines-duarte, vera-antonova, celeste-arnaud, ruth-kaminski, mara-voss, denis-adeyemi, lina-park, yara), geschnitten nach `bilder/abschnitte-band3/abschnitt-<n>.webp` (WebP, max. 1000 px). Roh-Tafeln: `band3/bilder-roh-akt4/tafel-<von>-<bis>.webp` (plus Generator-Originale/JSON daneben).
+Stil: Infinity-Stil, farbige Anime-Sci-Fi-Illustration, Schiff *La Vuelta* (Kapelle/Korridore/Messe/Küche/Werkstatt), Nomads-Farben (Bakunin schwarz/weiß/rot, Corregidor orange/grau, Tunguska dunkel), kein Text/keine Logos, nur Erwachsene. Erzeugt je 4 Abschnitte als 2×2-Tafel mit Referenzbildern (`bilder/referenz/`, Slugs u. a. benedikt-vogt, elena-quintana, lucia-ferrer, bruno-salas, nadia-okafor, ilya-sorokin, carmen-ruiz, joaquin-nulo, miriam-kade, tobias-rehn, pablo-reyes, ines-duarte, vera-antonova, celeste-arnaud, ruth-kaminski, mara-voss, denis-adeyemi, lina-park, yara), geschnitten nach `bilder/abschnitte-band3/abschnitt-<n>.webp` (WebP, max. 1000 px). Roh-Tafeln: `band3/bilder-roh-akt4/tafel-<von>-<bis>.webp` (plus Generator-Originale/JSON daneben).
 
 Abweichungen ehrlich: Kinder/Jugendliche des Manuskripts (Noa, Sibila, Carmens 16-jährige Tochter u. a.) sind wegen der Vorgabe „nur Erwachsene“ nicht dargestellt; ihre Stellen sind durch Erwachsene, leere Stühle/Kojen, Decke/Kühlbehälter ersetzt (bes. 173, 176, 191, 194, 215, 216). Mario Quintana und Solana Reyes treten in Akt 4 nicht als dargestellte Figuren auf (Mario nur Spur/Akte, Solana nur Erwähnung); Referenz-Slugs mario-quintana vorhanden, für Solana kein eigener Slug (nur `nomaden-kapitaen.webp`). Kholod (186) und Marek/Piotr/Jonas/Juristin sind ohne eigene Referenz generiert. Gesichter/Kostüme können trotz Referenzen von Tafel zu Tafel leicht abweichen; Bildschirme/Akten sind bewusst leer/abstrakt (kein Text). Sichtprüfung der Kontaktbögen: Motive insgesamt getroffen; 188 ist eine Hände-Nahaufnahme statt Gruppenbild, 205/223 zeigen den Kern als Holo-Tisch, einzelne Nebenfiguren/Geschlechterdarstellungen weichen vom Prompt ab (z. B. Carmen 194/215 eher maskulin gelesen). Kein lesbarer Text/Logos auf den Kontaktbögen erkennbar.
 
@@ -21,7 +21,7 @@ Abweichungen ehrlich: Kinder/Jugendliche des Manuskripts (Noa, Sibila, Carmens 1
 
 ## Abschnitt 172
 - Motiv: Rafael am Terminal, Denis mit Papierbuch dahinter
-- Figuren: Rafael „Nulo“ Ibáñez, Denis Adeyemi
+- Figuren: Joaquín „Nulo“ Ibáñez, Denis Adeyemi
 - Abschnitt 172 — Der Datenkern ist ein Tresor mit Gedächtnis.
 
 ## Abschnitt 173
@@ -46,7 +46,7 @@ Abweichungen ehrlich: Kinder/Jugendliche des Manuskripts (Noa, Sibila, Carmens 1
 
 ## Abschnitt 177
 - Motiv: Rafael öffnet das erste Schloss, Denis zählt auf Papier mit
-- Figuren: Rafael „Nulo“ Ibáñez, Denis Adeyemi
+- Figuren: Joaquín „Nulo“ Ibáñez, Denis Adeyemi
 - Abschnitt 177 — Wer die Suppe hat, hat das Schiff.
 
 ## Abschnitt 178
@@ -96,22 +96,22 @@ Abweichungen ehrlich: Kinder/Jugendliche des Manuskripts (Noa, Sibila, Carmens 1
 
 ## Abschnitt 187
 - Motiv: Vor der Datenkern-Tür als Vorratskammer, drei Schlüssel und Rafael
-- Figuren: Elena Quintana, Rafael „Nulo“ Ibáñez, Denis Adeyemi, Lucia Ferrer, Tobias Rehn, Mara Voss
+- Figuren: Elena Quintana, Joaquín „Nulo“ Ibáñez, Denis Adeyemi, Lucia Ferrer, Tobias Rehn, Mara Voss
 - Abschnitt 187 — Vorrat — Elena fragen.
 
 ## Abschnitt 188
 - Motiv: Drei Hände auf dem Schloss: Lucia, Tobias, Elena darüber
-- Figuren: Lucia Ferrer, Tobias Rehn, Elena Quintana, Rafael „Nulo“ Ibáñez
+- Figuren: Lucia Ferrer, Tobias Rehn, Elena Quintana, Joaquín „Nulo“ Ibáñez
 - Abschnitt 188 — Herz, Gewissen und Suppe.
 
 ## Abschnitt 189
 - Motiv: Vera sichtbar hinter Rafael, Hand auf seiner Schulter, Denis streicht eine Zeile
-- Figuren: Vera Antonova, Rafael „Nulo“ Ibáñez, Denis Adeyemi
+- Figuren: Vera Antonova, Joaquín „Nulo“ Ibáñez, Denis Adeyemi
 - Abschnitt 189 — Endlich gesagt, nicht auf Papier.
 
 ## Abschnitt 190
 - Motiv: Denis stellt sein Papierbuch gegen das System
-- Figuren: Denis Adeyemi, Mara Voss, Rafael „Nulo“ Ibáñez
+- Figuren: Denis Adeyemi, Mara Voss, Joaquín „Nulo“ Ibáñez
 - Abschnitt 190 — Papier lügt langsamer.
 
 ## Abschnitt 191
@@ -186,22 +186,22 @@ Abweichungen ehrlich: Kinder/Jugendliche des Manuskripts (Noa, Sibila, Carmens 1
 
 ## Abschnitt 205
 - Motiv: Der Datenkern öffnet sich in Schichten vor der ganzen Gruppe
-- Figuren: Rafael „Nulo“ Ibáñez, Denis Adeyemi, Vera Antonova, Lucia Ferrer, Tobias Rehn, Elena Quintana, Mara Voss, Yara Solano
+- Figuren: Joaquín „Nulo“ Ibáñez, Denis Adeyemi, Vera Antonova, Lucia Ferrer, Tobias Rehn, Elena Quintana, Mara Voss, Yara Solano
 - Abschnitt 205 — Wie eine Beichte, wie ein Schiff.
 
 ## Abschnitt 206
 - Motiv: Elena zählt auf drei, Mara liest die ersten Zeilen
-- Figuren: Elena Quintana, Lucia Ferrer, Tobias Rehn, Rafael „Nulo“ Ibáñez, Mara Voss
+- Figuren: Elena Quintana, Lucia Ferrer, Tobias Rehn, Joaquín „Nulo“ Ibáñez, Mara Voss
 - Abschnitt 206 — Eins für die Kinder, zwei für die Verwundeten, drei für Mario.
 
 ## Abschnitt 207
 - Motiv: Rafael beichtet seine Schulden laut
-- Figuren: Rafael „Nulo“ Ibáñez, Vera Antonova, Denis Adeyemi, Mara Voss
+- Figuren: Joaquín „Nulo“ Ibáñez, Vera Antonova, Denis Adeyemi, Mara Voss
 - Abschnitt 207 — Öffne dich selbst.
 
 ## Abschnitt 208
 - Motiv: Vera legt ihre Knöpfe auf den Tisch
-- Figuren: Vera Antonova, Rafael „Nulo“ Ibáñez
+- Figuren: Vera Antonova, Joaquín „Nulo“ Ibáñez
 - Abschnitt 208 — Menschen gehen, Knöpfe bleiben.
 
 ## Abschnitt 209

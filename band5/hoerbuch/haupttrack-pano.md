@@ -30,7 +30,7 @@ Der erste Schuss traf den Brunnenengel in die Brust und ließ Stein wie Knochen 
 
 **Cube** — locker erklärt war das die kleine, versiegelte Einheit, in der ein Mensch gespeichert wurde, wenn sein Körper starb: Erinnerungen, Muster, Name. Kein Geist in einer Flasche und kein Computerprogramm, sondern die einzige Form, in der Lina Park noch existierte. Wer einen Cube besaß, besaß keine Sache. Er hütete eine Person, die sich nicht wehren konnte.
 
-Sie sah den Schützen auf der Loggia: dunkle Jacke, ruhige Hände, kein Gesicht, das sie kannte. Daneben bewegte sich eine zweite Gestalt mit einer kurzen Klinge durch die Menge, zu zielstrebig für Panik. Mara hatte gekündigt, damit nie wieder jemand unter ihrem Befehl starb. Jetzt starb vielleicht jemand, weil sie keinen Befehl mehr geben durfte. Der Mann mit der Klinge, später würde sie seinen Namen lernen — Enzo Marek — sah die Schatulle. Also ging es nicht um sie. Es ging um Lina, die tot und nicht tot war, gespeichert, wartend, ohne Körper, ohne Erlaubnis zurückzukehren.
+Sie sah den Schützen auf der Loggia: dunkle Jacke, ruhige Hände, kein Gesicht, das sie kannte. Daneben bewegte sich eine zweite Gestalt mit einer kurzen Klinge durch die Menge, zu zielstrebig für Panik. Mara hatte gekündigt, damit nie wieder jemand unter ihrem Befehl starb. Jetzt starb vielleicht jemand, weil sie keinen Befehl mehr geben durfte. Der Mann mit der Klinge, später würde sie seinen Namen lernen — Enzo Sorel — sah die Schatulle. Also ging es nicht um sie. Es ging um Lina, die tot und nicht tot war, gespeichert, wartend, ohne Körper, ohne Erlaubnis zurückzukehren.
 
 **Neoterra und PanOceania** musste man sich so vorstellen: PanOceania, kurz PanO, war die große, glänzende Macht der Menschlichen Sphäre, reich, fromm und sehr gut darin, Ordnung wie ein Versprechen aussehen zu lassen. Neoterra war ihre Hauptwelt, und Vatikanstadt-Neu ihr steinernes Herz — Pilger, Archive, Garde und unter allem die Frage, wem ein Name gehörte.
 
@@ -39,18 +39,18 @@ Sie sah den Schützen auf der Loggia: dunkle Jacke, ruhige Hände, kein Gesicht,
 Mara rannte nicht weg. Weglaufen hatte sie in Porto Azul verlernt. Sie musste entscheiden, wie eine Zivilistin kämpfte, die einmal ORC gewesen war.
 
 **[1]** Den Brunnen als Deckung nutzen und June zur Kapelle schicken. [Alarm: steigt; Beziehung: June] → 2
-**[2]** Enzo Marek entgegengehen, unbewaffnet, und ihn beim Namen rufen, den sie noch nicht kennt — bluffen. [Ruf: kalt; Information: Angreifer] → 3
+**[2]** Enzo Sorel entgegengehen, unbewaffnet, und ihn beim Namen rufen, den sie noch nicht kennt — bluffen. [Ruf: kalt; Information: Angreifer] → 3
 **[3]** Die Schatulle unter die Steinbank schieben und sich selbst als Ziel anbieten. [Schuld: Lina; Verletzung möglich] → 4
 **[4]** Denis Adeyemi anrufen, mitten im Feuer, und ihn die Kameras übernehmen lassen. [Information: Kameras; Beziehung: Denis +1] → 5
 **[5]** Sich auf den Brunnenrand stellen, laut Anweisungen rufen und alles mit dem Comlog filmen. [Ruf: Zeugen; Alarm: steigt] → 6
 
 ## 2
 
-June lief, nicht weil sie feige war, sondern weil Mara es ihr befohlen hatte wie früher, und alte Befehle saßen tiefer als Stolz. Sie riss die Kapellentür auf, schob Pilger hinein, zählte Köpfe, rief Namen. Eine Frau namens Beatriz Lima blutete aus dem Arm und sagte immer wieder, sie habe ihre Tochter verloren. June fand das Mädchen unter einer Bank, lebendig, zitternd, und trug es zur Mutter, während draußen Steinstaub in der Sonne hing.
+June lief, nicht weil sie feige war, sondern weil Mara es ihr befohlen hatte wie früher, und alte Befehle saßen tiefer als Stolz. Sie riss die Kapellentür auf, schob Pilger hinein, zählte Köpfe, rief Namen. Eine Frau namens Filomena Lima blutete aus dem Arm und sagte immer wieder, sie habe ihre Tochter verloren. June fand das Mädchen unter einer Bank, lebendig, zitternd, und trug es zur Mutter, während draußen Steinstaub in der Sonne hing.
 
 **ORC** war Maras früherer Dienst gewesen: schwere Infanterie in gepanzerter Rüstung, die Art Soldatin, die man schickte, wenn eine Tür nicht aufgehen wollte. Sie hatte gekündigt, weil Befehle dort Namen gekostet hatten. Ihr Körper hatte die Kündigung offenbar nicht gelesen.
 
-Mara blieb hinter dem Engel und zählte Schüsse. Drei. Pause. Drei. Der Schütze wollte sie festnageln, nicht töten. Enzo Marek kam näher, die Klinge tief, ein Mann, der gelernt hatte, in Menschenmengen zu arbeiten. Mara warf ihm ihre Jacke ins Gesicht, trat ihm das Knie weg und hörte etwas reißen, das nicht Stoff war. Er stach zu, schnitt ihre Seite auf, heiß und überraschend leise. Blut lief unter ihr Hemd. Sie brach ihm den Arm über der Brunnenkante, nahm die Klinge und drückte sie ihm an die Kehle, bis er still wurde.
+Mara blieb hinter dem Engel und zählte Schüsse. Drei. Pause. Drei. Der Schütze wollte sie festnageln, nicht töten. Enzo Sorel kam näher, die Klinge tief, ein Mann, der gelernt hatte, in Menschenmengen zu arbeiten. Mara warf ihm ihre Jacke ins Gesicht, trat ihm das Knie weg und hörte etwas reißen, das nicht Stoff war. Er stach zu, schnitt ihre Seite auf, heiß und überraschend leise. Blut lief unter ihr Hemd. Sie brach ihm den Arm über der Brunnenkante, nahm die Klinge und drückte sie ihm an die Kehle, bis er still wurde.
 
 „Wer bezahlt dich?“, fragte sie.
 
@@ -62,7 +62,7 @@ Dann läuteten die Glocken, und schwere Schritte kamen über den Platz: nicht Po
 
 ## 7
 
-Der Kampf war vorbei, aber der Platz war es nicht. Enzo Marek lag blutend am Brunnen, Paolo Serra schrie oben auf der Loggia nach einem Arzt und fluchte in drei Sprachen, Beatriz Lima hielt ihre Tochter und ihren blutenden Arm zugleich, und June stand mit Linas Schatulle da wie mit einem Herzen, das man ihr anvertraut hatte. Pilger filmten. Pilger weinten. Irgendwo betete jemand laut und falsch.
+Der Kampf war vorbei, aber der Platz war es nicht. Enzo Sorel lag blutend am Brunnen, Ettore Galli schrie oben auf der Loggia nach einem Arzt und fluchte in drei Sprachen, Filomena Lima hielt ihre Tochter und ihren blutenden Arm zugleich, und June stand mit Linas Schatulle da wie mit einem Herzen, das man ihr anvertraut hatte. Pilger filmten. Pilger weinten. Irgendwo betete jemand laut und falsch.
 
 Mara presste die Hand auf ihre Seite und spürte warmes Blut zwischen den Fingern. Sie war Zivilistin. Niemand hatte ihr befohlen, hier zu ordnen, zu retten, zu entscheiden. Genau darum tat sie es, bevor die Garde kam und aus Menschen wieder Vorgänge machte. Die Glocken läuteten noch. Sie hatte vielleicht zwei Minuten, in denen dieser Platz ihr gehörte — nicht als Besitz, als Verantwortung.
 
@@ -70,15 +70,15 @@ Mara presste die Hand auf ihre Seite und spürte warmes Blut zwischen den Finger
 
 Dann musste sie wählen, wem ihre zwei Minuten gehörten.
 
-**[1]** Enzo Marek versorgen und ihn nach dem Auftraggeber fragen, bevor die Garde ihn nimmt. [Information: Auftraggeber; Schuld: Enzo] → 8
-**[2]** Beatriz Lima und ihre Tochter versorgen, Namen und Zeugen sichern. [Beziehung: Zeugen +1; Schuld: Pilger] → 9
-**[3]** Paolo Serra von der Loggia holen, bevor er flieht oder verblutet. [Information: Schütze; Verletzung möglich] → 10
+**[1]** Enzo Sorel versorgen und ihn nach dem Auftraggeber fragen, bevor die Garde ihn nimmt. [Information: Auftraggeber; Schuld: Enzo] → 8
+**[2]** Filomena Lima und ihre Tochter versorgen, Namen und Zeugen sichern. [Beziehung: Zeugen +1; Schuld: Pilger] → 9
+**[3]** Ettore Galli von der Loggia holen, bevor er flieht oder verblutet. [Information: Schütze; Verletzung möglich] → 10
 **[4]** June und Linas Cube in die Kapelle bringen und die Tür bewachen. [Beziehung: June +1; Zeit: knapp] → 11
 **[5]** Pilgerzeugen sammeln und Denis die Aufnahmen sichern lassen. [Information: Zeugen; Beziehung: Denis +1] → 12
 
 ## 8
 
-Mara kniete sich neben Enzo Marek und drückte ihre Jacke auf seine Wunde, fester, als er es verdient hatte. „Name des Auftraggebers“, sagte sie. „Nicht deiner. Seiner.“
+Mara kniete sich neben Enzo Sorel und drückte ihre Jacke auf seine Wunde, fester, als er es verdient hatte. „Name des Auftraggebers“, sagte sie. „Nicht deiner. Seiner.“
 
 Er lachte, und Blut kam mit. „Du versorgst mich und verhörst mich. Zivilistin, ja?“
 
@@ -94,31 +94,31 @@ Dann kamen die schweren Schritte, und Mara stand auf, blutig, mit einem Wort, da
 
 ## 13
 
-Die Swiss Guard kam wie eine Prozession mit Waffen: schwere Rüstung, Hellebarden, ruhige Gesichter. Hauptmannin Vera Lindqvist legte Enzo Marek eine Hand auf die Schulter, und er hörte auf, sich zu wehren. Pater Anselm Riva kniete neben Mara und presste eine Kompresse auf ihre Seite.
+Die Swiss Guard kam wie eine Prozession mit Waffen: schwere Rüstung, Hellebarden, ruhige Gesichter. Hauptmannin Hedda Lindqvist legte Enzo Sorel eine Hand auf die Schulter, und er hörte auf, sich zu wehren. Pater Benedikt Riva kniete neben Mara und presste eine Kompresse auf ihre Seite.
 
 **Swiss Guard** — locker erklärt war das die Garde des Papstes und der Kirche in PanOceania: Soldaten, die Heiligtümer, Archive und Menschen schützten, nicht weil ein Konzern es befahl, sondern weil ein Eid es verlangte. In schwerer Rüstung sahen sie aus wie Statuen. Sie kämpften wie Leute, die wussten, dass Statuen fallen können.
 
-„Sie haben einen Cube ohne Lizenz getragen, Frau Voss“, sagte Lindqvist. „Drei Männer wollten ihn stehlen. Enzo Marek hier, Paolo Serra mit gebrochenem Bein auf der Loggia, einer geflohen. Kein Toter. Mehr Glück als verdient.“
+„Sie haben einen Cube ohne Lizenz getragen, Frau Voss“, sagte Lindqvist. „Drei Männer wollten ihn stehlen. Enzo Sorel hier, Ettore Galli mit gebrochenem Bein auf der Loggia, einer geflohen. Kein Toter. Mehr Glück als verdient.“
 
 June hielt die Schatulle fest. „Lina Park gehört ihrer Familie.“
 
-„Lina Park“, sagte Pater Anselm sanft, „gehört zu den Toten, bis eine Lizenz sagt, dass sie zurück darf.“
+„Lina Park“, sagte Pater Benedikt sanft, „gehört zu den Toten, bis eine Lizenz sagt, dass sie zurück darf.“
 
 **Cube-Lizenz** hieß die Erlaubnis, einen gespeicherten Menschen in einen neuen Körper zurückzuholen: teuer, selten, geprüft, weil ein Körper Silk, Geld und einen Platz in der Welt brauchte. Ohne Lizenz blieb ein Cube ein Name in einer Schatulle. Mit Lizenz wurde er wieder eine Person. Die Kirche bot Mara genau das an — für Lina. Der Preis atmete schon im Raum.
 
-**Silk** war der Stoff, aus dem Rückkehr gemacht wurde: ein seltenes, teures Material, mit dem neue Körper gewachsen und Nerven geheilt wurden. Ohne Silk kein Lhost, ohne Lhost keine Rückkehr. Darum waren Lizenzen selten, Wartelisten lang und Männer wie Enzo Marek bereit, für einen Platz darauf zu stehlen.
+**Silk** war der Stoff, aus dem Rückkehr gemacht wurde: ein seltenes, teures Material, mit dem neue Körper gewachsen und Nerven geheilt wurden. Ohne Silk kein Lhost, ohne Lhost keine Rückkehr. Darum waren Lizenzen selten, Wartelisten lang und Männer wie Enzo Sorel bereit, für einen Platz darauf zu stehlen.
 
 „Kommen Sie mit“, sagte Lindqvist. „Nicht als Gefangene. Als Bewerberin.“
 
 **[1]** Sofort fragen, was Linas Lizenz kostet, vor allen Zeugen. [Information: Preis; Ruf: direkt] → 14
-**[2]** June zuerst versorgen lassen und Beatriz Lima suchen. [Beziehung: June +1; Schuld: Zeugen] → 15
-**[3]** Pater Anselm fragen, ob er an Linas Rückkehr glaubt oder nur an Akten. [Beziehung: Anselm; Glaube] → 16
-**[4]** Vera Lindqvist mustern und fragen, warum die Garde zu spät kam. [Information: Garde; Ruf: unbequem] → 17
+**[2]** June zuerst versorgen lassen und Filomena Lima suchen. [Beziehung: June +1; Schuld: Zeugen] → 15
+**[3]** Pater Benedikt fragen, ob er an Linas Rückkehr glaubt oder nur an Akten. [Beziehung: Anselm; Glaube] → 16
+**[4]** Hedda Lindqvist mustern und fragen, warum die Garde zu spät kam. [Information: Garde; Ruf: unbequem] → 17
 **[5]** Die Schatulle öffentlich an June zurückgeben und eine Quittung mit Linas Namen verlangen. [Ruf: Namen; Beziehung: June +1] → 18
 
 ## 14
 
-„Was kostet sie?“, fragte Mara, während Pater Anselm ihre Wunde nähte und June nicht wegsah. „Nicht Geld. Das haben wir nicht. Sagen Sie den echten Preis.“
+„Was kostet sie?“, fragte Mara, während Pater Benedikt ihre Wunde nähte und June nicht wegsah. „Nicht Geld. Das haben wir nicht. Sagen Sie den echten Preis.“
 
 Lindqvist antwortete ohne Zögern. „Dienst. Fünf Jahre Swiss Guard, Rang Lieutenant, schwere Rüstung, Eid auf Namen statt auf Flagge. Sie schützen Archive, Pilger, Cubes und Menschen, die niemand sonst schützt. Danach entscheidet ein Gremium über Lina Parks Lizenz. Nicht vorher. Nicht als Versprechen. Als Prüfung.“
 
@@ -128,7 +128,7 @@ Lindqvist antwortete ohne Zögern. „Dienst. Fünf Jahre Swiss Guard, Rang Lieu
 
 June lachte kurz und bitter. „Fünf Jahre, in denen Mara wieder sterben kann, damit Lina vielleicht leben darf. Das ist euer Glaube? Ein Tauschgeschäft mit besseren Gewändern?“
 
-„Nein“, sagte Lindqvist. „Ein Tauschgeschäft wäre ehrlicher. Das hier ist eine Berufung mit Vertrag. Sie können ablehnen. Dann bleibt der Cube bei Ihnen, bis der nächste Enzo Marek kommt und besser zielt.“
+„Nein“, sagte Lindqvist. „Ein Tauschgeschäft wäre ehrlicher. Das hier ist eine Berufung mit Vertrag. Sie können ablehnen. Dann bleibt der Cube bei Ihnen, bis der nächste Enzo Sorel kommt und besser zielt.“
 
 Mara sah auf ihre blutigen Hände. Sie hatte gekündigt, um keine Befehle mehr zu geben, die Menschen töteten. Jetzt bot man ihr einen Eid an, der sie wieder in Rüstung steckte — für den einen Namen, den sie selbst ausgelöscht hatte. Schön, dachte sie. Und der Preis stand schon im Zimmer.
 
@@ -136,7 +136,7 @@ Mara sah auf ihre blutigen Hände. Sie hatte gekündigt, um keine Befehle mehr z
 
 ## 19
 
-Im Lazarett der Garde roch es nach Desinfektion und Suppe, eine Mischung, die Mara aus Feldlazaretten kannte: Leben, das weiterging, ob man wollte oder nicht. Ihre Seite war genäht, June saß mit Linas Schatulle auf einem Stuhl, der zu klein für Trauer war, und draußen wartete Vera Lindqvist mit einem Vertrag, den Mara noch nicht gelesen hatte. Enzo Marek lag zwei Räume weiter unter Bewachung. Beatriz Lima schlief mit Clara im Arm. Denis schrieb Nachrichten, Tomas fragte nach Essen, Selin nach ihrem Puls.
+Im Lazarett der Garde roch es nach Desinfektion und Suppe, eine Mischung, die Mara aus Feldlazaretten kannte: Leben, das weiterging, ob man wollte oder nicht. Ihre Seite war genäht, June saß mit Linas Schatulle auf einem Stuhl, der zu klein für Trauer war, und draußen wartete Hedda Lindqvist mit einem Vertrag, den Mara noch nicht gelesen hatte. Enzo Sorel lag zwei Räume weiter unter Bewachung. Filomena Lima schlief mit Clara im Arm. Denis schrieb Nachrichten, Tomas fragte nach Essen, Selin nach ihrem Puls.
 
 Mara hatte eine Stunde, bevor das Lizenzarchiv sie schluckte. Eine Stunde als Zivilistin, verwundet, mit einer Einkaufsliste in der Tasche, die June ihr am Morgen gegeben hatte: Brot, Zitronen, Kerzen. Normale Dinge für ein Leben, das nicht normal war.
 
@@ -145,10 +145,10 @@ Mara hatte eine Stunde, bevor das Lizenzarchiv sie schluckte. Eine Stunde als Zi
 „Doch“, sagte Mara. „Aber ich kann entscheiden, womit ich anfange.“
 
 **[1]** Mit June essen und die Einkaufsliste abarbeiten, als wäre es ein normaler Tag. [Beziehung: June +1; Schuld: offen] → 20
-**[2]** Enzo Marek im Lazarett besuchen und seinen Namen ernst nehmen. [Information: Enzo; Beziehung: Enzo] → 21
-**[3]** Beatriz Limas Zeugenaussage aufnehmen, bevor Beamte sie glätten. [Information: Zeugen; Ruf: Pilger] → 22
+**[2]** Enzo Sorel im Lazarett besuchen und seinen Namen ernst nehmen. [Information: Enzo; Beziehung: Enzo] → 21
+**[3]** Filomena Limas Zeugenaussage aufnehmen, bevor Beamte sie glätten. [Information: Zeugen; Ruf: Pilger] → 22
 **[4]** Tomas und Selin anrufen, bevor der Vertrag sie zu Fernfäden macht. [Beziehung: Tomas/Selin +1; Schuld: Familie] → 23
-**[5]** Vera Lindqvist nach dem Alltag der Garde fragen, nicht nach dem Eid. [Information: Garde; Beziehung: Vera] → 24
+**[5]** Hedda Lindqvist nach dem Alltag der Garde fragen, nicht nach dem Eid. [Information: Garde; Beziehung: Vera] → 24
 
 ## 20
 
@@ -183,7 +183,7 @@ Mara musste entscheiden, wen sie zuerst anhörte, bevor sie unterschrieb oder ab
 **[1]** Sela Armitages Angebot vollständig lesen, Zeile für Zeile. [Information: ALEPH; Beziehung: Sela] → 26
 **[2]** Denis den Vertrag prüfen lassen, Papier gegen Papier. [Information: Vertrag; Beziehung: Denis +1] → 27
 **[3]** June anrufen und ihr beide Angebote ehrlich vorlesen. [Beziehung: June +1; Schuld: offen] → 28
-**[4]** Vera Lindqvist um die Prüfung bitten, sofort, ohne Bedenkzeit. [Ruf: entschlossen; Glaube] → 29
+**[4]** Hedda Lindqvist um die Prüfung bitten, sofort, ohne Bedenkzeit. [Ruf: entschlossen; Glaube] → 29
 **[5]** Archivarin Noemi Sartor nach Linas Akte und dem Listenplatz fragen. [Information: Akte; Beziehung: Noemi] → 30
 
 ## 26
@@ -196,7 +196,7 @@ Selas Angebot war fair. Das war das Beunruhigende. Schutz für Linas Cube in ein
 
 „Und wenn du die Kirche nimmst, schuldest du fünf Jahre und vielleicht dein Leben.“
 
-Mara las den Satz noch einmal. Kein Name sollte Ware sein. Genau das hatte Enzo Marek versucht: Lina zu Ware zu machen, eine Lizenz zu stehlen, bevor sie überhaupt existierte. Die Kirche wollte Mara in Rüstung. ALEPH wollte ihre Erinnerung. Beides war ein Preis. Die Frage war nur, welcher Preis Lina am ehesten wieder zu einer Person machte statt zu einem Besitz.
+Mara las den Satz noch einmal. Kein Name sollte Ware sein. Genau das hatte Enzo Sorel versucht: Lina zu Ware zu machen, eine Lizenz zu stehlen, bevor sie überhaupt existierte. Die Kirche wollte Mara in Rüstung. ALEPH wollte ihre Erinnerung. Beides war ein Preis. Die Frage war nur, welcher Preis Lina am ehesten wieder zu einer Person machte statt zu einem Besitz.
 
 Sie legte Selas Angebot neben den Vertrag. Zwei Türen. Hinter beiden stand jemand, der wartete.
 
@@ -206,7 +206,7 @@ Sie legte Selas Angebot neben den Vertrag. Zwei Türen. Hinter beiden stand jema
 
 Die Nacht vor der Unterschrift roch nach Junes Küche, Kerzenwachs und Regen, der endlich fiel. Der Vertrag lag auf dem Tisch, daneben Selas Angebot, daneben Linas Schatulle, drei Arten von Zukunft in einer Reihe. June kochte für zwei und stellte keinen dritten Teller hin, diesmal absichtlich, wie eine Entscheidung. Denis hatte seine Notizen geschickt. Tomas hatte geschrieben: *Iss was.* Selin: *Puls?* Vera hatte nur eine Zeit geschickt: Morgen, sechs Uhr, Archiv.
 
-Mara stand am Fenster und sah auf Vatikanstadt-Neu, auf Lichter, Pilger, Wachen, eine Stadt, die Namen in Stein schrieb und in Listen verkaufte. Sie war Zivilistin seit elf Wochen. Morgen würde sie vielleicht wieder Soldatin sein, nur mit einem anderen Eid. Oder sie würde ablehnen und zusehen, wie der nächste Enzo Marek besser zielte.
+Mara stand am Fenster und sah auf Vatikanstadt-Neu, auf Lichter, Pilger, Wachen, eine Stadt, die Namen in Stein schrieb und in Listen verkaufte. Sie war Zivilistin seit elf Wochen. Morgen würde sie vielleicht wieder Soldatin sein, nur mit einem anderen Eid. Oder sie würde ablehnen und zusehen, wie der nächste Enzo Sorel besser zielte.
 
 „Eine Nacht“, sagte June. „Wem gehört sie?“
 
@@ -234,13 +234,13 @@ Draußen fiel Regen auf Stein. Drinnen blieb ein Stuhl leer, aber nicht vergesse
 
 ## 37
 
-Mara unterschrieb nicht, weil sie glaubte. Sie unterschrieb, weil June recht hatte: Bestrafung war Buchhaltung, Verantwortung war Arbeit. Der Eid der Swiss Guard verlangte keine Reinheit, nur Schutz für Namen, die sich nicht selbst schützen konnten. Pater Anselm segnete nicht die Waffe, sondern Maras Hände, was sie mehr traf, als sie zugeben wollte. Vera Lindqvist gab ihr eine schwere Rüstung, die roch wie Öl und alter Weihrauch, und sagte: „Lieutenant Voss. Tarnung ist erlaubt. Lüge über Ihren Namen ist es nicht.“
+Mara unterschrieb nicht, weil sie glaubte. Sie unterschrieb, weil June recht hatte: Bestrafung war Buchhaltung, Verantwortung war Arbeit. Der Eid der Swiss Guard verlangte keine Reinheit, nur Schutz für Namen, die sich nicht selbst schützen konnten. Pater Benedikt segnete nicht die Waffe, sondern Maras Hände, was sie mehr traf, als sie zugeben wollte. Hedda Lindqvist gab ihr eine schwere Rüstung, die roch wie Öl und alter Weihrauch, und sagte: „Lieutenant Voss. Tarnung ist erlaubt. Lüge über Ihren Namen ist es nicht.“
 
 Denis schrieb alles in sein Papierbuch. Tomas schickte: *Iss was.* Selin schickte: *Komm zurück.* June hielt Linas Schatulle und sagte: „Fünf Jahre sind lang. Mach sie nicht länger, indem du stirbst.“
 
 Dann ging der Alarm los.
 
-Nicht laut. Leise, wie ein Gebet, das falsch klang. Im Lizenzarchiv, zwei Stockwerke unter ihnen, öffnete sich eine Tür, die geschlossen bleiben sollte. Kameras zeigten Rauch, eine Gestalt in Garde-Farben, die keine Garde war, und einen Mann namens Rui Braga, der lächelte, als gehöre ihm der Flur. Braga war Druck in Person: Ibarras Schatten, ein Händler mit Lizenzen, Namen und Schulden.
+Nicht laut. Leise, wie ein Gebet, das falsch klang. Im Lizenzarchiv, zwei Stockwerke unter ihnen, öffnete sich eine Tür, die geschlossen bleiben sollte. Kameras zeigten Rauch, eine Gestalt in Garde-Farben, die keine Garde war, und einen Mann namens Álvaro Seixas, der lächelte, als gehöre ihm der Flur. Braga war Druck in Person: Ibarras Schatten, ein Händler mit Lizenzen, Namen und Schulden.
 
 „Erster Einsatz, Lieutenant“, sagte Lindqvist. „Archiv schützen. Keine Toten ohne Namen. Verstanden?“
 
@@ -254,7 +254,7 @@ Mara nahm die Hellebarde. Sie war schwerer als Erinnerung und ehrlicher als Schu
 
 ## 38
 
-Das Archiv war kein Raum, es war eine Stadt aus Regalen: Cubes in Schatullen, Akten in Papier, Namen in Reihen, die bis in den Schatten reichten. Rauch kroch über den Boden. Rui Braga stand am Lizenzterminal und lud Daten herunter, während zwei Söldner — Marta Ilves und Jonah Krell — die Gänge deckten. Marta schoss zuerst, traf Maras Rüstung an der Schulter und ließ Funken wie Sterne sprühen.
+Das Archiv war kein Raum, es war eine Stadt aus Regalen: Cubes in Schatullen, Akten in Papier, Namen in Reihen, die bis in den Schatten reichten. Rauch kroch über den Boden. Álvaro Seixas stand am Lizenzterminal und lud Daten herunter, während zwei Söldner — Ronja Kask und Jonah Krell — die Gänge deckten. Marta schoss zuerst, traf Maras Rüstung an der Schulter und ließ Funken wie Sterne sprühen.
 
 Mara ging vorwärts, statt Deckung zu suchen, weil die Regale hinter ihr Menschen waren, auch wenn sie nicht atmeten. Die Hellebarde schlug Martas Waffe zur Seite, der Schaft traf ihre Rippen, sie fiel keuchend, lebte. Jonah Krell stach mit einem Kampfmesser nach dem Gelenk der Rüstung, fand Fleisch, und Mara schrie nicht, sie drehte sich, rammte ihn gegen ein Regal und hörte Cubes klirren wie Gläser bei einem Erdbeben.
 
@@ -268,7 +268,7 @@ Braga lächelte am Terminal. „Lieutenant Voss. Die Kirche hat dich also gekauf
 
 ## 43
 
-Im Archiv war der Kampf jetzt ein Raum voller Entscheidungen, die alle gleichzeitig brannten. Braga stand am Terminal, das Datenmodul in der Hand, Marta Ilves hielt ihre Rippen und ihre Waffe zugleich, Jonah Krell blutete aus der Hand und sah aus, als rechne er aus, ob Sterben für Braga sich lohnte. Elio Fontana, der Archivar, atmete flach zwischen Regalen. Rauch fraß Papier. Cubes klirrten bei jedem Schritt, kleine Schatullen mit Menschen darin, die nicht schreien konnten.
+Im Archiv war der Kampf jetzt ein Raum voller Entscheidungen, die alle gleichzeitig brannten. Braga stand am Terminal, das Datenmodul in der Hand, Ronja Kask hielt ihre Rippen und ihre Waffe zugleich, Jonah Krell blutete aus der Hand und sah aus, als rechne er aus, ob Sterben für Braga sich lohnte. Elio Fontana, der Archivar, atmete flach zwischen Regalen. Rauch fraß Papier. Cubes klirrten bei jedem Schritt, kleine Schatullen mit Menschen darin, die nicht schreien konnten.
 
 Vera sicherte die Treppe, Anselm zog Verwundete aus dem Rauch, Denis sprach in Maras Ohr wie ein zweiter Herzschlag: „Listen gespiegelt, Türen offen, June sicher in der Kapelle.“ June. Lina. Der Grund, warum Mara in Rüstung stand und nicht mehr Zivilistin war.
 
@@ -277,7 +277,7 @@ Braga lächelte. „Lieutenant, wir können das wie Kaufleute beenden.“
 Mara musste wählen, was sie zuerst rettete: Daten, Menschen oder den Eid, der beides verlangte.
 
 **[1]** Bragas Datenmodul sichern, bevor er es löscht oder wirft. [Mission: Datenmodul, WIP-Wurf; Information: Listen] → 44
-**[2]** Marta Ilves versorgen und ihr die Aufgabe anbieten, mit Namen. [Beziehung: Marta; Ruf: Garde] → 45
+**[2]** Ronja Kask versorgen und ihr die Aufgabe anbieten, mit Namen. [Beziehung: Marta; Ruf: Garde] → 45
 **[3]** Jonah Krell entwaffnen, ohne ihn zu töten oder Cubes zu gefährden. [Kampf; Schuld: Jonah] → 46
 **[4]** Die Regalreihen und Cubes vor Rauch und Feuer schützen. [Namen: Cubes; Verletzung möglich] → 47
 **[5]** June in der Kapelle warnen und Denis die Käuferliste laut vorlesen lassen. [Beziehung: June; Information: Käufer] → 48
@@ -298,7 +298,7 @@ Sie fing seine Hand, bevor er werfen konnte, oder sie fing das Modul im Fall —
 
 ## 49
 
-Braga war gestellt, aber nicht besiegt. Kaufleute sind erst besiegt, wenn niemand mehr ihre Preise zahlt, und draußen warteten Käufer, Beamte, Anwälte und eine Warteliste voller Namen, die nicht wussten, dass man sie verkauft hatte. Marta Ilves saß gefesselt und versorgt an einem Regal. Jonah Krell hielt seine Hand und schwieg. Elio Fontana atmete. Noemi Sartor zählte Schatullen wie eine Mutter Kinder nach einem Feuer.
+Braga war gestellt, aber nicht besiegt. Kaufleute sind erst besiegt, wenn niemand mehr ihre Preise zahlt, und draußen warteten Käufer, Beamte, Anwälte und eine Warteliste voller Namen, die nicht wussten, dass man sie verkauft hatte. Ronja Kask saß gefesselt und versorgt an einem Regal. Jonah Krell hielt seine Hand und schwieg. Elio Fontana atmete. Noemi Sartor zählte Schatullen wie eine Mutter Kinder nach einem Feuer.
 
 Vera stand an der Treppe, Anselm bei den Verwundeten, Denis in Maras Ohr, June in der Kapelle mit Lina. Das Datenmodul lag zwischen Mara und Braga auf dem Boden, klein, schwarz, voller Preise für Rückkehr.
 
@@ -316,7 +316,7 @@ Mara musste wählen, wie der erste Einsatz einer Gardistin endete: mit Handschel
 
 „Verhandeln wir“, sagte Mara, und Braga lächelte, bis sie fortfuhr: „Laut. Mit Namen. Wer kauft, wer verkauft, wer unterschreibt. Denis schreibt mit, Noemi bezeugt, Vera hört zu. Kein Satz ohne Namen, Rui. Sonst Handschellen und Schweigen.“
 
-Braga sah sich um: Marta, die ausgesagt hatte. Jonah, der lebte. Elio, der atmete. Zeugen überall, keine Ware mehr. „Caspar Vane verkauft die Plätze“, sagte er schließlich. „Ich bringe Listen und nehme Geld. Käufer sind Leute, die Rückkehr wollen, ohne zu warten, und Beamte, die Wartelisten wie Grundstücke behandeln. Lina Park wurde angeboten, bevor ihre Anhörung angesetzt war. Jemand wollte sie als Druckmittel gegen dich, Lieutenant. Oder gegen June.“
+Braga sah sich um: Marta, die ausgesagt hatte. Jonah, der lebte. Elio, der atmete. Zeugen überall, keine Ware mehr. „Caspar Roux verkauft die Plätze“, sagte er schließlich. „Ich bringe Listen und nehme Geld. Käufer sind Leute, die Rückkehr wollen, ohne zu warten, und Beamte, die Wartelisten wie Grundstücke behandeln. Lina Park wurde angeboten, bevor ihre Anhörung angesetzt war. Jemand wollte sie als Druckmittel gegen dich, Lieutenant. Oder gegen June.“
 
 „Name.“
 
@@ -328,25 +328,25 @@ Mara nickte Denis zu, der alles schrieb. Ein Siegel ohne Namen war ein Anfang. U
 
 ## 55
 
-Rui Braga floh nicht. Kaufleute fliehen selten, sie verhandeln. Er legte das Datenmodul auf den Boden, hob die Hände und sagte: „Die Listen sind schon verkauft, Lieutenant. Nicht an mich. Durch mich. Jemand kauft Lizenzen, bevor die Gremien sie vergeben. Lina Park steht darauf. Mit einem Preis, der selbst mich nervös macht.“
+Álvaro Seixas floh nicht. Kaufleute fliehen selten, sie verhandeln. Er legte das Datenmodul auf den Boden, hob die Hände und sagte: „Die Listen sind schon verkauft, Lieutenant. Nicht an mich. Durch mich. Jemand kauft Lizenzen, bevor die Gremien sie vergeben. Lina Park steht darauf. Mit einem Preis, der selbst mich nervös macht.“
 
-Marta Ilves lag am Boden und hielt ihre Rippen. Jonah Krell hielt sein gebrochenes Handgelenk. Elio Fontana atmete. Kein Toter ohne Namen. Kein Toter überhaupt. Mara stand im Rauch des Lizenzarchivs, schwere Rüstung zerkratzt, Hellebarde gesenkt, und fühlte, wie der Eid sich anfühlte: nicht wie Reinheit, sondern wie Gewicht, das man freiwillig trägt.
+Ronja Kask lag am Boden und hielt ihre Rippen. Jonah Krell hielt sein gebrochenes Handgelenk. Elio Fontana atmete. Kein Toter ohne Namen. Kein Toter überhaupt. Mara stand im Rauch des Lizenzarchivs, schwere Rüstung zerkratzt, Hellebarde gesenkt, und fühlte, wie der Eid sich anfühlte: nicht wie Reinheit, sondern wie Gewicht, das man freiwillig trägt.
 
-Vera Lindqvist kam durch den Rauch. „Erster Einsatz bestanden, Lieutenant Voss. Die Anhörung für Lina Park wird angesetzt. Datum folgt. Ausbildung beginnt morgen.“
+Hedda Lindqvist kam durch den Rauch. „Erster Einsatz bestanden, Lieutenant Voss. Die Anhörung für Lina Park wird angesetzt. Datum folgt. Ausbildung beginnt morgen.“
 
 „Und Braga?“
 
 „Lebt. Redet. Vielleicht.“ Lindqvist sah auf das Datenmodul. „Jemand handelt mit Rückkehr. Das ist unser Krieg jetzt.“
 
-Draußen wartete June mit der Schatulle. Denis schrieb Namen ins Papierbuch: Enzo Marek, Paolo Serra, Beatriz Lima, Marta Ilves, Jonah Krell, Elio Fontana, Rui Braga, Lina Park. Mara las die Liste und nickte. Schön war das nicht. Aber es war ein Anfang, und der Preis würde kommen, wie er immer kam: mit Namen.
+Draußen wartete June mit der Schatulle. Denis schrieb Namen ins Papierbuch: Enzo Sorel, Ettore Galli, Filomena Lima, Ronja Kask, Jonah Krell, Elio Fontana, Álvaro Seixas, Lina Park. Mara las die Liste und nickte. Schön war das nicht. Aber es war ein Anfang, und der Preis würde kommen, wie er immer kam: mit Namen.
 
 **[Weiter → 56]**
 
 ## 56
 
-Am nächsten Morgen stand Mara um fünf Uhr im Hof der Kaserne, Uniform gerade, Rüstung geprüft, Hellebarde in der Hand, und Vera Lindqvist sah sie an wie eine Rechnung, die endlich aufging. Sara Conti gähnte. Noah Frei brachte Kaffee und nannte sie Lieutenant, ohne zu grinsen. Anselm segnete nicht die Waffe, sondern die Dienstliste, auf der Namen standen, die heute geschützt werden mussten: Pilger, Archivare, June Park als Angehörige, Lina Park als Anhörung.
+Am nächsten Morgen stand Mara um fünf Uhr im Hof der Kaserne, Uniform gerade, Rüstung geprüft, Hellebarde in der Hand, und Hedda Lindqvist sah sie an wie eine Rechnung, die endlich aufging. Sara Conti gähnte. Timo Frei brachte Kaffee und nannte sie Lieutenant, ohne zu grinsen. Anselm segnete nicht die Waffe, sondern die Dienstliste, auf der Namen standen, die heute geschützt werden mussten: Pilger, Archivare, June Park als Angehörige, Lina Park als Anhörung.
 
-June hatte geschrieben: *Ich koche heute für eine. Aber ich stelle den dritten Teller in den Schrank, nicht weg.* Tomas: *Iss was.* Selin: *Puls?* Denis: *Caspar Vane hat ein Büro, das es offiziell nicht gibt. Ich habe es ins Buch geschrieben.*
+June hatte geschrieben: *Ich koche heute für eine. Aber ich stelle den dritten Teller in den Schrank, nicht weg.* Tomas: *Iss was.* Selin: *Puls?* Denis: *Caspar Roux hat ein Büro, das es offiziell nicht gibt. Ich habe es ins Buch geschrieben.*
 
 Mara sah auf Vatikanstadt-Neu, auf Stein, Pilger, Glocken, und fühlte den Eid nicht als Kette, sondern als Gewicht, das sie freiwillig trug. Fünf Jahre. Eine Anhörung. Ein Markt, der Rückkehr verkaufte. Eine Frau in einer Schatulle, die entscheiden sollte, ob sie zurückkam und wem sie vergab.
 
@@ -360,7 +360,7 @@ Mara stand still, ohne zu drohen, und lächelte fast. Schön war das nicht. Aber
 
 ## 57
 
-Die Kaserne der Garde lag hinter einer Mauer, die älter aussehen wollte, als Vatikanstadt-Neu es erlaubte. Dahinter roch es nach Stein, Öl und nassem Leder, nicht nach Weihrauch. Hauptmannin Vera Lindqvist wartete im Hof, die Hände auf dem Rücken, und sah Mara Voss an, wie man eine Waffe ansieht, die jemand falsch herum trägt. „Sie haben den Archivangriff überlebt“, sagte sie. „Das macht Sie nicht zur Gardistin. Das macht Sie nur schwerer zu beerdigen.“
+Die Kaserne der Garde lag hinter einer Mauer, die älter aussehen wollte, als Vatikanstadt-Neu es erlaubte. Dahinter roch es nach Stein, Öl und nassem Leder, nicht nach Weihrauch. Hauptmannin Hedda Lindqvist wartete im Hof, die Hände auf dem Rücken, und sah Mara Voss an, wie man eine Waffe ansieht, die jemand falsch herum trägt. „Sie haben den Archivangriff überlebt“, sagte sie. „Das macht Sie nicht zur Gardistin. Das macht Sie nur schwerer zu beerdigen.“
 
 Mara trug noch Zivilkleidung. Unter dem Vertrag, den sie unterschrieben hatte, stand kein Rang, nur eine Bedingung: Dienst gegen die Wiederbelebungslizenz für Lina Parks Cube. Vera las den Zweifel in ihrem Gesicht und lächelte ohne Wärme. „Die Schweizer Garde bewacht nicht Mauern, Frau Voss. Sie bewacht Namen, die andere zu Akten machen wollen. Manchmal mit Hellebarde. Meistens mit Geduld. Beides werden Sie lernen, oder Sie gehen.“
 
@@ -386,7 +386,7 @@ Mara dachte an Lina, deren Cube in einem Archivfach lag, kalt und nummeriert. St
 
 ## 63
 
-Die Mensa der Garde roch nach Suppe, Brot und nassem Leder, und sie war lauter, als Mara von einer Zeremonientruppe erwartet hatte. Gardisten lachten, stritten über Dienstpläne, zeigten Fotos von Kindern, Eltern, gespeicherten Geschwistern. Sara Conti winkte Mara an einen Tisch, Noah Frei rückte einen Stuhl zurecht, als wäre sie schon eine von ihnen und nicht die Frau, die gestern noch Zivilistin gewesen war und heute einen Eid trug wie eine zweite Haut.
+Die Mensa der Garde roch nach Suppe, Brot und nassem Leder, und sie war lauter, als Mara von einer Zeremonientruppe erwartet hatte. Gardisten lachten, stritten über Dienstpläne, zeigten Fotos von Kindern, Eltern, gespeicherten Geschwistern. Sara Conti winkte Mara an einen Tisch, Timo Frei rückte einen Stuhl zurecht, als wäre sie schon eine von ihnen und nicht die Frau, die gestern noch Zivilistin gewesen war und heute einen Eid trug wie eine zweite Haut.
 
 An der Wand hing die Dienstliste der Woche: Tor, Kapelle, Archiv, Pilgerzug, Anhörungstransport. Lina Parks Name stand nicht darauf. Noch nicht. Mara sah die leere Zeile, in die er gehörte, und spürte den alten Zorn, der Türen eintreten wollte.
 
@@ -420,7 +420,7 @@ In der Rüstkammer hing die Uniform wie eine Drohung aus Stoff: Blau, Rot, Gelb,
 
 *Erstvorkommen — Tarnung schwere Rüstung: Maras Garde-Rüstung verbindet zeremonielle Außenschicht mit militärischer Panzerung. Sie schützt wie eine ORC-Rüstung, darf aber nie wie eine aussehen. Wird sie erkannt, ist nicht nur Mara enttarnt, sondern die Kirche als Kriegspartei bloßgestellt. Der Preis der Tarnung ist Zurückhaltung: keine schweren Waffen offen, keine Drohgebärden.*
 
-Pater Anselm Riva trat ein, Arzt und Kirchenbeobachter, mit einer Tasse Tee, die er Mara reichte, als wäre das ein Sakrament gegen Eile. „Sie sehen aus, als wollten Sie die Rüstung fragen, ob sie Lina kennt“, sagte er sanft. „Sie kennt nur Ihr Gewicht. Das muss reichen.“ Mara fuhr über die kalte Brustplatte. „Und wenn ich darin sterbe?“ Anselm zuckte nicht. „Dann bewahren wir Ihren Namen besser als Ihre Akte. Versprochen.“
+Pater Benedikt Riva trat ein, Arzt und Kirchenbeobachter, mit einer Tasse Tee, die er Mara reichte, als wäre das ein Sakrament gegen Eile. „Sie sehen aus, als wollten Sie die Rüstung fragen, ob sie Lina kennt“, sagte er sanft. „Sie kennt nur Ihr Gewicht. Das muss reichen.“ Mara fuhr über die kalte Brustplatte. „Und wenn ich darin sterbe?“ Anselm zuckte nicht. „Dann bewahren wir Ihren Namen besser als Ihre Akte. Versprochen.“
 
 Vera schloss den Schrank halb. „Anprobe oder Theorie?“
 
@@ -468,7 +468,7 @@ Anselm reichte Mara den kalten Tee. „Schön“, sagte er. „Aber mit Preis. W
 
 ## 81
 
-Die Ausbildungswoche hatte einen Rhythmus wie ein Gebet mit Dienstplan: Tor, Kapelle, Archiv, Mensa, Hof, Nachtdienst, Namen lernen, bis sie nicht mehr wie Listen klangen. Mara kannte jetzt Sara Contis Bruder, Noah Freis Mutter, die Pilgerführer, die Händler, die Segen verkauften, und die Archivare, die Stempel prüften, als hinge ein Leben daran — weil es das tat. Vera ließ sie Fehler machen und korrigierte sie ohne Demütigung, was schlimmer und besser war.
+Die Ausbildungswoche hatte einen Rhythmus wie ein Gebet mit Dienstplan: Tor, Kapelle, Archiv, Mensa, Hof, Nachtdienst, Namen lernen, bis sie nicht mehr wie Listen klangen. Mara kannte jetzt Sara Contis Bruder, Timo Freis Mutter, die Pilgerführer, die Händler, die Segen verkauften, und die Archivare, die Stempel prüften, als hinge ein Leben daran — weil es das tat. Vera ließ sie Fehler machen und korrigierte sie ohne Demütigung, was schlimmer und besser war.
 
 Anselm brachte Tee und Fragen. Denis schrieb Nachrichten über Makler, Zeugen, June, die schlief, June, die kochte, June, die Linas Jacke wusch. Tomas schickte: *Iss was.* Selin: *Puls?* Sela schickte nichts, was bei ihr Respekt war.
 
@@ -562,7 +562,7 @@ Denis legte auf, aber die Liste blieb in Maras Kopf wie ein Stein im Schuh. Morg
 
 ## 100
 
-Mara rief Noemi Sartor in die Rüstkammer und Denis auf den Schirm, Papier gegen Liste, Archiv gegen Buch. Zwei Familien erpresst, eine gezahlt, ein Zeuge verstummt. Noemi prüfte Stempel, Denis Daten, Mara Zeiten und Tore. Zusammen ergaben sie ein Muster wie ein Fingerabdruck auf einer Schatulle: Emil Rahn lief, Caspar Vane verkaufte, ein Anwalt beschleunigte, ein Prüfer stempelte zu glatt.
+Mara rief Noemi Sartor in die Rüstkammer und Denis auf den Schirm, Papier gegen Liste, Archiv gegen Buch. Zwei Familien erpresst, eine gezahlt, ein Zeuge verstummt. Noemi prüfte Stempel, Denis Daten, Mara Zeiten und Tore. Zusammen ergaben sie ein Muster wie ein Fingerabdruck auf einer Schatulle: Gregor Rahn lief, Caspar Roux verkaufte, ein Anwalt beschleunigte, ein Prüfer stempelte zu glatt.
 
 *[Würfel: W20 ≤ WIP (Denis, WIP 12), +3 für sein Papierbuch, +3 für Noemis Stempelkenntnis, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Das Muster ist beweisbar, Zeugen bekommen Schutz, bevor sie verschwinden. Misserfolg: Eine Zeile fehlt, Alarm +1, und jemand weiß, dass die Garde hinsieht — aber June und Denis stehen jetzt auf der Schutzliste. Der Weg bleibt derselbe.]*
 
@@ -612,13 +612,13 @@ Anselm lächelte. „Schön.“ Vera schloss die Liste. „Aber mit Preis“, sa
 
 ## 112
 
-Der Rückflug von San Pietro brachte Mara nach Vatikanstadt-Neu zurück, Uniform im Gepäck, Rüstung versiegelt, Linas grüne Jacke und Buch in einer Tasche, die sie nicht aus der Hand gab. June schrieb: *Ich habe Suppe gegessen. Denis hat vorgelesen. Schutz vor der Tür ist höflich und isst mein Brot.* Tomas: *Iss was.* Selin: *Puls?* Denis: *Emil Rahn beobachtet, Caspar Vane im Buch, Zeugen ungekauft. Morgen Anhörungswoche, Lieutenant Festumzug.*
+Der Rückflug von San Pietro brachte Mara nach Vatikanstadt-Neu zurück, Uniform im Gepäck, Rüstung versiegelt, Linas grüne Jacke und Buch in einer Tasche, die sie nicht aus der Hand gab. June schrieb: *Ich habe Suppe gegessen. Denis hat vorgelesen. Schutz vor der Tür ist höflich und isst mein Brot.* Tomas: *Iss was.* Selin: *Puls?* Denis: *Gregor Rahn beobachtet, Caspar Roux im Buch, Zeugen ungekauft. Morgen Anhörungswoche, Lieutenant Festumzug.*
 
-Vera wartete am Tor mit der Dienstliste. Linas Name stand jetzt darauf, nicht als Fall, sondern als bewachter Transport, Zeugnis, Aufgabe: Park, Lina. Angehörige: June Park. Zeugen: Denis Adeyemi, Mara Voss, Anselm Riva. Garde-Schutz: Sara Conti, Noah Frei.
+Vera wartete am Tor mit der Dienstliste. Linas Name stand jetzt darauf, nicht als Fall, sondern als bewachter Transport, Zeugnis, Aufgabe: Park, Lina. Angehörige: June Park. Zeugen: Denis Adeyemi, Mara Voss, Benedikt Riva. Garde-Schutz: Sara Conti, Timo Frei.
 
 „Bereit für den Namen?“, fragte Vera.
 
-Mara dachte an den Brunnen, an Enzo, Beatriz, Clara, an Sara Bruder Matteo, an Noor Haddad, an June Küche und Linas Jacke. „Bereit, stehen zu bleiben“, sagte sie. „Bereit, zu sprechen, wenn es zählt. Bereit, niemanden zu verkaufen, auch mich nicht.“
+Mara dachte an den Brunnen, an Enzo, Beatriz, Clara, an Sara Bruder Matteo, an Noor Nasser, an June Küche und Linas Jacke. „Bereit, stehen zu bleiben“, sagte sie. „Bereit, zu sprechen, wenn es zählt. Bereit, niemanden zu verkaufen, auch mich nicht.“
 
 Anselm lächelte. „Schön.“ Vera schloss die Liste. „Aber mit Preis.“
 
@@ -632,7 +632,7 @@ Mara nahm die Uniform vom Haken. Morgen begann die Anhörung, und ein Name musst
 
 Die Anhörung fand in einem Raum statt, der für Reue gebaut war und für Bürokratie benutzt wurde. Kein Fenster, ein Tisch aus hellem Holz, an der Wand ein Kreuz, das so schlicht war, dass es teuer gewesen sein musste. Auf dem Tisch stand Lina Parks Cube in einer durchsichtigen Halterung, beschriftet, versiegelt, mit einer Nummer, die Mara auswendig kannte und nie wieder hören wollte.
 
-June saß links von ihr, die Hände so fest ineinander verschränkt, dass die Knöchel weiß wurden. Denis Adeyemi saß rechts, sein Papierbuch geschlossen vor sich, als wäre Papier das Einzige im Raum, das nicht heimlich mitschrieb. Pater Anselm Riva stand an der Tür, Arzt und Kirchenbeobachter in einer Person, und Hauptmannin Vera Lindqvist stand hinter Mara, wie Ausbilderinnen stehen: bereit, einen Fehler zu korrigieren, bevor er laut wird.
+June saß links von ihr, die Hände so fest ineinander verschränkt, dass die Knöchel weiß wurden. Denis Adeyemi saß rechts, sein Papierbuch geschlossen vor sich, als wäre Papier das Einzige im Raum, das nicht heimlich mitschrieb. Pater Benedikt Riva stand an der Tür, Arzt und Kirchenbeobachter in einer Person, und Hauptmannin Hedda Lindqvist stand hinter Mara, wie Ausbilderinnen stehen: bereit, einen Fehler zu korrigieren, bevor er laut wird.
 
 Die **Cube-Anhörung** war kein Prozess. Die Kirche prüfte nur, ob eine Wiederbelebungslizenz erteilt werden durfte: ob der gespeicherte Mensch eine Person mit Namen und Angehörigen war — oder ein Datensatz, über den man verfügen konnte wie über eine Akte.
 
@@ -938,13 +938,13 @@ Die Söldnerin stand mit erhobenen Händen im Korridor und sah aus, als hätte i
 
 ## 162
 
-„Name“, sagte Mara zu der Söldnerin mit erhobenen Händen, ruhig, wie bei Enzo Marek am Brunnen, wie bei Luca Bianchi in der Übung. „Nicht Auftraggeber. Ihrer.“
+„Name“, sagte Mara zu der Söldnerin mit erhobenen Händen, ruhig, wie bei Enzo Sorel am Brunnen, wie bei Luca Bianchi in der Übung. „Nicht Auftraggeber. Ihrer.“
 
 „Ines Duarte“, sagte die Frau. „Träger-Sicherheit, angeblich. Man sagte uns, administrative Maßnahme, Cube überführen, Angehörige entfernen, keine Zeugen mit Rang. Man sagte uns nicht: Anhörung, Priester, Garde-Hauptmannin, eine Frau mit Jacke, die Lina Park heißt und nicht Nummer.“
 
 Denis schrieb alles auf. Vera ließ Ines fesseln, mit Namen, Grund, Zeugen, Verband für ihre Hand. Anselm prüfte die Verwundeten. June stand neben dem Tisch und sagte: „Lina Park. Adresse. Merken Sie sich das, Ines Duarte, wenn Ihr Auftraggeber Sie als Zahl behandelt.“
 
-Ines nickte langsam. „Caspar Vane verkauft die Plätze. Der Träger verlädt auf San Pietro. Und ein Siegel, staatlich, beschädigt, steht dahinter wie ein größerer Kaufmann.“
+Ines nickte langsam. „Caspar Roux verkauft die Plätze. Der Träger verlädt auf San Pietro. Und ein Siegel, staatlich, beschädigt, steht dahinter wie ein größerer Kaufmann.“
 
 Mara nickte. Ein Name, ein Ort, ein Siegel. Der Handel hatte Gesichter bekommen, und Gesichter konnte man vor Gericht stellen.
 
@@ -992,11 +992,11 @@ Die Orbitalstation **San Pietro** hing über Neoterra wie eine kleine, streng be
 
 Mara Voss stand in schwerer Garderüstung vor dem Lizenzarchiv, als der erste Schuss die Andockschleuse traf. Keine Warnung. Kein Ultimatum. Nur ein weißer Blitz, ein Druckstoß und das Kreischen von Metall, das sich an seine Form erinnerte und sie verlor.
 
-„Kontakt, Schleuse drei“, sagte Hauptmannin Vera Lindqvist ruhig. „Zwölf, vielleicht mehr. Sie tragen keine Farben.“
+„Kontakt, Schleuse drei“, sagte Hauptmannin Hedda Lindqvist ruhig. „Zwölf, vielleicht mehr. Sie tragen keine Farben.“
 
 Denis Adeyemi, neben Mara am Terminal, wurde blass. „Sie greifen nicht das Archiv an. Sie greifen die Sicherungskopie an. Wenn die fällt, ist Linas Lizenz nur noch ein Eintrag, den jeder Richter anzweifeln kann.“
 
-Pater Anselm Riva legte eine Hand auf das kalte Schott. „Dann verteidigen wir einen Namen.“
+Pater Benedikt Riva legte eine Hand auf das kalte Schott. „Dann verteidigen wir einen Namen.“
 
 Mara entsicherte ihr Gewehr. „Nein. Wir verteidigen die Frau, die ihn trägt.“
 
@@ -1010,7 +1010,7 @@ Mara entsicherte ihr Gewehr. „Nein. Wir verteidigen die Frau, die ihn trägt.�
 
 Die Schleuse war ein Trichter, und Mara machte ihn zu einer Falle. Vera stellte zwei Gardisten hinter die Frachtkisten, einen dritten an die Wartungsleiter. Mara blieb sichtbar in der Mitte stehen, schwere Rüstung, geschlossenes Visier, das Wappen der Garde auf der Brust. Wer sie sah, sollte glauben, der Weg sei frei. Wer schoss, verriet seine Position.
 
-Der erste Angreifer hieß, wie sie später erfuhr, Mateo Rinaldi. Er kam mit einem Sturmgewehr um die Ecke, zu schnell, zu sicher, und Maras erster Feuerstoß nahm ihn an Schulter und Brust. Er fiel nicht wie in Filmen. Er knickte ein, versuchte sich an der Wand zu halten und hinterließ einen roten Handabdruck auf dem weißen Lack. Vera schoss den zweiten nieder, eine Frau namens Ilse Brandt, die noch im Fallen ihre Waffe auf die Gardisten richtete.
+Der erste Angreifer hieß, wie sie später erfuhr, Fabio Rinaldi. Er kam mit einem Sturmgewehr um die Ecke, zu schnell, zu sicher, und Maras erster Feuerstoß nahm ihn an Schulter und Brust. Er fiel nicht wie in Filmen. Er knickte ein, versuchte sich an der Wand zu halten und hinterließ einen roten Handabdruck auf dem weißen Lack. Vera schoss den zweiten nieder, eine Frau namens Ilse Kortmann, die noch im Fallen ihre Waffe auf die Gardisten richtete.
 
 Dann wurde es eng. Granatsplitter hämmerten gegen Maras Panzerung, ein Gardist schrie auf, und der Geruch von Blut mischte sich mit Ozon. Mara ging vor, Schritt für Schritt, und zwang die Angreifer zurück in die Schleuse. Sie hasste, wie vertraut sich das anfühlte. Sie hasste noch mehr, dass sie gut darin war.
 
@@ -1038,7 +1038,7 @@ Mara musste wählen, wo sie stand, bevor das Archiv zu löschen begann.
 
 ## 176
 
-Mara stellte sich neben Vera in die Schleuse, sichtbar, schwere Rüstung, Wappen auf der Brust, eine Mauer mit Namen. Sara und Noah deckten die Flanken, Anselm zog Verwundete zurück, Denis zählte über Funk Türen und Sekunden. Die zweite Welle kam schnell und sicher, zu sicher, wie Mateo Rinaldi, wie Ilse Brandt, Menschen, die sich verkauft hatten und den Preis nicht kannten.
+Mara stellte sich neben Vera in die Schleuse, sichtbar, schwere Rüstung, Wappen auf der Brust, eine Mauer mit Namen. Sara und Noah deckten die Flanken, Anselm zog Verwundete zurück, Denis zählte über Funk Türen und Sekunden. Die zweite Welle kam schnell und sicher, zu sicher, wie Fabio Rinaldi, wie Ilse Kortmann, Menschen, die sich verkauft hatten und den Preis nicht kannten.
 
 „Namen“, rief Mara, bevor sie schoss. „Wer hier stirbt, stirbt nicht als Fremder. Ergebt euch, und ihr lebt als Zeugen.“
 
@@ -1080,7 +1080,7 @@ Mara stellte sich zwischen Denis und die Schützen, breite Rüstung, schmaler Me
 
 „Das weiß June schon.“
 
-Ein Angreifer, eine Frau mit kurz geschorenem Haar, kam von links mit einer Schrotflinte. Mara drehte sich, fing den Lauf, und der Schuss riss die Deckenverkleidung herunter. Im Staubregen schlug Mara ihr den Kolben gegen den Helm. Die Frau, Carla Nunes, ging zu Boden und blieb liegen, die Hand noch um die Waffe gekrampft.
+Ein Angreifer, eine Frau mit kurz geschorenem Haar, kam von links mit einer Schrotflinte. Mara drehte sich, fing den Lauf, und der Schuss riss die Deckenverkleidung herunter. Im Staubregen schlug Mara ihr den Kolben gegen den Helm. Die Frau, Dalia Nunes, ging zu Boden und blieb liegen, die Hand noch um die Waffe gekrampft.
 
 Dann verstummte das Terminal. Denis sank langsam an der Konsole herab, die Hand auf seiner blutenden Seite. „Gestoppt“, flüsterte er. „Aber sie haben die halbe Kopie. Mara … sie haben genug gelöscht, um Lina zu bestreiten.“
 
@@ -1110,7 +1110,7 @@ Mara trug Denis mit Sara Conti zur Krankenstation, Trage schwer, Korridor rauche
 
 „Du stirbst nicht für eine Fußnote“, sagte Mara und nahm seine kalte Hand. „Du hast Aisha, Kinder, June, mich. Du wirst Schmerzen haben, eine Narbe und eine Meinung dazu. Aber du lebst.“
 
-Dr. Ines Halvorsen übernahm mit kurzen Befehlen und ohne Mitleid in der Stimme, was Mara dankbar machte. „Milz, Blutverlust, Operation jetzt. Er ist jung und stur.“
+Dr. Solveig Halvorsen übernahm mit kurzen Befehlen und ohne Mitleid in der Stimme, was Mara dankbar machte. „Milz, Blutverlust, Operation jetzt. Er ist jung und stur.“
 
 Mara rief June an, Bild an, und sagte: „Denis lebt. Lina ist da, ausgesetzt, beschädigt, aber da. Priya bezeugt drei Siegel. Ich lasse nicht zu, dass sie zu einer Akte wird.“
 
@@ -1212,7 +1212,7 @@ June nickte, und in diesem Nicken lag mehr Eid als in jeder Kapelle, mehr Treue 
 
 ## 205
 
-Selas Angebot lag auf dem Tisch, Denis lag in der Operation, Linas Lizenz war ausgesetzt, und San Pietro wartete auf die zweite Welle, die nicht mit Schüssen kommen würde, sondern mit Anwälten, Offizieren und Kommandant Elias Brandt, der so tat, als sei der Angriff ein Wetterereignis gewesen. Vera legte ihren Helm ab und war jünger und müder, als Mara erwartet hatte. Anselm faltete die Hände. Priya hielt die Akte fest, als könne Papier Mut ersetzen. June war auf dem Bildschirm, Linas Jacke hinter ihr, und wartete, wie sie seit Monaten wartete, nur jetzt mit Zeugen.
+Selas Angebot lag auf dem Tisch, Denis lag in der Operation, Linas Lizenz war ausgesetzt, und San Pietro wartete auf die zweite Welle, die nicht mit Schüssen kommen würde, sondern mit Anwälten, Offizieren und Kommandant Konrad Wendt, der so tat, als sei der Angriff ein Wetterereignis gewesen. Vera legte ihren Helm ab und war jünger und müder, als Mara erwartet hatte. Anselm faltete die Hände. Priya hielt die Akte fest, als könne Papier Mut ersetzen. June war auf dem Bildschirm, Linas Jacke hinter ihr, und wartete, wie sie seit Monaten wartete, nur jetzt mit Zeugen.
 
 Mara musste die nächsten Stunden entscheiden, nicht für immer, aber für die Zeit, in der Angreifer, Beamte und Retter ihre eigene Wahrheit schrieben. Garde oder ALEPH, Eid oder Aussage, Kirche oder O-12, Denis' Leben, Junes Warten, Linas Name — alles lag auf einem Tisch wie eine geladene Waffe, die niemand anfassen wollte.
 
@@ -1242,7 +1242,7 @@ Draußen kamen Anwälte näher.
 
 ## 211
 
-Die zweite Welle kam nicht mit Schüssen. Sie kam mit Anwälten, Offizieren und einem Stationskommandanten, der so tat, als sei der Angriff ein Wetterereignis gewesen. Kommandant Elias Brandt — nicht verwandt mit der toten Ilse, wie er zweimal betonte — verlangte Maras Waffe, ihren Bericht und Linas Lizenzakte zur „Sicherung“.
+Die zweite Welle kam nicht mit Schüssen. Sie kam mit Anwälten, Offizieren und einem Stationskommandanten, der so tat, als sei der Angriff ein Wetterereignis gewesen. Kommandant Konrad Wendt — nicht verwandt mit der toten Ilse, wie er zweimal betonte — verlangte Maras Waffe, ihren Bericht und Linas Lizenzakte zur „Sicherung“.
 
 „Sicherung“, wiederholte Vera. „So nennen wir das jetzt.“
 
@@ -1266,7 +1266,7 @@ Mara legte ihr Gewehr auf den Tisch, langsam, damit niemand eine Ausrede hatte. 
 
 „Übergeben wird vor Zeugen“, sagte sie. „Hauptmannin Lindqvist, Pater Riva, Archivarin Sen. Jeder Name wird protokolliert. Wer diese Akte anfasst, fasst Lina Park an, und das geschieht nicht mehr anonym.“
 
-Kommandant Brandt wurde rot. „Lieutenant, Sie überschreiten —“
+Kommandant Wendt wurde rot. „Lieutenant, Sie überschreiten —“
 
 „Ich unterschreite“, sagte Mara. „Ich tue weniger, als ich könnte. Ich schieße nicht. Ich fliehe nicht. Ich bleibe und sehe zu, wie Sie Ihre Unterschrift unter eine Aussetzung setzen, die Angreifer mit Gewehren erzwungen haben.“
 
@@ -1348,7 +1348,7 @@ Der Transport sank auf Porto Azul zu, wo ein Körper ohne Namen auf einen Cube m
 
 Porto Azul roch nach Salz, Diesel und heißem Stein. Die Klinik stand zwischen Lagerhäusern und Wasser, und in ihrem Keller wartete ein Körper ohne Namen auf einen Cube mit einem: Lina Park. Mara Voss trug die schwere Garde-Rüstung wie eine zweite Haut. Darunter war sie noch die Frau, die in Akt 3 den Coup de Grâce gegeben und den Cube gerettet hatte. Beides stimmte.
 
-June stand am Eingang, die Hände in den Taschen, damit niemand ihr Zittern sah. Denis Adeyemi saß blass von seiner Verwundung auf San Pietro im Transporter, das Papierbuch auf den Knien. Pater Anselm Riva prüfte die Patientenliste. Hauptmannin Vera Lindqvist sah zum Hafen: „Zu still. Häfen sind nie still, außer jemand hat die Stille gekauft.“
+June stand am Eingang, die Hände in den Taschen, damit niemand ihr Zittern sah. Denis Adeyemi saß blass von seiner Verwundung auf San Pietro im Transporter, das Papierbuch auf den Knien. Pater Benedikt Riva prüfte die Patientenliste. Hauptmannin Hedda Lindqvist sah zum Hafen: „Zu still. Häfen sind nie still, außer jemand hat die Stille gekauft.“
 
 Dann fiel der erste Schuss, und er galt nicht ihnen, sondern dem Generatorhaus. Braga hatte seine Leute nicht geschickt, um Lina zu töten. Tote konnte man nicht verkaufen. Er wollte den Cube, die Lizenz und die Klinik als Pfand — und er wollte sie, bevor die Kirche, ALEPH oder June etwas anderes entschieden.
 
@@ -1402,7 +1402,7 @@ Vera nutzte die Sekunden von der Flanke, Denis meldete Bewegungen aus dem Transp
 
 ## 237
 
-Vor dem Generatorfall war Porto Azul für einen Herzschlag still, und Stille in einem Hafen war nie Zufall, sie war gekauft oder gebetet. Fischer kamen aus Häusern, Händlerinnen sahen zur Klinik, die kleine Marta zählte Stufen auf dem Arm ihrer Mutter, Ibarras Druck kam über offizielle Kanäle, höflich und eisig, Bragas Anwalt Filipe Andrade stellte Sätze wie Möbel in Räume, in denen niemand wohnen wollte. Sela Armitage war irgendwo am Hafen, Kian unsichtbar, Prisha bei Verwundeten, DAK-7 als Silhouette auf dem Dach, Milo mit einem Lächeln, das Türen öffnete.
+Vor dem Generatorfall war Porto Azul für einen Herzschlag still, und Stille in einem Hafen war nie Zufall, sie war gekauft oder gebetet. Fischer kamen aus Häusern, Händlerinnen sahen zur Klinik, die kleine Nura zählte Stufen auf dem Arm ihrer Mutter, Ibarras Druck kam über offizielle Kanäle, höflich und eisig, Bragas Anwalt Filipe Coutinho stellte Sätze wie Möbel in Räume, in denen niemand wohnen wollte. Sela Armitage war irgendwo am Hafen, Kian unsichtbar, Prisha bei Verwundeten, DAK-7 als Silhouette auf dem Dach, Milo mit einem Lächeln, das Türen öffnete.
 
 Denis saß im Transporter, Papierbuch auf den Knien, und arbeitete sich in den Lizenzserver, dünn vor Schmerz, hell vor Triumph. June stand am Eingang, Linas Jacke im Arm, und wartete nicht mehr nur, sie bezeugte. Vera sah zum Hafen. „Zu still. Häfen sind nie still, außer jemand hat die Stille gekauft.“
 
@@ -1412,7 +1412,7 @@ Mara musste wählen, was sie tat, bevor Notversorgung, Klauseln und Wahrheit zug
 
 **[1]** Die Fischer und Nachbarn als Zeugen benennen, statt sie zu verstecken. [Zustand: Namen +1, Ruf +1] → 238
 **[2]** Die Anhörung nach Kirchenrecht vorbereiten, Zeugen und Jacke bereit. [Zustand: Vorschrift +1, Beziehung June +1] → 239
-**[3]** Bragas Anwalt Filipe Andrade anhören und seine Sätze protokollieren. [Zustand: Preis +1, Information +1] → 240
+**[3]** Bragas Anwalt Filipe Coutinho anhören und seine Sätze protokollieren. [Zustand: Preis +1, Information +1] → 240
 **[4]** Den Serverwagen und die Mole sichern, bevor Braga löscht. [Zustand: Befehl +1, Verletzung möglich] → 241
 **[5]** Denis und June im Keller schützen und Linas Namen laut sagen. [Zustand: Namen +1, Beziehung June/Denis +1] → 242
 
@@ -1420,7 +1420,7 @@ Mara musste wählen, was sie tat, bevor Notversorgung, Klauseln und Wahrheit zug
 
 Mara ging vor die Klinik, Rüstung sichtbar, Waffe gesenkt, und sprach zu Fischern, Händlerinnen, Nachbarn, die aus Häusern kamen, weil Stille in Porto Azul nie Zufall war. „Ich heiße Mara Voss, Lieutenant der Swiss Guard. In dieser Klinik liegt Lina Park, gespeichert, mit einer Lizenz, die man verkaufen wollte. June Park wartet auf sie. Denis Adeyemi schreibt Namen auf, damit niemand Posten wird. Wenn hier etwas geschieht, geschieht es vor Zeugen.“
 
-Eine Fischfrau sagte: „Lina Park. Wir kennen den Namen jetzt.“ Ein alter Mann: „June kauft Zitronen bei mir. Sie kocht für eine und wartet auf die zweite.“ Kleine Marta zählte Stufen und sagte Linas Namen wie eine Zahl, die keine war.
+Eine Fischfrau sagte: „Lina Park. Wir kennen den Namen jetzt.“ Ein alter Mann: „June kauft Zitronen bei mir. Sie kocht für eine und wartet auf die zweite.“ Kleine Nura zählte Stufen und sagte Linas Namen wie eine Zahl, die keine war.
 
 Vera nickte trocken. „Öffentlichkeit ist auch eine Rüstung, Lieutenant. Sie schützt und macht sichtbar.“
 
@@ -1450,7 +1450,7 @@ Die Spiegelung ging hinaus wie ein Stein in stilles Wasser, und die Ringe waren 
 
 Braga reagierte, wie Märkte reagieren, wenn man sie ans Licht zieht: Er versuchte, die Zeugen zu kaufen und die Beweise zu verbrennen, beides gleichzeitig, beides zu spät. Ibarras Druck kam über offizielle Kanäle, höflich und eisig: Mara solle die Verbreitung einstellen, die Garde sei kein Presseorgan. Vera las die Nachricht und sagte: „Die Garde ist auch kein Kaufhaus. Antwort steht aus.“
 
-June stand am Fenster und sah zu, wie unten im Hafen Menschen aus ihren Häusern kamen, Fischer, Händlerinnen, die kleine Marta auf dem Arm ihrer Mutter. „Sie wissen jetzt Linas Namen“, sagte June. „Fremde Menschen kennen ihren Namen und wissen, dass man sie verkaufen wollte.“ Sie weinte nicht. Sie stand nur da, und Mara verstand: Öffentlichkeit war kein Schutz, aber sie war ein Zeuge, und Zeugen machten aus Ware wieder Menschen — langsam, laut, unwiderruflich.
+June stand am Fenster und sah zu, wie unten im Hafen Menschen aus ihren Häusern kamen, Fischer, Händlerinnen, die kleine Nura auf dem Arm ihrer Mutter. „Sie wissen jetzt Linas Namen“, sagte June. „Fremde Menschen kennen ihren Namen und wissen, dass man sie verkaufen wollte.“ Sie weinte nicht. Sie stand nur da, und Mara verstand: Öffentlichkeit war kein Schutz, aber sie war ein Zeuge, und Zeugen machten aus Ware wieder Menschen — langsam, laut, unwiderruflich.
 
 **[Weiter → 249]**
 
@@ -1458,7 +1458,7 @@ June stand am Fenster und sah zu, wie unten im Hafen Menschen aus ihren Häusern
 
 Die Klauseln lagen offen wie eine Wunde: Linas Lizenz war ein handelbares Recht, verknüpft mit Maras Dienst, bei Tod, Kündigung oder Ungehorsam fiel der Cube an eine Stiftung zurück, hinter der Braga stand. Denis hatte sie gespiegelt, mit einer Hand tippte er, mit der anderen hielt er seine Wunde, und lachte kurz und schmerzhaft, weil jetzt Porto Azul, Neoterra und jeder Lizenzkäufer wusste, dass Rückkehr verkauft worden war wie ein Sakrament mit Preisschild.
 
-Anselm las und wurde alt. „Das ist kein Recht. Das ist ein Markt mit Weihwasser.“ Ibarras Druck kam höflich und eisig über offizielle Kanäle. Vera sagte: „Die Garde ist kein Kaufhaus.“ June stand am Fenster und sah Fischer, Händlerinnen, kleine Marta, Menschen, die Linas Namen jetzt kannten und wussten, dass man sie verkaufen wollte.
+Anselm las und wurde alt. „Das ist kein Recht. Das ist ein Markt mit Weihwasser.“ Ibarras Druck kam höflich und eisig über offizielle Kanäle. Vera sagte: „Die Garde ist kein Kaufhaus.“ June stand am Fenster und sah Fischer, Händlerinnen, kleine Nura, Menschen, die Linas Namen jetzt kannten und wussten, dass man sie verkaufen wollte.
 
 Öffentlichkeit war kein Schutz, aber sie war ein Zeuge, und Zeugen machten aus Ware wieder Menschen, langsam, laut, unwiderruflich. Mara musste wählen, was sie mit der Wahrheit tat, bevor Lina selbst gefragt werden konnte.
 
@@ -1542,7 +1542,7 @@ Die Stille danach war keine Leere, sondern ein Mensch, der nachdachte. „Dann k
 
 Was immer Lina entschieden hatte — zurückkehren, gespeichert bleiben, warten, in drei Tagen kommen, Mara nicht sehen wollen, June zuerst hören —, der Raum danach war derselbe und ein anderer. June hielt die Jacke oder den Lautsprecher oder nichts, weil Festhalten und Lieben nicht dasselbe waren. Denis schrieb in sein Papierbuch, Buchstabe für Buchstabe, damit niemand Linas Wahl später glattbügelte. Anselm sprach ein Gebet, das kein Besitz war. Vera stand an der Tür wie eine Ausbilderin, die einen Eintrag in eine Akte machte, die wichtiger war als jede Akte: geprüft, bestanden, Preis noch offen.
 
-Draußen roch Porto Azul nach Salz und Abendessen, Fischer kamen aus Häusern, Patienten zählten Namen, kleine Marta Stufen, Braga und Ibarra rechneten neu, Sela speicherte als Zeugin, die Kirche wartete auf einen Bericht, die Garde auf eine Gardistin, die einen Namen verteidigt hatte statt einer Lizenz.
+Draußen roch Porto Azul nach Salz und Abendessen, Fischer kamen aus Häusern, Patienten zählten Namen, kleine Nura Stufen, Braga und Ibarra rechneten neu, Sela speicherte als Zeugin, die Kirche wartete auf einen Bericht, die Garde auf eine Gardistin, die einen Namen verteidigt hatte statt einer Lizenz.
 
 Mara fühlte die Dienstmarke an ihrer Brust wie ein Gewicht und eine Entscheidung. Linas Wahl blieb ihre eigene, in jeder Ausgangsstufe. Jetzt musste Mara wählen, wie sie diese Wahl festhielt, bevor Porto Azul sie wieder zu Verfahren, Preis, Befehl oder Namen machte.
 
@@ -1562,7 +1562,7 @@ Denis schrieb nicht alles auf. Manche Sätze gehörten nur June und Lina, und Pa
 
 „Für Lina Park“, sagte Mara. „Adresse, nicht Nummer. Deine Tür, ihre Tür, ich bewache sie, ohne sie zu besitzen.“
 
-Draußen übte kleine Marta Stufenzählen, Porto Azul atmete, und kein Markt konnte eine Wahl verkaufen, die vor Zeugen frei getroffen worden war.
+Draußen übte kleine Nura Stufenzählen, Porto Azul atmete, und kein Markt konnte eine Wahl verkaufen, die vor Zeugen frei getroffen worden war.
 
 **[Weiter → 273]**
 
@@ -1586,13 +1586,13 @@ Dann wählte sie den letzten Satz ihres Berichts.
 
 ## 274
 
-Mara schloss den Bericht mit Linas Namen, nicht mit der Lizenz: *Lina Park wurde gefragt. June Park wartete und ließ sie frei entscheiden. Denis Adeyemi schrieb Namen auf, damit niemand Posten wurde. Anselm Riva erinnerte die Kirche an ihre Worte. Vera Lindqvist lehrte Haltung. Sela Armitage bezeugte fair. Ich, Mara Voss, bewachte die Tür. Sie gehört nicht mir.*
+Mara schloss den Bericht mit Linas Namen, nicht mit der Lizenz: *Lina Park wurde gefragt. June Park wartete und ließ sie frei entscheiden. Denis Adeyemi schrieb Namen auf, damit niemand Posten wurde. Benedikt Riva erinnerte die Kirche an ihre Worte. Hedda Lindqvist lehrte Haltung. Sela Armitage bezeugte fair. Ich, Mara Voss, bewachte die Tür. Sie gehört nicht mir.*
 
 Denis las den Satz und nickte, als hätte Papier endlich gesagt, was Server löschen wollten. June hielt Linas Jacke und sagte: „Adresse, nicht Nummer. Auch in deinem Bericht.“
 
 Anselm lächelte müde. Vera schloss die Dienstliste. „Das ist Garde, Lieutenant. Schwerer und besser als ORC.“
 
-Porto Azul roch nach Salz und Abendessen, kleine Marta zählte Stufen, Tomas schrieb: *Komm zurück und erzähl mir, wer da war.* Selin: *Bring das Meer als Geräusch mit.*
+Porto Azul roch nach Salz und Abendessen, kleine Nura zählte Stufen, Tomas schrieb: *Komm zurück und erzähl mir, wer da war.* Selin: *Bring das Meer als Geräusch mit.*
 
 Mara antwortete beiden und sah zu June. „Was immer Lina entscheidet, ich stehe an der Tür.“
 
@@ -1616,7 +1616,7 @@ Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zä
 
 ## 280
 
-Am letzten Abend in Porto Azul stand Mara auf der Kliniktreppe, die sie gehalten oder nicht gehalten hatte, je nach deinem Weg, und nahm die Dienstmarke von der Brust. Sie war kleiner, als sie sich angefühlt hatte. Ein Stück Metall mit einem Namen, einer Nummer, einem Versprechen. June kam heraus, müde und aufrecht, und Denis humpelte hinterher, das Papierbuch unter dem Arm wie ein Kind, das er nicht ablegen wollte. Anselm und Vera standen im Türlicht. Niemand sagte etwas Großes. Porto Azul roch nach Salz und Abendessen, und irgendwo übte die kleine Marta Stufenzählen.
+Am letzten Abend in Porto Azul stand Mara auf der Kliniktreppe, die sie gehalten oder nicht gehalten hatte, je nach deinem Weg, und nahm die Dienstmarke von der Brust. Sie war kleiner, als sie sich angefühlt hatte. Ein Stück Metall mit einem Namen, einer Nummer, einem Versprechen. June kam heraus, müde und aufrecht, und Denis humpelte hinterher, das Papierbuch unter dem Arm wie ein Kind, das er nicht ablegen wollte. Anselm und Vera standen im Türlicht. Niemand sagte etwas Großes. Porto Azul roch nach Salz und Abendessen, und irgendwo übte die kleine Nura Stufenzählen.
 
 In **Vorschrift** steckte Mara die Marke wieder an und unterschrieb die Aufsicht, weil Verfahren Menschen schützen können, wenn man sie zwingt. In **Preis** wog sie die Marke in der Hand und wusste, dass sie sie eines Tages ablegen oder bezahlen würde, aber nicht heute und nicht für Lina. In **Befehl** polierte sie die Marke für die Ehrung und las vorher Denis' Namenliste, zweimal, damit der Glanz nicht lauter wurde als die Verwundeten. In **Namen** legte sie die Marke auf Linas Akte, nicht als Bezahlung, sondern als Zeugnis: *Ich bewache die Tür. Sie gehört nicht mir.* Dann steckte sie sie wieder an, weil Dienen eine Entscheidung war, keine Kette.
 

@@ -18,7 +18,7 @@ Der Befehl kam nicht über Funk. Er kam mit dem Frühstück. Elena Quintana stel
 
 Elena schöpfte Brei in Schalen, als hätte sie nichts gehört. „Esst. Wer hungrig streitet, sagt Wahrheiten, die er später als Lügen verkaufen muss.“
 
-Mara Voss saß am Rand, Gast, PanO-Offizierin, Frau mit der Liste in der Tasche, und sah, wie sich der Raum entlang unsichtbarer Linien teilte. Bruno Salas rückte näher an Lucia, ohne sie anzusehen. Nadia Okafor lachte zu laut über nichts. Miriam Kade stellte sich hinter Tobias, eine Hand an seiner Stuhllehne, nicht an seiner Schulter. Rafael „Nulo“ Ibáñez sah zu Vera Antonova, Vera sah zur Tür. Pablo Reyes, jung und idealistisch, richtete sich auf wie ein Held in einer Geschichte, die noch nicht wusste, was sie kostete. Inés Duarte seufzte: „Zwei Lieutenants. Mario, du alter Feigling, du hast uns einen Streit hinterlassen statt eines Plans.“
+Mara Voss saß am Rand, Gast, PanO-Offizierin, Frau mit der Liste in der Tasche, und sah, wie sich der Raum entlang unsichtbarer Linien teilte. Bruno Salas rückte näher an Lucia, ohne sie anzusehen. Nadia Okafor lachte zu laut über nichts. Miriam Kade stellte sich hinter Tobias, eine Hand an seiner Stuhllehne, nicht an seiner Schulter. Joaquín „Nulo“ Ibáñez sah zu Vera Antonova, Vera sah zur Tür. Pablo Reyes, jung und idealistisch, richtete sich auf wie ein Held in einer Geschichte, die noch nicht wusste, was sie kostete. Inés Duarte seufzte: „Zwei Lieutenants. Mario, du alter Feigling, du hast uns einen Streit hinterlassen statt eines Plans.“
 
 „Mara“, sagte Lucia. „Du hast die Liste gelesen. Sag ihnen, was darauf steht.“
 
@@ -116,7 +116,7 @@ Aus dem Korridor kam Pablos Stimme, zu hell: „Tobias sagt, wir brechen ab!“ 
 
 ## 118
 
-Rafael „Nulo“ Ibáñez saß in einer Nische hinter den Wasserleitungen, wo das Schiff summte wie ein Tier im Schlaf, und Vera Antonova hockte gegenüber, die Knie angezogen, einen fremden Knopf zwischen den Fingern drehend. Sie redeten nicht. Sie tauschten Blicke, kleine Datenpakete, ein Lächeln, das sofort wieder versteckt wurde.
+Joaquín „Nulo“ Ibáñez saß in einer Nische hinter den Wasserleitungen, wo das Schiff summte wie ein Tier im Schlaf, und Vera Antonova hockte gegenüber, die Knie angezogen, einen fremden Knopf zwischen den Fingern drehend. Sie redeten nicht. Sie tauschten Blicke, kleine Datenpakete, ein Lächeln, das sofort wieder versteckt wurde.
 
 „Ihr seid Gruppe eins und zwei“, sagte Mara. „Auf der Liste steht ihr getrennt.“
 
@@ -190,7 +190,7 @@ Tobias ließ sie streiten. Er wusste, dass Streit an Bord ein Zeichen war, dass 
 
 „Dann bin ich der Mann, der Kinder gerettet und Familien verkauft hat. Ich weiß. Gewissen ist keine weiße Weste, Mara. Es ist nur die Entscheidung, welche Flecken man tragen kann, ohne sich selbst zu hassen.“
 
-Pablo kam mit der Kiste zurück, außer Atem, glücklich. „Tobias, die erste Familie ist unterwegs. Frau Alvarez mit den Zwillingen. Sie hat gefragt, ob es Krieg gibt. Ich habe gesagt: Nein, nur Übung.“
+Pablo kam mit der Kiste zurück, außer Atem, glücklich. „Tobias, die erste Familie ist unterwegs. Frau Medina mit den Zwillingen. Sie hat gefragt, ob es Krieg gibt. Ich habe gesagt: Nein, nur Übung.“
 
 Inés sah ihn an. „Du hast gelogen.“
 
@@ -254,7 +254,7 @@ Noa schob Mara das Bild hin. „Du bist der ohne Hut. Du liest.“
 
 ## 125
 
-Der Korridor B wurde zum Engpass aller Wahrheiten. Von der einen Seite kamen die Familien aus Sektion C, Frau Alvarez mit den Zwillingen, ein alter Mann mit einem Vogelkäfig, zwei Teenager, die so taten, als wäre Evakuierung ein Abenteuer. Von der anderen Seite kam Gruppe eins in Zugriffsformation, ohne Waffen in den Händen, aber mit jener Haltung, die Waffen ersetzt: Schultern, Blicke, ein Plan. In der Mitte stand Mara und verstand, dass ein Schiff kein Schlachtfeld brauchte. Ein Korridor reichte.
+Der Korridor B wurde zum Engpass aller Wahrheiten. Von der einen Seite kamen die Familien aus Sektion C, Frau Medina mit den Zwillingen, ein alter Mann mit einem Vogelkäfig, zwei Teenager, die so taten, als wäre Evakuierung ein Abenteuer. Von der anderen Seite kam Gruppe eins in Zugriffsformation, ohne Waffen in den Händen, aber mit jener Haltung, die Waffen ersetzt: Schultern, Blicke, ein Plan. In der Mitte stand Mara und verstand, dass ein Schiff kein Schlachtfeld brauchte. Ein Korridor reichte.
 
 Lucia hob die Hand. „Stopp. Kinder zuerst. Bruno, Nadia, an die Wand. Carmen, Tür frei.“
 
@@ -420,7 +420,7 @@ Bruno stemmte sich gegen die verklemmte Tür, Schulter, Rücken, ein Mann, der e
 
 Carmen, Knie verdreht, saß in der Türöffnung und ließ Kinder über ihre Beine klettern, als wäre sie eine Brücke mit Flüchen. „Langsam, kleine Ratten, Tante Carmen ist kein Trampolin. Gut so. Wer weint, bekommt später Kuchen. Wer lacht, auch. Kuchen ist keine Belohnung, Kuchen ist Medizin.“
 
-Mara trug Frau Alvarez' Zwillinge, einen nach dem anderen, Rauch in den Augen, Noas Bild in der Tasche. Lucia sah sie und nickte, kein Dank, nur Anerkennung: PanO, die trägt statt zu befehlen, war an Bord eine neue Spezies.
+Mara trug Frau Medinas Zwillinge, einen nach dem anderen, Rauch in den Augen, Noas Bild in der Tasche. Lucia sah sie und nickte, kein Dank, nur Anerkennung: PanO, die trägt statt zu befehlen, war an Bord eine neue Spezies.
 
 Als der Korridor offen war, stand Tobias am anderen Ende, Gesicht rußig, und sagte: „Danke.“ Lucia antwortete: „Sag das nicht. Es macht mich nervös. Sag: Weiter.“
 
@@ -430,7 +430,7 @@ Als der Korridor offen war, stand Tobias am anderen Ende, Gesicht rußig, und sa
 
 ## 133
 
-Tobias evakuierte, wie er betete: mit Namen, Reihenfolge und einer Ruhe, die andere Leute wütend machte, weil sie selbst keine hatten. „Frau Alvarez, Zwillinge, Messe. Herr Okafor, Vogelkäfig, Messe. Teenager, ihr seid keine Helden, ihr seid Gepäck mit Beinen, also bewegt euch.“ Pablo, Bein gequetscht, humpelte neben ihm und trug trotzdem eine Decke, bis Inés sie ihm wegnahm.
+Tobias evakuierte, wie er betete: mit Namen, Reihenfolge und einer Ruhe, die andere Leute wütend machte, weil sie selbst keine hatten. „Frau Medina, Zwillinge, Messe. Herr Okafor, Vogelkäfig, Messe. Teenager, ihr seid keine Helden, ihr seid Gepäck mit Beinen, also bewegt euch.“ Pablo, Bein gequetscht, humpelte neben ihm und trug trotzdem eine Decke, bis Inés sie ihm wegnahm.
 
 „Setz dich, Held“, hustete Inés. „Dein Bein ist keine Flagge.“
 
@@ -672,7 +672,7 @@ Lucia sah zur Messe, wo Kinder aßen und Tobias Familien zählte. „Wenn Mario 
 
 Der Abbruch wurde vorbereitet wie ein Gebet, das man mit Händen sprach: Decken, Wasser, Kinderlisten, alte Leute mit Vogelkäfigen, Teenager mit zu großen Jacken. Tobias zählte Namen, nicht Köpfe. Inés, Maske abgenommen, hustend, führte ihre Mutter in die Messe, eine kleine Frau mit scharfen Augen, die sofort Elena kritisierte, weil die Suppe zu wenig Salz hatte. Elena lachte und gab Salz. Zwei Küchenköniginnen erkannten einander.
 
-Pablo humpelte als Bote, Bein geschient, Stolz verletzt, nützlich. „Frau Alvarez braucht Windeln. Herr Okafor braucht seinen Vogel. Noa braucht Papier.“
+Pablo humpelte als Bote, Bein geschient, Stolz verletzt, nützlich. „Frau Medina braucht Windeln. Herr Okafor braucht seinen Vogel. Noa braucht Papier.“
 
 „Noa bekommt Papier“, sagte Yara. „Und einen Platz weg von Türen.“
 

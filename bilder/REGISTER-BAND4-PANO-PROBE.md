@@ -9,12 +9,12 @@ Prüfung je Bild: Ort? Personen/Kleidung (keine Tote außer §137)? Handlung? Ga
 |---|---|---|---|---|---|
 | 1 | Kai Porto Azul, Tag, Kampf | Mara Fusilier leicht, Denis, Lina | Mara führt aus Deckung | fallende Kran-Kette, Container | ORC, Referenzblatt |
 | 25 | Halle, Morgen | Mara steigt in ORC, Lina, Techniker | Unterschrift/Rüstung | riesige dunkle ORC, Vertrag | leichte Rüstung als Endzustand |
-| 40 | vor Klinik, Bank | Dona Inês alt, Mara ORC ohne Helm | Orange geben | Orangenkorb, Orange in Panzerhand | Schwimmbecken, Freizeit |
+| 40 | vor Klinik, Bank | Dona Filipa alt, Mara ORC ohne Helm | Orange geben | Orangenkorb, Orange in Panzerhand | Schwimmbecken, Freizeit |
 | 93 | nasse Straße, Morgenlicht | Mara ORC geschlossen, Denis, Lina | Liste vor Konvoi | Denis' Papierliste, Fahrzeuge | Klinik-Innenraum |
 | 137 | Behandlungsraum, gedämpft | Mara ORC ohne Helm, Selin, Denis, Sela, Lina tot zugedeckt | Cube-Entscheidung | Bergungskoffer/Kapsel | Lina lebend, Gore |
 | 182 | Büro | Mara Zivil, Braga, June an Tür | Dienstausweis abgeben | Ausweis in Schale, Halstuch | Waffe, Marke abgeben, Lina |
 | 231 | Straße Klinik/Linie, Endkampf | Denis führt, Sela/SSS, DAK-7, Mara Zivil | Linie halten | Bus, Rauch, Kinderschuh | Mara mit Waffe/Rang, Lina |
-| 249 | Hafen nach Kampf, Rauch klart | Mara Zivil, June, Rui Correia lebend, Denis | Namen schreiben | Halstuch, Papierbuch | Lina, Siegpose |
+| 249 | Hafen nach Kampf, Rauch klart | Mara Zivil, June, Vítor Correia lebend, Denis | Namen schreiben | Halstuch, Papierbuch | Lina, Siegpose |
 
 ## Prüfung (nach Generierung eintragen)
 

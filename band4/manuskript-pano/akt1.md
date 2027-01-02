@@ -38,7 +38,7 @@ Hinter den Containern standen Fremde in sauberer Ausrüstung und sahen zu, als w
 **[2]** Lina soll die Verwundeten aus der Schusslinie ziehen, Mara gibt Deckung. [Beziehung: Lina +1; Schuld: offen] → 3
 **[3]** Mara hält selbst die Mitte und zwingt die Schützen, auf sie zu zielen statt auf Zivilisten. [Verletzung: Mara, Arm; Ruf +1] → 4
 **[4]** Rui Almeida bergen und seinen Namen laut sagen, damit niemand ihn als Zahl liegen lässt. [Gedenkliste: Rui Almeida; Zeit −1] → 5
-**[5]** Die Evakuierungslinie ordnen: Dona Inês, ihr Orangenkorb und alle, die nicht wissen, wohin. [Beziehung: Zivilisten +1; Zeit +1] → 6
+**[5]** Die Evakuierungslinie ordnen: Dona Filipa, ihr Orangenkorb und alle, die nicht wissen, wohin. [Beziehung: Zivilisten +1; Zeit +1] → 6
 
 ## 2
 
@@ -68,7 +68,7 @@ Das Tor bewegte sich. Langsam, schief, mit einem Geräusch wie ein Tier, das sic
 
 ## 3
 
-Lina Park lief gebückt, die Waffe am Rücken, beide Hände frei für Menschen. Sie zog eine Frau mit zerschossenem Bein hinter die Sandsäcke, redete dabei ohne Pause, weil Stille für Verwundete wie Aufgeben klang. „Ich heiße Lina. Du heißt Beatriz. Gut. Beatriz, du bleibst wach und erzählst mir, ob der Kaffee hier immer so schlecht ist.“ Beatriz lachte und weinte gleichzeitig, Blut zwischen den Fingern.
+Lina Park lief gebückt, die Waffe am Rücken, beide Hände frei für Menschen. Sie zog eine Frau mit zerschossenem Bein hinter die Sandsäcke, redete dabei ohne Pause, weil Stille für Verwundete wie Aufgeben klang. „Ich heiße Lina. Du heißt Matilde. Gut. Matilde, du bleibst wach und erzählst mir, ob der Kaffee hier immer so schlecht ist.“ Matilde lachte und weinte gleichzeitig, Blut zwischen den Fingern.
 
 Dann lag da ein Junge, vielleicht sechzehn, Hafenuniform zu groß, ein Loch in der Schulter, die Augen riesig. Lina drückte ihre Hand darauf und sah zu Mara. Kein Flehen. Eine Meldung: *Hier. Jetzt. Entscheide.*
 
@@ -86,7 +86,7 @@ Mara stellte sich hin. Nicht heldenhaft, nicht schön — nur sichtbar. Als Fusi
 
 „Weiterziehen! Ich bin hier die schlechteste Deckung und die beste Ablenkung!“
 
-Sie schoss, lud nach, schoss wieder, zählte Verwundete statt Treffer. Rui Almeida lag still. Beatriz lebte. Der Junge lebte. Eine alte Frau mit einem Korb voller Orangen saß mitten auf dem Kai und weigerte sich, ohne ihren Korb zu gehen, weil die Orangen für ihre Enkel waren. Mara hätte sie am liebsten geküsst und erschossen, in dieser Reihenfolge, und schickte Denis' Drohnenmarkierung zu ihr, damit Lina sie holte.
+Sie schoss, lud nach, schoss wieder, zählte Verwundete statt Treffer. Rui Almeida lag still. Matilde lebte. Der Junge lebte. Eine alte Frau mit einem Korb voller Orangen saß mitten auf dem Kai und weigerte sich, ohne ihren Korb zu gehen, weil die Orangen für ihre Enkel waren. Mara hätte sie am liebsten geküsst und erschossen, in dieser Reihenfolge, und schickte Denis' Drohnenmarkierung zu ihr, damit Lina sie holte.
 
 Ihr Vater war kein Held gewesen. Er war ein Mann gewesen, der nach Hause kam und die Schuhe auszog, als könnte man den Dienst an der Tür abstellen. Mara hatte das nie gelernt. Sie trug alles mit hinein.
 
@@ -112,15 +112,15 @@ Kein Tod ohne Namen. Das war keine Vorschrift. Das war ihre. Und sie würde sie 
 
 ## 6
 
-Dona Inês saß auf dem Kai wie eine Königin auf einem zu kleinen Thron: Orangenkorb auf dem Schoß, Rücken gerade, Blick auf Mara, als wäre Mara die Störung und nicht der Krieg. „Die sind für meine Enkel“, sagte sie. „Wenn ich sie hier lasse, essen Soldaten sie. Soldaten essen alles. Das weiß ich von meinem Mann, Gott hab ihn selig, der hat auch alles gegessen.“
+Dona Filipa saß auf dem Kai wie eine Königin auf einem zu kleinen Thron: Orangenkorb auf dem Schoß, Rücken gerade, Blick auf Mara, als wäre Mara die Störung und nicht der Krieg. „Die sind für meine Enkel“, sagte sie. „Wenn ich sie hier lasse, essen Soldaten sie. Soldaten essen alles. Das weiß ich von meinem Mann, Gott hab ihn selig, der hat auch alles gegessen.“
 
-„Dona Inês, die Fähre —“
+„Dona Filipa, die Fähre —“
 
 „Die Fähre fährt, wenn ich drin bin. Vorher nicht. So einfach.“
 
-Mara hätte lachen können, wenn nicht geschossen worden wäre. Stattdessen winkte sie zwei Hafenarbeitern, den Korb zu tragen wie eine Reliquie, und Lina, Dona Inês zu stützen, die sich stützen ließ wie jemand, der einen Gefallen tat. Hinter ihnen ordnete sich die Linie neu: Wer gehen konnte, ging; wer getragen werden musste, wurde getragen; wer schrie, bekam einen Namen und eine Hand. Es war keine Ordnung aus dem Lehrbuch. Es war die Ordnung von Menschen, die einander ansahen.
+Mara hätte lachen können, wenn nicht geschossen worden wäre. Stattdessen winkte sie zwei Hafenarbeitern, den Korb zu tragen wie eine Reliquie, und Lina, Dona Filipa zu stützen, die sich stützen ließ wie jemand, der einen Gefallen tat. Hinter ihnen ordnete sich die Linie neu: Wer gehen konnte, ging; wer getragen werden musste, wurde getragen; wer schrie, bekam einen Namen und eine Hand. Es war keine Ordnung aus dem Lehrbuch. Es war die Ordnung von Menschen, die einander ansahen.
 
-„Sehen Sie“, sagte Dona Inês zufrieden, als sie hinter den Sandsäcken saß, Korb unversehrt. „Geht doch. Man muss nur wissen, was wichtig ist.“
+„Sehen Sie“, sagte Dona Filipa zufrieden, als sie hinter den Sandsäcken saß, Korb unversehrt. „Geht doch. Man muss nur wissen, was wichtig ist.“
 
 Mara sah zur Fähre, zu den Verwundeten, zu Rui Almeidas stiller Gestalt. „Ja“, sagte sie. „Das ist das ganze Problem. Man muss es wissen, bevor geschossen wird.“
 
@@ -130,7 +130,7 @@ Mara sah zur Fähre, zu den Verwundeten, zu Rui Almeidas stiller Gestalt. „Ja�
 
 Die Frau stand im Rauch, als hätte der Rauch beschlossen, ihr auszuweichen. Keine PanO-Uniform, keine Waffe im Anschlag, nur ein Blick, der alles registrierte und nichts verriet. „Sela Armitage“, sagte sie. „Special Situations Section.“
 
-**ALEPH** war die künstliche Intelligenz, die für die Menschheit rechnete, plante, warnte und manchmal entschied, was Menschen nicht wissen durften: kein Roboter mit roten Augen, sondern ein Netz aus Rechenzentren, Drohnen, Beratern und sehr höflichen Stimmen, das Schiffe lenkte, Seuchen vorhersagte und Regierungen daran erinnerte, was sie gestern versprochen hatten. Die **Special Situations Section**, kurz **SSS**, war ihre Hand für Lagen, die in keiner Pressemitteilung gut aussahen: Aufstände, Zeugen, die zu viel gesehen hatten, Verbündete, die zu laut schossen. Selas Team bestand aus Kian Osei, einem **Naga** — ALEPHs Kundschafter und Saboteur, leise und getarnt; Prisha Nair, einer **Sophotect**, Feldingenieurin und Sanitäterin in einer Person; Milo Ferreira, einem **Deva**, Verbindungsoffizier zu Menschen, der Sätze trug wie Waffen; und DAK-7, einem **Dakini Remote**, ALEPHs humanoider Kampfmaschine, schlank, schnell, ohne Angst. Sela war keine Maschine mit Frauengesicht und keine Heilige. Sie war eine Offizierin eines Verbündeten, der PanO half — und PanO zugleich beobachtete. Das machte sie gefährlicher als einen Feind. Ein Feind durfte man erschießen. Einen Verbündeten musste man erklären.
+**ALEPH** war die künstliche Intelligenz, die für die Menschheit rechnete, plante, warnte und manchmal entschied, was Menschen nicht wissen durften: kein Roboter mit roten Augen, sondern ein Netz aus Rechenzentren, Drohnen, Beratern und sehr höflichen Stimmen, das Schiffe lenkte, Seuchen vorhersagte und Regierungen daran erinnerte, was sie gestern versprochen hatten. Die **Special Situations Section**, kurz **SSS**, war ihre Hand für Lagen, die in keiner Pressemitteilung gut aussahen: Aufstände, Zeugen, die zu viel gesehen hatten, Verbündete, die zu laut schossen. Selas Team bestand aus Kian Boateng, einem **Naga** — ALEPHs Kundschafter und Saboteur, leise und getarnt; Prisha Nair, einer **Sophotect**, Feldingenieurin und Sanitäterin in einer Person; Milo Ferreira, einem **Deva**, Verbindungsoffizier zu Menschen, der Sätze trug wie Waffen; und DAK-7, einem **Dakini Remote**, ALEPHs humanoider Kampfmaschine, schlank, schnell, ohne Angst. Sela war keine Maschine mit Frauengesicht und keine Heilige. Sie war eine Offizierin eines Verbündeten, der PanO half — und PanO zugleich beobachtete. Das machte sie gefährlicher als einen Feind. Ein Feind durfte man erschießen. Einen Verbündeten musste man erklären.
 
 „Audit A-12“, sagte Mara. „Sie sichern Daten, während meine Leute bluten.“
 
@@ -138,19 +138,19 @@ Die Frau stand im Rauch, als hätte der Rauch beschlossen, ihr auszuweichen. Kei
 
 Denis lachte kurz. „Da ist der Preis. Schön verpackt.“
 
-Sela sah Rui Almeida an, dann Beatriz, dann Mara. „Rui Almeida, Beatriz Costa. Ich lese Namen, Lieutenant. Darin sind wir uns einig, auch wenn Sie mir das nicht glauben.“
+Sela sah Rui Almeida an, dann Matilde, dann Mara. „Rui Almeida, Matilde Neves. Ich lese Namen, Lieutenant. Darin sind wir uns einig, auch wenn Sie mir das nicht glauben.“
 
 Mara glaubte ihr kein Wort. Aber die Linie brach, die Fähren waren halb voll, und Hilfe, die man ablehnte, wurde später in Berichten zu Schuld. Sie musste entscheiden, wie sie Selas Hilfe nahm — nicht ob die Welt sauber blieb. Die Welt war es nicht.
 
 **[1]** Sela flankiert mit ihrem Team, Mara hält die Mitte. [Beziehung: Sela +1; Information: Flanke] → 8
 **[2]** Selas Leute retten zuerst Verwundete, Daten später. [Beziehung: Prisha +1; Zeit +1] → 9
 **[3]** Mara nimmt die Hilfe, verweigert aber die Aufzeichnungen und sagt es Sela ins Gesicht. [Ruf +1; Schuld: Sela] → 10
-**[4]** Kian Osei soll das Silo und die Dächer säubern, bevor die Fähre ein Ziel wird. [Alarmstufe möglich; Information: Dächer] → 11
+**[4]** Kian Boateng soll das Silo und die Dächer säubern, bevor die Fähre ein Ziel wird. [Alarmstufe möglich; Information: Dächer] → 11
 **[5]** DAK-7 vor die Verwundeten stellen und Milo die Zivilisten beruhigen lassen. [Beziehung: Milo +1; Ruf: ALEPH] → 12
 
 ## 8
 
-Kian Osei kam aus dem Schatten der Container wie ein Gerücht. Er nickte Mara zu, als wären sie Kollegen bei einer schlechten Schicht, und verschwand wieder. Sekunden später verstummte ein Schützennest auf dem Dach. Kein Schrei. Nur Stille, die teurer war als Lärm.
+Kian Boateng kam aus dem Schatten der Container wie ein Gerücht. Er nickte Mara zu, als wären sie Kollegen bei einer schlechten Schicht, und verschwand wieder. Sekunden später verstummte ein Schützennest auf dem Dach. Kein Schrei. Nur Stille, die teurer war als Lärm.
 
 Sela bewegte sich neben Mara, ohne Deckung zu suchen, weil sie wusste, wo die Schüsse herkamen, bevor sie fielen. Das war kein Mut. Das war Rechnung. Mara hasste, wie beruhigend es war.
 
@@ -166,7 +166,7 @@ Mara gab den Befehl, Lina zog die alte Frau mit den Orangen hinter die Linie, De
 
 ## 9
 
-Prisha Nair kniete schon bei Beatriz, bevor Mara den Befehl zu Ende gesprochen hatte. Ihre Hände waren schnell, sauber, ohne Zärtlichkeit und ohne Kälte. „Bein bleibt“, sagte sie zu Beatriz. „Schmerz bleibt auch. Beides ist besser als die Alternative.“
+Prisha Nair kniete schon bei Matilde, bevor Mara den Befehl zu Ende gesprochen hatte. Ihre Hände waren schnell, sauber, ohne Zärtlichkeit und ohne Kälte. „Bein bleibt“, sagte sie zu Matilde. „Schmerz bleibt auch. Beides ist besser als die Alternative.“
 
 Daneben stand Milo Ferreira mit einem Gesicht, das man in Kirchen und Verhörräumen gleichermaßen glaubte. Er redete mit den Zivilisten, nannte Namen, verteilte Wasser, log nicht einmal über die Lage. „Die Fähre geht, wenn die Linie hält“, sagte er. „Die Linie hält, wenn Sie mir helfen, hier nicht zu sterben.“ Ehrlichkeit als Waffe. Mara merkte sich das.
 
@@ -208,21 +208,21 @@ Zwei Befehle. Zwei Vorgesetzte über ihr. Einer unterschrieb zu schnell, einer w
 
 „Silo“, sagte Mara nur. „Und die Dächer. Bevor die Fähre brennt.“
 
-Kian Osei war schon unterwegs, bevor Sela nickte. Er stieg die Kranbahn hinauf, während unter ihm der Kai schrie. Mara sah ihn nur zweimal: einmal als Schatten an einer Strebe, einmal gar nicht. Dann verstummte das Feuer vom Silo mitten in einer Salve, und die Evakuierungsfähre, die schon Rauch aus dem Heck spuckte, legte mit einem Satz ab, der nicht im Fahrplan stand und genau deshalb Leben rettete.
+Kian Boateng war schon unterwegs, bevor Sela nickte. Er stieg die Kranbahn hinauf, während unter ihm der Kai schrie. Mara sah ihn nur zweimal: einmal als Schatten an einer Strebe, einmal gar nicht. Dann verstummte das Feuer vom Silo mitten in einer Salve, und die Evakuierungsfähre, die schon Rauch aus dem Heck spuckte, legte mit einem Satz ab, der nicht im Fahrplan stand und genau deshalb Leben rettete.
 
-„Silo frei“, sagte Kian über Funk. „Zwei Schützen. Einer heißt —“ Er hielt inne. Man hörte, wie er eine Marke umdrehte. „Einer hieß Duarte. Der andere hat keinen Namen bei sich. Ich schreibe Duarte auf. Den anderen schreibe ich als unbekannt, bis wir es besser wissen.“
+„Silo frei“, sagte Kian über Funk. „Zwei Schützen. Einer heißt —“ Er hielt inne. Man hörte, wie er eine Marke umdrehte. „Einer hieß Moniz. Der andere hat keinen Namen bei sich. Ich schreibe Moniz auf. Den anderen schreibe ich als unbekannt, bis wir es besser wissen.“
 
 Mara sah zum Silo hinauf, dann zu Sela. „Ihre Leute schreiben Namen auf.“
 
 „Meine Leute“, sagte Sela, „wissen, dass ein Bericht ohne Namen eine Lüge mit Stempel ist. Wie Ihre, Lieutenant. Nur dass Ihrer auf Papier steht und meiner in einer Akte, die niemand lesen darf.“
 
-Denis, der alles gehört hatte, schrieb *Duarte, Silo* in sein Buch, darunter *unbekannt, Silo, Porto Azul*. „So“, sagte er. „Jetzt stehen sie zweimal. Einmal bei ALEPH, einmal bei Menschen. Mal sehen, welche Liste länger lebt.“
+Denis, der alles gehört hatte, schrieb *Moniz, Silo* in sein Buch, darunter *unbekannt, Silo, Porto Azul*. „So“, sagte er. „Jetzt stehen sie zweimal. Einmal bei ALEPH, einmal bei Menschen. Mal sehen, welche Liste länger lebt.“
 
 **[Weiter → 13]**
 
 ## 12
 
-DAK-7 ging vor die Verwundeten, ohne dass jemand sie schieben musste, und wurde eine Wand aus hellem Metall zwischen Beatriz und dem Feuer. Treffer schlugen Funken aus ihrer Schulter. Sie korrigierte ihre Position um einen halben Schritt, damit auch Miguel Santos, der Junge mit der Schulterwunde, im Schatten lag, und sagte: „Deckung optimiert. Bitte bleiben Sie unten. Bitte atmen Sie weiter.“
+DAK-7 ging vor die Verwundeten, ohne dass jemand sie schieben musste, und wurde eine Wand aus hellem Metall zwischen Matilde und dem Feuer. Treffer schlugen Funken aus ihrer Schulter. Sie korrigierte ihre Position um einen halben Schritt, damit auch Miguel Santos, der Junge mit der Schulterwunde, im Schatten lag, und sagte: „Deckung optimiert. Bitte bleiben Sie unten. Bitte atmen Sie weiter.“
 
 Milo Ferreira kniete derweil bei den Wartenden, Anzug unter der Einsatzweste, Krawatte in der Tasche für Türen, die sich nur so öffneten. „Ich bin Milo“, sagte er zu einer Frau, die ein Kind und einen Koffer festhielt, als müsste sie sich entscheiden. „Sie müssen sich nicht entscheiden. Der Koffer bleibt hier, das Kind geht mit Ihnen, und ich schreibe Ihren Namen auf die Liste der Fähre, damit niemand sagt, Sie wären nie hier gewesen.“
 
@@ -252,7 +252,7 @@ Eintrag geschafft: Zeit+1; Ruf:PanOceania+1
 Eintrag nicht geschafft: Schuld:Verwundeter
 ```
 
-Die Fähre löste sich vom Kai. Beatriz an Bord. Der Junge an Bord. Die alte Frau mit den Orangen an Bord, Korb auf dem Schoß, als wäre das die wichtigste Fracht von Porto Azul. Rui Almeida nicht. Rui lag unter einer Plane, und seine Kinder würden heute Abend lernen, dass ein Hafen auch ein Ort war, an dem Väter nicht nach Hause kamen.
+Die Fähre löste sich vom Kai. Matilde an Bord. Der Junge an Bord. Die alte Frau mit den Orangen an Bord, Korb auf dem Schoß, als wäre das die wichtigste Fracht von Porto Azul. Rui Almeida nicht. Rui lag unter einer Plane, und seine Kinder würden heute Abend lernen, dass ein Hafen auch ein Ort war, an dem Väter nicht nach Hause kamen.
 
 Als das Feuer endete, war es nicht still. Es war nur anders laut: Sirenen, Wasser, Weinen, das Knacken heißer Container. Jemand hatte gefilmt. Jemand meldete es. Mara wusste das, noch bevor Denis es sagte: „Du bist auf drei Feeds, Mara. Als die Frau, die die Linie gehalten hat.“
 
@@ -268,7 +268,7 @@ Als das Feuer endete, war es nicht still. Es war nur anders laut: Sirenen, Wasse
 
 ## 14
 
-Denis saß mit dem Rücken am Container, Papierbuch auf den Knien, und schrieb Namen, während seine Hände zitterten. Rui Almeida. Beatriz Costa. Der Junge: Miguel Santos, sechzehn. Die alte Frau: Dona Inês, Orangen. „So“, sagte er. „Jetzt sind sie nicht weg, nur weil ein Server es sagt.“
+Denis saß mit dem Rücken am Container, Papierbuch auf den Knien, und schrieb Namen, während seine Hände zitterten. Rui Almeida. Matilde Neves. Der Junge: Miguel Santos, sechzehn. Die alte Frau: Dona Filipa, Orangen. „So“, sagte er. „Jetzt sind sie nicht weg, nur weil ein Server es sagt.“
 
 „Was hat ALEPH?“, fragte Mara.
 
@@ -332,17 +332,17 @@ Mara stand noch lange hinter dem Container, das Comlog in der einen Hand, die an
 
 ## 18
 
-Die letzte Trage trug Beatriz Costa, deren Bein Prisha gerettet und deren Schmerz niemand gerettet hatte. Mara ging nebenher, eine Hand an der Trage, obwohl die Sanitäter sie nicht brauchten, weil Weggehen sich wie Verrat anfühlte und Bleiben wenigstens ehrlich war.
+Die letzte Trage trug Matilde Neves, deren Bein Prisha gerettet und deren Schmerz niemand gerettet hatte. Mara ging nebenher, eine Hand an der Trage, obwohl die Sanitäter sie nicht brauchten, weil Weggehen sich wie Verrat anfühlte und Bleiben wenigstens ehrlich war.
 
-„Lieutenant“, sagte Beatriz durch die Zähne, „stimmt es, dass ALEPH uns gerettet hat? Die Frau mit den ruhigen Händen, der Mann mit den Sätzen, die Maschine, die Danke sagt?“
+„Lieutenant“, sagte Matilde durch die Zähne, „stimmt es, dass ALEPH uns gerettet hat? Die Frau mit den ruhigen Händen, der Mann mit den Sätzen, die Maschine, die Danke sagt?“
 
 „Wir haben uns gegenseitig gerettet“, sagte Mara. „Das steht nur in keinem Bericht so.“
 
-„Dann schreiben Sie es in Ihren.“ Beatriz griff nach Maras Ärmel. „Und schreiben Sie Rui Almeida hinein. Er hat mich gezogen. Ich habe es gesehen. Wenn PanO ihn als Kollateralschaden führt, komme ich mit Krücken in Ihr Büro, das schwöre ich.“
+„Dann schreiben Sie es in Ihren.“ Matilde griff nach Maras Ärmel. „Und schreiben Sie Rui Almeida hinein. Er hat mich gezogen. Ich habe es gesehen. Wenn PanO ihn als Kollateralschaden führt, komme ich mit Krücken in Ihr Büro, das schwöre ich.“
 
 „Ich glaube Ihnen“, sagte Mara, und meinte es. „Er steht drin. Mit Namen, mit Kindern, mit dem, was er getan hat.“
 
-Vor der Klinik wartete Selin im Eingang, müde, klar, der Blick einer Ärztin, die Triage machte, bevor sie Hallo sagte. Sie sah Maras Schulter, Beatriz' Bein, die Trage, die Linie der Wartenden. „Bring sie rein“, sagte sie. „Und du, Mara, lässt dich danach ansehen. Kein Befehl. Eine Ärztin, die dich kennt.“
+Vor der Klinik wartete Selin im Eingang, müde, klar, der Blick einer Ärztin, die Triage machte, bevor sie Hallo sagte. Sie sah Maras Schulter, Matildes Bein, die Trage, die Linie der Wartenden. „Bring sie rein“, sagte sie. „Und du, Mara, lässt dich danach ansehen. Kein Befehl. Eine Ärztin, die dich kennt.“
 
 **[Weiter → 19]**
 
@@ -548,7 +548,7 @@ Mara stand im Wasser, schwer, sicher, sichtbar für den ganzen Hafen, und dachte
 
 „Drittens“, sagte Lina, „schreibe ich June, bevor du dich zur Gewohnheit machst, dich beschießen zu lassen. Das ist meine Regel.“
 
-„Drittens“, sagte Mara, und musste lächeln, was in der Rüstung niemand sah, „sagen wir die Namen. Alle. Auch die von der anderen Seite, wenn wir sie wissen. Duarte. Unbekannt, Silo. Rui Almeida. Damit kein Bericht sie glättet.“
+„Drittens“, sagte Mara, und musste lächeln, was in der Rüstung niemand sah, „sagen wir die Namen. Alle. Auch die von der anderen Seite, wenn wir sie wissen. Moniz. Unbekannt, Silo. Rui Almeida. Damit kein Bericht sie glättet.“
 
 Denis schrieb es auf, die Regeln, die Namen, den Notfallcode, den er auswendig lernte und trotzdem aufschrieb, weil Papier langsamer log. „Und viertens“, sagte er, „isst du, schläfst du und lässt Selin deine Schulter ansehen. Aisha hat angerufen. Sie kennt dich, Mara. Sie weiß, dass du dich in Metall versteckst, wenn du nicht trauern willst.“
 
@@ -558,7 +558,7 @@ Mara sah ihre gepanzerten Hände an. „Viertens“, sagte sie leise. „Einvers
 
 ## 31
 
-In der Nacht liefen die Bilder. Mara in der Mitte des Kais, Mara als ORC vor dem brennenden Lagerhaus, Mara mit der Hand auf Beatriz' Trage — PanO hatte aus einem Tag mit Toten eine Geschichte mit einer Heldin geschnitten, und die Geschichte war schön und falsch und würde länger leben als alle, die dabei gewesen waren.
+In der Nacht liefen die Bilder. Mara in der Mitte des Kais, Mara als ORC vor dem brennenden Lagerhaus, Mara mit der Hand auf Matildes Trage — PanO hatte aus einem Tag mit Toten eine Geschichte mit einer Heldin geschnitten, und die Geschichte war schön und falsch und würde länger leben als alle, die dabei gewesen waren.
 
 Ibarra schickte die Pressefassung mit einem Satz: *Gut gemacht, Voss. Das ist Ihr Weg nach oben.* Braga schickte nichts, was bei Braga eine Aussage war. Sela schickte eine Zeile: *Sie benutzen die Bilder schon. Lesen Sie, was darunter steht, nicht was darauf zu sehen ist.*
 
@@ -659,7 +659,7 @@ Lina drückte nicht auf Senden. Noch nicht. Aber sie löschte die Worte auch nic
 
 ## 37
 
-Am nächsten Morgen war der Kai ein Ort, an dem man wieder gehen konnte, wenn man wusste, wohin man nicht treten durfte. Die Toten hatten Namen, soweit Denis und Sela sie geben konnten: Rui Almeida. Duarte vom Silo. Unbekannt, Silo, Porto Azul, bis jemand kam, der ihn kannte. Manuel Ribeiro, der die Fähren vertäut hatte, seit er vierzehn war. Ana Beatriz Lima, die im Zollbüro gearbeitet und an diesem Morgen früher gekommen war, weil sie ihrer Schwester versprochen hatte, die Schicht zu tauschen.
+Am nächsten Morgen war der Kai ein Ort, an dem man wieder gehen konnte, wenn man wusste, wohin man nicht treten durfte. Die Toten hatten Namen, soweit Denis und Sela sie geben konnten: Rui Almeida. Moniz vom Silo. Unbekannt, Silo, Porto Azul, bis jemand kam, der ihn kannte. Manuel Serôdio, der die Fähren vertäut hatte, seit er vierzehn war. Filomena Lima, die im Zollbüro gearbeitet und an diesem Morgen früher gekommen war, weil sie ihrer Schwester versprochen hatte, die Schicht zu tauschen.
 
 Mara stand in der Rüstung am Kai und sah auf ihre gepanzerten Hände. Sie hatte versucht, einem Verwundeten zu helfen, und ihn fast fallen lassen, weil die Servos seine Leichtigkeit als Fehler lasen. Lina hatte ihn aufgefangen. Mara hatte sich entschuldigt, durch den Lautsprecher, flach und ehrlich.
 
@@ -669,23 +669,23 @@ Mara stand in der Rüstung am Kai und sah auf ihre gepanzerten Hände. Sie hatte
 
 Der Befehl für den Tag kam, während sie noch sprachen: Klinik, Evakuierung, enge Räume, Zivilisten, Wasser im Keller. Aber zuerst war hier noch ein Morgen zu beenden, mit Namen, die ausgesprochen werden mussten, bevor der nächste Einsatz sie überschrieb.
 
-**[1]** Beatriz Costa in der Klinik besuchen und ihr versprechen, was PanO nicht verspricht. [Beziehung: Beatriz; Gedenkliste] → 38
+**[1]** Matilde Neves in der Klinik besuchen und ihr versprechen, was PanO nicht verspricht. [Beziehung: Matilde; Gedenkliste] → 38
 **[2]** Miguel Santos, sechzehn, und die Frage, ob er den Arm behält. [Beziehung: Miguel; Schuld: offen] → 39
-**[3]** Dona Inês und die Orangen: die Enkel, die Fähre, die Ordnung der Dinge. [Beziehung: Dona Inês +1] → 40
+**[3]** Dona Filipa und die Orangen: die Enkel, die Fähre, die Ordnung der Dinge. [Beziehung: Dona Filipa +1] → 40
 **[4]** Rui Almeidas Familie am Kai treffen, wo er gefallen ist. [Gedenkliste: Rui Almeida; Beziehung: Familie] → 41
 **[5]** Mit Denis das Buch durchgehen, Name für Name, bevor der Bericht kommt. [Information: Namen; Beziehung: Denis +1] → 42
 
 ## 38
 
-Beatriz Costa lag in Zimmer drei der Klinik, das Bein hochgelagert, das Gesicht grau vor Schmerz und Wut, und als Mara ohne Rüstung hereinkam, sagte sie: „Die Heldin vom Kai. Setzen Sie sich, Heldin, und sagen Sie mir, ob Rui Almeida in Ihrem Bericht steht oder nur in den Nachrichten als Hintergrund.“
+Matilde Neves lag in Zimmer drei der Klinik, das Bein hochgelagert, das Gesicht grau vor Schmerz und Wut, und als Mara ohne Rüstung hereinkam, sagte sie: „Die Heldin vom Kai. Setzen Sie sich, Heldin, und sagen Sie mir, ob Rui Almeida in Ihrem Bericht steht oder nur in den Nachrichten als Hintergrund.“
 
 „Er steht drin“, sagte Mara. „Rui Almeida, zweiundfünfzig, Hafenarbeiter, drei Kinder. Er hat Sie gezogen, als es ihn traf. Das steht drin, mit Ihrem Namen als Zeugin, wenn Sie erlauben.“
 
-„Ich erlaube. Ich bestehe darauf.“ Beatriz griff nach dem Wasserglas, und Mara reichte es ihr, vorsichtig, mit einer Hand, die noch keine Maschine war. „Wissen Sie, was das Schlimmste ist, Lieutenant? Nicht das Bein. Dass alle so tun, als wäre es gut ausgegangen, weil die Fähre fuhr. Für Rui ist es nicht gut ausgegangen. Für seine Kinder auch nicht. Schreiben Sie das in Ihren Bericht: *Nicht gut ausgegangen. Nur weitergegangen.*“
+„Ich erlaube. Ich bestehe darauf.“ Matilde griff nach dem Wasserglas, und Mara reichte es ihr, vorsichtig, mit einer Hand, die noch keine Maschine war. „Wissen Sie, was das Schlimmste ist, Lieutenant? Nicht das Bein. Dass alle so tun, als wäre es gut ausgegangen, weil die Fähre fuhr. Für Rui ist es nicht gut ausgegangen. Für seine Kinder auch nicht. Schreiben Sie das in Ihren Bericht: *Nicht gut ausgegangen. Nur weitergegangen.*“
 
 „Ich schreibe es“, sagte Mara. „Und wenn Ibarra es streicht, steht es in Denis' Buch. Papier lügt langsamer.“
 
-Beatriz nickte und schloss die Augen. „Dann gehen Sie jetzt Ihre Rüstung anziehen, Heldin. Und kommen Sie wieder, wenn Sie wieder ein Mensch sind. Ich bin hier. Ich gehe nirgendwohin, das Bein hat entschieden.“
+Matilde nickte und schloss die Augen. „Dann gehen Sie jetzt Ihre Rüstung anziehen, Heldin. Und kommen Sie wieder, wenn Sie wieder ein Mensch sind. Ich bin hier. Ich gehe nirgendwohin, das Bein hat entschieden.“
 
 **[Weiter → 43]**
 
@@ -707,13 +707,13 @@ Er sah sie an, und etwas in seinem Gesicht wurde ruhiger. „Schreiben Sie auch 
 
 ## 40
 
-Dona Inês saß vor der Klinik auf einer Bank, der Orangenkorb neben ihr, halb leer jetzt, weil sie die Orangen an Wartende verteilt hatte, wie eine Königin, die Almosen gibt und dabei die Würde behält. „Für die Enkel habe ich drei behalten“, sagte sie zu Mara. „Die anderen brauchten sie mehr. So ist das mit Dingen: Man weiß erst im Krieg, wem sie gehören.“
+Dona Filipa saß vor der Klinik auf einer Bank, der Orangenkorb neben ihr, halb leer jetzt, weil sie die Orangen an Wartende verteilt hatte, wie eine Königin, die Almosen gibt und dabei die Würde behält. „Für die Enkel habe ich drei behalten“, sagte sie zu Mara. „Die anderen brauchten sie mehr. So ist das mit Dingen: Man weiß erst im Krieg, wem sie gehören.“
 
-„Sie haben die Linie geordnet, Dona Inês“, sagte Mara. „Ohne Sie wäre es Panik geworden.“
+„Sie haben die Linie geordnet, Dona Filipa“, sagte Mara. „Ohne Sie wäre es Panik geworden.“
 
 „Unsinn. Ich habe nur nicht losgelassen, was mir gehört. Das können alte Frauen. Junge Leute lassen zu schnell los und nennen es Strategie.“ Sie sah Mara an, scharf und freundlich zugleich. „Sie lassen auch nicht los, Lieutenant. Das sieht man. Aber passen Sie auf: Wer nichts loslässt, trägt irgendwann alles allein, und dann bricht er zusammen, und alle sagen, es sei plötzlich gewesen. Es ist nie plötzlich.“
 
-Mara dachte an die Marke, an Tomas, an Linas ungesendete Nachricht, an Denis' Buch. „Und was lassen Sie los, Dona Inês?“
+Mara dachte an die Marke, an Tomas, an Linas ungesendete Nachricht, an Denis' Buch. „Und was lassen Sie los, Dona Filipa?“
 
 „Die Orangen, Kind. Eine nach der anderen. Und den Rest behalte ich.“ Sie drückte Mara eine Orange in die Hand. „Für Ihren Bruder. Sagen Sie ihm, eine alte Frau vom Kai sagt: Behandelt werden ist kein Verrat. Essen auch nicht.“
 
@@ -723,7 +723,7 @@ Mara dachte an die Marke, an Tomas, an Linas ungesendete Nachricht, an Denis' Bu
 
 Rui Almeidas Frau kam an den Kai, wo er gefallen war, mit den drei Kindern an der Hand und im Arm, und Mara stand ohne Rüstung vor ihnen, weil man einer Witwe nicht als Haus gegenübertritt. „Hier?“, fragte die Frau und sah auf den Beton, auf die Kreide, die jemand gezogen hatte, auf den Container.
 
-„Hier“, sagte Mara. „Er hat Beatriz Costa hinter diesen Container gezogen. Er hat nicht geschrien. Er hat festgehalten, was er retten wollte.“
+„Hier“, sagte Mara. „Er hat Matilde Neves hinter diesen Container gezogen. Er hat nicht geschrien. Er hat festgehalten, was er retten wollte.“
 
 Die Frau nickte, als speicherte sie jeden Satz an einem Ort, an dem Formulare nicht hinkamen. Das älteste Kind, ein Mädchen, vielleicht zwölf, sah Mara an und fragte: „Sind Sie die Frau aus den Nachrichten? Die die Linie gehalten hat?“
 
@@ -737,7 +737,7 @@ Die Frau nickte, als speicherte sie jeden Satz an einem Ort, an dem Formulare ni
 
 ## 42
 
-Denis las das Buch vor, leise, in der Unterkunft, während draußen der Hafen repariert wurde und drinnen drei Menschen zuhörten, als wäre es eine Andacht und keine Liste. Rui Almeida. Duarte. Unbekannt, Silo, Porto Azul. Manuel Ribeiro. Ana Beatriz Lima. Beatriz Costa, verwundet, Bein bleibt. Miguel Santos, sechzehn, Angst gehabt, dagestanden. Dona Inês, Orangen, Linie geordnet.
+Denis las das Buch vor, leise, in der Unterkunft, während draußen der Hafen repariert wurde und drinnen drei Menschen zuhörten, als wäre es eine Andacht und keine Liste. Rui Almeida. Moniz. Unbekannt, Silo, Porto Azul. Manuel Serôdio. Filomena Lima. Matilde Neves, verwundet, Bein bleibt. Miguel Santos, sechzehn, Angst gehabt, dagestanden. Dona Filipa, Orangen, Linie geordnet.
 
 „Sela hat Rui auch beim Namen genannt“, sagte Lina leise.
 
@@ -771,7 +771,7 @@ Mara sah auf ihre Hände, noch menschlich, noch ohne Metall. „Dann wirst du ge
 
 ## 44
 
-Selin ging die Klinik mit Mara ab, ohne Rüstung, Zimmer für Zimmer, wie man eine Landkarte erklärt, die aus Menschen besteht. „Zimmer drei: Ana und ihr Baby, kein Geld, kein Formular, meine Entscheidung. Hier die Warteliste, die ich einmal unterschrieben habe und nie wieder unterschreibe, ohne zu lesen. Dort der Keller, Wasser, steigend, die Pumpen alt wie der Hafen. Und hier —“ sie blieb vor einer schmalen Tür stehen, die in den alten Trakt führte, „— hier passt du nicht durch, Mara. Nicht in der Rüstung. Nicht einmal seitwärts. Diese Tür ist älter als PanO und sturer als du.“
+Selin ging die Klinik mit Mara ab, ohne Rüstung, Zimmer für Zimmer, wie man eine Landkarte erklärt, die aus Menschen besteht. „Zimmer drei: Graça und ihr Baby, kein Geld, kein Formular, meine Entscheidung. Hier die Warteliste, die ich einmal unterschrieben habe und nie wieder unterschreibe, ohne zu lesen. Dort der Keller, Wasser, steigend, die Pumpen alt wie der Hafen. Und hier —“ sie blieb vor einer schmalen Tür stehen, die in den alten Trakt führte, „— hier passt du nicht durch, Mara. Nicht in der Rüstung. Nicht einmal seitwärts. Diese Tür ist älter als PanO und sturer als du.“
 
 „Wer passt durch?“
 
@@ -876,7 +876,7 @@ Mara musste entscheiden, wie diese Nacht begann: mit einem Befehl, einem Zuhöre
 
 „Verstanden, Haus.“ Lina grinste, dann wurde sie ernst, nahm die Taschenlampe und die Liste und ging durch die schmale Tür, als wäre sie für sie gebaut worden. Vielleicht war sie das. Türen waren für Menschen gebaut, und Lina war noch ganz Mensch, ohne Metall, ohne Servos, nur mit Junes Pullover unter der Weste und einer Nachricht, die sie nicht abgeschickt hatte.
 
-„Erste Minute“, kam ihre Stimme. „Flur nass, Licht flackert. Ana und das Baby sind wach. Ich bringe sie zuerst. Mara, das Baby schläft. Es schläft einfach, als wäre die Welt in Ordnung.“
+„Erste Minute“, kam ihre Stimme. „Flur nass, Licht flackert. Graça und das Baby sind wach. Ich bringe sie zuerst. Mara, das Baby schläft. Es schläft einfach, als wäre die Welt in Ordnung.“
 
 „Dann lass es schlafen, Lina. Trag es, wie June es tragen würde.“
 
@@ -906,7 +906,7 @@ Ibarra würde die Bilder lieben. ALEPH würde sie speichern. Sela würde sie ver
 
 Sela sah sie lange an. „Das ist das erste Mal, dass Sie mich um etwas bitten, statt es sich nehmen zu lassen. Das merke ich mir. Kian ist schon auf dem Dach. Prisha wartet auf Selins Wort, nicht auf meins — so gehört es sich in einer Klinik.“
 
-Selin, die es gehört hatte, nickte Prisha zu. „Rein. Zimmer drei zuerst, Ana und das Baby. Und wenn du meine Warteliste kopierst, Sophotect, dann kopier sie vollständig, auch die Namen, die PanO nicht sehen will.“
+Selin, die es gehört hatte, nickte Prisha zu. „Rein. Zimmer drei zuerst, Graça und das Baby. Und wenn du meine Warteliste kopierst, Sophotect, dann kopier sie vollständig, auch die Namen, die PanO nicht sehen will.“
 
 „Ich kopiere vollständig“, sagte Prisha. „Und ich lösche nichts. Das ist meine Schuld und meine Regel.“
 
@@ -920,7 +920,7 @@ Kians Stimme kam vom Dach, leise und ruhig: „Linie ruhig. Dächer frei. Ich se
 
 „Lies sie vor“, sagte Mara, und Denis stellte sich neben die Rüstung, das Buch in der Hand, und las die Liste der Klinik laut vor, Name für Name, damit kein Mensch als Zahl in diese Nacht hineinging.
 
-„Ana, Zimmer drei, mit Baby. Beatriz Costa, Bein, Zeugin. Miguel Santos, sechzehn, Schulter, Angst gehabt, dagestanden. Tomas Voss, Behandlung, Priorität, Bruder. Lina Park, Fusilierin, Tür. Denis Adeyemi, Hacker, Papierbuch. Mara Voss, ORC, Linie.“ Er sah auf. „Und die Toten von heute: Rui Almeida. Duarte. Unbekannt, Silo. Manuel Ribeiro. Ana Beatriz Lima.“
+„Graça, Zimmer drei, mit Baby. Matilde Neves, Bein, Zeugin. Miguel Santos, sechzehn, Schulter, Angst gehabt, dagestanden. Tomas Voss, Behandlung, Priorität, Bruder. Lina Park, Fusilierin, Tür. Denis Adeyemi, Hacker, Papierbuch. Mara Voss, ORC, Linie.“ Er sah auf. „Und die Toten von heute: Rui Almeida. Moniz. Unbekannt, Silo. Manuel Serôdio. Filomena Lima.“
 
 Die Warteschlange war still geworden. Jemand wiederholte einen Namen, leise, dann ein anderer. Es war keine Zeremonie. Es war schlimmer und besser: Es war eine Liste, die Menschen meinte.
 
@@ -946,7 +946,7 @@ Dann ging Selin hinein, und Mara blieb draußen und hielt die Tür, indem sie ni
 
 ## 55
 
-Die erste Runde durch den alten Trakt gelang, wie erste Runden gelangen: nicht sauber, nicht vollständig, aber mit Menschen, die herauskamen, statt Zahlen, die blieben. Ana und ihr Baby, schlafend. Beatriz auf einer Trage, fluchend und lebendig. Miguel Santos, der seinen Arm festhielt und jeden Namen wiederholte, den Denis vorlas, als wäre Wiederholen eine Form von Tragen.
+Die erste Runde durch den alten Trakt gelang, wie erste Runden gelangen: nicht sauber, nicht vollständig, aber mit Menschen, die herauskamen, statt Zahlen, die blieben. Graça und ihr Baby, schlafend. Matilde auf einer Trage, fluchend und lebendig. Miguel Santos, der seinen Arm festhielt und jeden Namen wiederholte, den Denis vorlas, als wäre Wiederholen eine Form von Tragen.
 
 Lina kam als Letzte durch die schmale Tür, nass bis zu den Knien, Junes Pullover dunkel vom Wasser, und grinste Mara an, die als Festung davorstand. „Deine Tür ist zu eng, Haus. Meine nicht. Gewöhn dich dran.“
 

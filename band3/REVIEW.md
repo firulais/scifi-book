@@ -12,5 +12,5 @@ Grenzen ehrlich: Keine Endredaktion Satz für Satz, kein Playtest der
 Missionen, Zielzahlen gesetzt nicht balanciert, Bilder generiert und
 nicht jedes endgeprüft, Stimmung/Freizeit neuer Figuren Ausschnitt-
 Varianten, Mario-Spur bewusst offen, Kontinuität zu Band 1/2 über
-Default-Haupttrack. Jonas Reber (Audit-Sicherheit) ist nicht Jonas Feld
+Default-Haupttrack. Florian Reber (Audit-Sicherheit) ist nicht Jonas Feld
 aus Porto Azul.

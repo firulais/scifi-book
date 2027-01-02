@@ -53,7 +53,7 @@ Tobias: zwei Befehle, keiner ihrer. Ruth: Lehrerin im Sehen.
 
 > **Hierarchie:** Oberst Helena Braga → Oberstin Vivian Cross (Band 2) →
 > Mara Voss → **Denis Adeyemi** → Lina Park → Noah Bennett (fachlich) → keine
-> weiteren Unterstellten. An Bord der *La Vuelta* (Band 3) ist Rafael „Nulo“
+> weiteren Unterstellten. An Bord der *La Vuelta* (Band 3) ist Joaquín „Nulo“
 > Ibáñez sein Gegenüber: Tunguska-Hacker, Schulden, Daten statt Papier.
 >
 > Vorgesetzte: Mara, Ibarra, Braga. Unterstellte: Lina fachlich im Einsatz,
@@ -66,7 +66,7 @@ Tobias: zwei Befehle, keiner ihrer. Ruth: Lehrerin im Sehen.
 > **Roman: Two Lieutenants:** Was nicht im Roman steht: Denis verglich Marios
 > Quartierbuch Seite für Seite mit seinem eigenen Notizbuch und fand dieselbe
 > Handschrift der Schuld: Namen statt Nummern, Ränder voller Toter. Er sagte
-> Mara nichts davon und Rafael „Nulo“ Ibáñez alles — fast. Kontakte: Nulo ist
+> Mara nichts davon und Joaquín „Nulo“ Ibáñez alles — fast. Kontakte: Nulo ist
 > der erste Hacker, den Denis nicht besiegen will; Elena kocht wie Aisha und
 > schickt ihn danach ans Telefon nach Hause; Ruth sagt zu seinem Papierbuch:
 > „Papier lügt langsamer.“ Aisha und die Kinder bleiben der Preis jeder

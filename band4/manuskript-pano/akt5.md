@@ -10,9 +10,9 @@ Wie man liest und würfelt, steht am Anfang von Akt 1.
 
 Der letzte Morgen in Porto Azul begann ohne Sirene. Das war schlimmer. Die Evakuierungslinie stand schon vor der Klinik, Denis Adeyemi zählte seine Leute zum dritten Mal, und Mara Voss trug Zivilkleidung, die an den Schultern zu weit war, weil keine Rüstung mehr darunter passte.
 
-**Zählmarken prüfen:** Du solltest notiert haben, ob Mara Linas vollständige Nachricht an June aufnahm, Linas Cube für die Familie rettete, offen kündigte und Zivilisten rettete. Hier kommen noch zwei mögliche Punkte dazu: Rui Correia lebend herausreden und Sela Armitages Angebot prüfen. Am Ende werden die Ausgangsstufen gezählt, höchstens sechs Punkte, jeder nur einmal.
+**Zählmarken prüfen:** Du solltest notiert haben, ob Mara Linas vollständige Nachricht an June aufnahm, Linas Cube für die Familie rettete, offen kündigte und Zivilisten rettete. Hier kommen noch zwei mögliche Punkte dazu: Vítor Correia lebend herausreden und Sela Armitages Angebot prüfen. Am Ende werden die Ausgangsstufen gezählt, höchstens sechs Punkte, jeder nur einmal.
 
-Sela Armitage stand mit ihrer Special Situations Section an der Hafenseite: Kian Osei auf einem Dach, Prisha Nair bei der Klinik, DAK-7 an der Straße, Milo Ferreira im Gespräch mit Braga. Verbündete Gegner, politische Folgen inklusive. Denis sah Mara an.
+Sela Armitage stand mit ihrer Special Situations Section an der Hafenseite: Kian Boateng auf einem Dach, Prisha Nair bei der Klinik, DAK-7 an der Straße, Milo Ferreira im Gespräch mit Braga. Verbündete Gegner, politische Folgen inklusive. Denis sah Mara an.
 
 „Du bleibst Zivilistin“, sagte er. „Kein Befehl. Kein Schatten-Lieutenant.“
 
@@ -98,7 +98,7 @@ Der Endkampf kam von drei Seiten zugleich: Schüsse am Zollhaus, Rauch an den Ge
 
 „Linie halten! Verwundete zur Klinik! Niemand schießt in die Menge!“
 
-Kian Osei markierte Ziele von oben, Prisha Nair zog Verwundete aus der Straße, DAK-7 stellte sich vor einen Bus voller Kinder und nahm Treffer, die für Fleisch gedacht waren. Sela gab ihrem Team knappe Anweisungen und ließ Denis seinen Kampf, auch wenn ALEPH später den Bericht schreiben würde.
+Kian Boateng markierte Ziele von oben, Prisha Nair zog Verwundete aus der Straße, DAK-7 stellte sich vor einen Bus voller Kinder und nahm Treffer, die für Fleisch gedacht waren. Sela gab ihrem Team knappe Anweisungen und ließ Denis seinen Kampf, auch wenn ALEPH später den Bericht schreiben würde.
 
 Mara stand zwischen Klinik und Linie, ohne Waffe, ohne Rang, mit einem Herzen, das Befehle schreien wollte. Sie presste die Lippen zusammen, bis es weh tat.
 
@@ -177,7 +177,7 @@ Ein Treffer schlug in die Mauer über Denis' Kopf. Mara riss ihn nicht zu Boden,
 
 ## 235
 
-Kian Osei bewegte sich über die Dächer wie ein Schatten mit Namen, Naga-Aufklärer der SSS, und markierte Ziele, ohne in die Menge zu schießen. Sela hielt die Hafenseite, Milo sprach mit Braga, Prisha zog Verwundete, DAK-7 stand vor dem Bus.
+Kian Boateng bewegte sich über die Dächer wie ein Schatten mit Namen, Naga-Aufklärer der SSS, und markierte Ziele, ohne in die Menge zu schießen. Sela hielt die Hafenseite, Milo sprach mit Braga, Prisha zog Verwundete, DAK-7 stand vor dem Bus.
 
 Verbündete Gegner, politische Folgen inklusive — und Denis führte die Linie, ohne Lieutenant, mit Kameras, Türen und Namen.
 
@@ -203,17 +203,17 @@ Denis führte, Sela kämpfte, Kian markierte, Milo schrieb Sätze, Braga las lan
 
 Dann versagte das Feuer.
 
-Im Kontrollraum über den Generatoren hatte sich ein junger Mann verbarrikadiert: Rui Correia, neunzehn, Hafenarbeiter, kein Soldat, mit einer Waffe, einem Sprengsatz am Generator und einem Totmannschalter in der zitternden Hand. Sein Bruder war bei einem früheren Angriff gestorben, als PanO die Linie geschlossen hatte. Rui wollte, dass jemand zuhörte. Er wollte Rache. Er wollte vermutlich sterben, aber nicht allein und nicht ohne Namen.
+Im Kontrollraum über den Generatoren hatte sich ein junger Mann verbarrikadiert: Vítor Correia, neunzehn, Hafenarbeiter, kein Soldat, mit einer Waffe, einem Sprengsatz am Generator und einem Totmannschalter in der zitternden Hand. Sein Bruder war bei einem früheren Angriff gestorben, als PanO die Linie geschlossen hatte. Vítor wollte, dass jemand zuhörte. Er wollte Rache. Er wollte vermutlich sterben, aber nicht allein und nicht ohne Namen.
 
 Schießen war keine Lösung. Ein Treffer konnte seine Hand öffnen und den Generator, die Klinik und die Linie in Feuer verwandeln. Die Tür zum Kontrollraum ließ keine Rüstung durch. DAK-7 war zu groß. Kian hatte kein Schussfeld. Denis konnte nicht stürmen, ohne Zivilisten zu töten.
 
 Sela sah Mara an. „Feuer versagt. Rüstung versagt. Rang versagt.“
 
-Mara zog ihre Jacke aus, damit Rui ihre leeren Hände sehen konnte. „Dann redet eine Zivilistin.“
+Mara zog ihre Jacke aus, damit Vítor ihre leeren Hände sehen konnte. „Dann redet eine Zivilistin.“
 
-**[1]** Mara spricht über Ruis Bruder und seinen Namen, Mateus Correia. [Beziehung: Rui] → 238
-**[2]** Mara erzählt die Wahrheit über Lina und ihren Preis. [Schuld: offen; Beziehung: Rui] → 239
-**[3]** Mara lässt Sela einen Kanal zu Ruis Schwester öffnen. [Beziehung: Sela; Information: Schwester] → 240
+**[1]** Mara spricht über Vítors Bruder und seinen Namen, Mateus Correia. [Beziehung: Vítor] → 238
+**[2]** Mara erzählt die Wahrheit über Lina und ihren Preis. [Schuld: offen; Beziehung: Vítor] → 239
+**[3]** Mara lässt Sela einen Kanal zu Vítors Schwester öffnen. [Beziehung: Sela; Information: Schwester] → 240
 **[4]** Mara zeigt leere Hände und geht langsam auf die Tür zu. [Ruf +1] → 241
 **[5]** Mara lässt Denis seine Leute zurückhalten und bleibt Zivilistin. [Beziehung: Denis] → 242
 
@@ -229,7 +229,7 @@ Lange Stille. Dann, leise: „Mateus. Mateus Correia. Er hat mir beigebracht, Kn
 
 „Mateus Correia“, sagte Mara laut, damit Denis, Sela, Selin und die Linie es hörten. „Nicht akzeptabel. Nicht nachrangig. Ein Bruder.“
 
-Hinter der Tür schluchzte Rui, wütend darüber, dass Tränen kamen, wo Rache sein sollte.
+Hinter der Tür schluchzte Vítor, wütend darüber, dass Tränen kamen, wo Rache sein sollte.
 
 „Wenn ich rauskomme, schießen sie.“
 
@@ -241,7 +241,7 @@ Hinter der Tür schluchzte Rui, wütend darüber, dass Tränen kamen, wo Rache s
 
 „Ich habe eine Freundin erlöst“, sagte Mara zur Tür. „Lina Park. Sie lag im Sterben, keine Rettung, nur Schmerz. Sie hat mich gebeten. Ich habe es getan. Danach wollten sie, dass ich unterschreibe, ihr Verlust sei akzeptabel. Dafür hätte mein Tomas Behandlung bekommen. Ich habe gekündigt. Die Behandlung ist weg. Mein Rang ist weg. Ich stehe hier in Zivilkleidung und habe Angst.“
 
-„Warum erzählst du mir das?“, rief Rui.
+„Warum erzählst du mir das?“, rief Vítor.
 
 „Weil du denkst, PanO lügt immer. Stimmt oft. Ich lüge dir nicht. Wenn du den Generator sprengst, sterben Leute in der Klinik, Kinder im Bus, Selin, Prisha, vielleicht ich. Mateus kommt davon nicht zurück. Er wird nur der Grund, warum andere Brüder sterben.“
 
@@ -255,14 +255,14 @@ Hinter der Tür bewegte sich etwas. Kein Schuss. Ein Atemzug, der nicht mehr nur
 
 ## 240
 
-Sela öffnete einen Kanal, kein Befehl, nur eine Leitung in den Kontrollraum, über die Rui seine Schwester am Hafen hören konnte. Milo Ferreira hatte sie gefunden, politisch geschickt und menschlich gnadenlos.
+Sela öffnete einen Kanal, kein Befehl, nur eine Leitung in den Kontrollraum, über die Vítor seine Schwester am Hafen hören konnte. Milo Ferreira hatte sie gefunden, politisch geschickt und menschlich gnadenlos.
 
-„Rui“, sagte die Schwester, „komm raus. Mateus hätte dich an den Ohren rausgezogen. Ich mache es notfalls auch.“
+„Vítor“, sagte die Schwester, „komm raus. Mateus hätte dich an den Ohren rausgezogen. Ich mache es notfalls auch.“
 
-Rui lachte überrascht und weinte dann. Sela sah Mara an und übergab ihr die Leitung mit einer kleinen Geste: Dein Gespräch, Zivilistin. ALEPH konnte Türen öffnen. Durchgehen musste Mara.
+Vítor lachte überrascht und weinte dann. Sela sah Mara an und übergab ihr die Leitung mit einer kleinen Geste: Dein Gespräch, Zivilistin. ALEPH konnte Türen öffnen. Durchgehen musste Mara.
 
 ```wurf
-Frage: Bleibt die Verbindung zu Ruis Schwester stehen?
+Frage: Bleibt die Verbindung zu Vítors Schwester stehen?
 Wer: Sela
 Zahl: 13
 Vorteil: Milo hat dich bestärkt.
@@ -272,37 +272,37 @@ Nicht geschafft: Die Verbindung bricht ab.
 Eintrag geschafft: Zeit+1
 ```
 
-„Rui“, sagte Mara. „Deine Schwester wartet. Ich warte auch. Keine Waffe. Keine Lüge.“
+„Vítor“, sagte Mara. „Deine Schwester wartet. Ich warte auch. Keine Waffe. Keine Lüge.“
 
 **[Weiter → 243]**
 
 ## 241
 
-Mara ging langsam auf die Tür zu, die Hände sichtbar, das Herz so laut, dass Rui es hören musste. Denis hielt seine Leute zurück. Sela hielt ihre Section zurück. Zwei Armeen und eine Frau ohne Rang.
+Mara ging langsam auf die Tür zu, die Hände sichtbar, das Herz so laut, dass Vítor es hören musste. Denis hielt seine Leute zurück. Sela hielt ihre Section zurück. Zwei Armeen und eine Frau ohne Rang.
 
-„Rui Correia“, rief Mara. „Ich heiße Mara Voss. Ich bin keine Lieutenant mehr. Ich habe keine Waffe. Ich komme nicht, um dich zu befehlen.“
+„Vítor Correia“, rief Mara. „Ich heiße Mara Voss. Ich bin keine Lieutenant mehr. Ich habe keine Waffe. Ich komme nicht, um dich zu befehlen.“
 
 Aus dem Kontrollraum kam ein Lachen, das wie Weinen klang. „PanO lügt immer. Erst schließen sie die Linie, dann nennen sie meinen Bruder einen Verlust. Akzeptabel, haben sie geschrieben.“
 
-Das Wort traf Mara wie eine Hand ins Gesicht. Akzeptabel. Lina. Tomas. Denis. Ruis Bruder.
+Das Wort traf Mara wie eine Hand ins Gesicht. Akzeptabel. Lina. Tomas. Denis. Vítors Bruder.
 
 „Ich weiß“, sagte sie. „Ich sollte so einen Bericht unterschreiben. Ich habe gekündigt, statt es zu tun.“
 
-Stille hinter der Tür. Nur das Summen der Generatoren und Ruis Atem.
+Stille hinter der Tür. Nur das Summen der Generatoren und Vítors Atem.
 
 **[Weiter → 243]**
 
 ## 242
 
-Denis hielt seine Leute zurück, ohne dass Mara es befehlen musste. Sela hielt ihre Section zurück. Zwei Armeen und eine Frau ohne Rang, die langsam auf eine Tür zuging, Hände sichtbar, Jacke ausgezogen, damit Rui sehen konnte, dass sie keine Waffe trug.
+Denis hielt seine Leute zurück, ohne dass Mara es befehlen musste. Sela hielt ihre Section zurück. Zwei Armeen und eine Frau ohne Rang, die langsam auf eine Tür zuging, Hände sichtbar, Jacke ausgezogen, damit Vítor sehen konnte, dass sie keine Waffe trug.
 
 „Du bleibst Zivilistin“, sagte Denis leise. „Kein Befehl. Kein Schatten-Lieutenant.“
 
 „Ich weiß“, sagte Mara. „Dann redet eine Zivilistin, wo Feuer versagt.“
 
-Rui lachte hinter der Tür, wie Weinen. „PanO lügt immer.“
+Vítor lachte hinter der Tür, wie Weinen. „PanO lügt immer.“
 
-„Stimmt oft“, sagte Mara. „Ich lüge dir nicht. Mateus Correia war dein Bruder, kein akzeptabler Verlust. Lina Park war meine Freundin. Sie war nicht zweitrangig. Und du bist Rui Correia, neunzehn, Hafenarbeiter, kein Ziel.“
+„Stimmt oft“, sagte Mara. „Ich lüge dir nicht. Mateus Correia war dein Bruder, kein akzeptabler Verlust. Lina Park war meine Freundin. Sie war nicht zweitrangig. Und du bist Vítor Correia, neunzehn, Hafenarbeiter, kein Ziel.“
 
 Stille. Dann ein Atemzug, der nicht mehr nur Hass war.
 
@@ -310,42 +310,42 @@ Stille. Dann ein Atemzug, der nicht mehr nur Hass war.
 
 ## 243
 
-Mara stand in der engen Tür, halb im Rauch, halb im Licht der Generatoren. Rui saß am Boden, die Waffe neben sich, den Totmannschalter in der Hand, das Gesicht nass und jung und furchtbar müde.
+Mara stand in der engen Tür, halb im Rauch, halb im Licht der Generatoren. Vítor saß am Boden, die Waffe neben sich, den Totmannschalter in der Hand, das Gesicht nass und jung und furchtbar müde.
 
 „Wenn ich loslasse, bin ich ein Verräter an Mateus“, flüsterte er.
 
 „Nein“, sagte Mara. „Dann bist du sein Bruder, der nicht noch mehr Gräber gräbt. Leg den Schalter auf den Boden. Langsam. Ich zähle mit dir. Nicht als Befehl. Als Mensch.“
 
 ```wurf
-Frage: Kommt Rui lebend und ohne Gewalt heraus?
+Frage: Kommt Vítor lebend und ohne Gewalt heraus?
 Wer: Mara
 Zahl: 12
 Vorteil: Du kennst den Namen Mateus.
 Vorteil: Seine Schwester wartet.
-Geschafft: Du redest Rui heraus.
+Geschafft: Du redest Vítor heraus.
 Nicht geschafft: Er kommt heraus, aber es gibt Feuer und Verletzte.
 Eintrag geschafft: Zeit+1
 ```
 
 „Eins“, sagte Mara. „Zwei. Drei.“
 
-**[1]** Rui legt den Schalter ab und kommt lebend heraus, Schwester wartet. [Zählmarke: Rui Correia lebend herausgeredet] → 244
-**[2]** Rui kommt heraus, aber Feuer steigt und Preis wird sichtbar. [Verletzung: Mara, Arm; Schuld: offen] → 245
-**[3]** Mara zählt mit Rui, langsam, nicht als Befehl, als Mensch. [Beziehung: Rui] → 246
+**[1]** Vítor legt den Schalter ab und kommt lebend heraus, Schwester wartet. [Zählmarke: Vítor Correia lebend herausgeredet] → 244
+**[2]** Vítor kommt heraus, aber Feuer steigt und Preis wird sichtbar. [Verletzung: Mara, Arm; Schuld: offen] → 245
+**[3]** Mara zählt mit Vítor, langsam, nicht als Befehl, als Mensch. [Beziehung: Vítor] → 246
 **[4]** Mara sagt Mateus' Namen laut, damit die Linie ihn hört. [Information: Namen] → 247
-**[5]** Mara bleibt in der Tür, Hände sichtbar, bis Rui loslässt. [Ruf +1] → 248
+**[5]** Mara bleibt in der Tür, Hände sichtbar, bis Vítor loslässt. [Ruf +1] → 248
 
 ## 244
 
-Rui legte den Totmannschalter auf den Boden, als wäre er ein heißes Tier, das endlich schlafen durfte. Dann hob er die Hände. Mara nahm ihn am Arm, nicht wie einen Gefangenen, sondern wie jemanden, der gleich fallen würde, und führte ihn durch die Tür hinaus.
+Vítor legte den Totmannschalter auf den Boden, als wäre er ein heißes Tier, das endlich schlafen durfte. Dann hob er die Hände. Mara nahm ihn am Arm, nicht wie einen Gefangenen, sondern wie jemanden, der gleich fallen würde, und führte ihn durch die Tür hinaus.
 
-Denis senkte als Erster die Waffe. Seine Leute folgten. Sela gab ihrer Section ein Zeichen, und DAK-7 trat einen Schritt zurück, damit Rui nicht vor einer Maschine kapitulieren musste.
+Denis senkte als Erster die Waffe. Seine Leute folgten. Sela gab ihrer Section ein Zeichen, und DAK-7 trat einen Schritt zurück, damit Vítor nicht vor einer Maschine kapitulieren musste.
 
-*Notiere einen Punkt: Rui Correia lebend herausgeredet.*
+*Notiere einen Punkt: Vítor Correia lebend herausgeredet.*
 
-Ruis Schwester rannte durch die Linie und schlug ihm auf die Schulter, bevor sie ihn umarmte. „Du Idiot. Du lebender Idiot.“
+Vítors Schwester rannte durch die Linie und schlug ihm auf die Schulter, bevor sie ihn umarmte. „Du Idiot. Du lebender Idiot.“
 
-Rui sah Mara an. „Mateus Correia.“
+Vítor sah Mara an. „Mateus Correia.“
 
 „Mateus Correia“, wiederholte Mara. „Ich vergesse ihn nicht.“
 
@@ -355,11 +355,11 @@ Hinter ihnen liefen die Generatoren weiter. Die Klinik blieb hell. Kein Feuer ha
 
 ## 245
 
-Rui legte den Schalter ab, aber ein Funke aus dem beschädigten Generator sprang in auslaufenden Treibstoff. Feuer lief über den Boden wie eine zweite, hungrige Linie. Mara zog Rui durch die Tür, seine Jacke brannte, ihre Hände brannten, Denis schrie nach Löschern und Prisha warf eine Decke über beide.
+Vítor legte den Schalter ab, aber ein Funke aus dem beschädigten Generator sprang in auslaufenden Treibstoff. Feuer lief über den Boden wie eine zweite, hungrige Linie. Mara zog Vítor durch die Tür, seine Jacke brannte, ihre Hände brannten, Denis schrie nach Löschern und Prisha warf eine Decke über beide.
 
 Ein Schuss fiel irgendwo, zu spät und sinnlos, und traf die Mauer über Selins Klinik. Niemand starb davon. Das war Glück, keine Ordnung.
 
-Rui lebte, aber schwer verbrannt an der Hand, und Mara trug Narben davon, die sie später erklären musste, wenn sie Ärmel hochkrempelte. Kein Punkt für einen sauberen Ausgang. Nur ein lebender junger Mann, der weinte, weil er nicht gestorben war und nicht wusste, ob er sich dafür schämen musste.
+Vítor lebte, aber schwer verbrannt an der Hand, und Mara trug Narben davon, die sie später erklären musste, wenn sie Ärmel hochkrempelte. Kein Punkt für einen sauberen Ausgang. Nur ein lebender junger Mann, der weinte, weil er nicht gestorben war und nicht wusste, ob er sich dafür schämen musste.
 
 „Mateus“, keuchte er.
 
@@ -369,17 +369,17 @@ Rui lebte, aber schwer verbrannt an der Hand, und Mara trug Narben davon, die si
 
 ## 246
 
-„Eins“, sagte Mara. „Zwei. Drei. Nicht als Befehl, Rui. Als Mensch, der mit dir zählt, bis deine Hand loslassen darf.“
+„Eins“, sagte Mara. „Zwei. Drei. Nicht als Befehl, Vítor. Als Mensch, der mit dir zählt, bis deine Hand loslassen darf.“
 
-Rui zitterte, schluchzte, lachte kurz und legte den Totmannschalter auf den Boden, langsam, als wäre er ein heißes Tier, das endlich schlafen durfte. Dann hob er die Hände.
+Vítor zitterte, schluchzte, lachte kurz und legte den Totmannschalter auf den Boden, langsam, als wäre er ein heißes Tier, das endlich schlafen durfte. Dann hob er die Hände.
 
 Mara führte ihn durch die Tür hinaus, am Arm, wie jemanden, der gleich fallen würde. Denis senkte als Erster die Waffe. Sela gab ihrer Section ein Zeichen. DAK-7 trat zurück.
 
-*Notiere einen Punkt: Rui Correia lebend herausgeredet.*
+*Notiere einen Punkt: Vítor Correia lebend herausgeredet.*
 
-Ruis Schwester umarmte ihn und schlug ihm auf die Schulter. „Du lebender Idiot.“
+Vítors Schwester umarmte ihn und schlug ihm auf die Schulter. „Du lebender Idiot.“
 
-„Mateus Correia“, sagte Rui.
+„Mateus Correia“, sagte Vítor.
 
 „Ich vergesse ihn nicht“, sagte Mara.
 
@@ -389,13 +389,13 @@ Ruis Schwester umarmte ihn und schlug ihm auf die Schulter. „Du lebender Idiot
 
 „Mateus Correia“, sagte Mara laut in der engen Tür, damit Denis, Sela, Selin und die Linie es hörten. „Nicht akzeptabel. Nicht nachrangig. Ein Bruder, der Knoten machte, die nicht aufgehen, und sagte, ein Hafen ist ein Versprechen, dass Leute wiederkommen.“
 
-Rui schluchzte hinter dem Schalter, wütend darüber, dass Tränen kamen, wo Rache sein sollte. Dann legte er ihn ab, langsam, und hob die Hände.
+Vítor schluchzte hinter dem Schalter, wütend darüber, dass Tränen kamen, wo Rache sein sollte. Dann legte er ihn ab, langsam, und hob die Hände.
 
-Mara führte ihn hinaus. Denis senkte die Waffe. Sela hielt ihre Section zurück. Ruis Schwester rannte durch die Linie.
+Mara führte ihn hinaus. Denis senkte die Waffe. Sela hielt ihre Section zurück. Vítors Schwester rannte durch die Linie.
 
-*Notiere einen Punkt: Rui Correia lebend herausgeredet.*
+*Notiere einen Punkt: Vítor Correia lebend herausgeredet.*
 
-„Mateus Correia“, sagte Rui.
+„Mateus Correia“, sagte Vítor.
 
 „Ich vergesse ihn nicht“, sagte Mara. „Kein Tod ohne Namen.“
 
@@ -403,17 +403,17 @@ Mara führte ihn hinaus. Denis senkte die Waffe. Sela hielt ihre Section zurück
 
 ## 248
 
-Mara blieb in der Tür stehen, Hände sichtbar, halb im Rauch, halb im Licht der Generatoren, bis Rui losließ. Sie befahl nicht. Sie wartete, zählte, sagte Namen, trug die Stille, in der ein junger Mann entscheiden musste, ob er Bruder oder Grabgräber sein wollte.
+Mara blieb in der Tür stehen, Hände sichtbar, halb im Rauch, halb im Licht der Generatoren, bis Vítor losließ. Sie befahl nicht. Sie wartete, zählte, sagte Namen, trug die Stille, in der ein junger Mann entscheiden musste, ob er Bruder oder Grabgräber sein wollte.
 
 „Eins. Zwei. Drei.“
 
-Rui legte den Schalter ab und hob die Hände. Mara nahm ihn am Arm und führte ihn hinaus. Denis senkte als Erster die Waffe. Sela gab ihrer Section ein Zeichen.
+Vítor legte den Schalter ab und hob die Hände. Mara nahm ihn am Arm und führte ihn hinaus. Denis senkte als Erster die Waffe. Sela gab ihrer Section ein Zeichen.
 
-*Notiere einen Punkt: Rui Correia lebend herausgeredet.*
+*Notiere einen Punkt: Vítor Correia lebend herausgeredet.*
 
-Ruis Schwester umarmte ihn. „Du lebender Idiot.“
+Vítors Schwester umarmte ihn. „Du lebender Idiot.“
 
-„Mateus Correia“, sagte Rui.
+„Mateus Correia“, sagte Vítor.
 
 „Mateus Correia“, wiederholte Mara. „Ich vergesse ihn nicht.“
 
@@ -423,11 +423,11 @@ Kein Feuer hatte das geschafft. Eine Stimme ohne Rang.
 
 ## 249
 
-Der Kampf endete nicht mit einem Sieg. Er endete, weil die Linie hielt, die Generatoren liefen, Rui herausgeredet war und die Angreifer keinen Preis mehr sahen, den sie bezahlen wollten. Denis zählte seine Leute. Sela zählte ihre politischen Folgen. Selin zählte Verwundete. Mara zählte Namen.
+Der Kampf endete nicht mit einem Sieg. Er endete, weil die Linie hielt, die Generatoren liefen, Vítor herausgeredet war und die Angreifer keinen Preis mehr sahen, den sie bezahlen wollten. Denis zählte seine Leute. Sela zählte ihre politischen Folgen. Selin zählte Verwundete. Mara zählte Namen.
 
 Lina Park. Mateus Correia. Die Toten des Tages, jeder mit einem Namen, den jemand aussprach, bevor ein Bericht ihn glätten konnte. Denis schrieb sie auf, langsam wie Braga, und ließ keine Spalte für *akzeptabel*.
 
-June kam mit Linas Halstuch und sah Rui, der unter Bewachung saß und lebte. „Sie hätte das gemocht“, sagte sie leise. „Dass du jemanden herausredest, statt ihn zu erschießen.“
+June kam mit Linas Halstuch und sah Vítor, der unter Bewachung saß und lebte. „Sie hätte das gemocht“, sagte sie leise. „Dass du jemanden herausredest, statt ihn zu erschießen.“
 
 „Ich hätte Lina lieber herausgeredet“, sagte Mara.
 
@@ -435,7 +435,7 @@ June kam mit Linas Halstuch und sah Rui, der unter Bewachung saß und lebte. „
 
 Über Porto Azul klarte der Rauch auf. Schön, dachte Mara. Und mit Preis.
 
-**[1]** Mara bleibt bei June und Rui: herausreden statt erschießen. [Beziehung: June +1] → 250
+**[1]** Mara bleibt bei June und Vítor: herausreden statt erschießen. [Beziehung: June +1] → 250
 **[2]** Mara lässt Denis Namen schreiben, keine Spalte für akzeptabel. [Beziehung: Denis] → 251
 **[3]** Mara hilft Selin bei Verwundeten, Namen statt Nummern. [Beziehung: Selin] → 252
 **[4]** Mara geht zu Tomas am Fenster, Tee und Preis. [Beziehung: Tomas +1] → 253
@@ -443,13 +443,13 @@ June kam mit Linas Halstuch und sah Rui, der unter Bewachung saß und lebte. „
 
 ## 250
 
-June sah Rui, der unter Bewachung saß und lebte, die Schwester neben ihm, Mateus' Name noch in der Luft. „Sie hätte das gemocht“, sagte June leise. „Dass du jemanden herausredest, statt ihn zu erschießen. Lina, meine ich.“
+June sah Vítor, der unter Bewachung saß und lebte, die Schwester neben ihm, Mateus' Name noch in der Luft. „Sie hätte das gemocht“, sagte June leise. „Dass du jemanden herausredest, statt ihn zu erschießen. Lina, meine ich.“
 
 „Ich hätte Lina lieber herausgeredet“, sagte Mara.
 
 „Ich weiß. Deshalb glaube ich dir.“
 
-Das war keine Vergebung. Es war ein Anfang, der weh tat, und Mara blieb, bis June Linas Halstuch wieder um den Hals trug und Rui nicht mehr zitterte.
+Das war keine Vergebung. Es war ein Anfang, der weh tat, und Mara blieb, bis June Linas Halstuch wieder um den Hals trug und Vítor nicht mehr zitterte.
 
 Über Porto Azul klarte der Rauch auf. Schön, dachte Mara. Und mit Preis.
 
@@ -487,7 +487,7 @@ Mara nickte und hielt Schalen, drückte Verbände, trug Wasser, ohne Befehle zu 
 
 Tomas saß in der Klinik am Fenster, ohne Behandlungstermin, aber mit Tee, den Selin ihm aufgezwungen hatte. Mara setzte sich neben ihn, keine Rüstung zwischen ihnen.
 
-„Rui lebt“, sagte sie. „Mateus Correia wird genannt. Denis hat ohne mich geführt. June hält Halstuch und Hoffnung.“
+„Vítor lebt“, sagte sie. „Mateus Correia wird genannt. Denis hat ohne mich geführt. June hält Halstuch und Hoffnung.“
 
 „Und du?“, fragte Tomas.
 
@@ -739,7 +739,7 @@ Auf ihrem Comlog blinkte eine unbeantwortete Nachricht von Selin. Mara sah sie a
 
 ## 271
 
-Denis schrieb Namen auf, langsam, ohne Spalte für *akzeptabel*: Lina Park. Mateus Correia. Rui Correia, lebend. June Park. Tomas Voss.
+Denis schrieb Namen auf, langsam, ohne Spalte für *akzeptabel*: Lina Park. Mateus Correia. Vítor Correia, lebend. June Park. Tomas Voss.
 
 „Und Mara Voss?“, fragte Mara.
 
@@ -764,7 +764,7 @@ Sela nickte und steckte den Stein in die Tasche.
 ## 273
 
 
-**Auswertung.** Das ist keine Wahl der Stufe. Zähle deine Punkte: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Rui Correia lebend herausgeredet, Sela Armitages Angebot geprüft. Höchstens sechs, jeder nur einmal. Lies dann die Stufe, die deine Zahl ergibt.
+**Auswertung.** Das ist keine Wahl der Stufe. Zähle deine Punkte: vollständige Nachricht an June, Cube für Linas Familie, offene Kündigung, gerettete Zivilisten, Vítor Correia lebend herausgeredet, Sela Armitages Angebot geprüft. Höchstens sechs, jeder nur einmal. Lies dann die Stufe, die deine Zahl ergibt.
 
 June saß mit Linas Halstuch um den Hals da, der Knoten schief. Sie ließ ihn so.
 
@@ -775,7 +775,7 @@ June saß mit Linas Halstuch um den Hals da, der Knoten schief. Sie ließ ihn so
 ## 274
 
 
-**Stufe I — Aufbruch (5 bis 6 Punkte).** June stellte den schiefen Kuchen neben die Kapsel und schnitt das erste Stück ab, ohne zu fragen, ob man das durfte. Tomas aß langsam, seine Schwester am Bett, kein Termin über ihm wie ein Urteil. Draußen führte Denis seine Leute an Mara vorbei und fragte sie nicht um Erlaubnis. Rui Correia stand daneben und hielt Mateus' Namen in beiden Händen, als wäre Papier schwer.
+**Stufe I — Aufbruch (5 bis 6 Punkte).** June stellte den schiefen Kuchen neben die Kapsel und schnitt das erste Stück ab, ohne zu fragen, ob man das durfte. Tomas aß langsam, seine Schwester am Bett, kein Termin über ihm wie ein Urteil. Draußen führte Denis seine Leute an Mara vorbei und fragte sie nicht um Erlaubnis. Vítor Correia stand daneben und hielt Mateus' Namen in beiden Händen, als wäre Papier schwer.
 
 Wenn du die vollständige Nachricht notiert hast, hatte June auch Linas Stimme. Wenn du den Cube-Punkt notiert hast, hatte Mara die Kapsel selbst für die Familie gerettet. Wenn du Selas Angebot geprüft hast, lag ein Weg zur Lizenz auf dem Tisch — kein Versprechen, nur ein Weg.
 
@@ -786,9 +786,9 @@ Mara ging durch die enge Tür, ohne Rüstung und ohne Befehl.
 ## 275
 
 
-**Stufe II — Preis (3 bis 4 Punkte).** June hielt die Kapsel auf dem Schoß und das Halstuch fest, als könnte beides fallen. Tomas wartete auf einem Stuhl, der zu niedrig für ihn war, und sagte nichts. Denis schrieb, bis seine Hand krampfte. Rui Correia trug eine Narbe, die noch nicht verheilt war, und nannte Mateus' Namen, wenn ihn jemand fragte, und manchmal, wenn ihn niemand fragte.
+**Stufe II — Preis (3 bis 4 Punkte).** June hielt die Kapsel auf dem Schoß und das Halstuch fest, als könnte beides fallen. Tomas wartete auf einem Stuhl, der zu niedrig für ihn war, und sagte nichts. Denis schrieb, bis seine Hand krampfte. Vítor Correia trug eine Narbe, die noch nicht verheilt war, und nannte Mateus' Namen, wenn ihn jemand fragte, und manchmal, wenn ihn niemand fragte.
 
-Wenn du eine Marke nicht notiert hast, fehlt sie hier: vielleicht Linas vollständige Nachricht, vielleicht Maras eigener Anteil an der Kapsel, vielleicht ein sauberer Ausgang für Rui Correia oder Selas geprüftes Angebot. Was auf jedem Weg bleibt: Lina Park ist kein akzeptabler Verlust.
+Wenn du eine Marke nicht notiert hast, fehlt sie hier: vielleicht Linas vollständige Nachricht, vielleicht Maras eigener Anteil an der Kapsel, vielleicht ein sauberer Ausgang für Vítor Correia oder Selas geprüftes Angebot. Was auf jedem Weg bleibt: Lina Park ist kein akzeptabler Verlust.
 
 Mara ging weiter, ohne Dienstausweis und ohne Rang. Kein Tod ohne Namen. Kein Ausgang ohne Preis.
 
@@ -797,7 +797,7 @@ Mara ging weiter, ohne Dienstausweis und ohne Rang. Kein Tod ohne Namen. Kein Au
 ## 276
 
 
-**Stufe III — Scherben (0 bis 2 Punkte).** June saß lange vor der Kapsel, ohne sie zu berühren. Tomas atmete neben ihr, dünn und eigensinnig. Denis schrieb einen Namen, strich nichts, schrieb den nächsten. Rui Correia stand im Türrahmen und ging nicht hinein und nicht weg.
+**Stufe III — Scherben (0 bis 2 Punkte).** June saß lange vor der Kapsel, ohne sie zu berühren. Tomas atmete neben ihr, dünn und eigensinnig. Denis schrieb einen Namen, strich nichts, schrieb den nächsten. Vítor Correia stand im Türrahmen und ging nicht hinein und nicht weg.
 
 Wenn du Punkte nicht notiert hast, sind sie verloren: vielleicht Linas vollständige Nachricht, vielleicht Maras Anteil an der Rettung der Kapsel, vielleicht gerettete Zivilisten oder ein geprüftes Angebot. Verloren ist nicht dasselbe wie nie gewesen.
 
@@ -808,7 +808,7 @@ Mara blieb stehen, als June ihren Namen rief. Dann ging sie weiter, ohne Rüstun
 ## 277
 
 
-Denis schlug eine neue Seite auf und schrieb, langsam, einen Namen unter den anderen: Lina Park. June Park. Tomas Voss. Denis Adeyemi. Selin. Braga. Ibarra. Sela Armitage. Kian Osei. Prisha Nair. DAK-7. Milo Ferreira. Rui Correia. Mateus Correia.
+Denis schlug eine neue Seite auf und schrieb, langsam, einen Namen unter den anderen: Lina Park. June Park. Tomas Voss. Denis Adeyemi. Selin. Braga. Ibarra. Sela Armitage. Kian Boateng. Prisha Nair. DAK-7. Milo Ferreira. Vítor Correia. Mateus Correia.
 
 June hielt die Kapsel. Tomas hörte zu, ohne zu salutieren.
 

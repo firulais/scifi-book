@@ -162,9 +162,9 @@ Edits verändern gern unbemerkt andere Details.
   danach Upload durch Parent.
 - Fünf Probefiguren aus Nr. 73–170 im warmen Stil, je
   Referenz/Einsatz/Freizeit, als Stiltest vor einer Massen-Neuerzeugung:
-  73 Inês Carvalho (PanO schwer), 78 Orbit (Dronbot),
+  73 Raquel Sá (PanO schwer), 78 Orbit (Dronbot),
   79 Sshaelith (Shasvastii), 119 Aino Korhonen (TAG-Pilotin),
-  143 Haruka Ishida. Dateien in `bilder/proben-73-170/`,
+  143 Misaki Ueda. Dateien in `bilder/proben-73-170/`,
   vorhandene Bilder werden nicht überschrieben, kein Upload vor Abnahme.
 
 ## 7. Maßstab-Korrektur (Rinaldo, 2026-12-29 22:14)

@@ -26,7 +26,7 @@ Elena stellte den Topf ab, den sie gerade angehoben hatte. Sehr langsam. „Erst
 **[2]** Bruno festhalten, bevor er Nina zur Schule bringt, und über die fehlende Zeile reden. [Beziehung: Bruno] → 59
 **[3]** Nadia fragen, warum sie ihr Comlog unter den Tisch hält. [Herz: Nadia] → 60
 **[4]** Carmen und Alba in der Messe behalten, bis Carmens Knie und Kholods Frist sortiert sind. [Beziehung: Carmen] → 61
-**[5]** Rafael die Absenderdaten der Nachricht prüfen lassen. [Information: Kholod] → 62
+**[5]** Joaquín die Absenderdaten der Nachricht prüfen lassen. [Information: Kholod] → 62
 
 ## 58
 
@@ -120,7 +120,7 @@ Carmen Ruiz saß mit ausgestrecktem Bein auf der Bank und ließ sich von Alba di
 
 ## 62
 
-Rafael „Nulo“ Ibáñez saß in der Ecke, wo die Messe am dunkelsten war, weil er Räume nach ihren Schatten auswählte. Drei Bildschirme, kein Ton, eine Tasse, die seit einer Stunde leer war und die er trotzdem festhielt. Lucia stellte sich hinter ihn. Er drehte sich nicht um; er hatte sie im Spiegel der Displays gesehen.
+Joaquín „Nulo“ Ibáñez saß in der Ecke, wo die Messe am dunkelsten war, weil er Räume nach ihren Schatten auswählte. Drei Bildschirme, kein Ton, eine Tasse, die seit einer Stunde leer war und die er trotzdem festhielt. Lucia stellte sich hinter ihn. Er drehte sich nicht um; er hatte sie im Spiegel der Displays gesehen.
 
 „Die Nachricht kam über das Schiffsrelais“, sagte er. „Offiziell. Mit Siegel. Aber die zweite Runde — die persönlichen Angebote — die kamen nicht über Tunguska.“
 
@@ -130,7 +130,7 @@ Rafael „Nulo“ Ibáñez saß in der Ecke, wo die Messe am dunkelsten war, wei
 
 „Einer von uns?“
 
-„Nein.“ Rafael sagte es ohne Zögern, und Rafael zögerte sonst bei allem, was Menschen betraf. „Ich habe die Signaturen geprüft. Keiner der vierzehn. Kein Gast. Die Gäste waren da noch gar nicht an Bord, als die ersten Zeiten verkauft wurden.“
+„Nein.“ Joaquín sagte es ohne Zögern, und Joaquín zögerte sonst bei allem, was Menschen betraf. „Ich habe die Signaturen geprüft. Keiner der vierzehn. Kein Gast. Die Gäste waren da noch gar nicht an Bord, als die ersten Zeiten verkauft wurden.“
 
 „Verkauft.“
 
@@ -144,7 +144,7 @@ Bis Mittag hatte jeder der vierzehn ein zweites Angebot bekommen. Kholod hatte k
 
 Dann kam die dritte Nachricht, an alle zugleich, und Tobias las sie stehend im Korridor, während um ihn herum das Schiff seinen Alltag weiterlebte: Wasserleitungen, Kinderlachen, Elenas Messer auf dem Brett.
 
-Frau Alvarez, Sektion C, Zwillinge, vier Jahre alt. Ihre Schulden waren gelöscht. Alle. Die Miete, die Klinik, der Kredit für die Beerdigung ihres Mannes. Als Gegenleistung hatte sie ein Formular unterschrieben, das ihre Cube-Rechte und die ihrer Kinder an ein Tunguska-Treuhandkonto übertrug — freiwillig, beglaubigt, mit einem Lächeln auf dem beigefügten Foto, das echt aussah und es vielleicht sogar war.
+Frau Medina, Sektion C, Zwillinge, vier Jahre alt. Ihre Schulden waren gelöscht. Alle. Die Miete, die Klinik, der Kredit für die Beerdigung ihres Mannes. Als Gegenleistung hatte sie ein Formular unterschrieben, das ihre Cube-Rechte und die ihrer Kinder an ein Tunguska-Treuhandkonto übertrug — freiwillig, beglaubigt, mit einem Lächeln auf dem beigefügten Foto, das echt aussah und es vielleicht sogar war.
 
 „Er blufft nicht“, sagte Miriam Kade neben ihm. Sie hatte mitgelesen, ohne zu fragen. Ärztin, Priesterin, seine Ex-Frau in allem außer auf dem Papier. „Er zeigt uns eine Frau, der es jetzt besser geht. Das ist schlimmer als eine Drohung, Tobias. Eine Drohung kann man hassen.“
 
@@ -210,7 +210,7 @@ Vera Antonova fand man nicht; man wurde von ihr gefunden oder man kannte die Ste
 
 „Und du bleibst?“
 
-„Ich sortiere Knöpfe.“ Sie legte seinen Knopf in die Mitte des Tuchs, allein. „Nähe ist schwer, Tobias. Aber gelöscht werden ist leicht, und leicht ist verdächtig. Sag Rafael, er soll aufhören, mir Nachrichten zu schicken, die er nicht abschickt. Ich sehe sie trotzdem. Das ist mein Beruf.“
+„Ich sortiere Knöpfe.“ Sie legte seinen Knopf in die Mitte des Tuchs, allein. „Nähe ist schwer, Tobias. Aber gelöscht werden ist leicht, und leicht ist verdächtig. Sag Joaquín, er soll aufhören, mir Nachrichten zu schicken, die er nicht abschickt. Ich sehe sie trotzdem. Das ist mein Beruf.“
 
 Tobias ging rückwärts aus dem Gang, weil man Vera nicht den Rücken zudrehte, wenn sie einen gerade hatte sehen lassen.
 
@@ -220,11 +220,11 @@ Tobias ging rückwärts aus dem Gang, weil man Vera nicht den Rücken zudrehte, 
 
 Anselm Vogt saß in der Nische vor der Kapelle, die Mk12 zerlegt auf den Knien, die Hände sichtbar und still. Ein Sin-Eater wartet beruflich; Anselm hatte daraus eine Haltung gemacht, die andere für Geduld hielten und er für Buße. Tobias setzte sich auf die Stufe unter ihm, damit er nicht zu ihm aufsehen musste und Anselm nicht auf ihn herab.
 
-„Pavel Orlov“, sagte Anselm, bevor Tobias fragen konnte. „Das steht in meinem Angebot. Nicht sein Name. Der seiner Tochter. Mila. Ihre Schulgebühren, ihre Cube-Rechte, ein Konto, das sie mit achtzehn bekommt. Gegen meine Aussage, dass Mario die Liste ohne Wissen der Besatzung erstellt hat.“
+„Fjodor Lenkov“, sagte Anselm, bevor Tobias fragen konnte. „Das steht in meinem Angebot. Nicht sein Name. Der seiner Tochter. Mila. Ihre Schulgebühren, ihre Cube-Rechte, ein Konto, das sie mit achtzehn bekommt. Gegen meine Aussage, dass Mario die Liste ohne Wissen der Besatzung erstellt hat.“
 
 „Das wäre sogar wahr.“
 
-„Es wäre ein Satz, der wahr ist und lügt.“ Anselm legte ein Teil der Waffe ab, exakt parallel zu den anderen. Neurokinetik machte seine Hände zu Werkzeugen; sein Gewissen machte sie langsam. „Ich habe Pavel erschossen, weil ich zu schnell war. Ein Reflex, ein Geräusch, ein Mann, der sich falsch bewegte. Mario wusste das, als er mich nahm. Er hat gesagt: Anselm, du wartest jetzt. Das ist dein Job. Warten, bis du einen Menschen siehst und kein Ziel.“
+„Es wäre ein Satz, der wahr ist und lügt.“ Anselm legte ein Teil der Waffe ab, exakt parallel zu den anderen. Neurokinetik machte seine Hände zu Werkzeugen; sein Gewissen machte sie langsam. „Ich habe Fjodor erschossen, weil ich zu schnell war. Ein Reflex, ein Geräusch, ein Mann, der sich falsch bewegte. Mario wusste das, als er mich nahm. Er hat gesagt: Anselm, du wartest jetzt. Das ist dein Job. Warten, bis du einen Menschen siehst und kein Ziel.“
 
 „Und Kholod?“
 
@@ -271,7 +271,7 @@ Lucia trat an den Tisch. Das Quartierbuch war Papier, weil Mario Papier traute u
 **[1]** Das Quartierbuch Seite für Seite lesen, mit Elena in der Tür. [Information: Quartierbuch] → 70
 **[2]** Die gefaltete Uniform ohne Rang untersuchen und Bruno dazuholen. [Information: Uniform] → 71
 **[3]** Ilya fragen, was ein Ex-Mönch in einer leeren Kabine sieht. [Herz: Ilya] → 72
-**[4]** Rafael die Konten der vierzehn gegen Marios Einträge legen lassen. [Information: Schulden] → 73
+**[4]** Joaquín die Konten der vierzehn gegen Marios Einträge legen lassen. [Information: Schulden] → 73
 **[5]** Ruth holen, die Mario zuletzt Tee brachte und allein in Gruppe 3 steht. [Beziehung: Ruth] → 74
 
 ## 70
@@ -336,17 +336,17 @@ Lucia schwieg. Draußen rief Nina nach ihr, und Ilya nickte zur Tür. „Geh. Di
 
 ## 73
 
-Rafael hatte drei Bildschirme in Marios Kabine aufgebaut, was Elena mit einem Blick quittierte, der Stahl schmelzen konnte, und er legte die Konten der vierzehn neben die Einträge des Quartierbuchs, Zahl für Zahl. Lucia sah zu, wie aus Schulden eine Geschichte wurde.
+Joaquín hatte drei Bildschirme in Marios Kabine aufgebaut, was Elena mit einem Blick quittierte, der Stahl schmelzen konnte, und er legte die Konten der vierzehn neben die Einträge des Quartierbuchs, Zahl für Zahl. Lucia sah zu, wie aus Schulden eine Geschichte wurde.
 
-„Alle bezahlt“, sagte Rafael schließlich. „Alle vierzehn. Aus Marios eigener Tasche und aus der Schiffskasse, in kleinen Beträgen, über Monate, damit es niemand merkt. Meine Zinsen auch. Die, die Tunguska in meinem Angebot kennt.“ Er rieb sich die Augen. „Er hat mich freigekauft, Lucia, und mir nichts gesagt. Ich sitze hier und rechne nach, ob ich ihm dankbar sein muss, und genau das wollte er verhindern. Darum hat er nichts gesagt. Darum ist er gegangen.“
+„Alle bezahlt“, sagte Joaquín schließlich. „Alle vierzehn. Aus Marios eigener Tasche und aus der Schiffskasse, in kleinen Beträgen, über Monate, damit es niemand merkt. Meine Zinsen auch. Die, die Tunguska in meinem Angebot kennt.“ Er rieb sich die Augen. „Er hat mich freigekauft, Lucia, und mir nichts gesagt. Ich sitze hier und rechne nach, ob ich ihm dankbar sein muss, und genau das wollte er verhindern. Darum hat er nichts gesagt. Darum ist er gegangen.“
 
 „Und die Schiffskasse?“
 
-„Fehlt. Fast alles, was er entnommen hat, steht hier als Schuld der vierzehn, durchgestrichen. Der Rest—“ Rafael tippte, und eine letzte Zeile erschien, ohne Namen, nur ein Betrag und ein Datum, der Morgen seines Verschwindens. „Der Rest ging an ein Konto auf Corregidor. Seine Tochter. Oder an jemanden, der so heißt. Er hat sich selbst nichts gelassen. Nicht einmal Fluchtgeld.“
+„Fehlt. Fast alles, was er entnommen hat, steht hier als Schuld der vierzehn, durchgestrichen. Der Rest—“ Joaquín tippte, und eine letzte Zeile erschien, ohne Namen, nur ein Betrag und ein Datum, der Morgen seines Verschwindens. „Der Rest ging an ein Konto auf Corregidor. Seine Tochter. Oder an jemanden, der so heißt. Er hat sich selbst nichts gelassen. Nicht einmal Fluchtgeld.“
 
 „Dann ist er entweder tot oder ein Heiliger“, sagte Lucia.
 
-„Oder ein Buchhalter, der seine Rechnung geschlossen hat.“ Rafael schloss die Bildschirme, einen nach dem anderen, wie Türen. „Kholod bietet uns an, was Mario schon bezahlt hat. Wir schulden Tunguska nichts, Lucia. Wir schulden nur einem Mann, der keine Dankbarkeit annimmt. Das ist die schlimmste Schuld von allen, weil man sie nicht abbezahlen kann.“
+„Oder ein Buchhalter, der seine Rechnung geschlossen hat.“ Joaquín schloss die Bildschirme, einen nach dem anderen, wie Türen. „Kholod bietet uns an, was Mario schon bezahlt hat. Wir schulden Tunguska nichts, Lucia. Wir schulden nur einem Mann, der keine Dankbarkeit annimmt. Das ist die schlimmste Schuld von allen, weil man sie nicht abbezahlen kann.“
 
 **[Weiter → 75]**
 
@@ -412,7 +412,7 @@ Sie schwieg lange. „Er bietet mir an, dass niemand mehr stirbt, weil wir keine
 
 ## 77
 
-Tobias setzte sich in der Messe an das Ende eines Tisches, an dem Lucias Gruppe aß, und sagte nichts. Das war schwerer, als er erwartet hatte. Bruno erzählte eine Geschichte über Mario und einen Wasserfilter, die immer länger wurde, je mehr Nadia lachte. Ilya korrigierte einen Psalm und wurde von Carmen mit einem Stück Brot beworfen. Rafael aß, ohne auf seine Bildschirme zu sehen, was Vera, die zwei Tische weiter saß, mit einem Blick quittierte, den nur er verstand. Nina erklärte Alba die Hausaufgaben und korrigierte dabei Lucia in drei Sprachen.
+Tobias setzte sich in der Messe an das Ende eines Tisches, an dem Lucias Gruppe aß, und sagte nichts. Das war schwerer, als er erwartet hatte. Bruno erzählte eine Geschichte über Mario und einen Wasserfilter, die immer länger wurde, je mehr Nadia lachte. Ilya korrigierte einen Psalm und wurde von Carmen mit einem Stück Brot beworfen. Joaquín aß, ohne auf seine Bildschirme zu sehen, was Vera, die zwei Tische weiter saß, mit einem Blick quittierte, den nur er verstand. Nina erklärte Alba die Hausaufgaben und korrigierte dabei Lucia in drei Sprachen.
 
 „Du sitzt da wie ein Gast“, sagte Lucia schließlich und stellte ihm einen Teller hin, ohne zu fragen. „Iss. Bakunin verhungert immer aus Prinzip.“
 
@@ -438,7 +438,7 @@ Pablo Reyes suchte Mario, wie junge Männer Helden suchen: schnell, laut und in 
 
 „Gefeuert. Vor Monaten. Mario hat ihn rausgeworfen und nie gesagt, warum. Der Mann kannte jeden Schacht, jeden Code.“ Pablo runzelte die Stirn. „Warum fragst du?“
 
-„Weil Rafael sagt, jemand kennt unsere Zeiten. Wann die Messe voll ist. Wann Elena allein steht.“ Tobias sah in den Wartungsschacht über der Werkbank, dunkel und eng. „Jemand, der hier gearbeitet hat, wüsste das. Jemand, der nicht mehr an Bord ist, müsste es vorher gesammelt haben.“
+„Weil Joaquín sagt, jemand kennt unsere Zeiten. Wann die Messe voll ist. Wann Elena allein steht.“ Tobias sah in den Wartungsschacht über der Werkbank, dunkel und eng. „Jemand, der hier gearbeitet hat, wüsste das. Jemand, der nicht mehr an Bord ist, müsste es vorher gesammelt haben.“
 
 Pablo wurde still, auf eine Art, die Tobias bei ihm noch nie gesehen hatte. „Dann ist der Verräter keiner von uns.“
 
@@ -486,7 +486,7 @@ Tobias nickte. Draußen kam der Punkt näher. Drinnen deckte Elena den Tisch.
 
 ## 81
 
-Am nächsten Morgen ging Lucia nach Sektion C, wo die Familien lebten, die auf keiner Liste standen und trotzdem alles bezahlten, wenn Listen ernst wurden. Frau Alvarez öffnete die Tür mit einem Zwilling auf dem Arm und dem anderen an ihrem Bein, und sie sah Lucia an, wie man jemanden ansieht, von dem man weiß, dass er urteilen wird, und der es hoffentlich nicht tut.
+Am nächsten Morgen ging Lucia nach Sektion C, wo die Familien lebten, die auf keiner Liste standen und trotzdem alles bezahlten, wenn Listen ernst wurden. Frau Medina öffnete die Tür mit einem Zwilling auf dem Arm und dem anderen an ihrem Bein, und sie sah Lucia an, wie man jemanden ansieht, von dem man weiß, dass er urteilen wird, und der es hoffentlich nicht tut.
 
 „Kommen Sie rein“, sagte sie. „Es ist eng, aber es ist jetzt meins. Das ist neu. Früher war es eng und gehörte der Bank.“
 
@@ -494,24 +494,24 @@ Die Kabine war klein und hell: neue Vorhänge, ein Kühlschrank, der nicht ratte
 
 „Sie haben unterschrieben“, sagte Lucia.
 
-„Ich habe unterschrieben“, sagte Frau Alvarez ruhig. „Schulden weg, Klinik bezahlt, mein Mann begraben, nicht gelagert. Er hat ein Grab.“ Sie setzte den Zwilling ab. „Dafür gehören meine Cube-Rechte einem Treuhandkonto. Das ist der Preis. Ich habe ihn gelesen und bezahlt. Urteilen Sie nicht über eine Mutter, die rechnet. Sie rechnen auch.“
+„Ich habe unterschrieben“, sagte Frau Medina ruhig. „Schulden weg, Klinik bezahlt, mein Mann begraben, nicht gelagert. Er hat ein Grab.“ Sie setzte den Zwilling ab. „Dafür gehören meine Cube-Rechte einem Treuhandkonto. Das ist der Preis. Ich habe ihn gelesen und bezahlt. Urteilen Sie nicht über eine Mutter, die rechnet. Sie rechnen auch.“
 
 „Kholod zeigt uns Ihr Foto“, sagte Lucia. „Als Beweis, dass er nicht blufft.“
 
-„Dann zeigt er die Wahrheit. Es geht uns besser.“ Frau Alvarez sah sie an, ohne Scham und ohne Stolz. „Und trotzdem schlafe ich schlecht. Weil ich weiß, dass er mich benutzt, um euch zu kaufen. Sagen Sie den anderen: Es stimmt alles. Und es kostet alles. Beides.“
+„Dann zeigt er die Wahrheit. Es geht uns besser.“ Frau Medina sah sie an, ohne Scham und ohne Stolz. „Und trotzdem schlafe ich schlecht. Weil ich weiß, dass er mich benutzt, um euch zu kaufen. Sagen Sie den anderen: Es stimmt alles. Und es kostet alles. Beides.“
 
 
-**[1]** Mit Frau Alvarez reden, bis die Zwillinge schlafen, und ihre Worte genau behalten. [Herz: Alvarez] → 82
+**[1]** Mit Frau Medina reden, bis die Zwillinge schlafen, und ihre Worte genau behalten. [Herz: Medina] → 82
 **[2]** Carmen in Sektion C besuchen, wo sie trotz Knie die Familien beruhigt. [Beziehung: Carmen] → 83
-**[3]** Nadia zu Frau Alvarez bringen, damit sie hört, was ein Angebot wirklich kostet. [Herz: Nadia] → 84
+**[3]** Nadia zu Frau Medina bringen, damit sie hört, was ein Angebot wirklich kostet. [Herz: Nadia] → 84
 **[4]** Die Familien von Sektion C zählen und ihre Namen aufschreiben, wie Mario es tat. [Information: Familien] → 85
 **[5]** Mara Voss in Sektion C beobachten, ohne sie zu führen. [Information: Mara] → 86
 
 ## 82
 
-Lucia blieb, bis die Zwillinge schliefen, einer auf dem Bett, einer auf einer Decke am Boden, beide mit den Fäusten neben den Köpfen, wie kleine Boxer nach einem gewonnenen Kampf. Frau Alvarez machte Tee, echten, aus einer Dose, die sie sich früher nicht geleistet hätte, und schenkte Lucia ein, ohne zu fragen, ob sie wollte. Das war Elenas Art. Das Schiff lernte voneinander.
+Lucia blieb, bis die Zwillinge schliefen, einer auf dem Bett, einer auf einer Decke am Boden, beide mit den Fäusten neben den Köpfen, wie kleine Boxer nach einem gewonnenen Kampf. Frau Medina machte Tee, echten, aus einer Dose, die sie sich früher nicht geleistet hätte, und schenkte Lucia ein, ohne zu fragen, ob sie wollte. Das war Elenas Art. Das Schiff lernte voneinander.
 
-„Mario war hier“, sagte Frau Alvarez. „Vor Wochen. Er hat den Kühlschrank repariert und nichts dafür genommen. Er sagte: Frau Alvarez, wenn je jemand kommt und Ihnen alles bezahlt, lesen Sie das Kleingedruckte zweimal. Einmal für sich, einmal für die Kinder.“ Sie drehte ihre Tasse in den Händen. „Ich habe es dreimal gelesen, Lucia. Und dann unterschrieben. War das falsch?“
+„Mario war hier“, sagte Frau Medina. „Vor Wochen. Er hat den Kühlschrank repariert und nichts dafür genommen. Er sagte: Frau Medina, wenn je jemand kommt und Ihnen alles bezahlt, lesen Sie das Kleingedruckte zweimal. Einmal für sich, einmal für die Kinder.“ Sie drehte ihre Tasse in den Händen. „Ich habe es dreimal gelesen, Lucia. Und dann unterschrieben. War das falsch?“
 
 „Nein“, sagte Lucia, und meinte es. „Falsch wäre gewesen, wenn er Sie gezwungen hätte. Er hat Ihnen ein Angebot gemacht, das Sie nicht ablehnen konnten, und das ist eine andere Art von Zwang, aber Ihrer war es nicht. Ihrer war eine Entscheidung.“
 
@@ -519,7 +519,7 @@ Lucia blieb, bis die Zwillinge schliefen, einer auf dem Bett, einer auf einer De
 
 „Sie kennt das.“
 
-„Dann sagen Sie ihr: Rechnen ist nicht Verkaufen. Verkaufen ist, wenn man aufhört zu rechnen, weil der Preis so gut ist.“ Frau Alvarez sah auf ihre schlafenden Kinder. „Ich rechne immer noch. Jede Nacht. Das ist mein Rest von Freiheit, und den gebe ich nicht her, auch nicht für ein Grab und einen Kühlschrank.“
+„Dann sagen Sie ihr: Rechnen ist nicht Verkaufen. Verkaufen ist, wenn man aufhört zu rechnen, weil der Preis so gut ist.“ Frau Medina sah auf ihre schlafenden Kinder. „Ich rechne immer noch. Jede Nacht. Das ist mein Rest von Freiheit, und den gebe ich nicht her, auch nicht für ein Grab und einen Kühlschrank.“
 
 Lucia trank den Tee aus. Er war gut. Das machte es nicht leichter und nicht schwerer. Es machte es wahr.
 
@@ -545,11 +545,11 @@ Lucia setzte sich auf den Boden zu Alba und ließ sich einen Flügel auf die Han
 
 ## 84
 
-Nadia kam widerwillig nach Sektion C, die Hände in den Taschen, das Lachen bereit wie eine Waffe, die sie nicht benutzen wollte. Frau Alvarez öffnete, sah sie an und sagte nur: „Setzen Sie sich. Die Kinder schlafen. Tee?“
+Nadia kam widerwillig nach Sektion C, die Hände in den Taschen, das Lachen bereit wie eine Waffe, die sie nicht benutzen wollte. Frau Medina öffnete, sah sie an und sagte nur: „Setzen Sie sich. Die Kinder schlafen. Tee?“
 
 „Ich trinke keinen—“ Nadia setzte sich. „Ja. Danke.“
 
-Lucia blieb an der Tür und ließ die beiden Frauen reden, die Kholod auf dieselbe Art kaufen wollte: eine mit einem Grab und einem Kühlschrank, eine mit einer Stimme aus einem Cube. Nadia erzählte von Funmi, stockend, ohne Lachen, und Frau Alvarez hörte zu, wie Mütter zuhören, die wissen, dass Trost eine Lüge sein kann und Schweigen eine Form von Respekt.
+Lucia blieb an der Tür und ließ die beiden Frauen reden, die Kholod auf dieselbe Art kaufen wollte: eine mit einem Grab und einem Kühlschrank, eine mit einer Stimme aus einem Cube. Nadia erzählte von Funmi, stockend, ohne Lachen, und Frau Medina hörte zu, wie Mütter zuhören, die wissen, dass Trost eine Lüge sein kann und Schweigen eine Form von Respekt.
 
 „Er bietet mir meine Mutter an“, sagte Nadia schließlich. „Ihre letzte Nachricht. Ich habe sie nie gehört. Ich weiß nicht einmal, ob sie meinen Namen sagt oder betet oder schimpft. Sie hat oft geschimpft. Das vermisse ich am meisten.“
 
@@ -557,9 +557,9 @@ Lucia blieb an der Tür und ließ die beiden Frauen reden, die Kholod auf diesel
 
 „Und wenn ich unterschreibe, gehört sie ihm. Ihre Stimme. Ihr Cube. Alles, was von ihr bleibt, in einem Treuhandkonto.“ Nadia sah auf ihre Hände. „Ich habe drei Sekunden gerechnet. Ich hasse mich dafür.“
 
-„Rechnen ist nicht Verkaufen“, sagte Frau Alvarez, und Lucia hörte ihren eigenen Satz aus einem anderen Mund und war dankbar. „Ich habe unterschrieben und rechne immer noch. Sie haben nicht unterschrieben und rechnen auch. Wir sind beide keine Ware, Nadia. Ware rechnet nicht. Ware wird gerechnet.“
+„Rechnen ist nicht Verkaufen“, sagte Frau Medina, und Lucia hörte ihren eigenen Satz aus einem anderen Mund und war dankbar. „Ich habe unterschrieben und rechne immer noch. Sie haben nicht unterschrieben und rechnen auch. Wir sind beide keine Ware, Nadia. Ware rechnet nicht. Ware wird gerechnet.“
 
-Nadia weinte dann, kurz und wütend, und lachte danach, echt diesmal, und Frau Alvarez schenkte Tee nach, als wäre das alles ein ganz normaler Vormittag. Vielleicht war es das. Auf der *La Vuelta* war Normalität eine Leistung.
+Nadia weinte dann, kurz und wütend, und lachte danach, echt diesmal, und Frau Medina schenkte Tee nach, als wäre das alles ein ganz normaler Vormittag. Vielleicht war es das. Auf der *La Vuelta* war Normalität eine Leistung.
 
 **[Weiter → 87]**
 
@@ -597,20 +597,20 @@ Lucia brachte das Brot. Mara sah auf und nickte ihr zu, kurz, wie eine Offizieri
 
 ## 87
 
-Am Nachmittag legte Rafael die Zeiten auf den Tisch der Messe, ausgedruckt auf Papier, weil er Tobias' Misstrauen gegen Bildschirme inzwischen teilte oder weil Papier in diesem Schiff eine Sprache war, die alle verstanden. Es waren keine Inhalte. Es waren Uhrzeiten. Wann die Messe voll gewesen war. Wann die Kinder schliefen. Wann Elena allein in der Küche stand. Wann Ruth ihre Nische verließ und wann sie zurückkam. Wann Lucia und Tobias sich stritten und wann sie aßen, was auf diesem Schiff fast dasselbe war.
+Am Nachmittag legte Joaquín die Zeiten auf den Tisch der Messe, ausgedruckt auf Papier, weil er Tobias' Misstrauen gegen Bildschirme inzwischen teilte oder weil Papier in diesem Schiff eine Sprache war, die alle verstanden. Es waren keine Inhalte. Es waren Uhrzeiten. Wann die Messe voll gewesen war. Wann die Kinder schliefen. Wann Elena allein in der Küche stand. Wann Ruth ihre Nische verließ und wann sie zurückkam. Wann Lucia und Tobias sich stritten und wann sie aßen, was auf diesem Schiff fast dasselbe war.
 
-„Das hat jemand gesammelt“, sagte Rafael. „Über Wochen, an Kholod verkauft. Nicht die Gespräche, die Zeiten. Darum weiß er, wann Angebote wirken: Nadia allein, Carmen, als Alba schlief, Inés, als ihre Mutter sie nicht erkannte.“
+„Das hat jemand gesammelt“, sagte Joaquín. „Über Wochen, an Kholod verkauft. Nicht die Gespräche, die Zeiten. Darum weiß er, wann Angebote wirken: Nadia allein, Carmen, als Alba schlief, Inés, als ihre Mutter sie nicht erkannte.“
 
 Tobias sah die Liste an und fühlte eine Wut, die kalt war und genau. „Wer?“
 
-„Keiner der vierzehn, kein Gast. Die Signaturen sind alt: Wartungscodes, die man hätte ändern müssen.“ Rafael sah auf seine Hände. „Mario hat einen Mann gefeuert und den Code nicht geändert.“
+„Keiner der vierzehn, kein Gast. Die Signaturen sind alt: Wartungscodes, die man hätte ändern müssen.“ Joaquín sah auf seine Hände. „Mario hat einen Mann gefeuert und den Code nicht geändert.“
 
 „Du kennst den Namen.“
 
-„Ich kenne eine Signatur. Einen Namen habe ich noch nicht, den ich laut sagen darf, ohne jemanden falsch zu beschuldigen.“ Rafael faltete das Papier zusammen, exakt an den Kanten. „Gib mir Zeit. Und sag Lucia, dass wir einen Verräter suchen, der keiner von uns ist. Das wird sie trösten und wütend machen, in dieser Reihenfolge.“
+„Ich kenne eine Signatur. Einen Namen habe ich noch nicht, den ich laut sagen darf, ohne jemanden falsch zu beschuldigen.“ Joaquín faltete das Papier zusammen, exakt an den Kanten. „Gib mir Zeit. Und sag Lucia, dass wir einen Verräter suchen, der keiner von uns ist. Das wird sie trösten und wütend machen, in dieser Reihenfolge.“
 
 
-**[1]** Mit Rafael die Wartungscodes prüfen und die alte Signatur verfolgen. [Information: Leck] → 88
+**[1]** Mit Joaquín die Wartungscodes prüfen und die alte Signatur verfolgen. [Information: Leck] → 88
 **[2]** Vera fragen, was sie in den Schächten gehört hat, ohne gesehen zu werden. [Beziehung: Vera] → 89
 **[3]** Denis Adeyemi beobachten und entscheiden, ob sein Papierbuch Freund oder Akte ist. [Information: Denis] → 90
 **[4]** Céleste die Zeiten zeigen, weil sie Lügen hasst und diese hier groß ist. [Herz: Céleste] → 91
@@ -618,17 +618,17 @@ Tobias sah die Liste an und fühlte eine Wut, die kalt war und genau. „Wer?“
 
 ## 88
 
-Rafael führte Tobias in den Wartungsraum, wo es nach Öl und kaltem Metall roch und die Bildschirme an der Wand schliefen wie Tiere mit einem Auge offen. Er tippte Codes ein, die er nicht kennen dürfte, und Tobias tat so, als sähe er es nicht, was auf diesem Schiff eine Form von Höflichkeit war.
+Joaquín führte Tobias in den Wartungsraum, wo es nach Öl und kaltem Metall roch und die Bildschirme an der Wand schliefen wie Tiere mit einem Auge offen. Er tippte Codes ein, die er nicht kennen dürfte, und Tobias tat so, als sähe er es nicht, was auf diesem Schiff eine Form von Höflichkeit war.
 
-„Hier“, sagte Rafael. „Die Signatur gehört zu einem Wartungskonto, das vor Monaten hätte geschlossen werden müssen. Mario hat den Mann gefeuert, aber das Konto nie deaktiviert. Oder jemand hat es reaktiviert, mit Marios altem Code, der nie geändert wurde.“
+„Hier“, sagte Joaquín. „Die Signatur gehört zu einem Wartungskonto, das vor Monaten hätte geschlossen werden müssen. Mario hat den Mann gefeuert, aber das Konto nie deaktiviert. Oder jemand hat es reaktiviert, mit Marios altem Code, der nie geändert wurde.“
 
 „Kannst du sehen, wer?“
 
-„Ich kann sehen, wann. Und wohin die Zeiten gingen. An eine Adresse, die zu Tunguska gehört, über drei Umwege, die mich beleidigen, so einfach sind sie.“ Rafael lachte kurz und ohne Freude. „Er hat unsere Uhr verkauft, Tobias. Nicht unsere Gespräche. Unsere Uhr. Wann wir essen, wann wir schlafen, wann wir streiten. Kholod weiß, wann wir schwach sind, weil jemand ihm gesagt hat, wann wir Menschen sind.“
+„Ich kann sehen, wann. Und wohin die Zeiten gingen. An eine Adresse, die zu Tunguska gehört, über drei Umwege, die mich beleidigen, so einfach sind sie.“ Joaquín lachte kurz und ohne Freude. „Er hat unsere Uhr verkauft, Tobias. Nicht unsere Gespräche. Unsere Uhr. Wann wir essen, wann wir schlafen, wann wir streiten. Kholod weiß, wann wir schwach sind, weil jemand ihm gesagt hat, wann wir Menschen sind.“
 
 „Und der Mann ist nicht mehr an Bord.“
 
-„Nein. Die Zugriffe kommen von außen, mit altem Code, wie ein Schlüssel, den man hätte einziehen müssen.“ Rafael schloss die Bildschirme. „Mario hat ihn gefeuert, weil er Routen verkaufte. Das steht nirgends, aber es passt zu allem: zu Marios Schuld, zu den alten Koordinaten im Quartierbuch, zu seinem Schweigen. Er hat einen Routenverkäufer rausgeworfen und vergessen, das Schloss zu wechseln. Oder er konnte es nicht, weil er selbst einmal Routen verkauft hatte und wusste, wie es ist, draußen zu stehen.“
+„Nein. Die Zugriffe kommen von außen, mit altem Code, wie ein Schlüssel, den man hätte einziehen müssen.“ Joaquín schloss die Bildschirme. „Mario hat ihn gefeuert, weil er Routen verkaufte. Das steht nirgends, aber es passt zu allem: zu Marios Schuld, zu den alten Koordinaten im Quartierbuch, zu seinem Schweigen. Er hat einen Routenverkäufer rausgeworfen und vergessen, das Schloss zu wechseln. Oder er konnte es nicht, weil er selbst einmal Routen verkauft hatte und wusste, wie es ist, draußen zu stehen.“
 
 Tobias schwieg. Das war eine Spur, kein Name. Aber es war genug, um Kholod zu sagen: Wir wissen, dass du uns durch ein Schlüsselloch liest. Komm durch die Tür, wenn du dich traust.
 
@@ -648,7 +648,7 @@ Vera wurde still, auf ihre Art, die kein Schweigen war, sondern ein Zuhören nac
 
 „Hast du etwas gefunden? Einen Ort, eine Stelle?“
 
-„Noch nicht.“ Sie sah ihn an, direkt, was sie selten tat. „Wenn ich etwas finde, sage ich es dir. Oder Rafael. Er schickt mir Nachrichten, die er nicht abschickt. Ich mag das. Es ist ehrlich auf eine Art, die er nicht versteht.“ Sie lächelte fast. „Geh jetzt. Deine Knie sind laut. Und Tobias — wenn Kholod andockt, steh nicht in der Tür. Er liest Türen wie Akten. Steh am Tisch. Tische versteht er nicht.“
+„Noch nicht.“ Sie sah ihn an, direkt, was sie selten tat. „Wenn ich etwas finde, sage ich es dir. Oder Joaquín. Er schickt mir Nachrichten, die er nicht abschickt. Ich mag das. Es ist ehrlich auf eine Art, die er nicht versteht.“ Sie lächelte fast. „Geh jetzt. Deine Knie sind laut. Und Tobias — wenn Kholod andockt, steh nicht in der Tür. Er liest Türen wie Akten. Steh am Tisch. Tische versteht er nicht.“
 
 **[Weiter → 93]**
 
@@ -664,9 +664,9 @@ Denis Adeyemi schrieb in sein Papierbuch, wie er immer schrieb: langsam, mit ein
 
 „Dann liest er, dass Nadia ihre Mutter vermisst und Carmen ihr Knie verflucht und Sie den Abbruch tragen wie ein Kreuz, das Sie sich selbst gebaut haben.“ Denis lächelte dünn. „Papier kann man verbrennen, Tobias. Daten kann man kopieren. Darum schreibe ich auf Papier. Mario verstand das. Sie verstehen es auch, sonst säßen Sie nicht hier.“
 
-Tobias sah auf das Buch, auf die kleine, steile Schrift, die Marios ähnelte, ohne es zu wollen. „Der Verräter ist keiner von uns und kein Gast. Rafael hat es geprüft. Die Zeiten wurden verkauft, bevor Sie an Bord kamen.“
+Tobias sah auf das Buch, auf die kleine, steile Schrift, die Marios ähnelte, ohne es zu wollen. „Der Verräter ist keiner von uns und kein Gast. Joaquín hat es geprüft. Die Zeiten wurden verkauft, bevor Sie an Bord kamen.“
 
-„Ich weiß“, sagte Denis. „Ich habe es aufgeschrieben, als Rafael es sagte. Mit Uhrzeit.“ Er tippte auf die Seite. „Sehen Sie? Auch ich sammle Zeiten. Der Unterschied ist, wem ich sie gebe. Ihnen. Jetzt. Laut.“
+„Ich weiß“, sagte Denis. „Ich habe es aufgeschrieben, als Joaquín es sagte. Mit Uhrzeit.“ Er tippte auf die Seite. „Sehen Sie? Auch ich sammle Zeiten. Der Unterschied ist, wem ich sie gebe. Ihnen. Jetzt. Laut.“
 
 Tobias nickte langsam. Es war kein Beweis. Es war ein Mann, der sein Buch offen legte, und auf diesem Schiff zählte das mehr als ein Siegel.
 
@@ -680,7 +680,7 @@ Céleste Arnaud las die Zeitenliste, wie sie alles las: stehend, mit geradem Rü
 
 „Darum zeige ich es dir. Du hasst Lügen. Diese hier ist groß.“
 
-„Ich hasse Lügen, auch meine eigenen.“ Céleste legte das Papier auf den Tisch, exakt parallel zur Kante, wie Rafael es tat, wie Mario es getan hätte. „Mein Angebot von Kholod: ein öffentliches Geständnis, meine Akte bereinigt, wenn ich aussage. Er bietet mir Ehrlichkeit an und kauft gleichzeitig unsere Zeiten durch ein Schlüsselloch. Das ist keine Ehrlichkeit. Das ist ein Geschäft mit meinem Stolz.“
+„Ich hasse Lügen, auch meine eigenen.“ Céleste legte das Papier auf den Tisch, exakt parallel zur Kante, wie Joaquín es tat, wie Mario es getan hätte. „Mein Angebot von Kholod: ein öffentliches Geständnis, meine Akte bereinigt, wenn ich aussage. Er bietet mir Ehrlichkeit an und kauft gleichzeitig unsere Zeiten durch ein Schlüsselloch. Das ist keine Ehrlichkeit. Das ist ein Geschäft mit meinem Stolz.“
 
 „Was antwortest du ihm?“
 
@@ -698,7 +698,7 @@ Anselm Vogt saß in seiner Nische vor der Kapelle, die Mk12 gesenkt und zerlegt,
 
 „Ist Warten eine Wache, Anselm?“
 
-„Warten ist die einzige Wache, die ich noch kann, ohne jemanden zu töten.“ Anselm legte ein Teil der Waffe ab, parallel zu den anderen. „Ich habe Pavel Orlov erschossen, weil ich zu schnell war. Seitdem warte ich. Mario hat mich dafür genommen. Nicht fürs Schießen. Fürs Warten. Ein Sin-Eater, der wartet, ist ein Widerspruch. Mario mochte Widersprüche. Zwei Lieutenants. Eine Liste ohne fünfzehnten Mann. Ein Schütze, der nicht schießt.“
+„Warten ist die einzige Wache, die ich noch kann, ohne jemanden zu töten.“ Anselm legte ein Teil der Waffe ab, parallel zu den anderen. „Ich habe Fjodor Lenkov erschossen, weil ich zu schnell war. Seitdem warte ich. Mario hat mich dafür genommen. Nicht fürs Schießen. Fürs Warten. Ein Sin-Eater, der wartet, ist ein Widerspruch. Mario mochte Widersprüche. Zwei Lieutenants. Eine Liste ohne fünfzehnten Mann. Ein Schütze, der nicht schießt.“
 
 „Kholod dockt morgen an.“
 
@@ -714,7 +714,7 @@ Tobias blieb noch eine Weile sitzen, in der Stille der Nische, und lernte von ei
 
 ## 93
 
-In der Nacht vor dem Andocken legte Lucia alles auf Elenas Küchentisch: Quartierbuch, gefaltete Uniform, alte Fahrkarte, Rafaels Konten mit durchgestrichenen Schulden, die verkaufte Zeitenliste, den kalten Becher.
+In der Nacht vor dem Andocken legte Lucia alles auf Elenas Küchentisch: Quartierbuch, gefaltete Uniform, alte Fahrkarte, Joaquíns Konten mit durchgestrichenen Schulden, die verkaufte Zeitenliste, den kalten Becher.
 
 „Er hat uns alle bezahlt“, sagte Lucia. „Aus eigener Tasche und aus der Schiffskasse, über Monate, in kleinen Beträgen. Er hat sich selbst gestrichen, sieben Punkte, ein Quartiermeister ohne Waffe. Er hat Befehle hinterlassen, vier Stück, keinen Befehlshaber. Und dann ist er gegangen, ohne Fluchtgeld, ohne Nachricht, ohne dass jemand ihn gesehen hat.“
 
@@ -729,7 +729,7 @@ Elena stand am Herd und rührte in einem Topf, der für morgen war, für das And
 **[1]** Mit Elena die Tochter auf Corregidor anrufen, endlich, und hören, was sie weiß. [Information: Tochter] → 94
 **[2]** Bruno und Nina in ihrer Kabine besuchen und die Frage stellen, ohne sie zu stellen. [Herz: Bruno] → 95
 **[3]** Ilya und Nadia in der Messe finden, wo sie nicht schlafen können. [Beziehung: Ilya, Nadia] → 96
-**[4]** Rafael und Vera in der dunklen Ecke der Messe stören, wo sie nicht schlafen wollen. [Herz: Rafael, Vera] → 97
+**[4]** Joaquín und Vera in der dunklen Ecke der Messe stören, wo sie nicht schlafen wollen. [Herz: Joaquín, Vera] → 97
 **[5]** Ruth auf ihrer Nische besuchen und fragen, ob Alleinsein eine Entscheidung ist. [Beziehung: Ruth] → 98
 
 ## 94
@@ -780,7 +780,7 @@ Lucia setzte sich auf den Boden, den Rücken an Ninas Bett, und blieb eine Weile
 
 In der Messe konnten Ilya Sorokin und Nadia Okafor nicht schlafen und taten so, als wäre das ein Plan. Ilya zitierte Psalmen, falsch und leise, und Nadia lachte zu laut über einen Witz, den er nicht gemacht hatte, und dann wurde sie still und sah auf ihr Comlog, das dunkel auf dem Tisch lag.
 
-„Ich habe nicht unterschrieben“, sagte Nadia, als Lucia sich setzte. „Ich habe Frau Alvarez gehört. Rechnen ist nicht Verkaufen. Ich rechne immer noch. Jede Stunde. Aber ich verkaufe nicht. Funmis Stimme gehört ihr, nicht einem Treuhandkonto. Wenn ich sie nie höre, höre ich sie eben nie. Das ist mein Preis. Ich zahle ihn selbst, nicht Kholod.“
+„Ich habe nicht unterschrieben“, sagte Nadia, als Lucia sich setzte. „Ich habe Frau Medina gehört. Rechnen ist nicht Verkaufen. Ich rechne immer noch. Jede Stunde. Aber ich verkaufe nicht. Funmis Stimme gehört ihr, nicht einem Treuhandkonto. Wenn ich sie nie höre, höre ich sie eben nie. Das ist mein Preis. Ich zahle ihn selbst, nicht Kholod.“
 
 „Das ist ein Gebet“, sagte Ilya. „Auch wenn du es nicht so nennst. Der Herr ist mein Hirte, mir wird nichts mangeln, außer einer Stimme, die ich vermisse. Die Mönche hätten mich dafür rausgeworfen. Gott vielleicht nicht.“
 
@@ -796,15 +796,15 @@ Lucia stellte ihnen Wasser hin, wie Elena es getan hätte, und blieb sitzen, bis
 
 ## 97
 
-Rafael und Vera saßen in der dunklen Ecke der Messe, wo Rafael seine Bildschirme hatte und Vera ihre Knöpfe, und sie sprachen nicht miteinander, was bei ihnen eine Form von Gespräch war, die Lucia erst lernen musste. Rafael sah Vera an und blieb ehrlich, auch als Ehrlichkeit unbequem wurde. Vera sortierte Knöpfe und ließ ihn sehen, dass sie es bemerkte.
+Joaquín und Vera saßen in der dunklen Ecke der Messe, wo Joaquín seine Bildschirme hatte und Vera ihre Knöpfe, und sie sprachen nicht miteinander, was bei ihnen eine Form von Gespräch war, die Lucia erst lernen musste. Joaquín sah Vera an und blieb ehrlich, auch als Ehrlichkeit unbequem wurde. Vera sortierte Knöpfe und ließ ihn sehen, dass sie es bemerkte.
 
-„Ich bleibe“, sagte Rafael, bevor Lucia fragen konnte. „Meine Schulden sind bezahlt, meine Zinsen auch, und Kholod bietet mir an, was Mario schon getan hat. Ich schulde einem Mann, der keine Dankbarkeit annimmt. Das kann ich nicht abbezahlen, also bleibe ich und arbeite es ab, indem ich hier sitze und unsere Zeiten bewache, damit sie keiner mehr verkauft.“
+„Ich bleibe“, sagte Joaquín, bevor Lucia fragen konnte. „Meine Schulden sind bezahlt, meine Zinsen auch, und Kholod bietet mir an, was Mario schon getan hat. Ich schulde einem Mann, der keine Dankbarkeit annimmt. Das kann ich nicht abbezahlen, also bleibe ich und arbeite es ab, indem ich hier sitze und unsere Zeiten bewache, damit sie keiner mehr verkauft.“
 
 „Und du, Vera?“
 
-Vera legte einen Knopf in die Mitte ihres Tuchs, allein, dunkel, von einem Mantel, den Tobias Miriam gegeben hatte. „Ich bleibe sichtbar“, sagte sie. „Auf einer Liste. Befragbar. Das ist schwerer als Unsichtbarkeit und darum richtiger. Mario hat mir einen Namen gegeben, statt mich zu löschen. Ich behalte ihn. Auch wenn Nähe schwer ist.“ Sie sah Rafael an, kurz und direkt. „Er schickt mir Nachrichten, die er nicht abschickt. Ich lese sie. Das ist unser Haushalt, Lucia. Klein und seltsam und echt.“
+Vera legte einen Knopf in die Mitte ihres Tuchs, allein, dunkel, von einem Mantel, den Tobias Miriam gegeben hatte. „Ich bleibe sichtbar“, sagte sie. „Auf einer Liste. Befragbar. Das ist schwerer als Unsichtbarkeit und darum richtiger. Mario hat mir einen Namen gegeben, statt mich zu löschen. Ich behalte ihn. Auch wenn Nähe schwer ist.“ Sie sah Joaquín an, kurz und direkt. „Er schickt mir Nachrichten, die er nicht abschickt. Ich lese sie. Das ist unser Haushalt, Lucia. Klein und seltsam und echt.“
 
-Rafael wurde rot, was Lucia noch nie gesehen hatte, und Vera lächelte fast, was noch seltener war. Lucia ging, bevor sie die beiden störte, und dachte: Das ist es. Das ist der Haushalt, den Mario hinterlassen hat. Keine Liste. Menschen, die sich füreinander entscheiden, in dunklen Ecken, mit Knöpfen und Bildschirmen und Schulden, die keiner mehr eintreibt.
+Joaquín wurde rot, was Lucia noch nie gesehen hatte, und Vera lächelte fast, was noch seltener war. Lucia ging, bevor sie die beiden störte, und dachte: Das ist es. Das ist der Haushalt, den Mario hinterlassen hat. Keine Liste. Menschen, die sich füreinander entscheiden, in dunklen Ecken, mit Knöpfen und Bildschirmen und Schulden, die keiner mehr eintreibt.
 
 **[Weiter → 99]**
 
@@ -842,7 +842,7 @@ Vera nickte nur. Anselm sagte: „Ich warte.“ Céleste sagte: „Ich lüge nic
 
 **[1]** Mit Pablo zur Andockschleuse gehen und das Schiff kommen sehen. [Beziehung: Pablo] → 100
 **[2]** Inés zu ihrer Mutter begleiten, bevor die Frist abläuft. [Herz: Inés] → 101
-**[3]** Vera und Rafael in der Messe finden, wo Gruppe 1 und 2 sich mischen. [Beziehung: Vera, Rafael] → 102
+**[3]** Vera und Joaquín in der Messe finden, wo Gruppe 1 und 2 sich mischen. [Beziehung: Vera, Joaquín] → 102
 **[4]** Anselm und Céleste in der Kapelle lassen und Miriam in die Küche folgen. [Herz: Miriam] → 103
 **[5]** Lucia in der Messe suchen und ihr sagen, dass Gruppe 2 bleibt. [Befehl beide +1] → 104
 
@@ -888,13 +888,13 @@ Die alte Frau sah Tobias an, klar und direkt. „Du betest zu leise, Junge von d
 
 ## 102
 
-In der Messe mischten sich die Gruppen, wie sie es immer taten, wenn es ernst wurde und die Liste keine Rolle mehr spielte. Vera saß bei Rafael, Céleste bei Carmen, Anselm stand in der Tür und wartete, Miriam ging zwischen den Tischen hin und her und prüfte Verbände, die es noch nicht gab, aus Gewohnheit und Vorsorge. Tobias blieb stehen und sah zu, wie aus zwei Gruppen ein Haushalt wurde, ohne dass jemand es befohlen hätte.
+In der Messe mischten sich die Gruppen, wie sie es immer taten, wenn es ernst wurde und die Liste keine Rolle mehr spielte. Vera saß bei Joaquín, Céleste bei Carmen, Anselm stand in der Tür und wartete, Miriam ging zwischen den Tischen hin und her und prüfte Verbände, die es noch nicht gab, aus Gewohnheit und Vorsorge. Tobias blieb stehen und sah zu, wie aus zwei Gruppen ein Haushalt wurde, ohne dass jemand es befohlen hätte.
 
 „Gruppe eins und zwei“, sagte Lucia neben ihm. „Mario hat sie getrennt aufgeschrieben und zusammen an einen Tisch gesetzt. Er wusste, was er tat.“
 
 „Er wusste, dass wir uns streiten und essen würden, in dieser Reihenfolge, und dass beides uns zusammenhält.“
 
-Rafael sah auf von seinen Bildschirmen. „Die Zeiten werden immer noch verkauft“, sagte er. „Von außen, mit altem Code. Jemand sitzt irgendwo und liest unsere Uhr, während Kholod andockt. Ich kann den Code ändern, aber dann weiß er, dass wir es wissen. Oder ich lasse ihn und sehe zu, wohin die Zeiten gehen, und finde den Mann.“
+Joaquín sah auf von seinen Bildschirmen. „Die Zeiten werden immer noch verkauft“, sagte er. „Von außen, mit altem Code. Jemand sitzt irgendwo und liest unsere Uhr, während Kholod andockt. Ich kann den Code ändern, aber dann weiß er, dass wir es wissen. Oder ich lasse ihn und sehe zu, wohin die Zeiten gehen, und finde den Mann.“
 
 „Lass ihn“, sagte Vera leise. „Ich höre in den Schächten. Wenn er wiederkommt, höre ich ihn. Nicht heute. Aber irgendwann.“
 
@@ -928,11 +928,11 @@ Lucia Ferrer stand in der Messe am Ende des langen Tisches, wo sie seit dem erst
 
 „Gruppe zwei bleibt“, sagte er. „Alle. Nicht aus Dankbarkeit. Als Entscheidung. Ich habe ihnen erlaubt zu gehen. Sie sind geblieben.“
 
-Lucia sah ihn an, lange. „Gruppe eins auch. Bruno, Nadia, Ilya, Carmen, Rafael. Alle bleiben. Ich habe gefragt, nicht befohlen. Das war schwerer.“
+Lucia sah ihn an, lange. „Gruppe eins auch. Bruno, Nadia, Ilya, Carmen, Joaquín. Alle bleiben. Ich habe gefragt, nicht befohlen. Das war schwerer.“
 
 „Mario hat uns beide genommen, weil er keinem allein traute.“
 
-„Klug und gemein. Beides Mario.“ Lucia schob ihm einen Teller hinüber, über den Tisch hinweg, wie sie es tat, seit sie sich kannten. „Iss, Tobias. Er dockt in einer Stunde an. Ruth ist allein in Gruppe drei und sieht ihn kommen. Anselm wartet in seiner Nische. Vera hört in den Schächten. Rafael bewacht unsere Zeiten. Und wir beide stehen an den Enden eines Tisches und geben keinen ersten Befehl, bis wir wissen, was er will.“
+„Klug und gemein. Beides Mario.“ Lucia schob ihm einen Teller hinüber, über den Tisch hinweg, wie sie es tat, seit sie sich kannten. „Iss, Tobias. Er dockt in einer Stunde an. Ruth ist allein in Gruppe drei und sieht ihn kommen. Anselm wartet in seiner Nische. Vera hört in den Schächten. Joaquín bewacht unsere Zeiten. Und wir beide stehen an den Enden eines Tisches und geben keinen ersten Befehl, bis wir wissen, was er will.“
 
 „Keinen ersten Befehl“, wiederholte Tobias. „Das ist mein Abbruch und deine Führung zugleich. Mario hätte gelacht.“
 
@@ -961,7 +961,7 @@ Lucia aß und zählte Gesichter, nicht Punkte: vierzehn Menschen, die bleiben du
 **[1]** Am Tisch bleiben und Kholods Ankunft essend erwarten, wie Elena es will. [Herz: Haushalt] → 106
 **[2]** Bruno und Nina zur Tür schicken, damit Nina das Andocken sieht und keine Angst bekommt. [Beziehung: Bruno, Nina] → 107
 **[3]** Carmen und Alba in der Messe behalten, Knie und Flügel und alles. [Beziehung: Carmen] → 108
-**[4]** Rafael die letzten Zeiten prüfen lassen, bevor das Schiff andockt. [Information: Leck] → 109
+**[4]** Joaquín die letzten Zeiten prüfen lassen, bevor das Schiff andockt. [Information: Leck] → 109
 **[5]** Tobias am anderen Tischende ansehen und keinen ersten Befehl geben. [Befehl beide +1] → 110
 
 ## 106
@@ -972,7 +972,7 @@ Lucia aß, als die Andocklichter zu blinken begannen und das Schiff durch die H�
 
 „Dann steht er hungrig da“, sagte Carmen und fluchte liebevoll. „Das ist Elenas Strategie. Sie funktioniert seit dreißig Jahren. Vertrau der Suppe, Schwester.“
 
-Ilya zitierte einen Psalm, falsch und leise, und niemand korrigierte ihn. Bruno hielt Ninas Hand unter dem Tisch, damit sie es nicht sah und trotzdem spürte. Rafael schloss seine Bildschirme, einen nach dem anderen, wie Türen, und Vera legte einen Knopf in die Mitte ihres Tuchs und ließ ihn dort liegen, sichtbar.
+Ilya zitierte einen Psalm, falsch und leise, und niemand korrigierte ihn. Bruno hielt Ninas Hand unter dem Tisch, damit sie es nicht sah und trotzdem spürte. Joaquín schloss seine Bildschirme, einen nach dem anderen, wie Türen, und Vera legte einen Knopf in die Mitte ihres Tuchs und ließ ihn dort liegen, sichtbar.
 
 Lucia sah den leeren Stuhl an der Stirnseite und den warmen Becher daneben und dachte: Mario, du alter Buchhalter, du hast uns einen Tisch hinterlassen statt eines Befehls, und jetzt sitzen wir hier und essen, während Tunguska andockt, und das ist entweder deine beste Strategie oder dein schlechtester Witz. Beides kann wahr sein. Das habe ich von Ilya gelernt.
 
@@ -1010,7 +1010,7 @@ Carmen Ruiz saß in der Messe mit hochgelegtem Knie und Alba daneben, die der R�
 
 „Dein Beitrag ist, dass du sitzt und nicht verkaufst. Und dass Alba Flügel malt, während Tunguska andockt. Das ist mehr wert als ein Schuss, Carmen. Das zeigt ihm, was er nicht kaufen kann.“
 
-„Er kann Schulgebühren kaufen. Eine Operation. Ein Konto mit meinem Namen.“ Carmen sah auf ihr Comlog, das dunkel auf dem Tisch lag. „Ich habe nicht unterschrieben. Ich habe gerechnet, wie Nadia, wie Frau Alvarez, wie alle. Rechnen ist nicht Verkaufen. Aber mein Knie, Lucia. Wenn es nicht heilt, stehe ich nie wieder in einer Brigada. Dann bin ich eine Mutter mit einem Stuhl und einer Meinung.“
+„Er kann Schulgebühren kaufen. Eine Operation. Ein Konto mit meinem Namen.“ Carmen sah auf ihr Comlog, das dunkel auf dem Tisch lag. „Ich habe nicht unterschrieben. Ich habe gerechnet, wie Nadia, wie Frau Medina, wie alle. Rechnen ist nicht Verkaufen. Aber mein Knie, Lucia. Wenn es nicht heilt, stehe ich nie wieder in einer Brigada. Dann bin ich eine Mutter mit einem Stuhl und einer Meinung.“
 
 „Dann bist du eine Mutter mit einem Stuhl, einer Meinung und einer Tochter, die Flügel malt. Das ist nicht nichts. Das ist Haushalt.“
 
@@ -1022,19 +1022,19 @@ Carmen zog Alba an sich und küsste sie auf den Scheitel, mitten im Satz, wie ma
 
 ## 109
 
-Rafael prüfte die letzten Zeiten, während das Schiff andockte, und seine Bildschirme zeigten, was Lucia schon wusste und trotzdem hören musste: Die Zugriffe kamen immer noch von außen, mit altem Wartungscode, wie ein Schlüssel, den man hätte einziehen müssen und nicht eingezogen hatte. Jemand las ihre Uhr, während Kholod durch die Tür kam, und dieser Jemand war keiner der vierzehn und kein Gast und kein Mann an Bord.
+Joaquín prüfte die letzten Zeiten, während das Schiff andockte, und seine Bildschirme zeigten, was Lucia schon wusste und trotzdem hören musste: Die Zugriffe kamen immer noch von außen, mit altem Wartungscode, wie ein Schlüssel, den man hätte einziehen müssen und nicht eingezogen hatte. Jemand las ihre Uhr, während Kholod durch die Tür kam, und dieser Jemand war keiner der vierzehn und kein Gast und kein Mann an Bord.
 
-„Er verkauft immer noch“, sagte Rafael leise. „Die Zeit des Andockens. Die Zeit, wann die Messe voll ist. Wann Elena allein steht. Es geht an Tunguska, über Umwege, die mich beleidigen.“
+„Er verkauft immer noch“, sagte Joaquín leise. „Die Zeit des Andockens. Die Zeit, wann die Messe voll ist. Wann Elena allein steht. Es geht an Tunguska, über Umwege, die mich beleidigen.“
 
 „Kannst du ihn stoppen?“
 
-„Ich kann den Code ändern. Dann weiß er, dass wir es wissen, und Kholod weiß es auch, und wir verlieren die Spur zu dem Mann.“ Rafael sah auf seine Hände. „Oder ich lasse ihn und finde ihn später, wenn wir Zeit haben und einen Namen, den ich laut sagen darf. Mario hat ihn gefeuert und den Code nicht geändert. Entweder Schlampigkeit oder Absicht oder ein Mensch, der vergessen hat, dass Schlösser wichtig sind, wenn man geht.“
+„Ich kann den Code ändern. Dann weiß er, dass wir es wissen, und Kholod weiß es auch, und wir verlieren die Spur zu dem Mann.“ Joaquín sah auf seine Hände. „Oder ich lasse ihn und finde ihn später, wenn wir Zeit haben und einen Namen, den ich laut sagen darf. Mario hat ihn gefeuert und den Code nicht geändert. Entweder Schlampigkeit oder Absicht oder ein Mensch, der vergessen hat, dass Schlösser wichtig sind, wenn man geht.“
 
 „Lass ihn“, sagte Lucia. „Heute essen wir. Morgen suchen wir den Mann. Übermorgen—“ Sie brach ab, weil übermorgen Kholod in der Messe stehen würde und Formulare auf Elenas Tisch lägen, wenn Elena es zuließ, was sie nicht würde.
 
-Vera trat aus dem Schatten, wo sie gestanden hatte, ungesehen und anwesend. „Ich höre in den Schächten“, sagte sie. „Wenn er wiederkommt, höre ich ihn. Nicht heute. Aber irgendwann. Und dann sage ich es Rafael, und Rafael sagt es dir, und wir geben dem Mann einen Namen, statt einer Signatur.“
+Vera trat aus dem Schatten, wo sie gestanden hatte, ungesehen und anwesend. „Ich höre in den Schächten“, sagte sie. „Wenn er wiederkommt, höre ich ihn. Nicht heute. Aber irgendwann. Und dann sage ich es Joaquín, und Joaquín sagt es dir, und wir geben dem Mann einen Namen, statt einer Signatur.“
 
-Das Schiff ruckte, als die Klammern griffen. Rafael schloss seine Bildschirme, wie Türen, und stand auf, um zu essen.
+Das Schiff ruckte, als die Klammern griffen. Joaquín schloss seine Bildschirme, wie Türen, und stand auf, um zu essen.
 
 **[Weiter → 111]**
 
@@ -1048,13 +1048,13 @@ Lucia sah Tobias am anderen Ende des Tisches an, über vierzehn Menschen und ein
 
 „Das ist Elenas Befehl.“
 
-„Elena entscheidet, wer isst. Das steht in Marios Buch. Wir führen nur aus, was ein Quartiermeister hinterlassen hat.“ Lucia lächelte müde. „Zwei Lieutenants, Tobias. Keiner gibt den ersten Befehl. Ruth ist allein in Gruppe drei und sieht ihn kommen. Anselm wartet. Vera hört. Rafael bewacht unsere Zeiten. Und wir sitzen an einem Tisch und essen Suppe, während Tunguska andockt. Mario hätte gelacht.“
+„Elena entscheidet, wer isst. Das steht in Marios Buch. Wir führen nur aus, was ein Quartiermeister hinterlassen hat.“ Lucia lächelte müde. „Zwei Lieutenants, Tobias. Keiner gibt den ersten Befehl. Ruth ist allein in Gruppe drei und sieht ihn kommen. Anselm wartet. Vera hört. Joaquín bewacht unsere Zeiten. Und wir sitzen an einem Tisch und essen Suppe, während Tunguska andockt. Mario hätte gelacht.“
 
 „Mario hätte Suppe gemacht und so getan, als wäre nichts.“
 
 „Elena macht Suppe. Das muss reichen.“
 
-Das Schiff ruckte sanft, als die Andockklammern griffen, und niemand stand auf, und niemand griff nach einer Waffe, die im Schrank lag, und niemand unterschrieb ein Formular, das noch nicht auf dem Tisch lag. Lucia zählte Gesichter, nicht Punkte: Bruno und Nina, Nadia, Ilya, Carmen und Alba, Rafael und Vera, Pablo, Inés, Anselm, Céleste, Miriam, Tobias am anderen Ende, Elena am Herd, Mara seitlich mit leerem Becher. Vierzehn und ein Haushalt und ein leerer Platz, der warm war.
+Das Schiff ruckte sanft, als die Andockklammern griffen, und niemand stand auf, und niemand griff nach einer Waffe, die im Schrank lag, und niemand unterschrieb ein Formular, das noch nicht auf dem Tisch lag. Lucia zählte Gesichter, nicht Punkte: Bruno und Nina, Nadia, Ilya, Carmen und Alba, Joaquín und Vera, Pablo, Inés, Anselm, Céleste, Miriam, Tobias am anderen Ende, Elena am Herd, Mara seitlich mit leerem Becher. Vierzehn und ein Haushalt und ein leerer Platz, der warm war.
 
 „Bereit?“ fragte Tobias über den Tisch.
 
@@ -1074,19 +1074,19 @@ Unten in der Messe saßen vierzehn Menschen an einem Tisch und aßen Suppe, und 
 
 „Kein erster Befehl“, sagte Tobias, und es klang wie ein Gebet, das er zu leise sprach, wie Inés' Mutter gesagt hatte. „Wir hören zu. Wir essen. Wir bleiben.“
 
-Anselm wartete in seiner Nische, Hände sichtbar. Vera hörte in den Schächten. Rafael bewachte die Zeiten. Carmen saß mit ihrem Knie und Alba mit ihren Flügeln. Nadia hielt ihre Hände ruhig. Und Ruth sah von oben zu, allein und wach, wie ein Mann in einen Haushalt kam und glaubte, er käme in eine Akte.
+Anselm wartete in seiner Nische, Hände sichtbar. Vera hörte in den Schächten. Joaquín bewachte die Zeiten. Carmen saß mit ihrem Knie und Alba mit ihren Flügeln. Nadia hielt ihre Hände ruhig. Und Ruth sah von oben zu, allein und wach, wie ein Mann in einen Haushalt kam und glaubte, er käme in eine Akte.
 
 **[Weiter → 112]**
 
 ## 112
 
-Dmitri Kholod stand in der Tür der Messe, und er war kleiner, als Lucia ihn sich vorgestellt hatte, und höflicher, was schlimmer war. Er trug einen dunklen Anzug ohne Rang, eine Tasche in der linken Hand und ein Lächeln, das echt aussah und es vielleicht sogar war, wie auf Frau Alvarez' Foto. Er sah den Tisch an, die vierzehn Teller, die Kinder, den Topf Suppe in der Mitte und den leeren Stuhl an der Stirnseite, und einen Moment lang sagte er nichts, weil seine Formulare für diesen Raum nicht gemacht waren.
+Dmitri Kholod stand in der Tür der Messe, und er war kleiner, als Lucia ihn sich vorgestellt hatte, und höflicher, was schlimmer war. Er trug einen dunklen Anzug ohne Rang, eine Tasche in der linken Hand und ein Lächeln, das echt aussah und es vielleicht sogar war, wie auf Frau Medinas Foto. Er sah den Tisch an, die vierzehn Teller, die Kinder, den Topf Suppe in der Mitte und den leeren Stuhl an der Stirnseite, und einen Moment lang sagte er nichts, weil seine Formulare für diesen Raum nicht gemacht waren.
 
 „Guten Abend“, sagte er schließlich. „Ich bin Dmitri Kholod, Tunguska. Das Audit beginnt. Datenkern versiegeln, Liste vorlegen, vierzehn Personen zur Befragung bereitstellen. Und die fünfzehnte Person—“ Er sah auf den leeren Stuhl. „—interessiert mich besonders.“
 
 Elena stellte einen Teller vor den Platz neben dem leeren Stuhl, nicht auf ihn, und sagte: „Setzen Sie sich. Essen Sie. Dann reden wir. Wer mit leerem Magen verhandelt, verkauft billiger. Das gilt auch für Auditoren.“
 
-Kholod sah den Teller an, die Suppe, die vierzehn Gesichter, die ihn ansahen, ohne aufzustehen, ohne zu unterschreiben, ohne zu gehen. Lucia am einen Tischende, Tobias am anderen, Ruth allein über allem, Anselm wartend, Vera ungesehen, Rafael mit geschlossenen Bildschirmen, Carmen sitzend, Nadia ruhig, Bruno mit Nina, Ilya mit einem Psalm auf den Lippen, Pablo langsamer geworden, Inés wach, Céleste aufrecht, Miriam mit ruhigen Händen, Mara seitlich als Gast.
+Kholod sah den Teller an, die Suppe, die vierzehn Gesichter, die ihn ansahen, ohne aufzustehen, ohne zu unterschreiben, ohne zu gehen. Lucia am einen Tischende, Tobias am anderen, Ruth allein über allem, Anselm wartend, Vera ungesehen, Joaquín mit geschlossenen Bildschirmen, Carmen sitzend, Nadia ruhig, Bruno mit Nina, Ilya mit einem Psalm auf den Lippen, Pablo langsamer geworden, Inés wach, Céleste aufrecht, Miriam mit ruhigen Händen, Mara seitlich als Gast.
 
 „Sie bleiben alle“, sagte Kholod, und es war keine Frage.
 

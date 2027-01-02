@@ -318,7 +318,7 @@ Selins Nachricht lag auf Maras Handgelenk wie ein kalter Stein: *Tomas' Behandlu
 
 Mara las sie dreimal. Kein böses Wort, nur ein Formular. Die Behandlung war nie ein Recht gewesen, nur eine Belohnung für Sichtbarkeit und Gehorsam. Sie hatte die Rüstung genommen, weil Tomas Hilfe bekommen sollte. Das war ihr eigener Fehler gewesen, aus Liebe gebaut. Jetzt zahlte Liebe, sofort, ohne Verfahren dazwischen.
 
-„Ich hätte unterschreiben können“, sagte sie leise zu Braga, der noch da war, langsam und warnend.
+„Ich hätte unterschreiben können“, sagte sie leise zu Braga, die noch da war, langsam und warnend.
 
 „Hätten Sie“, sagte Braga. „Und dann wäre Lina akzeptabler Verlust und Tomas ein Pfand und Denis ein Vermerk, den Sie gekauft hätten. Sie haben sich anders entschieden, Voss. Jetzt tragen Sie es wissend.“
 
@@ -459,7 +459,7 @@ Mara stand neben ihr im Rauch und lernte, was eine Stimme ohne Rang wert war.
 
 ## 193
 
-Das Zollhaus brannte an einer Ecke. Die enge Tür, durch die Mara in Rüstung kaum gepasst hatte, wurde jetzt zum Flaschenhals für Zivilisten, Verwundete und Panik. Selin zog eine Frau mit Kind aus dem Rauch. Prisha Nair von der SSS stabilisierte einen Mann, dessen Bein falsch abstand. Kian Osei bewegte sich über die Dächer, DAK-7 deckte die Straße, und Sela Armitage gab kurze, kalte Anweisungen an ihr eigenes Team, nicht an Denis' Leute. Verbündete. Keine Retter mit Heiligenschein.
+Das Zollhaus brannte an einer Ecke. Die enge Tür, durch die Mara in Rüstung kaum gepasst hatte, wurde jetzt zum Flaschenhals für Zivilisten, Verwundete und Panik. Selin zog eine Frau mit Kind aus dem Rauch. Prisha Nair von der SSS stabilisierte einen Mann, dessen Bein falsch abstand. Kian Boateng bewegte sich über die Dächer, DAK-7 deckte die Straße, und Sela Armitage gab kurze, kalte Anweisungen an ihr eigenes Team, nicht an Denis' Leute. Verbündete. Keine Retter mit Heiligenschein.
 
 Am Zollhaus roch Maras Jacke schon nach Rauch. Sie stellte sich so, dass die Trage an ihr vorbeikam, und zeigte auf die rechte Türseite.
 

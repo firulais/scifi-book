@@ -26,7 +26,7 @@ Haupttrack-Abschnitte: 1, 2, 7, 8, 13, 14, 19, 20, 25, 26, 31, 32, 37, 38, 43, 4
 
 ## 1
 
-Der erste Schuss riss Sela Armitage die Wange auf und spritzte Blut über die weiße Wand der Klinik von Vatikanstadt-Neu. Sie warf sich über die Zeugin, eine Archivarin namens Noor Haddad, und fühlte, wie der zweite Schuss in ihren Rücken schlug, dort, wo ein menschlicher Körper aufgehört hätte zu funktionieren. Sela war posthuman. Das hieß nicht unverwundbar. Es hieß nur, dass Schmerz länger blieb und Heilung eine Rechnung schrieb.
+Der erste Schuss riss Sela Armitage die Wange auf und spritzte Blut über die weiße Wand der Klinik von Vatikanstadt-Neu. Sie warf sich über die Zeugin, eine Archivarin namens Noor Nasser, und fühlte, wie der zweite Schuss in ihren Rücken schlug, dort, wo ein menschlicher Körper aufgehört hätte zu funktionieren. Sela war posthuman. Das hieß nicht unverwundbar. Es hieß nur, dass Schmerz länger blieb und Heilung eine Rechnung schrieb.
 
 **Posthumane** wie Sela Armitage waren Menschen, die gestorben und in einem neuen Körper zurückgekommen waren, mit Erinnerungen, die kein einzelnes Leben fassen sollte. Das machte sie nicht zu Göttinnen und nicht zu Maschinen. Es machte sie zu Zeuginnen, die wussten, wie es sich anfühlte, als Name in einer Schatulle zu warten, während andere über Rückkehr entschieden.
 
@@ -38,11 +38,11 @@ Der erste Schuss riss Sela Armitage die Wange auf und spritzte Blut über die we
 
 **Cube** war die versiegelte Einheit, in der ein Mensch gespeichert wurde, wenn sein Körper starb: Erinnerungen, Muster, Name. Wer einen Cube besaß, besaß keine Sache. Er hütete eine Person, die sich nicht wehren konnte — und wer ihre Lizenz verkaufte, verkaufte ihre Zukunft.
 
-Der Schütze hieß, wie Kian Osei über Funk meldete, Dario Venn. Er wollte Noor tot, bevor sie über Lizenzlisten sprechen konnte. Sela musste entscheiden, wie sie kämpfte, ohne die Klinik in ein Schlachtfeld zu verwandeln.
+Der Schütze hieß, wie Kian Boateng über Funk meldete, Dario Venn. Er wollte Noor tot, bevor sie über Lizenzlisten sprechen konnte. Sela musste entscheiden, wie sie kämpfte, ohne die Klinik in ein Schlachtfeld zu verwandeln.
 
 **[1]** Noor in den OP-Gang ziehen und DAK-7 die Tür halten lassen. [Alarm: Kampf; Beziehung: Noor] → 2
 **[2]** Allein auf Dario Venn zugehen und ihn beim Namen ansprechen. [Ruf: kalt; Information: Schütze] → 3
-**[3]** Kian Osei den Schützen von hinten nehmen lassen. [Information: Kian; Zeit: knapp] → 4
+**[3]** Kian Boateng den Schützen von hinten nehmen lassen. [Information: Kian; Zeit: knapp] → 4
 **[4]** Prisha Nair rufen, Verwundete zuerst, Kampf danach. [Beziehung: Prisha +1; Schuld: Klinik] → 5
 **[5]** Milo die Patienten evakuieren lassen und selbst Noor decken. [Menschen zuerst; Beziehung: Milo/Noor] → 6
 
@@ -52,7 +52,7 @@ DAK-7 „Dakini“ stellte sich in die Tür, schlank, hell, mit einer Stimme, di
 
 **DAK-7, genannt Dakini**, war ein Kampf-Remote: ein ferngesteuerter Metallkörper mit eigener Stimme, eigenem Humor und einer Sturheit, die Prisha menschlicher nannte als manche Menschen. Sie wollte nicht abgeschaltet werden, und Sela hatte ihr versprochen, dass ihr Name in Berichten stand, nicht nur ihre Seriennummer.
 
-Dario Venn schoss auf sie, traf die Schulter, Funken, ein Loch, durch das Licht fiel. Dakini schoss zurück, nicht auf den Kopf, auf die Waffe, und Darios Hand blutete. Sela zog Noor Haddad in den OP-Gang, vorbei an einem Mann namens Yusuf Demir, der seine Frau hielt und immer wieder ihren Namen sagte, als könnte er sie damit festhalten. Sela merkte sich den Namen. Sie merkte sich alle.
+Dario Venn schoss auf sie, traf die Schulter, Funken, ein Loch, durch das Licht fiel. Dakini schoss zurück, nicht auf den Kopf, auf die Waffe, und Darios Hand blutete. Sela zog Noor Nasser in den OP-Gang, vorbei an einem Mann namens Tarik Demir, der seine Frau hielt und immer wieder ihren Namen sagte, als könnte er sie damit festhalten. Sela merkte sich den Namen. Sie merkte sich alle.
 
 „Warum ich?“, keuchte Noor. „Ich bin nur Archivarin. Ich stemple Lizenzen. Ich entscheide nichts.“
 
@@ -68,9 +68,9 @@ Sela lächelte trotz Blut im Mund. „Notiert. Du bekommst eine neue Schulter un
 
 ## 7
 
-Die Klinik war nach dem Schuss kein Schlachtfeld mehr, aber auch kein sicherer Ort. Dario Venn lebte mit gebrochenem Bein oder Handgelenk, je nach Weg, und flüsterte Miras Namen. Noor Haddad saß blass im OP-Gang, Prisha versorgte Hände und Wunden, Dakini rauchte an einer Schulter und bestand darauf, nur die Schulter zu brauchen, keinen Dank. Kian meldete Fluchtwagen, Datenmodul, Lizenzlisten, Lina Park darauf. Milo brachte Wasser und einen Stuhl und tat so, als wäre das keine Vernehmung.
+Die Klinik war nach dem Schuss kein Schlachtfeld mehr, aber auch kein sicherer Ort. Dario Venn lebte mit gebrochenem Bein oder Handgelenk, je nach Weg, und flüsterte Miras Namen. Noor Nasser saß blass im OP-Gang, Prisha versorgte Hände und Wunden, Dakini rauchte an einer Schulter und bestand darauf, nur die Schulter zu brauchen, keinen Dank. Kian meldete Fluchtwagen, Datenmodul, Lizenzlisten, Lina Park darauf. Milo brachte Wasser und einen Stuhl und tat so, als wäre das keine Vernehmung.
 
-Sela blutete aus Wange und Seite und merkte sich alle Namen: Yusuf Demir und seine Frau, Ines Duarte und das Kind, Henrik Vahl, der gebetet hatte, Noor, Dario, Mira, Samuel Okafor auf einer Liste, den sie noch nicht kannte und schon schützen musste. ALEPH verlangte Bericht, Zeugen, Prioritäten. Sela verlangte zuerst Menschen.
+Sela blutete aus Wange und Seite und merkte sich alle Namen: Tarik Demir und seine Frau, Ines Duarte und das Kind, Henrik Vahl, der gebetet hatte, Noor, Dario, Mira, Samuel Adebayo auf einer Liste, den sie noch nicht kannte und schon schützen musste. ALEPH verlangte Bericht, Zeugen, Prioritäten. Sela verlangte zuerst Menschen.
 
 „Zehn Minuten, bevor Garde, Kirche und Braga ihre Wahrheiten schreiben“, sagte Milo. „Wem gehören sie, Sela?“
 
@@ -84,7 +84,7 @@ Sie musste wählen, wie eine Posthumane kämpfte, wenn der Kampf vorbei war und 
 
 ## 8
 
-Sela ließ Milo das Aufnahmegerät sichtbar auf den Tisch legen, keine versteckten Mikrofone, kein Druck, Prisha an Noors Händen, Dakini an der Tür. „Ich stemple Listen“, sagte Noor. „Ich sehe Namen, Daten, Vermerke. Lina Park: Anhörung möglich, Kirche interessiert, Mara Voss als Bürgin. Samuel Okafor: Junge ohne Familie, gestrichen. Elena Quintana, Großmutter, keine Lobby. Mira Ilves, Schwester eines Fahrers, arm. Jemand markiert Zahlungskräftige und streicht die anderen.“
+Sela ließ Milo das Aufnahmegerät sichtbar auf den Tisch legen, keine versteckten Mikrofone, kein Druck, Prisha an Noors Händen, Dakini an der Tür. „Ich stemple Listen“, sagte Noor. „Ich sehe Namen, Daten, Vermerke. Lina Park: Anhörung möglich, Kirche interessiert, Mara Voss als Bürgin. Samuel Adebayo: Junge ohne Familie, gestrichen. Elena Quintana, Großmutter, keine Lobby. Liis Tamm, Schwester eines Fahrers, arm. Jemand markiert Zahlungskräftige und streicht die anderen.“
 
 *[Würfel: W20 ≤ WIP (Sela, WIP 14), +3, weil die Aufnahme sichtbar und ohne Druck geschieht, +3 für Milos langsame Übersetzung zwischen ALEPH und Mensch, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Noor nennt Braga, Ibarra-Druck und Elio Fontanas Kopien. Misserfolg: Sie stockt, Alarm +1, aber sie bleibt lebend und ehrlich, und Elio wird genannt. Der Weg bleibt derselbe.]*
 
@@ -96,11 +96,11 @@ Sela ließ Milo das Aufnahmegerät sichtbar auf den Tisch legen, keine versteckt
 
 ## 13
 
-Milo Ferreira, Deva-Verbindungsoffizier, brachte Noor Haddad Wasser und einen Stuhl und tat so, als wäre das keine Vernehmung. „Ich bin Milo“, sagte er. „Ich übersetze zwischen ALEPH und Menschen, was oft heißt, dass ich beiden sage, sie sollen langsamer sprechen.“
+Milo Ferreira, Deva-Verbindungsoffizier, brachte Noor Nasser Wasser und einen Stuhl und tat so, als wäre das keine Vernehmung. „Ich bin Milo“, sagte er. „Ich übersetze zwischen ALEPH und Menschen, was oft heißt, dass ich beiden sage, sie sollen langsamer sprechen.“
 
 Noor lachte kurz, dann weinte sie. „Die Listen“, sagte sie. „Im Lizenzarchiv der Kirche. Wer einen Cube zurückholen darf, wer warten muss, wer nie drankommt. Jemand kopiert sie, bevor die Gremien tagen, und verkauft Plätze an Familien, die alles zahlen würden. Lina Park steht darauf, weil Mara Voss sie gerettet hat und die Kirche ihr ein Angebot machen wird.“
 
-**Deva, Naga, Sophotect** musste man sich so merken: Milo Ferreira war Deva, menschlicher Verbindungsoffizier zwischen ALEPH und Menschen, der Kaffee kochte und Lügen roch. Kian Osei war Naga, Aufklärer in Tarnung, ein Gerücht mit Augen. Prisha Nair war Sophotect, Ärztin und Ingenieurin, die Körper und Maschinen reparierte und beide Seiten rettete, wenn es darauf ankam.
+**Deva, Naga, Sophotect** musste man sich so merken: Milo Ferreira war Deva, menschlicher Verbindungsoffizier zwischen ALEPH und Menschen, der Kaffee kochte und Lügen roch. Kian Boateng war Naga, Aufklärer in Tarnung, ein Gerücht mit Augen. Prisha Nair war Sophotect, Ärztin und Ingenieurin, die Körper und Maschinen reparierte und beide Seiten rettete, wenn es darauf ankam.
 
 **Cube-Lizenz** hieß die Erlaubnis, einen gespeicherten Menschen in einen neuen Körper zurückzuholen: selten, teuer, geprüft von Kirche, Staat und Versicherungen, weil ein Körper Silk, Geld und einen Platz in der Welt brauchte. Ohne Lizenz blieb ein Cube ein Name in einer Schatulle. Mit gestohlener Lizenz wurde Rückkehr zu Ware, und Ware hatte immer einen Preis und nie ein Gewissen.
 
@@ -113,10 +113,10 @@ Noor lachte kurz, dann weinte sie. „Die Listen“, sagte sie. „Im Lizenzarch
 „Wir machen Mara ein faires Angebot“, sagte sie. „Schutz für Lina, Anhörung, keine Dienstpflicht. Und wir schützen Noor, bis sie aussagen kann.“
 
 **[1]** Mara Voss das Angebot sofort schicken, ehrlich und ohne Druck. [Beziehung: Mara; Ruf: fair] → 14
-**[2]** Noor Haddad zuerst in Sicherheit bringen, Aussage aufnehmen. [Beziehung: Noor +1; Information: Listen] → 15
-**[3]** Kian Osei auf Rui Bragas Spur setzen. [Information: Braga; Alarm: steigt] → 16
+**[2]** Noor Nasser zuerst in Sicherheit bringen, Aussage aufnehmen. [Beziehung: Noor +1; Information: Listen] → 15
+**[3]** Kian Boateng auf Álvaro Seixas’ Spur setzen. [Information: Braga; Alarm: steigt] → 16
 **[4]** Prisha Nair und Dakini versorgen, Team erst heilen. [Beziehung: Team +1; Zeit: knapp] → 17
-**[5]** Die Namen der Liste laut lesen, Samuel Okafor zuerst. [Namen: Liste; Ruf: fair] → 18
+**[5]** Die Namen der Liste laut lesen, Samuel Adebayo zuerst. [Namen: Liste; Ruf: fair] → 18
 
 ## 14
 
@@ -136,7 +136,7 @@ Dakini, eine Schulter verbunden, sagte: „Ich habe das gespeichert. Für den Fa
 
 ## 19
 
-Die Nacht nach der Klinik roch nach Kaffee, Desinfektion und Papier, das Elio Fontana in seiner Jacke versteckt hatte, ohne es zu wissen, dass Sela schon auf dem Weg war. Noor Haddad schlief unter Schutz, Prisha versorgte Dakini und Sela, Kian folgte Braga durch Garagen und Schulden, Milo übersetzte zwischen ALEPH und Menschen, was oft hieß, beiden langsamer sprechen zu lassen. Mara Voss hatte das Angebot erhalten oder würde es erhalten, ehrlich, ohne Druck, Schutz für Lina, Anhörung, keine Dienstpflicht, nur Erinnerung und Gespräch mit June.
+Die Nacht nach der Klinik roch nach Kaffee, Desinfektion und Papier, das Elio Fontana in seiner Jacke versteckt hatte, ohne es zu wissen, dass Sela schon auf dem Weg war. Noor Nasser schlief unter Schutz, Prisha versorgte Dakini und Sela, Kian folgte Braga durch Garagen und Schulden, Milo übersetzte zwischen ALEPH und Menschen, was oft hieß, beiden langsamer sprechen zu lassen. Mara Voss hatte das Angebot erhalten oder würde es erhalten, ehrlich, ohne Druck, Schutz für Lina, Anhörung, keine Dienstpflicht, nur Erinnerung und Gespräch mit June.
 
 Sela stand am Fenster der Klinik und sah Vatikanstadt-Neu, Pilger, Brunnenengel, Garde-Statuen, schön und verwundet. Die Kirche würde Mara einen Eid bieten, fünf Jahre Dienst für eine Anhörung. ALEPH bot eine Tür. Beides konnte Käfig sein, wenn man Schlüssel behielt.
 
@@ -146,15 +146,15 @@ Sela musste wählen, wie eine SSS-Anführerin Zeugen, Team und eine Frau schütz
 
 **[1]** Noor und Elio in ein sicheres Haus bringen, bevor Braga sie findet. [Beziehung: Zeugen +1; Information: Kopien] → 20
 **[2]** Mara Voss eine zweite Nachricht schicken, ohne Bedingungen zu verstecken. [Beziehung: Mara; Ruf: fair] → 21
-**[3]** Kian auf Bragas Käufer und Caspar Vanes Spur setzen. [Information: Käufer; Alarm: steigt] → 22
+**[3]** Kian auf Bragas Käufer und Caspar Roux’ Spur setzen. [Information: Käufer; Alarm: steigt] → 22
 **[4]** Prisha und Dakini heilen lassen und das Team essen lassen. [Beziehung: Team +1; Zeit: knapp] → 23
 **[5]** Milo zur Kirche schicken und Zeugen-Schutz offiziell fordern. [Ruf: Deeskalation; Beziehung: Milo] → 24
 
 ## 20
 
-Sela brachte Noor Haddad in ein sicheres Haus über einer Bäckerei, die morgens nach Brot und abends nach Geheimnissen roch, und schickte Kian zu Elio Fontana, der Papierkopien in der Jacke trug und Angst hatte, trotzdem Kopien zu machen. Prisha versorgte Hände und Wunden, Dakini hielt die Tür, Milo nahm Aussagen sichtbar auf, keine versteckten Mikrofone, kein Druck.
+Sela brachte Noor Nasser in ein sicheres Haus über einer Bäckerei, die morgens nach Brot und abends nach Geheimnissen roch, und schickte Kian zu Elio Fontana, der Papierkopien in der Jacke trug und Angst hatte, trotzdem Kopien zu machen. Prisha versorgte Hände und Wunden, Dakini hielt die Tür, Milo nahm Aussagen sichtbar auf, keine versteckten Mikrofone, kein Druck.
 
-„Samuel Okafor“, sagte Noor im Halbschlaf. „Junge ohne Familie, gestrichen. Elena Quintana. Mira Ilves. Lina Park. Alle lesen, Sela. Nicht nur die mit Bürgin.“
+„Samuel Adebayo“, sagte Noor im Halbschlaf. „Junge ohne Familie, gestrichen. Elena Quintana. Liis Tamm. Lina Park. Alle lesen, Sela. Nicht nur die mit Bürgin.“
 
 „Ich lese sie“, versprach Sela. „An den Anfang des Berichts, nicht ans Ende. ALEPH wird es lernen oder ich werde es ihm beibringen, Name für Name.“
 
@@ -168,15 +168,15 @@ Dakini sagte leise: „Ich speichere alle. Auch die, die Systeme vergessen.“
 
 ## 25
 
-Das Lizenzarchiv lag unter Vatikanstadt-Neu wie ein zweites, stilleres Herz: Regale mit Cubes, Papierakten, Namen in Reihen. Sela kam durch einen Wartungsgang, Kian unsichtbar voraus, Dakini leise trotz Metall, Milo mit einem Ausweis, der fast echt war und einer Ehrlichkeit, die echt war. Oben, auf dem Platz, hatte Mara Voss gerade einen Angriff überlebt. Unten bereitete Rui Braga den nächsten vor.
+Das Lizenzarchiv lag unter Vatikanstadt-Neu wie ein zweites, stilleres Herz: Regale mit Cubes, Papierakten, Namen in Reihen. Sela kam durch einen Wartungsgang, Kian unsichtbar voraus, Dakini leise trotz Metall, Milo mit einem Ausweis, der fast echt war und einer Ehrlichkeit, die echt war. Oben, auf dem Platz, hatte Mara Voss gerade einen Angriff überlebt. Unten bereitete Álvaro Seixas den nächsten vor.
 
 Elio Fontana versteckte sich zwischen Regalen, Papierkopien in der Jacke, die Hände zitternd. „Noor lebt?“, fragte er, bevor Sela etwas sagen konnte.
 
 „Noor lebt. Sie hat geredet. Jetzt du.“
 
-Elio gab ihr die Kopien. Namen, Preise, Vermerke. Lina Park. Elena Quintana. Mira Ilves. Ein Junge namens Samuel Okafor, ohne Familie, gestrichen. Sela las jeden Namen laut, leise, wie ein Gebet, das ALEPH nicht verstand und Menschen brauchten.
+Elio gab ihr die Kopien. Namen, Preise, Vermerke. Lina Park. Elena Quintana. Liis Tamm. Ein Junge namens Samuel Adebayo, ohne Familie, gestrichen. Sela las jeden Namen laut, leise, wie ein Gebet, das ALEPH nicht verstand und Menschen brauchten.
 
-Dann ging der Alarm los, leise und falsch. Rauch. Schüsse oben im Archiv. Marta Ilves und Jonah Krell deckten Braga am Terminal, und eine Gestalt in schwerer Garde-Rüstung kam durch den Rauch: Mara Voss, Hellebarde in der Hand, Lieutenant der Swiss Guard, frisch vereidigt und schon blutend.
+Dann ging der Alarm los, leise und falsch. Rauch. Schüsse oben im Archiv. Ronja Kask und Jonah Krell deckten Braga am Terminal, und eine Gestalt in schwerer Garde-Rüstung kam durch den Rauch: Mara Voss, Hellebarde in der Hand, Lieutenant der Swiss Guard, frisch vereidigt und schon blutend.
 
 „Sie hat die Kirche gewählt“, sagte Milo.
 
@@ -185,12 +185,12 @@ Dann ging der Alarm los, leise und falsch. Rauch. Schüsse oben im Archiv. Marta
 **[1]** Elio Fontana herausholen, während Mara Braga stellt. [Beziehung: Elio; Information: Kopien] → 26
 **[2]** Dakini die Söldner ablenken lassen, Kian ans Terminal. [Alarm: Kampf; Information: Listen] → 27
 **[3]** Mara Voss direkt ansprechen, mitten im Rauch. [Beziehung: Mara; Ruf: fair] → 28
-**[4]** Milo zu Vera Lindqvist schicken, bevor Garde und SSS aufeinander schießen. [Ruf: Deeskalation; Beziehung: Milo] → 29
+**[4]** Milo zu Hedda Lindqvist schicken, bevor Garde und SSS aufeinander schießen. [Ruf: Deeskalation; Beziehung: Milo] → 29
 **[5]** Prisha die Verwundeten im Archiv versorgen und Samuel sichern lassen. [Menschen zuerst; Beziehung: Prisha] → 30
 
 ## 26
 
-Sela zog Elio Fontana durch den Wartungsgang, während oben Mara Voss gegen Marta Ilves und Jonah Krell kämpfte und Cubes in den Regalen klirrten wie Gläser. Elio hielt die Papierkopien fest und weinte nicht, was schlimmer war als Weinen. „Ich habe gestrichen, Sela. Nicht ich, aber meine Hand hat gestempelt. Samuel Okafor. Kein Geld, keine Familie, gestrichen. Ich habe es gesehen und nichts gesagt, bis Noor fast starb.“
+Sela zog Elio Fontana durch den Wartungsgang, während oben Mara Voss gegen Ronja Kask und Jonah Krell kämpfte und Cubes in den Regalen klirrten wie Gläser. Elio hielt die Papierkopien fest und weinte nicht, was schlimmer war als Weinen. „Ich habe gestrichen, Sela. Nicht ich, aber meine Hand hat gestempelt. Samuel Adebayo. Kein Geld, keine Familie, gestrichen. Ich habe es gesehen und nichts gesagt, bis Noor fast starb.“
 
 „Dann sag es jetzt“, sagte Sela. „Laut. Mit Namen. Vor Zeugen. Das ist der Unterschied zwischen Schuld und Anfang.“
 
@@ -206,7 +206,7 @@ Sela sah auf die Namen in Elios Papier. Schön war das nicht. Aber es war ein An
 
 ## 31
 
-Im Archiv war der Kampf ein Raum voller Namen, die nicht Ware werden durften. Braga am Terminal, Marta Ilves und Jonah Krell als Söldner, Mara Voss in schwerer Garde-Rüstung, Hellebarde in der Hand, frisch vereidigt und schon blutend, June mit Linas Schatulle in der Kapelle, Denis mit Papierbuch, Elio Fontana mit Kopien, Noor Haddad in Sicherheit, Samuel Okafor gestrichen auf Papier, das Elio nicht losließ.
+Im Archiv war der Kampf ein Raum voller Namen, die nicht Ware werden durften. Braga am Terminal, Ronja Kask und Jonah Krell als Söldner, Mara Voss in schwerer Garde-Rüstung, Hellebarde in der Hand, frisch vereidigt und schon blutend, June mit Linas Schatulle in der Kapelle, Denis mit Papierbuch, Elio Fontana mit Kopien, Noor Nasser in Sicherheit, Samuel Adebayo gestrichen auf Papier, das Elio nicht losließ.
 
 Sela kam durch Wartungsgang, Kian unsichtbar voraus, Dakini leise trotz Metall, Milo mit Ehrlichkeit, Prisha mit Tasche voller Leben. Rauch, Schüsse, Cubes in Regalen wie stille Zeugen. ALEPH verlangte Bericht, Zeugen, Prioritäten. Sela verlangte zuerst Menschen.
 
@@ -224,7 +224,7 @@ Mara rief durch Rauch, Braga lächelte nervös, Vera maß SSS und Garde wie zwei
 
 ## 32
 
-Dakini trat in den Gang, Schulter verbunden, Stimme ruhig und spöttisch: „Marta Ilves, Jonah Krell. Bitte Waffen nieder. Ich bin Kampf-Remote mit eigener Stimme und wenig Geduld für Leute, die auf Namen schießen.“ Marta schoss, Dakini wich aus, schneller als Metall sollte, Kian war schon am Terminal, unsichtbar, bis Hände auf Tasten lagen.
+Dakini trat in den Gang, Schulter verbunden, Stimme ruhig und spöttisch: „Ronja Kask, Jonah Krell. Bitte Waffen nieder. Ich bin Kampf-Remote mit eigener Stimme und wenig Geduld für Leute, die auf Namen schießen.“ Marta schoss, Dakini wich aus, schneller als Metall sollte, Kian war schon am Terminal, unsichtbar, bis Hände auf Tasten lagen.
 
 *[Würfel: W20 ≤ WIP (Sela, WIP 14), +3 für Kians Tarnung, +3, wenn Dakini die Söldner beim Namen anspricht, höchstens +6, −3 je Alarmstufe über 1. Erfolg: Listen kopiert, Verkauf gestoppt, Braga sauer und lebend. Misserfolg: Ein Teil ist schon draußen, Alarm +1, aber Samuel, Lina und Zeugen bleiben gesichert. Der Weg bleibt derselbe.]*
 
@@ -236,13 +236,13 @@ Braga hob die Hände vor Mara. Zwei Teams, ein Ziel, kein unnötiger Tod. ALEPH 
 
 ## 37
 
-Nach dem Kampf roch das Archiv nach Rauch, Papier und dem Anfang von etwas, das größer war als ein Einbruch. Rui Braga lebte und verhandelte. Marta Ilves und Jonah Krell lebten und schwiegen. Elio Fontana und Noor Haddad lebten und redeten. Mara Voss stand in schwerer Rüstung neben June Park, die Linas Schatulle hielt, und Denis Adeyemi schrieb Namen in sein Papierbuch, als könnte Handschrift die Welt ehrlich halten.
+Nach dem Kampf roch das Archiv nach Rauch, Papier und dem Anfang von etwas, das größer war als ein Einbruch. Álvaro Seixas lebte und verhandelte. Ronja Kask und Jonah Krell lebten und schwiegen. Elio Fontana und Noor Nasser lebten und redeten. Mara Voss stand in schwerer Rüstung neben June Park, die Linas Schatulle hielt, und Denis Adeyemi schrieb Namen in sein Papierbuch, als könnte Handschrift die Welt ehrlich halten.
 
-Sela las die Liste der Geretteten und der Gefährdeten: Lina Park, Elena Quintana, Mira Ilves, Samuel Okafor. Kein Name sollte Ware sein. ALEPH meldete sich in ihrem Kopf, glatt und fern: *Bericht erforderlich. Zeugen sichern. Lizenzhandel priorisieren.*
+Sela las die Liste der Geretteten und der Gefährdeten: Lina Park, Elena Quintana, Liis Tamm, Samuel Adebayo. Kein Name sollte Ware sein. ALEPH meldete sich in ihrem Kopf, glatt und fern: *Bericht erforderlich. Zeugen sichern. Lizenzhandel priorisieren.*
 
 „Bericht folgt“, sagte Sela laut, damit Milo es hörte und ALEPH es lernte. „Mit Namen.“
 
-Vera Lindqvist trat zu ihr. „Die Garde schützt die Zeugen. Die SSS auch. Das ist keine Allianz, Armitage. Das ist eine Überschneidung.“
+Hedda Lindqvist trat zu ihr. „Die Garde schützt die Zeugen. Die SSS auch. Das ist keine Allianz, Armitage. Das ist eine Überschneidung.“
 
 „Überschneidungen retten Leben, Hauptmannin. Allianzen retten oft nur Akten.“
 
@@ -262,13 +262,13 @@ Sela nickte. Das war der Unterschied zwischen ihnen und der Grund, warum sie ein
 
 ## 38
 
-Noor Haddad und Elio Fontana sprachen bis in die Nacht, Prisha versorgte ihre Hände, Milo nahm alles sichtbar auf, Dakini stand an der Tür und lernte, wie Menschen klangen, wenn sie zum ersten Mal die Wahrheit sagten, ohne dafür zu sterben. Namen fielen wie Steine in stilles Wasser: Lina Park, Samuel Okafor, Elena Quintana, Mira Ilves, Kinder, Soldaten, Großmütter, ein Junge ohne Familie, eine Frau ohne Lobby.
+Noor Nasser und Elio Fontana sprachen bis in die Nacht, Prisha versorgte ihre Hände, Milo nahm alles sichtbar auf, Dakini stand an der Tür und lernte, wie Menschen klangen, wenn sie zum ersten Mal die Wahrheit sagten, ohne dafür zu sterben. Namen fielen wie Steine in stilles Wasser: Lina Park, Samuel Adebayo, Elena Quintana, Liis Tamm, Kinder, Soldaten, Großmütter, ein Junge ohne Familie, eine Frau ohne Lobby.
 
 „Jemand markiert Zahlungskräftige“, sagte Noor. „Jemand streicht die anderen. Braga ist nur die Hand. Der Kopf sitzt höher, vielleicht in der Kirche, vielleicht bei Ibarra, vielleicht bei jemandem, der Lizenzen wie Aktien kauft und Rückkehr wie Ware verkauft.“
 
 Elio legte seine Papierkopien auf den Tisch. „Ich habe Samuel gestrichen gesehen. Ich will, dass sein Name wieder auf die Liste kommt. Nicht als Fall. Als Junge, der zurückkommen darf, wenn er will.“
 
-Sela schrieb Samuel Okafor in ihren Bericht, an den Anfang, nicht ans Ende. ALEPH würde es lesen müssen. „Er kommt darauf“, sagte sie. „Und wir finden heraus, wer ihn gestrichen hat.“
+Sela schrieb Samuel Adebayo in ihren Bericht, an den Anfang, nicht ans Ende. ALEPH würde es lesen müssen. „Er kommt darauf“, sagte sie. „Und wir finden heraus, wer ihn gestrichen hat.“
 
 Dakini sagte leise: „Ich habe alle Namen gespeichert. Auch die, die ALEPH vielleicht vergisst.“
 
@@ -278,7 +278,7 @@ Dakini sagte leise: „Ich habe alle Namen gespeichert. Auch die, die ALEPH viel
 
 Nach dem Archivkampf roch Vatikanstadt-Neu nach Rauch, Papier und Anfang von etwas Größerem als Einbruch. Braga lebte und verhandelte in einer Zelle, Marta und Jonah lebten und schwiegen oder redeten, Noor und Elio lebten und sprachen bis in die Nacht, Mara stand in Rüstung neben June, Denis schrieb Namen, Vera schützte Zeugen, Anselm betete oder verband, ALEPH verlangte Bericht mit Prioritäten.
 
-Sela las Gerettete und Gefährdete: Lina Park, Samuel Okafor, Elena Quintana, Mira Ilves, Noor Haddad, Elio Fontana, June Park, Mara Voss. Kein Name sollte Ware sein. Dakini speicherte alle, auch die, die ALEPH vielleicht vergaß. Kian folgte Käufern, Milo übersetzte, Prisha heilte Körper und Maschinen.
+Sela las Gerettete und Gefährdete: Lina Park, Samuel Adebayo, Elena Quintana, Liis Tamm, Noor Nasser, Elio Fontana, June Park, Mara Voss. Kein Name sollte Ware sein. Dakini speicherte alle, auch die, die ALEPH vielleicht vergaß. Kian folgte Käufern, Milo übersetzte, Prisha heilte Körper und Maschinen.
 
 „Akt zwei wird schlimmer“, sagte Dakini.
 
@@ -287,14 +287,14 @@ Sela las Gerettete und Gefährdete: Lina Park, Samuel Okafor, Elena Quintana, Mi
 Aber zuerst lag eine Nacht vor ihnen, in der Zeugen geschützt, Käufer gejagt, Mara und June allein gelassen oder ein Bericht geschrieben werden musste, der ALEPH zwang, Menschen zu lesen.
 
 **[1]** Noor und Elio vollständige Aussage aufnehmen, Samuel zuerst. [Information: Zeugen; Beziehung: Noor/Elio] → 44
-**[2]** Kian auf Käufer, Caspar Vane und San-Pietro-Spur setzen. [Information: Käufer; Alarm: steigt] → 45
+**[2]** Kian auf Käufer, Caspar Roux und San-Pietro-Spur setzen. [Information: Käufer; Alarm: steigt] → 45
 **[3]** Mara und June allein sprechen lassen und nur Wache halten. [Beziehung: Mara/June; Schuld: offen] → 46
 **[4]** ALEPH den Bericht mit Namen an den Anfang schreiben. [Ruf: ALEPH −; Information: Bericht] → 47
 **[5]** Dario Venn als Zeugen schützen und Mira Nachricht geben lassen. [Beziehung: Dario; Schuld: Namen] → 48
 
 ## 44
 
-Noor und Elio sprachen bis in die Nacht, Prisha versorgte Hände, Milo nahm sichtbar auf, Dakini stand an der Tür und lernte, wie Menschen klangen, wenn sie Wahrheit sagten, ohne dafür zu sterben. Namen fielen wie Steine in stilles Wasser: Samuel Okafor, Junge ohne Familie, gestrichen. Elena Quintana, Großmutter, keine Lobby. Mira Ilves, arm. Lina Park, Anhörung möglich, Mara Bürgin, June Angehörige. Kinder, Soldaten, Großmütter, Wartende.
+Noor und Elio sprachen bis in die Nacht, Prisha versorgte Hände, Milo nahm sichtbar auf, Dakini stand an der Tür und lernte, wie Menschen klangen, wenn sie Wahrheit sagten, ohne dafür zu sterben. Namen fielen wie Steine in stilles Wasser: Samuel Adebayo, Junge ohne Familie, gestrichen. Elena Quintana, Großmutter, keine Lobby. Liis Tamm, arm. Lina Park, Anhörung möglich, Mara Bürgin, June Angehörige. Kinder, Soldaten, Großmütter, Wartende.
 
 „Jemand markiert Zahlungskräftige“, sagte Noor. „Jemand streicht andere. Braga ist Hand, Kopf sitzt höher, Kirche, Ibarra, jemand, der Lizenzen wie Aktien kauft.“
 
@@ -308,25 +308,25 @@ Dakini leise: „Alle Namen gespeichert. Auch die, die ALEPH vergisst.“
 
 ## 49
 
-Am Ende von Akt eins standen zwei Teams auf demselben Platz und gehörten doch nicht zusammen, aber sie hatten dieselben Namen gelesen. Braga saß in Zelle und verhandelte, Noor und Elio schliefen unter Garde- und SSS-Schutz, Samuel Okafor stand wieder auf einer Liste, weil Elio seinen Namen laut gesagt hatte, Dario Venn lebte und würde aussagen, Mara Voss war Swiss Guard Lieutenant, June hielt Linas Schatulle, Denis schrieb Papier gegen Löschung.
+Am Ende von Akt eins standen zwei Teams auf demselben Platz und gehörten doch nicht zusammen, aber sie hatten dieselben Namen gelesen. Braga saß in Zelle und verhandelte, Noor und Elio schliefen unter Garde- und SSS-Schutz, Samuel Adebayo stand wieder auf einer Liste, weil Elio seinen Namen laut gesagt hatte, Dario Venn lebte und würde aussagen, Mara Voss war Swiss Guard Lieutenant, June hielt Linas Schatulle, Denis schrieb Papier gegen Löschung.
 
-ALEPH verlangte Bericht, Kirche Ausbildung, Ibarra und Braga übten Druck aus, auch aus Zelle heraus. Über Neoterra wartete San Pietro, Anhörungen, Namen, Preis. Kian meldete neue Zeugen, die verschwinden konnten: Elian Varga, Lizenzprüfer, Petra Halloran, Ana Ruiz. Milo kochte Kaffee und roch Lügen, Prisha heilte, Dakini speicherte, Sela blieb wach.
+ALEPH verlangte Bericht, Kirche Ausbildung, Ibarra und Braga übten Druck aus, auch aus Zelle heraus. Über Neoterra wartete San Pietro, Anhörungen, Namen, Preis. Kian meldete neue Zeugen, die verschwinden konnten: Cosmin Varga, Lizenzprüfer, Siobhan Halloran, Pilar Ortega. Milo kochte Kaffee und roch Lügen, Prisha heilte, Dakini speicherte, Sela blieb wach.
 
 „Noch eine Entscheidung, bevor Akt zwei ehrlicher und schlimmer wird“, sagte Milo.
 
 Sela sah auf die Liste, Samuel zuerst, Lina daneben, alle Wartenden dahinter. Sie musste wählen, wie sie die Nacht schloss: mit Verhör, Bericht, Angebot, Team oder Namen, die niemand streichen durfte.
 
 **[1]** Braga in der Zelle verhören und Käufer mit Namen fordern. [Information: Braga; Ruf: kalt] → 50
-**[2]** Samuel Okafor offiziell wieder auf die Liste setzen lassen. [Namen: Samuel; Vorschrift] → 51
+**[2]** Samuel Adebayo offiziell wieder auf die Liste setzen lassen. [Namen: Samuel; Vorschrift] → 51
 **[3]** Mara das Angebot noch einmal fair und schriftlich bestätigen. [Beziehung: Mara; Ruf: fair] → 52
 **[4]** ALEPH Bericht mit Namen schicken und Formatstreit gewinnen. [Ruf: ALEPH −; Information: Bericht] → 53
 **[5]** Mit dem Team essen, heilen und Namen statt Akten teilen. [Beziehung: Team +1; Schuld: Namen] → 54
 
 ## 50
 
-Braga saß in der Zelle und verhandelte, Kaufmann ohne Ware, Lächeln dünn, Hände leer. Sela trat ein, Wange genäht, Milo sichtbar aufnehmend, Dakini an der Tür. „Namen“, sagte sie. „Nicht Konsortium, nicht Träger, nicht Stiftung. Wer kauft Rückkehr, wer streicht Samuel Okafor, wer bietet Lina Park an, bevor Anhörung tagt?“
+Braga saß in der Zelle und verhandelte, Kaufmann ohne Ware, Lächeln dünn, Hände leer. Sela trat ein, Wange genäht, Milo sichtbar aufnehmend, Dakini an der Tür. „Namen“, sagte sie. „Nicht Konsortium, nicht Träger, nicht Stiftung. Wer kauft Rückkehr, wer streicht Samuel Adebayo, wer bietet Lina Park an, bevor Anhörung tagt?“
 
-„Caspar Vane verkauft Plätze“, sagte Braga schließlich. „Ich bringe Listen, nehme Geld. Ibarra übt Druck aus, Kirche lässt Türen offen, ein Siegel, staatlich, beschädigt, steht dahinter wie größerer Kaufmann. San Pietro verlädt, was unten nicht verkauft werden darf.“
+„Caspar Roux verkauft Plätze“, sagte Braga schließlich. „Ich bringe Listen, nehme Geld. Ibarra übt Druck aus, Kirche lässt Türen offen, ein Siegel, staatlich, beschädigt, steht dahinter wie größerer Kaufmann. San Pietro verlädt, was unten nicht verkauft werden darf.“
 
 „Und Samuel?“
 
@@ -342,11 +342,11 @@ Dakini speicherte alles. Milo schrieb sichtbar. Braga lächelte nicht mehr. Kauf
 
 Am Ende von Akt 1 standen zwei Teams auf demselben Platz und gehörten doch nicht zusammen: Mara Voss, Swiss Guard Lieutenant, frisch vereidigt, blutend, entschlossen; Sela Armitage, SSS, posthuman, genäht, wach. Zwischen ihnen lagen Zeugen, die lebten, Listen, die verkauft worden waren, und ein Cube namens Lina Park, der zurückkommen sollte, wenn er durfte und wollte.
 
-Rui Braga saß in einer Zelle und verhandelte. Noor Haddad und Elio Fontana schliefen unter Garde- und SSS-Schutz. Samuel Okafor stand wieder auf einer Liste, weil Elio seinen Namen laut gesagt hatte. Dario Venn lebte mit gebrochenem Bein und würde aussagen. Kein Toter ohne Namen. Kein Toter überhaupt. Das war der Sieg, klein und teuer.
+Álvaro Seixas saß in einer Zelle und verhandelte. Noor Nasser und Elio Fontana schliefen unter Garde- und SSS-Schutz. Samuel Adebayo stand wieder auf einer Liste, weil Elio seinen Namen laut gesagt hatte. Dario Venn lebte mit gebrochenem Bein und würde aussagen. Kein Toter ohne Namen. Kein Toter überhaupt. Das war der Sieg, klein und teuer.
 
 ALEPH verlangte einen Bericht. Die Kirche verlangte Ausbildung. Ibarra und Braga übten Druck aus, auch aus der Zelle heraus. Und über Neoterra wartete die Orbitalstation San Pietro, wo Anhörungen vorbereitet und Namen entschieden wurden.
 
-Sela schrieb ihren Bericht mit Namen an den Anfang: Lina Park, Samuel Okafor, Noor Haddad, Elio Fontana, Mara Voss, June Park. Dann erst Zahlen. Milo las und nickte. Prisha versorgte Dakini. Kian verschwand in den Schatten, wo Aufklärer hingehören.
+Sela schrieb ihren Bericht mit Namen an den Anfang: Lina Park, Samuel Adebayo, Noor Nasser, Elio Fontana, Mara Voss, June Park. Dann erst Zahlen. Milo las und nickte. Prisha versorgte Dakini. Kian verschwand in den Schatten, wo Aufklärer hingehören.
 
 „Akt 2 wird schlimmer“, sagte Dakini.
 
@@ -356,9 +356,9 @@ Sela schrieb ihren Bericht mit Namen an den Anfang: Lina Park, Samuel Okafor, No
 
 ## 56
 
-In der Nacht vor Akt zwei schlief Sela nicht, weil Posthumane Schmerz länger behielten und Zeugen nur lebten, solange jemand wach blieb. Noor und Elio schliefen unter Garde- und SSS-Schutz, Samuel Okafor stand wieder auf einer Liste, Lina Park wartete in Junes Schatulle und in Maras Eid, Braga verhandelte in Zelle, Caspar Vane verkaufte Plätze, Ibarra übte Druck aus, San Pietro wartete über Neoterra mit Anhörungen und Namen.
+In der Nacht vor Akt zwei schlief Sela nicht, weil Posthumane Schmerz länger behielten und Zeugen nur lebten, solange jemand wach blieb. Noor und Elio schliefen unter Garde- und SSS-Schutz, Samuel Adebayo stand wieder auf einer Liste, Lina Park wartete in Junes Schatulle und in Maras Eid, Braga verhandelte in Zelle, Caspar Roux verkaufte Plätze, Ibarra übte Druck aus, San Pietro wartete über Neoterra mit Anhörungen und Namen.
 
-Dakini stand an der Tür, Schulter repariert, Stimme selbst gewählt, und sagte: „Ich habe alle Namen gespeichert. Auch Elian Varga, Lizenzprüfer, den Kian morgen in einer Kaffeeschlange sehen wird. Petra Halloran. Ana Ruiz. Zeugen, die verschwinden könnten, bevor sie wissen, dass sie Zeugen sind.“
+Dakini stand an der Tür, Schulter repariert, Stimme selbst gewählt, und sagte: „Ich habe alle Namen gespeichert. Auch Cosmin Varga, Lizenzprüfer, den Kian morgen in einer Kaffeeschlange sehen wird. Siobhan Halloran. Pilar Ortega. Zeugen, die verschwinden könnten, bevor sie wissen, dass sie Zeugen sind.“
 
 Milo brachte Kaffee, Prisha prüfte Selas Wange, Kian verschwand in Schatten. ALEPH verlangte Prioritäten, Sela gab Namen. Kirche verlangte Ausbildung, Mara trug schwer und brach nicht. June wartete und bezeugte. Denis schrieb Papier gegen Löschung.
 
@@ -366,7 +366,7 @@ Milo brachte Kaffee, Prisha prüfte Selas Wange, Kian verschwand in Schatten. AL
 
 „Ehrlicher“, sagte Sela und stand auf, Wange genäht, Bericht mit Namen an den Anfang, Samuel zuerst. „Wir retten Zeugen, bevor Markt sie kauft, ängstigt oder verschwinden lässt. Kein Name sollte Ware sein.“
 
-Draußen läuteten Glocken Normalität. Sela ging hinaus, um Elian Varga zu finden, bevor er wusste, dass er ein Zeuge war.
+Draußen läuteten Glocken Normalität. Sela ging hinaus, um Cosmin Varga zu finden, bevor er wusste, dass er ein Zeuge war.
 
 **[Weiter → 57]**
 
@@ -374,11 +374,11 @@ Draußen läuteten Glocken Normalität. Sela ging hinaus, um Elian Varga zu find
 
 ## 57
 
-Sela Armitage sah den Zeugen, bevor er wusste, dass er einer war. Elian Varga, Lizenzprüfer im Archiv von Vatikanstadt-Neu, stand in einer Warteschlange für Kaffee und hielt seinen Becher mit beiden Händen, als könnte Wärme ihn vor einer Unterschrift schützen. Er hatte Stempel gesehen, die nicht stimmten. Er hatte Namen gesehen, die zu Preisen wurden. Seit dem Archivangriff schlief er schlecht und log gut, wenn Vorgesetzte fragten, ob alles in Ordnung sei.
+Sela Armitage sah den Zeugen, bevor er wusste, dass er einer war. Cosmin Varga, Lizenzprüfer im Archiv von Vatikanstadt-Neu, stand in einer Warteschlange für Kaffee und hielt seinen Becher mit beiden Händen, als könnte Wärme ihn vor einer Unterschrift schützen. Er hatte Stempel gesehen, die nicht stimmten. Er hatte Namen gesehen, die zu Preisen wurden. Seit dem Archivangriff schlief er schlecht und log gut, wenn Vorgesetzte fragten, ob alles in Ordnung sei.
 
 *Erstvorkommen — Special Situations Section: Die SSS ist ALEPHs Hand für Fälle, die zu menschlich für Maschinen und zu gefährlich für Bürokratie sind. Sie rettet, lügt, verhandelt und schießt in dieser Reihenfolge, wenn es gut läuft. Sela führt ihr Team nicht wie eine Göttin, sondern wie eine Posthumane, die weiß, was ein Körper kostet, wenn man ihn mehrmals bewohnt hat.*
 
-Milo Ferreira, Deva-Verbindungsoffizier und Mensch genug für Zweifel, sprach leise über Funk. „Er will reden, aber nicht mit uns. Er will reden, ohne danach zu verschwinden.“ Kian Osei meldete von einem Dach: „Zwei Beobachter. Einer Makler, einer Presse oder schlimmer.“ Prisha Nair prüfte medizinische Daten, die sie nicht haben durfte. „Herz rast. Wenn wir ihn erschrecken, kippt er um, bevor er aussagt.“
+Milo Ferreira, Deva-Verbindungsoffizier und Mensch genug für Zweifel, sprach leise über Funk. „Er will reden, aber nicht mit uns. Er will reden, ohne danach zu verschwinden.“ Kian Boateng meldete von einem Dach: „Zwei Beobachter. Einer Makler, einer Presse oder schlimmer.“ Prisha Nair prüfte medizinische Daten, die sie nicht haben durfte. „Herz rast. Wenn wir ihn erschrecken, kippt er um, bevor er aussagt.“
 
 Sela trat aus dem Schatten der Kolonnade. „Dann erschrecken wir ihn freundlich.“
 
@@ -390,7 +390,7 @@ Sela trat aus dem Schatten der Kolonnade. „Dann erschrecken wir ihn freundlich
 
 ## 58
 
-„Elian Varga“, sagte Sela, und er zuckte zusammen, als hätte sein Name ihn verraten. Kaffee schwappte über seine Finger. Sie reichte ihm ein Tuch, langsam, damit ihre Hände keine Drohung waren. „Ich bin Sela Armitage. Ich habe Mara Voss ein faires Angebot gemacht und es gehalten. Ich mache Ihnen eines: Sie reden, Sie leben, Ihr Name bleibt Ihrer.“ Elian lachte zittrig. „ALEPH sammelt Namen wie die Kirche Cubes.“
+„Cosmin Varga“, sagte Sela, und er zuckte zusammen, als hätte sein Name ihn verraten. Kaffee schwappte über seine Finger. Sie reichte ihm ein Tuch, langsam, damit ihre Hände keine Drohung waren. „Ich bin Sela Armitage. Ich habe Mara Voss ein faires Angebot gemacht und es gehalten. Ich mache Ihnen eines: Sie reden, Sie leben, Ihr Name bleibt Ihrer.“ Elian lachte zittrig. „ALEPH sammelt Namen wie die Kirche Cubes.“
 
 „Nein“, sagte Sela. „ALEPH sammelt Muster. Ich sammle Menschen, die Muster brechen.“ Hinter ihr bewegte sich die Menge, Pilger, Techniker, ein Kind mit Eis. Kian meldete: „Beobachter eins filmt. Beobachter zwei geht.“ Milo fluchte leise auf eine Weise, die kein Deva-Protokoll vorsah. Elian sah Sela an und suchte nach der Maschine in ihrem Gesicht. Er fand Müdigkeit, Geduld und etwas, das fast Mitleid war.
 
@@ -400,7 +400,7 @@ Sela trat aus dem Schatten der Kolonnade. „Dann erschrecken wir ihn freundlich
 
 ## 63
 
-Die Kaffeeschlange war ein Schlachtfeld mit Pilgern, Technikern, Kind mit Eis und zwei Beobachtern, die Elian Varga sahen wie Preis auf Liste. Makler mit teuren Schuhen und billigem Lächeln, zweiter mit Militärhaltung und Kamera, beide bereit, Zeugen verschwinden zu lassen, bevor Anhörung sie hörte. Elian hielt Becher mit beiden Händen, Herz rast, Liste auf Papier irgendwo versteckt, Großvaters Weisheit im Kopf: Papier schreit nicht, wenn man es löscht.
+Die Kaffeeschlange war ein Schlachtfeld mit Pilgern, Technikern, Kind mit Eis und zwei Beobachtern, die Cosmin Varga sahen wie Preis auf Liste. Makler mit teuren Schuhen und billigem Lächeln, zweiter mit Militärhaltung und Kamera, beide bereit, Zeugen verschwinden zu lassen, bevor Anhörung sie hörte. Elian hielt Becher mit beiden Händen, Herz rast, Liste auf Papier irgendwo versteckt, Großvaters Weisheit im Kopf: Papier schreit nicht, wenn man es löscht.
 
 Sela stand im Schatten, Milo mit Deckgeschichte, Kian auf Dach, Prisha mit Werten, Dakini in Kolonnade. SSS rettete, log, verhandelte und schoss in dieser Reihenfolge, wenn es gut lief. Heute musste es gut laufen, weil Elian reden wollte, ohne danach zu verschwinden, und weil Lina Park nicht verkäuflich und darum gefährlich war.
 
@@ -486,7 +486,7 @@ Auf San Pietro empfing sie eine Technikerin, die keine Fragen stellte und Tee br
 
 ## 81
 
-Vor Junes Stimme lag sicheres Haus über Bäckerei in Stille, die nach Brot und Geheimnissen roch. Elian hielt Umschlag, Liste, Angst, Prisha Werte, Kian Fenster, Milo Nachricht von Petra Halloran, Archivarin, zuletzt Dienstgang, Ana Ruiz als Kollegin, die Türen fürchtete, die zu leise schlossen. Sela wusste, Zeugen verschwanden vor Anhörungen, gekauft, geängstigt, inszeniert, mit Stuhl, Wasserglas, gedrehter Kamera und Notiz: Nicht kaufen lassen, Namen sind keine Ware.
+Vor Junes Stimme lag sicheres Haus über Bäckerei in Stille, die nach Brot und Geheimnissen roch. Elian hielt Umschlag, Liste, Angst, Prisha Werte, Kian Fenster, Milo Nachricht von Siobhan Halloran, Archivarin, zuletzt Dienstgang, Pilar Ortega als Kollegin, die Türen fürchtete, die zu leise schlossen. Sela wusste, Zeugen verschwanden vor Anhörungen, gekauft, geängstigt, inszeniert, mit Stuhl, Wasserglas, gedrehter Kamera und Notiz: Nicht kaufen lassen, Namen sind keine Ware.
 
 June würde Lina Park sagen, Denis Papier und Reihenfolge, Elian schließen Augen und entscheiden, ob Aussage Selbstmord oder Anfang war. Mara übte Stillstehen, Garde begrüßte Pilgerführer beim Namen, Makler filmten weniger, wenn Namen laut wurden.
 
@@ -497,7 +497,7 @@ SSS rettete, log, verhandelte, schoss in dieser Reihenfolge, wenn es gut lief. S
 **[1]** Elian Aussage vorbereiten und June als Stimme ankündigen. [Information: Aussage; Beziehung: Elian] → 82
 **[2]** Kian Petra-Spur sichern lassen, bevor June spricht. [Information: Petra; Alarm +1] → 83
 **[3]** Mara indirekt warnen, Zeugen verschwinden, June schützen. [Beziehung: Mara; Ruf: SSS] → 84
-**[4]** Ana Ruiz als nächste Zeugin suchen und Kinder notieren. [Beziehung: Ana; Information: Kollegin] → 85
+**[4]** Pilar Ortega als nächste Zeugin suchen und Kinder notieren. [Beziehung: Ana; Information: Kollegin] → 85
 **[5]** Team essen und heilen lassen, bevor Zeugen sprechen. [Beziehung: Team +1; Zeit: knapp] → 86
 
 ## 82
@@ -510,7 +510,7 @@ Milo bezeugte als Deva, Dakini speicherte Kopie in Speicher, den ALEPH nicht aut
 
 Dann sprach June, und Raum wurde still. Denis fügte Daten, Reihenfolge, Namen hinzu. Elian öffnete Umschlag. „Ich sage aus. Nicht für ALEPH. Für Namen.“
 
-Milos Nachricht kam: Petra Halloran verschwunden.
+Milos Nachricht kam: Siobhan Halloran verschwunden.
 
 **[Weiter → 87]**
 
@@ -522,17 +522,17 @@ Denis fügte hinzu: „Ich habe Daten, Reihenfolge, Namen. Papier. Wenn jemand Z
 
 Elian öffnete den Umschlag. „Ich sage aus“, sagte er. „Nicht für ALEPH. Nicht gegen die Kirche. Für die Namen auf dieser Liste, die keine Preise sind.“ Prisha legte ihm Wasser hin. Kian meldete keine Bewegung auf der Straße, was fast wie Frieden klang. DAK-7 sagte leise: „Papier schreit nicht. Aber Menschen können es für Papier tun.“ Sela speicherte den Satz, ohne ihn ALEPH zu melden. Manche Dinge gehörten dem Team.
 
-Dann kam Milos Nachricht: Ein zweiter Zeuge war verschwunden, eine Archivarin namens Petra Halloran, zuletzt gesehen am Dienstgang des Lizenzarchivs.
+Dann kam Milos Nachricht: Ein zweiter Zeuge war verschwunden, eine Archivarin namens Siobhan Halloran, zuletzt gesehen am Dienstgang des Lizenzarchivs.
 
 **[1]** Petra sofort suchen, bevor die Spur kalt wird. [Mission: Rettung, WIP-Wurf; Alarm +1] → 88
 **[2]** Elians Aussage zuerst sichern und Petra über Kian beobachten lassen. [Information: Aussage; Zeitverlust] → 89
 **[3]** Mara indirekt warnen, dass Zeugen verschwinden. [Beziehung: Mara; Ruf: SSS] → 90
-**[4]** Ana Ruiz suchen und ihre Kinder als Namen schützen. [Beziehung: Ana; Information: Petra] → 91
+**[4]** Pilar Ortega suchen und ihre Kinder als Namen schützen. [Beziehung: Ana; Information: Petra] → 91
 **[5]** Denis und June Zeugenliste geben, Papier gegen Verschwinden. [Information: Zeugen; Beziehung: June/Denis] → 92
 
 ## 88
 
-Petra Halloran hatte ihren Mantel im Archiv gelassen, ihre Tasche bei einer Kollegin und ihren Namen in einer Dienstliste, die jemand nachträglich geglättet hatte. Kian fand die Spur am Dienstgang: ein Besucherband, ein Kratzer an der Tür, ein Geruch nach Reinigungsmittel, der zu frisch war. Sela folgte, Prisha mit Notfallkoffer, DAK-7 als Schatten, der sich Mühe gab, klein zu wirken.
+Siobhan Halloran hatte ihren Mantel im Archiv gelassen, ihre Tasche bei einer Kollegin und ihren Namen in einer Dienstliste, die jemand nachträglich geglättet hatte. Kian fand die Spur am Dienstgang: ein Besucherband, ein Kratzer an der Tür, ein Geruch nach Reinigungsmittel, der zu frisch war. Sela folgte, Prisha mit Notfallkoffer, DAK-7 als Schatten, der sich Mühe gab, klein zu wirken.
 
 *[WIP-Wurf: Kian, Spur lesen. Vorteil +3, wenn Elian in Abschnitt 87 zur Aussage bereit war und seine Liste die Dienstzeiten erklärt. Erfolg: Petra wird lebend in einem Wartungsraum gefunden, Information steigt. Misserfolg: Die Spur führt zu einem leeren Raum, Alarmstufe +1 und Petra bleibt verschwunden, aber ihre Notiz wird gefunden. Der Weg bleibt derselbe.]*
 
@@ -544,7 +544,7 @@ Kian sah zur Decke. „Kamera hier wurde gedreht. Nicht abgeschaltet. Gedreht, d
 
 ## 93
 
-Petras Kollegin hieß Ana Ruiz und hatte Angst vor Türen, die sich zu leise schlossen. Sie traf Sela in einer Werkstatt, wo Motoren zerlegt lagen wie ehrliche Tiere. „Petra ist nicht verschwunden“, sagte Ana. „Sie ist gegangen, bevor man sie kaufen konnte. Sie hat mir gesagt: Wenn Elian redet, rede ich auch. Wenn Elian schweigt, bin ich nur eine Kollegin mit schlechter Erinnerung.“ Sie legte einen Schlüssel auf den Tisch. „Wartungsraum, zweiter Boden. Dort liegt ihre Kopie.“
+Petras Kollegin hieß Pilar Ortega und hatte Angst vor Türen, die sich zu leise schlossen. Sie traf Sela in einer Werkstatt, wo Motoren zerlegt lagen wie ehrliche Tiere. „Petra ist nicht verschwunden“, sagte Ana. „Sie ist gegangen, bevor man sie kaufen konnte. Sie hat mir gesagt: Wenn Elian redet, rede ich auch. Wenn Elian schweigt, bin ich nur eine Kollegin mit schlechter Erinnerung.“ Sie legte einen Schlüssel auf den Tisch. „Wartungsraum, zweiter Boden. Dort liegt ihre Kopie.“
 
 Prisha prüfte Anas Hände, Kian die Fenster, Milo die Geschichte. DAK-7 stand bei der Tür und sagte: „Ich bewache. Sie sprechen. Das ist Arbeitsteilung.“ Ana lachte nervös und erzählte von Maklern, die Angehörige nach Zahlungsfähigkeit sortierten, von Stempeln, die glatt waren, weil niemand sie prüfen durfte, von Lina Park als Name, der nicht passte, weil June wartete statt zahlte und Mara diente statt kaufte.
 
@@ -570,7 +570,7 @@ Draußen wartete Prisha mit dem Wagen, DAK-7 mit einer Decke für Ana, Milo mit 
 
 ## 99
 
-Am Abend lagen Elians Aussage, Petras Kopie und Anas Namen auf einem Tisch über der Bäckerei. Milo ordnete, Prisha versorgte, Kian sah aus dem Fenster, DAK-7 faltete Teig und Beweise mit gleicher Vorsicht. Sela las Lina Parks Zeile noch einmal: nicht verkäuflich, Angehörige June, Dienst Mara Voss, Zeuge Elian Varga, Archivarin Petra Halloran, Kollegin Ana Ruiz. Ein Netz aus Menschen um einen Namen, der nicht Ware sein durfte.
+Am Abend lagen Elians Aussage, Petras Kopie und Anas Namen auf einem Tisch über der Bäckerei. Milo ordnete, Prisha versorgte, Kian sah aus dem Fenster, DAK-7 faltete Teig und Beweise mit gleicher Vorsicht. Sela las Lina Parks Zeile noch einmal: nicht verkäuflich, Angehörige June, Dienst Mara Voss, Zeuge Cosmin Varga, Archivarin Siobhan Halloran, Kollegin Pilar Ortega. Ein Netz aus Menschen um einen Namen, der nicht Ware sein durfte.
 
 „Die Anhörung wird hässlich“, sagte Milo. „Makler, Kirche, Garde, ALEPH. Jeder will Deutung, keiner will Schuld.“ Sela schloss die Mappe. „Dann geben wir ihnen Zeugen statt Deutung. Elian spricht, Ana spricht, Petra entscheidet selbst, June sagt Linas Namen, Denis bringt Papier, Mara steht.“ Prisha lächelte müde. „Und wir?“ „Wir retten, wen wir können, und schreiben auf, wen wir nicht retten konnten. Kein Tod ohne Namen. Kein Zeuge ohne Gesicht.“
 
@@ -646,7 +646,7 @@ Sela stand allein auf dem Dach und sah Vatikanstadt-Neu leuchten, Kuppeln, Tore,
 
 ## 112
 
-Am Morgen der Anhörung stand Sela auf Dach über Bäckerei, Vatikanstadt-Neu leuchtend, Kuppeln, Tore, Archivfenster, und las Namen, bevor Gremium sie zu Vorgängen machen konnte: Samuel Okafor, Lina Park, Elian Varga, Petra Halloran, Ana Ruiz und Kinder, June Park, Denis Adeyemi, Mara Voss, Noor Haddad, Elio Fontana. Zeugen getrennt sicher, Aussagen gesichert, Kopien gespiegelt, Kamerazeiten, Besucherband, offizielles Fahrzeug vertagt, Makler zu teuer geworden, weil Namen laut waren.
+Am Morgen der Anhörung stand Sela auf Dach über Bäckerei, Vatikanstadt-Neu leuchtend, Kuppeln, Tore, Archivfenster, und las Namen, bevor Gremium sie zu Vorgängen machen konnte: Samuel Adebayo, Lina Park, Cosmin Varga, Siobhan Halloran, Pilar Ortega und Kinder, June Park, Denis Adeyemi, Mara Voss, Noor Nasser, Elio Fontana. Zeugen getrennt sicher, Aussagen gesichert, Kopien gespiegelt, Kamerazeiten, Besucherband, offizielles Fahrzeug vertagt, Makler zu teuer geworden, weil Namen laut waren.
 
 Milo brachte Kaffee und roch Lügen, Prisha prüfte Elian und Ana aus Ferne, Kian Schatten, Dakini Brot und Beweise, Stimme selbst gewählt, Zeugin, die nicht abgeschaltet werden wollte. ALEPH verlangte Prioritäten, Sela gab Menschen. Kirche verlangte Anhörung, Mara würde stehen, June Lina sagen, Denis Papier bringen, Anselm Kirche an Worte erinnern, Vera Garde als Mauer.
 
@@ -666,7 +666,7 @@ Sela Armitage las die Anhörungsliste zum dritten Mal, obwohl sie sie nach dem e
 
 Cube Park, Lina. Anhörung in Vatikanstadt-Neu, Lizenzarchiv, heute. Angehörige: June, wartend. Zeugin: Leutnantin Mara Voss, Swiss Guard, früher ORC, die Frau, die geschossen und danach gekündigt hatte, weil ein Gewissen manchmal erst nach dem Dienst anfing zu sprechen. Sela hatte ihr in Porto Azul ein faires Angebot gemacht und eine Warnung mitgegeben. Mara hatte beides abgelehnt, höflich, wie man eine Hand ablehnt, von der man nicht weiß, ob sie hilft oder greift.
 
-Die **Special Situations Section**, kurz SSS, war ALEPHs Antwort auf Situationen, für die es keine Vorschrift gab, nur Folgen. Sela führte das Team, Kian Osei klärte auf, Prisha Nair reparierte Menschen und Maschinen mit derselben ruhigen Hand, DAK-7, genannt Dakini, war ein Kampf-Remote mit eigener Stimme und eigenem Stolz, und Milo Ferreira, Deva-Verbindungsoffizier und der einzige Mensch im Raum, hielt die Verbindung zu einer Welt, die ALEPH misstraute und trotzdem anrief, wenn es brannte.
+Die **Special Situations Section**, kurz SSS, war ALEPHs Antwort auf Situationen, für die es keine Vorschrift gab, nur Folgen. Sela führte das Team, Kian Boateng klärte auf, Prisha Nair reparierte Menschen und Maschinen mit derselben ruhigen Hand, DAK-7, genannt Dakini, war ein Kampf-Remote mit eigener Stimme und eigenem Stolz, und Milo Ferreira, Deva-Verbindungsoffizier und der einzige Mensch im Raum, hielt die Verbindung zu einer Welt, die ALEPH misstraute und trotzdem anrief, wenn es brannte.
 
 **Cube-Anhörung** war kein Prozess und keine Versteigerung. Ein Gremium prüfte, ob ein gespeicherter Mensch als Person mit Namen und Angehörigen fortbestand oder als Datensatz behandelt werden durfte, über den man verfügte wie über eine Akte. Sela kannte den Unterschied aus eigener Rückkehr: Gefragt werden war Anfang, verkauft werden war zweiter Tod.
 
@@ -684,9 +684,9 @@ Die **Special Situations Section**, kurz SSS, war ALEPHs Antwort auf Situationen
 
 ## 114
 
-Kian Osei war ein **Naga**: Aufklärung, Tarnung, die Kunst, in einem Raum zu stehen, den man gerade erst betreten hatte, und so zu wirken, als wäre man schon immer Teil der Einrichtung gewesen. Er meldete sich aus dem Lizenzarchiv, ohne Bild, nur Stimme, leise wie ein Gedanke, den man nicht laut denken durfte.
+Kian Boateng war ein **Naga**: Aufklärung, Tarnung, die Kunst, in einem Raum zu stehen, den man gerade erst betreten hatte, und so zu wirken, als wäre man schon immer Teil der Einrichtung gewesen. Er meldete sich aus dem Lizenzarchiv, ohne Bild, nur Stimme, leise wie ein Gedanke, den man nicht laut denken durfte.
 
-„Anhörung läuft. June ist da, Denis Adeyemi mit seinem Papierbuch, Pater Anselm an der Tür, Hauptmannin Vera Lindqvist hinter Mara wie eine zweite Wirbelsäule. Und Sela — es gibt einen zweiten Zugang zum Raum. Nicht für Publikum. Für einen Boten. Mit Tablet. Höflich.“
+„Anhörung läuft. June ist da, Denis Adeyemi mit seinem Papierbuch, Pater Benedikt an der Tür, Hauptmannin Hedda Lindqvist hinter Mara wie eine zweite Wirbelsäule. Und Sela — es gibt einen zweiten Zugang zum Raum. Nicht für Publikum. Für einen Boten. Mit Tablet. Höflich.“
 
 „Höflich ist die Uniform des Handels“, sagte Sela.
 
@@ -740,7 +740,7 @@ Sela ging selbst ins Archiv, nicht als Posthumane, nicht als SSS, sondern als Be
 
 *Sie hat genickt. Ich habe geschossen, damit sie als Lina Park gespeichert wird.*
 
-Sela schloss die Augen. Posthumane vergaßen nichts, aber sie konnten zuhören wie Menschen, wenn sie sich Mühe gaben. Drinnen weinte June, oder lachte, oder beides. Denis Adeyemi schrieb auf Papier, was andere löschen würden. Pater Anselm sagte Sätze, die eine Kirche sich merken sollte. Hauptmannin Vera stand hinter Mara wie eine zweite Wirbelsäule.
+Sela schloss die Augen. Posthumane vergaßen nichts, aber sie konnten zuhören wie Menschen, wenn sie sich Mühe gaben. Drinnen weinte June, oder lachte, oder beides. Denis Adeyemi schrieb auf Papier, was andere löschen würden. Pater Benedikt sagte Sätze, die eine Kirche sich merken sollte. Hauptmannin Vera stand hinter Mara wie eine zweite Wirbelsäule.
 
 „Sie ist gut“, sagte Kian in ihrem Ohr. „Zu gut für den Handel, den man mit ihr gemacht hat.“
 
@@ -996,7 +996,7 @@ Erst als es vorbei war, trat Sela einen Schritt vor, damit Kameras sie sahen. S�
 
 ## 162
 
-Sela benannte Söldnerfrau als Zeugin, Name fordern, Auftraggeber, Träger, Caspar Vane, Siegel staatlich beschädigt, San Pietro Verladung, Verwaltung rechnen Zeugen finden, Menschen keine Akten. Frau Hände ergeben, Profi Blick wichtigsten Teil verschwiegen, Vera Schnitt, Mara Prellung, Anselm Halterung, June Stirn Schulterpanzer, Denis Buch, Vorsitzende Vermerk Lizenz eingefroren.
+Sela benannte Söldnerfrau als Zeugin, Name fordern, Auftraggeber, Träger, Caspar Roux, Siegel staatlich beschädigt, San Pietro Verladung, Verwaltung rechnen Zeugen finden, Menschen keine Akten. Frau Hände ergeben, Profi Blick wichtigsten Teil verschwiegen, Vera Schnitt, Mara Prellung, Anselm Halterung, June Stirn Schulterpanzer, Denis Buch, Vorsitzende Vermerk Lizenz eingefroren.
 
 „Ines Duarte“, sagte Frau schließlich, oder Name, den Denis aufschrieb, Buchstabe für Buchstabe, damit niemand glattbügelte. „Man sagte administrative Maßnahme, Cube überführen, Angehörige entfernen, keine Zeugen Rang. Nicht Anhörung, Priester, Hauptmannin, Frau Jacke Lina Park nicht Nummer.“
 
@@ -1030,7 +1030,7 @@ Sela sah auf die Anhörungsliste, die sie auswendig kannte, und auf den einen Na
 
 ## 168
 
-Nacht vor San Pietro schrieb Sela Bericht Namen an Anfang, Samuel Okafor, Lina Park, Elian Varga, Petra Halloran, Ana Ruiz und Kinder, June Park, Denis Adeyemi, Mara Voss, Anselm Riva, Vera Lindqvist, dann Verladeliste, Orbitalstation, Namen ohne Angehörige, Fracht umbenannt, Lizenzhandel, Befehl Kirche und SSS, Verweigerung Wort für Wort, Söldnerfrau Zeugin, Vera Schnitt, Mara Prellung, June Adresse, Denis Papier Ziel.
+Nacht vor San Pietro schrieb Sela Bericht Namen an Anfang, Samuel Adebayo, Lina Park, Cosmin Varga, Siobhan Halloran, Pilar Ortega und Kinder, June Park, Denis Adeyemi, Mara Voss, Benedikt Riva, Hedda Lindqvist, dann Verladeliste, Orbitalstation, Namen ohne Angehörige, Fracht umbenannt, Lizenzhandel, Befehl Kirche und SSS, Verweigerung Wort für Wort, Söldnerfrau Zeugin, Vera Schnitt, Mara Prellung, June Adresse, Denis Papier Ziel.
 
 Milo bereitete San Pietro vor, Prisha Medkit und Werte, Kian Schatten Aufklärung, Dakini Liste Namen keine Preise, Stimme selbst gewählt, Zeugin, die nicht abgeschaltet werden wollte, Denis aufpassen weitem höflich, Papier Wahrheit gefährlicher Waffen.
 
@@ -1048,7 +1048,7 @@ SSS würde bezeugen, nicht sichern. Garde Personen Orte. Handel teurer. Namen ke
 
 ## 169
 
-Die **Special Situations Section** — kurz SSS — war ALEPHs Antwort auf Probleme, die zu menschlich für Algorithmen und zu gefährlich für Diplomaten waren. Sela Armitage, Posthumane und Anführerin eines kleinen Teams, das offiziell gar nicht auf der Orbitalstation **San Pietro** sein sollte, sah durch Kian Oseis Aufklärungsdrohne, wie der Angriff begann.
+Die **Special Situations Section** — kurz SSS — war ALEPHs Antwort auf Probleme, die zu menschlich für Algorithmen und zu gefährlich für Diplomaten waren. Sela Armitage, Posthumane und Anführerin eines kleinen Teams, das offiziell gar nicht auf der Orbitalstation **San Pietro** sein sollte, sah durch Kian Boatengs Aufklärungsdrohne, wie der Angriff begann.
 
 > **Erklärblock — San Pietro:** *San Pietro ist eine Orbitalstation über Neoterra, Kirche, Archiv und Hafen in einem. Hier liegt Lina Parks Lizenz, hier wird Denis verwundet, hier entscheidet sich, ob ein Name gelöscht oder verteidigt wird. Überspringbar für Kenner.*
 
@@ -1072,9 +1072,9 @@ Sela sah Maras Signal, Denis' Signal, Linas beschädigten Namen. Vier Namen, ein
 
 ## 170
 
-Kian Osei war ein Naga: ein Aufklärer, dessen Tarnung ihn für Augen und Sensoren zu einem Gerücht machte. Er glitt durch den Wartungsschacht über der Schleuse, während unter ihm Mara und Hauptmannin Vera Lindqvist den ersten Angriff brachen. Er sah, was die Garde nicht sah: die Angreifer trugen Stationsausweise, gefälscht, aber gut. Zu gut für einfache Söldner.
+Kian Boateng war ein Naga: ein Aufklärer, dessen Tarnung ihn für Augen und Sensoren zu einem Gerücht machte. Er glitt durch den Wartungsschacht über der Schleuse, während unter ihm Mara und Hauptmannin Hedda Lindqvist den ersten Angriff brachen. Er sah, was die Garde nicht sah: die Angreifer trugen Stationsausweise, gefälscht, aber gut. Zu gut für einfache Söldner.
 
-„Mateo Rinaldi, Ilse Brandt“, meldete er, als die ersten fielen. „Ehemalige Stationssicherheit. Jemand hat sie reaktiviert und bezahlt. Ich folge dem Geld.“
+„Fabio Rinaldi, Ilse Kortmann“, meldete er, als die ersten fielen. „Ehemalige Stationssicherheit. Jemand hat sie reaktiviert und bezahlt. Ich folge dem Geld.“
 
 Sela ließ ihn arbeiten. In ihrem Kopf liefen Berechnungen, die sie hasste: Wahrscheinlichkeit, dass Linas Lizenz gelöscht wurde. Wahrscheinlichkeit, dass Mara starb. Wahrscheinlichkeit, dass ALEPH eingreifen durfte, ohne einen Krieg mit der Kirche zu beginnen. Zahlen waren ehrlich. Sie waren nur nicht genug.
 
@@ -1112,7 +1112,7 @@ Auf dem Monitor fiel ein Gardist, stand wieder auf, fiel nicht. Sela traf ihre E
 
 „Verstanden“, sagte DAK-7. „Ich werde mich zwischen die Tragen und die Dummheit stellen. Es ist eine große Fläche.“
 
-Sela lief selbst mit, Schulter noch heil, Waffe tief. Eine Trage kam um die Ecke, darauf ein Gardist namens Elias Roth, jung, blass, die Hand fest um den Griff eines Kameraden. Hinter ihnen Rauch, Schüsse, ein Angreifer, der den Korridor kreuzen wollte und DAK-7s Warnschuss verstand wie eine Predigt.
+Sela lief selbst mit, Schulter noch heil, Waffe tief. Eine Trage kam um die Ecke, darauf ein Gardist namens Leander Roth, jung, blass, die Hand fest um den Griff eines Kameraden. Hinter ihnen Rauch, Schüsse, ein Angreifer, der den Korridor kreuzen wollte und DAK-7s Warnschuss verstand wie eine Predigt.
 
 Prisha nahm die Trage an der Tür entgegen. „Gut. Weiter so. Wenn ihr mir die Verwundeten lebend bringt, halte ich sie lebend. Das ist unser Vertrag, Sela, und ich halte meine Verträge.“
 
@@ -1176,7 +1176,7 @@ Milo nickte langsam. „Das wird ALEPH nicht gefallen.“
 
 Das Löschprogramm war gestoppt, aber San Pietro war noch lange nicht sicher. Rauch hing in den Korridoren, Verwundete lagen in der Krankenstation, und in drei Archiven lagen Beweise, die Braga und Ibarra nicht mehr anonym löschen konnten. Trotzdem fühlte sich der Sieg an wie ein Aufschub, den jemand mit Blut bezahlt hatte.
 
-Sela ging die Station ab, Schulter verbunden oder nicht, je nachdem, welchen Weg sie genommen hatte, und sah die Namen: Tomas Brek, der verwundete Gardist. Priya Sen im Archiv, die Linas beschädigte Siegel sicherte. Anselm, der betete und verband, in dieser Reihenfolge oder umgekehrt. Vera, die ihre Gardisten zählte wie eine Mutter ihre Kinder nach einem Sturm.
+Sela ging die Station ab, Schulter verbunden oder nicht, je nachdem, welchen Weg sie genommen hatte, und sah die Namen: Dorian Brek, der verwundete Gardist. Priya Sen im Archiv, die Linas beschädigte Siegel sicherte. Anselm, der betete und verband, in dieser Reihenfolge oder umgekehrt. Vera, die ihre Gardisten zählte wie eine Mutter ihre Kinder nach einem Sturm.
 
 „Die Lizenz wird ausgesetzt“, sagte Milo. „Original intakt, Kopie halb verloren, Staatssiegel beschädigt. Die Stationsleitung will Ruhe, die Kirche will Mara, Braga will einen Sündenbock.“
 
@@ -1188,7 +1188,7 @@ Kian meldete neue Schiffe im Anflug. Der Kampf mit Gewehren war vorbei. Der Kamp
 
 **[1]** Priya Sen im Archiv helfen, Linas Siegel zu sichern [Information; Beziehung: Priya] → 188
 **[2]** Die verwundeten Angreifer verhören lassen, bevor Anwälte sie holen [Information; Schuld] → 189
-**[3]** Vera Lindqvist die Beweise übergeben, bevor die Stationsleitung sie fordert [Beziehung: Garde] → 190
+**[3]** Hedda Lindqvist die Beweise übergeben, bevor die Stationsleitung sie fordert [Beziehung: Garde] → 190
 **[4]** Anselm helfen, die Toten und Verwundeten beim Namen zu protokollieren [Menschen zuerst; Schuld] → 191
 **[5]** Kian die Fluchtwege weiter bewachen lassen, bis die Stationsleitung da ist [Zeit; Alarm +1] → 192
 
@@ -1198,7 +1198,7 @@ Priya Sen saß im Archiv vor Linas beschädigter Akte, als wäre sie eine Ärzti
 
 „Staatssiegel beschädigt, Kirchensiegel intakt, Medizinersiegel halb“, sagte Priya. „Wenn wir die Reihenfolge falsch dokumentieren, sagt Braga, ALEPH habe manipuliert. Wenn wir sie richtig dokumentieren, sagt er es auch, aber langsamer.“
 
-„Dann dokumentieren wir richtig und langsam“, sagte Sela. „Jedes Siegel, jede Sekunde, jeder Name. Denis Adeyemi am Terminal. Mara Voss an der Tür. Kian Osei in den Kameras. Priya Sen an der Akte.“
+„Dann dokumentieren wir richtig und langsam“, sagte Sela. „Jedes Siegel, jede Sekunde, jeder Name. Denis Adeyemi am Terminal. Mara Voss an der Tür. Kian Boateng in den Kameras. Priya Sen an der Akte.“
 
 Priya sah sie an. „Sie schreiben sich selbst in die Beweiskette. Das wird Ihre Zentrale hassen.“
 
@@ -1212,7 +1212,7 @@ Sie arbeiteten, während draußen die Station aufräumte und die Mächtigen ihre
 
 Denis Adeyemi wurde in die Krankenstation gebracht, bleich, verwundet, lebend. Prisha übernahm ihn an der Tür, ohne Mara anzusehen, weil Blicke Zeit kosteten und Zeit Blut war. „Milz, Blutverlust, Operation jetzt. Dr. Halvorsen, ich assistiere. Milo, ruf June an, aber sag ihr die Wahrheit in der richtigen Reihenfolge: Er lebt. Er wird operiert. Lina ist noch da.“
 
-Sela stand im Korridor und sah zu, wie Mara vor der geschlossenen Tür stehen blieb, die Hand noch erhoben, als wolle sie klopfen und dürfe nicht. Vera Lindqvist kam dazu, Helm unter dem Arm, und maß Sela mit einem Blick, der eine Waffe ersetzte.
+Sela stand im Korridor und sah zu, wie Mara vor der geschlossenen Tür stehen blieb, die Hand noch erhoben, als wolle sie klopfen und dürfe nicht. Hedda Lindqvist kam dazu, Helm unter dem Arm, und maß Sela mit einem Blick, der eine Waffe ersetzte.
 
 > **Erklärblock — Faires Angebot:** *Selas Angebot heißt: neutrale Obhut für Lina, June als Zeugin, Denis ohne Bedingung, Mara entscheidet frei. Kein Eid, kein Besitz. Überspringbar für Kenner.*
 
@@ -1304,11 +1304,11 @@ June nickte langsam. „Dann höre ich zu. Aber Lina entscheidet mit, sobald sie
 
 Die Schiffe der Mächtigen landeten, und San Pietro veränderte seine Sprache. Aus Schüssen wurden Protokolle, aus Verwundeten wurden Fälle, aus Lina Park wurde eine Akte mit beschädigtem Siegel. Sela hasste diese Verwandlung mehr als den Kampf, weil sie leiser war und länger dauerte.
 
-Kommandant Elias Brandt brachte Offiziere, ein Anwalt brachte Ruhe, die Kirche brachte Anselm und Vera in eine Zwickmühle aus Eid und Anstand. Braga war nicht da, aber sein Geld war es, in jedem Formular, das zu glatt war, in jeder Unterschrift, die man nicht lesen konnte.
+Kommandant Konrad Wendt brachte Offiziere, ein Anwalt brachte Ruhe, die Kirche brachte Anselm und Vera in eine Zwickmühle aus Eid und Anstand. Braga war nicht da, aber sein Geld war es, in jedem Formular, das zu glatt war, in jeder Unterschrift, die man nicht lesen konnte.
 
 „Sie werden Mara drängen“, sagte Milo. „Waffe abgeben, Bericht unterschreiben, Lizenz übergeben, schweigen. Und sie werden dein Angebot als Einmischung darstellen.“
 
-„Dann stellen wir Zeugen dagegen“, sagte Sela. „June auf dem Bildschirm, Priya im Archiv, Tomas Brek auf seiner Trage, Denis' Seite vierzig, Kians Aufnahmen. Wer Mara allein in einen Raum sperren will, muss erst die Namen hinauswerfen.“
+„Dann stellen wir Zeugen dagegen“, sagte Sela. „June auf dem Bildschirm, Priya im Archiv, Dorian Brek auf seiner Trage, Denis' Seite vierzig, Kians Aufnahmen. Wer Mara allein in einen Raum sperren will, muss erst die Namen hinauswerfen.“
 
 > **Erklärblock — Drei Siegel:** *Staat, Kirche und Medizin siegeln eine Wiederbelebungslizenz. Ist ein Siegel beschädigt, streiten alle drei, wer Lina gehört. Die richtige Antwort bleibt: niemand. Überspringbar für Kenner.*
 
@@ -1318,13 +1318,13 @@ DAK-7 sagte: „Ich empfehle, den Anwalt zu filmen. Er schwitzt bereits in einer
 
 **[1]** June live auf den Stationsbildschirm holen, bevor Brandt spricht [Beziehung: June; Alarm +1] → 206
 **[2]** Priya Sen die Siegel vor allen erklären lassen [Information; Ruf] → 207
-**[3]** Tomas Brek von seiner Trage aus aussagen lassen [Menschen zuerst; Beziehung: Garde] → 208
+**[3]** Dorian Brek von seiner Trage aus aussagen lassen [Menschen zuerst; Beziehung: Garde] → 208
 **[4]** Den Anwalt nach seinem Auftraggeber fragen — vor Kameras [Information; Alarm +1] → 209
 **[5]** Mara eine Minute allein geben, bevor alle auf sie einreden [Beziehung: Mara; Zeit] → 210
 
 ## 206
 
-Sela holte June Park auf den großen Bildschirm im Korridor, bevor Kommandant Brandt seine erste Ansprache halten konnte. June saß in Porto Azul, müde, hellwach, ein Zimmer hinter ihr, das auf Lina wartete.
+Sela holte June Park auf den großen Bildschirm im Korridor, bevor Kommandant Wendt seine erste Ansprache halten konnte. June saß in Porto Azul, müde, hellwach, ein Zimmer hinter ihr, das auf Lina wartete.
 
 „Mein Name ist June Park“, sagte sie, und der Korridor wurde still. „Denis Adeyemi lebt. Lina Park ist nicht gelöscht. Mara Voss hat sie verteidigt. Ich höre alles, was hier über Lina entschieden wird, und Lina entscheidet selbst, sobald sie kann. Wer das anders sieht, sagt es jetzt vor Zeugen.“
 
@@ -1340,7 +1340,7 @@ June nickte auf dem Bildschirm. „Dann fangen wir an. Aber langsam. Und mit Nam
 
 ## 211
 
-Die zweite Welle kam mit Anwälten, Offizieren und Kameras. Kommandant Elias Brandt verlangte Maras Waffe, ihren Bericht und Linas Lizenzakte zur „Sicherung“. Ein Anwalt, der Braga gehörte, ohne es zuzugeben, sprach von Verfahren, Zuständigkeit und Ruhe. Ruhe war das Wort, das mächtige Leute benutzten, wenn sie wollten, dass andere aufhörten zu schreien.
+Die zweite Welle kam mit Anwälten, Offizieren und Kameras. Kommandant Konrad Wendt verlangte Maras Waffe, ihren Bericht und Linas Lizenzakte zur „Sicherung“. Ein Anwalt, der Braga gehörte, ohne es zuzugeben, sprach von Verfahren, Zuständigkeit und Ruhe. Ruhe war das Wort, das mächtige Leute benutzten, wenn sie wollten, dass andere aufhörten zu schreien.
 
 > **Erklärblock — O-12:** *O-12 ist die übernationale Ordnung, vor der Lizenzhandel, Zeugenlisten und Angriffe auf Archive irgendwann landen. Braga fürchtet Publikum mehr als Niederlagen. Überspringbar für Kenner.*
 
@@ -1368,7 +1368,7 @@ Sela trat vor die Kameras, bevor Milo sie aufhalten konnte. Blut war durch ihren
 
 „Mein Name ist Sela Armitage, Special Situations Section“, sagte sie. „ALEPH hat den Angriff auf das Lizenzarchiv aufgezeichnet. Die Angreifer wurden bezahlt, um Lina Parks Wiederbelebungslizenz zu löschen. Denis Adeyemi wurde verwundet, als er sie verteidigte. Mara Voss hat die Station gehalten. Wer diese Lizenz jetzt ohne Zeugen anfasst, setzt fort, was die Angreifer begonnen haben.“
 
-Kommandant Brandt wurde blass. Der Anwalt schwieg, was bei Anwälten ein Geständnis war. Vera Lindqvist sah Sela an, überrascht und widerwillig respektvoll. Anselm nickte, als hätte jemand ein Gebet laut ausgesprochen, das er nur gedacht hatte.
+Kommandant Wendt wurde blass. Der Anwalt schwieg, was bei Anwälten ein Geständnis war. Hedda Lindqvist sah Sela an, überrascht und widerwillig respektvoll. Anselm nickte, als hätte jemand ein Gebet laut ausgesprochen, das er nur gedacht hatte.
 
 Mara legte ihre Waffe auf den Tisch und ihre Hand auf die Lizenzakte. „Übergeben wird vor Zeugen“, sagte sie. „Jeder Name wird protokolliert.“
 
@@ -1384,7 +1384,7 @@ Am Abend, als San Pietro wieder still über Neoterra hing, als sei nichts gesche
 
 Milo las die Zentrale-Nachricht vor: Bericht, Erklärung, warum Mara nicht gebunden worden war, warum June Zeugin war, warum Denis Medizin ohne Bedingung bekam. „Sie wollen dich dafür bezahlen lassen, dass du fair warst.“
 
-„Dann schreib die Rechnung richtig“, sagte Sela. „Lina Park. Denis Adeyemi. June, die wartet. Mara, die entscheidet. Tomas Brek. Priya Sen. Anselm Riva. Vera Lindqvist. Wenn ALEPH Namen nicht versteht, versteht es die Menschen nicht, die es schützen soll.“
+„Dann schreib die Rechnung richtig“, sagte Sela. „Lina Park. Denis Adeyemi. June, die wartet. Mara, die entscheidet. Dorian Brek. Priya Sen. Benedikt Riva. Hedda Lindqvist. Wenn ALEPH Namen nicht versteht, versteht es die Menschen nicht, die es schützen soll.“
 
 Prisha trat dazu, müde und unerschütterlich. „Denis wird transportfähig. June will nach Porto Azul. Mara auch. Klinik, Hafen, Anhörung — alles dort.“
 
@@ -1456,7 +1456,7 @@ Porto Azul lag im Abendlicht wie eine Postkarte, die jemand mit Blut unterschrie
 
 > **Erklärblock — Porto Azul:** *Porto Azul ist Hafen, Klinik und Junes Zimmer, das auf Lina wartet. Hier endet der Lizenzhandel vor Zeugen — oder er gewinnt. Überspringbar für Kenner.*
 
-Kian Osei, der Naga-Aufklärer, war schon unsichtbar am Hafen. Prisha Nair, Sophotect, Ärztin und Ingenieurin, prüfte unten die Kliniksysteme und die Verwundeten, in dieser Reihenfolge nur, weil die Systeme lauter klagten. DAK-7 stand neben Sela, eine Kampf-Remote mit eigener Stimme und eigenem Stolz: „Ich mag diesen Ort. Er riecht nach Salz und Entscheidungen.“ Dann fiel der erste Schuss aufs Generatorhaus, und Braga begann seinen Kauf mit Feuer.
+Kian Boateng, der Naga-Aufklärer, war schon unsichtbar am Hafen. Prisha Nair, Sophotect, Ärztin und Ingenieurin, prüfte unten die Kliniksysteme und die Verwundeten, in dieser Reihenfolge nur, weil die Systeme lauter klagten. DAK-7 stand neben Sela, eine Kampf-Remote mit eigener Stimme und eigenem Stolz: „Ich mag diesen Ort. Er riecht nach Salz und Entscheidungen.“ Dann fiel der erste Schuss aufs Generatorhaus, und Braga begann seinen Kauf mit Feuer.
 
 Sela war Posthumane. Sie wusste, was es hieß, in einem Körper aufzuwachen und zu fragen, wem er gehörte. Genau deshalb war sie hier.
 
@@ -1590,7 +1590,7 @@ June kam ans Fenster und sah die Menschen im Hafen, die Linas Namen jetzt kannte
 
 Die Klauseln waren offen, die Käuferliste gesichert oder fragmentiert, Braga verwundet in seiner Erzählung, aber noch nicht besiegt. Porto Azul stand zwischen Klinik und Hafen, zwischen Anhörung und Markt, zwischen einer Wiege im Keller und einem Serverwagen an der Mole.
 
-Sela ging durch die Klinik und sah die Namen: Frau Duarte, Herr Okafor, Tiago mit verbundener Schulter, Rui, der nur fahren wollte, Denis am Terminal, June bei der Wiege, Mara an der Tür, Anselm mit gefalteten Händen, Prisha mit müden Augen, Milo mit Formularen, Kian als Gerücht, DAK-7 als Stimme vom Dach.
+Sela ging durch die Klinik und sah die Namen: Frau Moniz, Herr Okafor, Tiago mit verbundener Schulter, Rui, der nur fahren wollte, Denis am Terminal, June bei der Wiege, Mara an der Tür, Anselm mit gefalteten Händen, Prisha mit müden Augen, Milo mit Formularen, Kian als Gerücht, DAK-7 als Stimme vom Dach.
 
 „Jetzt kommt die Stunde, in der Institutionen ihre Preise nennen“, sagte Milo. „Kirche, ALEPH, Braga, Stiftung. Alle wollen Lina sichern. Keiner fragt sie.“
 
@@ -1744,7 +1744,7 @@ Jetzt musste Sela entscheiden, was sie in den Bericht, in die Marke und in ihr e
 
 ## 274
 
-Sela schrieb Namen in den Bericht, größer als jeden Vorgang: Lina Park, June Park, Denis Adeyemi, Mara Voss, Tomas Brek, Priya Sen, Anselm Riva, Vera Lindqvist, Tiago, Rui, Duarte, Frau Duarte, Herr Okafor.
+Sela schrieb Namen in den Bericht, größer als jeden Vorgang: Lina Park, June Park, Denis Adeyemi, Mara Voss, Dorian Brek, Priya Sen, Benedikt Riva, Hedda Lindqvist, Tiago, Rui, Duarte, Frau Moniz, Herr Okafor.
 
 „Das ist kein Bericht“, sagte Milo. „Das ist ein Hafenregister.“
 
@@ -1778,6 +1778,6 @@ Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zä
 
 Am letzten Abend in Porto Azul stand Sela auf der Kliniktreppe und nahm die Dienstmarke von der Brust. Sie war blank, wie ALEPH sie ausgab: kein Name, keine Nummer, nur das Zeichen der SSS, das sagte *diese Person dient* und nicht, wer sie war. Kian kam aus den Schatten des Hafens, Prisha aus der Klinik, Milo mit Kaffee für alle, und DAK-7 sagte vom Dach: „Du siehst aus wie eine Frage.“ June ging an ihnen vorbei, müde und aufrecht, und Mara stand im Türlicht, die eigene Marke an der Brust, eine Gardistin, die eine Tür bewachte, ohne sie zu besitzen.
 
-In **Vorschrift** steckte Sela die Marke wieder an und unterschrieb den Bericht, weil Verfahren Menschen schützen können, wenn man sie zwingt. In **Preis** wog sie die Marke in der Hand und wusste, dass ein faires Angebot immer noch ein Angebot war, das man ablehnen durfte. In **Befehl** polierte sie die Marke für die Ehrung und las vorher die Namen der Verwundeten, zweimal, damit der Glanz nicht lauter wurde als Tiago, Rui und die kleine Marta. In **Namen** ritzte sie mit Prishas Werkzeug vier Worte in die blanke Rückseite: *Lina. June. Mara. Sela.* Keine Nummer, kein Vorgang — nur Namen, die sie behalten wollte, wenn Körper und Aufträge wechselten.
+In **Vorschrift** steckte Sela die Marke wieder an und unterschrieb den Bericht, weil Verfahren Menschen schützen können, wenn man sie zwingt. In **Preis** wog sie die Marke in der Hand und wusste, dass ein faires Angebot immer noch ein Angebot war, das man ablehnen durfte. In **Befehl** polierte sie die Marke für die Ehrung und las vorher die Namen der Verwundeten, zweimal, damit der Glanz nicht lauter wurde als Tiago, Rui und die kleine Nura. In **Namen** ritzte sie mit Prishas Werkzeug vier Worte in die blanke Rückseite: *Lina. June. Mara. Sela.* Keine Nummer, kein Vorgang — nur Namen, die sie behalten wollte, wenn Körper und Aufträge wechselten.
 
 „Was immer Lina entscheidet“, sagte June im Vorbeigehen, „ihr steht an der Tür.“ — „Richtig stehen wir“, sagte Sela und steckte die Marke wieder an. Schön war Porto Azul im Abendlicht, und es hatte seinen Preis, und kein Name war umsonst gewesen — auch nicht der einer Posthumanen, die endlich auf ihrer eigenen Marke stand.

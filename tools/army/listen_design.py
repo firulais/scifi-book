@@ -79,7 +79,7 @@ def teams(mission):
                       (1803, 1, "Verstärkung: Linie 1 (Fennec)"),
                       (1809, 2, "Verstärkung: Linie 2 (Firefly)"),
                       (1810, 1, "Verstärkung: Schwere Linie (Griffin)")]
-    shinden_kern = [(1817, 8, "Akari Tanabe (Lieutenant, Senku)"),
+    shinden_kern = [(1817, 8, "Akari Shimada (Lieutenant, Senku)"),
                     (1817, 1, "Daichi Mori (Senku)"),
                     (167, 2, "Yuna Kisaragi (Raiden Seibutai)"),
                     (1821, 1, "Shohei Iwata (Jizamurai)"),
@@ -109,7 +109,7 @@ def teams(mission):
         (296, 1, "Nadia Okafor (Alguacil)"),
         (393, 8, "Ilya Sorokin (Grenzer, MULTI Sniper)"),
         (382, 1, "Carmen Ruiz (Mobile Brigada)"),
-        (402, 5, "Rafael „Nulo“ Ibáñez (Spektr, Hacker)"),
+        (402, 5, "Joaquín „Nulo“ Ibáñez (Spektr, Hacker)"),
         (405, 1, "Miriam Kade (Daktari, Reverend-Healer-Ersatz)"),
         (414, 1 if lucia_lt else 9, "Tobias Rehn (Moderator" + (")" if lucia_lt else ", Lieutenant)")),
         (414, 1, "Pablo Reyes (Moderator)"),

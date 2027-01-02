@@ -7,8 +7,8 @@ Erwachsene (Noa/Kinder nur bekleidet bei Mutter/getragen, sparsam).
 Referenzbilder Hauptfiguren je Tafel mitgegeben (mara-voss, denis-adeyemi,
 lina-park, yara, noa, nomaden-kapitaen=Solana sowie neue Slugs
 mario-quintana, elena-quintana, lucia-ferrer, bruno-salas, nadia-okafor,
-ilya-sorokin, carmen-ruiz, rafael-nulo, miriam-kade, tobias-rehn,
-pablo-reyes, ines-duarte, vera-antonova, anselm-vogt, celeste-arnaud,
+ilya-sorokin, carmen-ruiz, joaquin-nulo, miriam-kade, tobias-rehn,
+pablo-reyes, ines-duarte, vera-antonova, benedikt-vogt, celeste-arnaud,
 ruth-kaminski). Roh-Tafeln: `band3/bilder-roh-akt5/` (14 Dateien).
 Einzelbilder: `bilder/abschnitte-band3/abschnitt-225.webp` bis
 `abschnitt-280.webp`, WebP, max. 1000 px. PIL-Prüfung: 56/56 ok.

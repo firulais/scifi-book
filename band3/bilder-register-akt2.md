@@ -1,6 +1,6 @@
 # Bilder-Register — Band 3 „Two Lieutenants“, Akt 2 „Mario“ (Abschnitte 57–112)
 
-Stimmungsbilder: `bilder/abschnitte-band3/abschnitt-057.webp` bis `abschnitt-112.webp` (WebP, max. 1000 px, Qualität ca. 82). Roh-Tafeln (2×2, je 4 Abschnitte): `band3/bilder-roh-akt2/` (14 Tafeln). Stil: Infinity-Stil, Schiff La Vuelta, Kapelle/Messe/Wäscherei, Nomads-Farben (Bakunin schwarz/weiß/rot, Corregidor orange/grau, Tunguska dunkel), kein Text/keine Logos, nur Erwachsene. Referenzbilder aus `bilder/referenz/` je Tafel mitgegeben (alle 16 genannten Slugs vorhanden: mario-quintana, elena-quintana, lucia-ferrer, bruno-salas, nadia-okafor, ilya-sorokin, carmen-ruiz, rafael-nulo, miriam-kade, tobias-rehn, pablo-reyes, ines-duarte, vera-antonova, anselm-vogt, celeste-arnaud, ruth-kaminski; zusätzlich mara-voss, denis-adeyemi, lina-park, yara).
+Stimmungsbilder: `bilder/abschnitte-band3/abschnitt-057.webp` bis `abschnitt-112.webp` (WebP, max. 1000 px, Qualität ca. 82). Roh-Tafeln (2×2, je 4 Abschnitte): `band3/bilder-roh-akt2/` (14 Tafeln). Stil: Infinity-Stil, Schiff La Vuelta, Kapelle/Messe/Wäscherei, Nomads-Farben (Bakunin schwarz/weiß/rot, Corregidor orange/grau, Tunguska dunkel), kein Text/keine Logos, nur Erwachsene. Referenzbilder aus `bilder/referenz/` je Tafel mitgegeben (alle 16 genannten Slugs vorhanden: mario-quintana, elena-quintana, lucia-ferrer, bruno-salas, nadia-okafor, ilya-sorokin, carmen-ruiz, joaquin-nulo, miriam-kade, tobias-rehn, pablo-reyes, ines-duarte, vera-antonova, benedikt-vogt, celeste-arnaud, ruth-kaminski; zusätzlich mara-voss, denis-adeyemi, lina-park, yara).
 
 Abweichungen ehrlich: Kinder (Noa, Carmens Tochter, Schiffskinder) wegen „nur Erwachsene“ nicht abgebildet, nur über Objekte angedeutet (Löffel/Brot, leere Trage, Kinderzeichnung, kleine Stühle). Mario nur in Abschnitt 85–88 als Referenz/Erinnerung, sonst als leerer Stuhl/Jacke/Becher. Papiere/Listen leer bzw. abstrakte Linien, damit kein Text entsteht. Gesichter/Konsistenz trotz Referenzen nicht panelgenau garantiert; Tafelraster ist Modellraster, Zuschnitt mit 10 px Innenabstand an den Fugen. Kontaktbogen-Sichtung: einzelne Panels haben innere Unterteilungen (v. a. 81–88), kleine Pseudo-Glyphen auf Bildschirmen/Papieren, Banner-Symbole und vereinzelt jung wirkende Erwachsene (93–96) trotz Verbot — nicht nachgeneriert, ehrlich vermerkt.
 
@@ -9,7 +9,7 @@ Abweichungen ehrlich: Kinder (Noa, Carmens Tochter, Schiffskinder) wegen „nur 
 - Abschnitt 59 — Motiv: Lucia lässt die vierzehn Namen laut in der Messe lesen, Bruno/Nadia/Pablo. Figuren: Lucia Ferrer, Mara Voss, Bruno Salas, Nadia Okafor, Pablo Reyes. Unterschrift: „So führt man Menschen. Mit Essen und Namen.“
 - Abschnitt 60 — Motiv: Bakunin-Kapelle, Tobias auf dem Boden, roter Faden. Figuren: Tobias Rehn, Mara Voss. Unterschrift: „Ein Nein mit Rang.“
 - Abschnitt 61 — Motiv: Ruth allein in Beobachtungsnische, zerlegtes Gewehr, Sterne. Figuren: Ruth Kaminski, Mara Voss. Unterschrift: „Durch ein Zielfernrohr sieht man Menschen, wenn man alt genug ist.“
-- Abschnitt 62 — Motiv: Denis' Papierbuch neben Nulos Bildschirmen, Schulden. Figuren: Denis Adeyemi, Rafael „Nulo“ Ibáñez. Unterschrift: „Papier lügt langsamer.“
+- Abschnitt 62 — Motiv: Denis' Papierbuch neben Nulos Bildschirmen, Schulden. Figuren: Denis Adeyemi, Joaquín „Nulo“ Ibáñez. Unterschrift: „Papier lügt langsamer.“
 - Abschnitt 63 — Motiv: Wäscherei, Carmen hält Quartierbuch hoch, Elena/Ilya. Figuren: Carmen Ruiz, Elena Quintana, Ilya Sorokin, Denis Adeyemi. Unterschrift: „Mario schrieb jeden auf, der ein Bett brauchte.“
 - Abschnitt 64 — Motiv: Ilya putzt Gewehr wie Altar, Suppe daneben. Figuren: Ilya Sorokin, Mara Voss. Unterschrift: „Iss erst. Gott und der Feind können beide warten.“
 - Abschnitt 65 — Motiv: Werkstatt, Carmen halb in Rüstung, Knie klemmt, Kinderzeichnung. Figuren: Carmen Ruiz, Mara Voss. Unterschrift: „Nicht Paste. Einen Apfel.“
@@ -18,7 +18,7 @@ Abweichungen ehrlich: Kinder (Noa, Carmens Tochter, Schiffskinder) wegen „nur 
 - Abschnitt 68 — Motiv: Nadia in Werkstatt, Lachen mit Tränen, Comlog. Figuren: Nadia Okafor, Mara Voss. Unterschrift: „Liebe ist kein Vertrag, den man kündigen kann, wenn man arm ist.“
 - Abschnitt 69 — Motiv: Kholods Stimme per Comlog, Yara/Miriam/Céleste, Suppe. Figuren: Mara Voss, Yara Solano, Miriam Kade, Céleste Arnaud. Unterschrift: „Ich lese Bilanzen. Vielleicht ergänzen wir uns.“
 - Abschnitt 70 — Motiv: Küche, Yara spricht Silk-Preis laut, Brot/Salz/Löffel. Figuren: Yara Solano, Elena Quintana, Mara Voss. Unterschrift: „Ein Kind ist keine Schuld.“
-- Abschnitt 71 — Motiv: Fensterloser Raum, Nulo Konten, Denis Papier. Figuren: Rafael „Nulo“ Ibáñez, Denis Adeyemi. Unterschrift: „Es ist meine Signatur. Aber ich war es nicht.“
+- Abschnitt 71 — Motiv: Fensterloser Raum, Nulo Konten, Denis Papier. Figuren: Joaquín „Nulo“ Ibáñez, Denis Adeyemi. Unterschrift: „Es ist meine Signatur. Aber ich war es nicht.“
 - Abschnitt 72 — Motiv: Krankenstation, Miriam wäscht Hände Finger für Finger. Figuren: Miriam Kade, Mara Voss. Unterschrift: „Es fehlt immer einer. Manchmal der, der den Tisch deckt und sich nicht setzt.“
 - Abschnitt 73 — Motiv: Kapelle, Céleste stolz schwarz/weiß/rot. Figuren: Céleste Arnaud, Mara Voss. Unterschrift: „Such nicht den Gierigen. Such den Liebenden mit einer Rechnung.“
 - Abschnitt 74 — Motiv: Schleusenwache, Pablo/Inés, Comlog der Mutter. Figuren: Pablo Reyes, Inés Duarte, Mara Voss. Unterschrift: „Hast du gegessen?“
@@ -28,21 +28,21 @@ Abweichungen ehrlich: Kinder (Noa, Carmens Tochter, Schiffskinder) wegen „nur 
 - Abschnitt 78 — Motiv: Abwasch, Bruno schrubbt sauberen Topf, Elena. Figuren: Bruno Salas, Mara Voss, Elena Quintana. Unterschrift: „Liebe ist manchmal, nicht da zu sein, wenn man es will.“
 - Abschnitt 79 — Motiv: Kabine der Mutter, Suppe, Tabletten zählen. Figuren: Inés Duarte, Inés' Mutter, Mara Voss. Unterschrift: „Wenn ich fehle, fehlt der, der die Betten macht.“
 - Abschnitt 80 — Motiv: Kartenspiel auf Messeboden, Lina/Mara, leere kleine Stühle. Figuren: Lina Park, Mara Voss. Unterschrift: „Ich bin der Ort, an dem June wartet.“
-- Abschnitt 81 — Motiv: Nacht, Kapitänin Solana, Papier- und Datenkarte, warmer Becher auf leerem Stuhl. Figuren: Solana Reyes, Elena Quintana, Denis Adeyemi, Rafael „Nulo“ Ibáñez, Ruth Kaminski. Unterschrift: „Mission: Mario finden. Nicht den Kern. Den Menschen.“
+- Abschnitt 81 — Motiv: Nacht, Kapitänin Solana, Papier- und Datenkarte, warmer Becher auf leerem Stuhl. Figuren: Solana Reyes, Elena Quintana, Denis Adeyemi, Joaquín „Nulo“ Ibáñez, Ruth Kaminski. Unterschrift: „Mission: Mario finden. Nicht den Kern. Den Menschen.“
 - Abschnitt 82 — Motiv: Lagerebene mit versteckten Betten, Jacke, getrockneter Apfel, warmer Becher. Figuren: Denis Adeyemi, Lina Park, Mara Voss. Unterschrift: „Er machte Orte, nicht Listen.“
-- Abschnitt 83 — Motiv: Systemkorridor, gelöschte Spuren leuchten, leere Nachricht. Figuren: Rafael „Nulo“ Ibáñez, Mara Voss. Unterschrift: „Füttert die Kinder. Zählt nicht die Toten, bevor sie tot sind.“
+- Abschnitt 83 — Motiv: Systemkorridor, gelöschte Spuren leuchten, leere Nachricht. Figuren: Joaquín „Nulo“ Ibáñez, Mara Voss. Unterschrift: „Füttert die Kinder. Zählt nicht die Toten, bevor sie tot sind.“
 - Abschnitt 84 — Motiv: Lucia/Tobias allein in Marios Kabine, gemachtes Bett, warmer Becher. Figuren: Lucia Ferrer, Tobias Rehn. Unterschrift: „Jemand war hier.“
 - Abschnitt 85 — Motiv: Elena schneidet Zwiebeln, Küche warm, leerer Korb. Figuren: Elena Quintana, Mara Voss. Unterschrift: „Die Pfanne war nicht zu heiß. Er war zu feige, zu sagen, dass er geht.“
 - Abschnitt 86 — Motiv: Nacht-Videoanruf Tomas, schiefes Bootmodell. Figuren: Mara Voss, Tomas Voss (Bildschirm). Unterschrift: „Familie ist manchmal Suppe von Fremden.“
 - Abschnitt 87 — Motiv: Herausgerissene Seite neben Liste, Elena Hand auf durchgestrichener Zeile. Figuren: Elena Quintana, Lucia Ferrer, Tobias Rehn, Denis Adeyemi, Mara Voss. Unterschrift: „Nicht. Ich würde sie für meine Schuld opfern.“
 - Abschnitt 88 — Motiv: Tochter auf Bildschirm sieht Seite, Elena/Mara. Figuren: Marios Tochter (Bildschirm), Elena Quintana, Mara Voss. Unterschrift: „Papa verkauft sich selbst. Andere verkauft er nicht mehr.“
-- Abschnitt 89 — Motiv: Papier gegen Daten, Seite als Zeuge, leuchtende Satzfäden. Figuren: Denis Adeyemi, Rafael „Nulo“ Ibáñez, Mara Voss. Unterschrift: „Verrat am Tisch.“
+- Abschnitt 89 — Motiv: Papier gegen Daten, Seite als Zeuge, leuchtende Satzfäden. Figuren: Denis Adeyemi, Joaquín „Nulo“ Ibáñez, Mara Voss. Unterschrift: „Verrat am Tisch.“
 - Abschnitt 90 — Motiv: Küche als Gericht, Silk-Vertrag leer, Yara/Elena/Mara. Figuren: Yara Solano, Elena Quintana, Mara Voss. Unterschrift: „Später ist Kholods Wort.“
 - Abschnitt 91 — Motiv: Carmen hält getrockneten Apfel, sitzt auf Kiste. Figuren: Carmen Ruiz, Mara Voss. Unterschrift: „Beides ist Tragen.“
 - Abschnitt 92 — Motiv: Ilya/Ruth nebeneinander, Sterne, Audit-Lichter. Figuren: Ilya Sorokin, Ruth Kaminski. Unterschrift: „Essen, entscheiden, schießen. In dieser Reihenfolge.“
 - Abschnitt 93 — Motiv: Angebote auf allen Comlogs, Lucia/Tobias, Elena Suppe. Figuren: Lucia Ferrer, Tobias Rehn, Elena Quintana, Nadia Okafor, Pablo Reyes. Unterschrift: „Was laut gelesen wird, kann nicht heimlich verkauft werden.“
 - Abschnitt 94 — Motiv: Nadia liest Angebot laut, Elena hält Hand, Cube-Gerät. Figuren: Nadia Okafor, Elena Quintana, Lucia Ferrer, Tobias Rehn. Unterschrift: „Ich schrieb Ja und löschte es.“
-- Abschnitt 95 — Motiv: Vera tritt aus Schatten, liest Nulos Angebot, dunkler Knopf. Figuren: Vera Antonova, Rafael „Nulo“ Ibáñez. Unterschrift: „Schweigen ist meine Schuld. Nicht Geld.“
+- Abschnitt 95 — Motiv: Vera tritt aus Schatten, liest Nulos Angebot, dunkler Knopf. Figuren: Vera Antonova, Joaquín „Nulo“ Ibáñez. Unterschrift: „Schweigen ist meine Schuld. Nicht Geld.“
 - Abschnitt 96 — Motiv: Pablo rot vor Scham, Solana in Tür, Inés Hand. Figuren: Pablo Reyes, Solana Reyes, Inés Duarte. Unterschrift: „Das ist kein Heldentum. Das ist ein Preis mit Uniform.“
 - Abschnitt 97 — Motiv: Angebote unter Suppenterrine als Untersetzer. Figuren: Bruno Salas, Lucia Ferrer. Unterschrift: „Weihnachten ohne dich ist nur ein Datum.“
 - Abschnitt 98 — Motiv: Kapelle, Anselm legt Comlog wie Waffe ab, Miriam/Céleste/Tobias. Figuren: Anselm Vogt, Miriam Kade, Céleste Arnaud, Tobias Rehn. Unterschrift: „Vergebung ist nicht Löschung.“
@@ -50,11 +50,11 @@ Abweichungen ehrlich: Kinder (Noa, Carmens Tochter, Schiffskinder) wegen „nur 
 - Abschnitt 100 — Motiv: Elena durchsucht Kabine, gefaltete Uniform ohne Rang, leerer Zeugenausweis. Figuren: Elena Quintana, Mara Voss, Denis Adeyemi, Lina Park. Unterschrift: „Deck ihn für mich, aber iss auch selbst.“
 - Abschnitt 101 — Motiv: Küche, Becherreihe, Vera aus Schatten, Yara. Figuren: Elena Quintana, Mara Voss, Yara Solano, Vera Antonova. Unterschrift: „Jeder kannte seinen Kaffee. Jeder saß am Tisch.“
 - Abschnitt 102 — Motiv: Ruth Zielfernrohr, Sterne/Audit-Schiff, Gewehr gesenkt. Figuren: Ruth Kaminski, Mara Voss. Unterschrift: „Ein Name, den man falsch ausspricht, ist eine Waffe.“
-- Abschnitt 103 — Motiv: Protokolle und Papierbuch, abstrakte Zugriffe. Figuren: Rafael „Nulo“ Ibáñez, Denis Adeyemi, Mara Voss. Unterschrift: „Verkäufer = Angst + Schuld + Liebe? Nicht Gier.“
+- Abschnitt 103 — Motiv: Protokolle und Papierbuch, abstrakte Zugriffe. Figuren: Joaquín „Nulo“ Ibáñez, Denis Adeyemi, Mara Voss. Unterschrift: „Verkäufer = Angst + Schuld + Liebe? Nicht Gier.“
 - Abschnitt 104 — Motiv: Gemeinsamer Befehl in Messe, Suppe als Unterschrift, warmer Becher. Figuren: Lucia Ferrer, Tobias Rehn, Elena Quintana, die Vierzehn. Unterschrift: „Abbruch des Verrats, nicht der Mission.“
 - Abschnitt 105 — Motiv: Audit-Morgen, Liste/Seite/Uniform, Eiertablett, Solana Tür. Figuren: Mara Voss, Elena Quintana, Solana Reyes, Lucia Ferrer, Tobias Rehn. Unterschrift: „Mario Quintana. Gestrichen. Nicht vergessen.“
 - Abschnitt 106 — Motiv: Eier austeilen, leerer Stuhl mit Jacke, Nadia/Ruth. Figuren: Elena Quintana, Mara Voss, Nadia Okafor, Ruth Kaminski. Unterschrift: „Ich streiche mich nicht. Ich bleibe und koche.“
-- Abschnitt 107 — Motiv: Papier+Daten eine Satzliste, Verdacht am Tisch, Lucia steht. Figuren: Denis Adeyemi, Rafael „Nulo“ Ibáñez, Lucia Ferrer. Unterschrift: „Wir füttern ihn nicht. Wir essen.“
+- Abschnitt 107 — Motiv: Papier+Daten eine Satzliste, Verdacht am Tisch, Lucia steht. Figuren: Denis Adeyemi, Joaquín „Nulo“ Ibáñez, Lucia Ferrer. Unterschrift: „Wir füttern ihn nicht. Wir essen.“
 - Abschnitt 108 — Motiv: Yara Vertrag/leere Trage, Elena Suppe/Brot. Figuren: Yara Solano, Elena Quintana, Mara Voss. Unterschrift: „Nicht den Preis. Den Namen.“
 - Abschnitt 109 — Motiv: Lucia führt Vierzehn als Familie, Bruno daneben. Figuren: Lucia Ferrer, Bruno Salas, die Vierzehn. Unterschrift: „Menschen, die wissen, was sie kosten und trotzdem nicht zu verkaufen sind.“
 - Abschnitt 110 — Motiv: Tobias Abbruch-Befehl laut in Messe, Nadia trinkt Marios Kaffee. Figuren: Tobias Rehn, Miriam Kade, Céleste Arnaud, Lucia Ferrer, Nadia Okafor. Unterschrift: „Zwei Befehle, eine Familie.“

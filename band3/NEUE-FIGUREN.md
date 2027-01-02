@@ -13,7 +13,7 @@ Eigene Stimmungs-/Freizeitszenen können später je Figur ersetzt werden,
 ohne dass sich die Dateinamen ändern.
 
 Gruppeneinteilung der Liste (14 Trooper): Gruppe 1 Lucia Ferrer (Lieutenant),
-Bruno Salas, Nadia Okafor, Carmen Ruiz, Ilya Sorokin, Rafael „Nulo“ Ibáñez.
+Bruno Salas, Nadia Okafor, Carmen Ruiz, Ilya Sorokin, Joaquín „Nulo“ Ibáñez.
 Gruppe 2 Tobias Rehn (Lieutenant), Pablo Reyes, Inés Duarte, Miriam Kade,
 Anselm Vogt, Céleste Arnaud, Vera Antonova. Gruppe 3 Ruth Kaminski allein.
 Mario und Elena Quintana stehen nicht auf der Liste — sie sind die fehlende
@@ -551,7 +551,7 @@ der Brustplatte, warmes fluchendes Grinsen, Werkstatt der *La Vuelta*.
 
 *Freizeit-Stimmungsbild (Ausschnitt-Variante): Carmen Ruiz*
 
-## 64. Rafael „Nulo“ Ibáñez
+## 64. Joaquín „Nulo“ Ibáñez
 
 **Nomads/Tunguska · Spektr Hacker, Gruppe 1**
 
@@ -588,7 +588,7 @@ und nicht fragt. Denis: Gegenüber — Papier gegen Daten, Respekt gegen
 Misstrauen. Kholod: Gläubiger und Drohung.
 
 **Hierarchie:** Tunguska-Audit (Schulden) → Solana Reyes, Kapitänin →
-Lucia Ferrer, Lieutenant (Gruppe 1) → **Rafael „Nulo“ Ibáñez** → keine
+Lucia Ferrer, Lieutenant (Gruppe 1) → **Joaquín „Nulo“ Ibáñez** → keine
 Unterstellten → die Systeme des Schiffs (die ihm gehorchen) → —
 
 Vorgesetzte: Lucia auf der Liste, Tunguska über die Schulden, Solana an
@@ -615,17 +615,17 @@ sofort.
 Tunguska-Tech-Anzug mit Kapuze, blaue Holo-Interfaces am Unterarm,
 Umhängetasche, scheuer Blick nach unten, Koje an Bord.
 
-![Referenzbild Rafael „Nulo“ Ibáñez](../bilder/referenz/rafael-nulo.webp)
+![Referenzbild Joaquín „Nulo“ Ibáñez](../bilder/referenz/joaquin-nulo.webp)
 
-*Referenzbild: Rafael „Nulo“ Ibáñez*
+*Referenzbild: Joaquín „Nulo“ Ibáñez*
 
-![Stimmungsbild Rafael „Nulo“ Ibáñez](../bilder/stimmung/rafael-nulo.webp)
+![Stimmungsbild Joaquín „Nulo“ Ibáñez](../bilder/stimmung/joaquin-nulo.webp)
 
-*Stimmungsbild (Ausschnitt-Variante): Rafael „Nulo“ Ibáñez*
+*Stimmungsbild (Ausschnitt-Variante): Joaquín „Nulo“ Ibáñez*
 
-![Freizeit-Stimmungsbild Rafael „Nulo“ Ibáñez](../bilder/freizeit/rafael-nulo-freizeit.webp)
+![Freizeit-Stimmungsbild Joaquín „Nulo“ Ibáñez](../bilder/freizeit/joaquin-nulo-freizeit.webp)
 
-*Freizeit-Stimmungsbild (Ausschnitt-Variante): Rafael „Nulo“ Ibáñez*
+*Freizeit-Stimmungsbild (Ausschnitt-Variante): Joaquín „Nulo“ Ibáñez*
 
 ## 65. Miriam Kade
 
@@ -939,7 +939,7 @@ Geheimnisse im Kopf; beides gibt sie nicht zurück.
 
 **Leben und Familie:** Eltern auf Bakunin, ein Bruder, der sie „die
 Verschwundene“ nennt, weil sie Besuche ankündigt und dann im Dienst ist.
-Keine feste Beziehung; Rafael „Nulo“ Ibáñez liebt sie, sie weiß es, und ihre
+Keine feste Beziehung; Joaquín „Nulo“ Ibáñez liebt sie, sie weiß es, und ihre
 Angst vor Nähe ist kein Spiel, sondern eine Narbe: Ein früherer Partner
 verkaufte einmal ihre Dienstpläne, und seitdem prüft sie jeden, der nett zu
 ihr ist, auf einen Preis. Rafael hat keinen. Das macht es schlimmer.
@@ -968,7 +968,7 @@ spät beantwortet.
 
 **Hierarchie:** Solana Reyes, Kapitänin → Mario Quintana (Listenmacher) →
 Tobias Rehn, Lieutenant (Gruppe 2) → **Vera Antonova** → keine
-Unterstellten → Rafael „Nulo“ Ibáñez (Gegenüber, Gruppe 1) → —
+Unterstellten → Joaquín „Nulo“ Ibáñez (Gegenüber, Gruppe 1) → —
 
 Vorgesetzte: Tobias, Solana; Lucia, wenn es laut wird. Unterstellte: keine.
 Einfluss/Abhängigkeiten: Rafaels Liebe, ihre Narbe, die Knöpfe.
@@ -1066,15 +1066,15 @@ Kinder an Bord fasziniert und Erwachsene beruhigt.
 schwarz-weiß-rote Rüstung mit Neurokinetik-Kabeln, Mk12 abgestützt, Kopf im
 Gebet gesenkt, Koje an Bord der *La Vuelta*.
 
-![Referenzbild Anselm Vogt](../bilder/referenz/anselm-vogt.webp)
+![Referenzbild Anselm Vogt](../bilder/referenz/benedikt-vogt.webp)
 
 *Referenzbild: Anselm Vogt*
 
-![Stimmungsbild Anselm Vogt](../bilder/stimmung/anselm-vogt.webp)
+![Stimmungsbild Anselm Vogt](../bilder/stimmung/benedikt-vogt.webp)
 
 *Stimmungsbild (Ausschnitt-Variante): Anselm Vogt*
 
-![Freizeit-Stimmungsbild Anselm Vogt](../bilder/freizeit/anselm-vogt-freizeit.webp)
+![Freizeit-Stimmungsbild Anselm Vogt](../bilder/freizeit/benedikt-vogt-freizeit.webp)
 
 *Freizeit-Stimmungsbild (Ausschnitt-Variante): Anselm Vogt*
 
