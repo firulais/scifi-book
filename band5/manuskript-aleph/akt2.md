@@ -421,11 +421,11 @@ Inzwischen fand Kian im Gang des Archivs einen Zettel von Siobhan. „Siobhan fi
 
 ## 85
 
-Sela suchte Siobhans Kollegin Pilar Ortega und fand sie in einer Werkstatt. Pilar fürchtete jede Tür, die zu leise zufiel. Sie erzählte von Händlern, die Angehörige danach einteilen, wie viel sie zahlen können. „Siobhan ist gegangen, bevor man sie kaufen konnte“, sagte sie. „Wenn Cosmin redet, rede ich auch.“ Dann legte sie einen Schlüssel auf den Tisch. „Für den Wartungsraum. Unter dem Boden liegt Siobhans Kopie der Liste.“
+Sela suchte Siobhans Kollegin Pilar Ortega in ihrer Wohnung. Die Tür war nur angelehnt. Auf dem Herd stand ein Topf Suppe, noch lauwarm, am Kühlschrank hing ein Stundenplan mit zwei Kindernamen.
 
-Sela nahm den Schlüssel und schrieb die Namen von Pilars Kindern mit der Hand auf. „Sie sind jetzt eine Zeugin“, sagte sie. „Wir schützen Sie so, dass Sie weiter für Ihre Kinder Suppe kochen können.“
+Eine Nachbarin kam mit verschränkten Armen. „Sie ist vor einer Stunde weg. Die Kinder sind bei mir. Wer fragt?“
 
-Pilar nickte.
+Sela nannte ihren vollen Namen und ließ ihn aufschreiben. Die Nachbarin überlegte lange. „Wenn Pilar sich meldet, sage ich ihr, dass jemand höflich war.“
 
 **[Weiter → 87]**
 
