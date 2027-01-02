@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Handy-Menü repariert: Die Umbenennung der Nebenpersonen hatte Anführungszeichen in app.js und im Charakterbuch-Skript zerstört; baue.py bricht jetzt bei kaputtem JavaScript ab | tools/baue_html.py, tools/baue.py, charakterbuch/tools/baue_charakterbuch.py, docs/ | dieser |
 | Marketing: die zwei Bilder zum Artikel beschrieben | MARKETING.md | dieser |
 | Marketing-Datei angelegt: Artikel im O-12 Podcast, Forum-Beitrag, Ideen | MARKETING.md | dieser |
 

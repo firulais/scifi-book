@@ -11,6 +11,7 @@ Hörbuch-Spieler-Seiten docs/hoerbuch*.html (Audio-Bau, tools/hoerbuch/).
 Abhängigkeit: Pillow.
 """
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -124,6 +125,12 @@ def main():
 
     import stand
     stand.links_aktualisieren()
+
+    # Ein Syntaxfehler in app.js schaltet Menü, Wahlen und Spielstand ab: abbrechen
+    if shutil.which("node"):
+        for js in sorted((ROOT / "docs/assets").glob("*.js")):
+            if subprocess.run(["node", "--check", str(js)]).returncode:
+                sys.exit(f"FEHLER: {js.name} ist kaputt. Nicht veröffentlichen.")
 
     # Galerie liest die fertigen Seiten, läuft als eigenes Skript
     print("== Galerie")

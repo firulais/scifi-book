@@ -395,7 +395,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titel) if titel == "Open or Burn" else esc(titel) + " — Open or Burn"}</title>
-<link rel="stylesheet" href="assets/style.css?v=20270101c">
+<link rel="stylesheet" href="assets/style.css?v=20270102a">
 </head>
 <body>
 <header>
@@ -413,7 +413,7 @@ def seite(titel, untertitel, inhalt, aktiv, reihe="Band 1"):
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft. Infinity-Fan-Reihe von unclesrouge.</p>
 </footer>
-<script src="assets/app.js?v=20270101c"></script>
+<script src="assets/app.js?v=20270102a"></script>
 </body>
 </html>
 """
@@ -887,7 +887,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       ruf:['PanOceania/Kestrel','JSA/Shindenbutai','Yu Jing','O-12','Siedler','Kempeitai'],
       werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Ausrüstung','Verletzungen','Belastung','Gedenkliste','Zielpunkte','Ausgangsstufe'],
       ausgang:['Vorschrift','Preis','Samen','Asche'],
-      figuren:[[1,'Mara Voss',1,''],[47,'Akari Shimadas,3,''],[51,'Rin Hoshino',12,''],
+      figuren:[[1,'Mara Voss',1,''],[47,'Akari Shimada',3,''],[51,'Rin Hoshino',12,''],
         [3,'Lina Park',1,''],[2,'Denis Adeyemi',1,''],[18,'Aisha Adeyemi',1,''],
         [5,'Tomas Voss',1,''],[55,'Vivian Cross',2,''],[50,'Shohei Iwata',3,'']]},
     '3':{titel:'Band 3 · Two Lieutenants',roman:'roman3.html',mission:'missionen3.html',
@@ -896,7 +896,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Datenkern','Liste','Verletzungen','Belastung','Gedenkliste','Ausgangsstufe'],
       ausgang:['Vorschrift','Preis','Befehl','Namen'],
       figuren:[[1,'Mara Voss',1,''],[59,'Lucia Ferrer',1,''],[66,'Tobias Rehn',1,''],
-        [65,'Miriam Kade',1,''],[64,'Joaquín „Nulo“ Ibáñez’,1,''],[58,'Elena Quintana',1,''],
+        [65,'Miriam Kade',1,''],[64,'Joaquín „Nulo“ Ibáñez',1,''],[58,'Elena Quintana',1,''],
         [57,'Mario Quintana',2,''],[11,'Noa Solano',1,''],[10,'Yara Solano',1,''],[5,'Tomas Voss',1,'']]},
     '4':{titel:'Band 4 · No Orders (PanO)',roman:'roman4.html',mission:'missionen4.html',charaktere:'charaktere4.html',
       naechster:'5',naechsterTitel:'Band 5 · The Licence',
@@ -911,7 +911,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       ruf:['ALEPH SSS','PanOceania','Zivilisten','Hafenbehörde','Klinik'],
       werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Verletzungen','Belastung','Gedenkliste','Zielpunkte','Ausgangsstufe'],
       ausgang:['Vorschrift','Preis','Unterschrift','Name'],
-      figuren:[['sela-armitage','Sela Armitage',1,''],['kian-boateng','Kian Boatengs,1,''],['prisha-nair','Prisha Nair',1,''],
+      figuren:[['sela-armitage','Sela Armitage',1,''],['kian-boateng','Kian Boateng',1,''],['prisha-nair','Prisha Nair',1,''],
         ['dak-7','DAK-7 „Sieben“',1,''],['milo-ferreira','Milo Ferreira',1,''],['mara-voss','Mara Voss',1,'']]},
     '5':{titel:'Band 5 · The Licence (PanO / Swiss Guard)',roman:'roman5.html',mission:'missionen5.html',charaktere:'charaktere5.html',
       naechster:'',naechsterTitel:'Folgeband',
@@ -919,14 +919,14 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
       werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Verletzungen','Belastung','Gedenkliste','Zielpunkte','Ausgangsstufe'],
       ausgang:['Vorschrift','Preis','Lizenz','Name'],
       figuren:[['mara-voss','Mara Voss',1,'Dienstmarke des Vaters'],['denis-adeyemi','Denis Adeyemi',1,'Papierbuch'],
-        ['benedikt-riva','Pater Benedikt Rivas,1,''],['hedda-lindqvist','Hedda Lindqvists,1,''],['june-park','June Park',1,'Linas Cube'],
+        ['benedikt-riva','Pater Benedikt Riva',1,''],['hedda-lindqvist','Hedda Lindqvist',1,''],['june-park','June Park',1,'Linas Cube'],
         ['sela-armitage','Sela Armitage',1,'']]},
     '5-aleph':{titel:'Band 5 · The Licence (ALEPH SSS)',roman:'roman5-aleph.html',mission:'missionen5.html',charaktere:'charaktere5.html',
       naechster:'',naechsterTitel:'Folgeband',
       ruf:['ALEPH SSS','PanOceania','Kirche','Zivilisten','Lizenzrat'],
       werte:['Alarmstufe','Zeit','Beziehungen','Informationen','Ruf','Schulden','Verletzungen','Belastung','Gedenkliste','Zielpunkte','Ausgangsstufe'],
       ausgang:['Vorschrift','Preis','Lizenz','Name'],
-      figuren:[['sela-armitage','Sela Armitage',1,''],['kian-boateng','Kian Boatengs,1,''],['prisha-nair','Prisha Nair',1,''],
+      figuren:[['sela-armitage','Sela Armitage',1,''],['kian-boateng','Kian Boateng',1,''],['prisha-nair','Prisha Nair',1,''],
         ['dak-7','DAK-7 „Sieben“',1,''],['milo-ferreira','Milo Ferreira',1,''],['mara-voss','Mara Voss',1,'']]}
   };
   const ERKLAERUNG={
@@ -2279,7 +2279,7 @@ def baue_startseite():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{block("TITEL")}</title>
-<link rel="stylesheet" href="assets/style.css?v=20270101c">
+<link rel="stylesheet" href="assets/style.css?v=20270102a">
 <style>
 {block("STIL")}
 </style>
@@ -2297,7 +2297,7 @@ def baue_startseite():
 <p>Gratis, inoffizieller Fan-Artikel. Eigener Text, eigene Figuren, eigene Bilder.
 Keine offiziellen Logos, Artworks oder Regeltexte. Nicht von Corvus Belli herausgegeben oder geprüft.</p>
 </footer>
-<script src="assets/app.js?v=20270101c"></script>
+<script src="assets/app.js?v=20270102a"></script>
 </body>
 </html>
 """
