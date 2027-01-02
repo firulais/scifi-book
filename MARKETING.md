@@ -10,6 +10,8 @@ Wo über die Reihe berichtet wird und was wir selbst veröffentlicht haben.
 
 Inhalt in Kürze: Vorstellung der fünf Bände, der Fraktionsfassungen, Hörbücher und Missionen, mit Link zur Website. Hinweis auf „inoffiziell“ und offene Nennung der KI-Unterstützung (wird positiv vermerkt, die Meinungen dazu seien geteilt). Angemerkt wird, dass die Missionen nicht in der Praxis getestet sind.
 
+Zum Artikel gehören zwei Bilder (beim Artikel zu sehen, nicht ins Repo kopiert): fünf Buchrücken mit Würfeln und Lagekarte; ein offenes Buch, aus dem eine leuchtende Hafenstadt aufsteigt, mit Miniaturen und Kopfhörern. Vor einer Übernahme beim Autor nachfragen.
+
 ## Eigene Veröffentlichungen
 
 | Datum | Wo | Was | Link |

@@ -6,6 +6,7 @@ Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.m
 
 | Was | Wo | Commit |
 |---|---|---|
+| Marketing: die zwei Bilder zum Artikel beschrieben | MARKETING.md | dieser |
 | Marketing-Datei angelegt: Artikel im O-12 Podcast, Forum-Beitrag, Ideen | MARKETING.md | dieser |
 
 ## 2027-01-01 (Claude)
