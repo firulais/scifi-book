@@ -404,6 +404,13 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 - Die Angaben in eckigen Klammern und die Sprungziele sind unverändert.
 - Abschnitt 211 hatte zwei fast gleiche Wahlmöglichkeiten. Sie sind jetzt unterscheidbar.
 
+### Keine Wiederholungen (von Rinaldo festgelegt, 02.01.2027)
+- Kein Abschnitt erzählt noch einmal, was man auf demselben Leseweg schon gelesen hat, auch nicht mit anderen Worten.
+- Jeder Abschnitt bringt etwas Neues: eine Handlung, eine Information oder eine Folge der gewählten Antwort.
+- Gemeinsame Ereignisse stehen einmal, dort wo alle Wege vorbeikommen. Die Zweige erzählen nur, was bei ihnen anders ist.
+- Eine Antwort wiederholt nicht den Wortlaut der Auswahl und nicht die Rede des Abschnitts davor.
+- Nach dem Schreiben eines Akts jeden Leseweg nachlesen und `python3 tools/pruefe_wiederholung.py` ausführen.
+
 ## Arbeitsweise (01.01.2027, von Rinaldo festgelegt)
 
 Bauen und Veröffentlichen läuft lokal bei Rinaldo (`build_web.bat`, `publish_all.bat`). Claude ändert nur die Quellen und lädt keine `docs/` mehr hoch.
