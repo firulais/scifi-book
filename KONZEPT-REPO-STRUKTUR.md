@@ -151,10 +151,10 @@ Reihenfolge je Band: kopieren, Pages prüfen, Links umstellen, am Handy testen, 
 
 - Nach dem Umbau und nach dem Auslagern, nicht vorher.
 - Vorher vollständige Sicherung: `git clone --mirror` auf eine externe Platte.
-- **Offen, neu entdeckt:** Auf GitHub gibt es den Pull Request Nr. 1. Seinen Verweis auf die alte History kann man nicht selbst löschen. Nach einem Force-Push bleibt sie darüber abrufbar, samt Nachname und Mailadresse, bis der GitHub-Support ihn entfernt. Löschen und neu anlegen vermeidet das.
-- **Bisher entschieden: Force-Push** eines neuen Stands ohne Vorgeschichte (`git checkout --orphan`). Issues, Sterne und Pages-Einstellungen bleiben.
+- **Entschieden: Force-Push** eines neuen Stands ohne Vorgeschichte (`git checkout --orphan`). Issues, Sterne und Pages-Einstellungen bleiben.
 - Alle anderen Branches und Tags auf GitHub löschen, sonst bleibt die alte History darüber erreichbar.
-- Einschränkung: Alte Commits sind bei GitHub über ihre Kennung noch eine Zeit abrufbar, samt Name und Mailadresse. Danach den GitHub-Support bitten, sie zu entfernen. Forks und fremde Kopien bleiben.
+- Pull Request Nr. 1 verweist auf die alte History, und diesen Verweis kann man nicht selbst löschen.
+- Einschränkung: Alte Commits sind bei GitHub über ihre Kennung noch eine Zeit abrufbar, samt Name und Mailadresse. Danach den GitHub-Support bitten, Verweis und alte Commits zu entfernen. Forks und fremde Kopien bleiben.
 - Danach alle Arbeitskopien neu klonen (PC, Muse). Ein Push aus einer alten Kopie bringt die alte History zurück.
 
 ## 9. Aufgaben (der Reihe nach, jede einzeln prüfbar)
@@ -185,8 +185,7 @@ Erledigt: Vorname lokal ersetzt, Repos angelegt, Schreibzugriff per Probelauf ge
 4. Force-Push, kein neues Repository.
 5. Der Vorname wird aus allen Dateien entfernt.
 6. Ein Audio-Repo je Band.
+7. Kein Löschen und Neuanlegen, es bleibt beim Force-Push. Deshalb den GitHub-Support bitten, den Verweis von Pull Request Nr. 1 und die alten Commits zu entfernen.
+8. Muse arbeitet weiter mit und bekommt Zugriff auf `scifi-arbeit` und `scifi-bilder`.
 
-### Noch offen
-
-1. Wegen Pull Request Nr. 1: doch löschen und neu anlegen? **Empfehlung: ja.**
-2. Arbeitet Muse weiter mit? Dann braucht Muse auch Zugriff auf `scifi-arbeit` und `scifi-bilder`.
+**Noch nicht beginnen:** Es kommen noch weitere Überlegungen.
