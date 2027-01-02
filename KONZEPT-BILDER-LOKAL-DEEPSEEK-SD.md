@@ -2,13 +2,13 @@
 
 Stand: 2026-12-31. Reihe: „Playable Books Human Sphere“ (unclesrouge).
 Status: **Konzept, keine Umsetzung.** Erst offene Fragen (Abschnitt 12)
-mit Rinaldo klären, dann Probe, dann Serie. Keine neue
+mit unclesrouge klären, dann Probe, dann Serie. Keine neue
 Bilderproduktion ohne sein Wort.
 
 ## 1. Ziel und Anlass
 
 Abschnittsbilder (Stimmungsbilder je Romanabschnitt) sollen künftig
-auf Rinaldos eigenem Rechner entstehen statt über Muses Bildmodell,
+auf unclesrouges eigenem Rechner entstehen statt über Muses Bildmodell,
 weil Muses Token-/Credit-Budget begrenzt ist (Stand 2026-12-30,
 22:40 Uhr: kein Abo, Gratis-Wochenlimit 100 % verbraucht, Reset
 5. Jänner 09:42 CET, Zusatz-Tokens 99 % verbraucht, ca. 9,1 Mio.
@@ -32,7 +32,7 @@ WebP-Datei + Register-Zeile  →  Prüfung  →  Upload ins Git (Bündel ≤ 40)
 
 DeepSeek malt nichts. Stable Diffusion liest keinen Roman.
 Das Python-Skript ist der einzige Kleber dazwischen und gehört
-ins Git, damit Rinaldo lokal selbst bauen kann (`build.bat`-Prinzip).
+ins Git, damit unclesrouge lokal selbst bauen kann (`build.bat`-Prinzip).
 
 ## 2. Ausgangslage (belegt, 2026-12-30/31)
 
@@ -212,7 +212,7 @@ Ein Skript im Git, z. B. `tools/bilder_lokal.py`, dazu
    (Abschnitt 10).
 8. `--probe N`: nur N Bilder, danach Stopp zur Abnahme.
 
-Voraussetzungen auf Rinaldos Rechner (vor Umsetzung zu klären):
+Voraussetzungen auf unclesrouges Rechner (vor Umsetzung zu klären):
 Grafikkarte und VRAM, Windows/Linux, DeepSeek CLI installiert und
 angemeldet, Stable-Diffusion-Service läuft lokal, Python vorhanden.
 Ohne diese Angaben keine Modell-/Parameter-Zusage.
@@ -270,7 +270,7 @@ Anime-/Illustrations-Checkpoint passend zur Stilzeile, Lizenz
 des Modells vor Einsatz prüfen (Fan-Projekt, gratis,
 nicht-kommerziell, klar inoffiziell). Modellname und Version
 ins Register, sonst ist kein Bild reproduzierbar. Kein Modell
-aus dem Gedächtnis behaupten; Rinaldo nennt, was lokal liegt,
+aus dem Gedächtnis behaupten; unclesrouge nennt, was lokal liegt,
 oder wir wählen gemeinsam nach VRAM.
 
 ## 9. Prüfung und Abnahme
@@ -285,7 +285,7 @@ oder wir wählen gemeinsam nach VRAM.
    Nachbessern nur ein Punkt („alles andere bleibt genau so“)
    gilt für Edit-Verfahren, bei SD heißt es: ein Parameter/
    eine Prompt-Stelle ändern, Seed festhalten.
-3. Kontaktbogen je Akt/Bündel mit Nummern an Rinaldo,
+3. Kontaktbogen je Akt/Bündel mit Nummern an unclesrouge,
    Abnahme abwarten, bevor hochgeladen wird.
 4. Restfehler ins Register, nicht schönreden. „Erzeugt“ ist
    nicht „geprüft“ und nicht „druckreif“.
@@ -298,7 +298,7 @@ oder wir wählen gemeinsam nach VRAM.
   Bündel höchstens 40 Dateien, ein Commit je Bündel,
   Dateizahl gegen Register prüfen, nie Base64-Text,
   `git pull --rebase` vorher, kein Force-Push.
-  Alternativ lädt Rinaldo selbst per echtem `git push` hoch.
+  Alternativ lädt unclesrouge selbst per echtem `git push` hoch.
 - Web-Kopien (verkleinert) erst nach Abnahme und nur mit Blick
   auf die Pages-Größe (RG-01–RG-07) nach `docs/assets/img/`,
   Galerie nie von Hand ändern (`MUSE-GALERIE.md`).
@@ -308,7 +308,7 @@ oder wir wählen gemeinsam nach VRAM.
 ## 11. Probe vor Serie (Pflicht)
 
 1. Probe: 3 Bilder aus Band 3 §248–280 (Anfang/Mitte/Ende),
-   mit Kontaktbogen an Rinaldo.
+   mit Kontaktbogen an unclesrouge.
 2. Kriterien: Stilzeile erkennbar, Figuren erwachsen und
    richtiges Geschlecht/Alter, Ort/Handlung zum Abschnitt,
    keine Schrift/Logos, Köpfe/Beine vollständig.
@@ -317,7 +317,7 @@ oder wir wählen gemeinsam nach VRAM.
 4. Scheitert die Probe an Identität/Stil: Stufe in 8.3 wechseln
    oder Modell wechseln — nicht einfach 33 Bilder durchziehen.
 
-## 12. Offene Fragen an Rinaldo
+## 12. Offene Fragen an unclesrouge
 
 - OF-LB-01: Grafikkarte und VRAM? Windows oder Linux?
 - OF-LB-02: DeepSeek CLI schon installiert? Welches Modell,
@@ -328,13 +328,13 @@ oder wir wählen gemeinsam nach VRAM.
 - OF-LB-05: Identität Stufe 1 (nur Prompt) für Probe genug,
   oder gleich IP-Adapter/LoRA einplanen?
 - OF-LB-06: Upload danach durch Muse (Browser, ≤40) oder
-  durch Rinaldo per `git push`?
+  durch unclesrouge per `git push`?
 
 ## 13. Aufgabenliste
 
 > Abgelöst durch die Aufgabenliste in Abschnitt 18.3 (31.12.).
 
-Erstellt 2026-12-31. Status je Aufgabe offen, bis Rinaldo
+Erstellt 2026-12-31. Status je Aufgabe offen, bis unclesrouge
 die offenen Fragen beantwortet und die Probe freigibt.
 
 | Code | Aufgabe | Status | Abnahme |
@@ -343,14 +343,14 @@ die offenen Fragen beantwortet und die Probe freigibt.
 | LB-02 | `tools/bilder_lokal.py` + `build_bilder.bat` schreiben | offen | Trockenlauf ohne Bild: Pakete + JSON gültig |
 | LB-03 | DeepSeek-Prompt-Vorlage versionieren | offen | 3 Beispiel-JSONs geprüft |
 | LB-04 | SD-REST-Anbindung (A1111 oder ComfyUI) | offen | 1 Testbild lokal als WebP |
-| LB-05 | Probe 3 Bilder Band 3 §248–280 + Kontaktbogen | offen | Rinaldos Abnahme |
+| LB-05 | Probe 3 Bilder Band 3 §248–280 + Kontaktbogen | offen | unclesrouges Abnahme |
 | LB-06 | Restliche 30 Bilder, Register schließen | offen | Band 3 280/280, Dateizahl = Register |
 | LB-07 | Upload Bündel ≤ 40, Commits, Zug an Claude | offen | Remote-Dateizahl geprüft |
 | LB-08 | Methode in `bilder/METHODE-BILDER.md` nachtragen | offen | Reproduzierbar ohne Muse |
 
 ## 14. Kosten und Grenzen, ehrlich
 
-- Lokal: Strom und Zeit auf Rinaldos Rechner, keine Muse-
+- Lokal: Strom und Zeit auf unclesrouges Rechner, keine Muse-
   Tokens je Bild; DeepSeek-API-Kosten nur, falls kein lokaler
   Lauf (OF-LB-02). SD-Geschwindigkeit hängt an GPU/VRAM und
   Bildgröße; keine Zeitprognose ohne Probe.
@@ -362,7 +362,7 @@ die offenen Fragen beantwortet und die Probe freigibt.
 
 ## 15. Variante C: Civitai („Club“) statt lokalem Stable Diffusion
 
-Ergänzt 2026-12-31 auf Rinaldos Wunsch. Gemeint ist: keine eigene
+Ergänzt 2026-12-31 auf unclesrouges Wunsch. Gemeint ist: keine eigene
 GPU, kein lokaler Stable-Diffusion-Service. DeepSeek CLI schreibt
 weiter nur den Prompt (Abschnitte 5–6 unverändert), das Python-Skript
 schickt ihn an Civitais Cloud-Generator und lädt das Ergebnis herunter.
@@ -391,7 +391,7 @@ Manuskript + Register → Python → DeepSeek CLI → Prompt-JSON
   expliziter Inhalt, 18+ nur wegen Gewalt/Themen) ist
   civitai.com mit Green/Blue Buzz der vorgesehene Weg;
   civitai.red nur, wenn der Generator auf .com eine Szene
-  ablehnt — dann erst Rinaldo fragen, nicht automatisch wechseln.
+  ablehnt — dann erst unclesrouge fragen, nicht automatisch wechseln.
 - **Kosten je Bild sind nicht fest**: Sie hängen von Modell,
   Schritten, Größe und Zusatz-LoRAs/Lizenzgebühren ab. Vor jeder
   Serie erst Kostenschätzung holen (15.3), nie aus dem Gedächtnis
@@ -419,7 +419,7 @@ Generator. Wichtig aus der Civitai-Doku:
   mit `civitai login --scopes generate`. Standard-Login ohne
   Scopes wird für Generierung abgelehnt.
 - Schlüssel nie ins Git, nie in den Chat; nur lokal in der
-  Civitai-CLI-Konfiguration / Umgebungsvariable auf Rinaldos Rechner.
+  Civitai-CLI-Konfiguration / Umgebungsvariable auf unclesrouges Rechner.
 
 **Weg C2: Civitai Orchestration API (für das Python-Skript).**
 `POST https://orchestration.civitai.com/v2/consumer/workflows`
@@ -520,10 +520,10 @@ Bild-Schritt wechselt. So bleibt der lokale Weg später offen.
 - OF-LB-09: Welches Modell/LoRA für den Anime-Stil? Auswahl
   gemeinsam nach Lizenz und Probe, nicht aus dem Gedächtnis.
 - OF-LB-10: Buzz-Budget je Lauf und je Band (Obergrenze im
-  Skript), und wer kauft Buzz/Mitgliedschaft (Rinaldo selbst,
+  Skript), und wer kauft Buzz/Mitgliedschaft (unclesrouge selbst,
   keine Wallet über Muse)?
 - OF-LB-11: Sichtbarkeit im Civitai-Konto privat stellen,
-  bevor die Probe läuft — erledigt Rinaldo im Konto?
+  bevor die Probe läuft — erledigt unclesrouge im Konto?
 
 ### 15.8 Aufgaben (zusätzlich zu Abschnitt 13)
 
@@ -532,7 +532,7 @@ Bild-Schritt wechselt. So bleibt der lokale Weg später offen.
 | Code | Aufgabe | Status | Abnahme |
 |---|---|---|---|
 | LB-09 | Civitai-Konto/Buzz/Sichtbarkeit klären (OF-LB-07, 10, 11) | offen | Angaben im Konzept ergänzt |
-| LB-10 | Probe C1: 3 Bilder Band 3 §248–280 per Civitai CLI, Kosten notieren | offen | Kontaktbogen + Buzz je Bild, Rinaldos Abnahme |
+| LB-10 | Probe C1: 3 Bilder Band 3 §248–280 per Civitai CLI, Kosten notieren | offen | Kontaktbogen + Buzz je Bild, unclesrouges Abnahme |
 | LB-11 | Backend `--backend civitai` (C2 API) in `tools/bilder_lokal.py` inkl. Budget-Stopp | offen | Trockenlauf: Schätzung ohne Ausgabe, 1 Testbild |
 | LB-12 | Serie erst nach LB-10-Abnahme: Rest §248–280, Register schließen | offen | Band 3 280/280, Kosten im Register |
 
@@ -551,7 +551,7 @@ Die beiden Quellen stehen in Anhang A und B **im Wortlaut**. Die Tabellen haken 
 
 | Aussage | Wo |
 |---|---|
-| Nur Recherche, nichts umsetzen ohne Rinaldos Wort | Kopf, A |
+| Nur Recherche, nichts umsetzen ohne unclesrouges Wort | Kopf, A |
 | Vorbild: Bild-Werkzeuge aus dem Tai-Chi-Projekt (privat) | A |
 | Civitai-Kommandozeilenprogramm am PC, eigenes Konto | 15.2, A |
 | Liste mit einem Prompt je Zeile, Stapellauf für fehlende Bilder | A (15.3 schickt einzeln, siehe W3) |
@@ -561,7 +561,7 @@ Die beiden Quellen stehen in Anhang A und B **im Wortlaut**. Die Tabellen haken 
 | SDXL 4 Buzz, MuseImage 13 Buzz je Bild; 950 Bilder 3.800 / 12.350 Buzz | A (siehe W1) |
 | 1.000 Buzz ≈ 1 USD; Werte aus Tai-Chi-Läufen, vor Kauf prüfen | A, 15.1 |
 | Fehlversuche, Neuerzeugung, Referenzbilder kosten extra | A |
-| Gleiche Figur: Referenzbilder; laut Rinaldo im Tai-Chi-Projekt erprobt | A (siehe W4) |
+| Gleiche Figur: Referenzbilder; laut unclesrouge im Tai-Chi-Projekt erprobt | A (siehe W4) |
 | Stil muss zu den vorhandenen Bildern passen | 11, A |
 | Moderationsfilter kann Prompts sperren | 15.3, 15.5, A |
 | CV-01 bis CV-04 | A (siehe W2, W3) |
@@ -600,11 +600,11 @@ Die beiden Quellen stehen in Anhang A und B **im Wortlaut**. Die Tabellen haken 
 
 ## Konzept: Bilder über Civitai statt über den Muse-Agenten (31.12.2026)
 
-Stand: nur Recherche, **nichts umsetzen, bis Rinaldo es sagt.**
-Vorbild: Bild-Werkzeuge aus Rinaldos Tai-Chi-Projekt (privat).
+Stand: nur Recherche, **nichts umsetzen, bis unclesrouge es sagt.**
+Vorbild: Bild-Werkzeuge aus unclesrouges Tai-Chi-Projekt (privat).
 
 ### Verfahren
-- Civitai-Kommandozeilenprogramm auf Rinaldos PC, angemeldet mit seinem Konto.
+- Civitai-Kommandozeilenprogramm auf unclesrouges PC, angemeldet mit seinem Konto.
 - Eine Liste mit einem Prompt je Zeile, ein Stapellauf erzeugt die fehlenden Bilder. Erst Probelauf, dann echt, mit Kostenlimit.
 - Verbraucht **keine Muse-Tokens**, sondern Buzz (Civitai-Guthaben).
 - „MuseImage“ ist dort der Name eines Bildmodells, nicht der Agent Muse.
@@ -619,13 +619,13 @@ Vorbild: Bild-Werkzeuge aus Rinaldos Tai-Chi-Projekt (privat).
 Fehlversuche, Neuerzeugungen und Referenzbilder kosten zusätzlich.
 
 ### Risiken
-- Gleiche Figur über viele Bilder: mit Referenzbildern arbeiten. Im Tai-Chi-Projekt geschah das bereits (Angabe Rinaldo), nicht neu untersuchen.
+- Gleiche Figur über viele Bilder: mit Referenzbildern arbeiten. Im Tai-Chi-Projekt geschah das bereits (Angabe unclesrouge), nicht neu untersuchen.
 - Stil muss zu den vorhandenen Bildern passen.
 - Moderationsfilter kann einzelne Prompts sperren.
 
 ### Aufgaben
 - CV-01 Claude: aus den Registern die Prompt-Liste und das Stapelskript bauen (33 Gegenseite zuerst).
-- CV-02 Rinaldo: Probe mit 6 Bildern, je Modell 3, eine Figur mehrfach.
+- CV-02 unclesrouge: Probe mit 6 Bildern, je Modell 3, eine Figur mehrfach.
 - CV-03 Gemeinsam: Stil und Figurentreue prüfen, Modell wählen.
 - CV-04 Rest erzeugen, ins Git, einbauen.
 
@@ -655,7 +655,7 @@ Offen: Grafikkarte und Grafikspeicher (VRAM).
 
 ## Modellvergleich 31.12. (Gegenseite, Abschnitt 248)
 
-Gleicher deutscher Prompt, Civitai-Generator, Test von Rinaldo. Je ein Bild pro Modell, also ein Anhaltspunkt, keine Messreihe.
+Gleicher deutscher Prompt, Civitai-Generator, Test von unclesrouge. Je ein Bild pro Modell, also ein Anhaltspunkt, keine Messreihe.
 
 | Modell | Buzz | Format | Ergebnis |
 |---|---|---|---|
@@ -677,7 +677,7 @@ Gleicher deutscher Prompt, Civitai-Generator, Test von Rinaldo. Je ein Bild pro 
 - Referenzbilder der Figuren mitgeben (Pablo sieht zwischen den Muse-Bildern verschieden aus).
 - FLUX-Probe nicht als Urteil über FLUX werten: mögliche Ursachen (langer deutscher Erzählsatz, LoRAs) sind nicht geprüft.
 
-## 17. Programmaufbau: Worker und Module (Vorgabe Rinaldo, 31.12.)
+## 17. Programmaufbau: Worker und Module (Vorgabe unclesrouge, 31.12.)
 
 Nur Konzept, noch kein Code. Dieser Abschnitt ersetzt den Aufbau als ein Skript aus Abschnitt 7; die Regeln dort (nicht überschreiben, höchstens 1 Wiederholung, Probe, kein Commit aus dem Programm) gelten weiter.
 
@@ -728,7 +728,7 @@ Worker
 
 ### 17.4 Vor dem Bauen zu klären
 
-- **Kinder: entschieden (Rinaldo, 31.12.):** Kinder, die im Text vorkommen, dürfen ins Bild, altersgerecht als Kinder; alle anderen Figuren erwachsen.
+- **Kinder: entschieden (unclesrouge, 31.12.):** Kinder, die im Text vorkommen, dürfen ins Bild, altersgerecht als Kinder; alle anderen Figuren erwachsen.
 - DeepSeek: Kommandozeile oder API-Schlüssel?
 - Civitai CLI: Kann sie Muse Image und Referenzbilder? (nicht geprüft; sonst Civitai-API, Abschnitt 15.2)
 - Format: Abschnitte 5 und 7 nennen 1600×768 (quer), inzwischen gilt Hochformat. Zielgröße festlegen.
@@ -767,7 +767,7 @@ Schalter `--prompts`:
 3. **Figurenliste unvollständig:** In der Registerzeile 248 fehlt Sibila. Das Modul `figuren` muss den Abschnittstext mitprüfen.
 4. **Format:** Abschnitte 5 bis 7 nennen 1600×768 quer, gewünscht ist Hochformat.
 5. **Civitai CLI** (Doku, nicht selbst getestet): Referenzbilder gehen mit `--image`, verlangen aber `--ecosystem`; nicht jedes nimmt Referenzen, zu viele werden stillschweigend abgeschnitten. Ob Muse Image über die CLI geht, ist offen. Einen Seed gibt es nur über den Roh-Eingang, nicht als Schalter.
-6. **Bildprüfung fehlt:** Kein Modul sieht das Bild. Abnahme bleibt bei Rinaldo; ein lokaler Kontaktbogen kostet keine Tokens.
+6. **Bildprüfung fehlt:** Kein Modul sieht das Bild. Abnahme bleibt bei unclesrouge; ein lokaler Kontaktbogen kostet keine Tokens.
 7. **Drei ältere Aufgabenlisten** (13, 15.8, 17.5) überschneiden sich. Gültig ist nur 18.3.
 
 ### 18.3 Aufgabenliste
@@ -783,13 +783,13 @@ Schalter `--prompts`:
 | P-07 | Module `referenzen`, `bild`, `register`, Budget-Stopp, Neustart | 3 Bilder Band 3 aus der Liste | offen |
 | P-08 | Module `text`, `figuren`, `ort`, `stil` | Arbeitsdatei für 3 Abschnitte geprüft | offen |
 | P-09 | DeepSeek-Zugang klären, Modul `prompt_deepseek` | 3 Prompts abgenommen | offen |
-| P-10 | Probe 3 Bilder Band 4/5 über DeepSeek | Abnahme Rinaldo | offen |
+| P-10 | Probe 3 Bilder Band 4/5 über DeepSeek | Abnahme unclesrouge | offen |
 | P-11 | Kontaktbogen lokal, `build_bilder.bat` | Start per Doppelklick | offen |
 | P-12 | Serie nach Freigabe, danach Upload getrennt (Abschnitt 10) | Dateizahl = Register | offen |
 
 Reihenfolge: Zuerst der Weg über die Liste (P-01 bis P-07), er braucht kein DeepSeek. Danach der DeepSeek-Weg.
 
-## 19. Grundlage: vorhandenes Programm aus `taichi-book` (Vorgabe Rinaldo, 31.12.)
+## 19. Grundlage: vorhandenes Programm aus `taichi-book` (Vorgabe unclesrouge, 31.12.)
 
 Das Bildprogramm wird nicht neu geschrieben, sondern aus `firulais/taichi-book` übernommen (privates Repo, `tools/civitai/` und `tools/bildschleife/`).
 
@@ -809,7 +809,7 @@ Anzupassen: Eingabe ist das Register statt eines Ordners; mehrere `--image` je A
 
 ## 20. Umsetzung und Entscheidungen (31.12.)
 
-Auftrag Rinaldo: alle Punkte abarbeiten, die bestmöglichen Entscheidungen treffen und hier dokumentieren. Programm: `tools/bildprogramm/` (Bedienung in `LIESMICH.md`). Wo dieser Abschnitt früheren Abschnitten widerspricht, gilt er.
+Auftrag unclesrouge: alle Punkte abarbeiten, die bestmöglichen Entscheidungen treffen und hier dokumentieren. Programm: `tools/bildprogramm/` (Bedienung in `LIESMICH.md`). Wo dieser Abschnitt früheren Abschnitten widerspricht, gilt er.
 
 ### 20.1 Entscheidungen (von Claude, änderbar)
 
@@ -827,7 +827,7 @@ Auftrag Rinaldo: alle Punkte abarbeiten, die bestmöglichen Entscheidungen treff
 | Netzfehler | Wiederholung nur, wenn nichts eingereicht war; sonst `--neu-senden` nach Kontrolle auf civitai.com | nicht doppelt bezahlen |
 | Stopp | 3 Fehler hintereinander, fehlende Anmeldung oder Guthaben | |
 | Register | Protokoll in `bilder/LAUF-BILDPROGRAMM.md`; nur die Gegenseite bekommt den Status | Register Band 4/5 haben keine Status-Spalte |
-| Bildprüfung durch DeepSeek | nicht gebaut; Kontaktbogen und Rinaldos Abnahme | spart Kosten |
+| Bildprüfung durch DeepSeek | nicht gebaut; Kontaktbogen und unclesrouges Abnahme | spart Kosten |
 | Band 4 PANO | die rund 228 wiederverwendeten Ausschnitte bleiben | nichts ersetzen ohne Freigabe |
 
 ### 20.2 Umfang
@@ -849,11 +849,11 @@ Auftrag Rinaldo: alle Punkte abarbeiten, die bestmöglichen Entscheidungen treff
 | P-02 | **offen:** echtes Testbild |
 | P-03, P-04, P-05, P-06, P-08, P-11 | erledigt (P-11: `.bat` unter Windows ungetestet) |
 | P-07, P-09 | gebaut, mit Schein-Diensten getestet; echter Lauf offen |
-| P-10, P-12 | **offen:** braucht Rinaldos Rechner, Buzz und Abnahme |
+| P-10, P-12 | **offen:** braucht unclesrouges Rechner, Buzz und Abnahme |
 
 ### 20.5 Nachtlauf (31.12.)
 
-Vorgabe Rinaldo: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unterbrechung. Umgesetzt mit `--satz alle --nacht` und `nacht_alle.bat`: eine Bestätigung zu Beginn, Grenze 10.000 Buzz, bei Fehlerserien warten statt abbrechen. Vor dem ersten Nachtlauf je 3 Bilder aus der Liste und über DeepSeek abnehmen. `alle` enthält auch g2 (derzeit nichts offen).
+Vorgabe unclesrouge: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unterbrechung. Umgesetzt mit `--satz alle --nacht` und `nacht_alle.bat`: eine Bestätigung zu Beginn, Grenze 10.000 Buzz, bei Fehlerserien warten statt abbrechen. Vor dem ersten Nachtlauf je 3 Bilder aus der Liste und über DeepSeek abnehmen. `alle` enthält auch g2 (derzeit nichts offen).
 
 
 
@@ -867,7 +867,7 @@ Vorgabe Rinaldo: alle Sätze (g3, b4-pano, b4-aleph, b5-pano, b5-aleph) ohne Unt
 
 - Gleiche Ecosystem-Kennung `MuseImage`, Version 3521840 (v1 = 3291238, Standard). `--checkpoint` geht nicht (404 "Missing model file"), daher: `--print-input`, `model.id` eintragen, mit `--input` senden.
 - Referenzbilder: v1 bis 4, v2 bis 10.
-- Angaben von der Modellseite (von Rinaldo, 01.01.2027): eigene Version auf der Seite; Seitenverhältnis frei von 1:4 bis 4:1; rund 2,4 Megapixel (4:5 ergibt 1392×1728); Bearbeitung mit bis zu 10 statt 4 Referenzbildern.
+- Angaben von der Modellseite (von unclesrouge, 01.01.2027): eigene Version auf der Seite; Seitenverhältnis frei von 1:4 bis 4:1; rund 2,4 Megapixel (4:5 ergibt 1392×1728); Bearbeitung mit bis zu 10 statt 4 Referenzbildern.
 - Offen: Die freie Wahl des Formats gilt laut Quellcode nicht, sobald Referenzen mitgehen. Bis zu 10 Referenzen sind möglich, eingestellt sind 4 (`max_referenzen`); eine Erhöhung vorher an wenigen Bildern testen (Kosten je Bild dann prüfen).
 - Mit Referenzbildern ignoriert Civitai bei beiden `--aspect-ratio` und leitet das Format aus den Referenzen ab. Referenzen lokal auf 2:3 zuschneiden. Auffüllen mit Grau brachte Hochformat, aber bei einigen Bildern graue Balken oben und unten.
 - Test: `python worker.py --satz g3 --probe 1 --echt --muse2` (erfolgreich 31.12.: Hochformat, 13 Buzz, 240 s je Bild)

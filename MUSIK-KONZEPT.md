@@ -1,8 +1,8 @@
 # Musik zu Open or Burn — Human Sphere, Fraktionen, Akte
 
-Entscheidung Rinaldo 2026-12-28: **Hörbuch Weg C** (eigene Ambient-Loops
+Entscheidung unclesrouge 2026-12-28: **Hörbuch Weg C** (eigene Ambient-Loops
 je Akt, im Spieler mit Lautstärke und Ducking unter der Stimme),
-**Roman Weg A** (Spotify-Playlists, die Rinaldo selbst zusammenstellt
+**Roman Weg A** (Spotify-Playlists, die unclesrouge selbst zusammenstellt
 und deren Links als Embed auf der Roman-Seite landen).
 
 ## Was man in der Human Sphere hört
@@ -87,7 +87,7 @@ und NA2: alles gemischt, was in der Bar läuft, in der man gerade sitzt.
 
 ## Spotify-Playlists je Akt (Roman, Weg A)
 
-Rinaldo stellt fünf öffentliche Playlists zusammen, Muse baut die
+unclesrouge stellt fünf öffentliche Playlists zusammen, Muse baut die
 Embeds am Aktanfang der Roman-Seite ein. Ziel: 30–45 Minuten je Akt,
 instrumental oder wenig Gesang, keine Lautstärke-Sprünge.
 
@@ -106,7 +106,7 @@ instrumental oder wenig Gesang, keine Lautstärke-Sprünge.
   danach stiller Ausklang, ein Bossa-Stück als Rückkehr nach Porto Azul.
 
 Dazu optional je Fraktion eine eigene Playlist für die Charaktere-Seite,
-wenn Rinaldo will.
+wenn unclesrouge will.
 
 ## Ambient-Loops je Akt (Hörbuch, Weg C)
 
@@ -129,10 +129,10 @@ Loop etwa zwei Minuten, nahtlos.
 
 ## Playlists je Akt — konkrete Titellisten (Muse erstellt, 2026-12-28)
 
-Rinaldo: „Du erstellst aufgrund deiner Recherche die Listen.“
-Muse erstellt die fünf Playlists in Rinaldos Spotify-Konto
+unclesrouge: „Du erstellst aufgrund deiner Recherche die Listen.“
+Muse erstellt die fünf Playlists in unclesrouges Spotify-Konto
 (Verbindung nötig). Der Connector darf nur private Playlists
-ändern, also entstehen sie privat; Rinaldo stellt sie in der
+ändern, also entstehen sie privat; unclesrouge stellt sie in der
 Spotify-App je mit einem Tippen auf öffentlich, erst dann spielen
 die Embeds für Besucher. Danach Embeds am Aktanfang der Roman-Seite.
 

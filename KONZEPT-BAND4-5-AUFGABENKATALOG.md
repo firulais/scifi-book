@@ -6,7 +6,7 @@ Grundlagen: `KONZEPT-SAMMLUNG-ARBEITSLISTE.md` (Codes SF-00 bis SF-05,
 SF-K01 bis SF-K14), `hoerbuch-build/KONZEPT-FOLGEBAENDE.md`,
 `hoerbuch-build/KONZEPT-BAND4.md`, `hoerbuch-build/KONZEPT-BAND5.md`,
 `hoerbuch-build/KONZEPT-ARMY-LISTEN.md`, `hoerbuch-build/KONZEPT-HOERBUCH.md`.
-Arbeitsregel wie bisher: Konzept, offene Fragen mit Rinaldo klären,
+Arbeitsregel wie bisher: Konzept, offene Fragen mit unclesrouge klären,
 dann ohne weitere Fragen abarbeiten. Codes stabil, nicht umnummerieren,
 nicht wiederverwenden. Status und Datum bei jeder Änderung nachtragen.
 
@@ -20,10 +20,10 @@ nicht wiederverwenden. Status und Datum bei jeder Änderung nachtragen.
 | Charakterbuch | Erweiterung statt neues Buch: jede neue Figur voll (Name, Werdegang gut/schlecht und warum sie statt Kollege, Hierarchie drei Stufen über/unter bzw. Abhängigkeiten, „Roman: <Bandtitel>:“, Freizeit, Zeitlinie-Abschnitt), 3 Bilder je Figur (Referenz/Stimmung/Freizeit), Hierarchie-Namen verlinkt |
 | Army-Listen | 5 Missionen × 2 Teams × 2 Punktgrößen (300 und 150) = 20 Listen je Band in `LISTEN.json` (Code, Punkte, SWC, Datum, Army-Version), QR im PDF, Knopf + Code in HTML; jedes Listenmitglied bekommt ein volles Charakter-Sheet, gleiche Figur nur ein Sheet |
 | Bilder | 1 Stimmungsbild je Abschnitt (280 je Track) mit Bildunterschrift, Figuren-Referenzbilder bei der Erzeugung mitgeben, Bildregister führen |
-| Hörbuch | Form C Hybrid je Track: 280 Snippets (Haupttext + Entscheidungs-Outro getrennt), Phase 1 Haupttrack 100, Phase 2 Rest 180, Auto-weiter, Spieler mit Text-mitlesen, Auswirkungen, Missions-Zwischenkapiteln, Figuren-Chips; Build lokal bei Rinaldo (`build.bat`), nicht bei Muse |
+| Hörbuch | Form C Hybrid je Track: 280 Snippets (Haupttext + Entscheidungs-Outro getrennt), Phase 1 Haupttrack 100, Phase 2 Rest 180, Auto-weiter, Spieler mit Text-mitlesen, Auswirkungen, Missions-Zwischenkapiteln, Figuren-Chips; Build lokal bei unclesrouge (`build.bat`), nicht bei Muse |
 | Web | Aus denselben `.md` wie die PDFs: Startseite mit Online- und PDF-Knöpfen (Seitenzahl/Größe), Roman je Track, Missionen, Charaktere mit Suche/Filter, Hörbuch-Spieler, Gelesen-Marker, Zustandsblatt automatisch, Erstvorkommen-Register mit Sprunglinks, Lesezeit je Akt, Lightbox überall, dunkel/hell, Handy lesbar |
 | PDF | Roman je Track, Missionsbuch, Charakterbuch neu; US Letter zweispaltig 11 pt, Fraktionsfarbe nur Schrift/Linien, Bildunterschriften, Fan-Hinweis, keine Produktionsreste, Roman-PDF für GitHub unter 25 MB |
-| Upload | Alles einzeln ins Repository `firulais/scifi-book`, keine ZIP im Repository, HTML unter `docs/`; Upload-Liste je Band, Dateizahl gegen Liste prüfen; Veröffentlichung nur auf Rinaldos ausdrückliches Wort |
+| Upload | Alles einzeln ins Repository `firulais/scifi-book`, keine ZIP im Repository, HTML unter `docs/`; Upload-Liste je Band, Dateizahl gegen Liste prüfen; Veröffentlichung nur auf unclesrouges ausdrückliches Wort |
 
 ## 2. Ist-Stand Band 4/5 (gezählt 2026-12-29)
 
@@ -44,7 +44,7 @@ nicht wiederverwenden. Status und Datum bei jeder Änderung nachtragen.
 
 - B45-00.01 Umfang entscheiden: 280 Abschnitte **je Track** wie Band 1
   (560 je Band, dieser Katalog) oder 280 je Band wie Band 2/3.
-  Status: offen, Schranke vor B4-02/B5-02. Abnahme: Rinaldos Entscheidung
+  Status: offen, Schranke vor B4-02/B5-02. Abnahme: unclesrouges Entscheidung
   hier und in `KONZEPT-BAND4.md`/`KONZEPT-BAND5.md` eingetragen.
 - B45-00.02 Titel bestätigen: Band 4 „No Orders“, Band 5 „The Licence“
   (in Umsetzungs-Bibeln gesetzt, in `KONZEPT-BAND4.md` B4-06 noch offen).
@@ -55,7 +55,7 @@ nicht wiederverwenden. Status und Datum bei jeder Änderung nachtragen.
   „Vorschläge, noch nicht entschieden“, Bibel setzt sie als Default.
   Status: offen. Abnahme: je Frage entschieden/verworfen vermerkt,
   Konzept und Bibel widersprechen sich nicht mehr.
-- B45-00.04 Gesamtfreigabe Band 4/5 durch Rinaldo (wie SF-00.08).
+- B45-00.04 Gesamtfreigabe Band 4/5 durch unclesrouge (wie SF-00.08).
   Status: offen. Abnahme: Freigabe mit Datum hier eingetragen; vorher
   nur Konzepte/Kataloge, keine Manuskript-Erweiterung.
 - B45-00.05 Reihenfolge festhalten: Text → Prüfung → Charakterbuch/Army
@@ -168,7 +168,7 @@ nicht wiederverwenden. Status und Datum bei jeder Änderung nachtragen.
   Online-/PDF-Knöpfen, `roman4.html`, `roman4-aleph.html`,
   `missionen4.html`, `charaktere4.html`, Figuren-Chips je Abschnitt,
   Lightbox, Gelesen-Marker, Lesezeit je Akt, Spotify-Embeds je Akt
-  (Playlists stellt Rinaldo zusammen). Status: teilweise (Vorstufe
+  (Playlists stellt unclesrouge zusammen). Status: teilweise (Vorstufe
   100 Abschnitte in `pages-upload/docs/`). Abnahme: live wie Leser auf
   Handy und PC durchgeklickt, keine internen Konzepttexte, keine
   veralteten Titel/Zähler.
@@ -183,7 +183,7 @@ nicht wiederverwenden. Status und Datum bei jeder Änderung nachtragen.
   Bilder, HTML `docs/`, PDFs `docs/pdf/`, Tools), einzeln hochladen,
   keine ZIP. Status: teilweise (`band4/UPLOAD-LISTE.md` Vorstufe).
   Abnahme: Dateizahl hochgeladen = Liste, Live-Seite geprüft,
-  Commit ≠ Release ≠ Publikation; Publikation nur auf Rinaldos Wort.
+  Commit ≠ Release ≠ Publikation; Publikation nur auf unclesrouges Wort.
 
 ### Phase B4-10 Hörbuch (ganz hinten, nach Text-Freeze)
 - B4-10.01 Hörbuch-Manuskript je Track aus Roman erzeugen
@@ -195,8 +195,8 @@ nicht wiederverwenden. Status und Datum bei jeder Änderung nachtragen.
   Missions-Zwischenkapitel, Figuren-Chips, Ambient-Loops je Akt).
   Status: offen/wartend. Abnahme: Default läuft 1–280 über 100
   Abschnitte, Abbiegen möglich, Weiterhören lokal gespeichert.
-- B4-10.03 Lokaler Build bei Rinaldo: Phase 1 Haupttrack 100 je Track,
-  Prüfung durch Rinaldo, Phase 2 Rest 180 je Track; eine kopierbare
+- B4-10.03 Lokaler Build bei unclesrouge: Phase 1 Haupttrack 100 je Track,
+  Prüfung durch unclesrouge, Phase 2 Rest 180 je Track; eine kopierbare
   Zeile (`build.bat`). Status: wartend (SF-K14-Regel).
   Abnahme: Dauerprüfung/Stichproben, ehrlich „nicht Satz für Satz
   gegengehört“, keine Audiodateien/Cache/Modelle im Git.
@@ -293,7 +293,7 @@ Unterschiede und Ist-Stand:
   Status: offen/wartend. Abnahme: 280 Snippets je Track.
 - B5-10.02 Spieler-Seiten `hoerbuch5.html` / `hoerbuch5-aleph.html`,
   Ambient je Akt. Status: offen/wartend. Abnahme: wie B4-10.02.
-- B5-10.03 Lokaler Build bei Rinaldo, Phase 1 Haupttrack 100 je Track,
+- B5-10.03 Lokaler Build bei unclesrouge, Phase 1 Haupttrack 100 je Track,
   Phase 2 Rest 180 je Track. Status: wartend (SF-K14-Regel).
   Abnahme: wie B4-10.03.
 

@@ -1,6 +1,6 @@
 # Konzept: Charakterkarten mit Einsätzen, Umfeld und Zusammenspiel
 
-Stand 2027-01-01 (Claude, nach Vorgabe Rinaldo). **Nur Konzept, Umsetzung erst auf Rinaldos Wort.**
+Stand 2027-01-01 (Claude, nach Vorgabe unclesrouge). **Nur Konzept, Umsetzung erst auf unclesrouges Wort.**
 
 ## 1. Ziel
 
@@ -86,7 +86,7 @@ Auftretens, Änderungen späterer Bände sind zugeklappt („Ab Band 3, verrät 
 - [x] CK-11 Karten 202 (Pater Anselm Riva) und 203 (Vera Lindqvist) aus den Blättern in `band5/FIGUREN.md`.
   Offen: Bilder (Ausweisbild, Referenz, Stimmung, Freizeit) entstehen lokal
 - [x] CK-03 Muster in `MUSTER-UMFELD.md` (Andrade, Braga, Ibarra, Mara)
-- [x] CK-04 Muster freigegeben (Rinaldo 2027-01-01)
+- [x] CK-04 Muster freigegeben (unclesrouge 2027-01-01)
 - [x] CK-05 Alle Ketten in `charakterbuch/HIERARCHIEN.md` (12 Ketten)
 - [x] CK-06 Prüfen beim Bauen: Meldung „Figuren ohne Kette“. Die Gegenrichtung stimmt von selbst, weil
   „Über mir“ und „Unter mir“ aus demselben Baum kommen
@@ -97,7 +97,7 @@ Auftretens, Änderungen späterer Bände sind zugeklappt („Ab Band 3, verrät 
 
 Reihenfolge: CK-01 und CK-02 zuerst, sie brauchen keine neuen Texte.
 
-## 8. Entschieden (Rinaldo 2027-01-01)
+## 8. Entschieden (unclesrouge 2027-01-01)
 
 1. Die Übersicht der Hierarchien wird eine eigene Seite.
 2. Spätere Wendungen sind zugeklappt, mit Spoilerwarnung (wie Abschnitt 6).

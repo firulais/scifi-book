@@ -1,6 +1,6 @@
 # Erstvorkommen-Register — Welt spielerisch näherbringen
 
-Regel Rinaldo 2026-12-28: Erstvorkommen Begriff/Gewohnheit/Einheit/Ort/Waffe als eigener lockerer Absatz im Roman, überspringbar für Kenner, keine trockene Beschreibung. Jeder Begriff nur einmal so eingeführt.
+Regel unclesrouge 2026-12-28: Erstvorkommen Begriff/Gewohnheit/Einheit/Ort/Waffe als eigener lockerer Absatz im Roman, überspringbar für Kenner, keine trockene Beschreibung. Jeder Begriff nur einmal so eingeführt.
 
 Regel Hauptweg (2026-12-28): Maßgeblich ist die erste Nennung auf dem Hauptweg (erste Entscheidung je Abschnitt, 100 Abschnitte von §1 bis §280). Fällt ein Begriff dort, bevor der bisherige Einführungsabsatz erreicht wird — oder liegt dieser abseits des Hauptwege —, steht die lockere Erklärung bereits an der ersten Hauptweg-Nennung; mehrere Begriffe im selben Abschnitt sind in einem Absatz gebündelt. Spätere Einführungsabsätze bleiben als Vertiefung stehen (Wiederholung nur leicht gekürzt, wo sie sonst fast wortgleich doppelt stand: §31, §32, §94). Spoiler-Regel bleibt: Shasvastii-Name erst §113, keine Sshae/Vorn/Ithil/EI-Erklärung davor.
 

@@ -1,6 +1,6 @@
 # Konzept Startseite — zwei Bände, eine Reihe
 
-Stand 2026-12-28. Rinaldo: „Die Startseite passt so nicht mehr.“
+Stand 2026-12-28. unclesrouge: „Die Startseite passt so nicht mehr.“
 Befund am Screenshot: Drei Titelbilder Band 1 untereinander, dann
 Karten Roman/Missionsbuch/Charakterbuch/Hörbuch, darunter angehängt
 Paper Flag Roman und Missionen. Veraltete Angaben: Charakterbuch

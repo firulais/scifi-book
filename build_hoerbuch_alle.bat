@@ -5,7 +5,7 @@ cd /d "%~dp0"
 title Alle Hoerbuecher bauen - Open or Burn
 rem Baut alle Hoerbuecher Band 1-5, Nachtlauf. Baut nur.
 rem Sichert jedes Hoerbuch als Commit, laedt aber nur mit /hochladen hoch.
-rem ALLES, alle Tracks (Rinaldo 2026-12-29): Band 1 PanO + Shasvastii,
+rem ALLES, alle Tracks (unclesrouge 2026-12-29): Band 1 PanO + Shasvastii,
 rem Band 2, Band 3, Band 4 PanO + ALEPH, Band 5 PanO + ALEPH.
 rem Reihenfolge, damit ueber Nacht zuerst das Wichtigste fertig ist:
 rem  Schritt 1: Neuvertonung geaenderter Abschnitte Band 1-3 (149).

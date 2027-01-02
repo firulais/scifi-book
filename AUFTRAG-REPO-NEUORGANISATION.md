@@ -6,7 +6,7 @@ Stand 02.01.2027. Diese Datei ist der Einstieg für einen neuen Chat.
 
 Das Repository soll so aufgeräumt sein, dass man sich auch bei weiteren Bänden auskennt: klare Ordner, wenige Dateien im Hauptordner, gleiche Namen für gleiche Dinge.
 
-**Zuerst nur analysieren und vorschlagen. Nichts verschieben, umbenennen oder löschen, bis Rinaldo es freigibt.**
+**Zuerst nur analysieren und vorschlagen. Nichts verschieben, umbenennen oder löschen, bis unclesrouge es freigibt.**
 
 ## Das Projekt
 
@@ -16,10 +16,10 @@ Das Repository soll so aufgeräumt sein, dass man sich auch bei weiteren Bänden
 
 ## Regeln für die Zusammenarbeit
 
-- Deutsch, kurze Antworten (Rinaldo liest oft am Handy). Lesertexte ohne Insiderwissen.
+- Deutsch, kurze Antworten (unclesrouge liest oft am Handy). Lesertexte ohne Insiderwissen.
 - **Claude baut nichts** (kein `tools/baue.py`, kein Test-Bau). Nur Quellen ändern, committen, pushen. Gebaut und veröffentlicht wird lokal unter Windows.
 - `docs/` nie von Hand ändern und nicht selbst committen.
-- Keine Unteragenten, außer Rinaldo verlangt es. Guthaben sparen.
+- Keine Unteragenten, außer unclesrouge verlangt es. Guthaben sparen.
 - Muse (ein zweiter KI-Helfer) arbeitet zeitweise mit. Vor dem Schreiben `git pull`. Übergaben stehen in `UEBERGABE.md`, der oberste Eintrag gilt.
 
 ## Befund
@@ -52,7 +52,7 @@ Das Repository soll so aufgeräumt sein, dass man sich auch bei weiteren Bänden
 3. Welche Programme dafür angepasst werden müssen.
 4. Vorschlag, wohin Ton und große Bilder kommen.
 5. Aufgabenliste in kleinen Schritten, jeder einzeln prüfbar.
-6. Offene Entscheidungen für Rinaldo, wenige und klar.
+6. Offene Entscheidungen für unclesrouge, wenige und klar.
 
 ## Zum Einlesen
 

@@ -1,10 +1,10 @@
 # Army-Listen: Besetzung aller Bände
 
-Stand: 2026-12-28. Grundlage: `KONZEPT-ARMY-LISTEN.md` und die drei Missionsbücher. Entscheidung Rinaldo: alle Bände, je Mission 300 und 150 Punkte, QR-Code im PDF.
+Stand: 2026-12-28. Grundlage: `KONZEPT-ARMY-LISTEN.md` und die drei Missionsbücher. Entscheidung unclesrouge: alle Bände, je Mission 300 und 150 Punkte, QR-Code im PDF.
 
 **Umfang: 3 Bände × 5 Missionen × 2 Teams × 2 Punktgrößen = 60 Listen.** Je Mission/Team eine Tabelle: Spalte 300 = in der 300er-Liste, Spalte 150 = in der 150er-Kernliste. Die 150er-Liste ist die Kernbesetzung, die 300er dieselbe Kernbesetzung plus Verstärkung.
 
-Nur Einheitenname/Rolle als Vorschlag. Keine Punktwerte, keine Profile, keine Army-Codes in dieser Datei — Punkte, SWC und Codes entstehen beim Bauen in der offiziellen Infinity Army. Wo eine Einheit in der gewählten Armee nicht verfügbar ist, nimmt Rinaldo die nächstliegende Rolle und vermerkt die Abweichung beim Code. Auto-Player und Zivilisten sind Marker/HVT, keine eigene Liste. Kinder (Noa) sind nie Spielfiguren und nie Ziele.
+Nur Einheitenname/Rolle als Vorschlag. Keine Punktwerte, keine Profile, keine Army-Codes in dieser Datei — Punkte, SWC und Codes entstehen beim Bauen in der offiziellen Infinity Army. Wo eine Einheit in der gewählten Armee nicht verfügbar ist, nimmt unclesrouge die nächstliegende Rolle und vermerkt die Abweichung beim Code. Auto-Player und Zivilisten sind Marker/HVT, keine eigene Liste. Kinder (Noa) sind nie Spielfiguren und nie Ziele.
 
 Hinweis Band 3: Die Nomads-Liste ist Marios Liste mit zwei Lieutenants und 293 Punkten — als Spielliste muss sie regelkonform gebaut werden (ein Lieutenant je Liste); der zweite Lieutenant wird in der 300er-Liste als normale Einheit seiner Art geführt, der Regelbruch bleibt Romanstoff, nicht Spielliste. Welche der beiden Figuren Lieutenant ist, entscheidet die Mission (Lucia: Zugriff/Menschen, Tobias: Abbruch) — Vorschlag: Mission 1, 3, 5 Lucia, Mission 2 und 4 Tobias, jeweils vermerkt.
 
@@ -648,7 +648,7 @@ Marker/Auto-Player (keine eigene Liste): Kholod, O-12, PanO (Auto-Player); Solan
 Marker/Auto-Player (keine eigene Liste): Kholod, O-12, PanO (Auto-Player); Solana Reyes Kapitänin, Schiffsfamilien Zivilisten.
 
 
-## Checkliste für Rinaldo: Listen bauen und Codes zurückgeben
+## Checkliste für unclesrouge: Listen bauen und Codes zurückgeben
 
 Namenskonvention je Liste, exakt so in Infinity Army benennen:
 

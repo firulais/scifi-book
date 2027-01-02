@@ -1,6 +1,6 @@
 # Konzept: Mission fühlt sich nach dem Roman komisch an (2026-12-28)
 
-## Befund Rinaldo
+## Befund unclesrouge
 Mission 1 nennt offen die Shasvastii. Im Roman Akt 1 kommt das Wort für den Leser kaum vor, Mara weiß nichts von ihnen. Nach dem Lesen wirkt die Mission wie ein Spoiler oder wie eine andere Geschichte.
 
 ## Prüfung
@@ -25,7 +25,7 @@ Mission 1 nennt offen die Shasvastii. Im Roman Akt 1 kommt das Wort für den Les
 - M-02 Mission 1 ohne offene Shasvastii, nur Marker?
 - M-03 Gilt für alle Bände, wo zweite Sicht im Roman versteckt ist?
 
-## Erweiterung Rinaldo 2026-12-28: Zwei Geschichten, ein Treffen
+## Erweiterung unclesrouge 2026-12-28: Zwei Geschichten, ein Treffen
 Nur Konzept, keine Umsetzung.
 
 - Geschichte aus Sicht der Shasvastii in eigenen Abschnitten ergänzen.

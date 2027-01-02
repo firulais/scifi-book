@@ -1,6 +1,6 @@
 # Konzept: Mobile Navigation — Lesen ohne halben Bildschirm Menü
 
-Stand: 2026-12-28, von Rinaldo freigegeben („Kompakt: Titel, ☰ Menü, Hell/Dunkel, beim Scrollen weg“) und umgesetzt.
+Stand: 2026-12-28, von unclesrouge freigegeben („Kompakt: Titel, ☰ Menü, Hell/Dunkel, beim Scrollen weg“) und umgesetzt.
 Umsetzung: `docs/assets/style.css` + Block in `docs/assets/app.js` (alle Seiten mit app.js) und
 `docs/assets/nav.js` für die Hörbuch-Seiten (Vorlage `tools/hoerbuch/spieler-vorlage.html` lädt es).
 Breakpoint 760 px, Menü einspaltig, Hell/Dunkel mobil als ◐, Ausblenden nur mobil.
@@ -80,4 +80,4 @@ wieder ein Menü). Nicht empfohlen.
 
 ## Update 2026-12-30: Buch-Menü
 
-Das aufklappbare Menü (bis 760 px) ist nach Rinaldos Freigabe ein Buch-Menü: Kacheln Start, Figuren, Galerie, Zeitlinie, Knopf Weiterlesen (letzter aufgeklappter Abschnitt, erst sichtbar, wenn einer gelesen wurde), je Band eine Karte mit Titelbild und Lesen, Hören, Spielen. Zweispurige Bände haben eine Zeile je Spur. Quelle: `tools/menue.js` (nur dort ändern); neue Bände in der Liste `B` ergänzen. Desktop unverändert.
+Das aufklappbare Menü (bis 760 px) ist nach unclesrouges Freigabe ein Buch-Menü: Kacheln Start, Figuren, Galerie, Zeitlinie, Knopf Weiterlesen (letzter aufgeklappter Abschnitt, erst sichtbar, wenn einer gelesen wurde), je Band eine Karte mit Titelbild und Lesen, Hören, Spielen. Zweispurige Bände haben eine Zeile je Spur. Quelle: `tools/menue.js` (nur dort ändern); neue Bände in der Liste `B` ergänzen. Desktop unverändert.

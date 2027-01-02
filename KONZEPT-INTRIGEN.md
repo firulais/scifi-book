@@ -1,7 +1,7 @@
 # Konzept — Intrigen, Verrat, Nebenfraktionen als Auto-Player
 
 Stand: 2026-12-28. Nur Konzept im .md-Format.
-Rinaldos Vorgabe: In Infinity geht es oft um Intrigen und Verrat, so wie in der aktuellen Welt. In Nebenrollen können andere Fraktionen vorkommen, auch in der Mission, zum Beispiel als Auto-Player. Science Fiction ist immer nur ein Spiegel der aktuellen Situation. Tatsächliche echte Beispiele suchen.
+unclesrouges Vorgabe: In Infinity geht es oft um Intrigen und Verrat, so wie in der aktuellen Welt. In Nebenrollen können andere Fraktionen vorkommen, auch in der Mission, zum Beispiel als Auto-Player. Science Fiction ist immer nur ein Spiegel der aktuellen Situation. Tatsächliche echte Beispiele suchen.
 
 ## Regel für die Reihe
 

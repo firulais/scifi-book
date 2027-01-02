@@ -1,10 +1,10 @@
 # Konzept: Hörbuch Band 4 „No Orders“ und Band 5 „The Licence“ — Vorbereitung
 
 Stand: 2026-12-29. **Nur Vorbereitung, kein Audio erzeugt.**
-Neuvertonung steht ganz hinten (Rinaldo 2026-12-29,
+Neuvertonung steht ganz hinten (unclesrouge 2026-12-29,
 `KONZEPT-NEUVERTOUNG-GEAENDERTE.md`): erst alle Korrekturen
 Band 1–3 und Text-Freeze Band 4/5, dann `build_changed.bat` lokal
-bei Rinaldo. Manuskripte wurden für diese Vorbereitung nur gelesen,
+bei unclesrouge. Manuskripte wurden für diese Vorbereitung nur gelesen,
 nicht geändert (SHA-256 je Quelle in den Haupttrack-Extrakten).
 
 Grundlagen: `KONZEPT-HOERBUCH.md` (Form C Hybrid, Piper offline,
@@ -67,7 +67,7 @@ begründet mit Fortsetzung und erschöpften Einzelstimmen. In
 `baue_hoerbuch.py` (`BAENDER`) und `build_changed.json` stehen die
 Vorschläge als solche markiert; `--stimme` überschreibt sie.
 
-**Hörproben vor jeder Produktion (lokal bei Rinaldo, nicht jetzt):**
+**Hörproben vor jeder Produktion (lokal bei unclesrouge, nicht jetzt):**
 `build.bat probe --band band4` und `--band band4-aleph` erzeugen
 Abschnitt 1 mit allen Kandidaten (jetzt inkl. eva_k, pavoque, mls,
 thorsten_emotional). Prüfen: Klang über 10 Minuten (eva_k x_low),
@@ -168,7 +168,7 @@ O-12). Alle neuen Aussprachen sind Vorschläge für die Hörprobe.
   testen)? Empfehlung: Kontinuität.
 - HB45-03: `build_changed` in einem Lauf (149 + 400) oder erst
   Neuvertonung Band 1–3 hören, dann Band 4/5 Phase 1?
-  Empfehlung: trennen, wenn Rinaldo die Neuvertonung zuerst
+  Empfehlung: trennen, wenn unclesrouge die Neuvertonung zuerst
   prüfen will; die `.bat` läuft sonst durch.
 - HB45-04: June Alvarez / June Park im Roman klären (siehe oben).
 - HB45-05: Ambient-Loops Band 4/5 wie Band 2/3 erzeugen oder
@@ -190,7 +190,7 @@ O-12). Alle neuen Aussprachen sind Vorschläge für die Hörprobe.
 
 ## Nachtrag 2026-12-29: build_all Band 1–5, alle Tracks
 
-Rinaldo: Hörbuch über Nacht für alles, Band 1 bis 5. `build_all.bat`
+unclesrouge: Hörbuch über Nacht für alles, Band 1 bis 5. `build_all.bat`
 ist jetzt der eine Nachtlauf für alle 8 Tracks (Band 1 PanO +
 Shasvastii, Band 2, Band 3, Band 4 PanO + ALEPH, Band 5 PanO +
 ALEPH), Reihenfolge: 1. Neuvertonung geänderter Abschnitte

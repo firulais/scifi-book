@@ -1,6 +1,6 @@
 # Konzept Band 3 — Mara und die Liste
 
-Stand 2026-12-28. Rinaldo: „Konzept für Band 3. Mara bleibt.
+Stand 2026-12-28. unclesrouge: „Konzept für Band 3. Mara bleibt.
 Es geht um die Liste“ plus Drive-Link.
 
 ## Die Liste
@@ -83,7 +83,7 @@ Auto-Player, Classified zählt mit, Maximum 55.
   oder entscheidet der Leser über die Ausgangsstufen?
 - B3-05 Umfang wie Band 1 und 2, 280 Abschnitte?
 
-## Erwachsener, echte Menschen (Rinaldo 2026-12-28)
+## Erwachsener, echte Menschen (unclesrouge 2026-12-28)
 
 > „Konzept für Band 3 gut, noch Erwachsener ausarbeiten. Echte
 > Menschen, kein "Plastik" Menschen, echte Dialoge, echte

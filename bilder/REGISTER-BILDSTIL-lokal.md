@@ -1,6 +1,6 @@
 # Register Bildstil — lokale Arbeitsfassung ab 2026-12-29 23:01
 
-Anweisung Rinaldo: Erst am Ende der kompletten Abarbeitung committen.
+Anweisung unclesrouge: Erst am Ende der kompletten Abarbeitung committen.
 Keine Register-Commits zwischendurch, keine Commits je Akt. Erst wenn
 alle Punkte 1–6 fertig sind, ein einziger Commit in den Branch
 konzept-missionen-spielbar mit dem fertigen Register. Nichts auf main.
@@ -58,7 +58,7 @@ in einem Commit in bilder/REGISTER-BILDSTIL.md im Branch übernehmen.
   Denis fehlt; §273/280 textnah.
 - Band 4 ALEPH damit komplett (Akt 1–5, 50 Knoten).
 - Band 5 PanO Akt 1 §1,7,13,19,25,31,37,43,49,56 erzeugt, kein
-  Kontaktbogen (Rinaldo 2026-12-29: keine Bögen mehr). Mara zivil bis
+  Kontaktbogen (unclesrouge 2026-12-29: keine Bögen mehr). Mara zivil bis
   Eid §37, dann schwere blau-weiße Garde-Rüstung. Vera/Anselm ohne
   Blatt (176/177 im Buch Elias/Noemi), Aussehen inkonsistent §13/§19.
   Buch Icestorm S.3 (§1,7,37,56), HSN3 S.114 nur Rüstungsform §13.
@@ -138,4 +138,4 @@ in einem Commit in bilder/REGISTER-BILDSTIL.md im Branch übernehmen.
 - Band 5 ALEPH damit komplett (Akt 1–5, 50 Knoten).
 - Gesamt: Band 4 PanO/ALEPH, Band 5 PanO/ALEPH je 50 Knotenbilder
   1600×760 lokal; Kontaktbögen nur bis Band 4 ALEPH Akt 5, danach
-  auf Rinaldos Anweisung keine Bögen mehr. Nichts auf main.
+  auf unclesrouges Anweisung keine Bögen mehr. Nichts auf main.

@@ -100,7 +100,7 @@ Jeder Shasvastii-Akt: Alltag der Zelle, Beziehung Sshae–Ithil, Vorn–Vergesse
 
 ## Aufwand und Kosten Schätzung
 - Text A: ca. 70.000 Worte neu, wie ein Band. B: ca. 35.000 Worte.
-- Bilder A: 280, B: 100. Audio lokal bei Rinaldo, 0 Token, Platte ca. 40 MB Phase 1 je Track bei 32 kbit/s.
+- Bilder A: 280, B: 100. Audio lokal bei unclesrouge, 0 Token, Platte ca. 40 MB Phase 1 je Track bei 32 kbit/s.
 - HTML/PDF: Bau-Programme erweitern, kein neuer Bauweg.
 - Credits: Text und Bilder sind der große Brocken, Pilot Akt 1 etwa ein Fünftel davon.
 

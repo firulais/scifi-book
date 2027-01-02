@@ -1,6 +1,6 @@
 # Aufgaben: Lesbarkeit
 
-Nichts umsetzen, bis Rinaldo es sagt. Abschnittsnummern beziehen sich auf das Konzept.
+Nichts umsetzen, bis unclesrouge es sagt. Abschnittsnummern beziehen sich auf das Konzept.
 
 ## Zu entscheiden
 
@@ -50,7 +50,7 @@ Konzept und Aufgaben NO-01 bis NO-09: `KONZEPT-NAMEN-OVERLAY.md`. Umgesetzt und 
 ## Verständliche Texte (Stil: KONZEPT-LESBARKEIT.md, „Textstil“)
 
 - [x] Band 5 ALEPH, Akt 1 neu schreiben
-- [x] Band 5 ALEPH, Akt 1 lesen (Rinaldo) und veröffentlichen
+- [x] Band 5 ALEPH, Akt 1 lesen (unclesrouge) und veröffentlichen
 - [x] Band 5 ALEPH, Akt 2
 - [x] Band 5 ALEPH, Akt 3
 - [x] Band 5 ALEPH, Akt 4

@@ -56,4 +56,4 @@
 - bilder/titel/titel-two-lieutenants*.webp (3) → bilder/titel/
 
 Nicht hochladen: band3/bilder-roh*/, band3/.venv, band3/.tmp, Quellen, Hörbuch-Audio (lokaler Build).
-Spotify-Playlists privat, Rinaldo stellt öffentlich. Hörbuch-Spieler Band 3 offen.
+Spotify-Playlists privat, unclesrouge stellt öffentlich. Hörbuch-Spieler Band 3 offen.

@@ -1,7 +1,7 @@
 # Konzept Zeitlinie: Integration in die Human Sphere
 
 Stand: 2026-12-28. Nur Konzept, keine Umsetzung.
-Entscheidung Rinaldo 2026-12-28: Keine eigene Zeitlinie aufbauen,
+Entscheidung unclesrouge 2026-12-28: Keine eigene Zeitlinie aufbauen,
 sondern unsere Charaktere und Bände in die kanonische Zeitlinie
 integrieren. Kreuzungspunkte zeigen, wo unsere Figuren die
 kanonischen Ereignisse erlebt haben.
@@ -205,7 +205,7 @@ ohne Vermerk, dass es unsere Einordnung ist.
 
 ## Update 2026-12-30 (gilt vor älteren Abschnitten)
 
-Rinaldos Entscheidungen ersetzen ZL-F02 („keine Jahre“):
+unclesrouges Entscheidungen ersetzen ZL-F02 („keine Jahre“):
 
 - Jahre werden gezeigt. Bis NC 66 aus dem Corebook, danach „vermutlich“ (Fan-Chronologie human-sphere.com): Flamestrike 67, Wotan 68, B4ckd00r und Aufstand 69, Kurage 70, Dritte Offensive 71.
 - Reihenfolge nach dem Narrative Guide: Flamestrike, Wotan, B4ckd00r, Aufstand. Die Dritte Offensive folgt laut Fan-Quellen danach.

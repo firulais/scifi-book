@@ -24,7 +24,7 @@ Roman-HTML Band 1 PanO/Shasvastii, Band 2, Band 3.
    keine Warnung bei Alarmstufe 3, keine Missions-Zielzahl aus
    Informationen, keine Ausgangsstufe aus den Werten, kein Übertrag
    in den nächsten Band. Das Blatt sammelt, aber es „tut" nichts —
-   genau Rinaldos Frage „Und was passiert damit?".
+   genau unclesrouges Frage „Und was passiert damit?".
 5. **Uneinheitlich je Band.** Band 1: 10 händische Felder + Druckblatt.
    Shasvastii: 9 Felder, kein Druckblatt. Band 2: nur ein Satz mit
    Werteliste, keine Felder. Band 3: ausdruckbarer Text mit

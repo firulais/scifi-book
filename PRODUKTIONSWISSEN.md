@@ -5,20 +5,20 @@ und kein neuer Chat bei null anfängt. Ältere Teile des Chats sind aus einer Zu
 übernommen, nicht Zeile für Zeile nachgelesen. Bei Widerspruch gilt die neuere Fachdatei.
 
 ## 1. Projekt
-- „Playable Books Human Sphere“, freie inoffizielle Infinity-Fanreihe von unclesrouge (Rinaldo).
+- „Playable Books Human Sphere“, freie inoffizielle Infinity-Fanreihe von unclesrouge.
 - Repo `firulais/scifi-book`, live: https://firulais.github.io/scifi-book (GitHub Pages aus `docs/`).
 - Bände: 1 „Open or Burn“ (+ Shasvastii), 2 „Paper Flag“ (+ Shindenbutai „No Return Address“),
   3 „Two Lieutenants“ (+ Nomads „The Fifteenth“), 4 „No Orders“ (PanO + ALEPH), 5 „The Licence“ (PanO + ALEPH).
 - Je Track: 280 Abschnitte, 5 Akte zu 56, Haupttrack 100 Abschnitte (20 je Akt), Ende §280.
 
 ## 2. Rollen
-- **Rinaldo:** entscheidet, gibt frei, leitet Meldungen weiter, baut Audio am eigenen PC.
+- **unclesrouge:** entscheidet, gibt frei, leitet Meldungen weiter, baut Audio am eigenen PC.
 - **Muse** (günstiger, kreativ): Texte, Bilder, Figuren. Arbeitet iterativ ohne Zwischenfreigaben,
   meldet „Zug an Claude“.
 - **Claude** (zuverlässiger Techniker): prüft, baut Web/PDF, Seiten, Werkzeuge, Protokoll.
 - Was Muse verhaut, biegt Muse gerade. Claude schreibt dafür die Rückmeldung.
 
-## 3. Rinaldos Vorgaben
+## 3. unclesrouges Vorgaben
 - Antworten: Deutsch, kurz, direkt, ehrlich. Erst nachdenken, erst nachsehen, dann entscheiden.
 - Jedes Verfahren als Konzept + Aufgabenliste in `.md` ins Git.
 - Jede Änderung ins `PROTOKOLL.md`, Offenes in `AUFGABEN.md`, bei Bedarf Konzept nachziehen.

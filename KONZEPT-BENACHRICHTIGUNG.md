@@ -3,7 +3,7 @@
 Status: eingerichtet am 30.12.2026 (`.github/workflows/zug-an-claude.yml`). Zustellung am Handy noch nicht bestätigt.
 
 ## Ziel
-Rinaldo erfährt ohne Claude-Credits, wann Muse fertig ist, und schreibt Claude dann „Zug“.
+unclesrouge erfährt ohne Claude-Credits, wann Muse fertig ist, und schreibt Claude dann „Zug“.
 
 ## Lösung
 - GitHub Action im Repo, läuft bei jedem Push auf `main`.

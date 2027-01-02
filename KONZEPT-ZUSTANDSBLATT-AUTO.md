@@ -1,4 +1,4 @@
-# Konzept: Auswahl automatisch ins Zustandsblatt (Rinaldo 2026-12-28)
+# Konzept: Auswahl automatisch ins Zustandsblatt (unclesrouge 2026-12-28)
 
 ## Wunsch (wörtlich sinngemäß)
 „Kannst du das [die Wirkungen in eckigen Klammern] ins Zustandsblatt
@@ -49,7 +49,7 @@ sein, dass sie automatisch ins Zustandsblatt übernommen werden kann:
 Kategorie vor dem Doppelpunkt (Information/Beziehung/Schuld/Ruf/Zeit/
 Alarmstufe/…), Zahlen als +1/−1. Gilt ab sofort für alle Bände.
 
-## Erklärung je Wert zum Aufklappen (Rinaldo 2026-12-28)
+## Erklärung je Wert zum Aufklappen (unclesrouge 2026-12-28)
 Jeder Wert im Zustandsblatt (alle Bände/Tracks) hat eine aufklappbare
 Erklärung „Was bedeutet das?" direkt am Feld, mit mehr Text: was der
 Wert ist, wodurch er sich ändert und was er bewirkt. Dazu Übersicht

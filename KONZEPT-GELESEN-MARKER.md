@@ -19,5 +19,5 @@ Leser sieht im Roman, welche Abschnitte er schon gelesen hat. Browser merkt es s
 - G-02 Hörbuch zählt mit oder getrennt?
 - G-03 Fortschritt anzeigen oder nur Häkchen?
 
-## Entscheidung Rinaldo 2026-12-28
+## Entscheidung unclesrouge 2026-12-28
 Automatisch plus manuell, Hörbuch zählt mit, Fortschritt anzeigen. Umgesetzt in app.js/style.css, Hörbuch-Spieler schreibt bei "ended" in open-or-burn-gelesen-band1.

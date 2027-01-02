@@ -3,7 +3,7 @@
 Ziel: Wer Infinity nicht kennt, versteht die Seiten am Handy sofort.
 Stand 01.01.2027. Nichts umgesetzt. Hörbücher sind vorerst ausgenommen.
 
-Status: **bestätigt** = von Rinaldo zugestimmt. **neu** = geändert, noch zu bestätigen. **offen** = Vorschlag.
+Status: **bestätigt** = von unclesrouge zugestimmt. **neu** = geändert, noch zu bestätigen. **offen** = Vorschlag.
 
 ## 1. Grundsätze
 1. Schreiben für Leser ohne Vorwissen.
@@ -76,7 +76,7 @@ So wie heute im Roman: je nach Stelle Alarm, Zeit, Verletzung, Information, Ruf,
 
 ## 2b. Vom Roman in die Mission
 
-Grundsatz von Rinaldo (bestätigt): Alles, was Würfe im Roman bewirken, auch das heute schon Vorhandene, gilt in der nächsten Mission. Würfe können auch Werte einer Figur verändern.
+Grundsatz von unclesrouge (bestätigt): Alles, was Würfe im Roman bewirken, auch das heute schon Vorhandene, gilt in der nächsten Mission. Würfe können auch Werte einer Figur verändern.
 
 Beispiel: Mara stolpert bei einer Verfolgung und staucht sich den Fuß. In der nächsten Mission hat sie Bewegung −1.
 
@@ -266,7 +266,7 @@ In ganzen Sätzen, ohne Abkürzungen wie „WIP“ oder „Kipppunkt“. Beispie
 ## 9. Guide für Folgebände
 Alles hier gilt für jeden neuen Band und jede neue Fassung. Einzelheiten stehen in den genannten Abschnitten.
 
-### Namen (von Rinaldo festgelegt, 02.01.2027)
+### Namen (von unclesrouge festgelegt, 02.01.2027)
 - Kein Vorname kommt in allen Bänden zweimal vor, außer es ist dieselbe Figur. Das gilt auch für Nebenpersonen, die nur in Kartenbeschreibungen stehen.
 - Schreibvarianten zählen als gleich (Paulo/Paolo, Mateus/Mateo/Matteo, Ines/Inés).
 - Gleicher Familienname nur bei Verwandten.
@@ -404,13 +404,13 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 - Die Angaben in eckigen Klammern und die Sprungziele sind unverändert.
 - Abschnitt 211 hatte zwei fast gleiche Wahlmöglichkeiten. Sie sind jetzt unterscheidbar.
 
-### Keine Wiederholungen (von Rinaldo festgelegt, 02.01.2027)
+### Keine Wiederholungen (von unclesrouge festgelegt, 02.01.2027)
 - Kein Abschnitt erzählt noch einmal, was man auf demselben Leseweg schon gelesen hat, auch nicht mit anderen Worten.
 - Jeder Abschnitt bringt etwas Neues: eine Handlung, eine Information oder eine Folge der gewählten Antwort.
 - Gemeinsame Ereignisse stehen einmal, dort wo alle Wege vorbeikommen. Die Zweige erzählen nur, was bei ihnen anders ist.
 - Eine Antwort wiederholt nicht den Wortlaut der Auswahl und nicht die Rede des Abschnitts davor.
 - Nach dem Schreiben eines Akts jeden Leseweg nachlesen und `python3 tools/pruefe_wiederholung.py` ausführen.
 
-## Arbeitsweise (01.01.2027, von Rinaldo festgelegt)
+## Arbeitsweise (01.01.2027, von unclesrouge festgelegt)
 
-Bauen und Veröffentlichen läuft lokal bei Rinaldo (`build_web.bat`, `publish_web.bat`, `publish_all.bat`). Claude ändert nur die Quellen und lädt keine `docs/` mehr hoch.
+Bauen und Veröffentlichen läuft lokal bei unclesrouge (`build_web.bat`, `publish_web.bat`, `publish_all.bat`). Claude ändert nur die Quellen und lädt keine `docs/` mehr hoch.

@@ -9,5 +9,5 @@
   Zielpunkte gesetzt nicht balanciert, 280 Abschnittsbilder nicht
   erzeugt (Titelbilder + 10 Referenzbilder neu, Stimmung/Freizeit der
   neuen Figuren als Ausschnitt-Varianten der Referenzbilder),
-  Spotify-Playlists privat bis Rinaldo sie öffentlich macht,
-  Hörbuch-Synthese Phase 1 lokaler Build bei Rinaldo.
+  Spotify-Playlists privat bis unclesrouge sie öffentlich macht,
+  Hörbuch-Synthese Phase 1 lokaler Build bei unclesrouge.

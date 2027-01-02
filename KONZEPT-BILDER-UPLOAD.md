@@ -1,6 +1,6 @@
 # Konzept: Bilder ins Git bringen (30.12.2026)
 
-Für Muse, Claude und Rinaldo. Vor jedem Bilder-Upload zuerst hier lesen.
+Für Muse, Claude und unclesrouge. Vor jedem Bilder-Upload zuerst hier lesen.
 Belegt aus `bilder/METHODE-BILDER.md` (§3, Schritt 7), `STIMMUNGSBILDER-BAND45-UPLOAD-LISTE.md`,
 `UPLOAD-BUENDEL.md`, `UPLOAD-QUELLBILDER-534.md` und den Bild-Commits im Repository.
 
@@ -27,8 +27,8 @@ Belegt aus `bilder/METHODE-BILDER.md` (§3, Schritt 7), `STIMMUNGSBILDER-BAND45-
 
 ## Wenn Muse keinen Browser hat
 
-Dann offen sagen und die Dateien als ZIP mit Ordnern an Rinaldo geben. Rinaldo hängt das ZIP
-in den Chat mit Claude, Claude pusht. Oder Rinaldo lädt sie selbst über dieselbe Adresse hoch.
+Dann offen sagen und die Dateien als ZIP mit Ordnern an unclesrouge geben. unclesrouge hängt das ZIP
+in den Chat mit Claude, Claude pusht. Oder unclesrouge lädt sie selbst über dieselbe Adresse hoch.
 
 ## Aufgaben jetzt: 46 Bilder (Status hier nachtragen)
 

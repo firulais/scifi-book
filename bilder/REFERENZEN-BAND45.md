@@ -36,7 +36,7 @@ danach Halstuch/Kapsel als Gegenstand).
 - Geprüft und ok: Braga (Frau 55), Denis, June, Mara zivil, Sela SSS, Halstuch bunt.
 - Kontaktbogen: `bilder/referenzen-band45/KONTAKTBOGEN-REFERENZEN.webp`
 
-## Zukunftstechnik-Regel Szenenbilder (Rinaldo 2026-12-29)
+## Zukunftstechnik-Regel Szenenbilder (unclesrouge 2026-12-29)
 Gilt für alle Szenenbilder Band 4/5: keine Gegenstände von heute.
 Stattdessen Holo-Anzeigen, moderne Lampen, Drohnen, Zukunftstechnik.
 Kein Stethoskop, keine Turnschuhe, keine heutigen Handys/Monitore/Lampen.
@@ -49,7 +49,7 @@ Zukunftstechnik-Regel bleibt stehen, wird aber vom warmen Stil überstimmt,
 wo beides kollidiert (Selin warm mit Stethoskop/Turnschuhen ist freigegeben).
 
 ## Selin freigegeben + Referenzprüfung 2026-12-29 (vor Knoten)
-Selin-Blatt `selin-referenzblatt-infinity.webp` von Rinaldo freigegeben,
+Selin-Blatt `selin-referenzblatt-infinity.webp` von unclesrouge freigegeben,
 verbindlich für alle Bilder mit ihr. Ersetzt: `figur-17-1` (Blatt),
 `figur-17-2` (Klinik Nacht, Mara in Rüstung, Selin erschöpft am Holo-Tisch),
 `figur-17-3` (Freizeit Terrasse, Selin kocht) in `html/assets/img/` und
@@ -77,7 +77,7 @@ Abweichungen übrige Referenzblätter (Geschlecht/Alter/Infinity-Stil):
   Zukunftsdetails (Comlog, technische Nähte) ergänzen.
 - Halstuch: ok, bunt korall/türkis/creme.
 - Kontaktbogen Referenzen ist veraltet (zeigt alte Lina-/Selin-Bilder).
-Knotenbilder starten erst nach Rinaldos Sichtung dieser Liste.
+Knotenbilder starten erst nach unclesrouges Sichtung dieser Liste.
 
 ## Selin warm + §137 neu 2026-12-29
 - Warmes Referenzblatt freigegeben; Nike-ähnlicher Haken von allen Schuhen

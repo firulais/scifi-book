@@ -1,6 +1,6 @@
 # Konzept — Stimmungsbilder im Infinity-Stil
 
-Stand: 2026-12-28. Vorgabe Rinaldo: Playable book um generierte Stimmungsbilder im Stil von Infinity ergänzen. Prompt-Profile für die Akteure des Buchs erstellen, damit Referenzbilder erstellen, Referenzbilder beim Generieren der Stimmungsbilder mitgeben. Stimmungsbilder sind prompt-generierte Bilder, ohne SVG. Ins Konzept aufnehmen und umsetzen.
+Stand: 2026-12-28. Vorgabe unclesrouge: Playable book um generierte Stimmungsbilder im Stil von Infinity ergänzen. Prompt-Profile für die Akteure des Buchs erstellen, damit Referenzbilder erstellen, Referenzbilder beim Generieren der Stimmungsbilder mitgeben. Stimmungsbilder sind prompt-generierte Bilder, ohne SVG. Ins Konzept aufnehmen und umsetzen.
 
 ## Regeln
 
@@ -41,7 +41,7 @@ Mutter im zerrissenen Nomaden-Anzug, Kühlbehälter mit Silk, erschöpft, ruhig,
 4. Silk-Anlage, beide Teams, Auto-Player.
 5. Cover-Stimmung: Mara und Sshae Rücken an Rücken, Container zwischen ihnen.
 
-## Erweiterung Rinaldo 2026-12-28
+## Erweiterung unclesrouge 2026-12-28
 
 Ein Stimmungsbild je Abschnitt, in das Buch integriert. Prompt-Profil und Referenzbild pro Charakter, der im Buch vorkommt.
 Umsetzung in Etappen: erst Charakterliste aus Manuskript, Prompt-Profil und Referenzbild je Charakter, dann Stimmungsbild je Abschnitt mit Referenzbildern der gezeigten Charaktere, Einbindung in Manuskript/PDF, Register mit Abschnitt, Charakteren, Prompt, Datei, Prüfung.

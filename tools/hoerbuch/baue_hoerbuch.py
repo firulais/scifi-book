@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Hörbuch-Build Playable Books Human Sphere (Band 1/2/3/Shasvastii, Band 4/5 je PanO+ALEPH) - läuft lokal auf Rinaldos Rechner.
+Hörbuch-Build Playable Books Human Sphere (Band 1/2/3/Shasvastii, Band 4/5 je PanO+ALEPH) - läuft lokal auf unclesrouges Rechner.
 
 Erzeugt aus denselben Manuskript-Dateien wie Buch und HTML-Seite:
   - Phase 1: die 100 Default-Abschnitte des Haupttracks (je Akt 20)
@@ -39,7 +39,7 @@ AUDIO_DOCS = DOCS / "assets" / "audio"
 
 # Band-Konfiguration: --band band1|band2|band3|shasvastii|band4|band4-aleph|band5|band5-aleph
 # Audio getrennt: Band 1 wie bisher docs/assets/audio/, andere darunter.
-# Stimme je Band (Rinaldo 2026-12-28): Band 1 Thorsten, Shasvastii Kerstin,
+# Stimme je Band (unclesrouge 2026-12-28): Band 1 Thorsten, Shasvastii Kerstin,
 # Band 2 Ramona, Band 3 Karlsson. --stimme ueberschreibt ausdruecklich.
 BAENDER = {
  "band1": dict(titel="Open or Burn", label="Band 1 · PanO Track", band_wort="eins", stimme="de_DE-thorsten-medium",
@@ -558,7 +558,7 @@ def assemble(abschnitte, engine, stimme, tempo):
             ziel.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(briefing, ziel)
 
-    # Keine linearen Duplikate (Platz sparen, Rinaldo 2026-12-28):
+    # Keine linearen Duplikate (Platz sparen, unclesrouge 2026-12-28):
     # Auto-weiter nutzt dieselben Haupttext-Dateien ueber die Playlist.
     # Default-Playlist (.m3u) auf die Haupttext-Dateien
     playlist = OUT / "linear" / "haupttrack-auto-weiter.m3u"

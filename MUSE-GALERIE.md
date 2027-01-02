@@ -4,7 +4,7 @@ Die Web-Galerie ist `docs/galerie.html`. Sie wird aus den Seiten und Bildordnern
 
 ## Ablauf beim Hochladen freigegebener Bilder
 
-1. Arbeiten wie bisher: erzeugen, Kontaktbogen, Freigabe durch Rinaldo.
+1. Arbeiten wie bisher: erzeugen, Kontaktbogen, Freigabe durch unclesrouge.
 2. Vor dem Hochladen `git pull` auf `main`.
 3. Nur freigegebene Bilder nach `docs/assets/img/` legen, mit den bisherigen Namen:
    - `band4-pano-abschnitt-NNN.webp`, `band4-aleph-abschnitt-NNN.webp`, `band5-pano-...`, `band5-aleph-...`

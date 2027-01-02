@@ -38,7 +38,7 @@ Silvio Rodríguez – Ojalá; Natalia Lafourcade – Tú sí sabes quererme;
 Jorge Drexler – Telefonía; Manu Chao – Me gustas tú;
 Buena Vista Social Club – Dos Gardenias
 
-## IDs (angelegt 2026-12-28, privat — öffentlich stellen muss Rinaldo selbst)
+## IDs (angelegt 2026-12-28, privat — öffentlich stellen muss unclesrouge selbst)
 - Akt 1 Die Liste: `1o15JkFViKtcQ6Jtf4UaMn` — https://open.spotify.com/playlist/1o15JkFViKtcQ6Jtf4UaMn — 10/10 Titel
 - Akt 2 Mario: `52uysfFvJrnRlg9y1z9ryv` — https://open.spotify.com/playlist/52uysfFvJrnRlg9y1z9ryv — 9/10 Titel
 - Akt 3 Zwei Befehle: `4bpr3zQbYrTXhOem8S0rgl` — https://open.spotify.com/playlist/4bpr3zQbYrTXhOem8S0rgl — 10/10 Titel

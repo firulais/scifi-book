@@ -1,6 +1,6 @@
 # Konzept: Spielkarten direkt auf der Missionsseite (Stand 02.01.2027)
 
-Status: im Code umgesetzt (02.01.2027). Bauen und Veröffentlichen macht Rinaldo lokal.
+Status: im Code umgesetzt (02.01.2027). Bauen und Veröffentlichen macht unclesrouge lokal.
 Entwurf zum Antippen: https://claude.ai/artifact/2Cxj18sL69RPUa8bdTKLHm
 
 ## Ziel

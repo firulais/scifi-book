@@ -62,5 +62,5 @@ Roman zu spielen — PanOceania- und Shasvastii-Sicht desselben Bandes.
 - Karten sind schematische eigene Skizzen, keine Geländebau-Anleitung.
 - Army-Version in LISTEN.json (7.26351.308) gegen die aktuelle Army nicht
   neu geprüft; Sichtprüfung in der Web-Army steht weiter aus.
-- Commit ins Repository nicht ausgeführt: braucht Rinaldos Zulassen-Karte;
+- Commit ins Repository nicht ausgeführt: braucht unclesrouges Zulassen-Karte;
   Dateien liegen lokal bereit.

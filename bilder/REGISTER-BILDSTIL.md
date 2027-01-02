@@ -2,7 +2,7 @@
 
 Stand 2026-12-29. Zweig `konzept-missionen-spielbar`; Freigegebenes kommt auf `main`. Grundlage: `MUSE-KONZEPT-BILDSTIL.md`.
 
-## Regel (Rinaldo, 2026-12-29)
+## Regel (unclesrouge, 2026-12-29)
 
 1. Für jede Figur ihr Referenzbild anhängen, nur für die Identität.
    Vorher Geschlecht und Alter im `charakterbuch/CHARAKTERBUCH.md` prüfen.
@@ -25,7 +25,7 @@ Jeder Prompt wird mit den Vorlagen hier gespeichert.
   (lokal `html/assets/img/figur-32-1.webp`, Referenzblatt auch
   `bilder/referenz/sofia-andrade.webp`).
 - Generator: `media.image_gen`, drei Varianten, gleicher Prompt.
-- Status: **Variante 1 freigegeben** (Rinaldo, 2026-12-29). Varianten 2 und 3 verworfen. Auf Rinaldos Anweisung 2026-12-29 auf `main` hochgeladen und als `docs/assets/img/figur-32-2.webp` (Stimmungsbild im Charakterbuch) eingebaut; Quelle lokal `bilder/stimmung/sofia-andrade-stimmung.webp`.
+- Status: **Variante 1 freigegeben** (unclesrouge, 2026-12-29). Varianten 2 und 3 verworfen. Auf unclesrouges Anweisung 2026-12-29 auf `main` hochgeladen und als `docs/assets/img/figur-32-2.webp` (Stimmungsbild im Charakterbuch) eingebaut; Quelle lokal `bilder/stimmung/sofia-andrade-stimmung.webp`.
 
 Prompt im Wortlaut:
 
@@ -50,7 +50,7 @@ Dokumentlinien in Variante 2 — bei Freigabe ggf. ein Punkt nachbessern.
 
 ## Korrektur 2026-12-29 — Stilzeile wörtlich
 
-Rinaldo: „Erinne dich an deine Stil Zeile". Maßstab ist der Titelbild-Prompt:
+unclesrouge: „Erinne dich an deine Stil Zeile". Maßstab ist der Titelbild-Prompt:
 
 > Farbige Anime-Sci-Fi-Illustration, saubere Linien, satte
 > Fraktionsfarben, leuchtend und lebendig. Hafen auf
@@ -66,11 +66,11 @@ immer die Stilzeile mit Fraktionsfarben.
 
 ## Freigabe 2026-12-29 — Andrade Variante 1
 
-Rinaldo hat Variante 1 freigegeben:
+unclesrouge hat Variante 1 freigegeben:
 `media-generation-farbige-anime-sci-fi-illustrat-0-6b00a257-38db-4fdd-a5e7-53f24f995113.webp`
 (lokal bei Muse). Einbau/Upload auf `main` auf seine Anweisung erfolgt (siehe oben).
 
-## Vorlagen aus den Infinity-Büchern (Rinaldo, 2026-12-29)
+## Vorlagen aus den Infinity-Büchern (unclesrouge, 2026-12-29)
 
 Gilt für Muse und Claude (`CLAUDE-BILDREFERENZEN.md` im Zweig
 `konzept-missionen-spielbar`):
@@ -85,5 +85,5 @@ Gilt für Muse und Claude (`CLAUDE-BILDREFERENZEN.md` im Zweig
   Person, Buch = nur Welt, Architektur, Ausrüstung.
 - Nichts aus dem Buch nachmalen, keine offiziellen Figuren, Logos
   oder Schrift. Buchseiten nie ins Git, nur Buch und Seite notieren.
-- Fehlt ein Buch: Rinaldo fragen. Nichts erfinden.
+- Fehlt ein Buch: unclesrouge fragen. Nichts erfinden.
 - Prompt weiterhin kurz, drei Varianten.

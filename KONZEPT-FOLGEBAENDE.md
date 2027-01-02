@@ -1,6 +1,6 @@
 # Konzept Folgebände — verbindliche Regeln aus Band 1 „Open or Burn“
 
-Stand 2026-12-28, von Rinaldo bestätigt. Gilt für jeden weiteren Band
+Stand 2026-12-28, von unclesrouge bestätigt. Gilt für jeden weiteren Band
 der Infinity-Fan-Reihe. Details in KONZEPT-HAUPT.md, KONZEPT-BAND1.md,
 KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 
@@ -13,7 +13,7 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
   Artworks, Miniaturenfotos oder Regeltexte. Quellen nur Recherche,
   lokal ausserhalb des Repositorys, keine Texte kopieren.
 - Kein Verkauf, kein Lulu/BoD ohne neue Entscheidung. Druck nur privat
-  für Rinaldo. Bei Einspruch zurücknehmen.
+  für unclesrouge. Bei Einspruch zurücknehmen.
 
 ## Titel
 
@@ -54,13 +54,13 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 - Erstvorkommen von Begriff, Gewohnheit, Einheit, Ort und Waffe als
   eigener lockerer Absatz im Roman, überspringbar für Kenner,
   Register führen. Erklärung muss an der ersten Nennung auf dem
-  Haupttrack stehen (Rinaldo 2026-12-28), nicht nur abseits davon.
+  Haupttrack stehen (unclesrouge 2026-12-28), nicht nur abseits davon.
 - Erstvorkommen-Register in der Roman-HTML: Begriff und jede
   Abschnittsnummer sind Sprunglinks zum Abschnitt (`#abschnitt-N`),
   Begriff springt zur Haupttrack-Erklärung (sonst erste Erklärung);
   Anklicken öffnet Akt und Abschnitt. Registerzahlen nach jeder
   Textänderung gegen den Haupttrack prüfen, keine alten Zahlen
-  stehen lassen (Rinaldo 2026-12-28).
+  stehen lassen (unclesrouge 2026-12-28).
 
 ## Figuren und Charakterbuch
 
@@ -131,7 +131,7 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 - Dunkel/hell umschaltbar, Standard dunkel, Handy lesbar,
   Fraktionsfarben nur Schrift und Linien.
 - Spotify-Playlists je Akt als Embed am Aktanfang der Roman-Seite
-  (Weg A: Rinaldo stellt die Playlists zusammen, Bauplan und
+  (Weg A: unclesrouge stellt die Playlists zusammen, Bauplan und
   Fraktionsklang in MUSIK-KONZEPT.md). 30-Sekunden-Vorschau ohne
   Spotify-Login ist bekannte Grenze.
 
@@ -146,9 +146,9 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
   ohne Unterbrechung bis zu Ende, Outros übersprungen; aus heißt Stopp
   nach jedem Abschnitt. Abbiegen immer möglich, danach wieder Default.
 - Produktionsreihenfolge: zuerst Phase 1 Haupttrack, Prüfung durch
-  Rinaldo, dann Phase 2 Rest.
-- **Build lokal bei Rinaldo, nicht bei Muse.** Muse liefert Konzept,
-  Bau-Programm, Aussprache-Liste und Spieler; Rinaldo startet
+  unclesrouge, dann Phase 2 Rest.
+- **Build lokal bei unclesrouge, nicht bei Muse.** Muse liefert Konzept,
+  Bau-Programm, Aussprache-Liste und Spieler; unclesrouge startet
   `build.bat` auf seinem Rechner. Engines edge-tts und piper-tts,
   Stimme Richtung Frau Deutschland warm, endgültig nach lokalen Proben.
 - Spieler-Oberfläche: Titelbild, Akt/Abschnitt, Stimmungsbild,
@@ -173,49 +173,49 @@ KONZEPT-HOERBUCH.md, MUSIK-KONZEPT.md und den Aufgaben SF-K01 bis SF-K14.
 - Alles einzeln ins Repository `firulais/scifi-book`, keine ZIP im
   Repository: Manuskript, Missionsbuch, Tools, Konzepte, Anleitungen,
   HTML-Seite unter `docs/` für GitHub Pages.
-- Rinaldo klont lokal und baut dort: `build.bat` ist der Einstieg
+- unclesrouge klont lokal und baut dort: `build.bat` ist der Einstieg
   (Menü oder Argument), `start-player.bat` startet den Spieler,
   `release.bat` erstellt lokal ein Release-Paket als ZIP mit
-  Prüfsummen, ohne Upload. Ein GitHub-Release macht Rinaldo selbst.
+  Prüfsummen, ohne Upload. Ein GitHub-Release macht unclesrouge selbst.
 - Nicht ins Git: Audiodateien aus der Synthese, Cache, Piper-Modelle,
   Python-Umgebung, Release-ZIPs, Recherche-Quellen.
   Ambient-Loops dürfen ins Git, sie sind eigene Dateien.
 - Begriffe genau nehmen: Commit, GitHub-Release, Bau, Proof und
-  Publikation sind Verschiedenes. Veröffentlichung nur auf Rinaldos
+  Publikation sind Verschiedenes. Veröffentlichung nur auf unclesrouges
   ausdrückliches Wort.
 
 ## Arbeitsweise
 
-- Immer zuerst Konzept als `.md`, offene Fragen darin mit Rinaldo
+- Immer zuerst Konzept als `.md`, offene Fragen darin mit unclesrouge
   klären, Entscheidungskarten im Chat, dann ohne weitere Fragen
   abarbeiten. Keine eigenständigen Entscheidungen an Konzepten vorbei.
 - „Nicht so schnell“ heißt sammeln und abwägen. „Pause“ ist endgültig.
   Korrekturen sammeln und erst auf „umsetzen“ ausführen.
-- Rinaldo ist nicht die Weiterleitungsstelle zwischen Muse, Git und
+- unclesrouge ist nicht die Weiterleitungsstelle zwischen Muse, Git und
   anderen KIs. Muse holt Originale selbst, legt Berichte ins Git.
 - Status mit Zahlen aus Dateien, nicht aus dem Gedächtnis. Fertig ist
   nicht geprüft und nicht druckreif; Grenzen offen benennen.
 
-## Statisten für Listen-Verstärkung (Rinaldo 2026-12-28)
+## Statisten für Listen-Verstärkung (unclesrouge 2026-12-28)
 Je Akt/Mission mindestens ein Satz, in dem die Verstärkung als namenlose Gruppe vorkommt ("sie"), nicht aufgezählt, keine Einheit festgelegt, damit Listen flexibel austauschbar bleiben. Beispiele: "Die anderen standen dort, ich kannte sie nicht persönlich." "Sie wurden als Verstärkung hinzugezogen." Zweite Sicht ebenso. Details in KONZEPT-ARMY-LISTEN.md.
 - Spätere Detailfiguren waren schon unbenannt anwesend, wo sie in der Missionsliste vorkommen; Statisten-Sätze zeigen Anwesenheit ohne Namen.
 
 ## Spielanleitung
-Allgemeine Spielanleitung „So wird eine Mission gespielt“ (7 Schritte) in `KONZEPT-SPIELANLEITUNG.md`, am Anfang jedes Missionsbuchs und als Feld „So wird gespielt“ auf jeder Missionsseite (Rinaldo 2026-12-28).
+Allgemeine Spielanleitung „So wird eine Mission gespielt“ (7 Schritte) in `KONZEPT-SPIELANLEITUNG.md`, am Anfang jedes Missionsbuchs und als Feld „So wird gespielt“ auf jeder Missionsseite (unclesrouge 2026-12-28).
 
-## Hierarchie-Namen verlinken (Rinaldo 2026-12-28)
+## Hierarchie-Namen verlinken (unclesrouge 2026-12-28)
 Namen in Hierarchie-Abschnitten sind Links zum jeweiligen Charakter-Profil, in Charaktere-HTML und überall wo Figurenkarte gezeigt wird. Eigener Name fett ohne Link, unbekannte Namen ohne Profil bleiben Text.
 
-## Zeitlinie-Integration (Rinaldo 2026-12-28)
+## Zeitlinie-Integration (unclesrouge 2026-12-28)
 Keine eigene Zeitlinie. Kanonische Human-Sphere-Zeitlinie ist Rückgrat, unsere Figuren/Bände kreuzen sie. Öffentliche Zeitlinie-Seite nur Reihenfolge ohne Jahre, keine Kanon-Figuren. Zeitlinie-Abschnitt in jedem Charakter-Sheet. In Romanen Erinnerungs-Absätze an passenden Stellen, wo Charaktere sich an Kanon-Ereignisse erinnern. Gilt für alle Folgebände von Anfang an.
 
-## Geschätzte Lesezeit Haupttrack je Akt (Rinaldo 2026-12-28)
+## Geschätzte Lesezeit Haupttrack je Akt (unclesrouge 2026-12-28)
 Je Akt geschätzte Lesezeit des Haupttracks anzeigen, aus Wortzahl der 20 Haupttrack-Abschnitte, ca. 180-200 Worte/Minute, als Schätzung gekennzeichnet. In Roman-HTML am Akt, im Hörbuch, im PDF am Aktanfang. Gilt Folgebände.
 
-## Serientitel (Rinaldo 2026-12-28)
+## Serientitel (unclesrouge 2026-12-28)
 Serie heißt "Playable Books Human Sphere". Open or Burn ist nur Band 1. Kopf/Startseite Serientitel, Bandtitel darunter.
 
-## Auswahl automatisch ins Zustandsblatt (Rinaldo 2026-12-28)
+## Auswahl automatisch ins Zustandsblatt (unclesrouge 2026-12-28)
 Entscheidung antippen speichert sie im Browser (je Band/Track getrennt,
 wie Gelesen-Marker) und trägt die Wirkungen aus den eckigen Klammern
 automatisch ins Zustandsblatt ein, gruppiert und Zahlen summiert.
@@ -224,14 +224,14 @@ Details KONZEPT-ZUSTANDSBLATT-AUTO.md. Für Folgebände: Wirkungen so
 formulieren, dass sie automatisch übernommen werden können
 (Kategorie vor Doppelpunkt, Zahlen als +1/−1).
 
-## Erklärung je Zustandsblatt-Wert (Rinaldo 2026-12-28)
+## Erklärung je Zustandsblatt-Wert (unclesrouge 2026-12-28)
 Jeder neue Wert im Zustandsblatt bekommt von Anfang an eine
 aufklappbare Erklärung „Was bedeutet das?" am Feld: was er ist,
 wodurch er sich ändert, was er bewirkt — Lesertext, mehr als ein
 Satz. Übersicht „Was bedeuten die Werte?" oben im Zustandsblatt.
 Kein Wert ohne Erklärung einführen.
 
-## Briefing je Seite (Rinaldo 2026-12-29)
+## Briefing je Seite (unclesrouge 2026-12-29)
 Jede Mission hat zwei getrennte, aufklappbare Briefings, eines je
 Seite, mit Namen der Seite in der Überschrift („Briefing
 PanOceania“, „Briefing Shasvastii“; Band 2 PanOceania/Kestrel und
@@ -242,7 +242,7 @@ Auftrag, Ziel, was sie zu verlieren hat, Preis. Kein gemeinsames
 Spoiler-Regeln der Tracks gelten auch im Briefing. Gilt für alle
 Folgebände von Anfang an, HTML und PDF gleich.
 
-## Missionsziele abhaken (Rinaldo 2026-12-29)
+## Missionsziele abhaken (unclesrouge 2026-12-29)
 Jedes Missionsziel einzeln abhakbar, Punkte maschinell zählbar:
 Ziele in der Missionsbuch-.md als strukturierte Liste
 (`- ☐ Text — N Punkte`), HTML baut daraus Kästchen je Seite
@@ -258,14 +258,14 @@ zusammen mit dem Zustandsblatt. Details
 KONZEPT-MISSIONSZIELE-ABHAKEN.md. Gilt für alle Folgebände
 von Anfang an, HTML und PDF gleich.
 
-## Würfelrichtung (Rinaldo 2026-12-29)
+## Würfelrichtung (unclesrouge 2026-12-29)
 
 - Überall wie in Infinity: **W20 ≤ WIP der Figur**, nie „mindestens Zielzahl“.
 - Jedes passende Gespräch/jede Information/jede zusätzliche Figur: **+3 auf WIP, höchstens +6**. Je Alarmstufe über 1: **−3**.
 - **Keine festen Erschwernisse und keine festen Zielzahlen:** Die Mission schreibt keine Probe als WIP−3, WIP−6 oder WIP+3 vor. Schwierigkeit entsteht nur aus Lage und Vorbereitung — fehlende Vorteile, Alarmstufe, Preis des Fehlschlags —, nie aus einer festen Zahl an der Probe.
 - Jede Mission bekommt einen Abschnitt „Mission N am Tisch“: je Ziel wer, welche Aktion, welcher Wurf, wann erfüllt; Classified prüfbar formuliert. Hausregeln als solche kennzeichnen.
 
-## Learnings Missionen am Tisch (Rinaldo 2026-12-29, Feedback Mission 1–5 Band 1)
+## Learnings Missionen am Tisch (unclesrouge 2026-12-29, Feedback Mission 1–5 Band 1)
 
 Aus der Prüfung aller fünf Missionen Band 1, gilt für jeden Folgeband
 von Anfang an, nicht erst nachträglich korrigieren:
@@ -333,7 +333,7 @@ Noch in keinem Band als Hauptfraktion:
 - NA2 – Söldner wie Ikari Company, StarCo, Druze, Foreign Company, noch gar nicht
 - O-12 – bisher nur Nebenfigur Claire, keine eigene Sicht
 
-## Figurenkästen und Namen antippen (Rinaldo 2027-01-01)
+## Figurenkästen und Namen antippen (unclesrouge 2027-01-01)
 
 Verbindlich für jeden neuen Band und jeden Track. Hintergrund: `KONZEPT-NAMEN-OVERLAY.md`.
 
@@ -380,7 +380,7 @@ Verbindlich für jeden neuen Band und jeden Track. Hintergrund: `KONZEPT-NAMEN-O
 - Der Seitengenerator baut **keine eigenen Figurenkästen**. Sie entstehen im Browser aus
   `tools/figuren.js`. Quelle ist nur diese Datei, `docs/assets/` wird nie von Hand geändert.
 
-### Ausweisbilder und Bauen (lokal, Rinaldo)
+### Ausweisbilder und Bauen (lokal, unclesrouge)
 
 - `tools\bildprogramm\build_ausweise.bat`, danach das Übersichtsblatt `arbeit\ausweis-bogen-*.jpg`
   ansehen. Fehlende einzeln: `python ausweis.py --nur <Nummern> --echt` im Ordner
@@ -396,7 +396,7 @@ Verbindlich für jeden neuen Band und jeden Track. Hintergrund: `KONZEPT-NAMEN-O
 - Je Track: in jedem Akt beide Kästen öffnen, Bilder und Namen prüfen, ein Fenster antippen,
   am Handy und am PC.
 
-## Charakterkarten: Einsätze, Umfeld, Zusammenspiel (Rinaldo 2027-01-01)
+## Charakterkarten: Einsätze, Umfeld, Zusammenspiel (unclesrouge 2027-01-01)
 
 Verbindlich für jeden neuen Band. Einzelheiten und Stand: `KONZEPT-CHARAKTERKARTEN-UMFELD.md`.
 

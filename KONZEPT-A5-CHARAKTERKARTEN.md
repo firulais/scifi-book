@@ -6,7 +6,7 @@ Stand: 2026-12-29. Nur Konzept, keine Umsetzung ohne Freigabe.
 Anfänger nimmt einen Satz A5-Karten, versteht in einer Minute: Wer ist das, was kann er, wie spiele ich ihn. Kein Regelbuch, kein Army Builder nötig für den Einstieg.
 
 ## Umfang — nur Figuren aus den Missionslisten
-Entscheidung Rinaldo 2026-12-29: **Nur die Figuren, die in den Listen der Missionen vorkommen.** Keine Karten für die übrigen Charakterbuch-Figuren (Hierarchie, Familie, Zivilisten ohne Listenplatz).
+Entscheidung unclesrouge 2026-12-29: **Nur die Figuren, die in den Listen der Missionen vorkommen.** Keine Karten für die übrigen Charakterbuch-Figuren (Hierarchie, Familie, Zivilisten ohne Listenplatz).
 
 Ermittelt aus `charakter-sheets/slot-zuordnung.json` (60 Listen = 3 Bände × 5 Missionen × 2 Teams × 150/300 Punkte, 693 Listenplätze):
 
@@ -44,7 +44,7 @@ Anfänger druckt nur das Paket seiner Mission (beide Teams, 150er- und 300er-Lis
 - **Merksatz:** eine Zeile Figur („Kein Tod ohne Namen.“)
 - Zustand mit Markern statt Ankreuzfeldern: verletzt / bewusstlos / Prone u. a. (siehe Feedback E, AK-25) — Karte bleibt wiederverwendbar
 
-## Aktivierung — „Was kann ich jetzt tun?“ (Entscheidung Rinaldo 2026-12-29)
+## Aktivierung — „Was kann ich jetzt tun?“ (Entscheidung unclesrouge 2026-12-29)
 Die Karten dienen dem Spiel. Ein neuer Spieler muss beim Aktivieren einer Figur sofort sehen: **Bin ich dran? Habe ich einen Befehl? Aus welchen Möglichkeiten wähle ich jetzt?** Nicht Werte zuerst, sondern die Entscheidung. Darstellung als große Knöpfe/Entscheidungsbaum auf der Karte, nicht als Regeltext.
 
 ### Grundaufbau jeder Karte
@@ -87,7 +87,7 @@ Zusätzlich zu den Feldern unten, je Figur nur ihre eigenen Knöpfe:
 - `- Empfohlen: Bewegen + Schießen; …` (2–3 Kombinationen)
 - `- Warnung: …` (der eine tödliche Fehler)
 
-## Echte Werte auf der Karte (Entscheidung Rinaldo 2026-12-29)
+## Echte Werte auf der Karte (Entscheidung unclesrouge 2026-12-29)
 Anfänger soll nicht zwischen Karte und Army-App wechseln müssen: Die echten Werte stehen auf der Karte, aber jeder Wert wird sofort erklärt. Eigenes Layout, keine Kopie der App-Ansicht; Zahlen aus den lokalen Army-Daten (`quellen/army/`, nicht ins Git), Stand/Version auf der Karte vermerkt, QR zur Army-Liste zum Nachprüfen, weil sich Werte mit Updates ändern können.
 
 ### Profilzeile Karte 1/3 Vorderseite (früher 1/2, seit Feedback E überholt — siehe „Gestaltung für Anfänger“)
@@ -110,7 +110,7 @@ Eine große Tabelle, Abkürzung + Zahl + Erklärung in einem Satz, zum Beispiel 
 - Merksatz über der Tabelle: **„Fast immer W20 ≤ Wert, Modifikatoren verändern den Wert.“** Ein Rechenbeispiel je Karte: „BS 12, Ziel in Deckung −3, Reichweite +3 → trifft bei ≤ 12.“
 - AVA (wie oft in einer Liste erlaubt) nur klein im Kopf, weil Listenbau, nicht Spielzug.
 
-### Icon je Eigenschaft (Entscheidung Rinaldo 2026-12-29)
+### Icon je Eigenschaft (Entscheidung unclesrouge 2026-12-29)
 Jede Eigenschaft bekommt ein eigenes, einfaches, einfarbiges Icon. Es steht in der Profil-Tabelle immer als **erste Spalte**, danach Abkürzung, Zahl und Erklärung. Anfänger erkennt die Eigenschaft auf einen Blick an **Farbe und Form zugleich** — nie Farbe allein, damit die Karte auch schwarz-weiß und bei Farbsehschwäche funktioniert. Ein zentrales Icon-Set für alle 132 Figuren (nicht je Figur neu zeichnen), eigenes Design, keine offiziellen Symbole. Ablage `bilder/icons/icon-<eigenschaft>.svg`, in HTML mit Alternativtext („MOV Bewegen“), im PDF gleich groß (ca. 7 mm) in der ersten Spalte.
 
 | Icon | Eigenschaft | Farbe | Form | Heißt für dich |
@@ -130,7 +130,7 @@ Jede Eigenschaft bekommt ein eigenes, einfaches, einfarbiges Icon. Es steht in d
 - Prüfung: jede der neun Eigenschaften mit Icon, keine zwei Icons mit gleicher Form oder gleicher Farbe, bei 7 mm Druckgröße und in Graustufen noch unterscheidbar.
 
 
-### Icon je Aktion (Entscheidung Rinaldo 2026-12-29)
+### Icon je Aktion (Entscheidung unclesrouge 2026-12-29)
 Jede Aktion bekommt wie jede Eigenschaft ein eigenes, einfaches, einfarbiges Icon. Es steht **vor dem Verb auf jedem Knopf** (HTML und PDF), groß genug zum Erkennen (HTML ca. 26 px, PDF ca. 7 mm), mit Alternativtext. Anfänger erkennt die Auswahl an **Farbe und Form zugleich**, nie Farbe allein; Wort und Satz „wann gut“ bleiben immer daneben. Zentrales Set für alle 132 Figuren, eigenes Design, keine offiziellen Symbole, Ablage `bilder/icons/aktion-<aktion>.svg`. Universal-Aktionen kommen aus der Vorlage, figurenspezifische Aktionen (Hacken, Heilen, Tarnen …) bekommen beim ersten Auftreten ein eigenes Icon ins zentrale Set, nicht je Figur neu.
 
 | Icon | Aktion | Farbe | Form |
@@ -154,7 +154,7 @@ Jede Aktion bekommt wie jede Eigenschaft ein eigenes, einfaches, einfarbiges Ico
 - ARO-Knöpfe nur mit feiner terracottafarbener Linie abgesetzt, kein roter Block; Dein-Zug-Knöpfe hell. Form trägt die Unterscheidung, Farbe hilft.
 - Prüfung: jede Aktion/Reaktion mit Icon, keine zwei Aktionen mit gleicher Form, bei 8 mm Druckgröße erkennbar, Alternativtext je Icon in HTML.
 
-### Optik: ruhig und stylisch (Entscheidung Rinaldo 2026-12-29)
+### Optik: ruhig und stylisch (Entscheidung unclesrouge 2026-12-29)
 Die Karten sehen aus wie ein ruhiger Dienstausweis, nicht wie ein Spielautomaten-Display. Viel Weißraum, eine Akzentfarbe je Fraktion, Farbe nur als Orientierung — nie als Fläche, die schreit.
 
 - **Grund:** Weiß/warmes Off-White (`#ffffff` / `#f7f5f0`), Text fast Schwarz (`#24303a`), Nebentext Grau (`#5d6872`). Kein dunkler Kartenkörper, keine Neonränder, keine dicke Farbkante links.
@@ -166,7 +166,7 @@ Die Karten sehen aus wie ein ruhiger Dienstausweis, nicht wie ein Spielautomaten
 - **Bilder:** Ausweis- und Waffenbilder ohne farbigen Rahmen, nur runde Ecken; das Bild trägt die Farbe, die Karte bleibt ruhig.
 - Prüfung: Karte auf Armlänge lesbar, kein Element schreit lauter als der Name, Schwarz-Weiß-Ausdruck vollständig verständlich, Handy und A5-Druck zeigen dieselbe Ruhe (HTML hell wie PDF).
 
-### Englischer Begriff klein bei jeder Aktion (Entscheidung Rinaldo 2026-12-29)
+### Englischer Begriff klein bei jeder Aktion (Entscheidung unclesrouge 2026-12-29)
 Bei jeder Aktion steht der **englische Regelbegriff klein daneben**, damit der Anfänger ihn kennt und im Regelbuch/Army Builder suchen kann. Deutsch groß (verstehen), Englisch klein und grau in Versalien (suchen) — nie umgekehrt, nie nur Englisch.
 
 | Deutsch (groß) | Englisch (klein) |
@@ -209,14 +209,14 @@ Je Waffe ein Block mit Bild und eigener Mini-Tabelle, kein Fließtext:
 - `- Werte-Stand: Army-Daten <Datum/Version>, Liste <Band/Mission>` damit veraltete Karten erkennbar sind; bei Army-Update Werte neu aus den Daten erzeugen und Karten-PDF neu bauen, nie von Hand in der PDF korrigieren
 - Prüfung: jede Zahl gegen Army-Daten/Liste abgeglichen, jede Waffe der Liste mit Werten und Bild, kein Wert ohne Erklärung, Farbzeile auch schwarz-weiß lesbar (Zahl steht drin)
 
-## Bilder: Ausweisbild und Waffenbilder (Entscheidung Rinaldo 2026-12-29)
+## Bilder: Ausweisbild und Waffenbilder (Entscheidung unclesrouge 2026-12-29)
 - **Eigenes quadratisches Ausweisbild je spielbarer Figur**, nur für die Spielkarte: Kopf/Schultern, Blick in die Kamera, ruhiger Hintergrund, wie ein Dienstausweis-Foto. Es kommt in den Abschnitt „Spielen“ der Charakterkarte (Profil-Abschnitt „Spielkarte“ in HTML/PDF) und auf die A5-Karte — zusätzlich zu Referenz-/Stimmungs-/Freizeitbild, ersetzt keines davon. Erzeugt aus dem Prompt-Profil/Referenzbild der Figur, damit dieselbe Person erkennbar bleibt; kein Text, kein Logo im Bild.
 - **Quadratisches Bild je Waffe**, die die Figur in ihrer Missionsliste trägt: Waffe allein, diagonal, ruhiger Hintergrund, kein Text/Logo, eigenes Design (keine offiziellen Artworks). Waffenbilder werden **je Waffentyp einmal** erzeugt und von allen Figuren mit dieser Waffe wiederverwendet (z. B. Combi Rifle), nicht je Figur neu — sonst widersprechen sich dieselben Waffen auf verschiedenen Karten. Auf der Karte steht jedes Waffenbild neben Name und Reichweite (nah/mittel/weit) als eigener Knopf/Block, damit Anfänger sieht, womit er schießt.
 - Welche Waffen eine Figur hat, steht in der Charakter-.md im Spielkarte-Abschnitt (`- Waffen: Combi Rifle (mittel/weit); Pistole (nah); Nahkampfwaffe (nah)`), abgeglichen mit der Missionsliste; Bildpfade ebenso (`- Ausweisbild: …`, `- Waffenbilder: …`). Einzige Quelle bleibt die Charakter-.md; Profil, Karten-PDF und HTML zeigen dieselben Bilder.
 - Ablage: Ausweisbilder bei den Figurenbildern (`bilder/ausweis/<figur>.webp`), Waffenbilder zentral (`bilder/waffen/<waffe>.webp`), quadratisch, WebP für HTML, für Druck-PDF ausreichend groß (mind. 800 × 800).
 - Prüfung: 132/132 Ausweisbilder vorhanden, jede in den Listen vorkommende Waffe hat genau ein Bild, keine Karte zeigt eine Waffe ohne Bild oder ein Bild ohne Waffe in der Liste.
 
-## Mehrere A5-Karten je Figur (Entscheidung Rinaldo 2026-12-29)
+## Mehrere A5-Karten je Figur (Entscheidung unclesrouge 2026-12-29)
 Es dürfen **mehrere A5-Karten je Figur** werden, damit alle Informationen für einen Anfänger groß und lesbar draufpassen. Lieber zwei klare Karten als eine überfüllte: Schrift und Knöpfe werden nicht verkleinert, um alles auf eine Karte zu pressen.
 
 ### Standard-Aufteilung (seit Feedback E, 2026-12-29 — alte 1/2–2/2-Aufteilung überholt)
@@ -242,7 +242,7 @@ Es dürfen **mehrere A5-Karten je Figur** werden, damit alle Informationen für 
 - Papier-Empfehlung: 250–300 g, oder laminiert
 
 ## Datenquelle — Zusatzinfos in den Charakter-.md
-Entscheidung Rinaldo 2026-12-29: **Alle zusätzlichen Informationen für die Spielkarten werden bei den Charakter-.md-Dateien angehängt**, für die 132 spielbaren Figuren. Keine zweite Datenhaltung nur für Karten — die Charakter-.md ist die eine Quelle, Karten werden daraus erzeugt.
+Entscheidung unclesrouge 2026-12-29: **Alle zusätzlichen Informationen für die Spielkarten werden bei den Charakter-.md-Dateien angehängt**, für die 132 spielbaren Figuren. Keine zweite Datenhaltung nur für Karten — die Charakter-.md ist die eine Quelle, Karten werden daraus erzeugt.
 
 - Ort: je Figur ein eigener Unterabschnitt **`### Spielkarte (A5)`** am Ende ihres Abschnitts in `charakterbuch/CHARAKTERBUCH.md` (dort stehen alle 170 Figuren als `## N. Name`). Nur die 132 Listenfiguren bekommen den Unterabschnitt, die übrigen 38 nicht — so ist an der Datei selbst ablesbar, wer spielbar ist.
 - Feste Felder, immer gleiche Reihenfolge und Schreibweise, damit das Bau-Programm sie sicher auslesen kann:
@@ -261,7 +261,7 @@ Entscheidung Rinaldo 2026-12-29: **Alle zusätzlichen Informationen für die Spi
 - Programm ins Repository, PDF/HTML aus denselben Daten wie Charakterbuch.
 
 ## Sichtbar beim Charakter — einzige Quelle
-Entscheidung Rinaldo 2026-12-29: **Die Spielkarten-Infos sind auch beim Charakter sichtbar, als einzige Quelle. Das Karten-PDF wird aus dieser Quelle erstellt.**
+Entscheidung unclesrouge 2026-12-29: **Die Spielkarten-Infos sind auch beim Charakter sichtbar, als einzige Quelle. Das Karten-PDF wird aus dieser Quelle erstellt.**
 
 - Der Unterabschnitt `### Spielkarte (A5)` ist kein versteckter Bau-Datensatz: Er erscheint als eigener, aufklappbarer Abschnitt **„Spielkarte“** direkt im Charakterprofil — in der Charakter-HTML (`charaktere.html#figur-N`) und im Charakterbuch-PDF, bei genau den 132 spielbaren Figuren. Die übrigen 38 haben keinen solchen Abschnitt.
 - Sichtbar heißt derselbe Inhalt wie auf der Karte: Spielsatz, Stärke/Schwäche/Preis, Werte, Spezialist, Fähigkeiten, Waffe, Am Tisch, Merksatz. Leser sieht am Profil, wie die Figur gespielt wird, ohne erst die Karte zu drucken; QR auf der Karte führt genau zu diesem Abschnitt.
@@ -269,7 +269,7 @@ Entscheidung Rinaldo 2026-12-29: **Die Spielkarten-Infos sind auch beim Charakte
 - Marker bleiben Karten-Vorlage (auf jeder Karte gleich); nur die figurenspezifische Marker-Liste steht als Feld in der .md und im Profil.
 - Änderung an Werten/Fähigkeiten/Spielsatz immer nur in der Charakter-.md; danach Charakter-HTML, Charakterbuch-PDF und Karten-PDF neu erzeugen, damit alle drei denselben Stand zeigen. Vor dem Bau Prüfung 132/132 wie oben; weicht ein erzeugtes PDF/HTML von der .md ab, gilt die .md und wird neu gebaut, nie umgekehrt korrigiert.
 
-## Muster vor Rollout — AK-03 (Entscheidung Rinaldo 2026-12-29)
+## Muster vor Rollout — AK-03 (Entscheidung unclesrouge 2026-12-29)
 Mara ist der einfachste Fall (Mensch, Fusilier Lieutenant). Von den 132 Listenfiguren sind u. a. 27 Shasvastii und rund 20 Drohnen/Remotes; die Mara-Vorlage setzt still Kopf/Schultern-Ausweisbild, VITA = Wunden und menschliches Schießen/Entdecken voraus. Bevor die übrigen Karten gebaut werden, nur **zwei** Härtefälle als Muster, Rest später:
 
 1. **Osshae (Shasvastii, Noctifer, Nr. 117)** — Tarnung: Was steht auf der Karte, solange er ein Marker ist? ARO „Nichts tun“ ist hier oft richtig, nicht Schwäche. Ausweisbild, Aktionen und Warnung für getarnte Shasvastii klären.
@@ -315,9 +315,9 @@ Entscheidung nach Feedback E: Die Karte muss ohne Regelbuch und ohne Suchen funk
 - **3 Karten / 6 Seiten je Figur sind erlaubt** und der Standard; einfache Figuren dürfen weniger haben, aber „Ich bin dran“ und „Ich reagiere“ bleiben getrennte Seiten. Alte Angaben `1/2` und `2/2` in diesem Konzept sind überholt und oben entsprechend markiert/angeglichen.
 
 ## Aufgabenliste
-- AK-01 Umfang: erledigt — nur 132 Listenfiguren, Pakete je Mission (Rinaldo 2026-12-29)
+- AK-01 Umfang: erledigt — nur 132 Listenfiguren, Pakete je Mission (unclesrouge 2026-12-29)
 - AK-02 Echte Werte: Profilzeile MOV/CC/BS/PH/WIP/ARM/BTS/VITA/S + Punkte/SWC auf Karte 1, Waffen PS/B/Munition/Rettung/Reichweitenbänder und fertige Zielzahlen auf Karte 1/3 (früher Karte 2, überholt), jeder Wert erklärt, Mara-Probe als Muster
-- AK-03 Musterkarten: Mara (erledigt, Pilot live) + **nur zwei Härtefälle: Osshae (Shasvastii, Noctifer) und Orbit (Drohne, 'Clipper' Dronbot)**, Sichtprüfung, Vorlage daran erweitern. Entscheidung Rinaldo 2026-12-29: nur Shasvastii und eine Drohne als Muster, Rest später — Aino (TAG), Widget (Kreatur), Motorisierte u. a. erst nach diesen beiden, kein Rollout auf die übrigen 129 vor AK-03
+- AK-03 Musterkarten: Mara (erledigt, Pilot live) + **nur zwei Härtefälle: Osshae (Shasvastii, Noctifer) und Orbit (Drohne, 'Clipper' Dronbot)**, Sichtprüfung, Vorlage daran erweitern. Entscheidung unclesrouge 2026-12-29: nur Shasvastii und eine Drohne als Muster, Rest später — Aino (TAG), Widget (Kreatur), Motorisierte u. a. erst nach diesen beiden, kein Rollout auf die übrigen 129 vor AK-03
 - AK-04 Zusatzinfos je der 132 Figuren als `### Spielkarte (A5)` in `charakterbuch/CHARAKTERBUCH.md` anhängen (Spielsatz, Stärke/Schwäche/Preis, Werte, Spezialist, max. 3 Fähigkeiten, Waffe, Am Tisch, Merksatz) + Zähl-/Vollständigkeitsprüfung 132/132
 - AK-05 QR Sheet/Liste je Karte erzeugen und scan-prüfen
 - AK-06 Abschnitt „Spielkarte“ sichtbar im Charakterprofil: Charakter-HTML + Charakterbuch-PDF, nur 132 Spielbare, direkt aus `### Spielkarte (A5)` erzeugt
@@ -347,7 +347,7 @@ Entscheidung nach Feedback E: Die Karte muss ohne Regelbuch und ohne Suchen funk
 ## Offene Fragen
 - AK-18 Optik ruhig/stylisch: helles Kartenlayout, gedeckte Akzent-/Icon-Palette, Pastell-Bänder, feine Linien statt Farblöcke, in Vorlage HTML/PDF/Profil gleich; Mara/Osshae/Orbit als Muster, Graustufen- und Handy-Prüfung
 - AK-19 Englischer Begriff klein bei jeder Aktion (MOVE, BS ATTACK, DISCOVER, DODGE, IDLE …), aus Charakter-.md, HTML/PDF/Profil gleich, Prüfung keine Aktion ohne Begriff
-- AK-F01 Echte Werte plus Erklärung statt nur Stufen? Entschieden Rinaldo 2026-12-29: Ja, echte Werte unterbringen
+- AK-F01 Echte Werte plus Erklärung statt nur Stufen? Entschieden unclesrouge 2026-12-29: Ja, echte Werte unterbringen
 - AK-F02 Rückseite mit Abhak-Feldern? Empf. Ja
 - AK-F03 Aktivierungs-Knöpfe auch als Streifen auf der Vorderseite? Empf. Ja, Kurzform; voller Baum Rückseite oben
 
@@ -356,7 +356,7 @@ Entscheidung nach Feedback E: Die Karte muss ohne Regelbuch und ohne Suchen funk
 Vorlage ist der Entwurf in `konzept-karten/` (dunkle Kopfbalken, Sechseck-Werte, Aktionskacheln, Reichweiten-Balken, Menü „Was will ich tun?“). Gilt vor den Optik-Vorgaben weiter oben. Quelle je Figur: `charakterbuch/karten/<figur>.md`, Bau: `tools/baue_karten.py`; Web, PDF und Charakterseite entstehen daraus. Maße in Zoll.
 
 
-## Datenquellen für die Kartenwerte (Ergänzung Rinaldo 2027-01-01)
+## Datenquellen für die Kartenwerte (Ergänzung unclesrouge 2027-01-01)
 
 Werte, Profile, Waffen, Skills und Punktekosten (N5) kommen als JSON-Dateien aus der Army-API von Corvus Belli.
 

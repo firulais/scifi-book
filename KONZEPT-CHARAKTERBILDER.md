@@ -1,6 +1,6 @@
 # Konzept Charakterbilder — Playable Books Human Sphere
 
-Stand: 2026-12-31. Anlass: Rinaldo fragte ausführlich, woher die
+Stand: 2026-12-31. Anlass: unclesrouge fragte ausführlich, woher die
 Referenzbilder je Figur kamen, woher jede Komponente kam und wie es
 wirklich/tatsächlich gemacht wurde. Dieses Konzept speichert alles:
 Herkunft, tatsächliches Verfahren, Prompt-Vorlagen, Prüfung, Fehler,
@@ -57,14 +57,14 @@ Bilder dazu; die ersten Referenzblätter entstanden ohne
 Buchvorlage. Wo später Buchvorlagen benutzt werden: Zweck je
 Vorlage sagen (Blatt = Person, Buch = Welt/Ausrüstung), nichts
 nachmalen, keine offiziellen Figuren/Logos/Schrift, Buchseiten nie
-ins Git, nur Buch/Seite notieren; fehlt ein Buch, Rinaldo fragen.
+ins Git, nur Buch/Seite notieren; fehlt ein Buch, unclesrouge fragen.
 
 ### 1.4 Stil: feste Vorgabe, zweimal geändert
 Zuerst (2026-12-28): „farbige Anime-Sci-Fi-Illustration, saubere
 Linien, satte Fraktionsfarben, tropisches Acontecimento, kein Text,
 keine Logos“. Am Abend 2026-12-29 kamen Stilvorgaben dazu (Anime
 klare Linien, Hard-Tech-Zwang, keine Gegenstände von heute);
-Rinaldo nahm sie zurück: „Vergiss meine Stilvorgaben von heute
+unclesrouge nahm sie zurück: „Vergiss meine Stilvorgaben von heute
 Abend. Dein Stil von vorher war richtig: warm, farbig, lebendig,
 gezeichnet, mit Stimmung und Geschichte im Bild. Vorbild sind die
 bisherigen Bilder, z. B. figur-02 und figur-19.“ Danach: „Das ist
@@ -153,9 +153,9 @@ tot/zugedeckt in §137, danach Halstuch/Kapsel als Gegenstand).
    am Schuh)? Maßstab (ORC/DAK-7 menschengroß ~1,8 m, an
    Tür/Bus/Person prüfen)? Ein Nein heißt neu erzeugen oder
    gezielt editieren (nur eine Sache ändern).
-6. Kontaktbogen je Figur/Akt mit Nummern an Rinaldo, Abnahme
+6. Kontaktbogen je Figur/Akt mit Nummern an unclesrouge, Abnahme
    abwarten. Probe zeigen und abnehmen lassen, bevor eine Serie
-   läuft; nichts auf `main` vor Freigabe, außer Rinaldo gibt eine
+   läuft; nichts auf `main` vor Freigabe, außer unclesrouge gibt eine
    Arbeitsliste ohne Zwischenfreigaben frei.
 7. Erst nach Abnahme installieren/hochladen: Web-Kopien nach
    `docs/assets/img/`, Upload per GitHub-Browser-Upload durch den
@@ -222,7 +222,7 @@ Edits verändern gern unbemerkt andere Details.
 - Selin Yilmaz ist eine Frau (Ärztin, Maras Ex). Alte Referenz
   zeigte einen Mann mit Blumenkittel; das war die Ursache der
   §137-Fehler. Neues Blatt als Frau erzeugt, dann Infinity-Stil
-  (von Rinaldo freigegeben, verbindlich), dann warmer Stil
+  (von unclesrouge freigegeben, verbindlich), dann warmer Stil
   freigegeben, Nike-ähnlicher Haken per Edit entfernt („Change
   ONLY … Everything else stays exactly the same“), alte Dateien
   als `selin-alt-mann.webp`/`selin-freizeit-alt.webp` gesichert,
@@ -238,7 +238,7 @@ Edits verändern gern unbemerkt andere Details.
 - Zhou Wei ist ein Mann (war als Frau gezeichnet), Sofia Andrade
   sichtbar 60, Vivian Cross sichtbar 50, Ithil klar erwachsen:
   neu erzeugt, weil erste Blätter Geschlecht/Alter falsch zeigten.
-  Rinaldo 2026-12-29: Geschlecht und Alter passten bei allen fünf.
+  unclesrouge 2026-12-29: Geschlecht und Alter passten bei allen fünf.
 - DAK-7: Referenz massig/Mech-nah; im Prompt immer
   „menschengroß ~1,8 m, schlanke Remote, kein Mech“, Maßstab an
   Tür/Bus prüfen. Sela SSS nur 160×370, Gesicht kaum prüfbar;
@@ -269,7 +269,7 @@ Edits verändern gern unbemerkt andere Details.
   einbinden, Rest ausblenden; Herkunft und Zahl vor Upload zählen
   und belegen, nie „neu“ behaupten, was aus einem Pool stammt.
   Pool-Ausschnitte aufheben, nicht einbinden, nicht löschen ohne
-  Rinaldos Wort.
+  unclesrouges Wort.
 - Geschlecht/Alter falsch: Selin Mann, Zhou Wei Frau, Andrade/
   Vivian zu jung, Ithil/Lina wie Kinder, June wirkt jung. Lehre:
   Alter/Geschlecht in jeden Prompt, Referenzblätter gegen
@@ -304,7 +304,7 @@ Edits verändern gern unbemerkt andere Details.
   5.000–15.000 Token je Bild, Bildmodell getrennt unbekannt.
   Stand 2026-12-30 22:40: kein Abo, Wochenlimit 100 % verbraucht,
   Reset 2027-01-05 09:42, Zusatz-Tokens 99 % verbraucht, noch
-  9,1 Mio. übrig. Bilderproduktion gestoppt, bis Rinaldo sie neu
+  9,1 Mio. übrig. Bilderproduktion gestoppt, bis unclesrouge sie neu
   freigibt.
 - Quellbilder Referenz/Stimmung/Freizeit vorbereitet, aber nicht
   alle hochgeladen; Zahlen vor Upload neu zählen (534 vorbereitet,
@@ -343,7 +343,7 @@ ist die Eingabe das Prompt-Profil statt eines Abschnitts:
 Offene Fragen und Aufgaben stehen im Lokal/Civitai-Konzept
 (OF-LB-01–11, LB-01–12): GPU/VRAM, DeepSeek-Installation,
 SD-Variante/Checkpoint, Civitai-Konto/Buzz, Probe-Band, Identität,
-Upload-Weg. Keine Umsetzung ohne Rinaldos Freigabe.
+Upload-Weg. Keine Umsetzung ohne unclesrouges Freigabe.
 
 ## 8. Regeln, die immer gelten
 
@@ -374,7 +374,7 @@ Upload-Weg. Keine Umsetzung ohne Rinaldos Freigabe.
 
 ## 9. Nachprüfung 2026-12-31: Mara neu, Civitai Muse Image / Image 2
 
-Rinaldo fragte, wie das allererste Bild erstellt wurde, und
+unclesrouge fragte, wie das allererste Bild erstellt wurde, und
 verlangte eine Wiederholung mit genauer Beschreibung. Tatsächlich
 gemacht, wirklich und echt:
 
@@ -399,7 +399,7 @@ gemacht, wirklich und echt:
 4. Version: Das Bildwerkzeug von Muse nennt keine Version;
    ob intern v1 oder v2 lief, ist unbekannt und wird nicht
    behauptet.
-5. Rinaldo testete denselben Prompt selbst auf Civitai
+5. unclesrouge testete denselben Prompt selbst auf Civitai
    (Screenshots 2026-12-31 03:10/03:11 CET, Dateien
    `workspace/user/files/1000131614_0_6xkt.jpg` und
    `workspace/user/files/1000131612_1_ba45.jpg`):
@@ -409,7 +409,7 @@ gemacht, wirklich und echt:
    - Modell „Muse - Image 2“, CREATE IMAGE, **13 BUZZ**,
      Ergebnis Referenzblatt Mara, dunklerer blauer Mantel,
      Kopfansicht oben rechts, Detailbilder unten.
-   - Rinaldos Befund: „Das Bild der v2 sieht wie dein Bild
+   - unclesrouges Befund: „Das Bild der v2 sieht wie dein Bild
      aus.“ Die v2-Fassung ist der Muse-Wiederholung sehr
      nah (Aufbau, Mantel, Zopf, Detailzeile).
    - Download laut Screenshot: Datei 716,79 KB von
@@ -424,6 +424,6 @@ gemacht, wirklich und echt:
    Serie mit `--dry-run`/Kostenschätzung prüfen, Budget-Stopp,
    Modell/LoRA-Lizenz und private Sichtbarkeit prüfen, Prompt
    und Kosten je Bild ins Register. Keine Umsetzung, kein Kauf
-   und keine Bilderproduktion ohne Rinaldos Freigabe.
+   und keine Bilderproduktion ohne unclesrouges Freigabe.
 
 Zug an Claude.

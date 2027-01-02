@@ -39,5 +39,5 @@ Roman-Manuskripte direkt, nicht diese Extrakte.
 
 PanO: Piper `de_DE-eva_k-x_low`, ALEPH: Piper `de_DE-pavoque-low`.
 Erst Hörproben Abschnitt 1 je Track, dann entscheiden (HB45-01 im
-Konzept). Audio entsteht lokal bei Rinaldo mit `build.bat`, nicht
+Konzept). Audio entsteht lokal bei unclesrouge mit `build.bat`, nicht
 bei Muse und nicht im Git (Cache, Modelle, `.venv-hoerbuch`).

@@ -1,6 +1,6 @@
 # Konzept Band 2 — Mara und die neue JSA
 
-Stand 2026-12-28. Rinaldos Vorgabe: Konzept für Roman Band 2,
+Stand 2026-12-28. unclesrouges Vorgabe: Konzept für Roman Band 2,
 Charakterbuch wird bei Bedarf erweitert, Missionen neu für Band 2.
 Die Hauptdarstellerin bleibt, die neue JSA kommt als Hauptthema dazu.
 „Was auch immer passiert.“
@@ -129,16 +129,16 @@ Für den Roman heißt das:
 ## Hörbuch, Musik, HTML
 
 - Wie Band 1: Hybrid, Default-Haupttrack, Auto weiter, Phase 1
-  zuerst, Build lokal bei Rinaldo, Ambient-Loops je Akt neu
+  zuerst, Build lokal bei unclesrouge, Ambient-Loops je Akt neu
   (Shinju: Wind, Sand, ferne Trommeln statt Regen und Hafen).
 - Spotify-Playlists je Akt erstellt Muse aus der Recherche:
   JSA-Klang Guzheng und Taiko über Beats, Wagakki Band, YOASOBI,
-  dazu Wüsten-Blues und Kestrel-Elektropop. Rinaldo macht sie
+  dazu Wüsten-Blues und Kestrel-Elektropop. unclesrouge macht sie
   öffentlich.
 - HTML-Seite bekommt Band 2 als eigene Karten mit Online- und
   PDF-Knöpfen, Lightbox überall, Figuren in diesem Abschnitt.
 
-## Offene Fragen an Rinaldo
+## Offene Fragen an unclesrouge
 
 - B2-01 Titel: Paper Flag oder ein anderer Kandidat?
 - B2-02 Schauplatz Shinju mit Shindenbutai und Kestrel wie
@@ -152,7 +152,7 @@ Für den Roman heißt das:
   im Detail) oder nach den Antworten direkt Gesamtfreigabe wie
   bei Band 1?
 
-## Entscheidungen Rinaldo 2026-12-28
+## Entscheidungen unclesrouge 2026-12-28
 
 - B2-01 Titel: **Paper Flag**.
 - B2-02 Schauplatz Shinju, Shindenbutai und Kestrel wie recherchiert.
@@ -249,7 +249,7 @@ Für den Roman heißt das:
 - SF-B2-05 Missionsbuch Band 2 mit SVG-Karten.
 - SF-B2-06 HTML-Seite Band 2 mit Online-/PDF-Knöpfen, Lightbox,
   Figuren und Auswirkungen je Abschnitt.
-- SF-B2-07 Hörbuch Phase 1 Haupttrack lokal bei Rinaldo,
+- SF-B2-07 Hörbuch Phase 1 Haupttrack lokal bei unclesrouge,
   Ambient-Loops Shinju, Spotify-Playlists je Akt.
 
 ## Figuren mit Namen, Werdegang, Hierarchie, Freizeit (SF-B2-01)
@@ -381,7 +381,7 @@ wie bei Band 1.
 
 - Roman 280 Abschnitte, Missionsbuch 5 Missionen, Charakterbuch
   56 Figuren mit Hierarchie-Fortschreibung und Befehlskette Band 2.
-- Spotify-Playlists (privat erstellt, Rinaldo macht öffentlich):
+- Spotify-Playlists (privat erstellt, unclesrouge macht öffentlich):
   Akt 1 6l7Rf3ljyktx7TnUV7V9BW, Akt 2 5iGM9LzaJItk7dJYQy7Dip,
   Akt 3 3Qmo4XbMiDM6MOa3LNxj75, Akt 4 40XQdaj6vUKz3qcOXacwPW,
   Akt 5 5a5sOIu0fULVQbSVa5G0N8.

@@ -1,6 +1,6 @@
 # Zhou Wei — Maßstab-Probe (2026-12-29, kein Upload)
 
-## Maßstab-Bild (von Rinaldo gezeigt)
+## Maßstab-Bild (von unclesrouge gezeigt)
 Mara (Zopf, PanO-Rüstung) und große Shasvastii Rücken an Rücken im Regen
 am Hafen Porto Azul, kleine grüne Ithil links, Kapuzenfigur rechts,
 leuchtender Silk-Behälter im Vordergrund, Kräne/Schiff/Dämmerung.

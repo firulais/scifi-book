@@ -61,7 +61,7 @@ zurückgenommen. Inhaltliche Festlegungen bleiben:
    Keine Tote lebend? Passiert, was im Text passiert?
    Ganzer Kopf im Bild, auch nach Zuschnitt? Keine Logos/Text?
    Ein Nein heißt neu erzeugen oder gezielt editieren.
-6. Kontaktbogen je Figur/Akt mit Nummern an Rinaldo, Abnahme abwarten.
+6. Kontaktbogen je Figur/Akt mit Nummern an unclesrouge, Abnahme abwarten.
 7. Erst nach Abnahme installieren und hochladen: Web-Kopien in
    `pages-upload/docs/assets/img/`, Upload über GitHub-Webseite in
    Bündeln von höchstens 40 Dateien, Dateizahl gegen Register prüfen.
@@ -151,7 +151,7 @@ Edits verändern gern unbemerkt andere Details.
   Selin mit Stethoskop/Blumenkittel. Lehre: Zustandstabelle je Akt,
   ganzer Abschnitt vor dem Prompt, ein Referenzbild je Figur/Zustand.
 - Stilwechsel am Abend (Hard-Tech, keine Gegenstände von heute)
-  wurde von Rinaldo zurückgenommen; der warme Stil von vorher war
+  wurde von unclesrouge zurückgenommen; der warme Stil von vorher war
   richtig. Lehre: Stil nicht eigenmächtig ändern, Probe zeigen.
 - Prompts alter Bilder nicht gespeichert (nur Kurzform im Register).
   Lehre: Prompt je Bild ins Register, ab jetzt.
@@ -167,7 +167,7 @@ Edits verändern gern unbemerkt andere Details.
   143 Misaki Ueda. Dateien in `bilder/proben-73-170/`,
   vorhandene Bilder werden nicht überschrieben, kein Upload vor Abnahme.
 
-## 7. Maßstab-Korrektur (Rinaldo, 2026-12-29 22:14)
+## 7. Maßstab-Korrektur (unclesrouge, 2026-12-29 22:14)
 
 Maßstab sind die ersten Bilder (z. B. Mara + Shasvastii Rücken an
 Rücken im Regen am Hafen, Silk-Behälter): Stimmung, Spannung, Wetter

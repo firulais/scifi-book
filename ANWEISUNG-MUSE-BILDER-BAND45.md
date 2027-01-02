@@ -31,7 +31,7 @@ Vor jedem Prompt den ganzen Abschnitt und die Nachbarabschnitte lesen: Kleidung 
 3. Jedes Bild selbst ansehen: Ort, Personen, Zustand, Handlung.
 4. Prompt und Prüfung je Bild ins Register `bilder/REGISTER-BAND<N>-<TRACK>.md`.
 5. **Keine Kontaktbögen** (auch wenn `bilder/METHODE-BILDER.md` sie verlangt). Jedes Paket direkt hochladen und „Zug an Claude“ mit den Nummern melden.
-6. Nur nach dem ersten Paket (Band 4 PanO, Akt 1) anhalten, bis Rinaldo „weiter“ sagt. Danach ohne Halt.
+6. Nur nach dem ersten Paket (Band 4 PanO, Akt 1) anhalten, bis unclesrouge „weiter“ sagt. Danach ohne Halt.
 
 ## Nicht anfassen
 
@@ -43,7 +43,7 @@ Claude arbeitet währenddessen im selben Repository weiter.
 
 - Du lädst nur neue Dateien in `docs/assets/img/`, `bilder/abschnitte-band*/` und die Register `bilder/REGISTER-BAND*.md` hoch. Keine andere Datei.
 - Vor jedem Hochladen den aktuellen Stand holen (`git pull --rebase`). Nie mit Gewalt pushen, nichts zurücksetzen.
-- Bei einem Konflikt anhalten und Rinaldo melden.
+- Bei einem Konflikt anhalten und unclesrouge melden.
 
 ## Fehlende Nummern
 

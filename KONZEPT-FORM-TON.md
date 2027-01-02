@@ -1,7 +1,7 @@
 # Konzept — Form und Ton
 
 Stand: 2026-12-28. Nur Konzept im .md-Format, Teil des Hauptkonzepts `KONZEPT-HAUPT.md`.
-Offene Fragen 1 und 2 aus dem Hauptkonzept werden hier ausgearbeitet, Entscheidung durch Rinaldo.
+Offene Fragen 1 und 2 aus dem Hauptkonzept werden hier ausgearbeitet, Entscheidung durch unclesrouge.
 
 ## Form — die vier Möglichkeiten
 
@@ -17,7 +17,7 @@ Nachteil: weniger Spiel, Wiederspielwert nur über andere Wege.
 
 ### C. Missionsbuch fürs Tabletop mit Miniaturen
 Missionen für zwei Spieler oder solo gegen KI-Regeln, Geschichte zwischen den Spielen.
-Vorteil: nutzt Rinaldos Figuren und die Community, Kampagnenausgang verändert Profile wie online.
+Vorteil: nutzt unclesrouges Figuren und die Community, Kampagnenausgang verändert Profile wie online.
 Nachteil: braucht Gegner, Tisch, Figuren; Geschichte tritt hinter Regeln zurück.
 
 ### D. Hybrid (Vorschlag)
@@ -61,7 +61,7 @@ Regel: Kein Tod ohne Namen, kein Sieg ohne Rechnung, kein Alien ohne Innenleben,
 - Gegner verstehen, nicht entschuldigen. Blick von der anderen Seite je Band.
 - Minderheitenvoten stehen lassen: Figuren dürfen widersprechen und recht behalten.
 
-## Offene Fragen an Rinaldo
+## Offene Fragen an unclesrouge
 
 1. Form A, B, C oder D Hybrid?
 2. Ton 1, 2 oder 3 „schön, aber mit Preis“?
@@ -69,11 +69,11 @@ Regel: Kein Tod ohne Namen, kein Sieg ohne Rechnung, kein Alien ohne Innenleben,
 4. Charakterbogen: Zustandsblatt im Buch, ausdruckbar, oder nur im Kopf?
 5. Tabletop-Anhang je Band ja/nein?
 
-## Entscheidung Rinaldo 2026-12-28
+## Entscheidung unclesrouge 2026-12-28
 
 Form D Hybrid, Ton 3 „schön, aber mit Preis“.
 
-## Bauform nach Rinaldos Wunsch (2026-12-28)
+## Bauform nach unclesrouges Wunsch (2026-12-28)
 
 Roman zuerst, Mission als Challenge darin. Direkter Einstieg in Welt und Menschen wie in Warhammer-Romanen, echte Dialoge, Gedanken und Hintergründe. Challenges — holen, observieren, zerstören, öffnen, besorgen — als Missionen wie Paradiso, Dire Foes und Online-Kampagnen; je nach Ausgang geht das Kapitel anders weiter. Die Tiefe über das echte Leben der Figuren ist unser Beitrag. Geschrieben für Erwachsene.
 

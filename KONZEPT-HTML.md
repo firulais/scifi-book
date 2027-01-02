@@ -1,6 +1,6 @@
 # Konzept — Lesbare HTML-Seite aus denselben .md Dateien
 
-Stand: 2026-12-28. Beispiel Rinaldo: OUTBREAK Scenario, experience.corvusbelli.com, Screenshots 1000130636–1000130640.
+Stand: 2026-12-28. Beispiel unclesrouge: OUTBREAK Scenario, experience.corvusbelli.com, Screenshots 1000130636–1000130640.
 
 ## Beispiel-Befund
 
@@ -33,7 +33,7 @@ Alle drei Bücher als lesbare HTML-Seite aus denselben .md Dateien wie PDF: Roma
 - Roman-Zustand im Browser speichern ja/nein?
 - Nur lokal oder später GitHub Pages?
 
-Entscheidung Rinaldo 2026-12-28: Auch Roman und Charakterbuch aufklappbar. Roman Akte/Abschnitte/Zustandsblatt/Erstvorkommen aufklappbar, Charakterbuch je Figur Abschnitte Beschreibung/Werdegang/Hierarchie/Container/Freizeit aufklappbar, Missionsbuch wie Beispiel.
+Entscheidung unclesrouge 2026-12-28: Auch Roman und Charakterbuch aufklappbar. Roman Akte/Abschnitte/Zustandsblatt/Erstvorkommen aufklappbar, Charakterbuch je Figur Abschnitte Beschreibung/Werdegang/Hierarchie/Container/Freizeit aufklappbar, Missionsbuch wie Beispiel.
 
 Umgesetzt 2026-12-28: statische HTML-Seite unter `html/` (index, roman, missionen, charaktere), Bau-Programm `tools/baue_html.py`, alles aufklappbar, dunkel/hell, Zustand lokal, keine Veröffentlichung.
 

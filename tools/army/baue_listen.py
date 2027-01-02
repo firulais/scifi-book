@@ -232,7 +232,7 @@ BEWEIS = {
 }
 
 BEKANNTE_CODES = [
-    # Rinaldos Code: PanOceania, "Band 1 Mission 1", 1 Fusilier
+    # unclesrouges Code: PanOceania, "Band 1 Mission 1", 1 Fusilier
     "ZQpwYW5vY2VhbmlhEEJhbmQgMSBNaXNzaW9uIDGBLAEBAQABAAEBAQAA",
     # Starmada-Liste aus dem Netz (schema3, 2 Gruppen, 15 Trooper)
     "g%2BoIc3Rhcm1hZGEBIIEsAgEBAAoAhbABAwAAAIWwAQQAAACFsAEFAAAAhksBAgAAAIZJAQUAAACGSQEFAAAAhecBBQAAAIX5AQQAAACF%2BQEDAAAAhegBBAAAAgEABQCF4QEBAAAAhbUBBAAAAIW2AQEAAACFpwEIAAAAhb0BAQAA",

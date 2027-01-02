@@ -1,4 +1,4 @@
-# Konzept Spielanleitung (Rinaldo 2026-12-28)
+# Konzept Spielanleitung (unclesrouge 2026-12-28)
 
 Allgemeine Spielanleitung für alle Bände, verbindlich für Folgebände. Sie steht am Anfang jedes Missionsbuchs und als aufklappbares Feld „So wird gespielt“ oben auf jeder Missions-HTML-Seite vor Mission 1. Keine Doppelung: Sie ersetzt/integriert das frühere „So benutzt du dieses Buch“.
 
@@ -19,16 +19,16 @@ Allgemeine Spielanleitung für alle Bände, verbindlich für Folgebände. Sie st
 - Ausgang verändert Welt: Zustand, Schulden, Beziehungen, Gedenkliste in nächste Mission/Akt/Folgeband.
 - Ehrlich: nicht playgetestet, Zielzahlen gesetzt nicht balanciert.
 
-## Mission nach Aktende, Pseudo-Abschnitt im Roman (Rinaldo 2026-12-28)
+## Mission nach Aktende, Pseudo-Abschnitt im Roman (unclesrouge 2026-12-28)
 - Die Mission eines Akts wird nach dem ganzen Akt gespielt, also nach Abschnitt 56/112/168/224/280, vor dem nächsten Akt. Grund: Der Roman erzählt erst, warum die Figuren fürchten und handeln; wer vorher spielt, kennt die Menschen noch nicht.
 - Im Roman-HTML steht an jeder dieser Stellen ein Pseudo-Abschnitt: aufklappbares Feld "Mission X — <Titel> spielen" im Stil der Abschnitte, mit Ziel in einem Satz, Link-Knopf zur Mission auf der Missionsseite (Anker #mission-X), Hinweis 150 Punkte Geschichte / 300 Punkte volles Spiel, Ausgang und Zustand eintragen, danach mit nächstem Akt weiterlesen.
 - Kein echter Abschnitt: keine Nummer im Graphen, keine Entscheidung, Abschnitte bleiben 280. Im Hörbuch entspricht dem das Missions-Zwischenkapitel nach jedem Akt.
 - Für Folgebände von Anfang an einplanen, Bau-Programme erzeugen das Feld (pseudo_mission in tools/baue_html.py).
 
-## Haupttrack im Roman markieren (Rinaldo 2026-12-28)
+## Haupttrack im Roman markieren (unclesrouge 2026-12-28)
 Die 100 Default-Abschnitte je Band (Default-Pfad, erste Entscheidung, wie im Hörbuch) werden in der Roman-HTML an der Abschnitts-Überschrift farbig mit „Haupttrack" markiert, wie im Hörbuch-Spieler. Ableitung aus den Manuskripten im Bau-Programm (`haupttrack()` in `tools/baue_html.py`), nicht von Hand gepflegt.
 
-## Missions-Stimmungsbilder und Karten (Rinaldo 2026-12-28)
+## Missions-Stimmungsbilder und Karten (unclesrouge 2026-12-28)
 - Je Mission ein Stimmungsbild Hochformat wie im Roman, Figuren beider Teams, Schauplatz der Mission, kein Text/Logo.
 - Je Mission Karte beschreiben und wie gewohnt als SVG erstellen: Spielfeld, Aufstellungszonen, Ziele, Auto-Player, Zivilisten, Gelände. Beschreibung im Missionsbuch/HTML neben der Karte, damit Spieler sie mit eigenem Gelände nachbauen können.
 - Gilt für Band 1-3 und Folgebände, beide Tracks teilen dieselbe Mission/Karte.

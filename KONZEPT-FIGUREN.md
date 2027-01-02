@@ -1,13 +1,13 @@
 # Konzept — Figurenbestand (Miniaturen)
 
 Stand: 2026-12-27. Nur Konzept im .md-Format, kein Bau, kein Commit ohne Freigabe.
-Grundlage: drei Fotos von Rinaldo vom 2026-12-27 (Regal), dazu seine Angabe: **Diese Figuren haben wir — und viele andere auch noch, aber nicht gebaut.**
+Grundlage: drei Fotos von unclesrouge vom 2026-12-27 (Regal), dazu seine Angabe: **Diese Figuren haben wir — und viele andere auch noch, aber nicht gebaut.**
 
 ## Was auf den Fotos steht
 
 - **Infinity: Betrayal** — Graphic Novel von Victor Santos und Agustín Graham Nakamura, groß im Regal aufgestellt. Ko Dali auf dem Cover.
 - **Infinity: Outrage** — Manga von Victor Santos und Kenny Ruiz, links daneben.
-- Daneben ein Qi-Gong-Buch — das Regal ist kein reines Infinity-Regal, sondern Rinaldos echtes Regal.
+- Daneben ein Qi-Gong-Buch — das Regal ist kein reines Infinity-Regal, sondern unclesrouges echtes Regal.
 - Davor eine große Sammlung Infinity-Miniaturen, teils bemalt, teils grundiert/unbemalt, auf gestalteten Bases.
 
 ## Figuren auf den Fotos (Sichtung, ohne Gewähr auf Einheitennamen)
@@ -18,9 +18,9 @@ Grundlage: drei Fotos von Rinaldo vom 2026-12-27 (Regal), dazu seine Angabe: **D
 - Mehrere Figuren liegen beziehungsweise stehen als Marker/kleine Teile in der Mitte.
 - Zustand gemischt: fertig bemalt mit Bases, grundiert, unbemalt. Das ist eine gewachsene Sammlung, kein Vitrinen-Set.
 
-Einzelne Einheitennamen werden erst zugeordnet, wenn Rinaldo sie bestätigt oder wir sie gegen Armeelisten/Unit Profiles abgleichen. Nichts raten.
+Einzelne Einheitennamen werden erst zugeordnet, wenn unclesrouge sie bestätigt oder wir sie gegen Armeelisten/Unit Profiles abgleichen. Nichts raten.
 
-## Bestand laut Rinaldo
+## Bestand laut unclesrouge
 
 - Die Figuren auf den Fotos sind vorhanden.
 - **Viele weitere Figuren sind ebenfalls vorhanden, aber noch nicht gebaut** (nicht zusammengebaut / nicht bemalt).
@@ -28,7 +28,7 @@ Einzelne Einheitennamen werden erst zugeordnet, wenn Rinaldo sie bestätigt oder
 
 ## Bedeutung für das Buchkonzept
 
-- Rinaldo spielt Infinity selbst und besitzt die Graphic Novels *Betrayal* und *Outrage* im Original — die Fan-Reihe kommt aus der eigenen Sammlung, nicht aus Recherche allein.
+- unclesrouge spielt Infinity selbst und besitzt die Graphic Novels *Betrayal* und *Outrage* im Original — die Fan-Reihe kommt aus der eigenen Sammlung, nicht aus Recherche allein.
 - Die vorhandenen Figuren können als Referenz dienen: Fraktionen, Einheiten und Charaktere, die im Buch vorkommen, lassen sich an echten Modellen prüfen (Ausrüstung, Silhouette, Farben).
 - Falls später Bilder ins Buch kommen: eigene Fotos eigener Figuren sind eine Option — Entscheidung dazu ist noch offen (siehe offene Fragen im Konzept, Bilder/Karten/Charakterbogen).
 - Der unbemalte/un gebaute Teil ist kein Mangel, sondern Bestand für später — wie bei den Büchern: erst Konzept, dann bauen.
@@ -42,7 +42,7 @@ Einzelne Einheitennamen werden erst zugeordnet, wenn Rinaldo sie bestätigt oder
 
 ## Erstes Inventar — geraten aus den Fotos (2026-12-27)
 
-Auf Rinaldos Wunsch geraten. Alles mit Unsicherheit: sicher / wahrscheinlich / geraten. Korrektur durch Rinaldo geht vor. Gezählt grob 60+ Figuren auf den Fotos, plus viele ungebaut.
+Auf unclesrouges Wunsch geraten. Alles mit Unsicherheit: sicher / wahrscheinlich / geraten. Korrektur durch unclesrouge geht vor. Gezählt grob 60+ Figuren auf den Fotos, plus viele ungebaut.
 
 ### Blaue Truppe — PanOceania (sicher die Fraktion, Farben und Formen)
 - Großer TAG hinten: wahrscheinlich **Cutter** (geraten, alternativ Squalo).
@@ -71,4 +71,4 @@ Auf Rinaldos Wunsch geraten. Alles mit Unsicherheit: sicher / wahrscheinlich / g
 ### Zustand
 - PanO-Truppe weitgehend fertig bemalt.
 - Combined/Shasvastii teils bemalt, viele grau grundiert.
-- Mehrere Figuren unbemalt, dazu laut Rinaldo viele weitere ungebaut.
+- Mehrere Figuren unbemalt, dazu laut unclesrouge viele weitere ungebaut.

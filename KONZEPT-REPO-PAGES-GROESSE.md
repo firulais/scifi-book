@@ -1,7 +1,7 @@
 # Konzept: Repository- und Pages-Größe
 
 Stand: 2026-12-30. Status: Konzept und Aufgabenliste, keine Umsetzung
-ohne Rinaldos Freigabe je Maßnahme. Gilt für `firulais/scifi-book`,
+ohne unclesrouges Freigabe je Maßnahme. Gilt für `firulais/scifi-book`,
 `main`, GitHub Pages aus `docs/`.
 
 ## Befund
@@ -38,7 +38,7 @@ ohne Rinaldos Freigabe je Maßnahme. Gilt für `firulais/scifi-book`,
 3. Jede neue Binärdatei mit Größe und Zielordner vorher nennen;
    Bündel höchstens 40 Dateien, Dateizahl gegen Register prüfen.
 4. Nichts löschen, nichts aus der Historie entfernen, keine
-   Bitraten-Änderung ohne Rinaldos ausdrückliche Freigabe.
+   Bitraten-Änderung ohne unclesrouges ausdrückliche Freigabe.
 5. `docs/` bearbeiten Muse und Claude abwechselnd; Zug und
    Stand in `UEBERGABE.md` eintragen.
 
@@ -61,7 +61,7 @@ ohne Rinaldos Freigabe je Maßnahme. Gilt für `firulais/scifi-book`,
   bei Fehler zuerst Deployment-Log, nicht neu pushen.
 
 ### RG-03 Entscheidung: Wo liegt das Audio?
-- Erstellt: 2026-12-30. Status: offen, Rinaldo entscheidet.
+- Erstellt: 2026-12-30. Status: offen, unclesrouge entscheidet.
 - Optionen mit Vor-/Nachteil ausarbeiten, keine Umsetzung:
   A) Audio bleibt in `docs/` (Risiko Pages-Limit, einfachste Wege).
   B) Audio als GitHub-Release-Assets, Seite verlinkt nur
@@ -70,7 +70,7 @@ ohne Rinaldos Freigabe je Maßnahme. Gilt für `firulais/scifi-book`,
      (Kosten/Konto, Verfügbarkeit nicht in unserer Hand).
   D) Bitrate senken und neu vertonen/konvertieren
      (kleiner, aber Qualität und Neuvertonungs-Regel beachten).
-- Abnahme: Entscheidungskarte Ja/Nein/Anders an Rinaldo, Antwort
+- Abnahme: Entscheidungskarte Ja/Nein/Anders an unclesrouge, Antwort
   hier protokollieren.
 
 ### RG-04 Bilder- und PDF-Bestand in `docs/` prüfen
@@ -98,7 +98,7 @@ ohne Rinaldos Freigabe je Maßnahme. Gilt für `firulais/scifi-book`,
 ### RG-07 Historie nicht anfassen ohne Plan
 - Erstellt: 2026-12-30. Status: offen.
 - Kein `filter-repo`/Force-Push zur Verkleinerung ohne eigenes
-  Konzept, Sicherung und Rinaldos Freigabe; Klone bei Rinaldo
+  Konzept, Sicherung und unclesrouges Freigabe; Klone bei unclesrouge
   (`G:\Infinity.Missions`) und Claude wären sonst kaputt.
 - Abnahme: Nur Vermerk, keine Aktion.
 
@@ -171,7 +171,7 @@ Empfehlung C (Cloudflare R2): die Seite wird ohne Audio 347 MB groß. Ja / Nein 
 Schon ohne Audio wachsen Bilder und PDF um rund 376 MB auf 723 MB. Ab etwa Band 11 wird auch das für Pages (1 GB) eng. Audio in docs/ passt für keinen weiteren Band.
 
 ### RG-07
-Vermerkt: kein Umschreiben der Git-Geschichte, kein Force-Push ohne eigenes Konzept und Rinaldos Freigabe.
+Vermerkt: kein Umschreiben der Git-Geschichte, kein Force-Push ohne eigenes Konzept und unclesrouges Freigabe.
 
 ### RG-02 Live-Prüfung Hörbuch (30.12.2026, ca. 16:40)
 Alle 8 Tracks: erster und letzter Abschnitt als Datei live abrufbar (16 von 16, keine Fehlerseite). Abgespielt: Band 4 PanO §1. Pages-Deployment zum Stand 904e00a erfolgreich. RG-01 bis RG-07 damit bearbeitet; offen bleibt nur die Entscheidung RG-03.
@@ -208,7 +208,7 @@ Messung Variante L (150 Dateien, WebM/Opus mono, 01.01.2027), hochgerechnet auf 
 - `firulais/scifi-audio-1`: Band 1 bis 3, rund 890 MB (knapp unter 1 GB).
 - `firulais/scifi-audio-2`: Band 4 und 5, rund 710 MB; Platz für keinen ganzen weiteren Band mehr, Band 6 bekäme eine eigene Seite.
 - Alternative mit mehr Luft: drei Seiten (B1 | B2+B3 | B4+B5).
-- Hauptseite verweist auf `/scifi-audio-1/...`; Hörbuch-Bau auf Rinaldos PC schreibt in die Audio-Ordner.
+- Hauptseite verweist auf `/scifi-audio-1/...`; Hörbuch-Bau auf unclesrouges PC schreibt in die Audio-Ordner.
 
 ### Empfehlung
 1. Jetzt: E mit drei Audio-Seiten (kein neues Konto, keine Kosten).
@@ -216,8 +216,8 @@ Messung Variante L (150 Dateien, WebM/Opus mono, 01.01.2027), hochgerechnet auf 
 3. R2 nur, wenn ohnehin eine eigene Domain gewünscht ist.
 
 ### Aufgaben
-- [ ] RG-08 Entscheidung Rinaldo: E, F oder C.
-- [ ] RG-09 Rinaldo legt die Repositories bzw. das Konto an.
+- [ ] RG-08 Entscheidung unclesrouge: E, F oder C.
+- [ ] RG-09 unclesrouge legt die Repositories bzw. das Konto an.
 - [ ] RG-10 Ein Track als Probe umziehen, live am Handy testen.
 - [ ] RG-11 Alle Tracks kopieren, Links und Hörbuch-Bau anpassen, prüfen.
 - [ ] RG-12 Erst nach Freigabe: Audio aus `docs/` der Hauptseite entfernen. Das verkleinert die Seite, nicht die Git-Geschichte (siehe RG-07).

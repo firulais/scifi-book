@@ -1,6 +1,6 @@
 # Konzept Revision Band 1 — Missionen und Texte
 
-Stand: 2026-12-28. Nur Konzept, nichts geändert. Auftrag Rinaldo: Missionen und Texte Buch 1
+Stand: 2026-12-28. Nur Konzept, nichts geändert. Auftrag unclesrouge: Missionen und Texte Buch 1
 durchsehen, verbessern, mit aktuellem Stand konsistent halten.
 
 ## Umfang (geprüft, Zahlen)
@@ -86,7 +86,7 @@ Keine Textänderung, solange build_all läuft.
 - Nicht enthalten: neue Missionen, neue Figuren, Playtest am Tisch (weiter offen, ehrlich benennen),
   Zielpunkte bleiben gesetzt, nicht balanciert.
 
-## Offene Fragen an Rinaldo
+## Offene Fragen an unclesrouge
 
 - RV-01: Nur Konsistenz/Fehler (R1–R4, R6–R7) oder auch Sprach-Durchlauf R5?
 - RV-02: Spoiler-Regel streng (Mara im Shas-Track erst Akt 5 namentlich) oder wie jetzt?

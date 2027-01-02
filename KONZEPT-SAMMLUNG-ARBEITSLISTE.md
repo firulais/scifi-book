@@ -1,7 +1,7 @@
 # Konzept-Sammlung und Arbeitsliste — bis zum fertigen Roman
 
-Stand: 2026-12-28. Zweck: Alles im Konzept sammeln, damit Muse danach selbständig die Arbeitsliste abarbeiten kann bis zum fertigen Roman, ohne Rinaldo als Weiterleitungsstelle zu benutzen.
-Arbeitsregel: Konzept erstellen, offene Fragen mit Rinaldo klären, erst dann ohne weitere Fragen abarbeiten. Vorerst nur Konzepte im .md-Format, bis Rinaldo Umsetzung freigibt.
+Stand: 2026-12-28. Zweck: Alles im Konzept sammeln, damit Muse danach selbständig die Arbeitsliste abarbeiten kann bis zum fertigen Roman, ohne unclesrouge als Weiterleitungsstelle zu benutzen.
+Arbeitsregel: Konzept erstellen, offene Fragen mit unclesrouge klären, erst dann ohne weitere Fragen abarbeiten. Vorerst nur Konzepte im .md-Format, bis unclesrouge Umsetzung freigibt.
 
 ## 1. Alles Gesammelte
 
@@ -12,7 +12,7 @@ Arbeitsregel: Konzept erstellen, offene Fragen mit Rinaldo klären, erst dann oh
 - Würfel-Regel: Gewürfelt wird schon im Text, aber der Wurf beeinflusst den Text nicht direkt, nur die Missionslage. Romanentscheidungen geben Information, Figuren, Ausrüstung oder bessere Würfelzahlen.
 - Kernregel: Kampagnenausgang verändert die Welt — Profile, Figuren und Wege kommen hinzu oder fallen heraus.
 - Erwachsenen-Themen: Liebe, Tod, Krankheit, Kampf, Frau, Kinder, Familie, Freunde, KI, Chefs, Gefühle, Zorn, Ärger, Training, Meditation, Glauben, Verletzungen, Hinterlist, Trotz, psychologische Gutachten, One-Night-Stand, jung, alt, Aliens mit Gefühlen.
-- Rinaldo: unclesrouge, PanOceania, wahrscheinlich Wotan, große Sammlung plus viele ungebaut, Betrayal und Outrage im Original.
+- unclesrouge: unclesrouge, PanOceania, wahrscheinlich Wotan, große Sammlung plus viele ungebaut, Betrayal und Outrage im Original.
 - Probekapitel mini für fein befunden.
 
 ### Quellen
@@ -20,7 +20,7 @@ Arbeitsregel: Konzept erstellen, offene Fragen mit Rinaldo klären, erst dann oh
 - Alle Quellen lokal, nicht im Git, keine Texte kopieren.
 
 ### Figuren
-- `KONZEPT-FIGUREN.md`: Bestand und erstes Inventar geraten, Korrektur durch Rinaldo geht vor.
+- `KONZEPT-FIGUREN.md`: Bestand und erstes Inventar geraten, Korrektur durch unclesrouge geht vor.
 
 ## 2. Noch zu klären, bevor selbständig abgearbeitet wird
 
@@ -34,7 +34,7 @@ Arbeitsregel: Konzept erstellen, offene Fragen mit Rinaldo klären, erst dann oh
 8. Schutzregeln bestätigen.
 9. Kampagnenstruktur: Anzahl Bände, Zustandstransfer, Enden.
 
-Jede Frage wird als eigenes Konzept ausgearbeitet, Rinaldo entscheidet, Ergebnis wird hier eingetragen. Erst wenn alle Punkte geklärt sind, beginnt die selbständige Abarbeitung.
+Jede Frage wird als eigenes Konzept ausgearbeitet, unclesrouge entscheidet, Ergebnis wird hier eingetragen. Erst wenn alle Punkte geklärt sind, beginnt die selbständige Abarbeitung.
 
 ## 3. Arbeitsliste (Codes stabil, nicht umnummerieren)
 
@@ -46,7 +46,7 @@ Jede Frage wird als eigenes Konzept ausgearbeitet, Rinaldo entscheidet, Ergebnis
 - SF-00.05 Figuren und Team Konzept. Status: offen.
 - SF-00.06 Mechaniken Konzept. Status: offen.
 - SF-00.07 Sprache, Autorname, Bilder, Bauweg, Schutzregeln, Kampagnenstruktur. Status: offen.
-- SF-00.08 Gesamtfreigabe durch Rinaldo. Status: offen, Schranke vor allem Weiteren.
+- SF-00.08 Gesamtfreigabe durch unclesrouge. Status: offen, Schranke vor allem Weiteren.
 
 ### Phase 01 — Vorbereitung
 - SF-01.01 Repository-Struktur in firulais/scifi-book anlegen, Konzeptdateien committen.
@@ -91,7 +91,7 @@ Jede Frage wird als eigenes Konzept ausgearbeitet, Rinaldo entscheidet, Ergebnis
 - SF-00.06 Mechaniken: übernommen.
 - SF-00.07 Sprache Deutsch, Autor unclesrouge, Schutzregeln, Text plus Karten, Gratis-PDF: entschieden.
 - Intrigen/Nebenfraktionen/Auto-Player: `KONZEPT-INTRIGEN.md`.
-- Offen: SF-00.08 Gesamtfreigabe durch Rinaldo, danach selbständige Abarbeitung.
+- Offen: SF-00.08 Gesamtfreigabe durch unclesrouge, danach selbständige Abarbeitung.
 - SF-00.08 Gesamtfreigabe erteilt 2026-12-28: selbständig abarbeiten bis fertiger Roman.
 - Welt spielerisch näherbringen: Erstvorkommen eigener Absatz, locker statt trocken, überspringbar für Kenner. In Hauptkonzept eingetragen 2026-12-28, bei Abarbeitung umsetzen und Erstvorkommen-Register führen.
 
@@ -102,7 +102,7 @@ Jede Frage wird als eigenes Konzept ausgearbeitet, Rinaldo entscheidet, Ergebnis
 - SF-04.01 Zustandsblatt/Karten, SF-04.02 Cover, SF-04.03 PDF 309 Seiten A5 geprüft: erledigt, PDF nicht im Git.
 - SF-05.01 Veröffentlichung: offen, nur nach ausdrücklicher Freigabe.
 
-## Offene Korrekturen, noch nicht umsetzen (Rinaldo, 2026-12-28)
+## Offene Korrekturen, noch nicht umsetzen (unclesrouge, 2026-12-28)
 
 Sammeln, erst auf „umsetzen“ ausführen. Es kommen noch mehr Änderungen.
 
@@ -115,7 +115,7 @@ Sammeln, erst auf „umsetzen“ ausführen. Es kommen noch mehr Änderungen.
 - SF-K06 Politisches System im Charakterbuch: O-12, ALEPH, Fraktionen als Mächte, Planeten/Sektoren, lokale Ebene Porto Azul, fünf Kräfte Befehl/Recht/Geld/Information/Angst, SVG-Grafik. Konzept `KONZEPT-POLITIK.md`. Noch nicht umsetzen.
 - SF-K06 umfasst Personen des politischen Systems je Ebene/Fraktion als eigene Figuren/Ämter mit Leben und Preis.
 - SF-K06 umfasst lokale Personen Porto Azul: Bürgermeisterin, Hafenmeister, Zollchef, Klinikleitung, Presse, Richterin, Polizei, Hafenarbeiter, Klinik ohne Namen.
-- SF-K07 Für alle neuen Personen aus Befehlskette/Politik/Lokal/Nebenfraktionen Profile mit Beschreibung, Prompt-Profil, Referenz-/Profilbild und Stimmungsbild erstellen und ins Charakterbuch aufnehmen. Noch nicht umsetzen, sammeln bis Rinaldo umsetzen sagt.
+- SF-K07 Für alle neuen Personen aus Befehlskette/Politik/Lokal/Nebenfraktionen Profile mit Beschreibung, Prompt-Profil, Referenz-/Profilbild und Stimmungsbild erstellen und ins Charakterbuch aufnehmen. Noch nicht umsetzen, sammeln bis unclesrouge umsetzen sagt.
 - SF-K01 bis SF-K07 umgesetzt 2026-12-28: Elias Niemand, Wartender 30., Classified zählt Maximum 55, Rohdateien-Notiz, Befehlskette/Zivilisten/Politik SVG, neue Profile/Bilder, Charakterbuch/Missionsbuch neu gebaut.
 - Regel für Folgebände: Jeder Charakter mit Name, Werdegang gut/schlecht, warum er/sie und nicht der Kollege.
 - SF-K08 Namen und Werdegang aller 46 Charaktere umgesetzt 2026-12-28, Charakterbuch neu gebaut.
@@ -125,4 +125,4 @@ Sammeln, erst auf „umsetzen“ ausführen. Es kommen noch mehr Änderungen.
 - SF-K12 Infinity-Layout A4 zweispaltig Konzept `KONZEPT-LAYOUT.md`: Quellenbefunde N5/ITS/Human Sphere/Paradiso/Corebook/PanO, Vorschlag für Roman/Missionsbuch/Charakterbuch und Folgebände, Probe je 4 Seiten vor Umsetzung. Noch nicht umsetzen.
 - SF-K12 Layout entschieden: US Letter, zweispaltig, Fließtext 11 pt, Überschriften Orbitron/Exo, Fraktionsfarben, Probe je 4 Seiten vor Neubau.
 - SF-K13 HTML-Seite aus denselben .md Dateien wie PDF, Beispiel OUTBREAK experience.corvusbelli.com, Konzept KONZEPT-HTML.md, umgesetzt 2026-12-28: drei Unterseiten plus Start, dunkel/hell Umschalter, Zustand lokal, nur lokal, keine Veröffentlichung.
-- SF-K14 Neuvertonung nur geänderte Abschnitte (121: PanO 57, Shasvastii 51, Band 2: 6, Band 3: 7), Konzept `KONZEPT-NEUVERTOUNG-GEAENDERTE.md`. **WARTEND (Rinaldo 2026-12-29): erst ausführen, wenn alle Korrekturen eingearbeitet sind.** Nicht jetzt bauen/hochladen. Danach Liste aus aktuellen Commits erneuern, `build_changed.bat`, eine Zeile lokal, ca. 1,5–2 Std.
+- SF-K14 Neuvertonung nur geänderte Abschnitte (121: PanO 57, Shasvastii 51, Band 2: 6, Band 3: 7), Konzept `KONZEPT-NEUVERTOUNG-GEAENDERTE.md`. **WARTEND (unclesrouge 2026-12-29): erst ausführen, wenn alle Korrekturen eingearbeitet sind.** Nicht jetzt bauen/hochladen. Danach Liste aus aktuellen Commits erneuern, `build_changed.bat`, eine Zeile lokal, ca. 1,5–2 Std.

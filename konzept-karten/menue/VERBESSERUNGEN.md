@@ -2,7 +2,7 @@
 
 Status: gesammelt, noch nicht umgesetzt.
 
-## Von Rinaldo
+## Von unclesrouge
 
 ### R1. Kurze oder lange Aktion kennzeichnen
 Ein Schild im Menü und oben auf jeder Aktionsseite, immer mit Wort, nicht nur Farbe.

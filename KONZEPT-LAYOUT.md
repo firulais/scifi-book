@@ -1,12 +1,12 @@
 # Konzept — Infinity-Layout A4 zweispaltig
 
-Stand: 2026-12-28. Auftrag Rinaldo: Infinity-Bücher sind durchgängig A4 zweispaltig formatiert. In unseren Quellen passendes Layout und Schriftbild nachschauen. Nur Layout beobachten, keine Texte, Artworks oder Logos kopieren. Noch nicht umsetzen, nur Konzept.
+Stand: 2026-12-28. Auftrag unclesrouge: Infinity-Bücher sind durchgängig A4 zweispaltig formatiert. In unseren Quellen passendes Layout und Schriftbild nachschauen. Nur Layout beobachten, keine Texte, Artworks oder Logos kopieren. Noch nicht umsetzen, nur Konzept.
 
 ## 1. Quellenbefunde
 
 Geprüft lokal: N5.3 Regeln, ITS Season 18, Human Sphere N3 deutsch, Paradiso-Kampagne deutsch, RPG Corebook, PanOceania Faction Book. Stichproben gerendert und Fonts/Seitenformate gemessen.
 
-- **Seitenformat:** N5, Human Sphere N3 und Paradiso deutsch A4 (595 × 842 pt). ITS, Corebook und PanO Faction Book US Letter (612 × 792 pt), also fast A4, etwas breiter und kürzer. Für uns A4, weil deutsch/europäisch und Rinaldos Vorgabe.
+- **Seitenformat:** N5, Human Sphere N3 und Paradiso deutsch A4 (595 × 842 pt). ITS, Corebook und PanO Faction Book US Letter (612 × 792 pt), also fast A4, etwas breiter und kürzer. Für uns A4, weil deutsch/europäisch und unclesrouges Vorgabe.
 - **Zweispaltig als Normalfall:** Regel-, Welt- und Kampagnenbücher setzen Fließtext in zwei schmalen Spalten. ITS Season 18 ist die Ausnahme in der Stichprobe: einspaltig, schlicht, Turnierdokument. Das ist nicht unser Vorbild.
 - **Kopf- und Fußbalken:** Farbige Balken oben und unten, Kapitelname oben, Abschnittsname und Seitenzahl unten, oft mit geometrischen Facetten/Hexagon-Anmutung. N5 Gold/Braun, Corebook/PanO Blau/Rot, Human Sphere dunkel mit Farbcode am Rand.
 - **Überschriften:** Groß, fett, Versalien, technische Display-Schrift. In Quellen u. a. Orbitron, Iceland, Toxigenesis, Tactico. Wir kopieren keine Schrift, wir nehmen freie Entsprechungen.
@@ -65,9 +65,9 @@ Geprüft lokal: N5.3 Regeln, ITS Season 18, Human Sphere N3 deutsch, Paradiso-Ka
 ## 5. Bauweg und Prüfung
 
 - Ein gemeinsames Layout-Programm für alle drei Bücher, Parameter in einer Datei: Seite, Spalten, Schriften, Farben, Kästen.
-- Quellen bleiben Markdown/JSON, Bau als PDF, Programme ins Repository, damit Rinaldo lokal bauen kann.
+- Quellen bleiben Markdown/JSON, Bau als PDF, Programme ins Repository, damit unclesrouge lokal bauen kann.
 - Prüfung: Seitenformat A4, zwei Spalten, keine Überläufe, Bilder eingebunden und gezählt, Schrift eingebettet, Seitenzahlen, keine Produktionsreste, Stichprobe visuell je Buch, PDF-Größe.
-- Probe zuerst: je 4 Seiten Roman, Mission, Charakter als Muster, Rinaldo entscheidet, dann alle Bücher neu bauen.
+- Probe zuerst: je 4 Seiten Roman, Mission, Charakter als Muster, unclesrouge entscheidet, dann alle Bücher neu bauen.
 
 ## 6. Offene Fragen
 
@@ -76,19 +76,19 @@ Geprüft lokal: N5.3 Regeln, ITS Season 18, Human Sphere N3 deutsch, Paradiso-Ka
 3. Kopf-/Fußbalken farbig wie Quellen oder ruhiger?
 4. Bilder im Roman spaltenbreit oder größer?
 
-Entscheidung Rinaldo 2026-12-28: Vorschlag übernehmen, nur US Letter statt A4, zweispaltig, Fließtext 11 pt.
+Entscheidung unclesrouge 2026-12-28: Vorschlag übernehmen, nur US Letter statt A4, zweispaltig, Fließtext 11 pt.
 
-Entscheidung Rinaldo 2026-12-28: Die drei Bilder im Charakterbuch am Anfang vom Charakter über die beiden Spalten: Referenzbild, Stimmungsbild, Freizeit-Stimmungsbild nebeneinander über volle Breite, danach Text zweispaltig.
+Entscheidung unclesrouge 2026-12-28: Die drei Bilder im Charakterbuch am Anfang vom Charakter über die beiden Spalten: Referenzbild, Stimmungsbild, Freizeit-Stimmungsbild nebeneinander über volle Breite, danach Text zweispaltig.
 
-Entscheidung Rinaldo 2026-12-28: Layout ohne bunten Balken, nur mit bunter Linie oben und unten und hinter Schrift. Fraktionsfarbe als Linie und hinter Überschrift/Schrift, keine vollen Kopf-/Fußbalken.
+Entscheidung unclesrouge 2026-12-28: Layout ohne bunten Balken, nur mit bunter Linie oben und unten und hinter Schrift. Fraktionsfarbe als Linie und hinter Überschrift/Schrift, keine vollen Kopf-/Fußbalken.
 
-Korrektur Rinaldo 2026-12-28: Keine bunten Blöcke, statt bunten Blöcken nur bunte Schrift. Überschriften und Nummern in Fraktionsfarbe auf Weiß, Linien oben/unten bunt, keine Farbflächen hinter Schrift.
+Korrektur unclesrouge 2026-12-28: Keine bunten Blöcke, statt bunten Blöcken nur bunte Schrift. Überschriften und Nummern in Fraktionsfarbe auf Weiß, Linien oben/unten bunt, keine Farbflächen hinter Schrift.
 
 Umgesetzt 2026-12-28: Drei Bücher neu gebaut US Letter zweispaltig 11 pt, bunte Schrift/Linien, keine Blöcke, Bildunterschriften für alle Bilder (BILDUNTERSCHRIFTEN.md), Programm tools/baue_drei_buecher.py. Roman 185 S./280 Bilder, Missionsbuch 21 S./5 SVG-Karten über beide Spalten plus Marker/Zustandsblatt, Charakterbuch 51 S./46 Figuren/138 Bilder.
 
 ## 7. Screenshots Web-Layout Handy, Stand 2026-12-30
 
-Von Rinaldo am 2026-12-30 geschickt, abgelegt unter `layout-screenshots/`. Sie zeigen den live geprüften Ist-Stand auf dem Handy, dunkles Layout, und sind Referenz für alle Folgebände: gleiches Layout, nur Fraktionsfarben und Titelbilder wechseln.
+Von unclesrouge am 2026-12-30 geschickt, abgelegt unter `layout-screenshots/`. Sie zeigen den live geprüften Ist-Stand auf dem Handy, dunkles Layout, und sind Referenz für alle Folgebände: gleiches Layout, nur Fraktionsfarben und Titelbilder wechseln.
 
 ![Missionsbuch Band 1 mit Stand aus dem Roman](layout-screenshots/01-missionsbuch-band1-stand.jpg)
 - `01-missionsbuch-band1-stand.jpg`: Missionsbuch Band 1. Oben Stand-Kasten aus dem Roman (Alarmstufe, Informationen, Entscheidungen, Vorteile je +3, Probe W20 ≤ WIP, keine feste Zielzahl), darunter Titelbild Mara/Denis/Lina am warmen Container, aufklappbare Kapitel und Mission 1.

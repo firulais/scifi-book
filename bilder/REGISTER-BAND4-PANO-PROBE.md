@@ -35,14 +35,14 @@ Feste Referenzen: Braga = Frau 55, grauer Dutt, `bilder/referenz/helena-braga.we
 - §137 Zollhaus Hafen, Lina Trage, Sela Schatten SSS ohne Waffe, kein Cube-Behälter. Rest: Mara zu leicht gerüstet, Lina wirkt jung.
 - §182 Braga Frau 55 wie §25, kleine helle Marke statt Karte, Schale, Halstuch.
 - §231 DAK-7 menschengroß vor Bus, Denis führt, Sela, Kinderschuh. Rest: Mara kniend statt stehend.
-Vor Knoten (2a) Rinaldos Abnahme dieser vier.
+Vor Knoten (2a) unclesrouges Abnahme dieser vier.
 
 ## Korrektur 2 2026-12-29 (§182/137/231, Kontaktbogen KONTAKTBOGEN-KORREKTUR3.webp)
 Feste Referenzen je Figur/Zustand: `bilder/REFERENZEN-BAND45.md` + `bilder/referenzen-band45/` (Mara ORC/zivil, Denis, June, Lina, Halstuch, Braga, Sela, DAK-7, Selin). Bei jedem Prompt mitgeben, ganzen Abschnitt vorher lesen. Lina ab Tod nie mehr lebend.
 - §182 June in Tür (lange Haare, Blume, helle Jacke wie §249), nicht Lina; Halstuch bunt korall/türkis/creme; Wappen entfernt.
 - §137 Mara schwarze ORC, bloße Hand; Denis grauer Bart, blau-weiße Jacke; Selin anwesend; Zollhaus/Sela unverändert, kein Cube-Behälter.
 - §231 Mara Zivilistin wie §182, keine PanO-Panzerteile, stehend, Hände leer; DAK-7 menschengroß vor Bus unverändert.
-Alle drei selbst angesehen, bestanden. Kein Upload, keine Knoten vor Rinaldos Abnahme.
+Alle drei selbst angesehen, bestanden. Kein Upload, keine Knoten vor unclesrouges Abnahme.
 
 ## Korrektur 3 2026-12-29 (§137 Selin)
 Nur Selin geändert: Frau, Ärztin, müde/ruhig, plain weißer Kittel ohne Blumenmuster,

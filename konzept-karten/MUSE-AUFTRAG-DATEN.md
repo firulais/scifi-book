@@ -17,7 +17,7 @@ Geprüft: alle 60 Codes lassen sich dekodieren. **132 Figuren, 192 verschiedene 
 Mara Voss hat in den Listen **drei** verschiedene. Ein Kartensatz gehört deshalb zu **Figur + Profil**, nicht zur Figur.
 
 ## 1. Daten holen
-- Quelle: HAR-Datei, die Rinaldo am PC beim normalen Benutzen der Army-Webseite speichert.
+- Quelle: HAR-Datei, die unclesrouge am PC beim normalen Benutzen der Army-Webseite speichert.
 - Benötigte Fraktionen (ID): PanOceania (101), Kestrel Colonial Force (107), Nomads (501), Shasvastii (603), Shindenbutai (1102), dazu die Stammdaten (`metadata`).
 - Zu bauen: `tools/army/har_nach_quellen.py`: zieht diese Antworten aus der HAR und speichert sie als `quellen/army/metadata.json` und `faction-<id>.json`. Die HAR selbst nicht ins Git.
 - **Nicht** die Schnittstelle per Skript abrufen und dabei `Origin`/`Referer` der Army-Seite vortäuschen (so macht es `baue_listen.py` derzeit). Den Abruf in `hole()` entfernen: fehlt die Datei, mit klarer Meldung abbrechen.

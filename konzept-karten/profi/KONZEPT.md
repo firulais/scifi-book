@@ -3,7 +3,7 @@
 Vorlage zum Nachbauen: `Mara-Voss-Muster.pdf`, Quelltext `muster.py` (im selben Ordner, erzeugt `muster-mara.html` und das PDF).
 Eigenes Design im Stil eines Sci-Fi-Taktikspiels. Keine offiziellen Infinity-Logos, Symbole oder Grafiken.
 
-Ersetzt die Vorgabe „ruhig wie ein Dienstausweis“ erst nach Rinaldos Freigabe.
+Ersetzt die Vorgabe „ruhig wie ein Dienstausweis“ erst nach unclesrouges Freigabe.
 
 ## Ziel
 Ein Spieler findet seine Zahl in 3 Sekunden, ohne zu lesen.

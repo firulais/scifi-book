@@ -7,11 +7,11 @@ Form D Hybrid, Ton 3 „schön, aber mit Preis“, Bauform Roman zuerst, Würfel
 
 PanOceania auf Acontecimento: Eine Leutnantin zwischen krankem Bruder, Chef und Dienst muss einen warmen Container öffnen — und was darin ist, verändert ihre Familie, ihr Team und die Welt für den Folgeband.
 
-Anschluss an das Probekapitel mini, das Rinaldo für fein befunden hat. Figuren erfunden, keine offiziellen Charaktere als Hauptfiguren.
+Anschluss an das Probekapitel mini, das unclesrouge für fein befunden hat. Figuren erfunden, keine offiziellen Charaktere als Hauptfiguren.
 
 ## Fraktion und Schauplatz
 
-- Fraktion: PanOceania, Rinaldos Fraktion, Figurenbestand als Referenz.
+- Fraktion: PanOceania, unclesrouges Fraktion, Figurenbestand als Referenz.
 - Schauplatz: Acontecimento, Hafenstadt Porto Azul (erfunden), Klinik, Viertel, Hafen, Dschungelrand.
 - Weltanker aus Quellen: Acontecimento, Neoterra, Varuna, Helots, Silk, Cube, ALEPH, Ateks. Nur Recherche, keine Textkopie.
 
@@ -41,7 +41,7 @@ Anschluss an das Probekapitel mini, das Rinaldo für fein befunden hat. Figuren 
 - Drei Missionen, lineare Zwischenkapitel, Erinnerungs-Abschnitte, Dossier-Fragmente.
 - Zustandsblatt: Alarmstufe, Verletzungen, Ausrüstung, Ruf, Informationen, Beziehungen, Schulden, psychische Belastung.
 
-## Offene Fragen an Rinaldo
+## Offene Fragen an unclesrouge
 
 1. PanOceania und Acontecimento als Band 1 — ja oder andere Fraktion/Welt?
 2. Mara und Team aus dem Probekapitel übernehmen oder neue Figuren?
@@ -49,7 +49,7 @@ Anschluss an das Probekapitel mini, das Rinaldo für fein befunden hat. Figuren 
 4. Shasvastii-Blick von der anderen Seite in Band 1 oder erst später?
 5. Titelvorschlag nötig oder erst nach Figuren-Konzept?
 
-## Entscheidung Rinaldo 2026-12-28
+## Entscheidung unclesrouge 2026-12-28
 
 Band 1 passt so: PanOceania, Acontecimento, Mara-Team. Ergänzung: Für die Mission brauchen wir auch ein zweites Team und damit im Roman immer die zweite Sicht. Geht in Warhammer-Romanen sehr oft so.
 
@@ -59,4 +59,4 @@ Heißt:
 - Kein Team ist nur Zielscheibe. Der Leser kennt beide Seiten, bevor sie aufeinandertreffen.
 - Missionsausgang verändert beide Teams und die Welt für den Folgeband.
 - Vorschlag zweites Team Band 1: Nomaden/Shasvastii-gemischtes Bergungsteam um die Frau im Container, oder Yu-Jing-Team mit eigenem Befehl und eigener Familie. Entscheidung im Figuren-Konzept.
-Zweites Team Band 1: Shasvastii (Entscheidung Rinaldo 2026-12-28).
+Zweites Team Band 1: Shasvastii (Entscheidung unclesrouge 2026-12-28).

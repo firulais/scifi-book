@@ -4,7 +4,7 @@ Zuerst lesen: `bilder/METHODE-BILDER.md`, `bilder/REGISTER-GEGENSEITE-BAND2.md`,
 `bilder/REGISTER-GEGENSEITE-BAND3.md`, später zum Hochladen `KONZEPT-BILDER-UPLOAD.md`.
 
 ## Wichtigste Regel
-**Kein Commit, kein Push, kein Upload, bis Rinaldo „Commit“ sagt.** Bis dahin alles lokal sammeln.
+**Kein Commit, kein Push, kein Upload, bis unclesrouge „Commit“ sagt.** Bis dahin alles lokal sammeln.
 
 ## Vorgaben
 - Ein Stimmungsbild je Abschnitt mit `offen` im Register. Prompt und Szene stehen dort je Zeile.
@@ -32,4 +32,4 @@ Zuerst lesen: `bilder/METHODE-BILDER.md`, `bilder/REGISTER-GEGENSEITE-BAND2.md`,
 | GB-09 | 3 | 4 | 169–224 | 56 | offen |
 | GB-10 | 3 | 5 | 225–280 | 56 | offen |
 
-Nach jedem Akt Rinaldo kurz melden: Code, Anzahl fertig, Probleme. Dann ohne Warten weiter.
+Nach jedem Akt unclesrouge kurz melden: Code, Anzahl fertig, Probleme. Dann ohne Warten weiter.

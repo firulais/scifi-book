@@ -28,7 +28,7 @@ Im Charakterbuch zeigen, wie die Befehlskette der militärischen Charaktere bis 
 ## Umsetzung später
 
 - Aufgabe SF-K04 in Sammlung/Arbeitsliste.
-- Erst nach Rinaldos „umsetzen“ zusammen mit SF-K01 bis SF-K03 und weiteren Änderungen.
+- Erst nach unclesrouges „umsetzen“ zusammen mit SF-K01 bis SF-K03 und weiteren Änderungen.
 - Charakterbuch neu bauen, Seitenzahl und Grafik prüfen.
 
 ## Leitende Personen dahinter (Vorschlag, eigene Figuren)

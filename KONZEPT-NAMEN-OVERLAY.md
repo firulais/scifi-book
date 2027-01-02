@@ -1,12 +1,12 @@
 # Konzept: Figurennamen im Roman antippen
 
 Stand 2027-01-01, überarbeitet nach Konsistenzprüfung. **Nur Konzept. Gebaut wird erst nach Freigabe.**
-Alle Regeln sind von Rinaldo bestätigt (01.01.2027). Die Bild-Regel ist auf seinen Hinweis geändert.
+Alle Regeln sind von unclesrouge bestätigt (01.01.2027). Die Bild-Regel ist auf seinen Hinweis geändert.
 
 ## 1. Ziel
 Wer eine Figur nicht mehr zuordnen kann, tippt auf den Namen, sieht Portrait und Kurzbeschreibung und liest an derselben Stelle weiter.
 
-## 2. Entscheidungen (Rinaldo, 01.01.2027)
+## 2. Entscheidungen (unclesrouge, 01.01.2027)
 1. Jedes Vorkommen eines Namens wird markiert.
 2. Das Overlay zeigt Rolle und Beschreibung. Wo nötig, werden neue Texte geschrieben.
 3. Die bestehenden Figuren-Chips bleiben, neue Chips kommen nicht dazu (Auslegung von „Nur Vorhandenes“ durch Claude).
@@ -87,12 +87,12 @@ Die Figuren-Chips bleiben. Ihre Karte zeigt nur noch dasselbe wie das Overlay: A
 
 ## 9. Aufgaben, in dieser Reihenfolge
 - [x] NO-01 Rufnamen je Figur ins Charakterbuch, Mehrdeutiges je Roman festlegen
-- [x] NO-02 Rollen und Beschreibungen prüfen (Spoiler, Länge, Verständlichkeit), neue Texte Rinaldo vorlegen, nach Freigabe übernehmen
+- [x] NO-02 Rollen und Beschreibungen prüfen (Spoiler, Länge, Verständlichkeit), neue Texte unclesrouge vorlegen, nach Freigabe übernehmen
 - [x] NO-03 Prüfen, dass Zeitlinie, Spielkarten, Chips und PDFs mit den neuen Texten richtig bauen
 - [ ] NO-04 Ausweisbilder lokal erzeugen (Job liegt bereit), auf dem Übersichtsblatt prüfen, dann ins Charakterbuch eintragen
 - [x] NO-05 Datenfile je Romanseite, `figuren.js` mit Markierung, Overlay und Schalter
 - [x] NO-06 Prüfskript: mehrdeutige, unklare und nie gefundene Namen
-- [ ] NO-07 Vorschau an einem Abschnitt mit schwierigen Namen (nicht öffentlich verlinkt), Rinaldo testet am Handy
+- [ ] NO-07 Vorschau an einem Abschnitt mit schwierigen Namen (nicht öffentlich verlinkt), unclesrouge testet am Handy
 - [x] NO-08 Chip-Karten auf den Inhalt des Overlays kürzen
 - [x] NO-09 Verweise in die Bauskripte, alle Romanseiten, Test am Handy
 
@@ -101,7 +101,7 @@ Die Figuren-Chips bleiben. Ihre Karte zeigt nur noch dasselbe wie das Overlay: A
 Stand: umgesetzt und auf der Webseite. Claude hat entschieden; jede Entscheidung lässt sich ändern.
 
 ### Texte im Charakterbuch
-- NO-02 sah eine Freigabe vor. Nach „für die Entscheidungen die bestmögliche wählen“ sind die Texte übernommen; Rinaldo hat das Hochladen am 2027-01-01 freigegeben.
+- NO-02 sah eine Freigabe vor. Nach „für die Entscheidungen die bestmögliche wählen“ sind die Texte übernommen; unclesrouge hat das Hochladen am 2027-01-01 freigegeben.
 - 99 von 201 Figuren haben neue Rolle und Kurzbeschreibung (alle, die in einem Roman vorkommen oder einen Chip haben). Die anderen zeigen kein Overlay und bleiben wie bisher.
 - Nichts ging verloren: alte Beschreibung und alte Rolle stehen bei jeder Figur unter **Weiteres** (mit „Einordnung“).
 - Rollen sind jetzt kürzer. Vermerke wie „Spielfigur“ fallen dadurch auch in den Missionsblättern weg.
@@ -131,5 +131,5 @@ Stand: umgesetzt und auf der Webseite. Claude hat entschieden; jede Entscheidung
 - Getestet im Handyformat auf allen 10 Seiten: keine Skriptfehler, keine Überbreite. PDFs nicht neu gebaut.
 
 ### Offen
-- NO-07: Rinaldo testet am echten Handy.
+- NO-07: unclesrouge testet am echten Handy.
 - NO-04: restliche Ausweisbilder (lokaler Job).

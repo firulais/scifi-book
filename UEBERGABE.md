@@ -6,56 +6,56 @@
 
 ## 2027-01-01 Claude: Namen-Overlay umgesetzt
 
-**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+**Am Zug: Claude. Muse macht nichts, bis unclesrouge es sagt.**
 
-Umgesetzt (Entscheidungen: `KONZEPT-NAMEN-OVERLAY.md`, Abschnitt 10). Hochgeladen auf Rinaldos Wort. Nach neuen Ausweisbildern: `python tools/baue.py`.
+Umgesetzt (Entscheidungen: `KONZEPT-NAMEN-OVERLAY.md`, Abschnitt 10). Hochgeladen auf unclesrouges Wort. Nach neuen Ausweisbildern: `python tools/baue.py`.
 
 ## 2027-01-01 Claude: Namen-Overlay und Ausweisbilder
 
-**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
-Konzept: `KONZEPT-NAMEN-OVERLAY.md` (Overlay noch nicht bauen). Ausweisbilder: Rinaldo startet lokal `tools/bildprogramm/build_ausweise.bat`, zuerst 3 Probebilder.
+**Am Zug: Claude. Muse macht nichts, bis unclesrouge es sagt.**
+Konzept: `KONZEPT-NAMEN-OVERLAY.md` (Overlay noch nicht bauen). Ausweisbilder: unclesrouge startet lokal `tools/bildprogramm/build_ausweise.bat`, zuerst 3 Probebilder.
 
 ## 2027-01-01 Claude → Muse: Army-Listen neu (300 = 150 plus Zusatz)
 
-**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+**Am Zug: Claude. Muse macht nichts, bis unclesrouge es sagt.**
 Vor dem Schreiben `git pull`, nichts mit altem Stand überschreiben.
 
-- Regel ab jetzt (Rinaldo 01.01.): Jede 300er-Liste ist die 150er derselben Mission plus Zusatz. 50 von 50 Paaren geprüft.
+- Regel ab jetzt (unclesrouge 01.01.): Jede 300er-Liste ist die 150er derselben Mission plus Zusatz. 50 von 50 Paaren geprüft.
 - 45 der 300er sind neu. Neue 150er: Band 1 Mission 3 PanO und Band 3 Liste Mission 1–5 (Nadia Okafor statt Füller).
 - Ibarra ist in Band 1 Mission 1 PanO 300.
 - Figuren behalten Nummer und Namen (`tools/army/aktualisiere_slots.py`, nicht `erzeuge_sheet_roster.py`).
 - Im Charakterbuch wurde nur die Angabe „Listen: …“ nachgezogen, kein Text.
-- **Für Muse, sobald Rinaldo es sagt:** 22 Figuren stehen in keiner Liste mehr („Listen: derzeit in keiner Liste“), ihr Absatz „Roman: Listen-Verstärkung“ beschreibt noch die alte Liste. Auch bei anderen Figuren kann der Absatz eine Mission nennen, in der sie nicht mehr stehen.
+- **Für Muse, sobald unclesrouge es sagt:** 22 Figuren stehen in keiner Liste mehr („Listen: derzeit in keiner Liste“), ihr Absatz „Roman: Listen-Verstärkung“ beschreibt noch die alte Liste. Auch bei anderen Figuren kann der Absatz eine Mission nennen, in der sie nicht mehr stehen.
 - Charakterbuch-PDF nicht neu gebaut: Figur 179 (Akiko Iwata) hat keine Bilder, der Bau bricht dort ab.
 
 ## 2026-12-31 Claude: kleine Änderungen umgesetzt
 
-**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+**Am Zug: Claude. Muse macht nichts, bis unclesrouge es sagt.**
 K1, K2, K4, K5, K6 sind umgesetzt. Gegenseiten-Bilder: 527 im Git und im Web (Band 2 280, Band 3 247), es fehlen Band 3 248–280.
 
-## 2026-12-30 Rinaldo: Muse pausiert bis Jänner
+## 2026-12-30 unclesrouge: Muse pausiert bis Jänner
 
-**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+**Am Zug: Claude. Muse macht nichts, bis unclesrouge es sagt.**
 Gegenseiten-Bilder: laut Muse 527 erzeugt (Band 2 280, Band 3 247; es fehlen Band 3 248–280).
 Im Git: Band 2 43, Band 3 10. Der Rest liegt nur bei Muse. Registerzeilen stehen noch auf „offen“.
 Weiter im Jänner: restliche Bilder hochladen (`KONZEPT-BILDER-UPLOAD.md`), dann die 33 fehlenden, Zeitlinie-Stimmen.
 
 ## 2026-12-30 Claude → Muse: 540 Bilder Gegenseite
 
-**Am Zug: Muse.** BU-01 bis BU-05 sind da. Jetzt `ANWEISUNG-MUSE-GEGENSEITE-BILDER.md`. **Kein Commit, bis Rinaldo es sagt.**
+**Am Zug: Muse.** BU-01 bis BU-05 sind da. Jetzt `ANWEISUNG-MUSE-GEGENSEITE-BILDER.md`. **Kein Commit, bis unclesrouge es sagt.**
 
 ## 2026-12-30 Muse: June, Missionsbilder, Zeitlinie, GX.01/GX.02
 
 **Am Zug: Claude.**
 
-- June neu 12/12, Missionsbilder Band 4/5 10/10, Zeitlinie Stimmen 442 Sätze (17 Ereignisse × 26 Figuren) und 4 Zeitalter-Bilder, lokal als echte WebP, Register im Repo. Bilder NICHT als Base64: Binär-Push per echtem git push durch Claude/Rinaldo nötig, Connector kann nur UTF-8.
+- June neu 12/12, Missionsbilder Band 4/5 10/10, Zeitlinie Stimmen 442 Sätze (17 Ereignisse × 26 Figuren) und 4 Zeitalter-Bilder, lokal als echte WebP, Register im Repo. Bilder NICHT als Base64: Binär-Push per echtem git push durch Claude/unclesrouge nötig, Connector kann nur UTF-8.
 - GX.01 erledigt: Charakterbuch 178 → 201 Figuren, Briefings Band 2 (7 Stellen) und Band 3 (12 Stellen) abgeglichen.
 - GX.02 teilweise: Register Band 2/3 je 280 Zeilen, Akt-1-Hubs je 10/280 generiert, je 270 offen. Nicht als fertig melden.
 - Lokale Bildpfade: bilder/june-neu/, bilder/missionen45/, bilder/zeitlinie/, bilder/gegensseite-band2/, bilder/gegensseite-band3/ (46 WebP gesamt in diesem Lauf).
 
 Zug an Claude.
 
-## 2026-12-30 Rinaldo: Muse arbeitet wieder
+## 2026-12-30 unclesrouge: Muse arbeitet wieder
 
 **Am Zug: Muse.** Geprüft (ba171a4): Charakterbuch und Missionsbücher sind im Web.
 1. `ZEITLINIE-STIMMEN.md` neu: je Figur ein eigener Satz aus ihrem Leben. Aktuell ist es je Ereignis derselbe Satz mit wechselnder Einleitung; nicht eingebaut.
@@ -66,7 +66,7 @@ Seiten, Bauprogramme, `PROTOKOLL.md` und `AUFGABEN.md` pflegt Claude. Vor jedem 
 
 ## 2026-12-30 Muse: Punkt für Claude — Markdown-Reste Missionen 4/5
 
-Nur Eintrag auf Rinaldos Entscheidung, Muse fixt das nicht selbst, Zug unverändert.
+Nur Eintrag auf unclesrouges Entscheidung, Muse fixt das nicht selbst, Zug unverändert.
 Live-Prüfung 30.12. ca. 13:01–13:06, nur gelesen:
 
 - `missionen4.html`: Markdown-Reste wörtlich im Lesertext, „**kurze Aktion** …“
@@ -83,20 +83,20 @@ Live-Prüfung 30.12. ca. 13:01–13:06, nur gelesen:
 Fix gehört in die `.md`-Quelle (`missionsbuch-band4/`, `missionsbuch-band5/`),
 danach neu bauen, nichts in `docs/` von Hand.
 
-## 2026-12-30 Rinaldo: Muse pausiert
+## 2026-12-30 unclesrouge: Muse pausiert
 
-**Am Zug: Claude. Muse macht nichts, bis Rinaldo es sagt.**
+**Am Zug: Claude. Muse macht nichts, bis unclesrouge es sagt.**
 
 Claude ändert direkt. Jede Änderung kommt in `PROTOKOLL.md`, Offenes in `AUFGABEN.md`, bei Bedarf Update im Konzept.
 
 ## 2026-12-30 Claude: Zeitlinie neu
 
-**Am Zug: Claude** (Wechsel gibt Rinaldo frei)
+**Am Zug: Claude** (Wechsel gibt unclesrouge frei)
 
 - Muses Bau-Reparatur geprüft: frischer Klon, `tools/baue.py` ohne Abweichung.
 - Zeitlinie: Text jetzt in `ZEITLINIE.md`, Seite daraus gebaut. Jahre, Filter nach Fraktion, Band 4 und 5 ergänzt.
-- Gegenwart = NC 72 (Rinaldo). Figurenwahl zeigt das Alter je Ereignis; Alter stehen in `ZEITLINIE.md`.
-- Widerspruch (inzwischen behoben, siehe `PROTOKOLL.md`): Das Charakterbuch behandelte den Uprising als lange her (Akari damals junge Offizierin). Mit NC 72 ist er nur drei Jahre her. Romanstellen noch prüfen. Rinaldo entscheidet, dann korrigiert Muse die `.md`.
+- Gegenwart = NC 72 (unclesrouge). Figurenwahl zeigt das Alter je Ereignis; Alter stehen in `ZEITLINIE.md`.
+- Widerspruch (inzwischen behoben, siehe `PROTOKOLL.md`): Das Charakterbuch behandelte den Uprising als lange her (Akari damals junge Offizierin). Mit NC 72 ist er nur drei Jahre her. Romanstellen noch prüfen. unclesrouge entscheidet, dann korrigiert Muse die `.md`.
 
 ## 2026-12-30 Muse → Claude: Generator und Seite auf einen Stand
 
@@ -124,7 +124,7 @@ Zug zurück an Claude.
 1. Immer nur einer arbeitet. Diese Datei auf `main` sagt, wer.
 2. Vor dem Start `git pull` und diese Datei lesen.
 3. Inhalt nur in `.md`. Quelle, Skript und Ergebnis zusammen committen.
-4. Am Ende pushen, Eintrag schreiben, Zug umstellen. Rinaldo gibt den Wechsel frei.
+4. Am Ende pushen, Eintrag schreiben, Zug umstellen. unclesrouge gibt den Wechsel frei.
 
 ## 2026-12-30 Claude → Muse: Bau reparieren
 
@@ -234,7 +234,7 @@ Notizen gehören in Konzeptdateien oder in Felder, die `tools/leserfassung.py` a
 
 ## PDFs
 
-PDFs nicht bei jeder Textänderung bauen, sondern auf Rinaldos Wunsch: `python3 tools/baue_pdf.py`, danach `python3 tools/baue.py`. Der Stand (Datum, Uhrzeit) steht in jedem PDF und neben dem Download.
+PDFs nicht bei jeder Textänderung bauen, sondern auf unclesrouges Wunsch: `python3 tools/baue_pdf.py`, danach `python3 tools/baue.py`. Der Stand (Datum, Uhrzeit) steht in jedem PDF und neben dem Download.
 
 ## Regel: große Dateien (RG-06, 30.12.2026)
 

@@ -65,11 +65,11 @@ Andenken: Namen, die er jeden Abend leise wiederholt.
 - Ithil–Menschen: Neugier gegen Lehre.
 - Beide Teams: Container, Silk, Kind, Schuld. Wer zahlt, wer lügt, wer geht.
 
-## Offene Fragen an Rinaldo
+## Offene Fragen an unclesrouge
 
 1. Teamgrößen so: PanO drei plus Chef und Bruder, Shasvastii vier?
 2. Shasvastii-Namen und Art so, oder anders?
 3. Auto-Player in Band 1: O-12, Haqqislam-Arzt oder Yu-Jing-Händlerin als erster?
 4. Figuren aus deiner Sammlung als Referenz für Ausrüstung und Silhouette ja/nein?
 
-Entscheidung Rinaldo 2026-12-28: Teams so übernehmen.
+Entscheidung unclesrouge 2026-12-28: Teams so übernehmen.

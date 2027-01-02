@@ -83,7 +83,7 @@ Acontecimento, Shasvastii, Sshae, Comlog.
 - `KONZEPT-HOERBUCH.md` — Konzept mit allen Entscheidungen.
 
 Audiodateien, Cache, Modelle und `.venv-hoerbuch` gehören nicht ins Git
-(siehe `.gitignore`). Veröffentlichung nur auf Rinaldos Wort.
+(siehe `.gitignore`). Veröffentlichung nur auf unclesrouges Wort.
 
 ## Google-Stimmen (Chirp 3 HD) zur Probe
 

@@ -55,7 +55,7 @@ Ob Mario lebt, bleibt offen, wie im Haupttrack.
 ## Arbeitsliste für Muse (iterativ, ohne Zwischenfreigaben)
 
 Arbeitsweise wie in `KONZEPT-SAMMLUNG-ARBEITSLISTE.md` §4 und `KONZEPT-FOLGEBAENDE.md` (Arbeitsweise):
-Mit Rinaldos Auftrag ist die Liste freigegeben. Der Reihe nach abarbeiten, nur Ergebnis oder echten
+Mit unclesrouges Auftrag ist die Liste freigegeben. Der Reihe nach abarbeiten, nur Ergebnis oder echten
 Blocker melden. Maßstab wie in `KONZEPT-BAND4-5-AUFGABENKATALOG.md` §1. Codes stabil, Status hier nachtragen.
 
 Je Band (G2 = Band 2, G3 = Band 3):
@@ -67,5 +67,5 @@ Je Band (G2 = Band 2, G3 = Band 3):
 - .07 Gesamtprüfung: 280/280 erreichbar, 0 Sprünge ins Leere, 100-Punkte-Review, Erstvorkommen-Register. Status: offen.
 - .08 Figuren ins Charakterbuch, Briefings im Missionsbuch abgleichen. Status: offen.
 - .09 Stimmungsbilder (eines je Abschnitt) mit Register. Status: offen.
-- .10 „Zug an Claude“: Claude prüft, baut Web und verlinkt die Startseite; PDFs erst auf Rinaldos Wort,
-  Hörbuch baut Rinaldo lokal. Status: offen.
+- .10 „Zug an Claude“: Claude prüft, baut Web und verlinkt die Startseite; PDFs erst auf unclesrouges Wort,
+  Hörbuch baut unclesrouge lokal. Status: offen.

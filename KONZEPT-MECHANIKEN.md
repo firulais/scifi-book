@@ -1,7 +1,7 @@
 # Konzept — Mechaniken
 
 Stand: 2026-12-29. Nur Konzept im .md-Format, Aufgabe SF-00.06.
-Würfel-Regel Rinaldo: Gewürfelt wird schon im Text, aber der Wurf beeinflusst den Text nicht direkt, nur die Missionslage. Romanentscheidungen geben Information, Figuren, Ausrüstung oder einen Vorteil auf die Probe.
+Würfel-Regel unclesrouge: Gewürfelt wird schon im Text, aber der Wurf beeinflusst den Text nicht direkt, nur die Missionslage. Romanentscheidungen geben Information, Figuren, Ausrüstung oder einen Vorteil auf die Probe.
 
 ## Grundsatz
 
@@ -11,7 +11,7 @@ Würfel-Regel Rinaldo: Gewürfelt wird schon im Text, aber der Wurf beeinflusst 
 
 ## Die eine Probe
 
-- Würfelrichtung überall wie in Infinity (Rinaldo 2026-12-29): **W20 ≤ WIP der Figur**. **Keine festen Erschwernisse und keine festen Zielzahlen** — die Mission schreibt keine Probe als WIP−3, WIP−6 oder WIP+3 vor, und es gibt kein „mindestens Zielzahl“. Nur Vorteile und Alarm zählen: Jedes passende Gespräch/jede Information/jede zusätzliche Figur **+3 auf WIP, alle Vorteile zusammen höchstens +6**; je Alarmstufe über 1 **−3 auf WIP**. Beispiel Tresor: W20 ≤ WIP; mit Information WIP+3, mit zusätzlicher Figur WIP+6; bei Alarmstufe 2 wieder WIP+3, bei Alarmstufe 3 WIP.
+- Würfelrichtung überall wie in Infinity (unclesrouge 2026-12-29): **W20 ≤ WIP der Figur**. **Keine festen Erschwernisse und keine festen Zielzahlen** — die Mission schreibt keine Probe als WIP−3, WIP−6 oder WIP+3 vor, und es gibt kein „mindestens Zielzahl“. Nur Vorteile und Alarm zählen: Jedes passende Gespräch/jede Information/jede zusätzliche Figur **+3 auf WIP, alle Vorteile zusammen höchstens +6**; je Alarmstufe über 1 **−3 auf WIP**. Beispiel Tresor: W20 ≤ WIP; mit Information WIP+3, mit zusätzlicher Figur WIP+6; bei Alarmstufe 2 wieder WIP+3, bei Alarmstufe 3 WIP.
 - Gelungen oder misslungen verändert die Missionslage: Alarmstufe, Zeit, Verletzung, Ausrüstung, Ruf, Information, Beziehung, Schuld.
 - Der Text verzweigt über Entscheidungen und Missionsausgang, nicht über den einzelnen Wurf.
 - Ohne Würfel lesbar: Leser wählt selbst, ob es gelingt, Preis steht im nächsten Abschnitt.
@@ -41,7 +41,7 @@ Zustandsblatt, eine Seite, im Buch und ausdruckbar:
 ## Tabletop-Anhang
 
 - Optional je Band: Mission als Tabletop-Szenario für zwei Teams plus Auto-Player, eigene vereinfachte Angaben, keine offiziellen Profile kopieren.
-- Leser ohne Miniaturen verlieren nichts. Spieler mit Figuren, wie Rinaldo, können die Mission nachspielen.
+- Leser ohne Miniaturen verlieren nichts. Spieler mit Figuren, wie unclesrouge, können die Mission nachspielen.
 - Figuren aus der Sammlung als Referenz, keine offiziellen Fotos ohne Klärung.
 
 ## Produktion
@@ -50,11 +50,11 @@ Zustandsblatt, eine Seite, im Buch und ausdruckbar:
 - Alle Wege testspielen, Vorteile (+3, höchstens +6) und Alarm-Abzug (−3 je Stufe über 1) gegen die Missionslage prüfen; keine festen Erschwernisse oder Zielzahlen eintragen.
 - Jede Mission: Briefing, Primärziel, Sekundärziele, geheime Ziele, Auto-Player, Ausgangsstufen, Folgeband-Wirkung.
 
-## Offene Fragen an Rinaldo
+## Offene Fragen an unclesrouge
 
 1. W20 als einziger Würfel so übernehmen?
 2. Zustandsblatt im Buch und ausdruckbar?
 3. Tabletop-Anhang je Band ja oder nein?
 4. Zielpunkte und Ausgangsstufen so?
 
-Entscheidung Rinaldo 2026-12-28: Mechaniken so übernehmen.
+Entscheidung unclesrouge 2026-12-28: Mechaniken so übernehmen.

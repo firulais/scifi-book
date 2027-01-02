@@ -1,6 +1,6 @@
 # Konzept Band 5 — The Licence
 
-Stand 2026-12-29, Rinaldo: „Erstelle Band 5 mit allem, einen für PanO einen für ALEPH, bestimme auch die Charaktere, Bilder, und alles andere.“
+Stand 2026-12-29, unclesrouge: „Erstelle Band 5 mit allem, einen für PanO einen für ALEPH, bestimme auch die Charaktere, Bilder, und alles andere.“
 
 ## Grundlage
 Band 4 (Konzept): Mara ORC → Coup de Grâce an Lina Park (Akt 3, zwei Entscheidungen: töten, dann Cube) → Cube für Familie gerettet → Kündigung vorletzter Akt → Zivilistin. Band 5: Kirche bietet Wiederbelebungslizenz für Linas Cube gegen Swiss-Guard-Dienst (Heiliger Stuhl, gläubig, kampferfahren). ALEPH-Gegenüber: Special Situations Section (SSS), verbündete Einheit, politische Folgen.

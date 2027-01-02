@@ -20,6 +20,6 @@ Stand: 2026-12-28, SF-03.01 bis SF-03.03, Titel und Zahlen bei der Revision Band
 
 ## Offen / ehrlich benannt
 - Durchlauf 100 statt 50–80 Abschnitte; für Band 2 Wirbelzahl senken oder Abschnitte kürzen.
-- Keine Endredaktion Satz für Satz, keine Leseprobe durch Rinaldo am Gesamttext.
+- Keine Endredaktion Satz für Satz, keine Leseprobe durch unclesrouge am Gesamttext.
 - Tabletop liegt als eigenes Missionsbuch vor; Playtest am Tisch steht aus, Zielpunkte sind gesetzt, nicht balanciert.
 - Veröffentlichung nur nach ausdrücklicher Freigabe (SF-05.01), hier nicht erfolgt.

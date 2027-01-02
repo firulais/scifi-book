@@ -706,7 +706,7 @@ Gehört zählt je Track getrennt als gelesen (Speicher `band1` bzw.
 
 ## Lokaler Build
 
-Audio entsteht lokal bei Rinaldo, nicht bei Muse und nicht im Git:
+Audio entsteht lokal bei unclesrouge, nicht bei Muse und nicht im Git:
 
 - Engine: **Piper** (offline), Stimme **Thorsten** (`de_DE-thorsten-medium`),
   wie in `hoerbuch-build/tools/hoerbuch/einstellungen.json` eingestellt —
@@ -722,7 +722,7 @@ Audio entsteht lokal bei Rinaldo, nicht bei Muse und nicht im Git:
   `hoerbuch-build/tools/hoerbuch/aussprache.json` und gelten für beide Tracks.
 
 Audiodateien, Cache und Modelle gehören nicht ins Git. Veröffentlichung nur
-auf Rinaldos Wort.
+auf unclesrouges Wort.
 """
 
 

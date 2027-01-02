@@ -1,10 +1,10 @@
 # Konzept Band 4 — erste Überlegungen: Maras Beförderung
 
 Stand 2026-12-29. **Nur erste Überlegungen, nichts entschieden.**
-Anlass: Rinaldos Fragen „Wenn Mara befördert würde, was wäre
+Anlass: unclesrouges Fragen „Wenn Mara befördert würde, was wäre
 das?“, „warum?“ und „Und dann?“ — hier als Grundlage für ein
 mögliches Band-4-Konzept zusammengefasst. Keine Umsetzung,
-kein Bau, keine Änderung an Band 1–3 ohne Rinaldos Freigabe.
+kein Bau, keine Änderung an Band 1–3 ohne unclesrouges Freigabe.
 
 ## Ausgangspunkt
 
@@ -139,7 +139,7 @@ beim ersten Auftreten auf dem Haupttrack erklären.
 
 ## Was gleich bleibt
 
-- Form wie Band 1–3, falls Rinaldo sie für Band 4 bestätigt:
+- Form wie Band 1–3, falls unclesrouge sie für Band 4 bestätigt:
   280 Abschnitte, fünf Akte, fünf Missionen, Haupttrack 100,
   zwei Teams / zweite Sicht, Würfeln nur als Missionslage,
   Erstvorkommen-Absätze, Charakterbuch erweitern, HTML/PDF,
@@ -148,7 +148,7 @@ beim ersten Auftreten auf dem Haupttrack erklären.
 - Gratis, nicht-kommerziell, klar inoffiziell, eigener Text
   und eigene Bilder, keine offiziellen Logos / Artworks /
   Regeltexte. Autorname unclesrouge.
-- Konzept zuerst, offene Fragen mit Rinaldo klären, dann
+- Konzept zuerst, offene Fragen mit unclesrouge klären, dann
   ohne weitere Fragen abarbeiten. Dieses Blatt ist nur der
   Anfang davon.
 
@@ -175,7 +175,7 @@ beim ersten Auftreten auf dem Haupttrack erklären.
 
 ## Protokoll: Fragen und Antworten seit dem Konzept
 
-Rinaldo, 2026-12-29: „Schreib alle weiteren Fragen und deine
+unclesrouge, 2026-12-29: „Schreib alle weiteren Fragen und deine
 Antworten in das Konzept.“ Ab hier wird jede weitere Frage zu
 Band 4 mit der Antwort im Chat hier mitprotokolliert.
 
@@ -222,7 +222,7 @@ zurück, Ruhe.
 
 ### Alternative: Kündigung und Zivilistin in Band 4
 
-**Rinaldos Idee:** „Sie könnte kündigen und im band 4 als
+**unclesrouges Idee:** „Sie könnte kündigen und im band 4 als
 civi mitspielen“
 
 **Antwort:** Stark: Zivilistin, alte Marke, kein
@@ -234,7 +234,7 @@ hätte Mara keine Rüstung, keinen Lieutenant-Befehl und
 keinen Befehlsschutz; sie bliebe über die Dienstmarke ihres
 Vaters, Tomas, Selin und das alte Team in der Geschichte.
 Ob Band 4 der ORC-Weg oder der Zivilistin-Weg wird, ist
-offen (B4-08) und wird erst mit Rinaldo entschieden.
+offen (B4-08) und wird erst mit unclesrouge entschieden.
 
 ### Protokoll geprüft
 
@@ -262,7 +262,7 @@ Band5 Swiss Guard Rückkehr.
 Frage brutalste Dire Foes. Antwort: Betrayal, Treason.
 Warum: Verrat, eigene Leute töten.
 
-## Grobe Handlung Band 4 (Rinaldo 2026-12-29)
+## Grobe Handlung Band 4 (unclesrouge 2026-12-29)
 
 **Arbeitstitel:** noch offen (B4-06), Richtung Dire-Foes-Stil,
 z. B. „Heavy Armour“, „Betrayal“ oder „No Orders“.
@@ -462,12 +462,12 @@ Anfänger vor dem Rest.
 - B4-15: Ende Akt 5: ALEPH-Angebot, Rückkehr oder Gehen —
   und wie viel davon Band 5 (Swiss Guard) schon verrät.
 
-Nichts davon ist umgesetzt. Erst Konzept mit Rinaldo
+Nichts davon ist umgesetzt. Erst Konzept mit unclesrouge
 klären, dann ohne weitere Fragen abarbeiten.
 
 ## Feedback Band 4 eingearbeitet (2026-12-29, Vorschläge)
 
-Rinaldo hat freigegeben, dieses Feedback ins Konzept zu
+unclesrouge hat freigegeben, dieses Feedback ins Konzept zu
 übernehmen. **Vorschläge, noch nicht entschieden** bleiben:
 wer in Akt 3 stirbt (Lina oder Denis, B4-09), ob Mara
 Tomas' Behandlung für die Versetzung zugesagt wird, die
@@ -539,7 +539,7 @@ Kündigung ohne großen Satz, Akt 5 mit Mara als Zivilistin.
   (A2) und die Lücke zwischen Kündigung und Garde
   erklärt (B4-05, B4-09, B4-15).
 
-### Offen für Rinaldo (aus dem Feedback)
+### Offen für unclesrouge (aus dem Feedback)
 
 - B4-09: Wer stirbt — Lina oder Denis?
 - B4-16: Sagt man Mara Tomas' Behandlung für die

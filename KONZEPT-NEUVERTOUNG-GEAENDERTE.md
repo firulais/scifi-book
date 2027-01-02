@@ -1,7 +1,7 @@
 # Konzept: Neuvertonung nur geänderte Abschnitte
 
 Stand: 2026-12-29. Nur Konzept, nichts gebaut, nichts hochgeladen.
-**Status: GANZ HINTEN (Rinaldo 2026-12-29):** Neuvertonung erst ausführen, wenn
+**Status: GANZ HINTEN (unclesrouge 2026-12-29):** Neuvertonung erst ausführen, wenn
 wirklich alles fertig ist (Roman-Band-1-Gesamtrevision 2026-12-29 kam noch dazu;
 Liste danach aus aktuellen Commits komplett erneuern). Bis dahin nicht bauen, nicht hochladen,
 keine lokale Zeile starten. Danach Liste aus den dann aktuellen Commits
