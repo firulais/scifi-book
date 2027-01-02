@@ -2,6 +2,12 @@
 
 Jede Änderung wird hier eingetragen, neueste oben. Offenes steht in `AUFGABEN.md`.
 
+## 2027-01-02 (Claude)
+
+| Was | Wo | Commit |
+|---|---|---|
+| Marketing-Datei angelegt: Artikel im O-12 Podcast, Forum-Beitrag, Ideen | MARKETING.md | dieser |
+
 ## 2027-01-01 (Claude)
 
 | Was | Wo | Commit |
