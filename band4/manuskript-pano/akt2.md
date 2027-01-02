@@ -901,10 +901,12 @@ Der nächste Befehl kam noch in der Nacht: Evakuierungslinie, Verwundete, ein Cu
 
 ## 112
 
-Die Rüstung war geschlossen, als Lina etwas hochhielt: die Marke, die Mara in der Jacke vergessen hatte. „Wohin damit?“
+Die Rüstung war geschlossen, als Lina etwas hochhielt: die Marke, die in Maras Jacke gesteckt hatte. „Wohin damit?“
 
-„Steck sie ein.“
+„Unter die Rüstung.“
 
-„Ich heirate nicht mit fremdem Blech in der Tasche.“ Lina band die Kette mit zwei Knoten außen an den Brustpanzer. Die Marke klapperte bei jedem Schritt. „So. Jetzt hört man dich kommen.“
+„Da kommst du doch nie ran.“ Lina schob die Marke zurück in die Jackentasche, knöpfte die Klappe zu und legte die Jacke zu den Sachen, die mitfahren. „Die holst du dir nachher selbst. Versprochen?“
+
+Mara versprach es.
 
 **[Weiter → 113]**
