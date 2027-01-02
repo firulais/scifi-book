@@ -1,6 +1,6 @@
 # Arbeitsliste: wiederholte Abschnitte
 
-**Erledigt (02.01.2027):** Band 5 ALEPH Akt 1 bis 5. Was dort noch unten steht, ist nur ähnlich.
+**Erledigt (02.01.2027):** Band 5 ALEPH und PanO, Akt 1 bis 5. Was dort noch unten steht, ist nur ähnlich.
 
 Maschinell ermittelt (02.01.2027). Ein Eintrag „B ← A“ heißt: Abschnitt B erzählt viel davon, was man in A schon gelesen hat. Geändert wird nur B.
 „stark“ = deutlich dieselbe Szene, „prüfen“ = nur ähnlich, erst lesen. Überschriften, Auswahlen, Marken, Sprungziele und Namen bleiben.

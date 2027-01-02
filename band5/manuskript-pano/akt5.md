@@ -92,7 +92,11 @@ Mara musste wählen, wo sie stand, bevor der Generator fiel.
 
 ## 232
 
-Mara stellte sich wieder auf die Treppe, breit, weiß, ohne Deckung, gebaut für Prozessionen und nicht für Krieg, und rief den Schatten zwischen den Lagerhäusern zu: „Mara Voss, Lieutenant der Swiss Guard. Wenn ihr schießt, schießt ihr auf einen Menschen, nicht auf eine Stellung. Generator, Klinik, Patienten — alles hat Namen. Merkt euch das, falls ihr es später erklären müsst.“
+Diesmal warteten die Angreifer, bis Rauch über dem Hof lag. Mara sah nichts mehr. Also nahm sie den Helm ab und stellte sich unter die einzige Lampe.
+
+„Bist du verrückt?“, zischte Hedda.
+
+„Sie sollen sehen, auf wen sie zielen.“
 
 ```wurf
 Frage: Zögern die Angreifer?
@@ -106,69 +110,51 @@ Eintrag geschafft: Ruf:Kirche+1
 Eintrag nicht geschafft: Verl:Mara,Arm
 ```
 
-Hedda nutzte die Sekunden von der Flanke, Denis meldete Bewegungen aus dem Transporter, June hielt die Tür für Benedikts Patienten offen. Ein Treffer schlug Funken, Schmerz heiß und ehrlich, und Mara blieb stehen, bis der Hof leer war und Hülsen auf dem Stein lagen wie eine Rechnung.
-
-„Treppe gehalten“, meldete Hedda. „Dienstmarke noch dran?“
-
-„Noch dran“, sagte Mara. „Und Lina auch.“
+Eine Stimme aus dem Rauch fragte: „Ist das die vom Vormittag?“ Eine andere: „Ich schieße nicht auf jemanden ohne Helm.“ Dann stritten sie. Mara wartete mit trockenem Mund und rührte sich nicht.
 
 **[Weiter → 237]**
 
 ## 233
 
-Im Keller war es kühl und roch nach Desinfektion und Angst. Die Cube-Wiege lag klein und unscheinbar da und enthielt alles, was von Lina Park übrig war: Erinnerungen, Stimme, Lachen, die Art, wie sie Junes Namen sagte, wenn sie müde war. June berührte die Wiege jetzt, schützend, wie auf einer Schulter. Denis, bleich und schwitzend, hielt sein Papierbuch wie einen Schild und schrieb Buchstabe für Buchstabe: Lina Park. Nicht Cube, nicht Fall, nicht Lizenzobjekt.
+Die Männer durch den Wartungsschacht wollten nicht Mara. Sie wollten die Wiege. Der erste griff an ihr vorbei danach.
 
-„Oben wird geschossen, unten wird entschieden“, murmelte Denis. „Wie immer. Nur dass diesmal die Entscheidung einen Namen hat.“
+June war schneller. Sie schlug ihm mit dem Feuerlöscher auf die Hand und war selbst am meisten erschrocken. Mara erledigte den Rest, kurz und hässlich in der Enge.
 
-Als Seixas’ Leute durch den Wartungsschacht kamen, war Mara schon da, Kampf kurz, hässlich, nah, kein Ruhm, nur Atem und Stein und Junes Hand auf der Wiege. Danach war es still, und June sagte: „Sie hätte dich gehasst für das, was du getan hast. Und sie hätte dir gedankt für das hier. Beides. Das war Lina.“
+Danach zitterte June so sehr, dass sie den Löscher nicht loslassen konnte. Mara löste ihr Finger für Finger. „Ich habe noch nie jemanden geschlagen“, sagte June.
 
-Mara nickte und bewachte die Tür, durch die sie selbst nicht gehen durfte. Oben fiel fast der Generator, unten blieb ein Name unverkauft.
+„Er wird es überleben. Sie auch.“
 
 **[Weiter → 237]**
 
 ## 234
 
-Hedda kämpfte, wie sie ausbildete: ohne Verschwendung. Am Hafen, zwischen Containern und Fischernetzen, schnitten sie und Mara Seixas’ Rückzug ab, Boot für Boot, Gasse für Gasse, bis der Serverwagen an der Mole wie eine Festung stand, heiß und summend, voller Klauseln, Löschbefehle und Käuferlisten. Fischer hatten sich in Häuser zurückgezogen, Netze hingen noch da, Boote schaukelten, irgendwo kochte jemand weiter, weil Leben sich nicht anhalten ließ, nur weil Bewaffnete es verlangten.
+Vom Serverwagen an der Mole lief ein dickes Kabel ins Wasser. Hedda folgte ihm mit den Augen. „Damit schicken sie alles hinaus, sobald es eng wird.“
 
-„Du kämpfst wie eine Gardistin“, sagte Hedda, Magazin wechselnd. „Nicht wie Söldnerin, nicht wie Büßerin.“
+Mara sprang, ohne die Rüstung abzulegen. Das war dumm. Das Wasser zog sie sofort hinunter, und Hedda erwischte sie gerade noch am Schulterriemen. Aber das Kabel war in Maras Faust, herausgerissen.
 
-Ein Boot mit Seixas’ Farben versuchte abzulegen. Hedda schoss den Motor aus, nicht den Mann. Mara rief: „Name?“
-
-„Nelson Tavares! Ich fahre nur!“
-
-„Dann fahr nach Hause, Nelson Tavares. Heute stirbt hier niemand für eine Lizenz.“
-
-Er fuhr. Der Hafen blieb ihrer, der Serverwagen gesichert, Denis' Stimme kam aus dem Transporter, dünn vor Schmerz, hell vor Triumph: „Ich bin fast im Lizenzserver. Fragt nicht wie.“
+„Nächstes Mal“, keuchte Hedda, „fragst du, ob jemand eine Zange hat.“
 
 **[Weiter → 237]**
 
 ## 235
 
-Die Klinik hatte vierundzwanzig Patienten, und Benedikt kannte alle beim Namen. „Frau Moniz, Ihr Herz, langsam. Herr Adebayo, die Krücke, nicht der Stolz. Kleine Nura, du hältst meine Hand und zählst die Stufen, das ist dein Dienst.“ Mara trug, stützte, beruhigte, während draußen der Kampf um Hof, Treppe und Generator ging. Ein alter Mann klammerte sich an ihre Rüstung und flüsterte: „Sind Sie ein Engel?“
+Der Aufzug der Klinik stand still. Herr Adebayo kam mit seiner Krücke die Stufen nicht hinunter. „Lasst mich“, sagte er. „Mich verkauft keiner.“
 
-„Nein. Ich bin die Wache. Engel wären pünktlicher.“
+„Doch“, sagte Benedikt. „Wenn Sie hier oben liegen bleiben, sind Sie ein Druckmittel.“
 
-Er lachte, und das Lachen trug ihn die Treppe hinunter besser als ihre Arme. June half ohne gefragt zu werden, Denis dirigierte vom Transporter freie Wege, Hedda hielt den Hof, damit Evakuierung Zeit hatte. Zeit war hier keine Zahl, sondern ein Herzschlag nach dem anderen.
-
-Als der letzte Patient im Kellergewölbe saß, sicher zwischen dicken Mauern, legte Benedikt Maras Hand auf die Patientenliste. „Vierundzwanzig Namen. Keiner steht in Ihrer Lizenz. Und trotzdem haben Sie sie getragen.“
-
-Mara merkte es sich. Draußen verstummten Schüsse für einen Moment, und man hörte das Meer, gleichgültig und schön.
+Mara setzte den alten Mann auf ein Türblatt. June nahm das eine Ende, sie das andere. Auf halber Treppe fragte er, ob sie auch tanzen könne. „Nicht mit Ihnen als Gepäck“, sagte Mara.
 
 **[Weiter → 237]**
 
 ## 236
 
-Seixas’ Stimme war freundlich, und das war das Schlimmste an ihr. „Eine Stunde, Gardistin. Cube kopieren, Lizenz sauber, Lina wacht morgen auf, June bekommt ihre Frau, Sie Ihr Leben zurück. Alle gewinnen.“
+Mara ließ den Kanal noch einmal offen. Diesmal sprach Seixas nicht vom Cube. „Sie haben auf Lina Park geschossen“, sagte er. „Ich habe die Aufnahme. June Park hat sie nie gesehen. Soll ich sie ihr schicken?“
 
-„Außer Lina“, sagte Mara. „Die wird kopiert wie ein Dokument.“
+Mara wurde kalt. June stand drei Schritte entfernt.
 
-„Die wird gerettet wie ein Mensch. Ihre Kirche verkauft Wiederbelebung gegen Dienstjahre. Ich verkaufe sie gegen eine Stunde. Wer ist der Kaufmann?“
+„June“, sagte Mara laut. „Er hat Bilder von meinem Schuss. Willst du sie sehen, such dir selbst aus, wann. Nicht er.“
 
-Denis zeichnete alles auf, Papierbuch offen, Wunde in der Seite, Stimme dünn und triumphierend. June stand in der Tür und hörte zu, Hände in den Taschen, damit niemand ihr Zittern sah. Mara sah sie an und sagte leise: „Ich habe Lina einmal entschieden, ohne sie zu fragen. Das mache ich nicht noch einmal. Nicht für Kirche, nicht für Sie, nicht für eine Stunde.“
-
-Seixas seufzte wie ein Mann, dem ein Geschäft entgeht. „Dann wird es teuer, Gardistin. Für alle.“
-
-Der Kanal schloss sich, Schüsse begannen wieder, und der Generator fiel fast. Aber der Preis stand jetzt auf Papier, mit Namen.
+June nickte langsam. Seixas schwieg. Seine Drohung hatte nichts mehr, woran sie ziehen konnte.
 
 **[Weiter → 237]**
 
@@ -246,15 +232,15 @@ Denis' Stimme: „Ich bin im Lizenzserver.“ Dann fiel der Generator.
 
 ## 242
 
-Im Keller war es kühl und roch nach Desinfektion und Angst. Denis saß bleich am Terminal, Papierbuch auf den Knien, Wunde in der Seite, und arbeitete sich in den Lizenzserver, während June die Cube-Wiege berührte, schützend, wie auf einer Schulter. Mara stand an der Tür, Rüstung schwer, und sagte laut, für Kameras, Korridor und alle, die zuhörten: „Lina Park. June Park. Denis Adeyemi. Mara Voss. Namen, keine Posten.“
+Mara schickte alle außer June und Denis aus dem Keller und verriegelte die Tür. Denis tippte mit einer Hand. Die andere drückte er auf seine Wunde.
 
-June nickte, als hätte jemand eine Tür in ihr geöffnet, die lange geklemmt hatte. „Sie hätte dich gehasst für das, was du getan hast. Und sie hätte dir gedankt für das hier. Beides. Das war Lina.“
+„Sag ihren Namen noch einmal“, bat June.
 
-Denis lachte kurz und schmerzhaft. „Oben wird geschossen, unten wird entschieden. Nur dass diesmal die Entscheidung einen Namen hat und einen Hacker, der nicht aufhört.“
+„Lina Park.“
 
-Benedikt brachte Wasser, Hedda meldete Hafenflanke, Prisha prüfte Patienten. Dann kam Denis' Stimme, dünn vor Schmerz, hell vor Triumph: „Ich bin im Lizenzserver. Es steht schlimm.“
+„Nicht so dienstlich.“
 
-Der Generator fiel, Notversorgung sprang an, und die Lizenz wurde als Kette sichtbar.
+Mara versuchte es noch einmal, leiser. So hatte sie den Namen zuletzt unmittelbar vor dem Schuss gesagt. June hörte es und sah weg. Dann rief Denis: „Ich bin gleich drin.“
 
 **[Weiter → 243]**
 
@@ -293,31 +279,33 @@ June stand am Fenster und sah zu, wie unten im Hafen Menschen aus ihren Häusern
 
 ## 245
 
-Die Anhörung fand im Keller der Klinik statt, zwischen Notlichtern und der Cube-Wiege, und sie war das Förmlichste und Menschlichste, was Mara je erlebt hatte. Benedikt führte sie nach Kirchenrecht, mit einer Stimme, die keine Klausel der Welt übertönen konnte: „Gehört werden die Lebenden, die den Cube lieben. Gehört wird die Gespeicherte, soweit sie sich äußern kann. Gehört wird niemand, der sie kaufen will.“ Seixas schickte einen Anwalt statt seiner selbst, einen jungen Mann namens Filipe Coutinho, der seine Sätze wie Möbel in einen Raum stellte, in dem niemand wohnen wollte.
+Die Anhörung begann bei Kerzenlicht und Notlampen. Seixas' Anwalt beantragte als Erstes, Mara auszuschließen: Wer geschossen habe, könne nicht Zeugin sein.
 
-June sprach zuerst. Sie sprach von Linas Lachen, von ihrer Sturheit, von dem Morgen, an dem Lina gesagt hatte: „Wenn ich je in so einer Wiege liege, hol mich nur zurück, wenn ich noch ich sein darf.“ Sie sprach von der Wartezeit, die kein Kalender maß, und von der Wut, dass fremde Männer über ihre Frau verhandelten wie über ein Grundstück mit Aussicht. „Sie ist kein Grundstück“, sagte June. „Sie ist meine Frau. Und wenn sie Nein sagt, dann ist es Nein, auch wenn es mich umbringt. Das habe ich ihr versprochen, bevor ich wusste, was es kostet.“
+Benedikt dachte lange nach. „Wer geschossen hat, weiß genauer als jeder andere, was Lina wollte.“
 
-Benedikt schrieb alles auf, Denis schrieb es in sein Papierbuch, und Mara stand Wache an der Tür und begriff, dass Vorschrift manchmal kein Käfig war, sondern ein Geländer an einer Treppe, die sonst ins Dunkel führte.
+„Dann soll sie es beschwören.“
+
+Mara trat vor und legte die Hand auf die Liste der Patienten. Sie beschwor, dass Lina genickt hatte. June hörte es zum ersten Mal unter Eid. Sie hielt sich an ihrem Stuhl fest und blieb sitzen.
 
 **[Weiter → 249]**
 
 ## 246
 
-Seixas kam persönlich, weil ein Geschäft dieser Größe ein Gesicht brauchte, und er brachte kein Gewehr mit, sondern einen Vertrag. „Zehn Jahre Dienst, Gardistin. Nicht für die Kirche — für die Stiftung. Danach ist die Lizenz sauber, Lina wacht auf, June hört auf zu warten, und Sie hören auf, sich schuldig zu fühlen. Schuld ist ein schlechter Berater, Mara. Ich biete Ihnen einen besseren: einen Preis, den man abbezahlen kann.“ Er legte den Vertrag auf die Cube-Wiege, wie man eine Hand auf eine Schulter legt.
+Mara bat Seixas, seinen Preis zu nennen, und er nannte ihn: zehn Jahre Dienst für seine Stiftung, dafür eine saubere Lizenz. Sie hörte bis zum Ende zu. Das Angebot war verlockend. Nach zehn Jahren wäre sie niemandem mehr etwas schuldig.
 
-Mara las ihn. Jede Klausel war vernünftig, jede Zahl fair, und genau das machte ihn unerträglich. Denis flüsterte: „Papier lügt nicht. Es verschweigt in Spalten.“ Hedda sagte nichts, aber ihre Hand lag auf der Waffe, nicht drohend, nur bereit. June sah Mara an und sagte den Satz, der alles veränderte: „Wenn du dich für sie verkaufst, Mara, dann wacht sie in einer Welt auf, in der ihre Rückkehr deine Kette ist. Das wird sie dir nie verzeihen. Und mir auch nicht, dass ich es zugelassen habe.“
+Sie hatte den Stift schon in der Hand. Dann sah sie June an, und June schüttelte den Kopf. „Sie würde aufwachen und dich abbezahlen sehen“, sagte June. „Das tust du ihr nicht an.“
 
-Mara schob den Vertrag zurück, langsam, damit Seixas sah, dass es eine Entscheidung war und kein Reflex. „Kein Preis“, sagte sie. „Nicht meiner, nicht ihrer. Finden Sie einen anderen Markt.“ Seixas nahm den Vertrag und lächelte wie ein Mann, der eine Tür schließt, um durchs Fenster zu kommen. „Dann bleibt nur die Anhörung. Oder der Kampf. Beides wird teurer.“
+Mara legte den Stift hin.
 
 **[Weiter → 249]**
 
 ## 247
 
-Der Serverwagen stand am Ende der Mole, und Hedda nahm ihn, wie man eine Festung nimmt: schnell, laut und mit einem Plan, der den zweiten Schritt schon kannte, bevor der erste fiel. Mara führte die zweite Gruppe über die Boote, von Wasser zu Wasser, und Porto Azul wurde für zehn Minuten ein Ort, an dem Fischer ihre Türen verriegelten und Kinder die Ohren zuhielten. DAK-7s Feuer von der ALEPH-Seite her deckte die Flanke, präzise und unheimlich ruhig, und Selas Stimme kam über Funk: „Wir sichern Zeugen, Gardistin. Keine Toten ohne Namen — auch nicht auf Seixas’ Seite.“
+Seixas sah die Garde kommen und zündete den Serverwagen an. Schwarzer Qualm zog über die Mole.
 
-Es gab trotzdem Verwundete. Ein junger Mann von Seixas’ Leuten, der sich als Tiago vorstellte, während Benedikt seine Schulter verband, weinte vor Schmerz und Erleichterung zugleich. „Ich wollte nur fahren“, sagte er. „Alle wollen hier nur fahren, und dann steht man mit einem Gewehr auf einer Mole.“ Mara schrieb seinen Namen in Denis' Buch, weil Denis' Hände zitterten. „Tiago“, sagte sie. „Du bist kein Posten. Du bist ein Zeuge.“
+Hedda hielt die Angreifer auf Abstand. Mara ging hinein. Drinnen saß noch ein Techniker, an den Stuhl gefesselt, damit er bis zuletzt löschte. Sie hätte zuerst die Speicher greifen können. Sie schnitt zuerst die Fesseln durch.
 
-Der Server fiel in ihre Hände, heiß und summend, und mit ihm die vollständigen Klauseln, die Löschbefehle, die Käuferliste. Hedda sah auf die Mole, auf das Blut, auf Mara. „Befehl ausgeführt“, sagte sie. „Jetzt muss er nur noch richtig gewesen sein. Das ist der Teil, den kein Befehl abnimmt.“
+Für die Speicher blieb nur eine Hand. „Das reicht“, sagte der Mann hustend. „Ich habe alles im Kopf.“
 
 **[Weiter → 249]**
 
@@ -333,11 +321,11 @@ Seixas’ Anwalt zog sich zurück, Ibarras Nachrichten wurden kürzer, und im Ke
 
 ## 249
 
-Die Klauseln lagen offen wie eine Wunde: Linas Lizenz war ein handelbares Recht, verknüpft mit Maras Dienst, bei Tod, Kündigung oder Ungehorsam fiel der Cube an eine Stiftung zurück, hinter der Seixas stand. Denis hatte sie gespiegelt, mit einer Hand tippte er, mit der anderen hielt er seine Wunde, und lachte kurz und schmerzhaft, weil jetzt Porto Azul, Neoterra und jeder Lizenzkäufer wusste, dass Rückkehr verkauft worden war wie ein Sakrament mit Preisschild.
+Nun wusste es der ganze Hafen. Vor der Klinik standen Leute, und aus dem Funk kamen Drohungen. Ibarra verlangte höflich, die Verbreitung einzustellen. „Die Garde ist kein Kaufhaus“, sagte Hedda und schaltete ab.
 
-Benedikt las und wurde alt. „Das ist kein Recht. Das ist ein Markt mit Weihwasser.“ Ibarras Druck kam höflich und eisig über offizielle Kanäle. Hedda sagte: „Die Garde ist kein Kaufhaus.“ June stand am Fenster und sah Fischer, Händlerinnen, kleine Nura, Menschen, die Linas Namen jetzt kannten und wussten, dass man sie verkaufen wollte.
+Benedikt rieb sich die Augen. „Öffentlich ist der Handel jetzt. Vorbei ist er nicht.“
 
-Öffentlichkeit war kein Schutz, aber sie war ein Zeuge, und Zeugen machten aus Ware wieder Menschen, langsam, laut, unwiderruflich. Mara musste wählen, was sie mit der Wahrheit tat, bevor Lina selbst gefragt werden konnte.
+Im Keller stand die Wiege. Bevor Lina selbst gefragt werden konnte, musste Mara entscheiden, was sie mit der Wahrheit tat.
 
 **[1]** June die Klauseln vorlesen und ihre Entscheidung festhalten. [Zustand: Namen +1, Beziehung June +1] → 250
 **[2]** Die Anhörung und Übertragung auf Lina selbst vorbereiten. [Zustand: Vorschrift +1, Namen +1] → 251
@@ -375,47 +363,37 @@ Seixas’ Anwalt zog sich zurück, Ibarras Nachrichten wurden kürzer. Im Keller
 
 ## 252
 
-Seixas kam persönlich, weil ein Geschäft dieser Größe ein Gesicht brauchte, Vertrag in der Hand, kein Gewehr, Lächeln wie ein Preisschild. „Zehn Jahre Dienst, Gardistin. Nicht Kirche, Stiftung. Danach Lizenz sauber, Lina wacht auf, June hört auf zu warten, Sie hören auf, sich schuldig zu fühlen.“ Er legte den Vertrag auf die Cube-Wiege, wie eine Hand auf eine Schulter.
+Seixas kam ein letztes Mal selbst, ohne Gewehr. Er machte kein neues Angebot. Er setzte sich auf eine Stufe und sah alt aus.
 
-Mara las ihn vor Zeugen, jede vernünftige Klausel, jede faire Zahl, und genau das machte ihn unerträglich. Denis flüsterte: „Papier lügt nicht. Es verschweigt in Spalten.“ Hedda Hand lag auf der Waffe, nicht drohend, bereit. June sagte den Satz, der alles veränderte: „Wenn du dich für sie verkaufst, Mara, wacht sie in einer Welt auf, in der ihre Rückkehr deine Kette ist.“
+„Wissen Sie, wie viele Angehörige mir gedankt haben?“, fragte er. „Dutzende. Kirche und Staat ließen sie warten. Ich nicht.“
 
-Mara schob den Vertrag zurück, langsam, Entscheidung, kein Reflex. „Kein Preis. Nicht meiner, nicht ihrer. Finden Sie einen anderen Markt.“
+Mara wusste darauf nicht sofort eine Antwort. „Und die, die nicht zahlen konnten?“
 
-Seixas lächelte wie ein Mann, der eine Tür schließt, um durchs Fenster zu kommen. „Dann bleibt Anhörung. Oder Kampf. Beides teurer.“
-
-Denis schrieb es auf. Porto Azul wusste jetzt, was Rückkehr kosten konnte.
+Er zuckte die Schultern. „Dann nein“, sagte sie. Denis schrieb beides auf, den Dank und die Schultern.
 
 **[Weiter → 255]**
 
 ## 253
 
-Sela Armitage kam ohne Eile und ohne Drohung, als Angebot, das man prüfen durfte. Ihr Team nahm Positionen ein, die keine Besatzung waren, sondern Beobachtung: Kian unsichtbar am Hafen, Prisha bei Verwundeten, DAK-7 stille Silhouette auf dem Dach, Milo mit Lächeln, das Türen öffnete. Hedda hielt Treppe und Hof, Mara Keller und Wiege, Benedikt Patienten, June die Tür, Denis den Server und sein Buch.
+Sela Armitage kam mit ihrem Team und fragte zuerst, wo sie stehen solle. Mara hatte erwartet, dass ALEPH sich die beste Position einfach nimmt.
 
-„Die SSS sichert den Vorgang“, sagte Sela. „Nicht Cube, nicht Lizenz. Den Vorgang. Was hier geschieht, wird gesehen, und was gesehen wird, kann nicht heimlich verkauft werden.“
+„Nicht an der Wiege“, sagte Mara.
 
-Benedikt musterte sie wie eine theologische Frage. „Und ALEPH will nichts dafür?“
+„Gut.“
 
-„ALEPH will, dass Lizenzen keine Menschen besitzen. Ich will, dass Lina Park gefragt wird. Fast dasselbe, nicht ganz. Den Unterschied dürfen Sie mir vorhalten, Pater. Ich sammle Unterschiede.“
-
-June hörte zu. „Sie sprechen von ihr, als wäre sie noch da.“
-
-„Sie ist noch da“, sagte Sela. „Nur anders.“
-
-Im Keller wurde es still genug für Linas Frage.
+Hedda übernahm die Tür, Selas Leute den Hafen. Keiner bekam beides. Nach einer Stunde brachte Kian unaufgefordert Kaffee für die Wache der Garde. Hedda roch lange daran, bevor sie trank.
 
 **[Weiter → 255]**
 
 ## 254
 
-Mara benannte Patienten und Fischer als Zeugen der Klauseln, vierundzwanzig Namen in der Klinik, Frau Moniz, Herr Adebayo, kleine Nura, Tiago von der Mole, Nelson Tavares vom Boot, Filomena und Clara Lima von weit her in Denis' Buch, Sara Contis Bruder Davide auf einer Warteliste, Noor Nasser, deren Familie Mara übersetzt hatte. Jeder Name ein Beweis, dass Rückkehr kein Markt sein durfte, weil Wartende Menschen waren, keine Posten.
+Mara ging von Bett zu Bett und fragte, wer als Zeuge genannt werden wolle. Nicht alle wollten. Frau Moniz sagte sofort Ja. Ein junger Vater drehte sich zur Wand. „Ich habe selbst bei Seixas angezahlt“, sagte er. „Für meine Mutter.“
 
-Benedikt las die Patientenliste, June Linas Jacke im Arm, Denis schrieb mit zitternder Hand, Hedda stand Wache, Sela speicherte von außen. „Sie wissen jetzt Linas Namen“, sagte June am Fenster, wo Fischer und Händlerinnen standen. „Fremde Menschen kennen ihren Namen und wissen, dass man sie verkaufen wollte.“
+Mara schwieg eine Weile. „Dann sind Sie der wichtigste Zeuge hier.“
 
-Öffentlichkeit war kein Schutz, aber sie war ein Zeuge, und Zeugen machten aus Ware wieder Menschen, langsam, laut, unwiderruflich.
+„Oder ein Angeklagter.“
 
-Ibarras Druck kam höflich und eisig. Hedda las und sagte: „Die Garde ist kein Kaufhaus. Antwort steht aus.“
-
-Im Keller wartete die Cube-Wiege auf Linas Stimme.
+„Vielleicht beides. Ich bleibe dabei, wenn Sie reden.“ Er dachte lange nach. Dann nannte er seinen Namen.
 
 **[Weiter → 255]**
 
@@ -453,15 +431,13 @@ Dann wurde der Raum still genug für eine Stimme aus einem Nebenzimmer.
 
 ## 257
 
-Benedikt las die Übertragung vor, Sela und Milo bezeugten sie, Denis schrieb sie in sein Papierbuch, June hielt den Stift wie einen Anker: Die Lizenz für Lina Park ging auf Lina Park über. Nicht Kirche, nicht Stiftung, nicht Mara, deren Dienst fortan Dienst war und keine Tilgung. Priya und Noemi spiegelten Akte und Stempel, Hedda stand Wache, Prisha prüfte Werte, die Klinikärztin erklärte Stimme, Gegenwart, Entscheidung.
+Für die Übertragung fehlte ein gültiges Formular. Priya Sen fand eines, auf dem „Grundstücke und Fahrzeuge“ stand.
 
-„Was dir gehört, gehört dir“, sagte Mara zur Wiege. „Auch das Nein. Auch das Warten. Auch wir.“
+„Das nehmen wir nicht“, sagte June sofort.
 
-June atmete aus. „Es war immer deins, Lina. Wir haben nur lange gebraucht, es zuzugeben.“
+Also schrieb Benedikt den Text mit der Hand. Drei Sätze: Die Lizenz für Lina Park gehört Lina Park. Niemand sonst kann darüber verfügen. Das gilt auch, wenn sie Nein sagt.
 
-Benedikt nickte. „Gehört wird die Gespeicherte. Gehört wird niemand, der sie kaufen will.“
-
-Denis schrieb den Satz auf und unterstrich ihn zweimal. Draußen wurde Porto Azul still, Fischer, Patienten, Zeugen, ein Hafen, der Linas Namen kannte. Drinnen wartete ein Lhost ohne Namen, bis Lina ihn annahm oder ablehnte, und eine Wiege mit einer Frau, die gefragt werden musste.
+Mara unterschrieb als Zeugin. Ihre Hand war ruhig, bis sie merkte, was sie gerade aus der Hand gab: das Einzige, wofür sie gedient hatte.
 
 **[Weiter → 261]**
 
@@ -509,11 +485,9 @@ Mara stand an der Tür und wusste, dass sie gleich schweigen, gestehen, zahlen, 
 
 ## 261
 
-Prisha Nair und die Klinikärztin erklärten es June zweimal, langsam: Bevor ein Cube in einen neuen Körper — einen Lhost — zurückkehrte, konnte man die gespeicherte Person kurz ohne Körper wecken, nur Stimme und Gegenwart, um sie zu fragen. Lina würde alles hören: den Coup de Grâce, die Lizenz, den Markt, Junes Warten. Dann würde sie entscheiden: zurückkehren, gespeichert bleiben oder warten.
+Die Ärztin hob die Hand. „Gleich hört sie uns. Wer zuerst spricht, den hört sie zuerst.“
 
-Mara fühlte die Dienstmarke an ihrer Brust wie ein Gewicht. Hedda hatte gesagt: „Eine Gardistin bewacht Türen, auch die, durch die sie selbst nicht gehen darf.“ Denis hielt sein Buch bereit, Benedikt die Hände gefaltet, June gar nichts — Festhalten und Lieben waren nicht dasselbe.
-
-„Bereit?“, fragte die Ärztin. June nickte. Mara musste entscheiden, was sie in diesem Raum war: Wache, Schuldige, Käuferin, Zeugin — oder zum ersten Mal seit Akt 3 einfach eine Frau, die einen Namen aussprach und dann schwieg.
+June sah Mara an und Mara die Wiege. Seit Monaten hatte sie sich Sätze für diesen Augenblick überlegt. Keiner davon fiel ihr jetzt ein.
 
 **[1]** Mara schweigt und lässt June sprechen. Linas erste Stimme gehört nicht der Garde. [Zustand: Namen +1, Beziehung June +1] → 262
 **[2]** Mara gesteht Lina alles, den Schuss, die Schuld, den Dienst — ohne um Vergebung zu bitten. [Zustand: Namen +1, Schuld offen] → 263
@@ -563,11 +537,11 @@ Sie kehrte zurück, weil sie es wählte, trotz des Befehls, nicht wegen ihm. Das
 
 ## 266
 
-Benedikt las die Übertragung vor, Sela und Milo bezeugten sie, Denis schrieb sie in sein Papierbuch, und June hielt den Stift, als wäre er ein Anker: Die Lizenz für Lina Park ging auf Lina Park über. Nicht auf die Kirche, nicht auf die Stiftung, nicht auf Mara, deren Dienst fortan Dienst war und keine Tilgung. „Was dir gehört, gehört dir“, sagte Mara zum Lautsprecher. „Auch das Nein. Auch das Warten. Auch wir.“
+Die Ärztin weckte die Stimme, und Benedikt las den handgeschriebenen Text vor. Lina ließ ihn bis zum Ende lesen. „Noch einmal den letzten Satz.“
 
-Lina hörte alles und lachte dann, überrascht und echt. „Ihr habt es tatsächlich getan. Ihr habt aus einer Kette ein Dokument gemacht und es mir gegeben.“ — „Es war immer deins“, sagte June. „Wir haben nur lange gebraucht, es zuzugeben.“ Die Stille danach war warm. „Dann entscheide ich“, sagte Lina. „Ich kehre zurück. Nicht heute Nacht, nicht als Schauspiel für Porto Azul. In drei Tagen, wenn der Körper geprüft ist, wenn June ausgeschlafen hat, wenn Mara ihre Marke poliert und ihre Schuld nicht mehr als Eintrittskarte benutzt. Mein Anfang, meine Zeit.“
+„Das gilt auch, wenn sie Nein sagt.“
 
-Drei Tage waren kein Warten mehr, sondern ein Termin, den ein Mensch sich selbst gegeben hatte. Hedda nickte wie bei einer bestandenen Prüfung. Benedikt sprach ein Gebet, das kein Besitz war. Und Mara stand an der Tür und bewachte sie, zum ersten Mal, ohne sie besitzen zu wollen.
+Lange war nur das Summen der Wiege zu hören. „Dann kann ich mir das Ja überlegen“, sagte Lina. „Drei Tage. June, schlaf bis dahin. Und Mara ...“ Die Stimme stockte. „Wegen des Nickens reden wir noch. Nicht heute.“
 
 **[Weiter → 267]**
 
@@ -601,15 +575,11 @@ Draußen übte kleine Nura Stufenzählen, Porto Azul atmete, und kein Markt konn
 
 ## 269
 
-Benedikt, Sela und Denis sicherten Linas Wahl als Vermerk, förmlich und menschlich: Lina Park gehört, June Park als Angehörige, Mara Voss als Gardistin und Zeugin, Lizenz auf die Rückkehrerin übertragen oder eingefroren, kein Verkauf, keine Überführung, keine Entscheidung über sie ohne sie. Priya und Noemi spiegelten Akte und Stempel, Hedda protokollierte Namen, Milo bezeugte diplomatisch, Prisha medizinisch.
+Linas Wahl musste aufgeschrieben werden, bevor jemand sie umdeuten konnte. Priya Sen tippte, Benedikt las vor, und dreimal wurde ein Wort geändert.
 
-„Was dir gehört, gehört dir“, sagte Mara zur Wiege. „Auch das Nein. Auch das Warten. Auch wir.“
+Erst stand dort „die Patientin“, dann „die Lizenznehmerin“. June strich beides durch. „Lina Park“, sagte sie.
 
-June hielt den Stift wie einen Anker und unterschrieb nicht als Besitzerin, sondern als Adresse. Denis schrieb Buchstabe für Buchstabe, damit niemand Linas Wahl glattbügelte. Benedikt las den Vermerk vor, Stimme ruhig wie Wasser.
-
-Seixas’ Anwalt zog sich zurück, Ibarras Nachrichten wurden kürzer. Porto Azul kannte Linas Namen, Fischer, Patienten, Zeugen, und Zeugen machten aus Ware wieder Menschen, langsam, laut, unwiderruflich.
-
-Mara stand an der Tür und bewachte sie, zum ersten Mal, ohne sie besitzen zu wollen.
+Seixas' Anwalt wollte wissen, ob gegen die Wahl Einspruch möglich sei. „Ja“, sagte Benedikt. „Von genau einer Person.“ Er zeigte auf die Wiege.
 
 **[Weiter → 273]**
 
@@ -712,15 +682,13 @@ Mara steckte die Marke wieder an. Verfahren, ja. Besitz, nein.
 
 ## 276
 
-Mara schloss den Bericht mit dem Preis, offen, ohne ihn Lina zu lassen: Dienstjahre, Stiftung, Seixas, Ibarra, Caspar Roux, Klinik, Lhost, Silk, Nachsorge, Schulden, die kein Dienstplan tilgte. „Wenn eine Rechnung bleibt, steht sie bei mir, der Garde, der Kirche und den Händlern, die Rückkehr verkaufen wollten. Nicht bei Lina Park. Nicht bei June, die gewartet hat.“
+Mara schrieb den Preis in ihren Bericht, auch ihren eigenen Anteil. Sie hatte für eine Lizenz gedient, die längst verkauft war, und sie hatte nicht früh genug gefragt.
 
-Denis schrieb Zahlen und Namen getrennt. June sagte: „Ich will keine Rechnung im Hinterkopf, wenn sie aufwacht oder bleibt. Ich will eine Frau, die frei entscheidet.“
+Hedda las über ihre Schulter. „Das gibt einen Vermerk in deiner Akte.“
 
-Benedikt nickte traurig. „Ein Preis, den man abbezahlen kann, ist immer noch ein Preis. Aber er darf keine Kette sein.“
+„Dann steht er dort.“
 
-Porto Azul wusste jetzt, was Rückkehr kosten konnte, und der Markt merkte sich Linas Namen, auch wenn er ihn nicht mehr heimlich verkaufen konnte. Mara wog die Marke in der Hand und wusste, dass sie sie eines Tages ablegen oder bezahlen würde, aber nicht heute und nicht für Lina.
-
-„Steh richtig“, sagte June. Mara stand.
+Sie schrieb weiter: die Behandlung der Patienten, der Schaden an der Klinik, der junge Vater mit seiner Anzahlung. Hinter jeden Posten setzte sie, wer ihn nun trägt. Hinter keinen schrieb sie: Lina.
 
 **[Weiter → 279]**
 
@@ -768,8 +736,14 @@ Jetzt entscheidet nicht der Würfel, sondern dein Zustand, ehrlich gezählt. Zä
 
 ## 280
 
-Am letzten Abend in Porto Azul stand Mara auf der Kliniktreppe, die sie gehalten oder nicht gehalten hatte, je nach deinem Weg, und nahm die Dienstmarke von der Brust. Sie war kleiner, als sie sich angefühlt hatte. Ein Stück Metall mit einem Namen, einer Nummer, einem Versprechen. June kam heraus, müde und aufrecht, und Denis humpelte hinterher, das Papierbuch unter dem Arm wie ein Kind, das er nicht ablegen wollte. Benedikt und Hedda standen im Türlicht. Niemand sagte etwas Großes. Porto Azul roch nach Salz und Abendessen, und irgendwo übte die kleine Nura Stufenzählen.
+Am letzten Abend stand Mara auf der Kliniktreppe und nahm die Dienstmarke in die Hand. Sie war kleiner, als sie sich angefühlt hatte. Was Mara nun tat, hing von deinem Ende ab.
 
-In **Vorschrift** steckte Mara die Marke wieder an und unterschrieb die Aufsicht, weil Verfahren Menschen schützen können, wenn man sie zwingt. In **Preis** wog sie die Marke in der Hand und wusste, dass sie sie eines Tages ablegen oder bezahlen würde, aber nicht heute und nicht für Lina. In **Befehl** polierte sie die Marke für die Ehrung und las vorher Denis' Namenliste, zweimal, damit der Glanz nicht lauter wurde als die Verwundeten. In **Namen** legte sie die Marke auf Linas Akte, nicht als Bezahlung, sondern als Zeugnis: *Ich bewache die Tür. Sie gehört nicht mir.* Dann steckte sie sie wieder an, weil Dienen eine Entscheidung war, keine Kette.
+Bei **Vorschrift** steckte sie die Marke an und unterschrieb die Aufsicht, weil ein Verfahren Menschen schützen kann.
 
-Tomas schrieb: *Komm zurück und erzähl mir, wer da war.* Selin schrieb: *Bring das Meer als Geräusch mit.* Mara antwortete beiden und sah dann zu June hinüber. „Was immer Lina entscheidet“, sagte sie, „ich stehe an der Tür.“ June nickte. „Dann steh richtig, Gardistin.“ Und Mara Voss, ex-ORC, Zivilistin, Lieutenantin der Schweizer Garde, stand richtig — schön war es, und es hatte seinen Preis, und kein Name war umsonst gewesen.
+Bei **Preis** wog sie die Marke lange. Eines Tages würde sie sie vielleicht ablegen.
+
+Bei **Befehl** putzte sie den Ruß ab und las dabei die Namen der Verletzten.
+
+Bei **Namen** hielt sie die Marke gegen das Abendlicht und sagte leise: Lina. June. Denis. Dann erst steckte sie sie an.
+
+Denis schlief auf der Bank unter der Treppe, das Buch auf der Brust. June setzte sich daneben und winkte ihr. Mara ging hinunter.
