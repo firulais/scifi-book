@@ -210,6 +210,7 @@ Freigabe zum Abarbeiten am 02.01.2027, Entscheidungen trifft Claude und hält si
 ### Entscheidungen bei der Umsetzung
 
 - **Kein Band und kein Bild verschoben,** solange das Bildprogramm läuft: Es liest die Bandordner und schreibt nach `bilder/`.
+- `konzept-karten/`, `layout-screenshots/` und `html/` liegen jetzt in `scifi-arbeit/archiv/`. `hoerbuch-build/` und `spielkarten-probe/` bleiben, bis die Programme angepasst sind.
 - **Ton nur kopiert:** Die Hörbücher auf der Webseite laufen unverändert weiter.
 - **Audio-Repos** haben denselben Aufbau wie `docs/assets/audio/`, Dateinamen bleiben.
 - `KONZEPT-REPO-STRUKTUR.md` bleibt bis zum Ende des Umbaus im Hauptordner.
