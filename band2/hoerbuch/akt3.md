@@ -839,11 +839,11 @@ Er nickte und winkte seinen Kindern zu. Mara dachte an Tomas, an Aisha, an June,
 
 ## 159
 
-Kenjiro ging schweigend voraus, wie ein Tee, der seinen Weg in die Schale kennt. Er führte Mara zu einem Versteck hinter der Relaisruine: Batterien, Wasserrechnungen, ein zweites Abzeichen. „Der Techniker heißt Haru Endo“, sagte er. „Er grüßte die Wache nie. Jetzt wissen wir, warum.“
+Kenjiro ging schweigend voraus, wie ein Tee, der seinen Weg in die Schale kennt. Er führte Mara zu einem Versteck hinter der Relaisruine: Batterien, Wasserrechnungen, ein zweites Abzeichen. „Der Techniker heißt Eiji Chiba“, sagte er. „Er grüßte die Wache nie. Jetzt wissen wir, warum.“
 
 „Sie wussten es die ganze Zeit?“
 
-„Ich wusste eine Beobachtung. Wissen ist, was man daraus macht, ohne einen Scherz als Verrat zu melden.“ Er sah sie an. „Schreiben Sie meinen Namen nicht in Ihren Bericht. Schreiben Sie Haru Endo. Das reicht.“
+„Ich wusste eine Beobachtung. Wissen ist, was man daraus macht, ohne einen Scherz als Verrat zu melden.“ Er sah sie an. „Schreiben Sie meinen Namen nicht in Ihren Bericht. Schreiben Sie Eiji Chiba. Das reicht.“
 
 Mara versprach es. Schweigen konnte auch Treue sein, wenn es den Richtigen schützte und den Falschen nicht.
 
@@ -863,7 +863,7 @@ Mara legte auf und wusste, dass der Bericht jetzt existierte und sie mit ihm. Pa
 
 ## 161
 
-Am Abend war Haru Endo, der Wartungstechniker, festgenommen, ohne Theater, mit Wasserrechnungen und einem Funkgerät, das tote Drohnen spielte. Er hatte an Siedler verkauft, was Shohei verschenkt hatte, und an Nomads, was er über Pumpzeiten wusste. Kein großer Spion. Nur ein Mann, der Knappheit in Geld verwandelt hatte, während andere sie in Buße, Triage oder Akten verwandelten.
+Am Abend war Eiji Chiba, der Wartungstechniker, festgenommen, ohne Theater, mit Wasserrechnungen und einem Funkgerät, das tote Drohnen spielte. Er hatte an Siedler verkauft, was Shohei verschenkt hatte, und an Nomads, was er über Pumpzeiten wusste. Kein großer Spion. Nur ein Mann, der Knappheit in Geld verwandelt hatte, während andere sie in Buße, Triage oder Akten verwandelten.
 
 Reiko stand vor Mara, Akte geschlossen. „Sie hatten recht. Teilweise.“
 
@@ -881,7 +881,7 @@ Mara musste jetzt wählen, wie sie selbst schrieb, denn ihr Bericht würde nach 
 
 ## 162
 
-Mara schrieb alles: Shoheis Wasser, Reikos Angst, Sotas Namen, Haru Endos Rechnungen, Hanas Triage ohne Silk, Yunas Stehenbleiben. Kein Satz klang sauber. Alle stimmten. Ibarra würde fluchen und es unterschreiben, wie er Dinge unterschrieb, die es offiziell nicht gab. Cross würde es lesen und Mara benutzen, weil sie mit schwierigen Leuten konnte. Reiko würde es als Verrat lesen und vielleicht, nachts bei Opernmusik, als Spiegel.
+Mara schrieb alles: Shoheis Wasser, Reikos Angst, Sotas Namen, Eiji Chibas Rechnungen, Hanas Triage ohne Silk, Yunas Stehenbleiben. Kein Satz klang sauber. Alle stimmten. Ibarra würde fluchen und es unterschreiben, wie er Dinge unterschrieb, die es offiziell nicht gab. Cross würde es lesen und Mara benutzen, weil sie mit schwierigen Leuten konnte. Reiko würde es als Verrat lesen und vielleicht, nachts bei Opernmusik, als Spiegel.
 
 Sie schickte den Bericht ab und fühlte keine Erleichterung, nur die ruhige Schwere einer Entscheidung, die nicht mehr ihr gehörte. Wahrheit war auch eine Flagge aus Papier. Man musste sie hissen und hoffen, dass der Wind sie nicht gegen die eigenen Leute drehte.
 
@@ -895,7 +895,7 @@ Mara schrieb Verfahren statt Fehler, Prüfung statt Erfindung, und schützte Rei
 
 „Dann haben Sie mehr gelernt, als mir lieb ist.“
 
-Shohei blieb frei, Haru Endo wurde verurteilt, Reikos Akte über Mara wurde dünner, vielleicht. Mara wusste nicht, ob sie richtig gehandelt hatte. Sie wusste nur, dass sie einen Preis gezahlt hatte, damit andere ihren nicht allein zahlen mussten. Schön war das nicht. Aber es hielt, wie ein Graben in trockener Erde.
+Shohei blieb frei, Eiji Chiba wurde verurteilt, Reikos Akte über Mara wurde dünner, vielleicht. Mara wusste nicht, ob sie richtig gehandelt hatte. Sie wusste nur, dass sie einen Preis gezahlt hatte, damit andere ihren nicht allein zahlen mussten. Schön war das nicht. Aber es hielt, wie ein Graben in trockener Erde.
 
 **[Weiter → 167]**
 

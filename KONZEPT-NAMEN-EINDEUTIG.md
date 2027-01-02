@@ -5,7 +5,7 @@ Stand 2027-01-02. **Umgesetzt am 2027-01-02 (Quellen, ungebaut).** Die offenen F
 Abweichungen von der Tabelle:
 - „Ana Beatriz“ und „Beatriz Lima“ sind eine Person: Filomena Lima.
 - Zusätzlich: Pavel Orlov heißt Fjodor Lenkov (Pavel Ostrov aus Band 2 war zuerst), Pater Anselm Riva heißt Pater Benedikt Riva (Anselm Vogt war zuerst), Dona Inês heißt Dona Filipa.
-- Noch offen: Nebenpersonen, die nur im Fließtext der Charakterbuch-Karten vorkommen (z. B. Ana Pinto, Bruno Leal, Aisha Rahman).
+- Auch 102 Nebenpersonen aus den Kartenbeschreibungen sind umbenannt (Liste am Ende).
 
 ## Regeln
 1. Kein Vorname kommt in allen Bänden zweimal vor. Auch Schreibvarianten zählen als gleich (Paulo/Paolo, Mateus/Mateo/Matteo, Ines/Inés).
@@ -120,9 +120,6 @@ Verwandt und deshalb unverändert: Mara und Tomas Voss; Denis und Aisha Adeyemi;
 5. **Tomás Ribeiro (Band 4):** dieselbe Person wie Tomas Ribeiro (Band 1)? Vorschlag: ja, beide „Vasco Ribeiro“.
 6. **Marta in Band 4:** Sind das Kind mit Bento und Dona Marta dieselbe? Vor dem Umbenennen im Text prüfen.
 
-## Noch nicht erfasst
-Im Fließtext der Charakterbuch-Karten kommen weitere Personen vor (zum Beispiel Sofia Almeida, Ana Pinto, Bruno Leal, Lukas Brunner, Nao Fujita, Yusuf Karim, Leonor). Sie werden vor dem Umbenennen gesammelt und nach denselben Regeln ergänzt.
-
 ## Betroffene Stellen
 Manuskripte aller Bände (Text, Auswahlzeilen, Würfelkästen, Zustandsmarken wie `[Beziehung: …]`), Charakterbuch (Karte, Rufnamen, Inhalt, Hierarchien), Missionsbücher, `*/LISTEN.json`, `charakter-sheets/slot-zuordnung.json`, `tools/hoerbuch/figuren.json`, `tools/baue_figuren.py` (Sperrliste), Bild-Dateinamen unter `bilder/` (aus dem Figurennamen gebildet), Spielkarten. Hörbuch-Aufnahmen bleiben vorerst alt.
 
@@ -131,3 +128,109 @@ Manuskripte aller Bände (Text, Auswahlzeilen, Würfelkästen, Zustandsmarken wi
 2. Mehrdeutige Einzelnamen (z. B. „Rui“ in Band 4) liest das Skript nicht automatisch um, sondern listet sie auf. Sie werden im Zusammenhang entschieden.
 3. Bild-Dateien mit umbenennen.
 4. Kontrolle: Auswahlen und Sprungziele unverändert, kein alter Name mehr vorhanden. Du baust lokal; die Prüfung „NAMENSVETTERN“ muss leer sein.
+
+## Umbenannte Nebenpersonen
+| Alt | Neu |
+|---|---|
+| Andre Lima | Abel Abreu |
+| Aiko Nara | Asami Nara |
+| Aisha Bello | Amina Bello |
+| Aisha Rahman | Farida Rahman |
+| Ana Pinto | Albertina Pinto |
+| Ana Pires | Benvinda Pires |
+| Ana Sousa | Cidália Barroso |
+| Aoi Takeda | Chiyo Takeda |
+| Aoi Taniguchi | Emiko Taniguchi |
+| Aya Fujimoto | Hisako Fujimoto |
+| Aya Noguchi | Izumi Noguchi |
+| Bruno Costa | Aurélio Costa |
+| Bruno Leal | Baltazar Leal |
+| Maria Clara Ferreira | Deolinda Cabral |
+| Daichi Kondo | Arashi Akimoto |
+| Daniel Nyberg | Arvid Aalberg |
+| Dario Quintela | Cristóvão Quintela |
+| Diogo Santos | Dinis Dantas |
+| Emil Rado | Bjarne Rado |
+| Emil Rantanen | Eero Rantanen |
+| Emil Ruud | Dag Ruud |
+| Emil Saarinen | Juhani Saarinen |
+| Emil Sarto | Evaristo Sarto |
+| Emil Strand | Eskil Brekke |
+| Erik Solberg | Gunnar Solberg |
+| Erik Sandberg | Halvard Sandberg |
+| Erik Holm | Ivar Dalgaard |
+| Freya Holm | Agnete Enger |
+| Freya Strandberg | Borghild Strandberg |
+| Hana Okada | Kaori Okada |
+| Hanna Weiss | Dagny Weiss |
+| Haru Nishimura | Benjiro Nishimura |
+| Haru Endo | Eiji Chiba |
+| Helena Brandt | Eira Grimstad |
+| Inês Guerra | Eduarda Guerra |
+| Marta Guerra | Fernanda Guerra |
+| Ivan Horvat | Bogdan Horvat |
+| Jiro Hanada | Fumio Hanada |
+| Joana Pires | Glória Esteves |
+| Jonas Aho | Lauri Aho |
+| Jonas Beck | Jorunn Beck |
+| Jonas Holm | Kjetil Hovland |
+| Jonas Lie | Leif Lie |
+| Jonas Lindqvist | Magnus Iversen |
+| Jonas Weber | Njål Weber |
+| Kaito Fujimori | Genta Fujimori |
+| Kaito Nishi | Isamu Nishi |
+| Kenji Fujita | Juro Fujita |
+| Leena Park | Aila Harju |
+| Lina Haugen | Frida Haugen |
+| Lúcia Ferreira | Hermínia Figueira |
+| Marco Silva | Fausto Silva |
+| Marta Kowal | Danuta Kowal |
+| Mei Kobayashi | Michiko Doi |
+| Mei Kurosawa | Natsuki Kurosawa |
+| Miguel Arantes | Germano Arantes |
+| Miguel Ferreira | Heitor Garrido |
+| Mikkel Brandt | Olav Jakobsen |
+| Mats Lindqvist | Ragnar Kvamme |
+| Omar Farouk | Anwar Farouk |
+| Paulo Sousa | Isidro Henriques |
+| Pedro Santos | Josué Igrejas |
+| Petra Lindqvist | Gunhild Lunde |
+| Petra Nilsen | Hilde Myhre |
+| Petra Vinter | Idunn Vinter |
+| Petra Vogel | Kari Vogel |
+| Priya Nair | Huda Haddar |
+| Rafael Pinto | Lauro Lacerda |
+| Ren Ishida | Katsu Enomoto |
+| Ren Ishikawa | Makoto Ishikawa |
+| Ren Kajiwara | Noboru Kajiwara |
+| Ren Kobayashi | Osamu Furuta |
+| Ren Saito | Ryuji Saito |
+| Rui Carvalho | Márcio Carvalho |
+| Ryo Hamada | Shinji Hamada |
+| Ryo Taniguchi | Tadashi Goto |
+| Sanna Berg | Marit Berg |
+| Sanna Vik | Ragnhild Vik |
+| Shohei Arata | Yasuo Arata |
+| Shohei Tanaka | Akio Imai |
+| Shohei Taniguchi | Daisuke Kurata |
+| Sofia Leal | Isaura Macedo |
+| Sofia Marchetti | Jacinta Marchetti |
+| Sora Ibuki | Rumi Ibuki |
+| Sota Hamada | Hideo Maeda |
+| Tiago Sousa | Norberto Nogueira |
+| Tiago Ferreira | Orlando Osório |
+| Tiago Nunes | Plínio Nunes |
+| Tomas Aas | Stellan Nesheim |
+| Tomas Berg | Trygve Opsahl |
+| Tomas Hale | Ulf Hale |
+| Tomas Lindqvist | Vidar Rustad |
+| Tomás Ferreira | Quirino Paiva |
+| Tomás Ibarra | Reinaldo Queirós |
+| Viktor Hale | Yngve Sletten |
+| Viktor Szabo | Dragan Szabo |
+| Yui Serizawa | Tomoko Nagai |
+| Yui Nakamura | Wakana Oda |
+| Yuki Hamada | Yoshiko Sakai |
+| Yuki Takahashi | Ayumi Takahashi |
+| Yusuf Karim | Bilal Karim |
+| Nao Fujita | Chihiro Tsuda |

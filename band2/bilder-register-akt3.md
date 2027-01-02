@@ -52,7 +52,7 @@ Stand: 2026-12-28. Stimmungsbilder `bilder/abschnitte-band2/abschnitt-<nr>.webp`
 | 158 | Daichi vor dem Zelt, Frau und Kinder mit Tomaten auf dem Bildschirm, Mara bleibt bis zur Entwarnung | Familie ist der Grund, warum Akten existieren sollten, nicht umgekehrt. | Daichi Mori, Mara Voss, Lina Park, Daichis Familie (Bildschirm) |
 | 159 | Kenjiro führt Mara schweigend zum Versteck hinter der Relaisruine: Batterien, Rechnungen, zweites Abzeichen | Schweigen konnte auch Treue sein. | Kenjiro Sato, Mara Voss |
 | 160 | Mara am Comlog, Vivian Cross und Claire Vasseur als Hologramme | „Ich mache aus einer Akte Menschen, Oberstin. Das Theater war schon da.“ | Mara Voss, Vivian Cross (Hologramm), Claire Vasseur (Hologramm) |
-| 161 | Festnahme Haru Endos am Abend ohne Theater, Reiko mit geschlossener Akte vor Mara | Kein großer Spion, nur ein Mann, der Knappheit in Geld verwandelt hatte. | Reiko Amamiya, Mara Voss, Haru Endo |
+| 161 | Festnahme Eiji Chibas am Abend ohne Theater, Reiko mit geschlossener Akte vor Mara | Kein großer Spion, nur ein Mann, der Knappheit in Geld verwandelt hatte. | Reiko Amamiya, Mara Voss, Eiji Chiba |
 | 162 | Mara schreibt nachts den ganzen wahren Bericht im Zelt, Papierflagge über dem Tisch | Wahrheit war auch eine Flagge aus Papier. | Mara Voss |
 | 163 | Tanabe liest Maras Bericht und nickt einmal, Mara lernt Politik | Ehre ist manchmal nur ein Name für Schulden, die man nicht einzeln ansehen will. | Akari Shimada, Mara Voss |
 | 164 | Akiko liest Maras knappen Bericht, Hand auf dem Namen ihres Mannes | „Namen sind hier alles. Sie haben seinen behalten.“ | Mara Voss, Akiko Iwata |

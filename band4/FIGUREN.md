@@ -231,7 +231,7 @@ ihr Baby ohne Geld oder Formular auf. Schlecht: unterschrieb einst eine
 Warteliste, die einen unversicherten Hafenarbeiter nach hinten schob,
 und schwieg. In Band 4 führt sie die Triage-Liste der Klinik (Mission
 2) und kennt Tomas' Behandlungsstand, bevor Mara ihn kennt. Sie wurde
-gewählt statt Dr. Bruno Leal, weil sie nachts kam, Fehler meldete und
+gewählt statt Dr. Baltazar Leal, weil sie nachts kam, Fehler meldete und
 Patienten nicht als Fälle behandelte.
 
 **Preis:** Alte Liebe oder neue Grenze.
