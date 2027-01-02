@@ -715,7 +715,13 @@ Hedda ließ die Übung nicht enden. „Zweite Runde“, sagte sie, und das Train
 
 ## 106
 
-Mara trat in den Korridor, Mantel offen genug für Bewegung, Rüstung darunter ehrlich, und tat, was Hedda gelehrt hatte: stehen, Namen nennen, Raum halten, ohne zu besitzen. Techniker in Deckung, Pilger an die Wand, Benedikt zu den Verwundeten, Denis zählte Türen, Junes Stimme sagte: „Lina Park.“ Der fingierte Angreifer kam schnell, mit Markierungswaffe und Maklergesicht, und Mara war die Wand, an der er scheiterte.
+Der Transport kam durch. Erst als das Licht wieder anging, merkte Mara, dass sie Linas Namen dreimal laut gesagt hatte, ohne dass der Übungsplan das verlangte.
+
+Hedda öffnete das leere Fach und legte einen Zettel hinein. *Nächstes Mal ist es voll.* Dann schloss sie es wieder.
+
+Auf der Bank daneben saß Denis mit seinem Buch. „Du hast beim dritten Mal gezittert“, sagte er leise.
+
+„Streich das.“
 
 ```wurf
 Frage: Kommt der Transport durch?
@@ -729,9 +735,7 @@ Eintrag geschafft: Ruf:Kirche+1
 Eintrag nicht geschafft: Verl:Mara,Arm
 ```
 
-Hedda stoppte die Übung. „Genug. Sie sind keine ORC mehr, Frau Voss. Sie sind Garde. Das ist schwerer und besser.“
-
-Mara sah auf das versiegelte Fach, leer und doch voller Bedeutung. Linas Name war angekommen. Morgen musste er es wirklich.
+„Nein“, sagte Denis und unterstrich es.
 
 **[Weiter → 111]**
 

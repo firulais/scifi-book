@@ -515,9 +515,11 @@ Mara sah auf Linas Cube, achtundneunzig Komma vier Prozent, ein Name mit Preissc
 
 ## 144
 
-Denis und Noemi arbeiteten wie zwei Priester verschiedener Religionen am selben Altar: Papierbuch, Akte, Stempel, Spiegelung, Zeitstempel. Lizenznummer, Träger, Summe, Datum, Konto einer Stiftung, hinter der Ibarra und Seixas standen wie Druck von hinten und Lächeln von vorne.
+Noemi Sartor vertraute keinem Papierbuch, Denis keinem Stempel. Also prüften sie einander. Sie suchte die Lizenznummer im Archiv, er verglich Ziffer für Ziffer mit seiner Abschrift.
 
-**Stiftung** klang nach Wohltat und war oft ein Beichtstuhl für Geld: Man hörte die Stimme, aber man sah das Gesicht nicht. Genau darum brauchte es Papier, Zeugen und Namen, die laut ausgesprochen wurden, bis das Gesicht erscheinen musste.
+Bei der siebten Ziffer stockte sie. „Hier steht eine Vier.“
+
+„Auf dem Tablet stand eine Neun.“
 
 ```wurf
 Frage: Wird die Abschrift vollständig?
@@ -530,9 +532,7 @@ Nicht geschafft: Eine Zeile fehlt, und jemand sieht euch zu.
 Eintrag geschafft: Info+1
 ```
 
-„San Pietro“, murmelte Denis. „Da oben wird verladen, was unten nicht verkauft werden darf.“
-
-Mara nickte. Der Befehl würde kommen. Die Beweise standen schon.
+Noemi öffnete den alten Scan. Es war eine Neun. Jemand hatte den Eintrag nachträglich geändert, und zwar heute Morgen. „Damit“, sagte sie langsam, „ist es nicht mehr nur ein Verkauf. Es ist eine Fälschung im laufenden Verfahren.“
 
 **[Weiter → 149]**
 
@@ -616,19 +616,15 @@ Mara sah auf den Cube. Adresse, nicht Nummer. Sie dachte an Sela Armitage, die P
 
 „Was macht die Garde mit Verweigerern?“, fragte Mara.
 
-Hedda antwortete ohne Zögern, wie man eine Dienstvorschrift aufsagt, die man auswendig kennt, weil man sie einmal selbst gebraucht hat. „Verfahren. Degradierung. Ausschluss. In schweren Fällen Haft. Die Garde vergisst langsam und verzeiht schriftlich.“
+Hedda zählte es auf, ohne nachzudenken. „Verfahren. Degradierung. Ausschluss. In schweren Fällen Haft.“
 
-„Und in nicht schweren Fällen?“
+„Und in leichten?“
 
-„Dann war der Befehl falsch, und alle tun so, als hätten sie es immer gewusst.“ Hedda trat näher, senkte die Stimme. „Hören Sie mir zu, Mara. Ich habe in meinem Leben zwei Befehle verweigert. Einen bereue ich. Einen nicht. Der Unterschied war nicht der Mut. Der Unterschied war, ob ein Name auf dem Spiel stand oder nur mein Stolz.“
+„Dann war der Befehl falsch, und alle tun so, als hätten sie es immer gewusst.“
 
-„Hier steht ein Name.“
+„Mit welchem Fall rechnen Sie?“
 
-„Ja.“ Hedda nickte zum Cube hinüber. „Darum stehe ich noch hier und nicht an der Tür. Was Sie auch tun: Tun Sie es als Leutnantin, nicht als Flüchtige. Sprechen Sie es aus. Lassen Sie es aufschreiben. Die Garde respektiert Haltung, selbst wenn sie sie bestraft.“
-
-Mara atmete aus. Ihre Hände zitterten nicht. Das überraschte sie mehr als alles andere an diesem Tag. Vielleicht war Zorn, richtig dosiert, eine Form von Ruhe.
-
-„Dann spreche ich es aus“, sagte sie.
+Hedda zog ihren linken Handschuh aus. Dort, wo ein Dienstring gesessen hatte, war nur ein heller Streifen. „So ging es bei mir aus“, sagte sie und zog ihn wieder an. „Ich bin trotzdem noch hier.“
 
 **[Weiter → 155]**
 

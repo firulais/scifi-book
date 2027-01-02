@@ -146,31 +146,25 @@ Hedda schoss, Mara ging vor, Schritt für Schritt. Aus dem Archiv kam Denis' Sti
 
 ## 177
 
-Mara brachte Denis ans Hauptterminal, halb rückwärts laufend, Gewehr im Anschlag, Papierbuch unter seinem Arm wie ein Schild aus Tinte. „Erklär es kurz“, sagte sie, während Einschläge das Licht flackern ließen.
+Denis ließ sich vor dem Hauptterminal auf die Knie fallen, ohne einen Stuhl zu suchen. „Neunzig Sekunden“, sagte er. „Zähl laut. Dann denke ich nicht an die Schüsse.“
 
-„Linas Lizenz hat drei Siegel. Kirche, Staat, Familie. June hat das dritte. Löschen sie die Serverkopie, bleibt das Original, aber ein korrupter Beamter kann es für ungültig erklären. Ibarra und Seixas müssen nicht gewinnen, Mara. Sie müssen nur Zweifel säen.“
+Mara stellte sich mit dem Rücken zu ihm und zählte. Bei zwanzig schlug etwas gegen die Tür. Bei dreißig sah sie, dass Denis nicht tippte. Er hatte den Namen des Toten von vorhin ins Buch geschrieben, Marlon Pires, und starrte ihn an.
 
-Ein Schuss schlug Funken neben seinem Kopf. Mara warf ihn hinter eine Säule, feuerte, bis der Korridor leer war, und sah einen Toten, Marlon Pires, Funkgerät noch knisternd: „Serverzelle. Jetzt.“
+„Später“, sagte sie.
 
-Denis sah den Toten an und schluckte. „Er hatte bestimmt auch jemanden, der wartet.“
-
-„Ja. Und June wartet auf Lina. Lauf.“
-
-Sie erreichten die Serverzelle, als von innen bereits ein Schloss aufbrach und das Löschprogramm Siegel für Siegel zu fressen begann.
+„Wenn es ein Später gibt“, sagte er und begann zu tippen.
 
 **[Weiter → 181]**
 
 ## 178
 
-Benedikt und Priya Sen brachten die Archivangestellten in die Kapellenzelle, Notare, Technikerinnen, den alten Sakristan mit Registerbuch, eine junge Frau, die Linas Eintrag geprüft hatte und ihn nicht loslassen wollte. Mara deckte den Eingang, Rüstung breit, Stimme ruhig: „Namen, bitte. Zählt Kinder, zählt Familien, niemand bleibt als Zahl zurück.“
+In der Kapellenzelle zählte Benedikt durch. Siebzehn Menschen, ein Registerbuch, eine Flasche Wasser. Der Sakristan begann zu zittern und konnte nicht mehr aufhören.
 
-„Gott ist kein Feigling“, sagte Benedikt, während draußen Schüsse fielen, „aber er hat auch nie behauptet, Deckung sei Sünde.“ Er trug das Registerbuch mit dem Sakristan, als wäre es ein Kind.
+„Lesen Sie mir die letzte Seite vor“, bat Benedikt. Der alte Mann schlug das Buch auf und las Namen, erst stockend, dann ruhiger. Die anderen hörten zu, während draußen Putz von der Decke fiel.
 
-Priya blieb stehen und starrte auf die Lizenzschränke. „Lina Park. Drei Siegel. Alles gültig.“
+Mara stand in der Tür. Priya drängte sich an ihr vorbei. „Wo willst du hin?“
 
-„Dann leben Sie, um das zu bezeugen, Priya Sen.“ Mara schob sie weiter und schoss einem Angreifer in die Schulter, der sich durch die gebrochene Kuppel abseilte. Benedikt war schon bei ihm, Kompresse auf der Wunde, Name gefragt, Nico Fenzi, kein Fremder mehr.
-
-Hinter ihnen brach das Archivschloss, und das Löschprogramm begann.
+„Zurück. Die Prüfprotokolle liegen nur bei mir.“
 
 **[Weiter → 181]**
 
@@ -276,15 +270,11 @@ Dann hörte Mara Denis nicht mehr tippen. Sie drehte sich um. Er lag neben dem T
 
 ## 185
 
-Priya Sen arbeitete an einem Nebenterminal, Hände zitternd, Stimme fest, und rief Siegel für Siegel auf, während Mara den Raum hielt wie eine Tür, die nicht nachgab. „Kirche intakt. Familie intakt, June Park. Staat — beschädigt, aber lesbar. Ich spiegle auf Noemi Sartors Kanal und auf Denis' Buch, Lieutenant. Drei Zeugen, drei Kopien, kein anonymes Löschen.“
+Priya Sen setzte sich an ein Nebenterminal. Ihre Finger zitterten so sehr, dass sie sich zweimal vertippte. „Ich habe noch nie gearbeitet, während jemand auf mich schießt.“
 
-Ein Angreifer kam über einen Schrank, Messer in der Hand, weil Schießen die Server beschädigt hätte. Mara fing seinen Arm, brach ihn am Gelenk und warf ihn gegen die Wand, atmend, fluchend, lebend. Der zweite schoss trotzdem, Splitter trafen Denis' Seite, und er schrie auf, hielt sich am Terminal fest und tippte weiter.
+„Niemand schießt auf Sie“, sagte Mara und stellte sich genau dazwischen. „Auf mich.“
 
-„Nicht aufhören“, presste Denis hervor. „Sag June nicht, dass ich aufgehört habe.“
-
-Priya rief: „Kopie halb gelöscht, Original hält, Lina Park bleibt bestreitbar, aber nicht fort.“
-
-Mara sah Rot, nicht als Farbe, als Entscheidung. Sie musste wählen, wo sie stand: bei Denis, bei den Servern oder bei der Tür.
+Priya rief die Siegel einzeln auf. „Kirche intakt. Familie intakt, June Park. Staat beschädigt, aber lesbar.“ Sie schickte eine Kopie an Noemi Sartor. Die Bestätigung kam nach drei Sekunden, mit einem Rechtschreibfehler. Priya lachte kurz und schrill. Dann krachte es beim Hauptterminal, und Denis schrie auf.
 
 **[Weiter → 187]**
 
@@ -394,25 +384,15 @@ Dann öffnete sich ein fremder Funkkanal. Sela Armitage, Posthumane, SSS, faires
 
 ## 193
 
-Denis lebte, aber die Station starb um sie herum in kleinen Systemen: Luftdruck in Sektor vier, Licht in der Kapelle, Vertrauen überall. Benedikt stabilisierte Denis mit Feldverband und ruhigen Händen, während Hedda die Gefangenen entwaffnete und Priya Sen, die Archivarin, mit zitternden Fingern Linas Eintrag aufrief.
+Denis lebte, aber die Station war angeschlagen: Der Luftdruck in Sektor vier sank, und in der Kapelle gab es nur noch Notlicht.
 
-**Drei Siegel** trugen Linas Lizenz: Kirche, Staat und Familie. June hielt das dritte, weil Lina sie als Angehörige benannt hatte, nicht weil ein Amt es erlaubte. Fiel ein Siegel, war die Lizenz nicht tot, aber bestreitbar — und Bestreitbarkeit war die Ware, mit der Händler wie Seixas verdienten, während Wartende älter wurden.
+Hedda fasste die Lage in drei Sätzen zusammen. „Die Lizenz ist nicht verloren, aber bestreitbar. Ein Gericht kann sie für Monate aussetzen. Wendt ist unterwegs und will vorher unterschriebene Berichte.“
 
-„Drei Siegel“, sagte Priya. „Kirche intakt. Familie intakt. Staat … beschädigt. Die Kopie ist halb gelöscht. Ein Gericht könnte die Lizenz aussetzen, bis die Originalprüfung abgeschlossen ist.“
+Da öffnete sich ein fremder Funkkanal. „Mara Voss“, sagte eine klare Stimme. Es war Sela Armitage von ALEPH, der Mara einmal ihr Leben verdankt hatte. „Wir haben die Angreifer kommen sehen. Ich habe Aufnahmen und ein faires Angebot.“
 
-„Wie lange?“ fragte Mara.
+Hedda sah Mara an. „Wenn du zuhörst, nennt man das Verrat.“
 
-„Monate. Vielleicht Jahre.“
-
-June würde warten. Lina würde gespeichert bleiben, ein Name in einem Schrank, während Bürokraten über ihre Zukunft stritten. Mara spürte den alten Zorn, den sie als ORC gekannt hatte: den Wunsch, eine Tür einzutreten, bis die Welt wieder einfach wurde.
-
-Da öffnete sich ein fremder Funkkanal. Kein Rauschen, keine Drohung. Eine klare Frauenstimme, die Mara aus Band vier kannte und der sie einmal ihr Leben verdankt hatte.
-
-„Mara Voss“, sagte Sela Armitage von der ALEPH Special Situations Section. „Wir haben die Angreifer auf dem Weg hierher gesehen. Wir haben Zeugen, Aufnahmen und ein Angebot. Ein faires. Hör es dir an, bevor die Kirche oder Seixas für dich entscheidet.“
-
-Hedda sah Mara an. „Das ist Verrat, wenn du zuhörst.“
-
-„Nein“, sagte Mara. „Verrat wäre, nicht zu wissen, was es kostet.“
+„Verrat wäre, nicht zu wissen, was es kostet.“
 
 **[1]** Selas Angebot allein anhören, ohne Hedda und Benedikt. [Information; Schuld: Garde] → 194
 **[2]** Sela vor Hedda und Benedikt sprechen lassen, alles offen. [Ruf; Beziehung: Hedda] → 195
@@ -466,21 +446,15 @@ Hedda trat einen Schritt zurück, als hätte Mara sie geschlagen. „Dann entsch
 
 ## 196
 
-„Warten Sie“, sagte Mara in den fremden Kanal, und es war ihr gleich, ob Sela es als Beleidigung nahm. Denis lag auf einer Trage, bleich, die Augen halb geschlossen, und Benedikt hielt den Verband, während zwei Gardisten ihn durch den rauchenden Korridor trugen.
+„Warten Sie“, sagte Mara in den Kanal. Ihr war gleich, ob Sela das beleidigte. Dann kehrte sie zur Trage zurück und half, Denis zur Operation zu schieben.
 
-„June“, murmelte Denis. „Sag ihr … das Buch. Seite vierzig. Ich habe alles aufgeschrieben. Falls ich …“
+An der Tür der Krankenstation wollte er ihr sein Buch geben. Sie nahm die Hände nicht auf. „Behalt es.“
 
-„Du stirbst nicht für eine Fußnote“, sagte Mara und nahm seine Hand. Sie war kalt. „Hörst du? Du hast ein Papierbuch, eine Frau, die dich erwartet, und eine Freundin, die dich notfalls aus dem Cube zurückprügelt.“
+„Die nehmen es mir beim Aufschneiden weg.“
 
-Er lächelte schwach. „Aisha sagt, du drohst wie eine Schwester.“
+Also steckte sie es unter ihren Brustpanzer. Erst als die Tür zu war, öffnete sie den Kanal wieder. „Wenn Ihr Angebot ihn als Druckmittel benutzt, lege ich auf.“
 
-„Aisha hat recht.“
-
-In der Krankenstation übernahm eine Ärztin, Dr. Solveig Halvorsen, mit kurzen Befehlen und ohne Mitleid in der Stimme, was Mara dankbar machte. „Milz gerissen, Blutverlust, aber er ist jung und stur. Wir operieren jetzt.“
-
-Erst als die Tür sich schloss, öffnete Mara Selas Kanal wieder. „Jetzt“, sagte sie. „Aber wenn Ihr Angebot Denis als Druckmittel benutzt, lege ich auf und schieße auf alles, was ALEPH heißt.“
-
-„Verstanden“, sagte Sela ruhig. „Dann hör zu, Mara. Es ist fair, und du wirst es hassen.“
+„Verstanden“, sagte Sela. „Dann hör zu. Es ist fair, und du wirst es hassen.“
 
 **[Weiter → 199]**
 
@@ -840,19 +814,13 @@ Dann bereitete Mara den Abflug nach Porto Azul vor.
 
 ## 219
 
-Mara ging zuerst zu Denis, bevor Anwälte weiter sprechen konnten. Er lag blass im Bett, Schläuche an den Armen, Papierbuch auf dem Nachttisch, June auf dem Bildschirm, Gesicht nah an der Kamera, als könne Nähe durch Glas helfen.
+Bevor die Anwälte weitersprachen, ging Mara noch einmal zu Denis. Er war kaum wach. „Seite vierzig“, murmelte er.
 
-„Er hat gefragt, ob Lina noch da ist“, sagte June. „Als er aufgewacht ist. Nicht nach sich. Nach ihr.“
+Sie schlug das Buch auf. Auf Seite vierzig stand keine Lizenznummer. Dort stand, was sie seinen Kindern sagen sollte, falls er nicht zurückkam. Sie las nur die erste Zeile und klappte es zu.
 
-„Sie ist da“, sagte Mara. „Ausgesetzt, beschädigt, umkämpft. Aber da. Und Denis lebt, June. Er lebt, weil er stur ist, Benedikt betet und Dr. Halvorsen keine Geduld mit dem Tod hatte.“
+„Das liest du ihnen selbst vor“, sagte sie. Denis schlief schon wieder.
 
-Denis murmelte: „Seite vierzig. Aisha. Kinder. Drachen.“
-
-Mara lachte und weinte zugleich, kurz, ehrlich. „Wir bringen dich nach Porto Azul, Denis. Und Lina nach Hause, so oder so. Sie entscheidet mit, sobald sie kann. Niemand besitzt sie.“
-
-June nickte. „Dann sag Sela, ich höre ihr Angebot. Sag der Kirche, ich höre auch. Aber Lina entscheidet.“
-
-Als Mara in den Korridor trat, warteten Wendt, Hedda und Kameras. Sie gab ihren Bericht ab, mit Namen, ohne Unterbrechung.
+Draußen warteten Wendt, Hedda und die Kameras. Mara strich ihren Verband glatt und ging hinaus.
 
 **[Weiter → 223]**
 
