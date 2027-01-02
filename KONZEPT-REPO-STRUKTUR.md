@@ -1,6 +1,6 @@
 # Konzept: Repository-Struktur
 
-Stand 02.01.2027. **Nur Vorschlag. Nichts verschoben, umbenannt oder gelöscht.**
+Stand 02.01.2027. Entscheidungen in Abschnitt 10. **Noch nichts verschoben oder gelöscht, noch nichts gepusht.**
 
 ## 1. Befund
 
@@ -15,7 +15,7 @@ Das ist keine Rechtsberatung. Eine Struktur schützt nicht vor Klagen, diese Pun
 
 | Punkt | Befund | Vorschlag |
 |---|---|---|
-| Echter Name | Nachname und Gmail-Adresse stehen in 12 Commits (nicht in den Dateien). Der Vorname stand in 86 Dateien, ist ersetzt. | History neu (Abschnitt 8), Vorname ist entfernt (A5). Auf dem PC `git config user.name/user.email` auf unclesrouge umstellen. |
+| Echter Name | Nachname und Gmail-Adresse stehen in 12 Commits (nicht in den Dateien). Der Vorname stand in 86 Dateien, ist lokal ersetzt, noch nicht gepusht. | History neu (Abschnitt 8). Auf dem PC `git config user.name/user.email` auf unclesrouge umstellen. |
 | Lizenz | fehlt | `LICENSE` (Code: MIT), `LICENSE-TEXTE` (Texte, Bilder, Ton: CC BY-NC-SA 4.0), `NOTICE` |
 | Corvus Belli | Hinweis „inoffiziell“ steht im README. Spielkarten enthalten Werte aus der Army-API und Regelangaben. | README-Aussage „keine Regeltexte“ prüfen. Die eigene Lizenz gilt ausdrücklich nicht für Namen, Werte und Regeln von Corvus Belli. Fanregeln von Corvus Belli suchen oder dort anfragen (noch nicht gefunden). |
 | Referenzbilder | Bildaufträge nutzen Vorlagen aus Infinity-Büchern. | Prüfen, dass keine Buchseiten oder Scans im Repo liegen (`bilder/referenz/`, `konzept-karten/`). Noch nicht angesehen. |
@@ -30,29 +30,53 @@ Das ist keine Rechtsberatung. Eine Struktur schützt nicht vor Klagen, diese Pun
 |---|---|---|
 | `band1/`, `band1-shasvastii/` bis `band5/` | verschieben | `baende/bandNN/`, beide Sichtweisen zusammen |
 | `missionsbuch*/` | verschieben | `baende/bandNN/missionen/` |
-| `bilder/` | verschieben | `medien/bilder/`, Methoden-`.md` nach `wissen/` |
+| `bilder/` | auslagern | privates Repo `scifi-bilder`; Anleitungen (`METHODE-BILDER.md`, Register) bleiben dort beisammen |
 | `charakterbuch/`, `charakter-sheets/` | zusammenlegen | `figuren/` |
 | `tools/` | behalten, ordnen | `bauen/`, `pruefen/`, `bilder/`, `hoerbuch/`, `army/`, `karten/`, `web/` |
 | `docs/` | behalten | muss so heißen (GitHub Pages), URLs bleiben |
-| `konzept-karten/` | archivieren | Entwürfe, von keinem Programm genannt |
+| `konzept-karten/` | archivieren | nach `scifi-arbeit`; Entwürfe, von keinem Programm genannt |
 | `layout-screenshots/` | löschen | alte Ansichten, von keinem Programm genannt |
-| `hoerbuch-build/` | erst Programme anpassen, dann löschen | 3 Programme nennen den Pfad |
-| `html/` | erst Programme anpassen | viele Programme nennen den Namen, Zweck je Stelle prüfen |
+| `hoerbuch-build/` | Pfade berichtigen, dann löschen | 3 Programme nennen den Ordner, die gesuchten Dateien liegen dort nicht im Git |
+| `html/` | prüfen, dann löschen | enthält nur eine SVG, kein Programm nennt den Pfad |
 | `spielkarten-probe/` | umbenennen | `figuren/spielkarten/`; Programme schreiben dorthin |
 
-## 4. Dateien im Hauptordner
+## 4. Dateien im Hauptordner (95 `.md`, ohne dieses Konzept)
 
-| Gruppe | Anzahl ca. | Wohin |
-|---|---|---|
-| `README.md`, neu `LICENSE`, `LICENSE-TEXTE`, `NOTICE`, `CONTRIBUTING.md` | 5 | bleiben |
-| Gültige Regeln (Lesbarkeit, Namen, Roman-Workflow, Bat, Publish, Produktionswissen) | 8 | `wissen/` |
-| Gültige Konzepte je Band (`KONZEPT-BANDn`, Statisten) | 10 | `baende/bandNN/` |
-| Erledigte oder überholte Konzepte | 40 | `archiv/konzepte/` |
-| `ANWEISUNG-MUSE-*`, `UEBERGABE`, `PROTOKOLL`, `RUECKMELDUNG*`, `UPLOAD-*`, Prüflisten | 20 | `arbeit/` (offen) oder `archiv/` |
-| Von Programmen gelesen (`STARTSEITE`, `ZEITLINIE*`, `BILDUNTERSCHRIFTEN`, Listen) | 8 | `inhalt/`, Pfade anpassen |
-| `.bat` | 18 | `build_web`, `publish_all`, `publish_web`, `start_player` bleiben, Rest nach `windows/` |
+Zuordnung nach Titel, Stand-Zeile und Verweisen aus Programmen. Nicht jede Datei ganz gelesen: vor dem Archivieren prüft A1 jede auf offene Punkte.
 
-Die genaue Zuordnung Datei für Datei ist Schritt A1. „erledigt/überholt“ ist noch nicht je Datei geprüft.
+### bleibt im Hauptordner: 1
+Einstieg für Leser und Helfer.
+
+`README`
+
+### `inhalt/` (öffentlich): 8
+Programme lesen oder schreiben sie.
+
+`STARTSEITE`, `ZEITLINIE`, `ZEITLINIE-STIMMEN`, `ZEITLINIE-EINFUEGUNGEN`, `BILDUNTERSCHRIFTEN`, `LISTEN-BESETZUNG`, `LISTEN-PRUEFUNG`, `LISTEN-PRUEFUNG-BAND45`
+
+### `wissen/` (öffentlich): 9
+Gültige Regeln und Anleitungen.
+
+`KONZEPT-LESBARKEIT`, `KONZEPT-NAMEN-EINDEUTIG`, `KONZEPT-ROMAN-WORKFLOW`, `KONZEPT-FOLGEBAENDE`, `KONZEPT-BAT`, `KONZEPT-PUBLISH`, `KONZEPT-BILDER-UPLOAD`, `PRODUKTIONSWISSEN`, `README-HOERBUCH`
+
+### `baende/bandNN/konzept/` (öffentlich): 13
+Gehören zu einem Band.
+
+`KONZEPT-BAND1`, `KONZEPT-BAND1-ZWEI-TRACKS`, `KONZEPT-BAND2`, `KONZEPT-BAND3`, `KONZEPT-BAND4`, `KONZEPT-BAND5`, `KONZEPT-GEGENSEITE-BAND23`, `KONZEPT-REVISION-BAND1`, `STATISTEN-BAND1`, `STATISTEN-BAND2`, `STATISTEN-BAND3`, `STATISTEN-EINFUEGUNGEN`, `REVISION-BAND1-GEAENDERT`
+
+### `scifi-arbeit`, Ordner `arbeit/`: 12
+Laufende oder offene Arbeit, Pläne für neue Bände.
+
+`AUFGABEN`, `AUFGABEN-LESBARKEIT`, `PROTOKOLL`, `UEBERGABE`, `MARKETING`, `ARBEITSLISTE-WIEDERHOLUNGEN`, `GESAMT-INDEX`, `AUFTRAG-REPO-NEUORGANISATION`, `KONZEPT-REPO-PAGES-GROESSE`, `KONZEPT-BAND6-11-ABRISS`, `KONZEPT-CHARAKTERKARTEN-UMFELD`, `KONZEPT-NAMEN-OVERLAY`
+
+### `scifi-arbeit`, Ordner `archiv/`: 52
+Umgesetzt, überholt oder einmalig.
+
+`ANWEISUNG-MUSE-AUFGABEN`, `ANWEISUNG-MUSE-BILDER-BAND45`, `ANWEISUNG-MUSE-GEGENSEITE-BILDER`, `KONZEPT-A5-CHARAKTERKARTEN`, `KONZEPT-ARMY-LISTEN`, `KONZEPT-BAND4-5-AUFGABENKATALOG`, `KONZEPT-BEFEHLSKETTE`, `KONZEPT-BENACHRICHTIGUNG`, `KONZEPT-BILDER-BAND45-ANALYSE`, `KONZEPT-BILDER-CIVITAI`, `KONZEPT-BILDER-LOKAL-DEEPSEEK-SD`, `KONZEPT-CHARAKTERBILDER`, `KONZEPT-ERWEITERUNG`, `KONZEPT-FIGUREN-TEAMS`, `KONZEPT-FIGUREN`, `KONZEPT-FORM-TON`, `KONZEPT-GELESEN-MARKER`, `KONZEPT-HAUPT`, `KONZEPT-HOERBUCH-BAND4-5`, `KONZEPT-HOERBUCH`, `KONZEPT-HTML`, `KONZEPT-INTRIGEN`, `KONZEPT-KLEINE-AENDERUNGEN`, `KONZEPT-LAYOUT`, `KONZEPT-MECHANIKEN`, `KONZEPT-MENUE-DESKTOP`, `KONZEPT-MISSION-FIGURENKARTEN`, `KONZEPT-MISSION-NACH-ROMAN`, `KONZEPT-MISSIONSZIELE-ABHAKEN`, `KONZEPT-MOBILE-NAVIGATION`, `KONZEPT-NEUVERTOUNG-GEAENDERTE`, `KONZEPT-POLITIK`, `KONZEPT-SAMMLUNG-ARBEITSLISTE`, `KONZEPT-SPIELANLEITUNG`, `KONZEPT-SPRACHE-AUTOR-SCHUTZ`, `KONZEPT-STARTSEITE`, `KONZEPT-STIMMUNGSBILDER`, `KONZEPT-ZEITLINIE`, `KONZEPT-ZUSTANDSBLATT-AUTO`, `KONZEPT-ZUSTANDSBLATT-VERBESSERUNG`, `MUSE-GALERIE`, `MUSIK-KONZEPT`, `MUSTER-UMFELD`, `PROBEKAPITEL-MINI`, `RUECKMELDUNG-MUSE-GEGENSEITE`, `STIMMUNGSBILDER-BAND45-UPLOAD-LISTE`, `UPLOAD-AUSSTEHEND-BAND2-4`, `UPLOAD-BUENDEL`, `UPLOAD-QUELLBILDER-534`, `VERZWEIGUNGEN-INDEX`, `WUERFEL-INDEX`, `ZUSTANDSBLATT-VERBESSERUNG-UPLOAD-LISTE`
+
+Neu im Hauptordner: `LICENSE`, `LICENSE-TEXTE`, `NOTICE`, `CONTRIBUTING.md`. Dieses Konzept geht nach dem Umbau nach `scifi-arbeit`.
+
+`.bat` (18): `build_web`, `publish_web`, `publish_all`, `start_player` bleiben. Die anderen 14 kommen nach `windows/`, Namen unverändert.
 
 ## 5. Zielstruktur
 
@@ -70,8 +94,7 @@ baende/
   band06/ ... band11/         gleicher Aufbau
   _vorlage/                   kopieren für neuen Band
 figuren/                      Charakterbuch, Daten, Spielkarten
-inhalt/                       Startseite, Zeitlinie
-medien/bilder/
+inhalt/                       Startseite, Zeitlinie, Listen
 tools/
 windows/
 wissen/                       gültige Regeln und Abläufe
@@ -81,11 +104,29 @@ docs/                         fertige Webseite
 
 Namen: Ordner klein mit Bindestrich, Band immer zweistellig.
 
-`arbeit/` und `archiv/` liegen in einem privaten Repo, nicht hier. Die Zuordnung in Abschnitt 4 gilt dafür.
+Auf GitHub und auf dem PC:
+
+| Repo | Inhalt |
+|---|---|
+| `scifi-book` (öffentlich) | Quellen, Programme, Webseite ohne Ton |
+| `scifi-audio-1` bis `-5` (öffentlich) | Ton je Band |
+| `scifi-bilder` (privat) | Originalbilder |
+| `scifi-arbeit` (privat) | `arbeit/`, `archiv/` |
+
+Auf dem PC liegen die Repos nebeneinander im selben Ordner. So finden die Programme sie ohne feste Laufwerksbuchstaben.
+
+### Neuer Band
+
+1. `baende/_vorlage/` nach `baende/bandNN/` kopieren und `band.json` ausfüllen.
+2. Öffentliches Repo `scifi-audio-N` anlegen, Pages einschalten.
+3. Nichts weiter eintragen: Die Programme finden Bände über `band.json`.
 
 ## 6. Programme, die angepasst werden müssen
 
-- Wichtigster Schritt: eine Datei `tools/pfade.py`, die `band.json` liest. Dann steht kein Bandpfad mehr fest im Code.
+- Wichtigster Schritt: eine Datei `tools/pfade.py`. Sie liest alle `band.json` und kennt die Orte von `scifi-bilder`, `scifi-arbeit` und den Audio-Repos. Dann steht kein Pfad mehr fest im Code.
+- Fast 30 Programme und `.bat`-Dateien lesen `bilder/`. Das ist der größte Posten.
+- Ton: `tools/hoerbuch/baue_hoerbuch.py` (Ausgabe und Adresse `audio_basis`), `erzeuge_ambient*.py`, `tools/opus.py`, `build_hoerbuch_alle.bat` und `publish_hoerbuch.bat` (committen ins Audio-Repo).
+- `tools/pruefe_wiederholung.py` schreibt seine Liste künftig nach `scifi-arbeit`.
 - `tools/baue*.py`, `band*/baue_*.py` (nach `tools/`), `lesezeit.py`, `bildquelle.py`, `bilder_web.py`, `zeitlinie_*.py`, `stimmungsbilder_band45.py`
 - `tools/army/`, `tools/karten/`, `tools/bildprogramm/config.json`, `tools/hoerbuch/`, `tools/publish.py`
 - `tools/bat/`, alle `.bat`, `.gitignore`, `README.md`
@@ -93,35 +134,48 @@ Namen: Ordner klein mit Bindestrich, Band immer zweistellig.
 
 ## 7. Ton und große Bilder
 
-- Ton kommt in eigene Pages-Repos, eines je Band: `scifi-audio-1` bis `scifi-audio-5` (Nummer = Band, beide Sichtweisen). Band 6 bekommt `scifi-audio-6`. GitHub Pages erlaubt je Seite 1 GB, `docs/` hat 2,3 GB.
-- Originalbilder (`bilder/`) in ein eigenes Repo oder lokal mit Sicherung. Im Hauptrepo nur Webfassungen.
-- Damit sinkt das Hauptrepo auf grob 0,6 GB.
+| Repo | Ton aus `docs/assets/audio/` | Größe etwa |
+|---|---|---|
+| `scifi-audio-1` | Hauptordner ohne `ambient-band2/3`, `haupt/`, `shasvastii/` | 420 MB |
+| `scifi-audio-2` | `band2/`, `ambient-band2-*` | 200 MB |
+| `scifi-audio-3` | `band3/`, `ambient-band3-*` | 240 MB |
+| `scifi-audio-4` | `band4/`, `band4-aleph/` | 320 MB |
+| `scifi-audio-5` | `band5/`, `band5-aleph/` | 360 MB |
+
+Reihenfolge je Band: kopieren, Pages prüfen, Links umstellen, am Handy testen, erst dann aus `scifi-book` entfernen.
+
+- Originalbilder kommen nach `scifi-bilder`. In `scifi-book` bleiben nur die Webfassungen in `docs/`.
+- Die Webseite sinkt damit von 2,3 GB auf rund 0,7 GB (Grenze 1 GB). Nach der Schätzung in `KONZEPT-REPO-PAGES-GROESSE.md` wächst sie je Band um rund 60 MB. Ab etwa Band 10 wird es wieder eng.
 
 ## 8. History wegwerfen
 
 - Nach dem Umbau und nach dem Auslagern, nicht vorher.
 - Vorher vollständige Sicherung: `git clone --mirror` auf eine externe Platte.
-- **Entschieden: Force-Push** eines neuen Stands ohne Vorgeschichte (`git checkout --orphan`). Issues, Sterne und Pages-Einstellungen bleiben.
+- **Offen, neu entdeckt:** Auf GitHub gibt es den Pull Request Nr. 1. Seinen Verweis auf die alte History kann man nicht selbst löschen. Nach einem Force-Push bleibt sie darüber abrufbar, samt Nachname und Mailadresse, bis der GitHub-Support ihn entfernt. Löschen und neu anlegen vermeidet das.
+- **Bisher entschieden: Force-Push** eines neuen Stands ohne Vorgeschichte (`git checkout --orphan`). Issues, Sterne und Pages-Einstellungen bleiben.
 - Alle anderen Branches und Tags auf GitHub löschen, sonst bleibt die alte History darüber erreichbar.
 - Einschränkung: Alte Commits sind bei GitHub über ihre Kennung noch eine Zeit abrufbar, samt Name und Mailadresse. Danach den GitHub-Support bitten, sie zu entfernen. Forks und fremde Kopien bleiben.
-- Ein Push darf höchstens 2 GB groß sein: in mehreren Commits hochladen, falls noch alles drin ist.
-- Danach den PC-Ordner `G:\Infinity.Missions` neu klonen.
+- Danach alle Arbeitskopien neu klonen (PC, Muse). Ein Push aus einer alten Kopie bringt die alte History zurück.
 
-## 9. Aufgaben (jede einzeln prüfbar)
+## 9. Aufgaben (der Reihe nach, jede einzeln prüfbar)
 
-- [ ] A1 Liste Datei für Datei: behalten, verschieben, archivieren, löschen
-- [ ] A2 Sicherung anlegen; Prüfung: Klon aus der Sicherung läuft
-- [ ] A3 Lizenzen und NOTICE; Referenzbilder ansehen
-- [ ] A4 `tools/pfade.py` und `band.json`, noch ohne Verschieben; Prüfung: `py_compile`
-- [x] A5 Vorname aus allen Dateien entfernt (02.01.2027, durch „unclesrouge“ ersetzt)
-- [ ] A6 Konzepte und Listen mit `git mv` einsortieren, Verweise mitziehen
-- [ ] A7 Band 1 verschieben; Prüfung: `pruefe_graph.py`, Autor baut, Webseite unverändert
-- [ ] A8 Band 2 bis 5 ebenso, einzeln
-- [ ] A9 Figuren, Bilder, Tools, `.bat`
-- [ ] A10 Ton in eigene Pages-Repos, Originalbilder auslagern
-- [ ] A11 Arbeitsunterlagen in ein privates Repo verschieben
-- [ ] A12 Schlüsselprüfung
-- [ ] A13 Force-Push mit frischer History, PC-Ordner neu klonen, GitHub-Support anschreiben
+Erledigt: Vorname lokal ersetzt, Repos angelegt, Schreibzugriff per Probelauf geprüft.
+
+| Nr. | Aufgabe | Fertig, wenn |
+|---|---|---|
+| A1 | Sicherung: `git clone --mirror` auf eine externe Platte | ein Klon aus der Sicherung läuft |
+| A2 | Schlüsselprüfung mit `gitleaks`, Referenzbilder ansehen | keine Funde |
+| A3 | `LICENSE`, `LICENSE-TEXTE`, `NOTICE` | Dateien liegen im Hauptordner |
+| A4 | Lokale Commits pushen | Name ist auf GitHub in den Dateien weg |
+| A5 | Ton je Band in die Audio-Repos, Links umstellen | alle Bände spielen am Handy |
+| A6 | Ton aus `scifi-book` entfernen | Webseite unter 1 GB |
+| A7 | `tools/pfade.py` und `band.json`, noch ohne Verschieben | Autor baut, Webseite unverändert |
+| A8 | Band 1 verschieben | `pruefe_graph.py` ohne Fehler, Autor baut |
+| A9 | Band 2 bis 5, einzeln | wie A8 |
+| A10 | `figuren/`, `tools/`, `windows/` | alle `.bat` laufen beim Autor |
+| A11 | Originalbilder nach `scifi-bilder` | Bau läuft mit dem Nachbarordner |
+| A12 | `.md` einsortieren, Arbeitsunterlagen nach `scifi-arbeit` | Hauptordner wie in Abschnitt 5 |
+| A13 | Neue History (Abschnitt 8), alle Kopien neu klonen | nur noch der neue Stand sichtbar |
 
 ## 10. Entschieden (02.01.2027)
 
@@ -130,3 +184,9 @@ Namen: Ordner klein mit Bindestrich, Band immer zweistellig.
 3. Ton in eigene Pages-Repos.
 4. Force-Push, kein neues Repository.
 5. Der Vorname wird aus allen Dateien entfernt.
+6. Ein Audio-Repo je Band.
+
+### Noch offen
+
+1. Wegen Pull Request Nr. 1: doch löschen und neu anlegen? **Empfehlung: ja.**
+2. Arbeitet Muse weiter mit? Dann braucht Muse auch Zugriff auf `scifi-arbeit` und `scifi-bilder`.
