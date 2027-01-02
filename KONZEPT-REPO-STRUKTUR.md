@@ -93,7 +93,7 @@ Namen: Ordner klein mit Bindestrich, Band immer zweistellig.
 
 ## 7. Ton und große Bilder
 
-- Ton kommt in eigene Pages-Repos (Variante E in `KONZEPT-REPO-PAGES-GROESSE.md`). GitHub Pages erlaubt 1 GB, `docs/` hat 2,3 GB.
+- Ton kommt in eigene Pages-Repos, eines je Band: `scifi-audio-1` bis `scifi-audio-5` (Nummer = Band, beide Sichtweisen). Band 6 bekommt `scifi-audio-6`. GitHub Pages erlaubt je Seite 1 GB, `docs/` hat 2,3 GB.
 - Originalbilder (`bilder/`) in ein eigenes Repo oder lokal mit Sicherung. Im Hauptrepo nur Webfassungen.
 - Damit sinkt das Hauptrepo auf grob 0,6 GB.
 
