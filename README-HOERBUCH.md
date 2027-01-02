@@ -5,7 +5,7 @@ Alles läuft auf deinem Rechner. Muse produziert kein Audio.
 ## Start
 
 1. ZIP entpacken, Ordner öffnen.
-2. `build-hoerbuch.bat` doppelklicken.
+2. `build_hoerbuch.bat` doppelklicken.
    - Beim ersten Start legt sie `.venv-hoerbuch` an und installiert
      `edge-tts`, `piper-tts`, `mutagen`.
    - Fehlt Python oder ffmpeg, sagt sie genau, was zu tun ist
@@ -20,7 +20,7 @@ Alles läuft auf deinem Rechner. Muse produziert kein Audio.
 6. Menüpunkt **3 Phase 1**: produziert nur die 100 Default-Abschnitte des
    Haupttracks (je Akt 20, etwa 2,7 Stunden), setzt Tracks, lineare
    Akt-Dateien, M4B, Playlist und Spieler zusammen.
-7. `start-player.bat` doppelklicken: Spieler öffnet sich im Browser
+7. `start_player.bat` doppelklicken: Spieler öffnet sich im Browser
    (`http://localhost:8765/hoerbuch.html`).
 8. Später Menüpunkt **4 Phase 2**: die übrigen 180 Abschnitte,
    danach ist die spielbare Fassung 280/280 vollständig.
@@ -89,7 +89,7 @@ Audiodateien, Cache, Modelle und `.venv-hoerbuch` gehören nicht ins Git
 
 1. In der Google Cloud Console ein Projekt mit Abrechnung anlegen, „Cloud Text-to-Speech API“ einschalten, einen API-Schlüssel erzeugen und auf diese API beschränken.
 2. Den Schlüssel in `tools/hoerbuch/google-key.txt` speichern. Die Datei wird nicht ins Git übernommen. Den Schlüssel nirgends sonst hineinschreiben.
-3. `build.bat probe` erzeugt Abschnitt 1 mit allen Stimmen in `hoerbuch/…/proben`.
+3. `build_hoerbuch.bat probe` erzeugt Abschnitt 1 mit allen Stimmen in `hoerbuch/…/proben`.
 
 Ohne Schlüssel schlagen nur die Google-Proben fehl, die anderen laufen durch.
 

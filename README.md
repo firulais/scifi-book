@@ -8,25 +8,23 @@ Live-Seite: https://firulais.github.io/scifi-book/
 
 ## Lokal bauen
 
-- `build_web.bat` — Stand holen und Webseite bauen (veröffentlicht nichts).
-- `publish_all.bat` — bauen, `docs/` und `bilder/` committen, pushen (= online).
-- `build_all_pdf.bat` — alle PDFs bauen (veröffentlicht nichts).
-- `publish_all_web_and_pdf.bat` — PDFs und Webseite bauen und online stellen.
+`build_…` baut nur, `publish_…` stellt online, `new_…` legt Neues an, `start_…` startet.
 
-Repository klonen, dann im Wurzelverzeichnis:
+| Datei | Was sie tut |
+|---|---|
+| `publish_all.bat` | alle PDFs und Webseite bauen und online stellen |
+| `publish_web.bat` | Webseite bauen und online stellen |
+| `build_web.bat` | nur Webseite bauen |
+| `build_pdf.bat` | nur PDFs und Webseite bauen |
+| `build_karten.bat` | Spielkarten bauen |
+| `new_karte.bat` | eine Spielkarte anlegen |
+| `new_karte_alle.bat` | alle Spielkarten anlegen |
+| `build_hoerbuch.bat` | Hörbuch-Menü, auch direkt: `build_hoerbuch.bat check` |
+| `build_hoerbuch_alle.bat` | alle Hörbücher, Nachtlauf, pusht selbst |
+| `start_player.bat` | Hörbuch lokal anhören |
+| `build_release.bat` | ZIP-Paket unter `release/`, kein Upload |
 
-- `build.bat` — Menü: Prüfen, Stimmproben, Phase 1 Haupttrack
-  (100 Default-Abschnitte), Phase 2 Rest (180), Alles (280),
-  Zusammensetzen, Spieler-Seite bauen, Release-Paket.
-  Direktaufruf geht auch: `build.bat check`, `build.bat phase1` usw.
-- `build-hoerbuch.bat` — Alias auf `build.bat`.
-- `start-player.bat` — Hörbuch-Spieler lokal im Browser
-  (`http://localhost:8765/hoerbuch.html`).
-- `release.bat [Version]` — erstellt lokal ein Release-Paket unter
-  `release/` als ZIP mit HTML-Seiten, Spieler, Audiodateien falls
-  produziert, Anleitung und SHA-256-Prüfsummen. Kein Upload.
-
-Beim ersten Build legt `build.bat` die Python-Umgebung
+Beim ersten Build legt `build_hoerbuch.bat` die Python-Umgebung
 `.venv-hoerbuch` an und installiert `edge-tts` und `piper-tts`.
 Voraussetzungen: Python 3.12 und ffmpeg, die Datei sagt bei Fehlen
 genau, was zu tun ist.

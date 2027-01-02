@@ -1,8 +1,8 @@
 # Konzept: Aufbau der .bat-Dateien
 
-Stand 02.01.2027. **Vorschlag, noch nicht umgesetzt** (außer `publish_all_web_and_pdf.bat`).
+Stand 02.01.2027. **Umgesetzt**, unter Windows noch nicht getestet. Die Spalte „Früher“ zeigt die alten Namen.
 
-## Problem
+## Problem vorher
 
 Die Namen sagen nicht, was passiert. `build_all.bat` klingt nach „alles“, baut aber nur Hörbücher. Jede Datei wiederholt dieselben Zeilen für „Stand holen“ und „Fehler melden“, teils unterschiedlich.
 
@@ -15,7 +15,7 @@ Die Namen sagen nicht, was passiert. `build_all.bat` klingt nach „alles“, ba
 - `new_...` legt etwas Neues an.
 - `start_...` startet ein Programm.
 
-| Heute | Vorschlag | Was es tut |
+| Früher | Jetzt | Was es tut |
 |---|---|---|
 | build_web.bat | bleibt | Webseite bauen |
 | build_all_pdf.bat | build_pdf.bat | alle PDFs bauen |
@@ -23,7 +23,7 @@ Die Namen sagen nicht, was passiert. `build_all.bat` klingt nach „alles“, ba
 | build.bat | build_hoerbuch.bat | Hörbuch-Menü |
 | build-hoerbuch.bat | entfällt | nur ein zweiter Name für build.bat |
 | build_all.bat | build_hoerbuch_alle.bat | alle Hörbücher |
-| build_changed.bat | prüfen, ob noch nötig | wartet seit 29.12. |
+| build_changed.bat | entfällt | alles davon macht build_hoerbuch_alle.bat |
 | publish_all.bat | publish_web.bat | Webseite bauen und online stellen |
 | publish_all_web_and_pdf.bat | publish_all.bat | Web und PDF bauen und online stellen |
 | neue_karte.bat | new_karte.bat | eine Spielkarte anlegen |
@@ -41,14 +41,12 @@ Die Namen sagen nicht, was passiert. `build_all.bat` klingt nach „alles“, ba
 
 Dazu:
 
-- Jede Datei versteht `/nopause`, damit eine andere sie aufrufen kann.
+- Jede Datei, die eine andere aufruft, versteht `/nopause`.
 - Fehler geben immer den Code 1 zurück.
-- Schritt 2 und 3 stehen einmal in `tools/bat/vorbereiten.bat` und werden aufgerufen.
+- Schritt 2 und 3 stehen einmal in `tools/bat/vorbereiten.bat`, das Hochladen einmal in `tools/bat/hochladen.bat`.
+- Hörbuch-Dateien haben eine eigene Vorbereitung und nutzen die gemeinsame nicht.
 - `publish_...` ruft nur `build_...` auf und baut nichts selbst. So wird die Webseite nicht zweimal gebaut wie heute.
 
-## Reihenfolge der Umsetzung
+## Für neue Bände
 
-1. Gemeinsame Vorbereitung anlegen.
-2. Dateien auf den Aufbau bringen, Namen noch unverändert.
-3. Umbenennen und README anpassen.
-4. Jede Datei einmal am Windows-Rechner starten.
+Ein neuer Band bekommt **keine eigene .bat**. Er wird in `tools/baue.py` und `tools/baue_pdf.py` eingetragen, dann bauen ihn die vorhandenen Dateien mit. Beim Hörbuch kommt er in `build_hoerbuch_alle.bat` dazu.

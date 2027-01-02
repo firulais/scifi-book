@@ -57,7 +57,7 @@ Stand 2027-01-01.
 
 ## Niedrigste Priorität: besseres Audio
 
-- [ ] Stimme: Google-Schlüssel anlegen (`README-HOERBUCH.md`), `build.bat probe`, Stimme wählen.
+- [ ] Stimme: Google-Schlüssel anlegen (`README-HOERBUCH.md`), `build_hoerbuch.bat probe`, Stimme wählen.
 - [ ] Neu vertonen erst nach Stimmwahl (Band 2 Akt 1 hat einen geänderten Satz).
 
 ## Erledigt
@@ -95,8 +95,8 @@ Stand 2027-01-01.
 - [x] Claude: eigene Karten für Hacking-Programme, Fireteams und seltene Fähigkeiten (01.01.2027).
 - [ ] Eigene Karten für Waffen ohne Schusswerte (Minen, D-Charges, Nanopulser und ähnliche).
 - [x] Claude: Kartenregeln mit N5.3 im Infinity-Wiki verglichen (01.01.2027).
-- [ ] Claude und Rinaldo: `neue_karte.bat`, `neue_karte_all.bat` und die DeepSeek-Texte unter Windows testen.
+- [ ] Claude und Rinaldo: `new_karte.bat`, `new_karte_alle.bat` und die DeepSeek-Texte unter Windows testen.
 - [x] Rinaldo: alles nach den neuen Regeln (01.01.2027).
 
 ## Offen seit 2027-01-02
-- KONZEPT-MISSION-FIGURENKARTEN.md: im Code umgesetzt. Rinaldo baut lokal (neue_karte_all.bat), prüft am Handy, dann publish_all.bat.
+- KONZEPT-MISSION-FIGURENKARTEN.md: im Code umgesetzt. Rinaldo baut lokal (new_karte_alle.bat), prüft am Handy, dann publish_web.bat.

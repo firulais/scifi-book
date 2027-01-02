@@ -413,4 +413,4 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 
 ## Arbeitsweise (01.01.2027, von Rinaldo festgelegt)
 
-Bauen und Veröffentlichen läuft lokal bei Rinaldo (`build_web.bat`, `publish_all.bat`). Claude ändert nur die Quellen und lädt keine `docs/` mehr hoch.
+Bauen und Veröffentlichen läuft lokal bei Rinaldo (`build_web.bat`, `publish_web.bat`, `publish_all.bat`). Claude ändert nur die Quellen und lädt keine `docs/` mehr hoch.

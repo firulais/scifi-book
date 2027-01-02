@@ -4,29 +4,9 @@ setlocal
 cd /d "%~dp0"
 title Neue Spielkarte - Open or Burn
 rem Erzeugt die Textdatei einer Spielkarte und baut die Webkarte.
-rem Veroeffentlicht nichts. Zum Veroeffentlichen danach publish_all.bat starten.
+rem Veroeffentlicht nichts. Zum Veroeffentlichen danach publish_web.bat starten.
 
-where python >nul 2>nul
-if errorlevel 1 (
-  echo Python nicht gefunden.
-  echo Installieren: winget install Python.Python.3.12
-  echo Danach Fenster schliessen und neue_karte.bat neu starten.
-  goto fehler
-)
-
-git pull --rebase --autostash
-if errorlevel 1 goto fehler
-git diff --name-only --diff-filter=U | findstr . >nul
-if not errorlevel 1 (
-  echo Konflikt nach dem Pull:
-  git diff --name-only --diff-filter=U
-  goto fehler
-)
-
-python -c "import PIL, markdown, pypdf, playwright, fontTools, tzdata" 2>nul || python -m pip install pillow markdown pypdf playwright fonttools tzdata
-if errorlevel 1 goto fehler
-rem Browser fuer die PDFs. Ist er schon da, passiert nichts.
-python -m playwright install chromium
+call tools\bat\vorbereiten.bat pakete
 if errorlevel 1 goto fehler
 
 set NAME=
@@ -54,7 +34,7 @@ python tools\baue.py
 if errorlevel 1 goto fehler
 
 echo.
-echo Fertig. Ansehen: docs\charaktere.html. Veroeffentlichen: publish_all.bat
+echo Fertig. Ansehen: docs\charaktere.html. Veroeffentlichen: publish_web.bat
 pause
 exit /b 0
 

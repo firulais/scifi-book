@@ -13,7 +13,7 @@ Erzeugt aus denselben Manuskript-Dateien wie Buch und HTML-Seite:
 Engines: edge (edge-tts, Stimme online von Microsoft) oder piper (offline).
 Cache mit Prüfsumme: Abbruch und Wiederaufnahme kosten keine fertigen Abschnitte.
 
-Aufruf über build-hoerbuch.bat oder direkt:
+Aufruf über build_hoerbuch.bat oder direkt:
   python baue_hoerbuch.py check|probe|phase1|phase2|alles|assemble|player
 """
 import argparse
@@ -283,7 +283,7 @@ def ffmpeg():
         sys.exit(
             "FEHLER: ffmpeg nicht gefunden.\n"
             "Installieren unter Windows:  winget install Gyan.FFmpeg\n"
-            "Danach Fenster schließen, build-hoerbuch.bat neu starten.")
+            "Danach Fenster schließen, build_hoerbuch.bat neu starten.")
     return pfad
 
 
@@ -783,7 +783,7 @@ def main():
             produziere(abschnitte, nummern, args.engine, args.stimme, args.tempo)
         assemble(abschnitte, args.engine, args.stimme, args.tempo)
         baue_player(abschnitte)
-        print("\nFertig. Spieler lokal öffnen mit start-player.bat, "
+        print("\nFertig. Spieler lokal öffnen mit start_player.bat, "
               "lineare Dateien in hoerbuch/linear/, Tracks in hoerbuch/spielbar/.")
         return
 

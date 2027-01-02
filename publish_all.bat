@@ -2,34 +2,22 @@
 chcp 65001 >nul
 setlocal
 cd /d "%~dp0"
-title Bauen und veroeffentlichen - Open or Burn
-rem Baut mit build_web.bat, committet docs\ und bilder\ und pusht.
-rem Der Push veroeffentlicht die Seite ueber GitHub Pages.
+title Alles veroeffentlichen - Open or Burn
+rem Baut alle PDFs und die Webseite und stellt beides online.
+rem Ruft build_pdf.bat auf und laedt das Ergebnis hoch. Keine Hoerbuecher.
 
-call build_web.bat /nopause
+call build_pdf.bat /nopause
 if errorlevel 1 goto fehler
-
-git add docs bilder charakterbuch/karten
-if errorlevel 1 goto fehler
-git diff --cached --quiet
-if errorlevel 1 (
-  git commit -m "Web neu gebaut"
-  if errorlevel 1 goto fehler
-) else (
-  echo Nichts Neues zu committen.
-)
-git pull --rebase --autostash
-if errorlevel 1 goto fehler
-git push
+call tools\bat\hochladen.bat
 if errorlevel 1 goto fehler
 
 echo.
 echo Fertig. In etwa 10 Minuten online: https://firulais.github.io/scifi-book/
-pause
+if not "%~1"=="/nopause" pause
 exit /b 0
 
 :fehler
 echo.
 echo FEHLER: nicht veroeffentlicht. Bitte die Ausgabe an Claude schicken.
-pause
+if not "%~1"=="/nopause" pause
 exit /b 1
