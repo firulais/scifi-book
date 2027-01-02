@@ -853,15 +853,11 @@ Die Juristin schrieb mit, Florian hörte zu, Piotr hielt den Becher, Marek sah a
 
 ## 276
 
-Nadia legte das Comlog mit Funmis ungehörter Nachricht mitten auf den Küchentisch, zwischen Quartierbuch und leeren Teller, und alle sahen es an, wie man einen Becher ansieht, der warm ist, obwohl niemand ihn gekocht haben will.
+Nadia versuchte, mit einer Hand Brot zu schneiden, und der Laib rutschte ihr immer wieder weg. Lucia hielt ihn fest, ohne zu fragen.
 
-„Ich trage sie seit zwei Jahren“, sagte sie. „Ungehört, weil ich weiß: Wenn ich sie höre, ist Funmi danach wirklich tot, und solange ich sie nicht höre, schuldet sie mir noch einen Satz. Kholod würde die Cube-Raten löschen und mir die Erlaubnis verkaufen, sie zu hören. O-12 würde sie versiegeln, als Beweismittel, ungehört, mit Formularen, gegen die ich kämpfen müsste wie gegen eine zweite Trauer. Beides ist ein Preis. Keiner ist meiner.“
+„Meine Mutter hat das Brot immer gegen die Brust gehalten“, sagte Nadia. „So.“ Sie machte es vor, verzog vor Schmerz das Gesicht und lachte.
 
-„Und deiner?“, fragte Lucia leise.
-
-„Meiner ist: Ich höre sie an einem Tag, den nur ich kenne. Nicht heute, wo sechzehn Namen ausgesprochen wurden und meiner darunter war. Nicht als Beweisstück und nicht als Kauf. Als Tochter. Funmi Okafor, meine Mutter, die in einem Cube liegt und mir einen Satz schuldet. Nadia Okafor, ihre Tochter, die zu laut lacht und sich nicht schämt und einen verbundenen Arm hat, weil ein Warnschuss sie gestreift hat, als Anselm einem Menschen Platz machte.“
-
-Sie nahm das Comlog wieder an sich und lachte, zu laut, und der Raum lachte mit. Elena stellte ihr Suppe hin. Die Nachricht blieb ungehört und gehörte Nadia, und in der Zählung, die jetzt kam, würde sie stehen als das, was sie war: ein Preis, den niemand bezahlt hatte, und ein Herz, das trotzdem trug.
+Dann wurde sie still. „Das hatte ich vergessen. Seit zwei Jahren denke ich an ihre Nachricht und nie daran, wie sie Brot geschnitten hat.“ Sie schob das Comlog vom Tisch in ihre Tasche. „Das wartet. Erzählen kann ich auch so von ihr.“ Und sie erzählte, bis das Brot aufgegessen war.
 
 **[Weiter → 279]**
 
@@ -881,15 +877,15 @@ Carmen hielt die Tür, das Knie durchgedrückt, und fluchte liebevoll, als Alba 
 
 ## 278
 
-Ruth Kaminski blieb am Tisch sitzen, obwohl ihre Stellung oben leer war und die Schleuse unbeobachtet, und meldete, was sie sah, wie sie immer gemeldet hatte, nur ohne Zielfernrohr und ohne Alleinsein.
+Nach dem Essen wollte Ruth aus Gewohnheit nach oben. Auf der dritten Stufe blieb sie stehen.
 
-„Juristin schreibt Namen statt Nummern. Florian isst und sieht Pablo an, der ein Kind getragen hat statt Held zu spielen. Piotr hält den Becher mit beiden Händen, die verbundene tut weh und hält trotzdem. Marek sitzt weit weg von jedem Gewehr und bereut lautlos, was bei ihm laut ist. Frau Medina hält ihre Zwillinge und ihre Seite. Nadia lacht zu laut und schämt sich nicht. Carmen flucht liebevoll, Alba malt Flügel. Joaquín und Vera bleiben in der Nähe. Miriam und Céleste streiten und beten auf derselben Bank. Inés sitzt bei ihrer Mutter, keine Lieder. Anselm wartet, damit andere leben. Elena kocht. Lucia zählt Namen. Tobias zählt Befehle. Und ich sitze hier.“
+„Wer löst dich ab?“, fragte Lucia.
 
-„Alarm?“, fragte Lucia.
+„Niemand. Das ist das Ungewohnte.“
 
-„Sinkt“, sagte Ruth. „Weil niemand schießt, der gerade Gesichter gesehen hat. Mario hat mich allein in Gruppe drei gesetzt, damit einer hinsieht. Ich habe hingesehen, den ganzen Tag, durchs Rohr und über den Tisch. Es sind Menschen. Alle. Auch die mit Berechtigungen, auch die mit Schulden, auch die, die gegangen sind und einen warmen Becher hinterlassen haben.“
+Tobias stand auf, noch mit dem Löffel in der Hand. „Zwei Stunden kann ich. Wenn du mir zeigst, worauf ich achten soll.“
 
-Elena füllte ihre Schale nach, ohne zu fragen. Ruth aß und blieb, und allein war lange genug gewesen.
+Ruth musterte ihn lange. „Auf die Gesichter. Nicht auf die Hände zuerst.“ Sie setzte sich auf die Stufe, um es ihm genauer zu erklären, und war nach drei Sätzen eingeschlafen. Tobias legte ihr seine Jacke über und ging leise hinauf.
 
 **[Weiter → 279]**
 

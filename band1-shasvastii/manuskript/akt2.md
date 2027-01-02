@@ -278,21 +278,17 @@ Ithil stand im Schatten des Wartezimmers und spürte, wie ihr Herz gegen den Ver
 
 ## 70
 
-Das Wartezimmer war eine Schule, wenn man zuhören konnte. Ithil verteilte Wasser, hielt eine Schale, trug eine Decke, und die Menschen erzählten, weil Warten die Zunge löst wie Schmerz das Herz.
+Die alte Frau mit dem Strickzeug hielt Ithil am Ärmel fest. „Du hast gesunde Haut“, sagte sie. „Hast du einen Cube?“
 
-„Mein Bruder zahlt“, sagte der Mann mit der gefalteten Rechnung. „Er sagt, es ist ein Darlehen. Wir wissen beide, dass es keins ist. Aber so kann ich ihn noch ansehen.“
+Ithil schüttelte den Kopf.
 
-„Eine Firma zahlt für meinen Mann“, sagte die Frau mit dem Garten. „Sie nennen es Fürsorge. Ich nenne es eine Leine, aber die Leine hält ihn am Leben, also küsse ich die Hand, die sie hält.“
+„Dann bist du Atek wie wir.“ So hießen hier die Menschen, denen die teure Technik fehlte: kein Speicher gegen den Tod, oft nicht einmal ein gültiger Ausweis. „Wir haben nur den einen Körper. Also merken wir uns die Namen selbst.“ Sie zeigte auf die Maschen. In jede zehnte Reihe hatte sie einen Knoten gemacht, für jeden, der von dieser Bank nicht zurückgekommen war.
 
-Eine Mutter ohne Papiere flüsterte: „Jemand zahlt für mein Kind und will keine Quittung. Das macht mir mehr Angst als jede Rechnung. Wer nichts will, will später alles.“
+Ithil zählte die Knoten und vergaß eine Weile, weshalb sie hier war.
 
-In Porto Azul gab es Familien, die ihre Stadt nur von unten sahen: Ateks, Menschen ohne verlässlichen Zugang zu der Technik, die andere unsterblich, gesund oder wenigstens sichtbar machte. Keine gesicherte Erinnerung gegen den Tod, keine teure Behandlung, oft nicht einmal ein Ausweis, den ein System anerkennen wollte. Sie strickten, pflegten, zahlten bar und verschwanden aus Statistiken, die nie für sie gemacht worden waren. Ithil sah die alte Frau stricken und begriff, dass Ateks den Shasvastii ähnlicher waren als den Menschen mit Cube: Wer keinen zweiten Körper bekam, musste im ersten anständig leben und hoffen, dass jemand den Namen behielt.
+„Bericht“, flüsterte Sshae in ihrem Ohr.
 
-„Bericht“, flüsterte Sshae im Ohr.
-
-„Das Ledger ist kein Verzeichnis von Verbrechen“, flüsterte Ithil. „Es ist ein Verzeichnis von Liebe, Angst und Macht, in derselben Handschrift. Wer es liest, kann Menschen retten oder erpressen. Je nachdem, was er selbst schuldet.“
-
-Stille im Kanal. Dann Sshae, leise: „Dann lesen wir nur eine Seite. Unsere.“
+„Es gibt ein zweites Verzeichnis“, sagte Ithil leise. „Aus Wolle. Das kann niemand kaufen.“
 
 **[Weiter → 75]**
 
@@ -960,7 +956,13 @@ Ithil nickte, ernst wie ein Eid. Vorn sang einen falschen Ton. Othae, im Verstec
 
 ## 105
 
-„Mitternacht“, sagte Sshae. „Zollbüros. Kurier, Schuldenmann, große Frau, Vater mit Baby. Alle in derselben Nacht, alle mit demselben Papier. Die EI nennt das eine Gelegenheit. Ich nenne es Wetter.“
+Um Mitternacht standen sie im Gang der Zollbüros. Das Schließfach war das dritte von links, und davor wischte ein alter Mann den Boden.
+
+Er wischte langsam. Er wischte dieselbe Stelle zweimal. Die EI drückte hinter Sshaes Augen, und sie wartete, ohne sich zu rühren, neun Minuten lang, bis er den Eimer nahm und ging.
+
+„Warum nicht an ihm vorbei?“, flüsterte Ithil. „Er sieht kaum etwas.“
+
+„Weil man morgen ihn fragen wird, wer hier war. Er soll ehrlich sagen können: niemand.“
 
 ```wurf
 Frage: Öffnest du das Schließfach im richtigen Augenblick?
@@ -976,11 +978,7 @@ Eintrag geschafft: Zeit+1
 Eintrag nicht geschafft: Tarn-1
 ```
 
-Die Händlerin schickte eine Nachricht an niemanden und alle: *Gefallen offen. Hafen wird unruhig. Zweiter Käufer bewegt sich.* Vorn las sie an einer Wand, wo sie nicht hätte stehen dürfen, und meldete sie Wort für Wort.
-
-„Wir holen die Seite“, sagte Sshae. „Aber wir lassen niemanden als Preis zurück. Nicht den Vater. Nicht Patienten. Nicht die Frau. Nicht einmal die EI, wenn sie uns lässt. Wer zuerst einen Namen ausspricht, statt einen Preis zu nennen, gewinnt die Nacht.“
-
-Ithil nahm ein Bonbon aus der Tasche und legte es auf den Tisch, für Othae, für die Samen, für wen auch immer blieb. „Dann gehen wir“, sagte sie. „Bevor die Stunde danach kommt.“
+Das Schloss klemmte. Irgendwo weiter vorn weinte kurz ein Säugling, und ein Mann beruhigte ihn flüsternd. Sie waren nicht allein.
 
 **[1]** Der Zollvater bekommt eine Nachricht und muss sich entscheiden. [Beziehung: Vater, Information: Schließfach] → 106
 **[2]** Der Schuldenmann wartet am Hafen und nennt Preise statt Namen. [Information: Käufer, EI-Druck] → 107

@@ -824,11 +824,10 @@ Mara blieb sitzen, bis June den ersten Bissen nahm. Dann stand sie auf.
 
 ## 280
 
+In der Nacht ging Mara noch einmal in die Halle, in der die Rüstung stand. Der Wächter kannte sie und tat, als müsse er dringend nach den Fenstern sehen.
 
-Porto Azul lag im Abendlicht. June trug Linas Halstuch, der Knoten schief. Tomas atmete. Denis schrieb Namen. Braga las. Sela wartete.
+Außen am Brustpanzer hatte jemand mit Kreide einen Zettel befestigt: *Gesperrt. Nicht berühren.* Sie berührte ihn trotzdem. Das Metall war kalt und sagte ihr nichts mehr.
 
-Mara Voss war Zivilistin, ohne Rüstung, ohne Rang, ohne Dienstausweis. Die Marke ihres Vaters lag in ihrer Tasche. Sie hatte Lina erlöst, wie sie es verlangt hatte, und gekündigt, statt Lina Park akzeptablen Verlust zu nennen. June hielt die Kapsel, gespeichert ohne Lizenz. Wenn du den Cube-Punkt notiert hast, hatte Mara sie für die Familie gerettet; wenn nicht, hatten Denis, Selin und June den Weg zu ihr geöffnet. Wenn du die vollständige Nachricht notiert hast, hatte June Linas Stimme; ihr Ja hatte Lina noch selbst bekommen.
-
-Mara ging weiter, Tür für Tür, Name für Name, ohne Orders.
+Auf dem Rückweg kam sie an der engen Kliniktür vorbei. Sie ging hindurch, ohne den Kopf einzuziehen, merkte es erst drinnen und blieb stehen. Dann ging sie weiter und suchte sich etwas zu essen.
 
 **Ende von Band 4, PanO-Track.**

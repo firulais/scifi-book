@@ -1179,17 +1179,13 @@ Keine Begegnung. Ein Pfosten, eine Nachricht, ein Samen, der schon fort war. So 
 
 ## 221
 
-Vorn las die letzte Spur vor der Anlage an der Weggabelung, frisch geritzt: drei Striche, der mittlere kürzer.
+Kurz vor der Anlage endete die Spur an einem umgestürzten Stamm. Vorn suchte unter der Rinde und fand nichts Geritztes. Er fand einen Faden, blau, aus ihrem Ärmel, um einen Dorn gewickelt, zweimal.
 
-Darunter nichts. Kein *Lebe*, kein *Lösche nicht*. Nur die drei Striche und Regen, der sie schon wieder verwischte. Das reichte. Sie war hier gewesen. Sie war weitergegangen. Sie sprach seinen Namen, wo immer sie war, richtig ausgesprochen, mit Atemzug davor.
+Zweimal hieß: nicht allein. Bewacht oder in Begleitung, das ließ das Zeichen offen.
 
-Er gab Sshae das Zeichen: *Sie war hier. Anlage. Warten.*
+Er betrachtete den Faden lange. Dann wickelte er ihn nicht ab. Wer nach ihm suchte, sollte nicht merken, dass er gelesen hatte.
 
-Sshaes Antwort: *Verstanden. Wir warten mit dir.*
-
-Othae sah Vorns Gesicht, das nichts zeigte und alles verriet, und sagte leise: „Mehr Beweis gibt es bei uns nicht, und er reicht.“
-
-Vorn nickte, obwohl niemand es sah, und ging zurück in den Regen, der ihre Spuren verwischte, als wären sie nie da gewesen. Fast wie Zeugen, denen man gleichgültig war. Aber sie waren es einander nicht, und das war der Unterschied, der alles trug.
+„Sie ist nicht allein“, meldete er. Sshae fragte nicht, mit wem. Othae legte ihm im Vorbeigehen die Hand zwischen die Schultern und ließ sie dort, bis er weiterging.
 
 **[Weiter → 223]**
 

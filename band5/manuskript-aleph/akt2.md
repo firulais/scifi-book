@@ -247,13 +247,11 @@ Die Männer gingen, aber sie würden wiederkommen. Cosmin saß zitternd im Wagen
 
 ## 72
 
-Prisha schaltete Cosmins Funkgerät ab und band ihm ein Patientenband um. Dann spielte sie selbst die Krankenschwester und öffnete den Männern. „Sie suchen einen Angestellten? Hier liegt nur ein Pilger mit Fieber. Möchten Sie sich anstecken?“
+Die Männer klopften zum zweiten Mal. Prisha öffnete selbst, ein Fieberthermometer in der Hand. „Sie suchen einen Angestellten? Hier liegt nur ein Pilger. Ob es ansteckend ist, weiß ich noch nicht. Wollen Sie hereinkommen und warten?“
 
-Die Männer wichen zurück. Sela legte inzwischen mit einem alten Ausweis eine falsche Spur zum Krankenhaus.
+Der Vorderste sah auf das Thermometer und trat einen halben Schritt zurück. Dann fragte er nach dem Namen des Pilgers. Prisha nannte ohne Zögern den ihres Großvaters.
 
-„ALEPH wird fragen, warum wir Daten fälschen“, sagte Milo.
-
-„Besser als die Frage, warum der Zeuge tot ist“, sagte Sela. Wohl war ihr dabei nicht.
+Als die Tür zu war, lehnte sie sich dagegen. Ihre Hand mit dem Thermometer zitterte. „Wenn er nach dem Geburtsdatum gefragt hätte“, flüsterte sie, „hätte ich ihm eines von vor neunzig Jahren gesagt.“
 
 **[Weiter → 75]**
 

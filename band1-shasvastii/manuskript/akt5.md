@@ -587,19 +587,13 @@ Sie kamen hinter den Käufern heraus, nah genug, um Verträge zu lesen, fern gen
 
 ## 253
 
-Claire Vasseur hielt die Käufer mit Papier auf. Es war erstaunlich, wie lange Papier Menschen aufhalten konnte, die Verträge für Waffen hielten — wenn das Papier ein Aktenzeichen hatte und die Frau dahinter eine Stimme, die zu spät gemeldet hatte und nie wieder zu spät melden wollte.
+Einer der Käufer stand auf. „Ein Aktenzeichen erschießt niemanden“, sagte er und griff in die Jacke.
 
-„O-12 beobachtet“, sagte Claire. „O-12 meldet. Ihre Gebote, Ihre Tarnungen, Ihre Stiftungen. Sie können jetzt gehen und in einem Bericht stehen, oder bleiben und in einem Verfahren stehen. Ich empfehle den Bericht. Er ist kürzer und ehrlicher.“
+Claire Vasseur rührte sich nicht. „Nein. Aber es ist bereits verschickt.“ Sie schob ihm den Ausdruck hin. „Ihr Name steht in Zeile vier. Wenn mir heute etwas zustößt, liest ihn jemand sehr genau.“
 
-Sshae hielt den Tisch, an dem alle saßen und keiner aß, und dachte an Ssael, der Gehorsam ohne Erklärung verlangte, und an Kharvok, der Namen oder Asche verlangte. Claire verlangte einen Bericht, rechtzeitig. Alle verlangten eine Form. Leben passte in keine. Aber manche Formen töteten langsamer und ließen sich lesen.
+Der Mann zog die Hand zurück. Er hielt nur ein Taschentuch und wischte sich den Nacken.
 
-„Du meldest unsere Namen falsch“, sagte Sshae leise, als die Käufer zögerten.
-
-„Ich melde, was ich muss, so, dass es schützt, wen es schützen kann“, sagte Claire. „Das ist mein Fehler seit Jahren. Und meine einzige Tugend. Beides.“
-
-„Dann sind wir Zeugen“, sagte Sshae, „keine Lose.“
-
-Claire schrieb es auf. Oder tat so. Bei O-12 war das schwer zu unterscheiden, und vielleicht war das der Punkt: Ein Verfahren, das man lesen konnte, war immer noch ein Verfahren, aber es war nicht die EI, und es war nicht die Auktion, und heute Nacht musste das reichen.
+Unter dem Tisch zitterten Claires Knie so, dass Ithil es bis zum Dach sehen konnte. Der Ausdruck war noch gar nicht verschickt. Sie drückte erst jetzt, mit dem Daumen, ohne hinzusehen.
 
 **[Weiter → 255]**
 

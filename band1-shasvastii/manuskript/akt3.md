@@ -211,19 +211,13 @@ Vorn prüfte die Kamera über dem Becken. Sie zeigte Rohre, Ventile, Wasser, Pau
 
 ## 124
 
-Ithil beobachtete Ana Almeida durch ein Fenster, das beschlagen war, und lernte Dinge, für die es in ihrer Ausbildung keine Worte gab: Eine Frau, die ein Baby wiegte und gleichzeitig mit dem Fuß eine Wäscheleine spannte, damit nasse Tücher nicht den Boden berührten. Schulden, die man nicht sehen konnte. Liebe, die müde war und trotzdem kochte.
+Am nächsten Abend lag Ithil wieder vor demselben Fenster, obwohl niemand es befohlen hatte. Ana Almeida saß am Küchentisch und zählte Münzen in drei Häufchen. Beim dritten reichte es nicht. Sie nahm eine Münze vom ersten, sah lange darauf und legte sie zurück.
 
-„Sie wissen nicht, dass sie beobachtet werden“, flüsterte Ithil. „Von denen, die ihren Mann benutzen. Von uns. Von der O-12-Frau. Alle sehen sie an wie eine Tür.“
+„Was tut sie?“, fragte Sshae.
 
-„Menschen sind Türen füreinander“, sagte Sshae. „Das ist ihre Stärke und ihre Wunde.“
+„Sie entscheidet, wer diese Woche zu kurz kommt.“ Ithil schwieg kurz. „Sie nimmt es sich selbst weg.“
 
-Vorn lag am Kai und sah auf die lose Platte. Leer. Wieder leer. Er legte seine Hand flach auf den kalten Beton, als könnte er durch Stein hören, ob in einer anderen Zelle noch jemand atmete. „Vielleicht ist sie tot. Vielleicht ist sie gefangen. Vielleicht hat sie entschieden, dass Schweigen mich schützt. Alle drei sind schlimm. Eines ist schlimmer.“
-
-„Buchhalterin“, sagte Sshae trocken. „Früher hieß das Anführerin.“
-
-„Früher warst du jünger und die Toten weniger. Die Namen sind geblieben. Das ist keine Beleidigung, Kind. Das ist ein Lob mit Narben.“
-
-„Sie singt zu ihrer Fracht“, sagte er schließlich. „Menschen singen zu allem, was sie nicht verlieren wollen. Vielleicht ist das ihre Tarnung. Vielleicht ist es das Gegenteil.“
+Unten am Kai hob Vorn die lose Platte an. Das Versteck war leer. Er legte trotzdem einen flachen Stein hinein, mit der hellen Seite nach oben. Falls jemand aus der anderen Zelle noch lebte, würde er ihn verstehen. Falls nicht, war es nur ein Stein.
 
 *Zustand: Ithils Urteil über Menschen verändert sich, Vorns Belastung steigt, Information: Familie ist Ziel und Köder, Samen: Erinnerung.*
 
@@ -573,11 +567,13 @@ Die Leutnantin unten sagte Martas Namen, Paulos Namen, den Namen des Heloten, un
 
 ## 145
 
-An den Gleisen glänzte eine frische Schnittstelle, sauber wie eine Unterschrift. Der Mann mit dem Bart kniete im Schotter, die junge Fusilierin hielt die Lampe, obwohl es Morgen war und der Regen aufgehört hatte, und beide taten so, als wäre Angst ein Werkzeug, das man richtig halten musste, damit es nicht schnitt.
+An den Gleisen glänzte eine frische Schnittstelle. Der Zug mit den Medikamenten für die Klinik war in zwölf Minuten fällig.
 
-Vorn lag im Schatten eines Containers und roch, was Menschen nicht rochen: heißes Metall, ehrliche Arbeit und darunter Geduld, dieselbe Handschrift wie am Schaltschrank, am Transformator, an Ruis Formularen. „Zug mit Medikamenten für die Klinik“, sagte er. „Wenn er entgleist, ist es ein Unfall mit Unterschrift. Wenn er hält, ist es ein Beweis mit Namen. Sie wollen die Klinik ohne Wasser, ohne Strom, ohne Medikamente. Vier Finger an derselben Kehle, jetzt die Faust.“
+Vorn legte zwei Finger auf die Schiene. „Wenn er entgleist, sieht es nach Materialfehler aus“, sagte er. Neben ihm kniete ein bärtiger Arbeiter im Schotter, und eine junge Soldatin hielt ihm die Lampe. Beide hatten den Schnitt noch nicht gefunden. Sie suchten zwanzig Meter zu weit vorn.
 
-Ob der Wurf gelingt oder nicht: Der Zug hält, aber der Hafen merkt es. Gelingt er, bleibt die Tarnung der Zelle unberührt und nur eine Warnlampe stirbt. Misslingt er, heult ein Alarm, Arbeiter rennen, und irgendwo lächelt ein Auftraggeber, weil er jetzt weiß, dass jemand hinsieht — und Sshae muss entscheiden, ob dieses Lächeln auch ihr gilt, oder nur den Menschen, die sie beobachtet und nicht rettet.
+Vorn nahm einen Stein und warf ihn genau neben die richtige Stelle. Der Mann hob den Kopf.
+
+So oder so wird der Zug angehalten. Gelingt der Wurf, halten die beiden den Stein für Zufall. Misslingt er, sieht die Soldatin in Vorns Richtung und gibt Alarm.
 
 ```wurf
 Frage: Bleibt ihr am Gleis unentdeckt?
@@ -762,15 +758,15 @@ Ithil sagte sie. Alle. Leise, vollständig, wie Regen auf Blättern.
 
 ## 156
 
-Sie bereiteten die Anhörung vor wie eine Mission: Ziel, Wege, Zeugen, Namen. Nur waren sie nicht die, die vorbereiteten. Sie lagen über einem Raum, der nach Kaffee, Papier und Angst roch, und hörten zu, wie Marta Ilves mit öligen Händen kam, Paulo Serra mit Tee für alle, ein Helot tropfend daneben, und die Frau mit dem Zopf Namen aufschrieb, keine Unterschriften.
+Vor der Anhörung wusch Marta Ilves sich die Hände, dreimal, und das Öl blieb trotzdem in den Rillen. „So glaubt mir keiner“, sagte sie.
 
-„Und du?“, fragte Ithil.
+Die Frau mit dem Zopf nahm die Hände und betrachtete sie. „Genau so. Lassen Sie das.“
 
-„Ich nenne es ein Haus ohne Dach, das trotzdem bewohnt wird. Wie wir. Nur mit Tee.“
+Paulo Serra übte seine Aussage am Fenster. Er begann jedes Mal mit einer Entschuldigung. Beim vierten Versuch stellte der Helot, noch tropfend, ihm einen Becher hin und sagte: „Fang mit der Uhrzeit an.“
 
-Ithil dachte an die verbrannte Botschaftshälfte, an Asche in einer Blechschale, an Ssaels bewahrte Hälfte. „Hände, die unten bleiben“, flüsterte sie. „Zeugen, die aufstehen. Beides sind Botschaften ohne Briefkasten. Kameras sehen beides gleich: Menschen in einem Raum. Akten sehen beides gleich: Unterschriften. Nur Münder, die Namen sagen, sehen den Unterschied.“
+Ithil sah vom Lüftungsschacht aus zu. „Sie proben die Wahrheit“, flüsterte sie.
 
-Die Leutnantin unten sagte Martas Namen, Paulos Namen, den Namen des Heloten, Ruis Namen, Emil Kovacs Namen, und der Raum wurde still auf eine Weise, die kein Befehl je erreicht hätte. Sshae zählte ihre eigenen Toten dagegen und fand, dass beide Listen sich ähnelten wie zwei Zellen im Regen.
+„Damit sie ihnen nicht im Hals stecken bleibt“, sagte Sshae.
 
 *Zustand: Information +1 (Zeugen mit Namen), Beziehung: Respekt für Marta und Paulo, Tarnung gut, Samen: Namen statt Unterschriften.*
 
@@ -778,15 +774,13 @@ Die Leutnantin unten sagte Martas Namen, Paulos Namen, den Namen des Heloten, Ru
 
 ## 157
 
-Die O-12-Frau gab ihre Daten an die Presse, bevor man sie abziehen konnte: Wallet-Adressen, Chatbot-Skripte, die Liste der Häfen mit fast Unfällen, einen Namen, den sie zu selten laut sagte und jetzt laut sagte, vor allen Kameras, Mantel trocken, Gesicht nicht.
+Die O-12-Frau saß allein in ihrem Dienstzimmer, ohne Mantel. Auf dem Schirm lagen die Kontonummern, die Texte der Chatprogramme und die Liste der Häfen, in denen es beinahe Unfälle gegeben hatte. Ihr Finger lag seit vier Minuten über der Sendetaste.
 
-Ithil lag über dem Hof, wo keine Kamera hinsah, und lernte eine menschliche Gewohnheit: Presse war ein toter Briefkasten mit Lichtern. Man legte Zeichen hinein und hoffte, dass jemand sie fand, der Namen sagte statt Akten zu löschen. Manchmal fand sie ein Verfahren. Manchmal fand sie ein Volk. Heute fand sie eine Frau, die ihren Posten verbrannte wie Sshae eine Botschaftshälfte, nur öffentlich und mit Lächeln wie eine geschlossene Tür.
+Auf dem Tisch summte das Dienstgerät. Auf der Anzeige stand der Name ihres Vorgesetzten. Sie sah hin, bis es aufhörte.
 
-„Sie riskiert alles“, sagte Vorn. „Diplomatische Tarnung ist ein Samen, den man nur einmal pflanzen kann. Danach ist man eine Person mit Namen und Bericht. Personen kann man finden. Personen kann man abziehen, ausweisen, löschen. Sie weiß das und sagt trotzdem die Namen laut.“
+Dann räumte sie eine Schublade aus: eine Zahnbürste, ein Foto, Tabletten gegen Kopfschmerzen. Erst als alles in ihrer Tasche war, drückte sie die Taste.
 
-„Warum?“, fragte Ithil, obwohl sie die Antwort kannte.
-
-Unten sagte die O-12-Frau Emil Kovacs Namen, Ruis Namen, den Namen, den sie zu selten sagte, und Ithil sagte sie mit, im Schatten, unsichtbar, eine Zeugin, die man wegwerfen konnte und die trotzdem blieb.
+Ithil, draußen am Sims, sah, wie die Frau danach die Stirn auf die Tischplatte legte und so liegen blieb.
 
 *Zustand: Information +1 (Daten an Presse, Namen laut), Preis: Posten verbrannt, Tarnung gut, Kamera zeigt nichts von euch.*
 
@@ -894,13 +888,13 @@ Der Mann mit dem Bart hackte die Schleusensteuerung mit einer Hand und die Messe
 
 ## 165
 
-Die O-12-Frau spielte ihre letzte diplomatische Karte, als wäre es ein Leben: Sie stellte sich vor die Schleuse, den Ausweis hoch, die Kameras auf sich, und sagte in drei Sprachen, dass dieser Hafen unter Beobachtung stand und jede Unterschrift unter einer Lüge einen Namen bekommen würde — den Namen dessen, der sie gefälscht hatte.
+Vor der Schleuse verlangte ein Offizier ihren Ausweis. Er las ihn, tippte etwas ein und gab ihn nicht zurück. „Seit elf Minuten ungültig.“
 
-Ithil lag über der Schleuse, wo keine Kamera hinsah, weil alle Kameras auf die O-12-Frau sahen, Mantel trocken, Gesicht nicht, Lächeln wie eine geschlossene Tür, die sie anderen vor der Nase schloss, damit Arbeiter mit Lampen durch eine andere Tür gehen konnten. Diplomatische Tarnung war ein Samen, den man nur einmal pflanzen konnte. Sie pflanzte ihn vor laufenden Kameras und verbrannte ihren Posten wie Sshae eine Botschaftshälfte, nur öffentlich.
+„Seit elf Minuten“, wiederholte die O-12-Frau. Sie blieb stehen, wo sie stand, mitten im Tor. „Dann bin ich jetzt eine Zivilistin, die im Weg steht. Wollen Sie mich vor den Kameras wegtragen?“
 
-„Sie riskiert alles“, sagte Vorn. „Ausweisung sicher, Bericht öffentlich, Namen laut gesagt. Daniel, Emil, Rui. Personen kann man finden. Personen kann man abziehen, ausweisen, löschen. Sie weiß das und steht trotzdem im Licht, damit wir im Schatten bleiben können, ohne es zu wissen. Oder sie weiß es und steht trotzdem. Beides ist schlimm. Eines ist schlimmer, und ich weiß nicht, welches.“
+Der Offizier sah zu den Kameras und dann zu seinen Leuten. Niemand trat vor.
 
-Unten sagte die O-12-Frau Emil Kovacs Namen, Ruis Namen, den Namen, den sie zu selten sagte, und Ithil sagte sie mit, im Schatten, unsichtbar, eine Zeugin, die man wegwerfen konnte und die trotzdem blieb.
+Hinter seinem Rücken gingen die Arbeiter mit ihren Lampen durch die Seitentür. Vorn zählte leise mit. Bei vierzig hörte er auf zu zählen.
 
 *Zustand: Information +1 (letzte diplomatische Karte), Preis: Ausweisung sicher, Tarnung gut, Kamera zeigt nichts von euch.*
 
