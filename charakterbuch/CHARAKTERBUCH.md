@@ -1,6 +1,6 @@
 # Open or Burn / Paper Flag / Two Lieutenants / No Orders / The Licence — Charakterbuch
 
-Band 1 bis Band 5 · 201 Charaktere · Beschreibung, Referenzbild und Stimmungsbild
+Band 1 bis Band 5 · 206 Charaktere · Beschreibung, Referenzbild und Stimmungsbild
 
 Gegenseiten eingearbeitet (GX.01, 2026-12-30): Band 2 „No Return Address“ (Shindenbutai, Erzählerin Rin Hoshino) und Band 3 „The Fifteenth“ (Nomads, Erzähler Lucia Ferrer und Tobias Rehn). Mara, Denis und Lina erscheinen dort nur von außen. Dmitri Kholod bekommt bewusst kein eigenes Blatt: Er ist Stimme, Akte und Anrufe, keine Figur. Für die neuen Blätter 179–201 stehen Prompt-Profile bereit; ihre Bilder folgen in GX.02.
 
@@ -209,6 +209,11 @@ Autor: unclesrouge. Inoffizieller Fan-Artikel, gratis, nicht von Corvus Belli. A
 199. Jonas Reber — Tunguska-Audit-Team · Sicherheit, Auto-Player
 200. Piotr Lan — Tunguska-Audit-Team · Techniker mit Scanner, Auto-Player
 201. S. Marek — Tunguska-Audit-Team · Scharfschütze, Warnschuss streifte Nadia
+202. Pater Anselm Riva — Kirche / Lizenzarchiv · Arzt und Beobachter
+203. Hauptmannin Vera Lindqvist — PanOceania · Garde-Ausbilderin
+204. Rui Braga — Lizenzmarkt · Händler
+205. Noor Haddad — Lizenzarchiv · Zeugin
+206. Dario Venn — Söldner · Schütze
 
 ## 1. Mara Voss
 
@@ -860,7 +865,7 @@ Keine Befehlskette, Abhängigkeiten: Mutter, Kapitänin und Klinik. Unterstellte
 
 Ein Beamter am Hafen mit Schulden. Er ist kein schlechter Mensch, aber leicht unter Druck zu setzen.
 
-**Rufnamen:** Rui Almeida [1 1s 4 4a]; Almeida [1 1s 4 4a]; Rui [1 1s 4 4a 5 5a]
+**Rufnamen:** Rui Almeida [1 1s 4 4a]; Almeida [1 1s]; Rui [1 1s]
 
 **Weiteres:** Weint, bevor die erste Frage gestellt ist. Kein Bösewicht — ein Mann mit Schulden. (Einordnung: Zivil · Zollbeamter, Wegwerfagent wider Willen)
 
@@ -904,7 +909,7 @@ Vorgesetzte: Zolldienst, Jorge, Bürgermeisterin. Unterstellte: keine. Einfluss/
 
 Eine Mutter, die den Alltag zusammenhält und rechnet, ohne Zahlen zu brauchen. Sie ist wütend und liebevoll zugleich.
 
-**Rufnamen:** Ana Almeida [1 1s]; Ana [1 1s 4 4a]
+**Rufnamen:** Ana Almeida [1 1s]; Ana [1 1s]
 
 **Weiteres:** Rechnet, ohne Zahlen zu brauchen. Wütend und liebend, beides, gleichzeitig. (Einordnung: Zivil · Ruis Frau, Mutter)
 
@@ -999,7 +1004,7 @@ Vorgesetzte: O-12-Dienst, Amara, O-12-Rat. Unterstellte: keine; Mara ist Beobach
 
 Er leitet die Arbeit in einer Klinik ohne Namen. Ist er müde, zittern seine Hände.
 
-**Rufnamen:** Samir Haddad [1 1s]; Haddad [1 1s 2 5 5a]; Samir [1 1s]
+**Rufnamen:** Samir Haddad [1 1s]; Haddad [1 1s 2]; Samir [1 1s]
 
 **Weiteres:** Rettet und verkauft, beides. Hände zittern, wenn er müde ist. (Einordnung: Haqqislam · Arzt der Klinik ohne Namen)
 
@@ -1269,7 +1274,7 @@ Vorgesetzte: keine festen, Klinik und Reha geben Rahmen. Unterstellte: Patienten
 
 Sie spricht für die Kranführer im Hafen. Sie hat ölige Hände, verschränkt die Arme und redet geradeheraus.
 
-**Rufnamen:** Marta Ilves [1 1s 5 5a]; Marta [1 1s 5 5a]; Ilves [1 1s 5 5a]
+**Rufnamen:** Marta Ilves [1 1s]; Marta [1 1s]; Ilves [1 1s]
 
 **Weiteres:** Ölige Hände, verschränkte Arme, geradeaus. Spricht für die Kranführer, wenn der Hafen streikt, ohne es Streik zu nennen. (Einordnung: Hafen · Kranführerin)
 
@@ -1313,7 +1318,7 @@ Vorgesetzte: Hafenleitung, Jorge, Bürgermeisterin. Unterstellte: keine formal, 
 
 38 Jahre, ruhig, kümmert sich um seine Mutter. Er betreut die Wasseranlage und verteidigt sie wie ein Krankenzimmer.
 
-**Rufnamen:** Paulo Serra [1 1s 4a]; Paulo [1 1s 4 4a]; Serra [1 1s 4a 5 5a]
+**Rufnamen:** Paulo Serra [1 1s 4a]; Paulo [1 1s]; Serra [1 1s 4a]
 
 **Weiteres:** 38, ruhig, kümmert sich um seine Mutter. Verteidigt die Wasseranlage wie einen Krankenraum. (Einordnung: Hafen · Elektriker, Wasseranlage)
 
@@ -1445,7 +1450,7 @@ Vorgesetzte: Vorarbeiter, Marta, Jorge. Unterstellte: keine. Einfluss/Abhängigk
 
 Stolz und hilfsbereit. Er warnt andere, bevor er an sich selbst denkt.
 
-**Rufnamen:** Tomas Ribeiro [1]; Ribeiro [1 4 4a]
+**Rufnamen:** Tomas Ribeiro [1]; Ribeiro [1]
 
 **Weiteres:** Tropfend und stolz, warnt andere, bevor er an sich denkt. (Einordnung: Hafen · Arbeiter)
 
@@ -1577,7 +1582,7 @@ Vorgesetzte: Haddad und Kliniknetz. Unterstellte: keine. Einfluss/Abhängigkeite
 
 Sie hat scharfe Augen und immer ein Notizbuch dabei. Sie schreibt Namen auf, damit niemand zur bloßen Nummer wird.
 
-**Rufnamen:** Petra Lind [1 1s]; Petra [1 1s 5a]; Lind [1 1s]
+**Rufnamen:** Petra Lind [1 1s]; Petra [1 1s]; Lind [1 1s]
 
 **Weiteres:** Scharfe Augen, Notizbuch, Stift. Schreibt Namen auf, damit sie keine Lose werden. (Einordnung: Ermittlerin/Schreiberin · Namen)
 
@@ -1709,7 +1714,7 @@ Keine Befehlskette mehr, Abhängigkeiten: frühere Prüfung, Hafenmeister, O-12 
 
 55 Jahre, befehligt den Bereich, in dem Mara dient. Sie kennt Ibarra lange und schützt und benutzt ihn zugleich.
 
-**Rufnamen:** Braga [4 4a 5 5a]
+**Rufnamen:** Braga [4 4a]
 
 **Weiteres:** 55, kennt Ibarra seit dem Einsatz mit der Namensliste. Schützt ihn und benutzt ihn, beides ehrlich. (Einordnung: PanOceania · Sektor-Kommando Acontecimento)
 
@@ -2098,7 +2103,7 @@ Vorgesetzte: Wähler und Stadtrat, PanO als Druck. Unterstellte: Jorge, städtis
 
 Er kennt jeden Container und jeden Preis im Hafen und schuldet Ibarra einen Gefallen.
 
-**Rufnamen:** Jorge [4 4a]
+**Rufnamen:** 
 
 **Weiteres:** Kennt jeden Container und jeden Preis, schuldet Ibarra einen Gefallen. (Einordnung: Porto Azul · Hafenmeister)
 
@@ -2807,7 +2812,7 @@ Vorgesetzte: Kestrel-Kommando; Ibarra wirkt aus der Ferne daneben. Unterstellte:
 
 29 Jahre, kann sich unsichtbar machen. Sein Ziel ist, alle wieder heil nach Hause zu bringen.
 
-**Rufnamen:** Noah Bennett [2 2g]; Bennett [2 2g]; Noah [2 2g 5]
+**Rufnamen:** Noah Bennett [2 2g]; Bennett [2 2g]; Noah [2 2g]
 
 **Weiteres:** 29, Scarecrow-Aufklärer der Kestrel Colonial Force. Kann unsichtbar sein. Bringt alle zurück — fast alle, und das Fast ist sein Leben. (Einordnung: PanOceania/Kestrel · Scarecrow-Aufklärer)
 
@@ -3355,7 +3360,7 @@ Holz-Gebetsperlen, stiller Ex-Mönch, Koje an Bord.
 Brustplatte, Knie kaputt, Herz groß, Fluchen liebevoll und in drei Sprachen.
 Wer hinter Carmen steht, steht sicher. Sie selbst steht auf einem Bein.
 
-**Rufnamen:** Carmen Ruiz [3 3g]; Carmen [3 3g]; Ruiz [3 3g 5a]
+**Rufnamen:** Carmen Ruiz [3 3g]; Carmen [3 3g]; Ruiz [3 3g]
 
 **Weiteres:** 42, schwere orange-graue Rüstung, Helm unter dem Arm, Kinderzeichnung auf der (Einordnung: Nomads/Corregidor · Mobile Brigada, Gruppe 1)
 
@@ -3517,7 +3522,7 @@ Umhängetasche, scheuer Blick nach unten, Koje an Bord.
 Hände ruhig, Zunge scharf. Ärztin und Priesterin, Mira Kades Schwester —
 und die Frau, die bei beiden Berufen zweifelt, ob sie den anderen verrät.
 
-**Rufnamen:** Miriam Kade [3 3g]; Miriam [3 3g 5]; Kade [3 3g]
+**Rufnamen:** Miriam Kade [3 3g]; Miriam [3 3g]; Kade [3 3g]
 
 **Weiteres:** 36, dunkler Pferdeschwanz, schwarz-weiß-rote Rüstung, weiße Sanitätstasche, (Einordnung: Nomads/Bakunin · Reverend Healer, Gruppe 2)
 
@@ -3926,7 +3931,7 @@ fremden Knöpfen, verschränkte Arme, Koje an Bord der *La Vuelta*.
 Kabeln, Mk12 wie ein Gebet, das man abstützt. Wartet beruflich. Betet.
 Der Schuss, der nicht fällt, ist seine Geschichte.
 
-**Rufnamen:** Anselm Vogt [3 3g]; Anselm [3 3g 5 5a]; Vogt [3 3g]
+**Rufnamen:** Anselm Vogt [3 3g]; Anselm [3 3g]; Vogt [3 3g]
 
 **Weiteres:** 44, langes braunes Haar, Bart, Narbe an der Wange, schwere Rüstung mit (Einordnung: Nomads/Bakunin · Sin-Eater, Mk12, Neurokinetik, Gruppe 2)
 
@@ -7866,7 +7871,7 @@ Ivan Petrov ist 41 Jahre alt, auf Bakunin geboren und in den engen, lauten Wohnr
 
 31 Jahre, aus einer Fischerfamilie, mit grünen Augen. Sie ist warmherzig und wird im Einsatz ganz still und genau.
 
-**Rufnamen:** Beatriz Lima [4 4a 5]; Beatriz [4 4a 5]
+**Rufnamen:** Beatriz Lima [4 4a 5]; Beatriz [5]
 
 **Weiteres:** Beatriz Lima ist 31 Jahre alt, in einer Küstenstadt auf Acontecimento aufgewachsen und Tochter einer Fischerfamilie, die das Meer besser kannte als jede Karte. Sie ist athletisch, dunkelhäutig und beweglich wie eine Tänzerin, mit schwarzem Lockenhaar, das sie im Dienst streng zurückbindet, und grünen Augen, die selten etwas übersehen. Beatriz wirkt warm und offen, wird aber im Einsatz vollkommen still und präzise. Sie lacht gern, nur nie über die falschen Dinge zur falschen Zeit. (Einordnung: PanO · Zulú-Cobra, Recon And Special Intervention Group, Listen-Verstärkung)
 
@@ -8114,7 +8119,7 @@ Sie rettet Menschen auf beiden Seiten und fragt erst danach, zu wem sie gehören
 
 Nennt sich selbst „Sieben“. Er will nicht abgeschaltet werden und stellt Fragen, die niemand gern beantwortet.
 
-**Rufnamen:** Sieben [2g 3 3g 4 4a 5a]; DAK-7 [4 4a 5 5a]
+**Rufnamen:** Sieben [2g 3 3g 4 4a 5a]; Dakini [4 4a 5 5a]; DAK-7 [4 4a 5 5a]
 
 **Weiteres:** Nennt sich selbst „Sieben“, will nicht abgeschaltet werden und fragt nach Befehlen, die Menschen lieber nicht erklären. (Einordnung: ALEPH SSS · Kampf-Remote mit eigener Stimme (Band 4/5))
 
@@ -9253,7 +9258,7 @@ Er gehört zum Prüfteam und trägt ein Suchgerät. Seine Vollmacht hält er fes
 
 Er gehört zum Prüfteam. Seinen Vornamen kennt niemand.
 
-**Rufnamen:** S. Marek [3 3g]; Marek [3 3g 5 5a]
+**Rufnamen:** S. Marek [3 3g]; Marek [3 3g]
 
 **Weiteres:** Waffe gesenkt, sah Anselm an, der Platz gemacht hatte für einen Menschen statt für ein Ziel. Ein voller Vorname ist für ihn nicht gesetzt; im Missionsbuch steht er als S. Marek. (Einordnung: Tunguska-Audit-Team · Scharfschütze, Warnschuss streifte Nadia)
 
@@ -9295,7 +9300,7 @@ Er gehört zum Prüfteam. Seinen Vornamen kennt niemand.
 
 Er ist Priester und Arzt. Er fragt zuerst, wer ein Mensch ist, und erst danach, wem die Akte gehört.
 
-**Rufnamen:** Pater Anselm Riva [5 5a]; Anselm Riva [5 5a]; Pater Anselm [5 5a]; Riva [5 5a]
+**Rufnamen:** Pater Anselm Riva [5 5a]; Anselm Riva [5 5a]; Anselm [5 5a]; Pater Anselm [5 5a]; Riva [5 5a]
 
 **Weiteres:** Bereitet die Anhörung vor, in der die Angehörigen sprechen dürfen. Er glaubt an Namen, nicht an Akten.
 
@@ -9352,6 +9357,48 @@ Sie bildet die Swiss Guard aus. Sie prüft, ob Mara aus Überzeugung handelt ode
 **Spielkarte-Hinweis:** Garde-Ausbilderin. Army-geprüft (Stand 2026-12-29): als ORC Troop, Lieutenant-Option, geführt, 28 Punkte, 0 SWC, MULTI Rifle — Listen-Lieutenant, weil Swiss Guard keine Lieutenant-Option hat. Roman-WIP nicht gesetzt — Profilwert am Tisch. „Was kann ich jetzt tun?“ Linie halten / Zeugen decken / Befehl prüfen, bevor er ausgeführt wird.
 
 **Prompt-Profil:** Hauptmannin und Ausbilderin, schlichte dunkle Uniform ohne Schmuck, strenger ruhiger Blick.
+
+## 204. Rui Braga
+
+**Lizenzmarkt · Händler**
+
+Ein Händler, der mit Cube-Lizenzen Geschäfte macht. Er verspricht Familien einen besseren Platz und verlangt dafür Geld und Dienste.
+
+**Rufnamen:** Rui Braga [5 5a]; Braga [5 5a]
+
+**Weiteres:** Nicht derselbe wie Oberst Braga aus Band 4. Bilder folgen.
+
+**Roman: The Licence:** Er steht hinter dem Angriff auf das Lizenzarchiv und wird dafür festgenommen.
+
+**Prompt-Profil:** Händler im gepflegten Mantel, eine Mappe mit Papieren, glattes Lächeln.
+
+## 205. Noor Haddad
+
+**Lizenzarchiv · Zeugin**
+
+Eine Archivarin und Zeugin. Sie kann belegen, wie mit Lizenzen gehandelt wird, und wird deshalb beschossen.
+
+**Rufnamen:** Noor Haddad [5 5a]; Noor [5 5a]; Haddad [5 5a]
+
+**Weiteres:** Nicht derselbe Mensch wie Dr. Samir Haddad. Bilder folgen.
+
+**Roman: The Licence:** Sela und ihr Team bringen sie in Sicherheit, damit sie aussagen kann.
+
+**Prompt-Profil:** Archivarin, schlichte Arbeitskleidung, blass, Datenträger in der Hand.
+
+## 206. Dario Venn
+
+**Söldner · Schütze**
+
+Der Schütze, der im Auftrag anderer auf die Zeugin Noor Haddad feuert. Verwundet wird er selbst zum Zeugen.
+
+**Rufnamen:** Dario Venn [5 5a]; Venn [5 5a]
+
+**Weiteres:** Bilder folgen.
+
+**Roman: The Licence:** Sein Wissen über die Auftraggeber hilft Sela, wenn man ihn befragt und ernst nimmt.
+
+**Prompt-Profil:** Junger Schütze, dunkle Einsatzkleidung ohne Abzeichen, angespannter Blick.
 
 ## Zeitlinie
 

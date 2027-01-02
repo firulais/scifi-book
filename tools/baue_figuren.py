@@ -2,7 +2,7 @@
 """Namen-Overlay (KONZEPT-NAMEN-OVERLAY.md): je Romanseite ein Datenfile aus dem
 Charakterbuch, Ausweisbilder verkleinern, Skripte in die Seiten einhängen.
 Läuft am Ende von tools/baue.py. Prüfen: python3 tools/baue_figuren.py --pruefen"""
-import hashlib, html, json, re, sys, unicodedata
+import collections, hashlib, html, json, re, sys, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -17,6 +17,9 @@ SEITEN = {"1": "roman", "1s": "roman-shasvastii", "2": "roman2", "2g": "roman2-s
 # Statisten, die mit dem Vor- oder Nachnamen einer Figur beginnen: nie markieren.
 SPERRE = ["June Park", "Ines Duarte", "Tomas Brek", "Elias Rocha", "Emil Rahn", "Emil Vargas", "Sara Lindqvist", "Sofia Lindqvist",
           "Rafael Okonkwo", "Herr Okafor", "Samuel Okafor", "Ana Tavares", "Miriam Santos",
+          "Tomas Ilves", "Mira Ilves", "Marta Ilves", "Elias Roth",
+          "Rui Correia", "Rui Tavares", "Rui Costa", "Manuel Ribeiro", "Tomás Ribeiro", "Beatriz Costa",
+          "Jorge Almeida", "Paulo Ferreira", "Carla Nunes", "Yusuf Brenner", "Mira Kade", "Mila Orlov", "Sieben Punkte", "Ilse Brandt", "Filipe Andrade", "Tiago Mendes",
           "Sieben Jahre", "Sieben Tage", "Sieben Minuten", "Sieben Stunden"]
 
 
@@ -72,6 +75,46 @@ TITEL = ("Dr.", "Die", "Hauptmann", "Hauptmännin", "Hauptmannin", "Leutnant", "
 def initialen(name):
     woerter = [re.sub(r"[^\w]", "", w) for w in name.split(",")[0].split() if w not in TITEL]
     return "".join(w[0] for w in woerter if w)[:2]
+
+
+ANREDEN = {"Herr", "Frau", "Dona", "Doktor", "Kommandant", "Kommandantin", "Pater", "Schwester", "Generalin",
+           "Oberst", "Hauptmann", "Leutnant", "Sergeant", "Korporal", "Inspektor", "Inspektorin", "Händler",
+           "Madame", "Tante", "Oma", "Sohn", "Freund", "Freundin", "Enkel", "Familie", "Leutnantin", "Lieutenant",
+           "Oberstin", "Anführerin", "Vorgesetzter", "Rekrut", "Bruders"}
+# Hauptwörter und Satzanfänge, die neben Namen stehen und keine Namen sind
+KEIN_NAME = {"Beziehung", "Subjekt", "Belastung", "Audit", "Druckmittel", "Natürlich", "Kopiert", "Frag", "Holt", "Bring",
+             "Bringt", "Trag", "Rechts", "Plus", "Prozent", "Berechtigung", "Gib", "Schlichtet", "Durchschaut",
+             "Wasser", "Brot", "Medizin", "Zugang", "Gerüchte", "Ausgänge", "Zeiten", "Posten", "Patienten", "Schritte",
+             "Alarm", "Seife", "Handschellen", "Zustimmung", "Beobachtungen", "Berührungen", "Sätze", "Ampullen",
+             "Punkte", "Lichtjahre", "Stopp", "Vergebung", "Mutters", "Agenda", "Blickkontakt", "Schnitte"}
+
+
+def namensvettern(text, formen, voll):
+    """Kurzname neben einem fremden Namensteil („Rui Braga“ für „Braga“) = wahrscheinlich ein anderer Mensch.
+
+    formen: Kurzform -> Nr der Karte, voll: Nr -> Namensteile der Karte. Liefert {Fund: Anzahl}."""
+    klein = set(re.findall(r"\b[a-zäöüß]{2,}\b", text))
+    gesamt = collections.Counter(re.findall(r"\b[A-ZÄÖÜ]\w+", text))
+    mit_artikel = collections.Counter(re.findall(
+        r"\b(?:[Dd](?:er|ie|as|en|em|es)|[Ee]in(?:e|en|em|er)?|[Ii]m|[Aa]m|[Zz]um|[Zz]ur|[Vv]om|[Bb]eim) ([A-ZÄÖÜ]\w+)", text))
+
+    def ist_name(w):
+        return (w not in ANREDEN and w not in KEIN_NAME and w.lower() not in klein and gesamt[w]
+                and mit_artikel[w] / gesamt[w] < 0.04)
+
+    # erst die Sperre und die vollen Rufnamen entfernen, wie figuren.js: längster Treffer zuerst
+    for s in sorted(SPERRE + [f for f in formen if " " in f], key=len, reverse=True):
+        text = text.replace(s, "·")
+    funde = collections.Counter()
+    for form, nr in formen.items():
+        if " " in form:
+            continue
+        muster = rf"(?<![\w-])(?:([A-ZÄÖÜ][a-zäöüéèáíóúñç]+) )?{re.escape(form)}(?![\w-])(?=(?: ([A-ZÄÖÜ][a-zäöüéèáíóúñç]+)(?![\w-]))?)"
+        for vor, nach in re.findall(muster, text):
+            for w, fund in ((vor, f"{vor} {form}"), (nach, f"{form} {nach}")):
+                if w and w not in voll[nr] and formen.get(w) != nr and ist_name(w):
+                    funde[fund] += 1
+    return funde
 
 
 def figurenliste(bilder):
@@ -197,6 +240,12 @@ def main():
                 formen[f] = nr
             if eigene or nr in chips:
                 daten[nr] = {"n": name.split(",")[0], "r": rolle, "t": text, "b": bilder.get(nr, "")}
+        absaetze = " | ".join(re.sub(r"<[^>]+>", " ", a) for a in re.findall(r"<p\b[^>]*>(.*?)</p>", s, re.S))
+        voll = {nr: set(re.findall(r"[\w-]+", name)) for nr, name, *_ in figuren}
+        vettern = namensvettern(html.unescape(absaetze), formen, voll)
+        if vettern:
+            print(f"  NAMENSVETTERN {seite}: " + ", ".join(f"{f} ({n})" for f, n in vettern.most_common())
+                  + " — Rufnamen oder SPERRE prüfen")
         js = ("window.FIGUREN_DATEN=" + json.dumps({"figuren": daten, "formen": formen, "sperre": SPERRE},
               ensure_ascii=False, separators=(",", ":"), sort_keys=True) + ";\n")
         (ROOT / f"docs/assets/figuren-{k}.js").write_text(js, encoding="utf-8")
