@@ -130,83 +130,57 @@ Unten stand June bei der Wiege. Oben hielt Mara die Treppe. Sela musste entschei
 
 ## 232
 
-Dakini schoss sparsam und genau. Seixas’ Leute versuchten es noch einmal, diesmal durch die Lagerhäuser und im Schutz von Rauch. Sela und Dakini hielten die Treppe von oben, Mara von unten.
+Diesmal kamen Seixas' Leute durch die Lagerhäuser, im Schutz von Rauch. Dakini sah nichts mehr und sagte das auch.
 
-Sela meldete wieder jeden Verletzten. „Mann am Container, ins Bein getroffen, lebt. Junge mit Gewehr, weint, lebt und heißt Tiago.“
+Sela zog eine Lampe vom Dach und warf sie in den Hof. Plötzlich standen fünf Männer im Licht und blinzelten. „Nach Hause“, rief Sela. „Jetzt. Wir haben euch gesehen.“
 
-„Du meldest sie wie das Wetter“, sagte Dakini.
-
-„Das Wetter hat keine Mutter“, sagte Sela. „Diese Leute schon.“
-
-Als der Hof leer war, sah Mara zu ihr herauf und nickte. Zwei Frauen auf verschiedenen Seiten derselben Tür.
-
-„Schön“, sagte Dakini. „Und teuer.“
-
-„Immer beides“, sagte Sela. „Und jetzt die Namen aufschreiben, bevor Seixas aus diesen Leuten bloße Nummern macht.“
+Drei gingen sofort. Zwei brauchten einen Schuss vor die Füße. „Die Lampe war Klinikeigentum“, meldete Prisha von unten. „Ich schreibe sie dir auf.“
 
 **[Weiter → 237]**
 
 ## 233
 
-Kian durchsuchte den Hafen ein zweites Mal. In einem Schuppen fand er noch eine Liste der Käufer. Er sah die Boote mit den falschen Farben und den Wagen mit den Rechnern.
+Beim zweiten Gang durch den Hafen fand Kian, was er beim ersten übersehen hatte: Auf dem Wagen mit den Rechnern lief eine Uhr. Sie zählte rückwärts bis Mitternacht.
 
-„Tiago, Nelson Tavares und der Anwalt Filipe Coutinho“, meldete er. „Und der Fischer Moniz, der seine Familie versteckt und trotzdem Kaffee kocht.“
+„Dann löschen sie alles“, flüsterte er. „Auch wenn niemand einen Knopf drückt.“
 
-„Du sammelst Menschen“, sagte Milo.
-
-„Ohne Namen wäre alles nur Ware“, sagte Kian.
-
-Sela las die Liste. Seixas verkaufte mehr als eine Lizenz. Er wollte, dass Rückkehr nur noch etwas für Reiche ist und dass Liebende ewig warten müssen. Kian hatte keinen Schuss abgegeben, aber Zeugen geschaffen. In Porto Azul waren Zeugen gefährlicher als Gewehre.
-
-„Markiere alles“, sagte Sela. „Wenn Seixas etwas löscht, dann vor Publikum.“
+Neben dem Wagen saß ein junger Mann und weinte. Er sollte Wache halten und hatte seit zwei Tagen nichts gegessen. Kian legte ihm wortlos einen Riegel hin und verschwand. Der Junge sah sich lange um. Dann aß er und schlug keinen Alarm.
 
 **[Weiter → 237]**
 
 ## 234
 
-Prisha kümmerte sich um Patienten und Geräte. „Herr Adebayo, eine Krücke ist keine Schande“, sagte sie. „Und du, Generator, hältst durch.“
+Im Keller wurde es eng. Immer mehr Leute aus dem Hafenviertel suchten Schutz, und Prisha brauchte jedes Bett.
 
-Sela trug Patienten und hielt Lampen. Eine alte Frau fragte, ob ALEPH auch Seelen speichere. „Wir speichern Erinnerungen“, sagte Sela. „Für Seelen sind Sie zuständig. Ich passe nur auf, dass niemand sie verkauft.“
+Nur Linas Wiege stand frei in der Mitte. „Wir könnten sie in die Ecke schieben“, schlug Sela vor.
 
-Im Keller stand June neben Linas Wiege. Prisha prüfte die Werte und den neuen Körper. „Technisch ist alles bereit“, sagte sie. „Aber nichts ist richtig, solange niemand Lina gefragt hat.“
+June stellte sich davor. „Sie ist keine Kiste.“
 
-„Sie sind auch zurückgekommen“, sagte June zu Sela. „Sie wissen, wie das ist.“
-
-„Ja. Darum lasse ich nicht zu, dass man sie einschaltet wie ein Gerät, nur weil eine Rechnung bezahlt ist.“
-
-Prisha schrieb in die Akte: *Die Patientin ist eine Person. Vor der Rückkehr fragen.*
+Sela nickte und räumte stattdessen die Schränke aus. Eine alte Frau setzte sich neben die Wiege und begann leise, ihr vom Wetter zu erzählen. „Falls sie doch zuhört“, sagte sie.
 
 **[Weiter → 237]**
 
 ## 235
 
-Milo verhandelte wieder freundlich und unnachgiebig. Seixas’ Anwalt legte Verträge auf den Tisch, Pater Benedikt die Liste der Patienten.
+Diesmal hatte der Anwalt Filipe Coutinho ein neues Papier dabei: Eine Anhörung sei unnötig, weil die Eigentümerin, eine Stiftung, nicht erschienen sei.
 
-„Meine Auftraggeber bieten Rechtssicherheit“, sagte Coutinho.
+„Dann soll sie erscheinen“, sagte Milo. „Wer sitzt darin?“
 
-„Die Kirche kümmert sich um die Menschen“, sagte Benedikt.
+Coutinho blätterte. „Das ist vertraulich.“
 
-„Und ALEPH bietet Zeugen“, sagte Milo. „Alles hier wird aufgezeichnet. Heimlich verkaufen geht nicht mehr.“
-
-Sela stand an der Wand. Ein ordentliches Verfahren ist langsam und trocken, aber schwer aufzuhalten. Sie dachte an Mara auf der Treppe und an Lina in der Wiege, die von all dem nichts wusste.
-
-„Es wird eine Anhörung geben“, sagte Benedikt. „Die Lebenden werden gehört, die Gespeicherte wird gefragt, und die Käufer schweigen.“
-
-Coutinho packte seine Papiere ein. „Sehen Sie“, sagte Milo, „ein Verfahren schützt sogar Sie vor Ihrem Auftraggeber.“
+„Eine Eigentümerin ohne Gesicht.“ Pater Benedikt schrieb das ins Protokoll. Coutinho wollte den Satz streichen lassen, und Benedikt unterstrich ihn. Damit war die Anhörung eröffnet, ob die Stiftung wollte oder nicht.
 
 **[Weiter → 237]**
 
 ## 236
 
-Seixas bot Sela eine Abkürzung an. „Ihre Einheit bekommt die Liste der Käufer“, sagte er. „Lina Park wacht auf, und ALEPH kann zeigen, wie gut sein Programm für die Rückkehr ist. Sie müssen nur eine Stunde wegsehen, während meine Leute kopieren. Es sind ja nur Daten.“
+Seixas rief noch einmal an. Diesmal bot er nichts für die Einheit. „Ich weiß, dass auf Ihrer Marke kein Name steht“, sagte er. „In meinen Daten liegt Ihr altes Leben. Wer Sie waren. Eine Stunde wegsehen, und Sie bekommen es.“
 
-„Nur Daten?“, sagte Sela. „Lina Park lacht, wenn June müde ist. Sie ist stur. Sie hat Angst vor engen Räumen. Sie will nur zurückkommen, wenn sie noch sie selbst sein darf. Was davon kopieren Ihre Leute?“
+Sela antwortete nicht sofort. Die Frage saß genau dort, wo es wehtat.
 
-„Für eine Maschine sind Sie sehr gefühlvoll.“
+Dakini sah sie an und schwieg.
 
-„Ich bin ein Mensch mit einem neuen Körper“, sagte Sela. „Und gefühlvoll gehört bei mir zum Dienst.“
-
-Denis hatte alles aufgezeichnet. „Angebot abgelehnt“, sagte Sela. „Aber danke für die Aufnahme. Zeugen sind in Porto Azul sehr wichtig.“ Draußen fielen wieder Schüsse.
+„Wenn es mein Leben ist, gehört es Ihnen nicht“, sagte Sela schließlich. „Abgelehnt.“ Denis hatte jedes Wort aufgenommen. Ihre Hände zitterten noch, als die Schüsse wieder begannen.
 
 **[Weiter → 237]**
 
@@ -367,59 +341,45 @@ June stand am Fenster. „Fremde kennen jetzt ihren Namen“, sagte sie. „Sch�
 
 ## 245
 
-Im Keller der Klinik wurde die Anhörung nach dem Recht der Kirche abgehalten. Benedikt leitete sie, Milo schrieb das Protokoll, und June sprach. Sie erzählte von Linas Lachen und ihrem Versprechen: nur zurückzukommen, wenn sie noch sie selbst sein durfte. „Sie ist kein Grundstück. Sie ist meine Frau.“
+Die Anhörung begann bei Notlicht. June war als Erste dran. Sie sagte nur zwei Sätze, dann versagte ihre Stimme.
 
-Seixas’ Anwalt hielt seine Verträge dagegen und verlor. In Junes Sätzen kamen Menschen vor, in seinen Verträgen nur Nummern.
+Mara trat von der Tür nach vorn. „Ich habe geschossen“, sagte sie. „Lina hat mich darum gebeten, damit sie gespeichert wird und nicht verloren geht. Wer über sie verfügen will, soll das zuerst hören.“
 
-Sela stand als Zeugin an der Wand. ALEPH hatte sie damals gefragt, ob sie dienen wolle. Niemand hatte gefragt, ob sie bereit sei, wieder sie selbst zu sein. Lina sollte es besser haben.
-
-„Die Lebenden werden gehört“, sagte Benedikt. „Die Gespeicherte wird gefragt. Die Käufer schweigen.“ Milo und Denis schrieben es auf. Sela merkte es sich an der Stelle in ihr, an der sie noch träumen konnte.
+Seixas' Anwalt fragte, ob das in den Verträgen stehe. „Nein“, sagte Benedikt. „Darum steht es jetzt im Protokoll. Lina wird gefragt, und bis dahin wird nichts verkauft.“
 
 **[Weiter → 249]**
 
 ## 246
 
-Sela bot den Schutz von ALEPH an. Milo trug das Angebot vor: ein sicheres Verfahren, der beste neue Körper, keine Stiftung und kein Seixas. Dafür wollte ALEPH die Aufsicht und die Daten.
+Sela rief ihre eigene Zentrale an und bot June an, was ALEPH geben konnte: Wachen vor der Tür, den besten neuen Körper und einen Platz, an dem Seixas sie nie fände.
 
-Das Angebot war fair, und gerade darum war es gefährlich. June hörte mit gefalteten Händen zu.
+June hörte bis zum Ende zu. „Und wer besitzt den Schlüssel zu diesem Platz?“
 
-„Und wenn Lina Nein sagt?“, fragte sie. Milo zögerte. „Dann ist es Nein“, sagte Sela. „Auch zu ALEPH. Auch zu mir.“
+Sela hätte gern „Sie“ gesagt. „ALEPH“, sagte sie.
 
-„Sicherheit gegen Aufsicht“, sagte Prisha leise. „Man muss den Preis kennen, bevor man ihn zahlt.“
-
-Seixas konnte nun nicht mehr behaupten, es gebe nur seinen Weg. Aber auch dieser Weg hatte Fesseln, nur gut gepolsterte. Ob Lina sie tragen wollte, durfte nur Lina entscheiden.
+June nickte. „Danke, dass Sie nicht gelogen haben. Legen Sie das Angebot auf den Tisch. Nehmen oder liegen lassen wird Lina.“
 
 **[Weiter → 249]**
 
 ## 247
 
-Sela befahl den Angriff auf den Wagen mit den Rechnern, bevor Seixas alles löschte. Es wurde kurz, laut und hässlich. Kian führte durch die Schatten, Dakini deckte von oben, Hedda und Mara kamen über die Boote.
+Sela wartete nicht auf Verstärkung. Sie rannte mit Dakini direkt über die offene Mole.
 
-Ein junger Mann wurde verletzt. „Ich heiße Tiago“, weinte er. „Ich wollte nur das Boot fahren.“
+Der erste Wächter warf seine Waffe weg, als er die Kampfmaschine sah. Der zweite schlug auf den roten Schalter am Wagen. „Er löscht!“, schrie Kian.
 
-Sela kniete neben ihm, während Prisha ihn versorgte. „Dann kommst du als Zeuge nach Hause“, sagte sie.
-
-Der Wagen gehörte ihnen, mit Verträgen, Löschbefehlen und Käuferliste. „Keine Toten“, meldete Dakini. „Drei Verletzte, alle mit Namen.“
-
-„Befehl ausgeführt“, sagte Milo. „Jetzt muss er nur noch richtig gewesen sein.“
-
-„Das entscheidet sich damit, was wir mit den Namen tun“, sagte Sela. Der Hafen wurde wieder ruhig.
+Sela riss das Kabel mit beiden Händen heraus. Ihre Handflächen rauchten. Auf dem Bildschirm stand noch die halbe Käuferliste, dann wurde er dunkel. „Den Rest hat die Platte“, sagte Dakini und klemmte sie sich unter den Arm.
 
 **[Weiter → 249]**
 
 ## 248
 
-Sela gab die Beweise keiner Behörde, sondern June. Alles wurde in ein Notizbuch von Denis kopiert. Milo war Zeuge, und Prisha versiegelte es.
+Sela nahm den Speicher mit den Beweisen und gab ihn June. „Die Akte gehört denen, die es betrifft.“
 
-„Die Akte gehört denen, die es betrifft“, sagte Sela. „ALEPH und die Kirche bekommen Kopien. Seixas bekommt nichts. Und Lina bekommt das Original, wenn sie aufwacht.“
+June drehte das kleine Ding in den Fingern. „Und wenn Seixas weiß, dass ich es habe?“
 
-June lachte erschrocken und frei. „Sie geben mir Macht. Wissen Sie, wie gefährlich das ist?“
+Daran hatte Sela zu spät gedacht. „Dann wird er zu Ihnen kommen.“
 
-„Ja“, sagte Sela. „Darum gebe ich sie Ihnen und nicht mir.“
-
-„Unsere Zentrale wird Fragen stellen“, sagte Milo. „Dann antworten wir mit Namen.“
-
-Kian meldete, dass Seixas’ Boote ablegten, ohne den Cube und ohne die Lizenz. Benedikt betete, und Mara stand an der Tür. Im Keller wurde es still. Nur eine Frage war jetzt wichtig: Was will Lina Park?
+Denis schob sein Notizbuch über den Tisch. „Dann gibt es eben zwei.“ Milo begann, ein drittes abzuschreiben. June lachte zum ersten Mal an diesem Tag.
 
 **[Weiter → 249]**
 
@@ -445,49 +405,33 @@ Prisha sah auf die Werte. „Wir können Linas Stimme bald wecken“, sagte sie.
 
 ## 250
 
-Sela veröffentlichte weiter die Liste der Zeugen und die Klauseln. Zeitungen, Kirchenämter und Familien meldeten sich. Viele schrieben: *Bei uns war es auch so.*
+Die Antworten rissen nicht ab. Gegen Morgen standen Leute vor der Klinik, mit Fotos und Namen auf Zetteln. Sie fragten, ob ihre Angehörigen auch auf einer Liste stünden.
 
-„Es wird laut da draußen“, sagte Dakini.
+Sela hatte mit Zeitungen gerechnet, nicht mit einer Mutter in Hausschuhen.
 
-„Gut. Die Stille war Seixas’ Ware.“
-
-Ibarra verlangte, die Einheit solle damit aufhören. Milo antwortete sehr höflich: „Wenn Ihnen das peinlich ist, Herr Ibarra, dann ist das eine Auskunft und keine Störung.“
-
-June sah die Menschen im Hafen, die jetzt Linas Namen kannten. „Schützt sie das, oder nimmt man ihr etwas weg?“
-
-„Beides kann sein“, sagte Sela. „Darum muss sie selbst entscheiden, was ihr Name jetzt bedeutet.“
+Milo stellte einen Tisch vor die Tür und begann aufzuschreiben. „Ich verspreche nichts“, sagte er jedem. „Aber ich lese nach.“ Am Mittag war sein Heft voll.
 
 **[Weiter → 255]**
 
 ## 251
 
-Benedikt führte die Anhörung langsam und förmlich zu Ende. Die Lebenden wurden gehört, und die Käufer mussten schweigen. Milo und Denis schrieben mit. June sprach von Linas Lachen und ihrem Versprechen.
+Am Ende der Anhörung fragte Benedikt, ob noch jemand sprechen wolle. Niemand meldete sich. Dann hob Frau Moniz die Hand.
 
-Seixas’ Anwalt hielt noch einmal seine Verträge dagegen und verlor.
+„Ich kenne die Frau im Speicher nicht“, sagte sie. „Aber ich habe für ihre Leute gekocht. Wenn man sie verkaufen kann, kann man mich auch verkaufen.“
 
-Sela stand an der Wand. Niemand hatte sie damals gefragt, ob sie bereit sei, wieder sie selbst zu sein. Lina sollte es besser haben.
-
-„Die Gespeicherte wird gefragt“, sagte Benedikt.
-
-Draußen wartete Seixas mit Booten und Papieren. Drinnen lag eine Person in einer Wiege. Das Verfahren hatte den Handel noch nicht besiegt. Aber der Handel konnte nicht mehr im Stillen geschehen.
+Benedikt ließ den Satz wörtlich aufschreiben. Dann stellte er fest: Über Lina Park wird nicht verfügt, bevor sie selbst gehört wurde. Seixas' Anwalt legte keinen Einspruch ein.
 
 **[Weiter → 255]**
 
 ## 252
 
-Sela verhandelte mit ihrer eigenen Zentrale so hart wie mit Seixas. Schutz ja, Aufsicht nein. Ein neuer Körper ja, ein Vorbild für andere Fälle nur, wenn Lina zustimmt. Die Daten nur als Beweis und nie als Ware.
+Das Gespräch mit der Zentrale dauerte eine Stunde. Dreimal bot ALEPH eine „begleitende Beobachtung“ an, jedes Mal mit einem neuen Namen. Dreimal sagte Sela Nein.
 
-Milo hörte zu und schrieb nichts auf. „Die Zentrale wird Fragen stellen“, sagte er.
+Beim vierten Mal blieb ein Satz übrig: *Schutz auf Wunsch der Person, jederzeit widerrufbar.*
 
-„Dann antworten wir mit Namen“, sagte Sela. „Lina Park entscheidet. June Park hört zu. Denis hat geblutet. Mara hat die Tür gehalten.“
+„Lies das noch einmal“, sagte Prisha. „Wo ist der Haken?“
 
-Prisha nickte. „Du hast den Preis gesenkt. Abgeschafft hast du ihn nicht.“
-
-„Mehr kann ein Angebot nicht leisten. Man muss es ablehnen können, sonst ist es Erpressung.“
-
-June sah sie an. „Dann darf Lina auch Nein sagen. Zu ALEPH, zu Ihnen und, wenn es sein muss, zu mir.“
-
-„Auch zu mir“, sagte Sela.
+Sela las. „Dass ich dafür bürge. Mit meinem Posten.“
 
 **[Weiter → 255]**
 
@@ -507,17 +451,11 @@ Sela sah zu Mara, June und Denis. „Gut“, sagte sie. „Jetzt fragen wir Lina
 
 ## 254
 
-Sela gab die Beweise June. Alles stand in einem Notizbuch von Denis, Milo war Zeuge, und Prisha versiegelte es.
+Bevor Sela die Beweise übergab, fragte sie: „Wollen Sie das überhaupt haben?“
 
-„Die Akte gehört denen, die es betrifft“, sagte Sela. „ALEPH und die Kirche bekommen Kopien, Seixas bekommt nichts. Lina bekommt das Original, wenn sie aufwacht. Oder wenn sie sich dagegen entscheidet.“
+June überlegte lange. In dem Buch stand, was man für ihre Frau geboten hatte. „Nein“, sagte sie. „Aber ich will nicht, dass ein anderer es hat.“
 
-June hielt das Buch fest. „Wissen Sie, wie gefährlich es ist, mir diese Macht zu geben?“
-
-„Ja“, sagte Sela. „Darum gebe ich sie Ihnen und nicht mir.“
-
-Kian meldete, dass Seixas’ Boote ablegten. „Ich mag diesen Ausgang“, sagte Dakini. „Er riecht nach Papier und Meer.“
-
-Im Keller wurde es still. Jetzt zählte nur noch eine Frage: Was will Lina Park?
+Sie schlug das Buch nicht auf. Sie wickelte es in Linas alten Schal und legte es neben die Wiege. „Das macht sie selbst auf“, sagte June. „Oder keiner.“
 
 **[Weiter → 255]**
 
@@ -766,17 +704,13 @@ June ging an ihnen vorbei, müde und aufrecht. „Was immer Lina entscheidet, ih
 
 ## 269
 
-Milo schloss das Verfahren und die Liste der Zeugen ab. Anhörung, Übertragung, Klauseln und Käufer standen nun in den Akten. Benedikt unterschrieb, dann Priya Sen aus dem Archiv, Dorian Brek, June und Denis.
+Milo schloss das Verfahren ab. Das dauerte länger als der Kampf. Ein Formular verlangte das Geburtsdatum der Person, ein anderes das Datum ihres Todes, ein drittes beides nicht zugleich.
 
-„Ein Verfahren schützt Menschen, wenn man es dazu zwingt“, sagte Milo.
+Priya Sen aus dem Archiv strich das dritte durch und schrieb ihren Namen daneben. „Das darf ich eigentlich nicht.“
 
-„Dann zwingen wir es“, sagte Sela. „Jede Übergabe geschieht vor Zeugen. Und Linas Wahl gilt als ihre eigene.“
+„Eigentlich durfte man sie auch nicht verkaufen“, sagte Milo.
 
-Seixas’ Anwalt packte seine Papiere ein und ging ohne Cube und ohne Lizenz. Seixas hatte das Geschäft verloren. ALEPH behielt die Akte, und Sela würde beobachtet werden. Das war sicherer als der Handel, auch wenn ein Leben ohne Formulare schöner wäre.
-
-„Die Gespeicherte wurde gefragt“, sagte Benedikt.
-
-„Und sie hat geantwortet“, sagte Sela. „Das schreiben wir groß, Milo.“
+Gegen Abend war die letzte Seite unterschrieben. Seixas' Anwalt ging ohne Cube und ohne Lizenz.
 
 **[Weiter → 273]**
 
@@ -800,17 +734,11 @@ June hielt Denis’ Buch. „Dann steht ihr an der Tür und nehmt sie euch nicht
 
 ## 271
 
-Sela sicherte die Klinik und den Hafen. Seixas gab selten nach nur einer Niederlage auf. Dakini ging auf das Dach, Kian in die Schatten, Hedda und Mara zu den Booten, Prisha zur Wiege.
+Sela ging die Posten einzeln ab, vom Dach bis zur Mole. An der Mole lag ein verlassenes Boot mit laufendem Motor. Kian fand darin einen leeren Koffer in der Größe eines Cubes.
 
-„Kein Verletzter bleibt ungemeldet“, sagte Sela. „Und wir entscheiden nichts über Lina.“
+„Sie hatten das fest eingeplant“, sagte er.
 
-Seixas’ letzte Leute fuhren ab, ohne Cube und ohne Lizenz. Tiago rief seinen Namen, statt zu schießen. Der Fischer Moniz kochte Kaffee für Fremde.
-
-„Der Hof ist leer, die Mole sicher, die Wiege unberührt“, meldete Dakini.
-
-„Befehl ausgeführt“, sagte Milo. „Jetzt muss er nur noch richtig gewesen sein.“
-
-Sela sah zu Mara, June und Denis. „Lina hat entschieden“, sagte sie. „Wir bewachen nur die Tür.“
+Sela stellte den Motor ab und nahm den Koffer mit. Sie stellte ihn im Keller neben die Tür, als Erinnerung für die Nachtwache. Dakini übernahm die erste.
 
 **[Weiter → 273]**
 
@@ -910,19 +838,13 @@ Sela steckte die Marke an. Eine gesicherte Akte ist noch kein Mensch. Aber eine 
 
 ## 278
 
-Sela übergab Bericht und Beweise an June, damit Lina sie lesen, hören oder auch ablehnen konnte. Alles stand in Denis’ Notizbuch, von Milo bezeugt und von Prisha versiegelt.
+Sela brachte June den Bericht. Sie hatte ihn auf Papier geschrieben, mit der Hand, auch die Stellen, an denen sie selbst falsch gelegen war.
 
-„Die Akte gehört denen, die es betrifft“, sagte Sela. „ALEPH und die Kirche bekommen Kopien. Seixas bekommt nichts. Lina bekommt das Original.“
+June blätterte und blieb an einer hängen. „Das müssten Sie nicht hineinschreiben.“
 
-June hielt das Buch fest. „Sie geben mir Macht, Sela.“
+„Lina soll wissen, wem sie trauen kann. Und wie weit.“
 
-„Ja. Darum gebe ich sie Ihnen und nicht mir.“
-
-„Die Zentrale wird Fragen stellen“, sagte Milo.
-
-„Dann antworten wir mit Namen.“
-
-Kian meldete, dass Seixas’ Boote abgelegt hatten. „Ich mag diesen Ausgang“, sagte Dakini. „Er riecht nach Papier und Meer.“
+June faltete die Seiten. „Ich lese es ihr vor. Auch diese Stelle.“ Sela nickte, obwohl es ihr unangenehm war.
 
 **[Weiter → 279]**
 

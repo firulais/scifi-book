@@ -1,6 +1,6 @@
 # Arbeitsliste: wiederholte Abschnitte
 
-**Erledigt:** Band 5 ALEPH Akt 1 (28 Abschnitte neu geschrieben, Wege nachgelesen; der eine verbleibende Treffer ist nur „prüfen“).
+**Erledigt (02.01.2027):** Band 5 ALEPH Akt 1 bis 5. Was dort noch unten steht, ist nur ähnlich.
 
 Maschinell ermittelt (02.01.2027). Ein Eintrag „B ← A“ heißt: Abschnitt B erzählt viel davon, was man in A schon gelesen hat. Geändert wird nur B.
 „stark“ = deutlich dieselbe Szene, „prüfen“ = nur ähnlich, erst lesen. Überschriften, Auswahlen, Marken, Sprungziele und Namen bleiben.
@@ -139,25 +139,23 @@ Maschinell ermittelt (02.01.2027). Ein Eintrag „B ← A“ heißt: Abschnitt B
 
 - [ ] prüfen: 52 ← 14
 
-## band5/manuskript-aleph/akt2.md (8 stark, 9 prüfen)
+## band5/manuskript-aleph/akt2.md (1 stark, 2 prüfen)
 
-- [ ] stark: 72 ← 66; 78 ← 75; 90 ← 84; 91 ← 85; 93 ← 85, 91; 104 ← 84, 90; 105 ← 103; 108 ← 84, 90, 104
-- [ ] prüfen: 60 ← 57; 64 ← 59; 70 ← 67; 79 ← 75; 88 ← 83; 100 ← 86, 98; 101 ← 86, 99; 111 ← 106; 112 ← 109
+- [ ] stark: 72 ← 66
+- [ ] prüfen: 60 ← 57; 70 ← 67
 
-## band5/manuskript-aleph/akt3.md (14 stark, 6 prüfen)
+## band5/manuskript-aleph/akt3.md (1 stark, 2 prüfen)
 
-- [ ] stark: 121 ← 114; 123 ← 116; 124 ← 117; 128 ← 120; 136 ← 127; 138 ← 132; 139 ← 133; 140 ← 134; 144 ← 141; 147 ← 134, 140; 150 ← 141, 144; 151 ← 145; 152 ← 146; 156 ← 155
-- [ ] prüfen: 122 ← 115; 125 ← 119; 129 ← 125; 137 ← 131; 148 ← 142; 149 ← 143
+- [ ] stark: 156 ← 155
+- [ ] prüfen: 136 ← 127; 149 ← 143
 
-## band5/manuskript-aleph/akt4.md (1 stark, 3 prüfen)
+## band5/manuskript-aleph/akt4.md (0 stark, 3 prüfen)
 
-- [ ] stark: 221 ← 202
 - [ ] prüfen: 216 ← 211; 218 ← 200; 223 ← 217
 
-## band5/manuskript-aleph/akt5.md (12 stark, 5 prüfen)
+## band5/manuskript-aleph/akt5.md (0 stark, 3 prüfen)
 
-- [ ] stark: 232 ← 226; 234 ← 228; 235 ← 229; 236 ← 230; 245 ← 241; 246 ← 242; 247 ← 238; 250 ← 244; 251 ← 245; 254 ← 248; 271 ← 253; 278 ← 248, 254
-- [ ] prüfen: 233 ← 227; 243 ← 237; 266 ← 260; 275 ← 269; 280 ← 273
+- [ ] prüfen: 243 ← 237; 266 ← 260; 280 ← 273
 
 ## band5/manuskript-pano/akt2.md (1 stark, 2 prüfen)
 

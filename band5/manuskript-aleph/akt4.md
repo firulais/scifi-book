@@ -944,21 +944,13 @@ Bald ging es nach Porto Azul. Dort musste Lina selbst entscheiden, und niemand s
 
 ## 221
 
-Sela schrieb mit Hedda Lindqvist und Pater Benedikt eine Liste für die Abreise: wer mit Mara flog, wer mit Denis, wer Linas Akte bewachte und wer jede Übergabe aufschrieb.
+Für die Abreise wurde die Liste der Zeugen noch einmal gebraucht. Diesmal ging es um Plätze: wer mit Mara flog, wer mit Denis, wer Linas Akte bewachte.
 
-„Sie vertrauen uns immer noch?“, fragte Hedda.
+Alle wollten zu Mara. Niemand wollte die Akte. „Papier tragen ist keine Heldentat“, knurrte Hedda.
 
-„Ich vertraue darauf, dass Sie Mara nicht fallen lassen. Und dass Benedikt einen Menschen nicht wie eine Akte behandelt.“
+„Wer sie verliert, verliert Lina“, sagte Sela. Nach kurzem Schweigen nahm Benedikt die Mappe und schob sie unter seinen Mantel. June sagte vom Bildschirm aus, er solle sie bloß nicht mit den Predigten verwechseln.
 
-„Die Kirche wird sagen, ALEPH habe sich eingemischt“, sagte Benedikt.
-
-„Wir haben uns alle eingemischt. Wichtig ist, dass Lina am Ende trotzdem selbst entscheidet.“
-
-Hedda unterschrieb, dann Benedikt, Priya Sen aus dem Archiv und June vom Bildschirm aus. Sela unterschrieb zuletzt, klein, unter allen anderen.
-
-„In Porto Azul endet es“, sagte Hedda.
-
-„Dort entscheidet Lina“, sagte Sela. „Das ist nicht dasselbe.“
+Sela trug sich als Letzte ein. Hinter ihren Namen schrieb sie: *wo es fehlt*.
 
 **[Weiter → 223]**
 
