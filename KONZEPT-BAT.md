@@ -33,6 +33,12 @@ Die Namen sagen nicht, was passiert. `build_all.bat` klingt nach „alles“, ba
 
 Dazu neu: `build_and_publish_all.bat` baut wirklich alles (Hörbücher, dann `publish_all.bat`) und stellt es online.
 
+## Eine Datei je Art
+
+`build_romane.bat`, `build_missionsbuecher.bat`, `build_charakterbuch.bat`, `build_pdf.bat` (alle) nutzen `tools/bat/pdf.bat`. Dazu `build_karten.bat`, `build_hoerbuch.bat`, `build_web.bat`, `build_bilder_web.bat`, `build_release.bat`. Keine Datei je Band: der Band steht dahinter (`band5`).
+
+Bewusst ohne .bat: `tools/army/baue_charakter_sheets.py` war eine einmalige Übernahme und würde heutige Seiten mit altem Aufbau überschreiben.
+
 ## Gleicher Aufbau in jeder Datei
 
 1. Kopf: Titel und zwei Zeilen „was es tut, was nicht“.

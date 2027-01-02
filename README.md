@@ -59,7 +59,11 @@ Alle Texte liegen als einfache Textdateien (`.md`) vor. Daraus entstehen Webseit
 | `publish_all.bat` | alle PDFs und die Webseite bauen und online stellen |
 | `publish_web.bat` | Webseite bauen und online stellen |
 | `build_web.bat` | nur die Webseite bauen |
-| `build_pdf.bat` | PDFs und Webseite bauen |
+| `build_pdf.bat` | alle PDFs bauen |
+| `build_romane.bat` | nur die Romane als PDF, auch nur ein Band: `build_romane.bat band5` |
+| `build_missionsbuecher.bat` | nur die Missionsbücher, auch je Band |
+| `build_charakterbuch.bat` | nur das Charakterbuch als PDF |
+| `build_bilder_web.bat` | Bilder für die Webseite verkleinern |
 | `build_karten.bat` | Spielkarten bauen |
 | `new_karte.bat` | eine Spielkarte anlegen |
 | `new_karte_alle.bat` | alle Spielkarten anlegen |
