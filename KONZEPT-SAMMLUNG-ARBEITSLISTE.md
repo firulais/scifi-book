@@ -12,7 +12,7 @@ Arbeitsregel: Konzept erstellen, offene Fragen mit unclesrouge klären, erst dan
 - Würfel-Regel: Gewürfelt wird schon im Text, aber der Wurf beeinflusst den Text nicht direkt, nur die Missionslage. Romanentscheidungen geben Information, Figuren, Ausrüstung oder bessere Würfelzahlen.
 - Kernregel: Kampagnenausgang verändert die Welt — Profile, Figuren und Wege kommen hinzu oder fallen heraus.
 - Erwachsenen-Themen: Liebe, Tod, Krankheit, Kampf, Frau, Kinder, Familie, Freunde, KI, Chefs, Gefühle, Zorn, Ärger, Training, Meditation, Glauben, Verletzungen, Hinterlist, Trotz, psychologische Gutachten, One-Night-Stand, jung, alt, Aliens mit Gefühlen.
-- unclesrouge: unclesrouge, PanOceania, wahrscheinlich Wotan, große Sammlung plus viele ungebaut, Betrayal und Outrage im Original.
+- unclesrouge: PanOceania, wahrscheinlich Wotan, große Sammlung plus viele ungebaut, Betrayal und Outrage im Original.
 - Probekapitel mini für fein befunden.
 
 ### Quellen
