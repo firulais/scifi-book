@@ -15,6 +15,12 @@ if not errorlevel 1 (
   goto fehler
 )
 
+python -c "import PIL, markdown, pypdf, playwright, fontTools, tzdata, reportlab" 2>nul || python -m pip install pillow markdown pypdf playwright fonttools tzdata reportlab
+if errorlevel 1 goto fehler
+rem Browser fuer die Karten-PDFs. Ist er schon da, passiert nichts.
+python -m playwright install chromium
+if errorlevel 1 goto fehler
+
 set PDF_FEHLER=
 python tools\baue_pdf.py
 if errorlevel 1 set PDF_FEHLER=1

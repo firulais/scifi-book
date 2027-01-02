@@ -10,6 +10,8 @@ Live-Seite: https://firulais.github.io/scifi-book/
 
 - `build_web.bat` — Stand holen und Webseite bauen (veröffentlicht nichts).
 - `publish_all.bat` — bauen, `docs/` und `bilder/` committen, pushen (= online).
+- `build_all_pdf.bat` — alle PDFs bauen (veröffentlicht nichts).
+- `publish_all_web_and_pdf.bat` — PDFs und Webseite bauen und online stellen.
 
 Repository klonen, dann im Wurzelverzeichnis:
 
