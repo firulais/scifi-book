@@ -19,7 +19,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 13 | 1 | Mara Voss, Lina Park, Sela Armitage, Kian Boateng, Prisha Nair, Milo Ferreira | Kathedrale | `bilder/stimmung-band45/band5-aleph-akt3.webp` | `bilder/abschnitte-band5-aleph/abschnitt-013.webp` |
 | 14 | 1 | Mara Voss, June Park, Lina Park, Sela Armitage, Milo Ferreira | Kathedrale | `band5/bilder/june-lina-cube.webp` | `bilder/abschnitte-band5-aleph/abschnitt-014.webp` |
 | 15 | 1 | Sela Armitage, Álvaro Seixas, Mara Voss, Lina Park, Prisha Nair, Noor Nasser, Hauptmann Esteban Ibarra, Elena Quintana, Milo Ferreira | Kathedrale | `bilder/stimmung/aleph-audit-stimmung.webp` | `bilder/abschnitte-band5-aleph/abschnitt-015.webp` |
-| 16 | 1 | Álvaro Seixas, Kian Boateng, Sela Armitage, Mara Voss, Milo Ferreira, Noor Nasser | Klinik | `bilder/stimmung/mara-voss.webp` | `bilder/abschnitte-band5-aleph/abschnitt-016.webp` |
+| 16 | 1 | Álvaro Seixas, Kian Boateng, Sela Armitage | Klinik | `bilder/stimmung/mara-voss.webp` | `bilder/abschnitte-band5-aleph/abschnitt-016.webp` |
 | 17 | 1 | Mara Voss, Sela Armitage, Kian Boateng, Prisha Nair, Milo Ferreira | Büro | `bilder/referenz/aleph-audit.webp` | `bilder/abschnitte-band5-aleph/abschnitt-017.webp` |
 | 18 | 1 | Mara Voss, June Park, Lina Park, Sela Armitage, Prisha Nair, Milo Ferreira | Büro | `bilder/freizeit/aleph-audit-freizeit.webp` | `bilder/abschnitte-band5-aleph/abschnitt-018.webp` |
 | 19 | 1 | Mara Voss, June Park, Lina Park, Sela Armitage, Kian Boateng, Prisha Nair, Milo Ferreira, Caspar Roux | Klinik | `bilder/referenz/mara-voss.webp` | `bilder/abschnitte-band5-aleph/abschnitt-019.webp` |
