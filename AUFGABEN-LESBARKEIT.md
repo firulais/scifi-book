@@ -60,7 +60,7 @@ Konzept und Aufgaben NO-01 bis NO-09: `KONZEPT-NAMEN-OVERLAY.md`. Umgesetzt und 
 - [ ] Band 3
 - [ ] Band 2
 - [ ] Band 1 (PanO und Shasvastii)
-- [ ] Auswahltexte und Würfelkästen in allen Bänden
+- [ ] Auswahltexte und Würfelkästen in allen Bänden (Band 5 ALEPH fertig)
 - [ ] Nach jedem Teil: Web und PDFs neu bauen, prüfen, erst nach Freigabe veröffentlichen
 
 ## Charakterbuch-PDF, Figuren 179 bis 201

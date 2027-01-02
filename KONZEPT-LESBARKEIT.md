@@ -390,6 +390,12 @@ Muster ist Band 5 ALEPH, Akt 1. So werden weitere Akte und Bände überarbeitet.
 - Abschnitt 35: Der Verweis „Band vier“ ist durch „damals in Porto Azul“ ersetzt.
 - Abschnitt 55: Braga spricht „als alles vorbei war“, damit er auch nach einer Festnahme passt.
 
+### Band 5 ALEPH: Auswahltexte und Würfelkästen
+
+- Alle 225 Auswahltexte sind ganze Sätze. Figuren tragen beim ersten Mal je Akt ihre Rolle.
+- Die Angaben in eckigen Klammern und die Sprungziele sind unverändert.
+- Abschnitt 211 hatte zwei fast gleiche Wahlmöglichkeiten. Sie sind jetzt unterscheidbar.
+
 ## Arbeitsweise (01.01.2027, von Rinaldo festgelegt)
 
 Bauen und Veröffentlichen läuft lokal bei Rinaldo (`build_web.bat`, `publish_all.bat`). Claude ändert nur die Quellen und lädt keine `docs/` mehr hoch.

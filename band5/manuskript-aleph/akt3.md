@@ -22,11 +22,11 @@ Eine **Cube-Anhörung** ist kein Gerichtsprozess. Ein Gremium prüft dort, ob ei
 
 „Wir kennen das Stück“, sagte Sela. „Das ist schlimmer.“
 
-**[1]** Kian zur Aufklärung ins Archiv schicken. [Information: Archiv] → 114
-**[2]** Prisha die Cube-Daten prüfen lassen. [Information: Cube] → 115
-**[3]** DAK-7 fragen, was sie von Menschen hält, die Namen verkaufen. [Beziehung: DAK-7 +1] → 116
-**[4]** Milo die diplomatische Tür öffnen lassen. [Beziehung: Milo +1] → 117
-**[5]** Elian, Petra und Ana als Zeugenliste prüfen, bevor Anhörung beginnt. [Information: Zeugen; Beziehung: Elian/Petra/Ana] → 118
+**[1]** Den Späher Kian ins Archiv schicken, um sich umzusehen. [Information: Archiv] → 114
+**[2]** Die Ärztin Prisha die Daten auf Linas Cube prüfen lassen. [Information: Cube] → 115
+**[3]** Die Kampfmaschine DAK-7 fragen, was sie von Menschen hält, die andere verkaufen. [Beziehung: DAK-7 +1] → 116
+**[4]** Den Vermittler Milo offiziell um Einlass bitten lassen. [Beziehung: Milo +1] → 117
+**[5]** Vor der Anhörung prüfen, was die Zeugen Elian, Petra und Ana sagen können. [Information: Zeugen; Beziehung: Elian/Petra/Ana] → 118
 
 ## 114
 
@@ -126,11 +126,11 @@ Sela hätte ihn aufhalten können. Sie tat es nicht. Mara sollte es selbst sehen
 
 Noch zehn Minuten. Sela musste entscheiden, wen sie in dieser Zeit unterstützte.
 
-**[1]** June im Korridor Wasser und Wahrheit geben, ohne sie zu benutzen. [Mission: June; Beziehung: June] → 120
-**[2]** Kian Boten und zweiten Zugang markieren lassen. [Information: Bote; Alarm: steigt] → 121
-**[3]** Prisha Cube-Daten und June Werte prüfen, Patientin statt Ware. [Information: Cube; Beziehung: Prisha] → 122
-**[4]** DAK-7 nach Namen und Preisen fragen, Liste aktualisieren. [Beziehung: DAK-7 +1; Information: Namen] → 123
-**[5]** Milo Archiv und Zentrale diplomatisch hinhalten. [Beziehung: Milo; Information: Archiv] → 124
+**[1]** June im Gang Wasser geben und ihr die Wahrheit sagen, ohne sie zu benutzen. [Mission: June; Beziehung: June] → 120
+**[2]** Kian den Boten und den zweiten Eingang markieren lassen. [Information: Bote; Alarm: steigt] → 121
+**[3]** Prisha Linas Cube und Junes Zustand prüfen lassen: Beide sind Patientinnen. [Information: Cube; Beziehung: Prisha] → 122
+**[4]** DAK-7 nach Namen und Preisen fragen und die Liste ergänzen. [Beziehung: DAK-7 +1; Information: Namen] → 123
+**[5]** Milo das Archiv und deine Zentrale höflich hinhalten lassen. [Beziehung: Milo; Information: Archiv] → 124
 
 ## 120
 
@@ -256,11 +256,11 @@ Sela hätte ihn aufhalten können. Sie tat es nicht. Mara sollte es selbst sehen
 
 „Es fühlt sich an wie immer“, sagte Sela. „Jemand will einen Namen verkaufen.“
 
-**[1]** Den Boten beobachten und seine Daten spiegeln. [Information: Handel] → 126
-**[2]** Mara eine Warnung schicken, bevor die Tür aufgeht. [Beziehung: Mara +1] → 127
-**[3]** June im Korridor abfangen und ihr die Wahrheit sagen. [Beziehung: June +1] → 128
-**[4]** Mara und Vera Haltung beobachten, Verweigerung vorbereiten sehen. [Beziehung: Mara/Vera; Information: Haltung] → 129
-**[5]** Denis Papierbuch und Spiegelung als doppelte Wahrheit sichern. [Information: Beweis; Beziehung: Denis] → 130
+**[1]** Den Boten beobachten und seine Daten heimlich kopieren. [Information: Handel] → 126
+**[2]** Mara warnen, bevor die Tür aufgeht. [Beziehung: Mara +1] → 127
+**[3]** June im Gang abfangen und ihr die Wahrheit sagen. [Beziehung: June +1] → 128
+**[4]** Mara und die Hauptfrau Vera beobachten und sehen, wie Mara sich auf ein Nein vorbereitet. [Beziehung: Mara/Vera; Information: Haltung] → 129
+**[5]** Denis’ Notizbuch und deine Kopie als doppelten Beweis sichern. [Information: Beweis; Beziehung: Denis] → 130
 
 ## 126
 
@@ -270,7 +270,7 @@ Sela ließ den Boten an sich vorbeigehen. Mit ihren besonderen Augen las sie dab
 Frage: Wird die Kopie vollständig?
 Wer: Sela
 Zahl: 14
-Vorteil: Du nutzt deine besonderen Sinne.
+Vorteil: Du nutzt die besonderen Sinne deines neuen Körpers.
 Geschafft: Auch die Verladeliste ist dabei.
 Nicht geschafft: Nur die Summe und das Datum sind lesbar.
 Eintrag geschafft: Info+1
@@ -366,11 +366,11 @@ Das Geschäft lief über eine **Stiftung**. Das klingt nach Wohltätigkeit. In W
 
 Bis der Befehl eintraf, blieb etwa eine Stunde. Sela musste ihr Team aufstellen, ohne Mara die Entscheidung abzunehmen.
 
-**[1]** Verladeliste San Pietro auswerten und Namen laut lesen. [Information: San Pietro; Namen: Liste] → 132
-**[2]** Kian Söldner des Trägers markieren, Korridor Mara lassen. [Information: Söldner; Alarm: steigt] → 133
-**[3]** Prisha und DAK-7 Korridor bereitstellen, höflich und sichtbar. [Alarm −1; Beziehung: Team] → 134
-**[4]** Elian, Petra und Ana als Zeugen schützen, bevor Befehl wirkt. [Beziehung: Zeugen; Information: Aussage] → 135
-**[5]** Mara Nachricht schicken, Beweise und Zeugenlinie bestätigen. [Beziehung: Mara +1; Information: Beweis] → 136
+**[1]** Die Ladeliste für die Raumstation San Pietro prüfen und die Namen laut lesen. [Information: San Pietro; Namen: Liste] → 132
+**[2]** Kian die angeheuerten Kämpfer markieren lassen und den Gang Mara überlassen. [Information: Söldner; Alarm: steigt] → 133
+**[3]** Prisha und DAK-7 sichern offen und höflich den Gang. [Alarm −1; Beziehung: Team] → 134
+**[4]** Die Zeugen Elian, Petra und Ana schützen, bevor der Befehl wirkt. [Beziehung: Zeugen; Information: Aussage] → 135
+**[5]** Mara schreiben, dass die Beweise und die Zeugen sicher sind. [Beziehung: Mara +1; Information: Beweis] → 136
 
 ## 132
 
@@ -472,11 +472,11 @@ Sela sah auf ihre Hände. Sie waren stark und genau, gebaut für Lagen ohne Vors
 
 „Zweimal recht gehabt“, sagte Dakini. „Das wird bei dir zur Gewohnheit.“
 
-**[1]** Die Verladeliste für San Pietro auswerten. [Information: San Pietro] → 138
-**[2]** Kian zu den Söldnern des Trägers schicken. [Information: Söldner] → 139
-**[3]** Prisha und DAK-7 für den Korridor bereitstellen. [Alarm −1] → 140
-**[4]** Elian und Ana Aussagen an Zentrale schicken, Namen zuerst. [Information: Zeugen; Ruf: ALEPH −] → 141
-**[5]** June und Denis schützen lassen, Wartende und Papier zuerst. [Beziehung: June/Denis; Schuld: Zeugen] → 142
+**[1]** Die Ladeliste für die Raumstation San Pietro prüfen. [Information: San Pietro] → 138
+**[2]** Kian die angeheuerten Kämpfer suchen lassen. [Information: Söldner] → 139
+**[3]** Prisha und DAK-7 den Gang sichern lassen. [Alarm −1] → 140
+**[4]** Die Aussagen von Elian und Ana an die Zentrale schicken, mit den Namen zuerst. [Information: Zeugen; Ruf: ALEPH −] → 141
+**[5]** June und Denis schützen lassen: Wer wartet und was auf Papier steht, geht vor. [Beziehung: June/Denis; Schuld: Zeugen] → 142
 
 ## 138
 
@@ -572,11 +572,11 @@ Draußen warteten vier Männer und eine Frau mit Waffen in den Versorgungsgänge
 
 „Ich bezeuge. Wenn Mara sich weigert, stehe ich daneben. Wenn sie gehorcht, stehe ich auch daneben. Wir bleiben, auch wenn es teuer wird.“
 
-**[1]** Milo Antwort an Zentrale formulieren, höflich mit Klinge. [Beziehung: Milo +1; Ruf: ALEPH −] → 144
-**[2]** Kian Korridor sichern, ohne Mara Entscheidung zu stehlen. [Information: Korridor; Alarm −1] → 145
-**[3]** Selbst an Tür treten, damit Mara sie sieht und entscheidet. [Beziehung: Mara +1; Ruf: fair] → 146
-**[4]** Prisha und DAK-7 Korridor höflich sichtbar bereitstellen. [Alarm −1; Beziehung: Team] → 147
-**[5]** June und Denis als Zeugenlinie sichern, Adresse und Papier. [Beziehung: June/Denis; Information: Zeugen] → 148
+**[1]** Milo der Zentrale eine Antwort schreiben lassen, höflich und scharf. [Beziehung: Milo +1; Ruf: ALEPH −] → 144
+**[2]** Kian den Gang sichern lassen, ohne Mara die Entscheidung abzunehmen. [Information: Korridor; Alarm −1] → 145
+**[3]** Selbst an die Tür treten, damit Mara dich sieht und sich entscheidet. [Beziehung: Mara +1; Ruf: fair] → 146
+**[4]** Prisha und DAK-7 sichern höflich und sichtbar den Gang. [Alarm −1; Beziehung: Team] → 147
+**[5]** June und Denis als Zeugen absichern, mit Adresse und Notizbuch. [Beziehung: June/Denis; Information: Zeugen] → 148
 
 ## 144
 
@@ -676,11 +676,11 @@ Sela las beide Befehle nebeneinander. Ohne die Siegel sahen sie sich sehr ähnli
 
 „Notiert: Befehl verweigert“, sagte Dakini leise. „Ich mag dieses Team.“
 
-**[1]** Milo die Antwort an die Zentrale formulieren lassen. [Beziehung: Milo +1] → 150
-**[2]** Kian den Korridor sichern lassen, ohne einzugreifen. [Information: Korridor] → 151
-**[3]** Selbst an die Tür treten, damit Mara sie sieht. [Beziehung: Mara +1] → 152
-**[4]** Prisha und DAK-7 nach Verweigerung Korridor sichern lassen. [Alarm −1; Beziehung: Team] → 153
-**[5]** June und Denis nach Vermerk schützen und Lina Namen sichern. [Beziehung: June/Denis; Namen: Lina] → 154
+**[1]** Milo die Antwort an die Zentrale schreiben lassen. [Beziehung: Milo +1] → 150
+**[2]** Kian den Gang sichern lassen, ohne einzugreifen. [Information: Korridor] → 151
+**[3]** Selbst an die Tür treten, damit Mara dich sieht. [Beziehung: Mara +1] → 152
+**[4]** Prisha und DAK-7 den Gang sichern lassen, nachdem Mara Nein gesagt hat. [Alarm −1; Beziehung: Team] → 153
+**[5]** June und Denis schützen und Linas Namen sichern. [Beziehung: June/Denis; Namen: Lina] → 154
 
 ## 150
 
@@ -792,11 +792,11 @@ Nicht geschafft: Man wird dich fragen, warum du nur zugesehen hast.
 
 Da meldete Kian: „Die Söldner kommen. Vier Männer und eine Frau.“ Sela musste ihr Team so aufstellen, dass Maras Weigerung Bestand hatte, ohne dass die SSS ihr den Kampf abnahm.
 
-**[1]** Vermerk und Spiegelung sichern, SSS sichtbar als Zeugin. [Mission: Vermerk; Information: Beweis] → 156
-**[2]** Milo Zentrale antworten lassen, Verweigerung in Grammatik. [Ruf: ALEPH −; Beziehung: Milo] → 157
-**[3]** Kian Söldner markieren und Ausgang für Zeugen sichern. [Information: Söldner; Alarm: steigt] → 158
-**[4]** Prisha Verwundete und June versorgen, Namen statt Akten. [Menschen zuerst; Beziehung: Prisha/June] → 159
-**[5]** DAK-7 Liste aktualisieren und Söldnerfrau als Zeugin speichern. [Beziehung: DAK-7 +1; Information: Namen] → 160
+**[1]** Deinen Vermerk und die Kopie sichern und offen als Zeugin auftreten. [Mission: Vermerk; Information: Beweis] → 156
+**[2]** Milo der Zentrale antworten lassen: Die Weigerung steht schwarz auf weiß. [Ruf: ALEPH −; Beziehung: Milo] → 157
+**[3]** Kian die angeheuerten Kämpfer markieren und einen Ausgang für die Zeugen sichern lassen. [Information: Söldner; Alarm: steigt] → 158
+**[4]** Prisha die Verletzten und June versorgen lassen. [Menschen zuerst; Beziehung: Prisha/June] → 159
+**[5]** DAK-7 die Liste ergänzen und die angeheuerte Kämpferin als Zeugin speichern. [Beziehung: DAK-7 +1; Information: Namen] → 160
 
 ## 156
 
@@ -910,11 +910,11 @@ Eintrag nicht geschafft: Verl:Vera,Arm; Verl:Mara,Rumpf
 
 Der Handel war jetzt viel teurer geworden, als Ibarra und Braga erwartet hatten. Aber auf San Pietro warteten die nächsten Cubes. Sela musste entscheiden, was sie jetzt sicherte, bevor andere die Geschichte auf ihre Weise aufschrieben.
 
-**[1]** Söldnerfrau als Zeugin benennen und Auftraggeber fordern. [Information: Söldnerin; Beziehung: Zeugin] → 162
-**[2]** Vera und Mara Verletzungen versorgen und Haltung bezeugen. [Menschen zuerst; Beziehung: Mara/Vera] → 163
-**[3]** June und Denis nach Kampf schützen, Adresse und Papier. [Beziehung: June/Denis; Namen: Lina] → 164
-**[4]** ALEPH Bericht schicken, Verweigerung Wort für Wort. [Ruf: ALEPH −; Information: Bericht] → 165
-**[5]** San Pietro vorbereiten, Team, Verladeliste und Denis Schutz. [Information: San Pietro; Beziehung: Team] → 166
+**[1]** Die angeheuerte Kämpferin als Zeugin festhalten und den Namen ihres Auftraggebers verlangen. [Information: Söldnerin; Beziehung: Zeugin] → 162
+**[2]** Vera und Mara versorgen und bezeugen, wie sie sich verhalten haben. [Menschen zuerst; Beziehung: Mara/Vera] → 163
+**[3]** June und Denis nach dem Kampf schützen. [Beziehung: June/Denis; Namen: Lina] → 164
+**[4]** ALEPH einen Bericht schicken, der Maras Nein Wort für Wort enthält. [Ruf: ALEPH −; Information: Bericht] → 165
+**[5]** Die Reise zur Raumstation San Pietro vorbereiten, mit Team, Ladeliste und Schutz für Denis. [Information: San Pietro; Beziehung: Team] → 166
 
 ## 162
 

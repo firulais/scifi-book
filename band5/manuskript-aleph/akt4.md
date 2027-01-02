@@ -22,11 +22,11 @@ Auf dem Bildschirm stellte sich Mara Voss in schwerer Rüstung den Angreifern en
 
 Sela musste entscheiden, wie ALEPH helfen konnte, ohne sich etwas zu nehmen.
 
-**[1]** Kian die Angreifer markieren und ihre Zahlungen verfolgen lassen. [Information; Zeit] → 170
-**[2]** Mit DAK-7 die Schleuse flankieren, ohne die Garde zu treffen. [Kampf; Alarm +1] → 171
-**[3]** Prisha zur Krankenstation schicken, bevor es Verwundete gibt. [Menschen zuerst; Beziehung: Prisha] → 172
-**[4]** Milo auf die Wartelisten und Zahlungskanäle ansetzen [Information] → 173
-**[5]** DAK-7 die Fluchtwege verminen lassen — mit Kameras statt Sprengstoff [Zeit; Information] → 174
+**[1]** Kian die Angreifer markieren und herausfinden lassen, wer sie bezahlt. [Information; Zeit] → 170
+**[2]** Mit DAK-7 die Schleuse von zwei Seiten sichern, ohne die Garde zu treffen. [Kampf; Alarm +1] → 171
+**[3]** Prisha zur Krankenstation schicken, bevor es Verletzte gibt. [Menschen zuerst; Beziehung: Prisha] → 172
+**[4]** Milo die Wartelisten und die Zahlungen untersuchen lassen. [Information] → 173
+**[5]** DAK-7 die Fluchtwege mit Kameras statt mit Sprengstoff überwachen lassen. [Zeit; Information] → 174
 
 ## 170
 
@@ -126,11 +126,11 @@ Sela hörte ihr Team über Funk. Kian verfolgte Zahlungen, Milo las Wartelisten,
 
 Auf dem Bildschirm fiel ein Wachmann und stand wieder auf. Sela dachte zuerst an die Namen: Denis, Lina, June und Mara. Erst dann dachte sie an die Taktik.
 
-**[1]** Die Verwundetenwege sichern, damit Tragen nicht ins Feuer laufen [Menschen zuerst] → 176
-**[2]** Kian die Stationskameras übernehmen lassen, bevor Braga sie löscht [Information] → 177
-**[3]** Milo die Stationsleitung warnen lassen — offiziell, mit Namen [Ruf; Alarm +1] → 178
-**[4]** Prisha einen zweiten Operationsplatz einrichten lassen [Beziehung: Prisha; Zeit] → 179
-**[5]** Selbst zur Archivtür gehen und Mara Deckung geben, ohne zu übernehmen [Kampf; Beziehung: Mara] → 180
+**[1]** Die Wege für die Verletzten sichern, damit niemand mit der Trage ins Feuer läuft. [Menschen zuerst] → 176
+**[2]** Kian die Kameras der Station übernehmen lassen, bevor Braga die Bilder löscht. [Information] → 177
+**[3]** Milo die Leitung der Station offiziell warnen lassen. [Ruf; Alarm +1] → 178
+**[4]** Prisha einen zweiten Platz für Operationen einrichten lassen. [Beziehung: Prisha; Zeit] → 179
+**[5]** Selbst zur Tür des Archivs gehen und Mara Deckung geben, ohne ihr den Kampf abzunehmen. [Kampf; Beziehung: Mara] → 180
 
 ## 176
 
@@ -159,7 +159,7 @@ Sela nickte und lief zurück in den Rauch. Dort hielt Mara noch immer die Tür.
 Sela sah die Bilder. Mara stand in der Tür. Vera rief kurze Befehle. Pater Anselm half einem verletzten Angreifer. Denis saß am Rechner. Auf der Tischplatte war Blut, daneben lag sein Notizbuch.
 
 ```wurf
-Frage: Rettet Kian die Kamerabilder vor der Löschung?
+Frage: Rettet Kian die Bilder der Kameras, bevor sie gelöscht werden?
 Wer: Kian
 Zahl: 14
 Vorteil: Kian kennt die Wartungscodes.
@@ -243,11 +243,11 @@ Sela musste wählen. Griff sie ein, konnte sie Mara helfen, aber ALEPH stand als
 
 „Wir nehmen Mara die Entscheidung nicht weg“, sagte Sela. „Aber wir sichern alles. Und wir bereiten ein Angebot vor, das wirklich fair ist.“
 
-**[1]** Beweise sichern und das Angebot vorbereiten, während Mara kämpft. [Information; Schuld] → 182
-**[2]** DAK-7 eingreifen lassen, drei Schüsse, Denis retten. [Kampf; Alarm +1] → 183
-**[3]** Kian das Löschprogramm heimlich verlangsamen lassen. [Zeit; Ruf: Kirche −] → 184
-**[4]** June eine ehrliche Zwischenmeldung schicken, bevor Gerüchte sie erreichen [Beziehung: June] → 185
-**[5]** DAK-7 die Angreifer im Archiv nur markieren lassen, ohne zu schießen [Information; Zeit] → 186
+**[1]** Die Beweise sichern und dein Angebot vorbereiten, während Mara kämpft. [Information; Schuld] → 182
+**[2]** DAK-7 eingreifen lassen: drei Schüsse, um Denis zu retten. [Kampf; Alarm +1] → 183
+**[3]** Kian das Programm, das die Daten löscht, heimlich bremsen lassen. [Zeit; Ruf: Kirche −] → 184
+**[4]** June ehrlich berichten, bevor Gerüchte sie erreichen. [Beziehung: June] → 185
+**[5]** DAK-7 die Angreifer im Archiv nur markieren lassen, ohne zu schießen. [Information; Zeit] → 186
 
 ## 182
 
@@ -349,11 +349,11 @@ Sela ging durch die Station und merkte sich die Namen. Der Wachmann Tomas Brek l
 
 Kian meldete neue Schiffe. Der Kampf mit Waffen war vorbei. Jetzt begann der Kampf mit Unterschriften.
 
-**[1]** Priya Sen im Archiv helfen, Linas Siegel zu sichern [Information; Beziehung: Priya] → 188
-**[2]** Die verwundeten Angreifer verhören lassen, bevor Anwälte sie holen [Information; Schuld] → 189
-**[3]** Vera Lindqvist die Beweise übergeben, bevor die Stationsleitung sie fordert [Beziehung: Garde] → 190
-**[4]** Anselm helfen, die Toten und Verwundeten beim Namen zu protokollieren [Menschen zuerst; Schuld] → 191
-**[5]** Kian die Fluchtwege weiter bewachen lassen, bis die Stationsleitung da ist [Zeit; Alarm +1] → 192
+**[1]** Der Archivarin Priya Sen helfen, Linas Siegel zu sichern. [Information; Beziehung: Priya] → 188
+**[2]** Die verletzten Angreifer befragen lassen, bevor ihre Anwälte kommen. [Information; Schuld] → 189
+**[3]** Der Hauptfrau Vera die Beweise geben, bevor die Leitung der Station sie verlangt. [Beziehung: Garde] → 190
+**[4]** Pater Anselm helfen, alle Toten und Verletzten mit Namen aufzuschreiben. [Menschen zuerst; Schuld] → 191
+**[5]** Kian die Fluchtwege bewachen lassen, bis die Leitung der Station da ist. [Zeit; Alarm +1] → 192
 
 ## 188
 
@@ -466,11 +466,11 @@ Milo reichte ihr das Datengerät. Oben stand, was ALEPH erlaubt hatte. Darunter 
 
 „Eine Stelle ist billig. Ein Name ist es nicht.“
 
-**[1]** Mara das Angebot offen vor Vera und Anselm machen. [Ruf; Beziehung: Vera] → 194
+**[1]** Mara das Angebot offen vor Vera und Pater Anselm machen. [Ruf; Beziehung: Vera] → 194
 **[2]** Mara allein ansprechen, damit sie frei antworten kann. [Information; Schuld] → 195
-**[3]** Warten, bis Denis aus der Operation ist — Anstand vor Taktik. [Menschen zuerst; Zeit −1] → 196
-**[4]** Das Angebot zuerst June schicken, damit sie es prüfen kann [Beziehung: June; Information] → 197
-**[5]** Denis' Papierbuch sichern und Seite vierzig für June kopieren [Menschen zuerst; Beziehung: Denis] → 198
+**[3]** Warten, bis Denis aus der Operation kommt. Anstand geht vor. [Menschen zuerst; Zeit −1] → 196
+**[4]** Das Angebot zuerst June schicken, damit sie es prüfen kann. [Beziehung: June; Information] → 197
+**[5]** Denis’ Notizbuch sichern und Seite vierzig für June kopieren. [Menschen zuerst; Beziehung: Denis] → 198
 
 ## 194
 
@@ -578,11 +578,11 @@ Prisha kam dazu und wusch sich die Hände. „Denis ist außer Gefahr. June ist 
 
 Kian meldete neue Schiffe: die Leitung der Station, Leute der Kirche und einen Anwalt, der für Braga arbeitet, ohne es zuzugeben. Die Zentrale wollte Mara binden, June wollte Lina, und Mara wollte selbst entscheiden.
 
-**[1]** ALEPHs Zentrale die fairen Bedingungen schriftlich bestätigen lassen. [Ruf: ALEPH −; Information] → 200
-**[2]** June direkt sprechen und ihr alle Beweise geben. [Beziehung: June; Zeit] → 201
-**[3]** Mit Vera und Anselm eine gemeinsame Zeugenliste aufstellen. [Beziehung: Garde; Schuld] → 202
-**[4]** Kian die Zentrale-Abhörung dokumentieren lassen [Information; Ruf: ALEPH −] → 203
-**[5]** Prisha fragen, was Denis braucht — und es ohne Bedingung liefern [Menschen zuerst; Beziehung: Prisha] → 204
+**[1]** Deine Zentrale die fairen Bedingungen schriftlich bestätigen lassen. [Ruf: ALEPH −; Information] → 200
+**[2]** Direkt mit June sprechen und ihr alle Beweise geben. [Beziehung: June; Zeit] → 201
+**[3]** Mit Vera und Pater Anselm eine gemeinsame Liste der Zeugen aufstellen. [Beziehung: Garde; Schuld] → 202
+**[4]** Kian festhalten lassen, wie deine Zentrale euch abhört. [Information; Ruf: ALEPH −] → 203
+**[5]** Prisha fragen, was Denis braucht, und es ohne Bedingung besorgen. [Menschen zuerst; Beziehung: Prisha] → 204
 
 ## 200
 
@@ -684,11 +684,11 @@ Kommandant Elias Brandt kam mit Offizieren. Ein Anwalt kam und sprach von Ruhe. 
 
 „Filme alles. Aber schieß auf niemanden.“
 
-**[1]** June live auf den Stationsbildschirm holen, bevor Brandt spricht [Beziehung: June; Alarm +1] → 206
-**[2]** Priya Sen die Siegel vor allen erklären lassen [Information; Ruf] → 207
-**[3]** Tomas Brek von seiner Trage aus aussagen lassen [Menschen zuerst; Beziehung: Garde] → 208
-**[4]** Den Anwalt nach seinem Auftraggeber fragen — vor Kameras [Information; Alarm +1] → 209
-**[5]** Mara eine Minute allein geben, bevor alle auf sie einreden [Beziehung: Mara; Zeit] → 210
+**[1]** June live auf den großen Bildschirm holen, bevor Kommandant Brandt spricht. [Beziehung: June; Alarm +1] → 206
+**[2]** Die Archivarin Priya Sen die Siegel vor allen erklären lassen. [Information; Ruf] → 207
+**[3]** Den verletzten Gardisten Tomas Brek von seiner Trage aus aussagen lassen. [Menschen zuerst; Beziehung: Garde] → 208
+**[4]** Den Anwalt vor den Kameras nach seinem Auftraggeber fragen. [Information; Alarm +1] → 209
+**[5]** Mara eine Minute Ruhe geben, bevor alle auf sie einreden. [Beziehung: Mara; Zeit] → 210
 
 ## 206
 
@@ -786,11 +786,11 @@ Stattdessen sagte sie auf dem offenen Funk: „Mein Angebot gilt, Mara. Wenn du 
 
 Mara sah zu ihr herüber. In ihrem Blick lag Anerkennung.
 
-**[1]** Mara öffentlich den Rücken stärken, auch gegen ALEPHs Zentrale. [Ruf; Alarm +1] → 212
-**[2]** Zuerst zu Denis und June gehen, bevor die Mächtigen sprechen. [Menschen zuerst] → 213
-**[3]** Zuerst zu Denis und June gehen, bevor die Mächtigen sprechen [Menschen zuerst] → 214
-**[4]** Brandt die Zeugenliste überreichen und Übergabe nur vor Zeugen zulassen [Ruf; Information] → 215
-**[5]** DAK-7 die Kameras auf die Mächtigen richten lassen [Alarm +1; Information] → 216
+**[1]** Dich öffentlich hinter Mara stellen, auch gegen deine eigene Zentrale. [Ruf; Alarm +1] → 212
+**[2]** Dich zurückziehen und an Denis’ Bett versprechen, Maras Wahl zu achten. [Menschen zuerst] → 213
+**[3]** Die Mächtigen reden lassen und zuerst zu Denis gehen, der den Preis bezahlt hat. [Menschen zuerst] → 214
+**[4]** Dem Kommandanten die Liste der Zeugen geben: Übergeben wird nur vor Zeugen. [Ruf; Information] → 215
+**[5]** DAK-7 die Kameras auf die Mächtigen richten lassen. [Alarm +1; Information] → 216
 
 ## 212
 
@@ -890,11 +890,11 @@ Prisha kam dazu. „Denis kann bald fliegen. June wartet in Porto Azul. Mara wil
 
 Sela sah aus dem Fenster auf die Lichter von Porto Azul. „Dort entscheidet sich, ob Lina zurückkommt oder gespeichert bleibt“, sagte sie. „Und Mara entscheidet dort, wer sie sein will.“
 
-**[1]** Den Bericht an die Zentrale mit allen Namen unterschreiben [Ruf: ALEPH −; Schuld] → 218
-**[2]** Kian voraus nach Porto Azul schicken, um Klinik und Hafen zu sichern [Information; Zeit] → 219
-**[3]** Prisha und Denis den Transport nach Porto Azul vorbereiten lassen [Menschen zuerst] → 220
-**[4]** Vera und Anselm eine gemeinsame Abreise-Zeugenliste geben [Beziehung: Garde; Schuld] → 221
-**[5]** DAK-7 eine Nachtwache an Linas Akte halten lassen [Zeit; Beziehung: DAK-7] → 222
+**[1]** Den Bericht an die Zentrale mit allen Namen unterschreiben. [Ruf: ALEPH −; Schuld] → 218
+**[2]** Kian nach Porto Azul vorausschicken, um Klinik und Hafen zu sichern. [Information; Zeit] → 219
+**[3]** Prisha und Denis die Reise nach Porto Azul vorbereiten lassen. [Menschen zuerst] → 220
+**[4]** Vera und Pater Anselm vor der Abreise eine Liste der Zeugen geben. [Beziehung: Garde; Schuld] → 221
+**[5]** DAK-7 in der Nacht bei Linas Akte Wache halten lassen. [Zeit; Beziehung: DAK-7] → 222
 
 ## 218
 

@@ -16,11 +16,11 @@ Der Vermittler Milo sprach leise über Funk: „Er will reden. Aber er will dana
 
 Sela trat aus dem Schatten. „Dann erschrecken wir ihn freundlich.“
 
-**[1]** Elian offen ansprechen und ihm ALEPHs Schutz anbieten. [Beziehung: Elian; Alarm +1] → 58
-**[2]** Kian die Beobachter markieren lassen, bevor Sela sich zeigt. [Information: Makler; Zeitverlust] → 59
-**[3]** Milo eine Deckgeschichte für Elian bauen lassen, fast wahr. [Information: Deckung; Beziehung: Milo] → 60
-**[4]** Prisha Elians Herz beruhigen lassen, bevor Sela ihn anspricht. [Menschen zuerst; Beziehung: Prisha/Elian] → 61
-**[5]** DAK-7 die Kolonnade sichern und Elian einen Fluchtweg zeigen. [Information: Fluchtweg; Beziehung: DAK-7] → 62
+**[1]** Den Makler Elian offen ansprechen und ihm den Schutz von ALEPH anbieten. [Beziehung: Elian; Alarm +1] → 58
+**[2]** Den Späher Kian zuerst die Beobachter markieren lassen, bevor du dich zeigst. [Information: Makler; Zeitverlust] → 59
+**[3]** Milo für Elian eine Tarngeschichte erfinden lassen, die fast wahr ist. [Information: Deckung; Beziehung: Milo] → 60
+**[4]** Die Ärztin Prisha zuerst Elians Herz beruhigen lassen. [Menschen zuerst; Beziehung: Prisha/Elian] → 61
+**[5]** Die Kampfmaschine DAK-7 den Säulengang sichern und Elian einen Fluchtweg zeigen lassen. [Information: Fluchtweg; Beziehung: DAK-7] → 62
 
 ## 58
 
@@ -108,11 +108,11 @@ Selas Team war bereit. Kian lag auf dem Dach, Milo hatte eine Tarngeschichte, Pr
 
 Sela musste entscheiden, wie sie Elian aus der Schlange holte, ohne ihn zu erschrecken.
 
-**[1]** Kian Beobachter markieren und Elian durch die Menge führen. [Mission: Zeugenrettung; Information: Makler] → 64
-**[2]** Milo als Deva offiziell auftreten und Kamera mit Gesicht füttern. [Ruf: Deeskalation; Beziehung: Milo] → 65
-**[3]** Prisha Elian als Patienten tarnen und Herz beruhigen. [Menschen zuerst; Information: Spur verwischt] → 66
-**[4]** DAK-7 Ablenkung spielen lassen, sanfte Hände, harte Tür. [Alarm: steigt; Beziehung: DAK-7] → 67
-**[5]** Elian nach Familie und Angst fragen, statt nur nach Liste. [Beziehung: Elian +1; Schuld: Zeugen] → 68
+**[1]** Kian die Beobachter markieren lassen und Elian durch die Menge führen. [Mission: Zeugenrettung; Information: Makler] → 64
+**[2]** Milo offiziell als Vertreter von ALEPH auftreten lassen, vor laufender Kamera. [Ruf: Deeskalation; Beziehung: Milo] → 65
+**[3]** Prisha Elian als Patienten tarnen und sein Herz beruhigen. [Menschen zuerst; Information: Spur verwischt] → 66
+**[4]** DAK-7 die Beobachter ablenken lassen, sanft und doch deutlich. [Alarm: steigt; Beziehung: DAK-7] → 67
+**[5]** Elian nach seiner Familie und seiner Angst fragen, nicht nur nach der Liste. [Beziehung: Elian +1; Schuld: Zeugen] → 68
 
 ## 64
 
@@ -208,11 +208,11 @@ Sela sah den Namen lange an. Mara, June und Denis würden für Lina sprechen. Je
 
 Draußen hielt leise ein Auto. „Besuch“, meldete Kian. „Keine Pilger.“
 
-**[1]** Elian durch den Druckereikeller hinausbringen, Dakini hält die Tür. [Mission: Zeugenrettung] → 70
-**[2]** Milo als Deva offiziell verhandeln lassen und Zeit kaufen. [Beziehung: Milo; Alarm +1] → 71
+**[1]** Elian durch den Keller der Druckerei hinausbringen. Dakini hält die Tür. [Mission: Zeugenrettung] → 70
+**[2]** Milo offiziell verhandeln lassen und so Zeit gewinnen. [Beziehung: Milo; Alarm +1] → 71
 **[3]** Prisha Elians Daten löschen und ihn als Patienten tarnen. [Information: Spur verwischt; Schuld] → 72
-**[4]** Kian das Fahrzeug draußen markieren und Fluchtwege sichern. [Information: Fahrzeug; Alarm +1] → 73
-**[5]** Elian die Liste laut lesen lassen, Lina und Samuel zuerst. [Namen: Liste; Beziehung: Elian] → 74
+**[4]** Kian draußen das Fahrzeug markieren und die Fluchtwege sichern. [Information: Fahrzeug; Alarm +1] → 73
+**[5]** Elian die Liste laut vorlesen lassen, Lina und Samuel zuerst. [Namen: Liste; Beziehung: Elian] → 74
 
 ## 70
 
@@ -307,11 +307,11 @@ Elian war aufgewacht. „Wenn ich aussage, verliere ich vielleicht alles.“
 
 Kian meldete vom Fenster: „Auf der Straße tut sich wieder etwas.“
 
-**[1]** Elian zur Orbitalstation San Pietro bringen, weg vom Archiv. [Mission: Transport; Alarm möglich] → 76
-**[2]** Ihn in Vatikanstadt-Neu verstecken und die Garde indirekt warnen. [Information an Mara; Beziehung: Garde] → 77
-**[3]** DAK-7 in der Bäckerei Teig falten und Elian bewachen lassen. [Beziehung: DAK-7; Schuld: Namen] → 78
-**[4]** Milo Archiv-Forderung beantworten und Elians Namen verteilen. [Ruf: Deeskalation; Beziehung: Milo] → 79
-**[5]** June-Leitung vorbereiten und Elian ehrlich fragen, was er braucht. [Beziehung: Elian/June; Information: Aussage] → 80
+**[1]** Elian zur Raumstation San Pietro bringen, weit weg vom Archiv. [Mission: Transport; Alarm möglich] → 76
+**[2]** Elian in der Stadt verstecken und die Garde auf Umwegen warnen. [Information an Mara; Beziehung: Garde] → 77
+**[3]** Elian in einer Bäckerei verstecken, wo DAK-7 ihn bewacht und Teig faltet. [Beziehung: DAK-7; Schuld: Namen] → 78
+**[4]** Milo dem Archiv antworten lassen und Elians Namen weitergeben. [Ruf: Deeskalation; Beziehung: Milo] → 79
+**[5]** Ein Gespräch mit June vorbereiten und Elian ehrlich fragen, was er braucht. [Beziehung: Elian/June; Information: Aussage] → 80
 
 ## 76
 
@@ -397,11 +397,11 @@ Sela wusste, was das bedeuten konnte. Vor einer Anhörung verschwinden Zeugen. M
 
 Sela musste schnell eine Reihenfolge wählen.
 
-**[1]** Elian Aussage vorbereiten und June als Stimme ankündigen. [Information: Aussage; Beziehung: Elian] → 82
-**[2]** Kian Petra-Spur sichern lassen, bevor June spricht. [Information: Petra; Alarm +1] → 83
-**[3]** Mara indirekt warnen, Zeugen verschwinden, June schützen. [Beziehung: Mara; Ruf: SSS] → 84
-**[4]** Ana Ruiz als nächste Zeugin suchen und Kinder notieren. [Beziehung: Ana; Information: Kollegin] → 85
-**[5]** Team essen und heilen lassen, bevor Zeugen sprechen. [Beziehung: Team +1; Zeit: knapp] → 86
+**[1]** Elians Aussage vorbereiten und ihm sagen, dass June anrufen wird. [Information: Aussage; Beziehung: Elian] → 82
+**[2]** Kian zuerst die Spur der vermissten Petra sichern lassen, bevor June spricht. [Information: Petra; Alarm +1] → 83
+**[3]** Mara auf Umwegen warnen: Zeugen verschwinden, June braucht Schutz. [Beziehung: Mara; Ruf: SSS] → 84
+**[4]** Ana Ruiz als nächste Zeugin suchen und auch an ihre Kinder denken. [Beziehung: Ana; Information: Kollegin] → 85
+**[5]** Das Team essen und sich erholen lassen, bevor die Zeugen sprechen. [Beziehung: Team +1; Zeit: knapp] → 86
 
 ## 82
 
@@ -475,11 +475,11 @@ Elian öffnete den Umschlag. „Ich sage aus“, sagte er. „Für die Menschen 
 
 Dann kam eine neue Nachricht von Milo. Petra Halloran war nicht nur zu spät. Sie war verschwunden. Zuletzt hatte man sie in einem Gang des Archivs gesehen.
 
-**[1]** Petra sofort suchen, bevor die Spur kalt wird. [Mission: Rettung; Alarm +1] → 88
-**[2]** Elians Aussage zuerst sichern und Petra über Kian beobachten lassen. [Information: Aussage; Zeitverlust] → 89
-**[3]** Mara indirekt warnen, dass Zeugen verschwinden. [Beziehung: Mara; Ruf: SSS] → 90
-**[4]** Ana Ruiz suchen und ihre Kinder als Namen schützen. [Beziehung: Ana; Information: Petra] → 91
-**[5]** Denis und June Zeugenliste geben, Papier gegen Verschwinden. [Information: Zeugen; Beziehung: June/Denis] → 92
+**[1]** Sofort nach Petra suchen, bevor die Spur kalt wird. [Mission: Rettung; Alarm +1] → 88
+**[2]** Zuerst Elians Aussage sichern und Kian nach Petra Ausschau halten lassen. [Information: Aussage; Zeitverlust] → 89
+**[3]** Mara auf Umwegen warnen, dass Zeugen verschwinden. [Beziehung: Mara; Ruf: SSS] → 90
+**[4]** Ana Ruiz suchen und sie und ihre Kinder schützen. [Beziehung: Ana; Information: Petra] → 91
+**[5]** Denis und June die Liste der Zeugen geben. Was auf Papier steht, verschwindet nicht so leicht. [Information: Zeugen; Beziehung: June/Denis] → 92
 
 ## 88
 
@@ -560,10 +560,10 @@ Ana erzählte von Händlern, die Angehörige danach einteilen, wie viel sie zahl
 Sela schrieb die Namen der Kinder mit der Hand auf.
 
 **[1]** Mit Ana und Kian die Kopie aus dem Wartungsraum holen. [Mission: Beweis] → 94
-**[2]** Ana zuerst in Sicherheit bringen und die Kopie später holen. [Beziehung: Ana; Zeitverlust] → 95
-**[3]** Milo Deckgeschichte für Ana und Kinder bauen, Suppe inklusive. [Ruf: Deeskalation; Beziehung: Milo/Ana] → 96
-**[4]** Prisha Ana versorgen und Elian Aussage medizinisch sichern. [Menschen zuerst; Beziehung: Prisha] → 97
-**[5]** Kian Kamerazeiten und gedrehte Kamera als Beweis sichern. [Information: Kamera; Alarm +1] → 98
+**[2]** Zuerst Ana in Sicherheit bringen und die Kopie später holen. [Beziehung: Ana; Zeitverlust] → 95
+**[3]** Milo für Ana und ihre Kinder eine Tarngeschichte erfinden lassen. [Ruf: Deeskalation; Beziehung: Milo/Ana] → 96
+**[4]** Prisha Ana versorgen und Elians Aussage ärztlich absichern. [Menschen zuerst; Beziehung: Prisha] → 97
+**[5]** Kian die Uhrzeiten der Kameras und eine verdrehte Kamera als Beweis sichern. [Information: Kamera; Alarm +1] → 98
 
 ## 94
 
@@ -649,11 +649,11 @@ Da hielt unten leise ein Auto. „Männer mit amtlichen Papieren“, meldete Kia
 
 Sela musste die Zeugen darauf vorbereiten. Sie wollte die Männer aufhalten, ohne dass ein Schuss fällt.
 
-**[1]** Elian und Ana Aussagen ordnen, Samuel und Lina zuerst. [Mission: Aussagen; Information: Zeugen] → 100
-**[2]** Milo Bericht schreiben lassen, ALEPH genug, Menschen mehr. [Ruf: ALEPH −; Beziehung: Milo] → 101
-**[3]** Prisha Elian und Ana beruhigen, bevor Fahrzeug kommt. [Menschen zuerst; Beziehung: Prisha] → 102
-**[4]** Kian Straße und Fahrzeug markieren, Besucherband als Beweis. [Information: Fahrzeug; Alarm +1] → 103
-**[5]** Mara Nachricht schicken, Zeugen halten, Anhörung vorbereiten. [Beziehung: Mara; Ruf: SSS] → 104
+**[1]** Die Aussagen von Elian und Ana ordnen, Samuel und Lina zuerst. [Mission: Aussagen; Information: Zeugen] → 100
+**[2]** Milo den Bericht schreiben lassen, in dem die Menschen mehr zählen als die Vorschriften. [Ruf: ALEPH −; Beziehung: Milo] → 101
+**[3]** Prisha Elian und Ana beruhigen, bevor das Fahrzeug kommt. [Menschen zuerst; Beziehung: Prisha] → 102
+**[4]** Kian Straße und Fahrzeug markieren und die Aufnahmen der Besucher als Beweis sichern. [Information: Fahrzeug; Alarm +1] → 103
+**[5]** Mara schreiben: Die Zeugen sind sicher, die Anhörung wird vorbereitet. [Beziehung: Mara; Ruf: SSS] → 104
 
 ## 100
 
@@ -757,11 +757,11 @@ Die Männer zögerten. Milo lächelte. „Ich bezeuge gern, dass Sie hier waren,
 
 Elian atmete aus, und Ana hielt seine Hand. Petra wartete noch in ihrem Versteck. Sela musste nun die Nacht planen, damit ein einzelner Verrat nicht alle Zeugen auf einmal traf.
 
-**[1]** Elian und Ana getrennt unterbringen, Petra Entscheidung respektieren. [Beziehung: Zeugen; Information: Orte] → 106
-**[2]** Petra eine Nachricht hinterlassen, ohne sie zu zwingen. [Beziehung: Petra; Schuld: Zeugen] → 107
-**[3]** Mara warnen und Anhörung mit Zeugen statt Deutung vorbereiten. [Beziehung: Mara; Ruf: SSS] → 108
-**[4]** ALEPH Bericht schicken, Namen zuerst, Zeugen gesichert. [Ruf: ALEPH −; Information: Bericht] → 109
-**[5]** Mit Team Bäckerei schließen, Brot, Beweise und Namen teilen. [Beziehung: Team +1; Schuld: Namen] → 110
+**[1]** Elian und Ana getrennt unterbringen und Petras Entscheidung achten. [Beziehung: Zeugen; Information: Orte] → 106
+**[2]** Petra eine Nachricht hinterlassen, ohne sie zu etwas zu zwingen. [Beziehung: Petra; Schuld: Zeugen] → 107
+**[3]** Mara warnen und die Anhörung mit Zeugen statt mit Vermutungen vorbereiten. [Beziehung: Mara; Ruf: SSS] → 108
+**[4]** ALEPH den Bericht schicken, mit den Namen zuerst. [Ruf: ALEPH −; Information: Bericht] → 109
+**[5]** Mit dem Team die Bäckerei schließen und Brot und Beweise teilen. [Beziehung: Team +1; Schuld: Namen] → 110
 
 ## 106
 

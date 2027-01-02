@@ -40,11 +40,11 @@ Sela war kein normaler Mensch. Sie war eine Posthumane. Sie konnte verletzt werd
 
 Kian meldete sich über Funk: Der Schütze hieß Dario Venn. Er wollte Noor töten, bevor sie über die Lizenzlisten reden konnte. Sela musste entscheiden, wie sie kämpfte, ohne die Patienten in Gefahr zu bringen.
 
-**[1]** Noor in den OP-Gang ziehen und DAK-7 die Tür halten lassen. [Alarm: Kampf; Beziehung: Noor] → 2
-**[2]** Allein auf Dario Venn zugehen und ihn beim Namen ansprechen. [Ruf: kalt; Information: Schütze] → 3
-**[3]** Kian Osei den Schützen von hinten nehmen lassen. [Information: Kian; Zeit: knapp] → 4
-**[4]** Prisha Nair rufen, Verwundete zuerst, Kampf danach. [Beziehung: Prisha +1; Schuld: Klinik] → 5
-**[5]** Milo die Patienten evakuieren lassen und selbst Noor decken. [Menschen zuerst; Beziehung: Milo/Noor] → 6
+**[1]** Noor in den Gang zum Operationssaal ziehen. Die Kampfmaschine DAK-7 hält die Tür. [Alarm: Kampf; Beziehung: Noor] → 2
+**[2]** Allein auf den Schützen Dario Venn zugehen und ihn beim Namen ansprechen. [Ruf: kalt; Information: Schütze] → 3
+**[3]** Den Späher Kian Osei von hinten an den Schützen heranschicken. [Information: Kian; Zeit: knapp] → 4
+**[4]** Die Ärztin Prisha Nair rufen: zuerst die Verletzten, dann der Kampf. [Beziehung: Prisha +1; Schuld: Klinik] → 5
+**[5]** Der Vermittler Milo bringt die Patienten hinaus. Du beschützt selbst Noor. [Menschen zuerst; Beziehung: Milo/Noor] → 6
 
 ## 2
 
@@ -148,11 +148,11 @@ ALEPH, ihre Auftraggeberin, wollte sofort einen Bericht. Sela wollte sich zuerst
 
 Der Kampf war vorbei. Jetzt begann das Geschäft mit den Namen. Sela musste entscheiden, was sie zuerst tat.
 
-**[1]** Noors Aussage sichtbar aufnehmen, ohne versteckte Mikrofone. [Mission: Aussage; Beziehung: Noor] → 8
-**[2]** Dario Venn verhören und Mira als Namen ernst nehmen. [Information: Schütze; Schuld: Dario] → 9
-**[3]** Die Patienten versorgen und ihre Namen für den Bericht sichern. [Menschen zuerst; Beziehung: Klinik] → 10
-**[4]** Dakini reparieren lassen und ihre Stimme als Zeugin speichern. [Beziehung: DAK-7 +1; Information: Remote] → 11
-**[5]** Kian den Fluchtwagen und das Datenmodul sichern lassen. [Information: Listen; Alarm: steigt] → 12
+**[1]** Noors Aussage offen aufnehmen, ohne versteckte Mikrofone. [Mission: Aussage; Beziehung: Noor] → 8
+**[2]** Den Schützen Dario Venn befragen und ernst nehmen, was er über Mira sagt. [Information: Schütze; Schuld: Dario] → 9
+**[3]** Die Patienten versorgen und ihre Namen für den Bericht aufschreiben. [Menschen zuerst; Beziehung: Klinik] → 10
+**[4]** Die Kampfmaschine Dakini reparieren lassen und ihren Bericht als Zeugin speichern. [Beziehung: DAK-7 +1; Information: Remote] → 11
+**[5]** Den Späher Kian den Fluchtwagen und den Datenspeicher sichern lassen. [Information: Listen; Alarm: steigt] → 12
 
 ## 8
 
@@ -161,7 +161,7 @@ Milo legte das Aufnahmegerät offen auf den Tisch. Es gab keine versteckten Mikr
 „Ich stemple Listen“, sagte Noor. „Ich sehe Namen und Vermerke. Lina Park darf vielleicht angehört werden, und Mara Voss bürgt für sie. Samuel Okafor ist ein Junge ohne Familie. Er wurde gestrichen. Elena Quintana ist eine Großmutter, für die sich niemand einsetzt. Mira Ilves ist arm. Jemand markiert alle, die zahlen können, und streicht die anderen.“
 
 ```wurf
-Frage: Erzählt Noor alles, was sie weiß?
+Frage: Erzählt die Zeugin Noor alles, was sie weiß?
 Wer: Sela
 Zahl: 14
 Vorteil: Das Gespräch wird offen und ohne Druck aufgenommen.
@@ -254,10 +254,10 @@ Noor lachte kurz, dann weinte sie. „Die Listen liegen im Lizenzarchiv der Kirc
 „Wir machen Mara ein faires Angebot“, sagte Sela. „Wir schützen Lina und sorgen für eine Anhörung, und Mara muss dafür nicht dienen. Und wir schützen Noor, bis sie aussagen kann.“
 
 **[1]** Mara Voss das Angebot sofort schicken, ehrlich und ohne Druck. [Beziehung: Mara; Ruf: fair] → 14
-**[2]** Noor Haddad zuerst in Sicherheit bringen, Aussage aufnehmen. [Beziehung: Noor +1; Information: Listen] → 15
-**[3]** Kian Osei auf Rui Bragas Spur setzen. [Information: Braga; Alarm: steigt] → 16
-**[4]** Prisha Nair und Dakini versorgen, Team erst heilen. [Beziehung: Team +1; Zeit: knapp] → 17
-**[5]** Die Namen der Liste laut lesen, Samuel Okafor zuerst. [Namen: Liste; Ruf: fair] → 18
+**[2]** Zuerst Noor Haddad in Sicherheit bringen und ihre Aussage aufnehmen. [Beziehung: Noor +1; Information: Listen] → 15
+**[3]** Kian die Spur des Händlers Rui Braga verfolgen lassen. [Information: Braga; Alarm: steigt] → 16
+**[4]** Zuerst die Ärztin Prisha und Dakini versorgen: Das Team geht vor. [Beziehung: Team +1; Zeit: knapp] → 17
+**[5]** Die Namen auf der Liste laut vorlesen, Samuel Okafor zuerst. [Namen: Liste; Ruf: fair] → 18
 
 ## 14
 
@@ -354,10 +354,10 @@ Sela stand am Fenster. Unten lag Vatikanstadt-Neu mit Pilgern, Brunnen und Statu
 Sela musste entscheiden, wie sie die Zeugen, ihr Team und eine Frau schützte, die Nein sagen durfte.
 
 **[1]** Noor und Elio in ein sicheres Haus bringen, bevor Braga sie findet. [Beziehung: Zeugen +1; Information: Kopien] → 20
-**[2]** Mara Voss eine zweite Nachricht schicken, ohne Bedingungen zu verstecken. [Beziehung: Mara; Ruf: fair] → 21
-**[3]** Kian auf Bragas Käufer und Caspar Vanes Spur setzen. [Information: Käufer; Alarm: steigt] → 22
-**[4]** Prisha und Dakini heilen lassen und das Team essen lassen. [Beziehung: Team +1; Zeit: knapp] → 23
-**[5]** Milo zur Kirche schicken und Zeugen-Schutz offiziell fordern. [Ruf: Deeskalation; Beziehung: Milo] → 24
+**[2]** Mara Voss noch einmal schreiben und alle Bedingungen offen nennen. [Beziehung: Mara; Ruf: fair] → 21
+**[3]** Kian nach Bragas Käufern und nach dem Händler Caspar Vane suchen lassen. [Information: Käufer; Alarm: steigt] → 22
+**[4]** Prisha und Dakini sich erholen lassen und mit dem Team essen. [Beziehung: Team +1; Zeit: knapp] → 23
+**[5]** Milo zur Kirche schicken, damit sie die Zeugen offiziell schützt. [Ruf: Deeskalation; Beziehung: Milo] → 24
 
 ## 20
 
@@ -455,11 +455,11 @@ Dann ging der Alarm los. Rauch zog durch die Gänge, oben fielen Schüsse. Zwei 
 
 „Sie hat Lina gewählt“, sagte Sela. „Wir helfen ihr, ohne ihr im Weg zu stehen.“
 
-**[1]** Elio Fontana herausholen, während Mara Braga stellt. [Beziehung: Elio; Information: Kopien] → 26
-**[2]** Dakini die Söldner ablenken lassen, Kian ans Terminal. [Alarm: Kampf; Information: Listen] → 27
-**[3]** Mara Voss direkt ansprechen, mitten im Rauch. [Beziehung: Mara; Ruf: fair] → 28
-**[4]** Milo zu Vera Lindqvist schicken, bevor Garde und SSS aufeinander schießen. [Ruf: Deeskalation; Beziehung: Milo] → 29
-**[5]** Prisha die Verwundeten im Archiv versorgen und Samuel sichern lassen. [Menschen zuerst; Beziehung: Prisha] → 30
+**[1]** Den Archivar Elio Fontana herausholen, während Mara gegen Braga kämpft. [Beziehung: Elio; Information: Kopien] → 26
+**[2]** Dakini lenkt die angeheuerten Kämpfer ab, Kian geht an den Computer. [Alarm: Kampf; Information: Listen] → 27
+**[3]** Mara Voss mitten im Rauch direkt ansprechen. [Beziehung: Mara; Ruf: fair] → 28
+**[4]** Milo zur Hauptfrau Vera Lindqvist schicken, bevor Garde und dein Team aufeinander schießen. [Ruf: Deeskalation; Beziehung: Milo] → 29
+**[5]** Prisha versorgt im Archiv die Verletzten, und Samuel wird in Sicherheit gebracht. [Menschen zuerst; Beziehung: Prisha] → 30
 
 ## 26
 
@@ -555,11 +555,11 @@ Sela kam mit ihrem Team durch den Wartungsgang. ALEPH verlangte einen Bericht. S
 
 Mara rief durch den Rauch, Braga lächelte nervös, und die Garde beobachtete Selas Leute misstrauisch. Sela musste schnell entscheiden, bevor die Listen verschwanden.
 
-**[1]** Dakini und Kian Terminal und Söldner sichern lassen. [Mission: Terminal; Information: Listen] → 32
-**[2]** Mara Voss im Rauch decken, ohne ihr den Eid zu nehmen. [Beziehung: Mara; Ruf: fair] → 33
-**[3]** Elio und Noor herausziehen und Samuel Namen laut sichern. [Beziehung: Zeugen; Information: Kopien] → 34
-**[4]** Milo zu Vera schicken, bevor Garde und SSS aufeinander schießen. [Ruf: Deeskalation; Beziehung: Milo] → 35
-**[5]** Prisha Marta und Jonah versorgen lassen, Söldner als Zeugen. [Menschen zuerst; Beziehung: Prisha] → 36
+**[1]** Dakini und Kian sichern den Computer und halten die angeheuerten Kämpfer auf. [Mission: Terminal; Information: Listen] → 32
+**[2]** Mara Voss im Rauch decken, ohne ihr die Entscheidung abzunehmen. [Beziehung: Mara; Ruf: fair] → 33
+**[3]** Elio und Noor herausziehen und die Namen laut nennen. [Beziehung: Zeugen; Information: Kopien] → 34
+**[4]** Milo zu Vera Lindqvist schicken, bevor Garde und dein Team aufeinander schießen. [Ruf: Deeskalation; Beziehung: Milo] → 35
+**[5]** Prisha die angeheuerten Kämpfer Marta und Jonah versorgen lassen. Sie sind Zeugen. [Menschen zuerst; Beziehung: Prisha] → 36
 
 ## 32
 
@@ -572,7 +572,7 @@ Frage: Stoppt ihr den Verkauf der Listen?
 Wer: Sela
 Zahl: 14
 Vorteil: Kian ist gut getarnt.
-Vorteil: Dakini spricht die Söldner mit Namen an.
+Vorteil: Dakini spricht die angeheuerten Kämpfer mit Namen an.
 Geschafft: Die Listen sind kopiert, der Verkauf ist gestoppt.
 Nicht geschafft: Ein Teil ist schon draußen. Die Zeugen bleiben sicher.
 Eintrag geschafft: Info+1
@@ -670,11 +670,11 @@ Mara sah Sela an. „Gilt dein Angebot noch?“
 
 Sela nickte. Darin waren sie verschieden, und gerade deshalb brauchten sie einander.
 
-**[1]** Mit Noor und Elio die vollständige Aussage aufnehmen. [Information: Zeugen; Beziehung: Noor/Elio] → 38
-**[2]** Kian auf die Käufer der Listen ansetzen. [Information: Käufer; Alarm: steigt] → 39
-**[3]** Mara und June allein sprechen lassen und nur Wache halten. [Beziehung: Mara/June; Schuld: offen] → 40
-**[4]** Mit Vera eine gemeinsame Zeugenliste aufstellen. [Beziehung: Garde; Information: Zeugen] → 41
-**[5]** Denis' Papierbuch mit SSS-Kopien abgleichen, Namen gegen Listen. [Information: Namen; Beziehung: Denis] → 42
+**[1]** Die vollständige Aussage von Noor und Elio aufnehmen. [Information: Zeugen; Beziehung: Noor/Elio] → 38
+**[2]** Kian nach den Käufern der Listen suchen lassen. [Information: Käufer; Alarm: steigt] → 39
+**[3]** Mara und June allein reden lassen und nur Wache halten. [Beziehung: Mara/June; Schuld: offen] → 40
+**[4]** Mit Vera eine gemeinsame Liste der Zeugen aufstellen. [Beziehung: Garde; Information: Zeugen] → 41
+**[5]** Denis’ Notizbuch mit den Kopien deines Teams vergleichen, Name für Name. [Information: Namen; Beziehung: Denis] → 42
 
 ## 38
 
@@ -766,11 +766,11 @@ Sela las leise die Namen der Geretteten und der Gefährdeten: Lina Park, Samuel 
 
 Zuerst lag noch eine Nacht vor ihnen. Sela konnte die Zeugen befragen, die Käufer jagen, Mara und June Zeit geben oder ALEPH einen Bericht schicken.
 
-**[1]** Noor und Elio vollständige Aussage aufnehmen, Samuel zuerst. [Information: Zeugen; Beziehung: Noor/Elio] → 44
-**[2]** Kian auf Käufer, Caspar Vane und San-Pietro-Spur setzen. [Information: Käufer; Alarm: steigt] → 45
-**[3]** Mara und June allein sprechen lassen und nur Wache halten. [Beziehung: Mara/June; Schuld: offen] → 46
-**[4]** ALEPH den Bericht mit Namen an den Anfang schreiben. [Ruf: ALEPH −; Information: Bericht] → 47
-**[5]** Dario Venn als Zeugen schützen und Mira Nachricht geben lassen. [Beziehung: Dario; Schuld: Namen] → 48
+**[1]** Die vollständige Aussage von Noor und Elio aufnehmen, Samuel zuerst. [Information: Zeugen; Beziehung: Noor/Elio] → 44
+**[2]** Kian nach den Käufern, nach Caspar Vane und nach der Spur zur Raumstation San Pietro suchen lassen. [Information: Käufer; Alarm: steigt] → 45
+**[3]** Mara und June allein reden lassen und nur Wache halten. [Beziehung: Mara/June; Schuld: offen] → 46
+**[4]** Den Bericht an ALEPH mit den Namen der Menschen beginnen. [Ruf: ALEPH −; Information: Bericht] → 47
+**[5]** Den Schützen Dario Venn als Zeugen schützen und Mira eine Nachricht schicken lassen. [Beziehung: Dario; Schuld: Namen] → 48
 
 ## 44
 
@@ -864,11 +864,11 @@ Doch es war nicht vorbei. Ibarra und Braga machten weiter Druck. Auf der Raumsta
 
 Sela sah auf die Liste. Ganz oben stand Samuel, darunter Lina. Sie musste entscheiden, wie sie die Nacht beendete.
 
-**[1]** Braga in der Zelle verhören und Käufer mit Namen fordern. [Information: Braga; Ruf: kalt] → 50
-**[2]** Samuel Okafor offiziell wieder auf die Liste setzen lassen. [Namen: Samuel; Vorschrift] → 51
-**[3]** Mara das Angebot noch einmal fair und schriftlich bestätigen. [Beziehung: Mara; Ruf: fair] → 52
-**[4]** ALEPH Bericht mit Namen schicken und Formatstreit gewinnen. [Ruf: ALEPH −; Information: Bericht] → 53
-**[5]** Mit dem Team essen, heilen und Namen statt Akten teilen. [Beziehung: Team +1; Schuld: Namen] → 54
+**[1]** Den Händler Braga in der Zelle befragen und die Namen der Käufer verlangen. [Information: Braga; Ruf: kalt] → 50
+**[2]** Samuel Okafor wieder offiziell auf die Warteliste setzen lassen. [Namen: Samuel; Vorschrift] → 51
+**[3]** Mara dein Angebot noch einmal fair und schriftlich bestätigen. [Beziehung: Mara; Ruf: fair] → 52
+**[4]** ALEPH den Bericht mit den Namen schicken und darauf bestehen. [Ruf: ALEPH −; Information: Bericht] → 53
+**[5]** Mit dem Team essen, sich erholen und über die Menschen statt über die Akten reden. [Beziehung: Team +1; Schuld: Namen] → 54
 
 ## 50
 

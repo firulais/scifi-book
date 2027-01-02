@@ -6,7 +6,7 @@ Hauptfigur ist Sela Armitage. Sie arbeitet für die Special Situations Section, 
 
 Wie man liest und würfelt, steht am Anfang von Akt 1.
 
-*Notiere in diesem Akt jeden vergebenen Punkt: **Vorschrift, Preis, Befehl, Namen** — am Ende zählst du sie für deine Ausgangsstufe. Alarm, Zeit, Verletzung, Ruf und Beziehung notierst du ebenfalls.*
+*Notiere in diesem Akt jeden vergebenen Punkt: **Vorschrift, Preis, Befehl, Namen** — am Ende zählst du sie zusammen, und sie bestimmen dein Ende. Notiere auch Alarm, Zeit, Verletzungen, Ruf und Beziehungen.*
 
 ## 225
 
@@ -22,11 +22,11 @@ Dann fiel der erste Schuss auf das Haus mit dem Stromgenerator. Der Händler Bra
 
 Sela ist eine Posthumane: ein Mensch, der gestorben war und von ALEPH einen neuen Körper bekommen hat. Sie wusste, wie es ist, aufzuwachen und nicht zu wissen, wem man gehört. Darum war sie hier. Sie musste entscheiden, was ihr Team in diesem Kampf sein sollte.
 
-**[1]** Sela hält mit DAK-7 Dach und Treppe und deckt Maras Stellung, offen und sichtbar. [Zustand: Befehl +1, Alarm +1] → 226
-**[2]** Sela schickt Kian in Bragas Hafennetz: Namen, Boote, Käufer, keine Schüsse. [Zustand: Namen +1, Information +1] → 227
-**[3]** Sela geht mit Prisha zu den Patienten und Verwundeten, bevor der Kampf sie zu Posten macht. [Zustand: Namen +1, Beziehung Prisha +1] → 228
-**[4]** Sela lässt Milo mit Kirche und Bragas Anwalt verhandeln: Verfahren statt Markt. [Zustand: Vorschrift +1, Ruf Kirche +1] → 229
-**[5]** Sela hört sich Bragas Angebot an ALEPH an, aufgezeichnet, ohne zu blinzeln. [Zustand: Preis +1, Information +1] → 230
+**[1]** Mit der Kampfmaschine DAK-7 Dach und Treppe halten und Mara offen decken. [Zustand: Befehl +1, Alarm +1] → 226
+**[2]** Den Späher Kian in Bragas Hafen schicken: Er sammelt Namen, Boote und Käufer und schießt nicht. [Zustand: Namen +1, Information +1] → 227
+**[3]** Mit der Ärztin Prisha zu den Patienten und Verletzten gehen. [Zustand: Namen +1, Beziehung Prisha +1] → 228
+**[4]** Den Vermittler Milo mit der Kirche und Bragas Anwalt verhandeln lassen: ein Verfahren statt eines Handels. [Zustand: Vorschrift +1, Ruf Kirche +1] → 229
+**[5]** Dir Bragas Angebot an ALEPH anhören und es aufzeichnen. [Zustand: Preis +1, Information +1] → 230
 
 ## 226
 
@@ -122,11 +122,11 @@ Der neue Körper, in den ein Cube zurückkehrt, heißt **Lhost**. Er lag bereit.
 
 Unten stand June bei der Wiege. Oben hielt Mara die Treppe. Sela musste entscheiden, wem eine Rückkehr gehört, und wo sie selbst jetzt gebraucht wurde.
 
-**[1]** Sela hält Dach und Treppe mit DAK-7, offen und sichtbar [Zustand: Befehl +1, Alarm +1] → 232
-**[2]** Sela schickt Kian tiefer in Bragas Hafennetz [Zustand: Namen +1, Information +1] → 233
-**[3]** Sela geht mit Prisha zu Patienten und Verwundeten [Zustand: Namen +1, Beziehung Prisha +1] → 234
-**[4]** Sela lässt Milo Verfahren gegen Markt verhandeln [Zustand: Vorschrift +1, Ruf Kirche +1] → 235
-**[5]** Sela hört Bragas Angebot an ALEPH aufgezeichnet an [Zustand: Preis +1, Information +1] → 236
+**[1]** Mit DAK-7 offen Dach und Treppe halten. [Zustand: Befehl +1, Alarm +1] → 232
+**[2]** Kian noch tiefer in Bragas Hafen schicken. [Zustand: Namen +1, Information +1] → 233
+**[3]** Mit Prisha zu den Patienten und Verletzten gehen. [Zustand: Namen +1, Beziehung Prisha +1] → 234
+**[4]** Milo für ein ordentliches Verfahren statt für einen Handel verhandeln lassen. [Zustand: Vorschrift +1, Ruf Kirche +1] → 235
+**[5]** Dir Bragas Angebot an ALEPH anhören und es aufzeichnen. [Zustand: Preis +1, Information +1] → 236
 
 ## 232
 
@@ -221,11 +221,11 @@ Sela rief ihr Team auf das Dach. Denis saß unten an einem Rechner und schrieb d
 „Dann bereiten wir eine Kopie vor“, sagte Sela. „Verträge, Käuferliste, Stiftung. Alles, was Lina zur Ware macht, soll als Beweis gegen den Handel dienen.“
 
 ```wurf
-Frage: Ist die Kopie der Klauseln bereit, bevor der Strom ausfällt?
+Frage: Ist die Kopie der Vertragsbedingungen bereit, bevor der Strom ausfällt?
 Wer: Kian
 Zahl: 14
 Vorteil: Kian hat alles markiert.
-Vorteil: Du hast etwas über Prisha oder stehst ihr nahe.
+Vorteil: Du weißt etwas über die Ärztin Prisha oder stehst ihr nahe.
 Geschafft: Alles ist vorbereitet.
 Nicht geschafft: Nur Teile sind vorbereitet, und Braga gewinnt Zeit.
 Eintrag geschafft: Info+1
@@ -236,11 +236,11 @@ Milo sah sie an. „Und wenn die Zentrale fragt, warum wir Beweise sammeln statt
 
 „Dann antworten wir mit Namen“, sagte Sela. „Lina, June, Denis und Mara.“
 
-**[1]** Sela sichert mit DAK-7 Mole und Serverwagen [Zustand: Befehl +1, Alarm +1] → 238
-**[2]** Sela lässt Kian Käufer und Boote beim Namen sichern [Zustand: Namen +1, Information +1] → 239
-**[3]** Sela bleibt bei June und der Wiege, statt zu jagen [Zustand: Namen +1, Beziehung June +1] → 240
-**[4]** Sela fordert Anhörung und Zeugenliste vor dem Generatorfall [Zustand: Vorschrift +1, Ruf Kirche +1] → 241
-**[5]** Sela prüft ALEPHs Schutzangebot gegen Junes Fragen [Zustand: Preis +1, Ruf ALEPH +1] → 242
+**[1]** Mit DAK-7 die Mole und den Wagen mit den Rechnern sichern. [Zustand: Befehl +1, Alarm +1] → 238
+**[2]** Kian die Namen der Käufer und die Boote sichern lassen. [Zustand: Namen +1, Information +1] → 239
+**[3]** Bei June und der Wiege mit Linas Cube bleiben, statt Braga zu jagen. [Zustand: Namen +1, Beziehung June +1] → 240
+**[4]** Eine Anhörung und eine Liste der Zeugen verlangen, bevor der Strom ausfällt. [Zustand: Vorschrift +1, Ruf Kirche +1] → 241
+**[5]** Prüfen, ob das Schutzangebot von ALEPH Junes Fragen standhält. [Zustand: Preis +1, Ruf ALEPH +1] → 242
 
 ## 238
 
@@ -331,23 +331,23 @@ Nun lagen die Verträge offen. Man nennt die Bedingungen darin **Klauseln**. Sie
 Sela las die Zeilen zweimal. Hier wurde ein Mensch in Rechte zerlegt, und Liebe wurde als ausgefallene Zahlung behandelt.
 
 ```wurf
-Frage: Kopiert ihr die Klauseln, bevor Braga sie löscht?
+Frage: Kopiert ihr die Vertragsbedingungen, bevor Braga sie löscht?
 Wer: Kian
 Zahl: 14
 Vorteil: Kian hat alles markiert.
-Vorteil: Du hast etwas über Prisha oder stehst ihr nahe.
-Geschafft: Klauseln und Käuferliste sind sicher.
+Vorteil: Du weißt etwas über die Ärztin Prisha oder stehst ihr nahe.
+Geschafft: Vertragsbedingungen und Käuferliste sind sicher.
 Nicht geschafft: Nur Teile bleiben, und Braga löscht Spuren.
 Eintrag geschafft: Info+1
 ```
 
 Unten stand June bei der Wiege, oben hielt Mara die Treppe. Wem gehört eine Rückkehr: der Kirche, dem Händler, ALEPH, der Angehörigen oder der Frau selbst? Sela musste entscheiden, was sie mit den Klauseln machte.
 
-**[1]** Sela veröffentlicht die Klauseln über ALEPH-Kanäle: Wer gesehen wird, kann nicht heimlich verkaufen. [Zustand: Namen +1, Alarm +1] → 244
-**[2]** Sela fordert die Anhörung nach Kirchenrecht und stellt die SSS als Zeugen daneben. [Zustand: Vorschrift +1, Ruf Kirche +1] → 245
-**[3]** Sela bietet ALEPH-Schutz für Cube und Lizenz an — Sicherheit gegen Aufsicht. [Zustand: Preis +1, Ruf ALEPH +1] → 246
-**[4]** Sela befiehlt den Zugriff auf Bragas Serverwagen an der Mole, bevor er löscht. [Zustand: Befehl +1] → 247
-**[5]** Sela übergibt die Beweise an June und die Familie: Die Akte gehört den Betroffenen. [Zustand: Namen +1, Beziehung June +1] → 248
+**[1]** Die Bedingungen aus den Verträgen veröffentlichen. Was alle sehen, kann man nicht heimlich verkaufen. [Zustand: Namen +1, Alarm +1] → 244
+**[2]** Eine Anhörung nach dem Recht der Kirche verlangen, mit deinem Team als Zeugen. [Zustand: Vorschrift +1, Ruf Kirche +1] → 245
+**[3]** Den Schutz von ALEPH für Cube und Lizenz anbieten: Sicherheit, aber unter Aufsicht. [Zustand: Preis +1, Ruf ALEPH +1] → 246
+**[4]** Den Wagen mit Bragas Rechnern an der Mole stürmen, bevor er die Daten löscht. [Zustand: Befehl +1] → 247
+**[5]** Die Beweise June und der Familie geben: Die Akte gehört denen, die es betrifft. [Zustand: Namen +1, Beziehung June +1] → 248
 
 ## 244
 
@@ -437,11 +437,11 @@ Eine Lizenz kann man auf die gespeicherte Person selbst übertragen. Dann bestim
 
 Prisha sah auf die Werte. „Wir können Linas Stimme bald wecken“, sagte sie. „Kurz und ohne Körper. Dann fragen wir sie.“
 
-**[1]** Sela veröffentlicht Zeugenliste und Klauseln weiter [Zustand: Namen +1, Alarm +1] → 250
-**[2]** Sela lässt Anselm die Anhörung zu Ende führen [Zustand: Vorschrift +1, Ruf Kirche +1] → 251
-**[3]** Sela verhandelt ALEPH-Schutz nur als Angebot, nie als Aufsicht [Zustand: Preis +1, Ruf ALEPH +1] → 252
-**[4]** Sela sichert Klinik, Mole und Wiege mit Befehl [Zustand: Befehl +1, Alarm +1] → 253
-**[5]** Sela übergibt Beweise und Zeugenliste an June [Zustand: Namen +1, Beziehung June +1] → 254
+**[1]** Die Liste der Zeugen und die Vertragsbedingungen weiter veröffentlichen. [Zustand: Namen +1, Alarm +1] → 250
+**[2]** Pater Anselm die Anhörung zu Ende führen lassen. [Zustand: Vorschrift +1, Ruf Kirche +1] → 251
+**[3]** Den Schutz von ALEPH nur als Angebot aushandeln, nie als Aufsicht. [Zustand: Preis +1, Ruf ALEPH +1] → 252
+**[4]** Klinik, Mole und Wiege mit einem klaren Befehl sichern. [Zustand: Befehl +1, Alarm +1] → 253
+**[5]** Die Beweise und die Liste der Zeugen June übergeben. [Zustand: Namen +1, Beziehung June +1] → 254
 
 ## 250
 
@@ -542,11 +542,11 @@ Nicht geschafft: Die Stimme flackert, und die Zeit wird kürzer.
 Eintrag nicht geschafft: Zeit-1
 ```
 
-**[1]** Sela schweigt schon vor der Stimme und lässt June den Raum geben [Zustand: Namen +1, Beziehung June +1] → 256
-**[2]** Sela bereitet die ganze Wahrheit für Lina vor [Zustand: Namen +1, Ruf ALEPH −1] → 257
-**[3]** Sela bereitet ALEPH-Schutz als Angebot vor [Zustand: Preis +1, Ruf ALEPH +1] → 258
-**[4]** Sela bereitet SSS-Auftrag und gesicherten Ablauf vor [Zustand: Befehl +1, Vorschrift +1] → 259
-**[5]** Sela bereitet die Übertragung der Lizenz auf Lina selbst vor [Zustand: Vorschrift +1, Namen +1] → 260
+**[1]** Schon vorher schweigen und June den Raum überlassen. [Zustand: Namen +1, Beziehung June +1] → 256
+**[2]** Für Lina die ganze Wahrheit vorbereiten. [Zustand: Namen +1, Ruf ALEPH −1] → 257
+**[3]** Den Schutz von ALEPH als Angebot vorbereiten. [Zustand: Preis +1, Ruf ALEPH +1] → 258
+**[4]** Den Auftrag deines Teams und einen sicheren Ablauf vorbereiten. [Zustand: Befehl +1, Vorschrift +1] → 259
+**[5]** Vorbereiten, dass die Lizenz auf Lina selbst übergeht. [Zustand: Vorschrift +1, Namen +1] → 260
 
 ## 256
 
@@ -640,11 +640,11 @@ Anselm faltete die Hände. Mara bewachte die Tür. Denis hielt sein Buch bereit.
 
 Prisha hob die Hand. Gleich kam die Stimme. Sela musste entscheiden, ob sie schwieg, die Wahrheit sagte, etwas anbot, auf den Auftrag bestand oder die Übertragung bezeugte. Die Wahl selbst blieb bei Lina.
 
-**[1]** Sela schweigt und lässt June sprechen. Linas erste Stimme gehört keiner Institution. [Zustand: Namen +1, Beziehung June +1] → 262
-**[2]** Sela sagt Lina die ganze Wahrheit, auch über ALEPHs Interesse und ihre eigene Rückkehr. [Zustand: Namen +1, Ruf ALEPH −1] → 263
-**[3]** Sela bietet ALEPH-Schutz und den besten Körper an, wenn Lina jetzt zurückkehrt. [Zustand: Preis +1, Ruf ALEPH +1] → 264
-**[4]** Sela beruft sich auf SSS-Auftrag und Lizenz: Die Rückkehr ist gesichert, sie soll stattfinden. [Zustand: Befehl +1, Vorschrift +1] → 265
-**[5]** Sela bezeugt die Übertragung der Lizenz auf Lina selbst — sie gehört der Rückkehrerin. [Zustand: Vorschrift +1, Namen +1] → 266
+**[1]** Schweigen und June sprechen lassen. Linas erste Stimme soll kein Amt hören. [Zustand: Namen +1, Beziehung June +1] → 262
+**[2]** Lina die ganze Wahrheit sagen, auch über ALEPHs Pläne und deine eigene Rückkehr. [Zustand: Namen +1, Ruf ALEPH −1] → 263
+**[3]** Lina den Schutz von ALEPH und den besten Körper anbieten, wenn sie jetzt zurückkommt. [Zustand: Preis +1, Ruf ALEPH +1] → 264
+**[4]** Dich auf deinen Auftrag und die Lizenz berufen: Die Rückkehr soll jetzt stattfinden. [Zustand: Befehl +1, Vorschrift +1] → 265
+**[5]** Bezeugen, dass die Lizenz auf Lina selbst übergeht. Sie gehört ihr. [Zustand: Vorschrift +1, Namen +1] → 266
 
 ## 262
 
@@ -740,11 +740,11 @@ Sela stand im Keller. Prisha prüfte die Werte. June saß bei Lina, Mara stand a
 
 Draußen lag Porto Azul im Abendlicht. Sela musste entscheiden, was sie in der Stunde nach Linas Antwort tat.
 
-**[1]** Sela schreibt den Bericht mit allen Namen [Zustand: Namen +1, Ruf ALEPH −1] → 268
-**[2]** Sela lässt Milo Verfahren und Zeugenliste schließen [Zustand: Vorschrift +1, Ruf Kirche +1] → 269
-**[3]** Sela trägt ALEPHs Preis und Schuld offen [Zustand: Preis +1, Schuld +1] → 270
-**[4]** Sela sichert Klinik und Hafen nach Linas Stimme [Zustand: Befehl +1, Alarm +1] → 271
-**[5]** Sela bleibt bei June, Denis und der Wiege [Zustand: Namen +1, Beziehung June +1] → 272
+**[1]** Den Bericht mit allen Namen schreiben. [Zustand: Namen +1, Ruf ALEPH −1] → 268
+**[2]** Milo das Verfahren und die Liste der Zeugen abschließen lassen. [Zustand: Vorschrift +1, Ruf Kirche +1] → 269
+**[3]** Offen sagen, welchen Preis ALEPH verlangt, und die Schuld tragen. [Zustand: Preis +1, Schuld +1] → 270
+**[4]** Nach Linas Antwort Klinik und Hafen sichern. [Zustand: Befehl +1, Alarm +1] → 271
+**[5]** Bei June, Denis und der Wiege bleiben. [Zustand: Namen +1, Beziehung June +1] → 272
 
 ## 268
 
@@ -842,11 +842,11 @@ Sela spürte ihre Dienstmarke. Auf der Rückseite stand noch immer kein Name. Wa
 
 Jetzt musste Sela entscheiden, was sie in ihren Bericht und in ihr Gedächtnis schrieb. Ging es um die **Vorschrift**, um den **Preis**, um den **Befehl** oder um die **Namen**? Linas Wahl blieb in jedem Fall ihre eigene.
 
-**[1]** Sela schreibt Namen in Bericht und Marke [Zustand: Namen +1, Beziehung June +1] → 274
-**[2]** Sela schließt Verfahren, Anhörung und Übertragung [Zustand: Vorschrift +1, Ruf Kirche +1] → 275
-**[3]** Sela wägt Angebot, Preis und Schuld ein letztes Mal [Zustand: Preis +1, Schuld +1] → 276
-**[4]** Sela poliert die Marke für die Ehrung und liest vorher die Namen [Zustand: Befehl +1, Alarm +1] → 277
-**[5]** Sela übergibt Bericht und Beweise an June und Lina [Zustand: Namen +1, Vorschrift +1] → 278
+**[1]** Namen in deinen Bericht und auf deine Dienstmarke schreiben. [Zustand: Namen +1, Beziehung June +1] → 274
+**[2]** Das Verfahren, die Anhörung und die Übergabe der Lizenz abschließen. [Zustand: Vorschrift +1, Ruf Kirche +1] → 275
+**[3]** Angebot, Preis und Schuld ein letztes Mal abwägen. [Zustand: Preis +1, Schuld +1] → 276
+**[4]** Die Dienstmarke für die Ehrung polieren und vorher die Namen der Verletzten lesen. [Zustand: Befehl +1, Alarm +1] → 277
+**[5]** Den Bericht und die Beweise June und Lina geben. [Zustand: Namen +1, Vorschrift +1] → 278
 
 ## 274
 
