@@ -66,6 +66,9 @@ def bearbeite(a, o, sichern):
         else:
             a["prompt"] = {"quelle": "deepseek", "text": "(Probelauf: DeepSeek nicht aufgerufen)"}
         sichern()
+    if "anwesend" in a["prompt"]:  # nur Vorlagen von Personen, die wirklich in der Szene sind
+        a["figuren"] = [f for f in a["figuren"] if f["name"] in a["prompt"]["anwesend"]]
+        m_referenzen.run(a); sichern()
     if not o.echt:
         return
     a["_sichern"] = sichern
@@ -82,6 +85,7 @@ def main(argv=None):
     p.add_argument("--echt", action="store_true", help="Bilder erzeugen (kostet Buzz)")
     p.add_argument("--nur-prompt", action="store_true", help="DeepSeek aufrufen, aber kein Bild")
     p.add_argument("--probe", type=int, help="nur N Abschnitte")
+    p.add_argument("--liste", help="nur die Abschnitte aus dieser JSON-Datei: {Satz: {Nummer: ...}}")
     p.add_argument("--von", type=int, default=1)
     p.add_argument("--bis", type=int, default=999)
     p.add_argument("--max-buzz", type=int, default=500)
@@ -91,10 +95,13 @@ def main(argv=None):
     o = p.parse_args(argv)
 
     saetze = list(c["saetze"]) if o.satz == "alle" else [o.satz]
+    nur = lade(o.liste) if o.liste else None
     offen, gruppen = [], []
     try:
         for satz in saetze:
-            teil = list(m_abschnitt.offene(satz, o.von, o.bis))
+            if nur is not None and satz not in nur:
+                continue
+            teil = [nr for nr in m_abschnitt.offene(satz, o.von, o.bis) if nur is None or str(nr) in nur[satz]]
             gruppen.append([(satz, nr) for nr in (teil if o.probe is None else teil[: o.probe])])
         # reihum je Satz ein Bild, damit Fehler in jedem Satz früh sichtbar sind
         offen = [x for runde in itertools.zip_longest(*gruppen) for x in runde if x]

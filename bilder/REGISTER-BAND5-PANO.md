@@ -8,14 +8,14 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 2 | 1 | Mara Voss, June Park | Kathedrale | `band4/bilder/mara-zivilistin-june-cube.webp` | `bilder/abschnitte-band5-pano/abschnitt-002.webp` |
 | 3 | 1 | Mara Voss, June Park | Porto Azul | `bilder/stimmung-band45/band5-pano-akt1.webp` | `bilder/abschnitte-band5-pano/abschnitt-003.webp` |
 | 4 | 1 | Mara Voss, June Park, Lina Park | Porto Azul | `band5/bilder/june-lina-cube.webp` | `bilder/abschnitte-band5-pano/abschnitt-004.webp` |
-| 5 | 1 | Mara Voss, Denis Adeyemi, June Park, Lina Park | Kathedrale | `band5/bilder/titel-mara-swiss-guard.webp` | `bilder/abschnitte-band5-pano/abschnitt-005.webp` |
+| 5 | 1 | Mara Voss, Denis Adeyemi, June Park | Kathedrale | `band5/bilder/titel-mara-swiss-guard.webp` | `bilder/abschnitte-band5-pano/abschnitt-005.webp` |
 | 6 | 1 | Mara Voss, June Park | Kathedrale | `bilder/stimmung-band45/band5-pano-akt4.webp` | `bilder/abschnitte-band5-pano/abschnitt-006.webp` |
 | 7 | 1 | Mara Voss, Denis Adeyemi, June Park, Lina Park | Kathedrale | `band4/bilder/mara-zivilistin-june-cube.webp` | `bilder/abschnitte-band5-pano/abschnitt-007.webp` |
-| 8 | 1 | Mara Voss, Lina Park | Büro | `bilder/stimmung-band45/band5-pano-akt2.webp` | `bilder/abschnitte-band5-pano/abschnitt-008.webp` |
-| 9 | 1 | Mara Voss, June Park, Lina Park | Dach | `bilder/stimmung-band45/band5-pano-akt3.webp` | `bilder/abschnitte-band5-pano/abschnitt-009.webp` |
+| 8 | 1 | Mara Voss | Büro | `bilder/stimmung-band45/band5-pano-akt2.webp` | `bilder/abschnitte-band5-pano/abschnitt-008.webp` |
+| 9 | 1 | Filomena Lima, Mara Voss, Lina Park, June Park | Dach | `bilder/stimmung-band45/band5-pano-akt3.webp` | `bilder/abschnitte-band5-pano/abschnitt-009.webp` |
 | 10 | 1 | Mara Voss, June Park | Kathedrale | `bilder/stimmung/mara-voss.webp` | `bilder/abschnitte-band5-pano/abschnitt-010.webp` |
 | 11 | 1 | Mara Voss, June Park, Lina Park | Kathedrale | `bilder/referenz/mara-voss.webp` | `bilder/abschnitte-band5-pano/abschnitt-011.webp` |
-| 12 | 1 | Mara Voss, Denis Adeyemi | Porto Azul | `bilder/referenz/denis-adeyemi.webp` | `bilder/abschnitte-band5-pano/abschnitt-012.webp` |
+| 12 | 1 | Denis Adeyemi, Filomena Lima, Mara Voss | Porto Azul | `bilder/referenz/denis-adeyemi.webp` | `bilder/abschnitte-band5-pano/abschnitt-012.webp` |
 | 13 | 1 | Mara Voss, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Kathedrale | `bilder/stimmung/vera-antonova.webp` | `bilder/abschnitte-band5-pano/abschnitt-013.webp` |
 | 14 | 1 | Mara Voss, Benedikt Riva, June Park, Lina Park | Dach | `bilder/freizeit/benedikt-vogt-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-014.webp` |
 | 15 | 1 | Mara Voss, Benedikt Riva, June Park, Lina Park | Dach | `bilder/stimmung/benedikt-vogt.webp` | `bilder/abschnitte-band5-pano/abschnitt-015.webp` |
@@ -25,18 +25,18 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 19 | 1 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Tomas Voss, Selin Yilmaz | Porto Azul | `bilder/freizeit/mara-voss-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-019.webp` |
 | 20 | 1 | Mara Voss, Hedda Lindqvist, June Park, Lina Park | Büro | `bilder/freizeit/vera-antonova-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-020.webp` |
 | 21 | 1 | Mara Voss, Lina Park, Caspar Roux | Porto Azul | `bilder/referenz/lina-park.webp` | `bilder/abschnitte-band5-pano/abschnitt-021.webp` |
-| 22 | 1 | Mara Voss, Denis Adeyemi, Lina Park | Porto Azul | `bilder/freizeit/denis-adeyemi-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-022.webp` |
-| 23 | 1 | Mara Voss, June Park, Lina Park, Tomas Voss, Selin Yilmaz | Kathedrale | `bilder/freizeit/tomas-voss-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-023.webp` |
+| 22 | 1 | Filomena Lima, Mara Voss, Denis Adeyemi, Lina Park | Porto Azul | `bilder/freizeit/denis-adeyemi-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-022.webp` |
+| 23 | 1 | Selin Yilmaz, Tomas Voss, Mara Voss, Lina Park | Kathedrale | `bilder/freizeit/tomas-voss-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-023.webp` |
 | 24 | 1 | Mara Voss, Hedda Lindqvist | Kathedrale | `band4/bilder/titel-mara-orc.webp` | `bilder/abschnitte-band5-pano/abschnitt-024.webp` |
 | 25 | 1 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Tomas Voss, Selin Yilmaz, Sela Armitage, Noemi Sartor | Kathedrale | `bilder/stimmung/tomas-voss.webp` | `bilder/abschnitte-band5-pano/abschnitt-025.webp` |
-| 26 | 1 | Mara Voss, Denis Adeyemi, June Park, Lina Park, Sela Armitage | Kathedrale | `bilder/freizeit/lina-park-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-026.webp` |
-| 27 | 1 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, Lina Park | Büro | `band5/bilder/titel-mara-swiss-guard.webp` | `bilder/abschnitte-band5-pano/abschnitt-027.webp` |
+| 26 | 1 | Mara Voss, Lina Park, Denis Adeyemi, Hauptmann Esteban Ibarra, Álvaro Seixas | Kathedrale | `bilder/freizeit/lina-park-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-026.webp` |
+| 27 | 1 | Hauptmannin Hedda Lindqvist, Denis Adeyemi, Lina Park, Pater Benedikt Riva | Büro | `band5/bilder/titel-mara-swiss-guard.webp` | `bilder/abschnitte-band5-pano/abschnitt-027.webp` |
 | 28 | 1 | Mara Voss, June Park, Lina Park | Kathedrale | `bilder/freizeit/june-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-028.webp` |
 | 29 | 1 | Mara Voss, Hedda Lindqvist, Lina Park | Kathedrale | `bilder/stimmung/miriam-kade.webp` | `bilder/abschnitte-band5-pano/abschnitt-029.webp` |
 | 30 | 1 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park, Noemi Sartor, Caspar Roux | Büro | `bilder/referenz/june.webp` | `bilder/abschnitte-band5-pano/abschnitt-030.webp` |
 | 31 | 1 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Tomas Voss, Selin Yilmaz, Sela Armitage | Kathedrale | `bilder/referenz/tomas-voss.webp` | `bilder/abschnitte-band5-pano/abschnitt-031.webp` |
 | 32 | 1 | Mara Voss, June Park, Lina Park | Regen | `bilder/referenz/miriam-kade.webp` | `bilder/abschnitte-band5-pano/abschnitt-032.webp` |
-| 33 | 1 | Mara Voss, Denis Adeyemi, Caspar Roux | Kathedrale | `bilder/referenz/emil-kovac.webp` | `bilder/abschnitte-band5-pano/abschnitt-033.webp` |
+| 33 | 1 | Denis Adeyemi, Mara Voss, Filomena Lima, Lina Park, Aisha Adeyemi | Kathedrale | `bilder/referenz/emil-kovac.webp` | `bilder/abschnitte-band5-pano/abschnitt-033.webp` |
 | 34 | 1 | Mara Voss, June Park, Lina Park, Tomas Voss, Selin Yilmaz | Büro | `bilder/freizeit/selin-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-034.webp` |
 | 35 | 1 | Mara Voss, June Park, Sela Armitage | Büro | `band4/bilder/sela-aleph.webp` | `bilder/abschnitte-band5-pano/abschnitt-035.webp` |
 | 36 | 1 | Mara Voss, Denis Adeyemi, Benedikt Riva, June Park, Lina Park | Kathedrale | `bilder/referenz/paulo-serra.webp` | `bilder/abschnitte-band5-pano/abschnitt-036.webp` |
@@ -44,7 +44,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 38 | 1 | Mara Voss | Kathedrale | `bilder/stimmung/elena-quintana.webp` | `bilder/abschnitte-band5-pano/abschnitt-038.webp` |
 | 39 | 1 | Mara Voss, Denis Adeyemi, June Park, Lina Park | Porto Azul | `bilder/referenz/elena-quintana.webp` | `bilder/abschnitte-band5-pano/abschnitt-039.webp` |
 | 40 | 1 | Mara Voss, Denis Adeyemi, Benedikt Riva, June Park | Kathedrale | `bilder/referenz/o12-botschafterin.webp` | `bilder/abschnitte-band5-pano/abschnitt-040.webp` |
-| 41 | 1 | Mara Voss, Hedda Lindqvist | Dach | `bilder/referenz/morat-verbindung.webp` | `bilder/abschnitte-band5-pano/abschnitt-041.webp` |
+| 41 | 1 | Hauptmannin Hedda Lindqvist, Mara Voss, Álvaro Seixas, Denis Adeyemi | Dach | `bilder/referenz/morat-verbindung.webp` | `bilder/abschnitte-band5-pano/abschnitt-041.webp` |
 | 42 | 1 | Mara Voss, Denis Adeyemi, Lina Park, Caspar Roux | Porto Azul | `bilder/referenz/noa.webp` | `bilder/abschnitte-band5-pano/abschnitt-042.webp` |
 | 43 | 1 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Kathedrale | `bilder/freizeit/ibarra-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-043.webp` |
 | 44 | 1 | Mara Voss, Denis Adeyemi | Kathedrale | `bilder/referenz/tohaa-verbuendete.webp` | `bilder/abschnitte-band5-pano/abschnitt-044.webp` |
@@ -54,9 +54,9 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 48 | 1 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Caspar Roux | Klinik | `bilder/stimmung/kliniknetz-leitung-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-048.webp` |
 | 49 | 1 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage, Noemi Sartor | Kathedrale | `band5/bilder/sela-aleph.webp` | `bilder/abschnitte-band5-pano/abschnitt-049.webp` |
 | 50 | 1 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park, Noemi Sartor, Caspar Roux | Büro | `bilder/referenz/baltasar-coelho.webp` | `bilder/abschnitte-band5-pano/abschnitt-050.webp` |
-| 51 | 1 | Mara Voss, Hedda Lindqvist, Noemi Sartor | Porto Azul | `bilder/freizeit/pablo-reyes-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-051.webp` |
+| 51 | 1 | Mara Voss, Álvaro Seixas, Hauptmannin Hedda Lindqvist, Noemi Sartor | Porto Azul | `bilder/freizeit/pablo-reyes-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-051.webp` |
 | 52 | 1 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, Lina Park, Noemi Sartor | Kathedrale | `bilder/freizeit/zellensprecher-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-052.webp` |
-| 53 | 1 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, Lina Park, Caspar Roux | Porto Azul | `bilder/freizeit/bruno-salas-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-053.webp` |
+| 53 | 1 | Álvaro Seixas, Mara Voss, Caspar Roux, Lina Park, Pater Benedikt Riva, Hauptmannin Hedda Lindqvist | Porto Azul | `bilder/freizeit/bruno-salas-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-053.webp` |
 | 54 | 1 | Mara Voss, Hedda Lindqvist, June Park, Lina Park, Sela Armitage, Caspar Roux | Kathedrale | `bilder/stimmung/aleph-audit-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-054.webp` |
 | 55 | 1 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park | Büro | `bilder/freizeit/samenwaechter-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-055.webp` |
 | 56 | 1 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Tomas Voss, Selin Yilmaz, Caspar Roux | Kathedrale | `bilder/referenz/vasco-ribeiro.webp` | `bilder/abschnitte-band5-pano/abschnitt-056.webp` |
@@ -64,7 +64,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 58 | 2 | Mara Voss, Hedda Lindqvist, Lina Park | Dach | `bilder/freizeit/celeste-arnaud-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-058.webp` |
 | 59 | 2 | Mara Voss, Hedda Lindqvist, Lina Park | Kathedrale | `bilder/stimmung/yuna-kisaragi.webp` | `bilder/abschnitte-band5-pano/abschnitt-059.webp` |
 | 60 | 2 | Mara Voss, Hedda Lindqvist | Kathedrale | `bilder/referenz/yuna-kisaragi.webp` | `bilder/abschnitte-band5-pano/abschnitt-060.webp` |
-| 61 | 2 | Mara Voss, Benedikt Riva, Hedda Lindqvist, Lina Park | Porto Azul | `bilder/stimmung/rin-hoshino.webp` | `bilder/abschnitte-band5-pano/abschnitt-061.webp` |
+| 61 | 2 | Mara Voss, Hauptmannin Hedda Lindqvist, Lina Park, Pater Benedikt Riva | Porto Azul | `bilder/stimmung/rin-hoshino.webp` | `bilder/abschnitte-band5-pano/abschnitt-061.webp` |
 | 62 | 2 | Mara Voss, Hedda Lindqvist, June Park, Lina Park | Büro | `bilder/referenz/rin-hoshino.webp` | `bilder/abschnitte-band5-pano/abschnitt-062.webp` |
 | 63 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Kathedrale | `bilder/freizeit/paulo-serra-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-063.webp` |
 | 64 | 2 | Mara Voss, Hedda Lindqvist, June Park, Lina Park, Tomas Voss, Selin Yilmaz | Porto Azul | `bilder/referenz/selin.webp` | `bilder/abschnitte-band5-pano/abschnitt-064.webp` |
@@ -85,33 +85,33 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 79 | 2 | Mara Voss, Denis Adeyemi, June Park, Lina Park, Tomas Voss | Klinik | `bilder/freizeit/petra-lind-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-079.webp` |
 | 80 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Büro | `bilder/freizeit/silk-haendler-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-080.webp` |
 | 81 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Tomas Voss, Selin Yilmaz, Sela Armitage, Noemi Sartor | Kathedrale | `bilder/referenz/aleph-audit.webp` | `bilder/abschnitte-band5-pano/abschnitt-081.webp` |
-| 82 | 2 | Mara Voss, Hedda Lindqvist | Regen | `bilder/freizeit/der-wartende-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-082.webp` |
-| 83 | 2 | Mara Voss, Benedikt Riva, Hedda Lindqvist, Lina Park | Büro | `bilder/freizeit/ines-duarte-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-083.webp` |
+| 82 | 2 | Mara Voss, Filomena Lima, Hauptmannin Hedda Lindqvist | Regen | `bilder/freizeit/der-wartende-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-082.webp` |
+| 83 | 2 | Mara Voss, Hauptmannin Hedda Lindqvist, Lina Park, Pater Benedikt Riva | Büro | `bilder/freizeit/ines-duarte-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-083.webp` |
 | 84 | 2 | Mara Voss, Benedikt Riva, June Park, Lina Park | Dach | `bilder/freizeit/graciela-prado-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-084.webp` |
 | 85 | 2 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, Noemi Sartor, Caspar Roux | Büro | `bilder/freizeit/samir-haddad-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-085.webp` |
 | 86 | 2 | Mara Voss, Hedda Lindqvist, June Park, Lina Park, Tomas Voss, Selin Yilmaz | Kathedrale | `bilder/freizeit/ilya-sorokin-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-086.webp` |
 | 87 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Kathedrale | `bilder/stimmung/petra-lind.webp` | `bilder/abschnitte-band5-pano/abschnitt-087.webp` |
 | 88 | 2 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park | Porto Azul | `bilder/referenz/petra-lind.webp` | `bilder/abschnitte-band5-pano/abschnitt-088.webp` |
 | 89 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, June Park, Lina Park | Porto Azul | `bilder/freizeit/joaquin-nulo-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-089.webp` |
-| 90 | 2 | Mara Voss, Hedda Lindqvist, Lina Park | Büro | `bilder/freizeit/yuna-kisaragi-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-090.webp` |
+| 90 | 2 | Mara Voss, Lina Park, Hauptmannin Hedda Lindqvist | Büro | `bilder/freizeit/yuna-kisaragi-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-090.webp` |
 | 91 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Kathedrale | `bilder/freizeit/lucia-ferrer-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-091.webp` |
 | 92 | 2 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, Noemi Sartor | Porto Azul | `bilder/stimmung-band45/band5-pano-akt2.webp` | `bilder/abschnitte-band5-pano/abschnitt-092.webp` |
 | 93 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Tomas Voss, Selin Yilmaz | Porto Azul | `bilder/referenz/ei-stimme.webp` | `bilder/abschnitte-band5-pano/abschnitt-093.webp` |
 | 94 | 2 | Mara Voss, Benedikt Riva, Hedda Lindqvist, Lina Park | Porto Azul | `bilder/stimmung/celeste-arnaud.webp` | `bilder/abschnitte-band5-pano/abschnitt-094.webp` |
 | 95 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist | Kathedrale | `bilder/referenz/celeste-arnaud.webp` | `bilder/abschnitte-band5-pano/abschnitt-095.webp` |
-| 96 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist | Kathedrale | `bilder/referenz/elias-saren.webp` | `bilder/abschnitte-band5-pano/abschnitt-096.webp` |
+| 96 | 2 | Mara Voss, Denis Adeyemi, Pater Benedikt Riva, Hauptmannin Hedda Lindqvist | Kathedrale | `bilder/referenz/elias-saren.webp` | `bilder/abschnitte-band5-pano/abschnitt-096.webp` |
 | 97 | 2 | Mara Voss, Denis Adeyemi, June Park, Lina Park | Büro | `bilder/freizeit/sofia-andrade-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-097.webp` |
 | 98 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Büro | `bilder/stimmung/pablo-reyes.webp` | `bilder/abschnitte-band5-pano/abschnitt-098.webp` |
 | 99 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Noemi Sartor | Kathedrale | `bilder/freizeit/aleph-audit-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-099.webp` |
 | 100 | 2 | Mara Voss, Denis Adeyemi, June Park, Lina Park, Noemi Sartor, Caspar Roux | Porto Azul | `bilder/referenz/pablo-reyes.webp` | `bilder/abschnitte-band5-pano/abschnitt-100.webp` |
 | 101 | 2 | Mara Voss, Denis Adeyemi, June Park, Lina Park, Tomas Voss, Selin Yilmaz | Büro | `bilder/stimmung/ilya-sorokin.webp` | `bilder/abschnitte-band5-pano/abschnitt-101.webp` |
 | 102 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Caspar Roux | Porto Azul | `bilder/referenz/ilya-sorokin.webp` | `bilder/abschnitte-band5-pano/abschnitt-102.webp` |
-| 103 | 2 | Mara Voss, Benedikt Riva, June Park, Lina Park | Kathedrale | `bilder/freizeit/rin-hoshino-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-103.webp` |
+| 103 | 2 | Mara Voss, Lina Park, Pater Benedikt Riva, June Park, Filomena Lima | Kathedrale | `bilder/freizeit/rin-hoshino-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-103.webp` |
 | 104 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage, Caspar Roux | Kathedrale | `bilder/referenz/vanda-rocha.webp` | `bilder/abschnitte-band5-pano/abschnitt-104.webp` |
 | 105 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Klinik | `bilder/referenz/yara.webp` | `bilder/abschnitte-band5-pano/abschnitt-105.webp` |
 | 106 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, Lina Park | Kathedrale | `bilder/stimmung/ibarra.webp` | `bilder/abschnitte-band5-pano/abschnitt-106.webp` |
-| 107 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist | Büro | `bilder/referenz/ibarra.webp` | `bilder/abschnitte-band5-pano/abschnitt-107.webp` |
-| 108 | 2 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park | Büro | `bilder/freizeit/carla-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-108.webp` |
+| 107 | 2 | Mara Voss, Hauptmannin Hedda Lindqvist, Denis Adeyemi, Pater Benedikt Riva | Büro | `bilder/referenz/ibarra.webp` | `bilder/abschnitte-band5-pano/abschnitt-107.webp` |
+| 108 | 2 | Mara Voss, Denis Adeyemi, June Park, Hauptmannin Hedda Lindqvist | Büro | `bilder/freizeit/carla-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-108.webp` |
 | 109 | 2 | Mara Voss, Denis Adeyemi, Hedda Lindqvist | Porto Azul | `bilder/referenz/mei-lin-zhao.webp` | `bilder/abschnitte-band5-pano/abschnitt-109.webp` |
 | 110 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Dach | `bilder/freizeit/baltasar-coelho-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-110.webp` |
 | 111 | 2 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Kathedrale | `bilder/stimmung/ines-duarte.webp` | `bilder/abschnitte-band5-pano/abschnitt-111.webp` |
@@ -139,7 +139,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 133 | 3 | Mara Voss, Denis Adeyemi, June Park, Noemi Sartor | Büro | `bilder/stimmung/zellensprecher-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-133.webp` |
 | 134 | 3 | Mara Voss, Denis Adeyemi, Benedikt Riva, June Park, Lina Park | Kathedrale | `bilder/stimmung/elias-saren-neu-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-134.webp` |
 | 135 | 3 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park, Noemi Sartor | Büro | `bilder/stimmung/morat-verbindung-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-135.webp` |
-| 136 | 3 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park | Büro | `bilder/stimmung/ariaden-verbindung-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-136.webp` |
+| 136 | 3 | Denis Adeyemi, Mara Voss, June Park, Hauptmannin Hedda Lindqvist, Pater Benedikt Riva | Büro | `bilder/stimmung/ariaden-verbindung-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-136.webp` |
 | 137 | 3 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage | Kathedrale | `bilder/stimmung/tohaa-verbuendete-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-137.webp` |
 | 138 | 3 | Mara Voss, Denis Adeyemi, June Park | Büro | `bilder/stimmung/helena-braga-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-138.webp` |
 | 139 | 3 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, Lina Park | Büro | `bilder/stimmung/silk-haendler-stimmung.webp` | `bilder/abschnitte-band5-pano/abschnitt-139.webp` |
@@ -150,7 +150,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 144 | 3 | Mara Voss, Denis Adeyemi, Noemi Sartor | Kathedrale | `bilder/referenz/shohei-iwata.webp` | `bilder/abschnitte-band5-pano/abschnitt-144.webp` |
 | 145 | 3 | Mara Voss, Denis Adeyemi, June Park, Lina Park | Porto Azul | `bilder/stimmung/carla-mendes.webp` | `bilder/abschnitte-band5-pano/abschnitt-145.webp` |
 | 146 | 3 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Noemi Sartor | Kathedrale | `bilder/freizeit/emil-kovac-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-146.webp` |
-| 147 | 3 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park | Porto Azul | `bilder/referenz/zellensprecher.webp` | `bilder/abschnitte-band5-pano/abschnitt-147.webp` |
+| 147 | 3 | Mara Voss, Hauptmannin Hedda Lindqvist, Denis Adeyemi, June Park | Porto Azul | `bilder/referenz/zellensprecher.webp` | `bilder/abschnitte-band5-pano/abschnitt-147.webp` |
 | 148 | 3 | Mara Voss, Denis Adeyemi, June Park, Lina Park, Tomas Voss, Selin Yilmaz | Porto Azul | `bilder/freizeit/mara-voss-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-148.webp` |
 | 149 | 3 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage | Kathedrale | `bilder/stimmung/lucia-ferrer.webp` | `bilder/abschnitte-band5-pano/abschnitt-149.webp` |
 | 150 | 3 | Mara Voss, Hedda Lindqvist | Porto Azul | `bilder/referenz/lucia-ferrer.webp` | `bilder/abschnitte-band5-pano/abschnitt-150.webp` |
@@ -173,16 +173,16 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 167 | 3 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Sela Armitage | Klinik | `bilder/stimmung/vivian-cross.webp` | `bilder/abschnitte-band5-pano/abschnitt-167.webp` |
 | 168 | 3 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage, Noemi Sartor | Klinik | `bilder/referenz/vivian-cross.webp` | `bilder/abschnitte-band5-pano/abschnitt-168.webp` |
 | 169 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist | Klinik | `bilder/stimmung-band45/band5-pano-akt4.webp` | `bilder/abschnitte-band5-pano/abschnitt-169.webp` |
-| 170 | 4 | Mara Voss, Denis Adeyemi, Hedda Lindqvist | Porto Azul | `bilder/stimmung-band45/band5-pano-akt4.webp` | `bilder/abschnitte-band5-pano/abschnitt-170.webp` |
+| 170 | 4 | Mara Voss, Hauptmannin Hedda Lindqvist, Denis Adeyemi | Porto Azul | `bilder/stimmung-band45/band5-pano-akt4.webp` | `bilder/abschnitte-band5-pano/abschnitt-170.webp` |
 | 171 | 4 | Mara Voss, Denis Adeyemi, June Park, Lina Park | Kathedrale | `band4/bilder/pano-team.webp` | `bilder/abschnitte-band5-pano/abschnitt-171.webp` |
 | 172 | 4 | Mara Voss, Benedikt Riva, Lina Park | Kathedrale | `band5/bilder/pano-team.webp` | `bilder/abschnitte-band5-pano/abschnitt-172.webp` |
 | 173 | 4 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park | Kathedrale | `bilder/stimmung/jonas-feld.webp` | `bilder/abschnitte-band5-pano/abschnitt-173.webp` |
-| 174 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist | Porto Azul | `bilder/referenz/jonas-feld.webp` | `bilder/abschnitte-band5-pano/abschnitt-174.webp` |
+| 174 | 4 | Mara Voss, Denis Adeyemi, Filomena Lima, Pater Benedikt Riva, Hauptmannin Hedda Lindqvist | Porto Azul | `bilder/referenz/jonas-feld.webp` | `bilder/abschnitte-band5-pano/abschnitt-174.webp` |
 | 175 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park | Porto Azul | `bilder/referenz/graciela-prado.webp` | `bilder/abschnitte-band5-pano/abschnitt-175.webp` |
-| 176 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist | Porto Azul | `bilder/referenz/silk-haendler.webp` | `bilder/abschnitte-band5-pano/abschnitt-176.webp` |
+| 176 | 4 | Mara Voss, Hauptmannin Hedda Lindqvist, Denis Adeyemi, Pater Benedikt Riva, Álvaro Seixas | Porto Azul | `bilder/referenz/silk-haendler.webp` | `bilder/abschnitte-band5-pano/abschnitt-176.webp` |
 | 177 | 4 | Mara Voss, Denis Adeyemi, June Park, Lina Park | Kathedrale | `bilder/freizeit/ei-stimme-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-177.webp` |
 | 178 | 4 | Mara Voss, Benedikt Riva, Lina Park | Kathedrale | `bilder/referenz/marta-ilves.webp` | `bilder/abschnitte-band5-pano/abschnitt-178.webp` |
-| 179 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist | Porto Azul | `bilder/referenz/helena-braga.webp` | `bilder/abschnitte-band5-pano/abschnitt-179.webp` |
+| 179 | 4 | Mara Voss, Denis Adeyemi, Álvaro Seixas, Pater Benedikt Riva, Hauptmannin Hedda Lindqvist | Porto Azul | `bilder/referenz/helena-braga.webp` | `bilder/abschnitte-band5-pano/abschnitt-179.webp` |
 | 180 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage | Porto Azul | `bilder/referenz/samir-haddad.webp` | `bilder/abschnitte-band5-pano/abschnitt-180.webp` |
 | 181 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park | Porto Azul | `bilder/freizeit/tohaa-verbuendete-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-181.webp` |
 | 182 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, June Park, Lina Park | Dach | `bilder/freizeit/claire-vasseur-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-182.webp` |
@@ -193,7 +193,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 187 | 4 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park, Tomas Voss, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/stimmung/tomas-voss.webp` | `bilder/abschnitte-band5-pano/abschnitt-187.webp` |
 | 188 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, June Park, Lina Park, Sela Armitage | Klinik | `bilder/freizeit/benedikt-vogt-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-188.webp` |
 | 189 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage, Noemi Sartor | Kathedrale | `bilder/stimmung/vera-antonova.webp` | `bilder/abschnitte-band5-pano/abschnitt-189.webp` |
-| 190 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, Caspar Roux | Porto Azul | `bilder/referenz/vera-antonova.webp` | `bilder/abschnitte-band5-pano/abschnitt-190.webp` |
+| 190 | 4 | Mara Voss, Caspar Roux, Hauptmannin Hedda Lindqvist, Denis Adeyemi, Hauptmann Esteban Ibarra, Pater Benedikt Riva, Álvaro Seixas | Porto Azul | `bilder/referenz/vera-antonova.webp` | `bilder/abschnitte-band5-pano/abschnitt-190.webp` |
 | 191 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage | Klinik | `bilder/stimmung/benedikt-vogt.webp` | `bilder/abschnitte-band5-pano/abschnitt-191.webp` |
 | 192 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage, Caspar Roux | Klinik | `bilder/referenz/benedikt-vogt.webp` | `bilder/abschnitte-band5-pano/abschnitt-192.webp` |
 | 193 | 4 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage | Klinik | `bilder/referenz/ana-almeida.webp` | `bilder/abschnitte-band5-pano/abschnitt-193.webp` |
@@ -244,13 +244,13 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 238 | 5 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park | Porto Azul | `bilder/freizeit/mei-lin-zhao-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-238.webp` |
 | 239 | 5 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Sela Armitage, Noemi Sartor | Büro | `bilder/freizeit/shohei-iwata-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-239.webp` |
 | 240 | 5 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park | Porto Azul | `bilder/referenz/baltasar-coelho.webp` | `bilder/abschnitte-band5-pano/abschnitt-240.webp` |
-| 241 | 5 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, DAK-7 | Porto Azul | `bilder/freizeit/pablo-reyes-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-241.webp` |
+| 241 | 5 | Mara Voss, Denis Adeyemi, Hauptmannin Hedda Lindqvist, DAK-7, Pater Benedikt Riva, Álvaro Seixas | Porto Azul | `bilder/freizeit/pablo-reyes-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-241.webp` |
 | 242 | 5 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Prisha Nair | Porto Azul | `bilder/freizeit/zellensprecher-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-242.webp` |
 | 243 | 5 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park | Porto Azul | `bilder/freizeit/bruno-salas-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-243.webp` |
 | 244 | 5 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park | Porto Azul | `bilder/freizeit/samenwaechter-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-244.webp` |
 | 245 | 5 | Mara Voss, Denis Adeyemi, Benedikt Riva, June Park, Lina Park | Klinik | `bilder/freizeit/celeste-arnaud-freizeit.webp` | `bilder/abschnitte-band5-pano/abschnitt-245.webp` |
 | 246 | 5 | Mara Voss, Denis Adeyemi, Hedda Lindqvist, June Park, Lina Park | Kathedrale | `bilder/stimmung/yuna-kisaragi.webp` | `bilder/abschnitte-band5-pano/abschnitt-246.webp` |
-| 247 | 5 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist | Porto Azul | `bilder/referenz/yuna-kisaragi.webp` | `bilder/abschnitte-band5-pano/abschnitt-247.webp` |
+| 247 | 5 | Mara Voss, Denis Adeyemi, Hauptmannin Hedda Lindqvist, Álvaro Seixas, Pater Benedikt Riva | Porto Azul | `bilder/referenz/yuna-kisaragi.webp` | `bilder/abschnitte-band5-pano/abschnitt-247.webp` |
 | 248 | 5 | Benedikt Riva, June Park, Lina Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/referenz/daniel-osei.webp` | `bilder/abschnitte-band5-pano/abschnitt-248.webp` |
 | 249 | 5 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park, Sela Armitage | Porto Azul | `bilder/stimmung/rin-hoshino.webp` | `bilder/abschnitte-band5-pano/abschnitt-249.webp` |
 | 250 | 5 | Mara Voss, Denis Adeyemi, Benedikt Riva, Hedda Lindqvist, June Park, Lina Park | Porto Azul | `bilder/referenz/rin-hoshino.webp` | `bilder/abschnitte-band5-pano/abschnitt-250.webp` |

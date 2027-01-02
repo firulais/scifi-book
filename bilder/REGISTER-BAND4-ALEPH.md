@@ -77,11 +77,11 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 71 | 2 | Lina Park, June Park, Sela Armitage | Porto Azul | `bilder/referenz/lina-park.webp` | `bilder/abschnitte-band4-aleph/abschnitt-071.webp` |
 | 72 | 2 | Selin Yilmaz, Sela Armitage, Prisha Nair, DAK-7 | Porto Azul | `bilder/stimmung/vivian-cross.webp` | `bilder/abschnitte-band4-aleph/abschnitt-072.webp` |
 | 73 | 2 | Denis Adeyemi, Sela Armitage, Kian Boateng | Büro | `bilder/referenz/vivian-cross.webp` | `bilder/abschnitte-band4-aleph/abschnitt-073.webp` |
-| 74 | 2 | Sela Armitage, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/referenz/ana-almeida.webp` | `bilder/abschnitte-band4-aleph/abschnitt-074.webp` |
+| 74 | 2 | Milo Ferreira, Sela Armitage, Filomena Lima, Rui Almeida | Porto Azul | `bilder/referenz/ana-almeida.webp` | `bilder/abschnitte-band4-aleph/abschnitt-074.webp` |
 | 75 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `band4/bilder/pano-team.webp` | `bilder/abschnitte-band4-aleph/abschnitt-075.webp` |
 | 76 | 2 | Lina Park, June Park, Sela Armitage, Prisha Nair, DAK-7 | Porto Azul | `bilder/freizeit/lina-park-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-076.webp` |
 | 77 | 2 | Mara Voss, Sela Armitage, Kian Boateng, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/ana-almeida-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-077.webp` |
-| 78 | 2 | Sela Armitage, Kian Boateng, Milo Ferreira, Rui Almeida | Porto Azul | `band5/bilder/pano-team.webp` | `bilder/abschnitte-band4-aleph/abschnitt-078.webp` |
+| 78 | 2 | Sela Armitage, Milo Ferreira, Hauptmann Esteban Ibarra, Kian Boateng | Porto Azul | `band5/bilder/pano-team.webp` | `bilder/abschnitte-band4-aleph/abschnitt-078.webp` |
 | 79 | 2 | Selin Yilmaz, Sela Armitage, Prisha Nair, DAK-7 | Dach | `bilder/stimmung/jonas-feld.webp` | `bilder/abschnitte-band4-aleph/abschnitt-079.webp` |
 | 80 | 2 | Mara Voss, Lina Park, Sela Armitage, Kian Boateng, Milo Ferreira | Porto Azul | `bilder/referenz/jonas-feld.webp` | `bilder/abschnitte-band4-aleph/abschnitt-080.webp` |
 | 81 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage, Prisha Nair, DAK-7 | Porto Azul | `band5/bilder/june-lina-cube.webp` | `bilder/abschnitte-band4-aleph/abschnitt-081.webp` |
@@ -89,7 +89,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 83 | 2 | Mara Voss, Denis Adeyemi, Sela Armitage, Prisha Nair | Porto Azul | `bilder/referenz/silk-haendler.webp` | `bilder/abschnitte-band4-aleph/abschnitt-083.webp` |
 | 84 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/freizeit/ei-stimme-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-084.webp` |
 | 85 | 2 | Mara Voss, Lina Park, Tomas Voss, June Park, Sela Armitage | Dach | `bilder/freizeit/tomas-voss-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-085.webp` |
-| 86 | 2 | Sela Armitage | Büro | `bilder/freizeit/vera-antonova-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-086.webp` |
+| 86 | 2 | Sela Armitage, Carla Mendes | Büro | `bilder/freizeit/vera-antonova-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-086.webp` |
 | 87 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/stimmung/tomas-voss.webp` | `bilder/abschnitte-band4-aleph/abschnitt-087.webp` |
 | 88 | 2 | Mara Voss, Sela Armitage | Klinik | `bilder/referenz/marta-ilves.webp` | `bilder/abschnitte-band4-aleph/abschnitt-088.webp` |
 | 89 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Milo Ferreira | Büro | `bilder/referenz/helena-braga.webp` | `bilder/abschnitte-band4-aleph/abschnitt-089.webp` |
@@ -98,19 +98,19 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 92 | 2 | Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/referenz/samir-haddad.webp` | `bilder/abschnitte-band4-aleph/abschnitt-092.webp` |
 | 93 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, Milo Ferreira | Porto Azul | `bilder/freizeit/tohaa-verbuendete-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-093.webp` |
 | 94 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/claire-vasseur-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-094.webp` |
-| 95 | 2 | Mara Voss, Lina Park, June Park, Sela Armitage | Porto Azul | `bilder/stimmung/noah-bennett.webp` | `bilder/abschnitte-band4-aleph/abschnitt-095.webp` |
+| 95 | 2 | Lina Park, Sela Armitage, Mara Voss, June Park | Porto Azul | `bilder/stimmung/noah-bennett.webp` | `bilder/abschnitte-band4-aleph/abschnitt-095.webp` |
 | 96 | 2 | Denis Adeyemi, Sela Armitage, Aisha Adeyemi | Klinik | `bilder/referenz/denis-adeyemi.webp` | `bilder/abschnitte-band4-aleph/abschnitt-096.webp` |
 | 97 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Boateng | Klinik | `bilder/referenz/noah-bennett.webp` | `bilder/abschnitte-band4-aleph/abschnitt-097.webp` |
 | 98 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage, Prisha Nair | Porto Azul | `bilder/referenz/carla.webp` | `bilder/abschnitte-band4-aleph/abschnitt-098.webp` |
 | 99 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/freizeit/elena-quintana-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-099.webp` |
 | 100 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Porto Azul | `bilder/stimmung/miriam-kade.webp` | `bilder/abschnitte-band4-aleph/abschnitt-100.webp` |
 | 101 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Porto Azul | `bilder/referenz/miriam-kade.webp` | `bilder/abschnitte-band4-aleph/abschnitt-101.webp` |
-| 102 | 2 | Denis Adeyemi, Sela Armitage, Rui Almeida | Porto Azul | `bilder/stimmung/vera-antonova.webp` | `bilder/abschnitte-band4-aleph/abschnitt-102.webp` |
+| 102 | 2 | Denis Adeyemi, Filomena Lima, Sela Armitage, Rui Almeida | Porto Azul | `bilder/stimmung/vera-antonova.webp` | `bilder/abschnitte-band4-aleph/abschnitt-102.webp` |
 | 103 | 2 | Sela Armitage, Milo Ferreira | Porto Azul | `bilder/referenz/vera-antonova.webp` | `bilder/abschnitte-band4-aleph/abschnitt-103.webp` |
 | 104 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Porto Azul | `bilder/referenz/emil-kovac.webp` | `bilder/abschnitte-band4-aleph/abschnitt-104.webp` |
 | 105 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/referenz/paulo-serra.webp` | `bilder/abschnitte-band4-aleph/abschnitt-105.webp` |
 | 106 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Porto Azul | `bilder/stimmung/elena-quintana.webp` | `bilder/abschnitte-band4-aleph/abschnitt-106.webp` |
-| 107 | 2 | Mara Voss, Lina Park, Tomas Voss, June Park, Sela Armitage | Klinik | `bilder/referenz/elena-quintana.webp` | `bilder/abschnitte-band4-aleph/abschnitt-107.webp` |
+| 107 | 2 | Sela Armitage, Lina Park, June Park | Klinik | `bilder/referenz/elena-quintana.webp` | `bilder/abschnitte-band4-aleph/abschnitt-107.webp` |
 | 108 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Sela Armitage, Aisha Adeyemi | Porto Azul | `bilder/freizeit/denis-adeyemi-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-108.webp` |
 | 109 | 2 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Porto Azul | `bilder/referenz/o12-botschafterin.webp` | `bilder/abschnitte-band4-aleph/abschnitt-109.webp` |
 | 110 | 2 | Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/referenz/morat-verbindung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-110.webp` |
@@ -144,7 +144,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 138 | 3 | Mara Voss, Denis Adeyemi, Selin Yilmaz, June Park, Sela Armitage, Milo Ferreira | Porto Azul | `bilder/referenz/sofia-andrade.webp` | `bilder/abschnitte-band4-aleph/abschnitt-138.webp` |
 | 139 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage | Büro | `bilder/referenz/ariaden-verbindung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-139.webp` |
 | 140 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/freizeit/helena-braga-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-140.webp` |
-| 141 | 3 | Mara Voss, Denis Adeyemi, Selin Yilmaz, June Park, Sela Armitage, Milo Ferreira | Büro | `bilder/freizeit/jonas-feld-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-141.webp` |
+| 141 | 3 | Denis Adeyemi, Sela Armitage, Milo Ferreira, Selin Yilmaz, June Park | Büro | `bilder/freizeit/jonas-feld-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-141.webp` |
 | 142 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage, Milo Ferreira | Porto Azul | `bilder/freizeit/nadia-okafor-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-142.webp` |
 | 143 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, Sela Armitage | Büro | `bilder/freizeit/morat-verbindung-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-143.webp` |
 | 144 | 3 | Mara Voss, Lina Park, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/petra-lind-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-144.webp` |
@@ -154,7 +154,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 148 | 3 | Mara Voss, Lina Park, Selin Yilmaz, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7 | Dach | `bilder/freizeit/graciela-prado-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-148.webp` |
 | 149 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/stimmung/benedikt-vogt.webp` | `bilder/abschnitte-band4-aleph/abschnitt-149.webp` |
 | 150 | 3 | Mara Voss, Lina Park, Sela Armitage, Prisha Nair, DAK-7 | Porto Azul | `bilder/referenz/benedikt-vogt.webp` | `bilder/abschnitte-band4-aleph/abschnitt-150.webp` |
-| 151 | 3 | Denis Adeyemi, Sela Armitage, Kian Boateng, Rui Almeida | Porto Azul | `bilder/freizeit/samir-haddad-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-151.webp` |
+| 151 | 3 | Denis Adeyemi, Kian Boateng, Sela Armitage | Porto Azul | `bilder/freizeit/samir-haddad-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-151.webp` |
 | 152 | 3 | Mara Voss, Denis Adeyemi, Lina Park, June Park, Sela Armitage, Prisha Nair, Rui Almeida | Porto Azul | `bilder/freizeit/ilya-sorokin-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-152.webp` |
 | 153 | 3 | Mara Voss, Sela Armitage, Kian Boateng, Milo Ferreira | Porto Azul | `bilder/stimmung/petra-lind.webp` | `bilder/abschnitte-band4-aleph/abschnitt-153.webp` |
 | 154 | 3 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, Sela Armitage, Kian Boateng, Prisha Nair, Rui Almeida | Porto Azul | `bilder/referenz/petra-lind.webp` | `bilder/abschnitte-band4-aleph/abschnitt-154.webp` |
@@ -195,7 +195,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 189 | 4 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Prisha Nair | Porto Azul | `bilder/stimmung/shohei-iwata.webp` | `bilder/abschnitte-band4-aleph/abschnitt-189.webp` |
 | 190 | 4 | Mara Voss, Denis Adeyemi, Sela Armitage | Porto Azul | `bilder/referenz/shohei-iwata.webp` | `bilder/abschnitte-band4-aleph/abschnitt-190.webp` |
 | 191 | 4 | Mara Voss, Lina Park | Klinik | `bilder/stimmung/carla-mendes.webp` | `bilder/abschnitte-band4-aleph/abschnitt-191.webp` |
-| 192 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage, Prisha Nair | Porto Azul | `bilder/freizeit/emil-kovac-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-192.webp` |
+| 192 | 4 | Mara Voss, June Park, Denis Adeyemi, Selin Yilmaz, Sela Armitage, Prisha Nair | Porto Azul | `bilder/freizeit/emil-kovac-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-192.webp` |
 | 193 | 4 | Mara Voss, Denis Adeyemi, Selin Yilmaz, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/referenz/zellensprecher.webp` | `bilder/abschnitte-band4-aleph/abschnitt-193.webp` |
 | 194 | 4 | Mara Voss, Denis Adeyemi, Lina Park, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Dach | `bilder/stimmung/lucia-ferrer.webp` | `bilder/abschnitte-band4-aleph/abschnitt-194.webp` |
 | 195 | 4 | Mara Voss, June Park | Porto Azul | `bilder/referenz/lucia-ferrer.webp` | `bilder/abschnitte-band4-aleph/abschnitt-195.webp` |
@@ -212,7 +212,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 206 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park | Klinik | `bilder/freizeit/elias-saren-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-206.webp` |
 | 207 | 4 | Mara Voss, Tomas Voss, Selin Yilmaz | Klinik | `bilder/stimmung/claire-vasseur.webp` | `bilder/abschnitte-band4-aleph/abschnitt-207.webp` |
 | 208 | 4 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage, Aisha Adeyemi | Porto Azul | `bilder/referenz/claire-vasseur.webp` | `bilder/abschnitte-band4-aleph/abschnitt-208.webp` |
-| 209 | 4 | Mara Voss, Denis Adeyemi, Lina Park, June Park | Porto Azul | `bilder/freizeit/ariaden-verbindung-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-209.webp` |
+| 209 | 4 | Mara Voss, Denis Adeyemi, June Park | Porto Azul | `bilder/freizeit/ariaden-verbindung-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-209.webp` |
 | 210 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, Sela Armitage | Porto Azul | `bilder/stimmung-band45/band4-aleph-akt4.webp` | `bilder/abschnitte-band4-aleph/abschnitt-210.webp` |
 | 211 | 4 | Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage | Porto Azul | `bilder/referenz/aleph-audit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-211.webp` |
 | 212 | 4 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/freizeit/aleph-audit-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-212.webp` |
@@ -231,7 +231,7 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 225 | 5 | Mara Voss, Denis Adeyemi, June Park, Sela Armitage, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/referenz/rui-almeida.webp` | `bilder/abschnitte-band4-aleph/abschnitt-225.webp` |
 | 226 | 5 | Mara Voss, Denis Adeyemi, Selin Yilmaz, Kian Boateng, DAK-7 | Porto Azul | `bilder/stimmung/daniel-osei.webp` | `bilder/abschnitte-band4-aleph/abschnitt-226.webp` |
 | 227 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, Sela Armitage | Büro | `bilder/freizeit/mara-voss-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-227.webp` |
-| 228 | 5 | Mara Voss, Denis Adeyemi, Lina Park, June Park | Porto Azul | `band4/bilder/mara-zivilistin-june-cube.webp` | `bilder/abschnitte-band4-aleph/abschnitt-228.webp` |
+| 228 | 5 | Mara Voss, Denis Adeyemi, June Park | Porto Azul | `band4/bilder/mara-zivilistin-june-cube.webp` | `bilder/abschnitte-band4-aleph/abschnitt-228.webp` |
 | 229 | 5 | Mara Voss, Prisha Nair, DAK-7 | Porto Azul | `bilder/stimmung/baltasar-coelho-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-229.webp` |
 | 230 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Boateng, Milo Ferreira, Rui Almeida | Klinik | `bilder/freizeit/rui-almeida-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-230.webp` |
 | 231 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Selin Yilmaz, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Rui Almeida | Porto Azul | `bilder/freizeit/carmen-ruiz-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-231.webp` |
@@ -239,19 +239,19 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 233 | 5 | Mara Voss, Denis Adeyemi | Porto Azul | `bilder/stimmung/o12-botschafterin-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-233.webp` |
 | 234 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Dach | `bilder/stimmung/carmen-ruiz.webp` | `bilder/abschnitte-band4-aleph/abschnitt-234.webp` |
 | 235 | 5 | Mara Voss, Denis Adeyemi, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Klinik | `bilder/referenz/daniel-osei.webp` | `bilder/abschnitte-band4-aleph/abschnitt-235.webp` |
-| 236 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Rui Almeida | Porto Azul | `bilder/referenz/carmen-ruiz.webp` | `bilder/abschnitte-band4-aleph/abschnitt-236.webp` |
+| 236 | 5 | Mara Voss, Denis Adeyemi, Lina Park | Porto Azul | `bilder/referenz/carmen-ruiz.webp` | `bilder/abschnitte-band4-aleph/abschnitt-236.webp` |
 | 237 | 5 | Mara Voss, Denis Adeyemi, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `band4/bilder/titel-mara-orc.webp` | `bilder/abschnitte-band4-aleph/abschnitt-237.webp` |
-| 238 | 5 | Mara Voss, Selin Yilmaz, Rui Almeida | Klinik | `bilder/referenz/ana-almeida.webp` | `bilder/abschnitte-band4-aleph/abschnitt-238.webp` |
-| 239 | 5 | Mara Voss, Lina Park, June Park, Rui Almeida | Porto Azul | `band5/bilder/june-lina-cube.webp` | `bilder/abschnitte-band4-aleph/abschnitt-239.webp` |
+| 238 | 5 | Mara Voss, Hauptmann Esteban Ibarra, Selin Yilmaz | Klinik | `bilder/referenz/ana-almeida.webp` | `bilder/abschnitte-band4-aleph/abschnitt-238.webp` |
+| 239 | 5 | June Park, Mara Voss, Lina Park, Hauptmann Esteban Ibarra | Porto Azul | `band5/bilder/june-lina-cube.webp` | `bilder/abschnitte-band4-aleph/abschnitt-239.webp` |
 | 240 | 5 | Mara Voss, Lina Park, June Park | Porto Azul | `bilder/referenz/lina-park.webp` | `bilder/abschnitte-band4-aleph/abschnitt-240.webp` |
 | 241 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Sela Armitage | Klinik | `band5/bilder/sela-aleph.webp` | `bilder/abschnitte-band4-aleph/abschnitt-241.webp` |
-| 242 | 5 | Mara Voss, Sela Armitage, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/ana-almeida-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-242.webp` |
+| 242 | 5 | Mara Voss, Sela Armitage, Milo Ferreira | Porto Azul | `bilder/freizeit/ana-almeida-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-242.webp` |
 | 243 | 5 | Mara Voss, Denis Adeyemi, Selin Yilmaz, June Park, Sela Armitage, Rui Almeida | Porto Azul | `bilder/freizeit/kliniknetz-leitung-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-243.webp` |
-| 244 | 5 | Lina Park, Selin Yilmaz, June Park, Rui Almeida | Porto Azul | `bilder/freizeit/lina-park-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-244.webp` |
-| 245 | 5 | Mara Voss, Rui Almeida | Klinik | `bilder/referenz/kliniknetz-leitung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-245.webp` |
-| 246 | 5 | Mara Voss, Lina Park, June Park, Rui Almeida | Porto Azul | `bilder/stimmung/vanda-rocha-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-246.webp` |
-| 247 | 5 | Mara Voss, Lina Park, Selin Yilmaz, June Park, Rui Almeida | Porto Azul | `bilder/stimmung/zellensprecher-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-247.webp` |
-| 248 | 5 | Sela Armitage, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/stimmung/elias-saren-neu-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-248.webp` |
+| 244 | 5 | June Park, Lina Park, Selin Yilmaz | Porto Azul | `bilder/freizeit/lina-park-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-244.webp` |
+| 245 | 5 | Mara Voss, Hauptmann Esteban Ibarra | Klinik | `bilder/referenz/kliniknetz-leitung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-245.webp` |
+| 246 | 5 | June Park, Mara Voss, Lina Park | Porto Azul | `bilder/stimmung/vanda-rocha-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-246.webp` |
+| 247 | 5 | Selin Yilmaz, Mara Voss, Lina Park, June Park | Porto Azul | `bilder/stimmung/zellensprecher-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-247.webp` |
+| 248 | 5 | Sela Armitage, Milo Ferreira | Porto Azul | `bilder/stimmung/elias-saren-neu-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-248.webp` |
 | 249 | 5 | Denis Adeyemi, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/freizeit/daniel-osei-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-249.webp` |
 | 250 | 5 | Mara Voss, Sela Armitage, Milo Ferreira | Porto Azul | `bilder/stimmung/morat-verbindung-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-250.webp` |
 | 251 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/freizeit/tomas-voss-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-251.webp` |
@@ -259,11 +259,11 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 253 | 5 | Mara Voss, Denis Adeyemi | Porto Azul | `bilder/stimmung/tohaa-verbuendete-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-253.webp` |
 | 254 | 5 | Mara Voss, Prisha Nair, DAK-7 | Porto Azul | `bilder/stimmung/helena-braga-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-254.webp` |
 | 255 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Rui Almeida | Porto Azul | `bilder/stimmung/tomas-voss.webp` | `bilder/abschnitte-band4-aleph/abschnitt-255.webp` |
-| 256 | 5 | Mara Voss, Denis Adeyemi, Lina Park, June Park, Sela Armitage | Porto Azul | `bilder/stimmung/silk-haendler-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-256.webp` |
+| 256 | 5 | Oberst Helena Braga, Mara Voss, Denis Adeyemi, Hauptmann Esteban Ibarra, June Park, Sela Armitage | Porto Azul | `bilder/stimmung/silk-haendler-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-256.webp` |
 | 257 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Rui Almeida | Porto Azul | `bilder/referenz/tomas-voss.webp` | `bilder/abschnitte-band4-aleph/abschnitt-257.webp` |
-| 258 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage | Porto Azul | `bilder/stimmung/graciela-prado-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-258.webp` |
-| 259 | 5 | Mara Voss, Denis Adeyemi, Lina Park, June Park, Sela Armitage, Milo Ferreira | Porto Azul | `bilder/stimmung/sofia-andrade-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-259.webp` |
-| 260 | 5 | Mara Voss, Denis Adeyemi, June Park | Büro | `bilder/stimmung/vivian-cross.webp` | `bilder/abschnitte-band4-aleph/abschnitt-260.webp` |
+| 258 | 5 | Mara Voss, Denis Adeyemi, June Park, Sela Armitage | Porto Azul | `bilder/stimmung/graciela-prado-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-258.webp` |
+| 259 | 5 | Sela Armitage, Milo Ferreira, Mara Voss, Lina Park, Hauptmann Esteban Ibarra | Porto Azul | `bilder/stimmung/sofia-andrade-stimmung.webp` | `bilder/abschnitte-band4-aleph/abschnitt-259.webp` |
+| 260 | 5 | Mara Voss, June Park | Büro | `bilder/stimmung/vivian-cross.webp` | `bilder/abschnitte-band4-aleph/abschnitt-260.webp` |
 | 261 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage, Rui Almeida | Klinik | `bilder/referenz/vivian-cross.webp` | `bilder/abschnitte-band4-aleph/abschnitt-261.webp` |
 | 262 | 5 | Mara Voss, Tomas Voss, June Park, Sela Armitage | Büro | `band4/bilder/pano-team.webp` | `bilder/abschnitte-band4-aleph/abschnitt-262.webp` |
 | 263 | 5 | Mara Voss, Sela Armitage | Porto Azul | `band5/bilder/pano-team.webp` | `bilder/abschnitte-band4-aleph/abschnitt-263.webp` |
@@ -275,12 +275,12 @@ Abschnitte: 280 · ein Bild je Abschnitt, eigener Ausschnitt und Akt-Farbton; Qu
 | 269 | 5 | Mara Voss, Lina Park, June Park | Porto Azul | `bilder/freizeit/ei-stimme-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-269.webp` |
 | 270 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage | Klinik | `bilder/freizeit/vera-antonova-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-270.webp` |
 | 271 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Aisha Adeyemi | Porto Azul | `bilder/referenz/aisha-adeyemi.webp` | `bilder/abschnitte-band4-aleph/abschnitt-271.webp` |
-| 272 | 5 | Mara Voss, Denis Adeyemi, Lina Park, June Park, Sela Armitage, Milo Ferreira | Porto Azul | `bilder/referenz/marta-ilves.webp` | `bilder/abschnitte-band4-aleph/abschnitt-272.webp` |
+| 272 | 5 | Sela Armitage, Mara Voss, Lina Park, Milo Ferreira | Porto Azul | `bilder/referenz/marta-ilves.webp` | `bilder/abschnitte-band4-aleph/abschnitt-272.webp` |
 | 273 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira, Rui Almeida | Porto Azul | `bilder/referenz/helena-braga.webp` | `bilder/abschnitte-band4-aleph/abschnitt-273.webp` |
 | 274 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Rui Almeida | Porto Azul | `bilder/referenz/samir-haddad.webp` | `bilder/abschnitte-band4-aleph/abschnitt-274.webp` |
-| 275 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Rui Almeida | Porto Azul | `bilder/freizeit/tohaa-verbuendete-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-275.webp` |
+| 275 | 5 | June Park, Mara Voss, Denis Adeyemi, Tomas Voss, Sela Armitage | Porto Azul | `bilder/freizeit/tohaa-verbuendete-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-275.webp` |
 | 276 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage | Porto Azul | `bilder/freizeit/claire-vasseur-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-276.webp` |
-| 277 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, Selin Yilmaz, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/stimmung/noah-bennett.webp` | `bilder/abschnitte-band4-aleph/abschnitt-277.webp` |
+| 277 | 5 | June Park, Mara Voss, Denis Adeyemi, Tomas Voss, Selin Yilmaz, Sela Armitage | Porto Azul | `bilder/stimmung/noah-bennett.webp` | `bilder/abschnitte-band4-aleph/abschnitt-277.webp` |
 | 278 | 5 | Mara Voss, Denis Adeyemi, Lina Park, June Park, Sela Armitage | Porto Azul | `bilder/referenz/noah-bennett.webp` | `bilder/abschnitte-band4-aleph/abschnitt-278.webp` |
 | 279 | 5 | Mara Voss, Denis Adeyemi, Tomas Voss, June Park, Sela Armitage, Kian Boateng, Prisha Nair, DAK-7, Milo Ferreira | Porto Azul | `bilder/referenz/carla.webp` | `bilder/abschnitte-band4-aleph/abschnitt-279.webp` |
 | 280 | 5 | Mara Voss, Denis Adeyemi, Lina Park, Tomas Voss, June Park, Sela Armitage, Rui Almeida | Porto Azul | `bilder/freizeit/elena-quintana-freizeit.webp` | `bilder/abschnitte-band4-aleph/abschnitt-280.webp` |

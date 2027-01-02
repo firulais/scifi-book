@@ -2,7 +2,9 @@
 import json, os, urllib.error, urllib.request
 from gemeinsam import Fehler, config, als_programm
 
-SYSTEM = ("Du bist Bild-Prompt-Autor für ein Fan-Buch. Antworte nur mit JSON: {\"szene\": \"...\"}. "
+SYSTEM = ("Du bist Bild-Prompt-Autor für ein Fan-Buch. Antworte nur mit JSON: {\"szene\": \"...\", \"anwesend\": [\"Name\"]}. "
+          "anwesend: die Namen aus der Figurenliste, die in dieser Szene körperlich dabei sind, genau so "
+          "geschrieben. Wer nur erwähnt wird, fehlt in anwesend und in szene. "
           "szene: 2 bis 4 deutsche Sätze für EIN Bild: wer ist zu sehen (mit Aussehen und Alter), wo, "
           "welche eine Handlung, was muss sichtbar sein, Licht. Nichts erfinden, keine Dialoge zitieren, "
           "keine Ausrüstungslisten. Kinder aus dem Text ausdrücklich als Kinder benennen.")
@@ -34,6 +36,9 @@ def run(a):
     s = a["stil"]
     a["prompt"] = {"quelle": "deepseek",
                    "text": f"{s['stilzeile']}. {a['ort']['welt']}. {szene} {s['regeln']}"}
+    anwesend = json.loads(antwort["choices"][0]["message"]["content"]).get("anwesend")
+    if isinstance(anwesend, list):
+        a["prompt"]["anwesend"] = [str(n).strip() for n in anwesend]
 
 
 if __name__ == "__main__":
