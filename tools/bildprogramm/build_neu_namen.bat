@@ -26,7 +26,7 @@ set /p WEITER=Alle uebrigen erzeugen? j/n [n]:
 if /i "%WEITER%"=="j" python worker.py --satz alle --liste neu-namen.json --echt --nacht --muse2 --max-buzz 2600
 python neu_namen.py nachher
 echo.
-echo Fertig. Veroeffentlichen mit publish_all.bat im Hauptordner.
+echo Fertig. Veroeffentlichen mit publish_web.bat im Hauptordner.
 pause
 exit /b 0
 :fehler
