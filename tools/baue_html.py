@@ -1751,7 +1751,7 @@ suche?.addEventListener('input',filtern); fraktion?.addEventListener('change',fi
 JS += (Path(__file__).resolve().parent / "menue.js").read_text(encoding="utf-8")
 
 def unterschriften():
-    text = (ROOT / "BILDUNTERSCHRIFTEN.md").read_text(encoding="utf-8")
+    text = (ROOT / "inhalt/BILDUNTERSCHRIFTEN.md").read_text(encoding="utf-8")
     roman = {}
     for m in re.finditer(r"^- Abschnitt (\d+) · (.+)$", text, re.M):
         roman[int(m.group(1))] = f"Abschnitt {m.group(1)} · {m.group(2)}"
@@ -2257,7 +2257,7 @@ def baue_charaktere(caps):
 
 def baue_startseite():
     """Startseite aus STARTSEITE.md (veröffentlichte Fassung gilt)."""
-    text = (ROOT / "STARTSEITE.md").read_text(encoding="utf-8")
+    text = (ROOT / "inhalt/STARTSEITE.md").read_text(encoding="utf-8")
     def block(name):
         m = re.search(rf"<!-- {name} -->\n(.*?)\n<!-- /{name} -->", text, re.S)
         assert m, f"STARTSEITE.md: Block {name} fehlt"

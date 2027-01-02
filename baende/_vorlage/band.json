@@ -1,0 +1,12 @@
+{
+  "band": 0,
+  "titel": "",
+  "sichtweisen": [
+    {
+      "name": "",
+      "manuskript": "baende/bandNN/name/manuskript"
+    }
+  ],
+  "missionen": "baende/bandNN/missionen",
+  "ton": ""
+}

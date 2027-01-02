@@ -1,0 +1,16 @@
+{
+  "band": 4,
+  "titel": "No Orders",
+  "sichtweisen": [
+    {
+      "name": "PanO",
+      "manuskript": "band4/manuskript-pano"
+    },
+    {
+      "name": "ALEPH",
+      "manuskript": "band4/manuskript-aleph"
+    }
+  ],
+  "missionen": "missionsbuch-band4",
+  "ton": "https://firulais.github.io/scifi-audio-4/"
+}

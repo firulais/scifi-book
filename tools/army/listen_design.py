@@ -450,7 +450,7 @@ def schreiben(alle):
                f"{sum(1 for l in alle if l['punkte'] == l['punkte_limit'])} exakt am Limit, "
                f"alle innerhalb von 5 Punkten am Limit, alle SWC im Rahmen, "
                "alle genau 1 Lieutenant (Band 3 regelkonform).", ""]
-    (ROOT / "LISTEN-PRUEFUNG.md").write_text("\n".join(zeilen), encoding="utf-8")
+    (ROOT / "inhalt/LISTEN-PRUEFUNG.md").write_text("\n".join(zeilen), encoding="utf-8")
 
 # ---------- HTML- und PDF-Bausteine für die Bau-Programme ----------
 LESER_ERKLAERUNG = (

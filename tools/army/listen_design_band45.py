@@ -190,7 +190,7 @@ def schreiben(alle):
                "kopierbaren Codes und QR-SVG.",
                "- PDF: Missionsbücher Band 4/5 je Mission Listen mit Code "
                "und QR-PNG.", ""]
-    (ROOT / "LISTEN-PRUEFUNG-BAND45.md").write_text(
+    (ROOT / "inhalt/LISTEN-PRUEFUNG-BAND45.md").write_text(
         "\n".join(zeilen), encoding="utf-8")
 
 if __name__ == "__main__":

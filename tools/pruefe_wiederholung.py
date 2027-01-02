@@ -52,5 +52,5 @@ for f,o in res.items():
     for title,ks in (('stark',sorted(strong)),('prüfen',sorted(set(d)-strong))):
         if ks: L+=[f'- [ ] {title}: '+'; '.join(f'{b} ← {", ".join(map(str,sorted(d[b])))}' for b in ks)]
     L+=['']
-if '--liste' in sys.argv: open('ARBEITSLISTE-WIEDERHOLUNGEN.md','w').write('\n'.join(L))
+if '--liste' in sys.argv: open('../scifi-arbeit/arbeit/ARBEITSLISTE-WIEDERHOLUNGEN.md','w',encoding='utf-8').write('\n'.join(L))
 print(T)

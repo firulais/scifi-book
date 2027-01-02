@@ -1,0 +1,16 @@
+{
+  "band": 2,
+  "titel": "Paper Flag",
+  "sichtweisen": [
+    {
+      "name": "PanO",
+      "manuskript": "band2/manuskript"
+    },
+    {
+      "name": "Shindenbutai",
+      "manuskript": "band2/manuskript-shindenbutai"
+    }
+  ],
+  "missionen": "missionsbuch-band2",
+  "ton": "https://firulais.github.io/scifi-audio-2/"
+}

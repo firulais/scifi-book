@@ -1,0 +1,16 @@
+{
+  "band": 5,
+  "titel": "The Licence",
+  "sichtweisen": [
+    {
+      "name": "PanO",
+      "manuskript": "band5/manuskript-pano"
+    },
+    {
+      "name": "ALEPH",
+      "manuskript": "band5/manuskript-aleph"
+    }
+  ],
+  "missionen": "missionsbuch-band5",
+  "ton": "https://firulais.github.io/scifi-audio-5/"
+}

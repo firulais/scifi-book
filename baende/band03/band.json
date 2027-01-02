@@ -1,0 +1,16 @@
+{
+  "band": 3,
+  "titel": "Two Lieutenants",
+  "sichtweisen": [
+    {
+      "name": "Gäste",
+      "manuskript": "band3/manuskript"
+    },
+    {
+      "name": "Nomads",
+      "manuskript": "band3/manuskript-nomads"
+    }
+  ],
+  "missionen": "missionsbuch-band3",
+  "ton": "https://firulais.github.io/scifi-audio-3/"
+}

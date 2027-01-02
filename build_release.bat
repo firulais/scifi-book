@@ -42,8 +42,7 @@ if exist hoerbuch\spielbar (
 )
 
 rem Anleitung und Konzept
-copy /Y README-HOERBUCH.md "%ZIEL%\" >nul
-copy /Y KONZEPT-HOERBUCH.md "%ZIEL%\" >nul
+copy /Y wissen\README-HOERBUCH.md "%ZIEL%\" >nul
 if exist README.md copy /Y README.md "%ZIEL%\" >nul
 
 rem Release-Notizen

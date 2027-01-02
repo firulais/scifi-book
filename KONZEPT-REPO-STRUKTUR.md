@@ -1,6 +1,6 @@
 # Konzept: Repository-Struktur
 
-Stand 02.01.2027. Entscheidungen in Abschnitt 10. **Noch nichts verschoben oder gelöscht, noch nichts gepusht.**
+Stand 02.01.2027. Entscheidungen in Abschnitt 10, **Stand der Umsetzung in Abschnitt 11.** Die Abschnitte 1 bis 4 beschreiben den Zustand vor dem Umbau.
 
 ## 1. Befund
 
@@ -188,4 +188,33 @@ Erledigt: Vorname lokal ersetzt, Repos angelegt, Schreibzugriff per Probelauf ge
 7. Kein Löschen und Neuanlegen, es bleibt beim Force-Push. Deshalb den GitHub-Support bitten, den Verweis von Pull Request Nr. 1 und die alten Commits zu entfernen.
 8. Muse arbeitet weiter mit und bekommt Zugriff auf `scifi-arbeit` und `scifi-bilder`.
 
-**Noch nicht beginnen:** Es kommen noch weitere Überlegungen.
+Freigabe zum Abarbeiten am 02.01.2027, Entscheidungen trifft Claude und hält sie in Abschnitt 11 fest.
+
+## 11. Stand der Umsetzung (02.01.2027)
+
+| Nr. | Stand | Anmerkung |
+|---|---|---|
+| A1 Sicherung | **offen, Autor** | Externe Platte kann nur der Autor. Vor A13 Pflicht. |
+| A2 Schlüssel, Referenzbilder | teilweise | Suche nach Schlüsselmustern in der History (ohne `docs/*.html`): keine Funde. `gitleaks` nicht gelaufen. Referenzbilder nur stichprobenweise angesehen: eigene Figurenblätter. |
+| A3 Lizenzen | erledigt | Dazu `CONTRIBUTING.md`. |
+| A4 Push | erledigt | |
+| A5 Ton | kopiert | 4535 von 4535 MP3 in den fünf Audio-Repos. Links noch nicht umgestellt: erst Pages einschalten und testen. |
+| A6 Ton entfernen | offen | nach A5 |
+| A7 `pfade.py`, `band.json` | erledigt, noch nicht benutzt | `python tools/pfade.py`: 5 Bände, keine fehlenden Ordner. Die Bauprogramme lesen die Dateien noch nicht. |
+| A8, A9 Bände verschieben | offen | nach dem Bildlauf, mit Bau-Test beim Autor |
+| A10 `figuren/`, `tools/`, `windows/` | offen | `.bat` lassen sich nur unter Windows prüfen |
+| A11 Originalbilder | offen | nach dem Bildlauf und Upload der neuen Bilder |
+| A12 `.md` einsortieren | erledigt | Pfade in den Programmen nachgezogen, nur mit `py_compile` geprüft, nicht gebaut. |
+| A13 Neue History | offen | zuletzt, nach A1 |
+
+### Entscheidungen bei der Umsetzung
+
+- **Kein Band und kein Bild verschoben,** solange das Bildprogramm läuft: Es liest die Bandordner und schreibt nach `bilder/`.
+- **Ton nur kopiert:** Die Hörbücher auf der Webseite laufen unverändert weiter.
+- **Audio-Repos** haben denselben Aufbau wie `docs/assets/audio/`, Dateinamen bleiben.
+- `KONZEPT-REPO-STRUKTUR.md` bleibt bis zum Ende des Umbaus im Hauptordner.
+- Verweise in Kommentaren und älteren Texten auf verschobene `.md` bleiben, wie sie sind.
+- `build_release.bat` packt `KONZEPT-HOERBUCH.md` nicht mehr mit (jetzt privat).
+- Der Ablauf „Zug an Claude“ löst nur bei Commits in `scifi-book` aus, nicht bei einer Übergabe in `scifi-arbeit`.
+- Lizenztext der CC-Lizenz ist verlinkt, nicht eingefügt. Angaben zu den Piper-Stimmen in `NOTICE` noch je Modell prüfen.
+

@@ -81,12 +81,15 @@ Gemeinsame Schritte stehen in `tools/bat/`.
 | Ordner | Inhalt |
 |---|---|
 | `band1/` bis `band5/`, `band1-shasvastii/` | Romantexte (`manuskript*/akt1.md` bis `akt5.md`) und Arbeitsunterlagen je Band |
+| `baende/` | `band.json` und Konzepte je Band |
 | `missionsbuch/`, `missionsbuch-band2/` bis `-band5/` | Missionsbücher |
 | `charakterbuch/` | Figuren und Spielkarten |
+| `inhalt/` | Startseite, Zeitlinie, Bildunterschriften, Listen |
+| `wissen/` | gültige Regeln und Anleitungen |
 | `tools/` | Bau- und Prüfprogramme |
 | `docs/` | fertige Webseite und PDFs. Nicht von Hand ändern. |
 
-Die Startseite wird in `STARTSEITE.md` gepflegt.
+Die Startseite wird in `inhalt/STARTSEITE.md` gepflegt. Lizenzen: `LICENSE`, `LICENSE-TEXTE`, `NOTICE`.
 
 ## Nach Textänderungen
 
@@ -96,9 +99,8 @@ Die Startseite wird in `STARTSEITE.md` gepflegt.
 
 ## Neue Bände
 
-- Schreibregeln: [`KONZEPT-LESBARKEIT.md`](KONZEPT-LESBARKEIT.md) (verständlich ohne Vorwissen, keine Wiederholungen)
-- Eindeutige Namen: [`KONZEPT-NAMEN-EINDEUTIG.md`](KONZEPT-NAMEN-EINDEUTIG.md)
-- Bauen: [`KONZEPT-BAT.md`](KONZEPT-BAT.md). Ein neuer Band bekommt keine eigene .bat.
-- Hörbuch: [`README-HOERBUCH.md`](README-HOERBUCH.md)
+- Schreibregeln: [`wissen/KONZEPT-LESBARKEIT.md`](wissen/KONZEPT-LESBARKEIT.md) (verständlich ohne Vorwissen, keine Wiederholungen)
+- Eindeutige Namen: [`wissen/KONZEPT-NAMEN-EINDEUTIG.md`](wissen/KONZEPT-NAMEN-EINDEUTIG.md)
+- Bauen: [`wissen/KONZEPT-BAT.md`](wissen/KONZEPT-BAT.md). Ein neuer Band bekommt keine eigene .bat.
+- Hörbuch: [`wissen/README-HOERBUCH.md`](wissen/README-HOERBUCH.md)
 
-Die übrigen `KONZEPT-…`-Dateien, `PROTOKOLL.md` und `UEBERGABE.md` sind Arbeitsunterlagen.

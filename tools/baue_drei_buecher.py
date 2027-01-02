@@ -639,7 +639,7 @@ def main():
         lines.append(f"### {name}")
         lines += [f"- {c}" for c in caps]
         lines.append("")
-    (ROOT / "BILDUNTERSCHRIFTEN.md").write_text("\n".join(lines), encoding="utf-8")
+    (ROOT / "inhalt/BILDUNTERSCHRIFTEN.md").write_text("\n".join(lines), encoding="utf-8")
     (ROOT / "tools/bildunterschriften.json").write_text(
         json.dumps({"roman": captions, "missionen": MISSION_CAPTIONS,
                     "charaktere": char_caps}, ensure_ascii=False, indent=1), encoding="utf-8")

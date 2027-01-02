@@ -56,7 +56,7 @@ def main():
     for band, akt, abschnitt, ereignis, text in E:
         status = einfuegen(band, akt, abschnitt, text)
         zeilen.append(f"- {band} Akt {akt}, Abschnitt {abschnitt}, {ereignis} ({status}): {text}")
-    (ROOT / "ZEITLINIE-EINFUEGUNGEN.md").write_text("\n".join(zeilen) + "\n", encoding="utf-8")
+    (ROOT / "inhalt/ZEITLINIE-EINFUEGUNGEN.md").write_text("\n".join(zeilen) + "\n", encoding="utf-8")
     print(f"{len(E)} Einfügungen, Liste ZEITLINIE-EINFUEGUNGEN.md")
 
 if __name__ == "__main__":

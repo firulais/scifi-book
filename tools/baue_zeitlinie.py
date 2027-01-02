@@ -136,7 +136,7 @@ def seite(md):
 
 def main():
     ziel = ROOT / "docs" / "zeitlinie.html"
-    ziel.write_text(seite((ROOT / "ZEITLINIE.md").read_text(encoding="utf-8")), encoding="utf-8")
+    ziel.write_text(seite((ROOT / "inhalt/ZEITLINIE.md").read_text(encoding="utf-8")), encoding="utf-8")
     print(ziel)
 
 

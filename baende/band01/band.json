@@ -1,0 +1,16 @@
+{
+  "band": 1,
+  "titel": "Open or Burn",
+  "sichtweisen": [
+    {
+      "name": "PanO",
+      "manuskript": "band1/manuskript"
+    },
+    {
+      "name": "Shasvastii",
+      "manuskript": "band1-shasvastii/manuskript"
+    }
+  ],
+  "missionen": "missionsbuch",
+  "ton": "https://firulais.github.io/scifi-audio-1/"
+}
