@@ -561,13 +561,13 @@ Sela hörte zu und dachte, dass das vielleicht die ehrlichste Beschreibung ihres
 
 ## 24
 
-Milo sprach auf offenem Kanal, warm, klar und vollkommen unschuldig, während die Boote noch feuerten. „An alle Einheiten am Kai: Hier spricht ALEPH. Die Evakuierungslinie von Porto Azul steht unter unserem Schutz. Die Klinikwagen sind zivil. Die Fähre ist zivil. Wer darauf feuert, feuert vor Zeugen, und Zeugen haben Namen, und Namen bleiben.“
+Milo griff noch einmal zum offenen Kanal. Diesmal hielt er keine Rede. Er las vor, langsam und gut verständlich, welche Wagen am Kai standen und wie viele Kinder in jedem saßen.
 
-Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer für drei Sekunden rechneten, wie viele ALEPH-Einheiten hinter dieser Stimme standen und ob sich ein Foto von einem brennenden ORC gegen eine Akte mit ihren Namen lohnte. Drei Sekunden waren am Kai ein Vermögen. Mara nutzte sie, um ihre Position zu wechseln, ohne jemanden zu zertreten. Kian nutzte sie, um das erste Boot zu erreichen. Prisha nutzte sie, um den Klinikwagen zu drehen.
+Das Feuer aus den Booten wurde dünner. Drei Sekunden lang wurde gar nicht geschossen. Mara wechselte die Stellung, ohne jemanden zu zertreten, Kian erreichte das erste Boot, Prisha wendete den Klinikwagen.
 
-„Sie haben gerade wieder die Zukunft in der Vergangenheitsform beschrieben“, sagte Sela leise.
+„Die Zahlen stimmen nicht ganz“, sagte Sela leise. „Im zweiten Wagen sitzen sieben, nicht neun.“
 
-„Ich habe Zeugen geschaffen, Sela. Das ist besser als Wahrheit. Wahrheit kann man bestreiten. Zeugen muss man erst finden und zum Schweigen bringen, und das ist Arbeit, die sich selten lohnt.“ Milo lächelte nicht. „Aber merken Sie sich den Satz. Irgendjemand wird ihn Ihnen vorhalten. Wahrscheinlich ich, wenn es schiefgeht.“
+„Ich weiß.“ Milo schaltete den Kanal ab und wischte sich die Stirn. Seine Hand war nicht ruhig. „Wer auf neun Kinder nicht schießt, schießt vielleicht auch auf sieben nicht. Ich wollte es nicht ausprobieren.“
 
 **[Weiter → 25]**
 

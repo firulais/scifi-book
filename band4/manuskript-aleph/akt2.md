@@ -32,19 +32,13 @@ Ihr Team wartete auf ihre Entscheidung. Kian im Schatten der Mauer, Prisha am Kl
 
 ## 58
 
-Das Kellerfenster war für Kian Boateng kein Hindernis, sondern eine Einladung mit schlechten Manieren.
+Das Kellerfenster war für Kian Boateng kein Hindernis, sondern eine Einladung mit schlechten Manieren. Er glitt hinein, während Sela draußen das Wasser an ihren Stiefeln steigen spürte.
 
-Er glitt hinein, während Sela draußen das Wasser an ihren Stiefeln steigen spürte und Prisha drinnen schon die ersten Namen aufrief. Über Funk kam Kians Stimme, leise und sachlich: „Keller: Wasser bis zur Wade. Pumpenraum offen, jemand hat die Tür aufgebrochen, nicht das Rohr. Das Rohr wurde geschnitten. Sauber. Mit Werkzeug, nicht mit Beschuss.“
+Über Funk kam seine Stimme, leise und sachlich: „Wasser bis zur Wade. Die Tür zum Pumpenraum ist aufgebrochen. Und das Rohr ist nicht geplatzt. Jemand hat es durchgeschnitten, sauber, mit Werkzeug.“
 
 „Geschnitten“, wiederholte Sela.
 
-„Geschnitten, Sela. Wer die Klinik fluten wollte, wusste, wo das Rohr lag. Das ist kein Angriff von draußen. Das ist eine Hand von drinnen oder eine Hand mit einem Plan.“
-
-Ein **Cube** — für alle, die es noch nie erklärt bekommen hatten — war das kleine Ding in jedem Menschen, das speicherte, wer er war: Erinnerungen, Muster, das, was von einer Person übrig blieb, wenn der Körper es nicht tat. Mit Cube und Lizenz konnte man zurückkommen, in einen neuen Körper, mit Namen und Geschichte. Ohne Lizenz blieb der Cube nur gespeichert: ein Mensch als versiegelte Möglichkeit, nicht als Versprechen. In der Klinik von Porto Azul lagen die Cubes der Toten in einem versiegelten Schrank, jeder mit einem Namen beschriftet, weil Selin darauf bestand. Sela dachte an den Schrank, während Kian im Keller stand, und an die Frage, wer eine Klinik flutet, in der Namen aufbewahrt wurden.
-
-„Zweiter Ausgang?“, fragte sie.
-
-„Versperrt. Von außen. Mit einer Kette, die neu ist. Sela — jemand wollte, dass diese Klinik heute Nacht voll bleibt und langsam unter Wasser gerät. Oder jemand wollte, dass sie als geräumt gilt, während sie es nicht ist. Beides ist dieselbe Handschrift.“
+„Wer das war, wusste, wo das Rohr liegt. Zweiter Ausgang: von außen versperrt, mit einer nagelneuen Kette.“ Er machte eine Pause. „Sela, jemand wollte, dass diese Klinik als geräumt gilt, während sie noch voll ist. Und dass sie langsam vollläuft.“
 
 ```wurf
 Frage: Sichert Kian die Beweise, bevor das Wasser sie nimmt?
@@ -55,6 +49,8 @@ Geschafft: Der Beweis ist gesichert.
 Nicht geschafft: Das Wasser nimmt die Spuren.
 Eintrag geschafft: Info+1
 ```
+
+Das Wasser stieg weiter und begann, seine Spuren zu verwischen.
 
 **[Weiter → 63]**
 
@@ -456,13 +452,17 @@ Milo stand in der Tür und sagte nichts, was bei einem Deva eine Aussage war. Se
 
 ## 79
 
-Prisha und Selin sicherten den Cube-Schrank, während draußen geschossen wurde, mit der Sorgfalt von Frauen, die Maschinen und Menschen gleichermaßen misstrauten, wenn sie zu sauber aussahen. „Alle Siegel intakt“, sagte Prisha. „Alle Namen da. Manuel Serôdio. Filomena Lima. Moniz. F. Almeida. Unbekannt, Silo, wartet auf seinen Namen.“
+Der erste Schuss traf das Fenster über dem Schrank. Prisha warf sich nicht auf den Boden. Sie zog die Matratze vom nächsten Bett und stellte sie vor die versiegelten Türen.
 
-Selin stand daneben, Wasser an den Schuhen, und sagte: „Ich habe nichts unterschrieben. Ich lese erst jede Zeile. Wer diese Namen morgen abholen will, sagt mir zuerst, wohin. Mit seinem Namen. Laut.“
+„Das hält keine Kugel auf“, sagte Selin.
 
-Sela hörte es über Funk und dachte an das, was ein Cube war: ein Mensch, gespeichert, eine Stimme, die man zurückholen konnte, wenn der Körper es nicht schaffte. Wer Cubes verkaufte, verkaufte Menschen, die sich nicht wehren konnten. Die sauberste Form von Verrat: kein Blut, kein Lärm, nur eine Liste und eine Unterschrift und ein Transport am Morgen.
+„Aber Glas.“
 
-„DAK-7 bleibt am Schrank“, sagte Sela. „Prisha auch. Und wenn jemand kommt, dann soll er zuerst mir sagen, wohin. Mit seinem Namen.“
+Selin nahm ein Stück Kreide und schrieb die Zahl der Cubes groß an die Wand daneben. „Damit morgen niemand behaupten kann, es seien weniger gewesen.“
+
+„Wände kann man streichen.“
+
+„Dann fotografier sie, bevor sie trocken sind.“ DAK-7 stellte sich ungefragt vor die Matratze und rührte sich nicht mehr.
 
 **[Weiter → 81]**
 
@@ -644,15 +644,13 @@ Er schrieb eine neue Zeile: *Zeuge: Denis Adeyemi, Papierbuch, Aisha weiß, welc
 
 ## 91
 
-Lina wartete auf Junes Antwort, wie ein Mensch wartete: ohne Abschiede zu proben, ohne Nachrichten zu löschen, mit Dona Odetes Satz im Ohr, dass Frauen es lesen wollten. „Sie schläft“, sagte sie zu Sela. „Oder sie denkt nach. June denkt nach, bevor sie antwortet. Das ist ihre Art.“
+Nach einer Stunde hielt Lina das Warten nicht mehr aus. „Wenn ich weiter auf das Ding starre, schreibe ich eine zweite Nachricht“, sagte sie. „Und die nimmt alles zurück.“ Sie hielt Sela das Comlog hin. „Behalten Sie es.“
 
-„Und wenn sie Nein sagt?“, fragte Sela.
+Dann krempelte sie die Ärmel hoch und half, nasse Matratzen in den Hof zu tragen. Bei der dritten fragte sie, ohne sich umzudrehen: „Blinkt es?“
 
-„Dann weiß ich es. Wissen ist besser als Proben. Das haben Sie mir gesagt, und Dona Odete, und Mara auf ihre Art. Ich habe es geschrieben, Sela. In einer überfluteten Klinik, über Ihr Comlog, während Caio meine Hand nicht losließ. Das zählt, auch wenn die Antwort erst morgen kommt.“
+„Nein.“
 
-Sela dachte an Mara, die wissend unterschrieben hatte, an Tomas, der kein Pfand sein wollte, an Jorge Falcão, der Kinder getragen hatte. Warten war auch eine Entscheidung, mit Namen darunter.
-
-„Dann steht Ihrer darunter“, sagte Sela. „Lina Park wartet wie ein Mensch. Ich schreibe es ins Protokoll, wo die Menschen stehen.“
+„Gut. Ich habe auch nicht gefragt.“ Sie packte die vierte Matratze allein und schleifte sie durch die Tür.
 
 **[Weiter → 93]**
 
@@ -818,15 +816,11 @@ Sela blieb links von Mara stehen und sah die Zivilisten an der Brücke an, einen
 
 ## 101
 
-Lina führte die Zivilisten durch die enge Stelle an der Brücke, Hand für Hand, wie an der Klinik, wie durch die schmale Tür. „Einzeln. Hände an meine Weste oder an die Hand vor euch. Nicht drängeln, drängeln ist für Leute mit trockenen Schuhen. Horácio, Sie kommen mit mir, langsam, wie ein Abschied, der sich Zeit nimmt.“
+An der engen Stelle vor der Brücke wollte ein alter Mann nicht weitergehen. Er stand da und sah zu den Behältern. „In einem davon ist mein Bruder“, sagte er. „Manuel Serôdio. Er hat die Fähren vertäut, seit er vierzehn war.“ Der Mann hieß Horácio.
 
-Horácio, achtzig Jahre, Wasser an den Knöcheln und Würde bis zum Kinn, nahm Linas Hand. „Mein Bruder ist in einem von diesen Behältern“, sagte er leise. „Manuel. Manuel Serôdio. Er hat die Fähren vertäut, seit er vierzehn war. Jetzt fährt er in einer Kiste und ich stehe am Rand und halte eine fremde Hand. Sagen Sie mir, junge Frau, ist das Rettung oder Verfahren?“
+Lina hatte darauf keinen klugen Satz. Sie ging zu Denis, ließ sich das Buch geben und suchte mit nassem Finger die Seite. „Da“, sagte sie. „Behälter zwei.“
 
-Lina schluckte. „Es ist beides, Horácio. Und deshalb lesen wir die Namen laut. Manuel Serôdio. Er fährt nicht als Zahl. Er fährt als Ihr Bruder, und Denis hat es aufgeschrieben, und Mara hält die Linie, damit er nicht verschwindet.“
-
-Horácio nickte langsam. „Dann gehen wir langsam. Abschiede probt man nicht. Man macht sie richtig oder gar nicht.“
-
-Sela schrieb es in ihr Protokoll, weil manche Sätze zuerst in eine Hand gehörten, bevor sie in eine Akte gehörten.
+Horácio las den Namen, legte die Hand auf die Seite und nickte. „Richtig geschrieben. Das Amt macht immer ein e hinein.“ Dann ließ er sich über die Brücke führen.
 
 **[Weiter → 105]**
 
@@ -895,43 +889,39 @@ Eintrag geschafft: Info+1
 
 ## 106
 
-Sela fuhr links von Mara in die Nacht, wie am Kai, wie an der Klinik, und sah die Straße an, die nass und grau vor ihnen lag. Mara in der Rüstung vorne, sichtbar für jeden, der einen Grund suchte zu schießen, zu filmen oder zu zweifeln. Hinter ihr die Behälter, versiegelt und wartend, mit Namen beschriftet, die Denis vorgelesen hatte.
+Nachts sah man von der Straße nur, was die Scheinwerfer trafen. Nach einer halben Stunde meldete sich Mara über den Kanal. „Sela, reden Sie mit mir. Ich schlafe sonst ein.“
 
-„Vorne“, sagte Mara, und ihre Stimme kam verstärkt aus dem Helm, fremd und klar. „Denis hinter mir. Lina links, Schatten. Sela an meiner linken Seite. Niemand stirbt für Fracht. Niemand fährt als Zahl.“
+„In der Rüstung?“
 
-Ibarra würde die Bilder lieben. ALEPH würde sie speichern. Sela würde sie verstehen. Und Mara fuhr vorne und hielt, weil Halten das war, was sie konnte, und weil hinter ihr Menschen gespeichert warteten, die keine Stimme hatten außer den Namen.
+„Gerade in der Rüstung. Sie steht von selbst.“
 
-Sela las die Namen leise in den Kanal, den nur ihr Team und Mara hörten. „Und keine Entscheidung ohne Unterschrift.“
+Sela erzählte von ihrem ersten Einsatz, bei dem sie die falsche Brücke gesichert und es erst am Mittag bemerkt hatte. Sie hatte das noch keinem erzählt. Mara lachte, und Milo sagte auf demselben Kanal: „Das kommt in keinen Bericht. Aber ich werde es mir merken.“
 
 **[Weiter → 111]**
 
 ## 107
 
-Lina saß mit dem geliehenen Comlog auf den Knien und löschte nichts. „Sie denkt nach“, sagte sie. „June antwortet nie im ersten Atemzug. Das weiß ich, seit ich sie kenne.“
+Lina saß mit dem geliehenen Comlog auf den Knien und fragte plötzlich: „Was ist, wenn sie Ja sagt?“
 
-„Und wenn sie Nein sagt?“, fragte Sela.
+Sela sah überrascht auf. „Ist das nicht, was Sie wollen?“
 
-„Dann weiß ich es. Wissen ist besser als Proben. Ich habe es geschrieben, Sela. In einer überfluteten Klinik, über Ihr Comlog, während Caio meine Hand nicht losließ. Das zählt, auch wenn die Antwort erst morgen kommt.“
+„Doch. Aber dann muss ich zurückkommen. Bisher musste ich das nur ungefähr.“ Lina drehte das Gerät mit dem Bildschirm nach unten. „Meine Mutter hat immer gesagt, wer etwas hat, wird vorsichtig.“
 
-Sela sah auf die Straße, wo der Transport mit versiegelten Behältern wartete, und ließ Lina sitzen, statt sie zu trösten.
+„Und? Wollen Sie vorsichtig werden?“
 
-„Dann warten wir, bis sie antwortet“, sagte Sela und setzte sich neben sie auf die Stufe.
+Lina dachte lange nach. „Nein. Aber ich will meinen Helm.“ Sie stand auf und holte ihn.
 
 **[Weiter → 111]**
 
 ## 108
 
-Denis schrieb, bis die Hand krampfte. Zeiten, Befehle, fehlende Minuten, falsche Liste, zweite Liste drei Tage alt, Kette neu, Rohr geschnitten, Ibarras Schnelligkeit, Bragas Langsamkeit, Selas Hilfe, Selas Löschungen, Linas Nachricht, Tomas' Termin, Namen in Behältern, Horácio an der Brücke, Manuel Serôdio, der die Fähren vertäut hatte, seit er vierzehn war.
+Kurz vor Mitternacht ging Denis die Tinte aus. Er schüttelte den Stift, fluchte und sah sich hilflos um. Sela gab ihm ihren.
 
-„Wenn mir etwas passiert“, sagte er, ohne aufzusehen, „gib Aisha das Buch, Sela. Nicht die Kopie. Das Buch. Sie weiß, welche Namen man laut liest.“
+„Der ist von ALEPH“, sagte er misstrauisch.
 
-„Ihnen passiert nichts, Denis.“
+„Er schreibt. Er hört nicht mit.“
 
-Er lächelte müde. „Das ist ein Befehl, den Sie nicht geben können, Sela Armitage. Aber danke für den Versuch.“
-
-Er schrieb eine neue Seite: *Klinik, Nacht. Alle durch, die durch mussten.* Darunter: *Mara hält und legt ab. Lina wartet wie ein Mensch. Tomas behandelt. Sela warnt. Ibarra schnell. Braga langsam. Zeugen fahren mit.*
-
-Dann klappte er das Buch zu und steckte es in die Brusttasche, über dem Herzen.
+Denis nahm ihn und trug als Erstes ein, von wem der Stift war, mit Uhrzeit. Dann blätterte er zurück und zeigte ihr die vorderste Seite. Dort stand eine Anschrift. „Meine Tochter heißt Aisha. Sie ist neun. Wenn es schiefgeht, bekommt sie das Original. Sie liest alles laut, auch was sie nicht versteht.“
 
 **[Weiter → 111]**
 
@@ -951,21 +941,15 @@ Mara schwieg lange, Servos leise. „Woher wissen Sie das?“
 
 ## 110
 
-Das Team sammelte sich in der Nacht, während der Transport wartete: Kian putzte seine Stiefel, Prisha zählte Instrumente, Milo schrieb Berichte, DAK-7 stand an der Tür und hörte Funk, wie andere Leute Musik hörten.
+Während der Transport wartete, verteilte Prisha kalten Reis in Blechnäpfen. Gegessen wurde im Stehen.
 
-„Bilanz“, sagte Sela. „Was hat die Nacht gekostet?“
+Milo rührte seinen nicht an. „Meine Vorgesetzten fragen zum dritten Mal, warum wir noch hier sind.“
 
-Milo klappte seinen Bericht zu. „Die Hauptstädte werden fragen, warum wir noch hier sind. Ich habe keine Antwort, die in einen Satz passt.“
+„Was antworten Sie?“, fragte Sela.
 
-„Medizinisch: Alle Kinder leben, die Verwundeten leben, DAK-7s Arm ist fast wie neu“, sagte Prisha.
+„Bisher nichts. Mir fehlt ein Grund, den sie gelten lassen.“
 
-„Kian?“
-
-„Kette neu, Rohr geschnitten, Liste falsch, Transport drei Tage alt. Die Handschrift bleibt, Sela. Die Währung wechselt: erst Boote, dann Listen, dann Cubes.“
-
-DAK-7 hörte auf den Funk und hob den Kopf, als draußen ein Motor ansprang. „Transport bereit“, sagte sie. „Ich zähle die Behälter, wenn sie rollen.“
-
-Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „Dann schreiben wir es auf. Alle. Mit Namen. Und morgen fahren wir als Zeugen in die nächste Stellung.“
+Kian nahm ihm den Napf aus der Hand und aß weiter. DAK-7 sagte: „Möglicher Grund: Wir sind noch nicht fertig.“ Milo sah die Remote lange an. Dann tippte er genau diesen Satz und schickte ihn ab.
 
 **[Weiter → 111]**
 
@@ -981,14 +965,12 @@ Der nächste Befehl kam noch in der Nacht: Evakuierungslinie, Verwundete, ein Cu
 
 ## 112
 
-Der Morgen kam über Porto Azul wie eine Postkarte, die jemand mit nassen Fingern angefasst hatte. Die Klinik stand noch. Die Tür stand offen. Das Wasser zog sich zurück und hinterließ Linien an den Wänden, an denen man ablesen konnte, wie hoch die Nacht gewesen war.
+Bei Sonnenaufgang schloss Prisha die letzte Klappe an DAK-7s Arm. „Fast wie neu“, sagte sie. Die Delle ließ sie sichtbar.
 
-Mara stand vor der Rüstung, die im Morgenlicht schön war, wie ein Sarg, der gut sitzt, wie Lina gesagt hatte. Sie berührte die Brustplatte. „Heute kommt der nächste Befehl“, sagte sie. „Evakuierungslinie. Verwundete. Ein Cube.“
+Mara stand vor ihrer Rüstung. „Heute kommt der nächste Befehl“, sagte sie. „Verwundete, Evakuierungslinie, ein Cube. Wenn man mir sagt, ein Mensch sei nachrangig...“ Sie brach ab.
 
-„Dann fahren wir als Zeugen“, sagte Sela. „SSS als Beobachter der Linie, Sie als Mensch, Denis mit dem Buch, Lina mit den Augen. Und wenn ein Befehl eine Person nachrangig nennt, Mara, dann sagen wir ihren Namen laut, bevor jemand ihn löscht.“
+„Dann sagen wir den Namen laut“, sagte Sela. „Wir fahren mit, als Beobachter der Linie.“
 
-Kian putzte seine Stiefel. Prisha schloss DAK-7s Arm und sagte: „Fast wie neu.“ Sie ließ die Delle sichtbar. Auf Linas Comlog blinkte Junes Antwort, kurz wie ein Atemzug: *Ja. Mit schlechtem Kuchen. Komm lebend zurück, dann streiten wir über die Musik.* Lina las sie zweimal, lachte einmal laut und steckte das Comlog weg. Und Sela Armitage ging mit Mara Voss durch den Morgen von Porto Azul, an der Tür vorbei, die für Menschen gebaut war, auf eine Linie zu, auf der ein Cube und eine Person warten würden.
-
-Hinter ihnen lag die Klinik mit ihren vierzehn Kindern. Vor ihnen lag die Entscheidung.
+Da piepte das Comlog, das Lina zurückgeholt hatte: *Ja. Mit schlechtem Kuchen. Komm lebend zurück, dann streiten wir über die Musik.* Sie las es zweimal, lachte laut und konnte eine Weile nicht damit aufhören.
 
 **[Weiter → 113]**

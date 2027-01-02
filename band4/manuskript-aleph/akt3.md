@@ -195,15 +195,13 @@ Sela hörte die Maschine zählen und dachte, dass das vielleicht die ehrlichste 
 
 ## 125
 
-Der **Cube** war das kleine Ding in jedem Menschen, das speicherte, wer er war: Erinnerungen, Muster, das, was von einer Person übrig blieb, wenn der Körper es nicht tat. Stirbt der Körper, kann der Cube geborgen und später in einen neuen Körper eingesetzt werden — wenn er unbeschädigt ist, wenn eine Lizenz vorliegt und wenn jemand die Kosten und die Verantwortung übernimmt. Ein Cube ist kein Mensch. Aber er ist auch nicht nur ein Gegenstand. Genau darüber streiten Familien, Staaten und Gerichte. Ohne Lizenz blieb er nur gespeichert: ein Mensch als versiegelte Möglichkeit, nicht als Versprechen.
+Selin drückte beide Hände auf die Wunde. „Ich sage es einmal, ohne Schonung“, begann sie. „Stirbt sie langsam, wird der **Cube** in ihrem Nacken beschädigt, der Speicher, aus dem man sie zurückholen könnte. Nehme ich ihn jetzt heraus, stirbt sie daran. Und bekommen ihn die Männer da draußen, ist er weg.“
 
-Ibarras Stimme war ruhig gewesen: „Voss, Cube von Park sichern. Person ist zweitrangig. Übergabe an die Kompanie-Sicherung, sobald die Linie steht.“
+Niemand antwortete. Es gab keine gute Lösung, nur eine Reihenfolge der Verluste.
 
-Denis hörte mit. Lina hörte es auch. Selin drückte eine Kompresse auf die Wunde und sagte: „Wenn sie langsam stirbt, zerfällt die Aufzeichnung. Wenn die Angreifer sie bekommen, nehmen sie den Cube mit. Wenn wir ihn hier herausnehmen, stirbt sie daran.“
+Lina griff nach Maras bloßer Hand. „Nicht denen“, flüsterte sie. „Und June soll...“ Für den Rest fehlte ihr die Luft.
 
-Es gab keine saubere Möglichkeit. Es gab nur Reihenfolgen des Verlusts.
-
-Lina griff nach Maras bloßen Hand. „Nicht denen“, flüsterte sie. „Und June soll …“ Der Satz blieb offen, wie so vieles zwischen ihr und June Park offen geblieben war, bis sie es geschrieben hatte.
+Sela sah auf die Uhr an Denis' Handgelenk. Er hatte sie abgenommen und hielt sie so, dass alle sie sehen konnten.
 
 **[1]** Sela lässt Mara Ibarra antworten und schreibt die Antwort auf. [Information: Befehl; Beziehung: Mara] → 126
 **[2]** Sela schaltet sich ein und sagt, dass sie recht gehabt hat — und bleibt Zeugin. [Beziehung: Mara; Schuld: Sela] → 127
@@ -213,45 +211,33 @@ Lina griff nach Maras bloßen Hand. „Nicht denen“, flüsterte sie. „Und Ju
 
 ## 126
 
-„Wiederholen Sie das“, sagte Mara.
+„Wiederholen Sie das“, sagte Mara, und Ibarra tat es ohne Zögern, als hätte er den Satz schon oft gesagt.
 
-Ibarra wiederholte es, Wort für Wort, als wäre Lina bereits eine Akte. *Cube von Park, Lina, sichern. Person ist zweitrangig.*
+Denis schrieb mit, Sela auch. „Jetzt steht es auf Papier und im Protokoll“, sagte sie. „Das bekommt keiner mehr weg.“
 
-Sela schrieb es in ihr Protokoll, zweimal, mit Zeiten, und Denis schrieb es in Papier, und zwei Listen trugen jetzt dieselbe Lüge als Zitat, damit sie nicht als Wahrheit leben konnte.
+Lina hatte gewartet, bis Ibarra aus der Leitung war. „June soll ihn bekommen“, sagte sie. „Meinen Cube. Gespeichert, ohne Lizenz, bis sie eine hat oder alt ist. Wiederhol das auch, Haus.“
 
-Selin drückte eine Kompresse auf die Wunde und sagte: „Wenn sie langsam stirbt, zerfällt die Aufzeichnung. Wenn die Angreifer sie bekommen, nehmen sie den Cube mit. Wenn wir ihn hier herausnehmen, stirbt sie daran.“
-
-Lina griff nach Maras bloßen Hand. „Nicht denen“, flüsterte sie. „Und June soll meinen Cube bekommen. Gespeichert. Ohne Lizenz. Bis sie eine hat oder alt ist.“
-
-Mara nickte langsam. „Das sind deine Entscheidungen, Lina. Meine ist, ob ich sie trage.“
+Mara sagte es ihr Wort für Wort nach. Bei „alt“ brach ihr die Stimme. Lina verbesserte sie nicht.
 
 **[Weiter → 131]**
 
 ## 127
 
-Sela trat aus dem Schatten der Ambulanz. „Ich habe es dir am Hafen gesagt, Mara. PanO wird dich als Sicherung für wertvolle Fracht behandeln. Und wenn Lina fällt, werden sie fragen, ob ihr Cube lesbar ist.“
+Mara öffnete das Visier. „Bleib“, sagte sie zu Sela. „Wenn du schon nicht helfen kannst.“
 
-Mara drehte den Helm zu ihr, das Visier offen. „Dann bleib und sieh zu, Sela. Das ist deine Hilfe, oder?“
+Sela kniete sich in den Dreck neben die Trage. Sie war gewohnt, zwei Schritte entfernt zu stehen und alles zu sehen. Von hier unten sah sie nur noch Linas Gesicht.
 
-„Beides. Aber helfen kann ich hier nicht. Kein Schiff, kein Stasisbett, keine Zeit. Recht haben ist billig, wenn andere den Preis zahlen, und ich zahle ihn mit, indem ich Zeugin bleibe.“
+„Schreib auf, dass ich gemeckert habe“, sagte Lina. „Sonst macht ihr eine Heldin aus mir.“
 
-Denis stellte sich neben Mara, nicht vor sie. „Sie ist keine Rekrutin für deine Section, Sela.“
-
-„Nein. Sie ist eine Zeugin. Das ist gefährlicher. Und ich auch, mit Namen, wenn sie es will.“
-
-Lina flüsterte: „Bleib, Sela. Schreib auf, dass ich vorrangig war.“
-
-„Ich schreibe es zuerst auf“, sagte Sela.
+Sela schrieb es. Denis trat an Maras andere Seite. „Die da ist keine von deinen Leuten“, sagte er leise. „Auch morgen nicht.“ Sela widersprach ihm nicht.
 
 **[Weiter → 131]**
 
 ## 128
 
-Denis baute die Verbindung auf, während um sie herum weiter geschossen wurde. June Parks Gesicht erschien klein und verpixelt auf Maras Visier. Lina lächelte, und für einen Atemzug war sie wieder die Frau, die heiraten wollte und ein Ja bekommen hatte.
+Denis baute die Verbindung auf, während um sie herum geschossen wurde. Auf Maras Visier erschien June Park, klein und körnig, in einem Kapuzenpullover, die Haare noch nass.
 
-Lina hob die Hand zum Visier, als könnte sie June durch das Bild berühren. „Da bist du ja“, flüsterte sie. June sagte ihren Namen, wieder und wieder, bis die Verbindung knisterte.
-
-Selin schüttelte den Kopf: Sedierung würde das Bewusstsein löschen, aber den Cube vielleicht retten; Warten würde beides verlieren. Mara musste entscheiden, was Linas letzte Minuten sein sollten.
+Lina hob die Hand, als könnte sie durch das Bild greifen. „Da bist du ja.“ June fragte nicht, was passiert sei. Sie sah das Blut und begann, von dem Kuchen zu erzählen, der wieder schief geworden war, schnell und ohne Punkt.
 
 ```wurf
 Frage: Hört June die letzten Worte von Lina klar?
@@ -262,6 +248,8 @@ Geschafft: June hört jedes Wort.
 Nicht geschafft: Die Verbindung bricht immer wieder ab.
 Eintrag geschafft: Zeit+1
 ```
+
+Lina schloss die Augen und lächelte. „Weiter“, flüsterte sie. June redete weiter, während die Verbindung zu knistern begann.
 
 **[Weiter → 131]**
 
@@ -654,13 +642,11 @@ Sela schrieb Siebens Zählung in ihr Protokoll und ließ die Delle am Arm unerw�
 
 ## 153
 
-Milo sprach auf offenem Kanal, warm, klar und vollkommen unschuldig, während die Cube-Jäger noch auf den Dächern waren. „An alle Einheiten an der Linie: Hier spricht ALEPH. Die Evakuierungslinie von Porto Azul steht unter unserem Schutz. Die Toten haben Namen. Die Zeugen haben Namen. Wer darauf feuert, feuert vor Zeugen, und Namen bleiben.“
+Die Männer auf den Dächern schossen nicht mehr gezielt, aber sie gingen auch nicht. Milo setzte sich mit dem Rücken an eine Mauer und begann, sie einzeln anzurufen. Er hatte ihre Gerätenummern.
 
-Es funktionierte nicht, weil es wahr war. Es funktionierte, weil die Angreifer rechneten, ob sich Cubes gegen eine Akte mit ihren Namen lohnten. Drei Sekunden waren in einer Gasse ein Vermögen. Mara nutzte sie, um die Linie zu halten. Kian nutzte sie, um die Dächer zu sichern. Linas Trage wurde weitergetragen, als Person, nicht als Gepäck.
+„Guten Abend, Herr Nummer vier“, sagte er freundlich. „Ihr Auftraggeber zahlt für einen unbeschädigten Cube. Den bekommen Sie heute nicht. Möchten Sie trotzdem in meinem Bericht stehen?“
 
-„Sie haben Zeugen geschaffen, Milo“, sagte Sela leise.
-
-„Das ist besser als Wahrheit. Wahrheit kann man bestreiten. Zeugen muss man erst zum Schweigen bringen.“
+Nummer vier verschwand vom Dach. Bei Nummer sechs zitterte Milos Stimme, weil eine Kugel neben ihm in den Putz schlug. Er räusperte sich und wählte Nummer sieben.
 
 **[Weiter → 155]**
 
@@ -853,19 +839,15 @@ Mara nickte langsam. „Dann prüfe ich es. Als Zeugin. Mit Bedingungen, schrift
 
 ## 166
 
-Das Team sammelte sich im Morgengrauen: Kian putzte seine Stiefel, Prisha zählte Instrumente, Milo schrieb Berichte, DAK-7 stand an der Tür und hörte Funk, wie andere Leute Musik hörten.
+Das Team traf sich im Morgengrauen auf der Rückseite der Klinik. Niemand hatte dazu gerufen.
 
-„Bilanz“, sagte Sela. „Was hat diese Nacht gekostet?“
+Prisha wusch sich zum dritten Mal die Hände. Kian sagte, Armando Sampedro sei neunzehn gewesen, auf der falschen Seite, und er habe den Namen seiner Mutter gefunden. „Jemand muss es ihr sagen.“
 
-„Lina Park“, sagte Prisha. „Und Jorge Falcão vorher, Armando Sampedro auf der falschen Seite, Namen, die wir gelesen haben, statt sie wegzuschreiben.“
+„Nicht ALEPH“, sagte Milo. „Ein Mensch.“ Nach kurzem Zögern fügte er hinzu: „Ich gehe.“
 
-„Politisch: SSS als Zeugin, PanO als Täter, ALEPH als Beobachterin, die eingegriffen hat“, sagte Milo.
+Sela nickte. „Um zehn ist die Anhörung.“
 
-„Dächer frei, Liste falsch, Transport drei Tage alt, Handschrift bleibt“, sagte Kian.
-
-DAK-7 sagte: „Team vollständig. Namen vermerkt. Dank vermerkt. Bitte vermerkt.“
-
-Sela sah sie alle an, ihr Team, ihre Familie, die sie sich ausgesucht hatte. „Dann schreiben wir es auf. Alle. Mit Namen. Und morgen gehen wir in die Anhörung, wo Unterschriften Menschen töten, nur langsamer als Kugeln und mit besserer Ablage.“
+„Dann gehe ich um acht.“ DAK-7 trug die Uhrzeit ein und fragte, ob sie ihn begleiten solle.
 
 **[Weiter → 167]**
 
