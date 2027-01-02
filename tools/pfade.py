@@ -14,6 +14,15 @@ def baende():
     return [json.loads(d.read_text(encoding="utf-8")) for d in dateien]
 
 
+def ton_umstellen(html, spieler):
+    """Hoerbuchseite auf das Audio-Repo des Bands zeigen lassen (nur bei ton_aktiv)."""
+    for band in baende():
+        if band.get("ton_aktiv") and spieler in band.get("spieler", []):
+            return html.replace('"audio_basis": "assets/audio/',
+                                '"audio_basis": "' + band["ton"])
+    return html
+
+
 def pruefen():
     """Meldet Ordner aus band.json, die es nicht gibt."""
     fehlt = []

@@ -194,24 +194,26 @@ Freigabe zum Abarbeiten am 02.01.2027, Entscheidungen trifft Claude und hält si
 
 | Nr. | Stand | Anmerkung |
 |---|---|---|
-| A1 Sicherung | **offen, Autor** | Externe Platte kann nur der Autor. Vor A13 Pflicht. |
+| A1 Sicherung | entfällt | Der Autor behält seine lokale Kopie und klont den neuen Stand in ein anderes Verzeichnis. |
 | A2 Schlüssel, Referenzbilder | teilweise | Suche nach Schlüsselmustern in der History (ohne `docs/*.html`): keine Funde. `gitleaks` nicht gelaufen. Referenzbilder nur stichprobenweise angesehen: eigene Figurenblätter. |
 | A3 Lizenzen | erledigt | Dazu `CONTRIBUTING.md`. |
 | A4 Push | erledigt | |
-| A5 Ton | kopiert | 4535 von 4535 MP3 in den fünf Audio-Repos. Links noch nicht umgestellt: erst Pages einschalten und testen. |
-| A6 Ton entfernen | offen | nach A5 |
+| A5 Ton | **Quellen umgestellt, alle 5 Bände** | Wirkt erst nach `publish_web.bat`. Geprüft: alle Dateien der Seiten liegen in den Audio-Repos, Stichprobe live abrufbar. |
+| A6 Ton entfernen | offen | erst wenn der Autor die neue Webseite am Handy getestet hat |
 | A7 `pfade.py`, `band.json` | erledigt, noch nicht benutzt | `python tools/pfade.py`: 5 Bände, keine fehlenden Ordner. Die Bauprogramme lesen die Dateien noch nicht. |
 | A8, A9 Bände verschieben | offen | nach dem Bildlauf, mit Bau-Test beim Autor |
 | A10 `figuren/`, `tools/`, `windows/` | offen | `.bat` lassen sich nur unter Windows prüfen |
-| A11 Originalbilder | offen | nach dem Bildlauf und Upload der neuen Bilder |
+| A11 Originalbilder | kopiert | 1824 Dateien in `scifi-bilder`. `bilder/` bleibt, bis das Bildprogramm fertig ist, danach neue Bilder nachkopieren. |
 | A12 `.md` einsortieren | erledigt | Pfade in den Programmen nachgezogen, nur mit `py_compile` geprüft, nicht gebaut. |
 | A13 Neue History | offen | zuletzt, nach A1 |
 
 ### Entscheidungen bei der Umsetzung
 
 - **Kein Band und kein Bild verschoben,** solange das Bildprogramm läuft: Es liest die Bandordner und schreibt nach `bilder/`.
-- `konzept-karten/`, `layout-screenshots/` und `html/` liegen jetzt in `scifi-arbeit/archiv/`. `hoerbuch-build/` und `spielkarten-probe/` bleiben, bis die Programme angepasst sind.
-- **Ton nur kopiert:** Die Hörbücher auf der Webseite laufen unverändert weiter.
+- `konzept-karten/`, `layout-screenshots/` und `html/` liegen jetzt in `scifi-arbeit/archiv/`. `hoerbuch-build/` ist ebenfalls dort, die drei Programme zeigen jetzt auf `tools/`. `spielkarten-probe/` bleibt.
+- **Ton:** Gesteuert über `ton_aktiv` und `ton` in `baende/bandNN/band.json`. `build_web.bat` schreibt die Adressen in die Hörbuchseiten. Zurück geht es nur über die alte Fassung der Seiten aus Git, `false` allein stellt nichts zurück.
+- **Hintergrundmusik** (`ambient-*`) bleibt in `scifi-book`: Sie ist klein.
+- **Neue Hörbücher:** Nach dem Ton-Bau `python tools/ton_hochladen.py --push`. Vor A6 in die `.bat`-Dateien einbauen.
 - **Audio-Repos** haben denselben Aufbau wie `docs/assets/audio/`, Dateinamen bleiben.
 - `KONZEPT-REPO-STRUKTUR.md` bleibt bis zum Ende des Umbaus im Hauptordner.
 - Verweise in Kommentaren und älteren Texten auf verschobene `.md` bleiben, wie sie sind.

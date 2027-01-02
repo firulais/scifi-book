@@ -12,5 +12,10 @@
     }
   ],
   "missionen": "missionsbuch-band4",
-  "ton": "https://firulais.github.io/scifi-audio-4/"
+  "ton": "https://firulais.github.io/scifi-audio-4/",
+  "spieler": [
+    "hoerbuch4.html",
+    "hoerbuch4-aleph.html"
+  ],
+  "ton_aktiv": true
 }

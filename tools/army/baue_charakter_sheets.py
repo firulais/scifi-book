@@ -113,7 +113,7 @@ def figuren_und_html(gesamt):
     import baue_html_band3 as B3
     figuren = B3.figuren72()
     assert len(figuren) == gesamt, len(figuren)
-    (ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json").write_text(
+    (ROOT / "tools/hoerbuch/figuren.json").write_text(
         json.dumps(figuren, ensure_ascii=False, indent=1), encoding="utf-8")
     docs = ROOT / "docs"
     (docs / "charaktere.html").write_text(B3.charaktere(figuren), encoding="utf-8")

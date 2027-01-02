@@ -12,5 +12,10 @@
     }
   ],
   "missionen": "missionsbuch",
-  "ton": "https://firulais.github.io/scifi-audio-1/"
+  "ton": "https://firulais.github.io/scifi-audio-1/",
+  "spieler": [
+    "hoerbuch.html",
+    "hoerbuch-shasvastii.html"
+  ],
+  "ton_aktiv": true
 }

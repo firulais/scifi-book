@@ -48,6 +48,16 @@ def hoerbuch_daten_bereinigen():
         p.write_text(s[:m.end()] + neu + s[ende:], encoding="utf-8")
 
 
+def hoerbuch_ton():
+    """Hörbuch-Seiten auf die Audio-Repos umstellen (baende/bandNN/band.json)."""
+    import pfade
+    for p in (ROOT / "docs").glob("hoerbuch*.html"):
+        s = p.read_text(encoding="utf-8")
+        t = pfade.ton_umstellen(s, p.name)
+        if t != s:
+            p.write_text(t, encoding="utf-8")
+
+
 SERIE = "Playable Books Human Sphere"
 
 
@@ -114,6 +124,7 @@ def main():
     nav.write_text(alt + "\n\n" + (ROOT / "tools/menue.js").read_text(encoding="utf-8"), encoding="utf-8")
 
     hoerbuch_daten_bereinigen()
+    hoerbuch_ton()
 
     serientitel()
     markdown_reste()

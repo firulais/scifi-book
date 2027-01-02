@@ -93,3 +93,8 @@ Audiodateien, Cache, Modelle und `.venv-hoerbuch` gehören nicht ins Git
 
 Ohne Schlüssel schlagen nur die Google-Proben fehl, die anderen laufen durch.
 
+
+## Ton-Repos (seit 02.01.2027)
+
+Die Webseite holt den Ton aus `scifi-audio-1` bis `-5`. Nach dem Bauen neuer Hörbücher:
+`python tools/ton_hochladen.py --push`. Die Ton-Repos liegen neben dem Ordner von `scifi-book`.

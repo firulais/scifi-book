@@ -645,6 +645,8 @@ def baue_player(abschnitte):
     html = html.replace("__TITEL__", CFG["titel"]).replace("__LABEL__", CFG["label"])
     html = html.replace("__SPIELER__", CFG["spieler"])
     DOCS.mkdir(parents=True, exist_ok=True)
+    import pfade
+    html = pfade.ton_umstellen(html, CFG["spieler"])
     ziel = DOCS / CFG["spieler"]
     ziel.write_text(html, encoding="utf-8")
     print(f"Spieler geschrieben: {ziel} "

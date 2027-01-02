@@ -123,7 +123,7 @@ def main():
     for f in roster:
         by_key[f["rolle_key"]].append(f)
     named = {}
-    figuren = json.loads((ROOT / "hoerbuch-build/tools/hoerbuch/figuren.json").read_text(encoding="utf-8"))
+    figuren = json.loads((ROOT / "tools/hoerbuch/figuren.json").read_text(encoding="utf-8"))
     for f in figuren:
         named[f["name"]] = f["nr"]
     ALIAS = {"Dr. Hana Fujiwara": "Dr. Hana Fujiwara", "Joaquín „Nulo“ Ibáñez": "Joaquín „Nulo“ Ibáñez", "Othae": "Othae, der Samenwächter"}

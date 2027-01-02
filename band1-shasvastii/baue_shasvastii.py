@@ -709,17 +709,17 @@ Gehört zählt je Track getrennt als gelesen (Speicher `band1` bzw.
 Audio entsteht lokal bei unclesrouge, nicht bei Muse und nicht im Git:
 
 - Engine: **Piper** (offline), Stimme **Thorsten** (`de_DE-thorsten-medium`),
-  wie in `hoerbuch-build/tools/hoerbuch/einstellungen.json` eingestellt —
+  wie in `tools/hoerbuch/einstellungen.json` eingestellt —
   für beide Tracks dieselbe Stimme.
 - Bitrate: **32 kbit/s** (Mono, 24 kHz), wie der bestehende Hörbuch-Build
-  (`hoerbuch-build/tools/hoerbuch/baue_hoerbuch.py`, `-b:a 32k`).
+  (`tools/hoerbuch/baue_hoerbuch.py`, `-b:a 32k`).
 - Phase 1: nur die 100 Hauptweg-Abschnitte je Track; Phase 2: die übrigen
   180 Abschnitte je Track, danach 280/280 spielbar.
-- Start wie bisher über `hoerbuch-build/build-hoerbuch.bat`
+- Start wie bisher über `build_hoerbuch.bat`
   (Menü: Prüfen, Stimmproben, Phase 1, Phase 2); der Shasvastii-Track nutzt
   dieselben Werkzeuge mit dieser Manuskript-Kopie als Eingabe.
 - Aussprache-Namen (Sshae, Ithil, Othae, Shasvastii, Acontecimento) stehen in
-  `hoerbuch-build/tools/hoerbuch/aussprache.json` und gelten für beide Tracks.
+  `tools/hoerbuch/aussprache.json` und gelten für beide Tracks.
 
 Audiodateien, Cache und Modelle gehören nicht ins Git. Veröffentlichung nur
 auf unclesrouges Wort.

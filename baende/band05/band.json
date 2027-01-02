@@ -12,5 +12,10 @@
     }
   ],
   "missionen": "missionsbuch-band5",
-  "ton": "https://firulais.github.io/scifi-audio-5/"
+  "ton": "https://firulais.github.io/scifi-audio-5/",
+  "spieler": [
+    "hoerbuch5.html",
+    "hoerbuch5-aleph.html"
+  ],
+  "ton_aktiv": true
 }

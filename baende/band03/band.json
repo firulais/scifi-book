@@ -12,5 +12,9 @@
     }
   ],
   "missionen": "missionsbuch-band3",
-  "ton": "https://firulais.github.io/scifi-audio-3/"
+  "ton": "https://firulais.github.io/scifi-audio-3/",
+  "spieler": [
+    "hoerbuch3.html"
+  ],
+  "ton_aktiv": true
 }
