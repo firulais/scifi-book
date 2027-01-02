@@ -297,17 +297,13 @@ Noor griff nach Selas Hand. „Versprechen Sie, dass alle Namen gelesen werden. 
 
 ## 16
 
-Kian suchte die Spur von Álvaro Seixas. Er fand sie in einer Garage, in einem Café und bei den Schulden des Fahrers Indrek Saar. Indrek log sehr geschickt, bis Kian den Namen Liis erwähnte. Gemeint war Indreks Schwester Liis Tamm. Sie stand auf einer Lizenzliste und sollte nie drankommen, weil ihre Familie arm war.
+Kian blieb an Álvaro Seixas dran. Er folgte dem Wagen seines Fahrers Indrek Saar bis hinter das Lizenzarchiv. Dort gibt es eine kleine Tür für Lieferungen. Um diese Zeit sollte sie verschlossen sein. Sie stand offen.
 
-„Seixas sagt, er kann sie vorreihen“, flüsterte Indrek. „Für Geld, das wir nicht haben, und für Dienste, über die ich nicht reden will.“
+Seixas ging hinein und kam nach zehn Minuten wieder heraus. Seine Hände waren leer. „Er hat noch nichts kopiert“, flüsterte Kian über Funk. „Er hat nur geprüft, ob sein Helfer da ist. Jemand in der Kirche macht ihm die Tür auf.“
 
-Kian meldete das Sela. Er machte keine Witze mehr. „Das ist kein Diebstahl. Das ist ein Markt. Seixas verkauft den Familien Hoffnung auf Raten.“
+Dann sah Seixas sich um. Sein Blick blieb genau dort hängen, wo Kian getarnt stand. Seixas stieg hastig ein, und der Wagen fuhr davon. „Er hat etwas gemerkt“, meldete Kian. „Jetzt wird er sich beeilen.“
 
-Sela sah Noor an und dann ihr Team. „Wir folgen Seixas ins Lizenzarchiv, noch heute. Er wird die Listen kopieren, bevor darüber entschieden wird. Und Mara Voss wird dort sein, in der Rüstung der Garde.“
-
-„Kämpfen wir gegen die Garde?“, fragte Milo.
-
-„Nein. Gegen den Handel mit Menschen. Wenn die Garde das versteht, kämpfen wir zusammen. Wenn nicht, müssen wir das Missverständnis überleben.“
+Sela nickte. „Dafür kennen wir jetzt seine Tür. Die merken wir uns.“
 
 **[Weiter → 19]**
 
